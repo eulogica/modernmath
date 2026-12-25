@@ -185,10 +185,10 @@ Taylor used it in 1938 to prove that the spectrum of every bounded operator on a
 space is not empty (Appendix B, p. 401 of {cite}`Rudin1991`).
 
 In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a
-product of real factors of degree $1$ and $2$ (Articles 2 and 4 of {cite}`Gauss1799`). According
-to Basu and Velleman, his proof contained a gap, which they fill in an elementary way. They quote
-Stillwell, who writes that the attempts to prove the fundamental theorem are often said to begin
-with d'Alembert in 1746 {cite:p}`BasuVelleman2017`.
+product of real factors of degree $1$ and $2$ (Articles 2 and 4 of {cite}`Gauss1799`). He also
+discusses there the earlier proofs, beginning with that of d'Alembert of 1746 (Articles 5 and 7,
+pp. 7 and 11 of {cite}`Gauss1799`). According to Basu and Velleman, the proof of Gauss contained a
+gap, which they fill in an elementary way {cite:p}`BasuVelleman2017`.
 
 In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite
 and continuous, together with all its derivatives, if it is not discontinuous along a line and if
@@ -197,11 +197,11 @@ change of a single value are excluded there from the beginning (Article 12 of
 {cite}`Riemann1851`). The assumption on $(z-z')w$ is the condition (d) of
 {prf:ref}`thm-removable-singularity`.
 
-According to Bottazzini, Weierstrass proved in the early 1840s estimates for the coefficients of a
-Laurent series and the theorem on double series that is named after him, without knowledge of the
-related results of Cauchy, and he obtained from it the theorem on the differentiation of uniformly
-convergent series. These papers remained in manuscript at the time (Section 1, p. 925 of
-{cite}`Bottazzini2002`).
+According to Bottazzini, Weierstrass proved in 1841 the Laurent expansion of a function in an
+annulus, without knowledge of the related results of Cauchy. In a later paper he proved estimates
+for the coefficients of a Laurent series and the theorem on double series that is named after him,
+and he obtained from it the theorem on the differentiation of uniformly convergent series. These
+papers remained in manuscript at the time (Section 1, pp. 925–926 of {cite}`Bottazzini2002`).
 
 The proof of the fundamental theorem of algebra by Liouville's theorem and the proof of
 {prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of

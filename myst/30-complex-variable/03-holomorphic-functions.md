@@ -67,7 +67,7 @@ Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f
 :::{prf:theorem} Cauchy–Riemann equations
 :label: thm-cauchy-riemann
 
-Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is *real differentiable* at $z$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
+Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is *real differentiable* at $z$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $L$ is unique. It is the *real derivative* of $f$ at $z$, and $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
 $$
 \partial_yf(z)=i\,\partial_xf(z).
 $$
@@ -78,6 +78,8 @@ $$
 :::
 
 :::{prf:proof}
+If $f$ is real differentiable at $z$ with the map $L$, then $L(h)=\lim_{t\to0}\frac{f(z+th)-f(z)}t$ for all $h\in\mathbb{C}$, where $t$ is real. So $L$ is unique.
+
 Let $f$ be complex differentiable at $z$, and let $L(h)=hf'(z)$. This map is real-linear, and $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. So $f$ is real differentiable at $z$, with $\partial_xf(z)=L(1)=f'(z)$ and $\partial_yf(z)=L(i)=if'(z)$. This proves the equation and the formulas for $f'(z)$.
 
 Conversely let $f$ be real differentiable at $z$ with $L(i)=iL(1)$. For $h=s+it$ with real $s$ and $t$ we get $L(h)=sL(1)+tL(i)=hL(1)$. So
@@ -270,4 +272,4 @@ is reduced to complex-valued functions by continuous linear functionals.
 
 % formalisation-note
 
-These results are formalised in Mathlib. The Cauchy–Riemann equations are in the file `Mathlib/Analysis/Complex/RealDeriv.lean` by Sébastien Gouëzel and Yourong Zang, and conformal maps in `Mathlib/Analysis/Complex/Conformal.lean` by Yourong Zang and Stefan Kebekus. Power series are treated in the folder `Mathlib/Analysis/Analytic`, whose files on the radius of convergence are by Sébastien Gouëzel and Yury Kudryashov. There a power series is a formal multilinear series between normed spaces, so that functions of several variables are included, and the coefficient $a_n$ is replaced by the multilinear map $(h_1,\dots,h_n)\mapsto h_1\cdots h_n\,a_n$. Complex differentiability is differentiability over the field $\mathbb{C}$, and a holomorphic function on an open set is a function that is differentiable on this set over $\mathbb{C}$. That the conjugation $z\mapsto\overline z$ has no complex derivative at any point was not found in Mathlib, but it is in Tau Ceti, in the file `TauCeti/Analysis/Complex/RealDeriv.lean` by the Tau Ceti contributors.
+These results are formalised in Mathlib. The Cauchy–Riemann equations and conformal maps are in the file `Mathlib/Analysis/Complex/Conformal.lean` by Yourong Zang and Stefan Kebekus, and the real derivative of a complex differentiable function is in `Mathlib/Analysis/Complex/RealDeriv.lean` by Sébastien Gouëzel and Yourong Zang. Power series are treated in the folder `Mathlib/Analysis/Analytic`, whose files on the radius of convergence are by Sébastien Gouëzel and Yury Kudryashov. There a power series is a formal multilinear series between normed spaces, so that functions of several variables are included, and the coefficient $a_n$ is replaced by the multilinear map $(h_1,\dots,h_n)\mapsto h_1\cdots h_n\,a_n$. Complex differentiability is differentiability over the field $\mathbb{C}$, and a holomorphic function on an open set is a function that is differentiable on this set over $\mathbb{C}$. That the conjugation $z\mapsto\overline z$ has no complex derivative at any point was not found in Mathlib, but it is in Tau Ceti, in the file `TauCeti/Analysis/Complex/RealDeriv.lean` by the Tau Ceti contributors.

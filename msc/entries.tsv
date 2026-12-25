@@ -246,7 +246,7 @@ stem	primary	secondary	note
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/03-holomorphic-functions	30A05	30B10 30C35	holomorphic functions, the Cauchy-Riemann equations, power series, the exponential function
 30-complex-variable/04-maximum-modulus-principle	30C80	30C15	identity theorem, maximum modulus principle, open mapping theorem, Borel-Caratheodory theorem
-30-complex-variable/05-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors and half-planes, three lines theorem
+30-complex-variable/05-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem
 30-complex-variable/06-liouville-theorem	30D20	30C10 12D05	Liouville's theorem, fundamental theorem of algebra, removable singularities, limits
 30-complex-variable/07-cauchy-integral-formula	30E20	30B10	Cauchy's integral theorem and formula, Taylor series, Morera's theorem
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)

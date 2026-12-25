@@ -26,10 +26,11 @@ thm:cauchy-riemann:
   - decl: [differentiableAt_complex_iff_differentiableAt_real, HasDerivAt.complexToReal_fderiv', complexOfReal_deriv]
     match: same
     note: >-
-      For functions with values in a complex normed space. The partial derivatives are the values of
-      the real derivative at 1 and at i. The last declaration says that the complex derivative is the
-      partial derivative in the direction 1. The pair of equations for the real and the imaginary part
-      of a complex-valued function is not stated separately.
+      For functions with values in a complex normed space. The real derivative is fderiv ℝ, whose
+      uniqueness is HasFDerivAt.unique in Mathlib/Analysis/Calculus/FDeriv/Basic.lean. The partial
+      derivatives are the values of the real derivative at 1 and at i. The last declaration says that
+      the complex derivative is the partial derivative in the direction 1. The pair of equations for
+      the real and the imaginary part of a complex-valued function is not stated separately.
     checked: 2026-12-25
 
 ex:conjugation-not-holomorphic:
