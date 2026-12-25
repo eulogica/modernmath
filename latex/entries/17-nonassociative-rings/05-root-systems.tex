@@ -68,9 +68,10 @@ $c\in R$ with $c\neq0$, $x'=cx$, and $f'=c^{-1}f$.
 (3) The form $h\mapsto\langle x,h\rangle$ has the value $2$ at $f$. Both sides of the last equation are $\langle y,h\rangle-\langle y,f\rangle\langle x,h\rangle$.
 
 (4) If $s$ preserves $B$, then $-B(y,x)+\langle y,f\rangle B(x,x)=B(s(y),s(x))=B(y,x)$. Conversely, suppose that the equation holds. Then
-\[
-2\bigl(B(s(y),s(z))-B(y,z)\bigr)=-2\langle z,f\rangle B(y,x)-2\langle y,f\rangle B(x,z)+2\langle y,f\rangle\langle z,f\rangle B(x,x)=0,
-\]
+\begin{align*}
+2\bigl(B(s(y),s(z))-B(y,z)\bigr)&=-2\langle z,f\rangle B(y,x)-2\langle y,f\rangle B(x,z)\\
+&\qquad+2\langle y,f\rangle\langle z,f\rangle B(x,x)=0,
+\end{align*}
 because the first two terms on the right are both $-\langle y,f\rangle\langle z,f\rangle B(x,x)$.
 
 (5) Since $\langle x,f\rangle=2\neq0$, every $y\in M$ is the sum of $\frac12\langle y,f\rangle x$ and an element of $\ker f$, and $Rx\cap\ker f=0$. The equation
@@ -457,6 +458,14 @@ and of free modules over $\mathbb{Z}$. The root pairings of Definition~\ref{def:
 
 % formalisation-note
 
-In Mathlib reflections of modules are in \nolinkurl{Mathlib/LinearAlgebra/Reflection.lean}, by Oliver Nash and Deepro Choudhury. Root systems are in the folder
-\nolinkurl{Mathlib/LinearAlgebra/RootSystem}. The basic notion there is the root pairing of Definition~\ref{def:root-pairing}. A root system is a root pairing whose roots span $M$ and whose coroots span $N$, over any commutative ring, and
-integrality is a separate condition. The canonical bilinear form is called the root form.
+The file \nolinkurl{Mathlib/LinearAlgebra/Reflection.lean} of Mathlib treats reflections of modules. It is by Oliver Nash, Deepro Choudhury, Mitchell Lee, and Johan Commelin.
+Lemma~\ref{lem:unique-reflection} is proved there for torsion-free modules over an integral domain of characteristic $0$. Root systems are in the folder
+\nolinkurl{Mathlib/LinearAlgebra/RootSystem}, by Oliver Nash, Scott Carnahan, and Deepro Choudhury. The basic notion there is the root pairing of
+Definition~\ref{def:root-pairing}. A root system is a root pairing over a commutative ring for which the vectors $\alpha_i$ span $M$ and the vectors $\alpha_i^\vee$ span $N$, and
+integrality is a separate condition. The Weyl group is a group of automorphisms of the root pairing, and the canonical bilinear form is called the root form. The root system of
+a Lie algebra with a nondegenerate Killing form is in \nolinkurl{Mathlib/Algebra/Lie/Weights/RootSystem.lean}, by Andrew Yang.
+
+Proposition~\ref{prop:root-system-weyl-group} and part~(2) of Theorem~\ref{thm:two-roots} were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti
+contributors, in the folder \nolinkurl{TauCeti/LinearAlgebra/RootSystem} and in the file \nolinkurl{TauCeti/LinearAlgebra/Reflection.lean}. Root data of the types $A_n$, $B_n$,
+$C_n$, and $D_n$ were not found in Mathlib either. They are in the folder \nolinkurl{SimplyConnectedRootDatum} of Tau Ceti. The angles in part~(3) of Theorem~\ref{thm:two-roots}
+and the root systems $BC_n$ were found in neither of the two libraries.

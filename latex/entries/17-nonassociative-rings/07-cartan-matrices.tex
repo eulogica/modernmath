@@ -32,7 +32,7 @@ Let $\Delta$ be a base of a root system $\Phi$. The \emph{Cartan matrix} of $\Ph
 respect to $\Delta$ has the elements of $\Delta$ as its vertices. Two different vertices $\alpha$ and $\beta$ are joined by $\langle\alpha,\beta^\vee\rangle\langle\beta,\alpha^\vee\rangle$ edges. If this number is greater than $1$, then an arrow on the edges points to $\beta$ in the case $\langle\beta,\alpha^\vee\rangle=-1$, that is, to the shorter of the two roots.
 \end{definition}
 
-The arrow is well defined, because by Theorem~\ref{thm:two-roots} the product of the two integers is $0$, $1$, $2$, or $3$, and because $B_\Phi(\beta,\beta)/B_\Phi(\alpha,\alpha)=\langle\beta,\alpha^\vee\rangle/\langle\alpha,\beta^\vee\rangle$. So the Dynkin diagram and the Cartan matrix determine each other. Some authors use the transposed matrix.
+The arrow is well defined, because by Theorem~\ref{thm:two-roots} the product of the two integers is $0$, $1$, $2$, or $3$, and because $B_\Phi(\beta,\beta)/B_\Phi(\alpha,\alpha)=\langle\beta,\alpha^\vee\rangle/\langle\alpha,\beta^\vee\rangle$. So the Dynkin diagram and the Cartan matrix determine each other. The transposed matrix is also called the Cartan matrix in the literature.
 
 \begin{proposition}[Properties of the Cartan matrix]\label{prop:root-system-cartan-matrix}
 \uses{def:root-system-cartan-matrix, def:quadratic-signature}
@@ -102,8 +102,8 @@ The direct sum is a root system. The coroot of $\alpha\in\Phi_i$ is the form tha
 Let $\Phi$ be a root system in $V$. Consider the graph with the vertex set $\Phi$ in which two different roots $\alpha$ and $\beta$ are joined by an edge if $\langle\alpha,\beta^\vee\rangle\neq0$. Let $\Phi_1,\dots,\Phi_r$ be its connected components, and let $V_i$ be the subspace that is spanned by $\Phi_i$.
 \begin{enumerate}
 \item $V$ is the direct sum of $V_1,\dots,V_r$. Each $\Phi_i$ is an irreducible root system in $V_i$, and $\Phi$ is the direct sum of $\Phi_1,\dots,\Phi_r$. In particular $\Phi$ is irreducible if and only if the graph is connected and not empty.
-\item Let $V$ be the direct sum of subspaces $U_1,\dots,U_k$ with $\Phi\subseteq U_1\cup\dots\cup U_k$. Every $U_j$ is the sum of some of the subspaces $V_i$. So the decomposition into irreducible root systems is unique.
-\item The map $w\mapsto(w|_{V_1},\dots,w|_{V_r})$ is an isomorphism from $W(\Phi)$ to $W(\Phi_1)\times\dots\times W(\Phi_r)$.
+\item Let $V$ be the direct sum of subspaces $U_1,\dots,U_n$ with $\Phi\subseteq U_1\cup\dots\cup U_n$. Every $U_j$ is the sum of some of the subspaces $V_i$. So the decomposition into irreducible root systems is unique.
+\item Restriction to the subspaces, $w\mapsto(w|_{V_1},\dots,w|_{V_r})$, is an isomorphism from $W(\Phi)$ to $W(\Phi_1)\times\dots\times W(\Phi_r)$.
 \item If $\Delta$ is a base of $\Phi$, then $\Delta\cap\Phi_i$ is a base of $\Phi_i$ for every $i$. Conversely, if $\Delta_i$ is a base of $\Phi_i$ for every $i$, then $\Delta_1\cup\dots\cup\Delta_r$ is a base of $\Phi$.
 \end{enumerate}
 \end{theorem}
@@ -116,7 +116,7 @@ spaces $V_{i,\mathbb{Q}}$ is a basis of $V_{\mathbb{Q}}$, and by Theorem~\ref{th
 Let $\alpha,\beta\in\Phi_i$, and let $\gamma=s_\alpha(\beta)$. If $\langle\beta,\alpha^\vee\rangle=0$, then $\gamma=\beta\in\Phi_i$. Otherwise $\langle\gamma,\alpha^\vee\rangle=-\langle\beta,\alpha^\vee\rangle\neq0$, so $\gamma$ is equal to $\alpha$ or joined to it, and $\gamma\in\Phi_i$. So $\Phi_i$ is a root system in $V_i$, and the coroots are the restrictions of the
 coroots for $\Phi$. The coroot of an element of $\Phi_i$ vanishes on $V_j$ for $j\neq i$. So $\Phi$ is the direct sum of the root systems $\Phi_i$. Since $\Phi_i$ is connected, it is not a union of two disjoint non-empty subsets as in Definition~\ref{def:irreducible-root-system}. If $r\geq2$, then $\Phi$ is such a union.
 
-(2) Let $\alpha\in\Phi\cap U_j$ and $\beta\in\Phi\cap U_k$ with $j\neq k$. The root $s_\beta(\alpha)=\alpha-\langle\alpha,\beta^\vee\rangle\beta$ lies in one of the subspaces $U_1,U_2,\dots$, and this is only possible if $\langle\alpha,\beta^\vee\rangle=0$. So every connected component $\Phi_i$ is contained in one of these subspaces. Since $V$ is their direct sum and is spanned by $\Phi$, each $U_j$ is spanned by
+(2) Let $\alpha\in\Phi\cap U_j$ and $\beta\in\Phi\cap U_k$ with $j\neq k$. The root $s_\beta(\alpha)=\alpha-\langle\alpha,\beta^\vee\rangle\beta$ lies in one of the subspaces $U_1,\dots,U_n$, and this is only possible if $\langle\alpha,\beta^\vee\rangle=0$. So every connected component $\Phi_i$ is contained in one of these subspaces. Since $V$ is their direct sum and is spanned by $\Phi$, each $U_j$ is spanned by
 $\Phi\cap U_j$, and hence it is the sum of the subspaces $V_i$ with $\Phi_i\subseteq U_j$.
 
 (3) Let $\alpha\in\Phi_i$. The reflection $s_\alpha$ is the identity on $V_j$ for $j\neq i$, and its restriction to $V_i$ is the reflection of $\alpha$ for $\Phi_i$. So the map is defined, its image contains the generators of the product, and it is injective because $V$ is the sum of the subspaces $V_i$.
@@ -242,4 +242,11 @@ The proof of Theorem~\ref{thm:cartan-matrix-determines-root-system} is that of S
 
 % formalisation-note
 
-In Mathlib the Cartan matrix of a base is defined in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean}, and irreducible root pairings in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/Irreducible.lean}, both by Oliver Nash.
+In Mathlib the Cartan matrix of a base and Theorem~\ref{thm:cartan-matrix-determines-root-system}(1) are in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean},
+irreducible root pairings are in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/Irreducible.lean}, and the lengths of roots are in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean},
+all by Oliver Nash. There a root pairing is irreducible if no submodule of $M$ or of $N$ except $0$ and the whole module is mapped to itself by all reflections. The matrices of
+Example~\ref{ex:classical-cartan-matrices} are in \nolinkurl{Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean}, by Oliver Nash and Jonathan Reich.
+
+The automorphism group as a semidirect product, the decomposition into irreducible root systems, and the uniqueness of the invariant form were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti contributors, in the files \nolinkurl{Weyl/BasedAut.lean}, \nolinkurl{Component/Basic.lean}, \nolinkurl{Component/Pairing.lean}, and
+\nolinkurl{InvariantForm/UniqueScale.lean} of the folder \nolinkurl{TauCeti/LinearAlgebra/RootSystem}. The classification of the Cartan matrices is in the folder \nolinkurl{FiniteType} there.
+Part~(2) of Theorem~\ref{thm:root-lengths} was found in Tau Ceti only for the root systems whose roots all have the same length.

@@ -39,7 +39,7 @@ indivisible if $\frac12\alpha$ is not a root.
 A \emph{base} of a root system $\Phi$ in $V$ is a subset $\Delta$ of $\Phi$ that is a basis of $V$ and has the following property: every root is a linear combination
 $\sum_{\alpha\in\Delta}m_\alpha\alpha$ with integers $m_\alpha$ that are all $\geq0$ or all $\leq0$. The elements of $\Delta$ are the \emph{simple roots}, and their reflections are the
 \emph{simple reflections}. A root is \emph{positive} if its coefficients are $\geq0$, and \emph{negative} if they are $\leq0$. The set of positive roots is denoted by $\Phi^+$. The \emph{height} of the root
-$\sum_{\alpha\in\Delta}m_\alpha\alpha$ is the integer $\operatorname{ht}(\beta)=\sum_{\alpha\in\Delta}m_\alpha$.
+$\beta=\sum_{\alpha\in\Delta}m_\alpha\alpha$ is the integer $\operatorname{ht}(\beta)=\sum_{\alpha\in\Delta}m_\alpha$.
 \end{definition}
 
 Since $0$ is not a root, $\Phi$ is the disjoint union of $\Phi^+$ and $-\Phi^+$. If $\Delta$ is a base and $g$ is an automorphism of $\Phi$, then $g(\Delta)$ is a base, and its positive
@@ -330,4 +330,13 @@ the finite groups with a presentation as in Theorem~\ref{thm:weyl-group-coxeter}
 
 % formalisation-note
 
-In Mathlib bases are defined and studied in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/Base.lean}, and their existence is proved in \nolinkurl{Mathlib/LinearAlgebra/RootSystem/BaseExists.lean}, both by Oliver Nash.
+In Mathlib bases are treated in the files \nolinkurl{Base.lean} and \nolinkurl{BaseExists.lean} of the folder \nolinkurl{Mathlib/LinearAlgebra/RootSystem}, both by Oliver Nash.
+A base is there a set of indices such that the roots and also the coroots of the set have the
+property in Definition~\ref{def:root-system-base}, and Proposition~\ref{prop:dual-base} is part of the proof that bases exist. So in Mathlib a root system has a base only
+if it is reduced.
+
+The following results were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti contributors, in the folder
+\nolinkurl{TauCeti/LinearAlgebra/RootSystem}: the indivisible roots in \nolinkurl{Indivisible.lean}, the formula for the length in the folder \nolinkurl{Inversions}, the simple
+transitivity on the bases in \nolinkurl{Weyl/Bases.lean}, the longest element in \nolinkurl{LongestElement.lean}, the Coxeter presentation in
+\nolinkurl{Coxeter/Presentation.lean}, and dominant vectors in \nolinkurl{FundamentalDomain.lean}. Part~(2) of Theorem~\ref{thm:dominant-vectors} was found there only for
+vectors $x$ for which the numbers $\langle x,\alpha^\vee\rangle$ are integers. The symmetric group as a Coxeter group is in \nolinkurl{TauCeti/GroupTheory/Perm/Coxeter.lean}.
