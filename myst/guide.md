@@ -166,11 +166,12 @@ sums of squares. Further pages treat sums of sets of numbers, with the Cauchy–
 and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density of a set of natural numbers,
 Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
 theorem and Behrend's construction. It also treats sets with few sums or products in groups:
-the Plünnecke–Ruzsa inequality, approximate groups, the additive energy, subset sums and
-dissociated sets, and sets of very small doubling. From the theory of discontinuous groups the
-area treats the Bianchi groups, which are given by matrices over the ring of integers of an
-imaginary quadratic field and act on hyperbolic three-space. Its introduction also lists the
-folders and files of Mathlib on the subjects of the area.
+the Plünnecke–Ruzsa inequality, approximate groups, the additive energy, and sets of very small
+doubling. Another page treats subset sums and dissociated sets, the sets whose subset sums are
+all different. From the theory of discontinuous groups the area treats the Bianchi groups,
+which are given by matrices over the ring of integers of an imaginary quadratic field and act
+on hyperbolic three-space. Its introduction also lists the folders and files of Mathlib on the
+subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats the extensions
 of a field, with splitting fields, separable extensions, and the Galois correspondence;
@@ -225,16 +226,17 @@ It also treats chain complexes and their homology, with projective resolutions.
 
 [Group theory and generalizations](#sec-about-group-theory) treats
 group actions, with the orbit–stabiliser theorem and the class equation; primitive permutation
-groups, with the simplicity of the alternating groups; Sylow's theorems on finite groups; and
-solvable and nilpotent groups, with the Jordan–Hölder theorem. It treats automorphism groups of
-countable structures, profinite groups, groups acting on trees, and one-sided orders on groups:
-the criteria for their existence, their realisation by actions on the real line, Conradian
-orders, and spaces of orders. Further pages treat generators and relations, with Schreier's
-lemma and finitely presented groups, small cancellation, quasi-isometries, hyperbolic and
-acylindrically hyperbolic groups, Cayley graphs with their word metrics, and the growth of
-groups. The area treats the homology and cohomology of groups, with bounded cohomology,
-$\ell^1$-homology, and quasimorphisms. It also measures the classification of finitely
-generated groups and of countable abelian groups by Borel reducibility.
+groups, with the simplicity of the alternating groups of degree at least $5$; Sylow's theorems
+on finite groups; and solvable and nilpotent groups, with the Jordan–Hölder theorem. It treats
+automorphism groups of countable structures, profinite groups, groups acting on trees, and
+one-sided orders on groups: the criteria for their existence, their realisation by actions on
+the real line, Conradian orders, and spaces of orders. Further pages treat generators and
+relations, with Schreier's lemma and finitely presented groups; small cancellation;
+quasi-isometries; hyperbolic and acylindrically hyperbolic groups; Cayley graphs, with their
+word metrics; and the growth of groups. The area treats the homology and cohomology of groups,
+with bounded cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the
+classification of finitely generated groups and of countable abelian groups by Borel
+reducibility.
 
 [Topological groups, Lie groups](#sec-about-topological-groups) studies groups
 with a topology in which their operations are continuous. It treats
@@ -265,10 +267,11 @@ subjects of the area.
 
 [Measure and integration](#sec-about-measure-and-integration) treats
 $\sigma$-algebras and measures, with products and other constructions of measurable spaces; the
-extension of a measure from a semiring of sets to the $\sigma$-algebra that it generates, and
-its uniqueness; and Lebesgue measure on the line. It also treats finitely additive contents and
-their countable additivity; null sets and the metric space of measurable sets; images,
-restrictions, and sums of measures; and $\sigma$-finite measures and atoms.
+extension of a measure from a semiring of sets to the $\sigma$-algebra that the semiring
+generates, and the question when this extension is unique; and Lebesgue measure on the line. It
+also treats contents, which are finitely additive, and the conditions under which they are
+countably additive; null sets and the metric space of measurable sets; images, restrictions,
+and sums of measures; and $\sigma$-finite measures and atoms.
 
 [Functions of a complex variable](#sec-about-complex-variable) treats holomorphic functions,
 with the Cauchy–Riemann equations and power series; Cauchy's integral theorem and integral
@@ -277,8 +280,8 @@ singularities; the maximum modulus principle, with the identity theorem and the 
 theorem; the Phragmén–Lindelöf principle, with the three lines theorem; and the Schwarz lemma
 and the Schwarz–Pick lemma for holomorphic maps of the unit disc. It treats Fuchsian groups,
 the discrete groups of isometries of the hyperbolic plane that preserve the orientation, with
-their cusps, Jørgensen's inequality, their limit sets, and the compact Riemann surfaces that
-they define; and Kleinian groups, the discrete subgroups of $\operatorname{PSL}_2(\mathbb{C})$,
+their cusps, Jørgensen's inequality, their limit sets, and the Riemann surfaces that they
+define; and Kleinian groups, the discrete subgroups of $\operatorname{PSL}_2(\mathbb{C})$,
 which act on hyperbolic three-space, with their fundamental domains and their covolume. It also
 measures the classification of Riemann surfaces by Borel reducibility: conformal equivalence of
 Riemann surfaces is Borel bireducible with the universal countable Borel equivalence relation.
@@ -287,15 +290,15 @@ Riemann surfaces is Borel bireducible with the universal countable Borel equival
 mean value property, the Poisson integral, Newtonian potentials and Green functions, and
 Perron's method for the Dirichlet problem.
 
-[Partial differential equations](#sec-about-partial-differential-equations) treats the Dirichlet problem for elliptic
-equations: uniformly elliptic operators in divergence form, weak solutions in Sobolev spaces
-and their relation to classical solutions, their existence and uniqueness, and Dirichlet's
-principle; the regularity of weak solutions in the interior and up to the boundary; the Neumann
-problem, mixed boundary conditions, and the Fredholm alternative; maximum principles, for
-classical and for weak solutions; the Hölder continuity of weak solutions and of their
-gradients, with Harnack's inequality; and Schauder estimates, with the solution of the
-Dirichlet problem in Hölder spaces. Its introduction also lists the folders and files of
-Mathlib on the subjects of the area.
+[Partial differential equations](#sec-about-partial-differential-equations) treats elliptic
+equations of second order: the Dirichlet problem for uniformly elliptic operators in divergence
+form, with weak solutions in Sobolev spaces and their relation to classical solutions, their
+existence and uniqueness, and Dirichlet's principle; the regularity of weak solutions in the
+interior and up to the boundary; the Neumann problem, mixed boundary conditions, and the
+Fredholm alternative; maximum principles, for classical, strong, and weak solutions; the Hölder
+continuity of weak solutions and of their gradients, with Harnack's inequality; and Schauder
+estimates, with the solution of the Dirichlet problem in Hölder spaces. Its introduction also
+lists the folders and files of Mathlib on the subjects of the area.
 
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) holds the
 pages on the classification of measure-preserving actions, and on topological
@@ -368,8 +371,9 @@ lists the folders and files of Mathlib on the subjects of the area.
 its isometries, its lines, its triangles, and its convex polygons, in the models of the upper
 half-plane and of the disc, and hyperbolic space of any dimension. It also treats the
 fundamental domains of Fuchsian groups: their Dirichlet domains, and Poincaré's polygon
-theorem, which says when a convex polygon with a pairing of its sides is a fundamental domain
-of the group that the pairing generates, and gives a presentation of this group.
+theorem, which says when a convex polygon whose sides are paired by isometries is a fundamental
+domain of the group that these isometries generate, and then gives a presentation of this
+group.
 
 [Differential geometry](#sec-about-differential-geometry) treats Riemannian metrics
 on open subsets of Euclidean space, with their distances, their Levi-Civita connections,
@@ -384,12 +388,13 @@ Borel reducibility, and Baire category and automatic continuity for Polish
 groups.
 
 [Algebraic topology](#sec-about-algebraic-topology) treats the Borsuk–Ulam theorem and its
-version for free actions of finite groups, singular homology and cohomology, bounded cohomology
-and $\ell^1$-homology of spaces, equivariant CW complexes, infinite loop spaces and their maps
-to finite complexes, homotopy equivalences and contractible spaces, homotopy groups, with the
-contractibility of the unitary group of a Hilbert space, the fundamental groupoid, simply
-connected spaces, loop spaces, H-spaces, the fundamental group of the circle with winding
-numbers, fibre bundles, and vector bundles.
+version for free actions of finite groups; singular homology and cohomology; bounded cohomology
+and $\ell^1$-homology of spaces; equivariant CW complexes; infinite loop spaces and their maps
+to finite complexes; homotopy equivalences and contractible spaces; homotopy groups and CW
+complexes, with the contractibility of the unitary group of an infinite-dimensional separable
+Hilbert space; the fundamental groupoid; the fundamental group, with simply connected spaces;
+loop spaces and H-spaces; the fundamental group of the circle, with winding numbers; fibre
+bundles; and vector bundles.
 
 [Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering
