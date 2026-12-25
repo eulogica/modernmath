@@ -138,11 +138,11 @@ The case $n=0$ is the definition of $d$. Suppose the estimate holds for some $n$
 $$
 \bigl\|f\bigl(\tau,\gamma(\tau)\bigr)-f\bigl(\tau,\delta(\tau)\bigr)\bigr\|\le K\frac{\bigl(K\,|\tau-t_0|\bigr)^n}{n!}\,d(\alpha,\beta).
 $$
-Separately, for every integer $m\ge1$ the map $u\mapsto(u-t_0)^m$ has derivative $m(u-t_0)^{m-1}$. For $m=1$ the difference quotient is $1$. If the derivative of $u\mapsto(u-t_0)^{n+1}$ is $(n+1)(u-t_0)^n$, then
+The map $u\mapsto(u-t_0)^m$ has derivative $m(u-t_0)^{m-1}$ for every integer $m\ge1$. For $m=1$ the difference quotient is $1$. If the derivative of $u\mapsto(u-t_0)^m$ is $m(u-t_0)^{m-1}$, then
 $$
-\frac{(u+h-t_0)^{n+2}-(u-t_0)^{n+2}}{h}=(u+h-t_0)\frac{(u+h-t_0)^{n+1}-(u-t_0)^{n+1}}{h}+(u-t_0)^{n+1}
+\frac{(u+h-t_0)^{m+1}-(u-t_0)^{m+1}}{h}=(u+h-t_0)\frac{(u+h-t_0)^m-(u-t_0)^m}{h}+(u-t_0)^m
 $$
-tends to $(u-t_0)\cdot(n+1)(u-t_0)^n+(u-t_0)^{n+1}=(n+2)(u-t_0)^{n+1}$. Consequently $p(u)=(u-t_0)^{n+1}/(n+1)$ has derivative $(u-t_0)^n$.
+tends to $(u-t_0)\cdot m(u-t_0)^{m-1}+(u-t_0)^m=(m+1)(u-t_0)^m$. By induction the derivative formula holds for every $m\ge1$. Consequently $p(u)=(u-t_0)^{n+1}/(n+1)$ has derivative $(u-t_0)^n$.
 
 If $t\ge t_0$, Lemma {prf:ref}`lem-continuous-curves`(2) yields
 $$
@@ -150,11 +150,7 @@ $$
 $$
 Let $F(u)=\int_{t_0}^u(\tau-t_0)^n\,d\tau$ on $[t_0,t_{\max}]$, and let $H=p-F$. Then $H(t_0)=0$. The derivative of $F$ within $[t_0,t_{\max}]$ is $(u-t_0)^n$, so the right derivative of $H$ is $0$ on $[t_0,t_{\max})$. Lemma {prf:ref}`lem-right-derivative-sign`, applied to $H$ and to $-H$, gives $H=0$. The integral is therefore $(t-t_0)^{n+1}/(n+1)$, and the right-hand side equals $\bigl(K(t-t_0)\bigr)^{n+1}/(n+1)!$ times $d(\alpha,\beta)$.
 
-If $t<t_0$, the norm of the integral from $t_0$ to $t$ equals the norm of the integral from $t$ to $t_0$. The function $q(u)=(t_0-u)^{n+1}/(n+1)$ has derivative $-(t_0-u)^n$. Indeed, with $v=t_0-u$ and $k=-h$,
-$$
-\frac{(t_0-(u+h))^{n+1}-(t_0-u)^{n+1}}{h}=-\frac{(v+k)^{n+1}-v^{n+1}}{k},
-$$
-which tends to $-(n+1)v^n$ as $h\to0$; dividing by $n+1$ gives the derivative of $q$. On $[t_{\min},t_0]$, the difference between $q$ and $u\mapsto\int_u^{t_0}(t_0-\tau)^n\,d\tau$ vanishes at $t_0$ and has right derivative $0$. Lemma {prf:ref}`lem-right-derivative-sign`, applied to that difference and to its negative, shows that the difference is identically zero. Hence
+If $t<t_0$, the norm of the integral from $t_0$ to $t$ equals the norm of the integral from $t$ to $t_0$. Since $(t_0-u)^{n+1}=(-1)^{n+1}(u-t_0)^{n+1}$, the power rule gives that $u\mapsto(t_0-u)^{n+1}$ has derivative $(n+1)(-1)^{n+1}(u-t_0)^n=-(n+1)(t_0-u)^n$. Thus $q(u)=(t_0-u)^{n+1}/(n+1)$ has derivative $-(t_0-u)^n$. By Lemma {prf:ref}`lem-continuous-curves`(2), the map $u\mapsto\int_u^{t_0}(t_0-\tau)^n\,d\tau$ is the negative of $u\mapsto\int_{t_0}^u(t_0-\tau)^n\,d\tau$, so it has the same derivative within $[t_{\min},t_0]$. Their difference $H$ therefore has right derivative $0$ at every point of $[t_{\min},t_0)$, and $H(t_0)=0$. Lemma {prf:ref}`lem-right-derivative-sign`, applied to $H$ and to $-H$ on the interval $[t_{\min},t_0]$, shows that $H$ is constant. The value at $t_0$ forces the constant to be $0$. Hence
 $$
 \int_t^{t_0}(t_0-\tau)^n\,d\tau=\frac{(t_0-t)^{n+1}}{n+1},
 $$
