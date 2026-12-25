@@ -276,12 +276,12 @@ De la Vallée Poussin gave in 1896 a proof of $L(1,\chi)\neq0$ for real characte
 of functions of a complex variable. A somewhat different proof on similar lines is due to Landau,
 in 1905, and there is an elementary proof by Mertens (Chapter 4, pp. 32–34 of
 {cite}`Davenport1980`). Like the proof given here, the one of de la Vallée Poussin uses a
-Dirichlet series with nonnegative coefficients. The numbers $r(n)$ of
-{prf:ref}`lem-real-character-divisor-sums` are used for the same purpose, in an elementary proof,
-in the book of Iwaniec and Kowalski (Section 2.3, p. 37 of {cite}`IwaniecKowalski2004`). Serre's
-book applies Landau's theorem to the product of all $L$-functions modulo $N$, and it deduces the
-density of the prime numbers in a residue class (Chapter VI, Sections 3.4 and 4 of
-{cite}`Serre1973`).
+Dirichlet series with nonnegative coefficients. In the book of Iwaniec and Kowalski the numbers
+$r(n)$ of {prf:ref}`lem-real-character-divisor-sums` are used in a proof of $L(1,\chi)\neq0$ for
+real characters that compares two estimates of a finite sum and needs no functions of a complex
+variable (Section 2.3, p. 37 of {cite}`IwaniecKowalski2004`). Serre's book applies Landau's
+theorem to the product of all $L$-functions modulo $N$, and it deduces the density of the prime
+numbers in a residue class (Chapter VI, Sections 3.4 and 4 of {cite}`Serre1973`).
 
 Hadamard and de la Vallée Poussin proved independently in 1896 that $\zeta$ has no zeros on the
 line $\operatorname{Re}s=1$. Hadamard's paper also proves this for the series of Dirichlet modulo
