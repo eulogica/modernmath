@@ -162,17 +162,32 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    Put it in `references/shared.bib` when pages of several of the former parts
    cite it, and otherwise in the `.bib` file of the former part whose pages cite
    it (a new subject: `references/shared.bib`); a key is defined in one file only.
-   A work counts as **readable** if its full text can be read through the Zotero
-   connector, or by anyone in a stable public repository, such as the Internet
-   Archive, Numdam, or the archive of a university or an academy. For a text read
-   online, its Zotero record links to the copy, and the page cites the exact place.
-   Unauthorised copies, previews, and works that can only be borrowed do not count.
-   A work a page needs but whose full text is not readable (no such copy online, and
-   in Zotero no file, or only a DjVu file, a PDF that Zotero has not indexed, or an
-   incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
-   missing sources (biblatex, with its status in `keywords` and the Zotero
-   records in `annotation`; see the header of the file). Nothing cites its
-   keys. Remove an entry as soon as its full text is readable.
+   Look for the **full text** of a work in these places, in this order, and stop at
+   the first that has it:
+   * **Zotero**, through the Zotero connector;
+   * **public repositories online** that are stable and open to anyone, such as arXiv,
+     the Internet Archive, Numdam, or the archive of a university or an academy. The
+     Zotero record of the work links to the copy;
+   * **the licensed access of the University of Bologna**, with the university account
+     of Martino Lupini: AlmaStart (<https://almastart.unibo.it>) for books and the
+     holdings of journals, and MathSciNet, whose record of a work links to the
+     publisher's copy. Work in a browser where that account is signed in. If a page
+     asks for a sign-in, or checks that you are not a robot, leave it to Martino Lupini:
+     never type, ask for, or store the password or a code. Download only the works that
+     a page needs, one at a time, as the licence allows, and attach each to its Zotero
+     record. Keep links that pass through the university's proxy out of the repository.
+
+   A work counts as **readable** if its full text can be read in one of these places;
+   the page cites the exact place in the version that was read. Unauthorised copies,
+   previews, and works that can only be borrowed do not count.
+   A work a page needs but whose full text is not readable (no such copy online or
+   through the university, and in Zotero no file, or only a DjVu file, a PDF that Zotero
+   has not indexed, or an incomplete scan) goes in `ledger/modernmath.bib`, the single
+   ledger of missing sources (biblatex, with its status in `keywords` and the Zotero
+   records in `annotation`; see the header of the file). If one of the three places
+   could not be tried, for instance because nobody was there to sign in, the
+   `annotation` says which. Nothing cites its keys. Remove an entry as soon as its full
+   text is readable.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
