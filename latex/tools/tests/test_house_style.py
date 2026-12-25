@@ -125,11 +125,13 @@ class HouseStyleTest(unittest.TestCase):
         people = house_style.Names(NAMES)
         for text in ("Kechris proved this.", "This is due to Glimm.", "by a theorem of Becker and Kechris, it",
                      "in Gao's proof of it", "the test of \\L{}o\\'s and Vaught, a", "following Kechris (1995), we",
+                     "a result of Glimm – it is new",
                      "Glimm's theorem, which Effros extended", "a result of Becker–Kechris."):
             self.assertEqual(len(list(people.credits(house_style.words_of(text)))), 1, text)
         for text in ("a Borel set", "the Becker--Kechris theorem", "the Becker–Kechris theorem and", "Vaught's conjecture", "it is Hausdorff.",
                      "Hausdorff and regular", "the \\L{}o\\'s--Vaught test", "a Borel $\\sigma$-algebra",
-                     "\\label{thm:kechris} \\uses{thm:Kechris}", "Effros Borel spaces"):
+                     "\\label{thm:kechris} \\uses{thm:Kechris}", "Effros Borel spaces",
+                     "the Glimm–Bonnet formula for", "the Glimm--Bonnet formula for"):
             self.assertEqual(list(people.credits(house_style.words_of(text))), [], text)
 
     def test_a_list_of_surnames_has_the_serial_comma(self):
