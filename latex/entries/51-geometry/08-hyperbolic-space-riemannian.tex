@@ -105,6 +105,7 @@ Theorem~\ref{thm:hyperbolic-riemannian-distance}.
 
 \begin{proposition}[Levi-Civita connection of the hyperbolic metric]\label{prop:hyperbolic-levi-civita-connection}
 \uses{def:hyperbolic-metric, def:levi-civita-connection, thm:levi-civita-connection}
+\source{\cite[Chapter~8, Section~3, pp.~160--162]{DoCarmo1992}}
 The Levi-Civita connection of the hyperbolic metric on $\mathbb{H}^n$ is given, for vector fields $X$ and $Y$ on $\mathbb{H}^n$, at points of height $t$ by
 \[
 \nabla_XY=\partial_XY+\frac1t\bigl((X\cdot Y)\,e_n-(X\cdot e_n)\,Y-(Y\cdot e_n)\,X\bigr).
@@ -120,7 +121,7 @@ Proposition~\ref{prop:conformal-levi-civita-connection}.
 \begin{theorem}[Curvature of hyperbolic space]\label{thm:hyperbolic-space-curvature}
 \uses{def:hyperbolic-metric, def:riemann-curvature-tensor, prop:curvature-tensor-symmetries, def:sectional-curvature, def:ricci-curvature}
 \origin{\cite[Part~II, Section~4]{Riemann1868}; \cite[pp.~360--362]{Beltrami1869}}
-\source{\cite[Section~4.3.3.2]{Petersen2016}; \cite[Section~36.1.2]{Voight2021}}
+\source{\cite[Section~4.3.3.2]{Petersen2016}; \cite[Section~36.1.2]{Voight2021}; \cite[Chapter~8, Section~3, pp.~160--162]{DoCarmo1992}}
 Let $g$ be the hyperbolic metric on $\mathbb{H}^n$. Its curvature tensor is given by
 \[
 R_p(u,v)w=-\bigl(g_p(v,w)\,u-g_p(u,w)\,v\bigr)\qquad(p\in\mathbb{H}^n,\ u,v,w\in\mathbb{R}^n).
@@ -198,6 +199,11 @@ The page follows the book of Bridson and Haefliger, who show that the distance o
 metrics of the two models \cite[Sections~I.6.17 and~I.6.18]{BridsonHaefliger1999}. The metrics, with the other models, are in the
 survey of Cannon, Floyd, Kenyon, and Parry \cite[Section~7]{CannonFloydKenyonParry1997}, and Petersen compares the half-space and the ball
 \cite[Section~4.3.3.2]{Petersen2016}. Voight gives the volume and the curvature in dimension $3$ \cite[Section~36.1]{Voight2021}.
+
+Do Carmo computes the Christoffel symbols and the sectional curvature of the half-space in every dimension \cite[Chapter~8, Section~3]{DoCarmo1992}. The ball model of
+that book has radius $2$, so that its metric is the one of Riemann for $\alpha=-1$, and an explicit map shows that it is isometric to the half-space
+\cite[Chapter~8, Section~5, p.~177]{DoCarmo1992}. Do Carmo remarks that Riemann gave the formula for the line element without proof, and leaves its proof as an exercise
+\cite[Chapter~4, p.~88, and Chapter~8, Exercise~1]{DoCarmo1992}.
 
 % formalisation-note
 
