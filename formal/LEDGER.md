@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9970 | 742 | 0 | 10712 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9970 | 743 | 0 | 10713 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -10175,6 +10175,7 @@ group.
 | `IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 66 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 91 | `thm:first-variation` | Tau Ceti |  |
 | `LieAlgebra.IsSemisimple.isInternal_atoms` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Submodule/Decomposition.lean`, line 87 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
+| `LieAlgebra.SpecialLinear.killingForm_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `LieAlgebra.hasTrivialRadical_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/BaseChange/Radical.lean`, line 292 | `cor:semisimple-quotient` | Tau Ceti |  |
 | `LieAlgebra.hasTrivialRadical_quotient_radical` | Tau Ceti | instance | `TauCeti/Algebra/Lie/Solvable/Basic.lean`, line 315 | `cor:semisimple-quotient`, `prop:lie-radical` | Tau Ceti |  |
 | `LieAlgebra.radical_baseChange` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/BaseChange/Radical.lean`, line 309 | `cor:semisimple-quotient` | Tau Ceti |  |

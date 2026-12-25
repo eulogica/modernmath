@@ -603,6 +603,14 @@
    "start": 85,
    "kind": "theorem"
   },
+  "LieAlgebra.SpecialLinear.killingForm_apply": {
+   "file": "TauCeti/Algebra/Lie/SpecialLinear/Killing.lean",
+   "module": "TauCeti.Algebra.Lie.SpecialLinear.Killing",
+   "line": 54,
+   "end": 89,
+   "start": 52,
+   "kind": "theorem"
+  },
   "LieAlgebra.hasTrivialRadical_baseChange_iff": {
    "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",
    "module": "TauCeti.Algebra.Lie.BaseChange.Radical",

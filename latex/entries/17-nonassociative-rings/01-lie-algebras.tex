@@ -217,7 +217,7 @@ It is an abelian ideal of $L$, and $L$ is abelian if and only if $Z(L)=L$.
 \end{definition}
 
 \begin{proposition}[Adjoint representation]\label{prop:adjoint-representation}
-\uses{prop:lie-representation, def:lie-center}
+\uses{prop:lie-representation, def:lie-center, prop:lie-quotient}
 \source{\cite[Chapter~I, \S~1, no.~2, Definition~2 and Proposition~1]{BourbakiLie1}; \cite[Chapter~I, \S~3, no.~1]{BourbakiLie1};
 \cite[pp.~116--117]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra over $R$. For $x\in L$ let $\operatorname{ad}x\colon L\to L$ be the map $y\mapsto[x,y]$.
@@ -239,7 +239,7 @@ Proposition~\ref{prop:lie-quotient}(2).
 \end{proof}
 
 \begin{proposition}[Brackets of ideals]\label{prop:lie-ideal-bracket}
-\uses{prop:adjoint-representation}
+\uses{prop:adjoint-representation, prop:lie-quotient}
 \source{\cite[Chapter~I, \S~1, no.~4]{BourbakiLie1}; \cite[Chapter~I, \S~1, no.~5, Proposition~4 and Corollary]{BourbakiLie1}}
 Let $M$ be a module over a Lie algebra $L$. For an ideal $I$ of $L$ and an $L$-submodule $N$ of $M$ let $IN$ be the $R$-submodule of $M$
 spanned by all $xn$ with $x\in I$ and $n\in N$. If $M=L$, then $N$ is an ideal of $L$, and we write $[I,N]$ for $IN$. The ideal $[L,L]$ is called the
@@ -356,9 +356,9 @@ centre as the kernel of the adjoint representation, which it calls the regular r
 
 In Mathlib the definitions and results of this page are in the folder \nolinkurl{Mathlib/Algebra/Lie}. The files on Lie algebras,
 modules, ideals, quotients, direct sums, and extension of scalars are by Oliver Nash, and the files on derivations are by Frédéric Marbach.
-The vector product is in \nolinkurl{Mathlib/LinearAlgebra/CrossProduct.lean} by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras of a quotient with those that contain the kernel is not stated there.
+The vector product is in \nolinkurl{Mathlib/LinearAlgebra/CrossProduct.lean} by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras of a quotient with those that contain the kernel was not found there.
 
-Some results that are not in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors: the homomorphism
+Some results that were not found in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors: the homomorphism
 induced on a quotient in \nolinkurl{Quotient.lean}, the product rule for commutators in \nolinkurl{Derivation/Basic.lean}, the ideal $\mathfrak{sl}_n(R)$ and
 the triangular matrices in the folder \nolinkurl{GeneralLinear}, the basis of $\mathfrak{sl}_2(R)$ in \nolinkurl{Sl2/Basic.lean}, and the isomorphism of $R^3$
 with $\mathfrak{so}_3(R)$, for rings without zero divisors in which $2\neq0$, in \nolinkurl{Orthogonal/CrossProduct.lean}.

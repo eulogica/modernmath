@@ -37,7 +37,7 @@ is solvable.
 \end{definition}
 
 \begin{proposition}[Permanence of solvability]\label{prop:lie-solvable-permanence}
-\uses{def:lie-derived-series, prop:lie-base-change}
+\uses{def:lie-derived-series, prop:lie-quotient, prop:lie-base-change}
 \source{\cite[Chapter~I, \S~5, no.~1, Proposition~1]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~2 and no.~6]{BourbakiLie1};
 \cite[Chapter~I, \S~1, no.~9]{BourbakiLie1}}
 Let $L$ be a Lie algebra over $R$.
@@ -70,7 +70,7 @@ The \emph{radical} $\operatorname{rad}L$ of a Lie algebra $L$ over $R$ is the su
 \end{definition}
 
 \begin{proposition}[The radical is the largest solvable ideal]\label{prop:lie-radical}
-\uses{def:lie-radical, def:chain-conditions}
+\uses{def:lie-radical, prop:lie-quotient, def:chain-conditions}
 \source{\cite[Chapter~I, \S~5, no.~2, Proposition~3]{BourbakiLie1}}
 Let $L$ be a Lie algebra over $R$ that is noetherian as an $R$-module, for example a Lie algebra of finite dimension over a field.
 \begin{enumerate}
@@ -101,7 +101,7 @@ $C^{k+1}(L)=[L,C^k(L)]$. The Lie algebra $L$ is \emph{nilpotent} if $C^k(L)=0$ f
 \end{definition}
 
 \begin{proposition}[Properties of nilpotent modules and Lie algebras]\label{prop:lie-nilpotent}
-\uses{def:lie-lower-central-series, def:lie-derived-series, def:lie-center}
+\uses{def:lie-lower-central-series, def:lie-derived-series, def:lie-center, prop:lie-quotient}
 \source{\cite[Chapter~I, \S~4, no.~1, Propositions~1 and~2 and Corollary~1]{BourbakiLie1}; \cite[Chapter~I, \S~1, no.~5]{BourbakiLie1}}
 Let $L$ be a Lie algebra over $R$, and let $M$ be an $L$-module.
 \begin{enumerate}
@@ -127,7 +127,7 @@ $f(C^k(L))=C^k(f(L))$. This is (5). Finally $L^{(k)}\subseteq C^k(L)$ implies th
 \end{proof}
 
 \begin{example}[Triangular matrices]\label{ex:triangular-lie-algebras}
-\uses{ex:linear-lie-algebras, prop:lie-nilpotent, prop:lie-solvable-permanence}
+\uses{ex:linear-lie-algebras, prop:lie-quotient, prop:lie-nilpotent, prop:lie-solvable-permanence}
 \source{\cite[Chapter~I, \S~4, no.~2, Example]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~1, Examples~I and~II]{BourbakiLie1};
 \cite[p.~123]{Kaplansky1963Lie}}
 Let $R\neq0$ and $n\geq1$. For $r\geq0$ let $N_r$ be the module of all $n\times n$ matrices over $R$ whose entry in row $i$ and column $j$ is $0$ if $j-i<r$. It has the basis
@@ -324,7 +324,7 @@ Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic 
 \end{corollary}
 
 \begin{proof}
-\uses{prop:lie-solvable-permanence, prop:lie-nilpotent, cor:lie-flag, cor:engel-ad, prop:lie-base-change, prop:lie-ideal-bracket}
+\uses{prop:lie-solvable-permanence, prop:lie-nilpotent, cor:lie-flag, cor:engel-ad, prop:lie-quotient, prop:lie-base-change, prop:lie-ideal-bracket}
 Let $[L,L]$ be nilpotent. Then $[L,L]$ is solvable by Proposition~\ref{prop:lie-nilpotent}(6), and $L/[L,L]$ is abelian, so $L$ is solvable by
 Proposition~\ref{prop:lie-solvable-permanence}(2). Conversely let $L$ be solvable, and let $\overline K$ be an algebraic closure of $K$. Then
 $L'=\overline K\otimes_KL$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(5). By Corollary~\ref{cor:lie-flag}(3) for the adjoint module of $L'$, every element
@@ -333,7 +333,7 @@ $\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By Coro
 \end{proof}
 
 \begin{example}[Lie's theorem in positive characteristic]\label{ex:lie-characteristic-p}
-\uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-nilpotent, prop:lie-solvable-permanence}
+\uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-quotient, prop:lie-nilpotent, prop:lie-solvable-permanence}
 \source{\cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}; \cite[Chapter~I, \S~5, Exercise~15]{BourbakiLie1} (for $p=2$)}
 The proofs of Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, and Corollary~\ref{cor:lie-flag} also apply in characteristic $p>\dim V$. This bound cannot be
 improved. Let $K$ be a field of characteristic $p>0$, and let $V=K[t]/(t^p)$, a vector space of dimension $p$. The derivative of
@@ -371,9 +371,9 @@ in part~(3) of the example is in another exercise for $p=2$, where $L$ is the Li
 In Mathlib solvable Lie algebras and the radical are treated in \nolinkurl{Mathlib/Algebra/Lie/Solvable.lean}, nilpotent modules in
 \nolinkurl{Mathlib/Algebra/Lie/Nilpotent.lean}, and Engel's theorem, for noetherian modules as in Theorem~\ref{thm:engel}, in \nolinkurl{Mathlib/Algebra/Lie/Engel.lean},
 all by Oliver Nash. Lie's theorem is in \nolinkurl{Mathlib/Algebra/Lie/LieTheorem.lean} by Lucas Whitfield and Johan Commelin. The triangular forms in
-Corollary~\ref{cor:engel-flag} and Corollary~\ref{cor:lie-flag} are not stated there.
+Corollary~\ref{cor:engel-flag} and Corollary~\ref{cor:lie-flag} were not found there.
 
-Some results that are not in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors:
+Some results that were not found in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors:
 Proposition~\ref{prop:lie-radical}(2) in \nolinkurl{Solvable/Basic.lean}, the last part of Corollary~\ref{cor:lie-flag} and one direction of
 Corollary~\ref{cor:lie-derived-nilpotent} in \nolinkurl{Solvable/Derived.lean}, and the first claims on triangular matrices in
 Example~\ref{ex:triangular-lie-algebras} in \nolinkurl{GeneralLinear/Borel.lean}.

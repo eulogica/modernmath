@@ -140,7 +140,7 @@ this case every element of $[L,L]$ acts nilpotently on $V$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras}
+\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras, prop:lie-quotient}
 In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$. The Lie algebra $L_F=F\otimes_KL$ is a subalgebra of
 $\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by Proposition~\ref{prop:lie-base-change}(3), and it is solvable if and only if $L$ is solvable by
 Proposition~\ref{prop:lie-solvable-permanence}(5). By Proposition~\ref{prop:trace-form}(3) the condition on the trace form holds for $L$ if and only if it holds for
@@ -189,7 +189,7 @@ Proposition~\ref{prop:lie-solvable-permanence}(4) a non-zero solvable ideal cont
 \end{proof}
 
 \begin{proposition}[Ideals of a semisimple Lie algebra]\label{prop:semisimple-lie-ideals}
-\uses{def:semisimple-lie-algebra, def:lie-radical, def:lie-center}
+\uses{def:semisimple-lie-algebra, def:lie-radical, def:lie-center, prop:lie-quotient}
 \source{\cite[Chapter~I, \S~6, no.~1, Theorem~1, and no.~2, Lemma~1 and Corollary~1]{BourbakiLie1}; \cite[Chapter~II, Section~3, Theorem~3 and its
 Corollary, and Theorem~4$'$ and its Corollary]{Serre1987Lie}}
 Let $L=\bigoplus_{s\in S}I_s$ be a semisimple Lie algebra over $R$, where the ideals $I_s$ are simple Lie algebras.
@@ -268,7 +268,7 @@ $N$ is solvable by Theorem~\ref{thm:cartan-solvability}(2), and $N\subseteq\oper
 \end{proof}
 
 \begin{corollary}[Radical, quotients, and extension of the field]\label{cor:semisimple-quotient}
-\uses{def:semisimple-lie-algebra, def:lie-radical}
+\uses{def:semisimple-lie-algebra, def:lie-radical, prop:lie-quotient, prop:lie-base-change}
 \source{\cite[Chapter~I, \S~5, no.~6, and \S~6, no.~10]{BourbakiLie1}; \cite[Chapter~II, Section~1, Theorem~1(a)]{Serre1987Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic $0$, and let $F$ be an extension field of $K$.
 \begin{enumerate}
@@ -442,11 +442,12 @@ over commutative rings. A non-degenerate Killing form is called
 Commelin, and in the file \nolinkurl{Killing.lean} of \nolinkurl{Mathlib/Algebra/Lie} by Oliver Nash. In the same folder the decomposition by an
 invariant form, in \nolinkurl{InvariantForm.lean}, is by Johan Commelin. The documentation of this file says that it follows a paper of Dieudonné of 1953,
 \emph{On semi-simple Lie algebras}. Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
-Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability is stated there.
+Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability was found there, and of part (1) only
+the case in which the trace form of $V$ is $0$ on all of $L$.
 
-Some results that are not in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors:
+Some results that were not found in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors:
 Corollary~\ref{cor:semisimple-quotient} in \nolinkurl{Solvable/Basic.lean} and \nolinkurl{BaseChange/Radical.lean}, with radical zero in place of semisimple, the
-last claim of Proposition~\ref{prop:trace-form}(3) in \nolinkurl{Killing/BaseChange.lean}, the orthogonality in Theorem~\ref{thm:invariant-form-decomposition} in
-\nolinkurl{InvariantForm/Basic.lean}, and the Killing forms of $\mathfrak{gl}_n(K)$ and $\mathfrak{sl}_2(K)$ in \nolinkurl{GeneralLinear/Killing.lean} and
-\nolinkurl{Sl2/Killing.lean}. The converse of Cartan's criterion, the simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in
-neither of the two libraries.
+last claim of Proposition~\ref{prop:trace-form}(3) in \nolinkurl{Killing/BaseChange.lean}, the orthogonality of the ideals in Theorem~\ref{thm:invariant-form-decomposition} in
+\nolinkurl{InvariantForm/Basic.lean}, and the Killing forms of $\mathfrak{gl}_n(K)$, $\mathfrak{sl}_n(K)$, and $\mathfrak{sl}_2(K)$ in the
+files \nolinkurl{Killing.lean} of the folders \nolinkurl{GeneralLinear}, \nolinkurl{SpecialLinear}, and \nolinkurl{Sl2}. The converse of Cartan's criterion, the
+simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in neither of the two libraries.

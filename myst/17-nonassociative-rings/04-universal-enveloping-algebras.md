@@ -304,7 +304,7 @@ Killing form. {prf:ref}`cor-irreducible-lie-modules` follows from the density th
 % formalisation-note
 
 The enveloping algebra and its universal property are in the file `Mathlib/Algebra/Lie/UniversalEnveloping.lean` by Oliver Nash.
-The Poincaré–Birkhoff–Witt theorem and the other results of this page are not in Mathlib. Most of them are formalised in Tau Ceti, in the folder
+The Poincaré–Birkhoff–Witt theorem and the other results of this page were not found in Mathlib. Most of them are formalised in Tau Ceti, in the folder
 `TauCeti/Algebra/Lie/UniversalEnveloping`, by the Tau Ceti contributors. {prf:ref}`thm-poincare-birkhoff-witt` is in `PBW/Basis.lean`, for a
 basis with a linear order and over every commutative ring, as on this page. The last part of {prf:ref}`cor-enveloping-functor`, the last part of
 {prf:ref}`cor-irreducible-lie-modules`, and the claim of {prf:ref}`cor-poincare-birkhoff-witt` that $U(L)$ is a free module over $U(H)$ were not found there. The central

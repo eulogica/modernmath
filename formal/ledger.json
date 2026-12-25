@@ -132741,6 +132741,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LieAlgebra.SpecialLinear.killingForm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/SpecialLinear/Killing.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LieAlgebra.hasTrivialRadical_baseChange_iff",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",

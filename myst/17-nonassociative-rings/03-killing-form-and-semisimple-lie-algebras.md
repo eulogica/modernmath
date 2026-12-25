@@ -428,11 +428,12 @@ over commutative rings. A non-degenerate Killing form is called
 Commelin, and in the file `Killing.lean` of `Mathlib/Algebra/Lie` by Oliver Nash. In the same folder the decomposition by an
 invariant form, in `InvariantForm.lean`, is by Johan Commelin. The documentation of this file says that it follows a paper of Dieudonné of 1953,
 *On semi-simple Lie algebras*. Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
-{prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability is stated there.
+{prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability was found there, and of part (1) only
+the case in which the trace form of $V$ is $0$ on all of $L$.
 
-Some results that are not in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors:
+Some results that were not found in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors:
 {prf:ref}`cor-semisimple-quotient` in `Solvable/Basic.lean` and `BaseChange/Radical.lean`, with radical zero in place of semisimple, the
-last claim of {prf:ref}`prop-trace-form`(3) in `Killing/BaseChange.lean`, the orthogonality in {prf:ref}`thm-invariant-form-decomposition` in
-`InvariantForm/Basic.lean`, and the Killing forms of $\mathfrak{gl}_n(K)$ and $\mathfrak{sl}_2(K)$ in `GeneralLinear/Killing.lean` and
-`Sl2/Killing.lean`. The converse of Cartan's criterion, the simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in
-neither of the two libraries.
+last claim of {prf:ref}`prop-trace-form`(3) in `Killing/BaseChange.lean`, the orthogonality of the ideals in {prf:ref}`thm-invariant-form-decomposition` in
+`InvariantForm/Basic.lean`, and the Killing forms of $\mathfrak{gl}_n(K)$, $\mathfrak{sl}_n(K)$, and $\mathfrak{sl}_2(K)$ in the
+files `Killing.lean` of the folders `GeneralLinear`, `SpecialLinear`, and `Sl2`. The converse of Cartan's criterion, the
+simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in neither of the two libraries.

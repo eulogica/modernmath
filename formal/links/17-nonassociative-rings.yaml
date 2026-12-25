@@ -37,7 +37,7 @@ prop:lie-quotient:
       L/ker f ≅ f(L) of part (2), and part (3) for ideals: the last two declarations,
       for the surjective homomorphism L → L/I, say that image and inverse image are
       inverse to each other on the ideals that contain I. The homomorphism on L/I induced
-      by a homomorphism that is 0 on I, and part (3) for subalgebras, are not stated in
+      by a homomorphism that is 0 on I, and part (3) for subalgebras, were not found in
       Mathlib.
     checked: 2026-12-25
   - decl: [LieIdeal.liftQ, LieIdeal.liftQ_mkQ, LieIdeal.eq_liftQ]
@@ -70,7 +70,7 @@ ex:linear-lie-algebras:
       The isomorphism 𝔤𝔩(Rⁿ) ≅ 𝔤𝔩ₙ(R), the subalgebra 𝔰𝔩ₙ(R), which is not
       abelian if n ≥ 2 and R ≠ 0, and 𝔰𝔬ₙ(R). That brackets have trace 0 is stated, but not
       that 𝔰𝔩ₙ(R) is an ideal. The formula for ⁅E_ij, E_kl⁆, the basis of 𝔰𝔩₂(R), and the
-      triangular matrices are not in Mathlib.
+      triangular matrices were not found in Mathlib.
     checked: 2026-12-25
   - decl: [Matrix.lie_single_single, TauCeti.slIdeal, TauCeti.slIdeal_toLieSubalgebra_eq_sl, TauCeti.slFinTwoBasis, TauCeti.slFinTwoBasis_apply, TauCeti.lie_slFinTwoBasis_zero_one, TauCeti.lie_slFinTwoBasis_two_zero, TauCeti.lie_slFinTwoBasis_two_one, TauCeti.upperTriangular, TauCeti.strictUpperTriangular, TauCeti.strictUpperTriangularIdeal, TauCeti.lie_mem_strictUpperTriangular]
     source: tauceti
@@ -87,7 +87,7 @@ ex:cross-product:
     note: >-
       The Lie ring R³ with the vector product, and the formula for
       x × (y × z). Only the Lie ring is defined, not the Lie algebra over R. The
-      homomorphism to 𝔰𝔬₃(R) is not in Mathlib.
+      homomorphism to 𝔰𝔬₃(R) was not found in Mathlib.
     checked: 2026-12-25
   - decl: [TauCeti.crossProductMatrix, TauCeti.crossProductMatrix_apply, TauCeti.crossProductMatrix_cross, TauCeti.crossProductMatrix_mem_so, TauCeti.soThreeEquiv, TauCeti.coe_soThreeEquiv, TauCeti.lie_soThreeEquiv]
     source: tauceti
@@ -148,7 +148,7 @@ prop:lie-direct-sum:
       Part (1). DirectSum.lieAlgebraOf is the inclusion of a summand. That its image is an
       ideal is not stated as such. It follows from the last declaration, by which the bracket
       of elements of two different summands is 0. Part (2), for a Lie algebra that is the
-      direct sum of ideals, is not in Mathlib.
+      direct sum of ideals, was not found in Mathlib.
     checked: 2026-12-25
   - decl: [LieIdeal.prodEquivOfIsCompl, LieIdeal.prodEquivOfIsCompl_apply]
     source: tauceti
@@ -216,7 +216,7 @@ prop:lie-radical:
   - decl: [LieAlgebra.radicalIsSolvable, LieAlgebra.LieIdeal.solvable_iff_le_radical]
     match: partial
     note: >-
-      Part (1). That L/rad L has the radical 0 is not in Mathlib.
+      Part (1). That L/rad L has the radical 0 was not found in Mathlib.
     checked: 2026-12-25
   - decl: LieAlgebra.hasTrivialRadical_quotient_radical
     source: tauceti
@@ -349,7 +349,7 @@ prop:trace-form:
     note: >-
       Parts (1) and (2), the formula of part (3), and part (4), which is stated
       over every reduced commutative ring. That the Killing forms of L and of F ⊗ L are
-      non-degenerate at the same time is not in Mathlib.
+      non-degenerate at the same time was not found in Mathlib.
     checked: 2026-12-25
   - decl: TauCeti.isKilling_baseChange_iff
     source: tauceti
@@ -420,7 +420,7 @@ prop:semisimple-lie-ideals:
       The second and third declarations say that every ideal is the sum of a set of
       minimal non-zero ideals. The lattice of the ideals of L is a Boolean algebra, which
       contains that every ideal has exactly one complement. The radical and the centre
-      are 0. That ideals and quotients are semisimple, and that ⁅L, L⁆ = L, are not stated
+      are 0. That ideals and quotients are semisimple, and that ⁅L, L⁆ = L, were not found
       in Mathlib.
     checked: 2026-12-25
   - decl: [LieAlgebra.IsSemisimple.isInternal_atoms, TauCeti.derivedSeries_one_eq_top_of_isKilling]
@@ -438,7 +438,7 @@ thm:invariant-form-decomposition:
     note: >-
       L is semisimple. The form need only be reflexive, and only the minimal
       non-zero ideals are assumed not to be abelian. L = I ⊕ I^⊥ is stated for minimal
-      non-zero ideals I, and the orthogonality of two such ideals is not in Mathlib.
+      non-zero ideals I, and the orthogonality of two such ideals was not found in Mathlib.
     checked: 2026-12-25
   - decl: [LinearMap.BilinForm.le_orthogonal_of_isAtom, LinearMap.BilinForm.le_orthogonal_of_isAtom_of_ne]
     source: tauceti
@@ -498,15 +498,15 @@ prop:irreducible-lie-criterion:
     checked: 2026-12-25
 
 ex:special-linear-lie-algebra:
-  - decl: [Matrix.killingForm_apply, TauCeti.killingForm_slFinTwo_apply, TauCeti.killingForm_slFinTwoBasis, Matrix.lie_single_lie_single_of_ne, TauCeti.hasTrivialRadical_sl]
+  - decl: [Matrix.killingForm_apply, LieAlgebra.SpecialLinear.killingForm_apply, TauCeti.killingForm_slFinTwo_apply, TauCeti.killingForm_slFinTwoBasis, Matrix.lie_single_lie_single_of_ne, TauCeti.hasTrivialRadical_sl]
     source: tauceti
     match: partial
     note: >-
-      The formula of part (1), and part (3) without the determinant, over every commutative
-      ring. In part (3) the form is 4 tr(xy) and the basis is in the order e, f, h. For part (4)
-      there are the formula for ⁅E_ij, ⁅E_ij, x⁆⁆ and the weaker result that 𝔰𝔩ₙ(K) has the
-      radical 0 if 2 and n are not 0 in K. The Killing form of 𝔰𝔩ₙ(K) for all n, and the
-      simplicity of 𝔰𝔩ₙ(K), are not covered.
+      The formulas of parts (1) and (2), and part (3) without the determinant, over every
+      commutative ring. In part (3) the form is 4 tr(xy) and the basis is in the order e, f, h.
+      For part (4) there are the formula for ⁅E_ij, ⁅E_ij, x⁆⁆ and the weaker result that
+      𝔰𝔩ₙ(K) has the radical 0 if 2 and n are not 0 in K. For which characteristics the form of
+      part (2) is non-degenerate, and that 𝔰𝔩ₙ(K) is simple, were not found in Tau Ceti.
     checked: 2026-12-25
 
 ex:lie-semisimple-characteristic-p:
@@ -532,7 +532,7 @@ def:enveloping-algebra-lie:
     match: definition
     note: >-
       The quotient of the tensor algebra by the relations
-      x ⊗ y = ⁅x, y⁆ + y ⊗ x. The submodules Uₙ(L) are not defined in Mathlib.
+      x ⊗ y = ⁅x, y⁆ + y ⊗ x. A definition of the submodules Uₙ(L) was not found in Mathlib.
     checked: 2026-12-25
   - decl: [TauCeti.UniversalEnvelopingAlgebra.pbwFiltration, TauCeti.UniversalEnvelopingAlgebra.pbwFiltration_eq_pow]
     source: tauceti
