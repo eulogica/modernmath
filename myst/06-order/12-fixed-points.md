@@ -117,7 +117,21 @@ where the least upper bound on the left is computed in $M$. The same comparison 
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+Let the lattice be complete and let $f$ be increasing. The set $P$ of fixed points is then nonempty, and $(P,\leq)$ is
+a complete lattice (Theorem 1, pp. 286–288 of {cite}`Tarski1955`). The join of $P$ equals the join of $\{x:f(x)\geq x\}$
+and lies in $P$. The meet of $P$ equals the meet of $\{x:f(x)\leq x\}$ and lies in $P$. This is the origin of
+{prf:ref}`def-least-fixed-point`, {prf:ref}`def-greatest-fixed-point`, and
+{prf:ref}`thm-knaster-tarski`. The least fixed point on the page is that meet, and the greatest fixed point is that
+join.
+
+Footnote 2 on p. 286 records that in 1927 Knaster and Tarski proved that an increasing map from the family of all
+subsets of a set to itself has at least one fixed point, that Theorem 1 is a generalisation of that result, and that
+the theorem in its present form was found by Tarski in 1939 (Footnote 2, p. 286 of {cite}`Tarski1955`).
+
+On p. 305, in a countably complete lattice with $0$, a map distributive under countable joins has a fixed point
+$0\vee h(0)\vee h(h(0))\vee\cdots$ (p. 305 of {cite}`Tarski1955`). {prf:ref}`thm-kleene-fixed-point` is not that
+iteration. Its hypothesis is $\omega$-Scott continuity, not distributivity under countable joins, and the page does
+not attribute the theorem. It does not attribute {prf:ref}`cor-greatest-fixed-point-iterates`.
 
 % formalisation-note
 

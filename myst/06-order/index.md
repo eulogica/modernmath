@@ -97,3 +97,9 @@ of Glass {cite:p}`Glass1999`, on partially ordered groups, and of Clay and Rolfs
 {cite:p}`ClayRolfsen2016`, on ordered groups and their role in topology, as well. The set $G^+$
 is defined as in the books of Fuchs and Glass. Fuchs does not assume rings to be associative
 (Chapter VI, Section 1 of {cite}`Fuchs1963`), and uses the word field for a division ring.
+
+Ore treated closure operations on partially ordered sets, and Galois connexions in the order-inverting form, in 1944
+(Section 1, p. 494, and Section 2, pp. 495–496 of {cite}`Ore1944`). An increasing self-map of a complete lattice has a
+complete lattice of fixed points, by Tarski's theorem of 1955 (Theorem 1, pp. 286–288 of {cite}`Tarski1955`). More is
+said on the pages on [Galois connections](#sec-galois-connections), [closure operators](#sec-closure-operators), and
+[fixed points on complete lattices](#sec-fixed-points).
