@@ -39,10 +39,10 @@ belongs to $C^{2,\alpha}(\overline\Omega)$, and the equation holds at every poin
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-global-gradient-holder`(1) we have $u\in C^{1,\alpha}(\overline\Omega)$. So $h=f-b\cdot\nabla u-cu$ belongs to $C^{0,\alpha}(\overline\Omega)$ ({prf:ref}`prop-holder-space-basic`(3)), and $-\operatorname{div}(A\nabla u)=h$ weakly. If we replace $u$ by $u-g$, then $h$ is replaced by $h+\operatorname{div}(A\nabla g)$, which belongs to $C^{0,\alpha}(\overline\Omega)$ too. So we may assume that $g=0$. By {prf:ref}`thm-global-regularity` for $k=0$ we have $u\in H^2(\Omega)$.
+By {prf:ref}`prop-holder-space-lipschitz`(2) the functions $a_{ij}$ are $\alpha$-Hölder, $g\in C^{1,\alpha}(\overline\Omega)$, and $\Omega$ has a boundary of class $C^{1,\alpha}$. So {prf:ref}`thm-global-gradient-holder`(1) gives $u\in C^{1,\alpha}(\overline\Omega)$. Hence $h=f-b\cdot\nabla u-cu$ belongs to $C^{0,\alpha}(\overline\Omega)$ ({prf:ref}`prop-holder-space-basic`(3)), and $-\operatorname{div}(A\nabla u)=h$ weakly. If we replace $u$ by $u-g$, then $h$ is replaced by $h+\operatorname{div}(A\nabla g)$, which belongs to $C^{0,\alpha}(\overline\Omega)$ too. So we may assume that $g=0$. By {prf:ref}`thm-global-regularity` for $k=0$ we have $u\in H^2(\Omega)$.
 
 *Near the boundary.* Let $a\in\partial\Omega$, let $\Phi\colon B_R\to N$ be the map of {prf:ref}`lem-holder-boundary-flattening` for $C^{2,\alpha}$, and let $\tilde u=u\circ\Phi$ on $B_R^+$. As in the proof of {prf:ref}`thm-global-gradient-holder` the function $\tilde u$ vanishes on the flat boundary and, by {prf:ref}`lem-elliptic-change-of-variables`, satisfies $-\operatorname{div}(\tilde A\nabla\tilde u)=\tilde h$ weakly in $B_R^+$, with $\tilde h=h\circ\Phi$ and $\tilde A=(D\Phi)^{-1}(A\circ\Phi)\bigl((D\Phi)^{-1}\bigr)^{\mathsf T}$. The matrix $\tilde A$ is uniformly elliptic, its entries belong to
-$C^{1,\alpha}(\overline{B_R^+})$, and $\tilde u\in H^2(B_R^+)$ by {prf:ref}`prop-sobolev-change-of-variables`. Moreover $\nabla\tilde u$ and $\tilde h$ are bounded and $\alpha$-Hölder on $B_R^+$.
+$C^{1,\alpha}(\overline{B_R^+})$ ({prf:ref}`prop-holder-space-lipschitz`(3) and (4)), and $\tilde u\in H^2(B_R^+)$ by {prf:ref}`prop-sobolev-change-of-variables`. Moreover $\nabla\tilde u$ and $\tilde h$ are bounded and $\alpha$-Hölder on $B_R^+$.
 
 Let $1\le k\le n-1$ and $w=\partial_k\tilde u\in H^1(B_R^+)$. For a test function $\varphi$ on $B_R^+$ we use the equation with $\partial_k\varphi$ and integrate by parts:
 $$
@@ -166,7 +166,7 @@ Let $\Omega$ be a bounded open set that has a barrier at every point of $\partia
 The function $Nf$ is continuous on $\mathbb{R}^n$ by {prf:ref}`thm-newtonian-potential`(2). Let $h\in C(\overline\Omega)$ be harmonic in $\Omega$ with $h=\varphi-Nf$ on $\partial\Omega$ ({prf:ref}`thm-dirichlet-problem-barriers`). The function $h$ is infinitely differentiable in $\Omega$ ({prf:ref}`cor-harmonic-smooth`). By {prf:ref}`prop-newtonian-potential-holder` the function $u=Nf+h$ has the claimed properties. The uniqueness is {prf:ref}`cor-classical-comparison`(2).
 :::
 
-For $f\in C^1(\Omega)$ the solution is given by the Green function of $\Omega$ in {prf:ref}`cor-poisson-dirichlet-problem`.
+For bounded $f\in C^1(\Omega)$ the solution is given by the Green function of $\Omega$ in {prf:ref}`cor-poisson-dirichlet-problem`.
 
 :::{prf:example} Continuous right-hand sides
 :label: ex-poisson-continuous-data

@@ -39,7 +39,7 @@ $$
 $$
 The mean of $\overline u$ over the set $S=\{x\in B_R:x_n<0\}$ is $0$, and $|S|=\frac12\omega_nR^n$. So the inequality is {prf:ref}`thm-poincare-wirtinger-inequality` for $\overline u$ and $S$ on $B_R$.
 
-(2) Let $v=0$ on $F$, and let $\eta\in C_c^\infty(B_R)$. The function $\eta v$, with the value $0$ at the points of $\partial B_R$, is continuous on the closure of $B_R^+$ and vanishes on the boundary of $B_R^+$. So $\eta u\in H^1_0(B_R^+)$ by {prf:ref}`prop-continuous-zero-boundary`. Conversely, let $u$ vanish on the flat boundary, and let $\varphi\in C_c^\infty(B_R)$. Let $\theta\colon\mathbb{R}\to[0,1]$ be infinitely differentiable with $\theta(t)=1$ for $t\le0$ and $\theta(t)=0$ for $t\ge1$. For $\varepsilon>0$ we use (1) for the test
+(2) Let $v=0$ on $F$, and let $\eta\in C_c^\infty(B_R)$. The function $\eta v$, with the value $0$ at the points of $\partial B_R$, is continuous on the closure of $B_R^+$ and vanishes on the boundary of $B_R^+$. So $\eta u\in H^1_0(B_R^+)$ by {prf:ref}`prop-continuous-zero-boundary`, whose proof holds for $n=1$ too. Conversely, let $u$ vanish on the flat boundary, and let $\varphi\in C_c^\infty(B_R)$. Let $\theta\colon\mathbb{R}\to[0,1]$ be infinitely differentiable with $\theta(t)=1$ for $t\le0$ and $\theta(t)=0$ for $t\ge1$. For $\varepsilon>0$ we use (1) for the test
 function $\varphi(x)\,\theta(x_n/\varepsilon)$:
 $$
 \int_{B_R^+}v\,\Bigl(\theta\bigl(\tfrac{x_n}\varepsilon\bigr)\,\partial_n\varphi+\tfrac1\varepsilon\,\theta'\bigl(\tfrac{x_n}\varepsilon\bigr)\,\varphi\Bigr)dx=-\int_{B_R^+}(\partial_nu)\,\theta\bigl(\tfrac{x_n}\varepsilon\bigr)\,\varphi\,dx.
@@ -207,7 +207,7 @@ Let $R_1=\min\bigl(\frac12,\frac12(s-r)\bigr)$. For $x\in B_r^+$ let $d=x_n$, le
 $$
 \min_{\xi\in\mathbb{R}^n}\int_{E_\varrho}|\nabla u-\xi|^2\,dy\le C\,M^2\,\varrho^{n+2\alpha}\qquad\text{for }0<\varrho\le R_1.\tag{3}
 $$
-The set $D=B_{2R_1}^+(z)$ is contained in $B_s^+$, and {prf:ref}`prop-gradient-decay` in the boundary case holds for it with a number $P=CM$. Let $d\le\varrho\le R_1$. Then $E_\varrho\subseteq B_{2\varrho}^+(z)$, so the proposition gives (3) and moreover $\int_{E_\varrho}|\nabla u|^2\,dy\le CM^2\varrho^n$. If $d\le R_1$, we have these inequalities for $\varrho=d$, where $E_d=B_d(x)$. So the proposition in the interior case applies to the ball $B_d(x)$ with a number $P=CM$, and since its constant does not depend on
+The set $D=B_{2R_1}^+(z)$ is contained in $B_s^+$, and $u$ vanishes on the flat boundary of $D$ by the argument for {prf:ref}`lem-tangential-difference-quotients`(1), which does not use that the half-balls have the same centre. So {prf:ref}`prop-gradient-decay` in the boundary case holds for $D$ with a number $P=CM$. Let $d\le\varrho\le R_1$. Then $E_\varrho\subseteq B_{2\varrho}^+(z)$, so the proposition gives (3) and moreover $\int_{E_\varrho}|\nabla u|^2\,dy\le CM^2\varrho^n$. If $d\le R_1$, we have these inequalities for $\varrho=d$, where $E_d=B_d(x)$. So the proposition in the interior case applies to the ball $B_d(x)$ with a number $P=CM$, and since its constant does not depend on
 the radius of the ball, (3) holds for $\varrho<d$ too. If $d>R_1$, we apply the proposition to the ball $B_{R_1}(x)$, as in the proof of {prf:ref}`thm-interior-gradient-holder`.
 
 For $x\in B_r^+$ and $\varrho\le R_1$ the set $E_\varrho$ contains the points $y\in B_\varrho(x)$ with $y_n>x_n$, so $|E_\varrho|\ge\frac12\omega_n\varrho^n$. By (3) and the Cauchy–Schwarz inequality we can apply {prf:ref}`lem-campanato-means` to the components of $\nabla u$ on the set $B_s^+$ and to the points of $B_r^+$. As in the proof of {prf:ref}`thm-interior-gradient-holder` this gives the estimate. In particular $u$ and $\nabla u$ are uniformly continuous on $B_r^+$ for every $r<R$, and the last claim follows from
@@ -227,11 +227,11 @@ An open set with a boundary of class $C^{k+1}$ has a boundary of class $C^{k,\al
 :::{prf:lemma} Flattening a boundary of class $C^{k,\alpha}$
 :label: lem-holder-boundary-flattening
 
-Let $U\subseteq\mathbb{R}^n$ have a boundary of class $C^{k,\alpha}$, and let $a\in\partial U$. There are $R$, $N$, and $\Phi\colon B_R\to N$ as in {prf:ref}`lem-smooth-boundary-flattening` such that moreover the components of $\Phi$ belong to $C^{k,\alpha}(\overline{B_R})$, those of $\Phi^{-1}$ belong to $C^{k,\alpha}(\overline N)$, $\Phi$ and $\Phi^{-1}$ are Lipschitz, and $|\det D\Phi|=1$.
+Let $U\subseteq\mathbb{R}^n$ have a boundary of class $C^{k,\alpha}$, and let $a\in\partial U$. There are $R$, $N$, and $\Phi\colon B_R\to N$ as in {prf:ref}`lem-smooth-boundary-flattening` such that moreover the partial derivatives of orders $1,\dots,k$ of $\Phi$ on $B_R$ and of $\Phi^{-1}$ on $N$ are bounded and $\alpha$-Hölder, $\Phi$ and $\Phi^{-1}$ are Lipschitz, and $|\det D\Phi|=1$. In particular the components of $\Phi$ belong to $C^{k,\alpha}(\overline{B_R})$, and those of $\Phi^{-1}$ belong to $C^{k,\alpha}(\overline N)$.
 :::
 
 :::{prf:proof}
-In the proof of {prf:ref}`lem-smooth-boundary-flattening` we have $\Phi(x)=T(x',x_n+\gamma(x'))$ with a rigid motion $T$, and the inverse is given by $T^{-1}$ and the function $(x',x_n-\gamma(x'))$. The derivative of the map $(x',x_n+\gamma(x'))$ is a triangular matrix with the diagonal entries $1$. The function $\gamma$ and its derivatives of orders at most $k$ are bounded, those of order $k$ are $\alpha$-Hölder, and $\gamma$ is Lipschitz, because its gradient is bounded on a ball.
+In the proof of {prf:ref}`lem-smooth-boundary-flattening` we have $\Phi(x)=T(x',x_n+\gamma(x'))$ with a rigid motion $T$, and the inverse is given by $T^{-1}$ and the function $(x',x_n-\gamma(x'))$. The derivative of the map $(x',x_n+\gamma(x'))$ is a triangular matrix with the diagonal entries $1$. The function $\gamma$ is defined on a ball. Its derivatives of orders at most $k$ are bounded, and those of order $k$ are $\alpha$-Hölder. So $\gamma$ and its derivatives of orders less than $k$ are Lipschitz, and all these derivatives are $\alpha$-Hölder.
 :::
 
 :::{prf:theorem} The Dirichlet problem in $C^{1,\alpha}(\overline\Omega)$
@@ -272,7 +272,7 @@ $$
 So (1) applies.
 :::
 
-If the matrix $A$ is only continuous, then the gradients of the solutions are in general not bounded. The next examples show that the exponent in the theorems is the best possible one, and that the Hölder condition on $F$ cannot be replaced by continuity.
+The next examples show that the exponent in the theorems is the best possible one, and that the Hölder condition on $F$ cannot be replaced by continuity.
 
 ## Examples
 
@@ -301,7 +301,7 @@ As $\dot\ell=-\frac1{2\ell}$, we have $F=-\frac{\dot\ell}{n-1}\bigl(\frac{n\,x_1
 $$
 \operatorname{div}F=-\frac{x_1}{(n-1)\,|x|^2}\bigl(n\,\ddot\ell+n(n-1)\,\dot\ell-\ddot\ell\bigr)=-\frac{x_1}{|x|^2}\bigl(\ddot\ell+n\,\dot\ell\bigr)=-\Delta u\qquad\text{for }x\ne0.
 $$
-Let $\varphi$ be a test function on $B_{1/2}$. We integrate $(\nabla u+F)\cdot\nabla\varphi$ by parts over the set $|x|>\varepsilon$. The integral over the sphere $|x|=\varepsilon$ is at most a constant multiple of $\ell(\varepsilon e_1)\,\varepsilon^{n-1}$, which tends to $0$. So $\int(\nabla u+F)\cdot\nabla\varphi\,dx=0$, and this is the claim. But $\partial_1u(te_2)=\sqrt{-\log t}$ is not bounded for $t\downarrow0$. So the gradient of a weak solution need not be bounded if $F$ is only continuous.
+Let $\varphi$ be a test function on $B_{1/2}$. We integrate $(\nabla u+F)\cdot\nabla\varphi$ by parts over the set $|x|>\varepsilon$. The integral over the sphere $|x|=\varepsilon$ is at most a constant multiple of $\ell(\varepsilon e_1)\,\varepsilon^{n-1}$, which tends to $0$. So $\int(\nabla u+F)\cdot\nabla\varphi\,dx=0$. In the same way one sees that the gradient of $u$ for $x\ne0$ is the weak gradient. Its norm is at most $\ell+\frac1{2\ell}$, so $u\in H^1(B_{1/2})$, and this is the claim. But $\partial_1u(te_2)=\sqrt{-\log t}$ is not bounded for $t\downarrow0$. So the gradient of a weak solution need not be bounded if $F$ is only continuous.
 :::
 
 % history
