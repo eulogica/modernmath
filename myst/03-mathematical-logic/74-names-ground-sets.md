@@ -307,8 +307,10 @@ $\omega_2$, whose values are cofinal in $\omega_2$ (Theorem 28.10 and its proof,
 value $1$, but not to a particular one, with superpositions of sets (p. 5 of
 {cite}`HamkinsSeabold2012`). The equation in {prf:ref}`thm-distributive-law-names` and its proof
 without generic filters follow the formalisation in Tau Ceti. The name in
-{prf:ref}`ex-new-subset-integers` describes a new subset of $\mathbb{N}$ of the kind that Cohen
-used, many at once, to show that the continuum hypothesis cannot be proved {cite:p}`Cohen1963`.
+{prf:ref}`ex-new-subset-integers` describes a new subset of $\mathbb{N}$ of the kind that is called
+a Cohen real. Jech adds $\aleph_2$ of them at once to show that the continuum hypothesis cannot be
+proved, and credits the independence of this hypothesis to Cohen ({cite}`Cohen1963`; Theorem 14.32,
+p. 219, p. 224, and p. 225 of {cite}`Jech2003`).
 
 % formalisation-note
 
