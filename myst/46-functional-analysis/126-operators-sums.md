@@ -78,8 +78,8 @@ $Y$ be the $\ell^p$-sums of $(E_i)$ and $(F_i)$, or let $X$ and $Y$ be their $c_
    $T\iota_i=\iota_iT_i$ for all $i\in I$.
 1. If $C=\infty$, there is $x$ in the $\ell^1$-sum of $(E_i)$ for which $(T_i(x_i))_{i\in I}$ is not in the $\ell^\infty$-sum of
    $(F_i)$.
-1. If every $T_i$ is an isometry, then so is the operator $T$ in \textup{(1)}. If every $T_i$ is an isometric isomorphism of $E_i$ onto
-   $F_i$, then $T$ is an isometric isomorphism of $X$ onto $Y$.
+1. If every $T_i$ is an isometry, then so is the operator $T$ in (1). If every $T_i$ is an isometric isomorphism of $E_i$ onto $F_i$,
+   then $T$ is an isometric isomorphism of $X$ onto $Y$.
 :::
 
 :::{prf:proof}

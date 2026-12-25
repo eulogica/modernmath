@@ -146,10 +146,11 @@ Let $A=(a_{ij})$ be a matrix over $\mathbb{F}$ with $m$ rows and $n$ columns, le
 1. In particular
 
    $$
-   \|A\|_{1\to1}=\max_{1\leq j\leq n}\sum_{i=1}^m|a_{ij}|,\qquad
-   \|A\|_{\infty\to\infty}=\max_{1\leq i\leq m}\sum_{j=1}^n|a_{ij}|,\qquad
-   \|A\|_{1\to\infty}=\max_{i,j}|a_{ij}| .
+   \|A\|_{1\to1}=\max_{1\leq j\leq n}\sum_{i=1}^m|a_{ij}|\qquad\text{and}\qquad
+   \|A\|_{\infty\to\infty}=\max_{1\leq i\leq m}\sum_{j=1}^n|a_{ij}|,
    $$
+
+   and $\|A\|_{1\to\infty}$ is the maximum of the numbers $|a_{ij}|$.
 :::
 
 :::{prf:proof}

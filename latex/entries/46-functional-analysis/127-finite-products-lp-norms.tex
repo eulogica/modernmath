@@ -20,6 +20,7 @@ the norm of $\ell^p(\{1,\dots,n\})$, and $\ell^p_n$ is $\mathbb{F}^n$ with this 
 
 \begin{proposition}[Comparison of the norms]\label{prop:finite-lp-comparison}
 \uses{prop:lp-sum-norm, def:equivalent-norms}
+\source{\cite[Section~III.4, Exercise~10]{Conway1990}}
 Let $(E_i)_{i\in I}$ be a family of normed spaces with a finite index set $I$ of $n\geq1$ elements, and let $1\leq p\leq q\leq\infty$. For
 every $x\in\prod_{i\in I}E_i$
 \[
@@ -140,10 +141,10 @@ Let $A=(a_{ij})$ be a matrix over $\mathbb{F}$ with $m$ rows and $n$ columns, le
 \item $\|A\|_{p\to\infty}$ is the maximum of the norms in $\ell^{p'}_n$ of the rows of $A$.
 \item In particular
 \[
-\|A\|_{1\to1}=\max_{1\leq j\leq n}\sum_{i=1}^m|a_{ij}|,\qquad
-\|A\|_{\infty\to\infty}=\max_{1\leq i\leq m}\sum_{j=1}^n|a_{ij}|,\qquad
-\|A\|_{1\to\infty}=\max_{i,j}|a_{ij}| .
+\|A\|_{1\to1}=\max_{1\leq j\leq n}\sum_{i=1}^m|a_{ij}|\qquad\text{and}\qquad
+\|A\|_{\infty\to\infty}=\max_{1\leq i\leq m}\sum_{j=1}^n|a_{ij}|,
 \]
+  and $\|A\|_{1\to\infty}$ is the maximum of the numbers $|a_{ij}|$.
 \end{enumerate}
 \end{theorem}
 
