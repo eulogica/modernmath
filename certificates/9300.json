@@ -52,7 +52,7 @@
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
- "modernmath": "7ecc1b13e791ed66887173d45d43a08219f50d04",
- "run": "https://github.com/eulogica/modernmath/actions/runs/51649242889",
- "issued": "2026-12-24T19:12:19Z"
+ "modernmath": "92450a21c0c348f2d9ad1d3921c1018905947f06",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/51836222911",
+ "issued": "2026-12-25T19:34:57Z"
 }
