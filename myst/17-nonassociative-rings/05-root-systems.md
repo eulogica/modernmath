@@ -442,13 +442,16 @@ semisimple Lie algebras. In this work they are linear forms on a Cartan subalgeb
 comes from the fact that their values are the roots of a characteristic equation. In the
 introduction to the first part of his memoir Killing considers this equation for an arbitrary
 element $X$ of a Lie algebra. If the roots $\omega_i$ different from $0$ are distinct, he chooses
-elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In the
-introduction to the second part he calls the equation characteristic. He supposes that no element
-except $0$ commutes with all others and that the roots different from $0$ are distinct. Then all
-roots are linear combinations with rational coefficients of $l$ of them. For any two of these $l$
-roots, $\omega_\iota$ and $\omega_\kappa$, there is an integer $a_{\iota\kappa}$ such that
-$\omega_\iota+a\omega_\kappa$ is a root for every integer $a$ between $0$ and $a_{\iota\kappa}$
-(pp. 2–3 of {cite}`Killing1888b`).
+elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In the introduction to the second part he calls the equation characteristic, and by its
+coefficients he defines a number $l$, the rank of the Lie algebra. He supposes that no element
+except $0$ commutes with all others and that the roots of a general element that are different from
+$0$ are distinct. He states that then all roots are linear combinations with rational coefficients
+of $l$ of them. To any two of these $l$ roots, $\omega_\iota$ and $\omega_\kappa$, he assigns an
+integer $a_{\iota\kappa}$ such that $\omega_\iota+a\omega_\kappa$ is a root for every integer $a$
+between $0$ and $a_{\iota\kappa}$ (pp. 2–3 of {cite}`Killing1888b`). For a semisimple Lie algebra
+this is the integer $-\langle\omega_\iota,\omega_\kappa^\vee\rangle$ in the notation of this page.
+The theorem in the text has the further hypothesis that the brackets span the Lie algebra (§ 12,
+pp. 13–17 of {cite}`Killing1888b`).
 
 In modern terms, the properties that Killing and Cartan established say that the roots form a
 reduced root system. They also attached to each root an involutive permutation of the roots, but
