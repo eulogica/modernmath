@@ -6732,6 +6732,14 @@
    "start": 253,
    "kind": "lemma"
   },
+  "ChartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 141,
+   "end": 147,
+   "start": 131,
+   "kind": "class"
+  },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
@@ -58204,6 +58212,70 @@
    "start": 162,
    "kind": "def"
   },
+  "SSet": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Basic",
+   "line": 35,
+   "end": 36,
+   "start": 32,
+   "kind": "abbrev"
+  },
+  "SSet.Homotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homotopy",
+   "line": 52,
+   "end": 53,
+   "start": 49,
+   "kind": "def"
+  },
+  "SSet.KanComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 39,
+   "end": 39,
+   "start": 37,
+   "kind": "abbrev"
+  },
+  "SSet.KanComplex.hornFilling": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 44,
+   "end": 48,
+   "start": 41,
+   "kind": "lemma"
+  },
+  "SSet.boundary": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Boundary",
+   "line": 41,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
+  },
+  "SSet.horn": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Horn",
+   "line": 32,
+   "end": 38,
+   "start": 27,
+   "kind": "def"
+  },
+  "SSet.stdSimplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 39,
+   "end": 39,
+   "start": 36,
+   "kind": "def"
+  },
+  "SSet.toTop": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 65,
+   "end": 66,
+   "start": 60,
+   "kind": "def"
+  },
   "SchwartzMap": {
    "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
    "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
@@ -65874,6 +65946,14 @@
    "line": 38,
    "end": 41,
    "start": 36,
+   "kind": "def"
+  },
+  "TopCat.toSSet": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 49,
+   "end": 50,
+   "start": 42,
    "kind": "def"
   },
   "TopologicalAbelianization": {
@@ -85895,6 +85975,14 @@
    "end": 511,
    "start": 505,
    "kind": "lemma"
+  },
+  "sSetTopAdj": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 73,
+   "end": 75,
+   "start": 71,
+   "kind": "def"
   },
   "sSupHom.continuous": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
