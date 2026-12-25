@@ -105,7 +105,7 @@ The point $z$ lies on the segment from $x$ to $y$. If $x=y$, then $z=x$. If $x<y
 
 % history
 
-Jensen's inequality is stated for an ordered field, from the combinations onward. The centre of mass is undefined when the weights sum to zero. No source for these statements was opened, so the page does not attribute them. Extreme points are not restated here and are on [](#sec-extreme-points).
+Jensen's inequality is stated for an ordered field, from the combinations onward. The centre of mass is undefined when the weights sum to zero. No source for these statements was opened, so the page does not attribute them. Extreme points are not restated here and are on the page on [extreme points and dual spaces](#sec-extreme-points).
 
 % formalisation-note
 
