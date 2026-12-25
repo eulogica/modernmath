@@ -146,7 +146,8 @@ in the whole space. The equivalences of {prf:ref}`thm-compact-metric-spaces` hav
 Engelking credits Gross, in a paper of 1914, with that of compactness and countable compactness
 for metric spaces, and Hausdorff with that of countable and sequential compactness (notes to
 Section 4.1 of {cite}`Engelking1989`). In 1936 Weil extended the notions of complete and totally
-bounded spaces to uniform spaces (notes to Section 8.3 of {cite}`Engelking1989`).
+bounded spaces to uniform spaces (p. 1004 of {cite}`Weil1936`; notes to Section 8.3 of
+{cite}`Engelking1989`).
 
 {prf:ref}`thm-lebesgue-number` goes back to a paper of Lebesgue of 1921 on the invariance of
 dimension {cite:p}`Lebesgue1921`. It is stated there in a dual form, for closed sets (notes to

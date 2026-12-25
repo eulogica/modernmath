@@ -287,7 +287,8 @@ Stone stated that the bounded continuous real-valued functions on a $T_0$ space 
 metric space and a Banach space, and that addition and multiplication are continuous. He left the
 proofs to the reader, as familiar from elementary analysis (Theorem 75 of {cite}`Stone1937`). For
 maps into a complete metric space, Engelking credits the completeness of $C_b(X,Y)$ to
-Kuratowski's book of 1933 (notes to Section 4.3 of {cite}`Engelking1989`).
+Kuratowski's book of 1933 (§29, V, p. 199 of {cite}`Kuratowski1933`; notes to Section 4.3 of
+{cite}`Engelking1989`).
 
 The page follows Bourbaki (Chapter X, §3, nos. 1 and 2 of {cite}`Bourbaki1989b`), where a
 series that satisfies the condition of {prf:ref}`thm-normal-convergence`(1) is called *normally

@@ -238,20 +238,21 @@ of closed subsets {cite:p}`Vietoris1922`, which Michael studied in general in 19
 covering numbers {cite:p}`KolmogorovTikhomirov1959`. A distance between compact metric spaces
 was defined by Edwards in 1975 {cite:p}`Edwards1975` and, in another form, by Gromov in 1981
 {cite:p}`Gromov1981`. Uniform spaces, which extend uniform continuity and completeness beyond
-metric spaces, are due to Weil, in a note of 1936 and a memoir of 1937 (notes to Section 8.1 of
-{cite}`Engelking1989`; notes to Section 35, p. 316 of {cite}`Willard1970`). Monna introduced
-non-Archimedean uniformities in 1950 (p. 21 of {cite}`vanRooij1970`). The study of spaces of maps is
-older: Ascoli introduced equicontinuity in 1883 and characterised the compact sets of continuous
-functions (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). Fox defined the
-compact-open topology in 1945 (pp. 429–430 of {cite}`Fox1945`; notes to Section 3.4 of
-{cite}`Engelking1989`). In 1937 Stone extended Weierstrass's theorem of 1885 on the approximation of
-functions by polynomials {cite:p}`Weierstrass1885` to compact Hausdorff spaces, and determined the
-closed ideals of their rings of continuous functions (Theorems 82 and 85 of {cite}`Stone1937`).
-Linearly ordered sets are examples of topological spaces in Hausdorff's book of 1914 (Chapter VII,
-p. 214 of {cite}`Hausdorff1914`). Topological spaces with a closed order were studied by Nachbin, in
-notes of 1948 and a thesis of 1950 {cite:p}`Nachbin1965`. Baire introduced semicontinuous functions
-in 1899, for real functions of several real variables (§§5–7, pp. 6–7 of {cite}`Baire1899`), and
-Michael proved the theorem on continuous selections of set-valued maps in 1956 (Theorem 3.2'' of
+metric spaces, are due to Weil, in a note of 1936 {cite:p}`Weil1936` and a memoir of 1937 (notes to
+Section 8.1 of {cite}`Engelking1989`; notes to Section 35, p. 316 of {cite}`Willard1970`). Monna
+introduced non-Archimedean uniformities in 1950 (Definition 4, p. 481 of {cite}`Monna1950`; p. 21 of
+{cite}`vanRooij1970`). The study of spaces of maps is older: Ascoli introduced equicontinuity in
+1883 and characterised the compact sets of continuous functions (Historical Note to Chapter X, p.
+347 of {cite}`Bourbaki1989b`). Fox defined the compact-open topology in 1945 (pp. 429–430 of
+{cite}`Fox1945`; notes to Section 3.4 of {cite}`Engelking1989`). In 1937 Stone extended
+Weierstrass's theorem of 1885 on the approximation of functions by polynomials
+{cite:p}`Weierstrass1885` to compact Hausdorff spaces, and determined the closed ideals of their
+rings of continuous functions (Theorems 82 and 85 of {cite}`Stone1937`). Linearly ordered sets are
+examples of topological spaces in Hausdorff's book of 1914 (Chapter VII, p. 214 of
+{cite}`Hausdorff1914`). Topological spaces with a closed order were studied by Nachbin, in notes of
+1948 and a thesis of 1950 {cite:p}`Nachbin1965`. Baire introduced semicontinuous functions in 1899,
+for real functions of several real variables (§§5–7, pp. 6–7 of {cite}`Baire1899`), and Michael
+proved the theorem on continuous selections of set-valued maps in 1956 (Theorem 3.2'' of
 {cite}`Michael1956`). The small inductive dimension was defined by Urysohn in 1922 and by Menger in
 1923 (notes to Section 1.1 of {cite}`Engelking1978`). Stone represented distributive lattices by the
 compact open sets of certain $T_0$ spaces in 1937 (Theorem 15 of {cite}`Stone1937Lattices`).
