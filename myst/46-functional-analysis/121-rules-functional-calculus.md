@@ -140,9 +140,9 @@ $\sigma(a)=\sigma(a_1)\cup\dots\cup\sigma(a_n)$, and the formula holds for all $
 :::
 
 :::{prf:proof}
-The algebraic operations are defined coordinatewise. This gives the first claim, and the formula for $\sigma(a)$. The formula for
-$\sigma'(a)$ is in {prf:ref}`prop-quasi-spectrum-rules`. For the formula for $f(a)$ we apply
-{prf:ref}`prop-functional-calculus-homomorphisms` to the projections $A\to A_i$.
+The algebraic operations are defined coordinatewise. This gives the first claim. The formula for $\sigma(a)$ is
+{prf:ref}`prop-spectrum-products`, and the formula for $\sigma'(a)$ is in {prf:ref}`prop-quasi-spectrum-rules`. For the
+formula for $f(a)$ we apply {prf:ref}`prop-functional-calculus-homomorphisms` to the projections $A\to A_i$.
 :::
 
 :::{prf:theorem} Self-adjoint, unitary, and positive elements

@@ -68,7 +68,7 @@ Let $a,b\in A$ be self-adjoint.
 \end{proposition}
 
 \begin{proof}
-\uses{cor:spectral-bounds, cor:order-conjugation, thm:positive-negative-parts, cor:positive-cone}
+\uses{cor:spectral-bounds, cor:order-conjugation, thm:positive-negative-parts, cor:positive-cone, prop:unitisation}
 We may assume $A\neq0$, and we compute in $\widetilde{A}$. By Corollary~\ref{cor:positive-cone} the relation $\leq$ is transitive. (2) Let
 $r=\max\{\|a\|,\|b\|\}$. By Corollary~\ref{cor:spectral-bounds}, $-r\leq-\|a\|\leq a\leq x\leq b\leq\|b\|\leq r$, so $\|x\|\leq r$. (1) is
 (2) for $0\leq a\leq b$. (3) We have $-b\leq a-b\leq a$, and (2) applies. (4) We have $a\leq b\leq b_+\leq\|b_+\|$. So all
@@ -88,7 +88,7 @@ $a,b\in A$ the set $\{x\in A_{\mathrm{sa}}:a\leq x\leq b\}$ is closed, convex, a
 \end{proposition}
 
 \begin{proof}
-\uses{thm:functional-calculus-jointly-continuous, cor:positive-cone, prop:normal-norm, prop:order-norm}
+\uses{thm:functional-calculus-jointly-continuous, cor:positive-cone, prop:normal-norm, prop:order-norm, prop:unitisation}
 Let $(a_n)$ be a sequence in $A_+$ with the limit $a$, and let $r$ be an upper bound of the numbers $\|a_n\|$. Then
 $\sigma(a_n)\subseteq[0,r]$ in $\widetilde{A}$, and Theorem~\ref{thm:functional-calculus-jointly-continuous} gives
 $\sigma(a)\subseteq[0,r]$. The limit $a$ is self-adjoint, so $a\in A_+$. If $a$ and $-a$ are positive, then $\sigma(a)\subseteq\{0\}$ and
