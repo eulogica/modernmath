@@ -1,5 +1,5 @@
 ---
-description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, Dirichlet’s principle, and the regularity of weak solutions."
+description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, Dirichlet’s principle, the regularity of weak solutions, and maximum principles."
 ---
 
 (sec-about-partial-differential-equations)=
@@ -7,7 +7,8 @@ description: "Partial differential equations, the area 35-XX of MSC2020 in Moder
 
 This area of [ModernMath](#sec-modernmath) is the area 35-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the
-sub-area 35Jxx Elliptic equations and elliptic systems, [the Dirichlet problem](#sec-dirichlet-problem) for elliptic equations of second order, with weak solutions
+sub-area 35Bxx Qualitative properties of solutions to partial differential equations, maximum principles for elliptic equations of second order, for [classical solutions](#sec-classical-maximum-principles),
+for [weak solutions](#sec-maximum-principle-weak-solutions), and for [functions with weak derivatives of second order in $L^n$](#sec-aleksandrov-bakelman-pucci), and in the sub-area 35Jxx Elliptic equations and elliptic systems, [the Dirichlet problem](#sec-dirichlet-problem) for elliptic equations of second order, with weak solutions
 and Dirichlet's principle, and the regularity of the weak solutions [in the interior](#sec-interior-regularity) and [up to
 the boundary](#sec-boundary-regularity). Permanent tags assigned in this area begin
 with Z3.
