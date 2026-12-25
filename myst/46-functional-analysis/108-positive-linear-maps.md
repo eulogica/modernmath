@@ -228,7 +228,7 @@ order of the matrices of all sizes, with the remark that size two is enough (II.
 
 % formalisation-note
 
-In Mathlib, the file `Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean` by Fr\'ed\'eric Dupuis shows that positive linear maps
+In Mathlib, the file `Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean` by Frédéric Dupuis shows that positive linear maps
 are bounded. The results on functionals are in `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean` by Monica Omar, and
 the order under homomorphisms is in `Mathlib/Analysis/CStarAlgebra/Hom.lean` by Jireh Loreaux. The norm of a positive map between
 C*-algebras, the Kadison–Schwarz inequality, and its corollary are not in Mathlib.
