@@ -1,0 +1,318 @@
+\section{Primary decomposition}\label{sec:primary-decomposition}
+
+A primary decomposition of an ideal represents the ideal as an intersection of finitely many primary ideals, in the
+way in which a positive integer is a product of powers of prime numbers. In a commutative Noetherian ring every ideal
+has such a decomposition. The prime ideals that belong to its components are determined by the ideal, while the
+components themselves need not be. For example, in the ring $\mathbb{Z}$ the decomposition of the ideal $(12)$ is
+$(4)\cap(3)$, and in the polynomial ring $k[X,Y]$ over a field $k$ the ideal $(X^2,XY)$ is
+$(X)\cap(X^2,Y)$ and also $(X)\cap(X^2,XY,Y^2)$ (Example~\ref{ex:primary-decomposition}).
+
+This page contains primary ideals (Definition~\ref{def:primary-ideal} and Proposition~\ref{prop:primary-ideals});
+the prime ideals associated to a module (Definition~\ref{def:associated-prime-ideal} and
+Proposition~\ref{prop:associated-primes}), of which a finitely generated module over a Noetherian ring has only
+finitely many (Theorem~\ref{thm:prime-filtration}), and which include the minimal prime ideals over the
+annihilator (Proposition~\ref{prop:minimal-primes-are-associated}); primary decompositions
+(Definition~\ref{def:primary-decomposition}); their existence in Noetherian rings, the Lasker--Noether theorem
+(Lemma~\ref{lem:irreducible-ideals-are-primary} and Theorem~\ref{thm:lasker-noether}); the two uniqueness
+theorems (Theorems~\ref{thm:primary-decomposition-first-uniqueness}
+and~\ref{thm:primary-decomposition-second-uniqueness}); and examples
+(Example~\ref{ex:primary-decomposition}).
+
+\paragraph{Conventions.} On this page every ring is commutative with an identity element $1$, and the zero ring is
+allowed. Noetherian rings are those of Definition~\ref{def:chain-conditions}. The radical of an ideal $I$ is written
+$\sqrt{I}$ (Definition~\ref{def:radical-of-an-ideal}). For ideals $I_1,\dots,I_n$ we have
+$\sqrt{I_1\cap\dots\cap I_n}=\sqrt{I_1}\cap\dots\cap\sqrt{I_n}$, since $a^{m_i}\in I_i$ for all $i$ implies
+$a^m\in I_1\cap\dots\cap I_n$ for the largest $m$ of the $m_i$. For an ideal $I$ and an element $a$ of $R$ the ideal
+$\{r\in R:ra\in I\}$ is written $(I:a)$, and for an element $x$ of an $R$-module the ideal $\{r\in R:rx=0\}$, its
+annihilator, is written $\mathrm{ann}(x)$. So $(I:a)$ is the annihilator of the element $a+I$ of $R/I$. The annihilator
+$\mathrm{ann}(M)$ of a module $M$ is the intersection of the ideals $\mathrm{ann}(x)$ with $x\in M$. The intersection of an
+empty family of ideals of $R$ is $R$.
+
+\begin{definition}[Primary ideals]\label{def:primary-ideal}
+\uses{def:radical-of-an-ideal}
+\origin{\cite[Section~4, Definition~III]{Noether1921}}
+\source{\cite[Definition~7.4, p.~434]{Jacobson1989}; \cite[Section~6, p.~39]{Matsumura1986}}
+An ideal $Q$ of a commutative ring $R$ is \emph{primary} if $Q\neq R$ and, for all $a,b\in R$, $ab\in Q$ implies $a\in Q$ or
+$b\in\sqrt{Q}$. Equivalently, $R/Q$ is not zero and each of its zero divisors is nilpotent.
+\end{definition}
+
+Every prime ideal is primary. The primary ideals of $\mathbb{Z}$ are $(0)$ and the ideals $(p^n)$ with a
+prime number $p$ and $n\geq1$.
+
+\begin{proposition}[Properties of primary ideals]\label{prop:primary-ideals}
+\uses{def:primary-ideal, def:radical-of-an-ideal, def:prime-ideal}
+\origin{\cite[Section~4, Satz~V]{Noether1921}}
+\source{\cite[Propositions~7.24--7.26, p.~435]{Jacobson1989}; \cite[Theorem~6.7, p.~40]{Matsumura1986}}
+Let $R$ be a commutative ring.
+\begin{enumerate}
+\item If $Q$ is a primary ideal, then $\mathfrak{p}=\sqrt{Q}$ is a prime ideal, and it is contained in every prime ideal that
+  contains $Q$. The ideal $Q$ is then called $\mathfrak{p}$-\emph{primary}.
+\item If $Q$ is an ideal such that $\sqrt{Q}$ is a maximal ideal, then $Q$ is primary. In particular the powers
+  $\mathfrak{m}^n$ with $n\geq1$ of a maximal ideal $\mathfrak{m}$ are $\mathfrak{m}$-primary.
+\item If $Q_1,\dots,Q_n$, with $n\geq1$, are $\mathfrak{p}$-primary ideals for the same prime ideal $\mathfrak{p}$, then
+  $Q_1\cap\dots\cap Q_n$ is $\mathfrak{p}$-primary.
+\item Let $Q$ be a $\mathfrak{p}$-primary ideal, and let $a\in R$. If $a\in Q$, then $(Q:a)=R$. If $a\notin Q$, then
+  $(Q:a)$ is $\mathfrak{p}$-primary. If $a\notin\mathfrak{p}$, then $(Q:a)=Q$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:primary-ideal, def:radical-of-an-ideal, def:prime-ideal, thm:radical-intersection-of-primes, prop:prime-ideal-quotients, cor:maximal-ideals-exist}
+(1) The radical is an ideal, by Theorem~\ref{thm:radical-intersection-of-primes}, and $1\notin\sqrt{Q}$. Let
+$ab\in\sqrt{Q}$, so that $a^nb^n\in Q$ for some $n\geq1$. Then $a^n\in Q$ and $a\in\sqrt{Q}$, or $b^n\in\sqrt{Q}$ and
+$b\in\sqrt{Q}$. A prime ideal that contains $Q$ contains $\sqrt{Q}$.
+
+(2) Let $\mathfrak{m}=\sqrt{Q}$ be maximal. Then $Q\neq R$, as $\sqrt{R}=R$. A prime ideal that contains $Q$ contains
+$\mathfrak{m}$, and so is equal to it. By Proposition~\ref{prop:prime-ideal-quotients}(4) the ring $R/Q$ has
+$\mathfrak{m}/Q$ as its only prime ideal, and hence as its only maximal ideal. An element of $R/Q$ outside $\mathfrak{m}/Q$ is
+invertible, by Corollary~\ref{cor:maximal-ideals-exist}, and is not a zero divisor. The elements of $\mathfrak{m}/Q$ are
+nilpotent. So $Q$ is primary. Finally $\mathfrak{m}\subseteq\sqrt{\mathfrak{m}^n}\subseteq\sqrt{\mathfrak{m}}=\mathfrak{m}$.
+
+(3) Let $Q$ be the intersection. Then $\sqrt{Q}=\mathfrak{p}$ and $Q\neq R$. If $ab\in Q$ and $a\notin Q$, then $a\notin Q_i$ for some $i$.
+Since $ab\in Q_i$, we get $b\in\mathfrak{p}=\sqrt{Q}$.
+
+(4) The first statement is clear. Let $a\notin Q$. If $ra\in Q$, then $r\in\mathfrak{p}$. So $Q\subseteq(Q:a)\subseteq\mathfrak{p}$, and the
+radical of $(Q:a)$ is $\mathfrak{p}$. Moreover $1\notin(Q:a)$. Let $bc\in(Q:a)$ with $c\notin\mathfrak{p}$. Then $(ba)c\in Q$, so $ba\in Q$, that is,
+$b\in(Q:a)$. So $(Q:a)$ is primary. If $a\notin\mathfrak{p}$ and $ra\in Q$, then $r\in Q$; so $(Q:a)=Q$.
+\end{proof}
+
+\begin{definition}[Associated prime ideals]\label{def:associated-prime-ideal}
+\uses{def:prime-ideal}
+\source{\cite[Chapter~X, Section~2, p.~418]{Lang2002}; \cite[Section~6, p.~38]{Matsumura1986}}
+Let $M$ be a module over a commutative ring $R$. A prime ideal $\mathfrak{p}$ of $R$ is \emph{associated} to $M$ if
+$\mathfrak{p}=\mathrm{ann}(x)$ for some $x\in M$. The set of these prime ideals is written $\mathrm{Ass}(M)$.
+\end{definition}
+
+An element $x$ with $\mathrm{ann}(x)=\mathfrak{p}$ is not zero, and the submodule $Rx$ is isomorphic to $R/\mathfrak{p}$. So $\mathfrak{p}$ is
+associated to $M$ if and only if $M$ has a submodule isomorphic to $R/\mathfrak{p}$.
+
+\begin{proposition}[Properties of the associated prime ideals]\label{prop:associated-primes}
+\uses{def:associated-prime-ideal, def:chain-conditions}
+\source{\cite[Theorems~6.1 and~6.3, pp.~38--39]{Matsumura1986}; \cite[Chapter~X, Propositions~2.6, 2.9, and~2.12]{Lang2002}}
+Let $M$ be a module over a commutative ring $R$.
+\begin{enumerate}
+\item If $R$ is Noetherian, then the annihilator of every nonzero element of $M$ is contained in a prime ideal that is associated to
+  $M$. In particular $\mathrm{Ass}(M)\neq\varnothing$ if $M\neq0$.
+\item If $R$ is Noetherian, then the union of the prime ideals in $\mathrm{Ass}(M)$ is the set of the $r\in R$ such that $rx=0$ for
+  some nonzero $x\in M$.
+\item If $M'$ is a submodule of $M$, then $\mathrm{Ass}(M')\subseteq\mathrm{Ass}(M)\subseteq\mathrm{Ass}(M')\cup\mathrm{Ass}(M/M')$.
+\item If $\mathfrak{p}$ is a prime ideal of $R$, then $\mathrm{Ass}(R/\mathfrak{p})=\{\mathfrak{p}\}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:associated-prime-ideal, def:chain-conditions, prop:prime-ideal-quotients}
+(1) Let $x\in M$ be nonzero. As $R$ is Noetherian, there is a maximal element $\mathfrak{p}=\mathrm{ann}(y)$ in the set of the
+annihilators of nonzero elements of $M$ that contain $\mathrm{ann}(x)$. It is a proper ideal, since $y\neq0$. Let $ab\in\mathfrak{p}$ and
+$b\notin\mathfrak{p}$. Then $by\neq0$ and $\mathrm{ann}(by)\supseteq\mathfrak{p}$, so $\mathrm{ann}(by)=\mathfrak{p}$ by maximality. As
+$aby=0$, it follows that $a\in\mathfrak{p}$. So $\mathfrak{p}$ is prime.
+
+(2) If $\mathfrak{p}=\mathrm{ann}(x)$ is in $\mathrm{Ass}(M)$, then $x\neq0$ and every $r\in\mathfrak{p}$ satisfies $rx=0$. Conversely, if
+$rx=0$ with $x\neq0$, then $r\in\mathrm{ann}(x)$, which is contained in an associated prime ideal by (1).
+
+(4) The ring $R/\mathfrak{p}$ is an integral domain, by Proposition~\ref{prop:prime-ideal-quotients}(1), so every nonzero element of the module
+$R/\mathfrak{p}$ has the annihilator $\mathfrak{p}$.
+
+(3) The first inclusion is clear. Let $\mathfrak{p}=\mathrm{ann}(x)$ with $x\in M$. The module $Rx$ is isomorphic to $R/\mathfrak{p}$, so all its
+nonzero elements have the annihilator $\mathfrak{p}$, by the proof of (4). If $Rx\cap M'$ contains a nonzero element, then
+$\mathfrak{p}\in\mathrm{Ass}(M')$. If $Rx\cap M'=0$, then $Rx$ is mapped injectively into $M/M'$, the element $x+M'$ has the
+annihilator $\mathfrak{p}$, and $\mathfrak{p}\in\mathrm{Ass}(M/M')$.
+\end{proof}
+
+\begin{theorem}[Prime filtrations]\label{thm:prime-filtration}
+\uses{def:associated-prime-ideal, def:chain-conditions}
+\source{\cite[Theorems~6.4 and~6.5, p.~39]{Matsumura1986}; \cite[Chapter~X, Corollary~2.8, p.~419]{Lang2002}}
+Let $M$ be a finitely generated module over a commutative Noetherian ring $R$. There is a chain
+$0=M_0\subsetneq M_1\subsetneq\dots\subsetneq M_n=M$ of submodules and there are prime ideals $\mathfrak{p}_1,\dots,\mathfrak{p}_n$ of $R$
+such that $M_i/M_{i-1}\cong R/\mathfrak{p}_i$ for $i=1,\dots,n$. For every such chain
+$\mathrm{Ass}(M)\subseteq\{\mathfrak{p}_1,\dots,\mathfrak{p}_n\}$. In particular $\mathrm{Ass}(M)$ is finite.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:chain-conditions, prop:associated-primes, def:associated-prime-ideal}
+The module $M$ is Noetherian, by Proposition~\ref{prop:chain-conditions}(4). So among its submodules that have a chain as in the theorem, to which
+the zero submodule belongs, there is a maximal one, $N$. If $N\neq M$, then there is $\mathfrak{p}\in\mathrm{Ass}(M/N)$, by
+Proposition~\ref{prop:associated-primes}(1), and $M/N$ has a submodule $N'/N$ isomorphic to $R/\mathfrak{p}$. Then the chain of $N$ can be continued
+by $N'$, which contradicts the maximality of $N$. So $N=M$. Given a chain, Proposition~\ref{prop:associated-primes}(3) and~(4) show by induction on $i$
+that $\mathrm{Ass}(M_i)\subseteq\{\mathfrak{p}_1,\dots,\mathfrak{p}_i\}$.
+\end{proof}
+
+\begin{proposition}[Minimal prime ideals are associated]\label{prop:minimal-primes-are-associated}
+\uses{def:associated-prime-ideal, def:minimal-prime-ideal}
+\source{\cite[Theorem~6.5, p.~39]{Matsumura1986}}
+Let $M$ be a finitely generated module over a commutative Noetherian ring $R$. Every prime ideal that is minimal over
+$\mathrm{ann}(M)$ is associated to $M$. In particular, for an ideal $I$ of $R$ the prime ideals that are minimal over $I$ are in
+$\mathrm{Ass}(R/I)$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:prime-filtration, prop:prime-ideal-quotients, def:minimal-prime-ideal, def:associated-prime-ideal}
+Take a chain as in Theorem~\ref{thm:prime-filtration}. As $\mathfrak{p}_iM_i\subseteq M_{i-1}$, the product
+$\mathfrak{p}_1\cdots\mathfrak{p}_i$ annihilates $M_i$. On the other hand $\mathrm{ann}(M)$ annihilates $M_i/M_{i-1}$, so
+$\mathrm{ann}(M)\subseteq\mathfrak{p}_i$ for every $i$. Let $\mathfrak{p}$ be minimal over $\mathrm{ann}(M)$. Then
+$\mathfrak{p}_1\cdots\mathfrak{p}_n\subseteq\mathrm{ann}(M)\subseteq\mathfrak{p}$. As $\mathfrak{p}\neq R$, we have $n\geq1$, and by
+Proposition~\ref{prop:prime-ideal-quotients}(2) one of the $\mathfrak{p}_i$ is contained in $\mathfrak{p}$. By minimality, every
+$\mathfrak{p}_i$ that is contained in $\mathfrak{p}$ is equal to $\mathfrak{p}$.
+
+Let $i$ be the least index with $\mathfrak{p}_i=\mathfrak{p}$. For $j<i$ there is an element of $\mathfrak{p}_j$ outside $\mathfrak{p}$, and the
+product $s$ of these elements is not in $\mathfrak{p}$ and annihilates $M_{i-1}$. Let $x\in M_i$ be such that $x+M_{i-1}$ corresponds to
+$1+\mathfrak{p}$ under the isomorphism $M_i/M_{i-1}\cong R/\mathfrak{p}$. We claim that $\mathrm{ann}(sx)=\mathfrak{p}$. If $r\in\mathfrak{p}$, then
+$rx\in M_{i-1}$ and $rsx=0$. If $rsx=0$, then $rs\in\mathfrak{p}$, and so $r\in\mathfrak{p}$. This proves the claim and the first statement. The
+second is the case $M=R/I$, whose annihilator is $I$.
+\end{proof}
+
+\begin{definition}[Primary decompositions]\label{def:primary-decomposition}
+\uses{def:primary-ideal}
+\source{\cite[Section~7.13, pp.~435--436]{Jacobson1989}; \cite[Section~6, pp.~40--41]{Matsumura1986}}
+Let $I$ be an ideal of a commutative ring $R$. A \emph{primary decomposition} of $I$ is a representation
+\[
+I=Q_1\cap Q_2\cap\dots\cap Q_n
+\]
+with $n\geq0$ and primary ideals $Q_1,\dots,Q_n$, its \emph{components}. It is \emph{minimal} if the radicals $\sqrt{Q_1},\dots,\sqrt{Q_n}$ are
+distinct and no $Q_i$ contains the intersection of the other components.
+\end{definition}
+
+An ideal $I$ of $R$ is called \emph{irreducible} if $I\neq R$ and $I$ is not the intersection of two ideals that both contain it properly.
+
+\begin{lemma}[Irreducible ideals are primary]\label{lem:irreducible-ideals-are-primary}
+\uses{def:primary-ideal, def:chain-conditions}
+\origin{\cite[Section~4, Satz~VI]{Noether1921}}
+\source{\cite[Lemma~2, p.~438]{Jacobson1989}; \cite[Theorem~6.8, pp.~41--42]{Matsumura1986}}
+Every irreducible ideal of a commutative Noetherian ring is primary.
+\end{lemma}
+
+\begin{proof}
+\uses{def:primary-ideal, def:chain-conditions}
+Let $I$ be irreducible, and let $ab\in I$. The chain $(I:b)\subseteq(I:b^2)\subseteq\cdots$ becomes stationary, so there is $n\geq1$ with
+$(I:b^n)=(I:b^{n+1})$. We show that
+\[
+I=(I+(a))\cap(I+(b^n)).
+\]
+Let $x$ be in the intersection. As $x\in I+(a)$, we have $bx\in I$. Write $x=y+rb^n$ with $y\in I$. Then $rb^{n+1}=bx-by\in I$, so
+$r\in(I:b^{n+1})=(I:b^n)$, hence $rb^n\in I$ and $x\in I$. Since $I$ is irreducible, $I=I+(a)$ or $I=I+(b^n)$, that is, $a\in I$ or
+$b^n\in I$.
+\end{proof}
+
+\begin{theorem}[Lasker--Noether theorem]\label{thm:lasker-noether}
+\uses{def:primary-decomposition, def:chain-conditions}
+\origin{\cite[Satz~VII, p.~51, and Satz~XIII, p.~62]{Lasker1905}; \cite[Sections~2 and~5, Satz~II and Definition~IV]{Noether1921}}
+\source{\cite[Theorem~7.21, p.~439]{Jacobson1989}; \cite[Theorem~6.8, pp.~41--42]{Matsumura1986}}
+In a commutative Noetherian ring every ideal has a minimal primary decomposition.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:irreducible-ideals-are-primary, prop:primary-ideals, def:primary-decomposition, def:chain-conditions}
+We show first that every ideal is the intersection of finitely many irreducible ideals. Otherwise there is an ideal $I$ that is maximal
+among those that are not. It is neither $R$, the empty intersection, nor irreducible. So $I=J\cap K$ with ideals $J$ and $K$ that contain $I$
+properly. These are intersections of finitely many irreducible ideals, and hence so is $I$, a contradiction.
+
+By Lemma~\ref{lem:irreducible-ideals-are-primary} every ideal $I$ has a primary decomposition. If some of the components have the same
+radical, we replace them by their intersection, which is a primary ideal with this radical by Proposition~\ref{prop:primary-ideals}(3). When the radicals are
+distinct, we omit, one after the other, components that contain the intersection of the remaining ones. The result is minimal.
+\end{proof}
+
+\begin{theorem}[First uniqueness theorem]\label{thm:primary-decomposition-first-uniqueness}
+\uses{def:primary-decomposition, def:associated-prime-ideal, def:minimal-prime-ideal}
+\origin{\cite[Section~5, Satz~IX]{Noether1921}}
+\source{\cite[Theorem~7.18, p.~436, and Section~7.13, pp.~439--440]{Jacobson1989}; \cite[Theorem~6.8, pp.~41--42]{Matsumura1986}}
+Let $I$ be an ideal of a commutative Noetherian ring $R$, let $I=Q_1\cap\dots\cap Q_n$ be a minimal primary decomposition, and let
+$\mathfrak{p}_i=\sqrt{Q_i}$. Then
+\[
+\{\mathfrak{p}_1,\dots,\mathfrak{p}_n\}=\mathrm{Ass}(R/I).
+\]
+So the number $n$ and the prime ideals $\mathfrak{p}_i$ depend only on $I$. The prime ideals that are minimal over $I$ are the minimal
+elements of this set.
+\end{theorem}
+
+\begin{proof}
+\uses{def:primary-decomposition, def:associated-prime-ideal, prop:primary-ideals, prop:power-of-the-radical, prop:prime-avoidance, prop:minimal-primes, prop:minimal-primes-are-associated}
+The prime ideals in $\mathrm{Ass}(R/I)$ are the prime ideals of the form $(I:a)=(Q_1:a)\cap\dots\cap(Q_n:a)$ with $a\in R$.
+
+Let $1\leq i\leq n$. Since the decomposition is minimal, there is an $a$ that is in all $Q_j$ with $j\neq i$ and not in $Q_i$. By
+Proposition~\ref{prop:primary-ideals}(4), $(I:a)=(Q_i:a)$ is $\mathfrak{p}_i$-primary, and by Proposition~\ref{prop:power-of-the-radical} there is $m\geq1$
+with $\mathfrak{p}_i^m\subseteq(I:a)$. Let $m$ be the least such number. Then $\mathfrak{p}_i^{m-1}\not\subseteq(I:a)$; for $m=1$ this says that
+$a\notin I$. So there is $c\in\mathfrak{p}_i^{m-1}$ with $ca\notin I$, while $\mathfrak{p}_ica\subseteq I$. The element $ca$ is in all $Q_j$ with $j\neq i$ and
+hence not in $Q_i$. So $\mathfrak{p}_i\subseteq(I:ca)=(Q_i:ca)\subseteq\mathfrak{p}_i$, where the last inclusion holds by
+Proposition~\ref{prop:primary-ideals}(4). Hence $\mathfrak{p}_i=(I:ca)$ is in $\mathrm{Ass}(R/I)$.
+
+Conversely let $\mathfrak{p}=(I:a)$ be a prime ideal. It is the intersection of the ideals $(Q_i:a)$ with $a\notin Q_i$, since the others are equal to
+$R$, and there is at least one of these. By Proposition~\ref{prop:prime-avoidance}(2) there is $i$ with $a\notin Q_i$ and
+$(Q_i:a)\subseteq\mathfrak{p}$. The other inclusion holds too, so $\mathfrak{p}=(Q_i:a)$. The radical of this ideal is $\mathfrak{p}_i$, so
+$\mathfrak{p}=\sqrt{\mathfrak{p}}=\mathfrak{p}_i$.
+
+The ideals $\mathfrak{p}_i$ contain $I$, and by Proposition~\ref{prop:minimal-primes-are-associated} every prime ideal that is minimal over $I$ is one of
+them. If $\mathfrak{p}_i$ is minimal among $\mathfrak{p}_1,\dots,\mathfrak{p}_n$, it contains a prime ideal that is minimal over $I$, by
+Proposition~\ref{prop:minimal-primes}(1), and is therefore equal to it.
+\end{proof}
+
+\begin{theorem}[Second uniqueness theorem]\label{thm:primary-decomposition-second-uniqueness}
+\uses{def:primary-decomposition, def:localisation}
+\origin{\cite[Section~7, Satz~XIII]{Noether1921}}
+\source{\cite[Theorem~7.20, p.~438]{Jacobson1989}; \cite[Theorem~6.8, pp.~41--42]{Matsumura1986}}
+Let $I$ be an ideal of a commutative ring $R$ with a minimal primary decomposition $I=Q_1\cap\dots\cap Q_n$, let
+$\mathfrak{p}_i=\sqrt{Q_i}$, and let $\mathfrak{p}_i$ be minimal among $\mathfrak{p}_1,\dots,\mathfrak{p}_n$. Then
+\[
+Q_i=\{a\in R:sa\in I\text{ for some }s\in R\setminus\mathfrak{p}_i\}.
+\]
+This is the preimage in $R$ of the ideal of $R_{\mathfrak{p}_i}$ generated by $I$. So $Q_i$ depends only on $I$ and $\mathfrak{p}_i$. In particular, in a
+Noetherian ring the components that belong to the prime ideals minimal over $I$ are the same in all minimal primary decompositions of $I$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:primary-decomposition, prop:primary-ideals, thm:primes-of-a-localisation, thm:localisation-universal-property, thm:primary-decomposition-first-uniqueness}
+If $sa\in I$ with $s\notin\mathfrak{p}_i$, then $sa\in Q_i$ and $a\in Q_i$, since $Q_i$ is primary. Conversely let $a\in Q_i$. For $j\neq i$ the
+ideal $\mathfrak{p}_j$ is not contained in $\mathfrak{p}_i$, as $\mathfrak{p}_i$ is minimal and the $\mathfrak{p}_j$ are distinct. So there is an
+$s_j\in\mathfrak{p}_j\setminus\mathfrak{p}_i$, and a power of it is in $Q_j$. The product $s$ of these powers, with $s=1$ if $n=1$, is not in the prime ideal
+$\mathfrak{p}_i$, and $sa$ is in $Q_i$ and in every $Q_j$ with $j\neq i$. So $sa\in I$.
+
+Let $S=R\setminus\mathfrak{p}_i$. By Theorem~\ref{thm:primes-of-a-localisation}(1) the ideal of $R_{\mathfrak{p}_i}$ generated by $I$ consists of the fractions $b/t$ with
+$b\in I$ and $t\in S$. If $a/1=b/t$, then $u(ta-b)=0$ for some $u\in S$, so $(ut)a\in I$ with $ut\in S$. Conversely, if $sa\in I$ with $s\in S$, then
+$a/1=(sa)/s$. So the set in the theorem is the preimage of this ideal. The last statement follows from
+Theorem~\ref{thm:primary-decomposition-first-uniqueness}.
+\end{proof}
+
+\begin{example}[Two decompositions of an ideal]\label{ex:primary-decomposition}
+\uses{def:primary-decomposition, prop:primary-ideals, thm:primary-decomposition-first-uniqueness, thm:primary-decomposition-second-uniqueness}
+\origin{\cite[Section~4, footnote~17]{Noether1921}}
+\source{\cite[Exercise~6.6, p.~42]{Matsumura1986}; \cite[Section~7.13, p.~436]{Jacobson1989}}
+Let $k$ be a field and $I=(X^2,XY)$ in $R=k[X,Y]$. Then
+\[
+I=(X)\cap(X^2,Y)=(X)\cap(X^2,XY,Y^2).
+\]
+To see this, let $f=Xg$. If $f\in(X^2,Y)$, then setting $Y=0$ shows that $g(X,0)$ is divisible by $X$, so $g\in(X,Y)$ and $f\in I$. If
+$f$ is in $(X^2,XY,Y^2)$, the ideal of the polynomials without terms of degree less than $2$, then $g$ has no constant term, so again $g\in(X,Y)$ and $f\in I$. The other inclusions are clear.
+The ideal $(X)$ is prime. The ideals $(X^2,Y)$ and $(X^2,XY,Y^2)=(X,Y)^2$ have the maximal ideal $(X,Y)$ as radical, so they are primary by
+Proposition~\ref{prop:primary-ideals}(2). They do not contain $X$, and $(X)$ contains neither of them. So both decompositions are minimal.
+
+By Theorem~\ref{thm:primary-decomposition-first-uniqueness}, $\mathrm{Ass}(R/I)$ consists of $(X)$ and $(X,Y)$. Only $(X)$ is minimal over $I$, and the component
+$(X)$ is in every minimal decomposition, by Theorem~\ref{thm:primary-decomposition-second-uniqueness}. The component with the radical
+$(X,Y)$ is not unique. The radical of $I$ is the prime ideal $(X)$, and yet $I$ is not primary, since $XY\in I$, while $X\notin I$ and $Y\notin(X)$.
+
+A power of a prime ideal need not be primary either. Let $A=k[X,Y,Z]/(XY-Z^2)$, let $x,y,z$ be the classes of the variables, and let
+$\mathfrak{p}=(x,z)$. It is a prime ideal, since $A/\mathfrak{p}\cong k[Y]$. We have $xy=z^2\in\mathfrak{p}^2$ and $y\notin\mathfrak{p}$. But
+$x\notin\mathfrak{p}^2$, because the polynomials in $(X^2,XZ,Z^2,XY-Z^2)$ have no terms of degree less than $2$. So $\mathfrak{p}^2$ is not primary.
+\end{example}
+
+\history
+
+The decomposition of ideals into primary ideals goes back to Lasker, who proved in 1905 that every ideal of forms with complex coefficients, a module in his
+terms, is the intersection of primary ideals and of an ideal whose forms have no common zero, and that the same holds for polynomials with integral
+coefficients \cite[Satz~VII and Satz~XIII]{Lasker1905}. He used the theory of elimination, and his definition of a primary ideal contains a condition on the dimension of the set of its common zeros.
+
+Noether showed in 1921 that the decomposition depends only on the condition that every ideal is finitely generated. In her paper the primary ideals are
+defined as in Definition~\ref{def:primary-ideal}, every ideal is an intersection of finitely many irreducible ideals, these are primary, and the prime ideals of the
+components and the isolated components are determined by the ideal \cite[Sections~2, 4, 5, and~7]{Noether1921}. The ideal $(X^2,XY)$ is an example in this
+paper. She names Lasker and Macaulay as her predecessors for polynomial rings \cite[Introduction]{Noether1921}. In 1927 she gave a simpler proof
+that every ideal is an intersection of primary ideals \cite[p.~27 and Section~6]{Noether1927}.
+
+The text on this page follows the books of Jacobson \cite[Section~7.13]{Jacobson1989}, Matsumura \cite[Section~6]{Matsumura1986}, and Lang
+\cite[Chapter~X, Section~2]{Lang2002}. Jacobson and Matsumura treat, more generally, submodules of a module in place of ideals.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib. Primary ideals and submodules are in
+\nolinkurl{Mathlib/RingTheory/IsPrimary.lean} and \nolinkurl{Mathlib/RingTheory/Ideal/IsPrimary.lean} (by Kenny Lau and Yakov Pechersky), associated prime
+ideals are in the directory \nolinkurl{Mathlib/RingTheory/Ideal/AssociatedPrime} (by Andrew Yang and Jinzhao Pan), and primary decompositions are in
+\nolinkurl{Mathlib/RingTheory/Lasker.lean} (by Thomas Browning and Yakov Pechersky). Mathlib treats submodules of a module, and it calls a prime ideal associated
+if it is the radical of an annihilator $\mathrm{ann}(x)$. For Noetherian rings this is the same as Definition~\ref{def:associated-prime-ideal}, and with it
+the first uniqueness theorem holds in every commutative ring.
