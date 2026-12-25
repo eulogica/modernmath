@@ -6980,14 +6980,6 @@
    "start": 274,
    "kind": "theorem"
   },
-  "Complex.affine_of_mapsTo_ball_of_exists_norm_dslope_eq_div'": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 334,
-   "end": 340,
-   "start": 325,
-   "kind": "theorem"
-  },
   "Complex.analyticOnNhd_iff_differentiableOn": {
    "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
    "module": "Mathlib.Analysis.Complex.CauchyIntegral",
@@ -7081,22 +7073,6 @@
    "line": 70,
    "end": 86,
    "start": 67,
-   "kind": "theorem"
-  },
-  "Complex.dist_le_div_mul_dist_of_mapsTo_ball": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 189,
-   "end": 195,
-   "start": 184,
-   "kind": "theorem"
-  },
-  "Complex.dist_le_mul_div_pow_of_mapsTo_ball_of_isLittleO": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 145,
-   "end": 182,
-   "start": 137,
    "kind": "theorem"
   },
   "Complex.eqOn_closure_of_eqOn_frontier": {
@@ -7307,22 +7283,6 @@
    "start": 903,
    "kind": "theorem"
   },
-  "Complex.norm_deriv_le_div_of_mapsTo_ball": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 250,
-   "end": 254,
-   "start": 246,
-   "kind": "theorem"
-  },
-  "Complex.norm_deriv_le_one_of_mapsTo_ball": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 261,
-   "end": 263,
-   "start": 256,
-   "kind": "theorem"
-  },
   "Complex.norm_eqOn_of_isPreconnected_of_isMaxOn": {
    "file": "Mathlib/Analysis/Complex/AbsMax.lean",
    "module": "Mathlib.Analysis.Complex.AbsMax",
@@ -7353,14 +7313,6 @@
    "line": 48,
    "end": 68,
    "start": 44,
-   "kind": "theorem"
-  },
-  "Complex.norm_le_norm_of_mapsTo_ball": {
-   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
-   "module": "Mathlib.Analysis.Complex.Schwarz",
-   "line": 234,
-   "end": 237,
-   "start": 230,
    "kind": "theorem"
   },
   "Complex.orthonormalBasisOneI": {
