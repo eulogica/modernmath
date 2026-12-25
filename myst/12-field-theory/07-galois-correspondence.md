@@ -212,3 +212,8 @@ The correspondence for infinite extensions uses a topology on the Galois group. 
 Galois extensions and the correspondence are treated in `Mathlib/FieldTheory/Galois/Basic.lean` by Thomas Browning, Patrick Lutz, Yongle Hu, and Jingting Wang, and the Galois group of a polynomial in
 `Mathlib/FieldTheory/PolynomialGaloisGroup.lean` by Thomas Browning and Patrick Lutz. The fixed field of a finite group is in `Mathlib/FieldTheory/Fixed.lean` by Kenny Lau. The
 correspondence for infinite extensions is in `Mathlib/FieldTheory/Galois/Infinite.lean` by Nailin Guan. Mathlib defines the Galois group for each polynomial, also if it is not separable, as the group of automorphisms of a splitting field.
+Some claims of this page were not found in Mathlib, but they are in Tau Ceti, in files by the Tau Ceti contributors. For {prf:ref}`thm-galois-characterisations` these are the criterion with the fixed field
+for infinite extensions, in `TauCeti/FieldTheory/Galois/FiniteIndex.lean`, and that the number of the automorphisms divides the degree, in `TauCeti/FieldTheory/Galois/FixedField.lean`. For
+{prf:ref}`thm-galois-translation`(2) it is the description of the image, in `TauCeti/FieldTheory/Galois/FiberProduct.lean`. For {prf:ref}`prop-galois-group-roots` these are that the degree divides $n!$, in
+`TauCeti/FieldTheory/GaloisGroups/Degree.lean`, and that $f$ is irreducible if the group acts transitively, in `TauCeti/FieldTheory/GaloisGroups/Orbits.lean`. The orders of the two groups over $\mathbb{Q}$ in
+{prf:ref}`ex-galois-groups` are computed in `TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean` and `TauCeti/FieldTheory/GaloisGroups/Cubic.lean`.

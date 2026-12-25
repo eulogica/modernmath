@@ -284,3 +284,5 @@ fields are defined in `Mathlib/FieldTheory/IntermediateField/Basic.lean` by Anne
 extension is in `Mathlib/FieldTheory/AlgebraicClosure.lean` by Junyan Xu and Jiedong Jiang. In Mathlib the minimal polynomial of an element
 that is not algebraic is $0$. The degree is the natural number `Module.finrank`, which is $0$ for an infinite extension, or the cardinal
 number `Module.rank`.
+The bound for the degree in {prf:ref}`thm-finite-extensions`(2) was not found in Mathlib, but it is in Tau Ceti, in
+`TauCeti/FieldTheory/IntermediateField/Adjoin/Finrank.lean` by the Tau Ceti contributors.

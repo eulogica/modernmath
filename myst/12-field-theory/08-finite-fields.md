@@ -265,3 +265,8 @@ The sums of powers, the number of elements, and the Frobenius automorphism are t
 `Mathlib/FieldTheory/Finite/Basic.lean` by Chris Hughes, Joey van Langen, and Casper Putz. The existence and the uniqueness are in `Mathlib/FieldTheory/Finite/GaloisField.lean` by Aaron Anderson, Alex J.
 Best, Johan Commelin, Eric Rodriguez, and Ruben Van de Velde, and the irreducible polynomials in `Mathlib/FieldTheory/Finite/Extension.lean` by Kenny Lau and Kevin Buzzard. The Chevalley–Warning
 theorem is in `Mathlib/FieldTheory/ChevalleyWarning.lean` by Johan Commelin.
+Some claims of this page were not found in Mathlib, but they are in Tau Ceti, in files by the Tau Ceti contributors. That $K$ consists of the solutions of $x^q=x$ in an extension is in Mathlib if $q$ is a prime number, and in general in
+`TauCeti/FieldTheory/Finite/FrobeniusFixed.lean`. The roots of the minimal polynomial in {prf:ref}`thm-finite-field-galois-group`(1) are in `TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean`. The subfields with a
+given number of elements are treated in `TauCeti/Algebra/CharP/Frobenius/Fixed.lean` and, for the fields in {prf:ref}`ex-frobenius-not-closed`, in
+`TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`. The irreducible factors of $X^{q^n}-X$ are in `TauCeti/FieldTheory/Finite/Irreducible.lean`, and the number of the irreducible polynomials of a given degree is in
+`TauCeti/FieldTheory/Finite/Irreducible/Count.lean`.

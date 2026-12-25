@@ -132861,6 +132861,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IntermediateField.eq_iff_finrank_eq_of_isCyclic",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IntermediateField.finrank_adjoin_range_le_prod",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/IntermediateField/Adjoin/Finrank.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:finite-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IntermediateField.isGalois_fixedField_of_isAlgebraic",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Galois/FiniteIndex.lean",
+  "kind": "instance",
+  "line": 221,
+  "labels": [
+   "thm:galois-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IntermediateField.mem_range_restrictNormalHomSupProd_iff",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Galois/FiberProduct.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:galois-translation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IntermediateField.restrictNormalHomSupProd_bijective_of_inf_eq_bot",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Galois/FiberProduct.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:galois-translation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
@@ -133404,6 +133469,71 @@
   "line": 93,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.natCard_gal_dvd_factorial_natDegree",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/GaloisGroups/Degree.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:galois-group-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Irreducible/Count.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.separable_X_pow_card_pow_sub_X",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Polynomial.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.sum_divisors_mul_ncard_monicIrreduciblesOfDegree",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Irreducible/Count.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:irreducible-polynomials-finite-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -134409,6 +134539,84 @@
   "line": 247,
   "labels": [
    "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.aroots_eq_map_pow_card_pow",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:finite-field-galois-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.isIntegral_and_natDegree_minpoly_eq_of_orderOf_eq",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "thm:finite-field-galois-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.pow_card_eq_self_iff_mem_range_algebraMap",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/FrobeniusFixed.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:finite-field-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.pow_card_pow_injOn_of_aeval_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:finite-field-galois-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.prod_X_sub_C_eq_X_pow_card_sub_X",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/ProdXSubC.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:finite-field-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteField.splits_minpoly",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:finite-field-galois-group"
   ],
   "sha256": null,
   "group": 2,
@@ -135518,6 +135726,32 @@
   "line": 217,
   "labels": [
    "def:bounded-mean-oscillation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Multiquadratic.card_aut_adjoin_sqrt_two_three",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:galois-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Multiquadratic.card_quadratic_intermediateField_adjoin_sqrt_primes",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Multiquadratic/Prime/Subfield/Count.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "ex:galois-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -139018,6 +139252,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_frobeniusFixedSubfield",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "ex:frobenius-not-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coe_w1pVanishingOnSubmodule",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
@@ -139103,6 +139350,20 @@
   "line": 228,
   "labels": [
    "lem:potential-mean-value"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_frobeniusFixedSubfield_of_natCard",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "ex:frobenius-not-closed",
+   "thm:finite-field-subfields"
   ],
   "sha256": null,
   "group": 2,
@@ -139330,6 +139591,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_mem_frobeniusFixedSubfield",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "ex:frobenius-not-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_monic_irreducible_natDegree_eq",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/DifferenceQuotient.lean",
@@ -139409,6 +139696,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "ex:frobenius-not-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.fourier_besselKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
@@ -139416,6 +139716,32 @@
   "line": 159,
   "labels": [
    "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.frobeniusFixedSubfield_inf",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.frobeniusFixedSubfield_le_of_dvd",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "thm:finite-field-subfields"
   ],
   "sha256": null,
   "group": 2,
@@ -139826,6 +140152,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isPretransitive_iff_irreducible",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/GaloisGroups/Orbits.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:galois-group-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
@@ -139891,6 +140230,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_frobeniusFixedSubfield",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mycielski",
   "source": "tauceti",
   "file": "TauCeti/Topology/Baire/Mycielski.lean",
@@ -139904,6 +140256,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.natCard_algEquiv_dvd_finrank",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Galois/FixedField.lean",
+  "kind": "theorem",
+  "line": 843,
+  "labels": [
+   "thm:galois-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.natCard_frobeniusFixedSubring_of_splits",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.natCard_gal_X_pow_three_sub_two",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/GaloisGroups/Cubic.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "ex:galois-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_normedBumpLp_le_one",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -139911,6 +140302,19 @@
   "line": 182,
   "labels": [
    "lem:mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.normalClosure_le_iff_le_of_normal",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Normal/Closure.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:normal-closure"
   ],
   "sha256": null,
   "group": 2,
