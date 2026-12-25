@@ -26,7 +26,8 @@ had a tag keep it.
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
-  Zermelo–Fraenkel set theory, and descriptive set theory: actions of Polish groups, standard Borel
+  Zermelo–Fraenkel set theory; forcing notions with their generic filters and chain conditions,
+  and the $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard Borel
   spaces and the Borel hierarchy, the classification of equivalence relations by Borel
   reducibility, and ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
@@ -87,7 +88,9 @@ completed the work of Davis, Putnam, and Robinson {cite:p}`Matiyasevich1970`.
 Set theory began with Cantor, who proved in 1874 that the real numbers cannot be enumerated
 {cite:p}`Cantor1874` and introduced the transfinite ordinals in 1883 {cite:p}`Cantor1883`.
 Zermelo derived the well-ordering of every set from the axiom of choice in 1904
-{cite:p}`Zermelo1904` and gave the first system of axioms in 1908 {cite:p}`Zermelo1908`.
+{cite:p}`Zermelo1904` and gave the first system of axioms in 1908 {cite:p}`Zermelo1908`. Cohen
+introduced forcing in 1963 to prove that the continuum hypothesis does not follow from the axioms
+{cite:p}`Cohen1963`.
 Descriptive set theory grew out of Lebesgue's memoir of 1905 on the Borel sets
 {cite:p}`Lebesgue1905`, in which Souslin found an error that led to the analytic sets
 {cite:p}`Souslin1917`. Borel reducibility of equivalence relations was introduced at the end of

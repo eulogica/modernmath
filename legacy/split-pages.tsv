@@ -1642,3 +1642,6 @@
 /latex/sec-unit-regular.html	/latex/sec-separative-exchange-rings.html	rem:separativity-extension
 /latex/sec-unit-regular.html	/latex/sec-separative-exchange-rings.html	sec:separativity-exchange
 /latex/sec-unit-regular.html	/latex/sec-separative-exchange-rings.html	thm:separativity-extension
+# The delta-system lemma left the entry on opposite algebras for the entry of its subject (issue 410).
+/functional-analysis/opposite-algebras/	/mathematical-logic/delta-system-lemma/	lem-delta-system
+/latex/sec-opposite-algebras.html	/latex/sec-delta-system-lemma.html	lem:delta-system
