@@ -30,7 +30,7 @@ field of rational numbers. They begin with the
 [trace, the norm, and the discriminant](#sec-trace-norm-discriminant-field-extension) of a finite extension of fields. Then they treat the
 [ring of integers](#sec-ring-of-integers-number-field) of a number field with its integral bases, the
 [infinite places](#sec-infinite-places-number-field), the norm of an ideal and the finiteness of the
-[class number](#sec-class-number-number-field), and [Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Quadratic fields are the
+[class number](#sec-class-number-of-number-fields), and [Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Quadratic fields are the
 main examples. Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

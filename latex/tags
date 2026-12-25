@@ -10961,7 +10961,7 @@ M05P def:canonical-embedding
 M05Q thm:canonical-embedding-covolume
 M05R cor:canonical-embedding-density
 M05S ex:infinite-places
-M05T sec:class-number-number-field
+M05T sec:class-number-of-number-fields
 M05U def:ideal-norm
 M05V thm:ideal-norm-multiplicative
 M05W prop:ideal-norm-rules

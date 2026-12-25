@@ -1,4 +1,4 @@
-(sec-class-number-number-field)=
+(sec-class-number-of-number-fields)=
 # The class number of a number field
 
 The class number of a number field $K$ is the order of the ideal class group of its ring of integers. This group is finite. For example, the class number of $\mathbb{Q}(i)$ is $1$, and the class number of $\mathbb{Q}(\sqrt{-5})$ is $2$. So $\mathbb{Z}[\sqrt{-5}\,]$ is not a principal ideal domain. The class number is $1$ if and only if every ideal of
