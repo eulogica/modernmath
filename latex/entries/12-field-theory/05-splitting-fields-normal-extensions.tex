@@ -160,7 +160,7 @@ Let $K$ be a field. Every set of nonzero polynomials in $K[X]$ has a splitting f
 \end{theorem}
 
 \begin{proof}
-\uses{thm:zorn-lemma, thm:splitting-field, prop:algebraically-closed, thm:algebraic-generation}
+\uses{thm:splitting-field, prop:algebraically-closed, thm:algebraic-generation, cor:maximal-ideals-exist}
 Let $\mathcal{F}$ be a set of nonzero polynomials in $K[X]$. We may omit the constant polynomials and divide each of the others by its leading coefficient. So we assume that every
 $f\in\mathcal{F}$ is monic of degree $n_f\geq1$. Let $A$ be the ring of polynomials over $K$ in the indeterminates $T_{f,i}$ with $f\in\mathcal{F}$ and
 $1\leq i\leq n_f$. For $f\in\mathcal{F}$ we write
@@ -174,8 +174,7 @@ Theorem~\ref{thm:splitting-field}(1) the product of the elements of $\mathcal{F}
 $f=\prod_i(X-a_{f,i})$ with $a_{f,i}\in E$. Let $\theta\colon A\to E$ be the homomorphism that is the identity on $K$ and maps $T_{f,i}$ to $a_{f,i}$ if $f\in\mathcal{F}_0$, and to
 $0$ otherwise. Then $\theta(c_{f,j})=0$ for $f\in\mathcal{F}_0$. So $1=\theta(1)=0$, which is impossible.
 
-The union of a nonempty chain of ideals that contain $I$ and do not contain $1$ is again such an ideal. So by Theorem~\ref{thm:zorn-lemma}(2) $I$ is contained in a maximal ideal $J$
-of $A$. Let $L=A/J$. This is a field, and it is an extension of $K$. Let $t_{f,i}$ be the class of $T_{f,i}$ in $L$. Then $f=\prod_i(X-t_{f,i})$ in $L[X]$ for each
+So by Corollary~\ref{cor:maximal-ideals-exist} $I$ is contained in a maximal ideal $J$ of $A$. Let $L=A/J$. This is a field, and it is an extension of $K$. Let $t_{f,i}$ be the class of $T_{f,i}$ in $L$. Then $f=\prod_i(X-t_{f,i})$ in $L[X]$ for each
 $f\in\mathcal{F}$, because $c_{f,j}\in J$. The elements $t_{f,i}$ generate the ring $L$ over $K$. So $L$ is a splitting field of $\mathcal{F}$ over $K$.
 
 Now let $\mathcal{F}$ be the set of all irreducible polynomials in $K[X]$, and let $L$ be a splitting field of $\mathcal{F}$ over $K$. By Theorem~\ref{thm:algebraic-generation} $L/K$ is

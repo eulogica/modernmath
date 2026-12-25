@@ -158,8 +158,7 @@ We claim that $1\notin I$. Otherwise $1$ is a linear combination with coefficien
 $f=\prod_i(X-a_{f,i})$ with $a_{f,i}\in E$. Let $\theta\colon A\to E$ be the homomorphism that is the identity on $K$ and maps $T_{f,i}$ to $a_{f,i}$ if $f\in\mathcal{F}_0$, and to
 $0$ otherwise. Then $\theta(c_{f,j})=0$ for $f\in\mathcal{F}_0$. So $1=\theta(1)=0$, which is impossible.
 
-The union of a nonempty chain of ideals that contain $I$ and do not contain $1$ is again such an ideal. So by {prf:ref}`thm-zorn-lemma`(2) $I$ is contained in a maximal ideal $J$
-of $A$. Let $L=A/J$. This is a field, and it is an extension of $K$. Let $t_{f,i}$ be the class of $T_{f,i}$ in $L$. Then $f=\prod_i(X-t_{f,i})$ in $L[X]$ for each
+So by {prf:ref}`cor-maximal-ideals-exist` $I$ is contained in a maximal ideal $J$ of $A$. Let $L=A/J$. This is a field, and it is an extension of $K$. Let $t_{f,i}$ be the class of $T_{f,i}$ in $L$. Then $f=\prod_i(X-t_{f,i})$ in $L[X]$ for each
 $f\in\mathcal{F}$, because $c_{f,j}\in J$. The elements $t_{f,i}$ generate the ring $L$ over $K$. So $L$ is a splitting field of $\mathcal{F}$ over $K$.
 
 Now let $\mathcal{F}$ be the set of all irreducible polynomials in $K[X]$, and let $L$ be a splitting field of $\mathcal{F}$ over $K$. By {prf:ref}`thm-algebraic-generation` $L/K$ is

@@ -28,6 +28,7 @@ polynomials in $X$ with coefficients in a field $K$ is denoted by $K[X]$. A poly
 irreducible polynomial is not constant.
 
 \begin{definition}[Field extensions]\label{def:field-extension}
+\uses{def:dimension}
 \source{\cite[Chapter~V, Section~1]{Lang2002}; \cite[Tag~09G3]{StacksProject}; \cite[Chapter~III, Theorems~5.1 and~5.2]{Lang2002}}
 Let $K$ be a field.
 \begin{enumerate}
@@ -47,7 +48,7 @@ Let $K$ be a field.
 \end{definition}
 
 \begin{theorem}[Tower law]\label{thm:tower-law}
-\uses{def:field-extension}
+\uses{def:field-extension, def:vector-space-basis, def:cardinal-operations}
 \origin{\cite[\S~7, Theorem~2]{Steinitz1910} for finite extensions}
 \source{\cite[Chapter~V, Proposition~1.2]{Lang2002}; \cite[Tag~09G9]{StacksProject}}
 Let $K\subseteq L\subseteq M$ be fields, let $(a_i)_{i\in I}$ be a basis of $L$ over $K$, and let $(b_j)_{j\in J}$ be a basis of $M$ over $L$.
@@ -287,7 +288,7 @@ algebraic elements form a field, and the transitivity of algebraic extensions
 \cite[\S~7, Theorems~1 to~9]{Steinitz1910}.
 
 The proofs on this page follow the book of Lang \cite[Chapter~V, Section~1]{Lang2002} and the Stacks Project \cite[Tag~09FA]{StacksProject}. Lang's book also contains the facts
-about polynomials and about bases of vector spaces that are used here \cite[Chapters~III and~IV]{Lang2002}.
+about polynomials that are used here \cite[Chapter~IV]{Lang2002}. Bases of vector spaces are treated on Page~\ref{sec:bases-and-dimension}.
 
 % formalisation-note
 

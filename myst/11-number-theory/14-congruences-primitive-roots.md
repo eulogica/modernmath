@@ -73,6 +73,8 @@ $i=2,\dots,k$, and by {prf:ref}`prop-coprime-divisibility`(3) and induction $N$ 
 have $N$ elements, so it is bijective.
 :::
 
+The first statement is the case of the ideals $n_i\mathbb{Z}$ of $\mathbb{Z}$ in {prf:ref}`thm-chinese-remainder`.
+
 :::{prf:definition} Euler's totient function
 :label: def-euler-totient
 
@@ -212,6 +214,8 @@ $$
 
 by {prf:ref}`prop-totient-values`(4), and so $\psi(d)=\varphi(d)$ for all $d$.
 :::
+
+The existence of primitive roots modulo $p$ is the case of the field $\mathbb{Z}/p\mathbb{Z}$ in {prf:ref}`thm-finite-multiplicative-subgroups`.
 
 :::{prf:lemma} Orders modulo prime powers
 :label: lem-orders-prime-powers
