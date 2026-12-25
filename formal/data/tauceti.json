@@ -331,6 +331,14 @@
    "start": 895,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.hochschildBimoduleCohomology": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HochschildCohomology/Complex.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HochschildCohomology.Complex",
+   "line": 126,
+   "end": 127,
+   "start": 124,
+   "kind": "abbrev"
+  },
   "ContinuousLinearMap.index": {
    "file": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean",
    "module": "TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index",
@@ -1090,6 +1098,46 @@
    "end": 127,
    "start": 116,
    "kind": "def"
+  },
+  "SSet.homologyL1Seminorm": {
+   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+   "module": "TauCeti.AlgebraicTopology.SimplicialSet.Homology.L1Norm",
+   "line": 153,
+   "end": 156,
+   "start": 151,
+   "kind": "def"
+  },
+  "SSet.homologyL1Seminorm_add_le": {
+   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+   "module": "TauCeti.AlgebraicTopology.SimplicialSet.Homology.L1Norm",
+   "line": 273,
+   "end": 287,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "SSet.homologyL1Seminorm_homologyMap_le_mul": {
+   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+   "module": "TauCeti.AlgebraicTopology.SimplicialSet.Homology.L1Norm",
+   "line": 230,
+   "end": 240,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "SSet.homologyL1Seminorm_neg": {
+   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+   "module": "TauCeti.AlgebraicTopology.SimplicialSet.Homology.L1Norm",
+   "line": 268,
+   "end": 270,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "SSet.homologyL1Seminorm_zsmul": {
+   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+   "module": "TauCeti.AlgebraicTopology.SimplicialSet.Homology.L1Norm",
+   "line": 349,
+   "end": 360,
+   "start": 347,
+   "kind": "theorem"
   },
   "SchwartzMap.denseRange_toBesselPotentialSpaceCLM": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean",
@@ -2450,6 +2498,14 @@
    "end": 814,
    "start": 807,
    "kind": "lemma"
+  },
+  "TauCeti.IsAmenable": {
+   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.Amenable.Basic",
+   "line": 71,
+   "end": 77,
+   "start": 63,
+   "kind": "def"
   },
   "TauCeti.IsDeltaSystem": {
    "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
@@ -6443,6 +6499,14 @@
    "start": 261,
    "kind": "theorem"
   },
+  "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one": {
+   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.Amenable.Cohomology",
+   "line": 45,
+   "end": 59,
+   "start": 43,
+   "kind": "theorem"
+  },
   "TauCeti.isBounded_roomsAndPassages": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
@@ -7858,6 +7922,14 @@
    "end": 206,
    "start": 190,
    "kind": "theorem"
+  },
+  "lp.bcfDualEquiv": {
+   "file": "TauCeti/Analysis/Normed/Lp/BoundedContinuous.lean",
+   "module": "TauCeti.Analysis.Normed.Lp.BoundedContinuous",
+   "line": 311,
+   "end": 312,
+   "start": 309,
+   "kind": "def"
   }
  }
 }

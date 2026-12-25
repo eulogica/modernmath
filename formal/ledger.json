@@ -11364,6 +11364,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CircleDeg1Lift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "structure",
+  "line": 129,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.dist_map_map_zero_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.dist_map_zero_translationNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.tendsto_translationNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 685,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "def",
+  "line": 550,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_of_eq_add_int",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 728,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_translate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 699,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Classical.allZFSetDefinable",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
@@ -135471,6 +135562,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.hochschildBimoduleCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/HochschildCohomology/Complex.lean",
+  "kind": "abbrev",
+  "line": 126,
+  "labels": [
+   "def:bounded-cohomology-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.index",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean",
@@ -136703,6 +136807,71 @@
   "line": 119,
   "labels": [
    "prop:homology-free-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "def:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm_add_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm_homologyMap_le_mul",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm_neg",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm_zsmul",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:homology-seminorm"
   ],
   "sha256": null,
   "group": 2,
@@ -138921,6 +139090,19 @@
   "line": 808,
   "labels": [
    "thm:first-homology-fundamental-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAmenable",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "thm:bounded-cohomology-amenable"
   ],
   "sha256": null,
   "group": 2,
@@ -145434,6 +145616,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:bounded-cohomology-amenable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isBounded_roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -147731,6 +147926,19 @@
   "line": 193,
   "labels": [
    "thm:homology-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "lp.bcfDualEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Lp/BoundedContinuous.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:l1-chains-dual"
   ],
   "sha256": null,
   "group": 2,
