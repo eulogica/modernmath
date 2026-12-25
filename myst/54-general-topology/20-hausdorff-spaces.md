@@ -65,14 +65,13 @@ Let $X$ be a topological space.
 1. The space $X$ is a *Hausdorff space*, or a *$T_2$ space*, if every two
    distinct points of $X$ have disjoint neighbourhoods.
 1. The space $X$ is an *$R_1$ space*, or *preregular*, if every two points of $X$ that are
-   not inseparable have disjoint neighbourhoods. Equivalently, the closures of two points
-   have disjoint neighbourhoods if they do not coincide.
+   not inseparable have disjoint neighbourhoods. Equivalently, if two points of $X$ have
+   different closures, then these closures have disjoint neighbourhoods.
 1. The space $X$ is a *$T_{2\frac12}$ space*, or a *Urysohn space*, if every
    two distinct points of $X$ have neighbourhoods $U$ and $V$ with
    $\overline{U}\cap\overline{V}=\emptyset$.
 
-The two conditions in (2) are equivalent; the second one concerns the points whose
-closures are different. Two points are inseparable if and only if their closures coincide
+The two conditions in (2) are equivalent. Two points are inseparable if and only if their closures coincide
 ({prf:ref}`prop-inseparable-points`), and disjoint
 neighbourhoods of the closures are disjoint neighbourhoods of the points. Conversely, let
 $X$ be an $R_1$ space, and let $U$ be an open set that contains a point $x$. If

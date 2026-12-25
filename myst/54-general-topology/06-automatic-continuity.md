@@ -49,15 +49,19 @@ has the Baire property is meagre.
 :label: thm-automatic-continuity
 
 Let $\varphi\colon G\to H$ be a homomorphism of Polish groups. If $\varphi$ is
-Baire measurable, in particular if it is Borel, then $\varphi$ is continuous.
+Baire measurable ({prf:ref}`def-baire-property`), in particular if it is Borel
+({prf:ref}`prop-baire-property` (1)), then $\varphi$ is continuous.
 If moreover $\varphi(G)$ is not meagre in $H$, then $\varphi$ is open.
 :::
 
 :::{prf:proof}
 It suffices to prove continuity at $1_G$. Let $U$ be an open neighbourhood of
 $1_H$ and $V$ one with $V^{-1}V\subseteq U$. If $\{h_n\}$ is dense in $H$, the
-sets $\varphi^{-1}(h_nV)$ cover $G$, so one of them, $A$, is non-meagre, and $A$
-has the Baire property. By {prf:ref}`thm-pettis`, $A^{-1}A$ contains an open
+sets $\varphi^{-1}(h_nV)$ cover $G$. The Polish group $G$ is not meagre in itself
+({prf:ref}`prop-baire-groups`), and a countable union of meagre sets is meagre
+({prf:ref}`prop-meagre` (1)), so one of these sets, $A$, is non-meagre. It has the
+Baire property, because $\varphi$ is Baire measurable and the sets $h_nV$ are open. By
+{prf:ref}`thm-pettis`, $A^{-1}A$ contains an open
 neighbourhood of $1_G$, and
 $A^{-1}A\subseteq\varphi^{-1}(V^{-1}V)\subseteq\varphi^{-1}(U)$.
 
