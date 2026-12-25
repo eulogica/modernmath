@@ -157,7 +157,8 @@ Let $\mathbb{Z}$ carry the partial order in which $m<n$ if and only if $m$ is ev
 % history
 
 Alexandroff studied the spaces in which every intersection of open sets is open in 1937, under the
-name of discrete spaces {cite:p}`Alexandroff1937`. Finite spaces were investigated by Stong and
+name of discrete spaces, which he had introduced in a note of 1935 (p. 501, note 1, and §1, pp.
+503–504 of {cite}`Alexandroff1937`). Finite spaces were investigated by Stong and
 McCord in two papers of 1966. Stong classified them up to homeomorphism by means of their smallest
 bases, which consist of the smallest neighbourhoods of the points, and noted that most of his
 results hold for spaces with only finitely many open sets (Sections 1 and 2 of {cite}`Stong1966`).

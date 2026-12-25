@@ -250,7 +250,8 @@ convergence on the members of a family of sets are presented in this generality 
 of Bourbaki (Chapter III, §3 of {cite}`Bourbaki1987TVS`).
 
 Montel studied normal families of holomorphic functions, in which every sequence has a
-subsequence that converges or diverges uniformly, in a paper of 1912 {cite:p}`Montel1912`. The
+subsequence that converges or diverges uniformly, in a paper of 1912 (no. 4,
+pp. 492–493 of {cite}`Montel1912`). The
 theorem of Montel, in the language of this page, says that the Fréchet space of the
 holomorphic functions on an open subset of the plane has the Heine–Borel property, and Montel
 spaces are named after it (Chapter IV, Supplement, (2) of {cite}`RobertsonRobertson1973`;

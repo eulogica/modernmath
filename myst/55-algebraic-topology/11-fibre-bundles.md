@@ -198,7 +198,9 @@ two simplices with a common face is trivial if it is trivial over each of them (
 intervals.
 
 Ehresmann and Feldbau gave the first general definition of a fibre bundle with a structure group
-in 1941 (p. 611 of {cite}`Zisman1999`). A paper of Steenrod on the classification of sphere
+in 1941 (p. 611 of {cite}`Zisman1999`). They suppose that the total space is connected, and remark
+that the definition only asks for local trivialisations if the group consists of all homeomorphisms
+of the fibre (pp. 945–946 of {cite}`EhresmannFeldbau1941`). A paper of Steenrod on the classification of sphere
 bundles, which he wrote in 1943, begins with a definition of fibre bundles, and his book of 1951
 was the first on the subject (pp. 612 and 617–618 of {cite}`Zisman1999`).
 

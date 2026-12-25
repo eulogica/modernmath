@@ -110,8 +110,8 @@ is injective with closed range.
 % history
 
 The first duals to be found were those of spaces of functions and sequences. Fréchet and Riesz
-described in 1907 the continuous linear functionals on $L^2$ ({cite}`Frechet1907`;
-{cite}`Riesz1907Geometry`). Landau proved in the same year that, for $p>1$, a series
+described in 1907 the continuous linear functionals on $L^2$ (p. 1415 of
+{cite}`Frechet1907`; p. 1410 of {cite}`Riesz1907Geometry`). Landau proved in the same year that, for $p>1$, a series
 $\sum_ja_jx_j$ which converges for every $x$ in $\ell^p$ has coefficients in $\ell^q$
 {cite:p}`Landau1907`. Riesz determined the dual of $L^p$ for $p>1$ on an interval in 1910
 {cite:p}`Riesz1910`, and Steinhaus treated the case $p=1$ in 1919 {cite:p}`Steinhaus1919`.

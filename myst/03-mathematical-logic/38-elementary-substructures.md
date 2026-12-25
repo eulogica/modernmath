@@ -559,7 +559,8 @@ elementary extensions can be continued through their unions, by
 
 Löwenheim proved in 1915, in the language of the calculus of relatives, that a sentence which
 has a model has a countable one {cite:p}`Loewenheim1915`. In 1920 Skolem gave a simpler proof
-and extended the result to countable sets of sentences {cite:p}`Skolem1920`. The functions that
+and extended the result to countable sets of sentences (Theorem 2, pp. 6–7, and Theorem 3, p. 11
+of {cite}`Skolem1920`). The functions that
 bear Skolem's name come from this paper (p. 128 of {cite}`Hodges1993`). Two years later, in a
 lecture on the foundations of set theory, Skolem gave a proof without the axiom of choice, and
 pointed out that an axiom system for set theory has countable models if it has any; this is the

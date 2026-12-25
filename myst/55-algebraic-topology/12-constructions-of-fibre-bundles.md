@@ -200,7 +200,8 @@ the Whitney sum of two sphere bundles; he called it their product. In the same p
 name coordinate systems to families of homeomorphisms from a fixed sphere onto the fibres (pp.
 609–610 of {cite}`Zisman1999`). The problem of constructing a fibre bundle with a given base and
 fibre was solved in 1941 in a note that Ehresmann published alone. He says there that the results
-are due to a collaboration with one of his students, and this was Feldbau. The construction starts
+are due to a collaboration with one of his students (p. 762 of {cite}`Ehresmann1941`), and this was
+Feldbau. The construction starts
 from an open cover of $B$ and a group $G$ of homeomorphisms of $F$, and an equivalence relation on
 the disjoint union of the products $U\times F$ is defined by means of maps from the intersections
 $U_1\cap U_2$ to $G$ (pp. 611–612 of {cite}`Zisman1999`). Steenrod called these maps coordinate
