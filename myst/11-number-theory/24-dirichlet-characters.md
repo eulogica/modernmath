@@ -408,4 +408,16 @@ and Kowalski (Section 3.3 of {cite}`IwaniecKowalski2004`).
 
 % formalisation-note
 
-Most results of this page are formalised in Mathlib. TODO
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the characters of a finite abelian group are in
+`Mathlib/GroupTheory/FiniteAbelian/Duality.lean` (by Michael Stoll), with values in the units of a commutative monoid that has
+enough roots of unity, and their orthogonality is in `Mathlib/RingTheory/IntegralDomain.lean` (by Johan Commelin and Chris Hughes)
+and, for additive groups, in `Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean` (by Yaël Dillies and Bhavik Mehta).
+Dirichlet characters, their conductors, and the primitive characters are in `Mathlib/NumberTheory/DirichletCharacter/Basic.lean`
+(by Ashvni Narayanan, Moritz Firsching, and Michael Stoll). A Dirichlet character is there a function on the ring $\mathbb{Z}/N\mathbb{Z}$,
+and it is a special case of the multiplicative characters of a ring in `Mathlib/NumberTheory/MulChar/Basic.lean` (by Michael
+Stoll). The orthogonality relations are in `Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean`, and the characters modulo
+$4$ and $8$ and the quadratic character of a finite field are in the folder `Mathlib/NumberTheory/LegendreSymbol` (all by Michael
+Stoll). The decomposition of a character according to coprime factors of the modulus, the Jacobi symbol as a character, and the character
+$\chi_D$ of {prf:ref}`prop-jacobi-dirichlet-character` are in Tau Ceti (by the Tau Ceti contributors), in the folders
+`TauCeti/NumberTheory/DirichletCharacter` and `TauCeti/NumberTheory/LegendreSymbol`.
+{prf:ref}`prop-number-primitive-characters` was not found in Mathlib or in Tau Ceti at these commits.

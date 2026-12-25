@@ -315,4 +315,14 @@ and the bibliography of {cite}`HardyRiesz1915`). The proof given here is the one
 
 % formalisation-note
 
-TODO
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib Dirichlet series are called $L$-series. Their definition
+is in `Mathlib/NumberTheory/LSeries/Basic.lean` (by Aaron Anderson and Michael Stoll), and the abscissa of absolute convergence,
+the derivatives, the convolution, and the uniqueness of the coefficients are in the files `Convergence.lean`,
+`Deriv.lean`, `Convolution.lean`, and `Injectivity.lean` of the folder
+`Mathlib/NumberTheory/LSeries` (all by Michael Stoll). The integral over the partial sums of the coefficients is in
+`Mathlib/NumberTheory/LSeries/SumCoeff.lean` (by Xavier Roblot). Euler products are in
+`Mathlib/NumberTheory/EulerProduct/Basic.lean` (by Michael Stoll), for functions with values in a complete normed ring. Tau Ceti
+(by the Tau Ceti contributors) has the series that do not converge absolutely, in `TauCeti/NumberTheory/LSeries/Convergence.lean`,
+Landau's theorem, in `TauCeti/NumberTheory/LSeries/Landau/Basic.lean`, and the Dirichlet series of the divisor functions and of
+Euler's function, in the same folder. The completely multiplicative arithmetic functions are in
+`TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean` (by Arend Mellendijk and the Tau Ceti contributors).

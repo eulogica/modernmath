@@ -323,4 +323,13 @@ appeared in the same year (Chapter 23, pp. 135–137 of {cite}`Davenport1980`).
 
 % formalisation-note
 
-TODO
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the Gauss sum of a multiplicative character and an
+additive character of a finite commutative ring is in `Mathlib/NumberTheory/GaussSum.lean` (by Michael Stoll). The rule for
+primitive Dirichlet characters is in `Mathlib/NumberTheory/DirichletCharacter/GaussSum.lean` (by David Loeffler), and the absolute
+value of their Gauss sums is in `Mathlib/NumberTheory/LSeries/Nonvanishing.lean` (by Michael Stoll, David Loeffler, and Terence
+Tao), where it is derived from the functional equation of the $L$-function. Jacobi sums are in
+`Mathlib/NumberTheory/JacobiSum/Basic.lean` (by Michael Stoll). Several results are in Tau Ceti (by the Tau Ceti contributors):
+the Gauss sums of products and of imprimitive characters, in the folder `TauCeti/NumberTheory/DirichletCharacter/GaussSum`, the
+value of the quadratic Gauss sum, in `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean`, the absolute value of a
+Jacobi sum, in `TauCeti/NumberTheory/JacobiSum/Norm.lean`, and the Pólya–Vinogradov inequality with a slightly larger bound, in
+`TauCeti/NumberTheory/DirichletCharacter/PolyaVinogradov.lean`.

@@ -279,4 +279,14 @@ The form of the proof with the inequality $3+4\cos\beta+\cos2\beta\geq0$ is due 
 
 % formalisation-note
 
-TODO
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the non-vanishing of the $L$-functions for
+$\operatorname{Re}s\geq1$ is in `Mathlib/NumberTheory/LSeries/Nonvanishing.lean` (by Michael Stoll, David Loeffler, and Terence
+Tao). As on this page, the product in {prf:ref}`lem-three-four-one` is used for the values at $1$ of the characters that are not real and
+for the other points of the line $\operatorname{Re}s=1$, and a function with nonnegative coefficients is used for the values at $1$ of the
+real characters. Dirichlet's theorem is in `Mathlib/NumberTheory/LSeries/PrimesInAP.lean` (by Michael Stoll), with a proof by the
+von Mangoldt function on a residue class. The Dirichlet density is defined in
+`Mathlib/NumberTheory/NumberField/DirichletDensity.lean` (by Chris Birkbeck, Riccardo Brasca, and Xavier Roblot), for sets of
+prime ideals of a number field. The density of the prime numbers in a residue class is in Tau Ceti, in
+`TauCeti/NumberTheory/Chebotarev/Density/PrimesCongruent.lean`, and that of the prime numbers for which an integer is a quadratic
+residue is in `TauCeti/NumberTheory/Multiquadratic/Legendre/Density.lean`, where it is derived from Chebotarev's density theorem
+(both by the Tau Ceti contributors).

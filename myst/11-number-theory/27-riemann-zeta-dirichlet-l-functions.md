@@ -380,4 +380,15 @@ and 2 of {cite}`Neukirch1999`).
 
 % formalisation-note
 
-TODO
+The formalisation links on this page point to Mathlib and to Tau Ceti. The Riemann zeta function of Mathlib is in
+`Mathlib/NumberTheory/LSeries/RiemannZeta.lean` (by David Loeffler), and the $L$-functions of Dirichlet characters are in
+`Mathlib/NumberTheory/LSeries/DirichletContinuation.lean` (by David Loeffler and Michael Stoll). Both are defined on the whole
+plane from the start, as Hurwitz zeta functions and linear combinations of these. The Hurwitz zeta functions are Mellin transforms of theta
+functions, in `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean` and `Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean`
+(by David Loeffler), where {prf:ref}`lem-theta-poisson` is proved. So the proof of the functional equation there uses the same functions as
+the one on this page. The zeros with $\operatorname{Re}s\leq0$ are in `Mathlib/NumberTheory/LSeries/Nonvanishing.lean` (by Michael
+Stoll, David Loeffler, and Terence Tao). Tau Ceti (by the Tau Ceti contributors) has the integral formulas and bounds in the half-plane
+$\operatorname{Re}s>0$, in `TauCeti/NumberTheory/LSeries/RiemannZeta/EulerMaclaurin.lean` and
+`TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean`, the theta functions of primitive characters, in
+`TauCeti/NumberTheory/LSeries/ThetaInversion.lean`, and that the trivial zeros are simple, in
+`TauCeti/NumberTheory/DirichletCharacter/LFunction/TrivialZeros/Order.lean`.
