@@ -342,10 +342,7 @@ of the adjoint representation, which it calls the regular representation (pp. 11
 
 % formalisation-note
 
-In Mathlib the definitions and results of this page are in the files of the folder `Mathlib/Algebra/Lie`, above all
-`Basic.lean`, `Subalgebra.lean`, `Submodule.lean`, `Ideal.lean`, `IdealOperations.lean`,
-`Quotient.lean`, `Abelian.lean`, `OfAssociative.lean`, `DirectSum.lean`, and `BaseChange.lean` by Oliver Nash.
-The files on derivations, `Mathlib/Algebra/Lie/Derivation/Basic.lean` and `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, are by
-Frédéric Marbach. The vector product is in `Mathlib/LinearAlgebra/CrossProduct.lean` by Martin Dvorak, Kyle Miller, and Eric
-Wieser. The correspondence of the subalgebras and ideals of a quotient with those that contain the kernel, and the isomorphism of $R^3$ with the
+In Mathlib the definitions and results of this page are in the folder `Mathlib/Algebra/Lie`. The files on Lie algebras,
+modules, ideals, quotients, direct sums, and extension of scalars are by Oliver Nash, and the files on derivations are by Frédéric Marbach.
+The vector product is in `Mathlib/LinearAlgebra/CrossProduct.lean` by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras and ideals of a quotient with those that contain the kernel, and the isomorphism of $R^3$ with the
 skew-symmetric matrices, are not stated there.

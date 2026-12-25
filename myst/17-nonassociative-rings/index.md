@@ -1,19 +1,35 @@
 ---
-description: "Nonassociative rings and algebras, the area 17-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Lie algebras: ideals, modules, and derivations, solvable and nilpotent Lie algebras, the Killing form and semisimple Lie algebras, and enveloping algebras."
 ---
 
 (sec-about-nonassociative-rings)=
 # Nonassociative rings and algebras
 
-This area of [ModernMath](#sec-modernmath) is the area 17-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Q.
+This area of [ModernMath](#sec-modernmath) is the area 17-XX of MSC2020, the Mathematics
+Subject Classification. Its pages treat Lie algebras over fields and over commutative rings. Permanent
+tags assigned in this area begin with Q.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the
+[tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area with its sub-areas and
+subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras with their ideals,
+modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with the
+theorems of Engel and Lie](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
+and semisimple Lie algebras](#sec-semisimple-lie-algebras), and [universal enveloping algebras
+with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie).
+
+A module over a Lie algebra is a module over its universal enveloping algebra, which is an associative
+algebra. So the pages use the area [Associative rings and algebras](#sec-about-associative-rings), above all [simple modules](#sec-semisimple-modules)
+and [the density theorem](#sec-density). The radical of a Lie algebra is its largest solvable
+ideal, and it plays the part of [the Jacobson radical](#sec-jacobson-radical) of a ring.
+
+**Conventions.** $R$ is a commutative ring with $1$, and $K$ is a field. Associative algebras have
+an identity element, and homomorphisms of associative algebras preserve it. Lie algebras are defined over $R$, and they may
+have infinite dimension; every result states the hypotheses on the dimension, on the
+characteristic of $K$, and on whether $K$ is algebraically closed. A simple Lie algebra is not abelian. A Lie algebra is semisimple if it
+is the direct sum of ideals that are simple Lie algebras. So the zero Lie algebra is semisimple. Over a field of
+characteristic $0$ and in finite dimension this means that the radical is zero, and
+{prf:ref}`rem-lie-semisimple-terminology` compares the two conditions in general.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +37,16 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Lie algebras arose in the study of continuous groups of transformations by Lie. Killing, Engel, and Cartan
+developed the theory of the complex Lie algebras between 1888 and 1894. Weyl introduced the name Lie algebra in 1934, and Jacobson showed in 1935 that the
+great majority of the classical results on their structure remain true over every field of characteristic zero {cite:p}`BourbakiLie1` (Historical Note to
+Chapters I to III, part IV). Kaplansky points out that the structure theory of Lie
+algebras preceded the analogous theory of associative algebras {cite:p}`Kaplansky1963Lie` (pp. 121–122). The histories of the pages give the details.
+
+The pages follow the books of Bourbaki {cite:p}`BourbakiLie1` and Serre {cite:p}`Serre1987Lie`.
 
 % formalisation-note
 
