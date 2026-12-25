@@ -8513,6 +8513,61 @@
    ],
    "uses_linked": []
   },
+  "Order.PFilter.isCentered": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Order.PFilter",
+    "Set.IsCentered",
+    "Preorder.toLE",
+    "SetLike.coe",
+    "Order.PFilter.instSetLike",
+    "DirectedOn.isCentered",
+    "Order.PFilter.directed"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Order.isPFilter_iff": {
+   "axioms": [
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Iff",
+    "Order.IsPFilter",
+    "And",
+    "Set.Nonempty",
+    "DirectedOn",
+    "GE.ge",
+    "Preorder.toLE",
+    "IsUpperSet",
+    "Order.IsIdeal.Nonempty",
+    "OrderDual",
+    "OrderDual.instLE",
+    "Set.preimage",
+    "DFunLike.coe",
+    "Equiv",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "OrderDual.ofDual",
+    "Order.IsIdeal.Directed",
+    "LE.le",
+    "Membership.mem",
+    "Set.instMembership",
+    "Order.IsIdeal.IsLowerSet",
+    "Order.IsPFilter.of_def"
+   ],
+   "uses_linked": []
+  },
   "Path.index_eq": {
    "axioms": [
     "propext",
@@ -9357,6 +9412,278 @@
     "Min.min"
    ],
    "uses_linked": []
+  },
+  "Set.IsCentered": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Set",
+    "Finset",
+    "Finset.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "Exists",
+    "Membership.mem",
+    "SetLike.instMembership"
+   ],
+   "uses_linked": []
+  },
+  "Set.IsCentered.image": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Monotone",
+    "Set.IsCentered",
+    "Preorder.toLE",
+    "Set.image",
+    "Finset",
+    "Finset.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "Exists.casesOn",
+    "And",
+    "Eq",
+    "Finset.image",
+    "Classical.propDecidable",
+    "Exists",
+    "Membership.mem",
+    "SetLike.instMembership",
+    "Iff.mp",
+    "Finset.subset_set_image_iff",
+    "And.casesOn",
+    "Eq.ndrec",
+    "Finset.image_nonempty",
+    "Eq.mpr",
+    "id",
+    "Eq.trans",
+    "forall_congr",
+    "implies_congr"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.IsCentered.isLinked": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "Set",
+    "Set.IsCentered",
+    "Set.IsLinked",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists.casesOn",
+    "Finset",
+    "SetLike.instMembership",
+    "Finset.instSetLike",
+    "Insert.insert",
+    "Finset.instInsert",
+    "Classical.propDecidable",
+    "Eq",
+    "Singleton.singleton",
+    "Finset.instSingleton",
+    "LE.le",
+    "Exists",
+    "And",
+    "Finset.insert_nonempty",
+    "of_eq_true",
+    "Set.instLE",
+    "SetLike.coe",
+    "Eq.trans",
+    "Set.instSingletonSet",
+    "True",
+    "Set.instInsert",
+    "congrFun'",
+    "congrArg",
+    "Finset.coe_insert",
+    "Finset.coe_singleton",
+    "congr",
+    "eq_true",
+    "and_self",
+    "Or",
+    "eq_self",
+    "true_or",
+    "or_true"
+   ],
+   "uses_linked": [
+    "Set.IsCentered",
+    "Set.IsLinked"
+   ]
+  },
+  "Set.IsCentered.mono": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "Set",
+    "Set.IsCentered",
+    "LE.le",
+    "Set.instLE",
+    "Finset",
+    "Finset.Nonempty",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "LE.le.trans",
+    "PartialOrder.toPreorder",
+    "ConditionallyCompletePartialOrderSup.toPartialOrder",
+    "ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup",
+    "ConditionallyCompleteLattice.toConditionallyCompletePartialOrder",
+    "CompleteLattice.toConditionallyCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.IsCentered.preimage": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Set",
+    "Set.IsCentered",
+    "Set.preimage",
+    "Finset",
+    "Finset.Nonempty",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "Exists.casesOn",
+    "Membership.mem",
+    "SetLike.instMembership",
+    "Finset.image",
+    "Classical.propDecidable",
+    "Eq",
+    "Finset.Nonempty.image",
+    "Eq.mpr",
+    "Set.image",
+    "id",
+    "congrArg",
+    "Finset.coe_image",
+    "Iff.mpr",
+    "Set.image_subset_iff",
+    "Iff.mp",
+    "Set.instMembership",
+    "Set.exists_range_iff",
+    "TauCeti.Forcing.exists_le_forall_le_of_forall_le_exists_le",
+    "le_rfl",
+    "LE.le.trans",
+    "Finset.mem_image_of_mem",
+    "And.casesOn"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.IsLinked": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists",
+    "And",
+    "LE.le"
+   ],
+   "uses_linked": []
+  },
+  "Set.IsLinked.image": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Monotone",
+    "Set.IsLinked",
+    "Preorder.toLE",
+    "Set.image",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists.casesOn",
+    "And",
+    "Eq",
+    "Exists",
+    "LE.le",
+    "And.casesOn",
+    "Eq.ndrec"
+   ],
+   "uses_linked": [
+    "Set.IsLinked"
+   ]
+  },
+  "Set.IsLinked.mono": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "Set",
+    "Set.IsLinked",
+    "LE.le",
+    "Set.instLE",
+    "Membership.mem",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Set.IsLinked"
+   ]
+  },
+  "Set.IsLinked.preimage": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "Set",
+    "Set.IsLinked",
+    "Set.preimage",
+    "Membership.mem",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Set.IsLinked"
+   ]
   },
   "Set.IsLipschitzChart": {
    "axioms": [
@@ -10635,6 +10962,145 @@
     "Set.IsLipschitzChart.image_frontier_inter_normalCylinder",
     "Set.IsLipschitzChart",
     "Set.IsLipschitzDomain"
+   ]
+  },
+  "Set.Subsingleton.isDeltaSystem": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Set.Subsingleton",
+    "TauCeti.IsDeltaSystem",
+    "Set.Subsingleton.pairwise",
+    "Eq",
+    "Min.min",
+    "Set.instMin"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
+   ]
+  },
+  "Set.isCentered_empty": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "Set.IsCentered",
+    "EmptyCollection.emptyCollection",
+    "Set",
+    "Set.instEmptyCollection",
+    "Finset",
+    "Finset.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "Exists",
+    "Membership.mem",
+    "SetLike.instMembership",
+    "False.elim"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.isCentered_of_forall_le": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "LE.le",
+    "Preorder.toLE",
+    "Set.IsCentered",
+    "Finset",
+    "Finset.Nonempty",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "SetLike.instMembership"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.isCentered_singleton": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set.IsCentered",
+    "Preorder.toLE",
+    "Singleton.singleton",
+    "Set",
+    "Set.instSingletonSet",
+    "Set.Subsingleton.isCentered",
+    "Set.subsingleton_singleton"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "Set.isCentered_upperClosure": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Iff",
+    "Set.IsCentered",
+    "Preorder.toLE",
+    "SetLike.coe",
+    "UpperSet",
+    "UpperSet.instSetLike",
+    "upperClosure",
+    "Set.IsCentered.mono",
+    "subset_upperClosure",
+    "Set.IsCentered.upperClosure"
+   ],
+   "uses_linked": [
+    "Set.IsCentered",
+    "Set.IsCentered.mono"
+   ]
+  },
+  "Set.isLinked_upperClosure": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Set",
+    "Iff",
+    "Set.IsLinked",
+    "Preorder.toLE",
+    "SetLike.coe",
+    "UpperSet",
+    "UpperSet.instSetLike",
+    "upperClosure",
+    "Set.IsLinked.mono",
+    "subset_upperClosure",
+    "Set.IsLinked.upperClosure"
+   ],
+   "uses_linked": [
+    "Set.IsLinked",
+    "Set.IsLinked.mono"
    ]
   },
   "Set.smul_vaughtTransform": {
@@ -13084,6 +13550,1378 @@
     "TauCeti.w1pSubmodule",
     "TauCeti.W1p",
     "TauCeti.HasWeakFDerivOn.ae_eq"
+   ]
+  },
+  "TauCeti.Forcing.IsCCC": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Set",
+    "IsAntichain",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.Countable"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.Forcing.IsCCC.countable_of_pairwise": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsCCC",
+    "Preorder.toLE",
+    "Set",
+    "Set.Pairwise",
+    "Not",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.Countable",
+    "Set.InjOn",
+    "Membership.mem",
+    "Set.instMembership",
+    "Eq",
+    "Classical.byContradiction",
+    "le_rfl",
+    "Eq.le",
+    "Set.countable_of_injective_of_countable_image",
+    "Set.image",
+    "Exists.casesOn",
+    "Ne",
+    "Compl.compl",
+    "Pi.instCompl",
+    "Prop.instCompl",
+    "And.casesOn",
+    "Eq.ndrec",
+    "congrArg"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsCCC"
+   ]
+  },
+  "TauCeti.Forcing.IsCCC.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsCCC",
+    "Preorder.toLE",
+    "Monotone",
+    "IsCoinitial",
+    "Set.range",
+    "Set",
+    "IsAntichain",
+    "Exists",
+    "And",
+    "LE.le",
+    "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne",
+    "False",
+    "LE.le.trans",
+    "Classical.choose",
+    "Iff.mp",
+    "Set.exists_range_iff",
+    "Classical.choose_spec"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+    "TauCeti.Forcing.IsCCC"
+   ]
+  },
+  "TauCeti.Forcing.IsCCC.of_reflect_compatible": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsCCC",
+    "Preorder.toLE",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set",
+    "IsAntichain",
+    "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+    "TauCeti.Forcing.IsCCC"
+   ]
+  },
+  "TauCeti.Forcing.IsCountablyClosed": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Preorder",
+    "Nat",
+    "Antitone",
+    "Nat.instPreorder",
+    "Exists",
+    "LE.le",
+    "Preorder.toLE"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.Forcing.IsCountablyClosed.isCountablyDistributive": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsCountablyClosed",
+    "TauCeti.Forcing.IsCountablyDistributive",
+    "Iff.mp",
+    "TauCeti.Forcing.IsLtDistributive",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Cardinal",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.IsLtClosed.isLtDistributive",
+    "Iff.mpr",
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.isLtClosed_aleph_one_iff"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.isLtClosed_aleph_one_iff",
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.IsCountablyClosed",
+    "TauCeti.Forcing.IsLtClosed.isLtDistributive",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.IsCountablyDistributive"
+   ]
+  },
+  "TauCeti.Forcing.IsCountablyDistributive": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Preorder",
+    "Nat",
+    "Set",
+    "IsCoinitial",
+    "Preorder.toLE",
+    "IsLowerSet",
+    "Set.iInter"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.Forcing.IsCountablyDistributive.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsCountablyDistributive",
+    "Monotone",
+    "LE.le",
+    "Preorder.toLE",
+    "Exists",
+    "And",
+    "IsCoinitial",
+    "Set.range",
+    "Iff.mp",
+    "TauCeti.Forcing.IsLtDistributive",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Cardinal",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range",
+    "Iff.mpr"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.IsCountablyDistributive"
+   ]
+  },
+  "TauCeti.Forcing.IsKnaster": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Set",
+    "Not",
+    "Set.Countable",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "Set.IsLinked"
+   ],
+   "uses_linked": [
+    "Set.IsLinked"
+   ]
+  },
+  "TauCeti.Forcing.IsKnaster.exists_not_countable_subset": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsKnaster",
+    "Preorder.toLE",
+    "Set",
+    "Not",
+    "Set.Countable",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "Membership.mem",
+    "Set.instMembership",
+    "dite",
+    "Set.image",
+    "Classical.propDecidable",
+    "Exists.casesOn",
+    "Min.min",
+    "Set.instMin",
+    "Set.preimage",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "TauCeti.exists_not_countable_inter_preimage_singleton_of_countable_image",
+    "Set.inter_subset_left",
+    "Eq.ge",
+    "Iff.mp",
+    "Eq",
+    "Set.mem_singleton_iff",
+    "And.right",
+    "Set.IsLinked",
+    "And.casesOn",
+    "Eq.mpr",
+    "id",
+    "congrArg",
+    "Eq.symm",
+    "Iff.mpr",
+    "Set.inter_eq_right",
+    "Set.image_inter_preimage",
+    "Set.Countable.image"
+   ],
+   "uses_linked": [
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster"
+   ]
+  },
+  "TauCeti.Forcing.IsKnaster.isCCC": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "TauCeti.Forcing.IsKnaster",
+    "TauCeti.Forcing.IsCCC",
+    "Set",
+    "IsAntichain",
+    "Exists",
+    "And",
+    "LE.le",
+    "Classical.byContradiction",
+    "Set.Countable",
+    "Not",
+    "Exists.casesOn",
+    "Set.instLE",
+    "Set.IsLinked",
+    "False",
+    "And.casesOn",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne",
+    "Set.Nontrivial",
+    "Iff.mp",
+    "Set.Subsingleton",
+    "Set.not_subsingleton_iff",
+    "Set.Subsingleton.countable"
+   ],
+   "uses_linked": [
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster",
+    "TauCeti.Forcing.IsCCC"
+   ]
+  },
+  "TauCeti.Forcing.IsKnaster.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsKnaster",
+    "Preorder.toLE",
+    "Monotone",
+    "IsCoinitial",
+    "Set.range",
+    "Set",
+    "Not",
+    "Set.Countable",
+    "LE.le",
+    "Exists.casesOn",
+    "And",
+    "Set.instLE",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+    "And.casesOn",
+    "LE.le.trans",
+    "Classical.choose",
+    "Iff.mp",
+    "Set.exists_range_iff",
+    "Classical.choose_spec"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster"
+   ]
+  },
+  "TauCeti.Forcing.IsKnaster.of_reflect_compatible": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsKnaster",
+    "Preorder.toLE",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set",
+    "Not",
+    "Set.Countable",
+    "Exists.casesOn",
+    "Set.instLE",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+    "And.casesOn"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster"
+   ]
+  },
+  "TauCeti.Forcing.IsLtClosed": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Cardinal",
+    "Preorder",
+    "LinearOrder",
+    "WellFoundedLT",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "Nonempty",
+    "LT.lt",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Antitone",
+    "Exists",
+    "LE.le",
+    "Preorder.toLE"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.Forcing.IsLtClosed.isLtDistributive": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.IsLtDistributive",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Set",
+    "IsCoinitial",
+    "Preorder.toLE",
+    "IsLowerSet",
+    "Nonempty.casesOn",
+    "Equiv",
+    "Ordinal.ToType",
+    "Cardinal.ord",
+    "Nonempty",
+    "Exists",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.iInter",
+    "LE.le",
+    "Iff.mp",
+    "Eq",
+    "Cardinal.eq",
+    "Eq.symm",
+    "Cardinal.mk_ord_toType",
+    "Exists.casesOn",
+    "DFunLike.coe",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "Equiv.symm",
+    "instLinearOrderShrink",
+    "Set.Elem",
+    "Ordinal",
+    "Set.Iio",
+    "Ordinal.partialOrder",
+    "Ordinal.small_Iio",
+    "Subtype.instLinearOrder",
+    "Ordinal.instLinearOrder",
+    "instWellFoundedLTShrink",
+    "LinearOrder.toPartialOrder",
+    "Subtype.wellFoundedLT",
+    "Ordinal.lt_wf",
+    "Eq.trans_lt",
+    "And.casesOn",
+    "Eq.mpr",
+    "id",
+    "congrArg",
+    "Function.Surjective.iInter_comp",
+    "Equiv.surjective",
+    "Set.mem_iInter"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.IsLtDistributive"
+   ]
+  },
+  "TauCeti.Forcing.IsLtClosed.mono": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "TauCeti.Forcing.IsLtClosed",
+    "LE.le",
+    "Cardinal.instLE",
+    "LinearOrder",
+    "WellFoundedLT",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "Nonempty",
+    "LT.lt",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "LT.lt.trans_le"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtClosed"
+   ]
+  },
+  "TauCeti.Forcing.IsLtDistributive": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Cardinal",
+    "Preorder",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Set",
+    "IsCoinitial",
+    "Preorder.toLE",
+    "IsLowerSet",
+    "Set.iInter"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.Forcing.IsLtDistributive.mono": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "TauCeti.Forcing.IsLtDistributive",
+    "LE.le",
+    "Cardinal.instLE",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "LT.lt.trans_le"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtDistributive"
+   ]
+  },
+  "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "TauCeti.Forcing.IsLtDistributive",
+    "Monotone",
+    "LE.le",
+    "Preorder.toLE",
+    "Exists",
+    "And",
+    "IsCoinitial",
+    "Set.range",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Set",
+    "IsLowerSet",
+    "Set.preimage",
+    "Exists.casesOn",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.casesOn",
+    "Set.iInter",
+    "Iff.mp",
+    "Set.exists_range_iff",
+    "TauCeti.Forcing.IsLtDistributive.isCoinitial_iInter",
+    "IsLowerSet.preimage",
+    "Eq.mp",
+    "congrArg",
+    "Eq.symm",
+    "Set.preimage_iInter",
+    "LE.le.trans"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtDistributive"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaCentered": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Exists",
+    "Nat",
+    "Set",
+    "And",
+    "Set.IsCentered",
+    "Membership.mem",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Set.IsCentered"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaCentered.isSigmaLinked": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "TauCeti.Forcing.IsSigmaCentered",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "Nat",
+    "Set",
+    "Set.IsCentered",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "And",
+    "Set.IsLinked",
+    "Set.IsCentered.isLinked"
+   ],
+   "uses_linked": [
+    "Set.IsCentered.isLinked",
+    "Set.IsCentered",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "TauCeti.Forcing.IsSigmaCentered"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsSigmaCentered",
+    "Preorder.toLE",
+    "Monotone",
+    "IsCoinitial",
+    "Set.range",
+    "Exists.casesOn",
+    "Nat",
+    "Set",
+    "And",
+    "Set.IsCentered",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.casesOn",
+    "LE.le",
+    "Finset",
+    "Finset.Nonempty",
+    "Set.instLE",
+    "SetLike.coe",
+    "Finset.instSetLike",
+    "Nonempty",
+    "SetLike.instMembership",
+    "Finset.image",
+    "Classical.propDecidable",
+    "Eq",
+    "Finset.Nonempty.image",
+    "Eq.mpr",
+    "Set.image",
+    "id",
+    "congrArg",
+    "Finset.coe_image",
+    "Iff.mpr",
+    "Set.preimage",
+    "Set.image_subset_iff",
+    "And.left",
+    "LE.le.trans",
+    "Finset.mem_image_of_mem",
+    "And.right",
+    "Function.sometimes",
+    "Classical.choose",
+    "Function.sometimes_spec",
+    "Classical.choose_spec"
+   ],
+   "uses_linked": [
+    "Set.IsCentered",
+    "TauCeti.Forcing.IsSigmaCentered"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaLinked": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "LE",
+    "Exists",
+    "Nat",
+    "Set",
+    "And",
+    "Set.IsLinked",
+    "Membership.mem",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Set.IsLinked"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaLinked.isKnaster": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "LE",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "TauCeti.Forcing.IsKnaster",
+    "Exists.casesOn",
+    "Nat",
+    "Set",
+    "And",
+    "Set.IsLinked",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.casesOn",
+    "Not",
+    "Set.Countable",
+    "Min.min",
+    "Set.instMin",
+    "Set.preimage",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "LE.le",
+    "Set.instLE",
+    "TauCeti.exists_not_countable_inter_preimage_singleton",
+    "instCountableNat",
+    "Set.inter_subset_left",
+    "Set.IsLinked.mono",
+    "Eq",
+    "Iff.mp",
+    "Set.mem_singleton_iff",
+    "And.right",
+    "Classical.choose",
+    "Classical.choose_spec"
+   ],
+   "uses_linked": [
+    "Set.IsLinked.mono",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster",
+    "TauCeti.Forcing.IsSigmaLinked"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "Preorder.toLE",
+    "Monotone",
+    "IsCoinitial",
+    "Set.range",
+    "Exists.casesOn",
+    "Nat",
+    "Set",
+    "And",
+    "Set.IsLinked",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.casesOn",
+    "LE.le",
+    "LE.le.trans"
+   ],
+   "uses_linked": [
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsSigmaLinked"
+   ]
+  },
+  "TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "Preorder.toLE",
+    "Exists",
+    "And",
+    "LE.le",
+    "Nat",
+    "Set",
+    "Set.IsLinked",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.preimage"
+   ],
+   "uses_linked": [
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsSigmaLinked"
+   ]
+  },
+  "TauCeti.Forcing.isCCC_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsCCC",
+    "TauCeti.Forcing.IsCCC.of_isCoinitial_range",
+    "TauCeti.Forcing.IsCCC.of_reflect_compatible"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsCCC.of_reflect_compatible",
+    "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+    "TauCeti.Forcing.IsCCC",
+    "TauCeti.Forcing.IsCCC.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isCountablyDistributive_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsCountablyDistributive",
+    "Iff.trans",
+    "TauCeti.Forcing.IsLtDistributive",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Cardinal",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "Iff.symm",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range",
+    "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+    "TauCeti.Forcing.IsCountablyDistributive"
+   ]
+  },
+  "TauCeti.Forcing.isKnaster_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsKnaster",
+    "TauCeti.Forcing.IsKnaster.of_isCoinitial_range",
+    "TauCeti.Forcing.IsKnaster.of_reflect_compatible"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsKnaster.of_reflect_compatible",
+    "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsKnaster",
+    "TauCeti.Forcing.IsKnaster.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isLtClosed_aleph_one_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Iff",
+    "TauCeti.Forcing.IsLtClosed",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Cardinal",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.Forcing.IsCountablyClosed",
+    "Nat",
+    "Antitone",
+    "Nat.instPreorder",
+    "Exists.casesOn",
+    "ULift",
+    "LE.le",
+    "ULift.down",
+    "Exists",
+    "TauCeti.Forcing.IsLtClosed.exists_le",
+    "ULift.instLinearOrder",
+    "Nat.instLinearOrder",
+    "instWellFoundedLTULift",
+    "Preorder.toLT",
+    "LinearOrder.toPartialOrder",
+    "instWellFoundedLTNat",
+    "ULift.instNonempty_mathlib",
+    "instNonemptyOfInhabited",
+    "instInhabitedNat",
+    "of_eq_true",
+    "LT.lt",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Eq.trans",
+    "Cardinal.aleph0",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Cardinal.mk_eq_aleph0",
+    "instCountableULift",
+    "instCountableNat",
+    "instInfiniteULift",
+    "instInfiniteNat",
+    "instReflLe",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "LinearOrder",
+    "WellFoundedLT",
+    "Nonempty",
+    "Countable",
+    "Iff.mp",
+    "Cardinal.mk_le_aleph0_iff",
+    "Cardinal.lt_aleph_one_iff",
+    "Function.Surjective",
+    "exists_surjective_nat",
+    "OrderHom",
+    "SemilatticeSup.toPartialOrder",
+    "Lattice.toSemilatticeSup",
+    "OrderHom.instFunLike",
+    "partialSups",
+    "LocallyFiniteOrder.toLocallyFiniteOrderBot",
+    "Nat.instLocallyFiniteOrder",
+    "Nat.instOrderBot",
+    "OrderHom.mono",
+    "Eq",
+    "Eq.ndrec",
+    "LE.le.trans",
+    "le_partialSups"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.IsCountablyClosed"
+   ]
+  },
+  "TauCeti.Forcing.isLtDistributive_aleph_one_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Iff",
+    "TauCeti.Forcing.IsLtDistributive",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Cardinal",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.Forcing.IsCountablyDistributive",
+    "Nat",
+    "Set",
+    "IsCoinitial",
+    "IsLowerSet",
+    "Set.iInter",
+    "ULift",
+    "ULift.down",
+    "TauCeti.Forcing.IsLtDistributive.isCoinitial_iInter",
+    "of_eq_true",
+    "LT.lt",
+    "Preorder.toLT",
+    "Cardinal.partialOrder",
+    "Cardinal.mk",
+    "Eq.trans",
+    "LE.le",
+    "Cardinal.aleph0",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Cardinal.mk_eq_aleph0",
+    "instCountableULift",
+    "instCountableNat",
+    "instInfiniteULift",
+    "instInfiniteNat",
+    "instReflLe",
+    "Eq.mp",
+    "Eq",
+    "Function.Surjective.iInter_comp",
+    "Equiv",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "Equiv.ulift",
+    "Equiv.surjective",
+    "Countable",
+    "Iff.mp",
+    "Cardinal.mk_le_aleph0_iff",
+    "Cardinal.lt_aleph_one_iff",
+    "Or.casesOn",
+    "IsEmpty",
+    "Nonempty",
+    "Or",
+    "isEmpty_or_nonempty",
+    "Eq.mpr",
+    "Set.univ",
+    "id",
+    "Set.iInter_of_empty",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.mem_univ",
+    "le_rfl",
+    "Exists.casesOn",
+    "Function.Surjective",
+    "Exists",
+    "exists_surjective_nat",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.IsCountablyDistributive"
+   ]
+  },
+  "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "Monotone",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range",
+    "Exists.casesOn",
+    "Exists",
+    "And",
+    "Iff.mp",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Set.exists_range_iff",
+    "LE.le.trans",
+    "TauCeti.Forcing.IsLtDistributive.of_reflect_le"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isLtDistributive_of_isCoinitial_of_isLtClosed": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "Set",
+    "IsCoinitial",
+    "Preorder.toLE",
+    "TauCeti.Forcing.IsLtClosed",
+    "Set.Elem",
+    "Subtype.preorder",
+    "Membership.mem",
+    "Set.instMembership",
+    "TauCeti.Forcing.IsLtDistributive",
+    "Iff.mp",
+    "TauCeti.Forcing.isLtDistributive_subtype_iff",
+    "TauCeti.Forcing.IsLtClosed.isLtDistributive"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsLtClosed.isLtDistributive",
+    "TauCeti.Forcing.IsLtClosed",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.isLtDistributive_subtype_iff",
+    "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isLtDistributive_subtype_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Cardinal",
+    "Set",
+    "IsCoinitial",
+    "Preorder.toLE",
+    "Iff",
+    "TauCeti.Forcing.IsLtDistributive",
+    "Set.Elem",
+    "Subtype.preorder",
+    "Membership.mem",
+    "Set.instMembership",
+    "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range",
+    "Subtype.val",
+    "Subtype.mono_coe",
+    "LE.le",
+    "Eq.mpr",
+    "Set.range",
+    "id",
+    "Eq",
+    "congrArg",
+    "Subtype",
+    "Subtype.range_coe"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range",
+    "TauCeti.Forcing.IsLtDistributive",
+    "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isSigmaCentered_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsSigmaCentered",
+    "TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range",
+    "TauCeti.Forcing.IsSigmaCentered.of_reflect_compatible"
+   ],
+   "uses_linked": [
+    "Set.IsCentered",
+    "TauCeti.Forcing.IsSigmaCentered",
+    "TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.isSigmaCentered_of_countable": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Countable",
+    "TauCeti.Forcing.IsSigmaCentered",
+    "Preorder.toLE",
+    "Exists.casesOn",
+    "Nat",
+    "Function.Injective",
+    "Exists",
+    "Countable.exists_injective_nat",
+    "Set",
+    "And",
+    "Set.IsCentered",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.preimage",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "Set.Subsingleton.isCentered",
+    "Set.Subsingleton.preimage",
+    "Set.subsingleton_singleton",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Set.IsCentered",
+    "TauCeti.Forcing.IsSigmaCentered"
+   ]
+  },
+  "TauCeti.Forcing.isSigmaLinked_iff_of_isCoinitial_range": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Preorder",
+    "Monotone",
+    "Exists",
+    "And",
+    "LE.le",
+    "Preorder.toLE",
+    "IsCoinitial",
+    "Set.range",
+    "Iff",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range",
+    "TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible",
+    "Set.IsLinked",
+    "TauCeti.Forcing.IsSigmaLinked",
+    "TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range"
+   ]
+  },
+  "TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Not",
+    "TauCeti.Forcing.IsCountablyDistributive",
+    "OrderDual",
+    "Nat",
+    "OrderDual.instPreorder",
+    "Nat.instPreorder",
+    "Exists.casesOn",
+    "And",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Set.iInter",
+    "LE.le",
+    "instLENat",
+    "DFunLike.coe",
+    "Equiv",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "OrderDual.ofDual",
+    "Preorder.toLE",
+    "OrderDual.toDual",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Exists",
+    "False",
+    "Max.max",
+    "Nat.instMax",
+    "le_max_left",
+    "Nat.instLinearOrder",
+    "Iff.mpr",
+    "OrderDual.instLE",
+    "OrderDual.toDual_le",
+    "le_max_right",
+    "LE.le.trans",
+    "OrderDual.ofDual_le_ofDual",
+    "And.casesOn",
+    "LE.le.not_gt",
+    "Iff.mp",
+    "Set.mem_iInter",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "Nat.lt_succ_self"
+   ],
+   "uses_linked": [
+    "TauCeti.Forcing.IsCountablyDistributive"
    ]
   },
   "TauCeti.FractionalSobolev": {
@@ -16248,6 +18086,117 @@
    "uses_linked": [
     "TauCeti.HasWeakLineDerivOn.integral_eq_sub",
     "TauCeti.HasWeakLineDerivOn"
+   ]
+  },
+  "TauCeti.IsDeltaSystem": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Set.Pairwise",
+    "Eq",
+    "Min.min",
+    "Set.instMin"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.IsDeltaSystem.apply_eq_apply_of_mem_inter": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "TauCeti.IsDeltaSystem",
+    "Membership.mem",
+    "Set.instMembership",
+    "Eq",
+    "Min.min",
+    "Set.instMin",
+    "Or.casesOn",
+    "Ne",
+    "Or",
+    "eq_or_ne",
+    "Eq.ndrec",
+    "TauCeti.IsDeltaSystem.inter_eq"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
+   ]
+  },
+  "TauCeti.IsDeltaSystem.insert": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "TauCeti.IsDeltaSystem",
+    "Insert.insert",
+    "Set.instInsert",
+    "Iff.mpr",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne",
+    "Eq",
+    "Min.min",
+    "Set.instMin",
+    "TauCeti.isDeltaSystem_iff",
+    "Eq.mpr",
+    "id",
+    "congrArg",
+    "Eq.symm",
+    "Set.insert_inter_distrib",
+    "TauCeti.IsDeltaSystem.inter_eq"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
+  "TauCeti.IsDeltaSystem.mono": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "TauCeti.IsDeltaSystem",
+    "LE.le",
+    "Set.instLE",
+    "Set.Pairwise.mono",
+    "Eq",
+    "Min.min",
+    "Set.instMin"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
+   ]
+  },
+  "TauCeti.IsDeltaSystem.subset": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "TauCeti.IsDeltaSystem",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne",
+    "LE.le",
+    "Set.instLE",
+    "Min.min",
+    "Set.instMin",
+    "Eq",
+    "Set.inter_subset_left",
+    "TauCeti.IsDeltaSystem.inter_eq"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
    ]
   },
   "TauCeti.MemBMO": {
@@ -44788,6 +46737,325 @@
     "TauCeti.Wkp.IsChangeOfVariables"
    ]
   },
+  "TauCeti.exists_isDeltaSystem": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Cardinal",
+    "Cardinal.IsRegular",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.aleph0",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.Finite",
+    "LE.le",
+    "Cardinal.instLE",
+    "Cardinal.mk",
+    "Set.Elem",
+    "Exists",
+    "And",
+    "Set.instLE",
+    "Eq",
+    "TauCeti.IsDeltaSystem",
+    "Exists.casesOn",
+    "Nat",
+    "Min.min",
+    "Set.instMin",
+    "Set.preimage",
+    "Set.ncard",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "TauCeti.infinite_pigeonhole_set_lift",
+    "Cardinal.IsRegular.aleph0_le",
+    "Eq.mpr",
+    "Cardinal.lift",
+    "Ordinal.cof",
+    "Cardinal.ord",
+    "id",
+    "Eq.trans",
+    "congr",
+    "congrArg",
+    "Cardinal.mk_eq_aleph0",
+    "instCountableNat",
+    "instInfiniteNat",
+    "Cardinal.lift_aleph0",
+    "Cardinal.IsRegular.cof_ord",
+    "Cardinal.lift_uzero",
+    "TauCeti.exists_isDeltaSystem_of_encard_eq",
+    "ENat",
+    "Set.encard",
+    "Nat.cast",
+    "ENat.instNatCast",
+    "Eq.symm",
+    "Set.Finite.cast_ncard_eq",
+    "And.left",
+    "And.right",
+    "And.casesOn",
+    "LE.le.trans",
+    "ChainCompletePartialOrder.toPartialOrder",
+    "ChainCompletePartialOrder.instOfCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "Set.inter_subset_left"
+   ],
+   "uses_linked": [
+    "TauCeti.exists_isDeltaSystem_of_encard_eq",
+    "TauCeti.isDeltaSystem_empty_iff",
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+    "TauCeti.IsDeltaSystem.insert",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
+  "TauCeti.exists_isDeltaSystem_forall_apply_eq": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Cardinal",
+    "Cardinal.IsRegular",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "Cardinal.aleph0",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.Finite",
+    "Cardinal.lift",
+    "Cardinal.mk",
+    "LE.le",
+    "Cardinal.instLE",
+    "Set.Elem",
+    "Exists",
+    "And",
+    "Set.instLE",
+    "Eq",
+    "TauCeti.IsDeltaSystem",
+    "Exists.casesOn",
+    "TauCeti.exists_isDeltaSystem",
+    "And.casesOn",
+    "Ne",
+    "Set.Nontrivial",
+    "Iff.mp",
+    "Not",
+    "Set.Subsingleton",
+    "Set.not_subsingleton_iff",
+    "LT.lt.not_ge",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Cardinal.instOne",
+    "LT.lt.trans",
+    "Cardinal.one_lt_aleph0",
+    "Preorder.toLE",
+    "Iff.mpr",
+    "Cardinal.mk_le_one_iff_set_subsingleton",
+    "TauCeti.exists_subset_le_mk_forall_apply_eq",
+    "Set.Finite.subset",
+    "TauCeti.IsDeltaSystem.subset",
+    "Eq.ge",
+    "Cardinal.IsRegular.aleph0_le",
+    "Eq.mpr",
+    "Ordinal.cof",
+    "Cardinal.ord",
+    "id",
+    "congrArg",
+    "Cardinal.IsRegular.cof_ord",
+    "Cardinal.le_mk_iff_exists_subset",
+    "LE.le.trans",
+    "ChainCompletePartialOrder.toPartialOrder",
+    "ChainCompletePartialOrder.instOfCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "TauCeti.IsDeltaSystem.mono"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem.mono",
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.IsDeltaSystem.subset",
+    "TauCeti.exists_isDeltaSystem",
+    "TauCeti.exists_isDeltaSystem_of_encard_eq",
+    "TauCeti.isDeltaSystem_empty_iff",
+    "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+    "TauCeti.IsDeltaSystem.insert",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
+  "TauCeti.exists_isDeltaSystem_forall_apply_eq_of_not_countable": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Countable",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.Finite",
+    "Not",
+    "Set.Countable",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "TauCeti.IsDeltaSystem",
+    "Eq",
+    "Exists.casesOn",
+    "Cardinal",
+    "Cardinal.mk",
+    "Set.Elem",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.exists_isDeltaSystem_forall_apply_eq",
+    "Cardinal.isRegular_aleph_one",
+    "Cardinal.aleph0_lt_aleph_one",
+    "LE.le.trans_lt",
+    "Cardinal.partialOrder",
+    "Cardinal.lift",
+    "Cardinal.aleph0",
+    "Iff.mpr",
+    "Cardinal.lift_le_aleph0",
+    "Cardinal.mk_le_aleph0",
+    "LT.lt",
+    "Preorder.toLT",
+    "Cardinal.aleph0_lt_lift",
+    "TauCeti.aleph_one_le_mk_iff",
+    "And.casesOn",
+    "Iff.mp",
+    "Eq.ge"
+   ],
+   "uses_linked": [
+    "TauCeti.exists_isDeltaSystem_forall_apply_eq",
+    "TauCeti.IsDeltaSystem.mono",
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.IsDeltaSystem.subset",
+    "TauCeti.exists_isDeltaSystem",
+    "TauCeti.exists_isDeltaSystem_of_encard_eq",
+    "TauCeti.isDeltaSystem_empty_iff",
+    "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+    "TauCeti.IsDeltaSystem.insert",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
+  "TauCeti.exists_isDeltaSystem_of_encard_eq": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Cardinal",
+    "Cardinal.IsRegular",
+    "Nat",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Eq",
+    "ENat",
+    "Set.encard",
+    "Nat.cast",
+    "ENat.instNatCast",
+    "LE.le",
+    "Cardinal.instLE",
+    "Cardinal.mk",
+    "Set.Elem",
+    "Exists",
+    "And",
+    "Set.instLE",
+    "TauCeti.IsDeltaSystem",
+    "Nat.brecOn"
+   ],
+   "uses_linked": [
+    "TauCeti.isDeltaSystem_empty_iff",
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+    "TauCeti.IsDeltaSystem.insert",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
+  "TauCeti.exists_isDeltaSystem_of_not_countable": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.Finite",
+    "Not",
+    "Set.Countable",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "TauCeti.IsDeltaSystem",
+    "Exists.casesOn",
+    "Eq",
+    "Cardinal",
+    "Cardinal.mk",
+    "Set.Elem",
+    "DFunLike.coe",
+    "OrderEmbedding",
+    "Ordinal",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Ordinal.partialOrder",
+    "Cardinal.instLE",
+    "instFunLikeOrderEmbedding",
+    "Cardinal.aleph",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Ordinal.one",
+    "TauCeti.exists_isDeltaSystem",
+    "Cardinal.isRegular_aleph_one",
+    "Cardinal.aleph0_lt_aleph_one",
+    "Iff.mpr",
+    "TauCeti.aleph_one_le_mk_iff",
+    "And.casesOn",
+    "Iff.mp",
+    "Eq.ge",
+    "Cardinal.partialOrder"
+   ],
+   "uses_linked": [
+    "TauCeti.exists_isDeltaSystem",
+    "TauCeti.exists_isDeltaSystem_of_encard_eq",
+    "TauCeti.isDeltaSystem_empty_iff",
+    "TauCeti.IsDeltaSystem",
+    "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+    "TauCeti.IsDeltaSystem.insert",
+    "TauCeti.isDeltaSystem_iff"
+   ]
+  },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
    "axioms": [
     "propext",
@@ -45477,6 +47745,97 @@
     "TauCeti.integral_smul_inv_smul_sub_eq",
     "TauCeti.HasWeakLineDerivOn"
    ]
+  },
+  "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Cardinal",
+    "Cardinal.IsRegular",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.Finite",
+    "LE.le",
+    "Cardinal.instLE",
+    "Cardinal.mk",
+    "Set.Elem",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "Cardinal.partialOrder",
+    "And",
+    "Exists",
+    "Set.instLE",
+    "Eq",
+    "Set.PairwiseDisjoint",
+    "ChainCompletePartialOrder.toPartialOrder",
+    "ChainCompletePartialOrder.instOfCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "HeytingAlgebra.toOrderBot",
+    "Order.Frame.toHeytingAlgebra",
+    "CompleteDistribLattice.toFrame",
+    "CompleteBooleanAlgebra.toCompleteDistribLattice",
+    "Exists.casesOn",
+    "Maximal",
+    "zorn_subset",
+    "IsChain",
+    "Set.sUnion",
+    "Set.sUnion_subset",
+    "And.left",
+    "Iff.mpr",
+    "IsChain.pairwiseDisjoint_sUnion",
+    "And.right",
+    "Set.subset_sUnion_of_mem",
+    "Iff.mp",
+    "Not",
+    "LinearOrder.toPartialOrder",
+    "Cardinal.linearOrder",
+    "Preorder.toLE",
+    "not_lt",
+    "Set.iUnion",
+    "Cardinal.card_biUnion_lt_iff_forall_of_isRegular",
+    "Set.Finite.mk_biUnion_lt",
+    "Maximal.prop",
+    "Cardinal.IsRegular.aleph0_le",
+    "Max.max",
+    "Set.instMax",
+    "False",
+    "Set.not_subset",
+    "LE.le.not_gt",
+    "LE.le.trans",
+    "Cardinal.mk_le_mk_of_subset",
+    "LE.le.trans_lt",
+    "HAdd.hAdd",
+    "instHAdd",
+    "Cardinal.instAdd",
+    "Cardinal.mk_union_le",
+    "Cardinal.add_lt_of_lt",
+    "And.casesOn",
+    "Eq.mp",
+    "Or",
+    "congrArg",
+    "not_or",
+    "Set.mem_union",
+    "Insert.insert",
+    "Set.instInsert",
+    "Set.insert_subset",
+    "Set.PairwiseDisjoint.insert",
+    "Ne",
+    "Disjoint",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "Set.instDistribLattice",
+    "BoundedOrder.toOrderBot"
+   ],
+   "uses_linked": []
   },
   "TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn": {
    "axioms": [
@@ -47867,6 +50226,70 @@
    ],
    "uses_linked": [
     "TauCeti.roomsAndPassages"
+   ]
+  },
+  "TauCeti.isDeltaSystem_empty_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Iff",
+    "TauCeti.IsDeltaSystem",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Set.PairwiseDisjoint",
+    "ChainCompletePartialOrder.toPartialOrder",
+    "ChainCompletePartialOrder.instOfCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "HeytingAlgebra.toOrderBot",
+    "Order.Frame.toHeytingAlgebra",
+    "CompleteDistribLattice.toFrame",
+    "CompleteBooleanAlgebra.toCompleteDistribLattice",
+    "Set.Pairwise.mono'",
+    "Eq",
+    "Min.min",
+    "Set.instMin",
+    "Function.onFun",
+    "Disjoint",
+    "Iff.mpr",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "Set.instDistribLattice",
+    "BoundedOrder.toOrderBot",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Set.instBoundedOrder",
+    "Set.disjoint_iff_inter_eq_empty",
+    "Iff.mp"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
+   ]
+  },
+  "TauCeti.isDeltaSystem_iff": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Iff",
+    "TauCeti.IsDeltaSystem",
+    "Membership.mem",
+    "Set.instMembership",
+    "Ne",
+    "Eq",
+    "Min.min",
+    "Set.instMin",
+    "Iff.rfl"
+   ],
+   "uses_linked": [
+    "TauCeti.IsDeltaSystem"
    ]
   },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
