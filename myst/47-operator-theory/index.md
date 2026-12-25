@@ -1,5 +1,5 @@
 ---
-description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, and partially defined operators."
+description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, partially defined operators, and operator monotone functions."
 ---
 
 (sec-about-operator-theory)=
@@ -11,7 +11,8 @@ Banach spaces: invertibility and one-sided inverses, Fredholm operators and thei
 and compact operators with the Fredholm alternative; and operators on Hilbert spaces: the
 adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
 theorem in finite dimension and the mean ergodic theorem, and partially defined operators
-with their adjoints and closures. Permanent tags assigned in this area
+with their adjoints and closures. One page treats the functions that preserve the order
+of self-adjoint operators. Permanent tags assigned in this area
 begin with K.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -21,7 +22,9 @@ with its sub-areas and subjects. *47Axx General theory of linear operators* trea
 [invertible operators, left and right inverses, and the spectrum of an operator](#sec-invertible-operators),
 and [Fredholm operators](#sec-fredholm-operators), with Atkinson's
 theorem, the openness of the set of Fredholm operators, and the stability and additivity
-of the index. *47Bxx Special classes of linear
+of the index. It also treats [tensor products of operators](#sec-tensor-products-operators) and
+[operator monotone and operator convex functions](#sec-operator-monotone-functions), among them the
+powers and the logarithm. *47Bxx Special classes of linear
 operators* treats [compact operators](#sec-compact-operator-theory): the Riesz theory of
 $\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator;
 [bounded operators on Hilbert spaces, from the adjoint to the spectral theorem in finite
@@ -45,7 +48,9 @@ normal operators is continued there by the
 
 **Conventions.** The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
 and every statement of the area is asserted for both fields; the proofs
-given here do not depend on the field. An *operator* is a bounded linear map,
+given here do not depend on the field. Only the page on
+[operator monotone functions](#sec-operator-monotone-functions), which is written for elements of
+C\*-algebras, uses complex scalars throughout. An *operator* is a bounded linear map,
 $B(X,Y)$ is the space of operators from $X$ to $Y$ with the operator norm and
 $B(X)=B(X,X)$ ({prf:ref}`def-operator-norm`), $B_X$ is the closed unit ball of $X$,
 $I_X$ or $I$ is the identity of $X$, and $\ker T$ and $TX$ are the kernel and the range of

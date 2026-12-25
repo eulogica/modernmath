@@ -1200,3 +1200,64 @@ cor:kronecker-product:
       g. Orthonormal bases are not needed. In finite dimension the algebraic
       tensor product is the Hilbert tensor product.
     checked: 2026-12-23
+
+# 07-operator-monotone-functions
+
+prop:inverse-operator-convex:
+  - decl: [CStarAlgebra.antitoneOn_ringInverse, CStarAlgebra.convexOn_ringInverse]
+    match: same
+    note: >-
+      Mathlib has no general definition of an operator monotone function. The declarations say that the
+      inverse is antitone and convex on the set of the positive invertible elements of a C*-algebra.
+    checked: 2026-12-25
+
+cor:resolvent-functions:
+  - decl: [CFC.monotoneOn_cfcₙ_rpowIntegrand₀₁, CFC.concaveOn_cfcₙ_rpowIntegrand₀₁, CStarAlgebra.convexOn_ringInverse_algebraMap_add]
+    match: partial
+    note: >-
+      The function in the first two declarations is the product of λ/(s+λ) and a positive number that depends
+      on s. The last one says that (s+a)⁻¹ is a convex function of a ≥ 0. The function λ²/(s+λ) is not
+      treated.
+    checked: 2026-12-25
+
+lem:power-integrals:
+  - decl: [Real.rpow_eq_const_mul_integral, Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂, Real.rpow_eq_const_mul_integral_rpowIntegrandNeg, Real.integral_rpowIntegrand₀₁_one_pos]
+    match: same
+    note: >-
+      The first three declarations are the three formulas, with exponents p in (0,1), (1,2), and (-1,0). The
+      integrands are written in a different way, for example as s^p (1/s - 1/(s+λ)) in the first formula. The
+      last declaration says that the constant is positive.
+    checked: 2026-12-25
+
+prop:power-integrals-elements:
+  - decl: [CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₀₁, CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₁₂, CFC.exists_measure_rpow_eq_integral_cfc_rpowIntegrand₁₀]
+    match: partial
+    note: >-
+      The declarations use the Bochner integral. They say that there is a measure on (0,∞) for which the
+      formula holds for all a. The constant factor in front of the integral is part of this measure and is not
+      given.
+    checked: 2026-12-25
+
+thm:loewner-heinz:
+  - decl: [CFC.monotone_nnrpow, CFC.monotone_rpow, CFC.monotone_sqrt, CStarAlgebra.rpow_neg_one_le_rpow_neg_one]
+    match: partial
+    note: >-
+      The first two declarations are (1), without and with unit, and the third one is the case of the square
+      root. The last one is (2) for the exponent -1. The other exponents in (2) are not treated.
+    checked: 2026-12-25
+
+thm:powers-operator-convex:
+  - decl: [CFC.concaveOn_nnrpow, CFC.concaveOn_rpow, CStarAlgebra.convexOn_ringInverse]
+    match: partial
+    note: >-
+      The first two declarations are (1). The last one is (3) for the exponent -1. The other cases of (2) and
+      (3) are not in Mathlib.
+    checked: 2026-12-25
+
+thm:logarithm-operator-monotone:
+  - decl: [CFC.log_monotoneOn, CFC.concaveOn_log]
+    match: partial
+    note: >-
+      The declarations say that the logarithm is monotone and concave on the set of the positive invertible
+      elements. The function λ log λ is not treated.
+    checked: 2026-12-25
