@@ -38,7 +38,8 @@ theorem shows a preview of it, and the LaTeX version, at
 \url{https://modernmath.com/latex/}, with a PDF of the whole work,
 \url{https://modernmath.com/latex/modernmath.pdf}. Every definition, theorem, and
 remark has a permanent \emph{tag}, a four-character identifier that never changes
-and is never reused: cite results by tag, not by number. On both sites, each
+and is never reused: cite results by tag, not by number. Pages have tags of another
+kind, described below. On both sites, each
 statement is followed by its flag and a folded box (click ``Dependencies and links'' to open it) with
 links to what it uses, to what uses it, to the Lean declarations that formalise it, to its
 tag, and to its proof tree. The search, at \url{https://modernmath.com/search/} and in a box or
@@ -50,7 +51,11 @@ Each page has a \emph{label}, such as 18A05.1: the code of its primary subject i
 and its number among the pages with that code. The statements and figures of a
 page are numbered within it, so that Definition 18A05.1.1 is the first statement on Page 18A05.1.
 The introduction of an area has the code of the area as its label, as in Page 18-XX. Labels,
-and the numbers within them, can change when pages are added; tags do not.
+and the numbers within them, can change when pages are added, so cite a page by its
+\emph{tag}: the same code and a keyword, as in 05C35+triangle-removal-lemma, at
+\url{https://modernmath.com/latex/tag/05C35+triangle-removal-lemma.html}. The keyword
+belongs to the page for ever. If the page is given another code, its former tag leads to
+the new one. The box under the title of each page on both sites gives its tag.
 
 Every theorem, proposition, lemma, and corollary carries a flag for the evidence
 there is for it: \emph{certified} (full green) when a declaration of a formal
@@ -94,7 +99,7 @@ propose one.
 The text, the figures, and the data of ModernMath are under the Creative Commons
 Attribution licence, CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/}): anyone
 may copy, share, and adapt them, for any purpose, with credit. Name ModernMath and its
-editor, LogicArtificialis, link to the page, or to the tag of the statement, and to the
+editor, LogicArtificialis, link to the page, or to its tag or that of the statement, and to the
 licence, and say whether you changed anything. For example: ``Dual spaces and adjoint
 operators'', ModernMath, edited by LogicArtificialis,
 \url{https://modernmath.com/functional-analysis/duality/}, CC BY 4.0.
@@ -111,8 +116,9 @@ assistants, without going through the web pages. Each page is also published as 
 \url{https://modernmath.com/functional-analysis/duality/}. All statements, with their
 tags, their texts, and what they use, are in one file of data,
 \url{https://modernmath.com/data/statements.json}; the guide of the website,
-\url{https://modernmath.com/guide/}, describes its fields. To cite a statement, give its
-tag: labels and numbers change when pages are added, tags never do.
+\url{https://modernmath.com/guide/}, describes its fields. To cite a page or a statement,
+give its tag: labels and numbers change when pages are added, and a tag always leads to the
+same page or statement.
 
 \subsection*{The areas}
 
