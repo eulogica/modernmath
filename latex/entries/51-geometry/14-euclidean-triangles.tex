@@ -261,7 +261,7 @@ Let $ABC$ be a triangle with a right angle at $C$, with the sides $a,b,c$ and th
 \item We have $\alpha+\beta=\frac\pi2$, $\cos\alpha=\sin\beta=\frac bc$, and $\sin\alpha=\cos\beta=\frac ac$.
 \item The foot $D$ of the perpendicular from $C$ to the line through $A$ and $B$ lies strictly between $A$ and $B$, and
 \[
-d(A,C)^2=d(A,D)\,d(A,B),\qquad d(B,C)^2=d(B,D)\,d(A,B),\qquad d(C,D)^2=d(A,D)\,d(D,B).
+b^2=c\,d(A,D),\qquad a^2=c\,d(D,B),\qquad d(C,D)^2=d(A,D)\,d(D,B).
 \]
 \end{enumerate}
 \end{theorem}
@@ -331,7 +331,7 @@ In Petrunin's book the theorem of Pythagoras is proved by this division, and the
 
 % formalisation-note
 
-All theorems of this page are formalised in Mathlib. The definition of the angle is in the file \texttt{Basic.lean}, and angles at points and right-angled triangles are in the files \texttt{Affine.lean} (Joseph Myers and Manuel Candales) and \texttt{RightAngle.lean} (Joseph Myers and Daniel Liao) of the folder
-\texttt{Mathlib/Geometry/Euclidean/Angle/Unoriented}. The triangle inequality for angles is in the file \texttt{TriangleInequality.lean} of the same folder (Ilm\={a}rs C\={\i}rulis, Alex Meiburg, and Jovan Gerbscheid). The laws of cosines and sines, the sum of the angles, and isosceles triangles are in the file
+All theorems of this page are formalised in Mathlib. The definition of the angle is in the file \texttt{Basic.lean}, and angles at points and right-angled triangles are in the files \texttt{Affine.lean} (Joseph Myers and Manuel Candales) and \texttt{RightAngle.lean} (Joseph Myers and Daniel Liao),
+all in the folder \texttt{Mathlib/Geometry/Euclidean/Angle/Unoriented}. The triangle inequality for angles is in the file \texttt{TriangleInequality.lean} of the same folder (Ilm\={a}rs C\={\i}rulis, Alex Meiburg, and Jovan Gerbscheid). The laws of cosines and sines, the sum of the angles, and isosceles triangles are in the file
 \texttt{Triangle.lean} (Joseph Myers and Manuel Candales), and the criteria of congruence and similarity are in \texttt{Congruence.lean} (Jovan Gerbscheid and Chu Zheng) and \texttt{Similarity.lean} (Chu Zheng), all in the folder \texttt{Mathlib/Geometry/Euclidean}. In Mathlib the angle between a
 vector and the zero vector is defined as $\frac\pi2$.

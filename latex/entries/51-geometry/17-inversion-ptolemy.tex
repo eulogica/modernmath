@@ -55,6 +55,13 @@ d(\iota(P),\iota(Q))=\frac{r^2\,d(P,Q)}{d(O,P)\,d(O,Q)}.
 We take square roots and multiply by $r^2$.
 \end{proof}
 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{sphere-inversion}
+\caption{The inversion in a circle with the centre $O$ maps the line $H$ to the circle $T$ without $O$, as in Theorem~\ref{thm:inversion-of-spheres}(2). The point $\iota(P)$ lies on the segment $[O,P]$, and the angle at $\iota(P)$ between $O$ and $\iota(F)$ is right.}\label{fig:sphere-inversion}
+\illustrates{thm:inversion-of-spheres, def:sphere-inversion}
+\end{figure}
+
 \begin{theorem}[Images of hyperplanes and spheres]\label{thm:inversion-of-spheres}
 \uses{def:sphere-inversion, def:euclidean-reflection, def:power-of-a-point}
 \source{\cite[Theorems~10.7, 10.11, and~16.5]{Petrunin2025} in dimension two and three}
@@ -152,9 +159,9 @@ We multiply by $d(A,B)\,d(A,C)\,d(A,D)$.
 (2) By the proof of (1) and by Proposition~\ref{prop:betweenness}(1), equality holds if and only if $C'\in[B',D']$. Let $b=B-A$, $c=C-A$, and $D-A=u$, and let $b'=\frac b{\|b\|^2}$, $c'=\frac c{\|c\|^2}$, and $u'=\frac u{\|u\|^2}$. So $B'=A+b'$, $C'=A+c'$, and $D'=A+u'$. Let $\ell$ be the line through $B'$ and $D'$.
 
 \emph{Equality implies the condition.} Let $C'=(1-t)B'+tD'$ with $0\le t\le1$. If $A$ were a point of $\ell$, then $B$, $C$, and $D$ would also lie on $\ell$ by Theorem~\ref{thm:inversion-of-spheres}(1), but the four points are not collinear. So $A\notin\ell$. In the plane that contains $A$ and $\ell$, the images of the points of $\ell$ lie on a circle through $A$ by
-Theorem~\ref{thm:inversion-of-spheres}(2). Hence $A,B,C,D$ are concyclic. Moreover $c=\lambda b+\mu u$ with
+Theorem~\ref{thm:inversion-of-spheres}(2). Hence $A,B,C,D$ are concyclic. Moreover $c=\|c\|^2c'=\lambda b+\mu u$ with the numbers $\lambda=(1-t)\|c\|^2\|b'\|^2\ge0$ and $\mu=t\|c\|^2\|u'\|^2\ge0$, because $b'=\|b'\|^2b$ and $u'=\|u'\|^2u$. We have
 \[
-\lambda=(1-t)\frac{\|c\|^2}{\|b\|^2}\ge0,\qquad\mu=t\,\frac{\|c\|^2}{\|u\|^2}\ge0,\qquad\lambda+\mu=\|c\|^2\bigl((1-t)\|b'\|^2+t\|u'\|^2\bigr)\ge\|c\|^2\|c'\|^2=1.
+\lambda+\mu=\|c\|^2\bigl((1-t)\|b'\|^2+t\|u'\|^2\bigr)\ge\|c\|^2\|c'\|^2=1.
 \]
 Here the inequality is Proposition~\ref{prop:distance-affine-combinations}(1) for the point $C'$ and its distance from $A$. So the point $A+\frac1{\lambda+\mu}c$ lies in $[A,C]$. It is also the point $A+\frac1{\lambda+\mu}(\lambda b+\mu u)$ of $[B,D]$.
 
@@ -176,7 +183,7 @@ For four points on a circle, the condition in (2) says that $A$, $B$, $C$, and $
 
 \history
 
-Ptolemy proves the theorem on the quadrilateral in a circle in the first Book of the \emph{Almagest}, in the chapter on the chords of a circle, which is followed by a table of chords. The proof divides one of the diagonals by a point chosen such that two pairs of similar triangles arise, and each of the two products is the product of the other diagonal and one of the two parts
+Ptolemy proves the theorem on the quadrilateral in a circle in the first Book of the \emph{Almagest}, in the chapter on the chords of a circle, which is followed by a table of chords. The proof divides one of the diagonals by a point such that two pairs of similar triangles arise, and each of the two products of opposite sides is the product of the other diagonal and one of the two parts
 \cite[Book~I, Chapter~IX, pp.~29--30]{Ptolemy1813}. With the same construction one proves Ptolemy's inequality for four points of the plane \cite[Section~6.12]{Petrunin2025}.
 
 The proof by inversion for four points on a circle, or on a line, is in Petrunin's book. There the plane is completed by one point, which is exchanged with the centre by the inversion, and the images of circles and lines are derived from the fact that inversions preserve the cross-ratios of the distances between four points

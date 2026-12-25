@@ -48,11 +48,8 @@ Euclidean affine space of dimension $2$.
 \end{definition}
 
 The space $V$ itself, with its addition, is a Euclidean affine space with the space of vectors $V$. In particular, $\mathbb{R}^n$ with the inner product
-$\langle x,y\rangle=\sum_ix_iy_i$ is a Euclidean affine space of dimension $n$. The definition gives the rules
-\[
-(Q-P)+(R-Q)=R-P,\qquad P-Q=-(Q-P),\qquad (P+u)-(Q+v)=(P-Q)+u-v
-\]
-for $P,Q,R\in E$ and $u,v\in V$.
+$\langle x,y\rangle=\sum_ix_iy_i$ is a Euclidean affine space of dimension $n$. For $P,Q,R\in E$ and $u,v\in V$ the definition gives the rules $(Q-P)+(R-Q)=R-P$ and
+$P-Q=-(Q-P)$, and $(P+u)-(Q+v)=(P-Q)+u-v$.
 
 \begin{proposition}[Distance and inner product]\label{prop:euclidean-distance}
 \uses{def:euclidean-space, def:metric-space}
@@ -124,9 +121,9 @@ the weights are called the \emph{barycentric coordinates} of the point.
 \end{proposition}
 
 \begin{proof}
-(1) If $P'\in E$, then
+(1) Let $P'\in E$. Since $A_i-P'=(A_i-P)+(P-P')$ and $\sum_iw_i=1$, we have
 \[
-P'+\sum_iw_i(A_i-P')=P'+\sum_iw_i\bigl((A_i-P)+(P-P')\bigr)=P'+(P-P')+\sum_iw_i(A_i-P)=P+\sum_iw_i(A_i-P).
+P'+\sum_iw_i(A_i-P')=P'+(P-P')+\sum_iw_i(A_i-P)=P+\sum_iw_i(A_i-P).
 \]
 
 (2) For $P=A_0$ the affine combinations are the points $A_0+\sum_{i=1}^nw_i(A_i-A_0)$, and here the numbers $w_1,\dots,w_n$ are arbitrary. So they form the affine subspace $A_0+W$, where $W$ is the linear span of
@@ -144,8 +141,9 @@ Let $A_0,\dots,A_n$ be points of a Euclidean affine space $E$, and let $P=\sum_i
 \begin{enumerate}
 \item For every $Q\in E$,
 \[
-d(P,Q)^2=\sum_{i}w_i\,d(A_i,Q)^2-\sum_{i<j}w_iw_j\,d(A_i,A_j)^2=\sum_iw_i\,d(A_i,Q)^2-\sum_iw_i\,d(A_i,P)^2.
+d(P,Q)^2=\sum_iw_i\,d(A_i,Q)^2-\sum_{i<j}w_iw_j\,d(A_i,A_j)^2,
 \]
+and the last sum is equal to $\sum_iw_i\,d(A_i,P)^2$.
 \item We have
 \[
 d(P,P')^2=-\sum_{i<j}(w_i-w'_i)(w_j-w'_j)\,d(A_i,A_j)^2.
@@ -155,12 +153,12 @@ d(P,P')^2=-\sum_{i<j}(w_i-w'_i)(w_j-w'_j)\,d(A_i,A_j)^2.
 
 \begin{proof}
 \uses{prop:euclidean-distance}
-Let $c_0,\dots,c_n$ be real numbers with the sum $c$, and let $Q\in E$. By Proposition~\ref{prop:euclidean-distance}(2),
+Let $c_0,\dots,c_n$ be real numbers with the sum $c$, and let $Q\in E$. We expand the square of the norm of $\sum_ic_i(A_i-Q)$ and use
+$2\langle A_i-Q,A_j-Q\rangle=d(A_i,Q)^2+d(A_j,Q)^2-d(A_i,A_j)^2$ (Proposition~\ref{prop:euclidean-distance}(2)). This gives
 \[
-\Bigl\|\sum_ic_i(A_i-Q)\Bigr\|^2=\sum_{i,j}c_ic_j\langle A_i-Q,A_j-Q\rangle=c\sum_ic_i\,d(A_i,Q)^2-\frac12\sum_{i,j}c_ic_j\,d(A_i,A_j)^2,
+\Bigl\|\sum_ic_i(A_i-Q)\Bigr\|^2=c\sum_ic_i\,d(A_i,Q)^2-\sum_{i<j}c_ic_j\,d(A_i,A_j)^2.
 \]
-and the last sum is twice the sum over $i<j$. For $c_i=w_i$ the vector on the left is $P-Q$, and $c=1$. This is the first equation of (1). For $Q=P$ it says that
-$\sum_{i<j}w_iw_jd(A_i,A_j)^2=\sum_iw_id(A_i,P)^2$, which gives the second equation. For $c_i=w_i-w'_i$ the vector is $P-P'$, and $c=0$. This is (2).
+For $c_i=w_i$ the vector on the left is $P-Q$, and $c=1$. This is the equation of (1), and for $Q=P$ it gives the other claim of (1). For $c_i=w_i-w'_i$ the vector is $P-P'$, and $c=0$. This is (2).
 \end{proof}
 
 \begin{corollary}[Stewart's theorem and the medians]\label{cor:stewart}
