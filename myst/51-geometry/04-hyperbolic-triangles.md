@@ -418,10 +418,17 @@ length: for example the side of the triangle with three angles of $\pi/4$.
 The first theorems on triangles in this geometry were found in the search for a contradiction in the denial of the parallel
 postulate. Wallis had based a proof of the postulate on the assumption that every triangle has similar triangles of every size, and
 Saccheri and Lambert drew consequences from its denial in the eighteenth century
-(Section 2 of {cite}`CannonFloydKenyonParry1997`). The geometry was worked out by Gauss, János Bolyai, and Lobachevsky, and,
+(Section 2 of {cite}`CannonFloydKenyonParry1997`). In a text that appeared in 1786, after his death, Lambert found that under this denial the
+difference between $\pi$ and the sum of the angles of a triangle is proportional to the area of the triangle. He compared this with the
+triangles on a sphere, and was almost led to the conclusion that his hypothesis holds on an imaginary sphere
+(Sections 81 and 82, pp. 201–203 of {cite}`Lambert1786`). The geometry was worked out by Gauss, János Bolyai, and Lobachevsky, and,
 outside the profession, by Schweikart and Taurinus (Section 2 of {cite}`CannonFloydKenyonParry1997`).
 
-In 1868 Beltrami proved the law of cosines for the geodesic triangles of the spaces of constant negative curvature. He noted that it differs from the
+In 1840 Lobachevsky proved the law of sines and the two laws of cosines for arbitrary triangles, as equations between the angles of
+the triangle and the angles of parallelism of its sides. He remarked that they become the equations of spherical trigonometry if the
+sides are multiplied by $\sqrt{-1}$ (no. 37 of {cite}`Lobachevsky1840`).
+
+In 1868 Beltrami derived the law of cosines for the geodesic triangles of the spaces of constant negative curvature. He noted that it differs from the
 law of cosines of spherical trigonometry only by the change of the radius from $R$ to $R\sqrt{-1}$, and that it had been stated for surfaces of
 constant negative curvature by Minding and proved by Codazzi (p. 367 of {cite}`Beltrami1869`). The area $\iint dx\,dy/y^2$ of the half-plane and its
 invariance are in Poincaré's memoir of 1882 on Fuchsian groups (Section II of {cite}`Poincare1882`).
@@ -436,6 +443,6 @@ Cannon, Floyd, Kenyon, and Parry, together with the fact that for any three posi
 
 The hyperbolic area is formalised in Mathlib, in the file
 `Measure.lean` (David Loeffler) of the folder `Mathlib/Analysis/Complex/UpperHalfPlane`, where its invariance under
-$\operatorname{SL}_2(\mathbb{R})$ is an unnamed instance. Angles, triangles, and the formula for the area of a triangle are formalised in Tau Ceti,
+$\operatorname{GL}_2(\mathbb{R})$ is an unnamed instance. Angles, triangles, and the formula for the area of a triangle are formalised in Tau Ceti,
 in the folder `TauCeti/Analysis/Complex/UpperHalfPlane` (the Tau Ceti contributors), which also treats triangles with ideal vertices
 and polygons. The laws of cosines and sines have no formalisation that ModernMath links to.

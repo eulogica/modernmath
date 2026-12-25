@@ -164,7 +164,7 @@ imaginary half-line.
 
 \begin{proposition}[Transitivity on pairs of points]\label{prop:half-plane-transitivity}
 \uses{def:moebius-half-plane, def:hyperbolic-plane, prop:moebius-action}
-\source{\cite[Sections~2 and~3]{Katok2010}; \cite[Section~33.3]{Voight2021}}
+\source{\cite[Sections~2 and~3]{Katok2010}; \cite[Section~33.4 and Exercise~33.7(b)]{Voight2021}}
 Let $\operatorname{SL}_2(\mathbb{R})$ act on $\mathbb{H}$ by M\"obius transformations.
 \begin{enumerate}
 \item For all $z,w\in\mathbb{H}$ there is $g\in\operatorname{SL}_2(\mathbb{R})$ with
@@ -413,7 +413,7 @@ book on quaternion algebras \cite[Theorem~33.5.5]{Voight2021}.
 The action of $\operatorname{GL}_2(\mathbb{R})$ is formalised in Mathlib, in the files on the upper
 half-plane in the folder \texttt{Mathlib/Analysis/Complex}: the action itself in
 \texttt{MoebiusAction.lean} (Alex Kontorovich, Heather Macbeth, Marc Masdeu), and, as an unnamed
-instance, that it preserves the distance in \texttt{Metric.lean} (Yury Kudryashov). The fixed points in
+instance, that $\operatorname{SL}_2(\mathbb{R})$ preserves the distance in \texttt{Metric.lean} (Yury Kudryashov). The fixed points in
 the half-plane are in \texttt{FixedPoints.lean} (Yury Kudryashov), beside the action. The three types of
 matrices are in Mathlib's linear algebra, in the file \texttt{FinTwo.lean} (David Loeffler) on
 the general linear group of $2\times2$ matrices. The group of isometries, the normal form

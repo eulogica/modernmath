@@ -289,7 +289,7 @@ so the function $u=r^s\cos\theta=|x|^{s-1}x_1$ satisfies $\operatorname{div}(A\n
 $$
 \lim_{t\downarrow0}\frac{u(t,0)-u(0,0)}t=\lim_{t\downarrow0}t^{s-1}=0,
 $$
-although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma ({prf:ref}`thm-hopf-lemma`) does not hold for $-u$. The reason is that $A$ has no limit at $0$. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
+although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma ({prf:ref}`thm-hopf-lemma`) does not hold for $-u$. Here $A$ has no limit at $0$. Continuity of $A$ up to the boundary would not suffice for Hopf's lemma either, but Hölder continuity does; these two facts are given here without proof. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
 :::
 
 % history
@@ -299,18 +299,15 @@ equations with bounded measurable coefficients are bounded if the right-hand sid
 condition of integrability {cite:p}`Stampacchia1958`. He adapted an idea by which De Giorgi had
 proved the regularity of the extremals of multiple integrals, the comparison of the measures of
 the sets where the solution is greater than different levels. In his paper of 1965 this argument
-rests on the lemma on decreasing functions that is given here {cite:p}`Stampacchia1965`. In that
-paper he proved the maximum principle if the bilinear form is coercive, or if $c$ is at least a
-positive constant in the case of the operators of this page, and he called it an open question
+rests on the lemma on decreasing functions that is given here {cite:p}`Stampacchia1965`. In that paper he proved the maximum principle if $c\ge0$ and the bilinear form is coercive, or if $c$ is at least a positive constant in the case of the operators of this page, and he called it an open question
 whether the principle holds if $c\ge0$.
 
 The answer is positive. According to Trudinger {cite:p}`Trudinger1973`, the principle for $c\ge0$
 follows from an inequality of Harnack type that he had proved before. In 1967 Chicco compared
 subsolutions with solutions on small balls, where the bilinear form is coercive. He obtained a
 strong maximum principle for subsolutions with a positive supremum, and so he removed the
-additional hypotheses of Stampacchia {cite:p}`Chicco1967`. Rose-Marie and Michel Hervé gave a
-proof with methods of potential theory, and they deduced the existence and uniqueness of the
-solutions of the Dirichlet problem {cite:p}`HerveHerve1969`. In 1973 Trudinger gave a proof with
+additional hypotheses of Stampacchia {cite:p}`Chicco1967`. Rose-Marie and Michel Hervé gave a proof with methods of potential theory under the additional hypothesis $c-\operatorname{div}b\ge0$, and they deduced the existence and uniqueness of the solutions of the Dirichlet problem
+{cite:p}`HerveHerve1969`. In 1973 Trudinger gave a proof with
 truncations, for coefficients that may be unbounded, and he proved the existence theorem and the
 bound for the supremum without conditions of smallness or coercivity {cite:p}`Trudinger1973`. The
 proof of {prf:ref}`thm-weak-maximum-principle-divergence` on this page is the one in the book of

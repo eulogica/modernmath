@@ -199,10 +199,12 @@ in the quotient.
 
 % history
 
-The definitions and {prf:ref}`thm-product-spectrum` follow Blackadar (II.8.1 of {cite}`Blackadar2006`). There the quotient of
+The definitions follow Blackadar (II.8.1 of {cite}`Blackadar2006`). There the quotient of
 $\prod_{i\in I}A_i$ by $\bigoplus_{i\in I}A_i$ is described as an analogue of the Calkin algebra (II.8.1.3 of {cite}`Blackadar2006`), and it is
 used to prove that an element that almost commutes with a normal element also almost commutes with its continuous functions
-(II.8.1.5 of {cite}`Blackadar2006`).
+(II.8.1.4 of {cite}`Blackadar2006`). The formula for the spectrum of a normal element in {prf:ref}`thm-product-spectrum`(3) and the operators of
+{prf:ref}`ex-product-spectrum`(2) are not in the book. They were added in a revised version of 2017, a manuscript of the author
+(I.2.6.17 and II.8.1.4 of {cite}`Blackadar2017`).
 
 % formalisation-note
 

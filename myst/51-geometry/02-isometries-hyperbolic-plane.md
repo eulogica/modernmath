@@ -404,7 +404,7 @@ book on quaternion algebras (Theorem 33.5.5 of {cite}`Voight2021`).
 The action of $\operatorname{GL}_2(\mathbb{R})$ is formalised in Mathlib, in the files on the upper
 half-plane in the folder `Mathlib/Analysis/Complex`: the action itself in
 `MoebiusAction.lean` (Alex Kontorovich, Heather Macbeth, Marc Masdeu), and, as an unnamed
-instance, that it preserves the distance in `Metric.lean` (Yury Kudryashov). The fixed points in
+instance, that $\operatorname{SL}_2(\mathbb{R})$ preserves the distance in `Metric.lean` (Yury Kudryashov). The fixed points in
 the half-plane are in `FixedPoints.lean` (Yury Kudryashov), beside the action. The three types of
 matrices are in Mathlib's linear algebra, in the file `FinTwo.lean` (David Loeffler) on
 the general linear group of $2\times2$ matrices. The group of isometries, the normal form

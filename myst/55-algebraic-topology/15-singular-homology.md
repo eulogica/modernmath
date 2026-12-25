@@ -10,7 +10,7 @@ This page contains
 - the isomorphism of $H_1(X;\mathbb{Z})$ with the abelianised fundamental group ({prf:ref}`thm-first-homology-fundamental-group`);
 - the relation between cohomology and homology, and the theorem that the homology of an aspherical space is the homology of its fundamental group ({prf:ref}`thm-homology-aspherical-spaces`).
 
-For finite CW complexes the homology can also be computed from the cellular chain complex, see {prf:ref}`thm-cellular-chain-complex`.
+The homology of a finite CW complex is also isomorphic to the homology of its cellular chain complex (compare {prf:ref}`thm-cellular-chain-complex`). This fact is not proved or used on this page.
 
 Throughout, $k$ is a commutative ring with identity and $M$ is a $k$-module. The most important cases are $k=M=\mathbb{Z}$ and $k=M=\mathbb{R}$. We use the notions of [](#sec-chain-complexes).
 
@@ -323,11 +323,11 @@ The singular complex of the space $X$ in (2) can be replaced by the complex of i
 
 % history
 
-Homology began with the numbers that Poincaré attached to polyhedra in 1895 {cite:p}`Poincare1895`. Singular homology in the present form is due to Eilenberg, who in 1944 used simplices with ordered vertices in place of the oriented simplices of a construction of Lefschetz of 1933. He also introduced coefficients by means of tensor products and homomorphisms (Section 1.4 of {cite}`Weibel1999`). Eilenberg and Steenrod announced their axioms in 1945 and gave the full theory in their book of 1952 {cite:p}`EilenbergSteenrod1952`. Homotopy invariance, the exact sequence of a pair, and excision are among the axioms, and the Mayer–Vietoris sequence is derived from them in the book.
+Homology goes back to the connectivity numbers of Riemann and Betti. Poincaré defined homologies and the Betti numbers of manifolds in 1895 {cite:p}`Poincare1895`, and in 1899 he computed these numbers from subdivisions into polyhedra (Sections 1.1 and 1.2 of {cite}`Weibel1999`). Singular homology in the present form is due to Eilenberg, who in 1944 used simplices with ordered vertices in place of the oriented simplices of a construction of Lefschetz of 1933. He also introduced coefficients by means of tensor products and homomorphisms (Section 1.4 of {cite}`Weibel1999`). Eilenberg and Steenrod announced their axioms in 1945 and gave the full theory in their book of 1952 {cite:p}`EilenbergSteenrod1952`. Homotopy invariance, the exact sequence of a pair, and excision are among the axioms, and the Mayer–Vietoris sequence is derived from them in the book.
 
 The theorem on the first homology group is the case of degree one of a theorem of Hurewicz on homotopy groups. Hurewicz also proved in 1936 that the homology of an aspherical space depends only on its fundamental group (Introduction of {cite}`Brown1982`). This was the origin of the homology of groups.
 
-The page follows the book of Hatcher {cite:p}`Hatcher2002`. He constructs an explicit chain homotopy inverse in the theorem on small chains. Here the theorem on quasi-isomorphisms of projective complexes from the book of Brown (Theorem I.8.4 of {cite}`Brown1982`) is used for this purpose. The connection with the homology of groups is treated by Brown for CW complexes (Section II.4 of {cite}`Brown1982`), and the construction of the contractible space with a free action is taken from Hatcher (Example 1B.7 of {cite}`Hatcher2002`).
+The page follows the book of Hatcher {cite:p}`Hatcher2002`, which also proves that the cellular chain complex of a CW complex computes its homology (Theorem 2.35 of {cite}`Hatcher2002`). He constructs an explicit chain homotopy inverse in the theorem on small chains. Here the theorem on quasi-isomorphisms of projective complexes from the book of Brown (Theorem I.8.4 of {cite}`Brown1982`) is used for this purpose. The connection with the homology of groups is treated by Brown for CW complexes (Section II.4 of {cite}`Brown1982`), and the construction of the contractible space with a free action is taken from Hatcher (Example 1B.7 of {cite}`Hatcher2002`).
 
 % formalisation-note
 

@@ -346,14 +346,26 @@ concluded that $|f(s)/s|$ always lies between the least and the greatest distanc
 (pp. 109–111 of {cite}`Schwarz1890`). The paper appeared in the programme of the polytechnic school in Zurich, and his collected
 papers contain a partly revised version.
 
-Carathéodory stated the result for all bounded holomorphic functions, together with the case of equality, in 1912. A chapter of
-his paper has the title ``Das Schwarzsche Lemma'', and he credits the theorem to Schwarz (Satz I, p. 110 of {cite}`Caratheodory1912`). The
+In 1884 Poincaré compared two variables $z$ and $t$ in the unit disc that are holomorphic functions of each other and
+vanish together. From the maximum principle for the harmonic function $\log|t/z|$ he concluded that $|t|\le|z|$, by symmetry that $|z|\le|t|$, and so that $t$
+is a constant multiple of $z$ (pp. 231–232 of {cite}`Poincare1884`). This is the argument of
+{prf:ref}`thm-disc-automorphisms`(2). Carathéodory used the maximum principle for the quotient $f(z)/z$ in two notes on theorems of
+Picard and Landau, in 1905 (p. 1214 of {cite}`Caratheodory1905`) and in 1907. In the second note he called the inequality a known theorem of
+Schwarz, and wrote that he owed the proof to an oral communication of E. Schmidt (p. 1205 of {cite}`Caratheodory1907`).
+
+Lindelöf proved more in a memoir that appeared in 1909. He compared the Green functions of two regions, and obtained, for holomorphic
+functions on a disc whose absolute value is at most a constant, both inequalities of {prf:ref}`cor-bounded-function-growth` and the inequality for the
+derivative in {prf:ref}`thm-schwarz-pick`(2). He noted that these bounds are attained only by the conformal maps onto the disc given by the bound
+(pp. 11–12 of {cite}`Lindeloef1909`).
+
+In 1912 Carathéodory stated the result for all bounded holomorphic functions, together with the case of equality. A chapter of
+his paper has the title “Das Schwarzsche Lemma”, and he credits the theorem to Schwarz (Satz I, p. 110 of {cite}`Caratheodory1912`). The
 proof of {prf:ref}`thm-schwarz-lemma` is the one he gives there, as the simplest known to him. He used the lemma to prove a theorem of Poincaré on the uniqueness of conformal maps
 (Section 5, p. 111 of {cite}`Caratheodory1912`), by the argument with a map and its inverse that is used in
 {prf:ref}`thm-disc-automorphisms`(2), and he removed the hypothesis $f(0)=0$ by means of a
 linear fractional map, which gives the upper bound of {prf:ref}`cor-bounded-function-growth` (Section 6, pp. 111–112 of {cite}`Caratheodory1912`).
 
-The invariant form is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
+The interpretation by non-Euclidean distances is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
 centre of the disc, and that these distances are invariant under linear fractional maps. So for a holomorphic map of a disc or half-plane into another
 all non-Euclidean distances, line elements, and lengths of curves are shortened, unless one of them is
 preserved; then all are, and the map is linear fractional (pp. 1–2 of {cite}`Pick1915`).

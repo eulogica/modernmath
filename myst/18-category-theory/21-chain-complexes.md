@@ -92,22 +92,15 @@ Let $0\to C'\xrightarrow{i}C\xrightarrow{p}C''\to0$ be an exact sequence of chai
 :::
 
 :::{prf:proof}
-(1) and (2) The snake lemma for the maps $d_n$ shows that the sequences
+(1) Let $z''\in C''_n$ be a cycle. Since $p$ is surjective, there is $c\in C_n$ with $p(c)=z''$. Then $p(d(c))=d(z'')=0$, so by exactness there is $z'\in C'_{n-1}$ with $i(z')=d(c)$, and there is only one because $i$ is injective. We have $i(d(z'))=d(d(c))=0$, so $z'$ is a cycle. Let $z''_1$ be a cycle with $z''_1-z''=d(b'')$ for some $b''\in C''_{n+1}$, and let $c_1\in C_n$ and $z'_1\in C'_{n-1}$ be elements with $p(c_1)=z''_1$ and $i(z'_1)=d(c_1)$. We choose $b\in C_{n+1}$ with $p(b)=b''$. Then $p(c_1-c-d(b))=0$, so $c_1-c-d(b)=i(a)$ for some $a\in C'_n$. It follows that $i(z'_1-z')=d(c_1)-d(c)=i(d(a))$, and hence $z'_1-z'=d(a)$. So the class of $z'$ depends only on the class of $z''$, and we can define $\partial_n[z'']=[z']$. This map is a homomorphism, because linear combinations of the elements $z''$, $c$, and $z'$ have the same property.
 
-$$
-\begin{aligned}
-&0\to Z_n(C')\to Z_n(C)\to Z_n(C'')\quad\text{and}\\
-&C'_n/B_n(C')\to C_n/B_n(C)\to C''_n/B_n(C'')\to0
-\end{aligned}
-$$
+(2) We use the rule in (1), and we write $c$ and $z'$ for elements as in (1).
 
-are exact for every $n$. The differential $d_n$ induces a homomorphism $C_n/B_n(C)\to Z_{n-1}(C)$ with the kernel $H_n(C)$ and the cokernel $H_{n-1}(C)$. The same is true for $C'$ and $C''$. We apply the snake lemma to these three homomorphisms, with the second sequence in degree $n$ as the upper row and the first sequence in degree $n-1$ as the lower row. It gives an exact sequence
+Exactness at $H_n(C)$: we have $p\circ i=0$. Let $z\in C_n$ be a cycle with $p(z)=d(b'')$ for some $b''\in C''_{n+1}$, and choose $b\in C_{n+1}$ with $p(b)=b''$. Then $p(z-d(b))=0$, so $z-d(b)=i(y)$ for some $y\in C'_n$. Since $i(d(y))=d(z)=0$, the element $y$ is a cycle, and $[z]=i_*[y]$.
 
-$$
-H_n(C')\to H_n(C)\to H_n(C'')\xrightarrow{\partial_n}H_{n-1}(C')\to H_{n-1}(C)\to H_{n-1}(C'').
-$$
+Exactness at $H_n(C'')$: if $z''=p(z)$ for a cycle $z\in C_n$, we can take $c=z$, and then $z'=0$. Conversely let $\partial_n[z'']=0$, that is, $z'=d(a)$ for some $a\in C'_n$. Then $d(c-i(a))=i(z')-i(d(a))=0$, so $c-i(a)$ is a cycle, and $p(c-i(a))=z''$.
 
-The connecting homomorphism of the snake lemma lifts the class of $z''$ to the class of a chain $c$, applies $d$, and takes the inverse image under $i$. This is the rule in (1). The exact sequences for all $n$ together give the sequence in (2).
+Exactness at $H_{n-1}(C')$: we have $i_*(\partial_n[z''])=[d(c)]=0$. Conversely let $y\in C'_{n-1}$ be a cycle with $i(y)=d(c)$ for some $c\in C_n$. Then $d(p(c))=p(i(y))=0$, so $p(c)$ is a cycle, and $\partial_n[p(c)]=[y]$.
 
 (3) Let $z''$, $c$, and $z'$ be as in (1). The chain $f(c)$ is mapped to $f''(z'')$, and its boundary $f(d(c))$ is the image of $f'(z')$. So $\partial_n[f''(z'')]=[f'(z')]$ by (1).
 :::
@@ -337,7 +330,7 @@ For a chain map $f\colon D\to C$, cohomology classes $\xi$ of $\mathrm{Hom}_R(C,
 :::
 
 :::{prf:proof}
-A homomorphism $\varphi\colon C_n\to M$ is a cocycle if and only if it vanishes on $B_n(C)$. So the number $\varphi(z)$ depends only on the class of the cycle $z$. If $\varphi=\psi\circ d_n$ is a coboundary, then $\varphi(z)=\psi(d_n(z))=0$ for every cycle $z$. The last formula is clear, since both sides are $\varphi(f(z))$ for $\xi=[\varphi]$ and $\zeta=[z]$.
+A homomorphism $\varphi\colon C_n\to M$ is a cocycle if and only if it vanishes on $B_n(C)$. So the element $\varphi(z)$ depends only on the class of the cycle $z$. If $\varphi=\psi\circ d_n$ is a coboundary, then $\varphi(z)=\psi(d_n(z))=0$ for every cycle $z$. The last formula is clear, since both sides are $\varphi(f(z))$ for $\xi=[\varphi]$ and $\zeta=[z]$.
 :::
 
 :::{prf:theorem} Universal coefficient theorem for cohomology
@@ -372,7 +365,7 @@ Boundary matrices of polyhedra, with the relation that the product of two consec
 
 Exact sequences first appear in an abstract of Hurewicz of 1941. Kelley and Pitcher introduced the term in 1947 and proved the exactness of the long homology sequence (Section 3.1 of {cite}`Weibel1999`). The groups $\mathrm{Hom}$ and $\mathrm{Ext}$ received their names in the paper of Eilenberg and Mac Lane of 1942 on the relation between homology and cohomology {cite:p}`EilenbergMacLane1942Extensions`. Free resolutions go back to work of Hilbert of 1890 on syzygies. Cartan proved the comparison theorem for resolutions of the trivial module of a group in his seminar of 1950–51 (Section 2.2 of {cite}`Weibel1999`). Projective modules, projective resolutions, and the general definitions of $\mathrm{Tor}$ and $\mathrm{Ext}$ appeared in the book of Cartan and Eilenberg of 1956 (Section 3.3 of {cite}`Weibel1999`).
 
-The page follows the book of Weibel {cite:p}`Weibel1994`, where the results are stated for modules or for abelian categories. The form of the comparison theorem with a complex of projective modules that need not be exact is his. The results on mapping cones and on acyclic complexes of projective modules are stated in the book of Brown (Sections I.0, I.7, and I.8 of {cite}`Brown1982`), and the proof of the universal coefficient theorem is close to that of Hatcher (Section 3.1 of {cite}`Hatcher2002`).
+The page follows the book of Weibel {cite:p}`Weibel1994`, where the results are stated for modules or for abelian categories. The comparison theorem is stated here for a complex of projective modules that need not be exact, as in the book of Brown (Lemma I.7.4 of {cite}`Brown1982`) and in that of Weibel (Porism 2.2.7 of {cite}`Weibel1994`). The results on mapping cones and on acyclic complexes of projective modules are stated in the book of Brown (Sections I.0, I.7, and I.8 of {cite}`Brown1982`), and the proof of the universal coefficient theorem is close to that of Hatcher (Section 3.1 of {cite}`Hatcher2002`).
 
 % formalisation-note
 

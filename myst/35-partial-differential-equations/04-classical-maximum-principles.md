@@ -197,7 +197,7 @@ $$
 By (1) the limit inferior in (2) is at least $\kappa q/R$. If $u$ is differentiable at $x_0$, it is equal to $\nabla u(x_0)\cdot\nu$.
 :::
 
-So if $\Omega$ satisfies the interior ball condition at $x_0\in\partial\Omega$, and if $u$ is a subsolution in $\Omega$ with $u<u(x_0)$ in $\Omega$ that is differentiable at $x_0$, then the derivative of $u$ at $x_0$ in the direction of the outward normal $x_0-y$ is not only nonnegative, which is clear, but positive.
+So if $\Omega$ satisfies the interior ball condition at $x_0\in\partial\Omega$, and if $u$ is a subsolution in $\Omega$ with $u<u(x_0)$ in $\Omega$ that is differentiable at $x_0$, then, under the hypotheses of the theorem on $L$ and on $m=u(x_0)$, the derivative of $u$ at $x_0$ in the direction of the outward normal $x_0-y$ is not only nonnegative, which is clear, but positive.
 
 :::{prf:example} Hopf's lemma fails at a corner
 :label: ex-hopf-lemma-corner
