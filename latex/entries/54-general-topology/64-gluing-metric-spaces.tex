@@ -39,7 +39,7 @@ If $\varepsilon>0$, two different points have a positive distance. For $0<r\le\v
 
 \begin{definition}[Gluing of metric spaces]\label{def:glued-metric-space}
 \uses{def:glued-distance, prop:glued-distance, prop:metric-identification, def:isometric-map}
-\source{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}}
+\origin{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}}
 Let $X$, $Y$, and $Z$ be metric spaces, where $Z$ is not empty, and let $\Phi\colon Z\to X$ and $\Psi\colon Z\to Y$ be isometric maps. The \emph{gluing} $X\sqcup_ZY$ of $X$ and $Y$ along $Z$ is the metric space that belongs to the pseudometric space $(X\sqcup Y,d_0)$ by Proposition~\ref{prop:metric-identification}, that is, the quotient
 of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps.
 \end{definition}
@@ -59,7 +59,7 @@ $d(f(x),g(y))\le d(f(x),f(\Phi(p)))+d(g(\Psi(p)),g(y))\le d(x,\Phi(p))+d(\Psi(p)
 
 \begin{proposition}[Gluing along closed sets]\label{prop:gluing-closed-sets}
 \uses{def:glued-metric-space, def:cauchy-sequence, def:proper-metric-space}
-\source{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999};
+\origin{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999};
   \cite[Chapter~I.5, Exercise~5.25(1)]{BridsonHaefliger1999}}
 In the situation of Definition~\ref{def:glued-metric-space} the following hold.
 \begin{enumerate}
@@ -82,7 +82,7 @@ so is their union $B$.
 
 \begin{theorem}[Sums of metric spaces]\label{thm:metric-sums}
 \uses{def:metric-space, def:metric-topology, def:sum-topology, def:isometric-map, def:cauchy-sequence}
-\source{\cite[Theorem~4.2.1]{Engelking1989}}
+\origin{\cite[Theorem~4.2.1]{Engelking1989}}
 Let $(X_i)_{i\in I}$ be a family of nonempty metric spaces and choose $a_i\in X_i$ for every $i\in I$. For $x\in X_i$ and $y\in X_j$ let $d(x,y)$ be the distance in $X_i$ if $i=j$, and
 \[
 d(x,y)=d(x,a_i)+1+d(a_j,y)\qquad\text{if }i\ne j.
@@ -124,7 +124,7 @@ of gluings gives such isometric maps.
 
 \begin{example}\label{ex:gluing-metric-spaces}
 \uses{def:glued-metric-space, prop:gluing-closed-sets, thm:metric-direct-limit}
-\source{\cite[Example~4.1.5]{Engelking1989}}
+\origin{\cite[Example~4.1.5]{Engelking1989}}
 \begin{enumerate}
 \item The gluing of two copies of $[0,\infty)$ along their subspaces $\{0\}$ is isometric to $\mathbb{R}$.
 \item The gluing of two copies of $\mathbb{R}$ along $\mathbb{Q}$ is isometric to $\mathbb{R}$. So the two points $\sqrt2$ of the two copies are identified, although $\sqrt2\notin\mathbb{Q}$, and the condition in Proposition~\ref{prop:gluing-closed-sets}(1) cannot be omitted.

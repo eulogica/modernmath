@@ -9,7 +9,7 @@ The covering and packing numbers take values in $\mathbb{N}\cup\{\infty\}$, and 
 
 \begin{definition}[Net, separated set]\label{def:net-separated}
 \uses{def:metric-space, def:metric-topology}
-\source{\cite[Definition~2, p.~5]{KolmogorovTikhomirov1959};
+\origin{\cite[Definition~2, p.~5]{KolmogorovTikhomirov1959};
   \cite[Definition~3, p.~5]{KolmogorovTikhomirov1959}}
 Let $X$ be a pseudometric space, $A,C,S\subseteq X$, and $\varepsilon\ge0$.
 \begin{enumerate}
@@ -47,7 +47,7 @@ $A$ if and only if $A\subseteq B[C,\varepsilon]$. This set is closed (Propositio
 
 \begin{proposition}[Maximal separated sets]\label{prop:maximal-separated-sets}
 \uses{def:net-separated}
-\source{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
+\origin{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
 Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
 \end{proposition}
 
@@ -60,7 +60,7 @@ an $\varepsilon$-separated $\varepsilon$-net for $A$.
 
 \begin{definition}[Covering number, packing number]\label{def:covering-number}
 \uses{def:net-separated}
-\source{\cite[\S1, pp.~5--6]{KolmogorovTikhomirov1959}}
+\origin{\cite[\S1, pp.~5--6]{KolmogorovTikhomirov1959}}
 Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$.
 \begin{enumerate}
 \item The \emph{covering number} $N_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq A$ for $A$.
@@ -72,7 +72,7 @@ The number $\log_2N^{\mathrm{ext}}_\varepsilon(A)$ is called the \emph{$\varepsi
 
 \begin{theorem}[Covering and packing numbers]\label{thm:covering-packing}
 \uses{def:covering-number}
-\source{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
+\origin{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
 Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Then
 \[
 M_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)\le N_\varepsilon(A)\le M_\varepsilon(A).
@@ -114,7 +114,7 @@ $\varepsilon$-net for $f(A)$.
 
 \begin{theorem}[Covering numbers and total boundedness]\label{thm:covering-totally-bounded}
 \uses{def:covering-number, def:totally-bounded}
-\source{\cite[Theorem~I, p.~5]{KolmogorovTikhomirov1959}}
+\origin{\cite[Theorem~I, p.~5]{KolmogorovTikhomirov1959}}
 Let $X$ be a pseudometric space and $A\subseteq X$. The set $A$ is totally bounded if and only if $N_\varepsilon(A)<\infty$ for every $\varepsilon>0$, and if and only if $M_\varepsilon(A)<\infty$ for every $\varepsilon>0$.
 \end{theorem}
 
@@ -146,7 +146,7 @@ So, by Theorem~\ref{thm:covering-totally-bounded}, sets with a covering exponent
 
 \begin{example}\label{ex:covering-numbers}
 \uses{def:covering-number, def:covering-exponent, thm:covering-packing}
-\source{\cite[\S2, no.~1, p.~10]{KolmogorovTikhomirov1959}}
+\origin{\cite[\S2, no.~1, p.~10]{KolmogorovTikhomirov1959}}
 \begin{enumerate}
 \item Let $J\subseteq\mathbb{R}$ be a compact interval of length $\ell>0$ and $\varepsilon>0$. Then $M_{2\varepsilon}(J)=N^{\mathrm{ext}}_\varepsilon(J)=N_\varepsilon(J)=\lceil\frac{\ell}{2\varepsilon}\rceil$. So $J$ has covering
 exponent $1$ with constant $\frac{3\ell}2$.

@@ -9,7 +9,7 @@ and~\ref{def:thickening} we write $d(x,A)$ for the distance of a point to a none
 
 \begin{definition}[Hausdorff distance]\label{def:hausdorff-distance}
 \uses{def:distance-to-set}
-\source{\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914};
+\origin{\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914};
   \cite[Problem~4.5.23]{Engelking1989}}
 Let $A$ and $C$ be nonempty subsets of a pseudometric space $X$. The \emph{Hausdorff distance} of $A$ and $C$ is
 \[
@@ -19,7 +19,7 @@ d_H(A,C)=\max\Bigl\{\sup_{a\in A}d(a,C),\ \sup_{c\in C}d(c,A)\Bigr\}\in[0,\infty
 
 \begin{proposition}[Hausdorff distance]\label{prop:hausdorff-distance}
 \uses{def:hausdorff-distance, def:thickening, def:bounded-set, def:isometric-map, def:interior-closure, prop:finite-product-metric}
-\source{\cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999};
+\origin{\cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999};
   see also \cite[Chapter~VIII, \S6, p.~294]{Hausdorff1914}}
 Let $X$ be a pseudometric space and let $A,C,E\subseteq X$ be nonempty sets.
 \begin{enumerate}
@@ -56,14 +56,14 @@ $d(a',c')<r$, so $(a,a')$ has distance less than $r$ from $(c,c')$. The two sets
 
 \begin{definition}[Hausdorff metric]\label{def:hausdorff-metric}
 \uses{def:hausdorff-distance, prop:hausdorff-distance, def:metric-space, def:bounded-set, def:compact-space}
-\source{\cite[Problem~4.5.23]{Engelking1989}; \cite[Section~4.F]{Kechris1995}}
+\origin{\cite[Problem~4.5.23]{Engelking1989}; \cite[Section~4.F]{Kechris1995}}
 Let $X$ be a metric space. We write $\mathcal{F}(X)$ for the set of nonempty closed bounded subsets of $X$, and $\mathcal{K}(X)$ for the set of nonempty compact subsets of $X$. Compact sets are closed and bounded, so $\mathcal{K}(X)\subseteq\mathcal{F}(X)$. By
 Proposition~\ref{prop:hausdorff-distance}(2)--(4) the Hausdorff distance is a metric on $\mathcal{F}(X)$. It is called the \emph{Hausdorff metric}, and $\mathcal{F}(X)$ and $\mathcal{K}(X)$ are metric spaces with it.
 \end{definition}
 
 \begin{proposition}[Maps between spaces of subsets]\label{prop:hausdorff-metric-maps}
 \uses{def:hausdorff-metric, def:lipschitz-map, def:isometric-map, prop:finite-product-metric}
-\source{\cite[Problem~4.5.23(a)]{Engelking1989}; \cite[Exercise~4.27]{Kechris1995}}
+\origin{\cite[Problem~4.5.23(a)]{Engelking1989}; \cite[Exercise~4.27]{Kechris1995}}
 Let $X$ and $Y$ be metric spaces.
 \begin{enumerate}
 \item The map $x\mapsto\{x\}$ from $X$ to $\mathcal{K}(X)$ is isometric, and its image is closed.
@@ -88,7 +88,7 @@ The sets can be exchanged, and hence $d_H(f(K),f(L))\le\varepsilon$. The last cl
 
 \begin{proposition}[Hausdorff metric and distance functions]\label{prop:hausdorff-distance-functions}
 \uses{def:hausdorff-metric, def:isometric-map, def:continuous-map}
-\source{\cite[Problem~4.5.23(f)]{Engelking1989}}
+\origin{\cite[Problem~4.5.23(f)]{Engelking1989}}
 Let $X$ be a metric space and $A,C\in\mathcal{F}(X)$. Then
 \[
 d_H(A,C)=\sup_{x\in X}|d(x,A)-d(x,C)|.
@@ -104,7 +104,7 @@ $x\mapsto d(x,A)-d(x,x_0)$ is continuous by Proposition~\ref{prop:distance-to-se
 
 \begin{theorem}[Completeness of the Hausdorff metric]\label{thm:hausdorff-metric-complete}
 \uses{def:hausdorff-metric, def:cauchy-sequence}
-\source{\cite[Problem~4.5.23(c)]{Engelking1989}; \cite[Problem~4.5.23(d)]{Engelking1989};
+\origin{\cite[Problem~4.5.23(c)]{Engelking1989}; \cite[Problem~4.5.23(d)]{Engelking1989};
   \cite[Theorem~4.25]{Kechris1995}}
 Let $X$ be a metric space.
 \begin{enumerate}
@@ -131,7 +131,7 @@ $2\varepsilon$ with the same centres. So $L$ is totally bounded. It is a closed 
 
 \begin{theorem}[Compactness and separability]\label{thm:hausdorff-metric-compact}
 \uses{def:hausdorff-metric, def:totally-bounded, def:separable, def:compact-space, def:dense}
-\source{\cite[Chapter~VIII, \S6, p.~295]{Hausdorff1914};
+\origin{\cite[Chapter~VIII, \S6, p.~295]{Hausdorff1914};
   see also \cite[Theorem~4.22]{Kechris1995}; \cite[Problem~4.5.23(b)]{Engelking1989};
   \cite[Chapter~I.5, Lemma~5.31]{BridsonHaefliger1999};
   see also \cite[\S6, p.~65]{Gromov1981}; see also \cite[Theorem~4.26]{Kechris1995}}
@@ -158,7 +158,7 @@ Conversely, if $\mathcal{K}(X)$ is compact, then $X$ is compact, because it is i
 
 \begin{example}\label{ex:hausdorff-distance}
 \uses{def:hausdorff-distance, def:hausdorff-metric}
-\source{\cite[Exercise~4.28]{Kechris1995}; see also \cite[Problem~4.5.23(a)]{Engelking1989}}
+\origin{\cite[Exercise~4.28]{Kechris1995}; see also \cite[Problem~4.5.23(a)]{Engelking1989}}
 \begin{enumerate}
 \item For closed bounded intervals $[a,b]$ and $[a',b']$ of $\mathbb{R}$ the Hausdorff distance is $\max\{|a-a'|,|b-b'|\}$.
 \item In $\mathbb{R}$ we have $d_H(\mathbb{Z},\mathbb{R})=\frac12$ and $d_H(\{0\},\mathbb{R})=\infty$, and the Hausdorff distance of $\mathbb{Q}\cap[0,1]$ and $[0,1]$ is $0$.
