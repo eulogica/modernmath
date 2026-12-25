@@ -153,6 +153,7 @@ stem	primary	secondary	note
 11-number-theory/15-quadratic-reciprocity	11A15	11A07	congruences modulo a prime number (11A07)
 11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
 11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
+11-number-theory/18-bianchi-groups	11F06	20H05 22E40 30F40 57K32	groups of matrices over the integers of imaginary quadratic fields, as discrete groups (22E40, 30F40) with congruence subgroups (20H05) that define hyperbolic 3-manifolds (57K32)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -273,6 +274,8 @@ stem	primary	secondary	note
 30-complex-variable/04-jorgensen-inequality	30F35	20H10 51M10 30F40	Jørgensen's inequality and the thick part
 30-complex-variable/05-limit-sets-fuchsian	30F35	20H10 51M10 30F40	limit sets of Fuchsian groups
 30-complex-variable/06-fuchsian-riemann-surfaces	30F35	30F10 20H10 11F06	quotients by Fuchsian groups, signature, and genus
+30-complex-variable/12-kleinian-groups	30F40	20H10 22E40 51M10	discrete groups of isometries of hyperbolic three-space (22E40, 51M10) and their quotients
+30-complex-variable/13-covolume-kleinian-groups	30F40	22E40 51M10 51M25	fundamental domains and the volume of the quotient (51M25)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
 35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)

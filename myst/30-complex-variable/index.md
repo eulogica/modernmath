@@ -8,8 +8,8 @@ description: "Complex analysis and Riemann surfaces, including the Schwarz lemma
 This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat the holomorphic maps of the unit
 disc into itself, the classification of Riemann surfaces up to conformal
-equivalence, measured by Borel reducibility, and the Riemann surfaces and limit
-sets of Fuchsian groups.
+equivalence, measured by Borel reducibility, the Riemann surfaces and limit
+sets of Fuchsian groups, and the Kleinian groups.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
@@ -27,13 +27,17 @@ the Fuchsian groups: their [cusps](#sec-fuchsian-cusps), [Jørgensen's
 inequality and the thick part](#sec-jorgensen-inequality), their
 [limit sets](#sec-limit-sets-fuchsian), and the
 [compact Riemann surfaces that they define](#sec-fuchsian-riemann-surfaces),
-with the genus and the area.
+with the genus and the area. The [Kleinian groups](#sec-kleinian-groups)
+are the discrete groups of matrices that act on hyperbolic three-space. Their
+[fundamental domains and their covolume](#sec-covolume-kleinian-groups) are treated on a page of their own.
 
 The Schwarz–Pick lemma says that holomorphic maps do not increase the hyperbolic distance
 of the disc. This distance is treated in the area Geometry, on the page on the
 [Poincaré disc](#sec-poincare-disc). The pages on Fuchsian groups rest on the fundamental
 domains and polygons of the same area, [](#sec-dirichlet-domains) and
-[](#sec-side-pairings).
+[](#sec-side-pairings). The pages on Kleinian groups rest on the action on
+[hyperbolic three-space](#sec-hyperbolic-three-space) in that area. The [Bianchi groups](#sec-bianchi-groups), which are
+Kleinian groups of an arithmetic kind, are treated in the area Number theory.
 
 [](#sec-riemann-surfaces-classification) rests on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
@@ -79,4 +83,4 @@ The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps
 all bounded holomorphic functions in 1912 {cite:p}`Caratheodory1912`. Pick found the invariant form in 1915 {cite:p}`Pick1915`.
 
 Poincaré introduced the Fuchsian groups and their genus in the memoir of 1882 {cite:p}`Poincare1882`. The formula for the area in terms of the genus and the orders of the
-stabilisers, and the least possible area, are attributed to Siegel in Martin's survey {cite:p}`Martin2013`.
+stabilisers, and the least possible area, are attributed to Siegel in Martin's survey {cite:p}`Martin2013`. In a memoir of 1883 Poincaré studied the Kleinian groups by means of their action on the half-space {cite:p}`Poincare1883a`.

@@ -67301,7 +67301,21 @@
   "kind": "structure",
   "line": 69,
   "labels": [
-   "def:hyperbolic-fundamental-domain"
+   "def:hyperbolic-fundamental-domain",
+   "def:kleinian-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.covolume_eq_volume",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 694,
+  "labels": [
+   "def:kleinian-covolume"
   ],
   "sha256": null,
   "group": 2,
@@ -67314,7 +67328,8 @@
   "kind": "theorem",
   "line": 317,
   "labels": [
-   "prop:coarea"
+   "prop:coarea",
+   "prop:kleinian-covolume-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -68190,6 +68205,7 @@
   "kind": "def",
   "line": 678,
   "labels": [
+   "def:kleinian-covolume",
    "prop:coarea"
   ],
   "sha256": null,
@@ -90731,7 +90747,9 @@
   "kind": "lemma",
   "line": 600,
   "labels": [
-   "prop:properly-discontinuous-stabilisers"
+   "prop:kleinian-torsion",
+   "prop:properly-discontinuous-stabilisers",
+   "thm:kleinian-action"
   ],
   "sha256": null,
   "group": 2,
@@ -145261,6 +145279,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:kleinian-fundamental-domain-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MemLp.ae_convolutionExistsAt",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convolution/Young.lean",
@@ -145300,6 +145331,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.covolume_conjAct_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:kleinian-covolume-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.covolume_eq_card_mul_covolume",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "thm:kleinian-covolume-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.covolume_eq_index_mul_covolume",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "thm:kleinian-covolume-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convolution/Young.lean",
@@ -145333,6 +145403,58 @@
   "line": 50,
   "labels": [
    "prop:heine-borel-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.orbitRel.Quotient.ball_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:kleinian-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.orbitRel.Quotient.dist_mk_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:kleinian-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.orbitRel.Quotient.dist_mk_mk_eq_infDist",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:kleinian-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.orbitRel.Quotient.instPseudoMetricSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+  "kind": "instance",
+  "line": 159,
+  "labels": [
+   "thm:kleinian-quotient"
   ],
   "sha256": null,
   "group": 2,
@@ -146540,6 +146662,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.Commensurable.isCofiniteKleinian_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "cor:kleinian-covolume-commensurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.Commensurable.relIndex_mul_covolume_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 539,
+  "labels": [
+   "cor:kleinian-covolume-commensurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.CompactifiedQuotient",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
@@ -147075,6 +147223,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsCofiniteKleinian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "structure",
+  "line": 133,
+  "labels": [
+   "def:kleinian-covolume",
+   "def:kleinian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsCuspPoint",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean",
@@ -147108,6 +147270,32 @@
   "line": 254,
   "labels": [
    "prop:limit-set-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsTorsionFreeKleinian",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "structure",
+  "line": 84,
+  "labels": [
+   "def:kleinian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsTorsionFreeKleinian.of_le",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:kleinian-torsion"
   ],
   "sha256": null,
   "group": 2,
@@ -147401,6 +147589,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.isCofiniteKleinian_iff_isCofiniteKleinian_and_finiteIndex",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "cor:kleinian-covolume-commensurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.isCofinite_iff_covolume_ne_top",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
@@ -147473,6 +147674,32 @@
   "line": 64,
   "labels": [
    "thm:dirichlet-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isTorsionFreeKleinian_conjAct_smul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:kleinian-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isTorsionFreeKleinian_iff_discreteTopology_and_isMulTorsionFree",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:kleinian-torsion"
   ],
   "sha256": null,
   "group": 2,
@@ -147694,6 +147921,19 @@
   "line": 112,
   "labels": [
    "thm:least-coarea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.properlyDiscontinuousSMul_iff_discreteTopology",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:kleinian-action"
   ],
   "sha256": null,
   "group": 2,
@@ -153812,6 +154052,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfSpace.countable_of_discrete",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "instance",
+  "line": 71,
+  "labels": [
+   "thm:kleinian-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.covolume_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:kleinian-covolume-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfSpace.curvatureTensor_eq",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
@@ -153893,6 +154159,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfSpace.exists_isFundamentalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:kleinian-fundamental-domain-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfSpace.exists_smul_basePoint_eq",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
@@ -153912,6 +154191,7 @@
   "kind": "theorem",
   "line": 152,
   "labels": [
+   "prop:kleinian-torsion",
    "thm:sl2c-fixed-points"
   ],
   "sha256": null,
@@ -153926,6 +154206,19 @@
   "line": 143,
   "labels": [
    "thm:sl2c-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.freeLocus_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:kleinian-trivial-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -153952,6 +154245,19 @@
   "line": 128,
   "labels": [
    "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.hasFundamentalDomain_of_discrete",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "def:kleinian-covolume"
   ],
   "sha256": null,
   "group": 2,
@@ -154227,6 +154533,7 @@
   "kind": "instance",
   "line": 65,
   "labels": [
+   "thm:kleinian-action",
    "thm:sl2c-proper-action"
   ],
   "sha256": null,
@@ -154450,6 +154757,32 @@
   "line": 235,
   "labels": [
    "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.volume_compl_freeLocus",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:kleinian-trivial-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.volume_fixedBy_psl_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Volume.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:kleinian-trivial-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -157401,6 +157734,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.bianchi",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiGamma",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiGamma_bot",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiGamma_mono",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiGamma_normal_subgroupOf_bianchi",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "instance",
+  "line": 135,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiGamma_top",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiMap",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bianchiMap_mem_bianchiGamma_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.bijOn_I_mul_one_add_div_one_sub_ball",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean",
@@ -157681,7 +158118,8 @@
   "kind": "def",
   "line": 79,
   "labels": [
-   "def:dirichlet-domain"
+   "def:dirichlet-domain",
+   "def:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -157708,6 +158146,32 @@
   "line": 119,
   "labels": [
    "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.discreteTopology_bianchi",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Discrete.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:bianchi-discrete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.discreteTopology_bianchi_of_isTotallyComplex",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Discrete.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:bianchi-discrete"
   ],
   "sha256": null,
   "group": 2,
@@ -158595,7 +159059,8 @@
   "kind": "theorem",
   "line": 287,
   "labels": [
-   "thm:dirichlet-fundamental-domain"
+   "thm:dirichlet-fundamental-domain",
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -158706,6 +159171,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isBounded_dirichletDomain_inter_thickPart",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Thick.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:kleinian-thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isBounded_roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -158725,7 +159203,8 @@
   "kind": "theorem",
   "line": 96,
   "labels": [
-   "thm:dirichlet-domain-half-planes"
+   "thm:dirichlet-domain-half-planes",
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -158738,6 +159217,7 @@
   "kind": "theorem",
   "line": 56,
   "labels": [
+   "def:kleinian-thick-part",
    "thm:thick-part-compact"
   ],
   "sha256": null,
@@ -158765,6 +159245,32 @@
   "line": 350,
   "labels": [
    "thm:compactness-bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompact_dirichletDomain_of_compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Compact.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:kleinian-cocompact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompact_image_thickPart",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Thick.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:kleinian-thick-part"
   ],
   "sha256": null,
   "group": 2,
@@ -158901,6 +159407,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isFundamentalDomain_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isLeast_covolume",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
@@ -159005,6 +159524,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Torsion.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "thm:bianchi-congruence-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMulTorsionFree_bianchiGamma_of_finrank_le_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Torsion.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:bianchi-congruence-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isPretransitive_iff_irreducible",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/GaloisGroups/Orbits.lean",
@@ -159025,6 +159570,19 @@
   "line": 143,
   "labels": [
    "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTorsionFreeKleinian_bianchiGamma",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Kleinian.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "cor:bianchi-congruence-kleinian"
   ],
   "sha256": null,
   "group": 2,
@@ -159083,6 +159641,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ker_bianchiMap",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.legendreSym_five_eq_one_iff",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/Five.lean",
@@ -159102,7 +159673,8 @@
   "kind": "theorem",
   "line": 275,
   "labels": [
-   "thm:dirichlet-fundamental-domain"
+   "thm:dirichlet-fundamental-domain",
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -159174,6 +159746,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "def:bianchi-congruence-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_bianchi_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_frobeniusFixedSubfield",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
@@ -159181,6 +159779,19 @@
   "line": 349,
   "labels": [
    "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_interior_dirichletDomain_of_forall_dist_lt",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -159896,7 +160507,8 @@
   "kind": "theorem",
   "line": 91,
   "labels": [
-   "thm:dirichlet-domain-half-planes"
+   "thm:dirichlet-domain-half-planes",
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -160065,7 +160677,8 @@
   "kind": "theorem",
   "line": 220,
   "labels": [
-   "thm:dirichlet-domain-half-planes"
+   "thm:dirichlet-domain-half-planes",
+   "thm:kleinian-dirichlet-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -160078,6 +160691,7 @@
   "kind": "theorem",
   "line": 65,
   "labels": [
+   "def:kleinian-thick-part",
    "def:thick-part"
   ],
   "sha256": null,
@@ -160169,6 +160783,7 @@
   "kind": "def",
   "line": 43,
   "labels": [
+   "def:kleinian-thick-part",
    "def:thick-part"
   ],
   "sha256": null,

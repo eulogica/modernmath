@@ -21,7 +21,9 @@ additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
 [Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
 the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](#sec-subset-sums), and
 [sets of very small doubling](#sec-very-small-doubling). In the sub-area 11Exx Forms and linear algebraic groups they treat
-[sums of two and four squares](#sec-sums-of-squares). Permanent tags assigned in this area begin with M.
+[sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
+treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
+quadratic field. Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
@@ -66,6 +68,9 @@ the pages about [these sets](#sec-progression-free-sets), [Roth's theorem](#sec-
 Plünnecke bounded the sizes of sums of several copies of a set in 1970, and Ruzsa extended the bounds to differences in 1989. Petridis found
 a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of these results over to groups that are not abelian and introduced approximate
 groups in 2008 {cite:p}`Tao2008`.
+
+Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`, and Bianchi the corresponding groups for other imaginary
+quadratic fields in 1892 {cite:p}`Bianchi1892`.
 
 % formalisation-note
 

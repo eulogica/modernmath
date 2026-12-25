@@ -41038,6 +41038,14 @@
    "start": 65,
    "kind": "structure"
   },
+  "MeasureTheory.IsFundamentalDomain.covolume_eq_volume": {
+   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",
+   "line": 694,
+   "end": 700,
+   "start": 691,
+   "kind": "lemma"
+  },
   "MeasureTheory.IsFundamentalDomain.measure_eq": {
    "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
    "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",

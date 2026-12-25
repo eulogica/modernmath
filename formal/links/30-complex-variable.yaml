@@ -457,3 +457,189 @@ ex:signatures-modular-subgroups:
     note: >-
       The number of cusps of Γ(2), and the index of Γ₀(p) for a prime number p.
     checked: 2026-12-25
+
+def:kleinian-group:
+  - decl: [Subgroup.IsTorsionFreeKleinian, Subgroup.IsCofiniteKleinian]
+    source: tauceti
+    match: definition
+    note: >-
+      A Kleinian group is a subgroup Γ of PSL(2, ℂ) with the instance
+      DiscreteTopology Γ; there is no separate name. IsTorsionFreeKleinian says that
+      Γ acts properly discontinuously and freely on ℍ³, and IsCofiniteKleinian says
+      that Γ is discrete and has finite covolume.
+    checked: 2026-12-25
+
+thm:kleinian-action:
+  - decl: [Subgroup.properlyDiscontinuousSMul_iff_discreteTopology, TauCeti.UpperHalfSpace.properlyDiscontinuousSMul_of_discrete, TauCeti.UpperHalfSpace.countable_of_discrete]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1) for every proper action of a topological group
+      on a locally compact space, and the second declaration is the case of PSL(2,
+      ℂ) and ℍ³. The third one says that Γ is countable. The finiteness in item (2)
+      is the definition of ProperlyDiscontinuousSMul, applied to a point and a
+      closed ball.
+    checked: 2026-12-25
+  - decl: ProperlyDiscontinuousSMul.finite_stabilizer
+    match: partial
+    note: >-
+      The stabilisers of the points are finite.
+    checked: 2026-12-25
+
+prop:kleinian-torsion:
+  - decl: [TauCeti.UpperHalfSpace.exists_smul_eq_self_of_isOfFinOrder, Subgroup.isTorsionFreeKleinian_iff_discreteTopology_and_isMulTorsionFree, Subgroup.IsTorsionFreeKleinian.of_le, Subgroup.isTorsionFreeKleinian_conjAct_smul_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem says that every element of finite order of PSL(2, ℂ) has a
+      fixed point. The converse in item (1) holds because the stabilisers are
+      finite, by the theorem of Mathlib below. The second theorem is item (2), and
+      the last two are item (3).
+    checked: 2026-12-25
+  - decl: ProperlyDiscontinuousSMul.finite_stabilizer
+    match: partial
+    note: >-
+      The stabilisers are finite, so an element with a fixed point has finite order.
+    checked: 2026-12-25
+
+thm:kleinian-quotient:
+  - decl: [MulAction.orbitRel.Quotient.instPseudoMetricSpace, MulAction.orbitRel.Quotient.dist_mk_mk, MulAction.orbitRel.Quotient.dist_mk_mk_eq_infDist, MulAction.orbitRel.Quotient.ball_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      For every action by isometries on a pseudometric space, the infimum of the
+      distances d(x, gy) is a pseudometric on the space of the orbits, and its
+      topology is the quotient topology. By the last theorem the projection takes
+      the balls of the space onto the balls of the quotient. That the infimum is a
+      minimum, and items (2) and (3), are not among these declarations.
+    checked: 2026-12-25
+
+def:kleinian-fundamental-domain:
+  - decl: MeasureTheory.IsFundamentalDomain
+    match: definition
+    note: >-
+      In Mathlib the set need only be measurable up to a set of measure zero. The
+      sets gF are pairwise almost disjoint, which is condition (2), since the
+      measure is invariant.
+    checked: 2026-12-25
+
+prop:kleinian-trivial-stabiliser:
+  - decl: [TauCeti.UpperHalfSpace.volume_fixedBy_psl_eq_zero, TauCeti.UpperHalfSpace.volume_compl_freeLocus, TauCeti.UpperHalfSpace.freeLocus_nonempty]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1), and the second one is item (2), for every
+      countable subgroup of PSL(2, ℂ). freeLocus is the set of the points with a
+      trivial stabiliser. The third theorem says that it is not empty. It meets
+      every nonempty open set, since such a set has positive volume.
+    checked: 2026-12-25
+
+thm:kleinian-fundamental-domain-existence:
+  - decl: [TauCeti.UpperHalfSpace.exists_isFundamentalDomain, MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul]
+    source: tauceti
+    match: same
+    note: >-
+      The second theorem is the general statement for properly discontinuous actions
+      for which almost every point has a trivial stabiliser.
+    checked: 2026-12-25
+
+prop:kleinian-covolume-independence:
+  - decl: MeasureTheory.IsFundamentalDomain.measure_eq
+    match: general
+    note: >-
+      Any two fundamental domains of a countable group for an invariant measure have
+      the same measure.
+    checked: 2026-12-25
+  - decl: TauCeti.UpperHalfSpace.covolume_pos
+    source: tauceti
+    match: partial
+    note: >-
+      The covolume of a discrete subgroup of PSL(2, ℂ) is positive.
+    checked: 2026-12-25
+
+def:kleinian-covolume:
+  - decl: [MeasureTheory.covolume, MeasureTheory.IsFundamentalDomain.covolume_eq_volume]
+    match: definition
+    note: >-
+      The covolume is defined for every action, and it is 0 by convention if there
+      is no fundamental domain. By the second declaration it is the measure of every
+      fundamental domain.
+    checked: 2026-12-25
+  - decl: [Subgroup.IsCofiniteKleinian, TauCeti.UpperHalfSpace.hasFundamentalDomain_of_discrete]
+    source: tauceti
+    match: definition
+    note: >-
+      IsCofiniteKleinian says that the group is discrete and that its covolume is
+      finite. Every discrete subgroup of PSL(2, ℂ) has a fundamental domain.
+    checked: 2026-12-25
+
+thm:kleinian-covolume-index:
+  - decl: [MeasureTheory.covolume_conjAct_smul, MeasureTheory.covolume_eq_card_mul_covolume, MeasureTheory.covolume_eq_index_mul_covolume]
+    source: tauceti
+    match: general
+    note: >-
+      These theorems hold for all measure-preserving actions of countable groups
+      that have a fundamental domain. The first one is item (1). The second one is
+      item (2), with the number of the cosets as a natural number or ∞, and the
+      third one is its case of finite index.
+    checked: 2026-12-25
+
+cor:kleinian-covolume-commensurable:
+  - decl: [Subgroup.isCofiniteKleinian_iff_isCofiniteKleinian_and_finiteIndex, Subgroup.Commensurable.relIndex_mul_covolume_eq, Subgroup.Commensurable.isCofiniteKleinian_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1), and the other two are item (2). Δ.relIndex Γ is
+      the index of Γ ∩ Δ in Γ.
+    checked: 2026-12-25
+
+def:kleinian-dirichlet-domain:
+  - decl: TauCeti.dirichletDomain
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every action on a pseudometric space.
+    checked: 2026-12-25
+
+thm:kleinian-dirichlet-domain:
+  - decl: [TauCeti.isClosed_dirichletDomain, TauCeti.self_mem_dirichletDomain, TauCeti.smul_dirichletDomain, TauCeti.iUnion_smul_dirichletDomain, TauCeti.locallyFinite_smul_dirichletDomain, TauCeti.mem_interior_dirichletDomain_of_forall_dist_lt, TauCeti.isFundamentalDomain_dirichletDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      These theorems hold for properly discontinuous actions by isometries on metric
+      spaces in which the closed balls are compact. They are item (1) without the
+      convexity, item (2), one inclusion for the interior in item (3), and item (4).
+      The last one has the hypothesis that the set of the points that are at the
+      same distance from two distinct points of the orbit has measure zero.
+    checked: 2026-12-25
+
+thm:kleinian-cocompact:
+  - decl: TauCeti.isCompact_dirichletDomain_of_compactSpace
+    source: tauceti
+    match: general
+    note: >-
+      The theorem holds for every action by isometries on a metric space in which
+      the closed balls are compact, and the action need not be properly
+      discontinuous.
+    checked: 2026-12-25
+
+def:kleinian-thick-part:
+  - decl: [TauCeti.thickPart, TauCeti.isClosed_thickPart, TauCeti.smul_mem_thickPart_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every action on a metric space. The two theorems say
+      that the thick part is closed and that it is invariant under the group.
+    checked: 2026-12-25
+
+thm:kleinian-thick-part:
+  - decl: [TauCeti.isBounded_dirichletDomain_inter_thickPart, TauCeti.isCompact_image_thickPart]
+    source: tauceti
+    match: general
+    note: >-
+      The theorems hold for actions by isometries that preserve a measure and have a
+      fundamental domain of finite measure. They assume that the measures of the
+      balls of the radius ε/2 have a positive lower bound. In ℍ³ all balls of the
+      same radius have the same volume. The first theorem says that the intersection
+      is bounded. It is also closed, so it is compact.
+    checked: 2026-12-25
