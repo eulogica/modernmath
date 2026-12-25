@@ -9092,3 +9092,12 @@ H6CF cor:aubin-lions-gelfand
 H6CG cor:aubin-lions-bounded-domains
 H6CH thm:aubin-lions-whole-space
 H6CI ex:aubin-lions-hypotheses
+A011 sec:chehatas-group
+A012 sec:chehata-interpolation
+A013 sec:chehata-corrections
+A014 sec:chehata-bi-orders
+C00H sec:separative-exchange-rings
+C00I sec:split-rows
+C00J sec:separativity-extension
+H6CJ sec:weak-star-derived-sets
+H6CK sec:normaliser-correction-cartan-pairs
