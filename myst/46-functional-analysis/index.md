@@ -85,7 +85,10 @@ their [embeddings](#sec-sobolev-embeddings-higher-order), the
 [difference quotients](#sec-difference-quotients), and the
 Sobolev spaces of fractional order, which are defined by
 [the differences of a function](#sec-fractional-sobolev-spaces) or by
-[its Fourier transform](#sec-bessel-potential-spaces).
+[its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
+treats [the Bochner integral](#sec-bochner-integral),
+[weak derivatives with respect to the time](#sec-weak-time-derivatives), and
+[the Aubin–Lions lemma](#sec-aubin-lions).
 *46Fxx Distributions, generalized functions, distribution spaces* treats
 [the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all

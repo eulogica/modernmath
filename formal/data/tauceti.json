@@ -267,6 +267,30 @@
    "start": 980,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.gelfandDual": {
+   "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.GelfandTriple",
+   "line": 76,
+   "end": 77,
+   "start": 73,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.gelfandDual_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.GelfandTriple",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.gelfandDual_injective": {
+   "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.GelfandTriple",
+   "line": 135,
+   "end": 137,
+   "start": 132,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_of_sub_coercive": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -371,6 +395,14 @@
    "start": 634,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.norm_gelfandDual": {
+   "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.GelfandTriple",
+   "line": 86,
+   "end": 100,
+   "start": 84,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.norm_sub_sq_le_quadraticEnergy_sub_div_of_isLocalMinOn_vadd": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -459,12 +491,36 @@
    "start": 92,
    "kind": "abbrev"
   },
+  "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm": {
+   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Compact.Ehrling",
+   "line": 146,
+   "end": 158,
+   "start": 143,
+   "kind": "theorem"
+  },
   "IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Ehrling",
    "line": 87,
    "end": 117,
    "start": 84,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn": {
+   "file": "TauCeti/Analysis/Sobolev/AubinLions/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.AubinLions.Basic",
+   "line": 226,
+   "end": 258,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn_gelfandDual": {
+   "file": "TauCeti/Analysis/Sobolev/AubinLions/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.AubinLions.Basic",
+   "line": 302,
+   "end": 340,
+   "start": 291,
    "kind": "theorem"
   },
   "IsCompactOperator.exists_succ_eq_of_ascending_chain": {
@@ -547,12 +603,44 @@
    "start": 50,
    "kind": "theorem"
   },
+  "LinearPMap.apply_integral": {
+   "file": "TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean",
+   "module": "TauCeti.MeasureTheory.Integral.Bochner.LinearPMap",
+   "line": 104,
+   "end": 109,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "LinearPMap.integral_mem_domain": {
+   "file": "TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean",
+   "module": "TauCeti.MeasureTheory.Integral.Bochner.LinearPMap",
+   "line": 96,
+   "end": 100,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "LinearPMap.integral_mem_graph": {
+   "file": "TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean",
+   "module": "TauCeti.MeasureTheory.Integral.Bochner.LinearPMap",
+   "line": 79,
+   "end": 92,
+   "start": 77,
+   "kind": "theorem"
+  },
   "LipschitzWith.isLipschitzDomainWith_normalEpigraph": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph",
    "line": 43,
    "end": 68,
    "start": 42,
+   "kind": "theorem"
+  },
+  "LocallyLipschitz.ae_differentiableAt_of_hasRNP": {
+   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/AbsolutelyContinuousCurve.lean",
+   "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.AbsolutelyContinuousCurve",
+   "line": 168,
+   "end": 170,
+   "start": 166,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -577,6 +665,14 @@
    "line": 153,
    "end": 159,
    "start": 151,
+   "kind": "theorem"
+  },
+  "MeasureTheory.AEFinStronglyMeasurable.exists_simpleFunc_norm_le": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/DominatedApproximation.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.DominatedApproximation",
+   "line": 99,
+   "end": 103,
+   "start": 97,
    "kind": "theorem"
   },
   "MeasureTheory.AnalyticSet.exists_measurable_uniformization": {
@@ -611,6 +707,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "MeasureTheory.Lp.ae_ae_curryₗᵢ_apply": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Curry",
+   "line": 421,
+   "end": 425,
+   "start": 419,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq": {
    "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
    "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
@@ -626,6 +730,14 @@
    "end": 200,
    "start": 181,
    "kind": "theorem"
+  },
+  "MeasureTheory.Lp.curryEquiv": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Curry",
+   "line": 493,
+   "end": 494,
+   "start": 490,
+   "kind": "def"
   },
   "MeasureTheory.Lp.fourier_toTemperedDistribution_apply": {
    "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
@@ -1115,6 +1227,70 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.EvolutionSpace": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 74,
+   "end": 75,
+   "start": 72,
+   "kind": "abbrev"
+  },
+  "TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/IntegrationByParts.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.IntegrationByParts",
+   "line": 63,
+   "end": 80,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.EvolutionSpace.norm_sq_eq_norm_value_sq_add_norm_timeDeriv_sq": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 234,
+   "end": 237,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "TauCeti.EvolutionSpace.norm_sq_sub_norm_sq_eq_integral": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 363,
+   "end": 372,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.EvolutionSpace.timeDeriv": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 98,
+   "end": 99,
+   "start": 97,
+   "kind": "def"
+  },
+  "TauCeti.EvolutionSpace.toContinuousMap": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 330,
+   "end": 331,
+   "start": 328,
+   "kind": "def"
+  },
+  "TauCeti.EvolutionSpace.value": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 95,
+   "end": 95,
+   "start": 94,
+   "kind": "def"
+  },
+  "TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap": {
+   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
+   "line": 338,
+   "end": 342,
+   "start": 337,
+   "kind": "theorem"
+  },
   "TauCeti.FractionalSobolev": {
    "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
@@ -1267,6 +1443,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.HasWeakFDerivOn.exists_seq_contDiff_hasCompactSupport_tendsto_eLpNorm_sub": {
+   "file": "TauCeti/Analysis/Sobolev/GraphStep/Density.lean",
+   "module": "TauCeti.Analysis.Sobolev.GraphStep.Density",
+   "line": 186,
+   "end": 212,
+   "start": 183,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakFDerivOn.fderiv_convolution_right": {
    "file": "TauCeti/Analysis/Sobolev/Mollification/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Mollification.Basic",
@@ -1347,6 +1531,14 @@
    "start": 257,
    "kind": "def"
   },
+  "TauCeti.HasWeakLineDerivOn.ae_hasDerivAt": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 463,
+   "end": 485,
+   "start": 461,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakLineDerivOn.ae_restrict_comp_add_sub_eq_intervalIntegral": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation.DifferenceQuotient",
@@ -1371,12 +1563,52 @@
    "start": 189,
    "kind": "theorem"
   },
+  "TauCeti.HasWeakLineDerivOn.exists_continuousOn_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 327,
+   "end": 337,
+   "start": 324,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul": {
    "file": "TauCeti/Analysis/Sobolev/Leibniz.lean",
    "module": "TauCeti.Analysis.Sobolev.Leibniz",
    "line": 470,
    "end": 502,
    "start": 464,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.integral_eq_sub": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 402,
+   "end": 427,
+   "start": 398,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.norm_le_setAverage_add_integral": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 617,
+   "end": 651,
+   "start": 613,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/GelfandTriple.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple",
+   "line": 411,
+   "end": 421,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.norm_sub_le_rpow_mul_eLpNorm": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 592,
+   "end": 611,
+   "start": 588,
    "kind": "theorem"
   },
   "TauCeti.MemBMO": {
@@ -2835,6 +3067,14 @@
    "start": 388,
    "kind": "theorem"
   },
+  "TauCeti.WeakDerivStep": {
+   "file": "TauCeti/Analysis/Sobolev/GraphStep/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.GraphStep.Basic",
+   "line": 232,
+   "end": 234,
+   "start": 230,
+   "kind": "abbrev"
+  },
   "TauCeti.Wkp": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.Basic",
@@ -3371,6 +3611,46 @@
    "start": 150,
    "kind": "theorem"
   },
+  "TauCeti.ae_eq_of_separating_tests": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
+   "line": 68,
+   "end": 79,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.aefinStronglyMeasurable_iff_scalar_tests": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
+   "line": 226,
+   "end": 241,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "TauCeti.aefinStronglyMeasurable_iff_separating_tests": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
+   "line": 167,
+   "end": 179,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.aestronglyMeasurable_iff_scalar_tests": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
+   "line": 191,
+   "end": 221,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "TauCeti.aestronglyMeasurable_iff_separating_tests": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
+   "line": 123,
+   "end": 154,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.analyticSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -3481,6 +3761,14 @@
    "line": 397,
    "end": 402,
    "start": 394,
+   "kind": "theorem"
+  },
+  "TauCeti.eLpNorm_normed_convolution_le": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 189,
+   "end": 202,
+   "start": 187,
    "kind": "theorem"
   },
   "TauCeti.eZero": {
@@ -3619,6 +3907,14 @@
    "start": 109,
    "kind": "theorem"
   },
+  "TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn": {
+   "file": "TauCeti/Analysis/Sobolev/AubinLions/WholeSpace.lean",
+   "module": "TauCeti.Analysis.Sobolev.AubinLions.WholeSpace",
+   "line": 193,
+   "end": 221,
+   "start": 188,
+   "kind": "theorem"
+  },
   "TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn": {
    "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
    "module": "TauCeti.Analysis.Variational.MinimizingSequence",
@@ -3707,6 +4003,14 @@
    "start": 134,
    "kind": "theorem"
   },
+  "TauCeti.hasWeakLineDerivOn_Ioo_iff_exists_ae_eq_add_intervalIntegral": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Interval",
+   "line": 287,
+   "end": 294,
+   "start": 284,
+   "kind": "theorem"
+  },
   "TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution",
@@ -3777,6 +4081,14 @@
    "line": 206,
    "end": 208,
    "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.FrechetKolmogorov",
+   "line": 350,
+   "end": 357,
+   "start": 346,
    "kind": "theorem"
   },
   "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
@@ -4081,6 +4393,14 @@
    "line": 184,
    "end": 211,
    "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_eLpNorm_normed_convolution_sub": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 320,
+   "end": 328,
+   "start": 316,
    "kind": "theorem"
   },
   "TauCeti.tendsto_logLogInterior": {
