@@ -389,5 +389,5 @@ thm:homology-finite-groups:
     match: partial
     note: >-
       Parts (1) and (2), and part (3) for homology with the integers as the ring. The proofs use the
-      transfer.
+      transfer in homology and the corestriction in cohomology.
     checked: 2026-12-25
