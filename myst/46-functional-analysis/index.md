@@ -76,7 +76,9 @@ homomorphisms](#sec-projective-banach-lattices).
 [Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives, with their
 embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
 [spaces of continuous functions](#sec-morrey-inequality) and the
-[borderline case](#sec-trudinger-inequality) between them.
+[borderline case](#sec-trudinger-inequality) between them, their
+[extension from Lipschitz domains](#sec-sobolev-lipschitz-domains), and their
+[traces on the boundary](#sec-traces-sobolev-functions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of

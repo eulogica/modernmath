@@ -3522,3 +3522,302 @@ prop:homomorphism-order:
       treat injective *-homomorphisms of C*-algebras. In a C*-algebra the relation a ≤ b makes sense only if b
       - a is self-adjoint.
     checked: 2026-12-24
+
+def:lipschitz-domain:
+  - decl: [Set.IsLipschitzDomain, Set.IsLipschitzChart]
+    source: tauceti
+    match: definition
+    note: >-
+      For subsets of a finite-dimensional real inner product space, with
+      coordinates in ℝ × E in the place of (xₙ, x'). The chart is given by the
+      inverse of the rigid motion. The formal chart need not be centred at 0
+      and has no condition Kr < h; shrinking r gives this condition, so the
+      class of Lipschitz domains is the same.
+    checked: 2026-12-24
+
+prop:lipschitz-domain-properties:
+  - decl: [Set.IsLipschitzChart.image_frontier_inter_normalCylinder, Set.IsLipschitzDomain.interior_closure, Set.IsLipschitzDomain.compl_closure, Set.IsLipschitzDomain.frontier_closure, Set.IsLipschitzChart.exists_ball_subset_inter_ball, Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_inter, Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_sdiff_closure, Set.IsLipschitzDomain.exists_finite_cover, Set.IsLipschitzDomain.finite_connectedComponents, Set.IsLipschitzDomain.finite_connectedComponents_of_isBounded]
+    source: tauceti
+    match: same
+    note: >-
+      The first is item (1), and the next three are item (2). For item (3) the
+      fifth gives, in every chart, a ball in U whose radius is proportional to
+      s; the next two are the estimates of the measures, with constants that
+      are uniform on the boundary if this is compact. The last three are item
+      (4).
+    checked: 2026-12-24
+
+ex:lipschitz-domains:
+  - decl: [LipschitzWith.isLipschitzDomainWith_normalEpigraph, TauCeti.isLipschitzDomainWith_normalHalfSpace, TauCeti.isLipschitzDomain_of_contDiffAt, TauCeti.isLipschitzDomainWith_openUnitSquare, TauCeti.isLipschitzDomainWith_unitDisc]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), and the third is item (3). Of item (2) only
+      the open unit square and the unit disc are formalised, by the last two.
+    checked: 2026-12-24
+
+ex:not-lipschitz-domains:
+  - decl: [TauCeti.not_isLipschitzDomain_slitUnitDisc, TauCeti.W1p.exists_forall_ae_eq_not_lipschitzOnWith_slitUnitDisc, TauCeti.not_isLipschitzDomain_sqrtAbsCusp]
+    source: tauceti
+    match: partial
+    note: >-
+      The slit disc and the cusp in item (2). The second gives a function in
+      W¹,∞ of the slit disc of the same form as u with no Lipschitz
+      representative. That u has no extension, and item (3), are not
+      formalised.
+    checked: 2026-12-24
+
+lem:smooth-partition-of-unity:
+  - decl: [SmoothPartitionOfUnity.exists_isSubordinate]
+    source: mathlib
+    match: partial
+    note: >-
+      On manifolds, for closed sets and arbitrary families of open sets. The
+      sum is 1 on L itself, and the functions have closed supports in the sets
+      Nⱼ, which need not be compact.
+    checked: 2026-12-24
+
+lem:local-extension-by-zero:
+  - decl: [TauCeti.W1p.localizeL, TauCeti.W1p.value_localizeL_ae, TauCeti.W1p.gradient_localizeL_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      For products ψu with a smooth function ψ whose support meets U in a
+      subset of N.
+    checked: 2026-12-24
+
+lem:graph-flattening:
+  - decl: [TauCeti.W1p.compGraphFlatteningEquivL, TauCeti.W1p.value_compGraphFlatteningEquivL_ae, TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae, TauCeti.W1p.norm_compGraphFlatteningEquivL_le]
+    source: tauceti
+    match: same
+    note: >-
+      Stated for the map x ↦ (x', xₙ - γ(x')), which is the inverse of Φ, so γ
+      is to be replaced by -γ. The space is ℝ × E with a finite-dimensional
+      inner product space E.
+    checked: 2026-12-24
+
+lem:reflection-extension:
+  - decl: [TauCeti.W1p.extendByReflectionL, TauCeti.W1p.value_extendByReflectionL_ae, TauCeti.W1p.gradient_extendByReflectionL_ae, TauCeti.W1p.restrictL_extendByReflectionL, TauCeti.W1p.opNorm_extendByReflectionL_le]
+    source: tauceti
+    match: same
+    note: >-
+      For the half-space {x₁ > a}. The bound is stated for the norm of W¹,ᵖ.
+    checked: 2026-12-24
+
+thm:sobolev-extension:
+  - decl: [TauCeti.W1p.exists_extensionL_of_isLipschitzDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      For every exponent p separately, with the preservation of nonnegative
+      functions. The bound in Lᵖ, the independence of p, the support, and the
+      continuity are not part of the statement.
+    checked: 2026-12-24
+
+cor:density-smooth-functions-lipschitz:
+  - decl: [TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      For every finite-dimensional real inner product space that is not zero
+      and every Haar measure.
+    checked: 2026-12-24
+
+thm:sobolev-embeddings-lipschitz:
+  - decl: [TauCeti.W1p.exists_eLpNorm_value_le_of_isLipschitzDomain, TauCeti.W1p.exists_eLpNorm_value_le_of_subcritical_gain_of_isLipschitzDomain, TauCeti.W1p.exists_morreyEmbeddingL_of_isLipschitzDomain, TauCeti.W1p.exists_lipschitzWith_ae_eq_of_isLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      The first is item (1) for p < n, and the second gives the case p = n.
+      The third is item (2) for p < ∞, as a bounded operator into a space of
+      Hölder functions on the closure, and the fourth is the case p = ∞.
+    checked: 2026-12-24
+
+thm:rellich-kondrachov-lipschitz:
+  - decl: [TauCeti.W1p.exists_isCompactOperator_of_isLipschitzDomain, TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain, TauCeti.W1p.isCompactOperator_value_of_isLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      The first is item (1), the second is item (2) for p < ∞, as compactness
+      of an operator into a space of Hölder functions on the closure, and the
+      third is the last claim, which contains item (2) for p = ∞.
+    checked: 2026-12-24
+
+thm:poincare-wirtinger-lipschitz:
+  - decl: [TauCeti.W1p.exists_eLpNorm_value_sub_setAverage_le_of_isLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      For every finite-dimensional real inner product space and every Haar
+      measure.
+    checked: 2026-12-24
+
+ex:rooms-and-passages:
+  - decl: [TauCeti.roomsAndPassages, TauCeti.isBounded_roomsAndPassages, TauCeti.isConnected_roomsAndPassages, TauCeti.not_exists_forall_exists_eLpNorm_value_sub_le_roomsAndPassages, TauCeti.not_exists_eLpNorm_value_sub_setAverage_le_roomsAndPassages, TauCeti.not_isLipschitzDomain_roomsAndPassages]
+    source: tauceti
+    match: same
+    note: >-
+      With the same rooms and passages. That the inclusion in Lᵖ is not
+      compact is not stated there.
+    checked: 2026-12-24
+
+lem:half-space-trace-inequality:
+  - decl: [TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      With the norm of the whole derivative in the place of |∂ₙφ|, and with
+      the same constants, for functions with values in a normed space.
+    checked: 2026-12-24
+
+thm:half-space-trace:
+  - decl: [TauCeti.W1p.halfSpaceTrace, TauCeti.W1p.halfSpaceTrace_restrictL, TauCeti.W1p.opNorm_halfSpaceTrace_le, TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace, TauCeti.W1p.setIntegral_fderiv_mul_value_add_mul_inner_gradient, TauCeti.W1p.setIntegral_directionalProductIntegrand_normalHalfSpace]
+    source: tauceti
+    match: same
+    note: >-
+      For the half-space {x₁ > a}. The operator is defined by reflection and
+      the trace on the hyperplane of functions on the whole space. The fourth
+      gives the uniqueness, and the last two are the formulas for test
+      functions and for v, for the derivative in any direction.
+    checked: 2026-12-24
+
+prop:half-space-trace-kernel:
+  - decl: [TauCeti.W1p.ker_halfSpaceTrace, TauCeti.W1p.extendByZeroₗᵢ_mem_w1pSubmodule_iff_halfSpaceTrace_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence of (1) and (2), and the second that of (2)
+      and (3).
+    checked: 2026-12-24
+
+prop:surface-measure:
+  - decl: [Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top, Set.IsLipschitzChartWith.lintegral_frontier_inter_eq, Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For the normalised Hausdorff measure of dimension n - 1 on the boundary:
+      it is finite on compact sets, it is given in charts by the Jacobian of
+      the parametrisation, and it is positive on the open pieces of the
+      boundary. The divergence formula and the normal are not formalised for
+      Lipschitz domains.
+    checked: 2026-12-24
+
+def:surface-measure:
+  - decl: [Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_lt_top]
+    source: tauceti
+    match: partial
+    note: >-
+      For bounded Lipschitz domains the normalised Hausdorff measure of the
+      boundary is finite. Tau Ceti uses this measure as the surface measure.
+    checked: 2026-12-24
+
+thm:trace-theorem:
+  - decl: [TauCeti.W1p.exists_frontierTrace_of_isLipschitzDomain, TauCeti.W1p.frontierTraceOfIsLipschitzDomain, TauCeti.W1p.eq_frontierTraceOfIsLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      The last one is the uniqueness. The surface measure is the normalised
+      Hausdorff measure of dimension n - 1, which is equal to σ by the area
+      formula.
+    checked: 2026-12-24
+
+prop:trace-properties:
+  - decl: [TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_continuousOn, TauCeti.W1p.exists_continuousOn_frontierTraceOfIsLipschitzDomain_ae_eq, TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_value_ae_eq, TauCeti.W1p.frontierTraceOfIsLipschitzDomain_contDiffSMul_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1), the third is item (2), and the last one is
+      item (3), for functions ζ that are bounded with bounded gradient on Ω,
+      which is no restriction as Ω is bounded.
+    checked: 2026-12-24
+
+thm:green-formula-traces:
+  - decl: [TauCeti.W1p.setIntegral_fderiv_mul_value_add_mul_inner_gradient, TauCeti.W1p.setIntegral_directionalProductIntegrand_normalHalfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The two formulas for a half-space in the place of a bounded Lipschitz
+      domain.
+    checked: 2026-12-24
+
+ex:trace-limits:
+  - decl: [TauCeti.W1p.exists_logLogTraceExample]
+    source: tauceti
+    match: partial
+    note: >-
+      The function of item (2) with a = 1 in the complex plane: it belongs to
+      W¹,² of the disc, and no representative is continuous at a. Item (1) and
+      the formula for the trace are not part of the statement.
+    checked: 2026-12-24
+
+prop:zero-extension-lipschitz:
+  - decl: [TauCeti.W1p.extendByZeroₗᵢ_mem_w1pSubmodule_iff_halfSpaceTrace_eq_zero, TauCeti.W1p.ker_halfSpaceTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The two together give the statement for a half-space.
+    checked: 2026-12-24
+
+thm:trace-kernel:
+  - decl: [TauCeti.W1p.ker_frontierTraceOfIsLipschitzDomain, TauCeti.W1p.mem_w1p0Submodule_iff_frontierTraceOfIsLipschitzDomain_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      As the kernel of the trace operator, and for single functions.
+    checked: 2026-12-24
+
+cor:equal-traces:
+  - decl: [TauCeti.W1p.mem_w1p0Submodule_iff_frontierTraceOfIsLipschitzDomain_eq_zero, TauCeti.W1p.sub_mem_w1p0Submodule_iff_eqOn_frontier_of_isLipschitzDomain]
+    source: tauceti
+    match: same
+    note: >-
+      The first, for u - g, is the first claim, and the second is the claim on
+      continuous functions.
+    checked: 2026-12-24
+
+lem:weak-chain-rule:
+  - decl: [TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith, TauCeti.W1p.hasWeakFDerivOn_comp]
+    source: tauceti
+    match: general
+    note: >-
+      The first is for functions with values in a finite-dimensional normed
+      space, with a Lipschitz condition in the place of the bound for the
+      derivative. The second is for real functions in W¹,ᵖ with p < ∞.
+    checked: 2026-12-24
+
+prop:continuous-zero-boundary:
+  - decl: [TauCeti.W1p.mem_w1p0Submodule_of_continuousOn_closure]
+    source: tauceti
+    match: same
+    note: >-
+      The proof there uses truncations of the positive and the negative part.
+    checked: 2026-12-24
+
+def:sobolev-partial-boundary:
+  - decl: [TauCeti.w1pVanishingOnSubmodule, TauCeti.coe_w1pVanishingOnSubmodule]
+    source: tauceti
+    match: definition
+    note: >-
+      For all open sets Ω, all subsets Γ of the space, and 1 ≤ p ≤ ∞. The test
+      functions are those whose support is disjoint from the closure of Γ.
+    checked: 2026-12-24
+
+prop:sobolev-partial-boundary:
+  - decl: [TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule, TauCeti.w1pVanishingOnSubmodule_antitone, TauCeti.w1pVanishingOnSubmodule_frontier, TauCeti.w1pVanishingOnSubmodule_empty_of_isLipschitzDomain, TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_zero_of_mem_w1pVanishingOnSubmodule, TauCeti.W1p.mem_w1pVanishingOnSubmodule_iff_frontierTrace_ae_eq_zero_of_disjoint_closure]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are item (1), for all open sets, the next two are item
+      (2), and the last one is item (3), for a bounded Lipschitz domain in the
+      coordinates ℝ × E.
+    checked: 2026-12-24
+
+thm:poincare-friedrichs-inequality:
+  - decl: [TauCeti.W1p.exists_norm_value_le_mul_norm_gradient_of_mem_w1pVanishingOnSubmodule]
+    source: tauceti
+    match: same
+    note: >-
+      For a bounded Lipschitz domain in the coordinates ℝ × E. The set Γ is any
+      set that meets the boundary in a set of positive surface measure, and it
+      need not be measurable.
+    checked: 2026-12-24
