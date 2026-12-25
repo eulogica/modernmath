@@ -313,5 +313,6 @@ Chapter~9 contains the smoothness of the flow, which is not proved on this page.
 
 % formalisation-note
 
-In Mathlib a vector field is a section of the tangent bundle whose smoothness is a separate hypothesis. The Lie bracket is \texttt{VectorField.mlieBracket} in \nolinkurl{Mathlib/Geometry/Manifold/VectorField/LieBracket.lean} by S\'ebastien Gou\"ezel; it is defined by pulling back the bracket of a normed space along charts and not by derivations. Integral curves are in the folder
-\nolinkurl{Mathlib/Geometry/Manifold/IntegralCurve} by Winston Yin.
+In Mathlib a vector field is a section of the tangent bundle whose smoothness is a separate hypothesis. The Lie bracket is \texttt{VectorField.mlieBracket} in \nolinkurl{Mathlib/Geometry/Manifold/VectorField/LieBracket.lean} by Sébastien Gouëzel; it is defined by pulling back the bracket of a normed space along charts and not by derivations. Integral curves are in the folder
+\nolinkurl{Mathlib/Geometry/Manifold/IntegralCurve} by Winston Yin. Three results that were not found in Mathlib are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \nolinkurl{TauCeti/Geometry/Manifold}: the correspondence of vector fields and derivations in \nolinkurl{VectorField/Derivation.lean}, the maximal integral curves in
+\nolinkurl{IntegralCurve/Maximal.lean}, and the complete vector fields in \nolinkurl{Flow/Complete.lean}.

@@ -146,10 +146,10 @@ Let $n\ge0$, let $E$ be a real inner product space of dimension $n+1$, and let $
 :::{prf:proof}
 (1) For $v\in S$ let $\sigma_v\colon S\setminus\{v\}\to v^\perp$ be the stereographic projection. The formula in {prf:ref}`prop-sphere-smooth-structure`(1) shows that $\iota\circ\sigma_v^{-1}\colon v^\perp\to E$ is smooth, because its denominator has no zero. So $\iota$ is smooth by {prf:ref}`prop-smooth-map-charts`(3). If $f$ is smooth, then so is $\iota\circ f$.
 
-Conversely let $g=\iota\circ f$ be smooth, and let $p\in M$ and $v=-f(p)$. The set $W=\{q\in M:\langle g(q),v\rangle\ne1\}$ is an open neighbourhood of $p$, and $f(q)\ne v$ for $q\in W$. By {prf:ref}`prop-smooth-functions-algebra` the map
+Conversely let $g=\iota\circ f$ be smooth, and let $p\in M$ and $v=-f(p)$. The set $W=\{q\in M:\langle g(q),v\rangle\ne1\}$ is an open neighbourhood of $p$, and $f(q)\ne v$ for $q\in W$. Let $P\colon E\to v^\perp$ be the linear map $x\mapsto x-\langle x,v\rangle v$. By {prf:ref}`prop-smooth-functions-algebra` the map
 
 $$
-\sigma_v\circ f|_W=\frac{g-\langle g,v\rangle v}{1-\langle g,v\rangle}\colon W\to v^\perp
+\sigma_v\circ f|_W=\frac{P\circ g}{1-\langle g,v\rangle}\colon W\to v^\perp
 $$
 
 is smooth. Since $f|_W$ is the composite of this map with the smooth map $\sigma_v^{-1}\colon v^\perp\to S$, it is smooth. So $f$ is smooth by {prf:ref}`prop-smooth-maps-operations`(3).
@@ -250,4 +250,5 @@ Freedman proved in 1984 that the same is true for $\mathbb{R}^4$ (p. 40 of {cite
 % formalisation-note
 
 In Mathlib the smooth maps between manifolds are the maps with the property `ContMDiff`, in the folder `Mathlib/Geometry/Manifold/ContMDiff` by Sébastien Gouëzel and Floris van Doorn. It includes maps of class $C^k$ and analytic maps between manifolds with corners, and the definition contains the continuity of the map. Diffeomorphisms are treated in
-`Diffeomorph.lean` by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in `LocalDiffeomorph.lean` by Michael Rothgang.
+`Diffeomorph.lean` by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in `LocalDiffeomorph.lean` by Michael Rothgang. Two further results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Geometry/Manifold`: the smoothness of composites with a local diffeomorphism as in
+{prf:ref}`prop-local-diffeomorphisms`(3) and (4), in `LocalDiffeomorph/Composition.lean`, and the projection of a sphere onto the real projective space as a local diffeomorphism, in `Projectivization/RealSphereCover.lean`.

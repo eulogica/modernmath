@@ -326,4 +326,5 @@ page.
 % formalisation-note
 
 In Mathlib a vector field is a section of the tangent bundle whose smoothness is a separate hypothesis. The Lie bracket is `VectorField.mlieBracket` in `Mathlib/Geometry/Manifold/VectorField/LieBracket.lean` by Sébastien Gouëzel; it is defined by pulling back the bracket of a normed space along charts and not by derivations. Integral curves are in the folder
-`Mathlib/Geometry/Manifold/IntegralCurve` by Winston Yin.
+`Mathlib/Geometry/Manifold/IntegralCurve` by Winston Yin. Three results that were not found in Mathlib are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Geometry/Manifold`: the correspondence of vector fields and derivations in `VectorField/Derivation.lean`, the maximal integral curves in
+`IntegralCurve/Maximal.lean`, and the complete vector fields in `Flow/Complete.lean`.

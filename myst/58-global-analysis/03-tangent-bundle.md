@@ -199,7 +199,7 @@ $$
 |F(y_t)-F(x_t)-t\,DF(x_t)h|\le|h|\sup_{0\le s\le1}\|DF((x+sh)_t)-DF(x_t)\|.
 $$
 
-The supremum tends to $0$ uniformly in $t$ as $h$ tends to $0$. We multiply by $t^k$ and integrate over $[0,1]$. So $G$ is differentiable at $x$, and its derivative takes $h$ to $\int_0^1t^{k+1}DF(x_t)h\,dt$. The partial derivatives of $G$ are the functions in the claim, and these are continuous.
+The supremum tends to $0$ uniformly in $t$ as $h$ tends to $0$. We multiply by $t^k$ and integrate over $[0,1]$. So $G$ is differentiable at $x$, and its derivative takes $h$ to $\int_0^1t^{k+1}DF(x_t)h\,dt$. The partial derivatives of $G$ are the functions in the claim, and these are continuous. So $G$ is of class $C^1$ by {prf:ref}`thm-partial-derivatives`(3).
 :::
 
 :::{prf:theorem} Tangent vectors as derivations
@@ -375,4 +375,5 @@ that Lee gives to Taylor's theorem (Theorem C.15 of {cite}`Lee2013`).
 % formalisation-note
 
 In Mathlib the tangent space of a manifold at a point is the normed space on which the manifold is modelled, that is, it consists of the coordinate vectors in the preferred chart at this point. The derivative of a map is called `mfderiv`, and it is $0$ by convention if the map is not differentiable. It is treated in the folder `Mathlib/Geometry/Manifold/MFDeriv` by Sébastien Gouëzel and Floris van Doorn, and the
-tangent bundle in `VectorBundle/Tangent.lean` by Floris van Doorn and Heather Macbeth.
+tangent bundle in `VectorBundle/Tangent.lean` by Floris van Doorn and Heather Macbeth. The inverse function theorem for manifolds, the identification of tangent vectors with derivations, and the statement on maps with derivative zero were not found in Mathlib. They are formalised in Tau Ceti by the Tau Ceti contributors, in the files `LocalDiffeomorph/Basic.lean`,
+`DerivationBundle.lean`, and `MFDeriv/Constancy.lean` of the folder `TauCeti/Geometry/Manifold`. Hadamard's lemma is in `TauCeti/Analysis/Calculus/Hadamard/Basic.lean`.

@@ -270,4 +270,5 @@ embedding in $\mathbb{R}^{2n+1}$.
 % formalisation-note
 
 In Mathlib the partitions of unity of this page are the structure `SmoothPartitionOfUnity` in the file `Mathlib/Geometry/Manifold/PartitionOfUnity.lean` by Yury Kudryashov. It also contains smooth bump coverings, which are used in `WhitneyEmbedding.lean`, by the same author, for the embedding of compact manifolds. Bump functions on manifolds are in `BumpFunction.lean`. Immersions and embeddings are
-defined in `Immersion.lean` and `SmoothEmbedding.lean` by Michael Rothgang, by the local form of {prf:ref}`prop-immersion-local-form`(1) and not by the derivative.
+defined in `Immersion.lean` and `SmoothEmbedding.lean` by Michael Rothgang, by the local form of {prf:ref}`prop-immersion-local-form`(1) and not by the derivative. The proof that a map with an injective derivative has this local form is in Tau Ceti, in `TauCeti/Geometry/Manifold/Immersion/Differential.lean` by the Tau Ceti contributors. The files `Exhaustion.lean` and `Projectivization/Projector.lean` of
+the folder `TauCeti/Geometry/Manifold` contain the smooth exhaustion functions and the embedding of the real projective spaces.

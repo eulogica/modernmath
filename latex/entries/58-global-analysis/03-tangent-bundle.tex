@@ -172,7 +172,7 @@ f(x)=f(a)+\sum_{i=1}^n(x_i-a_i)\,g_i(x)\qquad\text{for all }x\in W.
 \end{lemma}
 
 \begin{proof}
-\uses{thm:chain-rule-normed, thm:heine-borel, thm:heine-cantor, thm:mean-value-inequality-normed, prop:compact-sets}
+\uses{thm:chain-rule-normed, thm:partial-derivatives, thm:heine-borel, thm:heine-cantor, thm:mean-value-inequality-normed, prop:compact-sets}
 For $x\in W$ and $t\in[0,1]$ let $x_t=a+t(x-a)$, a point of $W$. We define $g_i(x)=\int_0^1\partial_if(x_t)\,dt$. By the chain rule $\frac d{dt}f(x_t)=\sum_i(x_i-a_i)\,\partial_if(x_t)$. The integral of this function over $[0,1]$ is $f(x)-f(a)$ by the fundamental theorem of calculus, and this is the required equation. Also $g_i(a)=\partial_if(a)$. It remains to show that the functions $g_i$ are
 smooth.
 
@@ -187,7 +187,7 @@ functions $x\mapsto\int_0^1t^kH(x_t)\,dt$ are continuous. We apply this to $H=\p
 \[
 |F(y_t)-F(x_t)-t\,DF(x_t)h|\le|h|\sup_{0\le s\le1}\|DF((x+sh)_t)-DF(x_t)\|.
 \]
-The supremum tends to $0$ uniformly in $t$ as $h$ tends to $0$. We multiply by $t^k$ and integrate over $[0,1]$. So $G$ is differentiable at $x$, and its derivative takes $h$ to $\int_0^1t^{k+1}DF(x_t)h\,dt$. The partial derivatives of $G$ are the functions in the claim, and these are continuous.
+The supremum tends to $0$ uniformly in $t$ as $h$ tends to $0$. We multiply by $t^k$ and integrate over $[0,1]$. So $G$ is differentiable at $x$, and its derivative takes $h$ to $\int_0^1t^{k+1}DF(x_t)h\,dt$. The partial derivatives of $G$ are the functions in the claim, and these are continuous. So $G$ is of class $C^1$ by Theorem~\ref{thm:partial-derivatives}(3).
 \end{proof}
 
 \begin{theorem}[Tangent vectors as derivations]\label{thm:tangent-vectors-derivations}
@@ -356,4 +356,5 @@ Taylor's theorem \cite[Theorem~C.15]{Lee2013}.
 % formalisation-note
 
 In Mathlib the tangent space of a manifold at a point is the normed space on which the manifold is modelled, that is, it consists of the coordinate vectors in the preferred chart at this point. The derivative of a map is called \texttt{mfderiv}, and it is $0$ by convention if the map is not differentiable. It is treated in the folder \nolinkurl{Mathlib/Geometry/Manifold/MFDeriv} by Sébastien Gouëzel and Floris van Doorn, and the
-tangent bundle in \nolinkurl{VectorBundle/Tangent.lean} by Floris van Doorn and Heather Macbeth.
+tangent bundle in \nolinkurl{VectorBundle/Tangent.lean} by Floris van Doorn and Heather Macbeth. The inverse function theorem for manifolds, the identification of tangent vectors with derivations, and the statement on maps with derivative zero were not found in Mathlib. They are formalised in Tau Ceti by the Tau Ceti contributors, in the files \nolinkurl{LocalDiffeomorph/Basic.lean},
+\nolinkurl{DerivationBundle.lean}, and \nolinkurl{MFDeriv/Constancy.lean} of the folder \nolinkurl{TauCeti/Geometry/Manifold}. Hadamard's lemma is in \nolinkurl{TauCeti/Analysis/Calculus/Hadamard/Basic.lean}.
