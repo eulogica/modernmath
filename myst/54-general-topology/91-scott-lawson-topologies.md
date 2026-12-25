@@ -206,7 +206,10 @@ from 1976 on in a seminar on continuity in semilattices, and the name was chosen
 topology, on the lattice of the open sets of a locally compact space.
 {prf:ref}`thm-lawson-compact` was first published by Hofmann and Mislove in 1977, with a proof by
 Scott. All this is reported in the same book (Section III-1, pp. 218–219 of
-{cite}`GierzEtAl2003`), from which the proof above is taken. The book also shows that the Lawson
+{cite}`GierzEtAl2003`), from which the proof above is taken. We did not find the theorem in the
+paper of Hofmann and Mislove that the book cites, which is about kernel operators on continuous
+lattices. The paper recalls that every continuous lattice has a unique compact topology that makes
+it a Lawson semilattice (p. 175 of {cite}`HofmannMislove1977`). The book also shows that the Lawson
 topology of a continuous lattice is a Hausdorff topology (Corollary III-1.11 of
 {cite}`GierzEtAl2003`). The sets of {prf:ref}`def-lawson-topology`(1) are called there the sets
 with property (S).

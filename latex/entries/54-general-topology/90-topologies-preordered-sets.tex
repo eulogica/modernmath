@@ -13,7 +13,7 @@ there (Definition~\ref{def:closed-order}).
 
 \begin{definition}[Upper set topology, upper topology]\label{def:preorder-topologies}
 \uses{def:topological-space, def:generated-topology, def:closed-order}
-\origin{\cite[Propositions~4.2.11 and~4.2.12]{GoubaultLarrecq2013}; \cite[Definitions~O-5.4 and~III-1.1]{GierzEtAl2003}; \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}}
+\origin{\cite[\S1, no.~2, pp.~503--504]{Alexandroff1937} (for the upper set topology of a partially ordered set); \cite[Propositions~4.2.11 and~4.2.12]{GoubaultLarrecq2013}; \cite[Definitions~O-5.4 and~III-1.1]{GierzEtAl2003}; \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}}
 Let $X$ be a preordered set.
 \begin{enumerate}
 \item The \emph{upper set topology}, or \emph{Alexandroff topology}, of $X$ is the topology whose open sets are the upper sets. The \emph{lower set topology} is the
@@ -27,7 +27,7 @@ of these topologies has a dual, which we do not state separately.
 
 \begin{proposition}[Upper set topology]\label{prop:upper-set-topology}
 \uses{def:preorder-topologies, def:interior-closure, def:neighbourhood, def:continuous-map}
-\origin{\cite[Proposition~4.2.11]{GoubaultLarrecq2013}; \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}}
+\origin{\cite[\S1, no.~2, Theorem~I, pp.~503--504]{Alexandroff1937} (for partially ordered sets); \cite[Proposition~4.2.11]{GoubaultLarrecq2013}; \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}}
 Let $X$ be a preordered set with the upper set topology.
 \begin{enumerate}
 \item The closed sets of $X$ are the lower sets. The closure of a set $A\subseteq X$ is $\bigcup_{a\in A}(\leftarrow,a]$. In particular $\overline{\{x\}}=(\leftarrow,x]$
@@ -226,7 +226,7 @@ with the hull--kernel topology. Indeed, it is injective, and the inverse image o
 \history
 
 Bourbaki's book calls the upper set topology of an ordered set the right topology. An exercise there states that the closure of $\{x\}$ is $(\leftarrow,x]$ in it, and that the topologies obtained in this way are those of the
-$T_0$ spaces in which every intersection of open sets is open \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}. Alexandroff studied these spaces in 1937 under the name of discrete spaces \cite{Alexandroff1937}. The names Alexandroff topology
+$T_0$ spaces in which every intersection of open sets is open \cite[Chapter~I, \S1, Exercise~2]{Bourbaki1989}. Alexandroff studied these spaces in 1937 under the name of discrete spaces, and showed that they correspond to the partially ordered sets in this way \cite[\S1, no.~2, Theorem~I, pp.~503--504]{Alexandroff1937}. The names Alexandroff topology
 and upper topology are used in Goubault-Larrecq's book, which describes these topologies as the finest and the coarsest one with a given specialisation preorder \cite[Propositions~4.2.11 and~4.2.12]{GoubaultLarrecq2013}.
 
 The lower topology and the upper topology are treated in the book of Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott \cite[Definitions~O-5.4 and~III-1.1]{GierzEtAl2003}. It states Proposition~\ref{prop:lower-topology-product} for all

@@ -203,7 +203,7 @@ Let $S$ be the semigroup of the positive integers with addition.
 % history
 
 Idempotents in compact semigroups were first found for semigroups whose product is continuous as a map of two
-variables, by Numakura in 1952 {cite:p}`Numakura1952` and by Wallace. The first proof that uses continuity in
+variables, by Numakura in 1952 (Lemma 4, p. 103 of {cite}`Numakura1952`) and by Wallace. The first proof that uses continuity in
 one factor only seems to be that of Ellis, in a paper of 1958 on distal transformation groups
 (Lemma 1 of {cite}`Ellis1958`). This is the account that Hindman and Strauss give in the notes to the second
 chapter of their book (Section 2.6 of {cite}`HindmanStrauss2012`).
