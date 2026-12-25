@@ -353,7 +353,7 @@ not a conductor, because there is no primitive character modulo $2$.
 :::{prf:proposition} Legendre and Jacobi symbols as characters
 :label: prop-jacobi-dirichlet-character
 
-The symbols of Legendre and Jacobi give the following Dirichlet characters.
+The Legendre symbol and the Jacobi symbol give the following Dirichlet characters.
 
 1. Let $n$ be an odd positive integer. The function $a\mapsto\bigl(\frac an\bigr)$ is a real Dirichlet character modulo $n$.
 1. Let $p$ be an odd prime number. The Legendre symbol $a\mapsto\bigl(\frac ap\bigr)$ is the only real Dirichlet character modulo $p$ that
