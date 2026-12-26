@@ -116,6 +116,7 @@ Let $E$ be a Banach space over $\mathbb{R}$. Let $t_{\min}\le t_{\max}$, let $t_
 1. For every $x$ in that closed ball, the map $t\mapsto f(t,x)$ is continuous on $[t_{\min},t_{\max}]$.
 1. $\|f(t,x)\|\le L$ whenever $t\in[t_{\min},t_{\max}]$ and $x$ lies in that closed ball.
 1. $L\cdot\max(t_{\max}-t_0,\,t_0-t_{\min})\le a-r$.
+
 Then for every $x$ with $\|x-x_0\|\le r$ there is a map $\alpha\colon\mathbb{R}\to E$ with $\alpha(t_0)=x$ which is an integral curve of $(t,y)\mapsto f(t,y)$ on $[t_{\min},t_{\max}]$.
 :::
 
