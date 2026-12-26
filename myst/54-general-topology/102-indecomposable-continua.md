@@ -1,7 +1,7 @@
 (sec-indecomposable-continua)=
 # Indecomposable continua
 
-A continuum is a compact connected metrizable space, and it is indecomposable if it is not the union of two proper subcontinua. A closed interval is the union of two shorter ones, so it is decomposable. It is not obvious that an indecomposable continuum can have more than one point; {prf:ref}`ex-knaster-continuum` describes one that does. In such a continuum every proper subcontinuum is nowhere dense, and the points that can be joined to a given point by a proper subcontinuum form a dense meagre set, the composant of the point. Different composants are disjoint, and there are uncountably many of them.
+A continuum is a compact connected metrizable space, and it is indecomposable if it is not the union of two proper subcontinua. A nondegenerate closed bounded interval is the union of two shorter ones, so it is decomposable. It is not obvious that an indecomposable continuum can have more than one point; {prf:ref}`ex-knaster-continuum` describes one that does. In such a continuum every proper subcontinuum is nowhere dense, and the points that can be joined to a given point by a proper subcontinuum form a dense meagre set, the composant of the point. Different composants are disjoint, and there are uncountably many of them.
 
 This page contains
 

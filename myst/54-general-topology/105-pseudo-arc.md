@@ -34,16 +34,16 @@ Let $F\subseteq\{0,1\}$, let $P$ and $Q$ be $F$-marked pseudo-arcs and $Z$ an $F
 :::
 
 :::{prf:proof}
-Let $z\colon Z\to I$ be a marked surjective $\varepsilon$-map. By {prf:ref}`prop-epsilon-maps`(1) there is $\theta>0$ such that $|z(a)-z(b)|<\theta$ implies $d(a,b)<\varepsilon$. By {prf:ref}`lem-epsilon-map-factorisation`, applied to $z\circ f$, there are a marked surjective $\varepsilon$-map $x\colon P\to I$ and a continuous surjective map $\varphi\colon I\to I$ with $\varphi(i)=i$ for $i\in F$ and
+Let $z\colon Z\to I$ be a marked surjective $\varepsilon$-map. By {prf:ref}`prop-epsilon-maps`(1) there is $\theta>0$ such that $|z(a)-z(b)|<\theta$ implies $d(a,b)<\varepsilon$. Let $\eta>0$ be the number given by {prf:ref}`lem-epsilon-map-factorisation` for $z\circ f$ and $\theta/4$. Since $P$ is $F$-marked, choose a marked surjective $\min\{\varepsilon,\eta\}$-map $x\colon P\to I$. It is both an $\varepsilon$-map and an $\eta$-map. At each marked point $p_i$ of $P$ we have $x(p_i)=z(f(p_i))=i$. Hence the lemma gives a continuous surjective map $\varphi\colon I\to I$ with $\varphi(i)=i$ for $i\in F$ and
 
 $$
 \|\varphi\circ x-z\circ f\|<\frac\theta4.
 $$
 
-As $Q$ is hereditarily indecomposable, {prf:ref}`thm-hereditarily-indecomposable-lifting`(1) gives a marked continuous surjective map $w\colon Q\to I$ with $\|\varphi\circ w-z\circ g\|<\frac\theta4$. Let $\delta>0$ be such that $|s-t|<\delta$ implies $|\varphi(s)-\varphi(t)|<\frac\theta4$, and so small that {prf:ref}`prop-epsilon-maps`(2) applies to the $\varepsilon$-map $x$. As $P$ is hereditarily indecomposable and $Q$ is chainable, {prf:ref}`thm-hereditarily-indecomposable-surjections` gives a marked continuous surjective map $v\colon P\to Q$ with $\|w\circ v-x\|<\delta$. So $v$ is an $\varepsilon$-map. Finally
+As $Q$ is hereditarily indecomposable, {prf:ref}`thm-hereditarily-indecomposable-lifting`(1) gives a marked continuous surjective map $w\colon Q\to I$ with $\|\varphi\circ w-z\circ g\|<\frac\theta4$. Let $\rho>0$ be as in {prf:ref}`prop-epsilon-maps`(1) for $x$ and $\varepsilon$. By uniform continuity choose $0<\delta\le\rho/2$ such that $|s-t|<\delta$ implies $|\varphi(s)-\varphi(t)|<\theta/4$. As $P$ is hereditarily indecomposable and $Q$ is chainable, {prf:ref}`thm-hereditarily-indecomposable-surjections` gives a marked continuous surjective map $v\colon P\to Q$ with $\|w\circ v-x\|<\delta$. Since $\delta\le\rho/2$, {prf:ref}`prop-epsilon-maps`(2) shows that $v$ is an $\varepsilon$-map. Finally
 
 $$
-\|z\circ g\circ v-z\circ f\|\le\|z\circ g\circ v-\varphi\circ w\circ v\|+\|\varphi\circ w\circ v-\varphi\circ x\|+\|\varphi\circ x-z\circ f\|<\theta,
+\|z\circ g\circ v-z\circ f\|\le\|z\circ g\circ v-\varphi\circ w\circ v\|+\|\varphi\circ w\circ v-\varphi\circ x\|+\|\varphi\circ x-z\circ f\|<3\theta/4<\theta,
 $$
 
 so $d(g(v(a)),f(a))<\varepsilon$ for all $a\in P$. As $P$ is compact, $\|g\circ v-f\|<\varepsilon$.
@@ -58,7 +58,7 @@ Let $F\subseteq\{0,1\}$, and let $P$ and $Q$ be $F$-marked pseudo-arcs. The set 
 :::{prf:proof}
 The space $C(P,Q)$ of continuous maps is complete. We show that $S$ is closed in it. The conditions on the points are closed. If $u\in C(P,Q)$ is the limit of surjective maps $u_n$ and $b\in Q$, there are $a_n\in P$ with $u_n(a_n)=b$, and $d(u(a_n),b)\le\|u-u_n\|$ tends to $0$. So $b$ belongs to the compact set $u(P)$. The set $S$ is not empty by {prf:ref}`thm-hereditarily-indecomposable-surjections`, applied to marked continuous surjective maps $f\colon P\to I$ and $z\colon Q\to I$.
 
-For $n\ge1$ let $S_n$ be the set of $\frac1n$-maps in $S$. It is open by {prf:ref}`prop-epsilon-maps`, and it is dense by {prf:ref}`lem-pseudo-arc-factorisation` with $Z=Q$ and the identity of $Q$ as $g$. By {prf:ref}`thm-baire-category` the intersection of the sets $S_n$ is a dense $G_\delta$ subset of $S$. Its elements are the injective maps in $S$, and these are homeomorphisms by {prf:ref}`thm-compact-to-hausdorff`.
+For $n\ge1$ let $S_n$ be the set of $\frac1n$-maps in $S$. It is open by {prf:ref}`prop-epsilon-maps`. Given $f\in S$ and $r>0$, apply {prf:ref}`lem-pseudo-arc-factorisation` with $Z=Q$, $g$ the identity of $Q$, and $\varepsilon=\min\{r,1/n\}$. This gives $v\in S_n$ with $\|v-f\|<r$, so $S_n$ is dense. By {prf:ref}`thm-baire-category` the intersection of the sets $S_n$ is a dense $G_\delta$ subset of $S$. Its elements are the injective maps in $S$, and these are homeomorphisms by {prf:ref}`thm-compact-to-hausdorff`.
 :::
 
 :::{prf:theorem} Uniqueness
