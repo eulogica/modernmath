@@ -196,9 +196,13 @@ stem	primary	secondary	note
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
+13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
+13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
+13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
+13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 14-algebraic-geometry/02-weierstrass-equations	14H52	11G05 14H20	singular points of cubic curves (14H20); elliptic curves over the rational numbers (11G05)
 14-algebraic-geometry/03-j-invariant	14H52	11G05 14H37	automorphisms of elliptic curves (14H37); quadratic twists (11G05)
@@ -232,6 +236,10 @@ stem	primary	secondary	note
 16-associative-rings/13-goldie	16P60	16U20	
 16-associative-rings/14-maschke	16S34	16D60	
 16-associative-rings/15-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
+16-associative-rings/24-coalgebras	16T15		coalgebra maps, tensor products, and quotients
+16-associative-rings/25-bialgebras	16T10		bialgebra structures, maps, and constructions
+16-associative-rings/26-hopf-algebras	16T05		convolution and antipodes
+16-associative-rings/27-group-like-elements	16T05		group-like elements and group algebras
 16-associative-rings/16-ore-localisation	16U20	16S85	
 16-associative-rings/17-topological-rings	16W80	13J10 54H13	
 16-associative-rings/18-near-rings	16Y30		
@@ -262,11 +270,15 @@ stem	primary	secondary	note
 18-category-theory/14-regular-categories	18E08	18E13	
 18-category-theory/15-left-heart-polish	18E10	03E15 22A05	judgement call: categorical or descriptive primary
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
+18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
+18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
