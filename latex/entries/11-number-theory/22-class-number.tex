@@ -8,7 +8,7 @@ Only finitely many ideals have so small a norm.
 This page contains
 \begin{itemize}
 \item the norm of an ideal (Definition~\ref{def:ideal-norm}), its multiplicativity (Theorem~\ref{thm:ideal-norm-multiplicative}), its relation to the norm of elements and to discriminants (Proposition~\ref{prop:ideal-norm-rules}), and the norms of prime ideals (Proposition~\ref{prop:prime-ideal-norms});
-\item elements of small norm in ideals (Theorem~\ref{thm:minkowski-bound}), found with the volume of a convex body (Lemma~\ref{lem:volume-trace-body}) and Minkowski's theorem on lattice points;
+\item elements of small norm in ideals (Theorem~\ref{thm:minkowski-bound}), found with the volume of a convex body (Lemma~\ref{lem:volume-trace-body}) and Minkowski's theorem on lattice points (Theorem~\ref{thm:minkowski-convex-body});
 \item the finiteness of the class number (Theorem~\ref{thm:class-number-finite});
 \item a lower bound for the discriminant (Theorem~\ref{thm:discriminant-lower-bound}), and the theorem that, up to isomorphism, there are only finitely many number fields with bounded discriminant (Theorem~\ref{thm:finitely-many-fields});
 \item the class numbers of some fields of small discriminant (Example~\ref{ex:class-numbers}).
@@ -139,9 +139,9 @@ This number is called the \emph{Minkowski bound} of $K$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:ideal-norm-rules, lem:volume-trace-body, prop:infinite-places-norm, thm:weighted-am-gm}
+\uses{prop:ideal-norm-rules, lem:volume-trace-body, prop:infinite-places-norm, thm:weighted-am-gm, thm:minkowski-convex-body}
 \source{\cite[Chapter~V, Section~3, Theorem~3, p.~116]{Lang1994}; \cite[Chapter~5, Lemma, p.~96]{Marcus2018}}
-(1) We use Minkowski's theorem on convex bodies: if $\Lambda$ is a lattice in $\mathbb{R}^n$, and $X\subseteq\mathbb{R}^n$ is a compact convex set that is symmetric about the origin and has a volume of at least $2^n\operatorname{covol}(\Lambda)$, then $X$ contains a nonzero element of $\Lambda$. We
+(1) We use Minkowski's theorem on convex bodies (Theorem~\ref{thm:minkowski-convex-body}): if $\Lambda$ is a lattice in $\mathbb{R}^n$, and $X\subseteq\mathbb{R}^n$ is a compact convex set that is symmetric about the origin and has a volume of at least $2^n\operatorname{covol}(\Lambda)$, then $X$ contains a nonzero element of $\Lambda$. We
 apply it to $\Lambda=j(\mathfrak{a})$ and to the set $X_t$ of Lemma~\ref{lem:volume-trace-body}. By Proposition~\ref{prop:ideal-norm-rules}(3) the condition on the volume is
 \[
 2^{r_1}\Bigl(\frac\pi2\Bigr)^{r_2}\frac{t^n}{n!}\geq2^n2^{-r_2}\operatorname{N}(\mathfrak{a})\sqrt{|d_K|}.
@@ -203,7 +203,7 @@ For every real number $B$ there are only finitely many number fields $K\subset\m
 \end{theorem}
 
 \begin{proof}
-\uses{thm:discriminant-lower-bound, thm:minkowski-bound, thm:canonical-embedding-covolume, prop:infinite-places-norm, lem:one-large-place, thm:trace-norm-embeddings, thm:trace-norm-minimal-polynomial, prop:ring-of-integers, prop:embeddings-number-field}
+\uses{thm:discriminant-lower-bound, thm:minkowski-convex-body, thm:canonical-embedding-covolume, prop:infinite-places-norm, lem:one-large-place, thm:trace-norm-embeddings, thm:trace-norm-minimal-polynomial, prop:ring-of-integers, prop:embeddings-number-field}
 \source{\cite[Chapter~V, Section~3, Theorem~3, p.~116]{Lang1994}}
 We may assume that $B\geq1$, because $|d_K|\geq1$ for all $K$. By Theorem~\ref{thm:discriminant-lower-bound}(2) the degree of these fields is bounded. So we fix $n$ and the signature $(r_1,r_2)$, and we consider a number field $K\subset\mathbb{C}$ of this kind with $|d_K|\leq B$. Let $v$ be a real place of $K$ if $r_1>0$, and a complex place otherwise. Let
 $A=2^n(4/\pi)^n\sqrt B$, and let $X\subset K_{\mathbb{R}}$ be the set of the points $z$ with $|z_w|\leq\frac12$ for all infinite places $w\neq v$ and
@@ -211,7 +211,7 @@ $A=2^n(4/\pi)^n\sqrt B$, and let $X\subset K_{\mathbb{R}}$ be the set of the poi
 |z_v|\leq A\ \text{ if }v\text{ is real},\qquad|\operatorname{Re}z_v|\leq\tfrac12\ \text{ and }\ |\operatorname{Im}z_v|\leq A\ \text{ if }v\text{ is complex}.
 \]
 This set is compact, convex, and symmetric about the origin. An interval $|z_w|\leq\frac12$ in $\mathbb{R}$ has the length $1$, and a disc $|z_w|\leq\frac12$ in $\mathbb{C}$ has the area $\frac\pi4<1$. So the volume of $X$ is at least $2A(\frac\pi4)^{r_2}\geq2^n\sqrt B$. This is at least $2^n\operatorname{covol}(j(\mathcal{O}_K))$, by
-Theorem~\ref{thm:canonical-embedding-covolume}(2). By Minkowski's theorem on convex bodies, as in the proof of Theorem~\ref{thm:minkowski-bound}, there is a nonzero $x\in\mathcal{O}_K$ with $j(x)\in X$.
+Theorem~\ref{thm:canonical-embedding-covolume}(2). By Minkowski's theorem on convex bodies (Theorem~\ref{thm:minkowski-convex-body}) there is a nonzero $x\in\mathcal{O}_K$ with $j(x)\in X$.
 
 We have $|x|_w<1$ for all $w\neq v$. So $|x|_v\geq1$ by Proposition~\ref{prop:infinite-places-norm}(2). If $v$ is complex, then $|\operatorname{Re}\sigma_v(x)|\leq\frac12$, and hence $\sigma_v(x)$ is not real. So $K=\mathbb{Q}(x)$ by Lemma~\ref{lem:one-large-place}. All numbers $\sigma(x)$, for the embeddings $\sigma$ of $K$, have an absolute value of at most
 $A+1$. So the coefficients of the polynomial $\prod_\sigma(t-\sigma(x))$ are bounded by a number that depends only on $n$ and $B$. By Theorems~\ref{thm:trace-norm-embeddings}(2) and~\ref{thm:trace-norm-minimal-polynomial} this polynomial is a power of the minimal polynomial of $x$, and its coefficients are integers. So it is one of finitely many polynomials

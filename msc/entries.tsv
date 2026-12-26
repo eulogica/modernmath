@@ -180,6 +180,7 @@ stem	primary	secondary	note
 11-number-theory/26-dirichlet-series	11M41	11A25 30B50	Dirichlet series of multiplicative functions (11A25) as holomorphic functions (30B50)
 11-number-theory/27-riemann-zeta-dirichlet-l-functions	11M06	11M20 11M26	the continuation to the point 1 (11M20); trivial zeros (11M26)
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
+11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -386,6 +387,9 @@ stem	primary	secondary	note
 28-measure-and-integration/21-regular-measures	28C15	28A05 46E30	Borel sets (28A05); integrable functions and semicontinuous functions (46E30)
 28-measure-and-integration/22-riesz-markov-kakutani	28C05	46E27 28C15	spaces of measures as dual spaces (46E27); regular measures (28C15)
 28-measure-and-integration/23-haar-measure	28C10	22C05 43A05	compact groups (22C05); measures on groups (43A05)
+28-measure-and-integration/33-measurable-groups	28C10	28A35 43A05	products of measures (28A35); measures on groups (43A05)
+28-measure-and-integration/34-modular-function-and-lattices	28C10	22D05 22E40 43A05	the modular function of a locally compact group (22D05); lattices (22E40); measures on homogeneous spaces (43A05)
+28-measure-and-integration/32-measurable-fundamental-domains	28D15	28C10 22F10 37A15	invariant measures (28C10); actions of groups that preserve a measure (22F10, 37A15)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
@@ -462,6 +466,7 @@ stem	primary	secondary	note
 41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
+43-abstract-harmonic-analysis/02-convolution-of-measures	43A10	28C10 43A05 60B15	invariant measures (28C10); measures on groups (43A05); products of independent random elements of a group (60B15)
 44-integral-transforms/01-laplace-transform	44A10	44A35 26A48	convolution as an integral transform (44A35); monotone functions, generalisations (26A48)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces

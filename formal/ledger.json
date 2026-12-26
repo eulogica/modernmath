@@ -2349,6 +2349,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.isAddFundamentalDomain_of_ae_ball",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AddCircle.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "ex:rotations-of-finite-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.isAddQuotientCoveringMap_coe",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/AddCircle.lean",
@@ -2551,6 +2564,19 @@
   "line": 386,
   "labels": [
    "thm:circle-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.volume_of_add_preimage_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AddCircle.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "ex:rotations-of-finite-order"
   ],
   "sha256": null,
   "group": 2,
@@ -33510,6 +33536,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.addHaar_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Measure.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:boundaries-of-convex-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.condExp_mem",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
@@ -33647,6 +33686,19 @@
   "line": 543,
   "labels": [
    "thm:mean-value-inequality-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.nullMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Measure.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:boundaries-of-convex-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -71013,7 +71065,86 @@
   "kind": "structure",
   "line": 91,
   "labels": [
+   "def:folner-sequence-invariant-measure",
    "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.amenable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.mean",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.mean_smul_eq_mean",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.mean_union_eq_add_of_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.mean_univ_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner.univ_of_isFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:folner-sequences-invariant-means"
   ],
   "sha256": null,
   "group": 2,
@@ -71066,6 +71197,19 @@
   "line": 463,
   "labels": [
    "prop:invertible-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFundamentalDomain.QuotientMeasureEqMeasurePreimage_smulHaarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "prop:haar-measure-of-quotient-by-discrete-subgroup"
   ],
   "sha256": null,
   "group": 2,
@@ -93073,6 +93217,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableInv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+  "kind": "class",
+  "line": 324,
+  "labels": [
+   "def:measurable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableMul₂",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+  "kind": "class",
+  "line": 87,
+  "labels": [
+   "def:measurable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSet.analyticSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -93172,6 +93342,19 @@
   "line": 955,
   "labels": [
    "prop:monotone-image-borel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.inv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:rules-for-measurable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -94738,7 +94921,8 @@
   "line": 69,
   "labels": [
    "def:hyperbolic-fundamental-domain",
-   "def:kleinian-fundamental-domain"
+   "def:kleinian-fundamental-domain",
+   "def:measurable-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -94758,6 +94942,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.IsFundamentalDomain.essSup_measure_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.exists_ne_one_smul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "prop:packing-and-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.fundamentalInterior",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.integrableOn_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.integral_eq_tsum''",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 382,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.lintegral_eq_tsum''",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 238,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.IsFundamentalDomain.measure_eq",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
@@ -94765,7 +95027,216 @@
   "line": 317,
   "labels": [
    "prop:coarea",
-   "prop:kleinian-covolume-independence"
+   "prop:kleinian-covolume-independence",
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_eq_card_smul_of_smul_ae_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_fundamentalInterior",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 585,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_le_of_pairwise_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "prop:packing-and-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_set_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_zero_of_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:integrals-over-translates-of-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.mk''",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.mk_of_measure_univ_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.preimage_of_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:fundamental-domain-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.quotientMeasure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 630,
+  "labels": [
+   "thm:measure-on-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.setIntegral_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.setLIntegral_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:integrals-of-invariant-functions-over-fundamental-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:fundamental-domain-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -95811,7 +96282,8 @@
   "kind": "class",
   "line": 77,
   "labels": [
-   "def:haar-measure"
+   "def:haar-measure",
+   "def:measurable-group"
   ],
   "sha256": null,
   "group": 2,
@@ -95824,7 +96296,8 @@
   "kind": "class",
   "line": 88,
   "labels": [
-   "def:haar-measure"
+   "def:haar-measure",
+   "def:measurable-group"
   ],
   "sha256": null,
   "group": 2,
@@ -96210,6 +96683,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.add_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.ae_ae_of_ae_prod",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -96465,6 +96951,45 @@
   "line": 342,
   "labels": [
    "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.dirac_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.dirac_mconv_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.dirac_one_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -96955,6 +97480,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.inv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "def",
+  "line": 310,
+  "labels": [
+   "def:measurable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.inv.instIsMulRightInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "instance",
+  "line": 383,
+  "labels": [
+   "prop:rules-for-measurable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.inv_rnDeriv",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
@@ -97193,6 +97744,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.lintegral_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:integrals-for-convolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Map.lean",
@@ -97310,6 +97874,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.map_mconv_monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.map_prod_map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -97323,6 +97900,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.map_right_mul_eq_modularCharacterFun_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.map_sum",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AEMeasurable.lean",
@@ -97330,6 +97920,123 @@
   "line": 574,
   "labels": [
    "prop:sums-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:convolution-absolutely-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_dirac_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_smul_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_smul_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 780,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -97427,6 +98134,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.measurePreserving_homeomorphUnitSphereProd",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:integration-in-polar-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.measure_compl_support",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
@@ -97499,6 +98219,58 @@
   "line": 464,
   "labels": [
    "def:hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.modularCharacterFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.modularCharacterFun_eq_haarScalarFactor",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.modularCharacterFun_map_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.modularCharacterFun_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "thm:modular-function"
   ],
   "sha256": null,
   "group": 2,
@@ -97655,6 +98427,19 @@
   "line": 290,
   "labels": [
    "thm:finite-products-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.probabilitymeasure_of_probabilitymeasures_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "instance",
+  "line": 163,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -98078,6 +98863,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.sfinite_mconv_of_sfinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Convolution.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.sigmaFiniteSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
@@ -98255,6 +99053,45 @@
   "line": 119,
   "labels": [
    "prop:difference-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.toSphere",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:surface-measure-of-unit-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.toSphere_apply'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "def:surface-measure-of-unit-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.toSphere_apply_univ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:integration-in-polar-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -98570,6 +99407,19 @@
   "line": 199,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.NullMeasurableSet.smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -98953,6 +99803,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.QuotientMeasureEqMeasurePreimage.haarMeasure_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:haar-measure-of-quotient-by-discrete-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuotientMeasureEqMeasurePreimage.sigmaFiniteQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 831,
+  "labels": [
+   "thm:measure-on-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuotientMeasureEqMeasurePreimage.smulInvariantMeasure_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "thm:invariant-measure-on-quotient-by-discrete-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuotientMeasureEqMeasurePreimage.unique",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 769,
+  "labels": [
+   "thm:measure-on-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.SFinite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
@@ -98960,6 +99862,19 @@
   "line": 33,
   "labels": [
    "def:s-finite-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SMulInvariantMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Defs.lean",
+  "kind": "class",
+  "line": 59,
+  "labels": [
+   "def:measure-invariant-under-action"
   ],
   "sha256": null,
   "group": 2,
@@ -99590,6 +100505,19 @@
   "line": 359,
   "labels": [
    "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Subgroup.index_mul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "lemma",
+  "line": 290,
+  "labels": [
+   "prop:rules-for-measurable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -101669,6 +102597,7 @@
   "kind": "def",
   "line": 678,
   "labels": [
+   "def:covolume-of-action",
    "def:kleinian-covolume",
    "prop:coarea"
   ],
@@ -102068,6 +102997,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_le_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:minkowski-convex-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:minkowski-convex-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_null_pairwise_disjoint_sdiff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AEDisjoint.lean",
@@ -102075,6 +103030,19 @@
   "line": 38,
   "labels": [
    "prop:almost-disjoint-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_pair_mem_lattice_not_disjoint_vadd",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:blichfeldt"
   ],
   "sha256": null,
   "group": 2,
@@ -102270,6 +103238,19 @@
   "line": 1252,
   "labels": [
    "prop:functions-on-sigma-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.fundamentalInterior",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "def",
+  "line": 487,
+  "labels": [
+   "prop:fundamental-domain-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -102576,6 +103557,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrable_fun_norm_addHaar",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "lemma",
+  "line": 258,
+  "labels": [
+   "thm:integration-in-polar-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_iff_integrableAtFilter_cocompact",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
@@ -102596,6 +103590,19 @@
   "line": 385,
   "labels": [
    "prop:integrable-for-derived-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_mconv_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/IntegralConvolution.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:integrals-for-convolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -102930,6 +103937,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_div_left_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Integral.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:integrals-for-invariant-measures-on-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
@@ -103034,6 +104054,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_eq_zero_of_mul_left_eq_neg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Integral.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:integrals-for-invariant-measures-on-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_fintype_prod_eq_prod",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Pi.lean",
@@ -103041,6 +104074,19 @@
   "line": 109,
   "labels": [
    "cor:integrals-of-products-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_fun_norm_addHaar",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
+  "kind": "lemma",
+  "line": 299,
+  "labels": [
+   "thm:integration-in-polar-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -103138,6 +104184,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_mconv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/IntegralConvolution.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:integrals-for-convolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_mono_ae",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -103158,6 +104217,19 @@
   "line": 691,
   "labels": [
    "prop:integrals-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_mul_left_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Integral.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:integrals-for-invariant-measures-on-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -103265,6 +104337,19 @@
   "labels": [
    "prop:rules-for-integrable-functions",
    "thm:bochner-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_smul_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Integral.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -103460,6 +104545,32 @@
   "line": 405,
   "labels": [
    "prop:locally-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isLocallyFiniteMeasure_of_smulInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:invariant-measures-of-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isMulLeftInvariant_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:rules-for-measurable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -103973,6 +105084,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.lintegral_div_left_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/LIntegral.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:integrals-for-invariant-measures-on-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.lintegral_eq_lintegral_meas_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Layercake.lean",
@@ -104156,6 +105280,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.lintegral_lintegral_mul_inv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:shear-maps-on-products-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.lintegral_lintegral_swap",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -104215,6 +105352,19 @@
   "line": 219,
   "labels": [
    "prop:integral-of-nonnegative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.lintegral_mul_left_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/LIntegral.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:integrals-for-invariant-measures-on-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -104442,6 +105592,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.mconv_withDensity_eq_mlconvolution",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 804,
+  "labels": [
+   "thm:convolution-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.meas_ge_le_lintegral_div",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
@@ -104560,6 +105723,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measurable_mlconvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LConvolution.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:convolution-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measurablySeparable_range_of_disjoint",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -104567,6 +105743,19 @@
   "line": 401,
   "labels": [
    "thm:lusin-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurePreserving_mul_prod_inv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:shear-maps-on-products-of-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -104619,6 +105808,32 @@
   "line": 1283,
   "labels": [
    "prop:rules-for-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurePreserving_prod_inv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:shear-maps-on-products-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurePreserving_prod_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:shear-maps-on-products-of-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -104703,6 +105918,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measure_eq_div_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:uniqueness-on-measurable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measure_eq_measure_of_levyProkhorovEDist_eq_zero_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
@@ -104768,6 +105996,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measure_inv_null",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:null-sets-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_isOpen_pos_of_smulInvariant_of_compact_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:invariant-measures-of-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measure_le_setAverage_pos",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -104795,6 +106049,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measure_map_restrict_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "lemma",
+  "line": 623,
+  "labels": [
+   "thm:measure-on-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measure_mono",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/Basic.lean",
@@ -104815,6 +106082,32 @@
   "line": 313,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_mul_measure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:uniqueness-on-measurable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_mul_right_null",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:null-sets-of-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -104907,6 +106200,45 @@
   "line": 100,
   "labels": [
    "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mlconvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LConvolution.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "thm:convolution-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mlconvolution_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LConvolution.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:convolution-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mlconvolution_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LConvolution.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:convolution-of-densities"
   ],
   "sha256": null,
   "group": 2,
@@ -105135,6 +106467,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.quasiMeasurePreserving_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "prop:null-sets-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.quasiMeasurePreserving_mul_swap",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Prod.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:null-sets-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.restrict_compl_sigmaFiniteSetWRT",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
@@ -105273,6 +106631,58 @@
   "line": 56,
   "labels": [
    "prop:s-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.smulInvariantMeasure_iterateMulAct",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.smulInvariantMeasure_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.smulInvariantMeasure_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.smul_set_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Action.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:rules-for-measures-invariant-under-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -112343,6 +113753,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.aestabilizer",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AEStabilizer.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:almost-stabiliser",
+   "prop:almost-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.aestabilizer_congr",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AEStabilizer.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:almost-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.aestabilizer_of_eventuallyEmptyOrUniv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AEStabilizer.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:almost-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulAction.block_stabilizerOrderIso",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
@@ -112638,6 +114088,19 @@
   "line": 217,
   "labels": [
    "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.stabilizer_le_aestabilizer",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/AEStabilizer.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:almost-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -133528,6 +134991,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Basic.lean",
+  "kind": "theorem",
+  "line": 1120,
+  "labels": [
+   "cor:product-of-independent-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.cdf",
   "source": "mathlib",
   "file": "Mathlib/Probability/CDF.lean",
@@ -135960,6 +137436,32 @@
   "line": 163,
   "labels": [
    "prop:quotient-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuotientGroup.integral_eq_integral_automorphize",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "lemma",
+  "line": 378,
+  "labels": [
+   "thm:invariant-measure-on-quotient-by-discrete-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuotientGroup.integral_mul_eq_integral_automorphize_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "lemma",
+  "line": 398,
+  "labels": [
+   "cor:unfolding"
   ],
   "sha256": null,
   "group": 2,
@@ -195653,6 +197155,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "measurePreserving_quotientGroup_mk_of_QuotientMeasureEqMeasurePreimage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Quotient.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:invariant-measure-on-quotient-by-discrete-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mellinInv_mellin_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/MellinInversion.lean",
@@ -210703,6 +212218,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_ne_zero_int_abs_sum_mul_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:minkowski-linear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.isAlt_toBilin'_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/BilinearForm.lean",
@@ -210873,6 +212401,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.IsFundamentalDomain.exists_measure_le_mul_encard",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/GeometryOfNumbers.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:packing-and-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.iUnion_smul_of_transversal",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:covolume-of-subgroup-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.isMulRightInvariant_of_measure_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:lattice-implies-unimodular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_le_of_subset_iUnion_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 414,
+  "labels": [
+   "prop:packing-and-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_lt_top_of_compactSpace_quotientGroup",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/FundamentalDomain/Compact.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:fundamental-domains-of-discrete-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.ae_ae_curryₗᵢ_apply",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
@@ -210971,7 +212564,21 @@
   "kind": "theorem",
   "line": 105,
   "labels": [
+   "thm:fundamental-domains-of-properly-discontinuous-actions",
    "thm:kleinian-fundamental-domain-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "ex:convolutions-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -211049,6 +212656,7 @@
   "kind": "theorem",
   "line": 472,
   "labels": [
+   "prop:covolume-of-subgroup-action",
    "thm:kleinian-covolume-index"
   ],
   "sha256": null,
@@ -215302,6 +216910,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsLattice",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+  "kind": "structure",
+  "line": 86,
+  "labels": [
+   "def:lattice-in-locally-compact-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsTorsionFreeKleinian",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
@@ -215322,6 +216943,19 @@
   "line": 123,
   "labels": [
    "prop:kleinian-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsUniformLattice",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+  "kind": "structure",
+  "line": 100,
+  "labels": [
+   "def:lattice-in-locally-compact-group"
   ],
   "sha256": null,
   "group": 2,
@@ -215479,6 +217113,19 @@
   "line": 71,
   "labels": [
    "thm:dirichlet-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.exists_isFundamentalDomain_op",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:fundamental-domains-of-discrete-subgroups"
   ],
   "sha256": null,
   "group": 2,
@@ -215771,6 +217418,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.isLattice_iff_discreteTopology_and_covolume_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:lattice-implies-unimodular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.isTorsionFreeKleinian_conjAct_smul_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
@@ -215961,6 +217621,19 @@
   "line": 233,
   "labels": [
    "prop:limit-set-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.modularCharacter_eq_one_of_compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:lattice-implies-unimodular"
   ],
   "sha256": null,
   "group": 2,
@@ -226798,6 +228471,19 @@
   "line": 129,
   "labels": [
    "thm:campanato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.exists_smul_invariant_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/CountableAction.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:almost-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -239036,6 +240722,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.continuous_modularCharacter",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.cosh_hyperbolicDist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
@@ -242258,6 +243957,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_inv_eq_integral_modularCharacter_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_laplacian_mul_ballGreenKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/GreenFunction/DistributionalLaplacian.lean",
@@ -242304,6 +244016,19 @@
   "line": 312,
   "labels": [
    "thm:fundamental-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_mul_right_eq_modularCharacter_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:modular-function"
   ],
   "sha256": null,
   "group": 2,
@@ -244346,6 +246071,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.modularCharacter_eq_one_of_discreteTopology",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:unimodular-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.modularCharacter_eq_one_of_mem_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:unimodular-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.montel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
@@ -245933,6 +247684,19 @@
   "line": 104,
   "labels": [
    "lem:riesz-potential-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.simultaneous_dirichlet",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "cor:simultaneous-approximation"
   ],
   "sha256": null,
   "group": 2,
