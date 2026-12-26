@@ -1,11 +1,11 @@
 (sec-schwartz-kernel-theorem)=
 # Tensor products and the Schwartz kernel theorem
 
-If $X$ and $Y$ are open subsets of Euclidean spaces, a distribution $k$ on $X\times Y$ defines a continuous linear operator from the test functions on $Y$ to the distributions on $X$. The Schwartz kernel theorem says that every such operator is obtained in this way from exactly one distribution $k$, which is called its kernel. No theorem of this kind holds for functions as kernels: the kernel of the identity is a distribution on the diagonal.
+If $X$ and $Y$ are open subsets of Euclidean spaces, a distribution $k$ on $X\times Y$ defines a continuous linear operator from the test functions on $Y$ to the distributions on $X$. The Schwartz kernel theorem says that every such operator is obtained in this way from exactly one distribution $k$, which is called its kernel. No theorem of this kind holds for functions as kernels: the kernel of the identity is a distribution supported on the diagonal.
 
-For example, let $\theta$ be a test function on $\mathbb{R}$. The operator $\psi\mapsto\theta*\psi$ has the kernel $\theta(x-y)$, and it maps test functions to test functions. The operator $\psi\mapsto\psi'$ has a kernel too, which one can write as $\delta'(x-y)$. In this way operators defined by integrals and differential operators are special cases of one notion.
+For example, let $\theta$ be a test function on $\mathbb{R}$. The operator $\psi\mapsto\theta*\psi$ has the kernel $\theta(x-y)$, and it maps test functions to test functions. The operator $\psi\mapsto\psi'$ has a kernel too, which one can write as $\delta'(x-y)$. In this way integral operators and differential operators are special cases of one notion.
 
-The page first shows that a distribution can be applied to functions that depend on parameters. This gives the approximation of distributions by smooth functions and the tensor product of two distributions. The proof of the kernel theorem uses the Fourier inversion theorem for test functions on $X\times Y$.
+This page first shows that a distribution can be applied to functions that depend on parameters. This gives the approximation of distributions by smooth functions and the tensor product of two distributions. The proof of the kernel theorem uses the Fourier inversion theorem for test functions on $X\times Y$.
 
 This page contains the following statements.
 

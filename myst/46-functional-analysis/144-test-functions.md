@@ -1,7 +1,7 @@
 (sec-test-functions)=
 # Test functions
 
-A test function on an open subset of $\mathbb{R}^n$ is an infinitely differentiable function with compact support. Test functions can be localised by multiplication with other test functions, and they can be differentiated without limit. The space of the test functions on $\Omega$ has a locally convex topology in which a sequence converges if its members vanish outside one compact set and all their derivatives converge uniformly. The continuous linear functionals on this space are the distributions ([](#sec-distributions)).
+A test function on an open subset $\Omega$ of $\mathbb{R}^n$ is an infinitely differentiable function with compact support. Test functions can be localised by multiplication with other test functions, and they can be differentiated arbitrarily often. The space of the test functions on $\Omega$ has a locally convex topology in which a sequence converges if its members vanish outside one compact set and all their derivatives converge uniformly. The continuous linear functionals on this space are the distributions ([](#sec-distributions)).
 
 The uniform convergence of all derivatives is not enough. Let $\theta\ne0$ be a test function on $\mathbb{R}$. The functions $x\mapsto\theta(x-j)/j$ tend to $0$ uniformly with all their derivatives, but their supports move to infinity, and they do not converge as test functions ({prf:ref}`ex-sequences-test-functions`).
 
@@ -32,7 +32,7 @@ In such norms the supremum over the empty set is $0$. By the Leibniz rule there 
 Let $K\subseteq\mathbb{R}^n$ be compact. The space $\mathcal{D}^m_K$ is the vector space of the functions $\varphi\colon\mathbb{R}^n\to\mathbb{F}$ of class $C^m$ with $\operatorname{supp}\varphi\subseteq K$, with the topology that is defined by the norms $\|\cdot\|_{C^N}$, where $N$ runs through the integers with $0\le N\le m$. We write $\mathcal{D}_K$ for $\mathcal{D}^\infty_K$.
 :::
 
-A sequence $(\varphi_j)$ converges to $\varphi$ in $\mathcal{D}^m_K$ if and only if $\partial^\alpha\varphi_j\to\partial^\alpha\varphi$ uniformly for every multi-index $\alpha$ with $|\alpha|\le m$. For $m<\infty$ the topology of $\mathcal{D}^m_K$ is defined by the one norm $\|\cdot\|_{C^m}$.
+A sequence $(\varphi_j)$ converges to $\varphi$ in $\mathcal{D}^m_K$ if and only if $\partial^\alpha\varphi_j\to\partial^\alpha\varphi$ uniformly for every multi-index $\alpha$ with $|\alpha|\le m$. For $m<\infty$ the topology of $\mathcal{D}^m_K$ is defined by the single norm $\|\cdot\|_{C^m}$.
 
 :::{prf:proposition} Completeness
 :label: prop-functions-supported-in-compact
@@ -210,18 +210,20 @@ The right-hand side tends to $0$ uniformly in $x$, because $\partial^\alpha\varp
 
 Sobolev used spaces of functions with compact support in his paper of 1936 on the Cauchy problem.
 A sequence converges there if its members vanish outside one bounded domain and the derivatives up
-to a fixed order converge uniformly (Chapter II, §1, p. 58 of {cite}`Sobolev1936`). Schwartz took
-the functions that are infinitely differentiable, with the uniform convergence of all derivatives,
-for his definition of a distribution in 1945 (pp. 59–60 of {cite}`Schwartz1945`).
+to a fixed order converge uniformly (Chapter II, §1, p. 58 of {cite}`Sobolev1936`). For his
+definition of a distribution in 1945 Schwartz took the functions that are infinitely
+differentiable, with the uniform convergence of all derivatives (pp. 59–60 of
+{cite}`Schwartz1945`).
 
 The space $\mathcal{D}(\Omega)$ is an inductive limit of a sequence of Fréchet spaces. The duality
 theory of such limits is the subject of a paper of Dieudonné and Schwartz of 1949
 {cite:p}`DieudonneSchwartz1949`, and the theory of distributions was one of its main motivations
 (pp. 398–399 of {cite}`Rudin1991`). Rudin defines the topology by the convex balanced sets of
-{prf:ref}`thm-continuity-test-functions`(3), and he explains by an example like the second one
-above why a topology defined by countably many norms does not suffice (Section 6.2 and Definition
-6.3 of {cite}`Rudin1991`). The book of Treves treats the spaces for all $m$, and it deduces their
-properties from general theorems on inductive limits (Chapters 13 to 16 of {cite}`Treves1967`).
+{prf:ref}`thm-continuity-test-functions`(3), and he explains by an example like
+{prf:ref}`ex-sequences-test-functions`(2) why a topology defined by countably many norms does not
+suffice (Section 6.2 and Definition 6.3 of {cite}`Rudin1991`). The book of Treves treats the
+spaces for all $m$, and it deduces their properties from general theorems on inductive limits
+(Chapters 13 to 16 of {cite}`Treves1967`).
 
 % formalisation-note
 

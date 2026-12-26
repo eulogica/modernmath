@@ -2,7 +2,7 @@
 
 Tempered distributions are the distributions on $\mathbb{R}^n$ that satisfy a growth condition at infinity, and the Fourier transform is defined for them. Every tempered distribution is a finite sum of derivatives of continuous functions that grow at most like a polynomial. The Fourier transform of a distribution with compact support is a smooth function, and a tempered distribution whose Fourier transform has its support in the origin is a polynomial.
 
-For example, the function $e^x$ on $\mathbb{R}$ grows too fast and does not define a tempered distribution. The function $e^x\cos(e^x)$ does, because it is the derivative of the bounded function $\sin(e^x)$.
+For example, the function $e^x$ on $\mathbb{R}$ grows too fast to define a tempered distribution. The function $e^x\cos(e^x)$ does, because it is the derivative of the bounded function $\sin(e^x)$.
 
 This page contains the following statements.
 \begin{itemize}
@@ -10,7 +10,7 @@ This page contains the following statements.
 \item Example~\ref{ex:tempered-growth}: growth of functions and tempered distributions.
 \item Theorem~\ref{thm:fourier-compact-support}: Fourier transforms of distributions with compact support.
 \item Definition~\ref{def:convolution-tempered}: the convolution of a tempered distribution with a rapidly decreasing function.
-\item Theorem~\ref{thm:convolution-tempered}: its derivatives, its growth, and its Fourier transform.
+\item Theorem~\ref{thm:convolution-tempered}: the derivatives, the growth, and the Fourier transform of this convolution.
 \item Corollary~\ref{cor:approximation-tempered}: approximation of tempered distributions by test functions.
 \item Theorem~\ref{thm:tempered-spectrum-point}: tempered distributions whose Fourier transform has its support in a point.
 \item Example~\ref{ex:tempered-harmonic}: harmonic tempered distributions.
@@ -232,7 +232,7 @@ The functions $f\,\partial^{\alpha-\beta}q$ are continuous, and they are bounded
 
 \history
 
-Schwartz introduced tempered distributions in his paper of 1947--1948 under the name \emph{distributions sphériques}, because they are the distributions on $\mathbb{R}^n$ that can be extended to a sphere of dimension $n$, which arises from $\mathbb{R}^n$ by adjoining a point \cite[pp.~10--12]{Schwartz1948}. He names the lectures of Bochner of 1932 as closely related. The paper contains the criterion of Proposition~\ref{prop:tempered-as-distributions}(3), in terms of sequences. It states without proof that every tempered distribution is a derivative of the product of a polynomial and a bounded continuous function \cite[p.~12]{Schwartz1948}, and that the Fourier transforms of the distributions with compact support are the entire functions of exponential type that are of polynomial growth on $\mathbb{R}^n$, in analogy to a theorem of Paley and Wiener \cite[pp.~18--19]{Schwartz1948}. The spectrum of a tempered distribution is defined there as the support of its Fourier transform \cite[p.~22]{Schwartz1948}. From the polynomials as the distributions with spectrum in the origin Schwartz deduces that Laplace's equation has no tempered solutions except the harmonic polynomials, and Liouville's theorem \cite[p.~23]{Schwartz1948}.
+Schwartz introduced tempered distributions in his paper of 1947--1948 under the name \emph{distributions sphériques}, because they are the distributions on $\mathbb{R}^n$ that can be extended to a sphere of dimension $n$, which arises from $\mathbb{R}^n$ by adjoining a point \cite[pp.~10--12]{Schwartz1948}. He names the lectures of Bochner of 1932 as closely related. The paper contains the criterion of Proposition~\ref{prop:tempered-as-distributions}(3), in terms of sequences. It states without proof that every tempered distribution is a derivative of the product of a polynomial and a bounded continuous function \cite[p.~12]{Schwartz1948}, and that the Fourier transforms of the distributions with compact support are the entire functions of exponential type that are of polynomial growth on $\mathbb{R}^n$, in analogy to a theorem of Paley and Wiener \cite[pp.~18--19]{Schwartz1948}. The spectrum of a tempered distribution is defined there as the support of its Fourier transform \cite[p.~22]{Schwartz1948}. From the fact that the polynomials are the distributions with spectrum in the origin, Schwartz deduces that Laplace's equation has no tempered solutions except the harmonic polynomials, and he also deduces Liouville's theorem \cite[p.~23]{Schwartz1948}.
 
 Reed and Simon prove the structure theorem by means of expansions in Hermite functions \cite[Section~V.3]{ReedSimon1980}. Treves proves it by arguments similar to those for the structure of general distributions \cite[Theorem~25.4]{Treves1967}. Rudin's book has the results on convolutions and on distributions with compact support, with the measure $(2\pi)^{-n/2}\,dx$ in place of Lebesgue measure \cite[Chapter~7]{Rudin1991}.
 

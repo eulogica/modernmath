@@ -1,7 +1,7 @@
 (sec-supports-of-distributions)=
 # Supports of distributions
 
-A distribution has no values at points, but it can be restricted to open sets, and it is determined by its restrictions to the members of an open cover. The support of a distribution is the complement of the largest open set on which it is $0$, and the singular support is the complement of the largest open set on which it is a smooth function. A distribution with compact support has finite order, and it can be applied to all smooth functions. If the support is one point, the distribution is a finite linear combination of derivatives at this point.
+A distribution has no values at points, but it can be restricted to open sets, and it is determined by its restrictions to the members of an open cover. The support of a distribution is the complement of the largest open set on which it is $0$, and the singular support is the complement of the largest open set on which it is a smooth function. A distribution with compact support has finite order, and it can be applied to all smooth functions. If the support is one point, the distribution is a finite linear combination of derivatives of the Dirac distribution at this point.
 
 For example, the function $|x|$ on $\mathbb{R}$ has the support $\mathbb{R}$ and the singular support $\{0\}$. Its second derivative is $2\delta$, and both the support and the singular support of $2\delta$ are $\{0\}$.
 
@@ -186,7 +186,7 @@ Schwartz's paper of 1945 under the name *noyau* (p. 60 of {cite}`Schwartz1945`).
 word by *support* in his next paper, because it could lead to confusion (p. 7 of
 {cite}`Schwartz1948`). That paper warns by the example $x\,\delta'=-\delta$ that a distribution
 whose support is contained in the set of the zeros of a function need not be annihilated by it,
-and it uses that the distributions with support in the origin have polynomials as Fourier
+and it uses the fact that the distributions with support in the origin have polynomials as Fourier
 transforms (pp. 22–23 of {cite}`Schwartz1948`).
 
 Rudin proves {prf:ref}`thm-distributions-supported-at-point` by the argument given here, followed

@@ -277,9 +277,9 @@ $$
 
 % history
 
-In his paper of 1936 on the Cauchy problem for hyperbolic equations Sobolev considered linear
-functionals on the functions of class $C^s$ with bounded support, for a fixed number $s$ and with
-sequential continuity. He defined their derivatives and their products with functions by means of
+In his paper of 1936 on the Cauchy problem for hyperbolic equations Sobolev considered
+sequentially continuous linear functionals on the functions of class $C^s$ with bounded support,
+for a fixed number $s$. He defined their derivatives and their products with functions by means of
 adjoint operations, and he looked for solutions of the equation in the space of these functionals
 (Chapter II, pp. 58–64 of {cite}`Sobolev1936`).
 
@@ -287,7 +287,7 @@ Schwartz defined distributions in 1945 as the functionals on the infinitely diff
 functions with compact support that satisfy condition (b) of
 {prf:ref}`thm-distribution-seminorms`(1). The paper is a survey without complete proofs. It starts
 from the measures as linear functionals on continuous functions, and it contains the derivative of
-a distribution, the formula for functions with jumps, the product with a smooth function with the
+a distribution, the formula for functions with jumps, the product with a smooth function, the
 equation $x\,\delta'=-\delta$, and the theorem that a distribution with vanishing first
 derivatives is a constant function (pp. 58–67 of {cite}`Schwartz1945`). It also proposes the
 topology of uniform convergence on the sets of test functions with supports in one compact set and
