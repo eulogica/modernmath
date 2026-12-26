@@ -259,10 +259,11 @@ Let $X$ be a compact convex set.
 \end{lemma}
 
 \begin{proof}
-\uses{thm:barycentre, thm:hahn-banach, thm:riesz-representation, cor:density-criterion}
+\uses{thm:barycentre, thm:hahn-banach, thm:riesz-representation, cor:density-criterion, thm:jordan-decomposition-signed-measure}
 By the Hahn--Banach theorem and Theorem~\ref{thm:riesz-representation}, every $\varphi\in A(X)^*$ is the restriction of a measure
 $\mu\in M(X)$ with $\|\mu\|=\|\varphi\|$. If $\varphi$ is as in (1), then $|\varphi(a)|\leq\|a\|$ for all $a$, so $|\mu|(X)\leq1=\mu(X)$ and
-$\mu\in P(X)$; the point is $r(\mu)$. In general let $\mu=\mu^+-\mu^-$ be the Jordan decomposition. If $s=\mu^+(X)>0$, then
+$\mu\in P(X)$; the point is $r(\mu)$. In general let $\mu=\mu^+-\mu^-$ be the Jordan decomposition
+(Theorem~\ref{thm:jordan-decomposition-signed-measure}). If $s=\mu^+(X)>0$, then
 $\mu^+(a)=sa(x)$ for the barycentre $x$ of $s^{-1}\mu^+$; similarly for $\mu^-$. This proves (2).
 
 (3) Let $\varphi$ be as in (2) and zero on such a subspace $L$. Then $s=t$, as $1\in L$. If $s>0$, then $a(x)=a(y)$ for all $a\in L$, so $x=y$. In both
