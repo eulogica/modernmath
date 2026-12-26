@@ -211,8 +211,7 @@ The right-hand side tends to $0$ uniformly in $x$, because $\partial^\alpha\varp
 Sobolev used spaces of functions with compact support in his paper of 1936 on the Cauchy problem.
 A sequence converges there if its members vanish outside one bounded domain and the derivatives up
 to a fixed order converge uniformly (Chapter II, §1, p. 58 of {cite}`Sobolev1936`). For his
-definition of a distribution in 1945 Schwartz took the functions that are infinitely
-differentiable, with the uniform convergence of all derivatives (pp. 59–60 of
+definition of a distribution in 1945 Schwartz took the infinitely differentiable functions with compact support. A sequence converges there if its members vanish outside one compact set and all their derivatives converge uniformly (pp. 59–60 of
 {cite}`Schwartz1945`).
 
 The space $\mathcal{D}(\Omega)$ is an inductive limit of a sequence of Fréchet spaces. The duality
@@ -220,8 +219,7 @@ theory of such limits is the subject of a paper of Dieudonné and Schwartz of 19
 {cite:p}`DieudonneSchwartz1949`, and the theory of distributions was one of its main motivations
 (pp. 398–399 of {cite}`Rudin1991`). Rudin defines the topology by the convex balanced sets of
 {prf:ref}`thm-continuity-test-functions`(3), and he explains by an example like
-{prf:ref}`ex-sequences-test-functions`(2) why a topology defined by countably many norms does not
-suffice (Section 6.2 and Definition 6.3 of {cite}`Rudin1991`). The book of Treves treats the
+{prf:ref}`ex-sequences-test-functions`(2) why the topology defined by the norms $\|\cdot\|_{C^N}$ does not suffice (Section 6.2 and Definition 6.3 of {cite}`Rudin1991`). The book of Treves treats the
 spaces for all $m$, and it deduces their properties from general theorems on inductive limits
 (Chapters 13 to 16 of {cite}`Treves1967`).
 

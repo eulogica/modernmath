@@ -165,7 +165,7 @@ Let $u\in\mathcal{S}'$ and $\xi_0\in\mathbb{R}^n$. Then $\operatorname{supp}\wid
 :::
 
 :::{prf:proof}
-For $a\in\mathbb{R}^n$ and $\varphi\in\mathcal{S}$ we have $\check\varphi(\xi)=(2\pi)^{-n/2}\int\varphi(x)\,e^{ix\cdot\xi}\,dx$, and we can differentiate under the integral sign ({prf:ref}`thm-integrals-with-parameter`). So the tempered distribution $w=\partial^\alpha\delta_{\xi_0}$ satisfies
+For $\varphi\in\mathcal{S}$ we have $\check\varphi(\xi)=(2\pi)^{-n/2}\int\varphi(x)\,e^{ix\cdot\xi}\,dx$, and we can differentiate under the integral sign ({prf:ref}`thm-integrals-with-parameter`). So the tempered distribution $w=\partial^\alpha\delta_{\xi_0}$ satisfies
 $$
 \check w(\varphi)=(-1)^{|\alpha|}\,\partial^\alpha\check\varphi(\xi_0)=(2\pi)^{-n/2}\int(-ix)^\alpha\,e^{ix\cdot\xi_0}\,\varphi(x)\,dx .
 $$
