@@ -75,6 +75,10 @@ stem	primary	secondary	note
 03-mathematical-logic/72-boolean-values-formulas	03E40	03E47 06E10	Boolean values of formulas of set theory; 03E47 for the absoluteness of bounded formulas
 03-mathematical-logic/73-boolean-valued-quotients	03E40	03C20 06E10	quotients of Boolean-valued structures by filters; 03C20 for the analogy with ultraproducts
 03-mathematical-logic/74-boolean-valued-names-for-subsets	03E40	06E10	possible values of names, chain conditions and distributive laws
+03-mathematical-logic/75-forcing-names-valuations	03E40		names over a forcing notion and their valuations by a filter
+03-mathematical-logic/76-forcing-names-boolean-completion	03E40	06E10	translation of names into the Boolean completion, truth lemma for atomic formulas
+03-mathematical-logic/77-weakly-homogeneous-forcing	03E40	06E10	weakly homogeneous forcing notions, zero-one law for Boolean values
+03-mathematical-logic/78-forcing-notions-transitive-models	03E40	03E47 06E10	forcing notions in transitive models; 03E47 for the absoluteness of the order notions
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
@@ -171,6 +175,11 @@ stem	primary	secondary	note
 11-number-theory/21-infinite-places	11R04	11H06	the ring of integers as a lattice in a real vector space (11H06)
 11-number-theory/22-class-number	11R29	11R11 11H06	Minkowski's bound by convex bodies (11H06); class numbers of quadratic fields (11R11)
 11-number-theory/23-unit-theorem	11R27	11R11 11D09	units of quadratic fields (11R11) and Pell's equation (11D09)
+11-number-theory/24-dirichlet-characters	11A25	11A07 11A15 20K01	characters of the group of invertible residue classes (11A07) and of finite abelian groups (20K01); the Legendre and Jacobi symbols as characters (11A15)
+11-number-theory/25-gauss-sums	11L05	11A15 11L40 11T24	the quadratic Gauss sum (11A15); the Pólya-Vinogradov inequality (11L40); Jacobi sums (11T24)
+11-number-theory/26-dirichlet-series	11M41	11A25 30B50	Dirichlet series of multiplicative functions (11A25) as holomorphic functions (30B50)
+11-number-theory/27-riemann-zeta-dirichlet-l-functions	11M06	11M20 11M26	the continuation to the point 1 (11M20); trivial zeros (11M26)
+11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -191,12 +200,22 @@ stem	primary	secondary	note
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
+14-algebraic-geometry/02-weierstrass-equations	14H52	11G05 14H20	singular points of cubic curves (14H20); elliptic curves over the rational numbers (11G05)
+14-algebraic-geometry/03-j-invariant	14H52	11G05 14H37	automorphisms of elliptic curves (14H37); quadratic twists (11G05)
+14-algebraic-geometry/04-group-law	14H52	11G05 11G07 14C22	the class group of the coordinate ring (14C22); examples over the rational numbers (11G05) and finite fields (11G07)
+14-algebraic-geometry/05-division-polynomials	14H52	11B83 11G05	the sequences of the values of the division polynomials (11B83)
+14-algebraic-geometry/06-torsion-points	14H52	11G05 11G07	points of finite order over the rational numbers (11G05) and over finite fields (11G07)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
 15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
+15-linear-algebra/07-tensor-products-of-modules	15A69	13C05 16D10	modules over commutative rings (13C05); direct sums and bases (16D10)
+15-linear-algebra/08-tensor-products-of-algebras	15A69	16S10 13B02	algebras given by universal properties (16S10); extension of scalars (13B02)
+15-linear-algebra/09-tensor-and-symmetric-algebras	15A78	15A69 16S10	tensor powers (15A69); free algebras (16S10)
+15-linear-algebra/10-exterior-algebra	15A75	15A15 15A69	determinants and minors (15A15); alternating maps (15A69)
+15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
@@ -359,6 +378,7 @@ stem	primary	secondary	note
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
 31-potential-theory/04-perron-method	31B20	31B05 31B25 35J25	the Dirichlet problem for the Laplace equation (35J25); subharmonic functions (31B05); regular boundary points (31B25)
+32-several-complex-variables/01-holomorphic-functions-several-variables	32A10	32A05 32A26 32D15 32D20	power series (32A05); integral representations (32A26); continuation of holomorphic functions (32D15); removable singularities (32D20)
 33-special-functions/01-gamma-function	33B15		the gamma function
 33-special-functions/02-beta-function	33B15		the beta function
 34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
@@ -412,8 +432,10 @@ stem	primary	secondary	note
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
+41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
+44-integral-transforms/01-laplace-transform	44A10	44A35 26A48	convolution as an integral transform (44A35); monotone functions, generalisations (26A48)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
@@ -573,10 +595,17 @@ stem	primary	secondary	note
 51-geometry/10-hyperbolic-polygons	51M10	52A55 51M25	convexity in hyperbolic geometry (52A55); area of polygons (51M25)
 51-geometry/11-dirichlet-domains	51M10	20H10 30F35	Fuchsian groups (20H10, 30F35)
 51-geometry/12-side-pairings	51M10	20H10 52C20 30F35	presentations of Fuchsian groups and triangle groups (20H10, 30F35); tilings of the hyperbolic plane (52C20)
+51-geometry/13-euclidean-affine-spaces	51M05	51N20 51N10 51F25	Cartesian coordinates (51N20); affine combinations and barycentric coordinates (51N10); isometries (51F25)
+51-geometry/14-euclidean-triangles	51M04	51M05 15A63	angles in inner product spaces of any dimension (51M05, 15A63)
+51-geometry/15-euclidean-spheres	51M04	51M05 51N20	spheres in any dimension (51M05); circles in coordinates (51N20)
+51-geometry/16-triangle-centres	51M04	51M20 51M05	simplices, their circumscribed sphere, centroid and Monge point (51M20, 51M05)
+51-geometry/17-inversion-ptolemy	51M04	51B10 51M16 26B05	inversions (51B10); Ptolemy's inequality (51M16); the derivative of an inversion (26B05)
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
+53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
+53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -704,6 +733,8 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)
 57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
+57-manifolds-and-cell-complexes/07-hyperbolic-manifolds	57N16	53C20 22E40 57M10 30F40	curvature and completeness (53C20); discrete groups of isometries (22E40); universal coverings (57M10); Kleinian groups (30F40)
+57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K30 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K30); fundamental groups (20F34)
 58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
 58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)

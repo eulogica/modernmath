@@ -1,0 +1,163 @@
+# Formalisations of statements of the area Several complex variables and analytic spaces (32-XX)
+# (see formal/README.md).
+
+# 01-holomorphic-functions-several-variables
+def:holomorphic-several-variables:
+  - decl: [DifferentiableOn]
+    match: definition
+    note: >-
+      DifferentiableOn ℂ f s, for maps between normed spaces over ℂ. For an open set s it says
+      that f is complex differentiable at every point of s.
+    checked: 2026-12-26
+
+prop:holomorphic-several-variables-rules:
+  - decl: [differentiableOn_pi, DifferentiableOn.comp, fderiv_comp, DifferentiableOn.add, DifferentiableOn.mul]
+    match: partial
+    note: >-
+      The first declaration is (1). The next two are (3), for maps between normed spaces, and
+      the last two are the statements of (4) on f + g and fg. The statement (2), the function
+      1/f, and the polynomials are not among these declarations.
+    checked: 2026-12-26
+
+thm:cauchy-formula-polydisc:
+  - decl: [ContinuousOn.torusIntegral_prod_sub_inv_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions with values in a complex Banach space. The integral is Mathlib's integral
+      over a torus. The declaration assumes that f is holomorphic in the i-th variable at
+      every point of the closed polydisc whose i-th coordinate is in the open disc, not only
+      at the points of P. The statement on the order of the integrations is not part of it.
+    checked: 2026-12-26
+
+thm:power-series-polydisc:
+  - decl: [DifferentiableOn.hasSum_mvTaylorCoeff, DifferentiableOn.mvTaylorCoeff_eq_torusIntegral, DifferentiableOn.norm_mvTaylorCoeff_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For a complex differentiable function on an open polydisc with equal radii, which is a
+      ball for the maximum norm, with values in a complex Banach space. The declarations are
+      the power series, the formula for its coefficients by an integral over a smaller torus,
+      and the bound for the coefficients, which assumes that |f| ≤ M on the whole polydisc.
+      The relation of the coefficients to the partial derivatives of f is not part of these
+      declarations.
+    checked: 2026-12-26
+
+thm:osgood-lemma:
+  - decl: [TauCeti.analyticOnNhd_iff_continuousOn_and_differentiableAt_update, TauCeti.analyticOnNhd_iff_differentiableOn_of_finiteDimensional]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions with values in a complex Banach space. The first declaration is the
+      equivalence of (b) and (c), and the second the equivalence of (a) and (c). The
+      Cauchy–Riemann equations of (d) are not among these declarations.
+    checked: 2026-12-26
+
+thm:cauchy-inequalities-polydisc:
+  - decl: [DifferentiableOn.hasSum_mvTaylorCoeff, DifferentiableOn.norm_mvTaylorCoeff_le, TauCeti.differentiable_partialDeriv, TauCeti.partialDeriv_comm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (2) and (3) for polydiscs with equal radii, in terms of
+      the coefficients of the power series of f, whose relation to the partial derivatives is
+      not part of the declarations. The last two are the statements of (1) for functions that
+      are holomorphic on the whole space.
+    checked: 2026-12-26
+
+thm:limits-holomorphic-several-variables:
+  - decl: [TendstoLocallyUniformlyOn.differentiableOn_of_locallyCompactSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The limit is holomorphic, for functions on an open subset of a locally compact complex
+      normed space with values in a complex Banach space. On open subsets of ℂⁿ locally
+      uniform convergence is uniform convergence on compact sets. The convergence of the
+      derivatives is not part of the declaration.
+    checked: 2026-12-26
+
+thm:montel-several-variables:
+  - decl: [TauCeti.montel]
+    source: tauceti
+    match: general
+    note: >-
+      For maps between complex normed spaces whose closed balls are compact. The sequence is
+      assumed to be bounded on every compact subset, uniformly in k, as on the page. The
+      convergence is locally uniform, which on open subsets of ℂⁿ is uniform convergence on
+      the compact subsets.
+    checked: 2026-12-26
+
+thm:identity-theorem-several-variables:
+  - decl: [AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq]
+    match: partial
+    note: >-
+      For analytic maps between normed spaces on a preconnected set. This is the implication
+      from (b) to (a), and the last statement. The condition (c) on the derivatives is not
+      part of the declaration.
+    checked: 2026-12-26
+
+thm:maximum-modulus-several-variables:
+  - decl: [Complex.eventually_eq_of_isLocalMax_norm, Complex.eqOn_of_isPreconnected_of_isMaxOn_norm, Complex.exists_mem_frontier_isMaxOn_norm]
+    match: partial
+    note: >-
+      For maps between complex normed spaces; the target of the first two is strictly convex,
+      and the space of the last one has finite dimension. The first declaration says that f is
+      constant near a local maximum of |f|, and the second is (1) when |f(c)| is the maximum
+      on Ω. That a local maximum suffices follows from the first one with the identity
+      theorem. The third declaration is (2).
+    checked: 2026-12-26
+
+cor:open-mapping-liouville-several-variables:
+  - decl: [AnalyticOnNhd.is_constant_or_isOpen, Differentiable.apply_eq_apply_of_bounded]
+    match: general
+    note: >-
+      The first declaration is (1), for analytic functions on a preconnected subset of a
+      complex normed space. The second is (2), for maps between complex normed spaces.
+    checked: 2026-12-26
+
+thm:hartogs-extension:
+  - decl: [TauCeti.exists_analyticOnNhd_prod_ball_eqOn_sdiff_prod_closedBall]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which Ω is the product of an open ball in a complex normed space V ≠ 0 of
+      finite dimension and an open disc in ℂ, and K is the product of a smaller closed ball
+      and a smaller closed disc with the same centres. The functions have values in a complex
+      Banach space. The uniqueness is not part of the declaration.
+    checked: 2026-12-26
+
+cor:isolated-singularities-several-variables:
+  - decl: [TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton, TauCeti.frequently_nhdsNE_eq_zero_of_analyticAt]
+    source: tauceti
+    match: general
+    note: >-
+      For complex normed spaces of finite dimension at least 2; in (1) the functions have
+      values in a complex Banach space. The two declarations are (1) and (2).
+    checked: 2026-12-26
+
+thm:riemann-extension-several-variables:
+  - decl: [TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which A is the set of the common zeros of a family of holomorphic functions
+      on Ω, for functions with values in a complex Banach space. A thin set on the page is
+      contained near every point in the zeros of one holomorphic function. The uniqueness is
+      not part of the declaration.
+    checked: 2026-12-26
+
+ex:extension-hypotheses:
+  - decl: [TauCeti.not_exists_continuousAt_and_eqOn_inv_compl_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 1 of (1): the function 1/z has no extension to ℂ that is continuous at 0.
+    checked: 2026-12-26
+
+thm:cartan-uniqueness:
+  - decl: [AnalyticOnNhd.eqOn_id_of_fderiv_eq_id]
+    source: tauceti
+    match: general
+    note: >-
+      For a bounded preconnected neighbourhood U of p in a complex normed space, and a map f
+      from U to U that is analytic at every point of U.
+    checked: 2026-12-26

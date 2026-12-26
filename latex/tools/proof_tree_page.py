@@ -80,6 +80,23 @@ def bibliography(pages):
     return out
 
 
+def by_id(soup):
+    """id -> the first element of a page that has it. (soup.find(id=...) reads the page from its
+    beginning, and the pages have thousands of labels.)"""
+    found = {}
+    for el in soup.find_all(id=True):
+        found.setdefault(el["id"], el)
+    return found
+
+
+def main_results(items, uses_stmt, uses_proof):
+    """The labels of the main results: the theorems that no result and no definition uses."""
+    used = {u for v, it in items.items()
+            if it["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
+            for u in [*uses_stmt.get(v, ()), *uses_proof.get(v, ())] if u != v}
+    return [label for label, it in items.items() if it["kind"] == "Theorem" and label not in used]
+
+
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
           trees=None, legend="", labels=None, formal_of=None, status_of=None, too_large=None, quoted=()):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
@@ -96,13 +113,12 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
     order = sorted(keep, key=lambda l: (locs.get(l, ("~", 0)), l))
     ids = set(keep)
-    edges, users = [], {}
+    edges = []
     for v in keep:
         for via, src in (("statement", uses_stmt), ("proof", uses_proof)):
             for u in src.get(v, []):
                 if u in ids and u != v:
                     edges.append(dict(s=u, t=v, via=via, basis="declared", ev="", decl=True))
-                    users.setdefault(u, set()).add(v)
     ext = {}
     for v in keep:
         for key, loc in cites.get(v, []):
@@ -121,17 +137,18 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
                                      f"{html.escape(bib_text.get(key, key))}</p>", proof="")
             edges.append(dict(s=nid, t=v, via="proof", basis="cite", ev="", decl=False))
     nodes = []
+    elements = {name: by_id(soup) for name, soup in pages.items()}
     for i, label in enumerate(order):
         it = items[label]
-        page = pages[it["page"]]
-        el = page.find(id=label)
+        on_page = elements[it["page"]]
+        el = on_page.get(label)
         content = el.find("div", class_=lambda c: c and c.endswith("_thmcontent")) if el else None
         proof_html, proved = "", False
         for a in (el.select(".thm_header_hidden_extras a[href]") if el else []):
             if a.find("svg") is None and "icon-cogs" not in str(a):
                 continue
             pid = a["href"].split("#", 1)[-1]
-            p = pages.get(a["href"].split("#")[0], page).find(id=pid)
+            p = elements.get(a["href"].split("#")[0], on_page).get(pid)
             body = p.find("div", class_="proof_content") if p else None
             if body:
                 proof_html, proved = clean(body, ids)[:20000], True
@@ -154,11 +171,9 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html,
             **({"lean": dict(s=lean[0], p=lean[1])} if lean else {}),
             **({"st": status_of(label)} if status_of and status_of(label) else {})))
-    # Main results: theorems that nothing else uses.
+    mains = set(main_results(items, uses_stmt, uses_proof))
     for n in nodes:
-        if n["kind"] == "theorem" and not any(items[u]["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
-                                             for u in users.get(n["id"], ())):
-            n["main"] = True
+        n["main"] = n["id"] in mains
     nodes += list(ext.values())
     data = dict(title="Proof tree of the encyclopaedia", nodes=nodes, edges=edges)
     out_file = Path(out_file)

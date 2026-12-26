@@ -1,12 +1,12 @@
 ---
-description: "Differential geometry, the area 53-XX of MSC2020 in ModernMath: Riemannian metrics, their distances, connections, curvature, and volumes."
+description: "Differential geometry, the area 53-XX of MSC2020 in ModernMath: Riemannian metrics and Riemannian manifolds, their distances, connections, curvature, and volumes, and hyperbolic metrics on closed surfaces."
 ---
 
 (sec-about-differential-geometry)=
 # Differential geometry
 
 This area of [ModernMath](#sec-modernmath) is the area 53-XX of MSC2020, the
-Mathematics Subject Classification. It holds one page, which treats Riemannian metrics on open subsets of Euclidean space with their distances, their
+Mathematics Subject Classification. Its pages treat Riemannian metrics on open subsets of Euclidean space and on manifolds, with their distances, their
 Levi-Civita connections, their curvature, and their volumes. Permanent tags assigned in this area begin
 with ZA.
 
@@ -19,8 +19,13 @@ with its sub-areas and subjects.
 and a distance, it has exactly one Levi-Civita connection, and this connection gives the curvature tensor and the sectional, Ricci, and scalar
 curvatures. All of these are preserved by Riemannian isometries.
 
+*53Cxx Global differential geometry* begins with [Riemannian manifolds](#sec-riemannian-manifolds), their local isometries, and their coverings.
+A local isometry from a complete manifold is a covering map. The next page treats [conformal metrics on closed
+surfaces](#sec-conformal-hyperbolic-metrics): a conformal class with negative total curvature contains exactly one metric of curvature $-1$.
+
 The first application is in the area Geometry: hyperbolic space is the upper half-space with a
-[conformal metric of constant sectional curvature $-1$](#sec-hyperbolic-space-riemannian). Riemannian metrics on
+[conformal metric of constant sectional curvature $-1$](#sec-hyperbolic-space-riemannian). [Hyperbolic manifolds](#sec-hyperbolic-manifolds) are in the
+area Manifolds and cell complexes. Riemannian metrics on
 [vector bundles](#sec-vector-bundle-constructions) are in the area Algebraic topology.
 
 **Conventions.** Smooth means infinitely differentiable, and Riemannian metrics are smooth. The curvature tensor is
@@ -38,7 +43,7 @@ $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$, and the signs are
 Riemann introduced the metrics that carry his name, and their curvature, in a lecture of 1854, which appeared in 1868
 (Part II of {cite}`Riemann1868`). According to Petersen, Lipschitz, Killing, and Christoffel then introduced the connection in various ways as a step in the
 computation of the curvature, and Levi-Civita, Ricci, Bianchi, and others studied Riemannian metrics systematically by means of tensor analysis
-(Chapter 2, p. 41 of {cite}`Petersen2016`). The page of this area gives the details.
+(Chapter 2, p. 41 of {cite}`Petersen2016`). Each page gives its own history.
 
 % formalisation-note
 

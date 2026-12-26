@@ -602,3 +602,150 @@ def:closed-hyperbolic-manifold:
       Hyperbolic space in the hyperboloid model as a retract of the cone of the vectors of negative
       square in the future half, for a real inner product space in place of the Euclidean space.
     checked: 2026-12-25
+
+# Hyperbolic manifolds (issue 420).
+
+def:hyperbolic-manifold:
+  - decl: [TauCeti.HyperbolicMetric, TauCeti.IsHyperbolic, TauCeti.isHyperbolic_iff, TauCeti.HyperbolicMetric.hasConstantSectionalCurvature]
+    source: tauceti
+    match: definition
+    note: >-
+      A hyperbolic metric is a smooth Riemannian metric that is complete and whose
+      curvature tensor is that of constant curvature −1. By the last theorem its
+      sectional curvature is −1. IsHyperbolic says that a manifold has such a
+      metric. The manifold is assumed to be preconnected, so it is connected or
+      empty. It may have a boundary, and every dimension is allowed.
+    checked: 2026-12-25
+
+prop:hyperboloid-model:
+  - decl: [TauCeti.hyperboloid, TauCeti.Hyperboloid.tangent, TauCeti.Hyperboloid.mem_tangent, TauCeti.Hyperboloid.lorentzForm_self_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The hyperboloid in ℝ × E, for a real inner product space E, and its tangent
+      spaces. The last theorem is item (1). The isometry with the upper half-space
+      in item (2) is not among these declarations.
+    checked: 2026-12-25
+
+prop:hyperbolic-isometry-group:
+  - decl: Subgroup.properlyDiscontinuousSMul_iff_discreteTopology
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of item (3), for every proper action of a topological group
+      on a locally compact space. The second sentence is not part of it.
+    checked: 2026-12-25
+  - decl: [TauCeti.UpperHalfSpace.pslToIsom, TauCeti.UpperHalfSpace.pslToIsom_injective]
+    source: tauceti
+    match: related
+    note: >-
+      The injective homomorphism from PSL(2, ℂ) into the isometry group of
+      hyperbolic space of dimension three.
+    checked: 2026-12-25
+
+thm:hyperbolic-developing-map:
+  - decl: [TauCeti.Manifold.cartanHadamard_isCoveringMap, TauCeti.Manifold.cartanHadamard_surjective, TauCeti.Manifold.cartanHadamardDiffeomorph]
+    source: tauceti
+    match: related
+    note: >-
+      The Cartan–Hadamard theorem: on a complete manifold of nonpositive sectional
+      curvature the exponential map at a point is a covering map, and it is a
+      diffeomorphism if the manifold is simply connected. That for constant
+      curvature −1 the covering space is isometric to hyperbolic space is not among
+      these declarations.
+    checked: 2026-12-25
+
+thm:hyperbolic-manifold-quotient:
+  - decl: [TauCeti.HasGeometricStructure, TauCeti.hasGeometricStructure_quotient, TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap, TauCeti.HasGeometricStructure.exists_isHyperbolic, Bundle.ContMDiffRiemannianMetric.isLocalRiemannianIsometry_quotient]
+    source: tauceti
+    match: partial
+    note: >-
+      HasGeometricStructure says that a space is homeomorphic to the space of the
+      orbits of a group of isometries of a model space that acts freely and properly
+      discontinuously. For hyperbolic space of dimension three and a compact space,
+      the fourth theorem gives a hyperbolic metric, which is part of item (1). The
+      last theorem is the metric on the space of the orbits for every Riemannian
+      manifold. Items (2), (3), and (4) are not among these declarations.
+    checked: 2026-12-25
+
+prop:hyperbolic-torsion-free:
+  - decl: [TauCeti.UpperHalfSpace.exists_smul_eq_self_of_isOfFinOrder, Subgroup.isTorsionFreeKleinian_iff_discreteTopology_and_isMulTorsionFree]
+    source: tauceti
+    match: partial
+    note: >-
+      Both items for the group PSL(2, ℂ), which acts on hyperbolic space of
+      dimension three.
+    checked: 2026-12-25
+
+cor:hyperbolic-manifold-homotopy:
+  - decl: TauCeti.Manifold.cartanHadamard_isAspherical
+    source: tauceti
+    match: partial
+    note: >-
+      The groups π_k(M) with k ≥ 2 are trivial, for every connected complete
+      manifold of nonpositive sectional curvature. The statements on the fundamental
+      group are not among the declarations linked here.
+    checked: 2026-12-25
+
+prop:hyperbolic-manifold-volume:
+  - decl: [TauCeti.HyperbolicMetric.HasFiniteVolume, TauCeti.HyperbolicMetric.hasFiniteVolume_of_compactSpace, TauCeti.hypVolumeOfMetric, TauCeti.hypVolumeOfMetric_eq_of_isometry]
+    source: tauceti
+    match: partial
+    note: >-
+      The second declaration is item (2). Item (1) is not among these declarations.
+      hypVolumeOfMetric is the volume of a hyperbolic metric on a compact manifold,
+      and the last theorem is item (4) for two metrics on the same compact manifold.
+    checked: 2026-12-25
+  - decl: IsQuotientCoveringMap.riemannianVolume_preimage
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) if Δ is normal in Γ and has finite index, for all Riemannian
+      manifolds.
+    checked: 2026-12-25
+
+thm:hyperbolic-homotopy-equivalences:
+  - decl: [TauCeti.MostowRigidity, TauCeti.IsMostowRigid, TauCeti.isMostowRigid_iff]
+    source: tauceti
+    match: statement
+    note: >-
+      The last sentence of the theorem for compact manifolds: any two hyperbolic
+      metrics on a compact connected manifold of dimension at least three are
+      isometric. It is stated in Lean, and not proved. Items (1) and (2) and
+      manifolds that are not compact are not part of it.
+    checked: 2026-12-25
+
+thm:weeks-manifold:
+  - decl: [TauCeti.GabaiMeyerhoffMilleyTheorem, TauCeti.IsWeeksManifold]
+    source: tauceti
+    match: statement
+    note: >-
+      The theorem is stated in Lean, and not proved. There the Weeks manifold is
+      defined by surgery on the Whitehead link. The statement says that it has a
+      hyperbolic metric, that its volume is the smallest among the compact
+      orientable hyperbolic manifolds of dimension three, and that a manifold with
+      the same volume is homeomorphic to it. The value of the volume and the last
+      sentence, with the bound 0.943, are not part of it.
+    checked: 2026-12-25
+
+def:haken-manifold:
+  - decl: [TauCeti.IsPossiblyNonorientableClosedHakenThreeManifold, TauCeti.IsClosedHakenSurfaceEmbedding, TauCeti.IsClosedIncompressibleSurfaceEmbedding, TauCeti.IsSphereBoundsBall]
+    source: tauceti
+    match: definition
+    note: >-
+      In Lean the manifold need not be orientable, and orientability is a separate
+      hypothesis. The surface is the image of an embedding that extends to an
+      embedding of S × ℝ, that is injective on the fundamental groups, and whose
+      source has an infinite fundamental group. For a two-sided surface in an
+      orientable manifold the last condition excludes exactly the sphere. The
+      condition on spheres in item (2) is IsSphereBoundsBall.
+    checked: 2026-12-25
+
+thm:virtual-haken:
+  - decl: [TauCeti.VirtualHakenConjecture, TauCeti.virtualHakenConjecture_iff, TauCeti.IsVirtuallyHaken]
+    source: tauceti
+    match: statement
+    note: >-
+      The theorem is stated in Lean, and not proved. There the covering manifold
+      need not be orientable, so the statement in Lean is formally weaker.
+    checked: 2026-12-25

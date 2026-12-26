@@ -126,7 +126,7 @@ def optional_arg(text, i):
 
 
 SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
-           "varepsilon": "ε", "epsilon": "ε", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
+           "varepsilon": "ε", "epsilon": "ε", "zeta": "ζ", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
            "sigma": "σ", "tau": "τ", "varphi": "φ", "phi": "φ", "Phi": "Φ", "ast": "*",
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",

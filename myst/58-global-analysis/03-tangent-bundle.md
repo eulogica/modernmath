@@ -117,7 +117,7 @@ Let $f\colon M\to N$ and $g\colon N\to P$ be smooth maps between smooth manifold
 (3) By (1) and (2) we have $d(f^{-1})_{f(p)}\circ df_p=\mathrm{id}$ and $df_p\circ d(f^{-1})_{f(p)}=\mathrm{id}$.
 :::
 
-:::{prf:proposition} Tangent spaces of open submanifolds, vector spaces, and products
+:::{prf:proposition} Tangent spaces of open subsets and products
 :label: prop-tangent-space-identifications
 
 1. Let $W$ be an open submanifold of a smooth manifold $M$, let $\iota\colon W\to M$ be the inclusion, and let $p\in W$. Then $d\iota_p\colon T_pW\to T_pM$ is bijective. We identify $T_pW$ with $T_pM$ by this map. If $f\colon M\to N$ is smooth, then $d(f|_W)_p=df_p$.

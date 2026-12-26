@@ -6451,3 +6451,337 @@ thm:no-new-subsets:
       The value of the inclusion is written out as an infimum, and only the inequality that is
       not immediate is stated. The second declaration is the case of countable sets.
     checked: 2026-12-25
+
+def:forcing-name:
+  - decl: [TauCeti.Forcing.PName, TauCeti.Forcing.PName.Index, TauCeti.Forcing.PName.child, TauCeti.Forcing.PName.cond]
+    source: tauceti
+    match: definition
+    note: >-
+      A name is a well-founded tree: a type of indices with a name and a condition for every
+      index. So the same pair can occur several times, and names are not determined by the set
+      of their pairs. The names are formed over an arbitrary type P, and their index types
+      belong to a fixed universe. The sets V^P_α do not occur.
+    checked: 2026-12-26
+
+prop:forcing-names-induction:
+  - decl: [TauCeti.Forcing.PName.IsChild, TauCeti.Forcing.PName.isChild_iff, TauCeti.Forcing.PName.wellFounded_isChild]
+    source: tauceti
+    match: partial
+    note: >-
+      The last declaration says that the relation between a name and its immediate subnames is
+      well-founded, which is the last statement of (2). Part (3) is the induction principle of
+      the inductive type PName. Ranks and the sets V^P_α have no counterpart.
+    checked: 2026-12-26
+
+def:closed-under-subnames:
+  - decl: [TauCeti.Forcing.PName.SubnameClosed, TauCeti.Forcing.PName.subnameClosed_iff, TauCeti.Forcing.PName.subnameClosure, TauCeti.Forcing.PName.mem_subnameClosure_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      Classes of names are sets of elements of the type of names. The chain of subnames is
+      given by the reflexive and transitive closure of the relation between a name and its
+      immediate subnames.
+    checked: 2026-12-26
+
+prop:subname-closure:
+  - decl: [TauCeti.Forcing.PName.subset_subnameClosure, TauCeti.Forcing.PName.subnameClosed_subnameClosure, TauCeti.Forcing.PName.SubnameClosed.subnameClosure_subset, TauCeti.Forcing.PName.subnameClosure_eq_self_iff, TauCeti.Forcing.PName.subnameClosure_mono, TauCeti.Forcing.PName.subnameClosure_subset_iff, TauCeti.Forcing.PName.SubnameClosed.child_mem, TauCeti.Forcing.PName.SubnameClosed.mem_of_reflTransGen]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are (1), and the next two are (2). The last three are
+      variants and steps of the proofs. Part (3), on sets, has no counterpart.
+    checked: 2026-12-26
+
+def:forcing-name-valuation:
+  - decl: [TauCeti.Forcing.PName.val, TauCeti.Forcing.PName.val_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The valuation of a name is a pre-set. It is defined for every set G of conditions, as on
+      the page.
+    checked: 2026-12-26
+
+prop:forcing-name-valuations:
+  - decl: [TauCeti.Forcing.PName.mem_val_iff, TauCeti.Forcing.PName.val_child_mem_val, TauCeti.Forcing.PName.SubnameClosed.exists_mem_equiv_val_of_mem_val]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last one is (3), up to extensional
+      equivalence of pre-sets. Part (2) on ranks is not stated.
+    checked: 2026-12-26
+
+def:canonical-forcing-name:
+  - decl: [PSet.toPName, PSet.toPName_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for the pre-sets of Mathlib (PSet) in place of sets, and for a type P with a
+      distinguished element ⊤.
+    checked: 2026-12-26
+
+thm:canonical-forcing-names:
+  - decl: [PSet.toPName_val_equiv, TauCeti.Forcing.PName.subnameClosed_range_toPName]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1), up to extensional equivalence of pre-sets, and (3). Part (2)
+      is not stated.
+    checked: 2026-12-26
+
+def:generic-filter-name:
+  - decl: [TauCeti.Forcing.PName.generic, TauCeti.Forcing.PName.generic_def, TauCeti.Forcing.PName.child_generic, TauCeti.Forcing.PName.cond_generic]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined more generally for a family of conditions and a family of pre-sets that code
+      them. The name on the page is the case in which every condition is coded by itself. The
+      family of Proposition prop:generic-filter-name (1) is the general case.
+    checked: 2026-12-26
+
+prop:generic-filter-name:
+  - decl: TauCeti.Forcing.PName.mem_val_generic_iff
+    source: tauceti
+    match: same
+    note: >-
+      The declaration is (1), which contains (2).
+    checked: 2026-12-26
+
+def:image-forcing-name:
+  - decl: [TauCeti.Forcing.PName.map, TauCeti.Forcing.PName.map_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for an arbitrary map of types.
+    checked: 2026-12-26
+
+thm:image-forcing-names:
+  - decl: [TauCeti.Forcing.PName.map_id, TauCeti.Forcing.PName.map_map, TauCeti.Forcing.PName.val_map, TauCeti.Forcing.PName.val_map_image, TauCeti.Forcing.PName.map_toPName]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2), (3), and (4), in this order.
+      The statement on bijective maps in (1) follows from the first two declarations and is
+      not stated. The valuations are equal as pre-sets in (2) and up to equivalence of
+      pre-sets otherwise.
+    checked: 2026-12-26
+
+def:translated-forcing-name:
+  - decl: [TauCeti.Forcing.PName.relabel, TauCeti.Forcing.PName.relabel_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for an arbitrary map from P to a type B. As a name can occur several times in
+      Tau Ceti, the weights are the elements e(p), and no suprema are formed.
+    checked: 2026-12-26
+
+prop:translated-names-rules:
+  - decl: [TauCeti.Forcing.BName.memVal_mk, TauCeti.Forcing.PName.relabel_toPName, TauCeti.Forcing.PName.relabel_map, TauCeti.Forcing.PName.map_relabel, TauCeti.Forcing.PName.map_relabel_orderIsoOfOrderIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration, for the family that defines the translation, is the first formula
+      of (1). The second is (2) for a map that sends ⊤ to ⊤. The last one is (4) for an
+      isomorphism of preorders, and the two before it are the general rules from which it
+      follows. The value of the inclusion and part (3) are not stated.
+    checked: 2026-12-26
+
+thm:atomic-values-conditions:
+  - decl: [TauCeti.Forcing.CompletionMap.le_memVal_relabel_iff, TauCeti.Forcing.CompletionMap.le_eqVal_relabel_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1) and (2). In the second one, the strengthening q of a condition
+      below p has the property only if it is a strengthening of s. This is equivalent to the
+      clause on the page, which starts with a common strengthening of p and s.
+    checked: 2026-12-26
+
+thm:equality-recursion-conditions:
+  - decl: TauCeti.Forcing.CompletionMap.iff_le_eqVal_relabel_of_forall_iff
+    source: tauceti
+    match: same
+    note: >-
+      The clauses are written as in the declaration le_eqVal_relabel_iff. That the relations
+      do not depend on the completion is a consequence and is not stated.
+    checked: 2026-12-26
+
+def:names-from-boolean-names:
+  - decl: [TauCeti.Forcing.BName.toPNameOf, TauCeti.Forcing.BName.toPNameOf_def, TauCeti.Forcing.BName.toPName, TauCeti.Forcing.BName.toPName_eq_toPNameOf]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is defined for arbitrary families of conditions, indexed by the
+      elements of B; the property of the suprema is a hypothesis of the theorems. The third is
+      the case of all conditions p with e(p) ≤ b, for a small forcing notion.
+    checked: 2026-12-26
+
+thm:names-back-and-forth:
+  - decl: [TauCeti.Forcing.BName.eqVal_relabel_toPNameOf, TauCeti.Forcing.BName.eqVal_relabel_toPName, TauCeti.Forcing.BName.exists_eqVal_relabel_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), over a frame, and the second is the case of all conditions
+      p with e(p) ≤ b. The last one gives a name in which the conditions of the indices that
+      come from one index of x form an antichain; as a name can occur several times there,
+      this is not literally (2).
+    checked: 2026-12-26
+
+thm:valuations-names-back:
+  - decl: [TauCeti.Forcing.BName.toPNameOf_val_equiv_generatedFilter, TauCeti.Forcing.BName.toPName_val_equiv_generatedFilter, TauCeti.Forcing.BName.toPNameOf_val_equiv, TauCeti.Forcing.BName.toPName_val_equiv, TauCeti.Forcing.BName.mem_val_toPNameOf_iff, TauCeti.Forcing.BName.mem_val_toPName_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (2) and (1). In the first one, only the inequalities e(p)
+      ≤ b for the conditions of the family of b are assumed, and that the sets are dense is
+      not part of the statement. The others are the general facts for an arbitrary set of
+      conditions.
+    checked: 2026-12-26
+
+cor:translated-names-adequate:
+  - decl: TauCeti.Forcing.BName.truth_image_relabel
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame, for the translations of all names of a universe and the
+      corresponding type of names over B.
+    checked: 2026-12-26
+
+def:filter-generic-over-names:
+  - decl: [TauCeti.Forcing.BName.IsGeneric, TauCeti.Forcing.BName.IsGeneric.mono]
+    source: tauceti
+    match: definition
+    note: >-
+      The second declaration says that a filter that is generic over a class is generic over
+      every subclass.
+    checked: 2026-12-26
+
+thm:generic-filter-atomic-truth:
+  - decl: [TauCeti.Forcing.BName.isGeneric_iff, TauCeti.Forcing.BName.IsGeneric.eqVal_mem_iff_val_equiv, TauCeti.Forcing.BName.IsGeneric.memVal_mem_iff_val_mem, TauCeti.Forcing.BName.isGeneric_principal_of_isAtom, TauCeti.Forcing.BName.IsGeneric.memVal_mem_iff, TauCeti.Forcing.BName.IsGeneric.eqVal_mem_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), and the next two are the two equivalences for a generic
+      filter. The fourth is (2). The last two are the first step of the proof of (1).
+    checked: 2026-12-26
+
+prop:dense-sets-boolean-names:
+  - decl: [TauCeti.Forcing.CompletionMap.memTest, TauCeti.Forcing.CompletionMap.mem_memTest, TauCeti.Forcing.CompletionMap.eqTest, TauCeti.Forcing.CompletionMap.mem_eqTest, TauCeti.Forcing.CompletionMap.isCoinitial_memTest, TauCeti.Forcing.CompletionMap.isCoinitial_eqTest, TauCeti.Forcing.CompletionMap.isGeneric_generatedFilter]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are the two sets, the next two say that they are dense, and
+      the last one is (2). That they are lower sets is not stated.
+    checked: 2026-12-26
+
+thm:atomic-truth-lemma:
+  - decl: [TauCeti.Forcing.PName.eqVal_relabel_mem_iff, TauCeti.Forcing.PName.memVal_relabel_mem_iff, TauCeti.Forcing.PName.val_relabel_of_forall_mem_iff, TauCeti.Forcing.PName.SubnameClosed.child_mem_image_relabel]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalences in (2), and the third is the equality of
+      valuations in (3). The hypotheses are different: a filter U in B that is generic over
+      the class of the translated names, and a set G of conditions with p ∈ G if and only if
+      e(p) ∈ U. No suprema of weights are formed there. The dense sets of the page and part
+      (1) are not in Tau Ceti.
+    checked: 2026-12-26
+
+def:weakly-homogeneous-forcing:
+  - decl: [TauCeti.Forcing.IsWeaklyHomogeneous, TauCeti.Forcing.isWeaklyHomogeneous_iff]
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+thm:weak-homogeneity-completion:
+  - decl: TauCeti.Forcing.IsWeaklyHomogeneous.eq_bot_or_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the implication from weak homogeneity to the statement on fixed
+      elements. The converse is not stated.
+    checked: 2026-12-26
+
+thm:automorphisms-forcing-values:
+  - decl: [TauCeti.Forcing.PName.map_relabel_orderIsoOfOrderIso, TauCeti.Forcing.BName.truth_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem follows from these declarations, for the names and for the values of
+      formulas, but it is not stated in Tau Ceti.
+    checked: 2026-12-26
+
+thm:zero-one-law-forcing:
+  - decl: TauCeti.Forcing.IsWeaklyHomogeneous.truth_eq_bot_or_eq_top
+    source: tauceti
+    match: same
+    note: >-
+      The parameters are assumed to be equal to their images. On the page it is enough that
+      the value of the equality is 1.
+    checked: 2026-12-26
+
+cor:zero-one-law-parameters:
+  - decl: [TauCeti.Forcing.IsWeaklyHomogeneous.truth_univ_toBName_eq_bot_or_eq_top, TauCeti.Forcing.IsWeaklyHomogeneous.truth_image_relabel_eq_bot_or_eq_top]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), for canonical names of pre-sets, and (2). In the second one,
+      the hypothesis on the parameters is that the induced automorphisms of the completion fix
+      their translations.
+    checked: 2026-12-26
+
+def:forcing-notion-transitive-set:
+  - decl: [TauCeti.Forcing.CodedPreorder, TauCeti.Forcing.CodedPreorder.Cond, TauCeti.Forcing.CodedPreorder.Cond.le_def, TauCeti.Forcing.CodedPreorder.Cond.val_mem, TauCeti.Forcing.CodedPreorder.decode, TauCeti.Forcing.CodedPreorder.mem_decode]
+    source: tauceti
+    match: definition
+    note: >-
+      The structure consists of the two elements of M, with the axioms of a preorder. The
+      conditions form a type, and decode X is the set of the conditions that belong to the set
+      X. The set of conditions may be empty.
+    checked: 2026-12-26
+
+thm:absolute-order-notions:
+  - decl: [TauCeti.Forcing.CodedPreorder.realize_preorderFormula, TauCeti.Forcing.CodedPreorder.realize_denseFormula, TauCeti.Forcing.CodedPreorder.realize_lowerFormula, TauCeti.Forcing.CodedPreorder.realize_upperFormula, TauCeti.Forcing.CodedPreorder.realize_filterFormula, TauCeti.Forcing.CodedPreorder.realize_directedFormula, TauCeti.Forcing.CodedPreorder.realize_nonemptyFormula, TauCeti.Forcing.CodedPreorder.realize_antichainFormula, TauCeti.Forcing.CodedPreorder.realize_predenseFormula, TauCeti.Forcing.CodedPreorder.realize_regularFormula, TauCeti.Forcing.CodedPreorder.realize_complComplSubsetFormula, TauCeti.Forcing.CodedPreorder.realize_compatibleFormula, TauCeti.Forcing.CodedPreorder.realize_compatibleFormula_cond, TauCeti.Forcing.CodedPreorder.realize_complFormula, TauCeti.Forcing.CodedPreorder.realize_memSUnionRegularFormula, TauCeti.Forcing.CodedPreorder.realize_memSInterRegularFormula]
+    source: tauceti
+    match: partial
+    note: >-
+      Each declaration says that a formula, which is written down there, holds in M if and
+      only if the statement is true. That the formulas are Δ₀-formulas is not stated, and the
+      relation p ≤* q is not treated. The formulas for the supremum and the infimum refer to
+      the regular cuts that belong to F, so that F can be an arbitrary element of M.
+    checked: 2026-12-26
+
+def:chain-condition-transitive-set:
+  - decl: [TauCeti.Forcing.CodedPreorder.IsChainCondition, TauCeti.Forcing.CodedPreorder.isChainCondition_iff, TauCeti.Forcing.CodedPreorder.not_isChainCondition_iff]
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+prop:chain-condition-transitive-set:
+  - decl: [TauCeti.Forcing.CodedPreorder.chainConditionFormula, TauCeti.Forcing.CodedPreorder.realize_chainConditionFormula, TauCeti.Forcing.CodedPreorder.isChainCondition_of_card_lt, TauCeti.Forcing.CodedPreorder.isChainCondition_of_forall_isAntichain_mk_lt, TauCeti.Forcing.IsCCC.isChainCondition]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), the next one is (2), and the last one is (3). The
+      fourth is the case of (2) in which the bound holds for all antichains, whether or not
+      they belong to M. Part (4) is not stated.
+    checked: 2026-12-26
+
+prop:definable-sets-conditions:
+  - decl: [TauCeti.Forcing.CodedPreorder.exists_subset_decode_eq_setOf_realize, TauCeti.Forcing.CodedPreorder.isCoded_of_forall_mem_iff_realize, TauCeti.Forcing.CodedPreorder.IsCoded, TauCeti.Forcing.CodedPreorder.IsCoded.inter, TauCeti.Forcing.CodedPreorder.IsCoded.compl, TauCeti.Forcing.CodedPreorder.isCoded_Iic, TauCeti.Forcing.CodedPreorder.decodeFamily, TauCeti.Forcing.CodedPreorder.isCoded_biUnion_decodeFamily, TauCeti.Forcing.CodedPreorder.isCoded_biInter_decodeFamily]
+    source: tauceti
+    match: partial
+    note: >-
+      A set of conditions is coded if it is given by an element of M. The first two
+      declarations are (1). The next ones are (2), without the set e_P(p), whose membership is
+      contained in regularCondition_mem_internalCompletion. The set decodeFamily F consists of
+      the regular cuts that belong to F, and the last two declarations are the union and the
+      intersection of these cuts, from which (3) follows.
+    checked: 2026-12-26
+
+thm:completion-transitive-model:
+  - decl: [TauCeti.Forcing.CodedPreorder.internalCompletion, TauCeti.Forcing.CodedPreorder.mem_internalCompletion, TauCeti.Forcing.CodedPreorder.regularCondition_mem_internalCompletion, TauCeti.Forcing.CodedPreorder.sSup_decodeFamily_mem_internalCompletion, TauCeti.Forcing.CodedPreorder.sInf_decodeFamily_mem_internalCompletion, TauCeti.Forcing.CodedPreorder.isLUB_decodeFamily, TauCeti.Forcing.CodedPreorder.isGLB_decodeFamily, TauCeti.Forcing.CodedPreorder.exists_forall_mem_iff_regularFormula, TauCeti.Forcing.CodedPreorder.regularCuts, TauCeti.Forcing.CodedPreorder.mem_regularCuts, TauCeti.Forcing.CodedPreorder.internalCompletionMap, TauCeti.Forcing.CodedPreorder.coe_internalCompletionMap_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), as a Boolean subalgebra of the regular completion.
+      The third says that it contains the elements e_P(p), the next four are (2), the next
+      three are (3), and the last two are (4).
+    checked: 2026-12-26
