@@ -228,10 +228,10 @@ norms of the matrices over them. The page treats only maps that are defined on C
 
 % formalisation-note
 
-Completely bounded maps are not defined in Mathlib, where the C*-algebra of the matrices is in
-`Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean` by Frédéric Dupuis. The results of this page are in the library Tau Ceti, in files by
-the Tau Ceti contributors in the folder `TauCeti/Analysis/CStarAlgebra`: the norm and the transposition in
+Mathlib has the C*-algebra of the matrices, in the file `CStarMatrix.lean` of the folder `Mathlib/Analysis/CStarAlgebra` by
+Frédéric Dupuis. Completely bounded maps were not found in Mathlib at this commit. The results of this page are in the library Tau Ceti, in
+files by the Tau Ceti contributors in the folder `TauCeti/Analysis/CStarAlgebra`: the norm and the transposition in
 `CompletelyBounded/Basic.lean`, commutative ranges in `CompletelyBounded/Commutative.lean`, the space of the completely bounded
-maps in `CompletelyBounded/Maps.lean`, isometries and quotients in `Isometry.lean` and `Quotient.lean` of the same folder,
-Smith's lemma in `CompletelyBounded/Smith.lean`, and completely positive maps in
+maps in `CompletelyBounded/Maps.lean`, isometries and quotients in `Isometry.lean` and `Quotient.lean` of the same
+folder, Smith's lemma in `CompletelyBounded/Smith.lean`, and completely positive maps in
 `CompletelyPositiveMap/CompletelyBounded.lean`.
