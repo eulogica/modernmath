@@ -33,6 +33,7 @@ The empty set is independent, so a circuit is not empty. If a circuit is contain
 
 \begin{proposition}[Fundamental circuit]\label{prop:fundamental-circuit}
 \uses{def:matroid-circuit}
+\origin{\cite[Proposition~1.1.6]{Oxley2011} for finite matroids; \cite[Exercise~5 of Section~1.2]{Oxley2011} for its elements if the independent set is a base}
 Let $I$ be an independent set of a matroid on $E$, and let $e\in E\setminus I$ be an element such that $I\cup\{e\}$ is dependent. Then
 $I\cup\{e\}$ contains exactly one circuit $C(e,I)$. It consists of all elements $x\in I\cup\{e\}$ such that $(I\cup\{e\})\setminus\{x\}$
 is independent. In particular, $e\in C(e,I)$.
@@ -67,6 +68,7 @@ Proposition~\ref{prop:fundamental-circuit}.
 
 \begin{proposition}[Closure and circuits]\label{prop:matroid-closure-circuits}
 \uses{def:matroid-circuit, def:matroid-closure}
+\origin{\cite[Proposition~1.4.11]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$, let $X\subseteq E$, and let $e\in E\setminus X$. Then $e\in\operatorname{cl}(X)$ if and only if there is a
 circuit $C$ with $e\in C\subseteq X\cup\{e\}$. In particular, if $C$ is a circuit and $e\in C$, then
 $e\in\operatorname{cl}(C\setminus\{e\})$.
@@ -104,7 +106,7 @@ the required properties.
 
 \begin{corollary}[Elimination of one element]\label{cor:matroid-circuit-elimination}
 \uses{def:matroid-circuit}
-\origin{\cite[Theorem~3.1]{Oxley2003} for the second part}
+\origin{\cite[Theorem~3.1]{Oxley2003} for the second part; \cite[Proposition~1.4.12]{Oxley2011} for the first part, for finite matroids}
 Let $C_1$ and $C_2$ be circuits of a matroid, and let $e\in C_1\cap C_2$.
 \begin{enumerate}
 \item For every $f\in C_1\setminus C_2$ there is a circuit $C$ with $f\in C\subseteq(C_1\cup C_2)\setminus\{e\}$.
@@ -184,7 +186,7 @@ A \emph{cocircuit} of a matroid $M$ is a circuit of the dual matroid $M^*$.
 
 \begin{proposition}[Characterisations of cocircuits]\label{prop:matroid-cocircuits}
 \uses{def:matroid-cocircuit, def:matroid-spanning-set}
-\origin{\cite[Theorem~3.9]{Oxley2003} for the first part}
+\origin{\cite[Theorem~3.9]{Oxley2003} for the first part; \cite[Propositions~1.4.10 and~2.1.6]{Oxley2011} for the second part, for finite matroids}
 Let $M$ be a matroid on $E$ and let $K\subseteq E$.
 \begin{enumerate}
 \item The set $K$ is a cocircuit if and only if it is minimal among the subsets of $E$ that have a nonempty intersection with every base
@@ -223,6 +225,7 @@ which contradicts $e\in K$.
 
 \begin{proposition}[Fundamental cocircuit]\label{prop:fundamental-cocircuit}
 \uses{def:matroid-cocircuit}
+\origin{\cite[Exercise~5 of Section~1.2 and Exercise~10 of Section~2.1]{Oxley2011} for finite matroids}
 Let $B$ be a base of a matroid $M$ on $E$, and let $e\in B$. There is exactly one cocircuit $K(e,B)$ with $K(e,B)\cap B=\{e\}$. For
 $f\in E\setminus B$ the following conditions are equivalent.
 \begin{enumerate}
@@ -300,6 +303,14 @@ satisfies the first two conditions of that theorem, the statement of Theorem~\re
 property for the sets that contain no member \cite[Theorem~4.3]{BruhnEtAl2013}. In an infinite matroid circuits can be infinite. For
 example, if $k\geq1$ and $E$ is infinite, then the cocircuits of the uniform matroid of rank $k$ on $E$ are the complements of the sets
 with $k-1$ elements \cite[Introduction]{BruhnEtAl2013}.
+
+For finite matroids Oxley's book contains the uniqueness of the fundamental circuit \cite[Proposition~1.1.6]{Oxley2011}, the description
+of closures by circuits \cite[Proposition~1.4.11]{Oxley2011}, and both parts of Corollary~\ref{cor:matroid-circuit-elimination}
+\cite[Lemma~1.1.3 and Proposition~1.4.12]{Oxley2011}. The fundamental cocircuit and its relation to the fundamental circuits are the
+subject of an exercise there \cite[Exercise~10 of Section~2.1]{Oxley2011}, and another exercise determines the bases that arise when one
+element of a base is replaced \cite[Exercise~5 of Section~1.2]{Oxley2011}. The hyperplanes are defined in the book as the flats whose rank
+is one less than the rank of the matroid, and they are the maximal sets that are not spanning and the complements of the cocircuits
+\cite[Section~1.4 and Proposition~2.1.6]{Oxley2011}.
 
 % formalisation-note
 

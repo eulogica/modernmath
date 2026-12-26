@@ -130,8 +130,9 @@ Mathematical logic and foundations (Page~\ref{sec:about-mathematical-logic}) hol
 pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim--Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
-Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, on
-forcing notions, and on ordinal notations and Presburger arithmetic. Its largest group of
+Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, on partition
+relations, with the Erdős--Rado theorem, on forcing notions, their Boolean completions, and
+Boolean-valued models, and on ordinal notations and Presburger arithmetic. Its largest group of
 pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
@@ -156,10 +157,11 @@ finitely many neighbours contains an infinite path; the ends of infinite graphs;
 Hales and Jewett, and of Hall; extremal set theory; the combinatorial Nullstellensatz; and Young diagrams and tableaux. Its introduction also lists
 the folders and files of Mathlib on the subjects of the area.
 
-Order, lattices, ordered algebraic structures (Page~\ref{sec:about-order}) treats
-the Möbius function of a partially ordered set, and
-groups and rings with an order compatible with their operations: partially
-ordered, bi-ordered, and lattice-ordered groups, with H\"older's theorem on
+Order, lattices, ordered algebraic structures (Page~\ref{sec:about-order}) treats the Möbius
+function of a partially ordered set, Galois connections, and closure operators; the fixed
+points of monotone self-maps of complete lattices, with the Knaster--Tarski theorem; and groups
+and rings with an order compatible with their operations: partially ordered, bi-ordered, and
+lattice-ordered groups, with H\"older's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
@@ -178,13 +180,22 @@ groups: the Plünnecke--Ruzsa inequality, approximate groups, the additive energ
 very small doubling. Another page treats subset sums and dissociated sets, the sets whose
 subset sums are all different. From the theory of discontinuous groups the area treats the
 Bianchi groups, which are given by matrices over the ring of integers of an imaginary quadratic
-field and act on hyperbolic three-space. Its introduction also lists the folders and files of
+field and act on hyperbolic three-space. From algebraic number theory it treats number fields:
+the trace, the norm, and the discriminant of a finite extension; the ring of integers; the
+infinite places; the finiteness of the class number; and Dirichlet's unit theorem. From
+analytic number theory it treats Dirichlet characters, with Gauss sums and the
+Pólya--Vinogradov inequality; Dirichlet series, with Euler products for multiplicative
+coefficients; the Riemann zeta function and the Dirichlet $L$-functions, with their functional
+equations; and Dirichlet's theorem on prime numbers in arithmetic progressions. Its
+introduction also lists the folders and files of
 Mathlib on the subjects of the area.
 
 Field theory and polynomials (Page~\ref{sec:about-field-theory}) treats the extensions
 of a field, with splitting fields, separable extensions, and the Galois correspondence;
-finite fields; and fields with an order or a topology: ordered fields, real closed fields,
-and topological fields, with absolute values and their completions.
+finite fields; fields with an order or a topology: ordered fields, real closed fields, and
+topological fields, with absolute values and their completions; and fields with a valuation:
+valuation rings, the extensions of a valuation to larger fields, non-Archimedean absolute
+values, the $p$-adic numbers, and Henselian rings, with Hensel's lemma.
 
 Commutative algebra (Page~\ref{sec:about-commutative-algebra}) treats the prime ideals of
 commutative rings, with local rings and rings of fractions; primary decomposition; integral
@@ -192,14 +203,18 @@ extensions; Noetherian rings; Dedekind domains; and Hilbert's Nullstellensatz.
 
 Algebraic geometry (Page~\ref{sec:about-algebraic-geometry}) treats the prime spectrum of
 a commutative ring: the Zariski topology and its irreducible closed sets, the maps between
-spectra, the clopen sets and the idempotents of the ring, and the structure sheaf.
+spectra, the clopen sets and the idempotents of the ring, and the structure sheaf. It also
+treats elliptic curves over a field, which are given by Weierstrass equations: their
+$j$-invariant, the group law on their points, the division polynomials, and the points of
+finite order.
 
 Linear and multilinear algebra; matrix theory (Page~\ref{sec:about-linear-algebra}) treats
 vector spaces over a field, with linear independence, bases, the dimension, and the
 rank--nullity theorem; determinants over commutative rings; eigenvalues, with the
 characteristic polynomial and the minimal polynomial; diagonalisable and semisimple
 endomorphisms, with the Jordan--Chevalley decomposition; and bilinear and quadratic forms, with
-Sylvester's law of inertia.
+Sylvester's law of inertia. It also treats tensor products of modules and of algebras over a
+commutative ring, and tensor, symmetric, exterior, and Clifford algebras.
 
 Associative rings and algebras (Page~\ref{sec:about-associative-rings}) studies rings
 whose multiplication need not be commutative, and their modules. It develops
@@ -219,7 +234,8 @@ Nonassociative rings and algebras (Page~\ref{sec:about-nonassociative-rings}) tr
 algebras over fields and over commutative rings, with their ideals, modules, and derivations.
 It treats solvable and nilpotent Lie algebras, with Engel's theorem and Lie's theorem; the
 Killing form and semisimple Lie algebras, with Cartan's criteria; and universal enveloping
-algebras, with the Poincaré--Birkhoff--Witt theorem.
+algebras, with the Poincaré--Birkhoff--Witt theorem. It also treats root systems, with their
+Weyl groups, their bases, and their Cartan matrices.
 
 Category theory; homological algebra (Page~\ref{sec:about-category-theory}) is the
 language of morphisms, functors, and universal properties in which the other
@@ -251,7 +267,8 @@ one-sided orders on groups: the criteria for their existence, their realisation 
 the real line, Conradian orders, and spaces of orders. Further pages treat generators and
 relations, with Schreier's lemma and finitely presented groups; small cancellation;
 quasi-isometries; hyperbolic and acylindrically hyperbolic groups; Cayley graphs, with their
-word metrics; and the growth of groups. The area treats the homology and cohomology of groups,
+word metrics; the growth of groups; and Coxeter groups, with the exchange property and their
+geometric representation. The area treats the homology and cohomology of groups,
 with bounded cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the
 classification of finitely generated groups and of countable abelian groups by Borel
 reducibility.
@@ -277,8 +294,10 @@ compares real, bounded real, and circle coefficients.
 
 Real functions (Page~\ref{sec:about-real-functions}) treats the topology of the real line, with its subgroups and the
 closed subfields of the complex numbers, and the extended real numbers. For functions of one
-variable it treats derivatives, with the mean value theorem; Taylor's theorem; and convex
-functions, with Jensen's inequality and the inequalities that follow from it. For functions of
+variable it treats derivatives, with the mean value theorem; Taylor's theorem; convex
+functions, with Jensen's inequality and the inequalities that follow from it; functions of
+bounded variation, with the signed measures that they define; and absolutely continuous
+functions, with their description as indefinite integrals. For functions of
 several variables it treats the derivative of maps between normed spaces, and the inverse and
 implicit function theorems. Its introduction also lists the folders and files of Mathlib on the
 subjects of the area.
@@ -289,7 +308,16 @@ extension of a measure from a semiring of sets to the $\sigma$-algebra that the 
 generates, and the question of when this extension is unique; and Lebesgue measure on the line. It
 also treats contents, which are finitely additive, and the conditions under which they are
 countably additive; null sets and the metric space of measurable sets; images, restrictions,
-and sums of measures; and $\sigma$-finite measures and atoms.
+and sums of measures; and $\sigma$-finite measures and atoms. Further pages treat the Lebesgue
+integral, with the monotone and dominated convergence theorems; measures with a density;
+product measures, with Fubini's theorem and Lebesgue measure on Euclidean space; strongly
+measurable functions, which are the limits of simple functions with values in a metric space;
+convergence in measure, with Egorov's theorem; uniform integrability, with Vitali's convergence
+theorem; locally integrable functions; and the operators on integrable functions that are
+defined by set functions. The area also treats signed measures, with the Hahn and Jordan
+decompositions; complex measures, with their variation; the Lebesgue decomposition and the
+Radon--Nikodym theorem; measures with values in a Banach space; and integration with respect to
+such measures.
 
 Functions of a complex variable (Page~\ref{sec:about-complex-variable}) treats holomorphic
 functions, with the Cauchy--Riemann equations and power series; Cauchy's integral theorem and
@@ -307,6 +335,15 @@ Riemann surfaces is Borel bireducible with the universal countable Borel equival
 Potential theory (Page~\ref{sec:about-potential-theory}) treats harmonic functions and their
 mean value property, the Poisson integral, Newtonian potentials and Green functions, and
 Perron's method for the Dirichlet problem.
+
+Special functions (Page~\ref{sec:about-special-functions}) treats the gamma function, with its
+functional equation, its poles, the reflection and duplication formulas, and the Bohr--Mollerup
+theorem. It also treats the beta function, which is expressed in terms of the gamma function.
+
+Ordinary differential equations (Page~\ref{sec:about-ordinary-differential-equations}) treats
+the integral curves of time-dependent vector fields on Banach spaces: their existence, by the
+Picard--Lindelöf theorem, their uniqueness, and their dependence on the initial value. It also
+treats Grönwall's inequality.
 
 Partial differential equations (Page~\ref{sec:about-partial-differential-equations}) treats
 elliptic equations of second order: the Dirichlet problem for uniformly elliptic operators in
@@ -331,6 +368,15 @@ structural Ramsey theory; and the computation of universal minimal flows for
 homeomorphism groups, automorphism groups of countable structures, and groups
 from analysis and operator algebras. A last page measures topological conjugacy
 of subshifts by Borel reducibility.
+
+Difference and functional equations (Page~\ref{sec:about-difference-and-functional-equations})
+treats linear recurrence sequences, in which each term from some index on is a linear
+combination, with fixed coefficients, of a fixed number of the terms immediately before it.
+
+Sequences, series, summability (Page~\ref{sec:about-sequences-series-summability}) treats
+summable families, whose sums do not depend on any order of their members; geometric series;
+the tests of Leibniz and Dirichlet for the convergence of series; and the series of the powers
+$n^{-p}$, with Cauchy's condensation test.
 
 Harmonic analysis on Euclidean spaces (Page~\ref{sec:about-harmonic-analysis}) treats the
 Stockwell transform, a time-frequency transform on the real line, with its inversion
@@ -366,7 +412,9 @@ their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
-classification of separable operator algebras. It also treats Sobolev spaces, with the
+classification of separable operator algebras. It also treats the Lebesgue spaces $L^p(\mu)$,
+with Hölder's inequality, Minkowski's inequality, and their dense subspaces; Sobolev spaces,
+with the
 Poincar\'e inequality,
 the Rellich--Kondrachov compactness theorem, embedding and trace theorems, and spaces of
 fractional order; Hölder spaces, with Campanato's theorem; the Bochner integral; and bounded multilinear maps.
@@ -386,7 +434,11 @@ reflexive spaces and integral functionals with convex integrands, and variationa
 the first variation, Stampacchia's theorem, and the obstacle problem. Its introduction also
 lists the folders and files of Mathlib on the subjects of the area.
 
-Geometry (Page~\ref{sec:about-geometry}) treats the hyperbolic plane, with its distance,
+Geometry (Page~\ref{sec:about-geometry}) treats Euclidean geometry in any dimension: lines,
+distances, and reflections; triangles, with the laws of cosines and sines and the criteria for
+congruence and similarity; spheres and circles, with the theorem on inscribed angles; the Euler
+line and the nine-point circle of a triangle; and inversions in spheres, with Ptolemy's
+theorem. From hyperbolic geometry it treats the hyperbolic plane, with its distance,
 its isometries, its lines, its triangles, and its convex polygons, in the models of the upper
 half-plane and of the disc, and hyperbolic space of any dimension. It also treats the
 fundamental domains of Fuchsian groups: their Dirichlet domains, and Poincaré's polygon
@@ -394,9 +446,15 @@ theorem, which says when a convex polygon whose sides are paired by isometries i
 domain of the group that these isometries generate, and then gives a presentation of this
 group.
 
+Convex and discrete geometry (Page~\ref{sec:about-convex-and-discrete-geometry}) treats convex
+sets and convex hulls; the theorems of Carathéodory, Radon, and Helly; and convex functions,
+with Jensen's inequality.
+
 Differential geometry (Page~\ref{sec:about-differential-geometry}) treats Riemannian metrics
-on open subsets of Euclidean space, with their distances, their Levi-Civita connections,
-their curvature, and their volumes.
+on open subsets of Euclidean space, with their distances, their Levi-Civita connections, their
+curvature, and their volumes; Riemannian manifolds, with their local isometries and their
+coverings; and conformal metrics on closed surfaces, where a conformal class with negative
+total curvature contains exactly one metric of curvature $-1$.
 
 General topology (Page~\ref{sec:about-general-topology}) treats topological
 spaces and continuous maps, with the separation axioms, compact, paracompact, and connected
@@ -418,12 +476,26 @@ bundles; and vector bundles.
 Manifolds and cell complexes (Page~\ref{sec:about-manifolds-and-cell-complexes}) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering
 spaces, and deck transformations; orientations and fundamental classes of manifolds, with
-degrees of maps and connected sums; the simplicial volume of closed manifolds; and relative CW
-complexes.
+degrees of maps and connected sums; the simplicial volume of closed manifolds; hyperbolic
+manifolds, which are the quotients of hyperbolic space by discrete groups of isometries that
+act freely, with their volumes and, for finite volume in dimension at least three, their
+rigidity; and relative CW complexes.
+
+Global analysis, analysis on manifolds (Page~\ref{sec:about-global-analysis}) treats smooth
+manifolds, among them spheres and projective spaces; smooth maps and diffeomorphisms; the
+derivatives of smooth maps and the tangent bundle; smooth partitions of unity; immersions and
+embeddings, with the embedding of compact manifolds in Euclidean spaces; and vector fields,
+with their Lie brackets and their integral curves.
 
 Probability theory and stochastic processes (Page~\ref{sec:about-probability}) treats
 probability spaces, random variables, and independence, with the Borel--Cantelli lemma and
-Kolmogorov's zero-one law.
+Kolmogorov's zero-one law. It also treats the conditional expectation given a $\sigma$-algebra,
+with Jensen's inequality.
+
+Information and communication theory, circuits
+(Page~\ref{sec:about-information-and-communication-theory}) treats prefix-free and uniquely
+decodable codes, with Kraft's inequality and the Kraft--McMillan inequality on the lengths of
+their words. It also treats the Hamming distance.
 
 Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
@@ -433,26 +505,17 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-The other areas that have an introduction hold few pages or none so far. Their
-introductions list the folders and files of Mathlib on their subjects, by sub-area and
-subject: Several complex variables
-and analytic spaces (Page~\ref{sec:about-several-complex-variables}), Special functions
-(Page~\ref{sec:about-special-functions}), Ordinary differential equations
-(Page~\ref{sec:about-ordinary-differential-equations}), Difference and functional
-equations (Page~\ref{sec:about-difference-and-functional-equations}), Sequences, series,
-summability (Page~\ref{sec:about-sequences-series-summability}), Approximations and
-expansions (Page~\ref{sec:about-approximations-and-expansions}), Integral transforms,
-operational calculus (Page~\ref{sec:about-integral-transforms}), Convex and discrete
-geometry (Page~\ref{sec:about-convex-and-discrete-geometry}), Global analysis, analysis on
-manifolds (Page~\ref{sec:about-global-analysis}), Statistics
+The other areas that have an introduction hold few pages or none so far. Their introductions
+list the folders and files of Mathlib on their subjects, by sub-area and subject: Several
+complex variables and analytic spaces (Page~\ref{sec:about-several-complex-variables}),
+Approximations and expansions (Page~\ref{sec:about-approximations-and-expansions}), Integral
+transforms, operational calculus (Page~\ref{sec:about-integral-transforms}), Statistics
 (Page~\ref{sec:about-statistics}), Numerical analysis
 (Page~\ref{sec:about-numerical-analysis}), Computer science
 (Page~\ref{sec:about-computer-science}), Operations research, mathematical programming
-(Page~\ref{sec:about-operations-research}), Game theory, economics, finance, and other
-social and behavioral sciences (Page~\ref{sec:about-game-theory-economics}), and
-Information and communication theory, circuits
-(Page~\ref{sec:about-information-and-communication-theory}). The introductions of many of
-the areas described above have such lists too.
+(Page~\ref{sec:about-operations-research}), and Game theory, economics, finance, and other
+social and behavioral sciences (Page~\ref{sec:about-game-theory-economics}). The introductions
+of many of the areas described above have such lists too.
 
 \subsection*{The tree of ModernMath}
 

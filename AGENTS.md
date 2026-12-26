@@ -612,6 +612,12 @@ way upstream").
   trees. `tags.py check` fails on an item with two labels.
 * Build: `cd latex && ./build.sh` → `_site/latex/index.html` and
   `latex/modernmath.pdf`.
+* **Keep the time of the build in proportion to the number of pages.** It used to grow faster,
+  up to the limit of its step in `build.yml`: plasTeX read the whole encyclopaedia again for
+  every page, and `postprocess.py` copied a whole page for every tag. So plasTeX runs through
+  `plastex_site.py`, and in `postprocess.py` find the labels of a page with `by_id` and not
+  with `soup.find(id=...)` in a loop, start a page made from another from its `frame_of`, and
+  give work that is the same for many pages to `in_parallel`.
 
 ## MyST version (`myst/`)
 

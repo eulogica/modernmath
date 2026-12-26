@@ -1,7 +1,9 @@
 \section{About this area}\label{sec:about-geometry}
 
 This area of ModernMath (Page~\ref{sec:modernmath}) is the area 51-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the hyperbolic plane, with its distance,
+Mathematics Subject Classification. Its pages treat Euclidean and hyperbolic geometry.
+Those on Euclidean geometry are about the distances, angles, triangles, and spheres of the plane
+and of Euclidean spaces of any dimension. Those on hyperbolic geometry are about the hyperbolic plane, with its distance,
 its isometries, its lines, its triangles and polygons, and its discrete groups of isometries, in the models of the upper half-plane and of the disc, and hyperbolic space of any dimension. Permanent tags assigned in this area begin
 with V.
 
@@ -10,7 +12,23 @@ codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups,
 the \href{https://modernmath.com/msc/51-XX/}{tree of ModernMath} shows the area
 with its sub-areas and subjects.
 
-\emph{51Mxx Real and complex geometry} begins with the upper half-plane and the formula for
+\emph{51Mxx Real and complex geometry} holds the pages on Euclidean and on hyperbolic geometry, which can be read independently of each other.
+
+The pages on Euclidean geometry treat spaces of any dimension, and the plane as the case of
+dimension two. They begin with the points, vectors, and distances of a Euclidean affine space, its
+lines and affine subspaces, and its reflections (Page~\ref{sec:euclidean-affine-spaces}). Angles
+are defined by the inner product, and the triangles are described by the laws of cosines and
+sines, the sum of the angles, and the criteria of congruence and similarity
+(Page~\ref{sec:euclidean-triangles}). The page on spheres and circles treats the circumscribed
+sphere of a simplex, tangents, the power of a point, and the inscribed angles of a circle
+(Page~\ref{sec:euclidean-spheres}). The circumcentre, the centroid, and the orthocentre of a
+triangle that is not equilateral lie on its Euler line, and the nine-point circle of a triangle is
+a special case of the Feuerbach sphere of a simplex (Page~\ref{sec:triangle-centres}). The
+inversions in spheres map spheres and hyperplanes to spheres and hyperplanes, if the centre of the
+inversion is disregarded, and lead to Ptolemy's theorem
+(Page~\ref{sec:sphere-inversion-ptolemy-theorem}).
+
+The pages on hyperbolic geometry begin with the upper half-plane and the formula for
 the hyperbolic distance (Page~\ref{sec:hyperbolic-plane}). The isometries of the hyperbolic plane are
 the transformations given by the group $\operatorname{PGL}_2(\mathbb{R})$
 (Page~\ref{sec:isometries-hyperbolic-plane}). Its lines are vertical half-lines and
@@ -35,8 +53,9 @@ domains whose centre has a trivial stabiliser as fundamental domains, and the Di
 (Page~\ref{sec:dirichlet-domains}). Conversely, Poincar\'e's polygon theorem tells which polygons with a pairing of their sides
 are fundamental domains of a group, and gives a presentation of this group (Page~\ref{sec:side-pairings}).
 
-These pages rest on the theory of metric spaces and their isometries in the area
-General topology (Pages~\ref{sec:metric-spaces} and~\ref{sec:isometries}), and the pages on hyperbolic space also on that of Riemannian metrics in the area
+The pages on Euclidean geometry rest on the theory of inner product spaces and orthogonal projections in the area Functional analysis (Page~\ref{sec:hilbert-spaces}). The page on triangles also uses the derivatives of functions of one variable (Page~\ref{sec:derivatives-one-variable}), and the page on inversions uses the derivatives of maps between
+normed spaces (Page~\ref{sec:frechet-derivative}), both in the area Real functions. The pages on both geometries use the theory of metric spaces and their isometries in the area
+General topology (Pages~\ref{sec:metric-spaces} and~\ref{sec:isometries}), and those on hyperbolic space rest also on that of Riemannian metrics in the area
 Differential geometry (Page~\ref{sec:riemannian-metrics-open-sets}). Discrete groups of isometries of
 the hyperbolic plane are examples of the properly discontinuous actions of
 Page~\ref{sec:properly-discontinuous-actions}, in the area Topological groups, Lie groups. In
@@ -44,15 +63,23 @@ the area Group theory and generalizations, the hyperbolic groups of
 Page~\ref{sec:hyperbolic-groups} are the groups whose large-scale geometry resembles that of
 the hyperbolic plane.
 
-\paragraph{Conventions.} The hyperbolic plane is the upper half-plane
+\paragraph{Conventions.} In a Euclidean affine space the difference $Q-P$ of two points is a vector, and $d(P,Q)$ is its norm. The angle $\angle AOB$ at the point $O$ lies in $[0,\pi]$ and has no sign. A segment $[A,B]$ contains its endpoints, and
+the vertices of a triangle are not collinear. The sides $a,b,c$ of a triangle $ABC$ are opposite the angles $\alpha,\beta,\gamma$ at $A,B,C$.
+
+The hyperbolic plane is the upper half-plane
 $\mathbb{H}=\{z\in\mathbb{C}:\operatorname{Im}z>0\}$ with the hyperbolic distance, for which the
 curvature is $-1$. The Poincar\'e disc $\mathbb{D}=\{z\in\mathbb{C}:|z|<1\}$ has the distance for which it is isometric
 to the half-plane. A map between metric spaces is isometric if it preserves the distances, and an isometry
-if it is also bijective. A line is the image of an isometric map $\mathbb{R}\to\mathbb{H}$. Hyperbolic space of dimension $n$ is the upper half-space
+if it is also bijective. A line of the hyperbolic plane is the image of an isometric map $\mathbb{R}\to\mathbb{H}$. Hyperbolic space of dimension $n$ is the upper half-space
 $\mathbb{H}^n\subseteq\mathbb{R}^n$, and $\mathbb{H}$ is identified with $\mathbb{H}^2$. The points at infinity of $\mathbb{H}$ are the elements of
 $\mathbb{R}\cup\{\infty\}$. The vertices of a convex polygon are listed anticlockwise, and some of them may lie at infinity.
 
 \history
+
+Euclid's \emph{Elements} treat the congruence and the similarity of triangles, the theorem of Pythagoras, and the theorems on chords, tangents, and angles of circles
+\cite[Books~I, III, and~VI]{EuclidFitzpatrick2008}. Ptolemy's theorem is in the \emph{Almagest}, where it serves to compute chords \cite[Book~I, Chapter~IX]{Ptolemy1813}. The line through the circumcentre, the centroid, and the orthocentre
+is in a paper of Euler \cite{Euler1767}, and the nine-point circle in a paper of Brianchon and Poncelet \cite{BrianchonPoncelet1821}. The pages on Euclidean geometry
+use vectors, so most of their theorems hold in any dimension.
 
 Hyperbolic geometry arose from the question whether the parallel postulate follows from the other axioms of Euclid. After
 attempts by Wallis, Saccheri, and Lambert, among others, to prove it, Gauss, J\'anos Bolyai, and Lobachevsky developed a geometry in
@@ -64,7 +91,7 @@ models of it \cite{Beltrami1869}. The name hyperbolic geometry is due to Klein, 
 The line element of the disc is a special case of a formula in Riemann's
 lecture of 1854 \cite{Riemann1868}. Poincar\'e used the upper half-plane in his theory of Fuchsian groups, and noted
 that Lobachevsky's theorems hold in it \cite[Section~II]{Poincare1882}; the half-space of dimension $3$ is in a note of 1881 on Kleinian groups
-\cite{Poincare1881}. The memoir on Fuchsian groups also shows how a polygon whose sides are matched in pairs generates such a group \cite[Section~VI]{Poincare1882}. The pages on the plane follow the lecture notes of Katok
+\cite{Poincare1881}. The memoir on Fuchsian groups also shows how a polygon whose sides are matched in pairs generates such a group \cite[Section~VI]{Poincare1882}. The pages on the hyperbolic plane follow the lecture notes of Katok
 \cite{Katok2010} and the survey of Cannon, Floyd, Kenyon, and Parry \cite{CannonFloydKenyonParry1997}, and those on hyperbolic space the books of Bridson and
 Haefliger \cite{BridsonHaefliger1999} and of Voight \cite{Voight2021}. The History of each page gives the
 details.

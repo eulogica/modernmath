@@ -101,6 +101,14 @@ thm:levi-civita-connection:
       coordinates, with the inverse of the metric; its components in a basis are the
       functions Γ of the page.
     checked: 2026-12-25
+  - decl: TauCeti.Manifold.christoffelMap_opens_eq_christoffelSecondKind
+    source: tauceti
+    match: partial
+    note: >-
+      The same functions Γ for a Riemannian metric on an open subset of the vector
+      space, which is the setting of the page. The two vectors on which Γ depends
+      are in the other order.
+    checked: 2026-12-25
 
 prop:conformal-levi-civita-connection:
   - decl: [Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply, TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply, TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space]
@@ -110,8 +118,9 @@ prop:conformal-levi-civita-connection:
       The first theorem compares the connections of f · g and g on a manifold, for a
       function f > 0. The second gives the difference for f = exp(2φ): it is dφ(w) v
       + dφ(v) w - ⟨v, w⟩ grad φ. The third says that the connection of the Euclidean
-      metric is the derivative. Together they give the formula of the page, with φ
-      for its function f.
+      metric is the derivative, on the whole vector space. Together they give the
+      formula of the page, with φ for its function f. On an open subset the last
+      step follows by restriction.
     checked: 2026-12-25
 
 def:riemann-curvature-tensor:
@@ -182,6 +191,7 @@ prop:euclidean-metric:
     match: partial
     note: >-
       The connection and the curvature of the Euclidean metric on the whole space.
+      The page has an open subset U of it.
       That the Riemannian distance of the whole space is the Euclidean distance is
       an unnamed instance of IsRiemannianManifold in Mathlib.
     checked: 2026-12-25
@@ -216,4 +226,293 @@ prop:riemannian-volume-invariance:
       the volume measures. The second is the equality of the volumes of a measurable
       set and its image, for an injective map whose derivative preserves the inner
       products on this set.
+    checked: 2026-12-25
+
+# Hyperbolic manifolds (issue 420): Riemannian manifolds, and hyperbolic metrics on surfaces.
+
+def:continuously-differentiable-manifolds:
+  - decl: [ContMDiff, ContMDiffOn, mfderiv, mfderivWithin]
+    match: definition
+    note: >-
+      ContMDiff I J n f, with n = k, says that f is continuous and that at every
+      point its expression in the chosen charts is of class C^k. ContMDiffOn is the
+      same on a set, for example on an interval of ℝ. The page uses all charts,
+      which gives the same maps. mfderiv is the derivative Df(p), and mfderivWithin
+      is the derivative within a set, which is one-sided at the ends of an interval.
+      mfderiv and mfderivWithin are 0 by convention where the map is not
+      differentiable. The velocity of a curve at t is this derivative, applied to 1.
+      A vector field of class C^k is a map of this class into the tangent bundle.
+    checked: 2026-12-25
+
+def:riemannian-manifold:
+  - decl: [Bundle.ContMDiffRiemannianMetric, IsRiemannianManifold, Manifold.pathELength, Manifold.riemannianEDist]
+    match: definition
+    note: >-
+      The first declaration, for the tangent bundle and n = ∞, is a Riemannian
+      metric. The third is the length of a curve, with values in [0, ∞], and the
+      last is the infimum of the lengths of the continuously differentiable curves
+      between two points. The page allows piecewise continuously differentiable
+      curves, which gives the same infimum. IsRiemannianManifold says that a given
+      distance on the manifold is the Riemannian distance.
+    checked: 2026-12-25
+
+thm:riemannian-manifold-distance:
+  - decl: [TauCeti.Manifold.riemannianEDist_lt_top, TauCeti.Manifold.riemannianEDist_eq_zero, TauCeti.MetricSpace.ofRiemannianMetric, TauCeti.IsRiemannianManifold.dist_eq_toReal_riemannianEDist]
+    source: tauceti
+    match: same
+    note: >-
+      On a connected manifold the Riemannian distance is finite, and it is zero only
+      for equal points. The third declaration is the metric space, whose topology is
+      by construction the topology of the manifold.
+    checked: 2026-12-25
+  - decl: [Manifold.riemannianEDist_comm, Manifold.riemannianEDist_triangle, EMetricSpace.ofRiemannianMetric]
+    match: partial
+    note: >-
+      The distance with values in [0, ∞], on every Riemannian manifold that is a
+      regular Hausdorff space.
+    checked: 2026-12-25
+
+def:local-isometry:
+  - decl: [TauCeti.IsLocalRiemannianIsometry, TauCeti.RiemannianIsometry, TauCeti.Isom]
+    source: tauceti
+    match: definition
+    note: >-
+      The derivatives of a local isometry are required to be invertible, which is
+      automatic for manifolds of the same dimension. A Riemannian isometry is a
+      diffeomorphism that preserves the inner products. Isom is the group of the
+      Riemannian isometries of a manifold.
+    checked: 2026-12-25
+
+prop:local-isometry-properties:
+  - decl: [TauCeti.IsLocalRiemannianIsometry.isLocalDiffeomorph, TauCeti.IsLocalRiemannianIsometry.isLocalHomeomorph, TauCeti.IsLocalRiemannianIsometry.comp, TauCeti.RiemannianIsometry.symm, TauCeti.RiemannianIsometry.instGroup, TauCeti.IsLocalRiemannianIsometry.pathELength_comp, TauCeti.IsLocalRiemannianIsometry.riemannianEDist_le, TauCeti.RiemannianIsometry.riemannianEDist_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are item (1), the next three are item (2), the sixth is
+      item (3) for continuously differentiable curves, and the last two are item
+      (4).
+    checked: 2026-12-25
+
+thm:local-isometry-uniqueness:
+  - decl: [TauCeti.RiemannianIsometry.ext_of_mfderiv_eq, TauCeti.RiemannianIsometry.eqOn_connectedComponent_of_mfderiv_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem is the statement for two Riemannian isometries. The
+      statement for local isometries is not among these declarations. In the second
+      theorem the manifold need not be connected, and the two isometries agree on
+      the connected component of the point.
+    checked: 2026-12-25
+
+def:riemannian-manifold-curvature:
+  - decl: CovariantDerivative.leviCivitaConnection
+    match: definition
+    note: >-
+      The Levi-Civita connection of a Riemannian manifold. It is defined on the
+      whole manifold, without charts, by the condition that it is compatible with
+      the metric and has no torsion.
+    checked: 2026-12-25
+  - decl: [CovariantDerivative.curvatureTensor, CovariantDerivative.sectionalCurvature, CovariantDerivative.HasConstantSectionalCurvature, CovariantDerivative.ricciTensor, CovariantDerivative.scalarCurvature]
+    source: tauceti
+    match: definition
+    note: >-
+      The curvatures are defined for every smooth connection on the tangent bundle.
+      Only the sectional curvature needs that the connection is compatible with the
+      metric. On a surface the scalar curvature is twice the Gauss curvature.
+    checked: 2026-12-25
+
+prop:local-isometry-curvature:
+  - decl: [TauCeti.IsLocalRiemannianIsometry.mfderiv_curvatureTensor, TauCeti.IsLocalRiemannianIsometry.sectionalCurvature_mfderiv, TauCeti.IsLocalRiemannianIsometry.ricciTensor_mfderiv, TauCeti.IsLocalRiemannianIsometry.scalarCurvature_map, TauCeti.RiemannianIsometry.hasConstantSectionalCurvature_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first four theorems are the equations. The last theorem is the statement
+      on constant curvature for Riemannian isometries. For local isometries it
+      follows from the second theorem.
+    checked: 2026-12-25
+
+def:complete-riemannian-manifold:
+  - decl: [CompleteSpace, IsRiemannianManifold]
+    match: definition
+    note: >-
+      In Lean a complete Riemannian manifold is one that is a complete space with
+      its Riemannian distance. That it is connected is a separate hypothesis.
+    checked: 2026-12-25
+
+prop:compact-homogeneous-complete:
+  - decl: complete_of_compact
+    match: general
+    note: >-
+      Item (1), for all compact uniform spaces.
+    checked: 2026-12-25
+  - decl: [TauCeti.completeSpace_of_isPretransitive_isom, TauCeti.completeSpace_of_isPretransitive_isom_of_finiteDimensional]
+    source: tauceti
+    match: same
+    note: >-
+      Item (2). The hypothesis is that the isometry group acts transitively.
+    checked: 2026-12-25
+
+thm:complete-local-isometry-covering:
+  - decl: [TauCeti.IsLocalRiemannianIsometry.isCoveringMap_of_completeSpace, TauCeti.IsLocalRiemannianIsometry.surjective_of_completeSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement. The last sentence, on simply connected manifolds, is not
+      among these declarations. In Lean the first theorem does not need that the
+      manifolds are connected.
+    checked: 2026-12-25
+
+prop:riemannian-covering-complete:
+  - decl: [TauCeti.IsLocalRiemannianIsometry.completeSpace_of_isCoveringMap, TauCeti.IsLocalRiemannianIsometry.isGeodesicallyCompleteAt_iff_of_isCoveringMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem says that M is complete if N is complete. The second one is
+      an equivalence for another notion of completeness: all geodesics from f(x) can
+      be prolonged indefinitely if and only if this holds for the geodesics from x.
+      That N is complete if M is complete, as metric spaces, is not among these
+      declarations.
+    checked: 2026-12-25
+
+prop:riemannian-covering-metric:
+  - decl: [Bundle.ContMDiffRiemannianMetric.pullback, Bundle.ContMDiffRiemannianMetric.descend, Bundle.ContMDiffRiemannianMetric.pullback_eq_iff_eq_descend, Bundle.ContMDiffRiemannianMetric.quotient, Bundle.ContMDiffRiemannianMetric.isLocalRiemannianIsometry_quotient, Bundle.ContMDiffRiemannianMetric.pullback_eq_iff_eq_quotient]
+    source: tauceti
+    match: partial
+    note: >-
+      These declarations are on the metrics, for smooth structures that are given.
+      The first one is the metric in item (1). The second and the third are the
+      metric on the image of a surjective local diffeomorphism and its uniqueness,
+      for a metric that is the same at all points of a fibre. The last three are the
+      metric on the space of the orbits in item (2). The existence and the
+      uniqueness of the smooth structures, that the projection onto the space of the
+      orbits is a covering map, and item (3) are not among these declarations.
+    checked: 2026-12-25
+
+prop:riemannian-manifold-volume:
+  - decl: [TauCeti.riemannianVolume, TauCeti.eq_riemannianVolume_iff, TauCeti.isOpenPosMeasure_riemannianVolume, TauCeti.isLocallyFiniteMeasure_riemannianVolume, TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume]
+    source: tauceti
+    match: partial
+    note: >-
+      The second theorem is the formula and the uniqueness in item (1), but only for
+      the preferred charts. On the page the formula holds for every chart. The next
+      two are item (2), and the last one is item (3). They assume that the manifold
+      is a Lindelöf space, which holds for second countable spaces.
+    checked: 2026-12-25
+
+prop:riemannian-covering-volume:
+  - decl: [IsQuotientCoveringMap.map_riemannianVolume, IsQuotientCoveringMap.riemannianVolume_preimage]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for quotient covering maps with a finite group: the inverse image of
+      a Borel set has the volume of the set, multiplied by the order of the group.
+    checked: 2026-12-25
+
+ex:riemannian-manifolds:
+  - decl: [TauCeti.FlatTorus, TauCeti.FlatTorus.flatMetric, TauCeti.FlatTorus.isCoveringMap_mk, TauCeti.FlatTorus.riemannianVolume_univ]
+    source: tauceti
+    match: partial
+    note: >-
+      The torus ℝⁿ/ℤⁿ of item (1) with its flat metric, the projection as a covering
+      map, and the volume 1. The distance, the curvature, and the completeness in
+      item (1), and item (2), are not among these declarations.
+    checked: 2026-12-25
+
+def:laplace-beltrami:
+  - decl: [TauCeti.Manifold.mgradient, TauCeti.Manifold.divergence, TauCeti.Manifold.laplaceBeltrami]
+    source: tauceti
+    match: definition
+    note: >-
+      The same definitions and the same sign of Δ. They are made for all functions
+      and all vector fields, and the derivatives are 0 by convention where they do
+      not exist.
+    checked: 2026-12-25
+
+prop:laplace-beltrami-properties:
+  - decl: [TauCeti.sum_fderiv_chartFlux_eq_chartVolumeDensity_mul_divergence, TauCeti.Manifold.laplaceBeltrami_eq_sum_chartInvGramMatrix_hessian, TauCeti.Manifold.divergence_smul_function, TauCeti.IsLocalRiemannianIsometry.laplaceBeltrami_comp, TauCeti.Manifold.laplaceBeltrami_nonpos_of_isLocalMax]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem is the formula for the divergence in item (1), multiplied by
+      √G. The formula for Δf is the case X = ∇f. The second theorem expresses Δf by
+      the Hessian of f in a chart. The third is item (2), the fourth is item (3),
+      and the last is the inequality in item (4). That ∇f(p) = 0 at a local maximum
+      is not among these declarations.
+    checked: 2026-12-25
+
+prop:green-formula-manifold:
+  - decl: [TauCeti.Manifold.integral_divergence_eq_zero, TauCeti.Manifold.integral_mul_laplaceBeltrami, TauCeti.Manifold.integral_mul_laplaceBeltrami_of_hasCompactSupport_right, TauCeti.Manifold.integral_laplaceBeltrami_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1), the next two are the two cases of item (2), and
+      the last one is item (3).
+    checked: 2026-12-25
+
+ex:laplacian-hyperbolic-space:
+  - decl: [TauCeti.UpperHalfSpace.laplaceBeltrami_height_rpow, TauCeti.UpperHalfSpace.laplaceBeltrami_height]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for Δ(tᵝ). The half-space is E × (0, ∞) for a real inner product
+      space E, so the dimension of E is n − 1. The general formula for Δf and the
+      value of Δ(log t) are not among these declarations.
+    checked: 2026-12-25
+
+prop:conformal-change-surface:
+  - decl: [Bundle.ContMDiffRiemannianMetric.laplaceBeltrami_rescale, TauCeti.WithMetric.riemannianVolume_rescale, Bundle.ContMDiffRiemannianMetric.scalarCurvature_rescale_of_finrank_eq_two, Bundle.ContMDiffRiemannianMetric.integral_scalarCurvature_rescale_of_finrank_eq_two]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems hold in all dimensions. In dimension two the additional
+      term in the first one has the factor n − 2 = 0, and the density in the second
+      one is e²ᵘ. They are item (1). The third theorem is item (2), and the last one
+      is item (3), both for the scalar curvature, which is twice the Gauss
+      curvature.
+    checked: 2026-12-25
+
+lem:poisson-equation-manifold:
+  - decl: [TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq, TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq, TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le, TauCeti.Manifold.integral_laplaceBeltrami_eq_zero, TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two theorems are the existence of the solutions in item (1) and in
+      item (2). The second one gives a solution with the integral zero. The other
+      three are more general or special results from which the rest follows: the
+      third one, applied twice, gives the uniqueness in item (1), the fourth says
+      that the integral of Δu is zero, and the last one says that u is constant if
+      Δu = 0, which gives the form of all solutions in item (2).
+    checked: 2026-12-25
+
+lem:semilinear-comparison:
+  - decl: [TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le, TauCeti.Manifold.eq_of_neg_laplaceBeltrami_add_add_exp_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the comparison of u and w. The uniqueness for a general F
+      follows when it is applied twice. The second theorem is the uniqueness for the
+      curvature equation of the page.
+    checked: 2026-12-25
+
+thm:curvature-equation:
+  - decl: [TauCeti.Manifold.existsUnique_contMDiff_neg_laplaceBeltrami_add_add_exp_eq_zero, TauCeti.Manifold.eq_of_neg_laplaceBeltrami_add_add_exp_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem gives the existence and the uniqueness of the smooth
+      solution on compact connected manifolds of dimension two, if the integral of κ
+      is negative. The second one is the uniqueness among the functions that are
+      twice continuously differentiable, in every dimension. That the integral of κ
+      is negative if a solution exists, and the existence in dimensions other than
+      two, are not among these declarations.
+    checked: 2026-12-25
+
+thm:hyperbolic-metric-conformal-class:
+  - decl: [Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_mem_conformalClass_iff, Bundle.ContMDiffRiemannianMetric.existsUnique_hyperbolicMetric_mem_conformalClass, TauCeti.HyperbolicMetric.hypVolumeOfMetric_eq_of_metric_eq_rescale, TauCeti.isHyperbolic_iff_exists_integral_scalarCurvature_neg]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are item (1), the third is item (2), and the last one
+      is the final statement. They use the scalar curvature, which is twice the
+      Gauss curvature.
     checked: 2026-12-25

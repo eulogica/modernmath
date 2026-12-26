@@ -217,6 +217,13 @@ and Geschke proved that this cannot be proved in ZFC alone. They used a weak for
 hypothesis to construct a matroid that is equal to its dual matroid and has two bases of different cardinalities
 (Section 1 of {cite}`BowlerGeschke2016`).
 
+For finite matroids Oxley's book defines the rank as this page does (Section 1.3 of {cite}`Oxley2011`). A function from the subsets of a
+finite set to the nonnegative integers is the rank function of a matroid if and only if it satisfies the inequalities of
+{prf:ref}`prop-matroid-rank-basic` (2) and {prf:ref}`thm-matroid-rank-submodular` (Corollary 1.3.4 of {cite}`Oxley2011`). The book also
+contains the parts of {prf:ref}`prop-matroid-rank-basic` that concern closures (Lemmas 1.4.2 and 1.4.4, and (1.4.1) of {cite}`Oxley2011`)
+and the descriptions of independent sets, closures, and spanning sets by ranks (Proposition 1.3.5, Exercise 1 of Section 1.4, and
+Proposition 1.4.10 of {cite}`Oxley2011`).
+
 % formalisation-note
 
 The folder `Mathlib/Combinatorics/Matroid/Rank` contains formal proofs of the results of this page. They are in the files

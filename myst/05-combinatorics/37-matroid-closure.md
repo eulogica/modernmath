@@ -218,6 +218,14 @@ properties of {prf:ref}`thm-matroid-closure-properties` and the sets $I$ with $e
 $e\in I$ have the maximality property of {prf:ref}`def-matroid` (Theorem 4.2 of {cite}`BruhnEtAl2013`). The proof of
 {prf:ref}`prop-matroid-closure-basis` is similar to their proof of the equation $\operatorname{cl}(X)=\operatorname{cl}(I)$.
 
+For finite matroids the notions and most of the results of this page are in the second edition of Oxley's book on matroids. The closure of
+a set $X$ is defined there by the rank function: it consists of all elements $e$ such that $X\cup\{e\}$ has the same rank as $X$ (Section
+1.4 of {cite}`Oxley2011`). The four properties of {prf:ref}`thm-matroid-closure-properties` characterise the closure operators of matroids
+on finite sets, and the fourth one is sometimes called the Mac Lane–Steinitz exchange property (Corollary 1.4.7 and Section 1.4 of
+{cite}`Oxley2011`). Flats and spanning sets are defined in the same way as here (Section 1.4 of {cite}`Oxley2011`), and the book contains
+the results on spanning sets (Propositions 1.4.10 and 2.1.6 of {cite}`Oxley2011`), on closures in minors (Proposition 3.1.11 and (3.1.15)
+of {cite}`Oxley2011`), and, as exercises, on intersections of flats (Exercises 1 and 11 of Section 1.4 of {cite}`Oxley2011`).
+
 % formalisation-note
 
 The results of this page are formalised in Mathlib by Peter Nelson in the file `Closure.lean` of the folder

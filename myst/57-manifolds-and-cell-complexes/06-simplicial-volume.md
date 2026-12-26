@@ -227,7 +227,7 @@ $$
 \mathbb{B}^n\to\mathbb{H}^n,\qquad x\mapsto\Bigl(\frac{1+|x|^2}{1-|x|^2},\frac{2x}{1-|x|^2}\Bigr).
 $$
 
-So $\mathbb{H}^n$ is also isometric to the upper half-space with the hyperbolic distance ({prf:ref}`def-hyperbolic-space`), by {prf:ref}`thm-poincare-ball`.
+So $\mathbb{H}^n$ is also isometric to the upper half-space with the hyperbolic distance ({prf:ref}`def-hyperbolic-space`), by {prf:ref}`thm-poincare-ball`. {prf:ref}`prop-hyperboloid-model` gives an isometry between $\mathbb{H}^n$ and the upper half-space, with a proof.
 
 The number $v_n$ is finite. It is the volume of a regular simplex whose vertices are points at infinity. For $n=2$ the space $\mathbb{H}^2$ is isometric to the upper half-plane of {prf:ref}`def-hyperbolic-plane`, and the area of a triangle is $\pi$ minus the sum of its angles ({prf:ref}`thm-gauss-bonnet-triangles`). The angles can be arbitrarily small, so $v_2=\pi$.
 

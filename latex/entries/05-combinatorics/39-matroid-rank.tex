@@ -21,6 +21,7 @@ This page contains the following statements.
 
 \begin{definition}[Rank function]\label{def:matroid-rank}
 \uses{def:matroid-basis-of-set, cor:matroid-augmentation}
+\origin{\cite[Section~1.3]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$ and let $X\subseteq E$. The \emph{rank} $r(X)\in\mathbb N\cup\{\infty\}$ of $X$ is the size $|I|$ of a basis
 $I$ of $X$. By Corollary~\ref{cor:matroid-augmentation} it does not depend on the choice of the basis. The \emph{rank} of $M$ is
 $r(M)=r(E)$, the size of the bases of $M$.
@@ -31,6 +32,7 @@ and only if $r(M)<\infty$.
 
 \begin{proposition}[First properties of the rank]\label{prop:matroid-rank-basic}
 \uses{def:matroid-rank, def:matroid-closure}
+\origin{\cite[Corollary~1.3.4, (1.4.1), and Lemmas~1.4.2 and~1.4.4]{Oxley2011} for (2) to~(4), for finite matroids}
 Let $M$ be a matroid on $E$, let $X\subseteq Y\subseteq E$, and let $e\in E$.
 \begin{enumerate}
 \item If $I$ is an independent subset of $X$, then $|I|\leq r(X)$. So $r(X)$ is the largest size of an independent subset of $X$.
@@ -76,6 +78,7 @@ r(X\cap Y)+r(X\cup Y)\leq|I_X\cap I_Y|+|I_X\cup I_Y|=|I_X|+|I_Y|=r(X)+r(Y).
 
 \begin{proposition}[Independence, closure, and rank]\label{prop:matroid-rank-independence}
 \uses{def:matroid-rank, def:matroid-spanning-set, def:matroid-closure, def:matroid-finite-rank}
+\origin{\cite[Proposition~1.3.5, Exercise~1(e) of Section~1.4, and Proposition~1.4.10]{Oxley2011} for (1) to~(3), for finite matroids}
 Let $M$ be a matroid on $E$ and let $X\subseteq Y\subseteq E$.
 \begin{enumerate}
 \item If $X$ is finite, then $X$ is independent if and only if $r(X)=|X|$.
@@ -138,6 +141,7 @@ r_{M/C}(X)+r_M(C)=r_M(X\cup C).
 
 \begin{example}[Vectors and graphs]\label{ex:matroid-rank}
 \uses{ex:vector-matroid, ex:cycle-matroid, thm:spanning-trees, thm:forest-number-of-edges, thm:matroid-dual-rank}
+\origin{\cite[Section~1.3]{Oxley2011} for the ranks in the matroids of finitely many vectors and in the cycle matroids of finite graphs}
 Let $M$ be the matroid of a family $(v_e)_{e\in E}$ of vectors (Example~\ref{ex:vector-matroid}). If $r(X)$ is finite, it is the dimension
 of the subspace that is spanned by the vectors $v_e$ with $e\in X$.
 
@@ -206,6 +210,13 @@ Higgs proved in 1969 that the generalised continuum hypothesis implies that any 
 and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom and the negation of the continuum
 hypothesis to construct a matroid that is equal to its dual matroid and has two bases of different cardinalities
 \cite[Section~1]{BowlerGeschke2016}.
+
+For finite matroids Oxley's book defines the rank as this page does \cite[Section~1.3]{Oxley2011}. A function from the subsets of a finite
+set to the nonnegative integers is the rank function of a matroid if and only if it satisfies the inequalities of
+Proposition~\ref{prop:matroid-rank-basic}~(2) and Theorem~\ref{thm:matroid-rank-submodular} \cite[Corollary~1.3.4]{Oxley2011}. The book
+also contains the parts of Proposition~\ref{prop:matroid-rank-basic} that concern closures
+\cite[Lemmas~1.4.2 and~1.4.4, and~(1.4.1)]{Oxley2011} and the descriptions of independent sets, closures, and spanning sets by ranks
+\cite[Proposition~1.3.5, Exercise~1 of Section~1.4, and Proposition~1.4.10]{Oxley2011}.
 
 % formalisation-note
 

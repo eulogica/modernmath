@@ -62,7 +62,7 @@ $e\in X\setminus I$. So $I$ is a basis of $X$.
 
 \begin{theorem}[Properties of the closure]\label{thm:matroid-closure-properties}
 \uses{def:matroid-closure}
-\origin{\cite[Theorem~4.2]{BruhnEtAl2013}}
+\origin{\cite[Theorem~4.2]{BruhnEtAl2013}; \cite[Lemma~1.4.3]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$, let $X\subseteq Y\subseteq E$, and let $e,f\in E$.
 \begin{enumerate}
 \item We have $X\subseteq\operatorname{cl}(X)$.
@@ -104,11 +104,13 @@ $e\in\operatorname{cl}(I\setminus\{e\})$.
 
 \begin{definition}[Flat]\label{def:matroid-flat}
 \uses{def:matroid-closure}
+\origin{\cite[Section~1.4]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$. A set $F\subseteq E$ is a \emph{flat} of $M$ if $\operatorname{cl}(F)=F$.
 \end{definition}
 
 \begin{proposition}[Flats]\label{prop:matroid-flats}
 \uses{def:matroid-flat}
+\origin{\cite[Exercises~1(c) and~11 of Section~1.4]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$.
 \begin{enumerate}
 \item The ground set $E$ is a flat, and the intersection of a nonempty family of flats is a flat.
@@ -127,11 +129,13 @@ $F$ is a flat with $X\subseteq F$, then $\operatorname{cl}(X)\subseteq\operatorn
 
 \begin{definition}[Spanning set]\label{def:matroid-spanning-set}
 \uses{def:matroid-closure}
+\origin{\cite[Section~1.4]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$. A set $S\subseteq E$ is \emph{spanning} if $\operatorname{cl}(S)=E$.
 \end{definition}
 
 \begin{proposition}[Spanning sets and bases]\label{prop:matroid-spanning-sets}
 \uses{def:matroid-spanning-set, def:matroid-dual}
+\origin{\cite[Propositions~1.4.10 and~2.1.6]{Oxley2011} for (2) and for the coindependent sets in~(1), for finite matroids}
 Let $M$ be a matroid on $E$.
 \begin{enumerate}
 \item A set $S\subseteq E$ is spanning if and only if it contains a base, and also if and only if $E\setminus S$ is coindependent.
@@ -180,6 +184,7 @@ $e\notin\operatorname{cl}(I_k)$, which is a contradiction.
 
 \begin{proposition}[Closure in minors]\label{prop:matroid-closure-minors}
 \uses{def:matroid-closure, def:matroid-deletion-contraction}
+\origin{\cite[Proposition~3.1.11 and~(3.1.15)]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$, let $C\subseteq E$, and let $X\subseteq E\setminus C$.
 \begin{enumerate}
 \item We have $\operatorname{cl}_{M\setminus C}(X)=\operatorname{cl}_M(X)\setminus C$.
@@ -201,6 +206,7 @@ are in both sets.
 
 \begin{example}[Vectors and graphs]\label{ex:closure-vectors-graphs}
 \uses{ex:vector-matroid, ex:cycle-matroid, prop:matroid-closure-basis, thm:spanning-trees, prop:bridge}
+\origin{\cite[Section~1.4]{Oxley2011} for the flats of the matroid of finitely many vectors}
 Let $M$ be the matroid of a family $(v_e)_{e\in E}$ of vectors (Example~\ref{ex:vector-matroid}), let $X\subseteq E$, and let $I$ be a
 basis of $X$. The vectors $v_x$ with $x\in I$ are a basis of the subspace $U$ that is spanned by all $v_x$ with $x\in X$. By
 Proposition~\ref{prop:matroid-closure-basis}, the closure of $X$ is the set of all $e\in E$ with $v_e\in U$. So the flats of $M$
@@ -220,6 +226,15 @@ prove that a map from the subsets of $E$ to the subsets of $E$ is the closure op
 properties of Theorem~\ref{thm:matroid-closure-properties} and the sets $I$ with $e\notin\operatorname{cl}(I\setminus\{e\})$ for all
 $e\in I$ have the maximality property of Definition~\ref{def:matroid} \cite[Theorem~4.2]{BruhnEtAl2013}. The proof of
 Proposition~\ref{prop:matroid-closure-basis} is similar to their proof of the equation $\operatorname{cl}(X)=\operatorname{cl}(I)$.
+
+For finite matroids the notions and most of the results of this page are in the second edition of Oxley's book on matroids. The closure of
+a set $X$ is defined there by the rank function: it consists of all elements $e$ such that $X\cup\{e\}$ has the same rank as $X$
+\cite[Section~1.4]{Oxley2011}. The four properties of Theorem~\ref{thm:matroid-closure-properties} characterise the closure operators of
+matroids on finite sets, and the fourth one is sometimes called the Mac Lane--Steinitz exchange property
+\cite[Corollary~1.4.7 and Section~1.4]{Oxley2011}. Flats and spanning sets are defined in the same way as here
+\cite[Section~1.4]{Oxley2011}, and the book contains the results on spanning sets \cite[Propositions~1.4.10 and~2.1.6]{Oxley2011}, on
+closures in minors \cite[Proposition~3.1.11 and~(3.1.15)]{Oxley2011}, and, as exercises, on intersections of flats
+\cite[Exercises~1 and~11 of Section~1.4]{Oxley2011}.
 
 % formalisation-note
 
