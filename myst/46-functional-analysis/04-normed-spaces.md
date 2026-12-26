@@ -160,3 +160,24 @@ images is due to Riesz, who built on it the theory of equations of the second ki
 
 The text follows the book of Davidson {cite:p}`Davidson2025`; see also the books of Brezis
 {cite:p}`Brezis2011` and of Albiac and Kalton {cite:p}`AlbiacKalton2006`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files `Defs.lean` (by Patrick
+Massot, Johannes Hölzl, and Yaël Dillies) and `Quotient.lean` (by Patrick Massot and
+Riccardo Brasca) of the directory `Mathlib/Analysis/Normed/Group`;
+`Mathlib/Analysis/Normed/Module/Basic.lean` (by Patrick Massot and Johannes Hölzl);
+`Basic.lean` (by Jan-David Salchow, Sébastien Gouëzel, and Jean Lo),
+`BoundedLinearMaps.lean` (by Patrick Massot and Johannes Hölzl), and `LinearIsometry.lean`
+(by Yury Kudryashov, Frédéric Dupuis, and Heather Macbeth) of the directory
+`Mathlib/Analysis/Normed/Operator`; `Mathlib/Topology/Algebra/Group/Neighborhood.lean` (by
+Johannes Hölzl, Mario Carneiro, and Patrick Massot);
+`Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean` (by Anatole Dedecker and
+Yury Kudryashov); `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean` (by Anatole
+Dedecker); `Mathlib/Topology/Algebra/Module/Equiv/Basic.lean` (by Jan-David Salchow,
+Sébastien Gouëzel, Jean Lo, Yury Kudryashov, and Frédéric Dupuis);
+`Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean` (by Anatole Dedecker and
+Sharvil Kesarwani); and `Mathlib/Analysis/Normed/Lp/ProdLp.lean` (by Moritz Doll, Sébastien
+Gouëzel, and Jireh Loreaux). The other links point to Tau Ceti, to the files
+`TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean` and
+`TauCeti/Analysis/Normed/Module/Quotient.lean`.

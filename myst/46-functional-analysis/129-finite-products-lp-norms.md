@@ -178,4 +178,6 @@ In Mathlib, finite products with the $\ell^p$-metrics are in `Mathlib/Analysis/N
 Loreaux, and products of two spaces in `Mathlib/Analysis/Normed/Lp/ProdLp.lean` by Moritz Doll, Sébastien Gouëzel, and Jireh
 Loreaux. For $1\leq p<\infty$, the metric on the families in one metric space that agree with a fixed point outside a finite set is in
 `Mathlib/Analysis/Normed/Lp/Finsupp.lean` by Yaël Dillies, and matrices as
-operators between these spaces are in `Mathlib/Analysis/Normed/Lp/Matrix.lean` by Eric Wieser.
+operators between these spaces are in `Mathlib/Analysis/Normed/Lp/Matrix.lean` by Eric
+Wieser. The comparison of two arbitrary exponents is linked to Tau Ceti, to the files
+`TauCeti/Analysis/Normed/Lp/PiLp/Basic.lean` and `TauCeti/Analysis/Normed/Lp/Basic.lean`.

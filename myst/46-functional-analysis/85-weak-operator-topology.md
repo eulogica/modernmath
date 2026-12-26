@@ -403,5 +403,10 @@ files `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean` and
 space $L(E,F)$ with the weak operator topology is a type of its own,
 `ContinuousLinearMapWOT`, for topological vector spaces $E$ and $F$ over normed fields, and the
 maps may be semilinear. The strong operator topology is Mathlib's type
-`PointwiseConvergenceCLM`. The statements on continuous functionals, convex sets, bounded nets, and
-compactness are not in these files.
+`PointwiseConvergenceCLM`. The other links point to Tau Ceti, to the files
+`TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean`,
+`TauCeti/Analysis/Normed/Operator/Dense.lean`,
+`TauCeti/Analysis/InnerProductSpace/WeakOperatorTopology/Compact.lean`, and
+`TauCeti/Analysis/Normed/Lp/Shift.lean`. In these files the operators take values in a
+normed space in the statements on continuous functionals and convex sets, and in a Hilbert
+space in the one on compactness.
