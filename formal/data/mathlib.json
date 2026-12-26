@@ -17688,12 +17688,28 @@
    "start": 158,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 425,
+   "end": 431,
+   "start": 425,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.exists_preimage_norm_le": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
    "line": 165,
    "end": 228,
    "start": 163,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.finite_dimensional_eigenspace": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 455,
+   "end": 460,
+   "start": 453,
    "kind": "theorem"
   },
   "ContinuousLinearMap.flipMultilinearEquiv": {
@@ -18205,6 +18221,14 @@
    "line": 412,
    "end": 419,
    "start": 412,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 435,
+   "end": 451,
+   "start": 433,
    "kind": "theorem"
   },
   "ContinuousLinearMap.orthogonal_ker": {
@@ -19922,6 +19946,14 @@
    "line": 546,
    "end": 549,
    "start": 546,
+   "kind": "theorem"
+  },
+  "ContinuousOn.intervalIntegrable": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+   "line": 529,
+   "end": 531,
+   "start": 529,
    "kind": "theorem"
   },
   "ContinuousOn.isSeparable_image": {
@@ -117595,6 +117627,14 @@
    "start": 1148,
    "kind": "theorem"
   },
+  "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 1142,
+   "end": 1146,
+   "start": 1139,
+   "kind": "theorem"
+  },
   "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto": {
    "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
    "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
@@ -117645,6 +117685,14 @@
    "line": 858,
    "end": 863,
    "start": 855,
+   "kind": "theorem"
+  },
+  "intervalIntegral.integral_hasDerivWithinAt_right": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 868,
+   "end": 871,
+   "start": 865,
    "kind": "theorem"
   },
   "intervalIntegral.integral_hasFDerivAt": {
