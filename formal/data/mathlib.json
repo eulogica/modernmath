@@ -51502,6 +51502,14 @@
    "start": 596,
    "kind": "theorem"
   },
+  "MeasureTheory.eNorm_le_eLpNorm_count": {
+   "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Count",
+   "line": 36,
+   "end": 40,
+   "start": 36,
+   "kind": "lemma"
+  },
   "MeasureTheory.embeddingReal": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",

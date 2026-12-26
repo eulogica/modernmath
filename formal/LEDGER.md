@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12822 | 2314 | 0 | 15136 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12823 | 2314 | 0 | 15137 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -6449,6 +6449,7 @@ group.
 | `MeasureTheory.eLpNorm_le_of_tendstoInMeasure` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean`, line 355 | `prop:limits-of-integrals-in-measure` | Mathlib |  |
 | `MeasureTheory.eLpNorm_map_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSeminorm/Basic.lean`, line 1116 | `prop:lebesgue-spaces-and-maps` | Mathlib |  |
 | `MeasureTheory.eLpNorm_smul_le_mul_eLpNorm` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean`, line 597 | `thm:hoelder-inequality-integrals` | Mathlib |  |
+| `MeasureTheory.eNorm_le_eLpNorm_count` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean`, line 36 | `prop:comparison-of-exponents` | Mathlib |  |
 | `MeasureTheory.embeddingReal` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 67 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_eq_setAverage` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Average.lean`, line 894 | `prop:mean-values` | Mathlib |  |
 | `MeasureTheory.exists_isFiniteMeasure_absolutelyContinuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean`, line 91 | `prop:s-finite-measures` | Mathlib |  |

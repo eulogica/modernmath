@@ -84027,6 +84027,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.eNorm_le_eLpNorm_count",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "prop:comparison-of-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.embeddingReal",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
