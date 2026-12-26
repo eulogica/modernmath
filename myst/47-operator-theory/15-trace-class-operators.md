@@ -265,7 +265,7 @@ $\|D_d\|_{(m)}\geq\sum_{n\leq m}|d_n|$. So $\|D_d\|_1\geq\sum_n|d_n|$. If the su
 
 % history
 
-In his book on quantum mechanics of 1932 von Neumann looked for the traces of operators on
+In his book of 1932 on quantum mechanics von Neumann looked for the traces of operators on
 infinite-dimensional spaces. His argument was at first heuristic, and he laid the foundations
 later together with Schatten. The trace class was originally defined as the set of products of two
 Hilbert–Schmidt operators (1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`). Nuclear operators

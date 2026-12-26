@@ -2,8 +2,8 @@
 # Approximation numbers and singular values
 
 The approximation numbers of an operator measure how well it can be approximated in norm by operators of small rank. The $n$-th
-approximation number of $T$ is the distance from $T$ to the operators of rank less than $n$. For operators between Hilbert spaces these
-numbers are the singular values. They form a decreasing sequence that starts with $\|T\|$, and the sequence tends to $0$ if and only if
+approximation number of $T$ is the distance from $T$ to the operators of rank less than $n$, so these numbers form a decreasing sequence that
+starts with $\|T\|$. For operators between Hilbert spaces they are the singular values, and the sequence tends to $0$ if and only if
 $T$ is compact. For example, the diagonal operator on $\ell^2$ with the entries $1,\frac12,\frac13,\dots$ has the singular values
 $1,\frac12,\frac13,\dots$
 
@@ -411,13 +411,14 @@ The singular value decomposition of real matrices was found by Beltrami in 1873 
 1874 (Sections 2 and 3 of {cite}`Stewart1993`). In 1907 Erhard Schmidt extended it to integral
 operators with a continuous kernel that need not be symmetric. He also proved that the partial
 sums of the expansion are the best approximations of the kernel by kernels of finite rank with
-respect to the mean square (Section 5 of {cite}`Stewart1993`). In 1912 Weyl proved the inequality
-for the singular values of a sum in {prf:ref}`prop-approximation-numbers`(2), for symmetric
-kernels, and deduced Schmidt's approximation theorem from it (Section 6 of {cite}`Stewart1993`).
-According to Stewart, the term singular value comes from the literature on integral equations and
-was used in its present sense by Smithies (Section 7 of {cite}`Stewart1993`). The books of
-Weidmann (Section 7.1 of {cite}`Weidmann1980`) and of Reed and Simon (Section VI.5 of
-{cite}`ReedSimon1980`) present the theory for compact operators on Hilbert spaces.
+respect to the mean square (Section 5 of {cite}`Stewart1993`). In 1912 Weyl proved, for symmetric
+kernels, the inequality for the singular values of a sum in
+{prf:ref}`prop-approximation-numbers`(2), and deduced Schmidt's approximation theorem from it
+(Section 6 of {cite}`Stewart1993`). According to Stewart, the term “singular value” comes from the
+literature on integral equations and was used in its present sense by Smithies (Section 7 of
+{cite}`Stewart1993`). The books of Weidmann (Section 7.1 of {cite}`Weidmann1980`) and of Reed and
+Simon (Section VI.5 of {cite}`ReedSimon1980`) present the theory for compact operators on Hilbert
+spaces.
 
 Pietsch defined the approximation numbers of an operator between Banach spaces. He was led to them
 by the best approximation of periodic functions by trigonometric polynomials. Allakhverdiev

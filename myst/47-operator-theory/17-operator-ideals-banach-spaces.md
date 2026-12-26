@@ -1,7 +1,7 @@
 (sec-operator-ideals-banach-spaces)=
 # Operator ideals on Banach spaces
 
-An operator ideal is a class of operators between Banach spaces that is stable under sums and under products with arbitrary operators. The nuclear operators and the absolutely summing operators are two such classes with a norm of their
+An operator ideal is a class of operators between Banach spaces that is stable under sums and under products with arbitrary operators. The nuclear operators and the absolutely summing operators are two such classes, each with a norm of its
 own. For example, an operator between Hilbert spaces is nuclear if and only if it is of trace class, and every operator from $\ell^1$ to $\ell^2$ is absolutely summing. Other ideals are defined by means of numbers
 that measure how well an operator is approximated by operators of finite rank.
 
@@ -288,16 +288,16 @@ operators was studied by Pietsch, who proved the domination theorem (5.2 and 5.3
 {cite}`AlbiacKalton2006`). His constant is smaller for complex scalars than for real scalars (p.
 198 of {cite}`AlbiacKalton2006`). Albiac and Kalton prove the inequality for real scalars with
 Gaussian random variables and truncation (Theorem 8.1.1, pp. 196–198 of {cite}`AlbiacKalton2006`).
-The proof on this page is a variant of theirs for both scalar fields, with random signs. They also
-explain the relation to unconditional convergence and to the theorem of Dvoretzky and Rogers
-(Section 8.2 of {cite}`AlbiacKalton2006`).
+The proof on this page is a variant of theirs for both scalar fields, with random signs. Albiac
+and Kalton also explain the relation to unconditional convergence and to the theorem of Dvoretzky
+and Rogers (Section 8.2 of {cite}`AlbiacKalton2006`).
 
-The approximation numbers were defined by Pietsch, after the model of approximation theory (3.1,
-p. 452 of {cite}`DiestelJarchowPietsch2001`). He also developed the axiomatic theory of
-$s$-numbers in the 1970s. His original axioms contained a stronger normalisation than
-{prf:ref}`def-s-numbers`, which was weakened later. Schmidt had introduced the singular numbers
-for Hilbert spaces in 1907, and most of the other numbers were known in the 1960s as widths
-(Sections 1 and 2 of {cite}`Ullrich2024`).
+The approximation numbers were defined by Pietsch, on the model of approximation theory (3.1, p.
+452 of {cite}`DiestelJarchowPietsch2001`). He also developed the axiomatic theory of $s$-numbers
+in the 1970s. His original axioms contained a stronger normalisation than that of
+{prf:ref}`def-s-numbers`; it was weakened later. Schmidt had introduced the singular numbers for
+Hilbert spaces in 1907, and most of the other numbers were known in the 1960s as widths (Sections
+1 and 2 of {cite}`Ullrich2024`).
 
 % formalisation-note
 

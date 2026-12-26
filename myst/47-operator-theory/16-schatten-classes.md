@@ -1,9 +1,9 @@
 (sec-schatten-classes)=
 # Schatten classes and the Dixmier trace
 
-The Schatten class $S_p$ consists of the operators between Hilbert spaces whose singular values are summable to the power $p$. The trace class is
-$S_1$, and the Hilbert–Schmidt operators are $S_2$. More generally, every symmetric norm on sequences gives a normed ideal of operators through the
-singular values. On the slightly larger ideal of operators whose first $N$ singular values have a sum of order at most $\log N$ there are traces that vanish on $S_1$, the Dixmier traces.
+For $1\leq p<\infty$ the Schatten class $S_p$ consists of the operators between Hilbert spaces whose singular values are summable to the power $p$. The trace class is
+$S_1$, and $S_2$ consists of the Hilbert–Schmidt operators. More generally, every symmetric norm on sequences gives a normed ideal of operators through the
+singular values. The operators whose first $N$ singular values have a sum of order at most $\log N$ form an ideal that is slightly larger than $S_1$. On this ideal there are traces that vanish on $S_1$, the Dixmier traces.
 For example, the diagonal operator on $\ell^2$ with the entries $1,\frac12,\frac13,\dots$ is in $S_p$ for every $p>1$ but not in $S_1$, and all its Dixmier traces are $1$.
 
 This page contains the following statements.
@@ -299,8 +299,8 @@ the algebra of all operators on a Hilbert space has a unique non-trivial trace. 
 important through the work of Connes, who related it to the residues of zeta functions and used it
 as an integral in non-commutative geometry (Section 1 of {cite}`CareySukochev2006`). Dixmier
 assumed that $\omega$ is also invariant under translations. Carey and Sukochev work, as this page
-does, with the invariance under dilations alone, and they prove the additivity and the trace
-property in this way (Section 5.1 of {cite}`CareySukochev2006`).
+does, with invariance under dilations alone, and they prove the additivity and the trace property
+in this way (Section 5.1 of {cite}`CareySukochev2006`).
 
 % formalisation-note
 
