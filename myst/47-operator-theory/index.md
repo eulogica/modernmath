@@ -16,9 +16,8 @@ of self-adjoint operators. Permanent tags assigned in this area
 begin with K.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area
-with its sub-areas and subjects. *47Axx General theory of linear operators* treats
+codes; the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area with
+its sub-areas and subjects. *47Axx General theory of linear operators* treats
 [invertible operators, left and right inverses, and the spectrum of an operator](#sec-invertible-operators),
 and [Fredholm operators](#sec-fredholm-operators), with Atkinson's
 theorem, the openness of the set of Fredholm operators, and the stability and additivity

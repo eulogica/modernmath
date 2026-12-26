@@ -10,9 +10,9 @@ Classification. Its pages treat the prime ideals of commutative rings, rings of 
 extensions, Noetherian rings, Dedekind domains, and the zeros of polynomials. Permanent tags
 assigned in this area begin with N.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/13-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/13-XX/) shows the area with its
+sub-areas and subjects.
 *13Axx General commutative ring theory* treats [prime and maximal ideals, the radical of an ideal,
 the Chinese remainder theorem, local rings, and localisation](#sec-prime-ideals-and-localisation),
 and [associated prime ideals and primary decomposition](#sec-primary-decomposition). *13Bxx

@@ -1553,3 +1553,176 @@ thm:agol-virtual-fibering:
       hyperbolic manifold of dimension three has a finite covering that is a mapping
       torus. That the fundamental group is LERF and large is not part of it.
     checked: 2026-12-25
+
+# Representations of finite groups
+
+def:subquotient-group-representations:
+  - decl: [Subrepresentation, Subrepresentation.toRepresentation, Subrepresentation.quotient]
+    match: definition
+    note: >-
+      The action of a monoid restricts to a stable submodule over a semiring.
+      Over a ring it also induces the action on the quotient by that submodule.
+    checked: 2026-12-26
+
+prop:subrepresentations-group-algebra:
+  - decl: Subrepresentation.subrepresentationSubmoduleOrderIso
+    match: general
+    note: >-
+      The order isomorphism for a monoid over a commutative semiring keeps the
+      underlying subsets in both directions. Take a finite group and a field.
+    checked: 2026-12-26
+
+prop:intertwiner-kernel-image:
+  - decl: [Representation.IntertwiningMap.ker, Representation.IntertwiningMap.range]
+    match: general
+    note: >-
+      For representations of a monoid over a semiring, the kernel and image are
+      given as subrepresentations of the source and target, respectively.
+    checked: 2026-12-26
+
+def:permutation-and-regular-representations:
+  - decl: [Representation.linearize, Representation.linearize_single, Representation.ofMulAction, Representation.leftRegular]
+    match: definition
+    note: >-
+      Both constructions use the free module over a semiring on a set with a monoid
+      action. The basis vector at x has coefficient 1 at x and 0 elsewhere.
+      Left multiplication on the monoid gives the regular representation.
+    checked: 2026-12-26
+
+prop:regular-representation-evaluation:
+  - decl: [Representation.leftRegularMapEquiv, Representation.leftRegularMapEquiv_symm_single]
+    match: general
+    note: >-
+      For any monoid over a commutative semiring, evaluation uses the basis vector
+      at the identity. The second declaration gives the inverse on each basis vector.
+    checked: 2026-12-26
+
+def:dual-group-representation:
+  - decl: [Representation.dual, Representation.dual_apply]
+    match: definition
+    note: >-
+      For a group acting on a module over a commutative semiring, g acts on the
+      algebraic dual by the transpose of the action of g⁻¹.
+    checked: 2026-12-26
+
+prop:representation-dual-tensor-hom:
+  - decl: [Representation.Equiv.dualTensorHom, FDRep.dualTensorIsoLinHom]
+    match: general
+    note: >-
+      The group can be arbitrary. Both versions use finite-dimensional spaces V and W
+      over a field and send f ⊗ w to the map v ↦ f(v)w. In the second, W is an
+      object of the category of finite-dimensional representations. In this
+      version V, the underlying space of W, and the field share a universe.
+      The group may lie in a different universe.
+    checked: 2026-12-26
+
+prop:finite-group-invariant-projection:
+  - decl: [Representation.averageMap, Representation.isProj_averageMap]
+    match: general
+    note: >-
+      Over a commutative ring in which the group order is invertible, the average
+      takes values in the invariant submodule and fixes it pointwise. These two
+      properties give idempotence and the asserted image.
+    checked: 2026-12-26
+
+# Characters of finite groups
+
+def:finite-group-representation-character:
+  - decl: [Representation.character, FDRep.character]
+    match: definition
+    note: >-
+      Both definitions take the trace of the action of a monoid element over a
+      field. The first allows arbitrary dimension and sets the trace to zero
+      when there is no finite basis. In FDRep the finite-dimensional space
+      and the field share a universe, and the monoid may lie in another.
+      Degree and irreducible character are the terminology of the page.
+    checked: 2026-12-26
+
+prop:representation-character-basic-properties:
+  - decl: [Representation.char_iso, Representation.char_conj, Representation.char_one, FDRep.char_iso, FDRep.char_conj, FDRep.char_one]
+    match: general
+    note: >-
+      Any field suffices. Invariance under isomorphism and the value at the
+      identity hold for monoids, and conjugacy invariance holds for all groups.
+      The dimension is read in the field. The unbundled isomorphism and
+      conjugacy results allow arbitrary dimensions. In FDRep the spaces and
+      the field share a universe, and the monoid or group may lie in another.
+    checked: 2026-12-26
+
+prop:characters-of-representation-operations:
+  - decl: [Representation.char_tensor, Representation.char_dual, Representation.char_linHom, FDRep.char_tensor, FDRep.char_dual, FDRep.char_linHom]
+    match: general
+    note: >-
+      Over any field the tensor formula holds for monoids and the other two
+      formulas hold for groups. In the formula for linear maps from V to W
+      it is the character of V that is evaluated at g⁻¹. In FDRep the spaces and
+      the field share a universe, and the monoid or group may lie in another.
+    checked: 2026-12-26
+
+prop:finite-group-character-values-integral:
+  - decl: [Representation.isIntegral_character, FDRep.isIntegral_character]
+    match: general
+    note: >-
+      For a finite group over any field the character values are integral over ℤ.
+      Over ℂ these are algebraic integers. In FDRep the space and the field
+      share a universe, and the group may lie in another.
+    checked: 2026-12-26
+
+lem:average-character-invariants:
+  - decl: [Representation.card_inv_mul_sum_char_eq_finrank, FDRep.average_char_eq_finrank_invariants]
+    match: general
+    note: >-
+      The equality holds in any field in which the order of the finite group is
+      invertible. The dimension of the invariant subspace is cast into that field.
+      In FDRep the space and the field share a universe, and the group may
+      lie in another.
+    checked: 2026-12-26
+
+prop:character-inner-product-intertwiner-dimension:
+  - decl: [Representation.card_inv_mul_sum_char_mul_char_eq_finrank, FDRep.scalar_product_char_eq_finrank_equivariant]
+    match: general
+    note: >-
+      For characters χ of V and ψ of W, the average of ψ(g)χ(g⁻¹) equals the
+      dimension of the intertwiners from V to W, read in any field in which
+      the group order is invertible. The proof here identifies χ(g⁻¹) with the
+      complex conjugate of χ(g) and verifies the inner product on class functions.
+      In FDRep the spaces and the field share a universe, and the group may
+      lie in another.
+    checked: 2026-12-26
+
+thm:orthogonality-of-irreducible-characters:
+  - decl: [Representation.char_orthonormal, FDRep.char_orthonormal]
+    match: general
+    note: >-
+      Take W first and V second. Over any algebraically closed field in which
+      the group order is invertible, the character of V is evaluated at g⁻¹.
+      Over ℂ this gives the conjugate of its value at g. Irreducibility
+      is expressed by simplicity of the order of subrepresentations in the
+      first version and simplicity of the object in the second. The first
+      derives finite dimension from irreducibility for the finite group.
+      In FDRep the spaces and the field share a universe, and the group may
+      lie in another.
+    checked: 2026-12-26
+
+lem:irreducible-representation-endomorphism-dimension:
+  - decl: FDRep.simple_iff_end_is_rank_one
+    match: general
+    note: >-
+      The field is algebraically closed and the group order is nonzero in it.
+      The group, field, and underlying space are in the same universe.
+      A simple object is a nonzero representation with no nonzero proper
+      subrepresentation. The dimension of its endomorphism space is taken
+      as a natural number. The equivalence includes the zero representation.
+    checked: 2026-12-26
+
+cor:irreducibility-character-norm-one:
+  - decl: FDRep.simple_iff_char_is_norm_one
+    match: general
+    note: >-
+      Over an algebraically closed field of characteristic zero, simplicity
+      is equivalent to the sum of χ(g)χ(g⁻¹) being the group order, where χ
+      is the character of V. The group, field, and underlying space are in
+      the same universe.
+      Over ℂ the summand is |χ(g)|². Dividing by the group order gives the
+      criterion on this page.
+    checked: 2026-12-26

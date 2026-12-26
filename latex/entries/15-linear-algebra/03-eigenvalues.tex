@@ -24,13 +24,13 @@ $p\mapsto p(f)$ respects sums and products, and the endomorphisms $p(f)$ commute
 endomorphism $v\mapsto\lambda v$. A polynomial is \emph{monic} if its leading coefficient is $1$.
 
 \begin{definition}[Trace of a matrix]\label{def:matrix-trace}
-\source{\cite[Chapter~XIII, Section~1, p.~505]{Lang2002}}
+\source{\cite[Chapter~V, Section~3, p.~218]{Knapp2016a} (over a field); \cite[Chapter~XIII, Section~1, p.~505]{Lang2002}}
 The \emph{trace} of a matrix $A=(a_{ij})\in M_n(R)$ is $\operatorname{tr}A=a_{11}+a_{22}+\dots+a_{nn}$.
 \end{definition}
 
 \begin{proposition}[Trace of a product]\label{prop:trace-of-a-product}
 \uses{def:matrix-trace}
-\source{\cite[Chapter~XIII, Section~1, p.~505]{Lang2002}}
+\source{\cite[Chapter~II, p.~77]{Knapp2016a} (for similar matrices over a field); \cite[Chapter~XIII, Section~1, p.~505]{Lang2002}}
 If $A\in M_{m,n}(R)$ and $B\in M_{n,m}(R)$, then $\operatorname{tr}(AB)=\operatorname{tr}(BA)$. In particular
 $\operatorname{tr}(P^{-1}AP)=\operatorname{tr}A$ for $A\in M_n(R)$ and every invertible $P\in M_n(R)$.
 \end{proposition}
@@ -42,7 +42,7 @@ Both traces are equal to $\sum_{i=1}^m\sum_{j=1}^na_{ij}b_{ji}$. For the second 
 
 \begin{definition}[Characteristic polynomial]\label{def:characteristic-polynomial-endomorphism}
 \uses{def:determinant, def:determinant-endomorphism, def:matrix-trace, prop:trace-of-a-product, thm:determinant-product, prop:bases-of-free-modules}
-\source{\cite[Chapter~XIV, Section~3, p.~561, and Chapter~XIII, Section~4, p.~511]{Lang2002}}
+\source{\cite[Chapter~V, Section~3, p.~218]{Knapp2016a} (over a field); \cite[Chapter~XIV, Section~3, p.~561, and Chapter~XIII, Section~4, p.~511]{Lang2002}}
 The \emph{characteristic polynomial} of a matrix $A\in M_n(R)$ is the determinant
 \[
 \chi_A=\det(t\,1_n-A)\in R[t]
@@ -57,7 +57,7 @@ characteristic polynomials and all traces are equal.
 
 \begin{proposition}[Coefficients and computation of the characteristic polynomial]\label{prop:characteristic-polynomial}
 \uses{def:characteristic-polynomial-endomorphism, def:adjugate, def:matrix-trace}
-\source{\cite[Chapter~XIV, Section~3, pp.~561--563, and Theorems~3.7 and~3.8]{Lang2002}}
+\source{\cite[Chapter~V, Section~3, p.~218, and Proposition~5.11, pp.~223--224]{Knapp2016a} (over a field); \cite[Chapter~XIV, Section~3, pp.~561--563, and Theorems~3.7 and~3.8]{Lang2002}}
 Let $A\in M_n(R)$.
 \begin{enumerate}
 \item We have $\chi_A=\sum_{k=0}^n(-1)^ks_k(A)\,t^{n-k}$, where $s_k(A)$ is the sum of the principal $k$-minors of $A$. In particular
@@ -94,7 +94,7 @@ in (3), where $B$ is the matrix of $f|_U$ and $D$ is the matrix of $\bar f$.
 \begin{theorem}[Cayley--Hamilton theorem]\label{thm:cayley-hamilton}
 \uses{def:characteristic-polynomial-endomorphism}
 \origin{\cite[Articles~21--23]{Cayley1858}}
-\source{\cite[Chapter~XIV, Theorem~3.1]{Lang2002}}
+\source{\cite[Theorem~5.9, p.~221]{Knapp2016a} (over a field); \cite[Chapter~XIV, Theorem~3.1]{Lang2002}}
 For every matrix $A\in M_n(R)$ we have $\chi_A(A)=0$. For every endomorphism $f$ of a module over $R$ with a finite basis we have $\chi_f(f)=0$.
 \end{theorem}
 
@@ -297,6 +297,8 @@ The page follows Section~3 of Chapter~XIV of the book of Lang \cite{Lang2002}, w
 rings by means of the adjugate; the comparison of $AB$ and $BA$ is Exercise~3 of the same chapter. Axler \cite{Axler2024} proves the
 existence of eigenvalues without determinants, which come only in his last chapter; his results are for vector spaces over the real and the
 complex numbers.
+The characteristic polynomial and the Cayley--Hamilton theorem over a field are also in the book of Knapp \cite[Chapter~V]{Knapp2016a},
+which is freely available.
 
 % formalisation-note
 

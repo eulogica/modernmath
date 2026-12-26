@@ -347,7 +347,7 @@ $0$.
 :::{prf:theorem} Measures determined by continuous functions
 :label: thm-measures-determined-by-continuous-functions
 
-Let $X$ and $Y$ be metrizable spaces.
+Let $X$ and $Y$ be perfectly normal spaces, for example metrizable spaces.
 
 1. Let $\mu$ and $\nu$ be finite Borel measures on $X$ such that $\int f\,d\mu=\int f\,d\nu$ for every bounded continuous function
    $f\colon X\to[0,\infty)$. Then $\mu=\nu$.
@@ -360,9 +360,9 @@ Let $X$ and $Y$ be metrizable spaces.
 :::
 
 :::{prf:proof}
-Let $d$ be a metric that defines the topology of $X$, and let $F\subseteq X$ be a nonempty closed set. The functions
-$f_n(x)=\max(0,1-n\,d(x,F))$ are continuous with values in $[0,1]$, and they decrease to the indicator function $1_F$. For $F=\varnothing$
-let $f_n=0$.
+Let $F\subseteq X$ be a closed set. There is a continuous function $h\colon X\to[0,1]$ with $F=h^{-1}(0)$
+({prf:ref}`thm-perfectly-normal-zero-sets`). The functions $f_n=(1-h)^n$ are continuous with values in $[0,1]$, and they decrease to the
+indicator function $1_F$.
 
 (1) By dominated convergence $\mu(F)=\lim\int f_n\,d\mu=\lim\int f_n\,d\nu=\nu(F)$ for every closed set $F$. The closed sets form a
 $\pi$-system that contains $X$ and generates the Borel sets. So $\mu=\nu$ by {prf:ref}`thm-uniqueness-of-measures`.

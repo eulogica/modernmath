@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Data for the map of the encyclopaedia, read from the LaTeX sources.
 
-Both versions show the same map on their front page, drawn by the widget
-myst/widgets/encyclopaedia-map.mjs: the MyST version through myst/tools/site_map.py,
-which runs before `myst build`, and the LaTeX version through postprocess.py. This
+The LaTeX version shows the map on its front page, drawn by the widget
+myst/widgets/encyclopaedia-map.mjs, through postprocess.py. This
 module reads latex/modernmath.tex and the entries of every part (standard library only, so it
 runs before anything is built) and returns:
 
@@ -20,7 +19,7 @@ runs before anything is built) and returns:
     proofs each one illustrates (\\illustrates);
   * the subsections, and the subsection of each statement and each proof.
 
-map_data() turns these into the widget's data, with links for either version.
+map_data() turns these into the widget's data.
 relocated() tells both sites where to show each proof: every proof is shown, folded,
 under its statement, and cites the statements it uses by link.
 myst/tools/site_map.py also gives the statements of the MyST version these
@@ -400,9 +399,8 @@ def myst_slug(stem):
     return layout.myst_slug(stem)
 
 
-def map_data(src, version):
-    """The widget's data. version is "myst" (links relative to the MyST front page) or
-    "latex" (links relative to the LaTeX front page)."""
+def map_data(src):
+    """The widget's data, with links relative to the front page of the LaTeX version."""
     starts = dict(layout.strands())
     strands, strand_of = [], {}
     current = False  # whether the entry is in a strand: not after a part's introduction
@@ -420,8 +418,6 @@ def map_data(src, version):
     st = {s["label"]: s for s in src["statements"]}
 
     def href(e, label=None):
-        if version == "myst":
-            return myst_slug(e["file"]) + (f"#{layout.myst_id(label)}" if label else "")
         page = e["label"].replace(":", "-") + ".html"
         return page + (f"#{label}" if label else "")
 
@@ -475,8 +471,7 @@ def map_data(src, version):
     return dict(parts=parts, partEdges=[list(e) for e in pedges],
                 strands=strands, entries=entries, entryEdges=sorted(reduce_edges(eedges)),
                 nodes=nodes, edges=induced(results, pred), edgesWithDefs=induced(with_defs, pred),
-                proofTree="proof-tree/" if version == "myst" else "../proof-tree/",
-                version=version)
+                proofTree="../proof-tree/")
 
 
 def links_summary(lean):

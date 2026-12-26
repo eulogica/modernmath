@@ -12,9 +12,9 @@ most, the integral with its theorems on limits and on products, the convergence 
 measurable functions, measures with signed, complex, and vector values, and measures on topological
 spaces and on groups. Permanent tags assigned in this area begin with S.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/28-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/28-XX/) shows the area with its
+sub-areas and subjects.
 *28Axx Classical measure theory* treats [sigma-algebras, measures, the extension of a measure from
 a semiring of sets and its uniqueness, and Lebesgue measure on the
 line](#sec-measures-and-extension); [products and other constructions of measurable
@@ -37,8 +37,11 @@ theorem](#sec-radon-nikodym-theorem); [Kolmogorov's extension theorem for measur
 products](#sec-kolmogorov-extension-theorem); [Hausdorff measures and the Hausdorff
 dimension](#sec-hausdorff-measures); [linear images of Lebesgue measure and the volumes of
 balls](#sec-volumes-in-finite-dimensional-spaces); [covering theorems for families of
-balls](#sec-covering-theorems); and the [differentiation of measures, with Lebesgue's density
-theorem](#sec-differentiation-of-measures). *28Bxx Set functions, measures and integrals with values
+balls](#sec-covering-theorems); the [differentiation of measures, with Lebesgue's density
+theorem](#sec-differentiation-of-measures); the [weak convergence of measures, with the portmanteau
+theorem](#sec-weak-convergence-of-measures); [tight sets of measures and Prokhorov's
+theorem](#sec-prokhorov-theorem); and the [measurable space of all measures on a space, with the Giry
+monad](#sec-giry-monad). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
 space](#sec-vector-measures); and the [integrals with respect to

@@ -10,9 +10,8 @@ Mathematics Subject Classification. Permanent tags assigned in this area begin
 with T.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/33-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/33-XX/) shows the area with
+its sub-areas and subjects.
 
 *33Bxx Elementary classical functions* treats [the gamma function](#sec-gamma-function), with its functional
 equation, its poles, the reflection formula, the duplication formula, and the Bohr–Mollerup theorem, and [the beta function](#sec-beta-function), which is expressed in terms of the gamma function.

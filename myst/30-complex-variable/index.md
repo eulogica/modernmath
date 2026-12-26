@@ -15,9 +15,9 @@ Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area
-with its sub-areas and subjects. *30Axx General properties of functions of one complex variable* treats holomorphic
+codes; the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area with
+its sub-areas and subjects. *30Axx General properties of functions of one complex
+variable* treats holomorphic
 functions, the Cauchy–Riemann equations, and power series
 ([](#sec-holomorphic-functions)). *30Cxx Geometric function theory* treats the
 identity theorem, the maximum modulus principle, and the open mapping theorem

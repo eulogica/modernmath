@@ -1,5 +1,5 @@
-/* The pages of the areas of AREA_LAYOUT (/msc/03-XX/) and of their sub-areas, written by area_page() in
-   msc/tools/pages.py: the look of the MyST pages, whose theme gives the colours, the sizes and
+/* The pages of the areas of AREA_LAYOUT (/msc/03-XX/), of their sub-areas and of their subjects, written by
+   area_page() in msc/tools/pages.py: the look of the MyST pages, whose theme gives the colours, the sizes and
    the places used here. Loaded after msc.css, which draws the lists of classes and the
    neighbourhood in the cross-reference graph; the colours below replace its own. */
 :root{--bg:light-dark(#ffffff,#1c1917);--ink:light-dark(#111827,#ffffff);--text:light-dark(#44403c,#d6d3d1);--mute:light-dark(#4b5563,#b3b0ad);--line:light-dark(#e5e7eb,#44403c);--strong:light-dark(#d1d5db,#6b7280);--panel:light-dark(#f9fafb,#292524);--surface:light-dark(#f3f4f6,#1e293b);--field:light-dark(#f9fafb,#334155);--link:light-dark(#1d4ed8,#60a5fa);--under:light-dark(#60a5fa,#3b82f6);--shadow:light-dark(rgb(0 0 0/.12),rgb(0 0 0/.35))}
@@ -50,6 +50,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .side a.on{background:light-dark(#dbeafe,#1e3a5f)}
 .side ul ul{margin:0 0 6px 8px;padding-left:4px;border-left:1px solid var(--line);font-size:15px;line-height:21px}
 .side ul ul a{padding:6px 8px}
+.side ul ul ul{font-size:14px;line-height:19px}
 .side .faint:not(.on){opacity:.65}
 .side .links{display:none;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font-weight:500}
 .area main{max-width:none;margin:0;padding:34px 0 40px}
@@ -60,7 +61,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .area .crumbs a svg{width:1rem;height:1rem}
 .area .crumbs>svg{width:.75rem;height:.75rem;opacity:.6}
 .area .crumbs span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.area h1{color:var(--ink);font-size:36px;line-height:40px;font-weight:800;letter-spacing:normal;margin:22px 0 14px}
+.area h1{color:var(--ink);font-size:36px;line-height:40px;font-weight:800;letter-spacing:normal;text-wrap:wrap;margin:22px 0 14px}
 .area h2{color:var(--ink);font-size:24px;line-height:32px;font-weight:700;margin:40px 0 16px}
 .area h3{color:var(--ink);font-size:18px;line-height:28px;font-weight:600;margin:0}
 .area .kind{color:var(--mute);font-size:15px;margin:0 0 24px}
@@ -77,7 +78,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .area .guide li{margin:0 0 12px;line-height:24px}
 .area .guide li span{color:var(--mute);line-height:20px;margin-top:2px}
 
-/* The sub-areas, as the dropdowns of the MyST pages */
+/* What a class holds (sub-areas, subjects or pages), as the dropdowns of the MyST pages */
 .heading{display:flex;align-items:baseline;justify-content:space-between}
 .area .fold{color:var(--link);font-size:15px;font-weight:500}
 .area .fold:hover{text-decoration:underline}
@@ -98,8 +99,9 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .sub .held>li{margin:0 0 14px}
 .area .sub .held>li>a{color:var(--ink);font-weight:600;text-decoration:none}
 .area .sub .held>li>a:hover{text-decoration:underline}
-.sub .held ul{margin:2px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line);columns:2 18rem;column-gap:28px}
-.sub .held ul li{break-inside:avoid;padding:2px 0;line-height:24px}
+.sub .held ul{margin:2px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line)}
+.sub .held ul,.sub .to+ul:not(.held),.sub .named{columns:2 18rem;column-gap:28px}
+.sub .held ul li,.sub .to+ul:not(.held) li,.sub .named li{break-inside:avoid;padding:2px 0;line-height:24px}
 .sub h4{font-size:14px;line-height:20px;font-weight:500;color:var(--mute);margin:4px 0 6px}
 .sub .empty{columns:2 18rem;column-gap:28px;font-size:14px;line-height:20px}
 .sub .empty li{break-inside:avoid;padding:2px 0}
@@ -107,8 +109,14 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .area .sub .empty a:hover{text-decoration:underline}
 .sub .empty .code{margin:0;font-weight:500}
 .sub .to{margin:0 0 12px}
+.sub.rest{margin-top:20px}
+/* A page on the page of its subject: its title is a link, and the rest of the bar unfolds it. */
+.area .entry h3 a{color:var(--link);text-decoration:underline 1.6px var(--under);text-underline-offset:2.4px}
+.area .entry h3 a:hover{text-decoration-thickness:2.4px}
+.entry .n{color:var(--mute)}
+.entry .body p{max-width:46rem;margin:0 0 12px}
 
-/* The pages under other classes that belong to a sub-area too */
+/* The pages under other classes that belong to a sub-area or a subject too */
 .related>p{color:var(--mute);margin:-8px 0 10px}
 .related ul{list-style:none;margin:0;padding:0;columns:2 20rem;column-gap:28px}
 .related li{break-inside:avoid;padding:3px 0;line-height:24px}

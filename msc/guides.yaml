@@ -10,7 +10,8 @@
 #   about        paragraphs; [text](stem) links to an entry, named by its stem (entries.tsv),
 #                and [text](03E15) to the page of a class
 #   start        groups of entries, each with its link text and what the reader finds there;
-#                left out for a sub-area with few entries, which its page lists right below
+#                left out for a sub-area with few entries, which its page lists right below, and
+#                for an area of AREA_LAYOUT, whose page goes on to its sub-areas
 #
 # The rules for content apply (AGENTS.md): a guide says only what its entries state and, of
 # what a sub-area is for, what the titles of its subjects in MSC2020 say.
@@ -19,7 +20,7 @@
   topics: model theory, computability, and set theory
   description: >-
     An introduction to mathematical logic: first-order structures, Turing machines, ordinals,
-    cardinals, forcing, and Borel sets, and where to start reading.
+    cardinals, forcing, and Borel sets.
   about:
     - >-
       This area holds model theory, computability, and set theory, with pages on proof theory,
@@ -36,37 +37,6 @@
       set theory studies the Borel sets of Polish spaces, and
       [Borel reducibility](03-mathematical-logic/09-borel-reducibility) compares the difficulty
       of classification problems.
-  start:
-    - heading: Model theory and computability
-      entries:
-        - entry: 03-mathematical-logic/35-first-order-structures
-          text: First-order languages and structures
-          about: Languages, the structures that interpret them, and the maps between structures.
-        - entry: 03-mathematical-logic/37-ultraproducts-compactness
-          text: Ultraproducts and the compactness theorem
-          about: Why a theory has a model as soon as each of its finite subsets has one.
-        - entry: 03-mathematical-logic/47-turing-machines
-          text: Turing machines
-          about: What they are, and why they compute exactly the partial recursive functions.
-    - heading: Set theory
-      entries:
-        - entry: 03-mathematical-logic/52-ordinals
-          text: Ordinals
-          about: Well-ordered sets, transfinite induction and recursion, and ordinal arithmetic.
-        - entry: 03-mathematical-logic/53-cardinals
-          text: Cardinals
-          about: The comparison of the sizes of sets, their arithmetic, and Cantor's theorem.
-        - entry: 03-mathematical-logic/63-forcing-notions
-          text: Forcing notions and generic filters
-          about: Conditions, dense sets, and the Rasiowa–Sikorski lemma.
-    - heading: Descriptive set theory
-      entries:
-        - entry: 03-mathematical-logic/02-standard-borel-spaces
-          text: Standard Borel spaces
-          about: The definition, and why a standard Borel space is determined by its cardinality.
-        - entry: 03-mathematical-logic/09-borel-reducibility
-          text: Borel reducibility
-          about: Reductions and embeddings between equivalence relations.
 03Axx:
   title: Philosophical aspects of logic and foundations
   topics: MSC2020 subjects

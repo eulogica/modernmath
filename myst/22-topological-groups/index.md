@@ -15,10 +15,9 @@ compact groups and Moore groups; topological groupoids and their
 cohomology; semigroups of ultrafilters; increasing unions of groups, free Boolean groups, and Bohr compactifications; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its sub-areas and
-subjects. *22Axx Topological and differentiable algebraic systems* covers
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its
+sub-areas and subjects. *22Axx Topological and differentiable algebraic systems* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
 [subgroups, quotients, products, inverse limits, the isomorphism theorems, and short exact sequences](#sec-subgroups-quotients-products),
 [separation](#sec-separation), where a $T_0$ group turns out to be completely regular,

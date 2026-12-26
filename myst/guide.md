@@ -7,8 +7,8 @@ description: How to read ModernMath (its two versions, permanent tags, the flags
 
 This guide explains how to read ModernMath, how its pages are written and reviewed,
 how they may be reused, where programs find copies of them, and what each of its areas treats. The
-[front page](index.md) shows the same areas on a map, with their pages by
-sub-area.
+[front page](index.md) lists the same areas, and the
+[tree of ModernMath](https://modernmath.com/msc/) shows the pages of each by sub-area and subject.
 
 ## How to read ModernMath
 

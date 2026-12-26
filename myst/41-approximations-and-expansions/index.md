@@ -9,9 +9,9 @@ This area of [ModernMath](#sec-modernmath) is the area 41-XX of MSC2020, the Mat
 Classification. Its pages treat the approximation of functions by simpler functions, and in
 particular the error of the approximation. Permanent tags assigned in this area begin with Z5.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/41-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/41-XX/) shows the area with its
+sub-areas and subjects.
 *41Axx Approximations and expansions* treats [Bernstein polynomials, interpolation, the best
 approximation by polynomials, and its error](#sec-approximation-by-polynomials).
 

@@ -12,10 +12,9 @@ spaces, and the fundamentals of the theory of Banach algebras, C\*-algebras,
 and von Neumann algebras. Permanent tags assigned in this area begin with H; items that
 already had a tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/46-XX/) shows the area with its sub-areas and
-subjects. *46Axx Topological linear spaces and related structures* treats
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/46-XX/) shows the area with its
+sub-areas and subjects. *46Axx Topological linear spaces and related structures* treats
 [the Hahn–Banach theorem in its analytic and geometric
 forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,

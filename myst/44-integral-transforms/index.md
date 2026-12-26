@@ -9,9 +9,9 @@ This area of [ModernMath](#sec-modernmath) is the area 44-XX of MSC2020, the Mat
 Classification. Its pages treat transforms that are given by integrals, such as the Laplace
 transform. Permanent tags assigned in this area begin with Z8.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/44-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/44-XX/) shows the area with its
+sub-areas and subjects.
 *44Axx Integral transforms, operational calculus* treats [the Laplace transform of functions and
 of measures](#sec-laplace-transform).
 

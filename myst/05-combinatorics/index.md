@@ -47,9 +47,9 @@ principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, t
 [semistandard Young tableaux](#sec-semistandard-tableaux). Permanent tags assigned in this area begin with L.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
-with its sub-areas and subjects. The graphs in which every edge has an inverse edge and the trees on which groups act are treated in
+codes; the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area with
+its sub-areas and subjects. The graphs in which every edge has an inverse edge and the
+trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
 finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
 [Möbius function of a partially ordered set](#sec-incidence-algebras), which generalises the principle of

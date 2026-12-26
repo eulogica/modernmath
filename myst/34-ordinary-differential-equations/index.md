@@ -14,9 +14,8 @@ Its pages treat local integral curves of time-dependent vector fields. In the su
 **Conventions.** On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of {prf:ref}`def-normed-space`, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in {prf:ref}`def-integral-curve`. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/34-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/34-XX/) shows the area with
+its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1

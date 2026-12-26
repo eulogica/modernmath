@@ -1,25 +1,29 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, and conditional expectations."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations, convergence in distribution, and characteristic functions."
 ---
 
 (sec-about-probability)=
 # Probability theory and stochastic processes
 
 This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat probability spaces, random variables, independence, and conditional
-expectations. Permanent tags assigned in this area begin with Y.
+Classification. Its pages treat probability spaces, random variables, independence, conditional
+expectations, convergence in distribution, and characteristic functions. Permanent tags assigned in this area begin with Y.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its
+sub-areas and subjects.
 *60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
 probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
 law](#sec-probability-spaces-and-independence); and the [conditional expectation given a
-$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation).
+$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation). *60Bxx Probability theory on
+algebraic and topological structures* treats the [convergence of random variables in
+distribution](#sec-convergence-in-distribution). *60Exx Distribution theory* treats [characteristic
+functions, with Lévy's continuity theorem](#sec-characteristic-functions).
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
-particular on the pages on [measures and their extension](#sec-measures-and-extension) and on the
-[Radon–Nikodym theorem](#sec-radon-nikodym-theorem). Probability
+particular on the pages on [measures and their extension](#sec-measures-and-extension), on the
+[Radon–Nikodym theorem](#sec-radon-nikodym-theorem), and on the [weak convergence of
+measures](#sec-weak-convergence-of-measures). Probability
 measures with only the values zero and one are treated on the page on [standard Borel
 spaces](#sec-standard-borel).
 

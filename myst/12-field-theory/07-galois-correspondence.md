@@ -204,6 +204,9 @@ Artin (Chapter VI, Theorem 1.8 of {cite}`Lang2002`). The proof on this page, whi
 of the primitive element, follows Lang's. The characterisations and the correspondence follow the
 same book (Chapter VI, Section 1 of {cite}`Lang2002`) and the Stacks Project (Tag 09DW of
 {cite}`StacksProject`).
+The characterisations and the Galois group of a polynomial are also in the book of Milne (Chapters
+3 and 4 of {cite}`Milne2022`), and the characterisations in those of Knapp (Chapter IX of
+{cite}`Knapp2016a` and Chapter VII of {cite}`Knapp2016b`). These books are freely available.
 
 The correspondence for infinite extensions uses a topology on the Galois group. [](#sec-profinite)
 treats this correspondence and its history.

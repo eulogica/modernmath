@@ -9,9 +9,9 @@ This area of [ModernMath](#sec-modernmath) is the area 08-XX of MSC2020, the Mat
 Classification. Its pages treat sets with operations in general, without fixing which operations
 there are. Permanent tags assigned in this area begin with ZJ.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/08-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/08-XX/) shows the area with its
+sub-areas and subjects.
 *08Bxx Varieties* treats [congruences, products, free algebras, and the classes of algebras that
 are defined by identities](#sec-varieties-of-algebras).
 

@@ -328,6 +328,9 @@ for each root and gives the splitting field in one step.
 
 The other proofs follow the book of Lang (Chapter V, Sections 2 and 3 of {cite}`Lang2002`) and the
 Stacks Project (Tag 09FA of {cite}`StacksProject`).
+Splitting fields, algebraic closures, and normal extensions are also treated in the books of Milne
+(Chapters 2, 3, and 6 of {cite}`Milne2022`) and Knapp (Chapter IX of {cite}`Knapp2016a` and
+Chapter VII of {cite}`Knapp2016b`), which are freely available.
 
 % formalisation-note
 

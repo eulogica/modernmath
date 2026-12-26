@@ -296,6 +296,8 @@ stem	primary	secondary	note
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
 20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
+20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
+20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -359,6 +361,9 @@ stem	primary	secondary	note
 28-measure-and-integration/26-volumes-in-finite-dimensional-spaces	28A75	26B15 51M25	integrals in several variables (26B15); volumes of balls and parallelepipeds (51M25)
 28-measure-and-integration/27-covering-theorems	28A75	28A15	the differentiation of set functions (28A15)
 28-measure-and-integration/28-differentiation-of-measures	28A15	28A75 11K60 46G05	covering theorems (28A75); Diophantine approximation (11K60); functions with values in Banach spaces (46G05)
+28-measure-and-integration/29-weak-convergence-of-measures	28A33	60B10 46E27	probability measures (60B10); measures as functionals on spaces of functions (46E27)
+28-measure-and-integration/30-tight-sets-of-measures	28A33	60B10 60B05 54E35	probability measures (60B10, 60B05); metrics on spaces of measures (54E35)
+28-measure-and-integration/31-spaces-of-measures-giry-monad	28A33	18C15 60A10	monads (18C15); probability measures (60A10)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 28-measure-and-integration/19-vector-measures	28B05	46G10 28A33	measures with values in Banach spaces (46G10)
 28-measure-and-integration/20-integrals-for-vector-measures	28B05	46G10 28A35	measures with values in Banach spaces (46G10); products of measures (28A35)
@@ -731,6 +736,8 @@ stem	primary	secondary	note
 55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem; aspherical spaces (55P20) and the homology of groups (20J06)
 55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
+55-algebraic-topology/17-simplex-category-and-simplicial-operators	55U10		finite ordinals and simplicial operators
+55-algebraic-topology/18-nondegenerate-simplices-and-skeleta	55U10		nondegenerate decomposition and skeletal attachments
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
@@ -746,5 +753,7 @@ stem	primary	secondary	note
 58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
 60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
+60-probability/03-characteristic-functions	60E10	60B10 42B10	convergence of probability measures (60B10); Fourier transforms in several variables (42B10)
+60-probability/04-convergence-in-distribution	60B10	60F05 60E10	weak limit theorems (60F05); characteristic functions (60E10)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

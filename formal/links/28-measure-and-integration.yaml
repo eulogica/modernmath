@@ -2227,11 +2227,13 @@ thm:vitali-caratheodory:
 
 thm:measures-determined-by-continuous-functions:
   - decl: [MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure,
+      MeasureTheory.ext_of_forall_integral_eq_of_IsFiniteMeasure,
       Measure.ext_of_integral_mul_boundedContinuousFunction,
       Measure.eq_prod_of_integral_mul_boundedContinuousFunction]
     match: partial
     note: >-
-      These are (1), (2), and (3), for spaces in which the indicator functions
+      The first two are (1), for functions with values in [0, ∞) and for real
+      functions, and the others are (2) and (3), for spaces in which the indicator functions
       of the closed sets are limits of decreasing sequences of bounded
       continuous functions; metrizable spaces have this property. In the last
       two the functions f and g range over all bounded continuous real
@@ -2793,4 +2795,335 @@ thm:limsup-of-neighbourhoods:
       The first is (1) for the closed neighbourhoods, which by the last is the
       same up to a null set, the second is (2), and the last is (3). The indices
       can moreover be restricted by a condition.
+    checked: 2026-12-26
+
+# 29-weak-convergence-of-measures
+
+def:weak-topology-on-measures:
+  - decl: [MeasureTheory.FiniteMeasure, MeasureTheory.ProbabilityMeasure,
+      MeasureTheory.FiniteMeasure.instTopologicalSpace,
+      MeasureTheory.FiniteMeasure.toWeakDualBCNN]
+    match: definition
+    note: >-
+      The first two are the types of the finite measures and of the probability
+      measures. The topology is induced by the map to the weak dual of the space
+      of the bounded continuous functions with values in [0, ∞), which is the
+      last declaration.
+    checked: 2026-12-26
+
+prop:weak-topology-on-measures:
+  - decl: [MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_tendsto,
+      MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_rclike_tendsto,
+      MeasureTheory.FiniteMeasure.tendsto_iff_forall_lintegral_tendsto,
+      MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto,
+      MeasureTheory.FiniteMeasure.continuous_iff_forall_continuous_integral,
+      MeasureTheory.FiniteMeasure.continuous_mass,
+      MeasureTheory.FiniteMeasure.tendsto_zero_of_tendsto_zero_mass,
+      MeasureTheory.FiniteMeasure.tendsto_normalize_iff_tendsto,
+      MeasureTheory.FiniteMeasure.tendsto_iff_weakDual_tendsto,
+      MeasureTheory.ProbabilityMeasure.toFiniteMeasure_isEmbedding]
+    match: same
+    note: >-
+      Convergence is stated along a filter. The first four are (1), the fifth is
+      (2), the next two are statements in (3), whose sums and multiples are
+      treated by instances without a name, tendsto_normalize_iff_tendsto is (4),
+      and tendsto_iff_weakDual_tendsto is (5) for functions with values in [0,
+      ∞). The last says that the topology on the probability measures is the
+      induced one.
+    checked: 2026-12-26
+
+thm:weak-limits-unique:
+  - decl: [MeasureTheory.FiniteMeasure.t2Space,
+      MeasureTheory.ProbabilityMeasure.t2Space,
+      MeasureTheory.FiniteMeasure.isEmbedding_toWeakDualBCNN]
+    match: partial
+    note: >-
+      The hypothesis is the class HasOuterApproxClosed: the indicator function
+      of every closed set is a limit of a sequence of bounded continuous
+      functions that lie above it. Mathlib proves it for pseudometrizable
+      spaces. The last declaration says moreover that the space of the finite
+      measures is embedded in the weak dual.
+    checked: 2026-12-26
+
+thm:portmanteau:
+  - decl: [MeasureTheory.limsup_measure_closed_le_iff_liminf_measure_open_ge,
+      MeasureTheory.tendsto_measure_of_null_frontier,
+      MeasureTheory.FiniteMeasure.limsup_measure_closed_le_of_tendsto,
+      MeasureTheory.ProbabilityMeasure.limsup_measure_closed_le_of_tendsto,
+      MeasureTheory.ProbabilityMeasure.le_liminf_measure_open_of_tendsto,
+      MeasureTheory.ProbabilityMeasure.tendsto_measure_of_null_frontier_of_tendsto,
+      MeasureTheory.limsup_measure_closed_le_of_forall_tendsto_measure,
+      MeasureTheory.tendsto_of_forall_isOpen_le_liminf,
+      MeasureTheory.tendsto_of_forall_isClosed_limsup_le,
+      MeasureTheory.tendsto_iff_forall_lipschitz_integral_tendsto]
+    match: partial
+    note: >-
+      The implications are separate theorems, mostly for probability measures,
+      and convergence is along a filter that is countably generated in some of
+      them. The first is the equivalence of (b) and (c), the second derives (d)
+      from them, the next four start from (a),
+      limsup_measure_closed_le_of_forall_tendsto_measure derives (b) from (d),
+      the next two lead from (c) and from (b) to (a), and the last is the
+      equivalence of (a) and (e).
+    checked: 2026-12-26
+
+thm:pi-system-weak-convergence:
+  - decl: [IsPiSystem.tendsto_probabilityMeasure_of_tendsto_of_mem,
+      IsPiSystem.tendsto_probabilityMeasure_biUnion,
+      MeasureTheory.ProbabilityMeasure.exists_lt_measure_biUnion_of_isOpen]
+    match: partial
+    note: >-
+      The first is the theorem, for convergence along a countably generated
+      filter. The other two are steps of the proof: the convergence on finite
+      unions, and the approximation of an open set by finite unions.
+    checked: 2026-12-26
+
+prop:images-weak-topology:
+  - decl: [MeasureTheory.FiniteMeasure.continuous_map,
+      MeasureTheory.ProbabilityMeasure.continuous_map,
+      MeasureTheory.FiniteMeasure.Topology.IsClosedEmbedding.isEmbedding_map_finiteMeasure]
+    match: same
+    note: >-
+      The first two are (1), and the last is (2).
+    checked: 2026-12-26
+
+thm:products-weak-convergence:
+  - decl: [MeasureTheory.ProbabilityMeasure.prod,
+      MeasureTheory.ProbabilityMeasure.continuous_prod,
+      MeasureTheory.ProbabilityMeasure.pi,
+      MeasureTheory.ProbabilityMeasure.continuous_pi]
+    match: partial
+    note: >-
+      These are the products of two measures and of a finite family, with the
+      continuity of the map. The spaces are second countable and
+      pseudometrizable. The last statement, that convergence of the products
+      implies convergence of the factors, is not among them.
+    checked: 2026-12-26
+
+thm:point-mass-embedding:
+  - decl: [MeasureTheory.diracProba, MeasureTheory.continuous_diracProba,
+      MeasureTheory.injective_diracProba,
+      MeasureTheory.isEmbedding_diracProba, MeasureTheory.diracProbaHomeomorph]
+    match: same
+    note: >-
+      A Tychonoff space is a completely regular space with the separation axiom
+      T0. The last is the homeomorphism onto the subspace of the point masses.
+    checked: 2026-12-26
+
+thm:separating-subalgebras:
+  - decl: [MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_polish,
+      MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_pseudoEMetric_complete_countable]
+    match: same
+    note: >-
+      The first is for a Polish space, and the second for a complete
+      pseudometric space with a countable base. The subalgebra is a
+      StarSubalgebra, which contains the constant functions and is closed under
+      conjugation.
+    checked: 2026-12-26
+
+# 30-tight-sets-of-measures
+
+def:tight-set-of-measures:
+  - decl: [MeasureTheory.IsTightMeasureSet,
+      MeasureTheory.isTightMeasureSet_iff_exists_isCompact_measure_compl_le]
+    match: definition
+    note: >-
+      The definition uses the filter of the complements of compact sets, and the
+      second declaration is the form given here. The space need not be a
+      Hausdorff space.
+    checked: 2026-12-26
+
+prop:rules-for-tight-sets:
+  - decl: [MeasureTheory.IsTightMeasureSet.subset,
+      MeasureTheory.IsTightMeasureSet.union,
+      MeasureTheory.IsTightMeasureSet.of_compactSpace,
+      MeasureTheory.isTightMeasureSet_singleton_of_innerRegular,
+      MeasureTheory.isTightMeasureSet_singleton,
+      MeasureTheory.IsTightMeasureSet.map,
+      MeasureTheory.IsTightMeasureSet.prodMk]
+    match: same
+    note: >-
+      The first three are (1), the next two are (2), and map is (3). The last is
+      one implication in (4), from the images to the set; the other one is a
+      case of (3).
+    checked: 2026-12-26
+
+prop:tight-sets-in-proper-spaces:
+  - decl: [MeasureTheory.isTightMeasureSet_iff_tendsto_measure_compl_closedBall,
+      MeasureTheory.isTightMeasureSet_iff_tendsto_measure_norm_gt,
+      MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_measure_norm_gt,
+      MeasureTheory.isTightMeasureSet_iff_inner_tendsto,
+      MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_inner,
+      MeasureTheory.isTightMeasureSet_of_forall_basis_tendsto]
+    match: partial
+    note: >-
+      The first is (1) for a set of measures. The next two are the case of a
+      normed space with the base point 0, for a set and for a sequence; for a
+      sequence in a general proper space the statement is not among them. The
+      last three are (2).
+    checked: 2026-12-26
+
+thm:measures-on-compact-spaces:
+  - decl: [isCompact_setOfPred_finiteMeasure_le_of_compactSpace,
+      isCompact_setOfPred_finiteMeasure_eq_of_compactSpace]
+    match: same
+    note: >-
+      That the space of the probability measures is compact is an instance
+      without a name in the same file.
+    checked: 2026-12-26
+
+thm:compact-sets-of-measures:
+  - decl: [isCompact_setOfPred_finiteMeasure_mass_le_compl_isCompact_le,
+      isCompact_setOfPred_finiteMeasure_mass_eq_compl_isCompact_le,
+      isCompact_setOfPred_probabilityMeasure_mass_eq_compl_isCompact_le]
+    match: partial
+    note: >-
+      These need moreover that the space is normal or that the sequence of
+      compact sets is increasing. The first two are the two sets of the theorem,
+      and the last is the case of probability measures.
+    checked: 2026-12-26
+
+thm:prokhorov:
+  - decl: [isCompact_closure_of_isTightMeasureSet,
+      MeasureTheory.isTightMeasureSet_of_isCompact_closure,
+      MeasureTheory.exists_measure_iUnion_gt_of_isCompact_closure]
+    match: same
+    note: >-
+      The first is (1), and the second is (2), for a complete metric space with
+      a countable base. The last is a step of its proof, on finite unions of the
+      sets of a countable open cover.
+    checked: 2026-12-26
+
+prop:tight-nets:
+  - decl: MeasureTheory.tendsto_of_forall_isCompact_of_isTightMeasureSet
+    match: partial
+    note: >-
+      Convergence is along a countably generated filter, and the space is one to
+      which the portmanteau theorem of Mathlib applies.
+    checked: 2026-12-26
+
+thm:tight-separating-subalgebra:
+  - decl: MeasureTheory.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints
+    match: same
+    note: >-
+      Convergence is along an arbitrary filter. The subalgebra is a
+      StarSubalgebra.
+    checked: 2026-12-26
+
+def:levy-prokhorov:
+  - decl: [MeasureTheory.levyProkhorovEDist, MeasureTheory.levyProkhorovDist,
+      MeasureTheory.LevyProkhorov]
+    match: definition
+    note: >-
+      The first has values in [0, ∞] and is defined for all measures, and the
+      second is the real number that belongs to it. The last is a copy of a type
+      of measures that carries this distance.
+    checked: 2026-12-26
+
+prop:levy-prokhorov:
+  - decl: [MeasureTheory.levyProkhorovEDist_self,
+      MeasureTheory.levyProkhorovEDist_comm,
+      MeasureTheory.levyProkhorovEDist_triangle,
+      MeasureTheory.measure_eq_measure_of_levyProkhorovEDist_eq_zero_of_isClosed,
+      MeasureTheory.levyProkhorovDist_le_of_forall_le,
+      MeasureTheory.LevyProkhorov.levyProkhorovDist_metricSpace_probabilityMeasure]
+    match: same
+    note: >-
+      The first four contain (1) for finite measures: two measures at distance 0
+      agree on the closed sets. The fifth is (2), and the last is the metric
+      space of the probability measures.
+    checked: 2026-12-26
+
+thm:levy-prokhorov:
+  - decl: [MeasureTheory.LevyProkhorov.continuous_toMeasure_probabilityMeasure,
+      MeasureTheory.LevyProkhorov.le_convergenceInDistribution,
+      MeasureTheory.LevyProkhorov.eq_convergenceInDistribution,
+      MeasureTheory.LevyProkhorov.probabilityMeasureHomeomorph,
+      MeasureTheory.instMetrizableSpaceProbabilityMeasure]
+    match: same
+    note: >-
+      The first two are (1), the next two are (2), and the last is the statement
+      that the space is metrizable. They are stated for topologies and
+      continuous maps, not for nets.
+    checked: 2026-12-26
+
+# 31-spaces-of-measures-giry-monad
+
+def:measurable-space-of-measures:
+  - decl: [MeasureTheory.Measure.instMeasurableSpace,
+      MeasureTheory.Measure.measurable_coe]
+    match: definition
+    note: >-
+      The second is the measurability of the evaluation at a measurable set. The
+      finite measures and the probability measures carry the traces of this
+      σ-algebra, by instances without a name.
+    checked: 2026-12-26
+
+prop:maps-into-space-of-measures:
+  - decl: [MeasureTheory.Measure.measurable_measure,
+      Measurable.measure_of_isPiSystem,
+      Measurable.measure_of_isPiSystem_of_isProbabilityMeasure]
+    match: same
+    note: >-
+      The first is (1), the second is (2), and the last is (2) for probability
+      measures, where the total mass is constant.
+    checked: 2026-12-26
+
+prop:measurable-operations-on-measures:
+  - decl: [MeasureTheory.Measure.measurable_dirac,
+      MeasureTheory.Measure.measurable_map,
+      MeasureTheory.Measure.measurable_lintegral,
+      MeasureTheory.Measure.instMeasurableAdd₂, Measurable.smul_measure,
+      MeasureTheory.FiniteMeasure.measurableSet_isFiniteMeasure,
+      MeasureTheory.ProbabilityMeasure.measurableSet_isProbabilityMeasure,
+      MeasureTheory.FiniteMeasure.measurable_fun_prod,
+      MeasureTheory.ProbabilityMeasure.measurable_fun_prod]
+    match: same
+    note: >-
+      The first three are (1) to (3), the next two are (4), the next two are
+      (5), and the last two are (6).
+    checked: 2026-12-26
+
+def:integral-of-family-of-measures:
+  - decl: [MeasureTheory.Measure.bind, MeasureTheory.Measure.bind_apply,
+      MeasureTheory.Measure.join, MeasureTheory.Measure.join_apply,
+      MeasureTheory.Measure.join_eq_bind]
+    match: definition
+    note: >-
+      The integral of the family f with respect to m is bind m f, and J(m) is
+      join m, which is the integral of the identity map by the last declaration.
+    checked: 2026-12-26
+
+thm:integrals-of-families-of-measures:
+  - decl: [MeasureTheory.Measure.lintegral_bind,
+      MeasureTheory.Measure.measurable_bind',
+      MeasureTheory.Measure.measurable_join, MeasureTheory.Measure.bind_bind,
+      MeasureTheory.Measure.dirac_bind,
+      MeasureTheory.Measure.bind_dirac_eq_map,
+      MeasureTheory.Measure.bind_dirac, MeasureTheory.Measure.map_bind,
+      MeasureTheory.Measure.bind_map, MeasureTheory.isProbabilityMeasure_bind]
+    match: same
+    note: >-
+      The first is (1), the next two and the last are (2), bind_bind is (3), the
+      next three are (4), and map_bind and bind_map are (5). Some of them need
+      only that the family is almost everywhere measurable.
+    checked: 2026-12-26
+
+thm:giry-monad:
+  - decl: [MeasCat, MeasCat.Measure, MeasCat.Giry,
+      MeasureTheory.Measure.join_map_map, MeasureTheory.Measure.join_map_join,
+      MeasureTheory.Measure.join_map_dirac, MeasureTheory.Measure.join_dirac]
+    match: partial
+    note: >-
+      This is the monad of all measures. The last four are the equations for the
+      multiplication and the unit. The monad of the probability measures is not
+      among the linked declarations.
+    checked: 2026-12-26
+
+ex:integral-giry-algebra:
+  - decl: MeasCat.Integral
+    match: same
+    note: >-
+      The algebra is the space [0, ∞] with the integral of the identity
+      function.
     checked: 2026-12-26

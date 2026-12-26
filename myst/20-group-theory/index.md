@@ -15,13 +15,15 @@ countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its sub-areas and
-subjects. *20Bxx Permutation groups* treats
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its
+sub-areas and subjects. *20Bxx Permutation groups* treats
 [group actions](#sec-group-actions), with the orbit–stabiliser theorem, the class equation, and Cauchy's theorem,
 [primitive permutation groups and the simplicity of the alternating groups](#sec-primitive-groups), and
-[automorphism groups of countable structures](#sec-automorphism-groups). *20Dxx Abstract finite groups* treats
+[automorphism groups of countable structures](#sec-automorphism-groups).
+*20Cxx Representation theory of groups* treats [representations of finite groups](#sec-finite-group-representations),
+and [their characters and orthogonality](#sec-finite-group-characters).
+*20Dxx Abstract finite groups* treats
 [finite $p$-groups and Sylow's theorems](#sec-sylow-theorems). *20Exx Structure and
 classification of infinite or finite groups* treats
 [groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products, HNN
@@ -88,7 +90,9 @@ inverse for every edge; metric graphs, such as Cayley graphs, have edges of leng
 and actions of groups on metric spaces are by isometries. In [](#sec-cayley-graphs)
 graphs are those of {prf:ref}`def-graph`, without loops and multiple edges.
 In [](#sec-homology-of-groups) and the three pages after it modules over a group are left modules. In [](#sec-coxeter-groups) and [](#sec-geometric-representation-coxeter-groups)
-the set of generators of a Coxeter group may be infinite.
+the set of generators of a Coxeter group may be infinite. On the pages on [representations](#sec-finite-group-representations) and [characters](#sec-finite-group-characters),
+groups act from the left, with composition from right to left. Modules are unital.
+The inner product of characters is linear in the first variable.
 
 ```{toctree}
 :maxdepth: 1

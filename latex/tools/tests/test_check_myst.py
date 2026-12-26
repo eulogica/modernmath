@@ -1,5 +1,6 @@
 """Tests of latex/tools/check_myst.py, which finds LaTeX outside formulas in the MyST pages, by
-the rules of mystmd for what is a formula, and text after a list that MyST shows in its last item.
+the rules of mystmd for what is a formula, text after a list that MyST shows in its last item, and
+line breaks that take a bracket or a star from the next line of a formula.
 The pages themselves are checked by the build workflow.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
@@ -257,8 +258,102 @@ class Lists(unittest.TestCase):
         self.assertEqual(self.lists(TWIN.replace("there is a limit", "there exists a limit")), ([], 0))
 
 
+class LineBreaks(unittest.TestCase):
+    """The formula is one of the page on enveloping algebras, as it was until #514."""
+    ROWS = "[h,c]&=0,\\\\\n[e,c]&=0,\\\\\n[f,c]&=0"
+
+    def found(self, rows, before="Then"):
+        """The lines, counted in the rows, and the kinds of the faults of these rows in a display, which
+        are the same in every kind of display of both versions."""
+        answers = []
+        for start, end in (("\\begin{align*}", "\\end{align*}"), ("\\[\\begin{aligned}", "\\end{aligned}\\]"),
+                           ("\\begin{equation}\\label{eq:a}\\begin{pmatrix}", "\\end{pmatrix}\\end{equation}"),
+                           ("$$\\begin{gathered}", "\\end{gathered}$$"), ("so $f=\\begin{cases}", "\\end{cases}$")):
+            source = f"{before}\n{start}\n{rows}\n{end}\nholds."
+            answers.append(check_myst.line_breaks(check_myst.tex_formulas(source)))
+        for start, end in (("\\begin{align*}", "\\end{align*}"), ("\n$$\n\\begin{aligned}", "\\end{aligned}\n$$ (eq-a)\n"),
+                           (":::{prf:proof}\n1. Here\n\n   $$\n   \\begin{split}", "\\end{split}\n   $$\n:::"),
+                           ("```{math}", "```")):
+            shift = start.count("\n")
+            answers.append([(line - shift, *rest) for line, *rest in check_myst.faults(f"{before}\n{start}\n{rows}\n{end}\nholds.")])
+        seen = [[(line - before.count("\n") - 2, kind) for line, kind, *_ in answer] for answer in answers]
+        for other in seen:
+            self.assertEqual(other, seen[0], rows)
+        return seen[0]
+
+    def test_a_bracket_or_a_star_that_begins_a_line(self):
+        self.assertEqual(self.found(self.ROWS), [(2, "bracket"), (3, "bracket")])
+        self.assertEqual(self.found("a&0\\\\\n*&1"), [(2, "star")])
+        self.assertEqual(self.found("a&0\\\\   \n   [0,1)&1"), [(2, "bracket")])   # indented, and not closed
+
+    def test_the_mend(self):
+        self.assertEqual(self.found(self.ROWS.replace("\n[", "\n{}[")), [])
+        self.assertEqual(self.found("a&0\\\\\n{}*&1"), [])
+        for rows, mend in (self.ROWS, "write {}["), ("a&0\\\\\n*&1", "write {}*"):
+            advice = check_myst.faults(f"\\begin{{align*}}\n{rows}\n\\end{{align*}}")[0][3]
+            self.assertIn(mend, advice)
+
+    def test_on_the_same_line(self):
+        for rows, kind in ((r"a\\[e,c]&=0", "bracket"), (r"a\\ [e,c]&=0", "bracket"), (r"a\\*[e,c]&=0", "bracket"),
+                           (r"a\\* [e,c]&=0", "bracket"), (r"a\\[\xi]&=0", "bracket"), (r"a\\[2]&=0", "bracket"),
+                           (r"a\\[]&=0", "bracket"), (r"A&0\\ *&1", "star")):   # the last as on the page on eigenvalues
+            with self.subTest(rows=rows):
+                self.assertEqual(self.found(rows), [(1, kind)])
+
+    def test_a_comment_between(self):
+        for between in ("% a comment", "%", "  % one \\\\[2pt]\n  % and two"):
+            for mark, kind in ("[e,c]", "bracket"), ("*", "star"):
+                with self.subTest(between=between, mark=mark):
+                    self.assertEqual(self.found(f"a&=0\\\\{between}\n{mark}&=0"), [(2 + between.count("\n"), kind)])
+
+    def test_a_blank_line_between(self):
+        """A blank line ends a display between $$ in MyST, which is a fault by itself."""
+        for display in ("align*", "gather"):
+            source = f"\\begin{{{display}}}\na\\\\\n\n[e,c]\n\\end{{{display}}}"
+            for found in check_myst.faults(source), check_myst.line_breaks(check_myst.tex_formulas(source)):
+                self.assertEqual([fault[:2] for fault in found], [(4, "bracket")])
+        self.assertEqual(set(kinds("$$\na\\\\\n\n[e,c]\n$$")), {"formula"})
+
+    def test_lengths(self):
+        for length in ("2pt", "-1ex", ".5em", r"\jot", "1.5ex", "+3mu", " 2 mm ", "0,5cm", r"-.5\jot"):
+            for rows in f"a\\\\[{length}]\nb", f"a\\\\*[{length}] b", f"a\\\\ [{length}]\n{{}}[e,c]":
+                with self.subTest(rows=rows):
+                    self.assertEqual(self.found(rows), [])
+        self.assertEqual(self.found("a\\\\[2pt]\n[e,c]"), [])   # the bracket after a length is safe
+
+    def test_other_rows(self):
+        for rows in ("a&=b\\\\\n&=[e,c]", "a&=b\\\\\n\\left[e\\right]", "a\\\\*b", "a\\\\\\{*\\}", "a\n[e,c]", "a\\,[b]\\;*",
+                     "a % \\\\\n[e,c]", "a\\\\\n% [e,c]\nb", "a\\\\\n\\%[e]"):
+            with self.subTest(rows=rows):
+                self.assertEqual(self.found(rows), [])
+
+    def test_text_outside_formulas(self):
+        for source in ("a\\\\\n[e,c]", "\\begin{tabular}{l}a\\\\\n[e,c]\\\\ *\n\\end{tabular}", "% $a\\\\ [e,c]$", r"5\% of \$3\\ [e] \$",
+                       "\\begin{verbatim}\n$a\\\\\n[e,c]$\n\\end{verbatim}", r"\verb|$a\\ [e]$| and \verb*+$a\\ *$+",
+                       "$a$\\\\\n[e,c] $b$", "\\[a\\]\\\\\n* \\(b\\)"):
+            with self.subTest(source=source):
+                self.assertEqual(check_myst.line_breaks(check_myst.tex_formulas(source)), [])
+        for text in ("```\n$a\\\\\n[e,c]$\n```", "`$a\\\\ [e,c]$`", "% $a\\\\ [e,c]$", "A line\\\\\n[e,c] of $b$", "```{code} latex\n$a\\\\ *$\n```"):
+            with self.subTest(text=text):
+                self.assertEqual(kinds(text), [])
+
+    def test_formulas_in_the_text_of_a_page(self):
+        for start, end in ("$$\\begin{gathered}", "\\end{gathered}$$"), ("so $f=\\begin{cases}", "\\end{cases}$"):
+            with self.subTest(start=start):
+                found = check_myst.faults(f"Then\n{start}\n{self.ROWS}\n{end}\nholds.")
+                self.assertEqual([fault[:2] for fault in found], [(4, "bracket"), (5, "bracket")])
+
+    def test_the_formulas_after_such_text_are_read(self):
+        for text in ("% $5", r"\$5", "\\begin{verbatim}$\\end{verbatim}", r"\verb|$|", r"5\% \\"):
+            with self.subTest(text=text):
+                found = check_myst.line_breaks(check_myst.tex_formulas(f"{text}\nand $a\\\\ [e,c]$"))
+                self.assertEqual([fault[:2] for fault in found], [(2, "bracket")])
+        self.assertEqual([fault[:2] for fault in check_myst.faults("> A\n> $$\n> a\\\\\n> [e,c]\n> $$\n\n| {math}`a\\\\ [e]` |\n|---|\n| $b\\\\ *$ |")],
+                         [(4, "bracket"), (7, "bracket"), (9, "star")])
+
+
 class Command(unittest.TestCase):
-    def run_on(self, sources=(), **pages):
+    def run_on(self, sources=(), argv=(), **pages):
         """What the script prints for pages of these texts, and whether it fails."""
         with tempfile.TemporaryDirectory() as folder:
             area, latex = (Path(folder) / version / "54-general-topology" for version in ("myst", "latex"))
@@ -272,7 +367,7 @@ class Command(unittest.TestCase):
             with (mock.patch.object(check_myst, "MYST", area.parent), mock.patch.object(check_myst, "LATEX", latex.parent),
                   contextlib.redirect_stdout(out)):
                 try:
-                    check_myst.main([])
+                    check_myst.main(list(argv))
                 except SystemExit as stop:
                     return out.getvalue(), stop.code
             return out.getvalue(), None
@@ -284,9 +379,10 @@ class Command(unittest.TestCase):
         self.assertIn("1 accent", code)
 
     def test_it_passes(self):
-        said = "No LaTeX outside formulas, and no text drawn into a list, on the 1 MyST pages\n"
-        self.assertEqual(self.run_on(a=PAGE), (said, None))
-        self.assertEqual(self.run_on({"a": SOURCE}, a=TWIN), (said, None))
+        said = ("No LaTeX outside formulas, and no text drawn into a list, on the 1 MyST pages; no line break that "
+                "takes a part of the next line there or in the {} LaTeX files\n")
+        self.assertEqual(self.run_on(a=PAGE), (said.format(0), None))
+        self.assertEqual(self.run_on({"a": SOURCE}, a=TWIN), (said.format(1), None))
 
     def test_it_compares_a_page_with_its_latex_version(self):
         joined = TWIN.replace("   $$\n\nThen", "   $$\nThen")
@@ -295,6 +391,18 @@ class Command(unittest.TestCase):
                 out, code = self.run_on({source: SOURCE}, **{page: joined})
                 self.assertIn(f"myst/54-general-topology/{page}.md:11: list: …then for every there is a limit of…", out)
                 self.assertIn("1 list", code)
+
+    def test_it_reads_the_formulas_of_both_versions(self):
+        formula = "We have\n\\begin{align*}\na&=0,\\\\\n[e,c]&=0.\n\\end{align*}\n"
+        out, code = self.run_on({"a": formula, "part": formula}, a=formula, b=PAGE)
+        for name in "myst/54-general-topology/a.md", "latex/entries/54-general-topology/a.tex", "latex/entries/54-general-topology/part.tex":
+            self.assertIn(f"{name}:4: bracket: …", out)
+        self.assertIn("write {}[", out)
+        self.assertEqual(out.count("\n"), 3)
+        self.assertIn("3 bracket", code)
+        out, code = self.run_on({"a": formula, "b": formula}, ["54-general-topology/a"], a=TWIN, b=PAGE)
+        self.assertEqual(out.count("\n"), 1)   # only the LaTeX version of the page that is named
+        self.assertIn("latex/entries/54-general-topology/a.tex:4: bracket: …", out)
 
     def test_a_text_that_is_not_on_the_page_is_named_but_does_not_fail(self):
         out, code = self.run_on({"a": SOURCE}, a=TWIN.replace("Then for every $x$ there is a", "Hence there is always some"))

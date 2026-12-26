@@ -15,9 +15,8 @@ fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area
-with its sub-areas and subjects. *37Axx Ergodic theory* treats the
+codes; the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area with
+its sub-areas and subjects. *37Axx Ergodic theory* treats the
 [classification of measure-preserving actions](#sec-measure-preserving-classification)
 up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* introduces
 [flows](#sec-flows), [minimal flows](#sec-minimal),

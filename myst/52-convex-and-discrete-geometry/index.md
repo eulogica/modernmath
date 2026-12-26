@@ -10,9 +10,8 @@ Mathematics Subject Classification. Permanent tags assigned in this area begin
 with W.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area with
+its sub-areas and subjects.
 
 *52Axx General convexity* treats [convex sets, convex hulls, and convex combinations](#sec-convex-sets), [Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly), and [convex functions with Jensen's inequality](#sec-convex-functions). The extreme points of compact convex sets in topological
 vector spaces are on [](#sec-extreme-points).

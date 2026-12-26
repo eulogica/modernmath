@@ -423,7 +423,9 @@ Section 3.9 of the book of Jacobson {cite:p}`Jacobson1989`. The universal proper
 maps, the determinant, and the duality are treated as in Section 1 and the exercises of Chapter
 XIX of the book of Lang {cite:p}`Lang2002`, and the statements on linear independence, injective
 maps, and determinants as in the sections on exterior algebra in Chapter B-5 of the book of Rotman
-{cite:p}`Rotman2015`. Minors, direct sums, and extension of scalars are in Section A2.3 of the
+{cite:p}`Rotman2015`.
+The exterior algebra of a vector space is also treated in the book of Knapp (Chapter VI of
+{cite}`Knapp2016a`), which is freely available. Minors, direct sums, and extension of scalars are in Section A2.3 of the
 book of Eisenbud {cite:p}`Eisenbud1995`, and an exercise in the book of Rowen {cite:p}`Rowen1991`
 treats free modules of any rank. Graded tensor products are defined in Section 4 of Chapter 12 of
 the book of Husemoller {cite:p}`Husemoller1994`. Lombardi and Quitté {cite:p}`LombardiQuitte2015`

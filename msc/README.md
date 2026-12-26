@@ -136,9 +136,11 @@ the pages of the tree into the site:
   the guide of `guides.yaml` first, then the sub-areas, each with the text that the
   introduction of the area (`myst/<area>/index.md`) gives it in its list of sub-areas, which
   unfold to their subjects and pages, and the cross-references last. Their sub-areas
-  (`/msc/03Cxx/`) have the same form, with their subjects and pages, and the pages under other
-  classes that have a secondary code in the sub-area. The menu and the home page of both
-  versions link to all of them.
+  (`/msc/03Cxx/`) and subjects (`/msc/03C07/`) have the same form: a sub-area lists its
+  subjects, which unfold to their pages, and a subject its pages, which unfold to a highlight
+  of each, read off its sources by `tools/highlights.py`; both list the pages under other
+  classes that have a secondary code there. The menu of both versions links to the areas and
+  the sub-areas, and the home page to the areas alone.
 * `/msc/`, the interactive tree and cross-reference graph (`tools/viewer.html`,
   styled by `tools/msc.css`): "ModernMath" shows the classes that the pages are
   placed under or name, with the pages as the outer ring, and "All of MSC2020"

@@ -199,7 +199,7 @@ By (1), parentheses in tensor products of several modules can be omitted.
 
 \begin{proposition}[Direct sums]\label{prop:tensor-product-direct-sums}
 \uses{def:tensor-product-of-modules}
-\origin{\cite[Chapter~XVI, Proposition~2.1 and Corollary~2.2]{Lang2002}}
+\origin{\cite[Proposition~10.21, p.~579]{Knapp2016a}}
 Let $(M_i)_{i\in I}$ be a family of modules and $N$ a module. There is exactly one linear map
 \[
 \Bigl(\bigoplus_{i\in I}M_i\Bigr)\otimes N\to\bigoplus_{i\in I}(M_i\otimes N)
@@ -221,7 +221,7 @@ The last statement follows by the symmetry of the tensor product (Proposition~\r
 
 \begin{theorem}[Tensor products and bases]\label{thm:tensor-product-free-modules}
 \uses{def:tensor-product-of-modules}
-\origin{\cite[Chapter~XVI, Proposition~2.3 and Corollary~2.4]{Lang2002}}
+\origin{\cite[Proposition~6.14, p.~270]{Knapp2016a} (item (2), for vector spaces); \cite[Proposition~10.21, p.~579]{Knapp2016a}; \cite[Chapter~XVI, Proposition~2.3 and Corollary~2.4]{Lang2002}}
 Let $M$ be a module with a basis $(e_i)_{i\in I}$, and let $N$ be a module.
 \begin{enumerate}
 \item Every element of $M\otimes N$ can be written in exactly one way as $\sum_{i\in I}e_i\otimes y_i$ with $y_i\in N$ and $y_i=0$ for all
@@ -246,7 +246,7 @@ $\sum_ie_i\otimes y_i=\sum_{i,j}b_{ij}\,e_i\otimes f_j$.
 
 \begin{corollary}[Tensor products of vector spaces]\label{cor:tensor-product-vector-spaces}
 \uses{def:tensor-product-of-modules, def:vector-space-basis, def:dimension, def:cardinal-operations}
-\source{\cite[Chapter~XVI, Proposition~2.3, Corollary~2.4, and Section~3, pp.~612--613, with Proposition~3.1]{Lang2002}}
+\source{\cite[Proposition~6.14, p.~270]{Knapp2016a} (item (1)); \cite[Chapter~XVI, Proposition~2.3, Corollary~2.4, and Section~3, pp.~612--613, with Proposition~3.1]{Lang2002}}
 Let $V$ and $W$ be vector spaces over a field.
 \begin{enumerate}
 \item We have $\dim(V\otimes W)=\dim V\cdot\dim W$, a product of cardinals.
@@ -440,7 +440,7 @@ basis by Proposition~\ref{prop:trace-of-a-product}.
 
 \begin{proposition}[Linear maps as tensors]\label{prop:linear-maps-as-tensors}
 \uses{def:tensor-product-of-modules, def:matrix-trace, prop:trace-of-a-product}
-\origin{\cite[Chapter~XVI, Corollary~5.5 and Proposition~5.7]{Lang2002}}
+\origin{\cite[Chapter~VI, Problem~9, pp.~296--297]{Knapp2016a} (item (1), for vector spaces); \cite[Chapter~XVI, Corollary~5.5 and Proposition~5.7]{Lang2002}}
 Let $M$ and $N$ be modules, and let $\theta\colon M^*\otimes N\to\operatorname{Hom}_R(M,N)$ be the linear map with
 $\theta(\varphi\otimes y)(x)=\varphi(x)y$. Let $M$ have a finite basis $(e_1,\dots,e_n)$.
 \begin{enumerate}
@@ -520,7 +520,9 @@ which Kan begins the paper that introduced adjoint functors \cite[\S1, p.~294]{K
 The construction as a quotient of a free module and the results on direct sums, bases, right
 exactness, flat modules, linear maps, and duals follow Sections~1 to~3 and~5 of Chapter~XVI of the
 book of Lang \cite{Lang2002} and Chapter~2 of the book of Atiyah and Macdonald
-\cite{AtiyahMacdonald1969}, whose Chapter~3 contains the results on rings of fractions. The kernel
+\cite{AtiyahMacdonald1969}, whose Chapter~3 contains the results on rings of fractions.
+Tensor products of vector spaces and of modules are also treated in the book of Knapp \cite[Chapters~VI and~X]{Knapp2016a}, which is freely
+available. The kernel
 of a tensor product of two surjective maps is described in Appendix~A of the book of Matsumura
 \cite{Matsumura1986}. The examples of torsion groups and divisible groups, and the Kronecker
 product for endomorphisms of vector spaces, are in Chapter~2 of the book of Rotman

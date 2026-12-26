@@ -259,6 +259,8 @@ to Lang, the theorem on the common zeros of polynomials without constant term is
 and the argument for the number of zeros is due to Warning (Chapter IV, Exercise 7 of
 {cite}`Lang2002`). For the other results see also the book of Lang (Chapter V, Section 5 of
 {cite}`Lang2002`) and the Stacks Project (Tag 09HY of {cite}`StacksProject`).
+Finite fields are also treated in the books of Milne (Chapter 4 of {cite}`Milne2022`) and Knapp
+(Chapter IX of {cite}`Knapp2016a`), which are freely available.
 
 % formalisation-note
 
