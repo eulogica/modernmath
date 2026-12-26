@@ -28,7 +28,7 @@ is treated on Page~\ref{sec:weak-convergence-of-measures}.
 \subsection{Definitions and first properties}\label{sec:cd-definitions}
 
 \begin{definition}[Convergence in distribution and in probability]\label{def:convergence-in-distribution}
-\uses{def:probability-space, def:weak-topology-on-measures, def:convergence-in-measure, def:separable}
+\uses{def:probability-space, def:image-measure, def:weak-topology-on-measures, def:convergence-in-measure, def:separable}
 \source{\cite[Section~3, pp.~25--27]{Billingsley1999}; \cite[Section~25, pp.~329--332]{Billingsley1995} (for real random variables);
   \cite[p.~104]{Kallenberg2021}}
 Let $S$ be a topological space.
@@ -62,7 +62,8 @@ Let $S$ be a topological space, and let $X$ and $X_1,X_2,\dots$ be random variab
 \end{proposition}
 
 \begin{proof}
-\uses{prop:weak-topology-on-measures, thm:weak-limits-unique, prop:integrals-for-derived-measures, prop:integrable-for-derived-measures}
+\uses{prop:weak-topology-on-measures, thm:weak-limits-unique, prop:image-measures, prop:integrals-for-derived-measures,
+  prop:integrable-for-derived-measures}
 (1) If $\mu$ is the distribution of $X$, then $\int f\,d\mu=\int f(X)\,dP$ by the formula for integrals with respect to image measures. So
 the claim follows from Proposition~\ref{prop:weak-topology-on-measures}(1).
 
