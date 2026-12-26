@@ -651,8 +651,10 @@ pp. 274–275, and p. 315 of {cite}`Rasiowa1974`).
 Erdős and Tarski mention in 1943 as well known that the regular open sets of a topological space
 form a complete Boolean algebra ({prf:ref}`thm-regular-elements-frame`(4)), and say that Tarski
 first stated this in 1929, in a paper on the foundations of the geometry of solids (p. 325 of
-{cite}`ErdosTarski1943`). Givant and Halmos credit the theorem to MacNeille and to Tarski (p. 66 of
-{cite}`GivantHalmos2009`).
+{cite}`ErdosTarski1943`). The paper of 1929 is a summary and does not mention Boolean algebras.
+Its axioms make the solids correspond to the regular open sets of Euclidean geometry, and the
+relation of part to whole to inclusion (Axioms 2 to 4 of {cite}`Tarski1929Corps`). Givant and
+Halmos credit the theorem to MacNeille and to Tarski (p. 66 of {cite}`GivantHalmos2009`).
 
 Complete Heyting algebras returned in the late 1950s as a form of topology without points. The
 word frame comes from the seminar of Ehresmann (p. xvi of {cite}`PicadoPultr2012`), where
