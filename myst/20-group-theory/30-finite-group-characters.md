@@ -240,6 +240,6 @@ Schur's lemma (Corollary 2.3.10 and proof of Theorem 4.1.1 of {cite}`EtingofEtAl
 
 The character formulas and orthogonality relations are formalised in Mathlib in
 `Mathlib/RepresentationTheory/Character.lean` by Antoine Labelle. The two criteria for irreducibility are in
-`Mathlib/RepresentationTheory/FinGroupCharZero.lean` by Sophie Morel. Both files use the value of the character
+`FinGroupCharZero.lean` in the same directory, by Sophie Morel. Both files use the value of the character
 at $g^{-1}$ in the character sums. The identification of this value with the complex conjugate of the value at $g$,
 the verification of the inner product on class functions, and the example of $S_3$ lie outside these links.

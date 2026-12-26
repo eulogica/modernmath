@@ -148,8 +148,9 @@ Thus $P_V(v)\in V^G$. For $v\in V^G$ every summand is $v$, so $P_V(v)=v$. This p
 
 \history
 
-In 1905 Schur used the regular permutation representation to determine the irreducible constituents of the regular
-representation and their multiplicities. In his terminology the corresponding matrix is the \emph{regular group matrix}
+In 1905 Schur proved that every irreducible complex representation of a finite group is equivalent to a constituent of the
+regular representation, and that the multiplicity of each constituent equals its degree. He worked with the matrix of
+the regular representation, which he called the \emph{regular group matrix}
 \cite[Section~4, pp.~421--423]{Schur1905}.
 
 The description by modules over the group algebra follows Etingof, Golberg, Hensel, Liu, Schwendner, Vaintrob,
@@ -162,8 +163,8 @@ it suffices that the order of the group be invertible in the field.
 % formalisation-note
 
 The statements are formalised in Mathlib in the directory \nolinkurl{Mathlib/RepresentationTheory}.
-The FLT Project gives the subrepresentation and quotient constructions and the correspondence with submodules in
-\texttt{Subrepresentation.lean}. The permutation and regular actions, evaluation at the identity, and the dual action
+In \texttt{Subrepresentation.lean} the FLT Project gives the subrepresentation and quotient constructions and the
+correspondence with submodules. The permutation and regular actions, evaluation at the identity, and the dual action
 are in \texttt{Action.lean} by Yunzhou Xie, \texttt{Basic.lean} by Antoine Labelle, and \texttt{Equiv.lean} by Edison Xie.
 
 Stepan Nesterov and Edison Xie give the kernel and image constructions and the tensor--Hom isomorphism in
