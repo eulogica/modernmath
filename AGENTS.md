@@ -472,7 +472,9 @@ shown on its page above its place in the tree. It says only what its pages state
 names them by their stems; the build fails on a stem that is not a page.
 
 The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
-sub-areas open with their guides; the home page lists these sub-areas under their area. The
+sub-areas open with their guides; the home page lists these sub-areas under their area, and the
+breadcrumb of the MyST pages links to both (`link_breadcrumbs` in `myst/tools/head_tags.py`, which
+changes the pages and the scripts of the theme alike; the build warns if the theme has changed). The
 page of the area shows under each sub-area the text that the area's introduction has on it, in the list
 `* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): ...` of `myst/<area>/index.md`. Keep
 that form, with no citation or reference in the text: the build fails on markup that the page
