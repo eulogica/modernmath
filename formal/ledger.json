@@ -27367,6 +27367,7 @@
   "kind": "theorem",
   "line": 232,
   "labels": [
+   "cor:inverse-mapping",
    "thm:open-mapping"
   ],
   "sha256": null,
@@ -27624,11 +27625,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "ContinuousLinearMap.lipschitz",
+  "decl": "ContinuousLinearMap.lipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/NNNorm.lean",
-  "kind": "alias",
-  "line": 140,
+  "kind": "theorem",
+  "line": 136,
   "labels": [
    "prop:bounded-operators"
   ],
@@ -31242,6 +31243,45 @@
   "labels": [
    "thm:locally-convex-mazur",
    "thm:mazur"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.Salient",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "def",
+  "line": 298,
+  "labels": [
+   "def:ordered-banach-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.toPartialOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "def",
+  "line": 328,
+  "labels": [
+   "def:ordered-banach-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexCone.to_isOrderedAddMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "def:ordered-banach-space"
   ],
   "sha256": null,
   "group": 2,
@@ -106074,7 +106114,8 @@
   "kind": "def",
   "line": 115,
   "labels": [
-   "def:summable"
+   "def:summable",
+   "def:unconditional-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -122892,6 +122933,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PointedCone.dual",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:ordered-banach-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointedCone.isClosed_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "def:ordered-banach-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PointwiseConvergenceCLM",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
@@ -127183,19 +127250,6 @@
   "file": "Mathlib/Analysis/Convex/Cone/Basic.lean",
   "kind": "abbrev",
   "line": 60,
-  "labels": [
-   "def:ordered-banach-space"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "ProperCone.dual",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
-  "kind": "def",
-  "line": 70,
   "labels": [
    "def:ordered-banach-space"
   ],
@@ -158355,6 +158409,19 @@
   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
   "kind": "abbrev",
   "line": 136,
+  "labels": [
+   "def:unconditional-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UnconditionalSchauderBasis.nnNormProjBound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+  "kind": "def",
+  "line": 249,
   "labels": [
    "def:unconditional-basis"
   ],
@@ -197468,7 +197535,8 @@
   "kind": "theorem",
   "line": 51,
   "labels": [
-   "cor:banach-steinhaus"
+   "cor:banach-steinhaus",
+   "prop:weak-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -202695,6 +202763,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.dualEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/Dual.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "thm:lp-duals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.fourier_toTemperedDistribution_apply",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
@@ -202740,6 +202821,19 @@
   "file": "TauCeti/MeasureTheory/Function/Lp/Dual.lean",
   "kind": "def",
   "line": 149,
+  "labels": [
+   "thm:lp-duals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.strongDualEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/Dual.lean",
+  "kind": "theorem",
+  "line": 156,
   "labels": [
    "thm:lp-duals"
   ],
@@ -218203,6 +218297,19 @@
   "line": 44,
   "labels": [
    "def:haken-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "def:uniformly-smooth"
   ],
   "sha256": null,
   "group": 2,
@@ -236771,6 +236878,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isTwoUniformlySmooth_strongDual_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "def:uniformly-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/VonNeumannRegular.lean",
@@ -237729,6 +237849,19 @@
   "labels": [
    "prop:lie-bracket-vector-fields",
    "prop:related-vector-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.modulusOfSmoothness",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Uniform/Smoothness.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:uniformly-smooth"
   ],
   "sha256": null,
   "group": 2,

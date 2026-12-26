@@ -16396,13 +16396,13 @@
    "start": 478,
    "kind": "lemma"
   },
-  "ContinuousLinearMap.lipschitz": {
+  "ContinuousLinearMap.lipschitzWith": {
    "file": "Mathlib/Analysis/Normed/Operator/NNNorm.lean",
    "module": "Mathlib.Analysis.Normed.Operator.NNNorm",
-   "line": 140,
-   "end": 140,
-   "start": 139,
-   "kind": "alias"
+   "line": 136,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
   },
   "ContinuousLinearMap.memLp_of_bilin": {
    "file": "Mathlib/MeasureTheory/Function/Holder.lean",
@@ -18648,6 +18648,30 @@
    "end": 57,
    "start": 33,
    "kind": "theorem"
+  },
+  "ConvexCone.Salient": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 298,
+   "end": 298,
+   "start": 297,
+   "kind": "def"
+  },
+  "ConvexCone.toPartialOrder": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 328,
+   "end": 336,
+   "start": 326,
+   "kind": "def"
+  },
+  "ConvexCone.to_isOrderedAddMonoid": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 339,
+   "end": 343,
+   "start": 338,
+   "kind": "lemma"
   },
   "ConvexOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -75716,6 +75740,22 @@
    "start": 89,
    "kind": "abbrev"
   },
+  "PointedCone.dual": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 52,
+   "end": 56,
+   "start": 50,
+   "kind": "def"
+  },
+  "PointedCone.isClosed_dual": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
   "PointwiseConvergenceCLM": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
@@ -78387,14 +78427,6 @@
    "end": 60,
    "start": 57,
    "kind": "abbrev"
-  },
-  "ProperCone.dual": {
-   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
-   "module": "Mathlib.Analysis.Convex.Cone.Dual",
-   "line": 70,
-   "end": 72,
-   "start": 68,
-   "kind": "def"
   },
   "ProperCone.hyperplane_separation_point": {
    "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
@@ -97682,6 +97714,14 @@
    "end": 138,
    "start": 124,
    "kind": "abbrev"
+  },
+  "UnconditionalSchauderBasis.nnNormProjBound": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 249,
+   "end": 249,
+   "start": 246,
+   "kind": "def"
   },
   "UniformCauchySeqOn": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",

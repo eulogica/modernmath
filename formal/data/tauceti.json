@@ -4401,6 +4401,14 @@
    "start": 345,
    "kind": "def"
   },
+  "MeasureTheory.Lp.dualEquiv_apply": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Dual.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Dual",
+   "line": 356,
+   "end": 358,
+   "start": 355,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.fourier_toTemperedDistribution_apply": {
    "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
    "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
@@ -4432,6 +4440,14 @@
    "end": 152,
    "start": 145,
    "kind": "def"
+  },
+  "MeasureTheory.Lp.strongDualEquiv_apply": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Dual.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Dual",
+   "line": 156,
+   "end": 160,
+   "start": 154,
+   "kind": "theorem"
   },
   "MeasureTheory.Lp.surjective_inclusionInDoubleDual": {
    "file": "TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean",
@@ -13904,6 +13920,14 @@
    "end": 48,
    "start": 41,
    "kind": "def"
+  },
+  "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div": {
+   "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
+   "module": "TauCeti.Analysis.Convex.Uniform.TwoUniform",
+   "line": 211,
+   "end": 224,
+   "start": 210,
+   "kind": "theorem"
   },
   "TauCeti.IsVirtuallyFibered": {
    "file": "TauCeti/Topology/VirtuallyFibered.lean",
@@ -25276,6 +25300,14 @@
    "start": 34,
    "kind": "theorem"
   },
+  "TauCeti.isTwoUniformlySmooth_strongDual_iff": {
+   "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
+   "module": "TauCeti.Analysis.Convex.Uniform.TwoUniform",
+   "line": 288,
+   "end": 299,
+   "start": 285,
+   "kind": "theorem"
+  },
   "TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff": {
    "file": "TauCeti/RingTheory/VonNeumannRegular.lean",
    "module": "TauCeti.RingTheory.VonNeumannRegular",
@@ -25867,6 +25899,14 @@
    "end": 102,
    "start": 54,
    "kind": "theorem"
+  },
+  "TauCeti.modulusOfSmoothness": {
+   "file": "TauCeti/Analysis/Convex/Uniform/Smoothness.lean",
+   "module": "TauCeti.Analysis.Convex.Uniform.Smoothness",
+   "line": 62,
+   "end": 64,
+   "start": 59,
+   "kind": "def"
   },
   "TauCeti.montel": {
    "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
