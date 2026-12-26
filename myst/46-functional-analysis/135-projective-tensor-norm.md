@@ -65,8 +65,9 @@ $$
 $$ (eq-projective-norm-bound)
 
 (1) Let $u\neq0$. There are subspaces $M_i\subseteq E_i$ of finite dimension such that $u$ is a sum of elementary tensors of vectors in
-the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$, so the elementary
-tensors of basis vectors are linearly independent ({prf:ref}`thm-tensor-product-free-modules`(2)), and $u$ is a linear
+the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$
+({prf:ref}`thm-existence-of-bases`). So the elementary tensors of basis vectors are linearly independent, by
+{prf:ref}`thm-tensor-product-free-modules`(2) and induction on $n$, and $u$ is a linear
 combination of them. Let $c\neq0$ be the coefficient of $e_1\otimes\dots\otimes e_n$ in it, where $e_i$ belongs to the basis of $M_i$. The
 coordinate of $e_i$ is a linear functional on $M_i$. It is continuous, because all norms on $M_i$ are equivalent
 ({prf:ref}`thm-finite-dimensional-norms`). By the Hahn–Banach theorem ({prf:ref}`thm-hahn-banach`) it has an extension

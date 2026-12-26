@@ -55,7 +55,7 @@ Let $E_1,\dots,E_n$ be normed spaces.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:norming-functionals, thm:hahn-banach, prop:multilinear-examples, thm:finite-dimensional-norms, prop:bounded-multilinear-maps, thm:tensor-product-free-modules}
+\uses{cor:norming-functionals, thm:hahn-banach, prop:multilinear-examples, thm:finite-dimensional-norms, prop:bounded-multilinear-maps, thm:tensor-product-free-modules, thm:existence-of-bases}
 \source{\cite[proof of Proposition~43.2]{Treves1967} for the first part}
 Representations of $u$ and $v$ together give a representation of $u+v$, so $\pi(u+v)\leq\pi(u)+\pi(v)$. If $\lambda\neq0$, the
 representations of $\lambda u$ arise from those of $u$ by multiplying the vectors $x_{1j}$ by $\lambda$, so
@@ -66,8 +66,9 @@ then $\|\widetilde f(u)\|\leq\sum_j\|f(x_{1j},\dots,x_{nj})\|\leq\|f\|\sum_j\|x_
 \end{equation}
 
 (1) Let $u\neq0$. There are subspaces $M_i\subseteq E_i$ of finite dimension such that $u$ is a sum of elementary tensors of vectors in
-the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$, so the elementary
-tensors of basis vectors are linearly independent (Theorem~\ref{thm:tensor-product-free-modules}(2)), and $u$ is a linear
+the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$
+(Theorem~\ref{thm:existence-of-bases}). So the elementary tensors of basis vectors are linearly independent, by
+Theorem~\ref{thm:tensor-product-free-modules}(2) and induction on $n$, and $u$ is a linear
 combination of them. Let $c\neq0$ be the coefficient of $e_1\otimes\dots\otimes e_n$ in it, where $e_i$ belongs to the basis of $M_i$. The
 coordinate of $e_i$ is a linear functional on $M_i$. It is continuous, because all norms on $M_i$ are equivalent
 (Theorem~\ref{thm:finite-dimensional-norms}). By the Hahn--Banach theorem (Theorem~\ref{thm:hahn-banach}) it has an extension

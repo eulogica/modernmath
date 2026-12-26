@@ -84,7 +84,7 @@ a pair of homomorphisms $U(L)\to A$ and $U(L')\to A$ whose
 images commute, because $\iota(L)$ and $\iota(L')$ generate these algebras, and so the same as a homomorphism $U(L)\otimes_RU(L')\to A$ ({prf:ref}`thm-tensor-product-of-algebras-universal-property`(2)). In
 (4), the homomorphisms $S\otimes_RL\to A$ of Lie algebras
 over $S$ correspond to the homomorphisms $L\to A$ of Lie algebras over $R$, to the homomorphisms $U(L)\to A$ over $R$, and to the
-homomorphisms $S\otimes_RU(L)\to A$ over $S$. In all
+homomorphisms $S\otimes_RU(L)\to A$ over $S$ ({prf:ref}`prop-tensor-product-of-algebras-isomorphisms`(2)). In all
 cases the two sides have the same universal property with respect to the given maps, so the maps induce isomorphisms.
 :::
 
