@@ -1,23 +1,25 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, and zero-one laws."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, and conditional expectations."
 ---
 
 (sec-about-probability)=
 # Probability theory and stochastic processes
 
 This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat probability spaces, random variables, and independence. Permanent
-tags assigned in this area begin with Y.
+Classification. Its pages treat probability spaces, random variables, independence, and conditional
+expectations. Permanent tags assigned in this area begin with Y.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
 [front page](#sec-modernmath) shows these groups, and the [tree of
 ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its sub-areas and subjects.
 *60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
 probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
-law](#sec-probability-spaces-and-independence).
+law](#sec-probability-spaces-and-independence); and the [conditional expectation given a
+$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation).
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
-particular on the page on [measures and their extension](#sec-measures-and-extension). Probability
+particular on the pages on [measures and their extension](#sec-measures-and-extension) and on the
+[Radon–Nikodym theorem](#sec-radon-nikodym-theorem). Probability
 measures with only the values zero and one are treated on the page on [standard Borel
 spaces](#sec-standard-borel).
 
