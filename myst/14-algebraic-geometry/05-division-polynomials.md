@@ -24,7 +24,7 @@ for these two polynomials in $R[x]$. By {prf:ref}`lem-weierstrass-quantities`(2)
 
 $$
 (2y+a_1x+a_3)^2=D+4W_E .
-$$ (eq-division-psi-two)
+$$ (eq-division-polynomials-psi-two)
 
 ## First coordinates
 
@@ -75,7 +75,7 @@ suffices to prove them if these numbers are indeterminates over $\mathbb{Z}$, an
 $$
 4e^2x_+=(\eta_1-\eta_2)^2-g,\qquad4e^2x_-=(\eta_1+\eta_2)^2-g .
 $$
-By {eq}`eq-division-psi-two` $\eta_i^2=D(x_i)$. The sum of the two equations is
+By {eq}`eq-division-polynomials-psi-two` $\eta_i^2=D(x_i)$. The sum of the two equations is
 $$
 4e^2(x_++x_-)=2D(x_1)+2D(x_2)-2g .
 $$
@@ -94,11 +94,11 @@ If we multiply out the right side and replace $b_2b_6-b_4^2$ by $4b_8$, we obtai
 
 (2) By (1) the left side is $(x_1-x_2)^2c^2-c\,(x_1-x_2)^2(x_++x_-)+(x_1-x_2)^2x_+x_-$, and this is $H(x_1,x_2,c)$. The polynomial $H$ is symmetric by its form.
 
-(3) The first equation is {eq}`eq-division-psi-two`. We show next that at the point $P$
+(3) The first equation is {eq}`eq-division-polynomials-psi-two`. We show next that at the point $P$
 
 $$
 G(x_1)=W_x^2-a_1W_xW_y-(a_2+2x_1)W_y^2 .
-$$ (eq-division-doubling)
+$$ (eq-division-polynomials-doubling)
 
 Again it suffices to prove this if $a_1,a_2,a_3,a_4,x_1,y_1$ are indeterminates over $\mathbb{Z}$ and $a_6$ is given by $W_E(x_1,y_1)=0$. Four times the right side is $(2W_x-a_1W_y)^2-(b_2+8x_1)W_y^2$, and $2W_x-a_1W_y=-(6x_1^2+b_2x_1+b_4)$. So it is
 $$
@@ -108,7 +108,7 @@ $$
 \end{aligned}
 $$
 If $D(x_1)=0$, then $W_y(P)=0$. So $P=-P$ by {prf:ref}`lem-weierstrass-negation`(3), that is, $2P=O$. Moreover $G(x_1)=W_x(P)^2$, and this is not zero because $P$ is nonsingular. If $D(x_1)\neq0$, then $P\neq-P$, and by {prf:ref}`lem-weierstrass-chord-tangent` with $\lambda=-W_x/W_y$ the first coordinate of $2P$ is $\lambda^2+a_1\lambda-a_2-2x_1$. This is the right side of
-{eq}`eq-division-doubling` divided by $W_y^2=D(x_1)$.
+{eq}`eq-division-polynomials-doubling` divided by $W_y^2=D(x_1)$.
 
 (4) This follows by inserting $X_1=c$ and $X_2=X_3=x_1$ in $H$.
 :::
@@ -147,11 +147,11 @@ q_n&=D\,p_n^2,&\varphi_n&=x\,D\,p_n^2-p_{n+1}p_{n-1}&&\text{for even }n\geq2 .
 $$
 :::
 
-In particular $\psi_1=1$, $\psi_2=2y+a_1x+a_3$, and $\psi_3=p_3$. By {eq}`eq-division-psi-two` the polynomials $\psi_n^2-q_n$ and $x\psi_n^2-\psi_{n+1}\psi_{n-1}-\varphi_n$ are multiples of $W_E$ in $R[x,y]$. So in the ring $R[x,y]/(W_E)$ we have
+In particular $\psi_1=1$, $\psi_2=2y+a_1x+a_3$, and $\psi_3=p_3$. By {eq}`eq-division-polynomials-psi-two` the polynomials $\psi_n^2-q_n$ and $x\psi_n^2-\psi_{n+1}\psi_{n-1}-\varphi_n$ are multiples of $W_E$ in $R[x,y]$. So in the ring $R[x,y]/(W_E)$ we have
 
 $$
 \psi_n^2=q_n\qquad\text{and}\qquad\varphi_n=x\psi_n^2-\psi_{n+1}\psi_{n-1} .
-$$ (eq-division-phi)
+$$ (eq-division-polynomials-phi)
 
 If $R\to S$ is a homomorphism of rings, then the polynomials that belong to the image of $E$ over $S$ are the images of the polynomials that belong to $E$.
 
@@ -241,17 +241,17 @@ We define elements $w_n$ of $\mathcal K$ by $w_0=0$, $w_1=1$, $w_2=2y+a_1x+a_3$,
 
 $$
 w_{n+1}w_{n-1}=(x_1-x_n)\,w_n^2\qquad\text{for }n\geq2 .
-$$ (eq-division-w)
+$$ (eq-division-polynomials-w)
 
-By {prf:ref}`lem-generic-point-multiples` the elements $w_n$ are well defined and different from $0$ for $n\geq1$. Since $w_0=0$, the equation {eq}`eq-division-w` holds also for $n=1$. The proof has two steps.
+By {prf:ref}`lem-generic-point-multiples` the elements $w_n$ are well defined and different from $0$ for $n\geq1$. Since $w_0=0$, the equation {eq}`eq-division-polynomials-w` holds also for $n=1$. The proof has two steps.
 
 *First step. For all $m\geq n\geq1$ we have*
 
 $$
 w_{m+n}w_{m-n}=(x_n-x_m)\,w_m^2w_n^2 .
-$$ (eq-division-general)
+$$ (eq-division-polynomials-general)
 
-For $m=n$ both sides are $0$. For $m>n$ we use induction on $n$. For $n=1$ the claim is {eq}`eq-division-w`. Let $n\geq1$, suppose that the claim holds for $n$ and, if $n\geq2$, also for $n-1$, with all larger numbers in the place of $m$, and let $m>n+1$. We multiply {eq}`eq-division-general` for the pairs $(m+1,n)$ and $(m-1,n)$ and use {eq}`eq-division-w` for $m$. This gives
+For $m=n$ both sides are $0$. For $m>n$ we use induction on $n$. For $n=1$ the claim is {eq}`eq-division-polynomials-w`. Let $n\geq1$, suppose that the claim holds for $n$ and, if $n\geq2$, also for $n-1$, with all larger numbers in the place of $m$, and let $m>n+1$. We multiply {eq}`eq-division-polynomials-general` for the pairs $(m+1,n)$ and $(m-1,n)$ and use {eq}`eq-division-polynomials-w` for $m$. This gives
 $$
 \begin{aligned}
 w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
@@ -261,7 +261,7 @@ w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
 $$
 Since $(m\pm1)\gamma=m\gamma\pm\gamma$, {prf:ref}`lem-weierstrass-first-coordinates`(2) for the points $m\gamma$ and $\gamma$ and for $c=x_n$ shows that the right side is $H(x_m,x_1,x_n)\,w_m^4w_n^4$.
 
-Let $n\geq2$. By the claim for $n-1$ we have $w_{m+n-1}w_{m-n+1}=(x_{n-1}-x_m)w_m^2w_{n-1}^2$. By the same lemma for the points $n\gamma$ and $\gamma$ and for $c=x_m$, and by {eq}`eq-division-w` for $n$,
+Let $n\geq2$. By the claim for $n-1$ we have $w_{m+n-1}w_{m-n+1}=(x_{n-1}-x_m)w_m^2w_{n-1}^2$. By the same lemma for the points $n\gamma$ and $\gamma$ and for $c=x_m$, and by {eq}`eq-division-polynomials-w` for $n$,
 $$
 \begin{aligned}
 H(x_n,x_1,x_m)\,w_n^4&=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2\,w_n^4\\
@@ -292,16 +292,16 @@ w_4w_2&=2x(xD-G)^2-2xG(G+xD)-b_2xGD-b_4(G+xD)D-b_6D^2\\
 $$
 The last equation follows by multiplying out and by $4b_8=b_2b_6-b_4^2$. Since $D=w_2^2$, we have $w_4=w_2\,p_4(x)=\psi_4(\gamma)$.
 
-By {eq}`eq-division-w` we have $x_k=x-w_{k+1}w_{k-1}/w_k^2$ for $k\geq1$. If we insert this in {eq}`eq-division-general`, we obtain
+By {eq}`eq-division-polynomials-w` we have $x_k=x-w_{k+1}w_{k-1}/w_k^2$ for $k\geq1$. If we insert this in {eq}`eq-division-polynomials-general`, we obtain
 
 $$
 w_{m+n}w_{m-n}=w_{m+1}w_{m-1}w_n^2-w_{n+1}w_{n-1}w_m^2\qquad\text{for }m\geq n\geq1 .
-$$ (eq-division-somos)
+$$ (eq-division-polynomials-somos)
 
-Let $n\geq5$, and suppose that $w_k=\psi_k(\gamma)$ for $k<n$. If $n=2m+1$, then {eq}`eq-division-somos` for the pair $(m+1,m)$ gives $w_n=w_{m+2}w_m^3-w_{m-1}w_{m+1}^3$. If $m$ is even, the first term is $w_2^4\,p_{m+2}p_m^3=D^2p_{m+2}p_m^3$, and if $m$ is odd, the second one is $D^2p_{m-1}p_{m+1}^3$. So $w_n=p_n(x)$ by the recursion. If $n=2m$, then {eq}`eq-division-somos` for
+Let $n\geq5$, and suppose that $w_k=\psi_k(\gamma)$ for $k<n$. If $n=2m+1$, then {eq}`eq-division-polynomials-somos` for the pair $(m+1,m)$ gives $w_n=w_{m+2}w_m^3-w_{m-1}w_{m+1}^3$. If $m$ is even, the first term is $w_2^4\,p_{m+2}p_m^3=D^2p_{m+2}p_m^3$, and if $m$ is odd, the second one is $D^2p_{m-1}p_{m+1}^3$. So $w_n=p_n(x)$ by the recursion. If $n=2m$, then {eq}`eq-division-polynomials-somos` for
 the pair $(m+1,m-1)$ gives $w_nw_2=w_m\bigl(w_{m+2}w_{m-1}^2-w_{m-2}w_{m+1}^2\bigr)$. For $m$ even $w_m$, $w_{m+2}$, and $w_{m-2}$ contain the factor $w_2$, and for $m$ odd $w_{m-1}$ and $w_{m+1}$ contain it. So in both cases the right side is $D\,p_n(x)$ by the recursion, and $w_n=w_2\,p_n(x)=\psi_n(\gamma)$.
 
-Now (1) follows from $w_n\neq0$, from {eq}`eq-division-w`, and from {eq}`eq-division-phi`. Statement (2) is {eq}`eq-division-general`, and (3) follows from {eq}`eq-division-somos` by the homomorphism $\mathcal A\to R[x,y]/(W_E)$, which maps $\psi_n(\gamma)$ to the class of $\psi_n$.
+Now (1) follows from $w_n\neq0$, from {eq}`eq-division-polynomials-w`, and from {eq}`eq-division-polynomials-phi`. Statement (2) is {eq}`eq-division-polynomials-general`, and (3) follows from {eq}`eq-division-polynomials-somos` by the homomorphism $\mathcal A\to R[x,y]/(W_E)$, which maps $\psi_n(\gamma)$ to the class of $\psi_n$.
 :::
 
 :::{prf:corollary} Doubling and consecutive multiples
@@ -363,7 +363,7 @@ Let $E$ be a Weierstrass equation over $K$, let $P=(x_0,y_0)$ be an affine point
 :::
 
 :::{prf:proof}
-We write $\varphi_n$ and $q_n$ for the values at $x_0$. By {eq}`eq-division-phi` $q_n=\psi_n(x_0,y_0)^2$ and $\varphi_n=x_0q_n-\psi_{n+1}(x_0,y_0)\psi_{n-1}(x_0,y_0)$. So we have to prove the following claim for all $n\geq1$: if $nP=O$, then $q_n=0$ and $\varphi_n\neq0$, and if $nP$ is an affine point with the first coordinate $\xi$, then $q_n\neq0$ and $\xi=\varphi_n/q_n$. For $n=1$ we have $q_1=1$ and
+We write $\varphi_n$ and $q_n$ for the values at $x_0$. By {eq}`eq-division-polynomials-phi` $q_n=\psi_n(x_0,y_0)^2$ and $\varphi_n=x_0q_n-\psi_{n+1}(x_0,y_0)\psi_{n-1}(x_0,y_0)$. So we have to prove the following claim for all $n\geq1$: if $nP=O$, then $q_n=0$ and $\varphi_n\neq0$, and if $nP$ is an affine point with the first coordinate $\xi$, then $q_n\neq0$ and $\xi=\varphi_n/q_n$. For $n=1$ we have $q_1=1$ and
 $\varphi_1=x_0$. We use induction on $n$.
 
 *Even indices.* Let the claim hold for $n$. If $nP=O$, then $q_n=0$ and $\varphi_n\neq0$. By {prf:ref}`cor-division-polynomials-doubling` $q_{2n}=0$ and $\varphi_{2n}=\varphi_n^4\neq0$, and $2nP=O$. If $nP$ is affine with the first coordinate $\xi$, then the corollary gives $q_{2n}=D(\xi)\,q_n^4$ and $\varphi_{2n}=G(\xi)\,q_n^4$. So the claim for $2n$ follows from
