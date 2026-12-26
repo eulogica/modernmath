@@ -219,4 +219,8 @@ In Mathlib, alternating maps are in `Mathlib/LinearAlgebra/Alternating/Basic.lea
 alternating maps are in `Mathlib/Analysis/Normed/Module/Alternating/Basic.lean` by Sébastien Gouëzel, Yury Kudryashov, Heather
 Macbeth, and Patrick Massot, and in `Mathlib/Topology/Algebra/Module/Alternating/Topology.lean` by Yury Kudryashov. Currying is in
 `Mathlib/Analysis/Normed/Module/Alternating/Curry.lean` by Yury Kudryashov and Eric Wieser, and the alternating sums are in
-`Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean` by Yury Kudryashov.
+`Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean` by Yury Kudryashov. The bound
+for the norm of the alternatization and the forms of degree greater than the dimension are
+linked to Tau Ceti, to the files
+`TauCeti/Topology/Algebra/Module/Alternating/TopDegree.lean` and
+`TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`.

@@ -247,4 +247,6 @@ Section 23.2 of {cite}`VelazquezSandovalDiaz2026` and in Section A.2 of {cite}`W
 In Mathlib, bounded multilinear maps are in `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean` by Sébastien Gouëzel, Sophie
 Morel, and Yury Kudryashov. The topology on the space of continuous multilinear maps is in
 `Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean`, and images of bounded sets are in
-`Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean`, both by Yury Kudryashov.
+`Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean`, both by Yury Kudryashov. The
+case of two variables of Theorem~\ref{thm:separately-continuous-multilinear} is linked to
+Tau Ceti, to the file `TauCeti/Analysis/LocallyConvex/Barrelled.lean`.

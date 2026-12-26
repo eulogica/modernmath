@@ -326,6 +326,15 @@ cor:maximal-ideal-space:
       Without a unit, these say that the set of the characters together with 0 is weak* closed in the dual
       space, the step from which the local compactness follows.
     checked: 2026-12-24
+  - decl: [WeakDual.CharacterSpace.instLocallyCompactSpace,
+      WeakDual.CharacterSpace.isCompact_union_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim: the character space of a Banach algebra with or without
+      unit is locally compact, since together with 0 it is weak* compact. The
+      links to Mathlib and this one together give the corollary.
+    checked: 2026-12-26
 
 thm:gelfand-transform:
   - decl:
@@ -775,6 +784,14 @@ prop:orthogonality:
       is in Mathlib only for two vectors and for orthogonal families of isometries
       (OrthogonalFamily.norm_sum).
     checked: 2026-12-23
+  - decl: TauCeti.norm_sum_sq_eq_sum_norm_sq_of_pairwise_inner_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The Pythagorean identity ‖∑ vᵢ‖² = ∑ ‖vᵢ‖² for finitely many pairwise
+      orthogonal vectors, the part of the statement that the link to Mathlib
+      does not contain.
+    checked: 2026-12-26
 
 thm:gram-schmidt:
   - decl: [InnerProductSpace.gramSchmidt, InnerProductSpace.gramSchmidt_def'', InnerProductSpace.gramSchmidt_orthogonal, InnerProductSpace.span_gramSchmidt_Iic, InnerProductSpace.span_gramSchmidt, InnerProductSpace.gramSchmidt_of_orthogonal, InnerProductSpace.gramSchmidtNormed_orthonormal', InnerProductSpace.span_gramSchmidtNormed, InnerProductSpace.gramSchmidt_ne_zero, InnerProductSpace.gramSchmidtNormed_orthonormal]
@@ -851,6 +868,18 @@ thm:closed-convex-projection:
       (1) nor the estimate (3) is stated; for a subspace, (3) is
       Submodule.lipschitzWith_starProjection.
     checked: 2026-12-23
+  - decl: [TauCeti.metricProj, TauCeti.exists_norm_sub_eq_infDist_of_isComplete,
+      TauCeti.eq_metricProj_of_norm_sub_eq_infDist, TauCeti.metricProj_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      (1) and (2) for a nonempty complete convex set in a real inner product
+      space: metricProj K x is a nearest point of K, every nearest point is
+      equal to it, and it is characterised by the inequality of (2). A complex
+      space is a real one with the real part of its inner product. The estimate
+      (3) for a convex set was not found; ‖metricProj K x − u‖ ≤ ‖x − u‖ for u
+      in K is its case f₂ ∈ K (norm_metricProj_sub_le).
+    checked: 2026-12-26
 
 prop:orthogonal-complement:
   - decl: [Submodule.exists_add_mem_mem_orthogonal, Submodule.isCompl_orthogonal, Submodule.norm_sq_eq_add_norm_sq_starProjection, Submodule.starProjection_orthogonal, Submodule.starProjection_minimal, Submodule.orthogonal_orthogonal, Submodule.orthogonal_eq_bot_iff, Submodule.orthogonal_orthogonal_eq_closure, Submodule.topologicalClosure_eq_top_iff]
@@ -1009,6 +1038,16 @@ cor:separable-orthonormal-basis:
       with dense span gives a HilbertBasis (HilbertBasis.mk). The statement that a
       separable Hilbert space has a countable Hilbert basis is not stated.
     checked: 2026-12-17
+  - decl: HilbertBasis.separableSpace_iff_countable
+    source: tauceti
+    match: partial
+    note: >-
+      A space with a Hilbert basis is separable if and only if the index set of
+      the basis is countable. With the existence of a Hilbert basis
+      (exists_hilbertBasis in Mathlib, proved with Zorn's lemma) this gives a
+      countable orthonormal basis of every separable Hilbert space, but not by
+      the Gram–Schmidt process.
+    checked: 2026-12-26
 
 prop:hilbert-dimension:
   - decl: [HilbertBasis, HilbertBasis.reindex, WithLp.instProdInnerProductSpace, WithLp.instProdCompleteSpace]
@@ -1022,6 +1061,19 @@ prop:hilbert-dimension:
       inner product space H ⊕₂ K, complete when E and F are (WithLp.instProdCompleteSpace); that
       H and K are orthogonal complements in it is not stated in these declarations.
     checked: 2026-12-23
+  - decl: [HilbertBasis.lift_mk_eq, TauCeti.hilbertDim,
+      TauCeti.nonempty_linearIsometryEquiv_iff_lift_hilbertDim_eq,
+      TauCeti.nonempty_linearIsometryEquiv_lp_nat_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims except the last one: two Hilbert bases of a space have the same
+      cardinality, two Hilbert spaces are isometrically isomorphic if and only
+      if they have the same dimension, and a Hilbert space is isometric to ℓ² if
+      and only if it is separable and of infinite dimension. The spaces may lie
+      in different universes, so that the cardinal numbers are lifted. That H
+      and K are orthogonal complements in H ⊕₂ K is not stated.
+    checked: 2026-12-26
 
 thm:riesz-frechet:
   - decl: [InnerProductSpace.toDualMap, InnerProductSpace.toDual, InnerProductSpace.toDual_apply_apply, InnerProductSpace.toDual_symm_apply]
@@ -2771,6 +2823,16 @@ prop:projection-orthonormal-basis:
       (starProjection_eq_sum_rankOne). Item (3) is sum_rankOne_eq_id. The formula
       for the distance of x from its projection is not part of these declarations.
     checked: 2026-12-23
+  - decl: [Orthonormal.norm_sub_sum_inner_smul_sq,
+      Orthonormal.starProjection_apply_eq_sum]
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula in (1), for finitely many members of an orthonormal
+      family, and the first formula for a finite orthonormal family that spans
+      the subspace. The first declaration and the link to Mathlib together give
+      the proposition.
+    checked: 2026-12-26
 
 prop:orthonormal-basis-direct-sum:
   - decl: [Pi.orthonormalBasis, OrthonormalBasis.prod, DirectSum.IsInternal.isometryL2OfOrthogonalFamily, DirectSum.IsInternal.collectedOrthonormalBasis, DirectSum.IsInternal.subordinateOrthonormalBasis, Submodule.orthogonalDecomposition, Submodule.finrank_add_finrank_orthogonal]
@@ -2806,6 +2868,17 @@ prop:rows-columns-inner-products:
       B is (B * Aᴴ) j i, for Mathlib's inner product, which is linear in the
       second variable. Items (2) and (3), which follow, are not stated.
     checked: 2026-12-23
+  - decl: [Orthonormal.orthonormal_sum_smul_iff,
+      Orthonormal.orthonormal_sum_smul_iff_mem_unitaryGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) and (3) for the rows, with the vectors ∑ᵢ A j i • vᵢ for an
+      orthonormal family v, which are the rows of A if v is the standard basis:
+      they are orthonormal if and only if A Aᴴ = 1, and for a square matrix if
+      and only if A is unitary. The statements for the columns follow for the
+      transpose of A.
+    checked: 2026-12-26
 
 prop:orthonormal-change-of-basis:
   - decl: [OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary, OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal, OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self, OrthonormalBasis.det_to_matrix_orthonormalBasis, OrthonormalBasis.det_to_matrix_orthonormalBasis_real]
@@ -2817,6 +2890,14 @@ prop:orthonormal-change-of-basis:
       orthonormal basis to an orthonormal basis, and the formula of (2) are not
       part of these declarations.
     checked: 2026-12-23
+  - decl: Orthonormal.orthonormal_sum_smul_iff_mem_unitaryGroup
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence in (1): the family f_j = ∑ᵢ A j i • eᵢ, where A is the
+      transpose of U, is orthonormal if and only if A is unitary. The formulas
+      for e_j and for the matrix of an operator are not stated.
+    checked: 2026-12-26
 
 prop:matrices-of-isometries:
   - decl: [LinearMap.isometryOfOrthonormal, LinearIsometryEquiv.toMatrix_mem_unitaryGroup]
@@ -2828,6 +2909,16 @@ prop:matrices-of-isometries:
       unitary (toMatrix_mem_unitaryGroup). The converse of the second statement
       and the determinant of an isometry are not part of these declarations.
     checked: 2026-12-23
+  - decl: [LinearIsometry.toMatrix_conjTranspose_mul_self,
+      Matrix.toEuclideanLinearIsometry]
+    source: tauceti
+    match: partial
+    note: >-
+      In (1): the matrix A of a linear isometry in orthonormal bases satisfies
+      Aᴴ A = 1, also when it is rectangular, and conversely a matrix with Sᴴ S =
+      1 is that of a linear isometry between the spaces EuclideanSpace. The
+      determinant in (3) is not treated.
+    checked: 2026-12-26
 
 prop:rank-one-matrix:
   - decl: [InnerProductSpace.toMatrix_rankOne, InnerProductSpace.symm_toEuclideanLin_rankOne]
@@ -5575,12 +5666,16 @@ thm:bochner-lp:
       for a general set 𝒟 is not there. The seventh and the eighth one are
       item (3), for any continuous bilinear map. The last one is item (4).
     checked: 2026-12-25
-  - decl: [MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
+  - decl: [MeasureTheory.Lp.topologicalClosure_span_compLp_toSpanSingleton_eq_top,
+      MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
     source: tauceti
     match: partial
     note: >-
-      Item (5), for functions with values in a Banach space.
-    checked: 2026-12-25
+      The first one is the density in item (2) for 𝒟 = Lᵖ(μ): the functions
+      φ(s)x with φ in Lᵖ(μ) and x in X span a dense subspace. The claim for a
+      set 𝒟 with dense span is not stated. The other two are item (5), for
+      functions with values in a Banach space.
+    checked: 2026-12-26
 
 prop:bochner-mollification:
   - decl: [HasCompactSupport.contDiff_convolution_left, HasCompactSupport.hasFDerivAt_convolution_left, MeasureTheory.Lp.compMeasurePreserving_continuous, IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero]
@@ -5611,6 +5706,16 @@ thm:bochner-lebesgue-points:
       whole space. For an open set Ω one can apply them to the functions that
       are f on a compact subset of Ω and 0 outside.
     checked: 2026-12-25
+  - decl: [IsUnifLocDoublingMeasure.ae_tendsto_average_ball_norm_sub,
+      MeasureTheory.Measure.ae_tendsto_average_ball]
+    source: tauceti
+    match: partial
+    note: >-
+      The two limits with open balls, as on this page: the first one for balls
+      about the point x and a doubling measure, the second one for the averages
+      over balls that may also move, for a Haar measure on a space of finite
+      dimension. Here too f is locally integrable on the whole space.
+    checked: 2026-12-26
 
 def:weak-time-derivative:
   - decl: [TauCeti.HasWeakLineDerivOn, TauCeti.WeakDerivStep]
@@ -6658,6 +6763,16 @@ prop:bounded-multilinear-maps:
       separately.
     checked: 2026-12-25
 
+thm:separately-continuous-multilinear:
+  - decl: LinearMap.continuous_uncurry_of_barrelledSpace
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 2, for a separately continuous bilinear map on E × F with E
+      barrelled, for instance a Banach space, and both spaces first countable.
+      The statement for n > 2 variables was not found.
+    checked: 2026-12-26
+
 prop:multilinear-map-space:
   - decl: [ContinuousMultilinearMap.normedAddCommGroup, ContinuousMultilinearMap.normedSpace, ContinuousMultilinearMap.instCompleteSpace]
     match: partial
@@ -6789,6 +6904,13 @@ cor:derivatives-homogeneous-polynomial:
     note: >-
       The declaration is the formula for the derivative of order n.
     checked: 2026-12-25
+  - decl: ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The derivatives of order greater than n are zero. The formula for the
+      derivatives of order k ≤ n for a symmetric map was not found.
+    checked: 2026-12-26
 
 # 134 Bounded alternating maps
 
@@ -6814,6 +6936,12 @@ prop:alternating-map-space:
       The first three declarations are (1), and the last two are (2). Items (3) and (4) are not treated in
       these files.
     checked: 2026-12-25
+  - decl: ContinuousAlternatingMap.eq_zero_of_finrank_lt
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3). The bijection of (4) is not stated in this form.
+    checked: 2026-12-26
 
 thm:alternatization:
   - decl: [ContinuousMultilinearMap.alternatization, ContinuousMultilinearMap.alternatization_apply_apply, ContinuousMultilinearMap.alternatizationL, ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap]
@@ -6822,6 +6950,16 @@ thm:alternatization:
       The first three declarations define the alternatization as an operator, and the last one is (2). The
       norm is not computed.
     checked: 2026-12-25
+  - decl: [ContinuousMultilinearMap.norm_alternatization_le,
+      ContinuousMultilinearMap.alternatizationCLM,
+      ContinuousAlternatingMap.inv_factorial_smul_alternatizationCLM]
+    source: tauceti
+    match: partial
+    note: >-
+      The bound ‖A f‖ ≤ n! ‖f‖ of (1), the bounded operator A, and the first
+      claim of (3): the operator A/n! is the identity on alternating maps, so it
+      is a projection. The equality ‖A‖ = n! of (3) is not stated.
+    checked: 2026-12-26
 
 prop:alternating-currying:
   - decl: [ContinuousAlternatingMap.curryLeft, ContinuousAlternatingMap.norm_curryLeft, ContinuousAlternatingMap.curryLeftLI, ContinuousAlternatingMap.curryLeft_same]

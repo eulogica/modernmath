@@ -291,4 +291,19 @@ values in a Banach space {cite:p}`ArendtKreuter2018`.
 
 % formalisation-note
 
-The integral and the spaces $L^p(\mu;X)$ are formalised in Mathlib, in the folder `Mathlib/MeasureTheory`: strongly measurable functions and the spaces in the folder `Function`, by Rémy Degenne and Sébastien Gouëzel, and the integral in the folder `Integral/Bochner`, by Zhouhang Zhou, Yury Kudryashov, Sébastien Gouëzel, and Rémy Degenne. The differentiation theorem is in the folder `Covering`, by Sébastien Gouëzel, and its version for doubling measures is by Oliver Nash. There a function is called strongly measurable if it is a pointwise limit of functions with finitely many values, and the limits almost everywhere of such functions, which are used on this page, are the almost everywhere strongly measurable functions. The criterion with functionals is formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/MeasureTheory/Function`, and the theorem on closed operators by Emiel Lorist and the Tau Ceti contributors, in the folder `TauCeti/MeasureTheory/Integral`.
+The integral and the spaces $L^p(\mu;X)$ are formalised in Mathlib, in the folder
+`Mathlib/MeasureTheory`: strongly measurable functions and the spaces in the folder
+`Function`, by Rémy Degenne and Sébastien Gouëzel, and the integral in the folder
+`Integral/Bochner`, by Zhouhang Zhou, Yury Kudryashov, Sébastien Gouëzel, and Rémy Degenne.
+The differentiation theorem is in the folder `Covering`, by Sébastien Gouëzel, and its
+version for doubling measures is by Oliver Nash. There a function is called strongly
+measurable if it is a pointwise limit of functions with finitely many values, and the limits
+almost everywhere of such functions, which are used on this page, are the almost everywhere
+strongly measurable functions. The criterion with functionals is formalised in Tau Ceti by
+the Tau Ceti contributors, in the folder `TauCeti/MeasureTheory/Function`, and the theorem
+on closed operators by Emiel Lorist and the Tau Ceti contributors, in the folder
+`TauCeti/MeasureTheory/Integral`. The density of the functions $\varphi(s)x$ and the
+differentiation theorem for open balls are linked to Tau Ceti too, to
+`TauCeti/MeasureTheory/Function/Lp/DenseSpan.lean`,
+`TauCeti/MeasureTheory/Covering/DensityTheorem.lean`, and
+`TauCeti/MeasureTheory/Covering/MovingBall.lean`.
