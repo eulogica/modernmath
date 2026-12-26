@@ -600,6 +600,11 @@ stem	primary	secondary	note
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
+47-operator-theory/08-strongly-continuous-semigroups	47D06	47D03	the definition and the first examples; uniformly continuous semigroups (47D03)
+47-operator-theory/09-semigroup-generators	47D06	47A10 35K05	generators and their resolvents (47A10); the heat semigroup (35K05)
+47-operator-theory/10-generation-of-semigroups	47D06	47B44 47A55 35K05	the Hille-Yosida and Lumer-Phillips theorems; dissipative operators (47B44); bounded perturbations (47A55)
+47-operator-theory/11-abstract-cauchy-problem	47D06	34G10 35K90 65J08	the differential equation u'=Au in a Banach space (34G10) and its approximation (65J08)
+47-operator-theory/12-one-parameter-operator-groups	47D03	47B25 47A35 35Q41	Stone's theorem; the mean ergodic theorem (47A35)
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)

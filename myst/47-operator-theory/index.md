@@ -1,5 +1,5 @@
 ---
-description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, partially defined operators, and operator monotone functions."
+description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, partially defined operators, operator monotone functions, and semigroups of operators."
 ---
 
 (sec-about-operator-theory)=
@@ -12,7 +12,8 @@ and compact operators with the Fredholm alternative; and operators on Hilbert sp
 adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
 theorem in finite dimension and the mean ergodic theorem, and partially defined operators
 with their adjoints and closures. One page treats the functions that preserve the order
-of self-adjoint operators. Permanent tags assigned in this area
+of self-adjoint operators. The pages on one-parameter semigroups and groups of operators treat
+their generators and the differential equations that they solve. Permanent tags assigned in this area
 begin with K.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -29,6 +30,12 @@ $\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator;
 [bounded operators on Hilbert spaces, from the adjoint to the spectral theorem in finite
 dimension and the mean ergodic theorem](#sec-hilbert-space-operators); and
 [partially defined operators on Hilbert spaces, their adjoints and closures](#sec-unbounded-operators).
+*47Dxx Groups and semigroups of linear operators, their generalizations and applications* treats
+[strongly continuous semigroups of bounded operators on a Banach space](#sec-strongly-continuous-semigroups),
+[their generators and resolvents](#sec-semigroup-generators),
+[the Hille–Yosida and Lumer–Phillips theorems on the generation of semigroups](#sec-generation-of-semigroups),
+[the differential equation $u'=Au$ and its approximation](#sec-abstract-cauchy-problem), and
+[one-parameter groups with Stone's theorem](#sec-one-parameter-operator-groups).
 
 The area rests on the basic theory of Banach spaces in the area
 [Functional analysis](#sec-about-functional-analysis):
@@ -49,7 +56,8 @@ normal operators is continued there by the
 and every statement of the area is asserted for both fields; the proofs
 given here do not depend on the field. Only the page on
 [operator monotone functions](#sec-operator-monotone-functions), which is written for elements of
-C\*-algebras, uses complex scalars throughout. An *operator* is a bounded linear map,
+C\*-algebras, uses complex scalars throughout, and a few statements on semigroups and groups of
+operators are for real or for complex spaces only, as they say. An *operator* is a bounded linear map,
 $B(X,Y)$ is the space of operators from $X$ to $Y$ with the operator norm and
 $B(X)=B(X,X)$ ({prf:ref}`def-operator-norm`), $B_X$ is the closed unit ball of $X$,
 $I_X$ or $I$ is the identity of $X$, and $\ker T$ and $TX$ are the kernel and the range of
@@ -90,8 +98,9 @@ unbounded operators, their adjoints, projections, and the spectral theory of sel
 operators {cite:p}`vonNeumann1929Operators`. Two papers of von Neumann of 1932 study adjoints by
 means of graphs {cite:p}`vonNeumann1932Adjungierte` and prove a mean ergodic theorem for
 one-parameter groups of unitary operators {cite:p}`vonNeumann1932Ergodic`, and Stone's book of
-the same year gives a systematic exposition of the theory {cite:p}`Stone1932`. The histories of
-the pages give the details.
+the same year gives a systematic exposition of the theory {cite:p}`Stone1932`. Yosida's
+paper of 1948 characterises the generators of the strongly continuous semigroups of contractions on a
+Banach space {cite:p}`Yosida1948`. The histories of the pages give the details.
 
 The pages follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
 Brezis works with real scalars. Davidson allows both fields, and takes complex scalars for the

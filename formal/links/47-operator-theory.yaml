@@ -1446,6 +1446,618 @@ thm:logarithm-operator-monotone:
       elements. The function λ log λ is not treated.
     checked: 2026-12-25
 
+# 08 to 12: strongly continuous semigroups and groups of operators
+
+def:strongly-continuous-semigroup:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup
+      - TauCeti.Semigroups.ContractionSemigroup
+    source: tauceti
+    match: definition
+    note: >-
+      The operators are indexed by ℝ≥0 and are real linear, on a real normed space that need not be
+      complete. Complex-linear semigroups are singled out by a predicate. A uniformly continuous semigroup
+      is expressed by the continuity of t ↦ S t at 0 in the operator norm.
+    checked: 2026-12-26
+
+def:semigroup-growth-bound:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound
+    source: tauceti
+    match: definition
+    note: >-
+      The parameters are in the order ω, M, and M ≥ 1 is part of the definition.
+    checked: 2026-12-26
+
+prop:semigroup-growth-bound:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.existsGrowthBound
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declaration
+      does not say that ω may be chosen nonnegative; this follows because a growth bound remains true for
+      greater ω.
+    checked: 2026-12-26
+
+prop:semigroup-orbits-continuous:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_uncurry
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuousAt_zero_iff_domain_eq_top
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_iff_domain_eq_top
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The first two
+      declarations are (1) and (2), and the last two together give (3). In the first two the semigroup is
+      extended by S(t) = I to t < 0.
+    checked: 2026-12-26
+
+thm:uniformly-continuous-semigroup:
+  - decl:
+      - hasDerivAt_exp_smul_const
+    match: partial
+    note: >-
+      The derivative of t ↦ exp(tA) in the operator norm, in any complete normed algebra; at t = 0 it is
+      A. The semigroup itself was not found in Mathlib at this commit.
+    checked: 2026-12-26
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_continuous
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_hasGrowthBound
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuousAt_zero_iff_domain_eq_top
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.eq_ofBounded_of_generator_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The first three
+      declarations give the semigroup exp(tA) in (1). The derivative at 0 is stated for the orbits, as the
+      generator; for the operator norm see the declaration of Mathlib. The last two declarations give (2)
+      by means of the generator.
+    checked: 2026-12-26
+
+ex:multiplication-semigroup:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_apply_apply_ae
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_hasGrowthBound
+      - TauCeti.Semigroups.ContractionSemigroup.ofLpMultiplication_nat_not_continuousAt_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The semigroup is multiplication by exp(-t m) with a real function m that is bounded below almost
+      everywhere, on functions with values in a real Banach space. Complex functions m and the example on
+      ℓ^∞ are not treated. The last declaration is the counterexample to uniform continuity, with m(n) = n
+      + 1.
+    checked: 2026-12-26
+
+ex:translation-semigroups:
+  - decl:
+      - Flow.lpKoopman
+      - Flow.norm_lpKoopman_apply
+      - Flow.continuous_lpKoopman_apply
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations treat the pullback of functions in L^p by any flow that preserves a measure, with p
+      < ∞ for the continuity of the orbits. For the flow x ↦ x - t on ℝ this is the strong continuity in
+      (1). The remarks on uniform continuity, (2), and (3) are not treated.
+    checked: 2026-12-26
+
+prop:heat-semigroup:
+  - decl:
+      - TauCeti.heatSemigroup
+      - TauCeti.heatSemigroup_ae_eq_convolution
+    source: tauceti
+    match: general
+    note: >-
+      The functions have values in a real Banach space and are defined on a finite-dimensional real inner
+      product space.
+    checked: 2026-12-26
+
+def:semigroup-generator:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.domain
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_iff_tendsto
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.complexGenerator
+    source: tauceti
+    match: definition
+    note: >-
+      The generator is a partially defined linear map over the real numbers, with the same sign. For
+      complex-linear semigroups the last declaration is the complex generator, with the same domain.
+    checked: 2026-12-26
+
+lem:integrals-continuous-functions:
+  - decl:
+      - ContinuousOn.intervalIntegrable
+      - intervalIntegral.integral_hasDerivWithinAt_right
+      - intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le
+    match: same
+    note: >-
+      The first two declarations are (1), with the derivative within [a,b] at the end points, and the last
+      one is (2) under weaker hypotheses.
+    checked: 2026-12-26
+
+prop:generator-orbits:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_mem_domain
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_generator_map
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_hasDerivWithinAt_Ici
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.integral_orbit_mem_domain
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.generator_integral_orbit
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declarations
+      are (1) and (2). The equivalence in (3) was not found in this form.
+    checked: 2026-12-26
+
+thm:generator-closed-densely-defined:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isClosed_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.dense_domain
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space.
+    checked: 2026-12-26
+
+thm:semigroup-determined-by-generator:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.eq_of_generator_eq
+      - LinearPMap.eq_of_le_of_mem_resolventSet
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.existsGrowthBound
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The first
+      declaration assumes that the generators are equal. If A ⊆ B, then the others together give A = B,
+      because every large real λ is in both resolvent sets.
+    checked: 2026-12-26
+
+prop:bounded-generator:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.continuousAt_zero_iff_domain_eq_top
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.eq_ofBounded_of_generator_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declarations
+      give the equivalence of (a) and (b) and the statements on exp(tA). Condition (c) is not mentioned.
+    checked: 2026-12-26
+
+prop:generator-constructions:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.rescale_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.generator_expShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.expShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.complexGenerator_phaseShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.phaseShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_similar_domain_iff
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.similar_generator_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_domain_restrict_iff
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_restrict_iff
+    source: tauceti
+    match: partial
+    note: >-
+      In (1) the change of the time scale and the multiplication by exp(-ωt) and, for complex-linear
+      semigroups, by exp(-ibt) are treated one by one. The growth bound of S(ct) was not found. The other
+      declarations are (2) and (3), for real Banach spaces; the similar and the restricted semigroups are
+      definitions.
+    checked: 2026-12-26
+
+prop:generator-eigenvectors:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_apply_eq_exp_smul_of_generator_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the implication from Ax = λx to S(t)x = exp(λt)x, for real λ. The converse was
+      not found.
+    checked: 2026-12-26
+
+def:partially-defined-resolvent:
+  - decl:
+      - LinearPMap.IsResolventAt
+      - LinearPMap.resolventSet
+      - LinearPMap.resolvent
+      - LinearPMap.spectrum
+    source: tauceti
+    match: definition
+    note: >-
+      The scalar field is any normed field that contains the resolvent points. Outside the resolvent set
+      the value of the resolvent is not specified.
+    checked: 2026-12-26
+
+prop:partially-defined-resolvent:
+  - decl:
+      - LinearPMap.isClosed_of_mem_resolventSet
+      - LinearPMap.IsClosed.mem_resolventSet_iff_bijective
+      - LinearPMap.apply_resolvent
+      - LinearPMap.resolvent_apply_comm
+      - LinearPMap.resolvent_sub_resolvent
+      - LinearPMap.resolvent_comm
+      - TauCeti.LinearPMap.mem_resolventSet_of_norm_mul_lt_one
+      - LinearPMap.hasSum_resolvent
+      - LinearPMap.isOpen_resolventSet
+      - LinearPMap.analyticOnNhd_resolvent
+      - LinearPMap.eq_of_le_of_smul_sub_surjective_of_injective
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1) to (5) in their order. In the last one it is enough that λ - T is
+      surjective.
+    checked: 2026-12-26
+
+thm:semigroup-resolvent:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.generator_resolvent_eq
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_pow_succ_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.norm_generator_resolvent_pow_le
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_complexGenerator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_complexGenerator_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.norm_resolvent_complexGenerator_pow_le
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are the theorem for real λ on a real Banach space. The last three treat
+      complex λ for complex-linear semigroups, with the estimate of all powers; the integral formula was
+      found there for n = 1 only.
+    checked: 2026-12-26
+
+prop:smooth-orbits:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_domainPow_iff_contDiffOn_realOperator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isSmoothVector_iff_contDiffOn_realOperator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.dense_smoothVectors
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The formula S(t)Aⁿx
+      for the n-th derivative is not part of these declarations.
+    checked: 2026-12-26
+
+prop:multiplication-translation-generators:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_mem_domain_iff
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_generator_apply_ae
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1) for the multiplication by exp(-t m) with a real function m that is bounded
+      below, and the generator is multiplication by -m. The translation semigroup in (2) was not found.
+    checked: 2026-12-26
+
+prop:heat-semigroup-generator:
+  - decl:
+      - TauCeti.generator_heatSemigroup_eq_weakLaplacianLp
+      - TauCeti.mem_domain_heatSemigroup_iff
+    source: tauceti
+    match: general
+    note: >-
+      The functions have values in a real Banach space.
+    checked: 2026-12-26
+
+def:yosida-approximation:
+  - decl:
+      - LinearPMap.yosidaApproximation
+    source: tauceti
+    match: definition
+    note: >-
+      The operator is defined for all λ as λ²R(λ,A) - λ. Outside the resolvent set the value of the
+      resolvent, and so of this operator, is not specified.
+    checked: 2026-12-26
+
+lem:yosida-approximation:
+  - decl:
+      - LinearPMap.tendsto_smul_resolvent_apply
+      - LinearPMap.tendsto_yosidaApproximation_apply
+    source: tauceti
+    match: general
+    note: >-
+      The declarations are for a filter in the scalar field along which the norm of the resolvent
+      converges to 0 and the operators λR(λ,A) are bounded. The hypothesis on the limit in the second one
+      is the conclusion of the first one.
+    checked: 2026-12-26
+
+thm:hille-yosida:
+  - decl:
+      - TauCeti.Semigroups.hilleYosida_generation_iff
+      - TauCeti.Semigroups.tendstoUniformlyOn_exp_yosidaApproximation_of_norm_resolvent_pow_le
+      - TauCeti.Semigroups.tendsto_hilleYosidaSemigroup
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (a) and (b), for real Banach spaces. The formula with
+      the Yosida approximations is stated for the growth bound (M,0), and for other ω with the
+      approximations of A - ω.
+    checked: 2026-12-26
+
+cor:hille-yosida-contractions:
+  - decl:
+      - TauCeti.Semigroups.exists_generator_eq_and_hasGrowthBound_one_iff_forall_norm_resolvent_le
+      - TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff_forall_norm_resolvent_le
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isComplexLinear_of_generator_eq_restrictScalars
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real. The condition contains only real λ, so a complex-linear operator can be
+      treated on the underlying real space, and by the last declaration the semigroup is then complex
+      linear.
+    checked: 2026-12-26
+
+def:dissipative-operator:
+  - decl:
+      - TauCeti.Semigroups.IsDissipative
+      - TauCeti.Semigroups.IsMDissipative
+    source: tauceti
+    match: definition
+    note: >-
+      The Banach space is real; the definition contains only real λ.
+    checked: 2026-12-26
+
+prop:dissipative-functionals:
+  - decl:
+      - TauCeti.Semigroups.isDissipative_iff_exists_mem_dualitySet_apply_nonpos
+      - TauCeti.Semigroups.ContractionSemigroup.apply_generator_nonpos_of_mem_dualitySet
+      - TauCeti.Semigroups.isDissipative_iff_real_inner_nonpos
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1), (2), and (3) for real spaces. The complex case with real parts is not
+      stated.
+    checked: 2026-12-26
+
+prop:m-dissipative-resolvent:
+  - decl:
+      - TauCeti.Semigroups.IsDissipative.smul_sub_injective
+      - TauCeti.Semigroups.isMDissipative_iff_forall_mem_resolventSet_and_norm_resolvent_le
+      - LinearPMap.isClosed_of_mem_resolventSet
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the first claim of (1) and (2), for real Banach spaces. The closed range in (1)
+      and the density in (3) were not found.
+    checked: 2026-12-26
+
+thm:lumer-phillips:
+  - decl:
+      - TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is (1), for real Banach spaces. Part (2), on the closure of a dissipative operator,
+      was not found.
+    checked: 2026-12-26
+
+thm:bounded-perturbation:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.exists_generator_eq_vadd
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declaration
+      gives the semigroup with the generator A + B and its growth bound. The integral equation was not
+      found.
+    checked: 2026-12-26
+
+thm:coercive-form-semigroup:
+  - decl:
+      - IsCoercive.formGenerator
+      - IsCoercive.mem_graph_formGenerator_iff
+      - IsCoercive.isMDissipative_formGenerator
+      - IsCoercive.formSemigroup_generator
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations give the operator and the contraction semigroup. The exponential decay with the
+      constant α/c² was not found.
+    checked: 2026-12-26
+
+ex:dirichlet-heat-semigroup:
+  - decl:
+      - TauCeti.PDE.dirichletSemigroup
+      - TauCeti.PDE.dirichletSemigroup_generator
+      - TauCeti.PDE.mem_domain_dirichletOperator_laplacian_iff
+      - TauCeti.PDE.mem_graph_dirichletOperator_laplacian_iff
+      - TauCeti.PDE.exists_isCoercive_laplacian_of_isBounded
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations give the contraction semigroup on a bounded open set, the weak Laplacian as its
+      generator, and the domain. The exponential decay with the constant 1/d² was not found.
+    checked: 2026-12-26
+
+def:cauchy-problem-solutions:
+  - decl:
+      - TauCeti.Semigroups.IsClassicalSolution
+      - TauCeti.Semigroups.IsMildSolution
+      - TauCeti.Semigroups.IsForcedMildSolution
+    source: tauceti
+    match: partial
+    note: >-
+      The classical solution is defined for f = 0 only. The mild solutions are defined for f = 0 and for
+      locally integrable f, on a complete real space.
+    checked: 2026-12-26
+
+thm:cauchy-problem-semigroup:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isMildSolution_realOperator
+      - TauCeti.Semigroups.IsMildSolution.eq_realOperator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isClassicalSolution_realOperator
+      - TauCeti.Semigroups.IsClassicalSolution.eq_realOperator
+      - TauCeti.Semigroups.IsForcedMildSolution.unique
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declarations
+      are (1), (2), and (3) in this order. A classical solution takes its values in D(A) by definition.
+    checked: 2026-12-26
+
+thm:inhomogeneous-cauchy-problem:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isForcedMildSolution_realOperator_add_duhamel
+      - TauCeti.Semigroups.IsForcedMildSolution.eq_realOperator_add_duhamel
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.norm_duhamel_le
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The first two
+      declarations give the solution and its uniqueness. The last one estimates the integral with a bound
+      of the norms ‖S(r)‖ for 0 ≤ r ≤ t instead of the weight exp(ω(t-s)).
+    checked: 2026-12-26
+
+thm:trotter-kato:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.tendstoUniformlyOn_realOperator_apply_of_tendsto_resolvent
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.tendsto_resolvent_apply_of_tendsto_apply
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the implications from (a) to (d) and from (c) to (b), for real λ on a real
+      Banach space. Condition (e) with a core was not found.
+    checked: 2026-12-26
+
+def:one-step-scheme:
+  - decl:
+      - TauCeti.IsStableScheme
+      - TauCeti.IsConsistentScheme
+      - TauCeti.IsConvergentScheme
+    source: tauceti
+    match: definition
+    note: >-
+      The operators C(τ) are given for all τ ≥ 0, on a real normed space. In the definition of consistency
+      the set D is dense but need not be a subspace.
+    checked: 2026-12-26
+
+prop:scheme-error-bound:
+  - decl:
+      - TauCeti.norm_pow_apply_sub_le
+    source: tauceti
+    match: same
+    note: >-
+      The error of one step is estimated by c τ^(p+1); this is the first claim for p = 0 and c = ε.
+    checked: 2026-12-26
+
+def:strongly-continuous-group:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousGroup
+      - TauCeti.Semigroups.StronglyContinuousGroup.generator
+      - TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary
+    source: tauceti
+    match: definition
+    note: >-
+      The operators are real linear on a real normed space. The generator is defined by the limit from the
+      right at 0. Unitary groups are defined on complex inner product spaces only, and they preserve the
+      inner product, which is conjugate linear in the first variable.
+    checked: 2026-12-26
+
+prop:strongly-continuous-group-properties:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousGroup.toContinuousLinearEquiv
+      - TauCeti.Semigroups.StronglyContinuousGroup.domain_def
+      - TauCeti.Semigroups.StronglyContinuousGroup.generator_def
+      - TauCeti.Semigroups.StronglyContinuousGroup.reflect_generator
+      - TauCeti.Semigroups.StronglyContinuousGroup.existsGrowthBound
+      - TauCeti.Semigroups.StronglyContinuousGroup.continuous_uncurry
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isClosed_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.dense_domain
+      - TauCeti.Semigroups.StronglyContinuousGroup.eq_of_generator_eq
+      - TauCeti.Semigroups.StronglyContinuousGroup.map_mem_domain
+      - TauCeti.Semigroups.StronglyContinuousGroup.generator_map
+      - TauCeti.Semigroups.StronglyContinuousGroup.hasDerivAt
+    source: tauceti
+    match: same
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The generator of
+      the group is defined as the generator of the semigroup for t ≥ 0, so that it is closed and densely
+      defined by the declarations on semigroups.
+    checked: 2026-12-26
+
+thm:generation-of-groups:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.comp_eq_id_of_generator_eq_neg
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.toGroupOfInverse
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.toGroupOfInverse_toSemigroup
+      - TauCeti.Semigroups.StronglyContinuousGroup.reflect_generator
+    source: tauceti
+    match: partial
+    note: >-
+      The Banach space is real; a complex one is covered as its underlying real space. The declarations
+      are the equivalence of (a) and (b) with the formula for the group. The equivalence with (c), the
+      condition on the powers of the resolvent, was not found.
+    checked: 2026-12-26
+
+cor:generation-of-isometric-groups:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousGroup.isometry_of_forall_norm_le_one
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.comp_eq_id_of_generator_eq_neg
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.toGroupOfInverse
+      - TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the steps of the proof. The equivalence itself was not found.
+    checked: 2026-12-26
+
+thm:skew-adjoint-generators:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.complexGenerator_adjoint_eq_neg
+      - LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The Hilbert space is complex. The first declaration is the implication from left to right, and the
+      second one gives the converse, because A is skew-adjoint if and only if -iA is self-adjoint. Real
+      Hilbert spaces are not treated.
+    checked: 2026-12-26
+
+thm:stone:
+  - decl:
+      - IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul
+      - TauCeti.Semigroups.StronglyContinuousGroup.isSelfAdjoint_stoneGenerator
+      - TauCeti.Semigroups.StronglyContinuousGroup.complexGenerator_eq_I_smul_stoneGenerator
+      - LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul
+      - TauCeti.Semigroups.StronglyContinuousGroup.ofBoundedExp_apply
+      - TauCeti.Semigroups.StronglyContinuousGroup.ofBoundedExp_generator
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1) and (2), and for a bounded self-adjoint operator the group exp(itA). The
+      equivalence in (3) was not found for groups.
+    checked: 2026-12-26
+
+ex:multiplication-group:
+  - decl:
+      - TauCeti.phaseGroup
+      - TauCeti.fourier_phasePropagator
+      - TauCeti.isUnitary_phaseGroup
+      - TauCeti.mem_domain_phaseGroup_iff
+      - TauCeti.coeFn_fourier_complexGenerator_phaseGroup
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations treat the group of Fourier multipliers for a continuous real function m, with its
+      generator. The multiplication group on a general measure space was not found.
+    checked: 2026-12-26
+
+thm:mean-ergodic-semigroup:
+  - decl:
+      - TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.tendsto_average_starProjection
+      - TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.tendsto_twistedAverage_starProjection
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1) and (2) for unitary groups on a complex Hilbert space. Contraction
+      semigroups that are not unitary were not found.
+    checked: 2026-12-26
+
 ex:not-operator-monotone:
   - decl: TauCeti.isOperatorConvexOn_sq_and_not_isMatrixMonotoneOn
     source: tauceti
