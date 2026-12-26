@@ -26,11 +26,11 @@ const MENU = null;
       if (node.p === current && current) a.setAttribute("aria-current", here);
       row.append(a);
     }
-    if (node.c) li.classList.add("empty");
+    if (node.c && !node.k) li.classList.add("empty");
     if (!node.k) return li;
     li.classList.add("fold");
-    // A sub-area or a subject has no page of its own here: its whole line opens it. An area
-    // has one, and a button beside its title.
+    // A subject, and most sub-areas, have no page of their own here: the whole line opens
+    // them. An area, or a sub-area with a page in the tree, has a button beside its title.
     const button = make("button", {type: "button"});
     if (href) button.setAttribute("aria-label", `Contents of ${node.t}`);
     else button.append(make("span", {textContent: node.t}));

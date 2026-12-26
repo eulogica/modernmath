@@ -31,13 +31,24 @@ def stem_of(file):
     return layout.stem_of_myst(ROOT / "myst" / file)
 
 
+def intro_of(area):
+    """The introduction of an area: its own page or, if the area opens its page in the tree of
+    ModernMath, the first line under it."""
+    return area["file"] if "file" in area else area["children"][0]["file"]
+
+
+def groups_of(area):
+    """The sub-areas of an area."""
+    return [n for n in area.get("children", []) if "file" not in n]
+
+
 class MenuTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tree = pages.Tree()
         cls.text = myst_site_map.menu(YML, cls.tree)
         cls.toc = yaml.safe_load(cls.text)["project"]["toc"]
-        cls.areas = [a for a in cls.toc if a["file"].endswith("/index.md")]
+        cls.areas = cls.toc[2:]  # after the front page and the guide
 
     def test_the_menu_is_written_once_and_keeps_the_rest_of_the_file(self):
         self.assertIsNone(myst_site_map.menu(self.text, self.tree))
@@ -48,14 +59,40 @@ class MenuTest(unittest.TestCase):
 
     def test_the_areas_come_in_the_order_of_the_document(self):
         intros = [s for s in layout.stems() if layout.is_intro(s) and s != layout.FRONT]
-        self.assertEqual([a["file"] for a in self.areas],
+        self.assertEqual([intro_of(a) for a in self.areas],
                          [layout.myst_rel(s)[len("myst/"):] for s in intros])
+
+    def test_an_area_opens_its_introduction_or_its_page_in_the_tree(self):
+        opened = {}
+        for area in self.areas:
+            part = intro_of(area).split("/")[0]
+            if "url" in area:
+                opened[f"{part[:2]}-XX"] = area["url"]
+                self.assertEqual(area["title"], layout.PART_TITLE[part])
+                self.assertEqual(area["children"][0], {"title": "Introduction", "file": f"{part}/index.md"})
+        self.assertEqual(opened, {c: f"https://modernmath.com/msc/{c}/" for c in pages.AREA_LAYOUT})
+
+    def test_the_sub_areas_of_such_an_area_are_all_there_and_open_their_pages(self):
+        for area in self.areas:
+            code = f"{intro_of(area)[:2]}-XX"
+            groups = groups_of(area)
+            if "url" in area:
+                self.assertEqual([(g["title"], g["url"]) for g in groups],
+                                 [(pages.class_title(self.tree, c), f"https://modernmath.com/msc/{c}/")
+                                  for c in self.tree.children[code]])
+                for group, c in zip(groups, self.tree.children[code]):
+                    self.assertEqual("children" in group, bool(self.tree.entries_under(c)), c)
+            else:
+                self.assertFalse([g for g in groups if "url" in g])
 
     def test_a_sub_area_lists_every_subject_of_msc2020_under_it_in_order(self):
         for area in self.areas:
-            for group in area.get("children", []):
+            for group in groups_of(area):
                 sub = group["title"].split()[0]
                 subjects = [c for c in self.tree.children[sub] if self.tree.node[c]["rank"] == 3]
+                if "children" not in group:  # it only opens its page, which lists them
+                    self.assertEqual(self.tree.entries_under(sub), 0)
+                    continue
                 self.assertEqual([s["title"] for s in group["children"]],
                                  [pages.class_title(self.tree, c) for c in subjects])
 
@@ -96,10 +133,10 @@ class MenuTest(unittest.TestCase):
     def test_every_entry_is_once_in_the_menu_under_its_primary_code(self):
         seen = []
         for area in self.areas:
-            part = area["file"].split("/")[0]
-            for group in area.get("children", []):
+            part = intro_of(area).split("/")[0]
+            for group in groups_of(area):
                 sub = group["title"].split()[0]
-                for subject in group["children"]:
+                for subject in group.get("children", []):
                     code = subject["title"].split()[0]
                     self.assertTrue(code.startswith(sub[:3]), code)
                     for page in subject.get("children", []):
@@ -113,15 +150,15 @@ class MenuTest(unittest.TestCase):
     def test_the_entries_of_a_subject_come_in_the_order_of_part_tex(self):
         order = {s: i for i, s in enumerate(layout.stems())}
         for area in self.areas:
-            for group in area.get("children", []):
-                for subject in group["children"]:
+            for group in groups_of(area):
+                for subject in group.get("children", []):
                     stems = [stem_of(p["file"]) for p in subject.get("children", [])]
                     self.assertEqual(stems, sorted(stems, key=order.get))
 
     def test_a_subject_without_entries_links_to_its_page_in_the_tree(self):
         for area in self.areas:
-            for group in area.get("children", []):
-                for subject in group["children"]:
+            for group in groups_of(area):
+                for subject in group.get("children", []):
                     code = subject["title"].split()[0]
                     if "children" in subject:
                         self.assertTrue(subject["children"])

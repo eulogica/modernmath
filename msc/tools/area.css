@@ -1,0 +1,152 @@
+/* The pages of the areas of AREA_LAYOUT (/msc/03-XX/) and of their sub-areas, written by area_page() in
+   msc/tools/pages.py: the look of the MyST pages, whose theme gives the colours, the sizes and
+   the places used here. Loaded after msc.css, which draws the lists of classes and the
+   neighbourhood in the cross-reference graph; the colours below replace its own. */
+:root{--bg:light-dark(#ffffff,#1c1917);--ink:light-dark(#111827,#ffffff);--text:light-dark(#44403c,#d6d3d1);--mute:light-dark(#4b5563,#b3b0ad);--line:light-dark(#e5e7eb,#44403c);--strong:light-dark(#d1d5db,#6b7280);--panel:light-dark(#f9fafb,#292524);--surface:light-dark(#f3f4f6,#1e293b);--field:light-dark(#f9fafb,#334155);--link:light-dark(#1d4ed8,#60a5fa);--under:light-dark(#60a5fa,#3b82f6);--shadow:light-dark(rgb(0 0 0/.12),rgb(0 0 0/.35))}
+:root.light{color-scheme:light}
+:root.dark{color-scheme:dark}
+.dark .light,html:not(.dark) .dark{display:none}
+html{scroll-padding-top:76px}
+body.area{color:var(--text);font:16px/28px ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}
+.area a:focus-visible,.area button:focus-visible,.area summary:focus-visible,.area input:focus-visible{outline:2px solid var(--under);outline-offset:2px}
+.area button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.area svg[viewBox="0 0 24 24"]{width:1.25rem;height:1.25rem;flex:none}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;z-index:50;background:var(--bg);padding:4px 10px}
+
+/* The top bar */
+header.site{position:sticky;top:0;z-index:30;min-height:60px;padding:10px 32px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(8px);box-shadow:0 1px 3px var(--shadow)}
+header.site .bar{display:flex;align-items:center;gap:0 12px;max-width:1440px;margin:0 auto;min-height:40px}
+header.site .home{display:flex;align-items:center;gap:12px;min-width:284px;margin-left:28px;color:var(--ink);font-size:20px;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+header.site .home img{height:36px}
+header.site .burger{display:none;width:40px;height:40px;place-items:center}
+header.site .burger svg{width:1.5rem;height:1.5rem}
+header.site nav{display:flex;align-items:center;gap:0 32px;flex:1;margin-left:32px;font-weight:500;color:var(--ink)}
+header.site nav a,header.site nav summary{color:var(--ink);text-decoration:none;white-space:nowrap}
+header.site nav a:hover,header.site nav summary:hover{color:var(--link)}
+header.site .more{position:relative}
+header.site .more summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+header.site .more summary::-webkit-details-marker{display:none}
+header.site .more summary svg{transform:rotate(90deg)}
+header.site .more div{position:absolute;left:-8px;top:36px;width:12rem;padding:4px 0;background:var(--bg);border:1px solid var(--line);border-radius:2px;box-shadow:0 10px 15px -3px var(--shadow)}
+header.site .more div a{display:block;padding:8px 16px;font-size:14px;line-height:20px;font-weight:400}
+header.site .more div a:hover{background:var(--surface)}
+header.site form.mm-search{position:relative;width:16rem;margin-left:auto}
+header.site form.mm-search svg{position:absolute;left:10px;top:10px;color:var(--mute);pointer-events:none}
+header.site form.mm-search input{height:40px;padding:0 6.2rem 0 40px;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--strong);border-radius:8px}
+header.site form.mm-search input::placeholder{color:var(--mute);opacity:1}
+header.site .keys{position:absolute;right:4px;top:5px;display:flex;gap:4px;pointer-events:none}
+header.site form:focus-within .keys{visibility:hidden}
+header.site kbd{font:14px/20px ui-monospace,SFMono-Regular,Consolas,monospace;padding:4px 8px;border:1px solid var(--strong);border-radius:6px;text-transform:uppercase;color:var(--mute)}
+header.site .theme,header.site .lens{display:grid;place-items:center;flex:none;width:32px;height:32px;border:1px solid var(--strong);border-radius:50%;color:var(--mute)}
+header.site .lens{display:none;width:40px;height:40px;border-radius:8px;background:var(--field)}
+
+/* The menu of the areas, and the page beside it */
+.layout{max-width:1440px;margin:0 auto;padding:0 32px 0 91px;display:grid;grid-template-columns:253px minmax(0,56rem);gap:20px}
+.side{position:sticky;top:60px;height:calc(100vh - 60px);overflow-y:auto;padding:24px 12px 24px 0;scrollbar-width:thin;line-height:24px}
+.side ul{list-style:none;margin:0;padding:0}
+.side a{display:block;padding:8px;margin:2px 0;border-radius:8px;color:var(--ink);text-decoration:none}
+.side a:hover{background:var(--surface)}
+.side a.on{background:light-dark(#dbeafe,#1e3a5f)}
+.side ul ul{margin:0 0 6px 8px;padding-left:4px;border-left:1px solid var(--line);font-size:15px;line-height:21px}
+.side ul ul a{padding:6px 8px}
+.side .faint:not(.on){opacity:.65}
+.side .links{display:none;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font-weight:500}
+.area main{max-width:none;margin:0;padding:34px 0 40px}
+.area .crumbs{align-items:center;flex-wrap:nowrap;gap:4px;font-weight:300;line-height:20px;color:var(--text)}
+.area .crumbs a{display:flex;flex:none;color:inherit;text-decoration:none}
+.area .crumbs a:hover{color:var(--link)}
+.area .crumbs a::after{content:none}
+.area .crumbs a svg{width:1rem;height:1rem}
+.area .crumbs>svg{width:.75rem;height:.75rem;opacity:.6}
+.area .crumbs span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.area h1{color:var(--ink);font-size:36px;line-height:40px;font-weight:800;letter-spacing:normal;margin:22px 0 14px}
+.area h2{color:var(--ink);font-size:24px;line-height:32px;font-weight:700;margin:40px 0 16px}
+.area h3{color:var(--ink);font-size:18px;line-height:28px;font-weight:600;margin:0}
+.area .kind{color:var(--mute);font-size:15px;margin:0 0 24px}
+.area main p a,.area .guide li a,.area .sub .body a,.area figcaption a,.area footer a{color:var(--link);font-weight:500;text-decoration:underline 1.6px var(--under);text-underline-offset:2.4px}
+.area main a:hover{text-decoration-thickness:2.4px}
+.banner{display:block;width:100%;height:auto;margin:0 0 28px}
+
+/* What the area is, and the pages to start with */
+.area .guide{max-width:none;margin:0 0 20px}
+.area .guide>p{max-width:46rem;margin:0 0 20px}
+.area .guide h2{margin:36px 0 12px}
+.area .guide .start{grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:16px 32px}
+.area .guide ol{list-style:none;padding:0;margin:8px 0 0}
+.area .guide li{margin:0 0 12px;line-height:24px}
+.area .guide li span{color:var(--mute);line-height:20px;margin-top:2px}
+
+/* The sub-areas, as the dropdowns of the MyST pages */
+.heading{display:flex;align-items:baseline;justify-content:space-between}
+.area .fold{color:var(--link);font-size:15px;font-weight:500}
+.area .fold:hover{text-decoration:underline}
+.sub{margin:0 0 12px;border-radius:6px;overflow:hidden;background:var(--panel);box-shadow:0 1px 3px var(--shadow)}
+.sub summary{display:grid;grid-template-columns:minmax(0,1fr) auto 1.25rem;align-items:center;gap:0 12px;padding:8px 12px 8px 14px;background:var(--surface);cursor:pointer;list-style:none}
+.sub summary::-webkit-details-marker{display:none}
+.sub summary:hover{background:color-mix(in srgb,var(--surface) 94%,var(--ink))}
+.sub summary h3{font-weight:500}
+.sub .code{margin-right:.35em}
+.sub .n{color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums}
+/* Only the arrow, a child of the summary: the formulas in the text are SVG too. */
+.sub summary>svg{color:var(--mute);transition:transform .15s}
+.sub[open] summary>svg{transform:rotate(90deg)}
+.sub .about{grid-column:1/2;color:var(--mute);font-size:15px;line-height:22px;padding-bottom:3px}
+.sub.none-yet h3,.sub.none-yet .n{color:var(--mute);font-weight:400}
+.sub .body{padding:14px 16px 12px 14px}
+.sub .body ul{list-style:none;margin:0;padding:0}
+.sub .held>li{margin:0 0 14px}
+.area .sub .held>li>a{color:var(--ink);font-weight:600;text-decoration:none}
+.area .sub .held>li>a:hover{text-decoration:underline}
+.sub .held ul{margin:2px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line);columns:2 18rem;column-gap:28px}
+.sub .held ul li{break-inside:avoid;padding:2px 0;line-height:24px}
+.sub h4{font-size:14px;line-height:20px;font-weight:500;color:var(--mute);margin:4px 0 6px}
+.sub .empty{columns:2 18rem;column-gap:28px;font-size:14px;line-height:20px}
+.sub .empty li{break-inside:avoid;padding:2px 0}
+.area .sub .empty a{display:grid;grid-template-columns:3.4rem minmax(0,1fr);color:var(--mute);font-weight:400;text-decoration:none}
+.area .sub .empty a:hover{text-decoration:underline}
+.sub .empty .code{margin:0;font-weight:500}
+.sub .to{margin:0 0 12px}
+
+/* The pages under other classes that belong to a sub-area too */
+.related>p{color:var(--mute);margin:-8px 0 10px}
+.related ul{list-style:none;margin:0;padding:0;columns:2 20rem;column-gap:28px}
+.related li{break-inside:avoid;padding:3px 0;line-height:24px}
+.area .related li a{color:var(--link);font-weight:500;text-decoration:none}
+.area .related li a:hover{text-decoration:underline}
+.related .why{color:var(--mute);font-size:14px;margin-left:.3em;white-space:nowrap}
+
+/* The cross-references */
+.area .xref .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:20px 32px;margin-bottom:20px}
+.area .xref h3{font-size:16px;margin-bottom:6px}
+.area .list a{color:var(--text)}
+.area .list .code{color:var(--ink)}
+.area figure.hood{border-radius:6px;padding:12px 14px}
+.area figure.hood svg{max-width:660px;margin:0 auto}
+.area figcaption{line-height:20px}
+.area footer{max-width:none;margin:48px 0 0;padding:14px 0 0;line-height:20px}
+
+@media(max-width:1279px){
+  header.site .burger{display:grid}
+  header.site .home{min-width:0;margin:0 12px 0 8px}
+  .layout{display:block;max-width:60rem;padding:0 32px}
+  .side{display:none;position:fixed;z-index:29;left:0;top:60px;bottom:0;height:auto;width:min(75vw,350px);padding:16px;background:var(--bg);box-shadow:4px 0 18px var(--shadow)}
+  .menu-open .side{display:block}
+}
+@media(max-width:1023px){
+  header.site nav{display:none}
+  .side .links{display:block}
+}
+@media(max-width:639px){
+  header.site{padding:10px 12px}
+  header.site form.mm-search{display:none}
+  header.site .lens{display:grid;margin-left:auto}
+  .layout{padding:0 16px}
+  .area main{padding-top:24px}
+  .area h1{margin-top:14px}
+  .area .crumbs a:not(:first-child){flex:0 1 auto;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sub .about{grid-column:1/-1}
+  /* Too small to read here: the lists above it name the same classes. */
+  .area figure.hood svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){.sub summary>svg{transition:none}}

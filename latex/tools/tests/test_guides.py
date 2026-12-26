@@ -32,7 +32,7 @@ class GuidesTest(unittest.TestCase):
             self.assertEqual(page.count("<h1"), 1)
             self.assertEqual(page.count('<meta name="description"'), 1)
             self.assertIn(f"<title>{pages.esc(guide['title'])}", page)
-            for group in guide["start"]:
+            for group in guide.get("start", []):
                 for entry in group["entries"]:
                     self.assertIn(f'href="{self.tree.entries[entry["entry"]]["url"]}"', page)
             self.assertNotRegex(page, r"\]\(")

@@ -561,7 +561,9 @@ def menu(text, tree):
 
     tree is msc/tools/pages.py's Tree, whose reading of msc/entries.tsv has checked that
     every entry has one primary code, in the strand of its sub-area. The menu itself is
-    menu() of msc/tools/pages.py, which the LaTeX site shows too (latex/tools/menu.py)."""
+    menu() of msc/tools/pages.py, which the LaTeX site shows too (latex/tools/menu.py). An
+    area opens its introduction, or its page in the tree, with the introduction first under
+    it, and its sub-areas then open theirs (menu_page() there)."""
     start, end = text.index("  toc:\n"), text.index("  exclude:\n")
     if "        - title:" in text[start:end]:
         return None
@@ -577,12 +579,24 @@ def menu(text, tree):
     pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
     rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
     for intro, subs in msc_pages.menu(tree):
-        rows.append(f"    - file: {rel(intro)}")
-        if not subs:
-            continue  # an area with no entries yet has no children: an empty list would be null
-        rows.append("      children:")
+        part = layout.part_of(intro)
+        code = msc_pages.menu_page(part)
+        if code:
+            rows += [f"    - title: {quoted(layout.PART_TITLE[part])}", f"      url: {subject_url(code)}",
+                     "      children:", "        - title: Introduction", f"          file: {rel(intro)}"]
+        else:
+            rows.append(f"    - file: {rel(intro)}")
+            if not subs:
+                continue  # an area with no entries yet has no children: an empty list would be null
+            rows.append("      children:")
         for title, subjects in subs:
-            rows += [f"        - title: {quoted(title)}", "          children:"]
+            rows.append(f"        - title: {quoted(title)}")
+            sub = msc_pages.menu_page(part, title.split()[0])
+            if sub:
+                rows.append(f"          url: {subject_url(sub)}")
+            if not subjects:
+                continue  # a sub-area with no entries, which only opens its page
+            rows.append("          children:")
             for code, held in subjects:
                 rows.append(f"            - title: {quoted(msc_pages.class_title(tree, code))}")
                 if held:

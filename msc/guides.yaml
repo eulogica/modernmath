@@ -1,15 +1,305 @@
 # Reading guides: for a class of MSC2020 whose page at /msc/<code>/ is a subject that
 # readers look for, what the subject is and the entries to start with. msc/tools/pages.py
 # writes a guide above the class's place in the tree, its children and its
-# cross-references, which stay as they are for every class.
+# cross-references, which stay as they are for every class. An area of AREA_LAYOUT (pages.py)
+# and each of its sub-areas open with their guides.
 #
 #   title        the heading of the page and the first words of its browser-tab title
 #   topics       the rest of the browser-tab title
 #   description  the search description, plain text of at most 160 characters
-#   about        paragraphs; [text](stem) links to an entry, named by its stem (entries.tsv)
-#   start        groups of entries, each with its link text and what the reader finds there
+#   about        paragraphs; [text](stem) links to an entry, named by its stem (entries.tsv),
+#                and [text](03E15) to the page of a class
+#   start        groups of entries, each with its link text and what the reader finds there;
+#                left out for a sub-area with few entries, which its page lists right below
 #
-# The rules for content apply (AGENTS.md): a guide says only what its entries state.
+# The rules for content apply (AGENTS.md): a guide says only what its entries state and, of
+# what a sub-area is for, what the titles of its subjects in MSC2020 say.
+03-XX:
+  title: Mathematical logic and foundations
+  topics: model theory, computability, and set theory
+  description: >-
+    An introduction to mathematical logic: first-order structures, Turing machines, ordinals,
+    cardinals, forcing, and Borel sets, and where to start reading.
+  about:
+    - >-
+      This area holds model theory, computability, and set theory, with pages on proof theory,
+      algebraic logic, and nonstandard models. In model theory the symbols of a
+      [first-order language](03-mathematical-logic/35-first-order-structures) are interpreted
+      in structures such as groups, rings, ordered sets, and graphs. In computability theory
+      the functions computed by [Turing machines](03-mathematical-logic/47-turing-machines) are
+      exactly the
+      [partial recursive functions](03-mathematical-logic/46-partial-recursive-functions).
+    - >-
+      In set theory every well-ordered set is isomorphic to exactly one
+      [ordinal](03-mathematical-logic/52-ordinals), and a
+      [cardinal](03-mathematical-logic/53-cardinals) measures the size of a set. Descriptive
+      set theory studies the Borel sets of Polish spaces, and
+      [Borel reducibility](03-mathematical-logic/09-borel-reducibility) compares the difficulty
+      of classification problems.
+  start:
+    - heading: Model theory and computability
+      entries:
+        - entry: 03-mathematical-logic/35-first-order-structures
+          text: First-order languages and structures
+          about: Languages, the structures that interpret them, and the maps between structures.
+        - entry: 03-mathematical-logic/37-ultraproducts-compactness
+          text: Ultraproducts and the compactness theorem
+          about: Why a theory has a model as soon as each of its finite subsets has one.
+        - entry: 03-mathematical-logic/47-turing-machines
+          text: Turing machines
+          about: What they are, and why they compute exactly the partial recursive functions.
+    - heading: Set theory
+      entries:
+        - entry: 03-mathematical-logic/52-ordinals
+          text: Ordinals
+          about: Well-ordered sets, transfinite induction and recursion, and ordinal arithmetic.
+        - entry: 03-mathematical-logic/53-cardinals
+          text: Cardinals
+          about: The comparison of the sizes of sets, their arithmetic, and Cantor's theorem.
+        - entry: 03-mathematical-logic/63-forcing-notions
+          text: Forcing notions and generic filters
+          about: Conditions, dense sets, and the Rasiowa–Sikorski lemma.
+    - heading: Descriptive set theory
+      entries:
+        - entry: 03-mathematical-logic/02-standard-borel-spaces
+          text: Standard Borel spaces
+          about: The definition, and why a standard Borel space is determined by its cardinality.
+        - entry: 03-mathematical-logic/09-borel-reducibility
+          text: Borel reducibility
+          about: Reductions and embeddings between equivalence relations.
+03Axx:
+  title: Philosophical aspects of logic and foundations
+  topics: MSC2020 subjects
+  description: >-
+    The philosophical and critical aspects of logic and foundations, and logic in the
+    philosophy of science: the sub-area 03Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the philosophical and critical aspects of logic and of the
+      foundations of mathematics, and for logic in the philosophy of science.
+03Bxx:
+  title: General logic
+  topics: classical and nonclassical logics, and type theory
+  description: >-
+    General logic: classical, intuitionistic, modal, and many-valued logics, type theory, the
+    lambda calculus, and the decidability of theories.
+  about:
+    - >-
+      This sub-area is for the systems of logic themselves: classical propositional and
+      first-order logic, higher-order logic, and nonclassical logics, among them intuitionistic,
+      modal, temporal, and many-valued logic. It is also for type theory, the lambda calculus,
+      the decidability of theories, and the mechanisation of proofs.
+    - >-
+      The formulas of first-order logic, and what it means that a formula holds in a structure,
+      are on the page [First-order formulas and theories](03-mathematical-logic/36-first-order-formulas),
+      in [model theory](03Cxx).
+03Cxx:
+  title: Model theory
+  topics: structures, ultraproducts, and types
+  description: >-
+    An introduction to model theory: first-order structures and formulas, the compactness
+    theorem, definable sets, types, and Fraïssé limits, and where to start.
+  about:
+    - >-
+      Model theory studies structures through the first-order sentences that hold in them. A
+      [first-order language](03-mathematical-logic/35-first-order-structures) is a list of
+      symbols for functions and relations, and a structure for it is a set on which these
+      symbols are interpreted, such as a group, a ring, an ordered set, or a graph. A set of
+      sentences is a [theory](03-mathematical-logic/36-first-order-formulas), and the structures
+      in which all of them hold are its models.
+    - >-
+      By the [compactness theorem](03-mathematical-logic/37-ultraproducts-compactness), a theory
+      has a model as soon as each of its finite subsets has one. By the
+      [Löwenheim–Skolem theorems](03-mathematical-logic/38-elementary-substructures), a
+      first-order theory cannot control the cardinality of its infinite models; the most that
+      can be asked is that it is
+      [categorical](03-mathematical-logic/41-categoricity-dense-linear-orders) in a given
+      cardinal, that is, that it has at most one model of that cardinality up to isomorphism.
+  start:
+    - heading: First notions
+      entries:
+        - entry: 03-mathematical-logic/35-first-order-structures
+          text: First-order languages and structures
+          about: Languages, the structures that interpret them, and the maps between structures.
+        - entry: 03-mathematical-logic/36-first-order-formulas
+          text: First-order formulas and theories
+          about: Terms, formulas, satisfaction, theories, and their models.
+        - entry: 03-mathematical-logic/39-definable-sets
+          text: Definable sets
+          about: The sets that formulas describe, and two ways to show that a set is not one of them.
+    - heading: Constructing models
+      entries:
+        - entry: 03-mathematical-logic/37-ultraproducts-compactness
+          text: Ultraproducts and the compactness theorem
+          about: Filters, ultraproducts, the theorem of Łoś, and compactness.
+        - entry: 03-mathematical-logic/38-elementary-substructures
+          text: Elementary substructures
+          about: The Tarski–Vaught test and the Löwenheim–Skolem theorems.
+        - entry: 03-mathematical-logic/40-types
+          text: Types and type spaces
+          about: Everything that first-order logic can say about a tuple, and the space of types.
+    - heading: Examples
+      entries:
+        - entry: 03-mathematical-logic/41-categoricity-dense-linear-orders
+          text: Dense linear orders
+          about: Categorical theories, and the Łoś–Vaught test for completeness.
+        - entry: 03-mathematical-logic/42-fraisse-limits
+          text: Fraïssé limits
+          about: Countable structures built from their finitely generated substructures.
+        - entry: 03-mathematical-logic/43-model-theory-algebraically-closed-fields
+          text: Algebraically closed fields
+          about: How statements pass between the complex numbers and characteristic p.
+03Dxx:
+  title: Computability and recursion theory
+  topics: Turing machines, enumerable sets, and degrees
+  description: >-
+    An introduction to computability theory: finite automata, recursive functions, Turing
+    machines, the halting problem, and Turing degrees, and where to start.
+  about:
+    - >-
+      Computability theory studies which functions can be computed by an algorithm and which
+      sets can be decided by one. The functions computed by
+      [Turing machines](03-mathematical-logic/47-turing-machines) are exactly the
+      [partial recursive functions](03-mathematical-logic/46-partial-recursive-functions), and
+      those of them that are defined everywhere are the computable functions. A
+      [finite automaton](03-mathematical-logic/44-automata-regular-languages), whose memory does
+      not grow with the word that it reads, recognises only the regular languages.
+    - >-
+      A set is computable if a computable function decides membership in it, and
+      [enumerable](03-mathematical-logic/48-enumerable-sets-reducibility) if it is the domain of
+      a partial recursive function. The halting problem is undecidable, and
+      [Turing degrees](03-mathematical-logic/49-turing-degrees) compare the difficulty of
+      functions that are not computable.
+  start:
+    - heading: Models of computation
+      entries:
+        - entry: 03-mathematical-logic/44-automata-regular-languages
+          text: Automata and regular languages
+          about: Finite automata, regular expressions, and the Myhill–Nerode theorem.
+        - entry: 03-mathematical-logic/46-partial-recursive-functions
+          text: Partial recursive functions
+          about: Unbounded search, and how the definitions of the functions are coded by numbers.
+        - entry: 03-mathematical-logic/47-turing-machines
+          text: Turing machines
+          about: What they are, and why they compute exactly the partial recursive functions.
+    - heading: Undecidable problems and degrees
+      entries:
+        - entry: 03-mathematical-logic/48-enumerable-sets-reducibility
+          text: Enumerable sets and many-one reducibility
+          about: Rice's theorem, the halting problem, and the comparison of decision problems.
+        - entry: 03-mathematical-logic/49-turing-degrees
+          text: Turing degrees
+          about: Computation with an oracle, and the degrees that it defines.
+        - entry: 03-mathematical-logic/50-diophantine-sets
+          text: Diophantine sets
+          about: The sets described by polynomial equations, and Hilbert's tenth problem.
+03Exx:
+  title: Set theory
+  topics: ordinals, forcing, and descriptive set theory
+  description: >-
+    An introduction to set theory: ordinals, cardinals, the axioms of Zermelo and Fraenkel,
+    forcing, and descriptive set theory, and where to start reading.
+  about:
+    - >-
+      In set theory every well-ordered set is isomorphic to exactly one
+      [ordinal](03-mathematical-logic/52-ordinals), and the
+      [cardinality](03-mathematical-logic/53-cardinals) of a set is the least ordinal in
+      bijection with it. By the axiom of regularity, every set is obtained from the empty set by
+      [iterating the power set operation](03-mathematical-logic/57-zfc-sets-classes)
+      transfinitely.
+    - >-
+      The elements of a [forcing notion](03-mathematical-logic/63-forcing-notions) stand for
+      pieces of information about an object to be constructed. Forcing notions are compared by
+      their [Boolean completions](03-mathematical-logic/68-boolean-completions), and the
+      sentences of set theory take values in a complete Boolean algebra when they speak of
+      [Boolean-valued names](03-mathematical-logic/71-boolean-valued-names).
+    - >-
+      [Descriptive set theory](03E15), which studies the definable subsets of Polish spaces and
+      compares classification problems by Borel reducibility, has a guide of its own.
+  start:
+    - heading: Ordinals and cardinals
+      entries:
+        - entry: 03-mathematical-logic/52-ordinals
+          text: Ordinals
+          about: Well-ordered sets, transfinite induction and recursion, and ordinal arithmetic.
+        - entry: 03-mathematical-logic/53-cardinals
+          text: Cardinals
+          about: The comparison of the sizes of sets, their arithmetic, and Cantor's theorem.
+        - entry: 03-mathematical-logic/55-cofinality-club-sets
+          text: Cofinality and club sets
+          about: Regular and singular cardinals, and the closed unbounded sets.
+        - entry: 03-mathematical-logic/80-partition-relations
+          text: Partition relations
+          about: Homogeneous sets, and the Erdős–Rado theorem.
+    - heading: Forcing
+      entries:
+        - entry: 03-mathematical-logic/63-forcing-notions
+          text: Forcing notions and generic filters
+          about: Conditions, dense sets, and the Rasiowa–Sikorski lemma.
+        - entry: 03-mathematical-logic/65-chain-conditions-forcing
+          text: Chain conditions
+          about: The countable chain condition, a limit on the size of sets of incompatible conditions.
+        - entry: 03-mathematical-logic/68-boolean-completions
+          text: Boolean completions
+          about: The complete Boolean algebra in which a forcing notion is dense.
+    - heading: Descriptive set theory
+      entries:
+        - entry: 03-mathematical-logic/02-standard-borel-spaces
+          text: Standard Borel spaces
+          about: The definition, and why a standard Borel space is determined by its cardinality.
+        - entry: 03-mathematical-logic/04-borel-hierarchy
+          text: The Borel hierarchy
+          about: How many complements and countable unions it takes to build a Borel set.
+        - entry: 03-mathematical-logic/09-borel-reducibility
+          text: Borel reducibility
+          about: Reductions and embeddings between equivalence relations.
+03Fxx:
+  title: Proof theory and constructive mathematics
+  topics: ordinal notations and Presburger arithmetic
+  description: >-
+    Proof theory and constructive mathematics in ModernMath: ordinal notations and fundamental
+    sequences, and Presburger arithmetic with its semilinear sets.
+  about:
+    - >-
+      This sub-area is for the structure and the complexity of proofs, formal systems of
+      arithmetic and their incompleteness, and intuitionistic and constructive mathematics.
+    - >-
+      An [ordinal notation](03-mathematical-logic/58-ordinal-notations) writes an ordinal below
+      \(\varepsilon_0\), the least solution of \(\omega^\varepsilon=\varepsilon\), as a finite
+      expression, so that the comparison and the arithmetic of ordinals become computations.
+      [Presburger arithmetic](03-mathematical-logic/59-presburger-arithmetic) is the first-order
+      theory of the natural numbers with addition and without multiplication, and the sets that
+      can be defined in it are the semilinear sets.
+03Gxx:
+  title: Algebraic logic
+  topics: Heyting algebras
+  description: >-
+    Algebraic logic in ModernMath: Heyting algebras, which are to intuitionistic propositional
+    logic what Boolean algebras are to classical propositional logic.
+  about:
+    - >-
+      This sub-area is for the algebras that belong to systems of logic, such as Boolean,
+      cylindric, and Łukasiewicz algebras, and for quantum logic and categorical logic.
+    - >-
+      [Heyting algebras](03-mathematical-logic/61-heyting-algebras) are to intuitionistic
+      propositional logic what Boolean algebras are to classical propositional logic: meet, join,
+      and the operation \(\Rightarrow\) interpret conjunction, disjunction, and implication. The
+      open subsets of a topological space form a Heyting algebra.
+03Hxx:
+  title: Nonstandard models
+  topics: hyperreal numbers and infinitesimals
+  description: >-
+    Nonstandard models in ModernMath: the hyperreal numbers, an ultrapower of the real numbers
+    with infinitely large and infinitely small elements.
+  about:
+    - >-
+      The [hyperreal numbers](03-mathematical-logic/60-hyperreal-numbers) form an ordered field
+      that contains the real numbers together with infinitely large and infinitely small
+      numbers. It is built as an ultrapower of the real numbers, and it is the field in which
+      nonstandard analysis does calculus with infinitesimals.
+    - >-
+      This sub-area is also for nonstandard models of arithmetic, and for the applications of
+      nonstandard models, for instance in economics and in physics.
 46Lxx:
   title: Operator algebras
   topics: C*-algebras and von Neumann algebras
