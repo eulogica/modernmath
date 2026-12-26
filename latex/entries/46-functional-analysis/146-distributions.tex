@@ -1,7 +1,6 @@
 \section{Distributions}\label{sec:distributions}
 
-A distribution on an open subset of $\mathbb{R}^n$ is a continuous linear functional on the space of the test functions. Every locally integrable function $f$ defines a distribution, the functional $\varphi\mapsto\int f\varphi\,dx$, and so does every measure that is finite on the compact sets. Integration by parts moves derivatives from $f$ to the test function. In this way every distribution has
-derivatives of all orders, and these are again distributions.
+A distribution on an open subset of $\mathbb{R}^n$ is a continuous linear functional on the space of the test functions. Every locally integrable function $f$ defines a distribution, the functional $\varphi\mapsto\int f\varphi\,dx$, and so does every measure that is finite on the compact sets. Integration by parts moves derivatives from $f$ to the test function. In this way every distribution has derivatives of all orders, and these are again distributions.
 
 For example, let $H$ be the function on $\mathbb{R}$ with $H(x)=1$ for $x>0$ and $H(x)=0$ for $x\le0$. For every test function $\varphi$ we have $-\int H\varphi'\,dx=\varphi(0)$. So the derivative of $H$ is the functional $\delta(\varphi)=\varphi(0)$, which is a measure, but not a function. The next derivative $\delta'(\varphi)=-\varphi'(0)$ is not even a measure.
 
@@ -21,8 +20,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:distributions-interval}: linear equations of first order, primitives, and monotone functions on an interval.
 \end{itemize}
 
-\paragraph{Conventions.} The conventions of Page~\ref{sec:test-functions} are in force. So $\Omega\subseteq\mathbb{R}^n$ is open, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, functions have values in $\mathbb{F}$, and $\|\varphi\|_{C^N}$ is the maximum of the numbers $\sup|\partial^\alpha\varphi|$ with $|\alpha|\le N$. The letters $k$ and $N$ denote integers that are at least $0$.
-Integrals without a measure and null sets refer to Lebesgue measure. A measurable function on $\Omega$ is locally integrable if it is integrable on every compact subset of $\Omega$. Weak derivatives are defined on Page~\ref{sec:sobolev-spaces-higher-order} for real functions, and for complex functions we use the same definition.
+\paragraph{Conventions.} The conventions of Page~\ref{sec:test-functions} are in force. So $\Omega\subseteq\mathbb{R}^n$ is open, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, functions have values in $\mathbb{F}$, and $\|\varphi\|_{C^N}$ is the maximum of the numbers $\sup|\partial^\alpha\varphi|$ with $|\alpha|\le N$. The letters $k$ and $N$ denote integers that are at least $0$. Integrals without a measure and null sets refer to Lebesgue measure. A measurable function on $\Omega$ is locally integrable if it is integrable on every compact subset of $\Omega$. Weak derivatives are defined on Page~\ref{sec:sobolev-spaces-higher-order} for real functions, and for complex functions we use the same definition.
 
 \subsection{Definition and estimates}
 
@@ -35,8 +33,7 @@ A \emph{distribution} on $\Omega$ is a continuous linear functional $u\colon\mat
 A distribution $u$ has \emph{order at most} $k$ if for every compact set $K\subseteq\Omega$ there is a number $C$ with $|u(\varphi)|\le C\,\|\varphi\|_{C^k}$ for all $\varphi\in\mathcal{D}_K$. The \emph{order} of $u$ is the least such $k$, and it is $\infty$ if there is no such $k$.
 \end{definition}
 
-Bounded sets are described in Theorem~\ref{thm:topology-test-functions}(3). As $\mathcal{D}(\Omega)$ is a Montel space, the topology of $\mathcal{D}'(\Omega)$ is also the topology of uniform convergence on the compact subsets of $\mathcal{D}(\Omega)$ (Proposition~\ref{prop:montel-compact-convergence}). A sequence of distributions converges in this topology if and only if it converges at every test
-function (Theorem~\ref{thm:sequences-distributions}).
+Bounded sets are described in Theorem~\ref{thm:topology-test-functions}(3). As $\mathcal{D}(\Omega)$ is a Montel space, the topology of $\mathcal{D}'(\Omega)$ is also the topology of uniform convergence on the compact subsets of $\mathcal{D}(\Omega)$ (Proposition~\ref{prop:montel-compact-convergence}). A sequence of distributions converges in this topology if and only if it converges at every test function (Theorem~\ref{thm:sequences-distributions}).
 
 \begin{theorem}[Estimates and extension]\label{thm:distribution-seminorms}
 \uses{def:distribution}
@@ -56,12 +53,9 @@ function (Theorem~\ref{thm:sequences-distributions}).
 \uses{thm:continuity-test-functions, thm:topology-test-functions, thm:regularisation-test-functions, prop:operations-test-functions}
 (1) This is Theorem~\ref{thm:continuity-test-functions}(4) for $G=\mathbb{F}$, because by Theorem~\ref{thm:topology-test-functions}(4) a sequence converges to $0$ in $\mathcal{D}(\Omega)$ if and only if it converges to $0$ in one of the spaces $\mathcal{D}_K$.
 
-(2) A continuous linear functional on $\mathcal{D}^k(\Omega)$ satisfies the estimate with $\|\cdot\|_{C^k}$ on every $\mathcal{D}^k_K$ by Theorem~\ref{thm:continuity-test-functions}(4). So its restriction to $\mathcal{D}(\Omega)$ is a distribution of order at most $k$, and it is determined by the restriction, because $\mathcal{D}(\Omega)$ is dense in $\mathcal{D}^k(\Omega)$
-(Theorem~\ref{thm:regularisation-test-functions}).
+(2) A continuous linear functional on $\mathcal{D}^k(\Omega)$ satisfies the estimate with $\|\cdot\|_{C^k}$ on every $\mathcal{D}^k_K$ by Theorem~\ref{thm:continuity-test-functions}(4). So its restriction to $\mathcal{D}(\Omega)$ is a distribution of order at most $k$, and it is determined by the restriction, because $\mathcal{D}(\Omega)$ is dense in $\mathcal{D}^k(\Omega)$ (Theorem~\ref{thm:regularisation-test-functions}).
 
-Conversely, let $u$ have order at most $k$. Let $K\subseteq\Omega$ be compact, and let $\varepsilon_0>0$ be such that $L=\{x:\operatorname{dist}(x,K)\le\varepsilon_0\}\subseteq\Omega$. There is $C$ with $|u(\psi)|\le C\,\|\psi\|_{C^k}$ for $\psi\in\mathcal{D}_L$. Let $\varphi\in\mathcal{D}^k_K$. By Theorem~\ref{thm:regularisation-test-functions} the functions
-$\varrho_\varepsilon*\varphi$ with $0<\varepsilon\le\varepsilon_0$ belong to $\mathcal{D}_L$ and converge to $\varphi$ for the norm $\|\cdot\|_{C^k}$. Hence the limit $\tilde u(\varphi)=\lim_{\varepsilon\to0}u(\varrho_\varepsilon*\varphi)$ exists, and $|\tilde u(\varphi)|\le C\,\|\varphi\|_{C^k}$. The functional $\tilde u$ is linear on $\mathcal{D}^k(\Omega)$. By these estimates
-it is continuous, and it extends $u$, because $u$ is continuous.
+Conversely, let $u$ have order at most $k$. Let $K\subseteq\Omega$ be compact, and let $\varepsilon_0>0$ be such that $L=\{x:\operatorname{dist}(x,K)\le\varepsilon_0\}\subseteq\Omega$. There is $C$ with $|u(\psi)|\le C\,\|\psi\|_{C^k}$ for $\psi\in\mathcal{D}_L$. Let $\varphi\in\mathcal{D}^k_K$. By Theorem~\ref{thm:regularisation-test-functions} the functions $\varrho_\varepsilon*\varphi$ with $0<\varepsilon\le\varepsilon_0$ belong to $\mathcal{D}_L$ and converge to $\varphi$ for the norm $\|\cdot\|_{C^k}$. Hence the limit $\tilde u(\varphi)=\lim_{\varepsilon\to0}u(\varrho_\varepsilon*\varphi)$ exists, and $|\tilde u(\varphi)|\le C\,\|\varphi\|_{C^k}$. The functional $\tilde u$ is linear on $\mathcal{D}^k(\Omega)$. By these estimates it is continuous, and it extends $u$, because $u$ is continuous.
 \end{proof}
 
 \begin{proposition}[Real and complex distributions]\label{prop:real-complex-distributions}
@@ -81,8 +75,7 @@ Every distribution on $\mathcal{D}(\Omega;\mathbb{C})$ is obtained in this way.
 \uses{thm:distribution-seminorms, thm:continuity-test-functions}
 We have $\|\operatorname{Re}\varphi\|_{C^N}\le\|\varphi\|_{C^N}\le\|\operatorname{Re}\varphi\|_{C^N}+\|\operatorname{Im}\varphi\|_{C^N}$, and $\|\operatorname{Im}\varphi\|_{C^N}\le\|\varphi\|_{C^N}$.
 
-(1) A complex linear functional $u$ that extends $v$ is given by the formula. Conversely, the formula defines an $\mathbb{R}$-linear map with $u(i\varphi)=-v(\operatorname{Im}\varphi)+i\,v(\operatorname{Re}\varphi)=i\,u(\varphi)$. By Theorem~\ref{thm:continuity-test-functions}(4) for the real vector space $\mathbb{C}$ the map $v$ satisfies $|v(\psi)|\le C\,\|\psi\|_{C^N}$ on the
-real-valued functions in $\mathcal{D}_K$, and therefore $|u(\varphi)|\le2C\,\|\varphi\|_{C^N}$ on $\mathcal{D}_K$. So $u$ is a distribution. The restriction of a distribution on $\mathcal{D}(\Omega;\mathbb{C})$ to the real-valued test functions satisfies the same estimates, so it is continuous.
+(1) A complex linear functional $u$ that extends $v$ is given by the formula. Conversely, the formula defines an $\mathbb{R}$-linear map with $u(i\varphi)=-v(\operatorname{Im}\varphi)+i\,v(\operatorname{Re}\varphi)=i\,u(\varphi)$. By Theorem~\ref{thm:continuity-test-functions}(4) for the real vector space $\mathbb{C}$ the map $v$ satisfies $|v(\psi)|\le C\,\|\psi\|_{C^N}$ on the real-valued functions in $\mathcal{D}_K$, and therefore $|u(\varphi)|\le2C\,\|\varphi\|_{C^N}$ on $\mathcal{D}_K$. So $u$ is a distribution. The restriction of a distribution on $\mathcal{D}(\Omega;\mathbb{C})$ to the real-valued test functions satisfies the same estimates, so it is continuous.
 
 (2) Let $v$ be the restriction of $u$ to $\mathcal{D}(\Omega;\mathbb{R})$. The distributions $u_1$ and $u_2$ must extend $\operatorname{Re}v$ and $\operatorname{Im}v$. By (1) there is exactly one such pair. The estimates in the proof of (1) hold with the same $N$, and this shows the last claim.
 \end{proof}
@@ -122,12 +115,9 @@ By (2) we can identify $f$ with the distribution $u_f$. We say that a distributi
 \source{\cite[Remark~6.9]{Rudin1991} (item (1))}
 Let $a\in\Omega$.
 \begin{enumerate}
-\item The \emph{Dirac distribution} $\delta_a(\varphi)=\varphi(a)$ has order $0$. It is not a locally integrable function. For if $\delta_a=u_f$, then $\int f\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega\setminus\{a\}$, so $f=0$ almost everywhere by Theorem~\ref{thm:locally-integrable-distributions}(2). But then $\varphi(a)=0$ for all $\varphi\in\mathcal{D}(\Omega)$, which
-is false.
-\item For a multi-index $\alpha$ the distribution $\varphi\mapsto\partial^\alpha\varphi(a)$ has order $|\alpha|$. The order is at most $|\alpha|$. To see that it is not smaller, let $\psi$ be a test function on $\mathbb{R}^n$ that is equal to $x^\alpha/\alpha!$ in a neighbourhood of $0$. For small $\varepsilon>0$ let $\varphi_\varepsilon(x)=\varepsilon^{|\alpha|}\,\psi((x-a)/\varepsilon)$. These
-functions belong to one space $\mathcal{D}_K$ with $K\subseteq\Omega$, and $\partial^\alpha\varphi_\varepsilon(a)=1$. But for $k<|\alpha|$ and $\varepsilon\le1$ we have $\|\varphi_\varepsilon\|_{C^k}\le\varepsilon^{|\alpha|-k}\,\|\psi\|_{C^k}$, and this tends to $0$ with $\varepsilon$.
-\item Let $\Omega=(0,\infty)\subset\mathbb{R}$. The formula $u(\varphi)=\sum_{j=1}^\infty\varphi^{(j)}(1/j)$ defines a distribution on $\Omega$, because a compact subset of $\Omega$ contains only finitely many of the points $1/j$. Its order is infinite. For given $k$ we consider test functions with support in a small neighbourhood of $1/(k+1)$, on which
-$u(\varphi)=\varphi^{(k+1)}(1/(k+1))$, and (2) shows that the order of $u$ is not at most $k$.
+\item The \emph{Dirac distribution} $\delta_a(\varphi)=\varphi(a)$ has order $0$. It is not a locally integrable function. For if $\delta_a=u_f$, then $\int f\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega\setminus\{a\}$, so $f=0$ almost everywhere by Theorem~\ref{thm:locally-integrable-distributions}(2). But then $\varphi(a)=0$ for all $\varphi\in\mathcal{D}(\Omega)$, which is false.
+\item For a multi-index $\alpha$ the distribution $\varphi\mapsto\partial^\alpha\varphi(a)$ has order $|\alpha|$. The order is at most $|\alpha|$. To see that it is not smaller, let $\psi$ be a test function on $\mathbb{R}^n$ that is equal to $x^\alpha/\alpha!$ in a neighbourhood of $0$. For small $\varepsilon>0$ let $\varphi_\varepsilon(x)=\varepsilon^{|\alpha|}\,\psi((x-a)/\varepsilon)$. These functions belong to one space $\mathcal{D}_K$ with $K\subseteq\Omega$, and $\partial^\alpha\varphi_\varepsilon(a)=1$. But for $k<|\alpha|$ and $\varepsilon\le1$ we have $\|\varphi_\varepsilon\|_{C^k}\le\varepsilon^{|\alpha|-k}\,\|\psi\|_{C^k}$, and this tends to $0$ with $\varepsilon$.
+\item Let $\Omega=(0,\infty)\subset\mathbb{R}$. The formula $u(\varphi)=\sum_{j=1}^\infty\varphi^{(j)}(1/j)$ defines a distribution on $\Omega$, because a compact subset of $\Omega$ contains only finitely many of the points $1/j$. Its order is infinite. For given $k$ we consider test functions with support in a small neighbourhood of $1/(k+1)$, on which $u(\varphi)=\varphi^{(k+1)}(1/(k+1))$, and (2) shows that the order of $u$ is not at most $k$.
 \end{enumerate}
 \end{example}
 
@@ -145,16 +135,13 @@ Let $\mathcal{M}_+(\Omega)$ be the set of the Borel measures on $\Omega$ that ar
 
 \begin{proof}
 \uses{thm:distribution-seminorms, thm:regularisation-test-functions, thm:riesz-markov-kakutani, cor:regular-measure-same-integrals, prop:real-complex-distributions}
-(1) For $\varphi\in\mathcal{D}_K$ we have $|u_\mu(\varphi)|\le\mu(K)\,\|\varphi\|_{C^0}$. The same formula defines a continuous linear functional on $\mathcal{D}^0(\Omega)=C_c(\Omega)$. Let $u_\mu=u_\nu$ with $\nu\in\mathcal{M}_+(\Omega)$. Since $\mathcal{D}(\Omega)$ is dense in $\mathcal{D}^0(\Omega)$ (Theorem~\ref{thm:regularisation-test-functions}), $\int f\,d\mu=\int f\,d\nu$ for
-all $f\in C_c(\Omega)$. The space $\Omega$ has a countable base, so $\mu=\nu$ by Corollary~\ref{cor:regular-measure-same-integrals}.
+(1) For $\varphi\in\mathcal{D}_K$ we have $|u_\mu(\varphi)|\le\mu(K)\,\|\varphi\|_{C^0}$. The same formula defines a continuous linear functional on $\mathcal{D}^0(\Omega)=C_c(\Omega)$. Let $u_\mu=u_\nu$ with $\nu\in\mathcal{M}_+(\Omega)$. Since $\mathcal{D}(\Omega)$ is dense in $\mathcal{D}^0(\Omega)$ (Theorem~\ref{thm:regularisation-test-functions}), $\int f\,d\mu=\int f\,d\nu$ for all $f\in C_c(\Omega)$. The space $\Omega$ has a countable base, so $\mu=\nu$ by Corollary~\ref{cor:regular-measure-same-integrals}.
 
 (2) By (1) the condition is sufficient. Let $u$ have order $0$. By Theorem~\ref{thm:distribution-seminorms}(2) it extends to a continuous linear functional on $C_c(\Omega)$, which we also denote by $u$. For $f\in C_c(\Omega)$ with $f\ge0$ let
 \[
 I(f)=\sup\{u(g):g\in C_c(\Omega),\ 0\le g\le f\}.
 \]
-This number is finite, because all these functions $g$ have their support in $K=\operatorname{supp}f$ and satisfy $|u(g)|\le C_K\,\|f\|_{C^0}$. We have $I(f)\ge0$, $I(f)\ge u(f)$, and $I(cf)=c\,I(f)$ for $c\ge0$. Let $f_1,f_2\in C_c(\Omega)$ be nonnegative. Clearly $I(f_1+f_2)\ge I(f_1)+I(f_2)$. If $0\le g\le f_1+f_2$, let $g_1=\min(g,f_1)$ and $g_2=g-g_1$. Then
-$0\le g_1\le f_1$ and $0\le g_2\le f_2$, so $u(g)=u(g_1)+u(g_2)\le I(f_1)+I(f_2)$. Hence $I$ is additive on the nonnegative functions. If $f=f_1-f_2=h_1-h_2$ with nonnegative $f_i,h_i\in C_c(\Omega)$, then $f_1+h_2=h_1+f_2$, and so $I(f_1)-I(f_2)=I(h_1)-I(h_2)$. Therefore $I(f)=I(f_1)-I(f_2)$ is a well-defined linear functional on $C_c(\Omega)$. The functionals $I$ and
-$I-u$ are positive. By Theorem~\ref{thm:riesz-markov-kakutani} there are regular Borel measures $\mu$ and $\nu$ on $\Omega$ with $I(f)=\int f\,d\mu$ and $I(f)-u(f)=\int f\,d\nu$ for all $f\in C_c(\Omega)$. They are finite on the compact sets, and $u=u_\mu-u_\nu$.
+This number is finite, because all these functions $g$ have their support in $K=\operatorname{supp}f$ and satisfy $|u(g)|\le C_K\,\|f\|_{C^0}$. We have $I(f)\ge0$, $I(f)\ge u(f)$, and $I(cf)=c\,I(f)$ for $c\ge0$. Let $f_1,f_2\in C_c(\Omega)$ be nonnegative. Clearly $I(f_1+f_2)\ge I(f_1)+I(f_2)$. If $0\le g\le f_1+f_2$, let $g_1=\min(g,f_1)$ and $g_2=g-g_1$. Then $0\le g_1\le f_1$ and $0\le g_2\le f_2$, so $u(g)=u(g_1)+u(g_2)\le I(f_1)+I(f_2)$. Hence $I$ is additive on the nonnegative functions. If $f=f_1-f_2=h_1-h_2$ with nonnegative $f_i,h_i\in C_c(\Omega)$, then $f_1+h_2=h_1+f_2$, and so $I(f_1)-I(f_2)=I(h_1)-I(h_2)$. Therefore $I(f)=I(f_1)-I(f_2)$ is a well-defined linear functional on $C_c(\Omega)$. The functionals $I$ and $I-u$ are positive. By Theorem~\ref{thm:riesz-markov-kakutani} there are regular Borel measures $\mu$ and $\nu$ on $\Omega$ with $I(f)=\int f\,d\mu$ and $I(f)-u(f)=\int f\,d\nu$ for all $f\in C_c(\Omega)$. They are finite on the compact sets, and $u=u_\mu-u_\nu$.
 
 (3) This follows from (2) and Proposition~\ref{prop:real-complex-distributions}(2).
 \end{proof}
@@ -197,8 +184,7 @@ Let $u\in\mathcal{D}'(\Omega)$, let $\alpha$ and $\beta$ be multi-indices, and l
 
 (3) For $\alpha=e_i$ we have $a\,\partial_i\varphi=\partial_i(a\varphi)-(\partial_ia)\varphi$, and hence $-u(a\,\partial_i\varphi)=(\partial_iu)(a\varphi)+u((\partial_ia)\varphi)$, that is, $\partial_i(au)=a\,\partial_iu+(\partial_ia)u$. The general formula follows from this one by induction on $|\alpha|$, exactly as for smooth functions.
 
-(4) By Theorem~\ref{thm:locally-integrable-distributions} the equation $\partial^\alpha u_f=u_g$ means that $(-1)^{|\alpha|}\int f\,\partial^\alpha\varphi\,dx=\int g\varphi\,dx$ for all test functions $\varphi$. This is the definition of the weak derivative, and real-valued test functions suffice by Proposition~\ref{prop:real-complex-distributions}(1). The second claim follows from
-Proposition~\ref{prop:higher-weak-derivative-properties}(3), and the third is clear.
+(4) By Theorem~\ref{thm:locally-integrable-distributions} the equation $\partial^\alpha u_f=u_g$ means that $(-1)^{|\alpha|}\int f\,\partial^\alpha\varphi\,dx=\int g\varphi\,dx$ for all test functions $\varphi$. This is the definition of the weak derivative, and real-valued test functions suffice by Proposition~\ref{prop:real-complex-distributions}(1). The second claim follows from Proposition~\ref{prop:higher-weak-derivative-properties}(3), and the third is clear.
 \end{proof}
 
 \begin{example}[Jumps, and products with $\delta$]\label{ex:derivatives-distributions}
@@ -233,12 +219,9 @@ because $\delta(a\varphi)=a(0)\varphi(0)$ and $\delta'(a\varphi)=-(a\varphi)'(0)
 
 \begin{proof}
 \uses{thm:barrelled-banach-steinhaus, thm:baire-barrelled, prop:functions-supported-in-compact, thm:distribution-seminorms, thm:topology-test-functions, thm:bounded-sets-smooth-functions, prop:s-topology, prop:operations-distributions}
-(1) The space $\mathcal{D}_K$ is a Fréchet space (Proposition~\ref{prop:functions-supported-in-compact}), so it is barrelled (Theorem~\ref{thm:baire-barrelled}). By Theorem~\ref{thm:barrelled-banach-steinhaus} the restrictions of the members of $\mathcal{A}$ to $\mathcal{D}_K$ are equicontinuous. So there are $N$ and $r>0$ such that $|u(\varphi)|\le1$ for all $u\in\mathcal{A}$ and all
-$\varphi\in\mathcal{D}_K$ with $\|\varphi\|_{C^N}\le r$, and we can take $C=1/r$.
+(1) The space $\mathcal{D}_K$ is a Fréchet space (Proposition~\ref{prop:functions-supported-in-compact}), so it is barrelled (Theorem~\ref{thm:baire-barrelled}). By Theorem~\ref{thm:barrelled-banach-steinhaus} the restrictions of the members of $\mathcal{A}$ to $\mathcal{D}_K$ are equicontinuous. So there are $N$ and $r>0$ such that $|u(\varphi)|\le1$ for all $u\in\mathcal{A}$ and all $\varphi\in\mathcal{D}_K$ with $\|\varphi\|_{C^N}\le r$, and we can take $C=1/r$.
 
-(2) The functional $u$ is linear. A convergent sequence of numbers is bounded, so (1) applies to the set of all $u_j$, and in the limit $|u(\varphi)|\le C\,\|\varphi\|_{C^N}$ for $\varphi\in\mathcal{D}_K$. Hence $u$ is a distribution. Let $B\subseteq\mathcal{D}(\Omega)$ be bounded, and let $\varepsilon>0$. By Theorem~\ref{thm:topology-test-functions}(3) $B$ is a bounded subset of some
-$\mathcal{D}_K$. Let $N$ and $C$ be as in (1) for this $K$. By Theorem~\ref{thm:bounded-sets-smooth-functions}(3) the closure of $B$ in $\mathcal{D}_K$ is compact. So there are $\psi_1,\dots,\psi_r\in\mathcal{D}_K$ such that every $\varphi\in B$ satisfies $C\,\|\varphi-\psi_i\|_{C^N}\le\varepsilon$ for some $i$. For large $j$ we have $|u_j(\psi_i)-u(\psi_i)|\le\varepsilon$ for
-$i=1,\dots,r$, and then
+(2) The functional $u$ is linear. A convergent sequence of numbers is bounded, so (1) applies to the set of all $u_j$, and in the limit $|u(\varphi)|\le C\,\|\varphi\|_{C^N}$ for $\varphi\in\mathcal{D}_K$. Hence $u$ is a distribution. Let $B\subseteq\mathcal{D}(\Omega)$ be bounded, and let $\varepsilon>0$. By Theorem~\ref{thm:topology-test-functions}(3) $B$ is a bounded subset of some $\mathcal{D}_K$. Let $N$ and $C$ be as in (1) for this $K$. By Theorem~\ref{thm:bounded-sets-smooth-functions}(3) the closure of $B$ in $\mathcal{D}_K$ is compact. So there are $\psi_1,\dots,\psi_r\in\mathcal{D}_K$ such that every $\varphi\in B$ satisfies $C\,\|\varphi-\psi_i\|_{C^N}\le\varepsilon$ for some $i$. For large $j$ we have $|u_j(\psi_i)-u(\psi_i)|\le\varepsilon$ for $i=1,\dots,r$, and then
 \[
 |u_j(\varphi)-u(\varphi)|\le|u_j(\varphi-\psi_i)|+|u_j(\psi_i)-u(\psi_i)|+|u(\psi_i-\varphi)|\le3\varepsilon
 \]
@@ -265,11 +248,9 @@ First let $Q=(a_1,b_1)\times\dots\times(a_n,b_n)$ be an open box with $Q\subsete
 \[
 \varphi_i(x)=\theta_i(x_i)\int_{a_i}^{b_i}\varphi_{i-1}(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt,\quad\psi_i(x)=\int_{a_i}^{x_i}(\varphi_{i-1}-\varphi_i)(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt.
 \]
-We can differentiate under the integral signs (Theorem~\ref{thm:integrals-with-parameter}), so these functions are smooth, and the support of $\varphi_i$ is a compact subset of $Q$. The integral of $\varphi_{i-1}-\varphi_i$ over the variable $x_i$ is $0$. Therefore $\psi_i$ vanishes also for $x_i$ near $b_i$, and $\psi_i\in\mathcal{D}(Q)$. As
-$\partial_i\psi_i=\varphi_{i-1}-\varphi_i$, we have $u(\varphi_{i-1})-u(\varphi_i)=u(\partial_i\psi_i)=-(\partial_iu)(\psi_i)=0$. Hence $u(\varphi)=u(\varphi_n)$. By construction $\varphi_n(x)=\theta_1(x_1)\cdots\theta_n(x_n)\int\varphi\,dx$. This proves the claim, where $c_Q$ is the value of $u$ at the function $\theta_1(x_1)\cdots\theta_n(x_n)$.
+We can differentiate under the integral signs (Theorem~\ref{thm:integrals-with-parameter}), so these functions are smooth, and the support of $\varphi_i$ is a compact subset of $Q$. The integral of $\varphi_{i-1}-\varphi_i$ over the variable $x_i$ is $0$. Therefore $\psi_i$ vanishes also for $x_i$ near $b_i$, and $\psi_i\in\mathcal{D}(Q)$. As $\partial_i\psi_i=\varphi_{i-1}-\varphi_i$, we have $u(\varphi_{i-1})-u(\varphi_i)=u(\partial_i\psi_i)=-(\partial_iu)(\psi_i)=0$. Hence $u(\varphi)=u(\varphi_n)$. By construction $\varphi_n(x)=\theta_1(x_1)\cdots\theta_n(x_n)\int\varphi\,dx$. This proves the claim, where $c_Q$ is the value of $u$ at the function $\theta_1(x_1)\cdots\theta_n(x_n)$.
 
-Let $Q$ and $Q'$ be two such boxes with $Q\cap Q'\ne\emptyset$. The intersection is a box, and there is a test function on it with integral $1$. So $c_Q=c_{Q'}$. Therefore a function $c$ on $\Omega$ is well defined by $c(x)=c_Q$ for $x\in Q$. It is locally constant, and as $\Omega$ is connected, it is constant. Finally let $\varphi\in\mathcal{D}(\Omega)$. By
-Theorem~\ref{thm:decomposition-test-functions} $\varphi$ is a finite sum of test functions $\chi_k\varphi$ such that every $\operatorname{supp}(\chi_k\varphi)$ is contained in an open box $Q_k\subseteq\Omega$. Hence $u(\varphi)=\sum_kc\int\chi_k\varphi\,dx=c\int\varphi\,dx$.
+Let $Q$ and $Q'$ be two such boxes with $Q\cap Q'\ne\emptyset$. The intersection is a box, and there is a test function on it with integral $1$. So $c_Q=c_{Q'}$. Therefore a function $c$ on $\Omega$ is well defined by $c(x)=c_Q$ for $x\in Q$. It is locally constant, and as $\Omega$ is connected, it is constant. Finally let $\varphi\in\mathcal{D}(\Omega)$. By Theorem~\ref{thm:decomposition-test-functions} $\varphi$ is a finite sum of test functions $\chi_k\varphi$ such that every $\operatorname{supp}(\chi_k\varphi)$ is contained in an open box $Q_k\subseteq\Omega$. Hence $u(\varphi)=\sum_kc\int\chi_k\varphi\,dx=c\int\varphi\,dx$.
 \end{proof}
 
 \begin{proposition}[Distributions on an interval]\label{prop:distributions-interval}
@@ -297,8 +278,7 @@ So $(u_f)'=u_g$. If $u'=u_g$, then $(u-u_f)'=0$, and by Theorem~\ref{thm:vanishi
 \[
 -\int_If(x)\,\frac{\varphi(x+h)-\varphi(x)}h\,dx=\int_I\frac{f(x)-f(x-h)}h\,\varphi(x)\,dx\ge0,
 \]
-where $f(x-h)$ is only needed for $x$ in the support of $\varphi$. For $h\to0$ the left-hand side tends to $-\int f\varphi'\,dx$. Conversely, let the condition hold, and let $J$ be a bounded open interval whose closure is contained in $I$. For small $\varepsilon>0$ and $x\in J$ the function $\varphi(y)=\varrho_\varepsilon(x-y)$ is a nonnegative test function on $I$, and
-$f_\varepsilon(x)=\int f(y)\,\varrho_\varepsilon(x-y)\,dy$ satisfies
+where $f(x-h)$ is only needed for $x$ in the support of $\varphi$. For $h\to0$ the left-hand side tends to $-\int f\varphi'\,dx$. Conversely, let the condition hold, and let $J$ be a bounded open interval whose closure is contained in $I$. For small $\varepsilon>0$ and $x\in J$ the function $\varphi(y)=\varrho_\varepsilon(x-y)$ is a nonnegative test function on $I$, and $f_\varepsilon(x)=\int f(y)\,\varrho_\varepsilon(x-y)\,dy$ satisfies
 \[
 f_\varepsilon'(x)=\int_If(y)\,(\varrho_\varepsilon)'(x-y)\,dy=-\int_If\varphi'\,dy\ge0
 \]
@@ -307,15 +287,10 @@ f_\varepsilon'(x)=\int_If(y)\,(\varrho_\varepsilon)'(x-y)\,dy=-\int_If\varphi'\,
 
 \history
 
-In his paper of 1936 on the Cauchy problem for hyperbolic equations Sobolev considered linear functionals on the functions of class $C^s$ with bounded support, for a fixed number $s$ and with sequential continuity. He defined their derivatives and their products with functions by means of adjoint operations, and he looked for solutions of the equation in the space of these functionals
-\cite[Chapter~II, pp.~58--64]{Sobolev1936}.
+In his paper of 1936 on the Cauchy problem for hyperbolic equations Sobolev considered linear functionals on the functions of class $C^s$ with bounded support, for a fixed number $s$ and with sequential continuity. He defined their derivatives and their products with functions by means of adjoint operations, and he looked for solutions of the equation in the space of these functionals \cite[Chapter~II, pp.~58--64]{Sobolev1936}.
 
-Schwartz defined distributions in 1945 as the functionals on the infinitely differentiable functions with compact support that satisfy condition (b) of Theorem~\ref{thm:distribution-seminorms}(1). The paper is a survey without complete proofs. It starts from the measures as linear functionals on continuous functions, and it contains the derivative of a distribution, the
-formula for functions with jumps, the product with a smooth function with the equation $x\,\delta'=-\delta$, and the theorem that a distribution with vanishing first derivatives is a constant function \cite[pp.~58--67]{Schwartz1945}. It also proposes the topology of uniform convergence on the sets of test functions with supports in one compact set and with bounds for every derivative, and it stresses that differentiation is
-continuous for this topology \cite[\S5, p.~71]{Schwartz1945}. Rudin uses the weaker topology of pointwise convergence on $\mathcal{D}'(\Omega)$ \cite[Section~6.16]{Rudin1991}. By Theorem~\ref{thm:sequences-distributions} the two topologies have the same convergent sequences.
+Schwartz defined distributions in 1945 as the functionals on the infinitely differentiable functions with compact support that satisfy condition (b) of Theorem~\ref{thm:distribution-seminorms}(1). The paper is a survey without complete proofs. It starts from the measures as linear functionals on continuous functions, and it contains the derivative of a distribution, the formula for functions with jumps, the product with a smooth function with the equation $x\,\delta'=-\delta$, and the theorem that a distribution with vanishing first derivatives is a constant function \cite[pp.~58--67]{Schwartz1945}. It also proposes the topology of uniform convergence on the sets of test functions with supports in one compact set and with bounds for every derivative, and it stresses that differentiation is continuous for this topology \cite[\S5, p.~71]{Schwartz1945}. Rudin uses the weaker topology of pointwise convergence on $\mathcal{D}'(\Omega)$ \cite[Section~6.16]{Rudin1991}. By Theorem~\ref{thm:sequences-distributions} it has the same convergent sequences as the strong topology. Treves deduces this from the fact that $\mathcal{D}(\Omega)$ is a Montel space \cite[Corollary~2 of Proposition~34.6]{Treves1967}.
 
 % formalisation-note
 
-Distributions are defined in Mathlib, in the file \texttt{Mathlib/Analysis/Distribution/Distribution.lean}, by Anatole Dedecker and Luigi Massacci. There a distribution of order at most $k$ is by definition a continuous linear map on the space $\mathcal{D}^k(\Omega)$ of real-valued functions, with values in a real topological vector space $F$, and the topology is the one of uniform
-convergence on compact sets. For $F=\mathbb{C}$ this corresponds to the complex distributions of this page by Proposition~\ref{prop:real-complex-distributions}, which is formalised in Tau Ceti. The same file contains the distributions of functions and measures, and derivatives. The estimates, the distributions of order $0$, products with smooth functions, families
-of distributions, and distributions with vanishing derivatives are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Distribution}. The results on an interval are in the file \texttt{DuBoisReymond.lean} of that folder.
+Distributions are defined in Mathlib, in the file \texttt{Mathlib/Analysis/Distribution/Distribution.lean}, by Anatole Dedecker and Luigi Massacci. There a distribution of order at most $k$ is by definition a continuous linear map on the space $\mathcal{D}^k(\Omega)$ of real-valued functions, with values in a real topological vector space $F$, and the topology is the one of uniform convergence on compact sets. For $F=\mathbb{C}$ this corresponds to the complex distributions of this page by Proposition~\ref{prop:real-complex-distributions}, which is formalised in Tau Ceti. The same file contains the distributions of functions and measures, and derivatives. The estimates, the distributions of order $0$, products with smooth functions, families of distributions, and distributions with vanishing derivatives are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Distribution}. Parts of Proposition~\ref{prop:distributions-interval} are in the file \texttt{DuBoisReymond.lean} of that folder.
