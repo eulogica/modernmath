@@ -86,7 +86,9 @@ other areas and its conventions), a line in
 `layout.PARTS` with the first free tag block (the first of `ZL`-`ZZ` that `PARTS`
 does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
 its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
-both in the order of MSC2020. Add the page's line to `msc/entries.tsv`.
+both in the order of MSC2020. Add the page's line to `msc/entries.tsv`: from it the build
+writes the dropdown under the title, "Page 18A05.1 · subjects, graph, tag", in the same
+words on every page, so do not write it in the sources (see "The tree of ModernMath").
 `python3 msc/tools/msc.py check` fails when a page is not in the area and
 sub-area of its primary code.
 
@@ -417,7 +419,8 @@ no pages yet has no graph and no dropdown; it gets both with its first page.
 `area_info_markdown` and `area_info_html` write it, for the same two scripts.
 
 `EntryInfoTest` and `AreaInfoTest` in `latex/tools/tests/test_search_signals.py` check
-both dropdowns in both versions. Write none of this in the sources: to change the codes
+both dropdowns in both versions, and `SameLabelTest` that every page and area has the same
+summary and no source writes it. Write none of this in the sources: to change the codes
 of a page, change its line in `msc/entries.tsv`; to change the dropdowns, change
 `pages.py` and the tests, for both versions at once.
 

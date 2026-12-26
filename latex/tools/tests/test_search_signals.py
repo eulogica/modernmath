@@ -141,6 +141,31 @@ class EntryInfoTest(unittest.TestCase):
         self.assertNotIn("The dependency graph of this page", info.get_text())
 
 
+class SameLabelTest(unittest.TestCase):
+    """The dropdown has the same words on every page and area, and only the build writes it."""
+
+    def test_every_page_and_area_has_the_same_words(self):
+        tree, labels = pages.Tree(), layout.page_labels()
+        stems = [s for s in layout.stems() if s != layout.FRONT]
+        self.assertGreater(len(stems), 700)
+        for stem in stems:
+            if layout.is_intro(stem):
+                part = stem.split("/")[0]
+                label, myst = f"{part[:2]}-XX", pages.area_info_markdown(tree, part)
+                latex = pages.area_info_html(tree, part)
+            else:
+                label, myst = labels[stem], pages.entry_info_markdown(tree, stem)
+                latex = pages.entry_info_html(tree, stem)
+            with self.subTest(page=stem):
+                self.assertEqual(myst.split("\n")[0], f"::::{{dropdown}} Page {label} · subjects, graph, tag")
+                self.assertIn("<summary>Subjects, graph, tag</summary>", latex)
+
+    def test_no_source_writes_it(self):
+        for path in sorted((layout.ROOT / "myst").glob("[0-9]*/*.md")):
+            with self.subTest(page=path.name):
+                self.assertNotRegex(path.read_text(encoding="utf-8"), r"(?m)^:{3,}\{dropdown\} Page ")
+
+
 class AreaInfoTest(unittest.TestCase):
     """The same dropdown in the introduction of an area that holds entries: the class of the
     area, the graph of the area, and the links to it and to the area in the atlas."""
