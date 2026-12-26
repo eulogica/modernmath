@@ -301,7 +301,7 @@ description of closures by circuits (Proposition 1.4.11 of {cite}`Oxley2011`), a
 relation to the fundamental circuits are the subject of an exercise there (Exercise 10 of Section 2.1 of {cite}`Oxley2011`), and another
 exercise determines the bases that arise when one element of a base is replaced (Exercise 5 of Section 1.2 of {cite}`Oxley2011`). The
 hyperplanes are defined in the book as the flats whose rank is one less than the rank of the matroid, and they are the maximal sets that
-are not spanning and the complements of the cocircuits (Propositions 1.4.10 and 2.1.6 of {cite}`Oxley2011`).
+are not spanning and the complements of the cocircuits (Section 1.4 and Proposition 2.1.6 of {cite}`Oxley2011`).
 
 % formalisation-note
 
