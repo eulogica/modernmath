@@ -1,5 +1,5 @@
 ---
-description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, partially defined operators, operator monotone functions, and semigroups of operators."
+description: "Operator theory: invertible operators and the spectrum, Fredholm operators and their index, compact operators and the Fredholm alternative, operators on Hilbert spaces and their adjoints, partially defined operators, operator monotone functions, singular values and operator ideals, and semigroups of operators."
 ---
 
 (sec-about-operator-theory)=
@@ -12,7 +12,8 @@ and compact operators with the Fredholm alternative; and operators on Hilbert sp
 adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
 theorem in finite dimension and the mean ergodic theorem, and partially defined operators
 with their adjoints and closures. One page treats the functions that preserve the order
-of self-adjoint operators. The pages on one-parameter semigroups and groups of operators treat
+of self-adjoint operators. Five pages treat singular values and ideals of operators, among them
+the Hilbert–Schmidt operators and the trace class. The pages on one-parameter semigroups and groups of operators treat
 their generators and the differential equations that they solve. Permanent tags assigned in this area
 begin with K.
 
@@ -30,6 +31,12 @@ $\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator;
 [bounded operators on Hilbert spaces, from the adjoint to the spectral theorem in finite
 dimension and the mean ergodic theorem](#sec-hilbert-space-operators); and
 [partially defined operators on Hilbert spaces, their adjoints and closures](#sec-unbounded-operators).
+It also treats singular values and ideals of operators:
+[approximation numbers, the Schmidt decomposition, and Ky Fan norms](#sec-approximation-numbers);
+[Hilbert–Schmidt operators and integral operators with square-integrable kernels](#sec-hilbert-schmidt-operators);
+[trace-class operators and the trace](#sec-trace-class-operators);
+[Schatten classes, symmetric gauge functions, and the Dixmier trace](#sec-schatten-classes); and
+[nuclear operators, absolutely summing operators, and $s$-numbers for Banach spaces](#sec-operator-ideals-banach-spaces).
 *47Dxx Groups and semigroups of linear operators, their generalizations and applications* treats
 [strongly continuous semigroups of bounded operators on a Banach space](#sec-strongly-continuous-semigroups),
 [their generators and resolvents](#sec-semigroup-generators),
@@ -53,11 +60,10 @@ normal operators is continued there by the
 [spectral theorem](#sec-spectral-theorem).
 
 **Conventions.** The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
-and every statement of the area is asserted for both fields; the proofs
+and every statement of the area is asserted for both fields unless it says otherwise; the proofs
 given here do not depend on the field. Only the page on
 [operator monotone functions](#sec-operator-monotone-functions), which is written for elements of
-C\*-algebras, uses complex scalars throughout, and a few statements on semigroups and groups of
-operators are for real or for complex spaces only, as they say. An *operator* is a bounded linear map,
+C\*-algebras, uses complex scalars throughout. An *operator* is a bounded linear map,
 $B(X,Y)$ is the space of operators from $X$ to $Y$ with the operator norm and
 $B(X)=B(X,X)$ ({prf:ref}`def-operator-norm`), $B_X$ is the closed unit ball of $X$,
 $I_X$ or $I$ is the identity of $X$, and $\ker T$ and $TX$ are the kernel and the range of

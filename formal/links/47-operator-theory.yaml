@@ -1448,6 +1448,538 @@ thm:logarithm-operator-monotone:
 
 # 08 to 12: strongly continuous semigroups and groups of operators
 
+thm:compact-self-adjoint-spectral-theorem:
+  - decl: [LinearMap.IsSymmetric.conj_eigenvalue_eq_self, LinearMap.IsSymmetric.orthogonalFamily_eigenspaces, ContinuousLinearMap.finite_dimensional_eigenspace, ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero, ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2), (3), and (4). A bounded operator is
+      symmetric if and only if it is self-adjoint. In (4) the code says that the orthogonal complement
+      of the sum of the eigenspaces is 0, which is the same as density in a Hilbert space.
+    checked: 2026-12-26
+
+cor:compact-self-adjoint-diagonalisation:
+  - decl: [ContinuousLinearMap.exists_hilbertBasis_forall_hasEigenvector, ContinuousLinearMap.hasSum_smul_repr_of_apply_eq_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the existence of an orthonormal basis of eigenvectors. The second one is
+      the formula in (2) at every vector y, for every basis of eigenvectors. The convergence in the
+      operator norm and the parts (1) and (3) were not found.
+    checked: 2026-12-26
+
+def:approximation-numbers:
+  - decl: ContinuousLinearMap.singularValue
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the index begins with 0: singularValue n is the approximation number with the index
+      n+1. It is the distance from T to the operators of rank at most n, for operators between
+      seminormed spaces over a nontrivially normed field, with values in the non-negative real numbers.
+    checked: 2026-12-26
+
+prop:approximation-numbers:
+  - decl: [ContinuousLinearMap.singularValue_zero, ContinuousLinearMap.antitone_singularValue, ContinuousLinearMap.singularValue_smul, ContinuousLinearMap.singularValue_add_index_le, ContinuousLinearMap.abs_singularValue_sub_singularValue_le, ContinuousLinearMap.singularValue_comp_add_le_mul, ContinuousLinearMap.singularValue_comp_comp_le, ContinuousLinearMap.singularValue_eq_zero_iff_rank_le, ContinuousLinearMap.singularValue_id]
+    source: tauceti
+    match: general
+    note: >-
+      The first three declarations are (1), the next two are (2), the next two are (3), and the last two
+      are (4) and (5). The scalar field is any nontrivially normed field, which is complete in (4). In
+      the code the index begins with 0: singularValue n is the approximation number with the index n+1.
+    checked: 2026-12-26
+
+prop:approximation-numbers-compact:
+  - decl: [ContinuousLinearMap.tendsto_singularValue_nhds_zero_iff, ContinuousLinearMap.isCompactOperator_of_tendsto_singularValue, ContinuousLinearMap.isCompactOperator_iff_tendsto_singularValue]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2). In the first one the operators of
+      finite rank form a sequence, and the operator with the index n has rank at most n.
+    checked: 2026-12-26
+
+thm:singular-values-min-max:
+  - decl: [ContinuousLinearMap.singularValue_eq_iInf_nnnorm_comp_orthogonal, TauCeti.HasMinMaxLowerBound.isLUB_singularValue, TauCeti.HasMinMaxLowerBound.of_completeSpace, TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1). The second and the last one are (2) and (3) under the hypothesis
+      HasMinMaxLowerBound, and the third one proves this hypothesis for a Hilbert space H and an inner
+      product space K. In (2) the code takes the numbers s with s‖x‖ ≤ ‖Tx‖ on the span of n+1 linearly
+      independent vectors. In (3) the restriction to M has values in T(M), which does not change the
+      singular values; the upper bound in (3) is a case of
+      Proposition~\ref{prop:approximation-numbers}(3).
+    checked: 2026-12-26
+
+cor:singular-values-comparison:
+  - decl: [ContinuousLinearMap.singularValue_le_mul_of_forall_norm_apply_le, ContinuousLinearMap.singularValue_eq_of_forall_norm_apply_eq, ContinuousLinearMap.singularValue_modulus, ContinuousLinearMap.singularValue_adjoint, TauCeti.singularValue_le_liminf_singularValue_of_tendsto]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), the next one is (2), and the last one is (3) for a family
+      along a filter. The operator |T| is also defined for real Hilbert spaces in the code.
+    checked: 2026-12-26
+
+thm:schmidt-decomposition:
+  - decl: [IsCompactOperator.exists_orthonormal_hasSum_rankOne, HilbertBasis.singularValue_eq_decreasingRearrangement]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1). The terms are indexed by a countable set and not in decreasing
+      order; the singular values are the decreasing rearrangement of the coefficients. The second
+      declaration contains the formula for the singular values in (2): it gives them for every operator
+      that maps an orthonormal basis to pairwise orthogonal vectors. The convergence of the series in
+      (2) was not found as a separate statement.
+    checked: 2026-12-26
+
+cor:singular-values-eigenvalues:
+  - decl: [ContinuousLinearMap.singularValue_eq_linearMap_singularValues, ContinuousLinearMap.exists_rank_le_nnnorm_sub_eq_singularValue]
+    source: tauceti
+    match: partial
+    note: >-
+      Both declarations are for finite-dimensional spaces. The first one says that the approximation
+      numbers are the singular values of Definition~\ref{def:finite-dimensional-singular-values}, which
+      are the square roots of the eigenvalues of T*T. The second one says that the infimum is attained.
+    checked: 2026-12-26
+
+ex:approximation-numbers-diagonal:
+  - decl: [lp.singularValue_diagonalCLM, Submodule.singularValue_starProjection]
+    source: tauceti
+    match: same
+    note: >-
+      In the code the index begins with 0: singularValue n is the approximation number with the index
+      n+1.
+    checked: 2026-12-26
+
+def:ky-fan-norm:
+  - decl: ContinuousLinearMap.kyFanGauge
+    source: tauceti
+    match: definition
+    note: >-
+      kyFanGauge k is the sum of the first k approximation numbers, for operators between seminormed
+      spaces.
+    checked: 2026-12-26
+
+thm:ky-fan-maximum-principle:
+  - decl: [ContinuousLinearMap.norm_sum_inner_le_kyFanGauge, ContinuousLinearMap.IsPositive.kyFanGauge_le_iff, LinearMap.kyFanSum_le_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the inequality ≥ in (1). The second one is (2): it says that c is an upper
+      bound of the sums ⟨Tx₁,x₁⟩+...+⟨Txₘ,xₘ⟩ with m ≤ k if and only if the Ky Fan norm is at most c. For
+      positive T the equation in (1) follows from (2) with yᵢ = xᵢ. For general T the inequality ≤ in (1) was
+      found only between spaces of finite dimension, where the last declaration is (1).
+    checked: 2026-12-26
+
+cor:ky-fan-norms:
+  - decl: [ContinuousLinearMap.kyFanGauge_add_le, ContinuousLinearMap.kyFanGauge_smul, ContinuousLinearMap.nnnorm_le_kyFanGauge, ContinuousLinearMap.kyFanGauge_le_mul_nnnorm, ContinuousLinearMap.kyFanGauge_adjoint, ContinuousLinearMap.kyFanGauge_comp_comp_le, ContinuousLinearMap.IsPositive.kyFanGauge_mono, ContinuousLinearMap.IsPositive.kyFanGauge_add_kyFanGauge_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are (1), the next one is (2), and the last two are (3).
+    checked: 2026-12-26
+
+# 14-hilbert-schmidt-operators
+
+lem:hilbert-schmidt-sum:
+  - decl: [ContinuousLinearMap.hilbertSchmidtEnergy_eq_tsum_tsum, ContinuousLinearMap.hilbertSchmidtEnergy_adjoint, ContinuousLinearMap.hilbertSchmidtEnergy_indep]
+    source: tauceti
+    match: same
+    note: >-
+      The sum of the numbers ‖Teᵢ‖² in [0,∞] is called hilbertSchmidtEnergy.
+    checked: 2026-12-26
+
+def:hilbert-schmidt-operator:
+  - decl: [ContinuousLinearMap.hilbertSchmidtEnergy, ContinuousLinearMap.hilbertSchmidtNorm, TauCeti.OperatorIdealFamily.hilbertSchmidt]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is the sum of the numbers ‖Teᵢ‖² in [0,∞], and the Hilbert--Schmidt
+      operators are the operators for which it is finite. The norm hilbertSchmidtNorm is a real number,
+      and it is 0 if this sum is infinite. The last declaration is the ideal.
+    checked: 2026-12-26
+
+prop:hilbert-schmidt-norm:
+  - decl: [ContinuousLinearMap.rpow_hilbertSchmidtEnergy_add_le, ContinuousLinearMap.hilbertSchmidtEnergy_smul, ContinuousLinearMap.enorm_sq_le_hilbertSchmidtEnergy, ContinuousLinearMap.hilbertSchmidtEnergy_adjoint, ContinuousLinearMap.hilbertSchmidtEnergy_comp_comp_le, ContinuousLinearMap.hilbertSchmidtEnergy_rankOne, ContinuousLinearMap.hilbertSchmidtEnergy_id, TauCeti.OperatorIdealFamily.id_mem_finiteSubmodule_hilbertSchmidt_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2) and (3), and the last three are (4).
+      They are inequalities and equations for the square of the norm, with values in [0,∞].
+    checked: 2026-12-26
+
+thm:hilbert-schmidt-singular-values:
+  - decl: [ContinuousLinearMap.tsum_singularValue_sq_eq_hilbertSchmidtEnergy, HilbertBasis.range_columnOperator, HilbertBasis.isCompactOperator_columnOperator]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the formula. The other two together say that every Hilbert--Schmidt
+      operator is compact.
+    checked: 2026-12-26
+
+thm:hilbert-schmidt-hilbert-space:
+  - decl: [HilbertBasis.columnOperator, HilbertBasis.range_columnOperator, HilbertBasis.existsUnique_columnOperator_eq, HilbertBasis.hilbertSchmidtNorm_columnOperator, TauCeti.SchattenClass.dense_setOf_rank_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are (1): columnOperator is the inverse of the map in (1). The last
+      one, for p = 2, says that the operators of finite rank are dense. The inner product in (2) for
+      operators between arbitrary Hilbert spaces and the orthonormal basis in (3) were not found.
+    checked: 2026-12-26
+
+thm:hilbert-schmidt-integral-operators:
+  - decl: [TauCeti.integralOperatorL2, TauCeti.coeFn_integralOperatorL2, TauCeti.hilbertSchmidtNorm_integralOperatorL2, TauCeti.integralOperatorL2_injective, TauCeti.exists_isKernelOperatorL2_iff, TauCeti.ae_integrable_kernel_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the linear map k ↦ T_k. The next two are the formula for T_k and the norm, and
+      the two after them are (2). The number schattenGauge 2 T in the fifth one is the Hilbert--Schmidt norm.
+      The absolute convergence for almost every x is the last declaration.
+    checked: 2026-12-26
+
+ex:hilbert-schmidt-operators:
+  - decl: [lp.diagonalCLM_mem_hilbertSchmidt_iff, lp.diagonalCLM_one_div_add_one_mem_hilbertSchmidt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says which diagonal operators are Hilbert--Schmidt operators, for any index
+      set. The second one is the case dₙ = 1/n. The Volterra operator was not found.
+    checked: 2026-12-26
+
+# 15-trace-class-operators
+
+def:trace-class-operator:
+  - decl: [ContinuousLinearMap.nuclearENorm, TauCeti.OperatorIdealFamily.traceClass, TauCeti.OperatorIdealFamily.mem_finiteSubmodule_traceClass_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is the sum of the singular values in [0,∞]. The second one is the ideal of
+      the operators for which it is finite.
+    checked: 2026-12-26
+
+prop:trace-norm:
+  - decl: [ContinuousLinearMap.enorm_le_nuclearENorm, ContinuousLinearMap.isCompactOperator_of_nuclearENorm_ne_top, ContinuousLinearMap.nuclearENorm_add_le, ContinuousLinearMap.nuclearENorm_smul, ContinuousLinearMap.nuclearENorm_adjoint, ContinuousLinearMap.nuclearENorm_comp_comp_le, ContinuousLinearMap.nuclearENorm_ne_top_of_rank_le, ContinuousLinearMap.nuclearENorm_rankOne, Submodule.nuclearENorm_starProjection, TauCeti.schattenGauge_le_of_le, TauCeti.schattenGauge_one, TauCeti.schattenGauge_two, TauCeti.schattenGauge_starProjection_of_not_finiteDimensional, TauCeti.schattenGauge_le_liminf_schattenGauge_of_tendsto, TauCeti.OperatorIdealFamily.traceClass_isComplete, TauCeti.SchattenClass.dense_setOf_rank_le, ContinuousLinearMap.enorm_sq_le_hilbertSchmidtEnergy]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations about schattenGauge and SchattenClass are used for p = 1, where schattenGauge is the
+      trace norm, and for p = 2 in (1). The last declaration is ‖T‖ ≤ ‖T‖₂ in (1). In (5) the family runs
+      along a filter.
+    checked: 2026-12-26
+
+thm:trace-class-series:
+  - decl: [ContinuousLinearMap.exists_hasSum_rankOne_of_mem_traceClass, ContinuousLinearMap.mem_traceClass_of_hasSum_rankOne, ContinuousLinearMap.nuclearENorm_le_tsum_of_hasSum, ContinuousLinearMap.nuclearENorm_rankOne]
+    source: tauceti
+    match: same
+    note: >-
+      In the code the terms are indexed by an arbitrary set; since the sum of the norms is finite, only
+      countably many terms are not 0. The first declaration gives a representation for which the sum of
+      the norms is at most the trace norm, and the last two show that no sum is smaller.
+    checked: 2026-12-26
+
+thm:operator-trace:
+  - decl: [ContinuousLinearMap.hasSum_inner_apply_trace, ContinuousLinearMap.trace_eq_tsum_of_hasSum_rankOne, HilbertBasis.hasSum_inner_apply_of_hasSum_rankOne]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations say that the sum over an orthonormal basis converges to the same number for every
+      basis, and they give (2). The bound for the sum of the absolute values in (1) was not found.
+    checked: 2026-12-26
+
+def:operator-trace:
+  - decl: [ContinuousLinearMap.trace, ContinuousLinearMap.trace_eq_tsum_inner_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the trace is defined for every operator on H, with the value 0 if the operator is not
+      of trace class.
+    checked: 2026-12-26
+
+prop:operator-trace:
+  - decl: [ContinuousLinearMap.trace_add, ContinuousLinearMap.trace_smul, ContinuousLinearMap.norm_trace_le, ContinuousLinearMap.trace_adjoint_eq_conj_trace, ContinuousLinearMap.trace_rankOne, ContinuousLinearMap.trace_eq_linearMap_trace, ContinuousLinearMap.trace_comp_comm, ContinuousLinearMap.enorm_trace_comp_le_nuclearENorm_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are (1), the next two are (2), and the last two are (3).
+    checked: 2026-12-26
+
+thm:hilbert-schmidt-product:
+  - decl: [ContinuousLinearMap.nuclearENorm_comp_le, ContinuousLinearMap.trace_comp_comm_of_mem_hilbertSchmidt, ContinuousLinearMap.hasSum_inner_apply_apply_trace_adjoint_comp, ContinuousLinearMap.trace_adjoint_comp_self]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), the second one is (2), and the last two are (3). The factorisation
+      in (4) was not found.
+    checked: 2026-12-26
+
+cor:trace-integral-operators:
+  - decl: [TauCeti.trace_integralOperatorL2_comp_eq_integral_integral, TauCeti.OperatorIdealFamily.comp_mem_traceClass]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the formula. The second one shows that the product is of trace class.
+    checked: 2026-12-26
+
+thm:positive-trace-class:
+  - decl: [TauCeti.OperatorIdealFamily.gauge_modulus, TauCeti.OperatorIdealFamily.modulus_mem_finiteSubmodule_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For the ideal of the trace-class operators the declarations say that T and |T| have the same trace
+      norm, and that T is of trace class if and only if |T| is. The equation Tr T = ‖T‖₁ for positive T
+      was not found.
+    checked: 2026-12-26
+
+thm:trace-pairing:
+  - decl: [ContinuousLinearMap.enorm_eq_iSup_trace_comp, ContinuousLinearMap.nuclearENorm_eq_iSup_trace_comp]
+    source: tauceti
+    match: same
+    note: >-
+      The code has the trace of TB instead of BT. The two traces are equal by
+      Proposition~\ref{prop:operator-trace}(3).
+    checked: 2026-12-26
+
+ex:trace-class-operators:
+  - decl: [lp.diagonalCLM_ofAntitone_mem_traceClass_iff, lp.diagonalCLM_one_div_add_one_mem_hilbertSchmidt, lp.diagonalCLM_one_div_add_one_notMem_traceClass]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the second claim of (1) for decreasing sequences of non-negative numbers. The
+      next two are (2). The formula for the trace norm of a general diagonal operator, its trace, and the
+      example of the shift were not found.
+    checked: 2026-12-26
+
+# 16-schatten-classes
+
+def:symmetric-gauge-function:
+  - decl: [TauCeti.SymmetricGauge, TauCeti.SymmetricGauge.extend, TauCeti.SymmetricGauge.opGauge]
+    source: tauceti
+    match: definition
+    note: >-
+      The three declarations are the notion, the extension to all sequences in [0,∞], and the number
+      that belongs to an operator.
+    checked: 2026-12-26
+
+thm:gauge-operator-ideal:
+  - decl: [TauCeti.SymmetricGauge.enorm_le_opGauge, TauCeti.SymmetricGauge.extend_le_tsum, TauCeti.SymmetricGauge.opGauge_le_of_forall_kyFanGauge_le, TauCeti.SymmetricGauge.opGauge_add_le, TauCeti.SymmetricGauge.opGauge_smul, TauCeti.SymmetricGauge.opGauge_adjoint, TauCeti.SymmetricGauge.opGauge_comp_comp_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), the next one is (2), and the others are (3) without the
+      completeness, and (4). The completeness in (3) and the inequality in (5) were not found for general
+      symmetric gauge functions. The completeness exists there for the gauges of weights and for the Schatten,
+      Lorentz, Ky Fan, and logarithmic ideals.
+    checked: 2026-12-26
+
+def:schatten-class:
+  - decl: [TauCeti.schattenGauge, TauCeti.schattenGauge_eq_tsum_of_ne_top, TauCeti.SchattenClass, TauCeti.mem_finiteSubmodule_schattenOperatorGauge_top_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The number schattenGauge has values in [0,∞]. For p = ∞ it is ‖T‖ if T is compact, and ∞
+      otherwise.
+    checked: 2026-12-26
+
+thm:schatten-classes:
+  - decl: [TauCeti.completeSpace_schattenClass, TauCeti.schattenGauge_add_le, TauCeti.schattenGauge_smul, TauCeti.schattenGauge_adjoint, TauCeti.schattenGauge_comp_comp_le, TauCeti.schattenGauge_le_of_le, TauCeti.isCompactOperator_of_schattenGauge_lt_top, TauCeti.SchattenClass.dense_setOf_rank_le, TauCeti.schattenGauge_le_liminf_schattenGauge_of_tendsto]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), the next two are (3), and the last two
+      are (4) and (5). In (5) the family runs along a filter.
+    checked: 2026-12-26
+
+prop:schatten-strong-convergence:
+  - decl: [TauCeti.tendsto_schattenGauge_comp_of_tendsto_apply, TauCeti.tendsto_schattenGauge_comp_right_of_tendsto_adjoint_apply, TauCeti.tendsto_schattenGauge_sub_comp_comp, TauCeti.tendsto_schattenGauge_sub_starProjection_comp_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the cases with one factor and the limit 0. The last two are the
+      case in which both factors converge to the identity. The case of two arbitrary limits A and B was
+      not found as a separate statement.
+    checked: 2026-12-26
+
+ex:schatten-classes:
+  - decl: [TauCeti.schattenGauge_starProjection, TauCeti.schattenGauge_starProjection_of_not_finiteDimensional, TauCeti.schattenGauge_id_of_finiteDimensional, TauCeti.schattenGauge_id_of_not_finiteDimensional, TauCeti.schattenGauge_diagonalCLM_ofAntitone_of_ne_top, TauCeti.schattenGauge_diagonalCLM_one_div_add_one_lt_top_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are (1). The fifth one is (2) for sequences of non-negative numbers.
+      The last one is (3) for p = 1.
+    checked: 2026-12-26
+
+def:logarithmic-ideal:
+  - decl: [TauCeti.OperatorIdealFamily.logarithmic, TauCeti.OperatorIdealFamily.gauge_logarithmic]
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the index N begins with 0, and the quotients are written as ‖T‖_(N+1)/log(N+2).
+    checked: 2026-12-26
+
+prop:logarithmic-ideal:
+  - decl: [TauCeti.OperatorIdealFamily.logarithmic_isComplete, TauCeti.OperatorIdealFamily.gauge_comp_left_le, TauCeti.OperatorIdealFamily.gauge_comp_right_le, TauCeti.OperatorIdealFamily.gauge_adjoint, TauCeti.OperatorIdealFamily.finiteSubmodule_traceClass_le_logarithmic, TauCeti.OperatorIdealFamily.gauge_logarithmic_le_gauge_traceClass_div, TauCeti.OperatorIdealFamily.isCompactOperator_of_mem_finiteSubmodule_logarithmic]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are (1); the last three of them hold for all families of operator
+      ideals in the sense of the code. The others are (2).
+    checked: 2026-12-26
+
+def:generalised-limit:
+  - decl: [TauCeti.GeneralizedLimit, TauCeti.GeneralizedLimit.IsDilationInvariant]
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the sequences are indexed from 0, and the n-th term of the dilated sequence has the
+      index n/k, rounded down. This is the same dilation.
+    checked: 2026-12-26
+
+lem:dilation-invariant-limit:
+  - decl: TauCeti.GeneralizedLimit.exists_isDilationInvariant
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:dixmier-trace:
+  - decl: TauCeti.dixmierTrace
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the number is defined for every operator between two Hilbert spaces and every
+      generalised limit, by the same formula if the operator is in the logarithmic ideal, and with the
+      value 0 otherwise.
+    checked: 2026-12-26
+
+thm:dixmier-trace:
+  - decl: [TauCeti.dixmierTrace_add_of_isPositive, TauCeti.linearDixmierTrace, TauCeti.complexDixmierTrace_of_isPositive, TauCeti.norm_complexDixmierTrace_le_toReal_gauge_logarithmic, TauCeti.complexDixmierTrace_comp_comm, TauCeti.complexDixmierTrace_eq_zero_of_mem_traceClass]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), the next three are (2), and the last two are (3) and (4). Only the
+      uniqueness of the extension in (2) was not found.
+    checked: 2026-12-26
+
+ex:dixmier-trace:
+  - decl: [TauCeti.dixmierTrace_eq_of_tendsto, TauCeti.dixmierTrace_diagonalCLM_eq_one, lp.diagonalCLM_one_div_add_one_notMem_traceClass]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration does not suppose that T is positive. The second one holds for every sequence of
+      scalars with the absolute values 1/n. The value 1 there shows that D belongs to the ideal, because the
+      trace is 0 by convention outside it.
+    checked: 2026-12-26
+
+# 17-operator-ideals-banach-spaces
+
+def:nuclear-operator:
+  - decl: [TauCeti.nuclearOperators, TauCeti.mem_nuclearOperators_iff_exists_hasSum, TauCeti.nuclearGauge, TauCeti.nuclearGauge_eq_iInf_tsum]
+    source: tauceti
+    match: definition
+    note: >-
+      In the code the nuclear operators are the operators in the image of the completed projective
+      tensor product of X* and Y. The second and the last declaration say that this is the definition of
+      this page. The space Y is complete, and the scalars form a nontrivially normed field.
+    checked: 2026-12-26
+
+prop:nuclear-operators:
+  - decl: [TauCeti.NuclearOperator.quotKerEquiv, TauCeti.nuclearGauge_comp_comp_le, TauCeti.nuclearGauge_smulRight, TauCeti.smulRight_mem_nuclearOperators]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the isometric isomorphism in (4), which also gives the completeness in (1). The
+      next two are (2) and the first claim of (3), and the last one says that the operators x ↦ f(x)y are
+      nuclear, and so are their finite sums. The uniqueness of the map in (4) is not stated there. It was not
+      found that the operators of finite rank are dense and that nuclear operators are compact.
+    checked: 2026-12-26
+
+thm:nuclear-trace-class:
+  - decl: [ContinuousLinearMap.nuclearENorm_le_nuclearGauge, ContinuousLinearMap.exists_hasSum_rankOne_of_mem_traceClass, TauCeti.nuclearGauge_le_tsum_of_hasSum]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is ‖T‖₁ ≤ ν(T). The other two give ν(T) ≤ ‖T‖₁: an operator of trace class is a
+      sum of operators of rank one for which the sum of the norms is at most ‖T‖₁. The equation of the two
+      norms is not a separate statement there.
+    checked: 2026-12-26
+
+def:absolutely-summing-operator:
+  - decl: [TauCeti.weakLpNorm, ContinuousLinearMap.summingENorm, ContinuousLinearMap.summingENorm_le_ofReal_iff, TauCeti.absolutelySummingOperators]
+    source: tauceti
+    match: definition
+    note: >-
+      The number summingENorm has values in [0,∞]. The third declaration says that it is the least
+      constant. The case p = ∞ is included in the code.
+    checked: 2026-12-26
+
+prop:absolutely-summing-operators:
+  - decl: [ContinuousLinearMap.summingENorm_add_le, ContinuousLinearMap.summingENorm_smul, ContinuousLinearMap.enorm_le_summingENorm, ContinuousLinearMap.lowerSemicontinuous_summingENorm, TauCeti.OperatorGauge.completeSpace_carrier_of_lowerSemicontinuous, ContinuousLinearMap.summingENorm_comp_comp_le, ContinuousLinearMap.summingENorm_smulRight, ContinuousLinearMap.summingENorm_le_summingENorm_of_exponent_le, TauCeti.mem_absolutelySummingOperators_one_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are (1), where the completeness follows from the fourth and the fifth
+      one. The others are (2) to (5). In (5) the code does not need complete spaces.
+    checked: 2026-12-26
+
+thm:pietsch-domination:
+  - decl: [ContinuousLinearMap.summingENorm_le_ofReal_iff_exists_isProbabilityMeasure, ContinuousLinearMap.summingENorm_le_ofReal_iff_exists_eq_comp_codRestrict_topologicalClosure]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the equivalence of (1) and (2), and the second one is the equivalence of
+      (1) and (3).
+    checked: 2026-12-26
+
+thm:grothendieck-inequality:
+  - decl: [Matrix.norm_sum_sum_mul_inner_le_sixteen_mul, Matrix.abs_sum_sum_mul_inner_le_eight_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration has the constant 16 for both fields, and the second one has the constant 8
+      for real scalars.
+    checked: 2026-12-26
+
+thm:grothendieck-summing:
+  - decl: ContinuousLinearMap.summingENorm_one_le_ofReal_sixteen_mul_norm
+    source: tauceti
+    match: same
+    note: >-
+      The constant in the code is 16. The space H need not be complete.
+    checked: 2026-12-26
+
+def:s-numbers:
+  - decl: [TauCeti.SNumbers.SNumberFamily, TauCeti.SNumbers.IsSNumberSequence]
+    source: tauceti
+    match: definition
+    note: >-
+      In the code an s-number sequence is defined for the operators between all normed spaces of one
+      universe, not only between Banach spaces, and the index begins with 0.
+    checked: 2026-12-26
+
+thm:s-numbers:
+  - decl: [TauCeti.SNumbers.isSNumberSequence_approximation, TauCeti.SNumbers.IsSNumberSequence.le_singularValue, TauCeti.SNumbers.IsSNumberSequence.eq_singularValue]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last one is (2). They are for s-number sequences that
+      are defined for the operators between all normed spaces of one universe, and not for those that
+      are defined only for operators between Banach spaces.
+    checked: 2026-12-26
+
+def:gelfand-kolmogorov-numbers:
+  - decl: [ContinuousLinearMap.gelfandNumber, ContinuousLinearMap.kolmogorovNumber]
+    source: tauceti
+    match: definition
+    note: >-
+      The index begins with 0 in the code.
+    checked: 2026-12-26
+
+prop:gelfand-kolmogorov-numbers:
+  - decl: [TauCeti.SNumbers.isStrictSNumberSequence_gelfand, TauCeti.SNumbers.isSNumberSequence_kolmogorov, ContinuousLinearMap.gelfandNumber_le_singularValue, ContinuousLinearMap.kolmogorovNumber_le_singularValue, TauCeti.SNumbers.IsSNumberSequence.eq_singularValue, ContinuousLinearMap.isCompactOperator_iff_tendsto_gelfandNumber, ContinuousLinearMap.isCompactOperator_iff_tendsto_kolmogorovNumber]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are (1), and the last two are (2). In the code the two s-number
+      sequences are defined for all normed spaces.
+    checked: 2026-12-26
+
 def:strongly-continuous-semigroup:
   - decl:
       - TauCeti.Semigroups.StronglyContinuousSemigroup
