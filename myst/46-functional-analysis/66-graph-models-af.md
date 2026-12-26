@@ -532,7 +532,9 @@ Let $\Gamma$ be a Bratteli graph.
 3. If $\Delta$ is the Bratteli graph on $\Gamma^0\setminus L$, then $A_\Gamma/J_L$ is isomorphic to $A_\Delta$, and $\Delta_\infty$ is
    the set $\Gamma_\infty\setminus U_L$.
 4. If $L$ is regarded as a Bratteli graph, then $A_L$ is isomorphic to a full hereditary C*-subalgebra of $J_L$; so $A_L$ and $J_L$
-   are stably isomorphic. The closed ideals of an AF algebra and the quotients by them are described in the same
+   are stably isomorphic.
+
+The closed ideals of an AF algebra and the quotients by them are described in the same
 way by subsets of a Bratteli diagram. For unital AF
 algebras, the closed ideals also correspond to the invariant open subsets of the spectrum of a standard AF diagonal. These
 two facts are given here without proof.

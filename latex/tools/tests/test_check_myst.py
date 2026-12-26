@@ -1,5 +1,6 @@
 """Tests of latex/tools/check_myst.py, which finds LaTeX outside formulas in the MyST pages, by
-the rules of mystmd for what is a formula. The pages themselves are checked by the build workflow.
+the rules of mystmd for what is a formula, and text after a list that MyST shows in its last item.
+The pages themselves are checked by the build workflow.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
@@ -184,16 +185,92 @@ class Faults(unittest.TestCase):
                 self.assertEqual(kinds(text), [])
 
 
+# A statement of a LaTeX file whose conclusion follows a list, and its MyST version.
+SOURCE = r"""\begin{theorem}[A limit]
+\label{thm:a}
+\uses{def:b}
+Let $f$ satisfy the following two conditions. % a comment
+\begin{enumerate}[label=(\alph*)]
+\item The map $f$ is continuous.
+\item The bound of Theorem~\ref{thm:b} holds for every $x$, that is,
+\[
+f(x)\le1 .
+\]
+\end{enumerate}
+Then for every $x$ there is a limit of the \emph{iterates} of $f$.
+\end{theorem}
+"""
+TWIN = r""":::{prf:theorem} A limit
+:label: thm-a
+
+Let $f$ satisfy the following two conditions.
+
+1. The map $f$ is continuous.
+1. The bound of {prf:ref}`thm-b` holds for every $x$, that is,
+   $$
+   f(x)\le1 .
+   $$
+
+Then for every $x$ there is a limit of the *iterates* of $f$.
+:::
+"""
+
+
+class Lists(unittest.TestCase):
+    def lists(self, page, source=SOURCE):
+        """The lines and the first two words of the texts in the last item of a list, and how many texts are missing."""
+        found, missing = check_myst.in_lists(page, source)
+        self.assertTrue(all(kind == "list" for _, kind, _, _ in found))
+        return [(line, " ".join(words.split()[:2])) for line, _, words, _ in found], len(missing)
+
+    def test_text_after_a_blank_line_is_outside_the_list(self):
+        self.assertEqual(self.lists(TWIN), ([], 0))
+
+    def test_text_straight_after_the_list_is_in_its_last_item(self):
+        self.assertEqual(self.lists(TWIN.replace("   $$\n\nThen", "   $$\nThen")), ([(11, "then for")], 0))
+        source = SOURCE.replace(", that is,\n\\[\nf(x)\\le1 .\n\\]", ".")
+        page = TWIN.replace(", that is,\n   $$\n   f(x)\\le1 .\n   $$\n", ".\n")
+        self.assertEqual(self.lists(page, source), ([], 0))
+        for between in ("\n", " ", ""):
+            with self.subTest(between=between):
+                self.assertEqual(self.lists(page.replace("$x$.\n\nThen", f"$x$.{between}Then"), source),
+                                 ([(7 + len(between.strip(" ")), "then for")], 0))
+
+    def test_indented_text_after_a_blank_line_is_in_the_last_item(self):
+        self.assertEqual(self.lists(TWIN.replace("\nThen", "\n   Then")), ([(12, "then for")], 0))
+
+    def test_text_after_a_list_inside_an_item(self):
+        source = (r"\begin{itemize}\item One of these two holds: \begin{enumerate}\item the first;\item the second."
+                  r"\end{enumerate} In both cases the claim follows. \item Nothing else.\end{itemize}")
+        page = "- One of these two holds:\n  1. the first;\n  2. the second.\n\n  In both cases the claim follows.\n- Nothing else.\n"
+        self.assertEqual(self.lists(page, source), ([], 0))
+        self.assertEqual(self.lists(page.replace("\n\n  In", "\n  In"), source), ([(4, "in both")], 0))
+
+    def test_only_text_that_follows_a_list_is_compared(self):
+        for end in (r"\end{theorem} Then for every point there is a limit.", r"\end{enumerate}\begin{proof} Then all is clear here.",
+                    r"\begin{itemize}\item Then for every point there is a limit.\end{itemize}", "% Then for every point"):
+            with self.subTest(end=end):
+                self.assertEqual(check_myst.after_lists(r"\begin{enumerate}\item A map.\end{enumerate}" + end), [])
+
+    def test_text_that_is_not_on_the_page(self):
+        self.assertEqual(self.lists(TWIN.replace("Then for every $x$ there is a", "Hence there is always some")), ([], 1))
+        self.assertEqual(self.lists(TWIN.replace("there is a limit", "there exists a limit")), ([], 0))
+
+
 class Command(unittest.TestCase):
-    def run_on(self, **pages):
+    def run_on(self, sources=(), **pages):
         """What the script prints for pages of these texts, and whether it fails."""
         with tempfile.TemporaryDirectory() as folder:
-            area = Path(folder) / "54-general-topology"
-            area.mkdir()
+            area, latex = (Path(folder) / version / "54-general-topology" for version in ("myst", "latex"))
+            area.mkdir(parents=True)
+            latex.mkdir(parents=True)
             for name, text in pages.items():
                 (area / f"{name}.md").write_text(text, encoding="utf-8")
+            for name, text in dict(sources).items():
+                (latex / f"{name}.tex").write_text(text, encoding="utf-8")
             out = io.StringIO()
-            with mock.patch.object(check_myst, "MYST", Path(folder)), contextlib.redirect_stdout(out):
+            with (mock.patch.object(check_myst, "MYST", area.parent), mock.patch.object(check_myst, "LATEX", latex.parent),
+                  contextlib.redirect_stdout(out)):
                 try:
                     check_myst.main([])
                 except SystemExit as stop:
@@ -207,7 +284,22 @@ class Command(unittest.TestCase):
         self.assertIn("1 accent", code)
 
     def test_it_passes(self):
-        self.assertEqual(self.run_on(a=PAGE), ("No LaTeX outside formulas on the 1 MyST pages\n", None))
+        said = "No LaTeX outside formulas, and no text drawn into a list, on the 1 MyST pages\n"
+        self.assertEqual(self.run_on(a=PAGE), (said, None))
+        self.assertEqual(self.run_on({"a": SOURCE}, a=TWIN), (said, None))
+
+    def test_it_compares_a_page_with_its_latex_version(self):
+        joined = TWIN.replace("   $$\n\nThen", "   $$\nThen")
+        for page, source in ("a", "a"), ("index", "00-about"):
+            with self.subTest(page=page):
+                out, code = self.run_on({source: SOURCE}, **{page: joined})
+                self.assertIn(f"myst/54-general-topology/{page}.md:11: list: …then for every there is a limit of…", out)
+                self.assertIn("1 list", code)
+
+    def test_a_text_that_is_not_on_the_page_is_named_but_does_not_fail(self):
+        out, code = self.run_on({"a": SOURCE}, a=TWIN.replace("Then for every $x$ there is a", "Hence there is always some"))
+        self.assertIn("myst/54-general-topology/a.md: not compared: ", out)
+        self.assertIsNone(code)
 
     def test_the_build_runs_it_before_the_site_is_built(self):
         steps = (ROOT / ".github" / "workflows" / "build.yml").read_text(encoding="utf-8")
