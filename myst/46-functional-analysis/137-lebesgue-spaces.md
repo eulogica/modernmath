@@ -50,7 +50,7 @@ Let $f,g,f_1,f_2,\dots$ be measurable functions $X\to[-\infty,\infty]$.
 1. We have $f\leq\operatorname{ess\,sup}f$ almost everywhere, and $\mu(\{f>c\})>0$ for every $c<\operatorname{ess\,sup}f$.
 1. If $f\leq g$ almost everywhere, then $\operatorname{ess\,sup}f\leq\operatorname{ess\,sup}g$. In particular functions that are equal
    almost everywhere have the same essential supremum.
-1. If $f,g\geq0$, then $\operatorname{ess\,sup}(f+g)\leq\operatorname{ess\,sup}f+\operatorname{ess\,sup}g$ and
+1. If $f,g\geq0$ and $\mu(X)>0$, then $\operatorname{ess\,sup}(f+g)\leq\operatorname{ess\,sup}f+\operatorname{ess\,sup}g$ and
    $\operatorname{ess\,sup}(fg)\leq\operatorname{ess\,sup}f\cdot\operatorname{ess\,sup}g$.
 1. We have $\operatorname{ess\,sup}(\liminf_nf_n)\leq\liminf_n\operatorname{ess\,sup}f_n$.
 1. If $\nu$ is a measure on $\mathcal{A}$ that is absolutely continuous with respect to $\mu$, then
@@ -82,13 +82,16 @@ $\operatorname{ess\,sup}f\geq c$.
 Let $f$ be a measurable function on $X$ with values in $\mathbb{K}$ or in $[0,\infty]$. For $0<p<\infty$ let
 
 $$
-\|f\|_p=\Bigl(\int|f|^p\,d\mu\Bigr)^{1/p}\in[0,\infty],\qquad\text{and let}\qquad\|f\|_\infty=\operatorname{ess\,sup}|f|.
+\|f\|_p=\Bigl(\int|f|^p\,d\mu\Bigr)^{1/p}\in[0,\infty],\quad\text{and let}\quad\|f\|_\infty=\inf\{c\in[0,\infty]:|f|\leq c\text{ almost everywhere}\}.
 $$
 
 For $0<p\leq\infty$ the *Lebesgue space* $L^p(\mu)$ is the set of the measurable functions $f\colon X\to\mathbb{K}$ with
 $\|f\|_p<\infty$, where functions that are equal almost everywhere are identified. The elements of $L^\infty(\mu)$ are called
 *essentially bounded*. We write $\|f\|_{L^p(\mu)}$ if the measure has to be named.
 :::
+
+If $\mu(X)>0$, then $\|f\|_\infty=\operatorname{ess\,sup}|f|$. If $\mu(X)=0$, then $\|f\|_p=0$ for every exponent $p$ and every $f$, while
+the essential supremum of $|f|$ is $-\infty$. In this case all statements below are clear, and in the proofs we assume that $\mu(X)>0$.
 
 The number $\|f\|_p$ depends only on the class of $f$. We have $\|f\|_p=0$ if and only if $f=0$ almost everywhere, and
 $\|cf\|_p=|c|\,\|f\|_p$ for $c\in\mathbb{K}$. If $|f|\leq|g|$ almost everywhere, then $\|f\|_p\leq\|g\|_p$. For $0<s<\infty$ we have
@@ -249,14 +252,14 @@ $L^q$ is contained in the other.
 
 Let $p$ be an exponent and $s=\min(1,p)$, and let $f_1,f_2,\dots$ be functions in $L^p(\mu)$.
 
-1. (Fatou's lemma for norms) If $f_n\to f$ almost everywhere, then $\|f\|_p\leq\liminf_n\|f_n\|_p$.
+1. (Fatou's lemma for norms) If $f$ is a measurable function and $f_n\to f$ almost everywhere, then $\|f\|_p\leq\liminf_n\|f_n\|_p$.
 1. If $\sum_n\|f_n\|_p^s<\infty$, then $\sum_n|f_n(x)|<\infty$ for almost every $x$, the functions $\sum_n|f_n|$ and $f=\sum_nf_n$
    belong to $L^p(\mu)$, and $\big\|f-\sum_{n\leq N}f_n\big\|_p\to0$ as $N\to\infty$.
 1. If $\|f_m-f_n\|_p\to0$ as $m,n\to\infty$, then there is $f\in L^p(\mu)$ with $\|f_n-f\|_p\to0$. So $L^p(\mu)$ is a Banach space for
    $p\geq1$ and a complete metric space for $p<1$.
-1. If $\|f_n-f\|_p\to0$, then $f_n\to f$ in measure, and there are a subsequence $(f_{n_k})$ and a function $g\in L^p(\mu)$ such that
-   $f_{n_k}\to f$ almost everywhere and $|f_{n_k}|\leq g$ almost everywhere for every $k$. If $p=\infty$, then $f_n\to f$ uniformly outside
-   a null set.
+1. If $f$ is a measurable function and $\|f_n-f\|_p\to0$, then $f_n\to f$ in measure, and there are a subsequence $(f_{n_k})$ and a
+   function $g\in L^p(\mu)$ such that $f_{n_k}\to f$ almost everywhere and $|f_{n_k}|\leq g$ almost everywhere for every $k$. If
+   $p=\infty$, then $f_n\to f$ uniformly outside a null set.
 :::
 
 :::{prf:proof}

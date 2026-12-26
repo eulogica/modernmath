@@ -17,10 +17,11 @@ convergence in $L^p(\mu)$ for series of continuous functions ({prf:ref}`prop-con
 continuity of translations ({prf:ref}`cor-continuity-of-translations`).
 
 **Conventions.** The conventions of [](#sec-lebesgue-spaces) are in force: $(X,\mathcal{A},\mu)$ is a measure space,
-$\mathbb{K}$ stands for $\mathbb{R}$ or $\mathbb{C}$, and an exponent is an element of $(0,\infty]$. For $p<1$ the space $L^p(\mu)$
-carries the metric $\|f-g\|_p^p$. In all cases a set $D\subseteq L^p(\mu)$ is dense if and only if for every $f\in L^p(\mu)$ and every
-$\varepsilon>0$ there is $g\in D$ with $\|f-g\|_p<\varepsilon$. We write $s=\min(1,p)$, so that $\|f+g\|_p^s\leq\|f\|_p^s+\|g\|_p^s$ by
-{prf:ref}`thm-minkowski-inequality-integrals`. For measurable sets $A$ and $B$ and $p<\infty$ we have
+$\mathbb{K}$ stands for $\mathbb{R}$ or $\mathbb{C}$, and an exponent is an element of $(0,\infty]$. All functions on this page have
+values in $\mathbb{K}$. For $p<1$ the space $L^p(\mu)$ carries the metric $\|f-g\|_p^p$. In all cases a set $D\subseteq L^p(\mu)$ is dense
+if and only if for every $f\in L^p(\mu)$ and every $\varepsilon>0$ there is $g\in D$ with $\|f-g\|_p<\varepsilon$. We write $s=\min(1,p)$,
+so that $\|f+g\|_p^s\leq\|f\|_p^s+\|g\|_p^s$ by {prf:ref}`thm-minkowski-inequality-integrals`. For measurable sets $A$ and $B$ and
+$p<\infty$ we have
 
 $$
 \|1_A-1_B\|_p=\mu(A\mathbin{\triangle}B)^{1/p}.
@@ -42,11 +43,10 @@ $$ (eq-norm-symmetric-difference)
 :::
 
 :::{prf:proof}
-(1) A nonnegative measurable function is the pointwise limit of an increasing sequence of nonnegative simple functions. If we apply this
-to the positive and the negative parts of the real and the imaginary part of $f$, we obtain simple functions $g_n$ with $g_n\to f$ and
-$|g_n|\leq|f|$ at every point. By Markov's inequality the sets $\{|g_n|\geq c\}$ with $c>0$ have finite measure, and since $g_n$ has only
-finitely many values, it vanishes outside a set of finite measure. We have $|g_n-f|^p\leq2^p|f|^p$, and $\|g_n-f\|_p\to0$ by dominated
-convergence ({prf:ref}`thm-dominated-convergence`).
+(1) By {prf:ref}`thm-simple-approximation`(3) there are simple functions $g_n$ with $g_n\to f$ and $|g_n|\leq|f|$ at every point. By
+Markov's inequality the sets $\{|g_n|\geq c\}$ with $c>0$ have finite measure, and since $g_n$ has only finitely many values, it vanishes
+outside a set of finite measure. We have $|g_n-f|^p\leq2^p|f|^p$, and $\|g_n-f\|_p\to0$ by dominated convergence
+({prf:ref}`thm-dominated-convergence`).
 
 (2) We may assume that $f$ is bounded. Divide a disc that contains the values of $f$ into finitely many disjoint Borel sets of diameter
 less than $\varepsilon$, and let $g$ be the simple function that is constant on the preimage of each of them, with one of the values of
@@ -80,8 +80,8 @@ A simple function that vanishes outside a set of finite measure has the form $\s
 of finite measure. By (a), (b), and induction on $n$ it belongs to $\mathcal{P}$. Now use {prf:ref}`thm-density-simple-functions`(1).
 :::
 
-For example, two continuous linear maps on $L^p(\mu)$ are equal if they have the same values at the indicator functions of the sets of
-finite measure.
+For example, two continuous linear maps from $L^p(\mu)$ to a normed space are equal if they have the same values at the indicator
+functions of the sets of finite measure.
 
 :::{prf:proposition} Separability of Lebesgue spaces
 :label: prop-separability-lebesgue-spaces
@@ -133,13 +133,13 @@ $g\in L^p(\mu)$.
 (2) The proof is the same, with a compact set $K$ in place of $F$ and {prf:ref}`thm-urysohn-locally-compact`, which gives a function
 $g$ with compact support.
 
-(3) Let $\mathcal{B}$ be the family of the Borel sets $A$ such that for every $\varepsilon>0$ there are a closed set $F$ and an open set
-$U$ with $F\subseteq A\subseteq U$ and $\mu(U\setminus F)<\varepsilon$. It contains the closed sets $A$, since $A$ is the intersection of
-the decreasing sequence of the open sets of points with distance less than $\frac1n$ from $A$, and $\mu$ is finite. With $A$ it contains
-$X\setminus A$. Let $A=\bigcup_nA_n$ with $A_n\in\mathcal{B}$, and choose $F_n\subseteq A_n\subseteq U_n$ with
-$\mu(U_n\setminus F_n)<2^{-n-1}\varepsilon$. Let $U=\bigcup_nU_n$. Then $\mu(U\setminus\bigcup_nF_n)<\frac\varepsilon2$, and since $\mu$
-is finite, $\mu(U\setminus(F_1\cup\dots\cup F_N))<\varepsilon$ for some $N$. So $A\in\mathcal{B}$, and $\mathcal{B}$ consists of all Borel
-sets.
+(3) Metrizable spaces are normal by {prf:ref}`prop-metrizable-spaces`(3). Let $\mathcal{B}$ be the family of the Borel sets $A$
+such that for every $\varepsilon>0$ there are a closed set $F$ and an open set $U$ with $F\subseteq A\subseteq U$ and
+$\mu(U\setminus F)<\varepsilon$. It contains the closed sets $A$, since $A$ is the intersection of the decreasing sequence of the open
+sets of points with distance less than $\frac1n$ from $A$, and $\mu$ is finite. With $A$ it contains $X\setminus A$. Let $A=\bigcup_nA_n$
+with $A_n\in\mathcal{B}$, and choose $F_n\subseteq A_n\subseteq U_n$ with $\mu(U_n\setminus F_n)<2^{-n-1}\varepsilon$. Let
+$U=\bigcup_nU_n$. Then $\mu(U\setminus\bigcup_nF_n)<\frac\varepsilon2$, and since $\mu$ is finite,
+$\mu(U\setminus(F_1\cup\dots\cup F_N))<\varepsilon$ for some $N$. So $A\in\mathcal{B}$, and $\mathcal{B}$ consists of all Borel sets.
 
 (4) Let $(K_n)$ be an exhaustion of $X$ by compact sets, which exists by {prf:ref}`thm-locally-compact-sigma-compact`(1), and let $V_n$
 be the interior of $K_n$. Then $V_1\subseteq V_2\subseteq\cdots$, the union of these sets is $X$, and $\mu(V_n)<\infty$, because a locally
@@ -247,10 +247,10 @@ $h\mapsto f_h$, is continuous. In particular $\|f_h-f\|_p\to0$ as $h\to0$.
 :::
 
 :::{prf:proof}
-Lebesgue measure $\lambda$ is invariant under the translations $\tau_h(x)=x+h$. If $h\to k$, then $\tau_h\to\tau_k$ uniformly, so
-$h\mapsto\tau_h$ is a continuous map from $\mathbb{R}^n$ to $M(\lambda,\lambda)$. The assumptions of
-{prf:ref}`thm-continuity-of-composition-lebesgue` are satisfied by {prf:ref}`thm-density-continuous-functions`(2) and (4), and
-$f_h=f\circ\tau_h$.
+Lebesgue measure $\lambda$ is invariant under the translations $\tau_h(x)=x+h$ by
+{prf:ref}`thm-lebesgue-measure-on-euclidean-space`(2). If $h\to k$, then $\tau_h\to\tau_k$ uniformly, so $h\mapsto\tau_h$ is a
+continuous map from $\mathbb{R}^n$ to $M(\lambda,\lambda)$. The assumptions of {prf:ref}`thm-continuity-of-composition-lebesgue` are
+satisfied by {prf:ref}`thm-density-continuous-functions`(2) and (4), and $f_h=f\circ\tau_h$.
 :::
 
 The corollary is false for $p=\infty$: for $f=1_{[0,1]}$ on the line we have $\|f_h-f\|_\infty=1$ for all $h\neq0$. Functions with values

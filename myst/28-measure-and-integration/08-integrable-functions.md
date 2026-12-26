@@ -319,7 +319,9 @@ p. 375 of {cite}`Lebesgue1910`). There Lebesgue also introduced the words *presq
 The text follows the books of Cohn {cite:p}`Cohn2013` and Billingsley {cite:p}`Billingsley1995`, with Kallenberg {cite:p}`Kallenberg2021` for the
 substitution of variables; Billingsley has the limits of sets for measures of total mass one. The proposition on mean values is the
 elementary part of the first moment method of combinatorics and probability theory, where one finds an object with a small or a large
-value by computing a mean.
+value by computing a mean. {prf:ref}`prop-intersectivity` goes back to a theorem of Bergelson of 1985
+(Theorem 1.1 of {cite}`Bergelson1985`), as Moreira, Richter, and Robertson report; their short proof is the one in the text
+(Lemma 2.3 of {cite}`MoreiraRichterRobertson2019`).
 
 % formalisation-note
 

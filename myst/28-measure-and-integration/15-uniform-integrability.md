@@ -283,8 +283,12 @@ The definition for arbitrary measures in the text is the one of Fremlin (246A of
 {prf:ref}`prop-stability-of-uniform-integrability` and further equivalent conditions. The formulation of
 {prf:ref}`thm-vitali-convergence` for all exponents $p>0$ is the one of Kallenberg for random variables
 (Theorem 5.12 of {cite}`Kallenberg2021`). For finite measures much of this is in exercises of the book of Cohn
-(Exercises 4.2.12–4.2.16 of {cite}`Cohn2013`). Billingsley proves {prf:ref}`cor-scheffe-lemma` from the dominated convergence theorem,
-applied to $(f-f_n)^+$, and calls it Scheffé's theorem (Theorem 16.12 of {cite}`Billingsley1995`).
+(Exercises 4.2.12–4.2.16 of {cite}`Cohn2013`). Billingsley calls {prf:ref}`cor-scheffe-lemma` Scheffé's theorem
+(Theorem 16.12 of {cite}`Billingsley1995`).
+
+Scheffé proved the corollary in 1947 for probability densities on Euclidean spaces (pp. 435–437 of {cite}`Scheffe1947`). His proof applies the
+dominated convergence theorem to the functions $(f-f_n)^+$, which are at most $f$. In a footnote he quotes a remark of A. P. Morse, that
+the theorem should at least be an easy corollary of more general results known in measure theory.
 
 % formalisation-note
 

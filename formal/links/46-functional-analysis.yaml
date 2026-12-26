@@ -5892,10 +5892,10 @@ thm:minkowski-inequality-integrals:
 
 prop:comparison-of-exponents:
   - decl: [MeasureTheory.eLpNorm_le_eLpNorm_mul_rpow_measure_univ,
-      MeasureTheory.MemLp.mono_exponent]
+      MeasureTheory.MemLp.mono_exponent, MeasureTheory.eNorm_le_eLpNorm_count]
     match: partial
     note: >-
-      These are (1).
+      The first two are (1). The third is (3) for counting measure and q = ∞.
     checked: 2026-12-26
 
 thm:completeness-lebesgue-spaces:

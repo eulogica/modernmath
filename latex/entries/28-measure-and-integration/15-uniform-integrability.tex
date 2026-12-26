@@ -246,6 +246,7 @@ converge to the norm of the limit converges in $L^p(\mu)$. There is a similar st
 
 \begin{corollary}[Scheffé's lemma]\label{cor:scheffe-lemma}
 \uses{def:lebesgue-integral, def:almost-everywhere}
+\origin{\cite[Theorem, pp.~435--436]{Scheffe1947} (for probability densities on Euclidean spaces)}
 \source{\cite[Theorem~16.12]{Billingsley1995}}
 Let $f$ and $f_1,f_2,\dots$ be measurable functions $X\to[0,\infty)$ with $f_n\to f$ almost everywhere, $\int f\,d\mu<\infty$, and
 $\int f_n\,d\mu\to\int f\,d\mu$. Then $\int|f_n-f|\,d\mu\to0$, and
@@ -277,8 +278,12 @@ The definition for arbitrary measures in the text is the one of Fremlin \cite[24
 Proposition~\ref{prop:stability-of-uniform-integrability} and further equivalent conditions. The formulation of
 Theorem~\ref{thm:vitali-convergence} for all exponents $p>0$ is the one of Kallenberg for random variables
 \cite[Theorem~5.12]{Kallenberg2021}. For finite measures much of this is in exercises of the book of Cohn
-\cite[Exercises~4.2.12--4.2.16]{Cohn2013}. Billingsley proves Corollary~\ref{cor:scheffe-lemma} from the dominated convergence theorem,
-applied to $(f-f_n)^+$, and calls it Scheffé's theorem \cite[Theorem~16.12]{Billingsley1995}.
+\cite[Exercises~4.2.12--4.2.16]{Cohn2013}. Billingsley calls Corollary~\ref{cor:scheffe-lemma} Scheffé's theorem
+\cite[Theorem~16.12]{Billingsley1995}.
+
+Scheffé proved the corollary in 1947 for probability densities on Euclidean spaces \cite[pp.~435--437]{Scheffe1947}. His proof applies the
+dominated convergence theorem to the functions $(f-f_n)^+$, which are at most $f$. In a footnote he quotes a remark of A. P. Morse, that
+the theorem should at least be an easy corollary of more general results known in measure theory.
 
 % formalisation-note
 

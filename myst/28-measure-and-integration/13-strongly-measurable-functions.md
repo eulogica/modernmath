@@ -148,8 +148,8 @@ Let $X$ and $Y$ be measurable spaces, and let $E$ and $F$ be metric spaces.
    quasi-measure-preserving.
 :::
 
-So sums and products of strongly measurable functions with values in $\mathbb{R}$ or in a normed space are strongly measurable, and so is
-$x\mapsto d(f(x),g(x))$ for strongly measurable functions $f,g\colon X\to E$.
+So sums of strongly measurable functions with values in a normed space, and their products with strongly measurable scalar functions, are
+strongly measurable, and so is $x\mapsto d(f(x),g(x))$ for strongly measurable functions $f,g\colon X\to E$.
 
 :::{prf:proof}
 (1) The function $f$ is measurable by {prf:ref}`lem-limits-of-measurable-maps`. Its range is contained in the closure of
