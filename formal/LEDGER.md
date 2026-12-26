@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12684 | 2451 | 0 | 15135 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12685 | 2452 | 0 | 15137 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -6793,6 +6793,7 @@ group.
 | `MvPolynomial.eq_zero_of_eval_zero_at_prod_finset` | Mathlib | theorem | `Mathlib/Combinatorics/Nullstellensatz.lean`, line 62 | `lem:polynomial-vanishing-grid` | Mathlib |  |
 | `MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton` | Mathlib | theorem | `Mathlib/RingTheory/Nullstellensatz.lean`, line 165 | `cor:maximal-ideals-polynomial-rings`, `cor:nullstellensatz-correspondence` | Mathlib |  |
 | `MvPolynomial.isNoetherianRing` | Mathlib | instance | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 932 | `thm:hilbert-basis` | Mathlib |  |
+| `MvPolynomial.ringHom_ext` | Mathlib | theorem | `Mathlib/Algebra/MvPolynomial/Basic.lean`, line 391 | `lem:weierstrass-generic-transfer` | Mathlib |  |
 | `MvPolynomial.vanishingIdeal` | Mathlib | def | `Mathlib/RingTheory/Nullstellensatz.lean`, line 62 | `def:algebraic-set` | Mathlib |  |
 | `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical` | Mathlib | theorem | `Mathlib/RingTheory/Nullstellensatz.lean`, line 172 | `cor:nullstellensatz-correspondence`, `thm:nullstellensatz` | Mathlib |  |
 | `MvPolynomial.zeroLocus` | Mathlib | def | `Mathlib/RingTheory/Nullstellensatz.lean`, line 40 | `def:algebraic-set` | Mathlib |  |
@@ -10629,7 +10630,7 @@ group.
 | `WeierstrassCurve.Affine.CoordinateRing.mk_ψ` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean`, line 438 | `def:division-polynomials`, `thm:division-polynomials-relations` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.norm_smul_basis` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 406 | `def:weierstrass-coordinate-ring` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.quotientXYIdealEquiv` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 258 | `lem:weierstrass-point-ideals` | Mathlib |  |
-| `WeierstrassCurve.Affine.CoordinateRing.smul_basis_eq_zero` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 155 | `prop:weierstrass-coordinate-ring` | Mathlib |  |
+| `WeierstrassCurve.Affine.CoordinateRing.smul_basis_eq_zero` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 155 | `lem:weierstrass-generic-transfer`, `prop:weierstrass-coordinate-ring` | Mathlib |  |
 | `WeierstrassCurve.Affine.Equation` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean`, line 149 | `def:weierstrass-points` | Mathlib |  |
 | `WeierstrassCurve.Affine.Nonsingular` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean`, line 211 | `def:weierstrass-points` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.add` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 658 | `def:weierstrass-addition` | Mathlib |  |
@@ -15142,6 +15143,7 @@ group.
 | `WeierstrassCurve.Affine.CoordinateRing.conj_conj` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 165 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.conj_mk_C` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 160 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.conj_mk_Y` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 155 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
+| `WeierstrassCurve.Affine.CoordinateRing.equation_X_root` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Eval.lean`, line 163 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.equation_X_root_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean`, line 129 | `prop:weierstrass-transformation` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.exists_variableChange_of_equation` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean`, line 176 | `prop:weierstrass-change-projective` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.ker_evalAlgHom_eq_XYIdeal` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/XYIdealMaximal.lean`, line 142 | `lem:weierstrass-point-ideals` | Tau Ceti |  |

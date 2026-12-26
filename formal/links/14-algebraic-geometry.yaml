@@ -819,19 +819,32 @@ def:weierstrass-generic-point:
       Mathlib at this commit.
     checked: 2026-12-26
 lem:weierstrass-generic-transfer:
+  - decl: [MvPolynomial.ringHom_ext,
+      WeierstrassCurve.Affine.CoordinateRing.smul_basis_eq_zero]
+    match: partial
+    note: >-
+      The uniqueness in (1): two homomorphisms from a polynomial ring are equal if they
+      agree on the constants and on the indeterminates. And (2): the second declaration
+      with q = 0 says that the map from R[x] to the coordinate ring is injective, over
+      every commutative ring R. For the general equation over ℤ[a₁, a₂, a₃, a₄, a₆],
+      whose coordinate ring is isomorphic to 𝒜, this is the algebraic independence. So a
+      polynomial with integral coefficients whose value in 𝒦 is 0 is the polynomial 0,
+      and the second sentence of (2) follows.
+    checked: 2026-12-26
   - decl: [WeierstrassCurve.Universal.ringEval,
       WeierstrassCurve.Universal.ringEval_comp_eq_specialize,
       WeierstrassCurve.specialize_X, WeierstrassCurve.Universal.ringEval_of_X,
-      WeierstrassCurve.Universal.ringEval_root, WeierstrassCurve.Universal.map_ringEval]
+      WeierstrassCurve.Universal.ringEval_root, WeierstrassCurve.Universal.map_ringEval,
+      WeierstrassCurve.Affine.CoordinateRing.equation_X_root]
     source: tauceti
     match: partial
     note: >-
-      (1), up to the isomorphism of Universal.Ring with 𝒜: a point (x, y) on a
-      Weierstrass equation over a commutative ring S gives a homomorphism from
-      Universal.Ring to S with the given values. For S = R[x, y]/(W_E) and the classes
-      of x and y this is the homomorphism of the page. That it is the only one is said
-      there only in a comment, and (2) was not found. The lemma was not found in Mathlib
-      at this commit.
+      The homomorphism in (1), up to the isomorphism of Universal.Ring with 𝒜: a point
+      (x, y) on a Weierstrass equation over a commutative ring S gives a homomorphism
+      from Universal.Ring to S with the given values. For S = R[x, y]/(W_E) and the
+      classes of x and y, which satisfy the equation by the last declaration, this is
+      the homomorphism of the page. With the link to Mathlib this gives the whole
+      statement.
     checked: 2026-12-26
 lem:generic-point-multiples:
   - decl: [WeierstrassCurve.Universal.Affine.zsmul_point_ne_zero,

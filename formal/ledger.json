@@ -88508,6 +88508,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MvPolynomial.ringHom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/MvPolynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "lem:weierstrass-generic-transfer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MvPolynomial.vanishingIdeal",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Nullstellensatz.lean",
@@ -138696,6 +138709,7 @@
   "kind": "lemma",
   "line": 155,
   "labels": [
+   "lem:weierstrass-generic-transfer",
    "prop:weierstrass-coordinate-ring"
   ],
   "sha256": null,
@@ -197641,6 +197655,19 @@
   "line": 155,
   "labels": [
    "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.equation_X_root",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Eval.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "lem:weierstrass-generic-transfer"
   ],
   "sha256": null,
   "group": 2,

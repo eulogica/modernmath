@@ -409,13 +409,13 @@ with the Smith normal form of a matrix (Lemma 16, p. 6:14 of {cite}`AngdinataXu2
 Tate states the isomorphisms (1), (2), and (3) of {prf:ref}`thm-singular-cubic-group` (Section 2,
 p. 182 of {cite}`Tate1974`). For a cusp he assumes only that the singular point belongs to $E(K)$.
 The theorem requires also that $\alpha\in K$, because otherwise the map does not take its values
-in $K$, as in the example before the theorem. Milne treats the equations $y^2=x^3$ and
-$y^2=x^3+cx^2$ over a perfect field of characteristic different from $2$ (Chapter II, Section 3,
-pp. 56–58 of {cite}`Milne2006`). Diamond and Shurman state (1) and (2) for the points over an
-algebraic closure, and they refer to a book of Silverman for the proof (Section 8.1, p. 314 of
-{cite}`DiamondShurman2005`). The parametrisation of the curve with a cusp in the proof of
-{prf:ref}`thm-singular-cubic-group` is the one that Milne uses (Chapter II, Section 3, p. 57 of
-{cite}`Milne2006`).
+in $K$: in the example before the theorem the image of the point $(t,0)$ is $1/\alpha$. Milne
+treats the equations $y^2=x^3$ and $y^2=x^3+cx^2$ over a perfect field of characteristic different
+from $2$ (Chapter II, Section 3, pp. 56–58 of {cite}`Milne2006`). Diamond and Shurman state (1)
+and (2) for the points over an algebraic closure, and they refer to a book of Silverman for the
+proof (Section 8.1, p. 314 of {cite}`DiamondShurman2005`). The parametrisation of the curve with a
+cusp in the proof of {prf:ref}`thm-singular-cubic-group` is the one that Milne uses (Chapter II,
+Section 3, p. 57 of {cite}`Milne2006`).
 
 % formalisation-note
 

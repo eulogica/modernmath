@@ -54316,6 +54316,14 @@
    "start": 930,
    "kind": "instance"
   },
+  "MvPolynomial.ringHom_ext": {
+   "file": "Mathlib/Algebra/MvPolynomial/Basic.lean",
+   "module": "Mathlib.Algebra.MvPolynomial.Basic",
+   "line": 391,
+   "end": 401,
+   "start": 391,
+   "kind": "theorem"
+  },
   "MvPolynomial.vanishingIdeal": {
    "file": "Mathlib/RingTheory/Nullstellensatz.lean",
    "module": "Mathlib.RingTheory.Nullstellensatz",

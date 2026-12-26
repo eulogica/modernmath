@@ -18630,6 +18630,14 @@
    "start": 153,
    "kind": "lemma"
   },
+  "WeierstrassCurve.Affine.CoordinateRing.equation_X_root": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Eval.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval",
+   "line": 163,
+   "end": 166,
+   "start": 161,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.Affine.CoordinateRing.equation_X_root_iff": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange",
