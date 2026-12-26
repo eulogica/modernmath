@@ -190,3 +190,22 @@ convex sets in 1940 \cite{KreinSmulian1940}. Dieudonn\'e gave it for subspaces i
 the theorem after all four authors.
 
 The page follows the books of Brezis \cite{Brezis2011} and Davidson \cite{Davidson2025}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+\texttt{Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean} (by Kalle Kyt\"ol\"a and
+Moritz Doll); \texttt{Mathlib/Analysis/Normed/Module/WeakDual.lean} (by Kalle Kyt\"ol\"a,
+Yury Kudryashov, and Micha\l{} \'Swi\k{e}tek); and \texttt{WeakDual.lean} (by Moritz Doll)
+and \texttt{WeakSpace.lean} (by Jireh Loreaux) of the directory
+\texttt{Mathlib/Analysis/LocallyConvex}. The other links point to Tau Ceti, to the files
+\texttt{Bounded.lean}, \texttt{FiniteDimensional.lean}, and \texttt{Sphere.lean} of the
+directory \texttt{TauCeti/Analysis/Normed/Module/WeakSpace};
+\texttt{TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean};
+\texttt{TauCeti/Topology/Algebra/Module/WeakSpace/Basic.lean};
+\texttt{TauCeti/Analysis/LocallyConvex/Mazur.lean}; \texttt{Basic.lean} and
+\texttt{Annihilator.lean} of the directory \texttt{TauCeti/Analysis/LocallyConvex/WeakDual};
+and \texttt{Goldstine.lean}, \texttt{KreinSmulian.lean}, and \texttt{Quotient.lean} of the
+directory \texttt{TauCeti/Analysis/Normed/Module/Dual}. In both libraries the weak topology
+of $X$ is the topology of a second type, \texttt{WeakSpace}, with the same elements, and the
+weak* topology of the dual is that of the type \texttt{WeakDual}.

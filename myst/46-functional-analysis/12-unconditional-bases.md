@@ -180,3 +180,18 @@ this answered a question of Karlin (Theorem 1.4 and Section 1 of
 The text follows Chapters 2, 3, and 6 of the book of Albiac and Kalton {cite:p}`AlbiacKalton2006`
 and, for {prf:ref}`thm-james-bases` and the James space, also Megginson's book
 {cite:p}`Megginson1998`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Analysis/Normed/Group/InfiniteSum.lean` (by Sébastien Gouëzel, Heather Macbeth,
+Johannes Hölzl, and Yury Kudryashov), and `Mathlib/Analysis/Normed/Module/Bases.lean` (by
+Michał Świętek). The other links point to Tau Ceti, to the files
+`WeaklyUnconditionallyCauchy.lean`, `BoundedCoefficients.lean`, and `OrliczPettis.lean` of
+the directory `TauCeti/Analysis/Normed/Module`; `LinearCombination.lean`, `Basis.lean`, and
+`Reflexive.lean` of the directory `TauCeti/Topology/ContinuousMap/ZeroAtInfty`;
+`Unconditional.lean` and `Reflexive.lean` of the directory
+`TauCeti/Analysis/Normed/Module/Bases`; `Basis.lean` and `Reflexive.lean` of the directory
+`TauCeti/Analysis/Normed/Lp`; and `TauCeti/Analysis/Normed/Module/Bases/Dual/Basic.lean`.
+{prf:ref}`thm-james-unconditional`, {prf:ref}`ex-james-space`, and
+{prf:ref}`prop-no-unconditional-basis` were not found in either library.

@@ -118,3 +118,14 @@ and conjectured that a Banach space is reflexive if for some $n$ its subspaces a
 close to the $n$-dimensional $\ell^1$ space {cite:p}`James1964NonSquare`. The spaces that have
 an equivalent norm with a uniformly non-square unit ball turned out to be the superreflexive
 ones; see {prf:ref}`thm-enflo-renorming`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Analysis/Convex/Uniform.lean` (by Yaël Dillies), and `Convex.lean` and `Basic.lean`
+(by Zhouhang Zhou, Sébastien Gouëzel, and Frédéric Dupuis) and `OfNorm.lean` (by Heather
+Macbeth) of the directory `Mathlib/Analysis/InnerProductSpace`. The other links point to Tau
+Ceti, to the files `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean` and
+`TauCeti/Analysis/Convex/Uniform/Basic.lean`. {prf:ref}`prop-uniformly-convex-kadec` and the
+results on uniformly smooth and uniformly non-square spaces were not found in either
+library.

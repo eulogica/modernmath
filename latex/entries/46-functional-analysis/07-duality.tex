@@ -190,3 +190,24 @@ The text follows the books of Davidson \cite{Davidson2025} and Brezis \cite{Brez
 also the book of Albiac and Kalton \cite{AlbiacKalton2006}. Brezis proves the statements on the duals of
 $L^p$ for $\sigma$-finite measures, while Davidson states the case $p>1$ for arbitrary measures. The closed range
 theorem is proved by Brezis for closed densely defined operators, which need not be bounded.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+\texttt{Mathlib/MeasureTheory/Measure/Regular.lean} (by S\'ebastien Gou\"ezel, Floris van
+Doorn, and Yury Kudryashov), and
+\texttt{Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean} (by Anatole
+Dedecker and Yury Kudryashov). The other links point to Tau Ceti, to the files
+\texttt{TauCeti/Analysis/Normed/Lp/Dual.lean};
+\texttt{TauCeti/Topology/ContinuousMap/ZeroAtInfty/Dual.lean};
+\texttt{TauCeti/MeasureTheory/Function/Lp/Dual.lean};
+\texttt{TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean};
+\texttt{TauCeti/MeasureTheory/VectorMeasure/RegularSubmodule.lean};
+\texttt{Functoriality.lean} and \texttt{Adjoint.lean} of the directory
+\texttt{TauCeti/Analysis/Normed/Module/Dual};
+\texttt{TauCeti/Analysis/LocallyConvex/Transpose.lean}; and
+\texttt{TauCeti/Analysis/Normed/Module/Annihilator.lean}. Mathlib has the adjoint of an
+operator between Banach spaces as the precomposition with the operator,
+\texttt{ContinuousLinearMap.precomp}. The name \texttt{ContinuousLinearMap.adjoint} is that
+of the adjoint on Hilbert spaces. The dual of the space of the convergent sequences and the
+dual of $C_0(X)$ for a space $X$ that is not compact were not found in either library.

@@ -140,3 +140,23 @@ separability the books of Brezis {cite:p}`Brezis2011` and of Albiac and Kalton. 
 the facts on $L^p$ spaces for $\sigma$-finite measures and notes that this assumption is not
 essential. The notation for the products of copies of the scalars indexed by a set is that of
 Namioka and Phelps {cite:p}`NamiokaPhelps1975`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Analysis/Normed/Lp/lpSpace.lean` (by Heather Macbeth and Jireh Loreaux);
+`Basic.lean` and `Complete.lean` (by Rémy Degenne and Sébastien Gouëzel) of the directory
+`Mathlib/MeasureTheory/Function/LpSpace`; `Defs.lean` (by Rémy Degenne and Sébastien
+Gouëzel), `CompareExp.lean` (by Rémy Degenne and Eric Wieser), and `TriangleInequality.lean`
+(by Rémy Degenne) of the directory `Mathlib/MeasureTheory/Function/LpSeminorm`;
+`Compact.lean` (by Kim Morrison), `ZeroAtInfty.lean` and `Ideals.lean` (by Jireh Loreaux),
+and `SecondCountableSpace.lean` (by Yury Kudryashov) of the directory
+`Mathlib/Topology/ContinuousMap`; `Mathlib/Topology/UniformSpace/CompactConvergence.lean`
+(by Oliver Nash and Yury Kudryashov); `Mathlib/Topology/TietzeExtension.lean` (by Yury
+Kudryashov); and `Mathlib/MeasureTheory/Measure/SeparableMeasure.lean` (by Etienne Marion).
+The other links point to Tau Ceti, to the files `Basic.lean` and `C0Ideal.lean` of the
+directory `TauCeti/Analysis/Normed/Lp`, and `CompactlySupported.lean` and `Discrete.lean` of
+the directory `TauCeti/Topology/ContinuousMap/ZeroAtInfty`. The space of the convergent
+sequences, the isometry of {prf:ref}`ex-quotient-continuous-functions`, the parts of
+{prf:ref}`prop-separability-classical` on $L^\infty$ and on compact spaces with a separable
+space $C(K)$, and {prf:ref}`thm-ck-classification` were not found in either library.

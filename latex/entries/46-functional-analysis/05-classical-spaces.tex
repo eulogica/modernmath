@@ -147,3 +147,27 @@ The definitions follow the book of Davidson \cite{Davidson2025}, and the results
 Brezis \cite{Brezis2011} and of Albiac and Kalton. Brezis proves the facts on $L^p$ spaces for
 $\sigma$-finite measures and notes that this assumption is not essential. The notation for the products of copies of the
 scalars indexed by a set is that of Namioka and Phelps \cite{NamiokaPhelps1975}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+\texttt{Mathlib/Analysis/Normed/Lp/lpSpace.lean} (by Heather Macbeth and Jireh Loreaux);
+\texttt{Basic.lean} and \texttt{Complete.lean} (by R\'emy Degenne and S\'ebastien Gou\"ezel)
+of the directory \texttt{Mathlib/MeasureTheory/Function/LpSpace}; \texttt{Defs.lean} (by
+R\'emy Degenne and S\'ebastien Gou\"ezel), \texttt{CompareExp.lean} (by R\'emy Degenne and
+Eric Wieser), and \texttt{TriangleInequality.lean} (by R\'emy Degenne) of the directory
+\texttt{Mathlib/MeasureTheory/Function/LpSeminorm}; \texttt{Compact.lean} (by Kim Morrison),
+\texttt{ZeroAtInfty.lean} and \texttt{Ideals.lean} (by Jireh Loreaux), and
+\texttt{SecondCountableSpace.lean} (by Yury Kudryashov) of the directory
+\texttt{Mathlib/Topology/ContinuousMap};
+\texttt{Mathlib/Topology/UniformSpace/CompactConvergence.lean} (by Oliver Nash and Yury
+Kudryashov); \texttt{Mathlib/Topology/TietzeExtension.lean} (by Yury Kudryashov); and
+\texttt{Mathlib/MeasureTheory/Measure/SeparableMeasure.lean} (by Etienne Marion). The other
+links point to Tau Ceti, to the files \texttt{Basic.lean} and \texttt{C0Ideal.lean} of the
+directory \texttt{TauCeti/Analysis/Normed/Lp}, and \texttt{CompactlySupported.lean} and
+\texttt{Discrete.lean} of the directory \texttt{TauCeti/Topology/ContinuousMap/ZeroAtInfty}.
+The space of the convergent sequences, the isometry of
+Example~\ref{ex:quotient-continuous-functions}, the parts of
+Proposition~\ref{prop:separability-classical} on $L^\infty$ and on compact spaces with a
+separable space $C(K)$, and Theorem~\ref{thm:ck-classification} were not found in either
+library.
