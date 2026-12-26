@@ -6107,9 +6107,10 @@ prop:unitisation-completely-positive:
       CompletelyPositiveMap.unitalExtension_apply_inr,
       CompletelyPositiveMap.unitalExtension_unique]
     source: tauceti
-    match: general
+    match: partial
     note: >-
-      A unit is adjoined to A also when A has a unit.
+      The extension, also for an algebra A that has a unit. The uniqueness is
+      stated among the completely positive maps.
     checked: 2026-12-26
 
 def:completely-bounded:
@@ -6153,9 +6154,10 @@ thm:cb-commutative-range:
       ContinuousLinearMap.cbNorm_toLinearMap_of_comm,
       ContinuousLinearMap.cbNorm_toLinearMap]
     source: tauceti
-    match: same
+    match: partial
     note: >-
-      The equation for the numbers ‖u_n‖ follows from the one for ‖u‖_cb.
+      The claims on ‖u‖_cb. The equation for the single numbers ‖u_n‖ is not
+      among them.
     checked: 2026-12-26
 
 ex:maps-from-scalars:
@@ -6317,7 +6319,8 @@ def:matrix-projections:
     checked: 2026-12-26
 
 prop:matrix-projections-sum:
-  - decl: [Matrix.IsMurrayVonNeumannEquivalent.symm,
+  - decl: [Matrix.IsMurrayVonNeumannEquivalent.refl,
+      Matrix.IsMurrayVonNeumannEquivalent.symm,
       Matrix.IsMurrayVonNeumannEquivalent.trans,
       IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero,
       Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm,
