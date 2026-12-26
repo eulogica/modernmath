@@ -1,5 +1,6 @@
 """Tests of the dependency graph of the areas on /latex/graph.html (area_overview.py): which
-arrows it draws, that no area is lost, and that each box opens the graph of its area.
+arrows it draws, that no area is lost, that each box opens the graph of its area, and that the
+table under it has every link, drawn or not.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
@@ -8,6 +9,9 @@ import sys
 import unittest
 from collections import Counter
 from pathlib import Path
+from unittest import mock
+
+from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
@@ -56,6 +60,43 @@ class ArrowsTest(unittest.TestCase):
         self.assertEqual(area_overview.arrows(Counter()), set())
 
 
+def rows(markup):
+    """The rows of the table: the texts of the cells and the addresses of the links."""
+    table = BeautifulSoup(markup, "html.parser").select_one(".area-links table")
+    return [([c.get_text() for c in tr.select("th, td")], [a["href"] for a in tr.select("a")])
+            for tr in table.select("tbody tr")]
+
+
+class TableTest(unittest.TestCase):
+    def table(self, uses):
+        return rows(area_overview.dependency_table(uses, area_overview.arrows(uses)))
+
+    def test_a_link_without_an_arrow_is_in_the_table(self):
+        # The third link closes a cycle of the areas, and each of its ends has a stronger one.
+        uses = Counter({(ORDER, LOGIC): 30, (LOGIC, SETS): 30, (SETS, ORDER): 1})
+        self.assertNotIn((SETS, ORDER), area_overview.arrows(uses))
+        logic, sets, order = (layout.PART_TITLE[part] for part in (LOGIC, SETS, ORDER))
+        self.assertEqual([cells for cells, _ in self.table(uses)],
+                         [[logic, sets, "30", "Yes"], [sets, order, "1", "No"], [order, logic, "30", "Yes"]])
+
+    def test_the_least_number_of_uses_and_both_directions(self):
+        uses = Counter({(LOGIC, SETS): 1234, (SETS, LOGIC): 24, (ORDER, LOGIC): 25, (ORDER, SETS): 26})
+        self.assertEqual([cells[2:] for cells, _ in self.table(uses)],
+                         [["1,234", "Yes"], ["24", "No"], ["25", "Yes"], ["26", "Yes"]])
+
+    def test_the_areas_link_to_their_graphs(self):
+        (_, links), = self.table(Counter({(LOGIC, SETS): 1}))
+        self.assertEqual(links, [f"../depgraph/{depgraph.slug(part)}/" for part in (LOGIC, SETS)])
+
+    def test_without_links_the_table_is_empty(self):
+        self.assertEqual(self.table(Counter()), [])
+
+    def test_titles_are_escaped(self):
+        with mock.patch.dict(layout.PART_TITLE, {LOGIC: "Sets & <b>logic</b>"}):
+            (cells, _), = self.table(Counter({(LOGIC, SETS): 1}))
+        self.assertEqual(cells[0], "Sets & <b>logic</b>")
+
+
 class DotTest(unittest.TestCase):
     def test_boxes_and_arrows(self):
         dot = area_overview.dot(source({**{s["label"]: s["file"] for s in SMALL["statements"]},
@@ -102,6 +143,34 @@ class EncyclopaediaTest(unittest.TestCase):
         turned = {**self.src, "statements": self.src["statements"][::-1],
                   "deps": dict(reversed(self.src["deps"].items()))}
         self.assertEqual(area_overview.dot(turned), self.dot)
+        self.assertEqual(area_overview.page(turned, ""), area_overview.page(self.src, ""))
+
+    def test_the_table_has_every_link_and_says_which_are_drawn(self):
+        uses = area_overview.uses_across(self.src)
+        table = rows(area_overview.page(self.src, ""))
+        part_at = {url: part for part, url in self.boxes.items()}
+        pairs = [tuple(part_at[url] for url in links) for _, links in table]
+        self.assertEqual(pairs, sorted(uses))
+        self.assertEqual([cells[2] for cells, _ in table], [f"{uses[pair]:,}" for pair in pairs])
+        self.assertEqual({pair for pair, (cells, _) in zip(pairs, table) if cells[3] == "Yes"}, set(self.drawn))
+
+    def test_the_page_says_that_links_are_missing_and_leads_to_the_table_and_back(self):
+        page = BeautifulSoup(area_overview.page(self.src, "<svg></svg>"), "html.parser")
+        shown = f"{len(self.drawn):,} of the {len(area_overview.uses_across(self.src)):,} links"
+        warning, = [p for p in page.select("p") if shown in p.get_text()]
+        self.assertEqual(warning.a["href"], "#area-dependencies")
+        self.assertEqual(warning.find_next_sibling()["id"], "area-graph")   # the next stop of the Tab key
+        for a in page.select('a[href^="#"]'):
+            self.assertEqual(len(page.select(a["href"])), 1, a)
+        self.assertIsNotNone(page.select_one('#area-dependencies ~ p a[href="#area-graph"]'))
+
+    def test_the_graph_and_the_table_scroll_from_the_keyboard_and_have_names(self):
+        page = BeautifulSoup(area_overview.page(self.src, "<svg></svg>"), "html.parser")
+        graph, table = page.select('[role="region"][tabindex="0"]')
+        self.assertTrue(graph["aria-label"] and graph.svg)
+        self.assertEqual(table["aria-labelledby"], table.caption["id"])
+        self.assertEqual(len(table.select('thead th[scope="col"]')), 4)
+        self.assertEqual(len(table.select('tbody th[scope="row"]')), len(table.select("tbody tr")))
 
 
 if __name__ == "__main__":

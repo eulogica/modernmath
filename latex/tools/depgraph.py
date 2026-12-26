@@ -30,7 +30,10 @@ and area_embed_url from here) for myst/tools/site_map.py and latex/tools/postpro
 
 The graph keeps its view in the address (#entry=<source file of a page> or
 #s=<label>), so that pages and statements can link to their place in the graph;
-with ?embed it shows only the graph and its bar, as in these dropdowns.
+with ?embed it shows only the graph and its bar, as in these dropdowns. The graph of a page is
+then a simplified proof tree: the statements of the page and what they rest on, with the other
+pages of the area that it uses in one box, which opens into them, and without the pages that use
+it. A page without results shows its definitions there and in the full graph.
 """
 import html
 import json

@@ -1,5 +1,5 @@
 ---
-description: "Approximations and expansions: approximation of continuous functions by polynomials, interpolation, best approximation, and estimates of the error."
+description: "Approximations and expansions: approximation of continuous functions by polynomials, interpolation, best approximation, estimates of the error, peak functions, and the trapezoidal rule."
 ---
 
 (sec-about-approximations-and-expansions)=
@@ -13,7 +13,10 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 [tree of ModernMath](https://modernmath.com/msc/41-XX/) shows the area with its
 sub-areas and subjects.
 *41Axx Approximations and expansions* treats [Bernstein polynomials, interpolation, the best
-approximation by polynomials, and its error](#sec-approximation-by-polynomials).
+approximation by polynomials, and its error](#sec-approximation-by-polynomials); [integrals of a
+function against peak functions](#sec-peak-functions), which approximate its value at a point; and
+[the trapezoidal rule](#sec-trapezoidal-rule), which approximates an integral over an interval by a
+finite sum.
 
 That polynomials are dense in the space of the continuous functions on a compact interval is a
 special case of the [Stone–Weierstrass theorem](#sec-stone-weierstrass) of general topology. On
@@ -34,10 +37,11 @@ compact interval is the maximum of the absolute value of their difference.
 
 Chebyshev studied the best approximation by polynomials in 1859, Weierstrass proved in 1885 that
 the error tends to zero, and in 1911 Jackson estimated it for periodic functions (p. 71 of
-{cite}`Kohlenbach1993`), (pp. 151–152 of {cite}`Deutsch2001`). The history of the page gives the
-details.
+{cite}`Kohlenbach1993`), (pp. 151–152 of {cite}`Deutsch2001`). The history of the page on
+polynomials gives the details.
 
-The page follows the book of Powell {cite:p}`Powell1981`.
+The page on polynomials follows the book of Powell {cite:p}`Powell1981`, and the page on the
+trapezoidal rule follows the book of Atkinson {cite:p}`Atkinson1989`.
 
 % formalisation-note
 

@@ -88,7 +88,8 @@ it opens on:
   with the title of its class in MSC2020 and a link to the page of the class. No word says
   which is primary and nothing separates them.
 * **The graph** is the dependency graph of the page's area, opened at the page, with no
-  caption.
+  caption. It shows the results of the page and what they rest on: the other pages of the
+  area share one box, which opens into them, and each other area has a box.
   The line under it links to the page in the full graph of its area and in the atlas.
   There is no link to the tree of ModernMath.
 * **The tag** is the name by which to cite the page: it leads there for ever, even if the page

@@ -127,3 +127,15 @@ prop:beta-positive-integer:
   - decl: Complex.betaIntegral_eval_nat_add_one_right
     match: same
     checked: 2026-12-25
+
+# 01-gamma-function, exponentials of powers
+
+prop:integrals-of-exponentials-of-powers:
+  - decl: [integral_rpow_mul_exp_neg_mul_rpow, integral_exp_neg_mul_rpow,
+      Complex.integral_rpow_mul_exp_neg_mul_rpow,
+      Complex.integral_exp_neg_mul_rpow]
+    match: partial
+    note: >-
+      The first two are (1), and the last two are (2) for an exponent p with p ≥
+      1.
+    checked: 2026-12-26
