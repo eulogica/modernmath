@@ -49,9 +49,8 @@ The space $G$ has a countable base, and so it is $\sigma$-compact. A left Haar m
 {prf:ref}`thm-existence-of-haar-measure`. It is finite on the compact sets and hence $\sigma$-finite, and it is positive on the
 nonempty open sets by {prf:ref}`prop-haar-measure-properties`(1). If $\mu$ is a measure as in the statement, then it is a
 multiple of this Haar measure by {prf:ref}`thm-uniqueness-of-haar-measure`(1), and the factor is not $0$ because $\mu(G)>0$. The map
-$x\mapsto x^{-1}$ gives the
-statement for right invariant measures. {prf:ref}`ex-haar-measures`(3) is a group for which the two are distinct, and for abelian and
-compact groups they coincide by {prf:ref}`prop-haar-measure-compact-abelian`(1).
+$x\mapsto x^{-1}$ gives the statement for right invariant measures. {prf:ref}`ex-haar-measures`(3) is a group for which the two are
+distinct, and for abelian and compact groups they coincide by {prf:ref}`prop-haar-measure-compact-abelian`(1).
 
 It remains to show that a left Haar measure $\mu$ and a right Haar measure $\varrho$ have the same null sets. Let $A$ be a Borel set.
 By Tonelli's theorem
@@ -61,8 +60,7 @@ $$
 $$
 
 The left-hand side is $\varrho(A)\mu(G)$ and the right-hand side is $\mu(A)\varrho(G)$, where $0\cdot\infty=0$. Since $\mu(G)$ and
-$\varrho(G)$
-are positive, $\varrho(A)=0$ if and only if $\mu(A)=0$.
+$\varrho(G)$ are positive, $\varrho(A)=0$ if and only if $\mu(A)=0$.
 :::
 
 :::{prf:proposition}

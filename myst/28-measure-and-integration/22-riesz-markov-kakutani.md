@@ -239,9 +239,9 @@ continuous functions that vanish at infinity, in which $C_c(X)$ is dense, and th
 F. Riesz proved in 1909 that every bounded linear functional on the continuous functions on an interval is a Stieltjes integral
 {cite:p}`Riesz1909Operations`. In a paper of 1914 he recalls that he had only sketched the proof in 1909, that he had given it in detail in
 1911, and that Helly had published another proof in 1912; and he gives a more elementary proof, in which the functional is first extended
-to the bounded limits of increasing sequences of continuous functions (pp. 9–13 of {cite}`Riesz1914`). Radon extended the theorem in 1913 to
-closed bounded sets in Euclidean space {cite:p}`Radon1913`, Markoff studied positive functionals on normal spaces in 1938 {cite:p}`Markoff1938`,
-and Kakutani gave the theorem for compact Hausdorff spaces in 1941 {cite:p}`Kakutani1941M`.
+to the bounded limits of increasing sequences of continuous functions (pp. 9–13 of {cite}`Riesz1914`). Markoff studied positive functionals
+on normal spaces in 1938 {cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941 {cite:p}`Kakutani1941M`. More on
+the history of the theorem is on [](#sec-duality).
 
 The text follows Cohn (Sections 7.2 and 9.2 of {cite}`Cohn2013`). There the measure in the representation theorem is defined by its values at
 the open sets, and the construction from a content is a part of the proof of the existence of Haar measure; here, as in Mathlib, both are

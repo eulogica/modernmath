@@ -169,7 +169,7 @@ measure*, which is finite if and only if $G$ is compact.
 A compact group has a
 unique integral that is both left and right invariant and whose measure $m$
 satisfies $m(G)=1$; then $m(U)>0$ for every non-empty open set $U$.
-Haar measures are the subject of the page [Haar measure](#sec-haar-measure). For the existence in the case of abelian groups see also
+Haar measures are the subject of [](#sec-haar-measure). For the existence in the case of abelian groups see also
 {prf:ref}`thm-haar-integral-abelian`, and for locally compact Polish groups see also {prf:ref}`thm-haar`.
 :::
 
