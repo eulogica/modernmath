@@ -98,7 +98,11 @@ treats [the Bochner integral](#sec-bochner-integral),
 [weak derivatives with respect to the time](#sec-weak-time-derivatives), and
 [the Aubin–Lions lemma](#sec-aubin-lions).
 *46Fxx Distributions, generalized functions, distribution spaces* treats
-[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
+[the spaces of test functions](#sec-test-functions), [distributions](#sec-distributions) and
+[their supports](#sec-supports-of-distributions),
+[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions),
+[the regularisation of distributions, their tensor products, and the Schwartz kernel theorem](#sec-schwartz-kernel-theorem),
+and [the structure of tempered distributions](#sec-structure-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
@@ -156,7 +160,12 @@ pages then treat [compact operators](#sec-compact-operators),
 [symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
-[positive linear maps and their norms](#sec-positive-linear-maps), [tensor products](#sec-tensor-products),
+[positive linear maps and their norms](#sec-positive-linear-maps),
+[the dilations and the multiplicative domain of a completely positive map](#sec-dilations-completely-positive),
+[completely bounded maps](#sec-completely-bounded-maps),
+[complemented submodules and tensor products of Hilbert modules](#sec-complemented-submodules-tensor-products),
+projections and the group $K_0$ of a C\*-algebra ([](#sec-projections-k-zero)),
+exactness, inductive limits, and order in $K_0$ ([](#sec-limits-order-k-zero)), [tensor products](#sec-tensor-products),
 and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
 C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
 to [the Pedersen ideal and prime and simple
