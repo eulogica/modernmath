@@ -25,6 +25,12 @@ same computer (online/Caddyfile) takes the visitors and gives their address in X
 --search names a folder made by "library.py build", and --data where the server keeps its
 records. online/README.md says how to set all this up.
 
+In public, LogiBot answers only if LOGIBOT_ENABLE_PAID is 1 in the environment, since each answer
+costs money. Otherwise the server gives the search alone, as it does when LogiBot is paused, or
+not set up, or has spent what it may. A question that was let in is answered to its end even if
+its reader has left, because only then is its cost known. So the server, when it is told to stop,
+first takes no more questions and finishes those that it has.
+
 In both, only the page of the server itself can ask (own_page()), since each answer costs money.
 
 Usage:
@@ -33,10 +39,13 @@ Usage:
 """
 import argparse
 import base64
+import contextlib
 import gzip
 import json
+import os
 import re
 import secrets
+import signal
 import string
 import sys
 import threading
@@ -49,6 +58,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import agent
+import ledger
 import library as lib
 import public
 
@@ -57,7 +67,8 @@ LONGEST = 1000        # characters of a question
 CONVERSATIONS = 500   # kept at the same time
 TYPES = {".js": "text/javascript", ".json": "application/json", ".html": "text/html"}
 PRIVATE = {"sources.json"}   # for LogiBot, not for the page
-RESTING = "LogiBot cannot answer at the moment."
+SWITCH = "LOGIBOT_ENABLE_PAID"   # in the environment: 1 lets the public server spend money, anything else does not
+LAST = agent.PATIENCE + agent.SILENCE + agent.REST + agent.ENDING + 25   # seconds that the questions under way may take when the server stops
 
 
 class Pilot:
@@ -71,7 +82,9 @@ class Pilot:
         self.lock = threading.Lock()
         self.connected = None
         self.conversations = {}    # id given to the page -> (Conversation, its lock, when it began)
-        self.spent = 0.0
+        self.spent = 0             # by the pilot, in units of ledger.py
+        self.under_way = 0         # questions
+        self.closing = False       # whether the server is about to stop
 
     def connect(self):
         """(client, ids) of agent.connect, asked for until it succeeds."""
@@ -79,13 +92,15 @@ class Pilot:
             self.connected = self._connect()
         return self.connected
 
-    def why_not(self):
-        """Why LogiBot cannot answer here, or ""."""
-        try:
-            self.connect()
-        except agent.NotReady as err:
-            return RESTING if self.gate else str(err)
-        return ""
+    def why_not(self, details=False):
+        """Why LogiBot cannot answer here, or ""; details=True is for whoever runs the server."""
+        why = self.gate.closed() if self.gate else ""
+        if not why:
+            try:
+                self.connect()
+            except agent.NotReady as err:
+                why = str(err)
+        return public.RESTING if why and self.gate and not details else why
 
     def conversation(self, name):
         """(id, conversation, its lock): the one named, or a new one. One that is about to be
@@ -106,72 +121,98 @@ class Pilot:
     def ask(self, question, name, address=""):
         """The events of one question; the first gives the id of the conversation. address is
         that of the reader, for the gate."""
-        if self.gate:
-            why = self.gate.enter(address)
-        else:
-            why = "" if self.spent < self.limit else f"The pilot has reached its limit of ${self.limit:.2f} for this run of the server."
-        if why:
-            yield {"type": "error", "text": why}
+        with self.lock:
+            closing = self.closing
+            self.under_way += not closing
+        if closing:
+            yield {"type": "error", "text": "LogiBot is being started again. Try again in a few minutes."}
             return
-        cost = 0.0
+        ticket, bill = None, agent.NOTHING
         try:
+            if self.gate:
+                ticket, why = self.gate.enter(address)
+            else:
+                why = "" if self.spent < self.limit * ledger.DOLLAR else \
+                    f"The pilot has reached its limit of ${self.limit:.2f} for this run of the server."
+            if why:
+                yield {"type": "error", "text": why}
+                return
             try:
                 name, talk, busy = self.conversation(name)
             except agent.NotReady as err:
-                yield {"type": "error", "text": RESTING if self.gate else str(err)}
+                yield {"type": "error", "text": public.RESTING if self.gate else str(err)}
                 return
             if not busy.acquire(blocking=False):
                 yield {"type": "error", "text": "LogiBot is still answering your last question."}
                 return
-            start, before, steps, last = time.monotonic(), talk.dollars, [], {}
+            start, steps, last = time.monotonic(), [], {}
             try:
                 yield {"type": "conversation", "id": name}
-                for event in talk.ask(question):
-                    if event["type"] == "step":
-                        steps.append(event["text"])
-                    elif event["type"] in ("answer", "error"):
-                        last = event
-                    yield self.said(event)
+                if self.gate and self.gate.closed():   # since it was let in
+                    last = {"type": "error", "text": public.RESTING}
+                    yield last
+                    return
+                bill = agent.UNKNOWN   # until the conversation has reckoned what it has cost
+                with contextlib.closing(talk.ask(question)) as events:
+                    for event in events:
+                        if event["type"] == "step":
+                            steps.append(event["text"])
+                        elif event["type"] in ("answer", "error"):
+                            last = event
+                        yield self.said(event)
             except Exception:   # a fault of the server: its traceback goes to the window of the server
                 traceback.print_exc()
                 last = {"type": "error", "ours": True, "text": "Something went wrong in the server. Its window shows what."}
                 yield self.said(last)
             finally:
+                if bill is agent.UNKNOWN:
+                    bill = talk.bill
                 busy.release()
-                cost = talk.dollars - before
-                if self.gate and talk.reached:
-                    cost = max(cost, public.LEAST if last.get("type") == "answer" else public.RESERVE)
                 self.record(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), question=question,
                                  steps=steps, cited=last.get("cited", []), lost=last.get("lost", []), gap=last.get("gap", False),
                                  answer="".join(p.get("text") or f"[[{p['cite']}]]" for p in last.get("parts", [])),
                                  error=last.get("text", "") if last.get("type") != "answer" else "",
-                                 seconds=round(time.monotonic() - start, 1), dollars=round(cost, 4)))
+                                 seconds=round(time.monotonic() - start, 1), dollars=bill.cost / ledger.DOLLAR))
         finally:
+            if ticket:
+                self.gate.leave(ticket, bill)
             with self.lock:
-                self.spent += cost
-            if self.gate:
-                self.gate.leave(cost)
+                self.spent += bill.cost
+                self.under_way -= 1
+
+    def finish(self, most=LAST):
+        """Takes no more questions, and waits until those under way have their answers and are paid."""
+        end = time.monotonic() + most
+        with self.lock:
+            self.closing = True
+        while self.under_way and time.monotonic() < end:
+            time.sleep(0.1)
+        if self.under_way:
+            public.tell(f"{self.under_way} questions were broken off")
 
     def said(self, event):
         """The event as the reader sees it: in public, without the details of our own faults."""
         if not (self.gate and event.get("ours")):
             return event
-        print("logibot: " + event["text"], file=sys.stderr, flush=True)
-        return {"type": "error", "text": RESTING + " Try again later; the search below works as always."}
+        public.tell(event["text"])
+        return {"type": "error", "text": public.RESTING + " Try again later; the search below works as always."}
 
     def record(self, row):
-        with self.lock:
-            if self.gate:
-                self.gate.record(row)
-            else:
-                with open(self.site / "questions.jsonl", "a", encoding="utf-8", newline="\n") as f:
-                    f.write(json.dumps(row, ensure_ascii=False) + "\n")
+        try:
+            with self.lock:
+                if self.gate:
+                    self.gate.record(row)
+                else:
+                    with open(self.site / "questions.jsonl", "a", encoding="utf-8", newline="\n") as f:
+                        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+        except (OSError, ValueError) as err:   # the cost still has to be written down, elsewhere
+            public.tell(f"a question is not recorded ({err})")
 
     def forget(self):
         """Deletes what public.py says is too old, here and at Anthropic."""
         self.gate.forget()
         client, ids = self.connect()
-        return public.forget_conversations(client, ids["agent"], self.host)
+        return public.forget_conversations(client.with_options(max_retries=2), ids["agent"], self.host)
 
 
 class File:
@@ -289,6 +330,7 @@ def handler(pilot):
             try:
                 given = json.loads(body) if 0 < size <= 20000 else None
                 question, name = given["question"].strip(), given.get("conversation")
+                question.encode("utf-8")   # half of a pair, "\\ud800", cannot be sent on
             except (ValueError, TypeError, KeyError, AttributeError):
                 return self.send(400, "Send a question.")
             if not 0 < len(question) <= LONGEST:
@@ -297,15 +339,16 @@ def handler(pilot):
             self.send_header("Content-Type", "application/x-ndjson; charset=utf-8")
             self.send_header("Cache-Control", "no-store")
             self.end_headers()
-            events = pilot.ask(question, name if isinstance(name, str) else None, self.address())
-            try:
+            there = True
+            with contextlib.closing(pilot.ask(question, name if isinstance(name, str) else None, self.address())) as events:
                 for event in events:
-                    self.wfile.write(json.dumps(event, ensure_ascii=False).encode("utf-8") + b"\n")
-                    self.wfile.flush()
-            except (ConnectionError, TimeoutError):   # the reader has closed the page or asked something else
-                pass
-            finally:
-                events.close()
+                    try:
+                        if there:
+                            self.wfile.write(json.dumps(event, ensure_ascii=False).encode("utf-8", "replace") + b"\n")
+                            self.wfile.flush()
+                    except OSError:   # the reader has closed the page or asked something else; the answer is
+                        there = False   # finished all the same: broken off, its cost would not be known
+                        self.close_connection = True
     return Handler
 
 
@@ -328,8 +371,8 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true", help="only see whether the folder of --search can be served")
     parser.add_argument("--data", type=Path, help="public: the folder for the records of the server")
     parser.add_argument("--per-address", type=int, default=public.PER_ADDRESS, help="public: questions a day from one network address")
-    parser.add_argument("--per-day", type=float, default=public.PER_DAY, help="public: dollars a day")
-    parser.add_argument("--per-month", type=float, default=public.PER_MONTH, help="public: dollars a month")
+    parser.add_argument("--per-day", type=ledger.units, default=str(public.PER_DAY), help="public: dollars a day (UTC)")
+    parser.add_argument("--per-month", type=ledger.units, default=str(public.PER_MONTH), help="public: dollars a month (UTC)")
     args = parser.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
     if args.check:
@@ -344,24 +387,29 @@ def main(argv=None):
             parser.error("--public takes an address such as https://ask.example.org")
         if not (args.search and args.data):
             parser.error("--public needs --search and --data")
-        gate = public.Gate(args.data, args.per_address, args.per_day, args.per_month)
+        day, month = ledger.dollars(args.per_day), ledger.dollars(args.per_month)
+        gate = public.Gate(args.data, args.per_address, day, month, paid=os.environ.get(SWITCH) == "1")
         pilot = Pilot(lib.Library.open(args.search), 0, args.search, gate=gate, origin=origin)
-        pilot.connect()   # without an agent there is nothing to serve
-        where, limits = origin, f"at most ${args.per_day:.2f} a day and ${args.per_month:.2f} a month"
+        where, limits = origin, f"questions are let in up to ${day} a day and ${month} a month"
     else:
         pilot = Pilot(lib.ready(), args.limit)
         where, limits = f"http://127.0.0.1:{args.port}", f"limit ${args.limit:.2f}"
     server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(pilot))
+
+    def stop(*_):   # the pages and the search go on while the last questions are answered
+        threading.Thread(target=lambda: (pilot.finish(), server.shutdown()), daemon=True).start()
     if args.public:
+        signal.signal(signal.SIGTERM, stop)
         threading.Thread(target=keep_forgetting, args=(pilot,), daemon=True).start()
-    why = pilot.why_not()
+    why = pilot.why_not(details=True)
     print(f"LogiBot: {where}/logibot/ ({len(pilot.library.rows)} statements, commit {pilot.library.commit}, {limits})", flush=True)
     if why:
-        print(why + " Until then the page shows the search alone.", flush=True)
+        print(f"LogiBot does not answer: {why}", "The page shows the search alone.", sep="\n", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
-        pass
+        if args.public:
+            pilot.finish()
 
 
 if __name__ == "__main__":

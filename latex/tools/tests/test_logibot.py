@@ -4,7 +4,8 @@ forgets what it says it forgets, and that a conversation survives a broken conne
 
 They use a library of a few statements, and no test calls Claude: the conversations run
 against a stand-in for the service on this computer, with the real client. Those are left out
-where the Python package anthropic is not installed.
+where the Python package anthropic is not installed. The money has tests of its own, in
+test_logibot_money.py and test_logibot_bill.py.
 
   python3 -m unittest discover -s latex/tools/tests -p 'test_logibot.py'
 """
@@ -15,6 +16,7 @@ import importlib.util
 import io
 import json
 import re
+import socket
 import sys
 import tempfile
 import threading
@@ -29,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools" / "logibot"))
 
 import agent  # noqa: E402
+import ledger  # noqa: E402
 import library as lib  # noqa: E402
 import public  # noqa: E402
 import server  # noqa: E402
@@ -183,17 +186,18 @@ class AgentFileTest(unittest.TestCase):
 
 
 class Talk:
-    """A conversation that costs a dollar and answers at once."""
+    """A conversation that costs a quarter of a dollar and answers at once."""
 
     def __init__(self, client, ids, library, host=""):
         self.dollars = 0.0
 
     def ask(self, question):
-        self.reached = question != "offline"
-        if not self.reached:
+        self.bill = agent.NOTHING
+        if question == "offline":
             yield {"type": "error", "ours": True, "text": "No connection."}
             return
-        self.dollars += 1
+        self.bill = agent.Bill(2500, True)
+        self.dollars += 0.25
         yield {"type": "step", "text": "Searching"}
         if question == "break":
             raise RuntimeError("a fault")
@@ -212,7 +216,7 @@ class ServerTest(unittest.TestCase):
         self.addCleanup(setattr, agent, "Conversation", real)
         httpd = ThreadingHTTPServer(("127.0.0.1", 0), server.handler(server.Pilot(small(), limit, self.site, connect, **more)))
         self.port = httpd.server_address[1]
-        threading.Thread(target=httpd.serve_forever, daemon=True).start()
+        threading.Thread(target=httpd.serve_forever, args=(0.05,), daemon=True).start()
         self.addCleanup(httpd.server_close)
         self.addCleanup(httpd.shutdown)
 
@@ -265,9 +269,9 @@ class ServerTest(unittest.TestCase):
         self.assertEqual([e["type"] for e in events], ["conversation", "step", "answer"])
         row = json.loads((self.site / "questions.jsonl").read_text(encoding="utf-8"))
         self.assertEqual((row["question"], row["steps"], row["dollars"]),
-                         ("When do sets have distinct representatives?", ["Searching"], 1.0))
+                         ("When do sets have distinct representatives?", ["Searching"], 0.25))
         again = self.ask("And infinite sets?", events[0]["id"])
-        self.assertEqual((again[0]["id"], again[-1]["dollars"]), (events[0]["id"], 2.0))
+        self.assertEqual((again[0]["id"], again[-1]["dollars"]), (events[0]["id"], 0.5))
         for bad in ("", "x" * 1001, 5):
             self.assertEqual(self.request("POST", "/logibot/ask", {"question": bad})[0], 400)
 
@@ -281,7 +285,7 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(self.ask("q", events[0]["id"])[-1]["type"], "answer")
 
     def test_the_run_stops_at_its_limit(self):
-        self.start(limit=2.0)
+        self.start(limit=0.5)
         self.assertEqual([self.ask("q")[-1]["type"] for _ in range(3)], ["answer", "answer", "error"])
 
     def test_without_a_sign_in_the_page_says_so(self):
@@ -293,12 +297,27 @@ class ServerTest(unittest.TestCase):
 
 
 class Service:
-    """A stand-in for the Claude service: one session, whose agent reads Hall's theorem and
-    answers. With breaks, the stream closes right after the call, before its result."""
+    """A stand-in for the Claude service on this computer. Its agent looks at Hall's theorem and
+    answers. It says what a session has cost before each pause, and in the session itself.
 
-    def __init__(self, answer, breaks=False, refuse=None):
-        self.answer, self.breaks, self.refuse = answer, breaks, refuse
-        self.events, self.sent, self.streams, self.new = [], [], 0, threading.Condition()
+    cents: what each request to the model costs; breaks: the first stream closes right after the
+    call, before its result; refuse: the status with which everything is refused; faults: what goes
+    wrong, once each, by the kind of request, such as {"message": ["lost"]}:
+      a number   it is refused with this status, and nothing is done;
+      "lost"     it is done, and the connection closes without a reply;
+      "gone"     nothing is done, and the connection closes without a reply;
+      "slow"     it is done, and the reply comes too late;
+    ends: how the answers end: "end_turn", another reason to stop, "terminated", "late", after a second,
+    or "never", until it is stopped, or "deaf", not even then; what the last two cost is not said;
+    pings: a stream goes on for ten seconds without events, and has signs of life in it; usage: changes what is said about the
+    cost, given the usage and whether it comes as an event."""
+
+    def __init__(self, answer="This is Hall’s theorem [[thm:hall-selection]].", breaks=False, refuse=None, cents=(3, 4),
+                 faults=None, ends="end_turn", usage=lambda usage, event: usage, pings=False):
+        self.pings = pings
+        self.answer, self.breaks, self.refuse, self.cents = answer, breaks, refuse, cents
+        self.faults, self.ends, self.usage = {k: list(v) for k, v in (faults or {}).items()}, ends, usage
+        self.sessions, self.sent, self.asked, self.streams, self.new = {}, [], [], 0, threading.Condition()
         outer = self
 
         class Handler(BaseHTTPRequestHandler):
@@ -313,66 +332,132 @@ class Service:
                 self.end_headers()
                 self.wfile.write(body)
 
+            def handle_one(self, kind, do):
+                """Does what is asked, and gives the reply, unless something is to go wrong."""
+                outer.asked.append(kind)
+                fault = outer.refuse or (outer.faults.get(kind) or [None]).pop(0)
+                if isinstance(fault, int):
+                    return self.give({"type": "error", "error": {"type": "an_error", "message": "no"}}, fault)
+                found = None if fault == "gone" else do()
+                if fault == "slow":
+                    time.sleep(1.5)
+                if fault:
+                    self.close_connection = True
+                    return self.connection.shutdown(socket.SHUT_RDWR)
+                if found is not None:
+                    self.give(found)
+
             def do_POST(self):
                 body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-                if outer.refuse:
-                    return self.give({"type": "error", "error": {"type": "authentication_error", "message": "no"}}, outer.refuse)
-                if self.path.split("?")[0].endswith("/events"):
-                    outer.sent += body["events"]
-                    self.give({"data": []})
-                    outer.act(body["events"][0])
-                else:
-                    outer.created = body
-                    self.give(outer.session())
+                parts = self.path.split("?")[0].split("/")
+                if parts[-1] != "events":
+                    return self.handle_one("create", lambda: outer.create(body))
+                [event] = body["events"]
+                kind = {"user.message": "message", "user.custom_tool_result": "result", "user.interrupt": "interrupt"}[event["type"]]
+                self.handle_one(kind, lambda: outer.act(outer.sessions[parts[-2]], event))
 
             def do_GET(self):
-                path = self.path.split("?")[0]
-                if outer.refuse:
-                    return self.give({"type": "error", "error": {"type": "not_found_error", "message": "no"}}, outer.refuse)
-                if path.endswith("/stream"):
-                    outer.stream(self)
-                elif path.endswith("/events"):
-                    self.give({"data": outer.events, "next_page": None})
+                parts = self.path.split("?")[0].split("/")
+                if parts[-1] == "stream":
+                    self.handle_one("stream", lambda: outer.stream(self, outer.sessions[parts[-3]]))
+                elif parts[-1] == "events":
+                    self.handle_one("history", lambda: {"data": outer.sessions[parts[-2]].events, "next_page": None})
                 else:
-                    self.give(outer.session())
+                    self.handle_one("session", lambda: outer.session(outer.sessions[parts[-1]]))
         self.httpd = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-        self.httpd.daemon_threads = True
-        threading.Thread(target=self.httpd.serve_forever, daemon=True).start()
+        threading.Thread(target=self.httpd.serve_forever, args=(0.05,), daemon=True).start()
 
-    def session(self):
-        return {"id": "sesn_1", "type": "session", "status": "idle",
-                "usage": {"list_cost": {"amount": "7", "currency": "USD"}}}
+    one = None   # making a client takes a second, so all tests share the connections of one
 
-    def add(self, *events):
+    def client(self, **how):
+        """The real client, which takes this for Anthropic."""
+        import anthropic
+        Service.one = Service.one or anthropic.Anthropic(api_key="test")
+        return Service.one.with_options(base_url=f"http://127.0.0.1:{self.httpd.server_address[1]}", **how)
+
+    def close(self):
+        self.httpd.shutdown()
+        self.httpd.server_close()
+
+    def create(self, body):
+        self.created = body
+        one = SimpleNamespace(id=f"sesn_{len(self.sessions) + 1}", events=[], cents=0, tokens=0, status="idle")
+        self.sessions[one.id] = one
+        return self.session(one)
+
+    def session(self, one):
+        return {"id": one.id, "type": "session", "status": one.status, "usage": self.usage(self.spent(one), False)}
+
+    @staticmethod
+    def spent(one):
+        return {"list_cost": {"amount": str(one.cents), "currency": "USD"}, "output_tokens": one.tokens}
+
+    def add(self, one, *events):
         with self.new:
             for e in events:
-                self.events.append({"id": f"sevt_{len(self.events)}", "processed_at": "2026-12-26T10:00:00Z", **e})
+                one.events.append({"id": f"{one.id}_{len(one.events)}", "processed_at": "2026-12-26T10:00:00Z", **e})
             self.new.notify_all()
 
-    def act(self, event):
-        if event["type"] == "user.message":
-            self.add({"type": "agent.message", "content": [{"type": "text", "text": "Let me look."}]},
-                     {"type": "agent.custom_tool_use", "name": "read_modernmath", "input": {"names": ["0003"]},
-                      "evaluated_permission": "allow"},
-                     {"type": "session.status_idle", "stop_reason": {"type": "requires_action", "event_ids": ["sevt_1"]}})
-        elif event["type"] == "user.custom_tool_result":
-            self.add({"type": "agent.message", "content": [{"type": "text", "text": self.answer}]},
-                     {"type": "session.status_idle", "stop_reason": {"type": "end_turn"}})
+    def model(self, one, cents, *events, over=True):
+        """One request to the model, which gives these events and costs so much."""
+        self.add(one, {"type": "span.model_request_start"}, *events)
+        if over:
+            one.cents, one.tokens = one.cents + cents, one.tokens + 50
+            self.add(one, {"type": "span.model_request_end", "is_error": False, "model_request_start_id": "x", "model_usage": {
+                "input_tokens": 900, "output_tokens": 50, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0}})
 
-    def stream(self, h):
+    def pause(self, one, why, **more):
+        one.status = "idle"
+        usage = self.usage(self.spent(one), True)
+        self.add(one, *([{"type": "session.usage", "usage": usage}] if usage else []),
+                 {"type": "session.status_idle", "stop_reason": {"type": why, **more}})
+
+    def act(self, one, event):
+        self.sent.append(event)
+        reply = {"data": [event]}
+        if event["type"] == "user.interrupt" and self.ends == "deaf":   # it waits in vain
+            self.add(one, {**event, "processed_at": None})
+            return reply
+        self.add(one, event)
+        if event["type"] == "user.interrupt":
+            if one.status == "running":
+                self.pause(one, "end_turn")
+            return reply
+        one.status = "running"
+        if event["type"] == "user.message":
+            self.add(one, {"type": "session.status_running"})
+            self.model(one, self.cents[0], {"type": "agent.message", "content": [{"type": "text", "text": "Let me look."}]},
+                       {"type": "agent.custom_tool_use", "name": "read_modernmath", "input": {"names": ["0003"]},
+                        "evaluated_permission": "allow"})
+            self.pause(one, "requires_action", event_ids=[one.events[-2]["id"]])
+        elif event["custom_tool_use_id"] not in one.__dict__.setdefault("done", []):   # a second result has no effect
+            one.done.append(event["custom_tool_use_id"])
+            self.model(one, self.cents[1], {"type": "agent.message", "content": [{"type": "text", "text": self.answer}]},
+                       over=self.ends not in ("never", "deaf"))
+            if self.ends == "terminated":
+                one.status = "terminated"
+                self.add(one, {"type": "session.status_terminated"})
+            elif self.ends == "late":
+                threading.Timer(1, self.pause, (one, "end_turn")).start()
+            elif self.ends not in ("never", "deaf"):
+                self.pause(one, self.ends)
+        return reply
+
+    def stream(self, h, one):
         with self.new:
-            at, first = len(self.events), self.streams == 0
+            at, first, end = len(one.events), self.streams == 0, time.monotonic() + 10 * self.pings
             self.streams += 1
         h.send_response(200)
         h.send_header("Content-Type", "text/event-stream")
         h.end_headers()
         h.wfile.flush()
+        h.close_connection = True
         try:
             while True:
                 with self.new:
-                    self.new.wait_for(lambda: len(self.events) > at, timeout=5)
-                    fresh = self.events[at:]
-                    at = len(self.events)
+                    self.new.wait_for(lambda: len(one.events) > at, timeout=0.1 if self.pings else 1)
+                    fresh = one.events[at:]
+                    at = len(one.events)
                 for e in fresh:
                     if self.breaks and first and e["type"] == "agent.custom_tool_use":
                         return   # the call is lost, and has to be found in the history
@@ -381,8 +466,10 @@ class Service:
                             "type": "content_delta", "index": 0, "content": {"type": "text", "text": e["content"][0]["text"][:12]}}}
                         h.wfile.write(f"event: event_delta\ndata: {json.dumps(piece)}\n\n".encode())
                     h.wfile.write(f"event: {e['type']}\ndata: {json.dumps(e)}\n\n".encode())
+                if self.pings:
+                    h.wfile.write(b'event: ping\ndata: {"type": "ping"}\n\n')
                 h.wfile.flush()
-                if not fresh:
+                if not fresh and time.monotonic() > end:
                     return
         except ConnectionError:
             pass
@@ -404,12 +491,12 @@ class GateTest(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.folder, self.clock = Path(folder.name), Clock(2026, 12, 30, 12)
-        return public.Gate(self.folder, clock=self.clock, **how)
+        return public.Gate(self.folder, clock=self.clock, paid=True, **how)
 
-    def ask(self, gate, address="192.0.2.1", dollars=0.05):
-        why = gate.enter(address)
-        if not why:
-            gate.leave(dollars)
+    def ask(self, gate, address="192.0.2.1", dollars="0.05"):
+        ticket, why = gate.enter(address)
+        if ticket:
+            gate.leave(ticket, agent.Bill(ledger.units(dollars), True))
         self.clock.on(seconds=20)
         return why
 
@@ -429,30 +516,29 @@ class GateTest(unittest.TestCase):
     def test_not_too_many_in_a_minute_or_at_once(self):
         gate = self.gate()
         for _ in range(public.PER_MINUTE):
-            self.assertEqual(gate.enter("192.0.2.1"), "")
-            gate.leave(0.01)
-        self.assertIn("minute", gate.enter("192.0.2.1"))
+            gate.leave(gate.enter("192.0.2.1")[0], agent.Bill(100, True))
+        self.assertIn("minute", gate.enter("192.0.2.1")[1])
         self.clock.on(minutes=1)
-        for n in range(public.AT_ONCE):
-            self.assertEqual(gate.enter(f"192.0.2.{n}"), "")
-        self.assertIn("busy", gate.enter("192.0.2.99"))
-        gate.leave(0.01)
-        self.assertEqual(gate.enter("192.0.2.99"), "")
+        tickets = [gate.enter(f"192.0.2.{n}")[0] for n in range(public.AT_ONCE)]
+        self.assertTrue(all(tickets))
+        self.assertIn("busy", gate.enter("192.0.2.99")[1])
+        gate.leave(tickets[0], agent.Bill(100, True))
+        self.assertEqual(gate.enter("192.0.2.99")[1], "")
 
     def test_the_dollars_of_a_day_and_a_month_survive_a_new_start(self):
-        gate = self.gate(per_day=1.0, per_month=1.5)
-        self.assertEqual(self.ask(gate, dollars=1.0), "")
-        gate = public.Gate(self.folder, per_day=1.0, per_month=1.5, clock=self.clock)
+        gate = self.gate(per_day=1, per_month="1.5")
+        self.assertEqual([self.ask(gate, dollars="0.5") for _ in range(2)], ["", ""])
+        gate = public.Gate(self.folder, per_day=1, per_month="1.5", clock=self.clock, paid=True)
         self.assertIn("today", self.ask(gate))
         self.clock.on(days=1)
-        self.assertEqual(self.ask(gate, dollars=0.5), "")
+        self.assertEqual(self.ask(gate, dollars="0.5"), "")
         self.assertIn("this month", self.ask(gate))
         self.clock.on(days=1)   # January
         self.assertEqual(self.ask(gate), "")
 
     def test_questions_under_way_count_too(self):
-        gate = self.gate(per_day=2 * public.RESERVE)
-        self.assertEqual([bool(gate.enter(f"192.0.2.{n}")) for n in range(3)], [False, False, True])
+        gate = self.gate(per_day=1)   # two conversations at the most
+        self.assertEqual([bool(gate.enter(f"192.0.2.{n}")[0]) for n in range(3)], [True, True, False])
 
     def test_what_is_written_down(self):
         gate = self.gate()
@@ -496,7 +582,10 @@ class PublicServerTest(ServerTest):
     ORIGIN = "https://ask.example.org"
 
     def start(self, **more):
-        super().start(origin=self.ORIGIN, gate=public.Gate(self.folder(), **more.pop("limits", {})), **more)
+        super().start(origin=self.ORIGIN, gate=public.Gate(self.folder(), **{"paid": True, **more.pop("limits", {})}), **more)
+
+    def spent(self):
+        return sum(ledger.Ledger(self.data).read().days.values()) / ledger.DOLLAR
 
     def folder(self):
         folder = tempfile.TemporaryDirectory()
@@ -531,21 +620,21 @@ class PublicServerTest(ServerTest):
         self.assertIn("cannot answer at the moment", events[-1]["text"])
         self.assertNotIn("window", events[-1]["text"])
         self.assertIn("a fault", window.getvalue())
-        self.assertEqual(sum(json.loads((self.data / "spent.json").read_text()).values()), 1.0)
+        self.assertEqual(self.spent(), 0.25)
 
     def test_the_run_stops_at_its_limit(self):
-        self.start(limits=dict(per_day=2.0))
+        self.start(limits=dict(per_day="0.9"))   # 0.25, then 0.25 more, and then 0.5 is too much
         self.assertEqual([self.ask("q")[-1]["type"] for _ in range(3)], ["answer", "answer", "error"])
 
     def test_a_question_that_did_not_reach_anthropic_costs_nothing(self):
         self.start()
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertIn("cannot answer at the moment", self.ask("offline")[-1]["text"])
-        self.assertEqual(sum(json.loads((self.data / "spent.json").read_text()).values()), 0)
+        self.assertEqual(self.spent(), 0)
         self.assertEqual(self.ask("q")[-1]["type"], "answer")
 
     def test_a_reader_cannot_pass_for_another(self):
-        self.start(limits=dict(per_address=1, per_day=100.0))
+        self.start(limits=dict(per_address=1, per_day=100))
         self.assertEqual(self.ask("q")[-1]["type"], "answer")
         body = self.request("POST", "/logibot/ask", {"question": "q"}, X_Forwarded_For="198.51.100.9, 192.0.2.1")[1]
         self.assertIn("your network", body)
@@ -560,7 +649,7 @@ class PublicServerTest(ServerTest):
 
     def test_a_conversation_that_will_be_deleted_is_not_gone_on_with(self):
         self.start()
-        pilot = server.Pilot(small(), 0, self.site, lambda: (None, {}), public.Gate(self.folder()), self.ORIGIN)
+        pilot = server.Pilot(small(), 0, self.site, lambda: (None, {}), public.Gate(self.folder(), paid=True), self.ORIGIN)
         name = pilot.conversation(None)[0]
         self.assertEqual(pilot.conversation(name)[0], name)
         talk, busy, began = pilot.conversations[name]
@@ -625,6 +714,23 @@ class OnlineTest(unittest.TestCase):
         unit = (self.ONLINE / "logibot.service").read_text(encoding="utf-8")
         self.assertIn(f"LoadCredential={agent.KEY}:/etc/logibot/{agent.KEY}\n", unit)
 
+    def test_nothing_is_spent_unless_a_person_says_so(self):
+        """The unit that is installed gives the search alone; what switches LogiBot on is in the guide only."""
+        unit, guide, install = ((self.ONLINE / name).read_text(encoding="utf-8") for name in ("logibot.service", "README.md", "install.sh"))
+        self.assertEqual(re.findall(rf"{server.SWITCH}=(\S*)", unit), ["0"])
+        self.assertIn(f"Environment={server.SWITCH}=1\\n' > /etc/systemd/system/logibot.service.d/paid.conf", guide)
+        self.assertNotIn(server.SWITCH, install)
+        self.assertNotIn("spent.json", install)
+
+    def test_the_server_has_time_to_finish_its_questions(self):
+        unit = (self.ONLINE / "logibot.service").read_text(encoding="utf-8")
+        self.assertGreater(int(re.search(r"(?m)^TimeoutStopSec=(\d+)$", unit).group(1)), server.LAST)
+
+    def test_the_limit_at_anthropic_is_not_above_that_of_the_month(self):
+        guide = (self.ONLINE / "README.md").read_text(encoding="utf-8")
+        [limit] = re.findall(r"monthly spend limit of \$(\d+)", guide)
+        self.assertLessEqual(int(limit), int(self.options()["per-month"]))
+
     def test_a_folder_that_cannot_be_served_is_refused(self):
         with tempfile.TemporaryDirectory() as folder, self.assertRaises((OSError, SystemExit)):
             server.main(["--check", "--search", folder])
@@ -640,13 +746,9 @@ class PictureTest(unittest.TestCase):
 @unittest.skipUnless(HAS_CLIENT, "needs the Python package anthropic")
 class ConversationTest(unittest.TestCase):
     def talk(self, **how):
-        import anthropic
-        self.service = Service(how.pop("answer", "This is Hall’s theorem [[thm:hall-selection]]."), **how)
-        self.addCleanup(self.service.httpd.server_close)
-        self.addCleanup(self.service.httpd.shutdown)
-        client = anthropic.Anthropic(api_key="test", max_retries=0,
-                                     base_url=f"http://127.0.0.1:{self.service.httpd.server_address[1]}")
-        return agent.Conversation(client, {"agent": "agent_1", "environment_id": "env_1"}, small())
+        self.service = Service(**how)
+        self.addCleanup(self.service.close)
+        return agent.Conversation(self.service.client(), {"agent": "agent_1", "environment_id": "env_1"}, small())
 
     def test_a_lookup_and_an_answer(self):
         talk = self.talk()
@@ -656,7 +758,7 @@ class ConversationTest(unittest.TestCase):
         self.assertIn({"type": "step", "text": "Reading Theorem 05D15.1.5 (Hall’s marriage theorem)"}, events)
         self.assertEqual(self.service.created["budget"]["max_list_cost"], {"amount": str(agent.BUDGET), "currency": "USD"})
         result = self.service.sent[1]
-        self.assertEqual((result["custom_tool_use_id"], result["is_error"]), ("sevt_1", False))
+        self.assertEqual((result["custom_tool_use_id"], result["is_error"]), ("sesn_1_4", False))
         self.assertIn("distinct representatives", result["content"][0]["text"])
         # A second question in the same session is not answered by the end of the first.
         self.service.answer = "It needs finite sets [[05D15.1]]."
@@ -697,6 +799,7 @@ class ConversationTest(unittest.TestCase):
         events.close()
         self.assertIsNone(talk.session)
         self.assertEqual(self.service.sent[-1]["type"], "user.interrupt")
+        self.assertEqual(talk.bill, agent.Bill(agent.HOLD, True))
 
 
 if __name__ == "__main__":

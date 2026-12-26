@@ -2,10 +2,16 @@
 """What LogiBot needs when anybody may ask it (server.py --public): limits, and forgetting.
 
 Limits. A Gate lets a question in or says why not: so many a day from one network address, a
-few at the same time, and so many dollars a day and a month, at list prices. What was spent is
-kept in spent.json, so that a new start of the server forgets nothing. A question under way
-counts as RESERVE dollars; so does one whose cost never became known, because the reader left.
-One that did not reach Anthropic counts as nothing.
+few at the same time, and so many dollars a day and a month, at list prices. Answers are switched
+off unless the server is told that they may be paid for (server.py, SWITCH).
+
+A question is let in only if what was spent, what is held for all others under way, and what one
+conversation may cost (agent.HOLD) come to no more than the limits of the day and of the month.
+That much is then held for it, in the file of ledger.py, before anything is sent to Anthropic;
+its cost takes the place of that when it is over. One that never reached Anthropic costs nothing.
+If it cost more than was held, or nobody can tell what it cost, LogiBot is paused until a person has
+looked. So the limits say which questions are let in. They are no promise about the bill of
+Anthropic: online/README.md, below its table of limits.
 
 Forgetting. Network addresses are never written down: the Gate counts them in memory, turned
 into codes by a secret that changes every day. The questions are kept without anything about who
@@ -18,7 +24,6 @@ import hashlib
 import hmac
 import ipaddress
 import json
-import os
 import re
 import secrets
 import sys
@@ -26,16 +31,23 @@ import threading
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import ledger
+from agent import HOLD
+
 PER_ADDRESS = 30    # questions a day from one network address: a university may share one
 PER_MINUTE = 6      # questions a minute from one network address
 AT_ONCE = 6         # questions being answered at the same time
-PER_DAY = 5.0       # dollars
-PER_MONTH = 50.0    # dollars
-RESERVE = 0.10      # dollars for a question whose cost is not known, or not yet
-LEAST = 0.005       # dollars: Anthropic gives whole cents, so less than half a cent shows as nothing
+PER_DAY = 5         # dollars, by UTC day
+PER_MONTH = 50      # dollars, by UTC month
 RECORDS = 90        # days that a question is kept on the server
 HOURS = 24          # hours that a conversation is kept at Anthropic
 DAY_FILE = re.compile(r"(\d{4}-\d\d-\d\d)\.jsonl")
+
+# Why a question is not answered, in words for the reader.
+RESTING = "LogiBot cannot answer at the moment."
+BUSY = "LogiBot is busy with other readers. Try again in a moment."
+FULL_DAY = "LogiBot has answered as many questions as it can today. It is back tomorrow; the search below works as always."
+FULL_MONTH = "LogiBot has answered as many questions as it can this month. The search below works as always."
 
 
 def now():
@@ -53,73 +65,142 @@ def network(address):
     return str(ip) if ip.version == 4 else str(ipaddress.ip_network((ip, 64), strict=False))
 
 
+def tell(text):
+    """A message for whoever runs the server, in its window or journal."""
+    print("logibot: " + text, file=sys.stderr, flush=True)
+
+
 class Gate:
-    """Who may ask, how much it may cost, and what is remembered. folder is the data folder."""
+    """Who may ask, how much it may cost, and what is remembered. folder is the data folder. With
+    paid=False, nobody may ask; the server then gives the search alone."""
 
-    def __init__(self, folder, per_address=PER_ADDRESS, per_day=PER_DAY, per_month=PER_MONTH, clock=now):
-        self.folder, self.clock = Path(folder), clock
-        self.per_address, self.per_day, self.per_month = per_address, per_day, per_month
+    def __init__(self, folder, per_address=PER_ADDRESS, per_day=PER_DAY, per_month=PER_MONTH, clock=now, paid=False):
+        self.folder, self.clock, self.paid = Path(folder), clock, paid
+        self.per_address, self.per_day, self.per_month = per_address, ledger.units(per_day), ledger.units(per_month)
         self.lock = threading.Lock()
-        self.running = 0
         self.day, self.secret, self.asked = None, b"", {}
-        (self.folder / "questions").mkdir(parents=True, exist_ok=True)
+        self.under = {}    # ticket -> day, of the questions that are being answered
+        self.ledger = ledger.Ledger(self.folder)
+        self.broken = ""   # why this run of the server lets nobody in, if that could not be written down
         try:
-            self.spent = {k: float(v) for k, v in json.loads(self._ledger.read_text(encoding="utf-8")).items()}
-        except FileNotFoundError:
-            self.spent = {}
+            self.ledger.begin(self._today())
+        except (OSError, ledger.Unusable) as err:   # the search goes on without LogiBot
+            self.broken = str(err)
 
-    @property
-    def _ledger(self):
-        return self.folder / "spent.json"
+    def _today(self):
+        return self.clock().date().isoformat()
+
+    def closed(self):
+        """Why LogiBot may answer nothing new, for whoever runs it; or ""."""
+        if not self.paid:
+            return "paid answers are switched off"
+        try:
+            return self.broken or "; ".join(self.ledger.read().closed(self._today()))
+        except (OSError, ledger.Unusable) as err:
+            return str(err)
 
     def enter(self, address):
-        """Why this question cannot be answered now, in words for the reader; or "", and then
-        leave() must follow."""
+        """(ticket, ""): the question may be answered, money is held for it, and leave() must follow.
+        Or (None, why), in words for the reader."""
         with self.lock:
             time = self.clock()
             today = time.date().isoformat()
             if today != self.day:
                 self.day, self.secret, self.asked = today, secrets.token_bytes(32), {}
-            due = self.running * RESERVE
-            if sum(v for k, v in self.spent.items() if k[:7] == today[:7]) + due >= self.per_month:
-                return "LogiBot has answered as many questions as it can this month. The search below works as always."
-            if self.spent.get(today, 0) + due >= self.per_day:
-                return "LogiBot has answered as many questions as it can today. It is back tomorrow; the search below works as always."
-            if self.running >= AT_ONCE:
-                return "LogiBot is busy with other readers. Try again in a moment."
+            if not self.paid or self.broken:
+                return None, RESTING
             who = hmac.new(self.secret, network(address).encode(), hashlib.sha256).digest()
-            times = self.asked.get(who, [])
-            if len(times) >= self.per_address:
-                return (f"LogiBot has answered {self.per_address} questions from your network today, the most it "
-                        "answers for one place. It is back tomorrow; the search below works as always.")
-            if sum(time - t < timedelta(minutes=1) for t in times) >= PER_MINUTE:
-                return "That was a lot of questions in a minute. Wait a little before the next one."
-            self.asked[who] = times + [time]
-            self.running += 1
-            return ""
+            times, ticket = self.asked.get(who, []), None
+            try:
+                with self.ledger.change() as book:
+                    why = self._too_much(book, today) or self._too_many(times, time)
+                    if why:
+                        return None, why
+                    ticket = book.hold(today, HOLD)
+            except (OSError, ledger.Unusable) as err:   # no money is held, so nothing may be spent
+                tell(f"no question can be let in ({err})")
+                self._take_back(ticket)
+                return None, RESTING
+            self.asked[who], self.under[ticket] = times + [time], today
+            return ticket, ""
 
-    def leave(self, dollars):
-        """The question is over and has cost so much."""
+    def _take_back(self, ticket):
+        """Gives up a ticket that may have come into the file although writing it failed."""
+        try:
+            if ticket:
+                with self.ledger.change() as book:
+                    if ticket in book.open:
+                        book.settle(ticket, 0)   # nothing was sent for it
+        except (OSError, ledger.Unusable) as err:
+            self.broken = f"money is held for a question that was not let in, and this could not be undone ({err})"
+            tell(f"LogiBot is paused: {self.broken}. online/README.md says what to do.")
+
+    def _too_much(self, book, today):
+        """Why there is no money for another question, or ""."""
+        if book.closed(today):
+            return RESTING
+        limits = (today[:7], self.per_month, FULL_MONTH), (today, self.per_day, FULL_DAY)
+        for start, most, why in limits:
+            if book.spent(start) + HOLD > most:
+                return why
+        # What is held counts in full today and this month, also for a question of yesterday.
+        if len(book.open) >= AT_ONCE or any(book.spent(start) + book.held() + HOLD > most for start, most, _ in limits):
+            return BUSY
+        return ""
+
+    def _too_many(self, times, time):
+        """Why this place on the network has to wait, or ""."""
+        if len(times) >= self.per_address:
+            return (f"LogiBot has answered {self.per_address} questions from your network today, the most it "
+                    "answers for one place. It is back tomorrow; the search below works as always.")
+        if sum(time - t < timedelta(minutes=1) for t in times) >= PER_MINUTE:
+            return "That was a lot of questions in a minute. Wait a little before the next one."
+        return ""
+
+    def leave(self, ticket, bill):
+        """The question is over, and has cost what the bill says (agent.Bill). Pauses LogiBot if that is
+        more than was held for it, or not known, or cannot be written down. If somebody has settled the
+        ticket in the meantime, it comes back with the whole cost, so that this is not overlooked."""
+        why = ""
+        if not bill.sure:
+            why = f"nobody knows what a question has cost: {bill.why}"
+        elif bill.cost > HOLD:
+            why = f"a question has cost ${ledger.dollars(bill.cost)}, more than was held for it"
         with self.lock:
-            self.running -= 1
-            today = self.clock().date().isoformat()
-            self.spent[today] = round(self.spent.get(today, 0) + dollars, 4)
-            kept = {k: v for k, v in self.spent.items() if k[:7] == today[:7]}
-            new = self._ledger.with_suffix(".new")
-            new.write_text(json.dumps(kept), encoding="utf-8")
-            os.replace(new, self._ledger)
-            self.spent = kept
+            day = self.under.pop(ticket, self._today())
+            try:
+                with self.ledger.change() as book:
+                    if ticket not in book.open:
+                        why = f"a question had no ticket any more when it was over, and has cost ${ledger.dollars(bill.cost)} in all"
+                        if bill.cost:
+                            book.open[ticket] = [day, bill.cost]
+                    elif bill.sure:
+                        book.settle(ticket, bill.cost)
+                    else:
+                        book.keep(ticket, bill.cost)
+                    if why:
+                        book.pause(self._today(), why)
+            except Exception as err:   # the ticket stays in the file, and the next start finds it
+                why = f"what a question has cost, ${ledger.dollars(bill.cost)}, could not be written down ({err})"
+                try:
+                    with self.ledger.change() as book:
+                        book.pause(self._today(), why)
+                except Exception:
+                    self.broken = why
+        if why:
+            tell(f"LogiBot is paused: {why}. online/README.md says what to do.")
 
     def record(self, row):
         """Keeps a question, with the day and not the time, in the file of its day."""
         day = row["at"][:10]
+        (self.folder / "questions").mkdir(exist_ok=True)
         with open(self.folder / "questions" / f"{day}.jsonl", "a", encoding="utf-8", newline="\n") as f:
             f.write(json.dumps({**row, "at": day}, ensure_ascii=False) + "\n")
 
     def forget(self):
         """Deletes the questions of more than RECORDS days ago."""
         first = self.clock().date() - timedelta(days=RECORDS)
-        for f in (self.folder / "questions").iterdir():
+        for f in (self.folder / "questions").glob("*.jsonl"):
             m = DAY_FILE.fullmatch(f.name)
             if m and date.fromisoformat(m.group(1)) < first:
                 f.unlink()

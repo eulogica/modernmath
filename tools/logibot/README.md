@@ -30,12 +30,14 @@ one online.
 | `agent.py` | a conversation with LogiBot: runs the lookups, checks the references |
 | `server.py`, `page.html` | the page: for this computer only, or with `--public` for everybody |
 | `public.py`, `privacy.html` | for everybody: the limits, what is deleted when, and the notice that says so |
+| `ledger.py` | for everybody: what was spent and is held, and the pause when a cost is not known |
 | `online/` | the server for everybody: its settings, its installation and a guide |
 | `pictures/` | LogiBot as a capybara, after that of <https://logicartificialis.org>: with its sapphire (`capybara.webp`, `found.webp`), searching, with nothing found, and its face |
 | `questions.json`, `evaluate.py`, `today.mjs` | thirty questions with their answers, and the comparison |
 
-The tests are in `latex/tools/tests/test_logibot.py`. Those of the conversations need the
-package `anthropic`, and are skipped without it.
+The tests are in `latex/tools/tests`: `test_logibot.py`, and for the money `test_logibot_money.py` and
+`test_logibot_bill.py`. Those of the conversations need the package `anthropic`, and are skipped
+without it. None of them calls Claude.
 
 ## Set LogiBot up
 
@@ -119,9 +121,10 @@ LogiBot uses Claude Opus 5.6, at list prices $4 for a million tokens read and $2
 million written, and $0.08 for each hour that a conversation is running. `evaluate.py
 --logibot` prints what its questions cost. The thirty cost $1.53 together, 2 to 8 cents each; another
 question, which took six lookups, cost 16 cents. Anthropic gives the cost of a conversation in whole cents, so a greeting
-counts as nothing. Two limits hold:
+counts as nothing. Two limits hold, and both can be passed by what was already under way:
 
-* one conversation stops at $0.50 (`BUDGET` in `agent.py`);
+* one conversation stops at $0.50 (`BUDGET` in `agent.py`). Anthropic looks at this between two
+  requests to the model, so the request that passes the limit is still finished and paid for;
 * one run of the server asks nothing more once it has cost $5 (`server.py --limit 5`).
 
 ## What is kept
@@ -138,10 +141,12 @@ modernmath.com is a set of files on GitHub Pages. It has no server, and a key fo
 put in a page. So the public LogiBot needs a small server of its own. `server.py --public` is made for
 it: limits for each visitor, day and month, questions and conversations that are deleted by
 themselves, and a notice for readers (`privacy.html`). [online/README.md](online/README.md) says how to
-set that server up and look after it. To try the same on this computer:
+set that server up and look after it, and what its limits do not promise. It answers only if
+`LOGIBOT_ENABLE_PAID` is 1, and gives the search alone otherwise. To try the same on this computer (in
+PowerShell, `$env:LOGIBOT_ENABLE_PAID = 1` comes first, on a line of its own):
 
 ```sh
-python tools/logibot/server.py --public http://localhost:8771 --port 8771 --search _site/logibot-pilot --data _site/logibot-public --per-day 1
+LOGIBOT_ENABLE_PAID=1 python tools/logibot/server.py --public http://localhost:8771 --port 8771 --search _site/logibot-pilot --data _site/logibot-public --per-day 1
 ```
 
 Then open <http://localhost:8771/logibot/>.

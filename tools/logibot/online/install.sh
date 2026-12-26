@@ -3,6 +3,9 @@
 # as root, from a checkout of ModernMath with online/claude-lock.json in it (see README.md):
 #
 #   bash tools/logibot/online/install.sh
+#
+# It leaves alone what was spent (/var/lib/logibot), and whether LogiBot may spend anything
+# (/etc/systemd/system/logibot.service.d). On a new server, LogiBot may not: there is only the search.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [ "$(id -u)" = 0 ] || { echo "Run this as root."; exit 1; }
@@ -63,6 +66,7 @@ systemctl daemon-reload
 systemctl start logibot-pages.service
 systemctl enable --quiet --now logibot-pages.timer
 systemctl enable --quiet logibot.service
+echo "   LogiBot finishes the questions under way before it starts again: up to six minutes."
 systemctl restart logibot.service
 systemctl reload-or-restart caddy
 
@@ -70,6 +74,11 @@ echo "5. Does it answer?"
 for _ in $(seq 30); do
     if status=$(curl -sf -m 5 -H "Host: $address" http://127.0.0.1:8770/logibot/status); then
         echo "   $status"
+        case $status in
+            *'"ready": true'*) echo "LogiBot answers questions, and spends money for them." ;;
+            *) echo "The search works. LogiBot itself does not answer, and spends nothing. The reason is in"
+               echo "journalctl -u logibot -n 5, and README.md says what to do (Let LogiBot answer; When it is paused)." ;;
+        esac
         echo "LogiBot is at https://$address/logibot/ once that address leads to this server."
         exit 0
     fi

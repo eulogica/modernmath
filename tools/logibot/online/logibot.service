@@ -12,12 +12,17 @@ ExecStart=/opt/logibot/venv/bin/python /opt/logibot/app/server.py \
     --search /var/lib/logibot-pages/current --data /var/lib/logibot \
     --per-address 30 --per-day 5 --per-month 50
 Environment=LOGIBOT_LOCK=/opt/logibot/app/online/claude-lock.json PYTHONDONTWRITEBYTECODE=1
+# 0: the search alone, and nothing is spent. Do not change it here, where the next installation would
+# change it back: README.md, "Let LogiBot answer", says which file switches it on.
+Environment=LOGIBOT_ENABLE_PAID=0
 LoadCredential=anthropic-key:/etc/logibot/anthropic-key
 StateDirectory=logibot
 StateDirectoryMode=0700
 UMask=0077
 Restart=always
 RestartSec=5
+# When it is told to stop, it first finishes the questions under way, so that their cost is known.
+TimeoutStopSec=360
 MemoryMax=600M
 TasksMax=200
 
