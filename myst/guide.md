@@ -183,13 +183,18 @@ the Plünnecke–Ruzsa inequality, approximate groups, the additive energy, and 
 doubling. Another page treats subset sums and dissociated sets, the sets whose subset sums are
 all different. From the theory of discontinuous groups the area treats the Bianchi groups,
 which are given by matrices over the ring of integers of an imaginary quadratic field and act
-on hyperbolic three-space. Its introduction also lists the folders and files of Mathlib on the
+on hyperbolic three-space. From algebraic number theory it treats number fields: the trace, the
+norm, and the discriminant of a finite extension; the ring of integers; the infinite places;
+the finiteness of the class number; and Dirichlet's unit theorem. Its introduction also lists
+the folders and files of Mathlib on the
 subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats the extensions
 of a field, with splitting fields, separable extensions, and the Galois correspondence;
-finite fields; and fields with an order or a topology: ordered fields, real closed fields,
-and topological fields, with absolute values and their completions.
+finite fields; fields with an order or a topology: ordered fields, real closed fields, and
+topological fields, with absolute values and their completions; and fields with a valuation:
+valuation rings, the extensions of a valuation to larger fields, non-Archimedean absolute
+values, the $p$-adic numbers, and Henselian rings, with Hensel's lemma.
 
 [Commutative algebra](#sec-about-commutative-algebra) treats the prime ideals of
 commutative rings, with local rings and rings of fractions; primary decomposition; integral
@@ -224,7 +229,8 @@ on a group, and semirings, such as the tropical semiring.
 fields and over commutative rings, with their ideals, modules, and derivations. It treats
 solvable and nilpotent Lie algebras, with Engel's theorem and Lie's theorem; the Killing form
 and semisimple Lie algebras, with Cartan's criteria; and universal enveloping algebras, with
-the Poincaré–Birkhoff–Witt theorem.
+the Poincaré–Birkhoff–Witt theorem. It also treats root systems, with their Weyl groups, their
+bases, and their Cartan matrices.
 
 [Category theory; homological algebra](#sec-about-category-theory) is the
 language of morphisms, functors, and universal properties in which the other
@@ -256,7 +262,8 @@ one-sided orders on groups: the criteria for their existence, their realisation 
 the real line, Conradian orders, and spaces of orders. Further pages treat generators and
 relations, with Schreier's lemma and finitely presented groups; small cancellation;
 quasi-isometries; hyperbolic and acylindrically hyperbolic groups; Cayley graphs, with their
-word metrics; and the growth of groups. The area treats the homology and cohomology of groups,
+word metrics; the growth of groups; and Coxeter groups, with the exchange property and their
+geometric representation. The area treats the homology and cohomology of groups,
 with bounded cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the
 classification of finitely generated groups and of countable abelian groups by Borel
 reducibility.
@@ -455,6 +462,12 @@ spaces, and deck transformations; orientations and fundamental classes of manifo
 degrees of maps and connected sums; the simplicial volume of closed manifolds; and relative CW
 complexes.
 
+[Global analysis, analysis on manifolds](#sec-about-global-analysis) treats smooth manifolds,
+among them spheres and projective spaces; smooth maps and diffeomorphisms; the derivatives of
+smooth maps and the tangent bundle; smooth partitions of unity; immersions and embeddings, with
+the embedding of compact manifolds in Euclidean spaces; and vector fields, with their Lie
+brackets and their integral curves.
+
 [Probability theory and stochastic processes](#sec-about-probability) treats
 probability spaces, random variables, and independence, with the Borel–Cantelli lemma and
 Kolmogorov's zero-one law.
@@ -476,8 +489,7 @@ The other areas that have an introduction hold few pages or none so far. Their i
 list the folders and files of Mathlib on their subjects, by sub-area and subject: [Several
 complex variables and analytic spaces](#sec-about-several-complex-variables), [Approximations
 and expansions](#sec-about-approximations-and-expansions), [Integral transforms, operational
-calculus](#sec-about-integral-transforms), [Global analysis, analysis on
-manifolds](#sec-about-global-analysis), [Statistics](#sec-about-statistics), [Numerical
+calculus](#sec-about-integral-transforms), [Statistics](#sec-about-statistics), [Numerical
 analysis](#sec-about-numerical-analysis), [Computer science](#sec-about-computer-science),
 [Operations research, mathematical programming](#sec-about-operations-research), and [Game
 theory, economics, finance, and other social and behavioral
