@@ -3551,11 +3551,14 @@ thm:algebra-spectral-mapping:
     checked: 2026-12-24
 
 cor:algebraic-spectrum:
-  - decl: [IsIdempotentElem.spectrum_subset, IsIdempotentElem.finite_spectrum]
+  - decl: [spectrum.subset_polynomial_aeval, IsIdempotentElem.spectrum_subset,
+      IsIdempotentElem.finite_spectrum]
     match: partial
     note: >-
-      The declarations are the case of the idempotent elements.
-    checked: 2026-12-24
+      The first declaration says that q(σ(a)) ⊆ σ(q(a)) for every polynomial q.
+      If q(a) = 0 and A is not zero, then σ(q(a)) = {0}, so the points of σ(a)
+      are zeros of q. The other two are the case of the idempotent elements.
+    checked: 2026-12-26
 
 thm:finite-dimensional-spectrum:
   - decl: spectrum.nonempty_of_isAlgClosed_of_finiteDimensional
@@ -3635,6 +3638,20 @@ def:normed-algebra:
       norm of the unit need not be 1.
     checked: 2026-12-24
 
+prop:unital-renorming:
+  - decl: [TauCeti.LeftRegularNorm, TauCeti.LeftRegularNorm.equiv,
+      TauCeti.LeftRegularNorm.norm_equiv, TauCeti.LeftRegularNorm.norm_equiv_le,
+      TauCeti.LeftRegularNorm.norm_le_norm_equiv_mul_norm_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The algebra with the new norm is the algebra of the operators L_a of left
+      multiplication with the operator norm, so it is a normed algebra, and the
+      last two declarations are the two inequalities. That the norm of the unit
+      is 1 is not stated; it is the norm of the identity operator
+      (ContinuousLinearMap.norm_id in Mathlib).
+    checked: 2026-12-26
+
 prop:l1-unitisation:
   - decl: [WithLp.unitization_norm_def, WithLp.instUnitizationNormedRing, WithLp.instUnitizationNormedAlgebra, WithLp.unitization_isometry_inr, WithLp.instCompleteSpace]
     match: general
@@ -3673,6 +3690,15 @@ prop:closed-maximal-ideals:
       ratio of norm less than 1 converge. The statements for right ideals follow with the opposite ring.
       Mathlib does not state them for two-sided ideals.
     checked: 2026-12-24
+  - decl: [Ideal.isTwoSided_closure,
+      TwoSidedIdeal.topologicalClosure_ne_top_of_isOpen_isUnit]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) for two-sided ideals, in a topological ring whose units form an open
+      set, as in a Banach algebra with a unit (Units.isOpen in Mathlib). (3) for
+      two-sided ideals is not stated.
+    checked: 2026-12-26
 
 prop:quotient-banach-algebra:
   - decl: [Ideal.Quotient.normedCommRing, Ideal.Quotient.normedAlgebra]
@@ -3681,6 +3707,17 @@ prop:quotient-banach-algebra:
       The declarations are the structure of a normed algebra on the quotient of a commutative normed
       algebra with a unit by a closed ideal.
     checked: 2026-12-24
+  - decl: [TwoSidedIdeal.Quotient.nonUnitalNormedRing,
+      TwoSidedIdeal.Quotient.completeSpace,
+      TwoSidedIdeal.Quotient.normedAlgebra, TwoSidedIdeal.Quotient.norm_mk_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The quotient of a normed ring, not necessarily commutative or with a unit,
+      by a closed two-sided ideal, its completeness, the structure of a normed
+      algebra on it if there is a unit, and the formula for the quotient norm.
+      That the unit of the quotient has norm 1 is not stated.
+    checked: 2026-12-26
 
 def:character-space:
   - decl: [WeakDual.characterSpace, WeakDual.CharacterSpace.instNonUnitalAlgHomClass, WeakDual.CharacterSpace.equivAlgHom]
@@ -3709,6 +3746,28 @@ thm:character-space-compact:
       the unit ball. The compactness in (3) is an instance without a name in the file that contains the
       last declaration. Mathlib does not state (2) for an algebra without a unit.
     checked: 2026-12-24
+  - decl: [WeakDual.CharacterSpace.isCompact_union_zero,
+      WeakDual.CharacterSpace.instLocallyCompactSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in (1) and the first claim of (2), for a Banach algebra
+      with or without unit. That the functions â vanish at infinity is not
+      stated.
+    checked: 2026-12-26
+
+prop:characters-unitisation:
+  - decl: [WeakDual.CharacterSpace.unitizationComplAugmentationHomeomorph,
+      WeakDual.CharacterSpace.onePointHomeomorphUnitization]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the homeomorphism of Φ_A onto Φ_{A⁺} without the
+      character that is zero on A; it is φ ↦ φ⁺, and its inverse is the
+      restriction. The second one extends it to the one-point compactification
+      of Φ_A, where this page has the space Φ_A ∪ {0}, whose topology comes from
+      the dual space of A.
+    checked: 2026-12-26
 
 prop:character-kernels:
   - decl: [WeakDual.ker_isMaximal, WeakDual.CharacterSpace.ext_ker]
@@ -3719,6 +3778,21 @@ prop:character-kernels:
     checked: 2026-12-24
 
 # 93 The Gelfand radius
+
+thm:automatic-continuity-characters:
+  - decl: [NonUnitalAlgHom.continuous_of_nonUnitalJacobson_eq_bot,
+      TauCeti.mem_nonUnitalJacobson_iff_forall_nonUnitalAlgHom_apply_eq_zero,
+      RingNorm.exists_le_mul_and_le_mul_of_nonUnitalJacobson_eq_bot]
+    source: tauceti
+    match: partial
+    note: >-
+      For complex scalars. The first declaration is the theorem for a
+      commutative Banach algebra B whose Jacobson radical is zero, which by the
+      second one means that the characters separate the points of B; an algebra
+      whose points are separated by characters is commutative. The third one is
+      the last claim, for all complex algebras whose Jacobson radical is zero.
+      The case of real scalars is not stated.
+    checked: 2026-12-26
 
 def:gelfand-radius:
   - decl: [gelfandRadius, gelfandRadius_nonneg]
@@ -3770,6 +3844,15 @@ thm:spectral-radius-gelfand-radius:
       and the second declaration says that it is a maximum. The last declaration is the formula with the
       limit. The case without a unit is not stated.
     checked: 2026-12-24
+  - decl: TauCeti.spectralRadius_eq_gelfandRadius_toLp_inr
+    source: tauceti
+    match: partial
+    note: >-
+      The case without a unit: the spectral radius, which is the supremum of |λ|
+      for λ in the quasispectrum, is the Gelfand radius of a in the unitisation
+      with the ℓ¹-norm, in which the powers of a have the same norms as in A.
+      That the supremum is a maximum is not stated for this case.
+    checked: 2026-12-26
 
 prop:resolvent-derivative:
   - decl: [isOpen_resolventSet, spectrum.hasDerivAt_resolvent_const_left, resolvent_tendsto_cobounded]
@@ -3813,6 +3896,17 @@ cor:spectral-permanence-complement:
 
 # 95 The exponential function
 
+thm:spectrum-generated-subalgebra:
+  - decl: [Subalgebra.spectrum_eq_union_sUnion_connectedComponentIn,
+      Subalgebra.isBounded_connectedComponentIn_spectrum_compl]
+    match: partial
+    note: >-
+      For every closed subalgebra the spectrum in the subalgebra is the union of
+      the spectrum in A and of some bounded components of its complement. That
+      all bounded components occur for the subalgebra generated by one element
+      was not found.
+    checked: 2026-12-26
+
 def:banach-exponential:
   - decl: [NormedSpace.exp, NormedSpace.exp_eq_tsum]
     match: definition
@@ -3829,6 +3923,12 @@ prop:exponential-continuous:
       The declarations are the absolute convergence of the series, its sum, the value at 0, and the
       continuity. The two estimates are not stated.
     checked: 2026-12-24
+  - decl: TauCeti.norm_exp_sub_one_le
+    source: tauceti
+    match: partial
+    note: >-
+      The first estimate. The estimate for ‖exp(a) − exp(b)‖ was not found.
+    checked: 2026-12-26
 
 thm:exponential-sum:
   - decl: [NormedSpace.exp_add_of_commute, NormedSpace.exp_sum_of_commute, NormedSpace.exp_nsmul, NormedSpace.isUnit_exp, NormedSpace.invOf_exp]
@@ -3858,6 +3958,13 @@ thm:exponential-spectrum:
     note: >-
       The declaration is the first statement. Mathlib does not state the equality for complex scalars.
     checked: 2026-12-24
+  - decl: spectrum.map_exp
+    source: tauceti
+    match: partial
+    note: >-
+      The equality for complex scalars. The link to Mathlib is the first claim,
+      so the two together give the theorem.
+    checked: 2026-12-26
 
 prop:exponential-involution:
   - decl: [NormedSpace.star_exp, IsSelfAdjoint.exp, NormedSpace.exp_mem_unitary_of_mem_skewAdjoint, IsSelfAdjoint.smul_mem_skewAdjoint, selfAdjoint.expUnitary]
@@ -3875,6 +3982,37 @@ thm:banach-logarithm:
       The declarations are the logarithm as the sum of the series. Mathlib does not state that the series
       converges or that the exponential of the logarithm is a.
     checked: 2026-12-24
+  - decl: [NormedSpace.hasSum_log_of_norm_sub_one_lt_one,
+      NormedSpace.one_le_logSeries_radius,
+      NormedSpace.exp_log_of_norm_sub_one_lt_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of the series to the logarithm for ‖a − 1‖ < 1, and
+      exp(log(a)) = a. The absolute convergence is not stated in this form; the
+      second declaration says that the radius of convergence of the series is at
+      least 1.
+    checked: 2026-12-26
+
+thm:unit-group-component:
+  - decl: [TauCeti.closure_range_expUnit_eq_connectedComponentOfOne,
+      TauCeti.mem_connectedComponentOfOne_iff_exists_prod_exp]
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim of (1), for real Banach algebras and so also for complex
+      ones: the connected component of the unit is the subgroup generated by the
+      exponentials, and its elements are the products of exponentials. That it
+      is open, (2), and (3) are not stated.
+    checked: 2026-12-26
+
+ex:exponentials:
+  - decl: [NormedSpace.exp_eq_one_add_of_sq_eq_zero, IsIdempotentElem.exp_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      (1) and (2). The matrices in (3) and (4) are not treated.
+    checked: 2026-12-26
 
 thm:quaternion-exponential:
   - decl: [Quaternion.exp_eq, Quaternion.norm_exp]
@@ -3901,6 +4039,13 @@ thm:multiplicative-norms:
       sentence of (2), for a commutative field with a multiplicative norm. The case of the quaternions is
       not in Mathlib.
     checked: 2026-12-24
+  - decl: [AlgEquiv.abs_apply_of_real, AlgEquiv.norm_apply_of_complex]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim in (2) that every isomorphism φ onto ℝ or ℂ satisfies |φ(a)| =
+      ‖a‖. The case of the quaternions was not found.
+    checked: 2026-12-26
 
 # 97 Sobolev spaces
 
