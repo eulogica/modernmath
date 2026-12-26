@@ -1,0 +1,11 @@
+# Every night, and at the next start if the server was off.
+[Unit]
+Description=New pages of ModernMath for LogiBot, every night
+
+[Timer]
+OnCalendar=*-*-* 03:30
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

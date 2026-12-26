@@ -1,0 +1,47 @@
+# LogiBot in public. install.sh puts this file in /etc/systemd/system; online/README.md says more.
+[Unit]
+Description=LogiBot, which answers questions about ModernMath
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=logibot
+ExecStart=/opt/logibot/venv/bin/python /opt/logibot/app/server.py \
+    --public https://ask.modernmath.com --port 8770 \
+    --search /var/lib/logibot-pages/current --data /var/lib/logibot \
+    --per-address 30 --per-day 5 --per-month 50
+Environment=LOGIBOT_LOCK=/opt/logibot/app/online/claude-lock.json PYTHONDONTWRITEBYTECODE=1
+LoadCredential=anthropic-key:/etc/logibot/anthropic-key
+StateDirectory=logibot
+StateDirectoryMode=0700
+UMask=0077
+Restart=always
+RestartSec=5
+MemoryMax=600M
+TasksMax=200
+
+# It needs the network, its own folder and nothing else.
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectProc=invisible
+ProtectClock=yes
+ProtectHostname=yes
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+
+[Install]
+WantedBy=multi-user.target
