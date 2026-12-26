@@ -105,6 +105,7 @@ $\{(x,y):(y,x)\in F\}^y=F_y$ for $F\in\mathcal{B}\otimes\mathcal{A}$.
 
 \begin{theorem}[Tonelli's theorem]\label{thm:tonelli}
 \uses{def:product-measure, def:lebesgue-integral}
+\origin{\cite[no.~1, pp.~246--248]{Tonelli1909}}
 \source{\cite[Proposition~5.2.1 and Exercise~5.2.3]{Cohn2013}; \cite[Theorem~18.3]{Billingsley1995}; \cite[Theorem~1.29]{Kallenberg2021}}
 Let $\mu$ be a measure on $X$, let $\nu$ be an s-finite measure on $Y$, and let $f\colon X\times Y\to[0,\infty]$ be measurable. Then
 \[
@@ -127,6 +128,7 @@ claims follow from Corollary~\ref{cor:measurable-function-induction}.
 
 \begin{theorem}[Fubini's theorem]\label{thm:fubini}
 \uses{def:product-measure, def:integrable-function}
+\origin{\cite[no.~1, p.~608]{Fubini1907}; \cite[no.~1, p.~248]{Tonelli1909}}
 \source{\cite[Theorem~5.2.2]{Cohn2013}; \cite[Theorem~18.3]{Billingsley1995}; \cite[Theorem~1.29]{Kallenberg2021}}
 Let $\mu$ be a measure on $X$, let $\nu$ be an s-finite measure on $Y$, and let $f\colon X\times Y\to\mathbb{K}$ be measurable.
 \begin{enumerate}
@@ -383,9 +385,16 @@ Let $\lambda$ be Lebesgue measure.
 \history
 
 A first version of the theorem on iterated integrals is due to Lebesgue. In his thesis he computed the double integral of a bounded
-function by two successive simple integrals \cite[nos.~37--39]{Lebesgue1902}. For unbounded functions Fubini \cite{Fubini1907} and Tonelli
-\cite{Tonelli1909} extended the theorem, as Kallenberg reports \cite[p.~853]{Kallenberg2021}. We have not seen these two papers. In 1910
-Lebesgue stated it for functions of several variables, with a proof that rests on monotone sequences \cite[p.~430]{Lebesgue1910}.
+function by two successive simple integrals \cite[nos.~37--39]{Lebesgue1902}. In 1907 Fubini proved that the integral of any integrable
+function over a region of the plane, whether the function is bounded or not, is equal to the two iterated integrals \cite[no.~1,
+p.~608]{Fubini1907}. He noted that Beppo Levi had mentioned this theorem in a footnote of the memoir of 1906 on Dirichlet's principle
+\cite{Levi1906}; we have not seen that footnote. Fubini left open whether the equality follows if only an iterated integral is known to
+exist; he could prove this in special cases, such as that of a bounded function \cite[p.~614]{Fubini1907}. Tonelli gave the answer in 1909,
+in a note on integration by parts. A nonnegative measurable function on a rectangle that has a finite iterated integral is integrable, and
+so all three integrals are equal. The same holds for a measurable function $f$ if $|f|$ has a finite iterated integral \cite[no.~1,
+pp.~246--248]{Tonelli1909}. The proof uses Fubini's theorem and Levi's theorem on monotone sequences. Kallenberg also names Lebesgue,
+Fubini, and Tonelli in this order \cite[p.~853]{Kallenberg2021}. In 1910 Lebesgue stated the theorem for functions of several variables,
+with a proof that rests on monotone sequences \cite[p.~430]{Lebesgue1910}.
 
 The construction of the product by integrating the measures of the sections follows Cohn \cite[Chapter~5]{Cohn2013} and Billingsley
 \cite[Section~18]{Billingsley1995}. The extension to s-finite measures is an exercise in Cohn's book, and Mathlib has the results in this

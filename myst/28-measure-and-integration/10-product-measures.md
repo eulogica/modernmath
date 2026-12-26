@@ -392,9 +392,16 @@ Let $\lambda$ be Lebesgue measure.
 % history
 
 A first version of the theorem on iterated integrals is due to Lebesgue. In his thesis he computed the double integral of a bounded
-function by two successive simple integrals (nos. 37–39 of {cite}`Lebesgue1902`). For unbounded functions Fubini {cite:p}`Fubini1907` and Tonelli
-{cite:p}`Tonelli1909` extended the theorem, as Kallenberg reports (p. 853 of {cite}`Kallenberg2021`). We have not seen these two papers. In 1910
-Lebesgue stated it for functions of several variables, with a proof that rests on monotone sequences (p. 430 of {cite}`Lebesgue1910`).
+function by two successive simple integrals (nos. 37–39 of {cite}`Lebesgue1902`). In 1907 Fubini proved that the integral of any integrable
+function over a region of the plane, whether the function is bounded or not, is equal to the two iterated integrals (no. 1, p. 608 of
+{cite}`Fubini1907`). He noted that Beppo Levi had mentioned this theorem in a footnote of the memoir of 1906 on Dirichlet's principle
+{cite:p}`Levi1906`; we have not seen that footnote. Fubini left open whether the equality follows if only an iterated integral is known to
+exist; he could prove this in special cases, such as that of a bounded function (p. 614 of {cite}`Fubini1907`). Tonelli gave the answer in
+1909, in a note on integration by parts. A nonnegative measurable function on a rectangle that has a finite iterated integral is
+integrable, and so all three integrals are equal. The same holds for a measurable function $f$ if $|f|$ has a finite iterated integral (no.
+1, pp. 246–248 of {cite}`Tonelli1909`). The proof uses Fubini's theorem and Levi's theorem on monotone sequences. Kallenberg also names
+Lebesgue, Fubini, and Tonelli in this order (p. 853 of {cite}`Kallenberg2021`). In 1910 Lebesgue stated the theorem for functions of
+several variables, with a proof that rests on monotone sequences (p. 430 of {cite}`Lebesgue1910`).
 
 The construction of the product by integrating the measures of the sections follows Cohn (Chapter 5 of {cite}`Cohn2013`) and Billingsley
 (Section 18 of {cite}`Billingsley1995`). The extension to s-finite measures is an exercise in Cohn's book, and Mathlib has the results in this
