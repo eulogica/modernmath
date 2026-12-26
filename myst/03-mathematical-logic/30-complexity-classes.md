@@ -660,7 +660,7 @@ and the example is {prf:ref}`cor-cc-additive-counterexample`.
 :::
 
 For ranges of continuous linear maps between separable Fréchet spaces the
-first assertion already follows from{prf:ref}`thm-bdp-restrictions`; its consequence for coefficient
+first assertion already follows from {prf:ref}`thm-bdp-restrictions`; its consequence for coefficient
 spaces of Schauder bases is {prf:ref}`cor-cc-coefficient-spaces`.
 
 :::{prf:lemma}

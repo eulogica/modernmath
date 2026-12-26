@@ -34,7 +34,7 @@ is dense.
 
 :::{prf:proof}
 
-*Proof of Hjorth's version.* If $X$ is empty there is nothing to prove. Otherwise let $C$ be a comeagre set
+*Proof of the last statement.* If $X$ is empty there is nothing to prove. Otherwise let $C$ be a comeagre set
 on which $f$ is continuous. By
 {prf:ref}`cor-comeagre-translates` the points $x$ with $g\cdot x\in C$ for
 comeagre many $g\in G$ form a comeagre set, which is nonempty

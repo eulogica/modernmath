@@ -6,7 +6,7 @@ of subsets of $X$, the uniformity of $\mathfrak{S}$-convergence describes unifor
 $\mathfrak{S}$ ({prf:ref}`def-s-convergence` and {prf:ref}`prop-s-convergence`). Uniform convergence,
 pointwise convergence, and compact convergence are special cases. If $Y$ is complete, these spaces are complete, and
 under a condition on $\mathfrak{S}$ the continuous maps form a closed subset
-({prf:ref}`thm-function-space-complete`). The section also treats metrics for uniform convergence
+({prf:ref}`thm-function-space-complete`). The page also treats metrics for uniform convergence
 ({prf:ref}`prop-uniform-metric`), the maps between spaces of maps ({prf:ref}`prop-s-convergence-maps`),
 and the continuity of the evaluation map ({prf:ref}`prop-evaluation-continuity`).
 
