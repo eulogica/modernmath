@@ -60,6 +60,14 @@ thm:commutative-gelfand-naimark:
       isometric. The non-unital case, onto C_0 of the maximal ideal space, is
       not part of the declaration.
     checked: 2026-11-29
+  - decl: [TauCeti.nonUnitalGelfandStarTransform, TauCeti.compactSpace_characterSpace_iff_isUnital]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the *-isomorphism a ↦ (χ ↦ χ(a)) of a commutative C*-algebra A, with or without
+      unit, onto the algebra C₀ of its space of characters. It is isometric, as every *-isomorphism of
+      C*-algebras. The second one says that the space of characters is compact exactly when A has a unit.
+    checked: 2026-12-26
 
 def:banach-algebra:
   - decl:
@@ -2242,37 +2250,50 @@ ex:cstar-algebras:
     checked: 2026-12-24
 
 prop:unitisation:
-  - decl: Unitization.instCStarAlgebra
+  - decl: [Unitization.instCStarAlgebra, Unitization.norm_eq_sup, Unitization.isometry_inr]
     match: partial
     note: >-
-      The unitisation of any C*-algebra A is a C*-algebra. The norm of (a, λ) is the maximum of |λ| and of the
-      norm of the multiplication operator, which is the norm of this statement if A has no unit. That A is a
-      maximal ideal of codimension one is not stated.
-    checked: 2026-12-24
+      The unitisation of any C*-algebra A is a C*-algebra that contains A isometrically. The norm of (a, λ) is
+      the maximum of |λ| and of the norm of the operator of left multiplication b ↦ ab + λb, which is the norm
+      of this statement if A has no unit. That A is a maximal ideal of codimension one is not stated.
+    checked: 2026-12-26
+  - decl: Unitization.norm_rightAction_eq_norm
+    source: tauceti
+    match: partial
+    note: >-
+      If A has no unit, the norm of (a, λ) is that of the operator b ↦ ba + λb of right multiplication on A
+      alone, so that the maximum with |λ| is not needed. The operator of this statement is that of left
+      multiplication, which has the same norm because the involution is isometric.
+    checked: 2026-12-26
 
 prop:normal-norm:
-  - decl: [IsSelfAdjoint.norm_pow_two_pow, IsSelfAdjoint.spectralRadius_eq_nnNorm, IsStarNormal.spectralRadius_eq_nnNorm]
-    match: partial
+  - decl: [IsSelfAdjoint.norm_pow_two_pow, IsSelfAdjoint.spectralRadius_eq_nnNorm, IsStarNormal.spectralRadius_eq_nnNorm, Unitization.norm_inr]
+    match: same
     note: >-
-      The first declaration holds in every C*-algebra. The other two are the equation ‖a‖ = r(a) for
-      self-adjoint and for normal elements of a C*-algebra with unit.
-    checked: 2026-12-24
+      The first declaration holds in every C*-algebra. The next two are the equation ‖a‖ = r(a) for
+      self-adjoint and for normal elements of a C*-algebra with unit. In an algebra without unit the spectrum
+      is that in the unitisation, and the equation follows there, because the unitisation contains the algebra
+      isometrically (the last declaration).
+    checked: 2026-12-26
 
 cor:unique-norm:
-  - decl: [CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq, StarAlgEquiv.norm_map]
-    match: partial
+  - decl: [CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq, Unitization.norm_inr, StarAlgEquiv.norm_map]
+    match: same
     note: >-
-      The first declaration is the formula for the norm in a C*-algebra with unit. The second one says that
-      *-isomorphisms of C*-algebras, with or without unit, preserve the norm. For the identity map this is the
-      uniqueness of the norm.
-    checked: 2026-12-24
+      The first declaration is the formula for the norm in a C*-algebra with unit. For an algebra without unit
+      it is applied in the unitisation, which contains the algebra isometrically (the second one). The third
+      one says that *-isomorphisms of C*-algebras, with or without unit, preserve the norm. For the identity
+      map this is the uniqueness of the norm.
+    checked: 2026-12-26
 
 cor:spectrum-special:
-  - decl: [IsSelfAdjoint.mem_spectrum_eq_re, spectrum.subset_circle_of_unitary]
-    match: partial
+  - decl: [IsSelfAdjoint.mem_spectrum_eq_re, isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts, spectrum.subset_circle_of_unitary]
+    match: same
     note: >-
-      Both declarations are about algebras with unit.
-    checked: 2026-12-24
+      The first and the third declaration are about algebras with unit. The second one is about all
+      C*-algebras: it says that an element is self-adjoint if and only if it is normal and its quasi-spectrum
+      is real. The quasi-spectrum is the spectrum in the unitisation.
+    checked: 2026-12-26
 
 thm:gelfand-duality:
   - decl: [gelfandStarTransform, gelfandStarTransform_naturality, WeakDual.CharacterSpace.homeoEval, WeakDual.CharacterSpace.homeoEval_naturality, WeakDual.CharacterSpace.compContinuousMap, WeakDual.CharacterSpace.compContinuousMap_comp]
@@ -2300,6 +2321,50 @@ thm:approximate-unit:
       where a is positive and ‖a‖ < 1. The last declaration says that the positive elements of norm less than
       1 are a directed set. The sequence for separable algebras is not stated.
     checked: 2026-12-24
+  - decl: TauCeti.CStarAlgebra.exists_seq_monotone_isIncreasingApproximateUnit_of_separableSpace
+    source: tauceti
+    match: partial
+    note: >-
+      In a separable C*-algebra there is an increasing sequence of positive elements of norm less than 1 that
+      is an approximate unit. With the declarations of Mathlib this gives the whole statement.
+    checked: 2026-12-26
+
+lem:ideals-selfadjoint:
+  - decl: [TwoSidedIdeal.star_mem_of_isClosed, Ideal.star_mem_of_isClosed]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is the case of an algebra with unit. In both the ideal is a closed two-sided
+      ideal, without the assumption that it is a complex subspace.
+    checked: 2026-12-26
+
+def:hereditary:
+  - decl: TauCeti.IsHereditary
+    source: tauceti
+    match: definition
+    note: >-
+      The condition 0 ≤ a ≤ b, b ∈ B ⇒ a ∈ B, for any subset B of an ordered set with a zero. A hereditary
+      C*-subalgebra is a closed *-subalgebra with this property.
+    checked: 2026-12-26
+
+thm:ideals-hereditary:
+  - decl: [TwoSidedIdeal.isHereditary_of_isClosed, TwoSidedIdeal.mem_of_star_mul_self_mem_of_isClosed]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration says that closed two-sided ideals are hereditary, so that a*a lies in J if a*a ≤ b
+      and b ∈ J. The second one says that then a lies in J.
+    checked: 2026-12-26
+
+thm:quotients-cs:
+  - decl: [TwoSidedIdeal.Quotient.nonUnitalCStarAlgebra, TwoSidedIdeal.Quotient.cstarAlgebra, TwoSidedIdeal.Quotient.mk_star, TwoSidedIdeal.Quotient.mkStarAlgHom]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the structure of a C*-algebra on the quotient by a closed two-sided
+      ideal, with the quotient norm, for algebras without and with unit. The third one is the formula for the
+      involution, and the last one is the quotient map as a *-homomorphism.
+    checked: 2026-12-26
 
 thm:homomorphisms:
   - decl: [NonUnitalStarAlgHom.norm_apply_le, NonUnitalStarAlgHom.norm_map, NonUnitalStarAlgHom.isometry]
@@ -2308,6 +2373,24 @@ thm:homomorphisms:
       The declarations say that a *-homomorphism does not increase the norm and that an injective one is
       isometric. That the image is closed, and the factorisation, are not stated.
     checked: 2026-12-24
+  - decl: [NonUnitalStarAlgHom.isClosed_setRange, NonUnitalStarAlgHom.quotientKerEquivRange, NonUnitalStarAlgHom.isometry_quotientKerHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The image is closed, the quotient A/ker π is *-isomorphic to it, and the injective homomorphism of A/ker
+      π into B is isometric. With the declarations of Mathlib this gives the whole statement, except that the
+      norm of a non-zero homomorphism is not less than 1. This follows because the quotient map takes the open
+      unit ball of A onto that of A/ker π.
+    checked: 2026-12-26
+
+cor:second-isomorphism:
+  - decl: TwoSidedIdeal.isClosed_sup
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which B is an ideal too: the sum of two closed two-sided ideals is closed. The isomorphism
+      of the quotients was not found in either library.
+    checked: 2026-12-26
 
 cor:spectral-permanence:
   - decl: [StarSubalgebra.spectrum_eq, StarSubalgebra.coe_isUnit]
@@ -2315,6 +2398,102 @@ cor:spectral-permanence:
     note: >-
       The subalgebra is a closed *-subalgebra that contains the unit.
     checked: 2026-12-24
+
+thm:hereditary-left-ideals:
+  - decl: [TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoClosedLeftIdeal, TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoProperCone, ProperCone.leftIdeal, NonUnitalStarSubalgebra.positiveCone_starSubalgebra_leftIdeal, NonUnitalStarSubalgebra.coe_closedLeftIdeal_eq_univ_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the isomorphism of ordered sets B ↦ {x : x*x ∈ B}, with the inverse L ↦ L ∩ L*,
+      from the hereditary C*-subalgebras to the closed left ideals. The second one is the isomorphism B ↦ B ∩
+      A₊ onto the closed hereditary cones in A₊, and the next two are the map C ↦ L(C) and the equation (L(C)
+      ∩ L(C)*) ∩ A₊ = C. The last one is the equation AB = {x : x*x ∈ B}.
+    checked: 2026-12-26
+
+prop:hereditary-generated:
+  - decl: [TauCeti.IsHereditary.mul_mem, TauCeti.IsHereditary.star_mul_mul_mem_of_star_mul_self_mem, NonUnitalStarSubalgebra.isHereditary_topologicalClosure_starMulMul, TauCeti.CStarAlgebra.hereditarySubalgebra_le_iff, TauCeti.CStarAlgebra.exists_isStrictlyPositive_of_separableSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), for hereditary *-subalgebras that need not be closed. For (2): the closure
+      of x*Ax is hereditary, every hereditary *-subalgebra that contains x*x contains x*Ax, and for
+      self-adjoint a the closure of aAa is the smallest hereditary C*-subalgebra that contains a. The equation
+      of the two closures is not stated. For (3), the last declaration, applied to B, gives a strictly
+      positive element h of B, so that hBh is dense in B. The formula for h is not stated.
+    checked: 2026-12-26
+
+prop:hereditary-ideals:
+  - decl: [NonUnitalStarSubalgebra.closedIdealOrderIso, NonUnitalStarSubalgebra.closedIdeal, NonUnitalStarSubalgebra.restrictIdeal, NonUnitalStarSubalgebra.inducedClosedIdeal]
+    source: tauceti
+    match: partial
+    note: >-
+      The two maps I ↦ I ∩ B and J ↦ closed linear span of AJA are inverse to each other, and are isomorphisms
+      of ordered sets. This is the whole statement except for the equation of I ∩ B with the closure of BIB,
+      which is not stated.
+    checked: 2026-12-26
+
+def:strictly-positive:
+  - decl: [TauCeti.CStarAlgebra.IsStrictlyPositive, TauCeti.CStarAlgebra.isStrictlyPositive_tfae, TauCeti.CStarAlgebra.isStrictlyPositive_iff_of_unital, TauCeti.CStarAlgebra.strictlyPositiveApproximateUnit]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition asks that hAh be dense in A. The second declaration is the equivalence with the density
+      of hA and with the condition on the positive functionals. In place of the sequence h^(1/n) it has the
+      sequence h(1/(n+1) + h)⁻¹, for h of any norm. The third one is the remark on algebras with unit. That A
+      is σ-unital is not a definition of its own there, but it is written out as the existence of a sequence
+      that is an approximate unit.
+    checked: 2026-12-26
+
+prop:sigma-unital:
+  - decl: [TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit, TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_monotone_isIncreasingApproximateUnit, TauCeti.CStarAlgebra.isStrictlyPositive_tsum_of_forall_apply_eq_zero_imp_eq_zero, TauCeti.CStarAlgebra.exists_isStrictlyPositive_of_separableSpace, TauCeti.CStarAlgebra.isStrictlyPositive_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalence, the second one with an increasing sequence. The third
+      one says that a sum of positive elements is strictly positive if no non-zero positive functional
+      vanishes on all of them, which holds for the elements 2⁻ⁿhₙ. The last two are the cases of separable
+      algebras and of algebras with unit. The assertion on C₀(X) was not found.
+    checked: 2026-12-26
+
+def:mvn-equivalence:
+  - decl: [TauCeti.IsPartialIsometry, Matrix.IsMurrayVonNeumannEquivalent, Matrix.isMurrayVonNeumannEquivalent_iff_exists_isPartialIsometry, VonNeumannAlgebra.ProjectionEquivalent, VonNeumannAlgebra.ProjectionSubequivalent]
+    source: tauceti
+    match: definition
+    note: >-
+      The second declaration defines the equivalence for projections in matrices of any two sizes over a
+      *-ring; for matrices of size one it is the equivalence of this definition. It asks for any element v
+      with v*v = p and vv* = q, which is a partial isometry because p is a projection. The last two
+      declarations define equivalence and subordination of the projections of a von Neumann algebra. For a
+      C*-algebra, subordination has no name there, but its condition is written out in
+      Proposition~\ref{prop:cuntz-subequivalence}.
+    checked: 2026-12-26
+
+prop:close-projections-unitary:
+  - decl: [IsStarProjection.exists_mem_unitary_mul_mul_star_eq_of_norm_sub_lt_one, IsStarProjection.exists_star_mul_self_eq_of_norm_sub_lt_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is for algebras with unit, and gives a unitary v with ‖v - 1‖ ≤ √2 ‖p - q‖. For an
+      algebra without unit it is applied in the unitisation. The second one is the equivalence of p and q,
+      with or without unit.
+    checked: 2026-12-26
+
+def:cuntz-subequivalence:
+  - decl: [TauCeti.CuntzLE, TauCeti.cuntzLE_iff_exists_tendsto]
+    source: tauceti
+    match: definition
+    note: >-
+      CuntzLE b a says that b is in the closure of the set of the elements x*ax. The second declaration is the
+      form with a sequence. The relation ≈ is CuntzLE in both directions.
+    checked: 2026-12-26
+
+prop:cuntz-subequivalence:
+  - decl: [TauCeti.CuntzLE.refl, TauCeti.CuntzLE.trans, TauCeti.cuntzLE_iff_exists_star_mul_self_eq_and_mul_star_self_le, TauCeti.cuntzLE_star_mul_mul, TauCeti.CuntzLE.of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      All parts except x*x ≈ xx*, which is not stated.
+    checked: 2026-12-26
 
 def:von-neumann-algebra:
   - decl: [VonNeumannAlgebra, VonNeumannAlgebra.commutant]
