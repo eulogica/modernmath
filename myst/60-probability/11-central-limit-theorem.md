@@ -104,10 +104,10 @@ $\delta>0$, so it tends to $0$.
 :::{prf:corollary} Normal approximation of binomial distributions
 :label: cor-de-moivre-laplace
 
-Let $0<p<1$, and let $B_n$ have the binomial distribution with the parameters $n$ and $p$. For all real numbers $a<b$
+Let $0<p<1$, and let $B_n$ have the binomial distribution with the parameters $n$ and $p$. For all real numbers $a<b$ and $n\to\infty$
 
 $$
-P\big(np+a\sqrt{np(1-p)}\leq B_n\leq np+b\sqrt{np(1-p)}\big)\longrightarrow\frac1{\sqrt{2\pi}}\int_a^be^{-x^2/2}\,dx\qquad(n\to\infty) .
+P\big(np+a\sqrt{np(1-p)}\leq B_n\leq np+b\sqrt{np(1-p)}\big)\longrightarrow\frac1{\sqrt{2\pi}}\int_a^be^{-x^2/2}\,dx .
 $$
 :::
 
@@ -119,7 +119,8 @@ variance $p(1-p)$, and $X_1+\dots+X_n$ has the same distribution as $B_n$ ({prf:
 
 The theorem refines the law of large numbers: the mean $\frac1n(X_1+\dots+X_n)$ differs from $m$ by a random quantity of the order
 $\frac1{\sqrt n}$. The second moment cannot be omitted. If the variables $X_k$ have a Cauchy distribution, then the means have the same
-distribution for every $n$ ({prf:ref}`prop-cauchy-distributions`), and no normalisation leads to a normal distribution.
+distribution for every $n$ ({prf:ref}`prop-cauchy-distributions`), and no normalisation leads to a normal
+distribution with a positive variance.
 
 (sec-clt-lindeberg)=
 ## Lindeberg's theorem

@@ -102,9 +102,9 @@ $\delta>0$, so it tends to $0$.
 \begin{corollary}[Normal approximation of binomial distributions]\label{cor:de-moivre-laplace}
 \uses{def:binomial-geometric-poisson, def:normal-distribution}
 \source{\cite[Example~27.1, p.~358]{Billingsley1995}}
-Let $0<p<1$, and let $B_n$ have the binomial distribution with the parameters $n$ and $p$. For all real numbers $a<b$
+Let $0<p<1$, and let $B_n$ have the binomial distribution with the parameters $n$ and $p$. For all real numbers $a<b$ and $n\to\infty$
 \[
-P\big(np+a\sqrt{np(1-p)}\leq B_n\leq np+b\sqrt{np(1-p)}\big)\longrightarrow\frac1{\sqrt{2\pi}}\int_a^be^{-x^2/2}\,dx\qquad(n\to\infty) .
+P\big(np+a\sqrt{np(1-p)}\leq B_n\leq np+b\sqrt{np(1-p)}\big)\longrightarrow\frac1{\sqrt{2\pi}}\int_a^be^{-x^2/2}\,dx .
 \]
 \end{corollary}
 
@@ -117,7 +117,8 @@ Theorem~\ref{thm:central-limit-theorem} applies.
 
 The theorem refines the law of large numbers: the mean $\frac1n(X_1+\dots+X_n)$ differs from $m$ by a random quantity of the order
 $\frac1{\sqrt n}$. The second moment cannot be omitted. If the variables $X_k$ have a Cauchy distribution, then the means have the same
-distribution for every $n$ (Proposition~\ref{prop:cauchy-distributions}), and no normalisation leads to a normal distribution.
+distribution for every $n$ (Proposition~\ref{prop:cauchy-distributions}), and no normalisation leads to a normal
+distribution with a positive variance.
 
 \subsection{Lindeberg's theorem}\label{sec:clt-lindeberg}
 

@@ -15,7 +15,7 @@ It also contains the definition ({prf:ref}`def-characteristic-function`) and the
 ({prf:ref}`prop-rules-for-characteristic-functions`); examples ({prf:ref}`ex-characteristic-functions`); the characterisation of
 independence ({prf:ref}`cor-independence-characteristic-functions`); the derivatives and the Taylor formula
 ({prf:ref}`thm-derivatives-characteristic-functions`); a bound for the measure of the complement of an interval
-({prf:ref}`prop-tail-bound-characteristic-functions`); and the theorem of Cramér and Wold on projections to lines
+({prf:ref}`prop-tail-bound-characteristic-functions`); and the Cramér–Wold theorem on projections to lines
 ({prf:ref}`cor-cramer-wold`).
 
 **Conventions.** On this page $E$ is a real normed space with the $\sigma$-algebra of its Borel sets, and $E^{*}$ is the space of
