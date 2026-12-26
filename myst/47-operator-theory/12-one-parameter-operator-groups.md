@@ -173,7 +173,7 @@ Af=mf,\qquad D(A)=\{f\in L^2(\mu):mf\in L^2(\mu)\},
 $$
 is self-adjoint, and $e^{itA}$ is the multiplication by $e^{itm}$.
 
-Let $\mathcal{F}$ be the Fourier transform on $L^2(\mathbb{R}^n)$, which is unitary ({prf:ref}`thm-fourier-plancherel`), and let $m\colon\mathbb{R}^n\to\mathbb{R}$ be measurable. The operators $\mathcal{F}^{-1}e^{itm}\mathcal{F}$ form a strongly continuous unitary group, and by {prf:ref}`prop-generator-constructions`(2) its generator is $i\,m(D)$ with $m(D)f=\mathcal{F}^{-1}(m\,\mathcal{F}f)$ on the space of the $f\in L^2(\mathbb{R}^n)$ with $m\,\mathcal{F}f\in L^2(\mathbb{R}^n)$. For $m(\xi)=-|\xi|^2$ we have $m(D)f=\Delta f$ for all $f\in\mathcal{S}$ ({prf:ref}`prop-fourier-schwartz`). We write $\Delta$ for $m(D)$ also on the whole domain. The group $e^{it\Delta}$ solves the free Schrödinger equation $u'=i\Delta u$.
+Let $\mathcal{F}$ be the Fourier transform on $L^2(\mathbb{R}^n)$, which is unitary ({prf:ref}`thm-fourier-plancherel`), and let $m\colon\mathbb{R}^n\to\mathbb{R}$ be measurable. The operators $\mathcal{F}^{-1}e^{itm}\mathcal{F}$ form a strongly continuous unitary group, and by {prf:ref}`prop-generator-constructions`(2) its generator is $i\,m(D)$ with $m(D)f=\mathcal{F}^{-1}(m\,\mathcal{F}f)$ on the space of the $f\in L^2(\mathbb{R}^n)$ with $m\,\mathcal{F}f\in L^2(\mathbb{R}^n)$. For $m(\xi)=-|\xi|^2$ we have $m(D)f=\Delta f$ for all $f$ in the Schwartz space $\mathcal{S}$ ({prf:ref}`def-schwartz-space` and {prf:ref}`prop-fourier-schwartz`). We write $\Delta$ for $m(D)$ also on the whole domain. The group $e^{it\Delta}$ solves the free Schrödinger equation $u'=i\Delta u$.
 :::
 
 :::{prf:example} Translation group
@@ -227,9 +227,10 @@ of the functions $t\mapsto\langle U(t)x,y\rangle$ is sufficient (Theorem VIII.9 
 {cite}`ReedSimon1980`). Their book and that of Schmüdgen construct $e^{itA}$ by the spectral
 theorem for self-adjoint operators (Section VIII.4 of {cite}`ReedSimon1980`; Section 6.1 of
 {cite}`Schmudgen2012`). Yosida derived the theorem in 1948 from his representation of contraction
-semigroups (Section 4 of {cite}`Yosida1948`), and Schmüdgen gives a second proof of this kind
-(Section 6.4 of {cite}`Schmudgen2012`). The proof on this page is of the same kind, with the
-criterion for dissipative operators with a dissipative adjoint, which goes back to Lumer and
+semigroups (Section 4 of {cite}`Yosida1948`), and Schmüdgen gives a second proof, which does not
+use the Hille–Yosida theorem, with the generator of the contraction semigroup $(U(t))_{t\ge0}$
+(Section 6.4 of {cite}`Schmudgen2012`). The proof on this page also passes to contraction semigroups.
+It constructs the group from the operator with the criterion for dissipative operators with a dissipative adjoint, which goes back to Lumer and
 Phillips (p. 687 of {cite}`LumerPhillips1961`).
 
 The mean ergodic theorem for one-parameter groups of unitary operators was proved by von Neumann
@@ -243,8 +244,7 @@ The proof on this page carries this argument over to one-parameter semigroups.
 The generators of strongly continuous groups are treated in the lecture notes edited by Nagel
 (Sections A-I.1 and A-I.2 of {cite}`ArendtEtAl1986`). For unitary groups the page follows
 Schmüdgen (Section 6.1 of {cite}`Schmudgen2012`) and Rudin (Theorem 13.38 of {cite}`Rudin1991`).
-In these books the letter $A$ in $e^{itA}$ is a self-adjoint operator, so that the generator in
-the sense of this page is $iA$.
+In the book of Schmüdgen the letter $A$ in $e^{itA}$ is a self-adjoint operator, so that the generator in the sense of this page is $iA$. Rudin writes $e^{itS}$ with a self-adjoint operator $S$, and his $A$ is the generator itself, so that $A=iS$.
 
 % formalisation-note
 
