@@ -72455,6 +72455,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsPiSystem.tendsto_probabilityMeasure_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "lemma",
+  "line": 770,
+  "labels": [
+   "thm:pi-system-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPiSystem.tendsto_probabilityMeasure_of_tendsto_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "lemma",
+  "line": 826,
+  "labels": [
+   "thm:pi-system-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
@@ -88945,6 +88971,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasCat",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+  "kind": "structure",
+  "line": 43,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasCat.Giry",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasCat.Integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "ex:integral-giry-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasCat.Measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measurable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
@@ -89206,6 +89284,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measurable.measure_of_isPiSystem",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:maps-into-space-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measure_of_isPiSystem_of_isProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:maps-into-space-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measurable.mul",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
@@ -89226,6 +89330,19 @@
   "line": 460,
   "labels": [
    "prop:maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.smul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:measurable-operations-on-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -90432,6 +90549,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.FiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.Topology.IsClosedEmbedding.isEmbedding_map_finiteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "lemma",
+  "line": 985,
+  "labels": [
+   "prop:images-weak-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.continuous_iff_forall_continuous_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "lemma",
+  "line": 803,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.continuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "lemma",
+  "line": 972,
+  "labels": [
+   "prop:images-weak-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.continuous_mass",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.instTopologicalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "instance",
+  "line": 504,
+  "labels": [
+   "def:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.isEmbedding_toWeakDualBCNN",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "lemma",
+  "line": 605,
+  "labels": [
+   "thm:weak-limits-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.limsup_measure_closed_le_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.measurableSet_isFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "lemma",
+  "line": 336,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.measurable_fun_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "instance",
+  "line": 613,
+  "labels": [
+   "thm:weak-limits-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_rclike_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 747,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_iff_forall_lintegral_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 571,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_iff_weakDual_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_normalize_iff_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 614,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.tendsto_zero_of_tendsto_zero_mass",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FiniteMeasure.toWeakDualBCNN",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+  "kind": "def",
+  "line": 487,
+  "labels": [
+   "def:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
@@ -90866,6 +91217,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.IsTightMeasureSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:tight-set-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsTightMeasureSet.map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsTightMeasureSet.of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsTightMeasureSet.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsTightMeasureSet.subset",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsTightMeasureSet.union",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.IsZeroOneMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
@@ -90978,6 +91407,84 @@
   "line": 136,
   "labels": [
    "ex:hilbert-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "structure",
+  "line": 260,
+  "labels": [
+   "def:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov.continuous_toMeasure_probabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 448,
+  "labels": [
+   "thm:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov.eq_convergenceInDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "thm:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov.le_convergenceInDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "thm:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov.levyProkhorovDist_metricSpace_probabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "instance",
+  "line": 337,
+  "labels": [
+   "prop:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LevyProkhorov.probabilityMeasureHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "def",
+  "line": 676,
+  "labels": [
+   "thm:levy-prokhorov"
   ],
   "sha256": null,
   "group": 2,
@@ -91992,6 +92499,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:integral-of-family-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.bind_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "def:integral-of-family-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.bind_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.bind_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.bind_dirac_eq_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "lemma",
+  "line": 352,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.bind_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.comap",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Comap.lean",
@@ -92117,6 +92702,19 @@
   "line": 33,
   "labels": [
    "ex:counting-point-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.dirac_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -92312,6 +92910,32 @@
   "line": 601,
   "labels": [
    "thm:lebesgue-stieltjes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ext_of_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "thm:uniqueness-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ext_of_charFunDual",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:uniqueness-characteristic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -92542,6 +93166,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.instMeasurableAdd₂",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "instance",
+  "line": 61,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.instMeasurableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "instance",
+  "line": 49,
+  "labels": [
+   "def:measurable-space-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.interior_eq_empty_of_null",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
@@ -92689,6 +93339,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.join",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:integral-of-family-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "def:integral-of-family-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_eq_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "def:integral-of-family-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_map_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_map_join",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.join_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:giry-monad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.lintegral_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Map.lean",
@@ -92709,6 +93463,19 @@
   "line": 171,
   "labels": [
    "def:image-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.map_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -92813,6 +93580,97 @@
   "line": 574,
   "labels": [
    "prop:sums-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_bind'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_coe",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:measurable-space-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_join",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_lintegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.measurable_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:maps-into-space-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -94111,6 +94969,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "def:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.continuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "lemma",
+  "line": 687,
+  "labels": [
+   "prop:images-weak-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.continuous_pi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:products-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.continuous_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:products-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.exists_lt_measure_biUnion_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "lemma",
+  "line": 789,
+  "labels": [
+   "thm:pi-system-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.le_liminf_measure_open_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.limsup_measure_closed_le_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.measurableSet_isProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.measurable_fun_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:measurable-operations-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.pi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:products-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "thm:products-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "instance",
+  "line": 443,
+  "labels": [
+   "thm:weak-limits-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:levy-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_measure_of_null_frontier_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "thm:levy-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "thm:tight-separating-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.toFiniteMeasure_isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.SFinite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
@@ -94754,6 +95846,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.TendstoInDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "def:convergence-in-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInDistribution.add_of_tendstoInMeasure_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "thm:slutsky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInDistribution.congr",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:convergence-in-distribution-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInDistribution.continuous_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:continuous-mapping-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:slutsky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInDistribution.prodMk_of_tendstoInMeasure_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:slutsky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.TendstoInMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
@@ -94775,6 +95945,32 @@
   "labels": [
    "thm:bochner-lp",
    "thm:subsequences-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInMeasure.tendstoInDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:convergence-probability-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInMeasure.tendstoInDistribution_of_aemeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "thm:convergence-probability-distribution"
   ],
   "sha256": null,
   "group": 2,
@@ -96119,6 +97315,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:characteristic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "def",
+  "line": 347,
+  "labels": [
+   "def:characteristic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_conv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 546,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 390,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_eq_pi_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 513,
+  "labels": [
+   "cor:independence-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_eq_prod_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 477,
+  "labels": [
+   "cor:independence-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 384,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_map_add_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 394,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_pi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 438,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFunDual_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 412,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_eq_charFunDual_toDualMap",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 372,
+  "labels": [
+   "def:characteristic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_eq_pi_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "cor:independence-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_eq_prod_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 299,
+  "labels": [
+   "cor:independence-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_map_eq_charFunDual_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 361,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_neg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.charFun_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.closedCompactCylinders",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
@@ -96444,6 +97848,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.contDiff_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.continuousAt_of_dominated",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -96451,6 +97868,32 @@
   "line": 458,
   "labels": [
    "thm:integrals-with-parameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.continuous_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.continuous_diracProba",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:point-mass-embedding"
   ],
   "sha256": null,
   "group": 2,
@@ -96491,6 +97934,32 @@
   "line": 162,
   "labels": [
    "def:measurable-cylinder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.diracProba",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "thm:point-mass-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.diracProbaHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "thm:point-mass-embedding"
   ],
   "sha256": null,
   "group": 2,
@@ -96810,6 +98279,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_measure_iUnion_gt_of_isCompact_closure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 593,
+  "labels": [
+   "thm:prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_measure_symmDiff_lt_of_generateFrom_isSetRing",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/MeasuredSets.lean",
@@ -96953,6 +98435,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ext_of_forall_integral_eq_of_IsFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:measures-determined-by-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
@@ -96966,6 +98461,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_polish",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureExt.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:separating-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_pseudoEMetric_complete_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureExt.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:separating-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ext_of_generate_finite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
@@ -96973,6 +98494,19 @@
   "line": 462,
   "labels": [
    "thm:uniqueness-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ext_of_integral_char_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:uniqueness-characteristic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -97110,6 +98644,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.injective_diracProba",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:point-mass-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
@@ -97130,6 +98677,19 @@
   "line": 187,
   "labels": [
    "thm:tightness-polish"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.instMetrizableSpaceProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "instance",
+  "line": 695,
+  "labels": [
+   "thm:levy-prokhorov"
   ],
   "sha256": null,
   "group": 2,
@@ -97328,6 +98888,19 @@
   "line": 199,
   "labels": [
    "thm:inclusion-exclusion-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_charFun_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:tail-bound-characteristic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -97701,6 +99274,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isEmbedding_diracProba",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:point-mass-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isFiniteMeasure_withDensity_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -97747,6 +99333,19 @@
   "line": 616,
   "labels": [
    "prop:haar-measure-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isProbabilityMeasure_bind",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+  "kind": "theorem",
+  "line": 705,
+  "labels": [
+   "thm:integrals-of-families-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -97805,6 +99404,266 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isTightMeasureSet_iff_exists_isCompact_measure_compl_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "def:tight-set-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_iff_inner_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 187,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_iff_tendsto_measure_compl_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_iff_tendsto_measure_norm_gt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_of_forall_basis_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_of_isCompact_closure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "theorem",
+  "line": 656,
+  "labels": [
+   "thm:prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_of_tendsto_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "thm:levy-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_inner",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_measure_norm_gt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:tight-sets-in-proper-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isTightMeasureSet_singleton_of_innerRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:rules-for-tight-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.iteratedDeriv_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.iteratedDeriv_charFun_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.iteratedFDeriv_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovDist",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "def:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovDist_le_of_forall_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "prop:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovEDist",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovEDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovEDist_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.levyProkhorovEDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:levy-prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.limsup_lintegral_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean",
@@ -97812,6 +99671,32 @@
   "line": 33,
   "labels": [
    "thm:fatou"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.limsup_measure_closed_le_iff_liminf_measure_open_ge",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.limsup_measure_closed_le_of_forall_tendsto_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "lemma",
+  "line": 426,
+  "labels": [
+   "thm:portmanteau"
   ],
   "sha256": null,
   "group": 2,
@@ -98600,6 +100485,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measureReal_abs_dual_gt_le_integral_charFunDual",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "prop:tail-bound-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measureReal_abs_gt_le_integral_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:tail-bound-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measureReal_biUnion_eq_sum_powerset",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
@@ -98646,6 +100557,19 @@
   "line": 326,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_eq_measure_of_levyProkhorovEDist_eq_zero_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "prop:levy-prokhorov"
   ],
   "sha256": null,
   "group": 2,
@@ -98979,6 +100903,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.norm_charFun_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:rules-for-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.norm_integral_le_integral_norm",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -99267,6 +101204,124 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.taylorWithinEval_charFun_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.taylor_charFun_two",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "thm:derivatives-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_iff_forall_integral_rclike_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:convergence-in-distribution-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CramerWold.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "cor:convergence-in-distribution-characteristic-functions",
+   "cor:cramer-wold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_iff_tendsto_charFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+  "kind": "lemma",
+  "line": 253,
+  "labels": [
+   "cor:convergence-in-distribution-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_of_ae_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:convergence-probability-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_of_identDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:convergence-in-distribution-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_of_tendstoInMeasure_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "thm:converging-together"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInDistribution_unique",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:convergence-in-distribution-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendstoInMeasure_ae_unique",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
@@ -99437,6 +101492,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.tendsto_iff_forall_lipschitz_integral_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 683,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendsto_integral_of_dominated_convergence",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
@@ -99511,6 +101579,58 @@
   "line": 51,
   "labels": [
    "cor:measures-of-limits-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_measure_of_null_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_of_forall_isClosed_limsup_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 635,
+  "labels": [
+   "thm:portmanteau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_of_forall_isCompact_of_isTightMeasureSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 650,
+  "labels": [
+   "prop:tight-nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_of_forall_isOpen_le_liminf",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+  "kind": "theorem",
+  "line": 587,
+  "labels": [
+   "thm:portmanteau"
   ],
   "sha256": null,
   "group": 2,
@@ -181784,6 +183904,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCompact_closure_of_isTightMeasureSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 553,
+  "labels": [
+   "thm:prokhorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isCompact_closure_of_totallyBounded_quasiComplete",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
@@ -181954,6 +184087,71 @@
   "line": 970,
   "labels": [
    "prop:compact-injective-immersion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_setOfPred_finiteMeasure_eq_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "thm:measures-on-compact-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_setOfPred_finiteMeasure_le_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:measures-on-compact-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_setOfPred_finiteMeasure_mass_eq_compl_isCompact_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 510,
+  "labels": [
+   "thm:compact-sets-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_setOfPred_finiteMeasure_mass_le_compl_isCompact_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 359,
+  "labels": [
+   "thm:compact-sets-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_setOfPred_probabilityMeasure_mass_eq_compl_isCompact_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+  "kind": "lemma",
+  "line": 528,
+  "labels": [
+   "thm:compact-sets-of-measures"
   ],
   "sha256": null,
   "group": 2,

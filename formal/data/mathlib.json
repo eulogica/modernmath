@@ -44383,6 +44383,22 @@
    "start": 70,
    "kind": "def"
   },
+  "IsPiSystem.tendsto_probabilityMeasure_biUnion": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 770,
+   "end": 779,
+   "start": 768,
+   "kind": "lemma"
+  },
+  "IsPiSystem.tendsto_probabilityMeasure_of_tendsto_of_mem": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 826,
+   "end": 857,
+   "start": 822,
+   "kind": "lemma"
+  },
   "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt": {
    "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
    "module": "Mathlib.Analysis.ODE.ExistUnique",
@@ -54582,6 +54598,38 @@
    "start": 211,
    "kind": "theorem"
   },
+  "MeasCat": {
+   "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+   "module": "Mathlib.MeasureTheory.Category.MeasCat",
+   "line": 43,
+   "end": 48,
+   "start": 42,
+   "kind": "structure"
+  },
+  "MeasCat.Giry": {
+   "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+   "module": "Mathlib.MeasureTheory.Category.MeasCat",
+   "line": 93,
+   "end": 104,
+   "start": 92,
+   "kind": "def"
+  },
+  "MeasCat.Integral": {
+   "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+   "module": "Mathlib.MeasureTheory.Category.MeasCat",
+   "line": 108,
+   "end": 115,
+   "start": 106,
+   "kind": "def"
+  },
+  "MeasCat.Measure": {
+   "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
+   "module": "Mathlib.MeasureTheory.Category.MeasCat",
+   "line": 86,
+   "end": 90,
+   "start": 77,
+   "kind": "def"
+  },
   "Measurable": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
@@ -54745,6 +54793,22 @@
    "start": 351,
    "kind": "theorem"
   },
+  "Measurable.measure_of_isPiSystem": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 81,
+   "end": 94,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Measurable.measure_of_isPiSystem_of_isProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 96,
+   "end": 100,
+   "start": 96,
+   "kind": "theorem"
+  },
   "Measurable.mul": {
    "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
    "module": "Mathlib.MeasureTheory.Group.Arithmetic",
@@ -54760,6 +54824,14 @@
    "end": 462,
    "start": 460,
    "kind": "theorem"
+  },
+  "Measurable.smul_measure": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 71,
+   "end": 75,
+   "start": 68,
+   "kind": "lemma"
   },
   "Measurable.stronglyMeasurable": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
@@ -55518,6 +55590,150 @@
    "start": 76,
    "kind": "def"
   },
+  "MeasureTheory.FiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 117,
+   "end": 118,
+   "start": 115,
+   "kind": "def"
+  },
+  "MeasureTheory.FiniteMeasure.Topology.IsClosedEmbedding.isEmbedding_map_finiteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 985,
+   "end": 1022,
+   "start": 985,
+   "kind": "lemma"
+  },
+  "MeasureTheory.FiniteMeasure.continuous_iff_forall_continuous_integral": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 803,
+   "end": 806,
+   "start": 801,
+   "kind": "lemma"
+  },
+  "MeasureTheory.FiniteMeasure.continuous_map": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 972,
+   "end": 975,
+   "start": 968,
+   "kind": "lemma"
+  },
+  "MeasureTheory.FiniteMeasure.continuous_mass": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 519,
+   "end": 520,
+   "start": 518,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.instTopologicalSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 504,
+   "end": 505,
+   "start": 501,
+   "kind": "instance"
+  },
+  "MeasureTheory.FiniteMeasure.isEmbedding_toWeakDualBCNN": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 605,
+   "end": 608,
+   "start": 605,
+   "kind": "lemma"
+  },
+  "MeasureTheory.FiniteMeasure.limsup_measure_closed_le_of_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 278,
+   "end": 305,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.measurableSet_isFiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 336,
+   "end": 342,
+   "start": 335,
+   "kind": "lemma"
+  },
+  "MeasureTheory.FiniteMeasure.measurable_fun_prod": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 346,
+   "end": 359,
+   "start": 344,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.t2Space": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 613,
+   "end": 613,
+   "start": 610,
+   "kind": "instance"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_rclike_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 747,
+   "end": 765,
+   "start": 747,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_iff_forall_integral_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 725,
+   "end": 744,
+   "start": 723,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_iff_forall_lintegral_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 571,
+   "end": 578,
+   "start": 569,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_iff_weakDual_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 527,
+   "end": 530,
+   "start": 527,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_normalize_iff_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 614,
+   "end": 623,
+   "start": 612,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.tendsto_zero_of_tendsto_zero_mass": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 562,
+   "end": 567,
+   "start": 561,
+   "kind": "theorem"
+  },
+  "MeasureTheory.FiniteMeasure.toWeakDualBCNN": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasure",
+   "line": 487,
+   "end": 491,
+   "start": 485,
+   "kind": "def"
+  },
   "MeasureTheory.Integrable": {
    "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
    "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
@@ -55792,6 +56008,54 @@
    "start": 200,
    "kind": "theorem"
   },
+  "MeasureTheory.IsTightMeasureSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 56,
+   "end": 57,
+   "start": 52,
+   "kind": "def"
+  },
+  "MeasureTheory.IsTightMeasureSet.map": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 130,
+   "end": 141,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "MeasureTheory.IsTightMeasureSet.of_compactSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 110,
+   "end": 113,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "MeasureTheory.IsTightMeasureSet.prodMk": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 144,
+   "end": 159,
+   "start": 143,
+   "kind": "lemma"
+  },
+  "MeasureTheory.IsTightMeasureSet.subset": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 115,
+   "end": 118,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "MeasureTheory.IsTightMeasureSet.union": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 120,
+   "end": 124,
+   "start": 120,
+   "kind": "lemma"
+  },
   "MeasureTheory.IsZeroOneMeasure": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.ZeroOne",
@@ -55863,6 +56127,54 @@
    "end": 137,
    "start": 136,
    "kind": "theorem"
+  },
+  "MeasureTheory.LevyProkhorov": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 260,
+   "end": 266,
+   "start": 258,
+   "kind": "structure"
+  },
+  "MeasureTheory.LevyProkhorov.continuous_toMeasure_probabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 448,
+   "end": 498,
+   "start": 447,
+   "kind": "lemma"
+  },
+  "MeasureTheory.LevyProkhorov.eq_convergenceInDistribution": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 668,
+   "end": 672,
+   "start": 666,
+   "kind": "theorem"
+  },
+  "MeasureTheory.LevyProkhorov.le_convergenceInDistribution": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 502,
+   "end": 505,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "MeasureTheory.LevyProkhorov.levyProkhorovDist_metricSpace_probabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 337,
+   "end": 347,
+   "start": 331,
+   "kind": "instance"
+  },
+  "MeasureTheory.LevyProkhorov.probabilityMeasureHomeomorph": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 676,
+   "end": 683,
+   "start": 674,
+   "kind": "def"
   },
   "MeasureTheory.LocallyIntegrable": {
    "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
@@ -56490,6 +56802,54 @@
    "start": 174,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 235,
+   "end": 236,
+   "start": 233,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.bind_apply": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 242,
+   "end": 244,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.bind_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 316,
+   "end": 323,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.bind_dirac": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 346,
+   "end": 349,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.bind_dirac_eq_map": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 352,
+   "end": 355,
+   "start": 351,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.bind_map": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 334,
+   "end": 339,
+   "start": 334,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.comap": {
    "file": "Mathlib/MeasureTheory/Measure/Comap.lean",
    "module": "Mathlib.MeasureTheory.Measure.Comap",
@@ -56572,6 +56932,14 @@
    "wikidata": [
     "Q1227387"
    ]
+  },
+  "MeasureTheory.Measure.dirac_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 342,
+   "end": 343,
+   "start": 341,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos": {
    "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
@@ -56698,6 +57066,22 @@
    "line": 601,
    "end": 605,
    "start": 599,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.ext_of_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 259,
+   "end": 266,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.ext_of_charFunDual": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 464,
+   "end": 471,
+   "start": 463,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.ext_of_generateFrom_of_iUnion": {
@@ -56843,6 +57227,22 @@
    "start": 280,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.instMeasurableAdd₂": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 61,
+   "end": 66,
+   "start": 61,
+   "kind": "instance"
+  },
+  "MeasureTheory.Measure.instMeasurableSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "instance"
+  },
   "MeasureTheory.Measure.interior_eq_empty_of_null": {
    "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
    "module": "Mathlib.MeasureTheory.Measure.OpenPos",
@@ -56931,6 +57331,70 @@
    "start": 554,
    "kind": "instance"
   },
+  "MeasureTheory.Measure.join": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 125,
+   "end": 132,
+   "start": 123,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.join_apply": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 135,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.join_dirac": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 155,
+   "end": 157,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.join_eq_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 357,
+   "end": 357,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.join_map_dirac": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 373,
+   "end": 373,
+   "start": 373,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.join_map_join": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 366,
+   "end": 371,
+   "start": 366,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.join_map_map": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 359,
+   "end": 364,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.lintegral_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 307,
+   "end": 309,
+   "start": 307,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.map": {
    "file": "Mathlib/MeasureTheory/Measure/Map.lean",
    "module": "Mathlib.MeasureTheory.Measure.Map",
@@ -56945,6 +57409,14 @@
    "line": 171,
    "end": 173,
    "start": 170,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.map_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 325,
+   "end": 332,
+   "start": 325,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.map_congr": {
@@ -57010,6 +57482,62 @@
    "end": 579,
    "start": 574,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.measurable_bind'": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 283,
+   "end": 285,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_coe": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 52,
+   "end": 53,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_dirac": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 110,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_join": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 193,
+   "end": 195,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_lintegral": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 116,
+   "end": 121,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_map": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 103,
+   "end": 107,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.measurable_measure": {
+   "file": "Mathlib/MeasureTheory/Measure/GiryMonad.lean",
+   "module": "Mathlib.MeasureTheory.Measure.GiryMonad",
+   "line": 77,
+   "end": 79,
+   "start": 77,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.measure_compl_support": {
    "file": "Mathlib/MeasureTheory/Measure/Support.lean",
@@ -57810,6 +58338,157 @@
    "start": 33,
    "kind": "def"
   },
+  "MeasureTheory.ProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 102,
+   "end": 103,
+   "start": 100,
+   "kind": "def"
+  },
+  "MeasureTheory.ProbabilityMeasure.continuous_map": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 687,
+   "end": 690,
+   "start": 684,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.continuous_pi": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasurePi",
+   "line": 90,
+   "end": 127,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.continuous_prod": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasureProd",
+   "line": 146,
+   "end": 184,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.exists_lt_measure_biUnion_of_isOpen": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 789,
+   "end": 820,
+   "start": 781,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.le_liminf_measure_open_of_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 323,
+   "end": 331,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.limsup_measure_closed_le_of_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 311,
+   "end": 317,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.measurableSet_isProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 271,
+   "end": 277,
+   "start": 271,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.measurable_fun_prod": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 282,
+   "end": 292,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.pi": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasurePi",
+   "line": 74,
+   "end": 75,
+   "start": 73,
+   "kind": "def"
+  },
+  "MeasureTheory.ProbabilityMeasure.prod": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasureProd",
+   "line": 102,
+   "end": 104,
+   "start": 101,
+   "kind": "def"
+  },
+  "MeasureTheory.ProbabilityMeasure.t2Space": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 443,
+   "end": 443,
+   "start": 440,
+   "kind": "instance"
+  },
+  "MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 367,
+   "end": 373,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
+   "line": 216,
+   "end": 222,
+   "start": 214,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1966978",
+     "Lévy continuity theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.ProbabilityMeasure.tendsto_measure_of_null_frontier_of_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 350,
+   "end": 355,
+   "start": 342,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
+   "line": 203,
+   "end": 212,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
+   "line": 154,
+   "end": 174,
+   "start": 150,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.toFiniteMeasure_isEmbedding": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 340,
+   "end": 344,
+   "start": 339,
+   "kind": "theorem"
+  },
   "MeasureTheory.SFinite": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
@@ -58209,6 +58888,68 @@
    "start": 358,
    "kind": "theorem"
   },
+  "MeasureTheory.TendstoInDistribution": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 63,
+   "end": 69,
+   "start": 60,
+   "kind": "structure"
+  },
+  "MeasureTheory.TendstoInDistribution.add_of_tendstoInMeasure_const": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 343,
+   "end": 348,
+   "start": 343,
+   "kind": "lemma"
+  },
+  "MeasureTheory.TendstoInDistribution.congr": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 106,
+   "end": 116,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "MeasureTheory.TendstoInDistribution.continuous_comp": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 138,
+   "end": 151,
+   "start": 136,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q5165492",
+     "Continuous mapping theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 331,
+   "end": 341,
+   "start": 328,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q643826",
+     "Slutsky's theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.TendstoInDistribution.prodMk_of_tendstoInMeasure_const": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 311,
+   "end": 326,
+   "start": 309,
+   "kind": "theorem"
+  },
   "MeasureTheory.TendstoInMeasure": {
    "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
    "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
@@ -58224,6 +58965,22 @@
    "end": 315,
    "start": 268,
    "kind": "theorem"
+  },
+  "MeasureTheory.TendstoInMeasure.tendstoInDistribution": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 178,
+   "end": 187,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "MeasureTheory.TendstoInMeasure.tendstoInDistribution_of_aemeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 302,
+   "end": 307,
+   "start": 300,
+   "kind": "lemma"
   },
   "MeasureTheory.UnifIntegrable": {
    "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
@@ -59044,6 +59801,134 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 132,
+   "end": 132,
+   "start": 131,
+   "kind": "def"
+  },
+  "MeasureTheory.charFunDual": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 347,
+   "end": 347,
+   "start": 347,
+   "kind": "def"
+  },
+  "MeasureTheory.charFunDual_conv": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 546,
+   "end": 551,
+   "start": 544,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_dirac": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 390,
+   "end": 392,
+   "start": 389,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_eq_pi_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 513,
+   "end": 523,
+   "start": 509,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_eq_prod_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 477,
+   "end": 486,
+   "start": 473,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_map": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 384,
+   "end": 387,
+   "start": 384,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_map_add_const": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 394,
+   "end": 402,
+   "start": 394,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_pi": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 438,
+   "end": 444,
+   "start": 435,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFunDual_prod": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 412,
+   "end": 416,
+   "start": 409,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_eq_charFunDual_toDualMap": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 372,
+   "end": 375,
+   "start": 372,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_eq_pi_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 327,
+   "end": 334,
+   "start": 323,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_eq_prod_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 299,
+   "end": 307,
+   "start": 295,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_map_eq_charFunDual_smul": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 361,
+   "end": 370,
+   "start": 361,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_neg": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 149,
+   "end": 150,
+   "start": 148,
+   "kind": "lemma"
+  },
+  "MeasureTheory.charFun_zero": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "lemma"
+  },
   "MeasureTheory.closedCompactCylinders": {
    "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
    "module": "Mathlib.MeasureTheory.Constructions.ClosedCompactCylinders",
@@ -59247,6 +60132,14 @@
    "start": 321,
    "kind": "theorem"
   },
+  "MeasureTheory.contDiff_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 51,
+   "end": 56,
+   "start": 48,
+   "kind": "theorem"
+  },
   "MeasureTheory.continuousAt_of_dominated": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
@@ -59254,6 +60147,22 @@
    "end": 465,
    "start": 458,
    "kind": "theorem"
+  },
+  "MeasureTheory.continuous_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 69,
+   "end": 71,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "MeasureTheory.continuous_diracProba": {
+   "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+   "module": "Mathlib.MeasureTheory.Measure.DiracProba",
+   "line": 79,
+   "end": 85,
+   "start": 78,
+   "kind": "lemma"
   },
   "MeasureTheory.continuous_integral_apply_inv_mul": {
    "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
@@ -59277,6 +60186,22 @@
    "line": 162,
    "end": 163,
    "start": 160,
+   "kind": "def"
+  },
+  "MeasureTheory.diracProba": {
+   "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+   "module": "Mathlib.MeasureTheory.Measure.DiracProba",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "def"
+  },
+  "MeasureTheory.diracProbaHomeomorph": {
+   "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+   "module": "Mathlib.MeasureTheory.Measure.DiracProba",
+   "line": 174,
+   "end": 176,
+   "start": 172,
    "kind": "def"
   },
   "MeasureTheory.dominatedFinMeasAdditive_weightedSMul": {
@@ -59471,6 +60396,14 @@
    "start": 203,
    "kind": "theorem"
   },
+  "MeasureTheory.exists_measure_iUnion_gt_of_isCompact_closure": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 593,
+   "end": 650,
+   "start": 593,
+   "kind": "lemma"
+  },
   "MeasureTheory.exists_measure_symmDiff_lt_of_generateFrom_isSetRing": {
    "file": "Mathlib/MeasureTheory/Measure/MeasuredSets.lean",
    "module": "Mathlib.MeasureTheory.Measure.MeasuredSets",
@@ -59559,6 +60492,14 @@
    "start": 496,
    "kind": "theorem"
   },
+  "MeasureTheory.ext_of_forall_integral_eq_of_IsFiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
+   "line": 269,
+   "end": 280,
+   "start": 267,
+   "kind": "theorem"
+  },
   "MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure": {
    "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
    "module": "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
@@ -59567,12 +60508,36 @@
    "start": 254,
    "kind": "theorem"
   },
+  "MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_polish": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureExt.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasureExt",
+   "line": 76,
+   "end": 81,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ext_of_forall_mem_subalgebra_integral_eq_of_pseudoEMetric_complete_countable": {
+   "file": "Mathlib/MeasureTheory/Measure/FiniteMeasureExt.lean",
+   "module": "Mathlib.MeasureTheory.Measure.FiniteMeasureExt",
+   "line": 40,
+   "end": 74,
+   "start": 37,
+   "kind": "theorem"
+  },
   "MeasureTheory.ext_of_generate_finite": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Finite",
    "line": 462,
    "end": 465,
    "start": 460,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ext_of_integral_char_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 105,
+   "end": 123,
+   "start": 103,
    "kind": "theorem"
   },
   "MeasureTheory.finStronglyMeasurable_iff_stronglyMeasurable_and_exists_set_sigmaFinite": {
@@ -59655,6 +60620,14 @@
    "start": 1110,
    "kind": "theorem"
   },
+  "MeasureTheory.injective_diracProba": {
+   "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+   "module": "Mathlib.MeasureTheory.Measure.DiracProba",
+   "line": 62,
+   "end": 65,
+   "start": 61,
+   "kind": "lemma"
+  },
   "MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite": {
    "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
    "module": "Mathlib.MeasureTheory.Measure.RegularityCompacts",
@@ -59669,6 +60642,14 @@
    "line": 187,
    "end": 200,
    "start": 183,
+   "kind": "instance"
+  },
+  "MeasureTheory.instMetrizableSpaceProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 695,
+   "end": 699,
+   "start": 694,
    "kind": "instance"
   },
   "MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul": {
@@ -59790,6 +60771,14 @@
    "end": 222,
    "start": 195,
    "kind": "theorem"
+  },
+  "MeasureTheory.integral_charFun_Icc": {
+   "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+   "module": "Mathlib.MeasureTheory.Measure.IntegralCharFun",
+   "line": 48,
+   "end": 94,
+   "start": 48,
+   "kind": "lemma"
   },
   "MeasureTheory.integral_condExp": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -60022,6 +61011,14 @@
    "start": 100,
    "kind": "theorem"
   },
+  "MeasureTheory.isEmbedding_diracProba": {
+   "file": "Mathlib/MeasureTheory/Measure/DiracProba.lean",
+   "module": "Mathlib.MeasureTheory.Measure.DiracProba",
+   "line": 181,
+   "end": 183,
+   "start": 178,
+   "kind": "theorem"
+  },
   "MeasureTheory.isFiniteMeasure_withDensity_iff": {
    "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
    "module": "Mathlib.MeasureTheory.Measure.WithDensity",
@@ -60053,6 +61050,14 @@
    "end": 619,
    "start": 614,
    "kind": "instance"
+  },
+  "MeasureTheory.isProbabilityMeasure_bind": {
+   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+   "line": 705,
+   "end": 710,
+   "start": 705,
+   "kind": "theorem"
   },
   "MeasureTheory.isProjectiveLimit_projectiveLimit": {
    "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
@@ -60086,6 +61091,166 @@
    "start": 641,
    "kind": "theorem"
   },
+  "MeasureTheory.isTightMeasureSet_iff_exists_isCompact_measure_compl_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 61,
+   "end": 70,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_iff_inner_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 187,
+   "end": 210,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_iff_tendsto_measure_compl_closedBall": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_iff_tendsto_measure_norm_gt": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_of_forall_basis_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 139,
+   "end": 174,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_of_isCompact_closure": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 656,
+   "end": 721,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "MeasureTheory.isTightMeasureSet_of_tendsto_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
+   "line": 46,
+   "end": 148,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_inner": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 231,
+   "end": 239,
+   "start": 228,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_range_iff_tendsto_limsup_measure_norm_gt": {
+   "file": "Mathlib/MeasureTheory/Measure/TightNormed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TightNormed",
+   "line": 123,
+   "end": 131,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isTightMeasureSet_singleton": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 100,
+   "end": 105,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "MeasureTheory.isTightMeasureSet_singleton_of_innerRegular": {
+   "file": "Mathlib/MeasureTheory/Measure/Tight.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tight",
+   "line": 91,
+   "end": 97,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "MeasureTheory.iteratedDeriv_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 107,
+   "end": 110,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "MeasureTheory.iteratedDeriv_charFun_zero": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 112,
+   "end": 115,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "MeasureTheory.iteratedFDeriv_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 73,
+   "end": 99,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "MeasureTheory.levyProkhorovDist": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 167,
+   "end": 168,
+   "start": 165,
+   "kind": "def"
+  },
+  "MeasureTheory.levyProkhorovDist_le_of_forall_le": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 242,
+   "end": 254,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "MeasureTheory.levyProkhorovEDist": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 54,
+   "end": 56,
+   "start": 52,
+   "kind": "def"
+  },
+  "MeasureTheory.levyProkhorovEDist_comm": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 124,
+   "end": 126,
+   "start": 124,
+   "kind": "lemma"
+  },
+  "MeasureTheory.levyProkhorovEDist_self": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 118,
+   "end": 122,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "MeasureTheory.levyProkhorovEDist_triangle": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 128,
+   "end": 163,
+   "start": 128,
+   "kind": "lemma"
+  },
   "MeasureTheory.limsup_lintegral_le": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean",
    "module": "Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence",
@@ -60093,6 +61258,22 @@
    "end": 50,
    "start": 33,
    "kind": "theorem"
+  },
+  "MeasureTheory.limsup_measure_closed_le_iff_liminf_measure_open_ge": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 172,
+   "end": 183,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "MeasureTheory.limsup_measure_closed_le_of_forall_tendsto_measure": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 426,
+   "end": 459,
+   "start": 422,
+   "kind": "lemma"
   },
   "MeasureTheory.lintegral": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean",
@@ -60588,6 +61769,22 @@
    "start": 1282,
    "kind": "theorem"
   },
+  "MeasureTheory.measureReal_abs_dual_gt_le_integral_charFunDual": {
+   "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+   "module": "Mathlib.MeasureTheory.Measure.IntegralCharFun",
+   "line": 156,
+   "end": 164,
+   "start": 154,
+   "kind": "lemma"
+  },
+  "MeasureTheory.measureReal_abs_gt_le_integral_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
+   "module": "Mathlib.MeasureTheory.Measure.IntegralCharFun",
+   "line": 98,
+   "end": 150,
+   "start": 96,
+   "kind": "lemma"
+  },
   "MeasureTheory.measureReal_biUnion_eq_sum_powerset": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
@@ -60619,6 +61816,14 @@
    "end": 327,
    "start": 325,
    "kind": "theorem"
+  },
+  "MeasureTheory.measure_eq_measure_of_levyProkhorovEDist_eq_zero_of_isClosed": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+   "line": 208,
+   "end": 218,
+   "start": 206,
+   "kind": "lemma"
   },
   "MeasureTheory.measure_eq_zero_or_top_of_subset_compl_sigmaFiniteSet": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
@@ -60820,6 +62025,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "MeasureTheory.norm_charFun_le": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic",
+   "line": 175,
+   "end": 177,
+   "start": 175,
+   "kind": "lemma"
+  },
   "MeasureTheory.norm_integral_le_integral_norm": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
@@ -60996,6 +62209,78 @@
    "start": 31,
    "kind": "theorem"
   },
+  "MeasureTheory.taylorWithinEval_charFun_zero": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 117,
+   "end": 124,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "MeasureTheory.taylor_charFun_two": {
+   "file": "Mathlib/MeasureTheory/Measure/CharacteristicFunction/TaylorExpansion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion",
+   "line": 153,
+   "end": 162,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tendstoInDistribution_iff_forall_integral_rclike_tendsto": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 71,
+   "end": 85,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner": {
+   "file": "Mathlib/Probability/CramerWold.lean",
+   "module": "Mathlib.Probability.CramerWold",
+   "line": 43,
+   "end": 52,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendstoInDistribution_iff_tendsto_charFun": {
+   "file": "Mathlib/MeasureTheory/Measure/LevyConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Measure.LevyConvergence",
+   "line": 253,
+   "end": 258,
+   "start": 251,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tendstoInDistribution_of_ae_tendsto": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 154,
+   "end": 172,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendstoInDistribution_of_identDistrib": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 97,
+   "end": 104,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tendstoInDistribution_of_tendstoInMeasure_sub": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 194,
+   "end": 298,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tendstoInDistribution_unique": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInDistribution",
+   "line": 128,
+   "end": 134,
+   "start": 128,
+   "kind": "lemma"
+  },
   "MeasureTheory.tendstoInMeasure_ae_unique": {
    "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
    "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
@@ -61114,6 +62399,14 @@
    "start": 419,
    "kind": "theorem"
   },
+  "MeasureTheory.tendsto_iff_forall_lipschitz_integral_tendsto": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 683,
+   "end": 731,
+   "start": 680,
+   "kind": "theorem"
+  },
   "MeasureTheory.tendsto_integral_of_dominated_convergence": {
    "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
    "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
@@ -61168,6 +62461,38 @@
    "end": 64,
    "start": 48,
    "kind": "lemma"
+  },
+  "MeasureTheory.tendsto_measure_of_null_frontier": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 240,
+   "end": 247,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_of_forall_isClosed_limsup_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 635,
+   "end": 641,
+   "start": 632,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_of_forall_isCompact_of_isTightMeasureSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 650,
+   "end": 674,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_of_forall_isOpen_le_liminf": {
+   "file": "Mathlib/MeasureTheory/Measure/Portmanteau.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Portmanteau",
+   "line": 587,
+   "end": 596,
+   "start": 584,
+   "kind": "theorem"
   },
   "MeasureTheory.tendsto_of_integral_tendsto_of_monotone": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -112299,6 +113624,21 @@
    "start": 802,
    "kind": "theorem"
   },
+  "isCompact_closure_of_isTightMeasureSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 553,
+   "end": 580,
+   "start": 551,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q7249519",
+     "Prokhorov's theorem"
+    ]
+   ]
+  },
   "isCompact_closure_of_totallyBounded_quasiComplete": {
    "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Bounded",
@@ -112409,6 +113749,67 @@
    "end": 971,
    "start": 969,
    "kind": "theorem"
+  },
+  "isCompact_setOfPred_finiteMeasure_eq_of_compactSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 164,
+   "end": 169,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "isCompact_setOfPred_finiteMeasure_le_of_compactSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 70,
+   "end": 156,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "isCompact_setOfPred_finiteMeasure_mass_eq_compl_isCompact_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 510,
+   "end": 519,
+   "start": 507,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q7249519",
+     "Prokhorov's theorem"
+    ]
+   ]
+  },
+  "isCompact_setOfPred_finiteMeasure_mass_le_compl_isCompact_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 359,
+   "end": 501,
+   "start": 356,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q7249519",
+     "Prokhorov's theorem"
+    ]
+   ]
+  },
+  "isCompact_setOfPred_probabilityMeasure_mass_eq_compl_isCompact_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Prokhorov.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Prokhorov",
+   "line": 528,
+   "end": 545,
+   "start": 525,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q7249519",
+     "Prokhorov's theorem"
+    ]
+   ]
   },
   "isCompact_univ_pi": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",

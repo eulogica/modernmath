@@ -253,3 +253,172 @@ thm:conditional-expectation-projection:
       is its equality with the conditional expectation, for a finite measure.
       The inequality in (2) is not among them.
     checked: 2026-12-26
+
+# 03-characteristic-functions
+
+def:characteristic-function:
+  - decl: [MeasureTheory.charFunDual, MeasureTheory.charFun,
+      MeasureTheory.charFun_eq_charFunDual_toDualMap]
+    match: definition
+    note: >-
+      The first is for a normed space and its dual, and the second for a space
+      with an inner product. The last says that they agree under the
+      identification of a vector with a functional. They are defined for all
+      measures.
+    checked: 2026-12-26
+
+prop:rules-for-characteristic-functions:
+  - decl: [MeasureTheory.continuous_charFun, MeasureTheory.charFun_zero,
+      MeasureTheory.norm_charFun_le, MeasureTheory.charFun_neg,
+      MeasureTheory.charFunDual_map,
+      MeasureTheory.charFun_map_eq_charFunDual_smul,
+      MeasureTheory.charFunDual_map_add_const,
+      MeasureTheory.charFunDual_dirac, MeasureTheory.charFunDual_conv,
+      MeasureTheory.charFunDual_prod, MeasureTheory.charFunDual_pi]
+    match: partial
+    note: >-
+      The first four are (1) for a space with an inner product, where the
+      continuity is stated for a space with a countable base. The next two are
+      (2), the next two are (3), and charFunDual_conv is (4). The last two are
+      (5), for two factors and for a finite family.
+    checked: 2026-12-26
+
+thm:uniqueness-characteristic-functions:
+  - decl: [MeasureTheory.Measure.ext_of_charFunDual,
+      MeasureTheory.Measure.ext_of_charFun,
+      MeasureTheory.ext_of_integral_char_eq]
+    match: same
+    note: >-
+      The first is the theorem for a Banach space with a countable base, and the
+      second for a Hilbert space. The last is a more general statement for a
+      bilinear pairing and a character of the real line.
+    checked: 2026-12-26
+
+cor:independence-characteristic-functions:
+  - decl: [MeasureTheory.charFunDual_eq_prod_iff,
+      MeasureTheory.charFunDual_eq_pi_iff, MeasureTheory.charFun_eq_prod_iff,
+      MeasureTheory.charFun_eq_pi_iff]
+    match: partial
+    note: >-
+      These are (1), for two factors and for a finite family, in Banach spaces
+      and in Hilbert spaces. Statement (2) on random variables is not among
+      them.
+    checked: 2026-12-26
+
+thm:derivatives-characteristic-functions:
+  - decl: [MeasureTheory.contDiff_charFun,
+      MeasureTheory.iteratedFDeriv_charFun,
+      MeasureTheory.iteratedDeriv_charFun,
+      MeasureTheory.iteratedDeriv_charFun_zero,
+      MeasureTheory.taylorWithinEval_charFun_zero,
+      MeasureTheory.taylor_charFun_two]
+    match: partial
+    note: >-
+      The first two are (1), for a space with an inner product and a countable
+      base, the next two are (2), and the fifth is the Taylor polynomial in (3).
+      The last is the formula in (3) for a random variable with mean 0 and
+      second moment 1.
+    checked: 2026-12-26
+
+prop:tail-bound-characteristic-functions:
+  - decl: [MeasureTheory.integral_charFun_Icc,
+      MeasureTheory.measureReal_abs_gt_le_integral_charFun,
+      MeasureTheory.measureReal_abs_dual_gt_le_integral_charFunDual]
+    match: same
+    note: >-
+      The first is the first formula. The second is the bound for the real line,
+      and the third that for a functional on a normed space.
+    checked: 2026-12-26
+
+thm:levy-continuity:
+  - decl: [MeasureTheory.isTightMeasureSet_of_tendsto_charFun,
+      MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_charFun,
+      MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun]
+    match: partial
+    note: >-
+      The space is a finite-dimensional real space with an inner product. The
+      first is the tightness in (2), and the last is (3), of which the second is
+      one implication. The existence of the limit in (2) and the uniform
+      convergence in (1) are not among them.
+    checked: 2026-12-26
+
+cor:cramer-wold:
+  - decl: MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner
+    match: same
+    note: >-
+      The theorem is stated for random variables with values in a
+      finite-dimensional real space with an inner product, where those of the
+      sequence are defined on one probability space.
+    checked: 2026-12-26
+
+# 04-convergence-in-distribution
+
+def:convergence-in-distribution:
+  - decl: MeasureTheory.TendstoInDistribution
+    match: definition
+    note: >-
+      This is (1). The random variables need only be almost everywhere
+      measurable, and the convergence is along a filter. Convergence in
+      probability, which is (2), is convergence in measure (TendstoInMeasure).
+    checked: 2026-12-26
+
+prop:convergence-in-distribution-integrals:
+  - decl: [MeasureTheory.tendstoInDistribution_iff_forall_integral_rclike_tendsto,
+      MeasureTheory.tendstoInDistribution_of_identDistrib,
+      MeasureTheory.TendstoInDistribution.congr,
+      MeasureTheory.tendstoInDistribution_unique]
+    match: partial
+    note: >-
+      The first is (1), for real and for complex functions, the second and the
+      third are cases of (2), and the last is (3), where the hypothesis is the
+      class HasOuterApproxClosed.
+    checked: 2026-12-26
+
+thm:continuous-mapping-theorem:
+  - decl: MeasureTheory.TendstoInDistribution.continuous_comp
+    match: partial
+    note: >-
+      This is (1). The form (2), in which the map may have discontinuities, is
+      not among the linked declarations.
+    checked: 2026-12-26
+
+thm:convergence-probability-distribution:
+  - decl: [MeasureTheory.tendstoInDistribution_of_ae_tendsto,
+      MeasureTheory.TendstoInMeasure.tendstoInDistribution,
+      MeasureTheory.TendstoInMeasure.tendstoInDistribution_of_aemeasurable]
+    match: partial
+    note: >-
+      The first says that almost sure convergence implies convergence in
+      distribution, and the other two are (2). The converse for a constant
+      limit, which is in (3), is not among them.
+    checked: 2026-12-26
+
+thm:converging-together:
+  - decl: MeasureTheory.tendstoInDistribution_of_tendstoInMeasure_sub
+    match: partial
+    note: >-
+      The random variables have values in a normed space with a countable base,
+      all of them are defined on one probability space, and the hypothesis is
+      that the differences converge to 0 in probability.
+    checked: 2026-12-26
+
+thm:slutsky:
+  - decl: [MeasureTheory.TendstoInDistribution.prodMk_of_tendstoInMeasure_const,
+      MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const,
+      MeasureTheory.TendstoInDistribution.add_of_tendstoInMeasure_const]
+    match: partial
+    note: >-
+      The first is (1), the second is (2), and the last is the statement on sums
+      in (3), for random variables on one probability space with values in
+      normed spaces that have a countable base.
+    checked: 2026-12-26
+
+cor:convergence-in-distribution-characteristic-functions:
+  - decl: [MeasureTheory.tendstoInDistribution_iff_tendsto_charFun,
+      MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner]
+    match: same
+    note: >-
+      The first is the equivalence of (a) and (b), and the second that of (a)
+      and (c), for random variables with values in a finite-dimensional real
+      space with an inner product.
+    checked: 2026-12-26
