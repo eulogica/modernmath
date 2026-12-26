@@ -200393,9 +200393,9 @@
  {
   "decl": "IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 242,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201203,9 +201203,9 @@
  {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "structure",
+  "line": 109,
   "labels": [
    "def:matrix-projections"
   ],
@@ -201229,9 +201229,9 @@
  {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent.fromBlocks",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 230,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201242,9 +201242,9 @@
  {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent.refl",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 115,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201255,9 +201255,9 @@
  {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent.symm",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 131,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201268,9 +201268,9 @@
  {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent.trans",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 144,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201463,9 +201463,9 @@
  {
   "decl": "Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 283,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -201476,9 +201476,9 @@
  {
   "decl": "Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+  "kind": "theorem",
+  "line": 470,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -222741,9 +222741,9 @@
  {
   "decl": "TauCeti.ProjectionKZero",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+  "kind": "abbrev",
+  "line": 73,
   "labels": [
    "def:k-zero-cstar"
   ],
@@ -222793,9 +222793,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.exists_eq_sub_one",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+  "kind": "theorem",
+  "line": 156,
   "labels": [
    "prop:standard-picture-k-zero"
   ],
@@ -222806,9 +222806,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.exists_nsmul_sub_mem_positiveCone",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "theorem",
+  "line": 174,
   "labels": [
    "prop:k-zero-order"
   ],
@@ -222832,9 +222832,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.map_mem_positiveCone",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "theorem",
+  "line": 201,
   "labels": [
    "prop:k-zero-order"
   ],
@@ -222845,9 +222845,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.map_mem_scale",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "theorem",
+  "line": 208,
   "labels": [
    "prop:k-zero-order"
   ],
@@ -222858,9 +222858,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.map_orderUnit",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "theorem",
+  "line": 215,
   "labels": [
    "prop:k-zero-order"
   ],
@@ -222897,9 +222897,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+  "kind": "theorem",
+  "line": 137,
   "labels": [
    "prop:standard-picture-k-zero"
   ],
@@ -222910,9 +222910,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.orderUnit",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "def",
+  "line": 135,
   "labels": [
    "def:k-zero-order"
   ],
@@ -222923,9 +222923,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.positiveCone",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "def",
+  "line": 63,
   "labels": [
    "def:k-zero-order"
   ],
@@ -222936,9 +222936,9 @@
  {
   "decl": "TauCeti.ProjectionKZero.scale",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+  "kind": "def",
+  "line": 68,
   "labels": [
    "def:k-zero-order"
   ],
@@ -222949,9 +222949,9 @@
  {
   "decl": "TauCeti.ProjectionMonoid",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean",
+  "kind": "def",
+  "line": 94,
   "labels": [
    "def:k-zero-cstar"
   ],
@@ -222975,9 +222975,9 @@
  {
   "decl": "TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
   "labels": [
    "prop:matrix-projections-sum"
   ],
@@ -224161,9 +224161,9 @@
  {
   "decl": "TauCeti.UnitizationKZero",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+  "kind": "def",
+  "line": 101,
   "labels": [
    "def:k-zero-cstar"
   ],
@@ -224213,9 +224213,9 @@
  {
   "decl": "TauCeti.UnitizationKZero.map",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+  "kind": "def",
+  "line": 203,
   "labels": [
    "prop:k-zero-functorial"
   ],
@@ -224226,9 +224226,9 @@
  {
   "decl": "TauCeti.UnitizationKZero.map_comp",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+  "kind": "theorem",
+  "line": 228,
   "labels": [
    "prop:k-zero-functorial"
   ],
@@ -224252,9 +224252,9 @@
  {
   "decl": "TauCeti.UnitizationKZero.map_id",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+  "kind": "theorem",
+  "line": 219,
   "labels": [
    "prop:k-zero-functorial"
   ],
@@ -224265,9 +224265,9 @@
  {
   "decl": "TauCeti.UnitizationKZero.map_zero",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+  "kind": "theorem",
+  "line": 247,
   "labels": [
    "prop:k-zero-functorial"
   ],
@@ -224304,9 +224304,9 @@
  {
   "decl": "TauCeti.UnitizationKZero.unitalEquiv",
   "source": "tauceti",
-  "file": "",
-  "kind": "",
-  "line": null,
+  "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/UnitalComparison.lean",
+  "kind": "def",
+  "line": 93,
   "labels": [
    "prop:k-zero-unital"
   ],

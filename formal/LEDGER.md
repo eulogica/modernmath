@@ -15343,7 +15343,7 @@ group.
 | `IsStarProjection.exists_joined_one_mul_mul_star_eq_of_norm_sub_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 167 | `thm:paths-projections` | Tau Ceti |  |
 | `IsStarProjection.exists_mem_unitary_mul_mul_star_eq_of_norm_sub_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 109 | `thm:paths-projections` | Tau Ceti |  |
 | `IsStarProjection.exists_star_mul_self_eq_of_norm_star_mul_self_sub_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Approximate.lean`, line 159 | `lem:almost-projections` | Tau Ceti |  |
-| `IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 242 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Isometry.existsUnique_pgl_smul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean`, line 146 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
 | `Isometry.exists_psl_smul_eq_iff_mdifferentiable` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean`, line 160 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
 | `LieAlgebra.IsSemisimple.isInternal_atoms` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Submodule/Decomposition.lean`, line 87 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
@@ -15405,12 +15405,12 @@ group.
 | `MDifferentiable.isLocallyConstant_of_mfderiv_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/Constancy.lean`, line 136 | `prop:derivative-zero-manifolds` | Tau Ceti |  |
 | `Manifold.IsImmersion.isSmoothEmbedding_of_isProperMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/SmoothEmbedding/Basic.lean`, line 354 | `prop:compact-injective-immersion` | Tau Ceti |  |
 | `Matrix.IdempotentEquivalent.isMurrayVonNeumannEquivalent` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean`, line 73 | `thm:idempotents-projections` | Tau Ceti |  |
-| `Matrix.IsMurrayVonNeumannEquivalent` | Tau Ceti |  |  | `def:matrix-projections` | Tau Ceti |  |
+| `Matrix.IsMurrayVonNeumannEquivalent` | Tau Ceti | structure | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 109 | `def:matrix-projections` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent.exists_path_fromBlocks` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 264 | `thm:paths-projections` | Tau Ceti |  |
-| `Matrix.IsMurrayVonNeumannEquivalent.fromBlocks` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
-| `Matrix.IsMurrayVonNeumannEquivalent.refl` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
-| `Matrix.IsMurrayVonNeumannEquivalent.symm` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
-| `Matrix.IsMurrayVonNeumannEquivalent.trans` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.IsMurrayVonNeumannEquivalent.fromBlocks` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 230 | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.IsMurrayVonNeumannEquivalent.refl` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 115 | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.IsMurrayVonNeumannEquivalent.symm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 131 | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.IsMurrayVonNeumannEquivalent.trans` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 144 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean`, line 360 | `thm:orthogonal-bases` | Tau Ceti |  |
 | `Matrix.ProjGenLinGroup.innerAut_bijective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/InnerAut.lean`, line 305 | `thm:skolem-noether` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 344 | `prop:hyperbolic-displacement` | Tau Ceti |  |
@@ -15425,8 +15425,8 @@ group.
 | `Matrix.diag_eq_zero_of_transpose_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean`, line 92 | `prop:gram-matrix` | Tau Ceti |  |
 | `Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean`, line 60 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Matrix.isAlt_toBilin'_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BilinearForm.lean`, line 275 | `prop:gram-matrix` | Tau Ceti |  |
-| `Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
-| `Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 283 | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 470 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/Skew.lean`, line 69 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
 | `Matrix.killingForm_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Killing.lean`, line 48 | `ex:lie-semisimple-characteristic-p`, `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `Matrix.krausMap` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 82 | `thm:choi-matrix` | Tau Ceti |  |
@@ -17055,25 +17055,25 @@ group.
 | `TauCeti.PositiveTracialFunctional.unitizationKZeroPairing` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/TracePairing/Unitization.lean`, line 57 | `thm:traces-k-zero` | Tau Ceti |  |
 | `TauCeti.PositiveTracialFunctional.unitizationKZeroPairing_comp` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/TracePairing/Unitization.lean`, line 81 | `thm:traces-k-zero` | Tau Ceti |  |
 | `TauCeti.PositiveTracialFunctional.unitizationKZeroPairing_of_mk_sub_inl_of_mk` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/TracePairing/Unitization.lean`, line 70 | `thm:traces-k-zero` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero` | Tau Ceti |  |  | `def:k-zero-cstar` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean`, line 73 | `def:k-zero-cstar` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 197 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_of_mk` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 206 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_orderUnit` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 251 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.exists_eq_sub_one` | Tau Ceti |  |  | `prop:standard-picture-k-zero` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.exists_nsmul_sub_mem_positiveCone` | Tau Ceti |  |  | `prop:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.exists_eq_sub_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean`, line 156 | `prop:standard-picture-k-zero` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.exists_nsmul_sub_mem_positiveCone` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 174 | `prop:k-zero-order` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.kZeroEquiv` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean`, line 187 | `prop:k-zero-unital` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.map_mem_positiveCone` | Tau Ceti |  |  | `prop:k-zero-order` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.map_mem_scale` | Tau Ceti |  |  | `prop:k-zero-order` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.map_orderUnit` | Tau Ceti |  |  | `prop:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.map_mem_positiveCone` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 201 | `prop:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.map_mem_scale` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 208 | `prop:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.map_orderUnit` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 215 | `prop:k-zero-order` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 260 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
 | `TauCeti.ProjectionKZero.mem_scale_iff_cstarMatrixPiRankEquiv_mem_Icc` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean`, line 283 | `thm:k-zero-finite-dimensional` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one` | Tau Ceti |  |  | `prop:standard-picture-k-zero` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.orderUnit` | Tau Ceti |  |  | `def:k-zero-order` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.positiveCone` | Tau Ceti |  |  | `def:k-zero-order` | Tau Ceti |  |
-| `TauCeti.ProjectionKZero.scale` | Tau Ceti |  |  | `def:k-zero-order` | Tau Ceti |  |
-| `TauCeti.ProjectionMonoid` | Tau Ceti |  |  | `def:k-zero-cstar` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean`, line 137 | `prop:standard-picture-k-zero` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.orderUnit` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 135 | `def:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.positiveCone` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 63 | `def:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionKZero.scale` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean`, line 68 | `def:k-zero-order` | Tau Ceti |  |
+| `TauCeti.ProjectionMonoid` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean`, line 94 | `def:k-zero-cstar` | Tau Ceti |  |
 | `TauCeti.ProjectionMonoid.instCountableOfSeparableSpace` | Tau Ceti | instance | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Countable.lean`, line 83 | `prop:standard-picture-k-zero` | Tau Ceti |  |
-| `TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero` | Tau Ceti |  |  | `prop:matrix-projections-sum` | Tau Ceti |  |
+| `TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean`, line 250 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `TauCeti.QuadraticForm.polarBilin_weightedSumSquares` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Standard.lean`, line 61 | `ex:quadratic-forms` | Tau Ceti |  |
 | `TauCeti.QuadraticOrder.basis` | Tau Ceti | def | `TauCeti/NumberTheory/QuadraticOrder/Basic.lean`, line 183 | `thm:quadratic-fields` | Tau Ceti |  |
 | `TauCeti.QuadraticOrder.toSubalgebra_eq_integralClosure_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/QuadraticOrder/Basic.lean`, line 277 | `thm:quadratic-fields` | Tau Ceti |  |
@@ -17163,18 +17163,18 @@ group.
 | `TauCeti.SymplecticForm.mvfderiv_reebVectorField_sphereContactForm_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Geometry/Contact/Sphere/Hopf.lean`, line 77 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.TriangleOrder.IsHyperbolic` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean`, line 246 | `thm:triangle-groups` | Tau Ceti |  |
 | `TauCeti.TriangleOrder.isHyperbolic_iff_exists_interiorAngle_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Polygon.lean`, line 38 | `thm:triangle-groups` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero` | Tau Ceti |  |  | `def:k-zero-cstar` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 101 | `def:k-zero-cstar` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.eq_zero_of_forall_map_c0SumEval_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/C0DirectSum/KZero.lean`, line 80 | `thm:k-zero-continuous` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.eventually_map_apply_eq_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Sum.lean`, line 98 | `thm:k-zero-homotopy` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.exists_finset_sum_map_c0SumSingle_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/C0DirectSum/KZero.lean`, line 70 | `thm:k-zero-continuous` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero.map` | Tau Ceti |  |  | `prop:k-zero-functorial` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero.map_comp` | Tau Ceti |  |  | `prop:k-zero-functorial` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero.map` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 203 | `prop:k-zero-functorial` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero.map_comp` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 228 | `prop:k-zero-functorial` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.map_eq_add_of_orthogonal` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Sum.lean`, line 119 | `prop:k-zero-functorial` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero.map_id` | Tau Ceti |  |  | `prop:k-zero-functorial` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero.map_zero` | Tau Ceti |  |  | `prop:k-zero-functorial` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero.map_id` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 219 | `prop:k-zero-functorial` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero.map_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 247 | `prop:k-zero-functorial` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.prodFstSndEquiv` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Prod.lean`, line 209 | `prop:k-zero-functorial` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.range_map_eq_ker_map` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/KZero/Exact.lean`, line 87 | `thm:k-zero-half-exact` | Tau Ceti |  |
-| `TauCeti.UnitizationKZero.unitalEquiv` | Tau Ceti |  |  | `prop:k-zero-unital` | Tau Ceti |  |
+| `TauCeti.UnitizationKZero.unitalEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/UnitalComparison.lean`, line 93 | `prop:k-zero-unital` | Tau Ceti |  |
 | `TauCeti.UniversalEnvelopingAlgebra.asLieModule` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 221 | `prop:enveloping-modules` | Tau Ceti |  |
 | `TauCeti.UniversalEnvelopingAlgebra.asLieRingModule` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 208 | `prop:enveloping-modules` | Tau Ceti |  |
 | `TauCeti.UniversalEnvelopingAlgebra.asModule` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 136 | `prop:enveloping-modules` | Tau Ceti |  |

@@ -3553,6 +3553,14 @@
    "start": 156,
    "kind": "theorem"
   },
+  "IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 242,
+   "end": 254,
+   "start": 240,
+   "kind": "theorem"
+  },
   "Isometry.existsUnique_pgl_smul_eq": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean",
    "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Isometry",
@@ -4041,12 +4049,52 @@
    "start": 70,
    "kind": "theorem"
   },
+  "Matrix.IsMurrayVonNeumannEquivalent": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 109,
+   "end": 112,
+   "start": 105,
+   "kind": "structure"
+  },
   "Matrix.IsMurrayVonNeumannEquivalent.exists_path_fromBlocks": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Projection.Perturbation",
    "line": 264,
    "end": 302,
    "start": 261,
+   "kind": "theorem"
+  },
+  "Matrix.IsMurrayVonNeumannEquivalent.fromBlocks": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 230,
+   "end": 238,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "Matrix.IsMurrayVonNeumannEquivalent.refl": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 115,
+   "end": 120,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Matrix.IsMurrayVonNeumannEquivalent.symm": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 131,
+   "end": 134,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Matrix.IsMurrayVonNeumannEquivalent.trans": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 144,
+   "end": 157,
+   "start": 141,
    "kind": "theorem"
   },
   "Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal": {
@@ -4159,6 +4207,22 @@
    "line": 275,
    "end": 295,
    "start": 273,
+   "kind": "theorem"
+  },
+  "Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 283,
+   "end": 288,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 470,
+   "end": 477,
+   "start": 468,
    "kind": "theorem"
   },
   "Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero": {
@@ -17185,6 +17249,14 @@
    "start": 66,
    "kind": "theorem"
   },
+  "TauCeti.ProjectionKZero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero",
+   "line": 73,
+   "end": 74,
+   "start": 70,
+   "kind": "abbrev"
+  },
   "TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv": {
    "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.KZero",
@@ -17209,6 +17281,22 @@
    "start": 249,
    "kind": "theorem"
   },
+  "TauCeti.ProjectionKZero.exists_eq_sub_one": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero",
+   "line": 156,
+   "end": 166,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.exists_nsmul_sub_mem_positiveCone": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 174,
+   "end": 192,
+   "start": 171,
+   "kind": "theorem"
+  },
   "TauCeti.ProjectionKZero.kZeroEquiv": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Projection.ProjectiveModule",
@@ -17216,6 +17304,30 @@
    "end": 189,
    "start": 183,
    "kind": "def"
+  },
+  "TauCeti.ProjectionKZero.map_mem_positiveCone": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 201,
+   "end": 205,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.map_mem_scale": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 208,
+   "end": 212,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.map_orderUnit": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 215,
+   "end": 219,
+   "start": 214,
+   "kind": "theorem"
   },
   "TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg": {
    "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean",
@@ -17233,6 +17345,46 @@
    "start": 280,
    "kind": "theorem"
   },
+  "TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero",
+   "line": 137,
+   "end": 152,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.orderUnit": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 135,
+   "end": 136,
+   "start": 133,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionKZero.positiveCone": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionKZero.scale": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 68,
+   "end": 70,
+   "start": 66,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionMonoid": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic",
+   "line": 94,
+   "end": 95,
+   "start": 91,
+   "kind": "def"
+  },
   "TauCeti.ProjectionMonoid.instCountableOfSeparableSpace": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/KZero/Countable.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Projection.KZero.Countable",
@@ -17240,6 +17392,14 @@
    "end": 88,
    "start": 82,
    "kind": "instance"
+  },
+  "TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic",
+   "line": 250,
+   "end": 257,
+   "start": 248,
+   "kind": "theorem"
   },
   "TauCeti.QuadraticForm.polarBilin_weightedSumSquares": {
    "file": "TauCeti/LinearAlgebra/QuadraticForm/Standard.lean",
@@ -17953,6 +18113,14 @@
    "start": 34,
    "kind": "theorem"
   },
+  "TauCeti.UnitizationKZero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic",
+   "line": 101,
+   "end": 102,
+   "start": 98,
+   "kind": "def"
+  },
   "TauCeti.UnitizationKZero.eq_zero_of_forall_map_c0SumEval_eq_zero": {
    "file": "TauCeti/Analysis/CStarAlgebra/C0DirectSum/KZero.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.C0DirectSum.KZero",
@@ -17977,12 +18145,44 @@
    "start": 68,
    "kind": "theorem"
   },
+  "TauCeti.UnitizationKZero.map": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic",
+   "line": 203,
+   "end": 207,
+   "start": 201,
+   "kind": "def"
+  },
+  "TauCeti.UnitizationKZero.map_comp": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic",
+   "line": 228,
+   "end": 236,
+   "start": 227,
+   "kind": "theorem"
+  },
   "TauCeti.UnitizationKZero.map_eq_add_of_orthogonal": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/KZero/Sum.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Projection.KZero.Sum",
    "line": 119,
    "end": 131,
    "start": 117,
+   "kind": "theorem"
+  },
+  "TauCeti.UnitizationKZero.map_id": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic",
+   "line": 219,
+   "end": 225,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "TauCeti.UnitizationKZero.map_zero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic",
+   "line": 247,
+   "end": 254,
+   "start": 244,
    "kind": "theorem"
   },
   "TauCeti.UnitizationKZero.prodFstSndEquiv": {
@@ -18000,6 +18200,14 @@
    "end": 139,
    "start": 84,
    "kind": "theorem"
+  },
+  "TauCeti.UnitizationKZero.unitalEquiv": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/UnitalComparison.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison",
+   "line": 93,
+   "end": 102,
+   "start": 90,
+   "kind": "def"
   },
   "TauCeti.UniversalEnvelopingAlgebra.asLieModule": {
    "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
