@@ -16,7 +16,8 @@ the integral, and the fact that an integrable function is determined almost ever
 ({prf:ref}`cor-integration-of-series`); monotone sequences of integrable functions
 ({prf:ref}`prop-monotone-sequences-of-integrable-functions`); the measures of limits of sets
 ({prf:ref}`cor-measures-of-limits-of-sets`); images and sums of measures ({prf:ref}`prop-integrable-for-derived-measures`);
-and mean values ({prf:ref}`def-mean-value` and {prf:ref}`prop-mean-values`).
+mean values ({prf:ref}`def-mean-value` and {prf:ref}`prop-mean-values`); and sequences of sets whose measures are bounded
+below ({prf:ref}`prop-intersectivity`).
 
 **Conventions.** The conventions are those of [](#sec-lebesgue-integral). The letter $\mathbb{K}$ stands for $\mathbb{R}$ or
 $\mathbb{C}$. For a function $f$ with values in $\mathbb{R}$ we write $f^+=\max(f,0)$ and $f^-=\max(-f,0)$, so that $f=f^+-f^-$ and
@@ -277,6 +278,34 @@ $\{x\in A:f(x)\geq m\}$ is treated in the same way. A set of positive measure is
 the disjoint nonempty sets $\{x\in A:f(x)<m\}$ and $\{x\in A:f(x)>m\}$, which are open in $A$, and $A$ would not be connected.
 :::
 
+:::{prf:proposition} Sets with intersections of positive measure
+:label: prop-intersectivity
+
+Let $(X,\mathcal{A},\mu)$ be a finite measure space, let $r>0$, and let $A_1,A_2,\dots$ be measurable sets with $\mu(A_n)\geq r$ for every
+$n$. Then there is a set $P$ of positive integers with
+
+$$
+\limsup_{N\to\infty}\frac{|P\cap\{1,\dots,N\}|}N\geq\frac r{\mu(X)}
+$$
+
+such that $\mu\bigl(\bigcap_{n\in F}A_n\bigr)>0$ for every nonempty finite set $F\subseteq P$. In particular $P$ is infinite.
+:::
+
+:::{prf:proof}
+Let $f_N=\frac1N\sum_{n\leq N}1_{A_n}$ and $f=\limsup_{N\to\infty}f_N$. We have $0\leq f_N\leq1$ and $\int f_N\,d\mu\geq r$ for every $N$.
+Fatou's lemma ({prf:ref}`thm-fatou`) for the functions $1-f_N$ gives
+
+$$
+\int(1-f)\,d\mu\leq\liminf_{N\to\infty}\int(1-f_N)\,d\mu\leq\mu(X)-r .
+$$
+
+So the mean value of $f$ on $X$ is at least $\frac r{\mu(X)}$. Let $Z$ be the union of the null sets among the countably many sets
+$\bigcap_{n\in F}A_n$, where $F$ is a nonempty finite set of positive integers. It is a null set. By {prf:ref}`prop-mean-values`(2)
+there is a point $x\in X\setminus Z$ with $f(x)\geq\frac r{\mu(X)}$. Let $P=\{n:x\in A_n\}$. Since $|P\cap\{1,\dots,N\}|=Nf_N(x)$, the
+inequality of the proposition holds. If $F\subseteq P$ is finite and nonempty, then $x$ belongs to $\bigcap_{n\in F}A_n$ and not to $Z$,
+so this set is not a null set.
+:::
+
 % history
 
 In his thesis Lebesgue called a function summable if the sets $\{a<f<b\}$ are measurable, and in his lectures of 1904 he restricted the
@@ -300,4 +329,5 @@ with values in a normed space over $\mathbb{R}$. The definition and its rules ar
 Kudryashov, Sébastien Gouëzel, and Rémy Degenne), the dominated convergence theorem in
 `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, the integrals with a parameter in
 `Mathlib/Analysis/Calculus/ParametricIntegral.lean`, and the mean values in
-`Mathlib/MeasureTheory/Integral/Average.lean`.
+`Mathlib/MeasureTheory/Integral/Average.lean`. {prf:ref}`prop-intersectivity` is called Bergelson's intersectivity lemma
+there; it is in `Mathlib/MeasureTheory/Function/Intersectivity.lean` (by Yaël Dillies).
