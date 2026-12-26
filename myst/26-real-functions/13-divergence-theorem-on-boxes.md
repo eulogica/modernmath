@@ -235,7 +235,7 @@ $f$ is complex differentiable at a point, then $\frac{\partial f}{\partial y}=i\
 $\frac{\partial f}{\partial\overline z}=0$.
 :::
 
-The last claim is the theorem of Cauchy and Goursat ({prf:ref}`thm-cauchy-goursat-rectangle`), here with countably many exceptional
+The last claim is the Cauchy–Goursat theorem ({prf:ref}`thm-cauchy-goursat-rectangle`), here with countably many exceptional
 points.
 
 % history
