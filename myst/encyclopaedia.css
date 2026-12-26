@@ -9,9 +9,10 @@
 a.link[href^="https://modernmath.com/"] > .link-icon { display: none !important; }
 /* So do the subjects of MSC2020 in the menu that hold no entry: each links to its page in
    the tree of ModernMath (menu() in tools/site_map.py). They are in a lighter tone, so
-   that the subjects that hold entries stand out. */
+   that the subjects that hold entries stand out. An area or a sub-area that opens its page
+   there (03-XX) and has a menu of its own, with a button beside it, is not one of them. */
 .myst-primary-sidebar-toc a[href^="https://modernmath.com/"] > svg { display: none !important; }
-.myst-primary-sidebar-toc a[href^="https://modernmath.com/msc/"] { opacity: 0.6; }
+.myst-primary-sidebar-toc a[href^="https://modernmath.com/msc/"]:not(:has(+ button)) { opacity: 0.6; }
 
 /* Citations look alike, whether they lead to the references of the page or not. */
 .article cite a { font-weight: inherit; }
@@ -89,6 +90,9 @@ img.mm-hero-dark { display: none; }
 /* The areas of MSC2020 under "Browse by subject", in two columns where there is room. */
 .mm-areas ul { columns: 2 19rem; column-gap: 2rem; }
 .mm-areas li { break-inside: avoid; }
+/* The sub-areas of an area whose sub-areas have pages of their own (03-XX). */
+.mm-areas ul ul { columns: auto; font-size: 0.9em; margin: 0.1rem 0 0.4rem; }
+.mm-areas ul ul li { margin: 0; }
 
 /* The cards that lead to the views of ModernMath, written by tools/site_map.py: a
    compact grid, three to a row, with low banners. */

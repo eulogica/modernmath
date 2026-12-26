@@ -19,7 +19,11 @@ script writes, into SITE/msc/:
     to it, and a drawing of its neighbourhood in the cross-reference graph; for the
     classes of msc/guides.yaml, all this follows a reading guide, what the subject is
     and the pages to start with; and for the classes of msc/mathlib.yaml, and those
-    above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py);
+    above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py).
+    The areas of AREA_LAYOUT and their sub-areas have a page of another form, area_page(),
+    in the style of the MyST pages (area.css and area.js): the guide first, then the
+    sub-areas, which unfold to their subjects and pages, or the subjects of the sub-area
+    with their pages, and the cross-references last;
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
     the compact msc.json that the interactive page reads.
@@ -48,6 +52,12 @@ import page_tags  # noqa: E402  (latex/tools/page_tags.py: the tags of the pages
 import site_map  # noqa: E402
 
 GUIDES = HERE.parent / "guides.yaml"
+ART = HERE.parents[1] / "images" / "modernmath"
+# The areas whose page, and the pages of whose sub-areas, have the layout of area_page(), and
+# whose items in the menu open those pages (menu_page()): a pilot on one area. The other areas,
+# and every other class, have the page that page() writes, and the item of such an area opens
+# its introduction.
+AREA_LAYOUT = {"03-XX"}
 SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
@@ -83,6 +93,11 @@ def tex(s):
 
 def url(code):
     return f"{BASE}{code}/"
+
+
+def in_area_layout(code):
+    """Whether a class is an area of AREA_LAYOUT or one of its sub-areas."""
+    return f"{code[:2]}-XX" in AREA_LAYOUT and (code[2:] == "-XX" or code[3:] == "xx")
 
 
 def breadcrumb_json(t, code, current_path):
@@ -153,10 +168,11 @@ class Tree:
 
     def is_hub(self, code):
         """Whether the page of a class is in the sitemap (sitemap.py): an area, a class of
-        SUBJECT_HUBS, or a class that holds entries or is a secondary code of one. The
+        SUBJECT_HUBS, a sub-area of an area of AREA_LAYOUT, whose page says what it is, or a
+        class that holds entries or is a secondary code of one. The
         others, most of MSC2020, only repeat its title and its place in the tree; search
         engines may still show them, since readers arrive at ModernMath from them."""
-        return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS
+        return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS or in_area_layout(code)
                     or self.entries_under(code) or self.secondary_of(code))
 
     def msc_out(self, code):
@@ -303,8 +319,8 @@ def guides(t):
     for code, guide in found.items():
         if code not in t.node:
             raise ValueError(f"{GUIDES.name}: {code} is not a class of MSC2020")
-        linked = [stem for text in guide["about"] for _, stem in GUIDE_LINK.findall(text)]
-        linked += [e["entry"] for group in guide["start"] for e in group["entries"]]
+        linked = [to for text in guide["about"] for _, to in GUIDE_LINK.findall(text) if to not in t.classes]
+        linked += [e["entry"] for group in guide.get("start", []) for e in group["entries"]]
         unknown = [stem for stem in linked if stem not in t.entries]
         if unknown:
             raise ValueError(f"{GUIDES.name}: {code} links to unknown pages: {', '.join(unknown)}")
@@ -313,18 +329,26 @@ def guides(t):
     return found
 
 
-def guide_html(t, code, guide):
-    """What a subject is and the pages to start with, above its place in the tree."""
+def guide_section(t, guide, more=""):
+    """What a class is, with more (HTML) after it, and the pages to start with, if the guide
+    names any."""
     def linked(text):
-        return GUIDE_LINK.sub(lambda m: f'<a href="{esc(t.entries[m.group(2)]["url"])}">{m.group(1)}</a>', tex(text))
+        def to(name):
+            return t.entries[name]["url"] if name in t.entries else url(name)
+        return GUIDE_LINK.sub(lambda m: f'<a href="{esc(to(m.group(2)))}">{m.group(1)}</a>', tex(text))
     about = "".join(f"<p>{linked(text)}</p>" for text in guide["about"])
     groups = "".join(
         f'<div><h3>{tex(group["heading"])}</h3><ol>' + "".join(
             f'<li><a href="{esc(t.entries[e["entry"]]["url"])}">{tex(e["text"])}</a>'
             f'<span>{tex(e["about"])}</span></li>' for e in group["entries"]) + "</ol></div>"
-        for group in guide["start"])
-    return (f'<section class="guide">{about}<h2>Start here</h2><div class="start">{groups}</div></section>'
-            f'<h2 class="place">{esc(code)} in the tree of ModernMath</h2>')
+        for group in guide.get("start", []))
+    start = f'<h2>Start here</h2><div class="start">{groups}</div>' if groups else ""
+    return f'<section class="guide">{about}{more}{start}</section>'
+
+
+def guide_html(t, code, guide):
+    """The guide of a subject, above its place in the tree."""
+    return guide_section(t, guide) + f'<h2 class="place">{esc(code)} in the tree of ModernMath</h2>'
 
 
 def mathlib_html(t, code, lib):
@@ -348,7 +372,27 @@ def mathlib_html(t, code, lib):
     return out + "</details></section>"
 
 
+def head_html(t, code, guide, styles):
+    """The head of the page of a class: its tab title, its description, and its styles."""
+    tab = f"{code} {plain(t.title(code))}"
+    description = f"{tab}: its place in the tree of ModernMath (MSC2020), its children and its cross-references."
+    if guide:
+        tab = f"{guide['title']}: {guide['topics']} ({code})"
+        description = guide["description"]
+    return f'''<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(tab)} · ModernMath</title>
+<meta name="description" content="{esc(description)}">
+{breadcrumb_json(t, code, url(code))}
+<link rel="icon" href="/favicon.ico">
+{styles}
+<script src="/search/search.js" defer></script>
+{MATHJAX}
+</head>'''
+
+
 def page(t, code, guide=None, lib=None):
+    if in_area_layout(code):
+        return area_page(t, code, guide, lib)
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -419,26 +463,13 @@ def page(t, code, guide=None, lib=None):
            else '<p class="none">No class of MSC2020 points to this one.</p>')
     xr += "</section>"
     blocks.append(xr)
-    title_plain = plain(t.title(code))
-    tab = f"{code} {title_plain}"
-    description = f"{tab}: its place in the tree of ModernMath (MSC2020), its children and its cross-references."
     heading = f'<h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>'
     if guide:
-        tab = f"{guide['title']}: {guide['topics']} ({code})"
-        description = guide["description"]
         heading = (f'<h1>{tex(guide["title"])}</h1>'
                    f'<p class="class-title"><span class="code">{esc(code)}</span> {tex(t.title(code))}</p>'
                    + guide_html(t, code, guide))
     return f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(tab)} · ModernMath</title>
-<meta name="description" content="{esc(description)}">
-{breadcrumb_json(t, code, url(code))}
-<link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="{BASE}msc.css">
-<script src="/search/search.js" defer></script>
-{MATHJAX}
-</head><body>
+<html lang="en">{head_html(t, code, guide, f'<link rel="stylesheet" href="{BASE}msc.css">')}<body>
 <header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
@@ -448,6 +479,207 @@ def page(t, code, guide=None, lib=None):
 <div class="cols">{"".join(blocks)}</div>
 </main>
 <footer>{LICENCE_HTML}</footer>
+</body></html>
+'''
+
+
+# ------------------------------------------------- the pages of the areas of AREA_LAYOUT
+
+
+def icon(path, cls=""):
+    """An icon of the MyST theme (Heroicons, 24 by 24), as the MyST pages draw it."""
+    return (f'<svg{f" class={cls}" if cls else ""} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+            f'<path fill-rule="evenodd" clip-rule="evenodd" d="{path}"/></svg>')
+
+
+CHEVRON = "M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z"
+HOUSE = ("M11.47 3.841a.75.75 0 0 1 1.06 0l8.69 8.69a.75.75 0 1 0 1.06-1.061l-8.689-8.69a2.25 2.25 0 0 0-3.182 0l-8.69 "
+         "8.69a.75.75 0 1 0 1.061 1.06l8.69-8.689ZM12 5.432l8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 "
+         "1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 "
+         "1.875 0 0 1-1.875-1.875v-6.198a2.29 2.29 0 0 0 .091-.086L12 5.432Z")
+BARS = ("M3 6.75A.75.75 0 0 1 3.75 6h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 6.75ZM3 12a.75.75 0 0 1 .75-.75h16.5a.75.75 "
+        "0 0 1 0 1.5H3.75A.75.75 0 0 1 3 12Zm0 5.25a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z")
+LENS = ("M10.5 3.75a6.75 6.75 0 1 0 0 13.5 6.75 6.75 0 0 0 0-13.5ZM2.25 10.5a8.25 8.25 0 1 1 14.59 5.28l4.69 4.69a.75.75 0 1 "
+        "1-1.06 1.06l-4.69-4.69A8.25 8.25 0 0 1 2.25 10.5Z")
+MOON = ("M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 "
+        "10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z")
+SUN = ("M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 "
+       "0ZM18.894 6.166a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM21.75 12a.75.75 0 0 1-.75.75h-2.25a"
+       ".75.75 0 0 1 0-1.5H21a.75.75 0 0 1 .75.75ZM17.834 18.894a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 "
+       "1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18ZM7.758 17.303a.75.75 0 0 0-1.061-1.06l-"
+       "1.591 1.59a.75.75 0 0 0 1.06 1.061l1.591-1.59ZM6 12a.75.75 0 0 1-.75.75H3a.75.75 0 0 1 0-1.5h2.25A.75.75 0 0 1 6 12ZM6.697 "
+       "7.757a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 0 0-1.061 1.06l1.59 1.591Z")
+# The menu at the top of every MyST page (site.nav in myst/myst.yml).
+SITE_NAV = [("Guide", "/guide/"), ("Search", "/search/"),
+            ("Explore", [("Tree of subjects", BASE), ("Dependency graphs", "/depgraph/"),
+                         ("Proof trees", "/proof-tree/"), ("Atlas", "/atlas/")]),
+            ("LaTeX version", "/latex/")]
+# The theme that the reader chose on a MyST page holds here too, and the other way round.
+THEME = ('<script>document.documentElement.classList.add(localStorage.getItem("myst:theme")??'
+         '(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"))</script>')
+SUB_AREA = re.compile(r"^\* \[(\d\d[A-Z]xx) [^\]]*\]\(https://modernmath\.com/msc/\1/\):\s+(.+(?:\n  .+)*)", re.M)
+
+
+def part_of_area(code):
+    """The folder of an area in the sources, or None if the area holds no page."""
+    return next((slug for slug, _, _ in layout.PARTS if slug[:2] == code[:2]), None)
+
+
+def sub_area_texts(part):
+    """What the introduction of an area (myst/<part>/index.md) says of each of its
+    sub-areas, in its list "* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): ...",
+    as HTML by code. An introduction without such a list gives nothing."""
+    out = {}
+    for code, text in SUB_AREA.findall((layout.MYST / part / "index.md").read_text(encoding="utf-8")):
+        text = re.sub(r"\[([^\]]+)\]\([^)\s]+\)", r"\1", " ".join(text.split()))
+        text = re.sub(r"\$([^$]+)\$", r"\(\1\)", text)
+        if re.search(r"[`$]|\]\(|\*", text):
+            raise ValueError(f"{part}/index.md: the text on {code} has markup that its page cannot show: {text}")
+        out[code] = tex(text[0].upper() + text[1:])
+    return out
+
+
+def nav_html():
+    out = ""
+    for title, to in SITE_NAV:
+        if isinstance(to, str):
+            out += f'<a href="{to}">{title}</a>'
+        else:
+            items = "".join(f'<a href="{u}">{name}</a>' for name, u in to)
+            out += f'<details class="more"><summary>{title}{icon(CHEVRON)}</summary><div>{items}</div></details>'
+    return out
+
+
+def side_html(t, part, code):
+    """The menu beside the page: the areas that hold pages, as on the MyST pages, with the
+    introduction and the sub-areas under the area of the page, and, where the top bar has no
+    room for them, the links of the site."""
+    def item(to, title, kids="", empty=False):
+        names = " ".join(name for name, when in (("on", to == url(code)), ("faint", empty)) if when)
+        mark = (f' class="{names}"' if names else "") + (' aria-current="page"' if to == url(code) else "")
+        return f'<li><a href="{to}"{mark}>{esc(title)}</a>{kids}</li>'
+    areas = ""
+    for slug, title, _ in layout.PARTS:
+        area, intro, kids = menu_page(slug), "/" + layout.myst_slug(f"{slug}/00-about"), ""
+        if slug == part:
+            subs = "".join(item(url(c), class_title(t, c), empty=not t.entries_under(c)) for c in t.children[area])
+            kids = f'<ul>{item(intro, "Introduction")}{subs}</ul>'
+        areas += item(url(area) if area else intro, title, kids)
+    links = "".join(f'<a href="{u}">{name}</a>' for title, to in SITE_NAV
+                    for name, u in ([(title, to)] if isinstance(to, str) else to))
+    return (f'<nav id="side" class="side" aria-label="Areas of ModernMath"><div class="links">{links}</div>'
+            f'<ul>{areas}</ul></nav>')
+
+
+def subjects_html(t, code):
+    """The subjects of a sub-area: those that hold pages, with their pages, then the others."""
+    held, empty = [], []
+    for c in t.children.get(code, []):
+        stems = t.children.get(c, [])
+        a = f'<a href="{url(c)}"><span class="code">{esc(c)}</span> <span>{tex(t.title(c))}</span></a>'
+        if stems:
+            a += "<ul>" + "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a></li>'
+                                  for s in stems) + "</ul>"
+        (held if stems else empty).append(f"<li>{a}</li>")
+    body = f'<ul class="held">{"".join(held)}</ul>' if held else ""
+    if empty:
+        body += (f'<h4>{"Subjects" if not held else "Other subjects"} with no pages yet ({len(empty)})</h4>'
+                 f'<ul class="empty">{"".join(empty)}</ul>')
+    return body
+
+
+def sub_area_html(t, code, text):
+    """A sub-area on the page of its area, folded: the link to its own page, and its subjects."""
+    m = t.entries_under(code)
+    about = f'<span class="about">{text}</span>' if text else ""
+    return (f'<details class="sub{"" if m else " none-yet"}"><summary><h3><span class="code">{esc(code)}</span> '
+            f'{tex(t.title(code))}</h3><span class="n">{plural(m, "page", "pages") if m else "no pages yet"}</span>'
+            f'{icon(CHEVRON)}{about}</summary><div class="body"><p class="to"><a href="{url(code)}">Open the page of '
+            f'{esc(code)} {tex(t.title(code))}</a></p>{subjects_html(t, code)}</div></details>')
+
+
+def related_html(t, code):
+    """The pages of ModernMath outside a sub-area that have a secondary code in it, each with
+    those codes, in the order of the subjects."""
+    found = {}
+    for c in t.children.get(code, []):
+        for stem in t.secondary_of(c):
+            if t.entries[stem]["primary"][:3] != code[:3]:
+                found.setdefault(stem, []).append(c)
+    if not found:
+        return ""
+    items = "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a> '
+                    f'<span class="why">{", ".join(codes)}</span></li>' for s, codes in found.items())
+    return (f'<section class="related"><h2>Related pages</h2><p>Pages under other classes that have a subject of '
+            f'{esc(code)} as a secondary code.</p><ul>{items}</ul></section>')
+
+
+def area_page(t, code, guide=None, lib=None):
+    """The page of an area of AREA_LAYOUT, or of one of its sub-areas, in the style of the MyST
+    pages: what the class is and where to start; the sub-areas of an area, which unfold to
+    their subjects and pages, or the subjects of a sub-area, with their pages; and the
+    cross-references."""
+    whole = t.node[code]["rank"] == 1
+    kids, m, part = t.children.get(code, []), t.entries_under(code), part_of_area(code)
+    texts = sub_area_texts(part) if part else {}
+    title = tex(t.title(code))
+    facts = [f'<span class="code">{esc(code)}</span> in MSC2020']
+    if whole:
+        facts.append(plural(len(kids), "sub-area", "sub-areas"))
+    facts += [plural(t.subjects_under(code), "subject", "subjects"),
+              plural(m, "page", "pages") + f' (<a href="/atlas/#msc={esc(code)}">in the atlas</a>)' if m else "no pages yet"]
+    if whole:
+        above, noun = "", "area"
+        banner = "".join(
+            f'<img class="banner {theme}" src="{BASE}img/{layout.unnumbered(part)}-banner{suffix}.svg" alt="">'
+            for theme, suffix in (("light", ""), ("dark", "-dark"))) if part else ""
+        intro = (f'<p>The conventions and the history of the area are in '
+                 f'<a href="/{layout.myst_slug(f"{part}/00-about")}">its introduction</a>.</p>' if part else "")
+        body = ('<section class="kids"><div class="heading"><h2>Sub-areas</h2><button class="fold" type="button" hidden>'
+                f'Unfold all</button></div>\n{"".join(sub_area_html(t, c, texts.get(c)) for c in kids)}</section>')
+    else:
+        area = t.node[code]["parent"]
+        above, noun = f'<a href="{url(area)}">{tex(t.title(area))}</a>{icon(CHEVRON)}', "sub-area"
+        banner, intro = "", "" if guide or code not in texts else f"<p>{texts[code]}</p>"
+        body = (f'<section class="kids"><h2>{"Subjects and pages" if m else "Subjects"}</h2>'
+                f'<div class="sub"><div class="body">{subjects_html(t, code)}</div></div></section>\n{related_html(t, code)}')
+    opening = guide_section(t, guide, intro) if guide else intro
+    groups = ""
+    for heading, edges, end in (("It points to", t.msc_out(code), "target"),
+                                ("Classes that point to it", t.msc_in(code), "source")):
+        if edges:
+            items = "".join("<li>" + link(t, e[end], why(e)) + "</li>" for e in edges)
+            groups += f'<div><h3>{heading} ({len(edges)})</h3><ul class="list">{items}</ul></div>'
+    styles = (f'{THEME}\n<link rel="stylesheet" href="{BASE}msc.css">\n<link rel="stylesheet" href="{BASE}area.css">\n'
+              f'<script src="{BASE}area.js" defer></script>')
+    return f'''<!DOCTYPE html>
+<html lang="en">{head_html(t, code, guide, styles)}<body class="area">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site"><div class="bar">
+<button class="burger" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false">{icon(BARS)}</button>
+<a class="home" href="/"><img class="light" src="{BASE}img/logo.svg" alt=""><img class="dark" src="{BASE}img/logo-dark.svg" alt="">ModernMath</a>
+<nav aria-label="ModernMath">{nav_html()}</nav>
+<form class="mm-search" action="/search/" role="search">{icon(LENS)}<input type="search" name="q" placeholder="Search" aria-label="Search ModernMath"><span class="keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span></form>
+<a class="lens" href="/search/" aria-label="Search">{icon(LENS)}</a>
+<button class="theme" type="button" aria-label="Switch between the light and the dark theme">{icon(SUN, "light")}{icon(MOON, "dark")}</button>
+</div></header>
+<div class="layout">
+{side_html(t, part, code)}
+<main id="main">
+<nav class="crumbs" aria-label="Path from the root"><a href="/" aria-label="ModernMath">{icon(HOUSE)}</a>{icon(CHEVRON)}{above}<span aria-current="page">{title}</span></nav>
+<h1>{title}</h1>
+<p class="kind">{" · ".join(facts)}</p>
+{note_html(t, code)}
+{banner}
+{opening}
+{body}
+{mathlib_html(t, code, lib) if lib else ""}
+<section class="xref"><h2>Cross-references</h2>
+{f'<div class="groups">{groups}</div>' if groups else ""}
+<figure class="hood">{neighbourhood(t, code)}<figcaption>The place of the {noun} in the tree and in the cross-reference graph of MSC2020. <a href="{BASE}#class={esc(code)}">Open it in the interactive graph</a>.</figcaption></figure></section>
+<footer>{LICENCE_HTML}</footer>
+</main>
+</div>
 </body></html>
 '''
 
@@ -483,17 +715,25 @@ def compact(t):
 
 
 def areas(t=None):
+    """The children of the root, each with its title, the number of its pages and, for an area
+    of AREA_LAYOUT, the same of its sub-areas: (code, title, pages, [(code, title, pages), ...])."""
     t = t or Tree()
-    return [(c, plain(t.title(c)), t.entries_under(c)) for c in t.children[msc.ROOT]]
+    def row(c):
+        return c, plain(t.title(c)), t.entries_under(c)
+    return [(*row(c), [row(k) for k in t.children[c]] if c in AREA_LAYOUT else []) for c in t.children[msc.ROOT]]
 
 
 def areas_markdown():
     """The children of the root that hold pages, for the MyST home page, and a line
     that sends the reader to the tree of ModernMath for the others."""
     children = areas()
-    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'page', 'pages')})"
-            for c, title, m in children if m]
-    empty = len(children) - len(rows)
+    rows = []
+    for c, title, m, subs in children:
+        if m:
+            rows.append(f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'page', 'pages')})")
+            rows += [f"  - [{k} {name}]({SITE_URL}{url(k)})" + (f" ({plural(n, 'page', 'pages')})" if n else "")
+                     for k, name, n in subs]
+    empty = sum(not m for _, _, m, _ in children)
     if empty:
         rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no pages yet; "
                      f"the [tree of ModernMath]({SITE_URL}{BASE}) shows all {len(children)}, "
@@ -503,9 +743,13 @@ def areas_markdown():
 
 def areas_html():
     """The children of the root, for the home page of the LaTeX site."""
-    rows = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c[:2])}</span> {esc(title)}</a>'
-                   + (f" ({plural(m, 'page', 'pages')})" if m else "") + "</li>"
-                   for c, title, m in areas())
+    def item(c, code, title, m, more=""):
+        return (f'<li><a href="{url(c)}"><span class="code">{esc(code)}</span> {esc(title)}</a>'
+                + (f" ({plural(m, 'page', 'pages')})" if m else "") + more + "</li>")
+    rows = ""
+    for c, title, m, subs in areas():
+        under = "".join(item(k, k, name, n) for k, name, n in subs)
+        rows += item(c, c[:2], title, m, f"<ul>{under}</ul>" if under else "")
     return f'<ul class="msc-areas">{rows}</ul>'
 
 
@@ -519,12 +763,23 @@ def class_title(t, code):
     return f"{code} {plain(t.title(code))}"
 
 
+def menu_page(part, sub=None):
+    """The class whose page in the tree an item of the menu opens, for the areas of AREA_LAYOUT:
+    the area for the item of a part, whose introduction is then the first line under it,
+    "Introduction", and the sub-area for that of its sub-area sub. None for the others: the item
+    of such a part opens the introduction itself, and that of a sub-area only unfolds."""
+    code = f"{part[:2]}-XX"
+    return (sub or code) if code in AREA_LAYOUT else None
+
+
 def menu(t):
     """The menu of ModernMath, the same in both versions, in four levels: the areas, the
     sub-areas that hold pages, under each of them every subject of MSC2020 in it, in the
     order of MSC2020, and under each subject the pages whose primary code it is
     (msc/entries.tsv), in the order of part.tex. A list of
     (stem of the area's introduction, [(title of the sub-area, [(code, [stem, ...]), ...]), ...]).
+    An area of AREA_LAYOUT has all its sub-areas, those that hold no pages with no subjects.
+    menu_page() says which page the item of an area or of a sub-area opens.
 
     myst/tools/site_map.py writes it into the table of contents of myst.yml, and
     latex/tools/menu.py into the menu of the LaTeX site and the contents of the PDF."""
@@ -553,6 +808,10 @@ def menu(t):
             if lost:
                 raise SystemExit(f"Not under a subject of {sub} in the menu: {', '.join(lost)}")
             subs.append((title, subjects))
+        area = menu_page(layout.part_of(intro))
+        if area:
+            held = {title.split()[0]: (title, subjects) for title, subjects in subs}
+            subs = [held.get(c, (class_title(t, c), [])) for c in t.children[area]]
         out.append((intro, subs))
     return out
 
@@ -718,7 +977,13 @@ def main(argv):
     msc.write(out / "data", t.nodes, t.forms_list, t.tree, t.crossref)
     (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")),
                                            encoding="utf-8", newline="\n")
-    shutil.copy(HERE / "msc.css", out / "msc.css")
+    for name in ("msc.css", "area.css", "area.js"):
+        shutil.copy(HERE / name, out / name)
+    (out / "img").mkdir()
+    banners = [f"art/areas/{layout.unnumbered(part)}-banner{suffix}.svg"
+               for part in map(part_of_area, sorted(AREA_LAYOUT)) if part for suffix in ("", "-dark")]
+    for name in ["logo.svg", "logo-dark.svg", *banners]:
+        shutil.copy(ART / name, out / "img")
     viewer = (HERE / "viewer.html").read_text(encoding="utf-8").replace("<!-- licence -->", LICENCE_HTML)
     (out / "index.html").write_text(viewer, encoding="utf-8", newline="\n")
     count = 0
