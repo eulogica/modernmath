@@ -20,11 +20,11 @@ This page contains the following statements.
 \end{itemize}
 
 Throughout, $A$ and $B$ are C*-algebras (Definition~\ref{def:cstar-algebra}). For $m,n\geq1$ let $M_{m,n}(A)$ be the space of the matrices
-with $m$ rows and $n$ columns and entries in $A$. The adjoint $x^*\in M_{n,m}(A)$ of $x\in M_{m,n}(A)$ has the entries $(x^*)_{ij}=x_{ji}^*$.
-The matrices $M_n(A)=M_{n,n}(A)$ form a C*-algebra (Theorem~\ref{thm:matrices-cstar-algebra}). We regard $M_{m,n}(A)$ as a subspace of
-$M_{m+n}(A)$, in the right upper corner, with the norm of $M_{m+n}(A)$. For $a\in M_m(A)$ and $b\in M_n(A)$ let $a\oplus b\in M_{m+n}(A)$ be
-the matrix with the diagonal blocks $a$ and $b$ and zeros elsewhere. The zero matrix in $M_n(A)$ is $0_n$, and if $A$ has a unit, the unit of
-$M_n(A)$ is $1_n$. A \emph{projection over $A$} is a projection in one of the algebras $M_n(A)$ with $n\geq1$
+with $m$ rows and $n$ columns and entries in $A$. The adjoint $x^*\in M_{n,m}(A)$ of $x\in M_{m,n}(A)$ has the entries
+$(x^*)_{ij}=x_{ji}^*$. The matrices $M_n(A)=M_{n,n}(A)$ form a C*-algebra (Theorem~\ref{thm:matrices-cstar-algebra}). We regard $M_{m,n}(A)$
+as a subspace of $M_{m+n}(A)$, in the upper right corner, with the norm of $M_{m+n}(A)$. For $a\in M_m(A)$ and $b\in M_n(A)$ let
+$a\oplus b\in M_{m+n}(A)$ be the matrix with the diagonal blocks $a$ and $b$ and zeros elsewhere. The zero matrix in $M_n(A)$ is $0_n$, and
+if $A$ has a unit, the unit of $M_n(A)$ is $1_n$. A \emph{projection over $A$} is a projection in one of the algebras $M_n(A)$ with $n\geq1$
 (Definition~\ref{def:projection-cstar}).
 
 \begin{definition}[Equivalence of projections over $A$]\label{def:matrix-projections}
@@ -157,7 +157,7 @@ $y_ty_t^*$ leads from $0\oplus q$ to $q\oplus0$.
 
 In particular, projections that are joined by a path of projections are equivalent (see also Lemma~\ref{lem:close-projections}).
 
-For the definition of $K_0(A)$ we adjoin a unit to $A$, also if $A$ has a unit already.
+For the definition of $K_0(A)$ we adjoin a unit to $A$, even if $A$ already has a unit.
 
 \begin{definition}[The group $K_0$ of a C*-algebra]\label{def:k-zero-cstar}
 \uses{def:matrix-projections, prop:matrix-projections-sum, def:group-completion, thm:universal-property-of-the-group-completion, prop:unitisation}
@@ -346,16 +346,17 @@ correspond to the finitely generated projective modules over $C(X)$; this formul
 \cite[Section~1.7]{Blackadar1998}. For projections in an algebra of operators Blackadar names the comparison theory of Murray and von Neumann for
 finite factors as the prototype of the group $K_0$ \cite[Section~2.2]{Blackadar1998}.
 
-The definition of the page is the one in the books of Blackadar and of Strung \cite[Sections~5.1--5.5]{Blackadar1998} \cite[Sections~12.1
-and~12.3]{Strung2021}. Blackadar defines $V(A)$ with idempotents, for a larger class of normed algebras, and shows then that projections are
-enough in a C*-algebra \cite[Proposition~4.6.2]{Blackadar1998}. For close projections he gives an explicit path between them
-\cite[Proposition~4.6.6]{Blackadar1998}. Homotopic homomorphisms, contractible algebras, and cones are defined as in his later book
+The definition given here is the one in the books of Blackadar and of Strung \cite[Sections~5.1--5.5]{Blackadar1998}
+\cite[Sections~12.1 and~12.3]{Strung2021}. Blackadar defines $V(A)$ with idempotents, for a larger class of normed algebras, and then shows
+that projections are enough in a C*-algebra \cite[Proposition~4.6.2]{Blackadar1998}. For close projections he gives an explicit path between
+them \cite[Proposition~4.6.6]{Blackadar1998}. Homotopic homomorphisms, contractible algebras, and cones are defined as in his later book
 \cite[II.5.5.6 to~II.5.5.10]{Blackadar2006}.
 
-That the groups $K_{00}(A)$ and $K_0(A)$ can be different for an algebra without unit is shown by the algebra $A=C_0(\mathbb{R}^2)$ of the
-continuous functions on the plane that vanish at infinity. There $K_{00}(A)=0$, because a projection over $A$ is a continuous function whose
-values are projections and whose rank is constant and is zero near infinity. But $K_0(A)\cong\mathbb{Z}$ \cite[Example~5.5.3]{Blackadar1998}.
-The groups agree if the matrix algebras over $A$ have approximate units of idempotents \cite[Proposition~5.5.5]{Blackadar1998}.
+The algebra $A=C_0(\mathbb{R}^2)$ of the continuous functions on the plane that vanish at infinity shows that the groups $K_{00}(A)$ and
+$K_0(A)$ can be different for an algebra without unit. Here $K_{00}(A)=0$, because a projection over $A$ is a continuous function whose
+values are projections of constant rank, and this rank is zero near infinity. But $K_0(A)\cong\mathbb{Z}$
+\cite[Example~5.5.3]{Blackadar1998}. The groups agree if the matrix algebras over $A$ have approximate units of idempotents
+\cite[Proposition~5.5.5]{Blackadar1998}.
 
 % formalisation-note
 

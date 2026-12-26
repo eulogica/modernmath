@@ -1,9 +1,10 @@
 (sec-limits-order-k-zero)=
 # Exactness, inductive limits, and order in $K_0$
 
-The functor $K_0$ of C*-algebras maps the sequence of an ideal and its quotient to a sequence that is exact in the middle, and it commutes with
-inductive limits. If the algebra has a unit, the classes of the projections define an order on $K_0$ when the algebra is stably finite, and every
-trace defines a real-valued homomorphism on $K_0$. These results determine $K_0$ for the finite-dimensional C*-algebras and for their limits.
+The functor $K_0$ on C*-algebras maps the short exact sequence of an ideal and its quotient to a sequence that is exact in the middle, and
+it commutes with inductive limits. For an algebra with unit, the classes of the projections define an order on $K_0$ if the algebra is
+stably finite, and every trace defines a real-valued homomorphism on $K_0$. These results determine $K_0$ for the finite-dimensional
+C*-algebras and for their limits.
 
 This page contains the following statements.
 

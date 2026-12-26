@@ -1,12 +1,13 @@
 (sec-dilations-completely-positive)=
 # Dilations and multiplicative domains of completely positive maps
 
-By Stinespring's theorem a completely positive map of a C*-algebra into $B(H)$ is a compression $a\mapsto V^*\pi(a)V$ of a representation
-$\pi$. If the space of $\pi$ is as small as possible, then the map determines $\pi$ and $V$ up to exactly one unitary operator, and the
-commutant of $\pi$ describes all completely positive maps that lie below the given one. For a completely positive map of norm at most $1$
-the elements at which the Kadison–Schwarz inequality is an equation form a C*-subalgebra, on which the map is multiplicative. It follows
+A completely positive map of a C*-algebra into the algebra $B(H)$ of the bounded operators on a Hilbert space has a dilation: by
+Stinespring's theorem it is a compression $a\mapsto V^*\pi(a)V$ of a representation $\pi$ of the C*-algebra. If the space of $\pi$ is as
+small as possible, then the map determines $\pi$ and $V$ up to exactly one unitary operator, and the commutant of $\pi$ describes all
+completely positive maps that lie below the given one. For a completely positive map of norm at most $1$, the elements $a$ such that
+equality holds in the Kadison–Schwarz inequality for both $a$ and $a^*$ form a C*-subalgebra, on which the map is multiplicative. It follows
 that a positive projection onto a C*-subalgebra is linear over the subalgebra if and only if it is completely positive and has norm at most
-$1$. For maps between algebras of matrices, complete positivity is the positivity of a single matrix.
+$1$. For maps between algebras of matrices, complete positivity amounts to the positivity of a single matrix.
 
 This page contains the following statements.
 
@@ -94,10 +95,10 @@ $w$ and $-w$ are completely positive, then $w(a)\geq0$ and $-w(a)\geq0$ for ever
 $w=0$ by {prf:ref}`lem-four-positive-elements`.
 :::
 
-If $V^*\pi(\cdot)V$ is the dilation of a completely positive map $u$, then an operator $T$ with $0\leq T\leq1$ that commutes with $\pi(A)$
-gives the completely positive map $V^*T\pi(\cdot)V\leq u$. If the dilation is minimal, we get every map $v\leq u$ from exactly one $T$. For
-positive functionals on a commutative C*-algebra this is the statement that a measure below another one has a density with values between
-$0$ and $1$.
+If $(K,\pi,V)$ is a dilation of a completely positive map $u$, then every operator $T$ with $0\leq T\leq1$ that commutes with $\pi(A)$ gives
+a completely positive map $V^*T\pi(\cdot)V\leq u$. If the dilation is minimal, every map $v\leq u$ arises in this way from exactly one $T$.
+For positive functionals on a commutative C*-algebra this is the statement that a measure below another one has a density with values
+between $0$ and $1$.
 
 :::{prf:theorem} Radon–Nikodym theorem for completely positive maps
 :label: thm-radon-nikodym-completely-positive
@@ -162,8 +163,8 @@ The triple $(H,\mathrm{id},1)$ is a minimal dilation of the identity of $B(H)$. 
 a multiple of $1$. So the claim is part (2) of {prf:ref}`thm-radon-nikodym-completely-positive`.
 :::
 
-By {prf:ref}`thm-kadison-schwarz` a $2$-positive map $u$ with $\|u\|\leq1$ satisfies $u(a)^*u(a)\leq u(a^*a)$. We now study the elements
-for which this is an equation.
+By {prf:ref}`thm-kadison-schwarz` a $2$-positive map $u$ with $\|u\|\leq1$ satisfies $u(a)^*u(a)\leq u(a^*a)$. We now study the elements for
+which equality holds.
 
 :::{prf:definition} Multiplicative domain
 :label: def-multiplicative-domain
@@ -402,9 +403,9 @@ positive as a map into $B$.
 % history
 
 Stinespring's paper proves the existence of a dilation for algebras with unit (Theorem 1 of
-{cite}`Stinespring1955`). The uniqueness of the minimal dilation is used by Arveson, who calls it
-the canonical expression of the map (Section 1.4 of {cite}`Arveson1969`). In the same section he
-introduces the order of the completely positive maps, proves
+{cite}`Stinespring1955`). The uniqueness of the minimal dilation is used by Arveson, who calls
+this dilation the canonical expression of the map (Section 1.4 of {cite}`Arveson1969`). In the
+same section he introduces the order of the completely positive maps, proves
 {prf:ref}`thm-radon-nikodym-completely-positive` for algebras with unit, and describes it as a
 kind of Radon–Nikodym theorem. He deduces that the maps $u\neq0$ for which every map $v\leq u$ is
 a multiple of $u$ are the maps $V^*\pi(\cdot)V$ with an irreducible representation $\pi$ and
@@ -415,18 +416,18 @@ Paulsen credits the theorem on the multiplicative domain and the corollary on li
 subalgebra to a paper of Choi (Chapter 3, Notes of {cite}`Paulsen2002`) {cite:p}`Choi1974`.
 Paulsen's proof applies the Kadison–Schwarz inequality to matrices of size two and uses that the
 map is $4$-positive; the proof given here, with the Cauchy–Schwarz inequality for a form, needs
-only the inequality itself. The book of Pisier states the theorem for completely positive maps of
-norm at most $1$ without units (Theorem 5.1 of {cite}`Pisier2020`). The equivalence of complete
-positivity with the positivity of the matrix $C_u$ is attributed by Paulsen to Arveson and Choi,
-and the form $\sum_kV_k^*aV_k$ to Choi (Chapter 3, Notes, and Chapter 4, Notes of
+only the inequality itself. Pisier's book states the theorem for completely positive maps of norm
+at most $1$, without assuming units (Theorem 5.1 of {cite}`Pisier2020`). The equivalence of
+complete positivity with the positivity of the matrix $C_u$ is attributed by Paulsen to Arveson
+and Choi, and the form $\sum_kV_k^*aV_k$ to Choi (Chapter 3, Notes, and Chapter 4, Notes of
 {cite}`Paulsen2002`) {cite:p}`Choi1975`.
 
-For conditional expectations, Blackadar takes complete positivity, the norm, and the linearity
-over the subalgebra as the definition, and proves the theorem of Tomiyama that every projection of
-norm one onto a C*-subalgebra has these properties (II.6.10.1 and II.6.10.2 of
-{cite}`Blackadar2006`). So the three conditions of {prf:ref}`thm-conditional-expectation-positive`
-hold for all conditional expectations in the sense of {prf:ref}`def-conditional-expectation`. That
-theorem of Tomiyama is not proved here.
+For conditional expectations, Blackadar takes complete positivity, the bound on the norm, and the
+linearity over the subalgebra as the definition, and proves the theorem of Tomiyama that every
+projection of norm one onto a C*-subalgebra has these properties (II.6.10.1 and II.6.10.2 of
+{cite}`Blackadar2006`). Hence the three conditions of
+{prf:ref}`thm-conditional-expectation-positive` hold for all conditional expectations in the sense
+of {prf:ref}`def-conditional-expectation`. Tomiyama's theorem is not proved here.
 
 % formalisation-note
 

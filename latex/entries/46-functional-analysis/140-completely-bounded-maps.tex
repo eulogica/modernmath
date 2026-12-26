@@ -1,9 +1,10 @@
 \section{Completely bounded maps}\label{sec:completely-bounded-maps}
 
-A linear map $u\colon A\to B$ between C*-algebras acts on matrices by applying $u$ to every entry. The norms of these maps
-$M_n(A)\to M_n(B)$ can grow with $n$: for the transposition of the $k\times k$ matrices they grow from $1$ to $k$. A map is completely
-bounded if they have a common bound. Homomorphisms, completely positive maps, and maps into a commutative C*-algebra are completely bounded,
-and their norm does not change on matrices. For a map into $M_n$ it is enough to know the norm on the matrices of size $n$.
+A linear map $u\colon A\to B$ between C*-algebras is completely bounded if the maps $M_n(A)\to M_n(B)$ that apply $u$ to every entry of a
+matrix have norms that are bounded independently of $n$. These norms can grow with $n$: for the transposition of the $k\times k$ matrices
+they grow from $1$ to $k$. Every $*$-homomorphism, every completely positive map, and every bounded map into a commutative C*-algebra is
+completely bounded, and its norm does not change on matrices. For a map into $M_n$ it is enough to know the norm on the matrices of size
+$n$.
 
 This page contains the following statements.
 \begin{itemize}
@@ -146,9 +147,9 @@ $\|\sum_{i,j}E_{ij}E_{ij}^*\|=n$, because $\sum_{i,j}e_{ij}e_{ij}^*=\sum_{i,j}e_
 $\|\sum_{i,j}E_{ij}^*E_{ij}\|=n$. So $\|\tau_k(a)\|\leq n\|a\|$ for all $k$.
 \end{example}
 
-So a bounded map need not be completely bounded. On the C*-algebra $K(\ell^2)$ of the compact operators, the transposition of the matrices
-with respect to the standard basis is isometric, and it induces the map of Example~\ref{ex:transpose-cb-norm} on the corner $M_n$ for every
-$n$. So it is not completely bounded.
+This leads to bounded maps that are not completely bounded. On the C*-algebra $K(\ell^2)$ of the compact operators, the transposition of the
+matrices with respect to the standard basis is isometric, and it induces the map of Example~\ref{ex:transpose-cb-norm} on the corner $M_n$
+for every $n$. Hence it is not completely bounded.
 
 For maps into $M_n$ this cannot happen. The reason is that $n$ vectors in $\mathbb{C}^k$ lie in a subspace of dimension at most $n$.
 
@@ -195,9 +196,9 @@ Let $A\subseteq B(K)$. The matrices $w$ and $v$ define isometries $K^n\to K^k$, 
 $\|a'\|\leq\|a\|$, and $|\langle u_k(a)\xi,\zeta\rangle|\leq\|u_n\|\,\|a\|$. This proves $\|u_k(a)\|\leq\|u_n\|\,\|a\|$.
 \end{proof}
 
-Example~\ref{ex:transpose-cb-norm} shows that no size $k<n$ is enough for all maps into $M_n$. For the transposition of $M_k(M_n)=M_{kn}$ is
-isometric. It is the composition of $\tau_k$ with the transposition of the $k\times k$ matrices of blocks, whose norm is at most $k$ by the
-example for the number $k$. So $\|\tau_k\|\leq k<n=\|\tau_n\|$.
+Example~\ref{ex:transpose-cb-norm} shows that no size $k<n$ is enough for all maps into $M_n$. Indeed, the transposition of
+$M_k(M_n)=M_{kn}$ is isometric, and it is the composition of $\tau_k$ with the transposition of the $k\times k$ matrices of blocks, whose
+norm is at most $k$ by the same example with $k$ in place of $n$. So $\|\tau_k\|\leq k<n=\|\tau_n\|$.
 
 \history
 
@@ -208,11 +209,12 @@ the extension theorems that belong to it are not treated here.
 
 Smith proved Theorem~\ref{thm:smith-completely-bounded} for C*-algebras with unit \cite[Theorem~2.10]{Smith1983}, and Paulsen credits it to
 him \cite[Chapter~8, Notes]{Paulsen2002}. Smith reports that Loebl had conjectured it \cite[p.~163]{Smith1983}. The proof given here is in
-substance the one of Smith: vectors are moved into $n$ coordinates, and one takes the corresponding corner of the matrix. Paulsen proves the
+substance that of Smith: vectors are moved into $n$ coordinates, and one takes the corresponding corner of the matrix. Paulsen proves the
 theorem for maps on operator spaces, with a positive functional on the matrices over an operator system
 \cite[Proposition~8.11]{Paulsen2002}. The transposition on an infinite-dimensional Hilbert space is Paulsen's first example of a bounded map
-that is not completely bounded \cite[Chapter~1, pp.~5--6]{Paulsen2002}. Paulsen and Pisier define the completely bounded maps on operator spaces, that is, on linear subspaces
-of C*-algebras with the norms of the matrices over them. The page treats only maps that are defined on C*-algebras.
+that is not completely bounded \cite[Chapter~1, pp.~5--6]{Paulsen2002}. Paulsen and Pisier define the completely bounded maps on operator
+spaces, that is, on linear subspaces of C*-algebras with the norms of the matrices over them. This page treats only maps that are defined on
+C*-algebras.
 
 % formalisation-note
 
