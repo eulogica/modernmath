@@ -27,8 +27,8 @@ monotone convergence theorem](#sec-lebesgue-integral); [integrable functions and
 convergence theorem](#sec-integrable-functions); [measures with a
 density](#sec-densities-of-measures); [product measures and Fubini's
 theorem](#sec-product-measures); [finite products and Lebesgue measure on Euclidean
-space](#sec-finite-products-of-measures); [measurable functions with values in metric spaces, and
-their approximation by simple functions](#sec-strongly-measurable-functions); [convergence in
+space](#sec-finite-products-of-measures); [strongly measurable functions, which are the
+pointwise limits of sequences of simple functions with values in a metric space](#sec-strongly-measurable-functions); [convergence in
 measure and Egorov's theorem](#sec-convergence-in-measure); [uniform integrability and Vitali's
 convergence theorem](#sec-uniform-integrability); [locally integrable
 functions](#sec-locally-integrable-functions); [signed and complex measures, with the Hahn and Jordan

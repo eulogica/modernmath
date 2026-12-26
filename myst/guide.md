@@ -134,8 +134,9 @@ pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim–Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
 Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, on partition
-relations, with the Erdős–Rado theorem, on forcing notions, their Boolean completions, and
-Boolean-valued models, and on ordinal notations and Presburger arithmetic. Its largest group of
+relations, with the Erdős–Rado theorem, on forcing notions (generic filters, chain
+conditions, Boolean completions, Boolean-valued models, names and their valuations, weak
+homogeneity, forcing notions in transitive models of set theory), and on ordinal notations and Presburger arithmetic. Its largest group of
 pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
@@ -314,7 +315,7 @@ countably additive; null sets and the metric space of measurable sets; images, r
 and sums of measures; and $\sigma$-finite measures and atoms. Further pages treat the Lebesgue
 integral, with the monotone and dominated convergence theorems; measures with a density;
 product measures, with Fubini's theorem and Lebesgue measure on Euclidean space; strongly
-measurable functions, which are the limits of simple functions with values in a metric space;
+measurable functions, which are the pointwise limits of sequences of simple functions with values in a metric space;
 convergence in measure, with Egorov's theorem; uniform integrability, with Vitali's convergence
 theorem; locally integrable functions; and the operators on integrable functions that are
 defined by set functions. The area also treats signed measures, with the Hahn and Jordan

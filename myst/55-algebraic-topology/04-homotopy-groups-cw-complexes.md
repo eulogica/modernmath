@@ -329,7 +329,7 @@ here without proof.
 Poincaré introduced the fundamental group in 1895 {cite:p}`Poincare1895`. Whitehead introduced CW complexes in 1949, for the study of the homotopy types of
 spaces {cite:p}`Whitehead1949`.
 
-Dixmier and Douady proved in 1963 that the unitary group of a separable Hilbert space is contractible for the strong operator topology, in their study of continuous fields of Hilbert spaces
-{cite:p}`DixmierDouady1963`. Kuiper proved the same for the norm topology in 1965 {cite:p}`Kuiper1965`.
+Dixmier and Douady proved in 1963 that the unitary group of an infinite-dimensional Hilbert space is contractible for the strong operator topology, in their study of continuous fields of Hilbert spaces
+(Lemme 3, p. 251 of {cite}`DixmierDouady1963`). Kuiper proved the same for the norm topology in 1965, for separable spaces (Theorem (3) of {cite}`Kuiper1965`).
 
 The text follows the book of tom Dieck {cite:p}`tomDieck2008`. The proof given here for the connectivity of spheres uses approximation by polynomials.
