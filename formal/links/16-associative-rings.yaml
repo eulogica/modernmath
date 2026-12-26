@@ -1127,3 +1127,423 @@ lem:lifting-projectives:
       maximal one (IsCoatomic), as holds for finitely generated modules. The
       statement for exchange rings is not part of it.
     checked: 2026-12-25
+
+def:coalgebra:
+  - decl: [CoalgebraStruct, Coalgebra, Coalgebra.Repr]
+    match: definition
+    note: >-
+      Over a commutative semiring, CoalgebraStruct gives the two linear maps.
+      Coalgebra adds the three identities, writing the associator explicitly
+      and the counit composites as c ↦ 1 ⊗ c and c ↦ c ⊗ 1. A representation
+      records a choice of finite sum for Sweedler notation. The scalars and
+      the module may lie in different universes.
+    checked: 2026-12-26
+
+def:cocommutative-coalgebra:
+  - decl: Coalgebra.IsCocomm
+    match: definition
+    note: >-
+      For a coalgebra over a commutative semiring, the composite of Δ with
+      the tensor symmetry equals Δ as a linear map.
+    checked: 2026-12-26
+
+def:coalgebra-homomorphism:
+  - decl: CoalgHom
+    match: definition
+    note: >-
+      Lean bundles the linear map with both identities over a commutative
+      semiring. Only the comultiplication and counit on each module are
+      needed to define the maps, even before imposing the coalgebra axioms.
+    checked: 2026-12-26
+
+def:coalgebra-isomorphism:
+  - decl: [CoalgEquiv, CoalgEquiv.symm, CoalgEquiv.ofBijective]
+    match: definition
+    note: >-
+      Lean takes a linear equivalence whose forward map preserves Δ and ε.
+      The inverse preserves both, and every bijective coalgebra homomorphism
+      gives such an equivalence. These constructions work over a commutative
+      semiring with just the two structure maps on each module.
+    checked: 2026-12-26
+
+prop:base-ring-coalgebra:
+  - decl: [CommSemiring.toCoalgebra, Coalgebra.counitCoalgHom, Coalgebra.ext_to_ring]
+    match: general
+    note: >-
+      For any commutative semiring the comultiplication is r ↦ 1 ⊗ r,
+      equal to r ↦ r ⊗ 1 by balancing, and the counit is the identity.
+      The counit of C gives a homomorphism to this coalgebra, and any two
+      such homomorphisms agree.
+    checked: 2026-12-26
+
+prop:tensor-product-coalgebra:
+  - decl: [TensorProduct.instCoalgebra, TensorProduct.comul_tmul, TensorProduct.counit_tmul]
+    match: general
+    note: >-
+      Let S be a commutative algebra over a commutative semiring R. Lean
+      tensors an S-coalgebra C with compatible R-action and an R-coalgebra D
+      over R to give an S-coalgebra. The two formulas on pure tensors need
+      only the linear maps Δ and ε on each factor, without the coalgebra axioms.
+      Take S = R. The middle factors interchange, and the scalar action of
+      ε_D(d) on ε_C(c) gives their product.
+    checked: 2026-12-26
+
+prop:tensor-product-of-coalgebra-maps:
+  - decl: [Coalgebra.TensorProduct.map, Coalgebra.TensorProduct.map_tmul]
+    match: general
+    note: >-
+      Lean tensors an S-coalgebra map with an R-coalgebra map over R,
+      for S a commutative algebra over a commutative semiring R and
+      compatible R-actions on the S-coalgebras. Setting S = R gives the
+      map here, with c ⊗ d sent to f(c) ⊗ g(d).
+    checked: 2026-12-26
+
+prop:cocommutative-comultiplication-homomorphism:
+  - decl: Coalgebra.comulCoalgHom
+    match: general
+    note: >-
+      For a cocommutative coalgebra over any commutative semiring, Lean
+      bundles Δ with the proofs that it preserves the counit and the
+      comultiplication. This is the implication from cocommutativity.
+    checked: 2026-12-26
+
+def:coalgebra-coideal:
+  - decl: [Submodule.IsCoideal, Submodule.isCoideal_iff_comul_mem]
+    match: definition
+    note: >-
+      For a module over a commutative ring with maps Δ and ε, Lean requires
+      ε and (q ⊗ q)Δ to vanish on I, where q is the quotient map. The
+      equivalence identifies the second condition with membership in the
+      sum of the two images, without assuming either tensor map injective.
+    checked: 2026-12-26
+
+prop:quotient-coalgebra:
+  - decl: [Coalgebra.Quotient.mkQCoalgHom, Coalgebra.Quotient.comul_mk,
+      Coalgebra.Quotient.counit_mk]
+    match: partial
+    note: >-
+      The quotient map and both formulas use only the coideal condition
+      on the two linear maps over a commutative ring. The following instance
+      in the same file proves the coalgebra axioms when C is a coalgebra.
+      The page also proves uniqueness by surjectivity of q.
+    checked: 2026-12-26
+
+def:bialgebra:
+  - decl: [Bialgebra, Bialgebra.counitAlgHom, Bialgebra.comulAlgHom, Bialgebra.ofAlgHom]
+    match: definition
+    note: >-
+      Lean allows a commutative base semiring. It expresses preservation of
+      products by Δ and ε as equalities of bilinear maps and requires both
+      maps to preserve the unit. It bundles them as algebra homomorphisms
+      and conversely constructs a bialgebra from such homomorphisms
+      satisfying the coalgebra axioms.
+    checked: 2026-12-26
+
+def:bialgebra-homomorphism:
+  - decl: [BialgHom, BialgHom.ofAlgHom]
+    match: definition
+    note: >-
+      Over a commutative semiring, a coalgebra homomorphism that also
+      preserves products and the unit gives the required map. This only
+      needs algebras with Δ and ε. For bialgebras, Lean also takes an
+      algebra homomorphism preserving Δ and ε.
+    checked: 2026-12-26
+
+def:bialgebra-isomorphism:
+  - decl: [BialgEquiv, BialgEquiv.symm, BialgEquiv.ofBijective]
+    match: definition
+    note: >-
+      Lean combines a coalgebra equivalence with a multiplicative equivalence.
+      The definition and the inverse construction need only algebras over a
+      commutative semiring with two linear maps Δ and ε on each algebra.
+      For bialgebras, Lean also constructs an equivalence from a bijective
+      homomorphism. The two bialgebras may lie in different universes.
+    checked: 2026-12-26
+
+prop:bialgebra-coalgebra-compatibility:
+  - decl: [Bialgebra.unitBialgHom, Bialgebra.mulCoalgHom]
+    match: general
+    note: >-
+      Starting with a bialgebra over a commutative semiring, Lean gives
+      the unit as a bialgebra homomorphism and multiplication as a coalgebra
+      homomorphism. The latter needs no commutativity of A.
+    checked: 2026-12-26
+
+prop:tensor-product-bialgebra:
+  - decl: [TensorProduct.instBialgebra, Bialgebra.TensorProduct.map,
+      Bialgebra.TensorProduct.map_tmul]
+    match: general
+    note: >-
+      Let S be a commutative algebra over a commutative semiring R. Lean
+      tensors an S-bialgebra and an R-bialgebra over R to give an
+      S-bialgebra, and likewise for homomorphisms. The R-algebra structures
+      on the S-bialgebras must agree with restriction of scalars.
+      Taking S = R gives both assertions.
+    checked: 2026-12-26
+
+prop:quotient-bialgebra:
+  - decl: [Bialgebra.Quotient.counitAlgHom, Bialgebra.Quotient.comulAlgHom,
+      Bialgebra.Quotient.mkBialgHom]
+    match: same
+    note: >-
+      Lean requires a two-sided ideal whose underlying R-submodule is a
+      coideal. It lifts ε and (q ⊗ q)Δ as algebra homomorphisms, uses
+      these maps for the quotient bialgebra, and makes q a bialgebra
+      homomorphism. The base is a commutative ring and A may be noncommutative.
+    checked: 2026-12-26
+
+prop:monoid-algebra-bialgebra:
+  - decl: [MonoidAlgebra.instBialgebra, MonoidAlgebra.comul_single,
+      MonoidAlgebra.counit_single]
+    match: general
+    note: >-
+      For a monoid M and a commutative semiring R, Lean makes A[M] an
+      R-bialgebra for any R-bialgebra A. The two formulas for a single
+      coefficient hold for any index type and any semiring A carrying an
+      R-coalgebra structure, without compatibility with multiplication.
+      Take A = R with its standard bialgebra structure and coefficient 1
+      at m and zero elsewhere.
+    checked: 2026-12-26
+
+prop:symmetric-algebra-bialgebra:
+  - decl: [SymmetricAlgebra.instBialgebra, SymmetricAlgebra.comul_ι,
+      SymmetricAlgebra.counit_ι, SymmetricAlgebra.instIsCocomm]
+    match: general
+    note: >-
+      Lean starts with the commutative symmetric algebra of a semimodule
+      over a commutative semiring. It constructs the bialgebra by the
+      universal property, evaluates Δ and ε on the generators, and proves
+      cocommutativity. No basis of the module is required.
+    checked: 2026-12-26
+
+def:coalgebra-convolution:
+  - decl: [LinearMap.convMul, LinearMap.convMul_def, Coalgebra.Repr.convMul_apply]
+    match: definition
+    note: >-
+      Lean uses WithConv to distinguish convolution from composition.
+      Over a commutative semiring it suffices to have the two linear
+      structure maps on C and a bilinear multiplication on A, without
+      the coalgebra axioms, associativity, or a unit. The sum formula
+      holds for any finite representation of Δ(c).
+    checked: 2026-12-26
+
+prop:coalgebra-convolution-algebra:
+  - decl: [LinearMap.convOne_def, LinearMap.convSemiring, LinearMap.convAlgebra,
+      LinearMap.convRing]
+    match: general
+    note: >-
+      Lean defines the map ηε before assuming the coalgebra axioms.
+      For a coalgebra over a commutative semiring R and an R-algebra A,
+      convolution gives a semiring, and a ring when A is a ring.
+      The algebra structure allows a second commutative semiring acting
+      on A as scalars and commuting with the R-action. Take both to be R.
+    checked: 2026-12-26
+
+prop:coalgebra-convolution-functoriality:
+  - decl: [CoalgHom.convPrecomp, AlgHom.convPostcomp]
+    match: general
+    note: >-
+      Over a commutative semiring, Lean bundles precomposition by a
+      coalgebra homomorphism and postcomposition by an algebra
+      homomorphism as unital algebra homomorphisms on WithConv.
+    checked: 2026-12-26
+
+def:hopf-algebra:
+  - decl: [HopfAlgebraStruct, HopfAlgebra, HopfAlgebra.ofConvInverse,
+      LinearMap.antipode_mul_id, LinearMap.id_mul_antipode,
+      HopfAlgebra.sum_antipode_mul_eq_smul, HopfAlgebra.sum_mul_antipode_eq_smul]
+    match: definition
+    note: >-
+      Over a commutative semiring, HopfAlgebraStruct adds a linear map
+      to a bialgebra. HopfAlgebra imposes the two identities as equalities
+      of composite linear maps. Lean derives the convolution and finite
+      sum identities and also constructs a Hopf algebra from a two-sided
+      convolution inverse of the identity.
+    checked: 2026-12-26
+
+prop:hopf-antipode-unique:
+  - decl: [HopfAlgebra.eq_antipode_of_convMul_id_eq_one,
+      HopfAlgebra.eq_antipode_of_id_convMul_eq_one]
+    match: general
+    note: >-
+      For an existing Hopf algebra over a commutative semiring, the
+      first theorem assumes only T ∗ id = 1 and the second only
+      id ∗ T = 1, with 1 the convolution unit. Each concludes T = S.
+    checked: 2026-12-26
+
+thm:hopf-antipode-reverses-multiplication:
+  - decl: [HopfAlgebra.antipode_one, HopfAlgebra.antipode_mul_antidistrib,
+      HopfAlgebra.counit_antipode]
+    match: general
+    note: >-
+      The three identities hold over any commutative semiring. The
+      product formula reverses the order of the factors without any
+      commutativity assumption on the Hopf algebra.
+    checked: 2026-12-26
+
+prop:group-algebra-hopf-algebra:
+  - decl: [MonoidAlgebra.instHopfAlgebra, MonoidAlgebra.antipode_single,
+      CommSemiring.toHopfAlgebra]
+    match: general
+    note: >-
+      For any Hopf algebra A over a commutative semiring R and any
+      group G, the antipode on A[G] sends a coefficient a at g to S(a)
+      at g⁻¹. Take A = R, whose antipode is the identity, and a = 1.
+    checked: 2026-12-26
+
+prop:transport-of-antipode:
+  - decl: BialgEquiv.hopfAlgebra
+    match: general
+    note: >-
+      Over a commutative semiring, Lean transfers the Hopf algebra
+      structure from the target of a bialgebra equivalence to its
+      source by the same conjugation e⁻¹Se. The source and target
+      may lie in different universes.
+    checked: 2026-12-26
+
+prop:tensor-product-hopf-algebra:
+  - decl: TensorProduct.antipode_def
+    match: general
+    note: >-
+      The Hopf algebra instance immediately above this formula tensors
+      a Hopf algebra H over B with a Hopf algebra K over R. The tensor
+      product over R is a Hopf algebra over B. Here B is a commutative
+      algebra over a commutative semiring R, and the R-algebra structure
+      on H agrees with restriction of scalars from B. Taking B = R gives
+      the stated tensor of antipodes.
+    checked: 2026-12-26
+
+def:hopf-ideal:
+  - decl: Ideal.IsHopfIdeal
+    match: definition
+    note: >-
+      Over a commutative ring the predicate asks that the underlying
+      R-submodule be a coideal and that S carry it into itself.
+      Two-sidedness is a separate condition, IsTwoSided. The predicate
+      needs only a bialgebra with a chosen linear map S.
+    checked: 2026-12-26
+
+prop:quotient-hopf-algebra:
+  - decl: [HopfAlgebra.Quotient.antipode_mk, HopfAlgebra.ofSurjective]
+    match: same
+    note: >-
+      Over a commutative ring the quotient requires both IsTwoSided
+      and IsHopfIdeal. The formula on representatives uses only a
+      bialgebra with a chosen linear map S satisfying the ideal condition.
+      For a Hopf algebra, the quotient instance applies ofSurjective
+      to q. This constructor transfers the antipode axioms along any
+      surjective bialgebra map intertwining the two linear maps, even
+      over a commutative semiring.
+    checked: 2026-12-26
+
+def:group-like-element:
+  - decl: [IsGroupLikeElem, GroupLike, IsGroupLikeElem.ne_zero]
+    match: definition
+    note: >-
+      Lean uses the same two identities over a commutative semiring.
+      GroupLike bundles an element with their proofs. Only the conclusion
+      that a group-like element is nonzero assumes a nontrivial base.
+      Over the zero ring the two identities hold for zero.
+    checked: 2026-12-26
+
+prop:coalgebra-maps-preserve-group-like-elements:
+  - decl: [IsGroupLikeElem.map, isGroupLikeElem_map_equiv]
+    match: general
+    note: >-
+      Over a commutative semiring, Lean allows any type of maps with
+      the coalgebra homomorphism laws. For an equivalence the second
+      lemma says that f(g) is group-like exactly when g is. Restriction
+      of f and its inverse gives the bijection.
+    checked: 2026-12-26
+
+prop:group-like-submonoid:
+  - decl: [groupLikeSubmonoid, IsGroupLikeElem.one, IsGroupLikeElem.mul]
+    match: general
+    note: >-
+      For a bialgebra over a commutative semiring, Lean gives the
+      submonoid as well as the separate assertions that 1 is group-like
+      and that products of group-like elements are group-like.
+    checked: 2026-12-26
+
+prop:group-of-group-like-elements:
+  - decl: [GroupLike.toUnits, GroupLike.val_injective, IsGroupLikeElem.antipode,
+      IsGroupLikeElem.antipode_mul_cancel, IsGroupLikeElem.mul_antipode_cancel,
+      GroupLike.val_inv]
+    match: general
+    note: >-
+      For any coalgebra over a commutative semiring, the projection from
+      GroupLike to the underlying coalgebra is injective. For a Hopf algebra
+      H, Lean gives GroupLike a group structure and maps it multiplicatively
+      to the units of H. Composing with the inclusion into H gives this
+      projection, so the map identifies the group with a subgroup of the
+      units. Both inverse identities and closure under the antipode are explicit.
+    checked: 2026-12-26
+
+thm:group-like-linear-independence:
+  - decl: [linearIndepOn_isGroupLikeElem, linearIndep_groupLikeVal]
+    match: same
+    note: >-
+      Both declarations assume an integral domain and a torsion-free
+      module. One states independence on the set of group-like elements,
+      the other independence of the family indexed by GroupLike. Lean
+      compares coefficients of tensors directly over the domain.
+    checked: 2026-12-26
+
+cor:group-like-monoid-algebra:
+  - decl: [MonoidAlgebra.isGroupLikeElem_iff_mem_range_single_one,
+      MonoidAlgebra.isGroupLikeElem_iff_mem_range_of]
+    match: general
+    note: >-
+      Over an integral domain the coalgebra statement for elements
+      with a single coefficient 1 works for any index type. The version
+      using the map of basis elements assumes a multiplication with an
+      identity, even without associativity. Both apply to a monoid.
+    checked: 2026-12-26
+
+prop:group-algebra-bialgebra-maps:
+  - decl: [MonoidAlgebra.mapDomainBialgHomEquiv, MonoidAlgebra.mapDomainBialgHom_single,
+      MonoidAlgebra.mapDomainOfBialgHom]
+    match: same
+    note: >-
+      Lean gives the bijection for groups over an integral domain,
+      recovering the group map from the images of basis elements. The
+      formula for the forward map alone works for monoids over a
+      commutative semiring. The two groups may lie in different universes.
+    checked: 2026-12-26
+
+prop:group-like-comparison-map:
+  - decl: MonoidAlgebra.liftGroupLikeBialgHom
+    match: general
+    note: >-
+      Lean extends the inclusion of the monoid of group-like elements
+      of any bialgebra over a commutative semiring to a bialgebra
+      homomorphism. For a Hopf algebra the monoid is a group, giving
+      the comparison map on its group algebra.
+    checked: 2026-12-26
+
+def:diagonalisable-hopf-algebra:
+  - decl: [HopfAlgebra.IsDiagonalizable, HopfAlgebra.ofIsDiagonalizable,
+      HopfAlgebra.IsDiagonalizable.monoidAlgebra, HopfAlgebra.IsDiagonalizable.of_bialgEquiv]
+    match: definition
+    note: >-
+      Lean defines diagonalisability for bialgebras over a commutative
+      ring and transports the Hopf structure from the group algebra.
+      The witnessing group lies in the universe of the bialgebra.
+      This gives the same condition since group algebras are diagonalisable
+      and the property passes across bialgebra equivalences between
+      universes. Over the zero ring the trivial group suffices.
+    checked: 2026-12-26
+
+thm:group-like-spanning-hopf-algebra:
+  - decl: [HopfAlgebra.isDiagonalizable_iff_span_isGroupLikeElem_eq_top,
+      HopfAlgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable,
+      HopfAlgebra.liftGroupLikeBialgHom_bijective_of_span_isGroupLikeElem_eq_top,
+      HopfAlgebra.IsDiagonalizable.of_span_isGroupLikeElem_eq_top]
+    match: same
+    note: >-
+      The forward implication holds for bialgebras over any commutative
+      ring. The converse and bijectivity of the comparison map use a
+      Hopf algebra over an integral domain with NoZeroSMulDivisors,
+      precisely torsion-freeness here. Lean forms the inverse of the
+      resulting bialgebra equivalence to exhibit the group algebra.
+    checked: 2026-12-26

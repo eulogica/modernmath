@@ -277,13 +277,17 @@ def handler(pilot):
             return self.send(302, headers={"Location": LIVE + path})
 
         def do_POST(self):
+            # The body is read before any answer. If the server closes a connection with some of it
+            # unread, or before it has come, the connection is reset and the answer can be lost.
+            size = self.headers.get("Content-Length", "")
+            size = int(size) if size.isdecimal() else 0
+            body = self.rfile.read(min(size, 1_000_000))
             if not self.own_page() or self.headers.get_content_type() != "application/json":
                 return self.send(403, "This server answers only its own page.")
             if self.path != "/logibot/ask":
                 return self.send(404, "Not found.")
             try:
-                size = int(self.headers.get("Content-Length", 0))
-                given = json.loads(self.rfile.read(size)) if 0 < size <= 20000 else None
+                given = json.loads(body) if 0 < size <= 20000 else None
                 question, name = given["question"].strip(), given.get("conversation")
             except (ValueError, TypeError, KeyError, AttributeError):
                 return self.send(400, "Send a question.")

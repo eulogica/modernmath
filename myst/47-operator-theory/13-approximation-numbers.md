@@ -426,7 +426,7 @@ Banach spaces that are not limits of operators of finite rank (p. 446 of
 {cite}`DiestelJarchowPietsch2001`). So the second part of
 {prf:ref}`prop-approximation-numbers-compact` fails for general Banach spaces $Y$.
 
-Ky Fan proved in 1950 that the sum of the $k$ largest eigenvalues of a Hermitian matrix is the
+According to Moslehian, Ky Fan proved in 1950 that the sum of the $k$ largest eigenvalues of a Hermitian matrix is the
 maximum of the traces of its compressions to subspaces of dimension $k$. In 1951 he proved the
 triangle inequality for the sums of the $k$ largest singular values (Section 3 of
 {cite}`Moslehian2012`).

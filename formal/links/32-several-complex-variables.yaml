@@ -161,3 +161,25 @@ thm:cartan-uniqueness:
       For a bounded preconnected neighbourhood U of p in a complex normed space, and a map f
       from U to U that is analytic at every point of U.
     checked: 2026-12-26
+
+# 01-holomorphic-functions-several-variables, integrals over tori
+
+def:torus-integral:
+  - decl: [torusMap, TorusIntegrable, torusIntegral]
+    match: definition
+    note: >-
+      The first is the parametrisation of the torus by the angles. The radii may
+      be arbitrary real numbers.
+    checked: 2026-12-26
+
+prop:rules-for-torus-integrals:
+  - decl: [torusIntegral_add, torusIntegral_smul,
+      norm_torusIntegral_le_of_norm_le_const, torusIntegral_succAbove,
+      torusIntegral_succ, torusIntegral_dim1]
+    match: general
+    note: >-
+      The first three are (1). The fourth is (2) for a function that is
+      integrable over the torus, the next is its case of the first coordinate,
+      and the last says that in one variable the integral over the torus is the
+      integral over the circle.
+    checked: 2026-12-26

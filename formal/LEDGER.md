@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 15207 | 4894 | 0 | 20101 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 15643 | 4894 | 0 | 20537 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -196,12 +196,16 @@ group.
 | `AddCircle.homeomorphAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 537 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.homeomorphCircle` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 435 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.homeomorphCircle_apply` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 438 | `thm:circle-isomorphism` | Mathlib |  |
+| `AddCircle.integral_preimage` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 189 | `prop:integrals-of-periodic-functions` | Mathlib |  |
+| `AddCircle.intervalIntegral_preimage` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 204 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_coe` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 30 | `ex:quotient-covering-maps` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 72 | `ex:quotient-covering-maps` | Mathlib |  |
 | `AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div` | Mathlib | lemma | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 679 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 207 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.liftIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 328 | `prop:periodic-maps` | Mathlib |  |
 | `AddCircle.liftIco_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 845 | `prop:periodic-maps` | Mathlib |  |
+| `AddCircle.measurePreserving_mk` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 92 | `prop:integrals-of-periodic-functions` | Mathlib |  |
+| `AddCircle.measureSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 66 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `AddCircle.norm_coe_eq_abs_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 109 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 70 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_half_period_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 104 | `prop:circle-metric` | Mathlib |  |
@@ -226,6 +230,30 @@ group.
 | `AddSubgroup.torsionBy` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 971 | `def:torsion-points-elliptic-curve` | Mathlib |  |
 | `AddTorsor` | Mathlib | class | `Mathlib/Algebra/Torsor/Defs.lean`, line 56 | `def:euclidean-space` | Mathlib |  |
 | `AddValuation` | Mathlib | def | `Mathlib/RingTheory/Valuation/Basic.lean`, line 1072 | `def:valuation` | Mathlib |  |
+| `AdicCompletion` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 172 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.algebraMap_isLocalHom_of_fg` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/LocalRing.lean`, line 109 | `cor:noetherian-local-completion-faithfully-flat` | Mathlib |  |
+| `AdicCompletion.eval` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 375 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.eval_surjective` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 395 | `prop:adic-completion-coordinate-maps` | Mathlib |  |
+| `AdicCompletion.evalₐ` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Algebra.lean`, line 131 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.flat_of_isNoetherian` | Mathlib | instance | `Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean`, line 375 | `cor:noetherian-local-completion-faithfully-flat`, `thm:noetherian-adic-completion-flat` | Mathlib |  |
+| `AdicCompletion.isAdicComplete` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Completeness.lean`, line 181 | `thm:adic-completion-finitely-generated-ideal` | Mathlib |  |
+| `AdicCompletion.isAdicComplete_of_fg` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/LocalRing.lean`, line 119 | `prop:adic-completion-local-ring` | Mathlib |  |
+| `AdicCompletion.isLocalRing_of_fg` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/LocalRing.lean`, line 77 | `cor:noetherian-local-completion-faithfully-flat`, `prop:adic-completion-local-ring` | Mathlib |  |
+| `AdicCompletion.map` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Functoriality.lean`, line 109 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.map_exact` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Exactness.lean`, line 182 | `thm:adic-completion-exactness` | Mathlib |  |
+| `AdicCompletion.map_injective` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Exactness.lean`, line 90 | `thm:adic-completion-exactness` | Mathlib |  |
+| `AdicCompletion.map_surjective` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Exactness.lean`, line 70 | `prop:adic-completion-surjective-maps`, `thm:adic-completion-exactness` | Mathlib |  |
+| `AdicCompletion.maximalIdeal_eq_map_of_fg` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/LocalRing.lean`, line 87 | `prop:adic-completion-local-ring` | Mathlib |  |
+| `AdicCompletion.module` | Mathlib | instance | `Mathlib/RingTheory/AdicCompletion/Algebra.lean`, line 322 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.of` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 365 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.ofTensorProductEquivOfFiniteNoetherian` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean`, line 324 | `thm:adic-completion-tensor-product` | Mathlib |  |
+| `AdicCompletion.ofTensorProduct_bijective_of_finite_of_isNoetherian` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean`, line 316 | `thm:adic-completion-tensor-product` | Mathlib |  |
+| `AdicCompletion.ofTensorProduct_tmul` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean`, line 66 | `thm:adic-completion-tensor-product` | Mathlib |  |
+| `AdicCompletion.of_bijective_iff` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 661 | `def:adically-complete-module` | Mathlib |  |
+| `AdicCompletion.of_injective_iff` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 619 | `prop:adic-completion-coordinate-maps` | Mathlib |  |
+| `AdicCompletion.pow_smul_top_eq_ker_eval` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Completeness.lean`, line 151 | `thm:adic-completion-finitely-generated-ideal` | Mathlib |  |
+| `AdicCompletion.smul_eval` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Algebra.lean`, line 317 | `def:adic-completion` | Mathlib |  |
+| `AdicCompletion.subalgebra` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Algebra.lean`, line 72 | `def:adic-completion` | Mathlib |  |
 | `AdjoinRoot.instField` | Mathlib | instance | `Mathlib/RingTheory/AdjoinRoot.lean`, line 620 | `thm:adjoining-root` | Mathlib |  |
 | `AdjoinRoot.isRoot_root` | Mathlib | theorem | `Mathlib/RingTheory/AdjoinRoot.lean`, line 257 | `thm:adjoining-root` | Mathlib |  |
 | `AdjoinRoot.powerBasis` | Mathlib | def | `Mathlib/RingTheory/AdjoinRoot.lean`, line 819 | `thm:adjoining-root` | Mathlib |  |
@@ -306,6 +334,7 @@ group.
 | `AlgEquiv.spectrum_eq` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 442 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.apply_mem_spectrum` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 430 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.card` | Mathlib | theorem | `Mathlib/FieldTheory/PrimitiveElement.lean`, line 359 | `thm:trace-norm-embeddings` | Mathlib |  |
+| `AlgHom.convPostcomp` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 243 | `prop:coalgebra-convolution-functoriality` | Mathlib |  |
 | `AlgHom.liftEquiv` | Mathlib | def | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 711 | `prop:tensor-product-of-algebras-isomorphisms` | Mathlib |  |
 | `AlgHom.liftEquiv_tmul` | Mathlib | lemma | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 723 | `prop:tensor-product-of-algebras-isomorphisms` | Mathlib |  |
 | `AlgHom.liftNormal` | Mathlib | def | `Mathlib/FieldTheory/Normal/Basic.lean`, line 192 | `prop:normal-towers` | Mathlib |  |
@@ -574,6 +603,23 @@ group.
 | `BesselPotentialSpace` | Mathlib | structure | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 47 | `def:bessel-potential-space` | Mathlib |  |
 | `BesselPotentialSpace.norm_fourier_toLp_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 276 | `thm:bessel-potential-fourier` | Mathlib |  |
 | `BesselPotentialSpace.toLpₗᵢ` | Mathlib | def | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 250 | `prop:bessel-potential-structure` | Mathlib |  |
+| `BialgEquiv` | Mathlib | structure | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 35 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgEquiv.hopfAlgebra` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 139 | `prop:transport-of-antipode` | Mathlib |  |
+| `BialgEquiv.ofBijective` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 333 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgEquiv.symm` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 232 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgHom` | Mathlib | structure | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 37 | `def:bialgebra-homomorphism` | Mathlib |  |
+| `BialgHom.ofAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 320 | `def:bialgebra-homomorphism` | Mathlib |  |
+| `Bialgebra` | Mathlib | class | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 57 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.comulAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 47 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.counitAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 42 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.mkBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 79 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.TensorProduct.map` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 73 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `Bialgebra.TensorProduct.map_tmul` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 78 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `Bialgebra.comulAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 127 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.counitAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 122 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.mulCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 217 | `prop:bialgebra-coalgebra-compatibility` | Mathlib |  |
+| `Bialgebra.ofAlgHom` | Mathlib | abbrev | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 180 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.unitBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 346 | `prop:bialgebra-coalgebra-compatibility` | Mathlib |  |
 | `BinaryTree` | Mathlib | inductive | `Mathlib/Data/Tree/Basic.lean`, line 31 | `def:binary-tree` | Mathlib |  |
 | `BinaryTree.mem_treesOfNumNodesEq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 61 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BinaryTree.numNodes` | Mathlib | def | `Mathlib/Data/Tree/Basic.lean`, line 108 | `def:binary-tree` | Mathlib |  |
@@ -681,6 +727,8 @@ group.
 | `BoundedVariationOn.vectorMeasure_bilinear_comp_eq'` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, line 177 | `thm:integration-by-parts-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.vectorMeasure_singleton` | Mathlib | lemma | `Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean`, line 139 | `thm:measure-of-a-function-of-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.vectorMeasure_univ` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean`, line 270 | `thm:measure-of-a-function-of-bounded-variation` | Mathlib |  |
+| `BoxIntegral.Box.exists_taggedPartition_isHenstock_isSubordinate_homothetic` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean`, line 103 | `lem:tagged-subdivisions-of-boxes` | Mathlib |  |
+| `BoxIntegral.Prepartition.card_filter_mem_Icc_le` | Mathlib | theorem | `Mathlib/Analysis/BoxIntegral/Partition/Basic.lean`, line 184 | `lem:tagged-subdivisions-of-boxes` | Mathlib |  |
 | `BrauerGroup` | Mathlib | abbrev | `Mathlib/Algebra/BrauerGroup/Defs.lean`, line 103 | `def:brauer-group` | Mathlib |  |
 | `Bundle.ContMDiffRiemannianMetric` | Mathlib | structure | `Mathlib/Geometry/Manifold/VectorBundle/Riemannian.lean`, line 245 | `def:riemannian-manifold`, `def:riemannian-metric-open-set` | Mathlib |  |
 | `Bundle.ContinuousAlternatingMap.instVectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean`, line 307 | `prop:bundle-of-alternating-maps` | Mathlib |  |
@@ -1189,6 +1237,8 @@ group.
 | `CategoryTheory.Adjunction.unit_leftAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 43 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.unit_rightAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 116 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Aut` | Mathlib | structure | `Mathlib/CategoryTheory/Endomorphism.lean`, line 122 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 182 | `prop:cartesian-tensor-products` | Mathlib |  |
+| `CategoryTheory.CartesianMonoidalCategory.ofHasFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 221 | `prop:cartesian-tensor-products` | Mathlib |  |
 | `CategoryTheory.Category` | Mathlib | class | `Mathlib/CategoryTheory/Category/Basic.lean`, line 232 | `def:category` | Mathlib |  |
 | `CategoryTheory.Category.opposite` | Mathlib | instance | `Mathlib/CategoryTheory/Opposites.lean`, line 115 | `def:opposite-category` | Mathlib |  |
 | `CategoryTheory.ComposableArrows.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 130 | `def:exact-sequence` | Mathlib |  |
@@ -1208,8 +1258,15 @@ group.
 | `CategoryTheory.Equivalence.toAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 712 | `prop:adjoint-equivalence` | Mathlib |  |
 | `CategoryTheory.Equivalence.trans` | Mathlib | def | `Mathlib/CategoryTheory/Equivalence.lean`, line 369 | `def:equivalence-of-categories` | Mathlib |  |
 | `CategoryTheory.EquivalenceRelation` | Mathlib | structure | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 83 | `def:barr-exact-category` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 53 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory.Hom` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 68 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory.HomEquiv` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 85 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory.categoryFreeMonoidalCategory` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 141 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory.project` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 363 | `thm:monoidal-coherence` | Mathlib |  |
+| `CategoryTheory.FreeMonoidalCategory.subsingleton_hom` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean`, line 310 | `thm:monoidal-coherence` | Mathlib |  |
 | `CategoryTheory.Functor` | Mathlib | structure | `Mathlib/CategoryTheory/Functor/Basic.lean`, line 40 | `def:functor` | Mathlib |  |
 | `CategoryTheory.Functor.Additive` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 40 | `def:additive-category` | Mathlib |  |
+| `CategoryTheory.Functor.CoreMonoidal` | Mathlib | structure | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 615 | `def:strong-monoidal-functor` | Mathlib |  |
 | `CategoryTheory.Functor.CorepresentableBy` | Mathlib | structure | `Mathlib/CategoryTheory/Yoneda.lean`, line 309 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.CorepresentableBy.uniqueUpToIso` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 350 | `cor:representing-object-unique` | Mathlib |  |
 | `CategoryTheory.Functor.Elements` | Mathlib | structure | `Mathlib/CategoryTheory/Elements.lean`, line 50 | `def:universal-element` | Mathlib |  |
@@ -1226,7 +1283,14 @@ group.
 | `CategoryTheory.Functor.IsCosplitPair` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/SplitEqualizer.lean`, line 196 | `def:split-coequaliser` | Mathlib |  |
 | `CategoryTheory.Functor.IsEquivalence` | Mathlib | class | `Mathlib/CategoryTheory/Equivalence.lean`, line 590 | `thm:equivalence-criterion` | Mathlib |  |
 | `CategoryTheory.Functor.IsEquivalence.mk'` | Mathlib | lemma | `Mathlib/CategoryTheory/Equivalence.lean`, line 608 | `thm:equivalence-criterion` | Mathlib |  |
+| `CategoryTheory.Functor.IsLocalization` | Mathlib | class | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 53 | `def:categorical-localisation` | Mathlib |  |
 | `CategoryTheory.Functor.IsRepresentable` | Mathlib | class | `Mathlib/CategoryTheory/Yoneda.lean`, line 515 | `def:representable-functor` | Mathlib |  |
+| `CategoryTheory.Functor.LaxMonoidal` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 65 | `def:lax-monoidal-functor` | Mathlib |  |
+| `CategoryTheory.Functor.LaxMonoidal.comp` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 230 | `prop:composition-monoidal-functors` | Mathlib |  |
+| `CategoryTheory.Functor.LaxMonoidal.id` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 219 | `prop:composition-monoidal-functors` | Mathlib |  |
+| `CategoryTheory.Functor.LaxMonoidal.ofTensorHom` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 202 | `def:lax-monoidal-functor` | Mathlib |  |
+| `CategoryTheory.Functor.Monoidal` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 387 | `def:strong-monoidal-functor` | Mathlib |  |
+| `CategoryTheory.Functor.Monoidal.ofLaxMonoidal` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 753 | `def:strong-monoidal-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy` | Mathlib | structure | `Mathlib/CategoryTheory/Yoneda.lean`, line 283 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy.toIso` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 398 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy.uniqueUpToIso` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 342 | `cor:representing-object-unique` | Mathlib |  |
@@ -1238,6 +1302,9 @@ group.
 | `CategoryTheory.Functor.coreprx` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 629 | `def:universal-element` | Mathlib |  |
 | `CategoryTheory.Functor.exact_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 215 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.hom` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Hom.lean`, line 35 | `def:hom-functors` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 209 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 217 | `thm:representable-exactness-for-triangles` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_mapSkeleton` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 257 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_of_skeletal` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 77 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Functor.mapAut` | Mathlib | def | `Mathlib/CategoryTheory/Endomorphism.lean`, line 205 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
@@ -1246,6 +1313,7 @@ group.
 | `CategoryTheory.Functor.preservesFiniteColimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 172 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteLimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 113 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteProductsOfAdditive` | Mathlib | instance | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 211 | `def:additive-category` | Mathlib |  |
+| `CategoryTheory.Functor.q_isLocalization` | Mathlib | instance | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 59 | `thm:existence-of-categorical-localisation` | Mathlib |  |
 | `CategoryTheory.Functor.reprx` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 580 | `def:universal-element` | Mathlib |  |
 | `CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Pullback.lean`, line 98 | `prop:direct-inverse-image` | Mathlib |  |
 | `CategoryTheory.GlueData.glued` | Mathlib | def | `Mathlib/CategoryTheory/GlueData.lean`, line 162 | `def:glued-space` | Mathlib |  |
@@ -1256,6 +1324,7 @@ group.
 | `CategoryTheory.GrothendieckTopology.plusFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Plus.lean`, line 186 | `thm:associated-sheaf` | Mathlib |  |
 | `CategoryTheory.Groupoid` | Mathlib | class | `Mathlib/CategoryTheory/Groupoid.lean`, line 43 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.HasSheafify` | Mathlib | class | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 49 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
+| `CategoryTheory.HasShift` | Mathlib | class | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 67 | `def:integer-shift-of-category` | Mathlib |  |
 | `CategoryTheory.Injective` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean`, line 35 | `thm:grothendieck-injectives` | Mathlib |  |
 | `CategoryTheory.Injective.injective_iff_preservesEpimorphisms_preadditiveYoneda_obj` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean`, line 40 | `thm:grothendieck-injectives` | Mathlib |  |
 | `CategoryTheory.IsEffectiveEquivalenceRelation` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 266 | `def:barr-exact-category` | Mathlib |  |
@@ -1277,6 +1346,7 @@ group.
 | `CategoryTheory.IsSplitEqualizer.isEqualizer` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/SplitEqualizer.lean`, line 160 | `def:split-coequaliser` | Mathlib |  |
 | `CategoryTheory.IsSplitEqualizer.map` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/SplitEqualizer.lean`, line 127 | `def:split-coequaliser` | Mathlib |  |
 | `CategoryTheory.IsSplitMono` | Mathlib | class | `Mathlib/CategoryTheory/EpiMono.lean`, line 57 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.IsTriangulated` | Mathlib | class | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 300 | `def:triangulated-category` | Mathlib |  |
 | `CategoryTheory.IsUniversallyEffectiveEquivalenceRelationCategory` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 296 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.Iso` | Mathlib | structure | `Mathlib/CategoryTheory/Iso.lean`, line 54 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.IsoCat` | Mathlib | structure | `Mathlib/CategoryTheory/IsoCat.lean`, line 41 | `def:equivalence-of-categories` | Mathlib |  |
@@ -1356,6 +1426,22 @@ group.
 | `CategoryTheory.Limits.limitConeOfEqualizerAndProduct` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 98 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.limitCurrySwapCompLimIsoLimitCurryCompLim` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Fubini.lean`, line 472 | `thm:interchange-limits` | Mathlib |  |
 | `CategoryTheory.Limits.limitIsoLimitCurryCompLim` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Fubini.lean`, line 425 | `thm:interchange-limits` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.LocQuiver` | Mathlib | structure | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 57 | `def:categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.fac` | Mathlib | theorem | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 157 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.lift` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 150 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.objEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 188 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.relations` | Mathlib | inductive | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 79 | `def:categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.Construction.uniq` | Mathlib | theorem | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 165 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.compUniqFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 449 | `prop:equivalence-of-categorical-localisations` | Mathlib |  |
+| `CategoryTheory.Localization.exists_leftFraction` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 728 | `thm:normal-forms-in-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.exists_rightFraction` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 944 | `thm:normal-forms-in-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.fullyFaithfulWhiskeringLeft` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 280 | `thm:categorical-localisation-universal-property` | Mathlib |  |
+| `CategoryTheory.Localization.functorEquivalence` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 238 | `thm:categorical-localisation-universal-property` | Mathlib |  |
+| `CategoryTheory.Localization.groupoid` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 503 | `prop:groupoid-completion` | Mathlib |  |
+| `CategoryTheory.Localization.isGroupoid` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 491 | `prop:groupoid-completion` | Mathlib |  |
+| `CategoryTheory.Localization.isoUniqFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 467 | `prop:equivalence-of-categorical-localisations` | Mathlib |  |
+| `CategoryTheory.Localization.strictUniversalPropertyFixedTargetQ` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 89 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.Localization.uniq` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 440 | `prop:equivalence-of-categorical-localisations` | Mathlib |  |
 | `CategoryTheory.Monad` | Mathlib | structure | `Mathlib/CategoryTheory/Monad/Basic.lean`, line 39 | `def:monad` | Mathlib |  |
 | `CategoryTheory.Monad.Algebra` | Mathlib | structure | `Mathlib/CategoryTheory/Monad/Algebra.lean`, line 42 | `def:eilenberg-moore` | Mathlib |  |
 | `CategoryTheory.Monad.Algebra.Hom` | Mathlib | structure | `Mathlib/CategoryTheory/Monad/Algebra.lean`, line 69 | `def:eilenberg-moore` | Mathlib |  |
@@ -1372,6 +1458,30 @@ group.
 | `CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Monadicity.lean`, line 353 | `thm:beck-monadicity` | Mathlib |  |
 | `CategoryTheory.MonadicRightAdjoint` | Mathlib | class | `Mathlib/CategoryTheory/Monad/Adjunction.lean`, line 251 | `def:monadic` | Mathlib |  |
 | `CategoryTheory.Mono` | Mathlib | class | `Mathlib/CategoryTheory/Category/Basic.lean`, line 321 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.MonoidalCategory` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 162 | `def:monoidal-category` | Mathlib |  |
+| `CategoryTheory.MonoidalCategory.ofTensorHom` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 228 | `def:monoidal-category` | Mathlib |  |
+| `CategoryTheory.MonoidalCategory.tensor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 790 | `def:monoidal-category` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.HasLeftCalculusOfFractions` | Mathlib | class | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 190 | `def:calculus-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.HasRightCalculusOfFractions` | Mathlib | class | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 200 | `def:calculus-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction` | Mathlib | structure | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 42 | `def:categorical-left-and-right-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.Localization` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 439 | `prop:localisation-by-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.Localization.Hom` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 320 | `prop:localisation-by-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.Localization.Q` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 481 | `prop:localisation-by-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.Localization.homMk_comp_homMk` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 502 | `prop:localisation-by-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.Localization.strictUniversalPropertyFixedTarget` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 641 | `prop:localisation-by-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.map` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 74 | `def:categorical-left-and-right-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFraction.map_eq_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 742 | `thm:normal-forms-in-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.LeftFractionRel` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 239 | `def:common-refinement-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.Localization` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 95 | `def:categorical-localisation` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.Q` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 100 | `thm:existence-of-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.RightFraction` | Mathlib | structure | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 113 | `def:categorical-left-and-right-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.RightFraction.map` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 146 | `def:categorical-left-and-right-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.RightFraction.map_eq_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 951 | `thm:normal-forms-in-categorical-localisation` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.RightFractionRel` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 875 | `def:common-refinement-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.equivalenceLeftFractionRel` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 278 | `lem:equivalence-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.equivalenceRightFractionRel` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 932 | `lem:equivalence-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.map_eq_iff_postcomp` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 755 | `cor:categorical-localisation-equality` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.map_eq_iff_precomp` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 961 | `cor:categorical-localisation-equality` | Mathlib |  |
 | `CategoryTheory.NatIso.ofComponents` | Mathlib | def | `Mathlib/CategoryTheory/NatIso.lean`, line 178 | `def:functor-category` | Mathlib |  |
 | `CategoryTheory.NatTrans` | Mathlib | structure | `Mathlib/CategoryTheory/NatTrans.lean`, line 53 | `def:natural-transformation` | Mathlib |  |
 | `CategoryTheory.NatTrans.isIso_iff_isIso_app` | Mathlib | lemma | `Mathlib/CategoryTheory/NatIso.lean`, line 221 | `def:functor-category` | Mathlib |  |
@@ -1398,6 +1508,25 @@ group.
 | `CategoryTheory.Pretopology` | Mathlib | structure | `Mathlib/CategoryTheory/Sites/Pretopology.lean`, line 65 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Pretopology.gi` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Pretopology.lean`, line 155 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Pretopology.toGrothendieck` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Pretopology.lean`, line 113 | `def:pretopology` | Mathlib |  |
+| `CategoryTheory.Pretriangulated` | Mathlib | class | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 66 | `def:pretriangulated-category` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.Triangle` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 42 | `def:triangles-in-a-shifted-category` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.Triangle.invRotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 70 | `prop:rotation-of-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.Triangle.rotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 51 | `prop:rotation-of-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.TriangleMorphism` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 102 | `def:triangles-in-a-shifted-category` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 557 | `prop:split-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₁₂` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 122 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₂₃` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 135 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₃₁` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 146 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 543 | `prop:split-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 493 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 448 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isoTriangleOfIso₁₂` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 672 | `prop:comparison-of-distinguished-completions` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 69 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 98 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.rotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 85 | `prop:rotation-of-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.triangleCategory` | Mathlib | instance | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 144 | `def:triangles-in-a-shifted-category` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.triangleRotation` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 131 | `prop:rotation-of-triangles` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution` | Mathlib | structure | `Mathlib/CategoryTheory/Preadditive/Projective/Resolution.lean`, line 43 | `def:projective-resolution` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Ext.lean`, line 89 | `def:tor-ext` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.homotopyEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 178 | `thm:comparison-of-resolutions` | Mathlib |  |
@@ -1417,6 +1546,7 @@ group.
 | `CategoryTheory.Sheaf.isGrothendieckAbelian_of_essentiallySmall` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.lean`, line 79 | `thm:abelian-sheaves-site`, `thm:sheaves-injectives` | Mathlib |  |
 | `CategoryTheory.SheafOfTypes.balanced` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/LeftExact.lean`, line 339 | `prop:topos-properties` | Mathlib |  |
 | `CategoryTheory.SheafOfTypes.finitary_extensive` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/LeftExact.lean`, line 331 | `prop:topos-properties` | Mathlib |  |
+| `CategoryTheory.ShiftMkCore` | Mathlib | structure | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 74 | `def:integer-shift-of-category` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 45 | `def:exact-sequence` | Mathlib |  |
 | `CategoryTheory.ShortComplex.ShortExact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 36 | `def:exact-sequence` | Mathlib |  |
 | `CategoryTheory.ShortComplex.ShortExact.homology_exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 292 | `thm:long-exact-homology-sequence` | Mathlib |  |
@@ -1455,10 +1585,15 @@ group.
 | `CategoryTheory.Subfunctor.orderIsoSubobject` | Mathlib | def | `Mathlib/CategoryTheory/Subfunctor/Subobject.lean`, line 63 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Tor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 46 | `def:tor-ext` | Mathlib |  |
 | `CategoryTheory.Tor'` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 52 | `def:tor-ext` | Mathlib |  |
+| `CategoryTheory.Triangulated.Octahedron` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 70 | `def:triangulated-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.Octahedron.triangleMorphism₁` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 111 | `def:triangulated-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.Octahedron.triangleMorphism₂` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 125 | `def:triangulated-category` | Mathlib |  |
 | `CategoryTheory.Yoneda.fullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 133 | `cor:yoneda-embedding` | Mathlib |  |
 | `CategoryTheory.coyoneda` | Mathlib | abbrev | `Mathlib/CategoryTheory/Yoneda.lean`, line 88 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.coyonedaEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 991 | `thm:yoneda` | Mathlib |  |
 | `CategoryTheory.coyoneda_preservesLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Yoneda.lean`, line 178 | `prop:representables-preserve-limits`, `thm:limits-representable` | Mathlib |  |
+| `CategoryTheory.endofunctorMonoidalCategory` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/End.lean`, line 45 | `prop:endofunctor-monoidal-category` | Mathlib |  |
+| `CategoryTheory.endofunctorMonoidalCategory_tensorMap_app` | Mathlib | theorem | `Mathlib/CategoryTheory/Monoidal/End.lean`, line 71 | `prop:endofunctor-monoidal-category` | Mathlib |  |
 | `CategoryTheory.epi_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Basic.lean`, line 349 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.epi_of_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Category/Basic.lean`, line 362 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.fromSkeleton` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 130 | `def:skeleton-category` | Mathlib |  |
@@ -1495,6 +1630,9 @@ group.
 | `CategoryTheory.reflectorAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 51 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.sheafIsAbelian` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Abelian.lean`, line 42 | `thm:abelian-sheaves-site`, `thm:sheaves-abelian` | Mathlib |  |
 | `CategoryTheory.sheafificationAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 83 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
+| `CategoryTheory.shiftEquiv` | Mathlib | abbrev | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 419 | `def:integer-shift-of-category` | Mathlib |  |
+| `CategoryTheory.shiftFunctorAdd` | Mathlib | def | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 181 | `def:integer-shift-of-category` | Mathlib |  |
+| `CategoryTheory.shiftFunctorZero` | Mathlib | def | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 196 | `def:integer-shift-of-category` | Mathlib |  |
 | `CategoryTheory.skeleton_isSkeleton` | Mathlib | lemma | `Mathlib/CategoryTheory/Skeletal.lean`, line 193 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.skeleton_skeletal` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 187 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts` | Mathlib | instance | `Mathlib/CategoryTheory/Preadditive/Biproducts.lean`, line 648 | `prop:additive-structure-unique` | Mathlib |  |
@@ -1536,6 +1674,7 @@ group.
 | `CircleDeg1Lift.translationNumber` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 550 | `ex:translation-number` | Mathlib |  |
 | `CircleDeg1Lift.translationNumber_of_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 728 | `ex:translation-number` | Mathlib |  |
 | `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number` | Mathlib |  |
+| `CircleIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 180 | `def:circle-mean` | Mathlib |  |
 | `ClassGroup` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 91 | `def:class-group-integral-domain`, `def:ideal-class-group` | Mathlib |  |
 | `ClassGroup.equiv` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 183 | `def:ideal-class-group` | Mathlib |  |
 | `ClassGroup.mk` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 106 | `def:class-group-integral-domain` | Mathlib |  |
@@ -1603,6 +1742,24 @@ group.
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
 | `ClusterPt.of_le_nhds` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 103 | `prop:cluster-points` | Mathlib |  |
+| `CoalgEquiv` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 34 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgEquiv.ofBijective` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 290 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgEquiv.symm` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 167 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgHom` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 36 | `def:coalgebra-homomorphism` | Mathlib |  |
+| `CoalgHom.convPrecomp` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 267 | `prop:coalgebra-convolution-functoriality` | Mathlib |  |
+| `Coalgebra` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 79 | `def:coalgebra` | Mathlib |  |
+| `Coalgebra.IsCocomm` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 186 | `def:cocommutative-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.comul_mk` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 72 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.counit_mk` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 69 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.mkQCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 76 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Repr` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 50 | `def:coalgebra` | Mathlib |  |
+| `Coalgebra.Repr.convMul_apply` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 63 | `def:coalgebra-convolution` | Mathlib |  |
+| `Coalgebra.TensorProduct.map` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 183 | `prop:tensor-product-of-coalgebra-maps` | Mathlib |  |
+| `Coalgebra.TensorProduct.map_tmul` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 196 | `prop:tensor-product-of-coalgebra-maps` | Mathlib |  |
+| `Coalgebra.comulCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 322 | `prop:cocommutative-comultiplication-homomorphism` | Mathlib |  |
+| `Coalgebra.counitCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 284 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `Coalgebra.ext_to_ring` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 309 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `CoalgebraStruct` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 36 | `def:coalgebra` | Mathlib |  |
 | `Collinear` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 509 | `def:euclidean-lines` | Mathlib |  |
 | `Combinatorics.Line` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 175 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.Line.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 205 | `def:combinatorial-line` | Mathlib |  |
@@ -1626,6 +1783,8 @@ group.
 | `CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 95 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 63 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.monoidHomMonoidHomEquiv` | Mathlib | def | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 151 | `prop:finite-abelian-characters` | Mathlib |  |
+| `CommSemiring.toCoalgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 207 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `CommSemiring.toHopfAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 161 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
 | `Commute.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 76 | `prop:functional-calculus-commutation` | Mathlib |  |
 | `Commute.cfcAbs_cfcAbs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 86 | `prop:absolute-value-normal` | Mathlib |  |
 | `Commute.cfcAbs_mul_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 95 | `prop:absolute-value-normal` | Mathlib |  |
@@ -1758,7 +1917,11 @@ group.
 | `Complex.hasSum_deriv_of_summable_norm` | Mathlib | theorem | `Mathlib/Analysis/Complex/LocallyUniformLimit.lean`, line 185 | `cor:holomorphic-series` | Mathlib |  |
 | `Complex.hasSum_taylorSeries_of_entire` | Mathlib | lemma | `Mathlib/Analysis/Complex/TaylorSeries.lean`, line 123 | `thm:holomorphic-analytic` | Mathlib |  |
 | `Complex.hasSum_taylorSeries_on_ball` | Mathlib | lemma | `Mathlib/Analysis/Complex/TaylorSeries.lean`, line 48 | `prop:cauchy-type-integral`, `thm:holomorphic-analytic` | Mathlib |  |
-| `Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 284 | `thm:cauchy-goursat-rectangle` | Mathlib |  |
+| `Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 284 | `cor:complex-form-of-green-theorem`, `thm:cauchy-goursat-rectangle` | Mathlib |  |
+| `Complex.integral_boundary_rect_of_continuousOn_of_hasFDerivAt_real` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 248 | `cor:complex-form-of-green-theorem` | Mathlib |  |
+| `Complex.integral_boundary_rect_of_hasFDerivAt_real_off_countable` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 204 | `cor:complex-form-of-green-theorem` | Mathlib |  |
+| `Complex.integral_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 141 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
+| `Complex.integral_rpow_mul_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 107 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
 | `Complex.isAddQuotientCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 35 | `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:fundamental-theorem-algebra`, `thm:lefschetz-principle` | Mathlib |  |
 | `Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn` | Mathlib | theorem | `Mathlib/Analysis/Complex/HasPrimitives.lean`, line 281 | `thm:morera` | Mathlib |  |
@@ -1997,6 +2160,7 @@ group.
 | `Continuous.image_pathComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 314 | `prop:path-components` | Mathlib |  |
 | `Continuous.inf` | Mathlib | theorem | `Mathlib/Topology/Order/Lattice.lean`, line 78 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `Continuous.inner_bundle` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 129 | `prop:riemannian-metric-continuity` | Mathlib |  |
+| `Continuous.integral_hasStrictDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 657 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `prop:compact-injective-immersion`, `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosedMap` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 680 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 507 | `prop:coincidence-set` | Mathlib |  |
@@ -2115,6 +2279,7 @@ group.
 | `ContinuousLinearMap.adjoint_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 124 | `lem:hilbert-adjoint-existence`, `prop:adjoint-wot-continuous` | Mathlib |  |
 | `ContinuousLinearMap.antilipschitz_of_forall_le_inner_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 435 | `lem:coercive-invertible` | Mathlib |  |
 | `ContinuousLinearMap.bijective_iff_dense_range_and_antilipschitz` | Mathlib | lemma | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 634 | `prop:invertibility-criteria` | Mathlib |  |
+| `ContinuousLinearMap.circleAverage_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 324 | `prop:rules-for-circle-means` | Mathlib |  |
 | `ContinuousLinearMap.closedComplemented_ker_of_rightInverse` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 385 | `thm:right-inverse-complemented-kernel` | Mathlib |  |
 | `ContinuousLinearMap.compL` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 356 | `prop:composition-bilinear` | Mathlib |  |
 | `ContinuousLinearMap.compLeftContinuousBounded` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 290 | `prop:bounded-continuous-normed` | Mathlib |  |
@@ -2139,6 +2304,7 @@ group.
 | `ContinuousLinearMap.instStarOrderedRing` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/StarOrder.lean`, line 81 | `prop:positive-spectrum` | Mathlib |  |
 | `ContinuousLinearMap.integrable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 1222 | `prop:bochner-integral-properties` | Mathlib |  |
 | `ContinuousLinearMap.integral_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 74 | `prop:bochner-integral-properties` | Mathlib |  |
+| `ContinuousLinearMap.intervalIntegral_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 892 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective` | Mathlib | lemma | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 407 | `prop:closed-range-bounded-below` | Mathlib |  |
 | `ContinuousLinearMap.isFredholm_tfae` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean`, line 343 | `thm:fredholm-characterisations` | Mathlib |  |
 | `ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean`, line 435 | `prop:invertible-fredholm` | Mathlib |  |
@@ -2252,6 +2418,9 @@ group.
 | `ContinuousMap.Homotopy.curry` | Mathlib | def | `Mathlib/Topology/Homotopy/Basic.lean`, line 146 | `prop:homotopies-paths-of-maps` | Mathlib |  |
 | `ContinuousMap.Homotopy.curry_one` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 154 | `prop:homotopies-paths-of-maps` | Mathlib |  |
 | `ContinuousMap.Homotopy.curry_zero` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 153 | `prop:homotopies-paths-of-maps` | Mathlib |  |
+| `ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_diffContOnCl` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 275 | `thm:homotopy-invariance-of-curve-integrals` | Mathlib |  |
+| `ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 257 | `thm:homotopy-invariance-of-curve-integrals` | Mathlib |  |
+| `ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt_off_countable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 232 | `thm:homotopy-invariance-of-curve-integrals` | Mathlib |  |
 | `ContinuousMap.HomotopyEquiv` | Mathlib | structure | `Mathlib/Topology/Homotopy/Equiv.lean`, line 41 | `def:homotopy`, `def:homotopy-type` | Mathlib |  |
 | `ContinuousMap.HomotopyEquiv.contractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 82 | `prop:contractible-permanence` | Mathlib |  |
 | `ContinuousMap.HomotopyEquiv.contractibleSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 86 | `prop:contractible-permanence` | Mathlib |  |
@@ -2432,6 +2601,10 @@ group.
 | `Convex.add` | Mathlib | theorem | `Mathlib/Analysis/Convex/Basic.lean`, line 193 | `prop:sum-convex` | Mathlib |  |
 | `Convex.condExp_mem` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean`, line 84 | `thm:conditional-jensen` | Mathlib |  |
 | `Convex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 37 | `thm:star-convex-contractible` | Mathlib |  |
+| `Convex.exists_forall_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 397 | `cor:homotopy-form-of-cauchy-theorem` | Mathlib |  |
+| `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 380 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
+| `Convex.exists_forall_hasFDerivWithinAt_of_fderivWithin_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 370 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
+| `Convex.hasFDerivWithinAt_curveIntegral_segment_of_hasFDerivWithinAt_symmetric` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean`, line 344 | `thm:poincare-lemma-for-one-forms` | Mathlib |  |
 | `Convex.helly_theorem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 145 | `thm:helly-finite` | Mathlib |  |
 | `Convex.helly_theorem_compact` | Mathlib | theorem | `Mathlib/Analysis/Convex/Radon.lean`, line 220 | `thm:helly-compact` | Mathlib |  |
 | `Convex.lipschitzOnWith_of_nnNorm_deriv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 759 | `ex:lipschitz-maps` | Mathlib |  |
@@ -2508,6 +2681,7 @@ group.
 | `Cube.boundary` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 59 | `def:homotopy-groups` | Mathlib |  |
 | `Cubic.card_roots_of_discr_ne_zero` | Mathlib | theorem | `Mathlib/Algebra/CubicDiscriminant.lean`, line 488 | `prop:elliptic-curve-order-two` | Mathlib |  |
 | `Cubic.discr_eq_prod_three_roots` | Mathlib | theorem | `Mathlib/Algebra/CubicDiscriminant.lean`, line 467 | `lem:weierstrass-quantities` | Mathlib |  |
+| `CurveIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 116 | `def:curve-integral` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
 | `DFA.acceptsFrom` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 118 | `def:finite-automaton` | Mathlib |  |
@@ -2547,6 +2721,10 @@ group.
 | `DenselyOrdered` | Mathlib | class | `Mathlib/Order/Basic.lean`, line 977 | `def:dense-linear-order-theory`, `def:order-topology` | Mathlib |  |
 | `DenselyOrdered.subsingleton_of_discreteTopology` | Mathlib | lemma | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 210 | `prop:densely-ordered-spaces` | Mathlib |  |
 | `Denumerable.denumerableList` | Mathlib | instance | `Mathlib/Logic/Equiv/List.lean`, line 153 | `prop:finite-sequences-primitive-recursive` | Mathlib |  |
+| `Derivation` | Mathlib | structure | `Mathlib/RingTheory/Derivation/Basic.lean`, line 48 | `def:relative-derivation` | Mathlib |  |
+| `Derivation.instModule` | Mathlib | instance | `Mathlib/RingTheory/Derivation/Basic.lean`, line 280 | `def:relative-derivation` | Mathlib |  |
+| `Derivation.llcomp` | Mathlib | def | `Mathlib/RingTheory/Derivation/Basic.lean`, line 312 | `thm:kaehler-differentials-universal-property` | Mathlib |  |
+| `Derivation.map_algebraMap` | Mathlib | theorem | `Mathlib/RingTheory/Derivation/Basic.lean`, line 134 | `def:relative-derivation` | Mathlib |  |
 | `Descriptive.Tree.drop` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 92 | `def:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.mem_of_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 44 | `def:tree` | Mathlib |  |
 | `Descriptive.Tree.mem_of_prefix` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 49 | `def:tree` | Mathlib |  |
@@ -4083,9 +4261,13 @@ group.
 | `Function.LeftInverse.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 552 | `prop:coincidence-set` | Mathlib |  |
 | `Function.LeftInverse.isClosed_range` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 546 | `prop:coincidence-set` | Mathlib |  |
 | `Function.Periodic.compact_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 135 | `prop:periodic-maps` | Mathlib |  |
+| `Function.Periodic.intervalIntegrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 281 | `prop:integrals-of-periodic-functions` | Mathlib |  |
+| `Function.Periodic.intervalIntegral_add_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 345 | `prop:integrals-of-periodic-functions` | Mathlib |  |
+| `Function.Periodic.intervalIntegral_add_zsmul_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 368 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `Function.Periodic.isBounded_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 141 | `prop:periodic-maps` | Mathlib |  |
 | `Function.Periodic.lift` | Mathlib | def | `Mathlib/Algebra/Ring/Periodic.lean`, line 217 | `prop:periodic-maps` | Mathlib |  |
 | `Function.Periodic.lift_coe` | Mathlib | theorem | `Mathlib/Algebra/Ring/Periodic.lean`, line 224 | `prop:periodic-maps` | Mathlib |  |
+| `Function.Periodic.tendsto_atTop_intervalIntegral_of_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 434 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `Function.Semiconj.mapsTo_fixedPoints` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 111 | `prop:fixed-points` | Mathlib |  |
 | `Function.Semiconj.mapsTo_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 237 | `prop:periodic-points` | Mathlib |  |
 | `Function.Semiconj.mapsTo_ptsOfPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 187 | `prop:periodic-points` | Mathlib |  |
@@ -4353,6 +4535,10 @@ group.
 | `GroupFilterBasis.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 193 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 149 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.topology` | Mathlib | def | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 145 | `thm:identity-neighbourhoods` | Mathlib |  |
+| `GroupLike` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 69 | `def:group-like-element` | Mathlib |  |
+| `GroupLike.toUnits` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 40 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `GroupLike.val_injective` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 84 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `GroupLike.val_inv` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 65 | `prop:group-of-group-like-elements` | Mathlib |  |
 | `GroupTopology` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 36 | `def:topological-group` | Mathlib |  |
 | `GroupTopology.coinduced` | Mathlib | def | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 188 | `prop:final-group-topology` | Mathlib |  |
 | `GroupTopology.coinduced_continuous` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 193 | `prop:final-group-topology` | Mathlib |  |
@@ -4406,6 +4592,8 @@ group.
 | `HasFDerivAt.comp_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Comp.lean`, line 364 | `prop:differentiable-continuous` | Mathlib |  |
 | `HasFDerivAt.const_smul` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Add.lean`, line 65 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.continuousAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 650 | `prop:frechet-derivative-basic`, `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivAt.curveIntegral_segment_source` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 559 | `lem:derivative-of-the-segment-integral` | Mathlib |  |
+| `HasFDerivAt.curveIntegral_segment_source'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 552 | `lem:derivative-of-the-segment-integral` | Mathlib |  |
 | `HasFDerivAt.fst` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 142 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.hasLineDerivAt` | Mathlib | lemma | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 275 | `def:gateaux-derivative`, `prop:frechet-derivative-basic`, `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasFDerivAt.isBigO_sub` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 837 | `prop:frechet-derivative-basic` | Mathlib |  |
@@ -4413,6 +4601,7 @@ group.
 | `HasFDerivAt.snd` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 235 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.unique` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 172 | `def:differentiability-normed-spaces`, `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasFDerivWithinAt` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 116 | `def:derivative-relative-to-a-set` | Mathlib |  |
+| `HasFDerivWithinAt.curveIntegral_segment_source` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 546 | `lem:derivative-of-the-segment-integral` | Mathlib |  |
 | `HasFDerivWithinAt.of_local_left_inverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean`, line 179 | `thm:derivative-inverse-function` | Mathlib |  |
 | `HasFPowerSeriesAt.eq_formalMultilinearSeries` | Mathlib | theorem | `Mathlib/Analysis/Analytic/Uniqueness.lean`, line 114 | `thm:power-series-derivative` | Mathlib |  |
 | `HasFPowerSeriesOnBall.differentiableOn` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean`, line 167 | `thm:power-series-derivative` | Mathlib |  |
@@ -4594,6 +4783,26 @@ group.
 | `HomotopyGroup.pi1MulEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 628 | `thm:homotopy-group-structure` | Mathlib |  |
 | `HomotopyGroup.symmAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 579 | `thm:homotopy-group-structure` | Mathlib |  |
 | `HomotopyGroup.transAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 573 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HopfAlgebra` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 64 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 48 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.monoidAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 82 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.of_bialgEquiv` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 68 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.of_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 126 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.Quotient.antipode_mk` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Quotient.lean`, line 56 | `prop:quotient-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.antipode_mul_antidistrib` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 63 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.antipode_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 93 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.counit_antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 119 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.eq_antipode_of_convMul_id_eq_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 112 | `prop:hopf-antipode-unique` | Mathlib |  |
+| `HopfAlgebra.eq_antipode_of_id_convMul_eq_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 118 | `prop:hopf-antipode-unique` | Mathlib |  |
+| `HopfAlgebra.isDiagonalizable_iff_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 136 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.liftGroupLikeBialgHom_bijective_of_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 106 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofConvInverse` | Mathlib | abbrev | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 178 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofIsDiagonalizable` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 58 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofSurjective` | Mathlib | abbrev | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 128 | `prop:quotient-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 93 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.sum_antipode_mul_eq_smul` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 109 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.sum_mul_antipode_eq_smul` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 114 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebraStruct` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 57 | `def:hopf-algebra` | Mathlib |  |
 | `HurwitzZeta.evenKernel_functional_equation` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 135 | `lem:theta-poisson` | Mathlib |  |
 | `HurwitzZeta.hasSum_int_cosKernel` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 175 | `lem:theta-poisson` | Mathlib |  |
 | `HurwitzZeta.hasSum_int_evenKernel` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 166 | `lem:theta-poisson` | Mathlib |  |
@@ -4644,6 +4853,7 @@ group.
 | `Hyperreal.tendsto_iff_forall` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 280 | `prop:hyperreal-limits` | Mathlib |  |
 | `Hyperreal.tendsto_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 264 | `prop:hyperreal-limits` | Mathlib |  |
 | `Ideal` | Mathlib | abbrev | `Mathlib/RingTheory/Ideal/Defs.lean`, line 42 | `def:semiring-ideal` | Mathlib |  |
+| `Ideal.IsHopfIdeal` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Quotient.lean`, line 40 | `def:hopf-ideal` | Mathlib |  |
 | `Ideal.IsIntegral.under_lt_under` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/GoingUp.lean`, line 238 | `cor:integral-chains`, `thm:lying-over` | Mathlib |  |
 | `Ideal.IsMaximal` | Mathlib | class | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 49 | `def:prime-ideal` | Mathlib |  |
 | `Ideal.IsMaximal.closure_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 228 | `prop:closed-maximal-ideals` | Mathlib |  |
@@ -4667,11 +4877,13 @@ group.
 | `Ideal.closure` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Ideal.lean`, line 33 | `prop:ring-ideals` | Mathlib |  |
 | `Ideal.closure_ne_top` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 222 | `prop:closed-maximal-ideals` | Mathlib |  |
 | `Ideal.comap_isPrime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maps.lean`, line 263 | `prop:prime-ideal-quotients` | Mathlib |  |
+| `Ideal.comap_map_eq_self_of_faithfullyFlat` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 114 | `prop:faithfully-flat-ideal-contraction` | Mathlib |  |
 | `Ideal.connectedComponentOfZero` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Ideal.lean`, line 55 | `prop:ring-ideals` | Mathlib |  |
 | `Ideal.dvd_iff_le` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean`, line 393 | `cor:dedekind-fractional-ideals` | Mathlib |  |
 | `Ideal.eq_top_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 215 | `prop:closed-maximal-ideals` | Mathlib |  |
 | `Ideal.exists_ideal_le_liesOver_of_le` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/GoingDown.lean`, line 49 | `thm:going-down` | Mathlib |  |
 | `Ideal.exists_ideal_over_prime_of_isIntegral` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/GoingUp.lean`, line 349 | `cor:integral-chains`, `thm:lying-over` | Mathlib |  |
+| `Ideal.exists_isPrime_liesOver_of_faithfullyFlat` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 145 | `thm:faithfully-flat-spectrum` | Mathlib |  |
 | `Ideal.exists_le_maximal` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 82 | `cor:maximal-ideals-exist` | Mathlib |  |
 | `Ideal.exists_le_prime_disjoint` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 212 | `thm:prime-disjoint-from-multiplicative-set` | Mathlib |  |
 | `Ideal.exists_ltSeries_of_hasGoingUp` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/HasGoingUp.lean`, line 66 | `cor:integral-chains` | Mathlib |  |
@@ -4681,6 +4893,10 @@ group.
 | `Ideal.exists_radical_pow_le_of_fg` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Ideal.lean`, line 58 | `prop:power-of-the-radical` | Mathlib |  |
 | `Ideal.finiteQuotientOfFreeOfNeBot` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean`, line 45 | `thm:integral-bases` | Mathlib |  |
 | `Ideal.finite_minimalPrimes_of_isNoetherianRing` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean`, line 27 | `thm:finitely-many-minimal-primes` | Mathlib |  |
+| `Ideal.height` | Mathlib | def | `Mathlib/RingTheory/Ideal/Height.lean`, line 38 | `def:height-of-a-prime-ideal` | Mathlib |  |
+| `Ideal.height_le_card_of_mem_minimalPrimes_span_finset` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean`, line 237 | `thm:krull-height-theorem` | Mathlib |  |
+| `Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean`, line 109 | `thm:krull-principal-ideal-theorem` | Mathlib |  |
+| `Ideal.height_le_spanRank_toENat_of_mem_minimalPrimes` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean`, line 186 | `thm:krull-height-theorem` | Mathlib |  |
 | `Ideal.homogeneous_span` | Mathlib | theorem | `Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean`, line 153 | `prop:homogeneous-ideals` | Mathlib |  |
 | `Ideal.iInf_pow_eq_bot_of_isDomain` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 462 | `thm:krull-intersection` | Mathlib |  |
 | `Ideal.iInf_pow_eq_bot_of_isLocalRing` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 430 | `thm:krull-intersection` | Mathlib |  |
@@ -4714,6 +4930,7 @@ group.
 | `Ideal.sInf_minimalPrimes` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 114 | `prop:minimal-primes` | Mathlib |  |
 | `Ideal.subset_union_prime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Operations.lean`, line 1055 | `prop:prime-avoidance` | Mathlib |  |
 | `Ideal.sum_ramification_inertia_eq_finrank` | Mathlib | theorem | `Mathlib/RingTheory/RamificationInertia/Basic.lean`, line 76 | `prop:prime-ideal-norms` | Mathlib |  |
+| `Ideal.sup_isMaximal_height_eq_ringKrullDim` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/Height.lean`, line 470 | `prop:ring-krull-dimension-supremum-heights` | Mathlib |  |
 | `Ideal.toCharacterSpace` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 84 | `thm:characters` | Mathlib |  |
 | `Ideal.toCharacterSpace_apply_eq_zero_of_mem` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 90 | `thm:characters` | Mathlib |  |
 | `Ideal.uniqueFactorizationMonoid` | Mathlib | instance | `Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean`, line 434 | `thm:dedekind-ideals` | Mathlib |  |
@@ -4904,6 +5121,7 @@ group.
 | `IntermediateField.restrictRestrictAlgEquivMapHom_injective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 656 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.restrictRestrictAlgEquivMapHom_surjective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 665 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.splits_of_mem_adjoin` | Mathlib | theorem | `Mathlib/FieldTheory/Normal/Basic.lean`, line 123 | `thm:normal-extensions` | Mathlib |  |
+| `IntervalIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 73 | `def:integral-between-two-points` | Mathlib |  |
 | `IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 452 | `thm:absolutely-continuous-functions-and-measures`, `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
 | `IntervalIntegrable.ae_hasDerivAt_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean`, line 67 | `thm:derivatives-of-indefinite-integrals` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_div` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 78 | `prop:bounded-denominators` | Mathlib |  |
@@ -4915,6 +5133,7 @@ group.
 | `IrreducibleSpace` | Mathlib | class | `Mathlib/Topology/Irreducible.lean`, line 170 | `def:irreducible-space` | Mathlib |  |
 | `IsAddFreimanHom` | Mathlib | structure | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 81 | `def:freiman-homomorphism` | Mathlib |  |
 | `IsAddFreimanIso` | Mathlib | structure | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 101 | `def:freiman-homomorphism` | Mathlib |  |
+| `IsAdicComplete` | Mathlib | class | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 57 | `def:adically-complete-module` | Mathlib |  |
 | `IsAdicComplete.henselianRing` | Mathlib | instance | `Mathlib/RingTheory/Henselian.lean`, line 153 | `prop:henselian-local-rings`, `thm:adically-complete-hensel` | Mathlib |  |
 | `IsAlgClosed` | Mathlib | class | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 62 | `def:algebraically-closed` | Mathlib |  |
 | `IsAlgClosed.algebraMap_bijective_of_isIntegral` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 235 | `prop:algebraically-closed` | Mathlib |  |
@@ -5301,6 +5520,14 @@ group.
 | `IsGenericPoint.mem_open_set_iff` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 81 | `prop:generic-points` | Mathlib |  |
 | `IsGreatest.csSup_eq` | Mathlib | theorem | `Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean`, line 70 | `prop:supremum-ordinals` | Mathlib |  |
 | `IsGreatest.norm_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 72 | `prop:functional-calculus-rules` | Mathlib |  |
+| `IsGroupLikeElem` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 40 | `def:group-like-element` | Mathlib |  |
+| `IsGroupLikeElem.antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 53 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.antipode_mul_cancel` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 29 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.map` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 55 | `prop:coalgebra-maps-preserve-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.mul` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 35 | `prop:group-like-submonoid` | Mathlib |  |
+| `IsGroupLikeElem.mul_antipode_cancel` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 33 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.ne_zero` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 51 | `def:group-like-element` | Mathlib |  |
+| `IsGroupLikeElem.one` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 30 | `prop:group-like-submonoid` | Mathlib |  |
 | `IsGδ` | Mathlib | def | `Mathlib/Topology/GDelta/Basic.lean`, line 65 | `def:gdelta` | Mathlib |  |
 | `IsGδ.baireSpace_of_dense` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 86 | `prop:baire-subspaces` | Mathlib |  |
 | `IsGδ.baireSpace_of_t2Space_locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/LocallyCompactRegular.lean`, line 66 | `thm:baire-locally-compact` | Mathlib |  |
@@ -5322,6 +5549,7 @@ group.
 | `IsGδ.setOfPred_irrational` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 42 | `prop:irrational-numbers-gdelta` | Mathlib |  |
 | `IsGδ.singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 50 | `prop:gdelta-t1` | Mathlib |  |
 | `IsGδ.union` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 130 | `prop:gdelta-operations` | Mathlib |  |
+| `IsHausdorff` | Mathlib | class | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 47 | `def:adically-complete-module` | Mathlib |  |
 | `IsHereditarilyLindelof` | Mathlib | def | `Mathlib/Topology/Compactness/Lindelof.lean`, line 701 | `def:lindelof` | Mathlib |  |
 | `IsHilbertSum.linearIsometryEquiv` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 297 | `prop:orthogonal-family` | Mathlib |  |
 | `IsHilbertSum.mkInternal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 287 | `prop:orthogonal-family` | Mathlib |  |
@@ -5426,6 +5654,7 @@ group.
 | `IsLocalization.AtPrime.isDiscreteValuationRing_of_dedekind_domain` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/Dvr.lean`, line 113 | `prop:valuation-rings-over-dedekind-domain` | Mathlib |  |
 | `IsLocalization.AtPrime.isLocalRing` | Mathlib | theorem | `Mathlib/RingTheory/Localization/AtPrime/Basic.lean`, line 69 | `thm:localisation-at-a-prime` | Mathlib |  |
 | `IsLocalization.AtPrime.orderIsoOfPrime` | Mathlib | def | `Mathlib/RingTheory/Localization/AtPrime/Basic.lean`, line 145 | `thm:localisation-at-a-prime` | Mathlib |  |
+| `IsLocalization.AtPrime.ringKrullDim_eq_height` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Height.lean`, line 373 | `def:height-of-a-prime-ideal` | Mathlib |  |
 | `IsLocalization.flat` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Localization.lean`, line 41 | `ex:non-flat-modules`, `prop:localisation-flat` | Mathlib |  |
 | `IsLocalization.injective` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Defs.lean`, line 939 | `thm:localisation-universal-property` | Mathlib |  |
 | `IsLocalization.integralClosure` | Mathlib | lemma | `Mathlib/RingTheory/Localization/Integral.lean`, line 457 | `prop:integral-quotients-fractions` | Mathlib |  |
@@ -5632,6 +5861,7 @@ group.
 | `IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 79 | `thm:picard-flow-lipschitz` | Mathlib |  |
 | `IsPicardLindelof.of_contDiffAt_one` | Mathlib | lemma | `Mathlib/Analysis/ODE/PicardLindelof.lean`, line 676 | `cor:picard-cont-diff` | Mathlib |  |
 | `IsPoly` | Mathlib | inductive | `Mathlib/NumberTheory/Dioph.lean`, line 80 | `def:diophantine-set` | Mathlib |  |
+| `IsPrecomplete` | Mathlib | class | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 51 | `def:adically-complete-module` | Mathlib |  |
 | `IsPreconnected` | Mathlib | def | `Mathlib/Topology/Connected/Basic.lean`, line 50 | `def:connected-space` | Mathlib |  |
 | `IsPreconnected.closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 282 | `prop:connected-closure` | Mathlib |  |
 | `IsPreconnected.iUnion_of_chain` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 228 | `prop:connected-unions` | Mathlib |  |
@@ -5946,6 +6176,26 @@ group.
 | `JoinedIn.symm` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 229 | `prop:paths` | Mathlib |  |
 | `JoinedIn.trans` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 237 | `prop:paths` | Mathlib |  |
 | `JordanHolderLattice.Iso.linearEquiv` | Mathlib | def | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 550 | `thm:jordan-holder-groups` | Mathlib |  |
+| `KaehlerDifferential` | Mathlib | def | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 149 | `def:kaehler-differentials` | Mathlib |  |
+| `KaehlerDifferential.D` | Mathlib | def | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 227 | `def:kaehler-differentials` | Mathlib |  |
+| `KaehlerDifferential.D_apply` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 247 | `def:kaehler-differentials` | Mathlib |  |
+| `KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 865 | `thm:kaehler-differentials-conormal-sequence` | Mathlib |  |
+| `KaehlerDifferential.exact_mapBaseChange_map` | Mathlib | lemma | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 782 | `thm:kaehler-differentials-transitivity` | Mathlib |  |
+| `KaehlerDifferential.ideal` | Mathlib | abbrev | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 63 | `def:kaehler-differentials` | Mathlib |  |
+| `KaehlerDifferential.kerCotangentToTensor_toCotangent` | Mathlib | lemma | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 814 | `thm:kaehler-differentials-conormal-sequence` | Mathlib |  |
+| `KaehlerDifferential.kerTotal` | Mathlib | def | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 505 | `prop:kaehler-differentials-presentation` | Mathlib |  |
+| `KaehlerDifferential.kerTotal_eq` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 566 | `prop:kaehler-differentials-presentation` | Mathlib |  |
+| `KaehlerDifferential.linearMapEquivDerivation` | Mathlib | def | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 356 | `thm:kaehler-differentials-universal-property` | Mathlib |  |
+| `KaehlerDifferential.mapBaseChange_surjective` | Mathlib | lemma | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 870 | `thm:kaehler-differentials-conormal-sequence` | Mathlib |  |
+| `KaehlerDifferential.mapBaseChange_tmul` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 750 | `thm:kaehler-differentials-conormal-sequence`, `thm:kaehler-differentials-transitivity` | Mathlib |  |
+| `KaehlerDifferential.map_D` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 695 | `thm:kaehler-differentials-conormal-sequence`, `thm:kaehler-differentials-transitivity` | Mathlib |  |
+| `KaehlerDifferential.map_surjective` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 740 | `thm:kaehler-differentials-transitivity` | Mathlib |  |
+| `KaehlerDifferential.quotKerTotalEquiv` | Mathlib | def | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 582 | `prop:kaehler-differentials-presentation` | Mathlib |  |
+| `KaehlerDifferential.span_range_derivation` | Mathlib | theorem | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 252 | `thm:kaehler-differentials-universal-property` | Mathlib |  |
+| `KaehlerDifferential.subsingleton_of_surjective` | Mathlib | lemma | `Mathlib/RingTheory/Kaehler/Basic.lean`, line 276 | `prop:kaehler-differentials-surjective-base` | Mathlib |  |
+| `KaehlerDifferential.tensorKaehlerEquiv` | Mathlib | def | `Mathlib/RingTheory/Kaehler/TensorProduct.lean`, line 238 | `prop:kaehler-differentials-base-change` | Mathlib |  |
+| `KaehlerDifferential.tensorKaehlerEquivBase` | Mathlib | def | `Mathlib/RingTheory/Kaehler/TensorProduct.lean`, line 182 | `prop:kaehler-differentials-base-change` | Mathlib |  |
+| `KaehlerDifferential.tensorKaehlerEquiv_tmul_D` | Mathlib | lemma | `Mathlib/RingTheory/Kaehler/TensorProduct.lean`, line 269 | `prop:kaehler-differentials-base-change` | Mathlib |  |
 | `KuratowskiEmbedding.embeddingOfSubset` | Mathlib | def | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 39 | `thm:kuratowski-embedding` | Mathlib |  |
 | `KuratowskiEmbedding.embeddingOfSubset_isometry` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 59 | `thm:kuratowski-embedding` | Mathlib |  |
 | `KuratowskiEmbedding.exists_isometric_embedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 84 | `thm:kuratowski-embedding` | Mathlib |  |
@@ -6274,6 +6524,7 @@ group.
 | `LinearMap.adjoint` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 549 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.adjoint_toContinuousLinearMap` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 565 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.aeval_self_charpoly` | Mathlib | theorem | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 86 | `thm:cayley-hamilton` | Mathlib |  |
+| `LinearMap.antipode_mul_id` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 96 | `def:hopf-algebra` | Mathlib |  |
 | `LinearMap.baseChange` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 654 | `def:extension-of-scalars` | Mathlib |  |
 | `LinearMap.card_support_singularValues` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 174 | `prop:singular-values` | Mathlib |  |
 | `LinearMap.charpoly` | Mathlib | def | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 42 | `def:characteristic-polynomial-endomorphism` | Mathlib |  |
@@ -6284,6 +6535,12 @@ group.
 | `LinearMap.continuous_of_isClosed_graph` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 544 | `thm:closed-graph` | Mathlib |  |
 | `LinearMap.continuous_of_locally_bounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean`, line 125 | `prop:bounded-continuity` | Mathlib |  |
 | `LinearMap.continuous_of_seq_closed_graph` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 558 | `thm:closed-graph` | Mathlib |  |
+| `LinearMap.convAlgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 195 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convMul` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 53 | `def:coalgebra-convolution` | Mathlib |  |
+| `LinearMap.convMul_def` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 56 | `def:coalgebra-convolution` | Mathlib |  |
+| `LinearMap.convOne_def` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 164 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convRing` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 220 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convSemiring` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 190 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
 | `LinearMap.det` | Mathlib | def | `Mathlib/LinearAlgebra/Determinant.lean`, line 164 | `def:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.det_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/Determinant.lean`, line 240 | `prop:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.det_conj` | Mathlib | theorem | `Mathlib/LinearAlgebra/Determinant.lean`, line 300 | `prop:determinant-endomorphism` | Mathlib |  |
@@ -6302,6 +6559,7 @@ group.
 | `LinearMap.hasBasis_weakBilin` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 221 | `prop:weak-topology` | Mathlib |  |
 | `LinearMap.hasEigenvalue_adjoint_comp_self_sq_singularValues` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 137 | `prop:singular-values` | Mathlib |  |
 | `LinearMap.hasEigenvalue_zero_tfae` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Zero.lean`, line 90 | `prop:nilpotent-endomorphisms` | Mathlib |  |
+| `LinearMap.id_mul_antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 99 | `def:hopf-algebra` | Mathlib |  |
 | `LinearMap.index` | Mathlib | def | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 38 | `def:fredholm-operator` | Mathlib |  |
 | `LinearMap.index_comp` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 112 | `thm:index-product` | Mathlib |  |
 | `LinearMap.index_of_bijective` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 78 | `prop:invertible-fredholm` | Mathlib |  |
@@ -6973,6 +7231,11 @@ group.
 | `MeasurableSpace.separating_of_generateFrom` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 292 | `prop:countably-generated` | Mathlib |  |
 | `Measure.eq_prod_of_integral_mul_boundedContinuousFunction` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean`, line 265 | `thm:measures-determined-by-continuous-functions` | Mathlib |  |
 | `Measure.ext_of_integral_mul_boundedContinuousFunction` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean`, line 251 | `thm:measures-determined-by-continuous-functions` | Mathlib |  |
+| `MeasureTheory.AECover` | Mathlib | structure | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 97 | `def:exhausting-sequence-of-measurable-sets` | Mathlib |  |
+| `MeasureTheory.AECover.comp_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 341 | `thm:integrals-over-exhausting-sequences` | Mathlib |  |
+| `MeasureTheory.AECover.integrable_of_integral_norm_bounded` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 454 | `thm:integrals-over-exhausting-sequences` | Mathlib |  |
+| `MeasureTheory.AECover.integral_tendsto_of_countably_generated` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 495 | `thm:integrals-over-exhausting-sequences` | Mathlib |  |
+| `MeasureTheory.AECover.lintegral_tendsto_of_countably_generated` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 389 | `thm:integrals-over-exhausting-sequences` | Mathlib |  |
 | `MeasureTheory.AEEqFun` | Mathlib | def | `Mathlib/MeasureTheory/Function/AEEqFun.lean`, line 103 | `def:space-of-measurable-functions` | Mathlib |  |
 | `MeasureTheory.AEFinStronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 83 | `def:strongly-measurable` | Mathlib |  |
 | `MeasureTheory.AEStronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 68 | `def:strongly-measurable`, `def:strongly-measurable-map` | Mathlib |  |
@@ -7085,12 +7348,14 @@ group.
 | `MeasureTheory.LevyProkhorov.probabilityMeasureHomeomorph` | Mathlib | def | `Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean`, line 676 | `thm:levy-prokhorov` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 244 | `def:locally-integrable-function` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrable.add` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 416 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
+| `MeasureTheory.LocallyIntegrable.integrable_of_isBigO_cocompact` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Asymptotics.lean`, line 108 | `thm:comparison-with-integrable-functions` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrable.integrable_smul_left_of_hasCompactSupport` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 456 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrable.mono` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 270 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrable.smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 431 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrableOn` | Mathlib | def | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 50 | `def:bochner-lp`, `def:locally-integrable-function` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrableOn.exists_nat_integrableOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 157 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.LocallyIntegrableOn.integrableOn_isCompact` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 122 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
+| `MeasureTheory.LocallyIntegrableOn.integrableOn_of_isBigO_atTop` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Asymptotics.lean`, line 139 | `thm:comparison-with-integrable-functions` | Mathlib |  |
 | `MeasureTheory.Lp` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 89 | `def:bochner-lp`, `def:lebesgue-space`, `thm:lp-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.SecondCountableTopology` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/SeparableMeasure.lean`, line 426 | `prop:separability-classical`, `prop:separability-lebesgue-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreserving_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean`, line 54 | `prop:bochner-mollification`, `thm:continuity-of-composition-lebesgue` | Mathlib |  |
@@ -7635,25 +7900,51 @@ group.
 | `MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/RegularityCompacts.lean`, line 202 | `thm:tightness-polish` | Mathlib |  |
 | `MeasureTheory.instInnerRegularCompactLTTopOfIsCompletelyPseudoMetrizableSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/RegularityCompacts.lean`, line 187 | `thm:tightness-polish` | Mathlib |  |
 | `MeasureTheory.instMetrizableSpaceProbabilityMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean`, line 695 | `thm:levy-prokhorov` | Mathlib |  |
+| `MeasureTheory.integrableOn_Iic_of_intervalIntegral_norm_bounded` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 561 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integrableOn_Ioc_of_intervalIntegral_norm_bounded` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 608 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integrableOn_Ioi_comp_rpow_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1272 | `cor:substitution-by-powers-and-exponentials` | Mathlib |  |
+| `MeasureTheory.integrableOn_Ioi_deriv_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 861 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integrableOn_Ioi_of_intervalIntegral_norm_bounded` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 584 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1202 | `thm:change-of-variables` | Mathlib |  |
 | `MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 391 | `thm:monotone-substitution` | Mathlib |  |
 | `MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 233 | `thm:monotone-substitution` | Mathlib |  |
+| `MeasureTheory.integrable_comp_exp` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1213 | `cor:substitution-by-powers-and-exponentials` | Mathlib |  |
 | `MeasureTheory.integrable_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 221 | `def:conditional-expectation-random-variable` | Mathlib |  |
 | `MeasureTheory.integrable_iff_integrableAtFilter_cocompact` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 498 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.integrable_map_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 385 | `prop:integrable-for-derived-measures` | Mathlib |  |
 | `MeasureTheory.integrable_norm_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 638 | `thm:bochner-integrability` | Mathlib |  |
+| `MeasureTheory.integrable_of_intervalIntegral_norm_bounded` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 541 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integrable_posConvolution` | Mathlib | theorem | `Mathlib/Analysis/Convolution.lean`, line 1022 | `thm:laplace-convolution` | Mathlib |  |
 | `MeasureTheory.integrable_prod_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 230 | `thm:bochner-fubini`, `thm:fubini` | Mathlib |  |
 | `MeasureTheory.integrable_rnDeriv_smul_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean`, line 580 | `prop:rules-for-radon-nikodym-derivatives` | Mathlib |  |
 | `MeasureTheory.integrable_sum_measure_iff` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/SumMeasure.lean`, line 82 | `prop:integrable-for-derived-measures` | Mathlib |  |
 | `MeasureTheory.integrable_withDensity_iff_integrable_smul'` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 830 | `thm:integration-with-density` | Mathlib |  |
 | `MeasureTheory.integral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 157 | `def:bochner-integral`, `def:integrable-function` | Mathlib |  |
+| `MeasureTheory.integral2_divergence_prod_of_hasFDerivAt_off_countable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 504 | `cor:green-theorem-for-rectangles` | Mathlib |  |
+| `MeasureTheory.integral_Iic_mul_deriv_eq_deriv_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1468 | `thm:integration-by-parts-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_Iic_of_hasDerivAt_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1012 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_Ioi_mul_deriv_eq_deriv_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1437 | `thm:integration-by-parts-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_Ioi_of_hasDerivAt_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 902 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_Ioi_of_hasDerivAt_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 816 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integral_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 238 | `prop:rules-for-integrable-functions`, `thm:bochner-integrability` | Mathlib |  |
 | `MeasureTheory.integral_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 199 | `thm:inclusion-exclusion-integral` | Mathlib |  |
+| `MeasureTheory.integral_bilinear_hasDerivAt_right_eq_neg_left_of_integrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1355 | `thm:integration-by-parts-for-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_bilinear_hasDerivAt_right_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1342 | `thm:integration-by-parts-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integral_charFun_Icc` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/IntegralCharFun.lean`, line 48 | `prop:tail-bound-characteristic-functions` | Mathlib |  |
+| `MeasureTheory.integral_comp_exp` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1206 | `cor:substitution-by-powers-and-exponentials` | Mathlib |  |
+| `MeasureTheory.integral_comp_mul_deriv_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1149 | `thm:substitution-in-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_comp_mul_left_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1239 | `cor:substitution-by-powers-and-exponentials` | Mathlib |  |
+| `MeasureTheory.integral_comp_rpow_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1159 | `cor:substitution-by-powers-and-exponentials` | Mathlib |  |
 | `MeasureTheory.integral_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 235 | `prop:rules-for-conditional-expectations` | Mathlib |  |
+| `MeasureTheory.integral_deriv_smul_comp_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1124 | `thm:substitution-in-improper-integrals` | Mathlib |  |
+| `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 267 | `thm:divergence-theorem-on-boxes` | Mathlib |  |
+| `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 297 | `thm:divergence-theorem-on-boxes` | Mathlib |  |
+| `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable_of_equiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 314 | `thm:divergence-theorem-on-boxes` | Mathlib |  |
+| `MeasureTheory.integral_divergence_prod_Icc_of_hasFDerivAt_off_countable_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 428 | `cor:green-theorem-for-rectangles` | Mathlib |  |
 | `MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 486 | `def:integrable-function` | Mathlib |  |
+| `MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean`, line 374 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
 | `MeasureTheory.integral_eq_setToFun` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 191 | `ex:operators-from-set-functions` | Mathlib |  |
+| `MeasureTheory.integral_eq_zero_of_hasDerivAt_of_integrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1099 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integral_fintype_prod_eq_prod` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Pi.lean`, line 109 | `cor:integrals-of-products-of-functions` | Mathlib |  |
 | `MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1216 | `thm:change-of-variables` | Mathlib |  |
 | `MeasureTheory.integral_image_eq_integral_deriv_smul_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 410 | `thm:monotone-substitution` | Mathlib |  |
@@ -7665,6 +7956,7 @@ group.
 | `MeasureTheory.integral_mono_ae` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 673 | `prop:rules-for-integrable-functions` | Mathlib |  |
 | `MeasureTheory.integral_monotoneOn_of_integrand_ae` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 691 | `prop:integrals-order` | Mathlib |  |
 | `MeasureTheory.integral_norm_condExp_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean`, line 204 | `thm:existence-of-conditional-expectations` | Mathlib |  |
+| `MeasureTheory.integral_of_hasDerivAt_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 1088 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.integral_posConvolution` | Mathlib | theorem | `Mathlib/Analysis/Convolution.lean`, line 1032 | `thm:laplace-convolution` | Mathlib |  |
 | `MeasureTheory.integral_prod` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 443 | `thm:bochner-fubini`, `thm:fubini` | Mathlib |  |
 | `MeasureTheory.integral_prod_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 538 | `prop:rules-for-product-measures` | Mathlib |  |
@@ -7675,6 +7967,9 @@ group.
 | `MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1228 | `cor:change-of-variables-for-diffeomorphisms` | Mathlib |  |
 | `MeasureTheory.integral_tendsto_of_tendsto_of_monotone` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 812 | `prop:monotone-sequences-of-integrable-functions` | Mathlib |  |
 | `MeasureTheory.integral_tsum_of_summable_integral_norm` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 112 | `cor:integration-of-series` | Mathlib |  |
+| `MeasureTheory.intervalIntegral_tendsto_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 639 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
+| `MeasureTheory.intervalIntegral_tendsto_integral_Iic` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 648 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
+| `MeasureTheory.intervalIntegral_tendsto_integral_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 688 | `prop:absolutely-convergent-improper-integrals` | Mathlib |  |
 | `MeasureTheory.isAddHaarMeasure_hausdorffMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Hausdorff.lean`, line 978 | `thm:hausdorff-lebesgue-measure` | Mathlib |  |
 | `MeasureTheory.isClopenable_iff_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 903 | `cor:clopenable-borel` | Mathlib |  |
 | `MeasureTheory.isClosed_aestronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean`, line 311 | `thm:conditional-expectation-projection` | Mathlib |  |
@@ -7864,6 +8159,7 @@ group.
 | `MeasureTheory.tendsto_setIntegral_of_antitone` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 294 | `cor:integration-of-series` | Mathlib |  |
 | `MeasureTheory.tendsto_setIntegral_of_monotone` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 287 | `cor:integration-of-series` | Mathlib |  |
 | `MeasureTheory.tendsto_setToFun_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/SetToL1/DominatedConvergence.lean`, line 108 | `prop:rules-for-operators-from-set-functions` | Mathlib |  |
+| `MeasureTheory.tendsto_zero_of_hasDerivAt_of_integrableOn_Ioi` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 786 | `thm:fundamental-theorem-for-improper-integrals` | Mathlib |  |
 | `MeasureTheory.toReal_rnDeriv_map` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean`, line 50 | `prop:densities-of-image-measures` | Mathlib |  |
 | `MeasureTheory.toReal_rnDeriv_trim` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean`, line 132 | `prop:densities-of-image-measures` | Mathlib |  |
 | `MeasureTheory.tvDist` | Mathlib | def | `Mathlib/MeasureTheory/Measure/TotalVariation/Defs.lean`, line 64 | `prop:total-variation-distance` | Mathlib |  |
@@ -8229,6 +8525,17 @@ group.
 | `Module.End.maxGenEigenspace_eq_genEigenspace_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 618 | `prop:generalised-eigenspaces` | Mathlib |  |
 | `Module.End.mem_maxGenEigenspace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 567 | `def:generalised-eigenspace` | Mathlib |  |
 | `Module.End.trace_eq_sum_roots_charpoly_of_splits` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 58 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
+| `Module.FaithfullyFlat` | Mathlib | class | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 63 | `def:faithfully-flat-module`, `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.iff_exact_iff_lTensor_exact` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 442 | `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.iff_flat_and_lTensor_faithful` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 158 | `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.iff_flat_and_proper_ideal` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 73 | `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.iff_zero_iff_lTensor_zero` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 520 | `def:faithfully-flat-module` | Mathlib |  |
+| `Module.FaithfullyFlat.lTensor_exact_iff_exact` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 374 | `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.lTensor_nontrivial` | Mathlib | instance | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 114 | `thm:faithfully-flat-criteria` | Mathlib |  |
+| `Module.FaithfullyFlat.of_comap_surjective` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 49 | `thm:faithfully-flat-spectrum` | Mathlib |  |
+| `Module.FaithfullyFlat.of_flat_of_isLocalHom` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 61 | `cor:flat-local-hom-faithfully-flat`, `cor:noetherian-local-completion-faithfully-flat` | Mathlib |  |
+| `Module.FaithfullyFlat.tensorProduct_mk_injective` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 92 | `prop:faithfully-flat-module-map-injective` | Mathlib |  |
+| `Module.FaithfullyFlat.zero_iff_lTensor_zero` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean`, line 471 | `def:faithfully-flat-module` | Mathlib |  |
 | `Module.Finite.exists_comp_eq_id_of_projective` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Projective.lean`, line 30 | `prop:projective-modules-are-direct-summands` | Mathlib |  |
 | `Module.Finite.left` | Mathlib | theorem | `Mathlib/FieldTheory/Tower.lean`, line 46 | `thm:tower-law` | Mathlib |  |
 | `Module.Finite.right` | Mathlib | theorem | `Mathlib/FieldTheory/Tower.lean`, line 54 | `thm:tower-law` | Mathlib |  |
@@ -8237,6 +8544,7 @@ group.
 | `Module.Flat` | Mathlib | class | `Mathlib/RingTheory/Flat/Basic.lean`, line 114 | `def:flat-module` | Mathlib |  |
 | `Module.Flat.baseChange` | Mathlib | instance | `Mathlib/RingTheory/Flat/Stability.lean`, line 96 | `prop:extension-of-scalars` | Mathlib |  |
 | `Module.Flat.directSum_iff` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 208 | `prop:flat-modules` | Mathlib |  |
+| `Module.Flat.iff_forall_isTrivialRelation` | Mathlib | theorem | `Mathlib/RingTheory/Flat/EquationalCriterion.lean`, line 168 | `thm:equational-criterion-for-flatness` | Mathlib |  |
 | `Module.Flat.iff_rTensor_exact` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 401 | `prop:flat-modules` | Mathlib |  |
 | `Module.Flat.iff_rTensor_preserves_injective_linearMap` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 308 | `def:flat-module` | Mathlib |  |
 | `Module.Flat.isSMulRegular_of_isRegular` | Mathlib | lemma | `Mathlib/RingTheory/Flat/TorsionFree.lean`, line 54 | `prop:flat-modules` | Mathlib |  |
@@ -8244,6 +8552,7 @@ group.
 | `Module.Flat.of_free` | Mathlib | instance | `Mathlib/RingTheory/Flat/Basic.lean`, line 232 | `prop:flat-modules` | Mathlib |  |
 | `Module.Flat.of_retract` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 173 | `prop:flat-modules` | Mathlib |  |
 | `Module.Flat.tensorProduct_mapIncl_injective_of_right` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 555 | `cor:tensor-product-vector-spaces` | Mathlib |  |
+| `Module.IsTrivialRelation` | Mathlib | abbrev | `Mathlib/RingTheory/Flat/EquationalCriterion.lean`, line 74 | `thm:equational-criterion-for-flatness` | Mathlib |  |
 | `Module.Projective` | Mathlib | class | `Mathlib/Algebra/Module/Projective.lean`, line 66 | `def:projective-module` | Mathlib |  |
 | `Module.Projective.directSum_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Projective.lean`, line 279 | `prop:projective-modules-are-direct-summands` | Mathlib |  |
 | `Module.Projective.iff_split` | Mathlib | theorem | `Mathlib/Algebra/Module/Projective.lean`, line 234 | `prop:projective-modules-are-direct-summands` | Mathlib |  |
@@ -8276,8 +8585,19 @@ group.
 | `Monoid.minOrder_le_natCard` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 67 | `prop:minimal-order` | Mathlib |  |
 | `MonoidAlgebra` | Mathlib | structure | `Mathlib/Algebra/MonoidAlgebra/Defs.lean`, line 76 | `def:group-ring` | Mathlib |  |
 | `MonoidAlgebra.Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/RepresentationTheory/Maschke.lean`, line 163 | `thm:maschke` | Mathlib |  |
+| `MonoidAlgebra.antipode_single` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean`, line 47 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
 | `MonoidAlgebra.basis` | Mathlib | def | `Mathlib/Algebra/MonoidAlgebra/Module.lean`, line 189 | `def:group-ring` | Mathlib |  |
 | `MonoidAlgebra.coeff_mul_mul_of_uniqueMul` | Mathlib | theorem | `Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean`, line 73 | `thm:left-orderable-group-rings` | Mathlib |  |
+| `MonoidAlgebra.comul_single` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean`, line 59 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.counit_single` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean`, line 48 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 60 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.instHopfAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean`, line 52 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
+| `MonoidAlgebra.isGroupLikeElem_iff_mem_range_of` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 253 | `cor:group-like-monoid-algebra` | Mathlib |  |
+| `MonoidAlgebra.isGroupLikeElem_iff_mem_range_single_one` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 237 | `cor:group-like-monoid-algebra` | Mathlib |  |
+| `MonoidAlgebra.liftGroupLikeBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 159 | `prop:group-like-comparison-map` | Mathlib |  |
+| `MonoidAlgebra.mapDomainBialgHomEquiv` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 324 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
+| `MonoidAlgebra.mapDomainBialgHom_single` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 99 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
+| `MonoidAlgebra.mapDomainOfBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 279 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
 | `MonoidAlgebra.single_mul_single` | Mathlib | lemma | `Mathlib/Algebra/MonoidAlgebra/Defs.lean`, line 545 | `def:group-ring` | Mathlib |  |
 | `MonoidHom.domRestrict_surjective` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 107 | `prop:finite-abelian-characters` | Mathlib |  |
 | `MonoidHom.isOpenMap_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 114 | `thm:open-mapping-locally-compact` | Mathlib |  |
@@ -9837,11 +10157,13 @@ group.
 | `PrimeSpectrum.comap_basicOpen` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 610 | `prop:maps-of-spectra` | Mathlib |  |
 | `PrimeSpectrum.comap_comp` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/RingHom.lean`, line 57 | `prop:maps-of-spectra` | Mathlib |  |
 | `PrimeSpectrum.comap_id` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/RingHom.lean`, line 53 | `prop:maps-of-spectra` | Mathlib |  |
+| `PrimeSpectrum.comap_surjective_of_faithfullyFlat` | Mathlib | lemma | `Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean`, line 153 | `thm:faithfully-flat-spectrum` | Mathlib |  |
 | `PrimeSpectrum.compactSpace` | Mathlib | instance | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 289 | `thm:compactness-of-principal-open-sets` | Mathlib |  |
 | `PrimeSpectrum.continuous_comap` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 329 | `prop:maps-of-spectra` | Mathlib |  |
 | `PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 937 | `cor:dense-image-of-spectra` | Mathlib |  |
 | `PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 1079 | `thm:clopen-sets-and-idempotents` | Mathlib |  |
 | `PrimeSpectrum.exists_primeSpectrum_prod_le` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 438 | `thm:finitely-many-minimal-primes` | Mathlib |  |
+| `PrimeSpectrum.height_eq_orderHeight` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/Height.lean`, line 46 | `def:height-of-a-prime-ideal` | Mathlib |  |
 | `PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 273 | `thm:irreducible-closed-sets-of-the-spectrum` | Mathlib |  |
 | `PrimeSpectrum.isClopen_iff` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 1387 | `thm:clopen-sets-and-idempotents` | Mathlib |  |
 | `PrimeSpectrum.isClosedEmbedding_comap_of_surjective` | Mathlib | lemma | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 435 | `thm:spectra-of-quotients-and-rings-of-fractions` | Mathlib |  |
@@ -10248,6 +10570,7 @@ group.
 | `RatFunc.adicValuation_not_isEquiv_infty_valuation` | Mathlib | lemma | `Mathlib/NumberTheory/RatFunc/Ostrowski.lean`, line 235 | `cor:valuations-of-rational-numbers-and-functions`, `thm:absolute-values-rational-functions` | Mathlib |  |
 | `RatFunc.inftyValuation` | Mathlib | def | `Mathlib/FieldTheory/RatFunc/Valuation.lean`, line 85 | `cor:valuations-of-rational-numbers-and-functions`, `thm:absolute-values-rational-functions` | Mathlib |  |
 | `RatFunc.valuation_isEquiv_infty_or_adic` | Mathlib | theorem | `Mathlib/NumberTheory/RatFunc/Ostrowski.lean`, line 261 | `cor:valuations-of-rational-numbers-and-functions`, `thm:absolute-values-rational-functions` | Mathlib |  |
+| `Real.ContinuousOn.circleAverage` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 202 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.Gamma` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 402 | `def:gamma-integral` | Mathlib |  |
 | `Real.GammaIntegral_convergent` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 66 | `prop:gamma-integral-converges` | Mathlib |  |
 | `Real.GammaSeq_tendsto_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 499 | `thm:gamma-limit` | Mathlib |  |
@@ -10267,6 +10590,15 @@ group.
 | `Real.arith_mean_le_rpow_mean` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 83 | `thm:power-means` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.bijOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 632 | `lem:cosine-addition` | Mathlib |  |
+| `Real.circleAverage` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 55 | `def:circle-mean` | Mathlib |  |
+| `Real.circleAverage_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 350 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 245 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_eq_circleAverage_zero_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 162 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_eq_circleIntegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 97 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_eq_integral_add` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 118 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_mono` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 272 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 337 | `prop:rules-for-circle-means` | Mathlib |  |
+| `Real.circleAverage_zero_one_congr_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 174 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
 | `Real.continuous_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 221 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.convexOn_log_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 111 | `thm:bohr-mollerup` | Mathlib |  |
@@ -10320,6 +10652,7 @@ group.
 | `Real.map_linearMap_volume_pi_eq_smul_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 428 | `thm:linear-images-of-lebesgue-measure` | Mathlib |  |
 | `Real.mul_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 476 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.nonempty_algEquiv_or` | Mathlib | theorem | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 62 | `thm:frobenius` | Mathlib |  |
+| `Real.norm_circleAverage_le_circleAverage_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 291 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
 | `Real.not_summable_one_div_natCast` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 355 | `thm:harmonic-series` | Mathlib |  |
 | `Real.pi_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 158 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -10477,7 +10810,8 @@ group.
 | `Ring.jacobson_eq_sInf_isMaximal` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 132 | `def:jacobson-radical` | Mathlib |  |
 | `Ring.jacobson_quotient_jacobson` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 176 | `def:j-semisimple` | Mathlib |  |
 | `Ring.jacobson_quotient_of_le` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 162 | `def:j-semisimple` | Mathlib |  |
-| `Ring.krullDimLE_zero_iff` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 104 | `thm:commutative-artinian-rings` | Mathlib |  |
+| `Ring.krullDimLE_iff` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 38 | `prop:ring-krull-dimension-at-most-zero` | Mathlib |  |
+| `Ring.krullDimLE_zero_iff` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 104 | `prop:ring-krull-dimension-at-most-zero`, `thm:commutative-artinian-rings` | Mathlib |  |
 | `RingCon` | Mathlib | structure | `Mathlib/RingTheory/Congruence/Defs.lean`, line 37 | `def:semiring-congruence` | Mathlib |  |
 | `RingCon.Quotient` | Mathlib | def | `Mathlib/RingTheory/Congruence/Defs.lean`, line 190 | `def:semiring-congruence` | Mathlib |  |
 | `RingEquiv.lpBCF` | Mathlib | def | `Mathlib/Analysis/Normed/Lp/LpEquiv.lean`, line 163 | `ex:bounded-families-algebra` | Mathlib |  |
@@ -11414,6 +11748,7 @@ group.
 | `Submodule.FG.eq_bot_of_le_jacobson_smul` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 205 | `thm:nakayama` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection` | Mathlib | class | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 50 | `def:orthogonal-projection` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection.ofCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 55 | `def:orthogonal-projection` | Mathlib |  |
+| `Submodule.IsCoideal` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 38 | `def:coalgebra-coideal` | Mathlib |  |
 | `Submodule.IsFullLattice` | Mathlib | class | `Mathlib/Algebra/Module/Lattice/Full.lean`, line 39 | `def:discriminant-number-field` | Mathlib |  |
 | `Submodule.IsFullLattice.span_range_basis` | Mathlib | instance | `Mathlib/Algebra/Module/Lattice/Full.lean`, line 91 | `def:discriminant-number-field` | Mathlib |  |
 | `Submodule.IsLasker.exists_isMinimalPrimaryDecomposition` | Mathlib | lemma | `Mathlib/RingTheory/Lasker.lean`, line 109 | `thm:lasker-noether` | Mathlib |  |
@@ -11454,6 +11789,7 @@ group.
 | `Submodule.isAssociatedPrime_iff` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 76 | `thm:primary-decomposition-first-uniqueness` | Mathlib |  |
 | `Submodule.isClosed_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 569 | `thm:finite-dimensional-norms` | Mathlib |  |
 | `Submodule.isClosed_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 128 | `prop:orthogonality`, `prop:rkhs-closed-subspace` | Mathlib |  |
+| `Submodule.isCoideal_iff_comul_mem` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 44 | `def:coalgebra-coideal` | Mathlib |  |
 | `Submodule.isCompl_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 98 | `prop:orthogonal-complement` | Mathlib |  |
 | `Submodule.isIdempotentElem_starProjection` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 309 | `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.isLasker` | Mathlib | lemma | `Mathlib/RingTheory/Lasker.lean`, line 274 | `thm:lasker-noether` | Mathlib |  |
@@ -11573,8 +11909,12 @@ group.
 | `Sylow.unique_of_normal` | Mathlib | def | `Mathlib/GroupTheory/Sylow.lean`, line 866 | `thm:sylow-conjugacy` | Mathlib |  |
 | `SymmetricAlgebra` | Mathlib | abbrev | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 50 | `def:symmetric-algebra` | Mathlib |  |
 | `SymmetricAlgebra.algHom_ext` | Mathlib | theorem | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 120 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
+| `SymmetricAlgebra.comul_ι` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 39 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
+| `SymmetricAlgebra.counit_ι` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 44 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
 | `SymmetricAlgebra.equivMvPolynomial` | Mathlib | def | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean`, line 50 | `thm:symmetric-algebra-of-free-module` | Mathlib |  |
 | `SymmetricAlgebra.equivMvPolynomial_ι_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean`, line 59 | `thm:symmetric-algebra-of-free-module` | Mathlib |  |
+| `SymmetricAlgebra.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 27 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
+| `SymmetricAlgebra.instIsCocomm` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 48 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
 | `SymmetricAlgebra.lift` | Mathlib | def | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 99 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
 | `SymmetricAlgebra.lift_ι_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 113 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
 | `SymmetricPower` | Mathlib | def | `Mathlib/LinearAlgebra/TensorPower/Symmetric.lean`, line 56 | `def:symmetric-algebra` | Mathlib |  |
@@ -11692,16 +12032,19 @@ group.
 | `TensorProduct.AlgebraTensorModule.distribBaseChange_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 458 | `prop:extension-of-scalars` | Mathlib |  |
 | `TensorProduct.adjoint_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 726 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.adjoint_mapL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 708 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.antipode_def` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/TensorProduct.lean`, line 56 | `prop:tensor-product-hopf-algebra` | Mathlib |  |
 | `TensorProduct.assoc` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Associator.lean`, line 144 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.assocIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 456 | `prop:tensor-canonical-unitaries` | Mathlib |  |
 | `TensorProduct.assoc_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Associator.lean`, line 154 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.comm` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 264 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.commIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 355 | `prop:tensor-canonical-unitaries` | Mathlib |  |
 | `TensorProduct.comm_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 269 | `prop:tensor-product-isomorphisms` | Mathlib |  |
+| `TensorProduct.comul_tmul` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 65 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.congr` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Map.lean`, line 263 | `prop:tensor-product-of-maps` | Mathlib |  |
 | `TensorProduct.congrIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 277 | `prop:tensor-operator-classes` | Mathlib |  |
 | `TensorProduct.congrL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 741 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.continuous_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 216 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.counit_tmul` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 70 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.directSumLeft` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 71 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumLeft_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 120 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumRight` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 77 | `prop:tensor-product-direct-sums` | Mathlib |  |
@@ -11716,6 +12059,8 @@ group.
 | `TensorProduct.ext_iff_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 181 | `prop:elementary-tensors` | Mathlib |  |
 | `TensorProduct.inner_map_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 72 | `prop:tensor-operator-classes` | Mathlib |  |
 | `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 49 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `TensorProduct.instCoalgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 128 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.instInnerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 144 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
 | `TensorProduct.lcurry` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 203 | `prop:hom-tensor-adjunction` | Mathlib |  |
 | `TensorProduct.leftModule` | Mathlib | instance | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 318 | `def:extension-of-scalars` | Mathlib |  |
@@ -12314,6 +12659,7 @@ group.
 | `Topology.upper` | Mathlib | def | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 72 | `def:preorder-topologies` | Mathlib |  |
 | `Topology.upperSet` | Mathlib | def | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 64 | `def:preorder-topologies` | Mathlib |  |
 | `Topology.upperSet_le_scott` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 250 | `prop:scott-topology` | Mathlib |  |
+| `TorusIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 100 | `def:torus-integral` | Mathlib |  |
 | `TotallyBounded` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 484 | `def:quasi-complete`, `def:totally-bounded`, `def:totally-bounded-uniform` | Mathlib |  |
 | `TotallyBounded.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 563 | `prop:totally-bounded-sets`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.convexHull` | Mathlib | lemma | `Mathlib/Analysis/Convex/TotallyBounded.lean`, line 36 | `cor:closed-convex-hull-compact`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
@@ -13699,7 +14045,12 @@ group.
 | `countablyGenerated_of_standardBorel` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 131 | `prop:countably-generated` | Mathlib |  |
 | `covBySMul_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 50 | `prop:covered-by-translates` | Mathlib |  |
 | `cross_cross_eq_smul_sub_smul'` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 184 | `ex:cross-product` | Mathlib |  |
-| `curveIntegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 125 | `def:path-integral` | Mathlib |  |
+| `curveIntegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 125 | `def:curve-integral`, `def:path-integral` | Mathlib |  |
+| `curveIntegralFun` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 104 | `def:curve-integral` | Mathlib |  |
+| `curveIntegral_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 365 | `prop:rules-for-curve-integrals` | Mathlib |  |
+| `curveIntegral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 479 | `prop:rules-for-curve-integrals` | Mathlib |  |
+| `curveIntegral_symm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 217 | `prop:rules-for-curve-integrals` | Mathlib |  |
+| `curveIntegral_trans` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 277 | `prop:rules-for-curve-integrals` | Mathlib |  |
 | `deck` | Mathlib | def | `Mathlib/Topology/Covering/Deck.lean`, line 41 | `def:deck-transformation` | Mathlib |  |
 | `denseRange_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 137 | `prop:ultrafilter-space` | Mathlib |  |
 | `denseRange_stoneCechUnit` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 349 | `prop:connected-compactifications`, `thm:stone-cech-universal` | Mathlib |  |
@@ -13857,6 +14208,13 @@ group.
 | `exists_dual_vector` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 66 | `cor:norming-functionals` | Mathlib |  |
 | `exists_dual_vector''` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 85 | `cor:norming-functionals` | Mathlib |  |
 | `exists_embedding_euclidean_of_compact` | Mathlib | theorem | `Mathlib/Geometry/Manifold/WhitneyEmbedding.lean`, line 132 | `thm:compact-manifold-embedding` | Mathlib |  |
+| `exists_eq_const_mul_intervalIntegral_of_ae_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 72 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_const_mul_intervalIntegral_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 101 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_const_mul_intervalIntegral_of_nonneg_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 115 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_const_mul_intervalIntegral_of_nonneg_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 187 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_const_mul_setIntegral_of_ae_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 38 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_const_mul_setIntegral_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 116 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_interval_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalAverage.lean`, line 103 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_extension_norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 43 | `thm:hahn-banach` | Mathlib |  |
 | `exists_extension_of_le_sublinear` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Extension.lean`, line 158 | `thm:hahn-banach-sublinear` | Mathlib |  |
 | `exists_finite_inj_algHom_of_fg` | Mathlib | theorem | `Mathlib/RingTheory/NoetherNormalization.lean`, line 295 | `thm:noether-normalisation` | Mathlib |  |
@@ -13880,6 +14238,8 @@ group.
 | `exists_isOpen_singleton_of_isOpen_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 191 | `prop:t0-spaces` | Mathlib |  |
 | `exists_isOpen_superset_and_isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1215 | `prop:compact-neighbourhoods` | Mathlib |  |
 | `exists_isStationary_preimage_singleton` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 419 | `thm:fodor` | Mathlib |  |
+| `exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 203 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 235 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_le_isAssociatedPrime_of_isNoetherianRing` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 143 | `prop:associated-primes` | Mathlib |  |
 | `exists_lt_ack_of_nat_primrec` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 268 | `thm:ackermann-domination` | Mathlib |  |
 | `exists_max_ideal_of_mem_nonunits` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Nonunits.lean`, line 59 | `cor:maximal-ideals-exist` | Mathlib |  |
@@ -14055,6 +14415,7 @@ group.
 | `groupHomology.δ` | Mathlib | abbrev | `Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean`, line 93 | `prop:group-homology-exact-sequence` | Mathlib |  |
 | `groupHomologyIso` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean`, line 253 | `thm:group-homology-resolutions` | Mathlib |  |
 | `groupHomologyIsoTor` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean`, line 245 | `thm:group-homology-resolutions` | Mathlib |  |
+| `groupLikeSubmonoid` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 42 | `prop:group-like-submonoid` | Mathlib |  |
 | `group_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 417 | `prop:closures-in-groups` | Mathlib |  |
 | `hahnEmbedding_isOrderedAddMonoid` | Mathlib | theorem | `Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean`, line 58 | `thm:hahn` | Mathlib |  |
 | `hallMatchingsOn` | Mathlib | def | `Mathlib/Combinatorics/Hall/Basic.lean`, line 59 | `def:distinct-representatives` | Mathlib |  |
@@ -14169,12 +14530,17 @@ group.
 | `instTopologicalSpaceSum` | Mathlib | instance | `Mathlib/Topology/Constructions/SumProd.lean`, line 50 | `def:sum-topology` | Mathlib |  |
 | `instUniformSpaceProd` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 880 | `def:uniform-structure` | Mathlib |  |
 | `instUniformSpaceSubtype` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 780 | `def:initial-uniformity` | Mathlib |  |
+| `integrableOn_exp_neg_smul_of_isBigO_exp` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/ExpDecay.lean`, line 54 | `thm:comparison-with-integrable-functions` | Mathlib |  |
+| `integrableOn_peak_smul_of_integrableOn_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 56 | `thm:integrals-against-peak-functions` | Mathlib |  |
 | `integrable_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean`, line 98 | `prop:functional-calculus-integrals` | Mathlib |  |
+| `integrable_of_isBigO_exp_neg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/ExpDecay.lean`, line 45 | `thm:comparison-with-integrable-functions` | Mathlib |  |
 | `integralClosure` | Mathlib | def | `Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean`, line 223 | `cor:integral-closure-is-a-ring`, `def:integral-element` | Mathlib |  |
 | `integralClosure.isDedekindDomain` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean`, line 234 | `thm:dedekind-integral-closure` | Mathlib |  |
 | `integralClosure_idem` | Mathlib | theorem | `Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean`, line 707 | `cor:integral-closure-is-a-ring` | Mathlib |  |
 | `integral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 141 | `ex:polar-coordinates` | Mathlib |  |
+| `integral_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 72 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
 | `integral_gaussian` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean`, line 210 | `ex:polar-coordinates` | Mathlib |  |
+| `integral_rpow_mul_exp_neg_mul_rpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Gamma.lean`, line 46 | `prop:integrals-of-exponentials-of-powers` | Mathlib |  |
 | `integral_withDensity_eq_integral_toReal_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 322 | `thm:integration-with-density` | Mathlib |  |
 | `interior` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 122 | `def:interior-closure` | Mathlib |  |
 | `interior_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 107 | `prop:densely-ordered-spaces` | Mathlib |  |
@@ -14195,8 +14561,42 @@ group.
 | `interior_univ` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 95 | `prop:interior` | Mathlib |  |
 | `intermediate_value_univ` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 178 | `thm:intermediate-value-order` | Mathlib |  |
 | `intermediate_value_univ₂` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 74 | `thm:intermediate-value-order` | Mathlib |  |
+| `intervalIntegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 681 | `def:integral-between-two-points` | Mathlib |  |
+| `intervalIntegral.continuousOn_primitive_interval'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 478 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integrableOn_deriv_right_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1223 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonneg` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 351 | `thm:monotone-substitution` | Mathlib |  |
+| `intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonpos` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 414 | `thm:monotone-substitution` | Mathlib |  |
+| `intervalIntegral.integral_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 798 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_add_adjacent_intervals` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1116 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_comp_mul_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 990 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_comp_neg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1080 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_deriv_of_contDiffOn_Icc` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/ContDiff.lean`, line 32 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_deriv_smul_comp'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 303 | `thm:substitution-rule-for-integrals` | Mathlib |  |
+| `intervalIntegral.integral_deriv_smul_comp''` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 286 | `thm:substitution-rule-for-integrals` | Mathlib |  |
+| `intervalIntegral.integral_deriv_smul_comp'''` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 238 | `thm:substitution-rule-for-integrals` | Mathlib |  |
+| `intervalIntegral.integral_deriv_smul_comp_of_deriv_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 323 | `thm:monotone-substitution` | Mathlib |  |
+| `intervalIntegral.integral_deriv_smul_comp_of_deriv_nonpos` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 385 | `thm:monotone-substitution` | Mathlib |  |
+| `intervalIntegral.integral_eq_sub_of_hasDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1150 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1142 | `lem:integrals-continuous-functions` | Mathlib |  |
+| `intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1155 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1118 | `thm:second-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_hasDerivAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 726 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 896 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 858 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
 | `intervalIntegral.integral_hasDerivWithinAt_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 868 | `lem:integrals-continuous-functions` | Mathlib |  |
+| `intervalIntegral.integral_hasFDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 690 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1383 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_mono_ae_restrict` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 1444 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 97 | `thm:integration-by-parts-on-an-interval` | Mathlib |  |
+| `intervalIntegral.integral_same` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 705 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 821 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 185 | `thm:integration-by-parts-on-an-interval` | Mathlib |  |
+| `intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDeriv_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean`, line 171 | `thm:integration-by-parts-on-an-interval` | Mathlib |  |
+| `intervalIntegral.integral_sub_linear_isLittleO_of_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 491 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
+| `intervalIntegral.integral_symm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 708 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.norm_integral_le_abs_integral_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 767 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.norm_integral_le_of_norm_le_const_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 786 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
+| `intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1070 | `lem:increments-bounded-by-integrals` | Mathlib |  |
 | `irreducibleComponents` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 103 | `def:irreducible-component` | Mathlib |  |
 | `irreducibleComponentsEquivOfIsPreirreducibleFiber` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 500 | `prop:irreducible-components-maps` | Mathlib |  |
 | `irreducibleComponents_eq_maximals_closed` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 112 | `thm:irreducible-components` | Mathlib |  |
@@ -14329,7 +14729,9 @@ group.
 | `isFixedPt_of_tendsto_iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Topology.lean`, line 35 | `prop:fixed-points` | Mathlib |  |
 | `isGenericPoint_iff_specializes` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 53 | `prop:generic-points` | Mathlib |  |
 | `isGreatest_mapClusterPt_limsup` | Mathlib | theorem | `Mathlib/Topology/Order/LiminfLimsup.lean`, line 224 | `thm:limsup-cluster-points` | Mathlib |  |
+| `isGroupLikeElem_map_equiv` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 61 | `prop:coalgebra-maps-preserve-group-like-elements` | Mathlib |  |
 | `isGδ_iff_eq_iInter_nat` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 92 | `def:gdelta` | Mathlib |  |
+| `isHausdorff_iff` | Mathlib | theorem | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 65 | `prop:adic-completion-coordinate-maps` | Mathlib |  |
 | `isHomeomorph_iff_continuous_bijective` | Mathlib | lemma | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 543 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `isHomeomorph_iff_continuous_isClosedMap_bijective` | Mathlib | lemma | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 536 | `prop:homeomorphism-criteria` | Mathlib |  |
 | `isHomeomorph_iff_exists_inverse` | Mathlib | lemma | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 508 | `prop:homeomorphism-criteria` | Mathlib |  |
@@ -14567,6 +14969,8 @@ group.
 | `lift_rank_mul_lift_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 48 | `thm:tower-law` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `lineDeriv` | Mathlib | def | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 109 | `def:gateaux-derivative` | Mathlib |  |
+| `linearIndepOn_isGroupLikeElem` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 106 | `thm:group-like-linear-independence` | Mathlib |  |
+| `linearIndep_groupLikeVal` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 160 | `thm:group-like-linear-independence` | Mathlib |  |
 | `linearIndependent_le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 222 | `lem:steinitz-exchange` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
 | `lintegral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 159 | `ex:polar-coordinates` | Mathlib |  |
@@ -14808,6 +15212,7 @@ group.
 | `norm_add_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 401 | `prop:polarization` | Mathlib |  |
 | `norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 586 | `prop:polarization` | Mathlib |  |
 | `norm_condExp_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean`, line 245 | `thm:existence-of-conditional-expectations` | Mathlib |  |
+| `norm_curveIntegral_segment_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 321 | `prop:rules-for-curve-integrals` | Mathlib |  |
 | `norm_eq_iInf_iff_real_inner_le_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 145 | `thm:closed-convex-projection` | Mathlib |  |
 | `norm_image_sub_le_of_norm_deriv_right_le_segment` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 308 | `thm:mean-value-inequality` | Mathlib |  |
 | `norm_inf_sub_inf_le_add_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Order/Lattice.lean`, line 97 | `prop:lattice-norm` | Mathlib |  |
@@ -14816,10 +15221,12 @@ group.
 | `norm_inner_le_norm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 454 | `prop:cauchy-schwarz` | Mathlib |  |
 | `norm_le_gronwallBound_of_norm_deriv_right_le` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 134 | `thm:gronwall` | Mathlib |  |
 | `norm_pow_le_mul_pow_of_gelfandRadius_lt` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 131 | `thm:gelfand-radius-limit` | Mathlib |  |
-| `norm_sub_le_mul_volume_of_norm_deriv_le_of_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 85 | `thm:mean-value-inequality`, `thm:mean-value-inequality-normed` | Mathlib |  |
+| `norm_sub_le_integral_of_norm_deriv_le_of_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 42 | `cor:displacement-and-speed` | Mathlib |  |
+| `norm_sub_le_mul_volume_of_norm_deriv_le_of_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 85 | `cor:displacement-and-speed`, `thm:mean-value-inequality`, `thm:mean-value-inequality-normed` | Mathlib |  |
 | `norm_sub_le_mul_volume_of_norm_lineDeriv_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 122 | `thm:mean-value-inequality-normed` | Mathlib |  |
 | `norm_sub_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 429 | `prop:polarization` | Mathlib |  |
 | `norm_sup_sub_sup_le_add_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Order/Lattice.lean`, line 110 | `prop:lattice-norm` | Mathlib |  |
+| `norm_torusIntegral_le_of_norm_le_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 175 | `prop:rules-for-torus-integrals` | Mathlib |  |
 | `norm_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 586 | `ex:locally-convex-spaces`, `prop:seminorm-topology` | Mathlib |  |
 | `normalClosure.is_finiteDimensional` | Mathlib | instance | `Mathlib/FieldTheory/Normal/Closure.lean`, line 176 | `thm:normal-closure` | Mathlib |  |
 | `normalSpace_iff_forall_isClosed_nhdsSet_inter_eq` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 568 | `prop:normal-criteria` | Mathlib |  |
@@ -14978,6 +15385,12 @@ group.
 | `riemannZeta_zero` | Mathlib | theorem | `Mathlib/NumberTheory/LSeries/RiemannZeta.lean`, line 151 | `cor:zeta-functional-equation` | Mathlib |  |
 | `riesz_lemma` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 44 | `lem:riesz-lemma` | Mathlib |  |
 | `riesz_lemma_of_lt_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 124 | `lem:riesz-lemma` | Mathlib |  |
+| `ringKrullDim` | Mathlib | def | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 29 | `def:ring-krull-dimension` | Mathlib |  |
+| `ringKrullDim_eq_bot_iff_subsingleton` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 41 | `prop:ring-krull-dimension-extremes` | Mathlib |  |
+| `ringKrullDim_eq_zero_of_field` | Mathlib | theorem | `Mathlib/RingTheory/KrullDimension/Field.lean`, line 24 | `prop:ring-krull-dimension-extremes` | Mathlib |  |
+| `ringKrullDim_le_spanFinrank_maximalIdeal` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean`, line 513 | `cor:noetherian-local-ring-finite-dimension` | Mathlib |  |
+| `ringKrullDim_quotient` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/NonZeroDivisors.lean`, line 32 | `prop:ring-krull-dimension-quotients` | Mathlib |  |
+| `ringKrullDim_quotient_le` | Mathlib | theorem | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 66 | `prop:ring-krull-dimension-quotients` | Mathlib |  |
 | `rothNumberNat` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 407 | `def:roth-number`, `prop:roth-number-integers` | Mathlib |  |
 | `rothNumberNat_add_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 429 | `prop:roth-number-integers` | Mathlib |  |
 | `rothNumberNat_isLittleO_id` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 189 | `cor:roth-number-density` | Mathlib |  |
@@ -15120,6 +15533,7 @@ group.
 | `strictMonoOn_of_deriv_pos` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 377 | `thm:darboux`, `thm:derivative-monotone` | Mathlib |  |
 | `stronglyMeasurable_iff_measurable_separable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 718 | `thm:strongly-measurable-separable-range` | Mathlib |  |
 | `stronglyMeasurable_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 806 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
+| `sub_isBigO_norm_rpow_add_one_of_fderiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 176 | `cor:displacement-and-speed` | Mathlib |  |
 | `sub_smul_dslope` | Mathlib | theorem | `Mathlib/Analysis/Calculus/DSlope.lean`, line 73 | `prop:differentiable-continuous` | Mathlib |  |
 | `subset_closure` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 196 | `prop:closure` | Mathlib |  |
 | `subset_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Hull.lean`, line 52 | `def:convex-hull` | Mathlib |  |
@@ -15131,6 +15545,8 @@ group.
 | `subtype_specializes_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 182 | `prop:specialisation-maps` | Mathlib |  |
 | `succ_mul_catalan_eq_centralBinom` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 126 | `thm:catalan-binomial` | Mathlib |  |
 | `sum_hom_units` | Mathlib | theorem | `Mathlib/RingTheory/IntegralDomain.lean`, line 226 | `thm:character-orthogonality` | Mathlib |  |
+| `sum_trapezoidal_error_adjacent_intervals` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 109 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
+| `sum_trapezoidal_integral_adjacent_intervals` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 88 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
 | `summable_condensed_iff_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 231 | `lem:cauchy-condensation` | Mathlib |  |
 | `summable_iff_vanishing_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 54 | `def:unconditional-convergence`, `lem:unconditional-cauchy` | Mathlib |  |
 | `summable_of_sum_le` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 87 | `lem:nonnegative-families` | Mathlib |  |
@@ -15187,7 +15603,10 @@ group.
 | `tendsto_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 48 | `thm:extension-by-continuity` | Mathlib |  |
 | `tendsto_gelfandRadius` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 60 | `thm:gelfand-radius-limit` | Mathlib |  |
 | `tendsto_iff_dist_tendsto_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1249 | `prop:metric-convergence` | Mathlib |  |
+| `tendsto_integral_comp_smul_smul_of_integrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 394 | `thm:dilations-of-an-integrable-function` | Mathlib |  |
+| `tendsto_integral_comp_smul_smul_of_integrable'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 452 | `thm:dilations-of-an-integrable-function` | Mathlib |  |
 | `tendsto_integral_exp_inner_smul_cocompact` | Mathlib | theorem | `Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean`, line 179 | `prop:fourier-rules` | Mathlib |  |
+| `tendsto_integral_peak_smul_of_integrable_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 222 | `thm:integrals-against-peak-functions` | Mathlib |  |
 | `tendsto_mulIndicator_cthickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 339 | `prop:thickened-indicator` | Mathlib |  |
 | `tendsto_mulIndicator_thickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 327 | `prop:thickened-indicator` | Mathlib |  |
 | `tendsto_nhds_iff_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 119 | `prop:frechet-urysohn`, `prop:metric-convergence` | Mathlib |  |
@@ -15200,6 +15619,10 @@ group.
 | `tendsto_of_tendsto_of_tendsto_of_le_of_le` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 231 | `thm:squeeze` | Mathlib |  |
 | `tendsto_of_tendsto_of_tendsto_of_le_of_le'` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 220 | `thm:squeeze` | Mathlib |  |
 | `tendsto_order` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 139 | `prop:order-topology-base` | Mathlib |  |
+| `tendsto_setIntegral_peak_smul_of_integrableOn_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 184 | `thm:integrals-against-peak-functions` | Mathlib |  |
+| `tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_continuousOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 371 | `thm:powers-with-a-unique-maximum` | Mathlib |  |
+| `tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_integrableOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 350 | `thm:powers-with-a-unique-maximum` | Mathlib |  |
+| `tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_measure_nhdsWithin_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/PeakFunction.lean`, line 249 | `thm:powers-with-a-unique-maximum` | Mathlib |  |
 | `tendsto_sub_const_cobounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 193 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_subseq_of_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 39 | `prop:bounded-sequences` | Mathlib |  |
 | `tendsto_subseq_of_frequently_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 30 | `prop:bounded-sequences` | Mathlib |  |
@@ -15234,6 +15657,13 @@ group.
 | `topologicalKrullDim_subspace_le` | Mathlib | theorem | `Mathlib/Topology/KrullDimension.lean`, line 61 | `prop:krull-dimension` | Mathlib |  |
 | `topologicalKrullDim_zero_of_discreteTopology` | Mathlib | theorem | `Mathlib/Topology/KrullDimension.lean`, line 65 | `prop:krull-dimension-zero` | Mathlib |  |
 | `topologicalRing_quotient` | Mathlib | instance | `Mathlib/Topology/Algebra/Ring/Ideal.lean`, line 89 | `prop:ring-ideals` | Mathlib |  |
+| `torusIntegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 142 | `def:torus-integral` | Mathlib |  |
+| `torusIntegral_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 156 | `prop:rules-for-torus-integrals` | Mathlib |  |
+| `torusIntegral_dim1` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 199 | `prop:rules-for-torus-integrals` | Mathlib |  |
+| `torusIntegral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 165 | `prop:rules-for-torus-integrals` | Mathlib |  |
+| `torusIntegral_succ` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 238 | `prop:rules-for-torus-integrals` | Mathlib |  |
+| `torusIntegral_succAbove` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 213 | `prop:rules-for-torus-integrals` | Mathlib |  |
+| `torusMap` | Mathlib | def | `Mathlib/MeasureTheory/Integral/TorusIntegral.lean`, line 82 | `def:torus-integral` | Mathlib |  |
 | `totallyBounded_closure` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 568 | `prop:completion-properties` | Mathlib |  |
 | `totallyBounded_iUnion` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 592 | `prop:totally-bounded-uniform` | Mathlib |  |
 | `totallyBounded_iff_filter` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 715 | `prop:totally-bounded-uniform` | Mathlib |  |
@@ -15253,6 +15683,12 @@ group.
 | `trace_eq_sum_automorphisms` | Mathlib | theorem | `Mathlib/RingTheory/Trace/Basic.lean`, line 260 | `thm:trace-norm-embeddings` | Mathlib |  |
 | `trace_eq_sum_embeddings` | Mathlib | theorem | `Mathlib/RingTheory/Trace/Basic.lean`, line 249 | `thm:trace-norm-embeddings` | Mathlib |  |
 | `trace_eq_sum_roots` | Mathlib | theorem | `Mathlib/RingTheory/Trace/Basic.lean`, line 143 | `thm:trace-norm-minimal-polynomial` | Mathlib |  |
+| `trapezoidal_error` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 46 | `def:trapezoidal-sum` | Mathlib |  |
+| `trapezoidal_error_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 234 | `thm:error-of-the-trapezoidal-rule` | Mathlib |  |
+| `trapezoidal_error_le_of_c2` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 254 | `thm:error-of-the-trapezoidal-rule` | Mathlib |  |
+| `trapezoidal_integral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 42 | `def:trapezoidal-sum` | Mathlib |  |
+| `trapezoidal_integral_ext` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 99 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
+| `trapezoidal_integral_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean`, line 81 | `prop:rules-for-trapezoidal-sums` | Mathlib |  |
 | `tsum_geometric_le_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 430 | `prop:neumann-series` | Mathlib |  |
 | `tsum_geometric_of_abs_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 521 | `thm:geometric-series` | Mathlib |  |
 | `tsum_geometric_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 511 | `ex:p-adic-series` | Mathlib |  |

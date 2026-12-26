@@ -324,7 +324,7 @@ Let $1\le p<\infty$, and let $A$ be the generator of the heat semigroup on $L^p(
 $$
 \int_{\mathbb{R}^n}f\,\Delta\varphi\,dx=\int_{\mathbb{R}^n}g\,\varphi\,dx\qquad\text{for all test functions }\varphi\text{ on }\mathbb{R}^n,
 $$
-that is, if and only if $g$ is the Laplacian of $f$ in the sense of distributions. In particular $Af=\Delta f$ for all $f\in\mathcal{S}$.
+that is, if and only if $g$ is the Laplacian of $f$ in the sense of distributions. In particular $Af=\Delta f$ for all $f$ in the Schwartz space $\mathcal{S}$ ({prf:ref}`def-schwartz-space`).
 :::
 
 :::{prf:proof}

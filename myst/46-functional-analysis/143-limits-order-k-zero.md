@@ -325,8 +325,8 @@ small perturbations, for normed algebras that need not be complete (5.2.4 of
 {cite}`Blackadar1998`); his later book describes the inductive limit as a subalgebra of a quotient
 of a product, as in the proof of {prf:ref}`prop-inductive-limit-cstar` (II.8.2.1 of
 {cite}`Blackadar2006`). Strung's book proves the limit theorem for sequences of C*-algebras with
-unit (Theorem 12.2.4 of {cite}`Strung2021`). The condition that $A$ has a unit is needed for the
-order: for $A=C_0(\mathbb{R}^2)$ one has $K_0(A)\cong\mathbb{Z}$, but there is no projection over
+unit (Theorem 12.2.4 of {cite}`Strung2021`). The condition that $A$ has a unit cannot simply be
+omitted in the statements on the order: for $A=C_0(\mathbb{R}^2)$ one has $K_0(A)\cong\mathbb{Z}$, but there is no projection over
 $A$ except $0$ (5.5.3 and 6.3.1 of {cite}`Blackadar1998`).
 
 The groups $K_0(A)$ of AF algebras with their order and scale classify these algebras

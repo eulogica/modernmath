@@ -104,15 +104,15 @@ TOPIC = {
     "11Axx": "math.NT", "11Bxx": "math.NT", "11Exx": "math.NT", "11Fxx": "math.NT",
     "11Lxx": "math.NT", "11Mxx": "math.NT", "11Nxx": "math.NT", "11Rxx": "math.NT",
     "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
-    "13Axx": "math.AC", "13Bxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC",
+    "13Axx": "math.AC", "13Bxx": "math.AC", "13Cxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC", "13Nxx": "math.AC",
     "14Axx": "math.AG", "14Hxx": "math.AG",
     "15Axx": "math.RA",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
-    "16Pxx": "math.RA", "16Sxx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
+    "16Pxx": "math.RA", "16Sxx": "math.RA", "16Txx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
     "16Yxx": "math.RA",
     "17Bxx": "math.RA",
     "18Axx": "math.CT", "18Cxx": "math.CT", "18Exx": "math.CT", "18Fxx": "math.CT",
-    "18Gxx": "math.CT",
+    "18Gxx": "math.CT", "18Mxx": "math.CT",
     "19Axx": "math.KT",
     "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
     "20Jxx": "math.GR", "20Kxx": "math.GR",
@@ -160,7 +160,9 @@ TOPIC = {
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
 # topological quantum field theory.
 NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
-        "30Fxx": "RiemannSurfaceTheory", "46Fxx": "DistributionsAndGeneralizedFunctions"}
+        "16Txx": "HopfAlgebrasAndQuantumGroups",
+        "30Fxx": "RiemannSurfaceTheory",
+        "46Fxx": "DistributionsAndGeneralizedFunctions"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
