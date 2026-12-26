@@ -413,13 +413,22 @@ $\kappa=\sum_{x\in X}\delta_x$. The third one follows from (3) and {prf:ref}`pro
 
 Lebesgue introduced his integral in his thesis of 1902 for bounded functions on an interval. He defined it first as the plane measure of
 the set of the points between the axis and the graph, and showed then that it is the common limit of the sums that belong to divisions of
-the interval of the values, not of the variable (nos. 17–20 of {cite}`Lebesgue1902`). In no. 24 he extended the second definition to unbounded
-functions. The thesis has the theorem that $\int f_n\to\int f$ if $f_n\to f$ and the differences $|f-f_n|$ are bounded by a constant
-(no. 25, p. 259 of {cite}`Lebesgue1902`), with the remark that Osgood had proved it for continuous functions. In 1910 Lebesgue stated the
-theorem for increasing sequences, and he credits its general form, in which the limit of the integrals decides whether the limit function
-is integrable, to Beppo Levi (pp. 376 and 380 of {cite}`Lebesgue1910`). Kallenberg names the papers of Levi {cite:p}`Levi1906Serie` and Fatou
-{cite:p}`Fatou1906`, both of 1906, as the origins of the monotone convergence theorem and of Fatou's lemma (p. 853 of {cite}`Kallenberg2021`). We
-have not seen these two papers.
+the interval of the values, not of the variable (nos. 17–20 of {cite}`Lebesgue1902`). In no. 24 he extended the second definition to
+unbounded functions. The thesis has the theorem that $\int f_n\to\int f$ if $f_n\to f$ and the differences $|f-f_n|$ are bounded by a
+constant (no. 25, p. 259 of {cite}`Lebesgue1902`), with the remark that Osgood had proved it for continuous functions.
+
+In 1906 Beppo Levi proved the monotone convergence theorem for Lebesgue's integral over a measurable set. If an increasing sequence of
+positive integrable functions has a limit $f$, and if the integrals have a finite limit, then $f$ is integrable, and its integral is that
+limit (no. 2, p. 776 of {cite}`Levi1906Serie`). He added that the functions need not be positive, and that it is enough if the sequence
+converges outside a null set. From this he derived the integration of series term by term, for positive functions as in
+{prf:ref}`prop-integral-of-nonnegative-functions`(2), and for integrable functions as in {prf:ref}`cor-integration-of-series`(1) (nos. 3–5
+of {cite}`Levi1906Serie`). In the same year Fatou proved his lemma, as a step in a study of Poisson's integral. He took positive functions
+$f_n$ on an interval, each of them bounded and summable, that converge to a function $f$ and whose integrals are bounded, and he concluded
+that $f$ is integrable with $\int f\leq\liminf\int f_n$ (pp. 375–376 of {cite}`Fatou1906`). So his sequences converge, while those in
+{prf:ref}`thm-fatou` are arbitrary. He also remarked, with credit to Lebesgue, that the inequality can be strict. In 1910 Lebesgue stated
+the theorem for increasing sequences, and he credits its general form, in which the limit of the integrals decides whether the limit
+function is integrable, to Levi (pp. 376 and 380 of {cite}`Lebesgue1910`). Kallenberg names the same papers of Levi and Fatou as the
+origins of the two theorems (p. 853 of {cite}`Kallenberg2021`).
 
 Radon defined in 1913 the integral with respect to an additive set function in Euclidean space {cite:p}`Radon1913`. Fréchet observed in 1915
 that the space plays no part in the definition, and he defined the integral of a function on an abstract set with respect to a countably
