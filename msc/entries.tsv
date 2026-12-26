@@ -232,6 +232,10 @@ stem	primary	secondary	note
 16-associative-rings/13-goldie	16P60	16U20	
 16-associative-rings/14-maschke	16S34	16D60	
 16-associative-rings/15-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
+16-associative-rings/24-coalgebras	16T15		coalgebra maps, tensor products, and quotients
+16-associative-rings/25-bialgebras	16T10		bialgebra structures, maps, and constructions
+16-associative-rings/26-hopf-algebras	16T05		convolution and antipodes
+16-associative-rings/27-group-like-elements	16T05		group-like elements and group algebras
 16-associative-rings/16-ore-localisation	16U20	16S85	
 16-associative-rings/17-topological-rings	16W80	13J10 54H13	
 16-associative-rings/18-near-rings	16Y30		

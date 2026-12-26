@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14842 | 3543 | 0 | 18385 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14947 | 3543 | 0 | 18490 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -306,6 +306,7 @@ group.
 | `AlgEquiv.spectrum_eq` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 442 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.apply_mem_spectrum` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 430 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.card` | Mathlib | theorem | `Mathlib/FieldTheory/PrimitiveElement.lean`, line 359 | `thm:trace-norm-embeddings` | Mathlib |  |
+| `AlgHom.convPostcomp` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 243 | `prop:coalgebra-convolution-functoriality` | Mathlib |  |
 | `AlgHom.liftEquiv` | Mathlib | def | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 711 | `prop:tensor-product-of-algebras-isomorphisms` | Mathlib |  |
 | `AlgHom.liftEquiv_tmul` | Mathlib | lemma | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 723 | `prop:tensor-product-of-algebras-isomorphisms` | Mathlib |  |
 | `AlgHom.liftNormal` | Mathlib | def | `Mathlib/FieldTheory/Normal/Basic.lean`, line 192 | `prop:normal-towers` | Mathlib |  |
@@ -574,6 +575,23 @@ group.
 | `BesselPotentialSpace` | Mathlib | structure | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 47 | `def:bessel-potential-space` | Mathlib |  |
 | `BesselPotentialSpace.norm_fourier_toLp_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 276 | `thm:bessel-potential-fourier` | Mathlib |  |
 | `BesselPotentialSpace.toLpₗᵢ` | Mathlib | def | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 250 | `prop:bessel-potential-structure` | Mathlib |  |
+| `BialgEquiv` | Mathlib | structure | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 35 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgEquiv.hopfAlgebra` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 139 | `prop:transport-of-antipode` | Mathlib |  |
+| `BialgEquiv.ofBijective` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 333 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgEquiv.symm` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Equiv.lean`, line 232 | `def:bialgebra-isomorphism` | Mathlib |  |
+| `BialgHom` | Mathlib | structure | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 37 | `def:bialgebra-homomorphism` | Mathlib |  |
+| `BialgHom.ofAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 320 | `def:bialgebra-homomorphism` | Mathlib |  |
+| `Bialgebra` | Mathlib | class | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 57 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.comulAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 47 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.counitAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 42 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.Quotient.mkBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Quotient.lean`, line 79 | `prop:quotient-bialgebra` | Mathlib |  |
+| `Bialgebra.TensorProduct.map` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 73 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `Bialgebra.TensorProduct.map_tmul` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 78 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `Bialgebra.comulAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 127 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.counitAlgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 122 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.mulCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 217 | `prop:bialgebra-coalgebra-compatibility` | Mathlib |  |
+| `Bialgebra.ofAlgHom` | Mathlib | abbrev | `Mathlib/RingTheory/Bialgebra/Basic.lean`, line 180 | `def:bialgebra` | Mathlib |  |
+| `Bialgebra.unitBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/Hom.lean`, line 346 | `prop:bialgebra-coalgebra-compatibility` | Mathlib |  |
 | `BinaryTree` | Mathlib | inductive | `Mathlib/Data/Tree/Basic.lean`, line 31 | `def:binary-tree` | Mathlib |  |
 | `BinaryTree.mem_treesOfNumNodesEq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 61 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BinaryTree.numNodes` | Mathlib | def | `Mathlib/Data/Tree/Basic.lean`, line 108 | `def:binary-tree` | Mathlib |  |
@@ -1593,6 +1611,24 @@ group.
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
 | `ClusterPt.of_le_nhds` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 103 | `prop:cluster-points` | Mathlib |  |
+| `CoalgEquiv` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 34 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgEquiv.ofBijective` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 290 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgEquiv.symm` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Equiv.lean`, line 167 | `def:coalgebra-isomorphism` | Mathlib |  |
+| `CoalgHom` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 36 | `def:coalgebra-homomorphism` | Mathlib |  |
+| `CoalgHom.convPrecomp` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 267 | `prop:coalgebra-convolution-functoriality` | Mathlib |  |
+| `Coalgebra` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 79 | `def:coalgebra` | Mathlib |  |
+| `Coalgebra.IsCocomm` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 186 | `def:cocommutative-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.comul_mk` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 72 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.counit_mk` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 69 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Quotient.mkQCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 76 | `prop:quotient-coalgebra` | Mathlib |  |
+| `Coalgebra.Repr` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 50 | `def:coalgebra` | Mathlib |  |
+| `Coalgebra.Repr.convMul_apply` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 63 | `def:coalgebra-convolution` | Mathlib |  |
+| `Coalgebra.TensorProduct.map` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 183 | `prop:tensor-product-of-coalgebra-maps` | Mathlib |  |
+| `Coalgebra.TensorProduct.map_tmul` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 196 | `prop:tensor-product-of-coalgebra-maps` | Mathlib |  |
+| `Coalgebra.comulCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 322 | `prop:cocommutative-comultiplication-homomorphism` | Mathlib |  |
+| `Coalgebra.counitCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 284 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `Coalgebra.ext_to_ring` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 309 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `CoalgebraStruct` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 36 | `def:coalgebra` | Mathlib |  |
 | `Collinear` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 509 | `def:euclidean-lines` | Mathlib |  |
 | `Combinatorics.Line` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 175 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.Line.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 205 | `def:combinatorial-line` | Mathlib |  |
@@ -1616,6 +1652,8 @@ group.
 | `CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 95 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 63 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.monoidHomMonoidHomEquiv` | Mathlib | def | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 151 | `prop:finite-abelian-characters` | Mathlib |  |
+| `CommSemiring.toCoalgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 207 | `prop:base-ring-coalgebra` | Mathlib |  |
+| `CommSemiring.toHopfAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 161 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
 | `Commute.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 76 | `prop:functional-calculus-commutation` | Mathlib |  |
 | `Commute.cfcAbs_cfcAbs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 86 | `prop:absolute-value-normal` | Mathlib |  |
 | `Commute.cfcAbs_mul_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 95 | `prop:absolute-value-normal` | Mathlib |  |
@@ -4295,6 +4333,10 @@ group.
 | `GroupFilterBasis.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 193 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 149 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.topology` | Mathlib | def | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 145 | `thm:identity-neighbourhoods` | Mathlib |  |
+| `GroupLike` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 69 | `def:group-like-element` | Mathlib |  |
+| `GroupLike.toUnits` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 40 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `GroupLike.val_injective` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 84 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `GroupLike.val_inv` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 65 | `prop:group-of-group-like-elements` | Mathlib |  |
 | `GroupTopology` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 36 | `def:topological-group` | Mathlib |  |
 | `GroupTopology.coinduced` | Mathlib | def | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 188 | `prop:final-group-topology` | Mathlib |  |
 | `GroupTopology.coinduced_continuous` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 193 | `prop:final-group-topology` | Mathlib |  |
@@ -4533,6 +4575,26 @@ group.
 | `HomotopyGroup.pi1MulEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 628 | `thm:homotopy-group-structure` | Mathlib |  |
 | `HomotopyGroup.symmAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 579 | `thm:homotopy-group-structure` | Mathlib |  |
 | `HomotopyGroup.transAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 573 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HopfAlgebra` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 64 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 48 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.monoidAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 82 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.of_bialgEquiv` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 68 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.IsDiagonalizable.of_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 126 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.Quotient.antipode_mk` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Quotient.lean`, line 56 | `prop:quotient-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.antipode_mul_antidistrib` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 63 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.antipode_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 93 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.counit_antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 119 | `thm:hopf-antipode-reverses-multiplication` | Mathlib |  |
+| `HopfAlgebra.eq_antipode_of_convMul_id_eq_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 112 | `prop:hopf-antipode-unique` | Mathlib |  |
+| `HopfAlgebra.eq_antipode_of_id_convMul_eq_one` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 118 | `prop:hopf-antipode-unique` | Mathlib |  |
+| `HopfAlgebra.isDiagonalizable_iff_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 136 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.liftGroupLikeBialgHom_bijective_of_span_isGroupLikeElem_eq_top` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 106 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofConvInverse` | Mathlib | abbrev | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 178 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofIsDiagonalizable` | Mathlib | def | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 58 | `def:diagonalisable-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.ofSurjective` | Mathlib | abbrev | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 128 | `prop:quotient-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean`, line 93 | `thm:group-like-spanning-hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.sum_antipode_mul_eq_smul` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 109 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebra.sum_mul_antipode_eq_smul` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 114 | `def:hopf-algebra` | Mathlib |  |
+| `HopfAlgebraStruct` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 57 | `def:hopf-algebra` | Mathlib |  |
 | `HurwitzZeta.evenKernel_functional_equation` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 135 | `lem:theta-poisson` | Mathlib |  |
 | `HurwitzZeta.hasSum_int_cosKernel` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 175 | `lem:theta-poisson` | Mathlib |  |
 | `HurwitzZeta.hasSum_int_evenKernel` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean`, line 166 | `lem:theta-poisson` | Mathlib |  |
@@ -4583,6 +4645,7 @@ group.
 | `Hyperreal.tendsto_iff_forall` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 280 | `prop:hyperreal-limits` | Mathlib |  |
 | `Hyperreal.tendsto_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 264 | `prop:hyperreal-limits` | Mathlib |  |
 | `Ideal` | Mathlib | abbrev | `Mathlib/RingTheory/Ideal/Defs.lean`, line 42 | `def:semiring-ideal` | Mathlib |  |
+| `Ideal.IsHopfIdeal` | Mathlib | class | `Mathlib/RingTheory/HopfAlgebra/Quotient.lean`, line 40 | `def:hopf-ideal` | Mathlib |  |
 | `Ideal.IsIntegral.under_lt_under` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/GoingUp.lean`, line 238 | `cor:integral-chains`, `thm:lying-over` | Mathlib |  |
 | `Ideal.IsMaximal` | Mathlib | class | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 49 | `def:prime-ideal` | Mathlib |  |
 | `Ideal.IsMaximal.closure_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 228 | `prop:closed-maximal-ideals` | Mathlib |  |
@@ -5238,6 +5301,14 @@ group.
 | `IsGenericPoint.mem_open_set_iff` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 81 | `prop:generic-points` | Mathlib |  |
 | `IsGreatest.csSup_eq` | Mathlib | theorem | `Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean`, line 70 | `prop:supremum-ordinals` | Mathlib |  |
 | `IsGreatest.norm_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 72 | `prop:functional-calculus-rules` | Mathlib |  |
+| `IsGroupLikeElem` | Mathlib | structure | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 40 | `def:group-like-element` | Mathlib |  |
+| `IsGroupLikeElem.antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 53 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.antipode_mul_cancel` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 29 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.map` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 55 | `prop:coalgebra-maps-preserve-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.mul` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 35 | `prop:group-like-submonoid` | Mathlib |  |
+| `IsGroupLikeElem.mul_antipode_cancel` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/GroupLike.lean`, line 33 | `prop:group-of-group-like-elements` | Mathlib |  |
+| `IsGroupLikeElem.ne_zero` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 51 | `def:group-like-element` | Mathlib |  |
+| `IsGroupLikeElem.one` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 30 | `prop:group-like-submonoid` | Mathlib |  |
 | `IsGδ` | Mathlib | def | `Mathlib/Topology/GDelta/Basic.lean`, line 65 | `def:gdelta` | Mathlib |  |
 | `IsGδ.baireSpace_of_dense` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 86 | `prop:baire-subspaces` | Mathlib |  |
 | `IsGδ.baireSpace_of_t2Space_locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/LocallyCompactRegular.lean`, line 66 | `thm:baire-locally-compact` | Mathlib |  |
@@ -6207,6 +6278,7 @@ group.
 | `LinearMap.adjoint` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 549 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.adjoint_toContinuousLinearMap` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 565 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.aeval_self_charpoly` | Mathlib | theorem | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 86 | `thm:cayley-hamilton` | Mathlib |  |
+| `LinearMap.antipode_mul_id` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 96 | `def:hopf-algebra` | Mathlib |  |
 | `LinearMap.baseChange` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 654 | `def:extension-of-scalars` | Mathlib |  |
 | `LinearMap.card_support_singularValues` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 174 | `prop:singular-values` | Mathlib |  |
 | `LinearMap.charpoly` | Mathlib | def | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 42 | `def:characteristic-polynomial-endomorphism` | Mathlib |  |
@@ -6216,6 +6288,12 @@ group.
 | `LinearMap.continuous_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 288 | `thm:finite-dimensional-norms` | Mathlib |  |
 | `LinearMap.continuous_of_isClosed_graph` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 544 | `thm:closed-graph` | Mathlib |  |
 | `LinearMap.continuous_of_locally_bounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean`, line 125 | `prop:bounded-continuity` | Mathlib |  |
+| `LinearMap.convAlgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 195 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convMul` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 53 | `def:coalgebra-convolution` | Mathlib |  |
+| `LinearMap.convMul_def` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 56 | `def:coalgebra-convolution` | Mathlib |  |
+| `LinearMap.convOne_def` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 164 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convRing` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 220 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
+| `LinearMap.convSemiring` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Convolution.lean`, line 190 | `prop:coalgebra-convolution-algebra` | Mathlib |  |
 | `LinearMap.det` | Mathlib | def | `Mathlib/LinearAlgebra/Determinant.lean`, line 164 | `def:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.det_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/Determinant.lean`, line 240 | `prop:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.det_conj` | Mathlib | theorem | `Mathlib/LinearAlgebra/Determinant.lean`, line 300 | `prop:determinant-endomorphism` | Mathlib |  |
@@ -6234,6 +6312,7 @@ group.
 | `LinearMap.hasBasis_weakBilin` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 221 | `prop:weak-topology` | Mathlib |  |
 | `LinearMap.hasEigenvalue_adjoint_comp_self_sq_singularValues` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 137 | `prop:singular-values` | Mathlib |  |
 | `LinearMap.hasEigenvalue_zero_tfae` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Zero.lean`, line 90 | `prop:nilpotent-endomorphisms` | Mathlib |  |
+| `LinearMap.id_mul_antipode` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/Convolution.lean`, line 99 | `def:hopf-algebra` | Mathlib |  |
 | `LinearMap.index` | Mathlib | def | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 38 | `def:fredholm-operator` | Mathlib |  |
 | `LinearMap.index_comp` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 112 | `thm:index-product` | Mathlib |  |
 | `LinearMap.index_of_bijective` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 78 | `prop:invertible-fredholm` | Mathlib |  |
@@ -8045,8 +8124,19 @@ group.
 | `Monoid.minOrder_le_natCard` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 67 | `prop:minimal-order` | Mathlib |  |
 | `MonoidAlgebra` | Mathlib | structure | `Mathlib/Algebra/MonoidAlgebra/Defs.lean`, line 76 | `def:group-ring` | Mathlib |  |
 | `MonoidAlgebra.Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/RepresentationTheory/Maschke.lean`, line 163 | `thm:maschke` | Mathlib |  |
+| `MonoidAlgebra.antipode_single` | Mathlib | lemma | `Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean`, line 47 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
 | `MonoidAlgebra.basis` | Mathlib | def | `Mathlib/Algebra/MonoidAlgebra/Module.lean`, line 189 | `def:group-ring` | Mathlib |  |
 | `MonoidAlgebra.coeff_mul_mul_of_uniqueMul` | Mathlib | theorem | `Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean`, line 73 | `thm:left-orderable-group-rings` | Mathlib |  |
+| `MonoidAlgebra.comul_single` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean`, line 59 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.counit_single` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean`, line 48 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 60 | `prop:monoid-algebra-bialgebra` | Mathlib |  |
+| `MonoidAlgebra.instHopfAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean`, line 52 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
+| `MonoidAlgebra.isGroupLikeElem_iff_mem_range_of` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 253 | `cor:group-like-monoid-algebra` | Mathlib |  |
+| `MonoidAlgebra.isGroupLikeElem_iff_mem_range_single_one` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 237 | `cor:group-like-monoid-algebra` | Mathlib |  |
+| `MonoidAlgebra.liftGroupLikeBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 159 | `prop:group-like-comparison-map` | Mathlib |  |
+| `MonoidAlgebra.mapDomainBialgHomEquiv` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 324 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
+| `MonoidAlgebra.mapDomainBialgHom_single` | Mathlib | lemma | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 99 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
+| `MonoidAlgebra.mapDomainOfBialgHom` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean`, line 279 | `prop:group-algebra-bialgebra-maps` | Mathlib |  |
 | `MonoidAlgebra.single_mul_single` | Mathlib | lemma | `Mathlib/Algebra/MonoidAlgebra/Defs.lean`, line 545 | `def:group-ring` | Mathlib |  |
 | `MonoidHom.domRestrict_surjective` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 107 | `prop:finite-abelian-characters` | Mathlib |  |
 | `MonoidHom.isOpenMap_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 114 | `thm:open-mapping-locally-compact` | Mathlib |  |
@@ -11108,6 +11198,7 @@ group.
 | `Submodule.FG.eq_bot_of_le_jacobson_smul` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 205 | `thm:nakayama` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection` | Mathlib | class | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 50 | `def:orthogonal-projection` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection.ofCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 55 | `def:orthogonal-projection` | Mathlib |  |
+| `Submodule.IsCoideal` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 38 | `def:coalgebra-coideal` | Mathlib |  |
 | `Submodule.IsFullLattice` | Mathlib | class | `Mathlib/Algebra/Module/Lattice/Full.lean`, line 39 | `def:discriminant-number-field` | Mathlib |  |
 | `Submodule.IsFullLattice.span_range_basis` | Mathlib | instance | `Mathlib/Algebra/Module/Lattice/Full.lean`, line 91 | `def:discriminant-number-field` | Mathlib |  |
 | `Submodule.IsLasker.exists_isMinimalPrimaryDecomposition` | Mathlib | lemma | `Mathlib/RingTheory/Lasker.lean`, line 109 | `thm:lasker-noether` | Mathlib |  |
@@ -11146,6 +11237,7 @@ group.
 | `Submodule.isAssociatedPrime_iff` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 76 | `thm:primary-decomposition-first-uniqueness` | Mathlib |  |
 | `Submodule.isClosed_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 569 | `thm:finite-dimensional-norms` | Mathlib |  |
 | `Submodule.isClosed_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 128 | `prop:orthogonality`, `prop:rkhs-closed-subspace` | Mathlib |  |
+| `Submodule.isCoideal_iff_comul_mem` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 44 | `def:coalgebra-coideal` | Mathlib |  |
 | `Submodule.isCompl_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 98 | `prop:orthogonal-complement` | Mathlib |  |
 | `Submodule.isIdempotentElem_starProjection` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 309 | `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.isLasker` | Mathlib | lemma | `Mathlib/RingTheory/Lasker.lean`, line 274 | `thm:lasker-noether` | Mathlib |  |
@@ -11258,8 +11350,12 @@ group.
 | `Sylow.unique_of_normal` | Mathlib | def | `Mathlib/GroupTheory/Sylow.lean`, line 866 | `thm:sylow-conjugacy` | Mathlib |  |
 | `SymmetricAlgebra` | Mathlib | abbrev | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 50 | `def:symmetric-algebra` | Mathlib |  |
 | `SymmetricAlgebra.algHom_ext` | Mathlib | theorem | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 120 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
+| `SymmetricAlgebra.comul_ι` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 39 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
+| `SymmetricAlgebra.counit_ι` | Mathlib | theorem | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 44 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
 | `SymmetricAlgebra.equivMvPolynomial` | Mathlib | def | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean`, line 50 | `thm:symmetric-algebra-of-free-module` | Mathlib |  |
 | `SymmetricAlgebra.equivMvPolynomial_ι_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean`, line 59 | `thm:symmetric-algebra-of-free-module` | Mathlib |  |
+| `SymmetricAlgebra.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 27 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
+| `SymmetricAlgebra.instIsCocomm` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean`, line 48 | `prop:symmetric-algebra-bialgebra` | Mathlib |  |
 | `SymmetricAlgebra.lift` | Mathlib | def | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 99 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
 | `SymmetricAlgebra.lift_ι_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean`, line 113 | `thm:symmetric-algebra-universal-property` | Mathlib |  |
 | `SymmetricPower` | Mathlib | def | `Mathlib/LinearAlgebra/TensorPower/Symmetric.lean`, line 56 | `def:symmetric-algebra` | Mathlib |  |
@@ -11377,16 +11473,19 @@ group.
 | `TensorProduct.AlgebraTensorModule.distribBaseChange_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 458 | `prop:extension-of-scalars` | Mathlib |  |
 | `TensorProduct.adjoint_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 726 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.adjoint_mapL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 708 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.antipode_def` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/TensorProduct.lean`, line 56 | `prop:tensor-product-hopf-algebra` | Mathlib |  |
 | `TensorProduct.assoc` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Associator.lean`, line 144 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.assocIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 456 | `prop:tensor-canonical-unitaries` | Mathlib |  |
 | `TensorProduct.assoc_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Associator.lean`, line 154 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.comm` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 264 | `prop:tensor-product-isomorphisms` | Mathlib |  |
 | `TensorProduct.commIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 355 | `prop:tensor-canonical-unitaries` | Mathlib |  |
 | `TensorProduct.comm_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 269 | `prop:tensor-product-isomorphisms` | Mathlib |  |
+| `TensorProduct.comul_tmul` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 65 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.congr` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Map.lean`, line 263 | `prop:tensor-product-of-maps` | Mathlib |  |
 | `TensorProduct.congrIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 277 | `prop:tensor-operator-classes` | Mathlib |  |
 | `TensorProduct.congrL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 741 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.continuous_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 216 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.counit_tmul` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 70 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.directSumLeft` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 71 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumLeft_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 120 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumRight` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 77 | `prop:tensor-product-direct-sums` | Mathlib |  |
@@ -11401,6 +11500,8 @@ group.
 | `TensorProduct.ext_iff_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 181 | `prop:elementary-tensors` | Mathlib |  |
 | `TensorProduct.inner_map_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 72 | `prop:tensor-operator-classes` | Mathlib |  |
 | `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 49 | `prop:tensor-product-bialgebra` | Mathlib |  |
+| `TensorProduct.instCoalgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 128 | `prop:tensor-product-coalgebra` | Mathlib |  |
 | `TensorProduct.instInnerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 144 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
 | `TensorProduct.lcurry` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 203 | `prop:hom-tensor-adjunction` | Mathlib |  |
 | `TensorProduct.leftModule` | Mathlib | instance | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 318 | `def:extension-of-scalars` | Mathlib |  |
@@ -13716,6 +13817,7 @@ group.
 | `groupHomology.δ` | Mathlib | abbrev | `Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean`, line 93 | `prop:group-homology-exact-sequence` | Mathlib |  |
 | `groupHomologyIso` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean`, line 253 | `thm:group-homology-resolutions` | Mathlib |  |
 | `groupHomologyIsoTor` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean`, line 245 | `thm:group-homology-resolutions` | Mathlib |  |
+| `groupLikeSubmonoid` | Mathlib | def | `Mathlib/RingTheory/Bialgebra/GroupLike.lean`, line 42 | `prop:group-like-submonoid` | Mathlib |  |
 | `group_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 417 | `prop:closures-in-groups` | Mathlib |  |
 | `hahnEmbedding_isOrderedAddMonoid` | Mathlib | theorem | `Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean`, line 58 | `thm:hahn` | Mathlib |  |
 | `hallMatchingsOn` | Mathlib | def | `Mathlib/Combinatorics/Hall/Basic.lean`, line 59 | `def:distinct-representatives` | Mathlib |  |
@@ -13978,6 +14080,7 @@ group.
 | `isFixedPt_of_tendsto_iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Topology.lean`, line 35 | `prop:fixed-points` | Mathlib |  |
 | `isGenericPoint_iff_specializes` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 53 | `prop:generic-points` | Mathlib |  |
 | `isGreatest_mapClusterPt_limsup` | Mathlib | theorem | `Mathlib/Topology/Order/LiminfLimsup.lean`, line 224 | `thm:limsup-cluster-points` | Mathlib |  |
+| `isGroupLikeElem_map_equiv` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 61 | `prop:coalgebra-maps-preserve-group-like-elements` | Mathlib |  |
 | `isGδ_iff_eq_iInter_nat` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 92 | `def:gdelta` | Mathlib |  |
 | `isHomeomorph_iff_continuous_bijective` | Mathlib | lemma | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 543 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `isHomeomorph_iff_continuous_isClosedMap_bijective` | Mathlib | lemma | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 536 | `prop:homeomorphism-criteria` | Mathlib |  |
@@ -14215,6 +14318,8 @@ group.
 | `lie_skew` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 180 | `prop:lie-bracket-identities` | Mathlib |  |
 | `lift_rank_mul_lift_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 48 | `thm:tower-law` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
+| `linearIndepOn_isGroupLikeElem` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 106 | `thm:group-like-linear-independence` | Mathlib |  |
+| `linearIndep_groupLikeVal` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 160 | `thm:group-like-linear-independence` | Mathlib |  |
 | `linearIndependent_le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 222 | `lem:steinitz-exchange` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
 | `lintegral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 159 | `ex:polar-coordinates` | Mathlib |  |

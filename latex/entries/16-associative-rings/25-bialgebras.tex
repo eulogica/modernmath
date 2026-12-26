@@ -1,0 +1,229 @@
+\section{Bialgebras}\label{sec:bialgebras}
+
+A bialgebra is an algebra with a coalgebra structure whose comultiplication and counit preserve
+products and the identity. For example, in the group ring $R[G]$ (Definition~\ref{def:group-ring}),
+write $[g]$ for the basis element indexed by $g\in G$. The formulas
+\[
+\Delta([g])=[g]\otimes[g],\qquad \varepsilon([g])=1
+\]
+give the coalgebra of the free module on $G$ (Page~\ref{sec:coalgebras}).
+Both maps preserve products because $[g][h]=[gh]$. This calculation uses no inverses,
+so the same construction works for any monoid.
+
+This page contains the following statements.
+
+\begin{itemize}
+\item Definitions~\ref{def:bialgebra}, \ref{def:bialgebra-homomorphism}, and~\ref{def:bialgebra-isomorphism}
+give the axioms for bialgebras, their homomorphisms, and their isomorphisms.
+\item Proposition~\ref{prop:bialgebra-coalgebra-compatibility} shows that the unit and the
+multiplication are coalgebra homomorphisms.
+\item Proposition~\ref{prop:tensor-product-bialgebra} constructs tensor products of bialgebras
+and of their homomorphisms.
+\item Proposition~\ref{prop:quotient-bialgebra} gives a bialgebra structure on the quotient
+by a two-sided ideal that is also a coideal.
+\item Propositions~\ref{prop:monoid-algebra-bialgebra} and~\ref{prop:symmetric-algebra-bialgebra}
+give two different formulas for the comultiplication on generators of a monoid algebra
+and of a symmetric algebra.
+\end{itemize}
+
+\paragraph{Conventions.} The base ring $R$ is commutative with identity, possibly the zero ring.
+Algebras are associative and unital, with the image of $R$ in the centre. Algebra homomorphisms are
+$R$-linear and preserve the identity (Page~\ref{sec:tensor-products-of-algebras}). As on
+Page~\ref{sec:coalgebras}, we write maps on the left and take tensor products over $R$.
+We use the ordinary interchange of factors, with no signs even for graded algebras.
+
+\begin{definition}[Bialgebra]\label{def:bialgebra}
+\uses{def:coalgebra, def:tensor-product-of-algebras}
+\origin{\cite[Proposition~1.3.5 and Definition~1.3.7]{GrinbergReiner2020}}
+An \emph{$R$-bialgebra} is an $R$-algebra $A$ with an $R$-coalgebra structure on its underlying module
+such that $\Delta\colon A\to A\otimes A$ and $\varepsilon\colon A\to R$ are unital $R$-algebra
+homomorphisms. The multiplication on $A\otimes A$ is that of Definition~\ref{def:tensor-product-of-algebras}.
+Thus for $a,b\in A$ the compatibility conditions are
+\begin{align*}
+\Delta(1)&=1\otimes1,& \Delta(ab)&=\Delta(a)\Delta(b),\\
+\varepsilon(1)&=1,& \varepsilon(ab)&=\varepsilon(a)\varepsilon(b).
+\end{align*}
+\end{definition}
+
+\begin{definition}[Bialgebra homomorphism]\label{def:bialgebra-homomorphism}
+\uses{def:bialgebra, def:coalgebra-homomorphism}
+\origin{\cite[Definition~1.3.23]{GrinbergReiner2020}}
+A \emph{bialgebra homomorphism} between $R$-bialgebras $A$ and $B$ is an $R$-linear map $f\colon A\to B$
+that is both a unital algebra homomorphism and a coalgebra homomorphism.
+\end{definition}
+
+\begin{definition}[Bialgebra isomorphism]\label{def:bialgebra-isomorphism}
+\uses{def:bialgebra-homomorphism, def:coalgebra-isomorphism}
+\origin{\cite[Definition~1.3.1, convention on isomorphisms, and Definition~1.3.23]{GrinbergReiner2020}}
+A \emph{bialgebra isomorphism} is a bialgebra homomorphism with a two-sided inverse that is a bialgebra
+homomorphism. Every bijective bialgebra homomorphism $f\colon A\to B$ is an isomorphism. Its inverse
+is a coalgebra homomorphism by Definition~\ref{def:coalgebra-isomorphism}. It preserves the identity
+since $f(1_A)=1_B$, and it preserves products since $f(a)f(b)=f(ab)$ and every element of $B$ has a
+preimage.
+\end{definition}
+
+\begin{proposition}[The unit and multiplication as coalgebra homomorphisms]\label{prop:bialgebra-coalgebra-compatibility}
+\uses{def:bialgebra, def:coalgebra-homomorphism, prop:base-ring-coalgebra, prop:tensor-product-coalgebra, thm:tensor-product-universal-property}
+\origin{\cite[Proposition~1.3.5]{GrinbergReiner2020}}
+Let $A$ be an $R$-bialgebra. With the coalgebras of Propositions~\ref{prop:base-ring-coalgebra}
+and~\ref{prop:tensor-product-coalgebra}, the unit $\eta\colon R\to A$, $r\mapsto r1_A$, and the
+multiplication $m\colon A\otimes A\to A$, $a\otimes b\mapsto ab$, are coalgebra homomorphisms.
+\end{proposition}
+
+\begin{proof}
+\uses{def:bialgebra, def:coalgebra, def:coalgebra-homomorphism, def:tensor-product-of-algebras, prop:base-ring-coalgebra, prop:tensor-product-coalgebra, thm:tensor-product-universal-property}
+Write $\Delta=\Delta_A$ and $\varepsilon=\varepsilon_A$. We have
+$\Delta\eta(r)=r(1_A\otimes1_A)=(\eta\otimes\eta)\Delta_R(r)$ and $\varepsilon\eta(r)=r$.
+For $m$, the linear map induced by the bilinear multiplication, we have
+\begin{align*}
+\Delta m(a\otimes b)&=\Delta(a)\Delta(b)=\sum a_1b_1\otimes a_2b_2\\
+&=(m\otimes m)\Delta_{A\otimes A}(a\otimes b),\\
+\varepsilon m(a\otimes b)&=\varepsilon(a)\varepsilon(b)=\varepsilon_{A\otimes A}(a\otimes b).
+\end{align*}
+This proves both identities since pure tensors generate $A\otimes A$.
+\end{proof}
+
+\begin{proposition}[Tensor products of bialgebras and their homomorphisms]\label{prop:tensor-product-bialgebra}
+\uses{def:bialgebra, def:bialgebra-homomorphism, def:tensor-product-of-algebras, prop:tensor-product-coalgebra, prop:tensor-product-of-maps}
+\origin{\cite[Proposition~1.3.25 for the bialgebra structure]{GrinbergReiner2020}}
+Let $A$ and $B$ be $R$-bialgebras. The algebra of Definition~\ref{def:tensor-product-of-algebras}
+and the coalgebra of Proposition~\ref{prop:tensor-product-coalgebra} on $A\otimes B$ together give it
+the structure of an $R$-bialgebra. If $f\colon A\to A'$ and $g\colon B\to B'$ are homomorphisms of
+$R$-bialgebras, then $f\otimes g\colon A\otimes B\to A'\otimes B'$ is a bialgebra homomorphism.
+\end{proposition}
+
+\begin{proof}
+\uses{def:bialgebra, def:bialgebra-homomorphism, def:tensor-product-of-algebras, prop:tensor-product-of-maps, thm:tensor-product-universal-property, prop:tensor-product-of-algebras-isomorphisms, prop:tensor-product-coalgebra, prop:tensor-product-of-coalgebra-maps}
+\source{\cite[Exercise~1.3.6(a) and~(b)]{GrinbergReiner2020}}
+For any two algebra homomorphisms $u$ and $v$, the linear map $u\otimes v$ preserves $1\otimes1$
+and products of pure tensors by the componentwise multiplication formula. Bilinearity and generation
+by pure tensors give preservation of all products.
+
+In particular, $\Delta_A\otimes\Delta_B$ and $\varepsilon_A\otimes\varepsilon_B$ are algebra
+homomorphisms. The interchange of the middle factors in the first target and the identification
+$R\otimes R\cong R$ in the second are algebra isomorphisms by
+Proposition~\ref{prop:tensor-product-of-algebras-isomorphisms}(1). Composing gives the comultiplication
+and counit of Proposition~\ref{prop:tensor-product-coalgebra}, so $A\otimes B$ is a bialgebra.
+Finally, $f\otimes g$ is an algebra homomorphism by the same product calculation and a coalgebra
+homomorphism by Proposition~\ref{prop:tensor-product-of-coalgebra-maps}.
+\end{proof}
+
+\begin{proposition}[Quotient bialgebra]\label{prop:quotient-bialgebra}
+\uses{def:bialgebra, def:bialgebra-homomorphism, def:coalgebra-coideal, prop:quotient-coalgebra}
+\origin{\cite[p.~13, after Definition~1.3.12, for the quotient bialgebra]{GrinbergReiner2020}}
+Let $A$ be an $R$-bialgebra, and let $I$ be both a two-sided ideal and a coideal of $A$. The quotient algebra
+$A/I$ with the coalgebra of Proposition~\ref{prop:quotient-coalgebra} is an $R$-bialgebra,
+and the quotient map $q\colon A\to A/I$ is a bialgebra homomorphism.
+\end{proposition}
+
+\begin{proof}
+\uses{def:bialgebra, def:bialgebra-homomorphism, def:tensor-product-of-algebras, prop:quotient-coalgebra, thm:tensor-product-universal-property}
+The multiplication $q(a)q(b)=q(ab)$ is well defined since $I$ is a two-sided ideal, and $q(1)$ is the
+unit. Both $q$ and $q\otimes q$ are algebra homomorphisms, the latter because it preserves the unit
+and products of pure tensors, which generate the tensor product as a module.
+By Proposition~\ref{prop:quotient-coalgebra},
+\[
+\Delta_{A/I}q=(q\otimes q)\Delta_A,\qquad \varepsilon_{A/I}q=\varepsilon_A.
+\]
+The right sides are algebra homomorphisms. Since $q$ is surjective, $\Delta_{A/I}$ and
+$\varepsilon_{A/I}$ preserve products and the unit. The displayed identities give the coalgebra
+homomorphism conditions for $q$.
+\end{proof}
+
+\begin{proposition}[Monoid algebra]\label{prop:monoid-algebra-bialgebra}
+\uses{def:group-ring, def:bialgebra, def:coalgebra, def:tensor-product-of-algebras}
+\origin{\cite[Example~2.6]{DuchampGrinbergMinh2026}; \cite[Example~1.3.8, for groups]{GrinbergReiner2020}}
+Let $M$ be a monoid, that is, a set with an associative multiplication and an identity $1_M$,
+and let $R$ be a commutative ring. The monoid algebra $R[M]$ is the free $R$-module
+with basis $([m])_{m\in M}$ and bilinear multiplication $[m][n]=[mn]$, as for a group ring
+(Definition~\ref{def:group-ring}). It is an $R$-bialgebra with
+\[
+\Delta([m])=[m]\otimes[m],\qquad \varepsilon([m])=1\qquad(m\in M).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{def:coalgebra, def:bialgebra, def:tensor-product-of-algebras}
+Associativity holds on triples of basis elements by associativity in $M$, hence everywhere by
+trilinearity. The unit is $[1_M]$. Extend the two displayed maps linearly. The two iterates of
+$\Delta$ send $[m]$ to $[m]\otimes[m]\otimes[m]$, and the two counit composites fix $[m]$.
+Thus we have a coalgebra. The maps preserve the unit, and
+\begin{align*}
+\Delta([mn])&=[mn]\otimes[mn]=([m]\otimes[m])([n]\otimes[n]),\\
+\varepsilon([mn])&=1=\varepsilon([m])\varepsilon([n]).
+\end{align*}
+Bilinearity gives the product identities on the whole algebra.
+\end{proof}
+
+\begin{proposition}[Symmetric algebra]\label{prop:symmetric-algebra-bialgebra}
+\uses{def:symmetric-algebra, def:bialgebra, def:cocommutative-coalgebra}
+\origin{\cite[Examples~1.3.11, 1.3.14, and~1.5.3]{GrinbergReiner2020}}
+Let $M$ be an $R$-module, and let $\iota\colon M\to S(M)$ be the inclusion in degree one in the
+symmetric algebra (Definition~\ref{def:symmetric-algebra}). Then $S(M)$ is a commutative and
+cocommutative $R$-bialgebra with
+\[
+\Delta(\iota(x))=\iota(x)\otimes1+1\otimes\iota(x),\qquad
+\varepsilon(\iota(x))=0\qquad(x\in M).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{def:coalgebra, def:bialgebra, def:cocommutative-coalgebra, thm:symmetric-algebra-universal-property, thm:tensor-product-of-algebras-universal-property, prop:tensor-product-of-algebras-isomorphisms, def:tensor-product-of-algebras, thm:tensor-product-universal-property}
+By Theorem~\ref{thm:symmetric-algebra-universal-property}(1), $S=S(M)$ is commutative.
+So is $S\otimes S$ by Theorem~\ref{thm:tensor-product-of-algebras-universal-property}(3).
+The formulas give linear maps on $M$. By the universal property of $S$ they extend uniquely to
+algebra homomorphisms $\Delta\colon S\to S\otimes S$ and $\varepsilon\colon S\to R$.
+
+Tensoring either map with an identity gives an algebra homomorphism, since the resulting map
+preserves the unit and products of pure tensors. The unit, symmetry, and associativity
+isomorphisms are algebra isomorphisms by Proposition~\ref{prop:tensor-product-of-algebras-isomorphisms}(1).
+Thus each required identity compares algebra homomorphisms out of $S$ into a commutative algebra,
+so it suffices to check it on $y=\iota(x)$ for $x\in M$. Both iterates of $\Delta$ give
+\[
+y\otimes1\otimes1+1\otimes y\otimes1+1\otimes1\otimes y.
+\]
+The two counit composites give $0\cdot1+1\cdot y=y$ and $y\cdot1+1\cdot0=y$.
+Interchanging the two factors of $\Delta(y)$ exchanges the summands and leaves their sum unchanged.
+\end{proof}
+
+\history
+
+Cartier illustrates the compatibility of multiplication and comultiplication with the
+algebra of a finite group over a field. In the dual algebra of functions on the group,
+the diagonal comultiplication becomes pointwise multiplication, and the group law gives
+the comultiplication $f\mapsto((g,h)\mapsto f(gh))$
+\cite[Section~3.5(A)--(B), pp.~31--32]{Cartier2006Primer}. He records that Bourbaki,
+Dieudonné, and Serre used the term \emph{bigebra} for a bialgebra
+\cite[p.~32, footnote~38]{Cartier2006Primer}.
+
+Over a commutative ring, Grinberg and Reiner show that requiring the comultiplication and
+counit to be algebra homomorphisms is equivalent to requiring the multiplication and unit
+to be coalgebra homomorphisms \cite[Proposition~1.3.5]{GrinbergReiner2020}.
+This page follows their treatment of tensor products and quotients
+\cite[Proposition~1.3.25 and p.~13, after Definition~1.3.12]{GrinbergReiner2020}.
+They obtain the symmetric bialgebra as a quotient of the tensor algebra
+\cite[Examples~1.3.11 and~1.3.14]{GrinbergReiner2020}.
+Proposition~\ref{prop:symmetric-algebra-bialgebra} constructs its comultiplication
+directly by the universal property.
+
+Grinberg and Reiner give the diagonal comultiplication for arbitrary groups
+\cite[Example~1.3.8]{GrinbergReiner2020}. Duchamp, Grinberg, and Hoang Ngoc Minh
+use it for arbitrary monoids in their study of group-like elements
+\cite[Example~2.6]{DuchampGrinbergMinh2026}. The versions of both works cited here
+are unrefereed preprints.
+
+% formalisation-note
+
+Mathlib formalises bialgebras in \nolinkurl{Mathlib/RingTheory/Bialgebra}. Ali Ramsey and Kevin Buzzard
+give the axioms in \texttt{Basic.lean}. Kenny Lau, Yury Kudryashov, and Amelia Livingston treat
+homomorphisms in \texttt{Hom.lean}, and Amelia Livingston treats isomorphisms in \texttt{Equiv.lean}.
+The unit is a bialgebra homomorphism in \texttt{Hom.lean}. Amelia Livingston and Andrew Yang
+construct tensor products and show that multiplication is a coalgebra homomorphism
+in \texttt{TensorProduct.lean}. Robert Hawkins constructs the quotient in \texttt{Quotient.lean}
+and the symmetric bialgebra in \texttt{SymmetricAlgebra.lean}.
+
+Amelia Livingston gives the coalgebra of a monoid algebra in
+\nolinkurl{Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean}. In the bialgebra directory,
+\texttt{MonoidAlgebra.lean} by Amelia Livingston, Ya\"el Dillies, and Micha{\l} Mruga{\l}a gives
+the bialgebra structure with coefficients in any bialgebra. Apart from the quotient,
+the results linked on this page allow a commutative base semiring.

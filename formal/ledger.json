@@ -3765,6 +3765,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgHom.convPostcomp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "def",
+  "line": 243,
+  "labels": [
+   "prop:coalgebra-convolution-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgHom.liftEquiv",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
@@ -7279,6 +7292,227 @@
   "line": 250,
   "labels": [
    "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+  "kind": "structure",
+  "line": 35,
+  "labels": [
+   "def:bialgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgEquiv.hopfAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "prop:transport-of-antipode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgEquiv.ofBijective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+  "kind": "def",
+  "line": 333,
+  "labels": [
+   "def:bialgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgEquiv.symm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+  "kind": "def",
+  "line": 232,
+  "labels": [
+   "def:bialgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+  "kind": "structure",
+  "line": 37,
+  "labels": [
+   "def:bialgebra-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BialgHom.ofAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+  "kind": "def",
+  "line": 320,
+  "labels": [
+   "def:bialgebra-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.Quotient.comulAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:quotient-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.Quotient.counitAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:quotient-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.Quotient.mkBialgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "prop:quotient-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.TensorProduct.map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:tensor-product-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.TensorProduct.map_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:tensor-product-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.comulAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "def:bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.counitAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.mulCoalgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "prop:bialgebra-coalgebra-compatibility"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.ofAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+  "kind": "abbrev",
+  "line": 180,
+  "labels": [
+   "def:bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bialgebra.unitBialgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+  "kind": "def",
+  "line": 346,
+  "labels": [
+   "prop:bialgebra-coalgebra-compatibility"
   ],
   "sha256": null,
   "group": 2,
@@ -20586,6 +20820,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CoalgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+  "kind": "structure",
+  "line": 34,
+  "labels": [
+   "def:coalgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgEquiv.ofBijective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:coalgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgEquiv.symm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "def:coalgebra-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+  "kind": "structure",
+  "line": 36,
+  "labels": [
+   "def:coalgebra-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgHom.convPrecomp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "def",
+  "line": 267,
+  "labels": [
+   "prop:coalgebra-convolution-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.IsCocomm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+  "kind": "class",
+  "line": 186,
+  "labels": [
+   "def:cocommutative-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.Quotient.comul_mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:quotient-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.Quotient.counit_mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:quotient-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.Quotient.mkQCoalgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "prop:quotient-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.Repr",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+  "kind": "structure",
+  "line": 50,
+  "labels": [
+   "def:coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.Repr.convMul_apply",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "def:coalgebra-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.TensorProduct.map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:tensor-product-of-coalgebra-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.TensorProduct.map_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:tensor-product-of-coalgebra-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.comulCoalgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "def",
+  "line": 322,
+  "labels": [
+   "prop:cocommutative-comultiplication-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.counitCoalgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+  "kind": "def",
+  "line": 284,
+  "labels": [
+   "prop:base-ring-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coalgebra.ext_to_ring",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:base-ring-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoalgebraStruct",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Collinear",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
@@ -20880,6 +21348,32 @@
   "line": 151,
   "labels": [
    "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommSemiring.toCoalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+  "kind": "instance",
+  "line": 207,
+  "labels": [
+   "prop:base-ring-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommSemiring.toHopfAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "instance",
+  "line": 161,
+  "labels": [
+   "prop:group-algebra-hopf-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -55884,6 +56378,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GroupLike",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "structure",
+  "line": 69,
+  "labels": [
+   "def:group-like-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupLike.toUnits",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupLike.val_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupLike.val_inv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GroupTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
@@ -58997,6 +59543,266 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HopfAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.IsDiagonalizable",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:diagonalisable-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.IsDiagonalizable.monoidAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "instance",
+  "line": 82,
+  "labels": [
+   "def:diagonalisable-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.IsDiagonalizable.of_bialgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "def:diagonalisable-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.IsDiagonalizable.of_span_isGroupLikeElem_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "thm:group-like-spanning-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.Quotient.antipode_mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Quotient.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:quotient-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.antipode_mul_antidistrib",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:hopf-antipode-reverses-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.antipode_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:hopf-antipode-reverses-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.counit_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "thm:hopf-antipode-reverses-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.eq_antipode_of_convMul_id_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:hopf-antipode-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.eq_antipode_of_id_convMul_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:hopf-antipode-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.isDiagonalizable_iff_span_isGroupLikeElem_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:group-like-spanning-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.liftGroupLikeBialgHom_bijective_of_span_isGroupLikeElem_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:group-like-spanning-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.ofConvInverse",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "abbrev",
+  "line": 178,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.ofIsDiagonalizable",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:diagonalisable-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.ofSurjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "abbrev",
+  "line": 128,
+  "labels": [
+   "prop:quotient-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "thm:group-like-spanning-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.sum_antipode_mul_eq_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebra.sum_mul_antipode_eq_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HopfAlgebraStruct",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HurwitzZeta.evenKernel_functional_equation",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
@@ -59641,6 +60447,19 @@
   "line": 42,
   "labels": [
    "def:semiring-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.IsHopfIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Quotient.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:hopf-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -68202,6 +69021,110 @@
   "line": 72,
   "labels": [
    "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:group-like-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.antipode",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.antipode_mul_cancel",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 29,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:coalgebra-maps-preserve-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "prop:group-like-submonoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.mul_antipode_cancel",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:group-of-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "def:group-like-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGroupLikeElem.one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 30,
+  "labels": [
+   "prop:group-like-submonoid"
   ],
   "sha256": null,
   "group": 2,
@@ -80903,6 +81826,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.antipode_mul_id",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "def:hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.baseChange",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Tower.lean",
@@ -81014,6 +81950,84 @@
   "line": 125,
   "labels": [
    "prop:bounded-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "instance",
+  "line": 195,
+  "labels": [
+   "prop:coalgebra-convolution-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convMul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "instance",
+  "line": 53,
+  "labels": [
+   "def:coalgebra-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convMul_def",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "def:coalgebra-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convOne_def",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "prop:coalgebra-convolution-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "instance",
+  "line": 220,
+  "labels": [
+   "prop:coalgebra-convolution-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.convSemiring",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+  "kind": "instance",
+  "line": 190,
+  "labels": [
+   "prop:coalgebra-convolution-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -81248,6 +82262,19 @@
   "line": 90,
   "labels": [
    "prop:nilpotent-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.id_mul_antipode",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "def:hopf-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -104935,6 +105962,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonoidAlgebra.antipode_single",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 47,
+  "labels": [
+   "prop:group-algebra-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidAlgebra.basis",
   "source": "mathlib",
   "file": "Mathlib/Algebra/MonoidAlgebra/Module.lean",
@@ -104955,6 +105995,136 @@
   "line": 73,
   "labels": [
    "thm:left-orderable-group-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.comul_single",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:monoid-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.counit_single",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:monoid-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.instBialgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "instance",
+  "line": 60,
+  "labels": [
+   "prop:monoid-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.instHopfAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean",
+  "kind": "instance",
+  "line": 52,
+  "labels": [
+   "prop:group-algebra-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.isGroupLikeElem_iff_mem_range_of",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 253,
+  "labels": [
+   "cor:group-like-monoid-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.isGroupLikeElem_iff_mem_range_single_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "cor:group-like-monoid-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.liftGroupLikeBialgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "prop:group-like-comparison-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.mapDomainBialgHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "prop:group-algebra-bialgebra-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.mapDomainBialgHom_single",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:group-algebra-bialgebra-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.mapDomainOfBialgHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+  "kind": "def",
+  "line": 279,
+  "labels": [
+   "prop:group-algebra-bialgebra-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -144986,6 +146156,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.IsCoideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+  "kind": "class",
+  "line": 38,
+  "labels": [
+   "def:coalgebra-coideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.IsFullLattice",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
@@ -145477,6 +146660,19 @@
   "labels": [
    "prop:orthogonality",
    "prop:rkhs-closed-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isCoideal_iff_comul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "def:coalgebra-coideal"
   ],
   "sha256": null,
   "group": 2,
@@ -146952,6 +148148,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SymmetricAlgebra.comul_ι",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:symmetric-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymmetricAlgebra.counit_ι",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:symmetric-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SymmetricAlgebra.equivMvPolynomial",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean",
@@ -146972,6 +148194,32 @@
   "line": 59,
   "labels": [
    "thm:symmetric-algebra-of-free-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymmetricAlgebra.instBialgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+  "kind": "instance",
+  "line": 27,
+  "labels": [
+   "prop:symmetric-algebra-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymmetricAlgebra.instIsCocomm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+  "kind": "instance",
+  "line": 48,
+  "labels": [
+   "prop:symmetric-algebra-bialgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -148506,6 +149754,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.antipode_def",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopfAlgebra/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:tensor-product-hopf-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.assoc",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Associator.lean",
@@ -148584,6 +149845,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.comul_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:tensor-product-coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.congr",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Map.lean",
@@ -148630,6 +149904,19 @@
   "line": 216,
   "labels": [
    "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.counit_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:tensor-product-coalgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -148816,6 +150103,32 @@
   "labels": [
    "def:hilbert-tensor-product",
    "prop:tensor-product-inner-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.instBialgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+  "kind": "instance",
+  "line": 49,
+  "labels": [
+   "prop:tensor-product-bialgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.instCoalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+  "kind": "instance",
+  "line": 128,
+  "labels": [
+   "prop:tensor-product-coalgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -179104,6 +180417,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "groupLikeSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:group-like-submonoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "group_inseparable_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -182537,6 +183863,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isGroupLikeElem_map_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:coalgebra-maps-preserve-group-like-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isGδ_iff_eq_iInter_nat",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -185632,6 +186971,32 @@
   "line": 510,
   "labels": [
    "thm:lindelof-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "linearIndepOn_isGroupLikeElem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:group-like-linear-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "linearIndep_groupLikeVal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "thm:group-like-linear-independence"
   ],
   "sha256": null,
   "group": 2,
