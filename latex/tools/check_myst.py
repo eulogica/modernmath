@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-r"""Find LaTeX that stands outside formulas in the MyST pages, where readers would see it.
+r"""Find LaTeX that stands outside formulas in the MyST pages, where readers would see it, and text
+after a list that MyST shows as part of the list.
 
 MyST typesets LaTeX in formulas only. Elsewhere it shows a command as it is written, and it
 drops the backslash before a punctuation mark, so that Fr\'ed\'eric becomes Fr'ed'eric.
@@ -15,6 +16,12 @@ matter of the pages it finds
 * label: the label of a display that comes straight after a line of text, which MyST shows
   as text: it needs a blank line before the display;
 * command: any other command, \, and \; among them.
+
+It also compares the pages with their LaTeX versions and finds
+
+* list: text that follows a list in LaTeX, but stands in its last item on the MyST page. MyST
+  takes a line straight after a list, or an indented one, as a part of the last item, so that the
+  conclusion of a theorem becomes a part of its last condition.
 
 It splits a page into blocks, and a block into text, formulas and code, by the rules of mystmd
 (markdown-it with its plugins), because these rules decide what is a formula:
@@ -34,6 +41,7 @@ import sys
 from pathlib import Path
 
 MYST = Path(__file__).resolve().parents[2] / "myst"
+LATEX = MYST.parent / "latex" / "entries"
 
 # The environments that MyST reads as formulas without $$ (markdown-it-amsmath).
 ENVIRONMENTS = ("equation", "multline", "gather", "align", "alignat", "flalign", "matrix", "pmatrix",
@@ -99,29 +107,47 @@ ADVICE = {
     "command": "MyST shows commands outside formulas as they are written",
     "formula": "a $ without its partner in this paragraph, or a part of a formula outside one",
     "label": "MyST shows this label as text: leave a blank line before the display",
+    "list": "in LaTeX this text follows the list, and MyST shows it as part of the last item: leave a blank "
+            "line before it, and do not indent it",
 }
 
+# The parts of a LaTeX file that matter for the words of a page and for its lists.
+SOURCE = re.compile(r"""
+    (?P<skip>(?<!\\)%[^\n]* | \\\[.*?\\\] | \\\(.*?\\\) | \$\$.*?\$\$ | \$(?:\\.|[^$\\])*\$
+      | \\begin\{((?:equation|align|alignat|gather|multline|flalign|eqnarray|displaymath|tikzcd|tikzpicture)\*?)\}
+        .*?\\end\{\2\}
+      | (?:\b[A-Z][a-z]+(?:~|\ ))?\\(?:eq|[cC]|auto|page|name)?ref\*?\{[^}]*\}
+      | \\(?:label|uses|[a-zA-Z]*cite[a-zA-Z]*|source|origin)\*?(?:\[[^\]]*\])*\{[^}]*\})
+  | (?P<open>\\begin\{(?:enumerate|itemize)\}(?:\[[^\]]*\])?)
+  | (?P<close>\\end\{(?:enumerate|itemize)\})
+  | (?P<item>\\item(?![A-Za-z])(?:\[[^\]]*\])?)
+  | (?P<block>\\(?:begin|end)\{[^}]*\}(?:\[[^\]]*\])? | \\(?:sub)*section\*?)
+  | (?P<command>\\(?:[A-Za-z]+\*?|.))
+  | (?P<word>[^\W_]+)
+""", re.X | re.S)
+WORD = re.compile(r"[^\W_]+")
+
 # A piece of text: its first line, what ended it before its paragraph did (the line and its name),
-# whether it follows the block before it with no blank line, and, where MyST typesets no formulas,
-# the reason.
-Piece = collections.namedtuple("Piece", "line text cut follows plain", defaults=(None, False, ""))
+# whether it follows the block before it with no blank line, where MyST typesets no formulas, the
+# reason, and in how many lists it stands, one inside the other.
+Piece = collections.namedtuple("Piece", "line text cut follows plain depth", defaults=(None, False, "", 0))
 
 
 class Page:
     """The pieces of text of a page or of the body of a directive, by the rules of mystmd for blocks.
     A method that reads a block returns the line after it."""
 
-    def __init__(self, lines, first, pieces, follows=False):
+    def __init__(self, lines, first, pieces, follows=False, depth=0):
         self.lines = [line.expandtabs(4).rstrip() for line in lines]
         self.text = [line.strip() for line in self.lines]
         self.column = [len(line) - len(text) for line, text in zip(self.lines, self.text)]
-        self.first, self.pieces, self.follows = first, pieces, follows
+        self.first, self.pieces, self.follows, self.depth = first, pieces, follows, depth
         self.definitions = 0   # how many definitions of a definition list are open
         self.blocks(0, len(lines), 0)
 
     def add(self, i, text, cut=None, plain=""):
         follows = bool(self.text[i - 1]) if i else self.follows
-        self.pieces.append(Piece(self.first + i, text, cut, follows, plain))
+        self.pieces.append(Piece(self.first + i, text, cut, follows, plain, self.depth))
 
     def blocks(self, i, end, indent):
         """The blocks from line i on that are indented by indent or more: the content of a list item,
@@ -160,7 +186,7 @@ class Page:
                     break
                 k += 1
             lines = [re.sub(r"^> ?", "", line) for line in self.text[i:k]]
-            Page(lines, self.first + i, self.pieces, follows=i > 0 and bool(self.text[i - 1]))
+            Page(lines, self.first + i, self.pieces, i > 0 and bool(self.text[i - 1]), self.depth)
             return k
         if kind == "footnote":
             self.text[i], self.column[i] = text[opens.end():].lstrip(), indent + 4
@@ -172,7 +198,10 @@ class Page:
             self.text[i], self.column[i] = content, self.column[i] + m.end() + gap
             if not content and i + 1 < end and not self.text[i + 1]:
                 return i + 2
-            return self.blocks(i, end, inner)
+            self.depth += 1
+            k = self.blocks(i, end, inner)
+            self.depth -= 1
+            return k
         if REFERENCE.fullmatch(text):
             return i + 1
         if kind == "html" or re.fullmatch(TAG, text):
@@ -265,7 +294,7 @@ class Page:
             start += 1
         if name not in LITERAL and start < k:
             Page([line[min(self.column[i], len(line) - len(line.lstrip())):] for line in self.lines[start:k]],
-                 self.first + start, self.pieces)
+                 self.first + start, self.pieces, depth=self.depth)
         return after
 
     def html(self, i, end, indent):
@@ -411,6 +440,60 @@ def faults(text):
     return found
 
 
+def after_lists(source):
+    """[(before, after, depth)] for each text of a LaTeX file that follows a list: the last words before
+    the end of the list, the first words after it, and in how many lists the text stands. Formulas,
+    references and citations have no words here."""
+    words, ends, depth = [], [], 0   # ends: after how many words a list ends, and what depth is then
+    for m in SOURCE.finditer(source):
+        kind = m.lastgroup
+        if kind == "word":
+            words.append(m.group(0).lower())
+        elif kind in ("open", "close", "item", "block"):
+            depth += (kind == "open") - (kind == "close")
+            if ends and ends[-1][0] == len(words):   # no text came after that list
+                ends.pop()
+            if kind == "close":
+                ends.append((len(words), depth))
+    return [(words[max(0, n - 6):n], words[n:n + 8], deep) for n, deep in ends if n < len(words)]
+
+
+def in_lists(text, source):
+    """The texts that follow a list in the LaTeX file and stand in its last item on the MyST page, as
+    faults() gives them, and the words around the texts that are not found on the page."""
+    after = after_lists(source)
+    if not after:
+        return [], []
+    words = []   # the words of the page, each with its line and the number of the lists around it
+    for piece in pieces(text):
+        seen = shown(ROLE.sub(lambda m: blank(m.group(0)), piece.text))
+        words += [(m.group(0).lower(), piece.line + seen.count("\n", 0, m.start()), piece.depth)
+                  for m in WORD.finditer(seen)]
+    places = collections.defaultdict(list)
+    for n, word in enumerate(words):
+        places[word[0]].append(n)
+
+    def at(before, after):
+        """The places on the page where the words after come straight after the words before."""
+        both, b = before + after, len(before)
+        return [n for n in places[after[0]]
+                if n >= b and [word[0] for word in words[n - b:n - b + len(both)]] == both]
+
+    found, missing = [], []
+    for before, start, depth in after:
+        # Where the two versions differ in a word, fewer words around the place do, but at least four.
+        for b, a in (6, 8), (3, 8), (6, 3), (0, 8), (3, 2), (6, 1):
+            tail, head = before[max(0, len(before) - b):], start[:a]
+            here = at(tail, head) if len(tail) + len(head) >= 4 else []
+            if here:
+                break
+        if not here:
+            missing.append(" ".join([*before, "|", *start]))
+        elif all(words[n][2] > depth for n in here):
+            found.append((words[here[0]][1], "list", " ".join(start), ADVICE["list"]))
+    return found, missing
+
+
 def main(argv):
     pages = ([MYST / f"{page}.md" for page in argv] if argv else
              [path for path in sorted([*MYST.glob("*.md"), *MYST.glob("[0-9]*/*.md")])])
@@ -418,13 +501,21 @@ def main(argv):
         sys.exit("no such page: " + ", ".join(map(str, missing)))
     count = collections.Counter()
     for path in pages:
-        for line, kind, words, advice in faults(path.read_text(encoding="utf-8")):
-            print(f"myst/{path.relative_to(MYST).as_posix()}:{line}: {kind}: …{words}…: {advice}")
+        name, text = f"myst/{path.relative_to(MYST).as_posix()}", path.read_text(encoding="utf-8")
+        found, missing = faults(text), []
+        source = LATEX / path.parent.name / ("00-about.tex" if path.name == "index.md" else f"{path.stem}.tex")
+        if path.parent != MYST and source.is_file():
+            moved, missing = in_lists(text, source.read_text(encoding="utf-8"))
+            found += moved
+        for line, kind, words, advice in found:
+            print(f"{name}:{line}: {kind}: …{words}…: {advice}")
             count[kind] += 1
+        for words in missing:   # no fault by itself: the two versions differ in a word there
+            print(f"{name}: not compared: the text after a list in LaTeX, …{words}…, is not on the page")
     if count:
-        sys.exit("LaTeX outside formulas in the MyST pages (latex/tools/check_myst.py): "
+        sys.exit("Faults in the MyST pages (latex/tools/check_myst.py): "
                  + ", ".join(f"{n} {kind}" for kind, n in count.most_common()))
-    print(f"No LaTeX outside formulas on the {len(pages)} MyST pages")
+    print(f"No LaTeX outside formulas, and no text drawn into a list, on the {len(pages)} MyST pages")
 
 
 if __name__ == "__main__":
