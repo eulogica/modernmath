@@ -421,6 +421,8 @@ of {cite}`AngdinataXu2023`).
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. The Weierstrass equation is the structure `WeierstrassCurve` of the file `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean` (by Kevin Buzzard and David Kurniadi Angdinata), and it consists of the five coefficients in a commutative ring. In this file an elliptic curve is a Weierstrass equation whose
-discriminant is a unit. The changes of variables, their group, and the transformation formulas are in `Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean`, and the normal forms are in `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`. The affine points and their nonsingularity are treated in
-`Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean` (by David Kurniadi Angdinata), where a point is called nonsingular if one of the two partial derivatives of $W_E$ is not zero there. That a Weierstrass equation with $\Delta=0$ has a singular point over an algebraic closure was not found in Mathlib at this commit.
+The formalisation links on this page point to Mathlib and to Tau Ceti. The files of Mathlib are those of its folder `AlgebraicGeometry/EllipticCurve`. The Weierstrass equation is the structure `WeierstrassCurve` of the file `Weierstrass.lean` (by Kevin Buzzard and David Kurniadi Angdinata), and it consists of the five coefficients in a commutative ring. There an elliptic curve is a Weierstrass equation whose discriminant is a unit.
+The changes of variables, their group, and the transformation formulas are in `VariableChange.lean` (by Kevin Buzzard, David Kurniadi Angdinata, and Jz Pan), and the normal forms are in `NormalForms.lean` (by Jz Pan). The affine points and their nonsingularity are treated in `Affine/Basic.lean` (by David Kurniadi Angdinata), where a point is called nonsingular if one of the
+two partial derivatives of $W_E$ is not zero there.
+
+That a Weierstrass equation with $\Delta=0$ has a singular point was not found in Mathlib at this commit, but it is in Tau Ceti for perfect fields, in the file `Affine/Singular.lean` of its folder with the same name (by the Tau Ceti contributors). The file `Projective/VariableChange.lean` of the same folder has the action of the changes of variables on the points of the projective plane.

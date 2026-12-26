@@ -348,7 +348,10 @@ it. So there are exactly $q+1$ elements $v\in L$ with $v\,\sigma(v)=v^{q+1}=1$.
 \uses{thm:weierstrass-group-law, thm:singular-cubic-group}
 (1) Let $E$ be the elliptic curve $y^2+y=x^3-x$ over $\mathbb{Q}$ and $P=(0,0)$. Here $-(x,y)=(x,-y-1)$. The tangent at $P$ is $y=-x$, and $W_E(x,-x)=x^2-x^3$. So $x_3=1$ and $2P=-(1,-1)=(1,0)$. The line through $P$ and $2P$ is $y=0$. It meets the curve also in $(-1,0)$, and hence $3P=(-1,-1)$. In this way we get
 \[
-4P=(2,-3),\quad5P=(\tfrac14,-\tfrac58),\quad6P=(6,14),\quad7P=(-\tfrac59,\tfrac8{27}),\quad8P=(\tfrac{21}{25},-\tfrac{69}{125}) .
+\begin{gathered}
+4P=(2,-3),\qquad5P=(\tfrac14,-\tfrac58),\qquad6P=(6,14),\\
+7P=(-\tfrac59,\tfrac8{27}),\qquad8P=(\tfrac{21}{25},-\tfrac{69}{125}) .
+\end{gathered}
 \]
 
 (2) On the elliptic curve $y^2=x^3+17$ over $\mathbb{Q}$ let $P=(-2,3)$ and $Q=(-1,4)$. The line through $P$ and $Q$ has the slope $\lambda=1$, and $x_3=1+2+1=4$. So $P+Q=(4,-9)$. The slope of the tangent at $P$ is $12/6=2$, and the first coordinate of $2P$ is $4+4=8$. So $2P=(8,-23)$. The line through $P$ and $-Q=(-1,-4)$ has the slope $-7$, and $P-Q=(52,375)$.
@@ -378,5 +381,8 @@ cusp in the proof of Theorem~\ref{thm:singular-cubic-group} is the one that Miln
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the formulas for the sum are in the file \nolinkurl{Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean}, and the group law is in \nolinkurl{Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean} (both by David Kurniadi Angdinata), with the proof that is described in the paper of Angdinata and
-Xu. There the type of the points contains only the nonsingular points, and the equation is an arbitrary Weierstrass equation over a field. The slope of a line is defined for all pairs of points, and it is $0$ if the line is vertical.
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the formulas for the sum are in the file \nolinkurl{Affine/Formula.lean} of the folder \nolinkurl{AlgebraicGeometry/EllipticCurve}, and the group law is in \nolinkurl{Affine/Point.lean} (both by David Kurniadi Angdinata), with the proof that is described in the paper of Angdinata and Xu. There the type of the points contains
+only the nonsingular points, and the equation is an arbitrary Weierstrass equation over a field. The slope of a line is defined for all pairs of points, and it is $0$ if the line is vertical.
+
+The theorems on the class group and on the singular curves were not found in Mathlib at this commit. They are in Tau Ceti, in the subfolder \nolinkurl{Affine/Point} of its folder with the same name: the first one is in \texttt{ToClass.lean} (by Chris Birkbeck and the Tau Ceti contributors), and the isomorphisms (1) and (2) of Theorem~\ref{thm:singular-cubic-group} are in \texttt{Singular.lean} (by the
+Tau Ceti contributors).

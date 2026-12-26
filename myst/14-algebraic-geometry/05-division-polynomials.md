@@ -47,8 +47,10 @@ Let $E$ be a Weierstrass equation over $K$, and let $P=(x_1,y_1)$ and $Q=(x_2,y_
 
    $$
    \begin{aligned}
-   H={}&X_1^2X_2^2+X_1^2X_3^2+X_2^2X_3^2-2X_1X_2X_3(X_1+X_2+X_3)\\
-   &-b_2X_1X_2X_3-b_4(X_1X_2+X_1X_3+X_2X_3)-b_6(X_1+X_2+X_3)-b_8 ,
+   H={}&X_1^2X_2^2+X_1^2X_3^2+X_2^2X_3^2\\
+   &-2X_1X_2X_3(X_1+X_2+X_3)-b_2X_1X_2X_3\\
+   &-b_4(X_1X_2+X_1X_3+X_2X_3)\\
+   &-b_6(X_1+X_2+X_3)-b_8 ,
    \end{aligned}
    $$
 
@@ -329,7 +331,8 @@ $$
 \begin{aligned}
 (x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}\\
 &=(x_n-x_{n+1})(x_{n-1}-x_n)\,(\psi_{n+1}\psi_{n-1})^2\psi_n^4\\
-&=-(x_{n+1}-x_n)(x_{n-1}-x_n)(x_1-x_n)^2\,\psi_n^8=-H(x_n,x_1,x_n)\,\psi_n^8 .
+&=-(x_{n+1}-x_n)(x_{n-1}-x_n)(x_1-x_n)^2\,\psi_n^8\\
+&=-H(x_n,x_1,x_n)\,\psi_n^8 .
 \end{aligned}
 $$
 The last step is {prf:ref}`lem-weierstrass-first-coordinates`(2) for the points $n\gamma$ and $\gamma$ and for $c=x_n$. By parts (4) and (3) of the same lemma for the point $n\gamma$ we have $H(x_n,x_1,x_n)=G(x_n)-x_1D(x_n)=(x_{2n}-x_1)D(x_n)$. Since $x_{2n}\neq x_1$, the claim follows. Now $D(\varphi_n/q_n)\,q_n^4$ is the right side of the first equation. And
@@ -437,5 +440,7 @@ shows that the generic point has infinite order.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the division polynomials are defined in the file `Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean`, and their degrees are in `Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean` (both by David Kurniadi Angdinata). There the
-index $n$ is an arbitrary integer. The polynomials $p_n$, $q_n$, and $\varphi_n$ of this page are called `preΨ`, `ΨSq`, and `Φ`.
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the division polynomials are defined in the file `DivisionPolynomial/Basic.lean` of the folder `AlgebraicGeometry/EllipticCurve`, and their degrees are in `DivisionPolynomial/Degree.lean` (both by David Kurniadi Angdinata). The polynomials $p_n$, $q_n$, and $\varphi_n$ of this page are called `pre`$\Psi$,
+$\Psi$`Sq`, and $\Phi$, and the index $n$ is there an arbitrary integer.
+
+{prf:ref}`thm-division-polynomials-relations`(3) is in Mathlib a theorem on arbitrary sequences that satisfy the same recursion, in `NumberTheory/EllipticDivisibilitySequence.lean` (by David Kurniadi Angdinata and Junyan Xu). The theorem on the multiples of a point was not found in Mathlib at this commit, but it is in Tau Ceti, in the file `DivisionPolynomial/ZSMul.lean` of its folder `AlgebraicGeometry/EllipticCurve` (by the Tau Ceti contributors). According to this file its proofs come from a formalisation by J. Xu and D. K. Angdinata. They also use the generic point of the equation with indeterminate coefficients.

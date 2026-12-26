@@ -177,3 +177,684 @@ thm:sections-of-the-structure-sheaf:
       third says that the stalk at a prime ideal is a localisation of R at that prime
       ideal, which is (3). The statement (2) is not among these declarations.
     checked: 2026-12-25
+
+# 02-weierstrass-equations
+
+def:weierstrass-equation:
+  - decl: [WeierstrassCurve, WeierstrassCurve.Affine.polynomial, WeierstrassCurve.b₂,
+      WeierstrassCurve.b₄, WeierstrassCurve.b₆, WeierstrassCurve.b₈,
+      WeierstrassCurve.c₄, WeierstrassCurve.c₆, WeierstrassCurve.Δ,
+      WeierstrassCurve.map, WeierstrassCurve.map_Δ, WeierstrassCurve.baseChange]
+    match: definition
+    note: >-
+      The structure WeierstrassCurve consists of the five coefficients a₁, a₂, a₃, a₄,
+      a₆ in a commutative ring. Affine.polynomial is the polynomial W_E, written as a
+      polynomial in Y over R[X]. The curves φE are WeierstrassCurve.map; the images of
+      the quantities are map_b₂, …, map_Δ.
+    checked: 2026-12-26
+lem:weierstrass-quantities:
+  - decl: [WeierstrassCurve.b_relation, WeierstrassCurve.c_relation,
+      WeierstrassCurve.C_Ψ₂Sq, WeierstrassCurve.ψ₂, WeierstrassCurve.Ψ₂Sq,
+      WeierstrassCurve.Ψ₂Sq_eq, WeierstrassCurve.twoTorsionPolynomial,
+      WeierstrassCurve.twoTorsionPolynomial_discr, Cubic.discr_eq_prod_three_roots]
+    match: same
+    note: >-
+      (1) is b_relation and c_relation. (2) is C_Ψ₂Sq, where ψ₂ is 2Y + a₁X + a₃ and
+      Ψ₂Sq is the cubic polynomial. (3) follows from twoTorsionPolynomial_discr, which
+      says that the discriminant of this cubic polynomial is 16Δ, and from the general
+      formula Cubic.discr_eq_prod_three_roots.
+    checked: 2026-12-26
+def:weierstrass-points:
+  - decl: [WeierstrassCurve.Projective.polynomial,
+      WeierstrassCurve.Projective.PointClass, WeierstrassCurve.Projective.Equation,
+      WeierstrassCurve.Projective.Nonsingular,
+      WeierstrassCurve.Projective.NonsingularLift, WeierstrassCurve.Affine.Equation,
+      WeierstrassCurve.Affine.Nonsingular]
+    match: definition
+    note: >-
+      Projective.polynomial is F_E. The conditions Equation and Nonsingular are for
+      vectors with three coordinates, and NonsingularLift is the condition on their
+      classes. Projective.PointClass also contains the class of the zero vector, which
+      satisfies the equation but is not nonsingular. Mathlib uses the condition Δ ≠ 0
+      where the page speaks of a nonsingular equation, (3).
+    checked: 2026-12-26
+prop:weierstrass-point-at-infinity:
+  - decl: [WeierstrassCurve.Projective.eval_polynomial,
+      WeierstrassCurve.Projective.equation_of_Z_eq_zero,
+      WeierstrassCurve.Projective.nonsingular_zero,
+      WeierstrassCurve.Projective.equiv_some_of_Z_ne_zero,
+      WeierstrassCurve.Projective.equation_of_Z_ne_zero,
+      WeierstrassCurve.Projective.equation_some,
+      WeierstrassCurve.Projective.nonsingular_some,
+      WeierstrassCurve.Affine.nonsingular_iff']
+    match: same
+    note: >-
+      (1) is eval_polynomial, equation_of_Z_eq_zero (for Z = 0 the equation says X³ =
+      0), and nonsingular_zero. (2) is equiv_some_of_Z_ne_zero with equation_some and
+      equation_of_Z_ne_zero, and (3) is nonsingular_some with Affine.nonsingular_iff'.
+      The statements are for vectors with three coordinates.
+    checked: 2026-12-26
+def:weierstrass-change:
+  - decl: [WeierstrassCurve.VariableChange, WeierstrassCurve.variableChange_def]
+    match: definition
+    note: >-
+      A VariableChange is a quadruple (u, r, s, t) with an invertible u, and C • W is
+      the page's E^τ for τ = C, with the same formulas for the coefficients.
+    checked: 2026-12-26
+prop:weierstrass-transformation:
+  - decl: [WeierstrassCurve.variableChange_b₂, WeierstrassCurve.variableChange_b₄,
+      WeierstrassCurve.variableChange_b₆, WeierstrassCurve.variableChange_b₈,
+      WeierstrassCurve.variableChange_c₄, WeierstrassCurve.variableChange_c₆,
+      WeierstrassCurve.variableChange_Δ]
+    match: partial
+    note: >-
+      The formulas for the quantities of E^τ. The identity of polynomials W_E(u²x + r,
+      u³y + u²sx + t) = u⁶ · W(x, y), where W belongs to E^τ, was not found in Mathlib
+      at this commit, but it is in Tau Ceti.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.VariableChange.toMatrix_def,
+      WeierstrassCurve.Projective.linearSubst_polynomial]
+    source: tauceti
+    match: partial
+    note: >-
+      The identity W_E(u²x + r, u³y + u²sx + t) = u⁶ · W(x, y), where W belongs to E^τ,
+      in its homogeneous form. That E^τ is the only equation with this property was not
+      found; it follows by a comparison of the coefficients.
+    checked: 2026-12-26
+prop:weierstrass-change-group:
+  - decl: [WeierstrassCurve.VariableChange.one_def,
+      WeierstrassCurve.VariableChange.mul_def, WeierstrassCurve.VariableChange.inv_def]
+    match: partial
+    note: >-
+      (1) and (2). The product has the opposite order: C * C' is the page's product τ'τ
+      for τ = C and τ' = C'. The group structure on VariableChange R and its action on
+      the Weierstrass equations over R, which contains (E^τ)^τ' = E^(ττ'), are instances
+      after these lemmas in the same file. The bijection between the points, (3), was
+      not found in Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.VariableChange.toMatrix_def,
+      WeierstrassCurve.Projective.equation_variableChange,
+      WeierstrassCurve.Projective.nonsingular_variableChange,
+      WeierstrassCurve.VariableChange.toMatrix_mul_toMatrix_inv,
+      WeierstrassCurve.VariableChange.toMatrix_inv_mul_toMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      (3): the linear map is the multiplication by the matrix C.toMatrix, a vector
+      satisfies the equation of C • W if and only if its image satisfies the one of W,
+      and the same holds for nonsingular vectors. With the link to Mathlib this gives
+      the whole statement.
+    checked: 2026-12-26
+thm:weierstrass-singular-point:
+  - decl: [WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero,
+      WeierstrassCurve.Affine.equation_iff_nonsingular,
+      WeierstrassCurve.Projective.nonsingular_zero, WeierstrassCurve.map_Δ]
+    match: partial
+    note: >-
+      (1): if Δ ≠ 0, then all affine points are nonsingular, and the point at infinity
+      is nonsingular for every equation. Over an extension field one uses this for the
+      base change, with map_Δ. (2) and (3) were not found in Mathlib at this commit, but
+      they are in Tau Ceti for perfect fields.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Affine.Δ_eq_zero_iff_exists_isSingular,
+      WeierstrassCurve.Affine.eq_of_isSingular_of_isSingular,
+      WeierstrassCurve.Affine.isSingular_iff_equation_and_not_nonsingular]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) and the case of a perfect field in (3): over a perfect field Δ = 0 if and only
+      if there is a singular point with coordinates in the field, and a curve over a
+      reduced ring has at most one singular point. The cases c₄ ≠ 0 and characteristic
+      different from 2 and 3 of (3) over a field that is not perfect are not among these
+      declarations.
+    checked: 2026-12-26
+def:weierstrass-node-cusp:
+  - decl: [WeierstrassCurve.nodePolynomial,
+      WeierstrassCurve.nodePolynomial_eq_of_isSingular,
+      WeierstrassCurve.Affine.equation_iff_mul_eq_cube_of_isSingular]
+    source: tauceti
+    match: related
+    note: >-
+      At a singular point (x₀, y₀) the polynomial nodePolynomial is c₄(T² + a₁T − (3x₀ +
+      a₂)), so its roots are the slopes α and β if c₄ ≠ 0. The third declaration is the
+      equation (y − αx)(y − βx) = x³ after the translation of the singular point to the
+      origin. A node and a cusp have no definitions of their own; the conditions are c₄
+      ≠ 0 and c₄ = 0. Such definitions were not found in Mathlib at this commit.
+    checked: 2026-12-26
+prop:weierstrass-node-cusp:
+  - decl: WeierstrassCurve.Affine.c₄_eq_of_isSingular
+    source: tauceti
+    match: same
+    note: >-
+      If α is a root of T² + a₁T − (3x₀ + a₂), then the other root is β = −a₁ − α, and
+      the declaration says c₄ = (2α + a₁)⁴ = (α − β)⁴. It holds over every commutative
+      ring. It was not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:weierstrass-normal-forms:
+  - decl: [WeierstrassCurve.toCharNeTwoNF, WeierstrassCurve.toCharNeTwoNF_spec,
+      WeierstrassCurve.toShortNF, WeierstrassCurve.toShortNF_spec,
+      WeierstrassCurve.c₄_of_isShortNF, WeierstrassCurve.c₆_of_isShortNF,
+      WeierstrassCurve.Δ_of_isShortNF, WeierstrassCurve.toCharThreeNF,
+      WeierstrassCurve.toCharThreeNF_spec_of_b₂_ne_zero,
+      WeierstrassCurve.toCharThreeNF_spec_of_b₂_eq_zero,
+      WeierstrassCurve.c₄_of_isCharThreeJNeZeroNF_of_char_three,
+      WeierstrassCurve.Δ_of_isCharThreeJNeZeroNF_of_char_three,
+      WeierstrassCurve.c₄_of_isShortNF_of_char_three,
+      WeierstrassCurve.Δ_of_isShortNF_of_char_three, WeierstrassCurve.toCharTwoNF,
+      WeierstrassCurve.toCharTwoJNeZeroNF_spec,
+      WeierstrassCurve.toCharTwoJEqZeroNF_spec,
+      WeierstrassCurve.c₄_of_isCharTwoJNeZeroNF_of_char_two,
+      WeierstrassCurve.Δ_of_isCharTwoJNeZeroNF_of_char_two,
+      WeierstrassCurve.c₄_of_isCharTwoJEqZeroNF_of_char_two,
+      WeierstrassCurve.Δ_of_isCharTwoJEqZeroNF_of_char_two]
+    match: same
+    note: >-
+      (1) and (2) are toCharNeTwoNF and toShortNF, over commutative rings in which 2, or
+      2 and 3, are invertible. Both changes of variables have u = 1, so the coefficients
+      on the page follow from the formulas for the quantities. In (3) the condition is
+      b₂ ≠ 0, and c₄ = b₂² in characteristic 3; in (4) it is a₁ ≠ 0, and c₄ = a₁⁴ in
+      characteristic 2.
+    checked: 2026-12-26
+def:elliptic-curve:
+  - decl: [WeierstrassCurve.IsElliptic, WeierstrassCurve.isUnit_Δ]
+    match: definition
+    note: >-
+      IsElliptic says that Δ is a unit of the ring of the coefficients. Over a field
+      this is the condition Δ ≠ 0 of the page.
+    checked: 2026-12-26
+
+# 03-j-invariant
+
+def:j-invariant:
+  - decl: [WeierstrassCurve.j, WeierstrassCurve.Δ', WeierstrassCurve.coe_Δ']
+    match: definition
+    note: >-
+      Defined for a Weierstrass equation over a commutative ring whose discriminant is a
+      unit, as Δ'⁻¹ * c₄ ^ 3, where Δ' is Δ as a unit.
+    checked: 2026-12-26
+prop:j-invariant-invariance:
+  - decl: [WeierstrassCurve.variableChange_j, WeierstrassCurve.map_j,
+      WeierstrassCurve.j_eq_zero_iff]
+    match: partial
+    note: >-
+      (1), where map_j is used for the extension field, and the first equivalence of
+      (2). The equivalence of j = 1728 and c₆ = 0 was not found in Mathlib at this
+      commit, but it is in Tau Ceti.
+    checked: 2026-12-26
+  - decl: WeierstrassCurve.j_eq_1728_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The second equivalence of (2), over a reduced commutative ring. With the link to
+      Mathlib this gives the whole statement.
+    checked: 2026-12-26
+prop:j-invariant-normal-forms:
+  - decl: [WeierstrassCurve.j_of_isShortNF, WeierstrassCurve.c₄_of_isShortNF,
+      WeierstrassCurve.c₆_of_isShortNF,
+      WeierstrassCurve.j_of_isCharThreeJNeZeroNF_of_char_three,
+      WeierstrassCurve.j_of_isShortNF_of_char_three,
+      WeierstrassCurve.j_of_isCharTwoJNeZeroNF_of_char_two,
+      WeierstrassCurve.j_of_isCharTwoJEqZeroNF_of_char_two]
+    match: partial
+    note: >-
+      All formulas for j. In (1) the criterion for j = 0 follows from c₄_of_isShortNF;
+      the one for j = 1728 needs in addition that j = 1728 if and only if c₆ = 0, which
+      was not found in Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-26
+  - decl: WeierstrassCurve.j_eq_1728_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The criterion for j = 1728 in (1), with c₆ = −864B. With the link to Mathlib this
+      gives the whole statement.
+    checked: 2026-12-26
+thm:elliptic-curve-given-j:
+  - decl: [WeierstrassCurve.ofJNe0Or1728, WeierstrassCurve.ofJNe0Or1728_Δ,
+      WeierstrassCurve.ofJNe0Or1728_j, WeierstrassCurve.ofJ0, WeierstrassCurve.ofJ0_Δ,
+      WeierstrassCurve.ofJ0_j, WeierstrassCurve.ofJ1728, WeierstrassCurve.ofJ1728_Δ,
+      WeierstrassCurve.ofJ1728_j, WeierstrassCurve.ofJ, WeierstrassCurve.ofJ_j]
+    match: partial
+    note: >-
+      (2) and (3) are ofJ0 and ofJ1728, and the last sentence is ofJ_j. For (1) Mathlib
+      has the equation Y² + kXY = X³ − 36k³X − k⁵ with k = j − 1728 and the discriminant
+      j²k⁹. The change of variables (k, 0, 0, 0) takes it to the equation of the page,
+      which is not in this file itself.
+    checked: 2026-12-26
+thm:j-invariant-classification:
+  - decl: [WeierstrassCurve.exists_variableChange_of_j_eq,
+      WeierstrassCurve.variableChange_j]
+    match: same
+    note: >-
+      The two directions, over a separably closed field.
+    checked: 2026-12-26
+cor:j-invariant-separable-extension:
+  - decl: [WeierstrassCurve.exists_variableChange_of_j_eq,
+      WeierstrassCurve.variableChange_j, WeierstrassCurve.map_j]
+    match: partial
+    note: >-
+      Applied over a separable closure of K, the first declaration gives an isomorphism
+      there, and the other two give the converse. What is missing is the step to a
+      finite separable extension, which is generated by the four elements u, r, s, t.
+    checked: 2026-12-26
+def:elliptic-curve-automorphism:
+  - decl: [WeierstrassCurve.autGroup, WeierstrassCurve.negVariableChange,
+      WeierstrassCurve.negVariableChange_smul_self]
+    source: tauceti
+    match: definition
+    note: >-
+      autGroup is the stabiliser of the curve under the action of the changes of
+      variables, and negVariableChange is ι. The product of the changes of variables has
+      the opposite order. A definition of this group was not found in Mathlib at this
+      commit.
+    checked: 2026-12-26
+thm:elliptic-curve-automorphisms:
+  - decl: [WeierstrassCurve.eq_one_or_eq_negVariableChange_of_smul_eq,
+      WeierstrassCurve.negVariableChange_smul_self,
+      WeierstrassCurve.negVariableChange_ne_one, WeierstrassCurve.autGroupMulEquiv,
+      WeierstrassCurve.VariableChange.eq_mk_u_of_isShortNF,
+      WeierstrassCurve.variableChange_a₄_of_isShortNF,
+      WeierstrassCurve.variableChange_a₆_of_isShortNF]
+    source: tauceti
+    match: partial
+    note: >-
+      (1), with the order 2 of the group, over an integral domain; and (2), since a
+      change of variables between equations y² = x³ + Ax + B is (u, 0, 0, 0) and
+      multiplies A by u⁻⁴ and B by u⁻⁶. The automorphisms in characteristic 2 and 3,
+      that is (3) and (4), and the orders 4, 6, 12, and 24 were found neither in Tau
+      Ceti nor in Mathlib at these commits.
+    checked: 2026-12-26
+def:quadratic-twist-elliptic-curve:
+  - decl: WeierstrassCurve.quadraticTwistOf
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every Weierstrass equation over a commutative ring and for
+      the two coefficients of a polynomial T² − tT + n. The twist E_d of the page is
+      quadraticTwistOf 0 (−d/4). A definition was not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:quadratic-twists:
+  - decl: [WeierstrassCurve.isElliptic_quadraticTwistOf,
+      WeierstrassCurve.Δ_quadraticTwistOf, WeierstrassCurve.j_quadraticTwistOf,
+      WeierstrassCurve.map_quadraticTwistOf,
+      WeierstrassCurve.exists_smul_quadraticTwistOf_eq,
+      WeierstrassCurve.exists_eq_sq_mul_of_smul_quadraticTwistOf,
+      WeierstrassCurve.exists_smul_quadraticTwistOf_eq_of_j_eq,
+      WeierstrassCurve.exists_smul_quadraticTwistOf_zero_neg_discrim_eq]
+    source: tauceti
+    match: general
+    note: >-
+      The twist E_d of the page is quadraticTwistOf 0 (−d/4). (1) is given by the first
+      five declarations, where the fifth one is used over the field L with b = 0. (2) is
+      the fifth and the sixth one. (3) is the last two: the twist with the parameters t
+      and n is isomorphic to quadraticTwistOf 0 (−(t² − 4n)). The equation E need not
+      have a₁ = a₃ = 0, and the last but one declaration holds in every characteristic.
+      Quadratic twists were not found in Mathlib at this commit.
+    checked: 2026-12-26
+
+# 04-group-law
+
+def:weierstrass-negation:
+  - decl: [WeierstrassCurve.Affine.negY, WeierstrassCurve.Affine.Point.neg,
+      WeierstrassCurve.Affine.Point.neg_some, WeierstrassCurve.Affine.Point.neg_zero]
+    match: definition
+    note: >-
+      The type Affine.Point contains the point at infinity and the nonsingular affine
+      points, while the page defines −P for all affine points; for these there is negY.
+    checked: 2026-12-26
+lem:weierstrass-negation:
+  - decl: [WeierstrassCurve.Affine.equation_neg,
+      WeierstrassCurve.Affine.nonsingular_neg, WeierstrassCurve.Affine.negY_negY,
+      WeierstrassCurve.Affine.Y_eq_of_X_eq,
+      WeierstrassCurve.Affine.evalEval_polynomialY]
+    match: same
+    note: >-
+      (1) is the first three declarations and (2) the fourth one. For (3), the value of
+      W_y at (x₀, y₀) is 2y₀ + a₁x₀ + a₃, which is y₀ − negY x₀ y₀.
+    checked: 2026-12-26
+lem:weierstrass-chord-tangent:
+  - decl: [WeierstrassCurve.Affine.slope_of_X_ne, WeierstrassCurve.Affine.slope_of_Y_ne,
+      WeierstrassCurve.Affine.Y_eq_of_Y_ne, WeierstrassCurve.Affine.addPolynomial,
+      WeierstrassCurve.Affine.addPolynomial_slope,
+      WeierstrassCurve.Affine.equation_negAdd,
+      WeierstrassCurve.Affine.nonsingular_negAdd]
+    match: same
+    note: >-
+      The slope is defined for all pairs of points, and it is 0 for P₂ = −P₁, which the
+      statements exclude. (1) is the first three declarations, (2) is
+      addPolynomial_slope, and (3) is nonsingular_negAdd. In Mathlib negAddY is the
+      value ℓ(x₃).
+    checked: 2026-12-26
+def:weierstrass-addition:
+  - decl: [WeierstrassCurve.Affine.addX, WeierstrassCurve.Affine.addY,
+      WeierstrassCurve.Affine.Point.add, WeierstrassCurve.Affine.Point.add_of_Y_eq,
+      WeierstrassCurve.Affine.Point.add_some]
+    match: definition
+    note: >-
+      The type Affine.Point consists of the point at infinity and the nonsingular affine
+      points, as the set E_ns(K) of the page.
+    checked: 2026-12-26
+def:weierstrass-coordinate-ring:
+  - decl: [WeierstrassCurve.Affine.CoordinateRing,
+      WeierstrassCurve.Affine.CoordinateRing.basis,
+      WeierstrassCurve.Affine.CoordinateRing.norm_smul_basis]
+    match: definition
+    note: >-
+      Over a commutative ring. The norm is Algebra.norm for the algebra K[E] over K[x],
+      and norm_smul_basis is the formula by which the page defines it.
+    checked: 2026-12-26
+prop:weierstrass-coordinate-ring:
+  - decl: [WeierstrassCurve.Affine.CoordinateRing.exists_smul_basis_eq,
+      WeierstrassCurve.Affine.CoordinateRing.smul_basis_eq_zero,
+      WeierstrassCurve.Affine.CoordinateRing.degree_norm_smul_basis,
+      WeierstrassCurve.Affine.CoordinateRing.degree_norm_ne_one]
+    match: partial
+    note: >-
+      (1), and the degree of the norm in (3). That the coordinate ring over an integral
+      domain is an integral domain, a part of (4), is an instance in the same file. The
+      automorphism in (2) was not found in Mathlib at this commit, but it is in Tau
+      Ceti. The description of the invertible elements in (3) and (4) was not found.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Affine.CoordinateRing.conj,
+      WeierstrassCurve.Affine.CoordinateRing.conj_mk_Y,
+      WeierstrassCurve.Affine.CoordinateRing.conj_mk_C,
+      WeierstrassCurve.Affine.CoordinateRing.conj_conj,
+      WeierstrassCurve.Affine.CoordinateRing.mul_conj]
+    source: tauceti
+    match: partial
+    note: >-
+      (2), over a commutative ring. The formula N(gh) = N(g)N(h) holds in Mathlib
+      because its norm is a homomorphism of monoids.
+    checked: 2026-12-26
+lem:weierstrass-point-ideals:
+  - decl: [WeierstrassCurve.Affine.CoordinateRing.XYIdeal,
+      WeierstrassCurve.Affine.CoordinateRing.quotientXYIdealEquiv,
+      WeierstrassCurve.Affine.CoordinateRing.XYIdeal_neg_mul,
+      WeierstrassCurve.Affine.CoordinateRing.XYIdeal_mul_XYIdeal,
+      WeierstrassCurve.Affine.Point.toClass_eq_zero]
+    match: partial
+    note: >-
+      The quotient of K[E] by I_P is K; (2); (3) in the form (x − x₃) · I₁ · I₂ = (y −
+      ℓ) · I₃, where I₁, I₂, and I₃ are the ideals of P₁, P₂, and −P₃, which is
+      equivalent to it by (2); and (4) for nonsingular points. The case of a singular
+      point in (4) and the image of I_P under the automorphism are missing.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Affine.CoordinateRing.ker_evalAlgHom_eq_XYIdeal,
+      WeierstrassCurve.Affine.CoordinateRing.XYIdeal_isMaximal_of_equation]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two sentences of (1): I_P is the kernel of the evaluation at P, and it
+      is a maximal ideal.
+    checked: 2026-12-26
+def:class-group-integral-domain:
+  - decl: [ClassGroup, ClassGroup.mk, toPrincipalIdeal]
+    match: definition
+    note: >-
+      The quotient of the group of the invertible fractional ideals in the field of
+      fractions by the image of toPrincipalIdeal.
+    checked: 2026-12-26
+thm:weierstrass-group-law:
+  - decl: [WeierstrassCurve.Affine.Point.toClass,
+      WeierstrassCurve.Affine.Point.toClass_zero,
+      WeierstrassCurve.Affine.Point.toClass_some,
+      WeierstrassCurve.Affine.Point.toClass_injective,
+      WeierstrassCurve.Affine.Point.neg_some]
+    match: same
+    note: >-
+      toClass is κ, a homomorphism into the class group written additively, and
+      toClass_injective is its injectivity. The structure of an abelian group on
+      Affine.Point is the instance after it in the same file. The definition of toClass
+      already contains κ(P + Q) = κ(P)κ(Q), and the associative law is deduced from it,
+      as on the page.
+    checked: 2026-12-26
+cor:weierstrass-collinear:
+  - decl: WeierstrassCurve.Affine.Point.some_add_some_add_some_eq_zero_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The case of three affine points, with a line y = ℓx + ν and the factorisation of
+      W_E(x, ℓx + ν) instead of the multiplicities. The case in which one of the points
+      is O, that is the vertical lines and the line at infinity, is missing. The
+      statement was not found in Mathlib at this commit.
+    checked: 2026-12-26
+cor:weierstrass-group-functorial:
+  - decl: [WeierstrassCurve.Affine.Point.map,
+      WeierstrassCurve.Affine.Point.map_injective]
+    match: partial
+    note: >-
+      (1): the map of the points for a homomorphism of fields is an injective
+      homomorphism of groups. (2) and (3) were not found in Mathlib at this commit, but
+      they are in Tau Ceti.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Affine.Point.addEquivVariableChange,
+      WeierstrassCurve.Affine.Point.coe_addEquivVariableChange,
+      WeierstrassCurve.Affine.Point.equivVariableChange_zero,
+      WeierstrassCurve.Affine.Point.equivVariableChange_some,
+      WeierstrassCurve.Affine.Point.equivVariableChange_one,
+      WeierstrassCurve.Affine.Point.equivVariableChange_mul,
+      WeierstrassCurve.negVariableChange]
+    source: tauceti
+    match: partial
+    note: >-
+      (2), and (3) for a change of variables C with C • W = W. That ι acts by P ↦ −P
+      follows from equivVariableChange_some and the coefficients of negVariableChange.
+      With the link to Mathlib this gives the whole statement.
+    checked: 2026-12-26
+thm:weierstrass-class-group:
+  - decl: [WeierstrassCurve.Affine.Point.toClassEquiv,
+      WeierstrassCurve.Affine.Point.toClassEquiv_apply,
+      WeierstrassCurve.Affine.Point.toClass_surjective]
+    source: tauceti
+    match: same
+    note: >-
+      For every Weierstrass equation over a field, as on the page. Mathlib has the
+      injective homomorphism toClass; that it is surjective was not found in Mathlib at
+      this commit.
+    checked: 2026-12-26
+thm:singular-cubic-group:
+  - decl: [WeierstrassCurve.Affine.Point.cuspAddEquiv,
+      WeierstrassCurve.Affine.Point.cuspAddEquiv_some,
+      WeierstrassCurve.Affine.Point.nodeAddEquiv,
+      WeierstrassCurve.Affine.Point.val_toMul_nodeAddEquiv_some,
+      WeierstrassCurve.nodePolynomial_eq_of_isSingular,
+      WeierstrassCurve.pointCount_eq_card_point_add_one_of_isSingular,
+      WeierstrassCurve.frobeniusTrace_eq_zero_of_c₄_eq_zero,
+      WeierstrassCurve.frobeniusTrace_eq_one_of_splits,
+      WeierstrassCurve.frobeniusTrace_eq_neg_one_of_not_splits]
+    source: tauceti
+    match: partial
+    note: >-
+      (1) is cuspAddEquiv, with the formula of the page. (2) is nodeAddEquiv, which maps
+      (x, y) to ξ/η, the inverse of the value on the page. (4) is given by the other
+      declarations: frobeniusTrace is q + 1 minus the number of all points over K, the
+      singular point included, and it is 0, 1, or −1 in the three cases. The isomorphism
+      (3) with the group of the elements of norm 1 was not found. No part of the theorem
+      was found in Mathlib at this commit.
+    checked: 2026-12-26
+
+# 05-division-polynomials
+
+lem:weierstrass-first-coordinates:
+  - decl: [WeierstrassCurve.addSubMap,
+      WeierstrassCurve.Affine.Point.addSubMap_sym2x_some_some,
+      WeierstrassCurve.Affine.Point.sym2x_add_sub_eq_addSubMap_sym2x,
+      WeierstrassCurve.Affine.den_duplication_eq,
+      WeierstrassCurve.Affine.den_duplication_ne_zero_or_num_duplication_ne_zero,
+      WeierstrassCurve.Affine.Point.xRep_add_self_of_Y_ne,
+      WeierstrassCurve.Affine.Point.xRep_add_self_of_Y_eq]
+    match: partial
+    note: >-
+      (1) is the case x₁ ≠ x₂ of sym2x_add_sub_eq_addSubMap_sym2x: the vectors (x₊x₋, x₊
+      + x₋, 1) and the values of addSubMap are proportional, and the third value is (x₁
+      − x₂)². The other declarations are (3), except the equation G(x₁) = W_x(P)² for
+      D(x₁) = 0; there Mathlib has only that G(x₁) ≠ 0. The polynomial H in (2) and (4)
+      was not found.
+    checked: 2026-12-26
+def:division-polynomials:
+  - decl: [WeierstrassCurve.preΨ', WeierstrassCurve.preΨ'_even,
+      WeierstrassCurve.preΨ'_odd, WeierstrassCurve.Ψ₂Sq, WeierstrassCurve.Ψ₃,
+      WeierstrassCurve.preΨ₄, WeierstrassCurve.Ψ, WeierstrassCurve.Ψ_ofNat,
+      WeierstrassCurve.ΨSq, WeierstrassCurve.ΨSq_ofNat, WeierstrassCurve.Φ,
+      WeierstrassCurve.Φ_ofNat, WeierstrassCurve.ψ,
+      WeierstrassCurve.Affine.CoordinateRing.mk_ψ]
+    match: definition
+    note: >-
+      The polynomials p_n, ψ_n, q_n, and φ_n of the page are preΨ' n, Ψ n, ΨSq n, and Φ
+      n; D is Ψ₂Sq. In Mathlib the index of the last three is an integer, and their
+      values at negative integers follow from the symmetry. The polynomial that Mathlib
+      calls ψ n is another one, defined by a recursion in R[x, y]; it has the same image
+      as Ψ n in the coordinate ring by mk_ψ.
+    checked: 2026-12-26
+prop:division-polynomials-degree:
+  - decl: [WeierstrassCurve.natDegree_preΨ'_le, WeierstrassCurve.coeff_preΨ',
+      WeierstrassCurve.natDegree_ΨSq_le, WeierstrassCurve.coeff_ΨSq,
+      WeierstrassCurve.natDegree_Φ_le, WeierstrassCurve.coeff_Φ]
+    match: same
+    note: >-
+      (1), (2), and (3) in order, over every commutative ring.
+    checked: 2026-12-26
+lem:generic-point-multiples:
+  - decl: [WeierstrassCurve.Universal.Affine.zsmul_point_ne_zero,
+      WeierstrassCurve.Universal.Affine.zsmul_point_eq_smulX_smulY,
+      WeierstrassCurve.Universal.Affine.smulX_eq_smulX_iff]
+    source: tauceti
+    match: same
+    note: >-
+      For the universal Weierstrass equation over the polynomial ring in a₁, a₂, a₃, a₄,
+      a₆ over ℤ and all integers n ≠ 0. The last declaration says that smulX m = smulX n
+      if and only if m = ±n. The lemma was not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:division-polynomials-relations:
+  - decl: [WeierstrassCurve.ψ, WeierstrassCurve.Affine.CoordinateRing.mk_ψ,
+      IsEllipticSequence.normEDS]
+    match: partial
+    note: >-
+      (3). Mathlib defines its polynomials ψ in R[x, y] as the sequence normEDS for
+      three initial values. The last declaration, for the integers m, n, and 1, is the
+      identity (3) for them in R[x, y], and by mk_ψ they have the same images in R[x,
+      y]/(W_E) as the polynomials ψ_n of the page. (1) and (2) were not found in Mathlib
+      at this commit, but they are in Tau Ceti.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Universal.polyToField_ψ_ne_zero,
+      WeierstrassCurve.Universal.Affine.zsmul_point_eq_smulX_smulY,
+      WeierstrassCurve.Universal.Affine.smulX_eq,
+      WeierstrassCurve.Universal.Affine.smulX_sub_smulX]
+    source: tauceti
+    match: partial
+    note: >-
+      smulX n is φ_n(γ)/ψ_n(γ)², the first coordinate of nγ. (1) is the first three
+      declarations and (2) is the last one, for integers m, n ≠ 0. With the link to
+      Mathlib this gives the whole statement.
+    checked: 2026-12-26
+thm:division-polynomials-multiples:
+  - decl: [WeierstrassCurve.nonsingular_smulEval,
+      WeierstrassCurve.eval_ΨSq_eq_zero_iff_zsmul_eq_zero,
+      WeierstrassCurve.evalEval_ψ_eq_zero_of_zsmul_eq_zero,
+      WeierstrassCurve.zsmul_eq_zero_of_evalEval_ψ_eq_zero,
+      WeierstrassCurve.zsmul_point_eq_smulEval,
+      WeierstrassCurve.zsmul_fromAffine_eq_zero_iff]
+    source: tauceti
+    match: same
+    note: >-
+      For points in Jacobian coordinates and all integers n: nP is the class of (φ_n(P),
+      ω_n(P), ψ_n(P)), so its first affine coordinate is φ_n(P)/ψ_n(P)². The last
+      declaration goes over to affine points. (1) follows because the vector is
+      nonsingular: it cannot have φ_n(P) = ψ_n(P) = 0. The theorem was not found in
+      Mathlib at this commit, which has only the definition of the polynomials.
+    checked: 2026-12-26
+cor:division-polynomials-coprime:
+  - decl: [WeierstrassCurve.isCoprime_Φ_ΨSq, WeierstrassCurve.ΨSq_ne_zero_of_Δ_ne_zero]
+    source: tauceti
+    match: same
+    note: >-
+      Over a field, for all integers n, with n ≠ 0 in the second declaration. It was not
+      found in Mathlib at this commit.
+    checked: 2026-12-26
+
+# 06-torsion-points
+
+def:torsion-points-elliptic-curve:
+  - decl: AddSubgroup.torsionBy
+    match: definition
+    note: >-
+      For every abelian group written additively and every integer n. It is used for the
+      group Affine.Point of the curve over L.
+    checked: 2026-12-26
+prop:elliptic-curve-order-two:
+  - decl: [WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_of_add_self,
+      WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_iff,
+      WeierstrassCurve.twoTorsionPolynomial_discr_ne_zero_of_isElliptic]
+    match: partial
+    note: >-
+      If 2P = O, then D(x₀) = 0; and in characteristic different from 2 the roots of D
+      are the first coordinates of the points of order 2, and the discriminant of D is
+      not 0. The number of the points and the cases (2) and (3) were not found in
+      Mathlib at this commit, but they are in Tau Ceti.
+    checked: 2026-12-26
+  - decl: [WeierstrassCurve.Affine.Point.some_add_self_eq_zero_iff,
+      WeierstrassCurve.xCoord_mem_roots_twoTorsionPolynomial,
+      WeierstrassCurve.eq_of_xCoord_eq_of_mem_torsionBy_two,
+      WeierstrassCurve.natCard_torsionBy_two,
+      WeierstrassCurve.torsionBy_two_eq_bot_iff_of_char_two,
+      WeierstrassCurve.natCard_torsionBy_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first criterion; for (1), the first coordinate is an injective map from the
+      points of order 2 to the roots of D, and there is one more element in E[2](K) than
+      there are roots; and for (2) and (3), in characteristic 2 there are at most 2
+      elements, and over an algebraically closed field E[2] = {O} if and only if a₁ = 0,
+      where c₄ = a₁⁴. With the link to Mathlib this gives the whole statement.
+    checked: 2026-12-26
+prop:elliptic-curve-order-three:
+  - decl: [WeierstrassCurve.eval_Ψ₃_eq_zero_iff_nsmul_eq_zero,
+      WeierstrassCurve.Affine.Point.some_add_some_add_some_eq_zero_iff,
+      WeierstrassCurve.torsionBy_three_eq_bot_iff_of_char_three,
+      WeierstrassCurve.natCard_torsionBy_le]
+    source: tauceti
+    match: partial
+    note: >-
+      (1), where the second declaration is used for P₁ = P₂ = P₃ and only for lines y =
+      ℓx + ν; that a vertical line does not meet the curve three times in P is missing.
+      (2): in characteristic 3 there are at most 3 elements, and over an algebraically
+      closed field E[3] = {O} if and only if b₂ = 0, where c₄ = b₂². The statement was
+      not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:elliptic-curve-divisible:
+  - decl: [TauCeti.Isogeny.Hom.pointMap_surjective, TauCeti.Isogeny.Hom.zsmul_pointMap,
+      TauCeti.Isogeny.Hom.id_pointMap, TauCeti.Isogeny.Hom.zsmul_id_injective]
+    source: tauceti
+    match: same
+    note: >-
+      A homomorphism of elliptic curves over an algebraically closed field that is not
+      zero is surjective on the points. The multiplication by n is n • id, which is not
+      zero for n ≠ 0. The theorem was not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:elliptic-curve-torsion-number:
+  - decl: [WeierstrassCurve.finite_torsionBy, WeierstrassCurve.natCard_torsionBy,
+      WeierstrassCurve.natCard_torsionBy_lt]
+    source: tauceti
+    match: general
+    note: >-
+      The number n² is proved over every separably closed field in which n is not 0. If
+      the characteristic divides n ≠ 0, then the number is smaller than n², over every
+      field. The theorem was not found in Mathlib at this commit.
+    checked: 2026-12-26
+thm:elliptic-curve-torsion-structure:
+  - decl: WeierstrassCurve.torsion_addEquiv_prod
+    source: tauceti
+    match: general
+    note: >-
+      Over every separably closed field in which n is not 0. It was not found in Mathlib
+      at this commit.
+    checked: 2026-12-26
+thm:division-polynomials-separable:
+  - decl: [WeierstrassCurve.separable_preΨ,
+      WeierstrassCurve.mem_range_baseChange_of_zsmul_eq_zero_of_isSepClosed,
+      WeierstrassCurve.torsion_addEquiv_prod]
+    source: tauceti
+    match: same
+    note: >-
+      (1) holds there for all integers n that are not 0 in the field. (2) is the last
+      two declarations. The theorem was not found in Mathlib at this commit.
+    checked: 2026-12-26

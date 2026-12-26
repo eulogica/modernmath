@@ -2413,6 +2413,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddSubgroup.torsionBy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "def",
+  "line": 971,
+  "labels": [
+   "def:torsion-points-elliptic-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AdjoinRoot.instField",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
@@ -16760,6 +16773,7 @@
   "kind": "def",
   "line": 91,
   "labels": [
+   "def:class-group-integral-domain",
    "def:ideal-class-group"
   ],
   "sha256": null,
@@ -16774,6 +16788,19 @@
   "line": 183,
   "labels": [
    "def:ideal-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup.mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "def:class-group-integral-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -27300,6 +27327,19 @@
   "line": 59,
   "labels": [
    "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cubic.discr_eq_prod_three_roots",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CubicDiscriminant.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "lem:weierstrass-quantities"
   ],
   "sha256": null,
   "group": 2,
@@ -59274,6 +59314,19 @@
   "line": 387,
   "labels": [
    "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsEllipticSequence.normEDS",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EllipticDivisibilitySequence.lean",
+  "kind": "theorem",
+  "line": 928,
+  "labels": [
+   "thm:division-polynomials-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -138440,6 +138493,2137 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeierstrassCurve",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "structure",
+  "line": 76,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "abbrev",
+  "line": 89,
+  "labels": [
+   "def:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.XYIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.XYIdeal_mul_XYIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.XYIdeal_neg_mul",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.basis",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.degree_norm_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 457,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.degree_norm_smul_basis",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 419,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.exists_smul_basis_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.mk_ψ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 438,
+  "labels": [
+   "def:division-polynomials",
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.norm_smul_basis",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 406,
+  "labels": [
+   "def:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.quotientXYIdealEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.smul_basis_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Equation",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Nonsingular",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "def",
+  "line": 211,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.add",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 658,
+  "labels": [
+   "def:weierstrass-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.addSubMap_sym2x_some_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.add_of_Y_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 680,
+  "labels": [
+   "def:weierstrass-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.add_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 674,
+  "labels": [
+   "def:weierstrass-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "theorem",
+  "line": 734,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_of_add_self",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "theorem",
+  "line": 722,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 822,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 849,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.neg",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 622,
+  "labels": [
+   "def:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.neg_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 637,
+  "labels": [
+   "def:weierstrass-negation",
+   "thm:weierstrass-group-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.neg_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 633,
+  "labels": [
+   "def:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.sym2x_add_sub_eq_addSubMap_sym2x",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "def",
+  "line": 750,
+  "labels": [
+   "thm:weierstrass-group-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 783,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass_injective",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 795,
+  "labels": [
+   "thm:weierstrass-group-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 769,
+  "labels": [
+   "thm:weierstrass-group-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 764,
+  "labels": [
+   "thm:weierstrass-group-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.xRep_add_self_of_Y_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 930,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.xRep_add_self_of_Y_ne",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+  "kind": "lemma",
+  "line": 923,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Y_eq_of_X_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "lem:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Y_eq_of_Y_ne",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.addPolynomial",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "def",
+  "line": 219,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.addPolynomial_slope",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 269,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.addX",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:weierstrass-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.addY",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "def",
+  "line": 262,
+  "labels": [
+   "def:weierstrass-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.den_duplication_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 409,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.den_duplication_ne_zero_or_num_duplication_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 426,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.equation_iff_nonsingular",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "lemma",
+  "line": 249,
+  "labels": [
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "lemma",
+  "line": 243,
+  "labels": [
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.equation_neg",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "lem:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.equation_negAdd",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.evalEval_polynomialY",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "lem:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.negY",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "def:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.negY_negY",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "lem:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.nonsingular_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.nonsingular_neg",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "lem:weierstrass-negation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.nonsingular_negAdd",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 338,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.polynomial",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.slope_of_X_ne",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.slope_of_Y_ne",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "lem:weierstrass-chord-tangent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.C_Ψ₂Sq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.IsElliptic",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "class",
+  "line": 366,
+  "labels": [
+   "def:elliptic-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.Equation",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.Nonsingular",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "def",
+  "line": 370,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.NonsingularLift",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "def",
+  "line": 465,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.PointClass",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "abbrev",
+  "line": 153,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.equation_of_Z_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.equation_of_Z_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 281,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.equation_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.equiv_some_of_Z_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.eval_polynomial",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.nonsingular_some",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "prop:weierstrass-point-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.nonsingular_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "lemma",
+  "line": 404,
+  "labels": [
+   "prop:weierstrass-point-at-infinity",
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.polynomial",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Projective/Basic.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "def:weierstrass-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:weierstrass-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.inv_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.mul_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.one_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.addSubMap",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "lem:weierstrass-first-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.b_relation",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.baseChange",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.b₂",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.b₄",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.b₆",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.b₈",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c_relation",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.coe_Δ'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 382,
+  "labels": [
+   "def:j-invariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.coeff_preΨ'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.coeff_Φ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 429,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.coeff_ΨSq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 353,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄_of_isCharThreeJNeZeroNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄_of_isCharTwoJEqZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄_of_isCharTwoJNeZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 513,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄_of_isShortNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:j-invariant-normal-forms",
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₄_of_isShortNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₆",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.c₆_of_isShortNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:j-invariant-normal-forms",
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.exists_variableChange_of_j_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/IsomOfJ.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "cor:j-invariant-separable-extension",
+   "thm:j-invariant-classification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.isUnit_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 371,
+  "labels": [
+   "def:elliptic-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 388,
+  "labels": [
+   "def:j-invariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 398,
+  "labels": [
+   "prop:j-invariant-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_of_isCharThreeJNeZeroNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_of_isCharTwoJEqZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 623,
+  "labels": [
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_of_isCharTwoJNeZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 530,
+  "labels": [
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_of_isShortNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.j_of_isShortNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.map_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 477,
+  "labels": [
+   "cor:j-invariant-separable-extension",
+   "prop:j-invariant-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.map_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 272,
+  "labels": [
+   "def:weierstrass-equation",
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.natDegree_preΨ'_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 236,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.natDegree_Φ_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 423,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.natDegree_ΨSq_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean",
+  "kind": "lemma",
+  "line": 347,
+  "labels": [
+   "prop:division-polynomials-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ0",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ0_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ0_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ1728",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ1728_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ1728_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJNe0Or1728",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJNe0Or1728_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJNe0Or1728_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ofJ_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "thm:elliptic-curve-given-j"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.preΨ'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.preΨ'_even",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.preΨ'_odd",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.preΨ₄",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharNeTwoNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharNeTwoNF_spec",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "instance",
+  "line": 166,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharThreeNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "def",
+  "line": 412,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharThreeNF_spec_of_b₂_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharThreeNF_spec_of_b₂_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharTwoJEqZeroNF_spec",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 652,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharTwoJNeZeroNF_spec",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 667,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toCharTwoNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "def",
+  "line": 680,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toShortNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.toShortNF_spec",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "instance",
+  "line": 267,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.twoTorsionPolynomial",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 304,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.twoTorsionPolynomial_discr",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.twoTorsionPolynomial_discr_ne_zero_of_isElliptic",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "lemma",
+  "line": 445,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_b₂",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_b₄",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_b₆",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_b₈",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_c₄",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_c₆",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "def:weierstrass-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_j",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "cor:j-invariant-separable-extension",
+   "prop:j-invariant-invariance",
+   "thm:j-invariant-classification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:weierstrass-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "def:j-invariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_of_isCharThreeJNeZeroNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_of_isCharTwoJEqZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_of_isCharTwoJNeZeroNF_of_char_two",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_of_isShortNF",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_of_isShortNF_of_char_three",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:weierstrass-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Φ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 349,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Φ_ofNat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Ψ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ΨSq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ΨSq_ofNat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Ψ_ofNat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 296,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Ψ₂Sq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:division-polynomials",
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Ψ₂Sq_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.Ψ₃",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:division-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ψ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 401,
+  "labels": [
+   "def:division-polynomials",
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeierstrassCurve.ψ₂",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Basic.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WellFounded.apply'",
   "source": "mathlib",
   "file": "Mathlib/Order/RelClasses.lean",
@@ -163667,6 +165851,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "toPrincipalIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:class-group-integral-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "toTopologicalSpace_prod",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
@@ -176875,6 +179072,58 @@
   "line": 76,
   "labels": [
    "def:barrier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Isogeny.Hom.id_pointMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Hom/PointMap.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:elliptic-curve-divisible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Isogeny.Hom.pointMap_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Hom/Ring.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:elliptic-curve-divisible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Isogeny.Hom.zsmul_id_injective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/Hom.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:elliptic-curve-divisible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Isogeny.Hom.zsmul_pointMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Hom/PointMap.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:elliptic-curve-divisible"
   ],
   "sha256": null,
   "group": 2,
@@ -195003,6 +197252,1120 @@
   "line": 73,
   "labels": [
    "thm:tvs-banach-alaoglu"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.XYIdeal_isMaximal_of_equation",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/XYIdealMaximal.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.conj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.conj_conj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.conj_mk_C",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.conj_mk_Y",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.ker_evalAlgHom_eq_XYIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/XYIdealMaximal.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "lem:weierstrass-point-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.CoordinateRing.mul_conj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean",
+  "kind": "lemma",
+  "line": 198,
+  "labels": [
+   "prop:weierstrass-coordinate-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.addEquivVariableChange",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.coe_addEquivVariableChange",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.cuspAddEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Singular.lean",
+  "kind": "def",
+  "line": 563,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.cuspAddEquiv_some",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Singular.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.equivVariableChange_mul",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.equivVariableChange_one",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.equivVariableChange_some",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.equivVariableChange_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "cor:weierstrass-group-functorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.nodeAddEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Singular.lean",
+  "kind": "def",
+  "line": 597,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.some_add_self_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.some_add_some_add_some_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Collinear.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "cor:weierstrass-collinear",
+   "prop:elliptic-curve-order-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClassEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/ToClass.lean",
+  "kind": "def",
+  "line": 500,
+  "labels": [
+   "thm:weierstrass-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClassEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/ToClass.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:weierstrass-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.toClass_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/ToClass.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "thm:weierstrass-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Point.val_toMul_nodeAddEquiv_some",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Singular.lean",
+  "kind": "theorem",
+  "line": 606,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.c₄_eq_of_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:weierstrass-node-cusp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.eq_of_isSingular_of_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.equation_iff_mul_eq_cube_of_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "def:weierstrass-node-cusp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.isSingular_iff_equation_and_not_nonsingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Affine.Δ_eq_zero_iff_exists_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "thm:weierstrass-singular-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.equation_variableChange",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.linearSubst_polynomial",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Projective.nonsingular_variableChange",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.Affine.smulX_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "lemma",
+  "line": 379,
+  "labels": [
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.Affine.smulX_eq_smulX_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "lemma",
+  "line": 443,
+  "labels": [
+   "lem:generic-point-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.Affine.smulX_sub_smulX",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "lemma",
+  "line": 398,
+  "labels": [
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.Affine.zsmul_point_eq_smulX_smulY",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 626,
+  "labels": [
+   "lem:generic-point-multiples",
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.Affine.zsmul_point_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "lemma",
+  "line": 678,
+  "labels": [
+   "lem:generic-point-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Universal.polyToField_ψ_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Universal.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "thm:division-polynomials-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.eq_mk_u_of_isShortNF",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.toMatrix_def",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:weierstrass-change-group",
+   "prop:weierstrass-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.toMatrix_inv_mul_toMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.VariableChange.toMatrix_mul_toMatrix_inv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:weierstrass-change-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.autGroup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean",
+  "kind": "abbrev",
+  "line": 219,
+  "labels": [
+   "def:elliptic-curve-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.autGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean",
+  "kind": "def",
+  "line": 305,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.eq_of_xCoord_eq_of_mem_torsionBy_two",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.eq_one_or_eq_negVariableChange_of_smul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.evalEval_ψ_eq_zero_of_zsmul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1100,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.eval_ΨSq_eq_zero_iff_zsmul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1118,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.eval_Ψ₃_eq_zero_iff_nsmul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1207,
+  "labels": [
+   "prop:elliptic-curve-order-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.exists_eq_sq_mul_of_smul_quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.exists_smul_quadraticTwistOf_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.exists_smul_quadraticTwistOf_eq_of_j_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.exists_smul_quadraticTwistOf_zero_neg_discrim_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.finite_torsionBy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/KernelCard.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:elliptic-curve-torsion-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.frobeniusTrace_eq_neg_one_of_not_splits",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.frobeniusTrace_eq_one_of_splits",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.frobeniusTrace_eq_zero_of_c₄_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.isCoprime_Φ_ΨSq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Coprimality.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:division-polynomials-coprime"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.isElliptic_quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.j_eq_1728_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:j-invariant-invariance",
+   "prop:j-invariant-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.j_quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.map_quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.mem_range_baseChange_of_zsmul_eq_zero_of_isSepClosed",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/IsSepClosed.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:division-polynomials-separable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.natCard_torsionBy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/IsSepClosed.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:elliptic-curve-torsion-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.natCard_torsionBy_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:elliptic-curve-order-three",
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.natCard_torsionBy_lt",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "thm:elliptic-curve-torsion-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.natCard_torsionBy_two",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.negVariableChange",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/VariableChange/Basic.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "cor:weierstrass-group-functorial",
+   "def:elliptic-curve-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.negVariableChange_ne_one",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/VariableChange/Basic.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.negVariableChange_smul_self",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/VariableChange/Basic.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "def:elliptic-curve-automorphism",
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.nodePolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/NodePolynomial.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:weierstrass-node-cusp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.nodePolynomial_eq_of_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/NodePolynomial.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "def:weierstrass-node-cusp",
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.nonsingular_smulEval",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1072,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.pointCount_eq_card_point_add_one_of_isSingular",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:singular-cubic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "def:quadratic-twist-elliptic-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.separable_preΨ",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/DivisionPolynomialSeparable.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:division-polynomials-separable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.torsionBy_three_eq_bot_iff_of_char_three",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:elliptic-curve-order-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.torsionBy_two_eq_bot_iff_of_char_two",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.torsion_addEquiv_prod",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/Torsion/Structure.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:division-polynomials-separable",
+   "thm:elliptic-curve-torsion-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_a₄_of_isShortNF",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.variableChange_a₆_of_isShortNF",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "thm:elliptic-curve-automorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.xCoord_mem_roots_twoTorsionPolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:elliptic-curve-order-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.zsmul_eq_zero_of_evalEval_ψ_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1087,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.zsmul_fromAffine_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "lemma",
+  "line": 1175,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.zsmul_point_eq_smulEval",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+  "kind": "theorem",
+  "line": 1029,
+  "labels": [
+   "thm:division-polynomials-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.Δ_quadraticTwistOf",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "thm:quadratic-twists"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeierstrassCurve.ΨSq_ne_zero_of_Δ_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Coprimality.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "cor:division-polynomials-coprime"
   ],
   "sha256": null,
   "group": 2,

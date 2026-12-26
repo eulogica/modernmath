@@ -170,4 +170,6 @@ equation $nP=Q$. They were written for this page.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the polynomial $D$ is called `twoTorsionPolynomial`, and the criterion for the points of order $2$ is in the file `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean` (by David Kurniadi Angdinata).
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the polynomial $D$ is called `twoTorsionPolynomial`, and the criterion for the points of order $2$ is in the file `Affine/Point.lean` of the folder `AlgebraicGeometry/EllipticCurve` (by David Kurniadi Angdinata).
+
+The theorems on the number and the structure of the torsion points were not found in Mathlib at this commit, but they are in Tau Ceti (by the Tau Ceti contributors), in the subfolder `Isogeny/MulByInt` of its folder with the same name. The proofs there use isogenies and the degree of the multiplication by $n$, and not only the division polynomials.

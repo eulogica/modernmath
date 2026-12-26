@@ -278,5 +278,7 @@ that have the same $j$-invariant and are not isomorphic over the ground field (C
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the $j$-invariant is defined in the file `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean` (by Kevin Buzzard and David Kurniadi Angdinata) for a Weierstrass equation over a commutative ring whose discriminant is a unit. The curves with a given $j$-invariant are in
-`Mathlib/AlgebraicGeometry/EllipticCurve/ModelsWithJ.lean`, and the theorem for separably closed fields is in `Mathlib/AlgebraicGeometry/EllipticCurve/IsomOfJ.lean`. The proof there uses the normal forms, as the proof on this page does.
+The formalisation links on this page point to Mathlib and to Tau Ceti. The files of Mathlib are those of its folder `AlgebraicGeometry/EllipticCurve`. The $j$-invariant is defined in `Weierstrass.lean` (by Kevin Buzzard and David Kurniadi Angdinata) for a Weierstrass equation over a commutative ring whose discriminant is a unit. The curves with a given $j$-invariant are in `ModelsWithJ.lean` (by the same authors), and the
+theorem for separably closed fields is in `IsomOfJ.lean` (by Jz Pan). The proof there uses the normal forms, as the proof on this page does.
+
+Automorphisms and quadratic twists were not found in Mathlib at this commit, but they are in Tau Ceti (by the Tau Ceti contributors), in the file `Aut.lean` and in the subfolder `QuadraticTwist` of its folder with the same name. There the quadratic twist is defined for all Weierstrass equations and in every characteristic, by the coefficients of a quadratic polynomial.
