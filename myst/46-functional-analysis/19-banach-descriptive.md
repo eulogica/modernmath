@@ -131,7 +131,7 @@ coordinate, the argument applies.
 For a separable Banach space $Y$ over $\mathbb K$, let $\mathcal N(c_0,Y)$ be the space of
 nuclear operators $c_0\to Y$ with the nuclear norm
 $\|T\|_{\mathcal N}=\inf\sum_j\|f_j\|\|v_j\|$ over the representations
-$T=\sum_jf_j\otimes v_j$ ({prf:ref}`def-toi-nuclear`).
+$T=\sum_jf_j\otimes v_j$ ({prf:ref}`def-nuclear-operator`).
 
 :::{prf:lemma} Nuclear operators on $c_0$
 :label: lem-bd-nuclear-c0-columns

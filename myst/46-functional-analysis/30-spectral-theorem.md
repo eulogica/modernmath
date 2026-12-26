@@ -83,6 +83,7 @@ $(e_t)_{t\in[0,1]}$ be the standard orthonormal basis of $\ell^2([0,1])$, and le
 $Ne_t=te_t$ for all $t$. Then $W^*(N)$ consists of all bounded diagonal
 operators, and for $S\subseteq[0,1]$ the projection onto the closed span of
 $\{e_t:t\in S\}$ is of the form $f(N)$ only if $S$ is a Borel set.
+Since $[0,1]$ has subsets that are not Borel sets, the map is not onto.
 :::
 
 :::{prf:proof}
