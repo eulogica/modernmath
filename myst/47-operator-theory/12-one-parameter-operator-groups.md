@@ -51,9 +51,9 @@ because $(t,y)\mapsto U(-t)y$ is continuous on $[0,\infty)\times X$ ({prf:ref}`p
 
 (2) The estimate holds for both semigroups with suitable constants ({prf:ref}`prop-semigroup-growth-bound`), and we can take the greater ones. The map is continuous on $[0,\infty)\times X$ and on $(-\infty,0]\times X$ by {prf:ref}`prop-semigroup-orbits-continuous`(2). These two sets are closed and cover $\mathbb{R}\times X$.
 
-(3) By (1) and {prf:ref}`thm-generator-closed-densely-defined` the operator $A$ is closed and densely defined. By {prf:ref}`thm-semigroup-determined-by-generator` the operators $A$ and $-A$ determine the two semigroups. For $x\in D(A)$, $t\in\mathbb{R}$, and $h\ne0$ we have
+(3) By (1) and {prf:ref}`thm-generator-closed-densely-defined` the operator $A$ is closed and densely defined. By {prf:ref}`thm-semigroup-determined-by-generator` the operators $A$ and $-A$ determine the two semigroups. The operators $U(t)$ and $U(h)$ commute. For $x\in D(A)$, $t\in\mathbb{R}$, and $h\ne0$ we have
 $$
-\frac{U(t+h)x-U(t)x}h=\frac{U(h)U(t)x-U(t)x}h=U(t)\,\frac{U(h)x-x}h\to U(t)Ax\qquad(h\to0).
+\frac{U(t+h)x-U(t)x}h=U(t)\,\frac{U(h)x-x}h\to U(t)Ax\qquad(h\to0).
 $$
 This gives the remaining claims.
 :::
@@ -110,7 +110,10 @@ Let $U(t)\in B(H)$, $t\in\mathbb{R}$, be unitary operators with $U(s+t)=U(s)U(t)
 :::{prf:proof}
 From $U(0)=U(0)U(0)$ we get $U(0)=I$, and
 $$
-\|U(t)x-x\|^2=\|U(t)x\|^2-2\operatorname{Re}\langle U(t)x,x\rangle+\|x\|^2=2\,\|x\|^2-2\operatorname{Re}\langle U(t)x,x\rangle\to0\qquad(t\to0).
+\begin{aligned}
+\|U(t)x-x\|^2&=\|U(t)x\|^2-2\operatorname{Re}\langle U(t)x,x\rangle+\|x\|^2\\
+&=2\,\|x\|^2-2\operatorname{Re}\langle U(t)x,x\rangle\to0\qquad(t\to0).
+\end{aligned}
 $$
 :::
 
@@ -127,7 +130,10 @@ $$
 $$
 So $-A\subseteq A^*$. Conversely, let $y\in D(A^*)$ and $z=A^*y$. For $x\in D(A)$ and $t\ge0$ we have $U(s)x\in D(A)$ for all $s$, and by {prf:ref}`lem-integrals-continuous-functions`(2)
 $$
-\langle x,U(-t)y-y\rangle=\langle U(t)x-x,y\rangle=\int_0^t\langle AU(s)x,y\rangle\,ds=\int_0^t\langle U(s)x,z\rangle\,ds=\Bigl\langle x,\int_0^tU(-s)z\,ds\Bigr\rangle.
+\begin{aligned}
+\langle x,U(-t)y-y\rangle&=\langle U(t)x-x,y\rangle=\int_0^t\langle AU(s)x,y\rangle\,ds\\
+&=\int_0^t\langle U(s)x,z\rangle\,ds=\Bigl\langle x,\int_0^tU(-s)z\,ds\Bigr\rangle.
+\end{aligned}
 $$
 Since $D(A)$ is dense, $U(-t)y-y=\int_0^tU(-s)z\,ds$ for all $t\ge0$. By {prf:ref}`prop-generator-orbits`(3) for the semigroup $(U(-t))_{t\ge0}$, whose generator is $-A$, we get $y\in D(A)$ and $-Ay=z$. So $A^*=-A$.
 

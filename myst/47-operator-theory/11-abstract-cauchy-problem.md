@@ -94,7 +94,10 @@ $$
 
 *The equation.* By {prf:ref}`thm-cauchy-problem-semigroup` the function $t\mapsto S(t)x$ is a mild solution for $f=0$, and there is at most one mild solution for $f$. So it suffices to show that $v$ is a mild solution for the initial value $0$. Let $t>0$. For $0\le s\le t$ let $g(s)=\int_0^{t-s}S(r)f(s)\,dr$. The approximation by the functions $f_k$ shows that $g$ is strongly measurable, and that $\langle x^*,S(q-s)f(s)\rangle$ is a measurable function of the pair $(q,s)$ with $0\le s\le q\le t$ for every $x^*\in X^*$. Moreover, $g$ is integrable on $[0,t]$. We have by Fubini's theorem ({prf:ref}`thm-fubini`), with $r=q-s$,
 $$
-\Bigl\langle x^*,\int_0^tv(q)\,dq\Bigr\rangle=\int_0^t\int_0^q\langle x^*,S(q-s)f(s)\rangle\,ds\,dq=\int_0^t\int_0^{t-s}\langle x^*,S(r)f(s)\rangle\,dr\,ds=\Bigl\langle x^*,\int_0^tg(s)\,ds\Bigr\rangle.
+\begin{aligned}
+\Bigl\langle x^*,\int_0^tv(q)\,dq\Bigr\rangle&=\int_0^t\int_0^q\langle x^*,S(q-s)f(s)\rangle\,ds\,dq\\
+&=\int_0^t\int_0^{t-s}\langle x^*,S(r)f(s)\rangle\,dr\,ds=\Bigl\langle x^*,\int_0^tg(s)\,ds\Bigr\rangle.
+\end{aligned}
 $$
 So $\int_0^tv\,dq=\int_0^tg\,ds$. By {prf:ref}`prop-generator-orbits`(2) we have $g(s)\in D(A)$ and $Ag(s)=S(t-s)f(s)-f(s)$, and this function of $s$ is integrable. As $A$ is closed, {prf:ref}`thm-bochner-closed-operators` gives $\int_0^tg\,ds\in D(A)$ and
 $$
@@ -116,7 +119,10 @@ By {prf:ref}`thm-cauchy-problem-semigroup` and {prf:ref}`thm-inhomogeneous-cauch
 
 (a) We have $f(t-s)=f(0)+\int_s^tf'(q-s)\,dq$ for $0\le s\le t$ ({prf:ref}`lem-integrals-continuous-functions`(2)). If we insert this and exchange the integrals, which is allowed after the application of functionals as in the proof of {prf:ref}`thm-inhomogeneous-cauchy-problem`, we get
 $$
-v(t)=\int_0^tS(s)f(0)\,ds+\int_0^t\int_0^qS(s)f'(q-s)\,ds\,dq=\int_0^t\Bigl(S(q)f(0)+\int_0^qS(q-s)f'(s)\,ds\Bigr)dq.
+\begin{aligned}
+v(t)&=\int_0^tS(s)f(0)\,ds+\int_0^t\int_0^qS(s)f'(q-s)\,ds\,dq\\
+&=\int_0^t\Bigl(S(q)f(0)+\int_0^qS(q-s)f'(s)\,ds\Bigr)dq.
+\end{aligned}
 $$
 The function in the parentheses is a continuous function of $q$, by {prf:ref}`thm-inhomogeneous-cauchy-problem` for $f'$. So $v$ is continuously differentiable.
 
@@ -141,7 +147,10 @@ Let $A$ be a closed partially defined operator on $X$. The following are equival
 
 *Boundedness.* Let $T>0$. We claim that $x\mapsto u_x|_{[0,T]}$ is a bounded operator from $X$ to the Banach space $C([0,T];X)$ of continuous functions with the maximum norm. By the closed graph theorem ({prf:ref}`thm-closed-graph`) we have to show that $u=u_x$ on $[0,T]$ whenever $x_n\to x$ and $u_{x_n}\to u$ uniformly on $[0,T]$. For $0\le t\le T$ we have $\int_0^tu_{x_n}ds\to\int_0^tu\,ds$ and $A\int_0^tu_{x_n}ds=u_{x_n}(t)-x_n\to u(t)-x$. As $A$ is closed, $u(t)=x+A\int_0^tu\,ds$. We extend $u$ by $u(t)=u_y(t-T)$ for $t>T$, where $y=u(T)$. The extended function is continuous, and for $t>T$
 $$
-A\int_0^tu(s)\,ds=A\int_0^Tu(s)\,ds+A\int_0^{t-T}u_y(s)\,ds=(y-x)+(u_y(t-T)-y)=u(t)-x.
+\begin{aligned}
+A\int_0^tu(s)\,ds&=A\int_0^Tu(s)\,ds+A\int_0^{t-T}u_y(s)\,ds\\
+&=(y-x)+(u_y(t-T)-y)=u(t)-x.
+\end{aligned}
 $$
 So it is a mild solution with the initial value $x$, that is, it is $u_x$.
 
@@ -184,7 +193,10 @@ $$
 $$
 The set $\{S(s)x:0\le s\le T\}$ is compact, and the operators $R-R_n$ have bounded norms and converge to $0$ at every point. So they converge to $0$ uniformly on this set, and the right-hand side converges to $0$. From
 $$
-S_n(t)R^2x-S(t)R^2x=S_n(t)(R-R_n)Rx+\bigl(S_n(t)R_nRx-R_nS(t)Rx\bigr)+(R_n-R)S(t)Rx
+\begin{aligned}
+S_n(t)R^2x-S(t)R^2x&=S_n(t)(R-R_n)Rx+\bigl(S_n(t)R_nRx-R_nS(t)Rx\bigr)\\
+&\quad+(R_n-R)S(t)Rx
+\end{aligned}
 $$
 we see that $S_n(t)y\to S(t)y$ uniformly for $0\le t\le T$ if $y=R^2x$. In the last term we have used the compactness of $\{S(t)Rx:0\le t\le T\}$. The range of $R^2$ is $D(A^2)$, and it is dense ({prf:ref}`prop-smooth-orbits`(2)). As the norms of $S_n(t)$ and $S(t)$ are bounded by $K$, the uniform convergence holds for all $y\in X$.
 
@@ -268,7 +280,10 @@ By {prf:ref}`thm-semigroup-resolvent` this operator exists, and $\|C(\tau)^n\|\l
 
 Let $x\in D(A)$. The operators $C(\tau)$ commute with $S(t)$ and
 $$
-\frac{C(\tau)x-S(\tau)x}\tau=\frac{C(\tau)x-x}\tau-\frac{S(\tau)x-x}\tau=C(\tau)Ax-\frac{S(\tau)x-x}\tau\to Ax-Ax=0\qquad(\tau\to0),
+\begin{aligned}
+\frac{C(\tau)x-S(\tau)x}\tau&=\frac{C(\tau)x-x}\tau-\frac{S(\tau)x-x}\tau\\
+&=C(\tau)Ax-\frac{S(\tau)x-x}\tau\to Ax-Ax=0\qquad(\tau\to0),
+\end{aligned}
 $$
 because $C(\tau)y=\lambda R(\lambda,A)y\to y$ for $\lambda=1/\tau\to\infty$ and all $y\in X$ ({prf:ref}`lem-yosida-approximation`). As the norms $\|S(t)\|$ are bounded for $0\le t\le T$, the scheme is consistent with $S$ on $[0,T]$. By {prf:ref}`thm-lax-equivalence` it converges to $S$ on $[0,T]$.
 

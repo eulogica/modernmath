@@ -9,7 +9,7 @@ This page contains the following.
 - A generator is closed and densely defined ({prf:ref}`thm-generator-closed-densely-defined`), and it determines its semigroup ({prf:ref}`thm-semigroup-determined-by-generator`). It is bounded if and only if the semigroup is uniformly continuous ({prf:ref}`prop-bounded-generator`).
 - The generators of rescaled, similar, and restricted semigroups ({prf:ref}`prop-generator-constructions`), and the eigenvectors of a generator ({prf:ref}`prop-generator-eigenvectors`).
 - The resolvent of a partially defined operator ({prf:ref}`def-partially-defined-resolvent` and {prf:ref}`prop-partially-defined-resolvent`). The resolvent of a generator is the Laplace transform of the semigroup ({prf:ref}`thm-semigroup-resolvent`).
-- Dense subspaces of the domain: a criterion for cores ({prf:ref}`prop-invariant-core`), and the vectors whose orbits are infinitely differentiable ({prf:ref}`prop-smooth-orbits`).
+- The vectors whose orbits are infinitely differentiable, which form a dense subspace ({prf:ref}`prop-smooth-orbits`).
 - The generators of the semigroups of multiplications and translations ({prf:ref}`prop-multiplication-translation-generators`) and of the heat semigroup ({prf:ref}`prop-heat-semigroup-generator`).
 
 On this page the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and $X$ is a Banach space over $\mathbb{F}$. Partially defined operators on $X$, their graphs, and extensions $T\subseteq T'$ are as in {prf:ref}`def-partially-defined-operator`. For a partially defined operator $T$ on $X$ and $B\in B(X)$, the operators $T+B$ and $\lambda T$ with $\lambda\in\mathbb{F}$ have the domain $D(T)$. In particular $\lambda-T=\lambda I-T$ has the domain $D(T)$. Semigroups and growth bounds are as in {prf:ref}`def-strongly-continuous-semigroup` and {prf:ref}`def-semigroup-growth-bound`.
@@ -79,7 +79,10 @@ by {prf:ref}`prop-semigroup-orbits-continuous`(2). So $S(t)Ax$ is also the deriv
 
 (2) Let $h>0$. Bounded operators commute with the integral ({prf:ref}`prop-bochner-integral-properties`(1)), so
 $$
-\frac{S(h)-I}h\int_0^tS(s)x\,ds=\frac1h\int_h^{t+h}S(s)x\,ds-\frac1h\int_0^tS(s)x\,ds=\frac1h\int_t^{t+h}S(s)x\,ds-\frac1h\int_0^hS(s)x\,ds.
+\begin{aligned}
+\frac{S(h)-I}h\int_0^tS(s)x\,ds&=\frac1h\int_h^{t+h}S(s)x\,ds-\frac1h\int_0^tS(s)x\,ds\\
+&=\frac1h\int_t^{t+h}S(s)x\,ds-\frac1h\int_0^hS(s)x\,ds.
+\end{aligned}
 $$
 For $h\to0$ the right-hand side converges to $S(t)x-x$ by {prf:ref}`lem-integrals-continuous-functions`(1).
 
@@ -220,15 +223,19 @@ Let $T$ be a partially defined operator on $X$.
 
 Let $S$ be a strongly continuous semigroup on $X$ with the generator $A$ and the growth bound $(M,\omega)$, and let $\lambda\in\mathbb{F}$ with $\operatorname{Re}\lambda>\omega$. Then $\lambda\in\rho(A)$, and for all $x\in X$ and $n\ge1$
 $$
-R(\lambda,A)^nx=\frac1{(n-1)!}\int_0^\infty t^{n-1}\,e^{-\lambda t}\,S(t)x\,dt\qquad\text{and}\qquad\|R(\lambda,A)^n\|\le\frac M{(\operatorname{Re}\lambda-\omega)^n}.
+R(\lambda,A)^nx=\frac1{(n-1)!}\int_0^\infty t^{n-1}\,e^{-\lambda t}\,S(t)x\,dt,\qquad\|R(\lambda,A)^n\|\le\frac M{(\operatorname{Re}\lambda-\omega)^n}.
 $$
 In particular $R(\lambda,A)x=\int_0^\infty e^{-\lambda t}S(t)x\,dt$ is the Laplace transform of the orbit of $x$.
 :::
 
 :::{prf:proof}
-Let $\alpha=\operatorname{Re}\lambda-\omega>0$. For $n\ge1$ the function $t\mapsto t^{n-1}e^{-\lambda t}S(t)x$ is continuous on $[0,\infty)$, and its norm is at most $M\,t^{n-1}e^{-\alpha t}\,\|x\|$. Hence it is Bochner integrable, and
+Let $\alpha=\operatorname{Re}\lambda-\omega>0$. For $n\ge1$ the function $t\mapsto t^{n-1}e^{-\lambda t}S(t)x$ is continuous on $[0,\infty)$, and its norm is at most $M\,t^{n-1}e^{-\alpha t}\,\|x\|$. Hence it is Bochner integrable. Let
 $$
-R_nx=\frac1{(n-1)!}\int_0^\infty t^{n-1}\,e^{-\lambda t}\,S(t)x\,dt\qquad\text{satisfies}\qquad\|R_nx\|\le\frac{M\|x\|}{(n-1)!}\int_0^\infty t^{n-1}e^{-\alpha t}\,dt=\frac{M\,\|x\|}{\alpha^n}.
+R_nx=\frac1{(n-1)!}\int_0^\infty t^{n-1}\,e^{-\lambda t}\,S(t)x\,dt.
+$$
+Then
+$$
+\|R_nx\|\le\frac{M\|x\|}{(n-1)!}\int_0^\infty t^{n-1}e^{-\alpha t}\,dt=\frac{M\,\|x\|}{\alpha^n}.
 $$
 
 First let $n=1$. By {prf:ref}`prop-generator-constructions`(1) the operators $T(t)=e^{-\lambda t}S(t)$ form a strongly continuous semigroup with the generator $A-\lambda$, and $\|T(t)\|\le Me^{-\alpha t}$. Let $x\in X$. By {prf:ref}`prop-generator-orbits`(2) we have $\int_0^tT(s)x\,ds\in D(A)$ and
@@ -239,31 +246,18 @@ For $t\to\infty$ the integral converges to $R_1x$, and the right-hand side conve
 
 It remains to show that $R_1R_n=R_{n+1}$ for $n\ge1$, because then $R_n=R(\lambda,A)^n$ by induction. Let $x\in X$ and $x^*\in X^*$, and let $\varphi(t)=\langle x^*,S(t)x\rangle$. Bounded operators commute with the integral ({prf:ref}`prop-bochner-integral-properties`(1)), so
 $$
-\langle x^*,R_1R_nx\rangle=\int_0^\infty\!\int_0^\infty e^{-\lambda s}\,\frac{t^{n-1}}{(n-1)!}\,e^{-\lambda t}\,\varphi(s+t)\,dt\,ds=\int_0^\infty e^{-\lambda r}\,\varphi(r)\int_0^r\frac{t^{n-1}}{(n-1)!}\,dt\,dr.
+\begin{aligned}
+\langle x^*,R_1R_nx\rangle&=\int_0^\infty\!\int_0^\infty e^{-\lambda s}\,\frac{t^{n-1}}{(n-1)!}\,e^{-\lambda t}\,\varphi(s+t)\,dt\,ds\\
+&=\int_0^\infty e^{-\lambda r}\,\varphi(r)\int_0^r\frac{t^{n-1}}{(n-1)!}\,dt\,dr.
+\end{aligned}
 $$
 Here we have substituted $r=s+t$ and exchanged the integrals, which is allowed by {prf:ref}`thm-fubini`, because $|\varphi(r)|\le M\,e^{\omega r}\,\|x\|\,\|x^*\|$. The inner integral is $r^n/n!$, so the right-hand side is $\langle x^*,R_{n+1}x\rangle$. Since the functionals separate the points of $X$ ({prf:ref}`cor-norming-functionals`), this proves the claim.
 :::
 
 So the spectrum of the generator of a semigroup with the growth bound $(M,\omega)$ lies in the set of the $\lambda$ with $\operatorname{Re}\lambda\le\omega$. The estimates of the powers of the resolvent are the point from which [](#sec-generation-of-semigroups) recovers the semigroup.
 
-(sec-generator-cores)=
-## Cores and smooth orbits
-
-:::{prf:proposition} Invariant dense subspaces are cores
-:label: prop-invariant-core
-
-Let $S$ be a strongly continuous semigroup on $X$ with the generator $A$, and let $D$ be a subspace of $D(A)$ that is dense in $X$ and satisfies $S(t)D\subseteq D$ for all $t\ge0$. Then $D$ is a core of $A$.
-:::
-
-:::{prf:proof}
-Since $A$ is closed, its graph $G(A)$ is a closed subspace of $X\times X$. Let $G$ be the closure of $\{(z,Az):z\in D\}$. We have to show that $(x,Ax)\in G$ for every $x\in D(A)$.
-
-First let $z\in D$ and $t>0$. By {prf:ref}`prop-generator-orbits`(1) the function $s\mapsto(S(s)z,AS(s)z)=(S(s)z,S(s)Az)$ from $[0,t]$ to $X\times X$ is continuous, and its values belong to $G$. So its mean over $[0,t]$ belongs to $G$ ({prf:ref}`prop-bochner-integral-properties`(3)). By {prf:ref}`prop-generator-orbits`(3) this mean is
-$$
-\Bigl(\frac1t\int_0^tS(s)z\,ds,\ \frac{S(t)z-z}t\Bigr).
-$$
-Now let $x\in D(A)$ and $t>0$. We choose $z_n\in D$ with $z_n\to x$. The norms $\|S(s)\|$ are bounded for $0\le s\le t$, so the pairs for $z_n$ converge to the pair that is formed with $x$ in the place of $z$, and this pair belongs to $G$. For $t\to0$ it converges to $(x,Ax)$. So $(x,Ax)\in G$.
-:::
+(sec-semigroup-smooth-orbits)=
+## Smooth orbits
 
 For $n\ge1$ the domain $D(A^n)$ of the $n$-th power of a partially defined operator $A$ on $X$ is defined by $D(A^1)=D(A)$ and $D(A^{n+1})=\{x\in D(A^n):A^nx\in D(A)\}$, with $A^{n+1}x=A(A^nx)$.
 
@@ -281,7 +275,7 @@ Let $S$ be a strongly continuous semigroup on $X$ with the generator $A$.
 
 (2) The first claim follows from (1). For an infinitely differentiable function $\varphi\colon\mathbb{R}\to\mathbb{R}$ with compact support in $(0,\infty)$ and $x\in X$ let $x_\varphi=\int_0^\infty\varphi(s)S(s)x\,ds$. For $h>0$ we have $S(h)x_\varphi=\int_0^\infty\varphi(s-h)S(s)x\,ds$, because $\varphi$ vanishes on $(-\infty,0]$. So
 $$
-\frac{S(h)x_\varphi-x_\varphi}h=\int_0^\infty\frac{\varphi(s-h)-\varphi(s)}h\,S(s)x\,ds\to-\int_0^\infty\varphi'(s)\,S(s)x\,ds\qquad(h\to0),
+\frac{S(h)x_\varphi-x_\varphi}h=\int_0^\infty\frac{\varphi(s-h)-\varphi(s)}h\,S(s)x\,ds\to-\int_0^\infty\varphi'(s)\,S(s)x\,ds\quad(h\to0),
 $$
 because the quotients converge uniformly to $-\varphi'$ and vanish outside a fixed bounded interval for $h\le1$. Hence $x_\varphi\in D(A)$ and $Ax_\varphi=-x_{\varphi'}$. By induction $x_\varphi\in D(A^n)$ for all $n$. If $\varphi\ge0$ vanishes outside $(0,\varepsilon)$ and $\int\varphi\,ds=1$, then $\|x_\varphi-x\|\le\sup_{0\le s\le\varepsilon}\|S(s)x-x\|$, and this converges to $0$ as $\varepsilon\to0$. So the vectors $x_\varphi$ are dense.
 :::
@@ -350,7 +344,10 @@ By {eq}`eq-heat-schwartz` the function $\frac1t(S(t)\varphi-\varphi)-\Delta\varp
 
 Conversely, suppose that this identity holds for all test functions $\varphi$. Both sides are continuous in $\varphi\in\mathcal{S}$, and the test functions are dense in $\mathcal{S}$ ({prf:ref}`prop-schwartz-space`), so it holds for all $\varphi\in\mathcal{S}$. Let $t\ge0$, and let $\varphi$ be a test function. By {eq}`eq-heat-schwartz` and the identity for $S(s)\varphi\in\mathcal{S}$ we have
 $$
-\int_{\mathbb{R}^n}(S(t)f-f)\,\varphi\,dx=\int_0^t\int_{\mathbb{R}^n}f\,\Delta S(s)\varphi\,dx\,ds=\int_0^t\int_{\mathbb{R}^n}g\,S(s)\varphi\,dx\,ds=\int_0^t\int_{\mathbb{R}^n}(S(s)g)\,\varphi\,dx\,ds.
+\begin{aligned}
+\int_{\mathbb{R}^n}(S(t)f-f)\,\varphi\,dx&=\int_0^t\int_{\mathbb{R}^n}f\,\Delta S(s)\varphi\,dx\,ds\\
+&=\int_0^t\int_{\mathbb{R}^n}g\,S(s)\varphi\,dx\,ds=\int_0^t\int_{\mathbb{R}^n}(S(s)g)\,\varphi\,dx\,ds.
+\end{aligned}
 $$
 The exchange of the integrals is allowed by Hölder's inequality and {prf:ref}`thm-fubini`. The last term is $\int F\varphi\,dx$ with the integral $F=\int_0^tS(s)g\,ds$ in $L^p(\mathbb{R}^n)$ ({prf:ref}`prop-bochner-integral-properties`(1)). So $S(t)f-f=F$ ({prf:ref}`lem-fundamental-lemma-calculus-variations`), and {prf:ref}`prop-generator-orbits`(3) gives $f\in D(A)$ and $Af=g$. For $f\in\mathcal{S}$ and $g=\Delta f$ the identity holds by integration by parts.
 :::
@@ -381,4 +378,4 @@ generator has the opposite sign (Section 6.3, Remarks after Definition 6.3 and T
 
 % formalisation-note
 
-The generator of a strongly continuous semigroup, its closedness and density, the derivative and the integral of orbits, the uniqueness, the resolvent as a Laplace integral with its powers, the powers of the generator, and the generators of the multiplication semigroups are formalised in Tau Ceti, in the directories `Generator`, `Resolvent`, `BoundedGenerator`, and `Multiplication` of `TauCeti/Analysis/Semigroups`. The resolvent of a partially defined operator is in `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent` and `TauCeti/Analysis/Normed/Operator/Resolvent`, and the generator of the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Generator.lean` (all by the Tau Ceti contributors; parts are ported and adapted from the library `hille-yosida` of `mrdouglasny`). The generator is there a partially defined linear map (`LinearPMap`) over the real numbers, with the sign of {prf:ref}`def-semigroup-generator`, and complex-linear semigroups have also a complex generator. The integrals of continuous functions are in Mathlib. The criterion of {prf:ref}`prop-invariant-core` and the generator of the translation semigroup were not found in Mathlib or in Tau Ceti.
+The generator of a strongly continuous semigroup, its closedness and density, the derivative and the integral of orbits, the uniqueness, the resolvent as a Laplace integral with its powers, the powers of the generator, and the generators of the multiplication semigroups are formalised in Tau Ceti, in the directories `Generator`, `Resolvent`, `BoundedGenerator`, and `Multiplication` of `TauCeti/Analysis/Semigroups`. The resolvent of a partially defined operator is in `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent` and `TauCeti/Analysis/Normed/Operator/Resolvent`, and the generator of the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Generator.lean` (all by the Tau Ceti contributors; parts are ported and adapted from the library `hille-yosida` of `mrdouglasny`). The generator is there a partially defined linear map (`LinearPMap`) over the real numbers, with the sign of {prf:ref}`def-semigroup-generator`, and complex-linear semigroups have also a complex generator. The integrals of continuous functions are in Mathlib. The generator of the translation semigroup was not found in Mathlib or in Tau Ceti.

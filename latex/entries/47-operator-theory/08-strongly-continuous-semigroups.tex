@@ -71,13 +71,16 @@ Let $S$ be a strongly continuous semigroup on $X$.
 \uses{prop:semigroup-growth-bound}
 By Proposition~\ref{prop:semigroup-growth-bound} there are $M\ge1$ and $\omega\ge0$ with $\|S(t)\|\le Me^{\omega t}$ for all $t\ge0$. Let $0\le r\le t$ and $h=t-r$. Since $S(t)-S(r)=S(r)(S(h)-I)$, we have
 \[
-\|S(t)x-S(r)x\|\le Me^{\omega r}\,\|S(h)x-x\|\qquad\text{and}\qquad\|S(t)-S(r)\|\le Me^{\omega r}\,\|S(h)-I\|.
+\|S(t)x-S(r)x\|\le Me^{\omega r}\,\|S(h)x-x\|,\qquad\|S(t)-S(r)\|\le Me^{\omega r}\,\|S(h)-I\|.
 \]
 On an interval $[0,T]$ the factor $Me^{\omega r}$ is at most $Me^{\omega T}$, and $h=|t-r|$. So the first estimate gives (1), and the second one gives (3).
 
 (2) Let $(t_n,x_n)\to(t,x)$ in $[0,\infty)\times X$, and let $T\ge t_n$ for all $n$. Then
 \[
-\|S(t_n)x_n-S(t)x\|\le\|S(t_n)(x_n-x)\|+\|S(t_n)x-S(t)x\|\le Me^{\omega T}\,\|x_n-x\|+\|S(t_n)x-S(t)x\|,
+\begin{aligned}
+\|S(t_n)x_n-S(t)x\|&\le\|S(t_n)(x_n-x)\|+\|S(t_n)x-S(t)x\|\\
+&\le Me^{\omega T}\,\|x_n-x\|+\|S(t_n)x-S(t)x\|,
+\end{aligned}
 \]
 and the right-hand side converges to $0$ by (1).
 \end{proof}
@@ -125,7 +128,10 @@ The exponential of a bounded operator $A\in B(X)$ is formed in the Banach algebr
 
 We claim that $G(s+t)=G(s)G(t)$ for all $s,t\in\mathbb{R}$. The operators $S(r)$ and their inverses commute with each other. Let $r\ge0$ be so large that $s+r$ and $t+r$ are not negative. For $a\in\mathbb{R}$ and $b\ge0$ with $a+b\ge0$ we have $G(a+b)=G(a)S(b)$: for $a\ge0$ this is the semigroup law, and for $a<0$ we have $S(b)=S(a+b)S(-a)$. Hence
 \[
-G(s+t)\,S(2r)=S(s+r+t+r)=S(s+r)\,S(t+r)=G(s)S(r)\,G(t)S(r)=G(s)G(t)\,S(2r),
+\begin{aligned}
+G(s+t)\,S(2r)&=S(s+r+t+r)=S(s+r)\,S(t+r)\\
+&=G(s)S(r)\,G(t)S(r)=G(s)G(t)\,S(2r),
+\end{aligned}
 \]
 and we can cancel $S(2r)$.
 
