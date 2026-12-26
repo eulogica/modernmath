@@ -75,7 +75,9 @@ An abelian C*-subalgebra $B$ of a C*-algebra $A$ is a *Cartan subalgebra* if
 1. $B$ contains an approximate unit of $A$;
 2. $B$ is maximal abelian;
 3. $B$ is regular;
-4. there is a faithful conditional expectation of $A$ onto $B$. The pair $(A,B)$ is then a *Cartan pair*.
+4. there is a faithful conditional expectation of $A$ onto $B$.
+
+The pair $(A,B)$ is then a *Cartan pair*.
 When $A$ is unital, condition (1) says that $B$ contains the unit of $A$.
 :::
 

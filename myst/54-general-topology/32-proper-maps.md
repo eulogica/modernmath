@@ -33,7 +33,9 @@ equivalent:
 - (c) for every filter $\mathcal{F}$ on $X$ and every cluster point $y$ of $f_*(\mathcal{F})$
    there is a cluster point $x$ of $\mathcal{F}$ with $f(x)=y$;
 - (d) for every ultrafilter $\mathcal{U}$ on $X$ and every limit $y$ of $f_*(\mathcal{U})$ there
-   is a limit $x$ of $\mathcal{U}$ with $f(x)=y$. If $Y$ is a Hausdorff space, $f$ is
+   is a limit $x$ of $\mathcal{U}$ with $f(x)=y$.
+
+If $Y$ is a Hausdorff space, $f$ is
 proper if and only if every ultrafilter $\mathcal{U}$ on $X$ for which $f_*(\mathcal{U})$ converges is
 itself convergent.
 :::

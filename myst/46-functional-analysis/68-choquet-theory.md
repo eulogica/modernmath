@@ -116,6 +116,7 @@ Let $X$ be a compact convex set.
 2. The map $r\colon P(X)\to X$ is continuous, it preserves convex combinations, and $r(\delta_x)=x$ for $x\in X$.
 3. If $L$ is a nonempty closed subset of $X$, then the closed convex hull of $L$ is the set of the barycentres of the
    $\mu\in P(X)$ that are carried by $L$.
+
 If $r(\mu)=x$, one says that $\mu$ *represents* $x$.
 :::
 

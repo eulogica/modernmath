@@ -62,6 +62,7 @@ For a lattice-ordered ring $R$ the following are equivalent:
 1. $a\wedge b=0$ and $c\geq0$ imply $ca\wedge b=0$ and $ac\wedge b=0$;
 1. for every subset $X$ of $R$, the set of elements orthogonal to all
    elements of $X$ is an $L$-ideal.
+
 In particular, the f-rings form a class defined by identities.
 :::
 
@@ -82,6 +83,7 @@ equivalent:
    $B\subseteq P$;
 1. the analogous condition holds for products of $L$-ideals;
 1. $R/P$ is an ordered ring without zero divisors.
+
 Moreover, an $L$-ideal disjoint
 from a multiplicative subsemigroup $M$ lies in a prime $L$-ideal disjoint from
 $M$.
