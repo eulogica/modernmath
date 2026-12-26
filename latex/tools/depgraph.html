@@ -47,6 +47,8 @@
   g.node text { font-size:12px; fill:var(--ink); pointer-events:none; }
   g.node text.small { font-size:10.5px; fill:var(--soft); }
   .zoom { position:absolute; right:.6rem; bottom:.6rem; display:flex; gap:.3rem; }
+  .more { position:absolute; left:.6rem; bottom:.6rem; max-width:calc(100% - 9.5rem); padding:.1rem .45rem; border-radius:5px;
+          background:var(--panel); color:var(--soft); font-size:.8rem; pointer-events:none; }
   /* Embedded in a page of ModernMath (?embed): the graph and the bar only. */
   body.embed header, body.embed aside, body.embed #q { display:none; }
   body.embed { display:flex; flex-direction:column; height:100vh; }
@@ -55,6 +57,9 @@
   body.embed .bar { padding:.35rem .6rem; font-size:.85rem; }
   #full { display:none; margin-left:auto; color:var(--hi); }
   body.embed #full { display:inline; }
+  #tree { display:none; margin-left:auto; color:var(--hi); }
+  body.embed.focus #tree { display:inline; }
+  body.embed.focus #full { margin-left:0; }
   @media (max-width: 900px) { main { grid-template-columns: 1fr; height:auto; } #wrap { height:70vh; } aside { border-left:none; border-top:1px solid var(--rule); } }
 </style>
 </head>
@@ -71,12 +76,14 @@
   <label><input type="checkbox" id="rems"> remarks and examples</label>
   <label><input type="checkbox" id="implied"> implied links</label>
   <label id="dirwrap">show <select id="dir"><option value="down">what it rests on</option><option value="up">what rests on it</option><option value="both">both</option></select></label>
+  <a id="tree" href="#" target="_top">its full proof tree</a>
   <a id="full" href="#" target="_top">open the full graph</a>
   <label id="depthwrap">depth <select id="depth"><option value="0">all</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
 </div>
 <main>
   <div id="wrap">
     <svg id="g" role="img" aria-label="Dependency graph"></svg>
+    <div class="more" id="more" hidden>Part of the graph: drag it, or press Fit.</div>
     <div class="zoom"><button class="b" id="fit" type="button">Fit</button><button class="b" id="zin" type="button">+</button><button class="b" id="zout" type="button">−</button></div>
   </div>
   <aside id="side"></aside>
@@ -125,6 +132,8 @@ function toHash() {
     : state.view === "entry" ? "#entry=" + entry[state.entry].stem : "";
   if (h !== location.hash) history.replaceState(null, "", h || location.pathname + location.search);
   $("full").href = location.pathname + h;
+  $("tree").href = state.view === "focus" ? "../../proof-tree/#tree=" + encodeURIComponent(state.focus) : "#";
+  document.body.classList.toggle("focus", state.view === "focus");
 }
 let state = fromHash();
 let transform = { x: 0, y: 0, k: 1 }, bbox = null;
@@ -210,8 +219,20 @@ function allEntryEdges() {
   for (const [u, v] of DATA.edges) { const a = node[u].entry, b = node[v].entry; if (a !== b) { const k = a + "," + b; c[k] = (c[k] || 0) + 1; } }
   return Object.entries(c).map(([k, n]) => { const [a, b] = k.split(",").map(Number); return [a, b, n]; });
 }
+// The statements of a page that are drawn. A page without results shows its definitions, or
+// else all that it has, whatever the boxes say: its graph would be empty.
+function drawnOf(en) {
+  const all = DATA.nodes.filter(n => n.entry === en);
+  const results = all.some(n => !["definition", "remark", "example"].includes(n.kind));
+  const some = all.filter(n => shownKind(n.kind) || (n.kind === "definition" && !results));
+  return new Set((some.length ? some : all).map(n => n.id));
+}
+const pageName = (e) => `${e.page} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}`;
+// Embedded in its page, the view is a simplified proof tree: the statements of the page and what
+// they rest on. It leaves out the pages that use this one, and the other pages of the area that
+// it uses share a box, which opens into them (state.pages).
 function entryView(en) {
-  const keep = new Set(DATA.nodes.filter(n => n.entry === en && shownKind(n.kind)).map(n => n.id));
+  const keep = drawnOf(en);
   const nodes = [...keep].map(id => nodeBox(node[id]));
   const edges = reduce(induced(keep)).map(e => [...e]);
   // Inputs from other pages of the area and from other areas, grouped.
@@ -219,17 +240,24 @@ function entryView(en) {
   for (const id of keep) {
     for (const u of pred[id] || []) { const e = node[u].entry; if (e !== en) (inp["E" + e] ||= new Set()).add(id); }
     for (const x of node[id].ext) (inp["A" + x.area] ||= new Set()).add(id);
-    for (const w of succ[id] || []) { const e = node[w].entry; if (e !== en) (outp["U" + e] ||= new Set()).add(id); }
+    if (!EMBED) for (const w of succ[id] || []) { const e = node[w].entry; if (e !== en) (outp["U" + e] ||= new Set()).add(id); }
+  }
+  const pages = Object.keys(inp).filter(g => g[0] === "E");
+  if (EMBED && !state.pages && pages.length > 1) {
+    const l1 = `${pages.length} other pages of this area`;
+    nodes.push({ id: "P", type: "pages", l1, l2: "used by this page", w: 6.6 * l1.length + 26, h: 38,
+      tip: pages.map(g => `Page ${entry[+g.slice(1)].page}, ${entry[+g.slice(1)].title}`).join("\n") + "\nClick to show each of them." });
+    for (const id of new Set(pages.flatMap(g => [...inp[g]]))) edges.push(["P", id, "x"]);
+    for (const g of pages) delete inp[g];
   }
   for (const [g, ids] of Object.entries(inp)) {
-    const isE = g[0] === "E", e = isE ? entry[+g.slice(1)] : null;
-    const l1 = isE ? `${e.page} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}` : g.slice(1);
+    const isE = g[0] === "E";
+    const l1 = isE ? pageName(entry[+g.slice(1)]) : g.slice(1);
     nodes.push({ id: g, type: isE ? "group" : "area", l1, l2: isE ? "used by this page" : "other area", w: 6.6 * l1.length + 26, h: 38 });
     for (const id of ids) edges.push([g, id, "x"]);
   }
   for (const [g, ids] of Object.entries(outp)) {
-    const e = entry[+g.slice(1)];
-    const l1 = `${e.page} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}`;
+    const l1 = pageName(entry[+g.slice(1)]);
     nodes.push({ id: g, type: "group", l1, l2: "uses this page", w: 6.6 * l1.length + 26, h: 38 });
     for (const id of ids) edges.push([id, g, "x"]);
   }
@@ -263,7 +291,7 @@ function el(tag, attrs, parent) {
 }
 function colours(n) {
   if (n.type === "entry") return [css("--def"), css("--def-e"), 1.4];
-  if (n.type === "area" || n.type === "group") return [css("--grp"), css("--grp-e"), 1.1];
+  if (n.type === "area" || n.type === "group" || n.type === "pages") return [css("--grp"), css("--grp-e"), 1.1];
   const s = node[n.id];
   if (s.kind === "definition") return [css("--def"), css("--def-e"), 1.2];
   if (s.kind === "remark" || s.kind === "example") return [css("--rem"), css("--rem-e"), 1.1];
@@ -275,7 +303,6 @@ function colours(n) {
 let current = null;
 function draw() {
   const spec = state.view === "overview" ? overview() : state.view === "entry" ? entryView(state.entry) : focusView(state.focus);
-  current = spec;
   const g = new dagre.graphlib.Graph({ multigraph: false });
   g.setGraph({ rankdir: spec.rank, nodesep: 14, ranksep: state.view === "overview" ? 54 : 42, edgesep: 6, marginx: 20, marginy: 20, ranker: "network-simplex" });
   g.setDefaultEdgeLabel(() => ({}));
@@ -311,6 +338,7 @@ function draw() {
     el("rect", { width: nd.width, height: nd.height, rx: n.type === "stmt" ? 6 : 10, fill, stroke: isFocus ? css("--hi") : stroke, "stroke-width": isFocus ? 3 : isMain ? 2.4 : sw }, grp);
     el("text", { x: nd.width / 2, y: 16, "text-anchor": "middle", "font-weight": isMain || n.type === "entry" ? 600 : 400 }, grp).textContent = n.l1;
     if (n.type === "stmt") el("title", {}, grp).textContent = `${KNAME[node[id].kind]} ${node[id].num}${node[id].title ? ": " + node[id].title : ""} (${id})`;
+    if (n.tip) el("title", {}, grp).textContent = n.tip;
     if (n.type === "entry") { const e = entry[+id.slice(1)]; el("title", {}, grp).textContent = `Page ${e.page}, ${e.title}: ${DATA.nodes.filter(m => m.entry === e.n).length} statements`; }
     el("text", { x: nd.width / 2, y: 31, "text-anchor": "middle", class: "small" }, grp).textContent = n.l2;
     grp.addEventListener("click", () => clickNode(n));
@@ -319,12 +347,13 @@ function draw() {
     grp.addEventListener("mouseleave", () => hover(id, false));
   }
   const gr = g.graph();
-  bbox = { w: gr.width || 100, h: gr.height || 100 };
-  fit();
+  current = { ...spec, at: Object.fromEntries(g.nodes().map((id) => [id, g.node(id)])) };
+  bbox = { w: gr.width > 0 ? gr.width : 100, h: gr.height > 0 ? gr.height : 100 };   // -Infinity when empty
   crumbs();
   side();
   $("dirwrap").style.display = $("depthwrap").style.display = state.view === "focus" ? "" : "none";
   toHash();
+  openView();   // last: what the bar above holds sets the height that is left
 }
 function hover(id, on) {
   for (const p of document.querySelectorAll("#root path")) {
@@ -335,6 +364,7 @@ function hover(id, on) {
 }
 function clickNode(n) {
   if (n.type === "entry" || n.type === "group") { state = { view: "entry", entry: +n.id.slice(1), focus: null }; draw(); }
+  else if (n.type === "pages") { state = { ...state, pages: true }; draw(); }
   else if (n.type === "stmt") { state = { view: "focus", entry: node[n.id].entry, focus: n.id }; draw(); }
 }
 function crumbs() {
@@ -344,7 +374,8 @@ function crumbs() {
     const b = document.createElement(here ? "span" : "button"); b.textContent = txt; if (here) b.className = "here"; else b.onclick = fn; c.appendChild(b);
   };
   add("Overview", () => { state = { view: "overview" }; draw(); }, state.view === "overview");
-  if (state.entry != null && state.view !== "overview") add(`Page ${entry[state.entry].page}`, () => { state = { view: "entry", entry: state.entry }; draw(); }, state.view === "entry");
+  if (state.entry != null && state.view !== "overview") add(`Page ${entry[state.entry].page}`, () => { state = { view: "entry", entry: state.entry }; draw(); }, state.view === "entry" && !state.pages);
+  if (state.view === "entry" && state.pages) add("with each page it uses", null, true);
   if (state.view === "focus") add(`${KABBR[node[state.focus].kind]} ${node[state.focus].num}`, null, true);
 }
 const place = Object.fromEntries(DATA.nodes.map((n, i) => [n.id, i]));   // in document order
@@ -411,12 +442,33 @@ function side() {
 }
 
 // ---------- pan and zoom ----------
-function apply() { $("root").setAttribute("transform", `translate(${transform.x},${transform.y}) scale(${transform.k})`); }
+function apply() {
+  $("root").setAttribute("transform", `translate(${transform.x},${transform.y}) scale(${transform.k})`);
+  const r = $("g").getBoundingClientRect(), { x, y, k } = transform;
+  // A finger moves the graph; where the graph is not higher than its frame, up and down stay with the page.
+  $("g").style.touchAction = bbox.h * k > r.height ? "pinch-zoom" : "pan-y pinch-zoom";
+  $("more").hidden = !EMBED || (x > -1 && y > -1 && x + bbox.w * k < r.width + 1 && y + bbox.h * k < r.height + 1);
+}
 function fit() {
   const r = $("g").getBoundingClientRect();
   if (!r.width || !r.height) return;   // hidden, as in a closed dropdown: fit when shown
   const k = Math.min(1.4, Math.min(r.width / bbox.w, r.height / bbox.h) * 0.96);
   transform = { k, x: (r.width - bbox.w * k) / 2, y: (r.height - bbox.h * k) / 2 };
+  apply();
+}
+// How a view opens: whole, or, embedded in a page where its labels would then be under 6 pixels (as
+// on a phone), with labels of 9 pixels, at the chosen statement, else at the first main result,
+// else in the middle.
+function openView() {
+  fit();
+  const r = $("g").getBoundingClientRect(), k = 9 / 12;
+  if (!EMBED || !r.width || !r.height || 12 * transform.k >= 6) return;
+  const at = current.at, main = current.nodes.find((n) => n.type === "stmt" && node[n.id].main);
+  const off = (n) => Math.hypot(n.x - bbox.w / 2, n.y - bbox.h / 2);
+  const n = at[current.focus] || (main && at[main.id]) || Object.values(at).reduce((a, b) => (off(b) < off(a) ? b : a));
+  // The box n in the middle of the frame, but nothing beyond the edges of the graph.
+  const along = (c, size, frame) => size * k <= frame ? (frame - size * k) / 2 : Math.min(0, Math.max(frame - size * k, frame / 2 - c * k));
+  transform = { k, x: along(n.x, bbox.w, r.width), y: along(n.y, bbox.h, r.height) };
   apply();
 }
 function zoomAt(f, cx, cy) {
@@ -427,10 +479,20 @@ function zoomAt(f, cx, cy) {
 }
 const svg = $("g");
 svg.addEventListener("wheel", (e) => { e.preventDefault(); const r = svg.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
-let drag = null;
-svg.addEventListener("pointerdown", (e) => { if (e.target.closest("g.node")) return; drag = { x: e.clientX, y: e.clientY, tx: transform.x, ty: transform.y }; svg.classList.add("dragging"); svg.setPointerCapture(e.pointerId); });
-svg.addEventListener("pointermove", (e) => { if (!drag) return; transform.x = drag.tx + e.clientX - drag.x; transform.y = drag.ty + e.clientY - drag.y; apply(); });
-svg.addEventListener("pointerup", () => { drag = null; svg.classList.remove("dragging"); });
+// The graph is dragged from anywhere, its boxes too: a press that moves less than 6 pixels is a click.
+let drag = null, dragged = false;
+svg.addEventListener("pointerdown", (e) => { if (drag) return; dragged = false; drag = { id: e.pointerId, x: e.clientX, y: e.clientY, tx: transform.x, ty: transform.y }; });
+svg.addEventListener("pointermove", (e) => {
+  if (!drag || e.pointerId !== drag.id) return;
+  if (!e.buttons) { drag = null; svg.classList.remove("dragging"); return; }   // released outside the frame
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!dragged && Math.hypot(dx, dy) < 6) return;
+  if (!dragged) { dragged = true; svg.classList.add("dragging"); svg.setPointerCapture(e.pointerId); }
+  const scrolls = e.pointerType === "touch" && svg.style.touchAction.startsWith("pan-y");   // up and down: the page
+  transform.x = drag.tx + dx; transform.y = drag.ty + (scrolls ? 0 : dy); apply();
+});
+for (const end of ["pointerup", "pointercancel"]) svg.addEventListener(end, (e) => { if (drag && e.pointerId === drag.id) { drag = null; svg.classList.remove("dragging"); } });
+svg.addEventListener("click", (e) => { if (dragged) e.stopPropagation(); dragged = false; }, true);
 $("fit").onclick = fit;
 $("zin").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1.25, r.width / 2, r.height / 2); };
 $("zout").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
@@ -453,7 +515,7 @@ else $("q").addEventListener("input", () => {
   for (const b of $("side").querySelectorAll("[data-go]")) b.onclick = () => { $("q").value = ""; state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
 });
 for (const id of ["defs", "rems", "implied", "dir", "depth"]) $(id).addEventListener("change", draw);
-window.addEventListener("resize", fit);
+window.addEventListener("resize", openView);
 window.addEventListener("hashchange", () => { state = fromHash(); draw(); });
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
 draw();
