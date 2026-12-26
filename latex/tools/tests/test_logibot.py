@@ -607,7 +607,9 @@ class OnlineTest(unittest.TestCase):
         self.assertIn(f"reverse_proxy 127.0.0.1:{given['port']}\n", caddy)
         self.assertIn(f"127.0.0.1:{given['port']}/logibot/status", (self.ONLINE / "install.sh").read_text(encoding="utf-8"))
         self.assertIn(f"https://{address}/logibot/", (self.ONLINE / "README.md").read_text(encoding="utf-8"))
-        self.assertIn(f'href="https://{address}/logibot/"', (lib.HERE.parents[1] / "latex" / "tools" / "search.html").read_text(encoding="utf-8"))
+        # The search page links to LogiBot only while it is online, and then to this address.
+        page = (lib.HERE.parents[1] / "latex" / "tools" / "search.html").read_text(encoding="utf-8")
+        self.assertLessEqual(set(re.findall(r'href="([^"]*/logibot[^"]*)"', page)), {f"https://{address}/logibot/"})
 
     def test_the_guide_has_the_right_limits(self):
         given = self.options()

@@ -5,8 +5,9 @@ nobody gets their own hat back?"), looks it up in ModernMath, and answers in a f
 with links to the results it used. The search of the site needs every word of the question to
 be in the result; LogiBot works out what the reader means and searches for that.
 
-This is a pilot. It is online at <https://ask.modernmath.com/logibot/>, and the search page of the site
-links to it. It also runs on your own computer, as set up below; the last section is about the one online.
+This is a pilot. It was online at <https://ask.modernmath.com/logibot/> on 26 December 2026, and was taken
+offline the same day. It still runs on your own computer, as set up below; the last section is about the
+one online.
 
 ## How it works
 
