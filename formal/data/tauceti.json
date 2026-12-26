@@ -950,6 +950,46 @@
    "start": 174,
    "kind": "theorem"
   },
+  "ContDiffMapSupportedIn.instCompleteSpace": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Frechet",
+   "line": 90,
+   "end": 130,
+   "start": 89,
+   "kind": "instance"
+  },
+  "ContDiffMapSupportedIn.instIsCountablyGeneratedUniformity": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Frechet",
+   "line": 86,
+   "end": 87,
+   "start": 84,
+   "kind": "instance"
+  },
+  "ContDiffMapSupportedIn.instMontelSpace": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Montel.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Montel",
+   "line": 112,
+   "end": 113,
+   "start": 111,
+   "kind": "instance"
+  },
+  "ContDiffMapSupportedIn.isCompact_closure_of_isVonNBounded": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Montel.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Montel",
+   "line": 107,
+   "end": 109,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "ContDiffMapSupportedIn.isVonNBounded_iff": {
+   "file": "TauCeti/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "TauCeti.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 69,
+   "end": 81,
+   "start": 67,
+   "kind": "theorem"
+  },
   "ContDiffOn.exists_isOpen_contDiffOn_implicitFunction": {
    "file": "TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean",
    "module": "TauCeti.Analysis.Calculus.ImplicitFunction.Basic",
@@ -1100,6 +1140,14 @@
    "line": 948,
    "end": 964,
    "start": 944,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.existsUnique_schwartzKernel": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Basic",
+   "line": 772,
+   "end": 777,
+   "start": 767,
    "kind": "theorem"
   },
   "ContinuousLinearMap.existsUnique_vadd_forall_apply_eq_of_isClosed_of_coercive": {
@@ -1348,6 +1396,14 @@
    "line": 76,
    "end": 82,
    "start": 74,
+   "kind": "theorem"
+  },
+  "ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 482,
+   "end": 524,
+   "start": 479,
    "kind": "theorem"
   },
   "ContinuousOn.torusIntegral_prod_sub_inv_smul": {
@@ -2244,6 +2300,430 @@
    "line": 94,
    "end": 98,
    "start": 89,
+   "kind": "theorem"
+  },
+  "Distribution.TemperedDistribution.dsupport_subset_singleton_iff_mem_span": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Support",
+   "line": 257,
+   "end": 302,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Distribution.ae_eq_zero_of_notMem_dsupport_ofFun": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 725,
+   "end": 739,
+   "start": 723,
+   "kind": "theorem"
+  },
+  "Distribution.apply_eq_integral_smul_translatePairing": {
+   "file": "TauCeti/Analysis/Distribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.Regularization",
+   "line": 521,
+   "end": 564,
+   "start": 512,
+   "kind": "theorem"
+  },
+  "Distribution.complexPairing": {
+   "file": "TauCeti/Analysis/Distribution/ComplexPairing.lean",
+   "module": "TauCeti.Analysis.Distribution.ComplexPairing",
+   "line": 84,
+   "end": 97,
+   "start": 82,
+   "kind": "def"
+  },
+  "Distribution.complexPairing_postcompCLM_ofRealCLM": {
+   "file": "TauCeti/Analysis/Distribution/ComplexPairing.lean",
+   "module": "TauCeti.Analysis.Distribution.ComplexPairing",
+   "line": 107,
+   "end": 109,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Distribution.contDiffOn_translatePairing": {
+   "file": "TauCeti/Analysis/Distribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.Regularization",
+   "line": 267,
+   "end": 285,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "Distribution.continuous_kernelOperator_apply": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Basic",
+   "line": 662,
+   "end": 665,
+   "start": 660,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_add_subset": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 276,
+   "end": 283,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_eq_empty_iff": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 258,
+   "end": 261,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_kernelOperator_subset": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Operations",
+   "line": 144,
+   "end": 159,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_ofFun_subset_tsupport": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 707,
+   "end": 717,
+   "start": 706,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_smulLeftCLMOfContDiffOn_subset_inter": {
+   "file": "TauCeti/Analysis/Distribution/SmulLeft.lean",
+   "module": "TauCeti.Analysis.Distribution.SmulLeft",
+   "line": 215,
+   "end": 218,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_tensorProduct_subset": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 539,
+   "end": 556,
+   "start": 538,
+   "kind": "theorem"
+  },
+  "Distribution.eq_of_forall_restrictCLM_eq": {
+   "file": "TauCeti/Analysis/Distribution/Gluing.lean",
+   "module": "TauCeti.Analysis.Distribution.Gluing",
+   "line": 149,
+   "end": 154,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "Distribution.eq_toTemperedDistribution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.CompactSupport",
+   "line": 198,
+   "end": 212,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Distribution.existsUnique_eq_ofFun_const_of_forall_lineDerivOp_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/Constancy/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.Constancy.Basic",
+   "line": 144,
+   "end": 155,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Distribution.existsUnique_gluing": {
+   "file": "TauCeti/Analysis/Distribution/Gluing.lean",
+   "module": "TauCeti.Analysis.Distribution.Gluing",
+   "line": 161,
+   "end": 215,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "Distribution.exists_contDiffOn_apply_eq_integral": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 232,
+   "end": 262,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "Distribution.exists_forall_norm_apply_le_of_bddAbove": {
+   "file": "TauCeti/Analysis/Distribution/Order.lean",
+   "module": "TauCeti.Analysis.Distribution.Order",
+   "line": 59,
+   "end": 96,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Distribution.exists_norm_apply_le": {
+   "file": "TauCeti/Analysis/Distribution/Order.lean",
+   "module": "TauCeti.Analysis.Distribution.Order",
+   "line": 103,
+   "end": 108,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Distribution.exists_norm_complexPairing_le": {
+   "file": "TauCeti/Analysis/Distribution/ComplexPairing.lean",
+   "module": "TauCeti.Analysis.Distribution.ComplexPairing",
+   "line": 207,
+   "end": 228,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "Distribution.ext_of_monoCLM": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/SmoothDensity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.SmoothDensity",
+   "line": 79,
+   "end": 88,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Distribution.fderiv_translatePairing_apply": {
+   "file": "TauCeti/Analysis/Distribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.Regularization",
+   "line": 259,
+   "end": 263,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Distribution.forall_lineDerivOp_eq_zero_iff": {
+   "file": "TauCeti/Analysis/Distribution/Constancy/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.Constancy.Basic",
+   "line": 181,
+   "end": 186,
+   "start": 179,
+   "kind": "theorem"
+  },
+  "Distribution.hasLocallyFiniteMass_iff_exists_regular": {
+   "file": "TauCeti/Analysis/Distribution/OrderZero.lean",
+   "module": "TauCeti.Analysis.Distribution.OrderZero",
+   "line": 266,
+   "end": 295,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "Distribution.isOpen_diff_singularSupport": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 105,
+   "end": 109,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "Distribution.iteratedLineDerivOp_apply_apply": {
+   "file": "TauCeti/Analysis/Distribution/LineDeriv.lean",
+   "module": "TauCeti.Analysis.Distribution.LineDeriv",
+   "line": 33,
+   "end": 41,
+   "start": 30,
+   "kind": "theorem"
+  },
+  "Distribution.kernelOperator_injective": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Basic",
+   "line": 669,
+   "end": 673,
+   "start": 667,
+   "kind": "theorem"
+  },
+  "Distribution.kernelOperator_ofFun": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Operations",
+   "line": 261,
+   "end": 271,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "Distribution.kernelOperator_transportCLM_prodComm": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Operations",
+   "line": 88,
+   "end": 97,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Distribution.lineDerivOp_partialPairing": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 359,
+   "end": 363,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "Distribution.lineDerivOp_tensorProduct": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 517,
+   "end": 526,
+   "start": 515,
+   "kind": "theorem"
+  },
+  "Distribution.locallyIntegrableOn_integral_smul": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Operations",
+   "line": 248,
+   "end": 256,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Distribution.map_eq_map_of_eventuallyEq": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 293,
+   "end": 300,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "Distribution.map_eq_zero_of_disjoint_dsupport": {
+   "file": "TauCeti/Analysis/Distribution/Support.lean",
+   "module": "TauCeti.Analysis.Distribution.Support",
+   "line": 239,
+   "end": 241,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "Distribution.partialPairing": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 333,
+   "end": 346,
+   "start": 330,
+   "kind": "def"
+  },
+  "Distribution.restrictCLM": {
+   "file": "TauCeti/Analysis/Distribution/Restriction.lean",
+   "module": "TauCeti.Analysis.Distribution.Restriction",
+   "line": 57,
+   "end": 58,
+   "start": 55,
+   "kind": "def"
+  },
+  "Distribution.singularSupport": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 71,
+   "end": 73,
+   "start": 68,
+   "kind": "def"
+  },
+  "Distribution.singularSupport_add_subset": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 132,
+   "end": 149,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Distribution.singularSupport_delta": {
+   "file": "TauCeti/Analysis/Distribution/WaveFrontSet/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport",
+   "line": 200,
+   "end": 204,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "Distribution.singularSupport_eq_empty_iff": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 265,
+   "end": 273,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "Distribution.singularSupport_subset_dsupport": {
+   "file": "TauCeti/Analysis/Distribution/SingularSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.SingularSupport",
+   "line": 113,
+   "end": 117,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Distribution.smulLeftCLMOfContDiffOn": {
+   "file": "TauCeti/Analysis/Distribution/SmulLeft.lean",
+   "module": "TauCeti.Analysis.Distribution.SmulLeft",
+   "line": 158,
+   "end": 159,
+   "start": 155,
+   "kind": "def"
+  },
+  "Distribution.smulLeftCLMOfContDiffOn_smulLeftCLMOfContDiffOn": {
+   "file": "TauCeti/Analysis/Distribution/SmulLeft.lean",
+   "module": "TauCeti.Analysis.Distribution.SmulLeft",
+   "line": 194,
+   "end": 203,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "Distribution.smulLeftCLMOfContDiffOn_tensorProduct": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 604,
+   "end": 624,
+   "start": 601,
+   "kind": "theorem"
+  },
+  "Distribution.tensorProduct": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 425,
+   "end": 426,
+   "start": 422,
+   "kind": "def"
+  },
+  "Distribution.tensorProduct_delta": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 531,
+   "end": 536,
+   "start": 528,
+   "kind": "theorem"
+  },
+  "Distribution.tensorProduct_eq": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 486,
+   "end": 489,
+   "start": 483,
+   "kind": "theorem"
+  },
+  "Distribution.tensorProduct_prodSMulCLM": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 444,
+   "end": 447,
+   "start": 441,
+   "kind": "theorem"
+  },
+  "Distribution.toDistribution_toTemperedDistribution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.CompactSupport",
+   "line": 183,
+   "end": 193,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "Distribution.toTemperedDistribution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.CompactSupport",
+   "line": 72,
+   "end": 73,
+   "start": 65,
+   "kind": "def"
+  },
+  "Distribution.translatePairing": {
+   "file": "TauCeti/Analysis/Distribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.Regularization",
+   "line": 114,
+   "end": 116,
+   "start": 110,
+   "kind": "def"
+  },
+  "Distribution.transportCLM_prodComm_tensorProduct": {
+   "file": "TauCeti/Analysis/Distribution/TensorProduct.lean",
+   "module": "TauCeti.Analysis.Distribution.TensorProduct",
+   "line": 561,
+   "end": 573,
+   "start": 558,
    "kind": "theorem"
   },
   "Equiv.Perm.center_eq_bot": {
@@ -3537,12 +4017,28 @@
    "start": 73,
    "kind": "theorem"
   },
+  "LinearMap.existsUnique_schwartzKernel_distribution_of_continuous": {
+   "file": "TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean",
+   "module": "TauCeti.Analysis.Distribution.SchwartzKernel.Basic",
+   "line": 600,
+   "end": 606,
+   "start": 596,
+   "kind": "theorem"
+  },
   "LinearMap.exists_basis_toMatrix_isUpperTriangular": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean",
    "module": "TauCeti.LinearAlgebra.Eigenspace.Triangularization",
    "line": 146,
    "end": 153,
    "start": 143,
+   "kind": "theorem"
+  },
+  "LinearMap.exists_bound_ofSupportedIn_of_continuous": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Frechet",
+   "line": 272,
+   "end": 284,
+   "start": 268,
    "kind": "theorem"
   },
   "LinearMap.exists_comp_comp_eq_self": {
@@ -3855,6 +4351,22 @@
    "line": 83,
    "end": 88,
    "start": 81,
+   "kind": "theorem"
+  },
+  "MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 154,
+   "end": 201,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "MeasureTheory.LocallyIntegrableOn.exists_ae_eq_exp_smul_Ioo_of_integral_deriv_add_mul_smul_eq_zero": {
+   "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+   "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+   "line": 208,
+   "end": 234,
+   "start": 203,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.ae_ae_curryₗᵢ_apply": {
@@ -13808,6 +14320,22 @@
    "end": 102,
    "start": 96,
    "kind": "theorem"
+  },
+  "TauCeti.NormedContDiffMapSupportedIn.continuousLinearEquiv": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Banach.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Banach",
+   "line": 281,
+   "end": 289,
+   "start": 279,
+   "kind": "def"
+  },
+  "TauCeti.NormedContDiffMapSupportedIn.instCompleteSpace": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Banach.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Banach",
+   "line": 303,
+   "end": 305,
+   "start": 301,
+   "kind": "instance"
   },
   "TauCeti.NumberField.Cubic23.adjoin_eq_top": {
    "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
@@ -26156,6 +26684,22 @@
    "start": 512,
    "kind": "theorem"
   },
+  "TemperedDistribution.contDiff_schwartzConvolution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 269,
+   "end": 282,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.dsupport_fourier_subset_singleton_zero_iff_mem_polynomialFunctions": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Polynomial.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Polynomial",
+   "line": 183,
+   "end": 187,
+   "start": 180,
+   "kind": "theorem"
+  },
   "TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
@@ -26172,12 +26716,28 @@
    "start": 184,
    "kind": "theorem"
   },
+  "TemperedDistribution.exists_memSobolev_eq_smulLeftCLM_one_add_norm_sq_pow": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/FiniteOrder.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.FiniteOrder",
+   "line": 166,
+   "end": 178,
+   "start": 164,
+   "kind": "theorem"
+  },
   "TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
    "line": 527,
    "end": 544,
    "start": 524,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.exists_norm_le_sum_seminorm": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Seminorm.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Seminorm",
+   "line": 39,
+   "end": 46,
+   "start": 36,
    "kind": "theorem"
   },
   "TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le": {
@@ -26188,12 +26748,84 @@
    "start": 172,
    "kind": "theorem"
   },
+  "TemperedDistribution.exists_seq_contDiff_hasCompactSupport_tendsto_integral_smul": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 450,
+   "end": 485,
+   "start": 439,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fderiv_schwartzConvolution_apply": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 261,
+   "end": 264,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.hasTemperateGrowth_schwartzConvolution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 304,
+   "end": 323,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.integral_smul_schwartzConvolution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 409,
+   "end": 437,
+   "start": 401,
+   "kind": "theorem"
+  },
   "TemperedDistribution.memSobolev_neg_of_norm_le": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
    "line": 335,
    "end": 358,
    "start": 331,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.mem_polynomialFunctions_iff_exists_mvPolynomial": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Polynomial.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Polynomial",
+   "line": 244,
+   "end": 279,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.schwartzConvolution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Regularization",
+   "line": 106,
+   "end": 107,
+   "start": 104,
+   "kind": "def"
+  },
+  "TemperedDistribution.toDistribution": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction",
+   "line": 127,
+   "end": 133,
+   "start": 124,
+   "kind": "def"
+  },
+  "TemperedDistribution.toDistribution_injective": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction",
+   "line": 145,
+   "end": 149,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.toDistribution_lineDerivOp": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction",
+   "line": 165,
+   "end": 170,
+   "start": 163,
    "kind": "theorem"
   },
   "TendstoLocallyUniformlyOn.differentiableOn_of_locallyCompactSpace": {
@@ -26226,6 +26858,102 @@
    "line": 170,
    "end": 174,
    "start": 168,
+   "kind": "theorem"
+  },
+  "TestFunction.denseRange_monoCLM": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/SmoothDensity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.SmoothDensity",
+   "line": 30,
+   "end": 71,
+   "start": 28,
+   "kind": "theorem"
+  },
+  "TestFunction.dense_span_prodSMulCLM": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/TensorDensity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.TensorDensity",
+   "line": 196,
+   "end": 240,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "TestFunction.exists_compacts_forall_tsupport_subset_of_isCompact": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Compact.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Compact",
+   "line": 122,
+   "end": 163,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TestFunction.exists_cutoff_tsupport_subset": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity",
+   "line": 179,
+   "end": 184,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "TestFunction.exists_forall_norm_iteratedFDeriv_le_of_isVonNBounded": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Schwartz.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Schwartz",
+   "line": 374,
+   "end": 389,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "TestFunction.exists_sum_subordinate": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity",
+   "line": 122,
+   "end": 146,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TestFunction.ext_prodSMulCLM": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/TensorDensity.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.TensorDensity",
+   "line": 246,
+   "end": 256,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TestFunction.finalLocallyConvexTopology_eq": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/FinalTopology.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.FinalTopology",
+   "line": 39,
+   "end": 56,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "TestFunction.iteratedFDeriv_mollify": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Convolution.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Convolution",
+   "line": 94,
+   "end": 100,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "TestFunction.mollify": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Convolution.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Convolution",
+   "line": 44,
+   "end": 50,
+   "start": 43,
+   "kind": "def"
+  },
+  "TestFunction.smulLeftCLMOfContDiffOn": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/SmulLeft.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.SmulLeft",
+   "line": 300,
+   "end": 310,
+   "start": 295,
+   "kind": "def"
+  },
+  "TestFunction.tendsto_mollify": {
+   "file": "TauCeti/Analysis/Distribution/TestFunction/Convolution.lean",
+   "module": "TauCeti.Analysis.Distribution.TestFunction.Convolution",
+   "line": 122,
+   "end": 152,
+   "start": 120,
    "kind": "theorem"
   },
   "TopCat.GlueData.IsCompatible.isManifold": {

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14770 | 3543 | 0 | 18313 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14795 | 3634 | 0 | 18429 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1894,6 +1894,9 @@ group.
 | `ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 157 | `cor:picard-cont-diff` | Mathlib |  |
 | `ContDiffAt.implicitFunction` | Mathlib | def | `Mathlib/Analysis/Calculus/ImplicitContDiff.lean`, line 55 | `thm:implicit-function` | Mathlib |  |
 | `ContDiffAt.to_localInverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean`, line 69 | `cor:diffeomorphisms` | Mathlib |  |
+| `ContDiffMapSupportedIn` | Mathlib | structure | `Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean`, line 97 | `def:functions-supported-in-compact` | Mathlib |  |
+| `ContDiffMapSupportedIn.topologicalSpace` | Mathlib | instance | `Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean`, line 530 | `def:functions-supported-in-compact` | Mathlib |  |
+| `ContDiffMapSupportedIn.withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean`, line 654 | `def:functions-supported-in-compact` | Mathlib |  |
 | `ContDiffOn` | Mathlib | def | `Mathlib/Analysis/Calculus/ContDiff/Defs.lean`, line 472 | `def:higher-frechet-derivatives` | Mathlib |  |
 | `ContDiffOn.comp` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Comp.lean`, line 125 | `prop:ck-maps`, `thm:chain-rule-normed` | Mathlib |  |
 | `ContDiffOn.of_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Defs.lean`, line 487 | `prop:ck-maps` | Mathlib |  |
@@ -2711,6 +2714,19 @@ group.
 | `Disjoint.hasSeparatingCover_closed_gdelta_right` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 69 | `prop:perfectly-normal` | Mathlib |  |
 | `DistribLattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 293 | `def:lattice` | Mathlib |  |
 | `DistribLattice.prime_ideal_of_disjoint_filter_ideal` | Mathlib | theorem | `Mathlib/Order/PrimeSeparator.lean`, line 46 | `lem:prime-filter` | Mathlib |  |
+| `Distribution` | Mathlib | abbrev | `Mathlib/Analysis/Distribution/Distribution.lean`, line 165 | `def:distribution` | Mathlib |  |
+| `Distribution.delta` | Mathlib | def | `Mathlib/Analysis/Distribution/Distribution.lean`, line 201 | `ex:dirac-distribution` | Mathlib |  |
+| `Distribution.delta_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 208 | `ex:dirac-distribution` | Mathlib |  |
+| `Distribution.dsupport` | Mathlib | def | `Mathlib/Analysis/Distribution/Support.lean`, line 95 | `def:support-distribution` | Mathlib |  |
+| `Distribution.dsupport_compl_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Support.lean`, line 102 | `def:support-distribution` | Mathlib |  |
+| `Distribution.dsupport_delta` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Support.lean`, line 317 | `prop:support-distribution` | Mathlib |  |
+| `Distribution.dsupport_iteratedLineDerivOp_subset` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Support.lean`, line 313 | `prop:support-distribution` | Mathlib |  |
+| `Distribution.isClosed_dsupport` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Support.lean`, line 145 | `prop:support-distribution` | Mathlib |  |
+| `Distribution.lineDerivCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/Distribution.lean`, line 234 | `def:operations-distributions`, `prop:operations-distributions` | Mathlib |  |
+| `Distribution.lineDerivOp_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 268 | `def:operations-distributions` | Mathlib |  |
+| `Distribution.ofFun` | Mathlib | def | `Mathlib/Analysis/Distribution/Distribution.lean`, line 302 | `thm:locally-integrable-distributions` | Mathlib |  |
+| `Distribution.ofFun_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 306 | `thm:locally-integrable-distributions` | Mathlib |  |
+| `Distribution.ofFun_injective` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 372 | `thm:locally-integrable-distributions` | Mathlib |  |
 | `DoubleCentralizer` | Mathlib | structure | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 68 | `def:multipliers` | Mathlib |  |
 | `DoubleCentralizer.coeHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 466 | `def:multipliers` | Mathlib |  |
 | `Down.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 263 | `prop:down-compression` | Mathlib |  |
@@ -11393,6 +11409,15 @@ group.
 | `TensorProduct.symm_congrL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 756 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.tmul` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 98 | `def:tensor-product-of-modules` | Mathlib |  |
 | `TensorProduct.toMatrix_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Matrix.lean`, line 42 | `cor:kronecker-product`, `prop:kronecker-product` | Mathlib |  |
+| `TestFunction` | Mathlib | structure | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 67 | `def:test-function-space` | Mathlib |  |
+| `TestFunction.bilinLeftCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 771 | `prop:operations-test-functions` | Mathlib |  |
+| `TestFunction.continuous_iff_continuous_comp` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 342 | `thm:continuity-test-functions` | Mathlib |  |
+| `TestFunction.continuous_ofSupportedIn` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 318 | `thm:continuity-test-functions` | Mathlib |  |
+| `TestFunction.integralAgainstBilinCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 716 | `prop:operations-test-functions` | Mathlib |  |
+| `TestFunction.lineDerivCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 571 | `prop:operations-test-functions` | Mathlib |  |
+| `TestFunction.monoCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 478 | `prop:operations-test-functions` | Mathlib |  |
+| `TestFunction.topologicalSpace` | Mathlib | instance | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 281 | `def:test-function-space` | Mathlib |  |
+| `TestFunction.topologicalSpace_le_iff` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 309 | `thm:continuity-test-functions` | Mathlib |  |
 | `ThreeGPFree` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 73 | `def:progression-free` | Mathlib |  |
 | `ThreeGPFree.mono` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 84 | `prop:progression-free` | Mathlib |  |
 | `ThreeGPFree.mulRothNumber_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 287 | `prop:roth-number` | Mathlib |  |
@@ -15018,6 +15043,11 @@ group.
 | `CongruenceSubgroup.Gamma0_prime_index` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Index.lean`, line 149 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
 | `ContDiff.contDiff_hadamardFactor` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Hadamard/Basic.lean`, line 192 | `lem:hadamard` | Tau Ceti |  |
 | `ContDiff.sub_eq_hadamardFactor_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Hadamard/Basic.lean`, line 176 | `lem:hadamard` | Tau Ceti |  |
+| `ContDiffMapSupportedIn.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/Distribution/TestFunction/Frechet.lean`, line 90 | `prop:functions-supported-in-compact` | Tau Ceti |  |
+| `ContDiffMapSupportedIn.instIsCountablyGeneratedUniformity` | Tau Ceti | instance | `TauCeti/Analysis/Distribution/TestFunction/Frechet.lean`, line 86 | `prop:functions-supported-in-compact` | Tau Ceti |  |
+| `ContDiffMapSupportedIn.instMontelSpace` | Tau Ceti | instance | `TauCeti/Analysis/Distribution/TestFunction/Montel.lean`, line 112 | `thm:bounded-sets-smooth-functions` | Tau Ceti |  |
+| `ContDiffMapSupportedIn.isCompact_closure_of_isVonNBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Montel.lean`, line 107 | `thm:bounded-sets-smooth-functions` | Tau Ceti |  |
+| `ContDiffMapSupportedIn.isVonNBounded_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/ContDiffMapSupportedIn.lean`, line 69 | `thm:bounded-sets-smooth-functions` | Tau Ceti |  |
 | `ContDiffOn.exists_isOpen_contDiffOn_implicitFunction` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean`, line 132 | `thm:implicit-function` | Tau Ceti |  |
 | `ContDiffOn.hasWeakFDerivOn_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 990 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `ContDiffOn.hasWeakIteratedLineDerivOn_iteratedFDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 389 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
@@ -15037,6 +15067,7 @@ group.
 | `ContinuousLinearMap.continuous_quadraticEnergy` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 191 | `prop:quadratic-functional` | Tau Ceti |  |
 | `ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 409 | `prop:quadratic-functional` | Tau Ceti |  |
 | `ContinuousLinearMap.existsUnique_isMinOn_quadraticEnergy_of_isClosed_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 948 | `thm:quadratic-minimum` | Tau Ceti |  |
+| `ContinuousLinearMap.existsUnique_schwartzKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 772 | `thm:schwartz-kernel` | Tau Ceti |  |
 | `ContinuousLinearMap.existsUnique_vadd_forall_apply_eq_of_isClosed_of_coercive` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 983 | `cor:weak-equation-affine` | Tau Ceti |  |
 | `ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/LipschitzDomain.lean`, line 437 | `prop:holder-space-lipschitz` | Tau Ceti |  |
 | `ContinuousLinearMap.gelfandDual` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean`, line 76 | `def:gelfand-triple` | Tau Ceti |  |
@@ -15068,6 +15099,7 @@ group.
 | `ContinuousMap.HomotopyEquiv.singularCohomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 149 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.singularHomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 247 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousOn.index_eq_of_isPreconnected` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 76 | `cor:index-homotopy` | Tau Ceti |  |
+| `ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 482 | `prop:distributions-interval` | Tau Ceti |  |
 | `ContinuousOn.torusIntegral_prod_sub_inv_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 168 | `thm:cauchy-formula-polydisc` | Tau Ceti |  |
 | `ConvexOn.isMinOn_iff_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 82 | `prop:convex-variational-inequality` | Tau Ceti |  |
 | `ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 74 | `prop:convex-variational-inequality` | Tau Ceti |  |
@@ -15180,6 +15212,59 @@ group.
 | `DirichletCharacter.sq_eq_one_of_level_eight` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 237 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.subsingleton_of_le_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 258 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.tendsto_sum_Icc_div_LFunction_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/BoundaryConvergence/DirichletEulerProduct.lean`, line 94 | `thm:dirichlet-l-function-continuation` | Tau Ceti |  |
+| `Distribution.TemperedDistribution.dsupport_subset_singleton_iff_mem_span` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Support.lean`, line 257 | `thm:distributions-supported-at-point` | Tau Ceti |  |
+| `Distribution.ae_eq_zero_of_notMem_dsupport_ofFun` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 725 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.apply_eq_integral_smul_translatePairing` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Regularization.lean`, line 521 | `thm:regularisation-distributions` | Tau Ceti |  |
+| `Distribution.complexPairing` | Tau Ceti | def | `TauCeti/Analysis/Distribution/ComplexPairing.lean`, line 84 | `prop:real-complex-distributions` | Tau Ceti |  |
+| `Distribution.complexPairing_postcompCLM_ofRealCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/ComplexPairing.lean`, line 107 | `prop:real-complex-distributions` | Tau Ceti |  |
+| `Distribution.contDiffOn_translatePairing` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Regularization.lean`, line 267 | `thm:regularisation-distributions` | Tau Ceti |  |
+| `Distribution.continuous_kernelOperator_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 662 | `thm:schwartz-kernel` | Tau Ceti |  |
+| `Distribution.dsupport_add_subset` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 276 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.dsupport_eq_empty_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 258 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.dsupport_kernelOperator_subset` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean`, line 144 | `prop:kernel-operators` | Tau Ceti |  |
+| `Distribution.dsupport_ofFun_subset_tsupport` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 707 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.dsupport_smulLeftCLMOfContDiffOn_subset_inter` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SmulLeft.lean`, line 215 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.dsupport_tensorProduct_subset` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 539 | `prop:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.eq_of_forall_restrictCLM_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Gluing.lean`, line 149 | `thm:gluing-distributions` | Tau Ceti |  |
+| `Distribution.eq_toTemperedDistribution` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean`, line 198 | `thm:distributions-compact-support` | Tau Ceti |  |
+| `Distribution.existsUnique_eq_ofFun_const_of_forall_lineDerivOp_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Constancy/Basic.lean`, line 144 | `thm:vanishing-derivatives-distributions` | Tau Ceti |  |
+| `Distribution.existsUnique_gluing` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Gluing.lean`, line 161 | `thm:gluing-distributions` | Tau Ceti |  |
+| `Distribution.exists_contDiffOn_apply_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 232 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.exists_forall_norm_apply_le_of_bddAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Order.lean`, line 59 | `thm:sequences-distributions` | Tau Ceti |  |
+| `Distribution.exists_norm_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Order.lean`, line 103 | `thm:distribution-seminorms` | Tau Ceti |  |
+| `Distribution.exists_norm_complexPairing_le` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/ComplexPairing.lean`, line 207 | `prop:real-complex-distributions` | Tau Ceti |  |
+| `Distribution.ext_of_monoCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/SmoothDensity.lean`, line 79 | `thm:distribution-seminorms` | Tau Ceti |  |
+| `Distribution.fderiv_translatePairing_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Regularization.lean`, line 259 | `thm:regularisation-distributions` | Tau Ceti |  |
+| `Distribution.forall_lineDerivOp_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Constancy/Basic.lean`, line 181 | `thm:vanishing-derivatives-distributions` | Tau Ceti |  |
+| `Distribution.hasLocallyFiniteMass_iff_exists_regular` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/OrderZero.lean`, line 266 | `thm:distributions-order-zero` | Tau Ceti |  |
+| `Distribution.isOpen_diff_singularSupport` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 105 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.iteratedLineDerivOp_apply_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/LineDeriv.lean`, line 33 | `def:operations-distributions` | Tau Ceti |  |
+| `Distribution.kernelOperator_injective` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 669 | `thm:schwartz-kernel` | Tau Ceti |  |
+| `Distribution.kernelOperator_ofFun` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean`, line 261 | `prop:kernel-operators` | Tau Ceti |  |
+| `Distribution.kernelOperator_transportCLM_prodComm` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean`, line 88 | `prop:kernel-operators` | Tau Ceti |  |
+| `Distribution.lineDerivOp_partialPairing` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 359 | `thm:distributions-with-parameter` | Tau Ceti |  |
+| `Distribution.lineDerivOp_tensorProduct` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 517 | `prop:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.locallyIntegrableOn_integral_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Operations.lean`, line 248 | `prop:kernel-operators` | Tau Ceti |  |
+| `Distribution.map_eq_map_of_eventuallyEq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 293 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.map_eq_zero_of_disjoint_dsupport` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/Support.lean`, line 239 | `prop:support-distribution` | Tau Ceti |  |
+| `Distribution.partialPairing` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 333 | `thm:distributions-with-parameter` | Tau Ceti |  |
+| `Distribution.restrictCLM` | Tau Ceti | def | `TauCeti/Analysis/Distribution/Restriction.lean`, line 57 | `def:restriction-distribution` | Tau Ceti |  |
+| `Distribution.singularSupport` | Tau Ceti | def | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 71 | `def:singular-support` | Tau Ceti |  |
+| `Distribution.singularSupport_add_subset` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 132 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.singularSupport_delta` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/WaveFrontSet/SingularSupport.lean`, line 200 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.singularSupport_eq_empty_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 265 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.singularSupport_subset_dsupport` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SingularSupport.lean`, line 113 | `prop:singular-support` | Tau Ceti |  |
+| `Distribution.smulLeftCLMOfContDiffOn` | Tau Ceti | def | `TauCeti/Analysis/Distribution/SmulLeft.lean`, line 158 | `def:operations-distributions`, `prop:operations-distributions` | Tau Ceti |  |
+| `Distribution.smulLeftCLMOfContDiffOn_smulLeftCLMOfContDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SmulLeft.lean`, line 194 | `prop:operations-distributions` | Tau Ceti |  |
+| `Distribution.smulLeftCLMOfContDiffOn_tensorProduct` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 604 | `prop:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.tensorProduct` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 425 | `thm:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.tensorProduct_delta` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 531 | `prop:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.tensorProduct_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 486 | `thm:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.tensorProduct_prodSMulCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 444 | `thm:tensor-product-distributions` | Tau Ceti |  |
+| `Distribution.toDistribution_toTemperedDistribution` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean`, line 183 | `thm:distributions-compact-support`, `thm:fourier-compact-support` | Tau Ceti |  |
+| `Distribution.toTemperedDistribution` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TemperedDistribution/CompactSupport.lean`, line 72 | `thm:distributions-compact-support`, `thm:fourier-compact-support` | Tau Ceti |  |
+| `Distribution.translatePairing` | Tau Ceti | def | `TauCeti/Analysis/Distribution/Regularization.lean`, line 114 | `def:convolution-distribution-test-function` | Tau Ceti |  |
+| `Distribution.transportCLM_prodComm_tensorProduct` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TensorProduct.lean`, line 561 | `thm:tensor-product-distributions` | Tau Ceti |  |
 | `Equiv.Perm.center_eq_bot` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Centralizer/Basic.lean`, line 114 | `ex:nilpotent-groups` | Tau Ceti |  |
 | `Equiv.exists_conj_permutationRepresentation_quotient_iff` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 373 | `prop:transitive-actions-cosets` | Tau Ceti |  |
 | `EuclideanGeometry.inner_fderiv_inversion` | Tau Ceti | theorem | `TauCeti/Geometry/Euclidean/Inversion.lean`, line 159 | `thm:inversion-preserves-angles` | Tau Ceti |  |
@@ -15341,7 +15426,9 @@ group.
 | `LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Quotient.lean`, line 111 | `prop:characteristic-polynomial` | Tau Ceti |  |
 | `LinearMap.charpoly_eq_prod_of_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean`, line 332 | `cor:trace-determinant-eigenvalues`, `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `LinearMap.det_eq_of_charpoly_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Trace.lean`, line 75 | `cor:trace-determinant-eigenvalues` | Tau Ceti |  |
+| `LinearMap.existsUnique_schwartzKernel_distribution_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 600 | `thm:schwartz-kernel` | Tau Ceti |  |
 | `LinearMap.exists_basis_toMatrix_isUpperTriangular` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean`, line 146 | `thm:triangularisable-endomorphisms` | Tau Ceti |  |
+| `LinearMap.exists_bound_ofSupportedIn_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Frechet.lean`, line 272 | `lem:separately-continuous-test-functions` | Tau Ceti |  |
 | `LinearMap.exists_comp_comp_eq_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearMap/PseudoInverse.lean`, line 33 | `prop:regular-j-semisimple` | Tau Ceti |  |
 | `LinearMap.isBaseChange_complex_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/RealForm.lean`, line 113 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `LinearMap.trace_eq_of_charpoly_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Trace.lean`, line 69 | `cor:trace-determinant-eigenvalues` | Tau Ceti |  |
@@ -15381,6 +15468,8 @@ group.
 | `MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/PerfectSet.lean`, line 101 | `thm:perfect-set-analytic` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/IntegrableUniqueness.lean`, line 42 | `thm:fourier-inversion` | Tau Ceti |  |
 | `MeasureTheory.Integrable.coeFn_fourier_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 83 | `thm:fourier-plancherel` | Tau Ceti |  |
+| `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 154 | `prop:distributions-interval` | Tau Ceti |  |
+| `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_exp_smul_Ioo_of_integral_deriv_add_mul_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 208 | `prop:distributions-interval` | Tau Ceti |  |
 | `MeasureTheory.Lp.ae_ae_curryₗᵢ_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 421 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 504 | `thm:fourier-inversion` | Tau Ceti |  |
 | `MeasureTheory.Lp.coeFn_fourierInv` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 183 | `thm:fourier-plancherel` | Tau Ceti |  |
@@ -16625,6 +16714,8 @@ group.
 | `TauCeti.Multiquadratic.isFundamentalDiscr_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/Multiquadratic/Quadratic/Discriminant.lean`, line 72 | `thm:quadratic-fields` | Tau Ceti |  |
 | `TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym` | Tau Ceti | theorem | `TauCeti/NumberTheory/Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean`, line 68 | `ex:reciprocity-three-five` | Tau Ceti |  |
 | `TauCeti.Multiquadratic.nonempty_algEquiv_quadraticAlgebra_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/Multiquadratic/Quadratic/Discriminant.lean`, line 98 | `thm:quadratic-fields` | Tau Ceti |  |
+| `TauCeti.NormedContDiffMapSupportedIn.continuousLinearEquiv` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TestFunction/Banach.lean`, line 281 | `prop:functions-supported-in-compact` | Tau Ceti |  |
+| `TauCeti.NormedContDiffMapSupportedIn.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/Distribution/TestFunction/Banach.lean`, line 303 | `prop:functions-supported-in-compact` | Tau Ceti |  |
 | `TauCeti.NumberField.Cubic23.adjoin_eq_top` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean`, line 78 | `ex:rings-of-integers` | Tau Ceti |  |
 | `TauCeti.NumberField.Cubic23.cubicUnitEliminationCertificate_sound` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Units.lean`, line 422 | `ex:fundamental-units` | Tau Ceti |  |
 | `TauCeti.NumberField.Cubic23.discr_eq_neg_twenty_three` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean`, line 87 | `ex:rings-of-integers` | Tau Ceti |  |
@@ -18168,15 +18259,40 @@ group.
 | `TemperedDistribution.MemSobolev.mul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean`, line 145 | `thm:bessel-potential-algebra` | Tau Ceti |  |
 | `TemperedDistribution.MemSobolev.of_add_of_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 181 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 515 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.contDiff_schwartzConvolution` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 269 | `thm:convolution-tempered` | Tau Ceti |  |
+| `TemperedDistribution.dsupport_fourier_subset_singleton_zero_iff_mem_polynomialFunctions` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Polynomial.lean`, line 183 | `thm:tempered-spectrum-point` | Tau Ceti |  |
 | `TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 436 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Convolution.lean`, line 188 | `prop:fourier-multipliers` | Tau Ceti |  |
+| `TemperedDistribution.exists_memSobolev_eq_smulLeftCLM_one_add_norm_sq_pow` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/FiniteOrder.lean`, line 166 | `thm:structure-tempered` | Tau Ceti |  |
 | `TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 527 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.exists_norm_le_sum_seminorm` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Seminorm.lean`, line 39 | `prop:tempered-as-distributions` | Tau Ceti |  |
 | `TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean`, line 175 | `thm:bessel-potential-algebra` | Tau Ceti |  |
+| `TemperedDistribution.exists_seq_contDiff_hasCompactSupport_tendsto_integral_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 450 | `cor:approximation-tempered` | Tau Ceti |  |
+| `TemperedDistribution.fderiv_schwartzConvolution_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 261 | `thm:convolution-tempered` | Tau Ceti |  |
+| `TemperedDistribution.hasTemperateGrowth_schwartzConvolution` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 304 | `thm:convolution-tempered` | Tau Ceti |  |
+| `TemperedDistribution.integral_smul_schwartzConvolution` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 409 | `thm:convolution-tempered` | Tau Ceti |  |
 | `TemperedDistribution.memSobolev_neg_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 335 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `TemperedDistribution.mem_polynomialFunctions_iff_exists_mvPolynomial` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Polynomial.lean`, line 244 | `thm:tempered-spectrum-point` | Tau Ceti |  |
+| `TemperedDistribution.schwartzConvolution` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TemperedDistribution/Regularization.lean`, line 106 | `def:convolution-tempered` | Tau Ceti |  |
+| `TemperedDistribution.toDistribution` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean`, line 127 | `prop:tempered-as-distributions` | Tau Ceti |  |
+| `TemperedDistribution.toDistribution_injective` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean`, line 145 | `prop:tempered-as-distributions`, `thm:fourier-compact-support` | Tau Ceti |  |
+| `TemperedDistribution.toDistribution_lineDerivOp` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/TestFunction.lean`, line 165 | `prop:tempered-as-distributions` | Tau Ceti |  |
 | `TendstoLocallyUniformlyOn.differentiableOn_of_locallyCompactSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UniformLimit.lean`, line 126 | `thm:limits-holomorphic-several-variables` | Tau Ceti |  |
 | `TendstoLocallyUniformlyOn.iteratedFDeriv_of_harmonicOnNhd` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/IteratedFDeriv.lean`, line 188 | `thm:harmonic-limits` | Tau Ceti |  |
 | `TensorProduct.quotTensorQuotEquivQuotSup` | Tau Ceti | def | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 158 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring` | Tau Ceti |  |
 | `TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 170 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring` | Tau Ceti |  |
+| `TestFunction.denseRange_monoCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/SmoothDensity.lean`, line 30 | `thm:regularisation-test-functions` | Tau Ceti |  |
+| `TestFunction.dense_span_prodSMulCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/TensorDensity.lean`, line 196 | `thm:density-products-test-functions` | Tau Ceti |  |
+| `TestFunction.exists_compacts_forall_tsupport_subset_of_isCompact` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Compact.lean`, line 122 | `thm:topology-test-functions` | Tau Ceti |  |
+| `TestFunction.exists_cutoff_tsupport_subset` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean`, line 179 | `thm:decomposition-test-functions` | Tau Ceti |  |
+| `TestFunction.exists_forall_norm_iteratedFDeriv_le_of_isVonNBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Schwartz.lean`, line 374 | `thm:topology-test-functions` | Tau Ceti |  |
+| `TestFunction.exists_sum_subordinate` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean`, line 122 | `thm:decomposition-test-functions` | Tau Ceti |  |
+| `TestFunction.ext_prodSMulCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/TensorDensity.lean`, line 246 | `thm:density-products-test-functions` | Tau Ceti |  |
+| `TestFunction.finalLocallyConvexTopology_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/FinalTopology.lean`, line 39 | `thm:continuity-test-functions` | Tau Ceti |  |
+| `TestFunction.iteratedFDeriv_mollify` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Convolution.lean`, line 94 | `thm:regularisation-test-functions` | Tau Ceti |  |
+| `TestFunction.mollify` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TestFunction/Convolution.lean`, line 44 | `thm:regularisation-test-functions` | Tau Ceti |  |
+| `TestFunction.smulLeftCLMOfContDiffOn` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TestFunction/SmulLeft.lean`, line 300 | `prop:operations-test-functions` | Tau Ceti |  |
+| `TestFunction.tendsto_mollify` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Convolution.lean`, line 122 | `thm:regularisation-test-functions` | Tau Ceti |  |
 | `TopCat.GlueData.IsCompatible.isManifold` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Gluing/GlueData.lean`, line 158 | `ex:smooth-manifolds` | Tau Ceti |  |
 | `TopCat.Hom.preservesFiniteLimits_sheafPullback` | Tau Ceti | instance | `TauCeti/Topology/Sheaves/Functors.lean`, line 182 | `prop:direct-inverse-image` | Tau Ceti |  |
 | `TopCat.Homotopy.congr_singularCohomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 89 | `thm:homology-homotopy-invariance` | Tau Ceti |  |

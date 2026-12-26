@@ -6428,11 +6428,12 @@ prop:kernel-operators:
       Distribution.locallyIntegrableOn_integral_smul,
       Distribution.kernelOperator_ofFun]
     source: tauceti
-    match: general
+    match: partial
     note: >-
       The first is (1), the second is (2), and the last two are (3), for
       real-valued test functions and distributions with values in a topological
-      vector space or, in (3), in a normed space.
+      vector space or, in (3), in a normed space. That the integral in (3) exists
+      for almost every x is not stated there.
     checked: 2026-12-26
 
 # 149 Structure of tempered distributions
