@@ -1,5 +1,5 @@
 ---
-description: "Special functions, the area 33-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Special functions in ModernMath, the area 33-XX of MSC2020: the gamma function, its functional equation, poles, and formulas, and the beta function."
 ---
 
 (sec-about-special-functions)=
@@ -12,8 +12,14 @@ with T.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/33-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+*33Bxx Elementary classical functions* treats [the gamma function](#sec-gamma-function), with its functional
+equation, its poles, the reflection formula, the duplication formula, and the Bohr–Mollerup theorem, and [the beta function](#sec-beta-function), which is expressed in terms of the gamma function.
+
+**Conventions.** For a real number $x>0$ and $s\in\mathbb{C}$ the power $x^s$ is $\exp(s\ln x)$
+({prf:ref}`lem-exponential-logarithm`). Integrals are Lebesgue integrals. The gamma function is not defined at the
+non-positive integers, where it has poles ({prf:ref}`thm-gamma-poles`).
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +27,14 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Daniel Bernoulli and Euler extended the factorial to other numbers in 1729, and Euler represented it by an infinite product
+and by an integral. The notation $\Gamma$ is due to Legendre. From the middle of the 19th century the gamma function was
+studied as a function of a complex variable, and in 1922 Bohr and Mollerup characterised it on the positive real numbers by
+its functional equation and a convexity condition. Aycock gives a detailed account of this development
+(Sections 1.1.3.2 and 1.2 of {cite}`Aycock2019`). The histories of the pages give the details.
 
 % formalisation-note
 

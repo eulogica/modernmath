@@ -2452,6 +2452,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:affine-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.card_le_finrank_succ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "lemma",
+  "line": 349,
+  "labels": [
+   "lem:affine-independent-card"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AhlswedeZhang.IsAntichain.le_infSum",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -3672,6 +3698,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Antitone.cauchySeq_series_mul_of_tendsto_zero_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 952,
+  "labels": [
+   "prop:dirichlet-test"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Antitone.tendstoLocallyUniformly_of_forall_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
@@ -3692,6 +3731,19 @@
   "line": 128,
   "labels": [
    "thm:dini"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Antitone.tendsto_alternating_series_of_tendsto_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 986,
+  "labels": [
+   "thm:alternating-series"
   ],
   "sha256": null,
   "group": 2,
@@ -18297,6 +18349,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaSeq_tendsto_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_mul_Gamma_add_half",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "thm:legendre-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_mul_Gamma_eq_betaIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_mul_Gamma_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_nat_eq_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:gamma-factorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_ne_zero_of_re_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_neg_nat_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_ofReal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Hadamard.lean",
@@ -18375,6 +18609,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.betaIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:beta-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:beta-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_eq_Gamma_mul_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "lemma",
+  "line": 555,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_eval_nat_add_one_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:beta-positive-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "def:beta-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.borelCaratheodory",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/BorelCaratheodory.lean",
@@ -18434,6 +18733,19 @@
   "line": 967,
   "labels": [
    "thm:cauchy-formula-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.differentiableAt_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:gamma-poles"
   ],
   "sha256": null,
   "group": 2,
@@ -19030,6 +19342,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.not_continuousAt_Gamma_neg_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:gamma-poles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.orthonormalBasisOneI",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -19063,6 +19388,32 @@
   "line": 32,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.tendsto_euler_sin_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:sine-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.tendsto_self_mul_Gamma_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:gamma-poles"
   ],
   "sha256": null,
   "group": 2,
@@ -19890,13 +20241,66 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.exists_le_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 386,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConcaveOn.le_map_sum",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
   "kind": "theorem",
   "line": 72,
   "labels": [
-   "thm:jensen"
+   "thm:jensen",
+   "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.min_le_of_mem_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "prop:convex-on-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -26910,6 +27314,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:sum-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.contractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Contractible.lean",
@@ -26917,6 +27347,32 @@
   "line": 37,
   "labels": [
    "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:helly-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:helly-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -26956,6 +27412,19 @@
   "line": 543,
   "labels": [
    "thm:mean-value-inequality-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.radon_partition",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:radon"
   ],
   "sha256": null,
   "group": 2,
@@ -27008,6 +27477,7 @@
   "kind": "def",
   "line": 57,
   "labels": [
+   "def:convex-function",
    "def:convex-functional"
   ],
   "sha256": null,
@@ -27022,6 +27492,19 @@
   "line": 217,
   "labels": [
    "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.exists_ge_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 376,
+  "labels": [
+   "thm:convex-maximum-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -27061,6 +27544,19 @@
   "line": 691,
   "labels": [
    "prop:support-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.le_max_of_mem_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 402,
+  "labels": [
+   "prop:convex-on-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -27120,13 +27616,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConvexOn.map_centerMass_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConvexOn.map_sum_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
   "kind": "theorem",
   "line": 66,
   "labels": [
-   "thm:jensen"
+   "thm:jensen",
+   "thm:jensen-ordered-field"
   ],
   "sha256": null,
   "group": 2,
@@ -27234,6 +27744,19 @@
   "line": 656,
   "labels": [
    "thm:convex-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "structure",
+  "line": 60,
+  "labels": [
+   "def:convex-combination"
   ],
   "sha256": null,
   "group": 2,
@@ -35182,6 +35705,32 @@
   "line": 310,
   "labels": [
    "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:convex-combination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.centerMass_eq_of_sum_1",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "def:convex-combination"
   ],
   "sha256": null,
   "group": 2,
@@ -49378,6 +49927,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "def:has-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.tendsto_prod_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:summable-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.tprod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "def:tsum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "def:tsum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasSeparatingCover",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -49620,6 +50234,19 @@
   "line": 187,
   "labels": [
    "thm:inverse-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasSummableGeomSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "class",
+  "line": 285,
+  "labels": [
+   "thm:geometric-series-normed-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -63444,6 +64071,32 @@
   "line": 143,
   "labels": [
    "prop:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedAddMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Defs.lean",
+  "kind": "class",
+  "line": 29,
+  "labels": [
+   "def:ordered-vector-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Module/Defs.lean",
+  "kind": "class",
+  "line": 232,
+  "labels": [
+   "def:ordered-vector-space"
   ],
   "sha256": null,
   "group": 2,
@@ -92032,6 +92685,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Multipliable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.tendsto_cofinite_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:summable-tendsto-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.tprod_le_tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "lem:nonnegative-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.tprod_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multiset.IsDershowitzMannaLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -92483,6 +93214,19 @@
   "line": 350,
   "labels": [
    "thm:subset-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NNReal.hasSum_geometric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -113866,6 +114610,151 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "def",
+  "line": 402,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.GammaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.GammaSeq_tendsto_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "def:gamma-integral",
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_mul_Gamma_add_half",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "thm:legendre-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_mul_Gamma_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_nat_eq_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "prop:gamma-factorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_neg_nat_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_one_half_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_pos_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:gamma-integral-converges",
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.Lp.fourierTransformCLM",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
@@ -113951,6 +114840,19 @@
   "line": 221,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.convexOn_log_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:bohr-mollerup"
   ],
   "sha256": null,
   "group": 2,
@@ -114068,6 +114970,19 @@
   "line": 694,
   "labels": [
    "prop:bounded-real-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.eq_Gamma_of_log_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:bohr-mollerup"
   ],
   "sha256": null,
   "group": 2,
@@ -114543,6 +115458,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.not_summable_one_div_natCast",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:harmonic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.pi_pos",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
@@ -114764,6 +115692,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.summable_nat_pow_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "cor:p-series-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_nat_rpow_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_one_div_nat_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "cor:p-series-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_one_div_nat_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tendsto_euler_sin_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:sine-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.tendsto_exp_div_pow_atTop",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
@@ -114771,6 +115764,19 @@
   "line": 260,
   "labels": [
    "ex:derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tendsto_sum_range_one_div_nat_succ_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:harmonic-series"
   ],
   "sha256": null,
   "group": 2,
@@ -124475,13 +125481,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:strictly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConcaveOn.map_sum_eq_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Jensen.lean",
   "kind": "lemma",
   "line": 264,
   "labels": [
-   "thm:jensen"
+   "thm:jensen",
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.map_sum_eq_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 291,
+  "labels": [
+   "thm:jensen-equality"
   ],
   "sha256": null,
   "group": 2,
@@ -124494,7 +125527,8 @@
   "kind": "def",
   "line": 67,
   "labels": [
-   "def:convex-functional"
+   "def:convex-functional",
+   "def:strictly-convex-function"
   ],
   "sha256": null,
   "group": 2,
@@ -124520,7 +125554,21 @@
   "kind": "lemma",
   "line": 244,
   "labels": [
-   "thm:jensen"
+   "thm:jensen",
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_eq_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "thm:jensen-equality"
   ],
   "sha256": null,
   "group": 2,
@@ -127664,6 +128712,19 @@
   "line": 276,
   "labels": [
    "prop:locally-path-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Summable.of_nonneg_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -145679,6 +146740,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "affineIndependent_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 804,
+  "labels": [
+   "def:affine-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "aleph0_le_rank_of_isEmpty_oreSet",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
@@ -146900,6 +147974,32 @@
   "line": 64,
   "labels": [
    "def:catalan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchySeq_finset_iff_prod_vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchySeq_finset_of_geometric_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 779,
+  "labels": [
+   "prop:geometric-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -150064,6 +151164,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_eq_union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_min",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_union_neg_eq_absConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -150116,6 +151255,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convex_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:intersection-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iff_add_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:intersection-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convex_setOfPred_holderWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -150123,6 +151314,19 @@
   "line": 322,
   "labels": [
    "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:intersection-convex"
   ],
   "sha256": null,
   "group": 2,
@@ -151205,6 +152409,19 @@
   "line": 741,
   "labels": [
    "prop:hereditarily-lindelof"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_pos_convex_span_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:caratheodory"
   ],
   "sha256": null,
   "group": 2,
@@ -152716,6 +153933,19 @@
   "line": 495,
   "labels": [
    "thm:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finiteDimensional_iff_finite",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:affine-independent-card"
   ],
   "sha256": null,
   "group": 2,
@@ -154444,6 +155674,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasProd_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:finite-family-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasProd_prod_of_ne_finset_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:finite-family-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasSeparatingCovers_iff_separatedNhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -154529,6 +155785,45 @@
   "line": 114,
   "labels": [
    "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_geometric_of_abs_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_geometric_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "thm:geometric-series-normed-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_iff_tendsto_nat_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+  "kind": "theorem",
+  "line": 576,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -157503,6 +158798,19 @@
   "line": 686,
   "labels": [
    "thm:nullstellensatz-jacobson-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLUB_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -161747,6 +163055,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_convexHull_iff_exists_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_convexHull_of_exists_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_derivedSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/DerivedSet.lean",
@@ -162394,6 +163728,32 @@
   "line": 181,
   "labels": [
    "prop:language-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "multipliable_iff_cauchySeq_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "multipliable_iff_vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:cauchy-criterion-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -163360,6 +164720,19 @@
   "line": 218,
   "labels": [
    "thm:burali-forti"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_summable_iff_tendsto_nat_atTop_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -166673,6 +168046,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "subset_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "subset_interior_iff_mem_nhdsSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/NhdsSet.lean",
@@ -166764,6 +168150,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "summable_condensed_iff_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "lem:cauchy-condensation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "summable_iff_vanishing_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
@@ -166771,6 +168170,32 @@
   "line": 54,
   "labels": [
    "lem:unconditional-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "summable_of_sum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "lem:nonnegative-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "summable_one_div_pow_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "prop:geometric-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -168093,6 +169518,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:tsum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tsum_geometric_le_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -168100,6 +169538,19 @@
   "line": 430,
   "labels": [
    "prop:neumann-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tsum_geometric_of_abs_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -169634,6 +171085,266 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Cardinal.PartitionRel",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.PartitionRel.exists_subset_isHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.PartitionRel.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:erdos-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado_beth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado_beth_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_beth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_succ",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.le_iteratedTwoPow",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_beth_add",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_iff_of_mk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_iff_powersetCard",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_of_isRegular",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_of_lt_cof",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_succ_one",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
@@ -170701,6 +172412,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "inductive",
+  "line": 147,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:delta-zero-absolute"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/ZFSet.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "prop:delta-zero-absolute"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.allMem",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.exMem",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.exMem_def",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -170721,6 +172510,84 @@
   "line": 94,
   "labels": [
    "def:infinitary-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:language-set-theory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isDeltaZero_isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isDeltaZero_isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.setRel",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory.lean",
+  "kind": "inductive",
+  "line": 31,
+  "labels": [
+   "def:language-set-theory"
   ],
   "sha256": null,
   "group": 2,
@@ -173272,6 +175139,45 @@
   "line": 301,
   "labels": [
    "prop:forcing-equivalence-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:canonical-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "def:canonical-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName_val_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:name-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -177752,6 +179658,1408 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.BName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "inductive",
+  "line": 76,
+  "labels": [
+   "def:boolean-valued-name",
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.instStructure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.mk_eq_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "def:names-filter-quotient",
+   "prop:names-modulo-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.range_toZFSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_formula_mk_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem_of_isAtomic",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_sentence_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.relMap_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.toZFSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.Index",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 228,
+  "labels": [
+   "def:full-set-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "def:full-set-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.child",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.compl_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.disjoint_eqVal_toBName_of_not_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_comm",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_eq_iInf_himp_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:boolean-values-rules",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_eq_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_mix_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_mk_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_self",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_toBName_val",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_memVal_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:witness-membership"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_mem_eq_biSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "def:closed-disjoint-mixtures",
+   "thm:maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_countable_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_le_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_mk_le_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_pairwise_disjoint_eqVal_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "def:possible-value",
+   "prop:possible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iInf_eqVal_himp_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "cor:one-point-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_eqVal_inf_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "cor:one-point-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_inf_eqVal_mix_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:mixtures-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_inf_eqVal_toBName_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:possible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_le_eqVal_of_forall_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.inf_truth_le_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:names-modulo-filter",
+   "thm:boolean-value-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_of_forall_mix_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_of_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_univ",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_mix_of_pairwise_disjoint",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:image-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "def:image-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_id",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "cor:automorphisms-values",
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_congr_left",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_congr_right",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:boolean-equality-laws",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_eq_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:names-from-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:names-from-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_toBName_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.mix_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_child_lt",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.toZFSet_eq_toZFSet_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.toZFSet_mem_toZFSet_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_all",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem_of_child_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:bounded-quantifiers-values",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem_of_eq_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_bot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_congr",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:boolean-value-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_bot_iff_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_ite_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_top_iff_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_truth_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:change-names-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_equal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_ex",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem_of_child_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem_of_eq_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff_realize",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff_realize_closure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:formulas-canonical-names",
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_imp",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_inf",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "cor:automorphisms-values",
+   "thm:image-names-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_not",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_rel",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_subst",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_sup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "def",
+  "line": 243,
+  "labels": [
+   "def:name-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "def:name-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:name-valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_map_image",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:name-valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.weight",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.weight_le_memVal_child",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
@@ -178052,6 +181360,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_le_forall_le_eqVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "cor:deciding-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
@@ -178059,6 +181380,19 @@
   "line": 226,
   "labels": [
    "thm:genericity-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_subset_lift_mk_lt_forall_le_exists_le_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "cor:possible-values-forcing"
   ],
   "sha256": null,
   "group": 2,
@@ -178878,6 +182212,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.IsCCC.exists_subset_countable_forall_le_exists_le_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "cor:possible-values-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsCCC.of_isCoinitial_range",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -179112,6 +182459,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:no-new-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal_of_countable",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:no-new-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
@@ -179119,6 +182492,19 @@
   "line": 381,
   "labels": [
    "prop:distributive-law-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_memVal_toBName_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:distributive-law-names"
   ],
   "sha256": null,
   "group": 2,
@@ -179249,6 +182635,19 @@
   "line": 176,
   "labels": [
    "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.SeparatedBName.exists_eqVal_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Separated.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "ex:weights-values"
   ],
   "sha256": null,
   "group": 2,
@@ -179432,6 +182831,19 @@
   "line": 366,
   "labels": [
    "def:distributive-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributiveLaw_iff_iInf_memVal_toBName_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:distributive-law-names"
   ],
   "sha256": null,
   "group": 2,
@@ -180825,6 +184237,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:end-homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsEndHomogeneousOn.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsEssential",
   "source": "tauceti",
   "file": "TauCeti/Order/Essential.lean",
@@ -180845,6 +184283,45 @@
   "line": 66,
   "labels": [
    "def:disc-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn.isEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:partition-relation-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -192981,6 +196458,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_forall_eq_of_apply_zero_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:end-homogeneous-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_forall_unitDisc_eq_unitDiscStandardAutomorphismEquiv_of_pseudoHyperbolicExpr_map_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/SchwarzPick/Rigidity.lean",
@@ -193209,6 +196699,19 @@
   "line": 204,
   "labels": [
    "lem:delta-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:end-homogeneous-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -195120,6 +198623,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isEndHomogeneousOn_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "def:end-homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isEndHomogeneousOn_of_encard_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -195166,6 +198695,45 @@
   "line": 296,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:partition-relation-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -199168,6 +202736,32 @@
   "line": 179,
   "labels": [
    "thm:locally-convex-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZFSet.realize_isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZFSet.realize_isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:delta-zero-formulas"
   ],
   "sha256": null,
   "group": 2,

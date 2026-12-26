@@ -614,6 +614,22 @@
    "start": 816,
    "kind": "def"
   },
+  "AffineIndependent": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 49,
+   "end": 51,
+   "start": 47,
+   "kind": "def"
+  },
+  "AffineIndependent.card_le_finrank_succ": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 349,
+   "end": 355,
+   "start": 349,
+   "kind": "lemma"
+  },
   "AhlswedeZhang.IsAntichain.le_infSum": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
    "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
@@ -1395,6 +1411,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "Antitone.cauchySeq_series_mul_of_tendsto_zero_of_bounded": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 952,
+   "end": 959,
+   "start": 951,
+   "kind": "theorem"
+  },
   "Antitone.tendstoLocallyUniformly_of_forall_tendsto": {
    "file": "Mathlib/Topology/UniformSpace/Dini.lean",
    "module": "Mathlib.Topology.UniformSpace.Dini",
@@ -1410,6 +1434,14 @@
    "end": 131,
    "start": 125,
    "kind": "lemma"
+  },
+  "Antitone.tendsto_alternating_series_of_tendsto_zero": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 986,
+   "end": 989,
+   "start": 985,
+   "kind": "theorem"
   },
   "AntitoneOn.derivWithin_nonpos": {
    "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
@@ -10595,6 +10627,118 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 287,
+   "end": 288,
+   "start": 286,
+   "kind": "def"
+  },
+  "Complex.GammaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 87,
+   "end": 103,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Complex.GammaSeq_tendsto_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 332,
+   "end": 358,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_add_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 312,
+   "end": 317,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_eq_integral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 319,
+   "end": 320,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_mul_Gamma_add_half": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 577,
+   "end": 607,
+   "start": 577,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_mul_Gamma_eq_betaIntegral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 124,
+   "end": 139,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_mul_Gamma_one_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 395,
+   "end": 420,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_nat_eq_factorial": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 325,
+   "end": 331,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_ne_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 424,
+   "end": 442,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_ne_zero_of_re_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 472,
+   "end": 475,
+   "start": 471,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_neg_nat_eq_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 344,
+   "end": 354,
+   "start": 343,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_ofReal": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 419,
+   "end": 420,
+   "start": 419,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 323,
+   "end": 323,
+   "start": 322,
+   "kind": "theorem"
+  },
   "Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip": {
    "file": "Mathlib/Analysis/Complex/Hadamard.lean",
    "module": "Mathlib.Analysis.Complex.Hadamard",
@@ -10650,6 +10794,46 @@
    "start": 769,
    "kind": "theorem"
   },
+  "Complex.betaIntegral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 60,
+   "end": 61,
+   "start": 59,
+   "kind": "def"
+  },
+  "Complex.betaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 78,
+   "end": 88,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Complex.betaIntegral_eq_Gamma_mul_div": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 555,
+   "end": 558,
+   "start": 555,
+   "kind": "lemma"
+  },
+  "Complex.betaIntegral_eval_nat_add_one_right": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 199,
+   "end": 215,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "Complex.betaIntegral_symm": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 90,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
+  },
   "Complex.borelCaratheodory": {
    "file": "Mathlib/Analysis/Complex/BorelCaratheodory.lean",
    "module": "Mathlib.Analysis.Complex.BorelCaratheodory",
@@ -10696,6 +10880,14 @@
    "end": 993,
    "start": 964,
    "kind": "lemma"
+  },
+  "Complex.differentiableAt_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+   "line": 78,
+   "end": 91,
+   "start": 77,
+   "kind": "theorem"
   },
   "Complex.differentiableOn_compl_singleton_and_continuousAt_iff": {
    "file": "Mathlib/Analysis/Complex/RemovableSingularity.lean",
@@ -11081,6 +11273,14 @@
    "start": 355,
    "kind": "lemma"
   },
+  "Complex.not_continuousAt_Gamma_neg_nat": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+   "line": 115,
+   "end": 129,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Complex.orthonormalBasisOneI": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -11103,6 +11303,22 @@
    "line": 32,
    "end": 51,
    "start": 31,
+   "kind": "theorem"
+  },
+  "Complex.tendsto_euler_sin_prod": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.EulerSineProd",
+   "line": 275,
+   "end": 296,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "Complex.tendsto_self_mul_Gamma_nhds_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+   "line": 103,
+   "end": 106,
+   "start": 102,
    "kind": "theorem"
   },
   "Complex.two_pi_I_inv_smul_circleIntegral_sub_inv_smul_of_differentiable_on_off_countable": {
@@ -11626,6 +11842,30 @@
    "start": 482,
    "kind": "theorem"
   },
+  "ConcaveOn": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 62,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "ConcaveOn.exists_le_of_mem_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 386,
+   "end": 387,
+   "start": 384,
+   "kind": "lemma"
+  },
+  "ConcaveOn.le_map_centerMass": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 60,
+   "end": 63,
+   "start": 59,
+   "kind": "theorem"
+  },
   "ConcaveOn.le_map_sum": {
    "file": "Mathlib/Analysis/Convex/Jensen.lean",
    "module": "Mathlib.Analysis.Convex.Jensen",
@@ -11633,6 +11873,14 @@
    "end": 75,
    "start": 71,
    "kind": "theorem"
+  },
+  "ConcaveOn.min_le_of_mem_Icc": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 408,
+   "end": 410,
+   "start": 406,
+   "kind": "lemma"
   },
   "ConditionallyCompleteLinearOrder": {
    "file": "Mathlib/Order/ConditionallyCompleteLattice/Defs.lean",
@@ -15976,12 +16224,51 @@
    "start": 302,
    "kind": "theorem"
   },
+  "Convex": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "def"
+  },
+  "Convex.add": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 193,
+   "end": 195,
+   "start": 193,
+   "kind": "theorem"
+  },
   "Convex.contractibleSpace": {
    "file": "Mathlib/Analysis/Convex/Contractible.lean",
    "module": "Mathlib.Analysis.Convex.Contractible",
    "line": 37,
    "end": 40,
    "start": 36,
+   "kind": "theorem"
+  },
+  "Convex.helly_theorem": {
+   "file": "Mathlib/Analysis/Convex/Radon.lean",
+   "module": "Mathlib.Analysis.Convex.Radon",
+   "line": 145,
+   "end": 154,
+   "start": 141,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1632433",
+     "Helly's theorem"
+    ]
+   ]
+  },
+  "Convex.helly_theorem_compact": {
+   "file": "Mathlib/Analysis/Convex/Radon.lean",
+   "module": "Mathlib.Analysis.Convex.Radon",
+   "line": 220,
+   "end": 237,
+   "start": 215,
    "kind": "theorem"
   },
   "Convex.lipschitzOnWith_of_nnNorm_deriv_le": {
@@ -16007,6 +16294,21 @@
    "end": 556,
    "start": 540,
    "kind": "theorem"
+  },
+  "Convex.radon_partition": {
+   "file": "Mathlib/Analysis/Convex/Radon.lean",
+   "module": "Mathlib.Analysis.Convex.Radon",
+   "line": 48,
+   "end": 72,
+   "start": 42,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1471282",
+     "Radon's theorem"
+    ]
+   ]
   },
   "Convex.set_average_mem": {
    "file": "Mathlib/Analysis/Convex/Integral.lean",
@@ -16048,6 +16350,14 @@
    "start": 217,
    "kind": "lemma"
   },
+  "ConvexOn.exists_ge_of_mem_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 376,
+   "end": 382,
+   "start": 374,
+   "kind": "lemma"
+  },
   "ConvexOn.hasDerivWithinAt_leftDeriv_of_mem_interior": {
    "file": "Mathlib/Analysis/Convex/Deriv.lean",
    "module": "Mathlib.Analysis.Convex.Deriv",
@@ -16070,6 +16380,14 @@
    "line": 691,
    "end": 707,
    "start": 691,
+   "kind": "lemma"
+  },
+  "ConvexOn.le_max_of_mem_Icc": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 402,
+   "end": 404,
+   "start": 400,
    "kind": "lemma"
   },
   "ConvexOn.le_slope_of_hasDerivAt": {
@@ -16103,6 +16421,14 @@
    "end": 211,
    "start": 209,
    "kind": "lemma"
+  },
+  "ConvexOn.map_centerMass_le": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 51,
+   "end": 57,
+   "start": 50,
+   "kind": "theorem"
   },
   "ConvexOn.map_sum_le": {
    "file": "Mathlib/Analysis/Convex/Jensen.lean",
@@ -16175,6 +16501,14 @@
    "end": 659,
    "start": 654,
    "kind": "lemma"
+  },
+  "Convexity.StdSimplex": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 60,
+   "end": 65,
+   "start": 51,
+   "kind": "structure"
   },
   "Countable.LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -21126,6 +21460,22 @@
    "end": 322,
    "start": 310,
    "kind": "lemma"
+  },
+  "Finset.centerMass": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "Finset.centerMass_eq_of_sum_1": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "theorem"
   },
   "Finset.compl_truncatedSup": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -29921,6 +30271,46 @@
    "start": 1082,
    "kind": "theorem"
   },
+  "HasProd": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 107,
+   "end": 108,
+   "start": 75,
+   "kind": "def"
+  },
+  "HasProd.mul": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 314,
+   "end": 318,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "HasProd.tendsto_prod_nat": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 48,
+   "end": 50,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "HasProd.tprod_eq": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 336,
+   "end": 337,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "HasProd.unique": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 331,
+   "end": 333,
+   "start": 330,
+   "kind": "theorem"
+  },
   "HasSeparatingCover": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -30079,6 +30469,14 @@
      "Inverse function theorem"
     ]
    ]
+  },
+  "HasSummableGeomSeries": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 285,
+   "end": 286,
+   "start": 276,
+   "kind": "class"
   },
   "HereditarilyLindelof.to_Lindelof": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -38744,6 +39142,22 @@
    "end": 150,
    "start": 142,
    "kind": "lemma"
+  },
+  "IsOrderedAddMonoid": {
+   "file": "Mathlib/Algebra/Order/Monoid/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Defs",
+   "line": 29,
+   "end": 32,
+   "start": 28,
+   "kind": "class"
+  },
+  "IsOrderedModule": {
+   "file": "Mathlib/Algebra/Order/Module/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Module.Defs",
+   "line": 232,
+   "end": 248,
+   "start": 230,
+   "kind": "class"
   },
   "IsPGroup": {
    "file": "Mathlib/GroupTheory/PGroup.lean",
@@ -56503,6 +56917,54 @@
    "start": 200,
    "kind": "theorem"
   },
+  "Multipliable": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 115,
+   "end": 116,
+   "start": 110,
+   "kind": "def"
+  },
+  "Multipliable.mul": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 321,
+   "end": 323,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "Multipliable.tendsto_cofinite_one": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 363,
+   "end": 368,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "Multipliable.tprod_le_tprod": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Order",
+   "line": 135,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "Multipliable.tprod_mul": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 725,
+   "end": 728,
+   "start": 724,
+   "kind": "theorem"
+  },
+  "Multipliable.vanishing": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 328,
+   "end": 333,
+   "start": 327,
+   "kind": "theorem"
+  },
   "Multiset.IsDershowitzMannaLT": {
    "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
    "module": "Mathlib.Data.Multiset.DershowitzManna",
@@ -56789,6 +57251,21 @@
    "end": 352,
    "start": 349,
    "kind": "theorem"
+  },
+  "NNReal.hasSum_geometric": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 385,
+   "end": 389,
+   "start": 384,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "66",
+     "Sum of a Geometric Series"
+    ]
+   ]
   },
   "NNReal.instTietzeExtension": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -70071,6 +70548,94 @@
    "start": 59,
    "kind": "theorem"
   },
+  "Real.Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 402,
+   "end": 403,
+   "start": 401,
+   "kind": "def"
+  },
+  "Real.GammaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 66,
+   "end": 75,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Real.GammaSeq_tendsto_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 499,
+   "end": 506,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "Real.Gamma_add_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 410,
+   "end": 413,
+   "start": 410,
+   "kind": "theorem"
+  },
+  "Real.Gamma_eq_integral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 405,
+   "end": 408,
+   "start": 405,
+   "kind": "theorem"
+  },
+  "Real.Gamma_mul_Gamma_add_half": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 615,
+   "end": 619,
+   "start": 615,
+   "kind": "theorem"
+  },
+  "Real.Gamma_mul_Gamma_one_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 509,
+   "end": 512,
+   "start": 508,
+   "kind": "theorem"
+  },
+  "Real.Gamma_nat_eq_factorial": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 422,
+   "end": 424,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "Real.Gamma_neg_nat_eq_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 439,
+   "end": 441,
+   "start": 437,
+   "kind": "theorem"
+  },
+  "Real.Gamma_one_half_eq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+   "line": 306,
+   "end": 318,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "Real.Gamma_pos_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 443,
+   "end": 455,
+   "start": 443,
+   "kind": "theorem"
+  },
   "Real.Lp.fourierTransformCLM": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
    "module": "Mathlib.Analysis.Fourier.FourierTransform",
@@ -70125,6 +70690,14 @@
    "line": 221,
    "end": 223,
    "start": 220,
+   "kind": "theorem"
+  },
+  "Real.convexOn_log_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+   "line": 111,
+   "end": 120,
+   "start": 111,
    "kind": "theorem"
   },
   "Real.cos_pi_div_two": {
@@ -70197,6 +70770,14 @@
    "line": 694,
    "end": 704,
    "start": 692,
+   "kind": "theorem"
+  },
+  "Real.eq_Gamma_of_log_convex": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+   "line": 307,
+   "end": 318,
+   "start": 305,
    "kind": "theorem"
   },
   "Real.exists_seq_rat_strictAnti_tendsto": {
@@ -70494,6 +71075,14 @@
    "start": 441,
    "kind": "theorem"
   },
+  "Real.not_summable_one_div_natCast": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 355,
+   "end": 356,
+   "start": 354,
+   "kind": "theorem"
+  },
   "Real.pi_pos": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
@@ -70630,6 +71219,46 @@
    "start": 81,
    "kind": "theorem"
   },
+  "Real.summable_nat_pow_inv": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 322,
+   "end": 324,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "Real.summable_nat_rpow_inv": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 278,
+   "end": 306,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "Real.summable_one_div_nat_pow": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 328,
+   "end": 330,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "Real.summable_one_div_nat_rpow": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 315,
+   "end": 317,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Real.tendsto_euler_sin_prod": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.EulerSineProd",
+   "line": 299,
+   "end": 310,
+   "start": 298,
+   "kind": "theorem"
+  },
   "Real.tendsto_exp_div_pow_atTop": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Exp",
@@ -70637,6 +71266,21 @@
    "end": 277,
    "start": 259,
    "kind": "theorem"
+  },
+  "Real.tendsto_sum_range_one_div_nat_succ_atTop": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 359,
+   "end": 363,
+   "start": 358,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "34",
+     "Divergence of the Harmonic Series"
+    ]
+   ]
   },
   "Real.volume_Icc": {
    "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
@@ -76636,12 +77280,28 @@
    "start": 29,
    "kind": "def"
   },
+  "StrictConcaveOn": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 72,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
+  },
   "StrictConcaveOn.map_sum_eq_iff": {
    "file": "Mathlib/Analysis/Convex/Jensen.lean",
    "module": "Mathlib.Analysis.Convex.Jensen",
    "line": 264,
    "end": 267,
    "start": 259,
+   "kind": "lemma"
+  },
+  "StrictConcaveOn.map_sum_eq_iff'": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 291,
+   "end": 294,
+   "start": 286,
    "kind": "lemma"
   },
   "StrictConvexOn": {
@@ -76666,6 +77326,14 @@
    "line": 244,
    "end": 257,
    "start": 239,
+   "kind": "lemma"
+  },
+  "StrictConvexOn.map_sum_eq_iff'": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 274,
+   "end": 284,
+   "start": 269,
    "kind": "lemma"
   },
   "StrictConvexOn.rightDeriv_lt_slope": {
@@ -78621,6 +79289,14 @@
    "end": 293,
    "start": 275,
    "kind": "instance"
+  },
+  "Summable.of_nonneg_of_le": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+   "line": 548,
+   "end": 553,
+   "start": 547,
+   "kind": "theorem"
   },
   "Summable.of_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
@@ -89737,6 +90413,14 @@
    "start": 704,
    "kind": "theorem"
   },
+  "affineIndependent_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 804,
+   "end": 807,
+   "start": 802,
+   "kind": "theorem"
+  },
   "aleph0_le_rank_of_isEmpty_oreSet": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Localization",
@@ -90538,6 +91222,22 @@
    "line": 64,
    "end": 67,
    "start": 64,
+   "kind": "theorem"
+  },
+  "cauchySeq_finset_iff_prod_vanishing": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 209,
+   "end": 231,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "cauchySeq_finset_of_geometric_bound": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 779,
+   "end": 782,
+   "start": 777,
    "kind": "theorem"
   },
   "cauchySeq_iff": {
@@ -92496,6 +93196,37 @@
    "start": 65,
    "kind": "theorem"
   },
+  "convexHull": {
+   "file": "Mathlib/Analysis/Convex/Hull.lean",
+   "module": "Mathlib.Analysis.Convex.Hull",
+   "line": 48,
+   "end": 48,
+   "start": 46,
+   "kind": "def"
+  },
+  "convexHull_eq_union": {
+   "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+   "module": "Mathlib.Analysis.Convex.Caratheodory",
+   "line": 109,
+   "end": 123,
+   "start": 108,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2471737",
+     "Carathéodory's theorem (convex hull)"
+    ]
+   ]
+  },
+  "convexHull_min": {
+   "file": "Mathlib/Analysis/Convex/Hull.lean",
+   "module": "Mathlib.Analysis.Convex.Hull",
+   "line": 66,
+   "end": 66,
+   "start": 66,
+   "kind": "theorem"
+  },
   "convexHull_union_neg_eq_absConvexHull": {
    "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
    "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
@@ -92528,6 +93259,38 @@
    "start": 53,
    "kind": "theorem"
   },
+  "convex_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Hull.lean",
+   "module": "Mathlib.Analysis.Convex.Hull",
+   "line": 55,
+   "end": 55,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "convex_iInter": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "convex_iff_add_mem": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 72,
+   "end": 74,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "convex_sInter": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 94,
+   "end": 95,
+   "start": 94,
+   "kind": "theorem"
+  },
   "convex_setOfPred_holderWith": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
    "module": "Mathlib.Topology.MetricSpace.Holder",
@@ -92535,6 +93298,14 @@
    "end": 325,
    "start": 320,
    "kind": "lemma"
+  },
+  "convex_univ": {
+   "file": "Mathlib/Analysis/Convex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Basic",
+   "line": 89,
+   "end": 89,
+   "start": 89,
+   "kind": "theorem"
   },
   "cornersTheoremBound": {
    "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
@@ -93206,6 +93977,14 @@
    "end": 746,
    "start": 741,
    "kind": "lemma"
+  },
+  "eq_pos_convex_span_of_mem_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+   "module": "Mathlib.Analysis.Convex.Caratheodory",
+   "line": 126,
+   "end": 148,
+   "start": 125,
+   "kind": "theorem"
   },
   "eq_separableClosure": {
    "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
@@ -94184,6 +94963,14 @@
    "end": 497,
    "start": 495,
    "kind": "lemma"
+  },
+  "finiteDimensional_iff_finite": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 104,
+   "end": 110,
+   "start": 102,
+   "kind": "theorem"
   },
   "finite_of_compact_of_discrete": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -95282,6 +96069,22 @@
     ]
    ]
   },
+  "hasProd_fintype": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 265,
+   "end": 267,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "hasProd_prod_of_ne_finset_one": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 300,
+   "end": 303,
+   "start": 297,
+   "kind": "theorem"
+  },
   "hasSeparatingCovers_iff_separatedNhds": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -95336,6 +96139,30 @@
    "line": 114,
    "end": 117,
    "start": 114,
+   "kind": "theorem"
+  },
+  "hasSum_geometric_of_abs_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 514,
+   "end": 516,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "hasSum_geometric_of_norm_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 498,
+   "end": 506,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "hasSum_iff_tendsto_nat_of_nonneg": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+   "line": 576,
+   "end": 580,
+   "start": 574,
    "kind": "theorem"
   },
   "himp_bot": {
@@ -97188,6 +98015,14 @@
    "end": 689,
    "start": 686,
    "kind": "lemma"
+  },
+  "isLUB_hasProd": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Order",
+   "line": 102,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
   },
   "isLUB_of_mem_closure": {
    "file": "Mathlib/Topology/Order/IsLUB.lean",
@@ -99814,6 +100649,22 @@
    "start": 492,
    "kind": "lemma"
   },
+  "mem_convexHull_iff_exists_fintype": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 381,
+   "end": 390,
+   "start": 376,
+   "kind": "lemma"
+  },
+  "mem_convexHull_of_exists_fintype": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 370,
+   "end": 374,
+   "start": 368,
+   "kind": "lemma"
+  },
   "mem_derivedSet": {
    "file": "Mathlib/Topology/DerivedSet.lean",
    "module": "Mathlib.Topology.DerivedSet",
@@ -100222,6 +101073,22 @@
    "line": 181,
    "end": 182,
    "start": 181,
+   "kind": "theorem"
+  },
+  "multipliable_iff_cauchySeq_finset": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 202,
+   "end": 204,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "multipliable_iff_vanishing": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 257,
+   "end": 260,
+   "start": 256,
    "kind": "theorem"
   },
   "nhds": {
@@ -100827,6 +101694,14 @@
    "line": 218,
    "end": 219,
    "start": 216,
+   "kind": "theorem"
+  },
+  "not_summable_iff_tendsto_nat_atTop_of_nonneg": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
+   "line": 64,
+   "end": 67,
+   "start": 64,
    "kind": "theorem"
   },
   "not_surjective_of_ordinal": {
@@ -102878,6 +103753,14 @@
    "start": 196,
    "kind": "theorem"
   },
+  "subset_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Hull.lean",
+   "module": "Mathlib.Analysis.Convex.Hull",
+   "line": 52,
+   "end": 53,
+   "start": 52,
+   "kind": "theorem"
+  },
   "subset_interior_iff_mem_nhdsSet": {
    "file": "Mathlib/Topology/NhdsSet.lean",
    "module": "Mathlib.Topology.NhdsSet",
@@ -102934,12 +103817,36 @@
    "start": 126,
    "kind": "theorem"
   },
+  "summable_condensed_iff_of_nonneg": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 231,
+   "end": 240,
+   "start": 230,
+   "kind": "theorem"
+  },
   "summable_iff_vanishing_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
    "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
    "line": 54,
    "end": 56,
    "start": 54,
+   "kind": "theorem"
+  },
+  "summable_of_sum_le": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
+   "line": 87,
+   "end": 90,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "summable_one_div_pow_of_le": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 577,
+   "end": 584,
+   "start": 576,
    "kind": "theorem"
   },
   "sup_compl_eq_top": {
@@ -103795,12 +104702,28 @@
    "start": 387,
    "kind": "theorem"
   },
+  "tprod": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 144,
+   "end": 149,
+   "start": 124,
+   "kind": "def"
+  },
   "tsum_geometric_le_of_norm_lt_one": {
    "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
    "module": "Mathlib.Analysis.SpecificLimits.Normed",
    "line": 430,
    "end": 439,
    "start": 428,
+   "kind": "theorem"
+  },
+  "tsum_geometric_of_abs_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 521,
+   "end": 522,
+   "start": 521,
    "kind": "theorem"
   },
   "two_mul_natCast_pentagonal": {
