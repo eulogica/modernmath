@@ -421,7 +421,9 @@ of a page, change its line in `msc/entries.tsv`; to change the dropdowns, change
 `pages.py` and the tests, for both versions at once.
 
 **The menu** is the same tree in both versions, in four levels: the areas (each opens its
-introduction), their sub-areas (`46Bxx Normed linear spaces ...`), under each of them every
+introduction; an area of `AREA_LAYOUT`, `03-XX` as a pilot, opens its page `/msc/03-XX/`, its
+introduction is the first line under it, and all its sub-areas follow, each opening its page
+`/msc/03Cxx/`), their sub-areas (`46Bxx Normed linear spaces ...`), under each of them every
 subject of MSC2020 in it (`46B20 Geometry and structure of normed linear spaces`), and under
 each subject the pages whose primary code it is, by the titles of their pages; a subject
 that holds no page links to its page at `/msc/<code>/`. `menu()` in `msc/tools/pages.py`
@@ -468,6 +470,13 @@ A class whose subject readers look for can have a
 reading guide in `msc/guides.yaml`: what the subject is and the pages to start with,
 shown on its page above its place in the tree. It says only what its pages state, and
 names them by their stems; the build fails on a stem that is not a page.
+
+The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
+sub-areas open with their guides; the home page lists these sub-areas under their area. The
+page of the area shows under each sub-area the text that the area's introduction has on it, in the list
+`* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): ...` of `myst/<area>/index.md`. Keep
+that form, with no citation or reference in the text: the build fails on markup that the page
+cannot show.
 
 ## Flags of the results
 

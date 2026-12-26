@@ -5,7 +5,8 @@ Both show what the menu of the MyST site shows, in the same four levels (menu() 
 msc/tools/pages.py, which both versions read): the areas of MSC2020, their sub-areas
 ("46Bxx Normed linear spaces and Banach spaces; Banach lattices"), the subjects ("46B20
 Geometry and structure of normed linear spaces") and the pages ("entries" in the code), by
-their titles. An area opens its introduction; a subject that holds no page links to its own
+their titles. An area opens its introduction, or its page in the tree if it has one in
+the menu (menu_page() in msc/tools/pages.py); a subject that holds no page links to its own
 place in the tree, /msc/<code>/.
 
   * On the site, postprocess.py puts the menu in the navigation of every page (Menu.put()).
@@ -43,16 +44,26 @@ LABELS = layout.LATEX / "_pagelabels.tex"
 
 class Menu:
     """The menu, from the tree and the page of each stem (its file name on the site). A node
-    is a dict: its title "t", its page "p" or, for a subject without pages, its code "c",
-    and its children "k"."""
+    is a dict: its title "t", its page "p" or, for a subject without pages and for an area or
+    a sub-area that opens its page in the tree (menu_page() in msc/tools/pages.py), its code
+    "c", and its children "k"."""
 
     def __init__(self, tree, page_of_file, last=()):
         self.nodes = [{"t": layout.TITLE, "p": "index.html"},
                       {"t": f"About {layout.TITLE}", "p": page_of_file[layout.FRONT]}]
         for intro, subs in msc_pages.menu(tree):
-            area = {"t": layout.PART_TITLE[layout.part_of(intro)], "p": page_of_file[intro]}
+            part = layout.part_of(intro)
+            area, code = {"t": layout.PART_TITLE[part]}, msc_pages.menu_page(part)
+            if code:
+                area |= {"c": code, "k": [{"t": "Introduction", "p": page_of_file[intro]}]}
+            else:
+                area["p"] = page_of_file[intro]
             for title, subjects in subs:
-                sub = {"t": title, "k": []}
+                sub, opens = {"t": title}, msc_pages.menu_page(part, title.split()[0])
+                if opens:
+                    sub["c"] = opens
+                if subjects:
+                    sub["k"] = []
                 for code, stems in subjects:
                     subject = {"t": msc_pages.class_title(tree, code)}
                     if stems:
@@ -90,7 +101,7 @@ class Menu:
             href = node.get("p") or (f'../msc/{node["c"]}/' if "c" in node else None)
             row = (f'<a href="{href}"{" aria-current=" + chr(34) + "page" + chr(34) if on else ""}>{text}</a>'
                    if href else f"<span>{text}</span>")
-            classes = " ".join(c for c, when in (("fold", kids), ("open", opened), ("empty", "c" in node)) if when)
+            classes = " ".join(c for c, when in (("fold", kids), ("open", opened), ("empty", "c" in node and not kids)) if when)
             return (f'<li{f" class={chr(34)}{classes}{chr(34)}" if classes else ""}>'
                     f'<div class="row">{row}</div>'
                     + (f'<ul>{"".join(map(item, kids))}</ul>' if opened else "") + "</li>")
@@ -133,6 +144,8 @@ def contents(tree, label_of):
     for intro, subs in msc_pages.menu(tree):
         out.append(f"\\mscarea{{part:{layout.unnumbered(layout.part_of(intro))}}}")
         for title, subjects in subs:
+            if not subjects:
+                continue  # a sub-area with no pages (menu() in msc/tools/pages.py)
             sub = title.split()[0]
             out.append(f"\\mscsubarea{{{sub}}}{{{tree.title(sub)}}}")
             for code, stems in subjects:

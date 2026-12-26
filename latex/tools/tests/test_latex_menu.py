@@ -58,15 +58,37 @@ class LatexMenuTest(unittest.TestCase):
         def latex(node):
             line = stem_of[node["p"]] if "p" in node else (node["t"], f"/msc/{node['c']}/" if "c" in node else "")
             return line, [latex(n) for n in node.get("k", [])]
-        areas = [n for n in toc if n["file"].endswith("/index.md")]
-        self.assertEqual(list(map(latex, self.menu.nodes[2:-1])), list(map(myst, areas)))
+        # After the front page and the guide, and its own front pages and Bibliography.
+        self.assertEqual(list(map(latex, self.menu.nodes[2:-1])), list(map(myst, toc[2:])))
+
+    def test_an_area_that_opens_its_page_in_the_tree_has_its_introduction_first(self):
+        for slug, title, _ in layout.PARTS:
+            code = pages.menu_page(slug)
+            if not code:
+                continue
+            intro = self.page[f"{slug}/00-about"]
+            area = next(n for n in self.menu.nodes if n["t"] == title)
+            self.assertEqual((area["c"], area["k"][0]), (code, {"t": "Introduction", "p": intro}))
+            self.assertNotIn("p", area)
+            markup = BeautifulSoup(self.menu.markup(intro), "html.parser")
+            item = markup.select_one("ul.mm-menu > li.open")
+            self.assertEqual(item.a["href"], f"../msc/{code}/")
+            self.assertEqual(item["class"], ["fold", "open"])  # not "empty", as a subject with no pages
+            self.assertEqual(item.select_one("[aria-current]").get_text(), "Introduction")
+            subs = item.ul.find_all("li", recursive=False)[1:]
+            self.assertEqual([li.a["href"] for li in subs], [f"../msc/{c}/" for c in self.tree.children[code]])
+            self.assertEqual(["empty" in li["class"] for li in subs],
+                             [not self.tree.entries_under(c) for c in self.tree.children[code]])
 
     def test_every_entry_is_on_the_fourth_level_by_the_title_of_its_page(self):
         found = {}
         for area in self.menu.nodes:
             for sub in area.get("k", []):
+                if "p" in sub:  # the introduction of an area that opens its page in the tree
+                    continue
                 self.assertRegex(sub["t"], r"^\d\d[A-Z]xx \S")
-                for subject in sub["k"]:
+                self.assertTrue("k" in sub or "c" in sub)
+                for subject in sub.get("k", []):
                     self.assertRegex(subject["t"], r"^\d\d[A-Z]\d\d \S")
                     self.assertNotEqual("k" in subject, "c" in subject)
                     found |= {n["p"]: n["t"] for n in subject.get("k", [])}
