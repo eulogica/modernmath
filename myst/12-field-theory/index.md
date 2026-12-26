@@ -1,5 +1,5 @@
 ---
-description: "Field theory and polynomials, with definitions, theorems, and proofs on field extensions, Galois theory, finite fields, real closed fields, ordered fields, and topological fields."
+description: "Field theory and polynomials, with definitions, theorems, and proofs on field extensions, Galois theory, finite fields, real closed fields, ordered fields, topological fields, valuations, and p-adic numbers."
 ---
 
 (sec-about-field-theory)=
@@ -10,7 +10,7 @@ Mathematics Subject Classification. Its pages treat the extensions of a field
 and their Galois groups, in the sub-area 12Fxx Field extensions; finite fields,
 in the sub-area 12Exx General field theory; and fields with an order or a
 topology: real closed fields, in the sub-area 12Dxx Real and complex fields,
-and ordered fields and topological fields, in the sub-area 12Jxx Topological
+and ordered fields, topological fields, and fields with a valuation, in the sub-area 12Jxx Topological
 fields. Permanent tags assigned in this area begin with B; items that already
 had a tag keep it.
 
@@ -24,8 +24,13 @@ with its sub-areas and subjects. *12Dxx Real and complex fields* treats
 [splitting fields, algebraic closures, and normal extensions](#sec-normal-extensions),
 [separable extensions](#sec-separable-extensions), and
 [the Galois correspondence](#sec-galois-correspondence). *12Jxx Topological fields* treats
-[ordered fields](#sec-ordered-fields), and
-[topological division rings and fields with absolute values](#sec-topological-fields).
+[ordered fields](#sec-ordered-fields),
+[topological division rings and fields with absolute values](#sec-topological-fields),
+[valuations and valuation rings](#sec-valuation-rings),
+[the extensions of valuations to larger fields](#sec-extensions-of-valuations),
+[non-Archimedean absolute values](#sec-non-archimedean-absolute-values),
+[the $p$-adic numbers](#sec-p-adic-numbers), and
+[Hensel's lemma and Henselian rings](#sec-henselian-rings).
 
 The pages on field extensions build on each other in the order in which they are listed. The page on
 finite fields uses them. Conversely, its theorem on finite groups of nonzero elements of a field is used in
@@ -41,13 +46,22 @@ in the area Group theory and generalizations ([](#sec-profinite)).
 topological groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups).
 
+The pages on valuations, from [](#sec-valuation-rings) to [](#sec-henselian-rings), build on
+each other in the order in which they are listed. They use the
+[integral extensions](#sec-integral-extensions) of the area
+[Commutative algebra](#sec-about-commutative-algebra), where discrete valuation rings are treated
+together with [Dedekind domains](#sec-dedekind-domains). The absolute values and the completions that they use
+are in [](#sec-topological-fields).
+
 **Conventions.** Fields are commutative; elsewhere *field* is also used for what is called a division
 ring here. In
 [](#sec-real-closed) and [](#sec-ordered-fields), rings are not assumed to be
 commutative or to have an identity. In
 [](#sec-topological-fields), rings are associative and need not be
 commutative, topological rings need not be Hausdorff, and a topological field
-is a commutative topological division ring.
+is a commutative topological division ring. Valuations are written additively: they have values in an ordered
+abelian group with an additional element $\infty$, and the elements of the valuation ring are those with a
+value of at least $0$. [](#sec-valuation-rings) gives the translation to the multiplicative notation.
 
 ```{toctree}
 :maxdepth: 1
@@ -87,4 +101,7 @@ usual absolute value {cite:p}`Ostrowski1916`. Pontryagin found the connected loc
 division rings in 1932: they are the real numbers, the complex numbers, and the quaternions
 {cite:p}`Pontrjagin1932`. Jacobson treated the totally disconnected ones in 1936
 {cite:p}`Jacobson1936`. [](#sec-topological-fields) follows Bourbaki {cite:p}`Bourbaki1989` and,
-for absolute values, the book of Engler and Prestel {cite:p}`EnglerPrestel2005`.
+for absolute values, the book of Engler and Prestel {cite:p}`EnglerPrestel2005`. The pages on
+valuations follow the same book, and the books of Neukirch {cite:p}`Neukirch1999` and, for the
+$p$-adic numbers, of Robert {cite:p}`Robert2000`. Roquette tells the history of valuation theory
+up to about 1940 {cite:p}`Roquette2002`.
