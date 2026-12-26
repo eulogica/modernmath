@@ -6219,6 +6219,13 @@ prop:absolute-value-cstar-rules:
     note: >-
       The declarations are (1), (2), and (5). Items (3) and (4) are not stated.
     checked: 2026-12-25
+  - decl: [Units.isStrictlyPositive_sqrt_star_mul, Units.polarUnitary, Units.polarUnitary_mul_sqrt_star_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4): the absolute value of an invertible element a is positive and invertible, and a is the
+      product of the unitary element Units.polarUnitary a and the absolute value. Item (3) was not found.
+    checked: 2026-12-26
 
 prop:absolute-value-normal:
   - decl: [CFC.abs_eq_cfcₙ_coe_norm, CFC.quasispectrum_abs, CFC.commute_abs_self, CFC.abs_star, Commute.cfcAbs_cfcAbs, Commute.cfcAbs_mul_eq]
@@ -6251,6 +6258,14 @@ thm:powers-rules:
       The declarations are the separate rules. The continuity is stated for a fixed exponent, but not for the
       exponent and the element together.
     checked: 2026-12-25
+  - decl: CFC.continuousOn_rpow_prod
+    source: tauceti
+    match: partial
+    note: >-
+      The last assertion of (5): the map (t, a) ↦ a^t is continuous on the product of ℝ and the set of the
+      positive invertible elements. With the declarations of Mathlib only the continuity in both variables for
+      all positive elements, in (4), is not stated.
+    checked: 2026-12-26
 
 prop:powers-commuting:
   - decl: Commute.mul_nonneg
@@ -6283,6 +6298,14 @@ prop:logarithm-rules:
       The declarations say that log(a) is self-adjoint, that log(ra) = (log r)1 + log(a) for r > 0, and that
       log(a^n) = n log(a) for natural numbers n. The other claims are not stated.
     checked: 2026-12-25
+  - decl: [CFC.rpow_eq_exp_smul_log, CFC.log_mul_of_commute]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is a^t = exp(t log(a)) for all real t, which gives log(a^t) = t log(a). The second
+      one is log(ab) = log(a) + log(b) for commuting positive invertible elements. With the declarations of
+      Mathlib the spectrum and the norm of log(a) in (1) and the series in (4) are not stated.
+    checked: 2026-12-26
 
 prop:logarithm-limit:
   - decl: CFC.tendsto_cfc_rpow_sub_one_log
@@ -6620,6 +6643,14 @@ def:product-normed-algebras:
     note: >-
       The product is lp A ∞, with the operations in each coordinate. The direct sum is not defined in Mathlib.
     checked: 2026-12-25
+  - decl: [lp.c0Ideal, lp.c0Sum]
+    source: tauceti
+    match: definition
+    note: >-
+      The direct sum: the families whose norms tend to 0 along the cofinite filter. lp.c0Ideal is a two-sided
+      ideal of the product of a family of normed rings, and lp.c0Sum is the same set as a *-subalgebra of the
+      product of a family of C*-algebras.
+    checked: 2026-12-26
 
 prop:product-normed-algebras:
   - decl: [lp.nonUnitalNormedRing, lp.nonUnitalNormedCommRing, lp.inftyNormedRing, lp.inftyNormedAlgebra, lp.completeSpace]
@@ -6628,6 +6659,13 @@ prop:product-normed-algebras:
       The declarations are the claims on the product, in one direction. For algebras with units they assume
       that the units have norm 1. The direct sum is not treated.
     checked: 2026-12-25
+  - decl: [lp.c0Ideal, lp.isClosed_c0Ideal, TauCeti.closure_finite_support_eq_tendsto_cofinite]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2): the direct sum is a closed ideal of the product, and it is the closure of the set of the
+      families with finite support. Item (4) was not found.
+    checked: 2026-12-26
 
 prop:product-cstar-algebras:
   - decl: [lp.inftyStarRing, lp.inftyCStarRing, lp.inftyNormedRing]
@@ -6636,6 +6674,14 @@ prop:product-cstar-algebras:
       The declarations are the involution, the C*-identity, and the unit of the product. The direct sum is not
       treated.
     checked: 2026-12-25
+  - decl: [lp.c0Sum, lp.isClosed_c0Sum, lp.evalNonUnitalStarAlgHom, lp.c0SumSingle]
+    source: tauceti
+    match: partial
+    note: >-
+      The direct sum is a closed *-subalgebra of the product, hence a C*-algebra. The last two declarations
+      are the *-homomorphisms πᵢ on the product and ιᵢ into the direct sum. With the declarations of Mathlib
+      this gives the whole statement.
+    checked: 2026-12-26
 
 ex:bounded-families-algebra:
   - decl: [lpBCFₗᵢ, RingEquiv.lpBCF, AlgEquiv.lpBCF]
@@ -6644,6 +6690,34 @@ ex:bounded-families-algebra:
       The declarations identify ℓ^∞(I,E) with the bounded continuous functions on the discrete space I, as
       normed spaces, as rings, and as algebras. The space c_0(I,E) is not treated.
     checked: 2026-12-25
+
+prop:product-cstar-universal:
+  - decl: [lp.liftNonUnitalStarAlgHom, lp.evalNonUnitalStarAlgHom_comp_liftNonUnitalStarAlgHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is a bijection of the families of *-homomorphisms from B to the algebras Aᵢ onto
+      the *-homomorphisms from B to the product, whose inverse sends a homomorphism to its coordinates. This
+      is the existence and the uniqueness.
+    checked: 2026-12-26
+  - decl: NonUnitalStarAlgHom.isometry
+    match: partial
+    note: >-
+      An injective *-homomorphism of C*-algebras is isometric. This is the last assertion, because φ is
+      injective if the maps φᵢ separate the points of B. With the declarations of Tau Ceti this gives the
+      whole statement.
+    checked: 2026-12-26
+
+thm:product-modulo-sum:
+  - decl: [lp.norm_mk_c0Ideal, lp.QuotientC0.instCStarAlgebra, lp.QuotientC0.norm_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that the norm of the class of a in the quotient of the product of normed
+      rings by the direct sum is the limit superior of the norms ‖aᵢ‖ along the cofinite filter. This is (1)
+      for normed rings and the formula in (2). The other two are (2) for C*-algebras with units. Families of
+      normed spaces, in (1), are not treated.
+    checked: 2026-12-26
 
 # Normed chain complexes: the seminorm on homology for simplicial chains.
 def:homology-seminorm:
