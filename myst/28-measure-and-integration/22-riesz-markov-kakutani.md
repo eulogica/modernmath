@@ -240,7 +240,9 @@ F. Riesz proved in 1909 that every bounded linear functional on the continuous f
 {cite:p}`Riesz1909Operations`. In a paper of 1914 he recalls that he had only sketched the proof in 1909, that he had given it in detail in
 1911, and that Helly had published another proof in 1912; and he gives a more elementary proof, in which the functional is first extended
 to the bounded limits of increasing sequences of continuous functions (pp. 9–13 of {cite}`Riesz1914`). Markoff studied positive functionals
-on normal spaces in 1938 {cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941 {cite:p}`Kakutani1941M`. More on
+on normal spaces in 1938 {cite:p}`Markoff1938`. For a compact metric space Banach proved the theorem in a note to the book of Saks
+(Note II, p. 326 of {cite}`Saks1937`), and Saks gave a more elementary proof in 1938 {cite:p}`Saks1938`. Kakutani gave the theorem for compact
+Hausdorff spaces in 1941 (Theorem 9 of {cite}`Kakutani1941M`). More on
 the history of the theorem is on [](#sec-duality).
 
 The text follows Cohn (Sections 7.2 and 9.2 of {cite}`Cohn2013`). There the measure in the representation theorem is defined by its values

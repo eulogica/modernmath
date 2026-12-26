@@ -35,8 +35,10 @@ functions](#sec-locally-integrable-functions); [signed and complex measures, wit
 decompositions](#sec-signed-and-complex-measures); the [Radon–Nikodym
 theorem](#sec-radon-nikodym-theorem); [Kolmogorov's extension theorem for measures on infinite
 products](#sec-kolmogorov-extension-theorem); [Hausdorff measures and the Hausdorff
-dimension](#sec-hausdorff-measures); and [linear images of Lebesgue measure and the volumes of
-balls](#sec-volumes-in-finite-dimensional-spaces). *28Bxx Set functions, measures and integrals with values
+dimension](#sec-hausdorff-measures); [linear images of Lebesgue measure and the volumes of
+balls](#sec-volumes-in-finite-dimensional-spaces); [covering theorems for families of
+balls](#sec-covering-theorems); and the [differentiation of measures, with Lebesgue's density
+theorem](#sec-differentiation-of-measures). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
 space](#sec-vector-measures); and the [integrals with respect to

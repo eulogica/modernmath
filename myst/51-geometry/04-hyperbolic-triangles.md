@@ -67,7 +67,8 @@ the absolute value of its Jacobian determinant at $z$ is
 $$
 \frac{D^2}{|cz+d|^4}=\Bigl(\frac{\operatorname{Im}f(z)}{\operatorname{Im}z}\Bigr)^2
 $$
-by {prf:ref}`prop-moebius-action`(1). By the change of variables formula,
+by {prf:ref}`prop-moebius-action`(1). By the change of variables formula
+({prf:ref}`cor-change-of-variables-for-diffeomorphisms`),
 $$
 \mu(f(E))=\iint_E\frac1{(\operatorname{Im}f(z))^2}\Bigl(\frac{\operatorname{Im}f(z)}{\operatorname{Im}z}\Bigr)^2dx\,dy=\mu(E).
 $$

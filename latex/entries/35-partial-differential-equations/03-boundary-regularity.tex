@@ -62,9 +62,9 @@ The matrices $\tilde A$ are uniformly elliptic on $V$ with constants that depend
 \end{lemma}
 
 \begin{proof}
-\uses{prop:sobolev-change-of-variables, prop:weak-classical-solutions, prop:sobolev-zero-boundary}
+\uses{prop:sobolev-change-of-variables, prop:weak-classical-solutions, prop:sobolev-zero-boundary, cor:change-of-variables-for-diffeomorphisms}
 By Proposition~\ref{prop:sobolev-change-of-variables} composition with $\Phi$ is an isomorphism of $H^1(W)$ onto $H^1(V)$, and $\nabla\tilde u=(D\Phi)^{\mathsf T}\,\bigl((\nabla u)\circ\Phi\bigr)$. So $(\nabla u)\circ\Phi=B^{\mathsf T}\nabla\tilde u$ with $B=(D\Phi)^{-1}$. Let $\varphi$ be a test function on $V$. Then $v=\varphi\circ\Phi^{-1}$ belongs to $H^1(W)$ and vanishes outside a compact subset of $W$, so $v\in H^1_0(W)$ (Proposition~\ref{prop:sobolev-zero-boundary}(2)). By the
-change of variables in the integrals
+change of variables in the integrals (Corollary~\ref{cor:change-of-variables-for-diffeomorphisms})
 \[
 \begin{aligned}
 \int_Wfv\,dy&=\int_VJ\,(f\circ\Phi)\,\varphi\,dx,\\
