@@ -8,7 +8,7 @@ prop:gamma-integral-converges:
     note: >-
       The first two declarations are the integrability of exp(−x) x^(s − 1) over (0, ∞),
       for complex s with positive real part and for real s > 0. The other two are the last
-      sentence of the page: the gamma function is positive for s > 0, and there it is the
+      sentence of the proposition: the gamma function is positive for s > 0, and there it is the
       integral.
     checked: 2026-12-25
 
