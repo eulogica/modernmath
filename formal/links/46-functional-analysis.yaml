@@ -3303,6 +3303,67 @@ def:purely-infinite:
       Only the infinite projections. Purely infinite algebras are not defined.
     checked: 2026-12-26
 
+def:cstar-dynamical-system:
+  - decl: [TauCeti.CStarAction, TauCeti.CStarAction.CovariantRepresentation]
+    source: tauceti
+    match: definition
+    note: >-
+      The action is for any topological group. In a covariant representation the representation of the algebra
+      is not required to be nondegenerate, and the unitary representation is strongly continuous.
+    checked: 2026-12-26
+
+def:crossed-product:
+  - decl: [TauCeti.CStarAction.ConvolutionAlgebra, TauCeti.CStarAction.ConvolutionAlgebra.fullSeminorm, TauCeti.CStarAction.FullCrossedProduct, TauCeti.CStarAction.FullCrossedProduct.norm_le_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The full crossed product is the completion of C_c(G, A) in the supremum of the seminorms given by the
+      covariant representations. By Theorem~\ref{thm:covariant-representations} this is the largest
+      C*-seminorm that is bounded by the norm of L¹(G, A).
+    checked: 2026-12-26
+
+thm:covariant-representations:
+  - decl: [TauCeti.CStarAction.CovariantRepresentation.integratedFull, NonUnitalStarAlgHom.IsNondegenerate.existsUnique_covariantRepresentation_integratedFull, TauCeti.CStarAction.CovariantRepresentation.centralizer_range_integratedOperator, TauCeti.CStarAction.FullCrossedProduct.coefficientMultiplier, TauCeti.CStarAction.FullCrossedProduct.coefficient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the representation π × u of the crossed product and the bijection onto
+      its nondegenerate representations. The third one says that π × u and the pair (π, u) have the same
+      commutant, which gives the equation for the bicommutants. The last two are the homomorphism of A into
+      the multiplier algebra, and into the crossed product for a discrete group and an algebra with unit. That
+      they are injective, and the criterion for a unit, are not stated.
+    checked: 2026-12-26
+
+def:reduced-crossed-product:
+  - decl: [TauCeti.CStarAction.CovariantRepresentation.regular, TauCeti.CStarAction.regularAlgebra, TauCeti.CStarAction.RegularCrossedProduct.fromFull, TauCeti.CStarAction.RegularCrossedProduct.denseRange_fromFull]
+    source: tauceti
+    match: partial
+    note: >-
+      The regular representation, the closure of the image of C_c(G, A) under it, for a given representation
+      of A, and the homomorphism of the full crossed product into this algebra, with dense image. That the
+      algebra does not depend on the faithful representation is not stated.
+    checked: 2026-12-26
+
+def:inner-derivable-automorphism:
+  - decl: DoubleCentralizer.conjStarAlgAut
+    source: tauceti
+    match: partial
+    note: >-
+      Only the inner automorphisms, by a unitary element of the multiplier algebra. Derivable automorphisms
+      and the uniform topology are not treated.
+    checked: 2026-12-26
+
+def:conditional-expectation:
+  - decl: [TauCeti.CStarConditionalExpectation, TauCeti.CStarConditionalExpectation.norm_map_le, TauCeti.CStarConditionalExpectation.isIdempotentElem_inclusion_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      For algebras with the same unit. A conditional expectation is defined as a positive map onto B that
+      preserves the unit and the multiplication by elements of B, and it is shown to be an idempotent map of
+      norm at most one. That every projection of norm one has these properties was not found in Mathlib or in
+      Tau Ceti. Faithful expectations are not defined.
+    checked: 2026-12-26
+
 # 90 Spectra in algebras over a field
 
 def:algebra-spectrum:
