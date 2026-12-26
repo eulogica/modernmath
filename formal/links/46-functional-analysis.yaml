@@ -109,6 +109,27 @@ thm:milman:
       convex sets.
     checked: 2026-12-26
 
+def:baire-sets:
+  - decl: [TauCeti.baire, TauCeti.baire_eq_borel]
+    source: tauceti
+    match: definition
+    note: >-
+      The σ-algebra is defined for every topological space, as the smallest one
+      for which the continuous real functions are measurable. It is that of the
+      Borel sets on a perfectly normal space, such as a metrizable one. That the
+      closed G_δ sets of a compact space generate it was not found.
+    checked: 2026-12-26
+
+def:baire-functions:
+  - decl: TauCeti.baire
+    source: tauceti
+    match: partial
+    note: >-
+      The σ-algebra of the Baire sets, on any topological space; the Baire
+      functions are the functions that are measurable for it. Universally
+      measurable functions were not found there.
+    checked: 2026-12-26
+
 thm:commutative-gelfand-naimark:
   - decl: gelfandStarTransform
     match: partial
@@ -1011,6 +1032,198 @@ prop:finitely-representable:
       The first is the transitivity. The second says that the bidual of a normed
       space is finitely representable in the space; for c₀ the bidual is
       isometric to ℓ^∞. The assertions on L^p were not found.
+    checked: 2026-12-26
+
+lem:finite-sum-duality:
+  - decl: [TauCeti.bochnerDualEquivOfAtoms, TauCeti.norm_bochnerDualMap]
+    source: tauceti
+    match: general
+    note: >-
+      For values in any normed space Y over ℝ or ℂ, the first declaration gives
+      the isometry of L^q(Y*) onto the dual of L^p(Y), for conjugate exponents
+      with p < ∞, over a measure that is carried by atoms, such as a finite
+      probability space or, for ℓ₂^m, the counting measure on m points. The
+      second says that the map preserves the norm for every p, also p = ∞, over
+      a σ-finite measure.
+    checked: 2026-12-26
+
+def:rademacher-type-cotype:
+  - decl: [TauCeti.HasType, TauCeti.HasCotype, TauCeti.rademacherSecondMoment]
+    source: tauceti
+    match: definition
+    note: >-
+      HasType p C and HasCotype q C say that the inequality holds with the
+      constant C, for all exponents, and rademacherSecondMoment is the square
+      root of the average of ‖Σ εᵢxᵢ‖² over the signs. The least constants, and
+      the constants for a fixed number m of vectors, have no names of their own.
+    checked: 2026-12-26
+
+def:rademacher-projection:
+  - decl: [TauCeti.walsh, TauCeti.walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      The Walsh functions on the cube (ι → ZMod 2), where the point x stands for
+      the signs (−1)^{xᵢ}, and the coefficients of a real function.
+      Vector-valued functions, the projection, and K-convexity were not found.
+    checked: 2026-12-26
+
+def:noise-operators:
+  - decl: [TauCeti.noise, TauCeti.noise_eq_sum_walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      The operators P_{N,ρ} on the real functions on the cube, for real ρ,
+      defined by a kernel, and their expansion in the Walsh functions. The
+      operators with several parameters, vector-valued functions, and κ(X) were
+      not found.
+    checked: 2026-12-26
+
+lem:noise-basic:
+  - decl: [TauCeti.sum_walshCoeff_mul_walsh, TauCeti.noise_eq_sum_walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      For real-valued functions, the Walsh expansion in item (1), and the
+      formula P_{N,ρ}(χ_A) = ρ^{|A|}χ_A in item (2). The rest of the lemma was
+      not found.
+    checked: 2026-12-26
+
+lem:moment-comparison:
+  - decl: [TauCeti.rademacherSecondMoment_le_kahaneConst_mul_rademacherMoment,
+      TauCeti.rademacherMoment_le_kahaneConst_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Kahane's inequality for all pairs of exponents, with the explicit constant
+      kahaneConst. For the exponents 1 and 2 of the lemma this constant is 72√2,
+      which is larger than 24.
+    checked: 2026-12-26
+
+def:rnp:
+  - decl: [TauCeti.HasRNP, TauCeti.hasRNP_iff_finite_measures]
+    source: tauceti
+    match: definition
+    note: >-
+      HasRNP X is the property for Lebesgue measure on [0, 1]. The second
+      declaration says that it is equivalent to the property for all finite
+      measures, as in the definition. A complex space is taken as a real one.
+      The characterisation by dentable sets was not found.
+    checked: 2026-12-26
+
+thm:stegall:
+  - decl: [TauCeti.hasRNP_strongDual_of_separable,
+      TauCeti.hasRNP_iff_forall_isSeparable]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that a separable dual has the property, over ℝ or ℂ. The
+      second says that a space has the property if and only if all its closed
+      separable subspaces have it. The theorem for spaces whose dual is not
+      separable was not found.
+    checked: 2026-12-26
+
+def:ordered-banach-space:
+  - decl: [ProperCone, ProperCone.dual]
+    match: definition
+    note: >-
+      ProperCone ℝ E is the type of the closed convex cones of E that contain 0,
+      and dual is the dual cone for a pairing, with the cases of C* and C** for
+      the pairings of X with its dual and of the dual with the bidual. The
+      condition C ∩ (−C) = {0} is not part of the definition there.
+    checked: 2026-12-26
+
+lem:order-distance-norm:
+  - decl: ProperCone.hyperplane_separation_point
+    match: partial
+    note: >-
+      For a point outside a closed convex cone, in a real locally convex space,
+      there is a continuous functional that is non-negative on the cone and
+      negative at the point; so x ∈ C if and only if f(x) ≥ 0 for all f in C*.
+      The formula for the distance and the norm q_C were not found.
+    checked: 2026-12-26
+
+def:vector-lattice:
+  - decl: [Lattice, IsOrderedAddMonoid, PosSMulMono]
+    match: definition
+    note: >-
+      Mathlib has no name for vector lattices. They are the real vector spaces
+      with a lattice order for which addition is monotone (IsOrderedAddMonoid)
+      and so is multiplication by a scalar a ≥ 0 (PosSMulMono). The positive
+      part, the negative part, and the modulus are a⁺, a⁻, and |a| in every
+      lattice ordered group.
+    checked: 2026-12-26
+
+prop:vector-lattice-rules:
+  - decl: [inf_mul_sup, oneLePart_div_leOnePart, oneLePart_mul_leOnePart,
+      oneLePart_inf_leOnePart_eq_one, mabs_mul_le, mabs_mabs_div_mabs_le,
+      sup_div_inf_eq_mabs_div, mabs_div_sup_mul_mabs_div_inf]
+    match: partial
+    note: >-
+      For commutative lattice ordered groups in multiplicative notation; Mathlib
+      generates the additive versions from them (to_additive). They are the
+      formulas of item (1), the two inequalities of item (2), and item (3). The
+      uniqueness of the decomposition in item (1), |ax| = |a| |x|, and items (4)
+      to (7) were not found for lattice ordered spaces.
+    checked: 2026-12-26
+
+def:vector-lattice-ideal:
+  - decl: LatticeOrderedAddCommGroup.IsSolid
+    match: partial
+    note: >-
+      The solid sets, in any lattice ordered commutative group. Ideals, bands,
+      and disjoint complements of vector lattices were not found.
+    checked: 2026-12-26
+
+def:banach-lattice:
+  - decl: HasSolidNorm
+    match: definition
+    note: >-
+      The condition that |x| ≤ |y| implies ‖x‖ ≤ ‖y‖, for a normed group with a
+      lattice order. With IsOrderedAddMonoid, PosSMulMono, and CompleteSpace it
+      gives a Banach lattice.
+    checked: 2026-12-26
+
+prop:lattice-norm:
+  - decl: [norm_abs_eq_norm, norm_sup_sub_sup_le_add_norm,
+      norm_inf_sub_inf_le_add_norm, isClosed_nonneg,
+      HasSolidNorm.orderClosedTopology, isLUB_of_tendsto_atTop]
+    match: partial
+    note: >-
+      The first three are item (1), and the fourth is the first assertion of
+      item (2). The last two together give item (3): the order is closed, and in
+      a space with a closed order the limit of an increasing net is its
+      supremum. Item (4) and the other assertions of item (2) were not found.
+    checked: 2026-12-26
+
+ex:banach-lattices:
+  - decl: [MeasureTheory.Lp.instHasSolidNorm,
+      BoundedContinuousFunction.instHasSolidNorm]
+    match: partial
+    note: >-
+      The norm of L^p, 1 ≤ p ≤ ∞, and that of the bounded continuous functions
+      on a topological space, such as C(K) for compact K, are lattice norms, for
+      functions with values in a lattice with a solid norm, such as ℝ. The
+      sequence spaces and the assertions on Dedekind completeness, ideals, and
+      bands are not treated.
+    checked: 2026-12-26
+
+def:regular-operator:
+  - decl: PositiveLinearMap
+    match: partial
+    note: >-
+      The positive linear maps between ordered vector spaces. Regular and order
+      bounded maps and lattice homomorphisms of vector lattices were not found.
+    checked: 2026-12-26
+
+lem:lattice-stone-weierstrass:
+  - decl: ContinuousMap.sublattice_closure_eq_top
+    match: general
+    note: >-
+      For a non-empty set of functions on a compact space that is closed under ∨
+      and ∧ and takes arbitrary values at any two points
+      (SeparatesPointsStrongly). A linear subspace that contains 1 and separates
+      the points has this property.
     checked: 2026-12-26
 
 def:reproducing-kernel-hilbert-space:

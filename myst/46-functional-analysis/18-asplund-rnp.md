@@ -140,3 +140,10 @@ Hájek, Montesinos, Vanderwerff, and Zizler define Asplund spaces by the separab
 of separable subspaces (Section 2.2, p. 53 of {cite}`HajekMontesinosVanderwerffZizler2008`), and
 note the characterisation by condition (4) of {prf:ref}`thm-namioka-phelps` (Section 2.4, p. 63
 of {cite}`HajekMontesinosVanderwerffZizler2008`).
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the files `Basic.lean`,
+`Universal.lean`, and `SeparableDual.lean` of the directory
+`TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty`. Asplund spaces were not found in
+either library.
