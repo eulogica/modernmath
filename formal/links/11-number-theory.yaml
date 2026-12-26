@@ -2368,3 +2368,41 @@ cor:density-quadratic-residue:
       does not change the density. By the second declaration infinitely many p
       satisfy (D/p) = -1 if D is not a square, which gives (2).
     checked: 2026-12-25
+
+# 29-lattice-points-in-convex-sets
+
+thm:blichfeldt:
+  - decl: MeasureTheory.exists_pair_mem_lattice_not_disjoint_vadd
+    match: partial
+    note: >-
+      The case m = 1 without the compact case. It is stated for a countable
+      group that acts on a measure space, preserves the measure, and has a
+      fundamental domain. The conclusion is that two translates of the set by
+      different elements of the group are not disjoint.
+    checked: 2026-12-26
+
+thm:minkowski-convex-body:
+  - decl: [MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure,
+      MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_le_measure]
+    match: partial
+    note: >-
+      The case m = 1. The lattice is a countable subgroup with a fundamental
+      domain, and it is discrete in the second one, which is the compact case.
+    checked: 2026-12-26
+
+thm:minkowski-linear-forms:
+  - decl: [Matrix.exists_ne_zero_int_abs_sum_mul_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For the lattice ℤⁿ and a matrix whose determinant is not 0, with ≤ in
+      every inequality.
+    checked: 2026-12-26
+
+cor:simultaneous-approximation:
+  - decl: [TauCeti.simultaneous_dirichlet]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality |p_i − α_i q| ≤ 1/t is not strict there.
+    checked: 2026-12-26

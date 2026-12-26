@@ -66,8 +66,8 @@ Let $E$ and $F$ be real normed spaces, and let $\mu$ be a finite measure on $E$.
    particular $\varphi_{\ell_{*}\mu}(s)=\varphi_\mu(s\ell)$ for $\ell\in E^{*}$ and $s\in\mathbb{R}$.
 1. Let $a\in E$, and let $\mu_a$ be the image of $\mu$ under the translation $x\mapsto x+a$. Then
    $\varphi_{\mu_a}(\ell)=e^{i\ell(a)}\varphi_\mu(\ell)$ for every $\ell\in E^{*}$. Moreover $\varphi_{\delta_a}(\ell)=e^{i\ell(a)}$.
-1. Let $E$ be separable, let $\nu$ be a finite measure on $E$, and let the *convolution* $\mu*\nu$ be the image of $\mu\otimes\nu$
-   under the map $(x,y)\mapsto x+y$. Then $\varphi_{\mu*\nu}=\varphi_\mu\,\varphi_\nu$.
+1. Let $E$ be separable, let $\nu$ be a finite measure on $E$, and let $\mu*\nu$ be the convolution of $\mu$ and $\nu$
+   ({prf:ref}`def-convolution-of-measures`), that is, the image of $\mu\otimes\nu$ under the map $(x,y)\mapsto x+y$. Then $\varphi_{\mu*\nu}=\varphi_\mu\,\varphi_\nu$.
 1. Let $E_1,\dots,E_n$ be separable real normed spaces, and let $\mu_j$ be a finite measure on $E_j$. Every bounded linear functional
    on $E_1\times\dots\times E_n$ has the form $\ell(x)=\ell_1(x_1)+\dots+\ell_n(x_n)$ with $\ell_j\in E_j^{*}$, and
 

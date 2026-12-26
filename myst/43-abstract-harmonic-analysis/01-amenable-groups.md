@@ -8,6 +8,7 @@ This page contains
 - means on a set and their description as finitely additive probability measures ({prf:ref}`prop-means`);
 - amenable groups, and the existence of means that are invariant on both sides ({prf:ref}`prop-two-sided-mean`);
 - the characterisations by almost invariant finite sets and by almost invariant functions ({prf:ref}`thm-amenable-folner`);
+- Følner sequences for the action of a group on a space with an invariant measure ({prf:ref}`def-folner-sequence-invariant-measure`), and the finitely additive measures that they give ({prf:ref}`prop-folner-sequences-invariant-means`);
 - the constructions that preserve amenability ({prf:ref}`thm-amenable-permanence`) and the examples that follow from them;
 - the averages of functions with values in a dual space and the projection onto the invariant functionals ({prf:ref}`prop-invariant-functionals-projection`).
 
@@ -130,6 +131,70 @@ so $m_F\in K_{S,\varepsilon}$. Finitely many sets $K_{S_i,\varepsilon_i}$ contai
 
 The condition (c) is the *Følner condition*, and (b) is the *Reiter condition*. For countable groups they are equivalent to the conditions of {prf:ref}`def-folner`, because all these conditions are equivalent to amenability ({prf:ref}`thm-reiter-folner-amenable`).
 
+(sec-am-folner-sequences)=
+## Følner sequences for invariant measures
+
+The Følner condition also makes sense for the action of a group on a space with an invariant measure. It again gives finitely additive
+measures that are invariant.
+
+:::{prf:definition} Følner sequences for invariant measures
+:label: def-folner-sequence-invariant-measure
+
+Let $G$ be a group that acts on a measurable space $(X,\mathcal{A})$ by measurable maps, and let $\mu$ be a measure on $\mathcal{A}$ that is
+invariant under $G$. A sequence $F_1,F_2,\dots$ of sets in $\mathcal{A}$ with $0<\mu(F_n)<\infty$ is a *Følner sequence* for this
+action if
+
+$$
+\frac{\mu(gF_n\mathbin{\triangle}F_n)}{\mu(F_n)}\to0\qquad\text{for every }g\in G.
+$$
+:::
+
+:::{prf:proposition} Invariant means from Følner sequences
+:label: prop-folner-sequences-invariant-means
+
+Let $G$, $(X,\mathcal{A})$, and $\mu$ be as in {prf:ref}`def-folner-sequence-invariant-measure`.
+
+1. Let $F_1,F_2,\dots$ be a Følner sequence, and let $\mathcal{U}$ be a nonprincipal ultrafilter on the set of the integers $n\ge1$. For
+   $A\in\mathcal{A}$ let $m(A)$ be the limit of the numbers $\mu(A\cap F_n)/\mu(F_n)$ along $\mathcal{U}$. Then $m$ is a finitely additive
+   measure on $\mathcal{A}$ with $m(X)=1$, with $m(gA)=m(A)$ for all $g\in G$ and $A\in\mathcal{A}$, and with $m(A)=0$ if $\mu(A)=0$.
+1. If $0<\mu(X)<\infty$, then the constant sequence $F_n=X$ is a Følner sequence.
+1. Let $G$ be countable. Then $G$ is amenable if and only if there is a Følner sequence for the action of $G$ on itself by multiplication
+   from the left and the counting measure.
+:::
+
+:::{prf:proof}
+(1) The numbers $\mu(A\cap F_n)/\mu(F_n)$ belong to the compact interval $[0,1]$. So they have exactly one limit along $\mathcal{U}$ by
+{prf:ref}`thm-ultrafilter-extension`. It is clear that $m(X)=1$, that $m$ is finitely additive, and that $m(A)=0$ if $\mu(A)=0$. Let
+$g\in G$. Since $\mu$ is invariant, $\mu(gA\cap F_n)=\mu(A\cap g^{-1}F_n)$, and so
+
+$$
+\bigl|\mu(gA\cap F_n)-\mu(A\cap F_n)\bigr|\le\mu(g^{-1}F_n\mathbin{\triangle}F_n).
+$$
+
+After division by $\mu(F_n)$ the right-hand side converges to $0$. Hence $m(gA)=m(A)$.
+
+(2) This is clear, since $gX=X$.
+
+(3) Let $G$ be amenable, and let $S_1\subseteq S_2\subseteq\dots$ be finite sets with union $G$. By {prf:ref}`thm-amenable-folner`(c)
+there is a finite non-empty set $F_n$ with $|sF_n\mathbin{\triangle}F_n|<\frac1n|F_n|$ for all $s\in S_n$. These sets form a Følner
+sequence. Conversely, let $F_1,F_2,\dots$ be a Følner sequence for the counting measure. The sets $F_n$ are finite and not empty. For a
+finite set $S$ and $\varepsilon>0$ the set $F_n$ satisfies the condition in {prf:ref}`thm-amenable-folner`(c) if $n$ is large.
+:::
+
+:::{prf:example} Cubes in Euclidean space
+:label: ex-cubes-folner-sequence
+
+The cubes $F_n=[0,n]^d$ form a Følner sequence for the action of $\mathbb{R}^d$ on itself by translations and Lebesgue measure. For
+$x\in\mathbb{R}^d$ and $n\ge\max_i|x_i|$ the set $(x+F_n)\cap F_n$ is a box with the volume $\prod_i(n-|x_i|)$, and so
+
+$$
+\frac{\lambda((x+F_n)\mathbin{\triangle}F_n)}{\lambda(F_n)}=2-2\prod_{i=1}^d\Bigl(1-\frac{|x_i|}n\Bigr)\to0.
+$$
+
+A finitely additive measure $m$ as in {prf:ref}`prop-folner-sequences-invariant-means`(1) for this sequence is $0$ on every bounded
+set, and $m(\mathbb{R}^d)=1$. So it is not countably additive.
+:::
+
 ## Constructions and examples
 
 :::{prf:theorem} Permanence properties
@@ -223,6 +288,8 @@ Følner proved in 1955 that a group is amenable if and only if it has almost inv
 
 Day asked whether every amenable group arises from finite and abelian groups by the constructions of {prf:ref}`thm-amenable-permanence`, and whether every group without free subgroups of rank $2$ is amenable. Grigorchuk answered the first question in the negative with groups of intermediate growth, and the second was answered in the negative by Ol'shanskiĭ (Introduction of {cite}`Grigorchuk1984`). The page follows the books of Greenleaf {cite:p}`Greenleaf1969`, Paterson {cite:p}`Paterson1988`, and Frigerio {cite:p}`Frigerio2017`. In the last of these amenable groups appear as the groups whose bounded cohomology with coefficients in dual spaces vanishes.
 
+For a group that preserves a probability measure, Paterson's book defines Følner sequences of measurable sets, and it shows that the cluster points of their averages are invariant means. They are used there in the proof of a theorem of del Junco and Rosenblatt on the actions with only one invariant mean ((4.27), pp. 155–156 of {cite}`Paterson1988`).
+
 % formalisation-note
 
-Amenable groups are formalised in Tau Ceti, in the folder `TauCeti/GroupTheory/Amenable`, for topological groups by means on bounded uniformly continuous functions. For discrete groups these are all bounded functions. The files contain the correspondence with finitely additive measures, the conditions of Reiter and Følner, the permanence properties, and the theorem that free groups of rank $2$ are not amenable. Two-sided invariant means, groups of subexponential growth, and the projection onto the invariant functionals are not formalised there. Mathlib has the definition of Følner filters in the file `MeasureTheory/Group/FoelnerFilter.lean`.
+Amenable groups are formalised in Tau Ceti, in the folder `TauCeti/GroupTheory/Amenable`, for topological groups by means on bounded uniformly continuous functions. For discrete groups these are all bounded functions. The files contain the correspondence with finitely additive measures, the conditions of Reiter and Følner, the permanence properties, and the theorem that free groups of rank $2$ are not amenable. Two-sided invariant means, groups of subexponential growth, and the projection onto the invariant functionals are not formalised there. Mathlib has Følner filters for the action of a group on a measure space, and the invariant finitely additive measures that they give, in the file `MeasureTheory/Group/FoelnerFilter.lean` (by Yaël Dillies and Stefano Rocca).

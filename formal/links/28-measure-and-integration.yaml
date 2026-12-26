@@ -2617,6 +2617,36 @@ cor:volumes-of-balls:
       declarations.
     checked: 2026-12-26
 
+prop:boundaries-of-convex-sets:
+  - decl: [Convex.addHaar_frontier, Convex.nullMeasurableSet]
+    match: same
+    note: >-
+      For Haar measures on a real vector space of finite dimension.
+    checked: 2026-12-26
+
+def:surface-measure-of-unit-sphere:
+  - decl: [MeasureTheory.Measure.toSphere,
+      MeasureTheory.Measure.toSphere_apply']
+    match: definition
+    note: >-
+      The formula for the measure of a set is the second declaration.
+    checked: 2026-12-26
+
+thm:integration-in-polar-coordinates:
+  - decl: [MeasureTheory.Measure.toSphere_apply_univ,
+      MeasureTheory.Measure.measurePreserving_homeomorphUnitSphereProd,
+      MeasureTheory.integrable_fun_norm_addHaar,
+      MeasureTheory.integral_fun_norm_addHaar]
+    match: partial
+    note: >-
+      The first is the total mass of the surface measure. The second says that
+      the map from the space without the origin to the product of the sphere and
+      the half-line takes the Haar measure to the product measure, which is the
+      formula for all functions. The last two are the case of a function of the
+      norm.
+    checked: 2026-12-26
+
+
 # 27-covering-theorems
 
 lem:vitali-disjoint-subfamily:
@@ -3126,4 +3156,358 @@ ex:integral-giry-algebra:
     note: >-
       The algebra is the space [0, ∞] with the integral of the identity
       function.
+    checked: 2026-12-26
+
+# 32-measurable-fundamental-domains
+
+def:measure-invariant-under-action:
+  - decl: MeasureTheory.SMulInvariantMeasure
+    match: definition
+    note: >-
+      Defined for a set that acts on the space, by the measures of the preimages
+      of measurable sets. For a group this is the condition of the page.
+      Quasi-invariance is not a separate notion: it is assumed in the form that
+      every element acts by a quasi-measure-preserving map.
+    checked: 2026-12-26
+
+prop:rules-for-measures-invariant-under-actions:
+  - decl: [MeasureTheory.smulInvariantMeasure_tfae,
+      MeasureTheory.integral_smul_eq_self,
+      MeasureTheory.smulInvariantMeasure_map,
+      MeasureTheory.NullMeasurableSet.smul, MeasureTheory.smul_set_ae_eq,
+      MeasureTheory.smulInvariantMeasure_iterateMulAct]
+    match: partial
+    note: >-
+      The first is the equivalence in (1) and the last claim of (4), and the
+      next are (2) for integrals of functions with values in a Banach space,
+      (3), and the first two claims of (4). The last one is (5) for the action
+      of the natural numbers by the iterates of a measurable map. The claim on
+      generators in (1) is not among the declarations.
+    checked: 2026-12-26
+
+prop:invariant-measures-of-open-sets:
+  - decl: [MeasureTheory.measure_isOpen_pos_of_smulInvariant_of_compact_ne_zero,
+      MeasureTheory.isLocallyFiniteMeasure_of_smulInvariant]
+    match: same
+    note: >-
+      They are (1) and (2), for a minimal action by continuous maps.
+    checked: 2026-12-26
+
+def:almost-stabiliser:
+  - decl: MulAction.aestabilizer
+    match: definition
+    note: >-
+      Defined for every set, not only for measurable sets.
+    checked: 2026-12-26
+
+prop:almost-stabiliser:
+  - decl: [MulAction.aestabilizer, MulAction.stabilizer_le_aestabilizer,
+      MulAction.aestabilizer_congr,
+      MulAction.aestabilizer_of_eventuallyEmptyOrUniv]
+    match: partial
+    note: >-
+      The first three are (1), where the first one contains the proof that the
+      almost stabiliser is a subgroup, and the last one is (2). Item (3) is not
+      in Mathlib.
+    checked: 2026-12-26
+  - decl: [TauCeti.MeasureTheory.exists_smul_invariant_ae_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (3).
+    checked: 2026-12-26
+
+def:measurable-fundamental-domain:
+  - decl: MeasureTheory.IsFundamentalDomain
+    match: definition
+    note: >-
+      The first condition says that for almost every x some gx belongs to the
+      set, and the group is not assumed to be countable. Strict fundamental
+      domains have no name in Mathlib; IsFundamentalDomain.mk' makes a
+      fundamental domain from one.
+    checked: 2026-12-26
+
+prop:fundamental-domain-criteria:
+  - decl: [MeasureTheory.IsFundamentalDomain.mk',
+      MeasureTheory.IsFundamentalDomain.mk'',
+      MeasureTheory.IsFundamentalDomain.mk_of_measure_univ_le,
+      MeasureTheory.fundamentalInterior,
+      MeasureTheory.IsFundamentalDomain.measure_fundamentalInterior,
+      MeasureTheory.IsFundamentalDomain.fundamentalInterior,
+      MeasureTheory.IsFundamentalDomain.smul,
+      MeasureTheory.IsFundamentalDomain.mono,
+      MeasureTheory.IsFundamentalDomain.preimage_of_equiv]
+    match: partial
+    note: >-
+      The first two are (1) and (2), and the third is (3). In (4) the set of the
+      page is, up to a null set, the fundamental interior of the domain, that
+      is, the set of its points that belong to no other translate. The next two
+      are (5), and the last is (6), where the groups may also differ by a
+      bijection.
+    checked: 2026-12-26
+
+thm:fundamental-domains-of-properly-discontinuous-actions:
+  - decl: [MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) with the set F in (1), for a properly discontinuous action on
+      a locally compact Hausdorff space with a countable base and a measure for
+      which almost every point has a trivial stabiliser.
+    checked: 2026-12-26
+
+thm:integrals-over-translates-of-fundamental-domain:
+  - decl: [MeasureTheory.IsFundamentalDomain.lintegral_eq_tsum'',
+      MeasureTheory.IsFundamentalDomain.integral_eq_tsum'',
+      MeasureTheory.IsFundamentalDomain.measure_eq_tsum,
+      MeasureTheory.IsFundamentalDomain.measure_ne_zero,
+      MeasureTheory.IsFundamentalDomain.measure_zero_of_invariant,
+      MeasureTheory.IsFundamentalDomain.measure_eq_card_smul_of_smul_ae_eq_self]
+    match: partial
+    note: >-
+      The first is the first equation of (1), and the second is the formula of
+      (2) with the series of the integrals. The next two are (3), and the last
+      two are (4), where the set in the first claim is invariant and not only
+      almost invariant.
+    checked: 2026-12-26
+
+thm:integrals-of-invariant-functions-over-fundamental-domains:
+  - decl: [MeasureTheory.IsFundamentalDomain.setLIntegral_eq,
+      MeasureTheory.IsFundamentalDomain.essSup_measure_restrict,
+      MeasureTheory.IsFundamentalDomain.integrableOn_iff,
+      MeasureTheory.IsFundamentalDomain.setIntegral_eq,
+      MeasureTheory.IsFundamentalDomain.measure_set_eq,
+      MeasureTheory.IsFundamentalDomain.measure_eq]
+    match: partial
+    note: >-
+      In this order: the two claims of (1), the two claims of (2), and the two
+      claims of (3). The functions and the sets are invariant at every point.
+    checked: 2026-12-26
+
+def:covolume-of-action:
+  - decl: MeasureTheory.covolume
+    match: definition
+    note: >-
+      The covolume is defined to be 0 if there is no fundamental domain.
+    checked: 2026-12-26
+
+prop:packing-and-covering:
+  - decl: [MeasureTheory.IsFundamentalDomain.measure_le_of_pairwise_disjoint,
+      MeasureTheory.IsFundamentalDomain.exists_ne_one_smul_eq]
+    match: partial
+    note: >-
+      The first is (1), and the second is the case m = 1 of (3). Item (2) and
+      the case of larger m are not in Mathlib.
+    checked: 2026-12-26
+  - decl: [MeasureTheory.IsFundamentalDomain.measure_le_of_subset_iUnion_smul,
+      MeasureTheory.IsFundamentalDomain.exists_measure_le_mul_encard]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2). The second says that some point x has at least μ(A)/μ(F)
+      elements g with gx in A if μ(A) is finite, which gives (3).
+    checked: 2026-12-26
+
+thm:measure-on-orbit-space:
+  - decl: [MeasureTheory.measure_map_restrict_apply,
+      MeasureTheory.IsFundamentalDomain.quotientMeasure_eq,
+      MeasureTheory.QuotientMeasureEqMeasurePreimage.unique,
+      MeasureTheory.QuotientMeasureEqMeasurePreimage.sigmaFiniteQuotient]
+    match: partial
+    note: >-
+      The first two are the formula of (1) and the independence of the
+      fundamental domain. The class QuotientMeasureEqMeasurePreimage says that a
+      measure on the space of orbits is given by this formula; the third says
+      that there is at most one such measure, and the last one is (4). The
+      formulas (2) and (3) for the integrals are linked at the statement on
+      quotients of groups.
+    checked: 2026-12-26
+
+prop:covolume-of-subgroup-action:
+  - decl: [MeasureTheory.IsFundamentalDomain.iUnion_smul_of_transversal,
+      MeasureTheory.covolume_eq_index_mul_covolume]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the fundamental domain of the subgroup, and the second is the
+      formula for the covolumes, for a subgroup of finite index.
+    checked: 2026-12-26
+
+ex:rotations-of-finite-order:
+  - decl: [AddCircle.isAddFundamentalDomain_of_ae_ball,
+      AddCircle.volume_of_add_preimage_eq]
+    match: same
+    note: >-
+      The circle is the quotient of ℝ by the multiples of a positive number, and
+      the interval is a ball that is changed on a null set.
+    checked: 2026-12-26
+
+# 33-measurable-groups
+
+def:measurable-group:
+  - decl: [MeasurableMul₂, MeasurableInv,
+      MeasureTheory.Measure.IsMulLeftInvariant,
+      MeasureTheory.Measure.IsMulRightInvariant, MeasureTheory.Measure.inv]
+    match: definition
+    note: >-
+      The first two are the measurability of the two operations. Invariance is
+      stated for the image measures under the translations.
+    checked: 2026-12-26
+
+prop:rules-for-measurable-groups:
+  - decl: [MeasurableSet.inv,
+      MeasureTheory.Measure.inv.instIsMulRightInvariant,
+      MeasureTheory.isMulLeftInvariant_map,
+      MeasureTheory.Subgroup.index_mul_measure]
+    match: partial
+    note: >-
+      They are the last claim of (1) for sets, one direction of (2), (3), and
+      (4). The other claims are instances of Mathlib.
+    checked: 2026-12-26
+
+prop:integrals-for-invariant-measures-on-groups:
+  - decl: [MeasureTheory.lintegral_mul_left_eq_self,
+      MeasureTheory.integral_mul_left_eq_self,
+      MeasureTheory.integral_eq_zero_of_mul_left_eq_neg,
+      MeasureTheory.lintegral_div_left_eq_self,
+      MeasureTheory.integral_div_left_eq_self]
+    match: partial
+    note: >-
+      The first two are the first formula of (1), the third is (2), and the last
+      two are (3). The second formula of (1) is the rule for image measures.
+    checked: 2026-12-26
+
+prop:shear-maps-on-products-of-groups:
+  - decl: [MeasureTheory.measurePreserving_prod_mul,
+      MeasureTheory.measurePreserving_prod_inv_mul,
+      MeasureTheory.measurePreserving_mul_prod_inv,
+      MeasureTheory.lintegral_lintegral_mul_inv]
+    match: same
+    note: >-
+      The first two are (1), and the last two are (2).
+    checked: 2026-12-26
+
+prop:null-sets-of-invariant-measures:
+  - decl: [MeasureTheory.measure_inv_null,
+      MeasureTheory.measure_mul_right_null,
+      MeasureTheory.quasiMeasurePreserving_mul,
+      MeasureTheory.quasiMeasurePreserving_mul_swap]
+    match: partial
+    note: >-
+      The first two are (1). The other two are the claim in (2) on the product ν
+      ⊗ μ, in which the invariant measure is the one of the right-hand factor,
+      once for each order of the coordinates. The claim on μ ⊗ ν is not among
+      the declarations.
+    checked: 2026-12-26
+
+thm:uniqueness-on-measurable-groups:
+  - decl: [MeasureTheory.measure_mul_measure_eq,
+      MeasureTheory.measure_eq_div_smul]
+    match: partial
+    note: >-
+      Both measures are σ-finite. The first says that μ(s)ν(t) = ν(s)μ(t), and
+      the second is the formula for the factor, for a set s of positive finite
+      measure.
+    checked: 2026-12-26
+
+# 34-modular-function-and-lattices
+
+thm:modular-function:
+  - decl: [MeasureTheory.Measure.modularCharacterFun,
+      MeasureTheory.Measure.modularCharacterFun_eq_haarScalarFactor,
+      MeasureTheory.Measure.map_right_mul_eq_modularCharacterFun_smul,
+      MeasureTheory.Measure.modularCharacterFun_pos,
+      MeasureTheory.Measure.modularCharacterFun_map_mul]
+    match: partial
+    note: >-
+      The number of Mathlib at g is Δ(g)⁻¹ in the notation of the page, since it
+      is defined by the image of the Haar measure under the translation x ↦ xg.
+      The declarations are the function, its independence of the Haar measure,
+      the formula in (1) for inner regular Haar measures, and the two properties
+      of the function.
+    checked: 2026-12-26
+  - decl: [TauCeti.continuous_modularCharacter,
+      TauCeti.integral_mul_right_eq_modularCharacter_smul,
+      TauCeti.integral_inv_eq_integral_modularCharacter_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      They are the continuity in (1), the formula (2) for continuous functions
+      with compact support, and (3), with the convention of Mathlib for the
+      modular function.
+    checked: 2026-12-26
+
+prop:unimodular-groups:
+  - decl: [TauCeti.modularCharacter_eq_one_of_mem_of_isCompact,
+      TauCeti.modularCharacter_eq_one_of_discreteTopology]
+    source: tauceti
+    match: partial
+    note: >-
+      They are (1) and the case of discrete groups in (2).
+    checked: 2026-12-26
+
+prop:fundamental-domains-of-discrete-subgroups:
+  - decl: [Subgroup.exists_isFundamentalDomain_op,
+      MeasureTheory.IsFundamentalDomain.measure_lt_top_of_compactSpace_quotientGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the existence of a measurable fundamental domain for the
+      action from the right in (1), for every measure. The second is the
+      finiteness in (2) if the quotient is compact.
+    checked: 2026-12-26
+
+thm:invariant-measure-on-quotient-by-discrete-subgroup:
+  - decl: [MeasureTheory.QuotientMeasureEqMeasurePreimage.smulInvariantMeasure_quotient,
+      measurePreserving_quotientGroup_mk_of_QuotientMeasureEqMeasurePreimage,
+      QuotientGroup.integral_eq_integral_automorphize]
+    match: partial
+    note: >-
+      The group Γ is countable, and the existence of a fundamental domain is a
+      hypothesis. The first is the invariance of the measure in (1), and the
+      second says that it is the image of the restriction of the Haar measure to
+      the fundamental domain. The last is (2) for integrable functions; there
+      the Haar measure is right invariant.
+    checked: 2026-12-26
+
+cor:unfolding:
+  - decl: QuotientGroup.integral_mul_eq_integral_automorphize_mul
+    match: partial
+    note: >-
+      The Haar measure is right invariant, and the function on the quotient is
+      essentially bounded.
+    checked: 2026-12-26
+
+prop:haar-measure-of-quotient-by-discrete-subgroup:
+  - decl: [MeasureTheory.QuotientMeasureEqMeasurePreimage.haarMeasure_quotient,
+      IsFundamentalDomain.QuotientMeasureEqMeasurePreimage_smulHaarMeasure]
+    match: partial
+    note: >-
+      The measure on the quotient group, or the measure of the fundamental
+      domain, is assumed to be finite. The second one gives the factor between
+      the measure of the quotient and a given Haar measure on it.
+    checked: 2026-12-26
+
+def:lattice-in-locally-compact-group:
+  - decl: [Subgroup.IsLattice, Subgroup.IsUniformLattice]
+    source: tauceti
+    match: definition
+    note: >-
+      The group is assumed to be unimodular, and the condition is that the
+      discrete subgroup has a fundamental domain of finite Haar measure. For
+      groups with a countable base this is the definition of the page, by the
+      theorem that follows it.
+    checked: 2026-12-26
+
+thm:lattice-implies-unimodular:
+  - decl: [MeasureTheory.IsFundamentalDomain.isMulRightInvariant_of_measure_ne_top,
+      Subgroup.modularCharacter_eq_one_of_compactSpace,
+      Subgroup.isLattice_iff_discreteTopology_and_covolume_lt_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that a group in which a countable subgroup has a
+      fundamental domain of finite Haar measure is unimodular, and the second is
+      the case of a compact quotient. The subgroup acts from the left in both.
+      The last one is the criterion in (1) for unimodular groups.
     checked: 2026-12-26

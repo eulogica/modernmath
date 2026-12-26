@@ -48,13 +48,17 @@ space](#sec-vector-measures); and the [integrals with respect to
 them](#sec-integrals-for-vector-measures). *28Cxx Set functions and measures on spaces with additional
 structure* treats [regular measures on topological spaces, with Lusin's
 theorem](#sec-regular-measures); the [Riesz–Markov–Kakutani representation
-theorem](#sec-riesz-markov-kakutani-theorem); and [Haar measure on locally compact
-groups](#sec-haar-measure).
+theorem](#sec-riesz-markov-kakutani-theorem); [Haar measure on locally compact
+groups](#sec-haar-measure); [invariant measures on groups that have a $\sigma$-algebra but need not have a
+topology](#sec-measurable-groups); and the [modular function of a locally compact group, with the invariant measures on its
+quotients by discrete subgroups](#sec-modular-function-and-lattices). *28Dxx Measure-theoretic ergodic theory* treats the
+[measures that are invariant under the action of a group, and the fundamental domains of such
+actions](#sec-measurable-fundamental-domains).
 
 The area is the basis of the area [Probability theory and stochastic
 processes](#sec-about-probability), where a probability is a measure of total mass one. The Borel
 sets of Polish spaces are treated in the area Mathematical logic and foundations, on the page on
-[standard Borel spaces](#sec-standard-borel), and the actions of groups that preserve a measure in
+[standard Borel spaces](#sec-standard-borel), and the ergodic theory of the actions of groups that preserve a measure in
 the area [Dynamical systems and ergodic theory](#sec-about-dynamical-systems). [Integrals of
 functions with values in a Banach space](#sec-bochner-integral) and the [spaces
 $L^p(\mu)$](#sec-lebesgue-spaces) are treated in the area Functional analysis, and [functions of

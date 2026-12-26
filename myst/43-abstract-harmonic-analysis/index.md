@@ -1,5 +1,5 @@
 ---
-description: "Abstract harmonic analysis, the area 43-XX of MSC2020 in ModernMath, with invariant means and amenable groups."
+description: "Abstract harmonic analysis, the area 43-XX of MSC2020 in ModernMath, with invariant means, amenable groups, and the convolution of measures."
 ---
 
 (sec-about-abstract-harmonic-analysis)=
@@ -7,7 +7,8 @@ description: "Abstract harmonic analysis, the area 43-XX of MSC2020 in ModernMat
 
 This area of [ModernMath](#sec-modernmath) is the area 43-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 43Axx Abstract harmonic analysis,
-[invariant means on groups and amenable groups](#sec-amenable-groups). Permanent tags assigned in this area begin
+[invariant means on groups and amenable groups](#sec-amenable-groups), and the
+[convolution of measures](#sec-convolution-of-measures) on groups and monoids. Permanent tags assigned in this area begin
 with Z7.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

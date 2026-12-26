@@ -72,7 +72,7 @@ $z\in K_{\mathbb{R}}$ with $|z_w|\leq c_w$ for all $w$ is a product of intervals
 $$
 2^{r_1}\pi^{r_2}\prod_wc_w^{n_w}=2^{r_1+r_2}\sqrt{|d_K|}=2^n\cdot2^{-r_2}\sqrt{|d_K|}.
 $$
-By {prf:ref}`thm-canonical-embedding-covolume`(2) this is $2^n\operatorname{covol}(j(\mathcal{O}_K))$. Minkowski's theorem on convex bodies says that a compact convex set in $\mathbb{R}^n$ that is symmetric about the origin contains a nonzero element of a lattice $\Lambda$ if its volume is at least $2^n\operatorname{covol}(\Lambda)$. So there is a nonzero
+By {prf:ref}`thm-canonical-embedding-covolume`(2) this is $2^n\operatorname{covol}(j(\mathcal{O}_K))$. Minkowski's theorem on convex bodies ({prf:ref}`thm-minkowski-convex-body`) says that a compact convex set in $\mathbb{R}^n$ that is symmetric about the origin contains a nonzero element of a lattice $\Lambda$ if its volume is at least $2^n\operatorname{covol}(\Lambda)$. So there is a nonzero
 $y\in\mathcal{O}_K$ with $j(y)\in X$. It satisfies $|y|_w\leq c_w<|x|_w$ for $w\neq v$, and $|\operatorname{N}(y)|=\prod_w|y|_w^{n_w}\leq C$.
 
 We start with $x_1=1$ and get a sequence $x_1,x_2,x_3,\dots$ of nonzero elements of $\mathcal{O}_K$ with $|x_{k+1}|_w<|x_k|_w$ for all $w\neq v$ and $|\operatorname{N}(x_k)|\leq\max(1,C)$. By {prf:ref}`prop-units-norm`(2) there are $k<l$ and a unit $u$ with $x_l=ux_k$. Then $|u|_w=|x_l|_w/|x_k|_w<1$ for all $w\neq v$.

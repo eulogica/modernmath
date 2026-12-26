@@ -6,13 +6,16 @@ volume of parallelepipeds and ellipsoids, it makes it possible to speak of volum
 is the first step to the [change of variables in multiple integrals](#sec-change-of-variables).
 
 This page contains, as its main results, the rule for linear images ({prf:ref}`thm-linear-images-of-lebesgue-measure`), Dirichlet's
-formula for an integral over the set of the points with $\sum_ix_i^{p_i}<1$ ({prf:ref}`thm-dirichlet-integral-formula`), and the
-volumes of the balls for the Euclidean norm and for the norms $\|\cdot\|_p$ ({prf:ref}`cor-volumes-of-balls`).
+formula for an integral over the set of the points with $\sum_ix_i^{p_i}<1$ ({prf:ref}`thm-dirichlet-integral-formula`), the
+volumes of the balls for the Euclidean norm and for the norms $\|\cdot\|_p$ ({prf:ref}`cor-volumes-of-balls`), and the integration in
+polar coordinates for an arbitrary norm ({prf:ref}`thm-integration-in-polar-coordinates`).
 
 It also contains the Haar measures on a real vector space and the volume of a parallelepiped
 ({prf:ref}`prop-haar-measures-on-vector-spaces`); the volume in a Euclidean vector space
 ({prf:ref}`prop-volume-in-euclidean-vector-spaces`); null sets and linear maps ({prf:ref}`prop-null-sets-and-linear-maps`);
-and a formula for the measure of the unit ball of a norm ({prf:ref}`prop-measure-of-unit-ball`).
+the theorem that the boundary of a convex set is a null set ({prf:ref}`prop-boundaries-of-convex-sets`); a formula for the measure of
+the unit ball of a norm ({prf:ref}`prop-measure-of-unit-ball`); and the surface measure of the unit sphere
+({prf:ref}`def-surface-measure-of-unit-sphere`).
 
 **Conventions.** On this page $\lambda_n$ is Lebesgue measure on the Borel sets of $\mathbb{R}^n$. A real vector space $E$ of
 finite dimension carries the topology of its norms, which is the same for all norms by {prf:ref}`thm-finite-dimensional-norms`. All
@@ -145,6 +148,34 @@ the set in the statement. So the claim is {prf:ref}`prop-null-sets-in-products`(
 In particular, if for every $y\in F$ the set $\{t\in\mathbb{R}:y+tv\in B\}$ is a null set in $\mathbb{R}$, for a fixed vector $v\in F$,
 then $B$ is a null set.
 
+:::{prf:proposition} Boundaries of convex sets
+:label: prop-boundaries-of-convex-sets
+
+Let $E$ be a real vector space of finite dimension, let $\mu$ be a Haar measure on $E$, and let $X\subseteq E$ be a convex set.
+
+1. The boundary of $X$ is a null set. So $X$ is measurable for the completion of $\mu$, and $X$, its interior, and its closure have the
+   same measure.
+1. If $\mu(X)>0$, then $X$ has an interior point.
+:::
+
+:::{prf:proof}
+Let $n$ be the dimension of $E$, and let $\|\cdot\|$ be a norm on $E$. If $n=0$, then the boundary of $X$ is empty. Let $n\geq1$.
+
+Suppose first that $X$ has no interior point. If $X$ contained points $x_0,\dots,x_n$ such that $x_1-x_0,\dots,x_n-x_0$ is a basis of $E$,
+then $X$ would contain the points $x_0+\sum_it_i(x_i-x_0)$ with $t_i>0$ and $\sum_it_i<1$, which form a nonempty open set. So $X$ is
+contained in an affine subspace that is not equal to $E$. This subspace is closed, and it is a null set by
+{prf:ref}`prop-haar-measures-on-vector-spaces`(4). It contains the closure of $X$. This proves (1) in this case, and it proves (2).
+
+Suppose now that $X$ has an interior point. After a translation we may assume that $0$ is an interior point of $X$. Let $X^\circ$ be the
+interior of $X$, let $\bar X$ be the closure, and let $U\subseteq X$ be an open ball with centre $0$. We show that $\bar X\subseteq
+rX^\circ$ for every $r>1$. Let $y\in\bar X$. There is a point $x\in X$ with $y-x\in(r-1)U$. So $\frac1ry$ belongs to the set
+$\frac1rx+(1-\frac1r)U$, which is open and contained in $X$. Hence $\frac1ry\in X^\circ$. If $X$ is bounded, then $\mu(X^\circ)<\infty$, and
+$\mu(\bar X)\leq r^n\mu(X^\circ)$ for every $r>1$. So $\mu(\bar X)\leq\mu(X^\circ)$, and the boundary $\bar X\setminus X^\circ$ is a null
+set. In general let $B_k$ be the open ball with centre $0$ and radius $k$. The sets $X\cap B_k$ are convex, bounded, and contain a
+neighbourhood of $0$. Every boundary point of $X$ in $B_k$ is a boundary point of $X\cap B_k$. So the boundary of $X$ is contained in a
+union of countably many null sets.
+:::
+
 (sec-vol-balls)=
 ## Volumes of balls
 
@@ -270,6 +301,70 @@ Since $V(t)\to V(1)$ for $t\to1$, its measure is $V(1)$.
 For $p\geq1$ the sets in (1) and (3) are the unit balls of the norms $\|x\|_p=\big(\sum_i|x_i|^p\big)^{1/p}$. For fixed $r$ the volume
 $\omega_nr^n$ of the Euclidean ball of radius $r$ tends to $0$ as $n\to\infty$.
 
+(sec-vol-polar-coordinates)=
+## Polar coordinates
+
+:::{prf:definition} Surface measure of a unit sphere
+:label: def-surface-measure-of-unit-sphere
+
+Let $E$ be a real normed space of finite dimension $n\geq1$, let $S=\{x\in E:\|x\|=1\}$, and let $\mu$ be a Haar measure on $E$. The
+*surface measure* of $S$ that belongs to $\mu$ is the function $\sigma$ on the Borel sets of $S$ with
+
+$$
+\sigma(A)=n\,\mu(\{rx:0<r<1,\ x\in A\}) .
+$$
+:::
+
+:::{prf:theorem} Integration in polar coordinates
+:label: thm-integration-in-polar-coordinates
+
+Let $E$ be a real normed space of finite dimension $n\geq1$ with the unit sphere $S$ and the open unit ball $B$, let $\mu$ be a Haar measure
+on $E$, let $\sigma$ be the surface measure of $S$ that belongs to $\mu$, and let $F$ be a Banach space.
+
+1. The function $\sigma$ is a finite measure with $\sigma(S)=n\,\mu(B)$, and every nonempty relatively open subset of $S$ has positive
+   measure.
+1. Let $f\colon E\to[0,\infty]$ be a Borel function, or let $f\colon E\to F$ be integrable. Then
+
+   $$
+   \int_Ef\,d\mu=\int_0^\infty r^{n-1}\int_Sf(rx)\,d\sigma(x)\,dr=\int_S\int_0^\infty r^{n-1}f(rx)\,dr\,d\sigma(x) .
+   $$
+
+1. Let $g\colon(0,\infty)\to[0,\infty]$ be a Borel function. Then
+
+   $$
+   \int_Eg(\|x\|)\,d\mu(x)=n\,\mu(B)\int_0^\infty r^{n-1}g(r)\,dr .
+   $$
+
+   If $g\colon(0,\infty)\to F$ is strongly measurable, then $x\mapsto g(\|x\|)$ is integrable for $\mu$ if and only if $r\mapsto r^{n-1}g(r)$
+   is integrable on $(0,\infty)$, and in this case the same formula holds.
+:::
+
+:::{prf:proof}
+Let $E^*=E\setminus\{0\}$. The map $\Phi\colon(0,\infty)\times S\to E^*$, $(r,x)\mapsto rx$, is a
+homeomorphism with the inverse $y\mapsto(\|y\|,y/\|y\|)$.
+
+(1) The set $\{rx:0<r<1,\ x\in A\}$ is the preimage of $A$ under the continuous map $B\setminus\{0\}\to S$, $y\mapsto y/\|y\|$. So $\sigma$
+is a finite measure, and $\sigma(S)=n\,\mu(B\setminus\{0\})=n\,\mu(B)$, since $\{0\}$ is a null set. If $A$ is relatively open and not
+empty, then this preimage is a nonempty open set.
+
+(2) Let $\nu$ be the measure $r^{n-1}\,dr$ on $(0,\infty)$. For $t>0$ and a Borel set $A\subseteq S$ the rule $\mu(tC)=t^n\mu(C)$ gives
+
+$$
+\mu(\Phi((0,t)\times A))=t^n\,\frac{\sigma(A)}n=\nu((0,t))\,\sigma(A) .
+$$
+
+The sets $(0,t)\times A$ generate the Borel $\sigma$-algebra of $(0,\infty)\times S$, the intersection of two of them is again such a set,
+and the sets $(0,k)\times S$ with $k\in\mathbb{N}$ have finite measure and cover the space. So $\mu(\Phi(C))=(\nu\otimes\sigma)(C)$ for
+every Borel set $C$ by {prf:ref}`thm-uniqueness-of-measures`. Hence the integral of $f$ over $E^*$ is the integral of $f\circ\Phi$ for
+$\nu\otimes\sigma$, and the claim follows from {prf:ref}`thm-tonelli` and
+{prf:ref}`thm-fubini`.
+
+(3) The first formula is (2) for $f(x)=g(\|x\|)$. The rest follows from the first formula for $\|g\|$ and from (2).
+:::
+
+For the Euclidean norm on $\mathbb{R}^n$ and Lebesgue measure the number $\sigma(S)=n\,\omega_n$, where $\omega_n$ is the volume of the unit
+ball, is the area of the unit sphere. By {prf:ref}`cor-volumes-of-balls` it is equal to $2\pi^{n/2}/\Gamma(\frac n2)$.
+
 % history
 
 Dirichlet published the formula of {prf:ref}`thm-dirichlet-integral-formula` in 1839, in a note on a new method for multiple integrals.
@@ -283,6 +378,13 @@ image of a set under each of these maps (Proposition 6.1.3 of {cite}`Cohn2013`, 
 only the uniqueness of Lebesgue measure and the fact that the factor is multiplicative. Fremlin computes the volume of the Euclidean ball
 by induction on the dimension (252Q of {cite}`Fremlin2003`).
 
+In the *Geometrie der Zahlen* of 1896 Minkowski compared a body with the cubes of a net that lie in its interior and with the cubes of
+the net that meet it. He proved that the total volumes of these two families converge to the same number when the edge of the cubes
+converges to $0$ (Section 25, pp. 56–60 of {cite}`Minkowski1896`). This holds for all bodies that are star-shaped about a point and whose
+boundary is given by a continuous function, and in particular for the compact convex sets with interior points. Evans and Gariepy obtain
+the formula of {prf:ref}`thm-integration-in-polar-coordinates` for the Euclidean norm, with the Hausdorff measures of the spheres,
+from the coarea formula (Theorem 3.12, p. 140 of {cite}`EvansGariepy2015`).
+
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the directory `Mathlib/MeasureTheory/Measure`: the files
@@ -290,3 +392,5 @@ The formalisation links on this page point to Mathlib, to the directory `Mathlib
 `Haar/InnerProductSpace.lean`, and `Haar/Disintegration.lean` (by Sébastien Gouëzel),
 `Haar/NormedSpace.lean` (by Floris van Doorn and Sébastien Gouëzel), and `Lebesgue/VolumeOfBalls.lean` (by Xavier
 Roblot). Mathlib states the formulas for the norms $\|\cdot\|_p$ with $p\geq1$.
+In the same way the links on convex sets point to `Mathlib/Analysis/Convex/Measure.lean`, and those on polar coordinates to
+`Mathlib/MeasureTheory/Constructions/HaarToSphere.lean` (both by Yury Kudryashov).

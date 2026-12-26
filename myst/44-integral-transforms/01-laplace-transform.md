@@ -379,7 +379,7 @@ If $\mu$ is finite, then $\mathcal L\mu(s)\le\mu([0,\infty))<\infty$ for $s\ge0$
 :::{prf:proposition} Convolution of measures
 :label: prop-laplace-measure-convolution
 
-Let $\mu$ and $\nu$ be finite measures on $[0,\infty)$, and let $\mu*\nu$ be the image of the product measure $\mu\otimes\nu$ under the map $(x,y)\mapsto x+y$. Then $\mathcal L(\mu*\nu)(s)=\mathcal L\mu(s)\,\mathcal L\nu(s)$ for all $s\ge0$.
+Let $\mu$ and $\nu$ be finite measures on $[0,\infty)$, and let $\mu*\nu$ be their convolution ({prf:ref}`def-convolution-of-measures`), that is, the image of the product measure $\mu\otimes\nu$ under the map $(x,y)\mapsto x+y$. Then $\mathcal L(\mu*\nu)(s)=\mathcal L\mu(s)\,\mathcal L\nu(s)$ for all $s\ge0$.
 :::
 
 :::{prf:proof}

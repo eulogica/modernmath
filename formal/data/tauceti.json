@@ -6889,6 +6889,14 @@
    "start": 56,
    "kind": "theorem"
   },
+  "Matrix.exists_ne_zero_int_abs_sum_mul_le": {
+   "file": "TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean",
+   "module": "TauCeti.NumberTheory.GeometryOfNumbers.LinearForms",
+   "line": 50,
+   "end": 71,
+   "start": 47,
+   "kind": "theorem"
+  },
   "Matrix.isAlt_toBilin'_iff": {
    "file": "TauCeti/LinearAlgebra/Matrix/BilinearForm.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.BilinearForm",
@@ -7081,6 +7089,46 @@
    "start": 81,
    "kind": "theorem"
   },
+  "MeasureTheory.IsFundamentalDomain.exists_measure_le_mul_encard": {
+   "file": "TauCeti/MeasureTheory/Group/GeometryOfNumbers.lean",
+   "module": "TauCeti.MeasureTheory.Group.GeometryOfNumbers",
+   "line": 58,
+   "end": 95,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsFundamentalDomain.iUnion_smul_of_transversal": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 108,
+   "end": 131,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsFundamentalDomain.isMulRightInvariant_of_measure_ne_top": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter.FiniteCovolume",
+   "line": 89,
+   "end": 93,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsFundamentalDomain.measure_le_of_subset_iUnion_smul": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 414,
+   "end": 421,
+   "start": 409,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsFundamentalDomain.measure_lt_top_of_compactSpace_quotientGroup": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain/Compact.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain.Compact",
+   "line": 91,
+   "end": 95,
+   "start": 85,
+   "kind": "theorem"
+  },
   "MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero": {
    "file": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
    "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
@@ -7223,6 +7271,14 @@
    "line": 105,
    "end": 144,
    "start": 101,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant": {
+   "file": "TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean",
+   "module": "TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure",
+   "line": 79,
+   "end": 86,
+   "start": 75,
    "kind": "theorem"
   },
   "MeasureTheory.MemLp.ae_convolutionExistsAt": {
@@ -10617,6 +10673,14 @@
    "start": 252,
    "kind": "theorem"
   },
+  "Subgroup.IsLattice": {
+   "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+   "module": "TauCeti.MeasureTheory.Group.Lattice",
+   "line": 86,
+   "end": 95,
+   "start": 78,
+   "kind": "structure"
+  },
   "Subgroup.IsTorsionFreeKleinian": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
@@ -10632,6 +10696,14 @@
    "end": 129,
    "start": 122,
    "kind": "theorem"
+  },
+  "Subgroup.IsUniformLattice": {
+   "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+   "module": "TauCeti.MeasureTheory.Group.Lattice",
+   "line": 100,
+   "end": 103,
+   "start": 97,
+   "kind": "structure"
   },
   "Subgroup.card_cuspOrbit_le_covolume": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
@@ -10727,6 +10799,14 @@
    "line": 71,
    "end": 74,
    "start": 69,
+   "kind": "theorem"
+  },
+  "Subgroup.exists_isFundamentalDomain_op": {
+   "file": "TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean",
+   "module": "TauCeti.MeasureTheory.Group.ProperlyDiscontinuous",
+   "line": 156,
+   "end": 167,
+   "start": 154,
    "kind": "theorem"
   },
   "Subgroup.exists_smul_eq_of_card_stabilizer_ne_one": {
@@ -10905,6 +10985,14 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Subgroup.isLattice_iff_discreteTopology_and_covolume_lt_top": {
+   "file": "TauCeti/MeasureTheory/Group/Lattice.lean",
+   "module": "TauCeti.MeasureTheory.Group.Lattice",
+   "line": 177,
+   "end": 184,
+   "start": 175,
+   "kind": "theorem"
+  },
   "Subgroup.isTorsionFreeKleinian_conjAct_smul_iff": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
@@ -11023,6 +11111,14 @@
    "line": 233,
    "end": 238,
    "start": 230,
+   "kind": "theorem"
+  },
+  "Subgroup.modularCharacter_eq_one_of_compactSpace": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter.FiniteCovolume",
+   "line": 106,
+   "end": 110,
+   "start": 104,
    "kind": "theorem"
   },
   "Subgroup.ncard_orbit_mul_relIndex_normalizer": {
@@ -19599,6 +19695,14 @@
    "line": 129,
    "end": 187,
    "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.MeasureTheory.exists_smul_invariant_ae_eq": {
+   "file": "TauCeti/MeasureTheory/Group/CountableAction.lean",
+   "module": "TauCeti.MeasureTheory.Group.CountableAction",
+   "line": 53,
+   "end": 60,
+   "start": 49,
    "kind": "theorem"
   },
   "TauCeti.MeasureTheory.norm_setAverage_closedBall_restrict_sub_preciseRepresentative_le": {
@@ -28953,6 +29057,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.continuous_modularCharacter": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
+   "line": 122,
+   "end": 132,
+   "start": 120,
+   "kind": "theorem"
+  },
   "TauCeti.convex_stateSpace": {
    "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
@@ -31252,6 +31364,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.integral_inv_eq_integral_modularCharacter_smul": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
+   "line": 283,
+   "end": 287,
+   "start": 280,
+   "kind": "theorem"
+  },
   "TauCeti.integral_laplacian_mul_ballGreenKernel": {
    "file": "TauCeti/Analysis/PDE/GreenFunction/DistributionalLaplacian.lean",
    "module": "TauCeti.Analysis.PDE.GreenFunction.DistributionalLaplacian",
@@ -31282,6 +31402,14 @@
    "line": 312,
    "end": 319,
    "start": 310,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_mul_right_eq_modularCharacter_smul": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
+   "line": 189,
+   "end": 216,
+   "start": 186,
    "kind": "theorem"
   },
   "TauCeti.integral_smul_inv_smul_sub_eq": {
@@ -32932,6 +33060,22 @@
    "start": 172,
    "kind": "theorem"
   },
+  "TauCeti.modularCharacter_eq_one_of_discreteTopology": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
+   "line": 103,
+   "end": 108,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "TauCeti.modularCharacter_eq_one_of_mem_of_isCompact": {
+   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
+   "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
+   "line": 153,
+   "end": 156,
+   "start": 151,
+   "kind": "theorem"
+  },
   "TauCeti.modulusOfSmoothness": {
    "file": "TauCeti/Analysis/Convex/Uniform/Smoothness.lean",
    "module": "TauCeti.Analysis.Convex.Uniform.Smoothness",
@@ -34242,6 +34386,14 @@
    "line": 104,
    "end": 136,
    "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.simultaneous_dirichlet": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/Dirichlet.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.Dirichlet",
+   "line": 223,
+   "end": 238,
+   "start": 221,
    "kind": "theorem"
   },
   "TauCeti.singularCohomologyPointZeroIso": {

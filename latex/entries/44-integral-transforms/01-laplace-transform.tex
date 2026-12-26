@@ -384,9 +384,9 @@ Let $\mu$ be a measure on the Borel sets of $[0,\infty)$. The \emph{Laplace tran
 If $\mu$ is finite, then $\mathcal L\mu(s)\le\mu([0,\infty))<\infty$ for $s\ge0$. If $\mu$ has a density $f\ge0$ for Lebesgue measure, then $\mathcal L\mu(s)=\mathcal Lf(s)$ for all real $s\in D(f)$. The unit mass at the point $a\ge0$ has the transform $e^{-as}$.
 
 \begin{proposition}[Convolution of measures]\label{prop:laplace-measure-convolution}
-\uses{def:laplace-transform-measure}
+\uses{def:laplace-transform-measure, def:convolution-of-measures}
 \origin{\cite[p.~286]{Billingsley1995} (for probability measures)}
-Let $\mu$ and $\nu$ be finite measures on $[0,\infty)$, and let $\mu*\nu$ be the image of the product measure $\mu\otimes\nu$ under the map $(x,y)\mapsto x+y$. Then $\mathcal L(\mu*\nu)(s)=\mathcal L\mu(s)\,\mathcal L\nu(s)$ for all $s\ge0$.
+Let $\mu$ and $\nu$ be finite measures on $[0,\infty)$, and let $\mu*\nu$ be their convolution (Definition~\ref{def:convolution-of-measures}), that is, the image of the product measure $\mu\otimes\nu$ under the map $(x,y)\mapsto x+y$. Then $\mathcal L(\mu*\nu)(s)=\mathcal L\mu(s)\,\mathcal L\nu(s)$ for all $s\ge0$.
 \end{proposition}
 
 \begin{proof}
