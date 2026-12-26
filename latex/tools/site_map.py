@@ -374,25 +374,26 @@ KIND_NAME = {"theorem": "Theorem", "proposition": "Proposition", "corollary": "C
 def reduce_edges(edges):
     """The edges whose ends no other path joins, removed one at a time, so that what
     reaches what is kept even where the edges form cycles."""
-    kept = set(edges)
+    after = {}  # the kept edges: each start with its ends
+    for u, v in edges:
+        after.setdefault(u, set()).add(v)
 
     def reaches(a, b):
         seen, stack = {a}, [a]
         while stack:
-            x = stack.pop()
-            for u, v in kept:
-                if u == x and v not in seen:
+            for v in after.get(stack.pop(), ()):
+                if v not in seen:
                     if v == b:
                         return True
                     seen.add(v)
                     stack.append(v)
         return False
 
-    for e in sorted(edges):
-        kept.discard(e)
-        if not reaches(*e):
-            kept.add(e)
-    return kept
+    for u, v in sorted(edges):
+        after[u].discard(v)
+        if not reaches(u, v):
+            after[u].add(v)
+    return {(u, v) for u, ends in after.items() for v in ends}
 
 
 def myst_slug(stem):
