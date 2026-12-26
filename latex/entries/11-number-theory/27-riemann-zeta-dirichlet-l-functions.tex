@@ -202,12 +202,13 @@ $W(\chi)W(\overline\chi)=\frac{\tau(\chi)\tau(\overline\chi)}{(-1)^\kappa N}=\fr
 $\overline\chi$ have the same $\kappa$.
 \end{proof}
 
-The next theorem uses the gamma function. For $\operatorname{Re}s>0$ it is $\Gamma(s)=\int_0^\infty e^{-t}t^{s-1}\,dt$, and it extends to a
-holomorphic function on $\mathbb{C}\setminus\{0,-1,-2,\dots\}$ without zeros, which has simple poles at the points $0,-1,-2,\dots$. So
-$\frac1\Gamma$ is an entire function whose zeros are these points, and they are simple zeros. Moreover $\Gamma(\frac12)=\sqrt\pi$.
+The next theorem uses the gamma function (Definition~\ref{def:gamma-integral}). For $\operatorname{Re}s>0$ it is $\Gamma(s)=\int_0^\infty e^{-t}t^{s-1}\,dt$. It is
+holomorphic on $\mathbb{C}\setminus\{0,-1,-2,\dots\}$ and has simple poles at the points $0,-1,-2,\dots$ (Theorem~\ref{thm:gamma-poles}). It has no
+zeros, and $\Gamma(\frac12)=\sqrt\pi$ (Theorem~\ref{thm:gamma-reflection}). So $\frac1\Gamma$ is an entire function whose zeros are the points $0,-1,-2,\dots$, and
+they are simple zeros.
 
 \begin{theorem}[Functional equation]\label{thm:l-function-functional-equation}
-\uses{def:dirichlet-l-function, def:dirichlet-conductor, lem:theta-dirichlet-character}
+\uses{def:dirichlet-l-function, def:dirichlet-conductor, def:gamma-integral, lem:theta-dirichlet-character}
 \origin{\cite[Chapters~8 and~9]{Davenport1980}; \cite[Chapter~VII, Theorems~(1.6) and~(2.8)]{Neukirch1999}}
 Let $\chi$ be a primitive Dirichlet character modulo $N$, and let $\kappa$ and $W(\chi)$ be as in
 Lemma~\ref{lem:theta-dirichlet-character}. For $\operatorname{Re}s>1$ let
@@ -227,8 +228,7 @@ Lemma~\ref{lem:theta-dirichlet-character}. For $\operatorname{Re}s>1$ let
 \end{theorem}
 
 \begin{proof}
-\uses{thm:weierstrass-convergence, thm:identity-theorem, thm:removable-singularity-holomorphic, thm:dirichlet-l-function-continuation}
-\source{\cite[Chapter~VII, Proposition~(1.2)]{Neukirch1999} (the properties of the gamma function)}
+\uses{thm:weierstrass-convergence, thm:identity-theorem, thm:removable-singularity-holomorphic, thm:dirichlet-l-function-continuation, thm:gamma-poles, thm:gamma-reflection}
 Let $\sigma=\operatorname{Re}s>1$. For $n\geq1$ we substitute $u=\pi n^2t/N$ in the integral of the gamma function and get
 \[
 \int_0^\infty n^\kappa e^{-\pi n^2t/N}\,t^{\frac{s+\kappa}2-1}\,dt=n^\kappa\Bigl(\frac N{\pi n^2}\Bigr)^{\frac{s+\kappa}2}\Gamma\Bigl(\frac{s+\kappa}2\Bigr)
@@ -287,7 +287,7 @@ $L(s,\chi)=L(s,\chi^*)\prod_{p\mid N}(1-\chi^*(p)p^{-s})$ gives the extension of
 $\chi$ is principal.
 
 \begin{corollary}[Functional equation of the Riemann zeta function]\label{cor:zeta-functional-equation}
-\uses{thm:l-function-functional-equation}
+\uses{thm:l-function-functional-equation, def:gamma-integral}
 \origin{\cite[Chapter~VII, Corollary~(1.7)]{Neukirch1999}}
 The function $\pi^{-s/2}\,\Gamma(\frac s2)\,\zeta(s)$ does not change if $s$ is replaced by $1-s$. For all $s\in\mathbb{C}\setminus\{1\}$ that are not
 one of the integers $0,-1,-2,\dots$ we have
@@ -298,8 +298,7 @@ Moreover $\zeta(0)=-\frac12$.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:dirichlet-l-function-continuation}
-\source{\cite[Chapter~VII, Proposition~(1.2)]{Neukirch1999} (the two formulas for the gamma function)}
+\uses{thm:dirichlet-l-function-continuation, thm:gamma-functional-equation, thm:gamma-poles, thm:gamma-reflection, thm:legendre-duplication}
 The first claim is Theorem~\ref{thm:l-function-functional-equation}(3) for $N=1$. For the second one, let $s$ first also be different from the
 integers. We use the formulas
 \[
@@ -307,8 +306,8 @@ integers. We use the formulas
 \qquad\text{and}\qquad
 \Gamma\Bigl(\frac s2\Bigr)\Gamma\Bigl(\frac{1+s}2\Bigr)=2^{1-s}\sqrt\pi\,\Gamma(s)
 \]
-of the gamma function. The first one is the reflection formula $\Gamma(z)\Gamma(1-z)=\frac\pi{\sin(\pi z)}$ for $z=\frac{1+s}2$, and the second
-one is the duplication formula. Their quotient is
+of the gamma function. The first one is the reflection formula $\Gamma(z)\Gamma(1-z)=\frac\pi{\sin(\pi z)}$ for $z=\frac{1+s}2$ (Theorem~\ref{thm:gamma-reflection}), and the second
+one is the duplication formula (Theorem~\ref{thm:legendre-duplication}). Their quotient is
 $\Gamma(\frac s2)\,\Gamma(\frac{1-s}2)^{-1}=2^{1-s}\pi^{-1/2}\cos(\frac{\pi s}2)\,\Gamma(s)$. So the functional equation gives
 \[
 \zeta(1-s)=\pi^{\frac{1-s}2-\frac s2}\,\frac{\Gamma(\frac s2)}{\Gamma(\frac{1-s}2)}\,\zeta(s)
@@ -334,7 +333,7 @@ The zeros outside the strip $0\leq\operatorname{Re}s\leq1$ are as follows.
 \end{corollary}
 
 \begin{proof}
-\uses{prop:dirichlet-l-function-half-plane}
+\uses{prop:dirichlet-l-function-half-plane, thm:gamma-poles, thm:gamma-reflection}
 Let $\chi$ be primitive and $N\geq1$. By Proposition~\ref{prop:dirichlet-l-function-half-plane}(2) there are no zeros with
 $\operatorname{Re}s>1$. Let $\operatorname{Re}s<0$. Then $\operatorname{Re}(1-s)>1$, so $L(1-s,\overline\chi)\neq0$. The gamma function is
 holomorphic and not $0$ at $\frac{(1-s)+\kappa}2$, so $\Lambda(1-s,\overline\chi)\neq0$. By the functional equation the function $\Lambda(s,\chi)$ is

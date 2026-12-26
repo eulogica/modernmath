@@ -112,7 +112,7 @@ Let $E$ be a Euclidean affine space with the space of vectors $V$.
 
 :::
 
-So two points are affinely independent if and only if they are distinct, and three points if and only if they are not collinear. Two points outside a hyperplane $H$ lie on
+So two points are affinely independent if and only if they are distinct, and three points if and only if they are not collinear. In a vector space the notion is that of {prf:ref}`def-affine-independent`. Two points outside a hyperplane $H$ lie on
 the same side of $H$ if and only if the segment between them does not meet $H$, because
 $t\mapsto\langle P+t(P'-P)-Q,u\rangle$ is an affine function of $t$. In particular the sides do not depend on the choice of $Q$ and $u$.
 

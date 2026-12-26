@@ -203,9 +203,10 @@ $W(\chi)W(\overline\chi)=\frac{\tau(\chi)\tau(\overline\chi)}{(-1)^\kappa N}=\fr
 $\overline\chi$ have the same $\kappa$.
 :::
 
-The next theorem uses the gamma function. For $\operatorname{Re}s>0$ it is $\Gamma(s)=\int_0^\infty e^{-t}t^{s-1}\,dt$, and it extends to a
-holomorphic function on $\mathbb{C}\setminus\{0,-1,-2,\dots\}$ without zeros, which has simple poles at the points $0,-1,-2,\dots$. So
-$\frac1\Gamma$ is an entire function whose zeros are these points, and they are simple zeros. Moreover $\Gamma(\frac12)=\sqrt\pi$.
+The next theorem uses the gamma function ({prf:ref}`def-gamma-integral`). For $\operatorname{Re}s>0$ it is $\Gamma(s)=\int_0^\infty e^{-t}t^{s-1}\,dt$. It is
+holomorphic on $\mathbb{C}\setminus\{0,-1,-2,\dots\}$ and has simple poles at the points $0,-1,-2,\dots$ ({prf:ref}`thm-gamma-poles`). It has no
+zeros, and $\Gamma(\frac12)=\sqrt\pi$ ({prf:ref}`thm-gamma-reflection`). So $\frac1\Gamma$ is an entire function whose zeros are the points $0,-1,-2,\dots$, and
+they are simple zeros.
 
 :::{prf:theorem} Functional equation
 :label: thm-l-function-functional-equation
@@ -305,8 +306,8 @@ $$
 \qquad\text{and}\qquad
 \Gamma\Bigl(\frac s2\Bigr)\Gamma\Bigl(\frac{1+s}2\Bigr)=2^{1-s}\sqrt\pi\,\Gamma(s)
 $$
-of the gamma function. The first one is the reflection formula $\Gamma(z)\Gamma(1-z)=\frac\pi{\sin(\pi z)}$ for $z=\frac{1+s}2$, and the second
-one is the duplication formula. Their quotient is
+of the gamma function. The first one is the reflection formula $\Gamma(z)\Gamma(1-z)=\frac\pi{\sin(\pi z)}$ for $z=\frac{1+s}2$ ({prf:ref}`thm-gamma-reflection`), and the second
+one is the duplication formula ({prf:ref}`thm-legendre-duplication`). Their quotient is
 $\Gamma(\frac s2)\,\Gamma(\frac{1-s}2)^{-1}=2^{1-s}\pi^{-1/2}\cos(\frac{\pi s}2)\,\Gamma(s)$. So the functional equation gives
 $$
 \zeta(1-s)=\pi^{\frac{1-s}2-\frac s2}\,\frac{\Gamma(\frac s2)}{\Gamma(\frac{1-s}2)}\,\zeta(s)
