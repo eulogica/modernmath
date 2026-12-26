@@ -23,7 +23,7 @@ $A^{-1}=\{a^{-1}:a\in A\}$. We denote by $C_c(G)$ the space of the continuous fu
 
 \begin{definition}[Haar measure]\label{def:haar-measure}
 \uses{def:locally-compact-group, def:regular-measure, def:borel-sets}
-\source{\cite[Section~9.2, p.~285]{Cohn2013}; \cite[\S58, p.~250]{Halmos1950}}
+\source{\cite[Section~9.2, p.~285]{Cohn2013}}
 Let $G$ be a locally compact group. A Borel measure $\mu$ on $G$ is \emph{left invariant} if $\mu(xA)=\mu(A)$ for every $x\in G$ and every
 Borel set $A\subseteq G$, and \emph{right invariant} if $\mu(Ax)=\mu(A)$ for all $x$ and $A$. A \emph{left Haar measure} on $G$ is a
 regular Borel measure on $G$ that is left invariant and not zero, and a \emph{right Haar measure} on $G$ is a regular Borel measure on $G$
@@ -38,7 +38,7 @@ every function $f$ that is integrable, or measurable with values in $[0,\infty]$
 \begin{theorem}[Existence of Haar measure]\label{thm:existence-of-haar-measure}
 \uses{def:haar-measure, def:interior-closure}
 \origin{\cite{Haar1933} (groups with a countable base)}
-\source{\cite[Theorem~9.2.2]{Cohn2013}; \cite[\S58, Theorem~B]{Halmos1950}}
+\source{\cite[Theorem~9.2.2]{Cohn2013}}
 Let $G$ be a locally compact group, and let $K_0\subseteq G$ be a compact set with nonempty interior. There are a left Haar measure and a
 right Haar measure on $G$. There is a left Haar measure $\mu$ on $G$ with $\mu(K_0)=1$.
 \end{theorem}
@@ -136,7 +136,7 @@ $|f(y^{-1}x)-f(y^{-1}x_0)|<\varepsilon$ for every $y\in G$. So the two integrals
 
 \begin{theorem}[Uniqueness of Haar measure]\label{thm:uniqueness-of-haar-measure}
 \uses{def:haar-measure, def:integrable-function, def:countability-axioms}
-\source{\cite[Theorem~9.2.6 and Corollary~9.3.2]{Cohn2013}; \cite[\S60, Theorem~C]{Halmos1950}; see also \cite{Kakutani1948Haar}}
+\source{\cite[Theorem~9.2.6 and Corollary~9.3.2]{Cohn2013}; see also \cite{Kakutani1948Haar}}
 Let $G$ be a locally compact group, and let $\mu$ be a left Haar measure on $G$.
 \begin{enumerate}
 \item Let $\nu$ be a left invariant Borel measure on $G$ that is finite on the compact sets. There is a number $c\geq0$ such that
@@ -242,7 +242,7 @@ homomorphism $x\mapsto\delta(n\mapsto xnx^{-1})$ from $G$ to the group of the po
 \begin{theorem}[Haar measure is completion regular]\label{thm:haar-measure-completion-regular}
 \uses{def:haar-measure, def:gdelta, def:function-support}
 \origin{\cite[\S4, Satz~7]{KakutaniKodaira1944} (in terms of Baire sets, for $\sigma$-compact groups)}
-\source{\cite[\S64, Theorems~H and~I]{Halmos1950}; \cite[(19.30)]{HewittRoss1979}}
+\source{\cite[443M]{Fremlin2003Vol4}}
 Let $G$ be a locally compact group, and let $\mu$ be a left Haar measure on $G$.
 \begin{enumerate}
 \item Let $K\subseteq G$ be a compact set such that $\mu(K\cap U)>0$ for every open set $U$ with $K\cap U\neq\varnothing$. Then $K$ is a
@@ -295,22 +295,22 @@ set, the set $A=\{x\}$ has measure $1$, but it does not contain a nonempty set o
 
 The history of the existence and the uniqueness of Haar measure, from the invariant integrals on particular groups to the papers of Haar,
 von Neumann, Weil, and Cartan of the years 1933 to 1940, is told on Page~\ref{sec:locally-compact-groups}. Haar treated groups with a
-countable base \cite{Haar1933}, and Weil \cite{Weil1940} removed this assumption. Hewitt and Ross remark that Kakutani had also pointed
-out that Haar's construction works for all locally compact groups \cite[Notes to Section~15]{HewittRoss1979}.
+countable base \cite{Haar1933}, and Weil \cite{Weil1940} removed this assumption.
 
-The proof of the existence in the text is the one in the books of Halmos and Cohn: the covering numbers of Haar are used to define a
-content on the compact sets, and the content defines the measure \cite[\S58]{Halmos1950}, \cite[Section~9.2]{Cohn2013}. For the uniqueness
-Kakutani gave in 1948 a short proof for measures with the regularity properties of a Haar measure, and he noted that the uniqueness fails
-without them \cite{Kakutani1948Haar}. The proof in the text compares a left invariant measure with a right Haar measure. It gives at the
-same time the formula for the integrals of the continuous functions with compact support for left invariant measures that are not regular.
+The proof of the existence in the text is the one in the book of Cohn, who calls it a modification of the one that Halmos obtained from
+the proof of Weil: the covering numbers of Haar are used to define a content on the compact sets, and the content defines the measure
+\cite[Section~9.2 and p.~306]{Cohn2013}. For the uniqueness Kakutani gave in 1948 a short proof for measures with the regularity
+properties of a Haar measure, and he noted that the uniqueness fails without them \cite{Kakutani1948Haar}. The proof in the text compares
+a left invariant measure with a right Haar measure. It gives at the same time the formula for the integrals of the continuous functions
+with compact support for left invariant measures that are not regular.
 
 Theorem~\ref{thm:haar-measure-completion-regular} goes back to Kakutani and Kodaira. A Haar measure can be defined on all Borel sets, or
 only on the Baire sets, which are the sets given by continuous functions. In 1944 they proved for $\sigma$-compact groups that the two
 definitions lead to the same measure after completion, because every open set is measurable for the completion of the measure on the Baire
-sets \cite[\S4, Satz~7]{KakutaniKodaira1944}. Halmos \cite[\S64, Theorems~H and~I]{Halmos1950} and Hewitt and Ross
-\cite[(19.30)]{HewittRoss1979} give the theorem in the form that a Borel set lies between two Baire sets whose difference is a null set.
-All these proofs use a compact normal subgroup such that the quotient has a countable base. The proof in the text is the one of the
-formalisation in Mathlib, which works directly with the compact set.
+sets \cite[\S4, Satz~7]{KakutaniKodaira1944}. Their proof uses compact normal subgroups such that the quotient has a countable base.
+Fremlin proves the theorem for every topological group with a Haar measure, and credits it in this form to the book of Halmos of 1950
+\cite[443M]{Fremlin2003Vol4}. The proof in the text is the one of the formalisation in Mathlib. Like the one of Fremlin, it works directly
+with the compact set.
 
 % formalisation-note
 

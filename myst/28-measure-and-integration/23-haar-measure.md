@@ -288,22 +288,22 @@ set, the set $A=\{x\}$ has measure $1$, but it does not contain a nonempty set o
 
 The history of the existence and the uniqueness of Haar measure, from the invariant integrals on particular groups to the papers of Haar,
 von Neumann, Weil, and Cartan of the years 1933 to 1940, is told on [](#sec-locally-compact-groups). Haar treated groups with a
-countable base {cite:p}`Haar1933`, and Weil {cite:p}`Weil1940` removed this assumption. Hewitt and Ross remark that Kakutani had also pointed
-out that Haar's construction works for all locally compact groups (Notes to Section 15 of {cite}`HewittRoss1979`).
+countable base {cite:p}`Haar1933`, and Weil {cite:p}`Weil1940` removed this assumption.
 
-The proof of the existence in the text is the one in the books of Halmos and Cohn: the covering numbers of Haar are used to define a
-content on the compact sets, and the content defines the measure (§58 of {cite}`Halmos1950`, Section 9.2 of {cite}`Cohn2013`). For the uniqueness
-Kakutani gave in 1948 a short proof for measures with the regularity properties of a Haar measure, and he noted that the uniqueness fails
-without them {cite:p}`Kakutani1948Haar`. The proof in the text compares a left invariant measure with a right Haar measure. It gives at the
-same time the formula for the integrals of the continuous functions with compact support for left invariant measures that are not regular.
+The proof of the existence in the text is the one in the book of Cohn, who calls it a modification of the one that Halmos obtained from
+the proof of Weil: the covering numbers of Haar are used to define a content on the compact sets, and the content defines the measure
+(Section 9.2 and p. 306 of {cite}`Cohn2013`). For the uniqueness Kakutani gave in 1948 a short proof for measures with the regularity
+properties of a Haar measure, and he noted that the uniqueness fails without them {cite:p}`Kakutani1948Haar`. The proof in the text
+compares a left invariant measure with a right Haar measure. It gives at the same time the formula for the integrals of the continuous
+functions with compact support for left invariant measures that are not regular.
 
-{prf:ref}`thm-haar-measure-completion-regular` goes back to Kakutani and Kodaira. A Haar measure can be defined on all Borel sets, or
-only on the Baire sets, which are the sets given by continuous functions. In 1944 they proved for $\sigma$-compact groups that the two
+{prf:ref}`thm-haar-measure-completion-regular` goes back to Kakutani and Kodaira. A Haar measure can be defined on all Borel sets, or only
+on the Baire sets, which are the sets given by continuous functions. In 1944 they proved for $\sigma$-compact groups that the two
 definitions lead to the same measure after completion, because every open set is measurable for the completion of the measure on the Baire
-sets (§4, Satz 7 of {cite}`KakutaniKodaira1944`). Halmos (§64, Theorems H and I of {cite}`Halmos1950`) and Hewitt and Ross
-((19.30) of {cite}`HewittRoss1979`) give the theorem in the form that a Borel set lies between two Baire sets whose difference is a null set.
-All these proofs use a compact normal subgroup such that the quotient has a countable base. The proof in the text is the one of the
-formalisation in Mathlib, which works directly with the compact set.
+sets (§4, Satz 7 of {cite}`KakutaniKodaira1944`). Their proof uses compact normal subgroups such that the quotient has a countable base.
+Fremlin proves the theorem for every topological group with a Haar measure, and credits it in this form to the book of Halmos of 1950
+(443M of {cite}`Fremlin2003Vol4`). The proof in the text is the one of the formalisation in Mathlib. Like the one of Fremlin, it works
+directly with the compact set.
 
 % formalisation-note
 

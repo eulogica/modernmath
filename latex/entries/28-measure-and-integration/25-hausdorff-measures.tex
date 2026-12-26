@@ -21,13 +21,14 @@ $(\operatorname{diam}A)^0=1$.
 \subsection{Metric outer measures}\label{sec:hau-metric-outer-measures}
 
 \begin{definition}[Metric outer measure]\label{def:metric-outer-measure}
-\uses{def:outer-measure, def:metric-space}
+\uses{def:outer-measure, def:metric-space, def:positively-separated}
 \source{\cite[264Yc]{Fremlin2003}; \cite[p.~158]{Hausdorff1918} (Carathéodory's axiom~IV)}
 Let $X$ be a metric space. An outer measure $\mu^*$ on $X$ is a \emph{metric outer measure} if
 \[
 \mu^*(A\cup B)=\mu^*(A)+\mu^*(B)
 \]
-for all nonempty sets $A,B\subseteq X$ with distance $d(A,B)>0$.
+for all nonempty sets $A,B\subseteq X$ that are positively separated (Definition~\ref{def:positively-separated}), which means that
+their distance $d(A,B)$ is positive.
 \end{definition}
 
 \begin{theorem}[Carathéodory's criterion for Borel sets]\label{thm:caratheodory-criterion}
@@ -67,7 +68,7 @@ and the last sum tends to $0$.
 \subsection{Hausdorff measures}\label{sec:hau-hausdorff-measures}
 
 \begin{definition}[Hausdorff measure]\label{def:hausdorff-measure}
-\uses{def:metric-space, def:outer-measure}
+\uses{def:metric-space, def:outer-measure, def:borel-sets, def:bounded-set}
 \origin{\cite[pp.~159 and~166]{Hausdorff1918} (in Euclidean spaces)}
 \source{\cite[264K and~264Yo]{Fremlin2003}}
 Let $X$ be a metric space, and let $h\colon[0,\infty)\to[0,\infty)$ be a nondecreasing function. For $\delta>0$ and $A\subseteq X$ let
@@ -131,7 +132,7 @@ that meet $A$. The countable set of all the chosen points is dense in $A$.
 \end{proof}
 
 \begin{theorem}[Hausdorff measures of Hölder images]\label{thm:hausdorff-measure-holder-images}
-\uses{def:hausdorff-measure, def:lipschitz-map}
+\uses{def:hausdorff-measure, def:lipschitz-map, def:holder-map, def:isometric-map, def:normed-space}
 \source{\cite[264G and~264Yj]{Fremlin2003} (Lipschitz maps)}
 Let $X$ and $Y$ be metric spaces, let $A\subseteq X$, and let $f\colon A\to Y$ be a map. Let $C\geq0$ and $r>0$ be real numbers with
 \[
@@ -230,7 +231,7 @@ for $s>\dim_H(A)$. For $s=\dim_H(A)$ the measure can be $0$, or $\infty$, or a n
 Proposition~\ref{prop:hausdorff-measures}(3) the dimension of $A$ depends only on the metric space $A$.
 
 \begin{proposition}[Rules for the Hausdorff dimension]\label{prop:hausdorff-dimension}
-\uses{def:hausdorff-dimension, def:lipschitz-map, def:hausdorff-measure, def:normed-space}
+\uses{def:hausdorff-dimension, def:lipschitz-map, def:holder-map, def:hausdorff-measure, def:normed-space}
 Let $X$ and $Y$ be metric spaces.
 \begin{enumerate}
 \item If $0<\mathcal{H}^s(A)<\infty$ for a set $A\subseteq X$, then $\dim_H(A)=s$.

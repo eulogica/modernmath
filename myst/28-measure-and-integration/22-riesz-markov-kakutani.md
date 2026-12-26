@@ -243,10 +243,10 @@ to the bounded limits of increasing sequences of continuous functions (pp. 9–1
 on normal spaces in 1938 {cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941 {cite:p}`Kakutani1941M`. More on
 the history of the theorem is on [](#sec-duality).
 
-The text follows Cohn (Sections 7.2 and 9.2 of {cite}`Cohn2013`). There the measure in the representation theorem is defined by its values at
-the open sets, and the construction from a content is a part of the proof of the existence of Haar measure; here, as in Mathlib, both are
-cases of {prf:ref}`thm-measure-from-content`. Rudin proves the representation theorem in a similar way, together with the regularity of
-the measure (Theorem 2.14 of {cite}`Rudin1987`), and Kallenberg proves it for spaces with a countable base (Theorem 2.25 of {cite}`Kallenberg2021`).
+The text follows Cohn (Sections 7.2 and 9.2 of {cite}`Cohn2013`). There the measure in the representation theorem is defined by its values
+at the open sets, and the construction from a content is a part of the proof of the existence of Haar measure; here, as in Mathlib, both
+are cases of {prf:ref}`thm-measure-from-content`. Kallenberg proves the representation theorem for spaces with a countable base (Theorem
+2.25 of {cite}`Kallenberg2021`).
 
 % formalisation-note
 

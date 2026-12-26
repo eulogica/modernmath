@@ -279,9 +279,9 @@ that it can be obtained in other ways, and that it contains many results on volu
 (p. 168 of {cite}`Dirichlet1839`). The proof in the text uses an exponential function in place of Dirichlet's factor.
 
 The rule for linear images is proved in most books on the subject by a decomposition into simple maps. Cohn and Billingsley compute the
-image of a set under each of these maps (Proposition 6.1.3 of {cite}`Cohn2013`, Theorem 12.2 of {cite}`Billingsley1995`). The text needs only the
-uniqueness of Lebesgue measure and the fact that the factor is multiplicative, and Rudin argues in a similar way
-(Theorem 2.20 of {cite}`Rudin1987`). Fremlin computes the volume of the Euclidean ball by induction on the dimension (252Q of {cite}`Fremlin2003`).
+image of a set under each of these maps (Proposition 6.1.3 of {cite}`Cohn2013`, Theorem 12.2 of {cite}`Billingsley1995`). The text needs
+only the uniqueness of Lebesgue measure and the fact that the factor is multiplicative. Fremlin computes the volume of the Euclidean ball
+by induction on the dimension (252Q of {cite}`Fremlin2003`).
 
 % formalisation-note
 

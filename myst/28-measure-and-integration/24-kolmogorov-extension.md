@@ -232,8 +232,8 @@ The proof uses the compactness of the closed bounded sets in $\mathbb{R}^n$. In 
 that the theorem does not hold for arbitrary measurable spaces, unless the coordinates are independent. They report that Doob, and Sparre
 Andersen himself, had published incomplete proofs of the general statement (pp. 3–7 of {cite}`SparreAndersenJessen1948`). Their spaces are the
 complements of the members of a partition of the circle into countably many sets that are congruent by rotation.
-{prf:ref}`ex-projective-family-without-limit` uses such a partition too, with a decreasing sequence of sets, as in the exercises of
-Halmos (§49, Exercise C of {cite}`Halmos1950`) and Cohn (Exercise 10.6.5 of {cite}`Cohn2013`). Marczewski separated the argument from topology with
+{prf:ref}`ex-projective-family-without-limit` uses such a partition too, with a decreasing sequence of sets, as in an exercise of
+Cohn (Exercise 10.6.5 of {cite}`Cohn2013`). Marczewski separated the argument from topology with
 the notion of a compact system {cite:p}`Marczewski1953`, which is on [](#sec-contents-on-rings-of-sets).
 
 The text proves the theorem with such a system. Cohn deduces it from the Riesz–Markov–Kakutani theorem (Theorem 10.6.2 of {cite}`Cohn2013`),

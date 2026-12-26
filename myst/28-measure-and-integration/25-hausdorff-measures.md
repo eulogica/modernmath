@@ -31,7 +31,8 @@ $$
 \mu^*(A\cup B)=\mu^*(A)+\mu^*(B)
 $$
 
-for all nonempty sets $A,B\subseteq X$ with distance $d(A,B)>0$.
+for all nonempty sets $A,B\subseteq X$ that are positively separated ({prf:ref}`def-positively-separated`), which means that
+their distance $d(A,B)$ is positive.
 :::
 
 :::{prf:theorem} Carathéodory's criterion for Borel sets

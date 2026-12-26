@@ -175,7 +175,7 @@ spaces, where the Stieltjes integral becomes an integral against a countably add
 function {cite:p}`Radon1913`. Markoff studied positive functionals on normal spaces in 1938
 {cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941
 {cite:p}`Kakutani1941M`. It is therefore also called the Riesz–Markov–Kakutani theorem. The proof in
-the text is the one in the book of Rudin (Theorem 6.19 of {cite}`Rudin1987`); Cohn writes a functional as a combination of
+the text is the one in the book of Conway (Appendix C of {cite}`Conway1990`); Cohn writes a functional as a combination of
 positive ones instead (Section 7.3 of {cite}`Cohn2013`).
 
 Banach introduced the adjoint of an operator between arbitrary Banach spaces in 1929

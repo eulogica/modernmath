@@ -215,7 +215,8 @@ $\mu(U)>0$ for every nonempty open set $U\subseteq X$.
 Lebesgue measure on $\mathbb{R}^n$ is strictly positive, because every nonempty open set contains a box of positive measure.
 
 \begin{proposition}[Properties of strictly positive measures]\label{prop:strictly-positive-measures}
-\uses{def:strictly-positive-measure, def:almost-everywhere, def:locally-finite-measure, def:nowhere-dense, def:dense}
+\uses{def:strictly-positive-measure, def:almost-everywhere, def:locally-finite-measure, def:nowhere-dense, def:dense,
+  def:hausdorff-space}
 Let $X$ be a topological space, and let $\mu$ be a strictly positive measure on a $\sigma$-algebra $\mathcal{A}$ on $X$ that contains the
 open sets.
 \begin{enumerate}
@@ -268,8 +269,7 @@ $A_0$ is the support of $\mu$.
 \begin{theorem}[Lusin's theorem]\label{thm:lusin}
 \uses{def:regular-measure, def:countability-axioms, def:continuous-map, def:function-support, def:locally-compact-space}
 \origin{\cite[\S3, p.~601]{Vitali1905b} and \cite[pp.~1688--1689]{Lusin1912} (Lebesgue measure on an interval)}
-\source{\cite[Theorem~7.4.4]{Cohn2013} and \cite[Theorem~2.24]{Rudin1987} (locally compact spaces);
-  \cite[Chapter~III, Theorem~(7.1)]{Saks1937} (Euclidean spaces)}
+\source{\cite[Theorem~7.4.4]{Cohn2013} (locally compact spaces); \cite[Chapter~III, Theorem~(7.1)]{Saks1937} (Euclidean spaces)}
 Let $X$ be a Hausdorff space, let $\mu$ be a regular measure on a $\sigma$-algebra $\mathcal{A}$ on $X$ that contains the open sets, and
 let $A\in\mathcal{A}$ with $\mu(A)<\infty$ and $\varepsilon>0$.
 \begin{enumerate}
@@ -303,7 +303,7 @@ continuous at any point of $[0,1]$, but its restriction to a closed set of irrat
 
 \begin{theorem}[Vitali--Carathéodory theorem]\label{thm:vitali-caratheodory}
 \uses{def:regular-measure, def:integrable-function, def:semicontinuous}
-\source{\cite[Theorem~2.25]{Rudin1987} (locally compact spaces); \cite[Chapter~III, Theorem~(7.6)]{Saks1937} (Euclidean spaces);
+\source{\cite[412W]{Fremlin2003Vol4} (nonnegative functions); \cite[Chapter~III, Theorem~(7.6)]{Saks1937} (Euclidean spaces);
   \cite[Lemma~6.3.12]{Cohn2013} (Lebesgue measure on an interval)}
 Let $X$ be a topological space, let $\mu$ be a weakly regular measure on a $\sigma$-algebra on $X$ that contains the open sets, let
 $f\colon X\to\mathbb{R}$ be integrable, and let $\varepsilon>0$. Then there are an integrable lower semicontinuous function
@@ -407,9 +407,10 @@ Saks added the statement on the integrals in his own book \cite[Chapter~III, \S7
 inequalities for $\sigma$-finite measures, which is used in the theory of differentiation, is the one of Mathlib.
 
 The text follows Cohn \cite[Sections~7.2, 7.4, 7.5, and~8.1]{Cohn2013} for regular measures, Billingsley \cite[Section~1]{Billingsley1999}
-for tight measures and for the measures that are determined by continuous functions, and Rudin \cite[Theorem~2.25]{Rudin1987} for the
-Vitali--Carathéodory theorem. Regularity is also proved by Billingsley for Euclidean spaces \cite[Theorem~12.3]{Billingsley1995} and by
-Kallenberg for metric spaces \cite[Lemma~1.36]{Kallenberg2021}.
+for tight measures and for the measures that are determined by continuous functions. The proof of the Vitali--Carathéodory theorem writes
+a nonnegative function as a sum of multiples of indicator functions, as the formalisation in Mathlib does. Fremlin approximates such a
+function by its level sets, and he assumes only outer regularity \cite[412W]{Fremlin2003Vol4}. Regularity is also proved by Billingsley
+for Euclidean spaces \cite[Theorem~12.3]{Billingsley1995} and by Kallenberg for metric spaces \cite[Lemma~1.36]{Kallenberg2021}.
 
 % formalisation-note
 

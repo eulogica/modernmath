@@ -393,10 +393,12 @@ sum of a function of Baire class at most two and of a function that is zero outs
 Saks added the statement on the integrals in his own book (Chapter III, §7, pp. 75–76 of {cite}`Saks1937`). The version with strict
 inequalities for $\sigma$-finite measures, which is used in the theory of differentiation, is the one of Mathlib.
 
-The text follows Cohn (Sections 7.2, 7.4, 7.5, and 8.1 of {cite}`Cohn2013`) for regular measures, Billingsley (Section 1 of {cite}`Billingsley1999`)
-for tight measures and for the measures that are determined by continuous functions, and Rudin (Theorem 2.25 of {cite}`Rudin1987`) for the
-Vitali–Carathéodory theorem. Regularity is also proved by Billingsley for Euclidean spaces (Theorem 12.3 of {cite}`Billingsley1995`) and by
-Kallenberg for metric spaces (Lemma 1.36 of {cite}`Kallenberg2021`).
+The text follows Cohn (Sections 7.2, 7.4, 7.5, and 8.1 of {cite}`Cohn2013`) for regular measures, Billingsley (Section 1 of
+{cite}`Billingsley1999`) for tight measures and for the measures that are determined by continuous functions. The proof of the
+Vitali–Carathéodory theorem writes a nonnegative function as a sum of multiples of indicator functions, as the formalisation in Mathlib
+does. Fremlin approximates such a function by its level sets, and he assumes only outer regularity (412W of {cite}`Fremlin2003Vol4`).
+Regularity is also proved by Billingsley for Euclidean spaces (Theorem 12.3 of {cite}`Billingsley1995`) and by Kallenberg for metric
+spaces (Lemma 1.36 of {cite}`Kallenberg2021`).
 
 % formalisation-note
 

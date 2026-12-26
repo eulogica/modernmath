@@ -131,7 +131,7 @@ every $i\in J$. It belongs to $p_{J_n}^{-1}(C_n)$ for every $n$.
 \end{proof}
 
 \begin{theorem}[Kolmogorov's extension theorem]\label{thm:kolmogorov-extension}
-\uses{def:projective-family-measures, def:borel-sets, def:countability-axioms, def:regular-measure, def:polish-space, def:hausdorff-space}
+\uses{def:projective-family-measures, def:probability-space, def:borel-sets, def:countability-axioms, def:regular-measure, def:polish-space, def:hausdorff-space}
 \origin{\cite[Section~III.4]{Kolmogorov1950} (for real coordinates)}
 \source{\cite[Theorem~10.6.2]{Cohn2013}; \cite[Theorem~8.23]{Kallenberg2021} (item (2))}
 Let $(X_i)_{i\in I}$ be a family of topological spaces, each with the $\sigma$-algebra of its Borel sets, and let $(\mu_J)$ be a
@@ -191,7 +191,7 @@ the Borel sets of $\prod_nX_n$. So the claim is Theorem~\ref{thm:kolmogorov-exte
 \begin{example}[A projective family without a projective limit]\label{ex:projective-family-without-limit}
 \uses{def:projective-family-measures, thm:lebesgue-measure, thm:kolmogorov-extension, def:restriction-of-measure}
 \origin{\cite[no.~4, pp.~5--6]{SparreAndersenJessen1948}}
-\source{\cite[\S49, Exercise~C]{Halmos1950}; \cite[Exercise~10.6.5]{Cohn2013}}
+\source{\cite[Exercise~10.6.5]{Cohn2013}}
 The assumption on the spaces in Theorem~\ref{thm:kolmogorov-extension} cannot be omitted. Let $\lambda$ be Lebesgue measure on $[0,1)$. We
 first construct sets $S_1\supseteq S_2\supseteq\cdots$ in $[0,1)$ with $\bigcap_nS_n=\varnothing$ and with outer measure
 $\lambda^*(S_n)=1$ for every $n$. Let $q_1,q_2,\dots$ be an enumeration without repetitions of the rational numbers in $[0,1)$. Choose one
@@ -229,8 +229,8 @@ The proof uses the compactness of the closed bounded sets in $\mathbb{R}^n$. In 
 that the theorem does not hold for arbitrary measurable spaces, unless the coordinates are independent. They report that Doob, and Sparre
 Andersen himself, had published incomplete proofs of the general statement \cite[pp.~3--7]{SparreAndersenJessen1948}. Their spaces are the
 complements of the members of a partition of the circle into countably many sets that are congruent by rotation.
-Example~\ref{ex:projective-family-without-limit} uses such a partition too, with a decreasing sequence of sets, as in the exercises of
-Halmos \cite[\S49, Exercise~C]{Halmos1950} and Cohn \cite[Exercise~10.6.5]{Cohn2013}. Marczewski separated the argument from topology with
+Example~\ref{ex:projective-family-without-limit} uses such a partition too, with a decreasing sequence of sets, as in an exercise of
+Cohn \cite[Exercise~10.6.5]{Cohn2013}. Marczewski separated the argument from topology with
 the notion of a compact system \cite{Marczewski1953}, which is on Page~\ref{sec:contents-on-rings-of-sets}.
 
 The text proves the theorem with such a system. Cohn deduces it from the Riesz--Markov--Kakutani theorem \cite[Theorem~10.6.2]{Cohn2013},
