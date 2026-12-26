@@ -330,8 +330,8 @@ The last claim is {prf:ref}`prop-hausdorff-dimension`(1).
 
 % history
 
-In 1914 Carathéodory {cite:p}`Caratheodory1914` defined the linear measure of a set in $\mathbb{R}^q$ by coverings with small sets, and, as
-Hausdorff reports, $p$-dimensional measures for integers $p\leq q$ (p. 157 of {cite}`Hausdorff1918`). He based the theory on axioms for outer
+In 1914 Carathéodory defined the linear measure of a set in $\mathbb{R}^q$ by coverings with small sets (no. 23 of {cite}`Caratheodory1914`), and,
+in the same way, $p$-dimensional measures for integers $p\leq q$ (no. 31, p. 426 of {cite}`Caratheodory1914`). He based the theory on axioms for outer
 measures. The fourth of them is the additivity for two sets with a positive distance, and it has the consequence that all Borel sets are
 measurable (p. 158 of {cite}`Hausdorff1918`).
 

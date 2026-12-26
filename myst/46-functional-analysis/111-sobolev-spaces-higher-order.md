@@ -172,7 +172,7 @@ isomorphism of the Banach space $W^{k,p}(V)$ onto $W^{k,p}(U)$, and the derivati
 :::
 
 :::{prf:proof}
-By the change of variables formula for integrals $\int_{\Phi^{-1}(A)}|f\circ\Phi|\,dx=\int_A|f|\,|\det D\Phi^{-1}|\,dy$ for every measurable set $A\subseteq V$ and every measurable function $f$ on $V$. The determinant is bounded, so there is a constant $c$ with $\|f\circ\Phi\|_{L^p(\Phi^{-1}(A))}\le c\,\|f\|_{L^p(A)}$ for all $f$ and $A$ and
+By the change of variables formula for integrals ({prf:ref}`cor-change-of-variables-for-diffeomorphisms`) $\int_{\Phi^{-1}(A)}|f\circ\Phi|\,dx=\int_A|f|\,|\det D\Phi^{-1}|\,dy$ for every measurable set $A\subseteq V$ and every measurable function $f$ on $V$. The determinant is bounded, so there is a constant $c$ with $\|f\circ\Phi\|_{L^p(\Phi^{-1}(A))}\le c\,\|f\|_{L^p(A)}$ for all $f$ and $A$ and
 $1\le p\le\infty$; for $p=\infty$ this holds because $\Phi^{-1}$ maps null sets to null sets.
 
 For a $k$ times continuously differentiable function $u$ on $V$ and $|\alpha|\le k$ the chain rule gives

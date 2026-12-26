@@ -1,5 +1,5 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, functions of bounded variation, and the inverse and implicit function theorems."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, functions of bounded variation, derivatives almost everywhere, the inverse and implicit function theorems, and the change of variables in integrals."
 ---
 
 (sec-about-real-functions)=
@@ -11,10 +11,13 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Funct
 line, and the closed subfields of the complex numbers; [the extended real numbers](#sec-extended-real-numbers), with the
 continuity of their operations and the rules for limits superior; [derivatives and the mean value theorem](#sec-derivatives-one-variable);
 [Taylor's theorem](#sec-taylor-theorem); [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
-inequality; and [functions of bounded variation](#sec-functions-of-bounded-variation), with the signed measures that they define, and
-absolutely continuous functions, with their description as indefinite integrals. In the sub-area 26Bxx Functions of several variables they treat
-[the derivative of maps between normed spaces](#sec-frechet-derivative) and
-[the inverse and implicit function theorems](#sec-inverse-implicit-functions). Permanent tags assigned in this area begin
+inequality; [functions of bounded variation](#sec-functions-of-bounded-variation), with the signed measures that they define, and
+absolutely continuous functions, with their description as indefinite integrals; and
+[the derivatives almost everywhere of monotone functions and of indefinite integrals](#sec-derivatives-almost-everywhere). In the
+sub-area 26Bxx Functions of several variables they treat
+[the derivative of maps between normed spaces](#sec-frechet-derivative),
+[the inverse and implicit function theorems](#sec-inverse-implicit-functions), and
+[the change of variables in integrals](#sec-change-of-variables). Permanent tags assigned in this area begin
 with R.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

@@ -333,8 +333,10 @@ stem	primary	secondary	note
 26-real-functions/04-taylor-theorem	26A24	41A58 26A06	Taylor polynomials and series expansions (41A58); one-variable calculus (26A06)
 26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
 26-real-functions/08-functions-of-bounded-variation	26A45	26A46 28B05 26A42	absolutely continuous functions (26A46); the vector measure of a function of bounded variation (28B05); Stieltjes integrals (26A42)
+26-real-functions/09-derivatives-almost-everywhere	26A24	26A46 26A48 26A45 28A15	absolutely continuous functions (26A46); monotone functions (26A48); functions of bounded variation (26A45); differentiation of measures (28A15)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
+26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
 28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	
@@ -355,6 +357,8 @@ stem	primary	secondary	note
 28-measure-and-integration/24-kolmogorov-extension	28A35	60G05 28C20	the existence of stochastic processes (60G05); measures on infinite products (28C20)
 28-measure-and-integration/25-hausdorff-measures	28A78	28A80	the Cantor set (28A80)
 28-measure-and-integration/26-volumes-in-finite-dimensional-spaces	28A75	26B15 51M25	integrals in several variables (26B15); volumes of balls and parallelepipeds (51M25)
+28-measure-and-integration/27-covering-theorems	28A75	28A15	the differentiation of set functions (28A15)
+28-measure-and-integration/28-differentiation-of-measures	28A15	28A75 11K60 46G05	covering theorems (28A75); Diophantine approximation (11K60); functions with values in Banach spaces (46G05)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 28-measure-and-integration/19-vector-measures	28B05	46G10 28A33	measures with values in Banach spaces (46G10)
 28-measure-and-integration/20-integrals-for-vector-measures	28B05	46G10 28A35	measures with values in Banach spaces (46G10); products of measures (28A35)

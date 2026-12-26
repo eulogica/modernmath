@@ -67,12 +67,28 @@
    "start": 206,
    "kind": "theorem"
   },
+  "AbsolutelyContinuousOnInterval.ae_differentiableAt": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 445,
+   "end": 448,
+   "start": 444,
+   "kind": "theorem"
+  },
   "AbsolutelyContinuousOnInterval.boundedVariationOn": {
    "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
    "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
    "line": 359,
    "end": 442,
    "start": 358,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.const_of_ae_hasDerivAt_zero": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun",
+   "line": 172,
+   "end": 224,
+   "start": 170,
    "kind": "theorem"
   },
   "AbsolutelyContinuousOnInterval.const_smul": {
@@ -89,6 +105,22 @@
    "line": 228,
    "end": 245,
    "start": 226,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.integral_deriv_mul_eq_sub": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun",
+   "line": 248,
+   "end": 257,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.intervalIntegrable_deriv": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable",
+   "line": 166,
+   "end": 169,
+   "start": 165,
    "kind": "theorem"
   },
   "AbsolutelyContinuousOnInterval.smul": {
@@ -2603,6 +2635,14 @@
    "start": 317,
    "kind": "theorem"
   },
+  "ApproximatesLinearOn.norm_fderiv_sub_le": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 464,
+   "end": 545,
+   "start": 462,
+   "kind": "theorem"
+  },
   "ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse": {
    "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
    "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn",
@@ -3474,6 +3514,108 @@
    "start": 110,
    "kind": "def"
   },
+  "Besicovitch.SatelliteConfig": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 124,
+   "end": 133,
+   "start": 110,
+   "kind": "structure"
+  },
+  "Besicovitch.ae_tendsto_measure_inter_div": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 1105,
+   "end": 1109,
+   "start": 1099,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q842953",
+     "Lebesgue's density theorem"
+    ]
+   ]
+  },
+  "Besicovitch.ae_tendsto_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 1078,
+   "end": 1082,
+   "start": 1076,
+   "kind": "theorem"
+  },
+  "Besicovitch.card_le_of_separated": {
+   "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+   "module": "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+   "line": 110,
+   "end": 150,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "Besicovitch.exist_disjoint_covering_families": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 456,
+   "end": 515,
+   "start": 453,
+   "kind": "theorem"
+  },
+  "Besicovitch.exists_closedBall_covering_tsum_measure_le": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 858,
+   "end": 1015,
+   "start": 855,
+   "kind": "theorem"
+  },
+  "Besicovitch.exists_disjoint_closedBall_covering_ae": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 834,
+   "end": 853,
+   "start": 824,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q137164",
+     "Besicovitch covering theorem"
+    ]
+   ]
+  },
+  "Besicovitch.exists_goodδ": {
+   "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+   "module": "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+   "line": 171,
+   "end": 243,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "Besicovitch.isEmpty_satelliteConfig_multiplicity": {
+   "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+   "module": "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+   "line": 489,
+   "end": 498,
+   "start": 485,
+   "kind": "theorem"
+  },
+  "Besicovitch.multiplicity": {
+   "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+   "module": "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+   "line": 99,
+   "end": 100,
+   "start": 97,
+   "kind": "def"
+  },
+  "Besicovitch.multiplicity_le": {
+   "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+   "module": "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+   "line": 152,
+   "end": 156,
+   "start": 152,
+   "kind": "theorem"
+  },
   "Besicovitch.vitaliFamily": {
    "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
    "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
@@ -4235,6 +4377,14 @@
    "line": 184,
    "end": 185,
    "start": 184,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.intervalIntegrable_deriv": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable",
+   "line": 149,
+   "end": 163,
+   "start": 148,
    "kind": "theorem"
   },
   "BoundedVariationOn.mul": {
@@ -34355,6 +34505,14 @@
    "start": 172,
    "kind": "theorem"
   },
+  "HasFDerivWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 116,
+   "end": 117,
+   "start": 113,
+   "kind": "def"
+  },
   "HasFDerivWithinAt.of_local_left_inverse": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean",
    "module": "Mathlib.Analysis.Calculus.FDeriv.OfCompLeft",
@@ -38335,6 +38493,14 @@
    "line": 452,
    "end": 494,
    "start": 450,
+   "kind": "theorem"
+  },
+  "IntervalIntegrable.ae_hasDerivAt_integral": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm",
+   "line": 67,
+   "end": 85,
+   "start": 64,
    "kind": "theorem"
   },
   "Irrational.eventually_forall_le_dist_cast_div": {
@@ -46147,6 +46313,14 @@
    "start": 74,
    "kind": "instance"
   },
+  "IsUnifLocDoublingMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Doubling.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Doubling",
+   "line": 46,
+   "end": 49,
+   "start": 37,
+   "kind": "class"
+  },
   "IsUnifLocDoublingMeasure.ae_tendsto_average": {
    "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
    "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
@@ -46162,6 +46336,38 @@
    "end": 155,
    "start": 148,
    "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.ae_tendsto_measure_inter_div": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 141,
+   "end": 146,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.closedBall_mem_vitaliFamily_of_dist_le_mul": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 71,
+   "end": 106,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.exists_eventually_forall_measure_closedBall_le_mul": {
+   "file": "Mathlib/MeasureTheory/Measure/Doubling.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Doubling",
+   "line": 70,
+   "end": 87,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.vitaliFamily": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 52,
+   "end": 67,
+   "start": 50,
+   "kind": "def"
   },
   "IsUniformAddGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -50802,6 +51008,14 @@
    "start": 310,
    "kind": "theorem"
   },
+  "LipschitzOnWith.ae_differentiableWithinAt_of_mem_real": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 274,
+   "end": 276,
+   "start": 270,
+   "kind": "theorem"
+  },
   "LipschitzOnWith.closure": {
    "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
    "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
@@ -51301,6 +51515,14 @@
    "start": 69,
    "kind": "def"
   },
+  "LocallyBoundedVariationOn.ae_differentiableWithinAt_of_mem": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 230,
+   "end": 237,
+   "start": 228,
+   "kind": "theorem"
+  },
   "LocallyBoundedVariationOn.bilinear_comp": {
    "file": "Mathlib/Analysis/BoundedVariation.lean",
    "module": "Mathlib.Analysis.BoundedVariation",
@@ -51583,6 +51805,14 @@
    "end": 102,
    "start": 96,
    "kind": "lemma"
+  },
+  "LocallyIntegrable.ae_hasDerivAt_integral": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm",
+   "line": 39,
+   "end": 62,
+   "start": 36,
+   "kind": "theorem"
   },
   "LocallyLipschitz": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -56693,6 +56923,14 @@
    "start": 602,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.isUnifLocDoublingMeasureOfIsAddHaarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 554,
+   "end": 560,
+   "start": 554,
+   "kind": "instance"
+  },
   "MeasureTheory.Measure.map": {
    "file": "Mathlib/MeasureTheory/Measure/Map.lean",
    "module": "Mathlib.MeasureTheory.Measure.Map",
@@ -58555,12 +58793,36 @@
    "start": 116,
    "kind": "theorem"
   },
+  "MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 647,
+   "end": 674,
+   "start": 645,
+   "kind": "theorem"
+  },
+  "MeasureTheory.addHaar_image_eq_zero_of_differentiableOn_of_addHaar_eq_zero": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 558,
+   "end": 594,
+   "start": 557,
+   "kind": "theorem"
+  },
   "MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv": {
    "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
    "module": "Mathlib.MeasureTheory.Function.Jacobian",
    "line": 900,
    "end": 928,
    "start": 900,
+   "kind": "theorem"
+  },
+  "MeasureTheory.addHaar_image_le_mul_of_det_lt": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 287,
+   "end": 388,
+   "start": 285,
    "kind": "theorem"
   },
   "MeasureTheory.ae": {
@@ -58732,6 +58994,14 @@
    "line": 615,
    "end": 617,
    "start": 615,
+   "kind": "theorem"
+  },
+  "MeasureTheory.aemeasurable_fderivWithin": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 688,
+   "end": 742,
+   "start": 685,
    "kind": "theorem"
   },
   "MeasureTheory.aemeasurable_of_exist_almost_disjoint_supersets": {
@@ -59401,6 +59671,30 @@
    "start": 183,
    "kind": "instance"
   },
+  "MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1202,
+   "end": 1211,
+   "start": 1198,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_antitoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 391,
+   "end": 405,
+   "start": 388,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_monotoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 233,
+   "end": 264,
+   "start": 230,
+   "kind": "theorem"
+  },
   "MeasureTheory.integrable_condExp": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
@@ -59529,6 +59823,30 @@
    "start": 108,
    "kind": "theorem"
   },
+  "MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1216,
+   "end": 1226,
+   "start": 1213,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_image_eq_integral_deriv_smul_of_antitoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 410,
+   "end": 423,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_image_eq_integral_deriv_smul_of_monotoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 269,
+   "end": 310,
+   "start": 266,
+   "kind": "theorem"
+  },
   "MeasureTheory.integral_indicator": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
@@ -59646,6 +59964,14 @@
    "line": 511,
    "end": 517,
    "start": 511,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1228,
+   "end": 1235,
+   "start": 1228,
    "kind": "theorem"
   },
   "MeasureTheory.integral_tendsto_of_tendsto_of_monotone": {
@@ -59782,6 +60108,14 @@
      "Lebesgue Measure and Integration"
     ]
    ]
+  },
+  "MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1098,
+   "end": 1102,
+   "start": 1094,
+   "kind": "theorem"
   },
   "MeasureTheory.lintegral_add_left": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean",
@@ -59925,6 +60259,22 @@
    "line": 1186,
    "end": 1196,
    "start": 1182,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_antitoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 364,
+   "end": 377,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_monotoneOn": {
+   "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+   "module": "Mathlib.MeasureTheory.Function.JacobianOneDim",
+   "line": 185,
+   "end": 219,
+   "start": 181,
    "kind": "theorem"
   },
   "MeasureTheory.lintegral_indicator": {
@@ -60190,6 +60540,14 @@
    "start": 111,
    "kind": "theorem"
   },
+  "MeasureTheory.measurable_image_of_fderivWithin": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 762,
+   "end": 765,
+   "start": 760,
+   "kind": "theorem"
+  },
   "MeasureTheory.measurablySeparable_range_of_disjoint": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -60429,6 +60787,14 @@
    "end": 127,
    "start": 118,
    "kind": "lemma"
+  },
+  "MeasureTheory.mul_le_addHaar_image_of_lt_det": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 392,
+   "end": 460,
+   "start": 390,
+   "kind": "theorem"
   },
   "MeasureTheory.mul_le_integral_rnDeriv_of_ac": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/IntegralRNDeriv.lean",
@@ -64313,6 +64679,22 @@
    "start": 61,
    "kind": "def"
   },
+  "Monotone.ae_differentiableAt": {
+   "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+   "module": "Mathlib.Analysis.Calculus.Monotone",
+   "line": 213,
+   "end": 215,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "Monotone.ae_hasDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+   "module": "Mathlib.Analysis.Calculus.Monotone",
+   "line": 137,
+   "end": 210,
+   "start": 135,
+   "kind": "theorem"
+  },
   "Monotone.continuousAt_iff_leftLim_eq_rightLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",
    "module": "Mathlib.Topology.Order.LeftRightLim",
@@ -64448,6 +64830,14 @@
    "start": 488,
    "kind": "theorem"
   },
+  "MonotoneOn.ae_differentiableWithinAt_of_mem": {
+   "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+   "module": "Mathlib.Analysis.Calculus.Monotone",
+   "line": 221,
+   "end": 237,
+   "start": 217,
+   "kind": "theorem"
+  },
   "MonotoneOn.boundedVariationOn": {
    "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
    "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
@@ -64478,6 +64868,22 @@
    "line": 1110,
    "end": 1131,
    "start": 1108,
+   "kind": "theorem"
+  },
+  "MonotoneOn.intervalIntegrable_deriv": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable",
+   "line": 92,
+   "end": 102,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "MonotoneOn.intervalIntegral_deriv_mem_uIcc": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable",
+   "line": 106,
+   "end": 146,
+   "start": 104,
    "kind": "theorem"
   },
   "MonotoneOn.locallyBoundedVariationOn": {
@@ -80232,6 +80638,22 @@
    "line": 443,
    "end": 455,
    "start": 443,
+   "kind": "theorem"
+  },
+  "Real.Icc_mem_vitaliFamily_at_left": {
+   "file": "Mathlib/MeasureTheory/Covering/OneDim.lean",
+   "module": "Mathlib.MeasureTheory.Covering.OneDim",
+   "line": 46,
+   "end": 50,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Real.Icc_mem_vitaliFamily_at_right": {
+   "file": "Mathlib/MeasureTheory/Covering/OneDim.lean",
+   "module": "Mathlib.MeasureTheory.Covering.OneDim",
+   "line": 31,
+   "end": 35,
+   "start": 31,
    "kind": "theorem"
   },
   "Real.Lp.fourierTransformCLM": {
@@ -99961,6 +100383,69 @@
    "start": 884,
    "kind": "def"
   },
+  "Vitali.exists_disjoint_covering_ae": {
+   "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Vitali",
+   "line": 240,
+   "end": 426,
+   "start": 229,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3229352",
+     "Vitali covering theorem"
+    ]
+   ]
+  },
+  "Vitali.exists_disjoint_subfamily_covering_enlargement": {
+   "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Vitali",
+   "line": 62,
+   "end": 156,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "Vitali.exists_disjoint_subfamily_covering_enlargement_ball": {
+   "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Vitali",
+   "line": 198,
+   "end": 227,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Vitali.exists_disjoint_subfamily_covering_enlargement_closedBall": {
+   "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Vitali",
+   "line": 161,
+   "end": 190,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "Vitali.vitaliFamily": {
+   "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Vitali",
+   "line": 459,
+   "end": 498,
+   "start": 455,
+   "kind": "def"
+  },
+  "VitaliFamily": {
+   "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+   "module": "Mathlib.MeasureTheory.Covering.VitaliFamily",
+   "line": 68,
+   "end": 84,
+   "start": 58,
+   "kind": "structure"
+  },
+  "VitaliFamily.ae_eventually_measure_pos": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 98,
+   "end": 114,
+   "start": 96,
+   "kind": "theorem"
+  },
   "VitaliFamily.ae_tendsto_average": {
    "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
    "module": "Mathlib.MeasureTheory.Covering.Differentiation",
@@ -99976,6 +100461,62 @@
    "end": 863,
    "start": 847,
    "kind": "theorem"
+  },
+  "VitaliFamily.ae_tendsto_measure_inter_div": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 694,
+   "end": 711,
+   "start": 690,
+   "kind": "theorem"
+  },
+  "VitaliFamily.ae_tendsto_measure_inter_div_of_measurableSet": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 682,
+   "end": 688,
+   "start": 678,
+   "kind": "theorem"
+  },
+  "VitaliFamily.ae_tendsto_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 658,
+   "end": 673,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "VitaliFamily.eventually_measure_lt_top": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 118,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "VitaliFamily.filterAt": {
+   "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+   "module": "Mathlib.MeasureTheory.Covering.VitaliFamily",
+   "line": 210,
+   "end": 210,
+   "start": 207,
+   "kind": "def"
+  },
+  "VitaliFamily.measure_le_of_frequently_le": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 124,
+   "end": 148,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "VitaliFamily.mono": {
+   "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+   "module": "Mathlib.MeasureTheory.Covering.VitaliFamily",
+   "line": 92,
+   "end": 96,
+   "start": 90,
+   "kind": "def"
   },
   "VonNeumannAlgebra": {
    "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
@@ -104487,6 +105028,30 @@
    "start": 332,
    "kind": "theorem"
   },
+  "blimsup_cthickening_ae_eq_blimsup_thickening": {
+   "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+   "module": "Mathlib.MeasureTheory.Covering.LiminfLimsup",
+   "line": 226,
+   "end": 235,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "blimsup_cthickening_ae_le_of_eventually_mul_le": {
+   "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+   "module": "Mathlib.MeasureTheory.Covering.LiminfLimsup",
+   "line": 156,
+   "end": 175,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "blimsup_thickening_mul_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+   "module": "Mathlib.MeasureTheory.Covering.LiminfLimsup",
+   "line": 261,
+   "end": 272,
+   "start": 249,
+   "kind": "theorem"
+  },
   "borel": {
    "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
@@ -108798,6 +109363,14 @@
    "start": 1053,
    "kind": "theorem"
   },
+  "exists_partition_approximatesLinearOn_of_hasFDerivWithinAt": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 257,
+   "end": 272,
+   "start": 254,
+   "kind": "theorem"
+  },
   "exists_perfect_nonempty_of_isClosed_of_not_countable": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
@@ -111008,6 +111581,22 @@
    "line": 707,
    "end": 711,
    "start": 707,
+   "kind": "theorem"
+  },
+  "integral_comp_polarCoord_symm": {
+   "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.PolarCoord",
+   "line": 141,
+   "end": 157,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "integral_gaussian": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+   "line": 210,
+   "end": 221,
+   "start": 210,
    "kind": "theorem"
   },
   "integral_withDensity_eq_integral_toReal_smul": {
@@ -114120,6 +114709,14 @@
    "line": 351,
    "end": 363,
    "start": 349,
+   "kind": "theorem"
+  },
+  "lintegral_comp_polarCoord_symm": {
+   "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.PolarCoord",
+   "line": 159,
+   "end": 174,
+   "start": 159,
    "kind": "theorem"
   },
   "lipschitzOnWith_cfc_fun": {

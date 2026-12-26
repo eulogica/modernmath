@@ -256,7 +256,7 @@ where $|B_r(x)|$ is the measure of the ball of radius $r$ about $x$. In particul
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-pettis-measurability` there are a set $N\subseteq\Omega$ of measure zero and a separable closed subspace $E$ of $X$ with $f(x)\in E$ for $x\notin N$. Let $(x_j)$ be a dense sequence in $E$. For every $j$ the real-valued function $\|f(\cdot)-x_j\|$ is locally integrable. By the Lebesgue differentiation theorem for real-valued functions there is a set $N_j$ of measure zero such that
+By {prf:ref}`thm-pettis-measurability` there are a set $N\subseteq\Omega$ of measure zero and a separable closed subspace $E$ of $X$ with $f(x)\in E$ for $x\notin N$. Let $(x_j)$ be a dense sequence in $E$. For every $j$ the real-valued function $\|f(\cdot)-x_j\|$ is locally integrable. By the Lebesgue differentiation theorem for real-valued functions ({prf:ref}`cor-differentiation-along-balls`(1)) there is a set $N_j$ of measure zero such that
 $$
 \lim_{r\to0}\frac1{|B_r(x)|}\int_{B_r(x)}\|f(y)-x_j\|\,dy=\|f(x)-x_j\|\qquad\text{for }x\in\Omega\setminus N_j.
 $$
