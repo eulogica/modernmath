@@ -9017,3 +9017,583 @@ thm:continuity-of-composition-lebesgue:
       points with different neighbourhoods have disjoint ones; the measure of a
       set of finite measure is approximated from inside by compact sets.
     checked: 2026-12-26
+
+# Completely positive maps, Hilbert C*-modules, and the group K_0 of a C*-algebra.
+# The library Tau Ceti uses modules with an action from the left; a right
+# Hilbert B-module is a module over the opposite algebra of B there.
+
+thm:uniqueness-minimal-dilation:
+  - decl: [CompletelyPositiveMap.stinespring_nonUnital,
+      CompletelyPositiveMap.existsUnique_unitary_of_minimal,
+      CompletelyPositiveMap.norm_op_sq_of_minimal,
+      NonUnitalStarAlgHom.isNondegenerate_of_minimal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), the second is (3), and the last two are ‖V‖² = ‖u‖ and
+      the non-degeneracy of π in (2). The limits along an approximate unit and
+      the equation V*V = u(1), for A with unit, are not among them.
+    checked: 2026-12-26
+
+def:completely-positive-order:
+  - decl: [CompletelyPositiveMap.le_def,
+      CompletelyPositiveMap.le_iff_exists_forall_add]
+    source: tauceti
+    match: definition
+    note: >-
+      The inequality v ≤ u means there that u = v + w for a completely positive
+      map w.
+    checked: 2026-12-26
+
+thm:radon-nikodym-completely-positive:
+  - decl: [CompletelyPositiveMap.radonNikodym_nonUnital,
+      CompletelyPositiveMap.radonNikodymOrderIso]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2). That T ≥ 0 when u_T is completely positive, for an arbitrary
+      operator T in the commutant, is not among them.
+    checked: 2026-12-26
+
+cor:order-interval-identity:
+  - decl: CompletelyPositiveMap.mem_Icc_zero_id_iff
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:multiplicative-domain:
+  - decl: [TauCeti.IsNPositive.multiplicativeDomain,
+      TauCeti.IsNPositive.mem_multiplicativeDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      Only for 2-positive maps u of algebras with unit such that u(1) = 1. The
+      conditions on the elements are the same.
+    checked: 2026-12-26
+
+thm:multiplicative-domain:
+  - decl: [TauCeti.IsNPositive.map_mul_of_map_star_mul_self_eq,
+      TauCeti.IsNPositive.map_mul_of_map_mul_star_self_eq,
+      TauCeti.IsNPositive.mem_multiplicativeDomain_iff_forall_map_mul,
+      TauCeti.IsNPositive.isClosed_multiplicativeDomain,
+      TauCeti.IsNPositive.multiplicativeDomainHom,
+      TauCeti.IsNPositive.multiplicativeDomain_eq_top_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For algebras with unit and u(1) = 1. The first two are (1), the third is
+      (2), and the others belong to (3).
+    checked: 2026-12-26
+
+cor:bimodule-multiplicative-domain:
+  - decl: [TauCeti.IsNPositive.map_mul_left_of_forall_map_eq,
+      TauCeti.IsNPositive.map_mul_right_of_forall_map_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the last claim, for algebras with unit, u(1) = 1, and a subalgebra
+      that contains the unit; see also Theorem~\ref{thm:multiplicative-domain}.
+    checked: 2026-12-26
+
+thm:conditional-expectation-positive:
+  - decl: [TauCeti.CStarConditionalExpectation,
+      TauCeti.CStarConditionalExpectation.instCompletelyPositiveMapClass,
+      TauCeti.CStarConditionalExpectation.norm_map_le,
+      TauCeti.CStarConditionalExpectation.star_map_mul_map_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the structure of the maps as in (1), for algebras with the
+      same unit. The others show that such a map is as in (2), and the last
+      inequality. That (3) implies (1) follows from the declarations at
+      Corollary~\ref{cor:bimodule-multiplicative-domain}.
+    checked: 2026-12-26
+
+prop:trace-conditional-expectation:
+  - decl: [StarAlgHom.cstarMatrixConditionalExpectation,
+      StarAlgHom.inner_cstarMatrixConditionalExpectation,
+      StarAlgHom.cstarMatrixConditionalExpectation_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The subalgebra D is the image of an injective homomorphism into the
+      matrices. That the conditional expectation is faithful is not among them.
+    checked: 2026-12-26
+
+thm:choi-matrix:
+  - decl: [Matrix.krausMap, TauCeti.choiMatrix,
+      TauCeti.choiMatrix_krausMapLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is that (4) implies (1), the second defines the matrix C_u, and
+      the third writes the matrix of a map as in (4) as a sum of positive
+      matrices of rank at most 1. That (3) implies (4) was not found in Mathlib
+      or Tau Ceti at these commits.
+    checked: 2026-12-26
+
+prop:kraus-maps:
+  - decl: [Matrix.trace_krausTraceDual_mul, Matrix.krausMap_unital_iff,
+      Matrix.krausTraceDual_trace_preserving_iff,
+      Matrix.krausTraceDual_trace_preserving_iff_unital,
+      Matrix.krausMap_apply_eq_of_isometry]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+prop:unitisation-completely-positive:
+  - decl: [CompletelyPositiveMap.unitalExtension,
+      CompletelyPositiveMap.unitalExtension_apply_one,
+      CompletelyPositiveMap.unitalExtension_apply_inr,
+      CompletelyPositiveMap.unitalExtension_unique]
+    source: tauceti
+    match: partial
+    note: >-
+      The extension, also for an algebra A that has a unit. The uniqueness is
+      stated among the completely positive maps.
+    checked: 2026-12-26
+
+def:completely-bounded:
+  - decl: [LinearMap.IsCompletelyBounded, LinearMap.cbNorm,
+      LinearMap.IsCompleteContraction, LinearMap.IsCompleteIsometry,
+      LinearMap.IsCompleteQuotient]
+    source: tauceti
+    match: definition
+    note: >-
+      The norm cbNorm is a real number. It is 0, and not ∞, if the map is not
+      completely bounded.
+    checked: 2026-12-26
+
+prop:cb-norm:
+  - decl: [LinearMap.cbNorm_add_le, LinearMap.cbNorm_smul,
+      LinearMap.cbNorm_eq_zero_iff, LinearMap.completelyBounded.instCompleteSpace,
+      LinearMap.cbNorm_comp_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are (2), and the last is (3). The inequalities in (1) are not
+      among them.
+    checked: 2026-12-26
+
+prop:homomorphisms-completely-contractive:
+  - decl: [NonUnitalStarAlgHom.isCompleteContraction,
+      NonUnitalStarAlgHom.isCompleteIsometry,
+      NonUnitalStarAlgHom.isCompleteQuotient]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+thm:completely-positive-cb-norm:
+  - decl: [CompletelyPositiveMapClass.isCompletelyBounded,
+      CompletelyPositiveMapClass.cbNorm_eq_opNorm_ofClass,
+      CompletelyPositiveMapClass.cbNorm_eq_norm_map_one,
+      CompletelyPositiveMap.norm_mapCStarMatrix_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The last declaration gives ‖u_n‖ ≤ ‖u‖, for algebras without unit too. The
+      others are for an algebra A with unit. The inequality ‖u‖ ≤ ‖u_n‖ is not
+      among them.
+    checked: 2026-12-26
+
+thm:cb-commutative-range:
+  - decl: [ContinuousLinearMap.isCompletelyBounded_toLinearMap_of_comm,
+      ContinuousLinearMap.cbNorm_toLinearMap_of_comm,
+      ContinuousLinearMap.cbNorm_toLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The claims on ‖u‖_cb. The equation for the single numbers ‖u_n‖ is not
+      among them.
+    checked: 2026-12-26
+
+ex:maps-from-scalars:
+  - decl: LinearMap.completelyBounded.toSpanSingletonLIE
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+ex:transpose-cb-norm:
+  - decl: CStarMatrix.cbNorm_transposeₗ
+    source: tauceti
+    match: partial
+    note: >-
+      This is ‖τ‖_cb = n.
+    checked: 2026-12-26
+
+thm:smith-completely-bounded:
+  - decl: [LinearMap.norm_map_le_of_forall_norm_map_le,
+      LinearMap.isCompletelyBounded_iff_exists_bound_level,
+      LinearMap.cbNorm_eq_opNorm_level]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:complemented-submodule:
+  - decl: TauCeti.CStarSubmodule.IsOrthogonallyComplemented
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+prop:complemented-submodules:
+  - decl: [TauCeti.CStarSubmodule.isOrthogonallyComplemented_iff_exists_selfAdjoint_idempotent,
+      TauCeti.CStarSubmodule.isOrthogonallyComplemented_iff_exists_adjoint_subtypeL,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.isClosed,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.eq_starProjection_of_isAdjointPair_idempotent,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.range_starProjection,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.starProjection_orthogonal,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.orthogonal_orthogonal]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+prop:kernels-ranges-adjointable:
+  - decl: [TauCeti.AdjointableMap.kerSubmodule_eq_orthogonal_rangeSubmodule_adjoint,
+      TauCeti.AdjointableMap.kerSubmodule_adjoint_comp_self,
+      TauCeti.AdjointableMap.topologicalClosure_rangeSubmodule_adjoint_comp_self,
+      TauCeti.AdjointableMap.topologicalClosure_rangeSubmodule_abs]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the others are (2).
+    checked: 2026-12-26
+
+thm:surjective-adjointable:
+  - decl: [TauCeti.AdjointableMap.isStrictlyPositive_self_comp_adjoint_iff_surjective,
+      TauCeti.AdjointableMap.surjective_iff_exists_comp_eq_id]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the equivalences. That the kernel is complemented is not among
+      them.
+    checked: 2026-12-26
+
+prop:factorisation-hilbert-module:
+  - decl: [CStarModule.existsUnique_inner_self_smul_eq,
+      CStarModule.inner_self_eq_nnrpow_of_inner_self_smul_eq]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+thm:multipliers-module-operators:
+  - decl: [TauCeti.AdjointableMap.multiplierStarAlgEquiv,
+      TauCeti.AdjointableMap.multiplierMulOppositeStarAlgEquiv,
+      TauCeti.AdjointableMap.coe_multiplierStarAlgEquiv_fst_apply,
+      TauCeti.AdjointableMap.coe_multiplierStarAlgEquiv_snd_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is the case of the algebra B as a right module over
+      B, and the last two are the formulas for the isomorphism.
+    checked: 2026-12-26
+
+cor:strict-topology-module-operators:
+  - decl: [TauCeti.AdjointableMap.tendsto_apply_of_tendsto_multiplierStrictStarAlgEquiv,
+      TauCeti.AdjointableMap.tendsto_adjoint_apply_of_tendsto_multiplierStrictStarAlgEquiv,
+      TauCeti.AdjointableMap.tendsto_multiplierStrictStarAlgEquiv_of_eventually_norm_le]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:countably-generated-module:
+  - decl: [CStarModule.IsCountablyGenerated, CStarModule.IsParsevalFrame,
+      TauCeti.AdjointableMap.isParsevalFrame_iff_sum_rankOne_eq_one]
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+thm:countably-generated-module:
+  - decl: [CStarModule.isCountablyGenerated_iff_exists_isStrictlyPositive,
+      CStarModule.isCountablyGenerated_of_separableSpace,
+      CStarModule.isCountablyGenerated_self_iff,
+      TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit]
+    source: tauceti
+    match: same
+    note: >-
+      The condition on the algebra is that it has a strictly positive element. By
+      the last declaration this means that a sequence is an approximate unit; see
+      also Proposition~\ref{prop:sigma-unital}.
+    checked: 2026-12-26
+
+thm:finitely-generated-hilbert-module:
+  - decl: [TauCeti.AdjointableMap.one_mem_compactOperator_iff_finite_projective,
+      TauCeti.AdjointableMap.one_mem_compactOperator_iff_finite,
+      TauCeti.AdjointableMap.exists_isParsevalFrame_iff_one_mem_compactOperator,
+      CStarMatrix.isStarProjection_gram]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1), (2), and (3), and the projection p of a Parseval
+      frame. The unitary operator onto pBⁿ is not among them.
+    checked: 2026-12-26
+
+lem:interior-tensor-form:
+  - decl: [TauCeti.InteriorTensor.innerForm,
+      TauCeti.InteriorTensor.innerForm_tmul_tmul,
+      TauCeti.InteriorTensor.star_innerForm,
+      TauCeti.InteriorTensor.innerForm_coeffAction_right,
+      TauCeti.InteriorTensor.innerForm_self_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The form, its formula, its symmetry, its linearity over B, and its
+      positivity. The uniqueness is not among them. The quotient by the set N is
+      taken in the completion of Definition~\ref{def:interior-tensor-product}.
+    checked: 2026-12-26
+
+def:interior-tensor-product:
+  - decl: [TauCeti.InteriorTensorProduct, TauCeti.InteriorTensorProduct.tmul,
+      TauCeti.InteriorTensorProduct.inner_tmul_tmul]
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+prop:interior-tensor-product:
+  - decl: [TauCeti.InteriorTensorProduct.op_smul_tmul,
+      TauCeti.InteriorTensorProduct.rTensor_tmul,
+      TauCeti.InteriorTensorProduct.adjoint_rTensor,
+      TauCeti.InteriorTensorProduct.norm_rTensor_le,
+      TauCeti.InteriorTensorProduct.rTensorStarAlgHom,
+      TauCeti.InteriorTensorProduct.lTensor_tmul,
+      TauCeti.InteriorTensorProduct.norm_lTensor_le]
+    source: tauceti
+    match: partial
+    note: >-
+      All but the inequality in (1). In (3) the operator can lead to another
+      module.
+    checked: 2026-12-26
+
+prop:unit-interior-tensor-product:
+  - decl: [TauCeti.InteriorTensorProduct.rightUnitor,
+      TauCeti.InteriorTensorProduct.rightUnitor_tmul,
+      TauCeti.InteriorTensorProduct.leftUnitor,
+      TauCeti.InteriorTensorProduct.leftUnitor_tmul]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:matrix-projections:
+  - decl: Matrix.IsMurrayVonNeumannEquivalent
+    source: tauceti
+    match: definition
+    checked: 2026-12-26
+
+prop:matrix-projections-sum:
+  - decl: [Matrix.IsMurrayVonNeumannEquivalent.refl,
+      Matrix.IsMurrayVonNeumannEquivalent.symm,
+      Matrix.IsMurrayVonNeumannEquivalent.trans,
+      IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero,
+      Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm,
+      Matrix.IsMurrayVonNeumannEquivalent.fromBlocks,
+      TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero,
+      TauCeti.ProjectionMonoid.mk_fromBlocks,
+      TauCeti.ProjectionMonoid.mk_eq_mk_iff,
+      Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star]
+    source: tauceti
+    match: general
+    note: >-
+      For matrices over rings with an involution. Statement (3) is there an
+      equation between classes, which mk_fromBlocks and mk_eq_mk_iff translate
+      into an equivalence of projections. In (4) the matrix q stands in the other
+      corner.
+    checked: 2026-12-26
+
+thm:idempotents-projections:
+  - decl: [IsIdempotentElem.exists_isStarProjection_mul_eq,
+      IsIdempotentElem.matrix_existsUnique_isStarProjection_mul_eq_right,
+      Matrix.IdempotentEquivalent.isMurrayVonNeumannEquivalent]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the existence in (1). The uniqueness in (1) and statement (2)
+      are proved for algebras with unit.
+    checked: 2026-12-26
+
+thm:paths-projections:
+  - decl: [IsStarProjection.exists_mem_unitary_mul_mul_star_eq_of_norm_sub_lt_one,
+      IsStarProjection.exists_joined_one_mul_mul_star_eq_of_norm_sub_lt_one,
+      Continuous.exists_joined_one_mul_mul_star_eq,
+      Matrix.IsMurrayVonNeumannEquivalent.exists_path_fromBlocks]
+    source: tauceti
+    match: partial
+    note: >-
+      For algebras with unit. The estimate in (1) and the path from 1 to the
+      unitary element are two statements, and the path in (3) leads from p ⊕ 0
+      to 0 ⊕ q.
+    checked: 2026-12-26
+
+def:k-zero-cstar:
+  - decl: [TauCeti.ProjectionMonoid, TauCeti.ProjectionKZero,
+      TauCeti.UnitizationKZero]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is V(A), the second is K₀₀(A), and the third is K₀(A).
+    checked: 2026-12-26
+
+prop:k-zero-unital:
+  - decl: [TauCeti.UnitizationKZero.unitalEquiv,
+      TauCeti.ProjectionKZero.kZeroEquiv,
+      TauCeti.UnitizationKZero.prodEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (3), the second is (4), and the third is (2). For (1) see
+      Theorem~\ref{thm:k-zero-finite-dimensional}.
+    checked: 2026-12-26
+
+prop:standard-picture-k-zero:
+  - decl: [TauCeti.ProjectionKZero.exists_eq_sub_one,
+      TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one,
+      TauCeti.ProjectionMonoid.instCountableOfSeparableSpace,
+      TauCeti.ProjectionKZero.instCountableOfSeparableSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are statements on K₀₀ of a ring with unit; for the algebra
+      A⁺ they are the main steps of (1) and (2). The last two are (3) for V(A)
+      and for K₀₀(A), which is K₀(A) if A has a unit.
+    checked: 2026-12-26
+
+prop:k-zero-functorial:
+  - decl: [TauCeti.UnitizationKZero.map, TauCeti.UnitizationKZero.map_id,
+      TauCeti.UnitizationKZero.map_comp, TauCeti.UnitizationKZero.map_zero,
+      TauCeti.UnitizationKZero.coe_map,
+      TauCeti.UnitizationKZero.prodFstSndEquiv,
+      TauCeti.UnitizationKZero.map_eq_add_of_orthogonal]
+    source: tauceti
+    match: partial
+    note: >-
+      All but the last claim of (1), on algebras with unit. The declaration
+      coe_map is the formula for φ_*, on K₀(A) as a subgroup of K₀₀(A⁺).
+    checked: 2026-12-26
+
+def:homotopic-homomorphisms:
+  - decl: [NonUnitalStarAlgHom.Homotopic, TauCeti.IsContractibleCStarAlgebra,
+      TauCeti.CStarCone]
+    source: tauceti
+    match: definition
+    note: >-
+      A homotopy is there a homomorphism of A into the continuous functions from
+      [0,1] to B, and the cone is the algebra C₀((0,1], A).
+    checked: 2026-12-26
+
+thm:k-zero-homotopy:
+  - decl: [NonUnitalStarAlgHom.Homotopic.unitizationKZero_map_eq,
+      TauCeti.StarHomotopyEquiv.unitizationKZeroEquiv,
+      TauCeti.IsContractibleCStarAlgebra.subsingleton_unitizationKZero,
+      TauCeti.CStarCone.subsingleton_unitizationKZero,
+      TauCeti.UnitizationKZero.eventually_map_apply_eq_of_tendsto,
+      TauCeti.ApproximatelyUnitarilyEquivalent.projectionKZero_map_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The last, on homomorphisms that are approximately unitarily equivalent, is
+      proved for the groups K₀₀ and an algebra B with unit.
+    checked: 2026-12-26
+
+thm:k-zero-half-exact:
+  - decl: TauCeti.UnitizationKZero.range_map_eq_ker_map
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+def:inductive-limit-cstar:
+  - decl: [TauCeti.CStarInductiveLimit, TauCeti.CStarInductiveLimit.lift,
+      TauCeti.CStarInductiveLimit.lift_of,
+      TauCeti.CStarInductiveLimit.lift_unique]
+    source: tauceti
+    match: definition
+    note: >-
+      One inductive limit is constructed, as a completion. The other declarations
+      are its universal property.
+    checked: 2026-12-26
+
+prop:inductive-limit-cstar:
+  - decl: [TauCeti.CStarInductiveLimit.norm_of,
+      TauCeti.CStarInductiveLimit.dense_iUnion_range_of,
+      TauCeti.CStarInductiveLimit.lift,
+      TauCeti.CStarInductiveLimit.lift_injective_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1). The last is the main step of (2).
+    checked: 2026-12-26
+
+lem:almost-projections:
+  - decl: [TauCeti.exists_isStarProjection_norm_sub_le,
+      IsStarProjection.exists_star_mul_self_eq_of_norm_star_mul_self_sub_lt_one]
+    source: tauceti
+    match: same
+    checked: 2026-12-26
+
+thm:k-zero-continuous:
+  - decl: [TauCeti.CStarInductiveLimit.projectionMonoidDirectLimitEquiv,
+      TauCeti.CStarInductiveLimit.projectionKZeroDirectLimitEquiv,
+      TauCeti.UnitizationKZero.exists_finset_sum_map_c0SumSingle_eq,
+      TauCeti.UnitizationKZero.eq_zero_of_forall_map_c0SumEval_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the claims on V and K₀₀, and the last two give the claim
+      on direct sums. The claim on K₀ for algebras without unit was not found in
+      Tau Ceti at this commit.
+    checked: 2026-12-26
+
+def:k-zero-order:
+  - decl: [IsDedekindFiniteMonoid, IsStablyFiniteRing]
+    match: definition
+    note: >-
+      Finite and stably finite, with the condition that ab = 1 implies ba = 1.
+      For a C*-algebra it is equivalent to the condition on isometries: if
+      ab = 1, then b*b is invertible, and b(b*b)^(−1/2) is an isometry.
+    checked: 2026-12-26
+  - decl: [TauCeti.ProjectionKZero.positiveCone, TauCeti.ProjectionKZero.scale,
+      TauCeti.ProjectionKZero.orderUnit]
+    source: tauceti
+    match: definition
+    note: >-
+      The cone, the scale, and the class of 1.
+    checked: 2026-12-26
+
+prop:k-zero-order:
+  - decl: [TauCeti.ProjectionKZero.exists_nsmul_sub_mem_positiveCone,
+      TauCeti.ProjectionKZero.map_mem_positiveCone,
+      TauCeti.ProjectionKZero.map_mem_scale,
+      TauCeti.ProjectionKZero.map_orderUnit]
+    source: tauceti
+    match: partial
+    note: >-
+      These belong to (1) and (3). Statement (2), on stably finite algebras, was
+      not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-26
+
+thm:traces-k-zero:
+  - decl: [TauCeti.PositiveTracialFunctional.unitizationKZeroPairing,
+      TauCeti.PositiveTracialFunctional.unitizationKZeroPairing_of_mk_sub_inl_of_mk,
+      TauCeti.PositiveTracialFunctional.kZeroPairing_unitalEquiv,
+      TauCeti.PositiveTracialFunctional.kZeroPairing_of_mk_nonneg,
+      TauCeti.PositiveTracialFunctional.kZeroPairing_le_of_mem_scale,
+      TauCeti.PositiveTracialFunctional.unitizationKZeroPairing_comp,
+      CStarAlgebra.isDedekindFiniteMonoid_of_tracial]
+    source: tauceti
+    match: partial
+    note: >-
+      The last is that A itself is finite in (3), for an additive trace that is
+      faithful on projections; the matrix algebras are not mentioned.
+    checked: 2026-12-26
+
+thm:k-zero-finite-dimensional:
+  - decl: [TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv,
+      TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_of_mk,
+      TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg,
+      TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_orderUnit,
+      TauCeti.ProjectionKZero.mem_scale_iff_cstarMatrixPiRankEquiv_mem_Icc,
+      NonUnitalStarAlgHom.cstarMatrixPiRankEquiv_map,
+      NonUnitalStarAlgHom.multiplicityMatrix_apply_eq_rank_single]
+    source: tauceti
+    match: same
+    note: >-
+      The matrix in (2) is multiplicityMatrix there; by the last declaration its
+      entries are the ranks a_lk.
+    checked: 2026-12-26

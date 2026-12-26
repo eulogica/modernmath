@@ -156,7 +156,12 @@ pages then treat [compact operators](#sec-compact-operators),
 [symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
-[positive linear maps and their norms](#sec-positive-linear-maps), [tensor products](#sec-tensor-products),
+[positive linear maps and their norms](#sec-positive-linear-maps),
+[the dilations and the multiplicative domain of a completely positive map](#sec-dilations-completely-positive),
+[completely bounded maps](#sec-completely-bounded-maps),
+[complemented submodules and tensor products of Hilbert modules](#sec-complemented-submodules-tensor-products),
+projections and the group $K_0$ of a C\*-algebra ([](#sec-projections-k-zero)),
+exactness, inductive limits, and order in $K_0$ ([](#sec-limits-order-k-zero)), [tensor products](#sec-tensor-products),
 and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
 C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
 to [the Pedersen ideal and prime and simple

@@ -556,6 +556,11 @@ stem	primary	secondary	note
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
 46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
+46-functional-analysis/139-dilations-completely-positive	46L07	46L05 47A20 81P47	
+46-functional-analysis/140-completely-bounded-maps	46L07	46L05 47L25	
+46-functional-analysis/141-complemented-submodules-tensor-products	46L08	46L05 46H25	
+46-functional-analysis/142-projections-k-zero	46L80	19K14 46L05	
+46-functional-analysis/143-limits-order-k-zero	46L80	46L35 19K14 46L05	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
