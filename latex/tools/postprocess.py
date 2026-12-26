@@ -40,9 +40,13 @@ Adds, on top of plasTeX + plastexdepgraph:
 
 Usage: python3 tools/postprocess.py SITE_DIR
 """
+import concurrent.futures
 import copy
+import gc
 import html
 import json
+import multiprocessing
+import os
 import re
 import shutil
 import subprocess
@@ -60,6 +64,7 @@ import page_tags
 import proof_tree_page
 import site_map
 import status as result_status
+from proof_tree_page import by_id
 import depgraph
 import atlas
 
@@ -293,6 +298,7 @@ TREE_SKIP = NOT_STATEMENTS | {"Remark", "Example"}
 LONGEST_LIST = 12  # longer lists of links after a statement end with a link to its tag page
 MAX_TREE = 120
 DRAW_LIMIT = 30 * 60  # seconds that Graphviz gets for one drawing (draw)
+MOST_PROCESSES = 8  # at once (in_parallel); a runner of GitHub has four processors
 
 
 def read_tags():
@@ -399,6 +405,7 @@ def anchor_equations_and_items(pages):
     its number in the PDF, give references to equations and items that number, and give
     every label an anchor."""
     for soup in pages.values():
+        ids = by_id(soup)
         for span in soup.select("div.equation .equation_label") if NUMBERS else ():
             number = NUMBERS.get(span.find_parent("div", class_="equation").get("id"))
             if number:
@@ -413,18 +420,19 @@ def anchor_equations_and_items(pages):
                 if new != str(s):
                     s.replace_with(new)
             for l in labels:
-                if l != div.get("id") and not soup.find(id=l):
-                    a = soup.new_tag("span", id=l)
+                if l != div.get("id") and l not in ids:
+                    a = ids[l] = soup.new_tag("span", id=l)
                     a["class"] = ["eq-anchor"]
                     div.insert_before(a)
         for label, (owner, k, n) in ITEMS.items():
-            el = soup.find(id=owner)
-            if el is None or soup.find(id=label):
+            el = ids.get(owner)
+            if el is None or label in ids:
                 continue
             lists = [x for x in el.find_all(["ol", "ul"]) if "uses" not in (x.get("class") or [])]
             lis = lists[k].find_all("li", recursive=False) if k < len(lists) else []
             if 0 < n <= len(lis):
                 lis[n - 1]["id"] = label
+                ids[label] = lis[n - 1]
         for a in soup.find_all("a", href=True):
             frag_ = a["href"].split("#", 1)[1] if "#" in a["href"] else ""
             if frag_.startswith(("eq:", "item:")) and frag_ in NUMBERS:
@@ -532,6 +540,43 @@ def set_main(soup, nodes, doc_title, tab=None):
         pun.decompose()
 
 
+def frame_of(page):
+    """A copy of a page without its text. The pages made from it, such as those of the tags of
+    its items, start from a copy of this frame: a copy of the whole page for each of them, whose
+    text set_main() drops, took a quarter of the build."""
+    frame = copy.deepcopy(page)
+    frame.find("div", class_="main-text").clear()
+    return frame
+
+
+JOBS = []  # what the processes of in_parallel() do
+
+
+def run_job(i):
+    return JOBS[i]()
+
+
+def in_parallel(jobs):
+    """What each of the jobs, functions without arguments, returns. They run in one process for
+    each processor, forked from this one, so that they have the pages without reading them again.
+    What a job changes is lost with its process: it writes files, or returns what is wanted.
+    An error in a job, as of draw(), ends the build here. Without fork (on Windows), the jobs run
+    one after the other."""
+    if "fork" not in multiprocessing.get_all_start_methods():
+        return [job() for job in jobs]
+    JOBS[:] = jobs
+    gc.collect()
+    gc.freeze()  # the processes leave alone, and so share, the memory that is in use now
+    try:
+        processors = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count()
+        with concurrent.futures.ProcessPoolExecutor(
+                min(processors, MOST_PROCESSES), multiprocessing.get_context("fork")) as pool:
+            return list(pool.map(run_job, range(len(jobs))))
+    finally:
+        gc.unfreeze()
+        JOBS.clear()
+
+
 # How the formalised statements look in the drawn trees and graphs (set in main()).
 LEAN = {}  # label -> "yes" or "partial"
 LEAN_STYLE = {"yes": ', penwidth=2, color="#2e7d32"',
@@ -578,8 +623,10 @@ def frag(markup):
 def breakable(text, after):
     """text, escaped for HTML, with a line break allowed after each of the characters `after`
     (such as "." and "_" in a Lean name, "/" in a path) and nowhere else, so that a long name
-    wraps at its parts. (html.escape writes none of ".", "_" and "/".)"""
-    return re.sub(f"([{re.escape(after)}])", r"\1<wbr>", html.escape(text))
+    wraps at its parts. (html.escape writes none of ".", "_" and "/".) It is <wbr/> and not <wbr>,
+    since Beautiful Soup keeps a list of every <wbr> and reads all of it at each end tag: the page
+    of the formalisations has 49,000 of them, and took minutes."""
+    return re.sub(f"([{re.escape(after)}])", r"\1<wbr/>", html.escape(text))
 
 
 def scroll_box(table):
@@ -867,32 +914,49 @@ def dot_text(s):
 
 
 def transitive_reduction(edges):
-    """The edges (u, v) of a small graph through which v is not reached from u another way."""
-    succ = {}
+    """The edges (u, v) of a graph through which v is not reached from u another way."""
+    # Sets of nodes are the bits of numbers here. The graph of the formalisations has 400,000
+    # edges, and a search through sets of names for each of them took minutes.
+    names = list(dict.fromkeys(x for e in edges for x in e))
+    place = {x: i for i, x in enumerate(names)}
+    after = [0] * len(names)
     for u, v in edges:
-        succ.setdefault(u, set()).add(v)
+        if u != v:
+            after[place[u]] |= 1 << place[v]
 
-    def reaches(start, goal, skip):
-        seen, stack = set(), [start]
-        while stack:
-            x = stack.pop()
-            for y in succ.get(x, ()):
-                if (x, y) == skip or y in seen:
-                    continue
-                if y == goal:
-                    return True
-                seen.add(y)
-                stack.append(y)
+    def members(bits):
+        while bits:
+            low = bits & -bits
+            yield low.bit_length() - 1
+            bits ^= low
+
+    def another_way(u, v):
+        """Whether a way from u to v begins with another edge and does not come back to u."""
+        seen = 1 << u
+        ahead = after[u] & ~(1 << v)
+        while ahead:
+            seen |= ahead
+            further = 0
+            for x in members(ahead):
+                further |= after[x]
+            if further >> v & 1:
+                return True
+            ahead = further & ~seen
         return False
 
-    return {(u, v) for u, v in edges if not reaches(u, v, (u, v))}
+    # Most edges are the sum of two others, and only the rest need a search.
+    two_steps = [0] * len(names)
+    for u in range(len(names)):
+        for w in members(after[u]):
+            two_steps[u] |= after[w]
+    return {(a, b) for a, b in edges if not two_steps[place[a]] >> place[b] & 1
+            and not another_way(place[a], place[b])}
 
 
 def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_prefix="../"):
     """SVG of what the statement `root` rests on, or None if it rests on nothing. Its boxes
     link to tag_prefix + "XXXX.html" and to bib_prefix + the bibliography entry; the
     defaults suit the tag pages."""
-    order = {label: i for i, label in enumerate(items)}
     seen, stack = set(), [root]
     while stack:
         for u in uses.get(stack.pop(), ()):
@@ -901,7 +965,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
                 stack.append(u)
     if len(seen) > MAX_TREE:
         return None
-    nodes = [root] + sorted(seen, key=lambda l: order[l])
+    nodes = [root] + sorted(seen, key=lambda l: items[l]["place"])
     cited = []
     for v in nodes:
         for key, loc in cites.get(v, ()):
@@ -1106,7 +1170,7 @@ def main():
             if label in tag_of and label not in items:
                 kind, num, title = describe(el)
                 items[label] = dict(tag=tag_of[label], page=name, kind=kind, num=num,
-                                    title=title, uses=uses_of(el))
+                                    title=title, uses=uses_of(el), place=len(items))
     # A page is known by the tag with its code and keyword (page_tags.py); the
     # four-character tag of its label forwards there.
     tag_of_page = page_tags.current(ROOT)
@@ -1448,15 +1512,18 @@ def main():
 
     # Tag pages.
     (SITE / "tag").mkdir(exist_ok=True)
-    for label, it in items.items():
-        src = pages[it["page"]]
-        soup = copy.deepcopy(src)
-        block = copy.deepcopy(soup.find(id=label))
+
+    def write_tag_page(label, frame, on_page):
+        """The tag page of an item: frame is its page without the text (frame_of), and on_page
+        has the elements of that page by id."""
+        it = items[label]
+        soup = copy.deepcopy(frame)
+        block = copy.deepcopy(on_page[label])
         if it["kind"] in HEADINGS:
             block = soup.new_tag("p")
             block.string = it["title"]
         elif "eq-anchor" in (block.get("class") or []):
-            block = copy.deepcopy(soup.find(id=label).find_next_sibling("div", class_="displaymath"))
+            block = copy.deepcopy(on_page[label].find_next_sibling("div", class_="displaymath"))
         elif block.name == "li":
             div = soup.new_tag("div")
             div["class"] = ["item-block"]
@@ -1565,6 +1632,82 @@ def main():
             soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
+    def write_tag_pages(name):
+        """The tag pages of the items of a page."""
+        frame, on_page = frame_of(pages[name]), by_id(pages[name])
+        for label in labels_on[name]:
+            write_tag_page(label, frame, on_page)
+
+    def dependency_graph():
+        """The SVG of the graph of plastexdepgraph, with the names, links and flags of the
+        statements; None without that graph."""
+        dot = extract_dot()
+        if not dot:
+            return None
+
+        def relabel(m):
+            label = m.group(1)
+            if label not in items:
+                return m.group(0)
+            it = items[label]
+            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}'
+            if it["title"]:
+                text += "\\n" + dot_text(it["title"])
+            fill = KIND_FILL.get(it["kind"], "#ffffff")
+            shape = "box" if it["kind"] == "Definition" else "ellipse"
+            tip = name_of(label).replace('"', "'").replace("\\", "")
+            return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
+                    f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
+                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{node_style(label)}]')
+        dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
+        dot = dot.replace("graph [bgcolor=transparent];",
+                          "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
+        drawn = draw(dot, "the dependency graph")
+        drawn.check_returncode()
+        return drawn.stdout[drawn.stdout.find("<svg"):]
+
+    def formalisation_graph():
+        """The SVG of how the formalisations depend on each other in Lean, directly or through
+        other declarations; None when no two of them do."""
+        lean_edges = {(u, v) for v in F.links if v in items for l in F.links[v] for u in F.lean_uses(l)
+                      if u in items and u != v}
+        if not lean_edges:
+            return None
+        shown = sorted({x for e in lean_edges for x in e}, key=lambda l: items[l]["tag"])
+        lines = ['digraph G {', 'graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];',
+                 'node [fontname="Helvetica", fontsize=10, margin="0.08,0.03"];',
+                 'edge [color="#6b7785", arrowsize=0.6];']
+        for label in shown:
+            it = items[label]
+            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}' + (f'\\n{dot_text(it["title"])}' if it["title"] else "")
+            tip = name_of(label).replace('"', "'").replace("\\", "")
+            lines.append(f'"{label}" [label="{text}", shape={"box" if it["kind"] == "Definition" else "ellipse"}, '
+                         f'style=filled, fillcolor="{KIND_FILL.get(it["kind"], "#ffffff")}", '
+                         f'URL="tag/{it["tag"]}.html#formalisation", target="_top", tooltip="{tip}"'
+                         f'{LEAN_STYLE.get(LEAN.get(label), "")}];')
+        for u, v in sorted(transitive_reduction(lean_edges)):
+            here = u in rests_on_all(v)
+            lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
+        lines.append("}")
+        drawn = draw("\n".join(lines), "the graph of the formalisations")
+        return drawn.stdout[drawn.stdout.find("<svg"):] if drawn.returncode == 0 else None
+
+    # In parallel: the tag pages, page by page, the proof trees of the main results, and the two
+    # graphs, first, since the dependency graph takes Graphviz some minutes. What they return is
+    # written to its pages below.
+    mains = proof_tree_page.main_results(items, {l: it["uses"] for l, it in items.items()},
+                                         {l: it["uses_proof"] for l, it in items.items()})
+    labels_on = {}
+    for label, it in items.items():
+        labels_on.setdefault(it["page"], []).append(label)
+    svg, lean_svg, *drawn = in_parallel(
+        [dependency_graph, formalisation_graph]
+        + [lambda label=label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
+                                              tag_prefix="../../latex/tag/", bib_prefix="../../latex/")
+           for label in mains]
+        + [lambda name=name: write_tag_pages(name) for name in labels_on])
+    main_trees = dict(zip(mains, drawn))
+
     # The four-character tag of a page and the tags it had before forward to its tag.
     moved = {it["short"]: it["tag"] for it in items.values() if "short" in it}
     moved.update(page_tags.forwards(tag_of_page))
@@ -1587,10 +1730,11 @@ def main():
             if line.strip() and not line.startswith("#"):
                 old_label, new_label = line.split("\t")
                 merged[old_label] = new_label.strip()
+    front_frame = frame_of(pages["index.html"])
     for tag, label in pairs:
         if label in items:
             continue
-        soup = copy.deepcopy(pages["index.html"])
+        soup = copy.deepcopy(front_frame)
         holder = items.get(merged.get(label))
         if holder is not None:
             nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
@@ -1835,38 +1979,17 @@ def main():
         f'<ul>{credits}</ul>'
         f'<p>How the links are kept and checked, and how to add one: '
         f'<a href="{REPO}/blob/{BRANCH}/formal/README.md">formal/README.md</a>.</p>')
-    lean_edges = {(u, v) for v in F.links if v in items for l in F.links[v] for u in F.lean_uses(l)
-                  if u in items and u != v}
-    if lean_edges:
-        shown = sorted({x for e in lean_edges for x in e}, key=lambda l: items[l]["tag"])
-        lines = ['digraph G {', 'graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];',
-                 'node [fontname="Helvetica", fontsize=10, margin="0.08,0.03"];',
-                 'edge [color="#6b7785", arrowsize=0.6];']
-        for label in shown:
-            it = items[label]
-            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}' + (f'\\n{dot_text(it["title"])}' if it["title"] else "")
-            tip = name_of(label).replace('"', "'").replace("\\", "")
-            lines.append(f'"{label}" [label="{text}", shape={"box" if it["kind"] == "Definition" else "ellipse"}, '
-                         f'style=filled, fillcolor="{KIND_FILL.get(it["kind"], "#ffffff")}", '
-                         f'URL="tag/{it["tag"]}.html#formalisation", target="_top", tooltip="{tip}"'
-                         f'{LEAN_STYLE.get(LEAN.get(label), "")}];')
-        for u, v in sorted(transitive_reduction(lean_edges)):
-            here = u in rests_on_all(v)
-            lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
-        lines.append("}")
-        drawn = draw("\n".join(lines), "the graph of the formalisations")
-        if drawn.returncode == 0:
-            nodes += frag(
-                '<h2>How the formalisations depend on each other</h2>'
-                '<p class="tree-note">An arrow from one statement to another means that, in Lean, the '
-                'formalisation of the second depends on that of the first, directly or through other '
-                'declarations. A solid arrow is also a dependency in this encyclopaedia; a dashed one '
-                'is a dependency of the formal proof only. Click a node for its formalisation.</p>')
-            wrap = soup.new_tag("div")
-            wrap["class"] = ["graph-wrap"]
-            wrap.append(BeautifulSoup(drawn.stdout[drawn.stdout.find("<svg"):], "html.parser"))
-            main_text_nodes = nodes
-            main_text_nodes.append(wrap)
+    if lean_svg:  # drawn with the tag pages above
+        nodes += frag(
+            '<h2>How the formalisations depend on each other</h2>'
+            '<p class="tree-note">An arrow from one statement to another means that, in Lean, the '
+            'formalisation of the second depends on that of the first, directly or through other '
+            'declarations. A solid arrow is also a dependency in this encyclopaedia; a dashed one '
+            'is a dependency of the formal proof only. Click a node for its formalisation.</p>')
+        wrap = soup.new_tag("div")
+        wrap["class"] = ["graph-wrap"]
+        wrap.append(BeautifulSoup(lean_svg, "html.parser"))
+        nodes.append(wrap)
     set_main(soup, nodes, "Formalisation")
     add_chrome(soup, 0)
     (SITE / "formalisation.html").write_text(str(soup), encoding="utf-8", newline="\n")
@@ -1925,30 +2048,8 @@ def main():
     add_chrome(soup, 0)
     (SITE / "status.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
-    # Static dependency graph.
-    dot = extract_dot()
-    if dot:
-        def relabel(m):
-            label = m.group(1)
-            if label not in items:
-                return m.group(0)
-            it = items[label]
-            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}'
-            if it["title"]:
-                text += "\\n" + dot_text(it["title"])
-            fill = KIND_FILL.get(it["kind"], "#ffffff")
-            shape = "box" if it["kind"] == "Definition" else "ellipse"
-            tip = name_of(label).replace('"', "'").replace("\\", "")
-            return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
-                    f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
-                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{node_style(label)}]')
-        dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
-        dot = dot.replace("graph [bgcolor=transparent];",
-                          "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
-        drawn = draw(dot, "the dependency graph")
-        drawn.check_returncode()
-        svg = drawn.stdout
-        svg = svg[svg.find("<svg"):]
+    # Static dependency graph, drawn with the tag pages above.
+    if svg:
         soup = copy.deepcopy(pages["index.html"])
         legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
                          for k, c in KIND_FILL.items() if k != "Lemma") + STATUS_LEGEND
@@ -1994,8 +2095,7 @@ def main():
         out, items, {l: it["uses"] for l, it in items.items()},
         {l: it["uses_proof"] for l, it in items.items()}, cites, bib, pages, locs,
         ROOT.parent / "myst", KIND_ABBR,
-        trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
-                                           tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
+        trees=main_trees.get,
         legend=tree_legend + STATUS_LEGEND, labels=label_of_page, formal_of=formal_of,
         status_of=lambda label: STATUS.get(label), too_large=too_large_tree,
         quoted=quoted)
@@ -2027,10 +2127,11 @@ def main():
             if f["label"] in items:
                 illustrated.setdefault(target, []).append(f["label"])
 
+    on_page = {name: by_id(pages[name]) for name in labels_on}
     for label, it in items.items():
         if it["kind"] in NOT_STATEMENTS:
             continue
-        el = pages[it["page"]].find(id=label)
+        el = on_page[it["page"]].get(label)
         nxt = el.find_next_sibling() if el else None
         if not el or (nxt is not None and "dep-links" in (nxt.get("class") or [])):
             continue
