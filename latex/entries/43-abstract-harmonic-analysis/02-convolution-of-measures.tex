@@ -32,7 +32,7 @@ $\mu\otimes\nu$ under the multiplication $M\times M\to M$, $(x,y)\mapsto xy$. So
 \end{definition}
 
 \begin{proposition}[Integrals for convolutions]\label{prop:integrals-for-convolutions}
-\uses{def:convolution-of-measures, def:lebesgue-integral, def:integrable-function}
+\uses{def:convolution-of-measures, def:lebesgue-integral, def:integrable-function, def:strongly-measurable-map}
 \source{\cite[p.~302, formula~(5)]{Cohn2013} (for bounded Borel functions and finite measures)}
 Let $\mu$ and $\nu$ be s-finite measures on $\mathcal{M}$.
 \begin{enumerate}
@@ -54,7 +54,7 @@ So (1) is Tonelli's theorem, and (2) is Fubini's theorem together with (1) for t
 \end{proof}
 
 \begin{theorem}[Rules for the convolution of measures]\label{thm:rules-for-convolution-of-measures}
-\uses{def:convolution-of-measures}
+\uses{def:convolution-of-measures, def:probability-space}
 \source{\cite[Lemma~1.30, p.~26]{Kallenberg2021} (items (2) and (3)); \cite[Proposition~9.4.6, p.~302]{Cohn2013} (associativity)}
 Let $\mu$, $\nu$, and $\varrho$ be s-finite measures on $\mathcal{M}$.
 \begin{enumerate}
@@ -161,7 +161,7 @@ So $(f*g)(x)=\int f(xy^{-1})\,g(y)\,d\lambda(y)=(g*f)(x)$.
 \end{proof}
 
 \begin{example}[Convolutions of measures]\label{ex:convolutions-of-measures}
-\uses{thm:rules-for-convolution-of-measures, thm:convolution-of-densities}
+\uses{thm:rules-for-convolution-of-measures, thm:convolution-of-densities, def:probability-space, def:haar-measure}
 \begin{enumerate}
 \item On a countable group with the counting measure $\lambda$ every measure $\mu$ has the density $x\mapsto\mu(\{x\})$. So
   $(\mu*\nu)(\{x\})=\sum_y\mu(\{y\})\,\nu(\{y^{-1}x\})$.
