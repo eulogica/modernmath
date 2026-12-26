@@ -96,7 +96,11 @@ distributions whose derivatives of order $m$ vanish are the polynomials of degre
 and they proved that the quotient of the space by these polynomials is complete
 {cite:p}`DenyLions1954`.
 
-The polynomial of {prf:ref}`lem-polynomial-prescribed-means` and the proof of
+Bramble and Hilbert showed in 1970 that, on a bounded domain with a strong cone property, the seminorm $|u|_{k,p}$ is equivalent
+to the norm of the quotient of $W^{k,p}(\Omega)$ by the polynomials of degree less than $k$. For this they used the polynomial of
+{prf:ref}`lem-polynomial-prescribed-means`, which they quoted from a book of Morrey. They deduced a bound for the linear
+functionals that vanish on these polynomials, in order to estimate errors of approximation (p. 114 of {cite}`BrambleHilbert1970`).
+The polynomial and the proof of
 {prf:ref}`thm-polynomial-approximation-sobolev`(1) by repeated use of an inequality for functions
 with mean value zero are taken from a note of Verfürth. He constructed the polynomial by a
 recursion that begins with the terms of highest degree. His aim was to obtain explicit constants

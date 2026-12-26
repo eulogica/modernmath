@@ -247,8 +247,8 @@ had given it before in the case of two dimensions (pp. 361–362 of {cite}`Beltr
 the metric of the half-plane. Beltrami showed in the same memoir that the geometry of these
 spaces agrees with the non-Euclidean geometry of Lobachevsky and Bolyai (pp. 368–370 of {cite}`Beltrami1869`).
 
-That geometry had been developed on an axiomatic basis, by Gauss, who did not publish his results, and by János Bolyai and Lobachevsky, whose works appeared about 1830; Lobachevsky's came
-first (Section 2 of {cite}`CannonFloydKenyonParry1997`).
+That geometry had been developed on an axiomatic basis, by Gauss, who did not publish his results, and by János Bolyai and Lobachevsky, whose
+works appeared in 1832 and in 1829 (Section 2 of {cite}`CannonFloydKenyonParry1997`, pp. 9–10 of {cite}`Milnor1982`).
 
 Poincaré met the half-plane in the theory of automorphic functions. In a note of 1881 on Kleinian groups he used the
 half-space above a plane, with spheres centred on the plane as its planes and half the logarithm of a cross-ratio as

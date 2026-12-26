@@ -184,8 +184,9 @@ coercive bilinear form that need not be symmetric. In 1965 he applied the theore
 equations with discontinuous coefficients and to the capacities and capacitary potentials of sets,
 and he referred to a note of 1964 for its proof. He stated it for the cone of the directions that
 lead from the solution into the convex set, and he deduced a version for convex sets of functions
-with prescribed boundary values {cite:p}`Stampacchia1965`. In a lecture at the International
-Congress of Mathematicians of 1970 he called this the first existence theorem for variational
+with prescribed boundary values {cite:p}`Stampacchia1965`. Lions and Stampacchia gave a proof by contractions in 1967, and noted
+that the first proof had been different (Theorem 2.1, pp. 494–496, and Remark 2.2, p. 499 of {cite}`LionsStampacchia1967`). In a
+lecture at the International Congress of Mathematicians of 1970 Stampacchia called this the first existence theorem for variational
 inequalities, and he presented its extension to monotone operators on reflexive Banach spaces,
 which he credited to Hartman and himself and to Browder {cite:p}`Stampacchia1971`. According to
 Brezis, his theorem is the starting point of the theory of variational inequalities, which has

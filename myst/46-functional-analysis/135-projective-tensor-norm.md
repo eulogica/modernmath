@@ -243,7 +243,9 @@ $\mathbb{F}\mathbin{\widehat\otimes_\pi}G$.
 
 Norms on tensor products of Banach spaces were studied by Schatten and von Neumann before the work of Grothendieck. According to the
 survey of Pisier, the characteristic property of the largest cross norm, that the dual space of $E\otimes_\pi G$ is the space of bounded
-bilinear forms on $E\times G$, is already in Schatten's book of 1950 {cite:p}`Schatten1950`; see Section 3 of {cite}`Pisier2012`. In his Résumé
+bilinear forms on $E\times G$, is already in Schatten's book of 1950 (Theorem 3.2, p. 47 of {cite}`Schatten1950`); see Section 3
+of {cite}`Pisier2012`. Schatten defines this norm as an infimum, and proves that it is the greatest cross norm (Definition 2.5, p.
+36, and Theorem 2.3, p. 38 of {cite}`Schatten1950`). In his Résumé
 of 1953 Grothendieck called a norm on the tensor product of two Banach spaces *raisonnable* if it and its dual norm satisfy the
 inequality for elementary tensors. He showed that there is a largest reasonable norm, which is the projective norm, and he gave the
 descriptions by bilinear forms and as an infimum (§1, no. 1, Théorème 1 of {cite}`Grothendieck1953Resume`). The universal property is his

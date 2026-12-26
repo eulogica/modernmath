@@ -98,14 +98,17 @@ with $a_i=1$. So the sum of the corresponding integers is one of the numbers $1,
 Erdős, Ginzburg, and Ziv proved {prf:ref}`thm-erdos-ginzburg-ziv` in 1961 in a short note. For a prime number they use a
 lemma on the sums of residue classes, which they prove by induction, and they reduce the general case to this one as it is done here. They say
 that N. G. de Bruijn gave a similar proof, and that the same proof gives {prf:ref}`thm-erdos-ginzburg-ziv-groups`. They say that they
-do not know whether it holds for groups that are not abelian {cite:p}`ErdosGinzburgZiv1961`. According to Gao, Li, and Qu, this question was answered by
-Olson in 1976: if $G$ is a finite group with $n$ elements, then among any $2n-1$ elements of $G$ there are $n$ whose product, in a suitable order,
-is $1$ (Section 1 of {cite}`GaoLiQu2021`). We have not seen the paper of Olson.
+do not know whether it holds for groups that are not abelian {cite:p}`ErdosGinzburgZiv1961`. Olson answered this question in 1976:
+if $G$ is a finite group with $n$ elements, then among any $2n-1$ elements of $G$ there are $n$ whose product, in a suitable
+order, is $1$ (Corollary, p. 57 of {cite}`Olson1976`, Section 1 of {cite}`GaoLiQu2021`). He credits the case of solvable groups to
+Erdős, Ginzburg, and Ziv (Section 1, p. 52 of {cite}`Olson1976`). Olson also conjectured that one can find $n$ elements whose
+product is $1$ in the order in which they are given, and he says that this is not known even for solvable groups (p. 57 of
+{cite}`Olson1976`).
 
 Alon and Dubiner collected five proofs of the theorem. The proof of {prf:ref}`lem-erdos-ginzburg-ziv-prime` given here is the first of
 them. They call it the original proof, based on a special case of the Cauchy–Davenport theorem. The second one uses the theorem of
 Chevalley and Warning on the number of the common zeros of polynomials over a finite field. They also study the analogous question for
-the groups $(\mathbb{Z}/n\mathbb{Z})^d$ (1 and 2 of {cite}`AlonDubiner1993`).
+the groups $(\mathbb{Z}/n\mathbb{Z})^d$ (Sections 1 and 2 of {cite}`AlonDubiner1993`).
 
 % formalisation-note
 

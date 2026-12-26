@@ -27,7 +27,7 @@ the derivative $\partial^\beta(x^\alpha/\alpha!)$ is $1$ if $\alpha=\beta$ and $
 
 \begin{lemma}[Polynomials with prescribed means of the derivatives]\label{lem:polynomial-prescribed-means}
 \uses{def:weak-derivative-higher-order}
-\origin{\cite[Section~2]{Verfurth1999} (for bounded $\Omega$ and $u$ with square integrable derivatives, without the uniqueness)}
+\origin{\cite[Section~2]{Verfurth1999} (for bounded $\Omega$ and $u$ with square integrable derivatives, without the uniqueness); \cite[Lemma~1, p.~114]{BrambleHilbert1970} (for $S=\Omega$, quoted from a book of Morrey)}
 Let $S\subseteq\Omega$ be a bounded measurable set with $|S|>0$, let $k\ge1$, and let $u$ be a $k-1$ times weakly differentiable function on $\Omega$ whose derivatives $\partial^\beta u$ with $|\beta|<k$ are integrable on $S$.
 \begin{enumerate}
 \item There is exactly one polynomial $P_ku\in\mathcal P_{<k}$ with
@@ -48,7 +48,7 @@ and $\partial^\beta P$ is the constant $c\,\beta!$, so $\int_S\partial^\beta P\,
 
 \begin{theorem}[Approximation by polynomials]\label{thm:polynomial-approximation-sobolev}
 \uses{def:sobolev-space-higher-order, def:lipschitz-domain, def:connected-space, lem:polynomial-prescribed-means}
-\origin{\cite[(1.1), Sections~3 and~5]{Verfurth1999} (item (1) for $n\ge2$ and $S=\Omega$, with the factor $d^{k-j}$: for $p=2$, and in outline for $1<p<\infty$, with explicit constants for $p\ge2$ only)}
+\origin{\cite[(1.1), Sections~3 and~5]{Verfurth1999} (item (1) for $n\ge2$ and $S=\Omega$, with the factor $d^{k-j}$: for $p=2$, and in outline for $1<p<\infty$, with explicit constants for $p\ge2$ only); \cite[Lemma~2 and Theorems~1 and~2, p.~114]{BrambleHilbert1970} (items (2) and (3) for $S=\Omega$, $p<\infty$, domains with a strong cone property, and linear functionals)}
 Let $\Omega$ be bounded, let $S\subseteq\Omega$ be a measurable set with $|S|>0$, let $k\ge1$ and $1\le p\le\infty$, and let $P_ku$ be the polynomial of Lemma~\ref{lem:polynomial-prescribed-means} for the set $S$.
 \begin{enumerate}
 \item Let $\Omega$ be convex with diameter $d$, and let $\kappa=\omega_nd^n/|S|$. There is a constant $C$ that depends only on $n$ and $k$ such that
@@ -94,7 +94,7 @@ If $[a,b]$ is divided into intervals of length at most $h$, the piecewise linear
 
 Deny and Lions considered in 1954, for a connected open set and an integer $m$, the space of the distributions whose derivatives of order $m$ belong to a given space. They observed that the distributions whose derivatives of order $m$ vanish are the polynomials of degree at most $m-1$, and they proved that the quotient of the space by these polynomials is complete \cite{DenyLions1954}.
 
-The polynomial of Lemma~\ref{lem:polynomial-prescribed-means} and the proof of Theorem~\ref{thm:polynomial-approximation-sobolev}(1) by repeated use of an inequality for functions with mean value zero are taken from a note of Verfürth. He constructed the polynomial by a recursion that begins with the terms of highest degree. His aim was to obtain explicit constants that do not depend on the shape of
+Bramble and Hilbert showed in 1970 that, on a bounded domain with a strong cone property, the seminorm $|u|_{k,p}$ is equivalent to the norm of the quotient of $W^{k,p}(\Omega)$ by the polynomials of degree less than $k$. For this they used the polynomial of Lemma~\ref{lem:polynomial-prescribed-means}, which they quoted from a book of Morrey. They deduced a bound for the linear functionals that vanish on these polynomials, in order to estimate errors of approximation \cite[p.~114]{BrambleHilbert1970}. The polynomial and the proof of Theorem~\ref{thm:polynomial-approximation-sobolev}(1) by repeated use of an inequality for functions with mean value zero are taken from a note of Verfürth. He constructed the polynomial by a recursion that begins with the terms of highest degree. His aim was to obtain explicit constants that do not depend on the shape of
 a convex set, for use in error estimates for the finite element method, and he treated also sets that are star-shaped with respect to a point \cite{Verfurth1999}.
 
 % formalisation-note

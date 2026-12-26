@@ -69,8 +69,9 @@ attempts by Wallis, Saccheri, and Lambert, among others, to prove it, Gauss, Já
 which it fails. Bolyai had the foundations by 1823, and Lobachevsky was the first to publish, in 1829
 (Section 2 of {cite}`CannonFloydKenyonParry1997`).
 
-In 1868 Beltrami showed that this geometry is the one of the surfaces and spaces of constant negative curvature, and gave
-analytic models of it {cite:p}`Beltrami1869`. The line element of the disc is a special case of a formula in Riemann's
+In 1868 Beltrami showed that this geometry is the one of the surfaces and spaces of constant negative curvature, and gave analytic
+models of it {cite:p}`Beltrami1869`. The name hyperbolic geometry is due to Klein, in 1871 (p. 11 of {cite}`Milnor1982`).
+The line element of the disc is a special case of a formula in Riemann's
 lecture of 1854 {cite:p}`Riemann1868`. Poincaré used the upper half-plane in his theory of Fuchsian groups, and noted
 that Lobachevsky's theorems hold in it (Section II of {cite}`Poincare1882`); the half-space of dimension $3$ is in a note of 1881 on Kleinian groups
 {cite:p}`Poincare1881`. The memoir on Fuchsian groups also shows how a polygon whose sides are matched in pairs generates such a group

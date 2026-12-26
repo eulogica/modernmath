@@ -165,7 +165,7 @@ equations are $k\lambda_0=v\lambda_1$ and $(k-1)\lambda_1=(v-1)\lambda_2$ with $
 
 \begin{theorem}[Fisher's inequality]\label{thm:fisher-inequality}
 \uses{def:block-design}
-\origin{\cite[Chapter~14, Section~2]{HandbookCombinatorics1995}}
+\origin{\cite[Chapter~14, Section~2]{HandbookCombinatorics1995}; \cite[Section~1, pp.~53--54]{Fisher1940} (in the form $r\geq k$); \cite[pp.~619--620]{Bose1949}}
 A $2$-$(v,k,\lambda)$ design with $k<v$ has at least $v$ blocks.
 \end{theorem}
 
@@ -220,9 +220,12 @@ harder to prove.
 \history
 
 Block designs were studied in statistics under the name of balanced incomplete block designs. There the points were called varieties, and
-the word incomplete meant the condition $k<v$ \cite[Chapter~14, Section~1]{HandbookCombinatorics1995}. The inequality of
-Theorem~\ref{thm:fisher-inequality} is named after Fisher. The proof with the matrix $AA^{\mathsf T}$ is a standard argument that also
-gives more general results \cite[Chapter~14, Section~2]{HandbookCombinatorics1995}.
+the word incomplete meant the condition $k<v$ \cite[Chapter~14, Section~1]{HandbookCombinatorics1995}. Fisher proved the
+inequality of Theorem~\ref{thm:fisher-inequality} in 1940, in the form $r\geq k$. He considered the numbers of points that the
+other blocks have in common with one block, and he used that a sum of squares of their differences is not negative
+\cite[Section~1, pp.~53--54]{Fisher1940}. Bose gave a short proof with the determinant of the matrix $AA^{\mathsf T}$ in 1949
+\cite[pp.~619--620]{Bose1949}. Arguments with this matrix also give more general results \cite[Chapter~14,
+Section~2]{HandbookCombinatorics1995}.
 
 The question whether there are Steiner systems with given parameters goes back to work of Plücker in 1835, Kirkman in 1846, and Steiner in
 1853 \cite[Section~1]{Keevash2014}. In 1847 Kirkman proved that Steiner triple systems exist for all numbers of points that are allowed by

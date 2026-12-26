@@ -391,7 +391,9 @@ from 1892 excludes it (Chapter 13, Section 6 of {cite}`HandbookCombinatorics1995
 which the theorem of Desargues fails {cite:p}`VeblenWedderburn1907`. These planes are not isomorphic to the plane over a field
 (Chapter 13, Theorem 2.7 of {cite}`HandbookCombinatorics1995`).
 
-{prf:ref}`def-projective-plane` is the one of the notes of Cameron (Section 2.1 of {cite}`Cameron1991`). The notes of Moorhouse contain a
+{prf:ref}`def-projective-plane` is the one of the notes of Cameron (Section 2.1 of {cite}`Cameron1991`). Hall used the same three
+axioms in 1943, in a paper on the planes in which the theorem of Desargues may fail (Section 2, p. 231 of {cite}`Hall1943`).
+The notes of Moorhouse contain a
 list of all configurations with the properties (1) and (2), from which {prf:ref}`prop-projective-plane-conditions` can be read off
 (Proposition 9.1 of {cite}`Moorhouse2007`). The last condition of this proposition is the form that Bright, Cheung, Stevens, Kotsireas, and
 Ganesh use (Section 2 of {cite}`BrightCheungStevensKotsireasGanesh2021`).

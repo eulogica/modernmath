@@ -312,7 +312,12 @@ $f\geq0$ is continuous on $[0,\infty)$ and has an analytic continuation as above
 $0\leq S\leq T$ implies $f(S)\leq f(T)$ (Satz 2 of {cite}`Heinz1951`). For the powers Heinz stated this as an inequality for vectors: if
 $\|Sx\|\leq\|Tx\|$ for all $x$ in the domain of $T$, then $\|S^px\|\leq\|T^px\|$ for all $x$ in the domain of $T^p$ and $0\leq p\leq1$
 (Satz 3 of {cite}`Heinz1951`). Heinz credits to Rellich the fact that the inverse reverses the order (Hilfssatz 4 of {cite}`Heinz1951`). In 1952
-Kato gave an elementary proof of the inequality for the powers (Theorem 2 of {cite}`Kato1952`). Takesaki's book calls
+Kato gave an elementary proof of the inequality for the powers (Theorem 2 of {cite}`Kato1952`). Bendat and Sherman gave another
+proof in 1955 of Löwner's result that operator monotone functions are analytic, and showed that a function $f$ on an open interval
+is operator convex if and only if the quotients $(f(x)-f(x_0))/(x-x_0)$ are operator monotone functions of $x$ for all $x_0$
+(Theorem 2.7, p. 62, and Theorem 3.3, p. 69 of {cite}`BendatSherman1955`). In a note of 1972 Pedersen proved the inequality for
+the powers by showing that the set of the exponents for which it holds is closed and convex (Theorem, p. 309 of
+{cite}`Pedersen1972b`). Takesaki's book calls
 {prf:ref}`thm-loewner-heinz` the Löwner–Heinz theorem and credits the proof given there to Pedersen (Chapter I,
 Notes of {cite}`Takesaki1979`). The proof on this page, with the integral of the functions $\lambda/(s+\lambda)$, is the one in Pedersen's book
 (1.3.7 and 1.3.8 of {cite}`Pedersen2018`), and the treatment of convexity follows the course of Carlen (Section 2 of {cite}`Carlen2010`).

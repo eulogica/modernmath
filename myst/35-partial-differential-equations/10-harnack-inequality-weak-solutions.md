@@ -294,19 +294,20 @@ On the interval $(0,\pi)$ the function $u(x)=\sin x$ satisfies $-u''-u=0$ and ta
 
 In 1887 Harnack proved an inequality of this kind for nonnegative harmonic functions of two
 variables {cite:p}`Harnack1887`. For equations in divergence form with bounded measurable
-coefficients the inequality is a theorem of Moser of 1961. In a paper of 1963 it is quoted
-together with Moser's remark that the Hölder continuity of the solutions follows from it
+coefficients the inequality is a theorem of Moser of 1961 (Theorem 1, p. 578 of {cite}`Moser1961`). Moser also shows that the
+Hölder continuity of the solutions follows from it (§5, p. 587 of {cite}`Moser1961`), and both facts are quoted in a paper of 1963
 {cite:p}`LittmanStampacchiaWeinberger1963`. Nash had stated a Harnack inequality for nonnegative
 solutions in 1958, in the appendix of the paper on the continuity of solutions, without a detailed
 proof {cite:p}`Nash1958`.
 
 Stampacchia proved the inequality for equations with terms of lower order and with a right-hand
-side {cite:p}`Stampacchia1965`. The weak Harnack inequality for supersolutions is due to
-Trudinger, according to the historical notes of Gilbarg and Trudinger, whose proof is followed
-here in its main lines {cite:p}`GilbargTrudinger2001`. Trudinger extended it to equations that are
+side {cite:p}`Stampacchia1965`. Moser's paper contains a weak Harnack inequality for positive supersolutions, for equations
+without terms of lower order (Theorem 3, p. 582 of {cite}`Moser1961`). The historical notes of Gilbarg and Trudinger credit the
+weak Harnack inequality for supersolutions to Trudinger. Their proof is followed here in its main lines
+{cite:p}`GilbargTrudinger2001`. Trudinger extended it to equations that are
 not uniformly elliptic {cite:p}`Trudinger1973`. The passage from negative to positive powers rests
-on the exponential integrability of the logarithm of the solution. The lemma behind it is a
-theorem of John and Nirenberg, and the proof given here is that of the same book.
+on the exponential integrability of the logarithm of the solution. The lemma behind it is a theorem of John and Nirenberg (Lemma
+1', p. 417 of {cite}`JohnNirenberg1961`), and the proof given here is that of the book of Gilbarg and Trudinger.
 
 Chicco proved the strong maximum principle for weak subsolutions with a positive maximum in 1967,
 by comparison with solutions on small balls {cite:p}`Chicco1967`. In Trudinger's paper it is a

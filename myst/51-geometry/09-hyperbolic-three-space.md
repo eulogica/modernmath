@@ -263,7 +263,10 @@ and {prf:ref}`def-sl2c-action` gives the same expression for $A\iota(z)$, with $
 % history
 
 Poincaré found the action of $\operatorname{SL}_2(\mathbb{C})$ on the half-space. In a note of 1881 he extends the linear fractional substitutions of a complex variable to the half-space above
-the plane, and uses the geometry of the half-space, which is that of Lobachevsky, to study Kleinian groups, the discrete groups of such substitutions {cite:p}`Poincare1881`. The extension of the action from the
+the plane, and uses the geometry of the half-space, which is that of Lobachevsky, to study Kleinian groups, the discrete groups of
+such substitutions {cite:p}`Poincare1881`. According to Milnor, Poincaré showed in 1883 that the isometries of the space that
+preserve the orientation form the group $\operatorname{PSL}_2(\mathbb{C})$ (p. 12 of {cite}`Milnor1982`).
+The extension of the action from the
 plane to the half-space is called the Poincaré extension (Section 36.2 of {cite}`Voight2021`).
 
 The page follows Voight's book, which writes the points of the half-space as quaternions. The formula for the action, its transitivity, and its kernel are there

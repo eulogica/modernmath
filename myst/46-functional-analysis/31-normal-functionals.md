@@ -225,8 +225,8 @@ strictly finer one on $B(H)$ when $H$ is infinite-dimensional, as Chirvasitu obs
 
 Trace-class operators and their duality with the compact and with the bounded operators were
 studied by Schatten and von Neumann in the 1940s, within a theory of norms on tensor products
-{cite:p}`SchattenvonNeumann1946`; the results are set out in Schatten's book of 1950
-{cite:p}`Schatten1950`. In the same year Dixmier studied the linear functionals on $B(H)$
+{cite:p}`SchattenvonNeumann1946`; the results are set out in Schatten's book of 1950 (Theorems 5.11–5.15, pp. 116–120 of
+{cite}`Schatten1950`). In the same year Dixmier studied the linear functionals on $B(H)$
 {cite:p}`Dixmier1950`.
 
 The characterisation of the normal functionals on an arbitrary von Neumann algebra is due to

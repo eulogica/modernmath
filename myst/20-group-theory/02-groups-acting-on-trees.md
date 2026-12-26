@@ -154,8 +154,8 @@ system of elements of a free group can be changed step by step into a reduced sy
 generates the same subgroup and is independent, so that a finitely generated subgroup of a free
 group is free {cite:p}`Nielsen1921`. In 1927 Schreier proved that every subgroup of a free group
 is free ({prf:ref}`thm-schreier`), with a formula for its rank when the index is finite, and
-constructed the free product of a family of groups with an amalgamated subgroup in the same
-paper {cite:p}`Schreier1927`. Kurosh treated the free products of cyclic groups in 1933, and
+constructed the free product of a family of groups with an amalgamated subgroup in the same paper (§4, p. 179, and §1, pp. 164–168
+of {cite}`Schreier1927`). Kurosh treated the free products of cyclic groups in 1933, and
 determined the subgroups of all free products in 1934 {cite:p}`Kurosch1934`; this is
 {prf:ref}`thm-kurosh`. The HNN extensions are named after Higman, B. H. Neumann, and Hanna
 Neumann, who embedded a group with two isomorphic subgroups into a larger group in which the two

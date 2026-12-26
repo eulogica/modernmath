@@ -279,8 +279,12 @@ he and Kondrachov had proved before that functions of $n$ variables with derivat
 sufficiently high order in $L^p$ have continuous derivatives of lower order {cite:p}`Sobolev1938`.
 The Hölder estimates of {prf:ref}`thm-morrey-dirichlet-growth` and
 {prf:ref}`thm-morrey-inequality` are due to Morrey. Gilbarg and Trudinger refer for both to a
-paper that he published in 1938 on the solutions of quasilinear elliptic equations
-{cite:p}`GilbargTrudinger2001`, and Hunter dates the inequality to 1940 {cite:p}`Hunter2014`.
+paper that he published in 1938 on the solutions of quasilinear elliptic equations {cite:p}`GilbargTrudinger2001`, and Hunter
+dates the inequality to 1940 {cite:p}`Hunter2014`. The paper of 1938 has the growth theorem for functions of two variables, with
+square integrals of the derivatives over circles (§2, Lemma 1, p. 134 of {cite}`Morrey1938`). A paper of 1940 repeats it, with a
+remark on the growth condition for more variables (Theorem 15.1, p. 449, and p. 450 of {cite}`Morrey1940`). It also says that
+functions of $n$ variables with derivatives in $L^p$ agree almost everywhere with continuous functions if $p>n$, and it gives
+examples which show that this fails for $p\le n$ (Section 12, p. 447 of {cite}`Morrey1940`).
 Nirenberg sketched an elementary proof for $p>n$ in his lectures, published in 1959, and
 attributed it to Morrey {cite:p}`Nirenberg1959`.
 

@@ -128,7 +128,9 @@ Indeed, both sides are given by $m\circ(\alpha,\gamma)$ where $s_1\le\frac12$ an
 The letter H stands for Hopf (Section 3.C of {cite}`Hatcher2002`; Section 4.5 of
 {cite}`tomDieck2008`). Tom Dieck writes that Hopf studied the algebraic structure that the
 multiplication gives on the homology and the cohomology of such a space (Section 19.6, p. 485 of
-{cite}`tomDieck2008`). In the book of Hu, from 1959, a homotopy unit of a continuous
+{cite}`tomDieck2008`). Serre used the term in 1951, for a space with a multiplication and an idempotent point whose translations
+are homotopic to the identity map relative to this point, and proved that the spaces of loops are H-spaces (Chapter IV, Section 1,
+p. 474 of {cite}`Serre1951`). In the book of Hu, from 1959, a homotopy unit of a continuous
 multiplication is an idempotent point whose translations are homotopic to the identity map
 relative to this point, as in {prf:ref}`def-h-space`. His first examples of H-spaces are the
 spaces of loops and the topological groups. He proves that the fundamental group of an H-space is

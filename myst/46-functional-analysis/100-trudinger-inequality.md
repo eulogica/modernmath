@@ -240,18 +240,21 @@ $\exp(\gamma|u|^{n/(n-1)})$ is integrable for all $\gamma>0$ when the potential 
 first order; he added that the applications to embedding theorems are obvious
 {cite:p}`Yudovich1961`. Peetre obtained in 1966 the borderline case of Sobolev's theorem in an
 equivalent form by interpolation of spaces, and expressed it by Orlicz spaces
-{cite:p}`Peetre1966`. {prf:ref}`thm-trudinger-inequality` appeared in a paper of Trudinger, as is
-said in the notes of the book that he wrote with Gilbarg {cite:p}`GilbargTrudinger2001`. The proof
-on this page follows this book.
+{cite:p}`Peetre1966`. {prf:ref}`thm-trudinger-inequality` is from a paper of Trudinger of 1967, which treats derivatives of order
+$k$ in $L^p$ with $kp=n$, states the result as an embedding into an Orlicz space, and shows that the exponent $n/(n-1)$ cannot be
+raised (Theorem 2, p. 478, and pp. 479–480 of {cite}`Trudinger1967`). The proof on this page follows the book that he wrote with
+Gilbarg {cite:p}`GilbargTrudinger2001`.
 
-John and Nirenberg proved that functions of bounded mean oscillation are exponentially integrable
-on balls; Gilbarg and Trudinger prove a form of their theorem for functions whose gradients
+In 1961 John and Nirenberg defined the mean oscillation of a function on the subcubes of a cube, proved that functions of bounded
+mean oscillation are exponentially integrable, and gave the logarithm as an example (§1, pp. 415–417 of
+{cite}`JohnNirenberg1961`). Gilbarg and Trudinger prove a form of their theorem for functions whose gradients
 satisfy a growth condition {cite:p}`GilbargTrudinger2001`. Fefferman and Stein identified the
 space of these functions, modulo the constant functions, with the dual of the Hardy space $H^1$,
 as Bourdaud recalls in his study of its subspaces, whose definition of $\mathrm{BMO}$ is used here
 {cite:p}`Bourdaud2002`. The unbounded functions in {prf:ref}`ex-log-log-sobolev` are taken, with
-small changes, from the lecture notes of Hunter {cite:p}`Hunter2014` and the book of Brezis
-{cite:p}`Brezis2011`.
+small changes, from the lecture notes of Hunter {cite:p}`Hunter2014` and the book of Brezis {cite:p}`Brezis2011`. De Figueiredo,
+Moreira dos Santos, and Miyagaki describe the radial functions in Sobolev spaces on a ball by functions of one variable, as in
+{prf:ref}`lem-radial-weak-derivative` (Section 2 of {cite}`deFigueiredoDosSantosMiyagaki2011`).
 
 % formalisation-note
 
