@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, summability, the area 40-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, Cauchy's condensation test, and the p-series."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -12,8 +12,16 @@ with U.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+*40Axx Convergence and divergence of infinite limiting processes* treats [summable families in commutative monoids with a topology, and the comparison of families of nonnegative numbers](#sec-summable-families), [geometric series, the comparison with them, and the tests of Leibniz and Dirichlet](#sec-geometric-series), and [the series of the powers $n^{-p}$ with Cauchy's condensation test](#sec-p-series). Unconditional convergence in Banach spaces is on [](#sec-unconditional-bases).
+
+**Conventions.** The set $\mathbb{N}$ of natural numbers contains $0$. The sum of a family is the limit of its
+sums over finite sets of indices, which are ordered by inclusion ({prf:ref}`def-has-sum`). The sum of a series is the
+limit of its partial sums, which are the sums of its first $n$ terms. If the family of the terms of a series is summable,
+the series converges to the sum of the family ({prf:ref}`prop-summable-series`), but a series can converge
+without this. For series of nonnegative numbers
+the two notions agree ({prf:ref}`lem-nonnegative-families`).
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +29,14 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Cauchy's textbook of 1821 has a chapter on series, with the definition of convergence by partial sums, Cauchy's
+criterion, and all the tests on the pages of this area except Dirichlet's (Chapter VI of {cite}`Cauchy1821`). Bourbaki remarks that the
+principles of the theory are given there correctly for the first time (Historical Note to Chapter IV,
+p. 413 of {cite}`Bourbaki1989`), and defines the sum of a family in a Hausdorff commutative topological group as a limit over the finite sets
+of indices (Chapter III, §5 of {cite}`Bourbaki1989`). The histories of the pages give the details.
 
 % formalisation-note
 

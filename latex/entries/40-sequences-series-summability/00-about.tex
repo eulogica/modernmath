@@ -7,8 +7,27 @@ with U.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/40-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+\emph{40Axx Convergence and divergence of infinite limiting processes} treats summable families in commutative
+monoids with a topology, and the comparison of families of nonnegative numbers (Page~\ref{sec:summable-families}),
+geometric series, the comparison with them, and the tests of Leibniz and Dirichlet (Page~\ref{sec:geometric-series}),
+and the series of the powers $n^{-p}$ with Cauchy's condensation test (Page~\ref{sec:p-series}). Unconditional convergence in Banach spaces is on Page~\ref{sec:unconditional-bases}.
+
+\paragraph{Conventions.} The set $\mathbb{N}$ of natural numbers contains $0$. The sum of a family is the limit of its
+sums over finite sets of indices, which are ordered by inclusion (Definition~\ref{def:has-sum}). The sum of a series is the
+limit of its partial sums, which are the sums of its first $n$ terms. If the family of the terms of a series is summable,
+the series converges to the sum of the family (Proposition~\ref{prop:summable-series}), but a series can converge
+without this. For series of nonnegative numbers
+the two notions agree (Lemma~\ref{lem:nonnegative-families}).
+
+\history
+
+Cauchy's textbook of 1821 has a chapter on series, with the definition of convergence by partial sums, Cauchy's
+criterion, and all the tests on the pages of this area except Dirichlet's \cite[Chapter~VI]{Cauchy1821}. Bourbaki remarks that the
+principles of the theory are given there correctly for the first time \cite[Historical Note to Chapter~IV,
+p.~413]{Bourbaki1989}, and defines the sum of a family in a Hausdorff commutative topological group as a limit over the finite sets
+of indices \cite[Chapter~III, \S5]{Bourbaki1989}. The histories of the pages give the details.
 
 % formalisation-note
 

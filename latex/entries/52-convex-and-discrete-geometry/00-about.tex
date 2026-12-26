@@ -7,8 +7,33 @@ with W.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/52-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+\emph{52Axx General convexity} treats convex sets, convex hulls, and convex combinations
+(Page~\ref{sec:convex-sets}), Carathéodory's theorem, Radon's theorem, and Helly's theorem
+(Page~\ref{sec:caratheodory-radon-helly}), and convex functions with Jensen's inequality
+(Page~\ref{sec:convex-functions}). The extreme points of compact convex sets in topological
+vector spaces are on Page~\ref{sec:extreme-points}.
+
+\paragraph{Conventions.} Semirings and semimodules are those of Definitions~\ref{def:semiring}
+and~\ref{def:semimodule}, and a semimodule is a left semimodule. The product of a scalar $a$ and
+an element $x$ of a semimodule is written $a\cdot x$. The semimodules over a field are its vector
+spaces, because $(-1)\cdot x$ is an additive inverse of $x$. A semiring with a partial order is a
+semiring together with any partial order on it, which need not be compatible with the operations.
+An ordered field is that of Definition~\ref{def:ordered-field}, and its order is total.
+Ordered vector spaces over an ordered field are those of Definition~\ref{def:ordered-vector-space},
+and their order need not be total. The dimension of a vector
+space is that of Definition~\ref{def:dimension}. The convex hull of a set $s$ is written
+$\operatorname{conv}_K(s)$.
+
+\history
+
+Minkowski studied convex bodies in his book on the geometry of numbers of 1896
+\cite[Section~52, pp.~200--201]{Minkowski1896}, and Jensen introduced convex functions in 1905
+\cite[Preface]{Krantz2015}. In 1907 Carathéodory determined the smallest convex body that contains a certain
+curve, with a bound for the number of points in the convex combinations \cite[pp.~109--110]{Caratheodory1907b}.
+In 1921 Radon published the first proof of a theorem on common points of convex sets that Helly had found
+before the First World War \cite{Radon1921}, and Helly published his own proof in 1923 \cite{Helly1923}.
 
 % formalisation-note
 

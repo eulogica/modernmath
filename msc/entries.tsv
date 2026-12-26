@@ -325,6 +325,8 @@ stem	primary	secondary	note
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
 31-potential-theory/04-perron-method	31B20	31B05 31B25 35J25	the Dirichlet problem for the Laplace equation (35J25); subharmonic functions (31B05); regular boundary points (31B25)
+33-special-functions/01-gamma-function	33B15		the gamma function
+33-special-functions/02-beta-function	33B15		the beta function
 34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
 34-ordinary-differential-equations/02-gronwall	34A40		Grönwall's inequality
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
@@ -373,6 +375,9 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
+40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
+40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
+40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
@@ -532,6 +537,9 @@ stem	primary	secondary	note
 51-geometry/10-hyperbolic-polygons	51M10	52A55 51M25	convexity in hyperbolic geometry (52A55); area of polygons (51M25)
 51-geometry/11-dirichlet-domains	51M10	20H10 30F35	Fuchsian groups (20H10, 30F35)
 51-geometry/12-side-pairings	51M10	20H10 52C20 30F35	presentations of Fuchsian groups and triangle groups (20H10, 30F35); tilings of the hyperbolic plane (52C20)
+52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
+52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
+52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
