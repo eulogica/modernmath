@@ -26,7 +26,7 @@ and the values of complex measures are finite, as on Page~\ref{sec:signed-and-co
 
 \begin{definition}[Vector measures]\label{def:vector-measure}
 \uses{def:measure, def:normed-space}
-\source{\cite[Definition~I.1.1, pp.~1--2]{DiestelUhl1977}}
+\source{\cite[Section~4, p.~346]{Bartle1956}}
 A \emph{vector measure} on $X$ with values in $E$ is a function $m\colon\mathcal{A}\to E$ such that
 \[
 m\Big(\bigcup_{n=1}^{\infty}A_n\Big)=\sum_{n=1}^{\infty}m(A_n)
@@ -75,7 +75,7 @@ of disjoint sequences. By Theorem~\ref{thm:pi-lambda} it contains the $\sigma$-a
 
 \begin{definition}[Variation of a vector measure]\label{def:variation-of-vector-measure}
 \uses{def:vector-measure}
-\source{\cite[Definition~I.1.4]{DiestelUhl1977}; \cite[p.~338]{Bartle1956}}
+\source{\cite[p.~338]{Bartle1956}}
 Let $m$ be a vector measure on $X$ with values in $E$. The \emph{variation} of $m$ is the function $|m|\colon\mathcal{A}\to[0,\infty]$
 with
 \[
@@ -127,7 +127,7 @@ $\varphi^{-1}(\varphi(A_j))=A_j$, and so $\sum_j\|m(A_j)\|\leq|\varphi_*m|(B)$.
 
 \begin{definition}[Semivariation]\label{def:semivariation}
 \uses{def:vector-measure, def:variation-of-complex-measure, prop:rules-for-vector-measures, def:topological-dual}
-\source{\cite[Definition~I.1.4]{DiestelUhl1977}}
+\source{\cite[p.~338]{Bartle1956} (in an equivalent form, for the multiplication of vectors by scalars)}
 Let $m$ be a vector measure on $X$ with values in $E$. The \emph{semivariation} of $m$ is the function
 $\|m\|\colon\mathcal{A}\to[0,\infty]$ with
 \[
@@ -137,7 +137,8 @@ $\|m\|\colon\mathcal{A}\to[0,\infty]$ with
 
 \begin{theorem}[Vector measures are bounded]\label{thm:boundedness-of-vector-measures}
 \uses{def:semivariation, def:variation-of-vector-measure}
-\source{\cite[Proposition~I.1.11 and Corollaries~I.1.18 and~I.1.19]{DiestelUhl1977}}
+\source{\cite[pp.~338--339 and~346]{Bartle1956} (items (1) and~(3), and $\|m\|\leq|m|$);
+  \cite[Proposition~I.1.11 and Corollaries~I.1.18 and~I.1.19]{DiestelUhl1977} (items (2) and~(4))}
 Let $m$ be a vector measure on $X$ with values in $E$.
 \begin{enumerate}
 \item If $A$ and $B$ are measurable sets with $B\subseteq A$, then $\|m\|(B)\leq\|m\|(A)$. If $(A_n)$ is a sequence of measurable sets,
@@ -176,7 +177,7 @@ $C_j\subseteq A_{n_j}\setminus A_{n_{j+1}}$. But then the series $\sum_jm(C_j)$ 
 
 \begin{example}[Vector measures of infinite variation]\label{ex:vector-measures-of-infinite-variation}
 \uses{thm:variation-of-vector-measures, thm:boundedness-of-vector-measures, thm:lebesgue-measure, def:lebesgue-space}
-\source{\cite[Examples~I.1.6 and~I.1.16]{DiestelUhl1977} (for (2))}
+\source{\cite[p.~6]{DrewnowskiLipecki1995}}
 \begin{enumerate}
 \item Let $X=\{1,2,\dots\}$ with all subsets measurable, and let $E=c_0$ be the space of the sequences that tend to $0$, with its unit
   vectors $e_1,e_2,\dots$ and the supremum norm. The sequence $m(A)=\sum_{n\in A}\frac1ne_n$ is an element of $c_0$ for every
@@ -318,7 +319,9 @@ by Dinculeanu (1967). We have not seen these three works. Theorem~\ref{thm:absol
 
 The text follows Diestel and Uhl \cite[Sections~I.1, I.2, and~II.2]{DiestelUhl1977}, whose vector measures are finitely additive functions
 on an algebra of sets. Bartle \cite[Section~1]{Bartle1956} uses the word semivariation for a larger quantity, which depends on a bilinear
-map.
+map; for the multiplication of vectors by scalars it is the semivariation of Definition~\ref{def:semivariation}. Both vector measures of
+Example~\ref{ex:vector-measures-of-infinite-variation} are cases of examples in a paper of Drewnowski and Lipecki
+\cite[p.~6]{DrewnowskiLipecki1995}.
 
 % formalisation-note
 

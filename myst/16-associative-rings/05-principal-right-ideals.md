@@ -123,8 +123,9 @@ Princeton in 1936–37, which were published in 1960 with a foreword by Halperin
 theorem are the main content of their Part II, and it is Halperin who remarks that completeness,
 continuity, and irreducibility are not used.
 
-Pseudo-rank functions were introduced by Goodearl, whose book on regular rings has the
-definition given here (Chapter 16 of {cite}`Goodearl1979`); von Neumann's definition of rank
+Pseudo-rank functions were introduced by Goodearl (Chapter 16 of {cite}`Goodearl1979`), whose
+book on regular rings has the definition given here, as Ara states (Section 4 of
+{cite}`Ara2009`); von Neumann's definition of rank
 rings lists conditions of this kind. Goodearl's later survey starts from the coordinatisation
 theorem to explain the part that direct sum decompositions play in the theory (Section 1 of
 {cite}`Goodearl1995`). The text follows Part II of von Neumann's lectures

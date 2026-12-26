@@ -197,7 +197,7 @@ Propositions~\ref{prop:haar-measure-properties}(1) and~(2) and~\ref{prop:haar-me
 
 \begin{proposition}[Haar integral of an extension]\label{prop:haar-integral-extension}
 \uses{thm:haar-integral, def:short-exact-sequence-topological-groups, prop:short-exact-sequence-quotient}
-\source{\cite[Section~2.6, formula~(2.45) and Theorem~2.49]{Folland1995}}
+\source{\cite[Lemma~443O(a) and Theorem~443P(b)]{Fremlin2003Vol4}}
 Let $1\to A\xrightarrow{\varphi}G\xrightarrow{\psi}C\to1$ be a short exact
 sequence of locally compact groups
 (Definition~\ref{def:short-exact-sequence-topological-groups}), and let $\alpha$
@@ -214,7 +214,7 @@ is a left Haar integral on $G$.
 \end{proposition}
 
 \begin{proof}
-\source{\cite[Section~2.6, formula~(2.45) and Proposition~2.48]{Folland1995}}
+\source{\cite[Lemma~443O(a) and~(b)]{Fremlin2003Vol4}}
 By Proposition~\ref{prop:short-exact-sequence-quotient} we may assume that $A$
 is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$, and $\psi$
 the canonical projection. If $\psi(g)=\psi(g')$, then $g'=gb$ with $b\in A$, and
@@ -250,9 +250,9 @@ quotient.
 
 \begin{theorem}[Sets of positive Haar measure]\label{thm:positive-haar-measure}
 \uses{def:locally-compact-group, thm:haar-integral}
-\source{\cite[(11.11), (11.17)(i), (11.20), (11.22), and (15.8)]{HewittRoss1979};
-  \cite[(20.17)]{HewittRoss1979};
-  \cite[the footnote to the proof of (20.17)]{HewittRoss1979}}
+\source{\cite[Proposition~443D(b)]{Fremlin2003Vol4} (for $AB$); \cite{Stromberg1972} (for $AA^{-1}$);
+  \cite[(11.11), (11.17)(i), (11.20), (11.22), and (15.8)]{HewittRoss1979} (for the measure $\lambda$);
+  \cite[(20.17) and the footnote to its proof]{HewittRoss1979} (for the last claim)}
 Let $G$ be a locally compact group, $I$ a left Haar integral on $G$
 (Theorem~\ref{thm:haar-integral}), and $\lambda$ the left Haar measure that $I$
 defines on the Borel sets of $G$: for every open set $U\subseteq G$,
@@ -280,8 +280,7 @@ basis. Van Dantzig showed in 1932 that such groups are complete \cite{VanDantzig
 continuous homomorphisms with open ones, which had not always been kept apart, and studied when the homomorphism and
 isomorphism theorems of group theory hold for topological groups \cite{Freudenthal1936}. The open mapping
 theorem (Theorem~\ref{thm:open-mapping-locally-compact}) is attributed to Pontryagin by Moskowitz
-\cite[Introduction]{Moskowitz1967} and by Hewitt and Ross, who describe their version as a modification of a theorem of the
-book of Pontryagin \cite[Notes to Section~5]{HewittRoss1979}.
+\cite[Introduction]{Moskowitz1967}.
 
 Invariant integrals on particular groups had been used since the nineteenth century, and Peter and Weyl used one
 on compact Lie groups in 1927 \cite{PeterWeyl1927}. In 1933 Haar constructed an invariant measure on every locally compact
@@ -295,13 +294,14 @@ countability from the existence and the uniqueness, and more generally from the 
 
 Theorem~\ref{thm:positive-haar-measure} has its origin in a theorem of Steinhaus of 1920: the distances between
 the points of two measurable sets of positive measure contain a whole interval \cite{Steinhaus1920}. The version for
-locally compact groups is credited to Weil in the book of Hewitt and Ross, from which the statement and the
-counterexample are taken \cite[Notes to Section~20]{HewittRoss1979}.
+locally compact groups is credited to Weil by Stromberg, who gives a short proof for the set $AA^{-1}$ \cite{Stromberg1972}. The
+statement and the counterexample are taken from the book of Hewitt and Ross \cite[(20.17)]{HewittRoss1979}.
 
 The text follows mainly Chapters~8 and~12 of the book of Außenhofer, Dikranjan, and Giordano Bruno
 \cite{AussenhoferDikranjanGiordanoBruno2022}, where the Haar integral is constructed for abelian groups and Hewitt and Ross
 are cited for the general case. The general results on quotients by compact subgroups come from the treatise
-of Bourbaki \cite{Bourbaki1989}, and the integral of an extension from that of Folland \cite{Folland1995}.
+of Bourbaki \cite{Bourbaki1989}, and the integral of an extension from that of Fremlin
+\cite[443O and 443P]{Fremlin2003Vol4}.
 
 % formalisation-note
 

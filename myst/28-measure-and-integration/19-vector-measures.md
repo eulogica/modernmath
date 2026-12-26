@@ -323,7 +323,9 @@ by Dinculeanu (1967). We have not seen these three works. {prf:ref}`thm-absolute
 
 The text follows Diestel and Uhl (Sections I.1, I.2, and II.2 of {cite}`DiestelUhl1977`), whose vector measures are finitely additive functions
 on an algebra of sets. Bartle (Section 1 of {cite}`Bartle1956`) uses the word semivariation for a larger quantity, which depends on a bilinear
-map.
+map; for the multiplication of vectors by scalars it is the semivariation of {prf:ref}`def-semivariation`. Both vector measures of
+{prf:ref}`ex-vector-measures-of-infinite-variation` are cases of examples in a paper of Drewnowski and Lipecki
+(p. 6 of {cite}`DrewnowskiLipecki1995`).
 
 % formalisation-note
 
