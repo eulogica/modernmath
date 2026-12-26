@@ -5779,6 +5779,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedContinuousFunction.Lp_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousFunctions.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:continuous-functions-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedContinuousFunction.arzela_ascoli",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean",
@@ -6008,6 +6021,32 @@
   "line": 254,
   "labels": [
    "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.toLp_denseRange",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ContinuousMapDense.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:density-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.toLp_injective",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousFunctions.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:continuous-functions-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -21481,6 +21520,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.comp_stronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.connectedComponentsLift",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/TotallyDisconnected.lean",
@@ -21858,6 +21910,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.locallyIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 569,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.mabs",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Order/Group.lean",
@@ -22074,6 +22139,19 @@
   "line": 868,
   "labels": [
    "thm:injective-continuous-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.stronglyMeasurable_of_hasCompactMulSupport",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "prop:measurability-of-almost-continuous-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -25620,6 +25698,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.hasSum_of_hasSum_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousFunctions.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:continuous-functions-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.homeoFnOfDiscrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -26186,6 +26277,19 @@
   "line": 336,
   "labels": [
    "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.toLp_denseRange",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ContinuousMapDense.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "thm:density-continuous-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -26877,6 +26981,19 @@
   "line": 880,
   "labels": [
    "thm:derivative-inverse-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.stronglyMeasurable_of_countable_compl",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 854,
+  "labels": [
+   "prop:measurability-of-almost-continuous-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -31527,6 +31644,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ENNReal.aemeasurable_of_exist_almost_disjoint_supersets",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:measurability-from-level-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ENNReal.continuousAt_const_mul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
@@ -31560,6 +31690,45 @@
   "line": 406,
   "labels": [
    "thm:extended-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.essSup_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.essSup_liminf_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.essSup_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:essential-supremum-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -31612,6 +31781,84 @@
   "line": 821,
   "labels": [
    "thm:limsup-sums-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_Lp_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "thm:minkowski-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_Lp_add_le_of_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:minkowski-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_Lp_mul_le_Lq_mul_Lr",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:hoelder-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_mul_eq_Lp_mul_Lq_iff_of_ne_zero_of_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:hoelder-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_mul_le_Lp_mul_Lq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:hoelder-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ENNReal.lintegral_prod_norm_pow_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:hoelder-inequality-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -32158,6 +32405,19 @@
   "line": 56,
   "labels": [
    "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Embedding.comp_stronglyMeasurable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -65182,6 +65442,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsRightContinuous.stronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 742,
+  "labels": [
+   "prop:measurability-of-almost-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsRightUniformGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -79695,6 +79968,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measurable.exists_eq_measurable_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/FactorsThrough.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:doob-dynkin-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.factorsThrough",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/FactorsThrough.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:doob-dynkin-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measurable.iInf",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean",
@@ -79897,6 +80196,19 @@
   "line": 460,
   "labels": [
    "prop:maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.stronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 696,
+  "labels": [
+   "thm:strongly-measurable-separable-range"
   ],
   "sha256": null,
   "group": 2,
@@ -80529,6 +80841,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.AEEqFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:space-of-measurable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.AEFinStronglyMeasurable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
@@ -80548,7 +80873,34 @@
   "kind": "def",
   "line": 68,
   "labels": [
-   "def:strongly-measurable"
+   "def:strongly-measurable",
+   "def:strongly-measurable-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEStronglyMeasurable.comp_quasiMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+  "kind": "theorem",
+  "line": 631,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEStronglyMeasurable.exists_isCompact_measure_preimage_compl_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AlmostCompactRange.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:almost-compact-range"
   ],
   "sha256": null,
   "group": 2,
@@ -80810,6 +81162,19 @@
   "line": 54,
   "labels": [
    "def:dominated-set-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.FinStronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "prop:functions-on-sigma-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -81237,13 +81602,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.LocallyIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "def:locally-integrable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrable.add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrable.integrable_smul_left_of_hasCompactSupport",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrable.mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrable.smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.LocallyIntegrableOn",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
   "kind": "def",
   "line": 50,
   "labels": [
-   "def:bochner-lp"
+   "def:bochner-lp",
+   "def:locally-integrable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrableOn.exists_nat_integrableOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrableOn.integrableOn_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -81256,7 +81713,21 @@
   "kind": "def",
   "line": 89,
   "labels": [
-   "def:bochner-lp"
+   "def:bochner-lp",
+   "def:lebesgue-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.SecondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/SeparableMeasure.lean",
+  "kind": "instance",
+  "line": 426,
+  "labels": [
+   "prop:separability-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -81269,7 +81740,21 @@
   "kind": "theorem",
   "line": 54,
   "labels": [
-   "prop:bochner-mollification"
+   "prop:bochner-mollification",
+   "thm:continuity-of-composition-lebesgue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.compMeasurePreservingₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+  "kind": "def",
+  "line": 713,
+  "labels": [
+   "prop:lebesgue-spaces-and-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -81283,6 +81768,19 @@
   "line": 104,
   "labels": [
    "thm:bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.eLpNorm_lim_le_liminf_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Complete.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:completeness-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -81315,6 +81813,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Lp.hasSum_coeFn_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:completeness-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.induction",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 821,
+  "labels": [
+   "cor:induction-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Lp.inner_fourier_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
@@ -81335,7 +81859,8 @@
   "line": 387,
   "labels": [
    "ex:hilbert-spaces",
-   "thm:bochner-lp"
+   "thm:bochner-lp",
+   "thm:completeness-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -81362,6 +81887,19 @@
   "line": 88,
   "labels": [
    "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.simpleFunc.dense",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 704,
+  "labels": [
+   "thm:density-simple-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -82770,7 +83308,8 @@
   "kind": "def",
   "line": 168,
   "labels": [
-   "def:bochner-lp"
+   "def:bochner-lp",
+   "def:lebesgue-space"
   ],
   "sha256": null,
   "group": 2,
@@ -82784,6 +83323,84 @@
   "line": 89,
   "labels": [
    "thm:bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.exists_boundedContinuous_eLpNorm_sub_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ContinuousMapDense.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:density-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.exists_hasCompactSupport_eLpNorm_sub_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ContinuousMapDense.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:density-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.exists_simpleFunc_eLpNorm_sub_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:density-simple-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.induction",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 846,
+  "labels": [
+   "cor:induction-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.locallyIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.mono_exponent",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:comparison-of-exponents"
   ],
   "sha256": null,
   "group": 2,
@@ -83018,6 +83635,7 @@
   "kind": "def",
   "line": 122,
   "labels": [
+   "prop:nearest-point-approximation",
    "thm:simple-approximation"
   ],
   "sha256": null,
@@ -83064,13 +83682,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.SimpleFunc.edist_approxOn_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:nearest-point-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.SimpleFunc.edist_approxOn_y0_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
   "kind": "theorem",
   "line": 176,
   "labels": [
+   "prop:nearest-point-approximation",
    "thm:simple-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SimpleFunc.edist_nearestPt_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:nearest-point-approximation"
   ],
   "sha256": null,
   "group": 2,
@@ -83155,6 +83800,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.SimpleFunc.nearestPt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "prop:nearest-point-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.SimpleFunc.norm_approxOn_zero_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
@@ -83187,8 +83845,35 @@
   "kind": "theorem",
   "line": 154,
   "labels": [
+   "prop:nearest-point-approximation",
    "thm:pettis-measurability",
    "thm:simple-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SimpleFunc.tendsto_approxOn_range_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:density-simple-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SimpleFunc.tendsto_nearestPt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:nearest-point-approximation"
   ],
   "sha256": null,
   "group": 2,
@@ -83214,7 +83899,86 @@
   "kind": "def",
   "line": 65,
   "labels": [
-   "def:strongly-measurable"
+   "def:strongly-measurable",
+   "def:strongly-measurable-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.comp_measurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.exists_eq_measurable_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/FactorsThrough.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:doob-dynkin-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.exists_isCompact_measure_preimage_compl_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AlmostCompactRange.lean",
+  "kind": "lemma",
+  "line": 32,
+  "labels": [
+   "thm:almost-compact-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.measurableSet_eq_fun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "lemma",
+  "line": 1047,
+  "labels": [
+   "prop:coincidence-and-convergence-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.TendstoInMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:convergence-in-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -83227,7 +83991,112 @@
   "kind": "theorem",
   "line": 270,
   "labels": [
-   "thm:bochner-lp"
+   "thm:bochner-lp",
+   "thm:subsequences-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UnifIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UnifIntegrable.add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UnifTight",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UnifTight.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UnifTight.add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UnifTight.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UniformIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "structure",
+  "line": 73,
+  "labels": [
+   "def:uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UniformIntegrable.spec",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "thm:criteria-for-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UniformIntegrable.uniformIntegrable_of_ae_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "lemma",
+  "line": 884,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.UniformIntegrable.uniformIntegrable_of_tendstoInMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "lemma",
+  "line": 855,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
   ],
   "sha256": null,
   "group": 2,
@@ -83366,6 +84235,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ae_eq_of_forall_setIntegral_eq_of_sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:functions-determined-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_of_forall_setLIntegral_eq_of_sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfLIntegral.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:functions-determined-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ae_eq_set_compl_compl",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/AE.lean",
@@ -83373,6 +84268,45 @@
   "line": 245,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_zero_of_forall_dual",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "lem:vanishing-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_zero_of_forall_dual_of_isSeparable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "lem:vanishing-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_zero_of_forall_inner",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "lem:vanishing-functionals"
   ],
   "sha256": null,
   "group": 2,
@@ -83392,6 +84326,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ae_eq_zero_of_forall_setIntegral_isClosed_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "lemma",
+  "line": 375,
+  "labels": [
+   "cor:determined-by-closed-or-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_zero_of_forall_setIntegral_isCompact_eq_zero'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "cor:determined-by-closed-or-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ae_finite_setOfPred_mem",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/BorelCantelli.lean",
@@ -83399,6 +84359,19 @@
   "line": 70,
   "labels": [
    "lem:finite-membership"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_le_of_forall_setIntegral_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:functions-determined-by-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -83451,6 +84424,19 @@
   "line": 615,
   "labels": [
    "prop:restrictions-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.aemeasurable_of_exist_almost_disjoint_supersets",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:measurability-from-level-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -83556,7 +84542,34 @@
   "kind": "def",
   "line": 97,
   "labels": [
-   "def:bochner-lp"
+   "def:bochner-lp",
+   "def:lebesgue-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/TriangleInequality.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:minkowski-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_add_le'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/TriangleInequality.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:minkowski-inequality-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -83589,6 +84602,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.eLpNorm_le_eLpNorm_mul_rpow_measure_univ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:comparison-of-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
@@ -83596,6 +84622,71 @@
   "line": 44,
   "labels": [
    "thm:bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_le_of_measure_le_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 893,
+  "labels": [
+   "prop:lebesgue-spaces-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_le_of_tendstoInMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "prop:limits-of-integrals-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_map_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1116,
+  "labels": [
+   "prop:lebesgue-spaces-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_smul_le_mul_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+  "kind": "theorem",
+  "line": 597,
+  "labels": [
+   "thm:hoelder-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eNorm_le_eLpNorm_count",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Count.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "prop:comparison-of-exponents"
   ],
   "sha256": null,
   "group": 2,
@@ -83745,6 +84836,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_seq_tendstoInMeasure_atTop_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:subsequences-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_setAverage_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -83791,6 +84895,19 @@
   "line": 462,
   "labels": [
    "thm:uniqueness-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.finStronglyMeasurable_iff_stronglyMeasurable_and_exists_set_sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 1252,
+  "labels": [
+   "prop:functions-on-sigma-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -83844,6 +84961,19 @@
   "line": 97,
   "labels": [
    "cor:integration-of-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_iff_integrableAtFilter_cocompact",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -84389,6 +85519,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.lintegral_eq_lintegral_of_isPiSystem",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqOfLIntegral.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:functions-determined-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.lintegral_eq_lmarginal_univ",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Marginal.lean",
@@ -84740,6 +85883,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.locallyIntegrableOn_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.meas_ge_le_lintegral_div",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
@@ -84772,6 +85928,7 @@
   "kind": "theorem",
   "line": 997,
   "labels": [
+   "prop:coincidence-and-convergence-sets",
    "prop:convergence-set"
   ],
   "sha256": null,
@@ -85223,6 +86380,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 1330,
+  "labels": [
+   "prop:caratheodory-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.sum_addContent_eq_of_sUnion_eq",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
@@ -85249,13 +86419,157 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.summable_norm_of_tsum_eLpNorm_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:completeness-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_ae_unique",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:rules-for-convergence-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_iff_dist",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "def:convergence-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_iff_tendsto_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UnifTight.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "thm:vitali-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_iff_tendsto_Lp_finite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "thm:vitali-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendstoInMeasure_of_tendsto_Lp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
   "kind": "theorem",
   "line": 458,
   "labels": [
-   "thm:bochner-lp"
+   "thm:bochner-lp",
+   "thm:completeness-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_of_tendsto_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:subsequences-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoInMeasure_of_tendsto_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "prop:limits-of-integrals-in-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoUniformlyOn_of_ae_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Egorov.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:egorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendstoUniformlyOn_of_ae_tendsto'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Egorov.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "thm:egorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_Lp_finite_of_tendsto_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "thm:vitali-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_Lp_of_tendsto_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UnifTight.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:vitali-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -85401,6 +86715,84 @@
   "line": 108,
   "labels": [
    "prop:rules-for-operators-from-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.unifIntegrable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "def:uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.unifTight_finite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UnifTight.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.uniformIntegrable_average",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 814,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.uniformIntegrable_finite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 702,
+  "labels": [
+   "prop:stability-of-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.uniformIntegrable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 805,
+  "labels": [
+   "thm:criteria-for-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.uniformIntegrable_of",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "thm:criteria-for-uniform-integrability"
   ],
   "sha256": null,
   "group": 2,
@@ -90399,6 +91791,19 @@
   "line": 195,
   "labels": [
    "prop:monotone-maps-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.locallyIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+  "kind": "theorem",
+  "line": 705,
+  "labels": [
+   "prop:rules-for-locally-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -145282,12 +146687,52 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ae_le_essSup",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "aestronglyMeasurable_iUnion_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+  "kind": "theorem",
+  "line": 825,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "aestronglyMeasurable_iff_aemeasurable_separable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+  "kind": "theorem",
+  "line": 655,
+  "labels": [
+   "thm:strongly-measurable-separable-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "aestronglyMeasurable_of_tendsto_ae",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
   "kind": "theorem",
   "line": 706,
   "labels": [
+   "prop:rules-for-strongly-measurable-maps",
    "prop:strongly-measurable-operations"
   ],
   "sha256": null,
@@ -146047,6 +147492,32 @@
   "labels": [
    "prop:bases-of-free-modules",
    "prop:dimension-of-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bergelson",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Intersectivity.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:intersectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bergelson'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Intersectivity.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:intersectivity"
   ],
   "sha256": null,
   "group": 2,
@@ -151087,6 +152558,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "essInf",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:essential-supremum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "essSup",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:essential-supremum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "essSup_congr_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "essSup_map_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "essSup_mono_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "essSup_mono_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:essential-supremum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eulerFunction",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
@@ -154499,6 +156048,19 @@
   "line": 42,
   "labels": [
    "def:supremum-ordinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "iSup_eq_essSup",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
+  "kind": "lemma",
+  "line": 332,
+  "labels": [
+   "prop:essential-supremum-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -161275,6 +162837,7 @@
   "kind": "theorem",
   "line": 56,
   "labels": [
+   "lem:limits-of-measurable-maps",
    "prop:operations-on-measurable-functions"
   ],
   "sha256": null,
@@ -166425,6 +167988,32 @@
   "labels": [
    "thm:darboux",
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stronglyMeasurable_iff_measurable_separable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 718,
+  "labels": [
+   "thm:strongly-measurable-separable-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stronglyMeasurable_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+  "kind": "theorem",
+  "line": 806,
+  "labels": [
+   "prop:rules-for-strongly-measurable-maps"
   ],
   "sha256": null,
   "group": 2,

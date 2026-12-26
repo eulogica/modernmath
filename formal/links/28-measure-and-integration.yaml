@@ -984,6 +984,16 @@ prop:mean-values:
       exceptional null set is not mentioned, and the last is (3).
     checked: 2026-12-25
 
+prop:intersectivity:
+  - decl: [bergelson, bergelson']
+    match: partial
+    note: >-
+      The first is for an infinite family of measurable sets, and the second for
+      a sequence. Both give an infinite set of indices such that all finite
+      intersections have positive measure; the bound for the upper density is
+      not stated.
+    checked: 2026-12-26
+
 # 09-densities-of-measures
 
 def:measure-with-density:
@@ -1324,3 +1334,305 @@ prop:integrals-in-spaces-of-continuous-functions:
     note: >-
       The first two are (1), and the third is the strong measurability in (2).
     checked: 2026-12-25
+
+# 13-strongly-measurable-functions
+
+def:strongly-measurable-map:
+  - decl: [MeasureTheory.StronglyMeasurable,
+      MeasureTheory.AEStronglyMeasurable]
+    match: definition
+    note: >-
+      The values are in a topological space. A simple function is a function
+      with finitely many values whose level sets are measurable.
+    checked: 2026-12-26
+
+lem:limits-of-measurable-maps:
+  - decl: measurable_of_tendsto_metrizable
+    match: same
+    note: >-
+      The space of values is pseudometrizable.
+    checked: 2026-12-26
+
+prop:nearest-point-approximation:
+  - decl: [MeasureTheory.SimpleFunc.nearestPt,
+      MeasureTheory.SimpleFunc.edist_nearestPt_le,
+      MeasureTheory.SimpleFunc.tendsto_nearestPt,
+      MeasureTheory.SimpleFunc.approxOn,
+      MeasureTheory.SimpleFunc.edist_approxOn_mono,
+      MeasureTheory.SimpleFunc.edist_approxOn_y0_le,
+      MeasureTheory.SimpleFunc.tendsto_approxOn]
+    match: same
+    note: >-
+      nearestPt e N is the map that sends a point to the nearest one among the
+      first points of the sequence e; it is simple, and it is composed with f.
+      The next two are the first inequality of (2) and statement (3). approxOn
+      does the same for a dense sequence of a separable set that contains the
+      first point, and the last three are the monotonicity and the last
+      inequality in (2), and the convergence.
+    checked: 2026-12-26
+
+thm:strongly-measurable-separable-range:
+  - decl: [stronglyMeasurable_iff_measurable_separable,
+      aestronglyMeasurable_iff_aemeasurable_separable,
+      Measurable.stronglyMeasurable]
+    match: same
+    note: >-
+      The first is (1), the second is (2), and the third is the last statement,
+      for a space of values with a countable base.
+    checked: 2026-12-26
+
+prop:rules-for-strongly-measurable-maps:
+  - decl: [stronglyMeasurable_of_tendsto, Continuous.comp_stronglyMeasurable,
+      MeasureTheory.StronglyMeasurable.comp_measurable,
+      MeasureTheory.StronglyMeasurable.prodMk,
+      Embedding.comp_stronglyMeasurable_iff,
+      aestronglyMeasurable_of_tendsto_ae, aestronglyMeasurable_iUnion_iff,
+      MeasureTheory.AEStronglyMeasurable.comp_quasiMeasurePreserving]
+    match: partial
+    note: >-
+      The first is (1), the next two are (2), the fourth is one direction of
+      (3), and the fifth is (5). The last three are cases of (6): the limits
+      almost everywhere, the countable unions in (4), and the maps in (2).
+      Statement (4) for strongly measurable functions is not among them.
+    checked: 2026-12-26
+
+prop:coincidence-and-convergence-sets:
+  - decl: [MeasureTheory.StronglyMeasurable.measurableSet_eq_fun,
+      MeasureTheory.measurableSet_exists_tendsto]
+    match: partial
+    note: >-
+      The first is (1). The second is the measurability of the set C in (2), for
+      a countable family of measurable maps to a Polish space.
+    checked: 2026-12-26
+
+prop:measurability-of-almost-continuous-functions:
+  - decl: [ContinuousOn.stronglyMeasurable_of_countable_compl,
+      Continuous.stronglyMeasurable_of_hasCompactMulSupport,
+      IsRightContinuous.stronglyMeasurable]
+    match: partial
+    note: >-
+      The first is (1), when all sets with one element are measurable. The
+      second is (2), when the constant value outside the compact set is a chosen
+      element of the space of values. The third is (3) for functions on a
+      linearly ordered space with a countable base that are continuous from the
+      right everywhere.
+    checked: 2026-12-26
+
+prop:caratheodory-functions:
+  - decl: MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable
+    match: same
+    note: >-
+      The σ-algebra of T may be larger than that of the Borel sets.
+    checked: 2026-12-26
+
+thm:doob-dynkin-lemma:
+  - decl: [MeasureTheory.StronglyMeasurable.exists_eq_measurable_comp,
+      Measurable.exists_eq_measurable_comp, Measurable.factorsThrough]
+    match: same
+    note: >-
+      The first is the existence of h in (1), and the second the one in (2); the
+      converse holds since φ is measurable for the σ-algebra of its preimages.
+      The third is the last statement, for values in a space whose sets with one
+      element are measurable.
+    checked: 2026-12-26
+
+thm:almost-compact-range:
+  - decl: [MeasureTheory.StronglyMeasurable.exists_isCompact_measure_preimage_compl_le,
+      MeasureTheory.AEStronglyMeasurable.exists_isCompact_measure_preimage_compl_le]
+    match: same
+    note: >-
+      In the second, the measure of a set that is not measurable is the outer
+      measure.
+    checked: 2026-12-26
+
+prop:functions-on-sigma-finite-sets:
+  - decl: [MeasureTheory.FinStronglyMeasurable,
+      MeasureTheory.finStronglyMeasurable_iff_stronglyMeasurable_and_exists_set_sigmaFinite]
+    match: partial
+    note: >-
+      The first is condition (a), and the second is the equivalence in (1),
+      where the restriction of the measure to the set outside which f vanishes
+      is σ-finite. Statements (2) and (3) are not among them.
+    checked: 2026-12-26
+
+prop:measurability-from-level-sets:
+  - decl: [MeasureTheory.aemeasurable_of_exist_almost_disjoint_supersets,
+      ENNReal.aemeasurable_of_exist_almost_disjoint_supersets]
+    match: general
+    note: >-
+      The first is for functions with values in a complete linear order that is
+      densely ordered and has a countable base, with a countable dense set of
+      bounds. The second is for values in [0,∞] and finite bounds.
+    checked: 2026-12-26
+
+# 14-convergence-in-measure
+
+def:convergence-in-measure:
+  - decl: [MeasureTheory.TendstoInMeasure,
+      MeasureTheory.tendstoInMeasure_iff_dist]
+    match: definition
+    note: >-
+      This is (1), for a family that is indexed along a filter, and for
+      functions that need not be measurable. Local convergence in measure and
+      Cauchy sequences in measure are not defined in Mathlib.
+    checked: 2026-12-26
+
+prop:rules-for-convergence-in-measure:
+  - decl: MeasureTheory.tendstoInMeasure_ae_unique
+    match: partial
+    note: >-
+      This is the first statement of (1).
+    checked: 2026-12-26
+
+thm:egorov:
+  - decl: [MeasureTheory.tendstoUniformlyOn_of_ae_tendsto,
+      MeasureTheory.tendstoUniformlyOn_of_ae_tendsto']
+    match: partial
+    note: >-
+      The first is (1), and the second is the case of a finite measure, for
+      functions that are strongly measurable up to a null set. Statement (2) is
+      not among them.
+    checked: 2026-12-26
+
+thm:subsequences-in-measure:
+  - decl: [MeasureTheory.tendstoInMeasure_of_tendsto_ae,
+      MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae,
+      MeasureTheory.exists_seq_tendstoInMeasure_atTop_iff]
+    match: partial
+    note: >-
+      The first is the statement on finite measures in (1), the second is the
+      first statement of (2), and the third is (3) for a finite measure.
+    checked: 2026-12-26
+
+prop:limits-of-integrals-in-measure:
+  - decl: [MeasureTheory.tendstoInMeasure_of_tendsto_eLpNorm,
+      MeasureTheory.eLpNorm_le_of_tendstoInMeasure]
+    match: partial
+    note: >-
+      The first is the first statement of (1). The second is a form of (2): a
+      bound for the norms of order p of the functions is also a bound for the
+      limit in measure. Statement (3) is not among them.
+    checked: 2026-12-26
+
+def:space-of-measurable-functions:
+  - decl: MeasureTheory.AEEqFun
+    match: definition
+    note: >-
+      The values are in a topological space. The metric is not defined in
+      Mathlib.
+    checked: 2026-12-26
+
+# 15-uniform-integrability
+
+def:uniform-integrability:
+  - decl: [MeasureTheory.UniformIntegrable, MeasureTheory.UnifIntegrable,
+      MeasureTheory.unifIntegrable_iff, MeasureTheory.UnifTight]
+    match: definition
+    note: >-
+      With an exponent p. UnifIntegrable is (2) and UnifTight is (3), with norms
+      of order p in place of integrals. UniformIntegrable is (2) with a common
+      bound for the norms, as in probability theory, so for an infinite measure
+      it is weaker than (1), which implies (3) too.
+    checked: 2026-12-26
+
+thm:criteria-for-uniform-integrability:
+  - decl: [MeasureTheory.uniformIntegrable_iff,
+      MeasureTheory.uniformIntegrable_of, MeasureTheory.UniformIntegrable.spec]
+    match: partial
+    note: >-
+      This is the equivalence of (b) and (d) for a finite measure and an
+      exponent p with 1 ≤ p < ∞. The third is the implication from (b) to (d),
+      for an arbitrary measure.
+    checked: 2026-12-26
+
+prop:stability-of-uniform-integrability:
+  - decl: [MeasureTheory.uniformIntegrable_finite,
+      MeasureTheory.unifTight_finite, MeasureTheory.UnifIntegrable.add,
+      MeasureTheory.UnifTight.add, MeasureTheory.uniformIntegrable_average,
+      MeasureTheory.UniformIntegrable.uniformIntegrable_of_tendstoInMeasure,
+      MeasureTheory.UniformIntegrable.uniformIntegrable_of_ae_tendsto]
+    match: partial
+    note: >-
+      The first two are the finite families in (1). The next two are sums of two
+      families with the same set of indices, as in (2), the fifth is the last
+      statement of (3), and the last two are (4). They are for norms of order p;
+      the last three are for families with uniformly absolutely continuous
+      integrals and a common bound.
+    checked: 2026-12-26
+
+thm:vitali-convergence:
+  - decl: [MeasureTheory.tendsto_Lp_of_tendsto_ae,
+      MeasureTheory.tendstoInMeasure_iff_tendsto_Lp,
+      MeasureTheory.tendsto_Lp_finite_of_tendsto_ae,
+      MeasureTheory.tendstoInMeasure_iff_tendsto_Lp_finite]
+    match: partial
+    note: >-
+      The first two are the equivalence of (a) and (b) for 1 ≤ p < ∞ when the
+      limit f is known to be in the space of order p, for the convergence almost
+      everywhere and for the convergence in measure. The last two are the case
+      of a finite measure. Condition (c) is not among them.
+    checked: 2026-12-26
+
+# 16-locally-integrable-functions
+
+def:locally-integrable-function:
+  - decl: [MeasureTheory.LocallyIntegrableOn, MeasureTheory.LocallyIntegrable]
+    match: definition
+    note: >-
+      The values are in a normed space. Integrability at a point is stated with
+      the filter of its neighbourhoods in S.
+    checked: 2026-12-26
+
+prop:rules-for-locally-integrable-functions:
+  - decl: [MeasureTheory.LocallyIntegrable.add,
+      MeasureTheory.LocallyIntegrable.smul,
+      MeasureTheory.LocallyIntegrable.mono,
+      MeasureTheory.LocallyIntegrableOn.integrableOn_isCompact,
+      MeasureTheory.locallyIntegrableOn_iff,
+      MeasureTheory.LocallyIntegrableOn.exists_nat_integrableOn,
+      MeasureTheory.integrable_iff_integrableAtFilter_cocompact,
+      MeasureTheory.LocallyIntegrable.integrable_smul_left_of_hasCompactSupport,
+      Continuous.locallyIntegrable, Monotone.locallyIntegrable,
+      MeasureTheory.MemLp.locallyIntegrable]
+    match: partial
+    note: >-
+      In the order of the statement: the first three are the rules in (1), for S
+      = X. The next two are (2), for a compact set and for a locally closed set
+      S. Then come (3), where the open sets need not increase, (4), where the
+      complement of a compact set is expressed by a filter, the last statement
+      of (5), and the three cases of (6).
+    checked: 2026-12-26
+
+thm:functions-determined-by-integrals:
+  - decl: [MeasureTheory.ae_eq_of_forall_setIntegral_eq_of_sigmaFinite,
+      MeasureTheory.ae_eq_of_forall_setLIntegral_eq_of_sigmaFinite,
+      MeasureTheory.ae_le_of_forall_setIntegral_le,
+      MeasureTheory.lintegral_eq_lintegral_of_isPiSystem]
+    match: partial
+    note: >-
+      The first is the first statement of (1), for values in a Banach space, and
+      the second is the same for functions with values in [0,∞], which need not
+      have finite integrals. The third is the inequality in (1) for integrable
+      functions. The last is the step of (2) from a π-system to all measurable
+      sets, for functions with values in [0,∞].
+    checked: 2026-12-26
+
+cor:determined-by-closed-or-compact-sets:
+  - decl: [MeasureTheory.ae_eq_zero_of_forall_setIntegral_isClosed_eq_zero,
+      MeasureTheory.ae_eq_zero_of_forall_setIntegral_isCompact_eq_zero']
+    match: partial
+    note: >-
+      The first is the statement on closed sets in (1), and the second is (2),
+      both for values in a Banach space. The statements on open sets and on
+      boxes are not among them.
+    checked: 2026-12-26
+
+lem:vanishing-functionals:
+  - decl: [MeasureTheory.ae_eq_zero_of_forall_dual_of_isSeparable,
+      MeasureTheory.ae_eq_zero_of_forall_dual,
+      MeasureTheory.ae_eq_zero_of_forall_inner]
+    match: same
+    note: >-
+      The second is the case of a separable space, and the third the case of an
+      inner product space, where the functionals are given by its elements.
+    checked: 2026-12-26

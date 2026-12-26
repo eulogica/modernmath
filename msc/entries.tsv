@@ -311,6 +311,10 @@ stem	primary	secondary	note
 28-measure-and-integration/09-densities-of-measures	28A25	28A15	
 28-measure-and-integration/10-product-measures	28A35	28A25	
 28-measure-and-integration/11-finite-products-of-measures	28A35	28A25 28A75	
+28-measure-and-integration/13-strongly-measurable-functions	28A20	28B05	
+28-measure-and-integration/14-convergence-in-measure	28A20	46E30	the metrizable space of all measurable functions (46E30)
+28-measure-and-integration/15-uniform-integrability	28A20	46E30	Vitali's theorem on convergence in Lebesgue spaces (46E30)
+28-measure-and-integration/16-locally-integrable-functions	28A25	28C15	functions on topological spaces (28C15)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
@@ -427,6 +431,8 @@ stem	primary	secondary	note
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
+46-functional-analysis/137-lebesgue-spaces	46E30	26D15 28A25	inequalities for integrals (26D15)
+46-functional-analysis/138-dense-subspaces-lebesgue-spaces	46E30	28C15	regular measures (28C15)
 46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
 46-functional-analysis/98-sobolev-inequalities	46E35	26D10 46B50	embeddings of Sobolev spaces into Lebesgue spaces; inequalities with derivatives (26D10); compact embeddings (46B50)
 46-functional-analysis/99-morrey-inequality	46E35	26B35 26D10	continuity of Sobolev functions; Hölder and Lipschitz functions (26B35); inequalities with derivatives (26D10)
