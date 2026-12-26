@@ -2582,6 +2582,35 @@ thm:projections-von-neumann:
       assertions on closed convex hulls were not found.
     checked: 2026-12-26
 
+def:representation:
+  - decl: [NonUnitalStarAlgHom.IsNondegenerate, NonUnitalStarAlgHom.isNondegenerate_iff_dense]
+    source: tauceti
+    match: partial
+    note: >-
+      A representation is a homomorphism of *-algebras from A to the bounded operators on H, and the
+      declarations define the non-degenerate ones. Irreducible representations, cyclic vectors, and unitary
+      equivalence are not defined for representations of a C*-algebra.
+    checked: 2026-12-26
+
+lem:extension-from-ideal:
+  - decl: [NonUnitalStarAlgHom.idealExtension, NonUnitalStarAlgHom.idealExtension_coe, NonUnitalStarAlgHom.eq_idealExtension_of_apply_coe, NonUnitalStarAlgHom.isNondegenerate_idealExtension_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The extension and its uniqueness. The extension is constructed for degenerate representations too. That
+      it is irreducible if and only if the given representation is irreducible is not stated.
+    checked: 2026-12-26
+
+lem:restriction-to-ideal:
+  - decl: NonUnitalStarAlgHom.commute_nonUnitalMultiplierExtension_one
+    source: tauceti
+    match: partial
+    note: >-
+      The projection onto the closed span of π(J)H commutes with all π(a). That it lies in the double
+      commutant of π(A) and that the restriction of an irreducible representation is irreducible are not
+      stated.
+    checked: 2026-12-26
+
 def:state:
   - decl: [PositiveLinearMap, PositiveLinearMap.norm_map_star_mul_sq_le]
     match: partial
@@ -2589,6 +2618,14 @@ def:state:
       A positive functional is a positive linear map into ℂ. The second declaration is the Cauchy-Schwarz
       inequality. States are not defined.
     checked: 2026-12-24
+  - decl: [TauCeti.stateSpace, TauCeti.mem_stateSpace_iff_exists_positiveLinearMap, TauCeti.mem_stateSpace_iff_map_one, WeakDual.norm_apply_sq_le_mul_of_map_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The states, as elements of the dual with its weak* topology. With the declarations of Mathlib this gives
+      the definitions of positive functionals and of states and the Cauchy-Schwarz inequality. The vector
+      states of a representation are not defined.
+    checked: 2026-12-26
 
 lem:positive-continuous:
   - decl: [PositiveLinearMap.exists_norm_apply_le, PositiveContinuousLinearMap.tendsto_nhds_opNorm, PositiveContinuousLinearMap.ofReal_opNorm_eq_map_one]
@@ -2605,6 +2642,103 @@ thm:gns:
       The declarations construct the Hilbert space and the representation, for algebras without and with unit.
       The cyclic vector and the uniqueness are not stated.
     checked: 2026-12-24
+  - decl: [PositiveContinuousLinearMap.gnsNonUnitalVector, PositiveContinuousLinearMap.norm_gnsNonUnitalVector_sq, PositiveContinuousLinearMap.denseRange_gnsNonUnitalStarAlgHom_gnsNonUnitalVector, PositiveContinuousLinearMap.gnsNonUnitalStarAlgHom_apply_gnsNonUnitalVector, PositiveContinuousLinearMap.inner_gnsNonUnitalVector_coe, PositiveLinearMap.existsUnique_gnsEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The vector, its norm, that it is cyclic, and that it recovers the functional, for the representation
+      constructed in Mathlib. The last declaration is the uniqueness, for algebras with unit. The uniqueness
+      for algebras without unit is not stated.
+    checked: 2026-12-26
+
+cor:state-extension:
+  - decl: [PositiveContinuousLinearMap.unitization, PositiveContinuousLinearMap.unitization_apply_inr, PositiveContinuousLinearMap.norm_unitization, PositiveContinuousLinearMap.eq_unitization_of_mem_stateSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The extension is constructed for all positive functionals, with the same norm. The declarations are for
+      the unitisation with a new unit. If A has a unit, its unitisation is A itself in the statement here,
+      which is then trivial.
+    checked: 2026-12-26
+
+def:pure-state:
+  - decl: [TauCeti.stateSpace, TauCeti.convex_stateSpace, TauCeti.mem_extremePoints_stateSpace_of_mul_mul_eq_smul]
+    source: tauceti
+    match: definition
+    note: >-
+      The first two declarations are the state space and its convexity. The pure states are the elements of
+      extremePoints ℝ (stateSpace A), and the last declaration is a criterion for a state to be pure.
+    checked: 2026-12-26
+
+lem:norming-pure-state:
+  - decl: TauCeti.exists_mem_stateSpace_norm_apply_eq_norm_of_isStarNormal
+    source: tauceti
+    match: partial
+    note: >-
+      There is a state with |f(a)| = ‖a‖ for every normal element a of a nonzero C*-algebra. That the state
+      can be taken pure is not stated.
+    checked: 2026-12-26
+
+thm:gelfand-naimark:
+  - decl: [TauCeti.CStarAlgebra.exists_faithful_nondegenerate_representation, TauCeti.CStarAlgebra.exists_faithful_representation, TauCeti.exists_injective_nondegenerate_representation_separable, TauCeti.isometry_gnsUniversalRepresentation]
+    source: tauceti
+    match: same
+    note: >-
+      The representations are injective, hence isometric with closed image. The first two declarations are for
+      C*-algebras without and with unit, and the third one is the separable case.
+    checked: 2026-12-26
+
+rem:universal-representation:
+  - decl: [TauCeti.gnsUniversalRepresentation, TauCeti.isNondegenerate_gnsUniversalRepresentation, TauCeti.isometry_gnsUniversalRepresentation, ContinuousLinearMap.exists_four_positiveContinuousLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The universal representation, and that every bounded functional is a linear combination of four positive
+      ones. The two assertions on vector functionals of the universal representation are not stated.
+    checked: 2026-12-26
+
+prop:vn-projection-lattice:
+  - decl: [VonNeumannAlgebra.starProjection_iInf_mem, VonNeumannAlgebra.starProjection_topologicalClosure_iSup_mem, VonNeumannAlgebra.Projection.coe_iInf, VonNeumannAlgebra.Projection.coe_iSup, VonNeumannAlgebra.Projection.tendsto_toPointwiseConvergenceCLM_iSup_of_monotone, VonNeumannAlgebra.polarFactor_mem, VonNeumannAlgebra.modulus_mem]
+    source: tauceti
+    match: same
+    note: >-
+      The projections of a von Neumann algebra form a complete lattice, whose infima and suprema are those of
+      B(H). For mutually orthogonal projections the convergence follows from the fifth declaration for the
+      increasing net of the finite sums. The last two declarations are the second part.
+    checked: 2026-12-26
+
+def:projection-valued-measure:
+  - decl: [TauCeti.ProjValMeasure, TauCeti.ProjValMeasure.proj_union, TauCeti.ProjValMeasure.range_proj_mono, TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint]
+    source: tauceti
+    match: definition
+    note: >-
+      The structure is for the measurable sets of any measurable space. It asks that B ↦ ⟨P(B)x, x⟩ be a
+      finite measure for every vector x, that P(X) = 1, and that P(A ∩ B) = P(A)P(B). The other declarations
+      deduce the properties in the definition here.
+    checked: 2026-12-26
+
+thm:spectral-theorem:
+  - decl: [ContinuousLinearMap.spectralPVM, ContinuousLinearMap.borelCalculus_spectrumId, ContinuousLinearMap.eq_spectralPVM_iff, VonNeumannAlgebra.spectralPVM_proj_mem_adjoin]
+    source: tauceti
+    match: partial
+    note: >-
+      The projection-valued measure on the spectrum, the formula for N as an integral, the uniqueness of the
+      measure, and that the spectral projections lie in the von Neumann algebra generated by N. The
+      descriptions of the spectral projections of a self-adjoint operator by supports and of those of S + iT
+      by products are not stated.
+    checked: 2026-12-26
+
+thm:borel-functional-calculus:
+  - decl: [ContinuousLinearMap.borelCalculus, ContinuousLinearMap.borelCalculus_ofContinuousMap, ContinuousLinearMap.continuous_borelCalculus, TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence, ContinuousLinearMap.borelCalculus_congr_ae, ContinuousLinearMap.isSelfAdjoint_borelCalculus_ofRealFunction, VonNeumannAlgebra.borelCalculus_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The calculus is a homomorphism of *-algebras that extends the continuous functional calculus, hence (i),
+      it is continuous for the uniform norm, hence (ii), and the fourth declaration is (iii). The last one
+      says that the values lie in every von Neumann algebra that contains N. The assertion on the spectrum,
+      the formula for the norm, the converse directions of (vi), and the description of the whole von Neumann
+      algebra generated by N are not stated.
+    checked: 2026-12-26
 
 thm:fuglede-putnam:
   - decl: [SemiconjBy.star_right, IsStarNormal.commute_star_right]
@@ -2614,6 +2748,57 @@ thm:fuglede-putnam:
       a C*-algebra.
     checked: 2026-12-24
 
+def:sigma-topologies:
+  - decl: [TauCeti.OperatorIdealFamily.traceClass, ContinuousLinearMap.trace, ContinuousLinearMap.hilbertSchmidtNorm, ContinuousLinearMap.hilbertSchmidtEnergy_indep, ContinuousLinearMap.hilbertSchmidtNorm_adjoint, ContinuousLinearMap.norm_le_hilbertSchmidtNorm, TauCeti.ContinuousLinearMapUltraweak, TauCeti.ContinuousLinearMapUltrastrong, TauCeti.ContinuousLinearMapUltraweak.tendsto_iff_forall_tsum_inner_apply_tendsto, TauCeti.ContinuousLinearMapUltraweak.continuous_ofUltrastrong, TauCeti.ContinuousLinearMapUltraweak.continuous_toWOT, TauCeti.ContinuousLinearMapUltraweak.isInducing_restrict_toWOT, TauCeti.ContinuousLinearMapUltrastrong.continuous_toPointwiseConvergenceCLM, TauCeti.ContinuousLinearMapUltrastrong.isInducing_restrict_toPointwiseConvergenceCLM]
+    source: tauceti
+    match: partial
+    note: >-
+      Trace class means that the approximation numbers are summable. The σ-weak topology is defined by the
+      functionals T ↦ ∑ ⟨Txₙ, yₙ⟩ for square-summable sequences (xₙ) and (yₙ) in place of T ↦ Tr(ST). The
+      comparisons with the weak and the strong operator topology, also on bounded sets, are proved. The
+      description of the σ-strong topology by Hilbert-Schmidt operators is not stated.
+    checked: 2026-12-26
+
+thm:trace-class-duality:
+  - decl: [ContinuousLinearMap.nuclearENorm_eq_iSup_trace_comp, ContinuousLinearMap.enorm_eq_iSup_trace_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the norms: the trace norm of S is the supremum of |Tr(ST)| over the operators T of
+      finite rank with ‖T‖ ≤ 1, and the operator norm of S is the supremum over the operators T of finite rank
+      with trace norm at most 1. That every bounded functional is of this form is not stated.
+    checked: 2026-12-26
+
+def:normal-functional:
+  - decl: [VonNeumannAlgebra.IsNormalFunctional, VonNeumannAlgebra.isNormalFunctional_innerLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Normal functionals, by increasing nets that converge strongly, which are the bounded increasing nets by
+      Lemma~\ref{lem:monotone-convergence}. The second declaration says that x ↦ ⟨xξ, η⟩ is normal. Completely
+      additive states and normal maps are not defined.
+    checked: 2026-12-26
+
+thm:normal-functionals:
+  - decl: [TauCeti.ContinuousLinearMapUltraweak.continuous_iff_exists_tsum_inner_apply_eq, TauCeti.ContinuousLinearMapUltrastrong.continuous_iff_exists_tsum_inner_apply_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (i), (ii), and (iii) for the algebra of all bounded operators on H. Other von Neumann
+      algebras and the other conditions are not treated.
+    checked: 2026-12-26
+
+cor:fuglede-borel:
+  - decl: [ContinuousLinearMap.forall_commute_borelCalculus_iff, VonNeumannAlgebra.polarFactor_mem_adjoin, VonNeumannAlgebra.modulus_mem_adjoin]
+    source: tauceti
+    match: partial
+    note: >-
+      An operator commutes with N if and only if it commutes with f(N) for all bounded Borel functions f. By
+      Theorem~\ref{thm:fuglede-putnam} this applies to T* too. The last two declarations say that U and |N|
+      lie in the von Neumann algebra generated by N, whose elements commute with T by the definition of the
+      double commutant. The assertion on U and |N| itself is not stated.
+    checked: 2026-12-26
+
 def:w-star-algebra:
   - decl: WStarAlgebra
     match: definition
@@ -2622,6 +2807,93 @@ def:w-star-algebra:
       of X onto the algebra. The dual of the complex conjugate of X is then linearly isomorphic to the
       algebra.
     checked: 2026-12-24
+
+def:factor:
+  - decl: [VonNeumannAlgebra.IsFactor, VonNeumannAlgebra.isFactor_iff_inf_commutant_eq_bot, VonNeumannAlgebra.IsFactor.commutant]
+    source: tauceti
+    match: definition
+    note: >-
+      In the declarations the Hilbert space of a factor is not zero. The commutant of a factor is a factor.
+      The assertions on corners and the last characterisation are not stated.
+    checked: 2026-12-26
+
+prop:equivalence-additive:
+  - decl: [VonNeumannAlgebra.ProjectionEquivalent, VonNeumannAlgebra.ProjectionSubequivalent, VonNeumannAlgebra.ProjectionEquivalent.add, VonNeumannAlgebra.projectionEquivalent_orthogonal_ker_topologicalClosure_range, VonNeumannAlgebra.parallelogram_projectionEquivalent]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations give (ii) and the equivalence in (iii). In (i) they add two pairs of equivalent
+      projections. Infinite families are not treated.
+    checked: 2026-12-26
+
+def:central-support:
+  - decl: [VonNeumannAlgebra.centralSupport, VonNeumannAlgebra.centralSupport_le_iff, VonNeumannAlgebra.isCentralProjection_centralSupport, VonNeumannAlgebra.centralSupport_eq_starProjection_closure_span]
+    source: tauceti
+    match: definition
+    note: >-
+      The central support is defined for all operators a, as the smallest central projection z with za = a.
+      The last declaration is the formula with the closed span. The formula for 1 − z as a supremum is not
+      stated.
+    checked: 2026-12-26
+
+prop:central-support-equivalence:
+  - decl: [VonNeumannAlgebra.exists_projectionEquivalent_of_centralSupport_mul_ne_zero, VonNeumannAlgebra.centralSupport_mul_centralSupport_eq_zero_iff, VonNeumannAlgebra.ProjectionEquivalent.centralSupport_eq, VonNeumannAlgebra.centralSupport_mono, VonNeumannAlgebra.isCentralProjection_centralSupport, VonNeumannAlgebra.centralSupport_le_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration says that the central supports of x and y are orthogonal if and only if yMx = 0,
+      for all x and y in M. With the first one it gives (i), and with the last two, for the central support z
+      of x, it gives (iii). The third and the fourth one are (ii).
+    checked: 2026-12-26
+
+thm:comparison-theorem:
+  - decl: VonNeumannAlgebra.exists_isCentralProjection_projectionSubequivalent
+    source: tauceti
+    match: same
+    note: >-
+      The projection z is central in M, and zp ≾ zq and (1 − z)q ≾ (1 − z)p.
+    checked: 2026-12-26
+
+cor:factor-comparability:
+  - decl: [VonNeumannAlgebra.IsFactor.projectionSubequivalent_or, VonNeumannAlgebra.ProjectionSubequivalent.refl, VonNeumannAlgebra.ProjectionSubequivalent.trans]
+    source: tauceti
+    match: partial
+    note: >-
+      Two projections of a factor are comparable, and the relation is reflexive and transitive. That p ≾ q and
+      q ≾ p give p ~ q, that is Theorem~\ref{thm:vn-schroeder-bernstein}, is not stated.
+    checked: 2026-12-26
+
+prop:vn-ideals:
+  - decl: [VonNeumannAlgebra.existsUnique_isCentralProjection_eq_leftIdeal, VonNeumannAlgebra.existsUnique_eq_leftIdeal, VonNeumannAlgebra.Projection.isClosed_leftIdeal, VonNeumannAlgebra.twoSidedIdealOrderIso, VonNeumannAlgebra.leftIdealOrderIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are for the ideals that are closed in the σ-weak topology, hence also for those closed
+      in the weak operator topology. The projections are unique. That the ideals Mp are closed in the weak and
+      in the strong operator topology, the decomposition of M, and the example of the compact operators are
+      not stated.
+    checked: 2026-12-26
+
+def:masa:
+  - decl: [VonNeumannAlgebra.isMulCommutative_iff_le_commutant, VonNeumannAlgebra.isMulCommutative_of_commutant_eq_self]
+    source: tauceti
+    match: partial
+    note: >-
+      A von Neumann algebra is commutative if and only if it is contained in its commutant, and one that is
+      equal to its commutant is commutative. Maximal commutative subalgebras are not defined, and their
+      characterisation is not stated.
+    checked: 2026-12-26
+
+thm:multiplication-masa:
+  - decl: [VonNeumannAlgebra.multiplicationAlgebra, VonNeumannAlgebra.commutant_multiplicationAlgebra, VonNeumannAlgebra.coe_multiplicationAlgebra, VonNeumannAlgebra.multiplicationStarAlgEquiv, VonNeumannAlgebra.multiplicationLinearIsometryEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The multiplication operators on L² of any σ-finite measure space form a von Neumann algebra that is
+      equal to its commutant, and it is isometrically isomorphic to L^∞. For a measure that is not σ-finite
+      the von Neumann algebra generated by the multiplications is still equal to its commutant. The closure of
+      the multiplications by functions in C₀(T) is not treated.
+    checked: 2026-12-26
 
 def:multipliers:
   - decl: [DoubleCentralizer, DoubleCentralizer.coeHom]
