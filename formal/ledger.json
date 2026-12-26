@@ -5258,7 +5258,8 @@
   "line": 224,
   "labels": [
    "lem:image-of-disc",
-   "thm:harmonic-analytic"
+   "thm:harmonic-analytic",
+   "thm:identity-theorem-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -5350,6 +5351,7 @@
   "kind": "theorem",
   "line": 165,
   "labels": [
+   "cor:open-mapping-liouville-several-variables",
    "thm:open-mapping-holomorphic"
   ],
   "sha256": null,
@@ -5495,6 +5497,19 @@
   "line": 164,
   "labels": [
    "prop:bi-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.le_hausdorffMeasure_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "thm:hausdorff-measure-holder-images"
   ],
   "sha256": null,
   "group": 2,
@@ -22131,7 +22146,8 @@
   "line": 283,
   "labels": [
    "cor:constant-real-part",
-   "thm:maximum-modulus"
+   "thm:maximum-modulus",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -22144,7 +22160,8 @@
   "kind": "theorem",
   "line": 353,
   "labels": [
-   "thm:maximum-modulus"
+   "thm:maximum-modulus",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -22170,7 +22187,8 @@
   "kind": "theorem",
   "line": 387,
   "labels": [
-   "cor:maximum-modulus-boundary"
+   "cor:maximum-modulus-boundary",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -22721,6 +22739,19 @@
   "line": 56,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.volume_sum_rpow_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "cor:volumes-of-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -32823,6 +32854,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Differentiable.apply_eq_apply_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Liouville.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "cor:open-mapping-liouville-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Differentiable.eq_const_of_tendsto_cocompact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Liouville.lean",
@@ -32882,7 +32926,34 @@
   "kind": "def",
   "line": 166,
   "labels": [
-   "def:holomorphic-function"
+   "def:holomorphic-function",
+   "def:holomorphic-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -32909,6 +32980,19 @@
   "line": 292,
   "labels": [
    "thm:primitive-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Mul.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -38973,6 +39057,19 @@
   "line": 332,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanSpace.volume_ball",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "cor:volumes-of-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -57465,6 +57562,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HolderOnWith.dimH_image_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderOnWith.hausdorffMeasure_image_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "thm:hausdorff-measure-holder-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HolderOnWith.interpolate",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -61975,6 +62098,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InnerProductSpace.volume_ball_of_dim_even",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "lemma",
+  "line": 360,
+  "labels": [
+   "cor:volumes-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.volume_ball_of_dim_odd",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "lemma",
+  "line": 372,
+  "labels": [
+   "cor:volumes-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InnerProductSpaceable.to_uniformConvexSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/OfNorm.lean",
@@ -63715,7 +63864,8 @@
   "kind": "theorem",
   "line": 621,
   "labels": [
-   "prop:minimum-proper-space"
+   "prop:minimum-proper-space",
+   "thm:best-approximation-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -70291,6 +70441,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsMeagre.of_isSigmaCompact_null",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "prop:strictly-positive-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMeagre.preimage_of_isOpenMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -70792,6 +70955,19 @@
   "line": 213,
   "labels": [
    "prop:nowhere-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.of_isClosed_null",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "prop:strictly-positive-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -75720,6 +75896,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Isometry.hausdorffMeasure_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 824,
+  "labels": [
+   "thm:hausdorff-measure-holder-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Isometry.isClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -76443,6 +76632,32 @@
   "line": 133,
   "labels": [
    "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.eq_interpolate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "thm:lagrange-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.interpolate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "thm:lagrange-interpolation"
   ],
   "sha256": null,
   "group": 2,
@@ -79208,6 +79423,19 @@
   "labels": [
    "prop:orthogonal-decomposition",
    "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.measurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:volume-in-euclidean-vector-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -82696,6 +82924,19 @@
   "line": 310,
   "labels": [
    "thm:lipschitz-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.hausdorffMeasure_image_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 733,
+  "labels": [
+   "thm:hausdorff-measure-holder-images"
   ],
   "sha256": null,
   "group": 2,
@@ -88736,6 +88977,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.exists_isCompact_sdiff_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 843,
+  "labels": [
+   "prop:regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSet.image_of_antitoneOn",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -88808,6 +89062,19 @@
   "line": 1100,
   "labels": [
    "thm:clopen-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.measure_eq_iSup_isCompact_of_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 881,
+  "labels": [
+   "prop:regular-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -89283,6 +89550,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measure.eq_prod_of_integral_mul_boundedContinuousFunction",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
+  "kind": "lemma",
+  "line": 265,
+  "labels": [
+   "thm:measures-determined-by-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measure.ext_of_integral_mul_boundedContinuousFunction",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "thm:measures-determined-by-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.AEEqFun",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
@@ -89539,6 +89832,136 @@
   "line": 442,
   "labels": [
    "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:content-on-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.ContentRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "def:content-on-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.borel_le_caratheodory",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.le_outerMeasure_compacts",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "def",
+  "line": 361,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.measure_eq_content_of_regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.outerMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "def",
+  "line": 234,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.outerMeasure_eq_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.outerMeasure_interior_compacts",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:measure-from-content"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Content.regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+  "kind": "instance",
+  "line": 376,
+  "labels": [
+   "thm:measure-from-content"
   ],
   "sha256": null,
   "group": 2,
@@ -89934,6 +90357,71 @@
   "line": 67,
   "labels": [
    "def:probability-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProjectiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:projective-family-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProjectiveLimit.isProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "thm:kolmogorov-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProjectiveLimit.unique",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:content-of-projective-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProjectiveMeasureFamily",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:projective-family-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProjectiveMeasureFamily.measure_univ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:content-of-projective-family"
   ],
   "sha256": null,
   "group": 2,
@@ -90492,6 +90980,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.MeasurableSet.eq_preimage_restrict_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+  "kind": "lemma",
+  "line": 475,
+  "labels": [
+   "prop:measurable-cylinders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.MeasurablySeparable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -90525,6 +91026,19 @@
   "line": 49,
   "labels": [
    "def:absolute-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.AbsolutelyContinuous.isOpenPosMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:strictly-positive-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -90583,6 +91097,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.InnerRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "class",
+  "line": 329,
+  "labels": [
+   "def:regular-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 608,
+  "labels": [
+   "lem:regularity-from-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.IsAtom",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean",
@@ -90603,6 +91143,84 @@
   "line": 445,
   "labels": [
    "def:complete-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "thm:haar-measure-completion-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsHaarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "class",
+  "line": 795,
+  "labels": [
+   "def:haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsHaarMeasure.isInvInvariant_of_regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "instance",
+  "line": 981,
+  "labels": [
+   "prop:haar-measure-compact-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsMulLeftInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Defs.lean",
+  "kind": "class",
+  "line": 77,
+  "labels": [
+   "def:haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsMulRightInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Defs.lean",
+  "kind": "class",
+  "line": 88,
+  "labels": [
+   "def:haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsOpenPosMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "class",
+  "line": 38,
+  "labels": [
+   "def:strictly-positive-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -90687,6 +91305,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.OuterRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "class",
+  "line": 308,
+  "labels": [
+   "def:regular-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.OuterRegular.ext_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "prop:regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.QuasiMeasurePreserving",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
@@ -90707,6 +91351,110 @@
   "line": 335,
   "labels": [
    "thm:almost-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.Regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "class",
+  "line": 317,
+  "labels": [
+   "def:regular-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.Regular.map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 1125,
+  "labels": [
+   "prop:regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.Regular.of_sigmaCompactSpace_of_isLocallyFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "instance",
+  "line": 1183,
+  "labels": [
+   "thm:regularity-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.Regular.restrict_of_measure_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 1164,
+  "labels": [
+   "prop:regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.Regular.smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 1156,
+  "labels": [
+   "prop:regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.WeaklyRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "class",
+  "line": 324,
+  "labels": [
+   "def:regular-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_of_isFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "instance",
+  "line": 1072,
+  "labels": [
+   "thm:regularity-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_secondCountable_of_locallyFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "instance",
+  "line": 1081,
+  "labels": [
+   "thm:regularity-metrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -90771,7 +91519,74 @@
   "kind": "theorem",
   "line": 199,
   "labels": [
+   "prop:haar-measures-on-vector-spaces",
    "prop:null-sets-in-euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_ball_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_image_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces",
+   "thm:linear-images-of-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_parallelepiped",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 571,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_sphere_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 523,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.addHaar_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:linear-images-of-lebesgue-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -90922,6 +91737,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.dense_of_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:strictly-positive-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.dirac",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Dirac/Def.lean",
@@ -90955,6 +91783,19 @@
   "line": 626,
   "labels": [
    "thm:positive-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.eq_of_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:strictly-positive-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -91013,6 +91854,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.everywherePosSubset_ae_eq_of_measure_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:self-supporting-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.exists_ae_subset_biUnion_countable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
@@ -91026,6 +91880,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.exists_integral_isMulLeftInvariant_eq_smul_of_hasCompactSupport",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "lemma",
+  "line": 227,
+  "labels": [
+   "thm:uniqueness-of-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.exists_isOpen_everywherePosSubset_eq_sdiff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:self-supporting-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
@@ -91033,6 +91913,19 @@
   "line": 703,
   "labels": [
    "lem:common-part-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.exists_regular_eq_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "lemma",
+  "line": 453,
+  "labels": [
+   "cor:regular-measure-same-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -91078,6 +91971,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.ext_of_integral_eq_on_compactlySupported",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "thm:riesz-markov-kakutani"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.finiteSpanningSetsInOpen",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
@@ -91110,8 +92016,22 @@
   "kind": "def",
   "line": 522,
   "labels": [
+   "thm:existence-of-haar-measure",
    "thm:haar",
    "thm:haar-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.haarMeasure_self",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "theorem",
+  "line": 542,
+  "labels": [
+   "thm:existence-of-haar-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -91126,6 +92046,84 @@
   "labels": [
    "thm:haar",
    "thm:lebesgue-measure-on-euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.haarScalarFactor_pos_of_isHaarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "lemma",
+  "line": 424,
+  "labels": [
+   "thm:uniqueness-of-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.hausdorffMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "def",
+  "line": 535,
+  "labels": [
+   "def:hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.hausdorffMeasure_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 546,
+  "labels": [
+   "def:hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.hausdorffMeasure_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 598,
+  "labels": [
+   "prop:hausdorff-measure-zero-or-infinite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.hausdorffMeasure_zero_or_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 570,
+  "labels": [
+   "prop:hausdorff-measure-zero-or-infinite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.hausdorffMeasure_zero_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "prop:hausdorff-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -91171,6 +92169,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.innerRegularWRT_preimage_one_hasCompactSupport_measure_ne_top_of_group",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:haar-measure-completion-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.interior_eq_empty_of_null",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:strictly-positive-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.inv_rnDeriv",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
@@ -91210,12 +92234,39 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.isEverywherePos_everywherePosSubset_of_measure_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "prop:self-supporting-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isHaarMeasure_eq_of_isProbabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "lemma",
+  "line": 702,
+  "labels": [
+   "prop:haar-measure-compact-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.isHaarMeasure_haarMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
   "kind": "instance",
   "line": 574,
   "labels": [
+   "thm:existence-of-haar-measure",
    "thm:haar",
    "thm:haar-integral"
   ],
@@ -91230,7 +92281,8 @@
   "kind": "lemma",
   "line": 924,
   "labels": [
-   "thm:lebesgue-measure"
+   "thm:lebesgue-measure",
+   "thm:uniqueness-of-haar-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -91243,7 +92295,21 @@
   "kind": "lemma",
   "line": 908,
   "labels": [
-   "thm:haar-integral"
+   "thm:haar-integral",
+   "thm:uniqueness-of-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isSeparable_of_hausdorffMeasure_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 603,
+  "labels": [
+   "prop:hausdorff-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -91432,6 +92498,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.mkMetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "def",
+  "line": 422,
+  "labels": [
+   "def:hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mkMetric_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "def:hausdorff-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.mutuallySingular_iff_disjoint",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
@@ -91478,6 +92570,19 @@
   "line": 768,
   "labels": [
    "prop:null-sets-in-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.nullSingletonClass_hausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "prop:hausdorff-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -91711,6 +92816,7 @@
   "kind": "instance",
   "line": 552,
   "labels": [
+   "thm:existence-of-haar-measure",
    "thm:haar-integral"
   ],
   "sha256": null,
@@ -92135,6 +93241,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.support_eq_univ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:strictly-positive-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.support_mem_ae_of_regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "prop:self-supporting-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
@@ -92502,6 +93634,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.OuterMeasure.IsMetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "def:metric-outer-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.OuterMeasure.IsMetric.borel_le_caratheodory",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:caratheodory-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.OuterMeasure.caratheodory",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/Caratheodory.lean",
@@ -92509,6 +93667,19 @@
   "line": 183,
   "labels": [
    "thm:caratheodory-measurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.OuterMeasure.mkMetric'_isMetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:hausdorff-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -94143,12 +95314,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.addHaarMeasure_eq_volume",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "ex:haar-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.addHaarMeasure_eq_volume_pi",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
   "kind": "theorem",
   "line": 117,
   "labels": [
+   "ex:haar-measures",
    "thm:lebesgue-measure-on-euclidean-space"
   ],
   "sha256": null,
@@ -94182,6 +95367,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ae_ae_add_linearMap_mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:null-sets-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ae_all_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/AE.lean",
@@ -94189,6 +95387,19 @@
   "line": 151,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_comp_linearMap_mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:null-sets-and-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -94476,6 +95687,19 @@
   "labels": [
    "thm:borel-continuous",
    "thm:clopen-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.closedCompactCylinders",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "lem:compact-cylinders"
   ],
   "sha256": null,
   "group": 2,
@@ -94807,6 +96031,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.continuous_integral_apply_inv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "lem:translated-integrals-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.covolume",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
@@ -94815,6 +96052,19 @@
   "labels": [
    "def:kleinian-covolume",
    "prop:coarea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:measurable-cylinder"
   ],
   "sha256": null,
   "group": 2,
@@ -95030,6 +96280,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_isCompact_closure_measure_compl_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:tightness-polish"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_isFiniteMeasure_absolutelyContinuous",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
@@ -95056,6 +96319,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_le_lowerSemicontinuous_lintegral_ge",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:vitali-caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_le_setAverage",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -95063,6 +96339,19 @@
   "line": 589,
   "labels": [
    "prop:mean-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_lt_lowerSemicontinuous_integral_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "thm:vitali-caratheodory"
   ],
   "sha256": null,
   "group": 2,
@@ -95212,6 +96501,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.exists_upperSemicontinuous_le_integral_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "thm:vitali-caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_upperSemicontinuous_lt_integral_gt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "thm:vitali-caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "thm:measures-determined-by-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ext_of_generate_finite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
@@ -95232,6 +96560,19 @@
   "line": 1252,
   "labels": [
    "prop:functions-on-sigma-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.generateFrom_measurableCylinders",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:measurable-cylinders"
   ],
   "sha256": null,
   "group": 2,
@@ -95304,6 +96645,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.hausdorffMeasure_homothety_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 1060,
+  "labels": [
+   "thm:hausdorff-measure-holder-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.hausdorffMeasure_pi_real",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 888,
+  "labels": [
+   "thm:hausdorff-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.hausdorffMeasure_segment",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 1112,
+  "labels": [
+   "thm:hausdorff-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:tightness-polish"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.instInnerRegularCompactLTTopOfIsCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+  "kind": "instance",
+  "line": 187,
+  "labels": [
+   "thm:tightness-polish"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_condExp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -95350,6 +96756,19 @@
   "line": 638,
   "labels": [
    "thm:bochner-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_posConvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convolution.lean",
+  "kind": "theorem",
+  "line": 1022,
+  "labels": [
+   "thm:laplace-convolution"
   ],
   "sha256": null,
   "group": 2,
@@ -95593,6 +97012,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_posConvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convolution.lean",
+  "kind": "theorem",
+  "line": 1032,
+  "labels": [
+   "thm:laplace-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_prod",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
@@ -95700,6 +97132,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isAddHaarMeasure_hausdorffMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+  "kind": "instance",
+  "line": 978,
+  "labels": [
+   "thm:hausdorff-lebesgue-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isClopenable_iff_measurableSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -95720,6 +97165,19 @@
   "line": 311,
   "labels": [
    "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isCompactSystem_closedCompactCylinders",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "lem:compact-cylinders"
   ],
   "sha256": null,
   "group": 2,
@@ -95765,6 +97223,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isOpenPosMeasure_of_mulLeftInvariant_of_regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "instance",
+  "line": 616,
+  "labels": [
+   "prop:haar-measure-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isProjectiveLimit_projectiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:kolmogorov-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isSeparable_of_sigmaFinite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/SeparableMeasure.lean",
@@ -95772,6 +97256,19 @@
   "line": 351,
   "labels": [
    "prop:separable-measure-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isSetAlgebra_measurableCylinders",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:measurable-cylinders"
   ],
   "sha256": null,
   "group": 2,
@@ -96376,6 +97873,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measurableCylinders",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "def:measurable-cylinder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measurableEmbedding_embeddingReal",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
@@ -96716,12 +98226,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measure_unitBall_eq_integral_div_gamma",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:measure-of-unit-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measure_univ_of_isMulLeftInvariant",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
   "kind": "theorem",
   "line": 674,
   "labels": [
+   "prop:haar-measure-properties",
    "thm:haar-integral"
   ],
   "sha256": null,
@@ -96749,6 +98273,84 @@
   "line": 100,
   "labels": [
    "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar_eq_one_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar_smul_integral_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar_smul_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar_symm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mulEquivHaarChar_trans",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:modulus-of-automorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -96815,6 +98417,58 @@
   "line": 742,
   "labels": [
    "prop:rules-for-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.projectiveFamilyContent",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "prop:content-of-projective-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.projectiveFamilyContent_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "prop:content-of-projective-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.projectiveFamilyContent_iUnion_eq_tsum_of_innerRegular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:kolmogorov-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.projectiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "thm:kolmogorov-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -97495,6 +99149,19 @@
   "line": 662,
   "labels": [
    "def:lebesgue-measure-on-euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.volume_sum_rpow_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "cor:volumes-of-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -101035,6 +102702,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.addHaar",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean",
+  "kind": "def",
+  "line": 254,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.addHaar_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:haar-measures-on-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.baseChange",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Basis.lean",
@@ -102809,6 +104502,19 @@
   "line": 87,
   "labels": [
    "cor:strict-morphisms-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.measurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "theorem",
+  "line": 953,
+  "labels": [
+   "prop:haar-measure-compact-abelian"
   ],
   "sha256": null,
   "group": 2,
@@ -116826,6 +118532,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrthonormalBasis.addHaar_eq_volume",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:volume-in-euclidean-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrthonormalBasis.det_to_matrix_orthonormalBasis",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -117133,6 +118852,19 @@
   "line": 947,
   "labels": [
    "prop:orthonormal-change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.volume_parallelepiped",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:volume-in-euclidean-vector-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -121001,6 +122733,136 @@
   "line": 93,
   "labels": [
    "def:diophantine-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T_add_two",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T_real_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Basic.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.abs_eval_T_real_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.coeff_eq_iff_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:chebyshev-least-deviation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.coeff_le_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:chebyshev-least-deviation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.degree_T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:chebyshev-growth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.leadingCoeff_T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.roots_T_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:chebyshev-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -128529,6 +130391,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.dimH_of_nonempty_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.dist_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -128992,6 +130867,19 @@
   "line": 1007,
   "labels": [
    "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.map_linearMap_volume_pi_eq_smul_volume_pi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "thm:linear-images-of-lebesgue-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -129603,6 +131491,71 @@
   "line": 128,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealRMK.integralPositiveLinearMap_rieszMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "thm:riesz-markov-kakutani"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealRMK.integral_rieszMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:riesz-markov-kakutani"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealRMK.regular_rieszMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "instance",
+  "line": 355,
+  "labels": [
+   "thm:riesz-markov-kakutani"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealRMK.rieszMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "thm:riesz-markov-kakutani"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealRMK.rieszMeasure_integralPositiveLinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:riesz-markov-kakutani"
   ],
   "sha256": null,
   "group": 2,
@@ -167295,6 +169248,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "bernstein",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:bernstein-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernstein.probability",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernstein.variance",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:bernstein-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation_uniform",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:bernstein-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.derivative_succ",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:bernstein-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.derivative_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:bernstein-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.sum_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "biUnion_associatedPrimes_eq_zero_divisors",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
@@ -171692,6 +173749,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dense_compl_of_dimH_lt_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 526,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_discrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -172112,6 +174182,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "differentiableOn_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "differentiable_completedZeta₀",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
@@ -172119,6 +174202,97 @@
   "line": 90,
   "labels": [
    "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "def:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_image_le_of_locally_lipschitzOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:hausdorff-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dimH_of_hausdorffMeasure_ne_zero_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:hausdorff-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -174618,6 +176792,19 @@
   "line": 161,
   "labels": [
    "def:differentiability-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fderiv_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -183900,6 +186087,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mellinInv_mellin_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/MellinInversion.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:laplace-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "memHolder_zero",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
@@ -192675,6 +194875,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AnalyticOnNhd.eqOn_id_of_fderiv_eq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CartanUniqueness.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:cartan-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AnalyticOnNhd.exists_eq_prod_pow_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
@@ -192838,6 +195051,19 @@
   "line": 85,
   "labels": [
    "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Asymptotics.hasAsymptoticExpansion_laplace_sector",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Watson/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:watson-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -193824,6 +196050,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Complex.integrableOn_cpow_mul_exp_neg_mul_Ioi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Gamma/IntegralComplexRate.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.integral_cpow_mul_exp_neg_mul_Ioi_of_re_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Gamma/IntegralComplexRate.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Complex.not_differentiableAt_conj",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
@@ -194534,6 +196786,19 @@
   "line": 76,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.torusIntegral_prod_sub_inv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:cauchy-formula-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -195584,6 +197849,47 @@
   "line": 321,
   "labels": [
    "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.hasSum_mvTaylorCoeff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc",
+   "thm:power-series-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.mvTaylorCoeff_eq_torusIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "thm:power-series-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.norm_mvTaylorCoeff_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc",
+   "thm:power-series-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -198774,6 +201080,19 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MellinTransform/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "thm:laplace-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -211577,6 +213896,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "def:laplace-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.const_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.indicator_Ici_comp_sub_right",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.integrableOn_of_re_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:laplace-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/RadonNikodym.lean",
@@ -212555,6 +214939,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsCompletelyMonotone.isDifferenceCompletelyMonotone",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/FiniteDifference/Basic.lean",
+  "kind": "theorem",
+  "line": 475,
+  "labels": [
+   "lem:completely-monotone-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompletelyMonotoneOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "def",
+  "line": 329,
+  "labels": [
+   "def:completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompletelyMonotoneOnIoi.isCompletelyMonotone_comp_add_const",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "lemma",
+  "line": 430,
+  "labels": [
+   "lem:completely-monotone-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsContinuousCompletelyMonotoneOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "def",
+  "line": 480,
+  "labels": [
+   "def:completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsDeltaSystem",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
@@ -212667,6 +215103,19 @@
   "line": 122,
   "labels": [
    "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHaarSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:haar-space"
   ],
   "sha256": null,
   "group": 2,
@@ -214275,6 +216724,19 @@
   "line": 190,
   "labels": [
    "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Measure.ext_of_forall_laplaceTransform_natCast_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "theorem",
+  "line": 709,
+  "labels": [
+   "thm:laplace-measures-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -218789,6 +221251,32 @@
   "line": 101,
   "labels": [
    "thm:complete-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RepresentsLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 506,
+  "labels": [
+   "def:laplace-transform-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RepresentsLaplaceOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 614,
+  "labels": [
+   "def:laplace-transform-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -225654,6 +228142,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.analyticOnNhd_iff_continuousOn_and_differentiableAt_update",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "thm:osgood-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.analyticOnNhd_iff_differentiableOn_of_finiteDimensional",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "thm:osgood-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -226786,6 +229300,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.differentiableOn_of_hasLaplace_re_gt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "thm:laplace-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.differentiable_partialDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PartialDeriv.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.dihedralGroupMulEquiv",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean",
@@ -227252,6 +229792,45 @@
   "line": 135,
   "labels": [
    "cor:group-algebra-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/RiemannExtension.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:riemann-extension-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "cor:isolated-singularities-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_prod_ball_eqOn_sdiff_prod_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:hartogs-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -228301,6 +230880,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.frequently_nhdsNE_eq_zero_of_analyticAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "cor:isolated-singularities-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.frobeniusFixedSubfield_inf",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
@@ -228952,6 +231544,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasLaplace_cexp_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_cexp_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_cexp_mul_smul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_comp_mul_left_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_deriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 738,
+  "labels": [
+   "thm:laplace-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_neg_pow_smul_iteratedDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "thm:laplace-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_ofReal_of_ae_nonneg_of_mem_ball",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Landau.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:landau-laplace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
@@ -229142,6 +231838,58 @@
   "line": 49,
   "labels": [
    "prop:higher-weak-derivative-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/HausdorffBernsteinWidder.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_existsUnique",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/HausdorffBernsteinWidder.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_onIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/OpenHalfLine.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_onIoi_existsUnique",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/OpenHalfLine.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "thm:bernstein-completely-monotone"
   ],
   "sha256": null,
   "group": 2,
@@ -229391,6 +232139,19 @@
   "line": 63,
   "labels": [
    "cor:separating-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integrableOn_cexp_neg_mul_smul_ofReal_of_ae_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Landau.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:landau-laplace"
   ],
   "sha256": null,
   "group": 2,
@@ -230108,6 +232869,46 @@
   "line": 296,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_iff_det_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:haar-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_iff_forall_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:haar-space",
+   "thm:haar-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_polyRestrict",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:haar-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -230962,6 +233763,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.laplaceTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:laplace-transform-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.laplaceTransform_conv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Convolution.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:laplace-measure-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.laplacian_integral_ballGreenKernel_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
@@ -231536,6 +234363,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.montel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:montel-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mul_card_cuspOrbit_Gamma",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean",
@@ -231861,6 +234701,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_smul_iteratedDeriv_sub_le_of_hasLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/PostWidder.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:post-widder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_sq_one_sub_conj_mul_sub_norm_sq_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean",
@@ -232011,6 +234864,19 @@
   "line": 142,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_exists_continuousAt_and_eqOn_inv_compl_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "ex:extension-hypotheses"
   ],
   "sha256": null,
   "group": 2,
@@ -232284,6 +235150,19 @@
   "line": 415,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partialDeriv_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PartialDeriv.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -233640,6 +236519,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_integral_Ici_smul_cexp_neg_mul_cocompact",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Decay.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:laplace-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -233712,6 +236604,19 @@
   "line": 149,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_pow_succ_smul_integral_exp_neg_mul_mul_pow_smul_nhdsGT_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Real.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:laplace-abelian"
   ],
   "sha256": null,
   "group": 2,
@@ -234446,6 +237351,19 @@
   "line": 335,
   "labels": [
    "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TendstoLocallyUniformlyOn.differentiableOn_of_locallyCompactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UniformLimit.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:limits-holomorphic-several-variables"
   ],
   "sha256": null,
   "group": 2,

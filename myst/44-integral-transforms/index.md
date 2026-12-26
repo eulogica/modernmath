@@ -1,19 +1,27 @@
 ---
-description: "Integral transforms, operational calculus, the area 44-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Integral transforms: the Laplace transform of functions and measures, its rules, uniqueness, inversion, and completely monotone functions."
 ---
 
 (sec-about-integral-transforms)=
 # Integral transforms, operational calculus
 
-This area of [ModernMath](#sec-modernmath) is the area 44-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z8.
+This area of [ModernMath](#sec-modernmath) is the area 44-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat transforms that are given by integrals, such as the Laplace
+transform. Permanent tags assigned in this area begin with Z8.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/44-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/44-XX/) shows the area with its sub-areas and subjects.
+*44Axx Integral transforms, operational calculus* treats [the Laplace transform of functions and
+of measures](#sec-laplace-transform).
+
+The [Fourier transform](#sec-fourier-tempered-distributions) is on a page of the area [Functional
+analysis](#sec-about-functional-analysis), and the transforms of time-frequency analysis are in
+the area [Harmonic analysis on Euclidean spaces](#sec-about-harmonic-analysis). The transforms of
+powers are values of the [gamma function](#sec-gamma-function).
+
+**Conventions.** Integrals are Lebesgue integrals, so they converge absolutely. Functions are
+complex-valued and measurable.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +29,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The theorem that the completely monotone functions are the Laplace transforms of measures has its
+origin in a paper that Bernstein published in 1929 (p. 606 of {cite}`LukesMalyNetukaSpurny2010`),
+{cite:p}`Bernstein1929`. The history of the page gives the details.
+
+The page follows the books of Priestley {cite:p}`Priestley2003` and Billingsley
+{cite:p}`Billingsley1995`.
 
 % formalisation-note
 

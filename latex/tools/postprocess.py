@@ -13,8 +13,8 @@ Adds, on top of plasTeX + plastexdepgraph:
     results of other works that these statements and proofs cite with a precise
     locator;
   * tags.html, an index of all tags with a lookup box;
-  * graph.html, a static dependency graph (SVG drawn by Graphviz at build
-    time, so it needs no WebAssembly in the browser);
+  * graph.html, the dependency graph of the areas (area_overview.py; SVG drawn by
+    Graphviz at build time, so it needs no WebAssembly in the browser);
   * the menu of the site, the tree of ModernMath in four levels, as in the MyST version
     (menu.py);
   * above the title of every page, the path from the root of the tree of ModernMath to
@@ -57,6 +57,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 import dates
+import area_overview
 import layout
 import legacy_pages
 import menu
@@ -111,7 +112,9 @@ h1>.tag-badge{display:table;margin:.7em 0 .2em;font-size:.4em;white-space:normal
 .tag-lookup button{padding:.3em .8em}
 .graph-wrap{overflow:auto;border:1px solid #e3e3e3;background:#fff;padding:.5em}
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}
-div.content-wrapper.wide{max-width:none}
+/* The graph of the areas shrinks to the width of the page while it can be read, then scrolls. */
+.graph-wrap.areas svg{max-width:100%;min-width:60em}
+div.content-wrapper.wide{max-width:100%}
 .graph-legend span{display:inline-block;margin-right:1.2em}
 .graph-legend i{display:inline-block;width:1em;height:1em;border:1px solid #888;vertical-align:-.15em;margin-right:.3em}
 nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba(0,0,0,.12)}
@@ -671,7 +674,7 @@ def add_chrome(soup, depth):
             f'<ul class="sub-toc-0 extra-nav">'
             f'<li><a href="{layout.SITE}/depgraph/"><span class="toc_entry">Dependency graphs by area</span></a></li>'
             f'<li><a href="{layout.SITE}/atlas/"><span class="toc_entry">Atlas</span></a></li>'
-            f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
+            f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph of the areas</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
             f'<li><a href="{p}status.html"><span class="toc_entry">Flags of the results</span></a></li>'
@@ -811,12 +814,6 @@ def draw(dot, what, limit=DRAW_LIMIT):
     if seconds > 10:
         print(f"Graphviz drew {what} in {seconds:.0f} seconds", flush=True)
     return drawn
-
-
-def extract_dot():
-    page = (SITE / "dep_graph_document.html").read_text(encoding="utf-8")
-    m = re.search(r"renderDot\(`(.*?)`\)", page, re.S)
-    return m.group(1) if m else None
 
 
 def skip_optional_arg(body):
@@ -1640,32 +1637,10 @@ def main():
             write_tag_page(label, frame, on_page)
 
     def dependency_graph():
-        """The SVG of the graph of plastexdepgraph, with the names, links and flags of the
-        statements; None without that graph."""
-        dot = extract_dot()
-        if not dot:
-            return None
-
-        def relabel(m):
-            label = m.group(1)
-            if label not in items:
-                return m.group(0)
-            it = items[label]
-            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}'
-            if it["title"]:
-                text += "\\n" + dot_text(it["title"])
-            fill = KIND_FILL.get(it["kind"], "#ffffff")
-            shape = "box" if it["kind"] == "Definition" else "ellipse"
-            tip = name_of(label).replace('"', "'").replace("\\", "")
-            return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
-                    f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
-                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{node_style(label)}]')
-        dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
-        dot = dot.replace("graph [bgcolor=transparent];",
-                          "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
-        drawn = draw(dot, "the dependency graph")
+        """The SVG of the graph of the areas."""
+        drawn = draw(area_overview.dot(sources), "the dependency graph of the areas")
         drawn.check_returncode()
-        return drawn.stdout[drawn.stdout.find("<svg"):]
+        return area_overview.easy_to_point_at(drawn.stdout[drawn.stdout.find("<svg"):])
 
     def formalisation_graph():
         """The SVG of how the formalisations depend on each other in Lean, directly or through
@@ -1693,9 +1668,8 @@ def main():
         drawn = draw("\n".join(lines), "the graph of the formalisations")
         return drawn.stdout[drawn.stdout.find("<svg"):] if drawn.returncode == 0 else None
 
-    # In parallel: the tag pages, page by page, the proof trees of the main results, and the two
-    # graphs, first, since the dependency graph takes Graphviz some minutes. What they return is
-    # written to its pages below.
+    # In parallel: the two graphs, the proof trees of the main results, and the tag pages, page by
+    # page. What they return is written to its pages below.
     mains = proof_tree_page.main_results(items, {l: it["uses"] for l, it in items.items()},
                                          {l: it["uses_proof"] for l, it in items.items()})
     labels_on = {}
@@ -1917,7 +1891,7 @@ def main():
         'copy the code of Mathlib or Tau Ceti: it links to it, at the commit named below. A '
         'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
         'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
-        'full green outline in the proof trees and the dependency graph. A result that '
+        'full green outline in the proof trees and the dependency graphs by area. A result that '
         'ModernMath\'s own Lean code proves has a <a href="#certificates">certificate</a>.</p>'
         '<p>Every link was checked by hand, by reading the declaration against the statement, at '
         'the commit of the library named below; the note with each link says how they differ. A '
@@ -2021,7 +1995,7 @@ def main():
         '<h1>Flags of the results</h1>'
         '<p>Every theorem, proposition, lemma, and corollary carries a flag that says what evidence '
         'there is for it. The flag stands next to the statement, on its tag page, and in the map of '
-        'its sub-area, and colours its outline in the proof trees and the dependency graph:</p>'
+        'its sub-area, and colours its outline in the proof trees and the dependency graphs by area:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
         '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
@@ -2049,32 +2023,30 @@ def main():
     add_chrome(soup, 0)
     (SITE / "status.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
-    # Static dependency graph, drawn with the tag pages above.
-    if svg:
-        soup = copy.deepcopy(pages["index.html"])
-        legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
-                         for k, c in KIND_FILL.items() if k != "Lemma") + STATUS_LEGEND
-        nodes = frag(
-            '<h1>Dependency graph</h1>'
-            '<p>An arrow from one statement to another means that the second uses the '
-            'first, in its statement or in its proof; arrows implied by others are left out. '
-            'Click a node to open the statement. Remarks and examples are not shown.</p>'
-            '<p>The proof tree of a statement, drawn on its tag page, is the part of this graph '
-            'that lies below it, together with the results of other works that it and what it '
-            'rests on cite with a precise locator. The '
-            f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> draw this graph '
-            'area by area, and the '
-            f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> draws all of it, '
-            'with the cited results.</p>'
-            f'<p class="graph-legend">{legend}</p>')
-        wrap = soup.new_tag("div")
-        wrap["class"] = ["graph-wrap"]
-        wrap.append(BeautifulSoup(svg, "html.parser"))
-        nodes.append(wrap)
-        set_main(soup, nodes, "Dependency graph")
-        soup.find("div", class_="content-wrapper")["class"] = ["content-wrapper", "wide"]
-        add_chrome(soup, 0)
-        (SITE / "graph.html").write_text(str(soup), encoding="utf-8", newline="\n")
+    # The dependency graph of the areas, drawn with the tag pages above.
+    soup = copy.deepcopy(pages["index.html"])
+    nodes = frag(
+        '<h1>Dependency graph of the areas</h1>'
+        '<p>Each box is an area of ModernMath, with the number of its statements. An arrow from one '
+        'area to another means that statements of the second use statements of the first, in the '
+        'statement or in its proof: the thicker the arrow, the more often. Click a box to open the '
+        'dependency graph of the area, with each of its statements; hold the pointer over an arrow '
+        'to see how often the one area uses the other.</p>'
+        f'<p>To keep the graph readable, an arrow is drawn from {area_overview.LEAST} uses upwards, '
+        'and for each area at least its strongest link. Areas that hold no statement yet are left out.</p>'
+        '<p>All the statements are in the '
+        f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> and in the '
+        f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> of the whole encyclopaedia. '
+        'The tag page of a statement shows its own proof tree: all that it rests on, with the results '
+        'of other works that are cited there with a precise locator.</p>')
+    wrap = soup.new_tag("div")
+    wrap["class"] = ["graph-wrap", "areas"]
+    wrap.append(BeautifulSoup(svg, "html.parser"))
+    nodes.append(wrap)
+    set_main(soup, nodes, "Dependency graph of the areas")
+    soup.find("div", class_="content-wrapper")["class"] = ["content-wrapper", "wide"]
+    add_chrome(soup, 0)
+    (SITE / "graph.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # The plugin's interactive graph page gets the same navigation.
     dg = SITE / "dep_graph_document.html"

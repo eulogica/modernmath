@@ -109,12 +109,12 @@ preserves distances with $\gamma_{AB}(0)=A$ and $\gamma_{AB}(d(A,B))=B$
 $g\in\operatorname{SL}_2(\mathbb{R})$, so it is differentiable, and its derivative is nowhere zero.
 
 \begin{definition}[Angles and triangles]\label{def:hyperbolic-triangle}
-\uses{def:hyperbolic-line, thm:hyperbolic-geodesic-lines, thm:hyperbolic-half-planes, thm:line-through-two-points}
+\uses{def:hyperbolic-line, thm:hyperbolic-geodesic-lines, thm:hyperbolic-half-planes, thm:line-through-two-points, def:euclidean-angle}
 \source{\cite[Section~5, p.~259]{Katok2010}}
 Let $A,B,C\in\mathbb{H}$.
 \begin{enumerate}
 \item If $B\ne A$ and $C\ne A$, the \emph{angle} at $A$ between $B$ and $C$ is the number in $[0,\pi]$ that is
-the Euclidean angle between the vectors $\gamma_{AB}'(0)$ and $\gamma_{AC}'(0)$ of the plane, where $\gamma_{AB}$ is the
+the Euclidean angle (Definition~\ref{def:euclidean-angle}(1)) between the vectors $\gamma_{AB}'(0)$ and $\gamma_{AC}'(0)$ of the plane, where $\gamma_{AB}$ is the
 map $\mathbb{R}\to\mathbb{H}$ that preserves distances with $\gamma_{AB}(0)=A$ and $\gamma_{AB}(d(A,B))=B$.
 \item If $A$, $B$, and $C$ do not lie on one line, the \emph{triangle} $ABC$ is the intersection of three closed
 half-planes: the one that is bounded by the line through $A$ and $B$ and contains $C$, the one that is bounded by the line
@@ -215,7 +215,7 @@ Since $\sinh a\sinh b>0$, this follows from Theorem~\ref{thm:hyperbolic-law-of-c
 \end{proof}
 
 For small $a$, $b$, and $c$ the terms of second order in this equation give $c^2=a^2+b^2$, the Pythagorean theorem of
-the Euclidean plane.
+the Euclidean plane (Theorem~\ref{thm:pythagoras}(1)).
 
 \begin{theorem}[Hyperbolic law of sines and law of cosines for angles]\label{thm:hyperbolic-law-of-sines}
 \uses{def:hyperbolic-triangle}

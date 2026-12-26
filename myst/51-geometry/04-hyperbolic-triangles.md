@@ -114,7 +114,7 @@ $g\in\operatorname{SL}_2(\mathbb{R})$, so it is differentiable, and its derivati
 Let $A,B,C\in\mathbb{H}$.
 
 1. If $B\ne A$ and $C\ne A$, the *angle* at $A$ between $B$ and $C$ is the number in $[0,\pi]$ that is
-   the Euclidean angle between the vectors $\gamma_{AB}'(0)$ and $\gamma_{AC}'(0)$ of the plane, where $\gamma_{AB}$ is the
+   the Euclidean angle ({prf:ref}`def-euclidean-angle`(1)) between the vectors $\gamma_{AB}'(0)$ and $\gamma_{AC}'(0)$ of the plane, where $\gamma_{AB}$ is the
    map $\mathbb{R}\to\mathbb{H}$ that preserves distances with $\gamma_{AB}(0)=A$ and $\gamma_{AB}(d(A,B))=B$.
 1. If $A$, $B$, and $C$ do not lie on one line, the *triangle* $ABC$ is the intersection of three closed
    half-planes: the one that is bounded by the line through $A$ and $B$ and contains $C$, the one that is bounded by the line
@@ -209,7 +209,7 @@ Since $\sinh a\sinh b>0$, this follows from {prf:ref}`thm-hyperbolic-law-of-cosi
 :::
 
 For small $a$, $b$, and $c$ the terms of second order in this equation give $c^2=a^2+b^2$, the Pythagorean theorem of
-the Euclidean plane.
+the Euclidean plane ({prf:ref}`thm-pythagoras`(1)).
 
 :::{prf:theorem} Hyperbolic law of sines and law of cosines for angles
 :label: thm-hyperbolic-law-of-sines

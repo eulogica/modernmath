@@ -566,7 +566,9 @@ Kaplansky proved in 1958 that all projective modules over a local ring, commutat
 (Theorem 2 and Section 4 of {cite}`Kaplansky1958`). The same paper calls it well known that a finitely generated projective module over an integral domain in which all finitely generated ideals are principal is free
 (Section 1 of {cite}`Kaplansky1958`). For submodules of finitely generated free modules over a principal ideal domain the proof above is that of Lang's book (Chapter III, Theorem 7.1 of {cite}`Lang2002`).
 
-The argument with an infinite direct sum in {prf:ref}`prop-eilenberg-swindle` was discovered by Eilenberg (Chapter I, Example 2.8 of {cite}`Weibel2013`). The study of equivalences between categories of modules goes back to a paper of Morita of 1958 {cite:p}`Morita1958`, (Chapter 7, introduction of {cite}`Lam1999`).
+The argument with an infinite direct sum in {prf:ref}`prop-eilenberg-swindle` was discovered by Eilenberg (Chapter I, Example 2.8 of {cite}`Weibel2013`). The study of equivalences between categories of modules goes back to a paper of Morita of 1958 (Chapter 7, introduction of {cite}`Lam1999`). Morita proved there, for left modules over two rings $A$ and $B$, that every
+equivalence of the two categories is naturally isomorphic to a functor $\operatorname{Hom}_A(V,\cdot)$, where $V$ is an $A$-$B$-bimodule. Conversely, this functor is an equivalence if $V$ is finitely generated and projective on both sides, and if each of
+the two rings is, by its action on $V$, the ring of all endomorphisms of $V$ over the other (Theorems 3.1 and 3.4 of {cite}`Morita1958`).
 
 The text follows the first two chapters of Weibel's book {cite:p}`Weibel2013` and the first section of Milnor's {cite:p}`Milnor1971`. The statements on local rings, the radical, and the lifting of
 idempotents are in Lam's *A first course in noncommutative rings* {cite:p}`Lam2001`, and those on infinite direct sums of projective modules and on projective modules that are not finitely generated in Lam's *Lectures on modules and rings* (Section 2A of {cite}`Lam1999`).

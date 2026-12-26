@@ -1,19 +1,27 @@
 ---
-description: "Approximations and expansions, the area 41-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Approximations and expansions: approximation of continuous functions by polynomials, interpolation, best approximation, and estimates of the error."
 ---
 
 (sec-about-approximations-and-expansions)=
 # Approximations and expansions
 
-This area of [ModernMath](#sec-modernmath) is the area 41-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z5.
+This area of [ModernMath](#sec-modernmath) is the area 41-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat the approximation of functions by simpler functions, and in
+particular the error of the approximation. Permanent tags assigned in this area begin with Z5.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/41-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/41-XX/) shows the area with its sub-areas and subjects.
+*41Axx Approximations and expansions* treats [Bernstein polynomials, interpolation, the best
+approximation by polynomials, and its error](#sec-approximation-by-polynomials).
+
+That polynomials are dense in the space of the continuous functions on a compact interval is a
+special case of the [Stone–Weierstrass theorem](#sec-stone-weierstrass) of general topology. On
+the page on [Taylor's theorem](#sec-taylor-theorem) in the area [Real
+functions](#sec-about-real-functions) a function is approximated near a point.
+
+**Conventions.** Functions are real-valued, and the distance of two continuous functions on a
+compact interval is the maximum of the absolute value of their difference.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +29,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Chebyshev studied the best approximation by polynomials in 1859, Weierstrass proved in 1885 that
+the error tends to zero, and in 1911 Jackson estimated it for periodic functions (p. 71 of
+{cite}`Kohlenbach1993`), (pp. 151–152 of {cite}`Deutsch2001`). The history of the page gives the
+details.
+
+The page follows the book of Powell {cite:p}`Powell1981`.
 
 % formalisation-note
 

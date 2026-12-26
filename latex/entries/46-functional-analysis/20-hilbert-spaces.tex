@@ -51,9 +51,11 @@ $\sum_{i\in I}t_i$ is the supremum of the finite partial sums
 $\sum_{i\in F}t_i$, $F\subseteq I$ finite. Cardinal numbers are compared using the
 axiom of choice, so that $\kappa\cdot\aleph_0=\kappa$ for every infinite cardinal
 $\kappa$. The algebraic tensor product $V\otimes W$ of vector spaces $V$ and $W$
-over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for every
+over $\mathbb{F}$ (Definition~\ref{def:tensor-product-of-modules}) is spanned by the
+elementary tensors $v\otimes w$, and for every
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
-linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
+linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$
+(Theorem~\ref{thm:tensor-product-universal-property}).
 
 \subsection{Inner products and norms}\label{sec:inner-products}
 
@@ -1176,7 +1178,7 @@ $v$, then $\langle A(u-u'),v\rangle=0$ for all $v$, so $A(u-u')=0$ and $u=u'$.
 \end{proof}
 
 \begin{proposition}[Tensor products]\label{prop:tensor-product-inner-product}
-\uses{def:hilbert-space, def:orthonormal-basis}
+\uses{def:hilbert-space, def:orthonormal-basis, def:tensor-product-of-modules}
 \source{\cite[Chapter~V, \S3, Proposition~1, and Corollary~1 of Proposition~3]{Bourbaki1987TVS};
   see also \cite[Section~II.4, Proposition~1, p.~49]{ReedSimon1980}}
 Let $V$ and $W$ be inner product spaces over $\mathbb{F}$. There is an inner
@@ -1190,7 +1192,7 @@ is an orthonormal family in $V\otimes W$.
 
 \begin{proof}
 \uses{def:hilbert-space, def:orthonormal-basis, thm:gram-schmidt,
-prop:orthogonality}
+prop:orthogonality, thm:tensor-product-universal-property}
 For $(c,d)\in V\times W$ the map $(a,b)\mapsto\langle a,c\rangle\langle
 b,d\rangle$ is bilinear, so there is a linear functional $\varphi_{c,d}$ on
 $V\otimes W$ with $\varphi_{c,d}(a\otimes b)=\langle a,c\rangle\langle

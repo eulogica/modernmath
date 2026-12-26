@@ -1,5 +1,5 @@
 ---
-description: "Measure and integration: sigma-algebras, measures and their extension from a semiring of sets, uniqueness, completion, Lebesgue measure on the line, contents, null sets, operations on measures, atoms, the Lebesgue integral, densities, product measures, Fubini's theorem, convergence in measure, uniform integrability, locally integrable functions, signed and complex measures, the Radon–Nikodym theorem, and vector measures."
+description: "Measure and integration: sigma-algebras, measures and their extension from a semiring of sets, uniqueness, completion, Lebesgue measure on the line, contents, null sets, operations on measures, atoms, the Lebesgue integral, densities, product measures, Fubini's theorem, convergence in measure, uniform integrability, locally integrable functions, signed and complex measures, the Radon–Nikodym theorem, vector measures, regular measures, the Riesz–Markov–Kakutani theorem, Haar measure, Kolmogorov's extension theorem, and Hausdorff measures."
 ---
 
 (sec-about-measure-and-integration)=
@@ -9,8 +9,8 @@ This area of [ModernMath](#sec-modernmath) is the area 28-XX of MSC2020, the Mat
 Classification. Its pages treat $\sigma$-algebras and measures, the construction of measures from
 their values on simple sets, the operations on measures and the finiteness conditions that are used
 most, the integral with its theorems on limits and on products, the convergence of sequences of
-measurable functions, and measures with signed, complex, and vector values. Permanent tags assigned
-in this area begin with S.
+measurable functions, measures with signed, complex, and vector values, and measures on topological
+spaces and on groups. Permanent tags assigned in this area begin with S.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
 [front page](#sec-modernmath) shows these groups, and the [tree of
@@ -32,12 +32,19 @@ their approximation by simple functions](#sec-strongly-measurable-functions); [c
 measure and Egorov's theorem](#sec-convergence-in-measure); [uniform integrability and Vitali's
 convergence theorem](#sec-uniform-integrability); [locally integrable
 functions](#sec-locally-integrable-functions); [signed and complex measures, with the Hahn and Jordan
-decompositions](#sec-signed-and-complex-measures); and the [Radon–Nikodym
-theorem](#sec-radon-nikodym-theorem). *28Bxx Set functions, measures and integrals with values
+decompositions](#sec-signed-and-complex-measures); the [Radon–Nikodym
+theorem](#sec-radon-nikodym-theorem); [Kolmogorov's extension theorem for measures on infinite
+products](#sec-kolmogorov-extension-theorem); [Hausdorff measures and the Hausdorff
+dimension](#sec-hausdorff-measures); and [linear images of Lebesgue measure and the volumes of
+balls](#sec-volumes-in-finite-dimensional-spaces). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
 space](#sec-vector-measures); and the [integrals with respect to
-them](#sec-integrals-for-vector-measures).
+them](#sec-integrals-for-vector-measures). *28Cxx Set functions and measures on spaces with additional
+structure* treats [regular measures on topological spaces, with Lusin's
+theorem](#sec-regular-measures); the [Riesz–Markov–Kakutani representation
+theorem](#sec-riesz-markov-kakutani-theorem); and [Haar measure on locally compact
+groups](#sec-haar-measure).
 
 The area is the basis of the area [Probability theory and stochastic
 processes](#sec-about-probability), where a probability is a measure of total mass one. The Borel

@@ -1,19 +1,28 @@
 ---
-description: "Several complex variables and analytic spaces, the area 32-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Several complex variables: holomorphic functions on open subsets of the space of n-tuples of complex numbers, power series, and extension theorems."
 ---
 
 (sec-about-several-complex-variables)=
 # Several complex variables and analytic spaces
 
-This area of [ModernMath](#sec-modernmath) is the area 32-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z1.
+This area of [ModernMath](#sec-modernmath) is the area 32-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat holomorphic functions of $n$ complex variables. Permanent tags
+assigned in this area begin with Z1.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/32-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/32-XX/) shows the area with its sub-areas and subjects.
+*32Axx Holomorphic functions of several complex variables* treats [the basic properties of these
+functions, and the theorems on extension that have no counterpart for one
+variable](#sec-holomorphic-functions-several-variables).
+
+The area rests on the area [Functions of a complex variable](#sec-about-complex-variable), and in
+particular on the pages on [holomorphic functions](#sec-holomorphic-functions) and on [Cauchy's
+integral formula](#sec-cauchy-integral-formula). Differentiable maps between normed spaces are on
+the page on the [Fréchet derivative](#sec-frechet-derivative).
+
+**Conventions.** The space $\mathbb{C}^n$ has the norm $|z|=\max_j|z_j|$, so its balls are
+polydiscs. An open set need not be connected, unless this is said.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +30,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Gunning and Rossi trace the theorem that holomorphic functions of $n\ge2$ variables extend over
+compact sets to a paper that Hartogs published in 1906 (p. 226 of {cite}`GunningRossi1965`),
+{cite:p}`Hartogs1906`. The history of the page gives the details.
+
+The page follows the books of Hörmander {cite:p}`Hormander1973` and of Gunning and Rossi
+{cite:p}`GunningRossi1965`.
 
 % formalisation-note
 
