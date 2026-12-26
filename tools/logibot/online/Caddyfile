@@ -1,0 +1,18 @@
+# The web server in front of LogiBot. It gets and renews the certificate for HTTPS by itself, and
+# gives LogiBot the visitor's address in X-Forwarded-For, replacing what the visitor wrote there.
+{
+	# Caddy reports its own errors, without saying who the visitor was (see privacy.html).
+	log {
+		format filter {
+			request delete
+			wrap json
+		}
+	}
+}
+
+ask.modernmath.com {
+	request_body {
+		max_size 20KB
+	}
+	reverse_proxy 127.0.0.1:8770
+}
