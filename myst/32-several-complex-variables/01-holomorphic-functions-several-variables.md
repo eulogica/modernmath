@@ -11,7 +11,8 @@ This page contains:
 
 - holomorphic functions and their elementary rules ({prf:ref}`def-holomorphic-several-variables` and
    {prf:ref}`prop-holomorphic-several-variables-rules`);
-- Cauchy's formula on a polydisc ({prf:ref}`thm-cauchy-formula-polydisc`), power series in several variables
+- integrals over tori ({prf:ref}`def-torus-integral` and {prf:ref}`prop-rules-for-torus-integrals`),
+  Cauchy's formula on a polydisc ({prf:ref}`thm-cauchy-formula-polydisc`), power series in several variables
    ({prf:ref}`lem-power-series-several-variables` and {prf:ref}`thm-power-series-polydisc`), and the equivalent forms of
    the definition, with Osgood's lemma ({prf:ref}`thm-osgood-lemma`);
 - partial derivatives and Cauchy's inequalities ({prf:ref}`thm-cauchy-inequalities-polydisc`), locally uniform limits
@@ -98,6 +99,39 @@ $\mathbb{C}$ are holomorphic by {prf:ref}`prop-derivative-linear-bilinear`, and 
 (sec-cauchy-formula-power-series-polydisc)=
 ## Cauchy's formula and power series
 
+:::{prf:definition} Integral over a torus
+:label: def-torus-integral
+
+Let $E$ be a complex Banach space, let $T=\{w\in\mathbb{C}^n:|w_j-a_j|=r_j\text{ for all }j\}$ be the distinguished boundary of the polydisc
+$P(a,r)$, and for $t\in[0,2\pi]^n$ let $w(t)=(a_1+r_1e^{it_1},\dots,a_n+r_ne^{it_n})$. Let $f\colon T\to E$ be a function such that
+$t\mapsto f(w(t))$ is integrable on $[0,2\pi]^n$. The *integral* of $f$ over the torus $T$ is
+
+$$
+\int_Tf(w)\,dw=\int_{[0,2\pi]^n}f(w(t))\,\prod_{j=1}^n\bigl(ir_je^{it_j}\bigr)\,dt .
+$$
+:::
+
+:::{prf:proposition} Rules for integrals over tori
+:label: prop-rules-for-torus-integrals
+
+Let $T$ and $f$ be as in {prf:ref}`def-torus-integral`.
+
+1. The integral over $T$ is linear in $f$. If $\|f(w)\|\leq C$ for all $w\in T$, then $\big\|\int_Tf(w)\,dw\big\|\leq(2\pi)^nr_1\cdots r_n\,C$.
+1. Let $f$ be continuous, let $n\geq2$ and $1\leq j\leq n$, and let $T_j\subseteq\mathbb{C}^{n-1}$ be the torus of the points $w'$ that arise from
+   the points of $T$ when the $j$-th coordinate is left out. Then
+
+   $$
+   \int_Tf(w)\,dw=\oint_{|w_j-a_j|=r_j}\Big(\int_{T_j}f(w)\,dw'\Big)\,dw_j .
+   $$
+
+   So $\int_Tf(w)\,dw$ is the iterated integral of $f$ over the $n$ circles, in every order.
+:::
+
+:::{prf:proof}
+(1) The product in {prf:ref}`def-torus-integral` has the absolute value $r_1\cdots r_n$, and the measure of $[0,2\pi]^n$ is $(2\pi)^n$. (2) This is
+Fubini's theorem ({prf:ref}`thm-bochner-fubini`) on $[0,2\pi]\times[0,2\pi]^{n-1}$. The last claim follows by induction on $n$.
+:::
+
 :::{prf:theorem} Cauchy's formula on a polydisc
 :label: thm-cauchy-formula-polydisc
 
@@ -121,8 +155,8 @@ $$
 f(z)=\frac1{2\pi i}\oint_{|w_1-a_1|=r_1}\frac{f(w_1,z_2,\dots,z_n)}{w_1-z_1}\,dw_1.
 $$
 For each $w_1$ on the circle we apply the formula to the function that sends $\zeta$ to $f(w_1,\zeta,z_3,\dots,z_n)$, and so on. After $n$ steps the formula of the theorem is
-obtained. With the parametrisations $w_j=a_j+r_je^{it_j}$ it is an iterated integral of a continuous function over $[0,2\pi]^n$, so the order does not
-matter by Fubini's theorem ({prf:ref}`thm-fubini`).
+obtained. The function under the integral is continuous on the torus $T$ of {prf:ref}`def-torus-integral`, and by
+{prf:ref}`prop-rules-for-torus-integrals`(2) the iterated integral is the integral over $T$. So the order of the integrations does not matter.
 :::
 
 :::{prf:lemma} Power series in several variables
@@ -629,6 +663,7 @@ of Upmeier and Chu it is stated for domains in complex Banach spaces (Corollary 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib proves the results on differentiable maps for functions on open subsets of complex normed spaces, among them the maximum modulus principle,
-in `Mathlib/Analysis/Complex/AbsMax.lean` (by Yury Kudryashov). Tau Ceti contains the theorems on removable singularities, on extension, and on uniqueness, in the files
+in `Mathlib/Analysis/Complex/AbsMax.lean` (by Yury Kudryashov). Integrals over tori are in
+`Mathlib/MeasureTheory/Integral/TorusIntegral.lean` (by Cuma Kökmen and Yury Kudryashov). Tau Ceti contains the theorems on removable singularities, on extension, and on uniqueness, in the files
 `Hartogs.lean`, `RiemannExtension.lean`, and `CartanUniqueness.lean` of the directory `TauCeti/Analysis/Complex` (by the Tau Ceti contributors).
 Its version of the extension theorem is for a product of a ball and a disc, and not for a general compact set.

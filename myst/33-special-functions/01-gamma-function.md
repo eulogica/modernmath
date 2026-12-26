@@ -13,7 +13,8 @@ This page contains
 * $\Gamma(s)$ as the limit of the numbers $n^sn!/(s(s+1)\cdots(s+n))$ ({prf:ref}`thm-gamma-limit`);
 * Euler's product for the sine ({prf:ref}`prop-sine-product`) and the formula $\Gamma(z)\Gamma(1-z)=\pi/\sin(\pi z)$, which shows that $\Gamma$ has no zeros ({prf:ref}`thm-gamma-reflection`);
 * the Bohr–Mollerup theorem, by which the functional equation, the value $1$ at $1$, and the convexity of the logarithm determine $\Gamma$ on $(0,\infty)$ ({prf:ref}`thm-bohr-mollerup`);
-* the duplication formula, which expresses $\Gamma(s)\Gamma(s+\frac12)$ in terms of $\Gamma(2s)$ ({prf:ref}`thm-legendre-duplication`).
+* the duplication formula, which expresses $\Gamma(s)\Gamma(s+\frac12)$ in terms of $\Gamma(2s)$ ({prf:ref}`thm-legendre-duplication`);
+* the integrals of $x^qe^{-bx^p}$ over $(0,\infty)$ ({prf:ref}`prop-integrals-of-exponentials-of-powers`).
 
 The gamma function is used on [](#sec-beta-function) to evaluate the beta function.
 
@@ -254,6 +255,39 @@ The function $\ln\varphi$ is the sum of $\ln\Gamma(\frac x2)$, $\ln\Gamma(\frac{
 Let $D$ be the set of all $s\in\mathbb{C}$ for which $2s$ is not a non-positive integer. This is a connected open set, and none of the numbers $s$, $s+\frac12$, and $2s$ with $s\in D$ is a non-positive integer. So both sides of the claim are holomorphic functions on $D$ by {prf:ref}`thm-gamma-poles`. They agree on $(0,\infty)$, hence on $D$ by the identity theorem ({prf:ref}`thm-identity-theorem`).
 :::
 
+:::{prf:proposition} Exponentials of powers
+:label: prop-integrals-of-exponentials-of-powers
+
+Let $p>0$ and $b>0$ be real numbers.
+
+1. For every real number $q>-1$ we have
+
+   $$
+   \int_0^\infty x^qe^{-bx^p}\,dx=\frac1p\,b^{-(q+1)/p}\,\Gamma\Bigl(\frac{q+1}p\Bigr).
+   $$
+
+   In particular $\int_0^\infty e^{-bx^p}\,dx=b^{-1/p}\,\Gamma\bigl(1+\frac1p\bigr)$ and $\int_{-\infty}^\infty e^{-bx^2}\,dx=\sqrt{\pi/b}$.
+1. For every real number $q>-2$ we have
+
+   $$
+   \int_{\mathbb{C}}|z|^qe^{-b|z|^p}\,d\lambda_2(z)=\frac{2\pi}p\,b^{-(q+2)/p}\,\Gamma\Bigl(\frac{q+2}p\Bigr),
+   $$
+
+   where $\lambda_2$ is Lebesgue measure on $\mathbb{C}=\mathbb{R}^2$. In particular $\int_{\mathbb{C}}e^{-b|z|^p}\,d\lambda_2(z)=\pi\,b^{-2/p}\,\Gamma\bigl(1+\frac2p\bigr)$.
+:::
+
+:::{prf:proof}
+(1) Let $s=\frac{q+1}p$. {prf:ref}`cor-substitution-by-powers-and-exponentials`(1) for $g(y)=e^{-y}y^{s-1}$ gives
+
+$$
+\Gamma(s)=\int_0^\infty e^{-y}y^{s-1}\,dy=p\int_0^\infty x^{p-1}e^{-x^p}x^{p(s-1)}\,dx=p\int_0^\infty x^qe^{-x^p}\,dx,
+$$
+
+because $p-1+p(s-1)=q$. This is the claim for $b=1$. For $b>0$ let $c=b^{1/p}$. By part (2) of the same corollary the integral of $(cx)^qe^{-(cx)^p}=c^qx^qe^{-bx^p}$ is the integral of $x^qe^{-x^p}$, divided by $c$. So $\int_0^\infty x^qe^{-bx^p}\,dx=c^{-q-1}\int_0^\infty x^qe^{-x^p}\,dx$. For $q=0$ the functional equation gives $\frac1p\Gamma(\frac1p)=\Gamma(1+\frac1p)$, and for $p=2$ we have $\Gamma(\frac12)=\sqrt\pi$ by {prf:ref}`thm-gamma-reflection`.
+
+(2) In polar coordinates ({prf:ref}`ex-polar-coordinates`) the integral is $2\pi\int_0^\infty r^{q+1}e^{-br^p}\,dr$. So the claim follows from (1) for $q+1$ in place of $q$, and for $q=0$ from $\frac2p\Gamma(\frac2p)=\Gamma(1+\frac2p)$.
+:::
+
 % history
 
 In October 1729 Daniel Bernoulli and, one week later, Euler wrote to Goldbach about the interpolation of the factorial. Bernoulli gave a limit without an explanation, and Euler gave an infinite product and a limit that is equivalent to {prf:ref}`thm-gamma-limit`. Euler's paper on the subject, the first one in print, also has the integral $n!=\int_0^1(-\ln x)^n\,dx$, which is derived there from the integral of $x^e(1-x)^n$ over $[0,1]$. With the substitution $x=e^{-y}$ it is the integral of {prf:ref}`def-gamma-integral`. We follow the account of Aycock, who describes these texts in detail (Sections 1.2.1.1 and 1.2.2 of {cite}`Aycock2019`). The notation $\Gamma$ is from the second volume of Legendre's treatise on elliptic functions and Eulerian integrals, of 1826 (Section 1.1.3.2 of {cite}`Aycock2019`).
@@ -266,4 +300,4 @@ The page follows Euler for the reflection formula, with partial products in the 
 
 % formalisation-note
 
-The statements on the gamma function are formalised in Mathlib, in the folder `Analysis/SpecialFunctions`: in the files `Basic.lean`, `Beta.lean`, `BohrMollerup.lean`, and `Deriv.lean` (David Loeffler) of its folder `Gamma`, with the value at $\frac12$ in the file `GaussianIntegral.lean` (Sébastien Gouëzel) of its folder `Gaussian`. The product for the sine is in the file `EulerSineProd.lean` (David Loeffler) of its folder `Trigonometric`. In Mathlib the gamma function is defined on all of $\mathbb{C}$, with the value $0$ at the non-positive integers.
+The statements on the gamma function are formalised in Mathlib, in the folder `Analysis/SpecialFunctions`: in the files `Basic.lean`, `Beta.lean`, `BohrMollerup.lean`, and `Deriv.lean` (David Loeffler) of its folder `Gamma`, with the value at $\frac12$ in the file `GaussianIntegral.lean` (Sébastien Gouëzel) of its folder `Gaussian`. The product for the sine is in the file `EulerSineProd.lean` (David Loeffler) of its folder `Trigonometric`. The integrals of $x^qe^{-bx^p}$ are in the file `MeasureTheory/Integral/Gamma.lean` (Xavier Roblot). In Mathlib the gamma function is defined on all of $\mathbb{C}$, with the value $0$ at the non-positive integers.
