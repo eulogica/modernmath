@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 15170 | 3543 | 0 | 18713 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 15259 | 3543 | 0 | 18802 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1441,6 +1441,15 @@ group.
 | `CategoryTheory.Sieve.pullback` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Basic.lean`, line 367 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 90 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 97 | `def:sieve` | Mathlib |  |
+| `CategoryTheory.SimplicialObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 48 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 87 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_δ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 111 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_of_gt` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 176 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_of_le` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 145 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_self` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 152 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_succ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 164 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 93 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.σ_comp_σ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 191 | `prop:simplicial-identities` | Mathlib |  |
 | `CategoryTheory.SingleObj.groupoid` | Mathlib | instance | `Mathlib/CategoryTheory/SingleObj.lean`, line 84 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.Skeletal` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 72 | `def:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Skeleton` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 117 | `def:skeleton-category` | Mathlib |  |
@@ -3071,6 +3080,20 @@ group.
 | `ExtremallyDisconnected` | Mathlib | class | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 45 | `def:extremally-disconnected` | Mathlib |  |
 | `ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 209 | `prop:extremally-disconnected-criteria` | Mathlib |  |
 | `ExtremallyDisconnected.homeoCompactToT2` | Mathlib | def | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 248 | `lem:irreducible-homeomorphism` | Mathlib |  |
+| `FDRep.average_char_eq_finrank_invariants` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 218 | `lem:average-character-invariants` | Mathlib |  |
+| `FDRep.char_conj` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 201 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_dual` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 205 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.char_iso` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 188 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_linHom` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 209 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.char_one` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 179 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_orthonormal` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 252 | `thm:orthogonality-of-irreducible-characters` | Mathlib |  |
+| `FDRep.char_tensor` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 184 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.character` | Mathlib | def | `Mathlib/RepresentationTheory/Character.lean`, line 172 | `def:finite-group-representation-character` | Mathlib |  |
+| `FDRep.dualTensorIsoLinHom` | Mathlib | def | `Mathlib/RepresentationTheory/FDRep.lean`, line 209 | `prop:representation-dual-tensor-hom` | Mathlib |  |
+| `FDRep.isIntegral_character` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 213 | `prop:finite-group-character-values-integral` | Mathlib |  |
+| `FDRep.scalar_product_char_eq_finrank_equivariant` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 230 | `prop:character-inner-product-intertwiner-dimension` | Mathlib |  |
+| `FDRep.simple_iff_char_is_norm_one` | Mathlib | lemma | `Mathlib/RepresentationTheory/FinGroupCharZero.lean`, line 121 | `cor:irreducibility-character-norm-one` | Mathlib |  |
+| `FDRep.simple_iff_end_is_rank_one` | Mathlib | lemma | `Mathlib/RepresentationTheory/FinGroupCharZero.lean`, line 90 | `lem:irreducible-representation-endomorphism-dimension` | Mathlib |  |
 | `FaithfulSMul` | Mathlib | class | `Mathlib/Algebra/Group/Action/Faithful.lean`, line 47 | `def:transitive-faithful` | Mathlib |  |
 | `FiberBundle` | Mathlib | class | `Mathlib/Topology/FiberBundle/Basic.lean`, line 188 | `def:fibre-bundle` | Mathlib |  |
 | `FiberBundle.Prod.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/FiberBundle/Constructions.lean`, line 106 | `def:pullback-bundle` | Mathlib |  |
@@ -10448,7 +10471,31 @@ group.
 | `Rep.standardComplex.ε` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/Resolution.lean`, line 263 | `def:standard-resolution` | Mathlib |  |
 | `Rep.standardResolution` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/Resolution.lean`, line 324 | `thm:standard-resolution` | Mathlib |  |
 | `Representation.Coinvariants` | Mathlib | def | `Mathlib/RepresentationTheory/Coinvariants.lean`, line 59 | `def:g-module` | Mathlib |  |
+| `Representation.Equiv.dualTensorHom` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 860 | `prop:representation-dual-tensor-hom` | Mathlib |  |
+| `Representation.IntertwiningMap.ker` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 138 | `prop:intertwiner-kernel-image` | Mathlib |  |
+| `Representation.IntertwiningMap.range` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 127 | `prop:intertwiner-kernel-image` | Mathlib |  |
+| `Representation.averageMap` | Mathlib | def | `Mathlib/RepresentationTheory/Invariants.lean`, line 129 | `prop:finite-group-invariant-projection` | Mathlib |  |
+| `Representation.card_inv_mul_sum_char_eq_finrank` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 118 | `lem:average-character-invariants` | Mathlib |  |
+| `Representation.card_inv_mul_sum_char_mul_char_eq_finrank` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 129 | `prop:character-inner-product-intertwiner-dimension` | Mathlib |  |
+| `Representation.char_conj` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 94 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_dual` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 98 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.char_iso` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 79 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_linHom` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 102 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.char_one` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 68 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_orthonormal` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 148 | `thm:orthogonality-of-irreducible-characters` | Mathlib |  |
+| `Representation.char_tensor` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 73 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.character` | Mathlib | def | `Mathlib/RepresentationTheory/Character.lean`, line 60 | `def:finite-group-representation-character` | Mathlib |  |
+| `Representation.dual` | Mathlib | def | `Mathlib/RepresentationTheory/Basic.lean`, line 670 | `def:dual-group-representation` | Mathlib |  |
+| `Representation.dual_apply` | Mathlib | theorem | `Mathlib/RepresentationTheory/Basic.lean`, line 679 | `def:dual-group-representation` | Mathlib |  |
 | `Representation.invariants` | Mathlib | def | `Mathlib/RepresentationTheory/Invariants.lean`, line 76 | `def:g-module` | Mathlib |  |
+| `Representation.isIntegral_character` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 106 | `prop:finite-group-character-values-integral` | Mathlib |  |
+| `Representation.isProj_averageMap` | Mathlib | theorem | `Mathlib/RepresentationTheory/Invariants.lean`, line 144 | `prop:finite-group-invariant-projection` | Mathlib |  |
+| `Representation.leftRegular` | Mathlib | abbrev | `Mathlib/RepresentationTheory/Basic.lean`, line 402 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.leftRegularMapEquiv` | Mathlib | def | `Mathlib/RepresentationTheory/Equiv.lean`, line 162 | `prop:regular-representation-evaluation` | Mathlib |  |
+| `Representation.leftRegularMapEquiv_symm_single` | Mathlib | lemma | `Mathlib/RepresentationTheory/Equiv.lean`, line 172 | `prop:regular-representation-evaluation` | Mathlib |  |
+| `Representation.linearize` | Mathlib | def | `Mathlib/RepresentationTheory/Action.lean`, line 44 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.linearize_single` | Mathlib | lemma | `Mathlib/RepresentationTheory/Action.lean`, line 49 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.ofMulAction` | Mathlib | def | `Mathlib/RepresentationTheory/Basic.lean`, line 395 | `def:permutation-and-regular-representations` | Mathlib |  |
 | `Ring.DimensionLEOne` | Mathlib | class | `Mathlib/RingTheory/DedekindDomain/Basic.lean`, line 57 | `def:dedekind-domain` | Mathlib |  |
 | `Ring.DimensionLEOne.of_isIntegral` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/Basic.lean`, line 78 | `cor:integral-chains` | Mathlib |  |
 | `Ring.HasFiniteQuotients.finite_absNorm_le` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 304 | `prop:prime-ideal-norms` | Mathlib |  |
@@ -10568,10 +10615,35 @@ group.
 | `SSet.Homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 52 | `def:simplicial-set` | Mathlib |  |
 | `SSet.KanComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
 | `SSet.KanComplex.hornFilling` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 44 | `def:simplicial-set` | Mathlib |  |
+| `SSet.Subcomplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 49 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 269 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
+| `SSet.Subcomplex.mem_ofSimplex_obj_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 165 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.ofSimplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 149 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.ofSimplex_le_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 161 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.boundary` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 41 | `def:simplicial-set` | Mathlib |  |
+| `SSet.degenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 40 | `def:degenerate-simplex` | Mathlib |  |
+| `SSet.degenerate_app_apply` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 332 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
+| `SSet.degenerate_eq_iUnion_range_σ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 101 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.exists_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 118 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `SSet.horn` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 32 | `def:simplicial-set` | Mathlib |  |
+| `SSet.iSup_skeletonOfMono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 147 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 74 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 155 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.nonDegenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 46 | `def:degenerate-simplex` | Mathlib |  |
+| `SSet.nonDegenerate_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 56 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.relativeCellComplexOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 423 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.relativeCellComplexOfMono.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 391 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.skeleton` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 49 | `def:simplicial-skeleton` | Mathlib |  |
+| `SSet.skeletonOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 129 | `def:simplicial-skeleton` | Mathlib |  |
+| `SSet.skeletonOfMono_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 143 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
 | `SSet.stdSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
+| `SSet.stdSimplex.mem_nonDegenerate_iff_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 489 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
+| `SSet.stdSimplex.nonDegenerateEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 507 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
+| `SSet.stdSimplex.nonDegenerateEquiv'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 672 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
 | `SSet.toTop` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 65 | `def:simplicial-set` | Mathlib |  |
+| `SSet.unique_nonDegenerate_dim` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 221 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.unique_nonDegenerate_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 237 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.unique_nonDegenerate_simplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 229 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `Sbtw` | Mathlib | def | `Mathlib/Analysis/Convex/Between.lean`, line 139 | `def:euclidean-lines` | Mathlib |  |
 | `SchwartzMap` | Mathlib | structure | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 75 | `def:schwartz-space` | Mathlib |  |
 | `SchwartzMap.denseRange_toLpCLM` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 1405 | `prop:schwartz-space` | Mathlib |  |
@@ -11154,6 +11226,19 @@ group.
 | `SimpleGraph.zarankiewicz` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 32 | `def:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 119 | `prop:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.«end»` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 275 | `def:graph-end` | Mathlib |  |
+| `SimplexCategory` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 50 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.Hom` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 70 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.epi_iff_surjective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 637 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.epi_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 107 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.factorThruImage_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 869 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.image_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 856 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.image_ι_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 863 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.mono_iff_injective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 627 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.mono_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 95 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.morphismProperty_eq_top` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 118 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.smallCategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 116 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 234 | `def:simplex-category-generators` | Mathlib |  |
+| `SimplexCategory.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 238 | `def:simplex-category-generators` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
 | `SmoothBumpFunction` | Mathlib | structure | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 69 | `prop:smooth-bump-functions` | Mathlib |  |
@@ -11457,6 +11542,10 @@ group.
 | `Submultiplicative.lim` | Mathlib | def | `Mathlib/Analysis/Subadditive.lean`, line 47 | `lem:fekete` | Mathlib |  |
 | `Submultiplicative.lim_le_rpow` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 50 | `lem:fekete` | Mathlib |  |
 | `Submultiplicative.tendsto_lim` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 92 | `lem:fekete` | Mathlib |  |
+| `Subrepresentation` | Mathlib | structure | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 32 | `def:subquotient-group-representations` | Mathlib |  |
+| `Subrepresentation.quotient` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 116 | `def:subquotient-group-representations` | Mathlib |  |
+| `Subrepresentation.subrepresentationSubmoduleOrderIso` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 197 | `prop:subrepresentations-group-algebra` | Mathlib |  |
+| `Subrepresentation.toRepresentation` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 56 | `def:subquotient-group-representations` | Mathlib |  |
 | `Subring.center` | Mathlib | def | `Mathlib/Algebra/Ring/Subring/Basic.lean`, line 360 | `def:centrally-finite` | Mathlib |  |
 | `Subring.centralizer` | Mathlib | def | `Mathlib/Algebra/Ring/Subring/Basic.lean`, line 442 | `def:centrally-finite` | Mathlib |  |
 | `Subring.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Basic.lean`, line 494 | `prop:ring-ideals` | Mathlib |  |

@@ -77,10 +77,10 @@ These files must be on the branch `main` first: the server takes them from there
 
 6. **Try it.** Open <https://ask.modernmath.com/logibot/> and ask something. Read the
    [notice](https://ask.modernmath.com/logibot/privacy) once more. Only then link to LogiBot from
-   ModernMath.
+   ModernMath. The link stands on the search page, in `latex/tools/search.html`.
 
-If the address is not `ask.modernmath.com`, change it in `logibot.service` and in `Caddyfile`; a test
-checks that the two agree.
+If the address is not `ask.modernmath.com`, change it in `logibot.service`, in `Caddyfile` and in
+`latex/tools/search.html`; a test checks that they agree.
 
 ## Look after it
 
@@ -93,6 +93,7 @@ All commands run on the server (`ssh root@SERVER`).
 | see what it has spent this month | `cat /var/lib/logibot/spent.json` (dollars a day) |
 | read the questions | `cat /var/lib/logibot/questions/*.jsonl`; `"gap": true` marks what ModernMath lacks |
 | stop it at once | `systemctl disable --now logibot`; `systemctl enable --now logibot` starts it again |
+| take it off the web for good | take the link out of `latex/tools/search.html` first, so that no reader finds a dead link |
 | take new pages now | `systemctl start logibot-pages` |
 | go back to the pages before | `cd /var/lib/logibot-pages`, `ls -d pages-*`, `ln -sfn pages-… current`, `systemctl restart logibot` |
 | go back to the program before | `cd /opt/logibot`, `mv app app.bad`, `mv app.old app`, `systemctl restart logibot` |

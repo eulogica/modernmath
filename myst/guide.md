@@ -299,12 +299,14 @@ compares real, bounded real, and circle coefficients.
 [Real functions](#sec-about-real-functions) treats the topology of the real line, with its subgroups and the
 closed subfields of the complex numbers, and the extended real numbers. For functions of one
 variable it treats derivatives, with the mean value theorem; Taylor's theorem; convex
-functions, with Jensen's inequality and the inequalities that follow from it; functions of
-bounded variation, with the signed measures that they define; and absolutely continuous
-functions, with their description as indefinite integrals. For functions of
-several variables it treats the derivative of maps between normed spaces, and the inverse and
-implicit function theorems. Its introduction also lists the folders and files of Mathlib on the
-subjects of the area.
+functions, with Jensen's inequality and the inequalities that follow from it;
+functions of bounded variation, with the signed measures that they define; absolutely
+continuous functions, with their description as indefinite integrals; and derivatives almost
+everywhere, with Lebesgue's theorem on monotone functions and the fundamental theorem of
+calculus for absolutely continuous functions. For functions of several variables it treats the
+derivative of maps between normed spaces, the inverse and implicit function theorems, and the
+change of variables in integrals. Its introduction also lists the folders and files of Mathlib
+on the subjects of the area.
 
 [Measure and integration](#sec-about-measure-and-integration) treats
 $\sigma$-algebras and measures, with products and other constructions of measurable spaces; the
@@ -318,10 +320,19 @@ product measures, with Fubini's theorem and Lebesgue measure on Euclidean space;
 measurable functions, which are the pointwise limits of sequences of simple functions with values in a metric space;
 convergence in measure, with Egorov's theorem; uniform integrability, with Vitali's convergence
 theorem; locally integrable functions; and the operators on integrable functions that are
-defined by set functions. The area also treats signed measures, with the Hahn and Jordan
-decompositions; complex measures, with their variation; the Lebesgue decomposition and the
-Radon–Nikodym theorem; measures with values in a Banach space; and integration with respect to
-such measures.
+defined by set functions.
+The area also treats signed measures, with the Hahn and Jordan decompositions; complex
+measures, with their variation; the Lebesgue decomposition and the Radon–Nikodym theorem;
+measures with values in a Banach space; and integration with respect to such measures. A
+further page treats Kolmogorov's extension theorem, which constructs measures on infinite
+products from compatible measures on the finite partial products. Another group of pages
+connects measures with the topology, the metric, or the algebraic structure of a space. It treats
+regular measures, with Lusin's theorem; the Riesz–Markov–Kakutani theorem, by which the
+positive linear functionals on the continuous functions with compact support on a locally
+compact Hausdorff space are the integrals with respect to the regular Borel measures; Haar
+measure on locally compact groups; Hausdorff measures and the Hausdorff dimension; volumes in
+finite-dimensional spaces, with the volumes of balls; the covering theorems of Vitali and
+Besicovitch; and the differentiation of measures, with Lebesgue's density theorem.
 
 [Functions of a complex variable](#sec-about-complex-variable) treats holomorphic functions,
 with the Cauchy–Riemann equations and power series; Cauchy's integral theorem and integral
@@ -339,6 +350,14 @@ Riemann surfaces is Borel bireducible with the universal countable Borel equival
 [Potential theory](#sec-about-potential-theory) treats harmonic functions and their
 mean value property, the Poisson integral, Newtonian potentials and Green functions, and
 Perron's method for the Dirichlet problem.
+
+[Several complex variables and analytic spaces](#sec-about-several-complex-variables) treats
+holomorphic functions of several complex variables: Cauchy's formula on polydiscs and the
+expansion in power series; the identity theorem, the maximum modulus principle, and Montel's
+theorem; Hartogs's theorem, by which a function is holomorphic if it is holomorphic in each
+variable; Hartogs's extension theorem, with its consequence that, for functions of at least
+two variables, isolated singularities are removable and zeros are never isolated; Riemann's
+extension theorem; and Cartan's uniqueness theorem.
 
 [Special functions](#sec-about-special-functions) treats the gamma function, with its
 functional equation, its poles, the reflection and duplication formulas, and the Bohr–Mollerup
@@ -381,12 +400,27 @@ families, whose sums do not depend on any order of their members; geometric seri
 of Leibniz and Dirichlet for the convergence of series; and the series of the powers $n^{-p}$,
 with Cauchy's condensation test.
 
+[Approximations and expansions](#sec-about-approximations-and-expansions) treats the
+approximation of continuous functions on a compact interval by polynomials: Bernstein
+polynomials, with Korovkin's theorem on sequences of positive operators; interpolation by
+polynomials, with its error; the best approximation by polynomials of at most a given degree,
+with the alternation theorem; Chebyshev polynomials; and Jackson's theorem, which bounds the
+error of the best approximation in terms of the smoothness of the function.
+
 [Harmonic analysis on Euclidean spaces](#sec-about-harmonic-analysis) treats the
 Stockwell transform, a time-frequency transform on the real line, with its inversion
 formulas.
 
 [Abstract harmonic analysis](#sec-about-abstract-harmonic-analysis) treats
 invariant means on groups and amenable groups.
+
+[Integral transforms, operational calculus](#sec-about-integral-transforms) treats the Laplace
+transform of functions and of measures: its half-plane of convergence, on which it is
+holomorphic; the transforms of derivatives and of convolutions; its uniqueness theorem, and
+two formulas for its inverse; the behaviour of the transform near zero and at infinity, as it
+follows from that of the function at infinity and near zero, respectively; and Bernstein's
+theorem, by which a real function on the positive half-line is completely monotone if and only
+if it is the Laplace transform of a measure.
 
 [Functional analysis](#sec-about-functional-analysis) treats Banach spaces,
 the complete normed spaces, and C\*-algebras. For Banach spaces it treats the
@@ -508,11 +542,9 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-The other areas that have an introduction hold few pages or none so far. Their introductions
-list the folders and files of Mathlib on their subjects, by sub-area and subject: [Several
-complex variables and analytic spaces](#sec-about-several-complex-variables), [Approximations
-and expansions](#sec-about-approximations-and-expansions), [Integral transforms, operational
-calculus](#sec-about-integral-transforms), [Statistics](#sec-about-statistics), [Numerical
+The other areas that have an introduction hold no further pages so far. Their introductions
+list the folders and files of Mathlib on their subjects, by sub-area and subject:
+[Statistics](#sec-about-statistics), [Numerical
 analysis](#sec-about-numerical-analysis), [Computer science](#sec-about-computer-science),
 [Operations research, mathematical programming](#sec-about-operations-research), and [Game
 theory, economics, finance, and other social and behavioral
