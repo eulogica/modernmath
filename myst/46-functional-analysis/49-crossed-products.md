@@ -29,9 +29,10 @@ $u_t\pi(a)u_t^*=\pi(\alpha_t(a))$ for all $a\in A$ and $t\in G$.
 :::{prf:definition} Crossed products
 :label: def-crossed-product
 
-Let $(A,G,\alpha)$ be a C*-dynamical system and $\Delta$ the modular function of
-a left Haar measure on $G$. The space $C_c(G,A)$ of continuous functions with
-compact support is a $*$-algebra under
+Let $(A,G,\alpha)$ be a C*-dynamical system. We write $ds$ for a left Haar measure
+on $G$, and $\Delta$ for the modular function of $G$
+({prf:ref}`thm-modular-function`). The space $C_c(G,A)$ of continuous
+functions with compact support is a $*$-algebra under
 $$
 (y\times z)(t)=\int_Gy(s)\,\alpha_s\bigl(z(s^{-1}t)\bigr)\,ds,\qquad
 y^*(t)=\Delta(t)^{-1}\alpha_t\bigl(y(t^{-1})^*\bigr),
