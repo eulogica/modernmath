@@ -35,7 +35,9 @@ gives every MyST page:
   the publisher, but only the references of a page link to the literature (AGENTS.md). A
   citation of a work below the "Show all" button of a long list opens the list (CITES);
 * the name of that list, "Bibliography" (AGENTS.md), which the theme calls "References", the
-  name of the dropdown that holds it (rename_bibliography).
+  name of the dropdown that holds it (rename_bibliography);
+* the links of the breadcrumb over the title to the pages of an area and of its sub-areas in
+  the tree of ModernMath, where the menu opens those (link_breadcrumbs).
 
 With --rest, run once the whole site is built (after the search is written), it gives
 every other page (the LaTeX version and its tag pages, the search, the dependency
@@ -72,7 +74,8 @@ sys.path.insert(0, str(REPO / "latex" / "tools"))
 sys.path.insert(0, str(REPO / "msc" / "tools"))
 import dates  # noqa: E402  (latex/tools/dates.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
-from pages import Tree, breadcrumb_json  # noqa: E402  (msc/tools/pages.py)
+import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
+from pages import Tree, breadcrumb_json  # noqa: E402
 from site_map import SYMBOLS, WRAPPERS, untex  # noqa: E402  (latex/tools/site_map.py)
 
 AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
@@ -158,6 +161,60 @@ def bibliography_heading(body):
     """The body of a page, with its list of works under the heading "Bibliography"."""
     return HEADING.sub(lambda m: f'{m.group(1)}Bibliography'
                        f'{m.group(2).replace("Link to References", "Link to Bibliography")}', body)
+
+
+# The breadcrumb over the title of a page, in the scripts of the theme: the function that
+# makes its items, and the link of an item.
+CRUMB_DATA = re.compile(r'(function getBreadcrumbs\(.{0,900}?\(\{title:[\w$]+\((?P<e>[\w$]+)\),path:(?P=e)\.path)(?=\}\))', re.S)
+CRUMB_LINK = re.compile(r'(\bprefetch:(?P<q>[`"\'])intent(?P=q),)(?=to:(?P<n>[\w$]+)\.path,className:(?P=q)myst-breadcrumbs-link\b)')
+CRUMB_LINKED = re.compile(r'\(\{title:[\w$]+\((?P<e>[\w$]+)\),path:(?P=e)\.path\?\?(?P=e)\.url,')
+CRUMBS = re.compile(r'<nav\b[^>]*\bmyst-breadcrumbs\b[^>]*>.*?</nav>', re.S)
+CRUMB = re.compile(r'<span class="flex items-center">(<span class="truncate[^"]*">([^<]*)</span>)</span>')
+
+
+def link_breadcrumbs(site):
+    """Link the items of the breadcrumb that the menu opens at a page in the tree of ModernMath,
+    in the scripts of the theme; whether they had the breadcrumb as expected here.
+
+    An area of AREA_LAYOUT (msc/tools/pages.py) and its sub-areas open their pages at /msc/,
+    which are not MyST pages, and the theme links the items of the breadcrumb to MyST pages
+    only. It writes the breadcrumb twice, as it does the heading in rename_bibliography.
+    reloadDocument has the browser open the page: the theme would look for a MyST page."""
+    texts = {s: s.read_text(encoding="utf-8") for s in sorted((site / "_assets").glob("*.js"))}
+    if any(map(CRUMB_LINKED.search, texts.values())):
+        return True
+    changed, data, links = {}, 0, 0
+    for script, text in texts.items():
+        text, a = CRUMB_DATA.subn(r"\1??\g<e>.url,reload:!\g<e>.path&&!!\g<e>.url", text)
+        text, b = CRUMB_LINK.subn(r"\1reloadDocument:\g<n>.reload,", text)
+        data, links = data + a, links + b
+        if a or b:
+            changed[script] = text
+    if (data, links) != (1, 1):
+        return False
+    for script, text in changed.items():
+        script.write_text(text, encoding="utf-8", newline="\n")
+    return True
+
+
+def menu_addresses():
+    """The areas and the sub-areas that open their pages in the tree of ModernMath in the menu:
+    the address of each, by its title there."""
+    items = [(title, msc_pages.menu_page(part)) for part, title, _ in layout.PARTS]
+    items += [(title, msc_pages.menu_page(layout.part_of(stem), title.split()[0])) for stem, title in layout.strands()]
+    return {title: f"{ORIGIN}{msc_pages.url(code)}" for title, code in items if code}
+
+
+def breadcrumb_links(body, addresses):
+    """The body of a page, with the items of its breadcrumb linked as link_breadcrumbs has the
+    theme link them in the browser."""
+    def crumbs(nav):
+        look = re.search(r'<a\b[^>]*\bclass="(myst-breadcrumbs-link\b[^"]*)"', nav.group())
+        if not look:
+            return nav.group()
+        return CRUMB.sub(lambda m: f'<a class="{look.group(1)}" href="{addresses[html.unescape(m.group(2))]}">{m.group(1)}</a>'
+                         if html.unescape(m.group(2)) in addresses else m.group(), nav.group())
+    return CRUMBS.sub(crumbs, body, count=1)
 
 
 # Keeps HOME_TITLE on the front page when the theme, once loaded, sets the title again.
@@ -404,6 +461,8 @@ def main():
     tree = Tree()
     entry_stems = {entry["url"].rstrip("/") + "/": stem for stem, entry in tree.entries.items()}
     renamed = rename_bibliography(site)
+    addresses = menu_addresses()
+    linked = link_breadcrumbs(site) if addresses else False
     done = old_name = 0
     for page in sorted(site.rglob("*.html")):
         text = page.read_text(encoding="utf-8")
@@ -465,6 +524,8 @@ def main():
         rest = cites_inside(rest)
         if renamed:
             rest = bibliography_heading(rest)
+        if linked:
+            rest = breadcrumb_links(rest, addresses)
         old_name += 'id="references"' in rest and ">Bibliography<" not in rest
         page.write_text(head + "".join(tags) + rest, encoding="utf-8", newline="\n")
         done += 1
@@ -473,6 +534,10 @@ def main():
         print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else ''}The list of works is not "
               f'called "Bibliography" on {old_name} MyST pages: the theme no longer writes its '
               "heading as head_tags.py expects (HEADING, HEADING_SCRIPT)")
+    if addresses and not linked:
+        print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else ''}The breadcrumbs do not link to "
+              "the pages of the areas at /msc/: the theme no longer writes them as head_tags.py "
+              "expects (CRUMB_DATA, CRUMB_LINK)")
     print(f"Completed the head of {done} MyST pages "
           f"({len(described)} with a description of their own, {len(cards)} area cards)")
 

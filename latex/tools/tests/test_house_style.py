@@ -225,6 +225,41 @@ class MystPageTest(unittest.TestCase):
             self.assertFalse(head_tags.rename_bibliography(Path(tmp)))
             self.assertEqual(asset.read_text(encoding="utf-8"), other)
 
+    def test_the_breadcrumb_links_to_the_pages_that_the_menu_opens(self):
+        """In the page and in the scripts of the theme alike, as with the list of works."""
+        area, sub = "https://modernmath.com/msc/03-XX/", "https://modernmath.com/msc/03Cxx/"
+        addresses = {"Mathematical logic and foundations": area, "03Cxx Model theory": sub}
+        item = '<li><span class="flex items-center"><span class="truncate max-w-[12rem]">{}</span></span></li>'
+        link = '<li><a class="myst-breadcrumbs-link flex" href="{}"><span class="truncate max-w-[12rem]">{}</span></a></li>'
+        nav = ('<nav aria-label="Breadcrumb" class="myst-breadcrumbs mr-2"><ol><li><a class="myst-breadcrumbs-link flex" '
+               'href="/">M</a></li>{}{}{}<li><span aria-current="page" class="flex items-center text-myst-text"><span '
+               'class="truncate max-w-[12rem]">03Cxx Model theory</span></span></li></ol></nav>')
+        subject = item.format("03C07 Basic properties")
+        page = nav.format(*map(item.format, addresses), subject) + item.format("03Cxx Model theory")
+        made = head_tags.breadcrumb_links(page, addresses)
+        self.assertEqual(made, nav.format(*(link.format(to, title) for title, to in addresses.items()), subject)
+                         + item.format("03Cxx Model theory"))
+        self.assertEqual(head_tags.breadcrumb_links(made, addresses), made)
+
+        data = ("function getBreadcrumbs(e,t,n){var r;if(!n||!e)return[];let p=e=>e.short_title||e.title,"
+                "m=e=>({title:p(e),path:e.path}),E=[];return E}")
+        links = "n.path&&!a?(0,B.jsx)(t,{prefetch:`intent`,to:n.path,className:`myst-breadcrumbs-link flex`,children:o}):o"
+        with tempfile.TemporaryDirectory() as tmp:
+            one, two = Path(tmp) / "_assets" / "a.js", Path(tmp) / "_assets" / "b.js"
+            one.parent.mkdir()
+            one.write_text(data, encoding="utf-8")
+            two.write_text(links, encoding="utf-8")
+            for _ in range(2):  # the second time changes nothing
+                self.assertTrue(head_tags.link_breadcrumbs(Path(tmp)))
+                self.assertEqual(one.read_text(encoding="utf-8"),
+                                 data.replace("path:e.path}", "path:e.path??e.url,reload:!e.path&&!!e.url}"))
+                self.assertEqual(two.read_text(encoding="utf-8"),
+                                 links.replace("to:n.path", "reloadDocument:n.reload,to:n.path"))
+            one.write_text(data, encoding="utf-8")
+            two.write_text("another theme", encoding="utf-8")
+            self.assertFalse(head_tags.link_breadcrumbs(Path(tmp)))  # neither script changes alone
+            self.assertEqual(one.read_text(encoding="utf-8"), data)
+
 
 if __name__ == "__main__":
     unittest.main()

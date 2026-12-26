@@ -34,6 +34,9 @@ nothing the second time.
     of the area's part.tex do, and within a sub-area by subject, the full code of
     MSC2020 that is the page's primary code (msc/entries.tsv). A sub-area lists all
     its subjects; one that holds no page links to its place in the tree (menu()).
+  * The {toctree} at the end of the front page and of the introduction of each area is left
+    out: it lists the pages of the area for Sphinx and for the Markdown copies, but mystmd
+    would list all the areas there, as the sidebar does (without_toctree()).
   * Under the title of every page comes a dropdown with its label, its primary and
     secondary MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
     links to its place in the dependency graph of its area and in the atlas; the
@@ -90,6 +93,7 @@ MAP_DATA = re.compile(r"^const DATA = .*;$", re.M)  # the line of the widget tha
 SEARCH_MARK = "% search-of-modernmath"
 EXPLORE_MARK = "% explore-modernmath"
 AREAS = "% areas-of-modernmath"
+TOCTREE = re.compile(r"\n*^```\{toctree\}\n(?:(?!```).*\n)*```$", re.M)
 
 # The cards on the front page that lead to the views of ModernMath, each with its
 # artwork (images/modernmath/art; see AGENTS.md): title, address, image, one line.
@@ -647,6 +651,12 @@ def place_info(text, info):
     return "\n".join(lines)
 
 
+def without_toctree(text):
+    """The text of a page without its {toctree}. mystmd reads one as the table of contents of
+    the whole site and writes its first level into the page, whatever the {toctree} lists."""
+    return TOCTREE.sub("", text)
+
+
 def main():
     # The titles printed below have maths in Unicode. A redirected stdout on Windows
     # encodes in the code page (cp1252), which lacks those letters; Linux uses UTF-8.
@@ -743,6 +753,14 @@ def main():
                 placed[-1] += 1
     print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed[0]} pages "
           f"and {placed[1]} areas")
+
+    listed = 0
+    for path in [index] + intros:
+        text = path.read_text(encoding="utf-8")
+        if (short := without_toctree(text)) != text:
+            path.write_text(short, encoding="utf-8", newline="\n")
+            listed += 1
+    print(f"Left the list of all the areas out of {listed} pages")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
