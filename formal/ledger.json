@@ -30548,6 +30548,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousOn.intervalIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "lem:integrals-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousOn.isSeparable_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
@@ -179987,6 +180000,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1142,
+  "labels": [
+   "lem:integrals-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_hasDerivWithinAt_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 868,
+  "labels": [
+   "lem:integrals-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "irreducibleComponents",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -198508,6 +198547,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.continuous_lpKoopman_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "ex:translation-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.generator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator.lean",
@@ -198528,6 +198580,32 @@
   "line": 117,
   "labels": [
    "prop:smooth-global-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.lpKoopman",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "ex:translation-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.norm_lpKoopman_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "ex:translation-semigroups"
   ],
   "sha256": null,
   "group": 2,
@@ -199399,6 +199477,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCoercive.formGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "thm:coercive-form-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.formSemigroup_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "thm:coercive-form-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCoercive.fredholmAlternative_formPerturbation",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Fredholm.lean",
@@ -199406,6 +199510,32 @@
   "line": 128,
   "labels": [
    "thm:form-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.isMDissipative_formGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:coercive-form-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.mem_graph_formGenerator_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:coercive-form-semigroup"
   ],
   "sha256": null,
   "group": 2,
@@ -199865,6 +199995,19 @@
   "line": 242,
   "labels": [
    "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:stone"
   ],
   "sha256": null,
   "group": 2,
@@ -200421,6 +200564,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearPMap.IsClosed.mem_resolventSet_iff_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Characterization.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.IsResolventAt",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.analyticOnNhd_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearPMap.apply_integral",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean",
@@ -200428,6 +200610,45 @@
   "line": 104,
   "labels": [
    "thm:bochner-closed-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.apply_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.eq_of_le_of_mem_resolventSet",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.hasSum_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/NeumannSeries.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:partially-defined-resolvent"
   ],
   "sha256": null,
   "group": 2,
@@ -200454,6 +200675,164 @@
   "line": 79,
   "labels": [
    "thm:bochner-closed-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.isClosed_of_mem_resolventSet",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Characterization.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:m-dissipative-resolvent",
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.isOpen_resolventSet",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:skew-adjoint-generators",
+   "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.resolventSet",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "def",
+  "line": 141,
+  "labels": [
+   "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.resolvent_apply_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.resolvent_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.resolvent_sub_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.spectrum",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "def:partially-defined-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.tendsto_smul_resolvent_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "lem:yosida-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.tendsto_yosidaApproximation_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "lem:yosida-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearPMap.yosidaApproximation",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:yosida-approximation"
   ],
   "sha256": null,
   "group": 2,
@@ -214978,6 +215357,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsConsistentScheme",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/LaxEquivalence.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:one-step-scheme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsContinuousCompletelyMonotoneOnIoi",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
@@ -214985,6 +215377,19 @@
   "line": 480,
   "labels": [
    "def:completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsConvergentScheme",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/LaxEquivalence.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "def:one-step-scheme"
   ],
   "sha256": null,
   "group": 2,
@@ -215510,6 +215915,19 @@
   "line": 44,
   "labels": [
    "def:haken-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsStableScheme",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/LaxEquivalence.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:one-step-scheme"
   ],
   "sha256": null,
   "group": 2,
@@ -216044,6 +216462,19 @@
   "line": 210,
   "labels": [
    "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LinearPMap.mem_resolventSet_of_norm_mul_lt_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:partially-defined-resolvent"
   ],
   "sha256": null,
   "group": 2,
@@ -218412,6 +218843,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.dirichletSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Semigroup.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "ex:dirichlet-heat-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.dirichletSemigroup_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Semigroup.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "ex:dirichlet-heat-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.energyFormH1",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
@@ -219177,6 +219634,19 @@
   "line": 120,
   "labels": [
    "cor:laplacian-hessian-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isCoercive_laplacian_of_isBounded",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "ex:dirichlet-heat-semigroup"
   ],
   "sha256": null,
   "group": 2,
@@ -220024,6 +220494,32 @@
   "line": 264,
   "labels": [
    "prop:upper-contact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.mem_domain_dirichletOperator_laplacian_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Operator/Basic.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "ex:dirichlet-heat-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.mem_graph_dirichletOperator_laplacian_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Operator/Basic.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "ex:dirichlet-heat-semigroup"
   ],
   "sha256": null,
   "group": 2,
@@ -221496,6 +221992,1327 @@
    "lem:nil-radical",
    "prop:algebraic-radical",
    "thm:artinian-radical-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.ContractionSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Basic.lean",
+  "kind": "structure",
+  "line": 219,
+  "labels": [
+   "def:strongly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.ContractionSemigroup.apply_generator_nonpos_of_mem_dualitySet",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Duality.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:dissipative-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.ContractionSemigroup.ofLpMultiplication_nat_not_continuousAt_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/Lp/Basic.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "ex:multiplication-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsClassicalSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:cauchy-problem-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsClassicalSolution.eq_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:cauchy-problem-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsDissipative",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:dissipative-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsDissipative.smul_sub_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:m-dissipative-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsForcedMildSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Inhomogeneous.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:cauchy-problem-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsForcedMildSolution.eq_realOperator_add_duhamel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Inhomogeneous.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "thm:inhomogeneous-cauchy-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsForcedMildSolution.unique",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Inhomogeneous.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:cauchy-problem-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsMDissipative",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Basic.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "def:dissipative-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsMildSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Basic.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "def:cauchy-problem-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.IsMildSolution.eq_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:cauchy-problem-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Basic.lean",
+  "kind": "structure",
+  "line": 76,
+  "labels": [
+   "def:strongly-continuous-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Unitary.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:strongly-continuous-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.complexGenerator_adjoint_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Unitary.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "thm:skew-adjoint-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.tendsto_average_starProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:mean-ergodic-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.IsUnitary.tendsto_twistedAverage_starProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:mean-ergodic-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.complexGenerator_eq_I_smul_stoneGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Unitary.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.continuous_uncurry",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.domain_def",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.eq_of_generator_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.existsGrowthBound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:strongly-continuous-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.generator_def",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.generator_map",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.isSelfAdjoint_stoneGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Unitary.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.isometry_of_forall_norm_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "cor:generation-of-isometric-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.map_mem_domain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.ofBoundedExp_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Stone/Basic.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.ofBoundedExp_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Stone/Basic.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:stone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.reflect_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Generator.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:strongly-continuous-group-properties",
+   "thm:generation-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousGroup.toContinuousLinearEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/Basic.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "prop:strongly-continuous-group-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Basic.lean",
+  "kind": "structure",
+  "line": 43,
+  "labels": [
+   "def:strongly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/GrowthBound.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:semigroup-growth-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.expShift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/ExponentialShift.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.phaseShift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/PhaseShift.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.comp_eq_id_of_generator_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Neg.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "cor:generation-of-isometric-groups",
+   "thm:generation-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.complexGenerator_phaseShift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/PhaseShift.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.continuousAt_zero_iff_domain_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/UniformlyContinuous.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:bounded-generator",
+   "prop:semigroup-orbits-continuous",
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_iff_domain_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/UniformlyContinuous.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:semigroup-orbits-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Basic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "prop:semigroup-orbits-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_uncurry",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/GrowthBound.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:semigroup-orbits-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.dense_domain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "thm:generator-closed-densely-defined"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.dense_smoothVectors",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/SmoothDensity.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:smooth-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.domain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:semigroup-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.eq_ofBounded_of_generator_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/BoundedGenerator/Basic.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:bounded-generator",
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.eq_of_generator_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:semigroup-determined-by-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.existsGrowthBound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/GrowthBound.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:semigroup-growth-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.exists_generator_eq_vadd",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/BoundedPerturbation.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:bounded-perturbation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:semigroup-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.generator_expShift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/ExponentialShift.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.generator_integral_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:generator-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.generator_resolvent_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/Identity.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.integral_orbit_mem_domain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "prop:generator-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.isClassicalSolution_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:cauchy-problem-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.isClosed_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Closed.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:generator-closed-densely-defined"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.isForcedMildSolution_realOperator_add_duhamel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Inhomogeneous.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "thm:inhomogeneous-cauchy-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.isMildSolution_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Basic.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:cauchy-problem-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.isSmoothVector_iff_contDiffOn_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/SmoothVectors.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:smooth-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_domainPow_iff_contDiffOn_realOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/SmoothVectors.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:smooth-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_domain_restrict_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Restrict.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_iff_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Basic.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "def:semigroup-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_restrict_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Restrict.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_complexGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/Complex.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/Identity.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.mem_similar_domain_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Similarity.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.norm_duhamel_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Inhomogeneous.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:inhomogeneous-cauchy-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.norm_generator_resolvent_pow_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/PowerBounds.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.norm_resolvent_complexGenerator_pow_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/Complex.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/BoundedGenerator/Basic.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_continuous",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/BoundedGenerator/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/BoundedGenerator/Basic.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:bounded-generator",
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_hasGrowthBound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/BoundedGenerator/Basic.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:uniformly-continuous-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/MeasureLp/BoundedBelow.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "ex:multiplication-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_apply_apply_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/MeasureLp/BoundedBelow.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "ex:multiplication-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_generator_apply_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/MeasureLp/BoundedBelow.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:multiplication-translation-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_hasGrowthBound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/MeasureLp/BoundedBelow.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "ex:multiplication-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.ofMeasureLpMultiplication_mem_domain_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Multiplication/MeasureLp/BoundedBelow.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:multiplication-translation-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_apply_eq_exp_smul_of_generator_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/CauchyProblem/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:generator-eigenvectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_generator_map",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Invariance.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:generator-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_hasDerivWithinAt_Ici",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/OrbitDerivative.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:generator-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.realOperator_mem_domain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Invariance.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:generator-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.rescale_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Rescale.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_complexGenerator_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/Complex.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_pow_succ_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Resolvent/PowerBounds.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:semigroup-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.similar_generator_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generator/Similarity.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:generator-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.tendstoUniformlyOn_realOperator_apply_of_tendsto_resolvent",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/TrotterKato.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:trotter-kato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.tendsto_resolvent_apply_of_tendsto_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/TrotterKato.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "thm:trotter-kato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.toGroupOfInverse",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/InverseSemigroups.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "cor:generation-of-isometric-groups",
+   "thm:generation-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.StronglyContinuousSemigroup.toGroupOfInverse_toSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Group/InverseSemigroups.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:generation-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/LumerPhillips.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "cor:generation-of-isometric-groups",
+   "thm:lumer-phillips"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff_forall_norm_resolvent_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/HilleYosida/Contraction.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "cor:hille-yosida-contractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.exists_generator_eq_and_hasGrowthBound_one_iff_forall_norm_resolvent_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/HilleYosida/Contraction.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "cor:hille-yosida-contractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.hilleYosida_generation_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/HilleYosida/Generation.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:hille-yosida"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.isDissipative_iff_exists_mem_dualitySet_apply_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Duality.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:dissipative-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.isDissipative_iff_real_inner_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Hilbert.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:dissipative-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.isMDissipative_iff_forall_mem_resolventSet_and_norm_resolvent_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Dissipative/Basic.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "prop:m-dissipative-resolvent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.tendstoUniformlyOn_exp_yosidaApproximation_of_norm_resolvent_pow_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/HilleYosida/Limit.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:hille-yosida"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Semigroups.tendsto_hilleYosidaSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/HilleYosida/Generation.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:hille-yosida"
   ],
   "sha256": null,
   "group": 2,
@@ -228832,6 +230649,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.coeFn_fourier_complexGenerator_phaseGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coe_padicTwoSquareClassRep",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean",
@@ -230880,6 +232710,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fourier_phasePropagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.frequently_nhdsNE_eq_zero_of_analyticAt",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Hartogs.lean",
@@ -230926,6 +232769,19 @@
   "line": 156,
   "labels": [
    "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.generator_heatSemigroup_eq_weakLaplacianLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Generator.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:heat-semigroup-generator"
   ],
   "sha256": null,
   "group": 2,
@@ -231890,6 +233746,32 @@
   "line": 256,
   "labels": [
    "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.heatSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "prop:heat-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.heatSemigroup_ae_eq_convolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:heat-semigroup"
   ],
   "sha256": null,
   "group": 2,
@@ -233477,6 +235359,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isUnitary_phaseGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/VonNeumannRegular.lean",
@@ -234232,6 +236127,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_domain_heatSemigroup_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Generator.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:heat-semigroup-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_domain_phaseGroup_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
+  "kind": "theorem",
+  "line": 625,
+  "labels": [
+   "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_flowDomain_flowOf_iff",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
@@ -234695,6 +236616,19 @@
   "line": 182,
   "labels": [
    "lem:mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_pow_apply_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/LaxEquivalence.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:scheme-error-bound"
   ],
   "sha256": null,
   "group": 2,
@@ -235257,6 +237191,19 @@
   "line": 243,
   "labels": [
    "prop:perron-solution-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.phaseGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
+  "kind": "def",
+  "line": 357,
+  "labels": [
+   "ex:multiplication-group"
   ],
   "sha256": null,
   "group": 2,

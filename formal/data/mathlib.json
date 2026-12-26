@@ -18201,6 +18201,14 @@
    "start": 546,
    "kind": "theorem"
   },
+  "ContinuousOn.intervalIntegrable": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+   "line": 529,
+   "end": 531,
+   "start": 529,
+   "kind": "theorem"
+  },
   "ContinuousOn.isSeparable_image": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
@@ -111171,6 +111179,22 @@
    "line": 74,
    "end": 79,
    "start": 72,
+   "kind": "theorem"
+  },
+  "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 1142,
+   "end": 1146,
+   "start": 1139,
+   "kind": "theorem"
+  },
+  "intervalIntegral.integral_hasDerivWithinAt_right": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 868,
+   "end": 871,
+   "start": 865,
    "kind": "theorem"
   },
   "irreducibleComponents": {
