@@ -37,8 +37,9 @@ Let $E$ be a Weierstrass equation over $K$, and let $P=(x_1,y_1)$ and $Q=(x_2,y_
 
    $$
    \begin{aligned}
-   (x_1-x_2)^2\,(x_++x_-)&=2x_1x_2(x_1+x_2)+b_2x_1x_2+b_4(x_1+x_2)+b_6,\\
-   (x_1-x_2)^2\,x_+x_-&=x_1^2x_2^2-b_4x_1x_2-b_6(x_1+x_2)-b_8 .
+   (x_1-x_2)^2(x_++x_-)&=2x_1x_2(x_1+x_2)+b_2x_1x_2\\
+   &\quad+b_4(x_1+x_2)+b_6,\\
+   (x_1-x_2)^2x_+x_-&=x_1^2x_2^2-b_4x_1x_2-b_6(x_1+x_2)-b_8 .
    \end{aligned}
    $$
 
@@ -78,7 +79,10 @@ $$
 $$
 The terms of $D(x_1)+D(x_2)-g$ with $4$ give $4(x_1+x_2)(x_1^2-x_1x_2+x_2^2)-4(x_1+x_2)(x_1-x_2)^2=4x_1x_2(x_1+x_2)$, and the terms with $b_2$ give $b_2(x_1^2+x_2^2)-b_2(x_1-x_2)^2=2b_2x_1x_2$. This proves the first formula. The product of the two equations is
 $$
-16e^4x_+x_-=(\eta_1^2-\eta_2^2)^2-2g(\eta_1^2+\eta_2^2)+g^2=(D(x_1)-D(x_2))^2-2g\,(D(x_1)+D(x_2))+g^2 .
+\begin{aligned}
+16e^4x_+x_-&=(\eta_1^2-\eta_2^2)^2-2g(\eta_1^2+\eta_2^2)+g^2\\
+&=(D(x_1)-D(x_2))^2-2g\,(D(x_1)+D(x_2))+g^2 .
+\end{aligned}
 $$
 Here $D(x_1)-D(x_2)=e\,h$ with $h=4(x_1^2+x_1x_2+x_2^2)+b_2(x_1+x_2)+2b_4$. We divide by $e^2$ and get
 $$
@@ -96,7 +100,10 @@ $$ (eq-division-doubling)
 
 Again it suffices to prove this if $a_1,a_2,a_3,a_4,x_1,y_1$ are indeterminates over $\mathbb{Z}$ and $a_6$ is given by $W_E(x_1,y_1)=0$. Four times the right side is $(2W_x-a_1W_y)^2-(b_2+8x_1)W_y^2$, and $2W_x-a_1W_y=-(6x_1^2+b_2x_1+b_4)$. So it is
 $$
-(6x_1^2+b_2x_1+b_4)^2-(b_2+8x_1)(4x_1^3+b_2x_1^2+2b_4x_1+b_6)=4x_1^4-4b_4x_1^2-8b_6x_1+b_4^2-b_2b_6=4G(x_1) .
+\begin{aligned}
+(6x_1^2+b_2x_1+b_4)^2&-(b_2+8x_1)(4x_1^3+b_2x_1^2+2b_4x_1+b_6)\\
+&=4x_1^4-4b_4x_1^2-8b_6x_1+b_4^2-b_2b_6=4G(x_1) .
+\end{aligned}
 $$
 If $D(x_1)=0$, then $W_y(P)=0$. So $P=-P$ by {prf:ref}`lem-weierstrass-negation`(3), that is, $2P=O$. Moreover $G(x_1)=W_x(P)^2$, and this is not zero because $P$ is nonsingular. If $D(x_1)\neq0$, then $P\neq-P$, and by {prf:ref}`lem-weierstrass-chord-tangent` with $\lambda=-W_x/W_y$ the first coordinate of $2P$ is $\lambda^2+a_1\lambda-a_2-2x_1$. This is the right side of
 {eq}`eq-division-doubling` divided by $W_y^2=D(x_1)$.
@@ -159,7 +166,7 @@ Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
 :::
 
 :::{prf:proof}
-(1) Let $d_n$ be the given bound of the degree, and let $l_n$ be the given coefficient. The claim is clear for $n\leq4$. For $n=0$ we use $p_0=0$, and we shall see that $p_0$ does not occur. Let $n\geq5$, and suppose that the claim holds for all smaller positive integers. The recursion for $p_n$ contains only polynomials $p_k$ with $1\leq k<n$. So we have to compare degrees and leading coefficients. The
+(1) Let $d_n$ be the given bound of the degree, and let $l_n$ be the given coefficient. The claim is clear for $n\leq4$. Let $n\geq5$, and suppose that the claim holds for all smaller positive integers. The recursion for $p_n$ contains only polynomials $p_k$ with $1\leq k<n$. So we have to compare degrees and leading coefficients. The
 polynomial $D^2$ has the degree at most $6$, and the coefficient of $x^6$ is $16$.
 
 Let $n=2m+1$ with $m$ even. Then
@@ -245,7 +252,8 @@ $$ (eq-division-general)
 For $m=n$ both sides are $0$. For $m>n$ we use induction on $n$. For $n=1$ the claim is {eq}`eq-division-w`. Let $n\geq1$, suppose that the claim holds for $n$ and, if $n\geq2$, also for $n-1$, with all larger numbers in the place of $m$, and let $m>n+1$. We multiply {eq}`eq-division-general` for the pairs $(m+1,n)$ and $(m-1,n)$ and use {eq}`eq-division-w` for $m$. This gives
 $$
 \begin{aligned}
-w_{m+n+1}w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}&=(x_n-x_{m+1})(x_n-x_{m-1})\,(w_{m+1}w_{m-1})^2w_n^4\\
+w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
+&=(x_n-x_{m+1})(x_n-x_{m-1})\,(w_{m+1}w_{m-1})^2w_n^4\\
 &=(x_{m+1}-x_n)(x_{m-1}-x_n)(x_m-x_1)^2\,w_m^4w_n^4 .
 \end{aligned}
 $$
@@ -253,11 +261,17 @@ Since $(m\pm1)\gamma=m\gamma\pm\gamma$, {prf:ref}`lem-weierstrass-first-coordina
 
 Let $n\geq2$. By the claim for $n-1$ we have $w_{m+n-1}w_{m-n+1}=(x_{n-1}-x_m)w_m^2w_{n-1}^2$. By the same lemma for the points $n\gamma$ and $\gamma$ and for $c=x_m$, and by {eq}`eq-division-w` for $n$,
 $$
-H(x_n,x_1,x_m)\,w_n^4=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2w_n^4=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2 .
+\begin{aligned}
+H(x_n,x_1,x_m)\,w_n^4&=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2\,w_n^4\\
+&=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2 .
+\end{aligned}
 $$
 Since $H$ is symmetric, we obtain
 $$
-w_{m+n+1}w_{m-n-1}\,(x_{n-1}-x_m)w_m^2w_{n-1}^2=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2w_m^4 .
+\begin{aligned}
+w_{m+n+1}w_{m-n-1}&\,(x_{n-1}-x_m)w_m^2w_{n-1}^2\\
+&=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2w_m^4 .
+\end{aligned}
 $$
 We divide by the factor $(x_{n-1}-x_m)w_m^2w_{n-1}^2\neq0$ and get the claim for $n+1$.
 
@@ -313,7 +327,8 @@ As we have seen before {prf:ref}`lem-generic-point-multiples`, it suffices to pr
 We show first that $q_{2n}=D(x_n)\,q_n^4$. For $n=1$ this is clear. For $n\geq2$ we use {prf:ref}`thm-division-polynomials-relations`(2) for the pairs $(2n,1)$, $(n+1,n)$, $(n,n-1)$, and $(n,1)$. It gives
 $$
 \begin{aligned}
-(x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}=(x_n-x_{n+1})(x_{n-1}-x_n)\,(\psi_{n+1}\psi_{n-1})^2\psi_n^4\\
+(x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}\\
+&=(x_n-x_{n+1})(x_{n-1}-x_n)\,(\psi_{n+1}\psi_{n-1})^2\psi_n^4\\
 &=-(x_{n+1}-x_n)(x_{n-1}-x_n)(x_1-x_n)^2\,\psi_n^8=-H(x_n,x_1,x_n)\,\psi_n^8 .
 \end{aligned}
 $$

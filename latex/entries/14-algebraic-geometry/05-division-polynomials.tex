@@ -32,8 +32,9 @@ Let $E$ be a Weierstrass equation over $K$, and let $P=(x_1,y_1)$ and $Q=(x_2,y_
 \begin{enumerate}
 \item If $x_1\neq x_2$, then the points $P+Q$ and $P-Q$ are affine. Let $x_+$ and $x_-$ be their first coordinates. Then
 \begin{align*}
-(x_1-x_2)^2\,(x_++x_-)&=2x_1x_2(x_1+x_2)+b_2x_1x_2+b_4(x_1+x_2)+b_6,\\
-(x_1-x_2)^2\,x_+x_-&=x_1^2x_2^2-b_4x_1x_2-b_6(x_1+x_2)-b_8 .
+(x_1-x_2)^2(x_++x_-)&=2x_1x_2(x_1+x_2)+b_2x_1x_2\\
+&\quad+b_4(x_1+x_2)+b_6,\\
+(x_1-x_2)^2x_+x_-&=x_1^2x_2^2-b_4x_1x_2-b_6(x_1+x_2)-b_8 .
 \end{align*}
 \item Let $H\in\mathbb{Z}[b_2,b_4,b_6,b_8][X_1,X_2,X_3]$ be the polynomial
 \[
@@ -67,9 +68,10 @@ By (\ref{eq:division-psi-two}) $\eta_i^2=D(x_i)$. The sum of the two equations i
 4e^2(x_++x_-)=2D(x_1)+2D(x_2)-2g .
 \]
 The terms of $D(x_1)+D(x_2)-g$ with $4$ give $4(x_1+x_2)(x_1^2-x_1x_2+x_2^2)-4(x_1+x_2)(x_1-x_2)^2=4x_1x_2(x_1+x_2)$, and the terms with $b_2$ give $b_2(x_1^2+x_2^2)-b_2(x_1-x_2)^2=2b_2x_1x_2$. This proves the first formula. The product of the two equations is
-\[
-16e^4x_+x_-=(\eta_1^2-\eta_2^2)^2-2g(\eta_1^2+\eta_2^2)+g^2=(D(x_1)-D(x_2))^2-2g\,(D(x_1)+D(x_2))+g^2 .
-\]
+\begin{align*}
+16e^4x_+x_-&=(\eta_1^2-\eta_2^2)^2-2g(\eta_1^2+\eta_2^2)+g^2\\
+&=(D(x_1)-D(x_2))^2-2g\,(D(x_1)+D(x_2))+g^2 .
+\end{align*}
 Here $D(x_1)-D(x_2)=e\,h$ with $h=4(x_1^2+x_1x_2+x_2^2)+b_2(x_1+x_2)+2b_4$. We divide by $e^2$ and get
 \[
 16e^2x_+x_-=h^2-(b_2+4x_1+4x_2)\bigl(2D(x_1)+2D(x_2)-g\bigr) .
@@ -83,9 +85,10 @@ If we multiply out the right side and replace $b_2b_6-b_4^2$ by $4b_8$, we obtai
 G(x_1)=W_x^2-a_1W_xW_y-(a_2+2x_1)W_y^2 .
 \end{equation}
 Again it suffices to prove this if $a_1,a_2,a_3,a_4,x_1,y_1$ are indeterminates over $\mathbb{Z}$ and $a_6$ is given by $W_E(x_1,y_1)=0$. Four times the right side is $(2W_x-a_1W_y)^2-(b_2+8x_1)W_y^2$, and $2W_x-a_1W_y=-(6x_1^2+b_2x_1+b_4)$. So it is
-\[
-(6x_1^2+b_2x_1+b_4)^2-(b_2+8x_1)(4x_1^3+b_2x_1^2+2b_4x_1+b_6)=4x_1^4-4b_4x_1^2-8b_6x_1+b_4^2-b_2b_6=4G(x_1) .
-\]
+\begin{align*}
+(6x_1^2+b_2x_1+b_4)^2&-(b_2+8x_1)(4x_1^3+b_2x_1^2+2b_4x_1+b_6)\\
+&=4x_1^4-4b_4x_1^2-8b_6x_1+b_4^2-b_2b_6=4G(x_1) .
+\end{align*}
 If $D(x_1)=0$, then $W_y(P)=0$. So $P=-P$ by Lemma~\ref{lem:weierstrass-negation}(3), that is, $2P=O$. Moreover $G(x_1)=W_x(P)^2$, and this is not zero because $P$ is nonsingular. If $D(x_1)\neq0$, then $P\neq-P$, and by Lemma~\ref{lem:weierstrass-chord-tangent} with $\lambda=-W_x/W_y$ the first coordinate of $2P$ is $\lambda^2+a_1\lambda-a_2-2x_1$. This is the right side of
 (\ref{eq:division-doubling}) divided by $W_y^2=D(x_1)$.
 
@@ -139,7 +142,7 @@ Here $n$, $n/2$, and $n^2$ denote the images of these integers in $R$.
 \end{proposition}
 
 \begin{proof}
-(1) Let $d_n$ be the given bound of the degree, and let $l_n$ be the given coefficient. The claim is clear for $n\leq4$. For $n=0$ we use $p_0=0$, and we shall see that $p_0$ does not occur. Let $n\geq5$, and suppose that the claim holds for all smaller positive integers. The recursion for $p_n$ contains only polynomials $p_k$ with $1\leq k<n$. So we have to compare degrees and leading coefficients. The
+(1) Let $d_n$ be the given bound of the degree, and let $l_n$ be the given coefficient. The claim is clear for $n\leq4$. Let $n\geq5$, and suppose that the claim holds for all smaller positive integers. The recursion for $p_n$ contains only polynomials $p_k$ with $1\leq k<n$. So we have to compare degrees and leading coefficients. The
 polynomial $D^2$ has the degree at most $6$, and the coefficient of $x^6$ is $16$.
 
 Let $n=2m+1$ with $m$ even. Then
@@ -214,19 +217,22 @@ w_{m+n}w_{m-n}=(x_n-x_m)\,w_m^2w_n^2 .
 \end{equation}
 For $m=n$ both sides are $0$. For $m>n$ we use induction on $n$. For $n=1$ the claim is (\ref{eq:division-w}). Let $n\geq1$, suppose that the claim holds for $n$ and, if $n\geq2$, also for $n-1$, with all larger numbers in the place of $m$, and let $m>n+1$. We multiply (\ref{eq:division-general}) for the pairs $(m+1,n)$ and $(m-1,n)$ and use (\ref{eq:division-w}) for $m$. This gives
 \begin{align*}
-w_{m+n+1}w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}&=(x_n-x_{m+1})(x_n-x_{m-1})\,(w_{m+1}w_{m-1})^2w_n^4\\
+w_{m+n+1}&w_{m-n+1}\cdot w_{m+n-1}w_{m-n-1}\\
+&=(x_n-x_{m+1})(x_n-x_{m-1})\,(w_{m+1}w_{m-1})^2w_n^4\\
 &=(x_{m+1}-x_n)(x_{m-1}-x_n)(x_m-x_1)^2\,w_m^4w_n^4 .
 \end{align*}
 Since $(m\pm1)\gamma=m\gamma\pm\gamma$, Lemma~\ref{lem:weierstrass-first-coordinates}(2) for the points $m\gamma$ and $\gamma$ and for $c=x_n$ shows that the right side is $H(x_m,x_1,x_n)\,w_m^4w_n^4$.
 
 Let $n\geq2$. By the claim for $n-1$ we have $w_{m+n-1}w_{m-n+1}=(x_{n-1}-x_m)w_m^2w_{n-1}^2$. By the same lemma for the points $n\gamma$ and $\gamma$ and for $c=x_m$, and by (\ref{eq:division-w}) for $n$,
-\[
-H(x_n,x_1,x_m)\,w_n^4=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2w_n^4=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2 .
-\]
+\begin{align*}
+H(x_n,x_1,x_m)\,w_n^4&=(x_{n+1}-x_m)(x_{n-1}-x_m)(x_n-x_1)^2\,w_n^4\\
+&=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2 .
+\end{align*}
 Since $H$ is symmetric, we obtain
-\[
-w_{m+n+1}w_{m-n-1}\,(x_{n-1}-x_m)w_m^2w_{n-1}^2=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2w_m^4 .
-\]
+\begin{align*}
+w_{m+n+1}w_{m-n-1}&\,(x_{n-1}-x_m)w_m^2w_{n-1}^2\\
+&=(x_{n+1}-x_m)(x_{n-1}-x_m)\,w_{n+1}^2w_{n-1}^2w_m^4 .
+\end{align*}
 We divide by the factor $(x_{n-1}-x_m)w_m^2w_{n-1}^2\neq0$ and get the claim for $n+1$.
 
 Let $n=1$. Then $w_{m+n-1}w_{m-n+1}=w_m^2$. By Lemma~\ref{lem:weierstrass-first-coordinates}(4) and~(3) for the point $\gamma$ we have $H(x_m,x_1,x_1)=G(x_1)-x_mD(x_1)=(x_2-x_m)D(x_1)=(x_2-x_m)w_2^2$. Hence $w_{m+2}w_{m-2}w_m^2=(x_2-x_m)w_2^2w_m^4$, which is the claim for $n+1=2$.
@@ -272,7 +278,8 @@ As we have seen before Lemma~\ref{lem:generic-point-multiples}, it suffices to p
 
 We show first that $q_{2n}=D(x_n)\,q_n^4$. For $n=1$ this is clear. For $n\geq2$ we use Theorem~\ref{thm:division-polynomials-relations}(2) for the pairs $(2n,1)$, $(n+1,n)$, $(n,n-1)$, and $(n,1)$. It gives
 \begin{align*}
-(x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}=(x_n-x_{n+1})(x_{n-1}-x_n)\,(\psi_{n+1}\psi_{n-1})^2\psi_n^4\\
+(x_1-x_{2n})\,\psi_{2n}^2&=\psi_{2n+1}\psi_{2n-1}\\
+&=(x_n-x_{n+1})(x_{n-1}-x_n)\,(\psi_{n+1}\psi_{n-1})^2\psi_n^4\\
 &=-(x_{n+1}-x_n)(x_{n-1}-x_n)(x_1-x_n)^2\,\psi_n^8=-H(x_n,x_1,x_n)\,\psi_n^8 .
 \end{align*}
 The last step is Lemma~\ref{lem:weierstrass-first-coordinates}(2) for the points $n\gamma$ and $\gamma$ and for $c=x_n$. By parts (4) and~(3) of the same lemma for the point $n\gamma$ we have $H(x_n,x_1,x_n)=G(x_n)-x_1D(x_n)=(x_{2n}-x_1)D(x_n)$. Since $x_{2n}\neq x_1$, the claim follows. Now $D(\varphi_n/q_n)\,q_n^4$ is the right side of the first equation. And
