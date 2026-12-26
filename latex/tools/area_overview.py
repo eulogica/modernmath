@@ -6,12 +6,14 @@ statements, as declared with \\uses in the statements and in their proofs, and i
 the more often they do.
 
 Not every arrow is drawn, or nothing could be read: only those of at least LEAST uses, and
-for each area its strongest link, so that every area with a link has an arrow. Raise LEAST
-when the drawing gets crowded. The time that Graphviz takes depends on the number of areas,
+for each area its strongest link, so that every area with a link has an arrow. The table under
+the drawing (dependency_table) has all of them: without it, two areas with no arrow between them
+would seem to be independent. Raise LEAST when the drawing gets crowded. The time that Graphviz takes depends on the number of areas,
 not on that of the statements: the graph of all the statements, which stood on this page
 before, took it six minutes at 7,777 statements and was too wide to read.
 """
 import collections
+import html
 import re
 import textwrap
 
@@ -71,6 +73,50 @@ def dot(src, base=".."):
         lines.append(f'"{used}" -> "{user}" [penwidth={min(5, max(0.7, n ** 0.5 / 5)):.1f}, '
                      f'tooltip="{layout.PART_TITLE[user]} uses {layout.PART_TITLE[used]}: {count(n, "time")}"];')
     return "\n".join([*lines, "}"])
+
+
+def dependency_table(uses, drawn, base=".."):
+    """Every pair of uses (uses_across) as a table, in the order of the areas: the area that is
+    used, the area that uses it, how often, and whether the pair is one of `drawn` (arrows).
+    The areas link to their graphs, as the boxes do. The table scrolls in a box of its own."""
+    def link(part):
+        return f'<a href="{html.escape(depgraph.area_url(part, base))}">{html.escape(layout.PART_TITLE[part])}</a>'
+    rows = (f'<tr><th scope="row">{link(used)}</th><td>{link(user)}</td><td>{n:,}</td>'
+            f'<td>{"Yes" if (used, user) in drawn else "No"}</td></tr>' for (used, user), n in sorted(uses.items()))
+    return ('<div class="area-links" role="region" aria-labelledby="area-links-caption" tabindex="0"><table>'
+            '<caption id="area-links-caption">How many times the statements of one area use those of another'
+            '</caption><thead><tr><th scope="col">Area that is used</th><th scope="col">Area that uses it</th>'
+            '<th scope="col">Uses</th><th scope="col">Arrow shown</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def page(src, svg):
+    """The text of /latex/graph.html around the drawing `svg`, with the table of all the links."""
+    uses = uses_across(src)
+    drawn = arrows(uses)
+    return (
+        '<h1>Dependency graph of the areas</h1>'
+        '<p>Each box is an area of ModernMath, with the number of its statements. An arrow from one '
+        'area to another means that statements of the second use statements of the first, in the '
+        'statement or in its proof: the thicker the arrow, the more often. Click a box to open the '
+        'dependency graph of the area, with each of its statements; hold the pointer over an arrow '
+        'to see how often the one area uses the other.</p>'
+        '<p>All the statements are in the '
+        f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> and in the '
+        f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> of the whole encyclopaedia. '
+        'The tag page of a statement shows its own proof tree: all that it rests on, with the results '
+        'of other works that are cited there with a precise locator.</p>'
+        f'<p>To keep the graph readable, an arrow is drawn from {LEAST} uses upwards, and for each area at '
+        f'least its strongest link: {len(drawn):,} of the {count(len(uses), "link")}. Two areas with no arrow '
+        'between them can still use each other: <a href="#area-dependencies">the table below the graph</a> '
+        'has every link. Areas that hold no statement yet are left out.</p>'
+        '<div class="graph-wrap areas" id="area-graph" role="region" aria-label="Graph of the areas" '
+        f'tabindex="0">{svg}</div>'
+        '<h2 id="area-dependencies">All the links between the areas</h2>'
+        '<p>A statement that uses another in its text and in its proof counts once. Two areas can use each '
+        'other, directly or through further areas, without any circular proof: the links are between '
+        'different statements. <a href="#area-graph">Back to the graph</a>.</p>'
+        + dependency_table(uses, drawn))
 
 
 def easy_to_point_at(svg):

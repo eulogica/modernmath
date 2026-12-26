@@ -907,7 +907,9 @@ way upstream").
   `latex/tools/area_overview.py`: a box for each area that holds statements, which opens
   its graph at `/depgraph/<area>/`, and an arrow from an area to one that uses its
   statements, if it does so at least 25 times (`LEAST`) or if this is the strongest link of
-  one of the two. The page does not draw the statements themselves: Graphviz needed six
+  one of the two. Most links have no arrow, so a missing one does not show that two areas are
+  independent: the table under the drawing has every link, how often it is used and whether
+  its arrow is shown. The page does not draw the statements themselves: Graphviz needed six
   minutes for 7,777 of them, more with every page, and the drawing was too wide to read.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
   `\uses` lists, the flags, the formal links and, when they are there, the ledger
