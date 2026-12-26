@@ -3059,14 +3059,16 @@ def:bratteli-diagram:
     checked: 2026-12-26
 
 ex:af-examples:
-  - decl: [TauCeti.CARAlgebra, TauCeti.CStarInductiveLimit.isAF, TauCeti.isAF_continuousMap_pi, TauCeti.isAF_of_finiteDimensional]
+  - decl: [TauCeti.CARAlgebra, TauCeti.CStarInductiveLimit.isAF, TauCeti.isAF_continuousMap_pi, TauCeti.isAF_of_finiteDimensional, TauCeti.IsAF.continuousMap_apply_eq_apply]
     source: tauceti
     match: partial
     note: >-
       The CAR algebra as the inductive limit of the algebras M_{2ⁿ} with the embeddings given here, which is
       AF by the second declaration, and the algebras of continuous functions on a countable product of finite
-      discrete spaces, among them the Cantor set. The anticommutation relations, the algebra ℂ1 + K, and the
-      criterion for commutative algebras are not treated.
+      discrete spaces, among them the Cantor set. The last
+      declaration is a case of the criterion for commutative algebras: if X is compact and connected and C(X)
+      is AF, then every function in C(X) is constant. The anticommutation relations, the algebra ℂ1 + K, and
+      the rest of the criterion are not treated.
     checked: 2026-12-26
 
 thm:af-local:
@@ -3322,6 +3324,38 @@ def:purely-infinite:
       Only the infinite projections. Purely infinite algebras are not defined.
     checked: 2026-12-26
 
+def:primitive-ideal-space:
+  - decl: [TauCeti.PrimitiveSpectrum, Ideal.IsPrimitive, TauCeti.PrimitiveSpectrum.hull, TauCeti.PrimitiveSpectrum.kernel]
+    source: tauceti
+    match: related
+    note: >-
+      The primitive spectrum of a ring with unit, with the hull and the kernel. A primitive ideal is there the
+      annihilator of a simple left module. That for a C*-algebra with unit these are the kernels of the
+      irreducible representations was not found in Mathlib or in Tau Ceti. Algebras without unit are not
+      treated.
+    checked: 2026-12-26
+
+prop:primitive-prime:
+  - decl: Ideal.IsPrimitive.mem_or_mem_of_forall_mul_mul_mem
+    source: tauceti
+    match: related
+    note: >-
+      The primitive ideals of a ring with unit, in the sense of simple modules (see
+      Definition~\ref{def:primitive-ideal-space}), are prime. That every closed ideal is the intersection of
+      the primitive ideals that contain it is not stated.
+    checked: 2026-12-26
+
+thm:jacobson-topology:
+  - decl: [TauCeti.PrimitiveSpectrum.isClosed_iff, TauCeti.PrimitiveSpectrum.closure_eq_hull_kernel, TauCeti.PrimitiveSpectrum.closure_singleton]
+    source: tauceti
+    match: related
+    note: >-
+      The hull–kernel topology on the set of the primitive ideals of a ring with unit, in the sense of simple
+      modules (see Definition~\ref{def:primitive-ideal-space}): its closed sets are the hulls, the closure of
+      a set is the hull of its kernel, and the closure of a point is its hull. An instance that has no name
+      says that the space is T₀. The bijection of the open sets onto the closed ideals is not stated.
+    checked: 2026-12-26
+
 prop:simple-algebras:
   - decl: TwoSidedIdeal.eq_bot_or_eq_top_of_forall_isClosed
     source: tauceti
@@ -3374,12 +3408,34 @@ def:reduced-crossed-product:
     checked: 2026-12-26
 
 def:inner-derivable-automorphism:
-  - decl: DoubleCentralizer.conjStarAlgAut
+  - decl: [DoubleCentralizer.conjStarAlgAut, ContinuousLinearMap.exp_apply_mul_of_derivation]
     source: tauceti
     match: partial
     note: >-
-      Only the inner automorphisms, by a unitary element of the multiplier algebra. Derivable automorphisms
-      and the uniform topology are not treated.
+      The first declaration defines the inner automorphisms, by a unitary element of the multiplier algebra. The
+      second one says that the exponential of a bounded derivation of a Banach algebra is multiplicative.
+      Derivable automorphisms and the uniform topology are not defined.
+    checked: 2026-12-26
+
+thm:sakai-bounded:
+  - decl: [LinearMap.continuous_of_derivation_of_nonUnitalJacobson_eq_bot, LinearMap.continuous_of_derivation_of_jacobson_eq_bot]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem of Johnson and Sinclair: every derivation of a semisimple complex Banach algebra, without or
+      with unit, is continuous. By Corollary~\ref{cor:semisimple} it applies to every C*-algebra, but that
+      C*-algebras are semisimple was not found in Mathlib or in Tau Ceti.
+    checked: 2026-12-26
+
+thm:derivations-centre:
+  - decl: LinearMap.eq_zero_of_derivation_of_nonUnitalJacobson_eq_bot
+    source: tauceti
+    match: partial
+    note: >-
+      The commutative case, for semisimple algebras: every derivation of a commutative semisimple complex
+      Banach algebra is zero. A derivation δ of a C*-algebra maps the centre into itself, because xδ(z) =
+      δ(z)x for z in the centre and for all x, and the centre is semisimple by Corollary~\ref{cor:semisimple}.
+      These two steps are not stated.
     checked: 2026-12-26
 
 def:conditional-expectation:
