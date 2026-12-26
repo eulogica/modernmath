@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, eigenvalues, the Jordan–Chevalley decomposition, bilinear forms, and quadratic forms with Sylvester's law of inertia."
+description: "Linear algebra: bases and dimension, determinants, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, and tensor, symmetric, exterior, and Clifford algebras."
 ---
 
 (sec-about-linear-algebra)=
@@ -7,7 +7,8 @@ description: "Linear algebra: bases and dimension, determinants, eigenvalues, th
 
 This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the Mathematics Subject
 Classification. Its pages treat vector spaces over a field, the linear maps between them,
-matrices, and bilinear and quadratic forms. Permanent tags assigned in this area begin with P.
+matrices, bilinear and quadratic forms, and tensor products of modules, with the algebras that are
+constructed from them. Permanent tags assigned in this area begin with P.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
 [front page](#sec-modernmath) shows these groups, and the [tree of
@@ -16,15 +17,23 @@ ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its sub-areas
 and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over commutative
 rings](#sec-determinants); [eigenvalues, the characteristic polynomial, and the minimal
 polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
-Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms); and
-[quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms).
+Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
+and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
+this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
+products of algebras](#sec-tensor-products-of-algebras); [tensor algebras and symmetric
+algebras](#sec-tensor-and-symmetric-algebras); [the exterior algebra and its relation with
+determinants](#sec-exterior-algebra); and [the Clifford algebras of quadratic
+forms](#sec-clifford-algebras).
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).
 The linearly independent subsets of a set of vectors are the independent sets of a
 [matroid](#sec-matroids). Vector spaces with a norm, and bases with infinite sums, are in the area
 [Functional analysis](#sec-about-functional-analysis), with [normed spaces](#sec-normed-spaces)
-and [Schauder bases](#sec-schauder-bases). The [spectral theorem](#sec-hilbert-space-operators) for
+and [Schauder bases](#sec-schauder-bases). That area also contains [tensor products of
+Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
+spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
+completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
 symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
 
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
@@ -33,7 +42,9 @@ cardinal. On the pages that use matrices, a finite basis is a sequence $b_1,\dot
 Determinants, characteristic polynomials, and bilinear and quadratic forms are defined over a
 commutative ring $R$ with unit element; the pages say where a field is needed. An endomorphism is a
 linear map from a space or a module to itself, and the columns of the matrix of a linear map consist
-of the coordinates of the images of the basis elements.
+of the coordinates of the images of the basis elements. On the pages on tensor products and on the
+algebras constructed from them, modules are over a commutative ring $R$, a basis is a family of
+elements of a module, and algebras have a unit element.
 
 ```{toctree}
 :maxdepth: 1
@@ -59,9 +70,16 @@ and Cayley gave a theory of matrices in 1858 {cite:p}`Cayley1858`. The law of in
 forms was published by Sylvester in 1852 and 1853 (Section 1.2 of {cite}`GhysRanicki2016`). The
 histories of the pages give the details.
 
+The exterior product of vectors is also in Grassmann's book of 1844 (§§ 32 to 37 of
+{cite}`Grassmann1844`). Clifford introduced the algebras that are named after him in 1878 (p. 350 of
+{cite}`Clifford1878`). The tensor product of modules is more recent. According to Weibel it was
+found by Whitney in 1938 (p. 803 of {cite}`Weibel1999`).
+
 The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015, Axler2024`, and
 for bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
-{cite:p}`ElmanKarpenkoMerkurjev2008`.
+{cite:p}`ElmanKarpenkoMerkurjev2008`. The pages on tensor products and on the exterior algebra also
+follow the books of Atiyah and Macdonald {cite:p}`AtiyahMacdonald1969` and Jacobson
+{cite:p}`Jacobson1989`.
 
 % formalisation-note
 
