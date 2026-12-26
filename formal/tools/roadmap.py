@@ -119,7 +119,7 @@ TOPIC = {
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
     "26Axx": "math.CA", "26Bxx": "math.CA",
     "28Axx": "math.FA",
-    "28Bxx": "math.FA",
+    "28Bxx": "math.FA", "28Cxx": "math.FA",
     "30Axx": "math.CV", "30Cxx": "math.CV", "30Dxx": "math.CV", "30Exx": "math.CV",
     "32Axx": "math.CV",
     "30Fxx": "math.CV",

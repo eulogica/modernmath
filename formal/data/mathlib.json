@@ -2523,6 +2523,14 @@
    "start": 164,
    "kind": "theorem"
   },
+  "AntilipschitzWith.le_hausdorffMeasure_image": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 807,
+   "end": 811,
+   "start": 807,
+   "kind": "theorem"
+  },
   "AntilipschitzWith.properSpace": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -13356,6 +13364,14 @@
    "start": 53,
    "kind": "theorem"
   },
+  "Complex.volume_sum_rpow_lt_one": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 226,
+   "end": 256,
+   "start": 226,
+   "kind": "theorem"
+  },
   "Composition": {
    "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
    "module": "Mathlib.Combinatorics.Enumerative.Composition",
@@ -23549,6 +23565,14 @@
    "line": 332,
    "end": 337,
    "start": 331,
+   "kind": "theorem"
+  },
+  "EuclideanSpace.volume_ball": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 308,
+   "end": 323,
+   "start": 308,
    "kind": "theorem"
   },
   "EulerProduct.eulerProduct": {
@@ -35033,6 +35057,22 @@
    "start": 53,
    "kind": "def"
   },
+  "HolderOnWith.dimH_image_le": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 282,
+   "end": 293,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "HolderOnWith.hausdorffMeasure_image_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 688,
+   "end": 724,
+   "start": 686,
+   "kind": "theorem"
+  },
   "HolderOnWith.interpolate": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
    "module": "Mathlib.Topology.MetricSpace.Holder",
@@ -37835,6 +37875,22 @@
    "end": 213,
    "start": 208,
    "kind": "theorem"
+  },
+  "InnerProductSpace.volume_ball_of_dim_even": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 360,
+   "end": 364,
+   "start": 360,
+   "kind": "lemma"
+  },
+  "InnerProductSpace.volume_ball_of_dim_odd": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 372,
+   "end": 380,
+   "start": 372,
+   "kind": "lemma"
   },
   "InnerProductSpaceable.to_uniformConvexSpace": {
    "file": "Mathlib/Analysis/InnerProductSpace/OfNorm.lean",
@@ -43060,6 +43116,14 @@
    "start": 300,
    "kind": "lemma"
   },
+  "IsMeagre.of_isSigmaCompact_null": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 266,
+   "end": 273,
+   "start": 264,
+   "kind": "lemma"
+  },
   "IsMeagre.preimage_of_isOpenMap": {
    "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
    "module": "Mathlib.Topology.Baire.BaireMeasurable",
@@ -43382,6 +43446,14 @@
    "line": 213,
    "end": 214,
    "start": 211,
+   "kind": "lemma"
+  },
+  "IsNowhereDense.of_isClosed_null": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 261,
+   "end": 262,
+   "start": 258,
    "kind": "lemma"
   },
   "IsNowhereDense.subset_of_closed_isNowhereDense": {
@@ -46438,6 +46510,14 @@
    "start": 181,
    "kind": "theorem"
   },
+  "Isometry.hausdorffMeasure_image": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 824,
+   "end": 828,
+   "start": 824,
+   "kind": "theorem"
+  },
   "Isometry.isClosedEmbedding": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
    "module": "Mathlib.Topology.MetricSpace.Isometry",
@@ -48607,6 +48687,14 @@
    "start": 114,
    "kind": "theorem"
   },
+  "LinearIsometryEquiv.measurePreserving": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+   "line": 154,
+   "end": 160,
+   "start": 153,
+   "kind": "theorem"
+  },
   "LinearIsometryEquiv.piLpCongrLeft": {
    "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
    "module": "Mathlib.Analysis.Normed.Lp.PiLp",
@@ -50760,6 +50848,14 @@
    "line": 310,
    "end": 341,
    "start": 308,
+   "kind": "theorem"
+  },
+  "LipschitzOnWith.hausdorffMeasure_image_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 733,
+   "end": 735,
+   "start": 732,
    "kind": "theorem"
   },
   "LipschitzWith": {
@@ -54506,6 +54602,14 @@
    "start": 98,
    "kind": "theorem"
   },
+  "MeasurableSet.exists_isCompact_sdiff_lt": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 843,
+   "end": 849,
+   "start": 839,
+   "kind": "theorem"
+  },
   "MeasurableSet.image_of_antitoneOn": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -54552,6 +54656,14 @@
    "line": 1100,
    "end": 1107,
    "start": 1098,
+   "kind": "theorem"
+  },
+  "MeasurableSet.measure_eq_iSup_isCompact_of_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 881,
+   "end": 884,
+   "start": 879,
    "kind": "theorem"
   },
   "MeasurableSet.pi": {
@@ -54842,6 +54954,22 @@
    "start": 290,
    "kind": "theorem"
   },
+  "Measure.eq_prod_of_integral_mul_boundedContinuousFunction": {
+   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
+   "module": "Mathlib.MeasureTheory.Measure.HasOuterApproxClosedProd",
+   "line": 265,
+   "end": 270,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "Measure.ext_of_integral_mul_boundedContinuousFunction": {
+   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
+   "module": "Mathlib.MeasureTheory.Measure.HasOuterApproxClosedProd",
+   "line": 251,
+   "end": 260,
+   "start": 249,
+   "kind": "lemma"
+  },
   "MeasureTheory.AEEqFun": {
    "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
    "module": "Mathlib.MeasureTheory.Function.AEEqFun",
@@ -55015,6 +55143,86 @@
    "end": 459,
    "start": 442,
    "kind": "theorem"
+  },
+  "MeasureTheory.Content": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 72,
+   "end": 79,
+   "start": 70,
+   "kind": "structure"
+  },
+  "MeasureTheory.Content.ContentRegular": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 395,
+   "end": 397,
+   "start": 393,
+   "kind": "def"
+  },
+  "MeasureTheory.Content.borel_le_caratheodory": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 319,
+   "end": 358,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Content.le_outerMeasure_compacts": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 251,
+   "end": 256,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Content.measure": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 361,
+   "end": 362,
+   "start": 360,
+   "kind": "def"
+  },
+  "MeasureTheory.Content.measure_eq_content_of_regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 415,
+   "end": 432,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Content.outerMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "def"
+  },
+  "MeasureTheory.Content.outerMeasure_eq_iInf": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 258,
+   "end": 260,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Content.outerMeasure_interior_compacts": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 262,
+   "end": 263,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Content.regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Content",
+   "line": 376,
+   "end": 387,
+   "start": 375,
+   "kind": "instance"
   },
   "MeasureTheory.Dieudonne.measure": {
    "file": "Mathlib/MeasureTheory/Constructions/Dieudonne.lean",
@@ -55265,6 +55473,46 @@
    "end": 68,
    "start": 66,
    "kind": "class"
+  },
+  "MeasureTheory.IsProjectiveLimit": {
+   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Projective",
+   "line": 117,
+   "end": 119,
+   "start": 115,
+   "kind": "def"
+  },
+  "MeasureTheory.IsProjectiveLimit.isProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Projective",
+   "line": 141,
+   "end": 145,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "MeasureTheory.IsProjectiveLimit.unique": {
+   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Projective",
+   "line": 152,
+   "end": 159,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "MeasureTheory.IsProjectiveMeasureFamily": {
+   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Projective",
+   "line": 47,
+   "end": 49,
+   "start": 45,
+   "kind": "def"
+  },
+  "MeasureTheory.IsProjectiveMeasureFamily.measure_univ_eq": {
+   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Projective",
+   "line": 75,
+   "end": 79,
+   "start": 75,
+   "kind": "lemma"
   },
   "MeasureTheory.IsSeparable": {
    "file": "Mathlib/MeasureTheory/Measure/SeparableMeasure.lean",
@@ -55605,6 +55853,14 @@
    "start": 169,
    "kind": "theorem"
   },
+  "MeasureTheory.MeasurableSet.eq_preimage_restrict_countable": {
+   "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Cylinders",
+   "line": 475,
+   "end": 494,
+   "start": 474,
+   "kind": "lemma"
+  },
   "MeasureTheory.MeasurablySeparable": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -55628,6 +55884,14 @@
    "end": 50,
    "start": 47,
    "kind": "def"
+  },
+  "MeasureTheory.Measure.AbsolutelyContinuous.isOpenPosMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 70,
+   "end": 71,
+   "start": 70,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.AbsolutelyContinuous.map": {
    "file": "Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean",
@@ -55661,6 +55925,22 @@
    "start": 62,
    "kind": "class"
   },
+  "MeasureTheory.Measure.InnerRegular": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 329,
+   "end": 330,
+   "start": 327,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 608,
+   "end": 670,
+   "start": 606,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.IsAtom": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms",
@@ -55675,6 +55955,54 @@
    "line": 445,
    "end": 446,
    "start": 441,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant": {
+   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
+   "line": 224,
+   "end": 278,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.IsHaarMeasure": {
+   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+   "module": "Mathlib.MeasureTheory.Group.Measure",
+   "line": 795,
+   "end": 804,
+   "start": 784,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.IsHaarMeasure.isInvInvariant_of_regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 981,
+   "end": 1002,
+   "start": 978,
+   "kind": "instance"
+  },
+  "MeasureTheory.Measure.IsMulLeftInvariant": {
+   "file": "Mathlib/MeasureTheory/Group/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Group.Defs",
+   "line": 77,
+   "end": 78,
+   "start": 74,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.IsMulRightInvariant": {
+   "file": "Mathlib/MeasureTheory/Group/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Group.Defs",
+   "line": 88,
+   "end": 89,
+   "start": 85,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.IsOpenPosMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 38,
+   "end": 39,
+   "start": 37,
    "kind": "class"
   },
   "MeasureTheory.Measure.MeasureDense": {
@@ -55725,6 +56053,22 @@
    "start": 123,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.OuterRegular": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 308,
+   "end": 310,
+   "start": 304,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.OuterRegular.ext_isOpen": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 481,
+   "end": 486,
+   "start": 480,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.QuasiMeasurePreserving": {
    "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
    "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
@@ -55740,6 +56084,70 @@
    "end": 336,
    "start": 334,
    "kind": "alias"
+  },
+  "MeasureTheory.Measure.Regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 317,
+   "end": 318,
+   "start": 312,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.Regular.map": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1125,
+   "end": 1132,
+   "start": 1125,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.Regular.of_sigmaCompactSpace_of_isLocallyFiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1183,
+   "end": 1187,
+   "start": 1182,
+   "kind": "instance"
+  },
+  "MeasureTheory.Measure.Regular.restrict_of_measure_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1164,
+   "end": 1172,
+   "start": 1163,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.Regular.smul": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1156,
+   "end": 1159,
+   "start": 1156,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.WeaklyRegular": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 324,
+   "end": 325,
+   "start": 320,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_of_isFiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1072,
+   "end": 1076,
+   "start": 1070,
+   "kind": "instance"
+  },
+  "MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_secondCountable_of_locallyFinite": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 1081,
+   "end": 1088,
+   "start": 1079,
+   "kind": "instance"
   },
   "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
@@ -55786,6 +56194,46 @@
    "line": 199,
    "end": 207,
    "start": 198,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_ball_of_pos": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 449,
+   "end": 451,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_image_linearMap": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 297,
+   "end": 305,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_parallelepiped": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 571,
+   "end": 578,
+   "start": 571,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_sphere_of_ne_zero": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 523,
+   "end": 529,
+   "start": 523,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.addHaar_submodule": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 172,
+   "end": 196,
+   "start": 171,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.ae_ae_of_ae_prod": {
@@ -55876,6 +56324,14 @@
    "start": 283,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.dense_of_ae": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 108,
+   "end": 110,
+   "start": 107,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.dirac": {
    "file": "Mathlib/MeasureTheory/Measure/Dirac/Def.lean",
    "module": "Mathlib.MeasureTheory.Measure.Dirac.Def",
@@ -55910,6 +56366,14 @@
    "start": 615,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.eq_of_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 128,
+   "end": 130,
+   "start": 127,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.eq_of_cdf": {
    "file": "Mathlib/Probability/CDF.lean",
    "module": "Mathlib.Probability.CDF",
@@ -55942,12 +56406,36 @@
    "start": 163,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.everywherePosSubset_ae_eq_of_measure_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
+   "line": 127,
+   "end": 136,
+   "start": 125,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.exists_ae_subset_biUnion_countable": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
    "line": 361,
    "end": 370,
    "start": 356,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.exists_integral_isMulLeftInvariant_eq_smul_of_hasCompactSupport": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 227,
+   "end": 259,
+   "start": 220,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.exists_isOpen_everywherePosSubset_eq_sdiff": {
+   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
+   "line": 65,
+   "end": 78,
+   "start": 64,
    "kind": "lemma"
   },
   "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular": {
@@ -55957,6 +56445,14 @@
    "end": 760,
    "start": 699,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.exists_regular_eq_of_compactSpace": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 453,
+   "end": 466,
+   "start": 451,
+   "kind": "lemma"
   },
   "MeasureTheory.Measure.ext_iff_of_iUnion_eq_univ": {
    "file": "Mathlib/MeasureTheory/Measure/Restrict.lean",
@@ -55980,6 +56476,14 @@
    "line": 491,
    "end": 498,
    "start": 487,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.ext_of_integral_eq_on_compactlySupported": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 410,
+   "end": 419,
+   "start": 408,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.finiteSpanningSetsInOpen": {
@@ -56006,12 +56510,68 @@
    "start": 518,
    "kind": "def"
   },
+  "MeasureTheory.Measure.haarMeasure_self": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 542,
+   "end": 548,
+   "start": 541,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.haarMeasure_unique": {
    "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
    "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
    "line": 670,
    "end": 676,
    "start": 657,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.haarScalarFactor_pos_of_isHaarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 424,
+   "end": 426,
+   "start": 420,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.hausdorffMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 535,
+   "end": 536,
+   "start": 534,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.hausdorffMeasure_apply": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 546,
+   "end": 551,
+   "start": 545,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.hausdorffMeasure_mono": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 598,
+   "end": 600,
+   "start": 597,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.hausdorffMeasure_zero_or_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 570,
+   "end": 595,
+   "start": 569,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.hausdorffMeasure_zero_singleton": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 628,
+   "end": 649,
+   "start": 627,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.haveLebesgueDecomposition_add": {
@@ -56045,6 +56605,22 @@
    "start": 139,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.innerRegularWRT_preimage_one_hasCompactSupport_measure_ne_top_of_group": {
+   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
+   "line": 286,
+   "end": 311,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.interior_eq_empty_of_null": {
+   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.OpenPos",
+   "line": 104,
+   "end": 105,
+   "start": 103,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.inv_rnDeriv": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
    "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
@@ -56067,6 +56643,22 @@
    "line": 115,
    "end": 118,
    "start": 115,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.isEverywherePos_everywherePosSubset_of_measure_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
+   "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
+   "line": 160,
+   "end": 171,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.isHaarMeasure_eq_of_isProbabilityMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 702,
+   "end": 714,
+   "start": 698,
    "kind": "lemma"
   },
   "MeasureTheory.Measure.isHaarMeasure_haarMeasure": {
@@ -56092,6 +56684,14 @@
    "end": 917,
    "start": 901,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.isSeparable_of_hausdorffMeasure_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 603,
+   "end": 612,
+   "start": 602,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.map": {
    "file": "Mathlib/MeasureTheory/Measure/Map.lean",
@@ -56205,6 +56805,22 @@
    "start": 475,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.mkMetric": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 422,
+   "end": 423,
+   "start": 419,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.mkMetric_apply": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 464,
+   "end": 488,
+   "start": 463,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.mutuallySingular_iff_disjoint": {
    "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
    "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
@@ -56236,6 +56852,14 @@
    "end": 773,
    "start": 766,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.nullSingletonClass_hausdorff": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 615,
+   "end": 622,
+   "start": 615,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.pi": {
    "file": "Mathlib/MeasureTheory/Constructions/Pi.lean",
@@ -56637,6 +57261,22 @@
    "start": 56,
    "kind": "def"
   },
+  "MeasureTheory.Measure.support_eq_univ": {
+   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Support",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.support_mem_ae_of_regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Support",
+   "line": 177,
+   "end": 178,
+   "start": 176,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub": {
    "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
    "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub",
@@ -56861,6 +57501,22 @@
    "start": 52,
    "kind": "def"
   },
+  "MeasureTheory.OuterMeasure.IsMetric": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 138,
+   "end": 139,
+   "start": 136,
+   "kind": "def"
+  },
+  "MeasureTheory.OuterMeasure.IsMetric.borel_le_caratheodory": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 162,
+   "end": 227,
+   "start": 159,
+   "kind": "theorem"
+  },
   "MeasureTheory.OuterMeasure.caratheodory": {
    "file": "Mathlib/MeasureTheory/OuterMeasure/Caratheodory.lean",
    "module": "Mathlib.MeasureTheory.OuterMeasure.Caratheodory",
@@ -56875,6 +57531,14 @@
      "Carathéodory's theorem (measure theory)"
     ]
    ]
+  },
+  "MeasureTheory.OuterMeasure.mkMetric'_isMetric": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 309,
+   "end": 319,
+   "start": 308,
+   "kind": "theorem"
   },
   "MeasureTheory.OuterMeasure.ofFunction": {
    "file": "Mathlib/MeasureTheory/OuterMeasure/OfFunction.lean",
@@ -57875,6 +58539,14 @@
    "start": 580,
    "kind": "lemma"
   },
+  "MeasureTheory.addHaarMeasure_eq_volume": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 113,
+   "end": 114,
+   "start": 112,
+   "kind": "theorem"
+  },
   "MeasureTheory.addHaarMeasure_eq_volume_pi": {
    "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
    "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
@@ -57902,6 +58574,14 @@
     "Q1139334"
    ]
   },
+  "MeasureTheory.ae_ae_add_linearMap_mem_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Disintegration",
+   "line": 129,
+   "end": 145,
+   "start": 126,
+   "kind": "lemma"
+  },
   "MeasureTheory.ae_all_iff": {
    "file": "Mathlib/MeasureTheory/OuterMeasure/AE.lean",
    "module": "Mathlib.MeasureTheory.OuterMeasure.AE",
@@ -57909,6 +58589,14 @@
    "end": 153,
    "start": 151,
    "kind": "theorem"
+  },
+  "MeasureTheory.ae_comp_linearMap_mem_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Disintegration",
+   "line": 117,
+   "end": 124,
+   "start": 115,
+   "kind": "lemma"
   },
   "MeasureTheory.ae_eq_condExp_of_forall_setIntegral_eq": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -58085,6 +58773,14 @@
    "end": 900,
    "start": 890,
    "kind": "theorem"
+  },
+  "MeasureTheory.closedCompactCylinders": {
+   "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.ClosedCompactCylinders",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
   },
   "MeasureTheory.condExp": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -58289,12 +58985,28 @@
    "start": 458,
    "kind": "theorem"
   },
+  "MeasureTheory.continuous_integral_apply_inv_mul": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 81,
+   "end": 101,
+   "start": 75,
+   "kind": "lemma"
+  },
   "MeasureTheory.covolume": {
    "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
    "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",
    "line": 678,
    "end": 680,
    "start": 674,
+   "kind": "def"
+  },
+  "MeasureTheory.cylinder": {
+   "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Cylinders",
+   "line": 162,
+   "end": 163,
+   "start": 160,
    "kind": "def"
   },
   "MeasureTheory.dominatedFinMeasAdditive_weightedSMul": {
@@ -58425,6 +59137,14 @@
    "start": 892,
    "kind": "theorem"
   },
+  "MeasureTheory.exists_isCompact_closure_measure_compl_lt": {
+   "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+   "module": "Mathlib.MeasureTheory.Measure.RegularityCompacts",
+   "line": 96,
+   "end": 132,
+   "start": 96,
+   "kind": "theorem"
+  },
   "MeasureTheory.exists_isFiniteMeasure_absolutelyContinuous": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
@@ -58441,12 +59161,28 @@
    "start": 190,
    "kind": "lemma"
   },
+  "MeasureTheory.exists_le_lowerSemicontinuous_lintegral_ge": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.VitaliCaratheodory",
+   "line": 157,
+   "end": 188,
+   "start": 153,
+   "kind": "theorem"
+  },
   "MeasureTheory.exists_le_setAverage": {
    "file": "Mathlib/MeasureTheory/Integral/Average.lean",
    "module": "Mathlib.MeasureTheory.Integral.Average",
    "line": 589,
    "end": 592,
    "start": 588,
+   "kind": "theorem"
+  },
+  "MeasureTheory.exists_lt_lowerSemicontinuous_integral_lt": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.VitaliCaratheodory",
+   "line": 422,
+   "end": 494,
+   "start": 419,
    "kind": "theorem"
   },
   "MeasureTheory.exists_measurableEmbedding_real": {
@@ -58537,6 +59273,30 @@
    "start": 45,
    "kind": "theorem"
   },
+  "MeasureTheory.exists_upperSemicontinuous_le_integral_le": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.VitaliCaratheodory",
+   "line": 388,
+   "end": 414,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "MeasureTheory.exists_upperSemicontinuous_lt_integral_gt": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.VitaliCaratheodory",
+   "line": 499,
+   "end": 518,
+   "start": 496,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean",
+   "module": "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
+   "line": 256,
+   "end": 265,
+   "start": 254,
+   "kind": "theorem"
+  },
   "MeasureTheory.ext_of_generate_finite": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Finite",
@@ -58551,6 +59311,14 @@
    "line": 1252,
    "end": 1259,
    "start": 1252,
+   "kind": "theorem"
+  },
+  "MeasureTheory.generateFrom_measurableCylinders": {
+   "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Cylinders",
+   "line": 365,
+   "end": 380,
+   "start": 364,
    "kind": "theorem"
   },
   "MeasureTheory.hahn_decomposition": {
@@ -58592,6 +59360,46 @@
    "end": 110,
    "start": 97,
    "kind": "lemma"
+  },
+  "MeasureTheory.hausdorffMeasure_homothety_image": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 1060,
+   "end": 1068,
+   "start": 1059,
+   "kind": "theorem"
+  },
+  "MeasureTheory.hausdorffMeasure_pi_real": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 888,
+   "end": 976,
+   "start": 886,
+   "kind": "theorem"
+  },
+  "MeasureTheory.hausdorffMeasure_segment": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 1112,
+   "end": 1114,
+   "start": 1110,
+   "kind": "theorem"
+  },
+  "MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite": {
+   "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+   "module": "Mathlib.MeasureTheory.Measure.RegularityCompacts",
+   "line": 202,
+   "end": 216,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "MeasureTheory.instInnerRegularCompactLTTopOfIsCompletelyPseudoMetrizableSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/RegularityCompacts.lean",
+   "module": "Mathlib.MeasureTheory.Measure.RegularityCompacts",
+   "line": 187,
+   "end": 200,
+   "start": 183,
+   "kind": "instance"
   },
   "MeasureTheory.integrable_condExp": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -58856,6 +59664,14 @@
    "start": 112,
    "kind": "lemma"
   },
+  "MeasureTheory.isAddHaarMeasure_hausdorffMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Hausdorff.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Hausdorff",
+   "line": 978,
+   "end": 1000,
+   "start": 978,
+   "kind": "instance"
+  },
   "MeasureTheory.isClopenable_iff_measurableSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -58870,6 +59686,14 @@
    "line": 311,
    "end": 313,
    "start": 311,
+   "kind": "theorem"
+  },
+  "MeasureTheory.isCompactSystem_closedCompactCylinders": {
+   "file": "Mathlib/MeasureTheory/Constructions/ClosedCompactCylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.ClosedCompactCylinders",
+   "line": 101,
+   "end": 136,
+   "start": 100,
    "kind": "theorem"
   },
   "MeasureTheory.isFiniteMeasure_withDensity_iff": {
@@ -58896,6 +59720,22 @@
    "start": 404,
    "kind": "instance"
   },
+  "MeasureTheory.isOpenPosMeasure_of_mulLeftInvariant_of_regular": {
+   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+   "module": "Mathlib.MeasureTheory.Group.Measure",
+   "line": 616,
+   "end": 619,
+   "start": 614,
+   "kind": "instance"
+  },
+  "MeasureTheory.isProjectiveLimit_projectiveLimit": {
+   "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.KolmogorovExtension",
+   "line": 127,
+   "end": 137,
+   "start": 121,
+   "kind": "theorem"
+  },
   "MeasureTheory.isSeparable_of_sigmaFinite": {
    "file": "Mathlib/MeasureTheory/Measure/SeparableMeasure.lean",
    "module": "Mathlib.MeasureTheory.Measure.SeparableMeasure",
@@ -58903,6 +59743,14 @@
    "end": 377,
    "start": 348,
    "kind": "theorem"
+  },
+  "MeasureTheory.isSetAlgebra_measurableCylinders": {
+   "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.ProjectiveFamilyContent",
+   "line": 54,
+   "end": 57,
+   "start": 54,
+   "kind": "lemma"
   },
   "MeasureTheory.isSigmaSubadditive_of_addContent_iUnion_eq_tsum": {
    "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
@@ -59286,6 +60134,14 @@
    "start": 105,
    "kind": "theorem"
   },
+  "MeasureTheory.measurableCylinders": {
+   "file": "Mathlib/MeasureTheory/Constructions/Cylinders.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Cylinders",
+   "line": 274,
+   "end": 275,
+   "start": 271,
+   "kind": "def"
+  },
   "MeasureTheory.measurableEmbedding_embeddingReal": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
@@ -59494,6 +60350,14 @@
    "start": 582,
    "kind": "theorem"
   },
+  "MeasureTheory.measure_unitBall_eq_integral_div_gamma": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 51,
+   "end": 71,
+   "start": 51,
+   "kind": "theorem"
+  },
   "MeasureTheory.measure_univ_of_isMulLeftInvariant": {
    "file": "Mathlib/MeasureTheory/Group/Measure.lean",
    "module": "Mathlib.MeasureTheory.Group.Measure",
@@ -59517,6 +60381,54 @@
    "end": 102,
    "start": 100,
    "kind": "theorem"
+  },
+  "MeasureTheory.mulEquivHaarChar": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 42,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
+  },
+  "MeasureTheory.mulEquivHaarChar_eq_one_of_compactSpace": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 138,
+   "end": 150,
+   "start": 137,
+   "kind": "lemma"
+  },
+  "MeasureTheory.mulEquivHaarChar_smul_integral_map": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 85,
+   "end": 89,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "MeasureTheory.mulEquivHaarChar_smul_map": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 65,
+   "end": 70,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "MeasureTheory.mulEquivHaarChar_symm": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 130,
+   "end": 134,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "MeasureTheory.mulEquivHaarChar_trans": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+   "line": 119,
+   "end": 127,
+   "start": 118,
+   "kind": "lemma"
   },
   "MeasureTheory.mul_le_integral_rnDeriv_of_ac": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/IntegralRNDeriv.lean",
@@ -59557,6 +60469,38 @@
    "end": 744,
    "start": 742,
    "kind": "theorem"
+  },
+  "MeasureTheory.projectiveFamilyContent": {
+   "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.ProjectiveFamilyContent",
+   "line": 119,
+   "end": 122,
+   "start": 116,
+   "kind": "def"
+  },
+  "MeasureTheory.projectiveFamilyContent_cylinder": {
+   "file": "Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.ProjectiveFamilyContent",
+   "line": 133,
+   "end": 134,
+   "start": 133,
+   "kind": "lemma"
+  },
+  "MeasureTheory.projectiveFamilyContent_iUnion_eq_tsum_of_innerRegular": {
+   "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.KolmogorovExtension",
+   "line": 69,
+   "end": 79,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "MeasureTheory.projectiveLimit": {
+   "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.KolmogorovExtension",
+   "line": 116,
+   "end": 119,
+   "start": 113,
+   "kind": "def"
   },
   "MeasureTheory.restrict_compl_sigmaFiniteSetWRT": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
@@ -59993,6 +60937,14 @@
    "line": 662,
    "end": 664,
    "start": 662,
+   "kind": "theorem"
+  },
+  "MeasureTheory.volume_sum_rpow_lt_one": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+   "line": 153,
+   "end": 183,
+   "start": 153,
    "kind": "theorem"
   },
   "MeasureTheory.withDensity_absolutelyContinuous": {
@@ -62182,6 +63134,22 @@
    "start": 33,
    "kind": "def"
   },
+  "Module.Basis.addHaar": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+   "line": 254,
+   "end": 255,
+   "start": 252,
+   "kind": "def"
+  },
+  "Module.Basis.addHaar_eq_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+   "line": 268,
+   "end": 271,
+   "start": 266,
+   "kind": "theorem"
+  },
   "Module.Basis.baseChange": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Basis.lean",
    "module": "Mathlib.LinearAlgebra.TensorProduct.Basis",
@@ -63288,6 +64256,14 @@
    "end": 93,
    "start": 83,
    "kind": "lemma"
+  },
+  "MonoidHom.measurePreserving": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 953,
+   "end": 969,
+   "start": 945,
+   "kind": "theorem"
   },
   "MonoidHom.transferCenterPow": {
    "file": "Mathlib/GroupTheory/Transfer.lean",
@@ -72043,6 +73019,14 @@
    "start": 371,
    "kind": "structure"
   },
+  "OrthonormalBasis.addHaar_eq_volume": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+   "line": 94,
+   "end": 99,
+   "start": 92,
+   "kind": "theorem"
+  },
   "OrthonormalBasis.det_to_matrix_orthonormalBasis": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -72233,6 +73217,14 @@
    "line": 947,
    "end": 950,
    "start": 946,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.volume_parallelepiped": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+   "line": 85,
+   "end": 90,
+   "start": 83,
    "kind": "theorem"
   },
   "OrzechProperty.bijective_of_surjective_endomorphism": {
@@ -79394,6 +80386,14 @@
    "start": 706,
    "kind": "theorem"
   },
+  "Real.dimH_of_nonempty_interior": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 474,
+   "end": 476,
+   "start": 474,
+   "kind": "theorem"
+  },
   "Real.dist_eq": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -79687,6 +80687,14 @@
    "line": 1007,
    "end": 1012,
    "start": 1003,
+   "kind": "theorem"
+  },
+  "Real.map_linearMap_volume_pi_eq_smul_volume_pi": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+   "line": 428,
+   "end": 438,
+   "start": 426,
    "kind": "theorem"
   },
   "Real.mul_rpow": {
@@ -80070,6 +81078,46 @@
    "line": 128,
    "end": 128,
    "start": 127,
+   "kind": "theorem"
+  },
+  "RealRMK.integralPositiveLinearMap_rieszMeasure": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 436,
+   "end": 437,
+   "start": 435,
+   "kind": "theorem"
+  },
+  "RealRMK.integral_rieszMeasure": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 343,
+   "end": 352,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "RealRMK.regular_rieszMeasure": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 355,
+   "end": 356,
+   "start": 354,
+   "kind": "instance"
+  },
+  "RealRMK.rieszMeasure": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 66,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "RealRMK.rieszMeasure_integralPositiveLinearMap": {
+   "file": "Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean",
+   "module": "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+   "line": 431,
+   "end": 433,
+   "start": 428,
    "kind": "theorem"
   },
   "RealTopologicalVectorSpace.contractibleSpace": {
@@ -106175,6 +107223,14 @@
    "start": 90,
    "kind": "theorem"
   },
+  "dense_compl_of_dimH_lt_finrank": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 526,
+   "end": 532,
+   "start": 526,
+   "kind": "theorem"
+  },
   "dense_discrete": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -106445,6 +107501,62 @@
    "line": 90,
    "end": 91,
    "start": 89,
+   "kind": "theorem"
+  },
+  "dimH": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 98,
+   "end": 99,
+   "start": 97,
+   "kind": "def"
+  },
+  "dimH_countable": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 213,
+   "end": 214,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "dimH_def": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 112,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "dimH_iUnion": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 189,
+   "end": 197,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "dimH_image_le_of_locally_lipschitzOn": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 359,
+   "end": 363,
+   "start": 356,
+   "kind": "theorem"
+  },
+  "dimH_mono": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 168,
+   "end": 170,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "dimH_of_hausdorffMeasure_ne_zero_ne_top": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
+   "line": 146,
+   "end": 148,
+   "start": 146,
    "kind": "theorem"
   },
   "discreteTopology_bot": {

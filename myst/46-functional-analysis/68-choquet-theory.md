@@ -57,7 +57,7 @@ Let $K$ be a compact Hausdorff space and $\mu\in M^+(K)$.
 :::
 
 :::{prf:proof}
-(1) Let $\varepsilon>0$, $g_1\in\mathcal{D}$, and $c=\sup|g_1|+\sup|u|$. By Lusin's theorem there is a compact set $C\subseteq K$ with
+(1) Let $\varepsilon>0$, $g_1\in\mathcal{D}$, and $c=\sup|g_1|+\sup|u|$. By Lusin's theorem ({prf:ref}`thm-lusin`) there is a compact set $C\subseteq K$ with
 $\mu(K\setminus C)\leq\varepsilon$ on which $u$ is continuous. As $C$ is compact and $\mathcal{D}$ is directed, there is $g\in\mathcal{D}$ with
 $g\leq g_1$ and $g<u+\varepsilon$ on $C$. So $\mu(u)\leq\mu(g)\leq\mu(u)+\varepsilon\mu(K)+\varepsilon c$. The second statement follows, since a bounded upper semicontinuous
 function is the pointwise infimum of the continuous functions above it.

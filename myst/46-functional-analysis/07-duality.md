@@ -64,8 +64,57 @@ to the space $M(K)$ of regular Borel measures on $K$ (signed measures for real
 scalars, complex measures for complex scalars) with the total variation norm
 $\|\mu\|=|\mu|(K)$, the duality being $\langle f,\mu\rangle=\int_Kf\,d\mu$. If
 $K$ is metrizable, every finite Borel measure on $K$ is regular.
-For a locally compact Hausdorff space $X$, $C_0(X)^*$ is the space of complex
-Radon measures on $X$.
+For a locally compact Hausdorff space $X$, $C_0(X)^*$ is in the same way the space of the regular
+signed or complex Borel measures on $X$. Here $\mu$ is called regular if its variation $|\mu|$ is
+regular ({prf:ref}`def-regular-measure`), and $\int f\,d\mu=\int fh\,d|\mu|$, where $h$ is a
+measurable function with $|h|=1$ and $\mu=h|\mu|$ ({prf:ref}`thm-decomposition-of-complex-measures`(3)).
+:::
+
+:::{prf:proof}
+The statement on metrizable spaces is {prf:ref}`thm-regularity-metrizable`(2). We prove the
+statement for $X$. For a compact space it is the statement on $C(K)$.
+
+*The norm.* Let $\mu=h|\mu|$ be regular, and let $\Phi_\mu(f)=\int f\,d\mu$ for $f\in C_0(X)$. Clearly
+$|\Phi_\mu(f)|\leq\|f\|_\infty\,|\mu|(X)$. Let $\varepsilon>0$. By {prf:ref}`prop-regular-measures`(2) and
+{prf:ref}`thm-density-continuous-functions`(2) the space $C_c(X)$ is dense in $L^1(|\mu|)$. So there is $g\in C_c(X)$ with
+$\int|g-\overline h|\,d|\mu|<\varepsilon$. The map $z\mapsto z/\max(1,|z|)$ of the scalars to the unit disc does not increase
+distances, and it fixes the values of $\overline h$. So we may replace $g$ by $g/\max(1,|g|)$ and assume that $|g|\leq1$. Then
+
+$$
+\big|\Phi_\mu(g)-|\mu|(X)\big|=\Big|\int(g-\overline h)h\,d|\mu|\Big|<\varepsilon .
+$$
+
+Hence $\|\Phi_\mu\|=|\mu|(X)$. If $\mu$ and $\nu$ are regular, then so are $\mu+\nu$ and $c\mu$ for every scalar $c$, because
+$|\mu+\nu|\leq|\mu|+|\nu|$, and because a finite measure $\varrho$ is regular if and only if for every Borel set $A$ and every
+$\varepsilon>0$ there are a compact set $L$ and an open set $U$ with $L\subseteq A\subseteq U$ and $\varrho(U\setminus L)<\varepsilon$. So
+$\mu\mapsto\Phi_\mu$ is an isometric linear map from the space of the regular measures to $C_0(X)^*$.
+
+*Every functional is given by a measure.* Let $\Phi\in C_0(X)^*$. For $f\in C_c(X)$ with $f\geq0$ let
+
+$$
+\Lambda(f)=\sup\{|\Phi(g)|:g\in C_c(X),\ |g|\leq f\}\leq\|\Phi\|\,\|f\|_\infty .
+$$
+
+Clearly $\Lambda(cf)=c\Lambda(f)$ for $c\geq0$. We show that $\Lambda(f_1+f_2)=\Lambda(f_1)+\Lambda(f_2)$. If $|g_1|\leq f_1$ and
+$|g_2|\leq f_2$, then we can multiply $g_1$ and $g_2$ by scalars of absolute value $1$ such that $\Phi(g_1)\geq0$ and
+$\Phi(g_2)\geq0$, and so $|\Phi(g_1)|+|\Phi(g_2)|=\Phi(g_1+g_2)\leq\Lambda(f_1+f_2)$. Conversely let $|g|\leq f_1+f_2$. For $j=1,2$ let
+$g_j=gf_j/(f_1+f_2)$ where $f_1+f_2>0$, and $g_j=0$ elsewhere. These functions are continuous, since $|g_j|\leq f_j$. We have
+$g=g_1+g_2$, and so $|\Phi(g)|\leq\Lambda(f_1)+\Lambda(f_2)$.
+
+So there is a positive linear functional on the real functions in $C_c(X)$ that is equal to $\Lambda$ at the functions $f\geq0$; its
+value at $f_1-f_2$ with $f_1,f_2\geq0$ is $\Lambda(f_1)-\Lambda(f_2)$. By {prf:ref}`thm-riesz-markov-kakutani` it is the integral with
+respect to a regular Borel measure $\lambda$, and $\lambda(X)\leq\|\Phi\|$ by {prf:ref}`prop-bounded-positive-functionals`(2). For
+every $f\in C_c(X)$ we have
+
+$$
+|\Phi(f)|\leq\Lambda(|f|)=\int|f|\,d\lambda .
+$$
+
+Since $C_c(X)$ is dense in $L^1(\lambda)$, there is a continuous linear functional on $L^1(\lambda)$ of norm at most $1$ that has the
+value $\Phi(f)$ at every $f\in C_c(X)$. By {prf:ref}`thm-lp-duals` there is a measurable function $u$ with $|u|\leq1$ and
+$\Phi(f)=\int fu\,d\lambda$ for every $f\in C_c(X)$. The measure $\mu=u\lambda$ satisfies $|\mu|=|u|\lambda\leq\lambda$ by
+{prf:ref}`prop-complex-densities`(2). So it is regular, and $\Phi(f)=\int f\,d\mu=\Phi_\mu(f)$ for $f\in C_c(X)$. Since $C_c(X)$ is
+dense in $C_0(X)$, we obtain $\Phi=\Phi_\mu$.
 :::
 
 :::{prf:definition} Adjoint operator
@@ -125,7 +174,9 @@ Riesz proved in 1909 that every continuous linear functional on $C[0,1]$ is a St
 spaces, where the Stieltjes integral becomes an integral against a countably additive set
 function {cite:p}`Radon1913`. Markoff studied positive functionals on normal spaces in 1938
 {cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941
-{cite:p}`Kakutani1941M`. It is therefore also called the Riesz–Markov–Kakutani theorem.
+{cite:p}`Kakutani1941M`. It is therefore also called the Riesz–Markov–Kakutani theorem. The proof in
+the text is the one in the book of Conway (Appendix C of {cite}`Conway1990`); Cohn writes a functional as a combination of
+positive ones instead (Section 7.3 of {cite}`Cohn2013`).
 
 Banach introduced the adjoint of an operator between arbitrary Banach spaces in 1929
 {cite:p}`Banach1929II`. In the same paper are the theorems that relate the solvability of an
