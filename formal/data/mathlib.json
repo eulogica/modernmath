@@ -1619,6 +1619,14 @@
    "start": 358,
    "kind": "theorem"
   },
+  "AlgHom.convPostcomp": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 243,
+   "end": 249,
+   "start": 241,
+   "kind": "def"
+  },
   "AlgHom.liftEquiv": {
    "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
    "module": "Mathlib.RingTheory.TensorProduct.Basic",
@@ -3844,6 +3852,142 @@
    "line": 250,
    "end": 255,
    "start": 249,
+   "kind": "def"
+  },
+  "BialgEquiv": {
+   "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Equiv",
+   "line": 35,
+   "end": 37,
+   "start": 34,
+   "kind": "structure"
+  },
+  "BialgEquiv.hopfAlgebra": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 139,
+   "end": 150,
+   "start": 137,
+   "kind": "def"
+  },
+  "BialgEquiv.ofBijective": {
+   "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Equiv",
+   "line": 333,
+   "end": 334,
+   "start": 331,
+   "kind": "def"
+  },
+  "BialgEquiv.symm": {
+   "file": "Mathlib/RingTheory/Bialgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Equiv",
+   "line": 232,
+   "end": 233,
+   "start": 230,
+   "kind": "def"
+  },
+  "BialgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Hom",
+   "line": 37,
+   "end": 75,
+   "start": 34,
+   "kind": "structure"
+  },
+  "BialgHom.ofAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Hom",
+   "line": 320,
+   "end": 327,
+   "start": 318,
+   "kind": "def"
+  },
+  "Bialgebra": {
+   "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Basic",
+   "line": 57,
+   "end": 84,
+   "start": 55,
+   "kind": "class"
+  },
+  "Bialgebra.Quotient.comulAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Quotient",
+   "line": 47,
+   "end": 51,
+   "start": 46,
+   "kind": "def"
+  },
+  "Bialgebra.Quotient.counitAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Quotient",
+   "line": 42,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "Bialgebra.Quotient.mkBialgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Quotient",
+   "line": 79,
+   "end": 79,
+   "start": 78,
+   "kind": "def"
+  },
+  "Bialgebra.TensorProduct.map": {
+   "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.TensorProduct",
+   "line": 73,
+   "end": 75,
+   "start": 72,
+   "kind": "def"
+  },
+  "Bialgebra.TensorProduct.map_tmul": {
+   "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.TensorProduct",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Bialgebra.comulAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Basic",
+   "line": 127,
+   "end": 128,
+   "start": 125,
+   "kind": "def"
+  },
+  "Bialgebra.counitAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Basic",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "def"
+  },
+  "Bialgebra.mulCoalgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.TensorProduct",
+   "line": 217,
+   "end": 223,
+   "start": 215,
+   "kind": "def"
+  },
+  "Bialgebra.ofAlgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Basic",
+   "line": 180,
+   "end": 196,
+   "start": 176,
+   "kind": "abbrev"
+  },
+  "Bialgebra.unitBialgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.Hom",
+   "line": 346,
+   "end": 347,
+   "start": 345,
    "kind": "def"
   },
   "BinaryTree": {
@@ -13022,6 +13166,150 @@
    "start": 103,
    "kind": "theorem"
   },
+  "CoalgEquiv": {
+   "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Equiv",
+   "line": 34,
+   "end": 36,
+   "start": 33,
+   "kind": "structure"
+  },
+  "CoalgEquiv.ofBijective": {
+   "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Equiv",
+   "line": 290,
+   "end": 293,
+   "start": 288,
+   "kind": "def"
+  },
+  "CoalgEquiv.symm": {
+   "file": "Mathlib/RingTheory/Coalgebra/Equiv.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Equiv",
+   "line": 167,
+   "end": 176,
+   "start": 165,
+   "kind": "def"
+  },
+  "CoalgHom": {
+   "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Hom",
+   "line": 36,
+   "end": 40,
+   "start": 33,
+   "kind": "structure"
+  },
+  "CoalgHom.convPrecomp": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 267,
+   "end": 273,
+   "start": 265,
+   "kind": "def"
+  },
+  "Coalgebra": {
+   "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Basic",
+   "line": 79,
+   "end": 86,
+   "start": 77,
+   "kind": "class"
+  },
+  "Coalgebra.IsCocomm": {
+   "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Basic",
+   "line": 186,
+   "end": 187,
+   "start": 184,
+   "kind": "class"
+  },
+  "Coalgebra.Quotient.comul_mk": {
+   "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Quotient",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "Coalgebra.Quotient.counit_mk": {
+   "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Quotient",
+   "line": 69,
+   "end": 69,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "Coalgebra.Quotient.mkQCoalgHom": {
+   "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Quotient",
+   "line": 76,
+   "end": 76,
+   "start": 75,
+   "kind": "def"
+  },
+  "Coalgebra.Repr": {
+   "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Basic",
+   "line": 50,
+   "end": 59,
+   "start": 46,
+   "kind": "structure"
+  },
+  "Coalgebra.Repr.convMul_apply": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 63,
+   "end": 65,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "Coalgebra.TensorProduct.map": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 183,
+   "end": 193,
+   "start": 182,
+   "kind": "def"
+  },
+  "Coalgebra.TensorProduct.map_tmul": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 196,
+   "end": 198,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Coalgebra.comulCoalgHom": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 322,
+   "end": 330,
+   "start": 321,
+   "kind": "def"
+  },
+  "Coalgebra.counitCoalgHom": {
+   "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Hom",
+   "line": 284,
+   "end": 290,
+   "start": 283,
+   "kind": "def"
+  },
+  "Coalgebra.ext_to_ring": {
+   "file": "Mathlib/RingTheory/Coalgebra/Hom.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Hom",
+   "line": 309,
+   "end": 309,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "CoalgebraStruct": {
+   "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Basic",
+   "line": 36,
+   "end": 41,
+   "start": 33,
+   "kind": "class"
+  },
   "Collinear": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
@@ -13219,6 +13507,22 @@
    "end": 161,
    "start": 143,
    "kind": "def"
+  },
+  "CommSemiring.toCoalgebra": {
+   "file": "Mathlib/RingTheory/Coalgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Basic",
+   "line": 207,
+   "end": 212,
+   "start": 206,
+   "kind": "instance"
+  },
+  "CommSemiring.toHopfAlgebra": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 161,
+   "end": 164,
+   "start": 160,
+   "kind": "instance"
   },
   "Commute.cfc": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
@@ -35206,6 +35510,38 @@
    "start": 142,
    "kind": "def"
   },
+  "GroupLike": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "structure"
+  },
+  "GroupLike.toUnits": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.GroupLike",
+   "line": 40,
+   "end": 48,
+   "start": 38,
+   "kind": "def"
+  },
+  "GroupLike.val_injective": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 84,
+   "end": 84,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "GroupLike.val_inv": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.GroupLike",
+   "line": 65,
+   "end": 65,
+   "start": 65,
+   "kind": "lemma"
+  },
   "GroupTopology": {
    "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
    "module": "Mathlib.Topology.Algebra.Group.GroupTopology",
@@ -37127,6 +37463,166 @@
    "start": 573,
    "kind": "theorem"
   },
+  "HopfAlgebra": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 64,
+   "end": 71,
+   "start": 62,
+   "kind": "class"
+  },
+  "HopfAlgebra.IsDiagonalizable": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 48,
+   "end": 54,
+   "start": 42,
+   "kind": "class"
+  },
+  "HopfAlgebra.IsDiagonalizable.monoidAlgebra": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 82,
+   "end": 83,
+   "start": 81,
+   "kind": "instance"
+  },
+  "HopfAlgebra.IsDiagonalizable.of_bialgEquiv": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 68,
+   "end": 75,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.IsDiagonalizable.of_span_isGroupLikeElem_eq_top": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 126,
+   "end": 129,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.Quotient.antipode_mk": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Quotient",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.antipode_mul_antidistrib": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 63,
+   "end": 64,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.antipode_one": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 93,
+   "end": 95,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "HopfAlgebra.counit_antipode": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 119,
+   "end": 124,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.eq_antipode_of_convMul_id_eq_one": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 112,
+   "end": 114,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "HopfAlgebra.eq_antipode_of_id_convMul_eq_one": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 118,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "HopfAlgebra.isDiagonalizable_iff_span_isGroupLikeElem_eq_top": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 136,
+   "end": 139,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.liftGroupLikeBialgHom_bijective_of_span_isGroupLikeElem_eq_top": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 106,
+   "end": 120,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.ofConvInverse": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 178,
+   "end": 185,
+   "start": 177,
+   "kind": "abbrev"
+  },
+  "HopfAlgebra.ofIsDiagonalizable": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 58,
+   "end": 60,
+   "start": 56,
+   "kind": "def"
+  },
+  "HopfAlgebra.ofSurjective": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 128,
+   "end": 134,
+   "start": 126,
+   "kind": "abbrev"
+  },
+  "HopfAlgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Diagonalizable.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Diagonalizable",
+   "line": 93,
+   "end": 98,
+   "start": 92,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.sum_antipode_mul_eq_smul": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 109,
+   "end": 112,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "HopfAlgebra.sum_mul_antipode_eq_smul": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 114,
+   "end": 117,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "HopfAlgebraStruct": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Basic.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Basic",
+   "line": 57,
+   "end": 60,
+   "start": 55,
+   "kind": "class"
+  },
   "HurwitzZeta.evenKernel_functional_equation": {
    "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
    "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
@@ -37526,6 +38022,14 @@
    "end": 43,
    "start": 40,
    "kind": "abbrev"
+  },
+  "Ideal.IsHopfIdeal": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Quotient",
+   "line": 40,
+   "end": 41,
+   "start": 37,
+   "kind": "class"
   },
   "Ideal.IsIntegral.under_lt_under": {
    "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
@@ -42976,6 +43480,70 @@
    "line": 72,
    "end": 85,
    "start": 72,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 40,
+   "end": 44,
+   "start": 37,
+   "kind": "structure"
+  },
+  "IsGroupLikeElem.antipode": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.GroupLike",
+   "line": 53,
+   "end": 55,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.antipode_mul_cancel": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.GroupLike",
+   "line": 29,
+   "end": 31,
+   "start": 29,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.map": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 55,
+   "end": 58,
+   "start": 54,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.mul": {
+   "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.GroupLike",
+   "line": 35,
+   "end": 38,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.mul_antipode_cancel": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.GroupLike",
+   "line": 33,
+   "end": 35,
+   "start": 33,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.ne_zero": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 51,
+   "end": 52,
+   "start": 51,
+   "kind": "lemma"
+  },
+  "IsGroupLikeElem.one": {
+   "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.GroupLike",
+   "line": 30,
+   "end": 32,
+   "start": 29,
    "kind": "lemma"
   },
   "IsGδ": {
@@ -51054,6 +51622,14 @@
    "start": 82,
    "kind": "theorem"
   },
+  "LinearMap.antipode_mul_id": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 96,
+   "end": 97,
+   "start": 96,
+   "kind": "lemma"
+  },
   "LinearMap.baseChange": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Tower.lean",
    "module": "Mathlib.LinearAlgebra.TensorProduct.Tower",
@@ -51132,6 +51708,54 @@
    "end": 127,
    "start": 124,
    "kind": "theorem"
+  },
+  "LinearMap.convAlgebra": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 195,
+   "end": 197,
+   "start": 194,
+   "kind": "instance"
+  },
+  "LinearMap.convMul": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "instance"
+  },
+  "LinearMap.convMul_def": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 56,
+   "end": 57,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "LinearMap.convOne_def": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 164,
+   "end": 164,
+   "start": 164,
+   "kind": "lemma"
+  },
+  "LinearMap.convRing": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 220,
+   "end": 220,
+   "start": 219,
+   "kind": "instance"
+  },
+  "LinearMap.convSemiring": {
+   "file": "Mathlib/RingTheory/Coalgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Convolution",
+   "line": 190,
+   "end": 192,
+   "start": 189,
+   "kind": "instance"
   },
   "LinearMap.det": {
    "file": "Mathlib/LinearAlgebra/Determinant.lean",
@@ -51275,6 +51899,14 @@
    "line": 90,
    "end": 119,
    "start": 90,
+   "kind": "lemma"
+  },
+  "LinearMap.id_mul_antipode": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/Convolution.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+   "line": 99,
+   "end": 100,
+   "start": 99,
    "kind": "lemma"
   },
   "LinearMap.index": {
@@ -67390,6 +68022,14 @@
     ]
    ]
   },
+  "MonoidAlgebra.antipode_single": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "lemma"
+  },
   "MonoidAlgebra.basis": {
    "file": "Mathlib/Algebra/MonoidAlgebra/Module.lean",
    "module": "Mathlib.Algebra.MonoidAlgebra.Module",
@@ -67405,6 +68045,86 @@
    "end": 85,
    "start": 68,
    "kind": "theorem"
+  },
+  "MonoidAlgebra.comul_single": {
+   "file": "Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.MonoidAlgebra",
+   "line": 59,
+   "end": 62,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "MonoidAlgebra.counit_single": {
+   "file": "Mathlib/RingTheory/Coalgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.MonoidAlgebra",
+   "line": 48,
+   "end": 50,
+   "start": 47,
+   "kind": "lemma"
+  },
+  "MonoidAlgebra.instBialgebra": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 60,
+   "end": 73,
+   "start": 59,
+   "kind": "instance"
+  },
+  "MonoidAlgebra.instHopfAlgebra": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra",
+   "line": 52,
+   "end": 60,
+   "start": 51,
+   "kind": "instance"
+  },
+  "MonoidAlgebra.isGroupLikeElem_iff_mem_range_of": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 253,
+   "end": 254,
+   "start": 253,
+   "kind": "lemma"
+  },
+  "MonoidAlgebra.isGroupLikeElem_iff_mem_range_single_one": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 237,
+   "end": 248,
+   "start": 236,
+   "kind": "lemma"
+  },
+  "MonoidAlgebra.liftGroupLikeBialgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 159,
+   "end": 162,
+   "start": 157,
+   "kind": "def"
+  },
+  "MonoidAlgebra.mapDomainBialgHomEquiv": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 324,
+   "end": 328,
+   "start": 319,
+   "kind": "def"
+  },
+  "MonoidAlgebra.mapDomainBialgHom_single": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 99,
+   "end": 100,
+   "start": 98,
+   "kind": "lemma"
+  },
+  "MonoidAlgebra.mapDomainOfBialgHom": {
+   "file": "Mathlib/RingTheory/Bialgebra/MonoidAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.MonoidAlgebra",
+   "line": 279,
+   "end": 286,
+   "start": 270,
+   "kind": "def"
   },
   "MonoidAlgebra.single_mul_single": {
    "file": "Mathlib/Algebra/MonoidAlgebra/Defs.lean",
@@ -92821,6 +93541,14 @@
    "start": 55,
    "kind": "instance"
   },
+  "Submodule.IsCoideal": {
+   "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Quotient",
+   "line": 38,
+   "end": 40,
+   "start": 35,
+   "kind": "class"
+  },
   "Submodule.IsFullLattice": {
    "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
    "module": "Mathlib.Algebra.Module.Lattice.Full",
@@ -93127,6 +93855,14 @@
    "end": 131,
    "start": 127,
    "kind": "theorem"
+  },
+  "Submodule.isCoideal_iff_comul_mem": {
+   "file": "Mathlib/RingTheory/Coalgebra/Quotient.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.Quotient",
+   "line": 44,
+   "end": 50,
+   "start": 42,
+   "kind": "lemma"
   },
   "Submodule.isCompl_orthogonal": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
@@ -94095,6 +94831,22 @@
    "start": 119,
    "kind": "theorem"
   },
+  "SymmetricAlgebra.comul_ι": {
+   "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.SymmetricAlgebra",
+   "line": 39,
+   "end": 41,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "SymmetricAlgebra.counit_ι": {
+   "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.SymmetricAlgebra",
+   "line": 44,
+   "end": 46,
+   "start": 43,
+   "kind": "theorem"
+  },
   "SymmetricAlgebra.equivMvPolynomial": {
    "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean",
    "module": "Mathlib.LinearAlgebra.SymmetricAlgebra.Basis",
@@ -94110,6 +94862,22 @@
    "end": 61,
    "start": 58,
    "kind": "lemma"
+  },
+  "SymmetricAlgebra.instBialgebra": {
+   "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.SymmetricAlgebra",
+   "line": 27,
+   "end": 36,
+   "start": 27,
+   "kind": "instance"
+  },
+  "SymmetricAlgebra.instIsCocomm": {
+   "file": "Mathlib/RingTheory/Bialgebra/SymmetricAlgebra.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.SymmetricAlgebra",
+   "line": 48,
+   "end": 56,
+   "start": 48,
+   "kind": "instance"
   },
   "SymmetricAlgebra.lift": {
    "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean",
@@ -95059,6 +95827,14 @@
    "start": 708,
    "kind": "theorem"
   },
+  "TensorProduct.antipode_def": {
+   "file": "Mathlib/RingTheory/HopfAlgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.HopfAlgebra.TensorProduct",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "theorem"
+  },
   "TensorProduct.assoc": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Associator.lean",
    "module": "Mathlib.LinearAlgebra.TensorProduct.Associator",
@@ -95107,6 +95883,14 @@
    "start": 268,
    "kind": "theorem"
   },
+  "TensorProduct.comul_tmul": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
   "TensorProduct.congr": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Map.lean",
    "module": "Mathlib.LinearAlgebra.TensorProduct.Map",
@@ -95137,6 +95921,14 @@
    "line": 216,
    "end": 217,
    "start": 216,
+   "kind": "lemma"
+  },
+  "TensorProduct.counit_tmul": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 70,
+   "end": 71,
+   "start": 69,
    "kind": "lemma"
   },
   "TensorProduct.directSumLeft": {
@@ -95250,6 +96042,22 @@
    "end": 70,
    "start": 69,
    "kind": "theorem"
+  },
+  "TensorProduct.instBialgebra": {
+   "file": "Mathlib/RingTheory/Bialgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.TensorProduct",
+   "line": 49,
+   "end": 54,
+   "start": 49,
+   "kind": "instance"
+  },
+  "TensorProduct.instCoalgebra": {
+   "file": "Mathlib/RingTheory/Coalgebra/TensorProduct.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.TensorProduct",
+   "line": 128,
+   "end": 157,
+   "start": 128,
+   "kind": "instance"
   },
   "TensorProduct.instInnerProductSpace": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -114023,6 +114831,14 @@
    "start": 243,
    "kind": "def"
   },
+  "groupLikeSubmonoid": {
+   "file": "Mathlib/RingTheory/Bialgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Bialgebra.GroupLike",
+   "line": 42,
+   "end": 45,
+   "start": 41,
+   "kind": "def"
+  },
   "group_inseparable_iff": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
@@ -116253,6 +117069,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "isGroupLikeElem_map_equiv": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 61,
+   "end": 64,
+   "start": 60,
+   "kind": "lemma"
+  },
   "isGδ_iff_eq_iInter_nat": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -118193,6 +119017,22 @@
    "end": 514,
    "start": 510,
    "kind": "theorem"
+  },
+  "linearIndepOn_isGroupLikeElem": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 106,
+   "end": 157,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "linearIndep_groupLikeVal": {
+   "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
+   "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
+   "line": 160,
+   "end": 161,
+   "start": 159,
+   "kind": "lemma"
   },
   "linearIndependent_le_span": {
    "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
