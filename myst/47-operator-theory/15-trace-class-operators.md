@@ -7,8 +7,7 @@ extends to these operators. For example, the diagonal operator on $\ell^2$ with 
 
 This page contains the following statements.
 
-* {prf:ref}`def-trace-class-operator`, {prf:ref}`prop-trace-norm`, and {prf:ref}`thm-trace-class-complete`: trace-class
-operators, the trace norm, and the completeness of the trace class.
+* {prf:ref}`def-trace-class-operator` and {prf:ref}`prop-trace-norm`: trace-class operators and the trace norm.
 * {prf:ref}`thm-trace-class-series`: trace-class operators as sums of operators of rank one.
 * {prf:ref}`thm-operator-trace`, {prf:ref}`def-operator-trace`, and {prf:ref}`prop-operator-trace`: the trace and its
 properties.
@@ -47,10 +46,11 @@ For complex Hilbert spaces this agrees with {prf:ref}`def-sigma-topologies`, whe
 1. Every operator of finite rank is of trace class, and $\|\theta_{x,y}\|_1=\|x\|\,\|y\|$ for $x\in K$ and $y\in H$. If $P$ is the orthogonal projection onto
    a closed subspace $M$ of $H$, then $\|P\|_1=\dim M$ if $M$ is finite-dimensional, and $\|P\|_1=\infty$ otherwise.
 1. If $(T_i)$ is a net in $B(H,K)$ with $T_ix\to Tx$ for every $x\in H$, where $T\in B(H,K)$, then $\|T\|_1\leq\liminf_i\|T_i\|_1$.
+1. $S_1(H,K)$ is a Banach space with the norm $\|\cdot\|_1$, and the operators of finite rank are dense in it.
 :::
 
 :::{prf:proof}
-cor:singular-values-comparison, ex:approximation-numbers-diagonal}
+cor:singular-values-comparison, ex:approximation-numbers-diagonal, thm:schmidt-decomposition}
 (1) By {prf:ref}`thm-hilbert-schmidt-singular-values`, $\|T\|_2^2=\sum_ns_n(T)^2\leq(\sum_ns_n(T))^2$. The rest is contained in {prf:ref}`prop-hilbert-schmidt-norm`(1) and
 {prf:ref}`thm-hilbert-schmidt-singular-values`.
 
@@ -64,6 +64,12 @@ $$
 \|T\|_{(k)}\leq\sum_{n=1}^k\liminf_is_n(T_i)\leq\liminf_i\sum_{n=1}^ks_n(T_i)\leq\liminf_i\|T_i\|_1.
 $$
 Take the supremum over $k$.
+
+(6) Let $(T_m)$ be a Cauchy sequence for $\|\cdot\|_1$. By (1) it is a Cauchy sequence in $B(H,K)$, so it has a limit $T$ there. Let
+$\varepsilon>0$, and let $\|T_l-T_m\|_1\leq\varepsilon$ for $l,m\geq m_0$. Then
+$\|T-T_m\|_1\leq\liminf_l\|T_l-T_m\|_1\leq\varepsilon$ for $m\geq m_0$ by (5). So $T\in S_1(H,K)$ and $\|T-T_m\|_1\to0$.
+Now let $T\in S_1(H,K)$, and let $R_m$ be the sum of the terms with $n<m$ of its Schmidt decomposition ({prf:ref}`thm-schmidt-decomposition`). By part (2) of that theorem the singular values of
+$T-R_m$ are $s_m(T),s_{m+1}(T),\dots$ So $\|T-R_m\|_1=\sum_{n\geq m}s_n(T)\to0$.
 :::
 
 :::{prf:theorem} Sums of operators of rank one
@@ -84,21 +90,6 @@ $$
 Conversely let $T$ be of trace class. Then $T$ is compact, and it has a Schmidt decomposition $T=\sum_{n\leq N}s_n(T)\theta_{f_n,e_n}$
 ({prf:ref}`thm-schmidt-decomposition`). Put $x_n=s_n(T)f_n$ and $y_n=e_n$ for $n\leq N$, and $x_n=0$ and $y_n=0$ for $n>N$. Then
 $\sum_n\|x_n\|\|y_n\|=\sum_ns_n(T)=\|T\|_1$.
-:::
-
-:::{prf:theorem} Completeness of the trace class
-:label: thm-trace-class-complete
-
-$S_1(H,K)$ is a Banach space with the norm $\|\cdot\|_1$, and the operators of finite rank are dense in it.
-:::
-
-:::{prf:proof}
-Let $(T_m)$ be a Cauchy sequence for $\|\cdot\|_1$. By {prf:ref}`prop-trace-norm`(1) it is a Cauchy sequence in $B(H,K)$, so it has a limit $T$ there. Let
-$\varepsilon>0$, and let $\|T_l-T_m\|_1\leq\varepsilon$ for $l,m\geq m_0$. {prf:ref}`prop-trace-norm`(5) gives
-$\|T-T_m\|_1\leq\liminf_l\|T_l-T_m\|_1\leq\varepsilon$ for $m\geq m_0$. So $T\in S_1(H,K)$ and $\|T-T_m\|_1\to0$.
-
-Now let $T\in S_1(H,K)$, and let $R_m$ be the sum of the terms with $n<m$ of its Schmidt decomposition. By {prf:ref}`thm-schmidt-decomposition`(2) the singular values of
-$T-R_m$ are $s_m(T),s_{m+1}(T),\dots$ So $\|T-R_m\|_1=\sum_{n\geq m}s_n(T)\to0$.
 :::
 
 :::{prf:theorem} Existence of the trace
