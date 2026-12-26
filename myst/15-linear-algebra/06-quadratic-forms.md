@@ -197,6 +197,8 @@ follow Section 7 of the book of Elman, Karpenko, and Merkurjev
 {cite:p}`ElmanKarpenkoMerkurjev2008`, where the theory is developed over fields of any
 characteristic. Quadratic forms over the real and the complex numbers are also in Section 9A of
 the book of Axler {cite:p}`Axler2024`.
+The law of inertia is also in the book of Knapp (Theorem 6.6 of {cite}`Knapp2016a`), which is
+freely available.
 
 % formalisation-note
 

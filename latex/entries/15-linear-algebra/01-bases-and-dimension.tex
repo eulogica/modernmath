@@ -47,7 +47,7 @@ for $s$. The empty set is linearly independent, and it is a basis of the zero sp
 
 \begin{lemma}[Adding a vector to an independent set]\label{lem:adding-a-vector}
 \uses{def:vector-space-basis}
-\source{\cite[Chapter~III, proof of Theorem~5.1]{Lang2002}}
+\source{\cite[proof of Proposition~2.1(a), p.~36, with the footnote on p.~34]{Knapp2016a}}
 Let $S$ be a linearly independent subset of a vector space $V$, and let $v\in V$ be a vector that is not in
 $\operatorname{span}(S)$. Then $S\cup\{v\}$ is linearly independent.
 \end{lemma}
@@ -86,7 +86,7 @@ $B\setminus\{b\}$, so $B\setminus\{b\}$ spans $V$, and $B$ is not minimal; hence
 
 \begin{theorem}[Existence of bases]\label{thm:existence-of-bases}
 \uses{def:vector-space-basis}
-\source{\cite[Chapter~III, Theorem~5.1]{Lang2002}}
+\source{\cite[Theorem~2.42, pp.~78--79]{Knapp2016a} (for the existence of a basis); \cite[Chapter~III, Theorem~5.1]{Lang2002}}
 Let $V$ be a vector space, let $L\subseteq V$ be linearly independent, and let $E\subseteq V$ be a set that spans $V$, with
 $L\subseteq E$. Then there is a basis $B$ of $V$ with $L\subseteq B\subseteq E$. In particular every vector space has a
 basis, every linearly independent set is contained in a basis, and every set that spans $V$ contains a basis.
@@ -94,7 +94,7 @@ basis, every linearly independent set is contained in a basis, and every set tha
 
 \begin{proof}
 \uses{def:vector-space-basis, lem:adding-a-vector, thm:zorn-lemma}
-\source{\cite[Chapter~III, proof of Theorem~5.1]{Lang2002}}
+\source{\cite[proof of Theorem~2.42, pp.~78--79, with the footnote on p.~34]{Knapp2016a}}
 Let $\mathcal{F}$ be the set of the linearly independent sets $S$ with $L\subseteq S\subseteq E$. It contains $L$. The union
 of a nonempty chain in $\mathcal{F}$ is in $\mathcal{F}$, because a finite subset of the union is contained in a member of the
 chain. By Zorn's lemma (Theorem~\ref{thm:zorn-lemma}) $\mathcal{F}$ has a maximal element $B$. Every $e\in E$ is in
@@ -331,6 +331,7 @@ space have the same cardinality when they are infinite. He took the finite case 
 The text follows Sections~4 and~5 of Chapter~III of the book of Lang \cite{Lang2002}, where the infinite case of
 Theorem~\ref{thm:invariance-of-dimension} is left to the reader, and Chapters~2 and~3 of the book of Axler \cite{Axler2015}, which treats
 finite-dimensional spaces.
+The existence of bases in spaces of any dimension is also in the book of Knapp \cite[Theorem~2.42]{Knapp2016a}, which is freely available.
 
 % formalisation-note
 

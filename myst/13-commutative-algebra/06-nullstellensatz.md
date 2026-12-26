@@ -220,6 +220,10 @@ The text on this page follows the books of Matsumura (Section 5 of {cite}`Matsum
 (Chapter IX, Sections 1 and 2 of {cite}`Lang2002`), and Jacobson (Section 7.12 of
 {cite}`Jacobson1989`) and, for Jacobson rings, the Stacks Project (Tag 00FZ of
 {cite}`StacksProject`).
+The Nullstellensatz is also proved in the second of the two books of Knapp on algebra (Theorem 7.1
+of {cite}`Knapp2016b`). The first contains the extension of homomorphisms into an algebraically
+closed field (Theorem 9.23 of {cite}`Knapp2016a`), which the proof uses. Both books are freely
+available.
 
 % formalisation-note
 

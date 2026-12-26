@@ -363,6 +363,9 @@ The exercises of Chapter XIV of the book of Lang {cite:p}`Lang2002` contain the 
 diagonalisable and triangularisable endomorphisms and the decomposition over algebraically closed
 fields. The characterisations are also in Chapters 5 and 8 of the book of Axler {cite:p}`Axler2024`,
 over the real and the complex numbers.
+The decomposition of an endomorphism whose minimal polynomial is a product of linear factors is
+also in the problems of the book of Knapp (Chapter V, Problems 12 to 14 of {cite}`Knapp2016a`),
+which is freely available.
 
 % formalisation-note
 

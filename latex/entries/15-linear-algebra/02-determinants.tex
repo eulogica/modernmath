@@ -36,7 +36,7 @@ $\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\ta
 and fixes the others, has sign $-1$. Every permutation is a product of transpositions (Proposition~\ref{prop:alternating-generators}(1)).
 
 \begin{definition}[Multilinear and alternating maps]\label{def:alternating-multilinear-map}
-\source{\cite[Chapter~XIII, Section~4]{Lang2002}}
+\source{\cite[Chapter~II, Section~7, pp.~66--67, and Chapter~VI, Section~6, p.~263]{Knapp2016a} (for forms on vector spaces); \cite[Chapter~XIII, Section~4]{Lang2002}}
 Let $M$ and $N$ be modules. A map $f\colon M^n\to N$ is \emph{multilinear} if it is linear in each of its $n$ variables when the other
 variables are fixed. A multilinear map $f$ is \emph{alternating} if $f(v_1,\dots,v_n)=0$ whenever $v_i=v_j$ for two indices $i\neq j$. If
 $N=R$, then $f$ is called a multilinear \emph{form}, or an alternating form, on $M$.
@@ -47,7 +47,7 @@ between normed spaces are treated on Page~\ref{sec:bounded-alternating-maps}.
 
 \begin{proposition}[Operations on the arguments of an alternating map]\label{prop:alternating-maps}
 \uses{def:alternating-multilinear-map, def:alternating-group}
-\source{\cite[Chapter~XIII, Proposition~4.1 and Corollary~4.2]{Lang2002}}
+\source{\cite[Chapter~II, Section~7, p.~67]{Knapp2016a} (item (2), for vector spaces); \cite[Chapter~XIII, Proposition~4.1 and Corollary~4.2]{Lang2002}}
 Let $f\colon M^n\to N$ be an alternating map and let $v_1,\dots,v_n\in M$.
 \begin{enumerate}
 \item If $i\neq j$ and $c\in R$, then $f(v_1,\dots,v_n)$ does not change when $v_i$ is replaced by $v_i+cv_j$.
@@ -60,7 +60,7 @@ Let $f\colon M^n\to N$ be an alternating map and let $v_1,\dots,v_n\in M$.
 
 \begin{proof}
 \uses{def:alternating-multilinear-map, def:alternating-group, prop:alternating-generators}
-\source{\cite[Chapter~I, Proposition~5.3]{Lang2002}}
+\source{\cite[Corollary~1.22, p.~16]{Knapp2016a}}
 (1) By linearity in the $i$-th variable the difference of the two values is $c$ times a value of $f$ at a family in which $v_j$ occurs
 twice.
 
@@ -83,7 +83,7 @@ $(x,y)\mapsto xy$ is not alternating, though $xy=-yx$.
 
 \begin{definition}[Determinant]\label{def:determinant}
 \uses{def:alternating-group}
-\source{\cite[Chapter~XIII, Proposition~4.6]{Lang2002}}
+\source{\cite[Chapter~V, Section~2, p.~215]{Knapp2016a}}
 The \emph{determinant} of a matrix $A=(a_{ij})\in M_n(R)$ is the element
 \[
 \det A=\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)\,a_{\sigma(1)1}a_{\sigma(2)2}\cdots a_{\sigma(n)n}
@@ -100,7 +100,7 @@ a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{11}a_{23}a_{32}-a_{1
 
 \begin{proposition}[Determinant of the transpose]\label{prop:determinant-transpose}
 \uses{def:determinant}
-\source{\cite[Chapter~XIII, Proposition~4.8]{Lang2002}}
+\source{\cite[Proposition~5.1(c), p.~216]{Knapp2016a}}
 For $A\in M_n(R)$ let $A^{\mathsf T}$ be the transposed matrix, whose entry in row $i$ and column $j$ is $a_{ji}$. Then
 $\det A^{\mathsf T}=\det A$.
 \end{proposition}
@@ -114,7 +114,7 @@ $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\
 
 \begin{theorem}[Alternating maps and the determinant]\label{thm:determinant-alternating-form}
 \uses{def:determinant, def:alternating-multilinear-map}
-\source{\cite[Chapter~XIII, Propositions~4.6 and~4.10, Theorem~4.11, and Corollary~4.12]{Lang2002}}
+\source{\cite[Proposition~5.1(b)--(f), p.~216]{Knapp2016a} (item (1)); \cite[Theorem~2.34, pp.~67--68]{Knapp2016a} (items (2) and~(3), over a field); \cite[Chapter~XIII, Propositions~4.6 and~4.10, Theorem~4.11, and Corollary~4.12]{Lang2002}}
 \begin{enumerate}
 \item The determinant is an alternating form of the $n$ columns of a matrix in $M_n(R)$, and also of its $n$ rows, and $\det 1_n=1$.
 \item Let $f\colon M^n\to N$ be an alternating map, let $u_1,\dots,u_n\in M$, let $A=(a_{ij})\in M_n(R)$, and let
@@ -151,7 +151,7 @@ linear functions of $v$, so $(v_1,\dots,v_n)\mapsto\det_b(v_1,\dots,v_n)\,y$ is 
 
 \begin{theorem}[Determinant of a product]\label{thm:determinant-product}
 \uses{def:determinant}
-\source{\cite[Chapter~XIII, Proposition~4.15]{Lang2002}}
+\source{\cite[Proposition~5.1(a), p.~216]{Knapp2016a}}
 For $A,B\in M_n(R)$ we have $\det(AB)=\det(A)\det(B)$. In particular $\det(AB)=\det(BA)$, and if $P\in M_n(R)$ is invertible, then
 $\det(PAP^{-1})=\det A$.
 \end{theorem}
@@ -165,7 +165,7 @@ $R$ is commutative, so $\det(AB)=\det(BA)$, and $\det(PAP^{-1})=\det(P^{-1}PA)=\
 
 \begin{proposition}[Rules for the computation of determinants]\label{prop:determinant-rules}
 \uses{def:determinant}
-\source{\cite[Chapter~XIII, Corollary~4.7]{Lang2002}; \cite[Chapter~XIV, Exercise~2]{Lang2002}}
+\source{\cite[Proposition~5.1(c)--(g), p.~216]{Knapp2016a} (items (1), (3), and~(4)); \cite[Chapter~XIII, Corollary~4.7]{Lang2002}}
 Let $A\in M_n(R)$.
 \begin{enumerate}
 \item The determinant does not change when a multiple of a column is added to another column. It is multiplied by $c\in R$ when one column is
@@ -197,7 +197,7 @@ $\det(B)\det(A)$. The second equation follows by transposition (Proposition~\ref
 
 \begin{definition}[Minors, cofactors, and the adjugate]\label{def:adjugate}
 \uses{def:determinant}
-\source{\cite[Chapter~XIII, Section~4, pp.~515 and~518]{Lang2002}}
+\source{\cite[Proposition~5.4, p.~217]{Knapp2016a} (for the adjugate); \cite[Chapter~XIII, Section~4, pp.~515 and~518]{Lang2002}}
 Let $A\in M_n(R)$. For sets $I$ and $J$ of $k$ elements of $\{1,\dots,n\}$ the determinant of the matrix of the entries $a_{ij}$ with $i\in I$
 and $j\in J$, in their order, is a \emph{$k$-minor} of $A$, and a \emph{principal} $k$-minor if $I=J$. For $n\geq1$ let
 $A_{ij}\in M_{n-1}(R)$ be the matrix that is left when row $i$ and column $j$ of $A$ are deleted. The element $(-1)^{i+j}\det A_{ij}$ is the
@@ -213,7 +213,7 @@ and $\operatorname{adj}(A)=(1)$ for every matrix $A\in M_1(R)$.
 
 \begin{theorem}[Laplace expansion]\label{thm:laplace-expansion}
 \uses{def:determinant, def:adjugate}
-\source{\cite[Chapter~XIII, Proposition~4.10]{Lang2002}}
+\source{\cite[Proposition~5.2, p.~217]{Knapp2016a}}
 Let $n\geq1$ and $A\in M_n(R)$. For every row $i$ and every column $j$
 \[
 \det A=\sum_{k=1}^n(-1)^{i+k}a_{ik}\det A_{ik}=\sum_{k=1}^n(-1)^{k+j}a_{kj}\det A_{kj}.
@@ -234,7 +234,7 @@ whose determinant is $\det A_{kj}$. By Proposition~\ref{prop:determinant-rules} 
 
 \begin{theorem}[Product of a matrix and its adjugate]\label{thm:adjugate-inverse}
 \uses{def:adjugate, def:determinant}
-\source{\cite[Chapter~XIII, Proposition~4.16]{Lang2002}}
+\source{\cite[Proposition~5.4, p.~217]{Knapp2016a}}
 For every $A\in M_n(R)$
 \[
 A\operatorname{adj}(A)=\operatorname{adj}(A)A=\det(A)\,1_n.
@@ -251,7 +251,7 @@ columns gives the entries of $\operatorname{adj}(A)A$.
 
 \begin{corollary}[Invertible and singular matrices]\label{cor:invertible-matrices}
 \uses{def:determinant, def:adjugate}
-\source{\cite[Chapter~XIII, Proposition~4.16 and Corollaries~4.5 and~4.14]{Lang2002}}
+\source{\cite[Proposition~5.4 and Corollary~5.5, pp.~217--218]{Knapp2016a} (item (1)); \cite[Chapter~XIII, Proposition~4.16 and Corollaries~4.5 and~4.14]{Lang2002}}
 Let $A\in M_n(R)$.
 \begin{enumerate}
 \item The following are equivalent: $A$ is invertible; there is $B\in M_n(R)$ with $AB=1_n$; there is $B\in M_n(R)$ with $BA=1_n$; the map
@@ -275,7 +275,7 @@ $x\neq0$ and $Ax=0$.
 
 \begin{theorem}[Cramer's rule]\label{thm:cramers-rule}
 \uses{def:determinant, def:adjugate}
-\source{\cite[Chapter~XIII, Theorem~4.4]{Lang2002}}
+\source{\cite[Proposition~2.38, pp.~72--73]{Knapp2016a} (over a field); \cite[Proposition~5.4, p.~217]{Knapp2016a}; \cite[Chapter~XIII, Theorem~4.4]{Lang2002}}
 Let $A\in M_n(R)$ and $b\in R^n$. For $i=1,\dots,n$ let $A_i(b)$ be the matrix that arises from $A$ when the $i$-th column is replaced by $b$.
 \begin{enumerate}
 \item If $x\in R^n$ satisfies $Ax=b$, then $\det(A)x_i=\det A_i(b)$ for every $i$.
@@ -294,7 +294,7 @@ $\det(A)^{-1}y$ is a solution, and by (1) it is the only one.
 
 \begin{proposition}[Vandermonde determinant]\label{prop:vandermonde-determinant}
 \uses{def:determinant}
-\source{\cite[Chapter~XIII, Section~4, p.~516]{Lang2002}}
+\source{\cite[Corollary~5.3, p.~217]{Knapp2016a}}
 Let $x_1,\dots,x_n\in R$, and let $V\in M_n(R)$ be the matrix with entries $x_i^{j-1}$, where $x_i^0=1$. Then
 \[
 \det V=\prod_{1\leq i<j\leq n}(x_j-x_i).
@@ -313,7 +313,7 @@ $x_2,\dots,x_n$. In an integral domain a product is zero if and only if one of t
 
 \begin{proposition}[Bases of a free module of finite rank]\label{prop:bases-of-free-modules}
 \uses{thm:determinant-alternating-form}
-\source{\cite[Chapter~XIII, Corollary~4.14 and Proposition~4.18]{Lang2002}}
+\source{\cite[Theorem~8.25(a), p.~402]{Knapp2016a} (item (1), over a principal ideal domain); \cite[Chapter~XIII, Corollary~4.14 and Proposition~4.18]{Lang2002}}
 Let $M$ be a module with a basis $b=(b_1,\dots,b_n)$.
 \begin{enumerate}
 \item If $R$ is not the zero ring, then every basis of $M$ has $n$ elements.
@@ -337,7 +337,7 @@ Corollary~\ref{cor:invertible-matrices}(1) both hold if and only if $\det A$ is 
 
 \begin{definition}[Determinant of an endomorphism]\label{def:determinant-endomorphism}
 \uses{def:determinant, thm:determinant-product, prop:bases-of-free-modules}
-\source{\cite[Chapter~XIII, Section~4, p.~520]{Lang2002}}
+\source{\cite[Chapter~II, Section~7, p.~66]{Knapp2016a} (for vector spaces); \cite[Chapter~XIII, Section~4, p.~520]{Lang2002}}
 Let $M$ be a module with a finite basis $b=(b_1,\dots,b_n)$, and let $f$ be an endomorphism of $M$, that is, a linear map from $M$ to $M$.
 The matrix of $f$ with respect to $b$ is the matrix $A=(a_{ij})\in M_n(R)$ with $f(b_j)=\sum_ia_{ij}b_i$. The \emph{determinant} of $f$ is
 $\det f=\det A$. It does not depend on the basis: if $R\neq0$, another basis has $n$ elements too by
@@ -347,7 +347,7 @@ that Theorem~\ref{thm:determinant-product} applies; and for $R=0$ all determinan
 
 \begin{proposition}[Properties of the determinant of an endomorphism]\label{prop:determinant-endomorphism}
 \uses{def:determinant-endomorphism, def:alternating-multilinear-map}
-\source{\cite[Chapter~XIII, Propositions~4.18 and~4.19, and pp.~520--521]{Lang2002}; \cite[Chapter~XIV, Theorem~3.7]{Lang2002}}
+\source{\cite[Chapter~II, Section~7, p.~66]{Knapp2016a} (items (1) and~(3), for vector spaces); \cite[Chapter~XIII, Propositions~4.18 and~4.19, and pp.~520--521]{Lang2002}; \cite[Chapter~XIV, Theorem~3.7]{Lang2002}}
 Let $M$ be a module with a basis of $n$ elements, and let $f$ and $g$ be endomorphisms of $M$.
 \begin{enumerate}
 \item We have $\det(\mathrm{id}_M)=1$, $\det(fg)=\det(f)\det(g)$, and $\det(cf)=c^n\det(f)$ for $c\in R$. If $h\colon M\to M'$ is an isomorphism, then
@@ -409,6 +409,8 @@ The text follows Section~4 of Chapter~XIII of the book of Lang \cite{Lang2002}. 
 the columns with value $1$ at the unit matrix, its existence is proved by induction with the expansion along a row, and the Leibniz formula
 is derived; here the formula is the definition. The determinant of a block triangular matrix and the sign of a permutation are treated in
 the same book \cite[Chapter~XIV, Exercise~2, and Chapter~I, Proposition~5.3]{Lang2002}.
+Determinants over commutative rings are also treated in the book of Knapp \cite[Chapter~V, Section~2]{Knapp2016a}, which is freely
+available.
 
 % formalisation-note
 

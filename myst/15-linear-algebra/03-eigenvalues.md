@@ -294,6 +294,8 @@ Cayley–Hamilton theorem is proved over commutative rings by means of the adjug
 $AB$ and $BA$ is Exercise 3 of the same chapter. Axler {cite:p}`Axler2024` proves the existence of
 eigenvalues without determinants, which come only in his last chapter; his results are for vector
 spaces over the real and the complex numbers.
+The characteristic polynomial and the Cayley–Hamilton theorem over a field are also in the book of
+Knapp (Chapter V of {cite}`Knapp2016a`), which is freely available.
 
 % formalisation-note
 
