@@ -30,7 +30,8 @@ for the tangent spaces and the derivatives of smooth maps. Each page says where 
 The pages use [the derivative of maps between normed spaces](#sec-frechet-derivative) and [the
 inverse function theorem](#sec-inverse-implicit-functions). [Vector bundles](#sec-vector-bundles)
 are treated in the area of algebraic topology, [Riemannian metrics on open subsets of
-$\mathbb{R}^n$](#sec-riemannian-metrics-open-sets) in the area of differential geometry, and [the
+$\mathbb{R}^n$](#sec-riemannian-metrics-open-sets) and [on smooth
+manifolds](#sec-riemannian-manifolds) in the area of differential geometry, and [the
 orientations of topological manifolds](#sec-orientations-and-fundamental-classes) in the area of
 manifolds and cell complexes.
 

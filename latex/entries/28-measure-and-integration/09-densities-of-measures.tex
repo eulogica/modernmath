@@ -13,8 +13,9 @@ It also contains the definition of the measure $f\mu$ (Definition~\ref{def:measu
 (Proposition~\ref{prop:rules-for-densities}); criteria for the measure $f\mu$ to be finite, $\sigma$-finite, or s-finite
 (Proposition~\ref{prop:finiteness-of-measures-with-density}); the fact that a measure is $\sigma$-finite if and only if it has a strictly
 positive integrable function (Proposition~\ref{prop:strictly-positive-integrable-function}); the structure of the measures that are
-absolutely continuous with respect to an s-finite measure (Proposition~\ref{prop:absolutely-continuous-to-s-finite}); and two examples
-that show what fails without finiteness (Example~\ref{ex:densities-without-finiteness}).
+absolutely continuous with respect to an s-finite measure (Proposition~\ref{prop:absolutely-continuous-to-s-finite}) and the
+$\sigma$-finite part of an s-finite measure (Corollary~\ref{cor:sigma-finite-part}); and two examples that show what fails without
+finiteness (Example~\ref{ex:densities-without-finiteness}).
 
 \paragraph{Conventions.} The conventions are those of Pages~\ref{sec:lebesgue-integral} and~\ref{sec:integrable-functions}. In particular
 $0\cdot\infty=0$, and $\mathbb{K}$ is $\mathbb{R}$ or $\mathbb{C}$.
@@ -176,6 +177,21 @@ The measure $\infty\cdot\mu|_{X\setminus E}$ is the sum of a sequence of measure
 Proposition~\ref{prop:s-finite-measures} it is s-finite, and so is $\nu=\nu|_E+\nu|_{X\setminus E}$.
 \end{proof}
 
+\begin{corollary}[The $\sigma$-finite part of an s-finite measure]\label{cor:sigma-finite-part}
+\uses{def:s-finite-measure, def:restriction-of-measure}
+Let $\mu$ be an s-finite measure on a measurable space $X$. There is a measurable set $S\subseteq X$ such that $\mu|_S$ is $\sigma$-finite
+and $\mu(A)\in\{0,\infty\}$ for every measurable set $A\subseteq X\setminus S$. For every set $S$ with these two properties, $\mu$ is
+$\sigma$-finite if and only if $\mu(X\setminus S)=0$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:absolutely-continuous-to-s-finite}
+Proposition~\ref{prop:absolutely-continuous-to-s-finite} with $\nu=\mu$ gives a set $S$ such that $\mu|_S$ is $\sigma$-finite and
+$\mu|_{X\setminus S}=\infty\cdot\mu|_{X\setminus S}$. The latter measure has only the values $0$ and $\infty$. Let $S$ be any set with the
+two properties. If $\mu(X\setminus S)=0$, then $\mu=\mu|_S$ is $\sigma$-finite. If $\mu$ is $\sigma$-finite, then $X\setminus S$ is the
+union of countably many measurable sets of finite measure. Each of them has measure $0$, and so $\mu(X\setminus S)=0$.
+\end{proof}
+
 \begin{example}[Densities without finiteness]\label{ex:densities-without-finiteness}
 \uses{def:measure-with-density, def:absolute-continuity, ex:counting-point-measures, thm:lebesgue-measure}
 \source{\cite[Example~4.2.3]{Cohn2013}}
@@ -193,7 +209,7 @@ Proposition~\ref{prop:s-finite-measures} it is s-finite, and so is $\nu=\nu|_E+\
 Lebesgue considered in 1910 the function that assigns to every measurable set the integral of a given integrable function over it, and he
 called it the indefinite integral of the function; he noted that it is countably additive and absolutely continuous \cite[no.~19,
 pp.~380--381]{Lebesgue1910}. The converse, that under suitable hypotheses every absolutely continuous measure has a density, is the
-theorem of Radon and Nikodym, which is not treated here.
+theorem of Radon and Nikodym (Theorem~\ref{thm:radon-nikodym}).
 
 The text follows Billingsley \cite[Section~16]{Billingsley1995} for the integration with a density and for uniqueness, with Kallenberg
 \cite{Kallenberg2021}, Cohn \cite{Cohn2013}, and Fremlin \cite[215B]{Fremlin2003} for the other statements. The proof of

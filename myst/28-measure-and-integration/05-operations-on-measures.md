@@ -280,7 +280,7 @@ if $f^n(x)\in A$ for infinitely many $n$. This holds for $x$ if and only if it h
 The operations of this page are as old as the theory of measures on abstract sets, and most of them are used in the literature without
 comment. Absolute continuity has the longest history. Vitali introduced it for functions of a real variable, and Nikodym, who credits him,
 took the property in {prf:ref}`prop-absolute-continuity`(4) for integrals over sets as the reason to regard the measurable sets as
-a metric space (p. 133 of {cite}`Nikodym1930`). For the theorem on densities, which describes the absolutely continuous measures, Kallenberg
+a metric space (p. 133 of {cite}`Nikodym1930`). For the theorem on densities ({prf:ref}`thm-radon-nikodym`), which describes the absolutely continuous measures, Kallenberg
 names Radon, Daniell, and Nikodym as the authors of increasingly general forms (p. 854 of {cite}`Kallenberg2021`).
 
 The text follows the books of Cohn {cite:p}`Cohn2013` and Kallenberg {cite:p}`Kallenberg2021`, and for the subspace measure on a set that need

@@ -1,5 +1,5 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, and the inverse and implicit function theorems."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, functions of bounded variation, and the inverse and implicit function theorems."
 ---
 
 (sec-about-real-functions)=
@@ -10,8 +10,9 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Funct
 [the topology of the real line](#sec-topology-of-the-line), with the rational and the irrational numbers, the subgroups of the
 line, and the closed subfields of the complex numbers; [the extended real numbers](#sec-extended-real-numbers), with the
 continuity of their operations and the rules for limits superior; [derivatives and the mean value theorem](#sec-derivatives-one-variable);
-[Taylor's theorem](#sec-taylor-theorem); and [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
-inequality. In the sub-area 26Bxx Functions of several variables they treat
+[Taylor's theorem](#sec-taylor-theorem); [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
+inequality; and [functions of bounded variation and absolutely continuous functions](#sec-functions-of-bounded-variation), with
+the measures that they define. In the sub-area 26Bxx Functions of several variables they treat
 [the derivative of maps between normed spaces](#sec-frechet-derivative) and
 [the inverse and implicit function theorems](#sec-inverse-implicit-functions). Permanent tags assigned in this area begin
 with R.

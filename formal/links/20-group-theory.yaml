@@ -1541,3 +1541,15 @@ thm:finite-coxeter-groups:
       Without the hypothesis that S is finite: W is finite if and only if S is finite and the form
       is positive definite. The last claim is contained in the other declarations.
     checked: 2026-12-25
+
+# A theorem on hyperbolic manifolds of dimension three (issue 420).
+
+thm:agol-virtual-fibering:
+  - decl: [TauCeti.VirtualFiberingConjecture, TauCeti.virtualFiberingConjecture_iff, TauCeti.IsVirtuallyFibered]
+    source: tauceti
+    match: statement
+    note: >-
+      The first statement is written in Lean, and not proved: every compact
+      hyperbolic manifold of dimension three has a finite covering that is a mapping
+      torus. That the fundamental group is LERF and large is not part of it.
+    checked: 2026-12-25
