@@ -14705,6 +14705,30 @@
    "start": 66,
    "kind": "theorem"
   },
+  "ContDiffMapSupportedIn": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 97,
+   "end": 101,
+   "start": 95,
+   "kind": "structure"
+  },
+  "ContDiffMapSupportedIn.topologicalSpace": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 530,
+   "end": 531,
+   "start": 530,
+   "kind": "instance"
+  },
+  "ContDiffMapSupportedIn.withSeminorms": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 654,
+   "end": 661,
+   "start": 654,
+   "kind": "theorem"
+  },
   "ContDiffOn": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
    "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
@@ -21418,6 +21442,113 @@
      "Boolean prime ideal theorem"
     ]
    ]
+  },
+  "Distribution": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 165,
+   "end": 165,
+   "start": 161,
+   "kind": "abbrev"
+  },
+  "Distribution.delta": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 201,
+   "end": 205,
+   "start": 199,
+   "kind": "def",
+   "wikidata": [
+    "Q209675"
+   ]
+  },
+  "Distribution.delta_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 208,
+   "end": 209,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 95,
+   "end": 95,
+   "start": 90,
+   "kind": "def"
+  },
+  "Distribution.dsupport_compl_eq": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 102,
+   "end": 103,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_delta": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 317,
+   "end": 331,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_iteratedLineDerivOp_subset": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 313,
+   "end": 315,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Distribution.isClosed_dsupport": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 145,
+   "end": 146,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Distribution.lineDerivCLM": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 234,
+   "end": 236,
+   "start": 226,
+   "kind": "def"
+  },
+  "Distribution.lineDerivOp_apply_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 268,
+   "end": 270,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "Distribution.ofFun": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 302,
+   "end": 304,
+   "start": 299,
+   "kind": "def"
+  },
+  "Distribution.ofFun_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 306,
+   "end": 309,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "Distribution.ofFun_injective": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 372,
+   "end": 386,
+   "start": 372,
+   "kind": "theorem"
   },
   "DoubleCentralizer": {
    "file": "Mathlib/Analysis/CStarAlgebra/Multiplier.lean",
@@ -94559,6 +94690,78 @@
    "line": 42,
    "end": 48,
    "start": 40,
+   "kind": "theorem"
+  },
+  "TestFunction": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 67,
+   "end": 72,
+   "start": 66,
+   "kind": "structure"
+  },
+  "TestFunction.bilinLeftCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 771,
+   "end": 780,
+   "start": 769,
+   "kind": "def"
+  },
+  "TestFunction.continuous_iff_continuous_comp": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 342,
+   "end": 353,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "TestFunction.continuous_ofSupportedIn": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 318,
+   "end": 321,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "TestFunction.integralAgainstBilinCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 716,
+   "end": 727,
+   "start": 713,
+   "kind": "def"
+  },
+  "TestFunction.lineDerivCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 571,
+   "end": 578,
+   "start": 564,
+   "kind": "def"
+  },
+  "TestFunction.monoCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 478,
+   "end": 489,
+   "start": 470,
+   "kind": "def"
+  },
+  "TestFunction.topologicalSpace": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 281,
+   "end": 285,
+   "start": 273,
+   "kind": "instance"
+  },
+  "TestFunction.topologicalSpace_le_iff": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 309,
+   "end": 313,
+   "start": 306,
    "kind": "theorem"
   },
   "ThreeGPFree": {

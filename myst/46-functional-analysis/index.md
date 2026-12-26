@@ -98,7 +98,11 @@ treats [the Bochner integral](#sec-bochner-integral),
 [weak derivatives with respect to the time](#sec-weak-time-derivatives), and
 [the Aubin–Lions lemma](#sec-aubin-lions).
 *46Fxx Distributions, generalized functions, distribution spaces* treats
-[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
+[the spaces of test functions](#sec-test-functions), [distributions](#sec-distributions) and
+[their supports](#sec-supports-of-distributions),
+[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions),
+[the regularisation of distributions, their tensor products, and the Schwartz kernel theorem](#sec-schwartz-kernel-theorem),
+and [the structure of tempered distributions](#sec-structure-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
