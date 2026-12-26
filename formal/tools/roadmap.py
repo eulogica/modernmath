@@ -105,7 +105,7 @@ TOPIC = {
     "11Lxx": "math.NT", "11Mxx": "math.NT", "11Nxx": "math.NT", "11Rxx": "math.NT",
     "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
     "13Axx": "math.AC", "13Bxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC",
-    "14Axx": "math.AG",
+    "14Axx": "math.AG", "14Hxx": "math.AG",
     "15Axx": "math.RA",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
     "16Pxx": "math.RA", "16Sxx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
