@@ -167,7 +167,7 @@ The formalisation links on this page point to Mathlib, to the files `Defs.lean` 
 Massot, Johannes Hölzl, and Yaël Dillies) and `Quotient.lean` (by Patrick Massot and
 Riccardo Brasca) of the directory `Mathlib/Analysis/Normed/Group`;
 `Mathlib/Analysis/Normed/Module/Basic.lean` (by Patrick Massot and Johannes Hölzl);
-`Basic.lean` (by Jan-David Salchow, Sébastien Gouëzel, and Jean Lo),
+`Basic.lean` and `NNNorm.lean` (by Jan-David Salchow, Sébastien Gouëzel, and Jean Lo),
 `BoundedLinearMaps.lean` (by Patrick Massot and Johannes Hölzl), and `LinearIsometry.lean`
 (by Yury Kudryashov, Frédéric Dupuis, and Heather Macbeth) of the directory
 `Mathlib/Analysis/Normed/Operator`; `Mathlib/Topology/Algebra/Group/Neighborhood.lean` (by

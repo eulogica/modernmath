@@ -184,6 +184,7 @@ and, for {prf:ref}`thm-james-bases` and the James space, also Megginson's book
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Topology/Algebra/InfiniteSum/Defs.lean` (by Johannes Hölzl),
 `Mathlib/Analysis/Normed/Group/InfiniteSum.lean` (by Sébastien Gouëzel, Heather Macbeth,
 Johannes Hölzl, and Yury Kudryashov), and `Mathlib/Analysis/Normed/Module/Bases.lean` (by
 Michał Świętek). The other links point to Tau Ceti, to the files

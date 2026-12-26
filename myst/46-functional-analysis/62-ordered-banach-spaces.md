@@ -805,5 +805,6 @@ not refereed {cite:p}`LupiniPreduals2026`.
 
 The formalisation links on this page point to Mathlib, to the files `Basic.lean` (by Apurva
 Nakade and Yaël Dillies) and `Dual.lean` (by Yaël Dillies and Andrew Yang) of the directory
-`Mathlib/Analysis/Convex/Cone`. Normal cones and decompositions into positive elements were
-not found in either library.
+`Mathlib/Analysis/Convex/Cone`, and `Basic.lean` (by Yury Kudryashov and Frédéric Dupuis)
+and `Dual.lean` (by Yaël Dillies) of the directory `Mathlib/Geometry/Convex/Cone`. Normal
+cones and decompositions into positive elements were not found in either library.

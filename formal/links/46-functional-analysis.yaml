@@ -371,7 +371,7 @@ def:normed-space:
 prop:bounded-operators:
   - decl: [SemilinearMapClass.bound_of_continuous,
       IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap,
-      ContinuousLinearMap.lipschitz, continuous_of_continuousAt_one]
+      ContinuousLinearMap.lipschitzWith, continuous_of_continuousAt_one]
     match: same
     note: >-
       For linear maps between normed spaces over a nontrivially normed field:
@@ -434,6 +434,7 @@ def:equivalent-norms:
       The linear bijections that are continuous in both directions, and the
       linear maps that preserve the norm. Equivalent norms have no name; they
       are two norms for which the identity map is a ContinuousLinearEquiv.
+      Embeddings of one space into another are not covered.
     checked: 2026-12-26
 
 prop:quotient-space:
@@ -458,14 +459,14 @@ prop:quotient-space:
 
 cor:inverse-mapping:
   - decl: [LinearEquiv.continuous_symm, ContinuousLinearEquiv.ofBijective,
-      ContinuousLinearEquiv.quotKerEquivRange]
+      ContinuousLinearEquiv.quotKerEquivRange, ContinuousLinearMap.isOpenMap]
     match: same
     note: >-
       For Banach spaces over any nontrivially normed field. The first two are
       part (1), the continuity of the inverse of a continuous linear bijection.
       The third is the isomorphism of X/ker T onto the range of T for a strict
-      linear map; a surjective T is open, hence strict, which gives (2). Part
-      (3) is the first declaration for the identity map.
+      linear map; a surjective T is open by the fourth, hence strict, which
+      gives (2). Part (3) is the first declaration for the identity map.
     checked: 2026-12-26
 
 def:complemented-subspace:
@@ -572,15 +573,19 @@ thm:sequence-space-duals:
     checked: 2026-12-26
 
 thm:lp-duals:
-  - decl: [MeasureTheory.Lp.strongDualEquiv, MeasureTheory.Lp.dualEquiv]
+  - decl: [MeasureTheory.Lp.strongDualEquiv,
+      MeasureTheory.Lp.strongDualEquiv_apply, MeasureTheory.Lp.dualEquiv,
+      MeasureTheory.Lp.dualEquiv_apply]
     source: tauceti
     match: same
     note: >-
-      The roles of p and q are exchanged. strongDualEquiv, for functions with
-      values in the scalars, is the case 1 < q < ∞ over an arbitrary measure
-      space, and dualEquiv is the case 1 ≤ q < ∞ over a σ-finite one. Both are
-      linear isometries of L^p onto the dual of L^q, given by the integral of
-      the product.
+      The roles of p and q are exchanged. strongDualEquiv is stated for
+      functions with values in a uniformly convex Banach space; for the field of
+      scalars it is the case 1 < q < ∞ over an arbitrary measure space.
+      dualEquiv is the case 1 ≤ q < ∞, for scalar functions over a σ-finite
+      measure space. Both are linear isometries of L^p onto the dual of L^q, and
+      the other two declarations say that they are given by the integral of the
+      product.
     checked: 2026-12-26
 
 thm:riesz-representation:
@@ -1180,6 +1185,21 @@ thm:milman-pettis:
       the bidual is onto.
     checked: 2026-12-26
 
+def:uniformly-smooth:
+  - decl: [TauCeti.modulusOfSmoothness,
+      TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div,
+      TauCeti.isTwoUniformlySmooth_strongDual_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The modulus of smoothness ρ of a real normed space. The condition of the
+      definition is equivalent to ρ(t)/t → 0 for t → 0⁺, which has no name
+      there. The second declaration proves this limit for the spaces that
+      satisfy a smoothness inequality of power type 2 with some constant, and
+      the third one is the duality of that inequality with uniform convexity of
+      power type 2.
+    checked: 2026-12-26
+
 def:finitely-representable:
   - decl: [TauCeti.FinitelyRepresentable,
       TauCeti.finitelyRepresentable_iff_banachMazurDist_lt]
@@ -1296,13 +1316,18 @@ thm:stegall:
     checked: 2026-12-26
 
 def:ordered-banach-space:
-  - decl: [ProperCone, ProperCone.dual]
+  - decl: [ProperCone, ConvexCone.Salient, ConvexCone.toPartialOrder,
+      ConvexCone.to_isOrderedAddMonoid, PointedCone.dual,
+      PointedCone.isClosed_dual]
     match: definition
     note: >-
-      ProperCone ℝ E is the type of the closed convex cones of E that contain 0,
-      and dual is the dual cone for a pairing, with the cases of C* and C** for
-      the pairings of X with its dual and of the dual with the bidual. The
-      condition C ∩ (−C) = {0} is not part of the definition there.
+      ProperCone ℝ E is the type of the closed convex cones of E that contain 0.
+      The condition C ∩ (−C) = {0} is not part of it; it is ConvexCone.Salient.
+      The third declaration is the order in which x ≤ y means y − x ∈ C, for a
+      cone that contains 0 and is salient, and by the fourth it is preserved by
+      translations. PointedCone.dual is the dual cone for any bilinear pairing:
+      the pairing of X with its dual gives C*, and that of the dual with the
+      bidual gives C**; by the last declaration they are closed.
     checked: 2026-12-26
 
 lem:order-distance-norm:
@@ -1323,7 +1348,9 @@ def:vector-lattice:
       with a lattice order for which addition is monotone (IsOrderedAddMonoid)
       and so is multiplication by a scalar a ≥ 0 (PosSMulMono). The positive
       part, the negative part, and the modulus are a⁺, a⁻, and |a| in every
-      lattice ordered group.
+      lattice ordered group. Disjoint elements, order intervals, and the
+      Archimedean and Dedekind complete vector lattices are not covered by these
+      declarations.
     checked: 2026-12-26
 
 prop:vector-lattice-rules:
@@ -1385,7 +1412,9 @@ def:regular-operator:
     match: partial
     note: >-
       The positive linear maps between ordered vector spaces. Regular and order
-      bounded maps and lattice homomorphisms of vector lattices were not found.
+      bounded maps were not found. Mathlib has the homomorphisms of lattices
+      (LatticeHom), without linearity; linear lattice homomorphisms were not
+      found.
     checked: 2026-12-26
 
 lem:lattice-stone-weierstrass:
@@ -2368,15 +2397,17 @@ thm:separation:
   - decl: [RCLike.geometric_hahn_banach_open,
       RCLike.geometric_hahn_banach_closed_compact, geometric_hahn_banach_open,
       geometric_hahn_banach_closed_compact]
-    match: general
+    match: partial
     note: >-
-      Over ℝ or ℂ, for topological vector spaces, locally convex for the second
-      declaration, which normed spaces are. geometric_hahn_banach_open gives (1)
-      when A is open, with re (f a) < u ≤ re (f b); f ≠ 0 because A and B are
-      non-empty, and the case B open is the same declaration applied to B and A,
-      with −f. geometric_hahn_banach_closed_compact gives (2) with re (f a) < u
-      < v < re (f b): take α = (u + v)/2 and ε = (v − u)/2. The last two
-      declarations are the versions for real scalars.
+      Parts (1) and (2), over ℝ or ℂ, for topological vector spaces, locally
+      convex for the second declaration, which normed spaces are.
+      geometric_hahn_banach_open gives (1) when A is open, with re (f a) < u ≤
+      re (f b); f ≠ 0 because A and B are non-empty, and the case B open is the
+      same declaration applied to B and A, with −f.
+      geometric_hahn_banach_closed_compact gives (2) with re (f a) < u < v < re
+      (f b): take α = (u + v)/2 and ε = (v − u)/2. The last two declarations are
+      the versions for real scalars. That two disjoint closed convex sets need
+      not be separable by a closed hyperplane was not found.
     checked: 2026-12-26
 
 cor:density-criterion:
@@ -2485,18 +2516,24 @@ prop:weak-convergence:
   - decl: [WeakDual.instT2Space, WeakDual.isClosed_closedBall]
     match: partial
     note: >-
-      The weak* topology is Hausdorff, and the closed balls of the dual are
-      weak* closed, which gives the inequality ‖f‖ ≤ lim inf ‖fₙ‖.
+      The weak* topology is Hausdorff. That the weak topology of a space with
+      separating dual is Hausdorff is an instance without a name in
+      Mathlib/Analysis/LocallyConvex/WeakSpace.lean. The second declaration says
+      that the closed balls of the dual are weak* closed, which gives the
+      inequality ‖f‖ ≤ lim inf ‖fₙ‖.
     checked: 2026-12-26
   - decl: [Filter.Tendsto.isBounded_range_of_toWeakSpace,
-      TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm]
+      TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm,
+      ContinuousLinearMap.exists_norm_le_of_tendsto_pointwise]
     source: tauceti
     match: partial
     note: >-
       A weakly convergent sequence is bounded, also in an incomplete space, and
       the norm is lower semicontinuous for the weak topology, which gives ‖x‖ ≤
-      lim inf ‖xₙ‖. The convergence of fₙ(xₙ), and the example where it fails,
-      were not found.
+      lim inf ‖xₙ‖. The third declaration, for pointwise convergent sequences of
+      operators on a Banach space, says for functionals that a weak* convergent
+      sequence is bounded. The convergence of fₙ(xₙ), and the example where it
+      fails, were not found.
     checked: 2026-12-26
 
 prop:weak-infinite-dimension:
@@ -2722,15 +2759,16 @@ def:approximation-property:
     checked: 2026-12-26
 
 def:unconditional-convergence:
-  - decl: summable_iff_vanishing_norm
+  - decl: [Multipliable, summable_iff_vanishing_norm]
     match: definition
     note: >-
       Mathlib calls a family summable (Summable) when the net of its sums over
-      the finite sets of indices converges, for the usual summation filter. For
-      a series in a Banach space this is equivalent to unconditional
-      convergence, and the declaration is the Cauchy criterion for it. The
-      equivalences with the convergence of all rearrangements or subseries, and
-      the notion of a WUC series, were not found.
+      the finite sets of indices converges, for the usual summation filter; the
+      attribute to_additive derives Summable from Multipliable, the notion for
+      products. For a series in a Banach space this is equivalent to
+      unconditional convergence. The second declaration is the Cauchy criterion
+      for it. The equivalences with the convergence of all rearrangements or
+      subseries, and the notion of a WUC series, were not found.
     checked: 2026-12-26
 
 thm:bessaga-pelczynski-c0:
@@ -2761,13 +2799,14 @@ thm:orlicz-pettis:
     checked: 2026-12-26
 
 def:unconditional-basis:
-  - decl: UnconditionalSchauderBasis
+  - decl: [UnconditionalSchauderBasis,
+      UnconditionalSchauderBasis.nnNormProjBound]
     match: definition
     note: >-
       The expansions converge unconditionally, for a basis with an arbitrary
-      index set, over any nontrivially normed field. nnNormProjBound is the
-      supremum of the norms of the projections on finite sets of indices, which
-      is another constant than that of the definition.
+      index set, over any nontrivially normed field. The second declaration is
+      the supremum of the norms of the projections on finite sets of indices,
+      which is another constant than that of the definition.
     checked: 2026-12-26
   - decl: [GeneralSchauderBasis.forall_hasSum_iff_exists_signed_multiplier_le,
       lp.unconditionalBasis, ZeroAtInftyContinuousMap.unconditionalBasis]
@@ -2794,8 +2833,11 @@ def:shrinking-basis:
       IsShrinking asks that the biorthogonal functionals span a dense subspace
       of the dual; then they are a basis of it (dualBasis). The third
       declaration is the condition on the tail spaces: f ∘ Sₙ converges to f in
-      norm. The last three are the examples of ℓ^p, for finite p ≥ 1, ℓ¹, and
-      c₀, for the unit vector basis. The condition on block bases and the
+      norm. The last three, on the unit vector bases, say that the basis of ℓ^p
+      is boundedly complete for finite p ≥ 1, that the basis of ℓ¹ is not
+      shrinking, and that the basis of c₀ is not boundedly complete. That the
+      basis of ℓ^p is shrinking for 1 < p < ∞, and the assertions on all bases
+      of ℓ¹ and c₀, are not stated. The condition on block bases and the
       assertion on dual spaces were not found.
     checked: 2026-12-26
 
@@ -4008,8 +4050,8 @@ thm:exponential-sum:
       NormedSpace.exp_add, NormedSpace.exp_sum]
     match: same
     note: >-
-      The first declaration is (1), the next two are (2), and the last two are
-      (3). NormedSpace.exp_add and NormedSpace.exp_sum are the versions for
+      The first declaration is (1), the next two are (2), and the fourth and the
+      fifth are (3). The last two are the versions of the first two for
       commutative algebras.
     checked: 2026-12-26
 
@@ -6805,8 +6847,8 @@ prop:diagonal-operators-sums:
     match: partial
     note: >-
       The equality ‖T‖ = sup ‖T_i‖ and the relations with the projections and
-      the embeddings in (1), for the ℓ^p-sums. The statement (2) and the c₀-sums
-      are not treated.
+      the embeddings in (1), for the ℓ^p-sums. The statement (2), the statement
+      (3) on isometries, and the c₀-sums were not found.
     checked: 2026-12-26
 
 thm:universal-property-sums:
@@ -7313,8 +7355,8 @@ def:projective-tensor-product:
     note: >-
       The first is the completion of E ⊗_π F for two spaces. The second is
       defined for finite families of locally convex spaces, and by the third it
-      is for normed spaces the completion of the tensor product with the
-      projective norm.
+      is, for normed spaces, linearly homeomorphic to the completion of the
+      tensor product with the projective norm.
     checked: 2026-12-26
 
 cor:projective-tensor-product-universal:
