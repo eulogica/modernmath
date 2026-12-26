@@ -87,6 +87,7 @@ For a left order $<$ of a group $G$ the following are equivalent:
 1. $g<h$ implies $h^{-1}<g^{-1}$;
 1. $g<gh$ implies $g<hg$;
 1. $g_1<h_1$ and $g_2<h_2$ imply $g_1g_2<h_1h_2$.
+
 A left order is a bi-order if and only if it is invariant under conjugation.
 :::
 
