@@ -90415,6 +90415,14 @@
    "start": 217,
    "kind": "theorem"
   },
+  "StarAlgEquiv.eq_linearIsometryEquivConjStarAlgEquiv": {
+   "file": "Mathlib/Analysis/Normed/Operator/ContinuousAlgEquiv.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.ContinuousAlgEquiv",
+   "line": 159,
+   "end": 227,
+   "start": 154,
+   "kind": "theorem"
+  },
   "StarAlgEquiv.norm_map": {
    "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
@@ -101425,6 +101433,14 @@
    "start": 142,
    "kind": "theorem"
   },
+  "Unitization.norm_inr": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 253,
+   "end": 254,
+   "start": 253,
+   "kind": "lemma"
+  },
   "Unitization.quasispectrum_eq_spectrum_inr": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
@@ -108119,6 +108135,14 @@
    "start": 887,
    "kind": "lemma"
   },
+  "cfcₙ_integral": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
+   "line": 330,
+   "end": 342,
+   "start": 327,
+   "kind": "lemma"
+  },
   "cfcₙ_map_pi": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
@@ -114719,6 +114743,14 @@
    "end": 781,
    "start": 779,
    "kind": "theorem"
+  },
+  "isClosed_unitary": {
+   "file": "Mathlib/Topology/Algebra/Star/Unitary.lean",
+   "module": "Mathlib.Topology.Algebra.Star.Unitary",
+   "line": 30,
+   "end": 35,
+   "start": 30,
+   "kind": "lemma"
   },
   "isClosed_univ": {
    "file": "Mathlib/Topology/Basic.lean",

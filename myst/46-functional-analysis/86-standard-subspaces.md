@@ -335,7 +335,10 @@ inclusion $K_{M'}\subseteq(K_M)'$ is an equality, by the modular theory
 % formalisation-note
 
 The symplectic complement, the definition of a standard subspace, and the equality $K''=K$ are formalised
-in Mathlib, in the file `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean` (by Yoh
-Tanimoto). There a standard subspace is a structure, a closed real subspace with proofs that it is cyclic
-and separating, and the space is an inner product space that need not be complete, except for the
-statements on the double complement. Mathlib has nothing yet on the Tomita operator.
+in Mathlib, in the file `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean` (by Yoh Tanimoto).
+There a standard subspace is a structure, a closed real subspace with proofs that it is cyclic and
+separating, and the space is an inner product space that need not be complete, except for the statements
+on the double complement. Cyclic and separating vectors, and the first assertion of
+{prf:ref}`thm-standard-subspace-von-neumann`(3), are formalised in Tau Ceti by the Tau Ceti contributors,
+in `TauCeti/Analysis/VonNeumannAlgebra/Cyclic.lean`. The Tomita operator of a standard subspace was not
+found in Mathlib or in Tau Ceti.

@@ -173,3 +173,15 @@ self-adjoint functional into a positive and a negative part, which generalises t
 decomposition of a measure and was found by Grothendieck in 1957 \cite{Grothendieck1957Dual},
 \cite[3.2.7]{Pedersen2018}. The text follows Section~I.9 of Davidson's book, whose notes contain the
 credits to Gelfand, Naimark, and Segal \cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+
+% formalisation-note
+
+In Mathlib, the Hilbert space and the representation of a positive functional are constructed in
+\texttt{Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean} by Gregory Wickham, and
+Lemma~\ref{lem:positive-continuous} is in
+\texttt{Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean} by Frédéric Dupuis. The rest is
+formalised in Tau Ceti by the Tau Ceti contributors, in the folder
+\texttt{TauCeti/Analysis/CStarAlgebra}: the cyclic vector, the uniqueness, and
+Theorem~\ref{thm:gelfand-naimark} are in its folder \texttt{GNS}, and states and pure states are in
+its folder \texttt{State}. Theorem~\ref{thm:pure-irreducible} and the results that depend on it were
+not found in Mathlib or in Tau Ceti.

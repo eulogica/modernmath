@@ -210,4 +210,8 @@ used to prove that an element that almost commutes with a normal element also al
 
 In `Mathlib/Analysis/Normed/Lp/lpSpace.lean` by Heather Macbeth and Jireh Loreaux the product of a family of normed rings, normed
 algebras, or C*-algebras is the space `lp` with exponent $\infty$. The identification with the bounded continuous functions on a
-discrete space is in `Mathlib/Analysis/Normed/Lp/LpEquiv.lean` by Jireh Loreaux.
+discrete space is in `Mathlib/Analysis/Normed/Lp/LpEquiv.lean` by Jireh Loreaux. The other results are formalised in Tau Ceti by
+the Tau Ceti contributors. The direct sum as a closed ideal of the product, and the norm of the quotient, are in
+`VanishingAtInfinity.lean` and `C0Ideal.lean` in the folder `TauCeti/Analysis/Normed/Lp`, and the case of C*-algebras is in
+`BoundedProduct.lean` and `C0DirectSum.lean` in the folder `TauCeti/Analysis/CStarAlgebra`. The results on the spectrum and on
+the functional calculus in a product were not found in Mathlib or in Tau Ceti.

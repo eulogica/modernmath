@@ -124,3 +124,14 @@ The definitions and the examples follow the first section of Davidson's book
 {cite:p}`Davidson1996`; the unitisation and the equality of norm and spectral radius are also in
 Pedersen's book {cite:p}`Pedersen2018`. {prf:ref}`cor-unique-norm` is an exercise in the former
 (Exercise I.6 of {cite}`Davidson1996`).
+
+% formalisation-note
+
+In Mathlib, C*-algebras with and without unit are defined in
+`Mathlib/Analysis/CStarAlgebra/Classes.lean`. The norm of a normal element and the uniqueness of the
+norm are in the file `Spectrum.lean` of the same folder, and the C*-norm of the unitisation is in
+the file `Unitization.lean`, all by Jireh Loreaux. The C*-algebra of the complex matrices is in
+`Matrix.lean` by Hans Parshall. The norm of the unitisation is the maximum of two terms there, so
+that the unitisation of an algebra that already has a unit is a C*-algebra too. That one of the
+terms is enough if the algebra has no unit, as in {prf:ref}`prop-unitisation`, is proved in Tau Ceti
+by the Tau Ceti contributors, in `TauCeti/Analysis/CStarAlgebra/Unitization.lean`.

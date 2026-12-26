@@ -117,3 +117,12 @@ by a normal element, gives the functional calculus.
 The duality of Theorem~\ref{thm:gelfand-duality} is stated for categories as in Blackadar's book
 \cite[II.2.2.6]{Blackadar2006}. The other statements follow Section~I.3 of Davidson's book \cite{Davidson1996}; they are also in the first
 section of Pedersen's book \cite{Pedersen2018}.
+
+% formalisation-note
+
+In Mathlib, Theorem~\ref{thm:commutative-gelfand-naimark} for algebras with unit and the functors of
+Theorem~\ref{thm:gelfand-duality} are in \texttt{Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean},
+and the functional calculus is in the folder \texttt{ContinuousFunctionalCalculus} next to this
+file, both by Jireh Loreaux. Theorem~\ref{thm:commutative-gelfand-naimark} for algebras without unit
+is proved in Tau Ceti by the Tau Ceti contributors, in
+\texttt{TauCeti/Analysis/CStarAlgebra/GelfandDuality.lean}.

@@ -123,3 +123,12 @@ takes the trace, not the finite projections, as the basic notion of the theory (
 was a question of Dixmier and was settled by Sakai in 1957 {cite:p}`Sakai1957`. The text follows
 Blackadar's book, and for the approximation theorem also those of Dixmier and Sakai
 {cite:p}`Blackadar2006, Dixmier1981, Sakai1971`.
+
+% formalisation-note
+
+Normal traces are defined in Tau Ceti by the Tau Ceti contributors, in
+`TauCeti/Analysis/VonNeumannAlgebra/Trace.lean`, and tracial states are in
+`TauCeti/Analysis/CStarAlgebra/State/Tracial.lean`. The file
+`TauCeti/Analysis/VonNeumannAlgebra/Finite.lean` shows that an algebra with a faithful trace is
+finite. The centre-valued trace of a finite von Neumann algebra and the theorem of Dixmier were not
+found in Mathlib or in Tau Ceti.

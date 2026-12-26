@@ -134,3 +134,13 @@ The text follows Section I.5 of Davidson's book, which credits the theorem on qu
 and to Kaplansky (Chapter I, Notes and Remarks of {cite}`Davidson1996`). The term hereditary for
 subalgebras is used as in Brown's paper of 1977 {cite:p}`Brown1977`; the History of
 [](#sec-hereditary-subalgebras) says more about these algebras.
+
+% formalisation-note
+
+In Mathlib, the file `Mathlib/Analysis/CStarAlgebra/Hom.lean` shows that injective homomorphisms are
+isometric, and {prf:ref}`cor-spectral-permanence` is in
+`Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, both by Jireh Loreaux. The results on ideals and
+quotients are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Ideal.lean`,
+`Quotient.lean`, and `Hereditary/Ideal.lean` of the folder `TauCeti/Analysis/CStarAlgebra`. Of
+{prf:ref}`cor-second-isomorphism` only the case in which $B$ is an ideal too was found there,
+without the isomorphism of the quotients.

@@ -141,3 +141,14 @@ The text follows Chapter~4 of Pisier's book \cite{Pisier2020}, and Takesaki's an
 theorems that are theirs. The definition of stable isomorphism is also in Pedersen's book
 \cite[1.2.9]{Pedersen2018}, which records Brown's theorem for separable algebras
 \cite[1.5.15]{Pedersen2018}.
+
+% formalisation-note
+
+The minimal and the maximal tensor product are formalised in Tau Ceti by the Tau Ceti contributors,
+in the folders \texttt{MinTensor} and \texttt{MaxTensor} of the folder
+\texttt{TauCeti/Analysis/CStarAlgebra}. The folder \texttt{MinTensor} contains
+Theorem~\ref{thm:commutative-unique-norm} for the algebras $C(X)$ of compact spaces $X$ and algebras
+with unit. Nuclear algebras are in the folder \texttt{CompletelyPositiveMap/Nuclear}, and they are
+defined there by the completely positive approximation property. That this is equivalent to
+Definition~\ref{def:nuclear}, that the minimal norm is the least C*-norm, and the results on stable
+isomorphism were not found in Mathlib or in Tau Ceti.

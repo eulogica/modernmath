@@ -185,6 +185,14 @@ thm:commutative-gelfand-naimark:
       isometric. The non-unital case, onto C_0 of the maximal ideal space, is
       not part of the declaration.
     checked: 2026-11-29
+  - decl: [TauCeti.nonUnitalGelfandStarTransform, TauCeti.compactSpace_characterSpace_iff_isUnital]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the *-isomorphism a ↦ (χ ↦ χ(a)) of a commutative C*-algebra A, with or without
+      unit, onto the algebra C₀ of its space of characters. It is isometric, as every *-isomorphism of
+      C*-algebras. The second one says that the space of characters is compact exactly when A has a unit.
+    checked: 2026-12-26
 
 def:banach-algebra:
   - decl:
@@ -3207,6 +3215,35 @@ def:operator-topologies:
       Definition~\ref{def:weak-operator-topology} for the general case.
     checked: 2026-12-23
 
+prop:wot-sot-functionals:
+  - decl: [PointwiseConvergenceCLM.exists_finset_sum_eq, ContinuousLinearMapWOT.exists_finset_sum_eq, ContinuousLinearMapWOT.continuous_strongDual_apply_toPointwiseConvergenceCLM, Convex.toPointwiseConvergenceCLM_mem_closure_image_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations say that a functional that is continuous for the strong or for the weak
+      operator topology is a finite sum of functionals T ↦ g(Tx) with x in H and g in the dual of H, which are
+      the functionals T ↦ ⟨Tx, y⟩. The third one says that the functionals continuous for the strong topology
+      are continuous for the weak one. The last one is that a convex set has the same closure in both
+      topologies.
+    checked: 2026-12-26
+  - decl: ContinuousLinearMapWOT.continuous_dual_apply
+    match: partial
+    note: >-
+      The functionals T ↦ g(Tx), with x in H and g in the dual of H, are continuous for the weak operator
+      topology. This is one direction of the first assertion.
+    checked: 2026-12-26
+
+lem:monotone-convergence:
+  - decl: [ContinuousLinearMap.tendsto_toPointwiseConvergenceCLM_ciSup, ContinuousLinearMap.isLUB_of_tendsto_pointwise, VonNeumannAlgebra.Projection.tendsto_toPointwiseConvergenceCLM_iSup_of_monotone, VonNeumannAlgebra.Projection.coe_iSup]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration holds for increasing nets of bounded operators on a real or complex Hilbert space
+      that are bounded above, and the second one says that the limit is the least upper bound. The last two
+      are the assertion on projections, for the projections of any von Neumann algebra: the limit is their
+      join, which is the projection onto the closed span of the ranges.
+    checked: 2026-12-26
+
 prop:underlying-real-hilbert-space:
   - decl: ClosedSubmodule.inner_real_eq_re_inner
     match: partial
@@ -3259,6 +3296,25 @@ prop:standard-symplectic-complement:
       itself. The equivalences of (2) for cyclic and for separating subspaces, and
       (1) and (3), are not stated.
     checked: 2026-12-23
+
+def:cyclic-separating-vector:
+  - decl: [VonNeumannAlgebra.IsCyclic, VonNeumannAlgebra.IsSeparating]
+    source: tauceti
+    match: definition
+    note: >-
+      For a von Neumann algebra in the sense of Mathlib, a *-subalgebra of B(H) that is equal to its double
+      commutant. The two definitions are those of the page.
+    checked: 2026-12-26
+
+thm:standard-subspace-von-neumann:
+  - decl: VonNeumannAlgebra.isSeparating_iff_isCyclic_commutant
+    source: tauceti
+    match: partial
+    note: >-
+      The first assertion of (3): Ω is separating for M if and only if it is cyclic for the commutant of M.
+      The real subspaces K_M and the statements on them, that is, (1), (2), the rest of (3), and (4), were not
+      found.
+    checked: 2026-12-26
 
 def:bornology:
   - decl: [Bornology, Bornology.ofBounded, Bornology.IsBounded, Bornology.IsCobounded, BoundedSpace]
@@ -3444,37 +3500,50 @@ ex:cstar-algebras:
     checked: 2026-12-24
 
 prop:unitisation:
-  - decl: Unitization.instCStarAlgebra
+  - decl: [Unitization.instCStarAlgebra, Unitization.norm_eq_sup, Unitization.isometry_inr]
     match: partial
     note: >-
-      The unitisation of any C*-algebra A is a C*-algebra. The norm of (a, λ) is the maximum of |λ| and of the
-      norm of the multiplication operator, which is the norm of this statement if A has no unit. That A is a
-      maximal ideal of codimension one is not stated.
-    checked: 2026-12-24
+      The unitisation of any C*-algebra A is a C*-algebra that contains A isometrically. The norm of (a, λ) is
+      the maximum of |λ| and of the norm of the operator of left multiplication b ↦ ab + λb, which is the norm
+      of this statement if A has no unit. That A is a maximal ideal of codimension one is not stated.
+    checked: 2026-12-26
+  - decl: Unitization.norm_rightAction_eq_norm
+    source: tauceti
+    match: partial
+    note: >-
+      If A has no unit, the norm of (a, λ) is that of the operator b ↦ ba + λb of right multiplication on A
+      alone, so that the maximum with |λ| is not needed. The operator of this statement is that of left
+      multiplication, which has the same norm because the involution is isometric.
+    checked: 2026-12-26
 
 prop:normal-norm:
-  - decl: [IsSelfAdjoint.norm_pow_two_pow, IsSelfAdjoint.spectralRadius_eq_nnNorm, IsStarNormal.spectralRadius_eq_nnNorm]
-    match: partial
+  - decl: [IsSelfAdjoint.norm_pow_two_pow, IsSelfAdjoint.spectralRadius_eq_nnNorm, IsStarNormal.spectralRadius_eq_nnNorm, Unitization.norm_inr]
+    match: same
     note: >-
-      The first declaration holds in every C*-algebra. The other two are the equation ‖a‖ = r(a) for
-      self-adjoint and for normal elements of a C*-algebra with unit.
-    checked: 2026-12-24
+      The first three declarations are for algebras with unit: the equation for the powers of a self-adjoint
+      element, and the equation ‖a‖ = r(a) for self-adjoint and for normal elements. In an algebra without
+      unit the spectrum is that in the unitisation, and the equations follow there, because the unitisation
+      contains the algebra isometrically (the last declaration).
+    checked: 2026-12-26
 
 cor:unique-norm:
-  - decl: [CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq, StarAlgEquiv.norm_map]
-    match: partial
+  - decl: [CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq, Unitization.norm_inr, StarAlgEquiv.norm_map]
+    match: same
     note: >-
-      The first declaration is the formula for the norm in a C*-algebra with unit. The second one says that
-      *-isomorphisms of C*-algebras, with or without unit, preserve the norm. For the identity map this is the
-      uniqueness of the norm.
-    checked: 2026-12-24
+      The first declaration is the formula for the norm in a C*-algebra with unit. For an algebra without unit
+      it is applied in the unitisation, which contains the algebra isometrically (the second one). The third
+      one says that *-isomorphisms of C*-algebras, with or without unit, preserve the norm. For the identity
+      map this is the uniqueness of the norm.
+    checked: 2026-12-26
 
 cor:spectrum-special:
-  - decl: [IsSelfAdjoint.mem_spectrum_eq_re, spectrum.subset_circle_of_unitary]
-    match: partial
+  - decl: [IsSelfAdjoint.mem_spectrum_eq_re, isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts, spectrum.subset_circle_of_unitary]
+    match: same
     note: >-
-      Both declarations are about algebras with unit.
-    checked: 2026-12-24
+      The first and the third declaration are about algebras with unit. The second one is about all
+      C*-algebras: it says that an element is self-adjoint if and only if it is normal and its quasi-spectrum
+      is real. The quasi-spectrum is the spectrum in the unitisation.
+    checked: 2026-12-26
 
 thm:gelfand-duality:
   - decl: [gelfandStarTransform, gelfandStarTransform_naturality, WeakDual.CharacterSpace.homeoEval, WeakDual.CharacterSpace.homeoEval_naturality, WeakDual.CharacterSpace.compContinuousMap, WeakDual.CharacterSpace.compContinuousMap_comp]
@@ -3502,6 +3571,50 @@ thm:approximate-unit:
       where a is positive and ‖a‖ < 1. The last declaration says that the positive elements of norm less than
       1 are a directed set. The sequence for separable algebras is not stated.
     checked: 2026-12-24
+  - decl: TauCeti.CStarAlgebra.exists_seq_monotone_isIncreasingApproximateUnit_of_separableSpace
+    source: tauceti
+    match: partial
+    note: >-
+      In a separable C*-algebra there is an increasing sequence of positive elements of norm less than 1 that
+      is an approximate unit. With the declarations of Mathlib this gives the whole statement.
+    checked: 2026-12-26
+
+lem:ideals-selfadjoint:
+  - decl: [TwoSidedIdeal.star_mem_of_isClosed, Ideal.star_mem_of_isClosed]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is the case of an algebra with unit. In both the ideal is a closed two-sided
+      ideal, without the assumption that it is a complex subspace.
+    checked: 2026-12-26
+
+def:hereditary:
+  - decl: TauCeti.IsHereditary
+    source: tauceti
+    match: definition
+    note: >-
+      The condition 0 ≤ a ≤ b, b ∈ B ⇒ a ∈ B, for any subset B of an ordered set with a zero. A hereditary
+      C*-subalgebra is a closed *-subalgebra with this property.
+    checked: 2026-12-26
+
+thm:ideals-hereditary:
+  - decl: [TwoSidedIdeal.isHereditary_of_isClosed, TwoSidedIdeal.mem_of_star_mul_self_mem_of_isClosed]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration says that closed two-sided ideals are hereditary, so that a*a lies in J if a*a ≤ b
+      and b ∈ J. The second one says that then a lies in J.
+    checked: 2026-12-26
+
+thm:quotients-cs:
+  - decl: [TwoSidedIdeal.Quotient.nonUnitalCStarAlgebra, TwoSidedIdeal.Quotient.cstarAlgebra, TwoSidedIdeal.Quotient.mk_star, TwoSidedIdeal.Quotient.mkStarAlgHom]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the structure of a C*-algebra on the quotient by a closed two-sided
+      ideal, with the quotient norm, for algebras without and with unit. The third one is the formula for the
+      involution, and the last one is the quotient map as a *-homomorphism.
+    checked: 2026-12-26
 
 thm:homomorphisms:
   - decl: [NonUnitalStarAlgHom.norm_apply_le, NonUnitalStarAlgHom.norm_map, NonUnitalStarAlgHom.isometry]
@@ -3510,6 +3623,24 @@ thm:homomorphisms:
       The declarations say that a *-homomorphism does not increase the norm and that an injective one is
       isometric. That the image is closed, and the factorisation, are not stated.
     checked: 2026-12-24
+  - decl: [NonUnitalStarAlgHom.isClosed_setRange, NonUnitalStarAlgHom.quotientKerEquivRange, NonUnitalStarAlgHom.isometry_quotientKerHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The image is closed, the quotient A/ker π is *-isomorphic to it, and the injective homomorphism of A/ker
+      π into B is isometric. With the declarations of Mathlib this gives the whole statement, except that the
+      norm of a non-zero homomorphism is not less than 1. This follows because the quotient map takes the open
+      unit ball of A onto that of A/ker π.
+    checked: 2026-12-26
+
+cor:second-isomorphism:
+  - decl: TwoSidedIdeal.isClosed_sup
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which B is an ideal too: the sum of two closed two-sided ideals is closed. The isomorphism
+      of the quotients was not found in either library.
+    checked: 2026-12-26
 
 cor:spectral-permanence:
   - decl: [StarSubalgebra.spectrum_eq, StarSubalgebra.coe_isUnit]
@@ -3517,6 +3648,103 @@ cor:spectral-permanence:
     note: >-
       The subalgebra is a closed *-subalgebra that contains the unit.
     checked: 2026-12-24
+
+thm:hereditary-left-ideals:
+  - decl: [TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoClosedLeftIdeal, TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoProperCone, ProperCone.leftIdeal, NonUnitalStarSubalgebra.positiveCone_starSubalgebra_leftIdeal, NonUnitalStarSubalgebra.coe_closedLeftIdeal_eq_univ_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the isomorphism of ordered sets B ↦ {x : x*x ∈ B}, with the inverse L ↦ L ∩ L*,
+      from the hereditary C*-subalgebras to the closed left ideals. The second one is the isomorphism B ↦ B ∩
+      A₊ onto the closed hereditary cones in A₊, and the next two are the map C ↦ L(C) and the equation (L(C)
+      ∩ L(C)*) ∩ A₊ = C. The last one is the equation AB = {x : x*x ∈ B}.
+    checked: 2026-12-26
+
+prop:hereditary-generated:
+  - decl: [TauCeti.IsHereditary.mul_mem, TauCeti.IsHereditary.star_mul_mul_mem_of_star_mul_self_mem, NonUnitalStarSubalgebra.isHereditary_topologicalClosure_starMulMul, TauCeti.CStarAlgebra.hereditarySubalgebra_le_iff, TauCeti.CStarAlgebra.exists_isStrictlyPositive_of_separableSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), for hereditary *-subalgebras that need not be closed. For (2): the closure
+      of x*Ax is hereditary, every hereditary *-subalgebra that contains x*x contains x*Ax, and for
+      self-adjoint a the closure of aAa is the smallest hereditary C*-subalgebra that contains a. The equation
+      of the two closures is not stated. For (3), the last declaration, applied to B, gives a strictly
+      positive element h of B, so that hBh is dense in B. The formula for h is not stated.
+    checked: 2026-12-26
+
+prop:hereditary-ideals:
+  - decl: [NonUnitalStarSubalgebra.closedIdealOrderIso, NonUnitalStarSubalgebra.closedIdeal, NonUnitalStarSubalgebra.restrictIdeal, NonUnitalStarSubalgebra.inducedClosedIdeal]
+    source: tauceti
+    match: partial
+    note: >-
+      The two maps I ↦ I ∩ B and J ↦ closed linear span of AJA are inverse to each other, and are isomorphisms
+      of ordered sets. This is the whole statement except for the equation of I ∩ B with the closure of BIB,
+      which is not stated.
+    checked: 2026-12-26
+
+def:strictly-positive:
+  - decl: [TauCeti.CStarAlgebra.IsStrictlyPositive, TauCeti.CStarAlgebra.isStrictlyPositive_tfae, TauCeti.CStarAlgebra.isStrictlyPositive_iff_of_unital, TauCeti.CStarAlgebra.strictlyPositiveApproximateUnit]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition asks that hAh be dense in A. The second declaration is the equivalence with the density
+      of hA and with the condition on the positive functionals. In place of the sequence h^(1/n) it has the
+      sequence h(1/(n+1) + h)⁻¹, for h of any norm. The third one is the remark on algebras with unit. That A
+      is σ-unital is not a definition of its own there, but it is written out as the existence of a sequence
+      that is an approximate unit.
+    checked: 2026-12-26
+
+prop:sigma-unital:
+  - decl: [TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit, TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_monotone_isIncreasingApproximateUnit, TauCeti.CStarAlgebra.isStrictlyPositive_tsum_of_forall_apply_eq_zero_imp_eq_zero, TauCeti.CStarAlgebra.exists_isStrictlyPositive_of_separableSpace, TauCeti.CStarAlgebra.isStrictlyPositive_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalence, the second one with an increasing sequence. The third
+      one says that a sum of positive elements is strictly positive if no non-zero positive functional
+      vanishes on all of them, which holds for the elements 2⁻ⁿhₙ. The last two are the cases of separable
+      algebras and of algebras with unit. The assertion on C₀(X) was not found.
+    checked: 2026-12-26
+
+def:mvn-equivalence:
+  - decl: [TauCeti.IsPartialIsometry, Matrix.IsMurrayVonNeumannEquivalent, Matrix.isMurrayVonNeumannEquivalent_iff_exists_isPartialIsometry, VonNeumannAlgebra.ProjectionEquivalent, VonNeumannAlgebra.ProjectionSubequivalent]
+    source: tauceti
+    match: definition
+    note: >-
+      The second declaration defines the equivalence for projections in matrices of any two sizes over a
+      *-ring; for matrices of size one it is the equivalence of this definition. It asks for any element v
+      with v*v = p and vv* = q, which is a partial isometry because p is a projection. The last two
+      declarations define equivalence and subordination of the projections of a von Neumann algebra. For a
+      C*-algebra, subordination has no name there, but its condition is written out in
+      Proposition~\ref{prop:cuntz-subequivalence}. The remarks on unitary equivalence and on the Cuntz
+      algebras are not stated.
+    checked: 2026-12-26
+
+prop:close-projections-unitary:
+  - decl: [IsStarProjection.exists_mem_unitary_mul_mul_star_eq_of_norm_sub_lt_one, IsStarProjection.exists_star_mul_self_eq_of_norm_sub_lt_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is for algebras with unit, and gives a unitary v with ‖v - 1‖ ≤ √2 ‖p - q‖. For an
+      algebra without unit it is applied in the unitisation. The second one is the equivalence of p and q,
+      with or without unit.
+    checked: 2026-12-26
+
+def:cuntz-subequivalence:
+  - decl: [TauCeti.CuntzLE, TauCeti.cuntzLE_iff_exists_tendsto]
+    source: tauceti
+    match: definition
+    note: >-
+      CuntzLE b a says that b is in the closure of the set of the elements x*ax. The second declaration is the
+      form with a sequence. The relation ≈ is CuntzLE in both directions.
+    checked: 2026-12-26
+
+prop:cuntz-subequivalence:
+  - decl: [TauCeti.CuntzLE.refl, TauCeti.CuntzLE.trans, TauCeti.cuntzLE_iff_exists_star_mul_self_eq_and_mul_star_self_le, TauCeti.cuntzLE_star_mul_mul, TauCeti.CuntzLE.of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      All parts except x*x ≈ xx*, which is not stated.
+    checked: 2026-12-26
 
 def:von-neumann-algebra:
   - decl: [VonNeumannAlgebra, VonNeumannAlgebra.commutant]
@@ -3533,6 +3761,15 @@ thm:double-commutant:
       In Mathlib the equation M'' = M is the definition of a von Neumann algebra. The theorem on the closures
       of a C*-algebra of operators is not stated.
     checked: 2026-12-24
+  - decl: [NonUnitalStarSubalgebra.closure_image_toPointwiseConvergenceCLM_of_essentialSubspace_eq_top, NonUnitalStarSubalgebra.closure_image_ofCLM_of_essentialSubspace_eq_top, NonUnitalStarSubalgebra.orthogonal_essentialSubspace_eq_iInf_ker, StarSubalgebra.double_commutant_iff_isClosed_image_ofCLM]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the equations of A'' with the closures of A in the strong and in the weak
+      operator topology. The algebra need not be closed in the norm, and the hypothesis is that the vectors ax
+      span a dense subspace of H. By the third declaration this says that the null space is trivial. The last
+      one is the criterion for a *-algebra that contains the identity to be equal to its double commutant.
+    checked: 2026-12-26
 
 prop:projections-commutant:
   - decl: [VonNeumannAlgebra.IsIdempotentElem.mem_iff, VonNeumannAlgebra.IsStarProjection.mem_iff]
@@ -3542,6 +3779,66 @@ prop:projections-commutant:
       projection.
     checked: 2026-12-24
 
+thm:kaplansky-density:
+  - decl: [StarSubalgebra.closure_selfAdjoint_closedBall_eq_selfAdjoint_closedBall_double_centralizer, StarSubalgebra.closure_unitBall_eq_unitBall_double_centralizer, StarSubalgebra.closure_nonneg_unitBall_eq_nonneg_unitBall_double_centralizer]
+    source: tauceti
+    match: partial
+    note: >-
+      The assertions on the self-adjoint part, the whole, and the positive part of the unit ball, for
+      *-algebras of operators that contain the identity and need not be closed. Algebras without the identity,
+      the unitary groups, and the sequences for a separable space are not treated.
+    checked: 2026-12-26
+
+thm:polar-decomposition:
+  - decl: [ContinuousLinearMap.modulus, ContinuousLinearMap.polarFactor, ContinuousLinearMap.polarFactor_comp_modulus, ContinuousLinearMap.isPartialIsometry_polarFactor, ContinuousLinearMap.adjoint_polarFactor_comp_polarFactor, ContinuousLinearMap.polarFactor_comp_adjoint_polarFactor, ContinuousLinearMap.eq_polarFactor, VonNeumannAlgebra.polarFactor_mem_adjoin]
+    source: tauceti
+    match: partial
+    note: >-
+      The decomposition T = U|T| with the partial isometry U, its initial and final spaces, its uniqueness,
+      and that U lies in the von Neumann algebra generated by T. The initial space is described as the
+      orthogonal complement of the kernel of T, which is the closure of the range of |T|. The declarations but
+      the last one hold for operators between two real or complex Hilbert spaces. That |T| lies in C*(T), and
+      U too if T is invertible, is not stated.
+    checked: 2026-12-26
+
+thm:projections-von-neumann:
+  - decl: VonNeumannAlgebra.closure_span_isStarProjection
+    source: tauceti
+    match: partial
+    note: >-
+      The last assertion: a von Neumann algebra is the closed linear span of its projections. The two
+      assertions on closed convex hulls were not found.
+    checked: 2026-12-26
+
+def:representation:
+  - decl: [NonUnitalStarAlgHom.IsNondegenerate, NonUnitalStarAlgHom.isNondegenerate_iff_dense]
+    source: tauceti
+    match: partial
+    note: >-
+      A representation is a homomorphism of *-algebras from A to the bounded operators on H, and the
+      declarations define the non-degenerate ones. Irreducible representations, cyclic vectors, and unitary
+      equivalence are not defined for representations of a C*-algebra.
+    checked: 2026-12-26
+
+lem:extension-from-ideal:
+  - decl: [NonUnitalStarAlgHom.idealExtension, NonUnitalStarAlgHom.idealExtension_coe, NonUnitalStarAlgHom.eq_idealExtension_of_apply_coe, NonUnitalStarAlgHom.isNondegenerate_idealExtension_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The extension and its uniqueness. The extension is constructed for degenerate representations too. That
+      it is irreducible if and only if the given representation is irreducible is not stated.
+    checked: 2026-12-26
+
+lem:restriction-to-ideal:
+  - decl: NonUnitalStarAlgHom.commute_nonUnitalMultiplierExtension_one
+    source: tauceti
+    match: partial
+    note: >-
+      The projection onto the closed span of π(J)H commutes with all π(a). That it lies in the double
+      commutant of π(A) and that the restriction of an irreducible representation is irreducible are not
+      stated.
+    checked: 2026-12-26
+
 def:state:
   - decl: [PositiveLinearMap, PositiveLinearMap.norm_map_star_mul_sq_le]
     match: partial
@@ -3549,6 +3846,14 @@ def:state:
       A positive functional is a positive linear map into ℂ. The second declaration is the Cauchy-Schwarz
       inequality. States are not defined.
     checked: 2026-12-24
+  - decl: [TauCeti.stateSpace, TauCeti.mem_stateSpace_iff_exists_positiveLinearMap, TauCeti.mem_stateSpace_iff_map_one, WeakDual.norm_apply_sq_le_mul_of_map_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The states, as elements of the dual with its weak* topology. With the declarations of Mathlib this gives
+      the definitions of positive functionals and of states and the Cauchy-Schwarz inequality. The vector
+      states of a representation are not defined.
+    checked: 2026-12-26
 
 lem:positive-continuous:
   - decl: [PositiveLinearMap.exists_norm_apply_le, PositiveContinuousLinearMap.tendsto_nhds_opNorm, PositiveContinuousLinearMap.ofReal_opNorm_eq_map_one]
@@ -3565,6 +3870,105 @@ thm:gns:
       The declarations construct the Hilbert space and the representation, for algebras without and with unit.
       The cyclic vector and the uniqueness are not stated.
     checked: 2026-12-24
+  - decl: [PositiveContinuousLinearMap.gnsNonUnitalVector, PositiveContinuousLinearMap.norm_gnsNonUnitalVector_sq, PositiveContinuousLinearMap.denseRange_gnsNonUnitalStarAlgHom_gnsNonUnitalVector, PositiveContinuousLinearMap.gnsNonUnitalStarAlgHom_apply_gnsNonUnitalVector, PositiveContinuousLinearMap.inner_gnsNonUnitalVector_coe, PositiveLinearMap.existsUnique_gnsEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The vector, its norm, that it is cyclic, and that it recovers the functional, for the representation
+      constructed in Mathlib. The last declaration is the uniqueness, for algebras with unit. The uniqueness
+      for algebras without unit is not stated.
+    checked: 2026-12-26
+
+cor:state-extension:
+  - decl: [PositiveContinuousLinearMap.unitization, PositiveContinuousLinearMap.unitization_apply_inr, PositiveContinuousLinearMap.norm_unitization, PositiveContinuousLinearMap.eq_unitization_of_mem_stateSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The extension is constructed for all positive functionals, with the same norm. The declarations are for
+      the unitisation with a new unit. If A has a unit, its unitisation is A itself in the statement here,
+      which is then trivial.
+    checked: 2026-12-26
+
+def:pure-state:
+  - decl: [TauCeti.stateSpace, TauCeti.convex_stateSpace, TauCeti.mem_extremePoints_stateSpace_of_mul_mul_eq_smul]
+    source: tauceti
+    match: definition
+    note: >-
+      The first two declarations are the state space and its convexity. The pure states are the elements of
+      extremePoints ℝ (stateSpace A), and the last declaration is a criterion for a state to be pure.
+    checked: 2026-12-26
+
+lem:norming-pure-state:
+  - decl: TauCeti.exists_mem_stateSpace_norm_apply_eq_norm_of_isStarNormal
+    source: tauceti
+    match: partial
+    note: >-
+      There is a state with |f(a)| = ‖a‖ for every normal element a of a nonzero C*-algebra. That the state
+      can be taken pure is not stated.
+    checked: 2026-12-26
+
+thm:gelfand-naimark:
+  - decl: [TauCeti.CStarAlgebra.exists_faithful_nondegenerate_representation, TauCeti.CStarAlgebra.exists_faithful_representation, TauCeti.exists_injective_nondegenerate_representation_separable, TauCeti.isometry_gnsUniversalRepresentation]
+    source: tauceti
+    match: same
+    note: >-
+      The representations are injective, hence isometric with closed image. The first two declarations are for
+      C*-algebras without and with unit, and the third one is the separable case. The last one says that the
+      universal representation, the direct sum of the representations of the states, is isometric.
+    checked: 2026-12-26
+
+rem:universal-representation:
+  - decl: [TauCeti.gnsUniversalRepresentation, TauCeti.isNondegenerate_gnsUniversalRepresentation, TauCeti.isometry_gnsUniversalRepresentation, ContinuousLinearMap.exists_four_positiveContinuousLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The universal representation, and that every bounded functional is a linear combination of four positive
+      ones. The two assertions on vector functionals of the universal representation are not stated.
+    checked: 2026-12-26
+
+prop:vn-projection-lattice:
+  - decl: [VonNeumannAlgebra.starProjection_iInf_mem, VonNeumannAlgebra.starProjection_topologicalClosure_iSup_mem, VonNeumannAlgebra.Projection.coe_iInf, VonNeumannAlgebra.Projection.coe_iSup, VonNeumannAlgebra.Projection.tendsto_toPointwiseConvergenceCLM_iSup_of_monotone, VonNeumannAlgebra.polarFactor_mem, VonNeumannAlgebra.modulus_mem]
+    source: tauceti
+    match: same
+    note: >-
+      The projections of a von Neumann algebra form a complete lattice, whose infima and suprema are those of
+      B(H). For mutually orthogonal projections the convergence follows from the fifth declaration for the
+      increasing net of the finite sums. The last two declarations are the second part.
+    checked: 2026-12-26
+
+def:projection-valued-measure:
+  - decl: [TauCeti.ProjValMeasure, TauCeti.ProjValMeasure.proj_union, TauCeti.ProjValMeasure.range_proj_mono, TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint]
+    source: tauceti
+    match: definition
+    note: >-
+      The structure is for the measurable sets of any measurable space. It asks that B ↦ ⟨P(B)x, x⟩ be a
+      finite measure for every vector x, that P(X) = 1, and that P(A ∩ B) = P(A)P(B). The other declarations
+      deduce the properties in the definition here.
+    checked: 2026-12-26
+
+thm:spectral-theorem:
+  - decl: [ContinuousLinearMap.spectralPVM, ContinuousLinearMap.borelCalculus_spectrumId, ContinuousLinearMap.eq_spectralPVM_iff, VonNeumannAlgebra.spectralPVM_proj_mem_adjoin]
+    source: tauceti
+    match: partial
+    note: >-
+      The projection-valued measure on the spectrum, the formula for N as an integral, the uniqueness of the
+      measure, and that the spectral projections lie in the von Neumann algebra generated by N. The
+      descriptions of the spectral projections of a self-adjoint operator by supports and of those of S + iT
+      by products are not stated.
+    checked: 2026-12-26
+
+thm:borel-functional-calculus:
+  - decl: [ContinuousLinearMap.borelCalculus, ContinuousLinearMap.borelCalculus_ofContinuousMap, ContinuousLinearMap.continuous_borelCalculus, TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence, ContinuousLinearMap.borelCalculus_congr_ae, ContinuousLinearMap.isSelfAdjoint_borelCalculus_ofRealFunction, VonNeumannAlgebra.borelCalculus_mem, VonNeumannAlgebra.adjoin_range_borelCalculus]
+    source: tauceti
+    match: partial
+    note: >-
+      The calculus is a homomorphism of *-algebras that extends the continuous functional calculus, hence (1),
+      it is continuous for the uniform norm, hence (2), and the fourth declaration is (3). The seventh one
+      says that the values lie in every von Neumann algebra that contains N, and the last one that they
+      generate the von Neumann algebra generated by N. The assertion on the spectrum, the formula for the
+      norm, and the converse directions of (6) are not stated, nor when the operators f(N) are the whole von
+      Neumann algebra generated by N.
+    checked: 2026-12-26
 
 thm:fuglede-putnam:
   - decl: [SemiconjBy.star_right, IsStarNormal.commute_star_right]
@@ -3573,6 +3977,57 @@ thm:fuglede-putnam:
       The declarations hold for the normal elements of a C*-algebra, and the operators on a Hilbert space are
       a C*-algebra.
     checked: 2026-12-24
+
+cor:fuglede-borel:
+  - decl: [ContinuousLinearMap.forall_commute_borelCalculus_iff, VonNeumannAlgebra.polarFactor_mem_adjoin, VonNeumannAlgebra.modulus_mem_adjoin]
+    source: tauceti
+    match: partial
+    note: >-
+      An operator commutes with N if and only if it commutes with f(N) for all bounded Borel functions f. By
+      Theorem~\ref{thm:fuglede-putnam} this applies to T* too. The last two declarations say that U and |N|
+      lie in the von Neumann algebra generated by N, whose elements commute with T by the definition of the
+      double commutant. The assertion on U and |N| itself is not stated.
+    checked: 2026-12-26
+
+def:sigma-topologies:
+  - decl: [TauCeti.OperatorIdealFamily.traceClass, ContinuousLinearMap.trace, ContinuousLinearMap.hilbertSchmidtNorm, ContinuousLinearMap.hilbertSchmidtEnergy_indep, ContinuousLinearMap.hilbertSchmidtNorm_adjoint, ContinuousLinearMap.norm_le_hilbertSchmidtNorm, TauCeti.ContinuousLinearMapUltraweak, TauCeti.ContinuousLinearMapUltrastrong, TauCeti.ContinuousLinearMapUltraweak.tendsto_iff_forall_tsum_inner_apply_tendsto, TauCeti.ContinuousLinearMapUltraweak.continuous_ofUltrastrong, TauCeti.ContinuousLinearMapUltraweak.continuous_toWOT, TauCeti.ContinuousLinearMapUltraweak.isInducing_restrict_toWOT, TauCeti.ContinuousLinearMapUltrastrong.continuous_toPointwiseConvergenceCLM, TauCeti.ContinuousLinearMapUltrastrong.isInducing_restrict_toPointwiseConvergenceCLM]
+    source: tauceti
+    match: partial
+    note: >-
+      Trace class means that the approximation numbers are summable. The σ-weak topology is defined by the
+      functionals T ↦ ∑ ⟨Txₙ, yₙ⟩ for square-summable sequences (xₙ) and (yₙ) in place of T ↦ Tr(ST). The
+      comparisons with the weak and the strong operator topology, also on bounded sets, are proved. The
+      description of the σ-strong topology by Hilbert-Schmidt operators is not stated.
+    checked: 2026-12-26
+
+thm:trace-class-duality:
+  - decl: [ContinuousLinearMap.nuclearENorm_eq_iSup_trace_comp, ContinuousLinearMap.enorm_eq_iSup_trace_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the norms: the trace norm of S is the supremum of |Tr(ST)| over the operators T of
+      finite rank with ‖T‖ ≤ 1, and the operator norm of S is the supremum over the operators T of finite rank
+      with trace norm at most 1. That every bounded functional is of this form is not stated.
+    checked: 2026-12-26
+
+def:normal-functional:
+  - decl: [VonNeumannAlgebra.IsNormalFunctional, VonNeumannAlgebra.isNormalFunctional_innerLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Normal functionals, by increasing nets that converge strongly, which are the bounded increasing nets by
+      Lemma~\ref{lem:monotone-convergence}. The second declaration says that x ↦ ⟨xξ, η⟩ is normal. Completely
+      additive states and normal maps are not defined.
+    checked: 2026-12-26
+
+thm:normal-functionals:
+  - decl: [TauCeti.ContinuousLinearMapUltraweak.continuous_iff_exists_tsum_inner_apply_eq, TauCeti.ContinuousLinearMapUltrastrong.continuous_iff_exists_tsum_inner_apply_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1), (2), and (3) for the algebra of all bounded operators on H. Other von Neumann
+      algebras and the other conditions are not treated.
+    checked: 2026-12-26
 
 def:w-star-algebra:
   - decl: WStarAlgebra
@@ -3583,6 +4038,311 @@ def:w-star-algebra:
       algebra.
     checked: 2026-12-24
 
+def:masa:
+  - decl: [VonNeumannAlgebra.isMulCommutative_iff_le_commutant, VonNeumannAlgebra.isMulCommutative_of_commutant_eq_self]
+    source: tauceti
+    match: partial
+    note: >-
+      A von Neumann algebra is commutative if and only if it is contained in its commutant, and one that is
+      equal to its commutant is commutative. Maximal commutative subalgebras are not defined, and their
+      characterisation is not stated.
+    checked: 2026-12-26
+
+thm:multiplication-masa:
+  - decl: [VonNeumannAlgebra.multiplicationAlgebra, VonNeumannAlgebra.commutant_multiplicationAlgebra, VonNeumannAlgebra.coe_multiplicationAlgebra, VonNeumannAlgebra.multiplicationStarAlgEquiv, VonNeumannAlgebra.multiplicationLinearIsometryEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The multiplication operators on L² of any σ-finite measure space form a von Neumann algebra that is
+      equal to its commutant, and it is isometrically isomorphic to L^∞. For a measure that is not σ-finite
+      the von Neumann algebra generated by the multiplications is still equal to its commutant. The closure of
+      the multiplications by functions in C₀(T) is not treated.
+    checked: 2026-12-26
+
+def:factor:
+  - decl: [VonNeumannAlgebra.IsFactor, VonNeumannAlgebra.isFactor_iff_inf_commutant_eq_bot, VonNeumannAlgebra.isFactor_top, VonNeumannAlgebra.isFactor_commutant_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      In the declarations the Hilbert space of a factor is not zero. The last two say that B(H) is a factor,
+      and that M is a factor if and only if M′ is. That M is a factor if and only if M and M′ generate B(H),
+      the assertion on corners, and the last characterisation are not stated.
+    checked: 2026-12-26
+
+prop:equivalence-additive:
+  - decl: [VonNeumannAlgebra.ProjectionEquivalent, VonNeumannAlgebra.ProjectionSubequivalent, VonNeumannAlgebra.ProjectionEquivalent.add, VonNeumannAlgebra.projectionEquivalent_orthogonal_ker_topologicalClosure_range, VonNeumannAlgebra.parallelogram_projectionEquivalent]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations give (2) and the equivalence in (3). In (1) they add two pairs of equivalent
+      projections. Infinite families are not treated.
+    checked: 2026-12-26
+
+def:central-support:
+  - decl: [VonNeumannAlgebra.centralSupport, VonNeumannAlgebra.centralSupport_le_iff, VonNeumannAlgebra.isCentralProjection_centralSupport, VonNeumannAlgebra.centralSupport_eq_starProjection_closure_span]
+    source: tauceti
+    match: definition
+    note: >-
+      The central support is defined for all operators a, as the smallest central projection z with za = a.
+      The last declaration is the formula with the closed span. The formula for 1 − z as a supremum is not
+      stated.
+    checked: 2026-12-26
+
+prop:central-support-equivalence:
+  - decl: [VonNeumannAlgebra.exists_projectionEquivalent_of_centralSupport_mul_ne_zero, VonNeumannAlgebra.centralSupport_mul_centralSupport_eq_zero_iff, VonNeumannAlgebra.ProjectionEquivalent.centralSupport_eq, VonNeumannAlgebra.centralSupport_mono, VonNeumannAlgebra.isCentralProjection_centralSupport, VonNeumannAlgebra.centralSupport_le_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration says that the central supports of x and y are orthogonal if and only if yMx = 0,
+      for all x and y in M. With the first one it gives (1), and with the last two, for the central support z
+      of x, it gives (3). The third and the fourth one are (2).
+    checked: 2026-12-26
+
+thm:comparison-theorem:
+  - decl: VonNeumannAlgebra.exists_isCentralProjection_projectionSubequivalent
+    source: tauceti
+    match: same
+    note: >-
+      The projection z is central in M, and zp ≾ zq and (1 − z)q ≾ (1 − z)p.
+    checked: 2026-12-26
+
+cor:factor-comparability:
+  - decl: [VonNeumannAlgebra.IsFactor.projectionSubequivalent_or, VonNeumannAlgebra.ProjectionSubequivalent.refl, VonNeumannAlgebra.ProjectionSubequivalent.trans]
+    source: tauceti
+    match: partial
+    note: >-
+      Two projections of a factor are comparable, and the relation is reflexive and transitive. That p ≾ q and
+      q ≾ p give p ~ q, that is Theorem~\ref{thm:vn-schroeder-bernstein}, is not stated.
+    checked: 2026-12-26
+
+prop:vn-ideals:
+  - decl: [VonNeumannAlgebra.existsUnique_isCentralProjection_eq_leftIdeal, VonNeumannAlgebra.existsUnique_eq_leftIdeal, VonNeumannAlgebra.Projection.isClosed_leftIdeal, VonNeumannAlgebra.twoSidedIdealOrderIso, VonNeumannAlgebra.leftIdealOrderIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are for the ideals that are closed in the σ-weak topology, hence also for those closed
+      in the weak operator topology. The projections are unique. That the ideals Mp are closed in the weak and
+      in the strong operator topology, the decomposition of M, and the example of the compact operators are
+      not stated.
+    checked: 2026-12-26
+
+def:finite-projection:
+  - decl: [TauCeti.IsInfiniteProjection, TauCeti.IsProperlyInfiniteProjection, TauCeti.IsInfiniteProjection.of_star_mul_self_eq, TauCeti.IsProperlyInfiniteProjection.of_star_mul_self_eq, TauCeti.IsProperlyInfiniteProjection.isInfiniteProjection, VonNeumannAlgebra.IsFinite]
+    source: tauceti
+    match: partial
+    note: >-
+      Infinite and properly infinite projections of a *-ring, and their invariance under equivalence. Zero
+      counts as properly infinite, as here. A von Neumann algebra is called finite if its isometries are
+      unitary, that is, if its unit is not infinite. Abelian projections are not defined.
+    checked: 2026-12-26
+
+prop:infinite-projections:
+  - decl: TauCeti.IsProperlyInfiniteProjection.exists_seq
+    source: tauceti
+    match: partial
+    note: >-
+      Only the direct implication of the first assertion, for a properly infinite projection: it has a
+      sequence of mutually orthogonal subprojections, each equivalent to it. The other assertions are not
+      stated.
+    checked: 2026-12-26
+
+def:vn-tensor-product:
+  - decl: [VonNeumannAlgebra.spatialTensor, VonNeumannAlgebra.inlSpatialTensorBotEquiv, VonNeumannAlgebra.coe_spatialTensor_bot_right]
+    source: tauceti
+    match: definition
+    note: >-
+      The von Neumann algebra on the tensor product of the Hilbert spaces generated by the operators a ⊗ 1 and
+      1 ⊗ b, hence by the operators a ⊗ b. That it does not depend on the Hilbert spaces, and the comparison
+      with the norm closure, are not stated. The other two declarations are the amplification a ↦ a ⊗ 1, a
+      *-isomorphism of M onto M ⊗ ℂ1 when the second space is not zero.
+    checked: 2026-12-26
+
+prop:amplification-commutant:
+  - decl: [VonNeumannAlgebra.commutant_spatialTensor_bot_right, VonNeumannAlgebra.commutant_spatialTensor_top_right, VonNeumannAlgebra.spatialTensor_top_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The commutant of M ⊗ ℂ1 is M' ⊗ B(K), the commutant of M ⊗ B(K) is M' ⊗ ℂ1, and B(H) ⊗ B(K) = B(H ⊗ K).
+      The description by matrices is not stated.
+    checked: 2026-12-26
+
+thm:tensor-commutation:
+  - decl: [VonNeumannAlgebra.spatialTensor_commutant_le_commutant_spatialTensor, VonNeumannAlgebra.commutant_spatialTensor_bot_right, VonNeumannAlgebra.commutant_spatialTensor_top_right]
+    source: tauceti
+    match: partial
+    note: >-
+      The inclusion of M' ⊗ N' in the commutant of M ⊗ N, which is the elementary one, and equality when N is
+      ℂ1 or B(K). The commutation theorem was not found in Mathlib or in Tau Ceti.
+    checked: 2026-12-26
+
+prop:tensor-factors:
+  - decl: [VonNeumannAlgebra.isFactor_spatialTensor_iff, VonNeumannAlgebra.IsFactor.spatialTensor]
+    source: tauceti
+    match: general
+    note: >-
+      Also the converse: the tensor product is a factor if and only if both algebras are factors.
+    checked: 2026-12-26
+
+def:vn-trace:
+  - decl: [VonNeumannAlgebra.NormalTrace, VonNeumannAlgebra.NormalTrace.Faithful, VonNeumannAlgebra.NormalTrace.Semifinite, VonNeumannAlgebra.IsTracialState, PositiveContinuousLinearMap.isTracialState_iff_map_unitary_conj]
+    source: tauceti
+    match: partial
+    note: >-
+      Normal traces with values in [0, ∞], faithful and semifinite ones, and tracial states with their
+      invariance under unitaries. Semifinite means there that every nonzero positive element dominates a
+      nonzero positive element of finite trace. For normal traces this is equivalent to the condition with the
+      supremum. Traces with values in the centre are not defined.
+    checked: 2026-12-26
+
+prop:centre-valued-trace-finite:
+  - decl: VonNeumannAlgebra.IsFinite.of_tracial
+    source: tauceti
+    match: partial
+    note: >-
+      Only that an algebra with a trace that is faithful on projections is finite. The trace may take its
+      values in any additive group, so that this applies to a faithful centre-valued trace.
+    checked: 2026-12-26
+
+def:group-von-neumann-algebra:
+  - decl: [TauCeti.groupVonNeumannAlgebra, TauCeti.commutant_groupVonNeumannAlgebra, TauCeti.groupVonNeumannTrace, TauCeti.isTracialState_groupVonNeumannTrace, TauCeti.isFinite_groupVonNeumannAlgebra, TauCeti.groupVonNeumannTrace_star_mul_self_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The algebra generated by the left regular representation, its commutant, which is generated by the right
+      regular representation, and the canonical trace, for any discrete group. The trace is a tracial state,
+      it is faithful (the last declaration), and the algebra is finite. The examples are not treated.
+    checked: 2026-12-26
+
+thm:icc-factor:
+  - decl: [TauCeti.isFactor_groupVonNeumannAlgebra_iff, TauCeti.isFinite_groupVonNeumannAlgebra, TauCeti.isTracialState_groupVonNeumannTrace]
+    source: tauceti
+    match: partial
+    note: >-
+      The group need not be countable. That the algebra is a factor if and only if the group has infinite
+      conjugacy classes, and that it is finite. The type of the factor is not named.
+    checked: 2026-12-26
+
+thm:finite-dimensional:
+  - decl: [NonUnitalStarAlgHom.multiplicityMatrix, StarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq, NonUnitalStarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq, TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff, TauCeti.CStarAlgebra.exists_injective_starAlgHom_cstarMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The second assertion: two unital *-homomorphisms between finite direct sums of matrix algebras are
+      unitarily equivalent if and only if they have the same matrix of multiplicities. The third declaration
+      omits the units, and the fourth one says which matrices occur. The last one embeds every
+      finite-dimensional C*-algebra with unit into an algebra of matrices, with the same unit. The first
+      assertion, that it is a direct sum of matrix algebras, was not found in Mathlib or in Tau Ceti.
+    checked: 2026-12-26
+
+prop:calkin:
+  - decl: [TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed, TauCeti.CalkinAlgebra.isSimpleRing, TauCeti.CalkinAlgebra.eq_bot_or_eq_top_of_isClosed, TauCeti.compactOperatorIdeal_ne_bot, TauCeti.compactOperatorIdeal_ne_top]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is for the closed ideals. The Calkin algebra is simple as a ring, that is, it has
+      no other two-sided ideals either. The last two declarations say that the ideal of the compact operators
+      is not trivial.
+    checked: 2026-12-26
+
+cor:automorphisms-compacts:
+  - decl: StarAlgEquiv.eq_linearIsometryEquivConjStarAlgEquiv
+    match: partial
+    note: >-
+      Every continuous automorphism of the *-algebra of all bounded operators on a Hilbert space is given by a
+      unitary. For a space of finite dimension this is the assertion on M_n. The automorphisms of the algebra
+      of compact operators are not treated.
+    checked: 2026-12-26
+
+def:af-algebra:
+  - decl: [TauCeti.IsAF, TauCeti.isAF_iff_nonempty_starAlgEquiv_cStarInductiveLimit, TauCeti.IsAF.separableSpace, TauCeti.IsAF.unitization]
+    source: tauceti
+    match: partial
+    note: >-
+      AF algebras, with or without unit. For an algebra with unit the first subalgebra is not required to be
+      ℂ1. The second declaration describes them as the inductive limits of sequences of finite-dimensional
+      C*-algebras. UHF algebras are not defined.
+    checked: 2026-12-26
+
+def:bratteli-diagram:
+  - decl: [NonUnitalStarAlgHom.multiplicityMatrix, NonUnitalStarAlgHom.sum_multiplicityMatrix_mul_card_le, NonUnitalStarAlgHom.map_one_eq_one_iff_sum_multiplicityMatrix_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The multiplicities of a homomorphism between direct sums of matrix algebras, the inequality for them,
+      and equality for the unital homomorphisms. The diagram of a sequence of such homomorphisms is not
+      defined.
+    checked: 2026-12-26
+
+ex:af-examples:
+  - decl: [TauCeti.CARAlgebra, TauCeti.CStarInductiveLimit.isAF, TauCeti.isAF_continuousMap_pi, TauCeti.isAF_of_finiteDimensional, TauCeti.IsAF.continuousMap_apply_eq_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The CAR algebra as the inductive limit of the algebras of the complex matrices of size 2ⁿ, with the
+      embeddings given here, which is AF by the second declaration, and the algebras of continuous functions
+      on a countable product of finite discrete spaces, among them the Cantor set. The last declaration is a
+      case of the criterion for commutative algebras: if X is compact and connected and C(X) is AF, then
+      every function in C(X) is constant. The anticommutation relations, the algebra ℂ1 + K, and the rest of
+      the criterion are not treated.
+    checked: 2026-12-26
+
+thm:af-local:
+  - decl: [TauCeti.IsAF.exists_finiteDimensional_approx, TauCeti.IsAF.separableSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The direct implication: an AF algebra is separable, and finitely many elements are approximated by those
+      of a finite-dimensional C*-subalgebra. The converse and the last assertion are not stated.
+    checked: 2026-12-26
+
+thm:glimm-uhf:
+  - decl: [TauCeti.Supernatural.supernaturalOfSizes, TauCeti.Supernatural.ofNat_le_supernaturalOfSizes, TauCeti.Supernatural.supernaturalOfSizes_le_iff, TauCeti.nonempty_starAlgHom_cstarMatrix_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the supernatural number of a sequence of sizes of matrices, with its characterisation as a least
+      upper bound for divisibility, and that there is a unital homomorphism of M_n into M_m if and only if n
+      divides m. The classification is not stated.
+    checked: 2026-12-26
+
+cor:uhf-simple:
+  - decl: [TauCeti.CStarInductiveLimit.forall_isClosed_eq_bot_or_eq_top, TauCeti.CARAlgebra.forall_isClosed_eq_bot_or_eq_top]
+    source: tauceti
+    match: general
+    note: >-
+      An inductive limit of simple C*-algebras is simple. A UHF algebra is the inductive limit of matrix
+      algebras, which are simple rings (IsSimpleRing.matrix in Mathlib). The second declaration is the case of
+      the CAR algebra.
+    checked: 2026-12-26
+
+def:dimension-group:
+  - decl: [TauCeti.ProjectionKZero, TauCeti.ProjectionKZero.positiveCone, TauCeti.ProjectionKZero.scale, TauCeti.ProjectionMonoid]
+    source: tauceti
+    match: definition
+    note: >-
+      The group is defined for all *-rings, as the Grothendieck group of the monoid of the classes of
+      equivalent projections in matrix algebras. Two classes are equal in it if and only if the projections
+      are stably equivalent. The formula for the scale of an algebra with unit is not stated.
+    checked: 2026-12-26
+
+lem:close-projections:
+  - decl: [IsStarProjection.exists_star_mul_self_eq_of_norm_sub_lt_one, Continuous.exists_star_mul_self_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration holds for continuous families of projections over any preconnected space.
+    checked: 2026-12-26
+
+thm:elliott-af:
+  - decl: [TauCeti.CStarInductiveLimit.projectionKZeroDirectLimitEquiv, TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv, TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg, TauCeti.ProjectionKZero.mem_scale_iff_cstarMatrixPiRankEquiv_mem_Icc]
+    source: tauceti
+    match: partial
+    note: >-
+      The last assertion: K₀ of an inductive limit of C*-algebras is the limit of the groups K₀, and the
+      ordered group with its scale is computed for finite direct sums of matrix algebras. The classification
+      is not stated.
+    checked: 2026-12-26
+
 def:multipliers:
   - decl: [DoubleCentralizer, DoubleCentralizer.coeHom]
     match: definition
@@ -3592,6 +4352,95 @@ def:multipliers:
       The second declaration is the homomorphism of A into its multiplier algebra. Left multipliers and right
       multipliers are not defined.
     checked: 2026-12-24
+
+prop:double-centralizers:
+  - decl: NonUnitalStarAlgHom.multiplierIdealizerEquiv
+    source: tauceti
+    match: partial
+    note: >-
+      Double centralizers correspond to multipliers: for a faithful nondegenerate representation of A on H,
+      the algebra of the double centralizers is isomorphic to the algebra of the operators x with xA ⊆ A and
+      Ax ⊆ A. Left and right multipliers alone are not treated, and that the multipliers lie in A'' is not
+      stated.
+    checked: 2026-12-26
+
+def:strict-topology:
+  - decl: [TauCeti.DoubleCentralizerStrict, TauCeti.DoubleCentralizerStrict.withSeminorms, TauCeti.DoubleCentralizerStrict.seminorm_apply, TauCeti.DoubleCentralizerStrict.denseRange_coe, TauCeti.DoubleCentralizerStrict.instCompleteSpace]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is a copy of the multiplier algebra with the strict topology. The next two say
+      that the seminorms m ↦ ‖ma‖ + ‖am‖ define this topology. The last two say that A is strictly dense in it
+      and that it is complete.
+    checked: 2026-12-26
+
+prop:multiplier-extension:
+  - decl: [DoubleCentralizer.congr, DoubleCentralizer.eq_congr_of_apply_coe, TauCeti.DoubleCentralizerStrict.congrHomeomorph, NonUnitalStarAlgHom.extendToMultiplier, NonUnitalStarAlgHom.isMultiplierNondegenerate_coeHom_comp, NonUnitalStarAlgHom.continuous_extendToMultiplierStrict]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are the extension of an isomorphism, its uniqueness, and its strict
+      continuity. The other three extend every nondegenerate *-homomorphism of A into M(B), among them the
+      surjective *-homomorphisms of A onto B, and show that the extension is strictly continuous.
+    checked: 2026-12-26
+
+ex:multipliers-commutative:
+  - decl: [TauCeti.AdjointableMap.multiplierStarAlgEquiv, TauCeti.AdjointableMap.starAlgEquivContinuousLinearMapComplex]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the assertion on the compact operators, in a general form: for a Hilbert module E, the algebra of
+      the adjointable operators on E is the multiplier algebra of the algebra of the compact operators on E. A
+      Hilbert space is the case of the coefficients ℂ, by the second declaration. The commutative case and the
+      corona algebra are not treated.
+    checked: 2026-12-26
+
+def:essential-ideal:
+  - decl: TwoSidedIdeal.IsClosedEssential
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for any topological ring, with closed two-sided ideals.
+    checked: 2026-12-26
+
+prop:essential-embedding:
+  - decl: [TwoSidedIdeal.multiplierHom, TwoSidedIdeal.multiplierHom_injective_iff_isClosedEssential, TwoSidedIdeal.IsClosedEssential.isometry_multiplierHom, NonUnitalStarAlgHom.eq_idealToMultiplier_of_apply]
+    source: tauceti
+    match: general
+    note: >-
+      The *-homomorphism into the multiplier algebra of an ideal is defined for every closed ideal, and it is
+      injective if and only if the ideal is essential. The last declaration is its uniqueness.
+    checked: 2026-12-26
+
+thm:quasicentral:
+  - decl: [TwoSidedIdeal.exists_isQuasicentralApproximateUnit, TwoSidedIdeal.exists_seq_isQuasicentralApproximateUnit, TwoSidedIdeal.exists_seq_monotone_tendsto_mul_tendsto_commutator_of_isSeparable]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of a quasicentral approximate unit, and of an increasing sequence of this kind in a
+      separable algebra, or for a σ-unital ideal and a separable subset. That it can be found in the convex
+      hull of a given approximate unit, or with commuting elements, is not stated.
+    checked: 2026-12-26
+
+thm:busby:
+  - decl: [TauCeti.CStarPullback, TauCeti.CStarPullback.lift, TauCeti.CStarPullback.equivKerFstHom, TauCeti.CStarPullback.quotientKerFstHomEquiv, NonUnitalStarAlgHom.idealToMultiplier]
+    source: tauceti
+    match: partial
+    note: >-
+      Only the two constructions: the pull-back B of a *-homomorphism of C and a surjective one, with its
+      universal property, the kernel of the map B → C, and the quotient by it, and the *-homomorphism of B
+      into the multiplier algebra of an ideal. The corona algebra and the correspondence are not stated.
+    checked: 2026-12-26
+
+ex:toeplitz:
+  - decl: [TauCeti.isFredholm_toeplitz_toLp_iff, TauCeti.index_toeplitz_toLp, TauCeti.norm_toeplitz, TauCeti.isCompactOperator_toeplitz_comp_sub_toeplitz_toLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence, with the norm of the Toeplitz operators, which gives the continuity of the section,
+      and the compactness of T_f T_g − T_fg. The C*-algebra generated by the shift and the exact sequence are
+      not stated.
+    checked: 2026-12-26
 
 def:completely-positive:
   - decl: [PositiveLinearMap, CompletelyPositiveMap, CompletelyPositiveMapClass]
@@ -3606,7 +4455,218 @@ ex:completely-positive:
     match: partial
     note: >-
       The declaration says that *-homomorphisms are completely positive.
-    checked: 2026-12-24
+    checked: 2026-12-26
+  - decl: [ContinuousLinearMap.conjAdjoint, CompletelyPositiveMap.comp, PositiveLinearMap.toCompletelyPositiveMap, PositiveLinearMap.toCompletelyPositiveMapOfCommDomain, PositiveLinearMap.toCompletelyPositiveMapOfCommCodomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The maps T ↦ V*TV and the compositions of completely positive maps, positive functionals, and the
+      positive maps with commutative domain or commutative range. With the declaration of Mathlib this gives
+      the whole statement.
+    checked: 2026-12-26
+
+thm:stinespring:
+  - decl: [CompletelyPositiveMap.stinespring, CompletelyPositiveMap.stinespring_nonUnital, CompletelyPositiveMap.stinespringEquiv, CompletelyPositiveMap.norm_stinespringOp_sq, CompletelyPositiveMap.norm_stinespringOp_sq_eq_norm_map_one, ContinuousLinearMap.conjAdjoint]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the dilation, which is minimal, for algebras with and without unit, and
+      the third one is its uniqueness. The next two give ‖u‖ = ‖V‖² = ‖u(1)‖. The converse follows from the
+      last declaration, since *-homomorphisms are completely positive.
+    checked: 2026-12-26
+
+def:tensor-norms:
+  - decl: [TauCeti.CStarTensorNorm, TauCeti.minTensorNorm, TauCeti.minTensorNorm_eq_norm_spatialTensorHom, TauCeti.maxTensorNorm, TauCeti.MinTensorProduct, TauCeti.MaxTensorProduct, NonUnitalStarAlgHom.norm_apply_le_maxTensorNorm]
+    source: tauceti
+    match: definition
+    note: >-
+      The C*-norms on the algebraic tensor product, the minimal norm with its independence of the faithful
+      representations, the maximal norm, and the two completions. The maximal norm is defined as the supremum
+      over the pairs of commuting representations of the two algebras. For algebras with unit, the last
+      declaration shows that it is the supremum over all *-homomorphisms of the algebraic tensor product.
+    checked: 2026-12-26
+
+thm:min-max:
+  - decl: [TauCeti.minTensorNorm_le_maxTensorNorm, NonUnitalStarAlgHom.norm_apply_le_maxTensorNorm, TauCeti.norm_apply_tmul_of_injective, TauCeti.minTensorNorm_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      Every C*-norm is bounded by the maximal one and is a cross norm, for algebras with unit. That the
+      minimal norm is the least C*-norm is not stated, except for C(X) as one of the algebras.
+    checked: 2026-12-26
+
+def:nuclear:
+  - decl: TauCeti.CStarAlgebra.IsNuclear
+    source: tauceti
+    match: related
+    note: >-
+      Nuclear algebras are defined by the completely positive approximation property, with maps through matrix
+      algebras, which is equivalent to the definition here (Example~\ref{ex:nuclear}). The equivalence was not
+      found in Mathlib or in Tau Ceti.
+    checked: 2026-12-26
+
+thm:commutative-unique-norm:
+  - decl: [TauCeti.norm_apply_eq_minTensorNorm_of_injective, TauCeti.minTensorNorm_eq_maxTensorNorm_of_continuousMap]
+    source: tauceti
+    match: partial
+    note: >-
+      For the algebra C(X) of a compact space X and an algebra with unit. Commutative algebras without unit
+      and algebras of type I are not treated.
+    checked: 2026-12-26
+
+ex:nuclear:
+  - decl: [TauCeti.CStarAlgebra.IsNuclear.of_finiteDimensional, TauCeti.CStarAlgebra.isNuclear_continuousMap, TauCeti.CStarAlgebra.isNuclear_unitization_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For algebras with the completely positive approximation property: the finite-dimensional algebras, the
+      algebras C(X) for compact X, and the passage to the unitisation, which gives all commutative algebras.
+      The other examples are not stated.
+    checked: 2026-12-26
+
+cor:cp-tensor:
+  - decl: [TauCeti.MinTensorProduct.mapCP, TauCeti.minTensorNorm_map_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The extension to the minimal tensor products as a bounded map, with its norm. That it is completely
+      positive is not stated.
+    checked: 2026-12-26
+
+def:purely-infinite:
+  - decl: TauCeti.IsInfiniteProjection
+    source: tauceti
+    match: partial
+    note: >-
+      Only the infinite projections. Purely infinite algebras are not defined.
+    checked: 2026-12-26
+
+def:primitive-ideal-space:
+  - decl: [TauCeti.PrimitiveSpectrum, Ideal.IsPrimitive, TauCeti.PrimitiveSpectrum.hull, TauCeti.PrimitiveSpectrum.kernel]
+    source: tauceti
+    match: related
+    note: >-
+      The primitive spectrum of a ring with unit, with the hull and the kernel. A primitive ideal is there the
+      annihilator of a simple left module. That for a C*-algebra with unit these are the kernels of the
+      irreducible representations was not found in Mathlib or in Tau Ceti. Algebras without unit are not
+      treated.
+    checked: 2026-12-26
+
+prop:primitive-prime:
+  - decl: Ideal.IsPrimitive.mem_or_mem_of_forall_mul_mul_mem
+    source: tauceti
+    match: related
+    note: >-
+      The primitive ideals of a ring with unit, in the sense of simple modules (see
+      Definition~\ref{def:primitive-ideal-space}), are prime. That every closed ideal is the intersection of
+      the primitive ideals that contain it is not stated.
+    checked: 2026-12-26
+
+thm:jacobson-topology:
+  - decl: [TauCeti.PrimitiveSpectrum.isClosed_iff, TauCeti.PrimitiveSpectrum.closure_eq_hull_kernel, TauCeti.PrimitiveSpectrum.closure_singleton]
+    source: tauceti
+    match: related
+    note: >-
+      The hull–kernel topology on the set of the primitive ideals of a ring with unit, in the sense of simple
+      modules (see Definition~\ref{def:primitive-ideal-space}): its closed sets are the hulls, the closure of
+      a set is the hull of its kernel, and the closure of a point is its hull. An instance that has no name
+      says that the space is T₀. The bijection of the open sets onto the closed ideals is not stated.
+    checked: 2026-12-26
+
+prop:simple-algebras:
+  - decl: TwoSidedIdeal.eq_bot_or_eq_top_of_forall_isClosed
+    source: tauceti
+    match: partial
+    note: >-
+      The first half of (1): if the invertible elements of a topological ring form an open set, as in a Banach
+      algebra with unit, and the only closed two-sided ideals are 0 and the whole ring, then there are no
+      other two-sided ideals. The assertion on the compact operators, (2), and (3) were not found.
+    checked: 2026-12-26
+
+def:cstar-dynamical-system:
+  - decl: [TauCeti.CStarAction, TauCeti.CStarAction.CovariantRepresentation]
+    source: tauceti
+    match: definition
+    note: >-
+      The action is for any topological group. In a covariant representation the representation of the algebra
+      is not required to be nondegenerate, and the unitary representation is strongly continuous.
+    checked: 2026-12-26
+
+def:crossed-product:
+  - decl: [TauCeti.CStarAction.ConvolutionAlgebra, TauCeti.CStarAction.ConvolutionAlgebra.fullSeminorm, TauCeti.CStarAction.FullCrossedProduct, TauCeti.CStarAction.FullCrossedProduct.norm_le_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The full crossed product is the completion of C_c(G, A) in the supremum of the seminorms given by the
+      covariant representations. By Theorem~\ref{thm:covariant-representations} this is the largest
+      C*-seminorm that is bounded by the norm of L¹(G, A).
+    checked: 2026-12-26
+
+thm:covariant-representations:
+  - decl: [TauCeti.CStarAction.CovariantRepresentation.integratedFull, NonUnitalStarAlgHom.IsNondegenerate.existsUnique_covariantRepresentation_integratedFull, TauCeti.CStarAction.CovariantRepresentation.centralizer_range_integratedOperator, TauCeti.CStarAction.FullCrossedProduct.coefficientMultiplier, TauCeti.CStarAction.FullCrossedProduct.coefficient, TauCeti.CStarAction.RegularCrossedProduct.isometry_coefficient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the representation π × u of the crossed product and the bijection onto
+      its nondegenerate representations. The third one says that π × u and the pair (π, u) have the same
+      commutant, which gives the equation for the bicommutants. The next two are the homomorphism of A into
+      the multiplier algebra, and into the crossed product for a discrete group and an algebra with unit. The
+      last one says that, for a discrete group and a faithful representation of A, the homomorphism of A into
+      the reduced crossed product is isometric. It factors through the full crossed product, so A embeds there
+      if the group is discrete. The injectivity for other groups and the criterion for a unit are not stated.
+    checked: 2026-12-26
+
+def:reduced-crossed-product:
+  - decl: [TauCeti.CStarAction.CovariantRepresentation.regular, TauCeti.CStarAction.regularAlgebra, TauCeti.CStarAction.RegularCrossedProduct.fromFull, TauCeti.CStarAction.RegularCrossedProduct.denseRange_fromFull]
+    source: tauceti
+    match: partial
+    note: >-
+      The regular representation, the closure of the image of C_c(G, A) under it, for a given representation
+      of A, and the homomorphism of the full crossed product into this algebra, with dense image. That the
+      algebra does not depend on the faithful representation is not stated.
+    checked: 2026-12-26
+
+def:inner-derivable-automorphism:
+  - decl: [DoubleCentralizer.conjStarAlgAut, ContinuousLinearMap.exp_apply_mul_of_derivation]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration defines the inner automorphisms, by a unitary element of the multiplier algebra. The
+      second one says that the exponential of a bounded derivation of a Banach algebra is multiplicative.
+      Derivable automorphisms and the uniform topology are not defined.
+    checked: 2026-12-26
+
+thm:sakai-bounded:
+  - decl: [LinearMap.continuous_of_derivation_of_nonUnitalJacobson_eq_bot, LinearMap.continuous_of_derivation_of_jacobson_eq_bot]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem of Johnson and Sinclair: every derivation of a semisimple complex Banach algebra, without or
+      with unit, is continuous. By Corollary~\ref{cor:semisimple} it applies to every C*-algebra, but that
+      C*-algebras are semisimple was not found in Mathlib or in Tau Ceti.
+    checked: 2026-12-26
+
+thm:derivations-centre:
+  - decl: LinearMap.eq_zero_of_derivation_of_nonUnitalJacobson_eq_bot
+    source: tauceti
+    match: partial
+    note: >-
+      The commutative case, for semisimple algebras: every derivation of a commutative semisimple complex
+      Banach algebra is zero. A derivation δ of a C*-algebra maps the centre into itself, because xδ(z) =
+      δ(z)x for z in the centre and for all x, and the centre is semisimple by Corollary~\ref{cor:semisimple}.
+      These two steps are not stated.
+    checked: 2026-12-26
+
+def:conditional-expectation:
+  - decl: [TauCeti.CStarConditionalExpectation, TauCeti.CStarConditionalExpectation.norm_map_le, TauCeti.CStarConditionalExpectation.isIdempotentElem_inclusion_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      For algebras with the same unit. A conditional expectation is defined as a positive map onto B that
+      preserves the unit and the multiplication by elements of B, and it is shown to be an idempotent map of
+      norm at most one. That every projection of norm one has these properties was not found in Mathlib or in
+      Tau Ceti. Faithful expectations are not defined.
+    checked: 2026-12-26
 
 # 90 Spectra in algebras over a field
 
@@ -4628,6 +5688,13 @@ prop:unitary-group-cstar:
       (2). The third one is the equation in (3), and the last one is the homomorphism in (4). The bound ‖u -
       v‖ ≤ 2, the closedness of the unitary group, and the continuity in (4) are not in these declarations.
     checked: 2026-12-24
+  - decl: isClosed_unitary
+    match: partial
+    note: >-
+      The first assertion of (1), that the unitary group is a closed subset. The same file,
+      Mathlib/Topology/Algebra/Star/Unitary.lean, contains the instance that makes the unitary group a
+      topological group. The inequality ‖u - v‖ ≤ 2 and the continuity in (4) are not stated.
+    checked: 2026-12-26
 
 lem:exponential-self-adjoint:
   - decl: [selfAdjoint.expUnitary, selfAdjoint.continuous_expUnitary, Commute.expUnitary_add, Commute.expUnitary]
@@ -4690,6 +5757,39 @@ thm:unitary-group-component:
       Items (2) and (3) are not stated.
     checked: 2026-12-24
 
+prop:unitary-lifting:
+  - decl: Unitary.exists_map_eq_of_mem_pathComponentOne
+    source: tauceti
+    match: partial
+    note: >-
+      Every unitary element of B in the path component of 1 is the image of a unitary element of A in the path
+      component of 1. This is the inclusion of U₀(B) in π(U₀(A)) in (1), since path components and components
+      agree in a unitary group. The other inclusion, which is the continuity of π, and (2) are not stated. The
+      homomorphism is assumed to preserve the unit.
+    checked: 2026-12-26
+
+prop:unitary-polar-retraction:
+  - decl: [Units.polarUnitary, Units.polarUnitary_mul_sqrt_star_mul, Units.isStrictlyPositive_sqrt_star_mul, Units.continuous_polarUnitary, Units.polarUnitary_toUnits, Units.joined_polarUnitary, Unitary.joined_toUnits_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Units.polarUnitary is the map ω. It is defined by (aa*)^(-1/2)a, and the second declaration says that
+      ω(a)|a| = a. With the next three declarations this is (1). The last two say that ω(a) and a are joined
+      by a path of invertible elements, and that two unitary elements are joined by a path in the unitary
+      group if and only if they are joined by a path of invertible elements. The formula for the path in (2)
+      appears only in the proof.
+    checked: 2026-12-26
+
+ex:unitary-components:
+  - decl: [Unitary.joined_one_of_finite_spectrum, Matrix.UnitaryGroup.exists_expUnitary_eq, Matrix.UnitaryGroup.instPathConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Assertions of (1): a unitary element with finite spectrum is joined to 1 by a path, every unitary matrix
+      is exp(ih) for a self-adjoint matrix h, and the group of the unitary matrices is path-connected. The
+      form exp(ih) for the other algebras in (1), and the items (2) to (4), are not stated.
+    checked: 2026-12-26
+
 # 104 Normal elements and commutation
 
 cor:fuglede-putnam-cstar:
@@ -4709,6 +5809,22 @@ thm:commuting-normal-elements:
       commutativity of C. The elements of a commutative *-algebra are normal.
     checked: 2026-12-24
 
+thm:similar-normal-elements:
+  - decl: [Units.polarUnitary, Units.polarUnitary_mul_sqrt_star_mul, Units.polarUnitary_mul_eq_mul_polarUnitary_of_mul_star_eq, IsConj.exists_mem_unitary_mul_mul_star_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      If sa = bs and as* = s*b, then the unitary element u = s(s*s)^(-1/2) satisfies ua = bu. For normal
+      elements the second equation follows from the first one by the theorem of Fuglede and Putnam,
+      Corollary~\ref{cor:fuglede-putnam-cstar}(1), and with it this is the statement of the page. The last
+      declaration is the statement for self-adjoint elements.
+    checked: 2026-12-26
+  - decl: SemiconjBy.star_right
+    match: partial
+    note: >-
+      The theorem of Fuglede and Putnam. With the declarations of Tau Ceti this gives the whole statement.
+    checked: 2026-12-26
+
 prop:normality-exponentials:
   - decl: isStarNormal_iff_forall_exp_mul_exp_mem_unitary
     match: same
@@ -4726,6 +5842,14 @@ def:projection-cstar:
       projections it means that they are orthogonal. Partial isometries, isometries, and co-isometries are not
       defined for the elements of a C*-algebra.
     checked: 2026-12-24
+  - decl: [TauCeti.IsPartialIsometry, TauCeti.IsPartialIsometry.of_star_mul_self_eq_one, TauCeti.IsPartialIsometry.of_mul_star_self_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      A partial isometry is an element v with vv*v = v, which is equivalent to the definition of the page by
+      Lemma~\ref{lem:partial-isometry}. The other declarations say that the elements with v*v = 1 and those
+      with vv* = 1, the isometries and the co-isometries of the page, are partial isometries.
+    checked: 2026-12-26
 
 prop:projection-criteria:
   - decl: [isStarProjection_iff_isIdempotentElem_and_isStarNormal, isStarProjection_iff_quasispectrum_subset_and_isStarNormal, isStarProjection_iff_spectrum_subset_and_isStarNormal, IsStarProjection.nonneg, IsStarProjection.norm_le]
@@ -4735,6 +5859,21 @@ prop:projection-criteria:
       quasi-spectrum takes the place of the spectrum in the unitisation. The last two declarations say that a
       projection is positive and that its norm is at most 1. That the norm is 0 or 1 is not stated.
     checked: 2026-12-24
+  - decl: IsStarProjection.norm_eq_one
+    source: tauceti
+    match: partial
+    note: >-
+      The norm of a non-zero projection is 1. With the declarations of Mathlib this gives the whole statement.
+    checked: 2026-12-26
+
+lem:partial-isometry:
+  - decl: [TauCeti.isPartialIsometry_iff_isStarProjection_star_mul_self, TauCeti.isPartialIsometry_iff_isStarProjection_mul_star_self]
+    source: tauceti
+    match: same
+    note: >-
+      The definition of a partial isometry in Tau Ceti is (2), and the two declarations are the equivalence of
+      (2) with (1) and with (3). They hold in every ring with an involution in which v*v = 0 implies v = 0.
+    checked: 2026-12-26
 
 prop:orthogonal-elements-norm:
   - decl: [IsStarOrtho.nnNorm_sum, IsStarOrtho.norm_add, IsStarOrtho.norm_sub]
@@ -4761,6 +5900,14 @@ def:hilbert-module:
       over the opposite algebra. The norm is part of the structure, with ‖x‖² = ‖⟨x, x⟩‖. The class does not
       ask that the module be complete, and it does not define full modules.
     checked: 2026-12-24
+  - decl: [CStarModule.IsFull, CStarModule.isFull_mulOpposite_iff_dense]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition of a full module: the closed ideal generated by the inner products is the whole algebra.
+      The second declaration says for right modules that this means that the inner products span a dense
+      subspace.
+    checked: 2026-12-26
 
 thm:module-cauchy-schwarz:
   - decl: [CStarModule.inner_mul_inner_swap_le, CStarModule.norm_inner_le]
@@ -4777,6 +5924,15 @@ prop:hilbert-module-norm:
       The first two declarations say that the norm is a norm. The third one is (2), and the last one is (3).
       The completion and the approximate units, in (4) and (5), are not treated.
     checked: 2026-12-24
+  - decl: [CStarModule.norm_smul_le, UniformSpace.Completion.instCStarModule, CStarModule.tendsto_op_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the inequality ‖ξb‖ ≤ ‖ξ‖‖b‖ in (1), the second one is the Hilbert module on
+      the completion in (4), and the last one is the first assertion of (5), for every filter that is an
+      approximate unit from the right. With the declarations of Mathlib only the last assertion of (5), that
+      ξ1 = ξ, is not stated.
+    checked: 2026-12-26
 
 ex:hilbert-modules:
   - decl: [WithCStarModule.inner_def, WithCStarModule.instCStarModuleComplex]
@@ -4786,6 +5942,13 @@ ex:hilbert-modules:
       other side. The second one says that an inner product space is a module over ℂ. Right ideals and the
       module C(X, H) are not treated.
     checked: 2026-12-24
+  - decl: TauCeti.CStarSubmodule.ofRightIdeal
+    source: tauceti
+    match: partial
+    note: >-
+      A right ideal of a C*-algebra as a submodule of the algebra with the inner product a*b, for the last
+      assertion of (2). The module C(X, H) of (3) was not found.
+    checked: 2026-12-26
 
 prop:hilbert-module-sums:
   - decl: [WithCStarModule.pi_inner, WithCStarModule.pi_norm_sq, WithCStarModule.norm_apply_le_norm, WithCStarModule.pi_norm_le_sum_norm]
@@ -4794,6 +5957,57 @@ prop:hilbert-module-sums:
       The declarations treat finite direct sums. The upper bound for the norm is the sum of the norms ‖ξⱼ‖,
       which is weaker than the bound in (1). Infinite direct sums, in (2), are not treated.
     checked: 2026-12-24
+
+ex:hilbert-module-complement:
+  - decl: [TauCeti.CStarSubmodule.vanishingAt, TauCeti.CStarSubmodule.orthogonal_vanishingAt, TauCeti.CStarSubmodule.not_isOrthogonallyComplemented_vanishingAt_unitInterval]
+    source: tauceti
+    match: same
+    note: >-
+      The submodule of the functions that vanish at a point x₀ of a compact Hausdorff space X, as a submodule
+      of the right module C(X). If X ∖ {x₀} is dense, then its orthogonal complement is 0. The last
+      declaration is the assertion of the example, for X = [0, 1] and x₀ = 0.
+    checked: 2026-12-26
+
+def:adjointable-operator:
+  - decl: [TauCeti.AdjointableMap, TauCeti.AdjointableMap.exists_coe_eq_iff, LinearMap.IsAdjointPair.unique_right_cstarModule]
+    source: tauceti
+    match: definition
+    note: >-
+      AdjointableMap is the type of the bounded linear operators with a bounded adjoint. The second
+      declaration says that for complete modules every map that has an adjoint, without any assumption of
+      linearity or continuity, is such an operator. The last one is the uniqueness of the adjoint. The inner
+      product is conjugate-linear in the first variable, as on the page. The algebra acts on the left, and the
+      right modules of the page are the modules over the opposite algebra.
+    checked: 2026-12-26
+
+thm:adjointable-operators:
+  - decl: [TauCeti.AdjointableMap.exists_coe_eq_iff, TauCeti.AdjointableMap.map_smul_coeff, TauCeti.AdjointableMap.adjoint_adjoint, TauCeti.AdjointableMap.norm_adjoint_comp_self, TauCeti.AdjointableMap.norm_adjoint, TauCeti.AdjointableMap.instCStarAlgebra]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are (1): an adjointable map is a bounded linear operator, it commutes with
+      the action of the algebra, its adjoint is adjointable with t** = t, and ‖t*t‖ = ‖t‖² = ‖t*‖². The last
+      one is the C*-algebra with unit in (2).
+    checked: 2026-12-26
+
+prop:adjointable-positive:
+  - decl: [TauCeti.AdjointableMap.nonneg_iff_forall_inner_nonneg, TauCeti.AdjointableMap.inner_map_map_le_norm_sq_smul]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2).
+    checked: 2026-12-26
+
+prop:module-compact-operators:
+  - decl: [TauCeti.AdjointableMap.rankOne, TauCeti.AdjointableMap.star_rankOne, TauCeti.AdjointableMap.mul_rankOne, TauCeti.AdjointableMap.rankOne_mul, TauCeti.AdjointableMap.compactOperator, TauCeti.AdjointableMap.compactOperatorIdeal, TauCeti.AdjointableMap.isClosed_compactOperatorIdeal, TauCeti.AdjointableMap.compactOperatorMulOppositeStarAlgEquiv, TauCeti.AdjointableMap.mulLeft_one, TauCeti.AdjointableMap.mulLeft_mem_compactOperator]
+    source: tauceti
+    match: same
+    note: >-
+      The operators θ, their adjoints and products, and the closed ideal of the compact operators are (1).
+      compactOperatorMulOppositeStarAlgEquiv is the *-isomorphism b ↦ L_b in (2), for the algebra as a right
+      module over itself. If the algebra has a unit, the last two declarations say that the identity is a
+      compact operator, so that all adjointable operators are compact.
+    checked: 2026-12-26
 
 # 107 Matrices over a C*-algebra
 
@@ -4815,6 +6029,13 @@ thm:matrices-cstar-algebra:
       bound in (3) and the agreement of the norm topology with the convergence of the entries. The image in
       (1), the uniqueness of the norm, and the upper bound in (3) are not in these declarations.
     checked: 2026-12-24
+  - decl: CStarMatrix.norm_le_sum_norm_entry
+    source: tauceti
+    match: partial
+    note: >-
+      The upper bound in (3). With the declarations of Mathlib only the image of a ↦ L_a in (1) and the
+      uniqueness of the norm in (2) remain, and the latter is Corollary~\ref{cor:unique-norm}.
+    checked: 2026-12-26
 
 prop:matrix-homomorphisms:
   - decl: [CStarMatrix.mapₙₐ, CStarMatrix.map_injective]
@@ -4823,6 +6044,41 @@ prop:matrix-homomorphisms:
       The declarations give the homomorphism in (1), and its injectivity for an injective map. Items (2) and
       (3) are not stated.
     checked: 2026-12-24
+  - decl: [NonUnitalStarAlgHom.isCompleteIsometry, CStarMatrix.norm_le_iff_forall_sum_norm_sq_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that for an injective *-homomorphism φ all maps φₙ are isometric, which
+      completes (1). The second one is (3) for the algebra of all bounded operators on H: ‖a‖ ≤ C if and only
+      if the operator given by a on Hⁿ has norm at most C. With the first declaration it gives (3) for every
+      C*-subalgebra. Item (2) was not found as a statement. Close to it is
+      TauCeti.CStarAlgebra.isExact_cstarMatrix_complex, by which the minimal tensor product with the matrix
+      algebra Mₙ(ℂ) is exact.
+    checked: 2026-12-26
+
+ex:matrix-norms:
+  - decl: CStarMatrix.norm_ofMatrix_diagonal
+    source: tauceti
+    match: partial
+    note: >-
+      The norm of a diagonal matrix, the second assertion of (1). The other items were not found.
+    checked: 2026-12-26
+
+thm:positive-matrices:
+  - decl: CStarMatrix.nonneg_iff_forall_sum_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (2). The decomposition in (3) was not found.
+    checked: 2026-12-26
+
+cor:gram-matrices:
+  - decl: [CStarMatrix.gram, CStarMatrix.gram_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first assertion, for right modules. The second one, on the vectors tξⱼ, is not stated.
+    checked: 2026-12-26
 
 # 108 Positive linear maps
 
@@ -4849,6 +6105,14 @@ thm:positive-map-norm:
     note: >-
       The inequality ‖u(x)‖ ≤ ‖u(1)‖‖x‖ for positive elements x only.
     checked: 2026-12-24
+  - decl: [TauCeti.IsNPositive.opNorm_eq_norm_map_one, TauCeti.isNPositive_of_commDomain, TauCeti.isNPositive_of_commCodomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation ‖u‖ = ‖u(1)‖ for 2-positive maps. By the other two declarations every positive map is
+      2-positive if A or B is commutative. For positive maps between arbitrary C*-algebras the equation was
+      not found.
+    checked: 2026-12-26
 
 cor:positive-functional-norm:
   - decl: [ContinuousLinearMap.monotone_iff_opNorm_eq_map_one, ContinuousLinearMap.monotone_iff_tendsto_nhds_opNorm]
@@ -4864,6 +6128,12 @@ prop:positive-functional-estimates:
     note: >-
       The declaration is the first inequality. The equation for ‖f + g‖ is not stated.
     checked: 2026-12-24
+  - decl: PositiveContinuousLinearMap.opNorm_add
+    source: tauceti
+    match: partial
+    note: >-
+      The equation ‖f + g‖ = ‖f‖ + ‖g‖. With the declaration of Mathlib this gives the whole statement.
+    checked: 2026-12-26
 
 prop:homomorphism-order:
   - decl: [StarRingHomClass.instOrderHomClass, NonUnitalStarAlgHom.map_le_map_iff, NonUnitalStarAlgHom.toOrderEmbedding]
@@ -4873,6 +6143,27 @@ prop:homomorphism-order:
       treat injective *-homomorphisms of C*-algebras. In a C*-algebra the relation a ≤ b makes sense only if b
       - a is self-adjoint.
     checked: 2026-12-24
+
+thm:kadison-schwarz:
+  - decl: [TauCeti.IsNPositive.star_map_mul_map_le_of_norm_map_one_le_one, TauCeti.IsNPositive.star_map_mul_map_le, CompletelyPositiveMap.star_map_mul_map_le_of_opNorm_le_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the statement for an algebra A with unit, and the second one is the inequality
+      u(x)*u(x) ≤ ‖u(1)‖u(x*x) for every 2-positive map on such an algebra. The last one treats completely
+      positive contractions on an algebra that need not have a unit. The statement for 2-positive maps on an
+      algebra without unit was not found.
+    checked: 2026-12-26
+
+cor:order-isomorphism-matrices:
+  - decl: [TauCeti.IsNPositive.star_map_mul_map_le_of_map_one, TauCeti.IsNPositive.map_mul_of_map_star_mul_self_eq]
+    source: tauceti
+    match: related
+    note: >-
+      The Kadison–Schwarz inequality for a 2-positive map with u(1) = 1, and the theorem of Choi: if u(x*x) =
+      u(x)*u(x), then u(yx) = u(y)u(x) for every y. The inequality for u and for its inverse gives the
+      hypothesis of the second declaration for every x, and so the corollary, which itself was not found.
+    checked: 2026-12-26
 
 def:lipschitz-domain:
   - decl: [Set.IsLipschitzDomain, Set.IsLipschitzChart]
@@ -6358,14 +7649,14 @@ cor:functional-calculus-parameters:
     checked: 2026-12-25
 
 prop:functional-calculus-integrals:
-  - decl: [cfc_integral, cfc_integral', integrable_cfc]
+  - decl: [cfc_integral, cfc_integral', integrable_cfc, cfcₙ_integral]
     match: partial
     note: >-
       Mathlib uses the Bochner integral of functions with values in A. The first declaration assumes that F is
       continuous in both variables. The second one assumes that x ↦ F_x is integrable as a function with
       values in C(σ(a)). The formula with functionals and the inequality for the norm follow from the
-      properties of the Bochner integral.
-    checked: 2026-12-25
+      properties of the Bochner integral. The last declaration is the first one for algebras without unit.
+    checked: 2026-12-26
 
 prop:integrals-order:
   - decl: MeasureTheory.integral_monotoneOn_of_integrand_ae
@@ -6391,6 +7682,15 @@ prop:absolute-value-cstar-rules:
     note: >-
       The declarations are (1), (2), and (5). Items (3) and (4) are not stated.
     checked: 2026-12-25
+  - decl: [Units.isStrictlyPositive_sqrt_star_mul, Units.polarUnitary, Units.polarUnitary_mul_sqrt_star_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4): the absolute value of an invertible element a is positive and invertible, and a is the
+      product of the unitary element Units.polarUnitary a and the absolute value. Item (3) was not found as a
+      statement. It follows from NonUnitalStarAlgHom.map_cfcₙ in Mathlib, by which *-homomorphisms commute
+      with the functional calculus, because the absolute value of a is defined as the square root of a*a.
+    checked: 2026-12-26
 
 prop:absolute-value-normal:
   - decl: [CFC.abs_eq_cfcₙ_coe_norm, CFC.quasispectrum_abs, CFC.commute_abs_self, CFC.abs_star, Commute.cfcAbs_cfcAbs, Commute.cfcAbs_mul_eq]
@@ -6423,6 +7723,14 @@ thm:powers-rules:
       The declarations are the separate rules. The continuity is stated for a fixed exponent, but not for the
       exponent and the element together.
     checked: 2026-12-25
+  - decl: CFC.continuousOn_rpow_prod
+    source: tauceti
+    match: partial
+    note: >-
+      The last assertion of (5): the map (t, a) ↦ a^t is continuous on the product of ℝ and the set of the
+      positive invertible elements. With the declarations of Mathlib only the continuity in both variables for
+      all positive elements, in (4), is not stated.
+    checked: 2026-12-26
 
 prop:powers-commuting:
   - decl: Commute.mul_nonneg
@@ -6455,6 +7763,14 @@ prop:logarithm-rules:
       The declarations say that log(a) is self-adjoint, that log(ra) = (log r)1 + log(a) for r > 0, and that
       log(a^n) = n log(a) for natural numbers n. The other claims are not stated.
     checked: 2026-12-25
+  - decl: [CFC.rpow_eq_exp_smul_log, CFC.log_mul_of_commute]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is a^t = exp(t log(a)) for all real t, which gives log(a^t) = t log(a). The second
+      one is log(ab) = log(a) + log(b) for commuting positive invertible elements. With the declarations of
+      Mathlib the spectrum and the norm of log(a) in (1) and the series in (4) are not stated.
+    checked: 2026-12-26
 
 prop:logarithm-limit:
   - decl: CFC.tendsto_cfc_rpow_sub_one_log
@@ -6968,6 +8284,14 @@ def:product-normed-algebras:
     note: >-
       The product is lp A ∞, with the operations in each coordinate. The direct sum is not defined in Mathlib.
     checked: 2026-12-25
+  - decl: [lp.c0Ideal, lp.c0Sum]
+    source: tauceti
+    match: definition
+    note: >-
+      The direct sum: the families whose norms tend to 0 along the cofinite filter. lp.c0Ideal is a two-sided
+      ideal of the product of a family of normed rings, and lp.c0Sum is the same set as a *-subalgebra of the
+      product of a family of C*-algebras.
+    checked: 2026-12-26
 
 prop:product-normed-algebras:
   - decl: [lp.nonUnitalNormedRing, lp.nonUnitalNormedCommRing, lp.inftyNormedRing, lp.inftyNormedAlgebra, lp.completeSpace]
@@ -6976,6 +8300,14 @@ prop:product-normed-algebras:
       The declarations are the claims on the product, in one direction. For algebras with units they assume
       that the units have norm 1. The direct sum is not treated.
     checked: 2026-12-25
+  - decl: [lp.c0Ideal, lp.isClosed_c0Ideal, TauCeti.closure_finite_support_eq_tendsto_cofinite]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2): the direct sum is a closed ideal of the product, and it is the closure of the set of the
+      families with finite support. Item (3) is contained in the declarations of Mathlib only for units of
+      norm 1, and item (4) was not found.
+    checked: 2026-12-26
 
 prop:product-cstar-algebras:
   - decl: [lp.inftyStarRing, lp.inftyCStarRing, lp.inftyNormedRing]
@@ -6984,6 +8316,14 @@ prop:product-cstar-algebras:
       The declarations are the involution, the C*-identity, and the unit of the product. The direct sum is not
       treated.
     checked: 2026-12-25
+  - decl: [lp.c0Sum, lp.isClosed_c0Sum, lp.evalNonUnitalStarAlgHom, lp.c0SumSingle]
+    source: tauceti
+    match: partial
+    note: >-
+      The direct sum is a closed *-subalgebra of the product, hence a C*-algebra. The last two declarations
+      are the *-homomorphisms πᵢ on the product and ιᵢ into the direct sum. With the declarations of Mathlib
+      this gives the whole statement.
+    checked: 2026-12-26
 
 ex:bounded-families-algebra:
   - decl: [lpBCFₗᵢ, RingEquiv.lpBCF, AlgEquiv.lpBCF]
@@ -6992,6 +8332,34 @@ ex:bounded-families-algebra:
       The declarations identify ℓ^∞(I,E) with the bounded continuous functions on the discrete space I, as
       normed spaces, as rings, and as algebras. The space c_0(I,E) is not treated.
     checked: 2026-12-25
+
+prop:product-cstar-universal:
+  - decl: [lp.liftNonUnitalStarAlgHom, lp.evalNonUnitalStarAlgHom_comp_liftNonUnitalStarAlgHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is a bijection of the families of *-homomorphisms from B to the algebras Aᵢ onto
+      the *-homomorphisms from B to the product, whose inverse sends a homomorphism to its coordinates. This
+      is the existence and the uniqueness.
+    checked: 2026-12-26
+  - decl: NonUnitalStarAlgHom.isometry
+    match: partial
+    note: >-
+      An injective *-homomorphism of C*-algebras is isometric. This is the last assertion, because φ is
+      injective if the maps φᵢ separate the points of B. With the declarations of Tau Ceti this gives the
+      whole statement.
+    checked: 2026-12-26
+
+thm:product-modulo-sum:
+  - decl: [lp.norm_mk_c0Ideal, lp.QuotientC0.instCStarAlgebra, lp.QuotientC0.norm_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that the norm of the class of a in the quotient of the product of normed
+      rings by the direct sum is the limit superior of the norms ‖aᵢ‖ along the cofinite filter. This is (1)
+      for normed rings and the formula in (2). The other two are (2) for C*-algebras with units. Families of
+      normed spaces, in (1), are not treated.
+    checked: 2026-12-26
 
 # Normed chain complexes: the seminorm on homology for simplicial chains.
 def:homology-seminorm:
