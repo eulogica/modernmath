@@ -81,19 +81,23 @@ it opens on:
 >
 > Show this page in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
 > or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
+>
+> To cite this page, use its permanent tag, [03D20+partial-recursive-functions](https://modernmath.com/latex/tag/03D20+partial-recursive-functions.html).
 
-* **The codes** come one to a line, the primary code first, then the secondary codes, each
+* **The subjects** are the codes of the page, one to a line, the primary code first, then the secondary codes, each
   with the title of its class in MSC2020 and a link to the page of the class. No word says
   which is primary and nothing separates them.
 * **The graph** is the dependency graph of the page's area, opened at the page, with no
   caption.
-* **The last line** links to the page in the full graph of its area and in the atlas.
+  The line under it links to the page in the full graph of its area and in the atlas.
   There is no link to the tree of ModernMath.
+* **The tag** is the name by which to cite the page: it leads there for ever, even if the page
+  gets another code.
 
 The introduction of an area, such as
 [functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
-once the area holds pages: the code of the area, the graph of the area, and links to the
-full graph and to the area in the atlas.
+once the area holds pages: the code of the area, the graph of the area, links to the
+full graph and to the area in the atlas, and the tag of the introduction.
 
 The build writes all of it, so do not write it in the sources. The codes come from the
 page's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
@@ -183,8 +187,8 @@ old ones, help them find the right page and understand it.
   destination page, exact fragment). Compare the published HTML from both versions;
   unknown fragments stay on the original page. Test actual navigation before merging.
 
-The rest is written by the build, so do not add it by hand: the dropdown of MSC2020 codes
-and dependency graph under the title, descriptions taken from the opening, dates of the
+The rest is written by the build, so do not add it by hand: the dropdown "Subjects, graph,
+tag" under the title, descriptions taken from the opening, dates of the
 last change, the sitemap, the Markdown copies, the data of the
 statements, and the licence.
 
