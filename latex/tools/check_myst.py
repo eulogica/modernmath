@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-r"""Find LaTeX that stands outside formulas in the MyST pages, where readers would see it, and text
-after a list that MyST shows as part of the list.
+r"""Find LaTeX that stands outside formulas in the MyST pages, where readers would see it, text after
+a list that MyST shows as part of the list, and line breaks that take a part of the next line.
 
 MyST typesets LaTeX in formulas only. Elsewhere it shows a command as it is written, and it
 drops the backslash before a punctuation mark, so that Fr\'ed\'eric becomes Fr'ed'eric.
@@ -22,6 +22,16 @@ It also compares the pages with their LaTeX versions and finds
 * list: text that follows a list in LaTeX, but stands in its last item on the MyST page. MyST
   takes a line straight after a list, or an indented one, as a part of the last item, so that the
   conclusion of a theorem becomes a part of its last condition.
+
+In the formulas of both versions it finds what the LaTeX site reads as a part of the line break before
+it. plasTeX leaves out the spaces, the ends of lines and the comments after \\, so that this can also
+be what begins the next line:
+
+* bracket: a [ after \\ that holds no length, as in \\[e,c]. MathJax shows "Bracket argument to \\
+  must be a dimension" in place of the whole formula. pdfLaTeX does not complain, nor does a test of
+  the formulas in the sources, where the bracket still stands in a line of its own. {}[e,c] is safe;
+* star: a * after \\ and a space, a comment or the end of the line. \\* is a line break too, and so
+  the * vanishes, without a message. {}* is safe.
 
 It splits a page into blocks, and a block into text, formulas and code, by the rules of mystmd
 (markdown-it with its plugins), because these rules decide what is a formula:
@@ -100,6 +110,28 @@ FAULT = re.compile(r"""
   | (?P<formula>\$ | [_^]\{)
   | (?P<label>\ufffc[ ]*\([\w.:]+-[\w.:-]+\)[ ]*$)
 """, re.X | re.M)
+# A line break in a formula, with a star or a bracket that is read as a part of it. The lengths that are
+# allowed in the bracket are those that MathJax knows, and \jot, which it does not know.
+BREAK = re.compile(r"""
+    \\\\ (?: (?:\s | %[^\n]*\n)+ (?P<star>\*)
+          | \*? (?:\s | %[^\n]*\n)*
+            (?P<bracket>\[) (?! \s* [-+]? \s* (?: (?:\d+(?:[.,]\d*)?|[.,]\d+) \s* (?:pt|em|ex|mu|px|mm|cm|in|pc)
+                                          | [\d.,]* \s* \\jot) \s* \] ) )
+  | \\. | %[^\n]*
+""", re.X | re.S)
+# The formulas of a LaTeX file, and the comments, commands and verbatim text that could be taken for one.
+FORMULA = re.compile(r"""
+    % [^\n]*
+  | \\begin\{(verbatim|lstlisting|comment)(\*?)\} .*? \\end\{\1\2\}
+  | \\verb(?![A-Za-z])\*?(.) .*? \3
+  | (?P<formula> \\\[ (?:[^\\] | \\[^\]])* \\\]
+      | \\\( (?:[^\\] | \\[^)])* \\\)
+      | \$\$ (?:[^$\\] | \\. | \$(?!\$))* \$\$
+      | \$ (?:[^$\\] | \\.)+ \$
+      | \\begin\{((?:equation|align|alignat|gather|multline|flalign|eqnarray|displaymath|math)\*?)\} .*?
+        \\end\{\5\} )
+  | \\.
+""", re.X | re.S)
 ADVICE = {
     "reference": "write {prf:ref}`thm-a`, [](#sec-a), {eq}`eq-a` or {cite:p}`Key` (AGENTS.md, \"MyST version\")",
     "accent": "write the letter itself, such as é or Č",
@@ -109,6 +141,9 @@ ADVICE = {
     "label": "MyST shows this label as text: leave a blank line before the display",
     "list": "in LaTeX this text follows the list, and MyST shows it as part of the last item: leave a blank "
             "line before it, and do not indent it",
+    "bracket": "the LaTeX site reads the bracket after \\\\ as a length, and shows an error in place of the "
+               "formula: write {}[ (a length is a number with a unit, such as \\\\[2pt])",
+    "star": "the LaTeX site reads the * after \\\\ as a part of the line break, and leaves it out: write {}*",
 }
 
 # The parts of a LaTeX file that matter for the words of a page and for its lists.
@@ -134,20 +169,26 @@ Piece = collections.namedtuple("Piece", "line text cut follows plain depth", def
 
 
 class Page:
-    """The pieces of text of a page or of the body of a directive, by the rules of mystmd for blocks.
-    A method that reads a block returns the line after it."""
+    """The pieces of text of a page or of the body of a directive, by the rules of mystmd for blocks,
+    and the formulas that are blocks, each with its first line. A method that reads a block returns the
+    line after it."""
 
-    def __init__(self, lines, first, pieces, follows=False, depth=0):
+    def __init__(self, lines, first, pieces, formulas, follows=False, depth=0):
         self.lines = [line.expandtabs(4).rstrip() for line in lines]
         self.text = [line.strip() for line in self.lines]
         self.column = [len(line) - len(text) for line, text in zip(self.lines, self.text)]
-        self.first, self.pieces, self.follows, self.depth = first, pieces, follows, depth
+        self.first, self.pieces, self.formulas, self.follows, self.depth = first, pieces, formulas, follows, depth
         self.definitions = 0   # how many definitions of a definition list are open
         self.blocks(0, len(lines), 0)
 
     def add(self, i, text, cut=None, plain=""):
         follows = bool(self.text[i - 1]) if i else self.follows
         self.pieces.append(Piece(self.first + i, text, cut, follows, plain, self.depth))
+
+    def formula(self, i, end):
+        """Keep the lines from i on, up to the line end, as a formula."""
+        self.formulas.append((self.first + i, "\n".join(self.text[i:end])))
+        return end
 
     def blocks(self, i, end, indent):
         """The blocks from line i on that are indented by indent or more: the content of a list item,
@@ -169,9 +210,9 @@ class Page:
         if m := FENCE.match(text):
             return self.fence(i, end, indent, *m.groups())
         if text.startswith("$$") and (k := self.display(i, end)):
-            return k
+            return self.formula(i, k)
         if (m := ENVIRONMENT.match(text)) and (k := self.environment(i, m.group(1))):
-            return k
+            return self.formula(i, k)
         opens = OPENS.match(text)
         kind = opens.lastgroup if opens else ""
         if kind in ("comment", "break", "target", "rule"):
@@ -186,7 +227,7 @@ class Page:
                     break
                 k += 1
             lines = [re.sub(r"^> ?", "", line) for line in self.text[i:k]]
-            Page(lines, self.first + i, self.pieces, i > 0 and bool(self.text[i - 1]), self.depth)
+            Page(lines, self.first + i, self.pieces, self.formulas, i > 0 and bool(self.text[i - 1]), self.depth)
             return k
         if kind == "footnote":
             self.text[i], self.column[i] = text[opens.end():].lstrip(), indent + 4
@@ -283,6 +324,8 @@ class Page:
                 self.add(i, body, plain="::: without the name of a directive opens code")
             return after
         name, argument = m.groups()
+        if name == "math":
+            self.formula(i + 1, k)
         if name not in ADDRESS and argument:
             self.add(i, argument)
         start = i + 1
@@ -294,7 +337,7 @@ class Page:
             start += 1
         if name not in LITERAL and start < k:
             Page([line[min(self.column[i], len(line) - len(line.lstrip())):] for line in self.lines[start:k]],
-                 self.first + start, self.pieces, depth=self.depth)
+                 self.first + start, self.pieces, self.formulas, depth=self.depth)
         return after
 
     def html(self, i, end, indent):
@@ -360,9 +403,10 @@ def blank(text):
     return re.sub(r"[^\n]", " ", text)
 
 
-def shown(text):
+def shown(text, formulas=None):
     """The text of a piece, with spaces for its formulas, its code, its tags, the names of its roles,
-    the addresses of its links and the marks that are escaped. A $ that remains opens no formula."""
+    the addresses of its links and the marks that are escaped. A $ that remains opens no formula. The
+    formulas go to the list formulas, each with its place in the text."""
     out, at, brackets = [], 0, 0
     while m := SPECIAL.search(text, at):
         k, c = m.start(), m.group(0)
@@ -380,6 +424,8 @@ def shown(text):
             mark = "$$" if text.startswith("$$", k) else "$"
             if end := closing(text, k + len(mark), mark):
                 to, instead = end, blank(text[k:end - 1]) + (DISPLAY if mark == "$$" else " ")
+                if formulas is not None:
+                    formulas.append((k, text[k:end]))
         elif c == "`":
             run = re.compile(r"`+").match(text, k).group(0)
             to, instead = k + len(run), run
@@ -390,6 +436,8 @@ def shown(text):
             if role.group(1).split()[0] not in ("math", "code", "raw"):   # the words of a reference are text
                 a, b = role.start(3) - k, role.end(3) - k
                 instead = instead[:a] + role.group(3) + instead[b:]
+            elif formulas is not None and role.group(1) == "math":
+                formulas.append((k, role.group(0)))
         elif c == "<" and (tag := HTML.match(text, k)):
             to, instead = tag.end(), blank(tag.group(0))
         elif c == "]" and brackets:
@@ -401,8 +449,9 @@ def shown(text):
     return "".join(out) + text[at:]
 
 
-def pieces(text):
-    """The pieces of text of a page, its front matter first."""
+def pieces(text, formulas):
+    """The pieces of text of a page, its front matter first. The formulas that are blocks go to the list
+    formulas, each with its first line."""
     found = []
     lines = text.split("\n")
     first = 0
@@ -410,17 +459,38 @@ def pieces(text):
         first = rest.index("---") + 2
         found += [Piece(n, line.replace('\\"', "  "), plain="the front matter is plain text")
                   for n, line in enumerate(lines[1:first - 1], 2)]
-    Page(lines[first:], first + 1, found)
+    Page(lines[first:], first + 1, found, formulas)
+    return found
+
+
+def tex_formulas(source):
+    """The formulas of a LaTeX file, each with its first line."""
+    return [(source.count("\n", 0, m.start()) + 1, m.group(0))
+            for m in FORMULA.finditer(source) if m.group("formula") and "\\\\" in m.group(0)]
+
+
+def line_breaks(formulas):
+    """The line breaks that take a bracket or a star from what follows them, as faults() gives them."""
+    found = []
+    for line, formula in formulas:
+        for m in BREAK.finditer(formula) if "\\\\" in formula else ():
+            if kind := m.lastgroup:
+                at = m.start(kind)
+                words = " ".join(formula[max(0, m.start() - 30):at + 40].split())
+                found.append((line + formula.count("\n", 0, at), kind, words, ADVICE[kind]))
     return found
 
 
 def faults(text):
-    """[(line, kind, words, advice)] for the LaTeX outside formulas in the text of a page."""
-    found = []
+    """[(line, kind, words, advice)] for the LaTeX outside formulas in the text of a page, and for the
+    line breaks in its formulas."""
+    found, formulas = [], []
     broken = False   # whether a formula was cut just before: its other half is not a new fault
-    for piece in pieces(text):
+    for piece in pieces(text, formulas):
         broken = broken and piece.follows
-        seen = piece.text if piece.plain else shown(piece.text)
+        inside = []
+        seen = piece.text if piece.plain else shown(piece.text, inside)
+        formulas += [(piece.line + piece.text.count("\n", 0, at), formula) for at, formula in inside]
         for m in FAULT.finditer(seen) if "\\" in seen or "$" in seen or "{" in seen or DISPLAY in seen else ():
             kind, dollar = m.lastgroup, m.group(0) == "$"
             if dollar and broken:
@@ -437,7 +507,7 @@ def faults(text):
             if dollar:   # what follows it is a formula, or half of one
                 broken = not piece.plain
                 break
-    return found
+    return sorted(found + line_breaks(formulas), key=lambda fault: fault[0])
 
 
 def after_lists(source):
@@ -465,7 +535,7 @@ def in_lists(text, source):
     if not after:
         return [], []
     words = []   # the words of the page, each with its line and the number of the lists around it
-    for piece in pieces(text):
+    for piece in pieces(text, []):
         seen = shown(ROLE.sub(lambda m: blank(m.group(0)), piece.text))
         words += [(m.group(0).lower(), piece.line + seen.count("\n", 0, m.start()), piece.depth)
                   for m in WORD.finditer(seen)]
@@ -500,6 +570,13 @@ def main(argv):
     if missing := [path.relative_to(MYST) for path in pages if not path.is_file()]:
         sys.exit("no such page: " + ", ".join(map(str, missing)))
     count = collections.Counter()
+
+    def report(name, found):
+        for line, kind, words, advice in found:
+            print(f"{name}:{line}: {kind}: …{words}…: {advice}")
+            count[kind] += 1
+
+    sources = [] if argv else sorted(LATEX.rglob("*.tex"))
     for path in pages:
         name, text = f"myst/{path.relative_to(MYST).as_posix()}", path.read_text(encoding="utf-8")
         found, missing = faults(text), []
@@ -507,15 +584,18 @@ def main(argv):
         if path.parent != MYST and source.is_file():
             moved, missing = in_lists(text, source.read_text(encoding="utf-8"))
             found += moved
-        for line, kind, words, advice in found:
-            print(f"{name}:{line}: {kind}: …{words}…: {advice}")
-            count[kind] += 1
+            sources += [source] if argv else []
+        report(name, found)
         for words in missing:   # no fault by itself: the two versions differ in a word there
             print(f"{name}: not compared: the text after a list in LaTeX, …{words}…, is not on the page")
+    for path in sources:
+        report(f"latex/entries/{path.relative_to(LATEX).as_posix()}",
+               line_breaks(tex_formulas(path.read_text(encoding="utf-8"))))
     if count:
-        sys.exit("Faults in the MyST pages (latex/tools/check_myst.py): "
+        sys.exit("Faults in the pages (latex/tools/check_myst.py): "
                  + ", ".join(f"{n} {kind}" for kind, n in count.most_common()))
-    print(f"No LaTeX outside formulas, and no text drawn into a list, on the {len(pages)} MyST pages")
+    print(f"No LaTeX outside formulas, and no text drawn into a list, on the {len(pages)} MyST pages; no line "
+          f"break that takes a part of the next line there or in the {len(sources)} LaTeX files")
 
 
 if __name__ == "__main__":

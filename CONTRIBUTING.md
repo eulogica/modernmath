@@ -126,7 +126,7 @@ cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<area>/, myst/<area>/ and references/*.bib
 # (and, for a new entry, add its line to msc/entries.tsv)
-python3 latex/tools/check_myst.py   # LaTeX outside formulas, and text drawn into a list, in the MyST files
+python3 latex/tools/check_myst.py   # LaTeX outside formulas, text drawn into a list, and [ or * after \\ in formulas
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"

@@ -674,8 +674,12 @@ way upstream").
 * Leave a blank line after a list, and do not indent the text that follows it. Otherwise MyST
   shows this text as part of the last item, such as the conclusion of a theorem as part of its
   last condition.
-  `python3 latex/tools/check_myst.py [PAGE ...]` finds all this in a few seconds: run it before
-  you push.
+* In both versions, a line of a formula that comes after `\\` and begins with `[` or `*` begins with
+  `{}[` or `{}*` instead. The LaTeX site joins the lines: MathJax takes `\\[e,c]` for a line break
+  with a length and shows an error in place of the whole formula, and the `*` of `\\*` vanishes.
+  Lengths, such as `\\[2pt]`, are right.
+* `python3 latex/tools/check_myst.py [PAGE ...]` finds all this in a few seconds, in the MyST pages
+  and in the formulas of the LaTeX files: run it before you push.
 * There are no dependency lists or permanent tags in this version.
 * Do not write numbers in the MyST files. Before `myst build`,
   `myst/tools/site_map.py` gives every statement the number of its LaTeX twin
@@ -882,7 +886,8 @@ way upstream").
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
   --base`); if LaTeX stands outside formulas in a MyST page, or the text after a list
-  stands in its last item there (`latex/tools/check_myst.py`, in the first minutes of the build); if a MyST statement has no LaTeX twin or
+  stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
+  (`latex/tools/check_myst.py`, in the first minutes of the build); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title, a stray `\label` or an accent written as a command, a `\ref` shows as "??", or a formula of the
