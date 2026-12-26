@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14770 | 3543 | 0 | 18313 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14812 | 3543 | 0 | 18355 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -3032,6 +3032,20 @@ group.
 | `ExtremallyDisconnected` | Mathlib | class | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 45 | `def:extremally-disconnected` | Mathlib |  |
 | `ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 209 | `prop:extremally-disconnected-criteria` | Mathlib |  |
 | `ExtremallyDisconnected.homeoCompactToT2` | Mathlib | def | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 248 | `lem:irreducible-homeomorphism` | Mathlib |  |
+| `FDRep.average_char_eq_finrank_invariants` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 218 | `lem:average-character-invariants` | Mathlib |  |
+| `FDRep.char_conj` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 201 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_dual` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 205 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.char_iso` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 188 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_linHom` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 209 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.char_one` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 179 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `FDRep.char_orthonormal` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 252 | `thm:orthogonality-of-irreducible-characters` | Mathlib |  |
+| `FDRep.char_tensor` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 184 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `FDRep.character` | Mathlib | def | `Mathlib/RepresentationTheory/Character.lean`, line 172 | `def:finite-group-representation-character` | Mathlib |  |
+| `FDRep.dualTensorIsoLinHom` | Mathlib | def | `Mathlib/RepresentationTheory/FDRep.lean`, line 209 | `prop:representation-dual-tensor-hom` | Mathlib |  |
+| `FDRep.isIntegral_character` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 213 | `prop:finite-group-character-values-integral` | Mathlib |  |
+| `FDRep.scalar_product_char_eq_finrank_equivariant` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 230 | `prop:character-inner-product-intertwiner-dimension` | Mathlib |  |
+| `FDRep.simple_iff_char_is_norm_one` | Mathlib | lemma | `Mathlib/RepresentationTheory/FinGroupCharZero.lean`, line 121 | `cor:irreducibility-character-norm-one` | Mathlib |  |
+| `FDRep.simple_iff_end_is_rank_one` | Mathlib | lemma | `Mathlib/RepresentationTheory/FinGroupCharZero.lean`, line 90 | `lem:irreducible-representation-endomorphism-dimension` | Mathlib |  |
 | `FaithfulSMul` | Mathlib | class | `Mathlib/Algebra/Group/Action/Faithful.lean`, line 47 | `def:transitive-faithful` | Mathlib |  |
 | `FiberBundle` | Mathlib | class | `Mathlib/Topology/FiberBundle/Basic.lean`, line 188 | `def:fibre-bundle` | Mathlib |  |
 | `FiberBundle.Prod.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/FiberBundle/Constructions.lean`, line 106 | `def:pullback-bundle` | Mathlib |  |
@@ -10155,7 +10169,31 @@ group.
 | `Rep.standardComplex.ε` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/Resolution.lean`, line 263 | `def:standard-resolution` | Mathlib |  |
 | `Rep.standardResolution` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/Resolution.lean`, line 324 | `thm:standard-resolution` | Mathlib |  |
 | `Representation.Coinvariants` | Mathlib | def | `Mathlib/RepresentationTheory/Coinvariants.lean`, line 59 | `def:g-module` | Mathlib |  |
+| `Representation.Equiv.dualTensorHom` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 860 | `prop:representation-dual-tensor-hom` | Mathlib |  |
+| `Representation.IntertwiningMap.ker` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 138 | `prop:intertwiner-kernel-image` | Mathlib |  |
+| `Representation.IntertwiningMap.range` | Mathlib | def | `Mathlib/RepresentationTheory/Intertwining.lean`, line 127 | `prop:intertwiner-kernel-image` | Mathlib |  |
+| `Representation.averageMap` | Mathlib | def | `Mathlib/RepresentationTheory/Invariants.lean`, line 129 | `prop:finite-group-invariant-projection` | Mathlib |  |
+| `Representation.card_inv_mul_sum_char_eq_finrank` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 118 | `lem:average-character-invariants` | Mathlib |  |
+| `Representation.card_inv_mul_sum_char_mul_char_eq_finrank` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 129 | `prop:character-inner-product-intertwiner-dimension` | Mathlib |  |
+| `Representation.char_conj` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 94 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_dual` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 98 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.char_iso` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 79 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_linHom` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 102 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.char_one` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 68 | `prop:representation-character-basic-properties` | Mathlib |  |
+| `Representation.char_orthonormal` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 148 | `thm:orthogonality-of-irreducible-characters` | Mathlib |  |
+| `Representation.char_tensor` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 73 | `prop:characters-of-representation-operations` | Mathlib |  |
+| `Representation.character` | Mathlib | def | `Mathlib/RepresentationTheory/Character.lean`, line 60 | `def:finite-group-representation-character` | Mathlib |  |
+| `Representation.dual` | Mathlib | def | `Mathlib/RepresentationTheory/Basic.lean`, line 670 | `def:dual-group-representation` | Mathlib |  |
+| `Representation.dual_apply` | Mathlib | theorem | `Mathlib/RepresentationTheory/Basic.lean`, line 679 | `def:dual-group-representation` | Mathlib |  |
 | `Representation.invariants` | Mathlib | def | `Mathlib/RepresentationTheory/Invariants.lean`, line 76 | `def:g-module` | Mathlib |  |
+| `Representation.isIntegral_character` | Mathlib | theorem | `Mathlib/RepresentationTheory/Character.lean`, line 106 | `prop:finite-group-character-values-integral` | Mathlib |  |
+| `Representation.isProj_averageMap` | Mathlib | theorem | `Mathlib/RepresentationTheory/Invariants.lean`, line 144 | `prop:finite-group-invariant-projection` | Mathlib |  |
+| `Representation.leftRegular` | Mathlib | abbrev | `Mathlib/RepresentationTheory/Basic.lean`, line 402 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.leftRegularMapEquiv` | Mathlib | def | `Mathlib/RepresentationTheory/Equiv.lean`, line 162 | `prop:regular-representation-evaluation` | Mathlib |  |
+| `Representation.leftRegularMapEquiv_symm_single` | Mathlib | lemma | `Mathlib/RepresentationTheory/Equiv.lean`, line 172 | `prop:regular-representation-evaluation` | Mathlib |  |
+| `Representation.linearize` | Mathlib | def | `Mathlib/RepresentationTheory/Action.lean`, line 44 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.linearize_single` | Mathlib | lemma | `Mathlib/RepresentationTheory/Action.lean`, line 49 | `def:permutation-and-regular-representations` | Mathlib |  |
+| `Representation.ofMulAction` | Mathlib | def | `Mathlib/RepresentationTheory/Basic.lean`, line 395 | `def:permutation-and-regular-representations` | Mathlib |  |
 | `Ring.DimensionLEOne` | Mathlib | class | `Mathlib/RingTheory/DedekindDomain/Basic.lean`, line 57 | `def:dedekind-domain` | Mathlib |  |
 | `Ring.DimensionLEOne.of_isIntegral` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/Basic.lean`, line 78 | `cor:integral-chains` | Mathlib |  |
 | `Ring.HasFiniteQuotients.finite_absNorm_le` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 304 | `prop:prime-ideal-norms` | Mathlib |  |
@@ -11164,6 +11202,10 @@ group.
 | `Submultiplicative.lim` | Mathlib | def | `Mathlib/Analysis/Subadditive.lean`, line 47 | `lem:fekete` | Mathlib |  |
 | `Submultiplicative.lim_le_rpow` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 50 | `lem:fekete` | Mathlib |  |
 | `Submultiplicative.tendsto_lim` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 92 | `lem:fekete` | Mathlib |  |
+| `Subrepresentation` | Mathlib | structure | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 32 | `def:subquotient-group-representations` | Mathlib |  |
+| `Subrepresentation.quotient` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 116 | `def:subquotient-group-representations` | Mathlib |  |
+| `Subrepresentation.subrepresentationSubmoduleOrderIso` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 197 | `prop:subrepresentations-group-algebra` | Mathlib |  |
+| `Subrepresentation.toRepresentation` | Mathlib | def | `Mathlib/RepresentationTheory/Subrepresentation.lean`, line 56 | `def:subquotient-group-representations` | Mathlib |  |
 | `Subring.center` | Mathlib | def | `Mathlib/Algebra/Ring/Subring/Basic.lean`, line 360 | `def:centrally-finite` | Mathlib |  |
 | `Subring.centralizer` | Mathlib | def | `Mathlib/Algebra/Ring/Subring/Basic.lean`, line 442 | `def:centrally-finite` | Mathlib |  |
 | `Subring.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Basic.lean`, line 494 | `prop:ring-ideals` | Mathlib |  |
