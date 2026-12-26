@@ -51,6 +51,62 @@
    "start": 40,
    "kind": "def"
   },
+  "AbsolutelyContinuousOnInterval": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 156,
+   "end": 158,
+   "start": 149,
+   "kind": "def"
+  },
+  "AbsolutelyContinuousOnInterval.add": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 207,
+   "end": 214,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.boundedVariationOn": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 359,
+   "end": 442,
+   "start": 358,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.const_smul": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 229,
+   "end": 234,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.integral_deriv_eq_sub": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun",
+   "line": 228,
+   "end": 245,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.smul": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 274,
+   "end": 300,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "AbsolutelyContinuousOnInterval.uniformContinuousOn": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 248,
+   "end": 259,
+   "start": 246,
+   "kind": "theorem"
+  },
   "Absorbent": {
    "file": "Mathlib/Topology/Bornology/Absorbs.lean",
    "module": "Mathlib.Topology.Bornology.Absorbs",
@@ -3333,6 +3389,198 @@
    "end": 41,
    "start": 36,
    "kind": "class"
+  },
+  "BoundedVariationOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "def"
+  },
+  "BoundedVariationOn.bilinear_comp": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 105,
+   "end": 118,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.continuousWithinAt_leftLim": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1046,
+   "end": 1051,
+   "start": 1045,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.continuousWithinAt_variationOnFromTo_inter_Ici_iff": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 284,
+   "end": 296,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.countable_not_continuousAt": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 364,
+   "end": 371,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.exists_tendsto_left": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 843,
+   "end": 850,
+   "start": 842,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.exists_tendsto_right": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 854,
+   "end": 857,
+   "start": 852,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.integrable": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 184,
+   "end": 185,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.mul": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 129,
+   "end": 132,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 225,
+   "end": 231,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.setIntegral_Ioc_rightLim_vectorMeasure_eq_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 235,
+   "end": 241,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.stronglyMeasurable": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 162,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.variation_vectorMeasure_Ioc": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 343,
+   "end": 349,
+   "start": 343,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.variation_vectorMeasure_Ioo_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 517,
+   "end": 520,
+   "start": 517,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.vectorMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 119,
+   "end": 121,
+   "start": 117,
+   "kind": "def"
+  },
+  "BoundedVariationOn.vectorMeasure_Icc": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 178,
+   "end": 183,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.vectorMeasure_Ico": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 192,
+   "end": 198,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.vectorMeasure_Iic": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 235,
+   "end": 261,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.vectorMeasure_Ioc": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 123,
+   "end": 137,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.vectorMeasure_Ioo": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 185,
+   "end": 190,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.vectorMeasure_bilinear_comp_eq": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 161,
+   "end": 172,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.vectorMeasure_bilinear_comp_eq'": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 177,
+   "end": 183,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "BoundedVariationOn.vectorMeasure_singleton": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 139,
+   "end": 176,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "BoundedVariationOn.vectorMeasure_univ": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.BoundedVariation",
+   "line": 270,
+   "end": 276,
+   "start": 270,
+   "kind": "theorem"
   },
   "BrauerGroup": {
    "file": "Mathlib/Algebra/BrauerGroup/Defs.lean",
@@ -14563,6 +14811,14 @@
    "start": 287,
    "kind": "def"
   },
+  "ContinuousLinearMap.comp_condExp_comm": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 356,
+   "end": 371,
+   "start": 355,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.contDiff": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
    "module": "Mathlib.Analysis.Calculus.ContDiff.Basic",
@@ -17017,6 +17273,14 @@
    "start": 193,
    "kind": "theorem"
   },
+  "Convex.condExp_mem": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 84,
+   "end": 96,
+   "start": 83,
+   "kind": "lemma"
+  },
   "Convex.contractibleSpace": {
    "file": "Mathlib/Analysis/Convex/Contractible.lean",
    "module": "Mathlib.Analysis.Convex.Contractible",
@@ -17205,6 +17469,22 @@
    "line": 51,
    "end": 57,
    "start": 50,
+   "kind": "theorem"
+  },
+  "ConvexOn.map_condExp_le": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 167,
+   "end": 181,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "ConvexOn.map_condExp_le_univ": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 212,
+   "end": 217,
+   "start": 209,
    "kind": "theorem"
   },
   "ConvexOn.map_sum_le": {
@@ -34801,6 +35081,14 @@
    "start": 58,
    "kind": "theorem"
   },
+  "Integrable.norm_condExp_rpow_le": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 257,
+   "end": 273,
+   "start": 257,
+   "kind": "theorem"
+  },
   "IntermediateField": {
    "file": "Mathlib/FieldTheory/IntermediateField/Basic.lean",
    "module": "Mathlib.FieldTheory.IntermediateField.Basic",
@@ -35058,6 +35346,14 @@
    "stacks": [
     "0BR3"
    ]
+  },
+  "IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 452,
+   "end": 494,
+   "start": 450,
+   "kind": "theorem"
   },
   "Irrational.eventually_forall_le_dist_cast_div": {
    "file": "Mathlib/Topology/Instances/Irrational.lean",
@@ -47196,6 +47492,14 @@
    "start": 61,
    "kind": "def"
   },
+  "LipschitzOnWith.absolutelyContinuousOnInterval": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 311,
+   "end": 326,
+   "start": 310,
+   "kind": "theorem"
+  },
   "LipschitzOnWith.closure": {
    "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
    "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
@@ -47203,6 +47507,14 @@
    "end": 683,
    "start": 678,
    "kind": "lemma"
+  },
+  "LipschitzOnWith.comp_eVariationOn_le": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1174,
+   "end": 1184,
+   "start": 1174,
+   "kind": "theorem"
   },
   "LipschitzOnWith.coordinate": {
    "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
@@ -47670,6 +47982,46 @@
    "end": 128,
    "start": 126,
    "kind": "def"
+  },
+  "LocallyBoundedVariationOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 71,
+   "end": 72,
+   "start": 69,
+   "kind": "def"
+  },
+  "LocallyBoundedVariationOn.bilinear_comp": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 134,
+   "end": 137,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 404,
+   "end": 408,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn'": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 378,
+   "end": 400,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "LocallyBoundedVariationOn.mul": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 148,
+   "end": 151,
+   "start": 147,
+   "kind": "lemma"
   },
   "LocallyCompactPair": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -50868,6 +51220,14 @@
     ]
    ]
   },
+  "MeasurableEmbedding.variation_map": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 269,
+   "end": 285,
+   "start": 269,
+   "kind": "theorem"
+  },
   "MeasurableEq": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
@@ -51402,6 +51762,22 @@
    "start": 366,
    "kind": "lemma"
   },
+  "MeasureTheory.ComplexMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Complex.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Complex",
+   "line": 51,
+   "end": 52,
+   "start": 50,
+   "kind": "abbrev"
+  },
+  "MeasureTheory.ComplexMeasure.singularPart_add_withDensity_rnDeriv_eq": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Lebesgue",
+   "line": 442,
+   "end": 459,
+   "start": 442,
+   "kind": "theorem"
+  },
   "MeasureTheory.Dieudonne.measure": {
    "file": "Mathlib/MeasureTheory/Constructions/Dieudonne.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Dieudonne",
@@ -51532,6 +51908,14 @@
    "start": 334,
    "kind": "theorem"
   },
+  "MeasureTheory.Integrable.integral_vectorMeasure_prod_left": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 266,
+   "end": 274,
+   "start": 266,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.mono'": {
    "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
    "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
@@ -51556,12 +51940,36 @@
    "start": 173,
    "kind": "lemma"
   },
+  "MeasureTheory.Integrable.prod_vectorMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 212,
+   "end": 216,
+   "start": 212,
+   "kind": "lemma"
+  },
   "MeasureTheory.Integrable.smul": {
    "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
    "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
    "line": 988,
    "end": 990,
    "start": 987,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Integrable.uniformIntegrable_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Real",
+   "line": 302,
+   "end": 350,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Integrable.withDensityᵥ_eq_iff": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensity",
+   "line": 170,
+   "end": 173,
+   "start": 170,
    "kind": "theorem"
   },
   "MeasureTheory.IntegrableOn": {
@@ -51682,6 +52090,14 @@
    "line": 1118,
    "end": 1173,
    "start": 1116,
+   "kind": "theorem"
+  },
+  "MeasureTheory.JordanDecomposition.toSignedMeasure_injective": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 346,
+   "end": 398,
+   "start": 345,
    "kind": "theorem"
   },
   "MeasureTheory.L1.norm_setToL1_le": {
@@ -51999,6 +52415,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.HaveLebesgueDecomposition": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 65,
+   "end": 67,
+   "start": 62,
+   "kind": "class"
+  },
   "MeasureTheory.Measure.IsAtom": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms",
@@ -52031,6 +52455,38 @@
    "start": 265,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.MutuallySingular": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.MutuallySingular.comm": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 97,
+   "end": 98,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.MutuallySingular.mono_ac": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 104,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.MutuallySingular.sum_left": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 124,
+   "end": 130,
+   "start": 123,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.QuasiMeasurePreserving": {
    "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
    "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
@@ -52046,6 +52502,29 @@
    "end": 336,
    "start": 334,
    "kind": "alias"
+  },
+  "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 69,
+   "end": 71,
+   "start": 66,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1191319",
+     "Radon–Nikodym theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.Measure.absolutelyContinuous_of_add_of_mutuallySingular": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 169,
+   "end": 184,
+   "start": 169,
+   "kind": "lemma"
   },
   "MeasureTheory.Measure.absolutelyContinuous_of_le": {
    "file": "Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean",
@@ -52201,6 +52680,30 @@
    "start": 117,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.eq_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 579,
+   "end": 581,
+   "start": 572,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.eq_singularPart": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 404,
+   "end": 436,
+   "start": 398,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.eq_zero_of_absolutelyContinuous_of_mutuallySingular": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 163,
+   "end": 167,
+   "start": 163,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.exists_ae_subset_biUnion_countable": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
@@ -52208,6 +52711,14 @@
    "end": 370,
    "start": 356,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 703,
+   "end": 760,
+   "start": 699,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.ext_iff_of_iUnion_eq_univ": {
    "file": "Mathlib/MeasureTheory/Measure/Restrict.lean",
@@ -52265,12 +52776,43 @@
    "start": 657,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.haveLebesgueDecomposition_add": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 115,
+   "end": 117,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.haveLebesgueDecomposition_of_sigmaFinite": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 949,
+   "end": 981,
+   "start": 945,
+   "kind": "instance",
+   "lists": [
+    [
+     "1000",
+     "Q191693",
+     "Lebesgue's decomposition theorem"
+    ]
+   ]
+  },
   "MeasureTheory.Measure.inf_apply": {
    "file": "Mathlib/MeasureTheory/Measure/CompleteLattice.lean",
    "module": "Mathlib.MeasureTheory.Measure.CompleteLattice",
    "line": 139,
    "end": 202,
    "start": 139,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.inv_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 286,
+   "end": 297,
+   "start": 286,
    "kind": "lemma"
   },
   "MeasureTheory.Measure.isAtom_singleton_iff": {
@@ -52423,6 +52965,22 @@
    "line": 479,
    "end": 481,
    "start": 475,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.mutuallySingular_iff_disjoint": {
+   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
+   "line": 283,
+   "end": 284,
+   "start": 283,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.mutually_singular_measure_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub",
+   "line": 55,
+   "end": 60,
+   "start": 55,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.nonempty_support": {
@@ -52657,6 +53215,94 @@
    "start": 486,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 80,
+   "end": 81,
+   "start": 77,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.rnDeriv_add": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 684,
+   "end": 697,
+   "start": 682,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_eq_div": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 489,
+   "end": 494,
+   "start": 486,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_le_one_iff_le": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 423,
+   "end": 427,
+   "start": 423,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_lt_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 384,
+   "end": 391,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.rnDeriv_mul_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 400,
+   "end": 406,
+   "start": 400,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_mul_rnDeriv'": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 408,
+   "end": 416,
+   "start": 408,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_restrict": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 595,
+   "end": 601,
+   "start": 595,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_smul_left": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 612,
+   "end": 625,
+   "start": 610,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.rnDeriv_withDensity_left": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 130,
+   "end": 141,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.rnDeriv_withDensity_right": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 166,
+   "end": 177,
+   "start": 166,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.sInf_apply": {
    "file": "Mathlib/MeasureTheory/Measure/CompleteLattice.lean",
    "module": "Mathlib.MeasureTheory.Measure.CompleteLattice",
@@ -52664,6 +53310,14 @@
    "end": 106,
    "start": 105,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.sigmaFiniteSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion",
+   "line": 313,
+   "end": 313,
+   "start": 309,
+   "kind": "def"
   },
   "MeasureTheory.Measure.sigmaFiniteSetWRT": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
@@ -52680,6 +53334,30 @@
    "end": 567,
    "start": 563,
    "kind": "instance"
+  },
+  "MeasureTheory.Measure.singularPart": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 73,
+   "end": 74,
+   "start": 70,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.sub_def": {
+   "file": "Mathlib/MeasureTheory/Measure/Sub.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Sub",
+   "line": 43,
+   "end": 43,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.sub_toSignedMeasure_eq_toSignedMeasure_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub",
+   "line": 71,
+   "end": 95,
+   "start": 71,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.sum": {
    "file": "Mathlib/MeasureTheory/Measure/Sum.lean",
@@ -52721,6 +53399,14 @@
    "start": 56,
    "kind": "def"
   },
+  "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub",
+   "line": 119,
+   "end": 124,
+   "start": 117,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.univ_pi_Ioo_ae_eq_Icc": {
    "file": "Mathlib/MeasureTheory/Constructions/Pi.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Pi",
@@ -52728,6 +53414,14 @@
    "end": 497,
    "start": 495,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.variation_withDensityᵥ": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensityVec",
+   "line": 349,
+   "end": 386,
+   "start": 347,
+   "kind": "lemma"
   },
   "MeasureTheory.Measure.withDensity": {
    "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -52744,6 +53438,22 @@
    "end": 677,
    "start": 649,
    "kind": "instance"
+  },
+  "MeasureTheory.Measure.withDensityᵥ": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensity",
+   "line": 46,
+   "end": 55,
+   "start": 44,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.withDensityᵥ_absolutelyContinuous": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensity",
+   "line": 146,
+   "end": 153,
+   "start": 146,
+   "kind": "theorem"
   },
   "MeasureTheory.MeasurePreserving.skew_product": {
    "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -52792,6 +53502,22 @@
    "end": 169,
    "start": 166,
    "kind": "def"
+  },
+  "MeasureTheory.MemLp.condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Real",
+   "line": 271,
+   "end": 284,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MemLp.condExpL2_ae_eq_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 396,
+   "end": 398,
+   "start": 396,
+   "kind": "lemma"
   },
   "MeasureTheory.MemLp.exist_eLpNorm_sub_le": {
    "file": "Mathlib/Analysis/Normed/Lp/SmoothApprox.lean",
@@ -52975,6 +53701,149 @@
    "end": 629,
    "start": 625,
    "kind": "lemma"
+  },
+  "MeasureTheory.SignedMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Defs.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Defs",
+   "line": 65,
+   "end": 66,
+   "start": 64,
+   "kind": "abbrev"
+  },
+  "MeasureTheory.SignedMeasure.absolutelyContinuous_iff_withDensityᵥ_rnDeriv_eq": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.eq_rnDeriv": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Lebesgue",
+   "line": 362,
+   "end": 372,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.eq_singularPart": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Lebesgue",
+   "line": 295,
+   "end": 303,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.exists_compl_positive_negative": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Hahn",
+   "line": 369,
+   "end": 407,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.exists_isCompl_positive_negative": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Hahn",
+   "line": 411,
+   "end": 414,
+   "start": 409,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1568811",
+     "Hahn decomposition theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.SignedMeasure.exists_subset_restrict_nonpos": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Hahn",
+   "line": 272,
+   "end": 332,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.of_symmDiff_compl_positive_negative": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Hahn",
+   "line": 418,
+   "end": 446,
+   "start": 417,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.singularPart_add_withDensity_rnDeriv_eq": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Lebesgue",
+   "line": 189,
+   "end": 209,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.toJordanDecomposition": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 200,
+   "end": 210,
+   "start": 196,
+   "kind": "def"
+  },
+  "MeasureTheory.SignedMeasure.toJordanDecomposition_neg": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 425,
+   "end": 428,
+   "start": 425,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.toJordanDecomposition_smul": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 430,
+   "end": 433,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.toJordanDecomposition_spec": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 212,
+   "end": 218,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.toSignedMeasure_toJordanDecomposition": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 229,
+   "end": 239,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.totalVariation_absolutelyContinuous_iff": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 500,
+   "end": 511,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.totalVariation_eq_variation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/SignedMeasure.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure",
+   "line": 66,
+   "end": 81,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SignedMeasure.totalVariation_mutuallySingular_iff": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+   "line": 552,
+   "end": 555,
+   "start": 552,
+   "kind": "theorem"
   },
   "MeasureTheory.SimpleFunc": {
    "file": "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
@@ -53280,6 +54149,446 @@
    "start": 853,
    "kind": "lemma"
   },
+  "MeasureTheory.VectorMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Defs.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Defs",
+   "line": 52,
+   "end": 62,
+   "start": 50,
+   "kind": "structure"
+  },
+  "MeasureTheory.VectorMeasure.AbsolutelyContinuous": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Relations.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Relations",
+   "line": 44,
+   "end": 45,
+   "start": 42,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.Integrable": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 230,
+   "end": 231,
+   "start": 228,
+   "kind": "abbrev"
+  },
+  "MeasureTheory.VectorMeasure.MutuallySingular": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Relations.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Relations",
+   "line": 132,
+   "end": 133,
+   "start": 125,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.absolutelyContinuous": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 161,
+   "end": 166,
+   "start": 161,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.bound": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 178,
+   "end": 178,
+   "start": 177,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.continuousLinearMap_apply_integral": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.SetIntegral",
+   "line": 370,
+   "end": 385,
+   "start": 370,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.eNorm_apply_le_semivariation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 77,
+   "end": 87,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.eNorm_measure_le_variation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 144,
+   "end": 152,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.ennrealVariation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Defs.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Defs",
+   "line": 57,
+   "end": 58,
+   "start": 56,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.exists_extension_of_isSetSemiring_of_le_measure_of_generateFrom": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/AddContent.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.AddContent",
+   "line": 302,
+   "end": 320,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.exists_subset_lt_eNorm_apply_of_lt_semivariation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 99,
+   "end": 109,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.ext_of_Icc": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.IntegrationByParts",
+   "line": 55,
+   "end": 82,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.ext_of_generateFrom": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Basic",
+   "line": 214,
+   "end": 226,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.hasSum_setIntegral_iUnion": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.SetIntegral",
+   "line": 530,
+   "end": 544,
+   "start": 530,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 249,
+   "end": 251,
+   "start": 240,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.integral_add": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 413,
+   "end": 414,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_add_cbm": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 573,
+   "end": 579,
+   "start": 573,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_add_vectorMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 536,
+   "end": 539,
+   "start": 536,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_continuousLinearMap_comp": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.SetIntegral",
+   "line": 387,
+   "end": 414,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_map": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 841,
+   "end": 848,
+   "start": 841,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_prod": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 315,
+   "end": 358,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_prod_smul": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 363,
+   "end": 369,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_prod_smul_symm": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 390,
+   "end": 396,
+   "start": 386,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.integral_toSignedMeasure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 676,
+   "end": 686,
+   "start": 676,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.map": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Operations",
+   "line": 190,
+   "end": 200,
+   "start": 189,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.mapRange": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Operations",
+   "line": 227,
+   "end": 231,
+   "start": 225,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.norm_apply_le_bound": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 196,
+   "end": 197,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.norm_integral_le_integral_norm": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 623,
+   "end": 634,
+   "start": 623,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.of_additive_of_le_measure": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/AddContent.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.AddContent",
+   "line": 38,
+   "end": 86,
+   "start": 36,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.prod": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 53,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.prod_apply": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 61,
+   "end": 75,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.prod_apply_eq_integral": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 180,
+   "end": 189,
+   "start": 180,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.prod_eq_of_forall_apply_prod": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 162,
+   "end": 169,
+   "start": 162,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.restrict": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Operations",
+   "line": 298,
+   "end": 310,
+   "start": 297,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.semivariation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 52,
+   "end": 53,
+   "start": 50,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.semivariation_le_variation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 68,
+   "end": 75,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.semivariation_mono": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 62,
+   "end": 66,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.semivariation_union_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Semivariation",
+   "line": 55,
+   "end": 60,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.stronglyMeasurable_vectorMeasure_prodMk_left": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 89,
+   "end": 106,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.tendsto_integral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Integral",
+   "line": 888,
+   "end": 894,
+   "start": 883,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.tendsto_vectorMeasure_iInter_atTop_nat": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Basic",
+   "line": 199,
+   "end": 210,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.tendsto_vectorMeasure_iUnion_atTop_nat": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Basic",
+   "line": 184,
+   "end": 197,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "MeasureTheory.VectorMeasure.variation": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Defs.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Defs",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.variation_WithDensity_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensityVec",
+   "line": 110,
+   "end": 116,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_add_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 196,
+   "end": 201,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_apply_eq_zero": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 212,
+   "end": 219,
+   "start": 212,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_le_of_forall_eNorm_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 189,
+   "end": 191,
+   "start": 189,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_map_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 260,
+   "end": 264,
+   "start": 260,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_prod_le": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Prod",
+   "line": 196,
+   "end": 202,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_restrict": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 231,
+   "end": 248,
+   "start": 231,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_smul": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.Variation.Basic",
+   "line": 327,
+   "end": 338,
+   "start": 327,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.variation_withDensity": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensityVec",
+   "line": 337,
+   "end": 345,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "MeasureTheory.VectorMeasure.withDensity": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensityVec",
+   "line": 42,
+   "end": 49,
+   "start": 39,
+   "kind": "def"
+  },
+  "MeasureTheory.VectorMeasure.withDensity_apply": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensityVec",
+   "line": 51,
+   "end": 53,
+   "start": 51,
+   "kind": "lemma"
+  },
   "MeasureTheory.addContent_biUnion_le": {
    "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
    "module": "Mathlib.MeasureTheory.Measure.AddContent",
@@ -53361,6 +54670,22 @@
    "line": 151,
    "end": 153,
    "start": 151,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ae_eq_condExp_of_forall_setIntegral_eq": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 252,
+   "end": 260,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ae_eq_condLExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 175,
+   "end": 178,
+   "start": 173,
    "kind": "theorem"
   },
   "MeasureTheory.ae_eq_of_forall_setIntegral_eq_of_sigmaFinite": {
@@ -53523,6 +54848,201 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 100,
+   "end": 106,
+   "start": 93,
+   "kind": "def",
+   "wikidata": [
+    "Q772232"
+   ]
+  },
+  "MeasureTheory.condExpL2": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2",
+   "line": 67,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "MeasureTheory.condExp_add": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 291,
+   "end": 300,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_ae_eq_restrict_of_measurableSpace_eq_on": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator",
+   "line": 140,
+   "end": 178,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_ae_eq_restrict_zero": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator",
+   "line": 39,
+   "end": 60,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_bilin_of_aestronglyMeasurable_left": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut",
+   "line": 199,
+   "end": 212,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_bilin_of_aestronglyMeasurable_right": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut",
+   "line": 215,
+   "end": 220,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_bot": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 287,
+   "end": 289,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_condExp_of_le": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 341,
+   "end": 353,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_const": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 146,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_indep_eq": {
+   "file": "Mathlib/Probability/ConditionalExpectation.lean",
+   "module": "Mathlib.Probability.ConditionalExpectation",
+   "line": 42,
+   "end": 72,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_indicator": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator",
+   "line": 74,
+   "end": 110,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_mono": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 483,
+   "end": 490,
+   "start": 483,
+   "kind": "lemma"
+  },
+  "MeasureTheory.condExp_mul_of_aestronglyMeasurable_left": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut",
+   "line": 235,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_nonneg": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 492,
+   "end": 496,
+   "start": 492,
+   "kind": "lemma"
+  },
+  "MeasureTheory.condExp_of_aestronglyMeasurable'": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 214,
+   "end": 218,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_smul": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 314,
+   "end": 324,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_smul_of_aestronglyMeasurable_left": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut",
+   "line": 223,
+   "end": 226,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condExp_tsum": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 430,
+   "end": 449,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condLExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 70,
+   "end": 77,
+   "start": 64,
+   "kind": "def"
+  },
+  "MeasureTheory.condLExp_lt_top": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 153,
+   "end": 158,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "MeasureTheory.condLExp_mono": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 236,
+   "end": 247,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condLExp_smul": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 282,
+   "end": 292,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "MeasureTheory.condLExp_tsum": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 321,
+   "end": 333,
+   "start": 321,
+   "kind": "theorem"
+  },
   "MeasureTheory.continuousAt_of_dominated": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
@@ -53569,6 +55089,14 @@
    "line": 74,
    "end": 91,
    "start": 74,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_condExp_le_eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Real",
+   "line": 286,
+   "end": 292,
+   "start": 286,
    "kind": "theorem"
   },
   "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq": {
@@ -53666,6 +55194,14 @@
    "end": 99,
    "start": 88,
    "kind": "theorem"
+  },
+  "MeasureTheory.exists_isHahnDecomposition": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Hahn",
+   "line": 190,
+   "end": 197,
+   "start": 190,
+   "kind": "lemma"
   },
   "MeasureTheory.exists_le_setAverage": {
    "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -53779,6 +55315,14 @@
    "start": 1252,
    "kind": "theorem"
   },
+  "MeasureTheory.hahn_decomposition": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Hahn.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Hahn",
+   "line": 50,
+   "end": 174,
+   "start": 49,
+   "kind": "theorem"
+  },
   "MeasureTheory.hasFiniteIntegral_of_dominated_convergence": {
    "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
    "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
@@ -53811,6 +55355,14 @@
    "start": 97,
    "kind": "lemma"
   },
+  "MeasureTheory.integrable_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 221,
+   "end": 226,
+   "start": 220,
+   "kind": "theorem"
+  },
   "MeasureTheory.integrable_iff_integrableAtFilter_cocompact": {
    "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
    "module": "Mathlib.MeasureTheory.Function.LocallyIntegrable",
@@ -53841,6 +55393,14 @@
    "line": 230,
    "end": 234,
    "start": 228,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integrable_rnDeriv_smul_iff": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 580,
+   "end": 584,
+   "start": 580,
    "kind": "theorem"
   },
   "MeasureTheory.integrable_sum_measure_iff": {
@@ -53881,6 +55441,14 @@
    "line": 199,
    "end": 222,
    "start": 195,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 235,
+   "end": 241,
+   "start": 235,
    "kind": "theorem"
   },
   "MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part": {
@@ -53955,6 +55523,14 @@
    "start": 691,
    "kind": "lemma"
   },
+  "MeasureTheory.integral_norm_condExp_le": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Real",
+   "line": 204,
+   "end": 207,
+   "start": 204,
+   "kind": "theorem"
+  },
   "MeasureTheory.integral_prod": {
    "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
    "module": "Mathlib.MeasureTheory.Integral.Prod",
@@ -53984,6 +55560,14 @@
    "line": 466,
    "end": 468,
    "start": 463,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_rnDeriv_smul": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 590,
+   "end": 593,
+   "start": 590,
    "kind": "theorem"
   },
   "MeasureTheory.integral_smul": {
@@ -54026,12 +55610,28 @@
    "start": 902,
    "kind": "theorem"
   },
+  "MeasureTheory.isClosed_aestronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable",
+   "line": 311,
+   "end": 313,
+   "start": 311,
+   "kind": "theorem"
+  },
   "MeasureTheory.isFiniteMeasure_withDensity_iff": {
    "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
    "module": "Mathlib.MeasureTheory.Measure.WithDensity",
    "line": 153,
    "end": 157,
    "start": 153,
+   "kind": "lemma"
+  },
+  "MeasureTheory.isHahnDecomposition_withDensity_le_one": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+   "line": 1099,
+   "end": 1104,
+   "start": 1099,
    "kind": "lemma"
   },
   "MeasureTheory.isLocallyFiniteMeasure_of_isFiniteMeasureOnCompacts": {
@@ -54328,6 +55928,14 @@
    "start": 1066,
    "kind": "theorem"
   },
+  "MeasureTheory.lintegral_rnDeriv_mul": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+   "line": 564,
+   "end": 568,
+   "start": 564,
+   "kind": "theorem"
+  },
   "MeasureTheory.lintegral_smul_measure": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean",
    "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
@@ -54400,6 +56008,22 @@
    "start": 191,
    "kind": "theorem"
   },
+  "MeasureTheory.lpMeas": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable",
+   "line": 87,
+   "end": 92,
+   "start": 84,
+   "kind": "def"
+  },
+  "MeasureTheory.lpMeasToLpTrimLie": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable",
+   "line": 284,
+   "end": 292,
+   "start": 283,
+   "kind": "def"
+  },
   "MeasureTheory.meas_ge_le_lintegral_div": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
    "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
@@ -54432,6 +56056,14 @@
    "start": 660,
    "kind": "theorem"
   },
+  "MeasureTheory.measurableSet_sigmaFiniteSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion",
+   "line": 316,
+   "end": 317,
+   "start": 315,
+   "kind": "lemma"
+  },
   "MeasureTheory.measurableSet_tendsto_fun": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -54439,6 +56071,14 @@
    "end": 993,
    "start": 982,
    "kind": "lemma"
+  },
+  "MeasureTheory.measurable_condLExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 112,
+   "end": 120,
+   "start": 111,
+   "kind": "theorem"
   },
   "MeasureTheory.measurablySeparable_range_of_disjoint": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -54496,6 +56136,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "MeasureTheory.measure_compl_sigmaFiniteSet_eq_zero_iff_sigmaFinite": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion",
+   "line": 347,
+   "end": 349,
+   "start": 346,
+   "kind": "lemma"
+  },
   "MeasureTheory.measure_congr": {
    "file": "Mathlib/MeasureTheory/OuterMeasure/AE.lean",
    "module": "Mathlib.MeasureTheory.OuterMeasure.AE",
@@ -54503,6 +56151,14 @@
    "end": 327,
    "start": 325,
    "kind": "theorem"
+  },
+  "MeasureTheory.measure_eq_zero_or_top_of_subset_compl_sigmaFiniteSet": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion",
+   "line": 319,
+   "end": 323,
+   "start": 319,
+   "kind": "lemma"
   },
   "MeasureTheory.measure_iUnion_le": {
    "file": "Mathlib/MeasureTheory/OuterMeasure/Basic.lean",
@@ -54600,6 +56256,22 @@
    "start": 131,
    "kind": "theorem"
   },
+  "MeasureTheory.mem_lpMeas_iff_aestronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "MeasureTheory.mul_le_integral_rnDeriv_of_ac": {
+   "file": "Mathlib/MeasureTheory/Measure/Decomposition/IntegralRNDeriv.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Decomposition.IntegralRNDeriv",
+   "line": 69,
+   "end": 112,
+   "start": 66,
+   "kind": "lemma"
+  },
   "MeasureTheory.mul_meas_ge_le_lintegral₀": {
    "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
    "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
@@ -54646,6 +56318,30 @@
    "line": 232,
    "end": 236,
    "start": 232,
+   "kind": "theorem"
+  },
+  "MeasureTheory.rnDeriv_map": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.RadonNikodym",
+   "line": 81,
+   "end": 94,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "MeasureTheory.setIntegral_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 230,
+   "end": 233,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "MeasureTheory.setLIntegral_condLExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalLExpectation",
+   "line": 133,
+   "end": 142,
+   "start": 131,
    "kind": "theorem"
   },
   "MeasureTheory.setLIntegral_map": {
@@ -54695,6 +56391,14 @@
    "end": 64,
    "start": 54,
    "kind": "lemma"
+  },
+  "MeasureTheory.stronglyMeasurable_condExp": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 186,
+   "end": 195,
+   "start": 185,
+   "kind": "theorem"
   },
   "MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
@@ -54838,6 +56542,14 @@
    "start": 623,
    "kind": "theorem"
   },
+  "MeasureTheory.tendsto_condExpL1_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
+   "line": 422,
+   "end": 428,
+   "start": 419,
+   "kind": "theorem"
+  },
   "MeasureTheory.tendsto_integral_of_dominated_convergence": {
    "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
    "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
@@ -54924,6 +56636,54 @@
    "end": 149,
    "start": 102,
    "kind": "theorem"
+  },
+  "MeasureTheory.toReal_rnDeriv_map": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.RadonNikodym",
+   "line": 50,
+   "end": 73,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "MeasureTheory.toReal_rnDeriv_trim": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.RadonNikodym",
+   "line": 132,
+   "end": 140,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tvDist": {
+   "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TotalVariation.Defs",
+   "line": 64,
+   "end": 64,
+   "start": 62,
+   "kind": "def"
+  },
+  "MeasureTheory.tvDist_eq_iSup_finPartition_abs": {
+   "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TotalVariation.Defs",
+   "line": 204,
+   "end": 210,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "MeasureTheory.tvDist_eq_integral_abs_rnDeriv_add_singularPart": {
+   "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TotalVariation.Basic",
+   "line": 156,
+   "end": 162,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tvDist_of_mutuallySingular": {
+   "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.TotalVariation.Basic",
+   "line": 44,
+   "end": 47,
+   "start": 44,
+   "kind": "lemma"
   },
   "MeasureTheory.unifIntegrable_iff": {
    "file": "Mathlib/MeasureTheory/Function/UniformIntegrable.lean",
@@ -55091,6 +56851,22 @@
    "line": 201,
    "end": 207,
    "start": 201,
+   "kind": "theorem"
+  },
+  "MeasureTheory.withDensityᵥ_apply": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensity",
+   "line": 61,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "MeasureTheory.withDensityᵥ_eq_withDensity_pos_part_sub_withDensity_neg_part": {
+   "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+   "module": "Mathlib.MeasureTheory.VectorMeasure.WithDensity",
+   "line": 189,
+   "end": 203,
+   "start": 189,
    "kind": "theorem"
   },
   "MemHolder": {
@@ -58250,6 +60026,14 @@
    "start": 488,
    "kind": "theorem"
   },
+  "MonotoneOn.boundedVariationOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1141,
+   "end": 1149,
+   "start": 1141,
+   "kind": "theorem"
+  },
   "MonotoneOn.convexOn_of_deriv": {
    "file": "Mathlib/Analysis/Convex/Deriv.lean",
    "module": "Mathlib.Analysis.Convex.Deriv",
@@ -58265,6 +60049,22 @@
    "end": 182,
    "start": 175,
    "kind": "lemma"
+  },
+  "MonotoneOn.eVariationOn_eq": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1110,
+   "end": 1131,
+   "start": 1108,
+   "kind": "theorem"
+  },
+  "MonotoneOn.locallyBoundedVariationOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1137,
+   "end": 1139,
+   "start": 1137,
+   "kind": "theorem"
   },
   "MontelSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
@@ -94992,6 +96792,14 @@
    "start": 246,
    "kind": "theorem"
   },
+  "absolutelyContinuousOnInterval_iff": {
+   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+   "module": "Mathlib.MeasureTheory.Function.AbsolutelyContinuous",
+   "line": 165,
+   "end": 172,
+   "start": 160,
+   "kind": "theorem"
+  },
   "absorbent_nhds_zero": {
    "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Basic",
@@ -98828,6 +100636,94 @@
    "end": 53,
    "start": 53,
    "kind": "def"
+  },
+  "eVariationOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 61,
+   "end": 63,
+   "start": 58,
+   "kind": "def"
+  },
+  "eVariationOn.comp_eq_of_antitoneOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 555,
+   "end": 566,
+   "start": 555,
+   "kind": "theorem"
+  },
+  "eVariationOn.comp_eq_of_monotoneOn": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 522,
+   "end": 533,
+   "start": 522,
+   "kind": "theorem"
+  },
+  "eVariationOn.eVariationOn_leftLim_le": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 1033,
+   "end": 1038,
+   "start": 1032,
+   "kind": "lemma"
+  },
+  "eVariationOn.edist_le": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 188,
+   "end": 200,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "eVariationOn.eq_biSup_inter_Icc": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 164,
+   "end": 175,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "eVariationOn.eq_zero_iff": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 202,
+   "end": 212,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "eVariationOn.lowerSemicontinuous": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 247,
+   "end": 251,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "eVariationOn.mono": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 159,
+   "end": 162,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "eVariationOn.union": {
+   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+   "module": "Mathlib.Topology.EMetricSpace.BoundedVariation",
+   "line": 393,
+   "end": 403,
+   "start": 391,
+   "kind": "theorem"
+  },
+  "eVariationOn_bilinear_comp_le": {
+   "file": "Mathlib/Analysis/BoundedVariation.lean",
+   "module": "Mathlib.Analysis.BoundedVariation",
+   "line": 55,
+   "end": 88,
+   "start": 55,
+   "kind": "lemma"
   },
   "eigenvalue_nonneg_of_nonneg": {
    "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
@@ -106632,6 +108528,14 @@
    "start": 585,
    "kind": "theorem"
   },
+  "norm_condExp_le": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 245,
+   "end": 255,
+   "start": 243,
+   "kind": "theorem"
+  },
   "norm_eq_iInf_iff_real_inner_le_zero": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Projection.Minimal",
@@ -110434,6 +112338,46 @@
    "end": 726,
    "start": 706,
    "kind": "lemma"
+  },
+  "variationOnFromTo": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 31,
+   "end": 32,
+   "start": 28,
+   "kind": "def"
+  },
+  "variationOnFromTo.add": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 74,
+   "end": 84,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "variationOnFromTo.leftLim_eq": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 232,
+   "end": 244,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "variationOnFromTo.monotoneOn": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 140,
+   "end": 144,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "variationOnFromTo.rightLim_eq": {
+   "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+   "module": "Mathlib.Topology.EMetricSpace.VariationOnFromTo",
+   "line": 248,
+   "end": 260,
+   "start": 246,
+   "kind": "theorem"
   },
   "volume_regionBetween_eq_lintegral": {
    "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
