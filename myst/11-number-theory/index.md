@@ -42,9 +42,9 @@ field of rational numbers. They begin with the
 main examples. Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area
-with its sub-areas and subjects. Two theorems on sums and progressions in the colour classes of the natural
+codes; the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area with
+its sub-areas and subjects. Two theorems on sums and progressions in the colour classes
+of the natural
 numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
 area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem. The Möbius inversion formula is a case
 of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the units of

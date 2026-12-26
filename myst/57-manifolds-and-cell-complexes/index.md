@@ -21,9 +21,8 @@ cells, subcomplexes, and skeletons, and the attaching of cells.
 Permanent tags assigned in this area begin with ZB.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/57-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/57-XX/) shows the area with
+its sub-areas and subjects.
 
 Homotopies, the fundamental group, and the higher homotopy groups are treated in the area of
 [algebraic topology](#sec-about-algebraic-topology), which has a page on [the fundamental group of the circle](#sec-fundamental-group-circle).

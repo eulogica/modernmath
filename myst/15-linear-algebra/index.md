@@ -10,9 +10,9 @@ Classification. Its pages treat vector spaces over a field, the linear maps betw
 matrices, bilinear and quadratic forms, and tensor products of modules, with the algebras that are
 constructed from them. Permanent tags assigned in this area begin with P.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its
+sub-areas and subjects.
 *15Axx Basic linear algebra* treats [linear independence, bases, the dimension of a vector space,
 and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over commutative
 rings](#sec-determinants); [eigenvalues, the characteristic polynomial, and the minimal

@@ -10,9 +10,9 @@ Classification. Its pages extend the differential calculus of $\mathbb{R}^n$ to 
 they treat smooth maps, tangent bundles, partitions of unity, and vector fields with their
 integral curves. Permanent tags assigned in this area begin with ZC.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/58-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/58-XX/) shows the area with its
+sub-areas and subjects.
 *58Axx General theory of differentiable manifolds* treats [smooth manifolds with their charts and
 atlases, spheres, and projective spaces](#sec-smooth-manifolds), [smooth maps and
 diffeomorphisms](#sec-smooth-maps-diffeomorphisms), [tangent vectors, derivatives of smooth maps,

@@ -11,9 +11,8 @@ Levi-Civita connections, their curvature, and their volumes. Permanent tags assi
 with ZA.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/53-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/53-XX/) shows the area with
+its sub-areas and subjects.
 
 *53Bxx Local differential geometry* begins with [Riemannian metrics](#sec-riemannian-metrics-open-sets). A metric gives the lengths of curves
 and a distance, it has exactly one Levi-Civita connection, and this connection gives the curvature tensor and the sectional, Ricci, and scalar

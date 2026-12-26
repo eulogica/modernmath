@@ -13,9 +13,8 @@ its isometries, its lines, its triangles and polygons, and its discrete groups o
 with V.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/51-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/51-XX/) shows the area with
+its sub-areas and subjects.
 
 *51Mxx Real and complex geometry* holds the pages on Euclidean and on hyperbolic geometry, which can be read independently of each other.
 

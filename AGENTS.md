@@ -476,8 +476,12 @@ shown on its page above its place in the tree. It says only what its pages state
 names them by their stems; the build fails on a stem that is not a page.
 
 The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
-sub-areas open with their guides; the home page lists these sub-areas under their area, and the
-breadcrumb of the MyST pages links to both (`link_breadcrumbs` in `myst/tools/head_tags.py`, which
+sub-areas and subjects open with their guides, where they have one, and then list what they hold:
+the sub-areas, the subjects or the pages, each of which unfolds. A page unfolds to a highlight that
+`msc/tools/highlights.py` reads off its sources: the first sentences of its opening, up to those
+that say what the page contains, and its theorems with a name, or, if there are none, its
+definitions. So let the opening of a page begin with its subject, in sentences that can be read
+alone. The breadcrumb of the MyST pages links to the area and the sub-area (`link_breadcrumbs` in `myst/tools/head_tags.py`, which
 changes the pages and the scripts of the theme alike; the build warns if the theme has changed). The
 page of the area shows under each sub-area the text that the area's introduction has on it, in the list
 `* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): ...` of `myst/<area>/index.md`. Keep
@@ -639,8 +643,8 @@ way upstream").
 * One Markdown file per page in `myst/<area>/`, with the same file name as its
   LaTeX twin; the area's introduction is `myst/<area>/index.md`. The front page,
   `myst/index.md`, is kept short: the search, the areas of MSC2020 that hold pages
-  ("Browse by subject"), a few pages and subjects to start with ("Where to start", also
-  in the LaTeX front matter), the cards of the views and the map of the areas. "How to read ModernMath" and the
+  ("Browse by area"), a few pages and subjects to start with ("Where to start", also
+  in the LaTeX front matter) and the cards of the views. "How to read ModernMath" and the
   descriptions of the areas are on the guide, `myst/guide.md` (modernmath.com/guide/),
   which has no LaTeX twin of its own: in the LaTeX version the same text is in the
   front matter (`latex/entries/00-modernmath.tex`), so a change to one goes into the
@@ -714,17 +718,15 @@ way upstream").
   und angewandte Mathematik"): write each name as the journal does. And a family
   name that begins with a small letter is put in braces in the copies, since mystmd
   would cite "von Neumann" as "Neumann": write such names as "von Neumann, John".
-* The front page of both versions shows the map of ModernMath, drawn by
+* The front page of the LaTeX version shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the areas, the pages of each by
   sub-area, and for each sub-area a map of its results. Its data come from the
   LaTeX sources through `latex/tools/site_map.py`; each area's `part.tex` names the
   first page of each of its strands, one per sub-area, in a `% strand:` line, and
-  a page belongs to the strand of the page before it. In
-  `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
-  goes, and `myst/tools/site_map.py` writes the data into the line
-  `const DATA = null;` of the widget at build time; on the LaTeX site
-  `postprocess.py` puts the map under the title, with its data in the page. Never
-  write large data into the body of a directive, on one line or on many: mystmd parses the
+  a page belongs to the strand of the page before it.
+  `postprocess.py` puts the map under the title, with its data in the page. The front page
+  of the MyST version lists the areas instead. Never
+  write large data into the body of a MyST directive, on one line or on many: mystmd parses the
   body as Markdown first, in a time that grows much faster than its length (with 1 MB
   of data in `index.md` the build took 51 minutes).
 * The same files build with two engines:

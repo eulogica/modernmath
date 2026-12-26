@@ -9,9 +9,9 @@ This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mat
 Classification. Its pages treat the spaces that are attached to commutative rings, and elliptic curves. Permanent tags
 assigned in this area begin with O.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its
+sub-areas and subjects.
 *14Axx Foundations of algebraic geometry* treats [the prime spectrum of a commutative ring with
 the Zariski topology, the maps between spectra, and the structure sheaf](#sec-prime-spectrum).
 *14Hxx Curves in algebraic geometry* treats elliptic curves over an arbitrary field, which are given by

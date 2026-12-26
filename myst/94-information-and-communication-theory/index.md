@@ -11,9 +11,8 @@ words on a finite alphabet, and the Hamming distance on a finite product of sets
 Permanent tags assigned in this area begin with ZI.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area
-with its sub-areas and subjects. *94Axx Communication, information* treats
+codes; the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area with
+its sub-areas and subjects. *94Axx Communication, information* treats
 [prefix-free codes, unique decodability, Kraft's inequality, and the Kraft–McMillan
 inequality](#sec-prefix-free-codes). *94Bxx Theory of
 error-correcting codes and error-detecting codes* treats [the Hamming distance and

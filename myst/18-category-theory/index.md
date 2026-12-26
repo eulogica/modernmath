@@ -17,10 +17,10 @@ categories of topological groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups). Permanent
 tags assigned in this area begin with D; items that already had a tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/18-XX/) shows the area with its sub-areas and
-subjects. *18Axx General theory of categories and functors* gives the definitions of
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/18-XX/) shows the area with its
+sub-areas and subjects. *18Axx General theory of categories and functors* gives the
+definitions of
 [categories](#sec-categories), [functors](#sec-functors), and
 [natural transformations](#sec-natural-transformations), with examples, duality, isomorphisms,
 monomorphisms, and epimorphisms, the passage of natural isomorphisms to limits, and

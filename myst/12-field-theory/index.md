@@ -15,9 +15,8 @@ fields. Permanent tags assigned in this area begin with B; items that already
 had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/12-XX/) shows the area
-with its sub-areas and subjects. *12Dxx Real and complex fields* treats
+codes; the [tree of ModernMath](https://modernmath.com/msc/12-XX/) shows the area with
+its sub-areas and subjects. *12Dxx Real and complex fields* treats
 [real closed fields](#sec-real-closed). *12Exx General field theory* treats
 [finite fields](#sec-finite-fields). *12Fxx Field extensions* treats
 [algebraic extensions and minimal polynomials](#sec-algebraic-extensions),

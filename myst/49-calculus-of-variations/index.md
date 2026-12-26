@@ -13,9 +13,8 @@ conditions that the minima satisfy. Permanent tags assigned in this area begin
 with Z9.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/49-XX/) shows the area
-with its sub-areas and subjects. The functions among which one
+codes; the [tree of ModernMath](https://modernmath.com/msc/49-XX/) shows the area with
+its sub-areas and subjects. The functions among which one
 minimises belong to [Sobolev spaces](#sec-sobolev-spaces), in the area of functional analysis, and the results are applied to
 elliptic equations in [](#sec-dirichlet-problem), in the area of partial differential equations.
 

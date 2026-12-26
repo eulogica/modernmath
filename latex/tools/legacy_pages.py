@@ -360,7 +360,7 @@ ModernMath, under modernmath.com/<i>area</i>/; the pages that were at
 modernmath.com/<i>part</i>/ forward to their new addresses, and the tags of the former
 wikis now name the same items in the LaTeX version.</p>
 <ul>
-<li><a href="/">The front page</a>, with the areas and the map of ModernMath</li>
+<li><a href="/">The front page</a>, with the areas of ModernMath</li>
 <li><a href="/latex/">The LaTeX version</a>, and <a href="/latex/tags.html">the list of all tags</a>, where a tag can be looked up</li>
 <li><a href="/proof-tree/">The interactive proof tree</a></li>
 </ul>

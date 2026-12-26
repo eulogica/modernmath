@@ -15,10 +15,9 @@ countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its sub-areas and
-subjects. *20Bxx Permutation groups* treats
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its
+sub-areas and subjects. *20Bxx Permutation groups* treats
 [group actions](#sec-group-actions), with the orbit–stabiliser theorem, the class equation, and Cauchy's theorem,
 [primitive permutation groups and the simplicity of the alternating groups](#sec-primitive-groups), and
 [automorphism groups of countable structures](#sec-automorphism-groups). *20Dxx Abstract finite groups* treats

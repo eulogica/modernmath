@@ -1151,8 +1151,6 @@ class Vault:
             for b in mm.docs[layout.FRONT]:
                 if b["t"] == "line" and b["text"].strip() == "% areas-of-modernmath":
                     body.append(dict(t="raw", lines=self.area_list()))
-                elif b["t"] == "line" and b["text"].strip() == "% map-of-the-encyclopaedia":
-                    body.append(dict(t="raw", lines=["", "## Map of ModernMath", ""] + self.tree_map()))
                 else:
                     body.append(b)
             lines += ["# ModernMath", ""]
@@ -1165,8 +1163,7 @@ class Vault:
                     run = []
                 else:
                     run.append(b)
-        if self.area:
-            lines += ["## Map of the area", ""] + self.tree_map()
+        lines += ["", f"## Map of {'the area' if self.area else 'ModernMath'}", ""] + self.tree_map()
         return "\n".join(lines).rstrip() + "\n"
 
     def area_list(self):

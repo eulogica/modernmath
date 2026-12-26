@@ -248,15 +248,20 @@ def sentence_of(text):
     return None if TEX.search(text) or "`" in text else text
 
 
+def opening_sentences(text):
+    """The sentences of the first paragraph of an entry, as its MyST source has them."""
+    lines = re.split(r"^# .*$", text, maxsplit=1, flags=re.M)[-1].strip()
+    first = next((p for p in re.split(r"\n\s*\n", lines)
+                  if p.strip() and not re.match(r"[(%:`|#!+-]|\*By ", p.strip())), "")
+    return re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z$])", " ".join(first.split()))
+
+
 def opening_of(text):
     """A description of an entry from the first sentences of its opening, as plain text:
     the first one, and those after it while they are few words. None if the first sentence
     cannot be written as plain text: such an entry needs a `description` of its own."""
-    lines = re.split(r"^# .*$", text, maxsplit=1, flags=re.M)[-1].strip()
-    first = next((p for p in re.split(r"\n\s*\n", lines)
-                  if p.strip() and not re.match(r"[(%:`|#!+-]|\*By ", p.strip())), "")
     found = ""
-    for part in re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z$])", " ".join(first.split())):
+    for part in opening_sentences(text):
         sentence = sentence_of(part)
         if sentence is None or found and (len(found) >= ENOUGH
                                           or len(found) + len(sentence) >= LONGEST):

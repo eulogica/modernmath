@@ -11,9 +11,9 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 43Axx Abstr
 with Z7.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/43-XX/) shows the area
-with its sub-areas and subjects. Amenable groups are also used in other areas. [](#sec-amenable-relations), in the area
+codes; the [tree of ModernMath](https://modernmath.com/msc/43-XX/) shows the area with
+its sub-areas and subjects. Amenable groups are also used in other areas.
+[](#sec-amenable-relations), in the area
 Mathematical logic and foundations, compares them with amenable equivalence relations, and [](#sec-quasi-isometries), in the
 area of group theory, treats quasi-isometries of groups that are not amenable.
 

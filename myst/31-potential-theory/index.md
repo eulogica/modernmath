@@ -13,9 +13,9 @@ and [Perron’s method](#sec-perron-method) for the Dirichlet problem. Permanent
 with Z0.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/31-XX/) shows the area
-with its sub-areas and subjects. The results are used for elliptic equations with variable coefficients, in the area of partial differential equations,
+codes; the [tree of ModernMath](https://modernmath.com/msc/31-XX/) shows the area with
+its sub-areas and subjects. The results are used for elliptic equations with variable
+coefficients, in the area of partial differential equations,
 for example for [the Dirichlet problem](#sec-dirichlet-problem) and for [maximum principles](#sec-classical-maximum-principles).
 
 **Conventions.** The pages treat the Laplace operator on open subsets of $\mathbb{R}^n$ with $n\ge1$, and functions are real-valued. The Newtonian kernel has the sign for which it is positive for $n\ge3$, so potentials solve the equation $-\Delta u=f$.
