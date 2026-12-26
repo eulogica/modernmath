@@ -1055,3 +1055,133 @@ ex:inverse-implicit-functions:
       The second one is the conclusion, for symmetric operators on a nonzero real or complex inner
       product space of finite dimension.
     checked: 2026-12-25
+
+# 08-functions-of-bounded-variation
+
+def:variation-of-a-function:
+  - decl: [eVariationOn, BoundedVariationOn, LocallyBoundedVariationOn,
+      variationOnFromTo]
+    match: definition
+    note: >-
+      The last is the variation function in (3); its second point is the base
+      point. The distances in the space of values may be 0 or infinite.
+    checked: 2026-12-26
+
+prop:rules-for-the-variation-of-functions:
+  - decl: [eVariationOn.mono, eVariationOn.eq_biSup_inter_Icc,
+      eVariationOn.edist_le, eVariationOn.eq_zero_iff, eVariationOn.union,
+      variationOnFromTo.add, variationOnFromTo.monotoneOn,
+      eVariationOn.comp_eq_of_monotoneOn, eVariationOn.comp_eq_of_antitoneOn,
+      LipschitzOnWith.comp_eVariationOn_le, eVariationOn.lowerSemicontinuous,
+      MonotoneOn.eVariationOn_eq, MonotoneOn.locallyBoundedVariationOn,
+      MonotoneOn.boundedVariationOn]
+    match: same
+    note: >-
+      The first four are (1), the next three are (2), the eighth and the ninth
+      are (3), and the tenth is (4). The eleventh is (5), as the lower
+      semicontinuity of the variation in the topology of pointwise convergence.
+      The last three are (6).
+    checked: 2026-12-26
+
+prop:products-of-functions-of-bounded-variation:
+  - decl: [eVariationOn_bilinear_comp_le, BoundedVariationOn.bilinear_comp,
+      LocallyBoundedVariationOn.bilinear_comp, BoundedVariationOn.mul,
+      LocallyBoundedVariationOn.mul]
+    match: partial
+    note: >-
+      The first is (2), and the next two are (3); the last two are (3) for
+      products of real functions. Statement (1) is not among them.
+    checked: 2026-12-26
+
+thm:jordan-decomposition-of-functions:
+  - decl: [LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn,
+      LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn']
+    match: partial
+    note: >-
+      The first is one direction of (1), and the second is the choice of p and q
+      in (2). The converse in (1) and the last statement of (2) are not among
+      them.
+    checked: 2026-12-26
+
+thm:limits-of-functions-of-bounded-variation:
+  - decl: [BoundedVariationOn.exists_tendsto_left,
+      BoundedVariationOn.exists_tendsto_right, variationOnFromTo.leftLim_eq,
+      variationOnFromTo.rightLim_eq,
+      BoundedVariationOn.continuousWithinAt_variationOnFromTo_inter_Ici_iff,
+      BoundedVariationOn.countable_not_continuousAt,
+      BoundedVariationOn.stronglyMeasurable, BoundedVariationOn.integrable,
+      BoundedVariationOn.continuousWithinAt_leftLim,
+      eVariationOn.eVariationOn_leftLim_le]
+    match: partial
+    note: >-
+      The first two are the one-sided limits in (1). The next two are the
+      formulas in (2), and the fifth is the statement on right-continuity. The
+      next three are the countable set, the measurability, and the integrability
+      in (3). The last two are statements on f⁻ in (4). All are for functions of
+      bounded variation, and most of them for functions on the whole linear
+      order.
+    checked: 2026-12-26
+
+thm:measure-of-a-function-of-bounded-variation:
+  - decl: [BoundedVariationOn.vectorMeasure,
+      BoundedVariationOn.vectorMeasure_Ioc,
+      MeasureTheory.VectorMeasure.ext_of_Icc,
+      BoundedVariationOn.vectorMeasure_singleton,
+      BoundedVariationOn.vectorMeasure_Icc,
+      BoundedVariationOn.vectorMeasure_Ico,
+      BoundedVariationOn.vectorMeasure_Ioo,
+      BoundedVariationOn.vectorMeasure_Iic,
+      BoundedVariationOn.vectorMeasure_univ,
+      BoundedVariationOn.variation_vectorMeasure_Ioc,
+      BoundedVariationOn.variation_vectorMeasure_Ioo_le]
+    match: general
+    note: >-
+      The functions are defined on a linearly ordered space in place of the real
+      line. The third is the uniqueness, by the values at the compact intervals.
+      The next six are (1), the tenth is (2), and the last is (3).
+    checked: 2026-12-26
+
+def:absolutely-continuous-function:
+  - decl: [AbsolutelyContinuousOnInterval, absolutelyContinuousOnInterval_iff]
+    match: definition
+    note: >-
+      This is the definition for the compact interval between a and b; other
+      intervals are not treated. The second is the condition with ε and δ.
+    checked: 2026-12-26
+
+prop:rules-for-absolutely-continuous-functions:
+  - decl: [LipschitzOnWith.absolutelyContinuousOnInterval,
+      AbsolutelyContinuousOnInterval.uniformContinuousOn,
+      AbsolutelyContinuousOnInterval.boundedVariationOn,
+      AbsolutelyContinuousOnInterval.add,
+      AbsolutelyContinuousOnInterval.const_smul,
+      AbsolutelyContinuousOnInterval.smul]
+    match: partial
+    note: >-
+      All are for compact intervals. The first is (1), the next two are the
+      first statement of (2), and the last three are cases of (4). The statement
+      on the variation function in (2), and (3), are not among them.
+    checked: 2026-12-26
+
+thm:absolutely-continuous-functions-and-measures:
+  - decl: [IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral,
+      AbsolutelyContinuousOnInterval.integral_deriv_eq_sub]
+    match: partial
+    note: >-
+      These are the two directions of the equivalence in (3) for real functions.
+      In the second the integrable function is the derivative, which exists
+      almost everywhere. The uniqueness of h, the formula for the variation, and
+      statements (1) and (2) are not among them.
+    checked: 2026-12-26
+
+thm:integration-by-parts-bounded-variation:
+  - decl: [BoundedVariationOn.vectorMeasure_bilinear_comp_eq,
+      BoundedVariationOn.vectorMeasure_bilinear_comp_eq',
+      BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub,
+      BoundedVariationOn.setIntegral_Ioc_rightLim_vectorMeasure_eq_sub]
+    match: partial
+    note: >-
+      The first and the third are (1), and the second and the fourth are (2),
+      for functions on a linearly ordered space in place of the real line.
+      Statement (3) is not among them.
+    checked: 2026-12-26
