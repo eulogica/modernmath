@@ -31,8 +31,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LOCK = Path(os.environ.get("LOGIBOT_LOCK") or HERE / "claude-lock.json")    # written by "ant apply", with the ids
 KEY = "anthropic-key"               # on a server, the credential of its systemd unit with the API key
-AGENT = "./agents/logibot/agent.md"
-ENVIRONMENT = "./agents/logibot/environment.yaml"
+AGENT = "/agents/logibot/agent.md"  # the lock file names both from its own folder: ./agents/..., or ../agents/... in online/
+ENVIRONMENT = "/agents/logibot/environment.yaml"
 BUDGET = 50        # US cents, at list prices, for one conversation
 PATIENCE = 180     # seconds for one answer
 SILENCE = 45       # seconds without an event before the stream is opened again
@@ -50,6 +50,13 @@ class NotReady(Exception):
     """LogiBot cannot answer on this computer yet; the text says what is missing."""
 
 
+def made(lock):
+    """The ids of the agent and its environment, from the file that "ant apply" wrote."""
+    ids = {name: one["id"] for name, one in json.loads(lock.read_text(encoding="utf-8"))["resources"].items()}
+    [agent], [environment] = ([ids[n] for n in ids if n.endswith(end)] for end in (AGENT, ENVIRONMENT))
+    return {"agent": agent, "environment_id": environment}
+
+
 def connect():
     """(client, ids): the Claude client and the ids of the agent and its environment."""
     try:
@@ -57,8 +64,7 @@ def connect():
     except ImportError:
         raise NotReady(SETUP + " The Python package “anthropic” is missing.") from None
     try:
-        made = json.loads(LOCK.read_text(encoding="utf-8"))["resources"]
-        ids = {"agent": made[AGENT]["id"], "environment_id": made[ENVIRONMENT]["id"]}
+        ids = made(LOCK)
     except (OSError, ValueError, KeyError, TypeError):
         raise NotReady(SETUP + " The agent has not been created (claude-lock.json).") from None
     folder = os.environ.get("CREDENTIALS_DIRECTORY")
