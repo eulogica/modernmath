@@ -396,7 +396,14 @@ Otherwise the dropdown is the same on every page and in both versions, and holds
 * the page's dependency graph: the graph of its area, opened at the page
   (`/depgraph/<area>/?embed#entry=<stem>`) and embedded at the width of the page,
   with no caption. It is 32rem high on the LaTeX site; on the MyST site its height is 60%
-  of its width, and at least 24rem on a phone (`myst/encyclopaedia.css`).
+  of its width, and at least 24rem on a phone (`myst/encyclopaedia.css`). Embedded, it is a
+  simplified proof tree: the results of the page (its definitions, if it has no results) and
+  what they rest on, with one box for each other area and one for the other pages of the
+  area, which opens into them. The pages that use this one are only in the full graph. A
+  statement opens what it rests on, with a link to its full proof tree. Where the whole graph
+  would have labels under 6 pixels, as on a phone, it opens at a part of it that can be read,
+  says so, and is moved by dragging. Do not embed the full proof tree: that of a page often has
+  hundreds of statements.
 * one line of links: "Show this page in the full dependency graph of its area or in
   the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
 * the tag of the page: "To cite this page, use its permanent tag,
