@@ -320,5 +320,10 @@ The exponential function of a topological algebra is defined in Mathlib in the f
 properties and its continuity. The derivatives are in `Mathlib/Analysis/SpecialFunctions/Exponential.lean` by Anatole Dedecker and
 Eric Wieser, the inclusion for the spectrum in `Mathlib/Analysis/Normed/Algebra/Spectrum.lean` by Jireh Loreaux, and the
 exponential of a quaternion in `Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean` by Eric Wieser. The logarithm is
-defined in `Mathlib/Analysis/Normed/Algebra/Logarithm.lean` by Kevin Buzzard, by the same series. Mathlib does not state that the
-exponential of the logarithm of $a$ is $a$, nor the theorems on one-parameter groups and on the component of the unit.
+defined in `Mathlib/Analysis/Normed/Algebra/Logarithm.lean` by Kevin Buzzard, by the same
+series. That the exponential of the logarithm of $a$ is $a$, the spectral mapping theorem
+for complex scalars, and the description of the component of the unit are linked to Tau
+Ceti, to the files `Exponential.lean` and `NilpotentExponential.lean` of the directory
+`TauCeti/Analysis/Normed/Algebra`; `Spectrum.lean` and `IdentityComponent.lean` of the
+directory `TauCeti/Analysis/Normed/Algebra/Exponential`; and `Basic.lean` and `Inverse.lean`
+of the directory `TauCeti/Analysis/Normed/Algebra/Logarithm`.

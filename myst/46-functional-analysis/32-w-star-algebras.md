@@ -138,3 +138,9 @@ homomorphisms ({cite}`Dixmier1954`; 3.8.14 of {cite}`Pedersen2018`).
 The text follows the books of Sakai, Pedersen, and Blackadar
 {cite:p}`Sakai1971, Pedersen2018, Blackadar2006`. Sakai takes the dual space condition as the
 definition of a W*-algebra, as is done here.
+
+% formalisation-note
+
+In Mathlib, W*-algebras are defined in `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean` by Kim
+Morrison, as C*-algebras that are dual spaces of Banach spaces. The theorems on this page were not
+found in Mathlib or in Tau Ceti.

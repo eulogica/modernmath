@@ -249,4 +249,6 @@ combinations of unitary elements, by the theorem of Russo and Dye ([](#sec-von-n
 In Mathlib, the characterisations of projections are in `Mathlib/Analysis/CStarAlgebra/Projection.lean` by Monica Omar and Jireh
 Loreaux, and the norm of a sum of orthogonal elements is in `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean` by Jireh Loreaux.
 The file `Mathlib/Analysis/CStarAlgebra/Extreme.lean` by Monica Omar, Jireh Loreaux, and Jon Bannon contains
-{prf:ref}`thm-extreme-positive-ball`. The theorems on the self-adjoint part and on the whole unit ball are not in Mathlib.
+{prf:ref}`thm-extreme-positive-ball`. Partial isometries, with {prf:ref}`lem-partial-isometry`, are in Tau Ceti by the Tau Ceti
+contributors, in `TauCeti/Algebra/Star/PartialIsometry.lean`. The theorems on the self-adjoint part and on the whole unit ball
+were not found in Mathlib or in Tau Ceti.

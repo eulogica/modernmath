@@ -120,3 +120,10 @@ superreflexive subspaces in {prf:ref}`ex-superreflexive-spaces` is Tsirelson's s
 {cite:p}`Tsirelson1974`, as Figiel and Johnson noted (introduction of
 {cite}`FigielJohnson1974`). The text follows Section 11.1 of the book of Albiac and Kalton
 {cite:p}`AlbiacKalton2006` and the paper of Enflo {cite:p}`Enflo1972`.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the files
+`TauCeti/Analysis/Normed/Module/FinitelyRepresentable.lean` and
+`TauCeti/Analysis/Normed/Module/Dual/LocalReflexivity.lean`. Superreflexive spaces were not
+found in either library.

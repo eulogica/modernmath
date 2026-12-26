@@ -321,4 +321,7 @@ The definitions follow Conway (Section III.4 of {cite}`Conway1990`), where the $
 The sums are formalised in `Mathlib/Analysis/Normed/Lp/lpSpace.lean` by Heather Macbeth and Jireh Loreaux. There the $\ell^p$-sum
 of a family $E$ is `lp E p`, and the exponent may be any element of $[0,\infty]$. For $p=0$ the space consists of the families with
 finite support, and the norm is replaced by the number of non-zero coordinates. In Mathlib a family of real numbers that is not summable
-has the sum $0$, so the condition $\|x\|_p<\infty$ is stated there separately.
+has the sum $0$, so the condition $\|x\|_p<\infty$ is stated there separately. The norms of
+the inclusions, the $c_0$-sum, separability, and the dual space of $\ell^p(I)$ are linked to
+Tau Ceti, to the files `Basic.lean`, `VanishingAtInfinity.lean`, `Reindex.lean`, and
+`Dual.lean` of the directory `TauCeti/Analysis/Normed/Lp`.

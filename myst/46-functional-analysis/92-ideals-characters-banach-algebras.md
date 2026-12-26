@@ -205,5 +205,10 @@ The results on closed ideals are formalised in Mathlib for left ideals, in the f
 Heather Macbeth. The character space is defined in `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean` by Frédéric Dupuis,
 for arbitrary topological algebras. The estimate for characters is in `Mathlib/Analysis/Normed/Algebra/Spectrum.lean` by Jireh
 Loreaux, and the compactness of the character space of an algebra with unit in `Mathlib/Analysis/Normed/Algebra/Basic.lean` by
-Frédéric Dupuis. Mathlib has no statement of {prf:ref}`prop-characters-unitisation` or of
-{prf:ref}`thm-automatic-continuity-characters`.
+Frédéric Dupuis. The statements on two-sided ideals, quotients, the character space of an
+algebra without a unit, the characters of the unitisation, and automatic continuity are
+linked to Tau Ceti, to the files `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`;
+`TauCeti/Analysis/Normed/Ring/TwoSidedIdeal.lean`; `Basic.lean` and `Unitization.lean` of
+the directory `TauCeti/Analysis/Normed/Algebra/Character`;
+`TauCeti/Analysis/Normed/Algebra/AutomaticContinuity/Commutative.lean`; and
+`TauCeti/Analysis/Normed/Algebra/SeparatingIdeal/NormUniqueness.lean`.

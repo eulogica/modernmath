@@ -303,5 +303,9 @@ are used for the study of the ideals of C*-algebras on Page~\ref{sec:homogeneous
 In Mathlib, Hilbert C*-modules are defined in \texttt{Mathlib/Analysis/CStarAlgebra/Module/Defs.lean} by Fr\'ed\'eric Dupuis, which
 contains the Cauchy--Schwarz inequality and the properties of the norm. There the action of the algebra is written on the left, and
 $\langle\xi,b\eta\rangle=b\langle\xi,\eta\rangle$. The module $B$, finite direct sums, and Hilbert spaces are in
-\texttt{Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean} by Jireh Loreaux. The adjointable operators of a Hilbert module are not
-in Mathlib.
+\texttt{Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean} by Jireh Loreaux. Most of the other results are formalised in Tau Ceti
+by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/CStarAlgebra/Module}: adjointable operators are in
+\texttt{Adjointable.lean}, the compact ones are in \texttt{Adjointable/Compact.lean} and \texttt{Adjointable/Self.lean}, completions
+are in \texttt{Completion.lean}, full modules are in \texttt{Full.lean}, and Example~\ref{ex:hilbert-module-complement} is in
+\texttt{Complemented/Counterexample.lean}. Proposition~\ref{prop:module-functionals} and infinite direct sums were not found in Mathlib
+or in Tau Ceti.

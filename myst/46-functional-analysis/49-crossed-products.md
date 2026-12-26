@@ -148,3 +148,11 @@ quasi-orbits for free actions of discrete amenable groups and under several othe
 C*-algebras, was proved by Gootman and Rosenberg in 1979 {cite:p}`GootmanRosenberg1979`, who
 built on results of Sauvageot {cite:p}`Sauvageot1979`. The formulations on this page are close
 to those of the books of Pedersen {cite:p}`Pedersen2018` and Blackadar {cite:p}`Blackadar2006`.
+
+% formalisation-note
+
+Dynamical systems, their covariant representations, and the full and the reduced crossed product are
+formalised in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/CStarAlgebra/Action`. {prf:ref}`thm-amenable-crossed-product`,
+{prf:ref}`thm-takai-duality`, and {prf:ref}`thm-green-simplicity` were not found in Mathlib or in
+Tau Ceti.

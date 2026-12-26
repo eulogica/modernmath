@@ -251,7 +251,10 @@ logarithm as functions of operators, and their relation with the order, are the 
 % formalisation-note
 
 In Mathlib, the absolute value is in \texttt{Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean} by Jon Bannon and
-Jireh Loreaux, the positive and the negative part are in the folder \texttt{PosPart} next to this file, by Jireh Loreaux, and the powers
-and the logarithm are in the folder \texttt{Rpow} and the file \texttt{ExpLog/Basic.lean}, by Frédéric Dupuis. The functions are defined
-there for all elements, with the value $0$ where the functional calculus does not apply. So some rules need the assumption that the
-elements are positive or invertible.
+Jireh Loreaux, the positive and the negative part are in the folder \texttt{PosPart} next to this file, by Jireh Loreaux, and the
+powers and the logarithm are in the folder \texttt{Rpow} and the file \texttt{ExpLog/Basic.lean}, by Frédéric Dupuis. The functions are
+defined there for all elements, with the value $0$ where the functional calculus does not apply. So some rules need the assumption that
+the elements are positive or invertible. Some rules are in Tau Ceti by the Tau Ceti contributors, in the folder
+\texttt{TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus}: the file \texttt{ExpLog.lean} contains the equation
+$a^t=\exp(t\log(a))$, the logarithm of a product of commuting elements, and the continuity of $a^t$ in both variables for positive
+invertible $a$, and the file \texttt{Polar/Basic.lean} contains Proposition~\ref{prop:absolute-value-cstar-rules}(4).

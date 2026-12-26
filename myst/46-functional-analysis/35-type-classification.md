@@ -177,3 +177,10 @@ algebras of the three types (Theorem 4.6 of {cite}`Kaplansky1951Projections`).
 Neumark in 1943 {cite:p}`GelfandNeumark1943`. The case of $B(H)$ is due to Calkin
 {cite:p}`Calkin1941`. The text follows the books of Blackadar and Dixmier
 {cite:p}`Blackadar2006, Dixmier1981`.
+
+% formalisation-note
+
+Infinite and properly infinite projections are formalised in Tau Ceti by the Tau Ceti contributors,
+for ordered $*$-rings, in `TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`, and finite von
+Neumann algebras are in `TauCeti/Analysis/VonNeumannAlgebra/Finite.lean`. The types of von Neumann
+algebras and the theorems on them were not found in Mathlib or in Tau Ceti.

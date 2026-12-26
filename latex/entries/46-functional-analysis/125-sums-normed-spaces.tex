@@ -326,4 +326,8 @@ Theorem~\ref{thm:lp-sum-complete} and Proposition~\ref{prop:lp-sum-separable} ar
 The sums are formalised in \texttt{Mathlib/Analysis/Normed/Lp/lpSpace.lean} by Heather Macbeth and Jireh Loreaux. There the $\ell^p$-sum
 of a family $E$ is \texttt{lp E p}, and the exponent may be any element of $[0,\infty]$. For $p=0$ the space consists of the families with
 finite support, and the norm is replaced by the number of non-zero coordinates. In Mathlib a family of real numbers that is not summable
-has the sum $0$, so the condition $\|x\|_p<\infty$ is stated there separately.
+has the sum $0$, so the condition $\|x\|_p<\infty$ is stated there separately. The norms of
+the inclusions, the $c_0$-sum, separability, and the dual space of $\ell^p(I)$ are linked to
+Tau Ceti, to the files \texttt{Basic.lean}, \texttt{VanishingAtInfinity.lean},
+\texttt{Reindex.lean}, and \texttt{Dual.lean} of the directory
+\texttt{TauCeti/Analysis/Normed/Lp}.

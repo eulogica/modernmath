@@ -178,3 +178,11 @@ Somerset introduced the connecting order in 1993, in order to compute how far th
 inner derivation can be from twice the distance of a self-adjoint element from the centre
 {cite:p}`Somerset1993`. Apart from this, and from the homogeneous algebras, which are defined as
 in Dixmier's book, the text follows Pedersen's book {cite:p}`Pedersen2018`.
+
+% formalisation-note
+
+The primitive spectrum of a ring with unit, with the hull–kernel topology, is formalised in Tau Ceti
+by the Tau Ceti contributors, in `TauCeti/RingTheory/Spectrum/Primitive/Basic.lean`. Primitive
+ideals are defined there as the annihilators of simple modules, and not by representations on
+Hilbert spaces. The results on this page that are special to C*-algebras, among them
+{prf:ref}`thm-dauns-hofmann`, were not found in Mathlib or in Tau Ceti.

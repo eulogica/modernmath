@@ -123,3 +123,10 @@ nonseparable C*-algebra is always primitive was still open when Blackadar's book
 The text follows Blackadar's book {cite:p}`Blackadar2006`, also in the proofs; the Pedersen
 ideal is treated as in Pedersen's book, and {prf:ref}`thm-prime-primitive` is compared with
 Dixmier's paper and book.
+
+% formalisation-note
+
+The first half of {prf:ref}`prop-simple-algebras`(1) is proved in Tau Ceti by the Tau Ceti
+contributors, for all topological rings in which the invertible elements form an open set, in
+`TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`. The other results on this page were not
+found in Mathlib or in Tau Ceti.

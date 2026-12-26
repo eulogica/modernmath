@@ -530,7 +530,12 @@ stem	primary	secondary	note
 46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
 46-functional-analysis/119-weak-time-derivatives	46E40	46E35 35K90	Sobolev spaces of functions on an interval with values in a Banach space (46E35); Gelfand triples, for abstract parabolic equations (35K90)
 46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
+46-functional-analysis/144-test-functions	46F05	46E10 46A13	the space of test functions; spaces of differentiable functions (46E10); an inductive limit of Fréchet spaces (46A13)
+46-functional-analysis/145-distributions	46F10	46F05 26A24	derivatives and products of distributions; spaces of distributions (46F05); distributions on an interval with a given derivative (26A24)
+46-functional-analysis/146-supports-of-distributions	46F10	46F05	restriction, supports, and singular supports of distributions; distributions with compact support (46F05)
 46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
+46-functional-analysis/147-schwartz-kernel-theorem	46F05	46F10 46A32 47B34	the kernel theorem for spaces of distributions; regularisation and tensor products of distributions (46F10); bilinear forms and operators on spaces of test functions (46A32); operators with kernels (47B34)
+46-functional-analysis/148-structure-tempered-distributions	46F12	46F10 46F05 42B10	Fourier transforms of tempered distributions; convolutions and derivatives (46F10); spaces of tempered distributions (46F05); the Fourier transform in several variables (42B10)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/131-bounded-multilinear-maps	46G25	46B28 47H60	
 46-functional-analysis/132-multilinear-currying	46G25	46B28	
@@ -579,6 +584,11 @@ stem	primary	secondary	note
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
 46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
+46-functional-analysis/139-dilations-completely-positive	46L07	46L05 47A20 81P47	
+46-functional-analysis/140-completely-bounded-maps	46L07	46L05 47L25	
+46-functional-analysis/141-complemented-submodules-tensor-products	46L08	46L05 46H25	
+46-functional-analysis/142-projections-k-zero	46L80	19K14 46L05	
+46-functional-analysis/143-limits-order-k-zero	46L80	46L35 19K14 46L05	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
@@ -613,6 +623,16 @@ stem	primary	secondary	note
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
+47-operator-theory/08-strongly-continuous-semigroups	47D06	47D03	the definition and the first examples; uniformly continuous semigroups (47D03)
+47-operator-theory/09-semigroup-generators	47D06	47A10 35K05	generators and their resolvents (47A10); the heat semigroup (35K05)
+47-operator-theory/10-generation-of-semigroups	47D06	47B44 47A55 35K05	the Hille-Yosida and Lumer-Phillips theorems; dissipative operators (47B44); bounded perturbations (47A55)
+47-operator-theory/11-abstract-cauchy-problem	47D06	34G10 35K90 65J08	the differential equation u'=Au in a Banach space (34G10) and its approximation (65J08)
+47-operator-theory/12-one-parameter-operator-groups	47D03	47B25 47A35 35Q41	Stone's theorem; the mean ergodic theorem (47A35)
+47-operator-theory/13-approximation-numbers	47B06	47B07 47A75 15A18	singular values of operators between Hilbert spaces (47B06); the spectral theorem for compact self-adjoint operators (47B07, 47A75)
+47-operator-theory/14-hilbert-schmidt-operators	47B10	47G10	Hilbert--Schmidt operators; integral operators with square-integrable kernels (47G10)
+47-operator-theory/15-trace-class-operators	47B10	47L20	
+47-operator-theory/16-schatten-classes	47B10	47L20 47B06	symmetric gauge functions and ideals (47L20); the Dixmier trace
+47-operator-theory/17-operator-ideals-banach-spaces	47B10	47L20 46B28 47B06	nuclear and absolutely summing operators (47B10); s-numbers (47B06)
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)

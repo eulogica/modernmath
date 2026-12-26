@@ -175,3 +175,18 @@ approximation property and {prf:ref}`thm-enflo-basis` from Enflo's paper. The fo
 many authors ask instead that the identity be approximated by operators of finite rank uniformly
 on compact sets, which is equivalent by a theorem of Grothendieck (Theorem 3.4.32 of
 {cite}`Megginson1998`).
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the file
+`Mathlib/Analysis/Normed/Module/Bases.lean` (by Michał Świętek). The other links point to
+Tau Ceti, to the files `Monotone.lean`, `Basic.lean`, and `WeaklyNull.lean` of the directory
+`TauCeti/Analysis/Normed/Module/Bases`; `TauCeti/Analysis/Normed/Lp/Basis.lean`;
+`TauCeti/Topology/ContinuousMap/ZeroAtInfty/Basis.lean`; `Basic.lean` and `Ambient.lean` of
+the directory `TauCeti/Analysis/Normed/Module/Bases/Perturbation`; and `Basic.lean` and
+`CompactOperator.lean` of the directory
+`TauCeti/Analysis/Normed/Module/ApproximationProperty`. In both libraries a basis is a
+family of vectors with its biorthogonal functionals, as in the definition of a Schauder
+basis in {prf:ref}`def-schauder-basis`, and the index set and the way of summation are
+arbitrary. {prf:ref}`thm-bessaga-pelczynski-selection`, {prf:ref}`thm-enflo-basis`, and
+{prf:ref}`thm-pelczynski-universal` were not found in either library.

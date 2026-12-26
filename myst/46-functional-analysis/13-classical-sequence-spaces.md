@@ -189,3 +189,11 @@ proved that the Banach spaces all of whose closed subspaces are complemented are
 isomorphic to Hilbert spaces (Theorem 1 of {cite}`LindenstraussTzafriri1971`).
 
 The text follows Chapter 2 of the book of Albiac and Kalton {cite:p}`AlbiacKalton2006`.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the files
+`TauCeti/Analysis/Normed/Lp/Schur.lean` and
+`TauCeti/Topology/ContinuousMap/ZeroAtInfty/Reflexive.lean`. The results on complemented
+subspaces and on the extension of operators, and {prf:ref}`thm-pitt`, were not found in
+either library.

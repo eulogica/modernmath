@@ -244,3 +244,14 @@ characterised $|\varphi|$ by the inequality in {prf:ref}`thm-normal-polar-decomp
 {cite:p}`Effros1963`. The text follows the books of Blackadar and of Pedersen
 {cite:p}`Blackadar2006, Pedersen2018`, and for {prf:ref}`thm-normal-functionals` also that of
 Dixmier.
+
+% formalisation-note
+
+Parts of this page are formalised in Tau Ceti by the Tau Ceti contributors. The $\sigma$-weak
+topology is in `TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean`, the $\sigma$-strong
+topology is in `TauCeti/Analysis/LocallyConvex/UltrastrongTopology.lean`, the operators of trace
+class are in the folder `TauCeti/Analysis/OperatorIdeal/Family`, and normal functionals are in
+`TauCeti/Analysis/VonNeumannAlgebra/NormalFunctional.lean`. The equivalences of
+{prf:ref}`thm-normal-functionals` are proved there only for the algebra $B(H)$ and three of the
+conditions. The results on preduals, on the polar decomposition of normal functionals, and on normal
+maps were not found in Mathlib or in Tau Ceti.

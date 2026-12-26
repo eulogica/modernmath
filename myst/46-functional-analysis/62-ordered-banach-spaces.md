@@ -800,3 +800,11 @@ conjectured that a Lipschitz choice is not always possible (Conjecture 1.6 of
 normalisation, and open sets, and the counterexample of
 [](#sec-positive-decompositions-preduals), are from a second preprint of Lupini of 2026, also
 not refereed {cite:p}`LupiniPreduals2026`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files `Basic.lean` (by Apurva
+Nakade and Yaël Dillies) and `Dual.lean` (by Yaël Dillies and Andrew Yang) of the directory
+`Mathlib/Analysis/Convex/Cone`, and `Basic.lean` (by Yury Kudryashov and Frédéric Dupuis)
+and `Dual.lean` (by Yaël Dillies) of the directory `Mathlib/Geometry/Convex/Cone`. Normal
+cones and decompositions into positive elements were not found in either library.

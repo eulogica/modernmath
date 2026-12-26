@@ -272,11 +272,9 @@ Sharvil Kesarwani) of the directory `Mathlib/Topology/Algebra/Module`,
 `BoundedLinearMaps.lean` (by Patrick Massot and Johannes Hölzl) of the directory
 `Mathlib/Analysis/Normed/Operator`, `Units.lean` (by Heather Macbeth) of
 the directory `Mathlib/Analysis/Normed/Ring`, and `Spectrum.lean` (by
-Jireh Loreaux) of the directory `Mathlib/Analysis/Normed/Algebra`. Of the
-invertibility criteria of {prf:ref}`prop-invertibility-criteria` the links cover
-only the implication from (2) to (1), and of the criterion for right inverses of
-{prf:ref}`thm-right-inverse-complemented-kernel` only the implication from a right
-inverse to a complemented kernel. They do not cover the full perturbation assertion of
-{prf:ref}`prop-neumann-series` for operators between different spaces. The linked perturbation declaration concerns
-endomorphisms and has a reciprocal-radius hypothesis; the product condition in the
-proposition also covers the zero space.
+Jireh Loreaux) of the directory `Mathlib/Analysis/Normed/Algebra`. The perturbation
+assertion of {prf:ref}`prop-neumann-series` for operators between different spaces and the
+implication in {prf:ref}`thm-right-inverse-complemented-kernel` from a complemented kernel
+to a right inverse are linked to Tau Ceti, to the files
+`TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean` and
+`TauCeti/Topology/Algebra/Module/Complement.lean`.

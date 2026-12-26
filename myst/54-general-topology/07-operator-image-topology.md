@@ -349,13 +349,11 @@ infinite-dimensional separable Banach space.
 Let $S\colon X\to F$ be an operator between Banach spaces and $0<r\leq1$. Then $S$
 is *$r$-nuclear* if there are $f_j\in X^*$ and $y_j\in F$ with
 $Sx=\sum_jf_j(x)y_j$ for all $x\in X$ and
-$\sum_j(\|f_j\|\|y_j\|)^r<\infty$, and *nuclear* if it is $1$-nuclear. A
-nuclear operator is compact, being the norm limit of the partial sums of its
-series. For $n\geq1$, the *$n$th approximation number* of $S$ is
-
-$$
- a_n(S)=\inf\{\|S-R\|:R\colon X\to F\text{ is an operator of rank less than }n\}.
-$$
+$\sum_j(\|f_j\|\|y_j\|)^r<\infty$. The $1$-nuclear operators are the nuclear operators of
+{prf:ref}`def-nuclear-operator`. Every $r$-nuclear operator is nuclear, and
+every nuclear operator is compact ({prf:ref}`prop-nuclear-operators`(3)). For $n\geq1$,
+$a_n(S)$ is the $n$th approximation number of $S$ ({prf:ref}`def-approximation-numbers`),
+that is, the distance from $S$ to the operators $X\to F$ of rank less than $n$.
 :::
 
 :::{prf:lemma} Nuclear transfer with the same domain

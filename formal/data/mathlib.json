@@ -4577,6 +4577,14 @@
    "start": 312,
    "kind": "instance"
   },
+  "BoundedContinuousFunction.instHasSolidNorm": {
+   "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Bounded.Normed",
+   "line": 644,
+   "end": 649,
+   "start": 644,
+   "kind": "instance"
+  },
   "BoundedContinuousFunction.instNonUnitalNormedRing": {
    "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
    "module": "Mathlib.Topology.ContinuousMap.Bounded.Normed",
@@ -16062,6 +16070,30 @@
    "start": 66,
    "kind": "theorem"
   },
+  "ContDiffMapSupportedIn": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 97,
+   "end": 101,
+   "start": 95,
+   "kind": "structure"
+  },
+  "ContDiffMapSupportedIn.topologicalSpace": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 530,
+   "end": 531,
+   "start": 530,
+   "kind": "instance"
+  },
+  "ContDiffMapSupportedIn.withSeminorms": {
+   "file": "Mathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean",
+   "module": "Mathlib.Analysis.Distribution.ContDiffMapSupportedIn",
+   "line": 654,
+   "end": 661,
+   "start": 654,
+   "kind": "theorem"
+  },
   "ContDiffOn": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
    "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
@@ -17101,6 +17133,22 @@
    "start": 32,
    "kind": "class"
   },
+  "ContinuousLinearEquiv": {
+   "file": "Mathlib/Topology/Algebra/Module/Equiv/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Equiv.Basic",
+   "line": 50,
+   "end": 55,
+   "start": 47,
+   "kind": "structure"
+  },
+  "ContinuousLinearEquiv.antilipschitzWith": {
+   "file": "Mathlib/Analysis/Normed/Operator/NormedSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.NormedSpace",
+   "line": 279,
+   "end": 281,
+   "start": 279,
+   "kind": "theorem"
+  },
   "ContinuousLinearEquiv.isOpen": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
    "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
@@ -17109,12 +17157,28 @@
    "start": 543,
    "kind": "theorem"
   },
+  "ContinuousLinearEquiv.norm_symm_pos": {
+   "file": "Mathlib/Analysis/Normed/Operator/NormedSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.NormedSpace",
+   "line": 296,
+   "end": 298,
+   "start": 296,
+   "kind": "theorem"
+  },
   "ContinuousLinearEquiv.ofBijective": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
    "line": 439,
    "end": 445,
    "start": 437,
+   "kind": "def"
+  },
+  "ContinuousLinearEquiv.quotKerEquivRange": {
+   "file": "Mathlib/Topology/Maps/Strict/Module.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Module",
+   "line": 52,
+   "end": 54,
+   "start": 50,
    "kind": "def"
   },
   "ContinuousLinearEquiv.toCompactConvergenceCLM": {
@@ -17576,6 +17640,14 @@
    "start": 435,
    "kind": "lemma"
   },
+  "ContinuousLinearMap.bijective_iff_dense_range_and_antilipschitz": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 634,
+   "end": 641,
+   "start": 634,
+   "kind": "lemma"
+  },
   "ContinuousLinearMap.circleAverage_comp_comm": {
    "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
    "module": "Mathlib.MeasureTheory.Integral.CircleAverage",
@@ -17632,12 +17704,28 @@
    "start": 158,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 425,
+   "end": 431,
+   "start": 425,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.exists_preimage_norm_le": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
    "line": 165,
    "end": 228,
    "start": 163,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.finite_dimensional_eigenspace": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 455,
+   "end": 460,
+   "start": 453,
    "kind": "theorem"
   },
   "ContinuousLinearMap.flipMultilinearEquiv": {
@@ -17863,6 +17951,14 @@
    "start": 369,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isQuotientMap": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 253,
+   "end": 254,
+   "start": 253,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isSelfAdjoint_abs": {
    "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Abs",
@@ -17951,13 +18047,13 @@
    "start": 478,
    "kind": "lemma"
   },
-  "ContinuousLinearMap.lipschitz": {
+  "ContinuousLinearMap.lipschitzWith": {
    "file": "Mathlib/Analysis/Normed/Operator/NNNorm.lean",
    "module": "Mathlib.Analysis.Normed.Operator.NNNorm",
-   "line": 140,
-   "end": 140,
-   "start": 139,
-   "kind": "alias"
+   "line": 136,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
   },
   "ContinuousLinearMap.memLp_of_bilin": {
    "file": "Mathlib/MeasureTheory/Function/Holder.lean",
@@ -18143,6 +18239,14 @@
    "start": 412,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 435,
+   "end": 451,
+   "start": 433,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.orthogonal_ker": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -18166,6 +18270,14 @@
    "end": 201,
    "start": 199,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.precomp": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap",
+   "line": 217,
+   "end": 221,
+   "start": 212,
+   "kind": "def"
   },
   "ContinuousLinearMap.precompL": {
    "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
@@ -18246,6 +18358,14 @@
    "end": 218,
    "start": 209,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.toPointwiseConvergenceCLM": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
+   "line": 154,
+   "end": 158,
+   "start": 152,
+   "kind": "def"
   },
   "ContinuousLinearMap.topologicalSpace": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
@@ -19282,6 +19402,14 @@
    "start": 88,
    "kind": "def"
   },
+  "ContinuousMap.normedSpace": {
+   "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Compact",
+   "line": 309,
+   "end": 310,
+   "start": 309,
+   "kind": "instance"
+  },
   "ContinuousMap.prodHomeomorph": {
    "file": "Mathlib/Topology/CompactOpen.lean",
    "module": "Mathlib.Topology.CompactOpen",
@@ -19836,6 +19964,14 @@
    "start": 546,
    "kind": "theorem"
   },
+  "ContinuousOn.intervalIntegrable": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+   "line": 529,
+   "end": 531,
+   "start": 529,
+   "kind": "theorem"
+  },
   "ContinuousOn.isSeparable_image": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
@@ -20251,6 +20387,30 @@
    "end": 57,
    "start": 33,
    "kind": "theorem"
+  },
+  "ConvexCone.Salient": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 298,
+   "end": 298,
+   "start": 297,
+   "kind": "def"
+  },
+  "ConvexCone.toPartialOrder": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 328,
+   "end": 336,
+   "start": 326,
+   "kind": "def"
+  },
+  "ConvexCone.to_isOrderedAddMonoid": {
+   "file": "Mathlib/Geometry/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Basic",
+   "line": 339,
+   "end": 343,
+   "start": 338,
+   "kind": "lemma"
   },
   "ConvexOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
@@ -22815,6 +22975,113 @@
      "Boolean prime ideal theorem"
     ]
    ]
+  },
+  "Distribution": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 165,
+   "end": 165,
+   "start": 161,
+   "kind": "abbrev"
+  },
+  "Distribution.delta": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 201,
+   "end": 205,
+   "start": 199,
+   "kind": "def",
+   "wikidata": [
+    "Q209675"
+   ]
+  },
+  "Distribution.delta_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 208,
+   "end": 209,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 95,
+   "end": 95,
+   "start": 90,
+   "kind": "def"
+  },
+  "Distribution.dsupport_compl_eq": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 102,
+   "end": 103,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_delta": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 317,
+   "end": 331,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "Distribution.dsupport_iteratedLineDerivOp_subset": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 313,
+   "end": 315,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Distribution.isClosed_dsupport": {
+   "file": "Mathlib/Analysis/Distribution/Support.lean",
+   "module": "Mathlib.Analysis.Distribution.Support",
+   "line": 145,
+   "end": 146,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Distribution.lineDerivCLM": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 234,
+   "end": 236,
+   "start": 226,
+   "kind": "def"
+  },
+  "Distribution.lineDerivOp_apply_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 268,
+   "end": 270,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "Distribution.ofFun": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 302,
+   "end": 304,
+   "start": 299,
+   "kind": "def"
+  },
+  "Distribution.ofFun_apply": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 306,
+   "end": 309,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "Distribution.ofFun_injective": {
+   "file": "Mathlib/Analysis/Distribution/Distribution.lean",
+   "module": "Mathlib.Analysis.Distribution.Distribution",
+   "line": 372,
+   "end": 386,
+   "start": 372,
+   "kind": "theorem"
   },
   "DoubleCentralizer": {
    "file": "Mathlib/Analysis/CStarAlgebra/Multiplier.lean",
@@ -26625,6 +26892,14 @@
    "line": 125,
    "end": 145,
    "start": 123,
+   "kind": "theorem"
+  },
+  "FiniteDimensional.of_isCompact_closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+   "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+   "line": 481,
+   "end": 484,
+   "start": 479,
    "kind": "theorem"
   },
   "FiniteDimensional.of_isCompact_closedBall₀": {
@@ -34632,6 +34907,14 @@
    "start": 420,
    "kind": "theorem"
   },
+  "GeneralSchauderBasis": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 104,
+   "end": 114,
+   "start": 91,
+   "kind": "structure"
+  },
   "GeneralizedHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -36334,6 +36617,14 @@
    "start": 915,
    "kind": "theorem"
   },
+  "HasLineDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+   "line": 81,
+   "end": 82,
+   "start": 77,
+   "kind": "def"
+  },
   "HasMFDerivAt": {
    "file": "Mathlib/Geometry/Manifold/MFDeriv/Defs.lean",
    "module": "Mathlib.Geometry.Manifold.MFDeriv.Defs",
@@ -36445,6 +36736,22 @@
    "end": 82,
    "start": 73,
    "kind": "theorem"
+  },
+  "HasSolidNorm": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 47,
+   "end": 48,
+   "start": 44,
+   "kind": "class"
+  },
+  "HasSolidNorm.orderClosedTopology": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 196,
+   "end": 199,
+   "start": 195,
+   "kind": "instance"
   },
   "HasStrictFDerivAt": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
@@ -42024,6 +42331,14 @@
    "start": 440,
    "kind": "theorem"
   },
+  "IsCompact.extremePoints_nonempty": {
+   "file": "Mathlib/Analysis/Convex/KreinMilman.lean",
+   "module": "Mathlib.Analysis.Convex.KreinMilman",
+   "line": 63,
+   "end": 91,
+   "start": 62,
+   "kind": "theorem"
+  },
   "IsCompact.finite": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -43517,6 +43832,14 @@
    "end": 117,
    "start": 115,
    "kind": "theorem"
+  },
+  "IsExtreme": {
+   "file": "Mathlib/Analysis/Convex/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Extreme",
+   "line": 63,
+   "end": 66,
+   "start": 56,
+   "kind": "structure"
   },
   "IsFiberBundle.isCoveringMap": {
    "file": "Mathlib/Topology/Covering/Basic.lean",
@@ -49885,6 +50208,14 @@
    "start": 64,
    "kind": "structure"
   },
+  "LatticeOrderedAddCommGroup.IsSolid": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 289,
+   "end": 289,
+   "start": 287,
+   "kind": "def"
+  },
   "LaurentSeries.LaurentSeriesRingEquiv": {
    "file": "Mathlib/RingTheory/LaurentSeries.lean",
    "module": "Mathlib.RingTheory.LaurentSeries",
@@ -51036,6 +51367,14 @@
    "start": 692,
    "kind": "theorem"
   },
+  "LineDifferentiableAt": {
+   "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+   "line": 92,
+   "end": 93,
+   "start": 90,
+   "kind": "def"
+  },
   "LinearEquiv.continuous_symm": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
@@ -52035,6 +52374,14 @@
    "line": 125,
    "end": 127,
    "start": 124,
+   "kind": "theorem"
+  },
+  "LinearMap.continuous_of_seq_closed_graph": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 558,
+   "end": 568,
+   "start": 555,
    "kind": "theorem"
   },
   "LinearMap.convAlgebra": {
@@ -58984,6 +59331,14 @@
    "line": 387,
    "end": 389,
    "start": 386,
+   "kind": "instance"
+  },
+  "MeasureTheory.Lp.instHasSolidNorm": {
+   "file": "Mathlib/MeasureTheory/Function/LpOrder.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpOrder",
+   "line": 108,
+   "end": 116,
+   "start": 108,
    "kind": "instance"
   },
   "MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot": {
@@ -68579,6 +68934,14 @@
    "start": 80,
    "kind": "theorem"
   },
+  "Module.Dual.exists_continuous_extension_of_le_seminorm_real": {
+   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.HahnBanach",
+   "line": 70,
+   "end": 76,
+   "start": 68,
+   "kind": "theorem"
+  },
   "Module.Dual.exists_extension_of_le_seminorm": {
    "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
    "module": "Mathlib.Analysis.LocallyConvex.HahnBanach",
@@ -72835,6 +73198,14 @@
    "start": 118,
    "kind": "def"
   },
+  "NormedSpace.exp_add": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 664,
+   "end": 666,
+   "start": 662,
+   "kind": "theorem"
+  },
   "NormedSpace.exp_add_of_commute": {
    "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
@@ -72891,6 +73262,14 @@
    "start": 489,
    "kind": "theorem"
   },
+  "NormedSpace.exp_sum": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 669,
+   "end": 671,
+   "start": 668,
+   "kind": "theorem"
+  },
   "NormedSpace.exp_sum_of_commute": {
    "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
@@ -72914,6 +73293,14 @@
    "end": 190,
    "start": 185,
    "kind": "theorem"
+  },
+  "NormedSpace.inclusionInDoubleDual": {
+   "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.DoubleDual",
+   "line": 58,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
   },
   "NormedSpace.inclusionInDoubleDualLi": {
    "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
@@ -80964,6 +81351,22 @@
    "start": 89,
    "kind": "abbrev"
   },
+  "PointedCone.dual": {
+   "file": "Mathlib/Geometry/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Geometry.Convex.Cone.Dual",
+   "line": 52,
+   "end": 56,
+   "start": 50,
+   "kind": "def"
+  },
+  "PointedCone.isClosed_dual": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
   "PointwiseConvergenceCLM": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
@@ -81473,6 +81876,14 @@
    "end": 322,
    "start": 320,
    "kind": "theorem"
+  },
+  "PosSMulMono": {
+   "file": "Mathlib/Algebra/Order/Module/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Module.Defs",
+   "line": 145,
+   "end": 148,
+   "start": 140,
+   "kind": "class"
   },
   "PositiveContinuousLinearMap.norm_map_sq_le_opNorm_mul": {
    "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
@@ -83642,6 +84053,22 @@
    "line": 86,
    "end": 87,
    "start": 86,
+   "kind": "theorem"
+  },
+  "ProperCone": {
+   "file": "Mathlib/Analysis/Convex/Cone/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Basic",
+   "line": 60,
+   "end": 60,
+   "start": 57,
+   "kind": "abbrev"
+  },
+  "ProperCone.hyperplane_separation_point": {
+   "file": "Mathlib/Analysis/Convex/Cone/Dual.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Dual",
+   "line": 132,
+   "end": 134,
+   "start": 130,
    "kind": "theorem"
   },
   "ProperSMul": {
@@ -88718,6 +89145,30 @@
    "start": 138,
    "kind": "def"
   },
+  "SchauderBasis": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "abbrev"
+  },
+  "SchauderBasis.exists_norm_proj_le": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 331,
+   "end": 336,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "SchauderBasis.nnNormProjBound": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 351,
+   "end": 351,
+   "start": 348,
+   "kind": "def"
+  },
   "SchwartzMap": {
    "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
    "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
@@ -90364,6 +90815,14 @@
    "end": 81,
    "start": 78,
    "kind": "theorem"
+  },
+  "Set.extremePoints": {
+   "file": "Mathlib/Analysis/Convex/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Extreme",
+   "line": 70,
+   "end": 71,
+   "start": 68,
+   "kind": "def"
   },
   "Set.isClosed_centralizer": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -93788,6 +94247,14 @@
    "start": 217,
    "kind": "theorem"
   },
+  "StarAlgEquiv.eq_linearIsometryEquivConjStarAlgEquiv": {
+   "file": "Mathlib/Analysis/Normed/Operator/ContinuousAlgEquiv.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.ContinuousAlgEquiv",
+   "line": 159,
+   "end": 227,
+   "start": 154,
+   "kind": "theorem"
+  },
   "StarAlgEquiv.norm_map": {
    "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
@@ -95208,6 +95675,22 @@
    "start": 192,
    "kind": "theorem"
   },
+  "Submodule.Quotient.normedAddCommGroup": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 432,
+   "end": 434,
+   "start": 432,
+   "kind": "instance"
+  },
+  "Submodule.Quotient.normedSpace": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 465,
+   "end": 467,
+   "start": 465,
+   "kind": "instance"
+  },
   "Submodule.adjoint": {
    "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.LinearPMap",
@@ -95483,6 +95966,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "Submodule.isTopCompl_orthogonal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.Basic",
+   "line": 110,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
   "Submodule.ker_starProjection": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Projection.Basic",
@@ -95522,6 +96013,14 @@
    "end": 287,
    "start": 270,
    "kind": "theorem"
+  },
+  "Submodule.mkQL": {
+   "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient",
+   "line": 48,
+   "end": 50,
+   "start": 47,
+   "kind": "def"
   },
   "Submodule.natAbs_det_basis_change": {
    "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
@@ -95568,6 +96067,14 @@
    "module": "Mathlib.Analysis.InnerProductSpace.Orthogonal",
    "line": 42,
    "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
+  "Submodule.orthogonalBilin": {
+   "file": "Mathlib/LinearAlgebra/SesquilinearForm/Orthogonal.lean",
+   "module": "Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal",
+   "line": 48,
+   "end": 52,
    "start": 41,
    "kind": "def"
   },
@@ -97972,6 +98479,78 @@
    "line": 42,
    "end": 48,
    "start": 40,
+   "kind": "theorem"
+  },
+  "TestFunction": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 67,
+   "end": 72,
+   "start": 66,
+   "kind": "structure"
+  },
+  "TestFunction.bilinLeftCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 771,
+   "end": 780,
+   "start": 769,
+   "kind": "def"
+  },
+  "TestFunction.continuous_iff_continuous_comp": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 342,
+   "end": 353,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "TestFunction.continuous_ofSupportedIn": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 318,
+   "end": 321,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "TestFunction.integralAgainstBilinCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 716,
+   "end": 727,
+   "start": 713,
+   "kind": "def"
+  },
+  "TestFunction.lineDerivCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 571,
+   "end": 578,
+   "start": 564,
+   "kind": "def"
+  },
+  "TestFunction.monoCLM": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 478,
+   "end": 489,
+   "start": 470,
+   "kind": "def"
+  },
+  "TestFunction.topologicalSpace": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 281,
+   "end": 285,
+   "start": 273,
+   "kind": "instance"
+  },
+  "TestFunction.topologicalSpace_le_iff": {
+   "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
+   "module": "Mathlib.Analysis.Distribution.TestFunction",
+   "line": 309,
+   "end": 313,
+   "start": 306,
    "kind": "theorem"
   },
   "ThreeGPFree": {
@@ -103595,6 +104174,22 @@
    "start": 154,
    "kind": "theorem"
   },
+  "UnconditionalSchauderBasis": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 136,
+   "end": 138,
+   "start": 124,
+   "kind": "abbrev"
+  },
+  "UnconditionalSchauderBasis.nnNormProjBound": {
+   "file": "Mathlib/Analysis/Normed/Module/Bases.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Bases",
+   "line": 249,
+   "end": 249,
+   "start": 246,
+   "kind": "def"
+  },
   "UniformCauchySeqOn": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
@@ -103714,6 +104309,14 @@
    "end": 413,
    "start": 408,
    "kind": "theorem"
+  },
+  "UniformConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/Uniform.lean",
+   "module": "Mathlib.Analysis.Convex.Uniform",
+   "line": 39,
+   "end": 41,
+   "start": 36,
+   "kind": "class"
   },
   "UniformEquicontinuous": {
    "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
@@ -104829,6 +105432,14 @@
    "end": 145,
    "start": 142,
    "kind": "theorem"
+  },
+  "Unitization.norm_inr": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 253,
+   "end": 254,
+   "start": 253,
+   "kind": "lemma"
   },
   "Unitization.quasispectrum_eq_spectrum_inr": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
@@ -106544,6 +107155,14 @@
    "start": 210,
    "kind": "instance"
   },
+  "WeakDual.isBounded_iff_isVonNBounded": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 214,
+   "end": 225,
+   "start": 212,
+   "kind": "theorem"
+  },
   "WeakDual.isClosed_closedBall": {
    "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.WeakDual",
@@ -106575,6 +107194,22 @@
     ]
    ]
   },
+  "WeakDual.isSeqCompact_closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 371,
+   "end": 373,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "WeakDual.isSeqCompact_polar": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 365,
+   "end": 367,
+   "start": 363,
+   "kind": "theorem"
+  },
   "WeakDual.ker_isMaximal": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
@@ -106583,12 +107218,36 @@
    "start": 203,
    "kind": "instance"
   },
+  "WeakDual.metrizable_of_isCompact": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 342,
+   "end": 347,
+   "start": 341,
+   "kind": "lemma"
+  },
+  "WeakDual.polar": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 285,
+   "end": 285,
+   "start": 283,
+   "kind": "def"
+  },
   "WeakSpace": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
    "line": 232,
    "end": 234,
    "start": 230,
+   "kind": "def"
+  },
+  "WeakSpace.map": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 304,
+   "end": 307,
+   "start": 302,
    "kind": "def"
   },
   "WeaklyLocallyCompactSpace": {
@@ -111476,6 +112135,14 @@
    "start": 887,
    "kind": "lemma"
   },
+  "cfcₙ_integral": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
+   "line": 330,
+   "end": 342,
+   "start": 327,
+   "kind": "lemma"
+  },
   "cfcₙ_map_pi": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
@@ -114898,6 +115565,14 @@
     "Q866116"
    ]
   },
+  "exists_extension_of_le_sublinear": {
+   "file": "Mathlib/Analysis/Convex/Cone/Extension.lean",
+   "module": "Mathlib.Analysis.Convex.Cone.Extension",
+   "line": 158,
+   "end": 181,
+   "start": 154,
+   "kind": "theorem"
+  },
   "exists_finite_inj_algHom_of_fg": {
    "file": "Mathlib/RingTheory/NoetherNormalization.lean",
    "module": "Mathlib.RingTheory.NoetherNormalization",
@@ -116178,6 +116853,30 @@
    "start": 478,
    "kind": "theorem"
   },
+  "geometric_hahn_banach_closed_compact": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 218,
+   "end": 222,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "geometric_hahn_banach_compact_closed": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 198,
+   "end": 213,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "geometric_hahn_banach_open": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 95,
+   "end": 123,
+   "start": 93,
+   "kind": "theorem"
+  },
   "gronwallBound": {
    "file": "Mathlib/Analysis/ODE/Gronwall.lean",
    "module": "Mathlib.Analysis.ODE.Gronwall",
@@ -117204,6 +117903,14 @@
    "start": 227,
    "kind": "theorem"
   },
+  "inf_mul_sup": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 111,
+   "end": 116,
+   "start": 108,
+   "kind": "lemma"
+  },
   "inf_sSup_eq": {
    "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
    "module": "Mathlib.Order.CompleteBooleanAlgebra",
@@ -117852,6 +118559,14 @@
    "start": 1148,
    "kind": "theorem"
   },
+  "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 1142,
+   "end": 1146,
+   "start": 1139,
+   "kind": "theorem"
+  },
   "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto": {
    "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
    "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
@@ -117902,6 +118617,14 @@
    "line": 858,
    "end": 863,
    "start": 855,
+   "kind": "theorem"
+  },
+  "intervalIntegral.integral_hasDerivWithinAt_right": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+   "line": 868,
+   "end": 871,
+   "start": 865,
    "kind": "theorem"
   },
   "intervalIntegral.integral_hasFDerivAt": {
@@ -118342,6 +119065,14 @@
    "start": 535,
    "kind": "theorem"
   },
+  "isClosed_nonneg": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 181,
+   "end": 184,
+   "start": 181,
+   "kind": "lemma"
+  },
   "isClosed_of_mem_irreducibleComponents": {
    "file": "Mathlib/Topology/Irreducible.lean",
    "module": "Mathlib.Topology.Irreducible",
@@ -118472,6 +119203,14 @@
    "end": 781,
    "start": 779,
    "kind": "theorem"
+  },
+  "isClosed_unitary": {
+   "file": "Mathlib/Topology/Algebra/Star/Unitary.lean",
+   "module": "Mathlib.Topology.Algebra.Star.Unitary",
+   "line": 30,
+   "end": 35,
+   "start": 30,
+   "kind": "lemma"
   },
   "isClosed_univ": {
    "file": "Mathlib/Topology/Basic.lean",
@@ -119042,6 +119781,14 @@
    "line": 291,
    "end": 294,
    "start": 291,
+   "kind": "lemma"
+  },
+  "isExtreme_singleton": {
+   "file": "Mathlib/Analysis/Convex/Extreme.lean",
+   "module": "Mathlib.Analysis.Convex.Extreme",
+   "line": 150,
+   "end": 151,
+   "start": 149,
    "kind": "lemma"
   },
   "isFiniteLength_iff_exists_compositionSeries": {
@@ -121033,6 +121780,14 @@
    "start": 510,
    "kind": "theorem"
   },
+  "lineDeriv": {
+   "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+   "line": 109,
+   "end": 110,
+   "start": 104,
+   "kind": "def"
+  },
   "linearIndepOn_isGroupLikeElem": {
    "file": "Mathlib/RingTheory/Coalgebra/GroupLike.lean",
    "module": "Mathlib.RingTheory.Coalgebra.GroupLike",
@@ -121639,6 +122394,30 @@
    "end": 688,
    "start": 685,
    "kind": "def"
+  },
+  "mabs_div_sup_mul_mabs_div_inf": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 158,
+   "end": 175,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "mabs_mabs_div_mabs_le": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 130,
+   "end": 138,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "mabs_mul_le": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 123,
+   "end": 127,
+   "start": 121,
+   "kind": "lemma"
   },
   "manyOneReducible_refl": {
    "file": "Mathlib/Computability/Reduce.lean",
@@ -122956,6 +123735,14 @@
    "start": 417,
    "kind": "lemma"
   },
+  "norm_abs_eq_norm": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 94,
+   "end": 95,
+   "start": 94,
+   "kind": "theorem"
+  },
   "norm_add_sq": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -123002,6 +123789,22 @@
    "line": 308,
    "end": 321,
    "start": 306,
+   "kind": "theorem"
+  },
+  "norm_inf_sub_inf_le_add_norm": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 97,
+   "end": 108,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "norm_inner_eq_norm_iff": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Basic",
+   "line": 756,
+   "end": 764,
+   "start": 753,
    "kind": "theorem"
   },
   "norm_inner_eq_norm_tfae": {
@@ -123073,6 +123876,14 @@
    "line": 429,
    "end": 431,
    "start": 428,
+   "kind": "theorem"
+  },
+  "norm_sup_sub_sup_le_add_norm": {
+   "file": "Mathlib/Analysis/Normed/Order/Lattice.lean",
+   "module": "Mathlib.Analysis.Normed.Order.Lattice",
+   "line": 110,
+   "end": 121,
+   "start": 110,
    "kind": "theorem"
   },
   "norm_torusIntegral_le_of_norm_le_const": {
@@ -123340,6 +124151,30 @@
    "end": 377,
    "start": 369,
    "kind": "instance"
+  },
+  "oneLePart_div_leOnePart": {
+   "file": "Mathlib/Algebra/Order/Group/PosPart.lean",
+   "module": "Mathlib.Algebra.Order.Group.PosPart",
+   "line": 146,
+   "end": 148,
+   "start": 145,
+   "kind": "lemma"
+  },
+  "oneLePart_inf_leOnePart_eq_one": {
+   "file": "Mathlib/Algebra/Order/Group/PosPart.lean",
+   "module": "Mathlib.Algebra.Order.Group.PosPart",
+   "line": 186,
+   "end": 188,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "oneLePart_mul_leOnePart": {
+   "file": "Mathlib/Algebra/Order/Group/PosPart.lean",
+   "module": "Mathlib.Algebra.Order.Group.PosPart",
+   "line": 174,
+   "end": 177,
+   "start": 173,
+   "kind": "lemma"
   },
   "oneOneReducible_refl": {
    "file": "Mathlib/Computability/Reduce.lean",
@@ -124003,6 +124838,14 @@
    "line": 308,
    "end": 313,
    "start": 308,
+   "kind": "theorem"
+  },
+  "quotient_norm_mk_eq": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 269,
+   "end": 273,
+   "start": 268,
    "kind": "theorem"
   },
   "r1Space_iff_inseparable_or_disjoint_nhds": {
@@ -125682,6 +126525,14 @@
    "start": 418,
    "kind": "theorem"
   },
+  "sup_div_inf_eq_mabs_div": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 140,
+   "end": 143,
+   "start": 140,
+   "kind": "lemma"
+  },
   "sup_himp_distrib": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -126494,6 +127345,14 @@
    "end": 367,
    "start": 364,
    "kind": "instance"
+  },
+  "topDualPairing": {
+   "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic",
+   "line": 1158,
+   "end": 1159,
+   "start": 1157,
+   "kind": "def"
   },
   "top_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",

@@ -1400,12 +1400,14 @@ For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$.
 :::{prf:definition} One-parameter semigroups
 :label: def-c0-semigroup
 
-Let $X$ be a Banach space. A *$C_0$-semigroup* on $X$, also called a strongly continuous
-one-parameter semigroup, is a family $(T_s)_{s\geq0}$ of bounded linear maps $X\to X$ such that
-$T_0=\mathrm{id}$, $T_{s+t}=T_sT_t$ for $s,t\geq0$, and $s\mapsto T_sx$ is continuous for every
-$x\in X$. Let $D(A)$ be the space of the $x\in X$ for which the limit
-$Ax=\lim_{s\to0}\frac1s(T_sx-x)$ exists. The linear map $A\colon D(A)\to X$ is the
-*generator* of the semigroup.
+Let $X$ be a Banach space. A *$C_0$-semigroup* on $X$ is a strongly continuous semigroup
+$(T_s)_{s\geq0}$ in the sense of {prf:ref}`def-strongly-continuous-semigroup`, that is, a
+family of bounded linear maps $X\to X$ such that $T_0=\mathrm{id}$, $T_{s+t}=T_sT_t$ for
+$s,t\geq0$, and $T_sx\to x$ as $s\to0$ for every $x\in X$. Then $s\mapsto T_sx$ is continuous on
+$[0,\infty)$ for every $x\in X$ ({prf:ref}`prop-semigroup-orbits-continuous`). The *generator*
+of the semigroup is the linear map $A\colon D(A)\to X$ of {prf:ref}`def-semigroup-generator`,
+where $D(A)$ is the space of the $x\in X$ for which the limit
+$Ax=\lim_{s\to0}\frac1s(T_sx-x)$ exists.
 :::
 
 :::{prf:corollary} Peripheral eigenvalues of positive contractions
@@ -1616,3 +1618,26 @@ preadjoint is from a preprint of Bihlmaier of 2023 (Theorems 2.2 and 3.1 of
 preprint of 2026 that a positive operator with spectral radius $1$ whose spectrum contains
 $\lambda\in\mathbb{T}$ has all powers of $\lambda$ in its spectrum (Theorem 1.2 of
 {cite}`Dobrick2026`).
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Order/Defs/Lattice.lean` (by Johannes Hölzl);
+`Mathlib/Algebra/Order/Monoid/Defs.lean` (by Jeremy Avigad, Leonardo de Moura, Mario
+Carneiro, Johannes Hölzl, and Yuyang Zhao); `Defs.lean` (by Yaël Dillies) and
+`PositiveLinearMap.lean` (by Frédéric Dupuis) of the directory
+`Mathlib/Algebra/Order/Module`; `Lattice.lean` and `PosPart.lean` (by Christopher Hoskin and
+Yaël Dillies) of the directory `Mathlib/Algebra/Order/Group`;
+`Mathlib/Algebra/Order/Group/Unbundled/Abs.lean` (by Jeremy Avigad, Leonardo de Moura, Mario
+Carneiro, and Johannes Hölzl); `Mathlib/Analysis/Normed/Order/Lattice.lean` (by Christopher
+Hoskin); `Mathlib/Topology/Order/MonotoneConvergence.lean` (by Heather Macbeth and Yury
+Kudryashov); `Mathlib/MeasureTheory/Function/LpOrder.lean` (by Rémy Degenne);
+`Mathlib/Topology/ContinuousMap/Bounded/Normed.lean` (by Sébastien Gouëzel, Mario Carneiro,
+Yury Kudryashov, and Heather Macbeth); and
+`Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean` (by Kim Morrison and Heather
+Macbeth). Mathlib treats lattice ordered groups, in multiplicative and in additive notation,
+and has no name for vector lattices or Banach lattices. The theorems on operators between
+vector lattices and the representation theorems were not found in either library. The
+$C_0$-semigroups are linked to Tau Ceti, to the files
+`TauCeti/Analysis/Semigroups/Basic.lean` and
+`TauCeti/Analysis/Semigroups/Generator/Basic.lean`.

@@ -76,3 +76,12 @@ are credited to Riesz.
 The proofs of {prf:ref}`lem-riesz-lemma` and {prf:ref}`thm-riesz-compact-ball` follow the book
 of Brezis {cite:p}`Brezis2011`, and that of {prf:ref}`thm-finite-dimensional-norms` the book of
 Davidson {cite:p}`Davidson2025`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Topology/Algebra/Module/FiniteDimension.lean` (by Sébastien Gouëzel and Anatole
+Dedecker), and `RieszLemma.lean` (by Jean Lo and Yury Kudryashov) and `FiniteDimension.lean`
+(by Sébastien Gouëzel) of the directory `Mathlib/Analysis/Normed/Module`. The other links
+point to Tau Ceti, to the file
+`TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean`.

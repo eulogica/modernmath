@@ -106,3 +106,12 @@ The text follows Sections 2.7 and 3.5 of the book of Davidson {cite:p}`Davidson2
 Krein–Milman theorem see also the comments on Chapter 1 in the book of Brezis
 {cite:p}`Brezis2011`, and for the result on $c_0$ the book of Albiac and Kalton (Corollary 2.5.6
 of {cite}`AlbiacKalton2006`).
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files `Extreme.lean` (by Yaël
+Dillies and Bhavik Mehta) and `KreinMilman.lean` (by Yaël Dillies) of the directory
+`Mathlib/Analysis/Convex`. The other links point to Tau Ceti, to the file
+`TauCeti/Analysis/Convex/KreinMilman.lean`. In Tau Ceti the locally convex space of
+{prf:ref}`thm-milman` is assumed to be Hausdorff and real; the other results of the page
+were not found in either library.

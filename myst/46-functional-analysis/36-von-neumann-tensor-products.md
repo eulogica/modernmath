@@ -99,3 +99,11 @@ of {cite}`Blackadar2006`). Tomita's work was not published in full; Takesaki gav
 exposition in 1970, with this application {cite:p}`Takesaki1970`. Rieffel and van Daele showed
 in 1975 how to reduce the general case easily to that of algebras with a cyclic and separating
 vector {cite:p}`RieffelvanDaele1975`. The text follows the books of Dixmier and Blackadar.
+
+% formalisation-note
+
+The tensor product of von Neumann algebras is formalised in Tau Ceti by the Tau Ceti contributors,
+in `TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean`. This file contains the commutants of the
+amplifications and {prf:ref}`prop-tensor-factors`. Of {prf:ref}`thm-tensor-commutation` it contains
+the elementary inclusion and the case in which one of the algebras is $\mathbb{C}1$ or $B(K)$; the
+general case was not found in Mathlib or in Tau Ceti.
