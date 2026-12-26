@@ -1,7 +1,7 @@
 (sec-generation-of-semigroups)=
 # Generation of semigroups
 
-A generation theorem says which partially defined operators on a Banach space are the generators of strongly continuous semigroups. The Hille–Yosida theorem answers the question by estimates of the powers of the resolvent, and the Lumer–Phillips theorem describes the generators of contraction semigroups as the densely defined dissipative operators $A$ for which $\lambda-A$ is surjective for some $\lambda>0$. For example, the Laplace operator on a bounded open set with boundary values $0$ generates a contraction semigroup on $L^2$. Its orbits are the solutions of the heat equation.
+A generation theorem says which partially defined operators on a Banach space are the generators of strongly continuous semigroups. The Hille–Yosida theorem characterises these generators by estimates of the powers of the resolvent, and the Lumer–Phillips theorem describes the generators of contraction semigroups as the densely defined dissipative operators $A$ for which $\lambda-A$ is surjective for some $\lambda>0$. For example, the Laplace operator on a bounded open set with boundary values $0$ generates a contraction semigroup on $L^2$. The orbits of this semigroup are the solutions of the heat equation with boundary values $0$.
 
 This page contains the following.
 
@@ -12,7 +12,7 @@ This page contains the following.
 - Perturbations of a generator by bounded operators ({prf:ref}`thm-bounded-perturbation`).
 - Semigroups that come from coercive bilinear forms ({prf:ref}`thm-coercive-form-semigroup`), with the Laplace operator as an example ({prf:ref}`ex-dirichlet-heat-semigroup`).
 
-On this page the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and $X$ is a Banach space over $\mathbb{F}$. Semigroups, growth bounds, generators, and resolvents are as in {prf:ref}`def-strongly-continuous-semigroup`, {prf:ref}`def-semigroup-growth-bound`, {prf:ref}`def-semigroup-generator`, and {prf:ref}`def-partially-defined-resolvent`. In the conditions on resolvents the number $\lambda$ is real also when $\mathbb{F}=\mathbb{C}$. For $x\in X$ and $x^*\in X^*$ we write $\langle x^*,x\rangle$ for the value of $x^*$ at $x$. In a Hilbert space $\langle\cdot,\cdot\rangle$ is also the inner product, which is linear in the first variable.
+On this page the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and $X$ is a Banach space over $\mathbb{F}$. Semigroups, growth bounds, generators, and resolvents are as in {prf:ref}`def-strongly-continuous-semigroup`, {prf:ref}`def-semigroup-growth-bound`, {prf:ref}`def-semigroup-generator`, and {prf:ref}`def-partially-defined-resolvent`. In the conditions on resolvents the number $\lambda$ is real even when $\mathbb{F}=\mathbb{C}$. For $x\in X$ and $x^*\in X^*$ we write $\langle x^*,x\rangle$ for the value of $x^*$ at $x$. In a Hilbert space $\langle\cdot,\cdot\rangle$ is also the inner product, which is linear in the first variable.
 
 (sec-hille-yosida)=
 ## The Hille–Yosida theorem
@@ -186,7 +186,7 @@ $$
 because $\|R(n)x\|\le\frac1n\|x\|$. On the other hand $R(1)$ is weakly continuous, so $R(1)z$ is a weak cluster point of $(R(1)x_n)$. Hence $R(1)z=R(1)x$ and $z=x$. So $x$ belongs to the closure of $D(A)$.
 :::
 
-The operator in {prf:ref}`ex-hille-yosida-dense-domain` is m-dissipative but not densely defined. So (3) does not hold in all Banach spaces.
+The operator in {prf:ref}`ex-hille-yosida-dense-domain` is m-dissipative but not densely defined. So the reflexivity in {prf:ref}`prop-m-dissipative-resolvent`(3) cannot be omitted.
 
 :::{prf:theorem} Lumer–Phillips theorem
 :label: thm-lumer-phillips
@@ -306,7 +306,7 @@ ascribe the extension to arbitrary strongly continuous semigroups, independently
 {cite}`ArendtEtAl1986`). Miyadera's paper contains {prf:ref}`thm-hille-yosida` in both directions
 (Theorems 1 and 2 of {cite}`Miyadera1952`). The lecture notes ascribe the theorem on bounded
 perturbations ({prf:ref}`thm-bounded-perturbation`) to Phillips (1953) (Notes to Chapter A-II, p.
-59 of {cite}`ArendtEtAl1986`). The theorem for contraction semigroups is proved also by Riesz and
+59 of {cite}`ArendtEtAl1986`). The theorem for contraction semigroups is also proved by Riesz and
 Nagy (Section 143 of {cite}`RieszNagy1990`), and it is stated in the comments of Brezis (Theorem
 7.8 of {cite}`Brezis2011`).
 
@@ -322,7 +322,7 @@ automatically dense (Corollary 2 of {cite}`Kato1959`); for Hilbert spaces he cre
 (footnote 2, p. 467 of {cite}`Kato1959`).
 
 The theorem on coercive forms is given here in the version of Arendt and ter Elst, in which the
-map $j$ need not be injective; they prove for complex Hilbert spaces the stronger statement that
+map $j$ need not be injective; for complex Hilbert spaces they prove the stronger statement that
 the semigroup is holomorphic (Theorem 2.1 of {cite}`ArendtTerElst2012`). For the other results the
 page follows the lecture notes (Chapter A-II of {cite}`ArendtEtAl1986`) and the books of Rudin
 (Theorem 13.37 of {cite}`Rudin1991`) and Schmüdgen (Sections 6.3 and 6.4 of

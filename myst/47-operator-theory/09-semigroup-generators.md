@@ -1,7 +1,7 @@
 (sec-semigroup-generators)=
 # Generators of semigroups
 
-The generator of a strongly continuous semigroup $S$ on a Banach space $X$ is the partially defined operator $Ax=\lim_{t\to0}\frac1t(S(t)x-x)$, whose domain $D(A)$ consists of the vectors $x$ for which the limit exists. For $S(t)=\exp(tA)$ with a bounded operator $A$ it is $A$. For the translations $(S(t)f)(x)=f(x+t)$ on $L^p(\mathbb{R})$ it is the derivative $f\mapsto f'$ on the Sobolev space $W^{1,p}(\mathbb{R})$.
+The generator of a strongly continuous semigroup $S$ on a Banach space $X$ is the partially defined operator $Ax=\lim_{t\to0}\frac1t(S(t)x-x)$, whose domain $D(A)$ consists of the vectors $x$ for which the limit exists. For $S(t)=\exp(tB)$ with a bounded operator $B$ the generator is $B$. For the translations $(S(t)f)(x)=f(x+t)$ on $L^p(\mathbb{R})$, $1\le p<\infty$, it is the derivative $f\mapsto f'$ on the Sobolev space $W^{1,p}(\mathbb{R})$.
 
 This page contains the following.
 
@@ -26,7 +26,7 @@ D(A)=\Bigl\{x\in X:\lim_{t\to0,\,t>0}\frac{S(t)x-x}t\text{ exists in }X\Bigr\},\
 $$
 :::
 
-The domain is a subspace, and $A$ is linear on it, because limits are linear. The word “infinitesimal generator” is also used, and in some texts the generator is $-A$, so that $S(t)$ corresponds to $e^{-tA}$. Here the sign is always that of {prf:ref}`def-semigroup-generator`. This is the generator of {prf:ref}`def-c0-semigroup`.
+The domain is a subspace, and $A$ is linear on it, because limits are linear. The term “infinitesimal generator” is also used, and in some texts the generator is $-A$, so that $S(t)$ corresponds to $e^{-tA}$. Here the sign is always that of {prf:ref}`def-semigroup-generator`. This is the generator of {prf:ref}`def-c0-semigroup`.
 
 The integrals on this page are Bochner integrals ({prf:ref}`def-bochner-integral`) with respect to Lebesgue measure on intervals.
 
@@ -254,7 +254,7 @@ $$
 Here we have substituted $r=s+t$ and exchanged the integrals, which is allowed by {prf:ref}`thm-fubini`, because $|\varphi(r)|\le M\,e^{\omega r}\,\|x\|\,\|x^*\|$. The inner integral is $r^n/n!$, so the right-hand side is $\langle x^*,R_{n+1}x\rangle$. Since the functionals separate the points of $X$ ({prf:ref}`cor-norming-functionals`), this proves the claim.
 :::
 
-So the spectrum of the generator of a semigroup with the growth bound $(M,\omega)$ lies in the set of the $\lambda$ with $\operatorname{Re}\lambda\le\omega$. The estimates of the powers of the resolvent are the point from which [](#sec-generation-of-semigroups) recovers the semigroup.
+So the spectrum of the generator of a semigroup with the growth bound $(M,\omega)$ lies in the set of the $\lambda$ with $\operatorname{Re}\lambda\le\omega$. The estimates of the powers of the resolvent are the starting point from which [](#sec-generation-of-semigroups) recovers the semigroup.
 
 (sec-semigroup-smooth-orbits)=
 ## Smooth orbits
@@ -315,7 +315,7 @@ $$
 So $F=S(t)f-f$ ({prf:ref}`lem-fundamental-lemma-calculus-variations`), and {prf:ref}`prop-generator-orbits`(3) shows that $f\in D(A)$ and $Af=g$.
 :::
 
-Since $W^{1,p}(\mathbb{R})\ne L^p(\mathbb{R})$, {prf:ref}`prop-bounded-generator` shows again that the translation semigroup is not uniformly continuous. For the semigroup in (1) and $\operatorname{Re}\lambda>\omega$ the resolvent $R(\lambda,A)$ is the multiplication by $1/(\lambda-m)$.
+Since $W^{1,p}(\mathbb{R})\ne L^p(\mathbb{R})$, {prf:ref}`prop-bounded-generator` shows again that the translation semigroup is not uniformly continuous. For the multiplication semigroup in {prf:ref}`prop-multiplication-translation-generators`(1) and $\operatorname{Re}\lambda>\omega$ the resolvent $R(\lambda,A)$ is the multiplication by $1/(\lambda-m)$.
 
 :::{prf:proposition} Generator of the heat semigroup
 :label: prop-heat-semigroup-generator
@@ -354,8 +354,8 @@ The exchange of the integrals is allowed by Hölder's inequality and {prf:ref}`t
 
 % history
 
-Yosida's paper of 1948 proves for strongly continuous semigroups of contractions on a complex
-Banach space that the generator is closed and densely defined and that the orbits of the vectors
+Yosida's paper of 1948 proves, for strongly continuous semigroups of contractions on a complex
+Banach space, that the generator is closed and densely defined and that the orbits of the vectors
 in its domain are differentiable, and it represents the semigroup by means of the resolvent of the
 generator (Theorem 1 of {cite}`Yosida1948`). Riesz and Nagy present the same facts in their
 chapter on one-parameter groups and semigroups (Section 142 of {cite}`RieszNagy1990`); a footnote
@@ -364,19 +364,19 @@ groups of unitary operators the generator occurs earlier, in Stone's theorem
 ({prf:ref}`thm-stone`). Miyadera's paper of 1952 contains the estimates of the powers of the
 resolvent (Theorem 1 of {cite}`Miyadera1952`).
 
-The page follows the books of Rudin (Theorems 13.35 and 13.36 of {cite}`Rudin1991`) and
-Schmüdgen (Sections 2.2 and 6.3 of {cite}`Schmudgen2012`) and the lecture notes edited by Nagel
-(Chapter A-I of {cite}`ArendtEtAl1986`). In the lecture notes the uniqueness of the semigroup with
-a given generator is drawn from a theorem on the Cauchy problem (Theorem A-I.1.7 and the remark
-after it, p. 5 of {cite}`ArendtEtAl1986`), and the domain of the generator of the translation
-semigroup is described by absolutely continuous functions with a derivative in $L^p$ (Section
-A-I.2.4 of {cite}`ArendtEtAl1986`). The generator of the heat semigroup is introduced there as the
-closure of the Laplace operator on the Schwartz space (Section A-I.2.8 of {cite}`ArendtEtAl1986`).
-Schmüdgen, who works with $(T-\lambda)^{-1}$ instead of $(\lambda-T)^{-1}$, remarks that in the
-second volume of the book of Reed and Simon and in Kato's book on perturbation theory the
-generator has the opposite sign (Section 6.3, Remarks after Definition 6.3 and Theorem 6.11 of
+The page follows the books of Rudin (Theorems 13.35 and 13.36 of {cite}`Rudin1991`) and Schmüdgen
+(Sections 2.2 and 6.3 of {cite}`Schmudgen2012`) and the lecture notes edited by Nagel (Chapter A-I
+of {cite}`ArendtEtAl1986`). In the lecture notes the uniqueness of the semigroup with a given
+generator is deduced from a theorem on the Cauchy problem (Theorem A-I.1.7 and the remark after
+it, p. 5 of {cite}`ArendtEtAl1986`), and the domain of the generator of the translation semigroup
+is described by absolutely continuous functions with a derivative in $L^p$ (Section A-I.2.4 of
+{cite}`ArendtEtAl1986`). The generator of the heat semigroup is introduced there as the closure of
+the Laplace operator on the Schwartz space (Section A-I.2.8 of {cite}`ArendtEtAl1986`). Schmüdgen,
+who works with $(T-\lambda)^{-1}$ instead of $(\lambda-T)^{-1}$, remarks that in the second volume
+of the book of Reed and Simon and in Kato's book on perturbation theory the generator has the
+opposite sign (Section 6.3, Remarks after Definition 6.3 and Theorem 6.11 of
 {cite}`Schmudgen2012`).
 
 % formalisation-note
 
-The generator of a strongly continuous semigroup, its closedness and density, the derivative and the integral of orbits, the uniqueness, the resolvent as a Laplace integral with its powers, the powers of the generator, and the generators of the multiplication semigroups are formalised in Tau Ceti, in the directories `Generator`, `Resolvent`, `BoundedGenerator`, and `Multiplication` of `TauCeti/Analysis/Semigroups`. The resolvent of a partially defined operator is in `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent` and `TauCeti/Analysis/Normed/Operator/Resolvent`, and the generator of the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Generator.lean` (all by the Tau Ceti contributors; parts are ported and adapted from the library `hille-yosida` of `mrdouglasny`). The generator is there a partially defined linear map (`LinearPMap`) over the real numbers, with the sign of {prf:ref}`def-semigroup-generator`, and complex-linear semigroups have also a complex generator. The integrals of continuous functions are in Mathlib. The generator of the translation semigroup was not found in Mathlib or in Tau Ceti.
+The generator of a strongly continuous semigroup, its closedness and density, the derivative and the integral of orbits, the uniqueness, the resolvent as a Laplace integral with its powers, the powers of the generator, and the generators of the multiplication semigroups are formalised in Tau Ceti, in the directories `Generator`, `Resolvent`, `BoundedGenerator`, and `Multiplication` of `TauCeti/Analysis/Semigroups`. The resolvent of a partially defined operator is in `TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent` and `TauCeti/Analysis/Normed/Operator/Resolvent`, and the generator of the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Generator.lean` (all by the Tau Ceti contributors; parts are ported and adapted from the library `hille-yosida` of `mrdouglasny`). The generator is there a partially defined linear map (`LinearPMap`) over the real numbers, with the sign of {prf:ref}`def-semigroup-generator`, and complex-linear semigroups also have a complex generator. The integrals of continuous functions are in Mathlib. The generator of the translation semigroup was not found in Mathlib or in Tau Ceti.

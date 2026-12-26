@@ -1,7 +1,7 @@
 (sec-strongly-continuous-semigroups)=
 # Strongly continuous semigroups
 
-A strongly continuous semigroup on a Banach space $X$ is a family of bounded operators $S(t)$, $t\ge0$, such that $S(0)=I$, $S(s+t)=S(s)S(t)$, and $S(t)x\to x$ as $t\to0$ for every $x\in X$. An example is the translation of functions, $(S(t)f)(x)=f(x+t)$ on $L^p(\mathbb{R})$ for $1\le p<\infty$. If $S(t)x$ is the state at time $t$ of a system that starts in the state $x$ and whose law does not change with time, then the semigroup law says that the state at time $s+t$ is found from the state at time $t$ by waiting for the time $s$.
+A strongly continuous semigroup on a Banach space $X$ is a family of bounded operators $S(t)$, $t\ge0$, such that $S(0)=I$, $S(s+t)=S(s)S(t)$, and $S(t)x\to x$ as $t\to0$ for every $x\in X$. An example is the translation of functions, $(S(t)f)(x)=f(x+t)$ on $L^p(\mathbb{R})$ for $1\le p<\infty$. If $S(t)x$ is the state at time $t$ of a system that starts in the state $x$ and whose law does not change with time, then the semigroup law says that the state at time $s+t$ is obtained from the state at time $t$ by letting the system run for the time $s$.
 
 This page contains the following.
 
@@ -40,7 +40,7 @@ $$
 $$
 :::
 
-So the contraction semigroups are the semigroups with the growth bound $(1,0)$. For $X\ne\{0\}$ the case $t=0$ gives $1=\|I\|\le M$, and the condition $M\ge1$ has a meaning only for $X=\{0\}$.
+So the contraction semigroups are the semigroups with the growth bound $(1,0)$. For $X\ne\{0\}$ the case $t=0$ gives $1=\|I\|\le M$, so the condition $M\ge1$ is a restriction only for $X=\{0\}$.
 
 :::{prf:proposition} Existence of growth bounds
 :label: prop-semigroup-growth-bound
@@ -198,15 +198,15 @@ The function $u(t,x)=(h_t*f)(x)$ solves the heat equation $\partial_tu=\Delta u$
 
 % history
 
-Uniformly continuous one-parameter groups are older than the general theory: Nagumo treated in
-1936 the continuous one-parameter groups in a Banach algebra and showed that they are given by the
-exponential series (Section 5 of {cite}`Nagumo1936`). Groups of unitary operators that are
+Uniformly continuous one-parameter groups are older than the general theory: in 1936 Nagumo
+treated the continuous one-parameter groups in a Banach algebra and showed that they are given by
+the exponential series (Section 5 of {cite}`Nagumo1936`). Groups of unitary operators that are
 continuous only in the strong sense were studied in connection with Stone's theorem
 ({prf:ref}`thm-stone`), whose history is told on [](#sec-one-parameter-operator-groups).
 
 One-parameter semigroups of bounded operators on a Banach space are the subject of Yosida's paper
 of 1948 {cite:p}`Yosida1948`. It treats strongly continuous semigroups of contractions on a
-complex Banach space, and it refers to the earlier work of Hille. Miyadera treated in 1952
+complex Banach space, and it refers to the earlier work of Hille. In 1952 Miyadera treated
 semigroups whose operators need not be contractions {cite:p}`Miyadera1952`. The history of the
 theorems on the generation of semigroups is told on [](#sec-generation-of-semigroups).
 

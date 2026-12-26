@@ -1,7 +1,7 @@
 (sec-abstract-cauchy-problem)=
 # The abstract Cauchy problem
 
-The abstract Cauchy problem for a partially defined operator $A$ on a Banach space $X$ is the initial value problem $u'(t)=Au(t)$, $u(0)=x$, for functions $u\colon[0,\infty)\to X$. If $A$ generates a strongly continuous semigroup $S$, its solution is the orbit $u(t)=S(t)x$. For the Laplace operator on $L^2(\mathbb{R}^n)$ it is the heat equation $\partial_tu=\Delta u$, and the solution is $u(t)=h_t*x$ with the heat kernel $h_t$ of [](#sec-strongly-continuous-semigroups).
+The abstract Cauchy problem for a partially defined operator $A$ on a Banach space $X$ is the initial value problem $u'(t)=Au(t)$, $u(0)=x$, for functions $u\colon[0,\infty)\to X$. If $A$ generates a strongly continuous semigroup $S$, then for $x$ in the domain of $A$ the solution is the orbit $u(t)=S(t)x$; for the other $x\in X$ the orbit solves the equation only after an integration. For the Laplace operator on $L^2(\mathbb{R}^n)$ the problem is the heat equation $\partial_tu=\Delta u$, and the solution is the convolution $u(t)=h_t*x$ with the heat kernel $h_t(y)=(4\pi t)^{-n/2}e^{-|y|^2/(4t)}$ for $t>0$. The heat kernel is introduced on [](#sec-strongly-continuous-semigroups).
 
 This page contains the following.
 
@@ -129,7 +129,7 @@ The function in the parentheses is a continuous function of $q$, by {prf:ref}`th
 (b) For $0\le s\le t$ we have $S(t-s)f(s)\in D(A)$ and $AS(t-s)f(s)=S(t-s)Af(s)$, which is continuous in $s$. So $v(t)\in D(A)$ and $Av(t)=\int_0^tS(t-s)Af(s)\,ds$ by {prf:ref}`thm-bochner-closed-operators`. By {prf:ref}`thm-inhomogeneous-cauchy-problem` for $Af$ this is a continuous function of $t$.
 :::
 
-For $x=0$ and $f(t)=S(t)y$ the mild solution is $u(t)=tS(t)y$. If the orbit of $y$ is not differentiable at a point $t>0$, then $u$ is not differentiable there. For the translation semigroup on $L^p(\mathbb{R})$ this happens at every $t>0$ if $y$ does not belong to $W^{1,p}(\mathbb{R})$ ({prf:ref}`prop-multiplication-translation-generators`). So the continuity of $f$ alone is not sufficient.
+For $x=0$ and $f(t)=S(t)y$ the mild solution is $u(t)=tS(t)y$. If the orbit of $y$ is not differentiable at a point $t>0$, then $u$ is not differentiable there. For the translation semigroup on $L^p(\mathbb{R})$ this happens at every $t>0$ if $y$ does not belong to $W^{1,p}(\mathbb{R})$ ({prf:ref}`prop-multiplication-translation-generators`). So the continuity of $f$ alone is not sufficient for a classical solution.
 
 :::{prf:theorem} Well-posed Cauchy problems
 :label: thm-well-posed-cauchy-problem
@@ -260,7 +260,7 @@ Let the scheme be stable with the constants $\tau_1$ and $K$, and let $\tau_j$, 
 Suppose now that the scheme is not stable. Then for every $j\ge1$ there are $\tau_j\in(0,\tau_0]$ with $\tau_j\le1/j$ and an integer $n_j\ge0$ with $n_j\tau_j\le T$ and $\|C(\tau_j)^{n_j}\|\ge j$. After passing to a subsequence we may assume that $n_j\tau_j$ converges to some $t\in[0,T]$. By the uniform boundedness theorem ({prf:ref}`thm-uniform-boundedness`) there is an $x\in X$ for which the sequence $(C(\tau_j)^{n_j}x)$ is unbounded. So it does not converge to $S(t)x$, and the scheme is not convergent.
 :::
 
-The second part of the proof does not use the consistency: every convergent scheme is stable.
+The second part of the proof does not use consistency, so every convergent scheme is stable.
 
 :::{prf:corollary} Exponential formula
 :label: cor-semigroup-exponential-formula
@@ -294,10 +294,10 @@ In numerical analysis the scheme of this proof is called the implicit Euler sche
 
 % history
 
-The lecture notes edited by Nagel show that the unique solvability for initial values in the
-domain, together with a dense domain and the continuous dependence on the initial value,
-characterises the generators among the closed operators (Theorem A-II.1.1 and Corollary A-II.1.2
-of {cite}`ArendtEtAl1986`). {prf:ref}`thm-well-posed-cauchy-problem` is a variant with mild
+The lecture notes edited by Nagel show that unique solvability for initial values in the domain,
+together with a dense domain and continuous dependence on the initial value, characterises the
+generators among the closed operators (Theorem A-II.1.1 and Corollary A-II.1.2 of
+{cite}`ArendtEtAl1986`). {prf:ref}`thm-well-posed-cauchy-problem` is a variant with mild
 solutions, for which no further condition is needed. The lecture notes also treat the
 inhomogeneous equation (Section A-IV.2 of {cite}`ArendtEtAl1986`). There a mild solution is by
 definition the function given by the variation of constants formula, and it is shown that every
@@ -315,7 +315,7 @@ paper proves that the convergence of the resolvents implies the convergence of t
 of {cite}`Trotter1958`). Kato remarked in 1959 that his result on pseudo-resolvents justifies a
 step of the proof, in which Trotter tacitly assumes that a limit of resolvents is injective
 (footnote 4, p. 468 of {cite}`Kato1959`). Reed and Simon name the theorem for unitary groups after
-Trotter, and a version in which the limit operator is not given after Trotter and Kato (Theorems
+Trotter, and a version in which the limit operator is not given, after Trotter and Kato (Theorems
 VIII.21 and VIII.22 of {cite}`ReedSimon1980`).
 
 The exponential formula of {prf:ref}`cor-semigroup-exponential-formula` is the basis of Hille's

@@ -1,6 +1,6 @@
 \section{One-parameter groups of operators}\label{sec:one-parameter-operator-groups}
 
-A strongly continuous group on a Banach space $X$ is a family of bounded operators $U(t)$, $t\in\mathbb{R}$, such that $U(0)=I$, $U(s+t)=U(s)U(t)$, and $U(t)x\to x$ as $t\to0$ for every $x\in X$. On a complex Hilbert space the groups of unitary operators are the families $U(t)=e^{itA}$ for self-adjoint operators $A$, which need not be bounded; this is Stone's theorem. For example, the translations $(U(t)f)(x)=f(x+t)$ on $L^2(\mathbb{R})$ belong to $A=-i\frac d{dx}$.
+A strongly continuous group on a Banach space $X$ is a family of bounded operators $U(t)$, $t\in\mathbb{R}$, such that $U(0)=I$, $U(s+t)=U(s)U(t)$, and $U(t)x\to x$ as $t\to0$ for every $x\in X$. On a complex Hilbert space the strongly continuous groups of unitary operators are the families $U(t)=e^{itA}$ for self-adjoint operators $A$, which need not be bounded; this is Stone's theorem. For example, the translations $(U(t)f)(x)=f(x+t)$ on $L^2(\mathbb{R})$ correspond to $A=-i\frac d{dx}$.
 
 This page contains the following.
 \begin{itemize}
@@ -222,7 +222,7 @@ Let $y\in(\operatorname{ran}A)^\perp$. For $x\in H$ the vector $S(t)x-x=A\int_0^
 (2) The operators $e^{-i\lambda t}S(t)$ form a contraction semigroup (Proposition~\ref{prop:generator-constructions}(1)), and (2) is the statement (1) for it.
 \end{proof}
 
-For the powers of one contraction the corresponding result is Theorem~\ref{thm:mean-ergodic-hilbert}. The theorem says that the average of $S(t)x$ over long times sees only the component of $x$ that does not move. For a unitary group $e^{itA}$ the projection $P_\lambda$ is different from $0$ only if $\lambda$ is an eigenvalue of $A$, and it is the projection onto the eigenspace.
+Theorem~\ref{thm:mean-ergodic-semigroup} says that the average of $S(t)x$ over long times sees only the component of $x$ that does not move. For the powers of one contraction the corresponding result is Theorem~\ref{thm:mean-ergodic-hilbert}. For a unitary group $e^{itA}$ the projection $P_\lambda$ is different from $0$ only if $\lambda$ is an eigenvalue of $A$, and it is the projection onto the eigenspace.
 
 \history
 
@@ -234,4 +234,4 @@ The generators of strongly continuous groups are treated in the lecture notes ed
 
 % formalisation-note
 
-Strongly continuous groups, their generators, the construction of a group from two semigroups, Stone's theorem in both directions, and the mean ergodic theorem for unitary groups are formalised in Tau Ceti, in the directory \texttt{TauCeti/Analysis/Semigroups/Group} (by the Tau Ceti contributors; the headers of the files \texttt{Generator.lean} and \texttt{Unitary.lean} also name Jon Crall and Claude Opus 5). The formal proof of Stone's theorem has the same plan as the proof on this page. Groups there act on real normed spaces, and a unitary group on a complex Hilbert space has also a complex generator; the inner product is conjugate linear in the first variable. The groups of Fourier multipliers of Example~\ref{ex:multiplication-group} are in \texttt{TauCeti/Analysis/Fourier/PhaseGroup.lean}. The mean ergodic theorem for semigroups of contractions that are not unitary was not found in Mathlib or in Tau Ceti, and strongly continuous groups were not found in Mathlib.
+Strongly continuous groups, their generators, the construction of a group from two semigroups, Stone's theorem in both directions, and the mean ergodic theorem for unitary groups are formalised in Tau Ceti, in the directory \texttt{TauCeti/Analysis/Semigroups/Group} (by the Tau Ceti contributors; the headers of the files \texttt{Generator.lean} and \texttt{Unitary.lean} also name Jon Crall and Claude Opus 5). The formal proof of Stone's theorem has the same plan as the proof on this page. Groups there act on real normed spaces, and a unitary group on a complex Hilbert space also has a complex generator; the inner product is conjugate linear in the first variable. The groups of Fourier multipliers of Example~\ref{ex:multiplication-group} are in \texttt{TauCeti/Analysis/Fourier/PhaseGroup.lean}. The mean ergodic theorem for semigroups of contractions that are not unitary was not found in Mathlib or in Tau Ceti, and strongly continuous groups were not found in Mathlib.
