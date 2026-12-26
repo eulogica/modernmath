@@ -159,8 +159,8 @@ every generator the products with it are shown by directed lines of one colour (
 and Haefliger and the book of Ceccherini-Silberstein and D'Adderio report (Chapter I.1 of
 {cite}`BridsonHaefliger1999`; Section 7.10 of {cite}`CeccheriniSilbersteinDAdderio2021`). The
 latter adds that Dehn introduced them again, under the name *Gruppenbild*, in unpublished lectures
-of 1909 and 1910, and that Schreier extended the notion to the cosets of a subgroup in the paper
-on the subgroups of free groups {cite:p}`Schreier1927`. In that book the generating sets are
+of 1909 and 1910, and that Schreier extended the notion to the cosets of a subgroup in the paper on the subgroups of free groups
+(pp. 163 and 180 of {cite}`Schreier1927`). In that book the generating sets are
 finite and contain the inverses of their elements. According to de Cornulier and de la Harpe, Dehn
 introduced word metrics in his papers on decision problems of 1910 and 1911 (Section 1.A of
 {cite}`CornulierHarpe2016`). The textbook of Lyndon and Schupp adds discs to the graph, in general
@@ -168,7 +168,9 @@ one for every relator and every vertex, where discs with the same boundary, whic
 relators that are proper powers, are identified, and studies the complexes that arise in this way
 (Chapter III, §4 of {cite}`LyndonSchupp2001`).
 
-Serre proved {prf:ref}`thm-cayley-graph-tree` in his book on groups that act on trees (Chapter I,
+Sabidussi proved in 1958 that a finite graph is isomorphic to the Cayley graph of a group if and only if its automorphism group
+has a subgroup that acts transitively on the vertices and has as many elements as there are vertices (Lemma 4, p. 802 of
+{cite}`Sabidussi1958`). Serre proved {prf:ref}`thm-cayley-graph-tree` in his book on groups that act on trees (Chapter I,
 §3.2 of {cite}`Serre2003`). Gromov studied infinite groups as metric spaces in papers of 1984 and
 1987, and the second paper introduces hyperbolic groups ({cite}`Gromov1984`; {cite}`Gromov1987`).
 Definitions of word metrics and Cayley graphs with a view to such applications are in the book of

@@ -165,7 +165,10 @@ Frobenius shows that some power of such a matrix and all later powers are positi
 
 Schneider examines a condition that Markov had used in 1908 for the matrices of his chains, and argues that it may have had the same
 meaning as irreducibility (Section 3 of {cite}`Schneider1977`). Doeblin used paths in 1938 without defining a graph, and results on irreducible
-matrices were stated in terms of graphs only later, by Rosenblatt in 1957 and by Varga in 1962 (Section 4 of {cite}`Schneider1977`).
+matrices were stated in terms of graphs only later, by Rosenblatt in 1957 and by Varga in 1962 (Section 4 of
+{cite}`Schneider1977`). Rosenblatt defines the graph of a nonnegative matrix, and proves that a matrix with at least two rows is
+indecomposable, in the sense of {prf:ref}`prop-irreducible-matrix-partition`, if and only if every point of its graph is connected
+to every point by a directed path (Definition 9 and Theorem of correspondence, p. 159 of {cite}`Rosenblatt1957`).
 
 % formalisation-note
 

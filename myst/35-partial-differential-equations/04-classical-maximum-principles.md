@@ -250,8 +250,9 @@ The lemma on the normal derivative has a longer history, also told in the survey
 of three-dimensional space that satisfies the interior ball condition, in order to show the
 uniqueness of the solution of a mixed boundary value problem {cite:p}`Zaremba1910`. Giraud proved it in 1932 for
 uniformly elliptic operators with Hölder continuous coefficients. Hopf and Oleinik proved it
-independently in 1952 for operators with continuous coefficients under the interior ball
-condition, with different comparison functions. In the paper of Oleinik the strong maximum
+independently in 1952 for operators with continuous coefficients under the interior ball condition, with different comparison
+functions. Hopf uses the difference of two exponentials on a spherical shell, and he
+writes that he owes the idea of the shell to Gilbarg (pp. 791–793 of {cite}`Hopf1952`). In the paper of Oleinik the strong maximum
 principle is a consequence of the lemma, and so is the uniqueness of the solution under boundary
 conditions that contain a derivative in an oblique direction {cite:p}`Oleinik1952`.
 

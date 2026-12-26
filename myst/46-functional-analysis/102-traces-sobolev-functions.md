@@ -126,7 +126,7 @@ $$
 and this is {eq}`eq-divergence-formula-chart`, because $A$ is orthogonal.
 
 *Uniqueness.* Let $N$ be any open set, and let $(\sigma,\nu)$ and $(\sigma',\nu')$ be pairs of a Borel measure on $\partial\Omega\cap N$ that is finite on compact sets and a Borel map to the unit sphere such that the divergence formula holds for all $F$ with compact support contained in $N$. Then $\int F\cdot\nu\,d\sigma=\int F\cdot\nu'\,d\sigma'$ for these $F$. By
-approximation ({prf:ref}`lem-mollification`) this holds for all continuous $F$ with compact support contained in $N$. Let $\lambda=\sigma+\sigma'$, and let $\varrho$ and $\varrho'$ be the densities of $\sigma$ and $\sigma'$ with respect to $\lambda$, which exist by the Radon–Nikodým theorem. Then $\varrho\nu=\varrho'\nu'$ holds $\lambda$-almost everywhere. Taking norms we get $\varrho=\varrho'$ $\lambda$-almost
+approximation ({prf:ref}`lem-mollification`) this holds for all continuous $F$ with compact support contained in $N$. Let $\lambda=\sigma+\sigma'$, and let $\varrho$ and $\varrho'$ be the densities of $\sigma$ and $\sigma'$ with respect to $\lambda$, which exist by the Radon–Nikodym theorem ({prf:ref}`thm-radon-nikodym`). Then $\varrho\nu=\varrho'\nu'$ holds $\lambda$-almost everywhere. Taking norms we get $\varrho=\varrho'$ $\lambda$-almost
 everywhere, so $\sigma=\sigma'$, and $\nu=\nu'$ $\sigma$-almost everywhere.
 
 *Existence.* There are countably many Lipschitz charts whose cylinders $N_1,N_2,\dots$ cover $\partial\Omega$ ({prf:ref}`thm-second-countable-lindelof`). By uniqueness the pairs $(\sigma_{N_j},\nu_{N_j})$ and $(\sigma_{N_k},\nu_{N_k})$ agree on $\partial\Omega\cap N_j\cap N_k$. So there is exactly one Borel measure $\sigma$ on $\partial\Omega$ whose restriction to every $\partial\Omega\cap N_j$ is $\sigma_{N_j}$, and there is a
@@ -378,8 +378,11 @@ domains of this page {cite:p}`Gagliardo1957`.
 Showalter proves the trace theorem and the description of its kernel for $p=2$ and boundaries of
 class $C^1$, by flattening the boundary {cite:p}`Showalter1994`. In the survey of Lamberti and
 Provenzano both are stated for bounded domains with Lipschitz boundary and derivatives of all
-orders, with a reference to the book of Nečas for the proof of the first
-{cite:p}`LambertiProvenzano2020`. Brezis proves the trace inequality for the half-space, the
+orders, with a reference to the book of Nečas for the proof of the first {cite:p}`LambertiProvenzano2020`. This book appeared in
+French in 1967. It proves for bounded domains with Lipschitz boundary that the trace is a bounded operator into a space $L^q$ of
+the boundary, where $1/q=1/p-(p-1)/((n-1)p)$ if $p<n$, and that the functions with trace zero form the closure of the test
+functions (Section 2.4, Theorems 4.2, 4.6, and 4.10, pp. 79–82 of {cite}`Necas2012`).
+Brezis proves the trace inequality for the half-space, the
 criterion for continuous functions that vanish on the boundary, and the criterion by extension by
 zero, and he states the trace theorem and Green's formula without complete proofs
 {cite:p}`Brezis2011`. The chain rule is also in the book of Gilbarg and Trudinger

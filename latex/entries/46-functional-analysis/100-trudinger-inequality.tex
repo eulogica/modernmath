@@ -18,7 +18,7 @@ write $n'=n/(n-1)$ for the conjugate exponent of $n$.
 
 \begin{lemma}[Radial functions]\label{lem:radial-weak-derivative}
 \uses{def:weak-derivative}
-\source{\cite[Example~3.7]{Hunter2014} (for powers of $|x|$)}
+\source{\cite[Example~3.7]{Hunter2014} (for powers of $|x|$); \cite[Theorems~2.2 and~2.3(2), p.~3740]{deFigueiredoDosSantosMiyagaki2011} (for functions in $W^{1,p}$ on the unit ball)}
 Let $n\ge2$ and $0<R\le\infty$, and let $g\colon(0,R)\to\mathbb{R}$ be continuously differentiable with $\int_0^\varrho|g'(r)|\,r^{n-1}\,dr<\infty$ for all $\varrho<R$. Then $u(x)=g(|x|)$ is weakly differentiable on $B(0,R)$ with $\nabla u(x)=g'(|x|)\,x/|x|$, where $B(0,\infty)=\mathbb{R}^n$. So
 \[
 \int_{B(0,\varrho)}|\nabla u|^p\,dx=n\omega_n\int_0^\varrho|g'(r)|^p\,r^{n-1}\,dr\qquad\text{for }0<\varrho<R\text{ and }1\le p<\infty.
@@ -106,7 +106,7 @@ The first inequality includes the boundedness of $u$ for $p>n$, with $q=\infty$.
 
 \begin{theorem}[Trudinger's inequality]\label{thm:trudinger-inequality}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Theorem~7.15]{GilbargTrudinger2001} (for bounded connected $\Omega$)}
+\origin{\cite[Theorem~7.15]{GilbargTrudinger2001} (for bounded connected $\Omega$); \cite[Theorem~2, p.~478, and p.~479]{Trudinger1967}}
 Let $n\ge2$. There are constants $c_1,c_2>0$ that depend only on $n$ such that for every open set $\Omega$ of finite measure and every $u\in W^{1,n}_0(\Omega)$ with $\|\nabla u\|_n\le1$
 \[
 \int_\Omega\exp\Bigl(\Bigl(\frac{|u|}{c_1}\Bigr)^{n/(n-1)}\Bigr)\,dx\le c_2\,|\Omega|.
@@ -134,7 +134,7 @@ By homogeneity the theorem applies to every $u\in W^{1,n}_0(\Omega)$ with $\nabl
 
 \begin{corollary}[Exponentials of all multiples]\label{cor:trudinger-all-multiples}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Theorem~3]{Yudovich1961} (for potentials)}
+\origin{\cite[Theorem~3]{Yudovich1961} (for potentials); \cite[Theorem~2, p.~478]{Trudinger1967}}
 Let $n\ge2$ and $\lambda>0$.
 \begin{enumerate}
 \item If $\Omega$ has finite measure and $u\in W^{1,n}_0(\Omega)$, then $\exp(\lambda|u|^{n/(n-1)})$ is integrable on $\Omega$.
@@ -154,7 +154,7 @@ $u$ on $K$. So the first claim follows from (1). The second one follows from $|u
 
 \begin{proposition}[The exponent cannot be raised]\label{prop:trudinger-exponent}
 \uses{def:sobolev-zero-boundary}
-\source{\cite[Section~9.3, Remark~16]{Brezis2011} (the functions $u_a$)}
+\source{\cite[Section~9.3, Remark~16]{Brezis2011} (the functions $u_a$); \cite[pp.~479--480]{Trudinger1967}}
 Let $n\ge2$, $s>n/(n-1)$, and $B=B(0,\frac12)$. There is a function $u\in W^{1,n}_0(B)$ such that $\int_B\exp(\lambda|u|^s)\,dx=\infty$ for all $\lambda>0$.
 \end{proposition}
 
@@ -174,7 +174,7 @@ because $as>1$.
 
 \begin{definition}[Bounded mean oscillation]\label{def:bounded-mean-oscillation}
 \uses{thm:lp-spaces}
-\origin{\cite[Section~3, (3)]{Bourdaud2002}}
+\origin{\cite[Section~3, (3)]{Bourdaud2002}; \cite[\S1, pp.~415--416]{JohnNirenberg1961} (for the subcubes of a cube)}
 Let $f$ be a locally integrable function on $\mathbb{R}^n$. The \emph{mean oscillation} of $f$ on an open ball $B$ is the mean of $|f-f_B|$ over $B$. Let
 \[
 \|f\|_{\mathrm{BMO}}=\sup_B\frac1{|B|}\int_B|f-f_B|\,dx,
@@ -223,6 +223,7 @@ We divide by $|B|=\omega_nR^n$. As $|\nabla u|^n$ is integrable on $\mathbb{R}^n
 
 \begin{example}[The logarithm]\label{ex:log-bmo}
 \uses{def:bounded-mean-oscillation, prop:bmo-properties, thm:sobolev-bmo}
+\origin{\cite[\S1, pp.~416--417]{JohnNirenberg1961} (for the subcubes of a cube)}
 The function $f(x)=\log|x|$ on $\mathbb{R}^n$ is not essentially bounded, but $f\in\mathrm{BMO}(\mathbb{R}^n)$ with $\|f\|_{\mathrm{BMO}}\le2\cdot3^n$. We use Proposition~\ref{prop:bmo-properties}(1) for a ball $B=B(z,R)$. If $|z|\ge2R$, then $\frac12|z|\le|x|\le\frac32|z|$ for $x\in B$, so
 $\bigl|\log|x|-\log|z|\bigr|\le\log2$ on $B$, and the mean oscillation is at most $2\log2$. If $|z|<2R$, then $B\subseteq B(0,3R)$, and with $c=\log(3R)$ we get
 \[
@@ -238,10 +239,10 @@ The mean oscillation of $f$ on $B(0,r)$ does not depend on $r$, because $\log|rx
 
 Sobolev noted at the end of his paper of 1938 that in the borderline case, for derivatives of order $l$ in $L^p$ with $lp=n$ and $p>1$, his method gives integrability to every finite power \cite{Sobolev1938}. In 1961 Yudovich announced that the potentials that occur in the borderline
 case have norms in $L^q$ that grow at most like a power of $q$, and that $\exp(\gamma|u|^{n/(n-1)})$ is integrable for all $\gamma>0$ when the potential is the one of first order; he added that the applications to embedding theorems are obvious \cite{Yudovich1961}. Peetre obtained in 1966 the borderline case of Sobolev's theorem in an equivalent form
-by interpolation of spaces, and expressed it by Orlicz spaces \cite{Peetre1966}. Theorem~\ref{thm:trudinger-inequality} appeared in a paper of Trudinger, as is said in the notes of the book that he wrote with Gilbarg \cite{GilbargTrudinger2001}. The proof on this page follows this book.
+by interpolation of spaces, and expressed it by Orlicz spaces \cite{Peetre1966}. Theorem~\ref{thm:trudinger-inequality} is from a paper of Trudinger of 1967, which treats derivatives of order $k$ in $L^p$ with $kp=n$, states the result as an embedding into an Orlicz space, and shows that the exponent $n/(n-1)$ cannot be raised \cite[Theorem~2, p.~478, and pp.~479--480]{Trudinger1967}. The proof on this page follows the book that he wrote with Gilbarg \cite{GilbargTrudinger2001}.
 
-John and Nirenberg proved that functions of bounded mean oscillation are exponentially integrable on balls; Gilbarg and Trudinger prove a form of their theorem for functions whose gradients satisfy a growth condition \cite{GilbargTrudinger2001}. Fefferman and Stein identified the space of these functions, modulo the constant functions, with the dual of
-the Hardy space $H^1$, as Bourdaud recalls in his study of its subspaces, whose definition of $\mathrm{BMO}$ is used here \cite{Bourdaud2002}. The unbounded functions in Example~\ref{ex:log-log-sobolev} are taken, with small changes, from the lecture notes of Hunter \cite{Hunter2014} and the book of Brezis \cite{Brezis2011}.
+In 1961 John and Nirenberg defined the mean oscillation of a function on the subcubes of a cube, proved that functions of bounded mean oscillation are exponentially integrable, and gave the logarithm as an example \cite[\S1, pp.~415--417]{JohnNirenberg1961}. Gilbarg and Trudinger prove a form of their theorem for functions whose gradients satisfy a growth condition \cite{GilbargTrudinger2001}. Fefferman and Stein identified the space of these functions, modulo the constant functions, with the dual of
+the Hardy space $H^1$, as Bourdaud recalls in his study of its subspaces, whose definition of $\mathrm{BMO}$ is used here \cite{Bourdaud2002}. The unbounded functions in Example~\ref{ex:log-log-sobolev} are taken, with small changes, from the lecture notes of Hunter \cite{Hunter2014} and the book of Brezis \cite{Brezis2011}. De Figueiredo, Moreira dos Santos, and Miyagaki describe the radial functions in Sobolev spaces on a ball by functions of one variable, as in Lemma~\ref{lem:radial-weak-derivative} \cite[Section~2]{deFigueiredoDosSantosMiyagaki2011}.
 
 % formalisation-note
 

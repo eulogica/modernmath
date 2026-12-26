@@ -201,8 +201,11 @@ same paper he said when a function of $H^1(\Omega)$ is at most a constant on a s
 closure of $\Omega$, by means of approximations with smooth functions. In a paper of 1973 on
 elliptic operators with measurable coefficients Trudinger defined the condition $u\le0$ on
 $\partial\Omega$ by the requirement that $u^+$ belong to the closure of the test functions
-{cite:p}`Trudinger1973`. This is the definition used here, and it is also the one in the book of
-Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001`.
+{cite:p}`Trudinger1973`. This is the definition used here, and it is also the one in the book of Gilbarg and Trudinger
+{cite:p}`GilbargTrudinger2001`. Marcus and Mizel proved in 1979 that the map $u\mapsto f\circ u$ is continuous on
+$W^{1,p}(\Omega)$ for $1\le p<\infty$ and every Lipschitz function $f$, where $f(0)=0$ if $\Omega$ is unbounded. For the maps
+$u\mapsto|u|$ and $u\mapsto\max(u,\psi)$ they refer to earlier proofs (pp. 218–219 of {cite}`MarcusMizel1979`).
+{prf:ref}`thm-truncation-continuous` is a special case.
 
 The formulas for the gradients, the proof of {prf:ref}`prop-positive-part-gradient`, and
 {prf:ref}`thm-piecewise-chain-rule` are from that book, where the chain rule is proved by

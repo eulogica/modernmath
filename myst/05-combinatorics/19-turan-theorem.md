@@ -288,7 +288,9 @@ The *Handbook of combinatorics* attributes the case of triangles to a paper of M
 that the theorem of Turán from 1941 was the starting point of extremal graph theory
 (Chapter 23, Section 1.1 of {cite}`HandbookCombinatorics1995`). Erdős and Stone write in 1946 that, as far as they know,
 Turán's theorem is the first result on the configurations that a graph with many edges must contain
-(Introduction of {cite}`ErdosStone1946`). We have not seen the papers of Mantel and Turán.
+(Introduction of {cite}`ErdosStone1946`). Turán wrote in 1954 that he had found his theorem in 1940. In the appendix of this paper
+he repeats the proof of his Hungarian paper of 1941, with some simplifications (p. 20 and Appendix, pp. 26–30 of
+{cite}`Turan1954`). We have not seen the papers of Mantel of 1907 and of Turán of 1941.
 
 The proof given here is due to Zykov. His paper was received in 1947 and appeared in 1949. He says that a graph of
 *density* $d$, which means a graph whose largest cliques have $d$ elements, is *maximally saturated* if no
@@ -300,7 +302,8 @@ Simonovits gave two other proofs in 1964 {cite:p}`KatonaNemetzSimonovits1964`. T
 Diestel (Section 7.1 of {cite}`Diestel2025`), and {prf:ref}`cor-turan-bound` follows Zhao (Corollary 1.2.6 of {cite}`Zhao2023`).
 
 The bound for the minimum degree is called Zarankiewicz's theorem by Andrásfai, Erdős, and Sós, who remark that it
-is an easy consequence of Turán's theorem (Theorem 0.2 of {cite}`AndrasfaiErdosSos1974`).
+is an easy consequence of Turán's theorem (Theorem 0.2 of {cite}`AndrasfaiErdosSos1974`). Turán had shown in 1954 how the result
+of Zarankiewicz, which he dates to 1947, follows from his own theorem (pp. 22–23 of {cite}`Turan1954`).
 
 % formalisation-note
 

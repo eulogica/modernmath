@@ -10,7 +10,7 @@ The homotopies in the definition of an H-space keep the unit fixed. The loop spa
 
 \begin{definition}[H-space]\label{def:h-space}
 \uses{def:homotopy-in-class, def:product-topology, def:continuous-map}
-\origin{\cite[Section~3.C]{Hatcher2002}; \cite[Section~4.5]{tomDieck2008}; \cite[Chapter~III, Section~11]{Hu1959}; \cite[Chapter~1, Section~5]{Spanier1966}}
+\origin{\cite[Section~3.C]{Hatcher2002}; \cite[Section~4.5]{tomDieck2008}; \cite[Chapter~III, Section~11]{Hu1959}; \cite[Chapter~1, Section~5]{Spanier1966}; \cite[Chapter~IV, Section~1, p.~474]{Serre1951}}
 An \emph{H-space} is a topological space $X$ with a continuous map $m\colon X\times X\to X$, the \emph{multiplication}, and a point $e\in X$, the \emph{homotopy unit}, such that $m(e,e)=e$ and the maps $x\mapsto m(e,x)$ and $x\mapsto m(x,e)$ from $X$ to $X$ are homotopic relative to $\{e\}$ to the identity map.
 
 Let $X$ be an H-space with the multiplication $m$ and the homotopy unit $e$.
@@ -77,7 +77,7 @@ Let $Y$ be an H-space with the multiplication $m$ and the homotopy unit $e$. For
 
 \begin{theorem}[Loop spaces are H-groups]\label{thm:loop-space-h-group}
 \uses{def:h-space, def:loop-space, def:homotopy-groups, thm:h-space-maps}
-\origin{\cite[Section~4.4, Proposition~4.4.1]{tomDieck2008}; \cite[Chapter~III, Propositions~11.1, 11.3, and~11.6]{Hu1959}; \cite[Chapter~1, Section~5]{Spanier1966}; \cite[Section~4.3, p.~396]{Hatcher2002}}
+\origin{\cite[Section~4.4, Proposition~4.4.1]{tomDieck2008}; \cite[Chapter~III, Propositions~11.1, 11.3, and~11.6]{Hu1959}; \cite[Chapter~1, Section~5]{Spanier1966}; \cite[Section~4.3, p.~396]{Hatcher2002}; \cite[Chapter~IV, Proposition~1, p.~474]{Serre1951} (loop spaces are H-spaces)}
 Let $X$ be a topological space, $x\in X$, $n\ge1$, and $1\le i\le n$.
 \begin{enumerate}
 \item The space $\Omega^n(X,x)$ is an H-group with the multiplication $(\alpha,\beta)\mapsto\alpha\cdot_i\beta$ and the homotopy unit $c_x$, and $\alpha\mapsto\overline{\alpha}^{\,i}$ is a homotopy inverse. In particular the loop space $\Omega(X,x)$ is an H-group for the concatenation of loops.
@@ -130,7 +130,7 @@ Indeed, both sides are given by $m\circ(\alpha,\gamma)$ where $s_1\le\frac12$ an
 
 \history
 
-The letter H stands for Hopf \cite[Section~3.C]{Hatcher2002}, \cite[Section~4.5]{tomDieck2008}. Tom Dieck writes that Hopf studied the algebraic structure that the multiplication gives on the homology and the cohomology of such a space \cite[Section~19.6, p.~485]{tomDieck2008}. In the book of Hu, from 1959, a homotopy unit of a continuous multiplication is an idempotent point whose translations are homotopic to the identity map relative to this point, as in Definition~\ref{def:h-space}. His first examples of H-spaces are the spaces of loops and the topological groups. He proves that the fundamental group of an H-space is abelian, with a direct construction of the homotopies, and that the product in it can be computed with the multiplication of the space \cite[Chapter~III, Section~11]{Hu1959}. He derives from this that the higher homotopy groups are abelian \cite[Chapter~IV, Proposition~2.1]{Hu1959}.
+The letter H stands for Hopf \cite[Section~3.C]{Hatcher2002}, \cite[Section~4.5]{tomDieck2008}. Tom Dieck writes that Hopf studied the algebraic structure that the multiplication gives on the homology and the cohomology of such a space \cite[Section~19.6, p.~485]{tomDieck2008}. Serre used the term in 1951, for a space with a multiplication and an idempotent point whose translations are homotopic to the identity map relative to this point, and proved that the spaces of loops are H-spaces \cite[Chapter~IV, Section~1, p.~474]{Serre1951}. In the book of Hu, from 1959, a homotopy unit of a continuous multiplication is an idempotent point whose translations are homotopic to the identity map relative to this point, as in Definition~\ref{def:h-space}. His first examples of H-spaces are the spaces of loops and the topological groups. He proves that the fundamental group of an H-space is abelian, with a direct construction of the homotopies, and that the product in it can be computed with the multiplication of the space \cite[Chapter~III, Section~11]{Hu1959}. He derives from this that the higher homotopy groups are abelian \cite[Chapter~IV, Proposition~2.1]{Hu1959}.
 
 Eckmann and Hilton obtained the commutativity in 1962 from a statement about categories, in which a structure on the source and a structure on the target of a set of morphisms induce the same operation. They call the case of the fundamental group of a topological group classical \cite[Theorems~4.17 and~5.4.4, and Section~5.3]{EckmannHilton1962}. The proof of Theorem~\ref{thm:h-space-homotopy-groups} follows this idea.
 

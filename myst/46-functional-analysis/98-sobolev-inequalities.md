@@ -234,7 +234,9 @@ below the limiting one, and he remarked that examples show that the exponent can
 
 The limiting exponent for $p=1$ was reached twenty years later by Gagliardo and by Nirenberg, with
 a more elementary method: it integrates along lines parallel to the axes, and combines the
-resulting bounds by Hölder's inequality. Gagliardo proved in 1958 an inequality for products of
+resulting bounds by Hölder's inequality. In 1949 Loomis and Whitney had bounded the volume of an open set by the volumes of its
+projections along the axes, which is the case of indicator functions in {prf:ref}`lem-products-omitting-variables` (Theorem 1, p.
+961 of {cite}`LoomisWhitney1949`). Gagliardo proved in 1958 an inequality for products of
 functions of fewer variables that contains {prf:ref}`lem-products-omitting-variables`, and he
 deduced from it embeddings for all $p\ge1$ on bounded open sets with a cone property
 {cite:p}`Gagliardo1958`. For $p>1$ he named Sobolev, Kondrachov, and Il'in as those who had proved

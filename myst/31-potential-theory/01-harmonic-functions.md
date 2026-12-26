@@ -386,12 +386,15 @@ converges uniformly in a region if it converges uniformly on its boundary.
 
 The regularity of weakly harmonic functions carries the name of Weyl. A related result is in a
 paper of Caccioppoli of 1938 on Riemann's existence theorems: a measure in a plane region that is
-orthogonal to the Laplacians of certain functions with small support has a harmonic density. The
-proof goes through the mean value property {cite:p}`Caccioppoli1938`.
+orthogonal to the Laplacians of certain functions with small support has a harmonic density. The proof goes through the mean value
+property {cite:p}`Caccioppoli1938`. Weyl proved the result in 1940 for square integrable functions on open subsets of the
+three-dimensional space (Lemma 2, p. 415 of {cite}`Weyl1940`).
 
 The page follows the second chapter of the book of Gilbarg and Trudinger
 {cite:p}`GilbargTrudinger2001`. The converse of the mean value property is proved there with the
-Poisson integral. The proof given here, by convolution with a radial function, does not need it.
+Poisson integral. The proof given here, by convolution with a radial function, does not need it. The history of Harnack's
+inequality and of its generalisations, beginning with the book of Harnack, is told in a survey of Kassmann (pp. 2–6 of
+{cite}`Kassmann2007`).
 
 % formalisation-note
 

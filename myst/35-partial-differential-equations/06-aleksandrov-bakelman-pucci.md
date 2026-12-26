@@ -305,8 +305,9 @@ estimate for continuous solutions with weak derivatives of second order in $L^n$
 and a maximum principle for operators with terms of first order. It says that the exponent $n$
 cannot be lowered, neither for the coefficients of first order nor, by an example of Reshetnyak,
 for the derivatives of second order {cite:p}`Aleksandrov1960`. According to the survey,
-Aleksandrov treated the general case in 1963 and showed that his estimate is sharp. Pucci found
-the estimates again in a paper of 1966. Gilbarg and Trudinger attribute the maximum principle and
+Aleksandrov treated the general case in 1963 and showed that his estimate is sharp. Pucci found the estimates again in a paper of
+1966, for uniformly elliptic operators, and noted at its end that his results are special cases of theorems in two papers of
+Aleksandrov that had just appeared (pp. 20–24 and 30 of {cite}`Pucci1966`). Gilbarg and Trudinger attribute the maximum principle and
 the uniqueness of strong solutions to Aleksandrov, and they say that the essential case,
 {prf:ref}`thm-abp-estimate` for twice continuously differentiable functions, is already in the
 work of Bakelman {cite:p}`GilbargTrudinger2001`. They mention other versions by Bony and by Pucci,

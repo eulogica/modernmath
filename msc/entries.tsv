@@ -313,6 +313,7 @@ stem	primary	secondary	note
 26-real-functions/03-derivatives-one-variable	26A24	26A06 26A48 26A09	one-variable calculus (26A06); monotone functions (26A48); the exponential function, the logarithm, and powers (26A09)
 26-real-functions/04-taylor-theorem	26A24	41A58 26A06	Taylor polynomials and series expansions (41A58); one-variable calculus (26A06)
 26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
+26-real-functions/08-functions-of-bounded-variation	26A45	26A46 28B05 26A42	absolutely continuous functions (26A46); the vector measure of a function of bounded variation (28B05); Stieltjes integrals (26A42)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
@@ -330,7 +331,11 @@ stem	primary	secondary	note
 28-measure-and-integration/14-convergence-in-measure	28A20	46E30	the metrizable space of all measurable functions (46E30)
 28-measure-and-integration/15-uniform-integrability	28A20	46E30	Vitali's theorem on convergence in Lebesgue spaces (46E30)
 28-measure-and-integration/16-locally-integrable-functions	28A25	28C15	functions on topological spaces (28C15)
+28-measure-and-integration/17-signed-and-complex-measures	28A10	28A33 28A15	spaces of measures (28A33); measures with densities (28A15)
+28-measure-and-integration/18-radon-nikodym-theorem	28A15	28A10 28A33	signed and complex measures (28A10); the distance in total variation (28A33)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
+28-measure-and-integration/19-vector-measures	28B05	46G10 28A33	measures with values in Banach spaces (46G10)
+28-measure-and-integration/20-integrals-for-vector-measures	28B05	46G10 28A35	measures with values in Banach spaces (46G10); products of measures (28A35)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
@@ -702,5 +707,6 @@ stem	primary	secondary	note
 58-global-analysis/04-smooth-partitions-of-unity	58A05	57R40 57R42 57R12	embeddings (57R40) and immersions (57R42) in differential topology; smooth approximations (57R12)
 58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
+60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
