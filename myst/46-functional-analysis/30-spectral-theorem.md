@@ -138,8 +138,9 @@ $\int_K|g_m-g_n|^2\,d\mu=\|g_m(N)x-g_n(N)x\|^2\to0$ as $m,n\to\infty$. By
 converges $\mu$-almost everywhere. Let $G$ be the set of the points of $K$ at which
 $(g_{n_k})$ does not converge. This is a Borel set, and $\|E_Gx\|^2=\mu(G)=0$. So
 $E_G=0$, because $E_G\in W$. Let $f$ be the limit of $(g_{n_k})$ on $K\setminus G$, and
-let $f=0$ on $G$. This is a bounded Borel function, and $g_{n_k}(N)\to f(N)$ strongly
-by (3). So $f(N)x=Tx$. Since $f(N)-T\in W$, it follows that $f(N)=T$.
+let $f=0$ on $G$. This is a bounded Borel function. Since $E_G=0$, the operators $g_{n_k}(N)$ do not
+change if $g_{n_k}$ is replaced by $0$ on $G$, and so $g_{n_k}(N)\to f(N)$ strongly by
+(3). So $f(N)x=Tx$. Since $f(N)-T\in W$, it follows that $f(N)=T$.
 
 *The example.* The operator $N$ on $\ell^2([0,1])$ is self-adjoint, and
 $\sigma(N)=[0,1]$. If $T$ commutes with $N$, then

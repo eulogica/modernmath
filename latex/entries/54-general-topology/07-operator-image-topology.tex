@@ -362,16 +362,16 @@ target: it is also the range of a nuclear operator with the same domain into any
 infinite-dimensional separable Banach space.
 
 \begin{definition}[Nuclear operators and approximation numbers]\label{def:toi-nuclear}
+\uses{def:nuclear-operator, prop:nuclear-operators, def:approximation-numbers}
 \origin{\cite[Section~2.3, Theorem~4.15]{LupiniOperatorImages2026}}
 Let $S\colon X\to F$ be an operator between Banach spaces and $0<r\leq1$. Then $S$
 is \emph{$r$-nuclear} if there are $f_j\in X^*$ and $y_j\in F$ with
 $Sx=\sum_jf_j(x)y_j$ for all $x\in X$ and
-$\sum_j(\|f_j\|\|y_j\|)^r<\infty$, and \emph{nuclear} if it is $1$-nuclear. A
-nuclear operator is compact, being the norm limit of the partial sums of its
-series. For $n\geq1$, the \emph{$n$th approximation number} of $S$ is
-\[
- a_n(S)=\inf\{\|S-R\|:R\colon X\to F\text{ is an operator of rank less than }n\}.
-\]
+$\sum_j(\|f_j\|\|y_j\|)^r<\infty$. The $1$-nuclear operators are the nuclear operators of
+Definition~\ref{def:nuclear-operator}. Every $r$-nuclear operator is nuclear, and
+every nuclear operator is compact (Proposition~\ref{prop:nuclear-operators}(3)). For $n\geq1$,
+$a_n(S)$ is the $n$th approximation number of $S$ (Definition~\ref{def:approximation-numbers}),
+that is, the distance from $S$ to the operators $X\to F$ of rank less than $n$.
 \end{definition}
 
 \begin{lemma}[Nuclear transfer with the same domain]\label{lem:toi-nuclear-transfer}
