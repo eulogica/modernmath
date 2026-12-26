@@ -348,6 +348,7 @@ stem	primary	secondary	note
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
 31-potential-theory/04-perron-method	31B20	31B05 31B25 35J25	the Dirichlet problem for the Laplace equation (35J25); subharmonic functions (31B05); regular boundary points (31B25)
+32-several-complex-variables/01-holomorphic-functions-several-variables	32A10	32A05 32A26 32D15 32D20	power series (32A05); integral representations (32A26); continuation of holomorphic functions (32D15); removable singularities (32D20)
 33-special-functions/01-gamma-function	33B15		the gamma function
 33-special-functions/02-beta-function	33B15		the beta function
 34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
@@ -401,8 +402,10 @@ stem	primary	secondary	note
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
+41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
+44-integral-transforms/01-laplace-transform	44A10	44A35 26A48	convolution as an integral transform (44A35); monotone functions, generalisations (26A48)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	

@@ -18138,6 +18138,21 @@
    "start": 188,
    "kind": "def"
   },
+  "Differentiable.apply_eq_apply_of_bounded": {
+   "file": "Mathlib/Analysis/Complex/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Liouville",
+   "line": 118,
+   "end": 124,
+   "start": 117,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q576478",
+     "Liouville's theorem (complex analysis)"
+    ]
+   ]
+  },
   "Differentiable.eq_const_of_tendsto_cocompact": {
    "file": "Mathlib/Analysis/Complex/Liouville.lean",
    "module": "Mathlib.Analysis.Complex.Liouville",
@@ -18178,6 +18193,22 @@
    "start": 164,
    "kind": "def"
   },
+  "DifferentiableOn.add": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Add",
+   "line": 216,
+   "end": 217,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "DifferentiableOn.comp": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "line": 186,
+   "end": 188,
+   "start": 185,
+   "kind": "theorem"
+  },
   "DifferentiableOn.deriv": {
    "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
    "module": "Mathlib.Analysis.Complex.CauchyIntegral",
@@ -18192,6 +18223,14 @@
    "line": 292,
    "end": 294,
    "start": 291,
+   "kind": "theorem"
+  },
+  "DifferentiableOn.mul": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Mul",
+   "line": 223,
+   "end": 224,
+   "start": 222,
    "kind": "theorem"
   },
   "Digraph": {
@@ -43451,6 +43490,22 @@
    "start": 310,
    "kind": "lemma"
   },
+  "Lagrange.eq_interpolate_iff": {
+   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+   "module": "Mathlib.LinearAlgebra.Lagrange",
+   "line": 375,
+   "end": 380,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "Lagrange.interpolate": {
+   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+   "module": "Mathlib.LinearAlgebra.Lagrange",
+   "line": 299,
+   "end": 308,
+   "start": 295,
+   "kind": "def"
+  },
   "Language": {
    "file": "Mathlib/Computability/Language.lean",
    "module": "Mathlib.Computability.Language",
@@ -53819,6 +53874,14 @@
    "start": 638,
    "kind": "theorem"
   },
+  "MeasureTheory.integrable_posConvolution": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 1022,
+   "end": 1028,
+   "start": 1022,
+   "kind": "theorem"
+  },
   "MeasureTheory.integrable_prod_iff": {
    "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
    "module": "Mathlib.MeasureTheory.Integral.Prod",
@@ -53938,6 +54001,14 @@
    "end": 697,
    "start": 691,
    "kind": "lemma"
+  },
+  "MeasureTheory.integral_posConvolution": {
+   "file": "Mathlib/Analysis/Convolution.lean",
+   "module": "Mathlib.Analysis.Convolution",
+   "line": 1032,
+   "end": 1041,
+   "start": 1030,
+   "kind": "theorem"
   },
   "MeasureTheory.integral_prod": {
    "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
@@ -69193,6 +69264,86 @@
    "end": 93,
    "start": 92,
    "kind": "def"
+  },
+  "Polynomial.Chebyshev.T": {
+   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
+   "line": 67,
+   "end": 72,
+   "start": 66,
+   "kind": "def"
+  },
+  "Polynomial.Chebyshev.T_add_two": {
+   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.T_real_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Basic",
+   "line": 149,
+   "end": 149,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.abs_eval_T_real_le_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.RootsExtrema",
+   "line": 48,
+   "end": 57,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.coeff_eq_iff_of_forall_abs_le_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Extremal",
+   "line": 213,
+   "end": 218,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.coeff_le_of_forall_abs_le_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Extremal",
+   "line": 194,
+   "end": 199,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.degree_T": {
+   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
+   "line": 204,
+   "end": 215,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Extremal",
+   "line": 283,
+   "end": 293,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.leadingCoeff_T": {
+   "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
+   "line": 222,
+   "end": 237,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "Polynomial.Chebyshev.roots_T_real": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.RootsExtrema",
+   "line": 167,
+   "end": 179,
+   "start": 167,
+   "kind": "theorem"
   },
   "Polynomial.Gal": {
    "file": "Mathlib/FieldTheory/PolynomialGaloisGroup.lean",
@@ -95669,6 +95820,70 @@
    "start": 42,
    "kind": "lemma"
   },
+  "bernstein": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "bernstein.probability": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 110,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "bernstein.variance": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 115,
+   "end": 125,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "bernsteinApproximation": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 139,
+   "end": 140,
+   "start": 136,
+   "kind": "def"
+  },
+  "bernsteinApproximation_uniform": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 183,
+   "end": 271,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.derivative_succ": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 128,
+   "end": 132,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.derivative_zero": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 134,
+   "end": 136,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.sum_smul": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 284,
+   "end": 318,
+   "start": 284,
+   "kind": "theorem"
+  },
   "biUnion_associatedPrimes_eq_zero_divisors": {
    "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
    "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
@@ -98645,6 +98860,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "differentiableOn_pi": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Prod",
+   "line": 451,
+   "end": 453,
+   "start": 451,
+   "kind": "theorem"
+  },
   "discreteTopology_bot": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -99922,6 +100145,14 @@
    "end": 162,
    "start": 159,
    "kind": "def"
+  },
+  "fderiv_comp": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "line": 167,
+   "end": 169,
+   "start": 166,
+   "kind": "theorem"
   },
   "fg_adjoin_of_finite": {
    "file": "Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean",
@@ -105594,6 +105825,21 @@
    "end": 448,
    "start": 447,
    "kind": "theorem"
+  },
+  "mellinInv_mellin_eq": {
+   "file": "Mathlib/Analysis/MellinInversion.lean",
+   "module": "Mathlib.Analysis.MellinInversion",
+   "line": 93,
+   "end": 125,
+   "start": 92,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q6813106",
+     "Mellin inversion theorem"
+    ]
+   ]
   },
   "memHolder_zero": {
    "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
