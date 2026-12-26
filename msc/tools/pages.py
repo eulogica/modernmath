@@ -583,8 +583,9 @@ def side_html(t, part, code):
 
 def pages_html(t, code):
     """The pages under a subject, as a list of links."""
-    return "<ul>" + "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a></li>'
-                            for s in t.children.get(code, [])) + "</ul>"
+    items = "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a></li>'
+                    for s in t.children.get(code, []))
+    return f'<ul class="pages">{items}</ul>'
 
 
 def empty_html(t, subjects, held):
@@ -608,14 +609,14 @@ def subjects_html(t, code):
 
 
 def unfold_html(t, code, inside, text=None):
-    """A class on the page of the one above it, folded: the link to its own page, and what is
-    inside (HTML)."""
+    """A class on the page of the one above it, folded: its name, which is the link to its own
+    page, and what is inside (HTML). The rest of the bar, with the arrow, unfolds it."""
     m = t.entries_under(code)
     about = f'<span class="about">{text}</span>' if text else ""
-    return (f'<details class="sub{"" if m else " none-yet"}"><summary><h3><span class="code">{esc(code)}</span> '
-            f'{tex(t.title(code))}</h3><span class="n">{plural(m, "page", "pages") if m else "no pages yet"}</span>'
-            f'{icon(CHEVRON)}{about}</summary><div class="body"><p class="to"><a href="{url(code)}">Open the page of '
-            f'{esc(code)} {tex(t.title(code))}</a></p>{inside}</div></details>')
+    return (f'<details class="sub{"" if m else " none-yet"}"><summary><h3><a href="{url(code)}">'
+            f'<span class="code">{esc(code)}</span> {tex(t.title(code))}</a></h3>'
+            f'<span class="n">{plural(m, "page", "pages") if m else "no pages yet"}</span>'
+            f'{icon(CHEVRON)}{about}</summary><div class="body">{inside}</div></details>')
 
 
 def highlight_html(t, stem):

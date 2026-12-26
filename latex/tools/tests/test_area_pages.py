@@ -71,16 +71,20 @@ class AreaPagesTest(unittest.TestCase):
                                  [pages.url(c) for c in held])
                 self.assertEqual([a["href"] for a in box.select(".empty a")],
                                  [pages.url(c) for c in empty])
-                # Within the dropdown, only the sub-area and its immediate subjects are linked.
+                # The dropdown links to the subjects only: the name above it is the link to the sub-area.
                 self.assertEqual([a["href"] for a in box.select(".body a")],
-                                 [pages.url(sub), *map(pages.url, held), *map(pages.url, empty)])
+                                 [*map(pages.url, held), *map(pages.url, empty)])
                 self.assertEqual("none-yet" in box["class"], not held)
 
-    def test_the_area_links_to_the_page_of_each_sub_area_which_leads_back(self):
+    def test_the_name_of_each_sub_area_is_the_link_to_its_page_which_leads_back(self):
         for code, page in self.pages.items():
             soup = BeautifulSoup(page, "html.parser")
-            self.assertEqual([a["href"] for a in soup.select("details.sub .to a")],
+            self.assertEqual([a["href"] for a in soup.select("details.sub > summary a")],
                              list(map(pages.url, self.tree.children[code])))
+            self.assertEqual([a["href"] for a in soup.select("details.sub > summary > h3 > a")],
+                             list(map(pages.url, self.tree.children[code])))
+            # The arrow is outside the link, so that it unfolds the sub-area.
+            self.assertEqual(len(soup.select("details.sub > summary > svg")), len(self.tree.children[code]))
         for sub, page in self.subs.items():
             crumbs = BeautifulSoup(page, "html.parser").select(".crumbs a")
             self.assertEqual([a["href"] for a in crumbs], ["/", pages.url(self.tree.node[sub]["parent"])])
@@ -96,9 +100,10 @@ class AreaPagesTest(unittest.TestCase):
             self.assertEqual(soup.select_one(".kids h2").get_text(), "Subjects")
             held = [c for c in self.tree.children[sub] if self.tree.children.get(c)]
             boxes = soup.select("details.sub")
-            self.assertEqual([[a["href"] for a in box.select("a")] for box in boxes],
-                             [[pages.url(c), *(self.tree.entries[s]["url"] for s in self.tree.children[c])]
-                              for c in held])
+            self.assertEqual([a["href"] for a in soup.select("details.sub > summary > h3 > a")],
+                             list(map(pages.url, held)))
+            self.assertEqual([[a["href"] for a in box.select(".body a")] for box in boxes],
+                             [[self.tree.entries[s]["url"] for s in self.tree.children[c]] for c in held])
             self.assertEqual([a["href"] for a in soup.select(".empty a")],
                              [pages.url(c) for c in self.tree.children[sub] if c not in held])
 

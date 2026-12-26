@@ -484,7 +484,8 @@ names them by their stems; the build fails on a stem that is not a page.
 
 The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
 sub-areas and subjects open with their guides, where they have one, and then list what they hold:
-the sub-areas, the subjects or the pages, each of which unfolds. On an area page, each sub-area
+the sub-areas, the subjects or the pages, each of which unfolds. The name of each is the link to its
+page, and the rest of its bar, with the arrow, unfolds it. On an area page, each sub-area
 unfolds to a list of links to its subjects, not to the individual pages of those subjects.
 A page unfolds to a highlight that `msc/tools/highlights.py` reads off its sources: the first
 sentences of its opening, up to those
