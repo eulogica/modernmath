@@ -57,6 +57,19 @@ class MenuTest(unittest.TestCase):
         self.assertTrue(self.text.endswith(YML[end:]))
         self.assertEqual([a["file"] for a in self.toc[:2]], ["index.md", "guide.md"])
 
+    def test_no_page_of_the_mystmd_build_lists_all_the_areas(self):
+        """mystmd writes the first level of the menu where Sphinx lists the pages of an area."""
+        pages_with_one = [ROOT / "myst" / "index.md", *sorted((ROOT / "myst").glob("[0-9]*/index.md"))]
+        self.assertEqual(len(pages_with_one), 1 + len(layout.PARTS))
+        for path in pages_with_one:
+            with self.subTest(path.parent.name):
+                text = path.read_text(encoding="utf-8")
+                start = text.index("```{toctree}")   # Sphinx and latex/tools/copies.py read it
+                end = text.index("```", start + 3) + 3
+                made = myst_site_map.without_toctree(text)
+                self.assertEqual(made, text[:start].rstrip("\n") + text[end:])
+                self.assertEqual(myst_site_map.without_toctree(made), made)
+
     def test_the_areas_come_in_the_order_of_the_document(self):
         intros = [s for s in layout.stems() if layout.is_intro(s) and s != layout.FRONT]
         self.assertEqual([intro_of(a) for a in self.areas],

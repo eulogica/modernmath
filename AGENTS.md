@@ -736,8 +736,9 @@ way upstream").
     of `part.tex`), under each sub-area every subject of MSC2020 in it, and under each
     subject the pages whose primary code it is (`msc/entries.tsv`), in the order of
     `part.tex`; a subject that holds no page links to its page at /msc/<code>/
-    (`menu()`, tested in `latex/tools/tests/test_menu.py`). mystmd warns about the toctree directives; that warning is expected
-    while both engines are used.
+    (`menu()`, tested in `latex/tools/tests/test_menu.py`). Sphinx and the
+    Markdown copies need the toctree directives, but mystmd would write the list of all the areas in
+    their place, so `site_map.py` leaves them out of its build; without that step mystmd warns about them.
 
 ## Figures (both versions)
 
