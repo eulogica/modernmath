@@ -253,6 +253,8 @@ construction and ask when the comultiplication is a coalgebra homomorphism
 from cocommutativity. Their two-sided coideals give quotient coalgebras
 (Definition 1.3.12 and footnote 17 of {cite}`GrinbergReiner2020`). {prf:ref}`def-coalgebra-coideal`
 writes the two tensor products in that condition as images to avoid any assumption of flatness.
+Positselski uses the same condition and notes that the coalgebra structure on the quotient is unique
+(proof of Lemma 3.1 of {cite}`Positselski2025Corings`).
 The version of the notes cited here is an unrefereed preprint.
 
 % formalisation-note

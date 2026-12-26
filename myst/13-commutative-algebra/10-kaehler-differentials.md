@@ -227,6 +227,7 @@ In the same treatment, Grothendieck proved that the degree-one part of the grade
 of the diagonal commutes with arbitrary base change (Proposition 16.4.5, p. 19 of {cite}`EGAIV4`).
 The transitivity sequence comes from a pair of composable morphisms and the conormal sequence
 from an immersion over a base (Corollaries 16.4.19 and 16.4.21, pp. 24–25 of {cite}`EGAIV4`).
+He had proved the transitivity sequence for rings in 1964 (Chapter 0, Theorem 20.5.7(i), p. 131 of {cite}`EGAIV1`).
 {prf:ref}`thm-kaehler-differentials-conormal-sequence` treats the closed immersion
 corresponding to a surjection of rings.
 
