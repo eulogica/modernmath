@@ -358,19 +358,20 @@ Yosida's paper of 1948 proves for strongly continuous semigroups of contractions
 Banach space that the generator is closed and densely defined and that the orbits of the vectors
 in its domain are differentiable, and it represents the semigroup by means of the resolvent of the
 generator (Theorem 1 of {cite}`Yosida1948`). Riesz and Nagy present the same facts in their
-chapter on one-parameter groups and semigroups (Section 142 of {cite}`RieszNagy1990`), and they
-ascribe the name “infinitesimal generator” to Hille. For groups of unitary operators the generator
-occurs earlier, in Stone's theorem ({prf:ref}`thm-stone`). Miyadera's paper of 1952 contains the
-estimates of the powers of the resolvent (Theorem 1 of {cite}`Miyadera1952`).
+chapter on one-parameter groups and semigroups (Section 142 of {cite}`RieszNagy1990`); a footnote
+of the translator says there that Hille calls the operator the “infinitesimal generator”. For
+groups of unitary operators the generator occurs earlier, in Stone's theorem
+({prf:ref}`thm-stone`). Miyadera's paper of 1952 contains the estimates of the powers of the
+resolvent (Theorem 1 of {cite}`Miyadera1952`).
 
 The page follows the books of Rudin (Theorems 13.35 and 13.36 of {cite}`Rudin1991`) and
 Schmüdgen (Sections 2.2 and 6.3 of {cite}`Schmudgen2012`) and the lecture notes edited by Nagel
 (Chapter A-I of {cite}`ArendtEtAl1986`). In the lecture notes the uniqueness of the semigroup with
-a given generator is contained in a theorem on the Cauchy problem (Theorem A-II.1.1 of
-{cite}`ArendtEtAl1986`), and the domain of the generator of the translation semigroup is described
-by absolutely continuous functions with a derivative in $L^p$ (Section A-I.2.4 of
-{cite}`ArendtEtAl1986`). The generator of the heat semigroup is introduced there as the closure of
-the Laplace operator on the Schwartz space (Section A-I.2.8 of {cite}`ArendtEtAl1986`).
+a given generator is drawn from a theorem on the Cauchy problem (Theorem A-I.1.7 and the remark
+after it, p. 5 of {cite}`ArendtEtAl1986`), and the domain of the generator of the translation
+semigroup is described by absolutely continuous functions with a derivative in $L^p$ (Section
+A-I.2.4 of {cite}`ArendtEtAl1986`). The generator of the heat semigroup is introduced there as the
+closure of the Laplace operator on the Schwartz space (Section A-I.2.8 of {cite}`ArendtEtAl1986`).
 Schmüdgen, who works with $(T-\lambda)^{-1}$ instead of $(\lambda-T)^{-1}$, remarks that in the
 second volume of the book of Reed and Simon and in Kato's book on perturbation theory the
 generator has the opposite sign (Section 6.3, Remarks after Definition 6.3 and Theorem 6.11 of

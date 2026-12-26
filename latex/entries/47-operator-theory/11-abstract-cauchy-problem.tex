@@ -17,7 +17,7 @@ On this page the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and 
 
 \begin{definition}[Classical and mild solutions]\label{def:cauchy-problem-solutions}
 \uses{def:partially-defined-operator, def:bochner-integral, def:derivative}
-\origin{\cite[Sections~A-II.1 and~A-IV.2]{ArendtEtAl1986}}
+\origin{\cite[Sections~A-II.1 and~A-IV.2]{ArendtEtAl1986} (where the variation of constants formula is the definition of a mild solution)}
 Let $A$ be a partially defined operator on $X$, let $x\in X$, and let $f\colon[0,\infty)\to X$ be locally integrable. The \emph{abstract Cauchy problem} for $A$, $f$, and $x$ is
 \[
 u'(t)=Au(t)+f(t)\quad(t\ge0),\qquad u(0)=x.
@@ -79,7 +79,7 @@ Let $A$ be the generator of a strongly continuous semigroup $S$ on $X$.
 
 \begin{theorem}[Variation of constants formula]\label{thm:inhomogeneous-cauchy-problem}
 \uses{def:cauchy-problem-solutions, def:semigroup-generator, def:semigroup-growth-bound}
-\origin{\cite[Section~A-IV.2]{ArendtEtAl1986}}
+\origin{\cite[Section~A-IV.2]{ArendtEtAl1986} (where the formula is the definition of a mild solution)}
 Let $A$ be the generator of a strongly continuous semigroup $S$ on $X$ with the growth bound $(M,\omega)$, let $x\in X$, and let $f\colon[0,\infty)\to X$ be locally integrable. The problem $u'=Au+f$, $u(0)=x$ has exactly one mild solution, namely
 \[
 u(t)=S(t)x+\int_0^tS(t-s)f(s)\,ds\qquad(t\ge0).
@@ -176,7 +176,7 @@ by Theorem~\ref{thm:bochner-closed-operators}. Hence $w$ is a mild solution with
 \subsection{Convergence of semigroups}\label{sec:trotter-kato}
 
 \begin{theorem}[Trotter--Kato theorem]\label{thm:trotter-kato}
-\uses{def:semigroup-generator, def:semigroup-growth-bound, def:partially-defined-resolvent, def:core}
+\uses{def:semigroup-generator, def:semigroup-growth-bound, def:partially-defined-resolvent, def:core, thm:generator-closed-densely-defined}
 \origin{\cite[Theorems~5.1 and~5.2]{Trotter1958}; see also \cite[Section~VIII.7]{ReedSimon1980} (for unitary groups)}
 Let $S$ and $S_1,S_2,\dots$ be strongly continuous semigroups on $X$ that satisfy the same growth bound $(M,\omega)$, and let $A$ and $A_1,A_2,\dots$ be their generators. The following are equivalent:
 \begin{enumerate}
@@ -274,7 +274,7 @@ The second part of the proof does not use the consistency: every convergent sche
 
 \begin{corollary}[Exponential formula]\label{cor:semigroup-exponential-formula}
 \uses{def:semigroup-generator}
-\origin{\cite[Proposition~A-II.1.10]{ArendtEtAl1986}; \cite[Theorem~4.1]{Trotter1958}; see also \cite[Theorem~7.9]{Brezis2011} (for contraction semigroups on Hilbert spaces, without proof)}
+\origin{\cite[Proposition~A-II.1.10]{ArendtEtAl1986}; \cite[Theorem~4.1]{Trotter1958}; see also \cite[Theorem~7.9]{Brezis2011} (for contraction semigroups and $x\in D(A)$, without proof)}
 Let $A$ be the generator of a strongly continuous semigroup $S$ on $X$, and let $T>0$. For all sufficiently large $n$ the maps $I-\frac tnA$ of $D(A)$ into $X$ with $0<t\le T$ are bijective and have inverses in $B(X)$, and for all $x\in X$
 \[
 \Bigl(I-\frac tnA\Bigr)^{-n}x\to S(t)x\qquad(n\to\infty)\qquad\text{uniformly for }0<t\le T.
@@ -305,9 +305,9 @@ In numerical analysis the scheme of this proof is called the implicit Euler sche
 
 \history
 
-The lecture notes edited by Nagel show that the unique solvability for initial values in the domain, together with a dense domain and the continuous dependence on the initial value, characterises the generators among the closed operators \cite[Theorem~A-II.1.1 and Corollary~A-II.1.2]{ArendtEtAl1986}, and they treat the inhomogeneous equation \cite[Section~A-IV.2]{ArendtEtAl1986}. Theorem~\ref{thm:well-posed-cauchy-problem} is a variant with mild solutions, for which no further condition is needed. Brezis states the corresponding results for contraction semigroups \cite[Theorems~7.8 to~7.10]{Brezis2011}.
+The lecture notes edited by Nagel show that the unique solvability for initial values in the domain, together with a dense domain and the continuous dependence on the initial value, characterises the generators among the closed operators \cite[Theorem~A-II.1.1 and Corollary~A-II.1.2]{ArendtEtAl1986}. Theorem~\ref{thm:well-posed-cauchy-problem} is a variant with mild solutions, for which no further condition is needed. The lecture notes also treat the inhomogeneous equation \cite[Section~A-IV.2]{ArendtEtAl1986}. There a mild solution is by definition the function given by the variation of constants formula, and it is shown that every classical solution has this form. On this page the definition is the integrated equation, and Theorem~\ref{thm:inhomogeneous-cauchy-problem} shows that the two definitions agree if $A$ is a generator. Brezis states the corresponding results for contraction semigroups \cite[Theorems~7.8 to~7.10]{Brezis2011}.
 
-Trotter's paper of 1958 on the approximation of semigroups was motivated by difference equations that approximate a differential equation. Its introduction explains the notions of Definition~\ref{def:one-step-scheme} and reports the theorem of Lax and Richtmyer on stability and convergence \cite[pp.~887--890]{Trotter1958}, which is Theorem~\ref{thm:lax-equivalence}. The paper proves that the convergence of the resolvents implies the convergence of the semigroups \cite[Theorems~5.1 and~5.2]{Trotter1958}, with a version for discrete time steps \cite[Theorem~5.3]{Trotter1958}. Kato remarked in 1959 that his result on pseudo-resolvents justifies a step of the proof, in which Trotter tacitly assumes that a limit of resolvents is injective \cite[footnote~4, p.~468]{Kato1959}. Reed and Simon treat the theorem for unitary groups and name it after both \cite[Section~VIII.7]{ReedSimon1980}.
+Trotter's paper of 1958 on the approximation of semigroups was motivated by difference equations that approximate a differential equation. Its introduction explains the notions of Definition~\ref{def:one-step-scheme} and reports the theorem of Lax and Richtmyer on stability and convergence \cite[pp.~887--890]{Trotter1958}, which is Theorem~\ref{thm:lax-equivalence}. The paper proves that the convergence of the resolvents implies the convergence of the semigroups \cite[Theorems~5.1 and~5.2]{Trotter1958}, with a version for discrete time steps \cite[Theorem~5.3]{Trotter1958}. Kato remarked in 1959 that his result on pseudo-resolvents justifies a step of the proof, in which Trotter tacitly assumes that a limit of resolvents is injective \cite[footnote~4, p.~468]{Kato1959}. Reed and Simon name the theorem for unitary groups after Trotter, and a version in which the limit operator is not given after Trotter and Kato \cite[Theorems~VIII.21 and~VIII.22]{ReedSimon1980}.
 
 The exponential formula of Corollary~\ref{cor:semigroup-exponential-formula} is the basis of Hille's proof of the Hille--Yosida theorem, as Schm\"udgen reports \cite[Section~6.3, Remark after Theorem~6.11]{Schmudgen2012}. Trotter proves a version of it \cite[Theorem~4.1]{Trotter1958}, and it is Proposition~A-II.1.10 in the lecture notes \cite{ArendtEtAl1986}.
 

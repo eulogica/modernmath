@@ -63,7 +63,7 @@ and the convergence is uniform for $t$ in bounded intervals.
 \uses{thm:generator-closed-densely-defined, thm:semigroup-resolvent, lem:yosida-approximation, thm:exponential-sum, thm:exponential-derivative, lem:integrals-continuous-functions, prop:generator-orbits, prop:partially-defined-resolvent, thm:semigroup-determined-by-generator, prop:bochner-integral-properties}
 (a)$\Rightarrow$(b) is contained in Theorems~\ref{thm:generator-closed-densely-defined} and~\ref{thm:semigroup-resolvent}.
 
-(b)$\Rightarrow$(a). For $\lambda>\max(\omega,0)$ we have $\exp(tA_\lambda)=e^{-\lambda t}\exp(t\lambda^2R(\lambda,A))$ by Theorem~\ref{thm:exponential-sum}. The exponential series and (b) give for $t\ge0$
+(b)$\Rightarrow$(a). For $X=\{0\}$ this is trivial, so let $X\ne\{0\}$. For $\lambda>\max(\omega,0)$ we have $\exp(tA_\lambda)=e^{-\lambda t}\exp(t\lambda^2R(\lambda,A))$ by Theorem~\ref{thm:exponential-sum}. The exponential series and (b) give for $t\ge0$
 \[
 \|\exp(tA_\lambda)\|\le e^{-\lambda t}\sum_{n=0}^\infty\frac{(t\lambda^2)^n}{n!}\,\frac M{(\lambda-\omega)^n}=M\exp\Bigl(\frac{t\lambda\omega}{\lambda-\omega}\Bigr).
 \]
@@ -114,12 +114,12 @@ This is Theorem~\ref{thm:hille-yosida} for $M=1$.
 \end{proof}
 
 \begin{example}[The domain must be dense]\label{ex:hille-yosida-dense-domain}
-\uses{def:semigroup-generator, def:partially-defined-resolvent}
+\uses{def:semigroup-generator, def:partially-defined-resolvent, thm:generator-closed-densely-defined}
 Let $X=C([0,1])$ with the maximum norm, let $D(A)$ be the space of the continuously differentiable functions $f$ with $f(1)=0$, and let $Af=f'$. For $\lambda>0$ and $g\in X$ the equation $\lambda f-f'=g$ has exactly one solution $f\in D(A)$, namely
 \[
 f(x)=\int_x^1e^{-\lambda(s-x)}\,g(s)\,ds,\qquad\text{and}\qquad\|f\|\le\|g\|\int_0^\infty e^{-\lambda r}\,dr=\frac{\|g\|}\lambda.
 \]
-So $(0,\infty)\subseteq\rho(A)$ and $\|\lambda R(\lambda,A)\|\le1$ for all $\lambda>0$. But every $f$ in the closure of $D(A)$ satisfies $f(1)=0$. So $A$ is not densely defined, and it is not the generator of a strongly continuous semigroup.
+So $(0,\infty)\subseteq\rho(A)$ and $\|\lambda R(\lambda,A)\|\le1$ for all $\lambda>0$. But every $f$ in the closure of $D(A)$ satisfies $f(1)=0$. So $A$ is not densely defined, and it is not the generator of a strongly continuous semigroup (Theorem~\ref{thm:generator-closed-densely-defined}).
 \end{example}
 
 \subsection{Dissipative operators}\label{sec:dissipative-operators}
@@ -194,7 +194,7 @@ The operator in Example~\ref{ex:hille-yosida-dense-domain} is m-dissipative but 
 
 \begin{theorem}[Lumer--Phillips theorem]\label{thm:lumer-phillips}
 \uses{def:dissipative-operator, def:semigroup-generator, def:closed-operator}
-\origin{\cite[Theorem~3.1]{LumerPhillips1961}; \cite[Theorem~A-II.2.11]{ArendtEtAl1986}; \cite[Theorem~6.12]{Schmudgen2012} (for Hilbert spaces)}
+\origin{\cite[Theorem~3.1]{LumerPhillips1961}; \cite[Theorem~A-II.2.11, Corollary~A-II.2.12, and Theorem~A-II.2.13]{ArendtEtAl1986}; \cite[Theorem~6.12]{Schmudgen2012} (for Hilbert spaces)}
 Let $A$ be a densely defined partially defined operator on $X$.
 \begin{enumerate}
 \item $A$ is the generator of a contraction semigroup if and only if $A$ is m-dissipative.
@@ -297,7 +297,7 @@ that is, if and only if $h$ is the weak Laplacian of $u$. So the Laplace operato
 
 \history
 
-The characterisation of the generators of contraction semigroups (Corollary~\ref{cor:hille-yosida-contractions}) was found independently by Hille and by Yosida in 1948 \cite[Notes to Chapter~A-II, p.~58]{ArendtEtAl1986}. In Yosida's paper \cite[Theorems~1 and~2]{Yosida1948} the semigroup is obtained as the limit of the exponentials of the bounded operators of Definition~\ref{def:yosida-approximation}, and the proof on this page has the same plan. Hille's proof uses the powers $(I-\frac tnA)^{-n}$, as Schm\"udgen reports \cite[Section~6.3, Remark after Theorem~6.11]{Schmudgen2012}; they occur in Corollary~\ref{cor:semigroup-exponential-formula}. The notes in the lecture notes edited by Nagel ascribe the extension to arbitrary strongly continuous semigroups, independently, to Feller (1953), Miyadera (1952), and Phillips (1953) \cite[Notes to Chapter~A-II, p.~58]{ArendtEtAl1986}. Miyadera's paper contains Theorem~\ref{thm:hille-yosida} in both directions \cite[Theorems~1 and~2]{Miyadera1952}. The theorem for contraction semigroups is proved also by Riesz and Nagy \cite[Section~143]{RieszNagy1990}, and it is stated in the comments of Brezis \cite[Theorem~7.8]{Brezis2011}.
+The characterisation of the generators of contraction semigroups (Corollary~\ref{cor:hille-yosida-contractions}) was found independently by Hille and by Yosida in 1948 \cite[Notes to Chapter~A-II, p.~58]{ArendtEtAl1986}. In Yosida's paper \cite[Theorems~1 and~2]{Yosida1948} the semigroup is obtained as the limit of the exponentials of the bounded operators of Definition~\ref{def:yosida-approximation}, and the proof on this page has the same plan. Hille's proof uses the powers $(I-\frac tnA)^{-n}$, as Schm\"udgen reports \cite[Section~6.3, Remark after Theorem~6.11]{Schmudgen2012}; they occur in Corollary~\ref{cor:semigroup-exponential-formula}. The notes in the lecture notes edited by Nagel ascribe the extension to arbitrary strongly continuous semigroups, independently, to Feller (1953), Miyadera (1952), and Phillips (1953) \cite[Notes to Chapter~A-II, p.~58]{ArendtEtAl1986}. Miyadera's paper contains Theorem~\ref{thm:hille-yosida} in both directions \cite[Theorems~1 and~2]{Miyadera1952}. The lecture notes ascribe the theorem on bounded perturbations (Theorem~\ref{thm:bounded-perturbation}) to Phillips (1953) \cite[Notes to Chapter~A-II, p.~59]{ArendtEtAl1986}. The theorem for contraction semigroups is proved also by Riesz and Nagy \cite[Section~143]{RieszNagy1990}, and it is stated in the comments of Brezis \cite[Theorem~7.8]{Brezis2011}.
 
 Dissipative operators in a Banach space were introduced by Lumer and Phillips in 1961, by means of a semi-inner product, that is, of a choice of one functional for each vector \cite[Definitions~1.1 and~1.2]{LumerPhillips1961}. Their paper contains Theorem~\ref{thm:lumer-phillips}(1) \cite[Theorem~3.1]{LumerPhillips1961} and the criterion with the adjoint, for Banach spaces \cite[p.~687]{LumerPhillips1961}. The inequality of Definition~\ref{def:dissipative-operator} occurs there as a consequence \cite[Lemma~3.1]{LumerPhillips1961}; its equivalence with the condition on functionals is shown in the lecture notes \cite[Section~A-II.2]{ArendtEtAl1986}. Kato showed in 1959 that in a reflexive space the domain of the operator in the Hille--Yosida theorem is automatically dense \cite[Corollary~2]{Kato1959}; for Hilbert spaces he credits this to Foias \cite[footnote~2, p.~467]{Kato1959}.
 

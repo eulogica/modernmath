@@ -1312,6 +1312,13 @@ prop:semigroup-orbits-continuous:
 
 thm:uniformly-continuous-semigroup:
   - decl:
+      - hasDerivAt_exp_smul_const
+    match: partial
+    note: >-
+      The derivative of t ↦ exp(tA) in the operator norm, in any complete normed algebra; at t = 0 it is
+      A. The semigroup itself was not found in Mathlib at this commit.
+    checked: 2026-12-26
+  - decl:
       - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_apply
       - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_continuous
       - TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_hasGrowthBound
@@ -1323,8 +1330,8 @@ thm:uniformly-continuous-semigroup:
     note: >-
       The Banach space is real; a complex one is covered as its underlying real space. The first three
       declarations give the semigroup exp(tA) in (1). The derivative at 0 is stated for the orbits, as the
-      generator, and not in the operator norm. The last two declarations give (2) by means of the
-      generator.
+      generator; for the operator norm see the declaration of Mathlib. The last two declarations give (2)
+      by means of the generator.
     checked: 2026-12-26
 
 ex:multiplication-semigroup:
@@ -1371,11 +1378,12 @@ def:semigroup-generator:
       - TauCeti.Semigroups.StronglyContinuousSemigroup.generator
       - TauCeti.Semigroups.StronglyContinuousSemigroup.domain
       - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_iff_tendsto
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.complexGenerator
     source: tauceti
     match: definition
     note: >-
       The generator is a partially defined linear map over the real numbers, with the same sign. For
-      complex-linear semigroups there is a complex generator with the same domain.
+      complex-linear semigroups the last declaration is the complex generator, with the same domain.
     checked: 2026-12-26
 
 lem:integrals-continuous-functions:
@@ -1416,11 +1424,15 @@ thm:generator-closed-densely-defined:
 thm:semigroup-determined-by-generator:
   - decl:
       - TauCeti.Semigroups.StronglyContinuousSemigroup.eq_of_generator_eq
+      - LinearPMap.eq_of_le_of_mem_resolventSet
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.existsGrowthBound
     source: tauceti
-    match: partial
+    match: same
     note: >-
-      The Banach space is real; a complex one is covered as its underlying real space. The declaration
-      assumes that the generators are equal. The case of an extension A ⊆ B was not found.
+      The Banach space is real; a complex one is covered as its underlying real space. The first
+      declaration assumes that the generators are equal. If A ⊆ B, then the others together give A = B,
+      because every large real λ is in both resolvent sets.
     checked: 2026-12-26
 
 prop:bounded-generator:
@@ -1474,8 +1486,8 @@ def:partially-defined-resolvent:
     source: tauceti
     match: definition
     note: >-
-      The scalar field is any normed field that contains the resolvent points. The resolvent is given the
-      value 0 outside the resolvent set.
+      The scalar field is any normed field that contains the resolvent points. Outside the resolvent set
+      the value of the resolvent is not specified.
     checked: 2026-12-26
 
 prop:partially-defined-resolvent:
@@ -1490,12 +1502,12 @@ prop:partially-defined-resolvent:
       - LinearPMap.hasSum_resolvent
       - LinearPMap.isOpen_resolventSet
       - LinearPMap.analyticOnNhd_resolvent
-      - LinearPMap.eq_of_le_of_mem_resolventSet
+      - LinearPMap.eq_of_le_of_smul_sub_surjective_of_injective
     source: tauceti
-    match: partial
+    match: same
     note: >-
-      The declarations are (1) to (4) in their order. The last one is (5) under the hypothesis that λ
-      belongs to the resolvent set of T′ too; here it is enough that λ - T′ is injective.
+      The declarations are (1) to (5) in their order. In the last one it is enough that λ - T is
+      surjective.
     checked: 2026-12-26
 
 thm:semigroup-resolvent:
@@ -1554,8 +1566,8 @@ def:yosida-approximation:
     source: tauceti
     match: definition
     note: >-
-      The operator is defined for all λ as λ²R(λ,A) - λ, where the resolvent has the value 0 outside the
-      resolvent set.
+      The operator is defined for all λ as λ²R(λ,A) - λ. Outside the resolvent set the value of the
+      resolvent, and so of this operator, is not specified.
     checked: 2026-12-26
 
 lem:yosida-approximation:
@@ -1587,11 +1599,13 @@ cor:hille-yosida-contractions:
   - decl:
       - TauCeti.Semigroups.exists_generator_eq_and_hasGrowthBound_one_iff_forall_norm_resolvent_le
       - TauCeti.Semigroups.exists_contractionSemigroup_generator_eq_iff_forall_norm_resolvent_le
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isComplexLinear_of_generator_eq_restrictScalars
     source: tauceti
     match: same
     note: >-
       The Banach space is real. The condition contains only real λ, so a complex-linear operator can be
-      treated on the underlying real space.
+      treated on the underlying real space, and by the last declaration the semigroup is then complex
+      linear.
     checked: 2026-12-26
 
 def:dissipative-operator:
@@ -1682,7 +1696,7 @@ def:cauchy-problem-solutions:
       - TauCeti.Semigroups.IsMildSolution
       - TauCeti.Semigroups.IsForcedMildSolution
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The classical solution is defined for f = 0 only. The mild solutions are defined for f = 0 and for
       locally integrable f, on a complete real space.
@@ -1755,8 +1769,9 @@ def:strongly-continuous-group:
     source: tauceti
     match: definition
     note: >-
-      The operators are real linear on a real normed space. A unitary group acts on a complex inner
-      product space and preserves its inner product, which is conjugate linear in the first variable.
+      The operators are real linear on a real normed space. The generator is defined by the limit from the
+      right at 0. Unitary groups are defined on complex inner product spaces only, and they preserve the
+      inner product, which is conjugate linear in the first variable.
     checked: 2026-12-26
 
 prop:strongly-continuous-group-properties:
@@ -1767,6 +1782,8 @@ prop:strongly-continuous-group-properties:
       - TauCeti.Semigroups.StronglyContinuousGroup.reflect_generator
       - TauCeti.Semigroups.StronglyContinuousGroup.existsGrowthBound
       - TauCeti.Semigroups.StronglyContinuousGroup.continuous_uncurry
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.isClosed_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.dense_domain
       - TauCeti.Semigroups.StronglyContinuousGroup.eq_of_generator_eq
       - TauCeti.Semigroups.StronglyContinuousGroup.map_mem_domain
       - TauCeti.Semigroups.StronglyContinuousGroup.generator_map

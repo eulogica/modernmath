@@ -297,10 +297,14 @@ In numerical analysis the scheme of this proof is called the implicit Euler sche
 The lecture notes edited by Nagel show that the unique solvability for initial values in the
 domain, together with a dense domain and the continuous dependence on the initial value,
 characterises the generators among the closed operators (Theorem A-II.1.1 and Corollary A-II.1.2
-of {cite}`ArendtEtAl1986`), and they treat the inhomogeneous equation (Section A-IV.2 of
-{cite}`ArendtEtAl1986`). {prf:ref}`thm-well-posed-cauchy-problem` is a variant with mild
-solutions, for which no further condition is needed. Brezis states the corresponding results for
-contraction semigroups (Theorems 7.8 to 7.10 of {cite}`Brezis2011`).
+of {cite}`ArendtEtAl1986`). {prf:ref}`thm-well-posed-cauchy-problem` is a variant with mild
+solutions, for which no further condition is needed. The lecture notes also treat the
+inhomogeneous equation (Section A-IV.2 of {cite}`ArendtEtAl1986`). There a mild solution is by
+definition the function given by the variation of constants formula, and it is shown that every
+classical solution has this form. On this page the definition is the integrated equation, and
+{prf:ref}`thm-inhomogeneous-cauchy-problem` shows that the two definitions agree if $A$ is a
+generator. Brezis states the corresponding results for contraction semigroups (Theorems 7.8 to
+7.10 of {cite}`Brezis2011`).
 
 Trotter's paper of 1958 on the approximation of semigroups was motivated by difference equations
 that approximate a differential equation. Its introduction explains the notions of
@@ -310,8 +314,9 @@ paper proves that the convergence of the resolvents implies the convergence of t
 (Theorems 5.1 and 5.2 of {cite}`Trotter1958`), with a version for discrete time steps (Theorem 5.3
 of {cite}`Trotter1958`). Kato remarked in 1959 that his result on pseudo-resolvents justifies a
 step of the proof, in which Trotter tacitly assumes that a limit of resolvents is injective
-(footnote 4, p. 468 of {cite}`Kato1959`). Reed and Simon treat the theorem for unitary groups and
-name it after both (Section VIII.7 of {cite}`ReedSimon1980`).
+(footnote 4, p. 468 of {cite}`Kato1959`). Reed and Simon name the theorem for unitary groups after
+Trotter, and a version in which the limit operator is not given after Trotter and Kato (Theorems
+VIII.21 and VIII.22 of {cite}`ReedSimon1980`).
 
 The exponential formula of {prf:ref}`cor-semigroup-exponential-formula` is the basis of Hille's
 proof of the Hille–Yosida theorem, as Schmüdgen reports (Section 6.3, Remark after Theorem 6.11

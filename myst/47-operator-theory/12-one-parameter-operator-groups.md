@@ -235,9 +235,10 @@ Phillips (p. 687 of {cite}`LumerPhillips1961`).
 The mean ergodic theorem for one-parameter groups of unitary operators was proved by von Neumann
 in 1932 {cite:p}`vonNeumann1932Ergodic`. Riesz and Nagy describe its origin in the study of flows
 that preserve a measure and Koopman's idea of 1931 to pass from the flow to unitary operators
-(Section 139 of {cite}`RieszNagy1990`), and they extend the theorem to semigroups of contractions,
-with a proof that they ascribe to F. Riesz (Section 144 of {cite}`RieszNagy1990`). The step that a
-contraction and its adjoint have the same fixed vectors belongs to this proof.
+(Section 139 of {cite}`RieszNagy1990`). For the powers of one unitary operator they give a proof
+that they ascribe to F. Riesz, and they extend it to the powers of a contraction, because a
+contraction and its adjoint have the same fixed vectors (Section 144 of {cite}`RieszNagy1990`).
+The proof on this page carries this argument over to one-parameter semigroups.
 
 The generators of strongly continuous groups are treated in the lecture notes edited by Nagel
 (Sections A-I.1 and A-I.2 of {cite}`ArendtEtAl1986`). For unitary groups the page follows
@@ -247,4 +248,4 @@ the sense of this page is $iA$.
 
 % formalisation-note
 
-Strongly continuous groups, their generators, the construction of a group from two semigroups, Stone's theorem in both directions, and the mean ergodic theorem for unitary groups are formalised in Tau Ceti, in the directory `TauCeti/Analysis/Semigroups/Group` (by the Tau Ceti contributors). The formal proof of Stone's theorem has the same plan as the proof on this page. Groups there act on real normed spaces, and a unitary group on a complex Hilbert space has also a complex generator; the inner product is conjugate linear in the first variable. The groups of Fourier multipliers of {prf:ref}`ex-multiplication-group` are in `TauCeti/Analysis/Fourier/PhaseGroup.lean`. The mean ergodic theorem for semigroups of contractions that are not unitary was not found in Mathlib or in Tau Ceti, and strongly continuous groups were not found in Mathlib.
+Strongly continuous groups, their generators, the construction of a group from two semigroups, Stone's theorem in both directions, and the mean ergodic theorem for unitary groups are formalised in Tau Ceti, in the directory `TauCeti/Analysis/Semigroups/Group` (by the Tau Ceti contributors; the headers of the files `Generator.lean` and `Unitary.lean` also name Jon Crall and Claude Opus 5). The formal proof of Stone's theorem has the same plan as the proof on this page. Groups there act on real normed spaces, and a unitary group on a complex Hilbert space has also a complex generator; the inner product is conjugate linear in the first variable. The groups of Fourier multipliers of {prf:ref}`ex-multiplication-group` are in `TauCeti/Analysis/Fourier/PhaseGroup.lean`. The mean ergodic theorem for semigroups of contractions that are not unitary was not found in Mathlib or in Tau Ceti, and strongly continuous groups were not found in Mathlib.

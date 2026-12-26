@@ -62,7 +62,7 @@ and the convergence is uniform for $t$ in bounded intervals.
 :::{prf:proof}
 (a)$\Rightarrow$(b) is contained in {prf:ref}`thm-generator-closed-densely-defined` and {prf:ref}`thm-semigroup-resolvent`.
 
-(b)$\Rightarrow$(a). For $\lambda>\max(\omega,0)$ we have $\exp(tA_\lambda)=e^{-\lambda t}\exp(t\lambda^2R(\lambda,A))$ by {prf:ref}`thm-exponential-sum`. The exponential series and (b) give for $t\ge0$
+(b)$\Rightarrow$(a). For $X=\{0\}$ this is trivial, so let $X\ne\{0\}$. For $\lambda>\max(\omega,0)$ we have $\exp(tA_\lambda)=e^{-\lambda t}\exp(t\lambda^2R(\lambda,A))$ by {prf:ref}`thm-exponential-sum`. The exponential series and (b) give for $t\ge0$
 $$
 \|\exp(tA_\lambda)\|\le e^{-\lambda t}\sum_{n=0}^\infty\frac{(t\lambda^2)^n}{n!}\,\frac M{(\lambda-\omega)^n}=M\exp\Bigl(\frac{t\lambda\omega}{\lambda-\omega}\Bigr).
 $$
@@ -118,7 +118,7 @@ Let $X=C([0,1])$ with the maximum norm, let $D(A)$ be the space of the continuou
 $$
 f(x)=\int_x^1e^{-\lambda(s-x)}\,g(s)\,ds,\qquad\text{and}\qquad\|f\|\le\|g\|\int_0^\infty e^{-\lambda r}\,dr=\frac{\|g\|}\lambda.
 $$
-So $(0,\infty)\subseteq\rho(A)$ and $\|\lambda R(\lambda,A)\|\le1$ for all $\lambda>0$. But every $f$ in the closure of $D(A)$ satisfies $f(1)=0$. So $A$ is not densely defined, and it is not the generator of a strongly continuous semigroup.
+So $(0,\infty)\subseteq\rho(A)$ and $\|\lambda R(\lambda,A)\|\le1$ for all $\lambda>0$. But every $f$ in the closure of $D(A)$ satisfies $f(1)=0$. So $A$ is not densely defined, and it is not the generator of a strongly continuous semigroup ({prf:ref}`thm-generator-closed-densely-defined`).
 :::
 
 (sec-dissipative-operators)=
@@ -304,9 +304,11 @@ after Theorem 6.11 of {cite}`Schmudgen2012`); they occur in
 ascribe the extension to arbitrary strongly continuous semigroups, independently, to Feller
 (1953), Miyadera (1952), and Phillips (1953) (Notes to Chapter A-II, p. 58 of
 {cite}`ArendtEtAl1986`). Miyadera's paper contains {prf:ref}`thm-hille-yosida` in both directions
-(Theorems 1 and 2 of {cite}`Miyadera1952`). The theorem for contraction semigroups is proved also
-by Riesz and Nagy (Section 143 of {cite}`RieszNagy1990`), and it is stated in the comments of
-Brezis (Theorem 7.8 of {cite}`Brezis2011`).
+(Theorems 1 and 2 of {cite}`Miyadera1952`). The lecture notes ascribe the theorem on bounded
+perturbations ({prf:ref}`thm-bounded-perturbation`) to Phillips (1953) (Notes to Chapter A-II, p.
+59 of {cite}`ArendtEtAl1986`). The theorem for contraction semigroups is proved also by Riesz and
+Nagy (Section 143 of {cite}`RieszNagy1990`), and it is stated in the comments of Brezis (Theorem
+7.8 of {cite}`Brezis2011`).
 
 Dissipative operators in a Banach space were introduced by Lumer and Phillips in 1961, by means of
 a semi-inner product, that is, of a choice of one functional for each vector (Definitions 1.1 and

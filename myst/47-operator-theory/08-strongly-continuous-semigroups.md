@@ -119,6 +119,8 @@ The exponential of a bounded operator $A\in B(X)$ is formed in the Banach algebr
 :::
 
 :::{prf:proof}
+For $X=\{0\}$ the claims are trivial, so let $X\ne\{0\}$.
+
 (1) The semigroup law is {prf:ref}`thm-exponential-sum`(1), and $\|S(t)-I\|\le e^{t\|A\|}-1\to0$ as $t\to0$ by {prf:ref}`prop-exponential-continuous`. The definition of the exponential series gives $\|\exp(tA)\|\le e^{t\|A\|}$, because $\|I\|\le1$. The limit is the derivative of $t\mapsto\exp(tA)$ at $0$ ({prf:ref}`thm-exponential-derivative`).
 
 (2) Let $S$ be uniformly continuous. There is a $\delta>0$ with $\|S(t)-I\|<1$ for $0\le t\le\delta$, and for these $t$ the operator $S(t)$ is invertible in $B(X)$ ({prf:ref}`prop-neumann-series`). For every $t\ge0$ there is an integer $n\ge1$ with $t/n\le\delta$, so $S(t)=S(t/n)^n$ is invertible too. Let $G(t)=S(t)$ for $t\ge0$ and $G(t)=S(-t)^{-1}$ for $t<0$.
@@ -217,4 +219,4 @@ which there is an $M$ with $\|S(t)\|\le Me^{\omega t}$ (Definition A-I.1.3 of
 
 % formalisation-note
 
-The strongly continuous semigroups, their growth bounds and orbits, the uniformly continuous semigroups, and the multiplication semigroups on $L^p$ are formalised in Tau Ceti, in the directory `TauCeti/Analysis/Semigroups`, and the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean` (by the Tau Ceti contributors). According to the headers of the files, parts of the theory of semigroups are ported and adapted from the library `hille-yosida` of `mrdouglasny`. The scalars are real there, the space need not be complete in the definition, and complex-linear semigroups are semigroups on the underlying real space whose operators are complex linear. The groups of operators on $L^p$ that come from measure-preserving flows, such as translations, are in `TauCeti/Dynamics/Flow/LpKoopman.lean`. The equivalent norm of {prf:ref}`prop-semigroup-renorming` was not found in Mathlib or in Tau Ceti.
+The strongly continuous semigroups, their growth bounds and orbits, the uniformly continuous semigroups, and the multiplication semigroups on $L^p$ are formalised in Tau Ceti, in the directory `TauCeti/Analysis/Semigroups`, and the heat semigroup in `TauCeti/Analysis/PDE/HeatKernel/Semigroup.lean` (by the Tau Ceti contributors). According to the headers of the files, parts of the theory of semigroups are ported and adapted from the library `hille-yosida` of `mrdouglasny`. The scalars are real there, the space need not be complete in the definition, and complex-linear semigroups are semigroups on the underlying real space whose operators are complex linear. The groups of operators on $L^p$ that come from measure-preserving flows, such as translations, are in `TauCeti/Dynamics/Flow/LpKoopman.lean`. The equivalent norm of {prf:ref}`prop-semigroup-renorming` occurs in Tau Ceti only inside the proof of the theorem on bounded perturbations, and it was not found in Mathlib.
