@@ -1078,6 +1078,46 @@
    "start": 104,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.IsPositive.kyFanGauge_add_kyFanGauge_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Positive.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Positive",
+   "line": 116,
+   "end": 160,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.IsPositive.kyFanGauge_le_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Positive.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Positive",
+   "line": 99,
+   "end": 110,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.IsPositive.kyFanGauge_mono": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Positive.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Positive",
+   "line": 163,
+   "end": 171,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.abs_singularValue_sub_singularValue_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 184,
+   "end": 191,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.antitone_singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 149,
+   "end": 151,
+   "start": 148,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.continuous_quadraticEnergy": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1092,6 +1132,46 @@
    "line": 409,
    "end": 416,
    "start": 407,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.enorm_eq_iSup_trace_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Norming.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming",
+   "line": 88,
+   "end": 121,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.enorm_le_nuclearENorm": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 73,
+   "end": 74,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.enorm_le_summingENorm": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 274,
+   "end": 287,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.enorm_sq_le_hilbertSchmidtEnergy": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 269,
+   "end": 287,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.enorm_trace_comp_le_nuclearENorm_mul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Norming.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming",
+   "line": 68,
+   "end": 70,
+   "start": 67,
    "kind": "theorem"
   },
   "ContinuousLinearMap.existsUnique_isMinOn_quadraticEnergy_of_isClosed_convex": {
@@ -1110,12 +1190,36 @@
    "start": 980,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.exists_hasSum_rankOne_of_mem_traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 124,
+   "end": 144,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.exists_hilbertBasis_forall_hasEigenvector": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Spectrum",
+   "line": 180,
+   "end": 185,
+   "start": 179,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le": {
    "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
    "module": "TauCeti.Analysis.Holder.LipschitzDomain",
    "line": 437,
    "end": 445,
    "start": 433,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.exists_rank_le_nnnorm_sub_eq_singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Attainment.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Attainment",
+   "line": 101,
+   "end": 130,
+   "start": 99,
    "kind": "theorem"
   },
   "ContinuousLinearMap.gelfandDual": {
@@ -1142,6 +1246,22 @@
    "start": 132,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.gelfandNumber": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Gelfand.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand",
+   "line": 81,
+   "end": 83,
+   "start": 77,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.gelfandNumber_le_singularValue": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Gelfand.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand",
+   "line": 240,
+   "end": 243,
+   "start": 239,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_of_sub_coercive": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1165,6 +1285,102 @@
    "end": 900,
    "start": 895,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasSum_inner_apply_apply_trace_adjoint_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt",
+   "line": 296,
+   "end": 302,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasSum_inner_apply_trace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 177,
+   "end": 185,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasSum_smul_repr_of_apply_eq_smul": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Spectrum",
+   "line": 253,
+   "end": 259,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 122,
+   "end": 123,
+   "start": 119,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_adjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 225,
+   "end": 230,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_comp_comp_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 261,
+   "end": 266,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_eq_tsum_tsum": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 131,
+   "end": 134,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_id": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 166,
+   "end": 169,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_indep": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 236,
+   "end": 243,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_rankOne": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 157,
+   "end": 162,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_smul": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 143,
+   "end": 145,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtNorm": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 316,
+   "end": 317,
+   "start": 312,
+   "kind": "def"
   },
   "ContinuousLinearMap.hochschildBimoduleCohomology": {
    "file": "TauCeti/Analysis/Normed/Algebra/HochschildCohomology/Complex.lean",
@@ -1206,6 +1422,46 @@
    "start": 62,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isCompactOperator_iff_tendsto_gelfandNumber": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Compact.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Compact",
+   "line": 335,
+   "end": 337,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isCompactOperator_iff_tendsto_kolmogorovNumber": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Compact.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Compact",
+   "line": 203,
+   "end": 206,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isCompactOperator_iff_tendsto_singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact",
+   "line": 181,
+   "end": 183,
+   "start": 179,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isCompactOperator_of_nuclearENorm_ne_top": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 162,
+   "end": 165,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isCompactOperator_of_tendsto_singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact",
+   "line": 125,
+   "end": 128,
+   "start": 123,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1220,6 +1476,70 @@
    "line": 580,
    "end": 589,
    "start": 578,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kolmogorovNumber": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Kolmogorov.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.kolmogorovNumber_le_singularValue": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Kolmogorov.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov",
+   "line": 204,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kyFanGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 277,
+   "end": 278,
+   "start": 275,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.kyFanGauge_add_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/KyFan.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan",
+   "line": 151,
+   "end": 153,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kyFanGauge_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Adjoint.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint",
+   "line": 64,
+   "end": 65,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kyFanGauge_comp_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 335,
+   "end": 338,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kyFanGauge_le_mul_nnnorm": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 316,
+   "end": 318,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.kyFanGauge_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 330,
+   "end": 332,
+   "start": 328,
    "kind": "theorem"
   },
   "ContinuousLinearMap.lowerSemicontinuousOn_quadraticEnergy_comp_toWeakSpace_symm": {
@@ -1246,12 +1566,36 @@
    "start": 72,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.lowerSemicontinuous_summingENorm": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 308,
+   "end": 324,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.mem_traceClass_of_hasSum_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 148,
+   "end": 155,
+   "start": 146,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.mul_norm_sub_sq_le_quadraticEnergy_sub_of_isLocalMinOn_convex": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
    "line": 637,
    "end": 643,
    "start": 634,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nnnorm_le_kyFanGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 312,
+   "end": 313,
+   "start": 311,
    "kind": "theorem"
   },
   "ContinuousLinearMap.norm_gelfandDual": {
@@ -1268,6 +1612,110 @@
    "line": 658,
    "end": 668,
    "start": 655,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.norm_sum_inner_le_kyFanGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/KyFan.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan",
+   "line": 86,
+   "end": 105,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.norm_trace_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 269,
+   "end": 274,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.nuclearENorm_add_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 210,
+   "end": 218,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 236,
+   "end": 238,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_comp_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 92,
+   "end": 97,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt",
+   "line": 110,
+   "end": 127,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_eq_iSup_trace_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Norming.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming",
+   "line": 178,
+   "end": 191,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_le_nuclearGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Comparison.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Comparison",
+   "line": 42,
+   "end": 50,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_le_tsum_of_hasSum": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 227,
+   "end": 232,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_ne_top_of_rank_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 127,
+   "end": 130,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 196,
+   "end": 199,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.nuclearENorm_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Nuclear/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Nuclear.Basic",
+   "line": 82,
+   "end": 84,
+   "start": 80,
    "kind": "theorem"
   },
   "ContinuousLinearMap.quadraticEnergy": {
@@ -1294,6 +1742,206 @@
    "start": 371,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.rpow_hilbertSchmidtEnergy_add_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 182,
+   "end": 189,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 79,
+   "end": 80,
+   "start": 74,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.singularValue_add_index_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 169,
+   "end": 176,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Adjoint.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint",
+   "line": 58,
+   "end": 60,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_comp_add_le_mul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 205,
+   "end": 222,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_comp_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 235,
+   "end": 240,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_eq_iInf_nnnorm_comp_orthogonal": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
+   "line": 220,
+   "end": 243,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_eq_linearMap_singularValues": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/EckartYoung.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung",
+   "line": 71,
+   "end": 96,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_eq_of_forall_norm_apply_eq": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_eq_zero_iff_rank_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact",
+   "line": 99,
+   "end": 113,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_id": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
+   "line": 145,
+   "end": 153,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_le_mul_of_forall_norm_apply_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus",
+   "line": 61,
+   "end": 70,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_modulus": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus",
+   "line": 104,
+   "end": 106,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 255,
+   "end": 271,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.singularValue_zero": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic",
+   "line": 143,
+   "end": 146,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 100,
+   "end": 102,
+   "start": 96,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.summingENorm_add_le": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 187,
+   "end": 203,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_comp_comp_le": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 245,
+   "end": 250,
+   "start": 244,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_le_ofReal_iff": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 128,
+   "end": 134,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_le_ofReal_iff_exists_eq_comp_codRestrict_topologicalClosure": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Factorization.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Factorization",
+   "line": 145,
+   "end": 155,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_le_ofReal_iff_exists_isProbabilityMeasure": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Pietsch.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Pietsch",
+   "line": 265,
+   "end": 273,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_le_summingENorm_of_exponent_le": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 367,
+   "end": 414,
+   "start": 365,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_one_le_ofReal_sixteen_mul_norm": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Grothendieck.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Grothendieck",
+   "line": 234,
+   "end": 237,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_smul": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 174,
+   "end": 179,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.summingENorm_smulRight": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 298,
+   "end": 305,
+   "start": 296,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.surjective_iff_of_forall_norm_le_lineMap": {
    "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
    "module": "TauCeti.Analysis.Normed.Operator.MethodOfContinuity",
@@ -1316,6 +1964,110 @@
    "line": 688,
    "end": 699,
    "start": 686,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.tendsto_singularValue_nhds_zero_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Compact.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact",
+   "line": 69,
+   "end": 88,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 164,
+   "end": 167,
+   "start": 160,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.trace_add": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 211,
+   "end": 216,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_adjoint_comp_self": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt",
+   "line": 313,
+   "end": 319,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_adjoint_eq_conj_trace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 302,
+   "end": 313,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_comp_comm": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 280,
+   "end": 297,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_comp_comm_of_mem_hilbertSchmidt": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt",
+   "line": 273,
+   "end": 279,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_eq_linearMap_trace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 319,
+   "end": 327,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_eq_tsum_inner_apply": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 188,
+   "end": 191,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_eq_tsum_of_hasSum_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 195,
+   "end": 200,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 204,
+   "end": 206,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 226,
+   "end": 234,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.tsum_singularValue_sq_eq_hilbertSchmidtEnergy": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.HilbertSchmidt",
+   "line": 197,
+   "end": 200,
+   "start": 194,
    "kind": "theorem"
   },
   "ContinuousMap.Homotopic.homologyMap_eq": {
@@ -2534,6 +3286,62 @@
    "start": 103,
    "kind": "theorem"
   },
+  "HilbertBasis.columnOperator": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
+   "line": 105,
+   "end": 125,
+   "start": 101,
+   "kind": "def"
+  },
+  "HilbertBasis.existsUnique_columnOperator_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
+   "line": 241,
+   "end": 244,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "HilbertBasis.hasSum_inner_apply_of_hasSum_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 95,
+   "end": 112,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "HilbertBasis.hilbertSchmidtNorm_columnOperator": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
+   "line": 249,
+   "end": 252,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "HilbertBasis.isCompactOperator_columnOperator": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
+   "line": 184,
+   "end": 192,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "HilbertBasis.range_columnOperator": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
+   "line": 231,
+   "end": 237,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "HilbertBasis.singularValue_eq_decreasingRearrangement": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Schmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Schmidt",
+   "line": 113,
+   "end": 134,
+   "start": 108,
+   "kind": "theorem"
+  },
   "HolderOnWith.clm_inverse_of_norm_le": {
    "file": "TauCeti/Analysis/Holder/Inverse.lean",
    "module": "TauCeti.Analysis.Holder.Inverse",
@@ -2991,6 +3799,14 @@
    "line": 87,
    "end": 117,
    "start": 84,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.exists_orthonormal_hasSum_rankOne": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Schmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Schmidt",
+   "line": 149,
+   "end": 179,
+   "start": 144,
    "kind": "theorem"
   },
   "IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn": {
@@ -3721,6 +4537,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "Matrix.abs_sum_sum_mul_inner_le_eight_mul": {
+   "file": "TauCeti/Analysis/Matrix/Grothendieck.lean",
+   "module": "TauCeti.Analysis.Matrix.Grothendieck",
+   "line": 174,
+   "end": 180,
+   "start": 170,
+   "kind": "theorem"
+  },
   "Matrix.compound_mul": {
    "file": "TauCeti/LinearAlgebra/Matrix/Compound.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Compound",
@@ -3791,6 +4615,14 @@
    "line": 43,
    "end": 61,
    "start": 40,
+   "kind": "theorem"
+  },
+  "Matrix.norm_sum_sum_mul_inner_le_sixteen_mul": {
+   "file": "TauCeti/Analysis/Matrix/Grothendieck.lean",
+   "module": "TauCeti.Analysis.Matrix.Grothendieck",
+   "line": 212,
+   "end": 248,
+   "start": 207,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -7095,6 +7927,22 @@
    "line": 126,
    "end": 133,
    "start": 123,
+   "kind": "theorem"
+  },
+  "Submodule.nuclearENorm_starProjection": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Examples.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Examples",
+   "line": 87,
+   "end": 95,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Submodule.singularValue_starProjection": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Projection.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Projection",
+   "line": 37,
+   "end": 47,
+   "start": 34,
    "kind": "theorem"
   },
   "Submodule.subtractiveClosure_eq_self_iff": {
@@ -11689,6 +12537,30 @@
    "start": 69,
    "kind": "def"
   },
+  "TauCeti.GeneralizedLimit": {
+   "file": "TauCeti/Analysis/Normed/Order/GeneralizedLimit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.GeneralizedLimit",
+   "line": 79,
+   "end": 81,
+   "start": 77,
+   "kind": "structure"
+  },
+  "TauCeti.GeneralizedLimit.IsDilationInvariant": {
+   "file": "TauCeti/Analysis/Normed/Order/GeneralizedLimit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.GeneralizedLimit",
+   "line": 180,
+   "end": 181,
+   "start": 178,
+   "kind": "def"
+  },
+  "TauCeti.GeneralizedLimit.exists_isDilationInvariant": {
+   "file": "TauCeti/Analysis/Normed/Order/GeneralizedLimit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.GeneralizedLimit",
+   "line": 336,
+   "end": 338,
+   "start": 335,
+   "kind": "theorem"
+  },
   "TauCeti.GlobalNumberFields.exists_forall_algebraMap_mem_and_forall_norm_le_one": {
    "file": "TauCeti/NumberTheory/NumberField/Global/Approximation/Strong.lean",
    "module": "TauCeti.NumberTheory.NumberField.Global.Approximation.Strong",
@@ -11863,6 +12735,30 @@
    "line": 434,
    "end": 439,
    "start": 432,
+   "kind": "theorem"
+  },
+  "TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
+   "line": 491,
+   "end": 532,
+   "start": 487,
+   "kind": "theorem"
+  },
+  "TauCeti.HasMinMaxLowerBound.isLUB_singularValue": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
+   "line": 449,
+   "end": 453,
+   "start": 446,
+   "kind": "theorem"
+  },
+  "TauCeti.HasMinMaxLowerBound.of_completeSpace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
+   "line": 465,
+   "end": 478,
+   "start": 460,
    "kind": "theorem"
   },
   "TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le": {
@@ -13809,6 +14705,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "TauCeti.NuclearOperator.quotKerEquiv": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 478,
+   "end": 490,
+   "start": 476,
+   "kind": "def"
+  },
   "TauCeti.NumberField.Cubic23.adjoin_eq_top": {
    "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
    "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants",
@@ -14088,6 +14992,150 @@
    "end": 112,
    "start": 94,
    "kind": "theorem"
+  },
+  "TauCeti.OperatorGauge.completeSpace_carrier_of_lowerSemicontinuous": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Carrier.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Carrier",
+   "line": 294,
+   "end": 323,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.comp_mem_traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt",
+   "line": 151,
+   "end": 156,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.finiteSubmodule_traceClass_le_logarithmic": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 377,
+   "end": 383,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Modulus",
+   "line": 95,
+   "end": 97,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_comp_left_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family",
+   "line": 140,
+   "end": 149,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_comp_right_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family",
+   "line": 152,
+   "end": 165,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_logarithmic": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 211,
+   "end": 213,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_logarithmic_le_gauge_traceClass_div": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 367,
+   "end": 373,
+   "start": 366,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.gauge_modulus": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Modulus",
+   "line": 68,
+   "end": 75,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.hilbertSchmidt": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt",
+   "line": 69,
+   "end": 83,
+   "start": 66,
+   "kind": "def"
+  },
+  "TauCeti.OperatorIdealFamily.id_mem_finiteSubmodule_hilbertSchmidt_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/HilbertSchmidt/Identity.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt.Identity",
+   "line": 46,
+   "end": 50,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.isCompactOperator_of_mem_finiteSubmodule_logarithmic": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 339,
+   "end": 364,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.logarithmic": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 164,
+   "end": 201,
+   "start": 162,
+   "kind": "def"
+  },
+  "TauCeti.OperatorIdealFamily.logarithmic_isComplete": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Logarithmic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Logarithmic",
+   "line": 400,
+   "end": 401,
+   "start": 399,
+   "kind": "instance"
+  },
+  "TauCeti.OperatorIdealFamily.mem_finiteSubmodule_traceClass_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass",
+   "line": 86,
+   "end": 89,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.modulus_mem_finiteSubmodule_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Modulus.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Modulus",
+   "line": 79,
+   "end": 81,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass",
+   "line": 63,
+   "end": 68,
+   "start": 61,
+   "kind": "def"
+  },
+  "TauCeti.OperatorIdealFamily.traceClass_isComplete": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass",
+   "line": 92,
+   "end": 94,
+   "start": 91,
+   "kind": "instance"
   },
   "TauCeti.PDE.CaccioppoliAbove": {
    "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/DeGiorgiClass.lean",
@@ -16481,6 +17529,78 @@
    "start": 118,
    "kind": "theorem"
   },
+  "TauCeti.SNumbers.IsSNumberSequence": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Basic",
+   "line": 63,
+   "end": 85,
+   "start": 61,
+   "kind": "structure"
+  },
+  "TauCeti.SNumbers.IsSNumberSequence.eq_singularValue": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Uniqueness.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Uniqueness",
+   "line": 79,
+   "end": 93,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.SNumbers.IsSNumberSequence.le_singularValue": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Approximation.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Approximation",
+   "line": 67,
+   "end": 73,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.SNumbers.SNumberFamily": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Basic",
+   "line": 55,
+   "end": 57,
+   "start": 53,
+   "kind": "abbrev"
+  },
+  "TauCeti.SNumbers.isSNumberSequence_approximation": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Approximation.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Approximation",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "TauCeti.SNumbers.isSNumberSequence_kolmogorov": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Kolmogorov.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov",
+   "line": 294,
+   "end": 304,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "TauCeti.SNumbers.isStrictSNumberSequence_gelfand": {
+   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Gelfand.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand",
+   "line": 280,
+   "end": 289,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.SchattenClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 220,
+   "end": 221,
+   "start": 217,
+   "kind": "abbrev"
+  },
+  "TauCeti.SchattenClass.dense_setOf_rank_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
+   "line": 199,
+   "end": 209,
+   "start": 198,
+   "kind": "theorem"
+  },
   "TauCeti.SeqLowerSemicontinuousOn": {
    "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
    "module": "TauCeti.Topology.Semicontinuity.Sequences",
@@ -16791,6 +17911,86 @@
    "line": 62,
    "end": 73,
    "start": 58,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic",
+   "line": 84,
+   "end": 96,
+   "start": 81,
+   "kind": "structure"
+  },
+  "TauCeti.SymmetricGauge.enorm_le_opGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 105,
+   "end": 108,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.extend": {
+   "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic",
+   "line": 164,
+   "end": 165,
+   "start": 162,
+   "kind": "def"
+  },
+  "TauCeti.SymmetricGauge.extend_le_tsum": {
+   "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic",
+   "line": 203,
+   "end": 208,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.opGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 97,
+   "end": 98,
+   "start": 94,
+   "kind": "def"
+  },
+  "TauCeti.SymmetricGauge.opGauge_add_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 179,
+   "end": 187,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.opGauge_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 192,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.opGauge_comp_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 142,
+   "end": 146,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.opGauge_le_of_forall_kyFanGauge_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 159,
+   "end": 163,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.opGauge_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
+   "line": 118,
+   "end": 123,
+   "start": 116,
    "kind": "theorem"
   },
   "TauCeti.Symplectic.diagonalRootDatum": {
@@ -20449,6 +21649,14 @@
    "start": 421,
    "kind": "theorem"
   },
+  "TauCeti.absolutelySummingOperators": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 433,
+   "end": 439,
+   "start": 431,
+   "kind": "def"
+  },
   "TauCeti.ad_mem_derivationLieAlgebra": {
    "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
    "module": "TauCeti.Algebra.Lie.Derivation.Basic",
@@ -20969,6 +22177,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.coeFn_integralOperatorL2": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2",
+   "line": 274,
+   "end": 276,
+   "start": 271,
+   "kind": "theorem"
+  },
   "TauCeti.coe_padicTwoSquareClassRep": {
    "file": "TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean",
    "module": "TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo",
@@ -21031,6 +22247,38 @@
    "line": 60,
    "end": 63,
    "start": 58,
+   "kind": "theorem"
+  },
+  "TauCeti.completeSpace_schattenClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 376,
+   "end": 378,
+   "start": 375,
+   "kind": "instance"
+  },
+  "TauCeti.complexDixmierTrace_comp_comm": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 469,
+   "end": 483,
+   "start": 467,
+   "kind": "theorem"
+  },
+  "TauCeti.complexDixmierTrace_eq_zero_of_mem_traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 301,
+   "end": 310,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "TauCeti.complexDixmierTrace_of_isPositive": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 220,
+   "end": 227,
+   "start": 219,
    "kind": "theorem"
   },
   "TauCeti.contDiffOn_one_of_hasDerivAt_single": {
@@ -21327,6 +22575,38 @@
    "line": 69,
    "end": 75,
    "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.dixmierTrace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Basic",
+   "line": 100,
+   "end": 103,
+   "start": 96,
+   "kind": "def"
+  },
+  "TauCeti.dixmierTrace_add_of_isPositive": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 88,
+   "end": 138,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.dixmierTrace_diagonalCLM_eq_one": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Basic",
+   "line": 300,
+   "end": 307,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "TauCeti.dixmierTrace_eq_of_tendsto": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Basic",
+   "line": 159,
+   "end": 164,
+   "start": 157,
    "kind": "theorem"
   },
   "TauCeti.doubleGlueData": {
@@ -21823,6 +23103,14 @@
    "line": 300,
    "end": 305,
    "start": 296,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isKernelOperatorL2_iff": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/Kernel/HilbertSchmidt.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.HilbertSchmidt",
+   "line": 53,
+   "end": 60,
+   "start": 50,
    "kind": "theorem"
   },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
@@ -22860,6 +24148,14 @@
     "09XE"
    ]
   },
+  "TauCeti.hilbertSchmidtNorm_integralOperatorL2": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/HilbertSchmidt.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt",
+   "line": 87,
+   "end": 92,
+   "start": 85,
+   "kind": "theorem"
+  },
   "TauCeti.hypVolumeOfMetric": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Volume",
@@ -23027,6 +24323,22 @@
    "end": 263,
    "start": 259,
    "kind": "instance"
+  },
+  "TauCeti.integralOperatorL2": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2",
+   "line": 263,
+   "end": 269,
+   "start": 260,
+   "kind": "def"
+  },
+  "TauCeti.integralOperatorL2_injective": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/HilbertSchmidt.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt",
+   "line": 122,
+   "end": 126,
+   "start": 120,
+   "kind": "theorem"
   },
   "TauCeti.integral_ballGreenKernel_mul_eq_zero_of_norm_eq_one": {
    "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
@@ -23259,6 +24571,14 @@
    "end": 211,
    "start": 202,
    "kind": "def"
+  },
+  "TauCeti.isCompactOperator_of_schattenGauge_lt_top": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 345,
+   "end": 347,
+   "start": 344,
+   "kind": "theorem"
   },
   "TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight": {
    "file": "TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean",
@@ -24148,6 +25468,14 @@
    "start": 173,
    "kind": "theorem"
   },
+  "TauCeti.linearDixmierTrace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 451,
+   "end": 456,
+   "start": 448,
+   "kind": "def"
+  },
   "TauCeti.locallyFinite_smul_dirichletDomain": {
    "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
    "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
@@ -24252,6 +25580,14 @@
    "start": 234,
    "kind": "theorem"
   },
+  "TauCeti.mem_absolutelySummingOperators_one_iff": {
+   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic",
+   "line": 543,
+   "end": 570,
+   "start": 540,
+   "kind": "theorem"
+  },
   "TauCeti.mem_affineTranslationSubgroup_iff": {
    "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
    "module": "TauCeti.GroupTheory.SpecificGroups.Affine.Basic",
@@ -24284,6 +25620,14 @@
    "start": 135,
    "kind": "theorem"
   },
+  "TauCeti.mem_finiteSubmodule_schattenOperatorGauge_top_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 256,
+   "end": 258,
+   "start": 255,
+   "kind": "theorem"
+  },
   "TauCeti.mem_flowDomain_flowOf_iff": {
    "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Flow.Basic",
@@ -24306,6 +25650,14 @@
    "line": 182,
    "end": 192,
    "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_nuclearOperators_iff_exists_hasSum": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 421,
+   "end": 429,
+   "start": 419,
    "kind": "theorem"
   },
   "TauCeti.mem_range_powerSeries_of_dvd_sub": {
@@ -24506,6 +25858,14 @@
    "line": 323,
    "end": 332,
    "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_complexDixmierTrace_le_toReal_gauge_logarithmic": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear",
+   "line": 591,
+   "end": 595,
+   "start": 589,
    "kind": "theorem"
   },
   "TauCeti.norm_deriv_div_one_sub_norm_sq_le": {
@@ -24795,6 +26155,46 @@
    "end": 151,
    "start": 146,
    "kind": "theorem"
+  },
+  "TauCeti.nuclearGauge": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 225,
+   "end": 240,
+   "start": 220,
+   "kind": "def"
+  },
+  "TauCeti.nuclearGauge_comp_comp_le": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 307,
+   "end": 330,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "TauCeti.nuclearGauge_eq_iInf_tsum": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 408,
+   "end": 417,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "TauCeti.nuclearGauge_smulRight": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 348,
+   "end": 356,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.nuclearOperators": {
+   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
+   "line": 181,
+   "end": 182,
+   "start": 179,
+   "kind": "def"
   },
   "TauCeti.numClasses_alternatingGroupFourClassData": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
@@ -25244,6 +26644,134 @@
    "start": 80,
    "kind": "def"
   },
+  "TauCeti.schattenGauge": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 85,
+   "end": 88,
+   "start": 82,
+   "kind": "def"
+  },
+  "TauCeti.schattenGauge_add_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 154,
+   "end": 168,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_adjoint": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Invariance.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance",
+   "line": 133,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_comp_comp_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Invariance.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance",
+   "line": 110,
+   "end": 116,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_diagonalCLM_ofAntitone_of_ne_top": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Diagonal.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Diagonal",
+   "line": 38,
+   "end": 41,
+   "start": 36,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_diagonalCLM_one_div_add_one_lt_top_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Examples.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Examples",
+   "line": 43,
+   "end": 53,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_eq_tsum_of_ne_top": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 97,
+   "end": 100,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_id_of_finiteDimensional": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Projection.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection",
+   "line": 126,
+   "end": 130,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_id_of_not_finiteDimensional": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Projection.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection",
+   "line": 134,
+   "end": 138,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_le_liminf_schattenGauge_of_tendsto": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Compression.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Compression",
+   "line": 61,
+   "end": 85,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_le_of_le": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 313,
+   "end": 333,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_one": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass",
+   "line": 106,
+   "end": 111,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_smul": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale",
+   "line": 171,
+   "end": 186,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_starProjection": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Projection.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection",
+   "line": 93,
+   "end": 98,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_starProjection_of_not_finiteDimensional": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Projection.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection",
+   "line": 116,
+   "end": 122,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.schattenGauge_two": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/HilbertSchmidt.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.HilbertSchmidt",
+   "line": 31,
+   "end": 42,
+   "start": 29,
+   "kind": "theorem"
+  },
   "TauCeti.scott_isomorphism": {
    "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
    "module": "TauCeti.ModelTheory.Scott.Isomorphism",
@@ -25355,6 +26883,14 @@
    "end": 519,
    "start": 510,
    "kind": "def"
+  },
+  "TauCeti.singularValue_le_liminf_singularValue_of_tendsto": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/StrongConvergence.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.StrongConvergence",
+   "line": 84,
+   "end": 91,
+   "start": 82,
+   "kind": "theorem"
   },
   "TauCeti.sinh_hyperbolicDist": {
    "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
@@ -25756,6 +27292,38 @@
    "start": 552,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_schattenGauge_comp_of_tendsto_apply": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
+   "line": 102,
+   "end": 108,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_schattenGauge_comp_right_of_tendsto_adjoint_apply": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
+   "line": 112,
+   "end": 122,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_schattenGauge_sub_comp_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
+   "line": 126,
+   "end": 155,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_schattenGauge_sub_starProjection_comp_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Density.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density",
+   "line": 161,
+   "end": 174,
+   "start": 157,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn": {
    "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
    "module": "TauCeti.Analysis.Variational.MinimizingSequence",
@@ -25834,6 +27402,14 @@
    "line": 146,
    "end": 151,
    "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.trace_integralOperatorL2_comp_eq_integral_integral": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/Trace.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace",
+   "line": 107,
+   "end": 112,
+   "start": 104,
    "kind": "theorem"
   },
   "TauCeti.unitDiscAut": {
@@ -26049,6 +27625,14 @@
    "module": "TauCeti.LinearAlgebra.RootSystem.FundamentalDomain",
    "line": 87,
    "end": 88,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.weakLpNorm": {
+   "file": "TauCeti/Analysis/Normed/Lp/Weak.lean",
+   "module": "TauCeti.Analysis.Normed.Lp.Weak",
+   "line": 84,
+   "end": 86,
    "start": 83,
    "kind": "def"
   },
@@ -28283,6 +29867,46 @@
    "end": 312,
    "start": 309,
    "kind": "def"
+  },
+  "lp.diagonalCLM_mem_hilbertSchmidt_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Diagonal.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal",
+   "line": 57,
+   "end": 69,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "lp.diagonalCLM_ofAntitone_mem_traceClass_iff": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Diagonal.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal",
+   "line": 47,
+   "end": 53,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "lp.diagonalCLM_one_div_add_one_mem_hilbertSchmidt": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Examples.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Examples",
+   "line": 60,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "lp.diagonalCLM_one_div_add_one_notMem_traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Examples.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Examples",
+   "line": 70,
+   "end": 75,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "lp.singularValue_diagonalCLM": {
+   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Diagonal.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal",
+   "line": 77,
+   "end": 84,
+   "start": 74,
+   "kind": "theorem"
   },
   "maximalIntegralCurve": {
    "file": "TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean",

@@ -16029,12 +16029,28 @@
    "start": 158,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 425,
+   "end": 431,
+   "start": 425,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.exists_preimage_norm_le": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
    "line": 165,
    "end": 228,
    "start": 163,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.finite_dimensional_eigenspace": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 455,
+   "end": 460,
+   "start": 453,
    "kind": "theorem"
   },
   "ContinuousLinearMap.flipMultilinearEquiv": {
@@ -16530,6 +16546,14 @@
    "line": 412,
    "end": 419,
    "start": 412,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Spectrum",
+   "line": 435,
+   "end": 451,
+   "start": 433,
    "kind": "theorem"
   },
   "ContinuousLinearMap.orthogonal_ker": {
