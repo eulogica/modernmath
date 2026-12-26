@@ -20,15 +20,15 @@ additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
 [Roth's theorem and the corners theorem](#sec-corners-and-roth-theorem) and with
 [Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
 [Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
-the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](#sec-subset-sums), and
-[sets of very small doubling](#sec-very-small-doubling). In the sub-area 11Exx Forms and linear algebraic groups they treat
+the [additive energy](#sec-additive-energy), and [sets of very small doubling](#sec-very-small-doubling). Another page treats
+[subset sums and dissociated sets](#sec-subset-sums), the sets whose subset sums are all different. In the sub-area 11Exx Forms and linear algebraic groups the pages treat
 [sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
 treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
 quadratic field.
 
 In the sub-area 11Lxx Exponential sums and character sums the pages treat [Gauss sums and Jacobi sums](#sec-gauss-sums), with the
 Pólya–Vinogradov inequality. In the sub-area 11Mxx Zeta and $L$-functions: analytic theory they treat
-[Dirichlet series](#sec-dirichlet-series) with their Euler products, and the
+[Dirichlet series](#sec-dirichlet-series), with Euler products for multiplicative coefficients, and the
 [Riemann zeta function and the Dirichlet $L$-functions](#sec-riemann-zeta-dirichlet-l-functions) with their functional equations. In the
 sub-area 11Nxx Multiplicative number theory they treat Dirichlet's theorem on
 [prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).

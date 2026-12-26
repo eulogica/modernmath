@@ -27,7 +27,7 @@ with its sub-areas and subjects.
 
 % history
 
-Sequences in which each term is the sum of a fixed number of preceding terms, each multiplied by a constant, were treated
+Sequences whose general term is the sum of a fixed number of preceding terms, each multiplied by a constant, were treated
 by Cassini and by de Moivre, and used by Daniel Bernoulli and Euler to solve algebraic equations. Lagrange connected them
 with linear equations in finite differences, and expressed the general term by the powers of the roots of the characteristic
 equation when these roots are distinct (Chapter XVII, p. 407 of {cite}`Dickson1919`).
