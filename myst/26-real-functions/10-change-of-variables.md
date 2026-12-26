@@ -421,4 +421,5 @@ which points of the image are counted with their number of preimages (Theorem 3.
 
 The formalisation links on this page point to Mathlib: to `Mathlib/MeasureTheory/Function/Jacobian.lean`,
 `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, and `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean` (by
-Sébastien Gouëzel). Mathlib states the theorems for measurable sets and derivatives within a set, as on this page.
+Sébastien Gouëzel), and to `Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean` (by Yury Kudryashov,
+Patrick Massot, and Sébastien Gouëzel). Mathlib states the theorems for measurable sets and derivatives within a set, as on this page.

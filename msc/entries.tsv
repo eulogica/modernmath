@@ -196,9 +196,13 @@ stem	primary	secondary	note
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
+13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
+13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
+13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
+13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 14-algebraic-geometry/02-weierstrass-equations	14H52	11G05 14H20	singular points of cubic curves (14H20); elliptic curves over the rational numbers (11G05)
 14-algebraic-geometry/03-j-invariant	14H52	11G05 14H37	automorphisms of elliptic curves (14H37); quadratic twists (11G05)
@@ -232,6 +236,10 @@ stem	primary	secondary	note
 16-associative-rings/13-goldie	16P60	16U20	
 16-associative-rings/14-maschke	16S34	16D60	
 16-associative-rings/15-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
+16-associative-rings/24-coalgebras	16T15		coalgebra maps, tensor products, and quotients
+16-associative-rings/25-bialgebras	16T10		bialgebra structures, maps, and constructions
+16-associative-rings/26-hopf-algebras	16T05		convolution and antipodes
+16-associative-rings/27-group-like-elements	16T05		group-like elements and group algebras
 16-associative-rings/16-ore-localisation	16U20	16S85	
 16-associative-rings/17-topological-rings	16W80	13J10 54H13	
 16-associative-rings/18-near-rings	16Y30		
@@ -262,11 +270,15 @@ stem	primary	secondary	note
 18-category-theory/14-regular-categories	18E08	18E13	
 18-category-theory/15-left-heart-polish	18E10	03E15 22A05	judgement call: categorical or descriptive primary
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
+18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
+18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
@@ -336,9 +348,13 @@ stem	primary	secondary	note
 26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
 26-real-functions/08-functions-of-bounded-variation	26A45	26A46 28B05 26A42	absolutely continuous functions (26A46); the vector measure of a function of bounded variation (28B05); Stieltjes integrals (26A42)
 26-real-functions/09-derivatives-almost-everywhere	26A24	26A46 26A48 26A45 28A15	absolutely continuous functions (26A46); monotone functions (26A48); functions of bounded variation (26A45); differentiation of measures (28A15)
+26-real-functions/11-integrals-over-intervals	26A42	26A06 26A24 28A25	one-variable calculus (26A06); mean value theorems (26A24); integrals with respect to a measure (28A25)
+26-real-functions/12-improper-integrals	26A42	28A25 40A10	integrals over exhausting sequences of sets (28A25); convergence of integrals (40A10)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
+26-real-functions/13-divergence-theorem-on-boxes	26B20	26B12 30E20	the divergence of a vector field (26B12); integrals over the boundary of a rectangle in the complex plane (30E20)
+26-real-functions/14-curve-integrals	26B20	58A10 30E20	differential forms of degree one (58A10); integrals of holomorphic functions along curves (30E20)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
 28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	
@@ -442,6 +458,8 @@ stem	primary	secondary	note
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series
 40-sequences-series-summability/03-p-series	40A05		the p-series and the harmonic series
 41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
+41-approximations-and-expansions/02-peak-functions	41A35	28A25 41A10	integrals with respect to a measure (28A25); approximation by polynomials (41A10)
+41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 44-integral-transforms/01-laplace-transform	44A10	44A35 26A48	convolution as an integral transform (44A35); monotone functions, generalisations (26A48)

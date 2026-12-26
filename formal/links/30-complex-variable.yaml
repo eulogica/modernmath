@@ -1169,3 +1169,27 @@ thm:kleinian-thick-part:
       same radius have the same volume. The first theorem says that the intersection
       is bounded. It is also closed, so it is compact.
     checked: 2026-12-25
+
+# 11-cauchy-integral-formula, means over circles
+
+def:circle-mean:
+  - decl: [CircleIntegrable, Real.circleAverage]
+    match: definition
+    note: >-
+      The radius may be any real number. The mean is defined for every function,
+      and it is 0 if the function is not integrable over the circle.
+    checked: 2026-12-26
+
+prop:rules-for-circle-means:
+  - decl: [Real.circleAverage_add, Real.circleAverage_smul,
+      Real.circleAverage_const, Real.norm_circleAverage_le_circleAverage_norm,
+      ContinuousLinearMap.circleAverage_comp_comm, Real.circleAverage_mono,
+      Real.circleAverage_eq_integral_add,
+      Real.circleAverage_eq_circleAverage_zero_one,
+      Real.circleAverage_zero_one_congr_inv,
+      Real.circleAverage_eq_circleIntegral, Real.ContinuousOn.circleAverage]
+    match: same
+    note: >-
+      The first six are (1), the next is (2), the next two are (3),
+      circleAverage_eq_circleIntegral is (4), and the last is (5).
+    checked: 2026-12-26

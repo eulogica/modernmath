@@ -1331,6 +1331,16 @@ thm:monotone-substitution:
       derivative in place of its absolute value, and the last three are for a
       nonincreasing function.
     checked: 2026-12-26
+  - decl: [intervalIntegral.integral_deriv_smul_comp_of_deriv_nonneg,
+      intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonneg,
+      intervalIntegral.integral_deriv_smul_comp_of_deriv_nonpos,
+      intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonpos]
+    match: partial
+    note: >-
+      The versions for the integral between two points: the inner function is continuous on a
+      closed interval and differentiable at every point of the open interval, and its derivative
+      has a constant sign.
+    checked: 2026-12-26
 
 ex:polar-coordinates:
   - decl: [lintegral_comp_polarCoord_symm, integral_comp_polarCoord_symm,
@@ -1340,4 +1350,376 @@ ex:polar-coordinates:
       The first two are the formula for polar coordinates, with an integral over
       the set of the pairs (r, θ). The last is the integral of exp(−bx²) over
       the line, for a real number b.
+    checked: 2026-12-26
+
+# 11-integrals-over-intervals
+
+def:integral-between-two-points:
+  - decl: [IntervalIntegrable, intervalIntegral]
+    match: definition
+    note: >-
+      The functions are defined on all of ℝ, and the integral from a to b is the
+      difference of the integrals over (a, b] and over (b, a], one of which is
+      over the empty set. The measure is arbitrary.
+    checked: 2026-12-26
+
+prop:rules-for-integrals-between-two-points:
+  - decl: [intervalIntegral.integral_symm, intervalIntegral.integral_same,
+      intervalIntegral.integral_add, intervalIntegral.integral_smul,
+      ContinuousLinearMap.intervalIntegral_comp_comm,
+      intervalIntegral.integral_add_adjacent_intervals,
+      intervalIntegral.norm_integral_le_abs_integral_norm,
+      intervalIntegral.norm_integral_le_of_norm_le_const_ae,
+      intervalIntegral.integral_mono_ae_restrict,
+      intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt,
+      intervalIntegral.continuousOn_primitive_interval',
+      intervalIntegral.integral_comp_mul_add,
+      intervalIntegral.integral_comp_neg]
+    match: partial
+    note: >-
+      The first five are (1), the next is (2), the next two are (3), and the
+      next two are (4). The next is the continuity in the upper end point of
+      (5), and integral_comp_mul_add is (6). The integrals of even and odd
+      functions in (7) are not among the declarations; they follow from
+      integral_comp_neg and (2).
+    checked: 2026-12-26
+
+thm:first-fundamental-theorem-of-calculus:
+  - decl: [intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_right,
+      intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_left,
+      intervalIntegral.integral_hasDerivAt_right,
+      intervalIntegral.integral_sub_linear_isLittleO_of_tendsto_ae,
+      Continuous.integral_hasStrictDerivAt,
+      intervalIntegral.integral_hasFDerivAt]
+    match: same
+    note: >-
+      The functions are defined on all of ℝ, and strong measurability near the
+      point is a hypothesis. The first two are the one-sided derivatives of (1),
+      the next two are the two claims of (2), the next is (3), where the
+      derivative is even strict, and the last is (4).
+    checked: 2026-12-26
+
+lem:increments-bounded-by-integrals:
+  - decl: intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le
+    match: partial
+    note: >-
+      The right derivative is assumed to exist at every point of the open
+      interval, so there is no countable exceptional set.
+    checked: 2026-12-26
+
+thm:second-fundamental-theorem-of-calculus:
+  - decl: [intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le,
+      MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le,
+      intervalIntegral.integral_eq_sub_of_hasDerivAt,
+      intervalIntegral.integrableOn_deriv_right_of_nonneg,
+      intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto,
+      intervalIntegral.integral_deriv_of_contDiffOn_Icc]
+    match: partial
+    note: >-
+      The first is (1) for a function with a right derivative at every point of
+      the open interval, and the second is (1) for a function that is
+      differentiable outside a countable set. The case that joins the two, a
+      right derivative outside a countable set, is not a declaration. The next
+      is the version for a function that is differentiable at every point. Then
+      come (2) and (3), again without exceptional points; in (3) the two limits
+      are hypotheses. The last is the case of a continuously differentiable
+      function.
+    checked: 2026-12-26
+
+cor:displacement-and-speed:
+  - decl: [norm_sub_le_integral_of_norm_deriv_le_of_le,
+      norm_sub_le_mul_volume_of_norm_deriv_le_of_le,
+      sub_isBigO_norm_rpow_add_one_of_fderiv]
+    match: partial
+    note: >-
+      They are (1), (2), and (3) in this order. In the first two the function is
+      differentiable at every point of the open interval. The last one is stated
+      with the symbol O near the centre of the ball, so it does not give the
+      constant in (3).
+    checked: 2026-12-26
+
+thm:integration-by-parts-on-an-interval:
+  - decl: [intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDeriv_right,
+      intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right,
+      intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDerivAt]
+    match: partial
+    note: >-
+      The products are the multiplication by scalars and the product of a normed
+      algebra, in place of a bounded bilinear map. The right derivatives exist
+      at every point of the open interval.
+    checked: 2026-12-26
+
+thm:substitution-rule-for-integrals:
+  - decl: [intervalIntegral.integral_deriv_smul_comp''',
+      intervalIntegral.integral_deriv_smul_comp'',
+      intervalIntegral.integral_deriv_smul_comp']
+    match: partial
+    note: >-
+      In all of them the inner function has a derivative or a right derivative
+      at every point of the open interval. In the first one the outer function
+      is continuous on the image of the open interval, and the two functions
+      under the integral signs are integrable. In the other two the derivative
+      of the inner function is continuous.
+    checked: 2026-12-26
+
+thm:first-mean-value-theorem-for-integrals:
+  - decl: [exists_eq_const_mul_setIntegral_of_ae_nonneg,
+      exists_eq_const_mul_setIntegral_of_nonneg,
+      exists_eq_const_mul_intervalIntegral_of_ae_nonneg,
+      exists_eq_const_mul_intervalIntegral_of_nonneg,
+      exists_eq_interval_average]
+    match: same
+    note: >-
+      The first two are (1), and the others are (2). In the last one, which is
+      about the mean value of a continuous function, the point can be chosen in
+      the open interval.
+    checked: 2026-12-26
+
+thm:second-mean-value-theorem-for-integrals:
+  - decl: [exists_eq_const_mul_intervalIntegral_of_nonneg_of_antitoneOn,
+      exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_antitoneOn,
+      exists_eq_const_mul_intervalIntegral_of_nonneg_of_monotoneOn,
+      exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_monotoneOn]
+    match: partial
+    note: >-
+      The first is (1), the second is (2), and the last two are the versions for
+      a nondecreasing function in (3). The last formula of (3), for a monotone
+      function that may take negative values, is not among the declarations.
+    checked: 2026-12-26
+
+prop:integrals-of-periodic-functions:
+  - decl: [Function.Periodic.intervalIntegrable,
+      Function.Periodic.intervalIntegral_add_eq,
+      Function.Periodic.intervalIntegral_add_zsmul_eq,
+      Function.Periodic.tendsto_atTop_intervalIntegral_of_pos,
+      AddCircle.measureSpace, AddCircle.measurePreserving_mk,
+      AddCircle.integral_preimage, AddCircle.intervalIntegral_preimage]
+    match: partial
+    note: >-
+      The first three are (1), and the next is the last claim of (2). The other
+      claims of (2) are not among the declarations. The last four are (3):
+      AddCircle is the quotient of ℝ by the multiples of the period, and its
+      measure is the Haar measure whose total mass is the period.
+    checked: 2026-12-26
+
+# 12-improper-integrals
+
+def:exhausting-sequence-of-measurable-sets:
+  - decl: MeasureTheory.AECover
+    match: definition
+    note: >-
+      The sets are indexed by a set with a filter, for example by the real
+      numbers that tend to infinity. A sequence is a special case.
+    checked: 2026-12-26
+
+thm:integrals-over-exhausting-sequences:
+  - decl: [MeasureTheory.AECover.lintegral_tendsto_of_countably_generated,
+      MeasureTheory.AECover.integral_tendsto_of_countably_generated,
+      MeasureTheory.AECover.integrable_of_integral_norm_bounded,
+      MeasureTheory.AECover.comp_tendsto]
+    match: general
+    note: >-
+      The sets are indexed by a set with a countably generated filter, and the
+      measure is arbitrary. The first three are (1), (2), and (3). In the third
+      one the bound holds eventually; the last one allows it to be applied to a
+      subsequence.
+    checked: 2026-12-26
+
+prop:absolutely-convergent-improper-integrals:
+  - decl: [MeasureTheory.intervalIntegral_tendsto_integral,
+      MeasureTheory.intervalIntegral_tendsto_integral_Ioi,
+      MeasureTheory.intervalIntegral_tendsto_integral_Iic,
+      MeasureTheory.integrable_of_intervalIntegral_norm_bounded,
+      MeasureTheory.integrableOn_Ioi_of_intervalIntegral_norm_bounded,
+      MeasureTheory.integrableOn_Iic_of_intervalIntegral_norm_bounded,
+      MeasureTheory.integrableOn_Ioc_of_intervalIntegral_norm_bounded]
+    match: partial
+    note: >-
+      Mathlib has no name for an improper integral. The first three say that the
+      integrals of an integrable function over intervals converge to the
+      integral, and the last four that a function is integrable if the integrals
+      of its norm are bounded. They give (2) and (3), for the line, for
+      half-lines, and for bounded intervals. The criterion (1) is not among the
+      declarations.
+    checked: 2026-12-26
+
+thm:fundamental-theorem-for-improper-integrals:
+  - decl: [MeasureTheory.integral_Ioi_of_hasDerivAt_of_tendsto,
+      MeasureTheory.integral_Iic_of_hasDerivAt_of_tendsto,
+      MeasureTheory.integral_of_hasDerivAt_of_tendsto,
+      MeasureTheory.integrableOn_Ioi_deriv_of_nonneg,
+      MeasureTheory.integral_Ioi_of_hasDerivAt_of_nonneg,
+      MeasureTheory.tendsto_zero_of_hasDerivAt_of_integrableOn_Ioi,
+      MeasureTheory.integral_eq_zero_of_hasDerivAt_of_integrable]
+    match: partial
+    note: >-
+      The functions are differentiable at every point, the derivative is
+      integrable, and the interval is a half-line or the line. The first three
+      are the formula of (1), the next two are (2), and the last two are (3) and
+      (4). The equivalence in (1) for improper integrals that do not converge
+      absolutely is not among the declarations.
+    checked: 2026-12-26
+
+thm:integration-by-parts-for-improper-integrals:
+  - decl: [MeasureTheory.integral_bilinear_hasDerivAt_right_eq_sub,
+      MeasureTheory.integral_bilinear_hasDerivAt_right_eq_neg_left_of_integrable,
+      MeasureTheory.integral_Ioi_mul_deriv_eq_deriv_mul,
+      MeasureTheory.integral_Iic_mul_deriv_eq_deriv_mul]
+    match: partial
+    note: >-
+      The functions are differentiable at every point, and both products under
+      the integral signs are integrable. The first is (1) on the line and the
+      second is (2), for a continuous bilinear map. The last two are (1) on
+      half-lines, for the product of a normed algebra.
+    checked: 2026-12-26
+
+thm:substitution-in-improper-integrals:
+  - decl: [MeasureTheory.integral_deriv_smul_comp_Ioi,
+      MeasureTheory.integral_comp_mul_deriv_Ioi]
+    match: partial
+    note: >-
+      The interval is the half-line from a to infinity, the inner function is
+      continuous at a and has a right derivative at every later point, and the
+      two functions under the integral signs are integrable. The convergence of
+      one integral is not derived from that of the other one.
+    checked: 2026-12-26
+
+cor:substitution-by-powers-and-exponentials:
+  - decl: [MeasureTheory.integral_comp_rpow_Ioi,
+      MeasureTheory.integrableOn_Ioi_comp_rpow_iff,
+      MeasureTheory.integral_comp_mul_left_Ioi,
+      MeasureTheory.integral_comp_exp, MeasureTheory.integrable_comp_exp]
+    match: same
+    note: >-
+      The first two are (1), the next is (2) on a half-line that starts at any
+      point, and the last two are (3).
+    checked: 2026-12-26
+
+thm:comparison-with-integrable-functions:
+  - decl: [MeasureTheory.LocallyIntegrable.integrable_of_isBigO_cocompact,
+      MeasureTheory.LocallyIntegrableOn.integrableOn_of_isBigO_atTop,
+      integrable_of_isBigO_exp_neg, integrableOn_exp_neg_smul_of_isBigO_exp]
+    match: partial
+    note: >-
+      The bounds are written with the symbol O. The first is (1), for a function
+      that is integrable near every point, and the second is its version for a
+      half-line, from which the case of powers in (2) follows. The third is the
+      case of an exponential function in (2), for a continuous real function,
+      and the last is (3). The case (4) of a function on (0, b] is not among the
+      declarations.
+    checked: 2026-12-26
+
+# 13-divergence-theorem-on-boxes
+
+lem:tagged-subdivisions-of-boxes:
+  - decl: [BoxIntegral.Box.exists_taggedPartition_isHenstock_isSubordinate_homothetic,
+      BoxIntegral.Prepartition.card_filter_mem_Icc_le]
+    match: same
+    note: >-
+      A box of Mathlib is a product of half-open intervals, so that the boxes of
+      a subdivision are disjoint; the points belong to the closures.
+      IsSubordinate says that a box of the subdivision lies in the closed ball
+      around its point whose radius is the value of the given function there.
+      The lengths of the edges of a box are those of the given box divided by a
+      power of 2. The second declaration is (2), where the boxes are closed.
+    checked: 2026-12-26
+
+thm:divergence-theorem-on-boxes:
+  - decl: [MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable,
+      MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable',
+      MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable_of_equiv]
+    match: same
+    note: >-
+      The number of the variables is written n + 1. The first is for a map with
+      values in the product of n + 1 copies of the space, the second for a
+      family of n + 1 maps, and the third for a space that is identified with
+      the space of the coordinates.
+    checked: 2026-12-26
+
+cor:green-theorem-for-rectangles:
+  - decl: [MeasureTheory.integral_divergence_prod_Icc_of_hasFDerivAt_off_countable_of_le,
+      MeasureTheory.integral2_divergence_prod_of_hasFDerivAt_off_countable]
+    match: same
+    note: >-
+      They are stated for the divergence of a pair (f, g) of functions of two
+      variables. The corollary is the case f = q and g = -p. The second one has
+      iterated integrals between two points.
+    checked: 2026-12-26
+
+cor:complex-form-of-green-theorem:
+  - decl: [Complex.integral_boundary_rect_of_hasFDerivAt_real_off_countable,
+      Complex.integral_boundary_rect_of_continuousOn_of_hasFDerivAt_real,
+      Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable]
+    match: same
+    note: >-
+      The rectangle is given by two opposite corners. The first is the formula,
+      the second is its version without exceptional points, and the third is the
+      last claim.
+    checked: 2026-12-26
+
+# 14-curve-integrals
+
+def:curve-integral:
+  - decl: [curveIntegral, CurveIntegrable, curveIntegralFun]
+    match: definition
+    note: >-
+      A path is a continuous map on [0, 1] with given end points. The integral
+      is defined for every such path and every one-form, and it is 0 if the
+      function under the integral sign, curveIntegralFun, is not integrable. The
+      scalars are the real or the complex numbers.
+    checked: 2026-12-26
+
+prop:rules-for-curve-integrals:
+  - decl: [curveIntegral_add, curveIntegral_smul,
+      norm_curveIntegral_segment_le, curveIntegral_symm, curveIntegral_trans]
+    match: partial
+    note: >-
+      The first two are (1), the third is (2) for a segment, and the last two
+      are (3): the reversed path, and the path that is composed of two paths.
+      The change of the parameter in (4) and the formula in (5) are not among
+      the declarations.
+    checked: 2026-12-26
+
+lem:derivative-of-the-segment-integral:
+  - decl: [HasFDerivAt.curveIntegral_segment_source,
+      HasFDerivAt.curveIntegral_segment_source',
+      HasFDerivWithinAt.curveIntegral_segment_source]
+    match: same
+    note: >-
+      The first is for a one-form that is continuous on the whole space, the
+      second for one that is continuous near the point, and the third is
+      relative to a convex set.
+    checked: 2026-12-26
+
+thm:poincare-lemma-for-one-forms:
+  - decl: [Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric,
+      Convex.exists_forall_hasFDerivWithinAt_of_fderivWithin_symmetric,
+      Convex.hasFDerivWithinAt_curveIntegral_segment_of_hasFDerivWithinAt_symmetric]
+    match: partial
+    note: >-
+      The set is convex and not only star-shaped. The first is for open convex
+      sets. The other two are for arbitrary convex sets, where the condition on
+      the derivatives is only for vectors that are tangent to the set, and the
+      last says that the integral along the segments from a point is a
+      primitive.
+    checked: 2026-12-26
+
+thm:homotopy-invariance-of-curve-integrals:
+  - decl: [ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt_off_countable,
+      ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt,
+      ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_diffContOnCl]
+    match: partial
+    note: >-
+      They are (1) for a homotopy that is twice continuously differentiable, and
+      the one-form need only be differentiable on a set that contains the image
+      of the open square. The first one allows countably many exceptional
+      points.
+    checked: 2026-12-26
+
+cor:homotopy-form-of-cauchy-theorem:
+  - decl: Convex.exists_forall_hasDerivWithinAt
+    match: partial
+    note: >-
+      This is the existence of a primitive in (2) for a function on a convex
+      set.
     checked: 2026-12-26

@@ -17,11 +17,14 @@ sub-areas and subjects.
 the Chinese remainder theorem, local rings, and localisation](#sec-prime-ideals-and-localisation),
 and [associated prime ideals and primary decomposition](#sec-primary-decomposition). *13Bxx
 Commutative ring extensions* treats [integral elements, integrally closed domains, and the prime
-ideals of integral extensions](#sec-integral-extensions). *13Exx Chain conditions* treats [Noetherian
+ideals of integral extensions](#sec-integral-extensions), and [adic completion of rings and modules](#sec-adic-completion). *13Cxx Theory of modules and ideals in commutative rings* treats [Krull dimension and
+the height of prime ideals](#sec-krull-dimension-of-rings), and [faithfully flat
+modules](#sec-faithfully-flat-modules). *13Exx Chain conditions* treats [Noetherian
 rings, their minimal prime ideals, commutative Artinian rings, and Krull's intersection
 theorem](#sec-commutative-noetherian-rings). *13Fxx Arithmetic rings and polynomial rings* treats
 [discrete valuation rings and Dedekind domains](#sec-dedekind-domains), and [Noether's normalisation
 theorem, Hilbert's Nullstellensatz, and Jacobson rings](#sec-nullstellensatz).
+*13Nxx Differential algebra* treats [derivations and Kähler differentials](#sec-kaehler-differentials).
 
 The area is the commutative part of the area [Associative rings and
 algebras](#sec-about-associative-rings). For a commutative ring the prime ideals treated here are
