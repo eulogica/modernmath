@@ -230,9 +230,9 @@ $-\infty$ and at $\infty$. There is exactly one vector measure $\mu_f$ on the Bo
 \begin{enumerate}
 \item We have $\mu_f(\{a\})=f(a+)-f(a-)$ for $a\in\mathbb{R}$, and
   \[
-  \mu_f([a,b])=f(b+)-f(a-),\quad\mu_f([a,b))=f(b-)-f(a-)\ (a\leq b),\quad\mu_f((a,b))=f(b-)-f(a+)\ (a<b).
+  \mu_f([a,b])=f(b+)-f(a-)\quad\text{and}\quad\mu_f([a,b))=f(b-)-f(a-)\qquad\text{for }a\leq b.
   \]
-  Moreover $\mu_f((-\infty,b])=f(b+)-f(-\infty)$ and $\mu_f(\mathbb{R})=f(\infty)-f(-\infty)$.
+  Moreover $\mu_f((a,b))=f(b-)-f(a+)$ for $a<b$, $\mu_f((-\infty,b])=f(b+)-f(-\infty)$, and $\mu_f(\mathbb{R})=f(\infty)-f(-\infty)$.
 \item The variation $|\mu_f|$ is a finite measure. If $f^+$ denotes the function $t\mapsto f(t+)$, then $|\mu_f|((a,b])=V(f^+;[a,b])$ for
   $a\leq b$. If $f$ is right-continuous, then $|\mu_f|((a,b])=V(f;[a,b])$.
 \item $|\mu_f|(J)\leq V(f;J)$ for every open interval $J\subseteq\mathbb{R}$.
@@ -493,8 +493,11 @@ $g=g^+$ almost everywhere for $|\mu_f|$.
   $\sum_kt_k$ diverges.
 \item Let $c_0(x)=x$ for $x\in[0,1]$, and let
   \[
-  c_{n+1}(x)=\tfrac12c_n(3x)\ \ (0\leq x\leq\tfrac13),\quad c_{n+1}(x)=\tfrac12\ \ (\tfrac13\leq x\leq\tfrac23),\quad
-  c_{n+1}(x)=\tfrac12+\tfrac12c_n(3x-2)\ \ (\tfrac23\leq x\leq1).
+  c_{n+1}(x)=\begin{cases}
+  \tfrac12c_n(3x)&\text{if }0\leq x\leq\tfrac13,\\
+  \tfrac12&\text{if }\tfrac13\leq x\leq\tfrac23,\\
+  \tfrac12+\tfrac12c_n(3x-2)&\text{if }\tfrac23\leq x\leq1.
+  \end{cases}
   \]
   These functions are continuous and nondecreasing, with $c_n(0)=0$ and $c_n(1)=1$, and $\sup|c_{n+1}-c_n|\leq2^{-n}$. So they converge
   uniformly to a continuous nondecreasing function $c$, the \emph{Cantor function}, which is of bounded variation. It is not absolutely

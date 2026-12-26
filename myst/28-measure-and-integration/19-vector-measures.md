@@ -208,8 +208,8 @@ $\mu$, written $m\ll\mu$, if $m(A)=0$ for every measurable set $A$ with $\mu(A)=
 Let $m$ be a vector measure on $X$ with values in $E$, and let $\mu$ be a measure on $X$.
 
 1. $m\ll\mu$ if and only if $|m|\ll\mu$.
-1. Let $\mu$ be finite. Then $m\ll\mu$ if and only if for every $\varepsilon>0$ there is a $\delta>0$ such that $\|m(A)\|<\varepsilon$
-   for every measurable set $A$ with $\mu(A)<\delta$.
+1. $m\ll\mu$ if and only if for every $\varepsilon>0$ there is a $\delta>0$ such that $\|m(A)\|<\varepsilon$ for every measurable set
+   $A$ with $\mu(A)<\delta$.
 :::
 
 :::{prf:proof}
