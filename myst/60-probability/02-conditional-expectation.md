@@ -579,9 +579,11 @@ Kolmogorov defined conditional probabilities and conditional expectations in gen
 variable $y$ and an arbitrary function $u$ on the probability space, and calls a function of $u$ that satisfies the equation of the
 definition for the sets $\{u\in A\}$ the conditional expectation of $y$ for known value of $u$. He proves that it exists and is unique
 with the theorem that Nikodym had published in 1930, and he proves that it is linear and has the tower property (Chapter V, §§1
-and 4, pp. 47–54 of {cite}`Kolmogorov1950`). According to Kallenberg, the general form for arbitrary $\sigma$-algebras is due to Doob, in his book
-of 1953, after an extension by Halmos in 1950, and the approach by projections in Hilbert space is essentially due to von Neumann, in 1940
-(Historical Notes, p. 859 of {cite}`Kallenberg2021`). We have not seen the works of Doob, Halmos, and von Neumann.
+and 4, pp. 47–54 of {cite}`Kolmogorov1950`). Halmos defined in his book of 1950
+the conditional expectation of an integrable function given the value of a measurable map into an arbitrary measurable space
+(§48, p. 209 of {cite}`Halmos1950`). According to Kallenberg, the general form for arbitrary $\sigma$-algebras is due to
+Doob, in his book of 1953, and the approach by projections in Hilbert space is essentially due to von Neumann, in 1940
+(Historical Notes, p. 859 of {cite}`Kallenberg2021`). We have not seen the works of Doob and von Neumann.
 
 The text follows Billingsley (Section 34 of {cite}`Billingsley1995`), Cohn (Section 10.4 of {cite}`Cohn2013`), and Fremlin
 (Section 233 of {cite}`Fremlin2003`) for real functions, and Diestel and Uhl (Section V.1 of {cite}`DiestelUhl1977`) for functions with values in a

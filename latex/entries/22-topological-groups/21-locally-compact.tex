@@ -45,6 +45,27 @@ compact; in the compact case the Haar measure is normalised to be a
 probability measure.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:existence-of-haar-measure, thm:uniqueness-of-haar-measure, prop:haar-measure-properties, prop:haar-measure-compact-abelian,
+  thm:tonelli, prop:lc-polish, thm:locally-compact-sigma-compact, ex:haar-measures}
+The space $G$ has a countable base, and so it is $\sigma$-compact. A left Haar measure exists by
+Theorem~\ref{thm:existence-of-haar-measure}. It is finite on the compact sets and hence $\sigma$-finite, and it is positive on the
+nonempty open sets by Proposition~\ref{prop:haar-measure-properties}(1). If $\mu$ is a measure as in the statement, then it is a
+multiple of this Haar measure by Theorem~\ref{thm:uniqueness-of-haar-measure}(1), and the factor is not $0$ because $\mu(G)>0$. The map
+$x\mapsto x^{-1}$ gives the
+statement for right invariant measures. Example~\ref{ex:haar-measures}(3) is a group for which the two are distinct, and for abelian and
+compact groups they coincide by Proposition~\ref{prop:haar-measure-compact-abelian}(1).
+
+It remains to show that a left Haar measure $\mu$ and a right Haar measure $\varrho$ have the same null sets. Let $A$ be a Borel set.
+By Tonelli's theorem
+\[
+\int\varrho(Ax^{-1})\,d\mu(x)=\int\int1_A(yx)\,d\varrho(y)\,d\mu(x)=\int\mu(y^{-1}A)\,d\varrho(y) .
+\]
+The left-hand side is $\varrho(A)\mu(G)$ and the right-hand side is $\mu(A)\varrho(G)$, where $0\cdot\infty=0$. Since $\mu(G)$ and
+$\varrho(G)$
+are positive, $\varrho(A)=0$ if and only if $\mu(A)=0$.
+\end{proof}
+
 \begin{proposition}\label{prop:lc-cli}
 \uses{prop:lc-polish, def:cli, prop:tsi-examples}
 \source{\cite[Exercise~2.2.5]{Gao2009}; \cite[Section~1]{Malicki2011};

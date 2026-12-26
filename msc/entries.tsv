@@ -333,9 +333,15 @@ stem	primary	secondary	note
 28-measure-and-integration/16-locally-integrable-functions	28A25	28C15	functions on topological spaces (28C15)
 28-measure-and-integration/17-signed-and-complex-measures	28A10	28A33 28A15	spaces of measures (28A33); measures with densities (28A15)
 28-measure-and-integration/18-radon-nikodym-theorem	28A15	28A10 28A33	signed and complex measures (28A10); the distance in total variation (28A33)
+28-measure-and-integration/24-kolmogorov-extension	28A35	60G05 28C20	the existence of stochastic processes (60G05); measures on infinite products (28C20)
+28-measure-and-integration/25-hausdorff-measures	28A78	28A80	the Cantor set (28A80)
+28-measure-and-integration/26-volumes-in-finite-dimensional-spaces	28A75	26B15 51M25	integrals in several variables (26B15); volumes of balls and parallelepipeds (51M25)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 28-measure-and-integration/19-vector-measures	28B05	46G10 28A33	measures with values in Banach spaces (46G10)
 28-measure-and-integration/20-integrals-for-vector-measures	28B05	46G10 28A35	measures with values in Banach spaces (46G10); products of measures (28A35)
+28-measure-and-integration/21-regular-measures	28C15	28A05 46E30	Borel sets (28A05); integrable functions and semicontinuous functions (46E30)
+28-measure-and-integration/22-riesz-markov-kakutani	28C05	46E27 28C15	spaces of measures as dual spaces (46E27); regular measures (28C15)
+28-measure-and-integration/23-haar-measure	28C10	22C05 43A05	compact groups (22C05); measures on groups (43A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)

@@ -2120,3 +2120,497 @@ thm:fubini-vector-measures:
       for bilinear maps with a condition of associativity, which contains the
       case of complex scalars.
     checked: 2026-12-26
+
+# 21-regular-measures
+
+def:regular-measure:
+  - decl: [MeasureTheory.Measure.OuterRegular,
+      MeasureTheory.Measure.WeaklyRegular, MeasureTheory.Measure.Regular,
+      MeasureTheory.Measure.InnerRegular]
+    match: definition
+    note: >-
+      These are (1) to (4). The space need not be a Hausdorff space.
+      Approximation from inside means that for every r below the measure of the
+      set there is a compact, or closed, subset whose measure is greater than r.
+    checked: 2026-12-26
+
+prop:regular-measures:
+  - decl: [MeasurableSet.measure_eq_iSup_isCompact_of_ne_top,
+      MeasurableSet.exists_isCompact_sdiff_lt,
+      MeasureTheory.Measure.Regular.smul,
+      MeasureTheory.Measure.Regular.restrict_of_measure_ne_top,
+      MeasureTheory.Measure.OuterRegular.ext_isOpen,
+      MeasureTheory.Measure.Regular.map]
+    match: partial
+    note: >-
+      The first is (1) for a set of finite measure, and the second is the
+      compact set of (2). The next two are (4), the fifth is the second
+      statement of (5), and the last is (6). Statement (3) and the first
+      statement of (5) are not among them.
+    checked: 2026-12-26
+
+lem:regularity-from-open-sets:
+  - decl: MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite
+    match: partial
+    note: >-
+      This is the last statement, that the measure is weakly regular.
+    checked: 2026-12-26
+
+thm:regularity-metrizable:
+  - decl: [MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_of_isFiniteMeasure,
+      MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_secondCountable_of_locallyFinite,
+      MeasureTheory.Measure.Regular.of_sigmaCompactSpace_of_isLocallyFiniteMeasure]
+    match: partial
+    note: >-
+      The first two are the weak regularity in (1) for finite measures and for
+      locally finite measures on spaces with a countable base, and the last is
+      (2). They hold for pseudometrizable spaces.
+    checked: 2026-12-26
+
+thm:tightness-polish:
+  - decl: [MeasureTheory.exists_isCompact_closure_measure_compl_lt,
+      MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite,
+      MeasureTheory.instInnerRegularCompactLTTopOfIsCompletelyPseudoMetrizableSpace]
+    match: partial
+    note: >-
+      The first two are (1): a set with compact closure whose complement has
+      small measure, and the inner regularity. The last is (2) for a set of
+      finite measure. The spaces may be pseudometrizable.
+    checked: 2026-12-26
+
+def:strictly-positive-measure:
+  - decl: MeasureTheory.Measure.IsOpenPosMeasure
+    match: definition
+    note: >-
+      The condition is that the measure of a nonempty open set is not 0.
+    checked: 2026-12-26
+
+prop:strictly-positive-measures:
+  - decl: [MeasureTheory.Measure.dense_of_ae,
+      MeasureTheory.Measure.interior_eq_empty_of_null,
+      MeasureTheory.Measure.eq_of_ae_eq, IsNowhereDense.of_isClosed_null,
+      IsMeagre.of_isSigmaCompact_null,
+      MeasureTheory.Measure.AbsolutelyContinuous.isOpenPosMeasure,
+      MeasureTheory.Measure.support_eq_univ]
+    match: partial
+    note: >-
+      The first two are (1), the third is (2), and the next two are (3), where
+      the second of them assumes that the null set is a countable union of
+      compact sets. The sixth is (4). The last is one direction of the statement
+      on the support.
+    checked: 2026-12-26
+
+prop:self-supporting-sets:
+  - decl: [MeasureTheory.Measure.exists_isOpen_everywherePosSubset_eq_sdiff,
+      MeasureTheory.Measure.everywherePosSubset_ae_eq_of_measure_ne_top,
+      MeasureTheory.Measure.isEverywherePos_everywherePosSubset_of_measure_ne_top,
+      MeasureTheory.Measure.support_mem_ae_of_regular]
+    match: partial
+    note: >-
+      The set A₀ is everywherePosSubset. The first three are (1), (2), and (3),
+      the last two of them for a set of finite measure. The last declaration is
+      the statement on the support.
+    checked: 2026-12-26
+
+thm:vitali-caratheodory:
+  - decl: [MeasureTheory.exists_lt_lowerSemicontinuous_integral_lt,
+      MeasureTheory.exists_upperSemicontinuous_lt_integral_gt,
+      MeasureTheory.exists_le_lowerSemicontinuous_lintegral_ge,
+      MeasureTheory.exists_upperSemicontinuous_le_integral_le]
+    match: partial
+    note: >-
+      The first two are the statement with strict inequalities for σ-finite
+      measures, with values in the extended real numbers and with the integrals
+      of the two functions compared with that of f separately. The other two are
+      for nonnegative functions, without strict inequalities.
+    checked: 2026-12-26
+
+thm:measures-determined-by-continuous-functions:
+  - decl: [MeasureTheory.ext_of_forall_lintegral_eq_of_IsFiniteMeasure,
+      Measure.ext_of_integral_mul_boundedContinuousFunction,
+      Measure.eq_prod_of_integral_mul_boundedContinuousFunction]
+    match: partial
+    note: >-
+      These are (1), (2), and (3), for spaces in which the indicator functions
+      of the closed sets are limits of decreasing sequences of bounded
+      continuous functions; metrizable spaces have this property. In the last
+      two the functions f and g range over all bounded continuous real
+      functions.
+    checked: 2026-12-26
+
+# 22-riesz-markov-kakutani
+
+def:content-on-compact-sets:
+  - decl: [MeasureTheory.Content, MeasureTheory.Content.ContentRegular]
+    match: definition
+    note: >-
+      The first is the notion of a content, with values in the nonnegative real
+      numbers, on an arbitrary topological space. The second is the regularity.
+    checked: 2026-12-26
+
+thm:measure-from-content:
+  - decl: [MeasureTheory.Content.outerMeasure,
+      MeasureTheory.Content.outerMeasure_eq_iInf,
+      MeasureTheory.Content.borel_le_caratheodory,
+      MeasureTheory.Content.measure, MeasureTheory.Content.regular,
+      MeasureTheory.Content.outerMeasure_interior_compacts,
+      MeasureTheory.Content.le_outerMeasure_compacts,
+      MeasureTheory.Content.measure_eq_content_of_regular]
+    match: same
+    note: >-
+      The first two are the outer measure and its formula, the next three are
+      the measurability of the Borel sets, the measure, and its regularity, and
+      the next two are the inequalities for a compact set. The last is the
+      statement for a regular content.
+    checked: 2026-12-26
+
+thm:riesz-markov-kakutani:
+  - decl: [RealRMK.rieszMeasure, RealRMK.integral_rieszMeasure,
+      RealRMK.regular_rieszMeasure,
+      MeasureTheory.Measure.ext_of_integral_eq_on_compactlySupported,
+      RealRMK.rieszMeasure_integralPositiveLinearMap,
+      RealRMK.integralPositiveLinearMap_rieszMeasure]
+    match: partial
+    note: >-
+      The first three are the existence of the regular measure, the fourth is
+      its uniqueness, and the last two say that the two maps between functionals
+      and regular measures are inverse to each other. The formulas for the
+      measures of compact and of open sets are not among them.
+    checked: 2026-12-26
+
+cor:regular-measure-same-integrals:
+  - decl: MeasureTheory.Measure.exists_regular_eq_of_compactSpace
+    match: partial
+    note: >-
+      This is the existence for a finite measure on a compact space. The
+      inequalities between the two measures are not stated.
+    checked: 2026-12-26
+
+# 23-haar-measure
+
+def:haar-measure:
+  - decl: [MeasureTheory.Measure.IsHaarMeasure,
+      MeasureTheory.Measure.IsMulLeftInvariant,
+      MeasureTheory.Measure.IsMulRightInvariant]
+    match: definition
+    note: >-
+      IsHaarMeasure requires that the measure is left invariant, finite on the
+      compact sets, and positive on the nonempty open sets. Regularity is not
+      required there; it is a separate assumption.
+    checked: 2026-12-26
+
+thm:existence-of-haar-measure:
+  - decl: [MeasureTheory.Measure.haarMeasure,
+      MeasureTheory.Measure.isHaarMeasure_haarMeasure,
+      MeasureTheory.Measure.regular_haarMeasure,
+      MeasureTheory.Measure.haarMeasure_self]
+    match: partial
+    note: >-
+      The first is the left Haar measure for a compact set with nonempty
+      interior, the next two say that it is a Haar measure and regular, and the
+      last that the compact set has measure 1. Right Haar measures are not among
+      them.
+    checked: 2026-12-26
+
+prop:haar-measure-properties:
+  - decl: [MeasureTheory.isOpenPosMeasure_of_mulLeftInvariant_of_regular,
+      MeasureTheory.measure_univ_of_isMulLeftInvariant]
+    match: partial
+    note: >-
+      The first is the first claim of (1) for a regular measure, and the second
+      is one direction of (2): the measure of a group that is not compact is
+      infinite. Statement (3) is not among them.
+    checked: 2026-12-26
+
+lem:translated-integrals-continuous:
+  - decl: MeasureTheory.continuous_integral_apply_inv_mul
+    match: partial
+    note: >-
+      This is (2), for a function with values in a normed space. Statement (1)
+      is not among the linked declarations.
+    checked: 2026-12-26
+
+thm:uniqueness-of-haar-measure:
+  - decl: [MeasureTheory.Measure.exists_integral_isMulLeftInvariant_eq_smul_of_hasCompactSupport,
+      MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular,
+      MeasureTheory.Measure.isMulLeftInvariant_eq_smul,
+      MeasureTheory.Measure.haarScalarFactor_pos_of_isHaarMeasure]
+    match: partial
+    note: >-
+      The first is the equality of the integrals in (1), the next two are the
+      equality of the measures if both are regular and if the group has a
+      countable base, and the last says that the factor is positive for two Haar
+      measures. Right Haar measures are not among them.
+    checked: 2026-12-26
+
+prop:haar-measure-compact-abelian:
+  - decl: [MeasureTheory.Measure.IsHaarMeasure.isInvInvariant_of_regular,
+      MeasureTheory.Measure.isHaarMeasure_eq_of_isProbabilityMeasure,
+      MonoidHom.measurePreserving]
+    match: partial
+    note: >-
+      The first is the invariance under inversion in (1) for commutative groups;
+      for compact groups it is not among the linked declarations. The second is
+      the uniqueness in (2). The third is (3), for a surjective homomorphism
+      onto a compact group and for two Haar measures with the same total mass.
+    checked: 2026-12-26
+
+prop:modulus-of-automorphism:
+  - decl: [MeasureTheory.mulEquivHaarChar,
+      MeasureTheory.mulEquivHaarChar_smul_map,
+      MeasureTheory.mulEquivHaarChar_smul_integral_map,
+      MeasureTheory.mulEquivHaarChar_trans,
+      MeasureTheory.mulEquivHaarChar_symm,
+      MeasureTheory.mulEquivHaarChar_eq_one_of_compactSpace]
+    match: partial
+    note: >-
+      The number δ(α) is mulEquivHaarChar α. The second and the third are (1),
+      the next two are (2), and the last is (3) for compact groups.
+    checked: 2026-12-26
+
+thm:haar-measure-completion-regular:
+  - decl: [MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant,
+      MeasureTheory.Measure.innerRegularWRT_preimage_one_hasCompactSupport_measure_ne_top_of_group]
+    match: partial
+    note: >-
+      These are (1) and (2). In (2) the function is real, continuous, and of
+      compact support, and the bounds 0 and 1 for its values are not part of the
+      statement.
+    checked: 2026-12-26
+
+ex:haar-measures:
+  - decl: [MeasureTheory.addHaarMeasure_eq_volume_pi,
+      MeasureTheory.addHaarMeasure_eq_volume]
+    match: partial
+    note: >-
+      These are the statement on Lebesgue measure in (1).
+    checked: 2026-12-26
+
+# 24-kolmogorov-extension
+
+def:measurable-cylinder:
+  - decl: [MeasureTheory.cylinder, MeasureTheory.measurableCylinders]
+    match: definition
+    note: >-
+      The first is the preimage of a subset of a finite product, and the second
+      is the set of the cylinders whose bases are measurable.
+    checked: 2026-12-26
+
+prop:measurable-cylinders:
+  - decl: [MeasureTheory.isSetAlgebra_measurableCylinders,
+      MeasureTheory.generateFrom_measurableCylinders,
+      MeasureTheory.MeasurableSet.eq_preimage_restrict_countable]
+    match: same
+    note: >-
+      The first two are (1), and the last is (2).
+    checked: 2026-12-26
+
+def:projective-family-measures:
+  - decl: [MeasureTheory.IsProjectiveMeasureFamily,
+      MeasureTheory.IsProjectiveLimit]
+    match: definition
+    note: >-
+      The conditions are stated with the image measures under the projections.
+    checked: 2026-12-26
+
+prop:content-of-projective-family:
+  - decl: [MeasureTheory.IsProjectiveMeasureFamily.measure_univ_eq,
+      MeasureTheory.projectiveFamilyContent,
+      MeasureTheory.projectiveFamilyContent_cylinder,
+      MeasureTheory.IsProjectiveLimit.unique]
+    match: partial
+    note: >-
+      The first is (1), the next two are the content of (2) with its values, and
+      the last is the uniqueness of the projective limit in (3). The uniqueness
+      of the content and the criterion for the existence of a limit are not
+      among them.
+    checked: 2026-12-26
+
+lem:compact-cylinders:
+  - decl: [MeasureTheory.closedCompactCylinders,
+      MeasureTheory.isCompactSystem_closedCompactCylinders]
+    match: general
+    note: >-
+      The bases of the cylinders are closed and compact, and the spaces need not
+      be Hausdorff spaces.
+    checked: 2026-12-26
+
+thm:kolmogorov-extension:
+  - decl: [MeasureTheory.projectiveLimit,
+      MeasureTheory.isProjectiveLimit_projectiveLimit,
+      MeasureTheory.projectiveFamilyContent_iUnion_eq_tsum_of_innerRegular,
+      MeasureTheory.IsProjectiveLimit.isProbabilityMeasure]
+    match: partial
+    note: >-
+      The first two are the existence in (2), for completely pseudometrizable
+      spaces with a countable base. The third is the countable additivity of the
+      content that proves (1), and the last is the statement on probability
+      measures.
+    checked: 2026-12-26
+
+# 25-hausdorff-measures
+
+def:metric-outer-measure:
+  - decl: MeasureTheory.OuterMeasure.IsMetric
+    match: definition
+    note: >-
+      The space is an extended metric space, and two sets are separated if their
+      distance is bounded below by a positive number.
+    checked: 2026-12-26
+
+thm:caratheodory-criterion:
+  - decl: MeasureTheory.OuterMeasure.IsMetric.borel_le_caratheodory
+    match: partial
+    note: >-
+      This is the implication that proves the Borel sets measurable. The
+      converse is not among the linked declarations.
+    checked: 2026-12-26
+
+def:hausdorff-measure:
+  - decl: [MeasureTheory.Measure.hausdorffMeasure,
+      MeasureTheory.Measure.hausdorffMeasure_apply,
+      MeasureTheory.Measure.mkMetric, MeasureTheory.Measure.mkMetric_apply]
+    match: definition
+    note: >-
+      The first two are the measure for the function t ↦ t^s, for a real number
+      s, and the formula for it, and the last two are the measure for an
+      arbitrary function of the diameter. The value at every subset is defined,
+      as for all measures in Mathlib.
+    checked: 2026-12-26
+
+prop:hausdorff-measures:
+  - decl: [MeasureTheory.OuterMeasure.mkMetric'_isMetric,
+      MeasureTheory.Measure.hausdorffMeasure_zero_singleton,
+      MeasureTheory.Measure.nullSingletonClass_hausdorff,
+      MeasureTheory.Measure.isSeparable_of_hausdorffMeasure_ne_top]
+    match: partial
+    note: >-
+      The first is (1). The second is the value 1 of the measure for s = 0 at a
+      point, from which (4) follows, and the third says that for s > 0 the
+      points are null sets, which gives (5). The last is (6). Statements (2) and
+      (3) are not among them.
+    checked: 2026-12-26
+
+thm:hausdorff-measure-holder-images:
+  - decl: [HolderOnWith.hausdorffMeasure_image_le,
+      LipschitzOnWith.hausdorffMeasure_image_le,
+      AntilipschitzWith.le_hausdorffMeasure_image,
+      Isometry.hausdorffMeasure_image,
+      MeasureTheory.hausdorffMeasure_homothety_image]
+    match: partial
+    note: >-
+      The first is the inequality for Hölder maps, and the next three are (1),
+      (2), and (3), where the maps of (2) and (3) are defined on the whole
+      space. The last is the statement on homotheties, which gives (4) together
+      with the invariance under translations.
+    checked: 2026-12-26
+
+thm:hausdorff-lebesgue-measure:
+  - decl: [MeasureTheory.hausdorffMeasure_pi_real,
+      MeasureTheory.isAddHaarMeasure_hausdorffMeasure,
+      MeasureTheory.hausdorffMeasure_segment]
+    match: partial
+    note: >-
+      The first is (1), and the last is (3). The second says that on a real
+      normed space of finite dimension n the n-dimensional Hausdorff measure is
+      a Haar measure; (2) follows with the uniqueness of Haar measure.
+    checked: 2026-12-26
+
+prop:hausdorff-measure-zero-or-infinite:
+  - decl: [MeasureTheory.Measure.hausdorffMeasure_zero_or_top,
+      MeasureTheory.Measure.hausdorffMeasure_mono]
+    match: same
+    note: >-
+      The exponents are arbitrary real numbers.
+    checked: 2026-12-26
+
+def:hausdorff-dimension:
+  - decl: [dimH, dimH_def]
+    match: definition
+    note: >-
+      The definition uses the σ-algebra of the Borel sets of the space, and
+      dimH_def is the formula for a space with its Borel sets.
+    checked: 2026-12-26
+
+prop:hausdorff-dimension:
+  - decl: [dimH_of_hausdorffMeasure_ne_zero_ne_top, dimH_mono, dimH_iUnion,
+      dimH_countable, HolderOnWith.dimH_image_le,
+      dimH_image_le_of_locally_lipschitzOn, Real.dimH_of_nonempty_interior,
+      dense_compl_of_dimH_lt_finrank]
+    match: partial
+    note: >-
+      The first is (1), the next three are (2), and the fifth is (3). The sixth
+      is the first statement of (4), for a space with a countable base, the
+      seventh is the second statement of (5), and the last says that the
+      complement of a set of small dimension is dense, as in (6).
+    checked: 2026-12-26
+
+# 26-volumes-in-finite-dimensional-spaces
+
+thm:linear-images-of-lebesgue-measure:
+  - decl: [Real.map_linearMap_volume_pi_eq_smul_volume_pi,
+      MeasureTheory.Measure.addHaar_image_linearMap,
+      MeasureTheory.Measure.addHaar_submodule]
+    match: partial
+    note: >-
+      The first is the formula for the image of Lebesgue measure under an
+      invertible linear map, which gives (2). The second is (1), for every
+      linear map and every set, and for every Haar measure on a real vector
+      space of finite dimension. The third says that proper subspaces are null
+      sets.
+    checked: 2026-12-26
+
+prop:haar-measures-on-vector-spaces:
+  - decl: [Module.Basis.addHaar, Module.Basis.addHaar_eq_iff,
+      MeasureTheory.Measure.addHaar_image_linearMap,
+      MeasureTheory.Measure.addHaar_parallelepiped,
+      MeasureTheory.Measure.addHaar_affineSubspace,
+      MeasureTheory.Measure.addHaar_ball_of_pos,
+      MeasureTheory.Measure.addHaar_sphere_of_ne_zero]
+    match: partial
+    note: >-
+      The first two are the measure of (1) and its characterisation by the value
+      1 at the parallelepiped. The next three are (2), (3), and (4), where the
+      determinant in (3) is that of the vectors with respect to the basis. The
+      last two are the statements on open balls and on spheres in (5). That the
+      measure of (1) is an image of Lebesgue measure is not among them.
+    checked: 2026-12-26
+
+prop:volume-in-euclidean-vector-spaces:
+  - decl: [OrthonormalBasis.addHaar_eq_volume,
+      OrthonormalBasis.volume_parallelepiped,
+      LinearIsometryEquiv.measurePreserving]
+    match: partial
+    note: >-
+      The first two are (1), where volume is the measure of an inner product
+      space, and the last is (2). Statement (3) is not among them.
+    checked: 2026-12-26
+
+prop:null-sets-and-linear-maps:
+  - decl: [MeasureTheory.ae_comp_linearMap_mem_iff,
+      MeasureTheory.ae_ae_add_linearMap_mem_iff]
+    match: same
+    note: >-
+      The statements are about the points that belong to a measurable set almost
+      everywhere, that is, about the complements of the null sets.
+    checked: 2026-12-26
+
+prop:measure-of-unit-ball:
+  - decl: MeasureTheory.measure_unitBall_eq_integral_div_gamma
+    match: same
+    note: >-
+      The dimension is that of the space over the real numbers.
+    checked: 2026-12-26
+
+cor:volumes-of-balls:
+  - decl: [MeasureTheory.volume_sum_rpow_lt_one, EuclideanSpace.volume_ball,
+      InnerProductSpace.volume_ball_of_dim_even,
+      InnerProductSpace.volume_ball_of_dim_odd, Complex.volume_sum_rpow_lt_one]
+    match: partial
+    note: >-
+      The first is (1) and the last is (3), both for p ≥ 1. The second is the
+      formula in (2) for a ball of radius r, and the next two are its forms in
+      even and in odd dimension; in the odd case the denominator is written with
+      a double factorial. The sets with ≤ 1 are treated by separate
+      declarations.
+    checked: 2026-12-26

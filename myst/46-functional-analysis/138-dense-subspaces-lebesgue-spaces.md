@@ -133,21 +133,11 @@ $g\in L^p(\mu)$.
 (2) The proof is the same, with a compact set $K$ in place of $F$ and {prf:ref}`thm-urysohn-locally-compact`, which gives a function
 $g$ with compact support.
 
-(3) Metrizable spaces are normal by {prf:ref}`prop-metrizable-spaces`(3). Let $\mathcal{B}$ be the family of the Borel sets $A$
-such that for every $\varepsilon>0$ there are a closed set $F$ and an open set $U$ with $F\subseteq A\subseteq U$ and
-$\mu(U\setminus F)<\varepsilon$. It contains the closed sets $A$, since $A$ is the intersection of the decreasing sequence of the open
-sets of points with distance less than $\frac1n$ from $A$, and $\mu$ is finite. With $A$ it contains $X\setminus A$. Let $A=\bigcup_nA_n$
-with $A_n\in\mathcal{B}$, and choose $F_n\subseteq A_n\subseteq U_n$ with $\mu(U_n\setminus F_n)<2^{-n-1}\varepsilon$. Let
-$U=\bigcup_nU_n$. Then $\mu(U\setminus\bigcup_nF_n)<\frac\varepsilon2$, and since $\mu$ is finite,
-$\mu(U\setminus(F_1\cup\dots\cup F_N))<\varepsilon$ for some $N$. So $A\in\mathcal{B}$, and $\mathcal{B}$ consists of all Borel sets.
+(3) Metrizable spaces are normal by {prf:ref}`prop-metrizable-spaces`(3), and the Borel sets have the property by
+{prf:ref}`thm-regularity-metrizable`(1).
 
-(4) Let $(K_n)$ be an exhaustion of $X$ by compact sets, which exists by {prf:ref}`thm-locally-compact-sigma-compact`(1), and let $V_n$
-be the interior of $K_n$. Then $V_1\subseteq V_2\subseteq\cdots$, the union of these sets is $X$, and $\mu(V_n)<\infty$, because a locally
-finite measure is finite on compact sets. Let $A$ be a Borel set with $\mu(A)<\infty$, and let $A_1=A\cap V_1$ and
-$A_n=A\cap(V_n\setminus V_{n-1})$ for $n\geq2$. By (3) for the finite measure $B\mapsto\mu(B\cap V_n)$ there are a closed set $F_n$ and an
-open set $U_n$ with $F_n\subseteq A_n\subseteq U_n\subseteq V_n$ and $\mu(U_n\setminus F_n)<2^{-n-1}\varepsilon$. The set $F_n$ is
-compact, since it is contained in $K_n$. Let $U=\bigcup_nU_n$. Then $\mu(U)\leq\mu(A)+\frac\varepsilon2<\infty$ and
-$\mu(U\setminus\bigcup_nF_n)\leq\frac\varepsilon2$. So $\mu(U\setminus(F_1\cup\dots\cup F_N))<\varepsilon$ for some $N$.
+(4) The measure $\mu$ is regular by {prf:ref}`thm-regularity-metrizable`(2), and so the Borel sets of finite measure have the property
+by {prf:ref}`prop-regular-measures`(2).
 :::
 
 The theorem is false for $p=\infty$. On the interval $[0,1]$ with Lebesgue measure every continuous function $g$ satisfies
@@ -261,8 +251,8 @@ in a Banach space are treated in {prf:ref}`prop-bochner-mollification`.
 The density of the simple functions for $p\geq1$ is in the books of Cohn (Proposition 3.4.2 of {cite}`Cohn2013`) and Fremlin
 (244H of {cite}`Fremlin2003`). The density of the continuous functions with compact support for regular measures on locally compact spaces is
 given by Cohn (Proposition 7.4.3 of {cite}`Cohn2013`), and the density of the bounded continuous functions for finite measures on metric
-spaces, for all $p>0$, by Kallenberg (Lemma 1.37 of {cite}`Kallenberg2021`). The proof of {prf:ref}`thm-density-continuous-functions`(3)
-follows Kallenberg (Lemma 1.36 of {cite}`Kallenberg2021`). The criterion for separability is Cohn's, who also shows that the assumption on the
+spaces, for all $p>0$, by Kallenberg (Lemma 1.37 of {cite}`Kallenberg2021`). The approximation in {prf:ref}`thm-density-continuous-functions`(3)
+is also in the book of Kallenberg (Lemma 1.36 of {cite}`Kallenberg2021`). The criterion for separability is Cohn's, who also shows that the assumption on the
 measure cannot be omitted (Proposition 3.4.5 and Exercise 3.4.6 of {cite}`Cohn2013`). {prf:ref}`thm-continuity-of-composition-lebesgue` is a
 form of a theorem in Mathlib, which has weaker assumptions on the measure $\nu$.
 

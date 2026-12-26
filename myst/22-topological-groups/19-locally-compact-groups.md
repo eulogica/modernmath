@@ -169,8 +169,18 @@ measure*, which is finite if and only if $G$ is compact.
 A compact group has a
 unique integral that is both left and right invariant and whose measure $m$
 satisfies $m(G)=1$; then $m(U)>0$ for every non-empty open set $U$.
-The existence and the uniqueness are stated here without proof (for the existence in the case of abelian groups see also {prf:ref}`thm-haar-integral-abelian`). For the Haar measure of
-locally compact Polish groups, see also {prf:ref}`thm-haar`.
+Haar measures are the subject of the page [Haar measure](#sec-haar-measure). For the existence in the case of abelian groups see also
+{prf:ref}`thm-haar-integral-abelian`, and for locally compact Polish groups see also {prf:ref}`thm-haar`.
+:::
+
+:::{prf:proof}
+A positive linear functional on $C_0(G)$ is determined by its values at the real functions, on which it is real. By
+{prf:ref}`thm-riesz-markov-kakutani` the positive functionals are the integrals with respect to the regular Borel measures $\mu$ on
+$G$, and $\mu$ is determined by the functional. For $a\in G$ the functional $f\mapsto I(f_a)$ belongs to the image of $\mu$ under
+$x\mapsto xa$, which is regular too ({prf:ref}`prop-regular-measures`(6)). So $I$ is right invariant if and only if $\mu$ is, and the
+right Haar integrals are the integrals with respect to the right Haar measures. The existence and the uniqueness are therefore
+{prf:ref}`thm-existence-of-haar-measure` and {prf:ref}`thm-uniqueness-of-haar-measure`(2). The other claims are
+{prf:ref}`prop-haar-measure-properties`(1) and (2) and {prf:ref}`prop-haar-measure-compact-abelian`(1) and (2).
 :::
 
 :::{prf:proposition} Haar integral of an extension
