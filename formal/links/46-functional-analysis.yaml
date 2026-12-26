@@ -1233,9 +1233,10 @@ def:rademacher-projection:
     source: tauceti
     match: partial
     note: >-
-      The Walsh functions on the cube (ι → ZMod 2), where the point x stands for
-      the signs (−1)^{xᵢ}, and the coefficients of a real function.
-      Vector-valued functions, the projection, and K-convexity were not found.
+      The Walsh functions on the cube (ι → ZMod 2), where the coordinate xᵢ of a
+      point stands for the sign 1 if xᵢ = 0 and −1 if xᵢ = 1, and the
+      coefficients of a real function. Vector-valued functions, the projection,
+      and K-convexity were not found.
     checked: 2026-12-26
 
 def:noise-operators:
@@ -1243,7 +1244,8 @@ def:noise-operators:
     source: tauceti
     match: partial
     note: >-
-      The operators P_{N,ρ} on the real functions on the cube, for real ρ,
+      The operators P with one parameter ρ, on the real functions on the cube,
+      for real ρ,
       defined by a kernel, and their expansion in the Walsh functions. The
       operators with several parameters, vector-valued functions, and κ(X) were
       not found.
@@ -1254,9 +1256,9 @@ lem:noise-basic:
     source: tauceti
     match: partial
     note: >-
-      For real-valued functions, the Walsh expansion in item (1), and the
-      formula P_{N,ρ}(χ_A) = ρ^{|A|}χ_A in item (2). The rest of the lemma was
-      not found.
+      For real-valued functions, the Walsh expansion in item (1), and in
+      item (2) the formula that P with the parameter ρ multiplies χ_A by the
+      power of ρ with exponent |A|. The rest of the lemma was not found.
     checked: 2026-12-26
 
 lem:moment-comparison:
@@ -2702,8 +2704,8 @@ thm:basic-sequences-exist:
     match: partial
     note: >-
       The second assertion, over ℝ or ℂ: for B > 1, a weakly null sequence that
-      is not norm null has a subsequence with ‖Σ_{i<m} aᵢxᵢ‖ ≤ B‖Σ_{i<n} aᵢxᵢ‖
-      for m ≤ n and all scalars, the inequality of
+      is not norm null has a subsequence with ‖a₁x₁ + … + aₘxₘ‖ ≤
+      B‖a₁x₁ + … + aₙxₙ‖ for m ≤ n and all scalars, the inequality of
       Definition~\ref{def:basic-sequence}. The first assertion was not found.
     checked: 2026-12-26
 
@@ -2738,12 +2740,12 @@ thm:bessaga-pelczynski-c0:
     source: tauceti
     match: partial
     note: >-
-      Over ℝ or ℂ, with the condition that the finite sums Σ_{n∈s} xₙ be bounded
-      in place of the condition WUC. The first declaration is the equivalence,
-      the second says that such a series is WUC, and the third is the operator
-      on c₀ that sends the unit vectors to the terms. That a WUC series has
-      bounded finite sums, which follows from the principle of uniform
-      boundedness, is not stated.
+      Over ℝ or ℂ, with the condition that the sums of finitely many terms be
+      bounded in place of the condition WUC. The first declaration is the
+      equivalence, the second says that such a series is WUC, and the third is
+      the operator on c₀ that sends the unit vectors to the terms. That a WUC
+      series has bounded finite sums, which follows from the principle of
+      uniform boundedness, is not stated.
     checked: 2026-12-26
 
 thm:orlicz-pettis:
@@ -2753,9 +2755,9 @@ thm:orlicz-pettis:
     match: same
     note: >-
       For every normed space over ℝ or ℂ, complete or not. The hypothesis is
-      that for each set A of indices there is y with f(y) = Σ_{n∈A} f(xₙ) for
-      all f in the dual, the sums taken unconditionally; when all subseries
-      converge weakly, the scalar series converge absolutely.
+      that for each set A of indices there is y such that f(y) is the sum of the
+      f(xₙ), n ∈ A, for all f in the dual, the sums taken unconditionally; when
+      all subseries converge weakly, the scalar series converge absolutely.
     checked: 2026-12-26
 
 def:unconditional-basis:
@@ -3832,11 +3834,11 @@ prop:characters-unitisation:
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the homeomorphism of Φ_A onto Φ_{A⁺} without the
-      character that is zero on A; it is φ ↦ φ⁺, and its inverse is the
-      restriction. The second one extends it to the one-point compactification
-      of Φ_A, where this page has the space Φ_A ∪ {0}, whose topology comes from
-      the dual space of A.
+      The first declaration is the homeomorphism of Φ_A onto the character space
+      of A⁺ without the character that is zero on A; it is φ ↦ φ⁺, and its
+      inverse is the restriction. The second one extends it to the one-point
+      compactification of Φ_A, where this page has the space Φ_A ∪ {0}, whose
+      topology comes from the dual space of A.
     checked: 2026-12-26
 
 prop:character-kernels:
@@ -6859,12 +6861,12 @@ prop:finite-lp-comparison:
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the inequality ‖x‖_p ≤ n^{1/p − 1/q} ‖x‖_q for 0
-      < p ≤ q ≤ ∞, and the second says that the constant is the norm of the
-      identity map for copies of the field of scalars. The last one is ‖x‖_q ≤
-      ‖x‖_p, stated for the ℓ^p-sums of families over an arbitrary index set.
-      With the link to Mathlib, only the converse of the claim on completeness
-      is not stated.
+      The first declaration is the inequality of the norms of x in ℓ^p and ℓ^q
+      with the constant n^(1/p − 1/q) for 0 < p ≤ q ≤ ∞, and the second says
+      that the constant is the norm of the identity map for copies of the field
+      of scalars. The last one is ‖x‖_q ≤ ‖x‖_p, stated for the ℓ^p-sums of
+      families over an arbitrary index set. With the link to Mathlib, only the
+      converse of the claim on completeness is not stated.
     checked: 2026-12-26
 
 def:lp-product-metric:
