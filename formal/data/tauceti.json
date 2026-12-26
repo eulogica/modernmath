@@ -1158,6 +1158,54 @@
    "start": 370,
    "kind": "theorem"
   },
+  "FirstOrder.Language.BoundedFormula.IsDeltaZero": {
+   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
+   "line": 147,
+   "end": 153,
+   "start": 144,
+   "kind": "inductive"
+  },
+  "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding": {
+   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
+   "line": 278,
+   "end": 296,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp": {
+   "file": "TauCeti/ModelTheory/SetTheory/ZFSet.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.ZFSet",
+   "line": 224,
+   "end": 227,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "FirstOrder.Language.BoundedFormula.allMem": {
+   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
+   "line": 72,
+   "end": 75,
+   "start": 70,
+   "kind": "def"
+  },
+  "FirstOrder.Language.BoundedFormula.exMem": {
+   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "def"
+  },
+  "FirstOrder.Language.BoundedFormula.exMem_def": {
+   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.DeltaZero",
+   "line": 88,
+   "end": 91,
+   "start": 88,
+   "kind": "theorem"
+  },
   "FirstOrder.Language.BoundedFormulaInf": {
    "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
    "module": "TauCeti.ModelTheory.Infinitary.Syntax",
@@ -1173,6 +1221,54 @@
    "end": 94,
    "start": 92,
    "kind": "abbrev"
+  },
+  "FirstOrder.Language.set": {
+   "file": "TauCeti/ModelTheory/SetTheory.lean",
+   "module": "TauCeti.ModelTheory.SetTheory",
+   "line": 37,
+   "end": 38,
+   "start": 35,
+   "kind": "def"
+  },
+  "FirstOrder.Language.set.isDeltaZero_isOrdinalFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 73,
+   "end": 74,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "FirstOrder.Language.set.isDeltaZero_isTransitiveFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "FirstOrder.Language.set.isOrdinalFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 63,
+   "end": 66,
+   "start": 61,
+   "kind": "def"
+  },
+  "FirstOrder.Language.set.isTransitiveFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 57,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
+  "FirstOrder.Language.setRel": {
+   "file": "TauCeti/ModelTheory/SetTheory.lean",
+   "module": "TauCeti.ModelTheory.SetTheory",
+   "line": 31,
+   "end": 33,
+   "start": 30,
+   "kind": "inductive"
   },
   "FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top": {
    "file": "TauCeti/RingTheory/FractionalIdeal/CoprimeRepresentative.lean",
@@ -2732,6 +2828,30 @@
    "line": 301,
    "end": 302,
    "start": 300,
+   "kind": "theorem"
+  },
+  "PSet.toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 84,
+   "end": 85,
+   "start": 82,
+   "kind": "def"
+  },
+  "PSet.toBName_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 94,
+   "end": 98,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "PSet.toBName_val_equiv": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 284,
+   "end": 289,
+   "start": 281,
    "kind": "theorem"
   },
   "Path.index_eq": {
@@ -5478,6 +5598,862 @@
    "start": 189,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.BName": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 76,
+   "end": 77,
+   "start": 71,
+   "kind": "inductive"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 116,
+   "end": 117,
+   "start": 112,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.instStructure": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 182,
+   "end": 183,
+   "start": 178,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.mk": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 124,
+   "end": 125,
+   "start": 123,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.mk_eq_mk": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 129,
+   "end": 130,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.range_toZFSet": {
+   "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.TwoValued",
+   "line": 116,
+   "end": 118,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.realize_formula_mk_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 325,
+   "end": 328,
+   "start": 323,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 305,
+   "end": 321,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem_of_isAtomic": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 204,
+   "end": 214,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.realize_sentence_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 332,
+   "end": 335,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.relMap_mk": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 189,
+   "end": 192,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.FilterQuotient.toZFSet": {
+   "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.TwoValued",
+   "line": 92,
+   "end": 106,
+   "start": 87,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.Index": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 90,
+   "end": 91,
+   "start": 88,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.IsFull": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 228,
+   "end": 230,
+   "start": 220,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iInf": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 258,
+   "end": 263,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 244,
+   "end": 248,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.child": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 95,
+   "end": 96,
+   "start": 93,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.compl_eqVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 352,
+   "end": 355,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.disjoint_eqVal_toBName_of_not_equiv": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 218,
+   "end": 221,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 157,
+   "end": 160,
+   "start": 154,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.eqVal_comm": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 186,
+   "end": 191,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_eq_iInf_himp_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 195,
+   "end": 204,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_eq_of_eqVal_eq_top": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 310,
+   "end": 315,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 124,
+   "end": 128,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_mix_eq_top": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 130,
+   "end": 132,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_mk_mk": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 168,
+   "end": 173,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_self": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 226,
+   "end": 232,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 154,
+   "end": 157,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_toBName_val": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 319,
+   "end": 321,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.eqVal_trans": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 258,
+   "end": 277,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_eq_iSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 173,
+   "end": 176,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_memVal_eq_iSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 180,
+   "end": 181,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_mem_eq_biSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 146,
+   "end": 168,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_countable_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 157,
+   "end": 165,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_lift_mk_le_forall_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 171,
+   "end": 183,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_forall_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 189,
+   "end": 197,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 137,
+   "end": 142,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_mk_le_forall_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 203,
+   "end": 210,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.exists_subset_pairwise_disjoint_eqVal_le_memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 100,
+   "end": 119,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.iInf_eqVal_himp_truth": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 369,
+   "end": 375,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.iSup_eqVal_inf_truth": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 379,
+   "end": 383,
+   "start": 377,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.iSup_inf_eqVal_mix_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 97,
+   "end": 114,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.iSup_inf_eqVal_toBName_eq": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 91,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.iSup_le_eqVal_of_forall_le": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 123,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.inf_truth_le_truth": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 272,
+   "end": 303,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.isFull_of_forall_mix_mem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 279,
+   "end": 291,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.isFull_of_nonempty": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 267,
+   "end": 273,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.isFull_univ": {
+   "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.FilterQuotient",
+   "line": 294,
+   "end": 295,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.le_eqVal_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 208,
+   "end": 211,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.le_eqVal_mix": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 97,
+   "end": 110,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.le_eqVal_mix_of_pairwise_disjoint": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 114,
+   "end": 119,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 59,
+   "end": 60,
+   "start": 57,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.map_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.map_id": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 75,
+   "end": 77,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.map_map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 80,
+   "end": 83,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.map_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 107,
+   "end": 112,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 164,
+   "end": 165,
+   "start": 162,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.memVal_congr_left": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 280,
+   "end": 284,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_congr_right": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 287,
+   "end": 288,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 180,
+   "end": 183,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_eq_of_eqVal_eq_top": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 319,
+   "end": 324,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 133,
+   "end": 135,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_mix": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 88,
+   "end": 93,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_mk": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 176,
+   "end": 178,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 191,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.memVal_toBName_eq_iSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 114,
+   "end": 116,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.mix": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 74,
+   "end": 75,
+   "start": 72,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.mix_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Mixing",
+   "line": 77,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.rank": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 123,
+   "end": 124,
+   "start": 122,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.rank_child_lt": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 135,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.rank_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 130,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.rank_le_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 139,
+   "end": 142,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.toZFSet_eq_toZFSet_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 335,
+   "end": 336,
+   "start": 333,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.toZFSet_mem_toZFSet_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 341,
+   "end": 343,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 88,
+   "end": 94,
+   "start": 84,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.truth_all": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 140,
+   "end": 142,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_allMem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 81,
+   "end": 85,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_allMem_of_child_mem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 100,
+   "end": 107,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_allMem_of_eq_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 112,
+   "end": 118,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_bot": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 103,
+   "end": 104,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_congr": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 307,
+   "end": 315,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_eq_bot_iff_of_isDeltaZero": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 230,
+   "end": 239,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_eq_ite_of_isDeltaZero": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 179,
+   "end": 213,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_eq_top_iff_of_isDeltaZero": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 217,
+   "end": 226,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_eq_truth_of_eqVal_eq_top": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 321,
+   "end": 355,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_equal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 108,
+   "end": 111,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_ex": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 408,
+   "end": 410,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_exMem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 129,
+   "end": 133,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_exMem_of_child_mem": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 137,
+   "end": 144,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_exMem_of_eq_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.DeltaZero",
+   "line": 149,
+   "end": 155,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_iff": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 402,
+   "end": 404,
+   "start": 401,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_iff_realize": {
+   "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.TwoValued",
+   "line": 163,
+   "end": 171,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_iff_realize_closure": {
+   "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.TwoValued",
+   "line": 144,
+   "end": 158,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_imp": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 134,
+   "end": 136,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_inf": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 392,
+   "end": 394,
+   "start": 391,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 143,
+   "end": 159,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_not": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 145,
+   "end": 147,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_rel": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 121,
+   "end": 125,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_subst": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 253,
+   "end": 258,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_sup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 397,
+   "end": 399,
+   "start": 396,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.truth_top": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Truth",
+   "line": 150,
+   "end": 151,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.val": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 243,
+   "end": 244,
+   "start": 241,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.val_def": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Check",
+   "line": 253,
+   "end": 256,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.val_map": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 88,
+   "end": 97,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.val_map_image": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Map",
+   "line": 101,
+   "end": 103,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.BName.weight": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 100,
+   "end": 101,
+   "start": 98,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.BName.weight_le_memVal_child": {
+   "file": "TauCeti/SetTheory/Forcing/BName.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName",
+   "line": 235,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.CompletionMap": {
    "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
    "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
@@ -5662,12 +6638,28 @@
    "start": 306,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.CompletionMap.exists_le_forall_le_eqVal_toBName": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 237,
+   "end": 245,
+   "start": 232,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff": {
    "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
    "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
    "line": 226,
    "end": 230,
    "start": 224,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_subset_lift_mk_lt_forall_le_exists_le_eqVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 227,
+   "end": 239,
+   "start": 221,
    "kind": "theorem"
   },
   "TauCeti.Forcing.CompletionMap.forall_isAntichain_countable_iff": {
@@ -6166,6 +7158,14 @@
    "start": 375,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.IsCCC.exists_subset_countable_forall_le_exists_le_eqVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.GroundValue",
+   "line": 248,
+   "end": 255,
+   "start": 243,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.IsCCC.of_isCoinitial_range": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -6310,12 +7310,36 @@
    "start": 354,
    "kind": "def"
   },
+  "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 172,
+   "end": 210,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal_of_countable": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 216,
+   "end": 222,
+   "start": 212,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq": {
    "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
    "module": "TauCeti.SetTheory.Forcing.Distributive",
    "line": 381,
    "end": 391,
    "start": 377,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.IsLtDistributiveLaw.iInf_memVal_toBName_eq_iSup": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 83,
+   "end": 89,
+   "start": 79,
    "kind": "theorem"
   },
   "TauCeti.Forcing.IsLtDistributiveLaw.mono": {
@@ -6396,6 +7420,14 @@
    "line": 176,
    "end": 178,
    "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.SeparatedBName.exists_eqVal_eq": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Separated.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Separated",
+   "line": 192,
+   "end": 195,
+   "start": 189,
    "kind": "theorem"
   },
   "TauCeti.Forcing.coe_regularCompletionMap": {
@@ -6508,6 +7540,14 @@
    "line": 366,
    "end": 368,
    "start": 364,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.isLtDistributiveLaw_iff_iInf_memVal_toBName_le": {
+   "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.BName.Distributive",
+   "line": 123,
+   "end": 160,
+   "start": 118,
    "kind": "theorem"
   },
   "TauCeti.Forcing.isLtDistributiveLaw_of_completelyDistribLattice": {
@@ -18700,6 +19740,22 @@
    "line": 179,
    "end": 188,
    "start": 176,
+   "kind": "theorem"
+  },
+  "ZFSet.realize_isOrdinalFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 100,
+   "end": 106,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "ZFSet.realize_isTransitiveFormula": {
+   "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+   "module": "TauCeti.ModelTheory.SetTheory.Ordinal",
+   "line": 91,
+   "end": 95,
+   "start": 88,
    "kind": "theorem"
   },
   "ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero": {

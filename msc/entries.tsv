@@ -71,6 +71,10 @@ stem	primary	secondary	note
 03-mathematical-logic/68-boolean-completions	03E40	06E10 03G05	regular cuts and Boolean completions of forcing notions; 06E10 for complete Boolean algebras
 03-mathematical-logic/69-forcing-equivalence	03E40	06E10	forcing equivalence, chain conditions and distributive laws in the completion
 03-mathematical-logic/70-generic-filters-boolean-completions	03E40	06E10	filters on a forcing notion and on its Boolean completion
+03-mathematical-logic/71-boolean-valued-names	03E40	06E10	names with weights in a complete Boolean algebra, mixing lemma and maximum principle
+03-mathematical-logic/72-boolean-values-formulas	03E40	03E47 06E10	Boolean values of formulas of set theory; 03E47 for the absoluteness of bounded formulas
+03-mathematical-logic/73-boolean-valued-quotients	03E40	03C20 06E10	quotients of Boolean-valued structures by filters; 03C20 for the analogy with ultraproducts
+03-mathematical-logic/74-boolean-valued-names-for-subsets	03E40	06E10	possible values of names, chain conditions and distributive laws
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	

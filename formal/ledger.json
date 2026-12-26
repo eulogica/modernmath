@@ -170823,6 +170823,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "inductive",
+  "line": 147,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:delta-zero-absolute"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/ZFSet.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "prop:delta-zero-absolute"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.allMem",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.exMem",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.exMem_def",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "def:delta-zero-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -170843,6 +170921,84 @@
   "line": 94,
   "labels": [
    "def:infinitary-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:language-set-theory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isDeltaZero_isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isDeltaZero_isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.set.isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "FirstOrder.Language.setRel",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory.lean",
+  "kind": "inductive",
+  "line": 31,
+  "labels": [
+   "def:language-set-theory"
   ],
   "sha256": null,
   "group": 2,
@@ -173394,6 +173550,45 @@
   "line": 301,
   "labels": [
    "prop:forcing-equivalence-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:canonical-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "def:canonical-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PSet.toBName_val_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:name-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -177874,6 +178069,1408 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.BName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "inductive",
+  "line": 76,
+  "labels": [
+   "def:boolean-valued-name",
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.instStructure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.mk_eq_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "def:names-filter-quotient",
+   "prop:names-modulo-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.range_toZFSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_formula_mk_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem_of_isAtomic",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.realize_sentence_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:los-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.relMap_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "def:names-filter-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.FilterQuotient.toZFSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.Index",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "def",
+  "line": 228,
+  "labels": [
+   "def:full-set-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.IsFull.exists_truth_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "def:full-set-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.child",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.compl_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.disjoint_eqVal_toBName_of_not_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_comm",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_eq_iInf_himp_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:boolean-values-rules",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_eq_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_mix_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_mk_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_self",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_toBName_val",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.eqVal_trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_memVal_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:witness-membership"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_mem_eq_biSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "def:closed-disjoint-mixtures",
+   "thm:maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_countable_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_le_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_lift_mk_lt_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_mk_le_forall_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:possible-values-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.exists_subset_pairwise_disjoint_eqVal_le_memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "def:possible-value",
+   "prop:possible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iInf_eqVal_himp_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "cor:one-point-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_eqVal_inf_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "cor:one-point-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_inf_eqVal_mix_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:mixtures-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_inf_eqVal_toBName_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:possible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.iSup_le_eqVal_of_forall_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.inf_truth_le_truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:names-modulo-filter",
+   "thm:boolean-value-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_of_forall_mix_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_of_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.isFull_univ",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/FilterQuotient.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:fullness-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.le_eqVal_mix_of_pairwise_disjoint",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:mixing-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:image-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "def:image-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_id",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.map_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "cor:automorphisms-values",
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_congr_left",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_congr_right",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:boolean-equality-laws",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "def:boolean-value-atomic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_eq_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:boolean-equality-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:image-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:names-from-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_mk",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:names-from-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.memVal_toBName_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.mix",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.mix_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Mixing.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "def:name-from-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_child_lt",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.rank_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:names-induction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.toZFSet_eq_toZFSet_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.toZFSet_mem_toZFSet_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_all",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem_of_child_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:bounded-quantifiers-values",
+   "thm:boolean-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_allMem_of_eq_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_bot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_congr",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:boolean-value-extensionality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_bot_iff_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_ite_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_top_iff_of_isDeltaZero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:formulas-canonical-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_eq_truth_of_eqVal_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:change-names-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_equal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_ex",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem_of_child_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_exMem_of_eq_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/DeltaZero.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:bounded-quantifiers-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff_realize",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_iff_realize_closure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/TwoValued.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:formulas-canonical-names",
+   "thm:two-valued-names"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_imp",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_inf",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "cor:automorphisms-values",
+   "thm:image-names-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_not",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_rel",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "def:boolean-value-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_subst",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_sup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.truth_top",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Truth.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:boolean-value-connectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "def",
+  "line": 243,
+  "labels": [
+   "def:name-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Check.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "def:name-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_map",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:name-valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.val_map_image",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Map.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:name-valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.weight",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:boolean-valued-name"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.BName.weight_le_memVal_child",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:boolean-values-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
@@ -178174,6 +179771,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_le_forall_le_eqVal_toBName",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "cor:deciding-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
@@ -178181,6 +179791,19 @@
   "line": 226,
   "labels": [
    "thm:genericity-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_subset_lift_mk_lt_forall_le_exists_le_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "cor:possible-values-forcing"
   ],
   "sha256": null,
   "group": 2,
@@ -179000,6 +180623,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.IsCCC.exists_subset_countable_forall_le_exists_le_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/GroundValue.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "cor:possible-values-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsCCC.of_isCoinitial_range",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -179234,6 +180870,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:no-new-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal_of_countable",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:no-new-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
@@ -179241,6 +180903,19 @@
   "line": 381,
   "labels": [
    "prop:distributive-law-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_memVal_toBName_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:distributive-law-names"
   ],
   "sha256": null,
   "group": 2,
@@ -179371,6 +181046,19 @@
   "line": 176,
   "labels": [
    "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.SeparatedBName.exists_eqVal_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Separated.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "ex:weights-values"
   ],
   "sha256": null,
   "group": 2,
@@ -179554,6 +181242,19 @@
   "line": 366,
   "labels": [
    "def:distributive-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributiveLaw_iff_iInf_memVal_toBName_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/BName/Distributive.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:distributive-law-names"
   ],
   "sha256": null,
   "group": 2,
@@ -199446,6 +201147,32 @@
   "line": 179,
   "labels": [
    "thm:locally-convex-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZFSet.realize_isOrdinalFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "ex:delta-zero-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZFSet.realize_isTransitiveFormula",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/SetTheory/Ordinal.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:delta-zero-formulas"
   ],
   "sha256": null,
   "group": 2,
