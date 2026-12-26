@@ -1440,16 +1440,19 @@ prop:generator-constructions:
       - TauCeti.Semigroups.StronglyContinuousSemigroup.rescale_generator
       - TauCeti.Semigroups.StronglyContinuousSemigroup.generator_expShift
       - TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.expShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.complexGenerator_phaseShift
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.HasGrowthBound.phaseShift
       - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_similar_domain_iff
       - TauCeti.Semigroups.StronglyContinuousSemigroup.similar_generator_apply
-      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_restrict_iff
       - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_domain_restrict_iff
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_graph_generator_restrict_iff
     source: tauceti
     match: partial
     note: >-
-      The numbers λ are real. In (1) the two operations, the change of the time scale and the
-      multiplication by exp(-ωt), are treated one by one. The other declarations are (2) and (3), for real
-      Banach spaces.
+      In (1) the change of the time scale and the multiplication by exp(-ωt) and, for complex-linear
+      semigroups, by exp(-ibt) are treated one by one. The growth bound of S(ct) was not found. The other
+      declarations are (2) and (3), for real Banach spaces; the similar and the restricted semigroups are
+      definitions.
     checked: 2026-12-26
 
 prop:generator-eigenvectors:
@@ -1498,15 +1501,18 @@ prop:partially-defined-resolvent:
 thm:semigroup-resolvent:
   - decl:
       - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_generator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.generator_resolvent_eq
       - TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_pow_succ_apply
       - TauCeti.Semigroups.StronglyContinuousSemigroup.norm_generator_resolvent_pow_le
       - TauCeti.Semigroups.StronglyContinuousSemigroup.mem_resolventSet_complexGenerator
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.resolvent_complexGenerator_apply
+      - TauCeti.Semigroups.StronglyContinuousSemigroup.norm_resolvent_complexGenerator_pow_le
     source: tauceti
     match: partial
     note: >-
-      The formula and the estimate of the powers are for real λ on a real Banach space. The last
-      declaration says for complex-linear semigroups that every complex λ with real part greater than ω
-      belongs to the resolvent set.
+      The first four declarations are the theorem for real λ on a real Banach space. The last three treat
+      complex λ for complex-linear semigroups, with the estimate of all powers; the integral formula was
+      found there for n = 1 only.
     checked: 2026-12-26
 
 prop:smooth-orbits:
@@ -1783,8 +1789,8 @@ thm:generation-of-groups:
     match: partial
     note: >-
       The Banach space is real; a complex one is covered as its underlying real space. The declarations
-      are the equivalence of (a) and (b) with the formula for the group. The condition (c) on the powers
-      of the resolvent was not found for groups.
+      are the equivalence of (a) and (b) with the formula for the group. The equivalence with (c), the
+      condition on the powers of the resolvent, was not found.
     checked: 2026-12-26
 
 cor:generation-of-isometric-groups:
