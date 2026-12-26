@@ -181,11 +181,14 @@ We divide by $|A|^2$.
 
 % history
 
-According to Zhao, Plünnecke proved a version of the inequality for sums in 1970 with methods from graph theory. Ruzsa gave a simpler
+Plünnecke proved in 1970 an inequality for the numbers of vertices in the layers of a finite directed graph, which has to satisfy a
+condition that stands for the commutativity of addition (Theorem 2.5, p. 179 of {cite}`Pluennecke1970`). He applied it to the densities of the
+sums $A+jB$ of sets of nonnegative integers (Theorems 3.1 and 3.2, pp. 181–182 of {cite}`Pluennecke1970`). Zhao credits him with a
+version of the inequality for sums, and writes that Ruzsa gave a simpler
 version of the proof in 1989 and extended the inequality from sums to differences. Zhao calls the proof of Petridis a surprising
 breakthrough (Remark 7.3.2 of {cite}`Zhao2023`). Petridis writes that Ruzsa rediscovered the theorem of Plünnecke, and that he combined it with
 his triangle inequality. He also writes that Tao had found a purely combinatorial proof with slightly worse bounds before
-(Section 1 of {cite}`Petridis2012`). We have not seen the papers of Plünnecke and Ruzsa. {prf:ref}`lem-plunnecke-petridis`, which is due to
+(Section 1 of {cite}`Petridis2012`). We have not seen the papers of Ruzsa on this inequality. {prf:ref}`lem-plunnecke-petridis`, which is due to
 Petridis, holds in all groups. He uses it also for results on product sets in groups that are not abelian
 (Theorems 1.6 and 1.7 of {cite}`Petridis2012`). Tao
 gives another proof of it, which rests on the inequality of {prf:ref}`lem-hamidoune-connectivity` (1) (Theorem 4.1 of {cite}`Tao2013`).

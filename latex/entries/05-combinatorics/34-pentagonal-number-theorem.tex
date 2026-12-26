@@ -115,7 +115,7 @@ This proves the equation for $m+1$.
 
 \begin{theorem}[Pentagonal number theorem]\label{thm:pentagonal-number-theorem}
 \uses{def:pentagonal-number, def:infinite-product-power-series}
-\origin{\cite[Propositions~1 to~3]{Euler1760}; \cite[Proposition~1.8.7]{Stanley2012}}
+\origin{\cite[Propositions~1 to~3]{Euler1760}; \cite[Proposition~1.8.7]{Stanley2012}; see also \cite[\S323, pp.~269--270]{Euler1748}}
 Let $R$ be a commutative ring with $1$. Then in $R[[x]]$
 \[
 \prod_{i=1}^\infty(1-x^i)=\sum_{k\in\mathbb Z}(-1)^kx^{g(k)}.
@@ -171,7 +171,7 @@ distinct parts are $5$, $4+1$, and $3+2$, so $e(5)-o(5)=1$, and $5=g(2)$.
 
 \begin{corollary}[Euler's recurrence for the numbers of partitions]\label{cor:partition-recurrence}
 \uses{def:pentagonal-number, def:integer-partition}
-\origin{\cite[Section~41]{Euler1753Partitione}; \cite[Section~1.8, (1.91)]{Stanley2012}}
+\origin{\cite[Section~41]{Euler1753Partitione}; \cite[Section~1.8, (1.91)]{Stanley2012}; see also \cite[\S324, p.~270]{Euler1748}}
 For every integer $n\geq1$
 \[
 p(n)=\sum_{k\geq1}(-1)^{k-1}\bigl(p(n-g(k))+p(n-g(-k))\bigr),
@@ -204,7 +204,8 @@ p(8)&=p(7)+p(6)-p(3)-p(1)=15+11-3-1=22.
 Euler found the expansion by multiplying out many factors, and then he had no proof for almost ten years. It is first mentioned in a
 letter that Daniel Bernoulli wrote to him on 28 January 1741. Euler stated it without proof in a paper that he presented on 6 April 1741,
 and again in letters to Nicolaus Bernoulli, Goldbach, and d'Alembert and in his book of 1748 on the analysis of the infinite
-\cite[Section~2]{Bell2005}. In the paper on the partition of numbers he used it for the recurrence of
+\cite[Section~2]{Bell2005}. The book also gives the coefficients of the recurrence of Corollary~\ref{cor:partition-recurrence}
+\cite[\S\S323--324, pp.~269--270]{Euler1748}. In the paper on the partition of numbers he used it for the recurrence of
 Corollary~\ref{cor:partition-recurrence} and tested it for $p(30)=5604$ \cite[Section~41]{Euler1753Partitione}. The same paper contains
 Corollary~\ref{cor:pentagonal-distinct-parts} as a remark \cite[Section~46]{Euler1753Partitione}.
 

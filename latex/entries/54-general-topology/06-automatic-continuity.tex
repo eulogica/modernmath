@@ -48,23 +48,42 @@ has the Baire property is meagre.
 \end{corollary}
 
 \begin{theorem}\label{thm:automatic-continuity}
-\uses{thm:pettis, prop:baire-groups}
+\uses{thm:pettis, prop:baire-groups, def:baire-property, prop:baire-property, def:borel-sets}
 \origin{\cite[Theorem~2.3.3]{Gao2009}; \cite[Theorem~1.2.6]{BeckerKechris1996};
   \cite[Theorem~9.10]{Kechris1995}}
-\source{\cite[Theorem~2.3.3]{Gao2009}}
 Let $\varphi\colon G\to H$ be a homomorphism of Polish groups. If $\varphi$ is
-Baire measurable, in particular if it is Borel, then $\varphi$ is continuous.
+Baire measurable (Definition~\ref{def:baire-property}), in particular if it is Borel
+(Proposition~\ref{prop:baire-property}(1)), then $\varphi$ is continuous.
 If moreover $\varphi(G)$ is not meagre in $H$, then $\varphi$ is open.
 \end{theorem}
 
 \begin{proof}
-\source{\cite[Theorem~9.10]{Kechris1995}}
+\uses{thm:pettis, prop:baire-groups, prop:meagre, thm:gdelta-polish, def:analytic, def:baire-property}
 It suffices to prove continuity at $1_G$. Let $U$ be an open neighbourhood of
 $1_H$ and $V$ one with $V^{-1}V\subseteq U$. If $\{h_n\}$ is dense in $H$, the
-sets $\varphi^{-1}(h_nV)$ cover $G$, so one of them, $A$, is non-meagre, and $A$
-has the Baire property. By Theorem~\ref{thm:pettis}, $A^{-1}A$ contains an open
+sets $\varphi^{-1}(h_nV)$ cover $G$. The Polish group $G$ is not meagre in itself
+(Proposition~\ref{prop:baire-groups}), and a countable union of meagre sets is meagre
+(Proposition~\ref{prop:meagre}(1)), so one of these sets, $A$, is non-meagre. It has the
+Baire property, because $\varphi$ is Baire measurable and the sets $h_nV$ are open. By
+Theorem~\ref{thm:pettis}, $A^{-1}A$ contains an open
 neighbourhood of $1_G$, and
 $A^{-1}A\subseteq\varphi^{-1}(V^{-1}V)\subseteq\varphi^{-1}(U)$.
+
+Now let $\varphi(G)$ be non-meagre in $H$. We show first that $\varphi(U)$ is a
+neighbourhood of $1_H$ for every open neighbourhood $U$ of $1_G$. Let $V$ be an open
+neighbourhood of $1_G$ with $V^{-1}V\subseteq U$. If $\{g_n\}$ is dense in $G$, the sets
+$g_nV$ cover $G$, so the sets $\varphi(g_n)\varphi(V)$ cover $\varphi(G)$, and one of them
+is non-meagre. Translations of $H$ are homeomorphisms, so $\varphi(V)$ is non-meagre
+(Proposition~\ref{prop:meagre}). The open subset $V$ of the Polish space $G$ is a Polish space
+(Theorem~\ref{thm:gdelta-polish}), and $\varphi$ is continuous by the first part, so
+$\varphi(V)$ is analytic (Definition~\ref{def:analytic}) and has the Baire property
+(Definition~\ref{def:baire-property}). By Theorem~\ref{thm:pettis}, the set
+$\varphi(V)^{-1}\varphi(V)=\varphi(V^{-1}V)$, which is contained in $\varphi(U)$, contains
+an open neighbourhood of $1_H$.
+
+Finally, let $W\subseteq G$ be open and $g\in W$. Then $g^{-1}W$ is an open neighbourhood
+of $1_G$, so $\varphi(W)=\varphi(g)\varphi(g^{-1}W)$ is a neighbourhood of $\varphi(g)$.
+Hence $\varphi(W)$ is open.
 \end{proof}
 
 \begin{corollary}\label{cor:open-mapping}

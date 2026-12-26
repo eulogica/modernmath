@@ -1,0 +1,205 @@
+# Formalisations of statements of the area Convex and discrete geometry (52-XX)
+# (see formal/README.md).
+
+# 01-convex-sets
+
+def:convex-set:
+  - decl: [Convex, convex_iff_add_mem]
+    match: definition
+    note: >-
+      Convex says that the set is star-convex at each of its points, and
+      convex_iff_add_mem is the condition of the page. The scalars form a
+      semiring with a partial order, with no assumption that relates the order
+      and the operations, and the space is an additive commutative monoid with
+      a scalar action, for which the axioms of a semimodule are not needed.
+    checked: 2026-12-25
+
+prop:intersection-convex:
+  - decl: [convex_iInter, convex_sInter, convex_univ]
+    match: general
+    note: >-
+      Intersections of a family and of a set of convex sets, and the whole
+      space. As for the definition of a convex set, the axioms of a semimodule
+      are not needed.
+    checked: 2026-12-25
+
+prop:sum-convex:
+  - decl: Convex.add
+    match: same
+    note: >-
+      The scalars form a semiring with a partial order, and the space is a
+      semimodule over it (a Module on an additive commutative monoid).
+    checked: 2026-12-25
+
+def:convex-hull:
+  - decl: [convexHull, subset_convexHull, convex_convexHull, convexHull_min]
+    match: definition
+    note: >-
+      convexHull is the closure operator that sends a set to the intersection
+      of the convex sets that contain it. The other three declarations say
+      that it contains the set, that it is convex, and that it is contained in
+      every convex set that contains the set.
+    checked: 2026-12-25
+
+def:convex-combination:
+  - decl: [Finset.centerMass, Finset.centerMass_eq_of_sum_1, Convexity.StdSimplex]
+    match: definition
+    note: >-
+      Finset.centerMass is the inverse of the sum of the weights times the
+      weighted sum of the points, over a field without an order. If the sum of
+      the weights is 0, its value in Mathlib is 0, and the page leaves the
+      centre of mass undefined. Finset.centerMass_eq_of_sum_1 says that it is
+      the weighted sum if the weights have the sum 1. An element of
+      Convexity.StdSimplex consists of convex weights on a type, only finitely
+      many of which are not 0. These are the convex weights of the page if the
+      type is finite. The convex combinations are the values of
+      Finset.centerMass for such weights.
+    checked: 2026-12-25
+
+thm:convex-hull-combinations:
+  - decl: [mem_convexHull_iff_exists_fintype, mem_convexHull_of_exists_fintype]
+    match: same
+    note: >-
+      The scalars form a field with a linear order that satisfies
+      IsStrictOrderedRing, that is, an ordered field. In the first declaration
+      the finite index set is a type of the lowest universe. The second one is
+      the implication from right to left for index sets in every universe.
+    checked: 2026-12-25
+
+# 02-caratheodory-radon-helly
+
+def:affine-independent:
+  - decl: [AffineIndependent, affineIndependent_iff]
+    match: definition
+    note: >-
+      AffineIndependent is defined for families of points of an affine space
+      over a ring. affineIndependent_iff is the condition of the page, for
+      families of vectors of a module.
+    checked: 2026-12-25
+
+lem:affine-independent-card:
+  - decl: [finiteDimensional_iff_finite, AffineIndependent.card_le_finrank_succ]
+    match: general
+    note: >-
+      By the first declaration an affinely independent family is finite if and
+      only if the differences of its points span a space of finite dimension,
+      which is the case in a space of finite dimension. By the second one the
+      number of members of a finite affinely independent family is at most
+      the dimension of the space of the differences of its points plus 1, over
+      a division ring and without the assumption that the ambient space has
+      finite dimension. The bound of the page follows, because the dimension
+      of a subspace is at most that of the space.
+    checked: 2026-12-25
+
+thm:caratheodory:
+  - decl: [convexHull_eq_union, eq_pos_convex_span_of_mem_convexHull]
+    match: partial
+    note: >-
+      convexHull_eq_union is the description of the convex hull as a union, in
+      a vector space of any dimension. In
+      eq_pos_convex_span_of_mem_convexHull the point is a convex combination
+      with positive weights of an affinely independent finite family. The
+      bound d + 1 in a space of dimension d is not a part of the declarations.
+      It follows from Lemma~\ref{lem:affine-independent-card}.
+    checked: 2026-12-25
+
+thm:radon:
+  - decl: Convex.radon_partition
+    match: partial
+    note: >-
+      The statement for an affinely dependent family, in a vector space of any
+      dimension. The consequence for d + 2 points in a space of dimension d is
+      not a part of the declaration. It follows from
+      Lemma~\ref{lem:affine-independent-card}.
+    checked: 2026-12-25
+
+thm:helly-finite:
+  - decl: Convex.helly_theorem
+    match: same
+    note: >-
+      The family is indexed by a finite set with at least finrank + 1
+      elements. Convex.helly_theorem' assumes instead that every subfamily
+      with at most finrank + 1 members has a common point, and it needs no
+      lower bound for the number of members.
+    checked: 2026-12-25
+
+thm:helly-compact:
+  - decl: Convex.helly_theorem_compact
+    match: same
+    note: >-
+      The space carries a Hausdorff topology that need not be compatible with
+      the operations, as on the page.
+    checked: 2026-12-25
+
+# 03-convex-functions
+
+def:ordered-vector-space:
+  - decl: [IsOrderedAddMonoid, IsOrderedModule]
+    match: definition
+    note: >-
+      Mathlib has no single name for the notion. It is a vector space with a
+      partial order that satisfies these two classes. The second one also
+      requires that a ≤ b and 0 ≤ u imply a • u ≤ b • u. This follows from the
+      condition of the page for the scalar b − a. The theorems on Jensen's
+      inequality assume the strict form IsStrictOrderedModule, which is
+      equivalent for vector spaces over an ordered field.
+    checked: 2026-12-25
+
+def:convex-function:
+  - decl: [ConvexOn, ConcaveOn]
+    match: definition
+    note: >-
+      Both contain the condition that the set is convex. The definitions are
+      more general than on the page: the scalars form a semiring with a
+      partial order, and the space and the values are additive commutative
+      monoids with scalar actions, the values with a partial order.
+    checked: 2026-12-25
+
+def:strictly-convex-function:
+  - decl: [StrictConvexOn, StrictConcaveOn]
+    match: definition
+    note: >-
+      Stated in the same generality as ConvexOn and ConcaveOn.
+    checked: 2026-12-25
+
+thm:jensen-ordered-field:
+  - decl: [ConvexOn.map_sum_le, ConvexOn.map_centerMass_le,
+      ConcaveOn.le_map_sum, ConcaveOn.le_map_centerMass]
+    match: same
+    note: >-
+      The first and the third declaration are the inequalities (1) for convex
+      and for concave functions, and the other two are the inequalities (2),
+      stated for centres of mass. The values lie in an additive commutative
+      group with a partial order that is compatible with the addition and with
+      the products by positive scalars.
+    checked: 2026-12-25
+
+thm:jensen-equality:
+  - decl: [StrictConvexOn.map_sum_eq_iff, StrictConcaveOn.map_sum_eq_iff]
+    match: same
+    note: >-
+      Positive weights with the sum 1, for strictly convex and for strictly
+      concave functions.
+    checked: 2026-12-25
+  - decl: [StrictConvexOn.map_sum_eq_iff', StrictConcaveOn.map_sum_eq_iff']
+    match: general
+    note: >-
+      The weights are only assumed to be nonnegative, and the condition is
+      required for the points whose weights are not 0.
+    checked: 2026-12-25
+
+thm:convex-maximum-principle:
+  - decl: [ConvexOn.exists_ge_of_mem_convexHull,
+      ConcaveOn.exists_le_of_mem_convexHull]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The order of the values is total.
+    checked: 2026-12-25
+
+prop:convex-on-interval:
+  - decl: [ConvexOn.le_max_of_mem_Icc, ConcaveOn.min_le_of_mem_Icc]
+    match: partial
+    note: >-
+      The two inequalities. That the point lies in the set is not a part of
+      the declarations.
+    checked: 2026-12-25

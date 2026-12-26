@@ -199,7 +199,14 @@ def strands(latex_dir=LATEX):
 def primary_codes(latex_dir=LATEX):
     """The primary MSC2020 code of each page, by its stem (msc/entries.tsv, beside the folder
     of the LaTeX sources). msc/tools/msc.py check says what is wrong with the file."""
-    lines = (Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8").splitlines()
+    return read_codes((Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8"))
+
+
+def read_codes(text):
+    """The same, from the text of msc/entries.tsv."""
+    lines = text.splitlines()
+    if not lines:
+        return {}
     rows = [line.split("\t") for line in lines if line.strip() and not line.startswith("#")]
     stem, primary = rows[0].index("stem"), rows[0].index("primary")
     return {row[stem].strip(): row[primary].strip() for row in rows[1:]}
@@ -212,7 +219,8 @@ def page_labels(latex_dir=LATEX):
     "18-XX", and the front matter, the root of the tree, has "0".
 
     The labels are not stored: a new page, or a page whose code changes, can change those of
-    the pages after it under its code. The permanent name of a page is its tag."""
+    the pages after it under its code. The permanent name of a page is its tag
+    (page_tags.py), as 05C35+triangle-removal-lemma."""
     codes, count, out = primary_codes(latex_dir), {}, {}
     for stem in stems(latex_dir):
         if stem == FRONT:

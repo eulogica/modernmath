@@ -182,7 +182,7 @@ the paper of Ehrling of 1954 similar estimates for the norms of concrete Sobolev
 not have the properties required in the lemma, and conclude that the name does not seem justified.
 According to Chen, Jüngel, and Liu the theorem of 1963 was the first result on the compact
 embedding of spaces of functions with values in a Banach space {cite:p}`ChenJungelLiu2014`.
-Dubinski\u{\i} extended it in 1965 to nonlinear sets in the place of the space $X_0$, and Barrett
+Dubinskiĭ extended it in 1965 to nonlinear sets in the place of the space $X_0$, and Barrett
 and Süli later corrected an oversight in his theorem.
 
 Chen, Jüngel, and Liu write that Simon removed unnecessary assumptions on the spaces, and they

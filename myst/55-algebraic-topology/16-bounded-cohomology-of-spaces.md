@@ -142,7 +142,11 @@ The realisation of $\Delta[n]$ is $\Delta^n$. The space $|\partial\Delta[n]|$ is
 Let $f\colon X\to Y$ be a weak homotopy equivalence of topological spaces. For every $n\ge0$ the maps
 
 $$
-f_*\colon H_n(X)\to H_n(Y),\qquad f_*\colon H_n^{\ell^1}(X)\to H_n^{\ell^1}(Y),\qquad f^*\colon H_b^n(Y)\to H_b^n(X)
+\begin{aligned}
+f_*&\colon H_n(X)\to H_n(Y),\\
+f_*&\colon H_n^{\ell^1}(X)\to H_n^{\ell^1}(Y),\\
+f^*&\colon H_b^n(Y)\to H_b^n(X)
+\end{aligned}
 $$
 
 are isometric isomorphisms.
@@ -229,7 +233,10 @@ $$
 where $(y,c)\in E_m$. This does not depend on the choice of $c$, because $\mu_m$ is invariant under translations. Clearly $\|AF\|\le\|F\|$, and $A(\varphi\circ q)=\varphi$ for $\varphi\in\ell^\infty(S_m(X))$. For $F\in\ell^\infty(E_{m-1})$ and $0\le i\le m$ {prf:ref}`lem-compatible-means`(2) with $\theta=\delta_i$ gives
 
 $$
-(AF)(d_iy)=\mu_{m-1}\bigl(a\mapsto F(d_iy,\delta_i^*(c)+a)\bigr)=\mu_m\bigl(a\mapsto F(d_i(y,c+a))\bigr)=A(F\circ d_i)(y).
+\begin{aligned}
+(AF)(d_iy)&=\mu_{m-1}\bigl(a\mapsto F(d_iy,\delta_i^*(c)+a)\bigr)\\
+&=\mu_m\bigl(a\mapsto F(d_i(y,c+a))\bigr)=A(F\circ d_i)(y).
+\end{aligned}
 $$
 
 So the maps $A$ commute with the differentials of the bounded functions on $E$ and on $\operatorname{Sing}X$. Let $B^m(\varphi)=A(\varphi\circ\eta)$ for $\varphi\in C_b^m(X')$. Since $\eta$ commutes with the faces, $B$ commutes with the differentials. Finally $B^m(p^*\varphi)=A(\varphi\circ\operatorname{Sing}(p)\circ\eta)=A(\varphi\circ q)=\varphi$.
@@ -241,7 +248,10 @@ So the maps $A$ commute with the differentials of the bounded functions on $E$ a
 Let $X$ be a simply connected space, and let $\varepsilon\colon\mathbb{R}\to C_b^0(X)$ be the map that sends a number to the constant function with this value. There are linear maps $k^0\colon C_b^0(X)\to\mathbb{R}$ and $k^m\colon C_b^m(X)\to C_b^{m-1}(X)$ for $m\ge1$ with $\|k^m\|\le1$ for all $m\ge0$ and
 
 $$
-k^0\circ\varepsilon=\mathrm{id},\qquad k^1\circ\delta^0+\varepsilon\circ k^0=\mathrm{id},\qquad k^{m+1}\circ\delta^m+\delta^{m-1}\circ k^m=\mathrm{id}\quad(m\ge1).
+\begin{aligned}
+&k^0\circ\varepsilon=\mathrm{id},\qquad k^1\circ\delta^0+\varepsilon\circ k^0=\mathrm{id},\\
+&k^{m+1}\circ\delta^m+\delta^{m-1}\circ k^m=\mathrm{id}\quad(m\ge1).
+\end{aligned}
 $$
 
 In particular $H_b^m(X)=0$ for every $m\ge1$.
@@ -251,7 +261,10 @@ In particular $H_b^m(X)=0$ for every $m\ge1$.
 *Highly connected spaces.* Let $N\ge1$, let $Y$ be an $N$-connected space, and let $v\in Y$. We construct maps $T_m\colon S_m(Y)\to S_{m+1}(Y)$ for $0\le m\le N$ with $d_0(T_m\sigma)=\sigma$ for all $\sigma$, with $d_1(T_0\sigma)=v$, and with $d_{i+1}(T_m\sigma)=T_{m-1}(d_i\sigma)$ for $m\ge1$ and $0\le i\le m$. If $T_{m-1}$ is constructed, the simplices $\sigma,T_{m-1}(d_0\sigma),\dots,T_{m-1}(d_m\sigma)$ agree on their common faces. So they form a continuous map from the boundary of $\Delta^{m+1}$ to $Y$. This boundary is homeomorphic to $S^m$, and $m\le N$. Hence the map has an extension $T_m\sigma$ to $\Delta^{m+1}$. The start of the induction, for $m=0$, is a path from $v$ to $\sigma$. Let $\kappa^0(\varphi)=\varphi(v)$ and $\kappa^m(\varphi)=\varphi\circ T_{m-1}$ for $1\le m\le N+1$. These maps have norm at most $1$. For $1\le m\le N$ and $\varphi\in C_b^m(Y)$ we have
 
 $$
-\kappa^{m+1}(\delta\varphi)(\sigma)=(\delta\varphi)(T_m\sigma)=\varphi(\sigma)-\sum_{i=0}^m(-1)^i\varphi(T_{m-1}(d_i\sigma))=\varphi(\sigma)-\delta(\kappa^m\varphi)(\sigma),
+\begin{aligned}
+\kappa^{m+1}(\delta\varphi)(\sigma)&=(\delta\varphi)(T_m\sigma)=\varphi(\sigma)-\sum_{i=0}^m(-1)^i\varphi(T_{m-1}(d_i\sigma))\\
+&=\varphi(\sigma)-\delta(\kappa^m\varphi)(\sigma),
+\end{aligned}
 $$
 
 and $\kappa^1(\delta\varphi)(\sigma)=\varphi(\sigma)-\varphi(v)$ for $\varphi\in C_b^0(Y)$.
@@ -277,7 +290,10 @@ Let $X$ be a path-connected space with a simply connected covering space. The ne
 Let $X$ be a path-connected space, and let $p\colon\tilde X\to X$ be a quotient covering map with a group $G$ and with a simply connected space $\tilde X$. So $G\cong\pi_1(X,x)$ for every $x\in X$. Let $D\subseteq\tilde X$ be a set that contains exactly one point of every orbit of $G$, and for $y\in\tilde X$ let $\gamma(y)$ be the element of $G$ with $y\in\gamma(y)D$. Then $\gamma(gy)=g\gamma(y)$ for $g\in G$. The *classifying chain map* is the chain map
 
 $$
-c_X\colon C_n(X)\to C_n(G;\mathbb{R}),\qquad c_X(\sigma)=\bigl[\gamma(y_0)^{-1}\gamma(y_1)\,|\,\cdots\,|\,\gamma(y_{n-1})^{-1}\gamma(y_n)\bigr],
+\begin{aligned}
+c_X&\colon C_n(X)\to C_n(G;\mathbb{R}),\\
+c_X(\sigma)&=\bigl[\gamma(y_0)^{-1}\gamma(y_1)\,|\,\cdots\,|\,\gamma(y_{n-1})^{-1}\gamma(y_n)\bigr],
+\end{aligned}
 $$
 
 where $\tilde\sigma\colon\Delta^n\to\tilde X$ is a lift of $\sigma$ and $y_i=\tilde\sigma(e_i)$. It is induced by the $G$-chain map $\rho\colon C_n(\tilde X)\to S_n(G)$ with $\rho(\tilde\sigma)=(\gamma(y_0),\dots,\gamma(y_n))$.
@@ -286,7 +302,10 @@ where $\tilde\sigma\colon\Delta^n\to\tilde X$ is a lift of $\sigma$ and $y_i=\ti
 The definition does not depend on the choice of the lift $\tilde\sigma$, because the other lifts are $g\tilde\sigma$ with $g\in G$. The chain map $c_X$ maps simplices to elements of the basis of $C_n(G;\mathbb{R})$, so its norm is at most $1$. It extends to the completions and gives maps
 
 $$
-H_n(X)\to H_n(G;\mathbb{R}),\qquad H_n^{\ell^1}(X)\to H_n^{\ell^1}(G;\mathbb{R}),\qquad c_X^*\colon H_b^n(G;\mathbb{R})\to H_b^n(X)
+\begin{aligned}
+&H_n(X)\to H_n(G;\mathbb{R}),\qquad H_n^{\ell^1}(X)\to H_n^{\ell^1}(G;\mathbb{R}),\\
+&c_X^*\colon H_b^n(G;\mathbb{R})\to H_b^n(X)
+\end{aligned}
 $$
 
 that do not increase the seminorms, with $c_X^*(f)=f\circ c_X$ for $f\in C_b^n(G;\mathbb{R})$. We call them the *classifying maps*.

@@ -86,11 +86,13 @@
         k: words(title), x: words(code).concat(["area"], words(slug)), w: 5, order: i });
     });
     d.entries.forEach((e, i) => {
-      const [stem, label, title, area, primary, secondary, , , intro] = e;
+      const [stem, label, title, area, primary, secondary, , , intro, tag, others] = e;
       if (intro) return;
+      const tags = [tag].concat(String(others || "").split(" ")).filter(Boolean);
       const ar = d.areas[area];
       out.push({ type: "e", d, i, id: stem, num: String(label).toLowerCase(), title, name: String(label), sub: [ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
-        k: words(title), x: ["page", String(label).toLowerCase()].concat(words(primary), words(secondary)), w: 4, order: 1000 + i });
+        tags: tags.map((t) => t.toLowerCase()),
+        k: words(title), x: ["page", String(label).toLowerCase()].concat(words(primary), words(secondary), words(tags.join(" "))), w: 4, order: 1000 + i });
     });
     d.statements.forEach((s, i) => {
       const [label, kind, num, title, tag, entry, flag, main] = s;
@@ -264,6 +266,7 @@
       s += g;
     }
     if (r.tag && r.tag === q) s += 100;
+    if (r.tags && r.tags.includes(q)) s += 100;
     if (r.label && r.label === q) s += 100;
     if (r.code && r.code === q) s += 100;
     else if (r.type === "c" && CODE.test(q) && r.code.startsWith(q)) s += 3 + (r.rank <= 3 ? (3 - r.rank) * 0.3 : 0);
@@ -379,10 +382,11 @@
       out.push(["msc", "In the tree", u(`msc/${code}/`)]);
       out.push(["atlas", "In the atlas", u(`atlas/#area=${encodeURIComponent(slug)}`)]);
     } else if (r.type === "e") {
-      const [stem, , , area, primary, , slug, page] = d.entries[r.i];
+      const [stem, , , area, primary, , slug, page, , tag] = d.entries[r.i];
       const ar = d.areas[area];
       out.push(["read", "Read", u(slug)]);
       if (page) out.push(["latex", "LaTeX version", u(`latex/${page}.html`)]);
+      if (tag) out.push(["tag", `Tag ${tag}`, u(`latex/tag/${tag}.html`)]);
       if (ar) out.push(["graph", "Dependency graph", u(`depgraph/${ar[0]}/#entry=${encodeURIComponent(stem)}`)]);
       if (primary) out.push(["msc", "In the tree", u(`msc/${primary}/`)]);
       out.push(["atlas", "In the atlas", u(`atlas/#entry=${encodeURIComponent(stem)}`)]);

@@ -15,7 +15,10 @@ proof trees, and lists any TeX left where readers see it:
     browser, so that is left out too.
 
 It catches, for instance, maths in a MyST page title, a stray \\label left in a
-MyST file, or a bibliography entry whose maths the citation renderer prints as TeX.
+MyST file, a bibliography entry whose maths the citation renderer prints as TeX, or an
+accent written as a command (\\v{C}ech). check_myst.py finds most of this in the MyST files
+before the build, and also what the site no longer shows as TeX: Markdown drops the
+backslashes of Fr\\'ed\\'eric.
 
 On the pages that use MathJax it also reads the formulas, since a formula that MathJax cannot
 typeset shows only in the browser. It lists each environment that MathJax does not know (an error
@@ -36,8 +39,10 @@ from bs4 import BeautifulSoup, Comment
 
 from mathjax_names import COMMANDS, ENVIRONMENTS
 
-# A command (\label, \mathbb), \( \) or \[ \], $...$, or a braced sub- or superscript.
-TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+# A command (\label, \mathbb), \( \) or \[ \], $...$, a braced sub- or superscript, an accent
+# (\'e, \v{C}, \u{\i}), or a letter written as a command (\o, \l).
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{|"
+                 r"\\['`\"^~=.]\{?\\?[A-Za-z]|\\[uvHtcdbkr]\s?(?:\{|\\[ij](?![A-Za-z]))|\\[oOlLij](?![A-Za-z])")
 # What plasTeX writes for a reference that it cannot resolve.
 UNRESOLVED = re.compile(r"\?\?")
 # Maths that MathJax typesets on the LaTeX site.

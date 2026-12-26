@@ -193,6 +193,11 @@ metrics of the two models (Sections I.6.17 and I.6.18 of {cite}`BridsonHaefliger
 survey of Cannon, Floyd, Kenyon, and Parry (Section 7 of {cite}`CannonFloydKenyonParry1997`), and Petersen compares the half-space and the ball
 (Section 4.3.3.2 of {cite}`Petersen2016`). Voight gives the volume and the curvature in dimension $3$ (Section 36.1 of {cite}`Voight2021`).
 
+Do Carmo computes the Christoffel symbols and the sectional curvature of the half-space in every dimension (Chapter 8, Section 3 of {cite}`DoCarmo1992`). The ball model of
+that book has radius $2$, so that its metric is the one of Riemann for $\alpha=-1$, and an explicit map shows that it is isometric to the half-space
+(Chapter 8, Section 5, p. 177 of {cite}`DoCarmo1992`). Do Carmo remarks that Riemann gave the formula for the line element without proof, and leaves its proof as an exercise
+(Chapter 4, p. 88, and Chapter 8, Exercise 1 of {cite}`DoCarmo1992`).
+
 % formalisation-note
 
 The hyperbolic metric on the half-space, its Levi-Civita connection, its curvature, and its volume are formalised in Tau Ceti (the Tau Ceti contributors), in the folder

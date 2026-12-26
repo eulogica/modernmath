@@ -104,11 +104,31 @@ morphisms". Statements, figures and subsections are numbered within the page: De
 the front matter 0. The build works the labels out from `msc/entries.tsv` and the order of the
 `part.tex` files (`page_labels()` in `latex/tools/layout.py`; `menu.py` writes them for LaTeX
 in `latex/_pagelabels.tex`), so never write one in the sources. They change when a page with
-the same code is added before others, or when a primary code changes; tags do not, so cite by
-tag. Nothing shown to readers says how many main results a page or an area has. The programs and
+the same code is added before others, or when a primary code changes; so cite a page by its
+tag (below), never by its label. Nothing shown to readers says how many main results a page or an area has. The programs and
 their data still call a page an "entry" (`msc/entries.tsv`, `latex/entries/`, `#entry=<stem>`
 in addresses, the keys `entries` and `entry` of the data): these names are part of addresses
 and formats, and stay.
+
+**Page tags.** A page is cited by its tag: its primary code, a plus sign, and its *keyword*,
+which is the label of its `\section` without `sec:`, as in `05C35+triangle-removal-lemma` for
+`sec:triangle-removal-lemma`. The introduction of an area has the class of the area, as in
+`05-XX+about-combinatorics`; the front matter has no such tag. The keyword names the page: it
+is unique in ModernMath and never changes, so choose the label of a new page with care and never
+rename it. It is a few small-letter words with hyphens that say what the page is about to a
+reader who sees only them: no abbreviation (`sec:universal-minimal-flow`, not `sec:umf`), and no
+word that other pages could claim as well (`sec:limits-colimits`, not `sec:limits`); write
+`cstar` for C*. Some older pages have labels that are not like this; `latex/page-keywords.tsv`
+gives them another keyword (the label, a tab, the keyword), and their labels stay. Never change
+or drop a line of it that is in `main`. The
+code only says what the page is about. The tags are computed (`latex/tools/page_tags.py`), so
+never write one in the sources, and a new page needs nothing more than its label and its line in
+`msc/entries.tsv`. A tag that a page once had goes on naming it: when the primary code of a
+page changes, or a page is merged into another, add a line to `legacy/page-tags.tsv` (the tag it
+had, a tab, the label of the page that it names now), and the site forwards the old address.
+`tags.py check --base origin/main` fails without the line, and prints it for a change of code.
+Lines are never dropped. The four-character tag that a page also has in `latex/tags` forwards to
+its tag with the keyword.
 
 **One kind of page.** All pages are of one kind and follow the same rules. A
 page treats one topic: it states the definitions and results of that topic, proves
@@ -376,6 +396,8 @@ every page and in both versions, and holds, in this order:
   of its width, and at least 24rem on a phone (`myst/encyclopaedia.css`).
 * one line of links: "Show this page in the full dependency graph of its area or in
   the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
+* the tag of the page: "To cite this page, use its permanent tag,
+  05C35+triangle-removal-lemma.", linked to its tag page ("Page tags").
 
 It has no link to the tree of ModernMath (`/msc/#entry=`), and the page gives the codes
 nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py` write
@@ -386,8 +408,9 @@ site a `<details class="mm-entry-info">` with `<br>` between the codes, which
 
 The introduction of an area has the same dropdown, for the area: the code and title of
 its class (`46-XX`), the graph of the area, opened at its pages
-(`/depgraph/<area>/?embed`), and the line "Show this area in its full dependency graph or
-in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`. It comes under the
+(`/depgraph/<area>/?embed`), the line "Show this area in its full dependency graph or
+in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`, and the tag of the
+introduction. It comes under the
 title on both sites, on the MyST site below the area's banner. An area that holds
 no pages yet has no graph and no dropdown; it gets both with its first page.
 `area_info_markdown` and `area_info_html` write it, for the same two scripts.
@@ -544,7 +567,8 @@ way upstream").
   see the preamble.
 * Environments: `definition`, `theorem`, `proposition`, `corollary`, `lemma`
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
-* **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
+* **Permanent tags** (`latex/tags`). (For the tags by which pages are cited, see "Page
+  tags" above.) Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
   `build.sh`). A new tag begins with the block of the label's area
   (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
@@ -615,7 +639,15 @@ way upstream").
   ``{cite:p}`Ellis1960` `` after what the work is cited for, ``(Theorem 2.1 of
   {cite}`Ellis1960`)`` with a locator. The `\origin` and `\source` lines of the LaTeX version
   have no counterpart here.
-* Math between `$...$` or `$$...$$`, standard LaTeX only.
+* Math between `$...$` or `$$...$$`, standard LaTeX only. No LaTeX outside formulas: write
+  the letters themselves (Čech and Frédéric, not `\v{C}ech` and `Fr\'ed\'eric`) and the
+  references of MyST. Leave a blank line before a display (`$$`) if it has a label, or if one
+  of its lines begins with `\begin{pmatrix}` or another environment that MyST reads as a
+  formula of its own (`equation`, `align`, `gather`, `matrix` and the like, but not `aligned`
+  or `cases`), begins with `- ` or `+ `, or is a single `=`. Straight after a line of text MyST
+  takes such a line out of the display and shows the `$$`.
+  `python3 latex/tools/check_myst.py [PAGE ...]` finds all this in a few seconds: run it before
+  you push.
 * There are no dependency lists or permanent tags in this version.
 * Do not write numbers in the MyST files. Before `myst build`,
   `myst/tools/site_map.py` gives every statement the number of its LaTeX twin
@@ -822,10 +854,11 @@ way upstream").
 * Besides building, the workflow fails if a label has no tag or an item has two
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
-  --base`); if a MyST statement has no LaTeX twin or
+  --base`); if LaTeX stands outside formulas in a MyST page (`latex/tools/check_myst.py`, in
+  the first minutes of the build); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
-  title or a stray `\label` in a MyST file, a `\ref` shows as "??", or a formula of the
+  title, a stray `\label` or an accent written as a command, a `\ref` shows as "??", or a formula of the
   LaTeX site has a command or an environment that MathJax does not know, or a command
   inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
   names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in

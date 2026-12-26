@@ -15,8 +15,11 @@ countable union of nowhere dense sets ({prf:ref}`def-nowhere-dense`),
 *non-meagre* if it is not meagre, and *comeagre* if its complement is
 meagre. A set $A\subseteq X$ has the *Baire property* if there is an open
 set $U\subseteq X$ such that the symmetric difference
-$(A\setminus U)\cup(U\setminus A)$ is meagre. Every analytic or coanalytic set
-has the Baire property. For $A\subseteq X$
+$(A\setminus U)\cup(U\setminus A)$ is meagre. If $X$ is a Polish space, every
+analytic and every coanalytic subset of $X$ ({prf:ref}`def-analytic`) has the
+Baire property. A map $f\colon X\to Y$ to a topological space $Y$ is *Baire
+measurable* if $f^{-1}(V)$ has the Baire property for every open set
+$V\subseteq Y$. For $A\subseteq X$
 one writes $\forall^*x\,A(x)$, or $\forall^*x\in X\,A(x)$, if $A$ is comeagre in
 $X$, and $\exists^*x\,A(x)$ if $A$ is non-meagre in $X$.
 :::

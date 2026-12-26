@@ -342,6 +342,166 @@
    "start": 111,
    "kind": "theorem"
   },
+  "Cardinal.PartitionRel": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 212,
+   "end": 214,
+   "start": 208,
+   "kind": "def"
+  },
+  "Cardinal.PartitionRel.exists_subset_isHomogeneousOn": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 244,
+   "end": 255,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "Cardinal.PartitionRel.mono": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 226,
+   "end": 233,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "Cardinal.erdos_rado": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.ErdosRado",
+   "line": 101,
+   "end": 124,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Cardinal.erdos_rado_beth": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.ErdosRado",
+   "line": 127,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "Cardinal.erdos_rado_beth_add_one": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.ErdosRado",
+   "line": 133,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Cardinal.iteratedTwoPow": {
+   "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Beth",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "def"
+  },
+  "Cardinal.iteratedTwoPow_beth": {
+   "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Beth",
+   "line": 85,
+   "end": 88,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Cardinal.iteratedTwoPow_succ": {
+   "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Beth",
+   "line": 74,
+   "end": 76,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "Cardinal.iteratedTwoPow_zero": {
+   "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Beth",
+   "line": 70,
+   "end": 71,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "Cardinal.le_iteratedTwoPow": {
+   "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Beth",
+   "line": 79,
+   "end": 82,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_beth_add": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.ErdosRado",
+   "line": 141,
+   "end": 145,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_def": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 218,
+   "end": 222,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_iff_of_mk_eq": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 295,
+   "end": 305,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_iff_powersetCard": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 261,
+   "end": 272,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_one_iff": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 310,
+   "end": 326,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_one_of_isRegular": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Pigeonhole",
+   "line": 68,
+   "end": 70,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_one_of_lt_cof": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Pigeonhole",
+   "line": 58,
+   "end": 63,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_succ_one": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Pigeonhole",
+   "line": 75,
+   "end": 77,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "Cardinal.partitionRel_zero": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 237,
+   "end": 238,
+   "start": 235,
+   "kind": "theorem"
+  },
   "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison": {
    "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
    "module": "TauCeti.CategoryTheory.Monad.KleisliComparison",
@@ -8238,6 +8398,22 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.IsEndHomogeneousOn": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 89,
+   "end": 91,
+   "start": 86,
+   "kind": "def"
+  },
+  "TauCeti.IsEndHomogeneousOn.mono": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 103,
+   "end": 105,
+   "start": 103,
+   "kind": "theorem"
+  },
   "TauCeti.IsEssential": {
    "file": "TauCeti/Order/Essential.lean",
    "module": "TauCeti.Order.Essential",
@@ -8253,6 +8429,30 @@
    "end": 67,
    "start": 61,
    "kind": "def"
+  },
+  "TauCeti.IsHomogeneousOn": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 78,
+   "end": 79,
+   "start": 76,
+   "kind": "def"
+  },
+  "TauCeti.IsHomogeneousOn.isEndHomogeneousOn": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 108,
+   "end": 110,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHomogeneousOn.mono": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 99,
+   "end": 101,
+   "start": 99,
+   "kind": "theorem"
   },
   "TauCeti.IsKernelCokernelPair": {
    "file": "TauCeti/CategoryTheory/Exact/KernelCokernelPair.lean",
@@ -15686,6 +15886,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "TauCeti.exists_forall_eq_of_apply_zero_eq": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous",
+   "line": 311,
+   "end": 318,
+   "start": 307,
+   "kind": "theorem"
+  },
   "TauCeti.exists_forall_unitDisc_eq_unitDiscStandardAutomorphismEquiv_of_pseudoHyperbolicExpr_map_eq": {
    "file": "TauCeti/Analysis/Complex/Conformal/SchwarzPick/Rigidity.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.SchwarzPick.Rigidity",
@@ -15828,6 +16036,14 @@
    "line": 204,
    "end": 208,
    "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isEndHomogeneousOn": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous",
+   "line": 300,
+   "end": 305,
+   "start": 296,
    "kind": "theorem"
   },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
@@ -16998,6 +17214,22 @@
    "start": 64,
    "kind": "theorem"
   },
+  "TauCeti.isEndHomogeneousOn_def": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 93,
+   "end": 97,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.isEndHomogeneousOn_of_encard_le": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 132,
+   "end": 152,
+   "start": 129,
+   "kind": "theorem"
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -17028,6 +17260,30 @@
    "line": 296,
    "end": 311,
    "start": 292,
+   "kind": "theorem"
+  },
+  "TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 187,
+   "end": 196,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.isHomogeneousOn_def": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 81,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.isHomogeneousOn_zero": {
+   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+   "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
+   "line": 114,
+   "end": 115,
+   "start": 112,
    "kind": "theorem"
   },
   "TauCeti.isIrreducible_blockRepresentation": {

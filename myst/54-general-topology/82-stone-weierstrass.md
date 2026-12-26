@@ -259,7 +259,9 @@ contains $z^J$. So $f(y)=f(x)$, because $f$ is continuous.
 % history
 
 Weierstrass proved in 1885 that a bounded continuous real-valued function on the line is a uniform
-limit of polynomials on every bounded interval (notes to Section 3.2 of {cite}`Engelking1989`;
+limit of polynomials on every bounded interval (Theorem (B), p. 636 of {cite}`Weierstrass1885`;
+notes to Section 3.2 of {cite}`Engelking1989`). The second part of the paper has the same result
+for continuous periodic functions and finite Fourier series (Theorem (D), p. 801 of
 {cite}`Weierstrass1885`). In the French translation of 1886 he first approximates the function by
 entire functions, which are integrals with a kernel like $e^{-x^2}$, and then approximates these
 by partial sums of their power series (Theorems (A) and (B), pp. 108–109 of
