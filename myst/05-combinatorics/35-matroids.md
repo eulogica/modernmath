@@ -388,9 +388,11 @@ with at most $k$ elements. This matroid is called the *uniform matroid* of rank 
 
 % history
 
-Whitney introduced matroids in 1935 in a paper on the abstract properties of linear dependence (Section 1 of {cite}`Oxley2003`). He considered
-finite sets, and he used the axioms for independent sets that are given in {prf:ref}`cor-matroid-finite-axioms`
-(Section 2 of {cite}`Oxley2003`).
+Whitney introduced matroids in 1935 in a paper on the abstract properties of linear dependence, for finite sets. His first
+examples are the linearly independent sets of columns of a matrix and the sets of edges of a graph that contain no circuit (§1, p.
+509 of {cite}`Whitney1935`). He defined a matroid by the ranks of the subsets, and he proved that independent sets, bases, and
+circuits lead to equivalent definitions (§§2–8, pp. 510–517 of {cite}`Whitney1935`). The axioms for independent sets are the ones
+that are given in {prf:ref}`cor-matroid-finite-axioms` (Section 2 of {cite}`Oxley2003`).
 
 For infinite sets, matroids were traditionally taken to be finitary. Then all minimal dependent sets are finite, and therefore the duality
 of finite matroids is lost. In 1966 Rado asked for a theory of infinite matroids with duality (Introduction of {cite}`BruhnEtAl2013`). Higgs

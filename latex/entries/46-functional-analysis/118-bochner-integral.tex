@@ -26,7 +26,7 @@ A function $g\colon S\to X$ is \emph{simple} if there are $x_1,\dots,x_m\in X$ a
 
 \begin{theorem}[Pettis measurability theorem]\label{thm:pettis-measurability}
 \uses{def:strongly-measurable}
-\origin{\cite[Theorem~II.1.2 and Corollary~II.1.4, pp.~42--43]{DiestelUhl1977} (the equivalence, for finite measures); see also \cite[Section~2]{HancheOlsenHolden2024} (the equivalence of (a) and (b), without proof)}
+\origin{\cite[Theorem~II.1.2 and Corollary~II.1.4, pp.~42--43]{DiestelUhl1977} (the equivalence, for finite measures); \cite[Theorems~1.1.6 and~1.1.20, pp.~5 and~10]{HytonenNeervenVeraarWeis2016}; see also \cite[Section~2]{HancheOlsenHolden2024} (the equivalence of (a) and (b), without proof)}
 Let $D\subseteq X^*$ be a nonempty set of functionals of norm at most $1$ such that $\|x\|=\sup_{x^*\in D}|\langle x^*,x\rangle|$ for every $x\in X$, for instance the unit ball of $X^*$. For a function $f\colon S\to X$ the following are equivalent:
 \begin{enumerate}
 \item[(a)] $f$ is strongly measurable;
@@ -162,7 +162,7 @@ Let $f\colon S\to X$ be Bochner integrable.
 
 \begin{theorem}[Bochner integral and closed operators]\label{thm:bochner-closed-operators}
 \uses{def:bochner-integral}
-\origin{\cite[Theorem~II.2.6, p.~47]{DiestelUhl1977} (for finite measures)}
+\origin{\cite[Theorem~II.2.6, p.~47]{DiestelUhl1977} (for finite measures); \cite[Theorem~1.2.4, p.~15]{HytonenNeervenVeraarWeis2016}}
 Let $T\colon D(T)\to Y$ be a linear operator on a linear subspace $D(T)$ of $X$ whose graph $G=\{(x,Tx):x\in D(T)\}$ is closed in $X\times Y$. Let $f\colon S\to X$ be Bochner integrable with $f(s)\in D(T)$ for almost every $s$, and let $Tf$ be Bochner integrable. Then
 \[
 \int_Sf\,d\mu\in D(T)\qquad\text{and}\qquad T\int_Sf\,d\mu=\int_STf\,d\mu.
@@ -180,7 +180,7 @@ If it does not, then by Theorem~\ref{thm:separation}(2) there are a functional $
 
 \begin{definition}[Lebesgue spaces of functions with values in a Banach space]\label{def:bochner-lp}
 \uses{def:strongly-measurable, thm:lp-spaces}
-\origin{\cite[Section~6, V, p.~273]{Bochner1933} (for functions on $\mathbb{R}^n$ and $p<\infty$); \cite[pp.~49--50]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (for $p<\infty$)}
+\origin{\cite[Section~6, V, p.~273]{Bochner1933} (for functions on $\mathbb{R}^n$ and $p<\infty$); \cite[pp.~49--50]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (for $p<\infty$); \cite[Definition~1.2.15, p.~21]{HytonenNeervenVeraarWeis2016}}
 Let $1\le p\le\infty$. The space $L^p(\mu;X)$ consists of the strongly measurable functions $f\colon S\to X$ for which $s\mapsto\|f(s)\|$ belongs to $L^p(\mu)$, with the norm $\|f\|_p=\bigl\|\,\|f(\cdot)\|\,\bigr\|_{L^p(\mu)}$. For an open set $\Omega\subseteq\mathbb{R}^n$ with Lebesgue measure we write $L^p(\Omega;X)$, and $L^p(a,b;X)$ for $\Omega=(a,b)$. A strongly measurable function $f\colon\Omega\to X$ is \emph{locally integrable} if $1_Kf\in L^1(\Omega;X)$ for every compact set $K\subseteq\Omega$.
 \end{definition}
 
@@ -188,7 +188,7 @@ By Theorem~\ref{thm:bochner-integrability} the elements of $L^1(\mu;X)$ are the 
 
 \begin{theorem}[Properties of the spaces $L^p(\mu;X)$]\label{thm:bochner-lp}
 \uses{def:bochner-lp, def:bochner-integral}
-\origin{\cite[Section~6, I, IV, and V, pp.~272--273]{Bochner1933} (for functions on $\mathbb{R}^n$: the completeness for $p<\infty$, for $p>1$ without proof, the density of the simple functions for $p=1$, and H\"older's inequality for products with complex-valued functions); \cite[pp.~49--50, and Section~IV.1, pp.~97--98]{DiestelUhl1977} (the completeness and the density of the simple functions, without proof, and item (3), for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (the completeness for $p<\infty$, without proof, and the density of the simple functions for $p=1$)}
+\origin{\cite[Section~6, I, IV, and V, pp.~272--273]{Bochner1933} (for functions on $\mathbb{R}^n$: the completeness for $p<\infty$, for $p>1$ without proof, the density of the simple functions for $p=1$, and H\"older's inequality for products with complex-valued functions); \cite[pp.~49--50, and Section~IV.1, pp.~97--98]{DiestelUhl1977} (the completeness and the density of the simple functions, without proof, and item (3), for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (the completeness for $p<\infty$, without proof, and the density of the simple functions for $p=1$); \cite[p.~21]{HytonenNeervenVeraarWeis2016} (the completeness)}
 Let $1\le p\le\infty$.
 \begin{enumerate}
 \item $L^p(\mu;X)$ is a Banach space. Every convergent sequence in it has a subsequence that converges almost everywhere to the same limit.
@@ -278,7 +278,7 @@ Bochner introduced the integral in 1933, for functions on subsets of $\mathbb{R}
 
 Diestel and Uhl name a paper of Dunford of 1935 as a second origin of the integral \cite{DiestelUhl1977}. They find the measurability theorem in a paper of Pettis of 1938 and regard it as the most basic theorem of their chapter on integration, because most of the other properties follow from those of the Lebesgue integral and from the definition of measurability. For the theorem on closed operators, which they name after Hille, they refer to the book of Hille and Phillips of 1957.
 
-Diestel and Uhl treat finite measures only \cite{DiestelUhl1977}. Hanche-Olsen and Holden state the measurability theorem for $\sigma$-finite measures and remark that this case follows easily from that of finite measures, which Pettis considered \cite{HancheOlsenHolden2024}. Arendt and Kreuter use the spaces of Bochner integrable functions to define Sobolev spaces of functions with values in a Banach space \cite{ArendtKreuter2018}.
+Diestel and Uhl treat finite measures only \cite{DiestelUhl1977}. Hanche-Olsen and Holden state the measurability theorem for $\sigma$-finite measures and remark that this case follows easily from that of finite measures, which Pettis considered \cite{HancheOlsenHolden2024}. The book of Hytönen, van Neerven, Veraar, and Weis proves the measurability theorem and the theorem on closed operators for arbitrary measure spaces. Its notes trace the first to Pettis and the second to Hille and Phillips \cite[Theorems~1.1.6, 1.1.20, and~1.2.4, pp.~5, 10, and~15, and the notes, pp.~59 and~61]{HytonenNeervenVeraarWeis2016}. Arendt and Kreuter use the spaces of Bochner integrable functions to define Sobolev spaces of functions with values in a Banach space \cite{ArendtKreuter2018}.
 
 % formalisation-note
 

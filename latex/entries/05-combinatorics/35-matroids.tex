@@ -316,7 +316,7 @@ of $B_1$.
 
 \begin{corollary}[Axioms for matroids on finite sets]\label{cor:matroid-finite-axioms}
 \uses{def:matroid-finite-rank}
-\origin{\cite[Section~2 and Theorem~3.2]{Oxley2003}}
+\origin{\cite[Section~2 and Theorem~3.2]{Oxley2003}; \cite[\S\S6 and~7, pp.~513--515]{Whitney1935} (for finite sets)}
 Let $E$ be a set.
 \begin{enumerate}
 \item Suppose that $E$ is finite. A set $\mathcal I$ of subsets of $E$ is the set of independent sets of a matroid on $E$ if and only if
@@ -356,7 +356,7 @@ For $B=E$ all subsets of $E$ are independent, and the matroid is called \emph{fr
 
 \begin{example}[Matroids of vectors]\label{ex:vector-matroid}
 \uses{thm:matroid-finitary-axioms}
-\origin{\cite[Theorem~2.6]{Oxley2003}}
+\origin{\cite[Theorem~2.6]{Oxley2003}; \cite[\S1, p.~509]{Whitney1935} (for the columns of a matrix)}
 Let $(v_e)_{e\in E}$ be a family of vectors in a vector space $V$. Let us call a set $I\subseteq E$ independent if the family
 $(v_e)_{e\in I}$ is linearly independent. These are the independent sets of a finitary matroid on $E$. The first two conditions of
 Theorem~\ref{thm:matroid-finitary-axioms} are clear, and the fourth one holds because every linear relation contains only finitely many
@@ -368,7 +368,7 @@ subspace that is spanned by all vectors of the family.
 
 \begin{example}[Cycle matroid of a graph]\label{ex:cycle-matroid}
 \uses{thm:matroid-finitary-axioms, thm:forest-number-of-edges, prop:bridge, thm:spanning-trees}
-\origin{\cite[Theorem~2.16]{Oxley2003}}
+\origin{\cite[Theorem~2.16]{Oxley2003}; \cite[\S1, p.~509]{Whitney1935} (for finite graphs)}
 Let $G$ be a graph with the vertex set $V$ and the edge set $E$. Let us call a set $I\subseteq E$ independent if the graph $(V,I)$ is a
 forest. These are the independent sets of a finitary matroid on $E$, which is called the \emph{cycle matroid} of $G$. The first two
 conditions of Theorem~\ref{thm:matroid-finitary-axioms} are clear, and the fourth one holds because every cycle has only finitely many
@@ -390,9 +390,11 @@ with at most $k$ elements. This matroid is called the \emph{uniform matroid} of 
 
 \history
 
-Whitney introduced matroids in 1935 in a paper on the abstract properties of linear dependence \cite[Section~1]{Oxley2003}. He considered
-finite sets, and he used the axioms for independent sets that are given in Corollary~\ref{cor:matroid-finite-axioms}
-\cite[Section~2]{Oxley2003}.
+Whitney introduced matroids in 1935 in a paper on the abstract properties of linear dependence, for finite sets. His first
+examples are the linearly independent sets of columns of a matrix and the sets of edges of a graph that contain no circuit
+\cite[\S1, p.~509]{Whitney1935}. He defined a matroid by the ranks of the subsets, and he proved that independent sets, bases, and
+circuits lead to equivalent definitions \cite[\S\S2--8, pp.~510--517]{Whitney1935}. The axioms for independent sets are the ones
+that are given in Corollary~\ref{cor:matroid-finite-axioms} \cite[Section~2]{Oxley2003}.
 
 For infinite sets, matroids were traditionally taken to be finitary. Then all minimal dependent sets are finite, and therefore the duality
 of finite matroids is lost. In 1966 Rado asked for a theory of infinite matroids with duality \cite[Introduction]{BruhnEtAl2013}. Higgs

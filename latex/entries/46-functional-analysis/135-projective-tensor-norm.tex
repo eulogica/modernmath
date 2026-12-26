@@ -27,7 +27,7 @@ $L(E_1,\dots,E_n;F)$ of bounded multilinear maps and its norm are those of Defin
 
 \begin{definition}[Projective norm]\label{def:projective-tensor-norm}
 \uses{def:normed-space}
-\source{\cite[Definition~43.3 and Proposition~43.1]{Treves1967}; \cite[Section~A.1, p.~438]{Pisier2020}; \cite[2.3]{Floret1997}}
+\source{\cite[Definition~43.3 and Proposition~43.1]{Treves1967}; \cite[Section~A.1, p.~438]{Pisier2020}; \cite[2.3]{Floret1997}; \cite[Definition~2.5, p.~36]{Schatten1950} for $n=2$}
 Let $E_1,\dots,E_n$ be normed spaces. The \emph{projective norm} of $u\in E_1\otimes\dots\otimes E_n$ is
 \[
 \pi(u)=\inf\Bigl\{\sum_{j=1}^m\|x_{1j}\|\cdots\|x_{nj}\|:m\geq0,\ u=\sum_{j=1}^mx_{1j}\otimes\dots\otimes x_{nj}\Bigr\},
@@ -41,7 +41,7 @@ That $\pi$ is a norm is part of Theorem~\ref{thm:projective-norm}.
 \begin{theorem}[Properties of the projective norm]\label{thm:projective-norm}
 \uses{def:projective-tensor-norm, def:bounded-multilinear-map}
 \source{\cite[Propositions~43.1, 43.2, 43.11, and~43.12(a)]{Treves1967}; \cite[Section~A.1, pp.~438--439]{Pisier2020};
-  \cite[\S~1, no.~1, Théorème~1]{Grothendieck1953Resume}}
+  \cite[\S~1, no.~1, Théorème~1]{Grothendieck1953Resume}; \cite[Theorem~2.3, p.~38]{Schatten1950} for (4) and $n=2$}
 Let $E_1,\dots,E_n$ be normed spaces.
 \begin{enumerate}
 \item $\pi$ is a norm on $E_1\otimes\dots\otimes E_n$.
@@ -107,7 +107,7 @@ $\|f\|\leq\|\widetilde f\|$. The last claim is Theorem~\ref{thm:projective-norm}
 
 \begin{corollary}[The dual space]\label{cor:projective-tensor-dual}
 \uses{def:projective-tensor-norm, def:bounded-multilinear-map, def:operator-norm}
-\source{\cite[Corollary~1 of Proposition~43.12]{Treves1967} for $n=2$; \cite[Section~A.1, Formula~(A.1)]{Pisier2020}}
+\source{\cite[Corollary~1 of Proposition~43.12]{Treves1967} for $n=2$; \cite[Section~A.1, Formula~(A.1)]{Pisier2020}; \cite[Theorem~3.2, p.~47]{Schatten1950} for $n=2$}
 The dual space of $E_1\otimes_\pi\dots\otimes_\pi E_n$ is isometrically isomorphic to $L(E_1,\dots,E_n;\mathbb{F})$, where a form $f$
 corresponds to the functional $\widetilde f$. In particular, for normed spaces $E$ and $G$ there are canonical isometric isomorphisms
 \[
@@ -252,7 +252,9 @@ $\mathbb{F}\mathbin{\widehat\otimes_\pi}G$.
 
 Norms on tensor products of Banach spaces were studied by Schatten and von Neumann before the work of Grothendieck. According to the
 survey of Pisier, the characteristic property of the largest cross norm, that the dual space of $E\otimes_\pi G$ is the space of bounded
-bilinear forms on $E\times G$, is already in Schatten's book of 1950 \cite{Schatten1950}; see \cite[Section~3]{Pisier2012}. In his Résumé
+bilinear forms on $E\times G$, is already in Schatten's book of 1950 \cite[Theorem~3.2, p.~47]{Schatten1950}; see
+\cite[Section~3]{Pisier2012}. Schatten defines this norm as an infimum, and proves that it is the greatest cross norm
+\cite[Definition~2.5, p.~36, and Theorem~2.3, p.~38]{Schatten1950}. In his Résumé
 of 1953 Grothendieck called a norm on the tensor product of two Banach spaces \emph{raisonnable} if it and its dual norm satisfy the
 inequality for elementary tensors. He showed that there is a largest reasonable norm, which is the projective norm, and he gave the
 descriptions by bilinear forms and as an infimum \cite[\S~1, no.~1, Théorème~1]{Grothendieck1953Resume}. The universal property is his

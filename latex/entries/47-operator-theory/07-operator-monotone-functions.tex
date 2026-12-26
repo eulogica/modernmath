@@ -174,7 +174,7 @@ integrals are the functions of $a$ by Proposition~\ref{prop:functional-calculus-
 
 \begin{theorem}[Löwner--Heinz theorem]\label{thm:loewner-heinz}
 \uses{def:operator-monotone-function, def:powers-positive}
-\source{\cite[1.3.8]{Pedersen2018}; \cite[II.3.1.10]{Blackadar2006}; \cite[Theorem~2.6]{Carlen2010}; see also \cite[Satz~3]{Heinz1951}}
+\source{\cite[1.3.8]{Pedersen2018}; \cite[II.3.1.10]{Blackadar2006}; \cite[Theorem~2.6]{Carlen2010}; \cite[Theorem, p.~309]{Pedersen1972b}; see also \cite[Satz~3]{Heinz1951}}
 \begin{enumerate}
 \item For $0\leq p\leq1$ the function $\lambda^p$ is operator monotone on $[0,\infty)$. So if $a$ and $b$ are elements of a C*-algebra
   with $0\leq a\leq b$, then $a^p\leq b^p$ for $0<p\leq1$.
@@ -296,7 +296,12 @@ $f\geq0$ is continuous on $[0,\infty)$ and has an analytic continuation as above
 $0\leq S\leq T$ implies $f(S)\leq f(T)$ \cite[Satz~2]{Heinz1951}. For the powers Heinz stated this as an inequality for vectors: if
 $\|Sx\|\leq\|Tx\|$ for all $x$ in the domain of $T$, then $\|S^px\|\leq\|T^px\|$ for all $x$ in the domain of $T^p$ and $0\leq p\leq1$
 \cite[Satz~3]{Heinz1951}. Heinz credits to Rellich the fact that the inverse reverses the order \cite[Hilfssatz~4]{Heinz1951}. In 1952
-Kato gave an elementary proof of the inequality for the powers \cite[Theorem~2]{Kato1952}. Takesaki's book calls
+Kato gave an elementary proof of the inequality for the powers \cite[Theorem~2]{Kato1952}. Bendat and Sherman gave another proof
+in 1955 of Löwner's result that operator monotone functions are analytic, and showed that a function $f$ on an open interval is
+operator convex if and only if the quotients $(f(x)-f(x_0))/(x-x_0)$ are operator monotone functions of $x$ for all $x_0$
+\cite[Theorem~2.7, p.~62, and Theorem~3.3, p.~69]{BendatSherman1955}. In a note of 1972 Pedersen proved the inequality for the
+powers by showing that the set of the exponents for which it holds is closed and convex \cite[Theorem, p.~309]{Pedersen1972b}.
+Takesaki's book calls
 Theorem~\ref{thm:loewner-heinz} the Löwner--Heinz theorem and credits the proof given there to Pedersen \cite[Chapter~I,
 Notes]{Takesaki1979}. The proof on this page, with the integral of the functions $\lambda/(s+\lambda)$, is the one in Pedersen's book
 \cite[1.3.7 and~1.3.8]{Pedersen2018}, and the treatment of convexity follows the course of Carlen \cite[Section~2]{Carlen2010}.

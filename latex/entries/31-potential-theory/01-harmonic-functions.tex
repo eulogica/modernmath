@@ -237,7 +237,7 @@ For example, the graph of a harmonic function on $\mathbb{R}^n$ that is not cons
 
 \begin{theorem}[Harnack's inequality]\label{thm:harnack-inequality}
 \uses{def:harmonic-function}
-\origin{\cite[Theorem~2.5, p.~16]{GilbargTrudinger2001}; \cite[\S~19, pp.~61--62]{Harnack1887} (in the plane)}
+\origin{\cite[Theorem~2.5, p.~16]{GilbargTrudinger2001}; \cite[\S~19, pp.~61--62]{Harnack1887} (in the plane); see also \cite[Theorem~2.1, p.~3]{Kassmann2007}}
 Let $u\ge0$ be harmonic in $\Omega$.
 \begin{enumerate}
 \item If $x,y\in\Omega$ and $r>0$ satisfy $B(y,r+|x-y|)\subseteq\Omega$, then $\displaystyle u(x)\le\Bigl(1+\frac{|x-y|}r\Bigr)^nu(y)$.
@@ -291,7 +291,7 @@ If $(u_k(x_0))$ is bounded, it is a Cauchy sequence, and the second inequality s
 
 \begin{theorem}[Weyl's lemma]\label{thm:weyl-lemma}
 \uses{def:harmonic-function}
-\origin{\cite[no.~4, p.~183]{Caccioppoli1938} (for measures in plane domains); \cite[Problem~2.8, p.~29]{GilbargTrudinger2001} (for continuous functions)}
+\origin{\cite[no.~4, p.~183]{Caccioppoli1938} (for measures in plane domains); \cite[Problem~2.8, p.~29]{GilbargTrudinger2001} (for continuous functions); \cite[Lemma~2, p.~415]{Weyl1940} (for square integrable functions in dimension $3$)}
 Let $u$ be a locally integrable function on $\Omega$. The following conditions are equivalent.
 \begin{enumerate}
 \item We have $\int_\Omega u\,\Delta\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega$.
@@ -378,10 +378,9 @@ Schwarz stated in 1870 that a bounded harmonic function in the whole plane is co
 \cite{Bocher1903}. The inequality of Theorem~\ref{thm:harnack-inequality} and the theorem on monotone sequences are due to Harnack, who proved them in his book of 1887 on the logarithmic potential, for two variables \cite{Harnack1887}. Poincaré proved both in space in 1890, with the credit to Harnack \cite{Poincare1890}. The book also contains the theorem that a series of harmonic functions converges uniformly in a
 region if it converges uniformly on its boundary.
 
-The regularity of weakly harmonic functions carries the name of Weyl. A related result is in a paper of Caccioppoli of 1938 on Riemann's existence theorems: a measure in a plane region that is orthogonal to the Laplacians of certain functions with small support has a harmonic density. The proof goes through the mean value property
-\cite{Caccioppoli1938}.
+The regularity of weakly harmonic functions carries the name of Weyl. A related result is in a paper of Caccioppoli of 1938 on Riemann's existence theorems: a measure in a plane region that is orthogonal to the Laplacians of certain functions with small support has a harmonic density. The proof goes through the mean value property \cite{Caccioppoli1938}. Weyl proved the result in 1940 for square integrable functions on open subsets of the three-dimensional space \cite[Lemma~2, p.~415]{Weyl1940}.
 
-The page follows the second chapter of the book of Gilbarg and Trudinger \cite{GilbargTrudinger2001}. The converse of the mean value property is proved there with the Poisson integral. The proof given here, by convolution with a radial function, does not need it.
+The page follows the second chapter of the book of Gilbarg and Trudinger \cite{GilbargTrudinger2001}. The converse of the mean value property is proved there with the Poisson integral. The proof given here, by convolution with a radial function, does not need it. The history of Harnack's inequality and of its generalisations, beginning with the book of Harnack, is told in a survey of Kassmann \cite[pp.~2--6]{Kassmann2007}.
 
 % formalisation-note
 

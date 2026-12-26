@@ -226,9 +226,12 @@ harder to prove.
 % history
 
 Block designs were studied in statistics under the name of balanced incomplete block designs. There the points were called varieties, and
-the word incomplete meant the condition $k<v$ (Chapter 14, Section 1 of {cite}`HandbookCombinatorics1995`). The inequality of
-{prf:ref}`thm-fisher-inequality` is named after Fisher. The proof with the matrix $AA^{\mathsf T}$ is a standard argument that also
-gives more general results (Chapter 14, Section 2 of {cite}`HandbookCombinatorics1995`).
+the word incomplete meant the condition $k<v$ (Chapter 14, Section 1 of {cite}`HandbookCombinatorics1995`). Fisher proved the
+inequality of {prf:ref}`thm-fisher-inequality` in 1940, in the form $r\geq k$. He considered the numbers of points that the other
+blocks have in common with one block, and he used that a sum of squares of their differences is not negative (Section 1, pp. 53–54
+of {cite}`Fisher1940`). Bose gave a short proof with the determinant of the matrix $AA^{\mathsf T}$ in 1949 (pp. 619–620 of
+{cite}`Bose1949`). Arguments with this matrix also give more general results (Chapter 14, Section 2 of
+{cite}`HandbookCombinatorics1995`).
 
 The question whether there are Steiner systems with given parameters goes back to work of Plücker in 1835, Kirkman in 1846, and Steiner in
 1853 (Section 1 of {cite}`Keevash2014`). In 1847 Kirkman proved that Steiner triple systems exist for all numbers of points that are allowed by

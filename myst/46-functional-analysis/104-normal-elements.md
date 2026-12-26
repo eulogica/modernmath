@@ -115,7 +115,9 @@ Fuglede proved in 1950 that a bounded operator which commutes with a normal oper
 bounded normal operators are unitarily equivalent (Lemma and Theorem I of {cite}`Putnam1951`). According to Putnam, this was known before for
 self-adjoint operators, where the result is apparently due to Toeplitz, and for unitary operators, where it is due to Wintner
 (Section 1 of {cite}`Putnam1951`). The short proof of the theorem of Fuglede and Putnam that is given on [](#sec-spectral-theorem) is due
-to Rosenblum ({cite}`Rosenblum1958`, I.6.2.5 of {cite}`Blackadar2006`). Blackadar states the theorem of Fuglede for C*-algebras
+to Rosenblum ({cite}`Rosenblum1958`, I.6.2.5 of {cite}`Blackadar2006`). In 1961 Cater added a converse to Rosenblum's argument: a
+bounded operator is normal if its exponentials satisfy the condition of {prf:ref}`prop-normality-exponentials` (Theorem 1, p. 560
+of {cite}`Cater1961`). Blackadar states the theorem of Fuglede for C*-algebras
 (II.6.4.12 of {cite}`Blackadar2006`).
 
 % formalisation-note

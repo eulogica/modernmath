@@ -246,8 +246,9 @@ method of Tietze (Section 1.2 and Lemma 1 of {cite}`Hall1954`).
 
 Generators and relators of a subgroup can be computed by a method of Reidemeister and Schreier,
 which the book of Lyndon and Schupp presents with the case of finite index (Chapter II, §4 of
-{cite}`LyndonSchupp2001`). Schreier's paper on the subgroups of free groups appeared in 1927
-{cite:p}`Schreier1927`. The result is there that a subgroup of finite index in a finitely
+{cite}`LyndonSchupp2001`). Reidemeister had developed the method for normal subgroups of finite index, and Schreier extended it in
+1927 to all subgroups (p. 162 and §3, pp. 172–179 of {cite}`Schreier1927`). The book also has the result that a subgroup
+of finite index in a finitely
 presented group is finitely presented. The proof of this given here, in
 {prf:ref}`prop-finitely-presented-finite-index`, replaces the computation by the fact that
 subgroups of free groups are free, and the converse follows from Hall's theorem on extensions. The

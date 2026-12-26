@@ -53,7 +53,7 @@ All these integrals are finite, because $u^\tau\le\varepsilon^\tau$ for $\tau\le
 
 \begin{lemma}[Exponential integrability]\label{lem:exponential-integrability}
 \uses{def:sobolev-space}
-\origin{\cite[Theorem~7.21, p.~166]{GilbargTrudinger2001} (for bounded convex sets, with other constants)}
+\origin{\cite[Theorem~7.21, p.~166]{GilbargTrudinger2001} (for bounded convex sets, with other constants); see also \cite[Lemma~1', p.~417]{JohnNirenberg1961} (for cubes)}
 Let $B\subseteq\mathbb{R}^n$ be an open ball of radius $R$, let $w\in W^{1,1}(B)$, and let $M>0$ be such that
 \[
 \int_{B\cap B_\varrho(x)}|\nabla w|\,dy\le M\varrho^{n-1}\qquad\text{for all }x\in B\text{ and }\varrho>0.
@@ -175,7 +175,7 @@ M_s(u,B_{2R})\le C\,M_{s\chi^{-J}}(u,B_{3R})\le C\,M_p(u,B_{3R}).
 
 \begin{theorem}[Weak Harnack inequality]\label{thm:weak-harnack-inequality}
 \uses{def:weak-subsolution}
-\origin{\cite[Theorem~8.18, p.~194]{GilbargTrudinger2001} (for $s\ge1$); \cite[Theorem~5.2, p.~297]{Trudinger1973} (for right-hand side $0$)}
+\origin{\cite[Theorem~8.18, p.~194]{GilbargTrudinger2001} (for $s\ge1$); \cite[Theorem~5.2, p.~297]{Trudinger1973} (for right-hand side $0$); \cite[Theorem~3, p.~582]{Moser1961} (for positive supersolutions without terms of lower order)}
 Let $q>\max(n,2)$, and let $s>0$ satisfy $(n-2)\,s<n$. There is a constant $C$ that depends only on $n$, $q$, $s$, and $\Lambda/\lambda$ such that the following holds. Let $B_{4R}\subseteq\Omega$ be a ball with $\beta R\le\lambda$ and $\gamma R^2\le\lambda$, let $f\in L^{q/2}(B_{4R})$ and $F\in L^q(B_{4R};\mathbb{R}^n)$, and let
 \[
 K=\frac1\lambda\Bigl(R^{2-2n/q}\,\|f\|_{L^{q/2}(B_{4R})}+R^{1-n/q}\,\|F\|_{L^q(B_{4R})}\Bigr).
@@ -212,7 +212,7 @@ and the claim follows for $\varepsilon\to0$.
 
 \begin{theorem}[Harnack's inequality for weak solutions]\label{thm:harnack-divergence-form}
 \uses{def:weak-solution-equation, thm:weak-harnack-inequality}
-\origin{\cite[Theorem~8.20, p.~199]{GilbargTrudinger2001}; \cite[Théorèmes~8.1 and~8.2, p.~237]{Stampacchia1965}; \cite[Corollaries~5.2 and~5.4, pp.~302--303]{Trudinger1973}}
+\origin{\cite[Theorem~8.20, p.~199]{GilbargTrudinger2001}; \cite[Théorèmes~8.1 and~8.2, p.~237]{Stampacchia1965}; \cite[Corollaries~5.2 and~5.4, pp.~302--303]{Trudinger1973}; \cite[Theorem~1, p.~578, and (3.3), p.~582]{Moser1961} (without terms of lower order)}
 Let $q>\max(n,2)$. There is a constant $C$ that depends only on $n$, $q$, and $\Lambda/\lambda$ such that the following holds. Let $B_{4R}$, $f$, $F$, and $K$ be as in Theorem~\ref{thm:weak-harnack-inequality}. If $u\in H^1(B_{4R})$ is a weak solution of $Lu=f+\operatorname{div}F$ in $B_{4R}$ with $u\ge0$, then
 \[
 \operatorname*{ess\,sup}_{B_R}u\le C\,\bigl(\operatorname*{ess\,inf}_{B_R}u+K\bigr).
@@ -228,7 +228,7 @@ By Theorem~\ref{thm:holder-right-hand-side} a weak solution $u\in H^1(\Omega)$ o
 
 \begin{corollary}[Compact sets]\label{cor:harnack-compact-sets}
 \uses{def:weak-solution-equation, thm:holder-right-hand-side}
-\origin{\cite[Corollary~8.21, p.~199]{GilbargTrudinger2001}; \cite[Théorème~8.1, p.~237]{Stampacchia1965}}
+\origin{\cite[Corollary~8.21, p.~199]{GilbargTrudinger2001}; \cite[Théorème~8.1, p.~237]{Stampacchia1965}; \cite[Theorem~1, p.~578]{Moser1961} (without terms of lower order)}
 Let $\Omega$ be connected, and let $K\subseteq\Omega$ be compact and not empty. There is a constant $C$ that depends only on $n$, $\Omega$, $K$, $\Lambda/\lambda$, $\beta/\lambda$, and $\gamma/\lambda$ such that
 \[
 \max_Ku\le C\min_Ku
@@ -296,11 +296,11 @@ On the interval $(0,\pi)$ the function $u(x)=\sin x$ satisfies $-u''-u=0$ and ta
 
 \history
 
-In 1887 Harnack proved an inequality of this kind for nonnegative harmonic functions of two variables \cite{Harnack1887}. For equations in divergence form with bounded measurable coefficients the inequality is a theorem of Moser of 1961. In a paper of 1963 it is quoted together with Moser's remark that the Hölder continuity of the solutions follows from it \cite{LittmanStampacchiaWeinberger1963}. Nash had stated a Harnack inequality for nonnegative solutions in 1958, in the appendix of the paper on the
+In 1887 Harnack proved an inequality of this kind for nonnegative harmonic functions of two variables \cite{Harnack1887}. For equations in divergence form with bounded measurable coefficients the inequality is a theorem of Moser of 1961 \cite[Theorem~1, p.~578]{Moser1961}. Moser also shows that the Hölder continuity of the solutions follows from it \cite[\S5, p.~587]{Moser1961}, and both facts are quoted in a paper of 1963 \cite{LittmanStampacchiaWeinberger1963}. Nash had stated a Harnack inequality for nonnegative solutions in 1958, in the appendix of the paper on the
 continuity of solutions, without a detailed proof \cite{Nash1958}.
 
-Stampacchia proved the inequality for equations with terms of lower order and with a right-hand side \cite{Stampacchia1965}. The weak Harnack inequality for supersolutions is due to Trudinger, according to the historical notes of Gilbarg and Trudinger, whose proof is followed here in its main lines \cite{GilbargTrudinger2001}. Trudinger extended it to equations that are not uniformly elliptic \cite{Trudinger1973}. The passage from negative to positive powers rests on the exponential integrability of the logarithm of the
-solution. The lemma behind it is a theorem of John and Nirenberg, and the proof given here is that of the same book.
+Stampacchia proved the inequality for equations with terms of lower order and with a right-hand side \cite{Stampacchia1965}. Moser's paper contains a weak Harnack inequality for positive supersolutions, for equations without terms of lower order \cite[Theorem~3, p.~582]{Moser1961}. The historical notes of Gilbarg and Trudinger credit the weak Harnack inequality for supersolutions to Trudinger. Their proof is followed here in its main lines \cite{GilbargTrudinger2001}. Trudinger extended it to equations that are not uniformly elliptic \cite{Trudinger1973}. The passage from negative to positive powers rests on the exponential integrability of the logarithm of the
+solution. The lemma behind it is a theorem of John and Nirenberg \cite[Lemma~1', p.~417]{JohnNirenberg1961}, and the proof given here is that of the book of Gilbarg and Trudinger.
 
 Chicco proved the strong maximum principle for weak subsolutions with a positive maximum in 1967, by comparison with solutions on small balls \cite{Chicco1967}. In Trudinger's paper it is a corollary of the weak Harnack inequality, as on this page.
 

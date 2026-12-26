@@ -137,7 +137,8 @@ strongly connected, but it has no path of positive length.
 The digraph of the strong components of a finite digraph has no directed cycles, so its vertices can be numbered in such a way that all
 arrows between different vertices go from smaller to larger numbers (Section 1.5 of {cite}`BangJensenGutin2002`). Robbins proved in 1939 that a
 finite connected graph has a strongly connected orientation if and only if it has no bridge, that is, no edge whose removal makes it
-disconnected (Chapter 1, Section 1.7 of {cite}`HandbookCombinatorics1995`, Theorem 1.6.2 of {cite}`BangJensenGutin2002`).
+disconnected (Theorem, p. 281 of {cite}`Robbins1939`, Chapter 1, Section 1.7 of {cite}`HandbookCombinatorics1995`, Theorem 1.6.2
+of {cite}`BangJensenGutin2002`). He says that the problem was proposed by Ulam (p. 281 of {cite}`Robbins1939`).
 
 % formalisation-note
 

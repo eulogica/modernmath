@@ -245,7 +245,9 @@ $\lim\|x^n\|^{1/n}=\max|x(M)|$, where $M$ runs over the maximal ideals (Satz 8$'
 paper of Beurling of 1938, as Rudin and Dales point out (Appendix B, notes on Chapter 10 of {cite}`Rudin1991`, Notes 2.3.41 of {cite}`Dales2000`).
 
 That the resolvent is an analytic function of its parameter was proved by Nagumo in 1936, for all $\lambda$ for which it exists
-(Hilfssatz 14 of {cite}`Nagumo1936`). Rudin refers to an example of Kakutani, given in Rickart's book, for the fact that the spectrum is not a
+(Hilfssatz 14 of {cite}`Nagumo1936`). Newburgh proved the upper semicontinuity of the spectrum in 1951, and showed that the
+spectrum is continuous at every element whose spectrum is totally disconnected (Theorem 1, p. 166, and Theorem 3, p. 168 of
+{cite}`Newburgh1951`). Rudin refers to an example of Kakutani, given in Rickart's book, for the fact that the spectrum is not a
 continuous function of the element (Appendix B, notes on Chapter 10 of {cite}`Rudin1991`). Dales gives further results and references on the
 continuity of the spectrum (Section 2.4 and Notes 2.4.40 of {cite}`Dales2000`).
 

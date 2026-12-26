@@ -378,8 +378,11 @@ domains of this page {cite:p}`Gagliardo1957`.
 Showalter proves the trace theorem and the description of its kernel for $p=2$ and boundaries of
 class $C^1$, by flattening the boundary {cite:p}`Showalter1994`. In the survey of Lamberti and
 Provenzano both are stated for bounded domains with Lipschitz boundary and derivatives of all
-orders, with a reference to the book of Nečas for the proof of the first
-{cite:p}`LambertiProvenzano2020`. Brezis proves the trace inequality for the half-space, the
+orders, with a reference to the book of Nečas for the proof of the first {cite:p}`LambertiProvenzano2020`. This book appeared in
+French in 1967. It proves for bounded domains with Lipschitz boundary that the trace is a bounded operator into a space $L^q$ of
+the boundary, where $1/q=1/p-(p-1)/((n-1)p)$ if $p<n$, and that the functions with trace zero form the closure of the test
+functions (Section 2.4, Theorems 4.2, 4.6, and 4.10, pp. 79–82 of {cite}`Necas2012`).
+Brezis proves the trace inequality for the half-space, the
 criterion for continuous functions that vanish on the boundary, and the criterion by extension by
 zero, and he states the trace theorem and Green's formula without complete proofs
 {cite:p}`Brezis2011`. The chain rule is also in the book of Gilbarg and Trudinger

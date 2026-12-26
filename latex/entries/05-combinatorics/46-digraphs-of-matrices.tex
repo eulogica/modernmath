@@ -79,7 +79,7 @@ By Theorem~\ref{thm:matrix-powers-paths} there is a path of length $k$ from $i$ 
 
 \begin{proposition}[Irreducible matrices and partitions]\label{prop:irreducible-matrix-partition}
 \uses{def:irreducible-matrix}
-\origin{\cite[Section~2]{Frobenius1912}; \cite[(1.1) and (5.2)]{Schneider1977}}
+\origin{\cite[Section~2]{Frobenius1912}; \cite[(1.1) and (5.2)]{Schneider1977}; \cite[Theorem of correspondence, p.~159]{Rosenblatt1957}}
 Let $A$ be a nonnegative matrix, and suppose that $I$ has at least two elements. Then $A$ is irreducible if and only if there is no set
 $K$ with $\emptyset\neq K\subsetneq I$ such that $a_{ij}=0$ for all $i\in K$ and $j\in I\setminus K$.
 \end{proposition}
@@ -161,6 +161,9 @@ Frobenius shows that some power of such a matrix and all later powers are positi
 Schneider examines a condition that Markov had used in 1908 for the matrices of his chains, and argues that it may have had the same
 meaning as irreducibility \cite[Section~3]{Schneider1977}. Doeblin used paths in 1938 without defining a graph, and results on irreducible
 matrices were stated in terms of graphs only later, by Rosenblatt in 1957 and by Varga in 1962 \cite[Section~4]{Schneider1977}.
+Rosenblatt defines the graph of a nonnegative matrix, and proves that a matrix with at least two rows is indecomposable, in the
+sense of Proposition~\ref{prop:irreducible-matrix-partition}, if and only if every point of its graph is connected to every point
+by a directed path \cite[Definition~9 and Theorem of correspondence, p.~159]{Rosenblatt1957}.
 
 % formalisation-note
 

@@ -202,8 +202,9 @@ The standard work on tilings of the plane is the book of Grünbaum and Shephard 
 used by Goodman-Strauss, who considers tilings of a metric space with a group of isometries (Section 1 of {cite}`GoodmanStrauss2000`).
 
 According to Coven and Meyerowitz, {prf:ref}`thm-tilings-of-integers-periodic` was found by Hajós and by De Bruijn in 1950, and then
-again by Swenson and by Newman. The bound $2^{\max F-\min F}$ comes from Newman's proof (Lemma 1.2 of {cite}`CovenMeyerowitz1999`), which
-appeared in 1977. The periodic tiling conjecture says that a finite set that tiles $\mathbb{Z}^d$ by translations has also a periodic
+again by Swenson and by Newman. The bound $2^{\max F-\min F}$ comes from Newman's proof (Lemma 1.2 of
+{cite}`CovenMeyerowitz1999`), which appeared in 1977 (Theorem 2, p. 108 of {cite}`Newman1977`).
+The periodic tiling conjecture says that a finite set that tiles $\mathbb{Z}^d$ by translations has also a periodic
 tiling of $\mathbb{Z}^d$. It is true for $d=1$ by Newman's theorem and for $d=2$ by a theorem of Bhattacharya. Greenfeld and Tao proved in
 2024 that it is false if $d$ is sufficiently large {cite:p}`GreenfeldTao2024`. For protosets with several tiles the corresponding statement
 already fails in the plane: Wang had conjectured that a finite set of square tiles with coloured edges that tiles the plane admits a
