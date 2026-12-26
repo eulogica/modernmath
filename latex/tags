@@ -11232,3 +11232,7 @@ O02I thm:elliptic-curve-torsion-structure
 O02J thm:division-polynomials-separable
 O02K cor:elliptic-curve-finite-subgroups
 O02L ex:elliptic-curve-torsion
+O02M def:weierstrass-point-ideal
+O02N def:weierstrass-line-intersection
+O02O def:weierstrass-generic-point
+O02P lem:weierstrass-generic-transfer

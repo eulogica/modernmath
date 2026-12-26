@@ -160,10 +160,10 @@ characteristic, the group $E(K)$ is divisible by $m$ and the group of its points
 $m$ is isomorphic to $(\mathbb{Z}/m\mathbb{Z})^2$, and he also describes the points of order
 dividing a power of the characteristic (Theorem 1, p. 185 of {cite}`Tate1974`). Diamond and
 Shurman quote the corresponding theorem without proof (Theorem 7.1.3, p. 255, and Theorem 8.1.2,
-p. 313 of {cite}`DiamondShurman2005`), and Schoof uses it for finite fields (Section 2, p. 485 of
-{cite}`Schoof1985`). Over the complex numbers the theorem follows from the description of the
-group as a quotient of $\mathbb{C}$ by a lattice (Section 7.1, p. 255 of
-{cite}`DiamondShurman2005`).
+p. 313 of {cite}`DiamondShurman2005`), and Schoof uses it for finite fields of characteristic
+different from $2$ and $3$ (Section 2, p. 485 of {cite}`Schoof1985`). Over the complex numbers the
+theorem follows from the description of the group as a quotient of $\mathbb{C}$ by a lattice
+(Section 7.1, p. 255 of {cite}`DiamondShurman2005`).
 
 The proofs on this page use the division polynomials and the number of the solutions of the
 equation $nP=Q$. They were written for this page.

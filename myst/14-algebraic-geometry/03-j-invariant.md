@@ -134,7 +134,7 @@ Let $E$ and $E'$ be elliptic curves over $K$. Then $j(E)=j(E')$ if and only if t
 
 :::{prf:proof}
 If they are isomorphic over an extension field, then $j(E)=j(E')$ by {prf:ref}`prop-j-invariant-invariance`(1). Conversely let $j(E)=j(E')$. Let $\overline K$ be an algebraic closure of $K$, and let $M$ be the set of the elements of $\overline K$ that are separable over $K$. By {prf:ref}`thm-separable-closure`(1) $M$ is a
-field, the extension $M/K$ is separable, and $\overline K/M$ is purely inseparable. Let $f\in M[X]$ be separable of positive degree. It has a root $a\in\overline K$. The minimal polynomial of $a$ over $M$ divides $f$. So $a$ is separable over $M$, and by {prf:ref}`thm-separable-generation` it is separable over $K$. Hence $a\in M$. So $M$ is separably closed, and by
+field, the extension $M/K$ is separable, and $\overline K/M$ is purely inseparable. Let $f\in M[X]$ be separable of positive degree. It has a root $a\in\overline K$. The minimal polynomial of $a$ over $M$ divides $f$ by {prf:ref}`prop-minimal-polynomial`(1). So $a$ is separable over $M$, and by {prf:ref}`thm-separable-generation` it is separable over $K$. Hence $a\in M$. So $M$ is separably closed, and by
 {prf:ref}`thm-j-invariant-classification` there is an admissible change of variables $(u,r,s,t)$ over $M$ that takes $E$ to $E'$. The field $K(u,r,s,t)$ is a finite separable extension of $K$.
 :::
 
@@ -272,9 +272,11 @@ Proposition 7.13, p. 139 of {cite}`Milne2006`). Our proof in these characteristi
 his, and he states the result for all fields (Chapter II, Theorem 2.4, p. 53 of
 {cite}`Milne2006`). The equation in {prf:ref}`thm-elliptic-curve-given-j`(1) is in the book of
 Diamond and Shurman, who point out that it can be used in every characteristic (Section 8.1, p.
-311 of {cite}`DiamondShurman2005`). Milne gives the quadratic twist as an example of two curves
-that have the same $j$-invariant and are not isomorphic over the ground field (Chapter II, Remark
-2.2, p. 52 of {cite}`Milne2006`).
+311 of {cite}`DiamondShurman2005`). If the characteristic is not $2$ or $3$, Milne gives a curve
+for every $j$-invariant, and for $j=1728$ it is the curve of part (3) (Chapter II, Remark 2.3, p.
+52 of {cite}`Milne2006`). He also gives the quadratic twist as an example of two curves that have
+the same $j$-invariant and are not isomorphic over the ground field (Chapter II, Remark 2.2, p. 52
+of {cite}`Milne2006`).
 
 % formalisation-note
 

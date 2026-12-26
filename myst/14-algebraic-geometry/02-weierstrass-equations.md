@@ -415,9 +415,13 @@ exercise (Section 8.1, p. 310, and Exercise 8.1.1, pp. 314–315 of {cite}`Diamo
 They also state that the coordinates of the singular point of a singular equation belong to the
 ground field (Section 8.1, p. 313 of {cite}`DiamondShurman2005`). By
 {prf:ref}`ex-weierstrass-equations`(4) this needs a condition on the field, such as the one in
-{prf:ref}`thm-weierstrass-singular-point`(3). The proof that a singular point implies $\Delta=0$
-by a translation of this point to $(0,0)$ is in the paper of Angdinata and Xu (Section 2.2, p. 6:5
-of {cite}`AngdinataXu2023`).
+{prf:ref}`thm-weierstrass-singular-point`(3). Milne states that every isomorphism of elliptic
+curves that maps the point $O$ to the point $O$ is given by an admissible change of variables
+(Chapter II, Theorem 2.4(b), p. 53 of {cite}`Milne2006`).
+{prf:ref}`prop-weierstrass-change-projective` is about linear maps, and it holds also for
+equations with $\Delta=0$. The proof that a singular point implies $\Delta=0$ by a translation of
+this point to $(0,0)$ is in the paper of Angdinata and Xu (Section 2.2, p. 6:5 of
+{cite}`AngdinataXu2023`).
 
 % formalisation-note
 

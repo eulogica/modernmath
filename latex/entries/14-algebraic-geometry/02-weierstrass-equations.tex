@@ -100,7 +100,7 @@ The polynomial $F_E$ and its derivatives are homogeneous, so these conditions do
 
 \begin{proposition}[The point at infinity]\label{prop:weierstrass-point-at-infinity}
 \uses{def:weierstrass-points}
-\source{\cite[Section~2, p.~180]{Tate1974}; \cite[Section~8.1, p.~311, and Exercise~8.1.3, p.~315]{DiamondShurman2005}}
+\source{\cite[Section~2, p.~180]{Tate1974}; \cite[Section~8.1, pp.~312--313, and Exercise~8.1.3, p.~316]{DiamondShurman2005}}
 Let $E$ be a Weierstrass equation over $K$.
 \begin{enumerate}
 \item We have $F_E(X,Y,0)=-X^3$. The point $O=(0:1:0)$ is the only point of $E(L)$ on the line $Z=0$, and it is nonsingular.
@@ -212,6 +212,7 @@ The next proposition shows that the admissible changes of variables are not a sp
 
 \begin{proposition}[Linear maps between Weierstrass equations]\label{prop:weierstrass-change-projective}
 \uses{def:weierstrass-change, def:weierstrass-points}
+\source{\cite[Chapter~II, Theorem~2.4(b), p.~53]{Milne2006} for elliptic curves and isomorphisms of the projective curves}
 Let $E$ and $E'$ be Weierstrass equations over $K$, and let $T\colon K^3\to K^3$ be a bijective linear map that maps the line spanned by $(0,1,0)$ onto itself and satisfies $F_E\circ T=cF_{E'}$ for some $c\in K^\times$. Then there are a unique admissible
 change of variables $\tau=(u,r,s,t)$ over $K$ and a unique $d\in K^\times$ with
 \[
@@ -346,7 +347,7 @@ An \emph{elliptic curve} over $K$ is a Weierstrass equation $E$ over $K$ with $\
 \end{definition}
 
 \begin{remark}[Other definitions of elliptic curves]\label{rem:elliptic-curve-definitions}
-\uses{def:elliptic-curve, prop:weierstrass-change-projective}
+\uses{def:elliptic-curve, def:weierstrass-change, prop:weierstrass-change-projective}
 \source{\cite[Sections~8.3.1 and~8.3.4, pp.~240--242]{BombieriGubler2006}; \cite[Section~2, pp.~179--180]{Tate1974}; \cite[Chapter~II, Section~1, pp.~45--49, and Theorem~2.4, p.~53]{Milne2006}}
 In algebraic geometry an elliptic curve over $K$ is a smooth projective curve $C$ of genus $1$ together with a point $P$ of $C$ over $K$. By the Riemann--Roch theorem, for every such pair $(C,P)$ there are an elliptic curve $E$ in the sense of Definition~\ref{def:elliptic-curve} and an isomorphism from $C$ onto the projective curve of $E$ that maps $P$ to $O$. Conversely
 the projective curve of $E$, with the point $O$, is such a pair, and two elliptic curves $E$ and $E'$ in the sense of Definition~\ref{def:elliptic-curve} give isomorphic pairs if and only if they are isomorphic in the sense of Definition~\ref{def:weierstrass-change}. In particular every nonsingular projective plane cubic curve with a point over $K$ has a Weierstrass equation, but the
@@ -379,6 +380,7 @@ arbitrary characteristic in a letter to Cassels \cite[Chapter~II, Section~2, p.~
 
 In the books that we used, the Weierstrass equation is obtained from a curve of genus $1$ by the Riemann--Roch theorem \cite[Chapter~II, Section~1, pp.~47--48]{Milne2006}, \cite[Section~8.3.4, pp.~241--242]{BombieriGubler2006}. Diamond and Shurman define an elliptic curve by its Weierstrass equation, as we do here, and leave the transformation formulas to the reader as an exercise \cite[Section~8.1, p.~310, and
 Exercise~8.1.1, pp.~314--315]{DiamondShurman2005}. They also state that the coordinates of the singular point of a singular equation belong to the ground field \cite[Section~8.1, p.~313]{DiamondShurman2005}. By Example~\ref{ex:weierstrass-equations}(4) this needs a condition on the field, such as the one in Theorem~\ref{thm:weierstrass-singular-point}(3).
+Milne states that every isomorphism of elliptic curves that maps the point $O$ to the point $O$ is given by an admissible change of variables \cite[Chapter~II, Theorem~2.4(b), p.~53]{Milne2006}. Proposition~\ref{prop:weierstrass-change-projective} is about linear maps, and it holds also for equations with $\Delta=0$.
 The proof that a singular point implies $\Delta=0$ by a translation of this point to $(0,0)$ is in the paper of Angdinata and Xu \cite[Section~2.2, p.~6:5]{AngdinataXu2023}.
 
 % formalisation-note

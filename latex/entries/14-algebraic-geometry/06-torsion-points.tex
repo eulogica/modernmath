@@ -19,7 +19,7 @@ facts.
 For every $x_0\in\overline K$ there is a point of $E(\overline K)$ with the first coordinate $x_0$, because $W_E(x_0,Y)$ is a monic polynomial of degree $2$. By Lemma~\ref{lem:weierstrass-negation}(2) the affine points with the first coordinate $x_0$ are $P$ and $-P$, if $P$ is one of them. In particular $E(\overline K)$ is infinite, because an algebraically closed field is infinite.
 
 \begin{definition}[Torsion points]\label{def:torsion-points-elliptic-curve}
-\uses{thm:weierstrass-group-law}
+\uses{thm:weierstrass-group-law, cor:weierstrass-group-functorial}
 \source{\cite[Section~7.1, p.~254]{DiamondShurman2005}; \cite[Theorem~1, p.~185]{Tate1974}}
 Let $n\geq1$ be an integer, and let $L$ be an extension field of $K$. We put
 \[
@@ -51,7 +51,7 @@ $a_1=0$, and $\Delta=-27b_6^2=a_3^4\neq0$. So $D=a_3^2$ has no root.
 \end{proof}
 
 \begin{proposition}[Points of order $3$]\label{prop:elliptic-curve-order-three}
-\uses{def:torsion-points-elliptic-curve, def:division-polynomials, cor:weierstrass-collinear, def:j-invariant}
+\uses{def:torsion-points-elliptic-curve, def:division-polynomials, def:weierstrass-line-intersection, def:j-invariant}
 \source{\cite[Section~7.1, p.~254]{DiamondShurman2005} for the polynomial in characteristic $0$}
 Let $P=(x_0,y_0)$ be an affine point of $E(K)$.
 \begin{enumerate}
@@ -61,7 +61,7 @@ Let $P=(x_0,y_0)$ be an affine point of $E(K)$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:division-polynomials-multiples, lem:weierstrass-quantities, prop:j-invariant-invariance}
+\uses{thm:division-polynomials-multiples, cor:weierstrass-collinear, lem:weierstrass-quantities, prop:j-invariant-invariance}
 (1) The polynomial is $p_3=\psi_3$. So the first two conditions are equivalent by Theorem~\ref{thm:division-polynomials-multiples}(2). The first and the third are equivalent by Corollary~\ref{cor:weierstrass-collinear} with $P=Q=R$.
 
 (2) In characteristic $3$ we have $p_3=b_2x^3+b_8$ and $c_4=b_2^2$. Let $j(E)\neq0$. Then $b_2\neq0$, and $p_3$ has exactly one root $x_0$ in $\overline K$, because every element of $\overline K$ has exactly one cube root. By (1) a point with this first coordinate has the order $3$. So $P\neq-P$, and $E[3]=\{O,P,-P\}$. If $j(E)=0$, then $b_2=0$ and $\Delta=-8b_4^3=b_4^3\neq0$. By
@@ -99,7 +99,7 @@ Corollary~\ref{cor:division-polynomials-coprime}, and $c=\varphi_n(x_0)/q_n(x_0)
 
 \begin{theorem}[The structure of the group of the torsion points]\label{thm:elliptic-curve-torsion-structure}
 \uses{def:torsion-points-elliptic-curve}
-\source{\cite[Theorem~1(a), p.~185]{Tate1974}; \cite[Theorem~8.1.2, p.~313]{DiamondShurman2005}; \cite[Section~2, p.~485]{Schoof1985}}
+\source{\cite[Theorem~1(a), p.~185]{Tate1974}; \cite[Theorem~8.1.2, p.~313]{DiamondShurman2005}; \cite[Section~2, p.~485]{Schoof1985} for finite fields of characteristic different from $2$ and $3$}
 Let $n\geq1$ be an integer that is not divisible by the characteristic of $K$. Then $E[n]\cong(\mathbb{Z}/n\mathbb{Z})^2$.
 \end{theorem}
 
@@ -121,7 +121,7 @@ Let $n\geq1$ be an integer that is not divisible by the characteristic of $K$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:elliptic-curve-torsion-number, thm:elliptic-curve-torsion-structure, thm:division-polynomials-multiples, prop:division-polynomials-degree, prop:elliptic-curve-order-two, prop:separable-polynomials, lem:weierstrass-negation, lem:weierstrass-quantities}
+\uses{thm:elliptic-curve-torsion-number, thm:elliptic-curve-torsion-structure, thm:division-polynomials-multiples, prop:division-polynomials-degree, prop:elliptic-curve-order-two, prop:separable-polynomials, cor:weierstrass-group-functorial, lem:weierstrass-negation, lem:weierstrass-quantities}
 (1) First let $n$ be odd. The group $E[n]$ has the odd order $n^2$. So $P\neq-P$ for the affine points $P$ of $E[n]$, and these points have $(n^2-1)/2$ different first coordinates. By Theorem~\ref{thm:division-polynomials-multiples}(2) they are roots of $q_n=p_n^2$, and hence of $p_n$. By Proposition~\ref{prop:division-polynomials-degree}(1) the degree of $p_n$ is $(n^2-1)/2$, since $n\neq0$ in $K$. So $p_n$ has
 only simple roots in $\overline K$, and it is separable by Proposition~\ref{prop:separable-polynomials}(1).
 
@@ -139,7 +139,7 @@ Let $\Gamma$ be a finite subgroup of $E(K)$ whose order is not divisible by the 
 \end{corollary}
 
 \begin{proof}
-\uses{thm:elliptic-curve-torsion-number, ex:fg-abelian}
+\uses{thm:elliptic-curve-torsion-number, cor:weierstrass-group-functorial, ex:fg-abelian}
 By Example~\ref{ex:fg-abelian} $\Gamma$ is a direct sum of cyclic groups whose orders are powers of prime numbers $\ell$ that divide the order of $\Gamma$. For each such $\ell$ the elements of $\Gamma$ that are annihilated by $\ell$ belong to $E[\ell]$, which has $\ell^2$ elements. So there are at most two summands whose orders are powers of $\ell$. Let these orders be $\ell^{r}$ and $\ell^{s}$ with $0\leq r\leq s$, and let $a$ and $b$ be the
 products of the numbers $\ell^r$ and of the numbers $\ell^s$ for all $\ell$. By the Chinese remainder theorem $\Gamma\cong\mathbb{Z}/a\mathbb{Z}\times\mathbb{Z}/b\mathbb{Z}$, and $a$ divides $b$.
 \end{proof}
@@ -161,7 +161,7 @@ the six points $(w,\pm\sqrt{-3})$, and the points of order $3$ over $\mathbb{Q}$
 \history
 
 Tate states that, for a separably closed field $K$ and a number $m$ that is not divisible by the characteristic, the group $E(K)$ is divisible by $m$ and the group of its points of order dividing $m$ is isomorphic to $(\mathbb{Z}/m\mathbb{Z})^2$, and he also describes the points of order dividing a power of the characteristic \cite[Theorem~1, p.~185]{Tate1974}. Diamond and Shurman quote the
-corresponding theorem without proof \cite[Theorem~7.1.3, p.~255, and Theorem~8.1.2, p.~313]{DiamondShurman2005}, and Schoof uses it for finite fields \cite[Section~2, p.~485]{Schoof1985}. Over the complex numbers the theorem follows from the description of the group as a quotient of $\mathbb{C}$ by a lattice \cite[Section~7.1, p.~255]{DiamondShurman2005}.
+corresponding theorem without proof \cite[Theorem~7.1.3, p.~255, and Theorem~8.1.2, p.~313]{DiamondShurman2005}, and Schoof uses it for finite fields of characteristic different from $2$ and $3$ \cite[Section~2, p.~485]{Schoof1985}. Over the complex numbers the theorem follows from the description of the group as a quotient of $\mathbb{C}$ by a lattice \cite[Section~7.1, p.~255]{DiamondShurman2005}.
 
 The proofs on this page use the division polynomials and the number of the solutions of the equation $nP=Q$. They were written for this page.
 
