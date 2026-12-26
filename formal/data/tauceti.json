@@ -4910,6 +4910,14 @@
    "start": 194,
    "kind": "theorem"
   },
+  "TauCeti.CurveX3SubX.addOrderOf_eq_two_iff": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/CurveX3SubX.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX",
+   "line": 195,
+   "end": 199,
+   "start": 194,
+   "kind": "theorem"
+  },
   "TauCeti.CuspidalCurveExample.not_isIntegrallyClosed": {
    "file": "TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean",
    "module": "TauCeti.Examples.AlgebraicGeometry.Scheme.CuspidalCurveNotNormal",
@@ -9662,6 +9670,14 @@
    "start": 453,
    "kind": "theorem"
   },
+  "TauCeti.Place.exists_isWeierstrassCoordinates_isElliptic_of_genus_eq_one": {
+   "file": "TauCeti/FieldTheory/FunctionField/Elliptic/Nonsingular.lean",
+   "module": "TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular",
+   "line": 205,
+   "end": 210,
+   "start": 202,
+   "kind": "theorem"
+  },
   "TauCeti.PoincareDisc": {
    "file": "TauCeti/Analysis/Complex/Conformal/Poincare/MetricSpace.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Poincare.MetricSpace",
@@ -13766,6 +13782,118 @@
    "start": 150,
    "kind": "theorem"
   },
+  "TauCeti.WorkedExamples.addOrderOf_curve11a3Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 112,
+   "end": 114,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.curve11a3Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 81,
+   "end": 82,
+   "start": 80,
+   "kind": "def"
+  },
+  "TauCeti.WorkedExamples.curve27a4": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.WorkedExamples",
+   "line": 207,
+   "end": 207,
+   "start": 206,
+   "kind": "abbrev"
+  },
+  "TauCeti.WorkedExamples.curve37a1": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples",
+   "line": 79,
+   "end": 79,
+   "start": 78,
+   "kind": "abbrev"
+  },
+  "TauCeti.WorkedExamples.curve37a1Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/MordellWeil/WorkedExamples/Curve37a1.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.Curve37a1",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.WorkedExamples.c₄_curve37a1": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples",
+   "line": 97,
+   "end": 98,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.isElliptic_baseChange_curve37a1_of_isUnit": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.neg_curve11a3Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.not_isOfFinAddOrder_curve37a1Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/MordellWeil/WorkedExamples/Curve37a1.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.Curve37a1",
+   "line": 152,
+   "end": 171,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.three_nsmul_curve11a3Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 93,
+   "end": 98,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.two_nsmul_curve11a3Point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 85,
+   "end": 90,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.Δ_curve11a3": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.WorkedExamples",
+   "line": 55,
+   "end": 56,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.Δ_curve27a4": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.WorkedExamples",
+   "line": 330,
+   "end": 331,
+   "start": 329,
+   "kind": "theorem"
+  },
+  "TauCeti.WorkedExamples.Δ_curve37a1": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples",
+   "line": 92,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
+  },
   "TauCeti.abs_perronSolution_sub_perronSolution_le": {
    "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Basic",
@@ -16406,6 +16534,14 @@
    "start": 30,
    "kind": "theorem"
   },
+  "TauCeti.legendre_two_by_four_subgroup": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Legendre/FiniteFieldTorsion.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.FiniteFieldTorsion",
+   "line": 99,
+   "end": 111,
+   "start": 96,
+   "kind": "theorem"
+  },
   "TauCeti.lie_mem_strictUpperTriangular": {
    "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
    "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
@@ -18494,6 +18630,22 @@
    "start": 153,
    "kind": "lemma"
   },
+  "WeierstrassCurve.Affine.CoordinateRing.equation_X_root_iff": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange",
+   "line": 129,
+   "end": 142,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.Affine.CoordinateRing.exists_variableChange_of_equation": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange",
+   "line": 176,
+   "end": 200,
+   "start": 170,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.Affine.CoordinateRing.ker_evalAlgHom_eq_XYIdeal": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/XYIdealMaximal.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal",
@@ -18654,12 +18806,28 @@
    "start": 173,
    "kind": "theorem"
   },
+  "WeierstrassCurve.Affine.genus_functionField": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/Genus.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus",
+   "line": 236,
+   "end": 243,
+   "start": 232,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.Affine.isSingular_iff_equation_and_not_nonsingular": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular",
    "line": 203,
    "end": 206,
    "start": 201,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.Affine.nsmul_surjective": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/Surjective.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Surjective",
+   "line": 66,
+   "end": 68,
+   "start": 64,
    "kind": "theorem"
   },
   "WeierstrassCurve.Affine.Δ_eq_zero_iff_exists_isSingular": {
@@ -18669,6 +18837,14 @@
    "end": 511,
    "start": 507,
    "kind": "theorem"
+  },
+  "WeierstrassCurve.IsSupersingular": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular",
+   "line": 90,
+   "end": 91,
+   "start": 87,
+   "kind": "def"
   },
   "WeierstrassCurve.Projective.equation_variableChange": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
@@ -18693,6 +18869,22 @@
    "end": 334,
    "start": 326,
    "kind": "theorem"
+  },
+  "WeierstrassCurve.Universal.Affine.point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 318,
+   "end": 319,
+   "start": 317,
+   "kind": "def"
+  },
+  "WeierstrassCurve.Universal.Affine.smulX": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul",
+   "line": 350,
+   "end": 351,
+   "start": 348,
+   "kind": "def"
   },
   "WeierstrassCurve.Universal.Affine.smulX_eq": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",
@@ -18734,12 +18926,100 @@
    "start": 676,
    "kind": "lemma"
   },
+  "WeierstrassCurve.Universal.Field": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 239,
+   "end": 239,
+   "start": 237,
+   "kind": "abbrev"
+  },
+  "WeierstrassCurve.Universal.Ring": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 236,
+   "end": 236,
+   "start": 230,
+   "kind": "abbrev"
+  },
+  "WeierstrassCurve.Universal.curve": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 197,
+   "end": 198,
+   "start": 193,
+   "kind": "def"
+  },
+  "WeierstrassCurve.Universal.equation_point": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 299,
+   "end": 315,
+   "start": 296,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Universal.map_ringEval": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 521,
+   "end": 522,
+   "start": 516,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Universal.pointedCurve": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 279,
+   "end": 279,
+   "start": 273,
+   "kind": "abbrev"
+  },
+  "WeierstrassCurve.Universal.polyEval_cusp_ψ": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal",
+   "line": 171,
+   "end": 174,
+   "start": 170,
+   "kind": "lemma"
+  },
   "WeierstrassCurve.Universal.polyToField_ψ_ne_zero": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Universal.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal",
    "line": 214,
    "end": 218,
    "start": 210,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Universal.ringEval": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 464,
+   "end": 467,
+   "start": 462,
+   "kind": "def"
+  },
+  "WeierstrassCurve.Universal.ringEval_comp_eq_specialize": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 506,
+   "end": 507,
+   "start": 502,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Universal.ringEval_of_X": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 486,
+   "end": 488,
+   "start": 482,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Universal.ringEval_root": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 492,
+   "end": 494,
+   "start": 490,
    "kind": "lemma"
   },
   "WeierstrassCurve.VariableChange.eq_mk_u_of_isShortNF": {
@@ -18750,12 +19030,28 @@
    "start": 142,
    "kind": "lemma"
   },
+  "WeierstrassCurve.VariableChange.toMatrix": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange",
+   "line": 84,
+   "end": 85,
+   "start": 81,
+   "kind": "def"
+  },
   "WeierstrassCurve.VariableChange.toMatrix_def": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange",
    "line": 88,
    "end": 90,
    "start": 87,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.VariableChange.toMatrix_injective": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange",
+   "line": 120,
+   "end": 130,
+   "start": 119,
    "kind": "theorem"
   },
   "WeierstrassCurve.VariableChange.toMatrix_inv_mul_toMatrix": {
@@ -18789,6 +19085,38 @@
    "end": 312,
    "start": 299,
    "kind": "def"
+  },
+  "WeierstrassCurve.cusp": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass",
+   "line": 250,
+   "end": 250,
+   "start": 249,
+   "kind": "def"
+  },
+  "WeierstrassCurve.cusp_preΨ₄": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp",
+   "line": 94,
+   "end": 95,
+   "start": 92,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.cusp_Ψ₃": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp",
+   "line": 89,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.cusp_ψ₂": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp",
+   "line": 79,
+   "end": 80,
+   "start": 77,
+   "kind": "lemma"
   },
   "WeierstrassCurve.eq_of_xCoord_eq_of_mem_torsionBy_two": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
@@ -18830,12 +19158,28 @@
    "start": 1205,
    "kind": "theorem"
   },
+  "WeierstrassCurve.existsUnique_eq_eqToHom_comp_projModelVariableChangeIso_hom": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Scheme/VariableChange/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic",
+   "line": 442,
+   "end": 494,
+   "start": 436,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.exists_eq_sq_mul_of_smul_quadraticTwistOf": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification",
    "line": 251,
    "end": 273,
    "start": 248,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.exists_smul_eq_or_exists_smul_eq_quadraticTwist_of_j_eq": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification",
+   "line": 220,
+   "end": 229,
+   "start": 215,
    "kind": "theorem"
   },
   "WeierstrassCurve.exists_smul_quadraticTwistOf_eq": {
@@ -18861,6 +19205,22 @@
    "end": 415,
    "start": 406,
    "kind": "theorem"
+  },
+  "WeierstrassCurve.exists_smul_quadraticTwist_baseChange_eq": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic",
+   "line": 759,
+   "end": 764,
+   "start": 756,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.finite_autGroup": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Aut",
+   "line": 247,
+   "end": 297,
+   "start": 245,
+   "kind": "instance"
   },
   "WeierstrassCurve.finite_torsionBy": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/KernelCard.lean",
@@ -18910,6 +19270,22 @@
    "start": 465,
    "kind": "theorem"
   },
+  "WeierstrassCurve.isSupersingular_iff_j_eq_zero_of_char_three": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular",
+   "line": 231,
+   "end": 237,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.isSupersingular_iff_j_eq_zero_of_char_two": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular",
+   "line": 222,
+   "end": 227,
+   "start": 220,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.j_eq_1728_iff": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass",
@@ -18948,14 +19324,6 @@
    "line": 175,
    "end": 178,
    "start": 173,
-   "kind": "theorem"
-  },
-  "WeierstrassCurve.natCard_torsionBy_le": {
-   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean",
-   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular",
-   "line": 231,
-   "end": 240,
-   "start": 227,
    "kind": "theorem"
   },
   "WeierstrassCurve.natCard_torsionBy_lt": {
@@ -19046,20 +19414,28 @@
    "start": 212,
    "kind": "theorem"
   },
-  "WeierstrassCurve.torsionBy_three_eq_bot_iff_of_char_three": {
-   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean",
-   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Roots",
-   "line": 107,
-   "end": 126,
-   "start": 104,
-   "kind": "theorem"
+  "WeierstrassCurve.specialize_X": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+   "line": 387,
+   "end": 389,
+   "start": 383,
+   "kind": "lemma"
   },
-  "WeierstrassCurve.torsionBy_two_eq_bot_iff_of_char_two": {
-   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean",
-   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Roots",
+  "WeierstrassCurve.toEllipticCurveGeom": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Scheme/OfWeierstrass.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass",
    "line": 87,
-   "end": 102,
-   "start": 84,
+   "end": 111,
+   "start": 82,
+   "kind": "def"
+  },
+  "WeierstrassCurve.torsionBy_eq_zmultiples": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular",
+   "line": 245,
+   "end": 254,
+   "start": 243,
    "kind": "theorem"
   },
   "WeierstrassCurve.torsion_addEquiv_prod": {
@@ -19068,6 +19444,22 @@
    "line": 135,
    "end": 146,
    "start": 132,
+   "kind": "theorem"
+  },
+  "WeierstrassCurve.twistClass": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Short.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Short",
+   "line": 165,
+   "end": 182,
+   "start": 161,
+   "kind": "def"
+  },
+  "WeierstrassCurve.twistClass_add_squareClass_neg_one": {
+   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Short.lean",
+   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Short",
+   "line": 254,
+   "end": 258,
+   "start": 251,
    "kind": "theorem"
   },
   "WeierstrassCurve.variableChange_a₄_of_isShortNF": {
@@ -19085,14 +19477,6 @@
    "end": 168,
    "start": 161,
    "kind": "lemma"
-  },
-  "WeierstrassCurve.xCoord_mem_roots_twoTorsionPolynomial": {
-   "file": "TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean",
-   "module": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion",
-   "line": 384,
-   "end": 390,
-   "start": 383,
-   "kind": "theorem"
   },
   "WeierstrassCurve.zsmul_eq_zero_of_evalEval_ψ_eq_zero": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean",

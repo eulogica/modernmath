@@ -16232,6 +16232,14 @@
    "start": 58,
    "kind": "def"
   },
+  "Cubic.card_roots_of_discr_ne_zero": {
+   "file": "Mathlib/Algebra/CubicDiscriminant.lean",
+   "module": "Mathlib.Algebra.CubicDiscriminant",
+   "line": 488,
+   "end": 491,
+   "start": 488,
+   "kind": "theorem"
+  },
   "Cubic.discr_eq_prod_three_roots": {
    "file": "Mathlib/Algebra/CubicDiscriminant.lean",
    "module": "Mathlib.Algebra.CubicDiscriminant",
@@ -85308,6 +85316,14 @@
    "start": 88,
    "kind": "abbrev"
   },
+  "WeierstrassCurve.Affine.CoordinateRing.XClass": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+   "line": 214,
+   "end": 215,
+   "start": 213,
+   "kind": "def"
+  },
   "WeierstrassCurve.Affine.CoordinateRing.XYIdeal": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
    "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
@@ -85331,6 +85347,14 @@
    "end": 331,
    "start": 302,
    "kind": "lemma"
+  },
+  "WeierstrassCurve.Affine.CoordinateRing.YClass": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+   "line": 223,
+   "end": 224,
+   "start": 222,
+   "kind": "def"
   },
   "WeierstrassCurve.Affine.CoordinateRing.basis": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
@@ -85450,14 +85474,6 @@
    "line": 734,
    "end": 745,
    "start": 731,
-   "kind": "theorem"
-  },
-  "WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_of_add_self": {
-   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean",
-   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
-   "line": 722,
-   "end": 729,
-   "start": 720,
    "kind": "theorem"
   },
   "WeierstrassCurve.Affine.Point.map": {
@@ -85618,6 +85634,14 @@
    "line": 409,
    "end": 413,
    "start": 405,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.Affine.den_duplication_eq_zero_iff": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula",
+   "line": 417,
+   "end": 420,
+   "start": 415,
    "kind": "lemma"
   },
   "WeierstrassCurve.Affine.den_duplication_ne_zero_or_num_duplication_ne_zero": {
@@ -85908,6 +85932,14 @@
    "start": 99,
    "kind": "def"
   },
+  "WeierstrassCurve.b₂_of_isCharNeTwoNF": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.NormalForms",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.b₄": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
    "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
@@ -85916,6 +85948,14 @@
    "start": 103,
    "kind": "def"
   },
+  "WeierstrassCurve.b₄_of_isCharNeTwoNF": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.NormalForms",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "theorem"
+  },
   "WeierstrassCurve.b₆": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
    "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
@@ -85923,6 +85963,14 @@
    "end": 109,
    "start": 107,
    "kind": "def"
+  },
+  "WeierstrassCurve.b₆_of_isCharNeTwoNF": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.NormalForms",
+   "line": 130,
+   "end": 132,
+   "start": 129,
+   "kind": "theorem"
   },
   "WeierstrassCurve.b₈": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
@@ -85979,6 +86027,22 @@
    "end": 121,
    "start": 119,
    "kind": "def"
+  },
+  "WeierstrassCurve.c₄_of_char_three": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
+   "line": 200,
+   "end": 202,
+   "start": 200,
+   "kind": "lemma"
+  },
+  "WeierstrassCurve.c₄_of_char_two": {
+   "file": "Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean",
+   "module": "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "lemma"
   },
   "WeierstrassCurve.c₄_of_isCharThreeJNeZeroNF_of_char_three": {
    "file": "Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean",

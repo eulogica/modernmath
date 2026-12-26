@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12676 | 2403 | 0 | 15079 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12684 | 2451 | 0 | 15135 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -2110,6 +2110,7 @@ group.
 | `CovariantDerivative.torsion` | Mathlib | def | `Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean`, line 118 | `def:levi-civita-connection` | Mathlib |  |
 | `Cross.lieRing` | Mathlib | def | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 128 | `ex:cross-product` | Mathlib |  |
 | `Cube.boundary` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 59 | `def:homotopy-groups` | Mathlib |  |
+| `Cubic.card_roots_of_discr_ne_zero` | Mathlib | theorem | `Mathlib/Algebra/CubicDiscriminant.lean`, line 488 | `prop:elliptic-curve-order-two` | Mathlib |  |
 | `Cubic.discr_eq_prod_three_roots` | Mathlib | theorem | `Mathlib/Algebra/CubicDiscriminant.lean`, line 467 | `lem:weierstrass-quantities` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
@@ -10616,9 +10617,11 @@ group.
 | `WeaklyLocallyCompactSpace.locallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 1210 | `prop:locally-compact-r1` | Mathlib |  |
 | `WeierstrassCurve` | Mathlib | structure | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 76 | `def:weierstrass-equation` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing` | Mathlib | abbrev | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 89 | `def:weierstrass-coordinate-ring` | Mathlib |  |
-| `WeierstrassCurve.Affine.CoordinateRing.XYIdeal` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 252 | `lem:weierstrass-point-ideals` | Mathlib |  |
+| `WeierstrassCurve.Affine.CoordinateRing.XClass` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 214 | `def:weierstrass-point-ideal` | Mathlib |  |
+| `WeierstrassCurve.Affine.CoordinateRing.XYIdeal` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 252 | `def:weierstrass-point-ideal`, `lem:weierstrass-point-ideals` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.XYIdeal_mul_XYIdeal` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 333 | `lem:weierstrass-point-ideals` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.XYIdeal_neg_mul` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 302 | `lem:weierstrass-point-ideals` | Mathlib |  |
+| `WeierstrassCurve.Affine.CoordinateRing.YClass` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 223 | `def:weierstrass-point-ideal` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.basis` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 116 | `def:weierstrass-coordinate-ring` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.degree_norm_ne_one` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 457 | `prop:weierstrass-coordinate-ring` | Mathlib |  |
 | `WeierstrassCurve.Affine.CoordinateRing.degree_norm_smul_basis` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 419 | `prop:weierstrass-coordinate-ring` | Mathlib |  |
@@ -10634,7 +10637,6 @@ group.
 | `WeierstrassCurve.Affine.Point.add_of_Y_eq` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 680 | `def:weierstrass-addition` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.add_some` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 674 | `def:weierstrass-addition` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_iff` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 734 | `prop:elliptic-curve-order-two` | Mathlib |  |
-| `WeierstrassCurve.Affine.Point.isRoot_twoTorsionPolynomial_of_add_self` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 722 | `prop:elliptic-curve-order-two` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.map` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 822 | `cor:weierstrass-group-functorial` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.map_injective` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 849 | `cor:weierstrass-group-functorial` | Mathlib |  |
 | `WeierstrassCurve.Affine.Point.neg` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean`, line 622 | `def:weierstrass-negation` | Mathlib |  |
@@ -10655,6 +10657,7 @@ group.
 | `WeierstrassCurve.Affine.addX` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean`, line 245 | `def:weierstrass-addition` | Mathlib |  |
 | `WeierstrassCurve.Affine.addY` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean`, line 262 | `def:weierstrass-addition` | Mathlib |  |
 | `WeierstrassCurve.Affine.den_duplication_eq` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean`, line 409 | `lem:weierstrass-first-coordinates` | Mathlib |  |
+| `WeierstrassCurve.Affine.den_duplication_eq_zero_iff` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean`, line 417 | `prop:elliptic-curve-order-two` | Mathlib |  |
 | `WeierstrassCurve.Affine.den_duplication_ne_zero_or_num_duplication_ne_zero` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean`, line 426 | `lem:weierstrass-first-coordinates` | Mathlib |  |
 | `WeierstrassCurve.Affine.equation_iff_nonsingular` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean`, line 249 | `thm:weierstrass-singular-point` | Mathlib |  |
 | `WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean`, line 243 | `thm:weierstrass-singular-point` | Mathlib |  |
@@ -10691,8 +10694,11 @@ group.
 | `WeierstrassCurve.b_relation` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 115 | `lem:weierstrass-quantities` | Mathlib |  |
 | `WeierstrassCurve.baseChange` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 235 | `def:weierstrass-equation` | Mathlib |  |
 | `WeierstrassCurve.b₂` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 100 | `def:weierstrass-equation` | Mathlib |  |
+| `WeierstrassCurve.b₂_of_isCharNeTwoNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 120 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.b₄` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 104 | `def:weierstrass-equation` | Mathlib |  |
+| `WeierstrassCurve.b₄_of_isCharNeTwoNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 125 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.b₆` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 108 | `def:weierstrass-equation` | Mathlib |  |
+| `WeierstrassCurve.b₆_of_isCharNeTwoNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 130 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.b₈` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 112 | `def:weierstrass-equation` | Mathlib |  |
 | `WeierstrassCurve.c_relation` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 134 | `lem:weierstrass-quantities` | Mathlib |  |
 | `WeierstrassCurve.coe_Δ'` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 382 | `def:j-invariant` | Mathlib |  |
@@ -10700,13 +10706,15 @@ group.
 | `WeierstrassCurve.coeff_Φ` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean`, line 429 | `prop:division-polynomials-degree` | Mathlib |  |
 | `WeierstrassCurve.coeff_ΨSq` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Degree.lean`, line 353 | `prop:division-polynomials-degree` | Mathlib |  |
 | `WeierstrassCurve.c₄` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 120 | `def:weierstrass-equation` | Mathlib |  |
+| `WeierstrassCurve.c₄_of_char_three` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 200 | `thm:weierstrass-normal-forms` | Mathlib |  |
+| `WeierstrassCurve.c₄_of_char_two` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 159 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.c₄_of_isCharThreeJNeZeroNF_of_char_three` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 333 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.c₄_of_isCharTwoJEqZeroNF_of_char_two` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 601 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.c₄_of_isCharTwoJNeZeroNF_of_char_two` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 513 | `thm:weierstrass-normal-forms` | Mathlib |  |
-| `WeierstrassCurve.c₄_of_isShortNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 210 | `prop:j-invariant-normal-forms`, `thm:weierstrass-normal-forms` | Mathlib |  |
+| `WeierstrassCurve.c₄_of_isShortNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 210 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.c₄_of_isShortNF_of_char_three` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 230 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.c₆` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 124 | `def:weierstrass-equation` | Mathlib |  |
-| `WeierstrassCurve.c₆_of_isShortNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 213 | `prop:j-invariant-normal-forms`, `thm:weierstrass-normal-forms` | Mathlib |  |
+| `WeierstrassCurve.c₆_of_isShortNF` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 213 | `thm:weierstrass-normal-forms` | Mathlib |  |
 | `WeierstrassCurve.exists_variableChange_of_j_eq` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/EllipticCurve/IsomOfJ.lean`, line 329 | `cor:j-invariant-separable-extension`, `thm:j-invariant-classification` | Mathlib |  |
 | `WeierstrassCurve.isUnit_Δ` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 371 | `def:elliptic-curve` | Mathlib |  |
 | `WeierstrassCurve.j` | Mathlib | def | `Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 388 | `def:j-invariant` | Mathlib |  |
@@ -13419,6 +13427,7 @@ group.
 | `TauCeti.ConvexRetract.straightenHomotopy` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Straightening.lean`, line 155 | `prop:straightening` | Tau Ceti |  |
 | `TauCeti.ConvexRetract.straighten_comp_straighten` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Straightening.lean`, line 106 | `prop:straightening` | Tau Ceti |  |
 | `TauCeti.ConvexRetract.straighten_comp_toSSet_map` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Straightening.lean`, line 197 | `prop:straightening` | Tau Ceti |  |
+| `TauCeti.CurveX3SubX.addOrderOf_eq_two_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/CurveX3SubX.lean`, line 195 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
 | `TauCeti.CuspidalCurveExample.not_isIntegrallyClosed` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 159 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.CuspidalCurveExample.param` | Tau Ceti | def | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 89 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.CuspidalCurveExample.param_injective` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 121 | `ex:integral-extensions` | Tau Ceti |  |
@@ -14013,6 +14022,7 @@ group.
 | `TauCeti.PDE.upperContactSet` | Tau Ceti | def | `TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean`, line 99 | `def:upper-contact-set` | Tau Ceti |  |
 | `TauCeti.PDE.upperContactSet_ballTorsionFunction` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean`, line 83 | `ex:abp-ball` | Tau Ceti |  |
 | `TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean`, line 461 | `thm:abp-estimate` | Tau Ceti |  |
+| `TauCeti.Place.exists_isWeierstrassCoordinates_isElliptic_of_genus_eq_one` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/Elliptic/Nonsingular.lean`, line 205 | `rem:elliptic-curve-definitions` | Tau Ceti |  |
 | `TauCeti.PoincareDisc` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/MetricSpace.lean`, line 56 | `def:poincare-disc` | Tau Ceti |  |
 | `TauCeti.PoincareDisc.bijective_of_isometry` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Poincare/Isometry/Classification.lean`, line 369 | `thm:poincare-disc-isometries` | Tau Ceti |  |
 | `TauCeti.PoincareDisc.coe_geodesicLine` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/Poincare/Geodesic.lean`, line 252 | `thm:poincare-disc-geodesics` | Tau Ceti |  |
@@ -14526,6 +14536,20 @@ group.
 | `TauCeti.Wkp0.extendByZeroₗᵢ` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 130 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp0.iteratedGradient_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 176 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp0.value_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 152 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.addOrderOf_curve11a3Point` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 112 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.curve11a3Point` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 81 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.curve27a4` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.lean`, line 207 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.curve37a1` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 79 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.curve37a1Point` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/MordellWeil/WorkedExamples/Curve37a1.lean`, line 69 | `ex:division-polynomials` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.c₄_curve37a1` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 97 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.isElliptic_baseChange_curve37a1_of_isUnit` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 101 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.neg_curve11a3Point` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 101 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.not_isOfFinAddOrder_curve37a1Point` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/MordellWeil/WorkedExamples/Curve37a1.lean`, line 152 | `ex:division-polynomials` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.three_nsmul_curve11a3Point` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 93 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.two_nsmul_curve11a3Point` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 85 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.Δ_curve11a3` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/WorkedExamples.lean`, line 55 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.Δ_curve27a4` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.lean`, line 330 | `ex:weierstrass-equations` | Tau Ceti |  |
+| `TauCeti.WorkedExamples.Δ_curve37a1` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 92 | `ex:weierstrass-equations` | Tau Ceti |  |
 | `TauCeti.abs_perronSolution_sub_perronSolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 253 | `prop:perron-solution-properties` | Tau Ceti |  |
 | `TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean`, line 426 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
 | `TauCeti.ad_mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 273 | `prop:commutator-lie-algebra` | Tau Ceti |  |
@@ -14856,6 +14880,7 @@ group.
 | `TauCeti.lebesgueSpineDomain` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean`, line 129 | `ex:lebesgue-spine` | Tau Ceti |  |
 | `TauCeti.lebesgueSpinePotential` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean`, line 119 | `ex:lebesgue-spine` | Tau Ceti |  |
 | `TauCeti.legendreSym_five_eq_one_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/Five.lean`, line 33 | `ex:reciprocity-three-five` | Tau Ceti |  |
+| `TauCeti.legendre_two_by_four_subgroup` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Legendre/FiniteFieldTorsion.lean`, line 99 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
 | `TauCeti.lie_mem_strictUpperTriangular` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 244 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 332 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |
@@ -15117,6 +15142,8 @@ group.
 | `WeierstrassCurve.Affine.CoordinateRing.conj_conj` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 165 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.conj_mk_C` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 160 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.conj_mk_Y` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 155 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
+| `WeierstrassCurve.Affine.CoordinateRing.equation_X_root_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean`, line 129 | `prop:weierstrass-transformation` | Tau Ceti |  |
+| `WeierstrassCurve.Affine.CoordinateRing.exists_variableChange_of_equation` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean`, line 176 | `prop:weierstrass-change-projective` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.ker_evalAlgHom_eq_XYIdeal` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/XYIdealMaximal.lean`, line 142 | `lem:weierstrass-point-ideals` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.CoordinateRing.mul_conj` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing.lean`, line 198 | `prop:weierstrass-coordinate-ring` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.Point.addEquivVariableChange` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean`, line 208 | `cor:weierstrass-group-functorial` | Tau Ceti |  |
@@ -15137,44 +15164,71 @@ group.
 | `WeierstrassCurve.Affine.c₄_eq_of_isSingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean`, line 219 | `prop:weierstrass-node-cusp` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.eq_of_isSingular_of_isSingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean`, line 559 | `thm:weierstrass-singular-point` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.equation_iff_mul_eq_cube_of_isSingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean`, line 176 | `def:weierstrass-node-cusp` | Tau Ceti |  |
+| `WeierstrassCurve.Affine.genus_functionField` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/Genus.lean`, line 236 | `rem:elliptic-curve-definitions` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.isSingular_iff_equation_and_not_nonsingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean`, line 203 | `thm:weierstrass-singular-point` | Tau Ceti |  |
+| `WeierstrassCurve.Affine.nsmul_surjective` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/Surjective.lean`, line 66 | `thm:elliptic-curve-divisible` | Tau Ceti |  |
 | `WeierstrassCurve.Affine.Δ_eq_zero_iff_exists_isSingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean`, line 509 | `thm:weierstrass-singular-point` | Tau Ceti |  |
+| `WeierstrassCurve.IsSupersingular` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean`, line 90 | `prop:elliptic-curve-order-three`, `prop:elliptic-curve-order-two` | Tau Ceti |  |
 | `WeierstrassCurve.Projective.equation_variableChange` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 278 | `prop:weierstrass-change-group` | Tau Ceti |  |
 | `WeierstrassCurve.Projective.linearSubst_polynomial` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 177 | `prop:weierstrass-transformation` | Tau Ceti |  |
 | `WeierstrassCurve.Projective.nonsingular_variableChange` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 328 | `prop:weierstrass-change-group` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.Affine.point` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 318 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.Affine.smulX` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 350 | `def:weierstrass-generic-point` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.Affine.smulX_eq` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 379 | `thm:division-polynomials-relations` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.Affine.smulX_eq_smulX_iff` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 443 | `lem:generic-point-multiples` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.Affine.smulX_sub_smulX` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 398 | `thm:division-polynomials-relations` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.Affine.zsmul_point_eq_smulX_smulY` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 626 | `lem:generic-point-multiples`, `thm:division-polynomials-relations` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.Affine.zsmul_point_ne_zero` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 678 | `lem:generic-point-multiples` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.Field` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 239 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.Ring` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 236 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.curve` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 197 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.equation_point` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 299 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.map_ringEval` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 521 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.pointedCurve` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 279 | `def:weierstrass-generic-point` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.polyEval_cusp_ψ` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Universal.lean`, line 171 | `ex:division-polynomials` | Tau Ceti |  |
 | `WeierstrassCurve.Universal.polyToField_ψ_ne_zero` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Universal.lean`, line 214 | `thm:division-polynomials-relations` | Tau Ceti |  |
-| `WeierstrassCurve.VariableChange.eq_mk_u_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 144 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.ringEval` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 464 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.ringEval_comp_eq_specialize` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 506 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.ringEval_of_X` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 486 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.Universal.ringEval_root` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 492 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.VariableChange.eq_mk_u_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 144 | `ex:j-invariant`, `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
+| `WeierstrassCurve.VariableChange.toMatrix` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 84 | `prop:weierstrass-change-projective` | Tau Ceti |  |
 | `WeierstrassCurve.VariableChange.toMatrix_def` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 88 | `prop:weierstrass-change-group`, `prop:weierstrass-transformation` | Tau Ceti |  |
+| `WeierstrassCurve.VariableChange.toMatrix_injective` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 120 | `prop:weierstrass-change-projective` | Tau Ceti |  |
 | `WeierstrassCurve.VariableChange.toMatrix_inv_mul_toMatrix` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 108 | `prop:weierstrass-change-group` | Tau Ceti |  |
 | `WeierstrassCurve.VariableChange.toMatrix_mul_toMatrix_inv` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean`, line 105 | `prop:weierstrass-change-group` | Tau Ceti |  |
 | `WeierstrassCurve.autGroup` | Tau Ceti | abbrev | `TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean`, line 219 | `def:elliptic-curve-automorphism` | Tau Ceti |  |
 | `WeierstrassCurve.autGroupMulEquiv` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean`, line 305 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
+| `WeierstrassCurve.cusp` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 250 | `ex:division-polynomials` | Tau Ceti |  |
+| `WeierstrassCurve.cusp_preΨ₄` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean`, line 94 | `ex:division-polynomials` | Tau Ceti |  |
+| `WeierstrassCurve.cusp_Ψ₃` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean`, line 89 | `ex:division-polynomials` | Tau Ceti |  |
+| `WeierstrassCurve.cusp_ψ₂` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Cusp.lean`, line 79 | `ex:division-polynomials` | Tau Ceti |  |
 | `WeierstrassCurve.eq_of_xCoord_eq_of_mem_torsionBy_two` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean`, line 394 | `prop:elliptic-curve-order-two` | Tau Ceti |  |
 | `WeierstrassCurve.eq_one_or_eq_negVariableChange_of_smul_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean`, line 185 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
 | `WeierstrassCurve.evalEval_ψ_eq_zero_of_zsmul_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1100 | `thm:division-polynomials-multiples` | Tau Ceti |  |
 | `WeierstrassCurve.eval_ΨSq_eq_zero_iff_zsmul_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1118 | `thm:division-polynomials-multiples` | Tau Ceti |  |
 | `WeierstrassCurve.eval_Ψ₃_eq_zero_iff_nsmul_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1207 | `prop:elliptic-curve-order-three` | Tau Ceti |  |
+| `WeierstrassCurve.existsUnique_eq_eqToHom_comp_projModelVariableChangeIso_hom` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Scheme/VariableChange/Basic.lean`, line 442 | `prop:weierstrass-change-projective`, `rem:elliptic-curve-definitions` | Tau Ceti |  |
 | `WeierstrassCurve.exists_eq_sq_mul_of_smul_quadraticTwistOf` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean`, line 251 | `thm:quadratic-twists` | Tau Ceti |  |
+| `WeierstrassCurve.exists_smul_eq_or_exists_smul_eq_quadraticTwist_of_j_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean`, line 220 | `cor:j-invariant-separable-extension` | Tau Ceti |  |
 | `WeierstrassCurve.exists_smul_quadraticTwistOf_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 398 | `thm:quadratic-twists` | Tau Ceti |  |
 | `WeierstrassCurve.exists_smul_quadraticTwistOf_eq_of_j_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Classification.lean`, line 234 | `thm:quadratic-twists` | Tau Ceti |  |
 | `WeierstrassCurve.exists_smul_quadraticTwistOf_zero_neg_discrim_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 409 | `thm:quadratic-twists` | Tau Ceti |  |
+| `WeierstrassCurve.exists_smul_quadraticTwist_baseChange_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 759 | `cor:j-invariant-separable-extension` | Tau Ceti |  |
+| `WeierstrassCurve.finite_autGroup` | Tau Ceti | instance | `TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean`, line 247 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
 | `WeierstrassCurve.finite_torsionBy` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/KernelCard.lean`, line 216 | `thm:elliptic-curve-torsion-number` | Tau Ceti |  |
 | `WeierstrassCurve.frobeniusTrace_eq_neg_one_of_not_splits` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean`, line 263 | `thm:singular-cubic-group` | Tau Ceti |  |
 | `WeierstrassCurve.frobeniusTrace_eq_one_of_splits` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean`, line 244 | `thm:singular-cubic-group` | Tau Ceti |  |
 | `WeierstrassCurve.frobeniusTrace_eq_zero_of_c₄_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean`, line 230 | `thm:singular-cubic-group` | Tau Ceti |  |
 | `WeierstrassCurve.isCoprime_Φ_ΨSq` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Coprimality.lean`, line 104 | `cor:division-polynomials-coprime` | Tau Ceti |  |
 | `WeierstrassCurve.isElliptic_quadraticTwistOf` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 468 | `thm:quadratic-twists` | Tau Ceti |  |
-| `WeierstrassCurve.j_eq_1728_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 182 | `prop:j-invariant-invariance`, `prop:j-invariant-normal-forms` | Tau Ceti |  |
+| `WeierstrassCurve.isSupersingular_iff_j_eq_zero_of_char_three` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean`, line 231 | `prop:elliptic-curve-order-three` | Tau Ceti |  |
+| `WeierstrassCurve.isSupersingular_iff_j_eq_zero_of_char_two` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean`, line 222 | `prop:elliptic-curve-order-two` | Tau Ceti |  |
+| `WeierstrassCurve.j_eq_1728_iff` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Weierstrass.lean`, line 182 | `prop:j-invariant-invariance` | Tau Ceti |  |
 | `WeierstrassCurve.j_quadraticTwistOf` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 332 | `thm:quadratic-twists` | Tau Ceti |  |
 | `WeierstrassCurve.map_quadraticTwistOf` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 307 | `thm:quadratic-twists` | Tau Ceti |  |
 | `WeierstrassCurve.mem_range_baseChange_of_zsmul_eq_zero_of_isSepClosed` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/IsSepClosed.lean`, line 98 | `thm:division-polynomials-separable` | Tau Ceti |  |
 | `WeierstrassCurve.natCard_torsionBy` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/IsSepClosed.lean`, line 175 | `thm:elliptic-curve-torsion-number` | Tau Ceti |  |
-| `WeierstrassCurve.natCard_torsionBy_le` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean`, line 231 | `prop:elliptic-curve-order-three`, `prop:elliptic-curve-order-two` | Tau Ceti |  |
 | `WeierstrassCurve.natCard_torsionBy_lt` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean`, line 261 | `thm:elliptic-curve-torsion-number` | Tau Ceti |  |
 | `WeierstrassCurve.natCard_torsionBy_two` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean`, line 451 | `prop:elliptic-curve-order-two` | Tau Ceti |  |
 | `WeierstrassCurve.negVariableChange` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/VariableChange/Basic.lean`, line 81 | `cor:weierstrass-group-functorial`, `def:elliptic-curve-automorphism` | Tau Ceti |  |
@@ -15186,12 +15240,14 @@ group.
 | `WeierstrassCurve.pointCount_eq_card_point_add_one_of_isSingular` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/SingularPointCount.lean`, line 108 | `thm:singular-cubic-group` | Tau Ceti |  |
 | `WeierstrassCurve.quadraticTwistOf` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Basic.lean`, line 177 | `def:quadratic-twist-elliptic-curve` | Tau Ceti |  |
 | `WeierstrassCurve.separable_preΨ` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/DivisionPolynomialSeparable.lean`, line 215 | `thm:division-polynomials-separable` | Tau Ceti |  |
-| `WeierstrassCurve.torsionBy_three_eq_bot_iff_of_char_three` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean`, line 107 | `prop:elliptic-curve-order-three` | Tau Ceti |  |
-| `WeierstrassCurve.torsionBy_two_eq_bot_iff_of_char_two` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/Torsion/Roots.lean`, line 87 | `prop:elliptic-curve-order-two` | Tau Ceti |  |
+| `WeierstrassCurve.specialize_X` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/Universal.lean`, line 387 | `lem:weierstrass-generic-transfer` | Tau Ceti |  |
+| `WeierstrassCurve.toEllipticCurveGeom` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/Scheme/OfWeierstrass.lean`, line 87 | `rem:elliptic-curve-definitions` | Tau Ceti |  |
+| `WeierstrassCurve.torsionBy_eq_zmultiples` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean`, line 245 | `prop:elliptic-curve-order-three`, `prop:elliptic-curve-order-two` | Tau Ceti |  |
 | `WeierstrassCurve.torsion_addEquiv_prod` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/MulByInt/Torsion/Structure.lean`, line 135 | `thm:division-polynomials-separable`, `thm:elliptic-curve-torsion-structure` | Tau Ceti |  |
-| `WeierstrassCurve.variableChange_a₄_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 155 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
-| `WeierstrassCurve.variableChange_a₆_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 164 | `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
-| `WeierstrassCurve.xCoord_mem_roots_twoTorsionPolynomial` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/TwoTorsion.lean`, line 384 | `prop:elliptic-curve-order-two` | Tau Ceti |  |
+| `WeierstrassCurve.twistClass` | Tau Ceti | def | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Short.lean`, line 165 | `ex:j-invariant` | Tau Ceti |  |
+| `WeierstrassCurve.twistClass_add_squareClass_neg_one` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/QuadraticTwist/Short.lean`, line 254 | `ex:j-invariant` | Tau Ceti |  |
+| `WeierstrassCurve.variableChange_a₄_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 155 | `ex:j-invariant`, `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
+| `WeierstrassCurve.variableChange_a₆_of_isShortNF` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/NormalForms.lean`, line 164 | `ex:j-invariant`, `thm:elliptic-curve-automorphisms` | Tau Ceti |  |
 | `WeierstrassCurve.zsmul_eq_zero_of_evalEval_ψ_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1087 | `thm:division-polynomials-multiples` | Tau Ceti |  |
 | `WeierstrassCurve.zsmul_fromAffine_eq_zero_iff` | Tau Ceti | lemma | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1175 | `thm:division-polynomials-multiples` | Tau Ceti |  |
 | `WeierstrassCurve.zsmul_point_eq_smulEval` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean`, line 1029 | `thm:division-polynomials-multiples` | Tau Ceti |  |
