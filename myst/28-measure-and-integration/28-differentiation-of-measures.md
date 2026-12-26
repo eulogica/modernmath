@@ -256,8 +256,10 @@ space $F$, and let $A\subseteq X$.
    Then the balls $a_j=\overline{B}(w_j,\delta_j)$ satisfy
 
    $$
-   \frac{\varrho(a_j)}{\mu(a_j)}\to\frac{d\varrho}{d\mu}(x),\qquad\frac1{\mu(a_j)}\int_{a_j}\|f(y)-f(x)\|\,d\mu(y)\to0,\qquad
-   \frac1{\mu(a_j)}\int_{a_j}f\,d\mu\to f(x),
+   \begin{gathered}
+   \frac{\varrho(a_j)}{\mu(a_j)}\to\frac{d\varrho}{d\mu}(x),\qquad\frac1{\mu(a_j)}\int_{a_j}f\,d\mu\to f(x),\\
+   \frac1{\mu(a_j)}\int_{a_j}\|f(y)-f(x)\|\,d\mu(y)\to0,
+   \end{gathered}
    $$
 
    and $\mu^{*}(A\cap a_j)/\mu(a_j)\to1$ if $x\in A$.

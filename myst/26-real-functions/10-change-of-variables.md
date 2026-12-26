@@ -116,10 +116,11 @@ $a=\|A^{-1}\|$, and choose $\delta>0$ with $a\delta<1$ and $\frac{a^2\delta}{1-a
 for this $\delta$. For $x,y\in T$ we have
 
 $$
-\|x-y\|\leq a\|A(x-y)\|\leq a\|f(x)-f(y)\|+a\delta\|x-y\|,\qquad\text{and so}\qquad\|x-y\|\leq\frac a{1-a\delta}\|f(x)-f(y)\|.
+\|x-y\|\leq a\|A(x-y)\|\leq a\|f(x)-f(y)\|+a\delta\|x-y\|,
 $$
 
-Hence $f$ is injective. Let $g\colon f(T)\to T$ be its inverse, and let $u=f(x)$ and $v=f(y)$. Then
+and so $\|x-y\|\leq\frac a{1-a\delta}\|f(x)-f(y)\|$. Hence $f$ is injective. Let $g\colon f(T)\to T$ be its inverse, and let $u=f(x)$ and
+$v=f(y)$. Then
 
 $$
 \|g(u)-g(v)-A^{-1}(u-v)\|=\|A^{-1}\big(A(x-y)-(f(x)-f(y))\big)\|\leq a\delta\|x-y\|\leq\delta'\|u-v\|.
@@ -250,7 +251,10 @@ Let $f$ be injective. The Borel sets $f(P_k)$ are disjoint, and $\mu(f(P_k))+\va
 $q_k\leq\varepsilon$. Therefore
 
 $$
-\mu(f(S))+2\varepsilon\mu(S)=\sum_k\big(\mu(f(P_k))+2\varepsilon\mu(P_k)\big)\geq\sum_k(q_k+\varepsilon)\mu(P_k)\geq\int_S|\det A(x)|\,d\mu(x).
+\begin{gathered}
+\mu(f(S))+2\varepsilon\mu(S)=\sum_k\big(\mu(f(P_k))+2\varepsilon\mu(P_k)\big)\\
+\geq\sum_k(q_k+\varepsilon)\mu(P_k)\geq\int_S|\det A(x)|\,d\mu(x).
+\end{gathered}
 $$
 
 Since $\varepsilon>0$ is arbitrary, both claims follow.
@@ -312,7 +316,10 @@ Let $E$ be a real normed space of finite dimension $n\geq1$ with a Haar measure 
 $f\colon U\to V$ be a bijective map that is differentiable at every point of $U$. Then
 
 $$
-\mu(f(B))=\int_B|\det Df(x)|\,d\mu(x)\qquad\text{and}\qquad\int_Vg(y)\,d\mu(y)=\int_U|\det Df(x)|\,g(f(x))\,d\mu(x)
+\begin{gathered}
+\mu(f(B))=\int_B|\det Df(x)|\,d\mu(x)\qquad\text{and}\\
+\int_Vg(y)\,d\mu(y)=\int_U|\det Df(x)|\,g(f(x))\,d\mu(x)
+\end{gathered}
 $$
 
 for every Borel set $B\subseteq U$, for every measurable function $g\colon V\to[0,\infty]$, and for every function $g\colon V\to F$ with
