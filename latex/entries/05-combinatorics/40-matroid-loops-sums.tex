@@ -21,6 +21,7 @@ This page contains the following statements.
 
 \begin{definition}[Loops, coloops, parallel elements]\label{def:matroid-loop}
 \uses{def:matroid, def:matroid-dual}
+\origin{\cite[Sections~1.1 and~2.1]{Oxley2011} for finite matroids}
 Let $M$ be a matroid on $E$. An element $e\in E$ is a \emph{loop} of $M$ if the set $\{e\}$ is dependent. It is a \emph{coloop} of $M$ if
 it is a loop of the dual matroid $M^*$. Two elements $e$ and $f$ of $E$ that are not loops are \emph{parallel} if $e=f$ or if the set
 $\{e,f\}$ is dependent.
@@ -28,6 +29,7 @@ $\{e,f\}$ is dependent.
 
 \begin{proposition}[Characterisations of loops]\label{prop:matroid-loops}
 \uses{def:matroid-loop, def:matroid-closure, def:matroid-circuit, def:matroid-flat}
+\origin{\cite[Exercise~2 of Section~1.2]{Oxley2011} for the equivalence of (1) and~(4), for finite matroids}
 Let $M$ be a matroid on $E$ and let $e\in E$. The following conditions are equivalent.
 \begin{enumerate}
 \item The element $e$ is a loop.
@@ -47,6 +49,7 @@ Proposition~\ref{prop:matroid-flats}.
 
 \begin{proposition}[Characterisations of coloops]\label{prop:matroid-coloops}
 \uses{def:matroid-loop, def:matroid-cocircuit, def:matroid-closure, def:matroid-spanning-set}
+\origin{\cite[Exercise~6 of Section~1.4 and Exercise~5 of Section~2.1]{Oxley2011} for the equivalence of (1) and (3) to~(5), and of~(6) in terms of ranks, for finite matroids}
 Let $M$ be a matroid on $E$ and let $e\in E$. The following conditions are equivalent.
 \begin{enumerate}
 \item The element $e$ is a coloop.
@@ -110,6 +113,7 @@ So $M$ is determined by $L$, $K$, and its restriction to $R$. The sets $L$ and $
 
 \begin{proposition}[Deletion and contraction of loops and coloops]\label{prop:matroid-loops-contraction}
 \uses{def:matroid-loop, def:matroid-deletion-contraction}
+\origin{\cite[Corollary~3.1.24]{Oxley2011} for one element of a finite matroid}
 Let $M$ be a matroid on $E$, and let $X\subseteq E$. If all elements of $X$ are loops, or if all elements of $X$ are coloops, then
 $M/X=M\setminus X$.
 \end{proposition}
@@ -160,7 +164,7 @@ the preimage is the restriction $N|E$.
 
 \begin{theorem}[Direct sum of matroids]\label{thm:matroid-direct-sum}
 \uses{def:matroid, def:matroid-basis-of-set, def:matroid-finite-rank}
-\origin{\cite[Proposition~3.21]{Oxley2003} for two finite matroids}
+\origin{\cite[Proposition~3.21]{Oxley2003} for two finite matroids; \cite[Section~4.2]{Oxley2011} for finitely many finite matroids}
 Let $(E_k)_{k\in K}$ be a family of pairwise disjoint sets with the union $E$, and let $M_k$ be a matroid on $E_k$ for every $k\in K$.
 There is exactly one matroid $\bigoplus_{k\in K}M_k$ on $E$ in which a set $I\subseteq E$ is independent if and only if $I\cap E_k$ is
 independent in $M_k$ for all $k\in K$. In this matroid the following statements hold.
@@ -197,7 +201,7 @@ set of its coloops, and the set of the other elements.
 
 \begin{remark}[Circuits and duals of direct sums]\label{rem:matroid-direct-sum-dual}
 \uses{thm:matroid-direct-sum, def:matroid-circuit, def:matroid-dual}
-\origin{\cite[(3.22)]{Oxley2003} for the dual matroid of the direct sum of two finite matroids}
+\origin{\cite[(3.22)]{Oxley2003} for the dual matroid of the direct sum of two finite matroids; \cite[(4.2.12) and Proposition~4.2.21]{Oxley2011} for the circuits and the dual matroid of the direct sum of two finite matroids}
 Let $M=\bigoplus_{k\in K}M_k$ as in Theorem~\ref{thm:matroid-direct-sum}. A subset of $E$ is dependent if and only if its intersection
 with some $E_k$ is dependent in $M_k$. So the circuits of $M$ are the circuits of the matroids $M_k$. By part (1) of the theorem, the
 complements of the bases of $M$ are the sets whose intersection with every $E_k$ is the complement of a base of $M_k$ in $E_k$. Therefore
@@ -224,9 +228,16 @@ this explains the names.
 
 \history
 
-For two finite matroids, the direct sum and its dual matroid are treated in \cite[Section~3]{Oxley2003}. The direct sums of finite
-matroids are finitary, and so are their dual matroids. Las Vergnas and Bean proved that there are no other finitary matroids with finitary
-dual matroids \cite[Section~2.1]{BruhnEtAl2013}.
+The names of loops and parallel elements come from graphs, where a loop and a pair of parallel edges are circuits with one and with two
+elements of the cycle matroid \cite[Section~1.1]{Oxley2011}. Coloops are defined as the loops of the dual matroid also in Oxley's book
+\cite[Section~2.1]{Oxley2011}, which gives characterisations of the loops and the coloops of a finite matroid as exercises
+\cite[Exercise~2 of Section~1.2, Exercise~6 of Section~1.4, and Exercise~5 of Section~2.1]{Oxley2011}. It states that the deletion and the
+contraction of an element of a finite matroid are equal if and only if the element is a loop or a coloop
+\cite[Corollary~3.1.24]{Oxley2011}.
+
+For finitely many finite matroids, the direct sum is treated in \cite[Section~4.2]{Oxley2011}, and for two of them, also its dual matroid
+\cite[Section~3]{Oxley2003}. The direct sums of finite matroids are finitary, and so are their dual matroids. Las Vergnas and Bean proved
+that there are no other finitary matroids with finitary dual matroids \cite[Section~2.1]{BruhnEtAl2013}.
 
 % formalisation-note
 

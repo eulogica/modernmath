@@ -492,6 +492,8 @@ For example, for $\alpha>0$ the function $s^{-\alpha}$ is the transform of the m
 
 % history
 
+In 1905 Landau proved that the real point of the line of convergence of a Dirichlet series is a singular point of its sum, if the coefficients are positive from some place on. As far as he knew, this theorem had not been stated before (pp. 536–537 of {cite}`Landau1905`). By the same method he proved the corresponding statement for the integrals $\int_{x_0}^\infty\varphi(x)x^{-s-1}\,dx$ with $\varphi\ge0$ (p. 548 of {cite}`Landau1905`). With $x=e^t$ these integrals are Laplace transforms, which gives {prf:ref}`thm-landau-laplace`.
+
 In 1929 Bernstein published the paper on absolutely monotone functions in which {prf:ref}`thm-bernstein-completely-monotone` has its origin (p. 606 of {cite}`LukesMalyNetukaSpurny2010`), {cite:p}`Bernstein1929`. Another proof is in Widder's book on the Laplace transform of 1941 (p. 606 of {cite}`LukesMalyNetukaSpurny2010`), {cite:p}`Widder1941`. Choquet pointed out in the paper
 on the theory of capacities that the theorem follows from the Krein–Milman theorem (p. 606 of {cite}`LukesMalyNetukaSpurny2010`), {cite:p}`Choquet1954`. Such a proof, which determines the extreme points of the convex set of the completely monotone functions with $f(0)=1$, is in the book of Lukeš, Malý, Netuka, and Spurný (Section 14.7 of {cite}`LukesMalyNetukaSpurny2010`), and Semadeni gives more
 references (23.4.10 of {cite}`Semadeni1971`). The proof on this page uses completely monotone sequences and Bernstein polynomials instead.

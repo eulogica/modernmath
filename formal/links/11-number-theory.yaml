@@ -1816,3 +1816,555 @@ ex:fundamental-units:
       generate the group of units. The other examples were not found in Tau
       Ceti at this commit.
     checked: 2026-12-25
+
+def:finite-abelian-character:
+  - decl: [AddChar, AddChar.card_eq]
+    match: definition
+    note: >-
+      Mathlib writes G →* ℂˣ for the characters of a multiplicative group,
+      without a name of their own. AddChar A ℂ is the type of the characters of
+      an additive group A.
+    checked: 2026-12-25
+
+prop:finite-abelian-characters:
+  - decl: [MonoidHom.domRestrict_surjective, CommGroup.card_domRestrictHom_ker, CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity, monoidHomOfForallMemZpowers, monoidHomOfForallMemZpowers_apply_gen, CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity, CommGroup.monoidHomMonoidHomEquiv, CommGroup.apply_monoidHomMonoidHomEquiv]
+    match: same
+    note: >-
+      For characters with values in the units of any commutative monoid with
+      enough roots of unity, such as ℂ. The first two declarations give (1):
+      restriction is surjective, and its kernel has [G : H] elements. For (3)
+      the fourth and fifth declarations give a character of the group generated
+      by g with the value exp(2πi/n) at g, and by the first one it extends to G.
+    checked: 2026-12-26
+
+thm:character-orthogonality:
+  - decl: [sum_hom_units, AddChar.sum_eq_ite, AddChar.sum_apply_eq_ite]
+    match: same
+    note: >-
+      The first declaration is (1) for a multiplicative group. The other two are
+      (1) and (2) for additive groups.
+    checked: 2026-12-25
+
+def:dirichlet-character:
+  - decl: [DirichletCharacter, MulChar.map_nonunit, MulChar.one_apply, MulChar.IsQuadratic, DirichletCharacter.Even, DirichletCharacter.Odd]
+    match: definition
+    note: >-
+      In Mathlib a Dirichlet character is a function on ℤ/N, with values in any
+      commutative monoid with zero. Its values at integers are those of the
+      function of this page. The principal character is the unit element 1 of
+      the group of the Dirichlet characters. For the real characters Mathlib has
+      the predicate IsQuadratic, which says that the only values are 0, 1, and
+      -1.
+    checked: 2026-12-26
+
+prop:dirichlet-characters:
+  - decl: [MulChar.mulEquivToUnitHom, DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity, MulChar.star_eq_inv, MulChar.apply_mem_rootsOfUnity, DirichletCharacter.unit_norm_eq_one, MulChar.isQuadratic_iff_sq_eq_one]
+    match: partial
+    note: >-
+      Parts (1) to (3). A character is called quadratic if it takes only the
+      values 0, 1, and -1, which for complex values is the same as being real,
+      because the values at units have the absolute value 1.
+    checked: 2026-12-25
+  - decl: [DirichletCharacter.coprimeLevelEquiv, DirichletCharacter.coprimeLevelEquiv_apply, DirichletCharacter.isQuadratic_of_forall_im_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4), as an isomorphism of groups, and that a character with real
+      values is quadratic. Together with the declarations of Mathlib this is the
+      whole statement.
+    checked: 2026-12-25
+
+thm:dirichlet-character-orthogonality:
+  - decl: [MulChar.sum_eq_zero_of_ne_one, MulChar.sum_one_eq_card_units, DirichletCharacter.sum_char_inv_mul_char_eq]
+    match: partial
+    note: >-
+      Parts (1) and (2). The sum over the principal character is the number of
+      the units of ℤ/N, which is φ(N) by ZMod.card_units_eq_totient. In (2)
+      Mathlib has the value of χ at the inverse of b instead of the complex
+      conjugate of χ(b).
+    checked: 2026-12-26
+  - decl: [DirichletCharacter.intervalSum, DirichletCharacter.norm_intervalSum_le_level]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) with the bound N instead of φ(N)/2.
+    checked: 2026-12-26
+
+def:dirichlet-conductor:
+  - decl: [DirichletCharacter.changeLevel, DirichletCharacter.changeLevel_eq_cast_of_dvd', DirichletCharacter.FactorsThrough, DirichletCharacter.conductor, DirichletCharacter.IsPrimitive]
+    match: definition
+    note: >-
+      The character changeLevel h ψ is the character modulo N that ψ induces,
+      and FactorsThrough χ d says that d is an induced modulus of χ. The
+      conductor is the smallest element of the set of these numbers d.
+    checked: 2026-12-25
+
+prop:induced-modulus:
+  - decl: [ZMod.unitsMap_surjective, DirichletCharacter.FactorsThrough.existsUnique, DirichletCharacter.factorsThrough_iff_ker_unitsMap, DirichletCharacter.mem_conductorSet_iff_conductor_dvd]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third one is (2). Part (3)
+      follows from the last one: d is an induced modulus if and only if it is a
+      multiple of the conductor.
+    checked: 2026-12-25
+
+thm:primitive-character:
+  - decl: [DirichletCharacter.mem_conductorSet_iff_conductor_dvd, DirichletCharacter.primitiveCharacter, DirichletCharacter.changeLevel_primitiveCharacter, DirichletCharacter.primitiveCharacter_isPrimitive, DirichletCharacter.FactorsThrough.existsUnique, DirichletCharacter.conductor_changeLevel, DirichletCharacter.eq_one_iff_conductor_eq_one, DirichletCharacter.conductor_inv]
+    match: same
+    note: >-
+      For (3) let ψ modulo d induce χ. By conductor_changeLevel the conductor of
+      χ is that of ψ, so it is d if ψ is primitive, and then ψ = χ* by the
+      uniqueness in (2). In (4) the inverse of χ is its complex conjugate.
+    checked: 2026-12-25
+
+ex:dirichlet-characters-small:
+  - decl: [ZMod.χ₄, ZMod.χ₄_int_eq_if_mod_four, ZMod.χ₈, ZMod.χ₈_int_eq_if_mod_eight, ZMod.χ₈', ZMod.χ₈'_int_eq_if_mod_eight, ZMod.χ₈'_eq_χ₄_mul_χ₈, quadraticChar]
+    match: partial
+    note: >-
+      The character modulo 4 that is not principal, the two primitive characters
+      modulo 8, and the Legendre symbol as a character, for N = 3 and N = 5. The
+      values of these characters are in ℤ.
+    checked: 2026-12-26
+  - decl: [DirichletCharacter.subsingleton_of_le_two, DirichletCharacter.ext_of_level_four, DirichletCharacter.conductor_eq_four_of_apply_one_ne_apply_three, DirichletCharacter.ext_of_level_eight, DirichletCharacter.sq_eq_one_of_level_eight, DirichletCharacter.conductor_eq_eight_of_apply_one_ne_apply_five, DirichletCharacter.isPrimitive_of_ne_one_of_prime, DirichletCharacter.even_quadraticChar_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the statements on the characters modulo 4 and 8, without the
+      conductor 4 of a character modulo 8. By the last two declarations the
+      characters modulo 3 and 5 that are not principal are primitive, and the
+      Legendre symbol modulo p is even if and only if p ≡ 1 (mod 4). The
+      description of all characters modulo 5 and 6 was not found in Mathlib or
+      in Tau Ceti at these commits.
+    checked: 2026-12-26
+
+prop:jacobi-dirichlet-character:
+  - decl: [jacobiSym.mul_left, jacobiSym.mod_left, jacobiSym.eq_zero_iff_not_coprime, quadraticChar, quadraticChar_isQuadratic, quadraticChar_ne_one]
+    match: partial
+    note: >-
+      The properties of the Jacobi symbol in (1), and in (2) that the Legendre
+      symbol is a real character that is not principal. The character modulo n
+      of (1) is not defined there.
+    checked: 2026-12-26
+  - decl: [TauCeti.jacobiChar, TauCeti.jacobiChar_intCast, TauCeti.jacobiChar_isQuadratic, DirichletCharacter.isQuadratic_iff_eq_one_or_eq_quadraticChar, DirichletCharacter.isQuadratic_of_forall_im_eq_zero, DirichletCharacter.isPrimitive_quadraticChar, TauCeti.kroneckerChar, TauCeti.kroneckerChar_natCast, TauCeti.kroneckerSym_mul_sq, TauCeti.kroneckerSym_eq_jacobiSym, TauCeti.kroneckerChar_isQuadratic, TauCeti.kroneckerChar_eq_one_iff_isSquare, DirichletCharacter.eq_iff_eventually_apply_prime_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), and the next three are (2). The
+      character of (3) is the Kronecker character of 4D, whose modulus is 4|D|.
+      Its value at n is the Kronecker symbol (4D/n), which is the Jacobi symbol
+      (D/n) if n is odd and positive. By the last declaration two characters are
+      equal if they agree at all but finitely many prime numbers, which gives
+      the uniqueness in (3).
+    checked: 2026-12-26
+
+def:gauss-sum:
+  - decl: [gaussSum, ZMod.stdAddChar, ZMod.stdAddChar_coe]
+    match: definition
+    note: >-
+      Mathlib defines the Gauss sum of a multiplicative and an additive
+      character of a finite ring. The number τ(χ, n) is the case of the additive
+      character a ↦ exp(2πian/N) of ℤ/N, which is stdAddChar.mulShift n.
+    checked: 2026-12-25
+
+prop:gauss-sum-rules:
+  - decl: [gaussSum_mulShift_eq, MulChar.star_eq_inv, gaussSum_inv_eq_conj]
+    match: partial
+    note: >-
+      Parts (1) and (2), for finite commutative rings instead of ℤ/N. The
+      inverse of χ is its complex conjugate by the second declaration.
+    checked: 2026-12-25
+  - decl: [DirichletCharacter.gaussSum_mul_of_coprime, ZMod.sum_norm_sq_dft]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (3). The second one is the formula of Parseval
+      for the discrete Fourier transform on ℤ/N. The value of the transform of χ
+      at -n is τ(χ, n), so (4) is the case of the function χ. Together with the
+      declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+thm:gauss-sum-primitive:
+  - decl: [gaussSum_mulShift_of_isPrimitive, DirichletCharacter.norm_gaussSum_stdAddChar, gaussSum_inv_eq_conj, DirichletCharacter.IsPrimitive.inv]
+    match: same
+    note: >-
+      The first declaration is (1), and the second one is the absolute value in
+      (2). With the third one it gives the product in (2). Part (3) is (1) for
+      the inverse of χ, which is primitive by the last declaration and whose
+      Gauss sum is not 0.
+    checked: 2026-12-25
+
+prop:gauss-sum-imprimitive:
+  - decl: [DirichletCharacter.gaussSum_eq_moebius_mul, DirichletCharacter.gaussSum_one]
+    source: tauceti
+    match: same
+    note: >-
+      The character χ.primitiveCharacter there is χ*. The second declaration is
+      the case of the principal character.
+    checked: 2026-12-26
+
+thm:quadratic-gauss-sum:
+  - decl: gaussSum_sq
+    match: partial
+    note: >-
+      The square of the Gauss sum, for the quadratic characters of all finite
+      fields of odd characteristic. The sign of the Gauss sum was not found in
+      Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [TauCeti.gauss_quadraticChar_zmod, MulChar.gauss_zmod, TauCeti.quadraticExpSum_one_eq_gaussSum]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations give the value of the Gauss sum, and the third
+      one is its equality with the sum of the numbers exp(2πix²/p).
+    checked: 2026-12-25
+
+def:jacobi-sum:
+  - decl: jacobiSum
+    match: definition
+    note: >-
+      For multiplicative characters of any finite commutative ring.
+    checked: 2026-12-25
+
+prop:jacobi-sums:
+  - decl: [jacobiSum_mul_nontrivial, jacobiSum_nontrivial_inv, MulChar.exists_mulChar_orderOf, jacobiSum_mem_algebraAdjoin_of_pow_eq_one]
+    match: partial
+    note: >-
+      For all finite fields. The product formula in (1), part (2), and in (3)
+      the existence of a character of order 4 and that J(χ, χ) is in ℤ[i].
+    checked: 2026-12-25
+  - decl: TauCeti.norm_jacobiSum_of_mul_ne_one
+    source: tauceti
+    match: partial
+    note: >-
+      The absolute value of J(χ, ψ) in (1), for all finite fields. Its square is
+      the sum x² + y² in (3). Together with the declarations of Mathlib this is
+      the whole statement.
+    checked: 2026-12-25
+
+thm:polya-vinogradov:
+  - decl: [DirichletCharacter.norm_sum_Ico_le, DirichletCharacter.norm_sum_Icc_le_of_ne_one, DirichletCharacter.norm_intervalSum_le_maxIntervalSum, DirichletCharacter.maxIntervalSum_le_pow_mul_maxIntervalSum_primitiveCharacter]
+    source: tauceti
+    match: partial
+    note: >-
+      With the weaker bounds √N·(1 + log N) in (1) and 2√N·(1 + log N) in (2).
+      The second declaration is (2) for sums that begin with n = 1. The last two
+      declarations reduce the other sums to those of the primitive character χ*.
+    checked: 2026-12-26
+
+def:dirichlet-series:
+  - decl: [LSeries, LSeriesSummable, LSeries.abscissaOfAbsConv]
+    match: definition
+    note: >-
+      Mathlib takes functions f on ℕ with 0, where f(0) does not matter, and
+      defines the sum of the series only where it converges absolutely.
+      Elsewhere it is 0 there.
+    checked: 2026-12-25
+
+prop:dirichlet-series-convergence:
+  - decl: [LSeriesSummable_of_abscissaOfAbsConv_lt_re, LSeriesSummable.abscissaOfAbsConv_le, LSeries.abscissaOfAbsConv_le_of_le_const_mul_rpow]
+    match: partial
+    note: >-
+      Parts (1) and (2).
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeriesConverges, TauCeti.LSeriesConverges.abscissaOfConv_le, TauCeti.LSeries.abscissaOfAbsConv_le_abscissaOfConv_add_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for the abscissa in (3). The bound for the coefficients in
+      (3) is not among these declarations. For series that converge absolutely
+      it is LSeriesSummable.le_const_mul_rpow in Mathlib.
+    checked: 2026-12-26
+
+thm:dirichlet-series-holomorphic:
+  - decl: [LSeries_analyticOnNhd, LSeries.abscissaOfAbsConv_logPowMul, LSeries_iteratedDeriv]
+    match: same
+    checked: 2026-12-25
+
+thm:dirichlet-series-convolution:
+  - decl: [LSeries_add, LSeriesSummable.add, LSeries_smul, LSeriesSummable.smul, LSeries_convolution', LSeriesSummable.convolution, LSeries_delta]
+    match: same
+    note: >-
+      Part (3) follows from (2), because the Dirichlet series of ε is 1 by the
+      last declaration.
+    checked: 2026-12-25
+
+thm:dirichlet-series-uniqueness:
+  - decl: LSeries.eq_of_LSeries_eventually_eq
+    match: partial
+    note: >-
+      Under the stronger assumption that the two series agree for all
+      sufficiently large real numbers s.
+    checked: 2026-12-25
+
+thm:dirichlet-series-partial-sums:
+  - decl: [LSeries_eq_mul_integral, tendsto_sum_mul_atTop_nhds_one_sub_integral₀]
+    match: partial
+    note: >-
+      The integral formula. The first declaration is for a series that converges
+      absolutely. The second one is Abel summation. For the function x^(-s) with
+      Re s > r it says that the partial sums of the series tend to the integral,
+      also without absolute convergence.
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeriesConverges_of_sum_isBigO, TauCeti.LSeries.differentiableOn_mul_integral_of_isBigO, TauCeti.LSeries.norm_mul_integral_le_of_bound]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of the series, that the integral is a holomorphic
+      function, and its bound in the case r = 0. The bound for r > 0 is not
+      among these declarations.
+    checked: 2026-12-26
+
+thm:landau-dirichlet-series:
+  - decl: [TauCeti.LSeries.landau, TauCeti.LSeries.abscissaOfAbsConv_le_of_differentiableOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and it excludes even a holomorphic extension
+      to a disc around the abscissa. The second one is (2) under the assumption
+      that G(s) = L(f, s) for all complex s with Re s > c to the right of the
+      abscissa of absolute convergence, where this page assumes it only for real
+      numbers s.
+    checked: 2026-12-26
+
+def:completely-multiplicative-function:
+  - decl: MonoidWithZeroHom
+    match: related
+    note: >-
+      Mathlib uses the homomorphisms ℕ →*₀ ℂ, which are the completely
+      multiplicative functions with the value 0 at 0. A predicate for arithmetic
+      functions was not found in Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [ArithmeticFunction.IsCompletelyMultiplicative, ArithmeticFunction.isCompletelyMultiplicative_iff]
+    source: tauceti
+    match: definition
+    checked: 2026-12-25
+
+thm:euler-product:
+  - decl: [EulerProduct.eulerProduct_hasProd, EulerProduct.eulerProduct, EulerProduct.eulerProduct_completely_multiplicative_hasProd, Summable.norm_lt_one]
+    match: general
+    note: >-
+      For functions with values in a complete normed commutative ring in (1) and
+      in a complete normed field in (2), and for sums without the factor n^(-s).
+      The theorem on this page is the case of the function f(n)·n^(-s).
+    checked: 2026-12-26
+
+prop:dirichlet-series-completely-multiplicative:
+  - decl: [ArithmeticFunction.IsCompletelyMultiplicative.LSeries_ne_zero, ArithmeticFunction.IsCompletelyMultiplicative.mul_moebius_pmul, ArithmeticFunction.LSeriesSummable_mul_vonMangoldt, ArithmeticFunction.IsCompletelyMultiplicative.LSeries_mul_vonMangoldt_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), and in (1) that L(f, s) ≠ 0. The second declaration says that f
+      and μf are inverse to each other for the Dirichlet convolution. With
+      Theorem~\ref{thm:dirichlet-series-convolution}(3) it gives the formula in
+      (1). The absolute convergence of the series of μf is not among these
+      declarations; it follows from |μ(n)| ≤ 1.
+    checked: 2026-12-26
+
+prop:dirichlet-series-examples:
+  - decl: [riemannZeta_ne_zero_of_one_lt_re, riemannZeta_eulerProduct_hasProd, ArithmeticFunction.LSeriesSummable_moebius_iff, ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius, ArithmeticFunction.LSeries_zeta_eq_riemannZeta, ArithmeticFunction.LSeriesSummable_vonMangoldt, ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeries.LSeriesSummable_sigmaC_iff, TauCeti.LSeries.LSeries_sigmaC, TauCeti.ArithmeticFunction.sigmaC_natCast, TauCeti.LSeriesHasSum_totient]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for sums of complex powers of the divisors, and part (3).
+      Together with the declarations of Mathlib this is the whole statement.
+    checked: 2026-12-26
+
+def:dirichlet-l-function:
+  - decl: [DirichletCharacter.LFunction, DirichletCharacter.LFunction_eq_LSeries, riemannZeta, zeta_eq_tsum_one_div_nat_cpow, DirichletCharacter.LFunction_modOne_eq]
+    match: definition
+    note: >-
+      Mathlib defines these functions on the whole plane, by the Hurwitz zeta
+      function. At a pole they have a value without meaning.
+    checked: 2026-12-25
+
+prop:dirichlet-l-function-half-plane:
+  - decl: [DirichletCharacter.LSeriesSummable_iff, DirichletCharacter.abscissaOfAbsConv_eq_one, LSeries_analyticOnNhd, DirichletCharacter.LSeries_ne_zero_of_one_lt_re, DirichletCharacter.LSeries_eulerProduct_hasProd, DirichletCharacter.LSeries.mul_mu_eq_one, DirichletCharacter.LSeries_twist_vonMangoldt_eq, DirichletCharacter.LSeries_changeLevel, DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta]
+    match: same
+    checked: 2026-12-25
+
+thm:dirichlet-l-function-continuation:
+  - decl: [differentiableAt_riemannZeta, riemannZeta_residue_one, DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta, DirichletCharacter.LFunctionTrivChar_residue_one, Nat.totient_eq_mul_prod_factors, DirichletCharacter.differentiable_LFunction, DirichletCharacter.LFunction_changeLevel, tendsto_sum_mul_atTop_nhds_one_sub_integral₀]
+    match: partial
+    note: >-
+      The extensions, the poles, and the residues in (1) and (2), that L(s, χ)
+      is holomorphic in (3), and part (4). The residue in (2) is given as the
+      product of the numbers 1 - 1/p, which is φ(N)/N by the fifth declaration.
+      The last declaration is Abel summation. With the integral formula of Tau
+      Ceti it shows that the sum of the series in (3) is L(s, χ).
+    checked: 2026-12-26
+  - decl: [TauCeti.riemannZeta_eq_one_add_inv_sub_integral_fract, TauCeti.LSeriesConverges_of_sum_isBigO, DirichletCharacter.LFunction_eq_mul_integral, DirichletCharacter.tendsto_sum_Icc_div_LFunction_one, DirichletCharacter.norm_LFunction_le_level_mul_norm_div_re]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral in (1), the convergence of the series in (3), the integral
+      formula for L(s, χ), that the sum of the series is L(s, χ) at s = 1, and
+      the bound in (3) with N instead of φ(N)/2.
+    checked: 2026-12-26
+
+lem:theta-poisson:
+  - decl: [HurwitzZeta.hasSum_int_evenKernel, HurwitzZeta.hasSum_int_cosKernel, HurwitzZeta.evenKernel_functional_equation, HurwitzZeta.hasSum_int_oddKernel, HurwitzZeta.hasSum_int_sinKernel, HurwitzZeta.oddKernel_functional_equation]
+    match: same
+    note: >-
+      The two sides of (1) are the functions evenKernel and cosKernel, and the
+      two sides of (2) are oddKernel and sinKernel.
+    checked: 2026-12-25
+
+lem:theta-dirichlet-character:
+  - decl: [DirichletCharacter.rootNumber, DirichletCharacter.norm_rootNumber, DirichletCharacter.rootNumber_mul_rootNumber_inv, Real.tsum_exp_neg_mul_int_sq]
+    match: partial
+    note: >-
+      The number W(χ), its absolute value, and the product W(χ)W(χ̄). The last
+      declaration is the formula for θ_χ in the case N = 1, the only one in
+      which a primitive character is principal.
+    checked: 2026-12-26
+  - decl: DirichletCharacter.IsPrimitive.gaussianThetaSeries_one_div
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for θ_χ if χ is not principal. There the sum is taken over n ≥
+      1, and the function has another variable u, with t = Nu². Its value at u
+      is u^(κ + 1/2)·θ_χ(t)/2, which is (t/N)^(κ/2 + 1/4)·θ_χ(t)/2. Together
+      with the declarations of Mathlib this is the whole statement.
+    checked: 2026-12-26
+
+thm:l-function-functional-equation:
+  - decl: [DirichletCharacter.completedLFunction, DirichletCharacter.LFunction_eq_completed_div_gammaFactor, DirichletCharacter.differentiable_completedLFunction, DirichletCharacter.differentiable_LFunction, DirichletCharacter.IsPrimitive.completedLFunction_one_sub, completedRiemannZeta_eq, differentiable_completedZeta₀, differentiableAt_riemannZeta, completedRiemannZeta_one_sub]
+    match: same
+    note: >-
+      The function Λ(s, χ) of this page is N^((s+κ)/2) times completedLFunction
+      χ s. With this factor the functional equation of Mathlib, in which N^(s -
+      1/2) occurs, becomes the one of this page.
+    checked: 2026-12-25
+
+cor:zeta-functional-equation:
+  - decl: [completedRiemannZeta_one_sub, riemannZeta_def_of_ne_zero, riemannZeta_one_sub, riemannZeta_zero]
+    match: same
+    checked: 2026-12-25
+
+cor:trivial-zeros:
+  - decl: [riemannZeta_eq_zero_iff_of_re_nonpos, riemannZeta_ne_zero_of_one_lt_re, DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos, DirichletCharacter.gammaFactor_eq_zero_iff_of_even, DirichletCharacter.gammaFactor_eq_zero_iff_of_odd, DirichletCharacter.LFunction_ne_zero_of_one_le_re]
+    match: partial
+    note: >-
+      The zeros, without the statement that they are simple.
+    checked: 2026-12-25
+  - decl: DirichletCharacter.meromorphicOrderAt_LFunction_of_re_neg
+    source: tauceti
+    match: partial
+    note: >-
+      The zeros with Re s < 0 are simple. For N = 1 this is the statement on the
+      zeta function. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-25
+
+ex:zeta-at-two:
+  - decl: [riemannZeta_two, hasSum_zeta_two]
+    match: same
+    checked: 2026-12-25
+
+lem:real-character-divisor-sums:
+  - decl: [DirichletCharacter.zetaMul, DirichletCharacter.isMultiplicative_zetaMul, DirichletCharacter.zetaMul_nonneg]
+    match: partial
+    note: >-
+      The inequality r(n) ≥ 0. The inequality r(m²) ≥ 1 was not found in Mathlib
+      or in Tau Ceti at these commits.
+    checked: 2026-12-25
+
+lem:three-four-one:
+  - decl: DirichletCharacter.norm_LSeries_product_ge_one
+    match: same
+    note: >-
+      With σ = 1 + x.
+    checked: 2026-12-25
+
+thm:l-function-at-one:
+  - decl: DirichletCharacter.LFunction_apply_one_ne_zero
+    match: same
+    checked: 2026-12-25
+
+thm:l-function-line-one:
+  - decl: [DirichletCharacter.LFunction_ne_zero_of_one_le_re, riemannZeta_ne_zero_of_one_le_re]
+    match: same
+    checked: 2026-12-25
+
+cor:critical-strip:
+  - decl: [riemannZeta_eq_zero_iff_of_re_nonpos, riemannZeta_ne_zero_of_one_le_re, DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos, DirichletCharacter.gammaFactor_eq_zero_iff_of_even, DirichletCharacter.gammaFactor_eq_zero_iff_of_odd, DirichletCharacter.LFunction_ne_zero_of_one_le_re]
+    match: same
+    checked: 2026-12-25
+
+prop:von-mangoldt-progression:
+  - decl: [ArithmeticFunction.vonMangoldt.residueClass, ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq, ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux]
+    match: partial
+    note: >-
+      Part (1), and part (2) with a function that is continuous for Re s ≥ 1.
+    checked: 2026-12-25
+  - decl: [ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The function of (2) is holomorphic near 1 and near every point s at which
+      no L(s, χ) is 0, so near every point with Re s ≥ 1. Together with the
+      declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+thm:dirichlet-primes:
+  - decl: [Nat.infinite_setOfPred_prime_and_eq_mod, Nat.forall_exists_prime_gt_and_zmodEq, ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div, ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div]
+    match: partial
+    note: >-
+      Part (1), and the first estimate in (3). For this estimate Mathlib shows
+      that the sum of Λ(n)/n^s over the residue class, minus 1/(φ(N)(s - 1)),
+      extends to a continuous function for Re s ≥ 1, and that the powers of
+      prime numbers with exponent at least 2 contribute a bounded sum. In place
+      of (2) Mathlib has the weaker statement that the sum of the numbers (log
+      p)/p is infinite.
+    checked: 2026-12-26
+  - decl: [NumberField.Chebotarev.hasDirichletDensity_primesCongruent, NumberField.Set.hasDirichletDensity_zero_of_summable, NumberField.Set.HasDirichletDensity.unique]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for the prime ideals of the ring of integers of ℚ. If the sum of
+      the numbers 1/p were finite, the density of these prime numbers would be 0
+      by the second declaration, but it is 1/φ(N) by the first one, and by the
+      third one the density is unique. The second estimate in (3) was not found
+      in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-26
+
+def:dirichlet-density:
+  - decl: NumberField.Set.HasDirichletDensity
+    match: definition
+    note: >-
+      For sets of prime ideals of the ring of integers of a number field K, of
+      which K = ℚ is the case of this page. The denominator is the sum over all
+      prime ideals instead of the logarithm.
+    checked: 2026-12-25
+  - decl: NumberField.Set.hasDirichletDensity_iff_tendsto_div_log_one_div_sub_one
+    source: tauceti
+    match: related
+    note: >-
+      The definition with the logarithm in the denominator is equivalent to that
+      of Mathlib.
+    checked: 2026-12-25
+
+thm:density-primes-progression:
+  - decl: NumberField.Chebotarev.hasDirichletDensity_primesCongruent
+    source: tauceti
+    match: same
+    note: >-
+      For the prime ideals of the ring of integers of ℚ, whose norms are the
+      prime numbers.
+    checked: 2026-12-25
+
+cor:density-quadratic-residue:
+  - decl: [TauCeti.Multiquadratic.hasDirichletDensity_setOf_jacobiSym_eq, TauCeti.Multiquadratic.infinite_setOf_jacobiSym_eq]
+    source: tauceti
+    match: same
+    note: >-
+      For a family of one integer D, and for the prime ideals of the ring of
+      integers of ℚ. The prime number 2 is not left out there, but a finite set
+      does not change the density. By the second declaration infinitely many p
+      satisfy (D/p) = -1 if D is not a square, which gives (2).
+    checked: 2026-12-25

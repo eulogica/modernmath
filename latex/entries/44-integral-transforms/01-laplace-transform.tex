@@ -340,6 +340,7 @@ as $|s|\to\infty$ in the sectors of the theorem, for every $N$. But the series $
 
 \begin{theorem}[Landau's theorem]\label{thm:landau-laplace}
 \uses{def:laplace-transform}
+\origin{\cite[p.~548]{Landau1905}}
 Let $f\colon(0,\infty)\to\mathbb{R}$ be measurable, let $T\ge0$ with $f(t)\ge0$ for almost every $t>T$, and let $\sigma(f)$ be a real number. Then there is no holomorphic function $F$ on a disc $B(\sigma(f),r)$ with $r>0$ such that $F(s)=\mathcal Lf(s)$ for all $s$ in the disc with $\operatorname{Re}s>\sigma(f)$.
 \end{theorem}
 
@@ -499,6 +500,8 @@ $s\mapsto f(\delta'+s)$, so it is $\mu_{\delta'}$. Therefore the measure $\mu$ w
 For example, for $\alpha>0$ the function $s^{-\alpha}$ is the transform of the measure with the density $\frac{x^{\alpha-1}}{\Gamma(\alpha)}$ (Proposition~\ref{prop:laplace-powers}(1)). This measure is not finite.
 
 \history
+
+In 1905 Landau proved that the real point of the line of convergence of a Dirichlet series is a singular point of its sum, if the coefficients are positive from some place on. As far as he knew, this theorem had not been stated before \cite[pp.~536--537]{Landau1905}. By the same method he proved the corresponding statement for the integrals $\int_{x_0}^\infty\varphi(x)x^{-s-1}\,dx$ with $\varphi\ge0$ \cite[p.~548]{Landau1905}. With $x=e^t$ these integrals are Laplace transforms, which gives Theorem~\ref{thm:landau-laplace}.
 
 In 1929 Bernstein published the paper on absolutely monotone functions in which Theorem~\ref{thm:bernstein-completely-monotone} has its origin \cite[p.~606]{LukesMalyNetukaSpurny2010}, \cite{Bernstein1929}. Another proof is in Widder's book on the Laplace transform of 1941 \cite[p.~606]{LukesMalyNetukaSpurny2010}, \cite{Widder1941}. Choquet pointed out in the paper
 on the theory of capacities that the theorem follows from the Krein--Milman theorem \cite[p.~606]{LukesMalyNetukaSpurny2010}, \cite{Choquet1954}. Such a proof, which determines the extreme points of the convex set of the completely monotone functions with $f(0)=1$, is in the book of Lukeš, Malý, Netuka, and Spurný \cite[Section~14.7]{LukesMalyNetukaSpurny2010}, and Semadeni gives more
