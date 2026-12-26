@@ -135,7 +135,8 @@ the pages of the tree into the site:
   page of another form, in the style of the MyST pages (`tools/area.css`, `tools/area.js`):
   the guide of `guides.yaml` first, then the sub-areas, each with the text that the
   introduction of the area (`myst/<area>/index.md`) gives it in its list of sub-areas, which
-  unfold to their subjects and pages, and the cross-references last. Their sub-areas
+  unfold to their subjects (without listing their individual pages), and the cross-references
+  last. Their sub-areas
   (`/msc/03Cxx/`) and subjects (`/msc/03C07/`) have the same form: a sub-area lists its
   subjects, which unfold to their pages, and a subject its pages, which unfold to a highlight
   of each, read off its sources by `tools/highlights.py`; both list the pages under other

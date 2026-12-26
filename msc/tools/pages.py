@@ -23,7 +23,7 @@ script writes, into SITE/msc/:
     The areas of AREA_LAYOUT, their sub-areas and their subjects have a page of another form,
     area_page(), in the style of the MyST pages (area.css and area.js): the guide first, then
     what the class holds, each item unfolding to what is in it (the sub-areas to their
-    subjects and pages, the subjects to their pages, and the pages to a highlight of each,
+    subjects only, the subjects to their pages, and the pages to a highlight of each,
     highlights.py), and the cross-references last;
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
@@ -598,11 +598,11 @@ def empty_html(t, subjects, held):
 
 
 def subjects_html(t, code):
-    """The subjects of a sub-area on the page of its area: those that hold pages, with their
-    pages, then the others."""
+    """The subjects of a sub-area on the page of its area: those that hold pages, then the
+    others. Link to the subject rather than listing its individual pages here."""
     held = [c for c in t.children.get(code, []) if t.entries_under(c)]
     body = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c)}</span> <span>{tex(t.title(c))}</span></a>'
-                   f'{pages_html(t, c)}</li>' for c in held)
+                   '</li>' for c in held)
     return ((f'<ul class="held">{body}</ul>' if held else "")
             + empty_html(t, [c for c in t.children.get(code, []) if c not in held], held))
 
@@ -664,7 +664,7 @@ def related_html(t, code):
 def area_page(t, code, guide=None, lib=None):
     """The page of an area of AREA_LAYOUT, or of one of its sub-areas or subjects, in the style of
     the MyST pages: what the class is, if a guide says it; the sub-areas of an area, which unfold
-    to their subjects and pages, the subjects of a sub-area, which unfold to their pages, or the
+    to their subjects, the subjects of a sub-area, which unfold to their pages, or the
     pages of a subject, which unfold to a highlight of each; and the cross-references."""
     rank = t.node[code]["rank"]
     whole = rank == 1

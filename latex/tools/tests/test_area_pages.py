@@ -59,18 +59,22 @@ class AreaPagesTest(unittest.TestCase):
             self.assertEqual(headings[0], "Sub-areas", code)
             self.assertNotIn("Start here", headings)
 
-    def test_the_sub_areas_hold_every_subject_and_every_page_once_in_order(self):
+    def test_the_area_dropdowns_list_every_subject_once_and_no_content_pages(self):
         for code, page in self.pages.items():
             subs = BeautifulSoup(page, "html.parser").select("details.sub")
             self.assertEqual(len(subs), len(self.tree.children[code]))
             for sub, box in zip(self.tree.children[code], subs):
                 subjects = self.tree.children[sub]
-                shown = [a["href"] for a in box.select(".held > li > a, .empty a")]
-                self.assertCountEqual(shown, [pages.url(c) for c in subjects])
-                entries = [s for c in subjects for s in self.tree.children.get(c, [])]
-                self.assertEqual([a["href"] for a in box.select(".held ul a")],
-                                 [self.tree.entries[s]["url"] for s in entries])
-                self.assertEqual("none-yet" in box["class"], not entries)
+                held = [c for c in subjects if self.tree.entries_under(c)]
+                empty = [c for c in subjects if not self.tree.entries_under(c)]
+                self.assertEqual([a["href"] for a in box.select(".held > li > a")],
+                                 [pages.url(c) for c in held])
+                self.assertEqual([a["href"] for a in box.select(".empty a")],
+                                 [pages.url(c) for c in empty])
+                # Within the dropdown, only the sub-area and its immediate subjects are linked.
+                self.assertEqual([a["href"] for a in box.select(".body a")],
+                                 [pages.url(sub), *map(pages.url, held), *map(pages.url, empty)])
+                self.assertEqual("none-yet" in box["class"], not held)
 
     def test_the_area_links_to_the_page_of_each_sub_area_which_leads_back(self):
         for code, page in self.pages.items():

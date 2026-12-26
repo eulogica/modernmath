@@ -484,8 +484,10 @@ names them by their stems; the build fails on a stem that is not a page.
 
 The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
 sub-areas and subjects open with their guides, where they have one, and then list what they hold:
-the sub-areas, the subjects or the pages, each of which unfolds. A page unfolds to a highlight that
-`msc/tools/highlights.py` reads off its sources: the first sentences of its opening, up to those
+the sub-areas, the subjects or the pages, each of which unfolds. On an area page, each sub-area
+unfolds to a list of links to its subjects, not to the individual pages of those subjects.
+A page unfolds to a highlight that `msc/tools/highlights.py` reads off its sources: the first
+sentences of its opening, up to those
 that say what the page contains, and its theorems with a name, or, if there are none, its
 definitions. So let the opening of a page begin with its subject, in sentences that can be read
 alone. The breadcrumb of the MyST pages links to the area and the sub-area (`link_breadcrumbs` in `myst/tools/head_tags.py`, which
