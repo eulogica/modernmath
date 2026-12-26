@@ -153,7 +153,7 @@ and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMat
 the front page of the LaTeX site.
 
 The node of rank 4 is the page itself, on both sites. Under its title, the build writes a
-folded dropdown, "MSC2020 codes and dependency graph" (on the MyST site after the label of
+folded dropdown, "Subjects, graph, tag" (on the MyST site after the label of
 the page, "Page 18A05.1": its primary code and its number among the pages with that code;
 on the LaTeX site the label is above the title): its place in the tree, that is its
 codes from `entries.tsv`, one to a line, the primary code first and then the secondary

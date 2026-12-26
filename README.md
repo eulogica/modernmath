@@ -13,7 +13,7 @@ modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/proof-tree/>, the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
 the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each page opens
-with a folded dropdown under its title, "MSC2020 codes and dependency graph", which gives
+with a folded dropdown under its title, "Subjects, graph, tag", which gives
 its label (such as Page 18A05.1: its primary MSC2020 code and its number among the pages
 with that code), its MSC2020 codes one to a line, the primary code first, then its own graph and links to
 its place in the graph of its area and in the atlas, and the introduction of each area
