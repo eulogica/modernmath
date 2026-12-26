@@ -517,7 +517,9 @@ begins the paper that introduced adjoint functors (§1, p. 294 of {cite}`Kan1958
 The construction as a quotient of a free module and the results on direct sums, bases, right
 exactness, flat modules, linear maps, and duals follow Sections 1 to 3 and 5 of Chapter XVI of the
 book of Lang {cite:p}`Lang2002` and Chapter 2 of the book of Atiyah and Macdonald
-{cite:p}`AtiyahMacdonald1969`, whose Chapter 3 contains the results on rings of fractions. The
+{cite:p}`AtiyahMacdonald1969`, whose Chapter 3 contains the results on rings of fractions.
+Tensor products of vector spaces and of modules are also treated in the book of Knapp (Chapters VI
+and X of {cite}`Knapp2016a`), which is freely available. The
 kernel of a tensor product of two surjective maps is described in Appendix A of the book of
 Matsumura {cite:p}`Matsumura1986`. The examples of torsion groups and divisible groups, and the
 Kronecker product for endomorphisms of vector spaces, are in Chapter 2 of the book of Rotman

@@ -55,7 +55,7 @@ So these numbers are equal, and $G=\operatorname{Aut}_K(L)$.
 
 \begin{theorem}[Characterisations of Galois extensions]\label{thm:galois-characterisations}
 \uses{def:galois-extension, def:separable-polynomial, def:splitting-field}
-\source{\cite[Chapter~VI, Theorems~1.2 and~1.8]{Lang2002}}
+\source{\cite[Proposition~3.2, Theorem~3.4, Corollary~3.5, and Theorem~3.10, pp.~35--38]{Milne2022}; \cite[Corollary~7.26, p.~436]{Knapp2016b} (for infinite extensions); \cite[Proposition~9.35, p.~482]{Knapp2016a}}
 \begin{enumerate}
 \item Let $L/K$ be an algebraic extension, and let $G=\operatorname{Aut}_K(L)$. Then $L/K$ is Galois if and only if $L^G=K$.
 \item Let $L/K$ be a finite extension. Then $|\operatorname{Aut}_K(L)|$ divides $[L:K]$, and the following are equivalent.
@@ -132,7 +132,7 @@ restriction is a surjective homomorphism $G\to\operatorname{Gal}(E/K)$ with kern
 
 \begin{theorem}[Composites]\label{thm:galois-translation}
 \uses{def:galois-extension}
-\source{\cite[Chapter~VI, Theorems~1.12 and~1.14]{Lang2002}}
+\source{\cite[Propositions~3.19 and~3.21, pp.~40--42]{Milne2022}}
 Let $M/K$ be an extension, and let $L$ and $F$ be intermediate fields such that $L/K$ is a finite Galois extension.
 \begin{enumerate}
 \item The extension $LF/F$ is a finite Galois extension. The restriction $\sigma\mapsto\sigma|_L$ is an isomorphism from $\operatorname{Gal}(LF/F)$ onto $\operatorname{Gal}(L/(L\cap F))$. In particular $[LF:F]=[L:L\cap F]$.
@@ -160,14 +160,14 @@ where the second equation is (1) with $L$ and $F$ exchanged. Hence the map is su
 \begin{definition}[Galois group of a polynomial]\label{def:galois-group-polynomial}
 \uses{def:galois-extension, def:separable-polynomial, thm:galois-characterisations, thm:splitting-field, def:splitting-field}
 \origin{\cite[pp.~38--40, Proposition~I]{Galois1897}}
-\source{\cite[Chapter~VI, Section~2]{Lang2002}}
+\source{\cite[Chapter~3, p.~44]{Milne2022}}
 Let $K$ be a field, let $f\in K[X]$ be a separable polynomial, and let $L$ be a splitting field of $f$ over $K$. The group $\operatorname{Gal}(L/K)$ is called the \emph{Galois group} of $f$ over $K$. By Theorem~\ref{thm:galois-characterisations}(2) $L/K$ is Galois, and by
 Theorem~\ref{thm:splitting-field}(2) the group does not depend on the choice of $L$, up to isomorphism.
 \end{definition}
 
 \begin{proposition}[Permutations of the roots]\label{prop:galois-group-roots}
 \uses{def:galois-group-polynomial, def:splitting-field, def:galois-extension, def:transitive-faithful}
-\source{\cite[Chapter~VI, Section~2]{Lang2002}}
+\source{\cite[Chapter~3, pp.~44--45, and Proposition~4.5, p.~49]{Milne2022}}
 Let $K$ be a field, let $f\in K[X]$ be a separable polynomial of degree $n\geq1$, let $L$ be a splitting field of $f$ over $K$, and let $R$ be the set of the $n$ roots of $f$ in $L$.
 \begin{enumerate}
 \item The restriction to $R$ is an injective homomorphism from $\operatorname{Gal}(L/K)$ into the group of all permutations of $R$. So $[L:K]$ divides $n!$.
@@ -186,7 +186,7 @@ Theorem~\ref{thm:finite-extensions}(1). Conversely let the action be transitive,
 
 \begin{example}[Two extensions of the rational numbers]\label{ex:galois-groups}
 \uses{thm:galois-correspondence, thm:galois-normal-subgroups, thm:galois-translation, prop:galois-group-roots, ex:normal-extensions, thm:finite-field-galois-group, ex:frobenius-not-closed, thm:galois-profinite, thm:galois-characterisations, thm:perfect-fields}
-\source{\cite[Chapter~VI, Section~2, Example~2, p.~270]{Lang2002} for the group of a cubic polynomial}
+\source{\cite[Example~4.7, p.~49]{Milne2022} for the group of a cubic polynomial}
 \begin{enumerate}
 \item The fields $\mathbb{Q}(\sqrt2)$ and $\mathbb{Q}(\sqrt3)$ are Galois extensions of $\mathbb{Q}$ of degree $2$. If they were equal, then $\sqrt3=x+y\sqrt2$ with $x,y\in\mathbb{Q}$. The square of this equation gives $2xy=0$, because $\sqrt2$ is irrational. So $3=x^2$ or $3=2y^2$, which is impossible.
   Hence their intersection is $\mathbb{Q}$. Let $L=\mathbb{Q}(\sqrt2,\sqrt3)$. By Theorem~\ref{thm:galois-translation}(2) the group $\operatorname{Gal}(L/\mathbb{Q})$ is a product of two groups of order $2$. It has three subgroups of order $2$. By Theorem~\ref{thm:galois-correspondence} there are three intermediate fields of degree $2$, namely
@@ -209,6 +209,8 @@ the Galois group of a finite normal extension. He showed that different intermed
 
 According to Lang, the theorem on the fixed field of a finite group of automorphisms is due to Artin \cite[Chapter~VI, Theorem~1.8]{Lang2002}. The proof on this page, which uses the theorem of the primitive element, follows Lang's. The characterisations and the correspondence follow the same book
 \cite[Chapter~VI, Section~1]{Lang2002} and the Stacks Project \cite[Tag~09DW]{StacksProject}.
+The characterisations and the Galois group of a polynomial are also in the book of Milne \cite[Chapters~3 and~4]{Milne2022}, and the
+characterisations in those of Knapp \cite[Chapter~IX]{Knapp2016a}, \cite[Chapter~VII]{Knapp2016b}. These books are freely available.
 
 The correspondence for infinite extensions uses a topology on the Galois group. Page~\ref{sec:profinite} treats this correspondence and its history.
 

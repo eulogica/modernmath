@@ -396,6 +396,8 @@ its existence is proved by induction with the expansion along a row, and the Lei
 derived; here the formula is the definition. The determinant of a block triangular matrix and the
 sign of a permutation are treated in the same book (Chapter XIV, Exercise 2, and Chapter I,
 Proposition 5.3 of {cite}`Lang2002`).
+Determinants over commutative rings are also treated in the book of Knapp (Chapter V, Section 2 of
+{cite}`Knapp2016a`), which is freely available.
 
 % formalisation-note
 

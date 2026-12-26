@@ -233,6 +233,8 @@ The page follows Section 1 of the book of Elman, Karpenko, and Merkurjev
 {cite:p}`Lang2002`. Both treat symmetric and alternating forms together, the former over fields of
 any characteristic. The matrices of bilinear forms are treated in Section 9A of the book of Axler
 {cite:p}`Axler2024`, over the real and the complex numbers.
+Bilinear forms on finite-dimensional vector spaces are also treated in the book of Knapp (Chapter
+VI of {cite}`Knapp2016a`), which is freely available.
 
 % formalisation-note
 

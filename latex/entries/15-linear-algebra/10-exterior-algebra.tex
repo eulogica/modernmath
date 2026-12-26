@@ -180,7 +180,7 @@ Every set has a total order by the axiom of choice. A different order changes on
 \begin{theorem}[Determinants and the highest exterior power]\label{thm:determinant-top-exterior-power}
 \uses{thm:exterior-algebra-universal-property, def:determinant-endomorphism, def:determinant}
 \origin{\cite[Chapter~XIX, Section~1, pp.~731--735]{Lang2002}; \cite[pp.~576--578]{Rotman2015}}
-\source{\cite[Chapter~XIII, Proposition~4.18]{Lang2002}}
+\source{\cite[Corollary~6.34(a), p.~293, and Chapter~VI, Problem~16, p.~298]{Knapp2016a} (for vector spaces); \cite[Chapter~XIII, Proposition~4.18]{Lang2002}}
 Let $n\geq1$, and let $M$ be a module with a basis $(e_1,\dots,e_n)$. Then $\Lambda^n(M)$ is free with the basis element $e_1\wedge\dots\wedge e_n$.
 \begin{enumerate}
 \item If $x_j=\sum_{i=1}^na_{ij}e_i$ for $j=1,\dots,n$ and $A=(a_{ij})$, then $x_1\wedge\dots\wedge x_n=\det(A)\,e_1\wedge\dots\wedge e_n$.
@@ -293,7 +293,7 @@ $0=v_2\wedge\omega=-b\,v_1\wedge v_2\wedge v_3$, so $b=c=0$ and $\omega=(av_1)\w
 
 \begin{proposition}[Exterior powers of the dual module]\label{prop:exterior-power-duality}
 \uses{def:exterior-algebra, def:determinant}
-\origin{\cite[Chapter~XIX, Proposition~1.5 and Exercise~3]{Lang2002}}
+\origin{\cite[Corollary~6.34(b), p.~293]{Knapp2016a} (for finite-dimensional vector spaces); \cite[Chapter~XIX, Proposition~1.5 and Exercise~3]{Lang2002}}
 Let $M$ be a module and $n\geq1$. There is exactly one bilinear map $\Lambda^n(M^*)\times\Lambda^n(M)\to R$ with
 \[
 \langle\varphi_1\wedge\dots\wedge\varphi_n,\,x_1\wedge\dots\wedge x_n\rangle=\det\bigl(\varphi_i(x_j)\bigr)\qquad(\varphi_i\in M^*,\ x_j\in M).
@@ -417,7 +417,8 @@ and Cauchy found them in 1812, independently of each other \cite[pp.~80--131]{Mu
 The definition as a quotient of the tensor algebra and the universal property for algebras follow Section~3.9 of the book of Jacobson
 \cite{Jacobson1989}. The universal property for alternating maps, the determinant, and the duality are treated as in Section~1 and the
 exercises of Chapter~XIX of the book of Lang \cite{Lang2002}, and the statements on linear independence, injective maps, and determinants as in the
-sections on exterior algebra in Chapter~B-5 of the book of Rotman \cite{Rotman2015}. Minors, direct sums, and extension of scalars are in
+sections on exterior algebra in Chapter~B-5 of the book of Rotman \cite{Rotman2015}.
+The exterior algebra of a vector space is also treated in the book of Knapp \cite[Chapter~VI]{Knapp2016a}, which is freely available. Minors, direct sums, and extension of scalars are in
 Section~A2.3 of the book of Eisenbud \cite{Eisenbud1995}, and an exercise in the book of Rowen \cite{Rowen1991} treats free modules of any
 rank. Graded tensor products are defined in Section~4 of Chapter~12 of the book of Husemoller \cite{Husemoller1994}. Lombardi and Quitt\'e
 \cite{LombardiQuitte2015} derive the Cauchy--Binet formula from exterior powers. The contraction with a linear form is the differential of

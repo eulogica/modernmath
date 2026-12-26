@@ -25,13 +25,13 @@ $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$. The notation for extensions is that of Pa
 
 \begin{theorem}[Finite groups of nonzero elements]\label{thm:finite-multiplicative-subgroups}
 \origin{\cite[p.~16]{Galois1897} for finite fields; \cite[\S\S~14--17]{Dickson1901} for finite fields}
-\source{\cite[Chapter~IV, Theorem~1.9 and Corollary~1.10]{Lang2002}}
+\source{\cite[Proposition~4.26 and Corollary~4.27, pp.~152--153]{Knapp2016a}}
 Let $K$ be a field. Every finite subgroup of $K^*$ is cyclic. In particular the multiplicative group of a finite field is cyclic.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:lagrange}
-\source{\cite[Chapter~IV, Theorem~1.4]{Lang2002}}
+\source{\cite[Proposition~4.28(b), p.~153]{Knapp2016a}}
 Let $\varphi(d)$ be the number of elements of order $d$ in a cyclic group of order $d$. In a cyclic group of order $n$ the elements $x$ with $x^d=1$ form a cyclic subgroup of
 order $d$, for each divisor $d$ of $n$. So there are exactly $\varphi(d)$ elements of order $d$, and $\sum_{d\mid n}\varphi(d)=n$.
 
@@ -47,7 +47,7 @@ So $\psi(n)=\varphi(n)\geq1$, and $G$ has an element of order $n$.
 \begin{theorem}[Number of elements and Frobenius homomorphism]\label{thm:finite-field-order}
 \uses{def:field-extension, def:algebraic-element}
 \origin{\cite[p.~16]{Galois1897} for $x^q=x$; \cite[\S\S~10, 12, and~13]{Dickson1901}; \cite[\S~15, Theorem~1]{Steinitz1910}}
-\source{\cite[Chapter~V, Section~5]{Lang2002}}
+\source{\cite[Proposition~4.23, p.~148, Lemma~9.18, and proof of Theorem~9.14, pp.~462--463]{Knapp2016a}; \cite[Chapter~4, p.~53]{Milne2022}; \cite[Chapter~V, Section~5]{Lang2002}}
 Let $K$ be a finite field with $q$ elements.
 \begin{enumerate}
 \item The characteristic of $K$ is a prime number $p$, and $q=p^n$, where $n=[K:\mathbb{F}_p]$.
@@ -73,7 +73,7 @@ elements of $K$. The last claim follows from Proposition~\ref{prop:algebraic-sub
 \begin{theorem}[Existence and uniqueness of finite fields]\label{thm:finite-field-existence}
 \uses{def:splitting-field}
 \origin{\cite[\S\S~18 and~27]{Dickson1901}; \cite[\S~15, Theorem~1]{Steinitz1910}}
-\source{\cite[Chapter~V, Theorem~5.1]{Lang2002}}
+\source{\cite[Theorem~9.14, p.~461]{Knapp2016a}; \cite[Proposition~4.20, p.~53]{Milne2022}}
 Let $p$ be a prime number, let $n\geq1$, and let $q=p^n$. There is a field with $q$ elements. A field has $q$ elements if and only if it is a splitting field of $X^q-X$ over
 $\mathbb{F}_p$. So any two fields with $q$ elements are isomorphic.
 \end{theorem}
@@ -94,7 +94,7 @@ The field with $q$ elements is denoted by $\mathbb{F}_q$. It is determined only 
 \begin{theorem}[Finite extensions of finite fields]\label{thm:finite-field-galois-group}
 \uses{def:field-extension, def:minimal-polynomial, def:galois-extension}
 \origin{\cite[pp.~16--17]{Galois1897} for (1) and (2) over $\mathbb{F}_p$; \cite[\S~31]{Dickson1901} for (1)}
-\source{\cite[Chapter~V, Theorems~5.4 and~5.5]{Lang2002}}
+\source{\cite[Remark~3.14, p.~39]{Milne2022} (item (1)); \cite[Proposition~4.19 with its proof, p.~53]{Milne2022} (item (2)); \cite[Proposition~9.40, p.~488]{Knapp2016a} (item (3)); \cite[Proposition~4.23, p.~54]{Milne2022} (item (3))}
 Let $K$ be a finite field with $q$ elements, let $L/K$ be a finite extension of degree $n$, and let $\varphi\colon L\to L$, $\varphi(x)=x^q$.
 \begin{enumerate}
 \item Let $b\in L$ be an element of degree $d$ over $K$. The minimal polynomial of $b$ over $K$ is
@@ -128,7 +128,7 @@ Proposition~\ref{prop:simple-extension-homomorphisms} there are at most $n$ diff
 \begin{theorem}[Subfields and homomorphisms]\label{thm:finite-field-subfields}
 \uses{def:field-extension}
 \origin{\cite[\S~28]{Dickson1901} for the subfields; \cite[\S~15, Theorems~2 to~5]{Steinitz1910} for the subfields}
-\source{\cite[Chapter~V, Section~5]{Lang2002}}
+\source{\cite[Corollary~9.19, pp.~463--464]{Knapp2016a} (item (1)); \cite[Corollary~4.21 and Proposition~4.23, pp.~53--54]{Milne2022} (item (1)); \cite[Chapter~V, Section~5]{Lang2002}}
 Let $K$ be a finite field with $q$ elements, and let $L/K$ be a finite extension of degree $n$.
 \begin{enumerate}
 \item If $E$ is an intermediate field of $L/K$, then $[E:K]$ divides $n$. For each divisor $d$ of $n$ there is exactly one intermediate field $E_d$ with $[E_d:K]=d$, namely
@@ -154,7 +154,7 @@ $K$-homomorphisms $M\to L$ are the maps $\psi\alpha$, where $\alpha$ is a $K$-au
 \begin{theorem}[Irreducible polynomials]\label{thm:irreducible-polynomials-finite-fields}
 \uses{def:number-theoretic-moebius}
 \origin{\cite[\S\S~23--27]{Dickson1901}; \cite[\S~15, Theorem~10]{Steinitz1910} for (2) over $\mathbb{F}_p$}
-\source{\cite[Chapter~V, Exercise~22]{Lang2002} for (1) to (3)}
+\source{\cite[Chapter~V, Exercise~22]{Lang2002} for (1) to (3); \cite[Corollary~4.22, p.~54, and Exercise~4-8, p.~60]{Milne2022} (items (1) and~(4), over $\mathbb{F}_p$); \cite[Chapter~IX, Section~17, Example~3, p.~538]{Knapp2016a} (for irreducible polynomials of every degree over $\mathbb{F}_p$)}
 Let $K$ be a finite field with $q$ elements, and let $n\geq1$.
 \begin{enumerate}
 \item An irreducible polynomial $f\in K[X]$ of degree $d$ divides $X^{q^n}-X$ if and only if $d$ divides $n$.
@@ -256,6 +256,8 @@ derives it from a formula for the product of these polynomials, which he attribu
 Steinitz derived the existence and the uniqueness of finite fields from the theorem on splitting fields, as on this page, and he determined the subfields \cite[\S~15, Theorems~1 to~5]{Steinitz1910}. According to Lang, the theorem on
 the common zeros of polynomials without constant term is due to Chevalley, and the argument for the number of zeros is due to Warning \cite[Chapter~IV, Exercise~7]{Lang2002}. For the other results see
 also the book of Lang \cite[Chapter~V, Section~5]{Lang2002} and the Stacks Project \cite[Tag~09HY]{StacksProject}.
+Finite fields are also treated in the books of Milne \cite[Chapter~4]{Milne2022} and Knapp \cite[Chapter~IX]{Knapp2016a}, which are freely
+available.
 
 % formalisation-note
 

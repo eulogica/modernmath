@@ -318,6 +318,8 @@ space have the same cardinality when they are infinite. He took the finite case 
 The text follows Sections 4 and 5 of Chapter III of the book of Lang {cite:p}`Lang2002`, where the infinite case of
 {prf:ref}`thm-invariance-of-dimension` is left to the reader, and Chapters 2 and 3 of the book of Axler {cite:p}`Axler2015`, which treats
 finite-dimensional spaces.
+The existence of bases in spaces of any dimension is also in the book of Knapp (Theorem 2.42 of
+{cite}`Knapp2016a`), which is freely available.
 
 % formalisation-note
 
