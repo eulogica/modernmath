@@ -43,7 +43,7 @@ Let $U$ be a strongly continuous group on $X$ with the generator $A$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:semigroup-growth-bound, prop:semigroup-orbits-continuous, thm:generator-closed-densely-defined, thm:semigroup-determined-by-generator}
+\uses{prop:semigroup-growth-bound, prop:semigroup-orbits-continuous, thm:generator-closed-densely-defined, thm:semigroup-determined-by-generator, def:strongly-continuous-semigroup}
 (1) By the group law $U(t)U(-t)=U(-t)U(t)=I$. Both families satisfy Definition~\ref{def:strongly-continuous-semigroup}. Let $B$ be the generator of $(U(t))_{t\ge0}$. If $x\in D(A)$, then $x\in D(B)$ and $Bx=Ax$. Let $x\in D(B)$. For $t>0$ we have
 \[
 \frac{U(-t)x-x}{-t}=U(-t)\,\frac{U(t)x-x}t\to Bx\qquad(t\to0),
@@ -72,7 +72,7 @@ If (b) holds with the semigroups $S_+$ for $A$ and $S_-$ for $-A$, then the grou
 \end{theorem}
 
 \begin{proof}
-\uses{prop:strongly-continuous-group-properties, thm:hille-yosida, prop:semigroup-growth-bound, prop:generator-orbits, thm:generator-closed-densely-defined, thm:mean-value-inequality, prop:semigroup-orbits-continuous}
+\uses{prop:strongly-continuous-group-properties, thm:hille-yosida, prop:semigroup-growth-bound, prop:generator-orbits, thm:generator-closed-densely-defined, thm:mean-value-inequality, prop:semigroup-orbits-continuous, thm:semigroup-determined-by-generator}
 (a)$\Rightarrow$(b) is Proposition~\ref{prop:strongly-continuous-group-properties}(1).
 
 (b)$\Leftrightarrow$(c). A number $\lambda$ belongs to $\rho(-A)$ if and only if $-\lambda\in\rho(A)$, and then $R(\lambda,-A)=-R(-\lambda,A)$. So (c) says that $A$ and $-A$ satisfy the condition (b) of Theorem~\ref{thm:hille-yosida} with the same $M\ge1$ and $\omega\ge0$. If $A$ and $-A$ are generators, their semigroups have growth bounds with $\omega\ge0$ (Proposition~\ref{prop:semigroup-growth-bound}), and we can take the greater constants for both.
@@ -177,7 +177,7 @@ Let $\mathcal{F}$ be the Fourier transform on $L^2(\mathbb{R}^n)$, which is unit
 \end{example}
 
 \begin{example}[Translation group]\label{ex:translation-group}
-\uses{def:strongly-continuous-group, thm:stone, ex:translation-semigroups, prop:multiplication-translation-generators}
+\uses{def:strongly-continuous-group, thm:stone, ex:translation-semigroups, prop:multiplication-translation-generators, cor:continuity-of-translations, prop:strongly-continuous-group-properties}
 \origin{\cite[Example~6.1]{Schmudgen2012}}
 Let $1\le p<\infty$. The operators $(U(t)f)(x)=f(x+t)$, $t\in\mathbb{R}$, form a strongly continuous group of isometries on $L^p(\mathbb{R})$. The strong continuity follows from Corollary~\ref{cor:continuity-of-translations}. By Propositions~\ref{prop:strongly-continuous-group-properties}(1) and~\ref{prop:multiplication-translation-generators}(2) its generator is the weak derivative $f\mapsto f'$ with the domain $W^{1,p}(\mathbb{R})$. For $p=2$ and complex functions the group is unitary. By Stone's theorem the operator $Af=-if'$ with the domain $W^{1,2}(\mathbb{R})$ is self-adjoint, and $e^{itA}$ is the translation by $t$.
 \end{example}

@@ -232,7 +232,7 @@ T(t)x=S(t)x+\int_0^tS(t-s)\,B\,T(s)x\,ds\qquad\text{for all }x\in X\text{ and }t
 \end{theorem}
 
 \begin{proof}
-\uses{prop:semigroup-renorming, thm:semigroup-resolvent, prop:neumann-series, cor:hille-yosida-contractions, prop:generator-orbits, prop:semigroup-orbits-continuous, prop:semigroup-growth-bound, lem:integrals-continuous-functions, thm:generator-closed-densely-defined}
+\uses{prop:semigroup-renorming, thm:semigroup-resolvent, prop:neumann-series, cor:hille-yosida-contractions, prop:generator-orbits, prop:semigroup-orbits-continuous, prop:semigroup-growth-bound, lem:integrals-continuous-functions, thm:generator-closed-densely-defined, thm:semigroup-determined-by-generator}
 Let $|\cdot|$ be the norm $|\cdot|_S$ of Proposition~\ref{prop:semigroup-renorming}. It is equivalent to the given norm, so $S$ is a strongly continuous semigroup also on $(X,|\cdot|)$, with the same generator $A$ and with the growth bound $(1,\omega)$. We write $|\cdot|$ also for the operator norm that belongs to it. For $x\in X$ we have $|Bx|\le M\|Bx\|\le M\|B\|\,|x|$. So $|B|\le\beta$ with $\beta=M\|B\|$.
 
 Let $\lambda>\omega+\beta$. By Theorem~\ref{thm:semigroup-resolvent} we have $\lambda\in\rho(A)$ and $|R(\lambda,A)|\le1/(\lambda-\omega)$. Hence $|BR(\lambda,A)|\le\beta/(\lambda-\omega)<1$, and $I-BR(\lambda,A)$ is invertible with an inverse of norm at most $(\lambda-\omega)/(\lambda-\omega-\beta)$ (Proposition~\ref{prop:neumann-series}). On $D(A)$ we have

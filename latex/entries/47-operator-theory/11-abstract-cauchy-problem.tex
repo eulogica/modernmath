@@ -69,7 +69,7 @@ Let $A$ be the generator of a strongly continuous semigroup $S$ on $X$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:generator-orbits, prop:semigroup-orbits-continuous, prop:classical-mild-solutions, thm:generator-closed-densely-defined, lem:integrals-continuous-functions, thm:mean-value-inequality}
+\uses{prop:generator-orbits, prop:semigroup-orbits-continuous, prop:classical-mild-solutions, thm:generator-closed-densely-defined, lem:integrals-continuous-functions, thm:mean-value-inequality, thm:semigroup-determined-by-generator}
 (3) The difference $w$ of two mild solutions is a continuous function with $w(t)=Av(t)$ for $t\ge0$, where $v(t)=\int_0^tw(s)\,ds\in D(A)$. So $v$ is continuously differentiable with $v'=w=Av$ and $v(0)=0$. Let $t>0$. As in the proof of Theorem~\ref{thm:semigroup-determined-by-generator}, the function $s\mapsto S(t-s)v(s)$ on $[0,t]$ has the derivative $S(t-s)v'(s)-S(t-s)Av(s)=0$. So it is constant (Theorem~\ref{thm:mean-value-inequality}(2)), and $v(t)=S(t)v(0)=0$. Hence $v=0$ and $w=v'=0$.
 
 (1) By Proposition~\ref{prop:generator-orbits}(2) the orbit of $x$ is a mild solution. By (3) it is the only one.
@@ -180,7 +180,7 @@ Let $S$ and $S_1,S_2,\dots$ be strongly continuous semigroups on $X$ that satisf
 \end{theorem}
 
 \begin{proof}
-\uses{thm:semigroup-resolvent, prop:bochner-integral-properties, prop:partially-defined-resolvent, prop:generator-orbits, prop:semigroup-orbits-continuous, lem:integrals-continuous-functions, prop:smooth-orbits}
+\uses{thm:semigroup-resolvent, prop:bochner-integral-properties, prop:partially-defined-resolvent, prop:generator-orbits, prop:semigroup-orbits-continuous, lem:integrals-continuous-functions, prop:smooth-orbits, thm:semigroup-determined-by-generator}
 We write $R=R(\lambda,A)$ and $R_n=R(\lambda,A_n)$. By Theorem~\ref{thm:semigroup-resolvent} the norms of $R$ and of all $R_n$ are at most $M/(\operatorname{Re}\lambda-\omega)$.
 
 (a)$\Rightarrow$(d). Let $T>0$ and $K=Me^{|\omega|T}$. Then $\|S(t)\|\le K$ and $\|S_n(t)\|\le K$ for $0\le t\le T$. Let $x\in X$ and $0<t\le T$. We consider the function $s\mapsto S_n(t-s)R_nS(s)Rx$ on $[0,t]$. As in the proof of Theorem~\ref{thm:semigroup-determined-by-generator}, it is differentiable, with the derivative
