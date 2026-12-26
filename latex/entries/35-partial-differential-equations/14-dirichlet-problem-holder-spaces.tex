@@ -49,13 +49,13 @@ Let $1\le k\le n-1$ and $w=\partial_k\tilde u\in H^1(B_R^+)$. For a test functio
 \int_{B_R^+}\tilde A\nabla w\cdot\nabla\varphi\,dx=-\int_{B_R^+}\tilde A\nabla\tilde u\cdot\nabla\partial_k\varphi\,dx-\int_{B_R^+}(\partial_k\tilde A)\nabla\tilde u\cdot\nabla\varphi\,dx=-\int_{B_R^+}F\cdot\nabla\varphi\,dx
 \]
 with $F=\tilde h\,e_k+(\partial_k\tilde A)\nabla\tilde u$. So $w$ is a weak solution of $-\operatorname{div}(\tilde A\nabla w)=\operatorname{div}F$ in $B_R^+$. It is bounded, it vanishes on the flat boundary by Lemma~\ref{lem:tangential-difference-quotients}(4), and $F$ is $\alpha$-Hölder on $B_R^+$. By Theorem~\ref{thm:flat-boundary-gradient-holder} the derivatives $\partial_j\partial_k\tilde u$ with $1\le j\le n$ and $1\le k\le n-1$ are bounded and $\alpha$-Hölder on $B_{R/2}^+$. By the last claim of Theorem~\ref{thm:interior-h2-regularity}
-\[
--\sum_{i,j}\tilde a_{ij}\,\partial_i\partial_j\tilde u-\sum_{i,j}(\partial_i\tilde a_{ij})\,\partial_j\tilde u=\tilde h\qquad\text{almost everywhere on }B_R^+.\tag{1}
-\]
+\begin{equation}\label{eq:flattened-divergence-equation}
+-\sum_{i,j}\tilde a_{ij}\,\partial_i\partial_j\tilde u-\sum_{i,j}(\partial_i\tilde a_{ij})\,\partial_j\tilde u=\tilde h\qquad\text{almost everywhere on }B_R^+.
+\end{equation}
 Since $\tilde a_{nn}$ is bounded below by a positive constant, $\partial_n\partial_n\tilde u$ is equal almost everywhere on $B_{R/2}^+$ to a bounded $\alpha$-Hölder function too. So $\tilde u$ and its weak derivatives of orders at most $2$ are equal almost everywhere to continuous functions, and $\tilde u$ is twice continuously differentiable on $B_{R/2}^+$ (Proposition~\ref{prop:higher-weak-derivative-properties}(7)). By the chain rule for $u=\tilde u\circ\Phi^{-1}$ the second derivatives of $u$ exist and are bounded and $\alpha$-Hölder on
 $\Omega\cap\Phi(B_{R/2})$.
 
-\emph{Conclusion.} The same argument with Theorem~\ref{thm:interior-gradient-holder} for balls and all $k\le n$, without a change of variables, shows that the second derivatives of $u$ exist and are bounded and $\alpha$-Hölder on every ball whose closure is contained in $\Omega$. As in the proof of Theorem~\ref{thm:global-gradient-holder} we cover $\overline\Omega$ by finitely many of these sets and obtain $u\in C^{2,\alpha}(\overline\Omega)$. The equation holds almost everywhere by the analogue of~(1), and hence everywhere, because both sides are
+\emph{Conclusion.} The same argument with Theorem~\ref{thm:interior-gradient-holder} for balls and all $k\le n$, without a change of variables, shows that the second derivatives of $u$ exist and are bounded and $\alpha$-Hölder on every ball whose closure is contained in $\Omega$. As in the proof of Theorem~\ref{thm:global-gradient-holder} we cover $\overline\Omega$ by finitely many of these sets and obtain $u\in C^{2,\alpha}(\overline\Omega)$. The equation holds almost everywhere by the analogue of~\eqref{eq:flattened-divergence-equation}, and hence everywhere, because both sides are
 continuous.
 \end{proof}
 

@@ -1,0 +1,129 @@
+# Formalisations of statements of the area Special functions (33-XX)
+# (see formal/README.md).
+
+prop:gamma-integral-converges:
+  - decl: [Complex.GammaIntegral_convergent, Real.GammaIntegral_convergent,
+      Real.Gamma_pos_of_pos, Real.Gamma_eq_integral]
+    match: same
+    note: >-
+      The first two declarations are the integrability of exp(−x) x^(s − 1) over (0, ∞),
+      for complex s with positive real part and for real s > 0. The other two are the last
+      sentence of the proposition: the gamma function is positive for s > 0, and there it is the
+      integral.
+    checked: 2026-12-25
+
+def:gamma-integral:
+  - decl: [Complex.Gamma, Complex.Gamma_eq_integral, Real.Gamma, Real.Gamma_eq_integral]
+    match: definition
+    note: >-
+      Complex.Gamma s is defined for every complex s by Γ(s) = Γ(s + 1)/s from Euler's
+      integral, and it is the integral if the real part of s is positive. Real.Gamma s is
+      the real part of Complex.Gamma s. At the non-positive integers, where the page does
+      not define Γ, both have the value 0.
+    checked: 2026-12-25
+  - decl: [Complex.Gamma_neg_nat_eq_zero, Real.Gamma_neg_nat_eq_zero]
+    match: related
+    note: The value 0 of Mathlib at the non-positive integers.
+    checked: 2026-12-25
+
+thm:gamma-functional-equation:
+  - decl: [Complex.Gamma_add_one, Real.Gamma_add_one, Complex.Gamma_one,
+      Complex.Gamma_ofReal, Real.Gamma_pos_of_pos]
+    match: general
+    note: >-
+      The first two declarations are Γ(s + 1) = s Γ(s) for every s ≠ 0. At the negative
+      integers both sides are 0 in Mathlib. The other three are the other claims:
+      Γ(1) = 1, the values at the real numbers are real, and Γ(s) > 0 for s > 0.
+    checked: 2026-12-25
+
+prop:gamma-factorial:
+  - decl: [Complex.Gamma_nat_eq_factorial, Real.Gamma_nat_eq_factorial]
+    match: same
+    checked: 2026-12-25
+
+thm:gamma-poles:
+  - decl: Complex.differentiableAt_Gamma
+    match: partial
+    note: >-
+      The first claim: Γ is complex differentiable at every s that is not a non-positive
+      integer.
+    checked: 2026-12-25
+  - decl: Complex.tendsto_self_mul_Gamma_nhds_zero
+    match: partial
+    note: 'The limit for n = 0: s Γ(s) tends to 1 as s tends to 0 with s ≠ 0.'
+    checked: 2026-12-25
+  - decl: Complex.not_continuousAt_Gamma_neg_nat
+    match: related
+    note: >-
+      The gamma function of Mathlib, which has the value 0 at −n, is not continuous
+      there. This follows from the limit.
+    checked: 2026-12-25
+
+thm:gamma-limit:
+  - decl: [Complex.GammaSeq_tendsto_Gamma, Real.GammaSeq_tendsto_Gamma]
+    match: general
+    note: >-
+      The limit is stated for every s. At the non-positive integers it holds because both
+      sides are 0 in Mathlib.
+    checked: 2026-12-25
+
+prop:sine-product:
+  - decl: [Complex.tendsto_euler_sin_prod, Real.tendsto_euler_sin_prod]
+    match: same
+    note: The factors are indexed by j = k − 1.
+    checked: 2026-12-25
+
+thm:gamma-reflection:
+  - decl: [Complex.Gamma_mul_Gamma_one_sub, Real.Gamma_mul_Gamma_one_sub,
+      Real.Gamma_one_half_eq, Complex.Gamma_ne_zero]
+    match: general
+    note: >-
+      The formula is stated for every z. At the integers both sides are 0 in Mathlib,
+      where division by 0 gives 0. The last two declarations are the value at 1/2 and the
+      claim that Γ has no zeros.
+    checked: 2026-12-25
+
+thm:bohr-mollerup:
+  - decl: [Real.convexOn_log_Gamma, Real.eq_Gamma_of_log_convex]
+    match: same
+    note: The two parts.
+    checked: 2026-12-25
+
+thm:legendre-duplication:
+  - decl: [Complex.Gamma_mul_Gamma_add_half, Real.Gamma_mul_Gamma_add_half]
+    match: general
+    note: >-
+      The formula is stated for every s. If 2s is a non-positive integer, both sides are 0
+      in Mathlib.
+    checked: 2026-12-25
+
+prop:beta-integral-converges:
+  - decl: Complex.betaIntegral_convergent
+    match: same
+    checked: 2026-12-25
+
+def:beta-integral:
+  - decl: Complex.betaIntegral
+    match: definition
+    note: >-
+      The integral over the interval from 0 to 1 for all complex u and v, with the value 0
+      if the function is not integrable.
+    checked: 2026-12-25
+  - decl: Complex.betaIntegral_symm
+    match: related
+    note: The symmetry B(u, v) = B(v, u), which the page states after the definition.
+    checked: 2026-12-25
+
+thm:beta-gamma:
+  - decl: [Complex.Gamma_mul_Gamma_eq_betaIntegral, Complex.betaIntegral_eq_Gamma_mul_div,
+      Complex.Gamma_ne_zero_of_re_pos]
+    match: same
+    note: >-
+      The formula as a product and as a quotient, and the claim that the gamma function is
+      not 0 at a number with positive real part.
+    checked: 2026-12-25
+
+prop:beta-positive-integer:
+  - decl: Complex.betaIntegral_eval_nat_add_one_right
+    match: same
+    checked: 2026-12-25

@@ -115,14 +115,14 @@ On $D_r$ we have $|A-A_0|\le Kr^\alpha$ and $|F-F_0|\le Nr^\alpha$, and $\|w\|_{
 \int_{D_r}|\nabla w|^2\,dx\le C\,\Bigl(r^{2\alpha}\,\varphi(r)+N^2\,r^{n+2\alpha}+r^2\int_{D_r}g^2\,dx\Bigr).
 \]
 By Hölder's inequality $\int_{D_r}f^2\,dx\le CN^2r^{n-2n/q}$, and $2-\frac{2n}q\ge2\alpha$ by the choice of $q$. As $r\le1$, we get $r^2\int_{D_r}g^2\,dx\le C\bigl(N^2r^{n+2\alpha}+r^2\varphi(r)\bigr)$, and hence
-\[
-\int_{D_r}|\nabla w|^2\,dx\le C\,\bigl(r^{2\alpha}\,\varphi(r)+N^2\,r^{n+2\alpha}\bigr).\tag{1}
-\]
+\begin{equation}\label{eq:frozen-coefficient-error}
+\int_{D_r}|\nabla w|^2\,dx\le C\,\bigl(r^{2\alpha}\,\varphi(r)+N^2\,r^{n+2\alpha}\bigr).
+\end{equation}
 By Lemma~\ref{lem:constant-coefficient-decay} for $v$ on $D_r$
 \[
 \varphi(\varrho)\le2\int_{D_\varrho}|\nabla v|^2\,dx+2\int_{D_r}|\nabla w|^2\,dx\le C\,\Bigl(\frac\varrho r\Bigr)^n\int_{D_r}|\nabla v|^2\,dx+2\int_{D_r}|\nabla w|^2\,dx,
 \]
-and $\int_{D_r}|\nabla v|^2\,dx\le2\varphi(r)+2\int_{D_r}|\nabla w|^2\,dx$. With (1) this proves the first inequality. The second one is proved in the same way with the second inequality of Lemma~\ref{lem:constant-coefficient-decay}, because for a fixed $\xi\in V$ we have $|\nabla u-\xi|^2\le2|\nabla v-\xi|^2+2|\nabla w|^2$ and $|\nabla v-\xi|^2\le2|\nabla u-\xi|^2+2|\nabla w|^2$.
+and $\int_{D_r}|\nabla v|^2\,dx\le2\varphi(r)+2\int_{D_r}|\nabla w|^2\,dx$. With \eqref{eq:frozen-coefficient-error} this proves the first inequality. The second one is proved in the same way with the second inequality of Lemma~\ref{lem:constant-coefficient-decay}, because for a fixed $\xi\in V$ we have $|\nabla u-\xi|^2\le2|\nabla v-\xi|^2+2|\nabla w|^2$ and $|\nabla v-\xi|^2\le2|\nabla u-\xi|^2+2|\nabla w|^2$.
 \end{proof}
 
 \begin{proposition}[Decay for Hölder continuous coefficients]\label{prop:gradient-decay}
@@ -176,9 +176,9 @@ Let $z=0$. We may replace $F$ by $F-F(0)$, since $\operatorname{div}F$ does not 
 \int A\nabla u\cdot\bigl(\zeta^2\nabla u+2\zeta u\nabla\zeta\bigr)dx=\int\Bigl((f-b\cdot\nabla u-cu)\,\zeta^2u-F\cdot\bigl(\zeta^2\nabla u+2\zeta u\nabla\zeta\bigr)\Bigr)dx.
 \]
 The left-hand side is at least $\lambda\int\zeta^2|\nabla u|^2\,dx-2\Lambda\int\zeta|\nabla u|\,|u|\,|\nabla\zeta|\,dx$. With $2\sigma\tau\le\varepsilon\sigma^2+\frac1\varepsilon\tau^2$ for suitable $\varepsilon$ we absorb the terms with $\zeta|\nabla u|$ into the left-hand side and get
-\[
-\int_{B_s}|\nabla u|^2\,dx\le C\int_{B_S}\bigl(u^2+f^2+|F|^2\bigr)dx\le C\,M^2.\tag{2}
-\]
+\begin{equation}\label{eq:gradient-energy-bound}
+\int_{B_s}|\nabla u|^2\,dx\le C\int_{B_S}\bigl(u^2+f^2+|F|^2\bigr)dx\le C\,M^2.
+\end{equation}
 
 \emph{Decay.} Let $R_1=\min(1,s-r)$ and $x\in B_r$. On the ball $D=B_{R_1}(x)\subseteq B_s$ the hypotheses of Proposition~\ref{prop:gradient-decay} hold for a number $P=CM$, because $\psi(R_1)\le\varphi(R_1)\le CM^2$, and $C$ may depend on $R_1$. So
 \[
@@ -186,7 +186,7 @@ The left-hand side is at least $\lambda\int\zeta^2|\nabla u|^2\,dx-2\Lambda\int\
 \]
 By the Cauchy--Schwarz inequality the integral of $|\nabla u-(\nabla u)_{x,\varrho}|$ over $B_\varrho(x)$ is at most $CM\varrho^{n+\alpha}$.
 
-\emph{Conclusion.} We apply Lemma~\ref{lem:campanato-means} to the components of $\nabla u$ on $E=B_s$ and to the points of $B_r$, with $\kappa=\omega_n$. By Theorem~\ref{thm:bochner-lebesgue-points} the limits of the means are equal to $\nabla u$ almost everywhere. So $\nabla u$ is equal almost everywhere on $B_r$ to a function $U$ with $|U(x)-U(y)|\le CM|x-y|^\alpha$ if $2|x-y|\le R_1$. By part~(1) of the lemma for the radius $R_1$ and by (2) we have $|U|\le CM$, and this gives the Hölder estimate also for $2|x-y|>R_1$. In
+\emph{Conclusion.} We apply Lemma~\ref{lem:campanato-means} to the components of $\nabla u$ on $E=B_s$ and to the points of $B_r$, with $\kappa=\omega_n$. By Theorem~\ref{thm:bochner-lebesgue-points} the limits of the means are equal to $\nabla u$ almost everywhere. So $\nabla u$ is equal almost everywhere on $B_r$ to a function $U$ with $|U(x)-U(y)|\le CM|x-y|^\alpha$ if $2|x-y|\le R_1$. By part~(1) of the lemma for the radius $R_1$ and by \eqref{eq:gradient-energy-bound} we have $|U|\le CM$, and this gives the Hölder estimate also for $2|x-y|>R_1$. In
 particular $\nabla u$ has a continuous representative $U$ on $B_R$. The function $u$ is equal almost everywhere to a continuous function too, by Theorem~\ref{thm:holder-right-hand-side}. So $u$ is equal almost everywhere to a continuously differentiable function with the gradient $U$ (Proposition~\ref{prop:higher-weak-derivative-properties}(7)).
 \end{proof}
 
@@ -202,18 +202,18 @@ with a constant $C$ that depends only on $n$, $\alpha$, $q$, $\lambda$, $\Lambda
 
 \begin{proof}
 \uses{prop:gradient-decay, thm:interior-gradient-holder, lem:campanato-means, lem:flat-boundary-zero, lem:tangential-difference-quotients}
-By Theorem~\ref{thm:interior-gradient-holder} $u$ is continuously differentiable on $B_R^+$. We may assume that $F(0)=0$ for the continuous extension of $F$. Let $M$ be the sum in brackets on the right-hand side, and let $s=\frac12(r+R)$. With a function $\zeta\in C_c^\infty(B_R)$ that is equal to $1$ on $B_s$ we have $\zeta^2u\in H^1_0(B_R^+)$, and as in the proof of (2) we get
+By Theorem~\ref{thm:interior-gradient-holder} $u$ is continuously differentiable on $B_R^+$. We may assume that $F(0)=0$ for the continuous extension of $F$. Let $M$ be the sum in brackets on the right-hand side, and let $s=\frac12(r+R)$. With a function $\zeta\in C_c^\infty(B_R)$ that is equal to $1$ on $B_s$ we have $\zeta^2u\in H^1_0(B_R^+)$, and as in the proof of \eqref{eq:gradient-energy-bound} we get
 \[
 \int_{B_s^+}|\nabla u|^2\,dx\le C\,M^2.
 \]
 Let $R_1=\min\bigl(\frac12,\frac12(s-r)\bigr)$. For $x\in B_r^+$ let $d=x_n$, let $z=(x',0)\in B_r$, and let $E_\varrho=B_\varrho(x)\cap B_s^+$. We claim that
-\[
-\min_{\xi\in\mathbb{R}^n}\int_{E_\varrho}|\nabla u-\xi|^2\,dy\le C\,M^2\,\varrho^{n+2\alpha}\qquad\text{for }0<\varrho\le R_1.\tag{3}
-\]
-The set $D=B_{2R_1}^+(z)$ is contained in $B_s^+$, and $u$ vanishes on the flat boundary of $D$ by the argument for Lemma~\ref{lem:tangential-difference-quotients}(1), which does not use that the half-balls have the same centre. So Proposition~\ref{prop:gradient-decay} in the boundary case holds for $D$ with a number $P=CM$. Let $d\le\varrho\le R_1$. Then $E_\varrho\subseteq B_{2\varrho}^+(z)$, so the proposition gives (3) and moreover $\int_{E_\varrho}|\nabla u|^2\,dy\le CM^2\varrho^n$. If $d\le R_1$, we have these inequalities for $\varrho=d$, where $E_d=B_d(x)$. So the proposition in the interior case applies to the ball $B_d(x)$ with a number $P=CM$, and since its constant does not depend on
-the radius of the ball, (3) holds for $\varrho<d$ too. If $d>R_1$, we apply the proposition to the ball $B_{R_1}(x)$, as in the proof of Theorem~\ref{thm:interior-gradient-holder}.
+\begin{equation}\label{eq:gradient-decay-half-ball}
+\min_{\xi\in\mathbb{R}^n}\int_{E_\varrho}|\nabla u-\xi|^2\,dy\le C\,M^2\,\varrho^{n+2\alpha}\qquad\text{for }0<\varrho\le R_1.
+\end{equation}
+The set $D=B_{2R_1}^+(z)$ is contained in $B_s^+$, and $u$ vanishes on the flat boundary of $D$ by the argument for Lemma~\ref{lem:tangential-difference-quotients}(1), which does not use that the half-balls have the same centre. So Proposition~\ref{prop:gradient-decay} in the boundary case holds for $D$ with a number $P=CM$. Let $d\le\varrho\le R_1$. Then $E_\varrho\subseteq B_{2\varrho}^+(z)$, so the proposition gives \eqref{eq:gradient-decay-half-ball} and moreover $\int_{E_\varrho}|\nabla u|^2\,dy\le CM^2\varrho^n$. If $d\le R_1$, we have these inequalities for $\varrho=d$, where $E_d=B_d(x)$. So the proposition in the interior case applies to the ball $B_d(x)$ with a number $P=CM$, and since its constant does not depend on
+the radius of the ball, \eqref{eq:gradient-decay-half-ball} holds for $\varrho<d$ too. If $d>R_1$, we apply the proposition to the ball $B_{R_1}(x)$, as in the proof of Theorem~\ref{thm:interior-gradient-holder}.
 
-For $x\in B_r^+$ and $\varrho\le R_1$ the set $E_\varrho$ contains the points $y\in B_\varrho(x)$ with $y_n>x_n$, so $|E_\varrho|\ge\frac12\omega_n\varrho^n$. By (3) and the Cauchy--Schwarz inequality we can apply Lemma~\ref{lem:campanato-means} to the components of $\nabla u$ on the set $B_s^+$ and to the points of $B_r^+$. As in the proof of Theorem~\ref{thm:interior-gradient-holder} this gives the estimate. In particular $u$ and $\nabla u$ are uniformly continuous on $B_r^+$ for every $r<R$, and the last claim follows from
+For $x\in B_r^+$ and $\varrho\le R_1$ the set $E_\varrho$ contains the points $y\in B_\varrho(x)$ with $y_n>x_n$, so $|E_\varrho|\ge\frac12\omega_n\varrho^n$. By \eqref{eq:gradient-decay-half-ball} and the Cauchy--Schwarz inequality we can apply Lemma~\ref{lem:campanato-means} to the components of $\nabla u$ on the set $B_s^+$ and to the points of $B_r^+$. As in the proof of Theorem~\ref{thm:interior-gradient-holder} this gives the estimate. In particular $u$ and $\nabla u$ are uniformly continuous on $B_r^+$ for every $r<R$, and the last claim follows from
 Lemma~\ref{lem:flat-boundary-zero}(2).
 \end{proof}
 

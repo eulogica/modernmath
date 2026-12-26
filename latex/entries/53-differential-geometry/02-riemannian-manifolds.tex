@@ -6,7 +6,7 @@ For example, let the torus $\mathbb{R}^2/\mathbb{Z}^2$ have the metric for which
 
 This page contains:
 \begin{itemize}
-\item Definition~\ref{def:smooth-manifold-tangent-spaces}: smooth manifolds, smooth maps, and tangent spaces;
+\item Definition~\ref{def:continuously-differentiable-manifolds}: continuously differentiable maps, curves, and vector fields;
 \item Definition~\ref{def:riemannian-manifold}: Riemannian metrics, lengths, and distances;
 \item Theorem~\ref{thm:riemannian-manifold-distance}: the distance gives the topology of the manifold;
 \item Definition~\ref{def:local-isometry}: local isometries;
@@ -25,28 +25,28 @@ This page contains:
 \item Example~\ref{ex:riemannian-manifolds}: the flat torus and the punctured plane.
 \end{itemize}
 
-Throughout, $n\ge1$, and \emph{smooth} means infinitely differentiable. The notions of topological manifolds and of coverings are those of Pages~\ref{sec:orientations-and-fundamental-classes} and~\ref{sec:covering-maps}, and the notions for open subsets of $\mathbb{R}^n$ are those of Page~\ref{sec:riemannian-metrics-open-sets}. Geodesics are not needed here.
+Throughout, $n\ge1$, manifolds are not empty, and \emph{smooth} means infinitely differentiable. Smooth manifolds and smooth maps are those of Pages~\ref{sec:smooth-manifolds} and~\ref{sec:smooth-maps-diffeomorphisms}, and tangent spaces and vector fields are those of Pages~\ref{sec:tangent-bundle-smooth-manifold} and~\ref{sec:vector-fields-integral-curves}. We write $Df(p)$ for the derivative $df_p$ and $X(p)$ for the value $X_p$ of a vector field. The coordinate vector $v_\varphi$ of a tangent vector $v$ in a chart $\varphi$ is also called its component. A chart $\varphi\colon W\to U$ has the domain $W\subseteq M$ and the image $U=\varphi(W)\subseteq\mathbb{R}^n$. In such a chart we also regard a map $h$ on $W$ as the map $h\circ\varphi^{-1}$ on $U$. In particular the component $X_\varphi$ of a vector field $X$ is also a vector field on $U$. The notions of topological manifolds and of coverings are those of Pages~\ref{sec:orientations-and-fundamental-classes} and~\ref{sec:covering-maps}, and the notions for open subsets of $\mathbb{R}^n$ are those of Page~\ref{sec:riemannian-metrics-open-sets}. Geodesics are not needed here.
 
 \subsection{Smooth manifolds and Riemannian metrics}
 
-\begin{definition}[Smooth manifolds and tangent spaces]\label{def:smooth-manifold-tangent-spaces}
-\uses{def:topological-manifold}
-\source{\cite[Definition~1.1.1]{Martelli2022}; \cite[Chapter~II, Sections~1 and~2]{Lang1999}}
-Let $M$ be an $n$-manifold (Definition~\ref{def:topological-manifold}). A \emph{chart} of $M$ is a homeomorphism $\varphi\colon W\to U$ from an open subset $W$ of $M$ onto an open subset $U$ of $\mathbb{R}^n$. The \emph{transition map} between two charts $\varphi\colon W\to U$ and $\varphi'\colon W'\to U'$ is the homeomorphism $\varphi'\circ\varphi^{-1}$ from $\varphi(W\cap W')$ onto $\varphi'(W\cap W')$. A \emph{smooth atlas} is a set of charts whose domains cover $M$ and whose transition maps are all smooth. Every smooth atlas is contained in exactly one maximal smooth atlas. A \emph{smooth manifold} of dimension $n$ is an $n$-manifold with a maximal smooth atlas, and from now on a chart of $M$ is a chart in this atlas.
-
-A continuous map $f\colon M\to N$ of smooth manifolds is \emph{smooth} if $\psi\circ f\circ\varphi^{-1}$ is smooth for all charts $\varphi$ of $M$ and $\psi$ of $N$, on the open set on which it is defined. A \emph{diffeomorphism} is a smooth bijection with a smooth inverse. Maps and curves that are continuously differentiable are defined in the same way.
-
-Let $p\in M$. A \emph{tangent vector} $v$ at $p$ assigns to each chart $\varphi$ at $p$ a vector $v_\varphi\in\mathbb{R}^n$, its \emph{component} in the chart, such that $v_{\varphi'}=D(\varphi'\circ\varphi^{-1})(\varphi(p))\,v_\varphi$ for any two charts $\varphi$ and $\varphi'$ at $p$. The tangent vectors at $p$ form a vector space $T_pM$ of dimension $n$, the \emph{tangent space}, and $v\mapsto v_\varphi$ is an isomorphism from $T_pM$ onto $\mathbb{R}^n$. The \emph{derivative} of a smooth map $f\colon M\to N$ at $p$ is the linear map $Df(p)\colon T_pM\to T_{f(p)}N$ with
+\begin{definition}[Continuously differentiable maps, curves, and vector fields]\label{def:continuously-differentiable-manifolds}
+\uses{def:smooth-manifold, def:smooth-map-manifolds, def:tangent-space-manifold, prop:tangent-space-coordinates, def:derivative-smooth-map, def:vector-field-manifold}
+\source{\cite[Chapter~II, Sections~1 and~2]{Lang1999} (maps and derivatives); \cite[Chapter~IV, Section~2]{Lang1999} (curves on open intervals and vector fields)}
+Let $M$ and $N$ be smooth manifolds, and let $k\ge1$ be an integer. A continuous map $f\colon M\to N$ is \emph{$k$ times continuously differentiable} if for all charts $\varphi$ of $M$ and $\psi$ of $N$ the coordinate expression $\psi\circ f\circ\varphi^{-1}$ (Definition~\ref{def:smooth-map-manifolds}) is $k$ times continuously differentiable. Its \emph{derivative} at $p\in M$ is the linear map $Df(p)\colon T_pM\to T_{f(p)}N$ with
 \[
-(Df(p)v)_\psi=D(\psi\circ f\circ\varphi^{-1})(\varphi(p))\,v_\varphi .
+(Df(p)v)_\psi=D(\psi\circ f\circ\varphi^{-1})(\varphi(p))\,v_\varphi
 \]
-A \emph{vector field} on $M$ assigns to each $p\in M$ a vector $X(p)\in T_pM$ such that the components of $X$ in each chart are a smooth function. A continuously differentiable curve $\gamma$ has a velocity $\gamma'(t)\in T_{\gamma(t)}M$, whose component in a chart $\varphi$ is $(\varphi\circ\gamma)'(t)$.
+for all charts $\varphi$ of $M$ at $p$ and $\psi$ of $N$ at $f(p)$. The transition maps are smooth. So by the chain rule there is exactly one such map $Df(p)$, and to test whether $f$ is $k$ times continuously differentiable it is enough to consider charts of $M$ and of $N$ whose domains cover these manifolds. If $f$ is smooth, $Df(p)$ is the derivative of Definition~\ref{def:derivative-smooth-map}.
+
+Let $J\subseteq\mathbb{R}$ be an interval with more than one point. A continuous map $\gamma\colon J\to M$ is a \emph{continuously differentiable curve} if for every chart $\varphi$ of $M$ the map $\varphi\circ\gamma$ is continuously differentiable on the set on which it is defined, with one-sided derivatives at the ends of $J$. The \emph{velocity} $\gamma'(t)\in T_{\gamma(t)}M$ is the tangent vector whose component in each chart $\varphi$ at $\gamma(t)$ is $(\varphi\circ\gamma)'(t)$. By the chain rule these components define a tangent vector. A continuous map $\gamma\colon[a,b]\to M$ is a \emph{piecewise continuously differentiable curve} if $[a,b]$ is the union of finitely many intervals $[t_{i-1},t_i]$ with $t_{i-1}<t_i$ on which $\gamma$ is a continuously differentiable curve.
+
+A family $X$ of tangent vectors $X(p)\in T_pM$ with $p\in M$ is a \emph{$k$ times continuously differentiable vector field} if its component in every chart of $M$ is $k$ times continuously differentiable.
 \end{definition}
 
-An open subset of a smooth manifold is a smooth manifold. By the chain rule the derivative does not depend on the choice of the charts, and $D(h\circ f)(p)=Dh(f(p))\,Df(p)$.
+A nonempty open subset of a smooth manifold is a smooth manifold (Proposition~\ref{prop:smooth-manifold-constructions}(1)). The chain rule $D(h\circ f)(p)=Dh(f(p))\,Df(p)$ holds for continuously differentiable maps, as it does for smooth maps (Theorem~\ref{thm:chain-rule-manifolds}(1)), and $(f\circ\gamma)'(t)=Df(\gamma(t))\gamma'(t)$ for a continuously differentiable curve $\gamma$.
 
 \begin{definition}[Riemannian manifolds]\label{def:riemannian-manifold}
-\uses{def:smooth-manifold-tangent-spaces, def:riemannian-metric-open-set, def:riemannian-distance}
+\uses{def:smooth-manifold, def:tangent-space-manifold, def:continuously-differentiable-manifolds, def:riemannian-metric-open-set, def:riemannian-distance}
 \source{\cite[Section~1.1]{Petersen2016}; \cite[Definition~1.2.1]{Martelli2022}}
 Let $M$ be a smooth manifold of dimension $n$. A \emph{Riemannian metric} on $M$ is a family $g=(g_p)_{p\in M}$ of inner products on the tangent spaces $T_pM$ such that for every chart $\varphi\colon W\to U$ the inner products
 \[
@@ -66,7 +66,8 @@ Let $M$ be a connected Riemannian manifold. Any two points of $M$ can be joined 
 \end{theorem}
 
 \begin{proof}
-Fix $p\in M$. The set of the points that can be joined with $p$ by a piecewise continuously differentiable curve is open, and so is its complement, since every point has a neighbourhood that a chart maps onto a ball. So the set is $M$, and $d(p,q)$ is a real number for all $q$. The symmetry and the triangle inequality hold since curves can be reversed and joined.
+\uses{prop:maximal-smooth-atlas}
+Fix $p\in M$. The set of the points that can be joined with $p$ by a piecewise continuously differentiable curve is open, and so is its complement, since every point has a neighbourhood that a chart maps onto a ball (Proposition~\ref{prop:maximal-smooth-atlas}(4)). So the set is $M$, and $d(p,q)$ is a real number for all $q$. The symmetry and the triangle inequality hold since curves can be reversed and joined.
 
 Let $\varphi\colon W\to U$ be a chart at $p$ with $\varphi(p)=0$, and let $r>0$ be such that the ball $\{x:|x|\le r\}$ is contained in $U$. For $0<s\le r$ let $B_s=\varphi^{-1}(\{x:|x|<s\})$. These sets form a base of the neighbourhoods of $p$. By compactness there are constants $0<c\le C$ with $c|u|\le\sqrt{g^\varphi_x(u,u)}\le C|u|$ for $|x|\le r$ and $u\in\mathbb{R}^n$. If $q\in B_s$, the curve $t\mapsto\varphi^{-1}(t\varphi(q))$ on $[0,1]$ shows that
 \[
@@ -80,7 +81,7 @@ If $q\ne p$, then $q\notin B_s$ for some $s$, because $M$ is a Hausdorff space. 
 \subsection{Local isometries}
 
 \begin{definition}[Local isometries]\label{def:local-isometry}
-\uses{def:riemannian-manifold}
+\uses{def:riemannian-manifold, def:smooth-map-manifolds, def:derivative-smooth-map}
 \source{\cite[Section~1.1]{Petersen2016}; \cite[Definition~1.2.17 and Section~1.2.12]{Martelli2022}}
 Let $(M,g)$ and $(N,h)$ be Riemannian manifolds of the same dimension. A \emph{local isometry} from $M$ to $N$ is a smooth map $f\colon M\to N$ with
 \[
@@ -90,7 +91,7 @@ A \emph{Riemannian isometry} is a bijective local isometry. The Riemannian isome
 \end{definition}
 
 \begin{proposition}[Properties of local isometries]\label{prop:local-isometry-properties}
-\uses{def:local-isometry, def:riemannian-manifold}
+\uses{def:local-isometry, def:riemannian-manifold, def:diffeomorphism-manifolds, def:continuously-differentiable-manifolds}
 Let $f\colon M\to N$ be a local isometry.
 \begin{enumerate}
 \item Every point of $M$ has an open neighbourhood $W$ such that $f(W)$ is open in $N$ and $f$ is a diffeomorphism from $W$ onto $f(W)$. In particular $f$ is a local homeomorphism.
@@ -101,10 +102,10 @@ Let $f\colon M\to N$ be a local isometry.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:inverse-function}
-(1) The linear map $Df(p)$ preserves the norms, so it is injective, and it is bijective because $T_pM$ and $T_{f(p)}N$ have the same dimension. The assertion follows from the inverse function theorem (Theorem~\ref{thm:inverse-function}), applied in charts. The inverse is smooth, since its derivative is the inverse of the matrix of $Df$, by induction on the order of the derivatives.
+\uses{prop:tangent-space-coordinates, thm:inverse-function-manifolds, thm:chain-rule-manifolds}
+(1) The linear map $Df(p)$ preserves the norms, so it is injective, and it is bijective because $T_pM$ and $T_{f(p)}N$ have the same dimension (Proposition~\ref{prop:tangent-space-coordinates}(1)). The assertion follows from the inverse function theorem (Theorem~\ref{thm:inverse-function-manifolds}(1)).
 
-(2) By (1) the inverse of a bijective local isometry is smooth, and it preserves the inner products. The assertion on $h\circ f$ follows from the chain rule.
+(2) By (1) the inverse of a bijective local isometry is smooth, and it preserves the inner products. The assertion on $h\circ f$ follows from the chain rule (Theorem~\ref{thm:chain-rule-manifolds}(1)).
 
 (3) The velocity of $f\circ\gamma$ at $t$ is $Df(\gamma(t))\gamma'(t)$, and its norm is $|\gamma'(t)|$.
 
@@ -133,7 +134,7 @@ If $S$ is the maximum of $|z-y|$, then $|z(t)-y(t)|\le SC^kt^k/k!$ for all $k\ge
 \subsection{Connection and curvature}
 
 \begin{definition}[Connection and curvature of a Riemannian manifold]\label{def:riemannian-manifold-curvature}
-\uses{def:riemannian-manifold, def:levi-civita-connection, thm:levi-civita-connection, def:riemann-curvature-tensor, prop:curvature-tensor-symmetries, def:sectional-curvature, thm:constant-sectional-curvature, def:ricci-curvature, thm:riemannian-isometry-curvature}
+\uses{def:riemannian-manifold, def:vector-field-manifold, def:levi-civita-connection, thm:levi-civita-connection, def:riemann-curvature-tensor, prop:curvature-tensor-symmetries, def:sectional-curvature, thm:constant-sectional-curvature, def:ricci-curvature, thm:riemannian-isometry-curvature}
 \source{\cite[Sections~2.2 and~3.1]{Petersen2016}}
 Let $(M,g)$ be a Riemannian manifold. For vector fields $X$ and $Y$ on $M$ let $\nabla_XY$ be the vector field on $M$ whose component in each chart $\varphi$ is $\nabla^\varphi_{X_\varphi}Y_\varphi$, where $\nabla^\varphi$ is the Levi-Civita connection of $g^\varphi$. The map $\nabla$ is the \emph{Levi-Civita connection} of $M$. The \emph{curvature tensor} of $M$ at $p$ is the trilinear map $(u,v,w)\mapsto R_p(u,v)w$ on $T_pM$ whose component in each chart $\varphi$ is $R^\varphi_{\varphi(p)}(u_\varphi,v_\varphi)w_\varphi$, where $R^\varphi$ is the curvature tensor of $g^\varphi$. The \emph{sectional curvature} $K_p(u,v)$, for $n\ge2$ and linearly independent $u,v\in T_pM$, the \emph{Ricci curvature} $\operatorname{Ric}_p$, and the \emph{scalar curvature} $\operatorname{scal}(p)$ are defined in the same way.
 
@@ -182,16 +183,16 @@ Let $M$ be a connected Riemannian manifold.
 \end{proof}
 
 \begin{lemma}[Lifting smooth curves]\label{lem:smooth-path-lifting-covering}
-\uses{def:smooth-manifold-tangent-spaces, def:lift, def:covering-map}
+\uses{def:smooth-manifold, def:continuously-differentiable-manifolds, def:lift, def:covering-map}
 \source{\cite[Chapter~7, proof of Lemma~3.3]{DoCarmo1992} (used there as a general property of coverings)}
 Let $N$ be a smooth manifold, let $E$ be a Hausdorff space, and let $f\colon E\to N$ be a local homeomorphism. Suppose that for every piecewise continuously differentiable curve $\gamma\colon[0,1]\to N$ and every $e\in E$ with $f(e)=\gamma(0)$ there is a lift $\Gamma\colon[0,1]\to E$ of $\gamma$ through $f$ with $\Gamma(0)=e$. Then $f$ is a covering map.
 \end{lemma}
 
 \begin{proof}
-\uses{thm:uniqueness-of-lifts}
+\uses{thm:uniqueness-of-lifts, prop:maximal-smooth-atlas}
 The map $f$ is locally injective, and it is separated since $E$ is a Hausdorff space. So two lifts of a map on a connected space are equal if they agree at one point (Theorem~\ref{thm:uniqueness-of-lifts}(1)).
 
-Let $q\in N$, and let $\varphi$ be a chart from an open neighbourhood $W$ of $q$ onto the open unit ball with $\varphi(q)=0$. For $w\in W$ let $c_w(t)=\varphi^{-1}(t\varphi(w))$, a curve from $q$ to $w$. For $e\in f^{-1}(q)$ let $\Gamma_{e,w}$ be the lift of $c_w$ with $\Gamma_{e,w}(0)=e$, and let $s_e(w)=\Gamma_{e,w}(1)$. So $f(s_e(w))=w$, and $s_e(q)=e$.
+Let $q\in N$, and let $\varphi$ be a chart from an open neighbourhood $W$ of $q$ onto the open unit ball with $\varphi(q)=0$ (Proposition~\ref{prop:maximal-smooth-atlas}(4)). For $w\in W$ let $c_w(t)=\varphi^{-1}(t\varphi(w))$, a curve from $q$ to $w$. For $e\in f^{-1}(q)$ let $\Gamma_{e,w}$ be the lift of $c_w$ with $\Gamma_{e,w}(0)=e$, and let $s_e(w)=\Gamma_{e,w}(1)$. So $f(s_e(w))=w$, and $s_e(q)=e$.
 
 We show that $s_e$ is a homeomorphism from $W$ onto an open subset of $E$. Let $w_0\in W$. Since $\Gamma_{e,w_0}([0,1])$ is compact and $f$ is a local homeomorphism, there are numbers $0=t_0<t_1<\dots<t_m=1$ and open sets $O_1,\dots,O_m$ in $E$ such that $f$ maps $O_i$ homeomorphically onto an open subset of $N$ and $\Gamma_{e,w_0}([t_{i-1},t_i])\subseteq O_i$. Let $\sigma_i\colon f(O_i)\to O_i$ be the inverse maps. For all $w$ in a connected open neighbourhood $V$ of $w_0$ we have $c_w([t_{i-1},t_i])\subseteq f(O_i)$ for $i=1,\dots,m$. For $1\le i<m$ the maps $w\mapsto\sigma_i(c_w(t_i))$ and $w\mapsto\sigma_{i+1}(c_w(t_i))$ on $V$ are lifts of the same map, and they agree at $w_0$. So they are equal. Moreover $\sigma_1(c_w(0))=\sigma_1(q)=e$. So the paths $t\mapsto\sigma_i(c_w(t))$ on the intervals $[t_{i-1},t_i]$ fit together to a lift of $c_w$ that starts at $e$. This lift is $\Gamma_{e,w}$. Hence $s_e(w)=\sigma_m(w)$ for $w\in V$. This shows that $s_e$ is continuous and that $s_e(W)$ is open. The inverse of $s_e$ is the restriction of $f$.
 
@@ -229,7 +230,7 @@ Let $M$ be complete, and let $(y_k)_{k\ge1}$ be a Cauchy sequence in $N$. It is 
 \end{proof}
 
 \begin{proposition}[Metrics on covering spaces and on quotients]\label{prop:riemannian-covering-metric}
-\uses{def:local-isometry, def:quotient-covering-map, def:properly-discontinuous-action}
+\uses{def:local-isometry, def:smooth-manifold, def:topological-manifold, def:quotient-covering-map, def:properly-discontinuous-action}
 \source{\cite[Section~1.3.3]{Petersen2016}}
 \begin{enumerate}
 \item Let $N$ be a Riemannian manifold, let $E$ be a topological manifold, and let $f\colon E\to N$ be a local homeomorphism. There are exactly one structure of a smooth manifold and one Riemannian metric on $E$ for which $f$ is a local isometry.
@@ -243,8 +244,8 @@ and $\Gamma\backslash M$ is complete if and only if $M$ is complete.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:properly-discontinuous-covering, prop:quotient-covering-maps, prop:properly-discontinuous-quotient, prop:local-isometry-properties, prop:riemannian-covering-complete, thm:path-lifting}
-(1) We take the maps $\varphi\circ f|_O$ as charts, where $O$ is an open subset of $E$ that $f$ maps homeomorphically onto an open subset of the domain of a chart $\varphi$ of $N$. The transition maps between them are restrictions of transition maps of $N$, which are Riemannian isometries. So the metrics $g^\varphi$ of $N$ define a Riemannian metric on $E$, and $f$ is a local isometry. If $f$ is a local isometry for some smooth structure and some metric on $E$, then $f$ is a local diffeomorphism (Proposition~\ref{prop:local-isometry-properties}(1)). So the maps $\varphi\circ f|_O$ are charts of the smooth structure, and the metric in these charts is $g^\varphi$.
+\uses{thm:properly-discontinuous-covering, prop:quotient-covering-maps, prop:properly-discontinuous-quotient, prop:diffeomorphisms-charts, prop:local-isometry-properties, prop:riemannian-covering-complete, thm:path-lifting}
+(1) We take the maps $\varphi\circ f|_O$ as charts, where $O$ is an open subset of $E$ that $f$ maps homeomorphically onto an open subset of the domain of a chart $\varphi$ of $N$. The transition maps between them are restrictions of transition maps of $N$, which are Riemannian isometries. So the metrics $g^\varphi$ of $N$ define a Riemannian metric on $E$, and $f$ is a local isometry. If $f$ is a local isometry for some smooth structure and some metric on $E$, then $f$ is a local diffeomorphism (Proposition~\ref{prop:local-isometry-properties}(1)). So the maps $\varphi\circ f|_O$ are charts of the smooth structure (Proposition~\ref{prop:diffeomorphisms-charts}), and the metric in these charts is $g^\varphi$.
 
 (2) The projection is a quotient covering map by Theorem~\ref{thm:properly-discontinuous-covering} and Proposition~\ref{prop:quotient-covering-maps}(4). The space $\Gamma\backslash M$ is a Hausdorff space with a countable base by Proposition~\ref{prop:properly-discontinuous-quotient}, and it is locally homeomorphic to $\mathbb{R}^n$. Every point of $M$ has an open neighbourhood $O$ that is the domain of a chart $\varphi$ of $M$ and is mapped by $\pi$ homeomorphically onto an open set. We take the maps $\varphi\circ(\pi|_O)^{-1}$ as charts of $\Gamma\backslash M$. Let $O'$ and $\varphi'$ be another choice, and let $x\in O$ and $x'\in O'$ with $\pi(x)=\pi(x')$. There is $\gamma\in\Gamma$ with $x'=\gamma x$, and $(\pi|_{O'})^{-1}\circ\pi$ agrees with $\gamma$ near $x$. Since $\gamma$ is a Riemannian isometry of $M$, the transition map is a Riemannian isometry near $\varphi(x)$. So the charts and the metrics $g^\varphi$ define a smooth structure and a Riemannian metric, and $\pi$ is a local isometry. The uniqueness follows as in (1).
 
@@ -265,12 +266,12 @@ Let $M$ be a Riemannian manifold.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:riemannian-volume-invariance}
+\uses{prop:riemannian-volume-invariance, prop:diffeomorphisms-charts}
 (1) Since $M$ has a countable base, it is the union of the domains $W_1,W_2,\dots$ of countably many charts $\varphi_1,\varphi_2,\dots$ Let $E_k$ be the set of the points of $E\cap W_k$ that belong to none of the sets $W_1,\dots,W_{k-1}$. The volume of $E$ must be the sum of the numbers $\operatorname{vol}_{g^{\varphi_k}}(\varphi_k(E_k))$. This sum defines a measure. If $E$ is contained in the domain of a chart $\varphi$, then the transition maps between $\varphi$ and $\varphi_k$ preserve the volumes (Proposition~\ref{prop:riemannian-volume-invariance}). So the sum is $\sum_k\operatorname{vol}_{g^\varphi}(\varphi(E_k))=\operatorname{vol}_{g^\varphi}(\varphi(E))$.
 
 (2) In a chart the volume has a positive continuous density. So nonempty open sets have positive volume, and every point has a neighbourhood of finite volume. A compact set is covered by finitely many of these neighbourhoods.
 
-(3) The measure $E\mapsto\operatorname{vol}(f(E))$ has the property in (1), since $\varphi\circ f^{-1}$ is a chart of $N$ for every chart $\varphi$ of $M$, and the metrics in these charts agree.
+(3) The measure $E\mapsto\operatorname{vol}(f(E))$ has the property in (1), since $\varphi\circ f^{-1}$ is a chart of $N$ for every chart $\varphi$ of $M$ (Proposition~\ref{prop:diffeomorphisms-charts}), and the metrics in these charts agree.
 \end{proof}
 
 \begin{proposition}[Volumes and coverings]\label{prop:riemannian-covering-volume}
@@ -307,7 +308,7 @@ Riemann introduced the metrics of this page in his lecture of 1854, for spaces i
 
 Hopf and Rinow compared several notions of completeness of a surface in 1931 \cite{HopfRinow1931}. For a connected Riemannian manifold it is equivalent that the manifold is a complete metric space, that all closed balls are compact, and that all geodesics can be prolonged indefinitely (Theorem~5.7.1 of \cite{Petersen2016}).
 
-The page follows the books of Petersen and Martelli, and Lang for the definition of smooth manifolds \cite[Chapter~II]{Lang1999}. There Theorem~\ref{thm:local-isometry-uniqueness} and Theorem~\ref{thm:complete-local-isometry-covering} are proved with geodesics and the exponential map \cite[Section~5.6]{Petersen2016}, \cite[Section~1.2]{Martelli2022}. The proofs here use the equations for the second derivatives of an isometry and the lifting of curves. Do Carmo lifts differentiable curves in the same way, to show that a local diffeomorphism from a complete manifold that does not shorten tangent vectors is a covering map \cite[Chapter~7, Lemma~3.3]{DoCarmo1992}.
+The page follows the books of Petersen and Martelli, and Lang for continuously differentiable maps \cite[Chapter~II]{Lang1999}. There Theorem~\ref{thm:local-isometry-uniqueness} and Theorem~\ref{thm:complete-local-isometry-covering} are proved with geodesics and the exponential map \cite[Section~5.6]{Petersen2016}, \cite[Section~1.2]{Martelli2022}. The proofs here use the equations for the second derivatives of an isometry and the lifting of curves. Do Carmo lifts differentiable curves in the same way, to show that a local diffeomorphism from a complete manifold that does not shorten tangent vectors is a covering map \cite[Chapter~7, Lemma~3.3]{DoCarmo1992}.
 
 % formalisation-note
 

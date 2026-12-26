@@ -83,7 +83,7 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its pages treat, the pages by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with the first free tag block (the first of `ZJ`-`ZZ` that `PARTS`
+`layout.PARTS` with the first free tag block (the first of `ZL`-`ZZ` that `PARTS`
 does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
 its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
 both in the order of MSC2020. Add the page's line to `msc/entries.tsv`.
@@ -104,11 +104,31 @@ morphisms". Statements, figures and subsections are numbered within the page: De
 the front matter 0. The build works the labels out from `msc/entries.tsv` and the order of the
 `part.tex` files (`page_labels()` in `latex/tools/layout.py`; `menu.py` writes them for LaTeX
 in `latex/_pagelabels.tex`), so never write one in the sources. They change when a page with
-the same code is added before others, or when a primary code changes; tags do not, so cite by
-tag. Nothing shown to readers says how many main results a page or an area has. The programs and
+the same code is added before others, or when a primary code changes; so cite a page by its
+tag (below), never by its label. Nothing shown to readers says how many main results a page or an area has. The programs and
 their data still call a page an "entry" (`msc/entries.tsv`, `latex/entries/`, `#entry=<stem>`
 in addresses, the keys `entries` and `entry` of the data): these names are part of addresses
 and formats, and stay.
+
+**Page tags.** A page is cited by its tag: its primary code, a plus sign, and its *keyword*,
+which is the label of its `\section` without `sec:`, as in `05C35+triangle-removal-lemma` for
+`sec:triangle-removal-lemma`. The introduction of an area has the class of the area, as in
+`05-XX+about-combinatorics`; the front matter has no such tag. The keyword names the page: it
+is unique in ModernMath and never changes, so choose the label of a new page with care and never
+rename it. It is a few small-letter words with hyphens that say what the page is about to a
+reader who sees only them: no abbreviation (`sec:universal-minimal-flow`, not `sec:umf`), and no
+word that other pages could claim as well (`sec:limits-colimits`, not `sec:limits`); write
+`cstar` for C*. Some older pages have labels that are not like this; `latex/page-keywords.tsv`
+gives them another keyword (the label, a tab, the keyword), and their labels stay. Never change
+or drop a line of it that is in `main`. The
+code only says what the page is about. The tags are computed (`latex/tools/page_tags.py`), so
+never write one in the sources, and a new page needs nothing more than its label and its line in
+`msc/entries.tsv`. A tag that a page once had goes on naming it: when the primary code of a
+page changes, or a page is merged into another, add a line to `legacy/page-tags.tsv` (the tag it
+had, a tab, the label of the page that it names now), and the site forwards the old address.
+`tags.py check --base origin/main` fails without the line, and prints it for a change of code.
+Lines are never dropped. The four-character tag that a page also has in `latex/tags` forwards to
+its tag with the keyword.
 
 **One kind of page.** All pages are of one kind and follow the same rules. A
 page treats one topic: it states the definitions and results of that topic, proves
@@ -376,6 +396,8 @@ every page and in both versions, and holds, in this order:
   of its width, and at least 24rem on a phone (`myst/encyclopaedia.css`).
 * one line of links: "Show this page in the full dependency graph of its area or in
   the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
+* the tag of the page: "To cite this page, use its permanent tag,
+  05C35+triangle-removal-lemma.", linked to its tag page ("Page tags").
 
 It has no link to the tree of ModernMath (`/msc/#entry=`), and the page gives the codes
 nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py` write
@@ -386,8 +408,9 @@ site a `<details class="mm-entry-info">` with `<br>` between the codes, which
 
 The introduction of an area has the same dropdown, for the area: the code and title of
 its class (`46-XX`), the graph of the area, opened at its pages
-(`/depgraph/<area>/?embed`), and the line "Show this area in its full dependency graph or
-in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`. It comes under the
+(`/depgraph/<area>/?embed`), the line "Show this area in its full dependency graph or
+in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`, and the tag of the
+introduction. It comes under the
 title on both sites, on the MyST site below the area's banner. An area that holds
 no pages yet has no graph and no dropdown; it gets both with its first page.
 `area_info_markdown` and `area_info_html` write it, for the same two scripts.
@@ -544,7 +567,8 @@ way upstream").
   see the preamble.
 * Environments: `definition`, `theorem`, `proposition`, `corollary`, `lemma`
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
-* **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
+* **Permanent tags** (`latex/tags`). (For the tags by which pages are cited, see "Page
+  tags" above.) Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
   `build.sh`). A new tag begins with the block of the label's area
   (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
@@ -552,15 +576,15 @@ way upstream").
   second one there. A block, once given, is never given to another area, and the
   blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
   block that is malformed, reserved or given to two areas, and on tags in a block
-  that no area owns (as when an area is given a new block). Only the 17 blocks
-  `ZJ`-`ZZ` are free, for the 18 areas of MSC2020 that have none, so they are given
+  that no area owns (as when an area is given a new block). Only the 15 blocks
+  `ZL`-`ZZ` are free, for the 16 areas of MSC2020 that have none, so they are given
   by this rule. The areas 00 (General and overarching topics), 01 (History and
   biography) and 97 (Mathematics education) get no block and no folder: a page is
   placed by its mathematics, so its primary code is never in these three areas,
   though one of their codes can be a secondary code, and what concerns ModernMath as
-  a whole belongs in the front matter. Each of the other 15 (08, 19, 45, 70, 74, 76,
+  a whole belongs in the front matter. Each of the other 13 (45, 70, 74, 76,
   78, 80, 81, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
-  `ZJ`, `ZK`, ..., when the area is added with its first page or its introduction,
+  `ZL`, `ZM`, ..., when the area is added with its first page or its introduction,
   and not before. The last two blocks are then left for areas whose block fills
   up. Tags assigned before
   2 December 2026 begin with

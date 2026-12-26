@@ -24,7 +24,7 @@ This page contains:
 - {prf:ref}`cor-riemann-surface-uniformisation`: compact Riemann surfaces as quotients of the upper half-plane;
 - {prf:ref}`ex-conformal-hyperbolic-metrics`: flat tori and metrics of constant negative curvature.
 
-Throughout, $(M,g)$ is a connected Riemannian manifold of dimension $n\ge1$, and *smooth* means infinitely differentiable. Functions are real-valued. Integrals over $M$ are taken with respect to the Riemannian volume ({prf:ref}`prop-riemannian-manifold-volume`). In a chart we write $g_{ij}$ for the coefficients of the metric, $(g^{ij})$ for the inverse matrix, and $G=\det(g_{ij})$. The components of a vector field $X$ are $X_1,\dots,X_n$, and $\partial_1,\dots,\partial_n$ are the partial derivatives. A *surface* is a manifold of dimension two.
+Throughout, $(M,g)$ is a connected Riemannian manifold of dimension $n\ge1$, and *smooth* means infinitely differentiable. Functions are real-valued. Integrals over $M$ are taken with respect to the Riemannian volume ({prf:ref}`prop-riemannian-manifold-volume`). In a chart we write $g_{ij}$ for the coefficients of the metric, $(g^{ij})$ for the inverse matrix, and $G=\det(g_{ij})$. The components of a vector field $X$ are $X_1,\dots,X_n$, and $\partial_1,\dots,\partial_n$ are the partial derivatives. As on [](#sec-riemannian-manifolds), functions on the domain of a chart are also regarded as functions on its image. For a vector field $X$ we write $\partial_Xf$ for the function $Xf$ of {prf:ref}`def-vector-field-manifold`, and $[X,Y]$ is the Lie bracket ({prf:ref}`def-lie-bracket-vector-fields`). A *surface* is a manifold of dimension two.
 
 ## The Laplace–Beltrami operator
 

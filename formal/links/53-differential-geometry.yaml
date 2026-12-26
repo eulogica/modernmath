@@ -230,17 +230,18 @@ prop:riemannian-volume-invariance:
 
 # Hyperbolic manifolds (issue 420): Riemannian manifolds, and hyperbolic metrics on surfaces.
 
-def:smooth-manifold-tangent-spaces:
-  - decl: [IsManifold, ContMDiff, Diffeomorph, TangentSpace, mfderiv]
+def:continuously-differentiable-manifolds:
+  - decl: [ContMDiff, ContMDiffOn, mfderiv, mfderivWithin]
     match: definition
     note: >-
-      A manifold in Mathlib is a topological space with charts in a model space H,
-      and a model with corners I describes how H lies in a vector space E. So
-      manifolds with boundary are included. The smooth manifolds of the page have
-      the model ℝⁿ and the smoothness ∞, and they are also Hausdorff and second
-      countable. The tangent space at every point is a copy of E, read in the
-      preferred chart at this point, in place of a compatible family of components.
-      mfderiv is the derivative Df(p).
+      ContMDiff I J n f, with n = k, says that f is continuous and that at every
+      point its expression in the chosen charts is of class C^k. ContMDiffOn is the
+      same on a set, for example on an interval of ℝ. The page uses all charts,
+      which gives the same maps. mfderiv is the derivative Df(p), and mfderivWithin
+      is the derivative within a set, which is one-sided at the ends of an interval.
+      mfderiv and mfderivWithin are 0 by convention where the map is not
+      differentiable. The velocity of a curve at t is this derivative, applied to 1.
+      A vector field of class C^k is a map of this class into the tangent bundle.
     checked: 2026-12-25
 
 def:riemannian-manifold:

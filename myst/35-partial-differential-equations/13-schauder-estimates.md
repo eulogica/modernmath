@@ -45,9 +45,11 @@ with a constant $C$ that depends only on $n$, $\alpha$, $\lambda$, and $\Lambda$
 Let $S=\sup_D|D^2u|$, $H=[A]_{\alpha;D}S+[g]_{\alpha;D}$, and $Q=R^{-\alpha}S+H$.
 
 *Decay at one centre.* Let $z_0\in D$ and $D_r=B_r(z_0)\subseteq D$, or let $z_0\in F$ in the boundary case and $D_r=B_r^+(z_0)\subseteq D$. Let $1\le k\le n$ in the first case and $1\le k\le n-1$ in the second case. In the first case let $V=\mathbb{R}^n$, and in the second case let $V=\mathbb{R}e_n$. We claim that $w=\partial_ku$ satisfies for $0<\varrho\le r$
+
 $$
-\min_{\xi\in V}\int_{D_\varrho}|\nabla w-\xi|^2\,dx\le C\,\Bigl(\Bigl(\frac\varrho r\Bigr)^{n+2\alpha}\min_{\xi\in V}\int_{D_r}|\nabla w-\xi|^2\,dx+H^2\varrho^{n+2\alpha}\Bigr).\tag{1}
-$$
+\min_{\xi\in V}\int_{D_\varrho}|\nabla w-\xi|^2\,dx\le C\,\Bigl(\Bigl(\frac\varrho r\Bigr)^{n+2\alpha}\min_{\xi\in V}\int_{D_r}|\nabla w-\xi|^2\,dx+H^2\varrho^{n+2\alpha}\Bigr).
+$$ (eq-second-derivative-decay-centre)
+
 Let $A_0$ and $g_0$ be the values of $A$ and $g$ at $z_0$, or of their continuous extensions. On $D_r$ we have
 $$
 -\operatorname{div}(A_0\nabla u)=h\qquad\text{with }h=g+\sum_{i,j}\bigl(a_{ij}-a_{ij}(z_0)\bigr)\,\partial_{ij}u,
@@ -61,23 +63,25 @@ $$
 \lambda\int_{D_t}|\nabla(w-v)|^2\,dx\le\int_{D_t}|h-g_0|\,|\partial_k(w-v)|\,dx,
 $$
 so $\int_{D_t}|\nabla(w-v)|^2\,dx\le C\,H^2\,t^{n+2\alpha}$.
-Let $\psi(t)$ be the minimum in (1) for the radius $t$. By {prf:ref}`lem-constant-coefficient-decay` for $v$, as in the proof of {prf:ref}`lem-frozen-coefficients`, we get
+Let $\psi(t)$ be the minimum in {eq}`eq-second-derivative-decay-centre` for the radius $t$. By {prf:ref}`lem-constant-coefficient-decay` for $v$, as in the proof of {prf:ref}`lem-frozen-coefficients`, we get
 $$
 \psi(\varrho)\le C\,\Bigl(\frac\varrho t\Bigr)^{n+2}\psi(t)+C\,H^2\,t^{n+2\alpha}\qquad\text{for }0<\varrho\le t\le r.
 $$
-As $2\alpha<2$, {prf:ref}`lem-decay-iteration` with $a=n+2$ and $b=n+2\alpha$ gives (1).
+As $2\alpha<2$, {prf:ref}`lem-decay-iteration` with $a=n+2$ and $b=n+2\alpha$ gives {eq}`eq-second-derivative-decay-centre`.
 
 *All centres.* For $x\in D'$ and $0<\varrho\le\frac R4$ let $E_\varrho=D\cap B_\varrho(x)$. We claim that
+
 $$
-\min_{\xi\in\mathbb{R}^n}\int_{E_\varrho}|\nabla\partial_ku-\xi|^2\,dy\le C\,Q^2\,\varrho^{n+2\alpha},\tag{2}
-$$
-for all $k$ in the interior case, and for $k\le n-1$ in the boundary case. If $B_{R/4}(x)\subseteq D$, this is (1) for the ball $B_{R/4}(x)$, because the minimum on the right-hand side is at most $CS^2R^n$. Otherwise we are in the boundary case, and $d=x_n<\frac R4$. The point $z_0=(x',0)$ lies in $B_{R/2}(z)$. So (1) for the half-ball $B_{R/2}^+(z_0)\subseteq D$ gives
+\min_{\xi\in\mathbb{R}^n}\int_{E_\varrho}|\nabla\partial_ku-\xi|^2\,dy\le C\,Q^2\,\varrho^{n+2\alpha},
+$$ (eq-second-derivative-decay-all)
+
+for all $k$ in the interior case, and for $k\le n-1$ in the boundary case. If $B_{R/4}(x)\subseteq D$, this is {eq}`eq-second-derivative-decay-centre` for the ball $B_{R/4}(x)$, because the minimum on the right-hand side is at most $CS^2R^n$. Otherwise we are in the boundary case, and $d=x_n<\frac R4$. The point $z_0=(x',0)$ lies in $B_{R/2}(z)$. So {eq}`eq-second-derivative-decay-centre` for the half-ball $B_{R/2}^+(z_0)\subseteq D$ gives
 $$
 \min_{\xi\in V}\int_{B_\varrho^+(z_0)}|\nabla\partial_ku-\xi|^2\,dy\le C\,Q^2\,\varrho^{n+2\alpha}\qquad\text{for }0<\varrho\le\tfrac R2.
 $$
-For $d\le\varrho\le\frac R4$ we have $E_\varrho\subseteq B_{2\varrho}^+(z_0)$, and (2) follows. For $\varrho<d$ we use (1) for the ball $B_d(x)\subseteq D$ and (2) for the radius $d$.
+For $d\le\varrho\le\frac R4$ we have $E_\varrho\subseteq B_{2\varrho}^+(z_0)$, and {eq}`eq-second-derivative-decay-all` follows. For $\varrho<d$ we use {eq}`eq-second-derivative-decay-centre` for the ball $B_d(x)\subseteq D$ and {eq}`eq-second-derivative-decay-all` for the radius $d$.
 
-*Conclusion.* We have $|E_\varrho|\ge\frac12\omega_n\varrho^n$ or $E_\varrho=B_\varrho(x)$, as in the proof of {prf:ref}`thm-flat-boundary-gradient-holder`. By (2), the Cauchy–Schwarz inequality, and {prf:ref}`lem-campanato-means`(2) the continuous function $\nabla\partial_ku$ satisfies $|\nabla\partial_ku(x)-\nabla\partial_ku(y)|\le CQ|x-y|^\alpha$ for $x,y\in D'$ with $|x-y|\le\frac R8$. Since $D'$ is convex, we get the same inequality for all $x,y\in D'$, if we divide the segment from $x$ to $y$ into $8$ equal parts. In the interior
+*Conclusion.* We have $|E_\varrho|\ge\frac12\omega_n\varrho^n$ or $E_\varrho=B_\varrho(x)$, as in the proof of {prf:ref}`thm-flat-boundary-gradient-holder`. By {eq}`eq-second-derivative-decay-all`, the Cauchy–Schwarz inequality, and {prf:ref}`lem-campanato-means`(2) the continuous function $\nabla\partial_ku$ satisfies $|\nabla\partial_ku(x)-\nabla\partial_ku(y)|\le CQ|x-y|^\alpha$ for $x,y\in D'$ with $|x-y|\le\frac R8$. Since $D'$ is convex, we get the same inequality for all $x,y\in D'$, if we divide the segment from $x$ to $y$ into $8$ equal parts. In the interior
 case this is the claim. In the boundary case it remains to consider $\partial_{nn}u$. As $a_{nn}\ge\lambda$ and
 $$
 a_{nn}\,\partial_{nn}u=-g-\sum_{(i,j)\ne(n,n)}a_{ij}\,\partial_{ij}u,
@@ -137,19 +141,22 @@ with a constant $C$ that depends only on $n$, $\alpha$, $\lambda$, $K$, and $\de
 Let $U=\sup_\Omega|u|$ and $N=\|f\|_{C^{0,\alpha}(\overline\Omega)}$.
 
 *Balls.* Let $B_R(y)$ be a ball with $R\le1$ whose closure is contained in $\Omega$. On this ball $u$ and its derivatives of orders at most $2$ are bounded. So $u$ and $\nabla u$ are Lipschitz, and $g=f-b\cdot\nabla u-cu$ is $\alpha$-Hölder with $[g]_{\alpha;B_R(y)}\le N+C\,\|u\|_{2;B_R(y)}$ ({prf:ref}`prop-holder-space-basic`(3)). By {prf:ref}`prop-second-derivative-holder` $D^2u$ is $\alpha$-Hölder on $B_{R/2}(y)$, and
-$$
-[D^2u]_{\alpha;B_{R/2}(y)}\le C\,\bigl(R^{-\alpha}\,\|u\|_{2;B_R(y)}+N\bigr).\tag{3}
-$$
-As every point of $\Omega$ is the centre of such a ball, $u\in C^{2,\alpha}(\Omega)$. Now let $\varepsilon\in(0,1]$. We apply {prf:ref}`cor-holder-interpolation` with $j=k=2$ and $\alpha'=\frac\alpha2$ to the function $x\mapsto u(y+Rx)$ on the unit ball. Since $R\le1$, this gives
-$$
-\|u\|_{2;B_R(y)}\le\varepsilon\,R^\alpha\,[D^2u]_{\alpha;B_R(y)}+C_\varepsilon\,R^{-2}\,U.\tag{4}
-$$
 
-*Absorption.* Let $x\in\omega$, and for $0<s<\delta$ let $Z(s)=[D^2u]_{\alpha;B_s(x)}$. Let $\frac\delta4\le s<t\le\frac\delta2$ and $R=\frac12(t-s)$. For $y\in B_s(x)$ the closure of $B_R(y)$ is contained in $B_t(x)$. For $y,y'\in B_s(x)$ with $|y-y'|<\frac R2$ the number $|D^2u(y)-D^2u(y')|$ is bounded by (3) and (4), and for $|y-y'|\ge\frac R2$ it is at most $2\sup_{B_s(x)}|D^2u|\le2\,(2/R)^\alpha|y-y'|^\alpha\sup_{B_s(x)}|D^2u|$, which is bounded by (4). We get
+$$
+[D^2u]_{\alpha;B_{R/2}(y)}\le C\,\bigl(R^{-\alpha}\,\|u\|_{2;B_R(y)}+N\bigr).
+$$ (eq-schauder-ball)
+
+As every point of $\Omega$ is the centre of such a ball, $u\in C^{2,\alpha}(\Omega)$. Now let $\varepsilon\in(0,1]$. We apply {prf:ref}`cor-holder-interpolation` with $j=k=2$ and $\alpha'=\frac\alpha2$ to the function $x\mapsto u(y+Rx)$ on the unit ball. Since $R\le1$, this gives
+
+$$
+\|u\|_{2;B_R(y)}\le\varepsilon\,R^\alpha\,[D^2u]_{\alpha;B_R(y)}+C_\varepsilon\,R^{-2}\,U.
+$$ (eq-schauder-interpolation-ball)
+
+*Absorption.* Let $x\in\omega$, and for $0<s<\delta$ let $Z(s)=[D^2u]_{\alpha;B_s(x)}$. Let $\frac\delta4\le s<t\le\frac\delta2$ and $R=\frac12(t-s)$. For $y\in B_s(x)$ the closure of $B_R(y)$ is contained in $B_t(x)$. For $y,y'\in B_s(x)$ with $|y-y'|<\frac R2$ the number $|D^2u(y)-D^2u(y')|$ is bounded by {eq}`eq-schauder-ball` and {eq}`eq-schauder-interpolation-ball`, and for $|y-y'|\ge\frac R2$ it is at most $2\sup_{B_s(x)}|D^2u|\le2\,(2/R)^\alpha|y-y'|^\alpha\sup_{B_s(x)}|D^2u|$, which is bounded by {eq}`eq-schauder-interpolation-ball`. We get
 $$
 Z(s)\le C_1\,\varepsilon\,Z(t)+C_\varepsilon\,(t-s)^{-2-\alpha}\,U+C\,N,
 $$
-where $C_1$ does not depend on $\varepsilon$. We choose $\varepsilon$ with $C_1\varepsilon\le\frac12$. The function $Z$ is bounded on $[\frac\delta4,\frac\delta2]$, because the closure of $B_{\delta/2}(x)$ is a compact subset of $\Omega$. So {prf:ref}`lem-absorption` gives $Z(\frac\delta4)\le C(U+N)$, and with (4) for the ball $B_{\delta/8}(x)$ we get $|\partial^\beta u(x)|\le C(U+N)$ for $|\beta|\le2$. For $x,y\in\omega$ with $|x-y|\ge\frac\delta4$ the Hölder inequality for $D^2u$ follows from the bound for $|D^2u|$.
+where $C_1$ does not depend on $\varepsilon$. We choose $\varepsilon$ with $C_1\varepsilon\le\frac12$. The function $Z$ is bounded on $[\frac\delta4,\frac\delta2]$, because the closure of $B_{\delta/2}(x)$ is a compact subset of $\Omega$. So {prf:ref}`lem-absorption` gives $Z(\frac\delta4)\le C(U+N)$, and with {eq}`eq-schauder-interpolation-ball` for the ball $B_{\delta/8}(x)$ we get $|\partial^\beta u(x)|\le C(U+N)$ for $|\beta|\le2$. For $x,y\in\omega$ with $|x-y|\ge\frac\delta4$ the Hölder inequality for $D^2u$ follows from the bound for $|D^2u|$.
 :::
 
 :::{prf:theorem} Schauder estimate at a flat boundary
@@ -163,11 +170,11 @@ with a constant $C$ that depends only on $n$, $\alpha$, $\lambda$, $K$, $r$, and
 :::
 
 :::{prf:proof}
-The inequalities (3) and (4) in the proof of {prf:ref}`thm-interior-schauder` hold in the same form for half-balls $B_\varrho^+(z)\subseteq B_R^+$ with $z_n=0$ in place of balls, with $B_{\varrho/2}^+(z)$ on the left-hand side of (3). For we can use the boundary case of {prf:ref}`prop-second-derivative-holder`, and {prf:ref}`cor-holder-interpolation` for the convex set $B_1^+$. It follows that $[D^2u]_{\alpha;B_s^+}$ is finite for $s<R$: a finite number of the sets $B_{\varrho/2}^+(z)$ and of balls on which (3) holds
+The inequalities {eq}`eq-schauder-ball` and {eq}`eq-schauder-interpolation-ball` in the proof of {prf:ref}`thm-interior-schauder` hold in the same form for half-balls $B_\varrho^+(z)\subseteq B_R^+$ with $z_n=0$ in place of balls, with $B_{\varrho/2}^+(z)$ on the left-hand side of {eq}`eq-schauder-ball`. For we can use the boundary case of {prf:ref}`prop-second-derivative-holder`, and {prf:ref}`cor-holder-interpolation` for the convex set $B_1^+$. It follows that $[D^2u]_{\alpha;B_s^+}$ is finite for $s<R$: a finite number of the sets $B_{\varrho/2}^+(z)$ and of balls on which {eq}`eq-schauder-ball` holds
 covers $B_s^+$, and there is $\delta>0$ such that any two points of $B_s^+$ with a distance less than $\delta$ lie in one of these sets.
 
-Let $r\le s<t<R$ and $\varrho=\frac18(t-s)$. For $y\in B_s^+$ with $y_n>\varrho$ we use (3) and (4) for the ball $B_\varrho(y)$, whose closure is contained in $B_t^+$. If $y_n\le\varrho$, then all points of $B_s^+$ whose distance from $y$ is less than $\varrho$ belong to $B_{2\varrho}^+(z)$ for $z=(y',0)$, and we use the inequalities for the half-ball $B_{4\varrho}^+(z)\subseteq B_t^+$. The rest of the proof is that of {prf:ref}`thm-interior-schauder`, with {prf:ref}`lem-absorption` for $Z(s)=[D^2u]_{\alpha;B_s^+}$ on the interval from $r$ to
-$\frac12(r+R)$. This bounds $[D^2u]_{\alpha;B_r^+}$, and (4) for the half-ball $B_r^+$ then bounds $\|u\|_{2;B_r^+}$.
+Let $r\le s<t<R$ and $\varrho=\frac18(t-s)$. For $y\in B_s^+$ with $y_n>\varrho$ we use {eq}`eq-schauder-ball` and {eq}`eq-schauder-interpolation-ball` for the ball $B_\varrho(y)$, whose closure is contained in $B_t^+$. If $y_n\le\varrho$, then all points of $B_s^+$ whose distance from $y$ is less than $\varrho$ belong to $B_{2\varrho}^+(z)$ for $z=(y',0)$, and we use the inequalities for the half-ball $B_{4\varrho}^+(z)\subseteq B_t^+$. The rest of the proof is that of {prf:ref}`thm-interior-schauder`, with {prf:ref}`lem-absorption` for $Z(s)=[D^2u]_{\alpha;B_s^+}$ on the interval from $r$ to
+$\frac12(r+R)$. This bounds $[D^2u]_{\alpha;B_r^+}$, and {eq}`eq-schauder-interpolation-ball` for the half-ball $B_r^+$ then bounds $\|u\|_{2;B_r^+}$.
 :::
 
 :::{prf:theorem} Global Schauder estimate
@@ -184,14 +191,16 @@ with a constant $C$ that depends only on $\Omega$, $\alpha$, $\lambda$, and $K$.
 As $\Omega$ is a bounded Lipschitz domain, $u$ and $\nabla u$ are Lipschitz ({prf:ref}`prop-holder-space-lipschitz`(1)). By {prf:ref}`prop-holder-space-basic`(3) the norm of $Lg$ in $C^{0,\alpha}(\overline\Omega)$ is at most $C\|g\|_{C^{2,\alpha}(\overline\Omega)}$. We replace $u$ by $u-g$ and $f$ by $f-Lg$, and we assume that $g=0$. Let $M=\sup_\Omega|u|+\|f\|_{C^{0,\alpha}(\overline\Omega)}$.
 
 Let $a\in\partial\Omega$, let $\Phi\colon B_R\to N$ be the map of {prf:ref}`lem-holder-boundary-flattening` for $k=2$, where we may take $R\le1$, and let $\Psi=\Phi^{-1}$ and $\tilde u=u\circ\Phi$ on $B_R^+$. From $u=\tilde u\circ\Psi$ and the chain rule
+
 $$
-\partial_iu=\sum_k(\partial_k\tilde u\circ\Psi)\,\partial_i\Psi_k,\qquad\partial_{ij}u=\sum_{k,l}(\partial_{kl}\tilde u\circ\Psi)\,\partial_i\Psi_k\,\partial_j\Psi_l+\sum_k(\partial_k\tilde u\circ\Psi)\,\partial_{ij}\Psi_k\tag{5}
-$$
+\partial_iu=\sum_k(\partial_k\tilde u\circ\Psi)\,\partial_i\Psi_k,\qquad\partial_{ij}u=\sum_{k,l}(\partial_{kl}\tilde u\circ\Psi)\,\partial_i\Psi_k\,\partial_j\Psi_l+\sum_k(\partial_k\tilde u\circ\Psi)\,\partial_{ij}\Psi_k
+$$ (eq-flattening-second-derivatives)
+
 we see that $\tilde L\tilde u=f\circ\Phi$ in $B_R^+$, where $\tilde L$ is the operator with the coefficients
 $$
 \tilde A=\bigl(D\Psi\,A\,(D\Psi)^{\mathsf T}\bigr)\circ\Phi,\qquad\tilde b_k=\Bigl(b\cdot\nabla\Psi_k-\sum_{i,j}a_{ij}\,\partial_{ij}\Psi_k\Bigr)\circ\Phi,\qquad\tilde c=c\circ\Phi.
 $$
-By {prf:ref}`lem-holder-boundary-flattening` $\Phi$ is Lipschitz, and the derivatives of $\Psi$ of the orders $1$ and $2$ are bounded and $\alpha$-Hölder. So these coefficients are bounded in $C^{0,\alpha}(\overline{B_R^+})$ by a constant, and $\tilde A\xi\cdot\xi\ge\lambda|(D\Psi)^{\mathsf T}\xi|^2\ge\tilde\lambda|\xi|^2$ with a constant $\tilde\lambda>0$. The function $\tilde u$ has bounded derivatives of orders at most $2$, and it tends to $0$ at the flat boundary. By {prf:ref}`thm-flat-boundary-schauder` the norm of $\tilde u$ in $C^{2,\alpha}(\overline{B_{R/2}^+})$ is at most $CM$. By (5) the derivatives of $u$ of orders
+By {prf:ref}`lem-holder-boundary-flattening` $\Phi$ is Lipschitz, and the derivatives of $\Psi$ of the orders $1$ and $2$ are bounded and $\alpha$-Hölder. So these coefficients are bounded in $C^{0,\alpha}(\overline{B_R^+})$ by a constant, and $\tilde A\xi\cdot\xi\ge\lambda|(D\Psi)^{\mathsf T}\xi|^2\ge\tilde\lambda|\xi|^2$ with a constant $\tilde\lambda>0$. The function $\tilde u$ has bounded derivatives of orders at most $2$, and it tends to $0$ at the flat boundary. By {prf:ref}`thm-flat-boundary-schauder` the norm of $\tilde u$ in $C^{2,\alpha}(\overline{B_{R/2}^+})$ is at most $CM$. By {eq}`eq-flattening-second-derivatives` the derivatives of $u$ of orders
 at most $2$ are bounded by $CM$ on $\Omega\cap\Phi(B_{R/2})$, and $D^2u$ is $\alpha$-Hölder there with a constant $CM$. As in the proof of {prf:ref}`thm-global-gradient-holder` we cover $\overline\Omega$ by $\Omega$ and finitely many of the sets $\Phi(B_{R/2})$, use {prf:ref}`thm-interior-schauder` away from the boundary, and get the estimate.
 
 If $c\ge0$, then $\sup_\Omega|u|\le\sup_\Omega|g|+C\sup_\Omega|f|$ by {prf:ref}`thm-classical-supremum-bound`(2).

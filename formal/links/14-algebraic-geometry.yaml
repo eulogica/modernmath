@@ -1,0 +1,179 @@
+# Formalisations of statements of the area Algebraic geometry (14-XX)
+# (see formal/README.md).
+
+# 01-prime-spectrum
+
+def:prime-spectrum:
+  - decl: [PrimeSpectrum, PrimeSpectrum.zeroLocus, PrimeSpectrum.zariskiTopology,
+      PrimeSpectrum.basicOpen, PrimeSpectrum.vanishingIdeal]
+    match: definition
+    note: >-
+      For commutative semirings. zeroLocus is V(E), basicOpen is D(f), and
+      vanishingIdeal is I(Y); the closed sets of zariskiTopology are the sets
+      zeroLocus s.
+    checked: 2026-12-25
+
+prop:zariski-closed-sets:
+  - decl: [PrimeSpectrum.zeroLocus_span, PrimeSpectrum.zeroLocus_radical,
+      PrimeSpectrum.zeroLocus_anti_mono, PrimeSpectrum.zeroLocus_bot,
+      PrimeSpectrum.zeroLocus_empty_iff_eq_top, PrimeSpectrum.isEmpty_iff_subsingleton,
+      PrimeSpectrum.zeroLocus_iSup, PrimeSpectrum.zeroLocus_inf,
+      PrimeSpectrum.zeroLocus_mul, PrimeSpectrum.isClosed_iff_zeroLocus]
+    match: general
+    note: >-
+      For commutative semirings. The first three declarations are (1), the next three
+      (2), zeroLocus_iSup is (3), and zeroLocus_inf and zeroLocus_mul are (4). By the
+      last declaration the sets zeroLocus s are the closed sets of a topology.
+    checked: 2026-12-25
+
+thm:closed-sets-radical-ideals:
+  - decl: [PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical,
+      PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure,
+      PrimeSpectrum.isClosed_iff_zeroLocus_radical_ideal,
+      PrimeSpectrum.zeroLocus_subset_zeroLocus_iff]
+    match: general
+    note: >-
+      For commutative semirings. The first two declarations are (1) and (2), and with
+      the third they give (3). The last one is the statement on inclusions.
+    checked: 2026-12-25
+
+prop:principal-open-sets:
+  - decl: [PrimeSpectrum.basicOpen_one, PrimeSpectrum.basicOpen_mul,
+      PrimeSpectrum.basicOpen_pow, PrimeSpectrum.basicOpen_eq_bot_iff,
+      PrimeSpectrum.basicOpen_le_basicOpen_iff,
+      PrimeSpectrum.basicOpen_le_basicOpen_iff_algebraMap_isUnit]
+    match: partial
+    note: >-
+      The first three declarations are (1), and basicOpen_eq_bot_iff is the first
+      statement of (3). basicOpen_le_basicOpen_iff is the case of (2) with one
+      element, and the last declaration is (4). The general case of (2) and the second
+      statement of (3) are not among these declarations.
+    checked: 2026-12-25
+
+thm:compactness-of-principal-open-sets:
+  - decl: [PrimeSpectrum.isTopologicalBasis_basic_opens, PrimeSpectrum.isCompact_basicOpen,
+      PrimeSpectrum.compactSpace, PrimeSpectrum.isCompact_isOpen_iff]
+    match: general
+    note: >-
+      For commutative semirings. The last declaration describes the compact open sets
+      as the complements of the sets zeroLocus s with s finite, that is, as the unions
+      of finitely many principal open sets.
+    checked: 2026-12-25
+
+prop:closure-of-a-point-of-the-spectrum:
+  - decl: [PrimeSpectrum.closure_singleton, PrimeSpectrum.le_iff_specializes,
+      PrimeSpectrum.isClosed_singleton_iff_isMaximal]
+    match: partial
+    note: >-
+      For commutative semirings. The first two declarations are (1), and the third is
+      the first statement of (2). In Mathlib (3) is an instance without a name, in the
+      same file. The statement on nonempty closed subsets is not among these
+      declarations.
+    checked: 2026-12-25
+
+thm:irreducible-closed-sets-of-the-spectrum:
+  - decl: [PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime,
+      PrimeSpectrum.pointsEquivIrreducibleCloseds,
+      PrimeSpectrum.zeroLocus_minimalPrimes,
+      PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical]
+    match: general
+    note: >-
+      For commutative semirings. The first declaration is (1), and the second is the
+      bijection of (2), as an isomorphism of ordered sets. zeroLocus_minimalPrimes is
+      (3), and the last declaration is (4).
+    checked: 2026-12-25
+
+cor:spectrum-is-spectral:
+  - decl: [SpectralSpace, PrimeSpectrum.isTopologicalBasis_basic_opens,
+      PrimeSpectrum.isCompact_basicOpen]
+    match: partial
+    note: >-
+      That the spectrum of a commutative semiring is a SpectralSpace is an instance
+      without a name in the file Mathlib/RingTheory/Spectrum/Prime/Topology.lean. The
+      declarations here are the definition of a spectral space and the two statements
+      on principal open sets from which the instance is built.
+    checked: 2026-12-25
+
+prop:spectrum-of-a-noetherian-ring:
+  - decl: [PrimeSpectrum.closedsEmbedding, TopologicalSpace.NoetherianSpace]
+    match: partial
+    note: >-
+      That the spectrum of a Noetherian commutative semiring is a Noetherian space is
+      an instance without a name in the file
+      Mathlib/RingTheory/Spectrum/Prime/Noetherian.lean. closedsEmbedding, the
+      embedding of the ordered set of the closed sets in the ideals that reverses the
+      order, is the step from which it follows.
+    checked: 2026-12-25
+
+prop:maps-of-spectra:
+  - decl: [PrimeSpectrum.comap, PrimeSpectrum.continuous_comap,
+      PrimeSpectrum.preimage_comap_zeroLocus, PrimeSpectrum.comap_basicOpen,
+      PrimeSpectrum.closure_image_comap_zeroLocus, PrimeSpectrum.comap_comp,
+      PrimeSpectrum.comap_id]
+    match: partial
+    note: >-
+      For commutative semirings, except the statement (2),
+      closure_image_comap_zeroLocus, which is for commutative rings. The two
+      declarations after continuous_comap are the formulas of (1), and the last two
+      are (3). That comap is a spectral map is not among these declarations.
+    checked: 2026-12-25
+
+cor:dense-image-of-spectra:
+  - decl: PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical
+    match: general
+    note: >-
+      For commutative semirings.
+    checked: 2026-12-25
+
+thm:spectra-of-quotients-and-rings-of-fractions:
+  - decl: [PrimeSpectrum.isClosedEmbedding_comap_of_surjective, range_comap_of_surjective,
+      PrimeSpectrum.localization_comap_isEmbedding,
+      PrimeSpectrum.localization_comap_range,
+      PrimeSpectrum.localization_away_isOpenEmbedding,
+      PrimeSpectrum.localization_away_comap_range]
+    match: partial
+    note: >-
+      The declarations give (1), (2), and (3), two for each. Statement (4) is the case
+      of (2) in which S is the complement of a prime ideal; that the image is the
+      intersection of the neighbourhoods is not among these declarations.
+    checked: 2026-12-25
+
+thm:clopen-sets-and-idempotents:
+  - decl: [PrimeSpectrum.isClopen_iff,
+      PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen,
+      PrimeSpectrum.isIdempotentElemEquivClopens]
+    match: same
+    note: >-
+      The first two declarations say that the clopen sets are the sets D(e) for
+      idempotents e, and that e is unique. The third is the bijection, as an
+      isomorphism of ordered sets, so it preserves complements, intersections, and
+      unions.
+    checked: 2026-12-25
+
+cor:spectrum-of-a-product:
+  - decl: PrimeSpectrum.primeSpectrumProdHomeo
+    match: partial
+    note: >-
+      The homeomorphism of (1). The equivalence (2) is not one of Mathlib's statements
+      on the spectrum.
+    checked: 2026-12-25
+
+def:structure-sheaf:
+  - decl: AlgebraicGeometry.Spec.structureSheaf
+    match: definition
+    note: >-
+      The sheaf of the functions on an open set, with values in the rings of fractions
+      at its points, that are locally fractions.
+    checked: 2026-12-25
+
+thm:sections-of-the-structure-sheaf:
+  - decl: [AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen,
+      AlgebraicGeometry.StructureSheaf.globalSectionsIso,
+      AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk]
+    match: partial
+    note: >-
+      The first declaration says that the ring of sections on D(f) is a localisation
+      of R at the powers of f, which is (1), and the second is the case f = 1. The
+      third says that the stalk at a prime ideal is a localisation of R at that prime
+      ideal, which is (3). The statement (2) is not among these declarations.
+    checked: 2026-12-25

@@ -20,12 +20,12 @@ This page contains:
 \item Example~\ref{ex:conformal-hyperbolic-metrics}: flat tori and metrics of constant negative curvature.
 \end{itemize}
 
-Throughout, $(M,g)$ is a connected Riemannian manifold of dimension $n\ge1$, and \emph{smooth} means infinitely differentiable. Functions are real-valued. Integrals over $M$ are taken with respect to the Riemannian volume (Proposition~\ref{prop:riemannian-manifold-volume}). In a chart we write $g_{ij}$ for the coefficients of the metric, $(g^{ij})$ for the inverse matrix, and $G=\det(g_{ij})$. The components of a vector field $X$ are $X_1,\dots,X_n$, and $\partial_1,\dots,\partial_n$ are the partial derivatives. A \emph{surface} is a manifold of dimension two.
+Throughout, $(M,g)$ is a connected Riemannian manifold of dimension $n\ge1$, and \emph{smooth} means infinitely differentiable. Functions are real-valued. Integrals over $M$ are taken with respect to the Riemannian volume (Proposition~\ref{prop:riemannian-manifold-volume}). In a chart we write $g_{ij}$ for the coefficients of the metric, $(g^{ij})$ for the inverse matrix, and $G=\det(g_{ij})$. The components of a vector field $X$ are $X_1,\dots,X_n$, and $\partial_1,\dots,\partial_n$ are the partial derivatives. As on Page~\ref{sec:riemannian-manifolds}, functions on the domain of a chart are also regarded as functions on its image. For a vector field $X$ we write $\partial_Xf$ for the function $Xf$ of Definition~\ref{def:vector-field-manifold}, and $[X,Y]$ is the Lie bracket (Definition~\ref{def:lie-bracket-vector-fields}). A \emph{surface} is a manifold of dimension two.
 
 \subsection{The Laplace--Beltrami operator}
 
 \begin{definition}[Gradient, divergence, and the Laplace--Beltrami operator]\label{def:laplace-beltrami}
-\uses{def:riemannian-manifold, def:riemannian-manifold-curvature}
+\uses{def:riemannian-manifold, def:riemannian-manifold-curvature, def:smooth-map-manifolds, def:vector-field-manifold, def:continuously-differentiable-manifolds}
 \source{\cite[Section~2.1.3]{Petersen2016}}
 Let $f$ be a smooth function on $M$, and let $X$ be a vector field on $M$. The \emph{gradient} $\nabla f$ is the vector field with
 \[
@@ -41,7 +41,7 @@ The gradient is also defined if $f$ is continuously differentiable, the divergen
 The operator $-\Delta$ is also called the Laplace--Beltrami operator.
 
 \begin{proposition}[Formulas for the Laplace--Beltrami operator]\label{prop:laplace-beltrami-properties}
-\uses{def:laplace-beltrami, def:local-isometry}
+\uses{def:laplace-beltrami, def:local-isometry, def:continuously-differentiable-manifolds}
 \source{\cite[Exercises~2.5.23 and~2.5.27]{Petersen2016}}
 Let $f$ be a twice continuously differentiable function on $M$, and let $X$ be a continuously differentiable vector field.
 \begin{enumerate}
@@ -72,7 +72,7 @@ by the formula for the derivative of a determinant. This gives the first formula
 \end{proof}
 
 \begin{proposition}[Green's formula]\label{prop:green-formula-manifold}
-\uses{def:laplace-beltrami, prop:riemannian-manifold-volume}
+\uses{def:laplace-beltrami, prop:riemannian-manifold-volume, def:continuously-differentiable-manifolds}
 \source{\cite[Exercise~2.5.27]{Petersen2016}}
 Let $X$ be a continuously differentiable vector field on $M$, let $f$ be a continuously differentiable function, and let $h$ be a twice continuously differentiable function.
 \begin{enumerate}
@@ -126,7 +126,7 @@ Let $M$ be a surface with the Gauss curvature $K$, let $u$ be a smooth function 
 \end{proposition}
 
 \begin{proof}
-\uses{prop:laplace-beltrami-properties, prop:green-formula-manifold, thm:levi-civita-connection, def:riemann-curvature-tensor, def:sectional-curvature, def:riemannian-volume}
+\uses{prop:laplace-beltrami-properties, prop:green-formula-manifold, thm:levi-civita-connection, def:riemann-curvature-tensor, def:sectional-curvature, def:riemannian-volume, def:lie-bracket-vector-fields}
 (1) In a chart the metric $\tilde g$ has the coefficients $e^{2u}g_{ij}$. Their determinant is $e^{4u}G$, and the inverse matrix is $(e^{-2u}g^{ij})$. Now both assertions follow from Proposition~\ref{prop:laplace-beltrami-properties}(1) and Definition~\ref{def:riemannian-volume}.
 
 (2) The assertion is local. Let $e_1$ and $e_2$ be vector fields on an open subset of $M$ that form an orthonormal basis for $g$ at every point. They are obtained from the vector fields of a chart by the Gram--Schmidt process. Since $g(e_i,e_j)$ is constant, the compatibility of $\nabla$ with $g$ shows that there is a function $\omega$ of the vector fields, linear at every point, such that for all vector fields $X$
@@ -204,7 +204,7 @@ We show that $u$ is the element of $V$ that belongs to a smooth function $w$ wit
 \end{proof}
 
 \begin{lemma}[Comparison of solutions]\label{lem:semilinear-comparison}
-\uses{def:laplace-beltrami}
+\uses{def:laplace-beltrami, def:continuously-differentiable-manifolds}
 \source{see also \cite[Section~V]{Poincare1898}}
 Let $M$ be compact. Let $F\colon M\times\mathbb{R}\to\mathbb{R}$ be a function such that $s\mapsto F(p,s)$ is strictly increasing for every $p\in M$. Let $u$ and $w$ be twice continuously differentiable functions on $M$ with
 \[
@@ -280,7 +280,7 @@ Since $M$ is compact, it is complete with every Riemannian metric (Proposition~\
 \end{proof}
 
 \begin{corollary}[Total curvature and genus]\label{cor:total-curvature-genus}
-\uses{thm:hyperbolic-metric-conformal-class, def:orientation-manifold}
+\uses{thm:hyperbolic-metric-conformal-class, def:orientation-manifold, def:diffeomorphism-manifolds}
 \source{for the Gauss--Bonnet formula see also \cite[Proposition~6.2.13]{Martelli2022} (for hyperbolic metrics)}
 Let $M$ be a compact orientable surface with a Riemannian metric $g$ of negative total curvature. There are a torsion-free Fuchsian group $\Gamma$ and a diffeomorphism from $\Gamma\backslash\mathbb{H}$ onto $M$ that maps the hyperbolic metric to a metric that is conformal to $g$. The genus $\gamma$ of $\Gamma\backslash\mathbb{H}$ is at least $2$, and
 \[

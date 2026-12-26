@@ -5828,3 +5828,156 @@ lem:decay-iteration:
       The first term of the conclusion has any exponent γ < a there. The lemma
       of the page is the case γ = b.
     checked: 2026-12-25
+
+# 137 Lebesgue spaces
+
+def:essential-supremum:
+  - decl: [essSup, essInf]
+    match: definition
+    note: >-
+      The function need not be measurable, and its values are in a conditionally
+      complete lattice.
+    checked: 2026-12-26
+
+prop:essential-supremum-rules:
+  - decl: [ae_le_essSup, essSup_mono_ae, essSup_congr_ae,
+      ENNReal.essSup_add_le, ENNReal.essSup_mul_le, ENNReal.essSup_liminf_le,
+      essSup_mono_measure, essSup_map_measure, iSup_eq_essSup]
+    match: partial
+    note: >-
+      In the order of the statement: ae_le_essSup is the first statement of (1),
+      the next two are (2), the two after them are (3), ENNReal.essSup_liminf_le
+      is (4), for functions with values in [0,∞], and the following two are (5).
+      The last one gives (6): the supremum is the essential supremum if all sets
+      {f > a} that are not empty have positive measure.
+    checked: 2026-12-26
+
+def:lebesgue-space:
+  - decl: [MeasureTheory.eLpNorm, MeasureTheory.MemLp, MeasureTheory.Lp]
+    match: definition
+    note: >-
+      The functions have values in a normed space, and the exponent is in [0,∞].
+      eLpNorm is the number ‖f‖_p in [0,∞], with the value ∞ for functions that
+      are not strongly measurable up to a null set, and Lp is the group of the
+      classes of functions for which it is finite. It is a normed space for p ≥
+      1.
+    checked: 2026-12-26
+
+thm:hoelder-inequality-integrals:
+  - decl: [ENNReal.lintegral_mul_le_Lp_mul_Lq,
+      ENNReal.lintegral_Lp_mul_le_Lq_mul_Lr,
+      ENNReal.lintegral_prod_norm_pow_le,
+      MeasureTheory.eLpNorm_smul_le_mul_eLpNorm,
+      ENNReal.lintegral_mul_eq_Lp_mul_Lq_iff_of_ne_zero_of_ne_top]
+    match: partial
+    note: >-
+      The first is (1) for r = 1 and finite exponents, the second is (1) for
+      finite exponents, and the third is the inequality for several functions,
+      all for functions with values in [0,∞]. The fourth is (1) for all
+      exponents, for the product of a scalar function and a vector function. The
+      last is (2) for r = 1 when both integrals are finite and positive.
+    checked: 2026-12-26
+
+thm:minkowski-inequality-integrals:
+  - decl: [ENNReal.lintegral_Lp_add_le, ENNReal.lintegral_Lp_add_le_of_le_one,
+      MeasureTheory.eLpNorm_add_le, MeasureTheory.eLpNorm_add_le']
+    match: partial
+    note: >-
+      The first is (1) and the second is the second inequality of (2), both for
+      functions with values in [0,∞]. The last two are the same for functions
+      with values in a normed space, with a constant that depends on p in the
+      last one. The first inequality of (2) and statement (3) are not among
+      them.
+    checked: 2026-12-26
+
+prop:comparison-of-exponents:
+  - decl: [MeasureTheory.eLpNorm_le_eLpNorm_mul_rpow_measure_univ,
+      MeasureTheory.MemLp.mono_exponent, MeasureTheory.eNorm_le_eLpNorm_count]
+    match: partial
+    note: >-
+      The first two are (1). The third is (3) for counting measure and q = ∞.
+    checked: 2026-12-26
+
+thm:completeness-lebesgue-spaces:
+  - decl: [MeasureTheory.Lp.eLpNorm_lim_le_liminf_eLpNorm,
+      MeasureTheory.summable_norm_of_tsum_eLpNorm_ne_top,
+      MeasureTheory.Lp.hasSum_coeFn_tsum, MeasureTheory.Lp.instCompleteSpace,
+      MeasureTheory.tendstoInMeasure_of_tendsto_Lp]
+    match: partial
+    note: >-
+      The first is (1). The next two are the convergence of the series almost
+      everywhere in (2), the fourth is (3), and the last is the convergence in
+      measure in (4), all for p ≥ 1. The existence of the function g in (4) is
+      not among them.
+    checked: 2026-12-26
+
+prop:lebesgue-spaces-and-maps:
+  - decl: [MeasureTheory.eLpNorm_map_measure,
+      MeasureTheory.Lp.compMeasurePreservingₗᵢ,
+      MeasureTheory.eLpNorm_le_of_measure_le_smul]
+    match: same
+    note: >-
+      The first two are (1), as an equality of norms and as an isometric linear
+      map for p ≥ 1. The third is (2).
+    checked: 2026-12-26
+
+# 138 Dense subspaces of Lebesgue spaces
+
+thm:density-simple-functions:
+  - decl: [MeasureTheory.MemLp.exists_simpleFunc_eLpNorm_sub_lt,
+      MeasureTheory.Lp.simpleFunc.dense,
+      MeasureTheory.SimpleFunc.tendsto_approxOn_range_Lp]
+    match: partial
+    note: >-
+      The first is the density in (1), for every finite exponent, and the second
+      is the same for the space with p ≥ 1. The third is the convergence of a
+      sequence of simple functions that approximates f at every point.
+      Statements (2) and (3) are not among them.
+    checked: 2026-12-26
+
+cor:induction-lebesgue-spaces:
+  - decl: [MeasureTheory.Lp.induction, MeasureTheory.MemLp.induction]
+    match: same
+    note: >-
+      For p ≥ 1. The functions f and g in (b) have disjoint supports.
+    checked: 2026-12-26
+
+prop:separability-lebesgue-spaces:
+  - decl: MeasureTheory.Lp.SecondCountableTopology
+    match: partial
+    note: >-
+      This is one direction of the first statement of (1), for p ≥ 1 and for
+      values in a separable normed space.
+    checked: 2026-12-26
+
+thm:density-continuous-functions:
+  - decl: [MeasureTheory.MemLp.exists_boundedContinuous_eLpNorm_sub_le,
+      MeasureTheory.MemLp.exists_hasCompactSupport_eLpNorm_sub_le,
+      BoundedContinuousFunction.toLp_denseRange, ContinuousMap.toLp_denseRange]
+    match: partial
+    note: >-
+      The first is (1), for a weakly regular measure, and the second is (2), for
+      a regular measure on a locally compact space. The last two are the density
+      of the bounded continuous functions for a finite measure, and of the
+      continuous functions on a compact space, when p ≥ 1. Statements (3) and
+      (4) are not among them.
+    checked: 2026-12-26
+
+prop:continuous-functions-lebesgue-spaces:
+  - decl: [BoundedContinuousFunction.Lp_norm_le,
+      BoundedContinuousFunction.toLp_injective,
+      ContinuousMap.hasSum_of_hasSum_Lp]
+    match: partial
+    note: >-
+      The first two are the inequality and the last statement in (1), for p ≥ 1,
+      and the third is (2) for a compact space.
+    checked: 2026-12-26
+
+thm:continuity-of-composition-lebesgue:
+  - decl: MeasureTheory.Lp.compMeasurePreserving_continuous
+    match: partial
+    note: >-
+      For p ≥ 1, and for a locally finite measure ν on a space in which two
+      points with different neighbourhoods have disjoint ones; the measure of a
+      set of finite measure is approximated from inside by compact sets.
+    checked: 2026-12-26

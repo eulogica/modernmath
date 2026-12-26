@@ -1,19 +1,31 @@
 ---
-description: "Algebraic geometry, the area 14-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf."
 ---
 
 (sec-about-algebraic-geometry)=
 # Algebraic geometry
 
-This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with O.
+This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat the spaces that are attached to commutative rings. Permanent tags
+assigned in this area begin with O.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/14-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its sub-areas and subjects.
+*14Axx Foundations of algebraic geometry* treats [the prime spectrum of a commutative ring with
+the Zariski topology, the maps between spectra, and the structure sheaf](#sec-prime-spectrum).
+
+The area rests on the area [Commutative algebra](#sec-about-commutative-algebra), and in
+particular on the page on [prime ideals and rings of
+fractions](#sec-prime-ideals-and-localisation). The topological properties of spectra are studied
+in general on the page on [spectral spaces](#sec-spectral-spaces), and sheaves on the page on
+[presheaves and sheaves on a space](#sec-sheaves-on-spaces). Algebraic sets, the zero sets of
+polynomials, and Hilbert's Nullstellensatz are on [a page of the area Commutative
+algebra](#sec-nullstellensatz).
+
+**Conventions.** Rings are commutative and have an identity element $1$, and homomorphisms of
+rings preserve $1$. The zero ring is allowed, and its spectrum is empty. A quasi-compact space is
+called compact, whether it is a Hausdorff space or not.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +33,14 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The first chapter of the *Éléments de géométrie algébrique*, published in 1960, begins with the
+spectrum of an arbitrary commutative ring (Chapitre I, 1.1 of {cite}`EGAI`). The histories of the
+pages give the details.
+
+The pages follow the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`.
 
 % formalisation-note
 

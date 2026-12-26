@@ -1361,6 +1361,187 @@ ex:translation-number:
       formalised.
     checked: 2026-12-25
 
+# Coxeter groups (Mathlib/GroupTheory/Coxeter, 25 December 2026).
+def:coxeter-system:
+  - decl: [CoxeterMatrix, CoxeterMatrix.Group, CoxeterSystem, CoxeterSystem.simple, IsCoxeterGroup]
+    match: definition
+    note: >-
+      A Coxeter system is an isomorphism of W with the group that is presented by a symmetric
+      matrix with entries in ℕ, where 0 stands for ∞. The entries are 1 on the diagonal and
+      different from 1 elsewhere. That the entries are the orders of the products st is a theorem
+      (Proposition~\ref{prop:coxeter-geometric-representation}).
+    checked: 2026-12-25
+
+prop:coxeter-sign:
+  - decl: [CoxeterSystem.lift, CoxeterSystem.lift_apply_simple, CoxeterSystem.ext_simple, CoxeterSystem.lengthParity, CoxeterSystem.lengthParity_simple, CoxeterSystem.lengthParity_eq_ofAdd_length, CoxeterSystem.length_mul_simple, CoxeterSystem.length_simple_mul]
+    match: same
+    note: >-
+      All three parts. The group {1, −1} is written as ℤ/2.
+    checked: 2026-12-25
+
+def:coxeter-reflections:
+  - decl: [CoxeterSystem.IsReflection, CoxeterSystem.leftInvSeq, CoxeterSystem.getElem_leftInvSeq, CoxeterSystem.IsLeftInversion]
+    match: definition
+    note: >-
+      The same definitions, for words in the index set of the generators.
+    checked: 2026-12-25
+
+thm:strong-exchange:
+  - decl: [CoxeterSystem.IsReflection.length_mul_right_ne, CoxeterSystem.getD_leftInvSeq_mul_wordProd, CoxeterSystem.IsReduced.nodup_leftInvSeq, CoxeterSystem.isLeftInversion_of_mem_leftInvSeq]
+    match: partial
+    note: >-
+      The lengths of tw and w are different, the elements of the sequence of reflections of a
+      reduced word are different, and they are left inversions.
+    checked: 2026-12-25
+  - decl: [CoxeterSystem.strongExchange, CoxeterSystem.strongExchange_right, CoxeterSystem.mem_leftInvSeq_iff_isLeftInversion]
+    source: tauceti
+    match: partial
+    note: >-
+      The exchange property for tw and for wt, and the converse for the inversions. With the
+      declarations of Mathlib this gives the whole statement.
+    checked: 2026-12-25
+
+cor:coxeter-deletion:
+  - decl: [CoxeterSystem.deletionCondition, CoxeterSystem.exists_isReduced_sublist]
+    source: tauceti
+    match: same
+    note: >-
+      Both claims. That an even number of letters is deleted follows from the parity of the length
+      (Proposition~\ref{prop:coxeter-sign}).
+    checked: 2026-12-25
+
+lem:dihedral-words:
+  - decl: CoxeterSystem.isReduced_alternatingWord
+    source: tauceti
+    match: partial
+    note: >-
+      For two generators of a Coxeter system. The page takes two elements of order 2 of any group.
+    checked: 2026-12-25
+
+def:exchange-condition:
+  - decl: [CoxeterSystem.IsBraidMove, CoxeterSystem.BraidEquivalent]
+    source: tauceti
+    match: definition
+    note: >-
+      Part (2). The exchange condition of part (1) has no name there. It is a hypothesis of
+      CoxeterSystem.ofExchange.
+    checked: 2026-12-25
+
+thm:coxeter-braid-moves:
+  - decl: [TauCeti.braidEquivalent_of_isReduced_wordProd_eq, TauCeti.matsumoto]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for Coxeter systems. By Theorem~\ref{thm:exchange-characterisation} these are the
+      pairs with the exchange condition. Part (2) was not found.
+    checked: 2026-12-25
+
+thm:exchange-characterisation:
+  - decl: [CoxeterSystem.exchangeCondition_right, CoxeterSystem.ofExchange, CoxeterSystem.length_ofExchange]
+    source: tauceti
+    match: same
+    note: >-
+      Both implications. In ofExchange the group is given with a homomorphism from the group of
+      the Coxeter matrix whose entries are the orders of the products of two generators.
+    checked: 2026-12-25
+
+rem:deletion-condition:
+  - decl: CoxeterSystem.deletionCondition
+    source: tauceti
+    match: partial
+    note: >-
+      That a Coxeter system has the property. The converse is not stated. As on the page, it
+      follows from the characterisation by the exchange condition
+      (Theorem~\ref{thm:exchange-characterisation}).
+    checked: 2026-12-25
+
+thm:parabolic-subgroups-coxeter:
+  - decl: [CoxeterSystem.parabolic, CoxeterSystem.wordProd_mem_parabolic, CoxeterSystem.simple_mem_parabolic_of_isReduced, CoxeterSystem.simple_mem_parabolic_iff, CoxeterSystem.exists_isReduced_wordProd_eq_of_mem_parabolic, CoxeterSystem.parabolicHom_injective, CoxeterSystem.range_parabolicHom, CoxeterSystem.length_parabolicHom, CoxeterSystem.existsUnique_isMinimalCosetRep_mul, CoxeterSystem.length_mul_of_isMinimalCosetRep, CoxeterSystem.parabolicProdComplMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (2), (3), (5), and (6), and in part (1) the claim on W_I. The rest of part (1) and
+      part (4) are not stated, but they follow from the declarations on the letters of a reduced
+      word.
+    checked: 2026-12-25
+
+ex:coxeter-groups:
+  - decl: [TauCeti.dihedralGroupMulEquiv, TauCeti.dihedralHomEquiv, TauCeti.permCoxeterSystem, TauCeti.permCoxeterSystem_simple, TauCeti.permCoxeterSystem_length_eq_card_inversion, TauCeti.weylCoxeterSystem]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): a group that is generated by two elements of order 2 is the dihedral group that
+      belongs to the order of their product, where 0 stands for ∞, and the homomorphisms from a
+      dihedral group are given by its presentation. This is not written there as a Coxeter system.
+      In part (2) the symmetric groups with the length of a permutation, and in part (3) the Weyl
+      groups of reduced root systems.
+    checked: 2026-12-25
+
+def:coxeter-bilinear-form:
+  - decl: [CoxeterMatrix, CoxeterMatrix.Group]
+    match: definition
+    note: >-
+      Coxeter matrices, where the entry 0 stands for ∞, and their groups.
+    checked: 2026-12-25
+  - decl: [CoxeterMatrix.geometricForm, CoxeterMatrix.geometricForm_single_single, CoxeterMatrix.geometricReflection, CoxeterMatrix.geometricReflection_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The bilinear form and the reflections.
+    checked: 2026-12-25
+
+lem:coxeter-rank-two:
+  - decl: [CoxeterMatrix.dihedralCoeff, CoxeterMatrix.dihedralCoeff_eq_sin_div, CoxeterMatrix.dihedralCoeff_of_eq_zero, CoxeterMatrix.dihedralCoeff_nonneg, CoxeterSystem.geometricRepresentation_simple, CoxeterSystem.geometricRepresentation_alternatingWord, CoxeterSystem.rankTwo_nonnegative, CoxeterMatrix.pow_preReflection_mul_eq_one_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Parts (1) and (2) are stated for the geometric representation of a Coxeter system, which
+      takes the generators to the reflections of the page. The last declaration, for the ring ℝ
+      and the matrix with the entries 2B(e_s, e_t), says that a power of σ_sσ_t is 1 if and only
+      if m(s, t) divides the exponent, where the entry 0 stands for ∞. This is part (3).
+    checked: 2026-12-25
+
+prop:coxeter-geometric-representation:
+  - decl: [CoxeterSystem.geometricRepresentation, CoxeterSystem.geometricRepresentation_simple, CoxeterSystem.geometricForm_geometricRepresentation, CoxeterSystem.simple_injective, CoxeterSystem.orderOf_simple, CoxeterSystem.orderOf_simple_mul_simple]
+    source: tauceti
+    match: same
+    note: >-
+      Both parts. The uniqueness in part (1) is clear, because S generates the group.
+    checked: 2026-12-25
+
+thm:coxeter-root-signs:
+  - decl: [CoxeterSystem.geometricRepresentation_single_pos_iff, CoxeterSystem.geometricRepresentation_single_neg_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Both claims are stated as equivalences.
+    checked: 2026-12-25
+
+cor:coxeter-faithful:
+  - decl: CoxeterSystem.geometricRepresentation_injective
+    source: tauceti
+    match: same
+    note: >-
+      For every Coxeter system.
+    checked: 2026-12-25
+
+prop:coxeter-roots-reflections:
+  - decl: [CoxeterSystem.geometricRoots, CoxeterSystem.geometricForm_self_of_mem_geometricRoots, CoxeterSystem.neg_mem_geometricRoots_iff, CoxeterSystem.pos_or_neg_of_mem_geometricRoots, CoxeterSystem.geometricReflection_pos_of_mem_geometricRoots, CoxeterSystem.bijOn_geometricReflection_geometricRoots]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1). Parts (2), (3), and (4) were not found.
+    checked: 2026-12-25
+
+thm:finite-coxeter-groups:
+  - decl: [CoxeterSystem.finite_iff_geometricForm_posDef, CoxeterSystem.geometricRepresentation_injective, CoxeterSystem.geometricForm_geometricRepresentation, CoxeterSystem.geometricRepresentation_simple]
+    source: tauceti
+    match: general
+    note: >-
+      Without the hypothesis that S is finite: W is finite if and only if S is finite and the form
+      is positive definite. The last claim is contained in the other declarations.
+    checked: 2026-12-25
+
 # A theorem on hyperbolic manifolds of dimension three (issue 420).
 
 thm:agol-virtual-fibering:

@@ -44,6 +44,7 @@ import depgraph  # noqa: E402  (latex/tools/depgraph.py: the addresses of the gr
 import layout  # noqa: E402  (latex/tools/layout.py: the areas and their strands)
 import mathlib  # noqa: E402
 import msc  # noqa: E402
+import page_tags  # noqa: E402  (latex/tools/page_tags.py: the tags of the pages)
 import site_map  # noqa: E402
 
 GUIDES = HERE.parent / "guides.yaml"
@@ -123,6 +124,7 @@ class Tree:
             self.out.setdefault(e["source"], []).append(e)
             self.inc.setdefault(e["target"], []).append(e)
         self.nodes, self.forms_list, self.tree, self.crossref = nodes, forms, tree, crossref
+        self.tags = {stem: tag for stem, (_, tag) in page_tags.by_stem().items()}
 
     def path(self, code):
         out = []
@@ -559,8 +561,8 @@ def menu(t):
 
 
 # The dropdown under the title of every page (entry_info_markdown and entry_info_html): its
-# codes, its dependency graph and the links to its place in the dependency graph of its area
-# and in the atlas. On the MyST site its summary opens with the label of the page, which the
+# codes, its dependency graph, the links to its place in the dependency graph of its area
+# and in the atlas, and its tag, by which it is cited (latex/tools/page_tags.py). On the MyST site its summary opens with the label of the page, which the
 # theme has no other place for; on the LaTeX site and in the PDF the label is in the heading.
 # The introduction of an area has the same, with the class of the area as its label
 # (area_info_markdown and area_info_html).
@@ -601,6 +603,12 @@ def area_shown(graph, atlas):
     return f"Show this area in {graph('its full dependency graph')} or {atlas('in the atlas')}."
 
 
+def cited(link, what="page"):
+    """The line with the tag of a page, in the words of both versions: link is the tag, linked
+    to its page. The label of the page, "Page 05C35.6", can change; the tag names it for ever."""
+    return f"To cite this {what}, use its permanent tag, {link}."
+
+
 def markdown(s):
     """A title of MSC2020 in MyST markdown: its maths as $...$, the rest escaped."""
     out = []
@@ -621,23 +629,24 @@ def code_html(t, code):
     return f'<a href="{url(code)}">{esc(code)} {tex(t.title(code))}</a>'
 
 
-def info_markdown(label, codes, graph, title, links):
+def info_markdown(label, codes, graph, title, links, tag):
     """The dropdown of the MyST page with this label: codes, one to a line, the graph at the address graph,
-    and the line of links."""
+    the line of links, and the tag."""
     # A backslash at the end of a line breaks it (a hard line break of CommonMark).
     return "\n".join([f"::::{{dropdown}} Page {label} · {SUMMARY}", "\\\n".join(codes), "",
                       f":::{{iframe}} {graph}", ":width: 100%",
                       f":title: Dependency graph of {title}", ":::", "",
-                      links, "::::"])
+                      links, "", cited(f"[{tag}]({SITE_URL}{page_tags.address(tag)})"), "::::"])
 
 
-def info_html(codes, graph, title, links):
+def info_html(codes, graph, title, links, tag):
     """The same dropdown, for a LaTeX page, whose heading has the label."""
     return (f'<details class="mm-entry-info mm-fold"><summary>{SUMMARY}</summary>'
             f'<div class="mm-body"><p>{"<br>".join(codes)}</p>'
             f'<iframe src="{esc(graph)}" loading="lazy" title="Dependency graph of {esc(title)}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
-            f'<p>{links}</p></div></details>')
+            f'<p>{links}</p>'
+            f'<p>{cited(f"""<a href="{page_tags.address(tag)}">{tag}</a>""")}</p></div></details>')
 
 
 def entry_info_markdown(t, stem):
@@ -646,7 +655,8 @@ def entry_info_markdown(t, stem):
     return info_markdown(t.entries[stem]["label"], classified(t, stem, lambda c: code_markdown(t, c)),
                          depgraph.embed_url(stem), t.entries[stem]["title"],
                          shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
-                               lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})"))
+                               lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})"),
+                         t.tags[stem])
 
 
 def area_info_markdown(t, part):
@@ -657,7 +667,8 @@ def area_info_markdown(t, part):
     code = depgraph.area_code(part)
     return info_markdown(code, [code_markdown(t, code)], depgraph.area_embed_url(part), plain(t.title(code)),
                          area_shown(lambda text: f"[{text}]({depgraph.area_url(part)})",
-                                    lambda text: f"[{text}]({SITE_URL}/atlas/#area={depgraph.slug(part)})"))
+                                    lambda text: f"[{text}]({SITE_URL}/atlas/#area={depgraph.slug(part)})"),
+                         t.tags[f"{part}/00-about"])
 
 
 def crumbs_html(t, stem):
@@ -678,7 +689,8 @@ def entry_info_html(t, stem):
     return info_html(classified(t, stem, lambda c: code_html(t, c)),
                      depgraph.embed_url(stem, base=".."), t.entries[stem]["title"],
                      shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
-                           lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>'))
+                           lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>'),
+                     t.tags[stem])
 
 
 def area_info_html(t, part):
@@ -686,7 +698,8 @@ def area_info_html(t, part):
     code = depgraph.area_code(part)
     return info_html([code_html(t, code)], depgraph.area_embed_url(part, base=".."), plain(t.title(code)),
                      area_shown(lambda text: f'<a href="{esc(depgraph.area_url(part, base=".."))}">{text}</a>',
-                                lambda text: f'<a href="/atlas/#area={esc(depgraph.slug(part))}">{text}</a>'))
+                                lambda text: f'<a href="/atlas/#area={esc(depgraph.slug(part))}">{text}</a>'),
+                     t.tags[f"{part}/00-about"])
 
 
 # ---------------------------------------------------------------------------- writing

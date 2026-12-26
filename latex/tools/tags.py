@@ -19,6 +19,10 @@ Rules (also stated in AGENTS.md):
     takes the first that has room. A block is never given to another part, and
     the blocks 0-8 of the former parts to none.
 
+A page is cited by a tag of another kind, its code and keyword, as in
+05C35+triangle-removal-lemma, which is computed and not kept in the file
+(page_tags.py); its four-character tag forwards there.
+
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
     python3 tools/tags.py check     # fail if some \\label has no tag, if an
@@ -29,14 +33,20 @@ Usage:
                                     # same block, done in parallel, is merged),
                                     # if a tag is malformed or lies in a block
                                     # that no part owns, or if the tag blocks or
-                                    # the registration of the parts are wrong
+                                    # the registration of the parts are wrong, or
+                                    # if the label of a page gives it no tag, two
+                                    # pages have the same keyword, or
+                                    # latex/page-keywords.tsv or
+                                    # legacy/page-tags.tsv is wrong
     python3 tools/tags.py check --base REV
                                     # also fail unless latex/tags begins with
                                     # its lines at the commit REV, unchanged and
                                     # in order, and each tag added since REV is
                                     # in the block of its label's part (the
                                     # build: REV is the base of the pull
-                                    # request, or main before the push)
+                                    # request, or main before the push), and
+                                    # each tag of a page at REV still names a
+                                    # page (legacy/page-tags.tsv)
 """
 import re
 import subprocess
@@ -45,6 +55,7 @@ from collections import Counter
 from pathlib import Path
 
 import layout
+import page_tags
 
 ROOT = Path(__file__).resolve().parent.parent
 TAGS = ROOT / "tags"
@@ -319,10 +330,12 @@ def main():
             print(f"latex/tags has {n} tags in the block {block}, which no part of "
                   "latex/tools/layout.py (PARTS) owns: give it back to the part of those tags "
                   "(a block is never given to another part)")
-        wrong = block_errors() + layout.registration_errors()
+        now, former = page_tags.current(), page_tags.read_former()
+        wrong = (block_errors() + layout.registration_errors() + page_tags.errors(now, former)
+                 + page_tags.keyword_errors(now))
         for line in wrong:
             print(line)
-        grown = fresh = []
+        grown = fresh = lost = []
         if base:
             old = ledger_at(base)
             grown = ledger_errors(old, TAGS.read_text(encoding="utf-8").splitlines()
@@ -337,12 +350,16 @@ def main():
             fresh = new_tag_errors(old_pairs, pairs, dict(labels_in_order()))
             for line in fresh:
                 print(line)
+            lost = page_tags.lost(*page_tags.at(base), now, former)
+            for line in lost:
+                print(line)
         if (doubled or missing or twice or shared or retagged or malformed or stray or wrong
-                or grown or fresh):
+                or grown or fresh or lost):
             sys.exit(1)
         kept = (f"; it begins with the {len(old_pairs)} tags of {base} and adds "
                 f"{len(pairs) - len(old_pairs)}" if base else "")
-        print(f"All labels have tags ({len(pairs)} tags){kept}.")
+        print(f"All labels have tags ({len(pairs)} tags){kept}. {len(now)} pages have tags with a "
+              f"keyword; {len(former)} former tags of pages forward.")
         return
     if cmd != "assign":
         sys.exit(__doc__)

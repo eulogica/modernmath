@@ -294,6 +294,15 @@ test("the label of a page finds the page, then its statements, and no other page
   assert.ok(S.find(one).every((r) => r.type !== "e" || r.name === one), one);
 });
 
+test("the tags of a page find it: its code and keyword, its keyword, and its four characters", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  await S.load();
+  const row = INDEX.entries.find((e) => e[0] === "05-combinatorics/24-triangle-removal-lemma");
+  assert.deepEqual(row.slice(9), ["05C35+triangle-removal-lemma", "L06B"]);
+  for (const q of ["05C35+triangle-removal-lemma", "05c35+Triangle-removal-lemma", "triangle-removal-lemma", "L06B"])
+    assert.equal(S.find(q)[0].id, row[0], q);
+});
+
 test("the weights of a word found in a title, a name, a text or a proof are those of before", async () => {
   const { S } = boot(deployed(INDEX, TEXT));
   await S.loadText();

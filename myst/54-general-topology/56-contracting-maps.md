@@ -111,8 +111,7 @@ fixed point is unique, and the estimates of {prf:ref}`thm-banach-fixed-point`, a
 there. The method is older. For
 square roots the iteration of {prf:ref}`ex-contractions`(1) was described by Heron of Alexandria
 in the first century (Section 5 of {cite}`BufetovZavolokin2025`), and in 1890 Picard developed
-the method of successive approximations for partial differential equations {cite:p}`Picard1890`,
-soon afterwards also for ordinary ones. Caccioppoli stated the theorem in 1930 for complete
+the method of successive approximations for partial differential equations {cite:p}`Picard1890`, and in the same memoir he applied it to ordinary ones (Chapter V, pp. 197–200 of {cite}`Picard1890`). Caccioppoli stated the theorem in 1930 for complete
 metric spaces of functions, as the principle that underlies the proofs by successive
 approximation {cite:p}`Caccioppoli1930`; the theorem is therefore also called after Banach and
 Caccioppoli.

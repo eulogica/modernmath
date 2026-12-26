@@ -58,7 +58,7 @@ Let $M$ and $N$ be $kG$-modules.
 For $n\ge0$ let $S_n(G)$ be the free $k$-module with the basis $G^{n+1}$, on which $G$ acts by $g(g_0,\dots,g_n)=(gg_0,\dots,gg_n)$. Let $d_n\colon S_n(G)\to S_{n-1}(G)$ for $n\ge1$ and $\varepsilon\colon S_0(G)\to k$ be the $k$-linear maps with
 
 $$
-d_n(g_0,\dots,g_n)=\sum_{i=0}^n(-1)^i(g_0,\dots,g_{i-1},g_{i+1},\dots,g_n)\qquad\text{and}\qquad\varepsilon(g_0)=1.
+d_n(g_0,\dots,g_n)=\sum_{i=0}^n(-1)^i(g_0,\dots,g_{i-1},g_{i+1},\dots,g_n)\quad\text{and}\quad\varepsilon(g_0)=1.
 $$
 
 The complex $S(G)$ with the augmentation $\varepsilon$ is the *standard resolution*, or *bar resolution*, of the trivial $kG$-module $k$. We write
@@ -76,7 +76,10 @@ for $g_1,\dots,g_n\in G$, and $[\,]=(1)$ for $n=0$.
 The complex $S(G)$ with the augmentation $\varepsilon$ is a free resolution of the $kG$-module $k$. The elements $[g_1|\cdots|g_n]$ with $g_1,\dots,g_n\in G$ form a basis of the $kG$-module $S_n(G)$, and for $n\ge1$
 
 $$
-d_n[g_1|\cdots|g_n]=g_1[g_2|\cdots|g_n]+\sum_{i=1}^{n-1}(-1)^i[g_1|\cdots|g_ig_{i+1}|\cdots|g_n]+(-1)^n[g_1|\cdots|g_{n-1}].
+\begin{aligned}
+d_n[g_1|\cdots|g_n]={}&g_1[g_2|\cdots|g_n]+\sum_{i=1}^{n-1}(-1)^i[g_1|\cdots|g_ig_{i+1}|\cdots|g_n]\\
+&+(-1)^n[g_1|\cdots|g_{n-1}].
+\end{aligned}
 $$
 :::
 
@@ -104,7 +107,8 @@ Let $M$ be a $kG$-module.
 
    $$
    \begin{aligned}
-   d_n(m[g_1|\cdots|g_n])={}&(g_1^{-1}m)[g_2|\cdots|g_n]+\sum_{i=1}^{n-1}(-1)^im[g_1|\cdots|g_ig_{i+1}|\cdots|g_n]\\
+   d_n(m[g_1|\cdots|g_n])={}&(g_1^{-1}m)[g_2|\cdots|g_n]\\
+&+\sum_{i=1}^{n-1}(-1)^im[g_1|\cdots|g_ig_{i+1}|\cdots|g_n]\\
    &+(-1)^nm[g_1|\cdots|g_{n-1}].
    \end{aligned}
    $$
@@ -114,7 +118,8 @@ Let $M$ be a $kG$-module.
 
    $$
    \begin{aligned}
-   (\delta^nf)(g_1,\dots,g_{n+1})={}&g_1f(g_2,\dots,g_{n+1})+\sum_{i=1}^n(-1)^if(g_1,\dots,g_ig_{i+1},\dots,g_{n+1})\\
+   (\delta^nf)(g_1,\dots,g_{n+1})={}&g_1f(g_2,\dots,g_{n+1})\\
+&+\sum_{i=1}^n(-1)^if(g_1,\dots,g_ig_{i+1},\dots,g_{n+1})\\
    &+(-1)^{n+1}f(g_1,\dots,g_n).
    \end{aligned}
    $$
@@ -285,7 +290,10 @@ Let $I_G$ be the kernel of the ring homomorphism $\varepsilon\colon kG\to k$ wit
 If $\sum_ga_gg$ is in $I_G$, it equals $\sum_{g\ne1}a_g(g-1)$, because $\sum_ga_g=0$. The elements $g-1$ with $g\ne1$ are linearly independent because the elements $g$ are. For a $G$-map $\varphi$ let $D(g)=\varphi(g-1)$. The equation $gh-1=(g-1)+g(h-1)$ shows that $D(gh)=D(g)+gD(h)$. Conversely let $D$ be a crossed homomorphism. Then $D(1)=0$, and there is exactly one $k$-linear map $\varphi\colon I_G\to M$ with $\varphi(g-1)=D(g)$ for all $g$. We have
 
 $$
-\varphi(g(h-1))=\varphi((gh-1)-(g-1))=D(gh)-D(g)=gD(h)=g\varphi(h-1),
+\begin{aligned}
+\varphi(g(h-1))&=\varphi((gh-1)-(g-1))=D(gh)-D(g)\\
+&=gD(h)=g\varphi(h-1),
+\end{aligned}
 $$
 
 so $\varphi$ is a $G$-map.
@@ -404,7 +412,10 @@ $$
 So $|G|f=(-1)^n\delta^{n-1}h$ is a coboundary. For homology consider the $k$-linear maps
 
 $$
-u_n\colon C_n(G;M)\to C_{n+1}(G;M),\qquad u_n(m[g_1|\cdots|g_n])=(-1)^{n+1}\sum_{g\in G}m[g_1|\cdots|g_n|g].
+\begin{aligned}
+u_n&\colon C_n(G;M)\to C_{n+1}(G;M),\\
+u_n(m[g_1|\cdots|g_n])&=(-1)^{n+1}\sum_{g\in G}m[g_1|\cdots|g_n|g].
+\end{aligned}
 $$
 
 The same change of variables shows that $d_{n+1}\circ u_n+u_{n-1}\circ d_n$ is the multiplication by $|G|$ for $n\ge1$. So $|G|z=d_{n+1}(u_n(z))$ for every cycle $z$ of degree $n$.

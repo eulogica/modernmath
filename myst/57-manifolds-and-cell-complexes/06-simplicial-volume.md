@@ -20,7 +20,10 @@ Throughout, homology and cohomology are taken with real coefficients unless some
 Let $M$ be a closed connected oriented $n$-manifold. The *simplicial volume* of $M$ is the $\ell^1$-seminorm of its real fundamental class,
 
 $$
-\|M\|=\|[M]_{\mathbb{R}}\|=\inf\Bigl\{\sum_j|a_j|:\sum_ja_j\sigma_j\in C_n(M;\mathbb{R})\text{ is a cycle in the class }[M]_{\mathbb{R}}\Bigr\}.
+\begin{aligned}
+\|M\|&=\|[M]_{\mathbb{R}}\|\\
+&=\inf\Bigl\{\sum_j|a_j|:\sum_ja_j\sigma_j\in C_n(M;\mathbb{R})\text{ is a cycle in the class }[M]_{\mathbb{R}}\Bigr\}.
+\end{aligned}
 $$
 :::
 
@@ -195,7 +198,10 @@ For a singular simplex $\sigma\colon\Delta^n\to H$ let $\operatorname{str}(\sigm
 (1) The $i$-th face of $[x_0,\dots,x_n]$ is the straight simplex without the vertex $x_i$. So $\operatorname{str}$ is a chain map. It commutes with $\Gamma$, because the elements of $\Gamma$ are linear and commute with $r$, and it fixes the straight simplices. For $\sigma\in S_n(H)$ let
 
 $$
-h_\sigma\colon\Delta^n\times[0,1]\to H,\qquad h_\sigma(t,s)=r\bigl((1-s)\sigma(t)+s(t_0\sigma(e_0)+\dots+t_n\sigma(e_n))\bigr).
+\begin{aligned}
+h_\sigma&\colon\Delta^n\times[0,1]\to H,\\
+h_\sigma(t,s)&=r\bigl((1-s)\sigma(t)+s(t_0\sigma(e_0)+\dots+t_n\sigma(e_n))\bigr).
+\end{aligned}
 $$
 
 This is a homotopy from $\sigma$ to $\operatorname{str}(\sigma)$, and $h_\sigma\circ(\delta_i\times\mathrm{id})=h_{\sigma\circ\delta_i}$. With the affine maps $\lambda_i\colon\Delta^{n+1}\to\Delta^n\times[0,1]$ from the proof of {prf:ref}`thm-homology-homotopy-invariance` let $P(\sigma)=\sum_{i=0}^n(-1)^ih_\sigma\circ\lambda_i$. The computation in that proof gives $d\circ P+P\circ d=\operatorname{str}-\mathrm{id}$. We have $h_{g\sigma}=g\circ h_\sigma$ for $g\in\Gamma$, so $P$ commutes with $\Gamma$.
@@ -215,6 +221,14 @@ $$
 with the Riemannian metric that is given by $q$ on the tangent spaces. Let $\operatorname{Isom}(\mathbb{H}^n)$ be the group of the linear automorphisms of $\mathbb{R}^{n+1}$ that preserve $q$ and $\mathbb{H}^n$. The set $K=\{x:q(x)<0,\ x_0>0\}$ is convex, and $r(x)=x/\sqrt{-q(x)}$ is a continuous map from $K$ onto $\mathbb{H}^n$ that commutes with $\operatorname{Isom}(\mathbb{H}^n)$ and is the identity on $\mathbb{H}^n$. So {prf:ref}`prop-straightening` defines the straight simplices in $\mathbb{H}^n$. Let $v_n$ be the supremum of the volumes of the straight simplices $[x_0,\dots,x_n]$ with $x_0,\dots,x_n\in\mathbb{H}^n$, that is, of the volumes of their images. A *closed oriented hyperbolic manifold* is a closed connected oriented manifold $M=\Gamma\backslash\mathbb{H}^n$, where $\Gamma$ is a subgroup of $\operatorname{Isom}(\mathbb{H}^n)$ for which $\mathbb{H}^n\to M$ is a quotient covering map. Its volume $\operatorname{vol}(M)$ is taken for the Riemannian metric that comes from $\mathbb{H}^n$.
 :::
 
+This is the *hyperboloid model* of hyperbolic space. With the distance that belongs to its Riemannian metric, $\mathbb{H}^n$ is isometric to the ball model $\mathbb{B}^n$ of {prf:ref}`def-poincare-ball`. An isometry is the map
+
+$$
+\mathbb{B}^n\to\mathbb{H}^n,\qquad x\mapsto\Bigl(\frac{1+|x|^2}{1-|x|^2},\frac{2x}{1-|x|^2}\Bigr).
+$$
+
+So $\mathbb{H}^n$ is also isometric to the upper half-space with the hyperbolic distance ({prf:ref}`def-hyperbolic-space`), by {prf:ref}`thm-poincare-ball`. {prf:ref}`prop-hyperboloid-model` gives an isometry between $\mathbb{H}^n$ and the upper half-space, with a proof.
+
 The number $v_n$ is finite. It is the volume of a regular simplex whose vertices are points at infinity. For $n=2$ the space $\mathbb{H}^2$ is isometric to the upper half-plane of {prf:ref}`def-hyperbolic-plane`, and the area of a triangle is $\pi$ minus the sum of its angles ({prf:ref}`thm-gauss-bonnet-triangles`). The angles can be arbitrarily small, so $v_2=\pi$.
 
 :::{prf:theorem} Simplicial volume of hyperbolic manifolds
@@ -229,7 +243,7 @@ $$
 In particular $\|M\|>0$.
 :::
 
-The inequality $\|M\|\ge\operatorname{vol}(M)/v_n$ is proved below. The opposite inequality, and the facts on $v_n$ stated above, are given here without proof.
+The inequality $\|M\|\ge\operatorname{vol}(M)/v_n$ is proved below. The opposite inequality, the isometry above, and the facts on $v_n$ are given here without proof.
 
 :::{prf:proof}
 We prove that $\|M\|\ge\operatorname{vol}(M)/v_n$. Let $\omega$ be the volume form of $M$, and let $z$ be a real fundamental cycle of $M$. By {prf:ref}`prop-straightening` the cycle $\operatorname{str}(z)=\sum_ja_j\sigma_j$ is a real fundamental cycle with $\sum_j|a_j|\le\|z\|$, and the simplices $\sigma_j$ are smooth, since they are projections of straight simplices.
@@ -291,6 +305,8 @@ For $d\to\infty$ we obtain $\|\Sigma_g\|\le4g-4$.
 % history
 
 The simplicial volume was introduced by Gromov. Thurston presented it in his lecture notes, with the straightening of simplices, as Gromov's invariant of a hyperbolic manifold. The notes contain a proof that it is proportional to the volume, for a norm that is defined with measures on the space of simplices, and Gromov's proof of Mostow's rigidity theorem in dimension $3$, which uses this fact (Chapter 6 of {cite}`Thurston2002`). The first detailed proof that this norm is equal to the $\ell^1$-seminorm was given by Löh in 2006 (Section 8.9 of {cite}`Frigerio2017`). Gromov published his theory in 1982, with estimates of the volume of a Riemannian manifold from below by the simplicial volume, and with the results on degrees, products, connected sums, and amenable fundamental groups (Sections 0.2, 0.3, 1.1, 2.2, 3.1, and 3.5 of {cite}`Gromov1982`).
+
+Bridson and Haefliger define hyperbolic space by the hyperboloid model, and obtain the ball model and the half-space model from it. They show that the distance is that of the Riemannian metric (Sections I.2.4, I.2.6, I.6.7, I.6.12, and I.6.17 of {cite}`BridsonHaefliger1999`).
 
 Haagerup and Munkholm proved in 1981 that a simplex in hyperbolic space has the maximal volume if and only if it is ideal and regular (Theorem 1 of {cite}`HaagerupMunkholm1981`). This determines the constant $v_n$. The simplicial volume of a product of two surfaces of genus at least $2$ was computed by Bucher in 2008. It is $\frac32$ times the product of the simplicial volumes of the factors {cite:p}`BucherKarlsson2008`, so it lies strictly between the bounds of {prf:ref}`ex-simplicial-volume`.
 

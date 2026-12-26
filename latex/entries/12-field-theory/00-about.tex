@@ -5,7 +5,7 @@ Mathematics Subject Classification. Its pages treat the extensions of a field
 and their Galois groups, in the sub-area 12Fxx Field extensions; finite fields,
 in the sub-area 12Exx General field theory; and fields with an order or a
 topology: real closed fields, in the sub-area 12Dxx Real and complex fields,
-and ordered fields and topological fields, in the sub-area 12Jxx Topological
+and ordered fields, topological fields, and fields with a valuation, in the sub-area 12Jxx Topological
 fields. Permanent tags assigned in this area begin with B; items that already
 had a tag keep it.
 
@@ -19,8 +19,13 @@ algebraic extensions and minimal polynomials (Page~\ref{sec:algebraic-extensions
 splitting fields, algebraic closures, and normal extensions (Page~\ref{sec:normal-extensions}),
 separable extensions (Page~\ref{sec:separable-extensions}), and
 the Galois correspondence (Page~\ref{sec:galois-correspondence}). \emph{12Jxx Topological fields} treats
-ordered fields (Page~\ref{sec:ordered-fields}), and
-topological division rings and fields with absolute values (Page~\ref{sec:topological-fields}).
+ordered fields (Page~\ref{sec:ordered-fields}),
+topological division rings and fields with absolute values (Page~\ref{sec:topological-fields}),
+valuations and valuation rings (Page~\ref{sec:valuation-rings}),
+the extensions of valuations to larger fields (Page~\ref{sec:extensions-of-valuations}),
+non-Archimedean absolute values (Page~\ref{sec:non-archimedean-absolute-values}),
+the $p$-adic numbers (Page~\ref{sec:p-adic-numbers}), and
+Hensel's lemma and Henselian rings (Page~\ref{sec:henselian-rings}).
 
 The pages on field extensions build on each other in the order in which they are listed. The page on
 finite fields uses them. Conversely, its theorem on finite groups of nonzero elements of a field is used on
@@ -36,13 +41,22 @@ Associative rings and algebras (Page~\ref{sec:about-associative-rings}) and on t
 topological groups of the area
 Topological groups, Lie groups (Page~\ref{sec:about-topological-groups}).
 
+The pages on valuations, from Page~\ref{sec:valuation-rings} to Page~\ref{sec:henselian-rings}, build on
+each other in the order in which they are listed. They use the
+integral extensions (Page~\ref{sec:integral-extensions}) of the area
+Commutative algebra (Page~\ref{sec:about-commutative-algebra}), where discrete valuation rings are treated
+together with Dedekind domains (Page~\ref{sec:dedekind-domains}). The absolute values and the completions that they use
+are on Page~\ref{sec:topological-fields}.
+
 \paragraph{Conventions.} Fields are commutative; elsewhere \emph{field} is also used for what is called a division
 ring here. On
 Pages~\ref{sec:real-closed} and~\ref{sec:ordered-fields}, rings are not assumed to be
 commutative or to have an identity. On
 Page~\ref{sec:topological-fields}, rings are associative and need not be
 commutative, topological rings need not be Hausdorff, and a topological field
-is a commutative topological division ring.
+is a commutative topological division ring. Valuations are written additively: they have values in an ordered
+abelian group with an additional element $\infty$, and the elements of the valuation ring are those with a
+value of at least $0$. Page~\ref{sec:valuation-rings} gives the translation to the multiplicative notation.
 
 \history
 
@@ -71,4 +85,6 @@ Archimedean absolute value embeds into the complex numbers, with a power of the 
 are the real numbers, the complex numbers, and the quaternions \cite{Pontrjagin1932}. Jacobson treated
 the totally disconnected ones in 1936 \cite{Jacobson1936}. Page~\ref{sec:topological-fields}
 follows Bourbaki \cite{Bourbaki1989} and, for absolute values, the book of Engler and Prestel
-\cite{EnglerPrestel2005}.
+\cite{EnglerPrestel2005}. The pages on valuations follow the same book, and the books of Neukirch \cite{Neukirch1999}
+and, for the $p$-adic numbers, of Robert \cite{Robert2000}. Roquette tells the history of valuation theory up to about 1940
+\cite{Roquette2002}.
