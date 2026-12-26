@@ -2323,6 +2323,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.integral_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.intervalIntegral_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.isAddQuotientCoveringMap_coe",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/AddCircle.lean",
@@ -2395,6 +2421,32 @@
   "line": 845,
   "labels": [
    "prop:periodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.measurePreserving_mk",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.measureSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "instance",
+  "line": 66,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -9214,6 +9266,32 @@
   "line": 270,
   "labels": [
    "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoxIntegral.Box.exists_taggedPartition_isHenstock_isSubordinate_homothetic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "lem:tagged-subdivisions-of-boxes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoxIntegral.Prepartition.card_filter_mem_Icc_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoxIntegral/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "lem:tagged-subdivisions-of-boxes"
   ],
   "sha256": null,
   "group": 2,
@@ -21547,6 +21625,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CircleIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "def:circle-mean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClassGroup",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
@@ -24719,7 +24810,60 @@
   "kind": "theorem",
   "line": 284,
   "labels": [
+   "cor:complex-form-of-green-theorem",
    "thm:cauchy-goursat-rectangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.integral_boundary_rect_of_continuousOn_of_hasFDerivAt_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "cor:complex-form-of-green-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.integral_boundary_rect_of_hasFDerivAt_real_off_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "cor:complex-form-of-green-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.integral_exp_neg_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Gamma.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:integrals-of-exponentials-of-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.integral_rpow_mul_exp_neg_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Gamma.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:integrals-of-exponentials-of-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -27792,6 +27936,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.integral_hasStrictDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 657,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.isClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -29274,6 +29431,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.circleAverage_comp_comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.closedComplemented_ker_of_rightInverse",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
@@ -29557,6 +29727,19 @@
   "line": 74,
   "labels": [
    "prop:bochner-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.intervalIntegral_comp_comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 892,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
   ],
   "sha256": null,
   "group": 2,
@@ -30986,6 +31169,45 @@
   "line": 153,
   "labels": [
    "prop:homotopies-paths-of-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_diffContOnCl",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:homotopy-invariance-of-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:homotopy-invariance-of-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curveIntegral_add_curveIntegral_eq_of_hasFDerivWithinAt_off_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:homotopy-invariance-of-curve-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -33314,6 +33536,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.exists_forall_hasDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "cor:homotopy-form-of-cauchy-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "thm:poincare-lemma-for-one-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.exists_forall_hasFDerivWithinAt_of_fderivWithin_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "thm:poincare-lemma-for-one-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.hasFDerivWithinAt_curveIntegral_segment_of_hasFDerivWithinAt_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Poincare.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "thm:poincare-lemma-for-one-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.helly_theorem",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Radon.lean",
@@ -34268,6 +34542,19 @@
   "line": 467,
   "labels": [
    "lem:weierstrass-quantities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CurveIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:curve-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -54705,6 +54992,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Periodic.intervalIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Periodic.intervalIntegral_add_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Periodic.intervalIntegral_add_zsmul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Periodic.isBounded_of_continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
@@ -54738,6 +55064,19 @@
   "line": 224,
   "labels": [
    "prop:periodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Periodic.tendsto_atTop_intervalIntegral_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:integrals-of-periodic-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -58962,6 +59301,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivAt.curveIntegral_segment_source",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "lem:derivative-of-the-segment-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.curveIntegral_segment_source'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "lem:derivative-of-the-segment-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt.fst",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
@@ -59049,6 +59414,19 @@
   "line": 116,
   "labels": [
    "def:derivative-relative-to-a-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivWithinAt.curveIntegral_segment_source",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 546,
+  "labels": [
+   "lem:derivative-of-the-segment-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -65779,6 +66157,19 @@
   "line": 123,
   "labels": [
    "thm:normal-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntervalIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:integral-between-two-points"
   ],
   "sha256": null,
   "group": 2,
@@ -93321,6 +93712,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.AECover",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "structure",
+  "line": 97,
+  "labels": [
+   "def:exhausting-sequence-of-measurable-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AECover.comp_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:integrals-over-exhausting-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AECover.integrable_of_integral_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "thm:integrals-over-exhausting-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AECover.integral_tendsto_of_countably_generated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [
+   "thm:integrals-over-exhausting-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AECover.lintegral_tendsto_of_countably_generated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:integrals-over-exhausting-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.AEEqFun",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
@@ -94785,6 +95241,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.LocallyIntegrable.integrable_of_isBigO_cocompact",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Asymptotics.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:comparison-with-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.LocallyIntegrable.integrable_smul_left_of_hasCompactSupport",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
@@ -94858,6 +95327,19 @@
   "line": 122,
   "labels": [
    "prop:rules-for-locally-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrableOn.integrableOn_of_isBigO_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Asymptotics.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:comparison-with-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -101964,6 +102446,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrableOn_Iic_of_intervalIntegral_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 561,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_Ioc_of_intervalIntegral_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 608,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_Ioi_comp_rpow_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1272,
+  "labels": [
+   "cor:substitution-by-powers-and-exponentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_Ioi_deriv_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 861,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_Ioi_of_intervalIntegral_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
@@ -101997,6 +102544,19 @@
   "line": 233,
   "labels": [
    "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_comp_exp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1213,
+  "labels": [
+   "cor:substitution-by-powers-and-exponentials"
   ],
   "sha256": null,
   "group": 2,
@@ -102049,6 +102609,19 @@
   "line": 638,
   "labels": [
    "thm:bochner-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_of_intervalIntegral_norm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 541,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -102135,6 +102708,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral2_divergence_prod_of_hasFDerivAt_off_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "cor:green-theorem-for-rectangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_Iic_mul_deriv_eq_deriv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1468,
+  "labels": [
+   "thm:integration-by-parts-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_Iic_of_hasDerivAt_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1012,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_Ioi_mul_deriv_eq_deriv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1437,
+  "labels": [
+   "thm:integration-by-parts-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_Ioi_of_hasDerivAt_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 902,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_Ioi_of_hasDerivAt_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 816,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_add",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -102162,6 +102813,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_bilinear_hasDerivAt_right_eq_neg_left_of_integrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1355,
+  "labels": [
+   "thm:integration-by-parts-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_bilinear_hasDerivAt_right_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1342,
+  "labels": [
+   "thm:integration-by-parts-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_charFun_Icc",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/IntegralCharFun.lean",
@@ -102169,6 +102846,58 @@
   "line": 48,
   "labels": [
    "prop:tail-bound-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_comp_exp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1206,
+  "labels": [
+   "cor:substitution-by-powers-and-exponentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_comp_mul_deriv_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1149,
+  "labels": [
+   "thm:substitution-in-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_comp_mul_left_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1239,
+  "labels": [
+   "cor:substitution-by-powers-and-exponentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_comp_rpow_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1159,
+  "labels": [
+   "cor:substitution-by-powers-and-exponentials"
   ],
   "sha256": null,
   "group": 2,
@@ -102188,6 +102917,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_deriv_smul_comp_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1124,
+  "labels": [
+   "thm:substitution-in-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:divergence-theorem-on-boxes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:divergence-theorem-on-boxes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable_of_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "thm:divergence-theorem-on-boxes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_divergence_prod_Icc_of_hasFDerivAt_off_countable_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "cor:green-theorem-for-rectangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -102201,6 +102995,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_eq_setToFun",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -102208,6 +103015,19 @@
   "line": 191,
   "labels": [
    "ex:operators-from-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_eq_zero_of_hasDerivAt_of_integrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1099,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -102357,6 +103177,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_of_hasDerivAt_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 1088,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_posConvolution",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convolution.lean",
@@ -102484,6 +103317,45 @@
   "line": 112,
   "labels": [
    "cor:integration-of-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.intervalIntegral_tendsto_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.intervalIntegral_tendsto_integral_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 648,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.intervalIntegral_tendsto_integral_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "prop:absolutely-convergent-improper-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -104951,6 +105823,19 @@
   "line": 108,
   "labels": [
    "prop:rules-for-operators-from-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_zero_of_hasDerivAt_of_integrableOn_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "thm:fundamental-theorem-for-improper-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -136375,6 +137260,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.ContinuousOn.circleAverage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.Gamma",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
@@ -136618,6 +137516,123 @@
   "line": 632,
   "labels": [
    "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:circle-mean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_eq_circleAverage_zero_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_eq_circleIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_eq_integral_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:rules-for-circle-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.circleAverage_zero_one_congr_inv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:rules-for-circle-means"
   ],
   "sha256": null,
   "group": 2,
@@ -137308,6 +138323,19 @@
   "line": 62,
   "labels": [
    "thm:frobenius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.norm_circleAverage_le_circleAverage_norm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "prop:rules-for-circle-means"
   ],
   "sha256": null,
   "group": 2,
@@ -163253,6 +164281,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TorusIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:torus-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TotallyBounded",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -181264,7 +182305,73 @@
   "kind": "def",
   "line": 125,
   "labels": [
+   "def:curve-integral",
    "def:path-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "curveIntegralFun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:curve-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "curveIntegral_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:rules-for-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "curveIntegral_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "prop:rules-for-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "curveIntegral_symm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:rules-for-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "curveIntegral_trans",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:rules-for-curve-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -183318,6 +184425,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_eq_const_mul_intervalIntegral_of_ae_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_const_mul_intervalIntegral_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_const_mul_intervalIntegral_of_nonneg_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:second-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_const_mul_intervalIntegral_of_nonneg_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:second-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_const_mul_setIntegral_of_ae_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_const_mul_setIntegral_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_interval_average",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalAverage.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_extension_norm_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -183599,6 +184797,32 @@
   "line": 419,
   "labels": [
    "thm:fodor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:second-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:second-mean-value-theorem-for-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -187339,6 +188563,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integrableOn_exp_neg_smul_of_isBigO_exp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/ExpDecay.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:comparison-with-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integrableOn_peak_smul_of_integrableOn_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:integrals-against-peak-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "integrable_cfc",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
@@ -187346,6 +188596,19 @@
   "line": 98,
   "labels": [
    "prop:functional-calculus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integrable_of_isBigO_exp_neg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/ExpDecay.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:comparison-with-integrable-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -187405,6 +188668,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integral_exp_neg_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Gamma.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:integrals-of-exponentials-of-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "integral_gaussian",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
@@ -187412,6 +188688,19 @@
   "line": 210,
   "labels": [
    "ex:polar-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_rpow_mul_exp_neg_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Gamma.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:integrals-of-exponentials-of-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -187673,6 +188962,448 @@
   "line": 74,
   "labels": [
    "thm:intermediate-value-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "def",
+  "line": 681,
+  "labels": [
+   "def:integral-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.continuousOn_primitive_interval'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integrableOn_deriv_right_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1223,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "lemma",
+  "line": 351,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integrable_deriv_smul_comp_iff_of_deriv_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "lemma",
+  "line": 414,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 798,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_add_adjacent_intervals",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 1116,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_comp_mul_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 990,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_comp_neg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 1080,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_of_contDiffOn_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/ContDiff.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_smul_comp'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "thm:substitution-rule-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_smul_comp''",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:substitution-rule-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_smul_comp'''",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:substitution-rule-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_smul_comp_of_deriv_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_deriv_smul_comp_of_deriv_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1150,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1155,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1118,
+  "labels": [
+   "thm:second-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_hasDerivAt_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 726,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 896,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_hasDerivWithinAt_of_tendsto_ae_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 858,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_hasFDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 690,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 1383,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_mono_ae_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 1444,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:integration-by-parts-on-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_same",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 705,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 821,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:integration-by-parts-on-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_smul_deriv_eq_deriv_smul_of_hasDeriv_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:integration-by-parts-on-an-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_sub_linear_isLittleO_of_tendsto_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "thm:first-fundamental-theorem-of-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.integral_symm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 708,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.norm_integral_le_abs_integral_norm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 767,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.norm_integral_le_of_norm_le_const_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "prop:rules-for-integrals-between-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+  "kind": "theorem",
+  "line": 1070,
+  "labels": [
+   "lem:increments-bounded-by-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -195635,6 +197366,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_curveIntegral_segment_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:rules-for-curve-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_eq_iInf_iff_real_inner_le_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
@@ -195713,12 +197457,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_sub_le_integral_of_norm_deriv_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "cor:displacement-and-speed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_sub_le_mul_volume_of_norm_deriv_le_of_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean",
   "kind": "lemma",
   "line": 85,
   "labels": [
+   "cor:displacement-and-speed",
    "thm:mean-value-inequality",
    "thm:mean-value-inequality-normed"
   ],
@@ -195747,6 +197505,19 @@
   "line": 429,
   "labels": [
    "prop:polarization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_torusIntegral_le_of_norm_le_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:rules-for-torus-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -199708,6 +201479,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "sub_isBigO_norm_rpow_add_one_of_fderiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "cor:displacement-and-speed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "sub_smul_dslope",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/DSlope.lean",
@@ -199845,6 +201629,32 @@
   "line": 226,
   "labels": [
    "thm:character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sum_trapezoidal_error_adjacent_intervals",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:rules-for-trapezoidal-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sum_trapezoidal_integral_adjacent_intervals",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:rules-for-trapezoidal-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -200567,6 +202377,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_integral_comp_smul_smul_of_integrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:dilations-of-an-integrable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_integral_comp_smul_smul_of_integrable'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:dilations-of-an-integrable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_integral_exp_inner_smul_cocompact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean",
@@ -200574,6 +202410,19 @@
   "line": 179,
   "labels": [
    "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_integral_peak_smul_of_integrable_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:integrals-against-peak-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -200731,6 +202580,58 @@
   "line": 139,
   "labels": [
    "prop:order-topology-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_setIntegral_peak_smul_of_integrableOn_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:integrals-against-peak-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "thm:powers-with-a-unique-maximum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_integrableOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "thm:powers-with-a-unique-maximum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_setIntegral_pow_smul_of_unique_maximum_of_isCompact_of_measure_nhdsWithin_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/PeakFunction.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:powers-with-a-unique-maximum"
   ],
   "sha256": null,
   "group": 2,
@@ -201167,6 +203068,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "torusIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:torus-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusIntegral_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:rules-for-torus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusIntegral_dim1",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:rules-for-torus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusIntegral_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:rules-for-torus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusIntegral_succ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:rules-for-torus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusIntegral_succAbove",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:rules-for-torus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "torusMap",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/TorusIntegral.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:torus-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "totallyBounded_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -201409,6 +203401,84 @@
   "line": 143,
   "labels": [
    "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_error",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:trapezoidal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_error_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:error-of-the-trapezoidal-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_error_le_of_c2",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:error-of-the-trapezoidal-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:trapezoidal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_integral_ext",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:rules-for-trapezoidal-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trapezoidal_integral_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:rules-for-trapezoidal-sums"
   ],
   "sha256": null,
   "group": 2,
