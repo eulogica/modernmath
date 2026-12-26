@@ -21,7 +21,7 @@ additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
 [Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
 [Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
 the [additive energy](#sec-additive-energy), and [sets of very small doubling](#sec-very-small-doubling). Another page treats
-[subset sums and dissociated sets](#sec-subset-sums), the sets whose subset sums are all different. In the sub-area 11Exx Forms and linear algebraic groups they treat
+[subset sums and dissociated sets](#sec-subset-sums), the sets whose subset sums are all different. In the sub-area 11Exx Forms and linear algebraic groups the pages treat
 [sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
 treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
 quadratic field.
