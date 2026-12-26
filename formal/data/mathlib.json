@@ -14935,6 +14935,14 @@
    "start": 274,
    "kind": "theorem"
   },
+  "Complex.tendsto_pow_exp_of_isLittleO_sub_add_div": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+   "line": 371,
+   "end": 380,
+   "start": 370,
+   "kind": "lemma"
+  },
   "Complex.tendsto_self_mul_Gamma_nhds_zero": {
    "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
@@ -58536,6 +58544,14 @@
    "start": 485,
    "kind": "def"
   },
+  "MeasureTheory.HasPDF": {
+   "file": "Mathlib/Probability/Density.lean",
+   "module": "Mathlib.Probability.Density",
+   "line": 65,
+   "end": 69,
+   "start": 61,
+   "kind": "class"
+  },
   "MeasureTheory.Integrable": {
    "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
    "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
@@ -59998,6 +60014,14 @@
    "start": 615,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.eq_infinitePi": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 384,
+   "end": 399,
+   "start": 382,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.eq_of_ae_eq": {
    "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
    "module": "Mathlib.MeasureTheory.Measure.OpenPos",
@@ -60116,6 +60140,14 @@
    "line": 464,
    "end": 471,
    "start": 463,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.ext_of_complexMGF_eq": {
+   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+   "module": "Mathlib.Probability.Moments.ComplexMGF",
+   "line": 320,
+   "end": 334,
+   "start": 317,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.ext_of_generateFrom_of_iUnion": {
@@ -60251,6 +60283,70 @@
    "line": 139,
    "end": 202,
    "start": 139,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 354,
+   "end": 358,
+   "start": 348,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.infinitePi_eq_pi": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 506,
+   "end": 509,
+   "start": 506,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.infinitePi_map_pi": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 481,
+   "end": 490,
+   "start": 481,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi_map_piCurry": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 534,
+   "end": 537,
+   "start": 534,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi_map_restrict'": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 412,
+   "end": 419,
+   "start": 412,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.infinitePi_pi": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 401,
+   "end": 410,
+   "start": 401,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi_pi_of_countable": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 421,
+   "end": 446,
+   "start": 421,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.infinitePi_singleton": {
+   "file": "Mathlib/Probability/ProductMeasure.lean",
+   "module": "Mathlib.Probability.ProductMeasure",
+   "line": 456,
+   "end": 458,
+   "start": 455,
    "kind": "lemma"
   },
   "MeasureTheory.Measure.innerRegularWRT_preimage_one_hasCompactSupport_measure_ne_top_of_group": {
@@ -61245,12 +61341,36 @@
    "start": 176,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.tilted": {
+   "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tilted",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "def"
+  },
   "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub": {
    "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
    "module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub",
    "line": 119,
    "end": 124,
    "start": 117,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.toPMF": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 307,
+   "end": 315,
+   "start": 304,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.toPMF_toMeasure": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 323,
+   "end": 326,
+   "start": 322,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.toSphere": {
@@ -61276,6 +61396,14 @@
    "end": 90,
    "start": 87,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.uniformOfFinset": {
+   "file": "Mathlib/Probability/Distributions/Uniform.lean",
+   "module": "Mathlib.Probability.Distributions.Uniform",
+   "line": 202,
+   "end": 203,
+   "start": 201,
+   "kind": "def"
   },
   "MeasureTheory.Measure.univ_pi_Ioo_ae_eq_Icc": {
    "file": "Mathlib/MeasureTheory/Constructions/Pi.lean",
@@ -62766,6 +62894,14 @@
    "line": 51,
    "end": 53,
    "start": 51,
+   "kind": "lemma"
+  },
+  "MeasureTheory.absolutelyContinuous_tilted": {
+   "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tilted",
+   "line": 284,
+   "end": 292,
+   "start": 284,
    "kind": "lemma"
   },
   "MeasureTheory.addContent_biUnion_le": {
@@ -64712,6 +64848,14 @@
    "start": 705,
    "kind": "theorem"
   },
+  "MeasureTheory.isProbabilityMeasure_tilted": {
+   "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tilted",
+   "line": 127,
+   "end": 137,
+   "start": 127,
+   "kind": "lemma"
+  },
   "MeasureTheory.isProjectiveLimit_projectiveLimit": {
    "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
    "module": "Mathlib.MeasureTheory.Constructions.KolmogorovExtension",
@@ -65830,6 +65974,54 @@
    "start": 981,
    "kind": "theorem"
   },
+  "MeasureTheory.pdf": {
+   "file": "Mathlib/Probability/Density.lean",
+   "module": "Mathlib.Probability.Density",
+   "line": 122,
+   "end": 124,
+   "start": 120,
+   "kind": "def"
+  },
+  "MeasureTheory.pdf.IsUniform": {
+   "file": "Mathlib/Probability/Distributions/Uniform.lean",
+   "module": "Mathlib.Probability.Distributions.Uniform",
+   "line": 59,
+   "end": 60,
+   "start": 57,
+   "kind": "def"
+  },
+  "MeasureTheory.pdf.IsUniform.integral_eq": {
+   "file": "Mathlib/Probability/Distributions/Uniform.lean",
+   "module": "Mathlib.Probability.Distributions.Uniform",
+   "line": 160,
+   "end": 165,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "MeasureTheory.pdf.integrable_pdf_smul_iff": {
+   "file": "Mathlib/Probability/Density.lean",
+   "module": "Mathlib.Probability.Density",
+   "line": 201,
+   "end": 207,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "MeasureTheory.pdf.integral_pdf_smul": {
+   "file": "Mathlib/Probability/Density.lean",
+   "module": "Mathlib.Probability.Density",
+   "line": 212,
+   "end": 216,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "MeasureTheory.pdf.lintegral_pdf_mul": {
+   "file": "Mathlib/Probability/Density.lean",
+   "module": "Mathlib.Probability.Density",
+   "line": 193,
+   "end": 197,
+   "start": 192,
+   "kind": "theorem"
+  },
   "MeasureTheory.prod_withDensity": {
    "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
    "module": "Mathlib.MeasureTheory.Measure.WithDensity",
@@ -66370,6 +66562,14 @@
    "end": 805,
    "start": 784,
    "kind": "theorem"
+  },
+  "MeasureTheory.tilted_absolutelyContinuous": {
+   "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Tilted",
+   "line": 281,
+   "end": 282,
+   "start": 281,
+   "kind": "lemma"
   },
   "MeasureTheory.toReal_rnDeriv_map": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
@@ -79078,6 +79278,62 @@
    "start": 251,
    "kind": "def"
   },
+  "PMF": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 48,
+   "end": 49,
+   "start": 46,
+   "kind": "def"
+  },
+  "PMF.integral_eq_tsum": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Integrals.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Integrals",
+   "line": 33,
+   "end": 46,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "PMF.support_countable": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "PMF.toMeasure": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 216,
+   "end": 217,
+   "start": 214,
+   "kind": "def"
+  },
+  "PMF.toMeasure_apply_singleton": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 231,
+   "end": 233,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "PMF.toMeasure_injective": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 266,
+   "end": 270,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "PMF.toMeasure_toPMF": {
+   "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+   "module": "Mathlib.Probability.ProbabilityMassFunction.Basic",
+   "line": 344,
+   "end": 346,
+   "start": 343,
+   "kind": "theorem"
+  },
   "PSet": {
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
@@ -83701,6 +83957,206 @@
    "start": 563,
    "kind": "def"
   },
+  "ProbabilityTheory.HasGaussianLaw": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def",
+   "line": 33,
+   "end": 37,
+   "start": 30,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence",
+   "line": 261,
+   "end": 266,
+   "start": 259,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence",
+   "line": 192,
+   "end": 214,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasLaw": {
+   "file": "Mathlib/Probability/HasLaw.lean",
+   "module": "Mathlib.Probability.HasLaw",
+   "line": 42,
+   "end": 44,
+   "start": 37,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.HasLaw.integrable_comp": {
+   "file": "Mathlib/Probability/HasLaw.lean",
+   "module": "Mathlib.Probability.HasLaw",
+   "line": 165,
+   "end": 168,
+   "start": 164,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasLaw.integral_comp": {
+   "file": "Mathlib/Probability/HasLaw.lean",
+   "module": "Mathlib.Probability.HasLaw",
+   "line": 174,
+   "end": 178,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasLaw.lintegral_comp": {
+   "file": "Mathlib/Probability/HasLaw.lean",
+   "module": "Mathlib.Probability.HasLaw",
+   "line": 180,
+   "end": 183,
+   "start": 180,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 597,
+   "end": 599,
+   "start": 588,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF.add": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 711,
+   "end": 715,
+   "start": 711,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF.add_of_indepFun": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 717,
+   "end": 734,
+   "start": 717,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF.const_mul": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 676,
+   "end": 679,
+   "start": 676,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF.measure_ge_le": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 695,
+   "end": 698,
+   "start": 694,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 771,
+   "end": 775,
+   "start": 770,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IdentDistrib": {
+   "file": "Mathlib/Probability/IdentDistrib.lean",
+   "module": "Mathlib.Probability.IdentDistrib",
+   "line": 68,
+   "end": 73,
+   "start": 65,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.IdentDistrib.comp": {
+   "file": "Mathlib/Probability/IdentDistrib.lean",
+   "module": "Mathlib.Probability.IdentDistrib",
+   "line": 106,
+   "end": 108,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IdentDistrib.integrable_iff": {
+   "file": "Mathlib/Probability/IdentDistrib.lean",
+   "module": "Mathlib.Probability.IdentDistrib",
+   "line": 236,
+   "end": 238,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IdentDistrib.integral_eq": {
+   "file": "Mathlib/Probability/IdentDistrib.lean",
+   "module": "Mathlib.Probability.IdentDistrib",
+   "line": 182,
+   "end": 198,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.cgf_add": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 312,
+   "end": 319,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.covariance_eq_zero": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 326,
+   "end": 334,
+   "start": 326,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure": {
+   "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.Basic",
+   "line": 186,
+   "end": 191,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.integrable_bilin": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 177,
+   "end": 186,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.integrable_exp_mul_add": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 343,
+   "end": 348,
+   "start": 343,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.integrable_mul": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 357,
+   "end": 361,
+   "start": 356,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.integral_bilin": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 313,
+   "end": 326,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 404,
+   "end": 407,
+   "start": 404,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
    "module": "Mathlib.Probability.Independence.Basic",
@@ -83708,6 +84164,157 @@
    "end": 1124,
    "start": 1119,
    "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.mgf_add": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 296,
+   "end": 301,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IndepFun.variance_sum": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 441,
+   "end": 464,
+   "start": 439,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.IsGaussian": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
+   "line": 44,
+   "end": 46,
+   "start": 43,
+   "kind": "class"
+  },
+  "ProbabilityTheory.IsGaussian.charFunDual_eq'": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.CharFun",
+   "line": 60,
+   "end": 65,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.exists_integrable_exp_sq": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
+   "line": 162,
+   "end": 175,
+   "start": 160,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q5445112",
+     "Fernique's theorem"
+    ]
+   ]
+  },
+  "ProbabilityTheory.IsGaussian.ext_covarianceBilinDual": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.CharFun",
+   "line": 121,
+   "end": 125,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.integrable_id": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
+   "line": 205,
+   "end": 206,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.integral_dual": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
+   "line": 211,
+   "end": 212,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.map_rotation_eq_self": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
+   "line": 251,
+   "end": 255,
+   "start": 249,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.memLp_dual": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
+   "line": 122,
+   "end": 128,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsGaussian.memLp_id": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Fernique",
+   "line": 185,
+   "end": 202,
+   "start": 183,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsSetBernoulli": {
+   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+   "module": "Mathlib.Probability.Distributions.SetBernoulli",
+   "line": 167,
+   "end": 167,
+   "start": 165,
+   "kind": "abbrev"
+  },
+  "ProbabilityTheory.bernoulliMeasure": {
+   "file": "Mathlib/Probability/Distributions/Bernoulli.lean",
+   "module": "Mathlib.Probability.Distributions.Bernoulli",
+   "line": 45,
+   "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
+  "ProbabilityTheory.betaMeasure": {
+   "file": "Mathlib/Probability/Distributions/Beta.lean",
+   "module": "Mathlib.Probability.Distributions.Beta",
+   "line": 133,
+   "end": 134,
+   "start": 133,
+   "kind": "def"
+  },
+  "ProbabilityTheory.binomial": {
+   "file": "Mathlib/Probability/Distributions/Binomial.lean",
+   "module": "Mathlib.Probability.Distributions.Binomial",
+   "line": 56,
+   "end": 56,
+   "start": 54,
+   "kind": "def"
+  },
+  "ProbabilityTheory.binomial_one_eq_bernoulliMeasure": {
+   "file": "Mathlib/Probability/Distributions/Binomial.lean",
+   "module": "Mathlib.Probability.Distributions.Binomial",
+   "line": 126,
+   "end": 131,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.binomial_real_singleton": {
+   "file": "Mathlib/Probability/Distributions/Binomial.lean",
+   "module": "Mathlib.Probability.Distributions.Binomial",
+   "line": 83,
+   "end": 85,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.cauchyMeasure": {
+   "file": "Mathlib/Probability/Distributions/Cauchy.lean",
+   "module": "Mathlib.Probability.Distributions.Cauchy",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
   },
   "ProbabilityTheory.cdf": {
    "file": "Mathlib/Probability/CDF.lean",
@@ -83725,6 +84332,14 @@
    "start": 84,
    "kind": "lemma"
   },
+  "ProbabilityTheory.cdf_expMeasure_eq": {
+   "file": "Mathlib/Probability/Distributions/Exponential.lean",
+   "module": "Mathlib.Probability.Distributions.Exponential",
+   "line": 165,
+   "end": 172,
+   "start": 164,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.cdf_measure_stieltjesFunction": {
    "file": "Mathlib/Probability/CDF.lean",
    "module": "Mathlib.Probability.CDF",
@@ -83732,6 +84347,70 @@
    "end": 105,
    "start": 99,
    "kind": "lemma"
+  },
+  "ProbabilityTheory.centralMoment": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "def"
+  },
+  "ProbabilityTheory.cgf": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 129,
+   "end": 130,
+   "start": 128,
+   "kind": "def"
+  },
+  "ProbabilityTheory.charFun_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 483,
+   "end": 488,
+   "start": 481,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.charFun_inv_sqrt_mul_sum": {
+   "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+   "module": "Mathlib.Probability.CentralLimitTheorem",
+   "line": 54,
+   "end": 61,
+   "start": 54,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.charFun_map_cast_poissonMeasure": {
+   "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.Basic",
+   "line": 140,
+   "end": 156,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.charFun_multivariateGaussian": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+   "line": 245,
+   "end": 248,
+   "start": 245,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.complexMGF": {
+   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+   "module": "Mathlib.Probability.Moments.ComplexMGF",
+   "line": 72,
+   "end": 72,
+   "start": 72,
+   "kind": "def"
+  },
+  "ProbabilityTheory.complexMGF_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 477,
+   "end": 479,
+   "start": 475,
+   "kind": "theorem"
   },
   "ProbabilityTheory.cond": {
    "file": "Mathlib/Probability/ConditionalProbability.lean",
@@ -83767,6 +84446,246 @@
     ]
    ]
   },
+  "ProbabilityTheory.convex_integrableExpSet": {
+   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+   "module": "Mathlib.Probability.Moments.IntegrableExpMul",
+   "line": 121,
+   "end": 134,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 46,
+   "end": 47,
+   "start": 44,
+   "kind": "def"
+  },
+  "ProbabilityTheory.covarianceBilinDual": {
+   "file": "Mathlib/Probability/Moments/CovarianceBilinDual.lean",
+   "module": "Mathlib.Probability.Moments.CovarianceBilinDual",
+   "line": 244,
+   "end": 245,
+   "start": 244,
+   "kind": "def"
+  },
+  "ProbabilityTheory.covarianceBilinDual_apply": {
+   "file": "Mathlib/Probability/Moments/CovarianceBilinDual.lean",
+   "module": "Mathlib.Probability.Moments.CovarianceBilinDual",
+   "line": 337,
+   "end": 344,
+   "start": 337,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_add_const_left": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 91,
+   "end": 96,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_add_left": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 115,
+   "end": 124,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_comm": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 77,
+   "end": 80,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_const_mul_left": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 138,
+   "end": 139,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_eq_sub": {
+   "file": "Mathlib/Probability/Moments/Covariance.lean",
+   "module": "Mathlib.Probability.Moments.Covariance",
+   "line": 56,
+   "end": 68,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.covariance_eval_multivariateGaussian": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+   "line": 209,
+   "end": 215,
+   "start": 209,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.deriv_cgf_zero": {
+   "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+   "module": "Mathlib.Probability.Moments.MGFAnalytic",
+   "line": 200,
+   "end": 201,
+   "start": 200,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.differentiableOn_complexMGF": {
+   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+   "module": "Mathlib.Probability.Moments.ComplexMGF",
+   "line": 177,
+   "end": 182,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.eqOn_complexMGF_of_mgf'": {
+   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+   "module": "Mathlib.Probability.Moments.ComplexMGF",
+   "line": 271,
+   "end": 296,
+   "start": 265,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.evariance": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 58,
+   "end": 58,
+   "start": 56,
+   "kind": "def"
+  },
+  "ProbabilityTheory.evariance_eq_zero_iff": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 181,
+   "end": 184,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.exists_hasLaw_indepFun": {
+   "file": "Mathlib/Probability/HasLawExists.lean",
+   "module": "Mathlib.Probability.HasLawExists",
+   "line": 34,
+   "end": 46,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.exists_iid": {
+   "file": "Mathlib/Probability/HasLawExists.lean",
+   "module": "Mathlib.Probability.HasLawExists",
+   "line": 48,
+   "end": 52,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.exists_integrable_exp_sq_of_map_rotation_eq_self": {
+   "file": "Mathlib/Probability/Distributions/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Fernique",
+   "line": 592,
+   "end": 614,
+   "start": 590,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.expMeasure": {
+   "file": "Mathlib/Probability/Distributions/Exponential.lean",
+   "module": "Mathlib.Probability.Distributions.Exponential",
+   "line": 96,
+   "end": 96,
+   "start": 96,
+   "kind": "def"
+  },
+  "ProbabilityTheory.gammaMeasure": {
+   "file": "Mathlib/Probability/Distributions/Gamma.lean",
+   "module": "Mathlib.Probability.Distributions.Gamma",
+   "line": 128,
+   "end": 129,
+   "start": 128,
+   "kind": "def"
+  },
+  "ProbabilityTheory.gammaPDFReal": {
+   "file": "Mathlib/Probability/Distributions/Gamma.lean",
+   "module": "Mathlib.Probability.Distributions.Gamma",
+   "line": 45,
+   "end": 46,
+   "start": 45,
+   "kind": "def"
+  },
+  "ProbabilityTheory.gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 222,
+   "end": 223,
+   "start": 222,
+   "kind": "def"
+  },
+  "ProbabilityTheory.gaussianReal_add_const": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 385,
+   "end": 387,
+   "start": 383,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 653,
+   "end": 660,
+   "start": 653,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.gaussianReal_const_mul": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 403,
+   "end": 405,
+   "start": 401,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.gaussian_charFunDual_congr": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.CharFun",
+   "line": 87,
+   "end": 118,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.geometricMeasure": {
+   "file": "Mathlib/Probability/Distributions/Geometric.lean",
+   "module": "Mathlib.Probability.Distributions.Geometric",
+   "line": 52,
+   "end": 56,
+   "start": 51,
+   "kind": "def"
+  },
+  "ProbabilityTheory.geometricMeasure_singleton": {
+   "file": "Mathlib/Probability/Distributions/Geometric.lean",
+   "module": "Mathlib.Probability.Distributions.Geometric",
+   "line": 71,
+   "end": 73,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.hasFPowerSeriesAt_mgf": {
+   "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+   "module": "Mathlib.Probability.Moments.MGFAnalytic",
+   "line": 123,
+   "end": 128,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc": {
+   "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+   "module": "Mathlib.Probability.Moments.SubGaussian",
+   "line": 850,
+   "end": 856,
+   "start": 849,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.iIndep": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
    "module": "Mathlib.Probability.Independence.Basic",
@@ -83791,6 +84710,30 @@
    "start": 667,
    "kind": "lemma"
   },
+  "ProbabilityTheory.iIndepFun.hasGaussianLaw": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence",
+   "line": 171,
+   "end": 189,
+   "start": 170,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.iIndepFun.integral_prod_eq_prod_integral": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 469,
+   "end": 472,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.iIndepFun_iff_map_fun_eq_infinitePi_map": {
+   "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+   "module": "Mathlib.Probability.Independence.InfinitePi",
+   "line": 100,
+   "end": 103,
+   "start": 99,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
    "module": "Mathlib.Probability.Independence.Basic",
@@ -83798,6 +84741,14 @@
    "end": 657,
    "start": 651,
    "kind": "theorem"
+  },
+  "ProbabilityTheory.iIndepFun_infinitePi": {
+   "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+   "module": "Mathlib.Probability.Independence.InfinitePi",
+   "line": 124,
+   "end": 130,
+   "start": 122,
+   "kind": "lemma"
   },
   "ProbabilityTheory.iIndepSet": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -83839,6 +84790,190 @@
    "start": 509,
    "kind": "theorem"
   },
+  "ProbabilityTheory.integrableExpSet": {
+   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+   "module": "Mathlib.Probability.Moments.IntegrableExpMul",
+   "line": 114,
+   "end": 115,
+   "start": 113,
+   "kind": "def"
+  },
+  "ProbabilityTheory.integrable_cexp_mul_of_re_mem_integrableExpSet": {
+   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+   "module": "Mathlib.Probability.Moments.IntegrableExpMul",
+   "line": 549,
+   "end": 554,
+   "start": 549,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet": {
+   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+   "module": "Mathlib.Probability.Moments.IntegrableExpMul",
+   "line": 462,
+   "end": 469,
+   "start": 460,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.integral_cauchyPDFReal_eq_one": {
+   "file": "Mathlib/Probability/Distributions/Cauchy.lean",
+   "module": "Mathlib.Probability.Distributions.Cauchy",
+   "line": 95,
+   "end": 100,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.integral_id_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 537,
+   "end": 542,
+   "start": 535,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.integral_id_multivariateGaussian": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+   "line": 188,
+   "end": 192,
+   "start": 187,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.integral_of_hasLaw_binomial": {
+   "file": "Mathlib/Probability/Distributions/Binomial.lean",
+   "module": "Mathlib.Probability.Distributions.Binomial",
+   "line": 185,
+   "end": 198,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.integral_tilted_mul_self": {
+   "file": "Mathlib/Probability/Moments/Tilted.lean",
+   "module": "Mathlib.Probability.Moments.Tilted",
+   "line": 131,
+   "end": 135,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.isGaussian_conv": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
+   "line": 210,
+   "end": 220,
+   "start": 210,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.isGaussian_iff_charFunDual_eq": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
+   "line": 170,
+   "end": 180,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.isGaussian_iff_gaussian_charFunDual": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.CharFun",
+   "line": 70,
+   "end": 85,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.isGaussian_map": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
+   "line": 137,
+   "end": 138,
+   "start": 136,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.iteratedDeriv_complexMGF": {
+   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+   "module": "Mathlib.Probability.Moments.ComplexMGF",
+   "line": 223,
+   "end": 229,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.iteratedDeriv_mgf_zero": {
+   "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+   "module": "Mathlib.Probability.Moments.MGFAnalytic",
+   "line": 92,
+   "end": 94,
+   "start": 91,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.lintegral_betaPDF_eq_one": {
+   "file": "Mathlib/Probability/Distributions/Beta.lean",
+   "module": "Mathlib.Probability.Distributions.Beta",
+   "line": 109,
+   "end": 127,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.lintegral_gammaPDF_eq_one": {
+   "file": "Mathlib/Probability/Distributions/Gamma.lean",
+   "module": "Mathlib.Probability.Distributions.Gamma",
+   "line": 102,
+   "end": 120,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun": {
+   "file": "Mathlib/Probability/Independence/Integration.lean",
+   "module": "Mathlib.Probability.Independence.Integration",
+   "line": 109,
+   "end": 114,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.lintegral_paretoPDF_eq_one": {
+   "file": "Mathlib/Probability/Distributions/Pareto.lean",
+   "module": "Mathlib.Probability.Distributions.Pareto",
+   "line": 96,
+   "end": 111,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.map_ncard_setBernoulli_real_singleton": {
+   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+   "module": "Mathlib.Probability.Distributions.SetBernoulli",
+   "line": 127,
+   "end": 141,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.meas_ge_le_variance_div_sq": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 415,
+   "end": 422,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.measure_ge_le_exp_mul_mgf": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 433,
+   "end": 452,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.measure_le_le_exp_mul_mgf": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 455,
+   "end": 462,
+   "start": 454,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self": {
+   "file": "Mathlib/Probability/Distributions/Fernique.lean",
+   "module": "Mathlib.Probability.Distributions.Fernique",
+   "line": 117,
+   "end": 159,
+   "start": 115,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.measure_limsup_eq_one": {
    "file": "Mathlib/Probability/BorelCantelli.lean",
    "module": "Mathlib.Probability.BorelCantelli",
@@ -83855,6 +84990,70 @@
    "start": 287,
    "kind": "theorem"
   },
+  "ProbabilityTheory.memLp_id_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 577,
+   "end": 578,
+   "start": 575,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.memLp_of_mem_interior_integrableExpSet": {
+   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+   "module": "Mathlib.Probability.Moments.IntegrableExpMul",
+   "line": 528,
+   "end": 536,
+   "start": 526,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.memLp_tilted_mul": {
+   "file": "Mathlib/Probability/Moments/Tilted.lean",
+   "module": "Mathlib.Probability.Moments.Tilted",
+   "line": 139,
+   "end": 154,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.mgf": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
+  },
+  "ProbabilityTheory.mgf_add_const": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 251,
+   "end": 252,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.mgf_const_mul": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 243,
+   "end": 243,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.mgf_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 492,
+   "end": 497,
+   "start": 490,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.moment": {
+   "file": "Mathlib/Probability/Moments/Basic.lean",
+   "module": "Mathlib.Probability.Moments.Basic",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "def"
+  },
   "ProbabilityTheory.monotone_cdf": {
    "file": "Mathlib/Probability/CDF.lean",
    "module": "Mathlib.Probability.CDF",
@@ -83863,6 +85062,101 @@
    "start": 71,
    "kind": "lemma"
   },
+  "ProbabilityTheory.multivariateGaussian": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+   "line": 165,
+   "end": 167,
+   "start": 165,
+   "kind": "def"
+  },
+  "ProbabilityTheory.paretoMeasure": {
+   "file": "Mathlib/Probability/Distributions/Pareto.lean",
+   "module": "Mathlib.Probability.Distributions.Pareto",
+   "line": 118,
+   "end": 119,
+   "start": 117,
+   "kind": "def"
+  },
+  "ProbabilityTheory.poissonMeasure": {
+   "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.Basic",
+   "line": 40,
+   "end": 41,
+   "start": 40,
+   "kind": "def"
+  },
+  "ProbabilityTheory.poissonMeasure_conv_poissonMeasure": {
+   "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.Basic",
+   "line": 173,
+   "end": 177,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.poissonMeasure_singleton": {
+   "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.Basic",
+   "line": 49,
+   "end": 51,
+   "start": 49,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posSemidef_covariance": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 320,
+   "end": 324,
+   "start": 320,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.setBernoulli": {
+   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+   "module": "Mathlib.Probability.Distributions.SetBernoulli",
+   "line": 44,
+   "end": 45,
+   "start": 40,
+   "kind": "def"
+  },
+  "ProbabilityTheory.setBernoulli_real_singleton": {
+   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+   "module": "Mathlib.Probability.Distributions.SetBernoulli",
+   "line": 123,
+   "end": 125,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.strong_law_Lp": {
+   "file": "Mathlib/Probability/StrongLaw.lean",
+   "module": "Mathlib.Probability.StrongLaw",
+   "line": 831,
+   "end": 865,
+   "start": 828,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.strong_law_ae": {
+   "file": "Mathlib/Probability/StrongLaw.lean",
+   "module": "Mathlib.Probability.StrongLaw",
+   "line": 787,
+   "end": 818,
+   "start": 783,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "59",
+     "The Laws of Large Numbers"
+    ]
+   ]
+  },
+  "ProbabilityTheory.strong_law_ae_real": {
+   "file": "Mathlib/Probability/StrongLaw.lean",
+   "module": "Mathlib.Probability.StrongLaw",
+   "line": 598,
+   "end": 631,
+   "start": 593,
+   "kind": "theorem"
+  },
   "ProbabilityTheory.sum_meas_smul_cond_fiber": {
    "file": "Mathlib/Probability/ConditionalProbability.lean",
    "module": "Mathlib.Probability.ConditionalProbability",
@@ -83870,6 +85164,37 @@
    "end": 309,
    "start": 296,
    "kind": "lemma"
+  },
+  "ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub": {
+   "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+   "module": "Mathlib.Probability.CentralLimitTheorem",
+   "line": 134,
+   "end": 164,
+   "start": 129,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "47",
+     "The Central Limit Theorem"
+    ],
+    [
+     "1000",
+     "Q190391",
+     "Central limit theorem"
+    ]
+   ],
+   "wikidata": [
+    "Q190391"
+   ]
+  },
+  "ProbabilityTheory.tendstoInDistribution_inv_sqrt_smul_sum_sub": {
+   "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+   "module": "Mathlib.Probability.CentralLimitTheorem",
+   "line": 181,
+   "end": 207,
+   "start": 176,
+   "kind": "theorem"
   },
   "ProbabilityTheory.tendsto_cdf_atBot": {
    "file": "Mathlib/Probability/CDF.lean",
@@ -83885,6 +85210,96 @@
    "line": 78,
    "end": 78,
    "start": 77,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop": {
+   "file": "Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean",
+   "module": "Mathlib.Probability.Distributions.Poisson.PoissonLimitThm",
+   "line": 70,
+   "end": 87,
+   "start": 66,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q7208500",
+     "Poisson limit theorem"
+    ]
+   ]
+  },
+  "ProbabilityTheory.variance": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 64,
+   "end": 64,
+   "start": 61,
+   "kind": "def",
+   "wikidata": [
+    "Q175199"
+   ]
+  },
+  "ProbabilityTheory.variance_add_const": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 230,
+   "end": 241,
+   "start": 230,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.variance_const_mul": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 207,
+   "end": 210,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.variance_eq_sub": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 226,
+   "end": 228,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.variance_id_gaussianReal": {
+   "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+   "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+   "line": 572,
+   "end": 573,
+   "start": 569,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.variance_le_sq_of_bounded": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 518,
+   "end": 524,
+   "start": 514,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.variance_le_sub_mul_sub": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 485,
+   "end": 512,
+   "start": 481,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.variance_sum'": {
+   "file": "Mathlib/Probability/Moments/Variance.lean",
+   "module": "Mathlib.Probability.Moments.Variance",
+   "line": 287,
+   "end": 293,
+   "start": 287,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.variance_tilted_mul": {
+   "file": "Mathlib/Probability/Moments/Tilted.lean",
+   "module": "Mathlib.Probability.Moments.Tilted",
+   "line": 158,
+   "end": 166,
+   "start": 156,
    "kind": "lemma"
   },
   "Prod.Lex.instLinearOrder": {
@@ -92295,6 +93710,22 @@
    "line": 46,
    "end": 74,
    "start": 46,
+   "kind": "lemma"
+  },
+  "SimpleGraph.binomialRandom": {
+   "file": "Mathlib/Probability/Combinatorics/BinomialRandomGraph/Defs.lean",
+   "module": "Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
+  },
+  "SimpleGraph.binomialRandom_singleton": {
+   "file": "Mathlib/Probability/Combinatorics/BinomialRandomGraph/Defs.lean",
+   "module": "Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs",
+   "line": 91,
+   "end": 101,
+   "start": 91,
    "kind": "lemma"
   },
   "SimpleGraph.card_connectedComponent_eq_one_iff": {

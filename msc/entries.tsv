@@ -796,7 +796,14 @@ stem	primary	secondary	note
 58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
 60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
-60-probability/03-characteristic-functions	60E10	60B10 42B10	convergence of probability measures (60B10); Fourier transforms in several variables (42B10)
+60-probability/08-independent-variables-infinite-products	60A10	28A35 05C80	products of measures (28A35); random graphs (05C80)
 60-probability/04-convergence-in-distribution	60B10	60F05 60E10	weak limit theorems (60F05); characteristic functions (60E10)
+60-probability/09-gaussian-measures	60B11	60E05 28C20	normal distributions (60E05); measures on Banach spaces (28C20)
+60-probability/05-variance-and-covariance	60E15	60A10 60E05	expectations and independent variables (60A10); distributions and densities (60E05)
+60-probability/07-usual-distributions	60E05	60F05	the Poisson limit theorem (60F05)
+60-probability/03-characteristic-functions	60E10	60B10 42B10	convergence of probability measures (60B10); Fourier transforms in several variables (42B10)
+60-probability/06-moment-generating-functions	60E10	60E15 44A10	exponential inequalities (60E15); Laplace transforms of measures (44A10)
+60-probability/10-strong-law-of-large-numbers	60F15	60F25 11K16	convergence in mean (60F25); normal numbers (11K16)
+60-probability/11-central-limit-theorem	60F05	60E10 60B12	characteristic functions (60E10); limit theorems for random vectors (60B12)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

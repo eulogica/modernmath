@@ -25211,6 +25211,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.tendsto_pow_exp_of_isLittleO_sub_add_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+  "kind": "lemma",
+  "line": 371,
+  "labels": [
+   "lem:products-and-exponentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.tendsto_self_mul_Gamma_nhds_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
@@ -95269,6 +95282,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.HasPDF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Density.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "def:expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
@@ -97618,6 +97644,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.eq_infinitePi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "thm:infinite-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.eq_of_ae_eq",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/OpenPos.lean",
@@ -97807,6 +97846,19 @@
   "line": 464,
   "labels": [
    "thm:uniqueness-characteristic-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ext_of_complexMGF_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:uniqueness-moment-generating-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -98018,6 +98070,110 @@
   "line": 139,
   "labels": [
    "thm:lattice-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "def",
+  "line": 354,
+  "labels": [
+   "thm:infinite-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_eq_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:rules-for-infinite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_map_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "lemma",
+  "line": 481,
+  "labels": [
+   "prop:rules-for-infinite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_map_piCurry",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "lemma",
+  "line": 534,
+  "labels": [
+   "prop:rules-for-infinite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_map_restrict'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:rules-for-infinite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "lemma",
+  "line": 401,
+  "labels": [
+   "thm:infinite-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_pi_of_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "lemma",
+  "line": 421,
+  "labels": [
+   "prop:rules-for-infinite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.infinitePi_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProductMeasure.lean",
+  "kind": "lemma",
+  "line": 456,
+  "labels": [
+   "ex:infinite-coin-tossing"
   ],
   "sha256": null,
   "group": 2,
@@ -99642,6 +99798,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.tilted",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:tilted-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
@@ -99649,6 +99818,32 @@
   "line": 119,
   "labels": [
    "prop:difference-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.toPMF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.toPMF_toMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "prop:probability-mass-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -99688,6 +99883,19 @@
   "line": 88,
   "labels": [
    "thm:integration-in-polar-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.uniformOfFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Uniform.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "def:uniform-distribution"
   ],
   "sha256": null,
   "group": 2,
@@ -102071,6 +102279,19 @@
   "line": 51,
   "labels": [
    "def:bilinear-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.absolutelyContinuous_tilted",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+  "kind": "lemma",
+  "line": 284,
+  "labels": [
+   "def:tilted-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -105202,6 +105423,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isProbabilityMeasure_tilted",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "def:tilted-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isProjectiveLimit_projectiveLimit",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean",
@@ -107001,6 +107235,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.pdf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Density.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.pdf.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Uniform.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:uniform-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.pdf.IsUniform.integral_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Uniform.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "ex:uniform-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.pdf.integrable_pdf_smul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Density.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.pdf.integral_pdf_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Density.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.pdf.lintegral_pdf_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Density.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.prod_withDensity",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -107845,6 +108157,19 @@
   "line": 786,
   "labels": [
    "thm:fundamental-theorem-for-improper-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tilted_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
+  "kind": "lemma",
+  "line": 281,
+  "labels": [
+   "def:tilted-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -128253,6 +128578,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PMF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:probability-mass-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.integral_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Integrals.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.support_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.toMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "def",
+  "line": 216,
+  "labels": [
+   "def:probability-mass-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.toMeasure_apply_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.toMeasure_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PMF.toMeasure_toPMF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ProbabilityMassFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "prop:probability-mass-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PSet",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/ZFC/PSet.lean",
@@ -135690,6 +136106,331 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.HasGaussianLaw",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean",
+  "kind": "structure",
+  "line": 33,
+  "labels": [
+   "def:gaussian-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "thm:independence-of-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "thm:independence-of-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLaw.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "def:expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.integrable_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLaw.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.integral_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLaw.lean",
+  "kind": "lemma",
+  "line": 174,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasLaw.lintegral_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLaw.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "structure",
+  "line": 597,
+  "labels": [
+   "def:sub-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 711,
+  "labels": [
+   "prop:rules-for-sub-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.add_of_indepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 717,
+  "labels": [
+   "prop:rules-for-sub-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.const_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "prop:rules-for-sub-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.measure_ge_le",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 695,
+  "labels": [
+   "prop:rules-for-sub-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 771,
+  "labels": [
+   "thm:hoeffding-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IdentDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/IdentDistrib.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IdentDistrib.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/IdentDistrib.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IdentDistrib.integrable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/IdentDistrib.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IdentDistrib.integral_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/IdentDistrib.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:expectation-from-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.cgf_add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.covariance_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:sums-of-poisson-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.integrable_bilin",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.integrable_exp_mul_add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.integrable_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.integral_bilin",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "lemma",
+  "line": 404,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -135697,6 +136438,241 @@
   "line": 1120,
   "labels": [
    "cor:product-of-independent-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.mgf_add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IndepFun.variance_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "theorem",
+  "line": 441,
+  "labels": [
+   "thm:variance-of-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+  "kind": "class",
+  "line": 44,
+  "labels": [
+   "def:gaussian-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.charFunDual_eq'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.exists_integrable_exp_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:fernique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.ext_covarianceBilinDual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.integrable_id",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+  "kind": "lemma",
+  "line": 205,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.integral_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+  "kind": "lemma",
+  "line": 211,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.map_rotation_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "thm:fernique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.memLp_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:rules-for-gaussian-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussian.memLp_id",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Fernique.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "thm:fernique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsSetBernoulli",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+  "kind": "abbrev",
+  "line": 167,
+  "labels": [
+   "def:random-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bernoulliMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Bernoulli.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.betaMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Beta.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.binomial",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Binomial.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:binomial-geometric-poisson",
+   "thm:binomial-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.binomial_one_eq_bernoulliMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Binomial.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.binomial_real_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Binomial.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.cauchyMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Cauchy.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -135729,6 +136705,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.cdf_expMeasure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Exponential.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "thm:exponential-distributions-without-memory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.cdf_measure_stieltjesFunction",
   "source": "mathlib",
   "file": "Mathlib/Probability/CDF.lean",
@@ -135736,6 +136725,110 @@
   "line": 99,
   "labels": [
    "prop:distribution-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.centralMoment",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:variance-covariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.cgf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "def:moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.charFun_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.charFun_inv_sqrt_mul_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "thm:central-limit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.charFun_map_cast_poissonMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "thm:sums-of-poisson-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.charFun_multivariateGaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+  "kind": "lemma",
+  "line": 245,
+  "labels": [
+   "thm:multivariate-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.complexMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.complexMGF_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "prop:rules-for-normal-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -135781,6 +136874,396 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.convex_integrableExpSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:variance-covariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covarianceBilinDual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/CovarianceBilinDual.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covarianceBilinDual_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/CovarianceBilinDual.lean",
+  "kind": "lemma",
+  "line": 337,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_add_const_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_add_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_const_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Covariance.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.covariance_eval_multivariateGaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "thm:multivariate-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.deriv_cgf_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "prop:cumulants-and-tilted-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.differentiableOn_complexMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.eqOn_complexMGF_of_mgf'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "thm:uniqueness-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.evariance",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:variance-covariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.evariance_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.exists_hasLaw_indepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLawExists.lean",
+  "kind": "lemma",
+  "line": 34,
+  "labels": [
+   "thm:independent-variables-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.exists_iid",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasLawExists.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "thm:independent-variables-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.exists_integrable_exp_sq_of_map_rotation_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Fernique.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "thm:fernique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.expMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Exponential.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:gamma-exponential-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gammaMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gamma.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:gamma-exponential-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gammaPDFReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gamma.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:gamma-exponential-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "def",
+  "line": 222,
+  "labels": [
+   "def:normal-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gaussianReal_add_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 385,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 653,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gaussianReal_const_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 403,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.gaussian_charFunDual_congr",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.geometricMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Geometric.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.geometricMeasure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Geometric.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.hasFPowerSeriesAt_mgf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 850,
+  "labels": [
+   "lem:hoeffding-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.iIndep",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -135820,6 +137303,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.iIndepFun.hasGaussianLaw",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "thm:independence-of-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun.integral_prod_eq_prod_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "lemma",
+  "line": 469,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun_iff_map_fun_eq_infinitePi_map",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "thm:independent-variables-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -135827,6 +137349,19 @@
   "line": 651,
   "labels": [
    "cor:independence-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun_infinitePi",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "thm:independent-variables-and-products"
   ],
   "sha256": null,
   "group": 2,
@@ -135898,6 +137433,305 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.integrableExpSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integrable_cexp_mul_of_re_mem_integrableExpSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+  "kind": "lemma",
+  "line": 549,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+  "kind": "lemma",
+  "line": 462,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_cauchyPDFReal_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Cauchy.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_id_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 537,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_id_multivariateGaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "thm:multivariate-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_of_hasLaw_binomial",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Binomial.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:binomial-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_tilted_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Tilted.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:cumulants-and-tilted-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.isGaussian_conv",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+  "kind": "instance",
+  "line": 210,
+  "labels": [
+   "prop:rules-for-gaussian-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.isGaussian_iff_charFunDual_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:rules-for-gaussian-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.isGaussian_iff_gaussian_charFunDual",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/CharFun.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "thm:mean-and-covariance-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.isGaussian_map",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
+  "kind": "instance",
+  "line": 137,
+  "labels": [
+   "prop:rules-for-gaussian-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iteratedDeriv_complexMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iteratedDeriv_mgf_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/MGFAnalytic.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:holomorphic-moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.lintegral_betaPDF_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Beta.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.lintegral_gammaPDF_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gamma.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "def:gamma-exponential-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Integration.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:expectation-of-independent-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.lintegral_paretoPDF_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Pareto.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.map_ncard_setBernoulli_real_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:random-subsets-and-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.meas_ge_le_variance_div_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "thm:chebyshev-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.measure_ge_le_exp_mul_mgf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:chernoff-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.measure_le_le_exp_mul_mgf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:chernoff-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Fernique.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "thm:fernique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.measure_limsup_eq_one",
   "source": "mathlib",
   "file": "Mathlib/Probability/BorelCantelli.lean",
@@ -135924,6 +137758,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.memLp_id_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 577,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.memLp_of_mem_interior_integrableExpSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
+  "kind": "lemma",
+  "line": 528,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.memLp_tilted_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Tilted.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:cumulants-and-tilted-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.mgf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:moment-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.mgf_add_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.mgf_const_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:rules-for-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.mgf_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.moment",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Basic.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:variance-covariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.monotone_cdf",
   "source": "mathlib",
   "file": "Mathlib/Probability/CDF.lean",
@@ -135937,6 +137875,150 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.multivariateGaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Multivariate.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "thm:multivariate-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.paretoMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Pareto.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.poissonMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.poissonMeasure_conv_poissonMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:sums-of-poisson-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.poissonMeasure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/Basic.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "def:binomial-geometric-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posSemidef_covariance",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "lemma",
+  "line": 320,
+  "labels": [
+   "thm:variance-of-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.setBernoulli",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:random-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.setBernoulli_real_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:random-subsets-and-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.strong_law_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/StrongLaw.lean",
+  "kind": "theorem",
+  "line": 831,
+  "labels": [
+   "thm:strong-law-of-large-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.strong_law_ae",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/StrongLaw.lean",
+  "kind": "theorem",
+  "line": 787,
+  "labels": [
+   "thm:strong-law-of-large-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.strong_law_ae_real",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/StrongLaw.lean",
+  "kind": "theorem",
+  "line": 598,
+  "labels": [
+   "cor:relative-frequencies",
+   "thm:strong-law-of-large-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.sum_meas_smul_cond_fiber",
   "source": "mathlib",
   "file": "Mathlib/Probability/ConditionalProbability.lean",
@@ -135944,6 +138026,32 @@
   "line": 299,
   "labels": [
    "prop:total-probability-bayes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:central-limit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.tendstoInDistribution_inv_sqrt_smul_sum_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CentralLimitTheorem.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:central-limit-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -135970,6 +138078,136 @@
   "line": 78,
   "labels": [
    "prop:distribution-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:poisson-limit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:variance-covariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_add_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_const_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:rules-for-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_id_gaussianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
+  "kind": "lemma",
+  "line": 572,
+  "labels": [
+   "prop:rules-for-normal-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_le_sq_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "lemma",
+  "line": 518,
+  "labels": [
+   "thm:variance-of-bounded-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_le_sub_mul_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "lemma",
+  "line": 485,
+  "labels": [
+   "thm:variance-of-bounded-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_sum'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Variance.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "thm:variance-of-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.variance_tilted_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/Tilted.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:cumulants-and-tilted-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -149585,6 +151823,32 @@
   "line": 46,
   "labels": [
    "prop:extremal-number-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.binomialRandom",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Combinatorics/BinomialRandomGraph/Defs.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:random-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.binomialRandom_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Combinatorics/BinomialRandomGraph/Defs.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:random-subsets-and-graphs"
   ],
   "sha256": null,
   "group": 2,
