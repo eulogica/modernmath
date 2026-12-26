@@ -22,7 +22,7 @@ This page contains the following statements.
 \[
 \|\varphi\|_{C^N}=\max_{|\alpha|\le N}\,\sup_{x\in\Omega}|\partial^\alpha\varphi(x)|.
 \]
-By the Leibniz rule there is a number $C$ that depends only on $n$ and $N$ with $\|\varphi\psi\|_{C^N}\le C\,\|\varphi\|_{C^N}\|\psi\|_{C^N}$. The functions $\varrho_\varepsilon$ are those of Page~\ref{sec:sobolev-spaces}.
+In such norms the supremum over the empty set is $0$. By the Leibniz rule there is a number $C$ that depends only on $n$ and $N$ with $\|\varphi\psi\|_{C^N}\le C\,\|\varphi\|_{C^N}\|\psi\|_{C^N}$. The functions $\varrho_\varepsilon$ are those of Page~\ref{sec:sobolev-spaces}.
 
 \subsection{Functions with support in a compact set}
 
@@ -147,7 +147,7 @@ For $m<\infty$ one can take $N=m$ in (2) and (4). For $m=\infty$ the number $N$ 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:continuity-test-functions, prop:seminorm-hausdorff, prop:seminorm-topology, thm:baire-barrelled, prop:functions-supported-in-compact, thm:locally-compact-sigma-compact, prop:bounded-seminorms, prop:tvs-bounded-sets, thm:bounded-sets-smooth-functions, prop:tvs-bounded-sequences}
+\uses{thm:continuity-test-functions, thm:decomposition-test-functions, prop:seminorm-hausdorff, prop:seminorm-topology, thm:baire-barrelled, prop:functions-supported-in-compact, thm:locally-compact-sigma-compact, prop:bounded-seminorms, prop:tvs-bounded-sets, thm:bounded-sets-smooth-functions, prop:tvs-bounded-sequences}
 (1) The norm $\|\cdot\|_{C^0}$ on $\mathcal{D}^m(\Omega)$ is continuous by Theorem~\ref{thm:continuity-test-functions}(2), so the space is Hausdorff (Proposition~\ref{prop:seminorm-hausdorff}). Let $p$ be a lower semicontinuous seminorm on $\mathcal{D}^m(\Omega)$. Its restriction to $\mathcal{D}^m_K$ is lower semicontinuous, and so it is continuous, because Fréchet spaces and Banach spaces are barrelled (Proposition~\ref{prop:functions-supported-in-compact} and Theorem~\ref{thm:baire-barrelled}). By Definition~\ref{def:test-function-space} $p$ is continuous.
 
 (2) The subspace topology is coarser than the topology of $\mathcal{D}^m_K$, because the inclusion is continuous. It is finer, because the norms $\|\cdot\|_{C^N}$ are defined and continuous on $\mathcal{D}^m(\Omega)$. The subspace $\mathcal{D}^m_K$ is the intersection of the kernels of the functionals $\varphi\mapsto\varphi(x)$ with $x\in\Omega\setminus K$, and these are continuous.
@@ -162,7 +162,7 @@ A closed bounded subset of $\mathcal{D}(\Omega)$ is therefore a closed bounded s
 
 (4) The members of a convergent sequence and its limit form a compact set, which is bounded, and so by (3) they belong to one space $\mathcal{D}^m_K$. By (2) the sequence converges there. The converse holds because the inclusion of $\mathcal{D}^m_K$ is continuous. A Cauchy sequence is bounded, since every continuous seminorm is bounded on it. So it is a Cauchy sequence in some $\mathcal{D}^m_K$ by (2) and (3), and it converges by Proposition~\ref{prop:functions-supported-in-compact}.
 
-(5) Let $K_1\subseteq K_2\subseteq\cdots$ be as in the proof of (3). As $\Omega$ is open and not empty, it is not compact, so $\Omega\setminus K_j$ is open and not empty, and there is $\varphi_j\in\mathcal{D}(\Omega)$ whose support is not contained in $K_j$. If the space were metrizable, there would be a decreasing sequence $U_1\supseteq U_2\supseteq\cdots$ that is a base of neighbourhoods of $0$. As $U_j$ absorbs $\varphi_j$, there would be numbers $c_j>0$ with $c_j\varphi_j\in U_j$, and so $c_j\varphi_j\to0$. This contradicts (4), because the supports of the functions $c_j\varphi_j$ are not contained in one compact subset of $\Omega$.
+(5) Let $K_1\subseteq K_2\subseteq\cdots$ be as in the proof of (3). As $\Omega$ is open and not empty, it is not compact, so $\Omega\setminus K_j$ is open and not empty. By Theorem~\ref{thm:decomposition-test-functions}(3) for one point of this set there is $\varphi_j\in\mathcal{D}(\Omega)$ whose support is not contained in $K_j$. If the space were metrizable, there would be a decreasing sequence $U_1\supseteq U_2\supseteq\cdots$ that is a base of neighbourhoods of $0$. As $U_j$ absorbs $\varphi_j$, there would be numbers $c_j>0$ with $c_j\varphi_j\in U_j$, and so $c_j\varphi_j\to0$. This contradicts (4), because the supports of the functions $c_j\varphi_j$ are not contained in one compact subset of $\Omega$.
 \end{proof}
 
 \begin{example}[Sequences of test functions that do not converge]\label{ex:sequences-test-functions}

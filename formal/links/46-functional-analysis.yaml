@@ -6022,13 +6022,16 @@ thm:bounded-sets-smooth-functions:
 
 thm:decomposition-test-functions:
   - decl: [TestFunction.exists_cutoff_tsupport_subset,
-      TestFunction.exists_sum_subordinate]
+      TestFunction.exists_sum_subordinate, TestFunction.cutoffCLM,
+      TestFunction.tsupport_cutoffCLM_subset]
     source: tauceti
     match: partial
     note: >-
       The first is (3). The second decomposes one test function subordinate to
-      an open cover of its support. The functions χₖ of (1), which serve for all
-      functions with support in K, are not stated there.
+      an open cover of its support. The others are the continuous linear map
+      φ ↦ χφ of (2) on spaces of test functions, with the claim on the support.
+      The functions χₖ of (1), which serve for all functions with support in K,
+      are not stated there.
     checked: 2026-12-26
 
 def:test-function-space:
@@ -6061,14 +6064,17 @@ thm:continuity-test-functions:
 
 thm:topology-test-functions:
   - decl: [TestFunction.exists_compacts_forall_tsupport_subset_of_isCompact,
-      TestFunction.exists_forall_norm_iteratedFDeriv_le_of_isVonNBounded]
+      TestFunction.exists_forall_norm_iteratedFDeriv_le_of_isVonNBounded,
+      TestFunction.tendsto_of_tendstoUniformly_iteratedFDeriv]
     source: tauceti
     match: partial
     note: >-
-      Parts of (3): the supports of the members of a compact set of test
-      functions are contained in one compact subset of Ω, and on a bounded set
-      of smooth test functions the derivatives of every order are uniformly
-      bounded.
+      The first two are parts of (3): the supports of the members of a compact set
+      of test functions are contained in one compact subset of Ω, and on a bounded
+      set of smooth test functions the derivatives of every order are uniformly
+      bounded. The last is the sufficiency of the condition in (4), for every
+      filter. Mathlib has the Hausdorff property in (1) as an instance without a
+      name.
     checked: 2026-12-26
 
 prop:operations-test-functions:
@@ -6113,7 +6119,8 @@ def:distribution:
       are the complex distributions, by
       Proposition~\ref{prop:real-complex-distributions}. The topology is that of
       uniform convergence on the compact sets of test functions, and for k = ∞
-      it is the topology of this definition.
+      it is the topology of this definition. The order as a number is not
+      defined.
     checked: 2026-12-26
 
 thm:distribution-seminorms:
@@ -6157,28 +6164,31 @@ ex:dirac-distribution:
     checked: 2026-12-26
 
 thm:distributions-order-zero:
-  - decl: Distribution.hasLocallyFiniteMass_iff_exists_regular
+  - decl: [Distribution.hasLocallyFiniteMass_iff_exists_regular,
+      Distribution.hasLocallyFiniteMass_of_apply_eq_integral_inner,
+      Distribution.massMeasure_eq_of_apply_eq_integral_inner]
     source: tauceti
     match: partial
     note: >-
-      Statement (2), with regular Borel measures on Ω and on an open subset of a
-      real normed space of finite dimension. The uniqueness in (1) and the
-      complex case (3) are not among them.
+      The first is (2), with regular Borel measures on Ω and on an open subset of a
+      real normed space of finite dimension. The others, for the constant field 1,
+      are (1) for real-valued test functions. The complex case (3) is not among
+      them.
     checked: 2026-12-26
 
 def:operations-distributions:
   - decl: [Distribution.lineDerivCLM, Distribution.lineDerivOp_apply_apply]
-    match: definition
-    note: >-
-      The derivative of a distribution in one direction.
+    match: partial
+    note: Only the derivative of first order in one direction.
     checked: 2026-12-26
   - decl: [Distribution.iteratedLineDerivOp_apply_apply,
       Distribution.smulLeftCLMOfContDiffOn]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      The first is the formula for derivatives of higher order, and the second is
-      the product with a real-valued smooth function on Ω.
+      The first is the formula for derivatives of higher order. The second is the
+      product with a smooth function on Ω that is real-valued. For a complex-valued
+      function a the product is (Re a)u + i(Im a)u.
     checked: 2026-12-26
 
 prop:operations-distributions:
@@ -6194,8 +6204,9 @@ prop:operations-distributions:
     match: partial
     note: >-
       For real-valued smooth functions, the continuity of the product in (2) and
-      the second formula in (1). The Leibniz rule was not found for these
-      distributions, only for tempered ones.
+      the second formula in (1). The Leibniz rule was not found in this form.
+      Distribution.lineDerivOp_cutoffTempered is the rule for the product of a
+      distribution and a test function.
     checked: 2026-12-26
 
 thm:sequences-distributions:
@@ -6219,13 +6230,17 @@ thm:vanishing-derivatives-distributions:
 prop:distributions-interval:
   - decl: [MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero,
       MeasureTheory.LocallyIntegrableOn.exists_ae_eq_exp_smul_Ioo_of_integral_deriv_add_mul_smul_eq_zero,
-      ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos]
+      ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos,
+      Distribution.lineDerivOp_one_eq_zero_iff,
+      Distribution.existsUnique_sub_eq_ofFun_const_of_lineDerivOp_eq]
     source: tauceti
     match: partial
     note: >-
       The first two are (1) for a locally integrable function in place of u and
       for a constant real function a, on a bounded interval. The third is the
-      sufficiency in (3).
+      sufficiency in (3). The fourth is (1) with a = 0 for every distribution u,
+      and the last says that two distributions with the same derivative differ by
+      a constant, which is a part of (2).
     checked: 2026-12-26
 
 # 147 Supports of distributions
@@ -6236,7 +6251,8 @@ def:restriction-distribution:
     match: definition
     note: >-
       The restriction as a continuous linear map between spaces of
-      distributions.
+      distributions. It is defined for all pairs of open sets, and it is 0 if the
+      second is not contained in the first.
     checked: 2026-12-26
 
 thm:gluing-distributions:
@@ -6288,13 +6304,15 @@ prop:support-distribution:
 thm:distributions-compact-support:
   - decl: [Distribution.toTemperedDistribution,
       Distribution.toDistribution_toTemperedDistribution,
-      Distribution.eq_toTemperedDistribution]
+      Distribution.eq_toTemperedDistribution, Distribution.map_eq_map_of_eventuallyEq]
     source: tauceti
     match: related
     note: >-
-      The extension of a distribution with compact support to the rapidly
-      decreasing functions, by the same formula as in (2). The space of all
-      smooth functions and its dual were not found there.
+      The first three are the extension of a distribution with compact support to
+      the rapidly decreasing functions, by the same formula as in (2). The last
+      says that two test functions that are equal on a neighbourhood of the support
+      have the same value. The space of all smooth functions and its dual were not
+      found there.
     checked: 2026-12-26
 
 thm:distributions-supported-at-point:
@@ -6320,23 +6338,34 @@ prop:singular-support:
       Distribution.exists_contDiffOn_apply_eq_integral,
       Distribution.singularSupport_eq_empty_iff,
       Distribution.singularSupport_add_subset,
-      Distribution.singularSupport_delta]
+      Distribution.singularSupport_delta,
+      Distribution.fst_image_waveFrontSet,
+      Distribution.waveFrontSet_iteratedLineDerivOp_subset,
+      Distribution.waveFrontSet_smulLeftCLMOfContDiffOn_subset,
+      Distribution.waveFrontSet_smulLeftCLM_of_ne_zero]
     source: tauceti
     match: partial
     note: >-
-      Statement (1), the claim about sums in (2), and (3). The claims about
-      derivatives and products in (2) are not among them.
+      The first six are (1), the claim about sums in (2), and (3). The others are
+      for complex-valued distributions. The seventh says that the singular support
+      is the projection of the wave-front set, and with it the last three give the
+      claims in (2) about derivatives and about products with real-valued
+      functions, in the last one with a function that is smooth on the whole space.
     checked: 2026-12-26
 
 # 148 Tensor products and the Schwartz kernel theorem
 
 thm:distributions-with-parameter:
-  - decl: [Distribution.partialPairing, Distribution.lineDerivOp_partialPairing]
+  - decl: [Distribution.partialPairing, Distribution.partialPairing_apply,
+      Distribution.tsupport_partialPairing_subset,
+      Distribution.lineDerivOp_partialPairing]
     source: tauceti
     match: partial
     note: >-
       Statement (2) as a continuous linear map on the real-valued test functions
-      on X × Y, with the formula for the first derivatives.
+      on X × Y, with the claim on the support, and the formula for the first
+      derivatives. Statement (1) for functions without compact support in X × Y is
+      not among them.
     checked: 2026-12-26
 
 def:convolution-distribution-test-function:
@@ -6345,19 +6374,24 @@ def:convolution-distribution-test-function:
     match: definition
     note: >-
       The function x ↦ u(ρ(· - x)) for a real-valued test function ρ, which is the
-      convolution of this definition for θ(x) = ρ(-x).
+      convolution of this definition for θ(x) = ρ(-x). It is defined on the whole
+      space, with the value 0 at the points x for which the support of ρ(· - x) is
+      not contained in the open set.
     checked: 2026-12-26
 
 thm:regularisation-distributions:
   - decl: [Distribution.contDiffOn_translatePairing,
       Distribution.fderiv_translatePairing_apply,
-      Distribution.apply_eq_integral_smul_translatePairing]
+      Distribution.apply_eq_integral_smul_translatePairing,
+      TestFunction.tendsto_mollify, ContinuousLinearMap.tendsto_comp_mollifyCLM]
     source: tauceti
     match: partial
     note: >-
       The first two are the smoothness and the first derivatives in (1), and the
-      third is (2) for integrable functions with compact support. The
-      approximation in (3) and (4) was found only for tempered distributions.
+      third is (2) for integrable functions with compact support. The fourth says
+      that the regularisations of a test function converge to it. By continuity and
+      (2) this is the convergence in (3) at every test function. The last says this
+      for distributions on the whole space. Statement (4) was not found.
     checked: 2026-12-26
 
 thm:density-products-test-functions:
@@ -6372,30 +6406,36 @@ thm:density-products-test-functions:
 
 thm:tensor-product-distributions:
   - decl: [Distribution.tensorProduct, Distribution.tensorProduct_prodSMulCLM,
+      Distribution.complexPairing_tensorProduct_eq_mul,
       Distribution.tensorProduct_eq,
       Distribution.transportCLM_prodComm_tensorProduct]
     source: tauceti
     match: same
     note: >-
-      The tensor product is defined by the first formula for its value at a test
-      function on X × Y, and the last declaration is the symmetry, which gives
-      the second formula. The test functions are real-valued and the
-      distributions have complex values.
+      The distributions there have complex values on real-valued test functions. By
+      Proposition~\ref{prop:real-complex-distributions} these are the complex
+      distributions. The tensor product is defined by the first formula for its
+      value at a test function on X × Y. The second and the third declaration are
+      the product formula for real-valued and for complex-valued test functions,
+      the fourth is the uniqueness, and the last is the symmetry, which gives the
+      second formula.
     checked: 2026-12-26
 
 prop:tensor-product-distributions:
-  - decl: [Distribution.lineDerivOp_tensorProduct,
+  - decl: [Distribution.add_tensorProduct, Distribution.tensorProduct_add,
+      Distribution.smul_tensorProduct, Distribution.tensorProduct_smul,
+      Distribution.lineDerivOp_tensorProduct,
       Distribution.smulLeftCLMOfContDiffOn_tensorProduct,
       Distribution.dsupport_tensorProduct_subset,
       Distribution.tensorProduct_delta]
     source: tauceti
     match: partial
     note: >-
-      The formulas in (1) for first derivatives and for real-valued smooth
-      functions, the inclusion of the support of the tensor product in the
-      product of the supports, and the claim about Dirac distributions. The
-      reverse inclusion in (2) and the tensor product of functions in (3) are not
-      among them.
+      The linearity in (1), the formulas in (1) for first derivatives and for
+      real-valued smooth functions, the inclusion of the support of the tensor
+      product in the product of the supports, and the claim about Dirac
+      distributions. The reverse inclusion in (2) and the tensor product of
+      functions in (3) are not among them.
     checked: 2026-12-26
 
 lem:separately-continuous-test-functions:
@@ -6410,16 +6450,19 @@ lem:separately-continuous-test-functions:
 thm:schwartz-kernel:
   - decl: [LinearMap.existsUnique_schwartzKernel_distribution_of_continuous,
       ContinuousLinearMap.existsUnique_schwartzKernel,
+      LinearMap.exists_kernelOperator_eq_iff,
       Distribution.continuous_kernelOperator_apply,
       Distribution.kernelOperator_injective]
     source: tauceti
     match: partial
     note: >-
       The first is (1). The second is the existence and the uniqueness of the
-      kernel of a continuous linear map in (2). For the operator of a given
-      kernel, the third is the continuity of its values at every test function
-      on X. The continuity for the topology of the space of distributions is not
-      stated there.
+      kernel of a continuous linear map in (2). The third says that the operators
+      with a kernel are the linear maps whose values at every test function on X are
+      continuous, the fourth is the continuity of these values, and the last says
+      that the operator determines the kernel. The operators act on real-valued test
+      functions. The continuity for the topology of the space of distributions is
+      not stated there.
     checked: 2026-12-26
 
 prop:kernel-operators:
@@ -6454,12 +6497,19 @@ prop:tempered-as-distributions:
 thm:fourier-compact-support:
   - decl: [Distribution.toTemperedDistribution,
       Distribution.toDistribution_toTemperedDistribution,
-      TemperedDistribution.toDistribution_injective]
+      Distribution.toTemperedDistribution_eq_iff_toDistribution_top_eq,
+      Distribution.toTemperedDistribution_eq_cutoffTempered,
+      Distribution.fourier_cutoffTempered_apply,
+      Distribution.continuous_localFourier,
+      Distribution.exists_norm_localFourier_le]
     source: tauceti
     match: partial
     note: >-
-      Statement (1), for distributions with compact support in an open set. That
-      the Fourier transform is a smooth function was not found there.
+      The first three are (1), and the first two hold for compact support in an
+      open set. The others say that the Fourier transform is the continuous function
+      ξ ↦ u(χe_{-ξ}) for a test function χ that is 1 near the support, with the
+      kernel exp(-2πi⟨x,ξ⟩), and that it has polynomial growth. Its derivatives, and
+      the order as the exponent, were not found.
     checked: 2026-12-26
 
 def:convolution-tempered:
@@ -6473,14 +6523,16 @@ def:convolution-tempered:
 thm:convolution-tempered:
   - decl: [TemperedDistribution.contDiff_schwartzConvolution,
       TemperedDistribution.fderiv_schwartzConvolution_apply,
+      TemperedDistribution.iteratedFDeriv_schwartzConvolution_apply,
+      TemperedDistribution.schwartzConvolution_lineDerivOp_left,
+      TemperedDistribution.exists_norm_schwartzConvolution_le,
       TemperedDistribution.hasTemperateGrowth_schwartzConvolution,
       TemperedDistribution.integral_smul_schwartzConvolution]
     source: tauceti
     match: partial
     note: >-
-      The first three are the smoothness, the first derivatives, and the
-      temperate growth in (1), and the last is (2). Statements (3) and (4) are
-      not among them.
+      The first six are (1), with other seminorms and constants in the estimate, and
+      the last is (2). Statements (3) and (4) are not among them.
     checked: 2026-12-26
 
 cor:approximation-tempered:

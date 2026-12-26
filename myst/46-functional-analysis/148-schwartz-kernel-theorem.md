@@ -59,7 +59,7 @@ Let $v$ be a distribution on $Y$.
 $$
 G_h(y)=\int_0^1\partial_{x_i}\Phi(x_0+she_i,y)\,ds.
 $$
-Then $G_h\in\mathcal{D}_K$, the derivatives of $G_h(y)$ with respect to $y$ are continuous functions of $(h,y)$, and $G_h=h^{-1}\bigl(\Phi(x_0+he_i,\cdot)-\Phi(x_0,\cdot)\bigr)$ for $h\ne0$. By {prf:ref}`lem-distribution-under-integral`(1) $G_h\to G_0=\partial_{x_i}\Phi(x_0,\cdot)$ in $\mathcal{D}_K$ for $h\to0$. We apply $v$ and get $\partial_if(x_0)=v(\partial_{x_i}\Phi(x_0,\cdot))$. The function $\partial_{x_i}\Phi$ satisfies the hypotheses too. So the partial derivatives of $f$ are continuous, and by induction $f$ is smooth with the derivatives in the statement.
+We can differentiate under the integral sign with respect to $y$ ({prf:ref}`thm-integrals-with-parameter`). So $G_h\in\mathcal{D}_K$, and the derivatives of $G_h(y)$ with respect to $y$ are continuous functions of $(h,y)$. Moreover $G_h=h^{-1}\bigl(\Phi(x_0+he_i,\cdot)-\Phi(x_0,\cdot)\bigr)$ for $h\ne0$. By {prf:ref}`lem-distribution-under-integral`(1) $G_h\to G_0=\partial_{x_i}\Phi(x_0,\cdot)$ in $\mathcal{D}_K$ for $h\to0$. We apply $v$ and get $\partial_if(x_0)=v(\partial_{x_i}\Phi(x_0,\cdot))$. The function $\partial_{x_i}\Phi$ satisfies the hypotheses too. So the partial derivatives of $f$ are continuous, and by induction $f$ is smooth with the derivatives in the statement.
 
 (2) If $x$ does not belong to the projection of $\operatorname{supp}\Phi$, then $\Phi(x,\cdot)=0$. By (1) $v_y\Phi\in\mathcal{D}(X)$. Every compact subset of $X\times Y$ is contained in a set $K\times L$ with compact sets $K\subseteq X$ and $L\subseteq Y$. There are $N$ and $C$ with $|v(\psi)|\le C\,\|\psi\|_{C^N}$ for $\psi\in\mathcal{D}_L$. For $\Phi\in\mathcal{D}_{K\times L}$ and $k\ge0$ we have $v_y\Phi\in\mathcal{D}_K$ and $\|v_y\Phi\|_{C^k}\le C\,\|\Phi\|_{C^{N+k}}$ by (1). So the map is continuous ({prf:ref}`thm-continuity-test-functions`(4)).
 :::
@@ -252,15 +252,18 @@ with Fubini's rule, and the convolution in 1945, without proofs (pp. 67–72 of
 $\mathcal{D}(\mathbb{R}^n)$ are the continuous linear maps into the continuous functions that
 commute with translations (Theorem 6.33 of {cite}`Rudin1991`).
 
-The kernel theorem is due to Schwartz. It is Theorem 2 of a talk that he gave in his seminar in
-February 1954 {cite:p}`Schwartz1954Noyaux`. Gask names a paper of Schwartz of 1954–55 on
-differentiable functions with values in vector spaces as the place of the first proof, and he
-mentions a much simpler proof of Ehrenpreis of 1956. Gask's own proof of 1960 uses expansions in
-Fourier series, and it also shows that $k\mapsto T_k$ is a homeomorphism for the topologies of
-uniform convergence on bounded sets (pp. 327–332 of {cite}`Gask1960`). The proof given here
-follows the same idea, with the Fourier inversion formula instead of Fourier series. Treves
-deduces the theorem from the theory of nuclear spaces (Chapter 51 of {cite}`Treves1967`).
+The kernel theorem is due to Schwartz. He states it, for separately continuous bilinear maps and
+for continuous linear maps, in the text of a talk of March 1950 at the Bourbaki seminar (Theorem
+1, p. 178 of {cite}`Schwartz1950Kodaira`). The printed text has additions of 1958, and one of its
+notes says that the proof is in his paper of 1954–55 on differentiable functions with values in
+vector spaces. The theorem for linear maps is also Theorem 2 of a talk that he gave in his own
+seminar in February 1954 {cite:p}`Schwartz1954Noyaux`. Gask mentions a much simpler proof of
+Ehrenpreis of 1956. Gask's own proof of 1960 uses expansions in Fourier series, and it also shows
+that $k\mapsto T_k$ is a homeomorphism for the topologies of uniform convergence on bounded sets
+(pp. 327–332 of {cite}`Gask1960`). The proof given here follows the same idea, with the Fourier
+inversion formula instead of Fourier series. Treves deduces the theorem from the theory of nuclear
+spaces (Chapter 51 of {cite}`Treves1967`).
 
 % formalisation-note
 
-Most results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Regularization.lean` and `TensorProduct.lean` and in the folder `SchwartzKernel` of `TauCeti/Analysis/Distribution`. There $\mathbb{R}^n$ and $\mathbb{R}^d$ are replaced by real normed or inner product spaces of finite dimension, and test functions are real-valued or complex-valued. The approximation in {prf:ref}`thm-regularisation-distributions` was found there only for tempered distributions.
+Most results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Regularization.lean` and `TensorProduct.lean` and in the folder `SchwartzKernel` of `TauCeti/Analysis/Distribution`. There $\mathbb{R}^n$ and $\mathbb{R}^d$ are replaced by real normed or inner product spaces of finite dimension, and test functions are real-valued or complex-valued. The density of $\mathcal{D}(X)$ in $\mathcal{D}'(X)$, in {prf:ref}`thm-regularisation-distributions`(4), was not found there.

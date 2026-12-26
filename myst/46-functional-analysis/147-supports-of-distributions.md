@@ -193,8 +193,11 @@ Rudin proves {prf:ref}`thm-distributions-supported-at-point` by the argument giv
 by a lemma of linear algebra on linear functionals with a given common kernel (Theorem 6.25 of
 {cite}`Rudin1991`). Reed and Simon state it for tempered distributions (Theorem V.11 of
 {cite}`ReedSimon1980`). Treves writes $\mathcal{E}'$ for the space of the distributions with
-compact support, as the dual of $C^\infty(\Omega)$ (Chapter 24 of {cite}`Treves1967`).
+compact support, as the dual of $C^\infty(\Omega)$ (Chapter 24 of {cite}`Treves1967`). The
+singular support is defined as here in Dyatlov's lecture notes, which have not been refereed. They
+prove item (1) of {prf:ref}`prop-singular-support` and the inclusions for derivatives and for
+products in item (2) (Section 8.3 of {cite}`Dyatlov2026Distributions`).
 
 % formalisation-note
 
-The support of a distribution, its restriction to open sets, and the support of the derivatives and of the Dirac distributions are formalised in Mathlib, in the file `Mathlib/Analysis/Distribution/Support.lean`, by Moritz Doll and Anatole Dedecker. The other results on supports, gluing, and the singular support are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Restriction.lean`, `Gluing.lean`, `Support.lean`, and `SingularSupport.lean` of the folder `TauCeti/Analysis/Distribution`. There the distributions have values in a real normed space. {prf:ref}`thm-distributions-supported-at-point` is formalised there for tempered distributions. The space $C^\infty(\Omega)$ and its dual were not found there.
+The support of a distribution, its restriction to open sets, and the support of the derivatives and of the Dirac distributions are formalised in Mathlib, in the file `Mathlib/Analysis/Distribution/Support.lean`, by Moritz Doll and Anatole Dedecker. The other results on supports, gluing, and the singular support are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Restriction.lean`, `Gluing.lean`, `Support.lean`, and `SingularSupport.lean` of the folder `TauCeti/Analysis/Distribution`. There the distributions have values in a real normed space. {prf:ref}`thm-distributions-supported-at-point` is formalised there for tempered distributions. The claims of {prf:ref}`prop-singular-support` on derivatives and products follow there from the results on wave-front sets, in the folder `WaveFrontSet`. The space $C^\infty(\Omega)$ and its dual were not found there.

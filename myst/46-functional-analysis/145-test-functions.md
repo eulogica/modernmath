@@ -22,7 +22,7 @@ This page contains the following statements.
 $$
 \|\varphi\|_{C^N}=\max_{|\alpha|\le N}\,\sup_{x\in\Omega}|\partial^\alpha\varphi(x)|.
 $$
-By the Leibniz rule there is a number $C$ that depends only on $n$ and $N$ with $\|\varphi\psi\|_{C^N}\le C\,\|\varphi\|_{C^N}\|\psi\|_{C^N}$. The functions $\varrho_\varepsilon$ are those of [](#sec-sobolev-spaces).
+In such norms the supremum over the empty set is $0$. By the Leibniz rule there is a number $C$ that depends only on $n$ and $N$ with $\|\varphi\psi\|_{C^N}\le C\,\|\varphi\|_{C^N}\|\psi\|_{C^N}$. The functions $\varrho_\varepsilon$ are those of [](#sec-sobolev-spaces).
 
 ## Functions with support in a compact set
 
@@ -152,7 +152,7 @@ A closed bounded subset of $\mathcal{D}(\Omega)$ is therefore a closed bounded s
 
 (4) The members of a convergent sequence and its limit form a compact set, which is bounded, and so by (3) they belong to one space $\mathcal{D}^m_K$. By (2) the sequence converges there. The converse holds because the inclusion of $\mathcal{D}^m_K$ is continuous. A Cauchy sequence is bounded, since every continuous seminorm is bounded on it. So it is a Cauchy sequence in some $\mathcal{D}^m_K$ by (2) and (3), and it converges by {prf:ref}`prop-functions-supported-in-compact`.
 
-(5) Let $K_1\subseteq K_2\subseteq\cdots$ be as in the proof of (3). As $\Omega$ is open and not empty, it is not compact, so $\Omega\setminus K_j$ is open and not empty, and there is $\varphi_j\in\mathcal{D}(\Omega)$ whose support is not contained in $K_j$. If the space were metrizable, there would be a decreasing sequence $U_1\supseteq U_2\supseteq\cdots$ that is a base of neighbourhoods of $0$. As $U_j$ absorbs $\varphi_j$, there would be numbers $c_j>0$ with $c_j\varphi_j\in U_j$, and so $c_j\varphi_j\to0$. This contradicts (4), because the supports of the functions $c_j\varphi_j$ are not contained in one compact subset of $\Omega$.
+(5) Let $K_1\subseteq K_2\subseteq\cdots$ be as in the proof of (3). As $\Omega$ is open and not empty, it is not compact, so $\Omega\setminus K_j$ is open and not empty. By {prf:ref}`thm-decomposition-test-functions`(3) for one point of this set there is $\varphi_j\in\mathcal{D}(\Omega)$ whose support is not contained in $K_j$. If the space were metrizable, there would be a decreasing sequence $U_1\supseteq U_2\supseteq\cdots$ that is a base of neighbourhoods of $0$. As $U_j$ absorbs $\varphi_j$, there would be numbers $c_j>0$ with $c_j\varphi_j\in U_j$, and so $c_j\varphi_j\to0$. This contradicts (4), because the supports of the functions $c_j\varphi_j$ are not contained in one compact subset of $\Omega$.
 :::
 
 :::{prf:example} Sequences of test functions that do not converge

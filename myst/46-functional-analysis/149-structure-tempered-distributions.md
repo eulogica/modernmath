@@ -165,7 +165,7 @@ Let $u\in\mathcal{S}'$ and $\xi_0\in\mathbb{R}^n$. Then $\operatorname{supp}\wid
 :::
 
 :::{prf:proof}
-For $a\in\mathbb{R}^n$ and $\varphi\in\mathcal{S}$ we have $\check\varphi(\xi)=(2\pi)^{-n/2}\int\varphi(x)\,e^{ix\cdot\xi}\,dx$, and we can differentiate under the integral sign. So the tempered distribution $w=\partial^\alpha\delta_{\xi_0}$ satisfies
+For $a\in\mathbb{R}^n$ and $\varphi\in\mathcal{S}$ we have $\check\varphi(\xi)=(2\pi)^{-n/2}\int\varphi(x)\,e^{ix\cdot\xi}\,dx$, and we can differentiate under the integral sign ({prf:ref}`thm-integrals-with-parameter`). So the tempered distribution $w=\partial^\alpha\delta_{\xi_0}$ satisfies
 $$
 \check w(\varphi)=(-1)^{|\alpha|}\,\partial^\alpha\check\varphi(\xi_0)=(2\pi)^{-n/2}\int(-ix)^\alpha\,e^{ix\cdot\xi_0}\,\varphi(x)\,dx .
 $$
@@ -233,9 +233,11 @@ states without proof that every tempered distribution is a derivative of the pro
 polynomial and a bounded continuous function (p. 12 of {cite}`Schwartz1948`), and that the Fourier
 transforms of the distributions with compact support are the entire functions of exponential type
 that are of polynomial growth on $\mathbb{R}^n$, in analogy to a theorem of Paley and Wiener (pp.
-18–19 of {cite}`Schwartz1948`). From the polynomials as the distributions with spectrum in the
-origin Schwartz deduces that Laplace's equation has no tempered solutions except the harmonic
-polynomials, and Liouville's theorem (p. 23 of {cite}`Schwartz1948`).
+18–19 of {cite}`Schwartz1948`). The spectrum of a tempered distribution is defined there as the
+support of its Fourier transform (p. 22 of {cite}`Schwartz1948`). From the polynomials as the
+distributions with spectrum in the origin Schwartz deduces that Laplace's equation has no tempered
+solutions except the harmonic polynomials, and Liouville's theorem (p. 23 of
+{cite}`Schwartz1948`).
 
 Reed and Simon prove the structure theorem by means of expansions in Hermite functions (Section
 V.3 of {cite}`ReedSimon1980`). Treves proves it by arguments similar to those for the structure of
@@ -245,4 +247,4 @@ place of Lebesgue measure (Chapter 7 of {cite}`Rudin1991`).
 
 % formalisation-note
 
-Tempered distributions are defined in Mathlib, in the file `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, by Moritz Doll. Parts of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Distribution/TemperedDistribution`. There $\mathbb{R}^n$ is replaced by a real inner product space of finite dimension, the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$ and no factor before the integral, and some of the results hold for distributions with values in a complex normed space. Of {prf:ref}`thm-structure-tempered` only the representation as the product of a power of $1+|x|^2$ and an element of a Sobolev space was found there, and of {prf:ref}`thm-fourier-compact-support` only the first part.
+Tempered distributions are defined in Mathlib, in the file `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, by Moritz Doll. Parts of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Distribution/TemperedDistribution`. There $\mathbb{R}^n$ is replaced by a real inner product space of finite dimension, the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$ and no factor before the integral, and some of the results hold for distributions with values in a complex normed space. Of {prf:ref}`thm-structure-tempered` only the representation as the product of a power of $1+|x|^2$ and an element of a Sobolev space was found there. Of {prf:ref}`thm-fourier-compact-support` the first part was found, and in the second part the formula for the Fourier transform without its derivatives.
