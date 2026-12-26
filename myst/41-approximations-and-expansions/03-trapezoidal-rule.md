@@ -153,9 +153,14 @@ of class $C^2$ (pp. 251–254 of {cite}`Atkinson1989`). The proof on this page u
 to the error of the linear interpolation. It needs only the existence of the second derivative in the open interval, because the values of
 a derivative also have the intermediate value property.
 
+For continuous functions that need not be twice differentiable, Cruz-Uribe and Neugebauer prove sharp bounds of other kinds, for example
+in terms of a Hölder constant or of the variation of the function (Theorems 1.1 and 1.6, pp. 3–4 of {cite}`CruzUribeNeugebauer2002`). They
+use integration by parts, and say that this idea seems to date back to von Mises, and before that to Peano
+(p. 3 of {cite}`CruzUribeNeugebauer2002`).
+
 The text follows {cite:p}`Atkinson1989`, and Mathlib in the assumptions of item (2) of {prf:ref}`thm-error-of-the-trapezoidal-rule`.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib: to `MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule` (by P.\
-Michael Kielstra). There the error has the opposite sign, and the interval is allowed to be passed through in the other direction.
+The formalisation links on this page point to Mathlib: to `MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule` (by
+P. Michael Kielstra). There the error has the opposite sign, and the interval is allowed to be passed through in the other direction.

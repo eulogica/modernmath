@@ -246,9 +246,13 @@ variables. The paper of 1955 contains Green's theorem for functions that are onl
 the function $\theta=\frac{\partial q}{\partial x}-\frac{\partial p}{\partial y}$: it is integrable, and for every point $z$ the mean of
 $|\theta-\theta(z)|$ over a small disc around $z$ converges to $0$ with the radius. Bochner stressed that nothing is assumed about the
 partial derivatives separately (pp. 230–231 of {cite}`Bochner1955`). The same paper treats simplices in spaces of higher dimension
-(Theorem 2, p. 235 of {cite}`Bochner1955`). A short account of the later work on such divergence theorems is given by Lorent. According to this
-account, Mawhin proved a general divergence theorem of this kind with an integral that extends the Lebesgue integral, and noted that
-Bochner had already obtained Goursat's theorem from Green's theorem (pp. 1–2 of {cite}`Lorent2012`). A theorem of this kind for sets with
+(Theorem 2, p. 235 of {cite}`Bochner1955`). According to Mawhin, Shapiro showed that the second condition is superfluous, by an argument with
+multiple trigonometric series (p. 614 of {cite}`Mawhin1981`). This refers to the paper *On Green's theorem* of 1957, which we have not
+read for this page. In 1981 Mawhin proved the divergence theorem on boxes for maps that are differentiable at every point, without any
+assumption on the integral of the divergence (Theorem 1, p. 625 of {cite}`Mawhin1981`). There the integral is not the one of Lebesgue. It is a
+limit of sums over tagged subdivisions, as in the definition of Kurzweil and Henstock, and the convergence need not be uniform with
+respect to the elongation of the boxes. Lorent gives a short account of such theorems and of their use in proofs of Goursat's theorem
+(pp. 1–2 of {cite}`Lorent2012`). A theorem of this kind for sets with
 locally finite perimeter is in Fremlin's treatise (484N of {cite}`Fremlin2003Vol4`). There the divergence need not be integrable in the sense
 of Lebesgue, and its integral is replaced by the integral of Pfeffer.
 
