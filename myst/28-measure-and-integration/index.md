@@ -31,8 +31,8 @@ space](#sec-finite-products-of-measures); [measurable functions with values in m
 their approximation by simple functions](#sec-strongly-measurable-functions); [convergence in
 measure and Egorov's theorem](#sec-convergence-in-measure); [uniform integrability and Vitali's
 convergence theorem](#sec-uniform-integrability); [locally integrable
-functions](#sec-locally-integrable-functions); [signed and complex measures, with the
-decompositions of Hahn and Jordan](#sec-signed-and-complex-measures); and the [Radon–Nikodym
+functions](#sec-locally-integrable-functions); [signed and complex measures, with the Hahn and Jordan
+decompositions](#sec-signed-and-complex-measures); and the [Radon–Nikodym
 theorem](#sec-radon-nikodym-theorem). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach

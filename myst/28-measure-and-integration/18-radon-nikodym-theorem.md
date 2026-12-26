@@ -291,12 +291,15 @@ Lebesgue proved in 1910 that every additive and absolutely continuous function o
 indefinite integral of an integrable function, which is equal to its derivative almost everywhere (no. 31, p. 399 of {cite}`Lebesgue1910`). For
 functions of one variable the theorem is due to Vitali, who proved in 1905 that the indefinite integrals are the absolutely continuous
 functions (p. 1021 of {cite}`Vitali1905a`); this is {prf:ref}`thm-absolutely-continuous-functions-and-measures`. The theorem was then proved
-in increasing generality by Radon in 1913, by Daniell in 1920, and by Nikodym in 1930 (Historical Notes, p. 854 of {cite}`Kallenberg2021`).
-Nikodym considers a countably additive function on a $\sigma$-algebra of subsets of an arbitrary set, and a finite measure whose null sets
-are null sets of the function (Théorème III, p. 168 of {cite}`Nikodym1930`). The decomposition into an absolutely continuous and a singular
-part, for two countably additive functions on an arbitrary $\sigma$-algebra, is in Hahn's book of 1921 (Chapter VI, §4, Theorems XI
+in increasing generality by Radon in 1913 {cite:p}`Radon1913`, by Daniell in 1920, and by Nikodym in 1930 (Historical Notes,
+p. 854 of {cite}`Kallenberg2021`). Daniell considers a countably additive function $F$ and a nonnegative one $\beta$ on the Borel subsets of an
+interval in a Euclidean space, such that the null sets of $\beta$ are null sets of $F$. He obtains the density of $F$ as the limit of the
+quotients $F(e)/\beta(e)$ along the cells $e$ of successive subdivisions of the interval (pp. 445–448 of {cite}`Daniell1920`). Nikodym
+considers a countably additive function on a $\sigma$-algebra of subsets of an arbitrary set, and a finite measure whose null sets are
+null sets of the function (Théorème III, p. 168 of {cite}`Nikodym1930`). The decomposition into an absolutely continuous and a singular part,
+for two countably additive functions on an arbitrary $\sigma$-algebra, is in Hahn's book of 1921 (Chapter VI, §4, Theorems XI
 and XII, p. 422 of {cite}`Hahn1921a`). A proof that gives both theorems at once was found by von Neumann (Historical Notes,
-p. 854 of {cite}`Kallenberg2021`). We have not seen the works of Radon, Daniell, and von Neumann.
+p. 854 of {cite}`Kallenberg2021`). We have not read the works of Radon and von Neumann for this page.
 
 The text follows Billingsley (Section 32 of {cite}`Billingsley1995`) and Kallenberg (Chapter 2 of {cite}`Kallenberg2021`) for the two theorems, and
 Cohn (Sections 4.2 and 4.3 of {cite}`Cohn2013`) for complex measures.

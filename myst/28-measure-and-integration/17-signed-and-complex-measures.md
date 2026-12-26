@@ -377,4 +377,7 @@ functions, by {prf:ref}`thm-riesz-representation`.
 
 The formalisation links on this page point to Mathlib, where signed and complex measures are vector measures with values in $\mathbb{R}$
 and in $\mathbb{C}$. The Hahn decomposition is in `Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean` and the Jordan
-decomposition in `Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean` (both by Kexing Ying).
+decomposition in `Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean` (both by Kexing Ying). Mutually singular
+measures are in `Mathlib/MeasureTheory/Measure/MutuallySingular.lean` (by Kexing Ying and Yury Kudryashov), and the variation is
+in the files `Defs.lean`, `Basic.lean`, and `SignedMeasure.lean` of the folder
+`Mathlib/MeasureTheory/VectorMeasure/Variation` (all by Oliver Butterley and Yoh Tanimoto).

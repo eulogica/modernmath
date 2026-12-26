@@ -311,12 +311,15 @@ those with the Radon–Nikodym property ({prf:ref}`def-rnp`).
 
 % history
 
-The variation and the semivariation of a set function with values in a Banach space are compared by Bartle, Dunford, and Schwartz in a
-paper of 1955, and the semivariation was introduced by Gowurin in 1936 (Section I.6, pp. 31–32 of {cite}`DiestelUhl1977`). According to the
-same notes, the boundedness of vector measures is due to Rickart (1943), who proved it for a larger class of finitely additive set
-functions, and {prf:ref}`thm-variation-of-vector-measures`(1) is from a book by Dinculeanu (1967). We have not seen these four works.
-{prf:ref}`thm-absolute-continuity-of-vector-measures`(2) is due to Pettis {cite:p}`Pettis1938`, as Diestel and Uhl state
-(p. 33 of {cite}`DiestelUhl1977`).
+The semivariation was introduced by Gowurin in 1936 (Section I.6, p. 32 of {cite}`DiestelUhl1977`). He considers a function $y$ on an interval
+whose values act as bounded operators on a normed space, and he bounds the norms of the sums $\sum_ix_i\,(y(t_{i+1})-y(t_i))$ over the
+partitions of the interval and the vectors $x_i$ of norm at most $1$. He remarks that the least bound is at most the variation of $y$, and
+he gives an example in which it is equal to $1$ and the variation is infinite (p. 257 of {cite}`Gowurin1936`). The variation and the
+semivariation of a set function with values in a Banach space are compared by Bartle, Dunford, and Schwartz in a paper of 1955
+(Section I.6, pp. 31–32 of {cite}`DiestelUhl1977`). According to the same notes, the boundedness of vector measures is due to Rickart (1943),
+who proved it for a larger class of finitely additive set functions, and {prf:ref}`thm-variation-of-vector-measures`(1) is from a book
+by Dinculeanu (1967). We have not seen these three works. {prf:ref}`thm-absolute-continuity-of-vector-measures`(2) is due to Pettis
+{cite:p}`Pettis1938`, as Diestel and Uhl state (p. 33 of {cite}`DiestelUhl1977`).
 
 The text follows Diestel and Uhl (Sections I.1, I.2, and II.2 of {cite}`DiestelUhl1977`), whose vector measures are finitely additive functions
 on an algebra of sets. Bartle (Section 1 of {cite}`Bartle1956`) uses the word semivariation for a larger quantity, which depends on a bilinear

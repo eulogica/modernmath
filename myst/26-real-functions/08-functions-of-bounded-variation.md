@@ -435,7 +435,7 @@ that the extensions of $h$ and $h'$ are equal almost everywhere.
 :::
 
 For functions with values in a Banach space, parts (2) and (3) fail in general, as {prf:ref}`ex-functions-of-bounded-variation`(3)
-shows. They hold if the space has the Radon–Nikod\'ym property of {prf:ref}`def-rnp`: this property gives a density of $\mu_F$ with
+shows. They hold if the space has the Radon–Nikodým property of {prf:ref}`def-rnp`: this property gives a density of $\mu_F$ with
 respect to a finite measure that has the same null sets as $\lambda$.
 
 (sec-fbv-integration-by-parts)=
@@ -562,7 +562,8 @@ absolutely continuous (pp. 1022–1024 of {cite}`Vitali1905a`).
 
 The text follows Cohn (Section 4.4 of {cite}`Cohn2013`) and Kallenberg (pp. 47–50 of {cite}`Kallenberg2021`) for the relation between functions and
 measures. The statements for functions on linearly ordered sets, for functions with values in metric spaces and in Banach spaces, and for
-integration by parts with one-sided limits follow the formalisation in Mathlib.
+integration by parts with one-sided limits follow the formalisation in Mathlib; for monotone functions without common points of
+discontinuity the last formula is in Billingsley (Theorem 18.4 of {cite}`Billingsley1995`).
 
 % formalisation-note
 
@@ -571,4 +572,5 @@ and `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, products and measura
 `Mathlib/Analysis/BoundedVariation.lean`, and the vector measure and integration by parts are in
 `Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean` and
 `Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean` (all by Sébastien Gouëzel). Absolutely continuous functions are in
-`Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean` (by Yizheng Zhu).
+`Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, and their relation to integrals is in
+`Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean` (both by Yizheng Zhu).

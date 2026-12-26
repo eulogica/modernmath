@@ -422,7 +422,7 @@ that the extensions of $h$ and $h'$ are equal almost everywhere.
 \end{proof}
 
 For functions with values in a Banach space, parts (2) and (3) fail in general, as Example~\ref{ex:functions-of-bounded-variation}(3)
-shows. They hold if the space has the Radon--Nikod\'ym property of Definition~\ref{def:rnp}: this property gives a density of $\mu_F$ with
+shows. They hold if the space has the Radon--Nikodým property of Definition~\ref{def:rnp}: this property gives a density of $\mu_F$ with
 respect to a finite measure that has the same null sets as $\lambda$.
 
 \subsection{Integration by parts}\label{sec:fbv-integration-by-parts}
@@ -538,7 +538,8 @@ absolutely continuous \cite[pp.~1022--1024]{Vitali1905a}.
 
 The text follows Cohn \cite[Section~4.4]{Cohn2013} and Kallenberg \cite[pp.~47--50]{Kallenberg2021} for the relation between functions and
 measures. The statements for functions on linearly ordered sets, for functions with values in metric spaces and in Banach spaces, and for
-integration by parts with one-sided limits follow the formalisation in Mathlib.
+integration by parts with one-sided limits follow the formalisation in Mathlib; for monotone functions without common points of
+discontinuity the last formula is in Billingsley \cite[Theorem~18.4]{Billingsley1995}.
 
 % formalisation-note
 
@@ -547,4 +548,5 @@ and \nolinkurl{Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean}, products a
 \nolinkurl{Mathlib/Analysis/BoundedVariation.lean}, and the vector measure and integration by parts are in
 \nolinkurl{Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean} and
 \nolinkurl{Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean} (all by Sébastien Gouëzel). Absolutely continuous functions are in
-\nolinkurl{Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean} (by Yizheng Zhu).
+\nolinkurl{Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean}, and their relation to integrals is in
+\nolinkurl{Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean} (both by Yizheng Zhu).
