@@ -1,0 +1,233 @@
+\section{The ring of integers of a number field}\label{sec:ring-of-integers-number-field}
+
+The ring of integers of a number field $K$, that is, of a finite extension field of $\mathbb{Q}$, consists of the elements of $K$ that are roots of monic polynomials with coefficients in $\mathbb{Z}$. It has the place in $K$ that
+$\mathbb{Z}$ has in $\mathbb{Q}$: $K$ is its field of fractions, and each of its nonzero ideals is a product of prime ideals, which are unique up to their order. As an additive group it is free, and its rank is the degree of $K$. All its
+$\mathbb{Z}$-bases have the same discriminant, a nonzero integer, which is called the discriminant of $K$. For example, the ring of integers of $\mathbb{Q}(\sqrt5)$ has the $\mathbb{Z}$-basis $1,\tfrac12(1+\sqrt5)$, and the discriminant of
+this field is $5$.
+
+This page contains
+\begin{itemize}
+\item the definition of number fields and their rings of integers (Definition~\ref{def:number-field}), and their first properties (Proposition~\ref{prop:ring-of-integers});
+\item the index of a subgroup of a free abelian group of finite rank (Lemma~\ref{lem:subgroups-free-abelian-group}), and the existence of integral bases (Theorem~\ref{thm:integral-bases});
+\item the discriminant of a number field (Definition~\ref{def:discriminant-number-field}), its relation to the discriminants of other bases (Proposition~\ref{prop:discriminant-index}), and its residue modulo $4$ (Theorem~\ref{thm:discriminant-modulo-four});
+\item the quadratic fields and their discriminants (Theorem~\ref{thm:quadratic-fields}), and three fields of degree $3$ or $5$, one of which has no integral basis that consists of the powers of one element (Example~\ref{ex:rings-of-integers}).
+\end{itemize}
+
+\paragraph{Conventions.} On this page $K$ is a number field and $n$ is its degree over $\mathbb{Q}$. We write $\operatorname{disc}(x_1,\dots,x_n)$ for the discriminant $\operatorname{disc}_{K/\mathbb{Q}}(x_1,\dots,x_n)$ of Definition~\ref{def:trace-form-discriminant}. The \emph{discriminant}
+of a monic polynomial with the complex roots $\theta_1,\dots,\theta_n$ is the number $\prod_{i<j}(\theta_i-\theta_j)^2$. An integer is \emph{squarefree} if it is not divisible by the square of a prime number. So $1$ is squarefree and $0$ is not.
+
+\begin{definition}[Number fields and their rings of integers]\label{def:number-field}
+\uses{def:field-extension, def:integral-element}
+\source{\cite[Chapter~I, Section~2, p.~5]{Neukirch1999}; \cite[Chapter~2, pp.~9--12]{Marcus2018}}
+A \emph{number field} is a finite extension field $K$ of $\mathbb{Q}$. Its \emph{ring of integers} $\mathcal{O}_K$ is the integral closure of $\mathbb{Z}$ in $K$, and the elements of $\mathcal{O}_K$ are called the \emph{algebraic integers} in $K$. A number field of degree $2$ is called a
+\emph{quadratic field}. It is \emph{real} if it has a homomorphism into $\mathbb{R}$, and \emph{imaginary} otherwise.
+\end{definition}
+
+\begin{proposition}[First properties of the ring of integers]\label{prop:ring-of-integers}
+\uses{def:number-field, def:dedekind-domain}
+\source{\cite[Chapter~I, Theorem~3.1, p.~17]{Neukirch1999}; \cite[Chapter~2, Theorem~1 and its Corollaries, pp.~10--12]{Marcus2018}}
+\begin{enumerate}
+\item The set $\mathcal{O}_K$ is a subring of $K$, and $\mathcal{O}_K\cap\mathbb{Q}=\mathbb{Z}$.
+\item For every $x\in K$ there is an integer $m\geq1$ with $mx\in\mathcal{O}_K$. In particular $K$ is the field of fractions of $\mathcal{O}_K$, and $\mathcal{O}_K$ contains a basis of $K$ over $\mathbb{Q}$.
+\item An element of $K$ is an algebraic integer if and only if its minimal polynomial over $\mathbb{Q}$ has integral coefficients.
+\item The ring $\mathcal{O}_K$ is a Dedekind domain.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{cor:integral-closure-is-a-ring, prop:integrally-closed-domains, prop:integral-minimal-polynomial, prop:dedekind-principal, thm:dedekind-integral-closure, thm:perfect-fields}
+(1) The integral closure is a ring by Corollary~\ref{cor:integral-closure-is-a-ring}. The ring $\mathbb{Z}$ is a unique factorisation domain, so it is integrally closed by Proposition~\ref{prop:integrally-closed-domains}(1).
+
+(2) Let $x^d+a_1x^{d-1}+\dots+a_d=0$ with $d\geq1$ and $a_i\in\mathbb{Q}$, and let $m\geq1$ be an integer with $ma_i\in\mathbb{Z}$ for all $i$. We multiply the equation by $m^d$ and get $(mx)^d+ma_1(mx)^{d-1}+\dots+m^da_d=0$. The coefficients $m^ia_i$ are integers. So
+$mx\in\mathcal{O}_K$. If we multiply the elements of a basis of $K$ by suitable positive integers, we get a basis in $\mathcal{O}_K$.
+
+(3) This is Proposition~\ref{prop:integral-minimal-polynomial}(1).
+
+(4) The ring $\mathbb{Z}$ is a principal ideal domain, and hence a Dedekind domain (Proposition~\ref{prop:dedekind-principal}(1)). The extension $K/\mathbb{Q}$ is separable by Theorem~\ref{thm:perfect-fields}. So (4) is a case of Theorem~\ref{thm:dedekind-integral-closure}.
+\end{proof}
+
+\begin{lemma}[Subgroups of free abelian groups of finite rank]\label{lem:subgroups-free-abelian-group}
+\source{\cite[Chapter~2, Exercises~24 and~27, p.~32]{Marcus2018}; \cite[Chapter~I, Section~2, p.~15]{Neukirch1999}}
+Let $F$ be a free abelian group with a basis $e_1,\dots,e_n$, and let $M$ be a subgroup of $F$.
+\begin{enumerate}
+\item The group $M$ is free, and it has a basis with at most $n$ elements.
+\item The index $(F:M)$ is finite if and only if $M$ has a basis with $n$ elements.
+\item Let $M$ be generated by $x_1,\dots,x_n$, where $x_j=\sum_{i=1}^na_{ij}e_i$, and let $A=(a_{ij})\in M_n(\mathbb{Z})$. If $\det A\neq0$, then $x_1,\dots,x_n$ is a basis of $M$ and $(F:M)=|\det A|$. If $\det A=0$, then $(F:M)$ is infinite.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:determinant-rules, thm:determinant-product, prop:bases-of-free-modules, thm:cramers-rule}
+For $0\leq k\leq n$ let $F_k$ be the subgroup generated by $e_1,\dots,e_k$. For $k\geq1$ the $k$-th coordinates of the elements of $M\cap F_k$ form an ideal $c_k\mathbb{Z}$ of $\mathbb{Z}$ with $c_k\geq0$. Let $I$ be the set of the $k$ with $c_k>0$, and for $k\in I$ let $z_k$ be an element of $M\cap F_k$ with the
+$k$-th coordinate $c_k$.
+
+(1) We show that the elements $z_k$ with $k\in I$ form a basis of $M$. Let $\sum_{k\in I}m_kz_k=0$ with $m_k\in\mathbb{Z}$. If not all $m_k$ were zero, and if $l$ were the largest index with $m_l\neq0$, then the $l$-th coordinate of the sum would be $m_lc_l\neq0$. So the $z_k$ are linearly
+independent. By induction on $k$ we see that $M\cap F_k$ is generated by the $z_l$ with $l\in I$ and $l\leq k$. For $k=0$ there is nothing to show. Let $k\geq1$ and $x\in M\cap F_k$. The $k$-th coordinate of $x$ is $mc_k$ with $m\in\mathbb{Z}$. If $k\in I$, then $x-mz_k\in M\cap F_{k-1}$, and
+if $k\notin I$, then $x\in M\cap F_{k-1}$. For $k=n$ this shows that the $z_k$ generate $M$.
+
+(2) By Proposition~\ref{prop:bases-of-free-modules}(1) all bases of $M$ have the same number of elements. So we have to show that $(F:M)$ is finite if and only if $I=\{1,\dots,n\}$. If $c_k=0$ for some $k$, then no two of the elements $me_k$ with $m\in\mathbb{Z}$ are in the same class
+modulo $M$, because $(m-m')e_k\in M\cap F_k$ implies $m-m'\in c_k\mathbb{Z}=0$. So the index is infinite. Now let all $c_k$ be positive. We claim that every class of $F$ modulo $M$ contains exactly one element $r=\sum_kr_ke_k$ with $0\leq r_k<c_k$ for all $k$. To find it, we start with an element of
+the class and subtract suitable multiples of $z_n,z_{n-1},\dots,z_1$, in this order. The subtraction of a multiple of $z_k$ changes only the first $k$ coordinates. If $r$ and $r'$ were two different elements of this kind in one class and $k$ were the largest index with $r_k\neq r_k'$, then
+$r-r'$ would be in $M\cap F_k$, so $r_k-r'_k$ would be a multiple of $c_k$, although $0<|r_k-r_k'|<c_k$. This proves the claim, and hence
+\[
+(F:M)=c_1c_2\cdots c_n.
+\]
+
+(3) Let $\det A\neq0$. Then $x_1,\dots,x_n$ are linearly independent, by Theorem~\ref{thm:cramers-rule}(1). So they form a basis of $M$, and the index is finite by (2). Let $(F:M)$ be finite, and let $C$ be the matrix whose $k$-th column consists of the coordinates of $z_k$. It is
+upper triangular, so $\det C=c_1\cdots c_n=(F:M)$. The $z_k$ are linear combinations of $x_1,\dots,x_n$ with integral coefficients. So $C=AU$ with a matrix $U\in M_n(\mathbb{Z})$, and $\det C=\det(A)\det(U)$. This shows that $\det A\neq0$ if the index is finite. In this case
+$x_1,\dots,x_n$ is a basis of $M$, as we have seen, and $\det U=\pm1$ by Proposition~\ref{prop:bases-of-free-modules}(2). So $(F:M)=|\det A|$.
+\end{proof}
+
+\begin{theorem}[Integral bases]\label{thm:integral-bases}
+\uses{def:number-field, def:fractional-ideal}
+\source{\cite[Supplement~XI, Section~175, p.~538]{Dirichlet1894} for $\mathcal{O}_K$ in (1); \cite[Chapter~I, Propositions~2.10 and~2.12, pp.~12--15]{Neukirch1999}; \cite[Chapter~2, Theorem~9 and its Corollary, pp.~21--22]{Marcus2018}; \cite[Chapter~I, Section~2, Theorem~1, p.~7]{Lang1994}}
+Let $\mathfrak{a}$ be a nonzero fractional ideal of $\mathcal{O}_K$.
+\begin{enumerate}
+\item The additive group of $\mathfrak{a}$ is free of rank $n$, and every $\mathbb{Z}$-basis of $\mathfrak{a}$ is a basis of $K$ over $\mathbb{Q}$. In particular this holds for $\mathcal{O}_K$. A $\mathbb{Z}$-basis of $\mathcal{O}_K$ is called an \emph{integral basis} of $K$.
+\item If $\mathfrak{b}\subseteq\mathfrak{a}$ is another nonzero fractional ideal, then the quotient $\mathfrak{a}/\mathfrak{b}$ is finite. In particular $\mathcal{O}_K/\mathfrak{a}$ is finite if $\mathfrak{a}$ is a nonzero ideal of $\mathcal{O}_K$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:ring-of-integers, prop:discriminant-integral-closure, lem:subgroups-free-abelian-group}
+(1) Let $x_1,\dots,x_n\in\mathcal{O}_K$ be a basis of $K$ over $\mathbb{Q}$ (Proposition~\ref{prop:ring-of-integers}(2)), and let $D$ be its discriminant. By Proposition~\ref{prop:discriminant-integral-closure}(1) the number $D$ is a nonzero integer, and
+$D\mathcal{O}_K\subseteq F$, where $F=\mathbb{Z}x_1+\dots+\mathbb{Z}x_n$. There is a nonzero $d\in\mathcal{O}_K$ with $d\mathfrak{a}\subseteq\mathcal{O}_K$, so $Dd\mathfrak{a}\subseteq F$. The group $\mathfrak{a}$ is isomorphic to its image $Dd\mathfrak{a}$ under the multiplication by $Dd$.
+By Lemma~\ref{lem:subgroups-free-abelian-group}(1) it has a basis $y_1,\dots,y_r$ with $r\leq n$. Let $a\in\mathfrak{a}$ be nonzero. The elements $ax_1,\dots,ax_n$ are in $\mathfrak{a}$, and they form a basis of $K$ over $\mathbb{Q}$. So $y_1,\dots,y_r$ generate the vector space $K$ over $\mathbb{Q}$. Hence $r=n$, and
+$y_1,\dots,y_n$ is a basis of $K$.
+
+(2) By (1) the group $\mathfrak{a}$ is free of rank $n$, and its subgroup $\mathfrak{b}$ has a basis with $n$ elements. So the index is finite by Lemma~\ref{lem:subgroups-free-abelian-group}(2).
+\end{proof}
+
+\begin{definition}[Discriminant of a number field]\label{def:discriminant-number-field}
+\uses{thm:integral-bases, def:trace-form-discriminant, prop:discriminant-rules, prop:bases-of-free-modules}
+\source{\cite[p.~402 of the reprint]{Dedekind1871}; \cite[Chapter~I, Section~2, pp.~14--15]{Neukirch1999}; \cite[Chapter~2, Theorem~11, p.~23]{Marcus2018}}
+A \emph{full module} in $K$ is a subgroup $M$ of $K$ that is generated by a basis $x_1,\dots,x_n$ of $K$ over $\mathbb{Q}$. By Theorem~\ref{thm:integral-bases} the nonzero fractional ideals of $\mathcal{O}_K$ are full modules. The \emph{discriminant} of $M$ is the rational number
+\[
+d(M)=\operatorname{disc}(x_1,\dots,x_n).
+\]
+It does not depend on the basis: if $y_1,\dots,y_n$ is another $\mathbb{Z}$-basis of $M$, then $y_j=\sum_iu_{ij}x_i$ with a matrix $U=(u_{ij})\in M_n(\mathbb{Z})$ whose determinant is $1$ or $-1$ (Proposition~\ref{prop:bases-of-free-modules}(2)), and $\det(U)^2=1$ in
+Proposition~\ref{prop:discriminant-rules}(1). The \emph{discriminant} of $K$ is $d_K=d(\mathcal{O}_K)$.
+\end{definition}
+
+\begin{proposition}[Discriminant and index]\label{prop:discriminant-index}
+\uses{def:discriminant-number-field}
+\source{\cite[Supplement~XI, Section~175, p.~537]{Dirichlet1894}; \cite[Chapter~I, Proposition~2.12, p.~15]{Neukirch1999}; \cite[Chapter~2, Exercise~27, p.~32]{Marcus2018}}
+\begin{enumerate}
+\item If $M\subseteq M'$ are full modules in $K$, then $(M':M)$ is finite and $d(M)=(M':M)^2d(M')$.
+\item The discriminant $d_K$ is a nonzero integer. If $x_1,\dots,x_n\in\mathcal{O}_K$ is a basis of $K$ over $\mathbb{Q}$ and $M$ is the subgroup that it generates, then
+  $\operatorname{disc}(x_1,\dots,x_n)=(\mathcal{O}_K:M)^2d_K$. In particular $x_1,\dots,x_n$ is an integral basis if $\operatorname{disc}(x_1,\dots,x_n)$ is squarefree.
+\item Let $K=\mathbb{Q}(\theta)$ with $\theta\in\mathcal{O}_K$, and let $D$ be the discriminant of the minimal polynomial of $\theta$ over $\mathbb{Q}$. Then $D=(\mathcal{O}_K:\mathbb{Z}[\theta])^2d_K$. In particular $\mathcal{O}_K=\mathbb{Z}[\theta]$ if $D$ is squarefree.
+\item Isomorphic number fields have the same discriminant.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:discriminant-rules, lem:subgroups-free-abelian-group, thm:trace-form-separable, thm:perfect-fields, thm:discriminant-embeddings, prop:integral-minimal-polynomial}
+(1) Let $y_1,\dots,y_n$ and $x_1,\dots,x_n$ be $\mathbb{Z}$-bases of $M'$ and $M$, and let $x_j=\sum_ia_{ij}y_i$ with $A=(a_{ij})\in M_n(\mathbb{Z})$. Both families are bases of $K$, so $\det A\neq0$. By Lemma~\ref{lem:subgroups-free-abelian-group}(3) the index of $M$ in $M'$ is $|\det A|$, and
+$d(M)=\det(A)^2d(M')$ by Proposition~\ref{prop:discriminant-rules}(1).
+
+(2) We have $d_K\in\mathbb{Z}$ by Proposition~\ref{prop:discriminant-rules}(4), and $d_K\neq0$ by Theorem~\ref{thm:trace-form-separable}, because $K/\mathbb{Q}$ is separable (Theorem~\ref{thm:perfect-fields}). The formula is (1) with $M'=\mathcal{O}_K$. If the discriminant is squarefree, then the index is $1$.
+
+(3) The minimal polynomial of $\theta$ is monic with integral coefficients (Proposition~\ref{prop:integral-minimal-polynomial}(1)) and has the degree $n$. So $\mathbb{Z}[\theta]$ is generated by $1,\theta,\dots,\theta^{n-1}$ as a group. These elements form a basis of $K$, and their
+discriminant is $D$ by Theorem~\ref{thm:discriminant-embeddings}(2). Now (3) follows from (2).
+
+(4) An isomorphism $\varphi\colon K\to K'$ takes $\mathcal{O}_K$ onto $\mathcal{O}_{K'}$, and an integral basis to an integral basis with the same discriminant, by Proposition~\ref{prop:discriminant-rules}(3).
+\end{proof}
+
+\begin{theorem}[Discriminants modulo $4$]\label{thm:discriminant-modulo-four}
+\uses{def:number-field, def:trace-form-discriminant, def:discriminant-number-field}
+\source{\cite[Chapter~I, Section~2, Exercise~7, p.~15]{Neukirch1999}; \cite[Chapter~2, Exercise~22, p.~31]{Marcus2018}}
+For all $x_1,\dots,x_n\in\mathcal{O}_K$ the integer $\operatorname{disc}(x_1,\dots,x_n)$ is congruent to $0$ or $1$ modulo $4$. In particular $d_K\equiv0$ or $d_K\equiv1$ modulo $4$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:discriminant-embeddings, thm:perfect-fields, thm:normal-closure, thm:galois-characterisations, thm:artin-fixed-field, prop:ring-of-integers, prop:discriminant-rules}
+Let $\sigma_1,\dots,\sigma_n$ be the homomorphisms from $K$ into $\mathbb{C}$. There are $n$ of them, because $K/\mathbb{Q}$ is separable. Let $E$ be the subfield of $\mathbb{C}$ that is generated by the fields $\sigma_i(K)$. By Theorem~\ref{thm:normal-closure} it is a finite normal extension of $\mathbb{Q}$.
+So $E/\mathbb{Q}$ is a Galois extension, by Theorem~\ref{thm:galois-characterisations}. Let $P$ be the sum of the products $\prod_i\sigma_i(x_{\pi(i)})$ for all even permutations $\pi$ of $\{1,\dots,n\}$, and let $N$ be the sum of these products for all odd permutations. By Theorem~\ref{thm:discriminant-embeddings}(1) we have
+\[
+\operatorname{disc}(x_1,\dots,x_n)=\det\bigl(\sigma_i(x_j)\bigr)^2=(P-N)^2=(P+N)^2-4PN.
+\]
+The numbers $P$ and $N$ are in $\mathcal{O}_E$, since the $\sigma_i(x_j)$ are integral over $\mathbb{Z}$. An element $\tau$ of the Galois group of $E/\mathbb{Q}$ permutes the homomorphisms $\sigma_i$, that is, $\tau\sigma_i=\sigma_{\rho(i)}$ with a permutation $\rho$. If $\rho$ is even, then
+$\tau(P)=P$ and $\tau(N)=N$, and if $\rho$ is odd, then $\tau(P)=N$ and $\tau(N)=P$. In both cases $\tau$ fixes $P+N$ and $PN$. So these two numbers are in $\mathbb{Q}\cap\mathcal{O}_E=\mathbb{Z}$ (Proposition~\ref{prop:ring-of-integers}(1)). Hence the discriminant is congruent to the
+square $(P+N)^2$ modulo $4$, and the square of an integer is congruent to $0$ or $1$ modulo $4$.
+\end{proof}
+
+\begin{theorem}[Quadratic fields and their discriminants]\label{thm:quadratic-fields}
+\uses{def:number-field, thm:integral-bases, def:discriminant-number-field}
+\source{\cite[Chapter~I, Section~2, Exercise~4, p.~15]{Neukirch1999}; \cite[Chapter~2, Corollary~2 of Theorem~1, p.~11, and pp.~22--24]{Marcus2018}; \cite[Chapter~IV, Section~2, Theorem~5, p.~76]{Lang1994}}
+\begin{enumerate}
+\item If $m\neq1$ is a squarefree integer, then $\mathbb{Q}(\sqrt m)$ is a quadratic field. Every quadratic field is isomorphic to $\mathbb{Q}(\sqrt m)$ for exactly one such $m$. It is real if $m>0$ and imaginary if $m<0$.
+\item Let $K=\mathbb{Q}(\sqrt m)$ with a squarefree integer $m\neq1$. If $m\equiv1$ modulo $4$, then $1,\tfrac12(1+\sqrt m)$ is an integral basis and $d_K=m$. If $m\equiv2$ or $m\equiv3$ modulo $4$, then $1,\sqrt m$ is an integral basis and $d_K=4m$.
+\item Let $K$ be a quadratic field with the discriminant $d$. Then $K=\mathbb{Q}(\sqrt d)$, and $1,\tfrac12(d+\sqrt d)$ is an integral basis. So two quadratic fields are isomorphic if and only if they have the same discriminant.
+\item An integer $d$ is the discriminant of a quadratic field if and only if $d\neq1$ and either $d$ is squarefree and $d\equiv1$ modulo $4$, or $d=4m$ with a squarefree integer $m$ such that $m\equiv2$ or $m\equiv3$ modulo $4$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{ex:integral-extensions, ex:trace-norm-discriminant, prop:discriminant-rules, prop:discriminant-index}
+(1) A squarefree integer $m\neq1$ is not the square of a rational number, so $\mathbb{Q}(\sqrt m)$ has the degree $2$. Let $K$ be a quadratic field, and let $x\in K$ with $x\notin\mathbb{Q}$. Then $x^2+ax+b=0$ with $a,b\in\mathbb{Q}$, and $(2x+a)^2=a^2-4b$. This number is not a square in $\mathbb{Q}$, since
+$x\notin\mathbb{Q}$. It can be written as $r^2m$ with a positive rational number $r$ and a squarefree integer $m\neq1$. So $K$ contains the square root $(2x+a)/r$ of $m$, and it is generated by it.
+
+Suppose that $\mathbb{Q}(\sqrt m)$ also contains a square root $a+b\sqrt m$ of a squarefree integer $m'\neq1$, where $a,b\in\mathbb{Q}$. Then $m'=a^2+b^2m+2ab\sqrt m$, so $ab=0$. We have $b\neq0$, because $m'$ is not a square in $\mathbb{Q}$. Hence $a=0$ and $mm'=(bm)^2$. So $mm'$ is a positive integer that is the square of an integer. Every prime number
+that divides one of the squarefree numbers $m$ and $m'$ therefore divides the other one, and $m$ and $m'$ have the same sign. So $m=m'$. The last statement holds because a homomorphism from $\mathbb{Q}(\sqrt m)$ into $\mathbb{R}$ takes $\sqrt m$ to a real square root of $m$.
+
+(2) By Example~\ref{ex:integral-extensions} the ring $\mathcal{O}_K$ is $\mathbb{Z}[\omega]$ with $\omega=\tfrac12(1+\sqrt m)$ in the first case and $\omega=\sqrt m$ in the second case. In the first case $\omega^2=\omega+\tfrac14(m-1)$, and in the second case $\omega^2=m$. So $1,\omega$ is an integral basis. The
+discriminant of $1,\sqrt m$ is $4m$ by Example~\ref{ex:trace-norm-discriminant}(1). In the first case the matrix that expresses $1,\omega$ by $1,\sqrt m$ has the determinant $\tfrac12$, and $\operatorname{disc}(1,\omega)=\tfrac14\cdot4m=m$ by Proposition~\ref{prop:discriminant-rules}(1).
+
+(3) Let $K=\mathbb{Q}(\sqrt m)$ as in (2). Then $d=m$ or $d=4m$, so $K=\mathbb{Q}(\sqrt d)$. If $d=m$, then $\tfrac12(d+\sqrt d)=\tfrac12(m-1)+\omega$, where $\tfrac12(m-1)$ is an integer. If $d=4m$, then $\tfrac12(d+\sqrt d)=2m+\omega$ for the square root $\sqrt d=2\sqrt m$. So
+$1,\tfrac12(d+\sqrt d)$ is an integral basis, and with the other sign of $\sqrt d$ it is one too, since $\tfrac12(d-\sqrt d)=d-\tfrac12(d+\sqrt d)$. The field $\mathbb{Q}(\sqrt d)$ is determined by $d$, and isomorphic fields have the same discriminant by Proposition~\ref{prop:discriminant-index}(4).
+
+(4) This follows from (1) and (2), because in the second case $4m\neq1$.
+\end{proof}
+
+\begin{example}[Fields of degree three and five]\label{ex:rings-of-integers}
+\uses{def:number-field, thm:integral-bases, def:discriminant-number-field, prop:discriminant-index, ex:trace-norm-discriminant, prop:discriminant-rules}
+\origin{\cite[pp.~405--406 of the reprint]{Dedekind1871} for (3)}
+\source{\cite[Chapter~2, Exercise~28, p.~33]{Marcus2018}; \cite[Chapter~V, Section~4, p.~121]{Lang1994}; \cite[Chapter~III, Section~2, Exercise~1, p.~207]{Neukirch1999}}
+(1) The polynomial $t^3-t-1$ has no rational root, because such a root would be $1$ or $-1$. So it is irreducible over $\mathbb{Q}$. By Example~\ref{ex:trace-norm-discriminant}(2) its discriminant is $4-27=-23$, which is squarefree. So the field $K=\mathbb{Q}(\theta)$ with
+$\theta^3=\theta+1$ has the ring of integers $\mathbb{Z}[\theta]$ and the discriminant $-23$.
+
+(2) Let $f=t^5-t+1$. If $\alpha$ is a root of $f$ in an extension field of $\mathbb{F}_5$, then $\alpha+1$, $\alpha+2$, $\alpha+3$, and $\alpha+4$ are also roots, because $(\alpha+i)^5=\alpha^5+i$ for $i\in\mathbb{F}_5$. The five roots generate the same extension of $\mathbb{F}_5$. So all irreducible factors of $f$ over
+$\mathbb{F}_5$ have the same degree, which is $1$ or $5$. As $x^5-x+1=1$ for all $x\in\mathbb{F}_5$, there is no factor of degree $1$. So $f$ is irreducible modulo $5$, and hence over $\mathbb{Q}$. By Example~\ref{ex:trace-norm-discriminant}(2) its discriminant is $5^5-4^4=2869=19\cdot151$, which is
+squarefree. So the field $\mathbb{Q}(\theta)$ with $\theta^5-\theta+1=0$ has the ring of integers $\mathbb{Z}[\theta]$ and the discriminant $2869$.
+
+(3) The polynomial $f=t^3-t^2-2t-8$ is irreducible over $\mathbb{Q}$, because none of the divisors $\pm1,\pm2,\pm4,\pm8$ of $8$ is a root. Let $K=\mathbb{Q}(\theta)$ with $f(\theta)=0$. The three roots of $f$ have the sum $1$, and the sum of their products in pairs is $-2$. So the traces of $1$, $\theta$, and $\theta^2$ are
+$3$, $1$, and $1+4=5$. By $\theta^3=\theta^2+2\theta+8$ the traces of $\theta^3$ and $\theta^4$ are $5+2+24=31$ and $31+10+8=49$. Hence
+\[
+\operatorname{disc}(1,\theta,\theta^2)=\det\begin{pmatrix}3&1&5\\1&5&31\\5&31&49\end{pmatrix}=-2012=-4\cdot503.
+\]
+The element $\eta=\tfrac12(\theta^2-\theta-2)$ satisfies $\theta\eta=4$. If we multiply $f(\theta)=0$ by $\eta^3/8$, we get $8-2\eta-\eta^2-\eta^3=0$. So $\eta\in\mathcal{O}_K$. The matrix that expresses $1,\theta,\eta$ by $1,\theta,\theta^2$ has the determinant
+$\tfrac12$. So $\operatorname{disc}(1,\theta,\eta)=-503$. Since $503$ is a prime number, $1,\theta,\eta$ is an integral basis, and $d_K=-503$.
+
+There is no $\alpha\in\mathcal{O}_K$ with $\mathcal{O}_K=\mathbb{Z}[\alpha]$. Indeed,
+\[
+\theta^2=\theta+2+2\eta,\qquad\eta^2=-\eta-2+2\theta,\qquad\theta\eta=4,
+\]
+where the second equation is the equation of $\eta$ divided by $\eta$. For $\alpha=a+b\theta+c\eta$ with $a,b,c\in\mathbb{Z}$ this gives
+\[
+\alpha^2-\alpha\equiv(a^2-a)+(b^2-b)\theta+(c^2-c)\eta\equiv0\pmod{2\mathcal{O}_K}.
+\]
+So $\tfrac12(\alpha^2-\alpha)$ is in $\mathcal{O}_K$. But it is not in $\mathbb{Z}[\alpha]$ if $1,\alpha,\alpha^2$ are linearly independent, and otherwise $\mathbb{Z}[\alpha]$ does not have the rank $3$.
+\end{example}
+
+\history
+
+In 1871 Dedekind published a notice on the second edition of Dirichlet's lectures on number theory, an edition to which he had added his theory of ideals. He writes there that the algebraic integers of a number field have a basis over the integers, and that the discriminant of such a basis has the smallest absolute value among the discriminants, different from $0$, of $n$ algebraic integers of the field, where $n$ is the degree. He calls the discriminant of such a basis the discriminant or the fundamental number (``Grundzahl'') of the field, and he adds that the discriminant of any $n$ algebraic integers of the field is the product of this number and a square \cite[p.~402 of the reprint]{Dedekind1871}. Proofs are in his eleventh supplement to the fourth edition of the lectures
+\cite[Supplement~XI, Section~175, pp.~537--538]{Dirichlet1894}.
+
+The notice of 1871 also contains the field of Example~\ref{ex:rings-of-integers}(3), with two algebraic integers whose product is $4$ and with the discriminant $-503$. For a given prime number, Dedekind had looked in every number field for an algebraic integer $\omega$ such that the index of $\mathbb{Z}[\omega]$ is not divisible by this prime number. In this field the index is even
+for every $\omega$ that generates it, and $2$ is the product of three different prime ideals \cite[pp.~404--406 of the reprint]{Dedekind1871}.
+
+In the \emph{Geometrie der Zahlen} of 1896 Minkowski gives another proof that a number field has an integral basis. He writes the algebraic integers as rational combinations of $n$ independent ones. Among the finitely many with coordinates between $0$ and $1$ he chooses elements whose last nonzero coordinate is as small as possible \cite[Section~41, pp.~127--129]{Minkowski1896}.
+For the elements of the theory he refers to the eleventh supplement of Dedekind to Dirichlet's lectures on number theory and to a memoir of Kronecker \cite[Section~41, p.~123]{Minkowski1896}.
+
+Neukirch and Marcus call the theorem on the discriminant modulo $4$ after Stickelberger. The proof on this page follows the hints in the exercises of their books \cite[Chapter~I, Section~2, Exercise~7, p.~15]{Neukirch1999}, \cite[Chapter~2, Exercise~22, p.~31]{Marcus2018}. The proof of the existence of integral bases by the discriminant
+of a basis of algebraic integers is in the books of Neukirch, Marcus, and Lang \cite[Chapter~I, Proposition~2.10, p.~12]{Neukirch1999}, \cite[Chapter~2, Theorem~9, p.~21]{Marcus2018}, \cite[Chapter~I, Section~2, Theorem~1, p.~7]{Lang1994}. According to Lang, the field in Example~\ref{ex:rings-of-integers}(2) is an example due to Artin
+\cite[Chapter~V, Section~4, p.~121]{Lang1994}. The polynomial $t^3-t^2-2t-8$ occurs in the book of Neukirch, as an example in which the discriminants of the elements that generate the field do not have the discriminant of the field as their greatest common divisor \cite[Chapter~III, Section~2, Exercise~1, p.~207]{Neukirch1999}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib number fields, their rings of integers, and integral bases are in \nolinkurl{Mathlib/NumberTheory/NumberField/Basic.lean} (by Ashvni Narayanan and Anne Baanen), and the discriminant is in \nolinkurl{Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean} (by
+Xavier Roblot). Subgroups of free abelian groups are in \nolinkurl{Mathlib/LinearAlgebra/FreeModule/PID.lean} (by Anne Baanen), and the formula for their index is in \nolinkurl{Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean} (by Anne Baanen, Alex J. Best, and Xavier Roblot). Quadratic fields appear in Mathlib as
+the algebras with the basis $1,\omega$ and the relation $\omega^2=a+b\omega$, in the directory \nolinkurl{Mathlib/Algebra/QuadraticAlgebra} (the files on integral elements are by Xavier Roblot). The residue of the discriminant modulo $4$, the relation between the discriminant and the index, the discriminants of quadratic
+fields, and the first and the third field in Example~\ref{ex:rings-of-integers} are in Tau Ceti (by the Tau Ceti contributors), in the folders \nolinkurl{NumberField}, \nolinkurl{Multiquadratic}, and \nolinkurl{QuadraticOrder} of \nolinkurl{TauCeti/NumberTheory}.
