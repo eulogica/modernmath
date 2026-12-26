@@ -9019,9 +9019,7 @@ thm:continuity-of-composition-lebesgue:
       set of finite measure is approximated from inside by compact sets.
     checked: 2026-12-26
 
-# Completely positive maps, Hilbert C*-modules, and the group K_0 of a C*-algebra.
-# The library Tau Ceti uses modules with an action from the left; a right
-# Hilbert B-module is a module over the opposite algebra of B there.
+# 144 Test functions
 
 def:functions-supported-in-compact:
   - decl: [ContDiffMapSupportedIn, ContDiffMapSupportedIn.topologicalSpace,
@@ -9146,7 +9144,7 @@ thm:regularisation-test-functions:
       norms is not among them.
     checked: 2026-12-26
 
-# 146 Distributions
+# 145 Distributions
 
 def:distribution:
   - decl: Distribution
@@ -9282,7 +9280,7 @@ prop:distributions-interval:
       a constant, which is a part of (2).
     checked: 2026-12-26
 
-# 147 Supports of distributions
+# 146 Supports of distributions
 
 def:restriction-distribution:
   - decl: Distribution.restrictCLM
@@ -9392,7 +9390,7 @@ prop:singular-support:
       functions, in the last one with a function that is smooth on the whole space.
     checked: 2026-12-26
 
-# 148 Tensor products and the Schwartz kernel theorem
+# 147 Tensor products and the Schwartz kernel theorem
 
 thm:distributions-with-parameter:
   - decl: [Distribution.partialPairing, Distribution.partialPairing_apply,
@@ -9518,7 +9516,7 @@ prop:kernel-operators:
       for almost every x is not stated there.
     checked: 2026-12-26
 
-# 149 Structure of tempered distributions
+# 148 Structure of tempered distributions
 
 prop:tempered-as-distributions:
   - decl: [TemperedDistribution.exists_norm_le_sum_seminorm,
@@ -9601,6 +9599,10 @@ thm:structure-tempered:
       element of a Sobolev space H^s with real s. This is a step in the proof of
       (1). The continuous functions in (1) and (2) are not among them.
     checked: 2026-12-26
+
+# 139 to 143: completely positive maps, Hilbert C*-modules, and the group K_0 of a C*-algebra.
+# The library Tau Ceti uses modules with an action from the left; a right
+# Hilbert B-module is a module over the opposite algebra of B there.
 
 thm:uniqueness-minimal-dilation:
   - decl: [CompletelyPositiveMap.stinespring_nonUnital,
