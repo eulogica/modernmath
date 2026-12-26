@@ -335,7 +335,7 @@ $y\in X\setminus U$. The set $W=\{\mu\in\mathcal{P}(X):\int f\,d\mu<1\}$ is an o
 implies $y\in U$. So the inverse map $\delta_x\mapsto x$ is continuous.
 :::
 
-A finite measure on a separable complete metric space is determined by the integrals of much fewer functions than all bounded continuous
+A finite measure on a separable complete metric space is determined by the integrals of far fewer functions than all bounded continuous
 ones. The next theorem is used for the functions $x\mapsto e^{i\langle x,t\rangle}$.
 
 :::{prf:theorem} Subalgebras that separate points separate measures
