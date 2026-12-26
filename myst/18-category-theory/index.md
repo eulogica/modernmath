@@ -75,7 +75,7 @@ additive functors between abelian categories the two meanings agree. An
 *exact category* without qualification is an additive category with an exact structure ({prf:ref}`def-exact-structure`); the regular categories in which every
 equivalence relation is effective are called
 Barr-exact ({prf:ref}`def-barr-exact-category`), and a *semi-abelian* category
-is as in{prf:ref}`def-homological-category`. Sheaves are sheaves of sets unless
+is as in {prf:ref}`def-homological-category`. Sheaves are sheaves of sets unless
 stated otherwise, and the sites of [](#sec-grothendieck-toposes) have small
 underlying categories. In [](#sec-left-heart-polish) and
 [](#sec-exact-completion-polish), the morphisms of categories of topological

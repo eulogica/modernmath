@@ -175,7 +175,7 @@ admits classification by countable structures, hence is Borel reducible to
 ${\cong_{\mathrm{graphs}}}$ ({prf:ref}`def-classifiable` and
 {prf:ref}`thm-graphs-complete`). The reduction is strict, since ${=^{3+}}$ is Borel
 and ${\cong_{\mathrm{graphs}}}$ is not ({prf:ref}`thm-complete-analytic`). The
-reduction ${=^+}\leq_B{\cong_{\mathrm{CMS}}}$ is in{prf:ref}`rem-cantor-minimal`. For the
+reduction ${=^+}\leq_B{\cong_{\mathrm{CMS}}}$ is in {prf:ref}`rem-cantor-minimal`. For the
 last reduction, a homeomorphism $\varphi$ of $2^{\mathbb{N}}$ is minimal if and only
 if for every non-empty clopen set $U$ there is $n$ with
 $\bigcup_{|k|\leq n}\varphi^k(U)=2^{\mathbb{N}}$: if $\varphi$ is minimal, the union

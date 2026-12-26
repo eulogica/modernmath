@@ -5,7 +5,7 @@ A space is Hausdorff if any two distinct points have disjoint neighbourhoods
 ({prf:ref}`def-hausdorff-space`). Equivalently, a proper filter has at most one
 limit, or the diagonal is closed ({prf:ref}`thm-hausdorff-criteria`). So continuous
 maps into a Hausdorff space that agree on a dense set are equal
-({prf:ref}`prop-coincidence-set`). The section also treats two related conditions:
+({prf:ref}`prop-coincidence-set`). The page also treats two related conditions:
 the $R_1$ spaces, in which any two points that are not inseparable have disjoint
 neighbourhoods, and the $T_{2\frac12}$ spaces, in which distinct points have
 neighbourhoods with disjoint closures. Every space has a largest Hausdorff quotient
