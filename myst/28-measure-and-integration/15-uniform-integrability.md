@@ -44,8 +44,8 @@ Let $(f_i)_{i\in I}$ be a family of strongly measurable functions $X\to E$.
 For $p>0$ the family is *uniformly integrable of order $p$* if the family of the functions $\|f_i\|^p$ is uniformly integrable.
 :::
 
-If $\mu$ is finite, then every family is uniformly tight. On a space of finite measure one finds in the literature the condition in
-{prf:ref}`thm-criteria-for-uniform-integrability`(d) as the definition of uniform integrability.
+If $\mu$ is finite, then every family is uniformly tight. For finite measures the condition in
+{prf:ref}`thm-criteria-for-uniform-integrability`(d) is often taken as the definition of uniform integrability.
 
 :::{prf:theorem} Equivalent forms of uniform integrability
 :label: thm-criteria-for-uniform-integrability
@@ -282,8 +282,9 @@ identity, in both directions (nos. 12–23, pp. 445–452 of {cite}`ValleePoussi
 The definition for arbitrary measures in the text is the one of Fremlin (246A of {cite}`Fremlin2003`), whose treatise has the operations of
 {prf:ref}`prop-stability-of-uniform-integrability` and further equivalent conditions. The formulation of
 {prf:ref}`thm-vitali-convergence` for all exponents $p>0$ is the one of Kallenberg for random variables
-(Theorem 5.12 of {cite}`Kallenberg2021`). Billingsley proves {prf:ref}`cor-scheffe-lemma` from the dominated convergence theorem, applied
-to $(f-f_n)^+$, and calls it Scheffé's theorem (Theorem 16.12 of {cite}`Billingsley1995`).
+(Theorem 5.12 of {cite}`Kallenberg2021`). For finite measures much of this is in exercises of the book of Cohn
+(Exercises 4.2.12–4.2.16 of {cite}`Cohn2013`). Billingsley proves {prf:ref}`cor-scheffe-lemma` from the dominated convergence theorem,
+applied to $(f-f_n)^+$, and calls it Scheffé's theorem (Theorem 16.12 of {cite}`Billingsley1995`).
 
 % formalisation-note
 

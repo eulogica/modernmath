@@ -101,7 +101,7 @@ If $\mu$ is counting measure on a set $I$, then $L^p(\mu)$ is the space $\ell^p(
 $\sum_i|a_i|^p<\infty$, or of the bounded families if $p=\infty$.
 
 (sec-ls-inequalities)=
-## The inequalities of Hölder and Minkowski
+## Hölder's inequality and Minkowski's inequality
 
 :::{prf:theorem} Hölder's inequality
 :label: thm-hoelder-inequality-integrals

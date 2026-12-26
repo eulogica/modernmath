@@ -189,17 +189,19 @@ series converges to the function at every point, since it converges in the mean 
 
 \subsection{Compositions and translations}\label{sec:dl-compositions}
 
-Let $X$ and $Y$ be topological spaces, let $\mu$ be a measure on the Borel sets of $X$, and let $\nu$ be a measure on the Borel sets of
-$Y$. We write $M(\mu,\nu)$ for the set of the continuous maps $\varphi\colon X\to Y$ with $\varphi_*\mu=\nu$, with the topology induced by
-the compact-open topology of $C(X,Y)$. By Proposition~\ref{prop:lebesgue-spaces-and-maps}(1) the function $h\circ\varphi$ belongs to
-$L^p(\mu)$ and satisfies $\|h\circ\varphi\|_p=\|h\|_p$ for all $h\in L^p(\nu)$ and $\varphi\in M(\mu,\nu)$.
+For topological spaces $X$ and $Y$ with measures $\mu$ on the Borel sets of $X$ and $\nu$ on the Borel sets of $Y$ we write $M(\mu,\nu)$
+for the set of the continuous maps $\varphi\colon X\to Y$ with $\varphi_*\mu=\nu$, with the topology induced by the compact-open topology
+of $C(X,Y)$. By Proposition~\ref{prop:lebesgue-spaces-and-maps}(1) the function $h\circ\varphi$ belongs to $L^p(\mu)$ and satisfies
+$\|h\circ\varphi\|_p=\|h\|_p$ for all $h\in L^p(\nu)$ and $\varphi\in M(\mu,\nu)$.
 
 \begin{theorem}[Continuity of the composition]\label{thm:continuity-of-composition-lebesgue}
 \uses{def:lebesgue-space, def:image-measure, def:compact-open-topology, prop:lebesgue-spaces-and-maps, def:hausdorff-space,
   def:borel-sets}
-Let $X$ be a Hausdorff space, let $\mu$ and $\nu$ be as above, and let $p<\infty$. Suppose that
-$\mu(A)=\sup\{\mu(K):K\subseteq A\text{ compact}\}$ for every Borel set $A\subseteq X$ of finite measure, and that the bounded continuous
-functions that belong to $L^p(\nu)$ are dense in $L^p(\nu)$. Then the map
+Let $X$ be a Hausdorff space, let $Y$ be a topological space, let $\mu$ and $\nu$ be measures on the Borel sets of $X$ and of $Y$, and let
+$p<\infty$. Let $M(\mu,\nu)$ be the set of the continuous maps $\varphi\colon X\to Y$ with $\varphi_*\mu=\nu$, with the topology induced
+by the compact-open topology of $C(X,Y)$. Suppose that $\mu(A)=\sup\{\mu(K):K\subseteq A\text{ compact}\}$ for every Borel set
+$A\subseteq X$ of finite measure, and that the bounded continuous functions that belong to $L^p(\nu)$ are dense in $L^p(\nu)$. Then the
+map
 \[
 L^p(\nu)\times M(\mu,\nu)\to L^p(\mu),\qquad(h,\varphi)\mapsto h\circ\varphi,
 \]

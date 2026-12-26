@@ -78,7 +78,7 @@ homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
 [reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels), the [spaces
-$L^p(\mu)$ with the inequalities of Hölder and Minkowski](#sec-lebesgue-spaces) and their [dense
+$L^p(\mu)$ with Hölder's inequality and Minkowski's inequality](#sec-lebesgue-spaces) and their [dense
 subspaces](#sec-dense-subspaces-lebesgue-spaces), and
 [Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives, with their
 embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
