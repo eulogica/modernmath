@@ -3322,6 +3322,16 @@ def:purely-infinite:
       Only the infinite projections. Purely infinite algebras are not defined.
     checked: 2026-12-26
 
+prop:simple-algebras:
+  - decl: TwoSidedIdeal.eq_bot_or_eq_top_of_forall_isClosed
+    source: tauceti
+    match: partial
+    note: >-
+      The first half of (1): if the invertible elements of a topological ring form an open set, as in a Banach
+      algebra with unit, and the only closed two-sided ideals are 0 and the whole ring, then there are no
+      other two-sided ideals. The assertion on the compact operators, (2), and (3) were not found.
+    checked: 2026-12-26
+
 def:cstar-dynamical-system:
   - decl: [TauCeti.CStarAction, TauCeti.CStarAction.CovariantRepresentation]
     source: tauceti
@@ -6186,14 +6196,14 @@ cor:functional-calculus-parameters:
     checked: 2026-12-25
 
 prop:functional-calculus-integrals:
-  - decl: [cfc_integral, cfc_integral', integrable_cfc]
+  - decl: [cfc_integral, cfc_integral', integrable_cfc, cfcₙ_integral]
     match: partial
     note: >-
       Mathlib uses the Bochner integral of functions with values in A. The first declaration assumes that F is
       continuous in both variables. The second one assumes that x ↦ F_x is integrable as a function with
       values in C(σ(a)). The formula with functionals and the inequality for the norm follow from the
-      properties of the Bochner integral.
-    checked: 2026-12-25
+      properties of the Bochner integral. The last declaration is the first one for algebras without unit.
+    checked: 2026-12-26
 
 prop:integrals-order:
   - decl: MeasureTheory.integral_monotoneOn_of_integrand_ae
