@@ -199,6 +199,8 @@ Let $X$ be a vector field on a smooth manifold $M$. An *integral curve* of $X$ i
 
 If $c\colon J\to M$ is an integral curve of $X$ and $s\in\mathbb{R}$, then $t\mapsto c(s+t)$ is an integral curve of $X$ on the interval $J-s=\{t:s+t\in J\}$, because its velocity at $t$ is $c'(s+t)$.
 
+In a chart the next lemma is the theorem on the local existence and uniqueness of solutions of ordinary differential equations. For fields on Banach spaces that may also depend on the time, see {prf:ref}`thm-picard-lindelof` and {prf:ref}`thm-ode-uniqueness`.
+
 :::{prf:lemma} Local existence and uniqueness of integral curves
 :label: lem-local-integral-curves
 
