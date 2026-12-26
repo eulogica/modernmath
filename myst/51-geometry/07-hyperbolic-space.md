@@ -67,7 +67,10 @@ Let $p=(x,s)$ and $q=(y,t)$ be points of $\mathbb{H}^n$.
 
 1. We have
    $$
-   \cosh d(p,q)=1+\frac{|p-q|^2}{2st}=\frac{|x-y|^2+s^2+t^2}{2st}=\frac{|x-y|^2}{2st}+\cosh\log\frac ts .
+   \begin{aligned}
+   \cosh d(p,q)&=1+\frac{|p-q|^2}{2st}=\frac{|x-y|^2+s^2+t^2}{2st}\\
+   &=\frac{|x-y|^2}{2st}+\cosh\log\frac ts .
+   \end{aligned}
    $$
 1. We have $d(p,q)\ge|\log(t/s)|$, with equality if and only if $x=y$.
 1. For $n=2$ the map $x+ti\mapsto(x,t)$ from the upper half-plane $\mathbb{H}$ to $\mathbb{H}^2$ is a bijection that preserves the
@@ -367,7 +370,10 @@ $$
 $$
 Therefore
 $$
-1+\frac{2|F(p)-F(q)|^2}{(1-|F(p)|^2)(1-|F(q)|^2)}=1+\frac{8|p-q|^2}{16st}=1+\frac{|p-q|^2}{2st}=\cosh d(p,q),
+\begin{aligned}
+1+\frac{2|F(p)-F(q)|^2}{(1-|F(p)|^2)(1-|F(q)|^2)}&=1+\frac{8|p-q|^2}{16st}\\
+&=1+\frac{|p-q|^2}{2st}=\cosh d(p,q),
+\end{aligned}
 $$
 which is the claim.
 :::
