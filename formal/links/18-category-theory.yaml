@@ -1262,3 +1262,318 @@ thm:abelian-sheaves-site:
       is the exactness of the associated sheaf functor. The third and fourth
       declarations are the case of sheaves of abelian groups.
     checked: 2026-12-25
+
+def:categorical-localisation:
+  - decl: [CategoryTheory.Localization.Construction.LocQuiver, CategoryTheory.Localization.Construction.relations, CategoryTheory.MorphismProperty.Localization, CategoryTheory.Functor.IsLocalization]
+    match: definition
+    note: >-
+      W is a predicate on arrows. The quiver adds a reverse step for each
+      arrow satisfying W. The quotient imposes the identity and composition
+      relations and the two inverse laws. IsLocalization asks that L invert
+      W and that path evaluation be fully faithful and essentially
+      surjective, the equivalence criterion with choice.
+    checked: 2026-12-26
+
+thm:existence-of-categorical-localisation:
+  - decl: [CategoryTheory.MorphismProperty.Q, CategoryTheory.Localization.Construction.objEquiv, CategoryTheory.Functor.q_isLocalization, CategoryTheory.Localization.Construction.lift, CategoryTheory.Localization.Construction.fac, CategoryTheory.Localization.Construction.uniq, CategoryTheory.Localization.strictUniversalPropertyFixedTargetQ]
+    match: same
+    note: >-
+      The object map of Q is the canonical bijection with the objects of the
+      quotient. For objects in universe u and hom-sets in v the quotient has
+      objects in u and hom-sets in max(u, v). For each target, fac gives
+      equality of functors after precomposition with Q, and uniq says that
+      this equality determines the lift. Strict factorisation here concerns
+      the path model.
+    checked: 2026-12-26
+
+thm:categorical-localisation-universal-property:
+  - decl: [CategoryTheory.Localization.functorEquivalence, CategoryTheory.Localization.fullyFaithfulWhiskeringLeft]
+    match: same
+    note: >-
+      For any localisation L, the equivalence has forward functor H ↦ L ⋙ H,
+      written HL on the page. Its target is the full subcategory of functors
+      inverting W. Full faithfulness of precomposition into the whole
+      functor category gives the unique lift of each natural transformation.
+    checked: 2026-12-26
+
+prop:equivalence-of-categorical-localisations:
+  - decl: [CategoryTheory.Localization.uniq, CategoryTheory.Localization.compUniqFunctor, CategoryTheory.Localization.isoUniqFunctor]
+    match: same
+    note: >-
+      Both functors must localise the same category at the same W. The two
+      targets may have different object and morphism universes. Mathlib
+      compares them through the path model. Given an isomorphism FL₁ ≅ L₂,
+      isoUniqFunctor gives an isomorphism F ≅ E without assuming that F is
+      an equivalence.
+    checked: 2026-12-26
+
+prop:groupoid-completion:
+  - decl: [CategoryTheory.Localization.isGroupoid, CategoryTheory.Localization.groupoid]
+    match: same
+    note: >-
+      The top morphism property selects every arrow. For any localisation at
+      this property, isGroupoid proves that every target arrow is an
+      isomorphism. The page takes a universe containing the objects and
+      arrows to call this a small groupoid. The second declaration supplies
+      the inverse operation for the path model.
+    checked: 2026-12-26
+
+def:categorical-left-and-right-fractions:
+  - decl: [CategoryTheory.MorphismProperty.LeftFraction, CategoryTheory.MorphismProperty.LeftFraction.map, CategoryTheory.MorphismProperty.RightFraction, CategoryTheory.MorphismProperty.RightFraction.map]
+    match: definition
+    note: >-
+      Both structures include the auxiliary object and a proof that s
+      belongs to W. In diagrammatic order the two values are L(f) ≫ L(s)⁻¹
+      and L(s)⁻¹ ≫ L(f), respectively. The maps require only that L invert
+      W.
+    checked: 2026-12-26
+
+def:calculus-of-fractions:
+  - decl: [CategoryTheory.MorphismProperty.HasLeftCalculusOfFractions, CategoryTheory.MorphismProperty.HasRightCalculusOfFractions]
+    match: definition
+    note: >-
+      Both classes inherit identities and closure under composition from
+      IsMultiplicative. The left square axiom completes a right fraction to
+      a left fraction. The right class states the reversed square and
+      cancellation axioms directly.
+    checked: 2026-12-26
+
+def:common-refinement-of-fractions:
+  - decl: [CategoryTheory.MorphismProperty.LeftFractionRel, CategoryTheory.MorphismProperty.RightFractionRel]
+    match: definition
+    note: >-
+      Each relation quantifies over a common auxiliary object and two
+      refining arrows. Both legs must agree after postcomposition for left
+      fractions or precomposition for right fractions. The common
+      denominator must belong to W. The refining arrows themselves need not.
+    checked: 2026-12-26
+
+lem:equivalence-of-fractions:
+  - decl: [CategoryTheory.MorphismProperty.equivalenceLeftFractionRel, CategoryTheory.MorphismProperty.equivalenceRightFractionRel]
+    match: same
+    note: >-
+      For each pair X, Y the two declarations use the corresponding
+      one-sided calculus. A right fraction from X to Y becomes a left
+      fraction from Y to X in the opposite category, and common refinement
+      passes to the opposite category as well.
+    checked: 2026-12-26
+
+prop:localisation-by-fractions:
+  - decl: [CategoryTheory.MorphismProperty.LeftFraction.Localization, CategoryTheory.MorphismProperty.LeftFraction.Localization.Hom, CategoryTheory.MorphismProperty.LeftFraction.Localization.homMk_comp_homMk, CategoryTheory.MorphismProperty.LeftFraction.Localization.Q, CategoryTheory.MorphismProperty.LeftFraction.Localization.strictUniversalPropertyFixedTarget]
+    match: same
+    note: >-
+      For objects in universe u and hom-sets in v the fraction classes lie
+      in max(u, v). The third fraction in homMk_comp_homMk is the pair (a,
+      b) with as = bg and b in W. Here Q is the functor J of the page. The
+      last declaration gives strict factorisation through J for each target.
+      Unnamed instances in CalculusOfFractions.lean give the category
+      structure and prove that J is a localisation.
+    checked: 2026-12-26
+
+thm:normal-forms-in-categorical-localisation:
+  - decl: [CategoryTheory.Localization.exists_leftFraction, CategoryTheory.MorphismProperty.LeftFraction.map_eq_iff, CategoryTheory.Localization.exists_rightFraction, CategoryTheory.MorphismProperty.RightFraction.map_eq_iff]
+    match: same
+    note: >-
+      Each pair of declarations gives existence and the common-refinement
+      test for an arbitrary localisation L under the corresponding calculus.
+      The proofs for right fractions apply the results for left fractions to
+      Lᵒᵖ and Wᵒᵖ with the endpoints exchanged.
+    checked: 2026-12-26
+
+cor:categorical-localisation-equality:
+  - decl: [CategoryTheory.MorphismProperty.map_eq_iff_postcomp, CategoryTheory.MorphismProperty.map_eq_iff_precomp]
+    match: same
+    note: >-
+      Under a left calculus the equalising denominator follows the two
+      arrows, so f ≫ s = g ≫ s means sf = sg. Under a right calculus it
+      precedes them, so s ≫ f = s ≫ g means fs = gs. Both tests apply to any
+      localisation at W.
+    checked: 2026-12-26
+
+def:integer-shift-of-category:
+  - decl: [CategoryTheory.HasShift, CategoryTheory.ShiftMkCore, CategoryTheory.shiftFunctorAdd, CategoryTheory.shiftFunctorZero, CategoryTheory.shiftEquiv]
+    match: definition
+    note: >-
+      Specialise the indexing additive monoid to ℤ. ShiftMkCore gives the
+      comparisons e and d in the directions used here. Their inverses are
+      the monoidal structure maps. Shifting by m and then n gives SₙSₘ up to
+      isomorphism. For an additive group, shiftEquiv takes the shift by −n
+      as inverse to the shift by n.
+    checked: 2026-12-26
+
+def:triangles-in-a-shifted-category:
+  - decl: [CategoryTheory.Pretriangulated.Triangle, CategoryTheory.Pretriangulated.TriangleMorphism, CategoryTheory.Pretriangulated.triangleCategory]
+    match: definition
+    note: >-
+      Only an integer shift is needed. The last square uses the shift of the
+      first component. The category instance gives componentwise identities
+      and composition.
+    checked: 2026-12-26
+
+prop:rotation-of-triangles:
+  - decl: [CategoryTheory.Pretriangulated.Triangle.rotate, CategoryTheory.Pretriangulated.Triangle.invRotate, CategoryTheory.Pretriangulated.rotate, CategoryTheory.Pretriangulated.triangleRotation]
+    match: same
+    note: >-
+      Rotation sends (f, g, h) to (g, h, −Sf) and (a, b, c) to (b, c, Sa).
+      Inverse rotation uses the inverse unit and counit of the shift
+      equivalence. The equivalence of triangle categories assumes
+      preadditivity and additivity of all integer shifts.
+    checked: 2026-12-26
+
+def:pretriangulated-category:
+  - decl: [CategoryTheory.Pretriangulated]
+    match: definition
+    note: >-
+      The ambient category is preadditive with a zero object and additive
+      integer shifts. The class specifies the distinguished triangles,
+      including the identity triangles, and requires closure under
+      isomorphism, completion, rotation in both directions, and extension of
+      the first square.
+    checked: 2026-12-26
+
+lem:successive-arrows-in-distinguished-triangles:
+  - decl: [CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₁₂, CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₂₃, CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₃₁]
+    match: same
+    note: >-
+      In diagrammatic order the three zero composites are f ≫ g, g ≫ h, and
+      h ≫ Sf. The last follows by cancelling the minus sign after two
+      rotations.
+    checked: 2026-12-26
+
+thm:representable-exactness-for-triangles:
+  - decl: [CategoryTheory.Functor.homologySequence_exact₂, CategoryTheory.Functor.homologySequence_exact₃, CategoryTheory.Functor.homologySequence_exact₁, CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply, CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply]
+    match: general
+    note: >-
+      The first three lemmas give exactness at every position in all degrees
+      for a homological functor to any abelian category. The functor carries
+      a shift sequence. In Yoneda.lean both representables have these
+      structures. For Hom(W, −) the connecting map uses the inverse
+      comparison for 1 + n. For Hom(−, W) apply the result to the opposite
+      triangle and identify Hom(A[n], W) with Hom(A, W[−n]). The degree then
+      increases from −n − 1 to −n across the reversed connecting map.
+    checked: 2026-12-26
+
+thm:isomorphisms-of-distinguished-triangles:
+  - decl: [CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃, CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂, CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃]
+    match: same
+    note: >-
+      Both triangles must be distinguished. Mathlib first proves the
+      assertion for the middle component using representable functors and
+      obtains the two other cases by rotation and inverse rotation.
+    checked: 2026-12-26
+
+prop:comparison-of-distinguished-completions:
+  - decl: [CategoryTheory.Pretriangulated.isoTriangleOfIso₁₂]
+    match: same
+    note: >-
+      Given distinguished triangles and two isomorphisms making the first
+      square commute, the construction chooses a triangle isomorphism with
+      precisely those first two components. It asserts no uniqueness for the
+      third.
+    checked: 2026-12-26
+
+prop:split-distinguished-triangles:
+  - decl: [CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang, CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished]
+    match: general
+    note: >-
+      Mathlib derives binary biproducts from the pretriangulated axioms, so
+      it needs no separate additivity assumption on the category. The first
+      lemma supplies an isomorphism of the middle objects respecting the
+      inclusion and projection. With identities at both ends it gives the
+      required triangle isomorphism. The second lemma gives the converse.
+    checked: 2026-12-26
+
+def:triangulated-category:
+  - decl: [CategoryTheory.IsTriangulated, CategoryTheory.Triangulated.Octahedron, CategoryTheory.Triangulated.Octahedron.triangleMorphism₁, CategoryTheory.Triangulated.Octahedron.triangleMorphism₂]
+    match: definition
+    note: >-
+      IsTriangulated adds the existence of an octahedron for every choice of
+      the three distinguished triangles. The maps m₁ and m₃ are a and b. Its
+      connecting map is the composite of the connecting map for g with the
+      shifted second arrow for f, with positive sign. The last two
+      declarations give the two triples on the page.
+    checked: 2026-12-26
+
+def:monoidal-category:
+  - decl: [CategoryTheory.MonoidalCategory, CategoryTheory.MonoidalCategory.ofTensorHom, CategoryTheory.MonoidalCategory.tensor]
+    match: definition
+    note: >-
+      Mathlib records left and right whiskering, the operations of tensoring
+      a morphism with an identity. The constructor ofTensorHom takes the
+      laws in terms of tensors of morphisms. The functor tensor packages the
+      resulting bifunctor. The associator goes from (X ⊗ Y) ⊗ Z to X ⊗ (Y ⊗
+      Z).
+    checked: 2026-12-26
+
+prop:cartesian-tensor-products:
+  - decl: [CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts, CategoryTheory.CartesianMonoidalCategory.ofHasFiniteProducts]
+    match: same
+    note: >-
+      The first construction takes any specified limiting cones for the
+      empty diagram and for each pair of objects. Their vertices give the
+      unit and the tensors, with the canonical product isomorphisms. The
+      second construction chooses such cones from the existence of finite
+      products.
+    checked: 2026-12-26
+
+prop:endofunctor-monoidal-category:
+  - decl: [CategoryTheory.endofunctorMonoidalCategory, CategoryTheory.endofunctorMonoidalCategory_tensorMap_app]
+    match: same
+    note: >-
+      Mathlib writes F ⋙ G for G ∘ F. The tensor of transformations is
+      horizontal composition, with component v at FX followed by G′ applied
+      to the component of u at X. Naturality of v gives the other formula.
+      The functor associator and unitors have identity components.
+    checked: 2026-12-26
+
+def:lax-monoidal-functor:
+  - decl: [CategoryTheory.Functor.LaxMonoidal, CategoryTheory.Functor.LaxMonoidal.ofTensorHom]
+    match: definition
+    note: >-
+      The structure on F has unit comparison ε and tensor comparison μ in
+      the directions shown here. It states naturality in each variable by
+      whiskering. The constructor ofTensorHom takes joint naturality and the
+      coherence equations written with tensors of morphisms.
+    checked: 2026-12-26
+
+def:strong-monoidal-functor:
+  - decl: [CategoryTheory.Functor.Monoidal, CategoryTheory.Functor.CoreMonoidal, CategoryTheory.Functor.Monoidal.ofLaxMonoidal]
+    match: definition
+    note: >-
+      Monoidal includes the inverse comparisons as an oplax structure.
+      CoreMonoidal takes comparison isomorphisms whose forward maps satisfy
+      the lax axioms. The last construction gives the monoidal structure
+      from lax data with invertible comparisons.
+    checked: 2026-12-26
+
+prop:composition-monoidal-functors:
+  - decl: [CategoryTheory.Functor.LaxMonoidal.id, CategoryTheory.Functor.LaxMonoidal.comp]
+    match: same
+    note: >-
+      These instances give the identity comparisons and the two formulas for
+      F ⋙ G, applying the comparison of G first. The strong structures on
+      the identity and the composite are unnamed instances in
+      Mathlib/CategoryTheory/Monoidal/Functor.lean, in the namespace
+      Functor.Monoidal.
+    checked: 2026-12-26
+
+def:free-monoidal-category-on-a-set:
+  - decl: [CategoryTheory.FreeMonoidalCategory, CategoryTheory.FreeMonoidalCategory.Hom, CategoryTheory.FreeMonoidalCategory.HomEquiv, CategoryTheory.FreeMonoidalCategory.categoryFreeMonoidalCategory]
+    match: definition
+    note: >-
+      For a type of letters in universe u, the expressions and the hom-sets
+      both lie in u. The formal arrows also have whiskering operations. The
+      relations identify these with tensoring by identities. The category
+      takes the quotient of parallel formal arrows by HomEquiv.
+    checked: 2026-12-26
+
+thm:monoidal-coherence:
+  - decl: [CategoryTheory.FreeMonoidalCategory.subsingleton_hom, CategoryTheory.FreeMonoidalCategory.project]
+    match: same
+    note: >-
+      The first declaration gives at most one arrow between two formal
+      objects. The functor project evaluates these arrows for any assignment
+      of the letters to objects of a monoidal category. Applying it to the
+      equality gives the conclusion for structural maps with the same formal
+      endpoints.
+    checked: 2026-12-26
