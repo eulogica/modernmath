@@ -4257,6 +4257,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "Matrix.UnitaryGroup.exists_expUnitary_eq": {
+   "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
+   "module": "TauCeti.Analysis.Matrix.UnitaryGroup.Connected",
+   "line": 96,
+   "end": 103,
+   "start": 94,
+   "kind": "theorem"
+  },
   "Matrix.UnitaryGroup.instPathConnectedSpace": {
    "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
    "module": "TauCeti.Analysis.Matrix.UnitaryGroup.Connected",
@@ -8689,6 +8697,14 @@
    "start": 160,
    "kind": "def"
   },
+  "TauCeti.CStarAction.RegularCrossedProduct.isometry_coefficient": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Coefficient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Coefficient",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem"
+  },
   "TauCeti.CStarAction.regularAlgebra": {
    "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Regular",
@@ -8735,6 +8751,14 @@
    "line": 109,
    "end": 113,
    "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_injective_starAlgHom_cstarMatrix": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/FiniteDimensional.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.FiniteDimensional",
+   "line": 33,
+   "end": 50,
+   "start": 32,
    "kind": "theorem"
   },
   "TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit": {
@@ -8960,6 +8984,14 @@
    "end": 75,
    "start": 70,
    "kind": "def"
+  },
+  "TauCeti.CStarTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/TensorProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.TensorProduct",
+   "line": 96,
+   "end": 100,
+   "start": 91,
+   "kind": "structure"
   },
   "TauCeti.CalkinAlgebra.eq_bot_or_eq_top_of_isClosed": {
    "file": "TauCeti/Analysis/CStarAlgebra/Calkin.lean",
@@ -9528,6 +9560,22 @@
    "end": 563,
    "start": 557,
    "kind": "instance"
+  },
+  "TauCeti.DoubleCentralizerStrict.seminorm_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 340,
+   "end": 341,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "TauCeti.DoubleCentralizerStrict.withSeminorms": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 370,
+   "end": 374,
+   "start": 370,
+   "kind": "theorem"
   },
   "TauCeti.DynkinType.g2SimplyConnectedBase": {
    "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean",
@@ -24505,6 +24553,14 @@
    "start": 469,
    "kind": "def"
   },
+  "TauCeti.groupVonNeumannTrace_star_mul_self_eq_zero_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 543,
+   "end": 547,
+   "start": 540,
+   "kind": "theorem"
+  },
   "TauCeti.hadamardFactor_sub_on": {
    "file": "TauCeti/Analysis/Calculus/Hadamard/Convex.lean",
    "module": "TauCeti.Analysis.Calculus.Hadamard.Convex",
@@ -29860,14 +29916,6 @@
    "start": 34,
    "kind": "def"
   },
-  "VonNeumannAlgebra.IsFactor.commutant": {
-   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
-   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
-   "line": 79,
-   "end": 80,
-   "start": 78,
-   "kind": "theorem"
-  },
   "VonNeumannAlgebra.IsFactor.projectionSubequivalent_or": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Comparison.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Comparison",
@@ -30028,6 +30076,14 @@
    "start": 319,
    "kind": "theorem"
   },
+  "VonNeumannAlgebra.adjoin_range_borelCalculus": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
+   "line": 178,
+   "end": 182,
+   "start": 176,
+   "kind": "theorem"
+  },
   "VonNeumannAlgebra.borelCalculus_mem": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
@@ -30172,6 +30228,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "VonNeumannAlgebra.isFactor_commutant_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 84,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
   "VonNeumannAlgebra.isFactor_iff_inf_commutant_eq_bot": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
@@ -30186,6 +30250,14 @@
    "line": 627,
    "end": 635,
    "start": 625,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isFactor_top": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 89,
+   "end": 91,
+   "start": 87,
    "kind": "theorem"
   },
   "VonNeumannAlgebra.isMulCommutative_iff_le_commutant": {

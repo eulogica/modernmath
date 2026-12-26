@@ -28074,7 +28074,8 @@
   "line": 330,
   "labels": [
    "def:weak-operator-topology",
-   "prop:wot-convergence"
+   "prop:wot-convergence",
+   "prop:wot-sot-functionals"
   ],
   "sha256": null,
   "group": 2,
@@ -201599,6 +201600,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.UnitaryGroup.exists_expUnitary_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "ex:unitary-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.UnitaryGroup.instPathConnectedSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
@@ -202778,6 +202792,7 @@
   "kind": "theorem",
   "line": 71,
   "labels": [
+   "def:tensor-norms",
    "thm:min-max"
   ],
   "sha256": null,
@@ -208831,6 +208846,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CStarAction.RegularCrossedProduct.isometry_coefficient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Coefficient.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:covariant-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CStarAction.regularAlgebra",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
@@ -208903,6 +208931,19 @@
   "line": 109,
   "labels": [
    "thm:gelfand-naimark"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarAlgebra.exists_injective_starAlgHom_cstarMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/GNS/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:finite-dimensional"
   ],
   "sha256": null,
   "group": 2,
@@ -209268,6 +209309,19 @@
   "line": 72,
   "labels": [
    "ex:hilbert-module-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CStarTensorNorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/TensorProduct.lean",
+  "kind": "structure",
+  "line": 96,
+  "labels": [
+   "def:tensor-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -210190,6 +210244,32 @@
   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
   "kind": "instance",
   "line": 560,
+  "labels": [
+   "def:strict-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DoubleCentralizerStrict.seminorm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "def:strict-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DoubleCentralizerStrict.withSeminorms",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+  "kind": "theorem",
+  "line": 370,
   "labels": [
    "def:strict-topology"
   ],
@@ -234652,6 +234732,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.groupVonNeumannTrace_star_mul_self_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "def:group-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hadamardFactor_sub_on",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/Hadamard/Convex.lean",
@@ -243397,19 +243490,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "VonNeumannAlgebra.IsFactor.commutant",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
-  "kind": "theorem",
-  "line": 79,
-  "labels": [
-   "def:factor"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "VonNeumannAlgebra.IsFactor.projectionSubequivalent_or",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Comparison.lean",
@@ -243674,6 +243754,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "VonNeumannAlgebra.adjoin_range_borelCalculus",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:borel-functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "VonNeumannAlgebra.borelCalculus_mem",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
@@ -243912,6 +244005,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "VonNeumannAlgebra.isFactor_commutant_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "def:factor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "VonNeumannAlgebra.isFactor_iff_inf_commutant_eq_bot",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
@@ -243932,6 +244038,19 @@
   "line": 627,
   "labels": [
    "prop:tensor-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "VonNeumannAlgebra.isFactor_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "def:factor"
   ],
   "sha256": null,
   "group": 2,
