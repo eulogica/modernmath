@@ -282,7 +282,10 @@ and Phillips of 1957.
 
 Diestel and Uhl treat finite measures only {cite:p}`DiestelUhl1977`. Hanche-Olsen and Holden state
 the measurability theorem for $\sigma$-finite measures and remark that this case follows easily
-from that of finite measures, which Pettis considered {cite:p}`HancheOlsenHolden2024`. The book of Hytönen, van Neerven, Veraar,
+from that of finite measures, which Pettis considered {cite:p}`HancheOlsenHolden2024`. Van Neerven proves the measurability
+theorem for the functions that are limits of simple functions at every point, for which no measure is needed, and characterises
+the Bochner integrable functions on an arbitrary measure space (Theorems 1.47 and 4.19, and Proposition 1.51 of
+{cite}`vanNeerven2022`). The book of Hytönen, van Neerven, Veraar,
 and Weis proves the measurability theorem and the theorem on closed operators for arbitrary measure spaces. Its notes trace the
 first to Pettis and the second to Hille and Phillips (Theorems 1.1.6, 1.1.20, and 1.2.4, pp. 5, 10, and 15, and the notes, pp. 59
 and 61 of {cite}`HytonenNeervenVeraarWeis2016`). Arendt and Kreuter use the spaces of Bochner integrable functions

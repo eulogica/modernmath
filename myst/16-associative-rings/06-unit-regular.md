@@ -127,8 +127,9 @@ them in 1976 by the isomorphism of $R/aR$ and $r(a)$ {cite:p}`Ehrlich1976`. Fuch
 Kaplansky, in unpublished notes of the same year, proved independently that they are the regular
 rings of stable range one, and in 1977 Handelman proved that they are the regular rings whose
 finitely generated projective modules cancel {cite:p}`Fuchs1971, Handelman1977`. These credits
-are given by Goodearl (Notes to Chapter 4 of {cite}`Goodearl1979`) and by Ara, Goodearl,
-Nielsen, Pardo, and Perera (Section 1 of {cite}`AGNPP2025`). For the classes of rings in part (4)
+are given by Goodearl (Notes to Chapter 4 of {cite}`Goodearl1979`), and those to Fuchs,
+Kaplansky, and Handelman also by Ara, Goodearl, Nielsen, Pardo, and Perera (Section 1 of
+{cite}`AGNPP2025`). For the classes of rings in part (4)
 of {prf:ref}`prop-unit-regular-examples` Goodearl cites Pierce, Fisher and Snider, and Utumi
 (Section 2 of {cite}`Goodearl1995`). Bergman found regular rings that are directly finite but
 not unit-regular, and Ara, Goodearl, O'Meara, Pardo, and Perera obtained the inverse limit of the
