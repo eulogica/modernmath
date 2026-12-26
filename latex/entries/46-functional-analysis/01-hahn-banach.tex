@@ -209,3 +209,25 @@ The text follows Chapters~1 and~11 of the book of Brezis \cite{Brezis2011}, wher
 is named after Helly, Hahn, and Banach, and Sections~2.6 and~3.3 of the book of Davidson
 \cite{Davidson2025}. Narici and Beckenstein tell the history of the theorem in a survey
 \cite{NariciBeckenstein1997}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+\texttt{Mathlib/Analysis/Convex/Cone/Extension.lean} (by Yury Kudryashov and Fr\'ed\'eric
+Dupuis); \texttt{HahnBanach.lean} (by Yury Kudryashov and Heather Macbeth) and
+\texttt{DoubleDual.lean} (by Heather Macbeth and Micha\l{} \'Swi\k{e}tek) of the directory
+\texttt{Mathlib/Analysis/Normed/Module};
+\texttt{Mathlib/Analysis/LocallyConvex/Separation.lean} (by Bhavik Mehta and Ya\"el
+Dillies); \texttt{Mathlib/LinearAlgebra/SesquilinearForm/Orthogonal.lean} (by Moritz Doll,
+Christopher Hoskin, and Martin Winter); and
+\texttt{Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean} (by Jan-David
+Salchow, S\'ebastien Gou\"ezel, Jean Lo, Yury Kudryashov, and Fr\'ed\'eric Dupuis). The
+other links point to Tau Ceti, to the files
+\texttt{TauCeti/Analysis/Normed/Module/Annihilator.lean};
+\texttt{TauCeti/Analysis/LocallyConvex/Bipolar.lean};
+\texttt{TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean}; and
+\texttt{Submodule.lean} and \texttt{Quotient.lean} of the directory
+\texttt{TauCeti/Analysis/Normed/Module/Dual}. In both libraries the annihilator of a
+subspace is formed with \texttt{Submodule.orthogonalBilin} and \texttt{topDualPairing}, and
+it is a subspace of the dual space. The extension theorem for sublinear functionals is
+stated for partially defined linear maps on a real vector space.

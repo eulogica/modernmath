@@ -1072,3 +1072,9 @@ assumption that an associated space of scalar functions contains the constants (
 {cite}`KalendaSpurny2026`), and the positive measures on $K\times B_{Y^*}$ that represent
 functionals on the space of the continuous functions from $K$ to a Banach space $Y$
 {cite:p}`KalendaSpurny2025Transference`.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the file
+`TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`. The rest of the page was not found
+in either library.

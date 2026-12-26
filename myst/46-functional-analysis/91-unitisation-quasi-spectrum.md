@@ -306,5 +306,6 @@ The algebraic part of this page is formalised in Mathlib, in the files `Mathlib/
 `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean` by Jireh Loreaux and `Mathlib/Algebra/Algebra/Spectrum/Pi.lean` by
 Frédéric Dupuis. The norms on the unitisation and the compactness of the spectra are in the files
 `Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean`, `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, and
-`Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, also by Jireh Loreaux. Mathlib does not state
-{prf:ref}`prop-unital-renorming`.
+`Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, also by Jireh Loreaux. The two inequalities
+of {prf:ref}`prop-unital-renorming` are linked to Tau Ceti, to the file
+`TauCeti/Analysis/Normed/Algebra/LeftRegularNorm.lean`.

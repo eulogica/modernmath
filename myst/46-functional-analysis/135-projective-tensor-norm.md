@@ -261,5 +261,11 @@ Section A.1 of {cite}`Pisier2020`, and tensor products of several spaces are in 
 
 In Mathlib, the projective norm on the tensor product of a finite family of spaces is in
 `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean` by Sophie Morel, David Gross, and Davood Haji Taghi
-Tehrani. It is treated there as a seminorm, over every nontrivially normed field. That it is a norm for real and complex spaces, and the
-formula for elementary tensors, are not in this file.
+Tehrani. It is treated there as a seminorm, over every nontrivially normed field. The
+formula for elementary tensors, the completed tensor product, and, for two factors, the
+representation by series and the proof that the seminorm is a norm for real and complex
+spaces are linked to Tau Ceti, to the files `Crossnorm.lean`, `Seminorm.lean`,
+`Completion.lean`, and `Normed.lean` of the directory
+`TauCeti/Analysis/Normed/Module/PiTensorProduct/Projective`, and `InjectiveSeminorm.lean`,
+`ProjectiveSeminorm.lean`, `Associator.lean`, `Quotient.lean`, `Completion.lean`, and
+`Series.lean` of the directory `TauCeti/Analysis/Normed/Module/TensorProduct`.

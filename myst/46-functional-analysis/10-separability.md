@@ -125,3 +125,17 @@ paper of 1933 on the linear dimension of Banach spaces {cite:p}`BanachMazur1933`
 The results on separable duals and on metrizable balls follow the books of Brezis
 {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`. The universal spaces and the quotients
 of $\ell^1$ are treated as in the books of Dodos and of Albiac and Kalton.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the file
+`Mathlib/Analysis/Normed/Module/WeakDual.lean` (by Kalle Kytölä, Yury Kudryashov, and Michał
+Świętek). The other links point to Tau Ceti, to the files
+`TauCeti/Analysis/Normed/Module/Dual/Separable.lean`; `Basic.lean` and `Summation.lean` of
+the directory `TauCeti/Analysis/Normed/Lp`;
+`TauCeti/Analysis/Normed/Module/Dual/Reflexive/Basic.lean`; and
+`TauCeti/Analysis/Normed/Module/WeakSpace/SeqCompact.lean`. Mathlib has the embedding of a
+separable metric space in $\ell^\infty$ of Kuratowski, which is isometric and not linear. A
+linear isometric embedding, as in {prf:ref}`thm-banach-mazur-universal`, was not found in
+either library. That $\ell^\infty$ is not separable is linked to the file
+`TauCeti/Topology/ContinuousMap/Bounded/Nonseparable.lean` of Tau Ceti.

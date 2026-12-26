@@ -257,4 +257,5 @@ The Gelfand radius and its rules are formalised in Mathlib, in the file `Mathlib
 Thomas Browning, which gives it this name. The spectral radius formula and the derivative of the resolvent are in
 `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean`, and the bounds for the spectrum, the behaviour of the resolvent at infinity,
 and the upper semicontinuity in `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, both by Jireh Loreaux. Mathlib states the spectral
-radius formula for algebras with a unit.
+radius formula for algebras with a unit. The case without a unit is linked to Tau Ceti, to
+the file `TauCeti/Analysis/Normed/Algebra/GelfandRadius.lean`.

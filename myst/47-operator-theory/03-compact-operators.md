@@ -247,9 +247,9 @@ contributors) of the directory `TauCeti/Analysis/Normed/Operator/Compact` of Tau
 Ceti. Tau Ceti proves {prf:ref}`thm-riesz-compact` for $\lambda=1$, the first and
 third parts of {prf:ref}`thm-compact-operator-spectrum`, and the case of the key lemma
 ({prf:ref}`lem-key-lemma`) in which the scalars are bounded away from $0$, where it says
-that no such chain of subspaces exists. The links do not cover
-{prf:ref}`prop-fredholm-alternative-converse`.
-Mathlib proves the Fredholm alternative for complete normed spaces over every
-non-trivially normed field, without requiring the field itself to be complete.
-Its source credits an argument of Tao that does not go through
-{prf:ref}`thm-riesz-compact`.
+that no such chain of subspaces exists. It also proves, for $\lambda=1$, that $\lambda I-K$
+is invertible if it is injective and that it is a Fredholm operator of index $0$, from which
+{prf:ref}`prop-fredholm-alternative-converse` follows. Mathlib proves the Fredholm
+alternative for complete normed spaces over every non-trivially normed field, without
+requiring the field itself to be complete. Its source credits an argument of Tao that does
+not go through {prf:ref}`thm-riesz-compact`.

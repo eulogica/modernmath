@@ -379,4 +379,8 @@ $E$ onto such a space, so that the correspondence of
 {prf:ref}`prop-orthonormal-coordinates`(2) is the definition. Bases are indexed by finite
 types instead of initial segments of the integers. The inner product of Mathlib is conjugate
 linear in the first variable, so that the inner product of $x$ and $y$ there is
-$\langle y,x\rangle$ in the notation of this page.
+$\langle y,x\rangle$ in the notation of this page. The distance of a vector from its
+projection, matrices with orthonormal rows, and the matrices of isometries are linked to Tau
+Ceti, to the files `TauCeti/Analysis/InnerProductSpace/Orthonormal/Family.lean`,
+`TauCeti/Analysis/InnerProductSpace/LinearIsometry/Matrix.lean`, and
+`TauCeti/Analysis/Matrix/EuclideanLin.lean`.

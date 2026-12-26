@@ -241,4 +241,6 @@ Chapter 3, Lemma 8.3 of {cite}`LoomisSternberg1990` for bilinear maps.
 In Mathlib, the derivatives of bounded multilinear maps are in `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean` by Yury Kudryashov.
 The multilinear map that gives the derivative of order $k$ is defined in `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean` by
 Sébastien Gouëzel, Sophie Morel, and Yury Kudryashov. The derivative of order $n$ of a homogeneous polynomial is in
-`Mathlib/Analysis/Analytic/IteratedFDeriv.lean` by Sébastien Gouëzel.
+`Mathlib/Analysis/Analytic/IteratedFDeriv.lean` by Sébastien Gouëzel. That the derivatives
+of higher order are zero is linked to Tau Ceti, to the file
+`TauCeti/Analysis/Calculus/IteratedFDeriv/Polynomial.lean`.

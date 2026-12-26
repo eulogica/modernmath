@@ -180,3 +180,22 @@ weak\* topology, which leads to another proof {cite:p}`Dieudonne1950`. Brezis na
 after all four authors.
 
 The page follows the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean` (by Kalle Kytölä and Moritz Doll);
+`Mathlib/Analysis/Normed/Module/WeakDual.lean` (by Kalle Kytölä, Yury Kudryashov, and Michał
+Świętek); and `WeakDual.lean` (by Moritz Doll) and `WeakSpace.lean` (by Jireh Loreaux) of
+the directory `Mathlib/Analysis/LocallyConvex`. The other links point to Tau Ceti, to the
+files `TauCeti/Analysis/LocallyConvex/StrongOperatorTopology/Basic.lean`; `Bounded.lean`,
+`FiniteDimensional.lean`, and `Sphere.lean` of the directory
+`TauCeti/Analysis/Normed/Module/WeakSpace`;
+`TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`;
+`TauCeti/Topology/Algebra/Module/WeakSpace/Basic.lean`;
+`TauCeti/Analysis/LocallyConvex/Mazur.lean`; `Basic.lean` and `Annihilator.lean` of the
+directory `TauCeti/Analysis/LocallyConvex/WeakDual`; and `Goldstine.lean`,
+`KreinSmulian.lean`, and `Quotient.lean` of the directory
+`TauCeti/Analysis/Normed/Module/Dual`. In both libraries the weak topology of $X$ is the
+topology of a second type, `WeakSpace`, with the same elements, and the weak\* topology of
+the dual is that of the type `WeakDual`.

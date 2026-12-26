@@ -1,6 +1,14 @@
 # Formalisations of statements of the area Functional analysis (46-XX)
 # (see formal/README.md).
 
+thm:hahn-banach-sublinear:
+  - decl: exists_extension_of_le_sublinear
+    match: same
+    note: >-
+      The subspace G and the functional g are given together as a partially
+      defined linear map (E →ₗ.[ℝ] ℝ).
+    checked: 2026-12-26
+
 thm:hahn-banach:
   - decl: exists_extension_norm_eq
     match: same
@@ -18,6 +26,41 @@ thm:uniform-boundedness:
       not part of the declaration.
     checked: 2026-11-29
 
+cor:banach-steinhaus:
+  - decl: continuousLinearMapOfTendsto
+    match: partial
+    note: >-
+      The pointwise limit T of a sequence of continuous linear maps on a
+      barrelled space, such as a Banach space, is continuous. For the bound of
+      the norms see the link to Tau Ceti.
+    checked: 2026-12-26
+  - decl: [ContinuousLinearMap.exists_norm_le_of_tendsto_pointwise,
+      ContinuousLinearMap.enorm_le_liminf_enorm_of_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The norms ‖Tₙ‖ are bounded, for a Banach space X, and ‖T‖ ≤ lim inf ‖Tₙ‖,
+      for a pointwise limit T that is known to be continuous, which is the
+      assertion of the link to Mathlib. The two links together give the
+      corollary, without the remark on convergence in norm.
+    checked: 2026-12-26
+
+cor:weakly-bounded:
+  - decl: WeakDual.isBounded_iff_isVonNBounded
+    match: partial
+    note: >-
+      The assertion on subsets of the dual of a Banach space, over any
+      nontrivially normed field: bounded in norm is the same as bounded for the
+      weak* topology, that is, bounded at every point.
+    checked: 2026-12-26
+  - decl: TauCeti.NormedSpace.isBounded_iff_forall_dual_isBounded
+    source: tauceti
+    match: partial
+    note: >-
+      The assertion on subsets of X, for every seminormed space over ℝ or ℂ,
+      complete or not. The two links together give the corollary.
+    checked: 2026-12-26
+
 thm:open-mapping:
   - decl: [ContinuousLinearMap.isOpenMap, ContinuousLinearMap.exists_preimage_norm_le]
     match: same
@@ -28,11 +71,13 @@ thm:open-mapping:
     checked: 2026-11-29
 
 thm:closed-graph:
-  - decl: LinearMap.continuous_of_isClosed_graph
+  - decl: [LinearMap.continuous_of_isClosed_graph,
+      LinearMap.continuous_of_seq_closed_graph]
     match: same
     note: >-
       For linear maps between Banach spaces over any nontrivially normed field.
-    checked: 2026-11-29
+      The second declaration is the form with convergent sequences.
+    checked: 2026-12-26
 
 thm:banach-alaoglu:
   - decl: WeakDual.isCompact_closedBall
@@ -42,14 +87,94 @@ thm:banach-alaoglu:
       proper field such as ℝ or ℂ, is weak* compact.
     checked: 2026-11-29
 
-thm:krein-milman:
-  - decl: closure_convexHull_extremePoints
+thm:goldstine:
+  - decl: [NormedSpace.closure_image_inclusionInDoubleDualWeak_closedBall,
+      NormedSpace.denseRange_inclusionInDoubleDualWeak]
+    source: tauceti
     match: same
     note: >-
-      For compact convex subsets of a Hausdorff locally convex real
-      topological vector space, which covers the complex ones; the consequence
-      for the dual ball is not stated separately.
-    checked: 2026-11-29
+      For seminormed spaces over ℝ or ℂ, complete or not, and for every closed
+      ball: the weak* closure of the image of the ball is the ball of the bidual
+      with the same radius.
+    checked: 2026-12-26
+
+thm:krein-smulian:
+  - decl: [Convex.isClosed_iff_forall_isClosed_inter_closedBall,
+      Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for convex sets, and its case of subspaces with the closed
+      unit ball. The characterisation of the elements of X in X** and the
+      assertion on weak* sequentially closed sets for separable X were not
+      found.
+    checked: 2026-12-26
+
+prop:weak-star-closed-subspaces:
+  - decl: [Submodule.isClosed_map_orthogonalBilin_topDualPairing_flip,
+      Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure,
+      Submodule.quotientDualEquivAnnihilator]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are stated for subspaces; a set and its linear span have
+      the same annihilator. The first two are the first two assertions. The
+      third is the isometry of the dual of X/S onto the annihilator of S; for S
+      = N_⊥ this annihilator is N, by the second.
+    checked: 2026-12-26
+
+def:extreme-point:
+  - decl: [IsExtreme, Set.extremePoints, isExtreme_singleton]
+    match: definition
+    note: >-
+      IsExtreme 𝕜 A B is the definition of a face B of A, for any set A, convex
+      or not, in a module over an ordered semiring; the statement is the case 𝕜
+      = ℝ. extremePoints asks that only one end of the segment be x, and
+      isExtreme_singleton says that these are the points x for which {x} is a
+      face.
+    checked: 2026-12-26
+
+thm:krein-milman:
+  - decl: [closure_convexHull_extremePoints, IsCompact.extremePoints_nonempty]
+    match: same
+    note: >-
+      For compact convex subsets of a Hausdorff locally convex real topological
+      vector space, which covers the complex ones; the consequence for the dual
+      ball is not stated separately. The second declaration says that a
+      non-empty compact set in such a space has an extreme point.
+    checked: 2026-12-26
+
+thm:milman:
+  - decl: TauCeti.extremePoints_closure_convexHull_subset_closure
+    source: tauceti
+    match: same
+    note: >-
+      For any set F in a real locally convex Hausdorff space whose closed convex
+      hull is compact, the extreme points of the hull lie in the closure of F,
+      which is F when F is closed. A complex space is a real one with the same
+      convex sets.
+    checked: 2026-12-26
+
+def:baire-sets:
+  - decl: [TauCeti.baire, TauCeti.baire_eq_borel]
+    source: tauceti
+    match: definition
+    note: >-
+      The σ-algebra is defined for every topological space, as the smallest one
+      for which the continuous real functions are measurable. It is that of the
+      Borel sets on a perfectly normal space, such as a metrizable one. That the
+      closed G_δ sets of a compact space generate it was not found.
+    checked: 2026-12-26
+
+def:baire-functions:
+  - decl: TauCeti.baire
+    source: tauceti
+    match: partial
+    note: >-
+      The σ-algebra of the Baire sets, on any topological space; the Baire
+      functions are the functions that are measurable for it. Universally
+      measurable functions were not found there.
+    checked: 2026-12-26
 
 thm:commutative-gelfand-naimark:
   - decl: gelfandStarTransform
@@ -204,6 +329,15 @@ cor:maximal-ideal-space:
       Without a unit, these say that the set of the characters together with 0 is weak* closed in the dual
       space, the step from which the local compactness follows.
     checked: 2026-12-24
+  - decl: [WeakDual.CharacterSpace.instLocallyCompactSpace,
+      WeakDual.CharacterSpace.isCompact_union_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim: the character space of a Banach algebra with or without
+      unit is locally compact, since together with 0 it is weak* compact. The
+      links to Mathlib and this one together give the corollary.
+    checked: 2026-12-26
 
 thm:gelfand-transform:
   - decl:
@@ -235,17 +369,18 @@ def:normed-space:
     checked: 2026-12-21
 
 prop:bounded-operators:
-  - decl:
-      - SemilinearMapClass.bound_of_continuous
-      - IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap
-      - ContinuousLinearMap.lipschitz
-    match: partial
+  - decl: [SemilinearMapClass.bound_of_continuous,
+      IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap,
+      ContinuousLinearMap.lipschitzWith, continuous_of_continuousAt_one]
+    match: same
     note: >-
       For linear maps between normed spaces over a nontrivially normed field:
       continuity is equivalent to a bound ‖Tx‖ ≤ M ‖x‖ (IsBoundedLinearMap), and
-      a continuous linear map is Lipschitz with constant ‖T‖. That continuity at
-      0 implies continuity is not part of these declarations.
-    checked: 2026-12-21
+      a continuous linear map is Lipschitz with constant ‖T‖. The last
+      declaration, in multiplicative notation, says that a homomorphism of
+      topological groups that is continuous at the neutral element is
+      continuous; Mathlib generates the additive version from it (to_additive).
+    checked: 2026-12-26
 
 def:operator-norm:
   - decl: ContinuousLinearMap.opNorm
@@ -292,13 +427,47 @@ prop:compact-operators:
       a closed subspace is in the Mathlib link.
     checked: 2026-12-21
 
-cor:inverse-mapping:
-  - decl: [LinearEquiv.continuous_symm, ContinuousLinearEquiv.ofBijective]
+def:equivalent-norms:
+  - decl: [ContinuousLinearEquiv, LinearIsometry]
+    match: definition
+    note: >-
+      The linear bijections that are continuous in both directions, and the
+      linear maps that preserve the norm. Equivalent norms have no name; they
+      are two norms for which the identity map is a ContinuousLinearEquiv.
+      Embeddings of one space into another are not covered.
+    checked: 2026-12-26
+
+prop:quotient-space:
+  - decl: [Submodule.Quotient.normedAddCommGroup,
+      Submodule.Quotient.normedSpace, Submodule.Quotient.completeSpace,
+      quotient_norm_mk_eq, Submodule.mkQL]
     match: partial
     note: >-
-      Part (1), for Banach spaces over any nontrivially normed field: the
-      inverse of a continuous linear bijection is continuous.
-    checked: 2026-12-21
+      The quotient by a closed subspace is a normed space, and complete when X
+      is. The fourth declaration is the formula for the norm, for normed groups,
+      and mkQL is the quotient map as a continuous linear map. For its norm see
+      the link to Tau Ceti.
+    checked: 2026-12-26
+  - decl: [Submodule.norm_mkQL_apply, Submodule.norm_mkQL]
+    source: tauceti
+    match: partial
+    note: >-
+      The norm of a class is the distance to the subspace, and the quotient map
+      has norm 1 when the subspace is not dense. The two links together give the
+      proposition.
+    checked: 2026-12-26
+
+cor:inverse-mapping:
+  - decl: [LinearEquiv.continuous_symm, ContinuousLinearEquiv.ofBijective,
+      ContinuousLinearEquiv.quotKerEquivRange, ContinuousLinearMap.isOpenMap]
+    match: same
+    note: >-
+      For Banach spaces over any nontrivially normed field. The first two are
+      part (1), the continuity of the inverse of a continuous linear bijection.
+      The third is the isomorphism of X/ker T onto the range of T for a strict
+      linear map; a surjective T is open by the fourth, hence strict, which
+      gives (2). Part (3) is the first declaration for the identity map.
+    checked: 2026-12-26
 
 def:complemented-subspace:
   - decl: [Submodule.ClosedComplemented, Submodule.IsTopCompl]
@@ -333,6 +502,20 @@ prop:finite-complemented:
       spaces over a complete nontrivially normed field.
     checked: 2026-12-21
 
+ex:complemented-subspaces:
+  - decl: [Submodule.ClosedComplemented.of_finiteDimensional,
+      Submodule.ClosedComplemented.of_finiteDimensional_quotient,
+      Submodule.isTopCompl_orthogonal]
+    match: partial
+    note: >-
+      Items (1) and (2): finite-dimensional subspaces of a locally convex space
+      over ℝ or ℂ, and closed subspaces of finite codimension of a topological
+      vector space, are complemented; and in an inner product space every
+      subspace with an orthogonal projection, such as a closed subspace of a
+      Hilbert space, is complemented by its orthogonal complement. Items (3) and
+      (4) and the last assertion were not found.
+    checked: 2026-12-26
+
 thm:finite-dimensional-norms:
   - decl:
       - FiniteDimensional.completeSpace
@@ -352,19 +535,121 @@ lem:riesz-lemma:
     match: partial
     note: >-
       riesz_lemma_of_lt_one is the lemma over ℝ or ℂ, with a unit vector;
-      riesz_lemma holds over any normed field. The case ε = 0 for
-      finite-dimensional subspaces is not stated.
-    checked: 2026-12-21
+      riesz_lemma holds over any normed field. For the case ε = 0 of
+      finite-dimensional subspaces see the link to Tau Ceti. That ε = 0 is not
+      possible in general was not found.
+    checked: 2026-12-26
+  - decl: Submodule.exists_infDist_eq_dist_of_finiteDimensional
+    source: tauceti
+    match: partial
+    note: >-
+      The step that gives ε = 0 for a finite-dimensional subspace M: the
+      distance of a vector x to M is attained at some y in M. For x outside M
+      the unit vector (x − y)/‖x − y‖ then has distance 1 from M.
+    checked: 2026-12-26
 
 thm:riesz-compact-ball:
-  - decl: [FiniteDimensional.of_isCompact_closedBall₀, FiniteDimensional.proper]
+  - decl: [FiniteDimensional.of_isCompact_closedBall₀, FiniteDimensional.proper,
+      FiniteDimensional.of_isCompact_closedBall]
     match: same
     note: >-
       Over a complete nontrivially normed field, a normed space with a compact
       closed ball of positive radius is finite-dimensional. Conversely a
       finite-dimensional normed space is proper when the scalar field is locally
-      compact, in particular over ℝ or ℂ.
-    checked: 2026-12-21
+      compact, in particular over ℝ or ℂ. The third declaration is the first one
+      for a ball with any centre.
+    checked: 2026-12-26
+
+thm:sequence-space-duals:
+  - decl: [lp.dualEquiv, ZeroAtInftyContinuousMap.dualEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Over ℝ or ℂ and for any index set. lp.dualEquiv is the isometry of ℓ^p
+      onto the dual of ℓ^q for conjugate exponents with q < ∞, and the other
+      declaration is the isometry of ℓ¹ onto the dual of c₀; both send a to the
+      functional x ↦ Σ aᵢxᵢ. The dual of the space c of convergent sequences was
+      not found.
+    checked: 2026-12-26
+
+thm:lp-duals:
+  - decl: [MeasureTheory.Lp.strongDualEquiv,
+      MeasureTheory.Lp.strongDualEquiv_apply, MeasureTheory.Lp.dualEquiv,
+      MeasureTheory.Lp.dualEquiv_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The roles of p and q are exchanged. strongDualEquiv is stated for
+      functions with values in a uniformly convex Banach space; for the field of
+      scalars it is the case 1 < q < ∞ over an arbitrary measure space.
+      dualEquiv is the case 1 ≤ q < ∞, for scalar functions over a σ-finite
+      measure space. Both are linear isometries of L^p onto the dual of L^q, and
+      the other two declarations say that they are given by the integral of the
+      product.
+    checked: 2026-12-26
+
+thm:riesz-representation:
+  - decl: MeasureTheory.Measure.Regular.of_sigmaCompactSpace_of_isLocallyFiniteMeasure
+    match: partial
+    note: >-
+      The assertion on metrizable K: a locally finite Borel measure on a
+      σ-compact metrizable space is regular. Mathlib also has the representation
+      of positive functionals (RealRMK.integral_rieszMeasure).
+    checked: 2026-12-26
+  - decl: [MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv,
+      StrongDual.exists_unique_vectorMeasure_regular,
+      MeasureTheory.VectorMeasure.regularSubmodule.norm_def]
+    source: tauceti
+    match: partial
+    note: >-
+      For a compact Hausdorff space K and scalars ℝ or ℂ, integration is a
+      linear isometry of the space of the scalar measures whose variation is
+      regular, with the norm |μ|(K), onto the dual of C(K). The dual of C₀(X)
+      for a locally compact space X was not found.
+    checked: 2026-12-26
+
+def:adjoint:
+  - decl: ContinuousLinearMap.precomp
+    match: definition
+    note: >-
+      precomp 𝕜 T is the map g ↦ g ∘ T, as a continuous linear map from the dual
+      of Y to the dual of X, also for topological vector spaces, whose duals
+      have the topology of bounded convergence.
+    checked: 2026-12-26
+
+prop:adjoint-properties:
+  - decl: [ContinuousLinearMap.precompLinearIsometry,
+      ContinuousLinearMap.precomp_precomp_inclusionInDoubleDual,
+      ContinuousLinearMap.ker_precomp_eq_orthogonalBilin_range,
+      ContinuousLinearMap.ker_eq_orthogonalBilin_range_precomp]
+    source: tauceti
+    match: partial
+    note: >-
+      Completeness is not needed. The first says that T ↦ T* is linear and
+      preserves the norm, the second that T** extends T, and the last two are
+      the formulas for ker T* and ker T. The identities I* = I and (ST)* = T*S*,
+      which hold by the definition of T*, are not stated.
+    checked: 2026-12-26
+
+thm:closed-range:
+  - decl: [ContinuousLinearMap.isClosed_range_precomp_iff,
+      ContinuousLinearMap.topologicalClosure_range_eq_orthogonalBilin_ker_precomp,
+      ContinuousLinearMap.range_precomp_eq_orthogonalBilin_ker,
+      Submodule.isClosed_orthogonalBilin_topDualPairing_flip,
+      ContinuousLinearMap.surjective_of_norm_le_norm_comp,
+      ContinuousLinearMap.ker_precomp_eq_orthogonalBilin_range]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence for the ranges of T and T*. The second says
+      that the closure of ran T is the preannihilator of ker T*, and the third
+      that ran T* is the annihilator of ker T when ran T is closed; annihilators
+      are closed, by the fourth. The fifth gives the surjectivity of T from the
+      inequality. The inequality says that T* is injective with closed range (in
+      Mathlib,
+      ContinuousLinearMap.antilipschitz_of_injective_of_isClosed_range), and a
+      surjective T has such an adjoint by the first and the last declaration.
+    checked: 2026-12-26
 
 cor:norming-functionals:
   - decl: [exists_dual_vector, exists_dual_vector'', NormedSpace.norm_le_dual_bound]
@@ -375,6 +660,16 @@ cor:norming-functionals:
       x is nonzero. These imply the norm formula and separation of points.
       Nonattainment of functional norms is not stated by this bundle.
     checked: 2026-12-21
+
+cor:distance-functional:
+  - decl: Submodule.exists_dual_eq_infDist
+    source: tauceti
+    match: general
+    note: >-
+      For every subspace S of a seminormed space over ℝ or ℂ and every x there
+      is f with ‖f‖ ≤ 1, f = 0 on S, and f(x) = dist(x, S). When the distance is
+      positive, ‖f‖ = 1, since dist(x, S) = f(x − y) ≤ ‖f‖ ‖x − y‖ for y in S.
+    checked: 2026-12-26
 
 def:bidual:
   - decl: NormedSpace.inclusionInDoubleDualLi
@@ -398,16 +693,20 @@ def:hilbert-space:
     checked: 2026-12-17
 
 prop:cauchy-schwarz:
-  - decl: [InnerProductSpace.Core.inner_mul_inner_self_le, inner_mul_inner_self_le, norm_inner_le_norm, norm_inner_eq_norm_tfae]
+  - decl: [InnerProductSpace.Core.inner_mul_inner_self_le,
+      inner_mul_inner_self_le, norm_inner_le_norm, norm_inner_eq_norm_tfae,
+      norm_inner_eq_norm_iff]
     match: same
     note: >-
-      InnerProductSpace.Core.inner_mul_inner_self_le is the inequality
-      ‖⟪x, y⟫‖ ‖⟪y, x⟫‖ ≤ re ⟪x, x⟫ re ⟪y, y⟫ for a semi-inner product
-      (PreInnerProductSpace.Core); inner_mul_inner_self_le and norm_inner_le_norm
-      state it in a seminormed inner product space. The case of equality,
-      for an inner product (NormedAddCommGroup), is norm_inner_eq_norm_tfae:
-      ‖⟪x, y⟫‖ = ‖x‖ ‖y‖ if and only if x = 0 or y = r • x for some scalar r.
-    checked: 2026-12-17
+      InnerProductSpace.Core.inner_mul_inner_self_le is the inequality ‖⟪x, y⟫‖
+      ‖⟪y, x⟫‖ ≤ re ⟪x, x⟫ re ⟪y, y⟫ for a semi-inner product
+      (PreInnerProductSpace.Core); inner_mul_inner_self_le and
+      norm_inner_le_norm state it in a seminormed inner product space. The case
+      of equality, for an inner product (NormedAddCommGroup), is
+      norm_inner_eq_norm_tfae: ‖⟪x, y⟫‖ = ‖x‖ ‖y‖ if and only if x = 0 or y = r
+      • x for some scalar r. norm_inner_eq_norm_iff is the case of equality for
+      non-zero vectors.
+    checked: 2026-12-26
 
 prop:polarization:
   - decl: [norm_add_sq, norm_sub_sq, norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero, re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four, inner_eq_sum_norm_sq_div_four, LinearIsometry.inner_map_map]
@@ -499,6 +798,14 @@ prop:orthogonality:
       is in Mathlib only for two vectors and for orthogonal families of isometries
       (OrthogonalFamily.norm_sum).
     checked: 2026-12-23
+  - decl: TauCeti.norm_sum_sq_eq_sum_norm_sq_of_pairwise_inner_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The Pythagorean identity ‖∑ vᵢ‖² = ∑ ‖vᵢ‖² for finitely many pairwise
+      orthogonal vectors, the part of the statement that the link to Mathlib
+      does not contain.
+    checked: 2026-12-26
 
 thm:gram-schmidt:
   - decl: [InnerProductSpace.gramSchmidt, InnerProductSpace.gramSchmidt_def'', InnerProductSpace.gramSchmidt_orthogonal, InnerProductSpace.span_gramSchmidt_Iic, InnerProductSpace.span_gramSchmidt, InnerProductSpace.gramSchmidt_of_orthogonal, InnerProductSpace.gramSchmidtNormed_orthonormal', InnerProductSpace.span_gramSchmidtNormed, InnerProductSpace.gramSchmidt_ne_zero, InnerProductSpace.gramSchmidtNormed_orthonormal]
@@ -562,19 +869,39 @@ prop:hilbert-completion:
     checked: 2026-12-17
 
 thm:closed-convex-projection:
-  - decl: [exists_norm_eq_iInf_of_complete_convex, norm_eq_iInf_iff_real_inner_le_zero, Submodule.exists_norm_eq_iInf_of_complete_subspace, Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.starProjection, Submodule.lipschitzWith_starProjection]
+  - decl: [exists_norm_eq_iInf_of_complete_convex,
+      norm_eq_iInf_iff_real_inner_le_zero,
+      Submodule.exists_norm_eq_iInf_of_complete_subspace,
+      Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.starProjection,
+      Submodule.lipschitzWith_starProjection]
     match: partial
     note: >-
-      For a real inner product space F, exists_norm_eq_iInf_of_complete_convex is the existence
-      in (1) for a nonempty complete convex set, and norm_eq_iInf_iff_real_inner_le_zero is the
-      characterisation (2); a complex inner product space is a real one with the same norm
-      (InnerProductSpace.rclikeToReal), with real inner product re ⟪x, y⟫. For a complete
-      subspace over ℝ or ℂ, Submodule.exists_norm_eq_iInf_of_complete_subspace and
-      Submodule.norm_eq_iInf_iff_inner_eq_zero give (1) and (4), and the projection is the
-      continuous linear map Submodule.starProjection. For a convex set neither the uniqueness in
-      (1) nor the estimate (3) is stated; for a subspace, (3) is
-      Submodule.lipschitzWith_starProjection.
-    checked: 2026-12-23
+      For a real inner product space F, exists_norm_eq_iInf_of_complete_convex
+      is the existence in (1) for a nonempty complete convex set, and
+      norm_eq_iInf_iff_real_inner_le_zero is the characterisation (2); a complex
+      inner product space is a real one with the same norm
+      (InnerProductSpace.rclikeToReal), with real inner product re ⟪x, y⟫. For a
+      complete subspace over ℝ or ℂ,
+      Submodule.exists_norm_eq_iInf_of_complete_subspace and
+      Submodule.norm_eq_iInf_iff_inner_eq_zero give (1) and (4), and the
+      projection is the continuous linear map Submodule.starProjection. For a
+      convex set neither the uniqueness in (1) nor the estimate (3) is stated;
+      for them see the link to Tau Ceti.
+    checked: 2026-12-26
+  - decl: [TauCeti.metricProj, TauCeti.exists_norm_sub_eq_infDist_of_isComplete,
+      TauCeti.eq_metricProj_of_norm_sub_eq_infDist, TauCeti.metricProj_eq_iff,
+      Convex.exists_lipschitzWith_one_forall_inner_le_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      (1), (2), and (3) for a nonempty complete convex set K in a real inner
+      product space: metricProj K x is a nearest point of K, every nearest point
+      is equal to it, and it is characterised by the inequality of (2). By the
+      last declaration there is a map with Lipschitz constant 1 whose values
+      satisfy (2), so that it is the projection onto K. A complex space is a
+      real one with the real part of its inner product. With (4), which the link
+      to Mathlib contains, the two links give the theorem.
+    checked: 2026-12-26
 
 prop:orthogonal-complement:
   - decl: [Submodule.exists_add_mem_mem_orthogonal, Submodule.isCompl_orthogonal, Submodule.norm_sq_eq_add_norm_sq_starProjection, Submodule.starProjection_orthogonal, Submodule.starProjection_minimal, Submodule.orthogonal_orthogonal, Submodule.orthogonal_eq_bot_iff, Submodule.orthogonal_orthogonal_eq_closure, Submodule.topologicalClosure_eq_top_iff]
@@ -733,6 +1060,16 @@ cor:separable-orthonormal-basis:
       with dense span gives a HilbertBasis (HilbertBasis.mk). The statement that a
       separable Hilbert space has a countable Hilbert basis is not stated.
     checked: 2026-12-17
+  - decl: HilbertBasis.separableSpace_iff_countable
+    source: tauceti
+    match: partial
+    note: >-
+      A space with a Hilbert basis is separable if and only if the index set of
+      the basis is countable. With the existence of a Hilbert basis
+      (exists_hilbertBasis in Mathlib, proved with Zorn's lemma) this gives a
+      countable orthonormal basis of every separable Hilbert space, but not by
+      the Gram–Schmidt process.
+    checked: 2026-12-26
 
 prop:hilbert-dimension:
   - decl: [HilbertBasis, HilbertBasis.reindex, WithLp.instProdInnerProductSpace, WithLp.instProdCompleteSpace]
@@ -746,6 +1083,19 @@ prop:hilbert-dimension:
       inner product space H ⊕₂ K, complete when E and F are (WithLp.instProdCompleteSpace); that
       H and K are orthogonal complements in it is not stated in these declarations.
     checked: 2026-12-23
+  - decl: [HilbertBasis.lift_mk_eq, TauCeti.hilbertDim,
+      TauCeti.nonempty_linearIsometryEquiv_iff_lift_hilbertDim_eq,
+      TauCeti.nonempty_linearIsometryEquiv_lp_nat_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      All claims except the last one: two Hilbert bases of a space have the same
+      cardinality, two Hilbert spaces are isometrically isomorphic if and only
+      if they have the same dimension, and a Hilbert space is isometric to ℓ² if
+      and only if it is separable and of infinite dimension. The spaces may lie
+      in different universes, so that the cardinal numbers are lifted. That H
+      and K are orthogonal complements in H ⊕₂ K is not stated.
+    checked: 2026-12-26
 
 thm:riesz-frechet:
   - decl: [InnerProductSpace.toDualMap, InnerProductSpace.toDual, InnerProductSpace.toDual_apply_apply, InnerProductSpace.toDual_symm_apply]
@@ -791,6 +1141,16 @@ prop:tensor-product-inner-product:
       families are orthonormal.
     checked: 2026-12-17
 
+def:uniformly-convex:
+  - decl: [UniformConvexSpace, exists_forall_closed_ball_dist_add_le_two_sub]
+    match: definition
+    note: >-
+      UniformConvexSpace asks, for x and y of norm 1 with ‖x − y‖ ≥ ε, that ‖x +
+      y‖ ≤ 2 − δ. The second declaration gives the same for ‖x‖ ≤ 1 and ‖y‖ ≤ 1
+      in a real normed space, which is the condition of the definition with δ/4
+      in place of δ.
+    checked: 2026-12-26
+
 ex:uniformly-convex-spaces:
   - decl: [InnerProductSpace.toUniformConvexSpace, InnerProductSpaceable.to_uniformConvexSpace, InnerProductSpace.rclikeToReal, exists_forall_closed_ball_dist_add_le_two_sub]
     match: partial
@@ -807,6 +1167,281 @@ ex:uniformly-convex-spaces:
       with δ/4 in place of its δ it gives the condition of the definition, which
       has strict inequalities and bounds ‖(x + y)/2‖.
     checked: 2026-12-17
+  - decl: MeasureTheory.Lp.uniformConvexSpace
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for L^p, 1 < p < ∞, over any measure space and for functions with
+      values in a uniformly convex space, such as ℝ or ℂ; ℓ^p is the case of the
+      counting measure. Items (3) and (4) were not found.
+    checked: 2026-12-26
+
+thm:milman-pettis:
+  - decl: TauCeti.surjective_inclusionInDoubleDual_of_uniformConvexSpace
+    source: tauceti
+    match: same
+    note: >-
+      For Banach spaces over ℝ or ℂ; the conclusion is that the canonical map to
+      the bidual is onto.
+    checked: 2026-12-26
+
+def:uniformly-smooth:
+  - decl: [TauCeti.modulusOfSmoothness,
+      TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div,
+      TauCeti.isTwoUniformlySmooth_strongDual_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The modulus of smoothness ρ of a real normed space. The condition of the
+      definition is equivalent to ρ(t)/t → 0 for t → 0⁺, which has no name
+      there. The second declaration proves this limit for the spaces that
+      satisfy a smoothness inequality of power type 2 with some constant, and
+      the third one is the duality of that inequality with uniform convexity of
+      power type 2.
+    checked: 2026-12-26
+
+def:finitely-representable:
+  - decl: [TauCeti.FinitelyRepresentable,
+      TauCeti.finitelyRepresentable_iff_banachMazurDist_lt]
+    source: tauceti
+    match: definition
+    note: >-
+      FinitelyRepresentable asks that every finite-dimensional subspace of X
+      embed in Y by an operator T with (1 − ε)‖x‖ ≤ ‖Tx‖ ≤ (1 + ε)‖x‖. The
+      second declaration is the form of the definition, in terms of the
+      Banach–Mazur distance, the infimum of ‖T‖ ‖T⁻¹‖, over ℝ, ℂ, and other
+      densely normed fields.
+    checked: 2026-12-26
+
+prop:finitely-representable:
+  - decl: [TauCeti.FinitelyRepresentable.trans,
+      TauCeti.finitelyRepresentable_doubleDual]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the transitivity. The second says that the bidual of a normed
+      space is finitely representable in the space; for c₀ the bidual is
+      isometric to ℓ^∞. The assertions on L^p were not found.
+    checked: 2026-12-26
+
+lem:finite-sum-duality:
+  - decl: [TauCeti.bochnerDualEquivOfAtoms, TauCeti.norm_bochnerDualMap]
+    source: tauceti
+    match: general
+    note: >-
+      For values in any normed space Y over ℝ or ℂ, the first declaration gives
+      the isometry of L^q(Y*) onto the dual of L^p(Y), for conjugate exponents
+      with p < ∞, over a measure that is carried by atoms, such as a finite
+      probability space or, for ℓ₂^m, the counting measure on m points. The
+      second says that the map preserves the norm for every p, also p = ∞, over
+      a σ-finite measure.
+    checked: 2026-12-26
+
+def:rademacher-type-cotype:
+  - decl: [TauCeti.HasType, TauCeti.HasCotype, TauCeti.rademacherSecondMoment]
+    source: tauceti
+    match: definition
+    note: >-
+      HasType p C and HasCotype q C say that the inequality holds with the
+      constant C, for all exponents, and rademacherSecondMoment is the square
+      root of the average of ‖Σ εᵢxᵢ‖² over the signs. The least constants, and
+      the constants for a fixed number m of vectors, have no names of their own.
+    checked: 2026-12-26
+
+def:rademacher-projection:
+  - decl: [TauCeti.walsh, TauCeti.walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      The Walsh functions on the cube (ι → ZMod 2), where the coordinate xᵢ of a
+      point stands for the sign 1 if xᵢ = 0 and −1 if xᵢ = 1, and the
+      coefficients of a real function. Vector-valued functions, the projection,
+      and K-convexity were not found.
+    checked: 2026-12-26
+
+def:noise-operators:
+  - decl: [TauCeti.noise, TauCeti.noise_eq_sum_walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      The operators P with one parameter ρ, on the real functions on the cube,
+      for real ρ,
+      defined by a kernel, and their expansion in the Walsh functions. The
+      operators with several parameters, vector-valued functions, and κ(X) were
+      not found.
+    checked: 2026-12-26
+
+lem:noise-basic:
+  - decl: [TauCeti.sum_walshCoeff_mul_walsh, TauCeti.noise_eq_sum_walshCoeff]
+    source: tauceti
+    match: partial
+    note: >-
+      For real-valued functions, the Walsh expansion in item (1), and in
+      item (2) the formula that P with the parameter ρ multiplies χ_A by the
+      power of ρ with exponent |A|. The rest of the lemma was not found.
+    checked: 2026-12-26
+
+lem:moment-comparison:
+  - decl: [TauCeti.rademacherSecondMoment_le_kahaneConst_mul_rademacherMoment,
+      TauCeti.rademacherMoment_le_kahaneConst_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Kahane's inequality for all pairs of exponents, with the explicit constant
+      kahaneConst. For the exponents 1 and 2 of the lemma this constant is 72√2,
+      which is larger than 24.
+    checked: 2026-12-26
+
+def:rnp:
+  - decl: [TauCeti.HasRNP, TauCeti.hasRNP_iff_finite_measures]
+    source: tauceti
+    match: definition
+    note: >-
+      HasRNP X is the property for Lebesgue measure on [0, 1]. The second
+      declaration says that it is equivalent to the property for all finite
+      measures, as in the definition. A complex space is taken as a real one.
+      The characterisation by dentable sets was not found.
+    checked: 2026-12-26
+
+thm:stegall:
+  - decl: [TauCeti.hasRNP_strongDual_of_separable,
+      TauCeti.hasRNP_iff_forall_isSeparable]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that a separable dual has the property, over ℝ or ℂ. The
+      second says that a space has the property if and only if all its closed
+      separable subspaces have it. The theorem for spaces whose dual is not
+      separable was not found.
+    checked: 2026-12-26
+
+def:ordered-banach-space:
+  - decl: [ProperCone, ConvexCone.Salient, ConvexCone.toPartialOrder,
+      ConvexCone.to_isOrderedAddMonoid, PointedCone.dual,
+      PointedCone.isClosed_dual]
+    match: definition
+    note: >-
+      ProperCone ℝ E is the type of the closed convex cones of E that contain 0.
+      The condition C ∩ (−C) = {0} is not part of it; it is ConvexCone.Salient.
+      The third declaration is the order in which x ≤ y means y − x ∈ C, for a
+      cone that contains 0 and is salient, and by the fourth it is preserved by
+      translations. PointedCone.dual is the dual cone for any bilinear pairing:
+      the pairing of X with its dual gives C*, and that of the dual with the
+      bidual gives C**; by the last declaration they are closed.
+    checked: 2026-12-26
+
+lem:order-distance-norm:
+  - decl: ProperCone.hyperplane_separation_point
+    match: partial
+    note: >-
+      For a point outside a closed convex cone, in a real locally convex space,
+      there is a continuous functional that is non-negative on the cone and
+      negative at the point; so x ∈ C if and only if f(x) ≥ 0 for all f in C*.
+      The formula for the distance and the norm q_C were not found.
+    checked: 2026-12-26
+
+def:vector-lattice:
+  - decl: [Lattice, IsOrderedAddMonoid, PosSMulMono]
+    match: definition
+    note: >-
+      Mathlib has no name for vector lattices. They are the real vector spaces
+      with a lattice order for which addition is monotone (IsOrderedAddMonoid)
+      and so is multiplication by a scalar a ≥ 0 (PosSMulMono). The positive
+      part, the negative part, and the modulus are a⁺, a⁻, and |a| in every
+      lattice ordered group. Disjoint elements, order intervals, and the
+      Archimedean and Dedekind complete vector lattices are not covered by these
+      declarations.
+    checked: 2026-12-26
+
+prop:vector-lattice-rules:
+  - decl: [inf_mul_sup, oneLePart_div_leOnePart, oneLePart_mul_leOnePart,
+      oneLePart_inf_leOnePart_eq_one, mabs_mul_le, mabs_mabs_div_mabs_le,
+      sup_div_inf_eq_mabs_div, mabs_div_sup_mul_mabs_div_inf]
+    match: partial
+    note: >-
+      For commutative lattice ordered groups in multiplicative notation; Mathlib
+      generates the additive versions from them (to_additive). They are the
+      formulas of item (1), the two inequalities of item (2), and item (3). The
+      uniqueness of the decomposition in item (1), |ax| = |a| |x|, and items (4)
+      to (7) were not found for lattice ordered spaces.
+    checked: 2026-12-26
+
+def:vector-lattice-ideal:
+  - decl: LatticeOrderedAddCommGroup.IsSolid
+    match: partial
+    note: >-
+      The solid sets, in any lattice ordered commutative group. Ideals, bands,
+      and disjoint complements of vector lattices were not found.
+    checked: 2026-12-26
+
+def:banach-lattice:
+  - decl: HasSolidNorm
+    match: definition
+    note: >-
+      The condition that |x| ≤ |y| implies ‖x‖ ≤ ‖y‖, for a normed group with a
+      lattice order. With IsOrderedAddMonoid, PosSMulMono, and CompleteSpace it
+      gives a Banach lattice.
+    checked: 2026-12-26
+
+prop:lattice-norm:
+  - decl: [norm_abs_eq_norm, norm_sup_sub_sup_le_add_norm,
+      norm_inf_sub_inf_le_add_norm, isClosed_nonneg,
+      HasSolidNorm.orderClosedTopology, isLUB_of_tendsto_atTop]
+    match: partial
+    note: >-
+      The first three are item (1), and the fourth is the first assertion of
+      item (2). The last two together give item (3): the order is closed, and in
+      a space with a closed order the limit of an increasing net is its
+      supremum. Item (4) and the other assertions of item (2) were not found.
+    checked: 2026-12-26
+
+ex:banach-lattices:
+  - decl: [MeasureTheory.Lp.instHasSolidNorm,
+      BoundedContinuousFunction.instHasSolidNorm]
+    match: partial
+    note: >-
+      The norm of L^p, 1 ≤ p ≤ ∞, and that of the bounded continuous functions
+      on a topological space, such as C(K) for compact K, are lattice norms, for
+      functions with values in a lattice with a solid norm, such as ℝ. The
+      sequence spaces and the assertions on Dedekind completeness, ideals, and
+      bands are not treated.
+    checked: 2026-12-26
+
+def:regular-operator:
+  - decl: PositiveLinearMap
+    match: partial
+    note: >-
+      The positive linear maps between ordered vector spaces. Regular and order
+      bounded maps were not found. Mathlib has the homomorphisms of lattices
+      (LatticeHom), without linearity; linear lattice homomorphisms were not
+      found.
+    checked: 2026-12-26
+
+lem:lattice-stone-weierstrass:
+  - decl: ContinuousMap.sublattice_closure_eq_top
+    match: general
+    note: >-
+      For a non-empty set of functions on a compact space that is closed under ∨
+      and ∧ and takes arbitrary values at any two points
+      (SeparatesPointsStrongly). A linear subspace that contains 1 and separates
+      the points has this property.
+    checked: 2026-12-26
+
+def:c0-semigroup:
+  - decl: [TauCeti.Semigroups.StronglyContinuousSemigroup,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_apply,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.domain,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.generator]
+    source: tauceti
+    match: definition
+    note: >-
+      The structure asks the orbits to be continuous only at 0; the second
+      declaration says that on a Banach space they are then continuous on [0,
+      ∞). The generator is a partially defined real linear map (LinearPMap) on
+      the domain, which is the space of the x for which the limit exists. The
+      spaces are real; for a complex space this is the semigroup on the
+      underlying real space.
+    checked: 2026-12-26
 
 def:reproducing-kernel-hilbert-space:
   - decl: [RKHS, RKHS.eval, RKHS.continuous_eval_const]
@@ -1407,20 +2042,25 @@ def:topological-dual:
     checked: 2026-12-21
 
 thm:locally-convex-hahn-banach:
-  - decl: [Module.Dual.exists_extension_of_le_seminorm, Module.Dual.exists_continuous_extension_of_le_seminorm, StrongDual.exists_extension]
+  - decl: [Module.Dual.exists_extension_of_le_seminorm,
+      Module.Dual.exists_continuous_extension_of_le_seminorm,
+      StrongDual.exists_extension,
+      Module.Dual.exists_continuous_extension_of_le_seminorm_real]
     match: partial
     note: >-
       Over a normed field with IsRCLikeNormedField, that is ℝ or ℂ, and for a
       subspace S given as a Submodule. exists_extension_of_le_seminorm is the
-      algebraic part of (1): a linear g on S with ‖g x‖ ≤ p x extends to E
-      with the same bound, with no topology. exists_continuous_extension_of_le_seminorm
-      gives the continuous extension of (1) when p is continuous and E is a
-      PolynormableSpace, a space whose topology is defined by a family of
-      seminorms; the statement allows any topological vector space, where the
-      extension is continuous because it is dominated by p, and no declaration
-      states that case. StrongDual.exists_extension is (2) for polynormable
-      spaces, which over ℝ and ℂ are the locally convex spaces.
-    checked: 2026-12-21
+      algebraic part of (1): a linear g on S with ‖g x‖ ≤ p x extends to E with
+      the same bound, with no topology.
+      exists_continuous_extension_of_le_seminorm gives the continuous extension
+      of (1) when p is continuous and E is a PolynormableSpace, a space whose
+      topology is defined by a family of seminorms; the statement allows any
+      topological vector space, where the extension is continuous because it is
+      dominated by p, and no declaration states that case.
+      StrongDual.exists_extension is (2) for polynormable spaces, which over ℝ
+      and ℂ are the locally convex spaces. The last declaration is the
+      continuous extension for real scalars and the bound g x ≤ p x.
+    checked: 2026-12-26
 
 cor:separating-dual:
   - decl: TauCeti.instSeparatingDualOfLocallyConvexSpace
@@ -1437,19 +2077,22 @@ cor:separating-dual:
     checked: 2026-12-21
 
 thm:locally-convex-separation:
-  - decl: [RCLike.geometric_hahn_banach_open, RCLike.geometric_hahn_banach_compact_closed, RCLike.iInter_halfSpaces_eq']
+  - decl: [RCLike.geometric_hahn_banach_open,
+      RCLike.geometric_hahn_banach_compact_closed, RCLike.iInter_halfSpaces_eq',
+      geometric_hahn_banach_open, geometric_hahn_banach_compact_closed]
     match: general
     note: >-
-      Over ℝ or ℂ (RCLike 𝕜, with E also a real module through
-      IsScalarTower), for a topological additive group E with
-      ContinuousSMul 𝕜 E; convexity is over ℝ, which is convexity over 𝕜.
-      geometric_hahn_banach_open is (1), with re (f a) < u ≤ re (f b), and
-      needs no local convexity. geometric_hahn_banach_compact_closed is (2),
-      with re (f a) < u < v < re (f b), and iInter_halfSpaces_eq' is (3), the
-      equality of a closed convex set with the intersection of the half-spaces
-      {re l ≤ c} that contain it; both ask LocallyConvexSpace ℝ E. None of the
-      three asks the sets to be non-empty.
-    checked: 2026-12-21
+      Over ℝ or ℂ (RCLike 𝕜, with E also a real module through IsScalarTower),
+      for a topological additive group E with ContinuousSMul 𝕜 E; convexity is
+      over ℝ, which is convexity over 𝕜. geometric_hahn_banach_open is (1), with
+      re (f a) < u ≤ re (f b), and needs no local convexity.
+      geometric_hahn_banach_compact_closed is (2), with re (f a) < u < v < re (f
+      b), and iInter_halfSpaces_eq' is (3), the equality of a closed convex set
+      with the intersection of the half-spaces {re l ≤ c} that contain it; both
+      ask LocallyConvexSpace ℝ E. None of the three asks the sets to be
+      non-empty. The last two declarations are the versions of (1) and (2) for
+      real scalars.
+    checked: 2026-12-26
 
 cor:absolutely-convex-separation:
   - decl: AbsConvex.exists_mem_polar_norm_apply_gt_one
@@ -1522,15 +2165,16 @@ thm:weak-dual-representation:
     checked: 2026-12-21
 
 def:polar:
-  - decl: [LinearMap.polar, StrongDual.polar]
+  - decl: [LinearMap.polar, StrongDual.polar, WeakDual.polar]
     match: definition
     note: >-
-      For a bilinear map B over a normed commutative ring, B.polar s is
-      {y | ∀ x ∈ s, ‖B x y‖ ≤ 1}, and the polar of a subset of F is
-      B.flip.polar. StrongDual.polar 𝕜 s is the polar of s ⊆ E in the dual,
-      for the pairing topDualPairing 𝕜 E; the bipolar of s is
-      (topDualPairing 𝕜 E).polar (StrongDual.polar 𝕜 s).
-    checked: 2026-12-21
+      For a bilinear map B over a normed commutative ring, B.polar s is {y | ∀ x
+      ∈ s, ‖B x y‖ ≤ 1}, and the polar of a subset of F is B.flip.polar.
+      StrongDual.polar 𝕜 s is the polar of s ⊆ E in the dual, for the pairing
+      topDualPairing 𝕜 E; the bipolar of s is (topDualPairing 𝕜 E).polar
+      (StrongDual.polar 𝕜 s). WeakDual.polar 𝕜 s is the same polar as a subset
+      of the dual with the weak* topology.
+    checked: 2026-12-26
 
 prop:polar-properties:
   - decl: [LinearMap.subset_bipolar, LinearMap.tripolar_eq_polar, LinearMap.polar_antitone, LinearMap.polar_iUnion, LinearMap.polar_AbsConvex, LinearMap.zero_mem_polar, LinearMap.polar_isClosed, LinearMap.polar_empty, LinearMap.polar_zero, LinearMap.polar_subMulAction, LinearMap.polar_univ]
@@ -1712,14 +2356,18 @@ def:montel-space:
     checked: 2026-12-21
 
 prop:heine-borel-normed:
-  - decl: MontelSpace.finiteDimensional_of_normedSpace
-    match: partial
+  - decl: [MontelSpace.finiteDimensional_of_normedSpace,
+      FiniteDimensional.proper, Metric.isCompact_of_isClosed_isBounded,
+      NormedSpace.isVonNBounded_iff]
+    match: same
     note: >-
-      Over a complete nontrivially normed field, a normed space with the
-      Heine–Borel property (MontelSpace) is finite-dimensional. The converse
-      is not stated as a MontelSpace instance; FiniteDimensional.proper gives
-      that a finite-dimensional normed space over ℝ or ℂ is proper.
-    checked: 2026-12-21
+      The first declaration says that a normed space with the Heine–Borel
+      property (MontelSpace) over a complete nontrivially normed field is
+      finite-dimensional. For the converse, a finite-dimensional normed space
+      over ℝ or ℂ is proper, and in a proper space the closed bounded sets are
+      compact; the bounded sets of a normed space are its von Neumann bounded
+      sets.
+    checked: 2026-12-26
 
 prop:heine-borel-permanence:
   - decl: [MontelSpace.of_isClosedEmbedding, MontelSpace.pi]
@@ -1746,17 +2394,66 @@ prop:montel-compact-convergence:
     checked: 2026-12-21
 
 thm:separation:
-  - decl: [RCLike.geometric_hahn_banach_open, RCLike.geometric_hahn_banach_closed_compact]
-    match: general
+  - decl: [RCLike.geometric_hahn_banach_open,
+      RCLike.geometric_hahn_banach_closed_compact, geometric_hahn_banach_open,
+      geometric_hahn_banach_closed_compact]
+    match: partial
     note: >-
-      Over ℝ or ℂ, for topological vector spaces, locally convex for the
-      second declaration, which normed spaces are. geometric_hahn_banach_open
-      gives (1) when A is open, with re (f a) < u ≤ re (f b); f ≠ 0 because
-      A and B are non-empty, and the case B open is the same declaration
-      applied to B and A, with −f. geometric_hahn_banach_closed_compact gives
-      (2) with re (f a) < u < v < re (f b): take α = (u + v)/2 and
-      ε = (v − u)/2.
-    checked: 2026-12-21
+      Parts (1) and (2), over ℝ or ℂ, for topological vector spaces, locally
+      convex for the second declaration, which normed spaces are.
+      geometric_hahn_banach_open gives (1) when A is open, with re (f a) < u ≤
+      re (f b); f ≠ 0 because A and B are non-empty, and the case B open is the
+      same declaration applied to B and A, with −f.
+      geometric_hahn_banach_closed_compact gives (2) with re (f a) < u < v < re
+      (f b): take α = (u + v)/2 and ε = (v − u)/2. The last two declarations are
+      the versions for real scalars. That two disjoint closed convex sets need
+      not be separable by a closed hyperplane was not found.
+    checked: 2026-12-26
+
+cor:density-criterion:
+  - decl: Submodule.dense_iff_orthogonalBilin_topDualPairing_flip_eq_bot
+    source: tauceti
+    match: same
+    note: >-
+      For seminormed spaces over ℝ or ℂ; the condition is that the annihilator
+      of the subspace is 0.
+    checked: 2026-12-26
+
+def:annihilator:
+  - decl: [Submodule.orthogonalBilin, topDualPairing]
+    match: definition
+    note: >-
+      For a subspace S of X the annihilator is S.orthogonalBilin (topDualPairing
+      𝕜 X).flip, and the preannihilator of a subspace G of the dual is
+      G.orthogonalBilin (topDualPairing 𝕜 X). A set has the same annihilator as
+      its linear span. Mathlib's Submodule.dualAnnihilator is the annihilator in
+      the algebraic dual.
+    checked: 2026-12-26
+
+prop:annihilators:
+  - decl: [Submodule.isClosed_orthogonalBilin_topDualPairing_flip,
+      Submodule.isClosed_orthogonalBilin_topDualPairing,
+      Submodule.orthogonalBilin_orthogonalBilin_topDualPairing_eq_topologicalClosure,
+      Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure]
+    source: tauceti
+    match: partial
+    note: >-
+      For subspaces; a set and its linear span have the same annihilator. The
+      first two say that annihilators and preannihilators are closed, the third
+      that (Y^⊥)_⊥ is the closure of Y, and the last that (Z_⊥)^⊥ is the weak*
+      closure of Z. That it may be larger than the norm closure is not stated.
+    checked: 2026-12-26
+
+prop:subspace-quotient-duals:
+  - decl: [Submodule.quotientAnnihilatorEquivDual,
+      Submodule.quotientDualEquivAnnihilator]
+    source: tauceti
+    match: same
+    note: >-
+      The two linear isometries, for every subspace M of a seminormed space,
+      closed or not; the first over ℝ or ℂ, the second over any nontrivially
+      normed field.
+    checked: 2026-12-26
 
 thm:mazur:
   - decl: [Convex.toWeakSpace_closure, WeakDual.isClosed_closedBall]
@@ -1776,6 +2473,22 @@ thm:mazur:
       convex space where 𝓝 x is countably generated, normed spaces included,
       convex combinations of terms of the sequence converge to x.
     checked: 2026-12-21
+
+prop:weak-continuity-operators:
+  - decl: WeakSpace.map
+    match: partial
+    note: >-
+      A continuous linear map between topological vector spaces is continuous
+      for the weak topologies. The converse was not found.
+    checked: 2026-12-26
+  - decl: WeakDual.continuous_precomp
+    source: tauceti
+    match: partial
+    note: >-
+      The adjoint of a continuous linear map between topological vector spaces
+      is continuous for the weak* topologies. That every weak* continuous map is
+      an adjoint was not found.
+    checked: 2026-12-26
 
 def:weak-topology:
   - decl: [WeakSpace, toWeakSpace]
@@ -1798,6 +2511,357 @@ def:weak-star-topology:
       characterises convergence, for filters and so for nets. The comparison
       with σ(X*,X**) is not stated.
     checked: 2026-12-21
+
+prop:weak-convergence:
+  - decl: [WeakDual.instT2Space, WeakDual.isClosed_closedBall]
+    match: partial
+    note: >-
+      The weak* topology is Hausdorff. That the weak topology of a space with
+      separating dual is Hausdorff is an instance without a name in
+      Mathlib/Analysis/LocallyConvex/WeakSpace.lean. The second declaration says
+      that the closed balls of the dual are weak* closed, which gives the
+      inequality ‖f‖ ≤ lim inf ‖fₙ‖.
+    checked: 2026-12-26
+  - decl: [Filter.Tendsto.isBounded_range_of_toWeakSpace,
+      TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm,
+      ContinuousLinearMap.exists_norm_le_of_tendsto_pointwise]
+    source: tauceti
+    match: partial
+    note: >-
+      A weakly convergent sequence is bounded, also in an incomplete space, and
+      the norm is lower semicontinuous for the weak topology, which gives ‖x‖ ≤
+      lim inf ‖xₙ‖. The third declaration, for pointwise convergent sequences of
+      operators on a Banach space, says for functionals that a weak* convergent
+      sequence is bounded. The convergence of fₙ(xₙ), and the example where it
+      fails, were not found.
+    checked: 2026-12-26
+
+prop:weak-infinite-dimension:
+  - decl: [TauCeti.toWeakSpaceContinuousLinearEquiv,
+      TauCeti.exists_ne_zero_forall_toWeakSpace_smul_mem_of_mem_nhds_zero,
+      TauCeti.zero_mem_closure_toWeakSpace_setOf_norm_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the assertion on finite-dimensional spaces, and the second is
+      that on the lines, for neighbourhoods of 0. The third says that 0 is in
+      the weak closure of every sphere about 0; that the closure of the unit
+      sphere is the whole closed ball is not stated, nor are the assertions on
+      the open ball and on metrizability.
+    checked: 2026-12-26
+
+prop:weak-continuous-functionals:
+  - decl: LinearMap.dualEmbedding_surjective
+    match: partial
+    note: >-
+      Over a nontrivially normed field, for the weak topology of any pairing B,
+      every continuous functional is x ↦ B x y for some y. The two assertions
+      are the cases of the pairing of X with its dual, with the topology of
+      WeakSpace, and of its flip, with that of WeakDual. The form of the weak*
+      closed hyperplanes is not stated.
+    checked: 2026-12-26
+
+def:reflexive:
+  - decl: NormedSpace.inclusionInDoubleDual
+    match: partial
+    note: >-
+      The canonical map J, as a continuous linear map. The property that it is
+      surjective has no name of its own in Mathlib; Tau Ceti states that a space
+      is reflexive in this way, as the surjectivity of inclusionInDoubleDual 𝕜
+      E.
+    checked: 2026-12-26
+
+ex:reflexive-spaces:
+  - decl: [TauCeti.surjective_inclusionInDoubleDual_of_finiteDimensional,
+      TauCeti.surjective_inclusionInDoubleDual_of_innerProductSpace,
+      MeasureTheory.Lp.surjective_inclusionInDoubleDual,
+      lp.surjective_inclusionInDoubleDual,
+      lp.not_surjective_inclusionInDoubleDual_one,
+      ZeroAtInftyContinuousMap.not_surjective_inclusionInDoubleDual]
+    source: tauceti
+    match: partial
+    note: >-
+      In the order of the statement: finite-dimensional spaces, Hilbert spaces,
+      L^p and ℓ^p for 1 < p < ∞, and then, for an infinite index set, ℓ¹ and c₀.
+      The spaces ℓ^∞, c, L¹, L^∞, and C(K) are not treated.
+    checked: 2026-12-26
+
+thm:kakutani:
+  - decl: [TauCeti.surjective_inclusionInDoubleDual_iff_isCompact_toWeakSpace_closedBall,
+      TauCeti.isCompact_toWeakSpace_of_isClosed_of_convex_of_isBounded]
+    source: tauceti
+    match: same
+    note: >-
+      For seminormed spaces over ℝ or ℂ, complete or not.
+    checked: 2026-12-26
+
+prop:reflexive-permanence:
+  - decl: [Submodule.surjective_inclusionInDoubleDual,
+      Submodule.surjective_inclusionInDoubleDual_quotient,
+      TauCeti.surjective_inclusionInDoubleDual_strongDual_iff,
+      ContinuousLinearEquiv.surjective_inclusionInDoubleDual_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Closed subspaces, quotients, duals, and isomorphic spaces; the last
+      contains the case of an equivalent norm.
+    checked: 2026-12-26
+
+thm:eberlein-smulian:
+  - decl: [TauCeti.isCompact_closure_toWeakSpace_iff,
+      TauCeti.tendsto_subseq_toWeakSpace_of_isBounded]
+    source: tauceti
+    match: partial
+    note: >-
+      For normed spaces over ℝ or ℂ, complete or not. The first is the
+      equivalence of the first two conditions. The second is one direction of
+      the last assertion; the other follows from the first declaration for the
+      unit ball and Theorem~\ref{thm:kakutani}. The condition on weak cluster
+      points of countably infinite subsets is not stated.
+    checked: 2026-12-26
+
+thm:james:
+  - decl: TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm
+    source: tauceti
+    match: partial
+    note: >-
+      The last assertion for separable Banach spaces over ℝ or ℂ. The theorem
+      for non-separable spaces and for weakly closed sets was not found.
+    checked: 2026-12-26
+
+thm:dual-separable:
+  - decl: [TauCeti.separableSpace_of_separableSpace_strongDual,
+      lp.separableSpace_iff_countable,
+      TauCeti.surjective_inclusionInDoubleDual_strongDual_iff,
+      BoundedContinuousFunction.not_separableSpace_of_infinite]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first assertion, for normed spaces over ℝ or ℂ. The
+      second contains the separability of ℓ¹, and the third is that a Banach
+      space is reflexive if and only if its dual is, from which the assertion on
+      reflexive separable spaces follows. The last one contains that ℓ^∞, the
+      space of the bounded functions on ℕ, is not separable. That L^∞ is not
+      separable was not found.
+    checked: 2026-12-26
+
+thm:ball-metrizable:
+  - decl: [WeakDual.metrizable_of_isCompact, WeakDual.isCompact_closedBall,
+      WeakDual.isSeqCompact_closedBall, WeakDual.isSeqCompact_polar]
+    match: partial
+    note: >-
+      One direction of (1): for a separable normed space the compact subsets of
+      the dual, such as the closed balls, are metrizable for the weak* topology,
+      and the closed balls are sequentially compact. The other direction and (2)
+      were not found. The last declaration is the same for the polar of a
+      neighbourhood of 0.
+    checked: 2026-12-26
+  - decl: TauCeti.metrizableSpace_toWeakSpace_of_isSeparable_of_isCompact
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a separable space in (3), and more: a weakly compact set that
+      is separable in norm is metrizable for the weak topology.
+    checked: 2026-12-26
+
+thm:quotient-ell1:
+  - decl: [TauCeti.unitBallSummation, TauCeti.surjective_unitBallSummation,
+      TauCeti.isQuotient_toNormedAddGroupHom_unitBallSummation]
+    source: tauceti
+    match: partial
+    note: >-
+      For every Banach space, separable or not, the operator from ℓ¹ of the
+      closed unit ball of X to X that sends the unit vector of index x to x; it
+      is onto, and the norm of X is the quotient norm. For separable X the
+      statement has ℓ¹ of a countable set. That ℓ¹ has a closed subspace that is
+      not complemented was not found.
+    checked: 2026-12-26
+
+def:schauder-basis:
+  - decl: [SchauderBasis, GeneralSchauderBasis]
+    match: definition
+    note: >-
+      SchauderBasis is the second notion: vectors eₙ and continuous functionals
+      eₙ* with eₖ*(eⱼ) = δⱼₖ and x = Σ eₙ*(x)eₙ, the sums taken in the order of
+      ℕ, over any nontrivially normed field; it is the case of ℕ of
+      GeneralSchauderBasis. That every basis of a Banach space is a Schauder
+      basis was not found.
+    checked: 2026-12-26
+
+prop:basis-constant:
+  - decl: [SchauderBasis.exists_norm_proj_le, SchauderBasis.nnNormProjBound]
+    match: partial
+    note: >-
+      In a Banach space the partial sum projections are uniformly bounded, and
+      nnNormProjBound is the supremum K of their norms. For the equivalent norm
+      see the link to Tau Ceti.
+    checked: 2026-12-26
+  - decl: [SchauderBasis.monotoneRenormEquiv,
+      SchauderBasis.norm_monotoneRenormEquiv,
+      SchauderBasis.norm_monotoneBasis_proj_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The other assertion: X is isomorphic to the space MonotoneRenorm, whose
+      norm is the supremum of the norms of the partial sums, and there the
+      projections of the basis have norm at most 1. The two links together give
+      the proposition.
+    checked: 2026-12-26
+
+ex:schauder-bases:
+  - decl: [lp.unconditionalBasis, ZeroAtInftyContinuousMap.unconditionalBasis,
+      UnconditionalSchauderBasis.toSchauderBasis]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the unit vectors are an unconditional basis of ℓ^p, for finite p
+      ≥ 1, and of c₀, and an unconditional basis with index set ℕ is a Schauder
+      basis. Bases of C[0,1] and the Haar system were not found.
+    checked: 2026-12-26
+
+thm:small-perturbations:
+  - decl: [GeneralSchauderBasis.smallPerturbationEquiv,
+      GeneralSchauderBasis.perturb,
+      GeneralSchauderBasis.ambientSmallPerturbationEquiv,
+      GeneralSchauderBasis.ambientPerturb]
+    source: tauceti
+    match: partial
+    note: >-
+      The hypothesis is Σ ‖xₙ*‖ ‖xₙ − yₙ‖ < 1, which the hypothesis of the
+      theorem implies, since ‖xₙ*‖ ≤ 2K/‖xₙ‖. The first two are the case of a
+      basis: an invertible operator of the space sends xₙ to yₙ, and (yₙ) is a
+      basis. The other two are the case of a basic sequence: the closed spans of
+      (xₙ) and (yₙ) are isomorphic, and (yₙ) is a basis of its span; that the
+      operator extends to an invertible one of the ambient space is not stated.
+    checked: 2026-12-26
+
+thm:basic-sequences-exist:
+  - decl: TauCeti.exists_strictMono_norm_sum_range_le_mul
+    source: tauceti
+    match: partial
+    note: >-
+      The second assertion, over ℝ or ℂ: for B > 1, a weakly null sequence that
+      is not norm null has a subsequence with ‖a₁x₁ + … + aₘxₘ‖ ≤
+      B‖a₁x₁ + … + aₙxₙ‖ for m ≤ n and all scalars, the inequality of
+      Definition~\ref{def:basic-sequence}. The first assertion was not found.
+    checked: 2026-12-26
+
+def:approximation-property:
+  - decl: [TauCeti.HasApproximationProperty,
+      TauCeti.hasApproximationProperty_iff_forall_isCompactOperator]
+    source: tauceti
+    match: definition
+    note: >-
+      HasApproximationProperty asks that the identity be approximated, uniformly
+      on every compact set, by operators of finite rank. The second declaration,
+      a theorem of Grothendieck, says that for a Banach space over ℝ or ℂ this
+      is the condition of the definition.
+    checked: 2026-12-26
+
+def:unconditional-convergence:
+  - decl: [Multipliable, summable_iff_vanishing_norm]
+    match: definition
+    note: >-
+      Mathlib calls a family summable (Summable) when the net of its sums over
+      the finite sets of indices converges, for the usual summation filter; the
+      attribute to_additive derives Summable from Multipliable, the notion for
+      products. For a series in a Banach space this is equivalent to
+      unconditional convergence. The second declaration is the Cauchy criterion
+      for it. The equivalences with the convergence of all rearrangements or
+      subseries, and the notion of a WUC series, were not found.
+    checked: 2026-12-26
+
+thm:bessaga-pelczynski-c0:
+  - decl: [TauCeti.forall_summable_of_bounded_subsums_iff_forall_not_antilipschitzWith,
+      TauCeti.summable_norm_apply_of_forall_norm_sum_le,
+      ZeroAtInftyContinuousMap.linearCombinationOfBoundedSubsums]
+    source: tauceti
+    match: partial
+    note: >-
+      Over ℝ or ℂ, with the condition that the sums of finitely many terms be
+      bounded in place of the condition WUC. The first declaration is the
+      equivalence, the second says that such a series is WUC, and the third is
+      the operator on c₀ that sends the unit vectors to the terms. That a WUC
+      series has bounded finite sums, which follows from the principle of
+      uniform boundedness, is not stated.
+    checked: 2026-12-26
+
+thm:orlicz-pettis:
+  - decl: [TauCeti.summable_of_forall_hasSum_strongDual_indicator,
+      TauCeti.hasSum_of_forall_hasSum_strongDual_indicator]
+    source: tauceti
+    match: same
+    note: >-
+      For every normed space over ℝ or ℂ, complete or not. The hypothesis is
+      that for each set A of indices there is y such that f(y) is the sum of the
+      f(xₙ), n ∈ A, for all f in the dual, the sums taken unconditionally; when
+      all subseries converge weakly, the scalar series converge absolutely.
+    checked: 2026-12-26
+
+def:unconditional-basis:
+  - decl: [UnconditionalSchauderBasis,
+      UnconditionalSchauderBasis.nnNormProjBound]
+    match: definition
+    note: >-
+      The expansions converge unconditionally, for a basis with an arbitrary
+      index set, over any nontrivially normed field. The second declaration is
+      the supremum of the norms of the projections on finite sets of indices,
+      which is another constant than that of the definition.
+    checked: 2026-12-26
+  - decl: [GeneralSchauderBasis.forall_hasSum_iff_exists_signed_multiplier_le,
+      lp.unconditionalBasis, ZeroAtInftyContinuousMap.unconditionalBasis]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that a basis of a Banach space over ℝ or ℂ is unconditional
+      if and only if the changes of the signs of the coefficients are uniformly
+      bounded; the others are the unit vector bases of ℓ^p, for finite p ≥ 1,
+      and c₀. The equivalence with the convergence for all permutations and the
+      summing basis were not found.
+    checked: 2026-12-26
+
+def:shrinking-basis:
+  - decl: [SchauderBasis.IsShrinking, SchauderBasis.IsBoundedlyComplete,
+      SchauderBasis.isShrinking_iff_tendsto_comp_proj,
+      SchauderBasis.IsShrinking.dualBasis,
+      lp.isBoundedlyComplete_toSchauderBasis_unconditionalBasis,
+      lp.not_isShrinking_toSchauderBasis_unconditionalBasis_one,
+      ZeroAtInftyContinuousMap.not_isBoundedlyComplete_toSchauderBasis_unconditionalBasis]
+    source: tauceti
+    match: definition
+    note: >-
+      IsShrinking asks that the biorthogonal functionals span a dense subspace
+      of the dual; then they are a basis of it (dualBasis). The third
+      declaration is the condition on the tail spaces: f ∘ Sₙ converges to f in
+      norm. The last three, on the unit vector bases, say that the basis of ℓ^p
+      is boundedly complete for finite p ≥ 1, that the basis of ℓ¹ is not
+      shrinking, and that the basis of c₀ is not boundedly complete. That the
+      basis of ℓ^p is shrinking for 1 < p < ∞, and the assertions on all bases
+      of ℓ¹ and c₀, are not stated. The condition on block bases and the
+      assertion on dual spaces were not found.
+    checked: 2026-12-26
+
+thm:james-bases:
+  - decl: SchauderBasis.surjective_inclusionInDoubleDual_iff
+    source: tauceti
+    match: same
+    note: >-
+      For Banach spaces over ℝ or ℂ, where reflexive means that the canonical
+      map to the bidual is onto.
+    checked: 2026-12-26
+
+prop:ell1:
+  - decl: [lp.tendsto_toWeakSpace_iff_one,
+      ZeroAtInftyContinuousMap.tendsto_toWeakSpace_single_one_cofinite]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the Schur property of ℓ¹ of any index set, over ℝ or ℂ, along
+      every countably generated filter. The second says that the unit vectors of
+      c₀ converge weakly to 0, so that c₀ fails it. The assertions on weakly
+      compact sets, reflexive spaces, ℓ^p, and weak sequential completeness were
+      not found.
+    checked: 2026-12-26
 
 prop:finite-orthonormal-bases:
   - decl: [exists_orthonormalBasis, stdOrthonormalBasis, OrthonormalBasis.toBasis, OrthonormalBasis.mk, OrthonormalBasis.mkOfOrthogonalEqBot, Module.Basis.toOrthonormalBasis, basisOfOrthonormalOfCardEqFinrank, Orthonormal.exists_orthonormalBasis_extension, Orthonormal.exists_orthonormalBasis_extension_of_card_eq]
@@ -1854,6 +2918,16 @@ prop:projection-orthonormal-basis:
       (starProjection_eq_sum_rankOne). Item (3) is sum_rankOne_eq_id. The formula
       for the distance of x from its projection is not part of these declarations.
     checked: 2026-12-23
+  - decl: [Orthonormal.norm_sub_sum_inner_smul_sq,
+      Orthonormal.starProjection_apply_eq_sum]
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula in (1), for finitely many members of an orthonormal
+      family, and the first formula for a finite orthonormal family that spans
+      the subspace. The first declaration and the link to Mathlib together give
+      the proposition.
+    checked: 2026-12-26
 
 prop:orthonormal-basis-direct-sum:
   - decl: [Pi.orthonormalBasis, OrthonormalBasis.prod, DirectSum.IsInternal.isometryL2OfOrthogonalFamily, DirectSum.IsInternal.collectedOrthonormalBasis, DirectSum.IsInternal.subordinateOrthonormalBasis, Submodule.orthogonalDecomposition, Submodule.finrank_add_finrank_orthogonal]
@@ -1889,6 +2963,17 @@ prop:rows-columns-inner-products:
       B is (B * Aᴴ) j i, for Mathlib's inner product, which is linear in the
       second variable. Items (2) and (3), which follow, are not stated.
     checked: 2026-12-23
+  - decl: [Orthonormal.orthonormal_sum_smul_iff,
+      Orthonormal.orthonormal_sum_smul_iff_mem_unitaryGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) and (3) for the rows, with the vectors ∑ᵢ A j i • vᵢ for an
+      orthonormal family v, which are the rows of A if v is the standard basis:
+      they are orthonormal if and only if A Aᴴ = 1, and for a square matrix if
+      and only if A is unitary. The statements for the columns follow for the
+      transpose of A.
+    checked: 2026-12-26
 
 prop:orthonormal-change-of-basis:
   - decl: [OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary, OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal, OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self, OrthonormalBasis.det_to_matrix_orthonormalBasis, OrthonormalBasis.det_to_matrix_orthonormalBasis_real]
@@ -1900,6 +2985,14 @@ prop:orthonormal-change-of-basis:
       orthonormal basis to an orthonormal basis, and the formula of (2) are not
       part of these declarations.
     checked: 2026-12-23
+  - decl: Orthonormal.orthonormal_sum_smul_iff_mem_unitaryGroup
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence in (1): the family f_j = ∑ᵢ A j i • eᵢ, where A is the
+      transpose of U, is orthonormal if and only if A is unitary. The formulas
+      for e_j and for the matrix of an operator are not stated.
+    checked: 2026-12-26
 
 prop:matrices-of-isometries:
   - decl: [LinearMap.isometryOfOrthonormal, LinearIsometryEquiv.toMatrix_mem_unitaryGroup]
@@ -1911,6 +3004,16 @@ prop:matrices-of-isometries:
       unitary (toMatrix_mem_unitaryGroup). The converse of the second statement
       and the determinant of an isometry are not part of these declarations.
     checked: 2026-12-23
+  - decl: [LinearIsometry.toMatrix_conjTranspose_mul_self,
+      Matrix.toEuclideanLinearIsometry]
+    source: tauceti
+    match: partial
+    note: >-
+      In (1): the matrix A of a linear isometry in orthonormal bases satisfies
+      Aᴴ A = 1, also when it is rectangular, and conversely a matrix with Sᴴ S =
+      1 is that of a linear isometry between the spaces EuclideanSpace. The
+      determinant in (3) is not treated.
+    checked: 2026-12-26
 
 prop:rank-one-matrix:
   - decl: [InnerProductSpace.toMatrix_rankOne, InnerProductSpace.symm_toEuclideanLin_rankOne]
@@ -1923,14 +3026,19 @@ prop:rank-one-matrix:
     checked: 2026-12-23
 
 prop:extension-of-isometries:
-  - decl: [LinearIsometry.extend, LinearIsometry.extend_apply]
+  - decl: [LinearIsometry.extend, LinearIsometry.extend_apply,
+      Orthonormal.exists_orthonormalBasis_extension_of_card_eq,
+      OrthonormalBasis.equiv, OrthonormalBasis.equiv_apply_basis]
     match: partial
     note: >-
-      Item (1): for a submodule S of a finite-dimensional inner product space V, a
-      linear isometry of S into V extends to a linear isometry of V into V, which
-      is surjective, V being finite-dimensional. Item (2), the case of the span of
-      an orthonormal family, is not stated.
-    checked: 2026-12-23
+      Item (1): for a submodule S of a finite-dimensional inner product space V,
+      a linear isometry of S into V extends to a linear isometry of V into V,
+      which is surjective, V being finite-dimensional. Item (2) is the
+      combination of the other declarations and is not stated by itself: an
+      orthonormal family extends to an orthonormal basis indexed by a set with
+      dim V elements, and there is a linear isometric equivalence that takes one
+      orthonormal basis to another.
+    checked: 2026-12-26
 
 def:weak-operator-topology:
   - decl: [ContinuousLinearMapWOT, ContinuousLinearMapWOT.inducingFn, ContinuousLinearMapWOT.instTopologicalSpace, ContinuousLinearMapWOT.continuous_dual_apply, PointwiseConvergenceCLM]
@@ -1967,14 +3075,28 @@ prop:wot-seminorms:
     checked: 2026-12-23
 
 prop:wot-comparison:
-  - decl: [ContinuousLinearMapWOT.continuous_ofCLM, ContinuousLinearMap.WOTofCLM]
+  - decl: [ContinuousLinearMapWOT.continuous_ofCLM,
+      ContinuousLinearMap.WOTofCLM,
+      ContinuousLinearMap.toPointwiseConvergenceCLM,
+      PointwiseConvergenceCLM.equivWeakDual]
     match: partial
     note: >-
-      The part of (1) that compares the weak operator topology with the topology
-      of bounded convergence, which is Mathlib's topology on E →SL[σ] F and for
-      normed spaces that of the operator norm. The comparison with the strong
-      operator topology and items (2) and (3) are not stated.
-    checked: 2026-12-23
+      The first two are the part of (1) that compares the weak operator topology
+      with the topology of bounded convergence, which is Mathlib's topology on E
+      →SL[σ] F and for normed spaces that of the operator norm. The third is the
+      comparison of the strong operator topology, the type E →SLₚₜ[σ] F, with
+      the topology of bounded convergence, and the fourth is (2) for the strong
+      operator topology. For the comparison of the weak and the strong operator
+      topology see the link to Tau Ceti. (2) for the weak operator topology and
+      (3) are not stated.
+    checked: 2026-12-26
+  - decl: ContinuousLinearMapWOT.continuous_ofPointwiseConvergenceCLM
+    source: tauceti
+    match: partial
+    note: >-
+      The first comparison in (1): the identity is continuous from the strong
+      operator topology to the weak operator topology.
+    checked: 2026-12-26
 
 prop:wot-composition:
   - decl: [ContinuousLinearMapWOT.comp, ContinuousLinearMapWOT.continuous_precomp, ContinuousLinearMapWOT.continuous_postcomp, ContinuousLinearMapWOT.precompCLM, ContinuousLinearMapWOT.postcompCLM]
@@ -1985,6 +3107,61 @@ prop:wot-composition:
       stated.
     checked: 2026-12-23
 
+thm:operator-topology-functionals:
+  - decl: [ContinuousLinearMapWOT.continuous_strongDual_apply_toPointwiseConvergenceCLM,
+      ContinuousLinearMapWOT.exists_finset_sum_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For a normed space F and operators from a topological vector space E: the
+      first declaration is (1) ⇒ (2) and the second is (2) ⇒ (3). The
+      implication (3) ⇒ (1), which holds because evaluations are continuous, and
+      the case of a locally convex space F are not stated.
+    checked: 2026-12-26
+
+cor:wot-sot-convex:
+  - decl: Convex.toPointwiseConvergenceCLM_mem_closure_image_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The closures of a convex set of operators in the two topologies have the
+      same elements, for operators into a normed space F; the statement allows a
+      locally convex space F.
+    checked: 2026-12-26
+
+prop:wot-bounded-nets:
+  - decl: ContinuousLinearMap.tendsto_apply_of_dense
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for a dense set X: a family of operators that is eventually
+      bounded in norm and converges at the points of X to an operator converges
+      to it at every point. For a set X with dense span one applies it to the
+      span. (1) and (3) are not stated.
+    checked: 2026-12-26
+
+prop:wot-bounded-sets:
+  - decl: [ContinuousLinearMap.exists_norm_le_of_tendsto_wot,
+      ContinuousLinearMap.exists_norm_le_of_forall_cauchySeq_dual_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (2): a sequence of operators on a Banach space that
+      converges in the weak operator topology is bounded in norm, and it
+      suffices that the sequences y(Aₙ x) are Cauchy sequences. (2) for
+      arbitrary sets and (1) are not stated.
+    checked: 2026-12-26
+
+thm:wot-ball-compact:
+  - decl: ContinuousLinearMapWOT.isCompact_image_ofCLM_closedBall
+    source: tauceti
+    match: partial
+    note: >-
+      For operators from a normed space to a Hilbert space: every closed ball is
+      compact in the weak operator topology. That reflexivity of F is sufficient
+      and necessary for a Banach space F is not stated.
+    checked: 2026-12-26
+
 prop:wot-hilbert:
   - decl: [ContinuousLinearMapWOT.ext_inner, ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto, ContinuousLinearMapWOT.continuous_iff, ContinuousLinearMapWOT.continuousAt_iff, ContinuousLinearMapWOT.star_apply]
     match: partial
@@ -1993,6 +3170,31 @@ prop:wot-hilbert:
       (2) Mathlib has the case H = K, an instance of ContinuousStar for F →WOT[𝕜]
       F, where the star of A is its adjoint (star_apply). Item (3) is not stated.
     checked: 2026-12-23
+
+ex:wot-shift:
+  - decl: [lp.rightShift, lp.leftShift, lp.adjoint_rightShift,
+      lp.leftShift_pow_mul_rightShift_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The operators S and S*, the equality of the left shift with the adjoint of
+      S, and (S*)ⁿ Sⁿ = I. The convergence of the powers to 0 in the weak
+      operator topology is not stated.
+    checked: 2026-12-26
+
+prop:wot-sot-isometries:
+  - decl: [TauCeti.StrongUnitary.isEmbedding_toWOT,
+      TauCeti.StrongUnitary.tendsto_iff_forall_inner_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1): StrongUnitary 𝕜 H is the unitary group of a Hilbert
+      space H with the strong operator topology, and its inclusion in the
+      bounded operators with the weak operator topology is a topological
+      embedding, so that the two topologies agree on it. The second declaration
+      is the same for the convergence along a filter. Isometries of H into
+      another space and (2) are not stated.
+    checked: 2026-12-26
 
 def:operator-topologies:
   - decl: [ContinuousLinearMapWOT, ContinuousLinearMapWOT.continuous_iff, ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto, PointwiseConvergenceCLM]
@@ -2463,11 +3665,14 @@ thm:algebra-spectral-mapping:
     checked: 2026-12-24
 
 cor:algebraic-spectrum:
-  - decl: [IsIdempotentElem.spectrum_subset, IsIdempotentElem.finite_spectrum]
+  - decl: [spectrum.subset_polynomial_aeval, IsIdempotentElem.spectrum_subset,
+      IsIdempotentElem.finite_spectrum]
     match: partial
     note: >-
-      The declarations are the case of the idempotent elements.
-    checked: 2026-12-24
+      The first declaration says that q(σ(a)) ⊆ σ(q(a)) for every polynomial q.
+      If q(a) = 0 and A is not zero, then σ(q(a)) = {0}, so the points of σ(a)
+      are zeros of q. The other two are the case of the idempotent elements.
+    checked: 2026-12-26
 
 thm:finite-dimensional-spectrum:
   - decl: spectrum.nonempty_of_isAlgClosed_of_finiteDimensional
@@ -2547,6 +3752,20 @@ def:normed-algebra:
       norm of the unit need not be 1.
     checked: 2026-12-24
 
+prop:unital-renorming:
+  - decl: [TauCeti.LeftRegularNorm, TauCeti.LeftRegularNorm.equiv,
+      TauCeti.LeftRegularNorm.norm_equiv, TauCeti.LeftRegularNorm.norm_equiv_le,
+      TauCeti.LeftRegularNorm.norm_le_norm_equiv_mul_norm_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The algebra with the new norm is the algebra of the operators L_a of left
+      multiplication with the operator norm, so it is a normed algebra, and the
+      last two declarations are the two inequalities. That the norm of the unit
+      is 1 is not stated; it is the norm of the identity operator
+      (ContinuousLinearMap.norm_id in Mathlib).
+    checked: 2026-12-26
+
 prop:l1-unitisation:
   - decl: [WithLp.unitization_norm_def, WithLp.instUnitizationNormedRing, WithLp.instUnitizationNormedAlgebra, WithLp.unitization_isometry_inr, WithLp.instCompleteSpace]
     match: general
@@ -2585,6 +3804,15 @@ prop:closed-maximal-ideals:
       ratio of norm less than 1 converge. The statements for right ideals follow with the opposite ring.
       Mathlib does not state them for two-sided ideals.
     checked: 2026-12-24
+  - decl: [Ideal.isTwoSided_closure,
+      TwoSidedIdeal.topologicalClosure_ne_top_of_isOpen_isUnit]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) for two-sided ideals, in a topological ring whose units form an open
+      set, as in a Banach algebra with a unit (Units.isOpen in Mathlib). (3) for
+      two-sided ideals is not stated.
+    checked: 2026-12-26
 
 prop:quotient-banach-algebra:
   - decl: [Ideal.Quotient.normedCommRing, Ideal.Quotient.normedAlgebra]
@@ -2593,6 +3821,17 @@ prop:quotient-banach-algebra:
       The declarations are the structure of a normed algebra on the quotient of a commutative normed
       algebra with a unit by a closed ideal.
     checked: 2026-12-24
+  - decl: [TwoSidedIdeal.Quotient.nonUnitalNormedRing,
+      TwoSidedIdeal.Quotient.completeSpace,
+      TwoSidedIdeal.Quotient.normedAlgebra, TwoSidedIdeal.Quotient.norm_mk_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The quotient of a normed ring, not necessarily commutative or with a unit,
+      by a closed two-sided ideal, its completeness, the structure of a normed
+      algebra on it if there is a unit, and the formula for the quotient norm.
+      That the unit of the quotient has norm 1 is not stated.
+    checked: 2026-12-26
 
 def:character-space:
   - decl: [WeakDual.characterSpace, WeakDual.CharacterSpace.instNonUnitalAlgHomClass, WeakDual.CharacterSpace.equivAlgHom]
@@ -2621,6 +3860,28 @@ thm:character-space-compact:
       the unit ball. The compactness in (3) is an instance without a name in the file that contains the
       last declaration. Mathlib does not state (2) for an algebra without a unit.
     checked: 2026-12-24
+  - decl: [WeakDual.CharacterSpace.isCompact_union_zero,
+      WeakDual.CharacterSpace.instLocallyCompactSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in (1) and the first claim of (2), for a Banach algebra
+      with or without unit. That the functions â vanish at infinity is not
+      stated.
+    checked: 2026-12-26
+
+prop:characters-unitisation:
+  - decl: [WeakDual.CharacterSpace.unitizationComplAugmentationHomeomorph,
+      WeakDual.CharacterSpace.onePointHomeomorphUnitization]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the homeomorphism of Φ_A onto the character space
+      of A⁺ without the character that is zero on A; it is φ ↦ φ⁺, and its
+      inverse is the restriction. The second one extends it to the one-point
+      compactification of Φ_A, where this page has the space Φ_A ∪ {0}, whose
+      topology comes from the dual space of A.
+    checked: 2026-12-26
 
 prop:character-kernels:
   - decl: [WeakDual.ker_isMaximal, WeakDual.CharacterSpace.ext_ker]
@@ -2631,6 +3892,21 @@ prop:character-kernels:
     checked: 2026-12-24
 
 # 93 The Gelfand radius
+
+thm:automatic-continuity-characters:
+  - decl: [NonUnitalAlgHom.continuous_of_nonUnitalJacobson_eq_bot,
+      TauCeti.mem_nonUnitalJacobson_iff_forall_nonUnitalAlgHom_apply_eq_zero,
+      RingNorm.exists_le_mul_and_le_mul_of_nonUnitalJacobson_eq_bot]
+    source: tauceti
+    match: partial
+    note: >-
+      For complex scalars. The first declaration is the theorem for a
+      commutative Banach algebra B whose Jacobson radical is zero, which by the
+      second one means that the characters separate the points of B; an algebra
+      whose points are separated by characters is commutative. The third one is
+      the last claim, for all complex algebras whose Jacobson radical is zero.
+      The case of real scalars is not stated.
+    checked: 2026-12-26
 
 def:gelfand-radius:
   - decl: [gelfandRadius, gelfandRadius_nonneg]
@@ -2682,6 +3958,15 @@ thm:spectral-radius-gelfand-radius:
       and the second declaration says that it is a maximum. The last declaration is the formula with the
       limit. The case without a unit is not stated.
     checked: 2026-12-24
+  - decl: TauCeti.spectralRadius_eq_gelfandRadius_toLp_inr
+    source: tauceti
+    match: partial
+    note: >-
+      The case without a unit: the spectral radius, which is the supremum of |λ|
+      for λ in the quasispectrum, is the Gelfand radius of a in the unitisation
+      with the ℓ¹-norm, in which the powers of a have the same norms as in A.
+      That the supremum is a maximum is not stated for this case.
+    checked: 2026-12-26
 
 prop:resolvent-derivative:
   - decl: [isOpen_resolventSet, spectrum.hasDerivAt_resolvent_const_left, resolvent_tendsto_cobounded]
@@ -2725,6 +4010,17 @@ cor:spectral-permanence-complement:
 
 # 95 The exponential function
 
+thm:spectrum-generated-subalgebra:
+  - decl: [Subalgebra.spectrum_eq_union_sUnion_connectedComponentIn,
+      Subalgebra.isBounded_connectedComponentIn_spectrum_compl]
+    match: partial
+    note: >-
+      For every closed subalgebra the spectrum in the subalgebra is the union of
+      the spectrum in A and of some bounded components of its complement. That
+      all bounded components occur for the subalgebra generated by one element
+      was not found.
+    checked: 2026-12-26
+
 def:banach-exponential:
   - decl: [NormedSpace.exp, NormedSpace.exp_eq_tsum]
     match: definition
@@ -2741,13 +4037,23 @@ prop:exponential-continuous:
       The declarations are the absolute convergence of the series, its sum, the value at 0, and the
       continuity. The two estimates are not stated.
     checked: 2026-12-24
+  - decl: TauCeti.norm_exp_sub_one_le
+    source: tauceti
+    match: partial
+    note: >-
+      The first estimate. The estimate for ‖exp(a) − exp(b)‖ was not found.
+    checked: 2026-12-26
 
 thm:exponential-sum:
-  - decl: [NormedSpace.exp_add_of_commute, NormedSpace.exp_sum_of_commute, NormedSpace.exp_nsmul, NormedSpace.isUnit_exp, NormedSpace.invOf_exp]
+  - decl: [NormedSpace.exp_add_of_commute, NormedSpace.exp_sum_of_commute,
+      NormedSpace.exp_nsmul, NormedSpace.isUnit_exp, NormedSpace.invOf_exp,
+      NormedSpace.exp_add, NormedSpace.exp_sum]
     match: same
     note: >-
-      The first declaration is (1), the next two are (2), and the last two are (3).
-    checked: 2026-12-24
+      The first declaration is (1), the next two are (2), and the fourth and the
+      fifth are (3). The last two are the versions of the first two for
+      commutative algebras.
+    checked: 2026-12-26
 
 prop:exponential-homomorphisms:
   - decl: [NormedSpace.map_exp, NormedSpace.exp_units_conj, NormedSpace.exp_mem, Commute.exp_right, Pi.coe_exp]
@@ -2770,6 +4076,13 @@ thm:exponential-spectrum:
     note: >-
       The declaration is the first statement. Mathlib does not state the equality for complex scalars.
     checked: 2026-12-24
+  - decl: spectrum.map_exp
+    source: tauceti
+    match: partial
+    note: >-
+      The equality for complex scalars. The link to Mathlib is the first claim,
+      so the two together give the theorem.
+    checked: 2026-12-26
 
 prop:exponential-involution:
   - decl: [NormedSpace.star_exp, IsSelfAdjoint.exp, NormedSpace.exp_mem_unitary_of_mem_skewAdjoint, IsSelfAdjoint.smul_mem_skewAdjoint, selfAdjoint.expUnitary]
@@ -2787,6 +4100,37 @@ thm:banach-logarithm:
       The declarations are the logarithm as the sum of the series. Mathlib does not state that the series
       converges or that the exponential of the logarithm is a.
     checked: 2026-12-24
+  - decl: [NormedSpace.hasSum_log_of_norm_sub_one_lt_one,
+      NormedSpace.one_le_logSeries_radius,
+      NormedSpace.exp_log_of_norm_sub_one_lt_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of the series to the logarithm for ‖a − 1‖ < 1, and
+      exp(log(a)) = a. The absolute convergence is not stated in this form; the
+      second declaration says that the radius of convergence of the series is at
+      least 1.
+    checked: 2026-12-26
+
+thm:unit-group-component:
+  - decl: [TauCeti.closure_range_expUnit_eq_connectedComponentOfOne,
+      TauCeti.mem_connectedComponentOfOne_iff_exists_prod_exp]
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim of (1), for real Banach algebras and so also for complex
+      ones: the connected component of the unit is the subgroup generated by the
+      exponentials, and its elements are the products of exponentials. That it
+      is open, (2), and (3) are not stated.
+    checked: 2026-12-26
+
+ex:exponentials:
+  - decl: [NormedSpace.exp_eq_one_add_of_sq_eq_zero, IsIdempotentElem.exp_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      (1) and (2). The matrices in (3) and (4) are not treated.
+    checked: 2026-12-26
 
 thm:quaternion-exponential:
   - decl: [Quaternion.exp_eq, Quaternion.norm_exp]
@@ -2813,6 +4157,13 @@ thm:multiplicative-norms:
       sentence of (2), for a commutative field with a multiplicative norm. The case of the quaternions is
       not in Mathlib.
     checked: 2026-12-24
+  - decl: [AlgEquiv.abs_apply_of_real, AlgEquiv.norm_apply_of_complex]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim in (2) that every isomorphism φ onto ℝ or ℂ satisfies |φ(a)| =
+      ‖a‖. The case of the quaternions was not found.
+    checked: 2026-12-26
 
 # 97 Sobolev spaces
 
@@ -4242,6 +5593,19 @@ prop:fourier-multipliers:
       that it assumes.
     checked: 2026-12-25
 
+def:gateaux-derivative:
+  - decl: [HasLineDerivAt, LineDifferentiableAt, lineDeriv, ContDiffOn,
+      HasFDerivAt.hasLineDerivAt]
+    match: partial
+    note: >-
+      The first three declarations are the directional derivative, for a map
+      between a vector space and a normed space over any nontrivially normed
+      field. A map of class C¹ on an open set is one with ContDiffOn ℝ 1, and by
+      the last declaration the value of its derivative at u is the directional
+      derivative. The one-sided directional derivative and Gâteaux
+      differentiable maps have no name in Mathlib.
+    checked: 2026-12-26
+
 def:bessel-potential-space:
   - decl: [TemperedDistribution.besselPotential, TemperedDistribution.MemSobolev, BesselPotentialSpace]
     match: definition
@@ -4578,12 +5942,16 @@ thm:bochner-lp:
       for a general set 𝒟 is not there. The seventh and the eighth one are
       item (3), for any continuous bilinear map. The last one is item (4).
     checked: 2026-12-25
-  - decl: [MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
+  - decl: [MeasureTheory.Lp.topologicalClosure_span_compLp_toSpanSingleton_eq_top,
+      MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
     source: tauceti
     match: partial
     note: >-
-      Item (5), for functions with values in a Banach space.
-    checked: 2026-12-25
+      The first one is the density in item (2) for 𝒟 = Lᵖ(μ): the functions
+      φ(s)x with φ in Lᵖ(μ) and x in X span a dense subspace. The claim for a
+      set 𝒟 with dense span is not stated. The other two are item (5), for
+      functions with values in a Banach space.
+    checked: 2026-12-26
 
 prop:bochner-mollification:
   - decl: [HasCompactSupport.contDiff_convolution_left, HasCompactSupport.hasFDerivAt_convolution_left, MeasureTheory.Lp.compMeasurePreserving_continuous, IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero]
@@ -4614,6 +5982,16 @@ thm:bochner-lebesgue-points:
       whole space. For an open set Ω one can apply them to the functions that
       are f on a compact subset of Ω and 0 outside.
     checked: 2026-12-25
+  - decl: [IsUnifLocDoublingMeasure.ae_tendsto_average_ball_norm_sub,
+      MeasureTheory.Measure.ae_tendsto_average_ball]
+    source: tauceti
+    match: partial
+    note: >-
+      The two limits with open balls, as on this page: the first one for balls
+      about the point x and a doubling measure, the second one for the averages
+      over balls that may also move, for a Haar measure on a space of finite
+      dimension. Here too f is locally integrable on the whole space.
+    checked: 2026-12-26
 
 def:weak-time-derivative:
   - decl: [TauCeti.HasWeakLineDerivOn, TauCeti.WeakDerivStep]
@@ -5223,12 +6601,96 @@ ex:sequence-spaces:
   - decl: [lp, lp.instNormedSpace, lp.completeSpace, lp.monotone]
     match: partial
     note: >-
-      For a constant family of copies of 𝕜, lp is the space ℓ^p(Γ) for an arbitrary index set. The last
-      declaration is the inclusion of ℓ^p in ℓ^q for p ≤ q. The spaces c and c_0 and the inequality of the
-      norms are not treated there.
-    checked: 2026-12-25
+      For a constant family of copies of 𝕜, lp is the space ℓ^p(Γ) for an
+      arbitrary index set. The last declaration is the inclusion of ℓ^p in ℓ^q
+      for p ≤ q. The spaces c and c₀ and the inequality of the norms are not
+      treated there; for c₀ and the inequality see the link to Tau Ceti.
+    checked: 2026-12-26
+  - decl: [lp.norm_le_norm_of_exponent_le, lp.mem_c0Ideal, lp.isClosed_c0Ideal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the inequality of the norms for 0 < p ≤ q ≤ ∞, for families
+      in normed groups. The other two describe c₀(Γ) as the closed set of the
+      bounded families whose norms tend to 0 along the cofinite filter, for
+      families in normed rings, such as the scalars. The space c of convergent
+      sequences was not found in either library.
+    checked: 2026-12-26
 
 # 125 Sums of families of normed spaces
+
+thm:lp-spaces:
+  - decl: [MeasureTheory.Lp, MeasureTheory.eLpNorm,
+      MeasureTheory.eLpNorm_smul_le_mul_eLpNorm, MeasureTheory.eLpNorm_add_le,
+      MeasureTheory.Lp.instCompleteSpace]
+    match: same
+    note: >-
+      Lp E p μ is the space of the classes, for functions with values in a
+      normed group E, and its norm is eLpNorm. The third declaration, with
+      exponents p, p′ and r = 1, is (1), the fourth, for 1 ≤ p, is (2), and the
+      last is (3), for complete E. The space ℓ^p is a type of its own in
+      Mathlib, lp (Example~\ref{ex:sequence-spaces}).
+    checked: 2026-12-26
+
+ex:continuous-function-spaces:
+  - decl: [ContinuousMap.normedSpace,
+      ContinuousMap.instCompleteSpaceOfCompactlyCoherentSpace,
+      ZeroAtInftyContinuousMap, ZeroAtInftyContinuousMap.instCompleteSpace]
+    match: partial
+    note: >-
+      The first two make C(K, E) a Banach space for a compact space K and a
+      Banach space E; the completeness is stated for the uniform structure of
+      compact convergence, which for compact K is that of the supremum norm. The
+      others define C₀(X, E) for any topological space X, and say that it is
+      complete. For the density of C_c(X) see the link to Tau Ceti. That C_c(X)
+      need not be complete was not found.
+    checked: 2026-12-26
+  - decl: [ZeroAtInftyContinuousMap.exists_compactlySupported_norm_sub_le,
+      ZeroAtInftyContinuousMap.dense_setOf_finite_support,
+      ZeroAtInftyContinuousMap.mkOfDiscrete]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the density of C_c(X) in C₀(X), for a locally compact regular
+      space X and values in a real normed space. The other two are the case of a
+      discrete space, such as ℕ, where C₀ consists of the families that tend to
+      0 along the cofinite filter, and the finitely supported ones are dense.
+    checked: 2026-12-26
+
+ex:quotient-continuous-functions:
+  - decl: [ContinuousMap.idealOfSet_closed, ContinuousMap.exists_restrict_eq]
+    match: partial
+    note: >-
+      idealOfSet, for the complement of E, is the ideal I(E), and the first
+      declaration says that it is closed. The second is Tietze's extension
+      theorem, for a closed subset of a normal space and values in any space
+      with the extension property, such as ℝ and ℂ, so the restriction is onto.
+      The isometry of the quotient with C(E) was not found.
+    checked: 2026-12-26
+
+prop:separability-classical:
+  - decl: [MeasureTheory.Lp.SecondCountableTopology,
+      ContinuousMap.instSeparableSpace]
+    match: partial
+    note: >-
+      The first is the separability of L^p in (2), for 1 ≤ p < ∞, a separable
+      measure, such as a σ-finite measure on a countably generated σ-algebra,
+      and values in a separable normed group. The second gives one direction of
+      (3): a compact metrizable space is second countable, and then C(K) is
+      separable. The other direction was not found, nor was the assertion on
+      L^∞.
+    checked: 2026-12-26
+  - decl: [lp.separableSpace_iff_countable, lp.not_separableSpace_Icc,
+      BoundedContinuousFunction.not_separableSpace_of_infinite]
+    source: tauceti
+    match: partial
+    note: >-
+      For 1 ≤ p < ∞, ℓ^p of an index set is separable if and only if the index
+      set is countable, which is part of (1), and ℓ^p of a real interval is not
+      separable, for 1 ≤ p ≤ ∞, the example in (2). By the last declaration the
+      bounded functions on an infinite discrete space are not separable, which
+      for ℕ is the claim on ℓ^∞. The spaces c₀ and c are not treated.
+    checked: 2026-12-26
 
 def:lp-sum:
   - decl: [lp, Memℓp, memℓp_gen_iff, memℓp_infty_iff, memℓp_zero_iff]
@@ -5261,6 +6723,13 @@ prop:lp-sum-inclusions:
       The declarations are the inclusion of the ℓ^p-sum in the ℓ^q-sum, also as a linear map. The inequality
       of the norms and the claim on the c_0-sum are not stated.
     checked: 2026-12-25
+  - decl: lp.norm_le_norm_of_exponent_le
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality ‖x‖_q ≤ ‖x‖_p for 0 < p ≤ q ≤ ∞ and x in the ℓ^p-sum. That
+      the ℓ^p-sum with p < ∞ is contained in the c₀-sum was not found.
+    checked: 2026-12-26
 
 prop:lp-sum-pointwise-limits:
   - decl: [lp.norm_le_of_tendsto, lp.memℓp_of_tendsto, lp.tendsto_lp_of_tendsto_pi]
@@ -5277,6 +6746,13 @@ thm:lp-sum-complete:
       The declaration says that the ℓ^p-sum of complete spaces is complete. The converse and the claims on the
       c_0-sum are not stated.
     checked: 2026-12-25
+  - decl: lp.isClosed_setOf_tendsto_norm
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim of (2), for the cofinite filter: the c₀-sum is closed in
+      the ℓ^∞-sum. The converse implications on completeness were not found.
+    checked: 2026-12-26
 
 prop:lp-sum-finite-support:
   - decl: [lp.norm_sum_single, lp.norm_compl_sum_single, lp.hasSum_single, lp.ext_continuousLinearMap]
@@ -5285,6 +6761,15 @@ prop:lp-sum-finite-support:
       The first two declarations are (1), and the others are (2) and (4) for the ℓ^p-sums with p < ∞. The
       c_0-sum is not treated.
     checked: 2026-12-25
+  - decl: [lp.hasSum_single_of_tendsto_cofinite, lp.dense_setOf_finite_support,
+      TauCeti.closure_finite_support_eq_tendsto_cofinite]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (2) for the c₀-sum, and the other two are (3).
+      With the link to Mathlib this gives (1), (2), and (3); of (4) the claim on
+      the c₀-sum is not stated.
+    checked: 2026-12-26
 
 prop:lp-sum-rearrangement:
   - decl: [LinearIsometryEquiv.piLpCongrLeft, LinearIsometryEquiv.piLpCurry, PiLp.sumPiLpEquivProdLpPiLp, LinearIsometryEquiv.withLpProdAssoc, LinearIsometry.piLpExtendByZero]
@@ -5294,6 +6779,25 @@ prop:lp-sum-rearrangement:
       are (2) for a sum of sums, for a union of two sets, and for three spaces. The last one is the isometry
       in (3) from the sum over J into the sum over I, for copies of one space.
     checked: 2026-12-25
+  - decl: LinearIsometryEquiv.lpCongrLeft
+    source: tauceti
+    match: partial
+    note: >-
+      The isometry in (1) for an arbitrary index set and copies of one space,
+      for 1 ≤ p ≤ ∞.
+    checked: 2026-12-26
+
+prop:lp-sum-separable:
+  - decl: [lp.separableSpace_iff, lp.separableSpace_iff_countable,
+      lp.not_separableSpace_of_not_countable]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim of (1) on the ℓ^p-sums with p < ∞; the first declaration allows
+      spaces E_i = 0. By the last one the ℓ^∞-sum of non-zero spaces over an
+      uncountable set is not separable. The claim on the c₀-sum and (2) for
+      countable infinite sets are not stated.
+    checked: 2026-12-26
 
 thm:lp-sum-dual:
   - decl: [lp.dualPairing, lp.norm_dualPairing]
@@ -5302,6 +6806,14 @@ thm:lp-sum-dual:
       For the evaluations of functionals the first declaration is the map Φ, for all conjugate exponents, and
       the second one says that its norm is at most 1. That Φ is isometric and surjective is not stated.
     checked: 2026-12-25
+  - decl: [lp.dualEquiv, lp.dualEquiv_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The isometric isomorphism Φ for copies of the field of scalars ℝ or ℂ,
+      that is, for the spaces ℓ^p(I) with p < ∞. The case of a family of spaces
+      and the dual of the c₀-sum are not stated.
+    checked: 2026-12-26
 
 # 128 Operators on sums of normed spaces
 
@@ -5330,6 +6842,14 @@ prop:diagonal-operators-sums:
       norm is at most the bound of the family. The last one is the second claim of (3) for finite index sets.
       The equality in (1), the statement (2), and the c_0-sums are not treated.
     checked: 2026-12-25
+  - decl: [lp.norm_mapCLM, lp.evalCLM_comp_mapCLM, lp.mapCLM_single]
+    source: tauceti
+    match: partial
+    note: >-
+      The equality ‖T‖ = sup ‖T_i‖ and the relations with the projections and
+      the embeddings in (1), for the ℓ^p-sums. The statement (2), the statement
+      (3) on isometries, and the c₀-sums were not found.
+    checked: 2026-12-26
 
 thm:universal-property-sums:
   - decl: [lp.mapCLM, lp.tsumCLM, lp.ext_continuousLinearMap]
@@ -5338,6 +6858,28 @@ thm:universal-property-sums:
       The composite of the first two maps is the operator T in (1), and the last declaration is its
       uniqueness. The isometric isomorphisms and (2) are not stated.
     checked: 2026-12-25
+  - decl: [ContinuousLinearMap.piLpInfty, ContinuousLinearMap.piLpInfty_apply,
+      ContinuousLinearMap.nnnorm_piLpInfty_le, lp.bcfCLMEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are the operator S in (2) with ‖S‖ ≤ C when
+      ‖S_i‖ ≤ C for all i. The last one is the isometric isomorphism in (1) for
+      copies of the field of scalars, with the bounded functions on I with
+      values in F in place of the ℓ^∞-sum. The isometric isomorphism in (2) is
+      not stated.
+    checked: 2026-12-26
+
+cor:quotients-ell1-sums:
+  - decl: [TauCeti.unitBallSummation, TauCeti.surjective_unitBallSummation,
+      TauCeti.isQuotient_toNormedAddGroupHom_unitBallSummation]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator Q in (1) for the whole closed unit ball D of X; it is
+      surjective, and the norm of X is the quotient norm. Smaller dense sets D
+      and (2) are not treated.
+    checked: 2026-12-26
 
 prop:lipschitz-into-sums:
   - decl: [LipschitzWith.uniformly_bounded, LipschitzWith.coordinate, LipschitzOnWith.coordinate]
@@ -5356,6 +6898,18 @@ prop:finite-lp-comparison:
       = ∞. The next two are the norms in (1) and (2), for a family with one non-zero coordinate and for a
       constant family. The last one is the claim on completeness in one direction.
     checked: 2026-12-25
+  - decl: [PiLp.norm_toLp_ofLp_le_card_rpow_mul_norm,
+      ContinuousLinearMap.norm_id_piLp, lp.norm_le_norm_of_exponent_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the inequality of the norms of x in ℓ^p and ℓ^q
+      with the constant n^(1/p − 1/q) for 0 < p ≤ q ≤ ∞, and the second says
+      that the constant is the norm of the identity map for copies of the field
+      of scalars. The last one is ‖x‖_q ≤ ‖x‖_p, stated for the ℓ^p-sums of
+      families over an arbitrary index set. With the link to Mathlib, only the
+      converse of the claim on completeness is not stated.
+    checked: 2026-12-26
 
 def:lp-product-metric:
   - decl: [PiLp, PiLp.dist_eq_sum, PiLp.dist_eq_iSup]
@@ -5487,6 +7041,16 @@ prop:bounded-multilinear-maps:
       separately.
     checked: 2026-12-25
 
+thm:separately-continuous-multilinear:
+  - decl: LinearMap.continuous_uncurry_of_barrelledSpace
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 2, for a separately continuous bilinear map on E × F with E
+      barrelled, for instance a Banach space, and both spaces first countable.
+      The statement for n > 2 variables was not found.
+    checked: 2026-12-26
+
 prop:multilinear-map-space:
   - decl: [ContinuousMultilinearMap.normedAddCommGroup, ContinuousMultilinearMap.normedSpace, ContinuousMultilinearMap.instCompleteSpace]
     match: partial
@@ -5519,6 +7083,14 @@ prop:multilinear-examples:
       algebras with a unit of norm 1. The products of functionals and spaces of finite dimension are not
       treated there.
     checked: 2026-12-25
+  - decl: MultilinearMap.continuous_of_finiteDimensional
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4), for finitely many Hausdorff topological vector spaces of finite
+      dimension over a complete field, and values in any topological vector
+      space.
+    checked: 2026-12-26
 
 prop:multilinear-bounded-sets:
   - decl: [Bornology.IsVonNBounded.image_multilinear', Bornology.IsVonNBounded.image_multilinear]
@@ -5618,6 +7190,13 @@ cor:derivatives-homogeneous-polynomial:
     note: >-
       The declaration is the formula for the derivative of order n.
     checked: 2026-12-25
+  - decl: ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      The derivatives of order greater than n are zero. The formula for the
+      derivatives of order k ≤ n for a symmetric map was not found.
+    checked: 2026-12-26
 
 # 134 Bounded alternating maps
 
@@ -5635,6 +7214,16 @@ prop:alternating-characterisations:
       The declarations say that alternating maps satisfy (3) and (4). The converse implications are not stated
       in this form.
     checked: 2026-12-25
+  - decl: TauCeti.apply_eq_zero_of_comp_swap_castSucc_succ_eq_neg
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (3) to (1), under a weaker condition: a function of
+      the arguments, multilinear or not, that changes its sign when two
+      neighbouring arguments are exchanged is 0 if two of its arguments are
+      equal, provided that 2 is invertible. The implications from (2) and from
+      (4) to (1) are not stated.
+    checked: 2026-12-26
 
 prop:alternating-map-space:
   - decl: [ContinuousAlternatingMap.isClosed_range_toContinuousMultilinearMap, ContinuousAlternatingMap.toContinuousMultilinearMapLI, ContinuousAlternatingMap.instCompleteSpace, ContinuousAlternatingMap.norm_compContinuousLinearMap_le, ContinuousLinearMap.norm_compContinuousAlternatingMap_le]
@@ -5643,6 +7232,12 @@ prop:alternating-map-space:
       The first three declarations are (1), and the last two are (2). Items (3) and (4) are not treated in
       these files.
     checked: 2026-12-25
+  - decl: ContinuousAlternatingMap.eq_zero_of_finrank_lt
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3). The bijection of (4) is not stated in this form.
+    checked: 2026-12-26
 
 thm:alternatization:
   - decl: [ContinuousMultilinearMap.alternatization, ContinuousMultilinearMap.alternatization_apply_apply, ContinuousMultilinearMap.alternatizationL, ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap]
@@ -5651,6 +7246,16 @@ thm:alternatization:
       The first three declarations define the alternatization as an operator, and the last one is (2). The
       norm is not computed.
     checked: 2026-12-25
+  - decl: [ContinuousMultilinearMap.norm_alternatization_le,
+      ContinuousMultilinearMap.alternatizationCLM,
+      ContinuousAlternatingMap.inv_factorial_smul_alternatizationCLM]
+    source: tauceti
+    match: partial
+    note: >-
+      The bound ‖A f‖ ≤ n! ‖f‖ of (1), the bounded operator A, and the first
+      claim of (3): the operator A/n! is the identity on alternating maps, so it
+      is a projection. The equality ‖A‖ = n! of (3) is not stated.
+    checked: 2026-12-26
 
 prop:alternating-currying:
   - decl: [ContinuousAlternatingMap.curryLeft, ContinuousAlternatingMap.norm_curryLeft, ContinuousAlternatingMap.curryLeftLI, ContinuousAlternatingMap.curryLeft_same]
@@ -5688,6 +7293,18 @@ thm:projective-norm:
       The first declaration is one inequality in (2). The other two are the inequality of |f(u)| and ‖f‖ π(u)
       in (3) and in the proof. That π is a norm, the equalities in (2) and (3), and (4) are not stated.
     checked: 2026-12-25
+  - decl: [PiTensorProduct.norm_tprod,
+      PiTensorProduct.projectiveSeminormOf_normSeminorm,
+      PiTensorProduct.le_projectiveSeminormOf_iff,
+      TensorProduct.projectiveSeminorm_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (2), over ℝ or ℂ. The second and the third
+      together are (4), for finite families of seminormed spaces. The last one
+      is (1) for two factors: the projective seminorm vanishes only at 0. The
+      equality in (3) and (1) for more than two factors are not stated.
+    checked: 2026-12-26
 
 thm:projective-universal-property:
   - decl: [PiTensorProduct.liftEquiv, PiTensorProduct.liftIsometry, PiTensorProduct.tprodL]
@@ -5704,6 +7321,16 @@ cor:projective-tensor-dual:
       The first claim is the case in which the space of values is the field of scalars. The isomorphisms with
       spaces of operators are not stated for the tensor product.
     checked: 2026-12-25
+  - decl: [TauCeti.ProjectiveTensor.liftIsometry, TauCeti.ProjectiveTensor.comm]
+    source: tauceti
+    match: partial
+    note: >-
+      For two factors: the first declaration, with values in the field of
+      scalars, is the isometric isomorphism of B(E, G*) onto the dual of E ⊗_π
+      G; together with the second, the symmetry of the tensor product, it gives
+      that of B(G, E*). With the link to Mathlib this is the corollary, where
+      L(E, G; 𝔽) is the case of two factors of the first claim.
+    checked: 2026-12-26
 
 prop:projective-tensor-operators:
   - decl: [PiTensorProduct.mapL, PiTensorProduct.opNorm_mapL, PiTensorProduct.mapL_comp, PiTensorProduct.mapL_id, PiTensorProduct.mapLMultilinear, PiTensorProduct.opNorm_mapLMultilinear_le]
@@ -5712,6 +7339,47 @@ prop:projective-tensor-operators:
       The first two declarations are (1) with an inequality for the norm. The next two are (2), and the last
       two are (3). Item (4) is not stated.
     checked: 2026-12-25
+  - decl: TauCeti.ProjectiveTensor.image_mapL_ball
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for two factors. The equality for the norm in (1) is not stated.
+    checked: 2026-12-26
+
+def:projective-tensor-product:
+  - decl: [TauCeti.CompletedProjectiveTensor,
+      TauCeti.CompletedProjectiveTensorProduct,
+      TauCeti.CompletedProjectiveTensorProduct.normEquiv]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is the completion of E ⊗_π F for two spaces. The second is
+      defined for finite families of locally convex spaces, and by the third it
+      is, for normed spaces, linearly homeomorphic to the completion of the
+      tensor product with the projective norm.
+    checked: 2026-12-26
+
+cor:projective-tensor-product-universal:
+  - decl: [TauCeti.CompletedProjectiveTensor.liftIsometry,
+      TauCeti.CompletedProjectiveTensor.mapL,
+      TauCeti.CompletedProjectiveTensor.norm_mapL_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For two factors. The first declaration is (1), and (2) is the case of
+      values in the field of scalars; bilinear maps are operators from E into
+      B(F, G) there. The other two are (3) with the inequality ‖u₁ ⊗ u₂‖ ≤ ‖u₁‖
+      ‖u₂‖.
+    checked: 2026-12-26
+
+thm:projective-tensor-series:
+  - decl: [TauCeti.CompletedProjectiveTensor.exists_hasSum_tmul_of_norm_lt,
+      TauCeti.CompletedProjectiveTensor.norm_lt_iff_exists_hasSum_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for two factors.
+    checked: 2026-12-26
 
 def:holder-space:
   - decl: [TauCeti.CkHolderSpaceOn, TauCeti.CkHolderSpaceOn.norm_eq]
