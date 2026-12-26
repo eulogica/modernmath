@@ -614,6 +614,110 @@
    "start": 531,
    "kind": "theorem"
   },
+  "CFC.continuousOn_rpow_prod": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog",
+   "line": 107,
+   "end": 117,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "CFC.log_mul_of_commute": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog",
+   "line": 86,
+   "end": 94,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "CFC.rpow_eq_exp_smul_log": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog",
+   "line": 63,
+   "end": 75,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "CStarMatrix.gram": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Gram.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Gram",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
+  },
+  "CStarMatrix.gram_nonneg": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Gram.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Gram",
+   "line": 79,
+   "end": 82,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "CStarMatrix.nonneg_iff_forall_sum_nonneg": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Matrix/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Matrix.Order",
+   "line": 135,
+   "end": 169,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "CStarMatrix.norm_le_iff_forall_sum_norm_sq_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Matrix/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Matrix.Order",
+   "line": 360,
+   "end": 375,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "CStarMatrix.norm_le_sum_norm_entry": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Matrix/EntryNorm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Matrix.EntryNorm",
+   "line": 30,
+   "end": 41,
+   "start": 27,
+   "kind": "theorem"
+  },
+  "CStarMatrix.norm_ofMatrix_diagonal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 683,
+   "end": 706,
+   "start": 681,
+   "kind": "theorem"
+  },
+  "CStarModule.IsFull": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Full.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Full",
+   "line": 198,
+   "end": 200,
+   "start": 194,
+   "kind": "def"
+  },
+  "CStarModule.isFull_mulOpposite_iff_dense": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Full.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Full",
+   "line": 353,
+   "end": 357,
+   "start": 351,
+   "kind": "theorem"
+  },
+  "CStarModule.norm_smul_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Basic",
+   "line": 321,
+   "end": 322,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "CStarModule.tendsto_op_smul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Basic",
+   "line": 411,
+   "end": 415,
+   "start": 408,
+   "kind": "theorem"
+  },
   "Cardinal.PartitionRel": {
    "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
    "module": "TauCeti.SetTheory.Cardinal.Partition.Basic",
@@ -894,6 +998,62 @@
    "start": 595,
    "kind": "theorem"
   },
+  "CompletelyPositiveMap.comp": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
+   "line": 165,
+   "end": 167,
+   "start": 164,
+   "kind": "def"
+  },
+  "CompletelyPositiveMap.norm_stinespringOp_sq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Basic",
+   "line": 487,
+   "end": 500,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "CompletelyPositiveMap.norm_stinespringOp_sq_eq_norm_map_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Basic",
+   "line": 613,
+   "end": 614,
+   "start": 613,
+   "kind": "theorem"
+  },
+  "CompletelyPositiveMap.star_map_mul_map_le_of_opNorm_le_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Basic",
+   "line": 541,
+   "end": 544,
+   "start": 539,
+   "kind": "theorem"
+  },
+  "CompletelyPositiveMap.stinespring": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Basic",
+   "line": 623,
+   "end": 631,
+   "start": 620,
+   "kind": "theorem"
+  },
+  "CompletelyPositiveMap.stinespringEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Uniqueness.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Uniqueness",
+   "line": 133,
+   "end": 137,
+   "start": 131,
+   "kind": "def"
+  },
+  "CompletelyPositiveMap.stinespring_nonUnital": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Stinespring/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Stinespring.Basic",
+   "line": 547,
+   "end": 555,
+   "start": 546,
+   "kind": "theorem"
+  },
   "Complex.fderiv_conj_apply": {
    "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
    "module": "TauCeti.Analysis.Complex.RealDeriv",
@@ -1086,6 +1246,14 @@
    "start": 68,
    "kind": "instance"
   },
+  "Continuous.exists_star_mul_self_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Perturbation",
+   "line": 231,
+   "end": 238,
+   "start": 228,
+   "kind": "theorem"
+  },
   "ContinuousAlternatingMap.eq_zero_of_finrank_lt": {
    "file": "TauCeti/Topology/Algebra/Module/Alternating/TopDegree.lean",
    "module": "TauCeti.Topology.Algebra.Module.Alternating.TopDegree",
@@ -1142,6 +1310,62 @@
    "start": 159,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.adjoint_polarFactor_comp_polarFactor": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 148,
+   "end": 151,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.borelCalculus": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 116,
+   "end": 117,
+   "start": 114,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.borelCalculus_congr_ae": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 230,
+   "end": 234,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.borelCalculus_ofContinuousMap": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 138,
+   "end": 140,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.borelCalculus_spectrumId": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 160,
+   "end": 162,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.conjAdjoint": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
+   "line": 299,
+   "end": 308,
+   "start": 297,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.continuous_borelCalculus": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 127,
+   "end": 128,
+   "start": 124,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.continuous_quadraticEnergy": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1158,12 +1382,36 @@
    "start": 407,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.enorm_eq_iSup_trace_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Norming.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming",
+   "line": 88,
+   "end": 121,
+   "start": 86,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.enorm_le_liminf_enorm_of_tendsto": {
    "file": "TauCeti/Analysis/LocallyConvex/StrongOperatorTopology/Basic.lean",
    "module": "TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic",
    "line": 104,
    "end": 120,
    "start": 102,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.eq_polarFactor": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 194,
+   "end": 196,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.eq_spectralPVM_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 266,
+   "end": 270,
+   "start": 263,
    "kind": "theorem"
   },
   "ContinuousLinearMap.existsUnique_isMinOn_quadraticEnergy_of_isClosed_convex": {
@@ -1180,6 +1428,14 @@
    "line": 983,
    "end": 998,
    "start": 980,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.exists_four_positiveContinuousLinearMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/PositiveLinearFunctional/Decomposition.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Decomposition",
+   "line": 229,
+   "end": 248,
+   "start": 225,
    "kind": "theorem"
   },
   "ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le": {
@@ -1220,6 +1476,22 @@
    "line": 147,
    "end": 159,
    "start": 145,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.exp_apply_mul_of_derivation": {
+   "file": "TauCeti/Analysis/Normed/Algebra/Derivation/Exponential.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.Derivation.Exponential",
+   "line": 108,
+   "end": 110,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.forall_commute_borelCalculus_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 253,
+   "end": 256,
+   "start": 251,
    "kind": "theorem"
   },
   "ContinuousLinearMap.gelfandDual": {
@@ -1270,6 +1542,30 @@
    "start": 895,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.hilbertSchmidtEnergy_indep": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 236,
+   "end": 243,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hilbertSchmidtNorm": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 316,
+   "end": 317,
+   "start": 312,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.hilbertSchmidtNorm_adjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 544,
+   "end": 549,
+   "start": 542,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.hochschildBimoduleCohomology": {
    "file": "TauCeti/Analysis/Normed/Algebra/HochschildCohomology/Complex.lean",
    "module": "TauCeti.Analysis.Normed.Algebra.HochschildCohomology.Complex",
@@ -1318,6 +1614,14 @@
    "start": 243,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isLUB_of_tendsto_pointwise": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Positive/Monotone.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Positive.Monotone",
+   "line": 53,
+   "end": 63,
+   "start": 51,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1332,6 +1636,22 @@
    "line": 580,
    "end": 589,
    "start": 578,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isPartialIsometry_polarFactor": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 143,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isSelfAdjoint_borelCalculus_ofRealFunction": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 372,
+   "end": 376,
+   "start": 371,
    "kind": "theorem"
   },
   "ContinuousLinearMap.ker_eq_orthogonalBilin_range_precomp": {
@@ -1382,6 +1702,14 @@
    "start": 72,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.modulus": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Modulus.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Modulus",
+   "line": 93,
+   "end": 94,
+   "start": 87,
+   "kind": "def"
+  },
   "ContinuousLinearMap.mul_norm_sub_sq_le_quadraticEnergy_sub_of_isLocalMinOn_convex": {
    "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
    "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
@@ -1422,6 +1750,14 @@
    "start": 624,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.norm_le_hilbertSchmidtNorm": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic",
+   "line": 465,
+   "end": 469,
+   "start": 463,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.norm_rTensorCompletion_apply_of_adjoint_comp_self": {
    "file": "TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion",
@@ -1438,6 +1774,14 @@
    "start": 655,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.nuclearENorm_eq_iSup_trace_comp": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/Schatten/Norming.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming",
+   "line": 178,
+   "end": 191,
+   "start": 175,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.piLpInfty": {
    "file": "TauCeti/Analysis/Normed/Lp/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Lp.Basic",
@@ -1452,6 +1796,30 @@
    "line": 136,
    "end": 137,
    "start": 134,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.polarFactor": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 82,
+   "end": 83,
+   "start": 79,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.polarFactor_comp_adjoint_polarFactor": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 160,
+   "end": 162,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.polarFactor_comp_modulus": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Polar/Bounded.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Polar.Bounded",
+   "line": 99,
+   "end": 100,
+   "start": 97,
    "kind": "theorem"
   },
   "ContinuousLinearMap.precompLinearIsometry": {
@@ -1510,6 +1878,14 @@
    "start": 70,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.spectralPVM": {
+   "file": "TauCeti/Analysis/InnerProductSpace/BorelCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic",
+   "line": 111,
+   "end": 112,
+   "start": 109,
+   "kind": "def"
+  },
   "ContinuousLinearMap.surjective_iff_of_forall_norm_le_lineMap": {
    "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
    "module": "TauCeti.Analysis.Normed.Operator.MethodOfContinuity",
@@ -1550,6 +1926,14 @@
    "start": 686,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.tendsto_toPointwiseConvergenceCLM_ciSup": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Positive/Monotone.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Positive.Monotone",
+   "line": 181,
+   "end": 193,
+   "start": 179,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.topologicalClosure_range_eq_orthogonalBilin_ker_precomp": {
    "file": "TauCeti/Analysis/Normed/Module/Dual/Adjoint.lean",
    "module": "TauCeti.Analysis.Normed.Module.Dual.Adjoint",
@@ -1557,6 +1941,14 @@
    "end": 121,
    "start": 108,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.trace": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Trace.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace",
+   "line": 164,
+   "end": 167,
+   "start": 160,
+   "kind": "def"
   },
   "ContinuousLinearMapWOT.continuous_ofPointwiseConvergenceCLM": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean",
@@ -2566,6 +2958,30 @@
    "start": 89,
    "kind": "theorem"
   },
+  "DoubleCentralizer.congr": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Basic",
+   "line": 210,
+   "end": 219,
+   "start": 208,
+   "kind": "def"
+  },
+  "DoubleCentralizer.conjStarAlgAut": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Basic",
+   "line": 318,
+   "end": 327,
+   "start": 315,
+   "kind": "def"
+  },
+  "DoubleCentralizer.eq_congr_of_apply_coe": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Basic",
+   "line": 262,
+   "end": 276,
+   "start": 261,
+   "kind": "theorem"
+  },
   "Equiv.Perm.center_eq_bot": {
    "file": "TauCeti/GroupTheory/Perm/Centralizer/Basic.lean",
    "module": "TauCeti.GroupTheory.Perm.Centralizer.Basic",
@@ -3078,6 +3494,22 @@
    "start": 219,
    "kind": "theorem"
   },
+  "Ideal.IsPrimitive": {
+   "file": "TauCeti/RingTheory/Ideal/Primitive.lean",
+   "module": "TauCeti.RingTheory.Ideal.Primitive",
+   "line": 42,
+   "end": 43,
+   "start": 39,
+   "kind": "def"
+  },
+  "Ideal.IsPrimitive.mem_or_mem_of_forall_mul_mul_mem": {
+   "file": "TauCeti/RingTheory/Ideal/Primitive.lean",
+   "module": "TauCeti.RingTheory.Ideal.Primitive",
+   "line": 89,
+   "end": 99,
+   "start": 87,
+   "kind": "theorem"
+  },
   "Ideal.bourneRingCon": {
    "file": "TauCeti/RingTheory/Congruence/Ideal.lean",
    "module": "TauCeti.RingTheory.Congruence.Ideal",
@@ -3191,6 +3623,14 @@
    "line": 74,
    "end": 89,
    "start": 67,
+   "kind": "theorem"
+  },
+  "Ideal.star_mem_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Ideal",
+   "line": 355,
+   "end": 358,
+   "start": 354,
    "kind": "theorem"
   },
   "Ideal.toRingCon_subtractiveClosure": {
@@ -3529,6 +3969,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "IsConj.exists_mem_unitary_mul_mul_star_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Unitary/Polar.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Unitary.Polar",
+   "line": 94,
+   "end": 101,
+   "start": 90,
+   "kind": "theorem"
+  },
   "IsIdempotentElem.exp_smul": {
    "file": "TauCeti/Analysis/Normed/Algebra/Exponential.lean",
    "module": "TauCeti.Analysis.Normed.Algebra.Exponential",
@@ -3744,6 +4192,30 @@
    "end": 218,
    "start": 178,
    "kind": "instance"
+  },
+  "IsStarProjection.exists_mem_unitary_mul_mul_star_eq_of_norm_sub_lt_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Perturbation",
+   "line": 109,
+   "end": 163,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "IsStarProjection.exists_star_mul_self_eq_of_norm_sub_lt_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Perturbation",
+   "line": 189,
+   "end": 196,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "IsStarProjection.norm_eq_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Basic",
+   "line": 45,
+   "end": 49,
+   "start": 44,
+   "kind": "theorem"
   },
   "IsUnifLocDoublingMeasure.ae_tendsto_average_ball_norm_sub": {
    "file": "TauCeti/MeasureTheory/Covering/DensityTheorem.lean",
@@ -3977,6 +4449,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "LinearMap.IsAdjointPair.unique_right_cstarModule": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/AdjointPair.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.AdjointPair",
+   "line": 110,
+   "end": 116,
+   "start": 109,
+   "kind": "theorem"
+  },
   "LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace": {
    "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Symmetric.Signature",
@@ -4017,6 +4497,22 @@
    "start": 330,
    "kind": "theorem"
   },
+  "LinearMap.continuous_of_derivation_of_jacobson_eq_bot": {
+   "file": "TauCeti/Analysis/Normed/Algebra/SeparatingIdeal/Derivation.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Derivation",
+   "line": 103,
+   "end": 116,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "LinearMap.continuous_of_derivation_of_nonUnitalJacobson_eq_bot": {
+   "file": "TauCeti/Analysis/Normed/Algebra/SeparatingIdeal/Derivation.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Derivation",
+   "line": 121,
+   "end": 142,
+   "start": 118,
+   "kind": "theorem"
+  },
   "LinearMap.continuous_uncurry_of_barrelledSpace": {
    "file": "TauCeti/Analysis/LocallyConvex/Barrelled.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Barrelled",
@@ -4031,6 +4527,14 @@
    "line": 75,
    "end": 78,
    "start": 73,
+   "kind": "theorem"
+  },
+  "LinearMap.eq_zero_of_derivation_of_nonUnitalJacobson_eq_bot": {
+   "file": "TauCeti/Analysis/Normed/Algebra/Derivation/SingerWermer.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.Derivation.SingerWermer",
+   "line": 126,
+   "end": 133,
+   "start": 123,
    "kind": "theorem"
   },
   "LinearMap.exists_basis_toMatrix_isUpperTriangular": {
@@ -4145,6 +4649,14 @@
    "start": 352,
    "kind": "theorem"
   },
+  "Matrix.IsMurrayVonNeumannEquivalent": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 109,
+   "end": 112,
+   "start": 105,
+   "kind": "structure"
+  },
   "Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal": {
    "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
    "module": "TauCeti.LinearAlgebra.BilinearForm.Diagonalization",
@@ -4217,6 +4729,22 @@
    "start": 299,
    "kind": "theorem"
   },
+  "Matrix.UnitaryGroup.exists_expUnitary_eq": {
+   "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
+   "module": "TauCeti.Analysis.Matrix.UnitaryGroup.Connected",
+   "line": 96,
+   "end": 103,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Matrix.UnitaryGroup.instPathConnectedSpace": {
+   "file": "TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean",
+   "module": "TauCeti.Analysis.Matrix.UnitaryGroup.Connected",
+   "line": 106,
+   "end": 108,
+   "start": 105,
+   "kind": "instance"
+  },
   "Matrix.compound_mul": {
    "file": "TauCeti/LinearAlgebra/Matrix/Compound.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Compound",
@@ -4255,6 +4783,14 @@
    "line": 275,
    "end": 295,
    "start": 273,
+   "kind": "theorem"
+  },
+  "Matrix.isMurrayVonNeumannEquivalent_iff_exists_isPartialIsometry": {
+   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann",
+   "line": 330,
+   "end": 337,
+   "start": 328,
    "kind": "theorem"
   },
   "Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero": {
@@ -4865,6 +5401,270 @@
    "start": 70,
    "kind": "theorem"
   },
+  "NonUnitalStarAlgHom.IsNondegenerate": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Nondegenerate.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate",
+   "line": 77,
+   "end": 78,
+   "start": 75,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.IsNondegenerate.existsUnique_covariantRepresentation_integratedFull": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Disintegration.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Disintegration",
+   "line": 160,
+   "end": 165,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.commute_nonUnitalMultiplierExtension_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Ideal",
+   "line": 151,
+   "end": 179,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.continuous_extendToMultiplierStrict": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Extension.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Extension",
+   "line": 201,
+   "end": 213,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.eq_idealExtension_of_apply_coe": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Ideal",
+   "line": 138,
+   "end": 146,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.eq_idealToMultiplier_of_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Idealizer.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer",
+   "line": 106,
+   "end": 115,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Classification.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Classification",
+   "line": 424,
+   "end": 460,
+   "start": 421,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.extendToMultiplier": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Nondegenerate.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate",
+   "line": 177,
+   "end": 188,
+   "start": 175,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.idealExtension": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Ideal",
+   "line": 62,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.idealExtension_coe": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Ideal",
+   "line": 69,
+   "end": 71,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.idealToMultiplier": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Idealizer.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer",
+   "line": 61,
+   "end": 64,
+   "start": 57,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.isClosed_setRange": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 486,
+   "end": 488,
+   "start": 485,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.isCompleteIsometry": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Isometry.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyBounded.Isometry",
+   "line": 175,
+   "end": 179,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.isMultiplierNondegenerate_coeHom_comp": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Nondegenerate.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate",
+   "line": 406,
+   "end": 409,
+   "start": 404,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.isNondegenerate_idealExtension_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Ideal",
+   "line": 131,
+   "end": 134,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.isNondegenerate_iff_dense": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/Nondegenerate.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.isometry_quotientKerHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 469,
+   "end": 470,
+   "start": 469,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.map_one_eq_one_iff_sum_multiplicityMatrix_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Basic",
+   "line": 297,
+   "end": 312,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.multiplicityMatrix": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Basic",
+   "line": 93,
+   "end": 99,
+   "start": 90,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.multiplierIdealizerEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Idealizer.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer",
+   "line": 265,
+   "end": 273,
+   "start": 262,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.norm_apply_le_maxTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Comparison.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MaxTensor.Comparison",
+   "line": 71,
+   "end": 87,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "NonUnitalStarAlgHom.quotientKerEquivRange": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 502,
+   "end": 507,
+   "start": 501,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHom.sum_multiplicityMatrix_mul_card_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Basic",
+   "line": 279,
+   "end": 284,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.closedIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 158,
+   "end": 159,
+   "start": 156,
+   "kind": "def"
+  },
+  "NonUnitalStarSubalgebra.closedIdealOrderIso": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 456,
+   "end": 471,
+   "start": 452,
+   "kind": "def"
+  },
+  "NonUnitalStarSubalgebra.closure_image_ofCLM_of_essentialSubspace_eq_top": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/NonUnital.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.NonUnital",
+   "line": 405,
+   "end": 412,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.closure_image_toPointwiseConvergenceCLM_of_essentialSubspace_eq_top": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/NonUnital.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.NonUnital",
+   "line": 392,
+   "end": 401,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.coe_closedLeftIdeal_eq_univ_mul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 630,
+   "end": 640,
+   "start": 627,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.inducedClosedIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 267,
+   "end": 269,
+   "start": 265,
+   "kind": "def"
+  },
+  "NonUnitalStarSubalgebra.isHereditary_topologicalClosure_starMulMul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 183,
+   "end": 190,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.orthogonal_essentialSubspace_eq_iInf_ker": {
+   "file": "TauCeti/Analysis/InnerProductSpace/EssentialSubspace.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.EssentialSubspace",
+   "line": 141,
+   "end": 144,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.positiveCone_starSubalgebra_leftIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 670,
+   "end": 680,
+   "start": 669,
+   "kind": "theorem"
+  },
+  "NonUnitalStarSubalgebra.restrictIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 225,
+   "end": 226,
+   "start": 224,
+   "kind": "def"
+  },
   "NormedAlgebra.norm_pow_natDegree_minpoly_eq_norm_coeff_zero": {
    "file": "TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic",
@@ -5385,6 +6185,14 @@
    "start": 213,
    "kind": "theorem"
   },
+  "PointwiseConvergenceCLM.exists_finset_sum_eq": {
+   "file": "TauCeti/Analysis/LocallyConvex/PointwiseConvergence.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.PointwiseConvergence",
+   "line": 46,
+   "end": 74,
+   "start": 43,
+   "kind": "theorem"
+  },
   "Polynomial.addGaussValuation": {
    "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean",
    "module": "TauCeti.RingTheory.Polynomial.Gauss.Valuation.Additive",
@@ -5481,6 +6289,126 @@
    "start": 69,
    "kind": "theorem"
   },
+  "PositiveContinuousLinearMap.denseRange_gnsNonUnitalStarAlgHom_gnsNonUnitalVector": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Unitization.Basic",
+   "line": 207,
+   "end": 210,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.eq_unitization_of_mem_stateSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Unitization",
+   "line": 176,
+   "end": 182,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.gnsNonUnitalStarAlgHom_apply_gnsNonUnitalVector": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Unitization.Basic",
+   "line": 177,
+   "end": 180,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.gnsNonUnitalVector": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Unitization.Basic",
+   "line": 152,
+   "end": 153,
+   "start": 150,
+   "kind": "def"
+  },
+  "PositiveContinuousLinearMap.inner_gnsNonUnitalVector_coe": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Unitization.Basic",
+   "line": 201,
+   "end": 204,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.isTracialState_iff_map_unitary_conj": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Tracial.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Tracial",
+   "line": 260,
+   "end": 264,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.norm_gnsNonUnitalVector_sq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Unitization.Basic",
+   "line": 169,
+   "end": 173,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.norm_unitization": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Unitization",
+   "line": 159,
+   "end": 161,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.opNorm_add": {
+   "file": "TauCeti/Analysis/CStarAlgebra/PositiveLinearFunctional/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic",
+   "line": 178,
+   "end": 183,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.unitization": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Unitization",
+   "line": 115,
+   "end": 126,
+   "start": 112,
+   "kind": "def"
+  },
+  "PositiveContinuousLinearMap.unitization_apply_inr": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Unitization",
+   "line": 135,
+   "end": 137,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "PositiveLinearMap.existsUnique_gnsEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Uniqueness.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness",
+   "line": 145,
+   "end": 154,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "PositiveLinearMap.toCompletelyPositiveMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
+   "line": 321,
+   "end": 342,
+   "start": 319,
+   "kind": "def"
+  },
+  "PositiveLinearMap.toCompletelyPositiveMapOfCommCodomain": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative",
+   "line": 242,
+   "end": 246,
+   "start": 241,
+   "kind": "def"
+  },
+  "PositiveLinearMap.toCompletelyPositiveMapOfCommDomain": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative",
+   "line": 256,
+   "end": 260,
+   "start": 254,
+   "kind": "def"
+  },
   "PowerSeries.adicEval₂Hom": {
    "file": "TauCeti/RingTheory/PowerSeries/Evaluation.lean",
    "module": "TauCeti.RingTheory.PowerSeries.Evaluation",
@@ -5560,6 +6488,14 @@
    "end": 113,
    "start": 105,
    "kind": "theorem"
+  },
+  "ProperCone.leftIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 366,
+   "end": 380,
+   "start": 364,
+   "kind": "def"
   },
   "QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr": {
    "file": "TauCeti/NumberTheory/QuadraticOrder/Field.lean",
@@ -6945,6 +7881,46 @@
    "start": 143,
    "kind": "theorem"
   },
+  "StarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Classification.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Classification",
+   "line": 608,
+   "end": 617,
+   "start": 605,
+   "kind": "theorem"
+  },
+  "StarSubalgebra.closure_nonneg_unitBall_eq_nonneg_unitBall_double_centralizer": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Kaplansky",
+   "line": 227,
+   "end": 262,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "StarSubalgebra.closure_selfAdjoint_closedBall_eq_selfAdjoint_closedBall_double_centralizer": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Kaplansky",
+   "line": 158,
+   "end": 222,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "StarSubalgebra.closure_unitBall_eq_unitBall_double_centralizer": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Kaplansky.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Kaplansky",
+   "line": 467,
+   "end": 473,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "StarSubalgebra.double_commutant_iff_isClosed_image_ofCLM": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Bicommutant.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Bicommutant",
+   "line": 221,
+   "end": 226,
+   "start": 219,
+   "kind": "theorem"
+  },
   "StrongDual.bipolar_eq_closedAbsConvexHull": {
    "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
@@ -8129,6 +9105,174 @@
    "start": 84,
    "kind": "theorem"
   },
+  "TauCeti.AdjointableMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 108,
+   "end": 116,
+   "start": 103,
+   "kind": "structure"
+  },
+  "TauCeti.AdjointableMap.adjoint_adjoint": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 201,
+   "end": 201,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.compactOperator": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 254,
+   "end": 255,
+   "start": 251,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.compactOperatorIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 402,
+   "end": 405,
+   "start": 400,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.compactOperatorMulOppositeStarAlgEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Self.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self",
+   "line": 210,
+   "end": 220,
+   "start": 208,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.exists_coe_eq_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 855,
+   "end": 860,
+   "start": 852,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.inner_map_map_le_norm_sq_smul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 1055,
+   "end": 1059,
+   "start": 1053,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.instCStarAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 866,
+   "end": 867,
+   "start": 864,
+   "kind": "instance"
+  },
+  "TauCeti.AdjointableMap.isClosed_compactOperatorIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 417,
+   "end": 420,
+   "start": 417,
+   "kind": "instance"
+  },
+  "TauCeti.AdjointableMap.map_smul_coeff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 254,
+   "end": 256,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.mulLeft_mem_compactOperator": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Self.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self",
+   "line": 179,
+   "end": 186,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.mulLeft_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Self.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self",
+   "line": 162,
+   "end": 164,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.mul_rankOne": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 152,
+   "end": 154,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.multiplierStarAlgEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Multiplier.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Multiplier",
+   "line": 210,
+   "end": 228,
+   "start": 203,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.nonneg_iff_forall_inner_nonneg": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 976,
+   "end": 994,
+   "start": 972,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.norm_adjoint": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 685,
+   "end": 689,
+   "start": 684,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.norm_adjoint_comp_self": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
+   "line": 709,
+   "end": 714,
+   "start": 708,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.rankOne": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 108,
+   "end": 112,
+   "start": 106,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.rankOne_mul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 157,
+   "end": 159,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.AdjointableMap.starAlgEquivContinuousLinearMapComplex": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Complex.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Complex",
+   "line": 90,
+   "end": 98,
+   "start": 85,
+   "kind": "def"
+  },
+  "TauCeti.AdjointableMap.star_rankOne": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Compact.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact",
+   "line": 147,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
+  },
   "TauCeti.AffineGroup": {
    "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
    "module": "TauCeti.GroupTheory.SpecificGroups.Affine.Basic",
@@ -8319,6 +9463,438 @@
    "line": 192,
    "end": 193,
    "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.CARAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CARAlgebra",
+   "line": 105,
+   "end": 105,
+   "start": 103,
+   "kind": "abbrev"
+  },
+  "TauCeti.CARAlgebra.forall_isClosed_eq_bot_or_eq_top": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CARAlgebra",
+   "line": 114,
+   "end": 117,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Basic",
+   "line": 41,
+   "end": 45,
+   "start": 40,
+   "kind": "structure"
+  },
+  "TauCeti.CStarAction.ConvolutionAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Convolution/Algebra.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Convolution.Algebra",
+   "line": 111,
+   "end": 115,
+   "start": 107,
+   "kind": "structure"
+  },
+  "TauCeti.CStarAction.ConvolutionAlgebra.fullSeminorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Covariant/FullSeminorm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Covariant.FullSeminorm",
+   "line": 110,
+   "end": 111,
+   "start": 107,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.CovariantRepresentation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Covariant/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Covariant.Basic",
+   "line": 33,
+   "end": 45,
+   "start": 31,
+   "kind": "structure"
+  },
+  "TauCeti.CStarAction.CovariantRepresentation.centralizer_range_integratedOperator": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Covariant/Intertwiner.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Covariant.Intertwiner",
+   "line": 118,
+   "end": 125,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction.CovariantRepresentation.integratedFull": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Full.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full",
+   "line": 393,
+   "end": 395,
+   "start": 391,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.CovariantRepresentation.regular": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/Covariant/Regular.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.Covariant.Regular",
+   "line": 128,
+   "end": 137,
+   "start": 125,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.FullCrossedProduct": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Full.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full",
+   "line": 269,
+   "end": 270,
+   "start": 266,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.FullCrossedProduct.coefficient": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Discrete.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Discrete",
+   "line": 143,
+   "end": 152,
+   "start": 141,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.FullCrossedProduct.coefficientMultiplier": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Multiplier.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Multiplier",
+   "line": 147,
+   "end": 154,
+   "start": 144,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.FullCrossedProduct.norm_le_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Full.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full",
+   "line": 432,
+   "end": 453,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction.RegularCrossedProduct.denseRange_fromFull": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Regular",
+   "line": 181,
+   "end": 185,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction.RegularCrossedProduct.fromFull": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Regular",
+   "line": 162,
+   "end": 164,
+   "start": 160,
+   "kind": "def"
+  },
+  "TauCeti.CStarAction.RegularCrossedProduct.isometry_coefficient": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Coefficient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Coefficient",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAction.regularAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Action/CrossedProduct/Regular.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Regular",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "TauCeti.CStarAlgebra.IsNuclear": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear",
+   "line": 246,
+   "end": 248,
+   "start": 244,
+   "kind": "class"
+  },
+  "TauCeti.CStarAlgebra.IsNuclear.of_finiteDimensional": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear/FiniteDimensional.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.FiniteDimensional",
+   "line": 46,
+   "end": 49,
+   "start": 44,
+   "kind": "instance"
+  },
+  "TauCeti.CStarAlgebra.IsStrictlyPositive": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 501,
+   "end": 503,
+   "start": 497,
+   "kind": "def"
+  },
+  "TauCeti.CStarAlgebra.exists_faithful_nondegenerate_representation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/GNS.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.GNS",
+   "line": 98,
+   "end": 104,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_faithful_representation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Representation/GNS.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Representation.GNS",
+   "line": 109,
+   "end": 113,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_injective_starAlgHom_cstarMatrix": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/FiniteDimensional.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.FiniteDimensional",
+   "line": 33,
+   "end": 50,
+   "start": 32,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 720,
+   "end": 728,
+   "start": 718,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_monotone_isIncreasingApproximateUnit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 732,
+   "end": 743,
+   "start": 730,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_isStrictlyPositive_of_separableSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 746,
+   "end": 755,
+   "start": 745,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.exists_seq_monotone_isIncreasingApproximateUnit_of_separableSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 759,
+   "end": 764,
+   "start": 757,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoClosedLeftIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 695,
+   "end": 720,
+   "start": 692,
+   "kind": "def"
+  },
+  "TauCeti.CStarAlgebra.hereditarySubalgebraOrderIsoProperCone": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 747,
+   "end": 774,
+   "start": 744,
+   "kind": "def"
+  },
+  "TauCeti.CStarAlgebra.hereditarySubalgebra_le_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 341,
+   "end": 348,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.isNuclear_continuousMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear/Commutative.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Commutative",
+   "line": 107,
+   "end": 152,
+   "start": 106,
+   "kind": "instance"
+  },
+  "TauCeti.CStarAlgebra.isNuclear_unitization_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Nuclear/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Unitization",
+   "line": 152,
+   "end": 153,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.isStrictlyPositive_iff_of_unital": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 565,
+   "end": 590,
+   "start": 562,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.isStrictlyPositive_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 593,
+   "end": 597,
+   "start": 592,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.isStrictlyPositive_tfae": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 480,
+   "end": 516,
+   "start": 476,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.isStrictlyPositive_tsum_of_forall_apply_eq_zero_imp_eq_zero": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 628,
+   "end": 650,
+   "start": 626,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarAlgebra.strictlyPositiveApproximateUnit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive",
+   "line": 158,
+   "end": 159,
+   "start": 154,
+   "kind": "def"
+  },
+  "TauCeti.CStarConditionalExpectation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.Basic",
+   "line": 44,
+   "end": 51,
+   "start": 42,
+   "kind": "structure"
+  },
+  "TauCeti.CStarConditionalExpectation.isIdempotentElem_inclusion_comp": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.Basic",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarConditionalExpectation.norm_map_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.Basic",
+   "line": 161,
+   "end": 172,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarInductiveLimit.forall_isClosed_eq_bot_or_eq_top": {
+   "file": "TauCeti/Analysis/CStarAlgebra/InductiveLimit/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.InductiveLimit.Ideal",
+   "line": 90,
+   "end": 128,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarInductiveLimit.isAF": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/InductiveLimit.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.InductiveLimit",
+   "line": 47,
+   "end": 56,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarInductiveLimit.projectionKZeroDirectLimitEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/InductiveLimit/KZero/DirectLimit.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.DirectLimit",
+   "line": 120,
+   "end": 124,
+   "start": 116,
+   "kind": "def"
+  },
+  "TauCeti.CStarPullback": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Pullback.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Pullback",
+   "line": 78,
+   "end": 79,
+   "start": 76,
+   "kind": "def"
+  },
+  "TauCeti.CStarPullback.equivKerFstHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Pullback.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Pullback",
+   "line": 349,
+   "end": 358,
+   "start": 348,
+   "kind": "def"
+  },
+  "TauCeti.CStarPullback.lift": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Pullback.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Pullback",
+   "line": 201,
+   "end": 203,
+   "start": 199,
+   "kind": "def"
+  },
+  "TauCeti.CStarPullback.quotientKerFstHomEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Pullback.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Pullback",
+   "line": 374,
+   "end": 376,
+   "start": 372,
+   "kind": "def"
+  },
+  "TauCeti.CStarSubmodule.not_isOrthogonallyComplemented_vanishingAt_unitInterval": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Complemented/Counterexample.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Complemented.Counterexample",
+   "line": 163,
+   "end": 165,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarSubmodule.ofRightIdeal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Submodule.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Submodule",
+   "line": 612,
+   "end": 615,
+   "start": 610,
+   "kind": "def"
+  },
+  "TauCeti.CStarSubmodule.orthogonal_vanishingAt": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Complemented/Counterexample.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Complemented.Counterexample",
+   "line": 98,
+   "end": 122,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.CStarSubmodule.vanishingAt": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Complemented/Counterexample.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Complemented.Counterexample",
+   "line": 72,
+   "end": 75,
+   "start": 70,
+   "kind": "def"
+  },
+  "TauCeti.CStarTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/TensorProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.TensorProduct",
+   "line": 96,
+   "end": 100,
+   "start": 91,
+   "kind": "structure"
+  },
+  "TauCeti.CalkinAlgebra.eq_bot_or_eq_top_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Calkin.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Calkin",
+   "line": 116,
+   "end": 133,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.CalkinAlgebra.isSimpleRing": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Calkin.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Calkin",
+   "line": 138,
+   "end": 143,
+   "start": 135,
    "kind": "theorem"
   },
   "TauCeti.CalkinAlgebra.isUnit_mk_iff": {
@@ -8657,6 +10233,86 @@
    "start": 145,
    "kind": "def"
   },
+  "TauCeti.ContinuousLinearMapUltrastrong": {
+   "file": "TauCeti/Analysis/LocallyConvex/UltrastrongTopology.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.UltrastrongTopology",
+   "line": 73,
+   "end": 78,
+   "start": 70,
+   "kind": "structure"
+  },
+  "TauCeti.ContinuousLinearMapUltrastrong.continuous_iff_exists_tsum_inner_apply_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 606,
+   "end": 612,
+   "start": 604,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltrastrong.continuous_toPointwiseConvergenceCLM": {
+   "file": "TauCeti/Analysis/LocallyConvex/UltrastrongTopology.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.UltrastrongTopology",
+   "line": 323,
+   "end": 332,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltrastrong.isInducing_restrict_toPointwiseConvergenceCLM": {
+   "file": "TauCeti/Analysis/LocallyConvex/UltrastrongTopology.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.UltrastrongTopology",
+   "line": 356,
+   "end": 364,
+   "start": 354,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 117,
+   "end": 123,
+   "start": 113,
+   "kind": "structure"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak.continuous_iff_exists_tsum_inner_apply_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 648,
+   "end": 654,
+   "start": 646,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak.continuous_ofUltrastrong": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 437,
+   "end": 440,
+   "start": 435,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak.continuous_toWOT": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 452,
+   "end": 459,
+   "start": 450,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak.isInducing_restrict_toWOT": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 486,
+   "end": 494,
+   "start": 484,
+   "kind": "theorem"
+  },
+  "TauCeti.ContinuousLinearMapUltraweak.tendsto_iff_forall_tsum_inner_apply_tendsto": {
+   "file": "TauCeti/Analysis/InnerProductSpace/UltraweakTopology.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.UltraweakTopology",
+   "line": 270,
+   "end": 275,
+   "start": 268,
+   "kind": "theorem"
+  },
   "TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt": {
    "file": "TauCeti/Analysis/Contour/Curve/FTC.lean",
    "module": "TauCeti.Analysis.Contour.Curve.FTC",
@@ -8737,6 +10393,38 @@
    "start": 564,
    "kind": "theorem"
   },
+  "TauCeti.CuntzLE": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 69,
+   "end": 70,
+   "start": 67,
+   "kind": "def"
+  },
+  "TauCeti.CuntzLE.of_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 213,
+   "end": 253,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "TauCeti.CuntzLE.refl": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 116,
+   "end": 121,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.CuntzLE.trans": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 135,
+   "end": 140,
+   "start": 134,
+   "kind": "theorem"
+  },
   "TauCeti.CurveX3SubX.addOrderOf_eq_two_iff": {
    "file": "TauCeti/AlgebraicGeometry/EllipticCurve/CurveX3SubX.lean",
    "module": "TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX",
@@ -8791,6 +10479,54 @@
    "line": 251,
    "end": 256,
    "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.DoubleCentralizerStrict": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 59,
+   "end": 64,
+   "start": 55,
+   "kind": "structure"
+  },
+  "TauCeti.DoubleCentralizerStrict.congrHomeomorph": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Extension.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Extension",
+   "line": 146,
+   "end": 146,
+   "start": 144,
+   "kind": "def"
+  },
+  "TauCeti.DoubleCentralizerStrict.denseRange_coe": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 700,
+   "end": 701,
+   "start": 698,
+   "kind": "theorem"
+  },
+  "TauCeti.DoubleCentralizerStrict.instCompleteSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 560,
+   "end": 563,
+   "start": 557,
+   "kind": "instance"
+  },
+  "TauCeti.DoubleCentralizerStrict.seminorm_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 340,
+   "end": 341,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "TauCeti.DoubleCentralizerStrict.withSeminorms": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology",
+   "line": 370,
+   "end": 374,
+   "start": 370,
    "kind": "theorem"
   },
   "TauCeti.DynkinType.g2SimplyConnectedBase": {
@@ -13425,6 +15161,46 @@
    "start": 189,
    "kind": "def"
   },
+  "TauCeti.IsAF": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
+   "line": 65,
+   "end": 67,
+   "start": 62,
+   "kind": "def"
+  },
+  "TauCeti.IsAF.continuousMap_apply_eq_apply": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Connected.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Connected",
+   "line": 38,
+   "end": 48,
+   "start": 35,
+   "kind": "theorem"
+  },
+  "TauCeti.IsAF.exists_finiteDimensional_approx": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
+   "line": 131,
+   "end": 139,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.IsAF.separableSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
+   "line": 143,
+   "end": 148,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.IsAF.unitization": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
+   "line": 152,
+   "end": 172,
+   "start": 150,
+   "kind": "theorem"
+  },
   "TauCeti.IsAdicComplete.existsUnique_eval_eq_zero_of_dvd_pow": {
    "file": "TauCeti/RingTheory/AdicCompletion/Newton.lean",
    "module": "TauCeti.RingTheory.AdicCompletion.Newton",
@@ -13601,6 +15377,30 @@
    "start": 62,
    "kind": "def"
   },
+  "TauCeti.IsHereditary": {
+   "file": "TauCeti/Order/Hereditary.lean",
+   "module": "TauCeti.Order.Hereditary",
+   "line": 39,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
+  "TauCeti.IsHereditary.mul_mem": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 119,
+   "end": 133,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHereditary.star_mul_mul_mem_of_star_mul_self_mem": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Basic",
+   "line": 97,
+   "end": 108,
+   "start": 95,
+   "kind": "theorem"
+  },
   "TauCeti.IsHolomorphicUnitDiscPerm": {
    "file": "TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group",
@@ -13640,6 +15440,22 @@
    "end": 70,
    "start": 66,
    "kind": "def"
+  },
+  "TauCeti.IsInfiniteProjection": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "TauCeti.IsInfiniteProjection.of_star_mul_self_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 150,
+   "end": 166,
+   "start": 148,
+   "kind": "theorem"
   },
   "TauCeti.IsKernelCokernelPair": {
    "file": "TauCeti/CategoryTheory/Exact/KernelCokernelPair.lean",
@@ -13809,6 +15625,46 @@
    "start": 36,
    "kind": "def"
   },
+  "TauCeti.IsNPositive.map_mul_of_map_star_mul_self_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/MultiplicativeDomain.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.MultiplicativeDomain",
+   "line": 104,
+   "end": 116,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.IsNPositive.opNorm_eq_norm_map_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 347,
+   "end": 352,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.IsNPositive.star_map_mul_map_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 324,
+   "end": 328,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "TauCeti.IsNPositive.star_map_mul_map_le_of_map_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 414,
+   "end": 416,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "TauCeti.IsNPositive.star_map_mul_map_le_of_norm_map_one_le_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 364,
+   "end": 369,
+   "start": 362,
+   "kind": "theorem"
+  },
   "TauCeti.IsOperatorConcaveOn": {
    "file": "TauCeti/Analysis/Matrix/OperatorMonotone/Basic.lean",
    "module": "TauCeti.Analysis.Matrix.OperatorMonotone.Basic",
@@ -13889,6 +15745,30 @@
    "start": 365,
    "kind": "theorem"
   },
+  "TauCeti.IsPartialIsometry": {
+   "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
+   "module": "TauCeti.Algebra.Star.PartialIsometry",
+   "line": 76,
+   "end": 77,
+   "start": 74,
+   "kind": "def"
+  },
+  "TauCeti.IsPartialIsometry.of_mul_star_self_eq_one": {
+   "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
+   "module": "TauCeti.Algebra.Star.PartialIsometry",
+   "line": 160,
+   "end": 162,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.IsPartialIsometry.of_star_mul_self_eq_one": {
+   "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
+   "module": "TauCeti.Algebra.Star.PartialIsometry",
+   "line": 155,
+   "end": 157,
+   "start": 154,
+   "kind": "theorem"
+  },
   "TauCeti.IsPiecewiseC1On.absolutelyContinuousOnInterval": {
    "file": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/AbsolutelyContinuous.lean",
    "module": "TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous",
@@ -13904,6 +15784,38 @@
    "end": 211,
    "start": 199,
    "kind": "def"
+  },
+  "TauCeti.IsProperlyInfiniteProjection": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 61,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "TauCeti.IsProperlyInfiniteProjection.exists_seq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 214,
+   "end": 264,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "TauCeti.IsProperlyInfiniteProjection.isInfiniteProjection": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 107,
+   "end": 115,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.IsProperlyInfiniteProjection.of_star_mul_self_eq": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Projection.Infinite",
+   "line": 171,
+   "end": 186,
+   "start": 168,
+   "kind": "theorem"
   },
   "TauCeti.IsRiemannianManifold.dist_eq_toReal_riemannianEDist": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Distance.lean",
@@ -14641,6 +16553,14 @@
    "start": 225,
    "kind": "def"
   },
+  "TauCeti.MaxTensorProduct": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Product.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MaxTensor.Product",
+   "line": 75,
+   "end": 76,
+   "start": 71,
+   "kind": "abbrev"
+  },
   "TauCeti.Mean": {
    "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
    "module": "TauCeti.GroupTheory.Amenable.Mean",
@@ -14799,6 +16719,22 @@
    "line": 596,
    "end": 599,
    "start": 586,
+   "kind": "def"
+  },
+  "TauCeti.MinTensorProduct": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Product.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.Product",
+   "line": 114,
+   "end": 115,
+   "start": 110,
+   "kind": "abbrev"
+  },
+  "TauCeti.MinTensorProduct.mapCP": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/CompletelyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.CompletelyPositive",
+   "line": 320,
+   "end": 323,
+   "start": 317,
    "kind": "def"
   },
   "TauCeti.ModCat.isVonNeumannRegularCategory_iff_forall_flat": {
@@ -15248,6 +17184,14 @@
    "end": 112,
    "start": 94,
    "kind": "theorem"
+  },
+  "TauCeti.OperatorIdealFamily.traceClass": {
+   "file": "TauCeti/Analysis/OperatorIdeal/Family/TraceClass.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.Family.TraceClass",
+   "line": 63,
+   "end": 68,
+   "start": 61,
+   "kind": "def"
   },
   "TauCeti.PDE.CaccioppoliAbove": {
    "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/DeGiorgiClass.lean",
@@ -17297,6 +19241,150 @@
    "start": 161,
    "kind": "def"
   },
+  "TauCeti.PrimitiveSpectrum": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 37,
+   "end": 41,
+   "start": 35,
+   "kind": "structure"
+  },
+  "TauCeti.PrimitiveSpectrum.closure_eq_hull_kernel": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 182,
+   "end": 188,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "TauCeti.PrimitiveSpectrum.closure_singleton": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 203,
+   "end": 205,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.PrimitiveSpectrum.hull": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 69,
+   "end": 71,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.PrimitiveSpectrum.isClosed_iff": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 166,
+   "end": 176,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "TauCeti.PrimitiveSpectrum.kernel": {
+   "file": "TauCeti/RingTheory/Spectrum/Primitive/Basic.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Primitive.Basic",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "def"
+  },
+  "TauCeti.ProjValMeasure": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
+   "line": 98,
+   "end": 113,
+   "start": 90,
+   "kind": "structure"
+  },
+  "TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
+   "line": 535,
+   "end": 574,
+   "start": 532,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.proj_union": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
+   "line": 257,
+   "end": 268,
+   "start": 255,
+   "kind": "lemma"
+  },
+  "TauCeti.ProjValMeasure.range_proj_mono": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
+   "line": 242,
+   "end": 246,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/DominatedConvergence.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence",
+   "line": 86,
+   "end": 110,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/KZero.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero",
+   "line": 73,
+   "end": 74,
+   "start": 70,
+   "kind": "abbrev"
+  },
+  "TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.KZero",
+   "line": 197,
+   "end": 199,
+   "start": 191,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.KZero",
+   "line": 260,
+   "end": 278,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.mem_scale_iff_cstarMatrixPiRankEquiv_mem_Icc": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/KZero.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.KZero",
+   "line": 283,
+   "end": 304,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjectionKZero.positiveCone": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionKZero.scale": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Order.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order",
+   "line": 68,
+   "end": 70,
+   "start": 66,
+   "kind": "def"
+  },
+  "TauCeti.ProjectionMonoid": {
+   "file": "TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic",
+   "line": 94,
+   "end": 95,
+   "start": 91,
+   "kind": "def"
+  },
   "TauCeti.ProjectiveTensor.comm": {
    "file": "TauCeti/Analysis/Normed/Module/TensorProduct/Associator.lean",
    "module": "TauCeti.Analysis.Normed.Module.TensorProduct.Associator",
@@ -17975,6 +20063,30 @@
    "line": 187,
    "end": 194,
    "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.Supernatural.ofNat_le_supernaturalOfSizes": {
+   "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.UHF.Supernatural",
+   "line": 60,
+   "end": 62,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.Supernatural.supernaturalOfSizes": {
+   "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.UHF.Supernatural",
+   "line": 45,
+   "end": 46,
+   "start": 43,
+   "kind": "def"
+  },
+  "TauCeti.Supernatural.supernaturalOfSizes_le_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.UHF.Supernatural",
+   "line": 66,
+   "end": 68,
+   "start": 64,
    "kind": "theorem"
   },
   "TauCeti.SymmetricAlgebra.finrank_homogeneousSubmodule": {
@@ -22281,12 +24393,44 @@
    "start": 131,
    "kind": "theorem"
   },
+  "TauCeti.commutant_groupVonNeumannAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 337,
+   "end": 339,
+   "start": 334,
+   "kind": "theorem"
+  },
   "TauCeti.commutator_perm_fin_three_eq_alternatingGroup": {
    "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
    "module": "TauCeti.GroupTheory.Perm.FinThree.Basic",
    "line": 312,
    "end": 325,
    "start": 308,
+   "kind": "theorem"
+  },
+  "TauCeti.compactOperatorIdeal_ne_bot": {
+   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ideal.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Compact.Ideal",
+   "line": 137,
+   "end": 138,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.compactOperatorIdeal_ne_top": {
+   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ideal.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Compact.Ideal",
+   "line": 102,
+   "end": 104,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.compactSpace_characterSpace_iff_isUnital": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 281,
+   "end": 294,
+   "start": 279,
    "kind": "theorem"
   },
   "TauCeti.compl_singleton_sup_compl_singleton_neg_eq_top": {
@@ -22385,6 +24529,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.convex_stateSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
+   "line": 223,
+   "end": 234,
+   "start": 222,
+   "kind": "theorem"
+  },
   "TauCeti.cosh_hyperbolicDist": {
    "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm",
@@ -22455,6 +24607,30 @@
    "line": 127,
    "end": 128,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.cuntzLE_iff_exists_star_mul_self_eq_and_mul_star_self_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Projection.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Projection",
+   "line": 91,
+   "end": 98,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.cuntzLE_iff_exists_tendsto": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 78,
+   "end": 86,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.cuntzLE_star_mul_mul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
+   "line": 110,
+   "end": 112,
+   "start": 109,
    "kind": "theorem"
   },
   "TauCeti.cuspDatumGamma0_width": {
@@ -22687,6 +24863,14 @@
    "line": 57,
    "end": 74,
    "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Calkin.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Calkin",
+   "line": 71,
+   "end": 89,
+   "start": 69,
    "kind": "theorem"
   },
   "TauCeti.eq_frobeniusFixedSubfield_of_natCard": {
@@ -23025,6 +25209,14 @@
    "start": 364,
    "kind": "theorem"
   },
+  "TauCeti.exists_injective_nondegenerate_representation_separable": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Separable.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Separable",
+   "line": 80,
+   "end": 91,
+   "start": 77,
+   "kind": "theorem"
+  },
   "TauCeti.exists_isBarrier_iff_of_inter_eq": {
    "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Regular",
@@ -23209,6 +25401,14 @@
    "start": 679,
    "kind": "theorem"
   },
+  "TauCeti.exists_mem_stateSpace_norm_apply_eq_norm_of_isStarNormal": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Spectrum.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Spectrum",
+   "line": 296,
+   "end": 301,
+   "start": 294,
+   "kind": "theorem"
+  },
   "TauCeti.exists_mem_support_weylGroupToPerm_eq": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic",
@@ -23295,6 +25495,14 @@
    "line": 1034,
    "end": 1085,
    "start": 1027,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Basic",
+   "line": 696,
+   "end": 712,
+   "start": 693,
    "kind": "theorem"
   },
   "TauCeti.exists_strictMono_norm_sum_range_le_mul": {
@@ -23601,6 +25809,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "TauCeti.gnsUniversalRepresentation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Universal",
+   "line": 75,
+   "end": 80,
+   "start": 71,
+   "kind": "def"
+  },
   "TauCeti.gradedTensorGrading": {
    "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
    "module": "TauCeti.RingTheory.GradedAlgebra.TensorProduct",
@@ -23631,6 +25847,30 @@
    "line": 103,
    "end": 107,
    "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.groupVonNeumannAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 64,
+   "end": 66,
+   "start": 62,
+   "kind": "def"
+  },
+  "TauCeti.groupVonNeumannTrace": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 471,
+   "end": 473,
+   "start": 469,
+   "kind": "def"
+  },
+  "TauCeti.groupVonNeumannTrace_star_mul_self_eq_zero_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 543,
+   "end": 547,
+   "start": 540,
    "kind": "theorem"
   },
   "TauCeti.hadamardFactor_sub_on": {
@@ -24372,6 +26612,14 @@
    "start": 286,
    "kind": "theorem"
   },
+  "TauCeti.index_toeplitz_toLp": {
+   "file": "TauCeti/Analysis/Fourier/Hardy/Fredholm.lean",
+   "module": "TauCeti.Analysis.Fourier.Hardy.Fredholm",
+   "line": 141,
+   "end": 147,
+   "start": 139,
+   "kind": "theorem"
+  },
   "TauCeti.instContractibleSpaceUniversalGSpace": {
    "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
    "module": "TauCeti.AlgebraicTopology.ClassifyingSpace.Contractible",
@@ -24564,6 +26812,30 @@
    "start": 203,
    "kind": "theorem"
   },
+  "TauCeti.isAF_continuousMap_pi": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/ContinuousMap.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.ContinuousMap",
+   "line": 41,
+   "end": 68,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "TauCeti.isAF_iff_nonempty_starAlgEquiv_cStarInductiveLimit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/InductiveLimit.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.InductiveLimit",
+   "line": 71,
+   "end": 84,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.isAF_of_finiteDimensional": {
+   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
   "TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct": {
    "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
    "module": "TauCeti.Algebra.Module.Torsion.Localization",
@@ -24651,6 +26923,14 @@
    "end": 211,
    "start": 202,
    "kind": "def"
+  },
+  "TauCeti.isCompactOperator_toeplitz_comp_sub_toeplitz_toLp": {
+   "file": "TauCeti/Analysis/Fourier/Hardy/Compact.lean",
+   "module": "TauCeti.Analysis.Fourier.Hardy.Compact",
+   "line": 115,
+   "end": 121,
+   "start": 113,
+   "kind": "theorem"
   },
   "TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight": {
    "file": "TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean",
@@ -24828,6 +27108,22 @@
    "start": 129,
    "kind": "theorem"
   },
+  "TauCeti.isFactor_groupVonNeumannAlgebra_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Factor",
+   "line": 102,
+   "end": 138,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "TauCeti.isFinite_groupVonNeumannAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 563,
+   "end": 564,
+   "start": 561,
+   "kind": "theorem"
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -24850,6 +27146,14 @@
    "line": 111,
    "end": 115,
    "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.isFredholm_toeplitz_toLp_iff": {
+   "file": "TauCeti/Analysis/Fourier/Hardy/Fredholm.lean",
+   "module": "TauCeti.Analysis.Fourier.Hardy.Fredholm",
+   "line": 152,
+   "end": 175,
+   "start": 149,
    "kind": "theorem"
   },
   "TauCeti.isFundamentalDomain_dirichletDomain": {
@@ -25132,6 +27436,22 @@
    "start": 43,
    "kind": "theorem"
   },
+  "TauCeti.isNPositive_of_commCodomain": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative",
+   "line": 75,
+   "end": 89,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "TauCeti.isNPositive_of_commDomain": {
+   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative",
+   "line": 218,
+   "end": 229,
+   "start": 216,
+   "kind": "theorem"
+  },
   "TauCeti.isNilpotent_derivedSeries_of_isSolvable": {
    "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
    "module": "TauCeti.Algebra.Lie.Solvable.Derived",
@@ -25147,6 +27467,14 @@
    "end": 553,
    "start": 498,
    "kind": "instance"
+  },
+  "TauCeti.isNondegenerate_gnsUniversalRepresentation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Universal",
+   "line": 121,
+   "end": 124,
+   "start": 119,
+   "kind": "theorem"
   },
   "TauCeti.isOpenPosMeasure_riemannianVolume": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Support.lean",
@@ -25228,6 +27556,22 @@
    "start": 393,
    "kind": "theorem"
   },
+  "TauCeti.isPartialIsometry_iff_isStarProjection_mul_star_self": {
+   "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
+   "module": "TauCeti.Algebra.Star.PartialIsometry",
+   "line": 199,
+   "end": 202,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "TauCeti.isPartialIsometry_iff_isStarProjection_star_mul_self": {
+   "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
+   "module": "TauCeti.Algebra.Star.PartialIsometry",
+   "line": 183,
+   "end": 195,
+   "start": 181,
+   "kind": "theorem"
+  },
   "TauCeti.isPretransitive_iff_irreducible": {
    "file": "TauCeti/FieldTheory/GaloisGroups/Orbits.lean",
    "module": "TauCeti.FieldTheory.GaloisGroups.Orbits",
@@ -25300,6 +27644,14 @@
    "start": 34,
    "kind": "theorem"
   },
+  "TauCeti.isTracialState_groupVonNeumannTrace": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
+   "line": 534,
+   "end": 538,
+   "start": 533,
+   "kind": "theorem"
+  },
   "TauCeti.isTwoUniformlySmooth_strongDual_iff": {
    "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
    "module": "TauCeti.Analysis.Convex.Uniform.TwoUniform",
@@ -25370,6 +27722,14 @@
    "line": 396,
    "end": 405,
    "start": 393,
+   "kind": "theorem"
+  },
+  "TauCeti.isometry_gnsUniversalRepresentation": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GNS.Universal",
+   "line": 151,
+   "end": 152,
+   "start": 150,
    "kind": "theorem"
   },
   "TauCeti.iterate_dslope_apply_eq_zero_of_lt": {
@@ -25716,6 +28076,14 @@
    "start": 133,
    "kind": "theorem"
   },
+  "TauCeti.maxTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Norm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm",
+   "line": 402,
+   "end": 403,
+   "start": 399,
+   "kind": "def"
+  },
   "TauCeti.measurableSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -25788,6 +28156,14 @@
    "start": 135,
    "kind": "theorem"
   },
+  "TauCeti.mem_extremePoints_stateSpace_of_mul_mul_eq_smul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Pure.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Pure",
+   "line": 85,
+   "end": 94,
+   "start": 83,
+   "kind": "theorem"
+  },
   "TauCeti.mem_flowDomain_flowOf_iff": {
    "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Flow.Basic",
@@ -25834,6 +28210,22 @@
    "line": 161,
    "end": 164,
    "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_stateSpace_iff_exists_positiveLinearMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
+   "line": 198,
+   "end": 204,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_stateSpace_iff_map_one": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
+   "line": 413,
+   "end": 417,
+   "start": 411,
    "kind": "theorem"
   },
   "TauCeti.mem_unitDiscAut_iff": {
@@ -25898,6 +28290,54 @@
    "line": 58,
    "end": 102,
    "start": 54,
+   "kind": "theorem"
+  },
+  "TauCeti.minTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.Norm",
+   "line": 88,
+   "end": 89,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.minTensorNorm_eq_maxTensorNorm_of_continuousMap": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Basic",
+   "line": 341,
+   "end": 344,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "TauCeti.minTensorNorm_eq_norm_spatialTensorHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.Norm",
+   "line": 181,
+   "end": 189,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "TauCeti.minTensorNorm_le_maxTensorNorm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.Norm",
+   "line": 122,
+   "end": 124,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.minTensorNorm_map_le": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/CompletelyPositive.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.CompletelyPositive",
+   "line": 153,
+   "end": 158,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.minTensorNorm_tmul": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.Norm",
+   "line": 174,
+   "end": 176,
+   "start": 172,
    "kind": "theorem"
   },
   "TauCeti.modulusOfSmoothness": {
@@ -26028,6 +28468,14 @@
    "start": 155,
    "kind": "theorem"
   },
+  "TauCeti.nonUnitalGelfandStarTransform": {
+   "file": "TauCeti/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 163,
+   "end": 167,
+   "start": 160,
+   "kind": "def"
+  },
   "TauCeti.nonempty_algEquiv_of_algEquiv_matrix": {
    "file": "TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean",
    "module": "TauCeti.RingTheory.Semisimple.MatrixDivisionRing",
@@ -26082,6 +28530,30 @@
    "line": 323,
    "end": 332,
    "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.nonempty_starAlgHom_cstarMatrix_iff": {
+   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Classification.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.Classification",
+   "line": 635,
+   "end": 651,
+   "start": 632,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_apply_eq_minTensorNorm_of_injective": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Basic",
+   "line": 363,
+   "end": 368,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_apply_tmul_of_injective": {
+   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/CrossNorm.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.CrossNorm",
+   "line": 208,
+   "end": 241,
+   "start": 205,
    "kind": "theorem"
   },
   "TauCeti.norm_bochnerDualMap": {
@@ -26218,6 +28690,14 @@
    "line": 64,
    "end": 71,
    "start": 61,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_toeplitz": {
+   "file": "TauCeti/Analysis/Fourier/Hardy/Toeplitz.lean",
+   "module": "TauCeti.Analysis.Fourier.Hardy.Toeplitz",
+   "line": 421,
+   "end": 425,
+   "start": 418,
    "kind": "theorem"
   },
   "TauCeti.normalClosure_le_iff_le_of_normal": {
@@ -27219,6 +29699,14 @@
    "end": 201,
    "start": 193,
    "kind": "theorem"
+  },
+  "TauCeti.stateSpace": {
+   "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.State.Space",
+   "line": 83,
+   "end": 84,
+   "start": 80,
+   "kind": "def"
   },
   "TauCeti.stereographic'_mem_maximalAtlas": {
    "file": "TauCeti/Geometry/Manifold/Instances/Sphere.lean",
@@ -28548,12 +31036,60 @@
    "start": 368,
    "kind": "def"
   },
+  "TwoSidedIdeal.IsClosedEssential": {
+   "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Essential.lean",
+   "module": "TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Essential",
+   "line": 40,
+   "end": 41,
+   "start": 37,
+   "kind": "def"
+  },
+  "TwoSidedIdeal.IsClosedEssential.isometry_multiplierHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Ideal",
+   "line": 94,
+   "end": 97,
+   "start": 92,
+   "kind": "theorem"
+  },
   "TwoSidedIdeal.Quotient.completeSpace": {
    "file": "TauCeti/Analysis/Normed/Ring/TwoSidedIdeal.lean",
    "module": "TauCeti.Analysis.Normed.Ring.TwoSidedIdeal",
    "line": 54,
    "end": 55,
    "start": 54,
+   "kind": "instance"
+  },
+  "TwoSidedIdeal.Quotient.cstarAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 352,
+   "end": 353,
+   "start": 351,
+   "kind": "instance"
+  },
+  "TwoSidedIdeal.Quotient.mkStarAlgHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 180,
+   "end": 186,
+   "start": 179,
+   "kind": "def"
+  },
+  "TwoSidedIdeal.Quotient.mk_star": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 75,
+   "end": 77,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.Quotient.nonUnitalCStarAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 169,
+   "end": 172,
+   "start": 167,
    "kind": "instance"
   },
   "TwoSidedIdeal.Quotient.nonUnitalNormedRing": {
@@ -28588,12 +31124,92 @@
    "start": 169,
    "kind": "theorem"
   },
+  "TwoSidedIdeal.eq_bot_or_eq_top_of_forall_isClosed": {
+   "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic",
+   "line": 256,
+   "end": 262,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.exists_isQuasicentralApproximateUnit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/Quasicentral.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Quasicentral",
+   "line": 520,
+   "end": 522,
+   "start": 517,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.exists_seq_isQuasicentralApproximateUnit": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/Quasicentral.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Quasicentral",
+   "line": 644,
+   "end": 655,
+   "start": 642,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.exists_seq_monotone_tendsto_mul_tendsto_commutator_of_isSeparable": {
+   "file": "TauCeti/Analysis/CStarAlgebra/ApproximateUnit/Quasicentral.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Quasicentral",
+   "line": 607,
+   "end": 640,
+   "start": 598,
+   "kind": "theorem"
+  },
   "TwoSidedIdeal.homogeneous_span": {
    "file": "TauCeti/RingTheory/TwoSidedIdeal/Homogeneous.lean",
    "module": "TauCeti.RingTheory.TwoSidedIdeal.Homogeneous",
    "line": 45,
    "end": 59,
    "start": 43,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.isClosed_sup": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Quotient.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Quotient",
+   "line": 766,
+   "end": 769,
+   "start": 764,
+   "kind": "instance"
+  },
+  "TwoSidedIdeal.isHereditary_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 102,
+   "end": 108,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.mem_of_star_mul_self_mem_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Hereditary/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal",
+   "line": 73,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.multiplierHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Ideal",
+   "line": 40,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
+  },
+  "TwoSidedIdeal.multiplierHom_injective_iff_isClosedEssential": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Multiplier.Ideal",
+   "line": 88,
+   "end": 90,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.star_mem_of_isClosed": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Ideal",
+   "line": 110,
+   "end": 124,
+   "start": 109,
    "kind": "theorem"
   },
   "TwoSidedIdeal.topologicalClosure": {
@@ -28644,6 +31260,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "UniformSpace.Completion.instCStarModule": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Module/Completion.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Module.Completion",
+   "line": 487,
+   "end": 499,
+   "start": 485,
+   "kind": "instance"
+  },
   "UniformSpace.Completion.residueFieldRingEquiv": {
    "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",
    "module": "TauCeti.Topology.Algebra.ValuativeRel.Completion",
@@ -28651,6 +31275,94 @@
    "end": 166,
    "start": 164,
    "kind": "def"
+  },
+  "Unitary.exists_map_eq_of_mem_pathComponentOne": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Unitary/Lift.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Unitary.Lift",
+   "line": 61,
+   "end": 78,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Unitary.joined_one_of_finite_spectrum": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 153,
+   "end": 161,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Unitary.joined_toUnits_iff": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Cartan.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan",
+   "line": 173,
+   "end": 175,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "Unitization.norm_rightAction_eq_norm": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Unitization.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Unitization",
+   "line": 67,
+   "end": 73,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Units.continuous_polarUnitary": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Continuity.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Continuity",
+   "line": 48,
+   "end": 59,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Units.isStrictlyPositive_sqrt_star_mul": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Basic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic",
+   "line": 133,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Units.joined_polarUnitary": {
+   "file": "TauCeti/Analysis/CStarAlgebra/Unitary/Polar.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.Unitary.Polar",
+   "line": 65,
+   "end": 80,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Units.polarUnitary": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Basic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic",
+   "line": 139,
+   "end": 148,
+   "start": 137,
+   "kind": "def"
+  },
+  "Units.polarUnitary_mul_eq_mul_polarUnitary_of_mul_star_eq": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Basic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic",
+   "line": 329,
+   "end": 342,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "Units.polarUnitary_mul_sqrt_star_mul": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Basic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic",
+   "line": 207,
+   "end": 211,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "Units.polarUnitary_toUnits": {
+   "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar/Basic.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic",
+   "line": 252,
+   "end": 253,
+   "start": 250,
+   "kind": "theorem"
   },
   "UpperHalfPlane.analyticOnNhd_discCoordinateHomeomorph_symm": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DiscCoordinate.lean",
@@ -29164,6 +31876,534 @@
    "start": 78,
    "kind": "theorem"
   },
+  "VonNeumannAlgebra.IsCyclic": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Cyclic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Cyclic",
+   "line": 35,
+   "end": 36,
+   "start": 34,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.IsFactor": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 36,
+   "end": 38,
+   "start": 34,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.IsFactor.projectionSubequivalent_or": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Comparison.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Comparison",
+   "line": 257,
+   "end": 264,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.IsFactor.spatialTensor": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 637,
+   "end": 640,
+   "start": 636,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.IsFinite": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Finite.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Finite",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.IsFinite.of_tracial": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Finite.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Finite",
+   "line": 73,
+   "end": 79,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.IsNormalFunctional": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/NormalFunctional.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional",
+   "line": 43,
+   "end": 49,
+   "start": 40,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.IsSeparating": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Cyclic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Cyclic",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.IsTracialState": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Finite.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Finite",
+   "line": 39,
+   "end": 45,
+   "start": 37,
+   "kind": "structure"
+  },
+  "VonNeumannAlgebra.NormalTrace": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Trace.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Trace",
+   "line": 48,
+   "end": 62,
+   "start": 46,
+   "kind": "structure"
+  },
+  "VonNeumannAlgebra.NormalTrace.Faithful": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Trace.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Trace",
+   "line": 129,
+   "end": 129,
+   "start": 128,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.NormalTrace.Semifinite": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Trace.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Trace",
+   "line": 133,
+   "end": 134,
+   "start": 131,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.Projection.coe_iInf": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic",
+   "line": 504,
+   "end": 507,
+   "start": 502,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.Projection.coe_iSup": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic",
+   "line": 511,
+   "end": 516,
+   "start": 509,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.Projection.isClosed_leftIdeal": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Ideal",
+   "line": 193,
+   "end": 208,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.Projection.tendsto_toPointwiseConvergenceCLM_iSup_of_monotone": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/StrongConvergence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence",
+   "line": 71,
+   "end": 77,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.ProjectionEquivalent": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 72,
+   "end": 73,
+   "start": 70,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.ProjectionEquivalent.add": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 160,
+   "end": 183,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.ProjectionEquivalent.centralSupport_eq": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 186,
+   "end": 207,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.ProjectionSubequivalent": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 262,
+   "end": 263,
+   "start": 260,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.ProjectionSubequivalent.refl": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 311,
+   "end": 312,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.ProjectionSubequivalent.trans": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 320,
+   "end": 326,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.adjoin_range_borelCalculus": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
+   "line": 178,
+   "end": 182,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.borelCalculus_mem": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
+   "line": 163,
+   "end": 166,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.centralSupport": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 64,
+   "end": 65,
+   "start": 62,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.centralSupport_eq_starProjection_closure_span": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 288,
+   "end": 324,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.centralSupport_le_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 123,
+   "end": 127,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.centralSupport_mono": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 152,
+   "end": 154,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.centralSupport_mul_centralSupport_eq_zero_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 346,
+   "end": 370,
+   "start": 344,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.closure_span_isStarProjection": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
+   "line": 206,
+   "end": 221,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.coe_multiplicationAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Multiplication/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic",
+   "line": 241,
+   "end": 245,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.coe_spatialTensor_bot_right": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 419,
+   "end": 434,
+   "start": 418,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.commutant_multiplicationAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Multiplication/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic",
+   "line": 124,
+   "end": 136,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.commutant_spatialTensor_bot_right": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 396,
+   "end": 401,
+   "start": 395,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.commutant_spatialTensor_top_right": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 373,
+   "end": 386,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.existsUnique_eq_leftIdeal": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Ideal",
+   "line": 273,
+   "end": 277,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.existsUnique_isCentralProjection_eq_leftIdeal": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Ideal",
+   "line": 297,
+   "end": 302,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.exists_isCentralProjection_projectionSubequivalent": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Comparison.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Comparison",
+   "line": 206,
+   "end": 253,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.exists_projectionEquivalent_of_centralSupport_mul_ne_zero": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Comparison.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Comparison",
+   "line": 69,
+   "end": 87,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.inlSpatialTensorBotEquiv": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 445,
+   "end": 450,
+   "start": 444,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.isCentralProjection_centralSupport": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/CentralSupport.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport",
+   "line": 86,
+   "end": 88,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isFactor_commutant_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 84,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isFactor_iff_inf_commutant_eq_bot": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 69,
+   "end": 76,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isFactor_spatialTensor_iff": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 627,
+   "end": 635,
+   "start": 625,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isFactor_top": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Factor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Factor",
+   "line": 89,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isMulCommutative_iff_le_commutant": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Lattice.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Lattice",
+   "line": 240,
+   "end": 243,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isMulCommutative_of_commutant_eq_self": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Lattice.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Lattice",
+   "line": 247,
+   "end": 248,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isNormalFunctional_innerLinearMap": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/NormalFunctional.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional",
+   "line": 92,
+   "end": 96,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.isSeparating_iff_isCyclic_commutant": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Cyclic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Cyclic",
+   "line": 130,
+   "end": 132,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.leftIdealOrderIso": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Ideal",
+   "line": 282,
+   "end": 288,
+   "start": 280,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.modulus_mem": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Modulus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Modulus",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.modulus_mem_adjoin": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Modulus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Modulus",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.multiplicationAlgebra": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Multiplication/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.multiplicationLinearIsometryEquiv": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Multiplication/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic",
+   "line": 289,
+   "end": 292,
+   "start": 287,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.multiplicationStarAlgEquiv": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Multiplication/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic",
+   "line": 264,
+   "end": 265,
+   "start": 262,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.parallelogram_projectionEquivalent": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 364,
+   "end": 384,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.polarFactor_mem": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Polar.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Polar",
+   "line": 60,
+   "end": 62,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.polarFactor_mem_adjoin": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Polar.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Polar",
+   "line": 51,
+   "end": 56,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.projectionEquivalent_orthogonal_ker_topologicalClosure_range": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Equivalence.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence",
+   "line": 356,
+   "end": 360,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.spatialTensor": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 56,
+   "end": 59,
+   "start": 53,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.spatialTensor_commutant_le_commutant_spatialTensor": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 323,
+   "end": 333,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.spatialTensor_top_top": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/SpatialTensor.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.SpatialTensor",
+   "line": 415,
+   "end": 417,
+   "start": 414,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.spectralPVM_proj_mem_adjoin": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/BorelCalculus.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus",
+   "line": 155,
+   "end": 158,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.starProjection_iInf_mem": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic",
+   "line": 188,
+   "end": 200,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.starProjection_topologicalClosure_iSup_mem": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Basic.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic",
+   "line": 204,
+   "end": 214,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.twoSidedIdealOrderIso": {
+   "file": "TauCeti/Analysis/VonNeumannAlgebra/Ideal.lean",
+   "module": "TauCeti.Analysis.VonNeumannAlgebra.Ideal",
+   "line": 307,
+   "end": 320,
+   "start": 305,
+   "kind": "def"
+  },
   "WeakDual.CharacterSpace.instLocallyCompactSpace": {
    "file": "TauCeti/Analysis/Normed/Algebra/Character/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Algebra.Character.Basic",
@@ -29210,6 +32450,14 @@
    "line": 73,
    "end": 93,
    "start": 70,
+   "kind": "theorem"
+  },
+  "WeakDual.norm_apply_sq_le_mul_of_map_nonneg": {
+   "file": "TauCeti/Analysis/CStarAlgebra/PositiveLinearFunctional/Basic.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic",
+   "line": 419,
+   "end": 422,
+   "start": 417,
    "kind": "theorem"
   },
   "WeierstrassCurve.Affine.CoordinateRing.XYIdeal_isMaximal_of_equation": {
@@ -30396,6 +33644,22 @@
    "start": 162,
    "kind": "theorem"
   },
+  "lp.QuotientC0.instCStarAlgebra": {
+   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.BoundedProduct",
+   "line": 206,
+   "end": 207,
+   "start": 204,
+   "kind": "instance"
+  },
+  "lp.QuotientC0.norm_mk": {
+   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.BoundedProduct",
+   "line": 239,
+   "end": 242,
+   "start": 237,
+   "kind": "theorem"
+  },
   "lp.adjoint_rightShift": {
    "file": "TauCeti/Analysis/Normed/Lp/Shift.lean",
    "module": "TauCeti.Analysis.Normed.Lp.Shift",
@@ -30418,6 +33682,30 @@
    "line": 311,
    "end": 312,
    "start": 309,
+   "kind": "def"
+  },
+  "lp.c0Ideal": {
+   "file": "TauCeti/Analysis/Normed/Lp/C0Ideal.lean",
+   "module": "TauCeti.Analysis.Normed.Lp.C0Ideal",
+   "line": 57,
+   "end": 72,
+   "start": 55,
+   "kind": "def"
+  },
+  "lp.c0Sum": {
+   "file": "TauCeti/Analysis/CStarAlgebra/C0DirectSum.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.C0DirectSum",
+   "line": 64,
+   "end": 65,
+   "start": 61,
+   "kind": "def"
+  },
+  "lp.c0SumSingle": {
+   "file": "TauCeti/Analysis/CStarAlgebra/C0DirectSum.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.C0DirectSum",
+   "line": 170,
+   "end": 176,
+   "start": 169,
    "kind": "def"
   },
   "lp.dense_setOf_finite_support": {
@@ -30452,6 +33740,22 @@
    "start": 81,
    "kind": "theorem"
   },
+  "lp.evalNonUnitalStarAlgHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.BoundedProduct",
+   "line": 74,
+   "end": 80,
+   "start": 72,
+   "kind": "def"
+  },
+  "lp.evalNonUnitalStarAlgHom_comp_liftNonUnitalStarAlgHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.BoundedProduct",
+   "line": 149,
+   "end": 152,
+   "start": 147,
+   "kind": "theorem"
+  },
   "lp.hasSum_single_of_tendsto_cofinite": {
    "file": "TauCeti/Analysis/Normed/Lp/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Lp.Basic",
@@ -30476,6 +33780,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "lp.isClosed_c0Sum": {
+   "file": "TauCeti/Analysis/CStarAlgebra/C0DirectSum.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.C0DirectSum",
+   "line": 73,
+   "end": 74,
+   "start": 72,
+   "kind": "instance"
+  },
   "lp.isClosed_setOf_tendsto_norm": {
    "file": "TauCeti/Analysis/Normed/Lp/VanishingAtInfinity.lean",
    "module": "TauCeti.Analysis.Normed.Lp.VanishingAtInfinity",
@@ -30499,6 +33811,14 @@
    "end": 226,
    "start": 221,
    "kind": "theorem"
+  },
+  "lp.liftNonUnitalStarAlgHom": {
+   "file": "TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean",
+   "module": "TauCeti.Analysis.CStarAlgebra.BoundedProduct",
+   "line": 133,
+   "end": 139,
+   "start": 129,
+   "kind": "def"
   },
   "lp.mapCLM_single": {
    "file": "TauCeti/Analysis/Normed/Lp/MapCLM.lean",
@@ -30530,6 +33850,14 @@
    "line": 178,
    "end": 184,
    "start": 176,
+   "kind": "theorem"
+  },
+  "lp.norm_mk_c0Ideal": {
+   "file": "TauCeti/Analysis/Normed/Lp/C0Ideal.lean",
+   "module": "TauCeti.Analysis.Normed.Lp.C0Ideal",
+   "line": 112,
+   "end": 163,
+   "start": 110,
    "kind": "theorem"
   },
   "lp.not_isShrinking_toSchauderBasis_unconditionalBasis_one": {
