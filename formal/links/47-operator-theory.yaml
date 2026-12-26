@@ -1446,7 +1446,9 @@ thm:logarithm-operator-monotone:
       elements. The function λ log λ is not treated.
     checked: 2026-12-25
 
-# 08 to 12: strongly continuous semigroups and groups of operators
+# Singular values, approximation numbers, and ideals of operators (pages 13 to 17)
+
+# 13-approximation-numbers
 
 thm:compact-self-adjoint-spectral-theorem:
   - decl: [LinearMap.IsSymmetric.conj_eigenvalue_eq_self, LinearMap.IsSymmetric.orthogonalFamily_eigenspaces, ContinuousLinearMap.finite_dimensional_eigenspace, ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero, ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot]
@@ -1979,6 +1981,8 @@ prop:gelfand-kolmogorov-numbers:
       The first five declarations are (1), and the last two are (2). In the code the two s-number
       sequences are defined for all normed spaces.
     checked: 2026-12-26
+
+# 08 to 12: strongly continuous semigroups and groups of operators
 
 def:strongly-continuous-semigroup:
   - decl:
