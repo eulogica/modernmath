@@ -321,7 +321,7 @@ substitution of variables; Billingsley has the limits of sets for measures of to
 elementary part of the first moment method of combinatorics and probability theory, where one finds an object with a small or a large
 value by computing a mean. {prf:ref}`prop-intersectivity` goes back to a theorem of Bergelson of 1985
 (Theorem 1.1 of {cite}`Bergelson1985`), as Moreira, Richter, and Robertson report; their short proof is the one in the text
-(Lemma 2.3 of {cite}`MoreiraRichterRobertson2019`).
+(Lemma 2.3 of {cite}`MoreiraRichterRobertson2019`). We have not seen the paper of 1985.
 
 % formalisation-note
 
