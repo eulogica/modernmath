@@ -1,5 +1,5 @@
 ---
-description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, orientations and fundamental classes, simplicial volume, and relative CW complexes."
+description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, orientations and fundamental classes, simplicial volume, hyperbolic manifolds, and relative CW complexes."
 ---
 
 (sec-about-manifolds-and-cell-complexes)=
@@ -11,7 +11,10 @@ topology, [covering maps](#sec-covering-maps), [the lifting of paths, homotopies
 covering maps, with the action of the fundamental group on the fibres, and the
 [covering maps that come from group actions](#sec-deck-transformations), with deck transformations and the fundamental
 groups of orbit spaces. In the sub-area 57Nxx Topological manifolds they treat [orientations, fundamental classes, degrees of maps, and
-connected sums](#sec-orientations-and-fundamental-classes), and the [simplicial volume](#sec-simplicial-volume) of closed manifolds.
+connected sums](#sec-orientations-and-fundamental-classes), the [simplicial volume](#sec-simplicial-volume) of closed manifolds, and
+[hyperbolic manifolds](#sec-hyperbolic-manifolds) as quotients of hyperbolic space by discrete groups.
+In the sub-area 57Kxx Low-dimensional topology in specific dimensions they treat the [rigidity and the volume of hyperbolic
+manifolds](#sec-hyperbolic-rigidity-volume).
 In the sub-area 57Qxx PL-topology they treat [relative CW complexes](#sec-relative-cw-complexes), with their
 cells, subcomplexes, and skeletons, and the attaching of cells.
 Permanent tags assigned in this area begin with ZB.
@@ -24,6 +27,8 @@ with its sub-areas and subjects.
 Homotopies, the fundamental group, and the higher homotopy groups are treated in the area of
 [algebraic topology](#sec-about-algebraic-topology), which has a page on [the fundamental group of the circle](#sec-fundamental-group-circle).
 Homotopies of maps on CW complexes are treated [in the same area](#sec-homotopy-groups).
+[Hyperbolic space](#sec-hyperbolic-space-riemannian) is treated in the area Geometry, and [Riemannian manifolds](#sec-riemannian-manifolds) in the area
+Differential geometry.
 [Properly discontinuous actions](#sec-properly-discontinuous-actions) are treated in the area of topological groups.
 
 ```{toctree}
