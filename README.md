@@ -41,7 +41,8 @@ can be compared before one is chosen:
   [plasTeX](https://github.com/plastex/plastex) and Patrick Massot's
   dependency-graph plugin, plus a PDF. Every statement has a permanent
   four-character tag (Stacks project style), a tag page with its dependencies
-  and its proof tree, and a node in the dependency graph.
+  and its proof tree, and a node in the dependency graph. Every page has a permanent
+  tag with its MSC2020 code and a keyword, such as `05C35+triangle-removal-lemma`.
 * `myst/`: MyST Markdown source, built into the website with mystmd and
   checked with Sphinx, myst-parser, and sphinx-proof. Cross-references show a
   preview when you hover over them.
@@ -70,11 +71,13 @@ name in both; the list of pages is the table of contents of the website.
 | Functional analysis | [Normed and Banach spaces](https://modernmath.com/functional-analysis/normed-spaces/) and [classical sequence spaces](https://modernmath.com/functional-analysis/classical-sequence-spaces/) |
 | Categories and logic | [Categories](https://modernmath.com/category-theory/categories/), [standard Borel spaces](https://modernmath.com/mathematical-logic/standard-borel-spaces/), and [infinitary logic](https://modernmath.com/mathematical-logic/infinitary-logic/) |
 
-For a citation or a reading list, link directly to the page or to the
-statement's permanent tag. For example, the
+For a citation or a reading list, link to the permanent tag of the page or of the
+statement. For example, the page
+[05C35+triangle-removal-lemma](https://modernmath.com/latex/tag/05C35+triangle-removal-lemma.html)
+is cited by its MSC2020 code and its keyword, and the
 [characterisation of profinite groups (701W)](https://modernmath.com/latex/tag/701W.html)
-gives its hypotheses, source references, and links to the proof and its
-dependencies. The [Lean formalisation index](https://modernmath.com/latex/formalisation.html)
+by its four characters. The tag page of a statement gives its hypotheses, source
+references, and links to the proof and its dependencies. The [Lean formalisation index](https://modernmath.com/latex/formalisation.html)
 links ModernMath statements to the corresponding Mathlib declarations.
 
 ## Building locally
@@ -110,7 +113,7 @@ Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the pages in `latex
 `myst/`, the figures in `figures/`, the [PDF](https://modernmath.com/latex/modernmath.pdf),
 the Markdown copies, and the [data of the statements](https://modernmath.com/data/statements.json).
 Anyone may copy, share, and adapt them, for any purpose, with credit: name ModernMath and its
-editor, LogicArtificialis, link to the page (or to the tag of the statement) and to the
+editor, LogicArtificialis, link to the page (or to its tag or that of the statement) and to the
 licence, and say whether you changed anything. For example:
 
 > "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,

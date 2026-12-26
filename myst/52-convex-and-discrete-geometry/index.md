@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, and Jensen's inequality."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -12,8 +12,21 @@ with W.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+*52Axx General convexity* treats [convex sets, convex hulls, and convex combinations](#sec-convex-sets), [Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly), and [convex functions with Jensen's inequality](#sec-convex-functions). The extreme points of compact convex sets in topological
+vector spaces are on [](#sec-extreme-points).
+
+**Conventions.** Semirings and semimodules are those of {prf:ref}`def-semiring`
+and {prf:ref}`def-semimodule`, and a semimodule is a left semimodule. The product of a scalar $a$ and
+an element $x$ of a semimodule is written $a\cdot x$. The semimodules over a field are its vector
+spaces, because $(-1)\cdot x$ is an additive inverse of $x$. A semiring with a partial order is a
+semiring together with any partial order on it, which need not be compatible with the operations.
+An ordered field is that of {prf:ref}`def-ordered-field`, and its order is total.
+Ordered vector spaces over an ordered field are those of {prf:ref}`def-ordered-vector-space`,
+and their order need not be total. The dimension of a vector
+space is that of {prf:ref}`def-dimension`. The convex hull of a set $s$ is written
+$\operatorname{conv}_K(s)$.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +34,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Minkowski studied convex bodies in his book on the geometry of numbers of 1896
+(Section 52, pp. 200–201 of {cite}`Minkowski1896`), and Jensen introduced convex functions in 1905
+(Preface of {cite}`Krantz2015`). In 1907 Carathéodory determined the smallest convex body that contains a certain
+curve, with a bound for the number of points in the convex combinations (pp. 109–110 of {cite}`Caratheodory1907b`).
+In 1921 Radon published the first proof of a theorem on common points of convex sets that Helly had found
+before the First World War {cite:p}`Radon1921`, and Helly published his own proof in 1923 {cite:p}`Helly1923`.
 
 % formalisation-note
 

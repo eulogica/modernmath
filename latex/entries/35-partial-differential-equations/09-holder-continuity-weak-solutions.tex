@@ -28,17 +28,17 @@ change from one inequality to the next. The behaviour of solutions near the boun
 \uses{def:sobolev-space, prop:positive-part-gradient}
 \origin{\cite[\S~1, p.~24]{DeGiorgi1957} (for $u$ and $-u$ together, with balls in place of test functions, and with $\nu=0$)}
 Let $\mu,\nu\ge0$ and $k\in\mathbb{R}$. A function $u\in H^1(\Omega)$ satisfies \emph{Caccioppoli's inequality above the level} $k$ with the constants $\mu$ and $\nu$ if for all $l\ge k$ and all test functions $\zeta$ on $\Omega$
-\[
-\int_\Omega\zeta^2\,|\nabla(u-l)^+|^2\,dx\le\mu\int_\Omega|\nabla\zeta|^2\,\bigl((u-l)^+\bigr)^2\,dx+\nu\int_\Omega\zeta^2\,(u-l)^+(u-k)^+\,dx.\tag{1}
-\]
+\begin{equation}\label{eq:caccioppoli-levels}
+\int_\Omega\zeta^2\,|\nabla(u-l)^+|^2\,dx\le\mu\int_\Omega|\nabla\zeta|^2\,\bigl((u-l)^+\bigr)^2\,dx+\nu\int_\Omega\zeta^2\,(u-l)^+(u-k)^+\,dx.
+\end{equation}
 The \emph{De Giorgi class} $\mathrm{DG}^+(\Omega;\mu,\nu)$ is the set of the functions $u\in H^1(\Omega)$ that satisfy this inequality above every level $k\in\mathbb{R}$, and $\mathrm{DG}(\Omega;\mu,\nu)$ is the set of the functions $u$ such that $u$ and $-u$ belong to $\mathrm{DG}^+(\Omega;\mu,\nu)$.
 \end{definition}
 
-For $l=k$ the last integral in (1) is $\int_\Omega\zeta^2((u-k)^+)^2\,dx$. Since $(u-l)^+\le(u-k)^+$ for $l\ge k$, a function belongs to $\mathrm{DG}^+(\Omega;\mu,\nu)$ if and only if it satisfies (1) for all $l=k\in\mathbb{R}$. If a function satisfies (1) on $\Omega$, its restriction to a smaller open set satisfies (1) there. For a ball $B_R\subseteq\Omega$ and
-$0<r<R$ there is a test function $\zeta$ with $0\le\zeta\le1$ that is $1$ on $B_r$ and vanishes outside a compact subset of $B_R$, with $|\nabla\zeta|\le2/(R-r)$. So (1) gives
-\[
-\int_{B_r}|\nabla(u-k)^+|^2\,dx\le\Bigl(\frac{4\mu}{(R-r)^2}+\nu\Bigr)\int_{B_R}\bigl((u-k)^+\bigr)^2\,dx\tag{2}
-\]
+For $l=k$ the last integral in \eqref{eq:caccioppoli-levels} is $\int_\Omega\zeta^2((u-k)^+)^2\,dx$. Since $(u-l)^+\le(u-k)^+$ for $l\ge k$, a function belongs to $\mathrm{DG}^+(\Omega;\mu,\nu)$ if and only if it satisfies \eqref{eq:caccioppoli-levels} for all $l=k\in\mathbb{R}$. If a function satisfies \eqref{eq:caccioppoli-levels} on $\Omega$, its restriction to a smaller open set satisfies \eqref{eq:caccioppoli-levels} there. For a ball $B_R\subseteq\Omega$ and
+$0<r<R$ there is a test function $\zeta$ with $0\le\zeta\le1$ that is $1$ on $B_r$ and vanishes outside a compact subset of $B_R$, with $|\nabla\zeta|\le2/(R-r)$. So \eqref{eq:caccioppoli-levels} gives
+\begin{equation}\label{eq:caccioppoli-levels-balls}
+\int_{B_r}|\nabla(u-k)^+|^2\,dx\le\Bigl(\frac{4\mu}{(R-r)^2}+\nu\Bigr)\int_{B_R}\bigl((u-k)^+\bigr)^2\,dx
+\end{equation}
 if $u$ satisfies Caccioppoli's inequality above the level $k$. The left-hand side is the integral of $|\nabla u|^2$ over the part of $B_r$ where $u>k$.
 
 \begin{proposition}[Weak subsolutions]\label{prop:weak-subsolutions-de-giorgi}
@@ -62,7 +62,7 @@ and~\ref{prop:sobolev-zero-boundary}(2)). Where $w>0$ we have $\nabla u=\nabla w
 &\le\frac\lambda2\int_\Omega\zeta^2|\nabla w|^2\,dx+\frac{4\Lambda^2}\lambda\int_\Omega|\nabla\zeta|^2w^2\,dx+\frac{\beta^2}\lambda\int_\Omega\zeta^2w^2\,dx.
 \end{aligned}
 \]
-All these integrals are finite, so we can subtract the first term of the last line. This gives (1) with $l=k$, and so also with any $l\ge k$, where the same inequality holds for $(u-l)^+$ and $(u-l)^+\le(u-k)^+$. If $c=0$ and $u$ is a weak solution, then $Lu\le0$ and $L(-u)\le0$.
+All these integrals are finite, so we can subtract the first term of the last line. This gives \eqref{eq:caccioppoli-levels} with $l=k$, and so also with any $l\ge k$, where the same inequality holds for $(u-l)^+$ and $(u-l)^+\le(u-k)^+$. If $c=0$ and $u$ is a weak solution, then $Lu\le0$ and $L(-u)\le0$.
 \end{proof}
 
 \subsection{Local boundedness}
@@ -89,7 +89,7 @@ Let $\zeta_j$ be a test function with $0\le\zeta_j\le1$ that is $1$ on $B_{r_{j+
 \[
 (u-k)^+\le w_j+d\le(1+2^{j+1})\,w_j\le2^{j+2}w_j.
 \]
-So (1) with $l=k_{j+1}$ gives
+So \eqref{eq:caccioppoli-levels} with $l=k_{j+1}$ gives
 \[
 \begin{aligned}
 \int_{B_R}|\nabla v|^2\,dx&\le2\int_\Omega\zeta_j^2\,|\nabla w_{j+1}|^2\,dx+2\int_\Omega|\nabla\zeta_j|^2\,w_{j+1}^2\,dx\\
@@ -106,14 +106,14 @@ and so, because $|B_R|^{2/n}=\omega_n^{2/n}R^2$,
 Y_{j+1}\le C_1\,T\,16^j\,Y_j^{1+1/n}\qquad\text{for all }j\ge0,
 \]
 where $C_1\ge1$ depends only on $n$. Suppose that
-\[
-Y_0\le(C_1T)^{-n}\,16^{-n^2}.\tag{3}
-\]
+\begin{equation}\label{eq:de-giorgi-start}
+Y_0\le(C_1T)^{-n}\,16^{-n^2}.
+\end{equation}
 Then $Y_j\le16^{-nj}\,Y_0$ for all $j$. This is clear for $j=0$, and if it holds for $j$, then
 \[
 Y_{j+1}\le C_1T\,16^j\,16^{-(n+1)j}\,Y_0^{1+1/n}=16^{-nj}\,Y_0\cdot C_1T\,Y_0^{1/n}\le16^{-n(j+1)}\,Y_0.
 \]
-So $Y_j\to0$. As $(u-k-d)^+\le w_j$ for all $j$, the integral of $((u-k-d)^+)^2$ over $B_{R/2}$ vanishes, and $u\le k+d$ almost everywhere on $B_{R/2}$. Since $Y_0=d^{-2}I$, condition (3) holds if $I=0$, for every $d>0$, and otherwise for $d=(C_1T)^{n/2}\,16^{n^2/2}\,I^{1/2}$. This proves the theorem.
+So $Y_j\to0$. As $(u-k-d)^+\le w_j$ for all $j$, the integral of $((u-k-d)^+)^2$ over $B_{R/2}$ vanishes, and $u\le k+d$ almost everywhere on $B_{R/2}$. Since $Y_0=d^{-2}I$, condition \eqref{eq:de-giorgi-start} holds if $I=0$, for every $d>0$, and otherwise for $d=(C_1T)^{n/2}\,16^{n^2/2}\,I^{1/2}$. This proves the theorem.
 \end{proof}
 
 The constant does not depend on the radius of the ball if $\nu=0$. For $n\ge2$ the function $\log\log(4/|x|)$ on the unit ball belongs to $H^1$, but it is not bounded near $0$ (Example~\ref{ex:log-log-sobolev}(1)). So it does not satisfy Caccioppoli's inequality above any level, whatever the constants are.
@@ -219,7 +219,7 @@ We can assume that $k<M$. For $j\ge0$ let $k_j=M-2^{-j}(M-k)$ and $w_j=(u-k_j)^+
 \[
 E_j=\{x\in B_R:u(x)\ge k_j\}\qquad\text{and}\qquad D_j=\{x\in B_R:k_j<u(x)<k_{j+1}\}.
 \]
-On $B_{2R}$ we have $w_j\le2^{-j}(M-k)$. So (2) for the radii $R$ and $2R$ gives
+On $B_{2R}$ we have $w_j\le2^{-j}(M-k)$. So \eqref{eq:caccioppoli-levels-balls} for the radii $R$ and $2R$ gives
 \[
 \int_{B_R}|\nabla w_j|^2\,dx\le\Bigl(\frac{4\mu}{R^2}+\nu\Bigr)\int_{B_{2R}}w_j^2\,dx\le\frac{4T}{R^2}\,4^{-j}(M-k)^2\,|B_{2R}|.
 \]
@@ -284,19 +284,19 @@ In particular $u$ is $\alpha$-Hölder on every compact subset of $\Omega$.
 \begin{proof}
 \uses{thm:oscillation-decay, thm:de-giorgi-local-boundedness, prop:weak-subsolutions-de-giorgi}
 (1) Let $T=2+\mu$, and let $\alpha$ be the number of Theorem~\ref{thm:oscillation-decay}. Let $x\in\Omega$ and $R>0$ be such that $B_R(x)\subseteq\Omega$ and $\nu R^2\le1$, and let $N=R^{-n/2}\|u\|_2$. By Theorems~\ref{thm:oscillation-decay}(2) and~\ref{thm:de-giorgi-local-boundedness}
-\[
+\begin{equation}\label{eq:interior-oscillation-power}
 \begin{aligned}
 \operatorname{osc}_{B_r(x)}u&\le C\,\Bigl(\frac rR\Bigr)^\alpha N&&\text{for }0<r\le\frac R2,\\
 |u|&\le CN&&\text{almost everywhere on }B_{R/2}(x).
-\end{aligned}\tag{4}
-\]
+\end{aligned}
+\end{equation}
 There are countably many balls with rational centres and radii whose closures lie in $\Omega$. So there is a null set $Z\subseteq\Omega$ such that for each such ball $B'$ the values of $u$ on $B'\setminus Z$ lie between the essential infimum and the essential supremum of $u$ on $B'$. Any two points $y,z\in B_r(x)$ lie in such a ball $B'\subseteq B_r(x)$, if $r<R$. So
-\[
-|u(y)-u(z)|\le\operatorname{osc}_{B_r(x)}u\qquad\text{for all }y,z\in B_r(x)\setminus Z.\tag{5}
-\]
-By (4) the right-hand side tends to $0$ for $r\to0$. So the restriction of $u$ to the dense subset $\Omega\setminus Z$ of $\Omega$ has a limit at every point of $\Omega$. These limits define a continuous function on $\Omega$ that is equal to $u$ on $\Omega\setminus Z$, and (5) holds for this function and all $y,z\in B_r(x)$.
+\begin{equation}\label{eq:oscillation-off-null-set}
+|u(y)-u(z)|\le\operatorname{osc}_{B_r(x)}u\qquad\text{for all }y,z\in B_r(x)\setminus Z.
+\end{equation}
+By \eqref{eq:interior-oscillation-power} the right-hand side tends to $0$ for $r\to0$. So the restriction of $u$ to the dense subset $\Omega\setminus Z$ of $\Omega$ has a limit at every point of $\Omega$. These limits define a continuous function on $\Omega$ that is equal to $u$ on $\Omega\setminus Z$, and \eqref{eq:oscillation-off-null-set} holds for this function and all $y,z\in B_r(x)$.
 
-Let $x,y\in K$. The first inequality follows from (4). For the second let $\varrho=|x-y|>0$. If $\varrho<\frac R4$, then (5) and (4) for $r=2\varrho$ give $|u(x)-u(y)|\le C(2\varrho/R)^\alpha N$. If $\varrho\ge\frac R4$, then $|u(x)-u(y)|\le2CN\le2C(4\varrho/R)^\alpha N$. A compact set $K\subseteq\Omega$ has a positive distance from the complement of $\Omega$, so there is a suitable $R$.
+Let $x,y\in K$. The first inequality follows from \eqref{eq:interior-oscillation-power}. For the second let $\varrho=|x-y|>0$. If $\varrho<\frac R4$, then \eqref{eq:oscillation-off-null-set} and \eqref{eq:interior-oscillation-power} for $r=2\varrho$ give $|u(x)-u(y)|\le C(2\varrho/R)^\alpha N$. If $\varrho\ge\frac R4$, then $|u(x)-u(y)|\le2CN\le2C(4\varrho/R)^\alpha N$. A compact set $K\subseteq\Omega$ has a positive distance from the complement of $\Omega$, so there is a suitable $R$.
 
 (2) By Proposition~\ref{prop:weak-subsolutions-de-giorgi}(1) the function $u$ belongs to $\mathrm{DG}(\Omega;\mu,\nu)$ with $\mu=8\Lambda^2/\lambda^2$ and $\nu=2\beta^2/\lambda^2$. If $\beta R\le\lambda$, then $\nu R^2\le2$, and we use the proof of (1) with $T=3+\mu$.
 \end{proof}

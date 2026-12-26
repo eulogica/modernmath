@@ -4,12 +4,14 @@
 Adds, on top of plasTeX + plastexdepgraph:
   * a permanent-tag badge on every tagged page, section and statement, and in the heading
     of a page its label, as "Page 18A05.1" (name_pages());
-  * one page per tag, tag/XXXX.html: the statement, what it uses and what uses
-    it (in its statement or in its proof), its proof tree, and how to cite it.
-    The proof tree of a definition or result draws everything it rests on,
-    directly or through other statements, as declared with \\uses in the
-    statements and their proofs, together with the results of other works
-    that these statements and proofs cite with a precise locator;
+  * one page per tag, tag/XXXX.html, or for a page tag/<code>+<keyword>.html
+    (page_tags.py), to which its four-character tag and the tags it had before
+    forward: the statement, what it uses and what uses it (in its statement or in
+    its proof), its proof tree, and how to cite it. The proof tree of a definition
+    or result draws everything it rests on, directly or through other statements,
+    as declared with \\uses in the statements and their proofs, together with the
+    results of other works that these statements and proofs cite with a precise
+    locator;
   * tags.html, an index of all tags with a lookup box;
   * graph.html, a static dependency graph (SVG drawn by Graphviz at build
     time, so it needs no WebAssembly in the browser);
@@ -52,7 +54,9 @@ from bs4 import BeautifulSoup
 
 import dates
 import layout
+import legacy_pages
 import menu
+import page_tags
 import proof_tree_page
 import site_map
 import status as result_status
@@ -86,6 +90,8 @@ CSS = """
   border-radius:3px;font:600 .75em/1.6 ui-monospace,Menlo,Consolas,monospace;color:#2e4a6b;
   text-decoration:none;vertical-align:.15em;background:#f3f6fa}
 .tag-badge:hover{background:#2e4a6b;color:#fff}
+/* The tag of a page, longer than the others: small, on a line of its own under the title. */
+h1>.tag-badge{display:table;margin:.7em 0 .2em;font-size:.4em;white-space:normal;overflow-wrap:anywhere}
 .tag-page .context{color:#555;margin:.2em 0 1.2em}
 .tag-page h2{font-size:1.05em;margin:1.6em 0 .4em}
 .tag-page .cite-as{background:#f6f6f2;border-left:3px solid #b9b39a;padding:.6em .9em;font-size:.95em}
@@ -93,7 +99,9 @@ CSS = """
 .tag-index th,.tag-index td{text-align:left;padding:.35em .6em;border-bottom:1px solid #e3e3e3;vertical-align:top}
 .tag-index td:first-child{white-space:nowrap}
 .tag-lookup{margin:1em 0 1.5em}
-.tag-lookup input{font:1em ui-monospace,Menlo,Consolas,monospace;width:6em;padding:.3em .4em;text-transform:uppercase}
+.tag-lookup input{font:1em ui-monospace,Menlo,Consolas,monospace;width:22em;max-width:100%;box-sizing:border-box;padding:.3em .4em}
+.tag-lookup output{display:block;margin-top:.5em}
+.page-tags td:first-child{white-space:normal;overflow-wrap:break-word}
 .tag-lookup button{padding:.3em .8em}
 .graph-wrap{overflow:auto;border:1px solid #e3e3e3;background:#fff;padding:.5em}
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}
@@ -1099,6 +1107,12 @@ def main():
                 kind, num, title = describe(el)
                 items[label] = dict(tag=tag_of[label], page=name, kind=kind, num=num,
                                     title=title, uses=uses_of(el))
+    # A page is known by the tag with its code and keyword (page_tags.py); the
+    # four-character tag of its label forwards there.
+    tag_of_page = page_tags.current(ROOT)
+    for label, tag in tag_of_page.items():
+        if label in items:
+            items[label].update(tag=tag, short=tag_of[label])
     # What each statement uses, in its statement and in its proof. plastexdepgraph
     # shows only the first on the pages, so both are read from the sources.
     src = source_dependencies()
@@ -1455,6 +1469,8 @@ def main():
         ctx = (f'Appears as <a href="{it["page"]}#{label}">{html.escape(name_of(label))}</a>'
                + (f' on Page {on[0]}, <a href="{it["page"]}">{html.escape(on[1])}</a>.'
                   if it["kind"] != "Page" else "."))
+        if "short" in it:
+            ctx += f' Its four-character tag, {it["short"]}, leads here too.'
         name = statement_name.get(label, "") if it["kind"] not in NOT_STATEMENTS else ""
         heading = f'Tag {it["tag"]}' + (f": {html.escape(name)}" if name else "")
         nodes = frag(f'<h1>{heading}</h1><p class="context">{ctx}</p>')
@@ -1530,8 +1546,10 @@ def main():
                     f'return t&&t.textContent==={json.dumps(label)};}});'
                     'if(n){const r=n.getBoundingClientRect(),b=w.getBoundingClientRect();'
                     'w.scrollLeft+=r.left+r.width/2-b.left-b.width/2;w.scrollTop=w.scrollHeight;}}</script>')
+        # The number of a page can change, so its citation has the title and the tag only.
+        cited_as = it["title"] if "short" in it else name_of(label)
         nodes += frag(f'<h2>How to cite</h2><p class="cite-as">{html.escape(TITLE)}, '
-                      f'Tag {it["tag"]} ({html.escape(name_of(label))}).</p>')
+                      f'Tag {it["tag"]} ({html.escape(cited_as)}).</p>')
         set_main(soup, nodes, f"Tag {it['tag']}",
                  tag_page_title(it, name, statement_entry.get(label, "")))
         soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
@@ -1546,6 +1564,12 @@ def main():
             # item, a figure or a table.
             soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup), encoding="utf-8", newline="\n")
+
+    # The four-character tag of a page and the tags it had before forward to its tag.
+    moved = {it["short"]: it["tag"] for it in items.values() if "short" in it}
+    moved.update(page_tags.forwards(tag_of_page))
+    for old, new in moved.items():
+        legacy_pages.forward(SITE / "tag" / f"{old}.html", f"/latex/tag/{new}.html")
 
     # Tags whose items were removed. latex/tags is append-only and a tag is never given
     # to another item, so the tag keeps a page, which says that its item is gone. A
@@ -1594,25 +1618,40 @@ def main():
 
     # Tag index.
     soup = copy.deepcopy(pages["index.html"])
-    rows = "".join(
-        f'<tr><td><a href="tag/{it["tag"]}.html">{it["tag"]}</a></td>'
-        f'<td>{html.escape(name_of(l))}</td>'
-        f'<td><a href="{it["page"]}#{l}">in context</a></td></tr>'
-        for l, it in sorted(items.items(), key=lambda kv: kv[1]["tag"]))
+    def tag_rows(of_pages):
+        return "".join(
+            f'<tr><td><a href="tag/{it["tag"]}.html">{it["tag"]}</a></td>'
+            f'<td>{html.escape(name_of(l))}</td>'
+            f'<td><a href="{it["page"]}#{l}">in context</a></td></tr>'
+            for l, it in sorted(items.items(), key=lambda kv: kv[1]["tag"]) if ("short" in it) == of_pages)
+    # The lookup finds a page by the keyword of its tag, whatever the code before it.
+    keywords = {tag.partition("+")[2]: tag for tag in tag_of_page.values()}
+    keywords.update({old.partition("+")[2]: new for old, new in page_tags.forwards(tag_of_page).items()
+                     if old.partition("+")[2] not in keywords})
     nodes = frag(
         '<h1>All tags</h1>'
-        '<p>Every page, section, and statement has a permanent four-character tag. Tags never '
-        'change and are never reused, so they are the way to cite items of this '
-        'encyclopaedia: the label of a page, and with it the numbers of its statements, can '
-        'change when pages are added.</p>'
+        '<p>Every page, section, and statement has a permanent tag. Tags are the way to cite items '
+        'of this encyclopaedia, since they always lead to the same item: the label of a page, and '
+        'with it the numbers of its statements, can change when pages are added.</p>'
+        '<p>The tag of a page is the MSC2020 code of its subject and a keyword, as in '
+        '05C35+triangle-removal-lemma. The keyword never changes and is never reused, and it alone '
+        'names the page: if the page is given another code, its former tag leads to the new one. '
+        'The tag of a section or a statement has four characters, which never change and are never '
+        'reused. Pages have such a tag too, which leads to the one with the keyword.</p>'
         '<form class="tag-lookup" id="tag-lookup"><label>Look up a tag: '
-        '<input id="tag-input" maxlength="4" autocomplete="off" placeholder="0001"></label> '
-        '<button type="submit">Go</button></form>'
-        f'<table class="tag-index"><thead><tr><th>Tag</th><th>Item</th><th></th></tr></thead>'
-        f'<tbody>{rows}</tbody></table>'
+        '<input id="tag-input" autocomplete="off" autocapitalize="off" spellcheck="false" '
+        'placeholder="05C35+triangle-removal-lemma"></label> '
+        '<button type="submit">Go</button><output id="tag-answer"></output></form>'
+        '<h2>Pages</h2><table class="tag-index page-tags"><thead><tr><th>Tag</th><th>Page</th>'
+        f'<th></th></tr></thead><tbody>{tag_rows(True)}</tbody></table>'
+        '<h2>Sections and statements</h2><table class="tag-index"><thead><tr><th>Tag</th>'
+        f'<th>Item</th><th></th></tr></thead><tbody>{tag_rows(False)}</tbody></table>'
         '<script>{const f=document.getElementById("tag-lookup");f.addEventListener("submit",'
-        'e=>{e.preventDefault();const v=document.getElementById("tag-input").value.trim().toUpperCase();'
-        'if(/^[0-9A-Z]{4}$/.test(v))location.href="tag/"+v+".html";});}</script>')
+        f'e=>{{e.preventDefault();const pages={json.dumps(keywords, separators=(",", ":"))};'
+        'const v=document.getElementById("tag-input").value.trim().replace(/^tag\\s+/i,"");'
+        'const k=v.split("+").pop().toLowerCase();const t=Object.hasOwn(pages,k)?pages[k]:'
+        '/^[0-9a-z]{4}$/i.test(v)?v.toUpperCase():"";if(t)location.href="tag/"+t+".html";'
+        'else document.getElementById("tag-answer").textContent=v?"No item has the tag "+v+".":"";});}</script>')
     set_main(soup, nodes, "All tags")
     add_chrome(soup, 0)
     (SITE / "tags.html").write_text(str(soup), encoding="utf-8", newline="\n")

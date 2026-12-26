@@ -503,19 +503,31 @@ The notions of this page go back to Riemann's lecture of 1854, which appeared in
 $n$ coordinates, the length of a line is the integral of the square root of a quadratic form in the differentials of the
 coordinates, whose coefficients are continuous functions of the place, and the measure of curvature is given at each point and in each direction of a
 surface through it (Part II, Sections 1–4 of {cite}`Riemann1868`). Riemann discusses the spaces of constant curvature and gives the
-line element for them (Part II, Section 4 of {cite}`Riemann1868`). {prf:ref}`thm-constant-sectional-curvature` is credited to Riemann, with the date 1854, in Petersen's
+line element for them (Part II, Section 4 of {cite}`Riemann1868`). According to do Carmo, Riemann did not say how to compute this
+curvature from the metric, and Christoffel did so a few years later (Chapter 4, p. 88 of {cite}`DoCarmo1992`). {prf:ref}`thm-constant-sectional-curvature` is credited to Riemann, with the date 1854, in Petersen's
 book (Proposition 3.1.3 of {cite}`Petersen2016`).
 
 The connection came later than the curvature. According to Petersen, Lipschitz, Killing, and Christoffel introduced it in various ways as
 an intermediate step in the computation of the curvature. Levi-Civita, Ricci, Bianchi, and others then studied Riemannian metrics
 systematically by means of tensor analysis, and they defined parallel translation, which clarified the use of the connection (Chapter 2, p. 41 of {cite}`Petersen2016`).
+Do Carmo dates the parallelism of Levi-Civita to 1917 (Chapter 2, p. 48 of {cite}`DoCarmo1992`).
 
 The definitions and results of the page are those of Petersen's book, which treats Riemannian manifolds
 (Sections 2.2, 2.4, 3.1, 5.3, and 5.6 of {cite}`Petersen2016`); Lang proves the existence and the uniqueness of the Levi-Civita
 connection on manifolds modelled on Hilbert spaces (Chapter VIII, Theorem 4.1 of {cite}`Lang1999`). The proof of {prf:ref}`thm-riemannian-distance` is that of Bridson and Haefliger
 (Proposition I.3.18 of {cite}`BridsonHaefliger1999`), for whom a Riemannian metric is only continuous (p. 39 of {cite}`BridsonHaefliger1999`). The survey of hyperbolic geometry by Cannon, Floyd, Kenyon, and Parry recalls Riemannian metrics on $\mathbb{R}^n$, with lengths, distances, and the volume element, before it turns to the models
-(Section 6 of {cite}`CannonFloydKenyonParry1997`). The sign of the curvature tensor varies in the literature; the
-one used here agrees with Petersen (Section 3.1.1 of {cite}`Petersen2016`), and it makes the sectional curvature of a sphere positive.
+(Section 6 of {cite}`CannonFloydKenyonParry1997`).
+
+Most of the page is also in the book of do Carmo on Riemannian manifolds (Chapters 1, 2, 4, and 7 of {cite}`DoCarmo1992`). The proof of the last identity of
+{prf:ref}`prop-curvature-tensor-symmetries`, which adds four Bianchi identities, is the one given there
+(Chapter 4, Proposition 2.5 of {cite}`DoCarmo1992`), and {prf:ref}`prop-conformal-levi-civita-connection` is an exercise there, for any two conformal metrics on a
+manifold (Chapter 8, Exercise 5 of {cite}`DoCarmo1992`).
+
+The sign of the curvature tensor varies in the literature; the
+one used here agrees with Petersen (Section 3.1.1 of {cite}`Petersen2016`), and it makes the sectional curvature of a sphere positive. Do Carmo takes the
+opposite sign and has $g(R(u,v)u,v)$ in the numerator of the sectional curvature, which is therefore the same
+(Chapter 4, Definition 2.1 and Proposition 3.1 of {cite}`DoCarmo1992`). The Ricci curvature and the scalar curvature of that book are averages: they are those of
+{prf:ref}`def-ricci-curvature` divided by $n-1$ and by $n(n-1)$ (Chapter 4, Section 4 of {cite}`DoCarmo1992`).
 
 % formalisation-note
 

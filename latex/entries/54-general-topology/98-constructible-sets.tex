@@ -133,7 +133,7 @@ Let $X$ be a topological space. The set of the \emph{constructible} subsets of $
 
 \begin{proposition}[Constructible sets]\label{prop:constructible-sets}
 \uses{def:constructible-set, def:retrocompact-set, def:quasi-separated-space, def:topological-basis}
-\origin{\cite[Chapitre~0, 9.1.3 to~9.1.6]{EGAIII1}; \cite[Tags~005H and~09YH]{StacksProject}}
+\origin{\cite[Chapitre~0, 9.1.2 to~9.1.6]{EGAIII1}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item The sets $\emptyset$ and $X$ are constructible. If $A$ and $B$ are constructible, then so are $A\cup B$, $A\cap B$, and $A\setminus B$.
@@ -147,6 +147,7 @@ of sets $B\setminus(C_1\cup\dots\cup C_n)$ with $n\in\mathbb{N}$ and $B,C_1,\dot
 
 \begin{proof}
 \uses{prop:retrocompact-sets, prop:quasi-separated-spaces, prop:compact-bases}
+\source{see also \cite[Tags~005H and~09YH]{StacksProject}}
 Let $\mathcal{R}$ be the set of the retrocompact open subsets of $X$. By Proposition~\ref{prop:retrocompact-sets}(1) it contains $\emptyset$ and $X$, and it is closed under finite unions and finite intersections.
 
 (1) As $\emptyset\in\mathcal{R}$, the sets $\emptyset$ and $X$ are constructible. The other claims hold because $A\cap B=X\setminus((X\setminus A)\cup(X\setminus B))$ and $A\setminus B=A\cap(X\setminus B)$.

@@ -83,7 +83,10 @@ Let $0\to C'\xrightarrow{i}C\xrightarrow{p}C''\to0$ be an exact sequence of chai
 1. The sequence
 
    $$
-   \cdots\to H_n(C')\xrightarrow{i_*}H_n(C)\xrightarrow{p_*}H_n(C'')\xrightarrow{\partial_n}H_{n-1}(C')\xrightarrow{i_*}H_{n-1}(C)\to\cdots
+   \begin{aligned}
+\cdots&\to H_n(C')\xrightarrow{i_*}H_n(C)\xrightarrow{p_*}H_n(C'')\\
+&\xrightarrow{\partial_n}H_{n-1}(C')\xrightarrow{i_*}H_{n-1}(C)\to\cdots
+\end{aligned}
    $$
 
    is exact.
@@ -239,7 +242,10 @@ Let $\varphi\colon M\to N$ be a homomorphism of $R$-modules. Let $P$ be a chain 
 Let $f$ and $g$ be two such chain maps, and let $h=f-g$. Then $\eta\circ h_0=0$. We construct homomorphisms $s_n\colon P_n\to Q_{n+1}$ with $h_n=d_{n+1}\circ s_n+s_{n-1}\circ d_n$, starting with $s_{-1}=0$. Suppose that $s_{n-1}$ has been constructed. The homomorphism $h_n-s_{n-1}\circ d_n$ has values in the kernel of $d_n$, or of $\eta$ if $n=0$. For $n\ge1$ this is true because
 
 $$
-d_n\circ h_n-d_n\circ s_{n-1}\circ d_n=\bigl(h_{n-1}-d_n\circ s_{n-1}\bigr)\circ d_n=s_{n-2}\circ d_{n-1}\circ d_n=0.
+\begin{aligned}
+d_n\circ h_n-d_n\circ s_{n-1}\circ d_n&=\bigl(h_{n-1}-d_n\circ s_{n-1}\bigr)\circ d_n\\
+&=s_{n-2}\circ d_{n-1}\circ d_n=0.
+\end{aligned}
 $$
 
 As before, since $P_n$ is projective, there is an $s_n$ with $d_{n+1}\circ s_n=h_n-s_{n-1}\circ d_n$.
@@ -291,7 +297,10 @@ Let $M$ and $N$ be as in {prf:ref}`def-tor-ext`(1) for $\mathrm{Tor}$, and as in
 1. Let $0\to N'\to N\to N''\to0$ be an exact sequence of left $R$-modules. There are long exact sequences
 
    $$
-   \cdots\to\mathrm{Tor}_n^R(M,N')\to\mathrm{Tor}_n^R(M,N)\to\mathrm{Tor}_n^R(M,N'')\to\mathrm{Tor}_{n-1}^R(M,N')\to\cdots
+   \begin{aligned}
+\cdots\to\mathrm{Tor}_n^R(M,N')&\to\mathrm{Tor}_n^R(M,N)\to\mathrm{Tor}_n^R(M,N'')\\
+&\to\mathrm{Tor}_{n-1}^R(M,N')\to\cdots
+\end{aligned}
    $$
 
    and
@@ -341,7 +350,10 @@ Let $R$ be a principal ideal domain, $C$ a chain complex of free $R$-modules, $M
 1. There is an exact sequence
 
    $$
-   0\to\mathrm{Ext}^1_R(H_{n-1}(C),M)\to H^n(\mathrm{Hom}_R(C,M))\xrightarrow{\kappa}\mathrm{Hom}_R(H_n(C),M)\to0.
+   \begin{aligned}
+0\to\mathrm{Ext}^1_R(H_{n-1}(C),M)&\to H^n(\mathrm{Hom}_R(C,M))\\
+&\xrightarrow{\kappa}\mathrm{Hom}_R(H_n(C),M)\to0.
+\end{aligned}
    $$
 1. If $R$ is a field, $\kappa$ is an isomorphism.
 

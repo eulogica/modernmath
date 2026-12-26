@@ -1,0 +1,5 @@
+# Former tags of pages: a tag that a page once had, a tab, the label of the page it names now.
+# The tag of a page is its primary MSC2020 code and its keyword, as 05C35+triangle-removal-lemma
+# (latex/tools/page_tags.py). When the code of a page changes, or a page is merged into another,
+# the tag it had gets a line here and the site forwards it. Never drop a line.
+# python3 latex/tools/tags.py check --base origin/main prints the lines to add.

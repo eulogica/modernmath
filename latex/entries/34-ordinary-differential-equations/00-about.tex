@@ -4,11 +4,27 @@ This area of ModernMath (Page~\ref{sec:modernmath}) is the area 34-XX of MSC2020
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with Z2.
 
+Its pages treat local integral curves of time-dependent vector fields. In the sub-area 34Axx, the Picard--Lindel\"of theorem gives a local integral curve on a real Banach space, uniqueness under a Lipschitz condition, and Lipschitz dependence on the initial value (Page~\ref{sec:picard-lindelof}); Gr\"onwall's inequality bounds the norm of a curve whose right derivative has norm at most a linear function of the norm of the curve (Page~\ref{sec:gronwall}).
+
+\paragraph{Conventions.} On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of Definition~\ref{def:normed-space}, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in Definition~\ref{def:integral-curve}. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
+
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/34-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+\history
+
+In 1868 Lipschitz proved the existence and the uniqueness of the solution of a system of ordinary differential equations with a given initial
+value, under the condition that now bears his name \cite{Lipschitz1868}, \cite[Section~5]{BufetovZavolokin2025}. Picard gave a proof by successive approximations in 1890
+\cite[Chapter~V, pp.~197--200]{Picard1890}, and Lindelöf enlarged in 1894 the interval on which they are known to converge
+\cite[pp.~121--123]{Lindelof1894}. Page~\ref{sec:picard-lindelof} treats curves with values in a real Banach space, and
+obtains the solution as a fixed point of a map on a space of curves.
+
+Gronwall proved in 1919 a lemma on integral inequalities, in order to differentiate the solutions with respect to a
+parameter \cite[p.~293]{Gronwall1919}. Page~\ref{sec:gronwall} gives an inequality of this kind for a continuous curve $f$ in a
+real normed space: if $f$ has at every time a right derivative of norm at most $K\|f(t)\|+\varepsilon$, then $\|f(t)\|$ is at most the
+Gr\"onwall bound of Definition~\ref{def:gronwall-bound}.
 
 % formalisation-note
 
