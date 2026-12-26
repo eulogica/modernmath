@@ -75,6 +75,10 @@ stem	primary	secondary	note
 03-mathematical-logic/72-boolean-values-formulas	03E40	03E47 06E10	Boolean values of formulas of set theory; 03E47 for the absoluteness of bounded formulas
 03-mathematical-logic/73-boolean-valued-quotients	03E40	03C20 06E10	quotients of Boolean-valued structures by filters; 03C20 for the analogy with ultraproducts
 03-mathematical-logic/74-boolean-valued-names-for-subsets	03E40	06E10	possible values of names, chain conditions and distributive laws
+03-mathematical-logic/75-forcing-names-valuations	03E40		names over a forcing notion and their valuations by a filter
+03-mathematical-logic/76-forcing-names-boolean-completion	03E40	06E10	translation of names into the Boolean completion, truth lemma for atomic formulas
+03-mathematical-logic/77-weakly-homogeneous-forcing	03E40	06E10	weakly homogeneous forcing notions, zero-one law for Boolean values
+03-mathematical-logic/78-forcing-notions-transitive-models	03E40	03E47 06E10	forcing notions in transitive models; 03E47 for the absoluteness of the order notions
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
