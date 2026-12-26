@@ -41,7 +41,10 @@ and other forms of finiteness* treats
 [artinian rings and the Hopkins–Levitzki theorem](#sec-hopkins-levitzki) and
 [Goldie's theorem](#sec-goldie). *16Sxx Associative rings and algebras arising under various
 constructions* treats [group rings and Maschke's theorem](#sec-maschke), and
-[orders and zero divisors in group rings](#sec-group-rings). *16Uxx Conditions on elements*
+[orders and zero divisors in group rings](#sec-group-rings). *16Txx Hopf algebras, quantum groups and related topics* treats [coalgebras](#sec-coalgebras),
+[bialgebras](#sec-bialgebras),
+[Hopf algebras](#sec-hopf-algebras),
+and [group-like elements](#sec-group-like-elements). *16Uxx Conditions on elements*
 treats [Ore localisation](#sec-ore). *16Wxx Associative rings and algebras with additional
 structure* treats [topological rings and modules and their completions](#sec-topological-rings).
 *16Yxx Generalizations* treats
@@ -70,7 +73,7 @@ subrings contain; they are not assumed to be commutative. Modules are unital,
 and are left modules unless stated otherwise; results about left modules have
 right analogues, obtained by passing to the opposite ring. Endomorphisms of a
 left module are written on the right of their arguments, so that a left $R$-module $M$ is a module on the right over
-$\mathrm{End}({}_RM)$ and $\mathrm{End}({}_RR)\cong R$. Ideals are two-sided.
+$\mathrm{End}({}_RM)$ and $\mathrm{End}({}_RR)\cong R$. Ideals are two-sided. On the pages in 16Txx, maps, including endomorphisms, act on the left.
 A *domain* is a non-zero ring without zero divisors, a *division ring* is a
 non-zero ring in which every non-zero element is invertible, and fields are
 commutative. A *semisimple* ring is one whose modules are all semisimple

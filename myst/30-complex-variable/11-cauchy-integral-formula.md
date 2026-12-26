@@ -5,7 +5,7 @@ Cauchy's integral theorem says that the integral of a holomorphic function along
 
 This page contains:
 
-* the integral along a path ({prf:ref}`def-path-integral` and {prf:ref}`prop-path-integral-properties`) and the integrals of powers over a circle ({prf:ref}`prop-circle-integral-powers`);
+* the integral along a path ({prf:ref}`def-path-integral` and {prf:ref}`prop-path-integral-properties`), the integrals of powers over a circle ({prf:ref}`prop-circle-integral-powers`), and means over circles ({prf:ref}`def-circle-mean` and {prf:ref}`prop-rules-for-circle-means`);
 * Cauchy's integral theorem for rectangles ({prf:ref}`thm-cauchy-goursat-rectangle`), annuli ({prf:ref}`thm-cauchy-annulus`), and discs ({prf:ref}`thm-cauchy-disc`);
 * Cauchy's integral formula ({prf:ref}`thm-cauchy-integral-formula`), the mean value property ({prf:ref}`cor-holomorphic-mean-value`), and integrals of Cauchy type ({prf:ref}`prop-cauchy-type-integral`);
 * the theorem that holomorphic functions are analytic ({prf:ref}`thm-holomorphic-analytic`), and the integral formula for the derivatives ({prf:ref}`thm-cauchy-formula-derivatives`);
@@ -74,6 +74,32 @@ $$
 \frac1{w-z}=\frac1{(w-c)-(z-c)}=\sum_{k=0}^\infty\frac{(z-c)^k}{(w-c)^{k+1}},
 $$
 which converges uniformly in $w$ because $|z-c|<R$. By {prf:ref}`prop-path-integral-properties`(2) it can be integrated term by term. The term with $k=0$ gives $2\pi i$, and the others give $0$.
+:::
+
+:::{prf:definition} Mean over a circle
+:label: def-circle-mean
+
+Let $F$ be a real Banach space, let $c\in\mathbb{C}$ and $R>0$, and let $f$ be a function with values in $F$ on the circle $\{z:|z-c|=R\}$ such that $t\mapsto f(c+Re^{it})$ is integrable on $[0,2\pi]$. The *mean* of $f$ over the circle is
+
+$$
+M_{c,R}(f)=\frac1{2\pi}\int_0^{2\pi}f(c+Re^{it})\,dt.
+$$
+:::
+
+:::{prf:proposition} Rules for means over circles
+:label: prop-rules-for-circle-means
+
+Let $f$ and $g$ be functions as in {prf:ref}`def-circle-mean` on the circle with centre $c$ and radius $R$.
+
+1. The mean is linear in $f$, and the mean of a constant function is its value. We have $\|M_{c,R}(f)\|\le M_{c,R}(\|f\|)$, and $M_{c,R}(Tf)=T(M_{c,R}(f))$ for every bounded real-linear operator $T$ from $F$ to a Banach space. If $F=\mathbb{R}$ and $f\le g$ on the circle, then $M_{c,R}(f)\le M_{c,R}(g)$.
+1. For every $s\in\mathbb{R}$ we have $M_{c,R}(f)=\frac1{2\pi}\int_0^{2\pi}f(c+Re^{i(t+s)})\,dt$.
+1. If $h(w)=f(c+Rw)$ for $|w|=1$, then $M_{c,R}(f)=M_{0,1}(h)$. If $\bar h(w)=h(\frac1w)$, then $M_{0,1}(\bar h)=M_{0,1}(h)$.
+1. If $F$ is a complex Banach space and $f$ is continuous, then $M_{c,R}(f)=\frac1{2\pi i}\oint_{|z-c|=R}\frac{f(z)}{z-c}\,dz$.
+1. Let $J\subseteq(0,\infty)$ be a set, and let $f$ be a continuous function on $\{z:|z-c|\in J\}$ with values in $F$. Then $r\mapsto M_{c,r}(f)$ is a continuous function on $J$.
+:::
+
+:::{prf:proof}
+(1) follows from the corresponding rules for integrals. (2) The function $t\mapsto f(c+Re^{it})$ has the period $2\pi$. By {prf:ref}`prop-integrals-of-periodic-functions`(1) its integrals over $[0,2\pi]$ and over $[s,s+2\pi]$ are equal. (3) The first claim is clear. The integral of $h(e^{-it})$ over $[0,2\pi]$ is the integral of $h(e^{it})$ over $[-2\pi,0]$ ({prf:ref}`prop-rules-for-integrals-between-two-points`(6)), and by (2) this is the integral over $[0,2\pi]$. (4) On the circle $\frac{iRe^{it}}{Re^{it}}=i$. (5) Let $r_k\to r$ in $J$. The union of the circles with centre $c$ and the radii $r,r_1,r_2,\dots$ is compact, and so $\|f\|$ is bounded on it. Since $f(c+r_ke^{it})\to f(c+re^{it})$ for every $t$, the claim follows by dominated convergence ({prf:ref}`prop-bochner-integral-properties`(2)).
 :::
 
 ## Cauchy's integral theorem
@@ -308,8 +334,9 @@ in a Banach space. {prf:ref}`thm-cauchy-annulus` is deduced from
 {prf:ref}`thm-cauchy-goursat-rectangle` by means of the exponential function, as in Mathlib. The
 textbook of Lebl obtains the integral formula from the integral theorem for star-shaped open sets,
 and it also proves the versions for general closed curves in terms of winding numbers and
-homotopies, which are not treated here (Chapters 3 and 4 of {cite}`Lebl2026`).
+homotopies (Chapters 3 and 4 of {cite}`Lebl2026`). The version for homotopic curves is
+{prf:ref}`cor-homotopy-form-of-cauchy-theorem`.
 
 % formalisation-note
 
-The integral theorem and the integral formula are formalised in Mathlib by Yury Kudryashov, in the files `Mathlib/MeasureTheory/Integral/CircleIntegral.lean` and `Mathlib/Analysis/Complex/CauchyIntegral.lean`. They are proved there from a version of the divergence theorem for functions whose derivative need not be continuous, and they allow a countable set of points at which the function is only continuous. The circle integral of Mathlib is defined for every function, and it has the value $0$ if the function is not integrable over the circle. Primitives and Morera's theorem are in the file `Mathlib/Analysis/Complex/HasPrimitives.lean` by Ian Jauslin, Alex Kontorovich, and Oliver Nash. For differential forms, the integral along a path is defined by Yury Kudryashov in the file `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`. The properties of {prf:ref}`prop-path-integral-properties` for arbitrary paths are in Tau Ceti, in the folder `TauCeti/Analysis/Contour/Curve` by the Tau Ceti contributors, and they include the claim on closed paths in {prf:ref}`thm-primitive-disc`.
+The integral theorem and the integral formula are formalised in Mathlib by Yury Kudryashov, in the files `Mathlib/MeasureTheory/Integral/CircleIntegral.lean` and `Mathlib/Analysis/Complex/CauchyIntegral.lean`. They are proved there from a version of the divergence theorem for functions whose derivative need not be continuous, and they allow a countable set of points at which the function is only continuous. The circle integral of Mathlib is defined for every function, and it has the value $0$ if the function is not integrable over the circle. Primitives and Morera's theorem are in the file `Mathlib/Analysis/Complex/HasPrimitives.lean` by Ian Jauslin, Alex Kontorovich, and Oliver Nash. For differential forms, the integral along a path is defined by Yury Kudryashov in the file `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, and these integrals are treated on [](#sec-curve-integrals). Means over circles are in the file `Mathlib/MeasureTheory/Integral/CircleAverage.lean` by Stefan Kebekus. The properties of {prf:ref}`prop-path-integral-properties` for arbitrary paths are in Tau Ceti, in the folder `TauCeti/Analysis/Contour/Curve` by the Tau Ceti contributors, and they include the claim on closed paths in {prf:ref}`thm-primitive-disc`.

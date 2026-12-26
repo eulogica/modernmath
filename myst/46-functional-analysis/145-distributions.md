@@ -272,7 +272,7 @@ where $f(x-h)$ is only needed for $x$ in the support of $\varphi$. For $h\to0$ t
 $$
 f_\varepsilon'(x)=\int_If(y)\,(\varrho_\varepsilon)'(x-y)\,dy=-\int_If\varphi'\,dy\ge0
 $$
-({prf:ref}`lem-mollification`(1)). So $f_\varepsilon$ is increasing on $J$ ({prf:ref}`thm-derivative-monotone`). As $f$ is continuous, $f_\varepsilon\to f$ on $J$, and hence $f$ is increasing on $J$.
+({prf:ref}`lem-mollification`(1)). For $x\in J$ and small $\varepsilon$ only the values of $f$ on a compact interval $J'\subset I$ enter, so the lemma is applied to the function that is $f$ on $J'$ and $0$ elsewhere. So $f_\varepsilon$ is increasing on $J$ ({prf:ref}`thm-derivative-monotone`). As $f$ is continuous, $f_\varepsilon\to f$ on $J$, and hence $f$ is increasing on $J$.
 :::
 
 % history

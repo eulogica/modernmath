@@ -113,6 +113,16 @@ h1>.tag-badge{display:table;margin:.7em 0 .2em;font-size:.4em;white-space:normal
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}
 /* The graph of the areas shrinks to the width of the page while it can be read, then scrolls. */
 .graph-wrap.areas svg{max-width:100%;min-width:60em}
+/* The table of all the links between the areas, under their graph. */
+.area-links{overflow:auto;max-height:80vh;border:1px solid #e3e3e3}
+.area-links table{border-collapse:collapse;width:100%;margin:0;font-size:.95em}
+.area-links caption{text-align:left;padding:.5em .6em}
+.area-links th,.area-links td{text-align:left;vertical-align:top;font-size:1em;font-weight:400;padding:.35em .6em;border-bottom:1px solid #e3e3e3}
+.area-links thead th{position:sticky;top:0;background:#f6f6f2;font-weight:600}
+.area-links thead th:nth-child(3),.area-links td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:480px){.area-links table{font-size:.85em}.area-links th,.area-links td{padding:.35em .3em}}
+.graph-wrap:focus-visible,.area-links:focus-visible{outline:3px solid #2e4a6b;outline-offset:2px}
+@media print{.area-links{max-height:none;overflow:visible}}
 div.content-wrapper.wide{max-width:100%}
 .graph-legend span{display:inline-block;margin-right:1.2em}
 .graph-legend i{display:inline-block;width:1em;height:1em;border:1px solid #888;vertical-align:-.15em;margin-right:.3em}
@@ -2024,25 +2034,7 @@ def main():
 
     # The dependency graph of the areas, drawn with the tag pages above.
     soup = copy.deepcopy(pages["index.html"])
-    nodes = frag(
-        '<h1>Dependency graph of the areas</h1>'
-        '<p>Each box is an area of ModernMath, with the number of its statements. An arrow from one '
-        'area to another means that statements of the second use statements of the first, in the '
-        'statement or in its proof: the thicker the arrow, the more often. Click a box to open the '
-        'dependency graph of the area, with each of its statements; hold the pointer over an arrow '
-        'to see how often the one area uses the other.</p>'
-        f'<p>To keep the graph readable, an arrow is drawn from {area_overview.LEAST} uses upwards, '
-        'and for each area at least its strongest link. Areas that hold no statement yet are left out.</p>'
-        '<p>All the statements are in the '
-        f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> and in the '
-        f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> of the whole encyclopaedia. '
-        'The tag page of a statement shows its own proof tree: all that it rests on, with the results '
-        'of other works that are cited there with a precise locator.</p>')
-    wrap = soup.new_tag("div")
-    wrap["class"] = ["graph-wrap", "areas"]
-    wrap.append(BeautifulSoup(svg, "html.parser"))
-    nodes.append(wrap)
-    set_main(soup, nodes, "Dependency graph of the areas")
+    set_main(soup, frag(area_overview.page(sources, svg)), "Dependency graph of the areas")
     soup.find("div", class_="content-wrapper")["class"] = ["content-wrapper", "wide"]
     add_chrome(soup, 0)
     (SITE / "graph.html").write_text(str(soup), encoding="utf-8", newline="\n")
