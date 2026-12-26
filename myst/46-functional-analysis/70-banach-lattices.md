@@ -1400,12 +1400,14 @@ For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$.
 :::{prf:definition} One-parameter semigroups
 :label: def-c0-semigroup
 
-Let $X$ be a Banach space. A *$C_0$-semigroup* on $X$, also called a strongly continuous
-one-parameter semigroup, is a family $(T_s)_{s\geq0}$ of bounded linear maps $X\to X$ such that
-$T_0=\mathrm{id}$, $T_{s+t}=T_sT_t$ for $s,t\geq0$, and $s\mapsto T_sx$ is continuous for every
-$x\in X$. Let $D(A)$ be the space of the $x\in X$ for which the limit
-$Ax=\lim_{s\to0}\frac1s(T_sx-x)$ exists. The linear map $A\colon D(A)\to X$ is the
-*generator* of the semigroup.
+Let $X$ be a Banach space. A *$C_0$-semigroup* on $X$ is a strongly continuous semigroup
+$(T_s)_{s\geq0}$ in the sense of {prf:ref}`def-strongly-continuous-semigroup`, that is, a
+family of bounded linear maps $X\to X$ such that $T_0=\mathrm{id}$, $T_{s+t}=T_sT_t$ for
+$s,t\geq0$, and $T_sx\to x$ as $s\to0$ for every $x\in X$. Then $s\mapsto T_sx$ is continuous on
+$[0,\infty)$ for every $x\in X$ ({prf:ref}`prop-semigroup-orbits-continuous`). The *generator*
+of the semigroup is the linear map $A\colon D(A)\to X$ of {prf:ref}`def-semigroup-generator`,
+where $D(A)$ is the space of the $x\in X$ for which the limit
+$Ax=\lim_{s\to0}\frac1s(T_sx-x)$ exists.
 :::
 
 :::{prf:corollary} Peripheral eigenvalues of positive contractions

@@ -29,7 +29,7 @@ A *strongly continuous semigroup* on $X$ is a family $S=(S(t))_{t\ge0}$ in $B(X)
 For $x\in X$ the function $t\mapsto S(t)x$ from $[0,\infty)$ to $X$ is the *orbit* of $x$. The semigroup $S$ is a *contraction semigroup* if $\|S(t)\|\le1$ for all $t\ge0$, and it is *uniformly continuous* if $\|S(t)-I\|\to0$ as $t\to0$.
 :::
 
-By the semigroup law the operators $S(s)$ and $S(t)$ commute. A strongly continuous semigroup is also called a $C_0$-semigroup, as in {prf:ref}`def-c0-semigroup`. There the continuity of all orbits is part of the definition, and {prf:ref}`prop-semigroup-orbits-continuous` shows that this is the same notion. The word “uniformly” refers to the operator norm and not to the time $t$. Families that satisfy (1) and (2) but not (3) occur too ({prf:ref}`ex-multiplication-semigroup` and {prf:ref}`ex-translation-semigroups`).
+By the semigroup law the operators $S(s)$ and $S(t)$ commute. A strongly continuous semigroup is also called a $C_0$-semigroup. If one asks in the definition that all orbits are continuous on $[0,\infty)$, the notion is the same, by {prf:ref}`prop-semigroup-orbits-continuous`. The word “uniformly” refers to the operator norm and not to the time $t$. Families that satisfy (1) and (2) but not (3) occur too ({prf:ref}`ex-multiplication-semigroup` and {prf:ref}`ex-translation-semigroups`).
 
 :::{prf:definition} Growth bound
 :label: def-semigroup-growth-bound

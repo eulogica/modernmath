@@ -26,7 +26,7 @@ D(A)=\Bigl\{x\in X:\lim_{t\to0,\,t>0}\frac{S(t)x-x}t\text{ exists in }X\Bigr\},\
 $$
 :::
 
-The domain is a subspace, and $A$ is linear on it, because limits are linear. The term “infinitesimal generator” is also used, and in some texts the generator is $-A$, so that $S(t)$ corresponds to $e^{-tA}$. Here the sign is always that of {prf:ref}`def-semigroup-generator`. This is the generator of {prf:ref}`def-c0-semigroup`.
+The domain is a subspace, and $A$ is linear on it, because limits are linear. The term “infinitesimal generator” is also used, and in some texts the generator is $-A$, so that $S(t)$ corresponds to $e^{-tA}$. Here the sign is always that of {prf:ref}`def-semigroup-generator`.
 
 The integrals on this page are Bochner integrals ({prf:ref}`def-bochner-integral`) with respect to Lebesgue measure on intervals.
 

@@ -90,7 +90,7 @@ For a unital C*-algebra $A$, let $K_1(A)$ be the inductive limit
 of the groups $GL_k(A)/GL_k^0(A)$, where $GL_k(A)$ is the group of invertible
 elements of $M_k(A)$, $GL_k^0(A)$ is the connected component of its identity,
 and $GL_k(A)$ is mapped into $GL_{k+1}(A)$ by $x\mapsto\mathrm{diag}(x,1)$. With $K_0$ as in
-{prf:ref}`def-dimension-group`, for $2\leq n<\infty$,
+{prf:ref}`def-k-zero-cstar`, for $2\leq n<\infty$,
 
 $$
 K_0(\mathcal{O}_n)\cong\mathbb{Z}/(n-1)\mathbb{Z}

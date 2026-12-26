@@ -92,8 +92,6 @@ $$
 For an operator $T\in B(H,K)$ between Hilbert spaces, $a_n(T)$ is also written $s_n(T)$ and called the $n$-th *singular value* of $T$.
 :::
 
-For operators between Banach spaces, the approximation numbers are the same as in {prf:ref}`def-toi-nuclear`.
-
 For compact operators the singular values are those of {prf:ref}`def-singular-values`, and in finite dimension those of
 {prf:ref}`def-finite-dimensional-singular-values`. This is shown in {prf:ref}`cor-singular-values-eigenvalues`.
 

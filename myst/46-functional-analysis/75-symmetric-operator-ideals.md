@@ -84,10 +84,23 @@ Let $E$ be a symmetric sequence space.
 :::
 
 :::{prf:proof}
-(1) For a norm on $\mathbb{R}^n$ under which the unit
-vectors have symmetric constant one, this is given here without proof. For $x,y\in c_{00}$ supported in $\{1,\dots,n\}$, $\Lambda$ is
-such a norm on the real span of $e_1,\dots,e_n$, and $\Lambda(x)=\Lambda(|x|)$,
-$\Lambda(y)=\Lambda(|y|)$, so the assertion follows.
+(1) Let $x$ and $y$ vanish outside $\{1,\dots,N\}$, and let $a_n=x^*_n$ and $b_n=y^*_n$ for $n\leq N$. These numbers
+are nonnegative and decreasing in $n$, and by the invariance of $\Lambda$ we have $\Lambda(x)=\Lambda(\sum_na_ne_n)$ and
+$\Lambda(y)=\Lambda(\sum_nb_ne_n)$. Let $K\subseteq\mathbb{R}^N$ be the convex hull of the finitely many vectors
+$(\theta_nb_{\pi(n)})_{n\leq N}$, where $\theta_n=\pm1$ and $\pi$ is a permutation of $\{1,\dots,N\}$. We show that
+$a=(a_n)_{n\leq N}$ lies in $K$. Otherwise, as $K$ is compact and convex, there is $c\in\mathbb{R}^N$ with
+$\sum_nc_na_n>\sum_nc_nv_n$ for all $v\in K$ ({prf:ref}`thm-separation`). Let $c^*_1\geq\dots\geq c^*_N$ be the
+decreasing rearrangement of the numbers $|c_n|$, and let $c^*_{N+1}=0$ and $a_{N+1}=0$. For suitable $\theta$ and $\pi$ the
+vector $v=(\theta_nb_{\pi(n)})_n$ satisfies $\sum_nc_nv_n=\sum_nc^*_nb_n$. On the other hand
+$\sum_{n\leq k}|c_n|\leq\sum_{n\leq k}c^*_n$ for every $k$, so summation by parts gives
+$$
+\begin{aligned}
+\sum_nc_na_n&\leq\sum_n|c_n|a_n=\sum_k(a_k-a_{k+1})\sum_{n\leq k}|c_n|\leq\sum_nc^*_na_n\\
+&=\sum_k(c^*_k-c^*_{k+1})\sum_{n\leq k}a_n\leq\sum_k(c^*_k-c^*_{k+1})\sum_{n\leq k}b_n=\sum_nc^*_nb_n,
+\end{aligned}
+$$
+a contradiction. So $a$ is a convex combination of vectors $v$ of this form, and
+$\Lambda(\sum_nv_ne_n)=\Lambda(y)$ for each of them. Hence $\Lambda(x)\leq\Lambda(y)$.
 
 (2) If $|x|\leq|y|$, then $\sum_{i\leq k}(|x|1_F)^*_i\leq\sum_{i\leq k}(|y|1_F)^*_i$ for every
 finite set $F\subseteq\mathbb{N}$, so by (1) and $1$-symmetry

@@ -224,6 +224,15 @@ $|c_\alpha|$ the numbers $|c_\alpha|s^\alpha$ are bounded if $s_j<r_j$ for all $
 :label: thm-osgood-lemma
 
 Let $\Omega\subseteq\mathbb{C}^n$ be open. The following conditions on a function $f\colon\Omega\to\mathbb{C}$ are equivalent.
+
+- (a) The function $f$ is holomorphic.
+- (b) The function $f$ is continuous and holomorphic in each variable.
+- (c) The function $f$ is analytic: every $a\in\Omega$ is the centre of a polydisc $P(a,r)\subseteq\Omega$ on which $f$ is the sum of a convergent
+  power series $\sum_\alpha c_\alpha(z-a)^\alpha$.
+- (d) The function $f$ is differentiable as a function of $2n$ real variables, and it satisfies the Cauchy–Riemann equations
+  $$
+  \frac{\partial f}{\partial y_j}=i\,\frac{\partial f}{\partial x_j}\qquad(j=1,\dots,n).
+  $$
 :::
 
 :::{prf:proof}
@@ -305,6 +314,10 @@ $\Omega$, and the limit is holomorphic by {prf:ref}`thm-limits-holomorphic-sever
 :label: thm-identity-theorem-several-variables
 
 Let $\Omega\subseteq\mathbb{C}^n$ be open, connected, and not empty, and let $f\colon\Omega\to\mathbb{C}$ be holomorphic. The following are equivalent:
+
+- (a) $f=0$ on $\Omega$;
+- (b) $f=0$ on a nonempty open subset of $\Omega$;
+- (c) there is a point $a\in\Omega$ with $\partial^\alpha f(a)=0$ for every multi-index $\alpha$.
 
 So two holomorphic functions on $\Omega$ that agree on a nonempty open subset are equal.
 :::

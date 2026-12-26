@@ -246,6 +246,10 @@ For example, $\mathcal P_n$ is a Haar space of dimension $n+1$.
 
 Let $V$ be a linear subspace of $C([a,b])$ of finite dimension $N\ge1$. The following are equivalent:
 
+- (a) $V$ is a Haar space;
+- (b) for all distinct points $x_1,\dots,x_N\in[a,b]$ and all $y_1,\dots,y_N\in\mathbb{R}$ there is exactly one $v\in V$ with $v(x_i)=y_i$ for $i=1,\dots,N$;
+- (c) every $f\in C([a,b])$ has exactly one best approximation in $V$.
+
 In particular every $f\in C([a,b])$ has exactly one best approximation in $\mathcal P_n$, for every $n\ge0$.
 :::
 
