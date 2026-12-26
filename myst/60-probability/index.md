@@ -1,5 +1,5 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, and the central limit theorem."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations and distributions, transition kernels, Markov chains, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, and the central limit theorem."
 ---
 
 (sec-about-probability)=
@@ -7,7 +7,7 @@ description: "Probability theory: probability spaces, random variables and their
 
 This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
 Classification. Its pages treat probability spaces, random variables, independence, conditional
-expectations, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the
+expectations and distributions, transition kernels, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the
 law of large numbers, and the central limit theorem. Permanent tags assigned in this area begin with Y.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
@@ -16,8 +16,11 @@ sub-areas and subjects.
 *60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
 probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
 law](#sec-probability-spaces-and-independence); the [conditional expectation given a
-$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation); and [infinite products of probability spaces,
-with the existence of independent random variables](#sec-independent-variables-infinite-products). *60Bxx Probability theory on
+$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation); [infinite products of probability spaces,
+with the existence of independent random variables](#sec-independent-variables-infinite-products); [transition kernels, which
+describe the steps of Markov chains](#sec-transition-kernels); the [Ionescu Tulcea theorem on random sequences, with the
+existence of Markov chains](#sec-ionescu-tulcea-theorem); [regular conditional
+distributions](#sec-regular-conditional-distributions); and [conditional independence](#sec-conditional-independence). *60Bxx Probability theory on
 algebraic and topological structures* treats the [convergence of random variables in
 distribution](#sec-convergence-in-distribution) and [Gaussian measures](#sec-gaussian-measures). *60Exx Distribution
 theory* treats the [variance and the covariance, with Chebyshev's inequality](#sec-variance-and-covariance); the [usual
@@ -28,10 +31,12 @@ large numbers](#sec-strong-law-of-large-numbers) and the [central limit theorem]
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
 particular on the pages on [measures and their extension](#sec-measures-and-extension), on the
-[Radon–Nikodym theorem](#sec-radon-nikodym-theorem), and on the [weak convergence of
+[Radon–Nikodym theorem](#sec-radon-nikodym-theorem), on the [disintegration of
+measures](#sec-disintegration-of-measures), and on the [weak convergence of
 measures](#sec-weak-convergence-of-measures). Probability
 measures with only the values zero and one are treated on the page on [standard Borel
-spaces](#sec-standard-borel).
+spaces](#sec-standard-borel). [Posterior distributions and statistical decisions](#sec-statistical-decisions) are treated in the
+area Statistics.
 
 **Conventions.** A probability space is written $(\Omega,\mathcal{F},P)$. Random variables are
 measurable maps, with values in $\mathbb{R}$ if nothing else is said, and a family of events or

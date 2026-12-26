@@ -1,18 +1,24 @@
 ---
-description: "Statistics, the area 62-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Statistics: posterior distributions, Bayes's formula for densities, decision problems, the Bayes risk, and the minimax risk."
 ---
 
 (sec-about-statistics)=
 # Statistics
 
 This area of [ModernMath](#sec-modernmath) is the area 62-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZD.
+Mathematics Subject Classification. Its page on statistical decisions treats
+posterior distributions, Bayes's formula for densities, the Bayes risk, and the
+minimax risk. Permanent tags assigned in this area begin with ZD.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the [tree of ModernMath](https://modernmath.com/msc/62-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+its sub-areas and subjects. *62Cxx Statistical decision theory* treats [posterior
+distributions and statistical decisions](#sec-statistical-decisions).
+
+The area rests on the area [Probability theory and stochastic
+processes](#sec-about-probability), in particular on the pages on [transition
+kernels](#sec-transition-kernels) and on [regular conditional
+distributions](#sec-regular-conditional-distributions).
 
 ```{toctree}
 :maxdepth: 1
@@ -20,6 +26,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Bayes's essay of 1763 finds the posterior distribution of an unknown probability from the results of
+repeated trials {cite:p}`Bayes1763`. Wald's paper of 1949 treats statistical decision functions, with the
+Bayes risk and the minimax risk {cite:p}`Wald1949`. The history of the page gives the details.
+
+The page follows the books of Polyanskiy and Wu {cite:p}`PolyanskiyWu2024` and Billingsley
+{cite:p}`Billingsley1995`.
 
 % formalisation-note
 

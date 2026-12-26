@@ -1,0 +1,97 @@
+# Formalisations of statements of the area Statistics (62-XX)
+# (see formal/README.md).
+
+# 01-posterior-distributions-and-decisions
+
+def:posterior-distribution:
+  - decl: [ProbabilityTheory.posterior,
+      ProbabilityTheory.compProd_posterior_eq_map_swap]
+    match: definition
+    note: >-
+      In Mathlib the parameter space is a standard Borel space, and the
+      posterior distribution is a chosen one. The second declaration is the last
+      sentence of the definition. The model and the prior distribution are a
+      finite kernel and a finite measure.
+    checked: 2026-12-27
+
+prop:existence-of-posteriors:
+  - decl: [ProbabilityTheory.posterior,
+      ProbabilityTheory.compProd_posterior_eq_map_swap,
+      ProbabilityTheory.ae_eq_posterior_of_compProd_eq,
+      ProbabilityTheory.absolutelyContinuous_posterior_iff]
+    match: partial
+    note: >-
+      The first three are (1), and the last one is (2) for a standard Borel
+      space of parameters.
+    checked: 2026-12-27
+
+thm:bayes-formula-for-densities:
+  - decl: [ProbabilityTheory.posterior_eq_withDensity,
+      ProbabilityTheory.rnDeriv_posterior]
+    match: partial
+    note: >-
+      The formula is stated there for the densities with respect to the
+      distribution of the observations, and not for a given measure ν on X.
+    checked: 2026-12-27
+
+prop:rules-for-posteriors:
+  - decl: [ProbabilityTheory.posterior_comp_self,
+      ProbabilityTheory.posterior_posterior, ProbabilityTheory.posterior_comp]
+    match: partial
+    note: >-
+      In this order: (1), (2), and (3). The spaces of which a posterior
+      distribution is taken are standard Borel spaces there.
+    checked: 2026-12-27
+
+def:decision-problem:
+  - decl: [ProbabilityTheory.avgRisk, ProbabilityTheory.bayesRisk,
+      ProbabilityTheory.minimaxRisk, ProbabilityTheory.IsBayesEstimator]
+    match: definition
+    note: >-
+      The first is the integral of the risk with respect to the prior
+      distribution. The risk at one parameter and the minimax rules have no
+      names there, and the prior distribution may be any measure.
+    checked: 2026-12-27
+
+thm:bayes-risk-and-minimax-risk:
+  - decl: [ProbabilityTheory.bayesRisk_le_minimaxRisk,
+      ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk]
+    match: partial
+    note: >-
+      These are (1). Item (2) is not in Mathlib.
+    checked: 2026-12-27
+
+thm:risk-and-processing-of-data:
+  - decl: [ProbabilityTheory.bayesRisk_le_bayesRisk_comp,
+      ProbabilityTheory.minimaxRisk_le_minimaxRisk_comp,
+      ProbabilityTheory.bayesRisk_le_iInf, ProbabilityTheory.bayesRisk_const]
+    match: same
+    note: >-
+      In this order: the two inequalities, the inequality of the last sentence,
+      and the case of equality.
+    checked: 2026-12-27
+
+thm:bayes-estimators-from-posteriors:
+  - decl: [ProbabilityTheory.avgRisk_eq_lintegral_lintegral_lintegral,
+      ProbabilityTheory.lintegral_iInf_posterior_le_bayesRisk,
+      ProbabilityTheory.IsArgminEstimator,
+      ProbabilityTheory.IsArgminEstimator.avgRisk_eq_lintegral_iInf,
+      ProbabilityTheory.IsArgminEstimator.isBayesEstimator]
+    match: partial
+    note: >-
+      The first is (1); the second is (2) with the infimum over all decisions,
+      where the integral is the least upper bound of the integrals of smaller
+      simple functions; and the last three are the first claim of (3). The
+      description of all Bayes rules is not in Mathlib. In Mathlib the parameter
+      space is a standard Borel space, and the posterior distribution is a
+      chosen one.
+    checked: 2026-12-27
+
+ex:testing-two-hypotheses:
+  - decl: [ProbabilityTheory.posterior_boolKernel_apply_true,
+      ProbabilityTheory.posterior_boolKernel_apply_false]
+    match: partial
+    note: >-
+      These are (1), with the densities of the two distributions with respect to
+      the distribution of the observations. The other items are not in Mathlib.
+    checked: 2026-12-27

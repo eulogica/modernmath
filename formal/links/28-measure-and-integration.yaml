@@ -3511,3 +3511,74 @@ thm:lattice-implies-unimodular:
       the case of a compact quotient. The subgroup acts from the left in both.
       The last one is the criterion in (1) for unimodular groups.
     checked: 2026-12-26
+
+# 35-disintegration-of-measures
+
+thm:radon-nikodym-for-kernels:
+  - decl: [ProbabilityTheory.Kernel.rnDeriv,
+      ProbabilityTheory.Kernel.measurable_rnDeriv,
+      ProbabilityTheory.Kernel.rnDeriv_add_singularPart,
+      ProbabilityTheory.Kernel.mutuallySingular_singularPart,
+      ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure,
+      ProbabilityTheory.Kernel.measurableSet_absolutelyContinuous,
+      ProbabilityTheory.Kernel.measurableSet_mutuallySingular]
+    match: general
+    note: >-
+      The first four are the density and the decomposition, the next one says
+      that the density is a Radon–Nikodym derivative at every point, and the
+      last two are the measurable sets of the theorem. In Mathlib it is assumed
+      that the first space is countable or that the second one is countably
+      generated. The density has its values in [0, ∞] there, and it is finite
+      almost everywhere.
+    checked: 2026-12-27
+
+prop:comparison-of-products-with-kernels:
+  - decl: [ProbabilityTheory.Kernel.compProd_eq_iff,
+      ProbabilityTheory.rnDeriv_measure_compProd,
+      MeasureTheory.Measure.absolutelyContinuous_compProd_iff',
+      MeasureTheory.Measure.mutuallySingular_compProd_right_iff]
+    match: general
+    note: >-
+      In this order: (1), (2), (3), and (4). In Mathlib it is assumed that the
+      first space is countable or that the second one is countably generated.
+    checked: 2026-12-27
+
+def:disintegration:
+  - decl: [MeasureTheory.Measure.IsCondKernel,
+      ProbabilityTheory.Kernel.IsCondKernel]
+    match: definition
+    note: >-
+      These are the two definitions, for measures and for kernels. The kernel
+      need not be a probability kernel there.
+    checked: 2026-12-27
+
+thm:existence-of-disintegrations:
+  - decl: [MeasureTheory.Measure.condKernel,
+      MeasureTheory.Measure.disintegrate,
+      ProbabilityTheory.eq_condKernel_of_measure_eq_compProd,
+      ProbabilityTheory.Kernel.condKernel,
+      ProbabilityTheory.Kernel.disintegrate,
+      ProbabilityTheory.eq_condKernel_of_kernel_eq_compProd]
+    match: same
+    note: >-
+      The first three are the existence and the uniqueness in (1), and the last
+      three are those in (2), where the parameter space may also be countable
+      and the space X arbitrary.
+    checked: 2026-12-27
+
+ex:disintegrations-by-formulas:
+  - decl: MeasureTheory.Measure.IsCondKernel.apply_of_ne_zero
+    match: partial
+    note: >-
+      This is (1). Item (2) is not in Mathlib.
+    checked: 2026-12-27
+
+thm:disintegration-along-a-map:
+  - decl: [ProbabilityTheory.compProd_map_condDistrib,
+      ProbabilityTheory.condDistrib_comp_map,
+      ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd]
+    match: partial
+    note: >-
+      For the identity map of X and the map h these are the three claims of (1).
+      Item (2) is not among the declarations.
+    checked: 2026-12-27

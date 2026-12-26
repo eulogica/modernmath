@@ -73,7 +73,8 @@ by the $\pi$-$\lambda$ theorem ({prf:ref}`thm-pi-lambda`) it contains every meas
 :::
 
 A measurable map $\kappa\colon Y\to\mathcal{G}(X)$ is also called a *kernel* from $Y$ to $X$, and a *probability kernel* or
-*Markov kernel* if all the measures $\kappa(y)$ are probability measures.
+*Markov kernel* if all the measures $\kappa(y)$ are probability measures. Kernels are treated on
+[](#sec-transition-kernels).
 
 :::{prf:proposition} Measurable operations on measures
 :label: prop-measurable-operations-on-measures
