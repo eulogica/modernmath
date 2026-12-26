@@ -171,10 +171,10 @@ $\Phi(q,\rho,\rho')$ is replaced by $e(q)\leq\lVert\widehat{\rho}=\widehat{\rho'
 they are the conditions of {prf:ref}`thm-atomic-values-conditions`(2). Hence the equivalence holds
 for $\sigma$, every $P$-name $\tau$, and every condition $p$. By
 {prf:ref}`prop-forcing-names-induction`(3) it holds for all $P$-names. Let $e'\colon P\to B'$ be
-another completion map. By {prf:ref}`thm-atomic-values-conditions`(2), the relation
-$e'(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$, in which the translations and the value are
-formed with $e'$ and $B'$, satisfies the hypothesis on $\Phi$, because conditions (1) and (2) do not
-mention the completion. So it agrees with the relation
+another completion map to a complete Boolean algebra. By {prf:ref}`thm-atomic-values-conditions`(2),
+the relation $e'(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$, in which the translations and
+the value are formed with $e'$ and $B'$, satisfies the hypothesis on $\Phi$, because conditions (1)
+and (2) do not mention the completion. So it agrees with the relation
 $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$. For membership the statement follows by
 {prf:ref}`thm-atomic-values-conditions`(1).
 :::
@@ -293,8 +293,7 @@ for all $x,y\in D$.
 The element $\lVert x\in y\rVert$ is a supremum, and by {prf:ref}`prop-boolean-values-rules`(4) so
 is the complement of $\lVert x=y\rVert$. For an ultrafilter $F$ the definition says that $F$
 respects these suprema: if one of them belongs to $F$, then so does one of the elements of which it
-is the supremum. For other filters condition (2) asks for more. A filter that is generic over $D$ is
-generic over every subclass of $D$.
+is the supremum. A filter that is generic over $D$ is generic over every subclass of $D$.
 
 :::{prf:theorem} Genericity and atomic truth
 :label: thm-generic-filter-atomic-truth
@@ -519,7 +518,7 @@ given dense sets. For (1), take the sets $M'_{x,y}$ and $E'_{x,y}$ with $x,y\in 
 $E_{\sigma,\tau}$ with $\sigma,\tau\in N$ ({prf:ref}`thm-atomic-truth-lemma`).
 :::
 
-In (2) it is not enough that $N$ is countable.
+In part (2) of the corollary it is not enough that $N$ is countable, as the next example shows.
 
 :::{prf:example} Two names with different valuations at every filter
 :label: ex-names-without-generic-filter
@@ -530,8 +529,8 @@ $\sigma=\{(\check{j},p):p\in P,\ j\in\operatorname{ran}(p)\}$.
 
 The $B$-names $\widehat{\sigma}$ and $\widehat{\tau}$ are equal. Both have the domain
 $\{\widehat{\check{j}}:j\in J\}$. All weights of $\widehat{\tau}$ are $e(1)=1$. For $j\in J$ the set
-$\{p\in P:j\in\operatorname{ran}(p)\}$ is dense, because $\mathbb{N}$ is infinite, so the supremum
-of the elements $e(p)$ with $j\in\operatorname{ran}(p)$ is $1$
+$\{p\in P:j\in\operatorname{ran}(p)\}$ is dense by {prf:ref}`prop-dense-partial-functions`(2), so
+the supremum of the elements $e(p)$ with $j\in\operatorname{ran}(p)$ is $1$
 ({prf:ref}`prop-boolean-completion-antichains`(2)), and all weights of $\widehat{\sigma}$ are $1$,
 too. Hence $\lVert\widehat{\sigma}=\widehat{\tau}\rVert=1$.
 
@@ -539,13 +538,16 @@ Let $G$ be a filter on $P$. By {prf:ref}`prop-generic-filter-name`(1), $\tau^G=J
 the set of all $j\in J$ with $j\in\operatorname{ran}(p)$ for some $p\in G$. Any two elements of $G$
 are compatible, so $\bigcup G$ is a function from a subset of $\mathbb{N}$ to $J$
 ({prf:ref}`prop-compatible-partial-functions`), and $\sigma^G$ is its range. So $\sigma^G$ is
-countable, and $\sigma^G\neq\tau^G$. Hence statement (2) of {prf:ref}`thm-atomic-truth-lemma` is
-false for $N=\{\sigma,\tau\}$ and every filter $G$. The set $N$ is not closed under subnames, and
-every class of names that is closed under subnames and contains $\sigma$ is uncountable.
+countable, and $\sigma^G\neq\tau^G$. Hence the first equivalence in
+{prf:ref}`thm-atomic-truth-lemma`(2) fails for the names $\sigma$ and $\tau$ and every filter $G$.
+The set $\{\sigma,\tau\}$ is countable, but it is not closed under subnames: every class of names
+that is closed under subnames and contains $\sigma$ contains the names $\check{j}$ with $j\in J$,
+which are pairwise distinct by {prf:ref}`thm-canonical-forcing-names`(2).
 :::
 
-In the usual presentation of forcing, $N$ is the set of the $P$-names in a countable transitive
-model of set theory, and $G$ meets all dense sets that belong to the model.
+In the usual presentation of forcing, the class $N$ of {prf:ref}`thm-atomic-truth-lemma` is the set
+of the $P$-names in a countable transitive model of set theory, and $G$ meets all dense sets that
+belong to the model.
 
 % history
 

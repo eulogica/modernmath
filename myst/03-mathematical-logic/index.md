@@ -26,7 +26,7 @@ had a tag keep it.
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
-  Zermelo–Fraenkel set theory; forcing notions with their generic filters, chain conditions, and
+  Zermelo–Fraenkel set theory; forcing notions with their generic filters, chain conditions, names, and
   Boolean completions, Boolean-valued models, and the $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard Borel
   spaces and the Borel hierarchy, the classification of equivalence relations by Borel
   reducibility, and ideals on the natural numbers.

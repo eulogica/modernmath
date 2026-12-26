@@ -164,7 +164,7 @@ Let $P$ be a forcing notion and $G\subseteq P$.
 $\sigma^G$ is equal to $\tau^G$ for some $\tau\in\operatorname{dom}(\sigma)$, and
 $\operatorname{rank}(\tau^G)+1\leq\operatorname{rank}(\tau)+1\leq\operatorname{rank}(\sigma)$ by
 {prf:ref}`prop-forcing-names-induction`(2). So the inequality holds for $\sigma$, by
-{prf:ref}`prop-rank-rules`(1). So it holds for all $P$-names, by
+{prf:ref}`prop-rank-rules`(1). Hence it holds for all $P$-names, by
 {prf:ref}`prop-forcing-names-induction`(3).
 
 (3) Let $z\in\sigma^G$ with $\sigma\in N$. By (1) there is $\tau\in\operatorname{dom}(\sigma)$ with

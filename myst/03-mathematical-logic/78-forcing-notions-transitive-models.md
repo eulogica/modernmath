@@ -158,9 +158,10 @@ antichains in forcing notions in $M$ are subsets of $M$.
 :::
 
 For example, let $M$ be a countable transitive model of ZF, and let $\kappa$ be the first
-uncountable cardinal in the sense of $M$. By (4) the forcing notion $\kappa$, with the order in
-which $p\leq q$ only if $p=q$, satisfies the countable chain condition, but not the $\kappa$-chain
-condition in $M$. So the notion is not absolute, in contrast to the notions in
+uncountable cardinal in the sense of $M$. The set $\kappa$, with the order in which $p\leq q$ only
+if $p=q$, is a forcing notion in $M$, because the set of the pairs $(x,x)$ with $x\in\kappa$ belongs
+to $M$ by the axiom of separation in $M$. By (4) it satisfies the countable chain condition, but not
+the $\kappa$-chain condition in $M$. So the notion is not absolute, in contrast to the notions in
 {prf:ref}`thm-absolute-order-notions`. In the theory of forcing the condition in the sense of $M$ is
 the relevant one.
 
