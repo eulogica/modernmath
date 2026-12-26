@@ -146,8 +146,10 @@ Let $\{P_1,\dots,P_m\}$ be a subdivision for the function $\delta$ as in {prf:re
 {prf:ref}`lem-rules-for-the-flux`(4) gives
 
 $$
-\Phi_f(Q)=\sum_{j=1}^m\Phi_f(P_j)\leq\int_Qh(y)\,dy+\varepsilon C\lambda_n(Q)+\sum_{k\geq1}2^{-k}\varepsilon
-\leq\int_Q\operatorname{div}f(y)\,dy+\varepsilon\,(2+C\lambda_n(Q)) .
+\begin{gathered}
+\Phi_f(Q)=\sum_{j=1}^m\Phi_f(P_j)\leq\int_Qh(y)\,dy+\varepsilon C\lambda_n(Q)+\sum_{k\geq1}2^{-k}\varepsilon\\
+{}\leq\int_Q\operatorname{div}f(y)\,dy+\varepsilon\,(2+C\lambda_n(Q)) .
+\end{gathered}
 $$
 
 This holds for every $\varepsilon>0$.
