@@ -203,7 +203,12 @@ values, the $p$-adic numbers, and Henselian rings, with Hensel's lemma.
 
 [Commutative algebra](#sec-about-commutative-algebra) treats the prime ideals of
 commutative rings, with local rings and rings of fractions; primary decomposition; integral
-extensions; Noetherian rings; Dedekind domains; and Hilbert's Nullstellensatz.
+extensions; Noetherian rings; Dedekind domains; and Hilbert's Nullstellensatz. It also treats
+the Krull dimension of rings and the height of prime ideals, with Krull's height theorem;
+faithfully flat modules, with the equational criterion for flatness; adic completion, which is
+exact on the finitely generated modules over a Noetherian ring; and Kähler differentials, with
+the universal derivation, through which every derivation of an algebra over its base ring
+factors uniquely.
 
 [Algebraic geometry](#sec-about-algebraic-geometry) treats the prime spectrum of a
 commutative ring: the Zariski topology and its irreducible closed sets, the maps between
@@ -232,7 +237,9 @@ Goldie's theorem; and von Neumann regular rings, with von Neumann's
 coordinatisation of complemented modular lattices and unit-regular rings. It
 also treats the zero divisors of group rings, topological rings and modules,
 and two generalisations of rings: near-rings, such as the near-rings of maps
-on a group, and semirings, such as the tropical semiring.
+on a group, and semirings, such as the tropical semiring. Further pages treat coalgebras;
+bialgebras; Hopf algebras, with the theorem that the antipode, which generalises inversion in
+a group, reverses products; and group-like elements, which form a group in every Hopf algebra.
 
 [Nonassociative rings and algebras](#sec-about-nonassociative-rings) treats Lie algebras over
 fields and over commutative rings, with their ideals, modules, and derivations. It treats
@@ -254,7 +261,10 @@ heart of the category of abelian Polish groups is the category of abelian
 groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
 sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
-It also treats chain complexes and their homology, with projective resolutions.
+It also treats chain complexes and their homology, with projective resolutions; the
+localisation of categories at a class of morphisms, with the calculus of fractions;
+triangulated categories, with the long exact sequences of groups of morphisms that come from
+distinguished triangles; and monoidal categories, with the coherence theorem.
 
 [$K$-theory](#sec-about-k-theory) treats the Grothendieck group $K_0$ of a ring, which
 classifies the finitely generated projective modules up to stable isomorphism, with its
@@ -303,12 +313,17 @@ closed subfields of the complex numbers, and the extended real numbers. For func
 variable it treats derivatives, with the mean value theorem; Taylor's theorem; convex
 functions, with Jensen's inequality and the inequalities that follow from it;
 functions of bounded variation, with the signed measures that they define; absolutely
-continuous functions, with their description as indefinite integrals; and derivatives almost
+continuous functions, with their description as indefinite integrals; derivatives almost
 everywhere, with Lebesgue's theorem on monotone functions and the fundamental theorem of
-calculus for absolutely continuous functions. For functions of several variables it treats the
-derivative of maps between normed spaces, the inverse and implicit function theorems, and the
-change of variables in integrals. Its introduction also lists the folders and files of Mathlib
-on the subjects of the area.
+calculus for absolutely continuous functions; integrals over intervals, with the two
+fundamental theorems of calculus, integration by parts, the substitution rule, and the mean
+value theorems for integrals; and improper integrals, with criteria for their convergence. For
+functions of several variables it treats the derivative of maps between normed spaces; the
+inverse and implicit function theorems; the change of variables in integrals; the divergence
+theorem on boxes, with Green's theorem for rectangles; and integrals along curves, with the
+Poincaré lemma for one-forms on star-shaped open sets and the homotopy invariance of the
+integrals of closed one-forms. Its introduction also lists the folders and files of Mathlib on
+the subjects of the area.
 
 [Measure and integration](#sec-about-measure-and-integration) treats
 $\sigma$-algebras and measures, with products and other constructions of measurable spaces; the
@@ -414,7 +429,12 @@ approximation of continuous functions on a compact interval by polynomials: Bern
 polynomials, with Korovkin's theorem on sequences of positive operators; interpolation by
 polynomials, with its error; the best approximation by polynomials of at most a given degree,
 with the alternation theorem; Chebyshev polynomials; and Jackson's theorem, which bounds the
-error of the best approximation in terms of the smoothness of the function.
+error of the best approximation in terms of the smoothness of the function. It also treats
+sequences of nonnegative functions that peak at a point: they converge to $0$ uniformly
+outside every neighbourhood of the point, and their integrals over one such neighbourhood, of
+finite measure, converge to $1$. The integrals of their products with an integrable function
+converge to the value of that function at the point, if it is continuous there. A further page
+treats the trapezoidal rule for the approximation of integrals, with a formula for its error.
 
 [Harmonic analysis on Euclidean spaces](#sec-about-harmonic-analysis) treats the
 Stockwell transform, a time-frequency transform on the real line, with its inversion
