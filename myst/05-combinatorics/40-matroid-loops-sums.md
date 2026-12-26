@@ -225,9 +225,16 @@ this explains the names.
 
 % history
 
-For two finite matroids, the direct sum and its dual matroid are treated in Section 3 of {cite}`Oxley2003`. The direct sums of finite
-matroids are finitary, and so are their dual matroids. Las Vergnas and Bean proved that there are no other finitary matroids with finitary
-dual matroids (Section 2.1 of {cite}`BruhnEtAl2013`).
+The names of loops and parallel elements come from graphs, where a loop and a pair of parallel edges are circuits with one and with two
+elements of the cycle matroid (Section 1.1 of {cite}`Oxley2011`). Coloops are defined as the loops of the dual matroid also in Oxley's
+book (Section 2.1 of {cite}`Oxley2011`), which gives characterisations of the loops and the coloops of a finite matroid as exercises
+(Exercise 2 of Section 1.2, Exercise 6 of Section 1.4, and Exercise 5 of Section 2.1 of {cite}`Oxley2011`). It states that the deletion
+and the contraction of an element of a finite matroid are equal if and only if the element is a loop or a coloop (Corollary 3.1.24 of
+{cite}`Oxley2011`).
+
+For finitely many finite matroids, the direct sum is treated in Section 4.2 of {cite}`Oxley2011`, and for two of them, also its dual
+matroid (Section 3 of {cite}`Oxley2003`). The direct sums of finite matroids are finitary, and so are their dual matroids. Las Vergnas and
+Bean proved that there are no other finitary matroids with finitary dual matroids (Section 2.1 of {cite}`BruhnEtAl2013`).
 
 % formalisation-note
 
