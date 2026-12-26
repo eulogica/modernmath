@@ -14,8 +14,9 @@ It also contains the definition (Definition~\ref{def:regular-conditional-distrib
 (Proposition~\ref{prop:rules-for-conditional-distributions}); the conditional distributions of normally distributed variables
 (Example~\ref{ex:conditional-distributions-of-normal-variables}); an example that shows how the condition $\xi=\eta$ of probability zero
 leads to different answers (Example~\ref{ex:conditioning-on-a-null-event}); the conditional probabilities given a countably generated
-$\sigma$-algebra (Proposition~\ref{prop:conditional-probabilities-on-atoms}); and the construction of a random variable with a given
-conditional distribution (Corollary~\ref{cor:variables-with-given-conditional-distribution}).
+$\sigma$-algebra (Proposition~\ref{prop:conditional-probabilities-on-atoms}); the construction of a random variable with a given
+conditional distribution (Corollary~\ref{cor:variables-with-given-conditional-distribution}); and the decomposition of the variance into
+the mean of the conditional variance and the variance of the conditional expectation (Theorem~\ref{thm:law-of-total-variance}).
 
 \paragraph{Conventions.} On this page $(\Omega,\mathcal{F},P)$ is a probability space, $\mathcal{G}\subseteq\mathcal{F}$ is a
 $\sigma$-algebra, and $\xi\colon\Omega\to X$ and $\eta\colon\Omega\to Y$ are random variables with values in measurable spaces $X$ and
@@ -244,6 +245,56 @@ P(\xi'\in A,\,f(\xi',U)\in B)=\int_A\ell(\{u:f(x,u)\in B\})\,dP_\xi(x)\\
 for all measurable sets $A\subseteq X$ and $B\subseteq Y$, where $\ell$ is Lebesgue measure on $[0,1]$.
 \end{proof}
 
+\subsection{Conditional variance}\label{sec:rc-variance}
+
+\begin{definition}[Conditional variance]\label{def:conditional-variance}
+\uses{def:conditional-expectation-random-variable, def:variance-covariance, cor:contraction-in-lebesgue-spaces}
+Let $\zeta$ be a square integrable real random variable. The \emph{conditional variance} of $\zeta$ given $\mathcal{G}$ is the random
+variable
+\[
+\operatorname{Var}(\zeta\mid\mathcal{G})=\mathbb{E}\big((\zeta-\mathbb{E}(\zeta\mid\mathcal{G}))^2\bigm|\mathcal{G}\big).
+\]
+\end{definition}
+
+The random variable $\mathbb{E}(\zeta\mid\mathcal{G})$ is square integrable by Corollary~\ref{cor:contraction-in-lebesgue-spaces}. For the
+trivial $\sigma$-algebra $\mathcal{G}=\{\emptyset,\Omega\}$ the conditional variance is the constant $\operatorname{Var}(\zeta)$.
+
+\begin{theorem}[Law of total variance]\label{thm:law-of-total-variance}
+\uses{def:conditional-variance, def:regular-conditional-distribution, def:variance-covariance}
+Let $\zeta$ be a square integrable real random variable.
+\begin{enumerate}
+\item $\operatorname{Var}(\zeta\mid\mathcal{G})=\mathbb{E}(\zeta^2\mid\mathcal{G})-\mathbb{E}(\zeta\mid\mathcal{G})^2$ almost surely. If
+  $A$ is an event and $p=P(A\mid\mathcal{G})$, then $\operatorname{Var}(1_A\mid\mathcal{G})=p(1-p)$ almost surely.
+\item $\operatorname{Var}(\zeta)=\mathbb{E}(\operatorname{Var}(\zeta\mid\mathcal{G}))+\operatorname{Var}(\mathbb{E}(\zeta\mid\mathcal{G}))$.
+\item Let $\kappa$ be a regular conditional distribution of $\zeta$ given $\mathcal{G}$. For almost every $\omega\in\Omega$ the
+  probability measure $\kappa(\omega)$ on $\mathbb{R}$ has a finite second moment, its mean is $\mathbb{E}(\zeta\mid\mathcal{G})(\omega)$,
+  and its variance is $\operatorname{Var}(\zeta\mid\mathcal{G})(\omega)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{cor:contraction-in-lebesgue-spaces, thm:pull-out-property, prop:rules-for-conditional-expectations, prop:rules-for-variance,
+  thm:conditional-expectations-as-integrals}
+Let $\gamma=\mathbb{E}(\zeta\mid\mathcal{G})$. It is square integrable (Corollary~\ref{cor:contraction-in-lebesgue-spaces}), and so
+$\gamma\zeta$ is integrable. (1) We have $(\zeta-\gamma)^2=\zeta^2-2\gamma\zeta+\gamma^2$, and
+$\mathbb{E}(\gamma\zeta\mid\mathcal{G})=\gamma^2$ by Theorem~\ref{thm:pull-out-property}. This gives the first formula. The second one is
+the case $\zeta=1_A$, because $1_A^2=1_A$.
+
+(2) By (1) and Proposition~\ref{prop:rules-for-conditional-expectations}(1) the mean of $\operatorname{Var}(\zeta\mid\mathcal{G})$ is
+$\mathbb{E}(\zeta^2)-\mathbb{E}(\gamma^2)$. Since $\mathbb{E}(\gamma)=\mathbb{E}(\zeta)$, the variance of $\gamma$ is
+$\mathbb{E}(\gamma^2)-\mathbb{E}(\zeta)^2$. The sum is $\operatorname{Var}(\zeta)$ (Proposition~\ref{prop:rules-for-variance}(1)).
+
+(3) By Theorem~\ref{thm:conditional-expectations-as-integrals}(2), for almost every $\omega$, the functions $y\mapsto y$ and
+$y\mapsto y^2$ are integrable with respect to $\kappa(\omega)$, and their integrals are the values at $\omega$ of
+$\mathbb{E}(\zeta\mid\mathcal{G})$ and $\mathbb{E}(\zeta^2\mid\mathcal{G})$. So the claim follows from (1).
+\end{proof}
+
+The first summand in (2) is the mean square error if $\zeta$ is replaced by $\mathbb{E}(\zeta\mid\mathcal{G})$, which is the best
+approximation of $\zeta$ in the mean square by random variables that are measurable with respect to $\mathcal{G}$
+(Theorem~\ref{thm:conditional-expectation-projection}). For the variables of
+Example~\ref{ex:conditional-distributions-of-normal-variables} the conditional variance
+$\operatorname{Var}(\eta\mid\sigma(\xi))=\operatorname{Var}(\eta)-b\operatorname{Cov}(\xi,\eta)$ is constant.
+
 \history
 
 Kallenberg reports that conditional densities have been computed since Laplace's work of 1774, that Kolmogorov gave in 1933 the general
@@ -253,9 +304,11 @@ shown by Dieudonné in 1948 \cite[p.~42]{Dieudonne1948LebesgueNikodym}. Corollar
 is called the transfer theorem by Kallenberg, who writes that it was noted by many authors and may have been stated explicitly for the
 first time by Aldous in 1981 \cite[p.~859]{Kallenberg2021}.
 
-The text follows Kallenberg \cite[Chapter~8]{Kallenberg2021} and Billingsley \cite[Section~33]{Billingsley1995}.
+The text follows Kallenberg \cite[Chapter~8]{Kallenberg2021}, Billingsley \cite[Section~33]{Billingsley1995}, and, for the conditional
+variance, Mathlib.
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the directory \nolinkurl{Mathlib/Probability}: the files
-\nolinkurl{Kernel/CondDistrib.lean} and \nolinkurl{Kernel/Condexp.lean} (by Rémy Degenne).
+\nolinkurl{Kernel/CondDistrib.lean} and \nolinkurl{Kernel/Condexp.lean} (by Rémy Degenne), and \nolinkurl{CondVar.lean} and
+\nolinkurl{Distributions/TwoValued.lean} (by Yaël Dillies).

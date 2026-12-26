@@ -1186,6 +1186,24 @@ prop:conditional-probabilities-on-atoms:
       is not in Mathlib.
     checked: 2026-12-27
 
+def:conditional-variance:
+  - decl: ProbabilityTheory.condVar
+    match: definition
+    note: >-
+      The same definition, for a measure that is σ-finite on the smaller
+      σ-algebra. The function is 0 if the square is not integrable.
+    checked: 2026-12-27
+
+thm:law-of-total-variance:
+  - decl: [ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp,
+      ProbabilityTheory.condVar_of_ae_eq_zero_or_one,
+      ProbabilityTheory.integral_condVar_add_variance_condExp]
+    match: partial
+    note: >-
+      The first two are the two parts of (1), and the third one is (2). Item (3),
+      on the regular conditional distribution, is not stated in Mathlib.
+    checked: 2026-12-27
+
 # 14-conditional-independence
 
 def:conditional-independence:

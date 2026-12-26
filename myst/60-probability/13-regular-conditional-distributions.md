@@ -15,8 +15,9 @@ It also contains the definition ({prf:ref}`def-regular-conditional-distribution`
 ({prf:ref}`prop-rules-for-conditional-distributions`); the conditional distributions of normally distributed variables
 ({prf:ref}`ex-conditional-distributions-of-normal-variables`); an example that shows how the condition $\xi=\eta$ of probability zero
 leads to different answers ({prf:ref}`ex-conditioning-on-a-null-event`); the conditional probabilities given a countably generated
-$\sigma$-algebra ({prf:ref}`prop-conditional-probabilities-on-atoms`); and the construction of a random variable with a given
-conditional distribution ({prf:ref}`cor-variables-with-given-conditional-distribution`).
+$\sigma$-algebra ({prf:ref}`prop-conditional-probabilities-on-atoms`); the construction of a random variable with a given
+conditional distribution ({prf:ref}`cor-variables-with-given-conditional-distribution`); and the decomposition of the variance into
+the mean of the conditional variance and the variance of the conditional expectation ({prf:ref}`thm-law-of-total-variance`).
 
 **Conventions.** On this page $(\Omega,\mathcal{F},P)$ is a probability space, $\mathcal{G}\subseteq\mathcal{F}$ is a
 $\sigma$-algebra, and $\xi\colon\Omega\to X$ and $\eta\colon\Omega\to Y$ are random variables with values in measurable spaces $X$ and
@@ -241,6 +242,57 @@ $$
 for all measurable sets $A\subseteq X$ and $B\subseteq Y$, where $\ell$ is Lebesgue measure on $[0,1]$.
 :::
 
+(sec-rc-variance)=
+## Conditional variance
+
+:::{prf:definition} Conditional variance
+:label: def-conditional-variance
+
+Let $\zeta$ be a square integrable real random variable. The *conditional variance* of $\zeta$ given $\mathcal{G}$ is the random
+variable
+
+$$
+\operatorname{Var}(\zeta\mid\mathcal{G})=\mathbb{E}\big((\zeta-\mathbb{E}(\zeta\mid\mathcal{G}))^2\bigm|\mathcal{G}\big).
+$$
+:::
+
+The random variable $\mathbb{E}(\zeta\mid\mathcal{G})$ is square integrable by {prf:ref}`cor-contraction-in-lebesgue-spaces`. For the
+trivial $\sigma$-algebra $\mathcal{G}=\{\emptyset,\Omega\}$ the conditional variance is the constant $\operatorname{Var}(\zeta)$.
+
+:::{prf:theorem} Law of total variance
+:label: thm-law-of-total-variance
+
+Let $\zeta$ be a square integrable real random variable.
+
+1. $\operatorname{Var}(\zeta\mid\mathcal{G})=\mathbb{E}(\zeta^2\mid\mathcal{G})-\mathbb{E}(\zeta\mid\mathcal{G})^2$ almost surely. If
+   $A$ is an event and $p=P(A\mid\mathcal{G})$, then $\operatorname{Var}(1_A\mid\mathcal{G})=p(1-p)$ almost surely.
+2. $\operatorname{Var}(\zeta)=\mathbb{E}(\operatorname{Var}(\zeta\mid\mathcal{G}))+\operatorname{Var}(\mathbb{E}(\zeta\mid\mathcal{G}))$.
+3. Let $\kappa$ be a regular conditional distribution of $\zeta$ given $\mathcal{G}$. For almost every $\omega\in\Omega$ the
+   probability measure $\kappa(\omega)$ on $\mathbb{R}$ has a finite second moment, its mean is $\mathbb{E}(\zeta\mid\mathcal{G})(\omega)$,
+   and its variance is $\operatorname{Var}(\zeta\mid\mathcal{G})(\omega)$.
+:::
+
+:::{prf:proof}
+Let $\gamma=\mathbb{E}(\zeta\mid\mathcal{G})$. It is square integrable ({prf:ref}`cor-contraction-in-lebesgue-spaces`), and so
+$\gamma\zeta$ is integrable. (1) We have $(\zeta-\gamma)^2=\zeta^2-2\gamma\zeta+\gamma^2$, and
+$\mathbb{E}(\gamma\zeta\mid\mathcal{G})=\gamma^2$ by {prf:ref}`thm-pull-out-property`. This gives the first formula. The second one is
+the case $\zeta=1_A$, because $1_A^2=1_A$.
+
+(2) By (1) and {prf:ref}`prop-rules-for-conditional-expectations`(1) the mean of $\operatorname{Var}(\zeta\mid\mathcal{G})$ is
+$\mathbb{E}(\zeta^2)-\mathbb{E}(\gamma^2)$. Since $\mathbb{E}(\gamma)=\mathbb{E}(\zeta)$, the variance of $\gamma$ is
+$\mathbb{E}(\gamma^2)-\mathbb{E}(\zeta)^2$. The sum is $\operatorname{Var}(\zeta)$ ({prf:ref}`prop-rules-for-variance`(1)).
+
+(3) By {prf:ref}`thm-conditional-expectations-as-integrals`(2), for almost every $\omega$, the functions $y\mapsto y$ and
+$y\mapsto y^2$ are integrable with respect to $\kappa(\omega)$, and their integrals are the values at $\omega$ of
+$\mathbb{E}(\zeta\mid\mathcal{G})$ and $\mathbb{E}(\zeta^2\mid\mathcal{G})$. So the claim follows from (1).
+:::
+
+The first summand in (2) is the mean square error if $\zeta$ is replaced by $\mathbb{E}(\zeta\mid\mathcal{G})$, which is the best
+approximation of $\zeta$ in the mean square by random variables that are measurable with respect to $\mathcal{G}$
+({prf:ref}`thm-conditional-expectation-projection`). For the variables of
+{prf:ref}`ex-conditional-distributions-of-normal-variables` the conditional variance
+$\operatorname{Var}(\eta\mid\sigma(\xi))=\operatorname{Var}(\eta)-b\operatorname{Cov}(\xi,\eta)$ is constant.
+
 % history
 
 Kallenberg reports that conditional densities have been computed since Laplace's work of 1774, that Kolmogorov gave in 1933 the general
@@ -250,9 +302,11 @@ shown by Dieudonné in 1948 (p. 42 of {cite}`Dieudonne1948LebesgueNikodym`). {pr
 is called the transfer theorem by Kallenberg, who writes that it was noted by many authors and may have been stated explicitly for the
 first time by Aldous in 1981 (p. 859 of {cite}`Kallenberg2021`).
 
-The text follows Kallenberg (Chapter 8 of {cite}`Kallenberg2021`) and Billingsley (Section 33 of {cite}`Billingsley1995`).
+The text follows Kallenberg (Chapter 8 of {cite}`Kallenberg2021`), Billingsley (Section 33 of {cite}`Billingsley1995`), and, for the
+conditional variance, Mathlib.
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`: the files
-`Kernel/CondDistrib.lean` and `Kernel/Condexp.lean` (by Rémy Degenne).
+`Kernel/CondDistrib.lean` and `Kernel/Condexp.lean` (by Rémy Degenne), and `CondVar.lean` and
+`Distributions/TwoValued.lean` (by Yaël Dillies).

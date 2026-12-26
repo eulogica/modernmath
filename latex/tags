@@ -13337,3 +13337,6 @@ ZD0D sec:sd-bayes-rules
 ZD0E thm:bayes-estimators-from-posteriors
 ZD0F ex:estimating-a-normal-mean
 ZD0G ex:testing-two-hypotheses
+Y06C sec:rc-variance
+Y06D def:conditional-variance
+Y06E thm:law-of-total-variance
