@@ -196,9 +196,13 @@ stem	primary	secondary	note
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
+13-commutative-algebra/09-adic-completion	13B35		adic completion of rings and modules
+13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
+13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
+13-commutative-algebra/10-kaehler-differentials	13N05		derivations and the module of differentials
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 14-algebraic-geometry/02-weierstrass-equations	14H52	11G05 14H20	singular points of cubic curves (14H20); elliptic curves over the rational numbers (11G05)
 14-algebraic-geometry/03-j-invariant	14H52	11G05 14H37	automorphisms of elliptic curves (14H37); quadratic twists (11G05)

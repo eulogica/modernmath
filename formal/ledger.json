@@ -2715,6 +2715,321 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AdicCompletion",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.algebraMap_isLocalHom_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/LocalRing.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "cor:noetherian-local-completion-faithfully-flat"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.eval",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "def",
+  "line": 375,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.eval_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "prop:adic-completion-coordinate-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.evalₐ",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Algebra.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.flat_of_isNoetherian",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean",
+  "kind": "instance",
+  "line": 375,
+  "labels": [
+   "cor:noetherian-local-completion-faithfully-flat",
+   "thm:noetherian-adic-completion-flat"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.isAdicComplete",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Completeness.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:adic-completion-finitely-generated-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.isAdicComplete_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/LocalRing.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:adic-completion-local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.isLocalRing_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/LocalRing.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "cor:noetherian-local-completion-faithfully-flat",
+   "prop:adic-completion-local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.map_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Exactness.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:adic-completion-exactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Exactness.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:adic-completion-exactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.map_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Exactness.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:adic-completion-surjective-maps",
+   "thm:adic-completion-exactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.maximalIdeal_eq_map_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/LocalRing.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:adic-completion-local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.module",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Algebra.lean",
+  "kind": "instance",
+  "line": 322,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.of",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "def",
+  "line": 365,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.ofTensorProductEquivOfFiniteNoetherian",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "thm:adic-completion-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.ofTensorProduct_bijective_of_finite_of_isNoetherian",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:adic-completion-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.ofTensorProduct_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/AsTensorProduct.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "thm:adic-completion-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.of_bijective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "theorem",
+  "line": 661,
+  "labels": [
+   "def:adically-complete-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.of_injective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "prop:adic-completion-coordinate-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.pow_smul_top_eq_ker_eval",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Completeness.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:adic-completion-finitely-generated-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.smul_eval",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Algebra.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AdicCompletion.subalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Algebra.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:adic-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AdjoinRoot.instField",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
@@ -33975,6 +34290,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Derivation",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Derivation/Basic.lean",
+  "kind": "structure",
+  "line": 48,
+  "labels": [
+   "def:relative-derivation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Derivation.instModule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Derivation/Basic.lean",
+  "kind": "instance",
+  "line": 280,
+  "labels": [
+   "def:relative-derivation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Derivation.llcomp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Derivation/Basic.lean",
+  "kind": "def",
+  "line": 312,
+  "labels": [
+   "thm:kaehler-differentials-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Derivation.map_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Derivation/Basic.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "def:relative-derivation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Descriptive.Tree.drop",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
@@ -61417,6 +61784,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.comap_map_eq_self_of_faithfullyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:faithfully-flat-ideal-contraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.connectedComponentOfZero",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Ring/Ideal.lean",
@@ -61477,6 +61857,19 @@
   "labels": [
    "cor:integral-chains",
    "thm:lying-over"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.exists_isPrime_liesOver_of_faithfullyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "thm:faithfully-flat-spectrum"
   ],
   "sha256": null,
   "group": 2,
@@ -61594,6 +61987,58 @@
   "line": 27,
   "labels": [
    "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:height-of-a-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height_le_card_of_mem_minimalPrimes_span_finset",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "thm:krull-height-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:krull-principal-ideal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height_le_spanRank_toENat_of_mem_minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:krull-height-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -62023,6 +62468,19 @@
   "line": 76,
   "labels": [
    "prop:prime-ideal-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.sup_isMaximal_height_eq_ringKrullDim",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "lemma",
+  "line": 470,
+  "labels": [
+   "prop:ring-krull-dimension-supremum-heights"
   ],
   "sha256": null,
   "group": 2,
@@ -64646,6 +65104,19 @@
   "line": 101,
   "labels": [
    "def:freiman-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAdicComplete",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:adically-complete-module"
   ],
   "sha256": null,
   "group": 2,
@@ -69950,6 +70421,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsHausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:adically-complete-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsHereditarilyLindelof",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -71303,6 +71787,19 @@
   "line": 145,
   "labels": [
    "thm:localisation-at-a-prime"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalization.AtPrime.ringKrullDim_eq_height",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "def:height-of-a-prime-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -73996,6 +74493,19 @@
   "line": 80,
   "labels": [
    "def:diophantine-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrecomplete",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "def:adically-complete-module"
   ],
   "sha256": null,
   "group": 2,
@@ -78122,6 +78632,268 @@
   "line": 550,
   "labels": [
    "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "def:kaehler-differentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.D",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "def:kaehler-differentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.D_apply",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "def:kaehler-differentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 865,
+  "labels": [
+   "thm:kaehler-differentials-conormal-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.exact_mapBaseChange_map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "lemma",
+  "line": 782,
+  "labels": [
+   "thm:kaehler-differentials-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.ideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "abbrev",
+  "line": 63,
+  "labels": [
+   "def:kaehler-differentials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.kerCotangentToTensor_toCotangent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "lemma",
+  "line": 814,
+  "labels": [
+   "thm:kaehler-differentials-conormal-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.kerTotal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "def",
+  "line": 505,
+  "labels": [
+   "prop:kaehler-differentials-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.kerTotal_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "prop:kaehler-differentials-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.linearMapEquivDerivation",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "def",
+  "line": 356,
+  "labels": [
+   "thm:kaehler-differentials-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.mapBaseChange_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "lemma",
+  "line": 870,
+  "labels": [
+   "thm:kaehler-differentials-conormal-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.mapBaseChange_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 750,
+  "labels": [
+   "thm:kaehler-differentials-conormal-sequence",
+   "thm:kaehler-differentials-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.map_D",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 695,
+  "labels": [
+   "thm:kaehler-differentials-conormal-sequence",
+   "thm:kaehler-differentials-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.map_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 740,
+  "labels": [
+   "thm:kaehler-differentials-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.quotKerTotalEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "def",
+  "line": 582,
+  "labels": [
+   "prop:kaehler-differentials-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.span_range_derivation",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:kaehler-differentials-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.subsingleton_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/Basic.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "prop:kaehler-differentials-surjective-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.tensorKaehlerEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/TensorProduct.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "prop:kaehler-differentials-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.tensorKaehlerEquivBase",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/TensorProduct.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "prop:kaehler-differentials-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KaehlerDifferential.tensorKaehlerEquiv_tmul_D",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Kaehler/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 269,
+  "labels": [
+   "prop:kaehler-differentials-base-change"
   ],
   "sha256": null,
   "group": 2,
@@ -107910,6 +108682,151 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.FaithfullyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "class",
+  "line": 63,
+  "labels": [
+   "def:faithfully-flat-module",
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.iff_exact_iff_lTensor_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 442,
+  "labels": [
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.iff_flat_and_lTensor_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.iff_flat_and_proper_ideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.iff_zero_iff_lTensor_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 520,
+  "labels": [
+   "def:faithfully-flat-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.lTensor_exact_iff_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.lTensor_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "thm:faithfully-flat-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.of_comap_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "thm:faithfully-flat-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.of_flat_of_isLocalHom",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "cor:flat-local-hom-faithfully-flat",
+   "cor:noetherian-local-completion-faithfully-flat"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.tensorProduct_mk_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:faithfully-flat-module-map-injective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FaithfullyFlat.zero_iff_lTensor_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "def:faithfully-flat-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Finite.exists_comp_eq_id_of_projective",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Finiteness/Projective.lean",
@@ -108015,6 +108932,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Flat.iff_forall_isTrivialRelation",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/EquationalCriterion.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:equational-criterion-for-flatness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Flat.iff_rTensor_exact",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/Basic.lean",
@@ -108100,6 +109030,19 @@
   "line": 555,
   "labels": [
    "cor:tensor-product-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsTrivialRelation",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/EquationalCriterion.lean",
+  "kind": "abbrev",
+  "line": 74,
+  "labels": [
+   "thm:equational-criterion-for-flatness"
   ],
   "sha256": null,
   "group": 2,
@@ -128871,6 +129814,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PrimeSpectrum.comap_surjective_of_faithfullyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/FaithfullyFlat/Algebra.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "thm:faithfully-flat-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrimeSpectrum.compactSpace",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
@@ -128930,6 +129886,19 @@
   "line": 438,
   "labels": [
    "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.height_eq_orderHeight",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "def:height-of-a-prime-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -137217,12 +138186,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ring.krullDimLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:ring-krull-dimension-at-most-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ring.krullDimLE_zero_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
   "kind": "lemma",
   "line": 104,
   "labels": [
+   "prop:ring-krull-dimension-at-most-zero",
    "thm:commutative-artinian-rings"
   ],
   "sha256": null,
@@ -187075,6 +188058,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isHausdorff_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AdicCompletion/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:adic-completion-coordinate-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isHomeomorph_iff_continuous_bijective",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
@@ -195402,6 +196398,84 @@
   "line": 124,
   "labels": [
    "lem:riesz-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "def:ring-krull-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim_eq_bot_iff_subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:ring-krull-dimension-extremes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim_eq_zero_of_field",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Field.lean",
+  "kind": "theorem",
+  "line": 24,
+  "labels": [
+   "prop:ring-krull-dimension-extremes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim_le_spanFinrank_maximalIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 513,
+  "labels": [
+   "cor:noetherian-local-ring-finite-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/NonZeroDivisors.lean",
+  "kind": "lemma",
+  "line": 32,
+  "labels": [
+   "prop:ring-krull-dimension-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ringKrullDim_quotient_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:ring-krull-dimension-quotients"
   ],
   "sha256": null,
   "group": 2,
