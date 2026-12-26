@@ -436,8 +436,10 @@ convex hulls; the theorems of Carathéodory, Radon, and Helly; and convex functi
 Jensen's inequality.
 
 [Differential geometry](#sec-about-differential-geometry) treats Riemannian metrics
-on open subsets of Euclidean space, with their distances, their Levi-Civita connections,
-their curvature, and their volumes.
+on open subsets of Euclidean space, with their distances, their Levi-Civita connections, their
+curvature, and their volumes; Riemannian manifolds, with their local isometries and their
+coverings; and conformal metrics on closed surfaces, where a conformal class with negative
+total curvature contains exactly one metric of curvature $-1$.
 
 [General topology](#sec-about-general-topology) treats topological
 spaces and continuous maps, with the separation axioms, compact, paracompact, and connected
@@ -459,8 +461,10 @@ bundles; and vector bundles.
 [Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering
 spaces, and deck transformations; orientations and fundamental classes of manifolds, with
-degrees of maps and connected sums; the simplicial volume of closed manifolds; and relative CW
-complexes.
+degrees of maps and connected sums; the simplicial volume of closed manifolds; hyperbolic
+manifolds, which are the quotients of hyperbolic space by discrete groups of isometries that
+act freely, with their volumes and, for finite volume in dimension at least three, their
+rigidity; and relative CW complexes.
 
 [Global analysis, analysis on manifolds](#sec-about-global-analysis) treats smooth manifolds,
 among them spheres and projective spaces; smooth maps and diffeomorphisms; the derivatives of
