@@ -864,30 +864,38 @@ prop:hilbert-completion:
     checked: 2026-12-17
 
 thm:closed-convex-projection:
-  - decl: [exists_norm_eq_iInf_of_complete_convex, norm_eq_iInf_iff_real_inner_le_zero, Submodule.exists_norm_eq_iInf_of_complete_subspace, Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.starProjection, Submodule.lipschitzWith_starProjection]
+  - decl: [exists_norm_eq_iInf_of_complete_convex,
+      norm_eq_iInf_iff_real_inner_le_zero,
+      Submodule.exists_norm_eq_iInf_of_complete_subspace,
+      Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.starProjection,
+      Submodule.lipschitzWith_starProjection]
     match: partial
     note: >-
-      For a real inner product space F, exists_norm_eq_iInf_of_complete_convex is the existence
-      in (1) for a nonempty complete convex set, and norm_eq_iInf_iff_real_inner_le_zero is the
-      characterisation (2); a complex inner product space is a real one with the same norm
-      (InnerProductSpace.rclikeToReal), with real inner product re ⟪x, y⟫. For a complete
-      subspace over ℝ or ℂ, Submodule.exists_norm_eq_iInf_of_complete_subspace and
-      Submodule.norm_eq_iInf_iff_inner_eq_zero give (1) and (4), and the projection is the
-      continuous linear map Submodule.starProjection. For a convex set neither the uniqueness in
-      (1) nor the estimate (3) is stated; for a subspace, (3) is
-      Submodule.lipschitzWith_starProjection.
-    checked: 2026-12-23
+      For a real inner product space F, exists_norm_eq_iInf_of_complete_convex
+      is the existence in (1) for a nonempty complete convex set, and
+      norm_eq_iInf_iff_real_inner_le_zero is the characterisation (2); a complex
+      inner product space is a real one with the same norm
+      (InnerProductSpace.rclikeToReal), with real inner product re ⟪x, y⟫. For a
+      complete subspace over ℝ or ℂ,
+      Submodule.exists_norm_eq_iInf_of_complete_subspace and
+      Submodule.norm_eq_iInf_iff_inner_eq_zero give (1) and (4), and the
+      projection is the continuous linear map Submodule.starProjection. For a
+      convex set neither the uniqueness in (1) nor the estimate (3) is stated;
+      for them see the link to Tau Ceti.
+    checked: 2026-12-26
   - decl: [TauCeti.metricProj, TauCeti.exists_norm_sub_eq_infDist_of_isComplete,
-      TauCeti.eq_metricProj_of_norm_sub_eq_infDist, TauCeti.metricProj_eq_iff]
+      TauCeti.eq_metricProj_of_norm_sub_eq_infDist, TauCeti.metricProj_eq_iff,
+      Convex.exists_lipschitzWith_one_forall_inner_le_zero]
     source: tauceti
     match: partial
     note: >-
-      (1) and (2) for a nonempty complete convex set in a real inner product
-      space: metricProj K x is a nearest point of K, every nearest point is
-      equal to it, and it is characterised by the inequality of (2). A complex
-      space is a real one with the real part of its inner product. The estimate
-      (3) for a convex set was not found; ‖metricProj K x − u‖ ≤ ‖x − u‖ for u
-      in K is its case f₂ ∈ K (norm_metricProj_sub_le).
+      (1), (2), and (3) for a nonempty complete convex set K in a real inner
+      product space: metricProj K x is a nearest point of K, every nearest point
+      is equal to it, and it is characterised by the inequality of (2). By the
+      last declaration there is a map with Lipschitz constant 1 whose values
+      satisfy (2), so that it is the projection onto K. A complex space is a
+      real one with the real part of its inner product. With (4), which the link
+      to Mathlib contains, the two links give the theorem.
     checked: 2026-12-26
 
 prop:orthogonal-complement:
@@ -2585,15 +2593,17 @@ thm:james:
 thm:dual-separable:
   - decl: [TauCeti.separableSpace_of_separableSpace_strongDual,
       lp.separableSpace_iff_countable,
-      TauCeti.surjective_inclusionInDoubleDual_strongDual_iff]
+      TauCeti.surjective_inclusionInDoubleDual_strongDual_iff,
+      BoundedContinuousFunction.not_separableSpace_of_infinite]
     source: tauceti
     match: partial
     note: >-
       The first is the first assertion, for normed spaces over ℝ or ℂ. The
       second contains the separability of ℓ¹, and the third is that a Banach
       space is reflexive if and only if its dual is, from which the assertion on
-      reflexive separable spaces follows. That ℓ^∞ and L^∞ are not separable was
-      not found.
+      reflexive separable spaces follows. The last one contains that ℓ^∞, the
+      space of the bounded functions on ℕ, is not separable. That L^∞ is not
+      separable was not found.
     checked: 2026-12-26
 
 thm:ball-metrizable:
@@ -2972,14 +2982,19 @@ prop:rank-one-matrix:
     checked: 2026-12-23
 
 prop:extension-of-isometries:
-  - decl: [LinearIsometry.extend, LinearIsometry.extend_apply]
+  - decl: [LinearIsometry.extend, LinearIsometry.extend_apply,
+      Orthonormal.exists_orthonormalBasis_extension_of_card_eq,
+      OrthonormalBasis.equiv, OrthonormalBasis.equiv_apply_basis]
     match: partial
     note: >-
-      Item (1): for a submodule S of a finite-dimensional inner product space V, a
-      linear isometry of S into V extends to a linear isometry of V into V, which
-      is surjective, V being finite-dimensional. Item (2), the case of the span of
-      an orthonormal family, is not stated.
-    checked: 2026-12-23
+      Item (1): for a submodule S of a finite-dimensional inner product space V,
+      a linear isometry of S into V extends to a linear isometry of V into V,
+      which is surjective, V being finite-dimensional. Item (2) is the
+      combination of the other declarations and is not stated by itself: an
+      orthonormal family extends to an orthonormal basis indexed by a set with
+      dim V elements, and there is a linear isometric equivalence that takes one
+      orthonormal basis to another.
+    checked: 2026-12-26
 
 def:weak-operator-topology:
   - decl: [ContinuousLinearMapWOT, ContinuousLinearMapWOT.inducingFn, ContinuousLinearMapWOT.instTopologicalSpace, ContinuousLinearMapWOT.continuous_dual_apply, PointwiseConvergenceCLM]
@@ -3121,6 +3136,20 @@ ex:wot-shift:
       The operators S and S*, the equality of the left shift with the adjoint of
       S, and (S*)ⁿ Sⁿ = I. The convergence of the powers to 0 in the weak
       operator topology is not stated.
+    checked: 2026-12-26
+
+prop:wot-sot-isometries:
+  - decl: [TauCeti.StrongUnitary.isEmbedding_toWOT,
+      TauCeti.StrongUnitary.tendsto_iff_forall_inner_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1): StrongUnitary 𝕜 H is the unitary group of a Hilbert
+      space H with the strong operator topology, and its inclusion in the
+      bounded operators with the weak operator topology is a topological
+      embedding, so that the two topologies agree on it. The second declaration
+      is the same for the convergence along a filter. Isometries of H into
+      another space and (2) are not stated.
     checked: 2026-12-26
 
 def:operator-topologies:
@@ -6607,14 +6636,16 @@ prop:separability-classical:
       separable. The other direction was not found, nor was the assertion on
       L^∞.
     checked: 2026-12-26
-  - decl: [lp.separableSpace_iff_countable, lp.not_separableSpace_Icc]
+  - decl: [lp.separableSpace_iff_countable, lp.not_separableSpace_Icc,
+      BoundedContinuousFunction.not_separableSpace_of_infinite]
     source: tauceti
     match: partial
     note: >-
       For 1 ≤ p < ∞, ℓ^p of an index set is separable if and only if the index
       set is countable, which is part of (1), and ℓ^p of a real interval is not
-      separable, for 1 ≤ p ≤ ∞, the example in (2). The spaces c₀, c, and ℓ^∞(ℕ)
-      are not treated.
+      separable, for 1 ≤ p ≤ ∞, the example in (2). By the last declaration the
+      bounded functions on an infinite discrete space are not separable, which
+      for ℕ is the claim on ℓ^∞. The spaces c₀ and c are not treated.
     checked: 2026-12-26
 
 def:lp-sum:
@@ -7008,6 +7039,14 @@ prop:multilinear-examples:
       algebras with a unit of norm 1. The products of functionals and spaces of finite dimension are not
       treated there.
     checked: 2026-12-25
+  - decl: MultilinearMap.continuous_of_finiteDimensional
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4), for finitely many Hausdorff topological vector spaces of finite
+      dimension over a complete field, and values in any topological vector
+      space.
+    checked: 2026-12-26
 
 prop:multilinear-bounded-sets:
   - decl: [Bornology.IsVonNBounded.image_multilinear', Bornology.IsVonNBounded.image_multilinear]
@@ -7131,6 +7170,16 @@ prop:alternating-characterisations:
       The declarations say that alternating maps satisfy (3) and (4). The converse implications are not stated
       in this form.
     checked: 2026-12-25
+  - decl: TauCeti.apply_eq_zero_of_comp_swap_castSucc_succ_eq_neg
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (3) to (1), under a weaker condition: a function of
+      the arguments, multilinear or not, that changes its sign when two
+      neighbouring arguments are exchanged is 0 if two of its arguments are
+      equal, provided that 2 is invertible. The implications from (2) and from
+      (4) to (1) are not stated.
+    checked: 2026-12-26
 
 prop:alternating-map-space:
   - decl: [ContinuousAlternatingMap.isClosed_range_toContinuousMultilinearMap, ContinuousAlternatingMap.toContinuousMultilinearMapLI, ContinuousAlternatingMap.instCompleteSpace, ContinuousAlternatingMap.norm_compContinuousLinearMap_le, ContinuousLinearMap.norm_compContinuousAlternatingMap_le]

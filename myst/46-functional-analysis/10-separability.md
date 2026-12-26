@@ -137,4 +137,5 @@ the directory `TauCeti/Analysis/Normed/Lp`;
 `TauCeti/Analysis/Normed/Module/WeakSpace/SeqCompact.lean`. Mathlib has the embedding of a
 separable metric space in $\ell^\infty$ of Kuratowski, which is isometric and not linear. A
 linear isometric embedding, as in {prf:ref}`thm-banach-mazur-universal`, was not found in
-either library.
+either library. That $\ell^\infty$ is not separable is linked to the file
+`TauCeti/Topology/ContinuousMap/Bounded/Nonseparable.lean` of Tau Ceti.

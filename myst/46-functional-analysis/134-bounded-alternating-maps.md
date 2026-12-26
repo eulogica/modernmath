@@ -223,4 +223,6 @@ Macbeth, and Patrick Massot, and in `Mathlib/Topology/Algebra/Module/Alternating
 for the norm of the alternatization and the forms of degree greater than the dimension are
 linked to Tau Ceti, to the files
 `TauCeti/Topology/Algebra/Module/Alternating/TopDegree.lean` and
-`TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`.
+`TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`. That a map which changes
+sign when two neighbouring variables are exchanged vanishes where these variables are equal
+is linked to the file `TauCeti/LinearAlgebra/Alternating/Basic.lean`.

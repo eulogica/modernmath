@@ -248,4 +248,6 @@ In Mathlib, bounded multilinear maps are in `Mathlib/Analysis/Normed/Module/Mult
 Morel, and Yury Kudryashov. The topology on the space of continuous multilinear maps is in
 `Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean`, and images of bounded sets are in
 `Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean`, both by Yury Kudryashov. The continuity of separately continuous maps of two variables is linked to
-Tau Ceti, to the file `TauCeti/Analysis/LocallyConvex/Barrelled.lean`.
+Tau Ceti, to the file `TauCeti/Analysis/LocallyConvex/Barrelled.lean`. The continuity of the
+multilinear maps on spaces of finite dimension is linked to the file
+`TauCeti/Topology/Algebra/Module/FiniteDimension.lean`.

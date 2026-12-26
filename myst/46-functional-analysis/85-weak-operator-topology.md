@@ -409,4 +409,6 @@ maps may be semilinear. The strong operator topology is Mathlib's type
 `TauCeti/Analysis/InnerProductSpace/WeakOperatorTopology/Compact.lean`, and
 `TauCeti/Analysis/Normed/Lp/Shift.lean`. In these files the operators take values in a
 normed space in the statements on continuous functionals and convex sets, and in a Hilbert
-space in the one on compactness.
+space in the one on compactness. The agreement of the strong and the weak operator topology
+on the unitary group is linked to the file
+`TauCeti/Analysis/InnerProductSpace/StrongUnitary/Basic.lean`.

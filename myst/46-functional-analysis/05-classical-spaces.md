@@ -159,4 +159,6 @@ directory `TauCeti/Analysis/Normed/Lp`, and `CompactlySupported.lean` and `Discr
 the directory `TauCeti/Topology/ContinuousMap/ZeroAtInfty`. The space of the convergent
 sequences, the isometry of {prf:ref}`ex-quotient-continuous-functions`, the parts of
 {prf:ref}`prop-separability-classical` on $L^\infty$ and on compact spaces with a separable
-space $C(K)$, and {prf:ref}`thm-ck-classification` were not found in either library.
+space $C(K)$, and {prf:ref}`thm-ck-classification` were not found in either library. That
+$\ell^\infty$ is not separable is linked to the file
+`TauCeti/Topology/ContinuousMap/Bounded/Nonseparable.lean` of Tau Ceti.

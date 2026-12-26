@@ -1354,6 +1354,39 @@ prop:tensor-operators-independent:
       stated.
     checked: 2026-12-26
 
+def:operator-monotone-function:
+  - decl: [TauCeti.IsOperatorMonotoneOn, TauCeti.IsOperatorConvexOn,
+      TauCeti.IsOperatorConcaveOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequalities of the definition for the Hermitian complex matrices of
+      every size n whose spectrum lies in a set of real numbers. The definition
+      here asks for them in all C*-algebras with unit, and for a continuous
+      function on an interval; that the two notions agree for such functions is
+      not stated.
+    checked: 2026-12-26
+
+prop:operator-monotone-rules:
+  - decl: [TauCeti.isOperatorMonotoneOn_const, TauCeti.isOperatorMonotoneOn_id,
+      TauCeti.isOperatorConvexOn_const, TauCeti.isOperatorConvexOn_id,
+      TauCeti.isOperatorConcaveOn_const, TauCeti.isOperatorConcaveOn_id,
+      TauCeti.IsOperatorMonotoneOn.add, TauCeti.IsOperatorMonotoneOn.smul,
+      TauCeti.isOperatorMonotoneOn_of_tendsto,
+      TauCeti.IsOperatorMonotoneOn.comp, TauCeti.IsOperatorConvexOn.add,
+      TauCeti.IsOperatorConvexOn.smul, TauCeti.IsOperatorConcaveOn.add,
+      TauCeti.IsOperatorConcaveOn.smul]
+    source: tauceti
+    match: partial
+    note: >-
+      For the notions defined by complex matrices of all sizes. These are the
+      constants and the identity for (1), sums, nonnegative multiples, and
+      limits, even pointwise, for (2), sums and nonnegative multiples for (4),
+      and the composition of operator monotone functions for (5). The integrals
+      in (3), the limits of operator convex functions, and the other two claims
+      in (5) are not stated.
+    checked: 2026-12-26
+
 prop:inverse-operator-convex:
   - decl: [CStarAlgebra.antitoneOn_ringInverse, CStarAlgebra.convexOn_ringInverse]
     match: same
@@ -1412,3 +1445,13 @@ thm:logarithm-operator-monotone:
       The declarations say that the logarithm is monotone and concave on the set of the positive invertible
       elements. The function λ log λ is not treated.
     checked: 2026-12-25
+
+ex:not-operator-monotone:
+  - decl: TauCeti.isOperatorConvexOn_sq_and_not_isMatrixMonotoneOn
+    source: tauceti
+    match: partial
+    note: >-
+      The case p = 2 of (1): the inequality fails for the square, already for 2
+      × 2 matrices, although the square is operator convex. The other exponents,
+      the exponential function, and the cube are not treated.
+    checked: 2026-12-26
