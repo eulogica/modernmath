@@ -3063,12 +3063,12 @@ ex:af-examples:
     source: tauceti
     match: partial
     note: >-
-      The CAR algebra as the inductive limit of the algebras M_{2ⁿ} with the embeddings given here, which is
-      AF by the second declaration, and the algebras of continuous functions on a countable product of finite
-      discrete spaces, among them the Cantor set. The last
-      declaration is a case of the criterion for commutative algebras: if X is compact and connected and C(X)
-      is AF, then every function in C(X) is constant. The anticommutation relations, the algebra ℂ1 + K, and
-      the rest of the criterion are not treated.
+      The CAR algebra as the inductive limit of the algebras of the complex matrices of size 2ⁿ, with the
+      embeddings given here, which is AF by the second declaration, and the algebras of continuous functions
+      on a countable product of finite discrete spaces, among them the Cantor set. The last declaration is a
+      case of the criterion for commutative algebras: if X is compact and connected and C(X) is AF, then
+      every function in C(X) is constant. The anticommutation relations, the algebra ℂ1 + K, and the rest of
+      the criterion are not treated.
     checked: 2026-12-26
 
 thm:af-local:
