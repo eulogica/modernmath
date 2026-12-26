@@ -173,3 +173,9 @@ Notes and Remarks to Chapter V are the source of the attributions to Paschke, Sa
 Popa, and Cuntz. Two statements on matrix algebras over $\mathcal{O}_n$ in
 {prf:ref}`rem-cuntz-k-theory` are exercises there. For the nuclearity of the Cuntz algebras see
 also Pisier's book (Remark 4.10 of {cite}`Pisier2020`).
+
+% formalisation-note
+
+Infinite projections are defined in Tau Ceti by the Tau Ceti contributors, in
+`TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`. Purely infinite algebras and the other
+results on this page were not found in Mathlib or in Tau Ceti.

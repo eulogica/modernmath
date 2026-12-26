@@ -199,3 +199,9 @@ failure, among them $K_s(A)$ {cite:p}`Archbold1978`, and Somerset computed it fr
 ideal space in 1993 {cite:p}`Somerset1993`. The relation between automorphisms and Čech
 cohomology in {prf:ref}`thm-phillips-raeburn` was found by Phillips and Raeburn
 {cite:p}`PhillipsRaeburn1980`.
+
+% formalisation-note
+
+The automorphisms given by the unitary elements of the multiplier algebra are formalised in Tau Ceti
+by the Tau Ceti contributors, in `TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean`. The results
+on derivations of C*-algebras were not found in Mathlib or in Tau Ceti.

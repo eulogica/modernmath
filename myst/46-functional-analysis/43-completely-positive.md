@@ -109,3 +109,12 @@ into a commutative C*-algebra is completely positive (Proposition 1.2.2 of {cite
 
 The text follows Chapter 1 of Pisier's book {cite:p}`Pisier2020`, whose proof of Stinespring's
 theorem includes the algebras without unit.
+
+% formalisation-note
+
+In Mathlib, completely positive maps are defined in
+`Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean` by Frédéric Dupuis.
+{prf:ref}`thm-stinespring` is proved in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/CStarAlgebra/Stinespring`, and the maps of {prf:ref}`ex-completely-positive` are
+in the folder `CompletelyPositiveMap` next to it. {prf:ref}`thm-arveson-extension` was not found in
+Mathlib or in Tau Ceti.

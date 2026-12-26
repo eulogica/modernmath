@@ -216,3 +216,12 @@ non-trivial projections {cite:p}`Blackadar1980`. These attributions follow David
 
 The text follows Chapters III and IV of that book {cite:p}`Davidson1996`, which define AF
 algebras without assuming a unit.
+
+% formalisation-note
+
+Parts of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/CStarAlgebra`. AF algebras are in its folder `AF`, inductive limits, their ideals,
+and their groups $K_0$ are in the folder `InductiveLimit`, the multiplicities are in the folder
+`FiniteDimensional`, and the CAR algebra is in the file `CARAlgebra.lean`. The dimension group is
+defined in the folder `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid`. The classification theorems
+of Glimm and Elliott were not found in Mathlib or in Tau Ceti.

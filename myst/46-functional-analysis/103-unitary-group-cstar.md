@@ -299,5 +299,9 @@ The unitary elements that are used for {prf:ref}`cor-four-unitaries` are constru
 `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean` by Jireh Loreaux. The exponential of a self-adjoint element is in
 `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, and the distance from the unit, the logarithm, the paths, and the component of
 the unit are in `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, both by the same author. Multiplication by a unitary
-element is an isometry in `Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean` by Jon Bannon and Monica Omar.
-{prf:ref}`prop-unitary-lifting` and {prf:ref}`prop-unitary-polar-retraction` are not in Mathlib.
+element is an isometry in `Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean` by Jon Bannon and Monica Omar. The polar retraction
+of {prf:ref}`prop-unitary-polar-retraction` is in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Polar` and in
+`TauCeti/Analysis/CStarAlgebra/Unitary/Polar.lean`. The file `Lift.lean` next to the latter lifts the unitary elements of the
+path component of the unit, as in {prf:ref}`prop-unitary-lifting`(1). {prf:ref}`prop-unitary-lifting`(2) was not found in
+Mathlib or in Tau Ceti.

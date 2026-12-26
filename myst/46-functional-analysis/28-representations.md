@@ -125,3 +125,10 @@ operator, this can be done by a unitary element of the algebra (Theorem 1 of
 The text follows Section I.9 of Davidson's book, whose notes contain the attribution of the
 transitivity theorem to Kadison (Chapter I, Notes and Remarks of {cite}`Davidson1996`). The
 decomposition into cyclic representations is in Section II.1 there.
+
+% formalisation-note
+
+Non-degenerate representations and the extension of a representation of an ideal are formalised in
+Tau Ceti by the Tau Ceti contributors, in the files `Nondegenerate.lean` and `Ideal.lean` of the
+folder `TauCeti/Analysis/CStarAlgebra/Representation`. Irreducible representations of C*-algebras,
+and with them {prf:ref}`thm-kadison-transitivity`, were not found in Mathlib or in Tau Ceti.

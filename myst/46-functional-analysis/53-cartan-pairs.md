@@ -191,3 +191,9 @@ conjugate, is credited to Putnam in Section 6.1 of {cite}`Renault2008`.
 
 The unique extension of pure states was introduced as a property of subalgebras by Anderson in
 1979 {cite:p}`Anderson1979`.
+
+% formalisation-note
+
+Conditional expectations onto a subalgebra with the same unit are formalised in Tau Ceti by the Tau
+Ceti contributors, in `TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Basic.lean`. The other
+notions and results on this page were not found in Mathlib or in Tau Ceti.

@@ -208,3 +208,14 @@ double centralizers come second; Busby's paper takes double centralizers as the 
 Coburn's theorem are told as in Davidson's book, which names the theorem after Coburn
 \cite[Sections~V.1 and~V.2 and Chapter~V, Notes and Remarks]{Davidson1996}. Some authors call $M(A)/A$ the
 outer multiplier algebra \cite[II.8.4.4]{Blackadar2006}.
+
+% formalisation-note
+
+In Mathlib, the multiplier algebra is defined by double centralizers in
+\texttt{Mathlib/Analysis/CStarAlgebra/Multiplier.lean} by Jireh Loreaux and Jon Bannon. The other
+results are formalised in Tau Ceti by the Tau Ceti contributors: the strict topology, the extension
+of homomorphisms, and the embedding of an algebra into the multiplier algebra of an essential ideal
+are in the folder \texttt{TauCeti/Analysis/CStarAlgebra/Multiplier}, quasicentral approximate units
+are in \texttt{TauCeti/Analysis/CStarAlgebra/ApproximateUnit/Quasicentral.lean}, and Toeplitz
+operators are in the folder \texttt{TauCeti/Analysis/Fourier/Hardy}. The corona algebra and the
+correspondence of Theorem~\ref{thm:busby} were not found in Mathlib or in Tau Ceti.

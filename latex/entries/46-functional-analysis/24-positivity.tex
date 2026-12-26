@@ -144,3 +144,15 @@ net to be increasing, and neither does Blackadar \cite[II.4.1.1]{Blackadar2006}.
 unit of Theorem~\ref{thm:approximate-unit}, formed by all positive elements of norm less than $1$,
 was found by Dixmier around 1968 \cite[1.4.11]{Pedersen2018}. The text follows Section~I.4 of
 Davidson's book.
+
+% formalisation-note
+
+In Mathlib, the results on positive elements are in the folder
+\texttt{Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus}, in the files
+\texttt{Basic.lean} by Jireh Loreaux and \texttt{Order.lean} by Frédéric Dupuis. The square root is
+in \texttt{Rpow/Basic.lean} by Dupuis, and the positive and the negative part are in
+\texttt{PosPart/Basic.lean} by Loreaux, both in the folder
+\texttt{Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus}. Approximate units are in
+\texttt{Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean} by Loreaux, with a filter in place of
+the net. The increasing sequence for separable algebras is in Tau Ceti by the Tau Ceti contributors,
+in \texttt{TauCeti/Analysis/CStarAlgebra/ApproximateUnit/StrictlyPositive.lean}.
