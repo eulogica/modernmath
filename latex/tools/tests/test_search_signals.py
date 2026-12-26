@@ -97,7 +97,7 @@ class EntryInfoTest(unittest.TestCase):
     def test_the_myst_dropdown(self):
         block = pages.entry_info_markdown(self.tree, STEM)
         lines = block.split("\n")
-        self.assertEqual(lines[0], f"::::{{dropdown}} Page {self.label} · MSC2020 codes and dependency graph")
+        self.assertEqual(lines[0], f"::::{{dropdown}} Page {self.label} · subjects, graph, tag")
         self.assertEqual(lines[-1], "::::")
         # The codes one to a line, the primary one first, with no word for their role, and
         # no caption over the graph.
@@ -123,7 +123,7 @@ class EntryInfoTest(unittest.TestCase):
     def test_the_latex_dropdown(self):
         info = soup_of(pages.entry_info_html(self.tree, STEM)).details
         self.assertEqual(info["class"], ["mm-entry-info", "mm-fold"])
-        self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
+        self.assertEqual(info.summary.get_text(), "Subjects, graph, tag")
         hrefs = [a["href"] for a in info.find_all("a")]
         self.assertEqual(hrefs, [pages.url(c) for c in (self.entry["primary"], *self.entry["secondary"])]
                          + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}",
@@ -155,7 +155,7 @@ class AreaInfoTest(unittest.TestCase):
 
     def test_the_myst_dropdown(self):
         self.assertEqual(pages.area_info_markdown(self.tree, self.PART).split("\n"), [
-            "::::{dropdown} Page 22-XX · MSC2020 codes and dependency graph",
+            "::::{dropdown} Page 22-XX · subjects, graph, tag",
             f"[22-XX {pages.markdown(self.title)}](https://modernmath.com/msc/22-XX/)", "",
             f":::{{iframe}} https://modernmath.com{self.graph}?embed", ":width: 100%",
             f":title: Dependency graph of {pages.plain(self.title)}", ":::", "",
@@ -167,7 +167,7 @@ class AreaInfoTest(unittest.TestCase):
     def test_the_latex_dropdown(self):
         info = soup_of(pages.area_info_html(self.tree, self.PART)).details
         self.assertEqual(info["class"], ["mm-entry-info", "mm-fold"])
-        self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
+        self.assertEqual(info.summary.get_text(), "Subjects, graph, tag")
         self.assertEqual([a["href"] for a in info.find_all("a")],
                          ["/msc/22-XX/", f"..{self.graph}", "/atlas/#area=topological-groups",
                           f"/latex/tag/{self.TAG}.html"])

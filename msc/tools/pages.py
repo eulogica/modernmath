@@ -824,8 +824,9 @@ def menu(t):
 # and in the atlas, and its tag, by which it is cited (latex/tools/page_tags.py). On the MyST site its summary opens with the label of the page, which the
 # theme has no other place for; on the LaTeX site and in the PDF the label is in the heading.
 # The introduction of an area has the same, with the class of the area as its label
-# (area_info_markdown and area_info_html).
-SUMMARY = "MSC2020 codes and dependency graph"
+# (area_info_markdown and area_info_html). The summary is short so that it stays on one line on
+# a phone, after the label too: "Page 46L05.27 · subjects, graph, tag".
+SUMMARY = "subjects, graph, tag"
 
 
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
@@ -900,7 +901,7 @@ def info_markdown(label, codes, graph, title, links, tag):
 
 def info_html(codes, graph, title, links, tag):
     """The same dropdown, for a LaTeX page, whose heading has the label."""
-    return (f'<details class="mm-entry-info mm-fold"><summary>{SUMMARY}</summary>'
+    return (f'<details class="mm-entry-info mm-fold"><summary>{SUMMARY.capitalize()}</summary>'
             f'<div class="mm-body"><p>{"<br>".join(codes)}</p>'
             f'<iframe src="{esc(graph)}" loading="lazy" title="Dependency graph of {esc(title)}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
