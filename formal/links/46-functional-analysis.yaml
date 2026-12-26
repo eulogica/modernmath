@@ -1388,6 +1388,22 @@ lem:lattice-stone-weierstrass:
       the points has this property.
     checked: 2026-12-26
 
+def:c0-semigroup:
+  - decl: [TauCeti.Semigroups.StronglyContinuousSemigroup,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.continuous_realOperator_apply,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.domain,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.generator]
+    source: tauceti
+    match: definition
+    note: >-
+      The structure asks the orbits to be continuous only at 0; the second
+      declaration says that on a Banach space they are then continuous on [0,
+      ∞). The generator is a partially defined real linear map (LinearPMap) on
+      the domain, which is the space of the x for which the limit exists. The
+      spaces are real; for a complex space this is the semigroup on the
+      underlying real space.
+    checked: 2026-12-26
+
 def:reproducing-kernel-hilbert-space:
   - decl: [RKHS, RKHS.eval, RKHS.continuous_eval_const]
     match: definition
@@ -5503,6 +5519,19 @@ prop:fourier-multipliers:
       second one gives item (4), with the convolution inequality for the bound
       that it assumes.
     checked: 2026-12-25
+
+def:gateaux-derivative:
+  - decl: [HasLineDerivAt, LineDifferentiableAt, lineDeriv, ContDiffOn,
+      HasFDerivAt.hasLineDerivAt]
+    match: partial
+    note: >-
+      The first three declarations are the directional derivative, for a map
+      between a vector space and a normed space over any nontrivially normed
+      field. A map of class C¹ on an open set is one with ContDiffOn ℝ 1, and by
+      the last declaration the value of its derivative at u is the directional
+      derivative. The one-sided directional derivative and Gâteaux
+      differentiable maps have no name in Mathlib.
+    checked: 2026-12-26
 
 def:bessel-potential-space:
   - decl: [TemperedDistribution.besselPotential, TemperedDistribution.MemSobolev, BesselPotentialSpace]

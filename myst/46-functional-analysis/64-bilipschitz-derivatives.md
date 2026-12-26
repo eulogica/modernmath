@@ -643,3 +643,12 @@ has not been refereed {cite:p}`LupiniLineTraces2026`. They are the equivalence o
 {cite}`LupiniLineTraces2026`), and its corollary (Corollary 5.2 of {cite}`LupiniLineTraces2026`).
 The preprint also notes that the three-cycles are of class $C^1$. The proofs given here are
 those of the preprint.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Analysis/Calculus/LineDeriv/Basic.lean` (by Sébastien Gouëzel) and
+`Mathlib/Analysis/Calculus/ContDiff/Defs.lean` (by Sébastien Gouëzel). The links concern
+only the directional derivative and the maps of class $C^1$ in
+{prf:ref}`def-gateaux-derivative`. The results of this page were not found in either
+library.

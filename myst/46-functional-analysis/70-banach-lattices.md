@@ -1635,4 +1635,7 @@ Yury Kudryashov, and Heather Macbeth); and
 `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean` (by Kim Morrison and Heather
 Macbeth). Mathlib treats lattice ordered groups, in multiplicative and in additive notation,
 and has no name for vector lattices or Banach lattices. The theorems on operators between
-vector lattices and the representation theorems were not found in either library.
+vector lattices and the representation theorems were not found in either library. The
+$C_0$-semigroups are linked to Tau Ceti, to the files
+`TauCeti/Analysis/Semigroups/Basic.lean` and
+`TauCeti/Analysis/Semigroups/Generator/Basic.lean`.
