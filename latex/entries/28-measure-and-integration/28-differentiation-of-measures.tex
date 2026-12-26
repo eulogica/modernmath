@@ -147,11 +147,11 @@ for $\mu$-almost every $x\in X$. In particular the limit is $0$ almost everywher
 \uses{lem:comparison-along-a-vitali-family, thm:lebesgue-decomposition, prop:rules-for-radon-nikodym-derivatives,
   prop:locally-finite-measures, prop:s-finite-measures, thm:measurable-hulls, prop:negligible-sets}
 By Proposition~\ref{prop:locally-finite-measures}(2) both measures are $\sigma$-finite, and $X$ is the union of a sequence of open sets of
-finite measure for $\mu$. Let $\varrho=\varrho_a+\varrho_s$ be the Lebesgue decomposition with respect to $\mu$
-(Theorem~\ref{thm:lebesgue-decomposition}), and let $f=\frac{d\varrho}{d\mu}$, so that $\varrho_a=f\mu$. By
-Proposition~\ref{prop:rules-for-radon-nikodym-derivatives}(4) we may assume that $f$ has values in $[0,\infty)$. The measures $\varrho_a$
-and $\varrho_s$ are locally finite. By Lemma~\ref{lem:comparison-along-a-vitali-family}(2) the quotients are defined for all small
-$a\in\mathcal{V}(x)$, for almost every $x$.
+finite measure for $\mu$. Let $\varrho=\varrho_{\mathrm{ac}}+\varrho_s$ be the Lebesgue decomposition with respect to $\mu$
+(Theorem~\ref{thm:lebesgue-decomposition}), and let $f=\frac{d\varrho}{d\mu}$, so that $\varrho_{\mathrm{ac}}=f\mu$. By
+Proposition~\ref{prop:rules-for-radon-nikodym-derivatives}(4) we may assume that $f$ has values in $[0,\infty)$. The measures
+$\varrho_{\mathrm{ac}}$ and $\varrho_s$ are locally finite. By Lemma~\ref{lem:comparison-along-a-vitali-family}(2) the quotients are
+defined for all small $a\in\mathcal{V}(x)$, for almost every $x$.
 
 \emph{The singular part.} Let $N$ be a Borel set with $\mu(N)=0$ and $\varrho_s(X\setminus N)=0$. For $t>0$ let $A_t$ be the set of the
 points $x\in X\setminus N$ such that $\varrho_s(a)\geq t\mu(a)$ for arbitrarily small $a\in\mathcal{V}(x)$.
@@ -160,22 +160,24 @@ $t\mu^{*}(A_t)\leq\varrho_s^{*}(A_t)\leq\varrho_s(X\setminus N)=0$. The union of
 for $\mu$. For every point $x$ outside of this set the quotients $\varrho_s(a)/\mu(a)$ converge to $0$.
 
 \emph{The absolutely continuous part.} Let $0\leq p<q$ be rational numbers. Let $A$ be the set of the points $x$ with $f(x)\leq p$ such
-that $\varrho_a(a)\geq q\mu(a)$ for arbitrarily small $a\in\mathcal{V}(x)$. We show that $A$ is negligible. It suffices to show this for
-every subset $A'\subseteq A$ with $\mu^{*}(A')<\infty$. There is a Borel set $H$ with $A'\subseteq H\subseteq\{f\leq p\}$ and
-$\mu(H)=\mu^{*}(A')$. By Lemma~\ref{lem:comparison-along-a-vitali-family}(1), applied to $q\mu$ and $\varrho_a$, we have
+that $\varrho_{\mathrm{ac}}(a)\geq q\mu(a)$ for arbitrarily small $a\in\mathcal{V}(x)$. We show that $A$ is negligible. It suffices to
+show this for every subset $A'\subseteq A$ with $\mu^{*}(A')<\infty$. There is a Borel set $H$ with $A'\subseteq H\subseteq\{f\leq p\}$
+and $\mu(H)=\mu^{*}(A')$. By Lemma~\ref{lem:comparison-along-a-vitali-family}(1), applied to $q\mu$ and $\varrho_{\mathrm{ac}}$, we have
 \[
-q\mu^{*}(A')\leq\varrho_a^{*}(A')\leq\varrho_a(H)=\int_Hf\,d\mu\leq p\mu(H)=p\mu^{*}(A'),
+q\mu^{*}(A')\leq\varrho_{\mathrm{ac}}^{*}(A')\leq\varrho_{\mathrm{ac}}(H)=\int_Hf\,d\mu\leq p\mu(H)=p\mu^{*}(A'),
 \]
 and therefore $\mu^{*}(A')=0$.
 
-Let $B$ be the set of the points $x$ with $f(x)\geq q$ such that $\varrho_a(a)\leq p\mu(a)$ for arbitrarily small $a\in\mathcal{V}(x)$.
-Let $B'\subseteq B$ be a set with $\mu^{*}(B')<\infty$. Since $\varrho_a\ll\mu$, the lemma gives $\varrho_a^{*}(B')\leq p\mu^{*}(B')$. For
-every Borel set $H$ with $B'\subseteq H\subseteq\{f\geq q\}$ we have $\varrho_a(H)\geq q\mu(H)\geq q\mu^{*}(B')$, and hence
-$\varrho_a^{*}(B')\geq q\mu^{*}(B')$. So $\mu^{*}(B')=0$, and $B$ is negligible.
+Let $B$ be the set of the points $x$ with $f(x)\geq q$ such that $\varrho_{\mathrm{ac}}(a)\leq p\mu(a)$ for arbitrarily small
+$a\in\mathcal{V}(x)$. Let $B'\subseteq B$ be a set with $\mu^{*}(B')<\infty$. Since $\varrho_{\mathrm{ac}}\ll\mu$, the lemma gives
+$\varrho_{\mathrm{ac}}^{*}(B')\leq p\mu^{*}(B')$. For every Borel set $H$ with $B'\subseteq H\subseteq\{f\geq q\}$ we have
+$\varrho_{\mathrm{ac}}(H)\geq q\mu(H)\geq q\mu^{*}(B')$, and hence $\varrho_{\mathrm{ac}}^{*}(B')\geq q\mu^{*}(B')$. So $\mu^{*}(B')=0$,
+and $B$ is negligible.
 
 Let $x$ be a point outside of all these negligible sets, for all pairs $p<q$. If $t>f(x)$, choose rational numbers with $f(x)\leq p<q<t$.
-Then $\varrho_a(a)<q\mu(a)$ for all small $a\in\mathcal{V}(x)$. If $0\leq t<f(x)$, choose rational numbers with $t<p<q\leq f(x)$. Then
-$\varrho_a(a)>p\mu(a)$ for all small $a\in\mathcal{V}(x)$. So the quotients $\varrho_a(a)/\mu(a)$ converge to $f(x)$.
+Then $\varrho_{\mathrm{ac}}(a)<q\mu(a)$ for all small $a\in\mathcal{V}(x)$. If $0\leq t<f(x)$, choose rational numbers with
+$t<p<q\leq f(x)$. Then $\varrho_{\mathrm{ac}}(a)>p\mu(a)$ for all small $a\in\mathcal{V}(x)$. So the quotients
+$\varrho_{\mathrm{ac}}(a)/\mu(a)$ converge to $f(x)$.
 \end{proof}
 
 \begin{theorem}[Lebesgue's density theorem]\label{thm:lebesgue-density}
@@ -270,18 +272,17 @@ Proposition~\ref{prop:doubling-measures}(2).
 
 \subsection{Points in infinitely many neighbourhoods}\label{sec:dm-limsup}
 
-For $S\subseteq X$ and $r>0$ let $S^{(r)}$ be the set of the points $x\in X$ with $d(x,s)<r$ for some $s\in S$. For a sequence of sets
-$S_i$ and numbers $r_i>0$ let
-\[
-\limsup_iS_i^{(r_i)}=\bigcap_{k\geq1}\bigcup_{i\geq k}S_i^{(r_i)}
-\]
-be the set of the points that belong to $S_i^{(r_i)}$ for infinitely many $i$. Such sets occur in the theory of Diophantine approximation.
+The sets of the points that lie within the distance $r_i$ of a set $S_i$ for infinitely many $i$ occur in the theory of Diophantine
+approximation. The following theorem says that such a set changes only by a null set if all numbers $r_i$ are multiplied by the same
+constant.
 
 \begin{theorem}[Neighbourhoods with proportional radii]\label{thm:limsup-of-neighbourhoods}
 \uses{def:doubling-measure, def:locally-finite-measure, def:almost-everywhere}
 \source{\cite[Lemma~4]{BeresnevichVelani2008} (item (2), for subsets of the unit cube and Lebesgue measure)}
 Let $\mu$ be a locally finite and uniformly locally doubling measure on $X$. Let $S_1,S_2,\dots$ be subsets of $X$, and let
-$r_1,r_2,\dots$ be positive numbers with $r_i\to0$.
+$r_1,r_2,\dots$ be positive numbers with $r_i\to0$. For $S\subseteq X$ and $r>0$ let $S^{(r)}$ be the set of the points $x\in X$ with
+$d(x,s)<r$ for some $s\in S$, and let $\limsup_iS_i^{(r_i)}=\bigcap_{k\geq1}\bigcup_{i\geq k}S_i^{(r_i)}$ be the set of the points that
+belong to $S_i^{(r_i)}$ for infinitely many $i$.
 \begin{enumerate}
 \item Let $M>0$, and let $r_1',r_2',\dots$ be positive numbers with $r_i'\geq Mr_i$ for all but finitely many $i$. Then almost every point
   of $\limsup_iS_i^{(r_i)}$ belongs to $\limsup_iS_i^{(r_i')}$.
