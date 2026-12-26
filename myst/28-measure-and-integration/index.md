@@ -12,9 +12,9 @@ most, the integral with its theorems on limits and on products, the convergence 
 measurable functions, measures with signed, complex, and vector values, and measures on topological
 spaces and on groups. Permanent tags assigned in this area begin with S.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/28-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/28-XX/) shows the area with its
+sub-areas and subjects.
 *28Axx Classical measure theory* treats [sigma-algebras, measures, the extension of a measure from
 a semiring of sets and its uniqueness, and Lebesgue measure on the
 line](#sec-measures-and-extension); [products and other constructions of measurable

@@ -9,10 +9,10 @@ This area of [ModernMath](#sec-modernmath) is the area 17-XX of MSC2020, the Mat
 Subject Classification. Its pages treat Lie algebras over fields and over commutative rings, and root systems with their Weyl groups. Permanent
 tags assigned in this area begin with Q.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area with its sub-areas and
-subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras with their ideals,
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area with its
+sub-areas and subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras
+with their ideals,
 modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with
 Engel's theorem and Lie's theorem](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
 and semisimple Lie algebras](#sec-semisimple-lie-algebras), [universal enveloping algebras

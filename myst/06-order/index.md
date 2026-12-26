@@ -15,9 +15,8 @@ Permanent tags assigned in this area begin with A; items that already had a
 tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area
-with its sub-areas and subjects. *06Axx Ordered sets* contains
+codes; the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area with
+its sub-areas and subjects. *06Axx Ordered sets* contains
 [incidence algebras and Möbius inversion](#sec-incidence-algebras),
 [Galois connections](#sec-galois-connections), and
 [closure operators](#sec-closure-operators).

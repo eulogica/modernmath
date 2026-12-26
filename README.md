@@ -54,8 +54,8 @@ Statements that have been formalised are linked to the declarations of Mathlib
 marks in the proof trees; see [formal/README.md](formal/README.md) and
 <https://modernmath.com/latex/formalisation.html>.
 
-Both share the bibliography in `references/`, number every statement alike, and
-show on their front page the same map of ModernMath: the areas and what each rests on,
+Both share the bibliography in `references/` and number every statement alike. The
+front page of the LaTeX version shows a map of ModernMath: the areas and what each rests on,
 the pages of each area by sub-area, with the pages each one rests on, and for each
 sub-area a map of its results.
 

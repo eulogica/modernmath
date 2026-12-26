@@ -14,9 +14,9 @@ the boundary](#sec-boundary-regularity), [the Neumann problem](#sec-neumann-prob
 with Z3.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/35-XX/) shows the area
-with its sub-areas and subjects. Solutions are sought in [Sobolev spaces](#sec-sobolev-spaces),
+codes; the [tree of ModernMath](https://modernmath.com/msc/35-XX/) shows the area with
+its sub-areas and subjects. Solutions are sought in [Sobolev
+spaces](#sec-sobolev-spaces),
 in the area of functional analysis, and they are found by the methods of the calculus of variations, in [](#sec-direct-method) and
 [](#sec-variational-inequalities).
 

@@ -13,10 +13,10 @@ rings, chain conditions and rings of fractions, group rings and topological
 rings, and two generalisations of rings, near-rings and semirings. Permanent
 tags assigned in this area begin with C; items that already had a tag keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
-the [front page](#sec-modernmath) shows these groups, and the
-[tree of ModernMath](https://modernmath.com/msc/16-XX/) shows the area with its sub-areas and
-subjects. *16Dxx Modules, bimodules and ideals in associative algebras* runs from
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/16-XX/) shows the area with its
+sub-areas and subjects. *16Dxx Modules, bimodules and ideals in associative algebras*
+runs from
 [simple and semisimple modules and Schur's lemma](#sec-semisimple-modules) to
 [semisimple rings and the Wedderburn–Artin theorem](#sec-wedderburn-artin), and proves
 [the Jacobson density theorem](#sec-density). *16Exx Homological methods in associative

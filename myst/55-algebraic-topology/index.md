@@ -25,9 +25,9 @@ bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their lo
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area
-with its sub-areas and subjects. The page on homotopy groups contains the notions that the other pages use. The
+codes; the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area with
+its sub-areas and subjects. The page on homotopy groups contains the notions that the
+other pages use. The
 results are applied to the actions of topological groups on compact spaces in
 [](#sec-torsion-fixed-points), in the area of dynamical systems.
 

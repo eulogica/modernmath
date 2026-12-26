@@ -9,9 +9,9 @@ This area of [ModernMath](#sec-modernmath) is the area 32-XX of MSC2020, the Mat
 Classification. Its pages treat holomorphic functions of $n$ complex variables. Permanent tags
 assigned in this area begin with Z1.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
-[front page](#sec-modernmath) shows these groups, and the [tree of
-ModernMath](https://modernmath.com/msc/32-XX/) shows the area with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/32-XX/) shows the area with its
+sub-areas and subjects.
 *32Axx Holomorphic functions of several complex variables* treats [the basic properties of these
 functions, and the theorems on extension that have no counterpart for one
 variable](#sec-holomorphic-functions-several-variables).

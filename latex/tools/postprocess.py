@@ -92,7 +92,6 @@ KIND_FILL = {"Definition": "#e8f0e3", "Theorem": "#f6e3d3",
 CSS = """
 .msc-areas { columns: 3 16em; column-gap: 2em; padding-left: 1.2em; }
 .msc-areas li { break-inside: avoid; }
-.msc-areas ul { padding-left: 1.2em; font-size: .92em; }
 .tag-badge{display:inline-block;margin-left:.6em;padding:0 .45em;border:1px solid #8a9bb0;
   border-radius:3px;font:600 .75em/1.6 ui-monospace,Menlo,Consolas,monospace;color:#2e4a6b;
   text-decoration:none;vertical-align:.15em;background:#f3f6fa}
@@ -2266,13 +2265,13 @@ def main():
             for node in reversed(block):
                 fig.insert_after(node)
 
-    # The map of the encyclopaedia on the front page, drawn by the widget that the
-    # MyST front page also uses (myst/widgets/encyclopaedia-map.mjs).
+    # The map of the encyclopaedia on the front page, drawn by a widget
+    # (myst/widgets/encyclopaedia-map.mjs).
     widget = ROOT.parent / "myst" / "widgets" / "encyclopaedia-map.mjs"
     if widget.exists():
         (SITE / "widgets").mkdir(exist_ok=True)
         shutil.copy(widget, SITE / "widgets" / widget.name)
-        data = json.dumps(site_map.map_data(site_map.read(ROOT), "latex"), ensure_ascii=False)
+        data = json.dumps(site_map.map_data(site_map.read(ROOT)), ensure_ascii=False)
         data = data.replace("</", "<\\/")
         front = pages["index.html"]
         title = front.find("div", class_="titlepage")

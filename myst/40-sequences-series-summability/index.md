@@ -10,9 +10,8 @@ Mathematics Subject Classification. Permanent tags assigned in this area begin
 with U.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area with
+its sub-areas and subjects.
 
 *40Axx Convergence and divergence of infinite limiting processes* treats [summable families in commutative monoids with a topology, and the comparison of families of nonnegative numbers](#sec-summable-families), [geometric series, the comparison with them, and the tests of Leibniz and Dirichlet](#sec-geometric-series), and [the series of the powers $n^{-p}$ with Cauchy's condensation test](#sec-p-series). Unconditional convergence in Banach spaces is on [](#sec-unconditional-bases).
 

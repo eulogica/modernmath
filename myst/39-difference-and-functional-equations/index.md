@@ -14,9 +14,8 @@ Its pages treat linear recurrence sequences. In the sub-area 39Axx, a linear rec
 **Conventions.** A commutative semiring is a semiring, in the sense of {prf:ref}`def-semiring`, whose multiplication is commutative. A commutative ring is a commutative semiring in which every element has an additive inverse. Sequences are indexed by the natural numbers, beginning at $0$. The dimension of a vector space is that of {prf:ref}`def-dimension`.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/39-XX/) shows the area
-with its sub-areas and subjects.
+codes; the [tree of ModernMath](https://modernmath.com/msc/39-XX/) shows the area with
+its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1

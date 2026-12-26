@@ -20,10 +20,11 @@ script writes, into SITE/msc/:
     classes of msc/guides.yaml, all this follows a reading guide, what the subject is
     and the pages to start with; and for the classes of msc/mathlib.yaml, and those
     above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py).
-    The areas of AREA_LAYOUT and their sub-areas have a page of another form, area_page(),
-    in the style of the MyST pages (area.css and area.js): the guide first, then the
-    sub-areas, which unfold to their subjects and pages, or the subjects of the sub-area
-    with their pages, and the cross-references last;
+    The areas of AREA_LAYOUT, their sub-areas and their subjects have a page of another form,
+    area_page(), in the style of the MyST pages (area.css and area.js): the guide first, then
+    what the class holds, each item unfolding to what is in it (the sub-areas to their
+    subjects and pages, the subjects to their pages, and the pages to a highlight of each,
+    highlights.py), and the cross-references last;
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
     the compact msc.json that the interactive page reads.
@@ -53,10 +54,10 @@ import site_map  # noqa: E402
 
 GUIDES = HERE.parent / "guides.yaml"
 ART = HERE.parents[1] / "images" / "modernmath"
-# The areas whose page, and the pages of whose sub-areas, have the layout of area_page(), and
-# whose items in the menu open those pages (menu_page()): a pilot on one area. The other areas,
-# and every other class, have the page that page() writes, and the item of such an area opens
-# its introduction.
+# The areas whose page, and the pages of whose sub-areas and subjects, have the layout of
+# area_page(), and whose items in the menu open those pages (menu_page()): a pilot on one area.
+# The other areas, and every other class, have the page that page() writes, and the item of such
+# an area opens its introduction.
 AREA_LAYOUT = {"03-XX"}
 SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
@@ -96,8 +97,9 @@ def url(code):
 
 
 def in_area_layout(code):
-    """Whether a class is an area of AREA_LAYOUT or one of its sub-areas."""
-    return f"{code[:2]}-XX" in AREA_LAYOUT and (code[2:] == "-XX" or code[3:] == "xx")
+    """Whether a class is an area of AREA_LAYOUT, or one of its sub-areas or subjects; its
+    hyphen classes (03-01) are not nodes of the tree."""
+    return f"{code[:2]}-XX" in AREA_LAYOUT and (code[2] != "-" or code[2:] == "-XX")
 
 
 def breadcrumb_json(t, code, current_path):
@@ -172,7 +174,8 @@ class Tree:
         class that holds entries or is a secondary code of one. The
         others, most of MSC2020, only repeat its title and its place in the tree; search
         engines may still show them, since readers arrive at ModernMath from them."""
-        return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS or in_area_layout(code)
+        rank = self.node[code]["rank"]
+        return bool(rank == 1 or code in SUBJECT_HUBS or rank == 2 and in_area_layout(code)
                     or self.entries_under(code) or self.secondary_of(code))
 
     def msc_out(self, code):
@@ -552,17 +555,24 @@ def nav_html():
 
 def side_html(t, part, code):
     """The menu beside the page: the areas that hold pages, as on the MyST pages, with the
-    introduction and the sub-areas under the area of the page, and, where the top bar has no
+    introduction and the sub-areas under the area of the page, with the subjects that hold
+    pages, and that of the page, under the sub-area of a subject, and, where the top bar has no
     room for them, the links of the site."""
     def item(to, title, kids="", empty=False):
         names = " ".join(name for name, when in (("on", to == url(code)), ("faint", empty)) if when)
         mark = (f' class="{names}"' if names else "") + (' aria-current="page"' if to == url(code) else "")
         return f'<li><a href="{to}"{mark}>{esc(title)}</a>{kids}</li>'
+    def subjects(sub):
+        if t.node[code]["parent"] != sub:
+            return ""
+        return "<ul>" + "".join(item(url(c), class_title(t, c), empty=not t.entries_under(c))
+                                for c in t.children[sub] if c == code or t.entries_under(c)) + "</ul>"
     areas = ""
     for slug, title, _ in layout.PARTS:
         area, intro, kids = menu_page(slug), "/" + layout.myst_slug(f"{slug}/00-about"), ""
         if slug == part:
-            subs = "".join(item(url(c), class_title(t, c), empty=not t.entries_under(c)) for c in t.children[area])
+            subs = "".join(item(url(c), class_title(t, c), subjects(c), empty=not t.entries_under(c))
+                           for c in t.children[area])
             kids = f'<ul>{item(intro, "Introduction")}{subs}</ul>'
         areas += item(url(area) if area else intro, title, kids)
     links = "".join(f'<a href="{u}">{name}</a>' for title, to in SITE_NAV
@@ -571,63 +581,104 @@ def side_html(t, part, code):
             f'<ul>{areas}</ul></nav>')
 
 
+def pages_html(t, code):
+    """The pages under a subject, as a list of links."""
+    return "<ul>" + "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a></li>'
+                            for s in t.children.get(code, [])) + "</ul>"
+
+
+def empty_html(t, subjects, held):
+    """The subjects that hold no page, small, below the others if there are any (held)."""
+    if not subjects:
+        return ""
+    items = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c)}</span> <span>{tex(t.title(c))}</span></a></li>'
+                    for c in subjects)
+    return (f'<h4>{"Other subjects" if held else "Subjects"} with no pages yet ({len(subjects)})</h4>'
+            f'<ul class="empty">{items}</ul>')
+
+
 def subjects_html(t, code):
-    """The subjects of a sub-area: those that hold pages, with their pages, then the others."""
-    held, empty = [], []
-    for c in t.children.get(code, []):
-        stems = t.children.get(c, [])
-        a = f'<a href="{url(c)}"><span class="code">{esc(c)}</span> <span>{tex(t.title(c))}</span></a>'
-        if stems:
-            a += "<ul>" + "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a></li>'
-                                  for s in stems) + "</ul>"
-        (held if stems else empty).append(f"<li>{a}</li>")
-    body = f'<ul class="held">{"".join(held)}</ul>' if held else ""
-    if empty:
-        body += (f'<h4>{"Subjects" if not held else "Other subjects"} with no pages yet ({len(empty)})</h4>'
-                 f'<ul class="empty">{"".join(empty)}</ul>')
-    return body
+    """The subjects of a sub-area on the page of its area: those that hold pages, with their
+    pages, then the others."""
+    held = [c for c in t.children.get(code, []) if t.entries_under(c)]
+    body = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c)}</span> <span>{tex(t.title(c))}</span></a>'
+                   f'{pages_html(t, c)}</li>' for c in held)
+    return ((f'<ul class="held">{body}</ul>' if held else "")
+            + empty_html(t, [c for c in t.children.get(code, []) if c not in held], held))
 
 
-def sub_area_html(t, code, text):
-    """A sub-area on the page of its area, folded: the link to its own page, and its subjects."""
+def unfold_html(t, code, inside, text=None):
+    """A class on the page of the one above it, folded: the link to its own page, and what is
+    inside (HTML)."""
     m = t.entries_under(code)
     about = f'<span class="about">{text}</span>' if text else ""
     return (f'<details class="sub{"" if m else " none-yet"}"><summary><h3><span class="code">{esc(code)}</span> '
             f'{tex(t.title(code))}</h3><span class="n">{plural(m, "page", "pages") if m else "no pages yet"}</span>'
             f'{icon(CHEVRON)}{about}</summary><div class="body"><p class="to"><a href="{url(code)}">Open the page of '
-            f'{esc(code)} {tex(t.title(code))}</a></p>{subjects_html(t, code)}</div></details>')
+            f'{esc(code)} {tex(t.title(code))}</a></p>{inside}</div></details>')
+
+
+def highlight_html(t, stem):
+    """A page on the page of its subject: the link to it, and, folded, a highlight of what it
+    holds, its first sentences and its theorems or definitions (highlights.py)."""
+    import highlights  # it imports this module, through myst/tools/head_tags.py
+    e = t.entries[stem]
+    opening, kind, statements = highlights.highlight(stem)
+    named = "".join(f'<li><a href="{esc(e["url"])}#{esc(anchor)}">{title}</a></li>' for title, anchor in statements)
+    if named:
+        named = f'<h4>{kind.capitalize()}{"s" if len(statements) > 1 else ""}</h4><ul class="named">{named}</ul>'
+    return (f'<details class="sub entry"><summary><h3><span class="code">{esc(e["label"])}</span> '
+            f'<a href="{esc(e["url"])}">{esc(e["title"])}</a></h3><span class="n">Highlights</span>'
+            f'{icon(CHEVRON)}</summary><div class="body"><p>{opening}</p>{named}</div></details>')
+
+
+def held_html(heading, items, more=""):
+    """The part of a page that lists what its class holds, with a button that unfolds every item
+    if there are several."""
+    button = '<button class="fold" type="button" hidden>Unfold all</button>' if len(items) > 1 else ""
+    listed = "\n".join(items)
+    return (f'<section class="kids"><div class="heading"><h2>{heading}</h2>{button}</div>\n{listed}'
+            + (f'<div class="sub rest"><div class="body">{more}</div></div>' if more else "") + "</section>")
 
 
 def related_html(t, code):
-    """The pages of ModernMath outside a sub-area that have a secondary code in it, each with
-    those codes, in the order of the subjects."""
+    """The pages of ModernMath outside a sub-area or a subject that have a secondary code in it:
+    each with those codes, in the order of the subjects, or, for a subject, with its own."""
+    whole = t.node[code]["rank"] == 2
     found = {}
-    for c in t.children.get(code, []):
+    for c in t.children.get(code, []) if whole else [code]:
         for stem in t.secondary_of(c):
-            if t.entries[stem]["primary"][:3] != code[:3]:
+            if not whole:
+                found[stem] = [t.entries[stem]["primary"]]
+            elif t.entries[stem]["primary"][:3] != code[:3]:
                 found.setdefault(stem, []).append(c)
     if not found:
         return ""
     items = "".join(f'<li><a href="{esc(t.entries[s]["url"])}">{esc(t.entries[s]["title"])}</a> '
                     f'<span class="why">{", ".join(codes)}</span></li>' for s, codes in found.items())
-    return (f'<section class="related"><h2>Related pages</h2><p>Pages under other classes that have a subject of '
+    return (f'<section class="related"><h2>Related pages</h2><p>Pages under other '
+            f'{"classes that have a subject of " if whole else "subjects that have "}'
             f'{esc(code)} as a secondary code.</p><ul>{items}</ul></section>')
 
 
 def area_page(t, code, guide=None, lib=None):
-    """The page of an area of AREA_LAYOUT, or of one of its sub-areas, in the style of the MyST
-    pages: what the class is and where to start; the sub-areas of an area, which unfold to
-    their subjects and pages, or the subjects of a sub-area, with their pages; and the
-    cross-references."""
-    whole = t.node[code]["rank"] == 1
+    """The page of an area of AREA_LAYOUT, or of one of its sub-areas or subjects, in the style of
+    the MyST pages: what the class is, if a guide says it; the sub-areas of an area, which unfold
+    to their subjects and pages, the subjects of a sub-area, which unfold to their pages, or the
+    pages of a subject, which unfold to a highlight of each; and the cross-references."""
+    rank = t.node[code]["rank"]
+    whole = rank == 1
     kids, m, part = t.children.get(code, []), t.entries_under(code), part_of_area(code)
     texts = sub_area_texts(part) if part else {}
     title = tex(t.title(code))
     facts = [f'<span class="code">{esc(code)}</span> in MSC2020']
     if whole:
         facts.append(plural(len(kids), "sub-area", "sub-areas"))
-    facts += [plural(t.subjects_under(code), "subject", "subjects"),
-              plural(m, "page", "pages") + f' (<a href="/atlas/#msc={esc(code)}">in the atlas</a>)' if m else "no pages yet"]
+    if rank < 3:
+        facts.append(plural(t.subjects_under(code), "subject", "subjects"))
+    atlas = f'<a href="/atlas/#msc={esc(code)}">'
+    facts.append(plural(m, "page", "pages") + f' ({atlas}in the atlas</a>)' if m else "no pages yet" + (
+        f' ({atlas}related pages in the atlas</a>)' if rank == 3 and t.secondary_of(code) else ""))
     if whole:
         above, noun = "", "area"
         banner = "".join(
@@ -635,14 +686,19 @@ def area_page(t, code, guide=None, lib=None):
             for theme, suffix in (("light", ""), ("dark", "-dark"))) if part else ""
         intro = (f'<p>The conventions and the history of the area are in '
                  f'<a href="/{layout.myst_slug(f"{part}/00-about")}">its introduction</a>.</p>' if part else "")
-        body = ('<section class="kids"><div class="heading"><h2>Sub-areas</h2><button class="fold" type="button" hidden>'
-                f'Unfold all</button></div>\n{"".join(sub_area_html(t, c, texts.get(c)) for c in kids)}</section>')
+        body = held_html("Sub-areas", [unfold_html(t, c, subjects_html(t, c), texts.get(c)) for c in kids])
     else:
-        area = t.node[code]["parent"]
-        above, noun = f'<a href="{url(area)}">{tex(t.title(area))}</a>{icon(CHEVRON)}', "sub-area"
+        above = "".join(f'<a href="{url(c)}">{tex(t.title(c))}</a>{icon(CHEVRON)}' for c in t.path(code)[1:-1])
         banner, intro = "", "" if guide or code not in texts else f"<p>{texts[code]}</p>"
-        body = (f'<section class="kids"><h2>{"Subjects and pages" if m else "Subjects"}</h2>'
-                f'<div class="sub"><div class="body">{subjects_html(t, code)}</div></div></section>\n{related_html(t, code)}')
+        if rank == 2:
+            noun, held = "sub-area", [c for c in kids if t.entries_under(c)]
+            body = held_html("Subjects", [unfold_html(t, c, pages_html(t, c)) for c in held],
+                             empty_html(t, [c for c in kids if c not in held], held))
+        else:
+            noun = "subject"
+            body = (held_html("Pages", [highlight_html(t, s) for s in kids]) if kids else
+                    '<section class="kids"><h2>Pages</h2><p>ModernMath has no pages under this subject yet.</p></section>')
+        body += "\n" + related_html(t, code)
     opening = guide_section(t, guide, intro) if guide else intro
     groups = ""
     for heading, edges, end in (("It points to", t.msc_out(code), "target"),
@@ -715,25 +771,17 @@ def compact(t):
 
 
 def areas(t=None):
-    """The children of the root, each with its title, the number of its pages and, for an area
-    of AREA_LAYOUT, the same of its sub-areas: (code, title, pages, [(code, title, pages), ...])."""
+    """The children of the root, each with its title and the number of its pages."""
     t = t or Tree()
-    def row(c):
-        return c, plain(t.title(c)), t.entries_under(c)
-    return [(*row(c), [row(k) for k in t.children[c]] if c in AREA_LAYOUT else []) for c in t.children[msc.ROOT]]
+    return [(c, plain(t.title(c)), t.entries_under(c)) for c in t.children[msc.ROOT]]
 
 
 def areas_markdown():
     """The children of the root that hold pages, for the MyST home page, and a line
     that sends the reader to the tree of ModernMath for the others."""
     children = areas()
-    rows = []
-    for c, title, m, subs in children:
-        if m:
-            rows.append(f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'page', 'pages')})")
-            rows += [f"  - [{k} {name}]({SITE_URL}{url(k)})" + (f" ({plural(n, 'page', 'pages')})" if n else "")
-                     for k, name, n in subs]
-    empty = sum(not m for _, _, m, _ in children)
+    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'page', 'pages')})" for c, title, m in children if m]
+    empty = sum(not m for _, _, m in children)
     if empty:
         rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no pages yet; "
                      f"the [tree of ModernMath]({SITE_URL}{BASE}) shows all {len(children)}, "
@@ -743,13 +791,8 @@ def areas_markdown():
 
 def areas_html():
     """The children of the root, for the home page of the LaTeX site."""
-    def item(c, code, title, m, more=""):
-        return (f'<li><a href="{url(c)}"><span class="code">{esc(code)}</span> {esc(title)}</a>'
-                + (f" ({plural(m, 'page', 'pages')})" if m else "") + more + "</li>")
-    rows = ""
-    for c, title, m, subs in areas():
-        under = "".join(item(k, k, name, n) for k, name, n in subs)
-        rows += item(c, c[:2], title, m, f"<ul>{under}</ul>" if under else "")
+    rows = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c[:2])}</span> {esc(title)}</a>'
+                   + (f" ({plural(m, 'page', 'pages')})" if m else "") + "</li>" for c, title, m in areas())
     return f'<ul class="msc-areas">{rows}</ul>'
 
 

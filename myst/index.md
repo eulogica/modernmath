@@ -2,7 +2,7 @@
 subtitle: Mathematics Encyclopaedia
 description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs, and a subject index based on the Mathematics Subject Classification.
 thumbnail: ../images/modernmath/art/social-card.jpg
-# The map of the areas runs into the right margin (tools/site_map.py).
+# The front page has no list of its sections beside it.
 site:
   hide_outline: true
 ---
@@ -24,7 +24,7 @@ site:
 
 % search-of-modernmath
 
-## Browse by subject
+## Browse by area
 
 % areas-of-modernmath
 
@@ -61,14 +61,12 @@ revised over time, and pages in further areas are in preparation.
 The [guide to ModernMath](guide.md) explains how to read the pages, their
 flags, and the graphs, and describes each area.
 
-% map-of-the-encyclopaedia
-
 ## The tree of ModernMath
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
 children of an area are its sub-areas, and theirs are its subjects. Not all areas
-hold pages yet; those that do are listed above, under "Browse by subject", and
+hold pages yet; those that do are listed above, under "Browse by area", and
 the [guide](guide.md) describes them.
 Each page of ModernMath is placed under the subject of its primary MSC2020
 code, which begins its label, as in Page 18A05.1; its other codes are cross-references.

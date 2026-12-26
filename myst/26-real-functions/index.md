@@ -21,9 +21,8 @@ sub-area 26Bxx Functions of several variables they treat
 with R.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area
-with its sub-areas and subjects. [The connected sets of real numbers](#sec-connected-spaces),
+codes; the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area with
+its sub-areas and subjects. [The connected sets of real numbers](#sec-connected-spaces),
 [monotone functions](#sec-monotone-maps), and [semicontinuous functions](#sec-semicontinuous-functions) are treated in the area
 of general topology, and [the group of real numbers modulo a period](#sec-circle-group) in the area of topological
 groups.

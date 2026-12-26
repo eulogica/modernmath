@@ -28,9 +28,8 @@ continuity for Polish groups, and the topology of operator images. Permanent tag
 in this area begin with J; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area
-with its sub-areas and subjects. *54Axx Generalities in topology* treats
+codes; the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area with
+its sub-areas and subjects. *54Axx Generalities in topology* treats
 [topological spaces](#sec-topological-spaces): open and closed sets,
 neighbourhoods, interiors, closures, frontiers, and dense sets;
 [limits and cluster points of filters](#sec-filter-convergence), with the
