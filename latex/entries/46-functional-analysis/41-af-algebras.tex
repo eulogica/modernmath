@@ -109,16 +109,25 @@ Compare Example~\ref{ex:non-artinian-simple}.
 \end{corollary}
 
 \begin{definition}[Dimension group]\label{def:dimension-group}
-\uses{def:af-algebra}
+\uses{def:af-algebra, def:k-zero-cstar, prop:k-zero-unital, thm:k-zero-continuous}
 \source{\cite[Corollary~IV.1.5]{Davidson1996}; \cite[Section~IV.2]{Davidson1996};
-  \cite[Sections~IV.1--IV.3]{Davidson1996}; \cite[Section~IV.3]{Davidson1996}}
+  \cite[Sections~IV.1--IV.3]{Davidson1996}; \cite[Section~IV.3]{Davidson1996};
+  \cite[Example~5.5.3 and Proposition~5.5.5]{Blackadar1998}}
 Projections $p,q$ of a C*-algebra $A$ are \emph{equivalent} if $p=x^*x$ and
 $q=xx^*$ for some $x\in A$. Projections $p$ and $q$ in the matrix algebras
 $M_n(A)$ are \emph{stably equivalent} if $p\oplus r$ and $q\oplus r$ are
 equivalent for some projection $r$ in a matrix algebra over $A$. The stable
 equivalence classes, with the direct sum as addition, form a commutative
 semigroup with cancellation, whose
-enveloping group is $K_0(A)$. For an AF
+enveloping group is the group $K_{00}(A)$ of
+Definition~\ref{def:k-zero-cstar}. If $A$ has a unit or is an AF algebra, then
+the inclusion of $A$ into $A^+$ induces an isomorphism of $K_{00}(A)$ onto
+$K_0(A)$, by which the two groups are identified. For algebras with unit this is
+Proposition~\ref{prop:k-zero-unital}(3). An AF algebra is the inductive limit of
+finite-dimensional algebras, which have units, and $K_{00}$ and $K_0$ commute
+with inductive limits by Theorem~\ref{thm:k-zero-continuous}. For other algebras
+without unit the two groups can be different: $K_{00}(C_0(\mathbb{R}^2))=0$, and
+$K_0(C_0(\mathbb{R}^2))\cong\mathbb{Z}$. For an AF
 algebra $A$, the group $K_0(A)$ is ordered by the image $K_0(A)_+$ of the
 semigroup.
 The \emph{scaled dimension group} of $A$ is
@@ -219,7 +228,10 @@ of a simple C*-algebra without non-trivial projections \cite{Blackadar1980}. The
 Davidson's book \cite[Chapter~IV, Notes and Remarks]{Davidson1996}.
 
 The text follows Chapters~III and~IV of that book \cite{Davidson1996}, which define AF algebras
-without assuming a unit.
+without assuming a unit. The book writes $K_0(A)$ for the enveloping group for every C*-algebra $A$
+\cite[Section~IV.2]{Davidson1996}. In general this group is $K_{00}(A)$, which can differ from $K_0(A)$
+if $A$ has no unit, and the two groups agree if $A$ has an approximate unit of projections
+\cite[Example~5.5.3 to Proposition~5.5.5]{Blackadar1998}.
 
 % formalisation-note
 

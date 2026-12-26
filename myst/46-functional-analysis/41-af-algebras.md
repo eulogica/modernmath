@@ -114,7 +114,15 @@ $M_n(A)$ are *stably equivalent* if $p\oplus r$ and $q\oplus r$ are
 equivalent for some projection $r$ in a matrix algebra over $A$. The stable
 equivalence classes, with the direct sum as addition, form a commutative
 semigroup with cancellation, whose
-enveloping group is $K_0(A)$. For an AF
+enveloping group is the group $K_{00}(A)$ of
+{prf:ref}`def-k-zero-cstar`. If $A$ has a unit or is an AF algebra, then
+the inclusion of $A$ into $A^+$ induces an isomorphism of $K_{00}(A)$ onto
+$K_0(A)$, by which the two groups are identified. For algebras with unit this is
+{prf:ref}`prop-k-zero-unital`(3). An AF algebra is the inductive limit of
+finite-dimensional algebras, which have units, and $K_{00}$ and $K_0$ commute
+with inductive limits by {prf:ref}`thm-k-zero-continuous`. For other algebras
+without unit the two groups can be different: $K_{00}(C_0(\mathbb{R}^2))=0$, and
+$K_0(C_0(\mathbb{R}^2))\cong\mathbb{Z}$. For an AF
 algebra $A$, the group $K_0(A)$ is ordered by the image $K_0(A)_+$ of the
 semigroup.
 The *scaled dimension group* of $A$ is
@@ -215,7 +223,10 @@ non-trivial projections {cite:p}`Blackadar1980`. These attributions follow David
 (Chapter IV, Notes and Remarks of {cite}`Davidson1996`).
 
 The text follows Chapters III and IV of that book {cite:p}`Davidson1996`, which define AF
-algebras without assuming a unit.
+algebras without assuming a unit. The book writes $K_0(A)$ for the enveloping group for every
+C*-algebra $A$ (Section IV.2 of {cite}`Davidson1996`). In general this group is $K_{00}(A)$, which
+can differ from $K_0(A)$ if $A$ has no unit, and the two groups agree if $A$ has an approximate unit
+of projections (Example 5.5.3 to Proposition 5.5.5 of {cite}`Blackadar1998`).
 
 % formalisation-note
 
