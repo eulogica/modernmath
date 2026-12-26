@@ -126,7 +126,7 @@ completion is zero.
 \subsection{Projective modules}\label{sec:projective-modules}
 
 \begin{definition}[Projective module]\label{def:projective-module}
-\source{\cite[Section~2A]{Lam1999}}
+\source{\cite[Chapter~I, Definition~2.1]{Weibel2013}}
 Let $R$ be a ring. A right $R$-module $P$ is \emph{projective} if for every surjective homomorphism $g\colon M\to N$ of
 right $R$-modules and every homomorphism $h\colon P\to N$ there is a homomorphism $f\colon P\to M$ with $gf=h$.
 Projective left modules are defined in the same way.
@@ -134,7 +134,8 @@ Projective left modules are defined in the same way.
 
 \begin{proposition}[Projective modules are the direct summands of free modules]\label{prop:projective-modules-are-direct-summands}
 \uses{def:projective-module}
-\source{\cite[Section~2A, (2.5) and~(2.6)]{Lam1999}}
+\source{\cite[Chapter~I, Definition~2.1]{Weibel2013} (items (2) and~(3)); \cite[Chapter~III, Section~4, pp.~137--138]{Lang2002} (item (2));
+  \cite[Section~2A, (2.5)]{Lam1999} (item (1))}
 Let $R$ be a ring.
 \begin{enumerate}
 \item The direct sum of a family of right $R$-modules is projective if and only if every module of the family is projective.
@@ -236,7 +237,7 @@ The next statement shows that it does not matter for $K_0$ whether one takes rig
 
 \begin{proposition}[Left and right modules]\label{prop:k0-of-left-modules}
 \uses{def:k0-of-a-ring, prop:projective-modules-and-idempotent-matrices}
-\source{\cite[Chapter~IV, 6.4]{Weibel2013}; \cite[Chapter~15, p.~202]{Goodearl1979}}
+\source{\cite[Chapter~IV, 6.4]{Weibel2013}}
 Let $R$ be a ring and $R^{\mathrm{op}}$ the opposite ring, so that right $R^{\mathrm{op}}$-modules are left $R$-modules. There is an isomorphism
 $K_0(R)\to K_0(R^{\mathrm{op}})$ that maps $[eR^n]$ to $[e^{\mathsf T}(R^{\mathrm{op}})^n]$ for every idempotent matrix $e\in M_n(R)$, where
 $e^{\mathsf T}$ is the transpose of $e$. It maps $[R]$ to $[R^{\mathrm{op}}]$.
@@ -254,7 +255,7 @@ remains to apply Theorem~\ref{thm:universal-property-of-the-group-completion}(3)
 
 \begin{proposition}[Classes of free modules]\label{prop:classes-of-free-modules}
 \uses{def:k0-of-a-ring}
-\source{\cite[Chapter~II, Lemma~2.1]{Weibel2013}; \cite[(1.5) and~(1.6)]{Lam1999}}
+\source{\cite[Chapter~I, Section~1, and Chapter~II, Lemma~2.1]{Weibel2013}}
 Let $R$ be a ring. It has \emph{invariant basis number} if $R^m\cong R^n$ implies $m=n$ for all $m,n\in\mathbb{N}$. Let
 $\iota\colon\mathbb{Z}\to K_0(R)$ be the homomorphism with $\iota(1)=[R]$.
 \begin{enumerate}
@@ -290,7 +291,7 @@ A ring whose free modules do not have a well-defined rank can have a trivial gro
 
 \begin{example}[Endomorphisms of a vector space of infinite dimension]\label{ex:k0-of-an-endomorphism-ring}
 \uses{def:k0-of-a-ring, prop:projective-modules-and-idempotent-matrices, cor:embedding-of-a-cancellative-monoid, prop:dimension-of-subspaces, thm:classification-by-dimension, thm:cardinal-absorption}
-\source{\cite[Section~1, p.~5]{Milnor1971}; \cite[Example~(1.4)]{Lam1999}}
+\source{\cite[Section~1, p.~5]{Milnor1971}; \cite[Chapter~I, Example~1.1.1]{Weibel2013}}
 Let $W$ be a vector space of infinite dimension $\kappa$ over a field, and let $E$ be the ring of its linear maps $W\to W$. Then $K_0(E)=0$, and
 $E^m\cong E^n$ for all $m,n\geq1$.
 
@@ -306,7 +307,7 @@ The same argument shows why modules that are not finitely generated are left out
 
 \begin{proposition}[Eilenberg swindle]\label{prop:eilenberg-swindle}
 \uses{def:projective-module, def:group-completion}
-\source{\cite[Corollary~2.7]{Lam1999}; \cite[Chapter~I, Example~2.8]{Weibel2013}}
+\source{\cite[Chapter~I, Example~2.8]{Weibel2013} (for finitely generated $P$); \cite[Corollary~2.7]{Lam1999}}
 Let $R$ be a ring. For every projective right $R$-module $P$ there is a free module $F$ with $P\oplus F\cong F$. If $P$ is countably generated, one
 can take for $F$ the free module $R^{(\mathbb{N})}$ with a countably infinite basis. So the monoid of the isomorphism classes of the countably generated projective right
 $R$-modules, with the direct sum as addition, has the group completion $0$.
@@ -359,7 +360,7 @@ By (3) and the existence of maximal ideals, $K_0(R)$ has a direct summand $\math
 
 \begin{proposition}[$K_0$ of a product]\label{prop:k0-of-a-product}
 \uses{prop:functoriality-of-k0}
-\source{\cite[Chapter~II, Section~2, p.~75]{Weibel2013}; \cite[Proposition~15.13]{Goodearl1979}}
+\source{\cite[Chapter~II, Section~2, p.~75]{Weibel2013}}
 Let $R$ and $S$ be rings, with the projections $p\colon R\times S\to R$ and $q\colon R\times S\to S$. The homomorphism
 \[
 (p_*,q_*)\colon K_0(R\times S)\to K_0(R)\times K_0(S)
@@ -389,7 +390,7 @@ same way.
 
 \begin{theorem}[$K_0$ of a direct limit]\label{thm:k0-of-a-direct-limit}
 \uses{def:direct-limit-of-rings, prop:functoriality-of-k0}
-\source{\cite[Proposition~15.11]{Goodearl1979}; \cite[Chapter~II, 2.1.6]{Weibel2013}}
+\source{\cite[Chapter~II, 2.1.6]{Weibel2013}}
 Let $R$ be the direct limit of a directed system of rings $(R_i,f_{ij})$ over a nonempty directed set $I$, with the homomorphisms $f_i\colon R_i\to R$. Then $K_0(R)$, with the homomorphisms
 $(f_i)_*$, is the direct limit of the groups $K_0(R_i)$ with the homomorphisms $(f_{ij})_*$:
 \begin{enumerate}
@@ -482,7 +483,7 @@ Two rings $R$ and $S$ are \emph{Morita equivalent} if the category of right $R$-
 
 \begin{theorem}[Morita invariance of $K_0$]\label{thm:morita-invariance-of-k0}
 \uses{def:k0-of-a-ring, def:equivalence-of-categories}
-\source{\cite[Chapter~II, Corollary~2.7.1 and Example~2.7.2]{Weibel2013}; \cite[Theorem~17.20]{Lam1999}}
+\source{\cite[Chapter~II, Corollary~2.7.1 and Example~2.7.2]{Weibel2013}}
 Let $R$ and $S$ be rings.
 \begin{enumerate}
 \item Let $F$ be an equivalence from the category of right $R$-modules to the category of right $S$-modules. A right $R$-module $P$ is projective and finitely generated if and only if $F(P)$ is, and $[P]\mapsto[F(P)]$ is an
@@ -570,7 +571,7 @@ For the ring $F[t]/(t^k)$ over a field $F$, with $k\geq1$, the theorem gives $K_
 
 \history
 
-The construction that gives $K_0(R)$ was invented by Grothendieck, who first applied it to the category of sheaves over an algebraic variety \cite[Notes to Chapter~15, p.~225]{Goodearl1979}. Weibel writes that the group first arose, for a smooth projective variety, in Grothendieck's
+The construction that gives $K_0(R)$ goes back to Grothendieck. Weibel writes that the group first arose, for a smooth projective variety, in Grothendieck's
 proof of the Riemann--Roch theorem \cite[Chapter~II, Section~8]{Weibel2013}. Borel and Serre published this proof in 1958, in the notes of a seminar of 1957 on unpublished results of Grothendieck. They define the group for the coherent sheaves on an
 algebraic variety, with a generator for each isomorphism class and a relation for each short exact sequence, and in the same way for vector bundles \cite[Section~4]{BorelSerre1958}. In 1971 Milnor described
 algebraic $K$-theory as the branch of algebra that centres about the functors $K_0$ and $K_1$ on rings, called the work of Bass particularly noteworthy, and named Bass's book of 1968 \cite{Bass1968} as the most important source of information
@@ -582,8 +583,8 @@ Kaplansky proved in 1958 that all projective modules over a local ring, commutat
 
 The argument with an infinite direct sum in Proposition~\ref{prop:eilenberg-swindle} was discovered by Eilenberg \cite[Chapter~I, Example~2.8]{Weibel2013}. The study of equivalences between categories of modules goes back to a paper of Morita of 1958 \cite{Morita1958}, \cite[Chapter~7, introduction]{Lam1999}.
 
-The text follows the first two chapters of Weibel's book \cite{Weibel2013} and the first section of Milnor's \cite{Milnor1971}. The theorem on direct limits is in Goodearl's book on von Neumann regular rings \cite[Proposition~15.11]{Goodearl1979}, the statements on local rings, the radical, and the lifting of
-idempotents are in Lam's \emph{A first course in noncommutative rings} \cite{Lam2001}, and those on projective modules and on the rank of free modules in Lam's \emph{Lectures on modules and rings} \cite{Lam1999}.
+The text follows the first two chapters of Weibel's book \cite{Weibel2013} and the first section of Milnor's \cite{Milnor1971}. The statements on local rings, the radical, and the lifting of
+idempotents are in Lam's \emph{A first course in noncommutative rings} \cite{Lam2001}, and those on infinite direct sums of projective modules and on projective modules that are not finitely generated in Lam's \emph{Lectures on modules and rings} \cite[Section~2A]{Lam1999}.
 
 % formalisation-note
 

@@ -556,7 +556,7 @@ For the ring $F[t]/(t^k)$ over a field $F$, with $k\geq1$, the theorem gives $K_
 
 % history
 
-The construction that gives $K_0(R)$ was invented by Grothendieck, who first applied it to the category of sheaves over an algebraic variety (Notes to Chapter 15, p. 225 of {cite}`Goodearl1979`). Weibel writes that the group first arose, for a smooth projective variety, in Grothendieck's
+The construction that gives $K_0(R)$ goes back to Grothendieck. Weibel writes that the group first arose, for a smooth projective variety, in Grothendieck's
 proof of the Riemann–Roch theorem (Chapter II, Section 8 of {cite}`Weibel2013`). Borel and Serre published this proof in 1958, in the notes of a seminar of 1957 on unpublished results of Grothendieck. They define the group for the coherent sheaves on an
 algebraic variety, with a generator for each isomorphism class and a relation for each short exact sequence, and in the same way for vector bundles (Section 4 of {cite}`BorelSerre1958`). In 1971 Milnor described
 algebraic $K$-theory as the branch of algebra that centres about the functors $K_0$ and $K_1$ on rings, called the work of Bass particularly noteworthy, and named Bass's book of 1968 {cite:p}`Bass1968` as the most important source of information
@@ -568,8 +568,8 @@ Kaplansky proved in 1958 that all projective modules over a local ring, commutat
 
 The argument with an infinite direct sum in {prf:ref}`prop-eilenberg-swindle` was discovered by Eilenberg (Chapter I, Example 2.8 of {cite}`Weibel2013`). The study of equivalences between categories of modules goes back to a paper of Morita of 1958 {cite:p}`Morita1958`, (Chapter 7, introduction of {cite}`Lam1999`).
 
-The text follows the first two chapters of Weibel's book {cite:p}`Weibel2013` and the first section of Milnor's {cite:p}`Milnor1971`. The theorem on direct limits is in Goodearl's book on von Neumann regular rings (Proposition 15.11 of {cite}`Goodearl1979`), the statements on local rings, the radical, and the lifting of
-idempotents are in Lam's *A first course in noncommutative rings* {cite:p}`Lam2001`, and those on projective modules and on the rank of free modules in Lam's *Lectures on modules and rings* {cite:p}`Lam1999`.
+The text follows the first two chapters of Weibel's book {cite:p}`Weibel2013` and the first section of Milnor's {cite:p}`Milnor1971`. The statements on local rings, the radical, and the lifting of
+idempotents are in Lam's *A first course in noncommutative rings* {cite:p}`Lam2001`, and those on infinite direct sums of projective modules and on projective modules that are not finitely generated in Lam's *Lectures on modules and rings* (Section 2A of {cite}`Lam1999`).
 
 % formalisation-note
 

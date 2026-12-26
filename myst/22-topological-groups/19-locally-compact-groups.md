@@ -256,9 +256,7 @@ groups with a countable basis. Van Dantzig showed in 1932 that such groups are c
 which had not always been kept apart, and studied when the homomorphism and isomorphism theorems
 of group theory hold for topological groups {cite:p}`Freudenthal1936`. The open mapping theorem
 ({prf:ref}`thm-open-mapping-locally-compact`) is attributed to Pontryagin by Moskowitz
-(Introduction of {cite}`Moskowitz1967`) and by Hewitt and Ross, who describe their version as a
-modification of a theorem of the book of Pontryagin (Notes to Section 5 of
-{cite}`HewittRoss1979`).
+(Introduction of {cite}`Moskowitz1967`).
 
 Invariant integrals on particular groups had been used since the nineteenth century, and Peter
 and Weyl used one on compact Lie groups in 1927 {cite:p}`PeterWeyl1927`. In 1933 Haar
@@ -275,15 +273,16 @@ generality reached by Weil.
 
 {prf:ref}`thm-positive-haar-measure` has its origin in a theorem of Steinhaus of 1920: the
 distances between the points of two measurable sets of positive measure contain a whole interval
-{cite:p}`Steinhaus1920`. The version for locally compact groups is credited to Weil in the book
-of Hewitt and Ross, from which the statement and the counterexample are taken (Notes to Section
-20 of {cite}`HewittRoss1979`).
+{cite:p}`Steinhaus1920`. The version for locally compact groups is credited to Weil by
+Stromberg, who gives a short proof for the set $AA^{-1}$ {cite:p}`Stromberg1972`. The statement
+and the counterexample are taken from the book of Hewitt and Ross ((20.17) of
+{cite}`HewittRoss1979`).
 
 The text follows mainly Chapters 8 and 12 of the book of Außenhofer, Dikranjan, and Giordano
 Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, where the Haar integral is constructed
 for abelian groups and Hewitt and Ross are cited for the general case. The general results on
 quotients by compact subgroups come from the treatise of Bourbaki {cite:p}`Bourbaki1989`, and
-the integral of an extension from that of Folland {cite:p}`Folland1995`.
+the integral of an extension from that of Fremlin (443O and 443P of {cite}`Fremlin2003Vol4`).
 
 % formalisation-note
 
