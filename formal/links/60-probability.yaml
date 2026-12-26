@@ -107,3 +107,149 @@ thm:kolmogorov-zero-one:
       The sequence may be indexed by any nonempty directed ordered set without maximal
       elements in which two elements have a supremum, instead of the natural numbers.
     checked: 2026-12-24
+
+# 02-conditional-expectation
+
+def:conditional-expectation-random-variable:
+  - decl: [MeasureTheory.condExp, MeasureTheory.stronglyMeasurable_condExp,
+      MeasureTheory.integrable_condExp, MeasureTheory.setIntegral_condExp]
+    match: definition
+    note: >-
+      The first is one choice of the function, and the others are its three
+      properties. It is 0 if f is not integrable or if the measure is not
+      σ-finite on the σ-algebra. The conditional probability is the case of the
+      function 1_A.
+    checked: 2026-12-26
+
+thm:existence-of-conditional-expectations:
+  - decl: [MeasureTheory.setIntegral_condExp,
+      MeasureTheory.ae_eq_condExp_of_forall_setIntegral_eq,
+      MeasureTheory.condExp_add, MeasureTheory.condExp_smul, norm_condExp_le,
+      MeasureTheory.integral_norm_condExp_le, MeasureTheory.condExp_nonneg]
+    match: partial
+    note: >-
+      The first is the existence in (1), and the second is (3), which contains
+      the uniqueness in (1). The others are (2). Statement (4) is not among
+      them.
+    checked: 2026-12-26
+
+ex:conditional-expectations:
+  - decl: MeasureTheory.condExp_bot
+    match: partial
+    note: >-
+      This is the case of the σ-algebra {∅,Ω} and a probability measure in (1).
+    checked: 2026-12-26
+
+prop:rules-for-conditional-expectations:
+  - decl: [MeasureTheory.integral_condExp,
+      MeasureTheory.condExp_of_aestronglyMeasurable',
+      MeasureTheory.condExp_const, MeasureTheory.condExp_mono,
+      ContinuousLinearMap.comp_condExp_comm,
+      MeasureTheory.condExp_condExp_of_le]
+    match: same
+    note: >-
+      The first three are (1), the fourth is (2), the fifth is (3), and the last
+      is the first equality in (4); the second equality in (4) is a case of the
+      second declaration.
+    checked: 2026-12-26
+
+prop:locality-of-conditional-expectations:
+  - decl: [MeasureTheory.condExp_ae_eq_restrict_of_measurableSpace_eq_on,
+      MeasureTheory.condExp_ae_eq_restrict_zero,
+      MeasureTheory.condExp_indicator]
+    match: same
+    note: >-
+      The first is the first statement for f = g, and the second, applied to the
+      difference of f and g, gives the general case. The third is the last
+      statement.
+    checked: 2026-12-26
+
+thm:pull-out-property:
+  - decl: [MeasureTheory.condExp_bilin_of_aestronglyMeasurable_left,
+      MeasureTheory.condExp_bilin_of_aestronglyMeasurable_right,
+      MeasureTheory.condExp_smul_of_aestronglyMeasurable_left,
+      MeasureTheory.condExp_mul_of_aestronglyMeasurable_left]
+    match: same
+    note: >-
+      The first two are the formula, with the measurable function on the left
+      and on the right, and the last two are the case of a real function f.
+    checked: 2026-12-26
+
+prop:conditional-expectation-independence:
+  - decl: MeasureTheory.condExp_indep_eq
+    match: partial
+    note: >-
+      This is the first statement. The one on independent random variables is
+      not among them.
+    checked: 2026-12-26
+
+thm:convergence-of-conditional-expectations:
+  - decl: [MeasureTheory.tendsto_condExpL1_of_dominated_convergence,
+      MeasureTheory.condExp_tsum]
+    match: partial
+    note: >-
+      The first is the convergence in L¹ in (1), and the second is the formula
+      in (2). The convergence almost everywhere in (1) is not among them.
+    checked: 2026-12-26
+
+thm:conditional-expectation-nonnegative:
+  - decl: [MeasureTheory.condLExp, MeasureTheory.measurable_condLExp,
+      MeasureTheory.setLIntegral_condLExp, MeasureTheory.ae_eq_condLExp,
+      MeasureTheory.condLExp_lt_top, MeasureTheory.condLExp_mono,
+      MeasureTheory.condLExp_tsum, MeasureTheory.condLExp_smul]
+    match: partial
+    note: >-
+      The first four are the function with its properties and its uniqueness.
+      The fifth is the first statement of (1), and the last three are in (2),
+      where the function h is constant. The rest of (1) and (2), and statements
+      (3) and (4), are not among them.
+    checked: 2026-12-26
+
+prop:densities-of-image-measures:
+  - decl: [MeasureTheory.toReal_rnDeriv_trim,
+      MeasureTheory.toReal_rnDeriv_map, MeasureTheory.rnDeriv_map]
+    match: partial
+    note: >-
+      The first is (1), and the other two are (2), for a finite measure λ.
+    checked: 2026-12-26
+
+thm:conditional-jensen:
+  - decl: [Convex.condExp_mem, ConvexOn.map_condExp_le,
+      ConvexOn.map_condExp_le_univ]
+    match: same
+    note: >-
+      The first is (1), the second is (2), and the third is (2) for functions on
+      the whole space.
+    checked: 2026-12-26
+
+cor:contraction-in-lebesgue-spaces:
+  - decl: [MeasureTheory.MemLp.condExp,
+      MeasureTheory.eLpNorm_condExp_le_eLpNorm,
+      Integrable.norm_condExp_rpow_le]
+    match: partial
+    note: >-
+      The first two are the first statement, and the third is the inequality for
+      finite p. The extension to all functions in the Lebesgue space is not
+      among them.
+    checked: 2026-12-26
+
+prop:uniform-integrability-of-conditional-expectations:
+  - decl: MeasureTheory.Integrable.uniformIntegrable_condExp
+    match: partial
+    note: >-
+      The function f has real values.
+    checked: 2026-12-26
+
+thm:conditional-expectation-projection:
+  - decl: [MeasureTheory.lpMeas,
+      MeasureTheory.mem_lpMeas_iff_aestronglyMeasurable,
+      MeasureTheory.isClosed_aestronglyMeasurable,
+      MeasureTheory.lpMeasToLpTrimLie, MeasureTheory.condExpL2,
+      MeasureTheory.MemLp.condExpL2_ae_eq_condExp]
+    match: partial
+    note: >-
+      The first four are (1): the subspace, its elements, that it is closed, and
+      the isometry. The fifth is the orthogonal projection in (2), and the last
+      is its equality with the conditional expectation, for a finite measure.
+      The inequality in (2) is not among them.
+    checked: 2026-12-26

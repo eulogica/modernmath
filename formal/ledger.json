@@ -1539,6 +1539,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbsolutelyContinuousOnInterval",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "def:absolutely-continuous-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.boundedVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.const_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.integral_deriv_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:absolutely-continuous-functions-and-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.uniformContinuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Absorbent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bornology/Absorbs.lean",
@@ -6760,6 +6851,318 @@
   "line": 39,
   "labels": [
    "def:bornological-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:variation-of-a-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.bilinear_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:products-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.continuousWithinAt_leftLim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 1046,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.continuousWithinAt_variationOnFromTo_inter_Ici_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.countable_not_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.exists_tendsto_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 843,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.exists_tendsto_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 854,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.integrable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:products-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:integration-by-parts-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.setIntegral_Ioc_rightLim_vectorMeasure_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:integration-by-parts-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.stronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.variation_vectorMeasure_Ioc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.variation_vectorMeasure_Ioo_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 517,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_Ico",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_Ioc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_bilinear_comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:integration-by-parts-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_bilinear_comp_eq'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:integration-by-parts-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.vectorMeasure_univ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
   ],
   "sha256": null,
   "group": 2,
@@ -24625,6 +25028,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.comp_condExp_comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.contDiff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
@@ -28587,6 +29003,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.condExp_mem",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:conditional-jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.contractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Contractible.lean",
@@ -28870,6 +29299,32 @@
   "line": 51,
   "labels": [
    "thm:jensen-ordered-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_condExp_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:conditional-jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_condExp_le_univ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:conditional-jensen"
   ],
   "sha256": null,
   "group": 2,
@@ -57218,6 +57673,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Integrable.norm_condExp_rpow_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "cor:contraction-in-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IntermediateField",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/IntermediateField/Basic.lean",
@@ -57602,6 +58070,19 @@
   "line": 123,
   "labels": [
    "thm:normal-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:absolutely-continuous-functions-and-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -77087,6 +77568,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzOnWith.absolutelyContinuousOnInterval",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzOnWith.closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
@@ -77095,6 +77589,19 @@
   "labels": [
    "prop:extended-distance",
    "prop:lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.comp_eVariationOn_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 1174,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -77850,6 +78357,71 @@
   "line": 127,
   "labels": [
    "prop:bornologous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:variation-of-a-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedVariationOn.bilinear_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "prop:products-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "thm:jordan-decomposition-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:jordan-decomposition-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedVariationOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:products-of-functions-of-bounded-variation"
   ],
   "sha256": null,
   "group": 2,
@@ -83000,6 +83572,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableEmbedding.variation_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableEq",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean",
@@ -83849,6 +84434,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ComplexMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Complex.lean",
+  "kind": "abbrev",
+  "line": 51,
+  "labels": [
+   "def:signed-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ComplexMeasure.singularPart_add_withDensity_rnDeriv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Dieudonne.measure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Dieudonne.lean",
@@ -84046,6 +84657,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Integrable.integral_vectorMeasure_prod_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:fubini-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable.mono'",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
@@ -84085,6 +84709,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Integrable.prod_vectorMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "thm:fubini-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable.smul",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
@@ -84092,6 +84729,33 @@
   "line": 988,
   "labels": [
    "prop:rules-for-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Integrable.uniformIntegrable_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:uniform-integrability-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Integrable.withDensityᵥ_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:complex-densities",
+   "thm:vector-measures-with-density"
   ],
   "sha256": null,
   "group": 2,
@@ -84289,6 +84953,19 @@
   "line": 1118,
   "labels": [
    "prop:zero-one-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.JordanDecomposition.toSignedMeasure_injective",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:jordan-decomposition-signed-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -84808,6 +85485,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.HaveLebesgueDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "def:radon-nikodym-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.IsAtom",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean",
@@ -84860,6 +85550,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.MutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.MutuallySingular.comm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.MutuallySingular.mono_ac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.MutuallySingular.sum_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.QuasiMeasurePreserving",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
@@ -84880,6 +85622,32 @@
   "line": 335,
   "labels": [
    "thm:almost-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:radon-nikodym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.absolutelyContinuous_of_add_of_mutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:mutually-singular-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -85121,6 +85889,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.eq_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "thm:lebesgue-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.eq_singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "thm:lebesgue-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.eq_zero_of_absolutelyContinuous_of_mutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.exists_ae_subset_biUnion_countable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean",
@@ -85128,6 +85935,19 @@
   "line": 361,
   "labels": [
    "thm:principle-of-exhaustion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 703,
+  "labels": [
+   "lem:common-part-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -85227,6 +86047,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.haveLebesgueDecomposition_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:lebesgue-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.haveLebesgueDecomposition_of_sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "instance",
+  "line": 949,
+  "labels": [
+   "thm:lebesgue-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.inf_apply",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/CompleteLattice.lean",
@@ -85234,6 +86080,19 @@
   "line": 139,
   "labels": [
    "thm:lattice-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.inv_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 286,
+  "labels": [
+   "thm:chain-rule-for-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -85482,6 +86341,32 @@
   "line": 479,
   "labels": [
    "thm:measurable-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mutuallySingular_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "prop:mutually-singular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mutually_singular_measure_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:difference-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -85865,6 +86750,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:radon-nikodym-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "lemma",
+  "line": 684,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_eq_div",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 489,
+  "labels": [
+   "thm:chain-rule-for-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_le_one_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 423,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_lt_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_mul_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 400,
+  "labels": [
+   "thm:chain-rule-for-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_mul_rnDeriv'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "thm:chain-rule-for-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "lemma",
+  "line": 595,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_smul_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 612,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_withDensity_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rnDeriv_withDensity_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.sInf_apply",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/CompleteLattice.lean",
@@ -85872,6 +86900,19 @@
   "line": 105,
   "labels": [
    "thm:lattice-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.sigmaFiniteSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+  "kind": "def",
+  "line": 313,
+  "labels": [
+   "cor:sigma-finite-part"
   ],
   "sha256": null,
   "group": 2,
@@ -85898,6 +86939,45 @@
   "line": 565,
   "labels": [
    "thm:haar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:radon-nikodym-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.sub_def",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Sub.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:difference-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.sub_toSignedMeasure_eq_toSignedMeasure_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:difference-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -85970,6 +87050,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.toJordanDecomposition_toSignedMeasure_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:difference-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.univ_pi_Ioo_ae_eq_Icc",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Pi.lean",
@@ -85977,6 +87070,20 @@
   "line": 495,
   "labels": [
    "prop:null-sets-in-euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.variation_withDensityᵥ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+  "kind": "lemma",
+  "line": 349,
+  "labels": [
+   "prop:complex-densities",
+   "thm:vector-measures-with-density"
   ],
   "sha256": null,
   "group": 2,
@@ -86003,6 +87110,33 @@
   "line": 650,
   "labels": [
    "prop:finiteness-of-measures-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.withDensityᵥ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:complex-measure-with-density",
+   "def:vector-measure-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.withDensityᵥ_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:vector-measures-with-density"
   ],
   "sha256": null,
   "group": 2,
@@ -86082,6 +87216,32 @@
   "labels": [
    "def:bochner-lp",
    "def:lebesgue-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "cor:contraction-in-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.condExpL2_ae_eq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "lemma",
+  "line": 396,
+  "labels": [
+   "thm:conditional-expectation-projection"
   ],
   "sha256": null,
   "group": 2,
@@ -86368,6 +87528,227 @@
   "line": 625,
   "labels": [
    "prop:finiteness-of-measures-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Defs.lean",
+  "kind": "abbrev",
+  "line": 65,
+  "labels": [
+   "def:signed-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.absolutelyContinuous_iff_withDensityᵥ_rnDeriv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.eq_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.eq_singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.exists_compl_positive_negative",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "thm:hahn-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.exists_isCompl_positive_negative",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:hahn-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.exists_subset_restrict_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "lem:negative-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.of_symmDiff_compl_positive_negative",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "thm:hahn-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.singularPart_add_withDensity_rnDeriv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:decomposition-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.toJordanDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "thm:jordan-decomposition-signed-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.toJordanDecomposition_neg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:positive-and-negative-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.toJordanDecomposition_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "prop:positive-and-negative-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.toJordanDecomposition_spec",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:jordan-decomposition-signed-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.toSignedMeasure_toJordanDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:jordan-decomposition-signed-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.totalVariation_absolutelyContinuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 500,
+  "labels": [
+   "def:absolutely-continuous-complex-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.totalVariation_eq_variation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/SignedMeasure.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:variation-of-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SignedMeasure.totalVariation_mutuallySingular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Decomposition/Jordan.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "def:absolutely-continuous-complex-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -86875,6 +88256,728 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.VectorMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Defs.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:vector-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.AbsolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Relations.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:absolutely-continuous-complex-measure",
+   "def:absolutely-continuous-vector-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.Integrable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "abbrev",
+  "line": 230,
+  "labels": [
+   "def:integral-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.MutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Relations.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:absolutely-continuous-complex-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "thm:absolute-continuity-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.bound",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.continuousLinearMap_apply_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.eNorm_apply_le_semivariation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.eNorm_measure_le_variation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:variation-of-complex-measures",
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.ennrealVariation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Defs.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:variation-of-vector-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.exists_extension_of_isSetSemiring_of_le_measure_of_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/AddContent.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:extension-of-dominated-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.exists_subset_lt_eNorm_apply_of_lt_semivariation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.ext_of_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:measure-of-a-function-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.ext_of_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.hasSum_setIntegral_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+  "kind": "theorem",
+  "line": 530,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "def:integral-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_add_cbm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_add_vectorMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_continuousLinearMap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/SetIntegral.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 841,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:fubini-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_prod_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "thm:fubini-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_prod_smul_symm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "thm:fubini-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.integral_toSignedMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "cor:integrals-for-complex-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.mapRange",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.norm_apply_le_bound",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.norm_integral_le_integral_norm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 623,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.of_additive_of_le_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/AddContent.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "thm:extension-of-dominated-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.prod_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.prod_apply_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.prod_eq_of_forall_apply_prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Operations.lean",
+  "kind": "def",
+  "line": 298,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.semivariation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:semivariation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.semivariation_le_variation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.semivariation_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.semivariation_union_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Semivariation.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "thm:boundedness-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.stronglyMeasurable_vectorMeasure_prodMk_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.tendsto_integral_of_dominated_convergence",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Integral.lean",
+  "kind": "theorem",
+  "line": 888,
+  "labels": [
+   "prop:rules-for-integrals-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.tendsto_vectorMeasure_iInter_atTop_nat",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.tendsto_vectorMeasure_iUnion_atTop_nat",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:rules-for-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Defs.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:variation-of-complex-measure",
+   "def:variation-of-vector-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_WithDensity_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "thm:variation-of-bilinear-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:variation-of-complex-measures",
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_apply_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "prop:variation-of-complex-measures",
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_le_of_forall_eNorm_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:variation-of-complex-measures",
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_map_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_prod_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Prod.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "thm:product-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/Variation/Basic.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "prop:variation-of-complex-measures",
+   "thm:variation-of-vector-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.variation_withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+  "kind": "lemma",
+  "line": 337,
+  "labels": [
+   "thm:variation-of-bilinear-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:bilinear-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.VectorMeasure.withDensity_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "def:bilinear-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.addContent_biUnion_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
@@ -87001,6 +89104,32 @@
   "line": 151,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_condExp_of_forall_setIntegral_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ae_eq_condLExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
   ],
   "sha256": null,
   "group": 2,
@@ -87268,6 +89397,318 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "def:conditional-expectation-random-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExpL2",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_add",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_ae_eq_restrict_of_measurableSpace_eq_on",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:locality-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_ae_eq_restrict_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:locality-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_bilin_of_aestronglyMeasurable_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:pull-out-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_bilin_of_aestronglyMeasurable_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:pull-out-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_bot",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "ex:conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_condExp_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_indep_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/ConditionalExpectation.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:conditional-expectation-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_indicator",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:locality-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "lemma",
+  "line": 483,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_mul_of_aestronglyMeasurable_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:pull-out-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "lemma",
+  "line": 492,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_of_aestronglyMeasurable'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_smul_of_aestronglyMeasurable_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:pull-out-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "thm:convergence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condLExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condLExp_lt_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condLExp_mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condLExp_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condLExp_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.continuousAt_of_dominated",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -87342,6 +89783,19 @@
   "line": 74,
   "labels": [
    "thm:minkowski-inequality-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_condExp_le_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "cor:contraction-in-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -87498,6 +89952,19 @@
   "line": 91,
   "labels": [
    "prop:s-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_isHahnDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Hahn.lean",
+  "kind": "lemma",
+  "line": 190,
+  "labels": [
+   "cor:comparison-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -87686,6 +90153,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.hahn_decomposition",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Hahn.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "cor:comparison-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.hasFiniteIntegral_of_dominated_convergence",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
@@ -87739,6 +90219,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrable_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "def:conditional-expectation-random-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_iff_integrableAtFilter_cocompact",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
@@ -87786,6 +90279,19 @@
   "labels": [
    "thm:bochner-fubini",
    "thm:fubini"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrable_rnDeriv_smul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 580,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -87853,6 +90359,19 @@
   "line": 199,
   "labels": [
    "thm:inclusion-exclusion-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:rules-for-conditional-expectations"
   ],
   "sha256": null,
   "group": 2,
@@ -87976,6 +90495,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_norm_condExp_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_prod",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
@@ -88011,6 +90543,19 @@
   "labels": [
    "thm:bochner-fubini",
    "thm:fubini"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_rnDeriv_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -88083,6 +90628,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isClosed_aestronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isFiniteMeasure_withDensity_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -88090,6 +90648,19 @@
   "line": 153,
   "labels": [
    "prop:finiteness-of-measures-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isHahnDecomposition_withDensity_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
+  "kind": "lemma",
+  "line": 1099,
+  "labels": [
+   "cor:comparison-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -88551,6 +91122,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.lintegral_rnDeriv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "prop:rules-for-radon-nikodym-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.lintegral_smul_measure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean",
@@ -88668,6 +91252,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.lpMeas",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.lpMeasToLpTrimLie",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+  "kind": "def",
+  "line": 284,
+  "labels": [
+   "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.meas_ge_le_lintegral_div",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
@@ -88721,6 +91331,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measurableSet_sigmaFiniteSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "cor:sigma-finite-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measurableSet_tendsto_fun",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -88728,6 +91351,19 @@
   "line": 985,
   "labels": [
    "prop:convergence-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurable_condLExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
   ],
   "sha256": null,
   "group": 2,
@@ -88825,6 +91461,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measure_compl_sigmaFiniteSet_eq_zero_iff_sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+  "kind": "lemma",
+  "line": 347,
+  "labels": [
+   "cor:sigma-finite-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measure_congr",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/OuterMeasure/AE.lean",
@@ -88832,6 +91481,19 @@
   "line": 326,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_eq_zero_or_top_of_subset_compl_sigmaFiniteSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean",
+  "kind": "lemma",
+  "line": 319,
+  "labels": [
+   "cor:sigma-finite-part"
   ],
   "sha256": null,
   "group": 2,
@@ -88995,6 +91657,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.mem_lpMeas_iff_aestronglyMeasurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:conditional-expectation-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mul_le_integral_rnDeriv_of_ac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Decomposition/IntegralRNDeriv.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:jensen-for-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.mul_meas_ge_le_lintegral₀",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean",
@@ -89074,6 +91762,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.rnDeriv_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:densities-of-image-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.setIntegral_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "def:conditional-expectation-random-variable",
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.setLIntegral_condLExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:conditional-expectation-nonnegative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.setLIntegral_map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Map.lean",
@@ -89146,6 +91874,19 @@
   "line": 56,
   "labels": [
    "prop:s-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.stronglyMeasurable_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "def:conditional-expectation-random-variable"
   ],
   "sha256": null,
   "group": 2,
@@ -89361,6 +92102,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.tendsto_condExpL1_of_dominated_convergence",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "thm:convergence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendsto_integral_of_dominated_convergence",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
@@ -89487,6 +92241,84 @@
   "line": 108,
   "labels": [
    "prop:rules-for-operators-from-set-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.toReal_rnDeriv_map",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:densities-of-image-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.toReal_rnDeriv_trim",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:densities-of-image-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tvDist",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Defs.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "prop:total-variation-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tvDist_eq_iSup_finPartition_abs",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Defs.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:total-variation-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tvDist_eq_integral_abs_rnDeriv_add_singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Basic.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:total-variation-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tvDist_of_mutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/TotalVariation/Basic.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:total-variation-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -89760,6 +92592,33 @@
   "line": 201,
   "labels": [
    "prop:rules-for-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.withDensityᵥ_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "def:complex-measure-with-density",
+   "def:vector-measure-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.withDensityᵥ_eq_withDensity_pos_part_sub_withDensity_neg_part",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:complex-densities"
   ],
   "sha256": null,
   "group": 2,
@@ -94843,6 +97702,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonotoneOn.boundedVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 1141,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonotoneOn.convexOn_of_deriv",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -94864,6 +97736,32 @@
   "labels": [
    "thm:convex-derivative",
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.eVariationOn_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 1110,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.locallyBoundedVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 1137,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -154093,6 +156991,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "absolutelyContinuousOnInterval_iff",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "def:absolutely-continuous-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "absorbent_nhds_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
@@ -160195,6 +163106,149 @@
   "line": 53,
   "labels": [
    "def:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:variation-of-a-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.comp_eq_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 555,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.comp_eq_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.eVariationOn_leftLim_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 1033,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.edist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.eq_biSup_inter_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.lowerSemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eVariationOn_bilinear_comp_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:products-of-functions-of-bounded-variation"
   ],
   "sha256": null,
   "group": 2,
@@ -172645,6 +175699,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_condExp_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_eq_iInf_iff_real_inner_le_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
@@ -178717,6 +181784,71 @@
   "line": 707,
   "labels": [
    "thm:spectrum-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "variationOnFromTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:variation-of-a-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "variationOnFromTo.add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "variationOnFromTo.leftLim_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "variationOnFromTo.monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "variationOnFromTo.rightLim_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:limits-of-functions-of-bounded-variation"
   ],
   "sha256": null,
   "group": 2,

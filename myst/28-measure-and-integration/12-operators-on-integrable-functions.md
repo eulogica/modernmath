@@ -226,7 +226,8 @@ strongly measurable by {prf:ref}`thm-pettis-measurability`.
 Diestel and Uhl treat bounded operators on $L^1(\mu)$ for a finite measure $\mu$ by means of the set function $A\mapsto T(1_A)$, and they
 ask when it has a density, that is, when the operator is of the form in {prf:ref}`ex-operators-from-set-functions`(2)
 (Section III.1 of {cite}`DiestelUhl1977`). They show that for a Banach space $Y$ this holds for all bounded operators $L^1(\mu)\to Y$ if and
-only if every $\mu$-continuous vector measure of bounded variation with values in $Y$ has a density with respect to $\mu$. The history of
+only if every $\mu$-continuous vector measure of bounded variation with values in $Y$ has a density with respect to $\mu$
+([](#sec-vector-measures)). The history of
 the Bochner integral is told on [](#sec-bochner-integral).
 
 The construction for set functions with values in the operators from $X$ to $Y$ is the one by which Mathlib defines the Bochner integral,
