@@ -1,12 +1,12 @@
 ---
-description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf."
+description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf; elliptic curves given by Weierstrass equations and their group law."
 ---
 
 (sec-about-algebraic-geometry)=
 # Algebraic geometry
 
 This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat the spaces that are attached to commutative rings. Permanent tags
+Classification. Its pages treat the spaces that are attached to commutative rings, and elliptic curves. Permanent tags
 assigned in this area begin with O.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
@@ -14,6 +14,13 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its sub-areas and subjects.
 *14Axx Foundations of algebraic geometry* treats [the prime spectrum of a commutative ring with
 the Zariski topology, the maps between spectra, and the structure sheaf](#sec-prime-spectrum).
+*14Hxx Curves in algebraic geometry* treats elliptic curves over an arbitrary field, which are given by
+Weierstrass equations. Its pages treat the [discriminant, the changes of variables, and the normal
+forms in every characteristic](#sec-weierstrass-equations), the classification by the
+[$j$-invariant and the automorphisms](#sec-j-invariant-elliptic-curve), the
+[group law](#sec-group-law-elliptic-curve), the
+[division polynomials](#sec-division-polynomials-elliptic-curve), and the
+[points of finite order](#sec-torsion-points-elliptic-curve).
 
 The area rests on the area [Commutative algebra](#sec-about-commutative-algebra), and in
 particular on the page on [prime ideals and rings of
@@ -21,7 +28,9 @@ fractions](#sec-prime-ideals-and-localisation). The topological properties of sp
 in general on the page on [spectral spaces](#sec-spectral-spaces), and sheaves on the page on
 [presheaves and sheaves on a space](#sec-sheaves-on-spaces). Algebraic sets, the zero sets of
 polynomials, and Hilbert's Nullstellensatz are on [a page of the area Commutative
-algebra](#sec-nullstellensatz).
+algebra](#sec-nullstellensatz). The pages on elliptic curves do not use the prime spectrum. They need the
+page on [separable extensions of fields](#sec-separable-extensions), and the proof of the group law uses
+the [invertible fractional ideals](#sec-dedekind-domains) of an integral domain.
 
 **Conventions.** Rings are commutative and have an identity element $1$, and homomorphisms of
 rings preserve $1$. The zero ring is allowed, and its spectrum is empty. A quasi-compact space is
@@ -37,10 +46,13 @@ called compact, whether it is a Hausdorff space or not.
 % history
 
 The first chapter of the *Éléments de géométrie algébrique*, published in 1960, begins with the
-spectrum of an arbitrary commutative ring (Chapitre I, 1.1 of {cite}`EGAI`). The histories of the
-pages give the details.
+spectrum of an arbitrary commutative ring (Chapitre I, 1.1 of {cite}`EGAI`). The formulas for the
+general Weierstrass equation, which hold in every characteristic, are in the survey of the arithmetic of
+elliptic curves that Tate published in 1974 (Section 2 of {cite}`Tate1974`). The histories of the pages
+give the details.
 
-The pages follow the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`.
+The page on the prime spectrum follows the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`. The
+proof of the group law is that of Angdinata and Xu {cite:p}`AngdinataXu2023`.
 
 % formalisation-note
 

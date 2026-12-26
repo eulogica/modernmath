@@ -176,7 +176,7 @@ $\varphi_i\colon U_i\to\varphi_i(U_i)$ is a homeomorphism. By hypothesis any two
 (3) This is {prf:ref}`prop-smooth-manifold-topology`(2). The last claim follows from {prf:ref}`prop-maximal-smooth-atlas`(1).
 :::
 
-:::{prf:proposition} Open submanifolds, products, sums, and vector spaces
+:::{prf:proposition} Constructions of smooth manifolds
 :label: prop-smooth-manifold-constructions
 
 1. Let $M$ be a smooth manifold of dimension $n$ and $W\subseteq M$ an open subset. The charts of $M$ whose domains are contained in $W$ form a smooth structure on the subspace $W$ of $M$. The smooth manifold $W$ of dimension $n$ is called an *open submanifold* of $M$.
