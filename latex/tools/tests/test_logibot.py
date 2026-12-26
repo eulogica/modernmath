@@ -168,6 +168,18 @@ class AgentFileTest(unittest.TestCase):
         self.assertEqual(talk.look_up("other", {})[1], True)
         self.assertIn("[[05D15.1]]", prompt)
 
+    def test_the_ids_are_found_from_either_folder(self):
+        """"ant apply" names the files from the folder of the lock file, which is online/ for the server."""
+        with tempfile.TemporaryDirectory() as folder:
+            lock = Path(folder, "claude-lock.json")
+            for up in (".", ".."):
+                lock.write_text(json.dumps({"resources": {
+                    f"{up}/agents/logibot/agent.md": {"kind": "agent", "id": "agent_1"},
+                    f"{up}/agents/logibot/environment.yaml": {"kind": "environment", "id": "env_1"}}}), encoding="utf-8")
+                self.assertEqual(agent.made(lock), {"agent": "agent_1", "environment_id": "env_1"})
+            lock.write_text('{"resources": {}}', encoding="utf-8")
+            self.assertRaises(ValueError, agent.made, lock)
+
 
 class Talk:
     """A conversation that costs a dollar and answers at once."""
