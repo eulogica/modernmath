@@ -18,8 +18,8 @@ and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over co
 rings](#sec-determinants); [eigenvalues, the characteristic polynomial, and the minimal
 polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
 Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
-[quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms); [tensor products of
-modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
+and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
+this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
 products of algebras](#sec-tensor-products-of-algebras); [tensor algebras and symmetric
 algebras](#sec-tensor-and-symmetric-algebras); [the exterior algebra and its relation with
 determinants](#sec-exterior-algebra); and [the Clifford algebras of quadratic
@@ -30,7 +30,7 @@ Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on th
 The linearly independent subsets of a set of vectors are the independent sets of a
 [matroid](#sec-matroids). Vector spaces with a norm, and bases with infinite sums, are in the area
 [Functional analysis](#sec-about-functional-analysis), with [normed spaces](#sec-normed-spaces)
-and [Schauder bases](#sec-schauder-bases). This holds also for [tensor products of
+and [Schauder bases](#sec-schauder-bases). That area also contains [tensor products of
 Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
 spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
 completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
@@ -77,8 +77,8 @@ found by Whitney in 1938 (p. 803 of {cite}`Weibel1999`).
 
 The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015, Axler2024`, and
 for bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
-{cite:p}`ElmanKarpenkoMerkurjev2008`. The pages on tensor products and exterior algebra follow also
-the books of Atiyah and Macdonald {cite:p}`AtiyahMacdonald1969` and Jacobson
+{cite:p}`ElmanKarpenkoMerkurjev2008`. The pages on tensor products and on the exterior algebra also
+follow the books of Atiyah and Macdonald {cite:p}`AtiyahMacdonald1969` and Jacobson
 {cite:p}`Jacobson1989`.
 
 % formalisation-note

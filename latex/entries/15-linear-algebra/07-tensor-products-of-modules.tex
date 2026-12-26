@@ -1,21 +1,31 @@
 \section{Tensor products of modules}\label{sec:tensor-products-of-modules}
 
-The tensor product $M\otimes_RN$ of two modules over a commutative ring $R$ is a module with a bilinear map
-$(x,y)\mapsto x\otimes y$ from $M\times N$ through which every other bilinear map factors in exactly one way. So bilinear maps are turned
-into linear maps. For example, $R^m\otimes_RR^n$ is a free module with the $mn$ basis elements $e_i\otimes f_j$, while
-$\mathbb{Z}/2\otimes_{\mathbb{Z}}\mathbb{Z}/3=0$.
+The tensor product of two modules over a commutative ring is a module that turns the bilinear maps
+on these two modules into linear maps. For modules $M$ and $N$ over a commutative ring $R$ it is
+written $M\otimes_RN$. It comes with a bilinear map $(x,y)\mapsto x\otimes y$ from $M\times N$ to
+$M\otimes_RN$, and every bilinear map from $M\times N$ to a module is the composite of this map
+with exactly one linear map. For example, $R^m\otimes_RR^n$ is a free module with the $mn$ basis
+elements $e_i\otimes f_j$, where $e_1,\dots,e_m$ and $f_1,\dots,f_n$ are the standard bases of
+$R^m$ and $R^n$, while $\mathbb{Z}/2\otimes_{\mathbb{Z}}\mathbb{Z}/3=0$.
 
-This page contains the construction of the tensor product (Definition~\ref{def:tensor-product-of-modules}) and its universal property
-(Theorem~\ref{thm:tensor-product-universal-property}); tensor products of cyclic groups
-(Example~\ref{ex:tensor-products-of-cyclic-groups}); tensor products of linear maps (Proposition~\ref{prop:tensor-product-of-maps});
-the unit, symmetry, and associativity (Proposition~\ref{prop:tensor-product-isomorphisms}); direct sums
-(Proposition~\ref{prop:tensor-product-direct-sums}); bases (Theorem~\ref{thm:tensor-product-free-modules} and
-Corollary~\ref{cor:tensor-product-vector-spaces}); the adjunction with modules of linear maps
-(Proposition~\ref{prop:hom-tensor-adjunction}); right exactness (Theorem~\ref{thm:tensor-product-right-exact}) and tensor products with a
-quotient ring (Proposition~\ref{prop:tensor-product-with-quotient-ring}); flat modules (Definition~\ref{def:flat-module},
-Propositions~\ref{prop:flat-modules} and~\ref{prop:localisation-flat}, and Example~\ref{ex:non-flat-modules}); and, for free modules of
-finite rank, linear maps as tensors (Proposition~\ref{prop:linear-maps-as-tensors}), the dual of a tensor product
-(Proposition~\ref{prop:dual-of-tensor-product}), and Kronecker products of matrices (Proposition~\ref{prop:kronecker-product}).
+This page contains the construction of the tensor product
+(Definition~\ref{def:tensor-product-of-modules}) and its universal property
+(Theorem~\ref{thm:tensor-product-universal-property}), with tensor products of cyclic groups as an
+example (Example~\ref{ex:tensor-products-of-cyclic-groups}). It treats tensor products of linear
+maps (Proposition~\ref{prop:tensor-product-of-maps}), the unit, symmetry, and associativity
+(Proposition~\ref{prop:tensor-product-isomorphisms}), direct sums
+(Proposition~\ref{prop:tensor-product-direct-sums}), and bases
+(Theorem~\ref{thm:tensor-product-free-modules} and
+Corollary~\ref{cor:tensor-product-vector-spaces}). Then follow the adjunction with modules of
+linear maps (Proposition~\ref{prop:hom-tensor-adjunction}), right exactness
+(Theorem~\ref{thm:tensor-product-right-exact}), tensor products with a quotient ring
+(Proposition~\ref{prop:tensor-product-with-quotient-ring}), and flat modules
+(Definition~\ref{def:flat-module}, Propositions~\ref{prop:flat-modules}
+and~\ref{prop:localisation-flat}, and Example~\ref{ex:non-flat-modules}). The last part, on free
+modules of finite rank, contains linear maps as tensors
+(Proposition~\ref{prop:linear-maps-as-tensors}), the dual of a tensor product
+(Proposition~\ref{prop:dual-of-tensor-product}), and Kronecker products of matrices
+(Proposition~\ref{prop:kronecker-product}).
 
 \paragraph{Conventions.} On this page $R$ is a commutative ring with unit element. The zero ring is allowed. Modules are modules over $R$,
 linear maps are $R$-linear, and $\operatorname{Hom}_R(M,N)$ is the module of the linear maps from $M$ to $N$. The \emph{dual} of $M$ is
@@ -498,21 +508,29 @@ For Hilbert spaces of finite dimension with orthonormal bases, part (1) is Corol
 
 \history
 
-Tensor products of vector spaces were first defined with bases \cite[Section~3.7, p.~125]{Jacobson1989}. The tensor product of two abelian
-groups, and of two modules, was found by Whitney in 1938. Before that it was known only in special cases, for instance for vector spaces. He
-took the name from the tensors of differential geometry. The definition for modules over any ring appeared in Bourbaki's treatise in 1942,
-and in the book of Artin, Nesbitt, and Thrall in 1944. This is the account of Weibel \cite[p.~803]{Weibel1999}. The tensor product of
-abelian groups with its adjoint, the functor $\operatorname{Hom}$, is the example with which Kan begins the paper that introduced adjoint
-functors \cite[\S1, p.~294]{Kan1958}.
+Tensor products of vector spaces were first defined with bases
+\cite[Section~3.7, p.~125]{Jacobson1989}. The tensor product was known only in special cases, for
+instance for vector spaces, until Whitney found the tensor product of two abelian groups, and of
+two modules, in 1938. He took the name from the tensors of differential geometry. The definition
+for modules over any ring appeared in Bourbaki's treatise in 1942, and in the book of Artin,
+Nesbitt, and Thrall in 1944. This is the account of Weibel \cite[p.~803]{Weibel1999}. The tensor
+product of abelian groups with its adjoint, the functor $\operatorname{Hom}$, is the example with
+which Kan begins the paper that introduced adjoint functors \cite[\S1, p.~294]{Kan1958}.
 
-The construction as a quotient of a free module and the results on direct sums, bases, right exactness, flat modules, linear maps, and duals
-follow Sections~1 to~3 and~5 of Chapter~XVI of the book of Lang \cite{Lang2002} and Chapter~2 of the book of Atiyah and Macdonald
-\cite{AtiyahMacdonald1969}, whose Chapter~3 contains the results on rings of fractions. The kernel of a tensor product of two surjective
-maps is described in Appendix~A of the book of Matsumura \cite{Matsumura1986}. That an element $a$ of $R$ that is not a zero divisor acts
-injectively on every flat module is in the book of Eisenbud, for every commutative ring \cite[Corollary~6.3]{Eisenbud1995}. The examples of
-torsion groups and divisible groups, and the Kronecker product for endomorphisms of vector spaces, are in Chapter~2 of the book of Rotman
-\cite{Rotman2009}. Lang, who takes the word \emph{flat} from Serre, and Atiyah and Macdonald define flat modules by the exactness of the
-tensor product, and they state the equivalence with Definition~\ref{def:flat-module}, which is Proposition~\ref{prop:flat-modules}(1).
+The construction as a quotient of a free module and the results on direct sums, bases, right
+exactness, flat modules, linear maps, and duals follow Sections~1 to~3 and~5 of Chapter~XVI of the
+book of Lang \cite{Lang2002} and Chapter~2 of the book of Atiyah and Macdonald
+\cite{AtiyahMacdonald1969}, whose Chapter~3 contains the results on rings of fractions. The kernel
+of a tensor product of two surjective maps is described in Appendix~A of the book of Matsumura
+\cite{Matsumura1986}. The examples of torsion groups and divisible groups, and the Kronecker
+product for endomorphisms of vector spaces, are in Chapter~2 of the book of Rotman
+\cite{Rotman2009}.
+
+Lang, who takes the word \emph{flat} from Serre, and Atiyah and Macdonald define flat modules by
+the exactness of the tensor product. They state that this is equivalent to
+Definition~\ref{def:flat-module}; the equivalence is Proposition~\ref{prop:flat-modules}(1). That
+an element $a$ of $R$ that is not a zero divisor acts injectively on every flat module is in the
+book of Eisenbud, for every commutative ring \cite[Corollary~6.3]{Eisenbud1995}.
 
 % formalisation-note
 

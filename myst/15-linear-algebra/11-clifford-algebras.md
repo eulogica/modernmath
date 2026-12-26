@@ -6,15 +6,21 @@ $Q=0$ this is the exterior algebra. For the form $-x^2$ on $\mathbb{R}$ it is th
 $\mathbb{R}^2$ it is the algebra $\mathbb{H}$ of the quaternions. If $M$ is free of rank $n$, then the Clifford algebra is free of rank
 $2^n$.
 
-This page contains the Clifford algebra ({prf:ref}`def-clifford-algebra`) and its universal property
-({prf:ref}`thm-clifford-algebra-universal-property`); the relations between elements of $M$, the grading, and the reversal
-({prf:ref}`prop-clifford-algebra-relations`); the basis of the Clifford algebra of a form on a free module
-({prf:ref}`thm-clifford-algebra-basis`), without a condition on the characteristic, and its isomorphism with the module $\Lambda(M)$
-({prf:ref}`prop-clifford-exterior-isomorphism`); a module that is not contained in its Clifford algebra
-({prf:ref}`ex-clifford-algebra-not-injective`); the forms in one and in two variables ({prf:ref}`ex-clifford-algebras-rank-one`
-and {prf:ref}`ex-clifford-algebras-rank-two`); orthogonal sums ({prf:ref}`thm-clifford-algebra-orthogonal-sum`); the even part
-({prf:ref}`prop-even-clifford-algebra`); and hyperbolic forms, whose Clifford algebras are matrix algebras
-({prf:ref}`thm-clifford-algebra-hyperbolic` and {prf:ref}`cor-clifford-algebra-hyperbolic-ring`).
+This page contains the Clifford algebra ({prf:ref}`def-clifford-algebra`), its universal property
+({prf:ref}`thm-clifford-algebra-universal-property`), and the relations between elements of $M$,
+the grading, and the reversal ({prf:ref}`prop-clifford-algebra-relations`). For a form on a free
+module it gives a basis of the Clifford algebra, without a condition on the characteristic
+({prf:ref}`thm-clifford-algebra-basis`), and an isomorphism of the Clifford algebra with
+$\Lambda(M)$ as a module ({prf:ref}`prop-clifford-exterior-isomorphism`). In general a module need
+not be contained in its Clifford algebra ({prf:ref}`ex-clifford-algebra-not-injective`). Examples
+are the forms in one and in two variables ({prf:ref}`ex-clifford-algebras-rank-one` and
+{prf:ref}`ex-clifford-algebras-rank-two`).
+
+The second part of the page treats orthogonal sums
+({prf:ref}`thm-clifford-algebra-orthogonal-sum`) and the even part of a Clifford algebra
+({prf:ref}`prop-even-clifford-algebra`). The last part is on hyperbolic forms, whose Clifford
+algebras are matrix algebras ({prf:ref}`thm-clifford-algebra-hyperbolic` and
+{prf:ref}`cor-clifford-algebra-hyperbolic-ring`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, possibly the zero ring, and $K$ is a field of any
 characteristic. Modules are $R$-modules, and algebras have a unit element, as on [](#sec-tensor-products-of-algebras). An element $a$
@@ -265,7 +271,7 @@ For a field $K$ of characteristic different from $2$ and nonzero $a,b\in K$ the 
 ## Orthogonal sums and the even part
 
 If $Q$ and $Q'$ are quadratic forms on $M$ and $M'$, then $(x,x')\mapsto Q(x)+Q'(x')$ is a quadratic form on $M\oplus M'$, the
-*orthogonal sum* $Q\perp Q'$. Its polar form is $P_Q(x,y)+P_{Q'}(x',y')$ at $(x,x')$ and $(y,y')$.
+*orthogonal sum* $Q\perp Q'$. Its polar form has the value $P_Q(x,y)+P_{Q'}(x',y')$ at $(x,x')$ and $(y,y')$.
 
 :::{prf:theorem} Clifford algebra of an orthogonal sum
 :label: thm-clifford-algebra-orthogonal-sum
@@ -384,7 +390,7 @@ of {cite}`Clifford1878`). He considers $n$ units that anticommute and have the s
 352 and 354 of {cite}`Clifford1878`). In the present terms this is the Clifford algebra of
 $-x_1^2-\dots-x_n^2$. The products of an even number of units form the algebra that he calls the
 $n$-way geometric algebra. He shows that for $n=2m+1$ it is a compound of $m$ algebras of
-quaternions whose units commute with each other (pp. 356–357 of {cite}`Clifford1878`). For $n=3$
+quaternions, where the units of each of them commute with those of the others (pp. 356–357 of {cite}`Clifford1878`). For $n=3$
 it is the algebra of the quaternions, which is the last statement of
 {prf:ref}`prop-even-clifford-algebra`. According to Jacobson, Lipschitz applied these algebras to
 orthogonal groups for the first time in 1884, and the case $n=4$ appears in the work of Dirac (p.
@@ -397,16 +403,19 @@ vector spaces of finite dimension over a field of any characteristic. The proof 
 theorem in the latter book starts from an orthogonal basis of the space (Lemma 5.3.14 of
 {cite}`Voight2021`), and Lang and Jacobson, too, prove that the products of the elements of a
 basis are linearly independent for fields of characteristic different from $2$ (Chapter XIX,
-Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`). The proof of
-{prf:ref}`thm-clifford-algebra-basis` needs no such condition, since it uses a bilinear
-form that need not be symmetric. According to Jadczyk, the action of the Clifford algebra on the exterior algebra by means of such a form
-is due to Chevalley, who published it in 1954 for vector spaces of finite dimension over any field, and Bourbaki developed it further in
-1959 (p. 3 of the arXiv version of {cite}`Jadczyk2023`). The isomorphism of
-{prf:ref}`prop-clifford-exterior-isomorphism` is constructed in a note of Grinberg for every module with a bilinear form, and the basis for a
-module with a finite basis is there too (Theorems 1 and 2 of {cite}`Grinberg2026`). According to
-him, both statements follow from results in Section 9 of Chapter IX of Bourbaki's
-*Algèbre*. Jadczyk treats parts (1) and (2) for vector spaces of finite or infinite dimension
-(Section 2.1.1 and Propositions 3.3 and 3.4 of the arXiv version of {cite}`Jadczyk2023`).
+Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`).
+
+The proof of {prf:ref}`thm-clifford-algebra-basis` given here needs no condition on the
+characteristic, since it uses a bilinear form that need not be symmetric. According to Jadczyk,
+the action of the Clifford algebra on the exterior algebra by means of such a form is due to
+Chevalley, who published it in 1954 for vector spaces of finite dimension over any field, and
+Bourbaki developed it further in 1959 (p. 3 of the arXiv version of {cite}`Jadczyk2023`). The
+isomorphism of {prf:ref}`prop-clifford-exterior-isomorphism` is constructed in a note of Grinberg
+for every module with a bilinear form, and the basis for a module with a finite basis is there too
+(Theorems 1 and 2 of {cite}`Grinberg2026`). According to him, both statements follow from results
+in Section 9 of Chapter IX of Bourbaki's *Algèbre*. Jadczyk treats parts (1) and (2) of the
+proposition for vector spaces of finite or infinite dimension (Section 2.1.1 and Propositions 3.3
+and 3.4 of the arXiv version of {cite}`Jadczyk2023`).
 
 The even Clifford algebra is treated in Section 11 of the book of Elman, Karpenko, and Merkurjev,
 which also states that the Clifford algebra of a hyperbolic form is a matrix algebra. The proof of
@@ -419,9 +428,9 @@ for vector spaces, and Ruether describes it for free modules of finite rank over
 Orthogonal sums and the real examples are in Sections 4 and 5 of Chapter 12 of the book of
 Husemoller {cite:p}`Husemoller1994`. He proves {prf:ref}`thm-clifford-algebra-orthogonal-sum` for
 the forms $Q(x)=f(x,x)$ with a symmetric bilinear form $f$. The form $xy$ on $\mathbb{Z}^2$ is not
-one of them. The proof here needs no such $f$. In Section 5 one finds also the Clifford algebras
-of the positive definite and of the negative definite real forms. When the number of variables
-grows by $8$, the algebra is replaced by its tensor product with $M_{16}(\mathbb{R})$ (Chapter 12,
+one of them. The proof here needs no such $f$. Section 5 also contains the Clifford algebras of
+the positive definite and of the negative definite real forms. When the number of variables grows
+by $8$, the algebra is replaced by its tensor product with $M_{16}(\mathbb{R})$ (Chapter 12,
 Corollary 5.8 of {cite}`Husemoller1994`).
 
 % formalisation-note
@@ -443,9 +452,10 @@ files `Basic.lean`, `Dimension.lean`, `Monomials.lean`, `OrthogonalBasis.lean`, 
 surjective, are in `Polarization/Hyperbolic.lean`, `Polarization/CliffordAction.lean`, and
 `Representation.lean`, over commutative rings, and the isomorphism is in `Structure.lean`, over fields. These files treat all forms
 with a decomposition into two summands of this kind. The degrees of a graded tensor product are in `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`.
-In Tau Ceti the elements $e_H$ of an orthogonal basis, finite or infinite, form a basis of the Clifford algebra if $2$ is a unit. The
-isomorphism with $R[X]/(X^2-a)$ in {prf:ref}`ex-clifford-algebras-rank-one` and {prf:ref}`prop-clifford-exterior-isomorphism`(3)
-for an infinite basis without these two conditions were found in neither of them. That the map $R\to\operatorname{Cl}(Q)$ need not be injective, as in
+In Tau Ceti the elements $e_H$ of an orthogonal basis, finite or infinite, form a basis of the Clifford algebra if $2$ is a unit. For an infinite
+basis without these two conditions, {prf:ref}`prop-clifford-exterior-isomorphism`(3) was found in
+neither library, and neither was the isomorphism with $R[X]/(X^2-a)$ in
+{prf:ref}`ex-clifford-algebras-rank-one`. That the map $R\to\operatorname{Cl}(Q)$ need not be injective, as in
 {prf:ref}`ex-clifford-algebra-not-injective`, is shown outside the library itself, in the file
 `Counterexamples/CliffordAlgebraNotInjective.lean` of the repository of Mathlib (by Eric Wieser), with another ring and another
 module, after an answer of Darij Grinberg on the website MathOverflow.
