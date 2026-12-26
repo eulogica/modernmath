@@ -2,8 +2,9 @@
 # The group law on a Weierstrass curve
 
 The nonsingular points of a Weierstrass equation over a field $K$ form an abelian group whose neutral element is the point at infinity $O$. Three points have the sum $O$ if and only if they are the points in which a line meets the curve, counted with multiplicities. So the sum of two points $P$ and $Q$ is found by drawing the line through $P$ and
-$Q$, or the tangent if $P=Q$: this line meets the curve in a third point $(x,y)$, and $P+Q$ is the point $(x,-y-a_1x-a_3)$. For example, on the curve $y^2=x^3+17$ over $\mathbb{Q}$ the line $y=x+5$ through $(-2,3)$ and $(-1,4)$ meets the curve also in $(4,9)$, and so $(-2,3)+(-1,4)=(4,-9)$. All axioms of a group are easy to
-check except the associative law. On this page it is proved by an embedding of the set of the points into the group of the classes of ideals of a ring. The proof works in every characteristic, and it needs no theorem of algebraic geometry.
+$Q$, or the tangent if $P=Q$. This line meets the curve in a third point. If this is an affine point $(x,y)$, then $P+Q$ is the point $(x,-y-a_1x-a_3)$, and if it is $O$, then $P+Q=O$. For example, on the curve $y^2=x^3+17$ over $\mathbb{Q}$ the line $y=x+5$ through $(-2,3)$ and $(-1,4)$ meets the curve also in $(4,9)$, and so
+$(-2,3)+(-1,4)=(4,-9)$. All axioms of a group are easy to
+check except the associative law. On this page the associative law is proved by an injective map from the set of the points into the class group of the coordinate ring of the curve. This map takes the sum of two points to the product of their images. The proof works in every characteristic, and it needs no theorem of algebraic geometry.
 
 This page contains
 
@@ -95,6 +96,8 @@ For $P,Q\in E_{\mathrm{ns}}(K)$ the *sum* $P+Q\in E_{\mathrm{ns}}(K)$ is defined
 So $P+Q=O$ only if $Q=-P$, and in the third case $P+Q$ is an affine point. The definition is symmetric in $P$ and $Q$, because the line through $P$ and $Q$ and the number $x_3$ do not depend on the order of the two points. Hence $P+Q=Q+P$.
 
 ## The coordinate ring
+
+The associative law will be proved by means of ideals of the coordinate ring of $E$. Every affine point has an ideal in this ring, and products of such ideals describe the negative of a point and the third point on a line.
 
 :::{prf:definition} Coordinate ring and norm
 :label: def-weierstrass-coordinate-ring
@@ -273,22 +276,30 @@ The map $\kappa$ of {prf:ref}`thm-weierstrass-group-law` is an isomorphism from 
 :::
 
 :::{prf:proof}
-Let $A=K[E]$. All dimensions are dimensions of vector spaces over $K$.
+Let $A=K[E]$. By {prf:ref}`thm-weierstrass-group-law` it remains to show that $\kappa$ is
+surjective. For a given class we shall find an ideal $J$ in the inverse class such that $A/J$ has
+at most the dimension $1$ over $K$. Such an ideal is $A$ itself or the ideal of a point. The steps
+(a) and (b) prepare the calculation of this dimension, and the step (c) carries it out. All
+dimensions are dimensions of vector spaces over $K$.
 
-(a) *Let $h\in A$, $h\neq0$, and let $e$ be the degree of $N(h)$. Then $\dim A/hA=e$.* The elements $x^i$ and $x^iy$ with $i\geq0$ form a basis of $A$. The degrees of their norms are $2i$ and $2i+3$. These are the numbers $0,2,3,4,\dots$, and each of them occurs once. For $m\geq1$ let $V_m$ be the set of the $g\in A$ such that $g=0$ or $N(g)$ has at most the degree $m$. By
-{prf:ref}`prop-weierstrass-coordinate-ring`(3) it is the subspace that is spanned by the basis elements with a norm of degree at most $m$. So $\dim V_m=m$. The norm is multiplicative, and so $hV_m=V_{m+e}\cap hA$. The image of $V_{m+e}$ in $A/hA$ has therefore the dimension $(m+e)-m=e$. These images form an increasing sequence with the union $A/hA$. So $\dim A/hA=e$.
+(a) *Let $h\in A$, $h\neq0$, and let $e$ be the degree of $N(h)$. Then $\dim A/hA=e$.* The elements $x^i$ and $x^iy$ with $i\geq0$ form a basis of $A$. The degrees of their norms are $2i$ and $2i+3$. These are the numbers $0,2,3,4,\dots$, and each of them occurs once. For $m\geq1$ let $V_m$ be the set of the $g\in A$ such that $g=0$ or the degree
+of $N(g)$ is at most $m$. By
+{prf:ref}`prop-weierstrass-coordinate-ring`(3) it is the subspace that is spanned by the basis elements with a norm of degree at most $m$. So $\dim V_m=m$. The norm is multiplicative, and so $hV_m=V_{m+e}\cap hA$. This space has the dimension $m$, because the multiplication by $h$ is injective. Hence the image of $V_{m+e}$ in $A/hA$ has the
+dimension $(m+e)-m=e$, for every $m$. These images form an increasing sequence with the union $A/hA$. So $\dim A/hA=e$.
 
-(b) *Let $I$ and $J$ be ideals of $A$, let $I$ be invertible, and let $\dim A/J$ be finite. Then $\dim I/IJ=\dim A/J$.* There is a sequence of ideals $A=J_0\supset J_1\supset\dots\supset J_k=J$ such that there is no ideal strictly between $J_{i-1}$ and $J_i$, and $J_{i-1}\neq J_i$, for $i=1,\dots,k$. So $J_{i-1}/J_i$ is a simple $A$-module, and it is isomorphic to
-$A/M_i$ for a maximal ideal $M_i$ with $M_iJ_{i-1}\subseteq J_i$. The multiplication by $I$ is a bijection of the set of the fractional ideals of $A$ onto itself, and it respects inclusions in both directions, since its inverse is the multiplication by $I^{-1}$. So $IJ_{i-1}/IJ_i$ is also a simple $A$-module. It is annihilated by $M_i$, and hence it is isomorphic to $A/M_i$. We add the dimensions of these modules and obtain
-the claim.
+(b) *Let $I$ and $J$ be ideals of $A$, let $I$ be invertible, and let $\dim A/J$ be finite. Then $\dim I/IJ=\dim A/J$.* Since $\dim A/J$ is finite, there is a sequence of ideals $A=J_0\supset J_1\supset\dots\supset J_k=J$ such that $J_{i-1}\neq J_i$ and there is no ideal strictly between $J_{i-1}$ and $J_i$, for $i=1,\dots,k$. So $J_{i-1}/J_i$ is a
+simple $A$-module, and it is isomorphic to
+$A/M_i$ for a maximal ideal $M_i$ with $M_iJ_{i-1}\subseteq J_i$. The multiplication by $I$ is a bijection of the set of the fractional ideals of $A$ onto itself, and it respects inclusions in both directions, since its inverse is the multiplication by $I^{-1}$. So $IJ_{i-1}/IJ_i$ is also a simple $A$-module. It is annihilated by $M_i$, and hence
+it is isomorphic to $A/M_i$. So $J_{i-1}/J_i$ and $IJ_{i-1}/IJ_i$ have the same dimension. We add these dimensions for $i=1,\dots,k$. The sum is $\dim A/J$ for the first modules and $\dim I/IJ$ for the second ones.
 
-(c) By {prf:ref}`thm-weierstrass-group-law` it remains to show that $\kappa$ is surjective. Every class in $\operatorname{Cl}(A)$ contains an invertible ideal $I$ of $A$, because we can multiply a fractional ideal by a common denominator. By (a) the dimension $n$ of $A/I$ is finite. Since $\dim V_{n+1}=n+1$, there is an element $h\neq0$ in $I\cap V_{n+1}$. By (a) $\dim A/hA\leq n+1$. By
+(c) Every class in $\operatorname{Cl}(A)$ contains an invertible ideal $I$ of $A$, because we can multiply a fractional ideal by a common denominator. The ideal $I$ contains a principal ideal different from $0$, and so the dimension $n$ of $A/I$ is finite by (a). Since $\dim V_{n+1}=n+1$ is larger than $n$, there is an element $h\neq0$ in
+$I\cap V_{n+1}$. By (a) $\dim A/hA\leq n+1$. By
 {prf:ref}`prop-invertible-ideals`(3) and (4) $hA=IJ$ with an invertible ideal $J$ of $A$. Since $hA\subseteq J$, the dimension of $A/J$ is finite, and (b) gives
 $$
 \dim A/J=\dim I/hA=\dim A/hA-\dim A/I\leq1 .
 $$
-If $J=A$, then $I=hA$ and $[I]=1=\kappa(O)$. Otherwise $A/J=K$. Let $x_0$ and $y_0$ be the images of $x$ and $y$ in $K$. Then $Q=(x_0,y_0)$ is an affine point of $E(K)$ and $J=I_Q$, by {prf:ref}`lem-weierstrass-point-ideals`(1). By (b), with $J$ in the place of $I$, we have $\dim J/J^2=1$. If $Q$ were singular, then $\dim J/J^2=2$, as we have seen in the proof of
-{prf:ref}`lem-weierstrass-point-ideals`(4). So $Q$ is nonsingular, and $[I]=[J]^{-1}=\kappa(Q)^{-1}=\kappa(-Q)$.
+If $J=A$, then $I=hA$ and $[I]=1=\kappa(O)$. Otherwise $A/J=K$. Let $x_0$ and $y_0$ be the images of $x$ and $y$ in $K$. Then $Q=(x_0,y_0)$ is an affine point of $E(K)$ and $J=I_Q$, by {prf:ref}`lem-weierstrass-point-ideals`(1). By (b), with $J$ in the place of $I$, we have $\dim J/J^2=1$. If $Q$ were singular, we would have $\dim J/J^2=2$, by the
+proof of {prf:ref}`lem-weierstrass-point-ideals`(4). So $Q$ is nonsingular, and $[I]=[J]^{-1}=\kappa(Q)^{-1}=\kappa(-Q)$. In both cases the class of $I$ is a value of $\kappa$.
 :::
 
 ## Singular curves
@@ -385,13 +396,13 @@ So $9P=O$, and $E(\mathbb{F}_5)$ is a cyclic group of order $9$.
 
 The construction by chords and tangents, the formulas for the sum in the general Weierstrass
 equation, and the maps for the singular curves are in the survey of Tate (Section 2, pp. 181–182
-of {cite}`Tate1974`). Tate derives the group law from the linear equivalence of divisors (Section
-2, (8), p. 181 of {cite}`Tate1974`). Diamond and Shurman also give the formulas in this generality
-(Section 8.1, pp. 312–313 of {cite}`DiamondShurman2005`). The books of Milne and of Bombieri and
+of {cite}`Tate1974`). Diamond and Shurman also give the formulas in this generality (Section 8.1,
+pp. 312–313 of {cite}`DiamondShurman2005`). Tate derives the group law from the linear equivalence
+of divisors (Section 2, (8), p. 181 of {cite}`Tate1974`). The books of Milne and of Bombieri and
 Gubler prove it in the same way with the Riemann–Roch theorem (Chapter I, Section 3, p. 27 of
 {cite}`Milne2006`; Section 8.3.2, pp. 240–241 of {cite}`BombieriGubler2006`), and Milne also
 sketches a proof with nine points of intersection of cubic curves (Chapter I, Section 3, pp. 27–29
-of {cite}`Milne2006`). He reports, after Schappacher, that Weil was perhaps the first who made
+of {cite}`Milne2006`). He reports, after Schappacher, that Weil was perhaps the first to make
 systematic use of the group structure, in his papers of the 1920s, while earlier authors worked
 with the third point of intersection (Chapter I, Section 3, p. 29 of {cite}`Milne2006`).
 
@@ -399,12 +410,13 @@ The proof of the associative law on this page is that of Angdinata and Xu, who a
 in Lean {cite:p}`AngdinataXu2023`. They write that its main idea was inspired by an online post of
 Buzzard and by an answer of Chapman on MathOverflow, and that the use of the norm for the
 injectivity goes back to an exercise in the book of Hartshorne (Section 3, p. 6:9, and Remark 15,
-p. 6:13 of {cite}`AngdinataXu2023`). Our proof of {prf:ref}`lem-weierstrass-point-ideals`(3)
-argues with maximal ideals instead of explicit identities, and part (4) follows their Remark 18.
-They mention that the class group of the coordinate ring is its Picard group (Remark 9, p. 6:10 of
-{cite}`AngdinataXu2023`). The proof of {prf:ref}`thm-weierstrass-class-group` was written for this
-page. The statement of its step (a) is a lemma of Angdinata and Xu, who prove it in another way,
-with the Smith normal form of a matrix (Lemma 16, p. 6:14 of {cite}`AngdinataXu2023`).
+p. 6:13 of {cite}`AngdinataXu2023`). The proof of {prf:ref}`lem-weierstrass-point-ideals`(3) on
+this page argues with maximal ideals instead of explicit identities, and the proof of part (4)
+follows their Remark 18. They mention that the class group of the coordinate ring is its Picard
+group (Remark 9, p. 6:10 of {cite}`AngdinataXu2023`). The proof of
+{prf:ref}`thm-weierstrass-class-group` was written for this page. The statement of its step (a) is
+a lemma of Angdinata and Xu, who prove it in another way, with the Smith normal form of a matrix
+(Lemma 16, p. 6:14 of {cite}`AngdinataXu2023`).
 
 Tate states the isomorphisms (1), (2), and (3) of {prf:ref}`thm-singular-cubic-group` (Section 2,
 p. 182 of {cite}`Tate1974`). For a cusp he assumes only that the singular point belongs to $E(K)$.

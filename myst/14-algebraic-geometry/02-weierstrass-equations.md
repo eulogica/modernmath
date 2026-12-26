@@ -2,8 +2,8 @@
 # Weierstrass equations and elliptic curves
 
 An elliptic curve over a field $K$ is given by a Weierstrass equation, that is, by a cubic equation $y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6$ with coefficients in $K$ whose discriminant $\Delta$ is not zero. The discriminant is a polynomial in the
-coefficients. It is not zero if and only if the cubic curve of the equation has no singular point, that is, if the two partial derivatives of the equation are not both zero at any of its points over an algebraic closure of $K$. For example, the equation $y^2=x^3+Ax+B$ has the discriminant $-16(4A^3+27B^2)$. So over a field of
-characteristic $2$ it never gives an elliptic curve, and the terms $a_1xy$ and $a_3y$ are needed there. The points of an elliptic curve, together with one point at infinity, form an abelian group. This is the subject of [](#sec-group-law-elliptic-curve).
+coefficients. It is not zero if and only if the cubic curve of the equation has no singular point, that is, no point over an algebraic closure of $K$ at which both partial derivatives of the equation are zero. For example, the equation $y^2=x^3+Ax+B$ has the discriminant $-16(4A^3+27B^2)$. So over a field of
+characteristic $2$ this equation never gives an elliptic curve, and the terms $a_1xy$ and $a_3y$ are needed there. The points of an elliptic curve, together with one point at infinity, form an abelian group. This is the subject of [](#sec-group-law-elliptic-curve).
 
 This page contains
 
@@ -122,8 +122,7 @@ Let $E$ be a Weierstrass equation over $K$.
 derivatives with respect to $X$ and $Y$ are zero at $(x,y,1)$, then its derivative with respect to $Z$ is also zero there.
 :::
 
-We write $(x,y)$ for the point $(x:y:1)$ of $E(L)$ and call it an *affine point*. So $E(L)$ consists of $O$ and of the affine points, which are the solutions of the equation in $L^2$. By (1) the line $Z=0$ meets the curve only in $O$, and the
-polynomial $F_E(X,Y,0)$ has there a zero of order $3$.
+We write $(x,y)$ for the point $(x:y:1)$ of $E(L)$ and call it an *affine point*. So $E(L)$ consists of $O$ and of the affine points, which are the solutions of the equation in $L^2$. By part (1) of the proposition the line $Z=0$ meets the curve only in $O$, and the polynomial $F_E(X,Y,0)$ has a zero of order $3$ there.
 
 :::{prf:definition} Admissible changes of variables
 :label: def-weierstrass-change
@@ -407,21 +406,21 @@ node and with a cusp (Section 2, pp. 180–182 of {cite}`Tate1974`). Milne repor
 wrote out these formulas for an arbitrary characteristic in a letter to Cassels (Chapter II,
 Section 2, p. 54 of {cite}`Milne2006`).
 
-In the books that we used, the Weierstrass equation is obtained from a curve of genus $1$ by the
-Riemann–Roch theorem (Chapter II, Section 1, pp. 47–48 of {cite}`Milne2006`; Section 8.3.4, pp.
-241–242 of {cite}`BombieriGubler2006`). Diamond and Shurman define an elliptic curve by its
-Weierstrass equation, as we do here, and leave the transformation formulas to the reader as an
-exercise (Section 8.1, p. 310, and Exercise 8.1.1, pp. 314–315 of {cite}`DiamondShurman2005`).
-They also state that the coordinates of the singular point of a singular equation belong to the
-ground field (Section 8.1, p. 313 of {cite}`DiamondShurman2005`). By
-{prf:ref}`ex-weierstrass-equations`(4) this needs a condition on the field, such as the one in
-{prf:ref}`thm-weierstrass-singular-point`(3). Milne states that every isomorphism of elliptic
-curves that maps the point $O$ to the point $O$ is given by an admissible change of variables
-(Chapter II, Theorem 2.4(b), p. 53 of {cite}`Milne2006`).
-{prf:ref}`prop-weierstrass-change-projective` is about linear maps, and it holds also for
-equations with $\Delta=0$. The proof that a singular point implies $\Delta=0$ by a translation of
-this point to $(0,0)$ is in the paper of Angdinata and Xu (Section 2.2, p. 6:5 of
-{cite}`AngdinataXu2023`).
+The books of Milne and of Bombieri and Gubler obtain the Weierstrass equation from a curve of
+genus $1$ by the Riemann–Roch theorem (Chapter II, Section 1, pp. 47–48 of {cite}`Milne2006`;
+Section 8.3.4, pp. 241–242 of {cite}`BombieriGubler2006`). Diamond and Shurman define an elliptic
+curve by its Weierstrass equation, as on this page, and leave the transformation formulas to the
+reader as an exercise (Section 8.1, p. 310, and Exercise 8.1.1, pp. 314–315 of
+{cite}`DiamondShurman2005`). Milne states that every isomorphism of elliptic curves that maps the
+point $O$ to the point $O$ is given by an admissible change of variables (Chapter II, Theorem
+2.4(b), p. 53 of {cite}`Milne2006`). {prf:ref}`prop-weierstrass-change-projective` is about linear
+maps, and it holds also for equations with $\Delta=0$.
+
+Angdinata and Xu prove that a singular point implies $\Delta=0$ by a translation of this point to
+$(0,0)$ (Section 2.2, p. 6:5 of {cite}`AngdinataXu2023`). Diamond and Shurman state that the
+coordinates of the singular point of a singular equation belong to the ground field (Section 8.1,
+p. 313 of {cite}`DiamondShurman2005`). By {prf:ref}`ex-weierstrass-equations`(4) this needs a
+condition on the field, such as the one in {prf:ref}`thm-weierstrass-singular-point`(3).
 
 % formalisation-note
 

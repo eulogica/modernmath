@@ -1,8 +1,9 @@
 (sec-j-invariant-elliptic-curve)=
 # The j-invariant of an elliptic curve
 
-The $j$-invariant of an elliptic curve $E$ is the element $j(E)=c_4^3/\Delta$ of the ground field. It does not change under the admissible changes of variables of a Weierstrass equation. Over a separably closed field, for example over the field of the complex numbers, two elliptic curves are isomorphic if and
-only if they have the same $j$-invariant. Every element of a field $K$ is the $j$-invariant of an elliptic curve over $K$. Over a field that is not separably closed there are in general several curves with the same $j$-invariant that are not isomorphic. For example, $y^2=x^3+1$ and $y^2=x^3+2$ both have the
+The $j$-invariant of an elliptic curve $E$ is the element $j(E)=c_4^3/\Delta$ of the ground field, where $c_4$ and the discriminant $\Delta$ are polynomials in the coefficients of the Weierstrass equation of $E$. It does not change under the admissible changes of variables. Over a separably closed field, for example over the field of the complex
+numbers, two elliptic curves are isomorphic if and
+only if they have the same $j$-invariant. Every element of a field $K$ is the $j$-invariant of an elliptic curve over $K$. Over a field that is not separably closed, elliptic curves with the same $j$-invariant need not be isomorphic. For example, $y^2=x^3+1$ and $y^2=x^3+2$ both have the
 $j$-invariant $0$, and they are not isomorphic over $\mathbb{Q}$.
 
 This page contains
@@ -260,16 +261,17 @@ $\operatorname{Aut}_K(E)$ has $24$ elements for $K=\mathbb{F}_4$. For $K=\mathbb
 The formulas for $c_4$, $\Delta$, and $j$ for the general Weierstrass equation are in the survey
 of Tate (Section 2, p. 180 of {cite}`Tate1974`). He states there that $j$ does not change under
 the changes of variables, and that curves over an algebraically closed field with the same $j$ are
-isomorphic, which he calls not hard to check (Section 2, p. 181 of {cite}`Tate1974`). Tate also
-gives the automorphism groups of orders $12$ and $24$. He describes the group of order $12$ by
-generators $s$ and $t$ with the relations $s^4=t^3=1$ and $sts^{-1}=t^{-1}$, and he states that
-the group of order $24$ is isomorphic to $\mathrm{SL}_2(\mathbb{F}_3)$, by its action on the
-points of order $3$ (Section 2, p. 182 of {cite}`Tate1974`).
+isomorphic; of the second statement he says that it is not hard to check (Section 2, p. 181 of
+{cite}`Tate1974`). Tate also gives the automorphism groups of orders $12$ and $24$. He describes
+the group of order $12$ by generators $s$ and $t$ with the relations $s^4=t^3=1$ and
+$sts^{-1}=t^{-1}$, and he states that the group of order $24$ is isomorphic to
+$\mathrm{SL}_2(\mathbb{F}_3)$, by its action on the points of order $3$ (Section 2, p. 182 of
+{cite}`Tate1974`).
 
 Milne proves the theorem on the $j$-invariant and determines the automorphisms for fields of
 characteristic different from $2$ and $3$ (Chapter II, Theorem 2.1, pp. 50–51, and Chapter IV,
-Proposition 7.13, p. 139 of {cite}`Milne2006`). Our proof in these characteristics is similar to
-his, and he states the result for all fields (Chapter II, Theorem 2.4, p. 53 of
+Proposition 7.13, p. 139 of {cite}`Milne2006`). The proof on this page is similar to his in these
+characteristics. He states the result for all fields (Chapter II, Theorem 2.4, p. 53 of
 {cite}`Milne2006`). The equation in {prf:ref}`thm-elliptic-curve-given-j`(1) is in the book of
 Diamond and Shurman, who point out that it can be used in every characteristic (Section 8.1, p.
 311 of {cite}`DiamondShurman2005`). If the characteristic is not $2$ or $3$, Milne gives a curve
