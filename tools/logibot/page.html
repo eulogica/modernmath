@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ask LogiBot · ModernMath</title>
+<link rel="icon" href="/logibot/pictures/face.webp" type="image/webp">
+<style>
+/* The colours and the results are those of the search page (latex/tools/search.html). */
+:root { color-scheme: light dark; --bg:#fff; --ink:#1f2933; --soft:#5b6875; --rule:#d6dbe0; --link:#1f5fbf; --panel:#f6f8fa; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161a1f; --ink:#dde3e8; --soft:#9aa7b3; --rule:#333b44; --link:#7fa8ea; --panel:#1d2228; } }
+body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); margin: 0; }
+a { color: var(--link); }
+nav.top { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; padding: .6rem 1rem; border-bottom: 1px solid var(--rule); font-size: .9rem; }
+nav.top a { text-decoration: none; }
+nav.top a.home { font-weight: 600; color: var(--ink); }
+main { max-width: 52rem; margin: 1.5rem auto 4rem; padding: 0 1rem; }
+header { display: flex; align-items: end; gap: .9rem; margin: 0 0 .8rem; }
+header img { flex: none; height: 6.5rem; width: auto; }
+h1 { font-size: 1.6rem; margin: 0; }
+header p { margin: .1rem 0 0; color: var(--soft); }
+form { display: flex; gap: .5rem; }
+form[hidden] { display: none; }
+input[type=search], input[type=text] { flex: 1; min-width: 0; font: inherit; font-size: 1.05rem; padding: .5rem .7rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); color: var(--ink); }
+button { font: inherit; padding: .4rem .9rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); color: var(--ink); cursor: pointer; white-space: nowrap; }
+button.main { background: var(--link); border-color: var(--link); color: var(--bg); }
+button:disabled { opacity: .5; cursor: default; }
+p.note { color: var(--soft); font-size: .9rem; }
+h2 { font-size: 1.05rem; margin: 1.8rem 0 .4rem; padding-bottom: .2rem; border-bottom: 1px solid var(--rule); }
+.turn { margin: 1.4rem 0; }
+.reply { display: flex; gap: .7rem; align-items: start; }
+.reply img { flex: none; width: 6.2rem; height: 5.4rem; object-fit: contain; object-position: top; }
+.reply img.face { height: 3.4rem; }
+@media (max-width: 34rem) { .reply img { width: 4rem; height: 3.6rem; } .reply img.face { height: 2.6rem; } }
+.reply div { flex: 1; min-width: 0; }
+.turn .asked { font-weight: 600; margin: 0 0 .3rem; overflow-wrap: anywhere; }
+.turn .steps { color: var(--soft); font-size: .9rem; margin: 0; min-height: 1.4em; }
+.turn .steps:empty { display: none; }
+.turn .answer { font-size: 1.05rem; line-height: 1.6; white-space: pre-wrap; margin: .3rem 0 .6rem; overflow-wrap: anywhere; }
+.turn .answer.draft { color: var(--soft); }
+.turn .answer a { white-space: nowrap; text-decoration: none; }
+.turn .answer a:hover { text-decoration: underline; }
+.follow { margin-top: .8rem; }
+ul.res { list-style: none; margin: 0; padding: 0; }
+ul.res li { padding: .45rem .3rem; border-bottom: 1px solid var(--rule); }
+.mm-s-main { display: block; color: inherit; text-decoration: none; }
+.mm-s-main:hover { text-decoration: underline; }
+.mm-s-type { display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--soft); border: 1px solid var(--rule); border-radius: 4px; padding: 0 4px; margin-right: 6px; vertical-align: 1px; }
+.mm-s-title { font-style: italic; }
+.mm-s-badge { font-size: 11px; color: var(--soft); border: 1px solid var(--rule); border-radius: 9px; padding: 0 6px; margin-left: 4px; }
+.mm-s-sub { display: block; font-size: .85rem; color: var(--soft); }
+.mm-s-snip { display: block; font-size: .88rem; margin-top: 2px; }
+.mm-s-snip mark { background: #fff0a0; color: inherit; border-radius: 2px; padding: 0 1px; }
+@media (prefers-color-scheme: dark) { .mm-s-snip mark { background: #5c4d12; } }
+.mm-s-links { display: flex; flex-wrap: wrap; gap: 1px 12px; font-size: .85rem; margin-top: 2px; }
+.mm-s-links a { text-decoration: none; white-space: nowrap; }
+.mm-s-links a:hover { text-decoration: underline; }
+.mm-s-flag { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; border: 1px solid; }
+.mm-s-c { background:#8fd07e; border-color:#2f7d1f; } .mm-s-p { background:#d7ecd0; border-color:#5a9a45; } .mm-s-o { background:#fae0c8; border-color:#c4661f; }
+</style>
+</head><body>
+<nav class="top" aria-label="ModernMath">
+  <a class="home" href="/latex/">ModernMath</a>
+  <a href="/search/">Search page</a>
+  <a href="/atlas/">Atlas</a>
+</nav>
+<main>
+  <header>
+    <img src="/logibot/pictures/capybara.webp" width="253" height="312" alt="LogiBot, a capybara with a round sapphire">
+    <div><h1>Search ModernMath</h1><p>with LogiBot, the capybara of LogicArtificialis</p></div>
+  </header>
+  <form id="ask" role="search">
+    <input type="search" id="q" name="q" maxlength="1000" placeholder="Describe what you are looking for, in your own words" aria-label="Search ModernMath or ask LogiBot" autofocus autocomplete="off">
+    <button class="main" id="go" disabled>Ask LogiBot</button>
+  </form>
+  <p class="note" id="state">Matches appear as you type. Press Enter to ask LogiBot, an AI agent that looks things up in ModernMath and links to what it finds.</p>
+  <p class="note" id="notice" hidden>LogiBot can be wrong, so read the results it links to. Your question goes to Anthropic, whose model Claude answers it: leave out anything personal. <a href="/logibot/privacy">What is kept, and for how long</a></p>
+  <div id="turns"></div>
+  <form class="follow" id="follow" hidden>
+    <input type="text" id="more" maxlength="1000" placeholder="Ask a follow-up" aria-label="Ask LogiBot a follow-up" autocomplete="off">
+    <button id="send">Ask</button>
+  </form>
+  <div id="out"></div>
+</main>
+<script src="/search/search.js"></script>
+<script>
+{
+  const $ = (id) => document.getElementById(id);
+  const q = $("q"), out = $("out"), turns = $("turns");
+  let conversation = null, asking = null, ready = false;
+
+  function make(tag, name, text) {
+    const el = document.createElement(tag);
+    if (name) el.className = name;
+    if (text) el.textContent = text;
+    return el;
+  }
+
+  // ---------------------------------------------------------------- the search of today
+  function results() {
+    const v = q.value.trim();
+    if (!v || !MMSearch.data()) { out.innerHTML = ""; return; }
+    const all = MMSearch.find(v);
+    out.innerHTML = "";
+    out.append(make("h2", "", "Matches for these words"));
+    if (!all.length) {
+      out.append(make("p", "note", "No statement or page has all of these words."));
+      return;
+    }
+    const list = make("ul", "res");
+    list.innerHTML = all.slice(0, 8).map((r) => `<li>${MMSearch.html(r, { query: all.query || v })}</li>`).join("");
+    out.append(list);
+    if (all.length > 8) {
+      const a = make("a", "", `All ${all.length} matches`);
+      a.href = "/search/?q=" + encodeURIComponent(v);
+      const p = make("p", "note");
+      p.append(a);
+      out.append(p);
+    }
+  }
+  let timer = 0;
+  q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(results, 120); });
+
+  // ---------------------------------------------------------------- LogiBot
+  /* The record of the search for a label, a page number or the code of an area. */
+  function record(name) {
+    const low = name.toLowerCase();
+    return MMSearch.find(name).find((r) => r.type === "s" ? r.id === name : r.type === "e" ? r.num === low : r.type === "a" && r.msc.toLowerCase() === low);
+  }
+
+  /* LogiBot in one of the pictures of tools/logibot/pictures: it searches, has found something,
+     has found nothing, or just talks ("face"). */
+  function pose(turn, name) {
+    turn.picture.src = `/logibot/pictures/${name}.webp`;
+    turn.picture.className = name;
+  }
+  for (const name of ["searching", "found", "nothing", "face"]) new Image().src = `/logibot/pictures/${name}.webp`;
+
+  function answer(turn, event) {
+    pose(turn, event.gap ? "nothing" : event.cited.length ? "found" : "face");
+    turn.answer.className = "answer";
+    turn.answer.textContent = "";
+    for (const p of event.parts) {
+      if (p.text !== undefined) { turn.answer.append(p.text); continue; }
+      const r = record(p.cite), a = make("a", "", p.name);
+      a.title = p.title;
+      if (r) a.href = MMSearch.links(r)[0][2];
+      turn.answer.append(a);
+    }
+    const found = event.cited.map(record).filter(Boolean);
+    if (found.length) {
+      const list = make("ul", "res");
+      list.innerHTML = found.map((r) => `<li>${MMSearch.html(r)}</li>`).join("");
+      turn.el.append(list);
+    }
+    turn.steps.textContent = event.lost.length
+      ? `${event.lost.length === 1 ? "One reference was" : event.lost.length + " references were"} left out: ModernMath does not have what LogiBot named, or LogiBot had not looked it up.` : "";
+  }
+
+  async function ask(question, fresh) {
+    if (!ready || !question) return;
+    if (asking) asking.abort();
+    const mine = asking = new AbortController();
+    if (fresh) { conversation = null; turns.textContent = ""; }
+    $("follow").hidden = true;
+    const el = make("section", "turn");
+    const turn = { el, steps: make("p", "steps", "LogiBot is thinking…"), answer: make("p", "answer draft"), picture: make("img") };
+    turn.steps.setAttribute("aria-live", "polite");
+    const reply = make("div", "reply"), words = make("div");
+    turn.picture.alt = "";
+    pose(turn, "searching");
+    words.append(turn.steps, turn.answer);
+    reply.append(turn.picture, words);
+    el.append(make("p", "asked", question), reply);
+    turns.append(el);
+    let ended = false;
+    function take(event) {
+      if (event.type === "conversation") conversation = event.id;
+      else if (event.type === "step") { turn.steps.textContent = event.text + "…"; turn.answer.textContent = ""; }
+      else if (event.type === "draft") turn.answer.textContent = event.text;
+      else if (event.type === "answer") { ended = true; answer(turn, event); }
+      else if (event.type === "error") { ended = true; pose(turn, "nothing"); turn.answer.textContent = ""; turn.steps.textContent = event.text; }
+    }
+    try {
+      const r = await fetch("/logibot/ask", { method: "POST", signal: mine.signal,
+        headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question, conversation }) });
+      if (!r.ok) throw new Error(await r.text());
+      const lines = r.body.pipeThrough(new TextDecoderStream()).getReader();
+      let rest = "";
+      for (;;) {
+        const { value, done } = await lines.read();
+        if (done) break;
+        const got = (rest + value).split("\n");
+        rest = got.pop();
+        for (const line of got) if (line) take(JSON.parse(line));
+      }
+      if (!ended) throw new Error("the answer broke off");
+    } catch (err) {
+      if (mine.signal.aborted) return;
+      pose(turn, "nothing");
+      turn.answer.textContent = "";
+      turn.steps.textContent = `LogiBot could not answer: ${err.message}. Try again in a moment.`;
+    }
+    if (asking !== mine) return;
+    asking = null;
+    $("follow").hidden = false;
+    $("more").value = "";
+  }
+
+  $("ask").addEventListener("submit", (ev) => { ev.preventDefault(); results(); ask(q.value.trim(), true); });
+  $("follow").addEventListener("submit", (ev) => { ev.preventDefault(); ask($("more").value.trim(), false); });
+
+  fetch("/logibot/status").then((r) => r.json()).then((s) => {
+    ready = s.ready;
+    $("notice").hidden = !s.public;
+    $("go").disabled = !ready;
+    if (!ready) $("state").textContent = s.why + " Until then, this page shows the matches for your words as you type.";
+  });
+  MMSearch.loadText().then(results, results);
+  q.value = new URLSearchParams(location.search).get("q") || "";
+}
+</script>
+</body></html>

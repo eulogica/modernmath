@@ -422,7 +422,7 @@ We write $z=(z_1,z')$, and $\lambda$ for the Lebesgue measure on $\mathbb{C}$. L
 $$
 u(z)=\frac1\pi\int_{\mathbb{C}}\frac{g_1(z_1-\zeta,z')}\zeta\,d\lambda(\zeta).
 $$
-In polar coordinates $\int_{\{|\zeta|<\varrho\}}|\zeta|^{-1}\,d\lambda=2\pi\varrho$, so $1/|\zeta|$ is integrable on bounded sets. Let $R>0$ be such that $g_1(z)=0$ for $|z|>R$. For $|z|<N$ the integrand and its partial derivatives with respect
+In polar coordinates ({prf:ref}`ex-polar-coordinates`) $\int_{\{|\zeta|<\varrho\}}|\zeta|^{-1}\,d\lambda=2\pi\varrho$, so $1/|\zeta|$ is integrable on bounded sets. Let $R>0$ be such that $g_1(z)=0$ for $|z|>R$. For $|z|<N$ the integrand and its partial derivatives with respect
 to the real coordinates of $z$ are $0$ if $|\zeta|>N+R$, and otherwise they are bounded by a constant times $|\zeta|^{-1}$, where the constant depends only on the order of the derivative. So we can differentiate under the integral sign as often as
 we like ({prf:ref}`thm-integrals-with-parameter`), and $u$ is infinitely differentiable ({prf:ref}`thm-partial-derivatives`).
 

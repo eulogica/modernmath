@@ -15,7 +15,7 @@ in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivaria
 [homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
 [H-spaces](#sec-h-spaces); in the
 sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
-contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
+contractibility of the unitary group of an infinite-dimensional separable Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
 [the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
 higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers; and, in the sub-area 55Rxx Fiber spaces and
 bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes,

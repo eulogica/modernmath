@@ -105,6 +105,7 @@ is compact, convex, and symmetric about the origin, and its volume is $2^{r_1}\b
 \end{lemma}
 
 \begin{proof}
+\uses{thm:tonelli, ex:polar-coordinates}
 \source{\cite[Proposition~5.2.1, p.~147, and Example~6.1.10, p.~162]{Cohn2013}}
 The set is convex by the triangle inequality, and the other properties in the first statement are clear. To compute the volume we consider for all integers $r,s\geq0$ and all $t\geq0$ the volume $V_{r,s}(t)$ of the set of the $(x,z)\in\mathbb{R}^r\times\mathbb{C}^s$ with $\sum_i|x_i|+2\sum_i|z_i|\leq t$, and we show by induction on
 $r+s$ that
@@ -115,7 +116,7 @@ For $r=s=0$ the space is a point with the volume $1$. In the induction steps we 
 \[
 V_{r,s}(t)=\int_{-t}^tV_{r-1,s}(t-|x|)\,dx=2^r\Bigl(\frac\pi2\Bigr)^s\int_0^t\frac{(t-x)^{m-1}}{(m-1)!}\,dx=2^r\Bigl(\frac\pi2\Bigr)^s\frac{t^m}{m!}.
 \]
-Let $s\geq1$, and let $z$ be one of the complex coordinates. With polar coordinates and the substitution $u=2\varrho$ we get
+Let $s\geq1$, and let $z$ be one of the complex coordinates. With polar coordinates (Example~\ref{ex:polar-coordinates}) and the substitution $u=2\varrho$ we get
 \begin{align*}
 V_{r,s}(t)&=\int_{|z|\leq t/2}V_{r,s-1}(t-2|z|)\,dz=2\pi\int_0^{t/2}V_{r,s-1}(t-2\varrho)\,\varrho\,d\varrho\\
 &=2^r\Bigl(\frac\pi2\Bigr)^{s-1}\frac{\pi}{2}\int_0^t\frac{(t-u)^{m-2}}{(m-2)!}\,u\,du=2^r\Bigl(\frac\pi2\Bigr)^s\frac{t^m}{m!},

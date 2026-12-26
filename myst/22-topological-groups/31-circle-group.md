@@ -201,10 +201,10 @@ to every real number. With $a'=p$ this is the density of the multiples of $a$ mo
 determined in Chapter VII, §1, no. 5, Corollary to Proposition 11 of {cite}`Bourbaki1989b`, as a
 special case of a result on the groups $(\mathbb{R}/\mathbb{Z})^n$.
 
-By Theorem 9.16 and Lemma 9.17 of {cite}`HewittRoss1979` a compact Hausdorff semigroup with
-cancellation is a topological group, and in every compact Hausdorff semigroup the limits of the
-powers of one element form a group. {prf:ref}`prop-powers-compact-groups` is the case of
-subsemigroups of compact groups. The notes in that book credit these results to Numakura.
+Numakura proved in 1952 that a compact Hausdorff semigroup with cancellation is a group, and that
+in every compact Hausdorff semigroup the limits of the powers of one element form a commutative
+closed group (Theorem 1 and Lemma 3, pp. 102–103 of {cite}`Numakura1952`).
+{prf:ref}`prop-powers-compact-groups` is the case of subsemigroups of compact groups.
 
 % formalisation-note
 

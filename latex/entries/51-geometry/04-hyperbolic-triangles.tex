@@ -58,7 +58,7 @@ $\mu(f(E))=\mu(E)$ for the hyperbolic area $\mu$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:isometry-group-hyperbolic-plane, prop:moebius-action}
+\uses{thm:isometry-group-hyperbolic-plane, prop:moebius-action, cor:change-of-variables-for-diffeomorphisms}
 By Theorem~\ref{thm:isometry-group-hyperbolic-plane} the isometry $f$ is given by a matrix
 $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ of determinant $D\ne0$. The function
 $z\mapsto(az+b)/(cz+d)$ is holomorphic with derivative $D/(cz+d)^2$. The map $f$ is this function or its conjugate, so
@@ -66,7 +66,8 @@ the absolute value of its Jacobian determinant at $z$ is
 \[
 \frac{D^2}{|cz+d|^4}=\Bigl(\frac{\operatorname{Im}f(z)}{\operatorname{Im}z}\Bigr)^2
 \]
-by Proposition~\ref{prop:moebius-action}(1). By the change of variables formula,
+by Proposition~\ref{prop:moebius-action}(1). By the change of variables formula
+(Corollary~\ref{cor:change-of-variables-for-diffeomorphisms}),
 \[
 \mu(f(E))=\iint_E\frac1{(\operatorname{Im}f(z))^2}\Bigl(\frac{\operatorname{Im}f(z)}{\operatorname{Im}z}\Bigr)^2dx\,dy=\mu(E).\qedhere
 \]

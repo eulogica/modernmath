@@ -124,7 +124,7 @@ Barr {cite:p}`Barr1971` published in 1971.
 
 The pairs of adjoint functors in {prf:ref}`def-geometric-morphism` are called morphisms of
 toposes in the book of Giraud (Chapter 0, 3.4.2 of {cite}`Giraud1971`), and geometric morphisms
-by Johnstone (Definition 1.16 of {cite}`Johnstone1977`). Locally presentable categories are due
+by Barr and Wells (Section 2.2 of {cite}`BarrWells1985`). Locally presentable categories are due
 to Gabriel and Ulmer {cite:p}`GabrielUlmer1971`. Around 1970 Lawvere {cite:p}`Lawvere1971` and
 Tierney found elementary axioms for toposes, which define a wider class of categories.
 

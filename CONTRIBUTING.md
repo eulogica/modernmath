@@ -68,9 +68,9 @@ python3 latex/tools/house_style.py 54-general-topology/19-t0-t1-spaces
 ### The dropdown under the title of a page
 
 Right under the title of every page, on both sites, the build puts a folded dropdown,
-**MSC2020 codes and dependency graph**. On the MyST site it opens with the label of the page,
-as in "Page 18A05.1": its primary MSC2020 code and its number among the pages with that code;
-on the LaTeX site the label is above the title. On the page of
+**Subjects, graph, tag**. On the MyST site it opens with the label of the page, which is its
+primary MSC2020 code and its number among the pages with that code, as in
+"Page 18A05.1 · subjects, graph, tag"; on the LaTeX site the label is above the title. On the page of
 [partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
 it opens on:
 

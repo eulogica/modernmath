@@ -215,7 +215,7 @@ The boundary of $F$ is contained in a sphere and four planes, so its volume is $
 $$
 \operatorname{vol}(F)=\int_Q\frac{dx\,dy}{2(1-x^2-y^2)}\qquad(z=x+iy).
 $$
-The rectangle consists of four triangles that are congruent to the triangle $0\le y\le x\le\frac12$ and on which the integral has the same value. In polar coordinates the triangle is given by $0\le\varphi\le\frac\pi4$ and $0\le r\le\frac1{2\cos\varphi}$. So
+The rectangle consists of four triangles that are congruent to the triangle $0\le y\le x\le\frac12$ and on which the integral has the same value. In polar coordinates ({prf:ref}`ex-polar-coordinates`) the triangle is given by $0\le\varphi\le\frac\pi4$ and $0\le r\le\frac1{2\cos\varphi}$. So
 $$
 \operatorname{vol}(F)=\int_0^{\pi/4}\int_0^{1/(2\cos\varphi)}\frac{2r\,dr}{1-r^2}\,d\varphi=-\int_0^{\pi/4}\log\Bigl(1-\frac1{4\cos^2\varphi}\Bigr)d\varphi .
 $$

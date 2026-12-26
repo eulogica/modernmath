@@ -81,7 +81,7 @@ where $A^{(J)}$ has the $j$-th column $v_j$ for $j\in J$ and $e_j$ for $j\notin 
 the same way, so that the indices in $J$ come first, in their order, the determinant is multiplied by the square of a sign, and the matrix becomes
 
 $$
-\begin{pmatrix}A_J&0\\ *&1_{n-|J|}\end{pmatrix},
+\begin{pmatrix}A_J&0\\ {}*&1_{n-|J|}\end{pmatrix},
 $$
 
 where $A_J$ consists of the entries $a_{ij}$ with $i,j\in J$. So $\det A^{(J)}=\det A_J$ by {prf:ref}`prop-determinant-rules`(3). For

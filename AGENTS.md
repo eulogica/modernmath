@@ -378,10 +378,11 @@ page is the page itself: the build writes its place in the tree on both sites, s
 the sources. Every page opens for a reader who comes from a search: above the title, the
 path in the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme
 of the MyST site has its own), and right under the title the build puts a folded dropdown,
-"MSC2020 codes and dependency graph". The label of the page ("Pages and their labels") is
+"Subjects, graph, tag". The label of the page ("Pages and their labels") is
 above the title on the LaTeX site and opens the summary of the dropdown on the MyST site:
-"Page 18A05.1 · MSC2020 codes and dependency graph". Otherwise the dropdown is the same on
-every page and in both versions, and holds, in this order:
+"Page 18A05.1 · subjects, graph, tag". Keep the summary this short: it stays on one line on
+a phone 360 pixels wide, in the smaller type that `myst/encyclopaedia.css` gives it there.
+Otherwise the dropdown is the same on every page and in both versions, and holds, in this order:
 
 * the page's MSC2020 codes, one to a line: the primary code first, then the secondary
   codes in the order of its line in `msc/entries.tsv`. Each is the code and the title

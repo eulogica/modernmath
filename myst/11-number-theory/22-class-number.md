@@ -115,7 +115,7 @@ For $r=s=0$ the space is a point with the volume $1$. In the induction steps we 
 $$
 V_{r,s}(t)=\int_{-t}^tV_{r-1,s}(t-|x|)\,dx=2^r\Bigl(\frac\pi2\Bigr)^s\int_0^t\frac{(t-x)^{m-1}}{(m-1)!}\,dx=2^r\Bigl(\frac\pi2\Bigr)^s\frac{t^m}{m!}.
 $$
-Let $s\geq1$, and let $z$ be one of the complex coordinates. With polar coordinates and the substitution $u=2\varrho$ we get
+Let $s\geq1$, and let $z$ be one of the complex coordinates. With polar coordinates ({prf:ref}`ex-polar-coordinates`) and the substitution $u=2\varrho$ we get
 $$
 \begin{aligned}
 V_{r,s}(t)&=\int_{|z|\leq t/2}V_{r,s-1}(t-2|z|)\,dz=2\pi\int_0^{t/2}V_{r,s-1}(t-2\varrho)\,\varrho\,d\varrho\\

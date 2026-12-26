@@ -502,10 +502,11 @@ Borel set $E\subseteq U$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:riemannian-volume, def:riemannian-isometry}
+\uses{def:riemannian-volume, def:riemannian-isometry, cor:change-of-variables-for-diffeomorphisms}
 Let $G(p)$ and $H(q)$ be the matrices of $g$ at $p$ and of $h$ at $q$, and let $J(p)$ be the matrix of $D\varphi(p)$. The definition of a
 Riemannian isometry says that $G(p)=J(p)^{\mathsf T}H(\varphi(p))J(p)$. Hence
-$\sqrt{\det G(p)}=|\det J(p)|\sqrt{\det H(\varphi(p))}$, and the formula for the change of variables in an integral gives
+$\sqrt{\det G(p)}=|\det J(p)|\sqrt{\det H(\varphi(p))}$, and the formula for the change of variables in an integral
+(Corollary~\ref{cor:change-of-variables-for-diffeomorphisms}) gives
 \[
 \begin{aligned}
 \operatorname{vol}_h(\varphi(E))&=\int_{\varphi(E)}\sqrt{\det H(q)}\,dq\\

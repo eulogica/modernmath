@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14770 | 3543 | 0 | 18313 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14842 | 3543 | 0 | 18385 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -138,9 +138,13 @@ group.
 | `AbsoluteValue.uniformSpace` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbsoluteValue.lean`, line 42 | `ex:uniformities` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval` | Mathlib | def | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 156 | `def:absolutely-continuous-function` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval.add` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 207 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
+| `AbsolutelyContinuousOnInterval.ae_differentiableAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 445 | `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval.boundedVariationOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 359 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
+| `AbsolutelyContinuousOnInterval.const_of_ae_hasDerivAt_zero` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean`, line 172 | `cor:consequences-of-the-fundamental-theorem` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval.const_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 229 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
-| `AbsolutelyContinuousOnInterval.integral_deriv_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean`, line 228 | `thm:absolutely-continuous-functions-and-measures` | Mathlib |  |
+| `AbsolutelyContinuousOnInterval.integral_deriv_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean`, line 228 | `thm:absolutely-continuous-functions-and-measures`, `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
+| `AbsolutelyContinuousOnInterval.integral_deriv_mul_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean`, line 248 | `cor:consequences-of-the-fundamental-theorem` | Mathlib |  |
+| `AbsolutelyContinuousOnInterval.intervalIntegrable_deriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean`, line 166 | `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval.smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 274 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
 | `AbsolutelyContinuousOnInterval.uniformContinuousOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 248 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
 | `Absorbent` | Mathlib | def | `Mathlib/Topology/Bornology/Absorbs.lean`, line 59 | `def:balanced-absorbent` | Mathlib |  |
@@ -446,8 +450,9 @@ group.
 | `Antitone.tendstoUniformly_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 128 | `thm:dini` | Mathlib |  |
 | `Antitone.tendsto_alternating_series_of_tendsto_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 986 | `thm:alternating-series` | Mathlib |  |
 | `AntitoneOn.derivWithin_nonpos` | Mathlib | lemma | `Mathlib/Analysis/Calculus/Deriv/Slope.lean`, line 203 | `thm:derivative-monotone` | Mathlib |  |
-| `ApproximatesLinearOn` | Mathlib | def | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean`, line 71 | `lem:perturbed-isomorphism` | Mathlib |  |
+| `ApproximatesLinearOn` | Mathlib | def | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean`, line 71 | `def:derivative-relative-to-a-set`, `lem:perturbed-isomorphism` | Mathlib |  |
 | `ApproximatesLinearOn.antilipschitzWith` | Mathlib | theorem | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean`, line 317 | `lem:perturbed-isomorphism` | Mathlib |  |
+| `ApproximatesLinearOn.norm_fderiv_sub_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 464 | `lem:derivative-at-density-points` | Mathlib |  |
 | `ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean`, line 143 | `lem:perturbed-isomorphism`, `thm:surjective-derivative` | Mathlib |  |
 | `ApproximatesLinearOn.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean`, line 400 | `lem:perturbed-isomorphism` | Mathlib |  |
 | `ArchimedeanClass.FiniteElement` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 49 | `def:infinitesimal`, `prop:finite-elements` | Mathlib |  |
@@ -554,7 +559,18 @@ group.
 | `Behrend.card_sphere_le_rothNumberNat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 214 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `Behrend.roth_lower_bound` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 483 | `thm:behrend` | Mathlib |  |
 | `Behrend.sphere` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 112 | `prop:lattice-points-on-spheres` | Mathlib |  |
-| `Besicovitch.vitaliFamily` | Mathlib | def | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 1021 | `thm:bochner-lebesgue-points` | Mathlib |  |
+| `Besicovitch.SatelliteConfig` | Mathlib | structure | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 124 | `lem:besicovitch-configurations` | Mathlib |  |
+| `Besicovitch.ae_tendsto_measure_inter_div` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 1105 | `cor:differentiation-along-balls` | Mathlib |  |
+| `Besicovitch.ae_tendsto_rnDeriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 1078 | `cor:differentiation-along-balls` | Mathlib |  |
+| `Besicovitch.card_le_of_separated` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean`, line 110 | `lem:separated-points-in-a-ball` | Mathlib |  |
+| `Besicovitch.exist_disjoint_covering_families` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 456 | `thm:besicovitch-covering` | Mathlib |  |
+| `Besicovitch.exists_closedBall_covering_tsum_measure_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 858 | `thm:besicovitch-covering-almost-everywhere` | Mathlib |  |
+| `Besicovitch.exists_disjoint_closedBall_covering_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 834 | `thm:besicovitch-covering-almost-everywhere` | Mathlib |  |
+| `Besicovitch.exists_goodδ` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean`, line 171 | `lem:separated-points-in-a-ball` | Mathlib |  |
+| `Besicovitch.isEmpty_satelliteConfig_multiplicity` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean`, line 489 | `lem:besicovitch-configurations`, `thm:besicovitch-covering` | Mathlib |  |
+| `Besicovitch.multiplicity` | Mathlib | def | `Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean`, line 99 | `lem:separated-points-in-a-ball` | Mathlib |  |
+| `Besicovitch.multiplicity_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean`, line 152 | `thm:besicovitch-covering` | Mathlib |  |
+| `Besicovitch.vitaliFamily` | Mathlib | def | `Mathlib/MeasureTheory/Covering/Besicovitch.lean`, line 1021 | `prop:examples-of-vitali-families`, `thm:bochner-lebesgue-points` | Mathlib |  |
 | `BesselPotentialSpace` | Mathlib | structure | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 47 | `def:bessel-potential-space` | Mathlib |  |
 | `BesselPotentialSpace.norm_fourier_toLp_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 276 | `thm:bessel-potential-fourier` | Mathlib |  |
 | `BesselPotentialSpace.toLpₗᵢ` | Mathlib | def | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 250 | `prop:bessel-potential-structure` | Mathlib |  |
@@ -647,6 +663,7 @@ group.
 | `BoundedVariationOn.exists_tendsto_left` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 843 | `thm:limits-of-functions-of-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.exists_tendsto_right` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 854 | `thm:limits-of-functions-of-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.integrable` | Mathlib | theorem | `Mathlib/Analysis/BoundedVariation.lean`, line 184 | `thm:limits-of-functions-of-bounded-variation` | Mathlib |  |
+| `BoundedVariationOn.intervalIntegrable_deriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean`, line 149 | `cor:derivatives-of-functions-of-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.mul` | Mathlib | lemma | `Mathlib/Analysis/BoundedVariation.lean`, line 129 | `prop:products-of-functions-of-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.setIntegral_Ioc_leftLim_vectorMeasure_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, line 225 | `thm:integration-by-parts-bounded-variation` | Mathlib |  |
 | `BoundedVariationOn.setIntegral_Ioc_rightLim_vectorMeasure_eq_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, line 235 | `thm:integration-by-parts-bounded-variation` | Mathlib |  |
@@ -4337,6 +4354,7 @@ group.
 | `HasFDerivAt.prodMk` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 69 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.snd` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 235 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.unique` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 172 | `def:differentiability-normed-spaces`, `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivWithinAt` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 116 | `def:derivative-relative-to-a-set` | Mathlib |  |
 | `HasFDerivWithinAt.of_local_left_inverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean`, line 179 | `thm:derivative-inverse-function` | Mathlib |  |
 | `HasFPowerSeriesAt.eq_formalMultilinearSeries` | Mathlib | theorem | `Mathlib/Analysis/Analytic/Uniqueness.lean`, line 114 | `thm:power-series-derivative` | Mathlib |  |
 | `HasFPowerSeriesOnBall.differentiableOn` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean`, line 167 | `thm:power-series-derivative` | Mathlib |  |
@@ -4825,7 +4843,8 @@ group.
 | `IntermediateField.restrictRestrictAlgEquivMapHom_injective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 656 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.restrictRestrictAlgEquivMapHom_surjective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 665 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.splits_of_mem_adjoin` | Mathlib | theorem | `Mathlib/FieldTheory/Normal/Basic.lean`, line 123 | `thm:normal-extensions` | Mathlib |  |
-| `IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 452 | `thm:absolutely-continuous-functions-and-measures` | Mathlib |  |
+| `IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 452 | `thm:absolutely-continuous-functions-and-measures`, `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
+| `IntervalIntegrable.ae_hasDerivAt_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean`, line 67 | `thm:derivatives-of-indefinite-integrals` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_div` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 78 | `prop:bounded-denominators` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_div_of_denom_le` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 91 | `prop:bounded-denominators` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_rat_of_den_le` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 95 | `prop:bounded-denominators` | Mathlib |  |
@@ -5780,8 +5799,13 @@ group.
 | `IsUltrametricDist.isClopen_sphere` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 173 | `prop:ultrametric-balls` | Mathlib |  |
 | `IsUltrametricDist.norm_tprod_le` | Mathlib | lemma | `Mathlib/Analysis/Normed/Group/Ultra.lean`, line 344 | `prop:non-archimedean-convergence` | Mathlib |  |
 | `IsUltrametricDist.subtype` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 74 | `prop:ultrametric-products` | Mathlib |  |
-| `IsUnifLocDoublingMeasure.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 159 | `thm:bochner-lebesgue-points` | Mathlib |  |
-| `IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 150 | `thm:bochner-lebesgue-points` | Mathlib |  |
+| `IsUnifLocDoublingMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Doubling.lean`, line 46 | `def:doubling-measure` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 159 | `cor:differentiation-along-balls`, `thm:bochner-lebesgue-points` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 150 | `cor:differentiation-along-balls`, `thm:bochner-lebesgue-points` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.ae_tendsto_measure_inter_div` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 141 | `cor:differentiation-along-balls` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.closedBall_mem_vitaliFamily_of_dist_le_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 71 | `cor:vitali-covering-for-doubling-measures`, `prop:examples-of-vitali-families` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.exists_eventually_forall_measure_closedBall_le_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Doubling.lean`, line 70 | `prop:doubling-measures` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.vitaliFamily` | Mathlib | def | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 52 | `cor:vitali-covering-for-doubling-measures`, `prop:examples-of-vitali-families` | Mathlib |  |
 | `IsUniformAddGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 204 | `def:uniform-group` | Mathlib |  |
 | `IsUniformEmbedding` | Mathlib | structure | `Mathlib/Topology/UniformSpace/Defs.lean`, line 742 | `def:uniform-embedding` | Mathlib |  |
 | `IsUniformEmbedding.isEmbedding` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 215 | `prop:uniform-embeddings` | Mathlib |  |
@@ -6356,6 +6380,7 @@ group.
 | `LinearRecurrence.toInit` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 128 | `thm:linear-recurrence-dimension` | Mathlib |  |
 | `LipschitzOnWith` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 63 | `def:lipschitz-map` | Mathlib |  |
 | `LipschitzOnWith.absolutelyContinuousOnInterval` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 311 | `prop:rules-for-absolutely-continuous-functions` | Mathlib |  |
+| `LipschitzOnWith.ae_differentiableWithinAt_of_mem_real` | Mathlib | theorem | `Mathlib/Analysis/BoundedVariation.lean`, line 274 | `cor:derivatives-of-functions-of-bounded-variation` | Mathlib |  |
 | `LipschitzOnWith.closure` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 678 | `prop:extended-distance`, `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzOnWith.comp_eVariationOn_le` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1174 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `LipschitzOnWith.coordinate` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 1398 | `prop:lipschitz-into-sums` | Mathlib |  |
@@ -6418,6 +6443,7 @@ group.
 | `LocallyBoundedMap.comp` | Mathlib | def | `Mathlib/Topology/Bornology/Hom.lean`, line 144 | `prop:bornologous-maps` | Mathlib |  |
 | `LocallyBoundedMap.id` | Mathlib | def | `Mathlib/Topology/Bornology/Hom.lean`, line 127 | `prop:bornologous-maps` | Mathlib |  |
 | `LocallyBoundedVariationOn` | Mathlib | def | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 71 | `def:variation-of-a-function` | Mathlib |  |
+| `LocallyBoundedVariationOn.ae_differentiableWithinAt_of_mem` | Mathlib | theorem | `Mathlib/Analysis/BoundedVariation.lean`, line 230 | `cor:derivatives-of-functions-of-bounded-variation` | Mathlib |  |
 | `LocallyBoundedVariationOn.bilinear_comp` | Mathlib | lemma | `Mathlib/Analysis/BoundedVariation.lean`, line 134 | `prop:products-of-functions-of-bounded-variation` | Mathlib |  |
 | `LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, line 404 | `thm:jordan-decomposition-of-functions` | Mathlib |  |
 | `LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn'` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, line 378 | `thm:jordan-decomposition-of-functions` | Mathlib |  |
@@ -6453,6 +6479,7 @@ group.
 | `LocallyFiniteSupport` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 93 | `def:locally-finite-support` | Mathlib |  |
 | `LocallyFiniteSupport.finite_inter_support_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 108 | `prop:locally-finite-support` | Mathlib |  |
 | `LocallyFiniteSupport.iff_locallyFinite_support` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 96 | `def:locally-finite-support` | Mathlib |  |
+| `LocallyIntegrable.ae_hasDerivAt_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean`, line 39 | `thm:derivatives-of-indefinite-integrals` | Mathlib |  |
 | `LocallyLipschitz` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 68 | `def:lipschitz-map` | Mathlib |  |
 | `LocallyLipschitz.comp` | Mathlib | lemma | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 377 | `prop:locally-lipschitz` | Mathlib |  |
 | `LocallyLipschitz.continuous` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 370 | `prop:locally-lipschitz` | Mathlib |  |
@@ -7080,6 +7107,7 @@ group.
 | `MeasureTheory.Measure.isMulLeftInvariant_eq_smul` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/Unique.lean`, line 924 | `thm:lebesgue-measure`, `thm:uniqueness-of-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/Unique.lean`, line 908 | `thm:haar-integral`, `thm:uniqueness-of-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.isSeparable_of_hausdorffMeasure_ne_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Hausdorff.lean`, line 603 | `prop:hausdorff-measures` | Mathlib |  |
+| `MeasureTheory.Measure.isUnifLocDoublingMeasureOfIsAddHaarMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean`, line 554 | `prop:doubling-measures` | Mathlib |  |
 | `MeasureTheory.Measure.map` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Map.lean`, line 98 | `def:image-measure` | Mathlib |  |
 | `MeasureTheory.Measure.map_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Map.lean`, line 171 | `def:image-measure` | Mathlib |  |
 | `MeasureTheory.Measure.map_congr` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Map.lean`, line 131 | `prop:image-measures` | Mathlib |  |
@@ -7311,7 +7339,10 @@ group.
 | `MeasureTheory.addContent_sdiff_of_ne_top` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 580 | `prop:content-properties` | Mathlib |  |
 | `MeasureTheory.addHaarMeasure_eq_volume` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean`, line 113 | `ex:haar-measures` | Mathlib |  |
 | `MeasureTheory.addHaarMeasure_eq_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean`, line 117 | `ex:haar-measures`, `thm:lebesgue-measure-on-euclidean-space` | Mathlib |  |
-| `MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 900 | `lem:measure-differentiable-image` | Mathlib |  |
+| `MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 647 | `thm:images-of-critical-points` | Mathlib |  |
+| `MeasureTheory.addHaar_image_eq_zero_of_differentiableOn_of_addHaar_eq_zero` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 558 | `thm:images-of-critical-points` | Mathlib |  |
+| `MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 900 | `lem:measure-differentiable-image`, `thm:measure-of-differentiable-images` | Mathlib |  |
+| `MeasureTheory.addHaar_image_le_mul_of_det_lt` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 287 | `lem:measure-of-nearly-linear-images` | Mathlib |  |
 | `MeasureTheory.ae` | Mathlib | def | `Mathlib/MeasureTheory/OuterMeasure/AE.lean`, line 48 | `def:almost-everywhere` | Mathlib |  |
 | `MeasureTheory.ae_ae_add_linearMap_mem_iff` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/Disintegration.lean`, line 129 | `prop:null-sets-and-linear-maps` | Mathlib |  |
 | `MeasureTheory.ae_all_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/OuterMeasure/AE.lean`, line 151 | `prop:negligible-sets` | Mathlib |  |
@@ -7333,6 +7364,7 @@ group.
 | `MeasureTheory.ae_lt_top'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean`, line 154 | `prop:markov-inequality` | Mathlib |  |
 | `MeasureTheory.ae_map_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Map.lean`, line 250 | `prop:image-measures` | Mathlib |  |
 | `MeasureTheory.ae_restrict_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Restrict.lean`, line 615 | `prop:restrictions-of-measures` | Mathlib |  |
+| `MeasureTheory.aemeasurable_fderivWithin` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 688 | `prop:relative-derivatives-almost-everywhere` | Mathlib |  |
 | `MeasureTheory.aemeasurable_of_exist_almost_disjoint_supersets` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean`, line 38 | `prop:measurability-from-level-sets` | Mathlib |  |
 | `MeasureTheory.analyticSet_iff_exists_polishSpace_range` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 213 | `def:analytic` | Mathlib |  |
 | `MeasureTheory.average` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Average.lean`, line 279 | `def:mean-value` | Mathlib |  |
@@ -7416,6 +7448,9 @@ group.
 | `MeasureTheory.hausdorffMeasure_segment` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Hausdorff.lean`, line 1112 | `thm:hausdorff-lebesgue-measure` | Mathlib |  |
 | `MeasureTheory.innerRegular_isCompact_isClosed_measurableSet_of_finite` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/RegularityCompacts.lean`, line 202 | `thm:tightness-polish` | Mathlib |  |
 | `MeasureTheory.instInnerRegularCompactLTTopOfIsCompletelyPseudoMetrizableSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/RegularityCompacts.lean`, line 187 | `thm:tightness-polish` | Mathlib |  |
+| `MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1202 | `thm:change-of-variables` | Mathlib |  |
+| `MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 391 | `thm:monotone-substitution` | Mathlib |  |
+| `MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 233 | `thm:monotone-substitution` | Mathlib |  |
 | `MeasureTheory.integrable_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 221 | `def:conditional-expectation-random-variable` | Mathlib |  |
 | `MeasureTheory.integrable_iff_integrableAtFilter_cocompact` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 498 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.integrable_map_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 385 | `prop:integrable-for-derived-measures` | Mathlib |  |
@@ -7432,6 +7467,9 @@ group.
 | `MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 486 | `def:integrable-function` | Mathlib |  |
 | `MeasureTheory.integral_eq_setToFun` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 191 | `ex:operators-from-set-functions` | Mathlib |  |
 | `MeasureTheory.integral_fintype_prod_eq_prod` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Pi.lean`, line 109 | `cor:integrals-of-products-of-functions` | Mathlib |  |
+| `MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1216 | `thm:change-of-variables` | Mathlib |  |
+| `MeasureTheory.integral_image_eq_integral_deriv_smul_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 410 | `thm:monotone-substitution` | Mathlib |  |
+| `MeasureTheory.integral_image_eq_integral_deriv_smul_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 269 | `thm:monotone-substitution` | Mathlib |  |
 | `MeasureTheory.integral_indicator` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 182 | `prop:integrable-for-derived-measures` | Mathlib |  |
 | `MeasureTheory.integral_integral_swap` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 481 | `thm:fubini` | Mathlib |  |
 | `MeasureTheory.integral_integral_swap_of_hasCompactSupport` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 602 | `thm:fubini-compact-support` | Mathlib |  |
@@ -7446,6 +7484,7 @@ group.
 | `MeasureTheory.integral_rnDeriv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean`, line 590 | `prop:rules-for-radon-nikodym-derivatives` | Mathlib |  |
 | `MeasureTheory.integral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 274 | `prop:rules-for-integrable-functions`, `thm:bochner-integrability` | Mathlib |  |
 | `MeasureTheory.integral_sub_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Average.lean`, line 511 | `prop:mean-values` | Mathlib |  |
+| `MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1228 | `cor:change-of-variables-for-diffeomorphisms` | Mathlib |  |
 | `MeasureTheory.integral_tendsto_of_tendsto_of_monotone` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 812 | `prop:monotone-sequences-of-integrable-functions` | Mathlib |  |
 | `MeasureTheory.integral_tsum_of_summable_integral_norm` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 112 | `cor:integration-of-series` | Mathlib |  |
 | `MeasureTheory.isAddHaarMeasure_hausdorffMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Hausdorff.lean`, line 978 | `thm:hausdorff-lebesgue-measure` | Mathlib |  |
@@ -7462,6 +7501,7 @@ group.
 | `MeasureTheory.isSigmaSubadditive_of_addContent_iUnion_eq_tsum` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 642 | `thm:countably-additive-contents` | Mathlib |  |
 | `MeasureTheory.limsup_lintegral_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean`, line 33 | `thm:fatou` | Mathlib |  |
 | `MeasureTheory.lintegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`, line 48 | `def:lebesgue-integral` | Mathlib |  |
+| `MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1098 | `thm:measure-of-differentiable-images` | Mathlib |  |
 | `MeasureTheory.lintegral_add_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean`, line 322 | `prop:integral-of-nonnegative-functions` | Mathlib |  |
 | `MeasureTheory.lintegral_comp_eq_lintegral_meas_le_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Layercake.lean`, line 392 | `thm:layer-cake` | Mathlib |  |
 | `MeasureTheory.lintegral_comp_eq_lintegral_meas_lt_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Layercake.lean`, line 494 | `thm:layer-cake` | Mathlib |  |
@@ -7479,7 +7519,9 @@ group.
 | `MeasureTheory.lintegral_iSup` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean`, line 39 | `thm:integral-monotone-convergence` | Mathlib |  |
 | `MeasureTheory.lintegral_iSup_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean`, line 133 | `prop:integral-of-nonnegative-functions` | Mathlib |  |
 | `MeasureTheory.lintegral_iUnion` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`, line 596 | `prop:integral-of-nonnegative-functions` | Mathlib |  |
-| `MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1186 | `lem:measure-differentiable-image` | Mathlib |  |
+| `MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1186 | `lem:measure-differentiable-image`, `thm:change-of-variables` | Mathlib |  |
+| `MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 364 | `thm:monotone-substitution` | Mathlib |  |
+| `MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/JacobianOneDim.lean`, line 185 | `thm:monotone-substitution` | Mathlib |  |
 | `MeasureTheory.lintegral_indicator` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`, line 509 | `prop:integrals-for-derived-measures` | Mathlib |  |
 | `MeasureTheory.lintegral_liminf_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean`, line 238 | `thm:fatou` | Mathlib |  |
 | `MeasureTheory.lintegral_lintegral_swap` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 1106 | `thm:tonelli` | Mathlib |  |
@@ -7512,6 +7554,7 @@ group.
 | `MeasureTheory.measurableSet_sigmaFiniteSet` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Decomposition/Exhaustion.lean`, line 316 | `cor:sigma-finite-part` | Mathlib |  |
 | `MeasureTheory.measurableSet_tendsto_fun` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 985 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurable_condLExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean`, line 112 | `thm:conditional-expectation-nonnegative` | Mathlib |  |
+| `MeasureTheory.measurable_image_of_fderivWithin` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 762 | `thm:measure-of-differentiable-images` | Mathlib |  |
 | `MeasureTheory.measurablySeparable_range_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 401 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piCongrLeft` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 734 | `prop:rules-for-finite-products` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piEquivPiSubtypeProd` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 717 | `prop:rules-for-finite-products` | Mathlib |  |
@@ -7542,6 +7585,7 @@ group.
 | `MeasureTheory.mulEquivHaarChar_smul_map` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean`, line 65 | `prop:modulus-of-automorphism` | Mathlib |  |
 | `MeasureTheory.mulEquivHaarChar_symm` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean`, line 130 | `prop:modulus-of-automorphism` | Mathlib |  |
 | `MeasureTheory.mulEquivHaarChar_trans` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean`, line 119 | `prop:modulus-of-automorphism` | Mathlib |  |
+| `MeasureTheory.mul_le_addHaar_image_of_lt_det` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 392 | `lem:measure-of-nearly-linear-images` | Mathlib |  |
 | `MeasureTheory.mul_le_integral_rnDeriv_of_ac` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Decomposition/IntegralRNDeriv.lean`, line 69 | `prop:jensen-for-densities` | Mathlib |  |
 | `MeasureTheory.mul_meas_ge_le_lintegral₀` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean`, line 52 | `prop:markov-inequality` | Mathlib |  |
 | `MeasureTheory.noAtoms_iff_forall_exists` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`, line 96 | `prop:atoms-of-measures` | Mathlib |  |
@@ -8020,6 +8064,8 @@ group.
 | `MonoidWithZeroHom` | Mathlib | structure | `Mathlib/Algebra/GroupWithZero/Hom.lean`, line 73 | `def:completely-multiplicative-function` | Mathlib |  |
 | `MonoidWithZeroHom.valueGroup` | Mathlib | def | `Mathlib/Algebra/GroupWithZero/Range.lean`, line 98 | `def:valuation` | Mathlib |  |
 | `Monotone` | Mathlib | def | `Mathlib/Order/Monotone/Defs.lean`, line 62 | `def:monotone-map` | Mathlib |  |
+| `Monotone.ae_differentiableAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 213 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
+| `Monotone.ae_hasDerivAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 137 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `Monotone.continuousAt_iff_leftLim_eq_rightLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 302 | `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.continuous_of_denseRange` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneContinuity.lean`, line 254 | `prop:monotone-dense-image` | Mathlib |  |
 | `Monotone.countable_not_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 168 | `thm:monotone-discontinuities` | Mathlib |  |
@@ -8036,10 +8082,13 @@ group.
 | `Monotone.tendstoUniformlyOn_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 97 | `thm:dini` | Mathlib |  |
 | `Monotone.tendstoUniformly_of_forall_tendsto` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Dini.lean`, line 88 | `thm:dini` | Mathlib |  |
 | `Monotone.tendsto_nhdsLT` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 491 | `thm:monotone-one-sided-limits` | Mathlib |  |
+| `MonotoneOn.ae_differentiableWithinAt_of_mem` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Monotone.lean`, line 221 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `MonotoneOn.boundedVariationOn` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1141 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `MonotoneOn.convexOn_of_deriv` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 36 | `thm:convex-derivative` | Mathlib |  |
 | `MonotoneOn.derivWithin_nonneg` | Mathlib | lemma | `Mathlib/Analysis/Calculus/Deriv/Slope.lean`, line 176 | `thm:convex-derivative`, `thm:derivative-monotone` | Mathlib |  |
 | `MonotoneOn.eVariationOn_eq` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1110 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
+| `MonotoneOn.intervalIntegrable_deriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean`, line 92 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
+| `MonotoneOn.intervalIntegral_deriv_mem_uIcc` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean`, line 106 | `thm:derivatives-of-monotone-functions` | Mathlib |  |
 | `MonotoneOn.locallyBoundedVariationOn` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 1137 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `MontelSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/Montel.lean`, line 46 | `def:montel-space` | Mathlib |  |
 | `MontelSpace.finiteDimensional_of_normedSpace` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Montel.lean`, line 69 | `prop:heine-borel-normed` | Mathlib |  |
@@ -9971,6 +10020,8 @@ group.
 | `Real.Gamma_neg_nat_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 439 | `def:gamma-integral` | Mathlib |  |
 | `Real.Gamma_one_half_eq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean`, line 306 | `thm:gamma-reflection` | Mathlib |  |
 | `Real.Gamma_pos_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 443 | `prop:gamma-integral-converges`, `thm:gamma-functional-equation` | Mathlib |  |
+| `Real.Icc_mem_vitaliFamily_at_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/OneDim.lean`, line 46 | `prop:examples-of-vitali-families` | Mathlib |  |
+| `Real.Icc_mem_vitaliFamily_at_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/OneDim.lean`, line 31 | `prop:examples-of-vitali-families` | Mathlib |  |
 | `Real.Lp.fourierTransformCLM` | Mathlib | def | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 536 | `def:fourier-transform` | Mathlib |  |
 | `Real.Lp_add_le` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 961 | `thm:minkowski-sums` | Mathlib |  |
 | `Real.add_one_lt_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/Exponential.lean`, line 650 | `prop:convex-elementary-functions` | Mathlib |  |
@@ -12413,8 +12464,22 @@ group.
 | `VectorPrebundle.toFiberBundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 922 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.toVectorBundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 932 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.totalSpaceTopology` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 886 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
-| `VitaliFamily.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 867 | `thm:bochner-lebesgue-points` | Mathlib |  |
-| `VitaliFamily.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 849 | `thm:bochner-lebesgue-points` | Mathlib |  |
+| `Vitali.exists_disjoint_covering_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Vitali.lean`, line 240 | `thm:vitali-covering` | Mathlib |  |
+| `Vitali.exists_disjoint_subfamily_covering_enlargement` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Vitali.lean`, line 62 | `lem:vitali-disjoint-subfamily` | Mathlib |  |
+| `Vitali.exists_disjoint_subfamily_covering_enlargement_ball` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Vitali.lean`, line 198 | `cor:vitali-lemma-for-balls` | Mathlib |  |
+| `Vitali.exists_disjoint_subfamily_covering_enlargement_closedBall` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Vitali.lean`, line 161 | `cor:vitali-lemma-for-balls` | Mathlib |  |
+| `Vitali.vitaliFamily` | Mathlib | def | `Mathlib/MeasureTheory/Covering/Vitali.lean`, line 459 | `prop:examples-of-vitali-families` | Mathlib |  |
+| `VitaliFamily` | Mathlib | structure | `Mathlib/MeasureTheory/Covering/VitaliFamily.lean`, line 68 | `def:vitali-family` | Mathlib |  |
+| `VitaliFamily.ae_eventually_measure_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 98 | `lem:comparison-along-a-vitali-family` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 867 | `thm:bochner-lebesgue-points`, `thm:lebesgue-differentiation` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 849 | `thm:bochner-lebesgue-points`, `thm:lebesgue-differentiation` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_measure_inter_div` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 694 | `thm:lebesgue-density` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_measure_inter_div_of_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 682 | `thm:lebesgue-density` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_rnDeriv` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 658 | `thm:differentiation-of-measures` | Mathlib |  |
+| `VitaliFamily.eventually_measure_lt_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 118 | `lem:comparison-along-a-vitali-family` | Mathlib |  |
+| `VitaliFamily.filterAt` | Mathlib | def | `Mathlib/MeasureTheory/Covering/VitaliFamily.lean`, line 210 | `def:vitali-family` | Mathlib |  |
+| `VitaliFamily.measure_le_of_frequently_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 124 | `lem:comparison-along-a-vitali-family` | Mathlib |  |
+| `VitaliFamily.mono` | Mathlib | def | `Mathlib/MeasureTheory/Covering/VitaliFamily.lean`, line 92 | `prop:examples-of-vitali-families` | Mathlib |  |
 | `VonNeumannAlgebra` | Mathlib | structure | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 70 | `def:von-neumann-algebra` | Mathlib |  |
 | `VonNeumannAlgebra.IsIdempotentElem.mem_iff` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 148 | `prop:projections-commutant` | Mathlib |  |
 | `VonNeumannAlgebra.IsStarProjection.mem_iff` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 157 | `prop:projections-commutant` | Mathlib |  |
@@ -12971,6 +13036,9 @@ group.
 | `bernsteinPolynomial.sum_smul` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 284 | `prop:bernstein-moments` | Mathlib |  |
 | `biUnion_associatedPrimes_eq_zero_divisors` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 233 | `prop:associated-primes` | Mathlib |  |
 | `biUnion_connectedComponent_pathComponent_eq` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 333 | `prop:path-components` | Mathlib |  |
+| `blimsup_cthickening_ae_eq_blimsup_thickening` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/LiminfLimsup.lean`, line 226 | `thm:limsup-of-neighbourhoods` | Mathlib |  |
+| `blimsup_cthickening_ae_le_of_eventually_mul_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/LiminfLimsup.lean`, line 156 | `thm:limsup-of-neighbourhoods` | Mathlib |  |
+| `blimsup_thickening_mul_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/LiminfLimsup.lean`, line 261 | `thm:limsup-of-neighbourhoods` | Mathlib |  |
 | `borel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 51 | `def:borel-sets`, `def:sigma-algebra` | Mathlib |  |
 | `borel_eq_generateFrom_Iic` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 84 | `prop:generated-sigma-algebra` | Mathlib |  |
 | `borel_eq_generateFrom_Ioc` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 510 | `prop:generated-sigma-algebra` | Mathlib |  |
@@ -13497,6 +13565,7 @@ group.
 | `exists_orderEmbedding_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 72 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_orderEmbedding_covby_of_forall_covby_finite_of_bot` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 78 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_orthonormalBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1054 | `prop:finite-orthonormal-bases`, `thm:orthonormal-basis-existence` | Mathlib |  |
+| `exists_partition_approximatesLinearOn_of_hasFDerivWithinAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 257 | `lem:decomposition-by-linear-maps` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
 | `exists_polynomial_near_of_continuousOn` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Weierstrass.lean`, line 111 | `thm:weierstrass-approximation` | Mathlib |  |
 | `exists_prime_orderOf_dvd_card'` | Mathlib | theorem | `Mathlib/GroupTheory/Perm/Cycle/Type.lean`, line 540 | `thm:cauchy-prime-order` | Mathlib |  |
@@ -13764,6 +13833,8 @@ group.
 | `integralClosure` | Mathlib | def | `Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean`, line 223 | `cor:integral-closure-is-a-ring`, `def:integral-element` | Mathlib |  |
 | `integralClosure.isDedekindDomain` | Mathlib | theorem | `Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean`, line 234 | `thm:dedekind-integral-closure` | Mathlib |  |
 | `integralClosure_idem` | Mathlib | theorem | `Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean`, line 707 | `cor:integral-closure-is-a-ring` | Mathlib |  |
+| `integral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 141 | `ex:polar-coordinates` | Mathlib |  |
+| `integral_gaussian` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean`, line 210 | `ex:polar-coordinates` | Mathlib |  |
 | `integral_withDensity_eq_integral_toReal_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 322 | `thm:integration-with-density` | Mathlib |  |
 | `interior` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 122 | `def:interior-closure` | Mathlib |  |
 | `interior_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 107 | `prop:densely-ordered-spaces` | Mathlib |  |
@@ -14146,6 +14217,7 @@ group.
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `linearIndependent_le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 222 | `lem:steinitz-exchange` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
+| `lintegral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 159 | `ex:polar-coordinates` | Mathlib |  |
 | `lipschitzOnWith_cfc_fun` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 161 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `lipschitzOnWith_closure_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 685 | `prop:extended-distance` | Mathlib |  |
 | `lipschitzWith_iff_dist_le_mul` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 44 | `def:lipschitz-map` | Mathlib |  |

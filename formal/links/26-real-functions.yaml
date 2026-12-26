@@ -1185,3 +1185,159 @@ thm:integration-by-parts-bounded-variation:
       for functions on a linearly ordered space in place of the real line.
       Statement (3) is not among them.
     checked: 2026-12-26
+
+# 09-derivatives-almost-everywhere
+
+thm:derivatives-of-monotone-functions:
+  - decl: [Monotone.ae_differentiableAt,
+      MonotoneOn.ae_differentiableWithinAt_of_mem,
+      MonotoneOn.intervalIntegrable_deriv,
+      MonotoneOn.intervalIntegral_deriv_mem_uIcc, Monotone.ae_hasDerivAt]
+    match: same
+    note: >-
+      The first two are (1), for functions on the line and for functions on a
+      subset of it, the next two are (2), and the last is (3).
+    checked: 2026-12-26
+
+cor:derivatives-of-functions-of-bounded-variation:
+  - decl: [LocallyBoundedVariationOn.ae_differentiableWithinAt_of_mem,
+      BoundedVariationOn.intervalIntegrable_deriv,
+      LipschitzOnWith.ae_differentiableWithinAt_of_mem_real]
+    match: partial
+    note: >-
+      The first is the existence of the derivative, for functions on a subset of
+      the line, the second is the integrability of the derivative of a real
+      function, and the third is the case of a Lipschitz function. The
+      inequality with the variation is not among them.
+    checked: 2026-12-26
+
+thm:derivatives-of-indefinite-integrals:
+  - decl: [IntervalIntegrable.ae_hasDerivAt_integral,
+      LocallyIntegrable.ae_hasDerivAt_integral]
+    match: same
+    note: >-
+      The first is for a compact interval and the second for the line. The null
+      set does not depend on the base point c.
+    checked: 2026-12-26
+
+thm:fundamental-theorem-absolutely-continuous:
+  - decl: [AbsolutelyContinuousOnInterval.ae_differentiableAt,
+      AbsolutelyContinuousOnInterval.intervalIntegrable_deriv,
+      AbsolutelyContinuousOnInterval.integral_deriv_eq_sub,
+      IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral]
+    match: partial
+    note: >-
+      The first three are the implication from (1) to (2), for real functions;
+      the formula is stated for the whole interval. The last says that
+      indefinite integrals are absolutely continuous, which gives the converse.
+    checked: 2026-12-26
+
+cor:consequences-of-the-fundamental-theorem:
+  - decl: [AbsolutelyContinuousOnInterval.const_of_ae_hasDerivAt_zero,
+      AbsolutelyContinuousOnInterval.integral_deriv_mul_eq_sub]
+    match: partial
+    note: >-
+      The first is (1), for functions with values in an arbitrary normed space,
+      and the second is (2) for real functions. Statement (3) is not among them.
+    checked: 2026-12-26
+
+# 10-change-of-variables
+
+def:derivative-relative-to-a-set:
+  - decl: [HasFDerivWithinAt, ApproximatesLinearOn]
+    match: definition
+    note: >-
+      These are (1) and (2), for maps between two normed spaces and continuous
+      linear maps.
+    checked: 2026-12-26
+
+lem:decomposition-by-linear-maps:
+  - decl: exists_partition_approximatesLinearOn_of_hasFDerivWithinAt
+    match: general
+    note: >-
+      The map has values in a second normed space, which has a countable base.
+    checked: 2026-12-26
+
+lem:measure-of-nearly-linear-images:
+  - decl: [MeasureTheory.addHaar_image_le_mul_of_det_lt,
+      MeasureTheory.mul_le_addHaar_image_of_lt_det]
+    match: partial
+    note: >-
+      These are the inequalities in (1) and (2), for all small δ. That the map
+      in (2) is injective is not stated.
+    checked: 2026-12-26
+
+lem:derivative-at-density-points:
+  - decl: ApproximatesLinearOn.norm_fderiv_sub_le
+    match: partial
+    note: >-
+      The set T is measurable, and the derivatives are relative to T.
+    checked: 2026-12-26
+
+prop:relative-derivatives-almost-everywhere:
+  - decl: MeasureTheory.aemeasurable_fderivWithin
+    match: partial
+    note: >-
+      This is (2) for a measurable set S. The uniqueness in (1) is not among the
+      linked declarations.
+    checked: 2026-12-26
+
+thm:images-of-critical-points:
+  - decl: [MeasureTheory.addHaar_image_eq_zero_of_differentiableOn_of_addHaar_eq_zero,
+      MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero]
+    match: same
+    note: >-
+      These are (1) and (2).
+    checked: 2026-12-26
+
+thm:measure-of-differentiable-images:
+  - decl: [MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv,
+      MeasureTheory.measurable_image_of_fderivWithin,
+      MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image]
+    match: same
+    note: >-
+      The first is (1), and the other two are (2).
+    checked: 2026-12-26
+
+thm:change-of-variables:
+  - decl: [MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul,
+      MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul,
+      MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul]
+    match: same
+    note: >-
+      The first is (1), for an arbitrary function g with values in [0, ∞], and
+      the other two are (2). The formula in (2) holds there for every function,
+      because integrals that do not exist have the value 0.
+    checked: 2026-12-26
+
+cor:change-of-variables-for-diffeomorphisms:
+  - decl: MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul
+    match: partial
+    note: >-
+      This is the formula for functions with values in a Banach space, for a
+      homeomorphism between open sets.
+    checked: 2026-12-26
+
+thm:monotone-substitution:
+  - decl: [MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_monotoneOn,
+      MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_monotoneOn,
+      MeasureTheory.integral_image_eq_integral_deriv_smul_of_monotoneOn,
+      MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_antitoneOn,
+      MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_antitoneOn,
+      MeasureTheory.integral_image_eq_integral_deriv_smul_of_antitoneOn]
+    match: same
+    note: >-
+      The first three are (1) and (2) for a nondecreasing function, with the
+      derivative in place of its absolute value, and the last three are for a
+      nonincreasing function.
+    checked: 2026-12-26
+
+ex:polar-coordinates:
+  - decl: [lintegral_comp_polarCoord_symm, integral_comp_polarCoord_symm,
+      integral_gaussian]
+    match: partial
+    note: >-
+      The first two are the formula for polar coordinates, with an integral over
+      the set of the pairs (r, θ). The last is the integral of exp(−bx²) over
+      the line, for a real number b.
+    checked: 2026-12-26

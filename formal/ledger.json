@@ -1565,6 +1565,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbsolutelyContinuousOnInterval.ae_differentiableAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:fundamental-theorem-absolutely-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AbsolutelyContinuousOnInterval.boundedVariationOn",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean",
@@ -1572,6 +1585,19 @@
   "line": 359,
   "labels": [
    "prop:rules-for-absolutely-continuous-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.const_of_ae_hasDerivAt_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "cor:consequences-of-the-fundamental-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -1597,7 +1623,34 @@
   "kind": "theorem",
   "line": 228,
   "labels": [
-   "thm:absolutely-continuous-functions-and-measures"
+   "thm:absolutely-continuous-functions-and-measures",
+   "thm:fundamental-theorem-absolutely-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.integral_deriv_mul_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "cor:consequences-of-the-fundamental-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.intervalIntegrable_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:fundamental-theorem-absolutely-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -5613,6 +5666,7 @@
   "kind": "def",
   "line": 71,
   "labels": [
+   "def:derivative-relative-to-a-set",
    "lem:perturbed-isomorphism"
   ],
   "sha256": null,
@@ -5627,6 +5681,19 @@
   "line": 317,
   "labels": [
    "lem:perturbed-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ApproximatesLinearOn.norm_fderiv_sub_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "lem:derivative-at-density-points"
   ],
   "sha256": null,
   "group": 2,
@@ -7021,12 +7088,157 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Besicovitch.SatelliteConfig",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "structure",
+  "line": 124,
+  "labels": [
+   "lem:besicovitch-configurations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.ae_tendsto_measure_inter_div",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "theorem",
+  "line": 1105,
+  "labels": [
+   "cor:differentiation-along-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.ae_tendsto_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "theorem",
+  "line": 1078,
+  "labels": [
+   "cor:differentiation-along-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.card_le_of_separated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "lem:separated-points-in-a-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.exist_disjoint_covering_families",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "thm:besicovitch-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.exists_closedBall_covering_tsum_measure_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "theorem",
+  "line": 858,
+  "labels": [
+   "thm:besicovitch-covering-almost-everywhere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.exists_disjoint_closedBall_covering_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+  "kind": "theorem",
+  "line": 834,
+  "labels": [
+   "thm:besicovitch-covering-almost-everywhere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.exists_goodδ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "lem:separated-points-in-a-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.isEmpty_satelliteConfig_multiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "lem:besicovitch-configurations",
+   "thm:besicovitch-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.multiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "lem:separated-points-in-a-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Besicovitch.multiplicity_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:besicovitch-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Besicovitch.vitaliFamily",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
   "kind": "def",
   "line": 1021,
   "labels": [
+   "prop:examples-of-vitali-families",
    "thm:bochner-lebesgue-points"
   ],
   "sha256": null,
@@ -8232,6 +8444,19 @@
   "line": 184,
   "labels": [
    "thm:limits-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedVariationOn.intervalIntegrable_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "cor:derivatives-of-functions-of-bounded-variation"
   ],
   "sha256": null,
   "group": 2,
@@ -56435,6 +56660,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:derivative-relative-to-a-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivWithinAt.of_local_left_inverse",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean",
@@ -62807,7 +63045,21 @@
   "kind": "theorem",
   "line": 452,
   "labels": [
-   "thm:absolutely-continuous-functions-and-measures"
+   "thm:absolutely-continuous-functions-and-measures",
+   "thm:fundamental-theorem-absolutely-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntervalIntegrable.ae_hasDerivAt_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:derivatives-of-indefinite-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -75304,12 +75556,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUnifLocDoublingMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Doubling.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "def:doubling-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUnifLocDoublingMeasure.ae_tendsto_average",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
   "kind": "theorem",
   "line": 159,
   "labels": [
+   "cor:differentiation-along-balls",
    "thm:bochner-lebesgue-points"
   ],
   "sha256": null,
@@ -75323,7 +75589,62 @@
   "kind": "theorem",
   "line": 150,
   "labels": [
+   "cor:differentiation-along-balls",
    "thm:bochner-lebesgue-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUnifLocDoublingMeasure.ae_tendsto_measure_inter_div",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:differentiation-along-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUnifLocDoublingMeasure.closedBall_mem_vitaliFamily_of_dist_le_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "cor:vitali-covering-for-doubling-measures",
+   "prop:examples-of-vitali-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUnifLocDoublingMeasure.exists_eventually_forall_measure_closedBall_le_mul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Doubling.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:doubling-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUnifLocDoublingMeasure.vitaliFamily",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "cor:vitali-covering-for-doubling-measures",
+   "prop:examples-of-vitali-families"
   ],
   "sha256": null,
   "group": 2,
@@ -82851,6 +83172,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzOnWith.ae_differentiableWithinAt_of_mem_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "cor:derivatives-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzOnWith.closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
@@ -83659,6 +83993,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LocallyBoundedVariationOn.ae_differentiableWithinAt_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/BoundedVariation.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "cor:derivatives-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LocallyBoundedVariationOn.bilinear_comp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/BoundedVariation.lean",
@@ -84109,6 +84456,19 @@
   "line": 96,
   "labels": [
    "def:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyIntegrable.ae_hasDerivAt_integral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:derivatives-of-indefinite-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -92316,6 +92676,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.isUnifLocDoublingMeasureOfIsAddHaarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "instance",
+  "line": 554,
+  "labels": [
+   "prop:doubling-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Map.lean",
@@ -95341,13 +95714,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 647,
+  "labels": [
+   "thm:images-of-critical-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.addHaar_image_eq_zero_of_differentiableOn_of_addHaar_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 558,
+  "labels": [
+   "thm:images-of-critical-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
   "kind": "theorem",
   "line": 900,
   "labels": [
-   "lem:measure-differentiable-image"
+   "lem:measure-differentiable-image",
+   "thm:measure-of-differentiable-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.addHaar_image_le_mul_of_det_lt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "lem:measure-of-nearly-linear-images"
   ],
   "sha256": null,
   "group": 2,
@@ -95621,6 +96034,19 @@
   "line": 615,
   "labels": [
    "prop:restrictions-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.aemeasurable_fderivWithin",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "prop:relative-derivatives-almost-everywhere"
   ],
   "sha256": null,
   "group": 2,
@@ -96710,6 +97136,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrableOn_image_iff_integrableOn_abs_det_fderiv_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 1202,
+  "labels": [
+   "thm:change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integrableOn_image_iff_integrableOn_deriv_smul_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_condExp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -96921,6 +97386,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 1216,
+  "labels": [
+   "thm:change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_image_eq_integral_deriv_smul_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_image_eq_integral_deriv_smul_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_indicator",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
@@ -97100,6 +97604,19 @@
   "line": 511,
   "labels": [
    "prop:mean-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_target_eq_integral_abs_det_fderiv_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 1228,
+  "labels": [
+   "cor:change-of-variables-for-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -97308,6 +97825,19 @@
   "line": 48,
   "labels": [
    "def:lebesgue-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 1098,
+  "labels": [
+   "thm:measure-of-differentiable-images"
   ],
   "sha256": null,
   "group": 2,
@@ -97541,7 +98071,34 @@
   "kind": "theorem",
   "line": 1186,
   "labels": [
-   "lem:measure-differentiable-image"
+   "lem:measure-differentiable-image",
+   "thm:change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:monotone-substitution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.lintegral_image_eq_lintegral_deriv_mul_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/JacobianOneDim.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:monotone-substitution"
   ],
   "sha256": null,
   "group": 2,
@@ -97965,6 +98522,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measurable_image_of_fderivWithin",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 762,
+  "labels": [
+   "thm:measure-of-differentiable-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measurablySeparable_range_of_disjoint",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -98351,6 +98921,19 @@
   "line": 119,
   "labels": [
    "prop:modulus-of-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.mul_le_addHaar_image_of_lt_det",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "lem:measure-of-nearly-linear-images"
   ],
   "sha256": null,
   "group": 2,
@@ -104599,6 +105182,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Monotone.ae_differentiableAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:derivatives-of-monotone-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.ae_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:derivatives-of-monotone-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Monotone.continuousAt_iff_leftLim_eq_rightLim",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LeftRightLim.lean",
@@ -104807,6 +105416,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonotoneOn.ae_differentiableWithinAt_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Monotone.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:derivatives-of-monotone-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonotoneOn.boundedVariationOn",
   "source": "mathlib",
   "file": "Mathlib/Topology/EMetricSpace/BoundedVariation.lean",
@@ -104854,6 +105476,32 @@
   "line": 1110,
   "labels": [
    "prop:rules-for-the-variation-of-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.intervalIntegrable_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:derivatives-of-monotone-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonotoneOn.intervalIntegral_deriv_mem_uIcc",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DerivIntegrable.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:derivatives-of-monotone-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -130138,6 +130786,32 @@
   "labels": [
    "prop:gamma-integral-converges",
    "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Icc_mem_vitaliFamily_at_left",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/OneDim.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:examples-of-vitali-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Icc_mem_vitaliFamily_at_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/OneDim.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:examples-of-vitali-families"
   ],
   "sha256": null,
   "group": 2,
@@ -162060,13 +162734,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Vitali.exists_disjoint_covering_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:vitali-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Vitali.exists_disjoint_subfamily_covering_enlargement",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "lem:vitali-disjoint-subfamily"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Vitali.exists_disjoint_subfamily_covering_enlargement_ball",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "cor:vitali-lemma-for-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Vitali.exists_disjoint_subfamily_covering_enlargement_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "cor:vitali-lemma-for-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Vitali.vitaliFamily",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Vitali.lean",
+  "kind": "def",
+  "line": 459,
+  "labels": [
+   "prop:examples-of-vitali-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:vitali-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.ae_eventually_measure_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "lem:comparison-along-a-vitali-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "VitaliFamily.ae_tendsto_average",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
   "kind": "theorem",
   "line": 867,
   "labels": [
-   "thm:bochner-lebesgue-points"
+   "thm:bochner-lebesgue-points",
+   "thm:lebesgue-differentiation"
   ],
   "sha256": null,
   "group": 2,
@@ -162079,7 +162845,99 @@
   "kind": "theorem",
   "line": 849,
   "labels": [
-   "thm:bochner-lebesgue-points"
+   "thm:bochner-lebesgue-points",
+   "thm:lebesgue-differentiation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.ae_tendsto_measure_inter_div",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 694,
+  "labels": [
+   "thm:lebesgue-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.ae_tendsto_measure_inter_div_of_measurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 682,
+  "labels": [
+   "thm:lebesgue-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.ae_tendsto_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 658,
+  "labels": [
+   "thm:differentiation-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.eventually_measure_lt_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "lem:comparison-along-a-vitali-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.filterAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:vitali-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.measure_le_of_frequently_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:comparison-along-a-vitali-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VitaliFamily.mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/VitaliFamily.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:examples-of-vitali-families"
   ],
   "sha256": null,
   "group": 2,
@@ -169378,6 +170236,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "blimsup_cthickening_ae_eq_blimsup_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:limsup-of-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "blimsup_cthickening_ae_le_of_eventually_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:limsup-of-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "blimsup_thickening_mul_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "thm:limsup-of-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "borel",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
@@ -176239,6 +177136,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_partition_approximatesLinearOn_of_hasFDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "lem:decomposition-by-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -179720,6 +180630,32 @@
   "line": 707,
   "labels": [
    "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_comp_polarCoord_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "ex:polar-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_gaussian",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "ex:polar-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -184722,6 +185658,19 @@
   "line": 351,
   "labels": [
    "prop:orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lintegral_comp_polarCoord_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "ex:polar-coordinates"
   ],
   "sha256": null,
   "group": 2,
