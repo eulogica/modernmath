@@ -392,9 +392,8 @@ conditional expectations in the sense of Definition~\ref{def:conditional-expecta
 % formalisation-note
 
 Completely positive maps are defined in \texttt{Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean} by Frédéric Dupuis. The other
-results are in the library Tau Ceti, in files by the Tau Ceti contributors: the dilations in the folder
-\texttt{TauCeti/Analysis/CStarAlgebra/Stinespring}, the order, the multiplicative domain, and the extension to the unitisation in the folder
-\texttt{TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap}, and conditional expectations in the folder
-\texttt{TauCeti/Analysis/CStarAlgebra/ConditionalExpectation}. The Choi matrix is in \texttt{TauCeti/LinearAlgebra/Matrix/Choi.lean}, and
-the maps $\sum_kV_k^*aV_k$ are in \texttt{TauCeti/Analysis/CStarAlgebra/Kraus.lean}. That a map with a positive Choi matrix has this form was
-not found in either library.
+results are in the library Tau Ceti, in files by the Tau Ceti contributors. In the folder \texttt{TauCeti/Analysis/CStarAlgebra} the
+dilations are in the subfolder \texttt{Stinespring}, the order, the multiplicative domain, and the extension to the unitisation in the
+subfolder \texttt{CompletelyPositiveMap}, conditional expectations in the subfolder \texttt{ConditionalExpectation}, and the maps
+$\sum_kV_k^*aV_k$ in the file \texttt{Kraus.lean}. The Choi matrix is in \texttt{TauCeti/LinearAlgebra/Matrix/Choi.lean}. That a map with a
+positive Choi matrix is a sum of maps $a\mapsto V_k^*aV_k$ was not found in either library.

@@ -430,9 +430,8 @@ theorem of Tomiyama is not proved here.
 % formalisation-note
 
 Completely positive maps are defined in `Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean` by Frédéric Dupuis. The other
-results are in the library Tau Ceti, in files by the Tau Ceti contributors: the dilations in the folder
-`TauCeti/Analysis/CStarAlgebra/Stinespring`, the order, the multiplicative domain, and the extension to the unitisation in the folder
-`TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap`, and conditional expectations in the folder
-`TauCeti/Analysis/CStarAlgebra/ConditionalExpectation`. The Choi matrix is in `TauCeti/LinearAlgebra/Matrix/Choi.lean`, and
-the maps $\sum_kV_k^*aV_k$ are in `TauCeti/Analysis/CStarAlgebra/Kraus.lean`. That a map with a positive Choi matrix has this form was
-not found in either library.
+results are in the library Tau Ceti, in files by the Tau Ceti contributors. In the folder `TauCeti/Analysis/CStarAlgebra` the
+dilations are in the subfolder `Stinespring`, the order, the multiplicative domain, and the extension to the unitisation in the
+subfolder `CompletelyPositiveMap`, conditional expectations in the subfolder `ConditionalExpectation`, and the maps
+$\sum_kV_k^*aV_k$ in the file `Kraus.lean`. The Choi matrix is in `TauCeti/LinearAlgebra/Matrix/Choi.lean`. That a map with a
+positive Choi matrix is a sum of maps $a\mapsto V_k^*aV_k$ was not found in either library.
