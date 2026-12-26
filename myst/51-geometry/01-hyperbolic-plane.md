@@ -134,7 +134,7 @@ Since $\sinh$ is strictly increasing, the triangle inequality follows.
 :::
 
 The inequality for the four points $z,w,u,\bar w$ used in the proof is Ptolemy's
-inequality.
+inequality ({prf:ref}`thm-ptolemy`(1)).
 
 :::{prf:proposition} Distance and imaginary parts
 :label: prop-hyperbolic-vertical-distance

@@ -31,13 +31,14 @@ $S\otimes T$ satisfy no linear relations beyond those of the algebraic tensor pr
 The conventions of Pages~\ref{sec:hilbert-spaces} and~\ref{sec:hilbert-space-operators} hold:
 $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, inner products are linear in the first variable, and
 $B(H,K)$ is the space of bounded operators between Hilbert spaces $H$ and $K$, with $B(H)=B(H,H)$.
-On this page $H\odot K$ is the algebraic tensor product of the vector spaces $H$ and $K$, for which
+On this page $H\odot K$ is the algebraic tensor product of the vector spaces $H$ and $K$
+(Definition~\ref{def:tensor-product-of-modules}), for which
 Page~\ref{sec:hilbert-spaces} writes $H\otimes K$, and $H\otimes K$ is the Hilbert space that
 completes it. The tensor products of von Neumann algebras
 (Definition~\ref{def:vn-tensor-product}) act on these spaces.
 
 \begin{definition}[Tensor product of Hilbert spaces]\label{def:hilbert-tensor-product}
-\uses{prop:tensor-product-inner-product, prop:hilbert-completion}
+\uses{def:tensor-product-of-modules, prop:tensor-product-inner-product, prop:hilbert-completion}
 \source{\cite[Definition~10.8.1]{Davidson2025}; \cite[Section~3.4]{Weidmann1980};
   \cite[I.1.4.2]{Blackadar2006}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$, and let $H\odot K$ be their algebraic tensor
@@ -79,7 +80,7 @@ Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:hilbert-tensor-product, prop:tensor-product-inner-product, prop:orthogonality}
+\uses{def:hilbert-tensor-product, prop:tensor-product-inner-product, prop:orthogonality, thm:tensor-product-universal-property}
 (1) The map is bilinear by the definition of the algebraic tensor product, and
 $\|x\otimes y\|=\|x\|\,\|y\|$ by Proposition~\ref{prop:tensor-product-inner-product}. The
 inequality follows from $x\otimes y-x'\otimes y'=x\otimes(y-y')+(x-x')\otimes y'$, and it gives the
@@ -95,7 +96,7 @@ it is $H$. Hence $N$ contains all elementary tensors, whose linear span $H\odot 
 closed linear span.
 
 (4) Uniqueness is (3). The bilinear map $b$ factors through a linear map $V_0\colon H\odot K\to L$
-with $V_0(x\otimes y)=b(x,y)$. For $u=\sum_ix_i\otimes y_i\in H\odot K$,
+with $V_0(x\otimes y)=b(x,y)$ (Theorem~\ref{thm:tensor-product-universal-property}(2)). For $u=\sum_ix_i\otimes y_i\in H\odot K$,
 \[
 \|V_0u\|^2=\sum_{i,j}\langle b(x_i,y_i),b(x_j,y_j)\rangle
 =\sum_{i,j}\langle x_i,x_j\rangle\langle y_i,y_j\rangle=\|u\|^2,

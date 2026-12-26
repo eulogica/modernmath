@@ -35,14 +35,15 @@ has finite order. With $k=\mathbb{Q}(t)$ and $\sigma(t)=2t$, for instance, $D$ i
 :label: thm-tensor-division
 
 Let $D$ and $D'$ be algebras over a field $F$ with $F=Z(D)$, and
-$R=D\otimes_FD'$. Then the centraliser of $D=D\otimes1$ in $R$ is
+$R=D\otimes_FD'$ ({prf:ref}`def-tensor-product-of-algebras`). Then the centraliser of $D=D\otimes1$ in $R$ is
 $D'=1\otimes D'$, and $Z(R)=Z(D')$. If $D$ and $D'$ are division algebras,
 then $R$ is a simple $F$-algebra, which is artinian if $\dim_FD'<\infty$.
 :::
 
 :::{prf:proof}
 Write an element of $R$ as $\sum_ic_i\otimes d_i'$ with $c_i\in D$ and an
-$F$-basis $(d_i')$ of $D'$. If it commutes with $D\otimes1$, then each $c_i$
+$F$-basis $(d_i')$ of $D'$ ({prf:ref}`thm-tensor-product-free-modules`(1),
+with the factors exchanged). If it commutes with $D\otimes1$, then each $c_i$
 commutes with $D$, so $c_i\in F$ and the element lies in $1\otimes D'$; this
 gives the centraliser and the centre. If $D$ and $D'$ are division algebras
 and $z=\sum_{j=1}^md_j\otimes d_j'$, with distinct basis elements $d_j'$, is a

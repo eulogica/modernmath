@@ -69,7 +69,7 @@ $\mathfrak{m}$ the set of its infinitesimal elements, and let $x,y\in F$.
    an ideal of $\mathcal{O}$.
 1. If $x\neq0$, then $x$ is infinite if and only if $x^{-1}$ is infinitesimal. Hence,
    for every $x\neq0$, $x\in\mathcal{O}$ or $x^{-1}\in\mathcal{O}$, so that $\mathcal{O}$
-   is a valuation ring of $F$; the units of $\mathcal{O}$ are its elements that are not
+   is a valuation ring of $F$ ({prf:ref}`def-valuation-ring`); the units of $\mathcal{O}$ are its elements that are not
    infinitesimal, and $\mathfrak{m}$ is the unique maximal ideal of $\mathcal{O}$.
 1. If $x$ is infinite and $y$ is not infinitesimal, then $xy$ is infinite. If $x$ is
    infinitesimal and $y$ is not infinitesimal, then $x/y$ is infinitesimal. If $x$ is

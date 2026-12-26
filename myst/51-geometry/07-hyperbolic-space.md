@@ -101,6 +101,8 @@ $$
 $$
 :::
 
+The map $\sigma_{a,r}$ is the restriction to $\mathbb{H}^n$ of the inversion of $\mathbb{R}^n$ in the sphere with the centre $(a,0)$ and the radius $r$ ({prf:ref}`def-sphere-inversion`).
+
 :::{prf:proposition} Similarities and inversions preserve the distance
 :label: prop-hyperbolic-space-similarities
 

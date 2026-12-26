@@ -52,9 +52,11 @@ $\sum_{i\in I}t_i$ is the supremum of the finite partial sums
 $\sum_{i\in F}t_i$, $F\subseteq I$ finite. Cardinal numbers are compared using the
 axiom of choice, so that $\kappa\cdot\aleph_0=\kappa$ for every infinite cardinal
 $\kappa$. The algebraic tensor product $V\otimes W$ of vector spaces $V$ and $W$
-over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for every
+over $\mathbb{F}$ ({prf:ref}`def-tensor-product-of-modules`) is spanned by the
+elementary tensors $v\otimes w$, and for every
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
-linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
+linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$
+({prf:ref}`thm-tensor-product-universal-property`).
 
 (sec-inner-products)=
 ## Inner products and norms
