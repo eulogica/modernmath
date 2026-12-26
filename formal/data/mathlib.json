@@ -13441,6 +13441,14 @@
    "start": 324,
    "kind": "instance"
   },
+  "ContMDiffOn": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 200,
+   "end": 201,
+   "start": 192,
+   "kind": "def"
+  },
   "ContMDiffSection": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
    "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
@@ -41784,6 +41792,14 @@
    "end": 137,
    "start": 131,
    "kind": "lemma"
+  },
+  "IsRiemannianManifold": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 80,
+   "end": 81,
+   "start": 71,
+   "kind": "class"
   },
   "IsRightContinuous.separableSpace_range": {
    "file": "Mathlib/Topology/Order/Cadlag.lean",
@@ -98855,6 +98871,14 @@
    "start": 406,
    "kind": "lemma"
   },
+  "complete_of_compact": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 743,
+   "end": 745,
+   "start": 742,
+   "kind": "instance"
+  },
   "complete_of_proper": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
    "module": "Mathlib.Topology.MetricSpace.ProperSpace",
@@ -107793,6 +107817,14 @@
    "line": 337,
    "end": 342,
    "start": 335,
+   "kind": "def"
+  },
+  "mfderivWithin": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Defs",
+   "line": 326,
+   "end": 331,
+   "start": 323,
    "kind": "def"
   },
   "mfderiv_comp": {
