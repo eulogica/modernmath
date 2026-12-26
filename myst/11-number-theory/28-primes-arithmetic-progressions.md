@@ -168,7 +168,7 @@ $-\frac{L'(s,\chi_0)}{L(s,\chi_0)}=\frac1{s-1}-\frac{g_0'(s)}{g_0(s)}$. So by (1
 $h=-\frac1{\varphi(N)}\bigl(\frac{g_0'}{g_0}+\sum_{\chi\neq\chi_0}\overline{\chi(a)}\frac{g_\chi'}{g_\chi}\bigr)$.
 :::
 
-:::{prf:theorem} Dirichlet's theorem
+:::{prf:theorem} Dirichlet's theorem on primes in arithmetic progressions
 :label: thm-dirichlet-primes
 
 Let $N$ be a positive integer, and let $a$ be an integer that is coprime to $N$.
