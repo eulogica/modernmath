@@ -221,7 +221,7 @@ So for $j\in K$ with $j\neq0,1728$ the isomorphism classes over $K$ of the ellip
 \end{theorem}
 
 \begin{proof}
-\uses{thm:weierstrass-normal-forms, prop:j-invariant-normal-forms, prop:j-invariant-invariance, prop:weierstrass-change-group, thm:elliptic-curve-given-j}
+\uses{thm:weierstrass-normal-forms, prop:j-invariant-normal-forms, prop:j-invariant-invariance, prop:weierstrass-change-group, thm:elliptic-curve-given-j, thm:j-invariant-classification}
 (1) Let $w$ be a square root of $d$ in an extension field of $K$. The coefficients of $E_d$ are $w^ia_i$. So the change of variables $(w^{-1},0,0,0)$ takes $E$ to $E_d$, and Proposition~\ref{prop:j-invariant-invariance}(1) gives the first statement. The discriminant is $w^{12}\Delta=d^6\Delta$. If $u\in L$ and $u^2=d/d'$, then $(u,0,0,0)$ takes $E_d$ to
 $E_{d'}$, because $u^{-2}d=d'$.
 
@@ -238,7 +238,7 @@ By Theorem~\ref{thm:elliptic-curve-given-j} and Theorem~\ref{thm:weierstrass-nor
 \end{proof}
 
 \begin{example}[Curves with the same $j$-invariant]\label{ex:j-invariant}
-\uses{thm:elliptic-curve-automorphisms, thm:quadratic-twists, thm:j-invariant-classification}
+\uses{thm:elliptic-curve-automorphisms, thm:quadratic-twists, thm:j-invariant-classification, ex:weierstrass-equations}
 (1) The elliptic curve $y^2+y=x^3-x$ over $\mathbb{Q}$ has $c_4=48$ and $\Delta=37$ by Example~\ref{ex:weierstrass-equations}(1). So its $j$-invariant is $48^3/37=110592/37$.
 
 (2) Let $B,B'\in\mathbb{Q}^\times$. The curves $y^2=x^3+B$ and $y^2=x^3+B'$ have the $j$-invariant $0$. As in the proof of Theorem~\ref{thm:elliptic-curve-automorphisms}(2), a change of variables between them has the form $(u,0,0,0)$. So they are isomorphic over $\mathbb{Q}$ if and only if $B/B'$ is a sixth power in $\mathbb{Q}$. In particular $y^2=x^3+1$ and

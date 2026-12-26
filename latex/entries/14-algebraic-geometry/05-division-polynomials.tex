@@ -275,7 +275,7 @@ q_{2n+1}&=(\varphi q'-\varphi'q)^2,\\
 \end{corollary}
 
 \begin{proof}
-\uses{thm:division-polynomials-relations, lem:weierstrass-first-coordinates}
+\uses{thm:division-polynomials-relations, lem:weierstrass-first-coordinates, lem:generic-point-multiples}
 As we have seen before Lemma~\ref{lem:generic-point-multiples}, it suffices to prove these equations in $\mathcal K$ for the equation $\mathcal E$. We write $\psi_n$ for $\psi_n(\gamma)$. By Theorem~\ref{thm:division-polynomials-relations}(1) $x_n=\varphi_n/q_n$ and $q_n=\psi_n^2\neq0$.
 
 We show first that $q_{2n}=D(x_n)\,q_n^4$. For $n=1$ this is clear. For $n\geq2$ we use Theorem~\ref{thm:division-polynomials-relations}(2) for the pairs $(2n,1)$, $(n+1,n)$, $(n,n-1)$, and $(n,1)$. It gives
@@ -345,7 +345,7 @@ constant, but its degree is $n^2\geq1$.
 \end{proof}
 
 \begin{example}[Division polynomials]\label{ex:division-polynomials}
-\uses{thm:division-polynomials-multiples, thm:division-polynomials-relations}
+\uses{thm:division-polynomials-multiples, thm:division-polynomials-relations, lem:weierstrass-first-coordinates, ex:weierstrass-group-law}
 (1) For the equation $y^2=x^3+Ax+B$ we have $b_2=0$, $b_4=2A$, $b_6=4B$, and $b_8=-A^2$. So
 \begin{align*}
 \psi_2&=2y,\\
