@@ -166624,6 +166624,7 @@
   "kind": "theorem",
   "line": 148,
   "labels": [
+   "prop:clifford-exterior-isomorphism",
    "thm:clifford-algebra-basis"
   ],
   "sha256": null,
@@ -166664,7 +166665,21 @@
   "kind": "theorem",
   "line": 109,
   "labels": [
+   "prop:clifford-exterior-isomorphism",
    "thm:clifford-algebra-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CliffordAlgebra.ι_injective_of_free",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:clifford-exterior-isomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -193300,12 +193315,39 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.spinAction",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
+  "kind": "def",
+  "line": 256,
+  "labels": [
+   "cor:clifford-algebra-hyperbolic-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.spinAction_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Spin/Representation.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "cor:clifford-algebra-hyperbolic-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.spinAction_ι_contract",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
   "kind": "theorem",
   "line": 276,
   "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
   ],
   "sha256": null,
@@ -193319,6 +193361,7 @@
   "kind": "theorem",
   "line": 270,
   "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
   ],
   "sha256": null,

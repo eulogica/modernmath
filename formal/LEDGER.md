@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12585 | 2239 | 0 | 14824 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12585 | 2242 | 0 | 14827 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -12765,10 +12765,11 @@ group.
 | `CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types` | Tau Ceti | instance | `TauCeti/CategoryTheory/Sites/EpiMono.lean`, line 136 | `prop:topos-properties` | Tau Ceti |  |
 | `ChainComplex.projective_cycles_of_projective_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 452 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `CliffordAlgebra.basis_eq_prod_map_sort` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/OrthogonalBasis.lean`, line 138 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
-| `CliffordAlgebra.finrank_eq_two_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean`, line 148 | `thm:clifford-algebra-basis` | Tau Ceti |  |
+| `CliffordAlgebra.finrank_eq_two_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean`, line 148 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
 | `CliffordAlgebra.finrank_evenOdd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean`, line 301 | `thm:clifford-algebra-basis` | Tau Ceti |  |
 | `CliffordAlgebra.instFree` | Tau Ceti | instance | `TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean`, line 130 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
-| `CliffordAlgebra.span_prod_map_ι_sublist_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Monomials.lean`, line 109 | `thm:clifford-algebra-basis` | Tau Ceti |  |
+| `CliffordAlgebra.span_prod_map_ι_sublist_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Monomials.lean`, line 109 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
+| `CliffordAlgebra.ι_injective_of_free` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Basic.lean`, line 268 | `prop:clifford-exterior-isomorphism` | Tau Ceti |  |
 | `CochainComplex.quasiIso_iff_acyclic_mappingCone` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 597 | `prop:mapping-cone` | Tau Ceti |  |
 | `Complex.fderiv_conj_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RealDeriv.lean`, line 93 | `ex:conjugation-not-holomorphic` | Tau Ceti |  |
 | `Complex.hasDerivAt_tsum_of_summable_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/IteratedDeriv.lean`, line 225 | `cor:holomorphic-series` | Tau Ceti |  |
@@ -14809,8 +14810,10 @@ group.
 | `TauCeti.smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 220 | `thm:dirichlet-domain-half-planes`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.smul_mem_thickPart_iff` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 65 | `def:kleinian-thick-part`, `def:thick-part` | Tau Ceti |  |
 | `TauCeti.soThreeEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 140 | `ex:cross-product` | Tau Ceti |  |
-| `TauCeti.spinAction_ι_contract` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 276 | `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
-| `TauCeti.spinAction_ι_wedge` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 270 | `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
+| `TauCeti.spinAction` | Tau Ceti | def | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 256 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
+| `TauCeti.spinAction_surjective` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Representation.lean`, line 111 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
+| `TauCeti.spinAction_ι_contract` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 276 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
+| `TauCeti.spinAction_ι_wedge` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 270 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangularIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.subsingleton_singularHomology_of_isEmpty_homologicalOrientation` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/TopHomology.lean`, line 77 | `thm:fundamental-class` | Tau Ceti |  |

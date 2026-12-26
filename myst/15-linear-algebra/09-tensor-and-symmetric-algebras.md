@@ -250,19 +250,17 @@ commutative algebras. Free algebras and polynomial rings are obtained from the t
 the section *Tensor Algebra* of Chapter B-5 of the book of Rotman (pp. 556–559 of
 {cite}`Rotman2015`). Lang and Rowen (Section 1.9 of {cite}`Rowen1991`) consider gradings by a
 monoid. The formulas for extension of scalars and for the symmetric algebra of a direct sum are in
-Section A2.3 of the book of Eisenbud {cite:p}`Eisenbud1995`. The places named here do not say who
-first considered the tensor algebra or the symmetric algebra of a module, and no other source that
-says it was found.
+Section A2.3 of the book of Eisenbud {cite:p}`Eisenbud1995`.
 
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directories `Mathlib/LinearAlgebra` and
 `Mathlib/RingTheory/GradedAlgebra`. Graded algebras are in `Basic` (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and
 Fangming Li) of the second directory. The tensor algebra is in `TensorAlgebra/Basic` (by Adam Topaz), where it is defined as a
-quotient of a free algebra; the functor $M\mapsto T(M)$ is in `Mathlib/Algebra/Category/AlgCat/TensorAlgebra` (by Christian
-Merten). Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
+quotient of a free algebra. Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
 `Grading`, `ToTensorPower`, and `Basis` (by Eric Wieser) of the same folder, and the basis of a tensor power is in
-`PiTensorProduct/Basis` (by Daniel Morrison and Sophie Morel). The symmetric algebra is in the files `Basic` and
+`PiTensorProduct/Basis` (by Daniel Morrison and Sophie Morel). The functor $M\mapsto T(M)$ is in
+`Mathlib/Algebra/Category/AlgCat/TensorAlgebra` (by Christian Merten). The symmetric algebra is in the files `Basic` and
 `Basis` of the folder `SymmetricAlgebra` (by Raphael Douglas Giles, Zhixuan Dai, Zhenyan Fu, Yiming Fu, Jingting Wang, and
 Eric Wieser), and the symmetric powers in `TensorPower/Symmetric` (by Kenny Lau).
 

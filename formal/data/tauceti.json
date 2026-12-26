@@ -438,6 +438,14 @@
    "start": 108,
    "kind": "theorem"
   },
+  "CliffordAlgebra.ι_injective_of_free": {
+   "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.CliffordAlgebra.Basic",
+   "line": 268,
+   "end": 269,
+   "start": 267,
+   "kind": "theorem"
+  },
   "CochainComplex.quasiIso_iff_acyclic_mappingCone": {
    "file": "TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean",
    "module": "TauCeti.Algebra.Homology.HomotopyCategory.MappingCone",
@@ -16757,6 +16765,22 @@
    "end": 157,
    "start": 136,
    "kind": "def"
+  },
+  "TauCeti.spinAction": {
+   "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
+   "module": "TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction",
+   "line": 256,
+   "end": 259,
+   "start": 246,
+   "kind": "def"
+  },
+  "TauCeti.spinAction_surjective": {
+   "file": "TauCeti/RepresentationTheory/Spin/Representation.lean",
+   "module": "TauCeti.RepresentationTheory.Spin.Representation",
+   "line": 111,
+   "end": 129,
+   "start": 109,
+   "kind": "theorem"
   },
   "TauCeti.spinAction_ι_contract": {
    "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",

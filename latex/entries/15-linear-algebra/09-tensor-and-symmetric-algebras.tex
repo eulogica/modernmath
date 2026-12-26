@@ -252,18 +252,17 @@ algebras as quotients of tensor algebras. Lang describes the symmetric powers by
 and Jacobson the symmetric algebra by its universal property for maps into commutative algebras. Free algebras and polynomial rings are
 obtained from the tensor algebra in the section \emph{Tensor Algebra} of Chapter~B-5 of the book of Rotman \cite[pp.~556--559]{Rotman2015}.
 Lang and Rowen \cite[Section~1.9]{Rowen1991} consider gradings by a monoid. The formulas for extension of scalars and for the symmetric
-algebra of a direct sum are in Section~A2.3 of the book of Eisenbud \cite{Eisenbud1995}. The places named here do not say who
-first considered the tensor algebra or the symmetric algebra of a module, and no other source that says it was found.
+algebra of a direct sum are in Section~A2.3 of the book of Eisenbud \cite{Eisenbud1995}.
 
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directories \nolinkurl{Mathlib/LinearAlgebra} and
 \nolinkurl{Mathlib/RingTheory/GradedAlgebra}. Graded algebras are in \texttt{Basic} (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and
 Fangming Li) of the second directory. The tensor algebra is in \nolinkurl{TensorAlgebra/Basic} (by Adam Topaz), where it is defined as a
-quotient of a free algebra; the functor $M\mapsto T(M)$ is in \nolinkurl{Mathlib/Algebra/Category/AlgCat/TensorAlgebra} (by Christian
-Merten). Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
+quotient of a free algebra. Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
 \texttt{Grading}, \texttt{ToTensorPower}, and \texttt{Basis} (by Eric Wieser) of the same folder, and the basis of a tensor power is in
-\nolinkurl{PiTensorProduct/Basis} (by Daniel Morrison and Sophie Morel). The symmetric algebra is in the files \texttt{Basic} and
+\nolinkurl{PiTensorProduct/Basis} (by Daniel Morrison and Sophie Morel). The functor $M\mapsto T(M)$ is in
+\nolinkurl{Mathlib/Algebra/Category/AlgCat/TensorAlgebra} (by Christian Merten). The symmetric algebra is in the files \texttt{Basic} and
 \texttt{Basis} of the folder \texttt{SymmetricAlgebra} (by Raphael Douglas Giles, Zhixuan Dai, Zhenyan Fu, Yiming Fu, Jingting Wang, and
 Eric Wieser), and the symmetric powers in \nolinkurl{TensorPower/Symmetric} (by Kenny Lau).
 

@@ -398,10 +398,9 @@ segments two factors can be interchanged only with a change of the sign, and a p
 its factors are dependent (§§ 32 to 37 of {cite}`Grassmann1844`). In the second version of the
 theory, of 1862, he gives the rule for linear expressions: the product of $n$ linear combinations
 of $n$ quantities is the determinant of the coefficients times the product of the quantities (No.
-63 of {cite}`Grassmann1862`). The product of $m$ linear combinations of $n$ quantities is a linear
-combination of the products of $m$ of the quantities, and its coefficients are minors (No. 65 of
-{cite}`Grassmann1862`), as in {prf:ref}`prop-minors-exterior-power`(1). If the quantities are
-linearly independent, then so are these products (No. 69 of {cite}`Grassmann1862`), as in
+63 of {cite}`Grassmann1862`). The product of $m$ linear combinations of
+$n$ linearly independent quantities is a linear combination of the products of $m$ of the quantities, and its coefficients are minors (No. 65 of {cite}`Grassmann1862`), as in {prf:ref}`prop-minors-exterior-power`(1).
+The products of $m$ of the quantities are themselves linearly independent (No. 69 of {cite}`Grassmann1862`), as in
 {prf:ref}`thm-exterior-power-basis`. He proves that a product is zero if and only if its factors
 are linearly dependent and that two nonzero products are proportional if and only if they belong
 to the same subspace (Nos. 61, 66, and 70 of {cite}`Grassmann1862`). This is

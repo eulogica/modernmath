@@ -1257,7 +1257,7 @@ prop:dual-of-tensor-product:
 prop:kronecker-product:
   - decl: [TensorProduct.toMatrix_map, Matrix.kroneckerMap_apply,
       LinearMap.trace_tensorProduct', Matrix.trace_kronecker]
-    match: general
+    match: same
     note: >-
       The first two declarations are (1), and the others give (2).
     checked: 2026-12-26
@@ -1784,13 +1784,18 @@ prop:clifford-exterior-isomorphism:
       module with a bilinear form B with B(x, x) = Q(x). That the elements e_H
       form a basis was not found.
     checked: 2026-12-26
-  - decl: [CliffordAlgebra.instFree, CliffordAlgebra.basis_eq_prod_map_sort]
+  - decl: [CliffordAlgebra.instFree, CliffordAlgebra.ι_injective_of_free,
+      CliffordAlgebra.span_prod_map_ι_sublist_eq_top,
+      CliffordAlgebra.finrank_eq_two_pow,
+      CliffordAlgebra.basis_eq_prod_map_sort]
     source: tauceti
     match: partial
     note: >-
-      For a module with a finite or infinite basis the module Cl(Q) is free.
-      The second declaration is (3) if 2 is a unit and the basis of M is
-      orthogonal.
+      For every free module M the module Cl(Q) is free and ι is injective. If
+      the basis of M has n elements, then the elements e_H generate Cl(Q),
+      which is free of rank 2ⁿ over a nontrivial ring, so they form a basis.
+      For an infinite basis the last declaration gives (3) if 2 is a unit and
+      the basis of M is orthogonal.
     checked: 2026-12-26
 
 ex:clifford-algebras-rank-one:
@@ -1858,8 +1863,9 @@ prop:even-clifford-algebra:
     note: >-
       The case a = −1, for modules over commutative rings. The second
       declaration identifies the Clifford algebra of −x² − y² with the
-      quaternions, so the two give the statement on ℝ³. The case of a general
-      a was not found.
+      quaternions, so the two give the statement on ℝ³. The value of the first
+      one at x is the value of the page at −x. The case of a general a was not
+      found.
     checked: 2026-12-26
   - decl: [TauCeti.CliffordAlgebra.evenProdSMulSqEquiv,
       TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι,
@@ -1895,12 +1901,18 @@ thm:clifford-algebra-hyperbolic:
     checked: 2026-12-26
 
 cor:clifford-algebra-hyperbolic-ring:
-  - decl: [TauCeti.SpinPolarizationData.hyperbolic,
+  - decl: [TauCeti.SpinPolarizationData.hyperbolic, TauCeti.spinAction,
+      TauCeti.spinAction_ι_wedge, TauCeti.spinAction_ι_contract,
+      TauCeti.spinAction_surjective,
       TauCeti.SpinPolarizationData.cliffordEquivEnd,
       TauCeti.SpinPolarizationData.cliffordEquivEnd_apply,
       TauCeti.SpinPolarizationData.cliffordEquivMatrix]
     source: tauceti
     match: partial
     note: >-
-      The case in which R is a field.
+      The first five declarations give the homomorphism with the values of the
+      page over every commutative ring, and that it is surjective. The last
+      three say that it is an isomorphism, and give the matrices, if R is a
+      field. In general this follows, since both sides are free modules of the
+      same finite rank.
     checked: 2026-12-26

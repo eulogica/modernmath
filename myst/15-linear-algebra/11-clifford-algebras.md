@@ -143,7 +143,8 @@ $\operatorname{Cl}(Q)$ is the direct sum of these modules. For $n\geq1$ the map 
 removes it if it is, is a bijection between the even and the odd subsets of $\{1,\dots,n\}$. So there are $2^{n-1}$ of each kind.
 :::
 
-The map $\sigma$ in this proof is an isomorphism, also for modules with an infinite basis.
+The map $\sigma$ in this proof is an isomorphism, also for modules with an infinite basis. For a finite basis part (3) of the following
+proposition is {prf:ref}`thm-clifford-algebra-basis`(1).
 
 :::{prf:proposition} Clifford algebra and exterior algebra
 :label: prop-clifford-exterior-isomorphism
@@ -397,11 +398,15 @@ theorem in the latter book starts from an orthogonal basis of the space (Lemma 5
 {cite}`Voight2021`), and Lang and Jacobson, too, prove that the products of the elements of a
 basis are linearly independent for fields of characteristic different from $2$ (Chapter XIX,
 Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`). The proof of
-{prf:ref}`thm-clifford-algebra-basis` needs no such condition, since it uses a bilinear form that
-need not be symmetric. The isomorphism of {prf:ref}`prop-clifford-exterior-isomorphism` is
-constructed in a note of Grinberg for every module with a bilinear form, and the basis for a
+{prf:ref}`thm-clifford-algebra-basis` needs no such condition, since it uses a bilinear
+form that need not be symmetric. According to Jadczyk, the action of the Clifford algebra on the exterior algebra by means of such a form
+is due to Chevalley, who published it in 1954 for vector spaces of finite dimension over any field, and Bourbaki developed it further in
+1959 (p. 3 of the arXiv version of {cite}`Jadczyk2023`). The isomorphism of
+{prf:ref}`prop-clifford-exterior-isomorphism` is constructed in a note of Grinberg for every module with a bilinear form, and the basis for a
 module with a finite basis is there too (Theorems 1 and 2 of {cite}`Grinberg2026`). According to
-him, both statements follow from results in Section 9 of Chapter IX of Bourbaki's *Algèbre*.
+him, both statements follow from results in Section 9 of Chapter IX of Bourbaki's
+*Algèbre*. Jadczyk treats parts (1) and (2) for vector spaces of finite or infinite dimension
+(Section 2.1.1 and Propositions 3.3 and 3.4 of the arXiv version of {cite}`Jadczyk2023`).
 
 The even Clifford algebra is treated in Section 11 of the book of Elman, Karpenko, and Merkurjev,
 which also states that the Clifford algebra of a hyperbolic form is a matrix algebra. The proof of
@@ -432,14 +437,15 @@ from a bilinear form is in `Mathlib/LinearAlgebra/QuadraticForm/Basis` (by Eric 
 The rank of the Clifford algebra of a free module over an arbitrary commutative ring, the real examples $\mathbb{R}\times\mathbb{R}$ and
 $M_2(\mathbb{R})$, the even Clifford algebra for general $a$, and the Clifford algebra of a hyperbolic form were not found in Mathlib, but
 they are in Tau Ceti (by the Tau Ceti contributors). In the directory `TauCeti/LinearAlgebra/CliffordAlgebra` they are in the
-files `Dimension.lean`, `Monomials.lean`, `OrthogonalBasis.lean`, `RealForm/Basic.lean`,
-`RealForm/Pauli.lean`, and `Even/Scaling.lean`. The hyperbolic form is in
-`TauCeti/RepresentationTheory/Spin`, in the files `Polarization/Hyperbolic.lean`,
-`Polarization/CliffordAction.lean`, and `Structure.lean`, which treat all forms with a decomposition into two subspaces
-of this kind, over fields. The degrees of a graded tensor product are in `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`.
+files `Basic.lean`, `Dimension.lean`, `Monomials.lean`, `OrthogonalBasis.lean`, `RealForm/Basic.lean`,
+`RealForm/Pauli.lean`, and `Even/Scaling.lean`. The files on hyperbolic forms are in
+`TauCeti/RepresentationTheory/Spin`. The homomorphism of {prf:ref}`cor-clifford-algebra-hyperbolic-ring`, and that it is
+surjective, are in `Polarization/Hyperbolic.lean`, `Polarization/CliffordAction.lean`, and
+`Representation.lean`, over commutative rings, and the isomorphism is in `Structure.lean`, over fields. These files treat all forms
+with a decomposition into two summands of this kind. The degrees of a graded tensor product are in `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`.
 In Tau Ceti the elements $e_H$ of an orthogonal basis, finite or infinite, form a basis of the Clifford algebra if $2$ is a unit. The
 isomorphism with $R[X]/(X^2-a)$ in {prf:ref}`ex-clifford-algebras-rank-one` and {prf:ref}`prop-clifford-exterior-isomorphism`(3)
-without these two conditions were found in neither of them. That the map $R\to\operatorname{Cl}(Q)$ need not be injective, as in
+for an infinite basis without these two conditions were found in neither of them. That the map $R\to\operatorname{Cl}(Q)$ need not be injective, as in
 {prf:ref}`ex-clifford-algebra-not-injective`, is shown outside the library itself, in the file
 `Counterexamples/CliffordAlgebraNotInjective.lean` of the repository of Mathlib (by Eric Wieser), with another ring and another
 module, after an answer of Darij Grinberg on the website MathOverflow.

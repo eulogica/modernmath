@@ -277,7 +277,8 @@ Morrison and Eric Wieser). Extension of scalars is in the files `Tower` (by Kim 
 `Mathlib/Algebra/Category/ModuleCat/ChangeOfRings` (by Jujian Zhang). The coproduct of commutative algebras is in
 `Mathlib/Algebra/Category/CommAlgCat/Monoidal` (by Yaël Dillies, Christian Merten, Michał Mrugała, and Andrew Yang).
 
-{prf:ref}`ex-tensor-products-of-fields` was not found in Mathlib, but it is in Tau Ceti (by the Tau Ceti contributors). The first part is
+{prf:ref}`ex-tensor-products-of-fields` was not found in Mathlib, but the
+larger part of it is in Tau Ceti (by the Tau Ceti contributors). The first part is
 in `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, the example with nilpotent elements in `Reduced` and
 `IsDomain` of the folder `TauCeti/RingTheory/TensorProduct`, and $\mathbb{C}\otimes\mathbb{H}$ in
 `TauCeti/Algebra/CentralSimple/Quaternion.lean`. Real forms of complex vector spaces, as in
