@@ -317,7 +317,8 @@ uniform convergence in angular regions to Cahen (Chapter II, pp. 3–4 of {cite}
 {prf:ref}`thm-landau-dirichlet-series` was proved for Dirichlet series by Landau, in a paper of
 1905 on a theorem of Chebyshev. He writes that Vivanti stated the corresponding theorem on power
 series in 1893, and that Pringsheim published a proof at about the same time (pp. 534 and 536 of
-{cite}`Landau1905`). The proof given here is the one in the tract of Hardy and Riesz (Chapter II,
+{cite}`Landau1905`). He adds that, as far as he knows, the theorem on Dirichlet series has not been
+stated or used before (p. 537 of {cite}`Landau1905`). The proof given here is the one in the tract of Hardy and Riesz (Chapter II,
 Theorem 10 of {cite}`HardyRiesz1915`).
 
 The book of Serre develops the part of the theory of Dirichlet series and Euler products that the

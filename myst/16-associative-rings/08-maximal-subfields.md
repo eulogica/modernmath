@@ -35,7 +35,7 @@ has finite order. With $k=\mathbb{Q}(t)$ and $\sigma(t)=2t$, for instance, $D$ i
 :label: thm-tensor-division
 
 Let $D$ and $D'$ be algebras over a field $F$ with $F=Z(D)$, and
-$R=D\otimes_FD'$. Then the centraliser of $D=D\otimes1$ in $R$ is
+$R=D\otimes_FD'$ ({prf:ref}`def-tensor-product-of-algebras`). Then the centraliser of $D=D\otimes1$ in $R$ is
 $D'=1\otimes D'$, and $Z(R)=Z(D')$. If $D$ and $D'$ are division algebras,
 then $R$ is a simple $F$-algebra, which is artinian if $\dim_FD'<\infty$.
 :::

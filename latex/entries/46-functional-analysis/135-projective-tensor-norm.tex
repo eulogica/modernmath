@@ -20,13 +20,14 @@ This page contains the following statements.
 \end{itemize}
 
 Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, $n\geq1$, and all spaces are normed spaces over $\mathbb{F}$. The algebraic
-tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. It is spanned by the \emph{elementary tensors}
+tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=2$ it is the tensor product of
+Definition~\ref{def:tensor-product-of-modules}, and for larger $n$ it is an iterated one. It is spanned by the \emph{elementary tensors}
 $x_1\otimes\dots\otimes x_n$. For every multilinear map $f\colon E_1\times\dots\times E_n\to F$ there is a unique linear map
 $\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$. The space
 $L(E_1,\dots,E_n;F)$ of bounded multilinear maps and its norm are those of Definition~\ref{def:bounded-multilinear-map}.
 
 \begin{definition}[Projective norm]\label{def:projective-tensor-norm}
-\uses{def:normed-space}
+\uses{def:normed-space, def:tensor-product-of-modules}
 \source{\cite[Definition~43.3 and Proposition~43.1]{Treves1967}; \cite[Section~A.1, p.~438]{Pisier2020}; \cite[2.3]{Floret1997}; \cite[Definition~2.5, p.~36]{Schatten1950} for $n=2$}
 Let $E_1,\dots,E_n$ be normed spaces. The \emph{projective norm} of $u\in E_1\otimes\dots\otimes E_n$ is
 \[

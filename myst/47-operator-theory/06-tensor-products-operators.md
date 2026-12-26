@@ -32,7 +32,8 @@ $S\otimes T$ satisfy no linear relations beyond those of the algebraic tensor pr
 The conventions of [](#sec-hilbert-spaces) and [](#sec-hilbert-space-operators) hold:
 $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, inner products are linear in the first variable, and
 $B(H,K)$ is the space of bounded operators between Hilbert spaces $H$ and $K$, with $B(H)=B(H,H)$.
-On this page $H\odot K$ is the algebraic tensor product of the vector spaces $H$ and $K$, for which
+On this page $H\odot K$ is the algebraic tensor product of the vector spaces $H$ and $K$
+({prf:ref}`def-tensor-product-of-modules`), for which
 [](#sec-hilbert-spaces) writes $H\otimes K$, and $H\otimes K$ is the Hilbert space that
 completes it. The tensor products of von Neumann algebras
 ({prf:ref}`def-vn-tensor-product`) act on these spaces.

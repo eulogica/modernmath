@@ -20,7 +20,8 @@ This page contains the following statements.
 * {prf:ref}`thm-projective-tensor-l1`: tensor products with $\ell^1$-sums.
 
 Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, $n\geq1$, and all spaces are normed spaces over $\mathbb{F}$. The algebraic
-tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. It is spanned by the *elementary tensors*
+tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=2$ it is the tensor product of
+{prf:ref}`def-tensor-product-of-modules`, and for larger $n$ it is an iterated one. It is spanned by the *elementary tensors*
 $x_1\otimes\dots\otimes x_n$. For every multilinear map $f\colon E_1\times\dots\times E_n\to F$ there is a unique linear map
 $\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$. The space
 $L(E_1,\dots,E_n;F)$ of bounded multilinear maps and its norm are those of {prf:ref}`def-bounded-multilinear-map`.

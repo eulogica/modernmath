@@ -40,7 +40,7 @@ For $\operatorname{Re}s>1$ let
 $$
 L(s,\chi)=\sum_{n=1}^\infty\chi(n)\,n^{-s}.
 $$
-This function, together with its extensions to larger domains ({prf:ref}`thm-dirichlet-l-function-continuation`
+This function, together with its extensions to larger domains (see also {prf:ref}`thm-dirichlet-l-function-continuation`
 and {prf:ref}`thm-l-function-functional-equation`), is the *Dirichlet $L$-function* of $\chi$. For $N=1$ it is the *Riemann zeta function*
 $\zeta(s)=\sum_{n=1}^\infty n^{-s}$.
 :::
