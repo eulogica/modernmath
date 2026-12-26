@@ -265,17 +265,19 @@ module categories.
 [Group theory and generalizations](#sec-about-group-theory) treats
 group actions, with the orbit–stabiliser theorem and the class equation; primitive permutation
 groups, with the simplicity of the alternating groups of degree at least $5$; Sylow's theorems
-on finite groups; and solvable and nilpotent groups, with the Jordan–Hölder theorem. It treats
+on finite groups; and solvable and nilpotent groups, with the Jordan–Hölder theorem. For
+finite groups it treats their representations, with the group algebra and the averaging onto
+the invariant vectors, and the characters of their finite-dimensional complex representations,
+with the orthogonality relations and the criterion for irreducibility. It also treats
 automorphism groups of countable structures, profinite groups, groups acting on trees, and
 one-sided orders on groups: the criteria for their existence, their realisation by actions on
 the real line, Conradian orders, and spaces of orders. Further pages treat generators and
 relations, with Schreier's lemma and finitely presented groups; small cancellation;
 quasi-isometries; hyperbolic and acylindrically hyperbolic groups; Cayley graphs, with their
 word metrics; the growth of groups; and Coxeter groups, with the exchange property and their
-geometric representation. The area treats the homology and cohomology of groups,
-with bounded cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the
-classification of finitely generated groups and of countable abelian groups by Borel
-reducibility.
+geometric representation. The area treats the homology and cohomology of groups, with bounded
+cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the classification of
+finitely generated groups and of countable abelian groups by Borel reducibility.
 
 [Topological groups, Lie groups](#sec-about-topological-groups) studies groups
 with a topology in which their operations are continuous. It treats
@@ -332,7 +334,14 @@ positive linear functionals on the continuous functions with compact support on 
 compact Hausdorff space are the integrals with respect to the regular Borel measures; Haar
 measure on locally compact groups; Hausdorff measures and the Hausdorff dimension; volumes in
 finite-dimensional spaces, with the volumes of balls; the covering theorems of Vitali and
-Besicovitch; and the differentiation of measures, with Lebesgue's density theorem.
+Besicovitch; and the differentiation of measures, with Lebesgue's density theorem. Further
+pages treat spaces of measures: the weak convergence of finite Borel measures, with the
+portmanteau theorem; tight sets of probability measures, with Prokhorov's theorem, by which a
+set of probability measures on a Polish space is tight if and only if its closure in the space
+of probability measures, with the topology of weak convergence, is compact; the Lévy–Prokhorov
+metric, with the theorem that the probability measures on a Polish space form a Polish space;
+and the measurable space of all measures on a measurable space, with the Giry monad of
+probability measures.
 
 [Functions of a complex variable](#sec-about-complex-variable) treats holomorphic functions,
 with the Cauchy–Riemann equations and power series; Cauchy's integral theorem and integral
@@ -508,7 +517,10 @@ to finite complexes; homotopy equivalences and contractible spaces; homotopy gro
 complexes, with the contractibility of the unitary group of an infinite-dimensional separable
 Hilbert space; the fundamental groupoid; the fundamental group, with simply connected spaces;
 loop spaces and H-spaces; the fundamental group of the circle, with winding numbers; fibre
-bundles; and vector bundles.
+bundles; and vector bundles. It also treats the simplex category, with the face and degeneracy
+operators of simplicial objects; and the skeleta of simplicial sets, with the Eilenberg–Zilber
+lemma, by which every simplex comes from a unique nondegenerate simplex by a unique monotone
+surjection.
 
 [Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering
@@ -527,7 +539,10 @@ brackets and their integral curves.
 [Probability theory and stochastic processes](#sec-about-probability) treats
 probability spaces, random variables, and independence, with the Borel–Cantelli lemma and
 Kolmogorov's zero-one law. It also treats the conditional expectation given a $\sigma$-algebra,
-with Jensen's inequality.
+with Jensen's inequality. Further pages treat characteristic functions, which determine the
+distributions of random vectors, with Lévy's continuity theorem; and convergence in
+distribution, with its relation to convergence in probability, the continuous mapping theorem,
+Slutsky's theorem, and the criterion by distribution functions.
 
 [Information and communication theory,
 circuits](#sec-about-information-and-communication-theory) treats prefix-free and uniquely
