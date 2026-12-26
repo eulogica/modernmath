@@ -126,7 +126,7 @@ $\varphi^{-1}(\varphi(A_j))=A_j$, and so $\sum_j\|m(A_j)\|\leq|\varphi_*m|(B)$.
 \end{proof}
 
 \begin{definition}[Semivariation]\label{def:semivariation}
-\uses{def:vector-measure, def:variation-of-complex-measure, prop:rules-for-vector-measures}
+\uses{def:vector-measure, def:variation-of-complex-measure, prop:rules-for-vector-measures, def:topological-dual}
 \source{\cite[Definition~I.1.4]{DiestelUhl1977}}
 Let $m$ be a vector measure on $X$ with values in $E$. The \emph{semivariation} of $m$ is the function
 $\|m\|\colon\mathcal{A}\to[0,\infty]$ with
@@ -154,7 +154,7 @@ Let $m$ be a vector measure on $X$ with values in $E$.
 
 \begin{proof}
 \uses{thm:space-of-complex-measures, thm:hahn-banach, thm:uniform-boundedness, thm:variation-of-vector-measures,
-  prop:rules-for-vector-measures, prop:variation-of-complex-measures}
+  prop:rules-for-vector-measures, prop:variation-of-complex-measures, cor:norming-functionals}
 (1) The claims hold for each of the measures $|x^*\circ m|$, and so they hold for the supremum.
 
 (2) By the Hahn--Banach theorem $\|m(B)\|$ is the supremum of $|\langle x^*,m(B)\rangle|\leq|x^*\circ m|(A)$ over the functionals $x^*$ of
