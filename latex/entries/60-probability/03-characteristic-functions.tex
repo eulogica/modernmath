@@ -1,0 +1,346 @@
+\section{Characteristic functions}\label{sec:characteristic-functions}
+
+The characteristic function of a random vector $X$ is the function $t\mapsto\int e^{iX\cdot t}\,dP$. It is the Fourier transform of the
+distribution of $X$, up to the choice of the constants, and it exists for every random vector. It determines the distribution, it turns
+sums of independent random variables into products, and the moments of $X$ are the derivatives of the function at $0$. Convergence in
+distribution amounts to convergence of the characteristic functions at every point, which is the reason for their use in the proofs of
+limit theorems.
+
+This page contains, as its main results, the theorem that a finite measure on a separable Banach space is determined by its characteristic
+function (Theorem~\ref{thm:uniqueness-characteristic-functions}), and Lévy's continuity theorem, which describes weak convergence on
+$\mathbb{R}^d$ by characteristic functions (Theorem~\ref{thm:levy-continuity}).
+
+It also contains the definition (Definition~\ref{def:characteristic-function}) and the rules of calculation
+(Proposition~\ref{prop:rules-for-characteristic-functions}); examples (Example~\ref{ex:characteristic-functions}); the characterisation of
+independence (Corollary~\ref{cor:independence-characteristic-functions}); the derivatives and the Taylor formula
+(Theorem~\ref{thm:derivatives-characteristic-functions}); a bound for the measure of the complement of an interval
+(Proposition~\ref{prop:tail-bound-characteristic-functions}); and the theorem of Cramér and Wold on projections to lines
+(Corollary~\ref{cor:cramer-wold}).
+
+\paragraph{Conventions.} On this page $E$ is a real normed space with the $\sigma$-algebra of its Borel sets, and $E^{*}$ is the space of
+the bounded linear functionals $\ell\colon E\to\mathbb{R}$ with its norm. Measures on $E$ are Borel measures. A random variable with
+values in $E$ is a measurable map $X$ from a probability space $(\Omega,\mathcal{F},P)$ to $E$, and its distribution is the measure
+$X_{*}P$ (Definition~\ref{def:probability-space}). On $\mathbb{R}^d$ we use the inner product $x\cdot t$ and the Euclidean norm $|x|$. The
+point mass at $x$ is $\delta_x$, and $h_{*}\mu$ is the image of the measure $\mu$ under the map $h$. Weak convergence $\mu_n\to\mu$ is
+that of Page~\ref{sec:weak-convergence-of-measures}.
+
+\subsection{Definition and rules}\label{sec:cf-rules}
+
+\begin{definition}[Characteristic functions]\label{def:characteristic-function}
+\uses{def:probability-space, def:normed-space, def:integrable-function, def:hilbert-space}
+\source{\cite[Section~26, p.~342]{Billingsley1995}; \cite[Section~10.3]{Cohn2013}; \cite[285A]{Fremlin2003}}
+Let $\mu$ be a finite measure on $E$. The \emph{characteristic function} of $\mu$ is the function
+\[
+\varphi_\mu\colon E^{*}\to\mathbb{C},\qquad\varphi_\mu(\ell)=\int_Ee^{i\ell(x)}\,d\mu(x).
+\]
+Let $E$ be a real Hilbert space, for example $E=\mathbb{R}^d$. We identify $t\in E$ with the functional $x\mapsto\langle x,t\rangle$. So
+$\varphi_\mu$ is the function on $E$ with
+\[
+\varphi_\mu(t)=\int_Ee^{i\langle x,t\rangle}\,d\mu(x).
+\]
+The \emph{characteristic function} $\varphi_X$ of a random variable $X$ with values in $E$ is the characteristic function of its
+distribution, so that $\varphi_X(\ell)=\int e^{i\ell(X)}\,dP$.
+\end{definition}
+
+If $\mu$ has the density $f\in L^1(\mathbb{R}^d)$ with respect to Lebesgue measure, then $\varphi_\mu(t)=(2\pi)^{d/2}\widehat f(-t)$,
+where $\widehat f$ is the Fourier transform in Definition~\ref{def:fourier-transform}.
+
+\begin{proposition}[Rules for characteristic functions]\label{prop:rules-for-characteristic-functions}
+\uses{def:characteristic-function, def:image-measure, thm:finite-products-of-measures, ex:counting-point-measures}
+\source{\cite[Propositions~10.3.5 and~10.3.9, and Lemma~10.3.6]{Cohn2013} (for $\mathbb{R}^d$);
+  \cite[Section~26, pp.~342--343]{Billingsley1995} (for $\mathbb{R}$)}
+Let $E$ and $F$ be real normed spaces, and let $\mu$ be a finite measure on $E$.
+\begin{enumerate}
+\item The function $\varphi_\mu$ is continuous, and for every $\ell\in E^{*}$
+\[
+\varphi_\mu(0)=\mu(E),\qquad|\varphi_\mu(\ell)|\leq\mu(E),\qquad\varphi_\mu(-\ell)=\overline{\varphi_\mu(\ell)}.
+\]
+\item If $T\colon E\to F$ is a bounded linear map, then $\varphi_{T_{*}\mu}(\ell)=\varphi_\mu(\ell\circ T)$ for every $\ell\in F^{*}$. In
+  particular $\varphi_{\ell_{*}\mu}(s)=\varphi_\mu(s\ell)$ for $\ell\in E^{*}$ and $s\in\mathbb{R}$.
+\item Let $a\in E$, and let $\mu_a$ be the image of $\mu$ under the translation $x\mapsto x+a$. Then
+  $\varphi_{\mu_a}(\ell)=e^{i\ell(a)}\varphi_\mu(\ell)$ for every $\ell\in E^{*}$. Moreover $\varphi_{\delta_a}(\ell)=e^{i\ell(a)}$.
+\item Let $E$ be separable, let $\nu$ be a finite measure on $E$, and let the \emph{convolution} $\mu*\nu$ be the image of $\mu\otimes\nu$
+  under the map $(x,y)\mapsto x+y$. Then $\varphi_{\mu*\nu}=\varphi_\mu\,\varphi_\nu$.
+\item Let $E_1,\dots,E_n$ be separable real normed spaces, and let $\mu_j$ be a finite measure on $E_j$. Every bounded linear functional
+  on $E_1\times\dots\times E_n$ has the form $\ell(x)=\ell_1(x_1)+\dots+\ell_n(x_n)$ with $\ell_j\in E_j^{*}$, and
+\[
+\varphi_{\mu_1\otimes\dots\otimes\mu_n}(\ell)=\varphi_{\mu_1}(\ell_1)\cdots\varphi_{\mu_n}(\ell_n).
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:dominated-convergence, prop:integrable-for-derived-measures, prop:borel-sets-of-products, prop:second-countable,
+  cor:integrals-of-products-of-functions, prop:rules-for-integrable-functions}
+(1) The function $x\mapsto e^{i\ell(x)}$ is continuous with absolute value $1$. This gives the three formulas. If $\ell_n\to\ell$ in
+$E^{*}$, then $e^{i\ell_n(x)}\to e^{i\ell(x)}$ for every $x$, and $\varphi_\mu(\ell_n)\to\varphi_\mu(\ell)$ by the dominated convergence
+theorem.
+
+(2) and (3) These are cases of the formula $\int g\,d(h_{*}\mu)=\int g\circ h\,d\mu$ for image measures.
+
+(5) Separable normed spaces are second countable. So the Borel sets of the product are the members of the product $\sigma$-algebra
+(Proposition~\ref{prop:borel-sets-of-products}(2)), and the product measure is a Borel measure. A functional $\ell$ has the stated form
+with $\ell_j(x_j)=\ell(0,\dots,x_j,\dots,0)$. The function $x\mapsto e^{i\ell(x)}$ is the product of the functions $e^{i\ell_j(x_j)}$, and
+Corollary~\ref{cor:integrals-of-products-of-functions} gives the claim.
+
+(4) By (5) the map $(x,y)\mapsto x+y$ is measurable for the product $\sigma$-algebra, and it is linear. The composite of $\ell$ with it is
+the functional $(x,y)\mapsto\ell(x)+\ell(y)$. So (4) follows from (2) and (5).
+\end{proof}
+
+If $X$ and $Y$ are independent random variables with values in a separable space $E$, then the distribution of $X+Y$ is the convolution of
+the distributions, and by (4) we have $\varphi_{X+Y}=\varphi_X\,\varphi_Y$.
+
+\begin{example}[Three characteristic functions]\label{ex:characteristic-functions}
+\uses{def:characteristic-function, def:weak-topology-on-measures, def:orthonormal-basis}
+\source{\cite[Proposition~10.3.8]{Cohn2013} (item (1) for $d=1$)}
+\begin{enumerate}
+\item The standard Gaussian measure on $\mathbb{R}^d$, with the density $(2\pi)^{-d/2}e^{-|x|^2/2}$, has the characteristic function
+  $e^{-|t|^2/2}$. Its image under the map $x\mapsto a+\sigma x$ with $a\in\mathbb{R}^d$ and $\sigma>0$ has the characteristic function
+  $e^{ia\cdot t-\sigma^2|t|^2/2}$.
+\item Let $\mu_n$ be the measure on $\mathbb{R}$ with the density $\frac1{2n}1_{[-n,n]}$. Then $\varphi_{\mu_n}(t)=\frac{\sin(nt)}{nt}$
+  for $t\neq0$, and $\varphi_{\mu_n}(0)=1$. For $n\to\infty$ these functions converge at every point to the function that is $1$ at $0$
+  and $0$ elsewhere. The sequence $(\mu_n)$ does not converge weakly to a probability measure.
+\item Let $E$ be a separable real Hilbert space with an orthonormal sequence $e_1,e_2,\dots$. The characteristic functions of the point
+  masses $\delta_{e_n}$ converge at every point to that of $\delta_0$, but $\delta_{e_n}$ does not converge weakly to $\delta_0$.
+\end{enumerate}
+\end{example}
+
+\begin{proof}
+\uses{lem:fourier-gaussian, prop:rules-for-characteristic-functions, thm:portmanteau, thm:orthonormal-sets}
+(1) The function $e^{-|x|^2/2}$ is its own Fourier transform (Lemma~\ref{lem:fourier-gaussian}). This gives the first claim, and the
+second one follows from Proposition~\ref{prop:rules-for-characteristic-functions}(2) and~(3).
+
+(2) The formula follows by integration. If $\mu_n\to\mu$ for a probability measure $\mu$, then $\mu((-r,r))\leq\liminf_n\mu_n((-r,r))=0$
+for every $r>0$ by Theorem~\ref{thm:portmanteau}, which is impossible.
+
+(3) We have $\varphi_{\delta_{e_n}}(t)=e^{i\langle e_n,t\rangle}\to1$, because $\langle e_n,t\rangle\to0$ by Bessel's inequality. The
+function $f(x)=\min(\|x\|,1)$ is bounded and continuous with $f(e_n)=1$ and $f(0)=0$.
+\end{proof}
+
+\subsection{Uniqueness and independence}\label{sec:cf-uniqueness}
+
+\begin{theorem}[Uniqueness theorem for characteristic functions]\label{thm:uniqueness-characteristic-functions}
+\uses{def:characteristic-function, def:normed-space, def:separable}
+\origin{\cite[Section~1, pp.~854--855]{Levy1922} (for $E=\mathbb{R}$)}
+\source{\cite[Theorem~26.2]{Billingsley1995} (for $\mathbb{R}$); \cite[Proposition~10.3.11]{Cohn2013} (for $\mathbb{R}^d$);
+  \cite[285M]{Fremlin2003} (for $\mathbb{R}^d$)}
+Let $E$ be a separable real Banach space, and let $\mu$ and $\nu$ be finite measures on $E$. If $\varphi_\mu=\varphi_\nu$, then $\mu=\nu$.
+In particular, if $\ell_{*}\mu=\ell_{*}\nu$ for every $\ell\in E^{*}$, then $\mu=\nu$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:separating-subalgebras, thm:hahn-banach, prop:rules-for-characteristic-functions}
+Let $\mathcal{A}\subseteq C_b(E,\mathbb{C})$ be the set of the finite linear combinations of the functions $x\mapsto e^{i\ell(x)}$ with
+$\ell\in E^{*}$. It is a subalgebra, because $e^{i\ell}e^{im}=e^{i(\ell+m)}$. It contains the constant functions and the complex
+conjugates of its members. It separates the points: if $x\neq y$, there is $\ell\in E^{*}$ with $\ell(x-y)=\|x-y\|$ by the Hahn--Banach
+theorem, and after multiplication of $\ell$ by a suitable real number we have $\ell(x-y)=1$, so that $e^{i\ell(x)}\neq e^{i\ell(y)}$. By
+hypothesis $\int g\,d\mu=\int g\,d\nu$ for every $g\in\mathcal{A}$. The space $E$ is Polish, so $\mu=\nu$ by
+Theorem~\ref{thm:separating-subalgebras}. The last claim follows, because $\varphi_\mu(\ell)=\varphi_{\ell_{*}\mu}(1)$.
+\end{proof}
+
+\begin{corollary}[Independence and characteristic functions]\label{cor:independence-characteristic-functions}
+\uses{def:characteristic-function, def:independence, def:normed-space, def:separable, thm:finite-products-of-measures}
+\source{\cite[Corollary~10.3.12]{Cohn2013} (real random variables); \cite[285I]{Fremlin2003} (real random variables, one implication)}
+Let $E_1,\dots,E_n$ be separable real Banach spaces.
+\begin{enumerate}
+\item Let $\mu_j$ be a finite measure on $E_j$ for every $j$, and let $\xi$ be a finite measure on $E_1\times\dots\times E_n$. Then
+  $\xi=\mu_1\otimes\dots\otimes\mu_n$ if and only if
+\[
+\varphi_\xi(\ell)=\varphi_{\mu_1}(\ell_1)\cdots\varphi_{\mu_n}(\ell_n)
+\]
+  for all $\ell_1\in E_1^{*},\dots,\ell_n\in E_n^{*}$, where $\ell(x)=\ell_1(x_1)+\dots+\ell_n(x_n)$.
+\item Let $X_1,\dots,X_n$ be random variables on one probability space, where $X_j$ has values in $E_j$. They are independent if and only
+  if
+\[
+\int e^{i(\ell_1(X_1)+\dots+\ell_n(X_n))}\,dP=\varphi_{X_1}(\ell_1)\cdots\varphi_{X_n}(\ell_n)
+\]
+  for all $\ell_1\in E_1^{*},\dots,\ell_n\in E_n^{*}$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:uniqueness-characteristic-functions, prop:rules-for-characteristic-functions, prop:borel-sets-of-products,
+  thm:finite-products-of-measures}
+(1) By Proposition~\ref{prop:rules-for-characteristic-functions}(5) the right-hand side is the characteristic function of
+$\mu_1\otimes\dots\otimes\mu_n$. So Theorem~\ref{thm:uniqueness-characteristic-functions} applies.
+
+(2) Let $\mu_j$ be the distribution of $X_j$ and $\xi$ that of $(X_1,\dots,X_n)$. The random variables are independent if and only if
+$P(X_1\in A_1,\dots,X_n\in A_n)=P(X_1\in A_1)\cdots P(X_n\in A_n)$ for all Borel sets $A_j\subseteq E_j$; the formulas for fewer events
+are the cases with $A_j=E_j$ for some $j$. This says that $\xi=\mu_1\otimes\dots\otimes\mu_n$
+(Theorem~\ref{thm:finite-products-of-measures}). Now (1) applies.
+\end{proof}
+
+\subsection{Moments and derivatives}\label{sec:cf-moments}
+
+\begin{theorem}[Derivatives of characteristic functions]\label{thm:derivatives-characteristic-functions}
+\uses{def:characteristic-function, def:frechet-derivative, def:higher-frechet-derivatives, def:hilbert-space, def:separable}
+\source{\cite[Proposition~10.3.7]{Cohn2013} (item (2)); \cite[Lemma~6.9, p.~132]{Kallenberg2021} (item (3));
+  \cite[Section~26, pp.~343--345]{Billingsley1995} (items (2) and (3))}
+Let $n\geq0$ be an integer, and let $\mu$ be a finite measure on a separable real Hilbert space $E$ with $\int\|x\|^n\,d\mu(x)<\infty$.
+\begin{enumerate}
+\item The function $\varphi_\mu\colon E\to\mathbb{C}$ is of class $C^n$, and for $1\leq k\leq n$ its $k$-th derivative at $t\in E$ is the
+  multilinear form
+\[
+D^k\varphi_\mu(t)(y_1,\dots,y_k)=i^k\int\langle x,y_1\rangle\cdots\langle x,y_k\rangle\,e^{i\langle x,t\rangle}\,d\mu(x).
+\]
+\item If $E=\mathbb{R}$, then $\varphi_\mu^{(k)}(t)=i^k\int x^ke^{itx}\,d\mu(x)$ for $0\leq k\leq n$. In particular
+  $\varphi_\mu^{(k)}(0)=i^k\int x^k\,d\mu(x)$.
+\item If $E=\mathbb{R}$, then
+\[
+\varphi_\mu(t)=\sum_{k=0}^n\frac{(it)^k}{k!}\int x^k\,d\mu(x)+R(t),\qquad\text{where}\quad\frac{R(t)}{t^n}\to0\quad\text{for }t\to0.
+\]
+  So $\varphi_X(t)=1-\frac{t^2}2+R(t)$ with $\frac{R(t)}{t^2}\to0$ for a real random variable $X$ with $\int X\,dP=0$ and
+  $\int X^2\,dP=1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:dominated-convergence, prop:rules-for-integrable-functions, thm:taylor-peano, prop:rules-for-characteristic-functions}
+(1) Let $M_k=\int\|x\|^k\,d\mu(x)$ for $k\leq n$. This is finite, because $\|x\|^k\leq1+\|x\|^n$. Let $\Phi_0=\varphi_\mu$, and for
+$1\leq k\leq n$ let $\Phi_k(t)$ be the right-hand side of the formula. It is a multilinear form of norm at most $M_k$. For real numbers
+$u$ we have
+\[
+|e^{iu}-1|\leq\min(|u|,2),\qquad|e^{iu}-1-iu|\leq\min\big(\tfrac{u^2}2,2|u|\big).
+\]
+Let $0\leq k<n$. We apply the second inequality to $u=\langle x,h\rangle$, where $|u|\leq\|x\|\,\|h\|$, and obtain
+\[
+\|\Phi_k(t+h)-\Phi_k(t)-\Phi_{k+1}(t)(h,\cdot)\|\leq\|h\|\int\|x\|^{k+1}\min\big(\tfrac12\|x\|\,\|h\|,2\big)\,d\mu(x).
+\]
+The integrand is at most $2\|x\|^{k+1}$, and it converges to $0$ at every point for $h\to0$. So by the dominated convergence theorem the
+integral converges to $0$. Hence $\Phi_k$ is differentiable, and its derivative is $\Phi_{k+1}$. In the same way
+\[
+\|\Phi_n(t+h)-\Phi_n(t)\|\leq\int\|x\|^n\min(\|x\|\,\|h\|,2)\,d\mu(x)\to0\qquad\text{for }h\to0,
+\]
+so $\Phi_n$ is continuous.
+
+(2) This is the case $E=\mathbb{R}$ of (1), with $y_1=\dots=y_k=1$.
+
+(3) For $n=0$ this is the continuity of $\varphi_\mu$. For $n\geq1$ it is Taylor's theorem with Peano's remainder
+(Theorem~\ref{thm:taylor-peano}) for the derivatives in (2).
+\end{proof}
+
+\subsection{Lévy's continuity theorem}\label{sec:cf-levy}
+
+\begin{proposition}[A bound for the tails]\label{prop:tail-bound-characteristic-functions}
+\uses{def:characteristic-function}
+\source{\cite[Proposition~10.3.13]{Cohn2013}; \cite[Section~26, formula~(26.22)]{Billingsley1995}}
+Let $\mu$ be a finite measure on $\mathbb{R}$ and $r>0$. Then
+\[
+\int_{-r}^r\varphi_\mu(t)\,dt=2r\int s(rx)\,d\mu(x),\qquad\text{where }s(u)=\frac{\sin u}u\text{ for }u\neq0\text{ and }s(0)=1.
+\]
+If $\mu$ is a probability measure on a real normed space $E$ and $\ell\in E^{*}$, then
+\[
+\mu(\{x:|\ell(x)|>r\})\leq\frac r2\,\bigg|\int_{-2/r}^{2/r}(1-\varphi_\mu(t\ell))\,dt\bigg|.
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{thm:fubini, prop:rules-for-characteristic-functions}
+The function $(x,t)\mapsto e^{itx}$ is bounded, and $\int_{-r}^re^{itx}\,dt=2r\,s(rx)$. So the first formula follows from Fubini's
+theorem. For the second one we may assume that $E=\mathbb{R}$ and $\ell(x)=x$, because $\varphi_{\ell_{*}\mu}(t)=\varphi_\mu(t\ell)$. By
+the first formula with $c=2/r$ in place of $r$,
+\[
+\frac1{2c}\int_{-c}^c(1-\varphi_\mu(t))\,dt=\int(1-s(cx))\,d\mu(x).
+\]
+The function $1-s$ is nonnegative, and $1-s(u)\geq\frac12$ for $|u|>2$. So the right-hand side is at least
+$\frac12\mu(\{x:|x|>2/c\})=\frac12\mu(\{x:|x|>r\})$.
+\end{proof}
+
+\begin{theorem}[Lévy's continuity theorem]\label{thm:levy-continuity}
+\uses{def:characteristic-function, def:weak-topology-on-measures}
+\origin{\cite[Section~2, p.~855]{Levy1922} (item (3) for $d=1$, with uniform convergence on bounded intervals); \cite[Satz~17,
+  p.~405]{Bochner1933Monotone} (item (2), for a limit function that is continuous everywhere)}
+\source{\cite[Theorems~6.3 and~6.23, pp.~128 and~144]{Kallenberg2021}; \cite[Theorem~26.3 and its corollaries]{Billingsley1995} ($d=1$);
+  \cite[Proposition~10.3.15]{Cohn2013} (item (3) for $d=1$)}
+Let $\mu$ and $\mu_1,\mu_2,\dots$ be probability measures on $\mathbb{R}^d$.
+\begin{enumerate}
+\item If $\mu_n\to\mu$, then $\varphi_{\mu_n}\to\varphi_\mu$ uniformly on every bounded subset of $\mathbb{R}^d$.
+\item Suppose that $\varphi_{\mu_n}(t)\to f(t)$ for every $t\in\mathbb{R}^d$, with a function $f\colon\mathbb{R}^d\to\mathbb{C}$ that is
+  continuous at $0$. Then the set $\{\mu_1,\mu_2,\dots\}$ is tight, there is exactly one probability measure $\nu$ on $\mathbb{R}^d$ with
+  $\varphi_\nu=f$, and $\mu_n\to\nu$.
+\item $\mu_n\to\mu$ if and only if $\varphi_{\mu_n}(t)\to\varphi_\mu(t)$ for every $t\in\mathbb{R}^d$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:tail-bound-characteristic-functions, thm:dominated-convergence, prop:tight-sets-in-proper-spaces, cor:prokhorov-sequences,
+  thm:tight-separating-subalgebra, thm:uniqueness-characteristic-functions, prop:weak-topology-on-measures,
+  prop:rules-for-characteristic-functions, def:tight-set-of-measures}
+If $\mu_n\to\mu$, then $\varphi_{\mu_n}(t)\to\varphi_\mu(t)$ for every $t$, because $x\mapsto e^{ix\cdot t}$ is a bounded continuous
+function (Proposition~\ref{prop:weak-topology-on-measures}(1)).
+
+(2) The function $f$ is measurable as a limit of continuous functions, and $f(0)=1$. Let $y\in\mathbb{R}^d$ and $r>0$. By
+Proposition~\ref{prop:tail-bound-characteristic-functions} and the dominated convergence theorem
+\[
+\begin{gathered}
+\limsup_n\mu_n(\{x:|x\cdot y|>r\})\leq\limsup_n\frac r2\int_{-2/r}^{2/r}|1-\varphi_{\mu_n}(ty)|\,dt\\
+=\frac r2\int_{-2/r}^{2/r}|1-f(ty)|\,dt.
+\end{gathered}
+\]
+The right-hand side is at most $2\sup\{|1-f(ty)|:|t|\leq2/r\}$, and this converges to $0$ for $r\to\infty$, because $f$ is continuous at
+$0$. So the set of the $\mu_n$ is tight by Proposition~\ref{prop:tight-sets-in-proper-spaces}(2). By Prokhorov's theorem
+(Corollary~\ref{cor:prokhorov-sequences}) a subsequence converges weakly to a probability measure $\nu$. Then $\varphi_\nu=f$, and there
+is only one such measure by Theorem~\ref{thm:uniqueness-characteristic-functions}.
+
+Let $\mathcal{A}$ be the set of the finite linear combinations of the functions $x\mapsto e^{ix\cdot t}$ with $t\in\mathbb{R}^d$. As in
+the proof of Theorem~\ref{thm:uniqueness-characteristic-functions}, it is a subalgebra of $C_b(\mathbb{R}^d,\mathbb{C})$ that satisfies
+the hypotheses of Theorem~\ref{thm:tight-separating-subalgebra}. We have $\int g\,d\mu_n\to\int g\,d\nu$ for every $g\in\mathcal{A}$,
+because $\varphi_{\mu_n}\to f=\varphi_\nu$. So $\mu_n\to\nu$.
+
+(3) One direction has been shown. The other one follows from (2) with $f=\varphi_\mu$, which is continuous.
+
+(1) Let $B\subseteq\mathbb{R}^d$ be bounded and $\varepsilon>0$. By (2) the set of the $\mu_n$ is tight. So there is $r>0$ with
+$\mu_n(\{x:|x|>r\})\leq\varepsilon$ for every $n$, and for $\mu$ in place of $\mu_n$. For $t,t'\in\mathbb{R}^d$ we have
+$|e^{ix\cdot t}-e^{ix\cdot t'}|\leq\min(|x|\,|t-t'|,2)$, and therefore
+\[
+|\varphi_{\mu_n}(t)-\varphi_{\mu_n}(t')|\leq r|t-t'|+2\varepsilon,
+\]
+and the same holds for $\mu$. We cover $B$ by finitely many balls of radius $\varepsilon/r$ with the centres $t_1,\dots,t_m$. If $n$ is so
+large that $|\varphi_{\mu_n}(t_j)-\varphi_\mu(t_j)|\leq\varepsilon$ for all $j$, then
+$|\varphi_{\mu_n}(t)-\varphi_\mu(t)|\leq7\varepsilon$ for all $t\in B$.
+\end{proof}
+
+The limit function in Example~\ref{ex:characteristic-functions}(2) is not continuous at $0$, and
+Example~\ref{ex:characteristic-functions}(3) shows that (3) does not hold for infinite-dimensional Hilbert spaces.
+
+\begin{corollary}[Cramér--Wold theorem]\label{cor:cramer-wold}
+\uses{def:weak-topology-on-measures, def:image-measure}
+\source{\cite[Corollary~6.5, p.~129]{Kallenberg2021}; \cite[Theorem~29.4]{Billingsley1995}}
+Let $\mu$ and $\mu_1,\mu_2,\dots$ be probability measures on $\mathbb{R}^d$. For $t\in\mathbb{R}^d$ let $p_t(x)=x\cdot t$. Then
+$\mu_n\to\mu$ if and only if $(p_t)_{*}\mu_n\to(p_t)_{*}\mu$ for every $t\in\mathbb{R}^d$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:levy-continuity, prop:rules-for-characteristic-functions, prop:images-weak-topology}
+Images under continuous maps preserve weak convergence (Proposition~\ref{prop:images-weak-topology}). Conversely, if
+$(p_t)_{*}\mu_n\to(p_t)_{*}\mu$, then $\varphi_{\mu_n}(t)=\varphi_{(p_t)_{*}\mu_n}(1)\to\varphi_{(p_t)_{*}\mu}(1)=\varphi_\mu(t)$. So
+Theorem~\ref{thm:levy-continuity}(3) applies.
+\end{proof}
+
+\history
+
+According to Kallenberg, characteristic functions were used already by Laplace, and Liapounov was the first to use them for the proof of a
+rigorous limit theorem, in 1901 \cite[p.~857]{Kallenberg2021}. Lévy's note of 1922 contains a formula that recovers a distribution
+function $F$ on the line from its characteristic function, with the remark that it determines $F$, and the theorem that probability laws
+converge to a law if and only if their characteristic functions converge to that of the law, uniformly on every bounded interval
+\cite[pp.~854--855]{Levy1922}. The convergence of laws is defined there as convergence of the distribution functions, except perhaps at
+the points at which the limit is not continuous.
+
+Bochner freed the theorem from the assumption of uniform convergence in 1933, and treated distribution functions of several variables: if
+the characteristic functions converge everywhere to a continuous function, then the distribution functions converge, without loss of mass,
+to one that has this limit as its characteristic function \cite[Satz~17, p.~405]{Bochner1933Monotone}. He also proved the uniqueness
+theorem in several variables \cite[Satz~13 and~14, p.~402]{Bochner1933Monotone}. Kallenberg credits Corollary~\ref{cor:cramer-wold} to
+Cramér and Wold, in a paper of 1936 \cite[p.~858]{Kallenberg2021}, which we have not read for this page.
+
+The text follows Mathlib, where the characteristic function is defined for measures on a Hilbert space and for measures on a Banach space.
+Fremlin treats characteristic functions on $\mathbb{R}^d$ \cite[\S285]{Fremlin2003}. The proof of the uniqueness theorem by an algebra of
+trigonometric functions replaces the inversion formula, which Billingsley uses \cite[Theorem~26.2]{Billingsley1995}. The proof of the
+continuity theorem, with the bound for the tails, is close to those of Billingsley \cite[Theorem~26.3]{Billingsley1995} and Cohn
+\cite[Proposition~10.3.15]{Cohn2013}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the directory \nolinkurl{Mathlib/MeasureTheory/Measure}: the files
+\nolinkurl{CharacteristicFunction/Basic.lean} (by Jakob Stiefel, Rémy Degenne, and Thomas Zhu),
+\nolinkurl{CharacteristicFunction/TaylorExpansion.lean} (by Thomas Zhu and Etienne Marion), and \nolinkurl{IntegralCharFun.lean} and
+\nolinkurl{LevyConvergence.lean} (by Rémy Degenne); and to the file \nolinkurl{Mathlib/Probability/CramerWold.lean} (by Ivo Malinowski).

@@ -1,0 +1,289 @@
+\section{Convergence in distribution}\label{sec:convergence-in-distribution}
+
+Random variables converge in distribution if their distributions converge weakly. This is a statement on the distributions alone: the
+random variables may be defined on different probability spaces, and their values need not be close to those of the limit. It is the
+notion of convergence in the central limit theorem and in most approximations of statistics. For example, if $M_n$ is the largest of $n$
+independent numbers that are uniformly distributed on $[0,1]$, then for large $n$ the distribution of $n(1-M_n)$ is close to the
+exponential distribution (Example~\ref{ex:maximum-uniform-variables}).
+
+This page contains, as its main results, the continuous mapping theorem (Theorem~\ref{thm:continuous-mapping-theorem}), the relation
+between convergence in probability and convergence in distribution (Theorem~\ref{thm:convergence-probability-distribution}), Slutsky's
+theorem on pairs of random variables, one of which converges to a constant (Theorem~\ref{thm:slutsky}), and the criterion by distribution
+functions (Theorem~\ref{thm:convergence-of-distribution-functions}).
+
+It also contains the definitions (Definition~\ref{def:convergence-in-distribution}) with their first properties
+(Proposition~\ref{prop:convergence-in-distribution-integrals}); an example of random variables that converge in distribution but not in
+probability (Example~\ref{ex:distribution-not-probability}); a theorem on random variables whose distance converges to zero
+(Theorem~\ref{thm:converging-together}); the case of independent random variables
+(Proposition~\ref{prop:independent-convergence-in-distribution}); and the criterion by characteristic functions
+(Corollary~\ref{cor:convergence-in-distribution-characteristic-functions}).
+
+\paragraph{Conventions.} Topological spaces carry the $\sigma$-algebra of their Borel sets, and a random variable with values in a
+topological space $S$ is a measurable map from a probability space to $S$ (Definition~\ref{def:probability-space}). If random variables
+$X,X_1,X_2,\dots$ are given without further mention of the probability spaces, then $X$ is defined on $(\Omega,\mathcal{F},P)$ and $X_n$
+on $(\Omega_n,\mathcal{F}_n,P_n)$, and these spaces may be different. The space $C_b(S,\mathbb{R})$ consists of the bounded continuous
+functions $S\to\mathbb{R}$. For a random variable $X$ and a function $g$ we write $g(X)$ for $g\circ X$. The weak convergence of measures
+is treated on Page~\ref{sec:weak-convergence-of-measures}.
+
+\subsection{Definitions and first properties}\label{sec:cd-definitions}
+
+\begin{definition}[Convergence in distribution and in probability]\label{def:convergence-in-distribution}
+\uses{def:probability-space, def:weak-topology-on-measures, def:convergence-in-measure, def:separable}
+\source{\cite[Section~3, pp.~25--27]{Billingsley1999}; \cite[Section~25, pp.~329--332]{Billingsley1995} (for real random variables);
+  \cite[p.~104]{Kallenberg2021}}
+Let $S$ be a topological space.
+\begin{enumerate}
+\item Let $X$ and $X_1,X_2,\dots$ be random variables with values in $S$, with the distributions $\mu$ and $\mu_1,\mu_2,\dots$. The
+  sequence $(X_n)$ \emph{converges in distribution} to $X$, written $X_n\xrightarrow{d}X$, if $\mu_n\to\mu$ weakly.
+\item Let $S$ be a separable metric space with the metric $d$, and let $X$ and $X_1,X_2,\dots$ be random variables with values in $S$ on
+  the same probability space. The sequence $(X_n)$ \emph{converges in probability} to $X$ if $P(d(X_n,X)\geq\varepsilon)\to0$ for every
+  $\varepsilon>0$, that is, if it converges in measure.
+\item Let $S$ be a metric space with the metric $d$, let $c\in S$, and let $X_1,X_2,\dots$ be random variables with values in $S$,
+  possibly on different probability spaces. The sequence $(X_n)$ \emph{converges in probability to the constant} $c$ if
+  $P_n(d(X_n,c)\geq\varepsilon)\to0$ for every $\varepsilon>0$.
+\end{enumerate}
+\end{definition}
+
+If $S$ is a separable metric space, then the function $d(X_n,X)$ in (2) is measurable, because the Borel sets of $S\times S$ are the
+members of the product $\sigma$-algebra.
+
+\begin{proposition}[Convergence in distribution by integrals]\label{prop:convergence-in-distribution-integrals}
+\uses{def:convergence-in-distribution, def:probability-space}
+\source{\cite[Section~3, pp.~25--26]{Billingsley1999} (item (1))}
+Let $S$ be a topological space, and let $X$ and $X_1,X_2,\dots$ be random variables with values in $S$.
+\begin{enumerate}
+\item We have $X_n\xrightarrow{d}X$ if and only if $\int f(X_n)\,dP_n\to\int f(X)\,dP$ for every $f\in C_b(S,\mathbb{R})$. In this case
+  the same holds for all bounded continuous functions $f\colon S\to\mathbb{C}$.
+\item If $X_n$ and $Y_n$ have the same distribution for every $n$, if $X$ and $Y$ have the same distribution, and if
+  $X_n\xrightarrow{d}X$, then $Y_n\xrightarrow{d}Y$. For instance, let $X_n=Y_n$ almost surely and $X=Y$ almost surely.
+\item Let $S$ be perfectly normal, for example metrizable. If $X_n\xrightarrow{d}X$ and $X_n\xrightarrow{d}Y$, then $X$ and $Y$ have the
+  same distribution.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:weak-topology-on-measures, thm:weak-limits-unique, prop:integrals-for-derived-measures, prop:integrable-for-derived-measures}
+(1) If $\mu$ is the distribution of $X$, then $\int f\,d\mu=\int f(X)\,dP$ by the formula for integrals with respect to image measures. So
+the claim follows from Proposition~\ref{prop:weak-topology-on-measures}(1).
+
+(2) The definition depends only on the distributions, and random variables that are equal almost surely have the same distribution.
+
+(3) Weak limits are unique by Theorem~\ref{thm:weak-limits-unique}.
+\end{proof}
+
+By the portmanteau theorem (Theorem~\ref{thm:portmanteau}), for a metrizable space $S$ we have $X_n\xrightarrow{d}X$ if and only if
+$P_n(X_n\in A)\to P(X\in A)$ for every Borel set $A\subseteq S$ with $P(X\in\partial A)=0$.
+
+\begin{theorem}[Continuous mapping theorem]\label{thm:continuous-mapping-theorem}
+\uses{def:convergence-in-distribution}
+\source{\cite[Theorem~2.7, p.~21]{Billingsley1999}; \cite[Theorem~5.27, p.~117]{Kallenberg2021};
+  \cite[Theorems~25.7 and~29.2]{Billingsley1995} (for $\mathbb{R}$ and $\mathbb{R}^k$)}
+Let $S$ and $T$ be topological spaces, let $X$ and $X_1,X_2,\dots$ be random variables with values in $S$ and $X_n\xrightarrow{d}X$, and
+let $g\colon S\to T$ be a map.
+\begin{enumerate}
+\item If $g$ is continuous, then $g(X_n)\xrightarrow{d}g(X)$.
+\item Let $S$ and $T$ be metrizable, let $g$ be Borel measurable, and let $D$ be the set of the points of $S$ at which $g$ is not
+  continuous. If $P(X\in D)=0$, then $g(X_n)\xrightarrow{d}g(X)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:images-weak-topology, thm:mapping-weak-convergence, prop:image-measures}
+The distribution of $g(X)$ is the image under $g$ of the distribution of $X$. So (1) is Proposition~\ref{prop:images-weak-topology}(1),
+and (2) is Theorem~\ref{thm:mapping-weak-convergence}.
+\end{proof}
+
+\subsection{Convergence in probability}\label{sec:cd-probability}
+
+\begin{theorem}[Convergence in probability and in distribution]\label{thm:convergence-probability-distribution}
+\uses{def:convergence-in-distribution, def:separable, def:almost-everywhere}
+\source{\cite[Lemma~5.7, p.~105]{Kallenberg2021}; \cite[Theorems~25.2 and~25.3]{Billingsley1995} (for real random variables);
+  \cite[p.~27]{Billingsley1999} (item (3))}
+Let $S$ be a metric space, and let $X_1,X_2,\dots$ be random variables with values in $S$.
+\begin{enumerate}
+\item Let $S$ be separable, and let $X$ and all the $X_n$ be defined on the same probability space. If $X_n\to X$ almost surely, then
+  $X_n\to X$ in probability.
+\item Let $S$ be separable, and let $X$ and all the $X_n$ be defined on the same probability space. If $X_n\to X$ in probability, then
+  $X_n\xrightarrow{d}X$.
+\item Let $c\in S$. The sequence $(X_n)$ converges in probability to the constant $c$ if and only if it converges in distribution to the
+  constant random variable $c$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:strongly-measurable-separable-range, thm:subsequences-in-measure, thm:dominated-convergence, thm:portmanteau,
+  prop:convergence-in-distribution-integrals}
+(1) Measurable maps into a separable metric space are strongly measurable (Theorem~\ref{thm:strongly-measurable-separable-range}). So this
+is Theorem~\ref{thm:subsequences-in-measure}(1).
+
+(2) Let $f\in C_b(S,\mathbb{R})$. Suppose that $\int f(X_n)\,dP$ does not converge to $\int f(X)\,dP$. Then there are $\varepsilon>0$ and
+a subsequence along which the distance of the two numbers is at least $\varepsilon$. By Theorem~\ref{thm:subsequences-in-measure}(2) a
+further subsequence converges to $X$ almost surely. Along it $f(X_n)\to f(X)$ almost surely, and the integrals converge by the dominated
+convergence theorem, a contradiction. Now Proposition~\ref{prop:convergence-in-distribution-integrals}(1) applies.
+
+(3) Suppose that $X_n$ converges in distribution to $c$, and let $\varepsilon>0$. The set $F=\{x\in S:d(x,c)\geq\varepsilon\}$ is closed
+and does not contain $c$. So $\limsup_nP_n(X_n\in F)\leq\delta_c(F)=0$ by Theorem~\ref{thm:portmanteau}. Conversely, suppose that $X_n$
+converges in probability to $c$, and let $f\in C_b(S,\mathbb{R})$ with $|f|\leq M$. For $\eta>0$ there is $\varepsilon>0$ with
+$|f(x)-f(c)|\leq\eta$ for all $x$ with $d(x,c)<\varepsilon$. So
+\[
+\Big|\int f(X_n)\,dP_n-f(c)\Big|\leq\eta+2M\,P_n(d(X_n,c)\geq\varepsilon),
+\]
+and the upper limit of the left-hand side is at most $\eta$, for every $\eta>0$.
+\end{proof}
+
+\begin{example}[Convergence in distribution without convergence in probability]\label{ex:distribution-not-probability}
+\uses{def:convergence-in-distribution, ex:finite-probability-spaces}
+\source{\cite[p.~331]{Billingsley1995} (a similar example)}
+Let $P(X=1)=P(X=-1)=\frac12$, and let $X_n=-X$ for every $n$. Then $X_n$ and $X$ have the same distribution, so $X_n\xrightarrow{d}X$. But
+$|X_n-X|=2$ everywhere, and $(X_n)$ does not converge to $X$ in probability. Let moreover $Y_n=X$ for every $n$. Then
+$X_n\xrightarrow{d}X$ and $Y_n\xrightarrow{d}X$, but $X_n+Y_n=0$, and the constant $0$ does not have the distribution of $X+X$. So
+convergence in distribution of two sequences does not imply that of their sums to the sum of the limits.
+\end{example}
+
+\begin{theorem}[Random variables whose distance converges to zero]\label{thm:converging-together}
+\uses{def:convergence-in-distribution, def:separable}
+\source{\cite[Theorem~3.1, p.~27]{Billingsley1999}; \cite[Theorem~25.4]{Billingsley1995} (for real random variables)}
+Let $S$ be a separable metric space with the metric $d$. Let $X$ and $X_1,X_2,\dots$ and $Y_1,Y_2,\dots$ be random variables with values
+in $S$, where $X_n$ and $Y_n$ are defined on the same probability space $(\Omega_n,\mathcal{F}_n,P_n)$ for every $n$. If
+$X_n\xrightarrow{d}X$ and $P_n(d(X_n,Y_n)\geq\varepsilon)\to0$ for every $\varepsilon>0$, then $Y_n\xrightarrow{d}X$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:portmanteau, prop:convergence-in-distribution-integrals}
+Let $f\colon S\to\mathbb{R}$ be a function with $|f|\leq M$ and $|f(x)-f(y)|\leq L\,d(x,y)$ for all $x,y\in S$. For every $\varepsilon>0$
+\[
+\Big|\int f(Y_n)\,dP_n-\int f(X_n)\,dP_n\Big|\leq L\varepsilon+2M\,P_n(d(X_n,Y_n)\geq\varepsilon).
+\]
+The upper limit of the left-hand side is at most $L\varepsilon$, for every $\varepsilon>0$, so it is $0$. Therefore
+$\int f(Y_n)\,dP_n\to\int f(X)\,dP$. By condition (e) of Theorem~\ref{thm:portmanteau} this implies the claim.
+\end{proof}
+
+\begin{theorem}[Slutsky's theorem]\label{thm:slutsky}
+\uses{def:convergence-in-distribution, def:separable}
+\source{\cite[Theorem~3.9]{Billingsley1999} (item (1))}
+Let $S$ and $T$ be separable metric spaces, and let $c\in T$. Let $X$ and $X_1,X_2,\dots$ be random variables with values in $S$, and let
+$Y_1,Y_2,\dots$ be random variables with values in $T$, where $X_n$ and $Y_n$ are defined on the same probability space for every $n$.
+Suppose that $X_n\xrightarrow{d}X$, and that $(Y_n)$ converges in probability to the constant $c$.
+\begin{enumerate}
+\item We have $(X_n,Y_n)\xrightarrow{d}(X,c)$ for random variables with values in $S\times T$.
+\item If $g$ is a continuous map from $S\times T$ to a topological space, then $g(X_n,Y_n)\xrightarrow{d}g(X,c)$.
+\item If $S=T=\mathbb{R}$, then $X_n+Y_n\xrightarrow{d}X+c$ and $X_nY_n\xrightarrow{d}cX$. If moreover $c\neq0$, then
+  $X_n/Y_n\xrightarrow{d}X/c$, where $X_n/Y_n$ is replaced by $0$ at the points with $Y_n=0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:converging-together, thm:continuous-mapping-theorem, prop:borel-sets-of-products, prop:second-countable}
+(1) The Borel sets of $S\times T$ are the members of the product $\sigma$-algebra, because separable metric spaces are second countable.
+So $(X_n,Y_n)$ is a random variable. The map $x\mapsto(x,c)$ from $S$ to $S\times T$ is continuous, so $(X_n,c)\xrightarrow{d}(X,c)$ by
+Theorem~\ref{thm:continuous-mapping-theorem}(1). We give $S\times T$ the maximum of the two metrics. Then the distance of $(X_n,Y_n)$ from
+$(X_n,c)$ is the distance of $Y_n$ from $c$, and Theorem~\ref{thm:converging-together} gives the claim.
+
+(2) This follows from (1) and Theorem~\ref{thm:continuous-mapping-theorem}(1).
+
+(3) The first two claims are cases of (2). For the last one let $g(x,y)=x/y$ for $y\neq0$ and $g(x,0)=0$. This function is Borel
+measurable, and it is continuous at every point $(x,y)$ with $y\neq0$. So Theorem~\ref{thm:continuous-mapping-theorem}(2) applies.
+\end{proof}
+
+\begin{proposition}[Pairs of independent random variables]\label{prop:independent-convergence-in-distribution}
+\uses{def:convergence-in-distribution, def:independence, def:separable}
+\source{\cite[Theorem~2.8, p.~23, and Example~3.2, p.~29]{Billingsley1999}}
+Let $S$ and $T$ be separable metric spaces, let $X_n\xrightarrow{d}X$ for random variables with values in $S$, and let
+$Y_n\xrightarrow{d}Y$ for random variables with values in $T$. Suppose that $X_n$ and $Y_n$ are defined on the same probability space and
+independent for every $n$, and that $X$ and $Y$ are defined on the same probability space and independent. Then
+$(X_n,Y_n)\xrightarrow{d}(X,Y)$. In particular, if $S=T=\mathbb{R}^d$, then $X_n+Y_n\xrightarrow{d}X+Y$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:products-weak-convergence, thm:continuous-mapping-theorem, prop:borel-sets-of-products, prop:second-countable}
+Random variables $X$ and $Y$ are independent if and only if the distribution of $(X,Y)$ is the product of the distributions of $X$ and
+$Y$. So the first claim is Theorem~\ref{thm:products-weak-convergence}, and the second one follows from
+Theorem~\ref{thm:continuous-mapping-theorem}(1).
+\end{proof}
+
+\subsection{Distribution functions and characteristic functions}\label{sec:cd-criteria}
+
+\begin{theorem}[Convergence of distribution functions]\label{thm:convergence-of-distribution-functions}
+\uses{def:convergence-in-distribution, prop:distribution-functions}
+\source{\cite[Proposition~10.3.3, p.~330]{Cohn2013}; \cite[Theorem~25.8]{Billingsley1995}}
+Let $X$ and $X_1,X_2,\dots$ be real random variables with the distribution functions $F$ and $F_1,F_2,\dots$. The following are
+equivalent:
+\begin{enumerate}
+\item[(a)] $X_n\xrightarrow{d}X$;
+\item[(b)] $F_n(x)\to F(x)$ for every $x\in\mathbb{R}$ at which $F$ is continuous;
+\item[(c)] there is a dense set $D\subseteq\mathbb{R}$ with $F_n(x)\to F(x)$ for every $x\in D$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:portmanteau, thm:pi-system-weak-convergence, prop:measure-properties}
+Assume (a), and let $F$ be continuous at $x$. By continuity from above $P(X=x)=F(x)-\lim_{y\uparrow x}F(y)=0$. The frontier of
+$(-\infty,x]$ is $\{x\}$, so Theorem~\ref{thm:portmanteau}(d) gives (b).
+
+Assume (b). For every $k\geq1$ there are at most $k$ points $x$ with $P(X=x)\geq1/k$. So $F$ is continuous outside a countable set, and
+the complement of a countable set is dense. This gives (c).
+
+Assume (c). The empty set and the intervals $(a,b]$ with $a,b\in D$ and $a<b$ form a $\pi$-system $\mathcal{S}$, and
+$P_n(X_n\in(a,b])=F_n(b)-F_n(a)\to F(b)-F(a)=P(X\in(a,b])$. If $U\subseteq\mathbb{R}$ is open and $x\in U$, there are $a,b\in D$ with
+$a<x<b$ and $(a,b]\subseteq U$, and $x$ belongs to the interior of $(a,b]$. So (a) follows from
+Theorem~\ref{thm:pi-system-weak-convergence}.
+\end{proof}
+
+The points at which $F$ is not continuous have to be excepted. For the constant random variables $X_n=\frac1n$ and $X=0$ we have
+$X_n\xrightarrow{d}X$, but $F_n(0)=0$ for every $n$, while $F(0)=1$.
+
+\begin{example}[The maximum of uniformly distributed variables]\label{ex:maximum-uniform-variables}
+\uses{def:convergence-in-distribution, prop:distribution-functions, def:independence, thm:convergence-of-distribution-functions}
+\source{\cite[Example~14.3, p.~192]{Billingsley1995} (with exponent $1$)}
+Let $U_1,U_2,\dots$ be independent random variables with the uniform distribution on $[0,1]$, and let $M_n=\max(U_1,\dots,U_n)$. For
+$x\geq0$ and $n>x$
+\[
+P(n(1-M_n)<x)=1-P\big(U_1\leq1-\tfrac xn\big)\cdots P\big(U_n\leq1-\tfrac xn\big)=1-\big(1-\tfrac xn\big)^n.
+\]
+The distribution of $M_n$ has no point of positive measure, so $P(n(1-M_n)\leq x)$ has the same value, and it converges to $1-e^{-x}$. For
+$x<0$ the probability is $0$. By Theorem~\ref{thm:convergence-of-distribution-functions} the random variables $n(1-M_n)$ converge in
+distribution to a random variable with the exponential distribution, which has the distribution function $1-e^{-x}$ for $x\geq0$, and $0$
+for $x<0$.
+\end{example}
+
+\begin{corollary}[Criterion by characteristic functions]\label{cor:convergence-in-distribution-characteristic-functions}
+\uses{def:convergence-in-distribution, def:characteristic-function}
+\source{\cite[Theorem~26.3]{Billingsley1995} ($d=1$); \cite[Theorem~29.4]{Billingsley1995} (condition (c));
+  \cite[Theorem~6.3 and Corollary~6.5, pp.~128--129]{Kallenberg2021}}
+Let $X$ and $X_1,X_2,\dots$ be random variables with values in $\mathbb{R}^d$. The following are equivalent:
+\begin{enumerate}
+\item[(a)] $X_n\xrightarrow{d}X$;
+\item[(b)] $\varphi_{X_n}(t)\to\varphi_X(t)$ for every $t\in\mathbb{R}^d$;
+\item[(c)] $X_n\cdot t\xrightarrow{d}X\cdot t$ for every $t\in\mathbb{R}^d$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:levy-continuity, cor:cramer-wold}
+The equivalence of (a) and (b) is Theorem~\ref{thm:levy-continuity}(3) for the distributions, and that of (a) and (c) is
+Corollary~\ref{cor:cramer-wold}.
+\end{proof}
+
+\history
+
+Lévy's note of 1922 defines the convergence of probability laws on the line as convergence of the distribution functions at all points,
+except perhaps at those where the limit is not continuous, and characterises it by characteristic functions \cite[p.~855]{Levy1922}. Weak
+convergence of measures on general spaces is the subject of Page~\ref{sec:weak-convergence-of-measures}. Kallenberg reports that the
+continuous mapping theorem was obtained for a single function by Mann and Wald in 1943, in a paper that we have not read for this page,
+and in general by Prokhorov in 1956 and by Rubin \cite[p.~857]{Kallenberg2021}.
+
+Slutsky studied in 1925 sequences of random variables that converge in probability to constants, which he calls their stochastic limits.
+He proved that if finitely many sequences have the stochastic limits $c_1,\dots,c_n$, and if the function $F$ is continuous near
+$(c_1,\dots,c_n)$, then the values of $F$ have the stochastic limit $F(c_1,\dots,c_n)$ \cite[Satz~18, p.~76]{Slutsky1925}. The statement
+of Theorem~\ref{thm:slutsky}, in which one of the sequences converges only in distribution, goes by his name, but he does not state it in
+that paper.
+
+The text follows the books of Billingsley \cite{Billingsley1995,Billingsley1999} and Mathlib, where convergence in distribution is defined
+for random variables on different probability spaces, as here. Theorem~\ref{thm:convergence-of-distribution-functions}, which Cohn proves
+with the portmanteau theorem \cite[Proposition~10.3.3, p.~330]{Cohn2013}, is not in Mathlib at the commit used here.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the directory \nolinkurl{Mathlib/MeasureTheory}: the files
+\nolinkurl{Function/ConvergenceInDistribution.lean} and \nolinkurl{Measure/LevyConvergence.lean} (by Rémy Degenne); and to the file
+\nolinkurl{Mathlib/Probability/CramerWold.lean} (by Ivo Malinowski).

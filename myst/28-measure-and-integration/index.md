@@ -37,8 +37,11 @@ theorem](#sec-radon-nikodym-theorem); [Kolmogorov's extension theorem for measur
 products](#sec-kolmogorov-extension-theorem); [Hausdorff measures and the Hausdorff
 dimension](#sec-hausdorff-measures); [linear images of Lebesgue measure and the volumes of
 balls](#sec-volumes-in-finite-dimensional-spaces); [covering theorems for families of
-balls](#sec-covering-theorems); and the [differentiation of measures, with Lebesgue's density
-theorem](#sec-differentiation-of-measures). *28Bxx Set functions, measures and integrals with values
+balls](#sec-covering-theorems); the [differentiation of measures, with Lebesgue's density
+theorem](#sec-differentiation-of-measures); the [weak convergence of measures, with the portmanteau
+theorem](#sec-weak-convergence-of-measures); [tight sets of measures and Prokhorov's
+theorem](#sec-prokhorov-theorem); and the [measurable space of all measures on a space, with the Giry
+monad](#sec-giry-monad). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
 space](#sec-vector-measures); and the [integrals with respect to
