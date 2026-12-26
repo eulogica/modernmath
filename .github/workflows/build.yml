@@ -172,10 +172,11 @@ jobs:
           python3 tools/light_pages.py "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
-      # It takes 30 to 40 minutes. Without a limit, a build of main that hangs holds back the
-      # publication of every later merge for up to six hours.
+      # The slowest of GitHub's machines have needed more than 75 minutes, the fastest 40.
+      # Without a limit, a build of main that hangs holds back the publication of every later
+      # merge for up to six hours.
       - name: Build LaTeX version (website and PDF) at /latex/
-        timeout-minutes: 75
+        timeout-minutes: 100
         run: ./latex/build.sh "$PWD/_site/latex"
 
       - name: Forward the addresses of the former wikis

@@ -52,7 +52,9 @@ equivalent:
 
 - (a) $f$ is a quotient map;
 - (b) a set $F\subseteq Y$ is closed if and only if $f^{-1}(F)$ is closed in $X$;
-- (c) $\bar f$ is a homeomorphism of the quotient space $X/E(f)$ onto $Y$.Moreover, a quotient map is continuous, every
+- (c) $\bar f$ is a homeomorphism of the quotient space $X/E(f)$ onto $Y$.
+
+Moreover, a quotient map is continuous, every
 homeomorphism is a quotient map, and for every equivalence relation $R$ on $X$ the
 canonical map $\pi\colon X\to X/R$ is a quotient map.
 :::

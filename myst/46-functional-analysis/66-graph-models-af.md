@@ -644,7 +644,9 @@ Let $\Gamma$ be a Bratteli graph and $x,y\in\Gamma_\infty$.
 2. The map that sends the end of $x$ to the kernel $P_x$ of $\pi_x$ is a homeomorphism of $\operatorname{End}(\Gamma)$ onto the primitive ideal space
    $\operatorname{Prim}(A_\Gamma)$.
 3. The end of $x$ is in the closure of the end of $y$ in $\operatorname{End}(\Gamma)$ if and only if $x\precsim y$, and if and only if every initial
-   segment of $x$ is an initial segment of some $z\in\Gamma_\infty$ with $z\asymp y$. For unital AF algebras, the primitive ideal space is also the quotient of the spectrum of a standard AF diagonal by the relation of having the same orbit closure, a fact given here
+   segment of $x$ is an initial segment of some $z\in\Gamma_\infty$ with $z\asymp y$.
+
+For unital AF algebras, the primitive ideal space is also the quotient of the spectrum of a standard AF diagonal by the relation of having the same orbit closure, a fact given here
 without proof.
 :::
 

@@ -398,7 +398,7 @@ $\ell_P(G)\leq[G:H]$; the bound $\operatorname{rk}_P(G)<\omega^2$ is
 {prf:ref}`thm-mgr-pedersen-rank-bound`.
 :::
 
-*Proof summary.* By{prf:ref}`thm-pahor` the dimension is locally
+*Proof summary.* By {prf:ref}`thm-pahor` the dimension is locally
 constant on $\widehat H$, so $\widehat H$ is the disjoint union of the clopen sets $X_i$ of
 its representations of dimension $i$. The constituents of the restriction to $H$ of an
 irreducible representation $\pi$ of $G$ are conjugate, hence lie in one $X_i$, and $Y_i$
@@ -508,7 +508,7 @@ paragraph before {prf:ref}`prop-mgr-fell-constraint`, which uses
 *Proof summary.* By the characterisation of upper multiplicity
 ({prf:ref}`thm-upper-multiplicity`) there is a local section at $t$ whose weight takes
 values in $\{1,\ldots,M\}$, and such a weight has rank at most $\omega(M-1)+1$. For a Moore
-group the formula of{prf:ref}`thm-archbold-kaniuth` and
+group the formula of {prf:ref}`thm-archbold-kaniuth` and
 Frobenius reciprocity bound the upper multiplicity of $\pi$ by $\dim\pi$. The Fell rank of
 $G$ is at most its Pedersen rank, hence below $\omega^2$, and every Fell rank of a point is
 of the form $\omega\alpha+1$ ({prf:ref}`prop-la-spr-basic`), so

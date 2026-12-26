@@ -80,6 +80,7 @@ For a field $F$ the following are equivalent:
 1. $F$ has a proper cone;
 1. $-1$ is not a sum of squares in $F$;
 1. $\sum_{i=1}^nx_i^2=0$ implies $x_1=\dots=x_n=0$.
+
 Such a field is called *real*; it has characteristic $0$. More generally, a
 division ring is called *formally real* if $-1$ is not a sum of products of a
 certain form built from squares, which for fields means that $-1$ is not a sum

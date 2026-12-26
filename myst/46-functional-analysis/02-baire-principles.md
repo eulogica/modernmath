@@ -84,7 +84,9 @@ Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$.
 1. If $T$ is surjective, then $T$ induces an isomorphism $X/\ker T\cong Y$.
 1. If a vector space is complete for two norms
    $\|\cdot\|_1$ and $\|\cdot\|_2$ with $\|x\|_2\leq C\|x\|_1$ for some $C$, the
-   two norms are equivalent.Statement (1) is also called the Banach
+   two norms are equivalent.
+
+Statement (1) is also called the Banach
 isomorphism theorem.
 :::
 

@@ -4696,7 +4696,7 @@ and all three displayed values occur for standard AF diagonals.
 :::
 
 :::{prf:proof}
-The equalities and the low list are{prf:ref}`cor-dlc-five-length-principal-inner-exact`.
+The equalities and the low list are {prf:ref}`cor-dlc-five-length-principal-inner-exact`.
 A C*-diagonal has principal Weyl groupoid by
 {prf:ref}`prop-cstar-diagonal`, and a principal groupoid is residually
 topologically principal. {prf:ref}`ex-afs-car` and {prf:ref}`ex-afs-one`

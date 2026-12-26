@@ -95,7 +95,9 @@ Let $A$ and $B$ be disjoint non-empty convex subsets of a normed space $E$.
 1. If $A$ is closed and $B$ is compact, there are $f\in E^*$,
    $\alpha\in\mathbb{R}$, and $\varepsilon>0$ with
    $\operatorname{Re}f\leq\alpha-\varepsilon$ on $A$ and
-   $\operatorname{Re}f\geq\alpha+\varepsilon$ on $B$.For real $E$ the
+   $\operatorname{Re}f\geq\alpha+\varepsilon$ on $B$.
+
+For real $E$ the
 real part is not needed. Both statements hold in every locally convex
 topological vector space; see also {prf:ref}`thm-locally-convex-separation`.
 Without further hypotheses two disjoint convex sets, even closed ones, need not

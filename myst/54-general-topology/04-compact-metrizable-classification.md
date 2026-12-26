@@ -100,7 +100,7 @@ relation to affine homeomorphism of metrizable Choquet simplices.
 Both relations are Borel reducible to orbit equivalence relations of Polish group
 actions ({prf:ref}`thm-separable-cstar-orbit` and {prf:ref}`thm-nuclear-turbulent`),
 so both are Borel bireducible with $E_{\mathrm{orb}}$
-({prf:ref}`thm-zielinski-compact-homeomorphism`). Compare{prf:ref}`thm-sabok` on
+({prf:ref}`thm-zielinski-compact-homeomorphism`). Compare {prf:ref}`thm-sabok` on
 simple separable C*-algebras, and Gelfand duality
 ({prf:ref}`thm-commutative-gelfand-naimark`).
 :::
@@ -111,7 +111,7 @@ simple separable C*-algebras, and Gelfand duality
 Let $L$ be a countable relational language.
 
 1. Isometric isomorphism of compact metric $L$-structures is smooth; the case of the empty
-   language is{prf:ref}`thm-gromov-compact`.
+   language is {prf:ref}`thm-gromov-compact`.
 1. Bi-Lipschitz isomorphism of compact metric $L$-structures is Borel
    bireducible with the complete $K_\sigma$ equivalence relation ({prf:ref}`thm-rosendal`); the case of the empty language is bi-Lipschitz homeomorphism of compact metric spaces.
 :::

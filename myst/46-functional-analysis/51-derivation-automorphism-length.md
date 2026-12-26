@@ -4477,7 +4477,7 @@ for a dense sequence $(u_n)$ of unitaries, a $\boldsymbol\Sigma^0_2$
 condition. A $\boldsymbol\Sigma^0_3$ equivalence relation does not reduce
 $E_0^{\mathbb N}$, while an outer derivation reduces $E_0^{\mathbb N}$ to the
 coset relation by {prf:ref}`thm-la-der-dichotomy`. The
-equivalence of (a) and (b) is{prf:ref}`thm-klr-closed`, and that of (b) and (c) is a computation with
+equivalence of (a) and (b) is {prf:ref}`thm-klr-closed`, and that of (b) and (c) is a computation with
 the first phantom subgroup of $\operatorname{Out}(A)$.
 
 :::{prf:corollary}
