@@ -581,6 +581,11 @@ stem	primary	secondary	note
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
+47-operator-theory/13-approximation-numbers	47B06	47B07 47A75 15A18	singular values of operators between Hilbert spaces (47B06); the spectral theorem for compact self-adjoint operators (47B07, 47A75)
+47-operator-theory/14-hilbert-schmidt-operators	47B10	47G10	Hilbert--Schmidt operators; integral operators with square-integrable kernels (47G10)
+47-operator-theory/15-trace-class-operators	47B10	47L20	
+47-operator-theory/16-schatten-classes	47B10	47L20 47B06	symmetric gauge functions and ideals (47L20); the Dixmier trace
+47-operator-theory/17-operator-ideals-banach-spaces	47B10	47L20 46B28 47B06	nuclear and absolutely summing operators (47B10); s-numbers (47B06)
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
