@@ -157,7 +157,10 @@ The inequality follows from (1) and {prf:ref}`prop-trace-norm`(3).
 (1) Let $(x_i)_{i\leq m}$ and $(y_i)_{i\leq m}$ be orthonormal families in $H$ and $L$. They can be extended to orthonormal bases
 ({prf:ref}`thm-orthonormal-basis-existence`), so by {prf:ref}`prop-hilbert-schmidt-norm`(2)
 $$
-\Bigl|\sum_i\langle STx_i,y_i\rangle\Bigr|\leq\sum_i\|Tx_i\|\,\|S^*y_i\|\leq\Bigl(\sum_i\|Tx_i\|^2\Bigr)^{1/2}\Bigl(\sum_i\|S^*y_i\|^2\Bigr)^{1/2}\leq\|T\|_2\,\|S\|_2.
+\begin{aligned}
+\Bigl|\sum_i\langle STx_i,y_i\rangle\Bigr|&\leq\sum_i\|Tx_i\|\,\|S^*y_i\|\\
+&\leq\Bigl(\sum_i\|Tx_i\|^2\Bigr)^{1/2}\Bigl(\sum_i\|S^*y_i\|^2\Bigr)^{1/2}\leq\|T\|_2\,\|S\|_2.
+\end{aligned}
 $$
 By {prf:ref}`thm-ky-fan-maximum-principle`(1), $\|ST\|_{(k)}\leq\|S\|_2\|T\|_2$ for every $k$.
 

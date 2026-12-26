@@ -9544,9 +9544,9 @@ thm:fourier-compact-support:
     note: >-
       The first three are (1), and the first two hold for compact support in an
       open set. The others say that the Fourier transform is the continuous function
-      ξ ↦ u(χe_{-ξ}) for a test function χ that is 1 near the support, with the
-      kernel exp(-2πi⟨x,ξ⟩), and that it has polynomial growth. Its derivatives, and
-      the order as the exponent, were not found.
+      whose value at ξ is the value of u at the test function x ↦ χ(x)exp(-2πi⟨x,ξ⟩),
+      where χ is a test function that is 1 near the support, and that it has polynomial
+      growth. Its derivatives, and the order as the exponent, were not found.
     checked: 2026-12-26
 
 def:convolution-tempered:
