@@ -166,6 +166,11 @@ stem	primary	secondary	note
 11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
 11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
 11-number-theory/18-bianchi-groups	11F06	20H05 22E40 30F40 57K32	groups of matrices over the integers of imaginary quadratic fields, as discrete groups (22E40, 30F40) with congruence subgroups (20H05) that define hyperbolic 3-manifolds (57K32)
+11-number-theory/19-trace-norm-discriminant	11R04	12F05 12F10 15A63	trace and norm of a finite extension of fields (12F05); the trace form (15A63) and separable extensions (12F10)
+11-number-theory/20-ring-of-integers	11R04	11R11 11R29 13F05	the discriminant of a number field (11R29); quadratic fields (11R11); rings of integers as Dedekind domains (13F05)
+11-number-theory/21-infinite-places	11R04	11H06	the ring of integers as a lattice in a real vector space (11H06)
+11-number-theory/22-class-number	11R29	11R11 11H06	Minkowski's bound by convex bodies (11H06); class numbers of quadratic fields (11R11)
+11-number-theory/23-unit-theorem	11R27	11R11 11D09	units of quadratic fields (11R11) and Pell's equation (11D09)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -174,6 +179,11 @@ stem	primary	secondary	note
 12-field-theory/06-separable-extensions	12F10	12F15	
 12-field-theory/07-galois-correspondence	12F10		
 12-field-theory/08-finite-fields	12E20	11T06	
+12-field-theory/09-valuation-rings	12J20	13A18 13F30	valuation rings as rings (13F30) and valuations with values in an ordered abelian group (13A18)
+12-field-theory/10-extensions-of-valuations	12J20	13F30 13B22	domination of local rings (13F30) and integral closures as intersections of valuation rings (13B22)
+12-field-theory/11-non-archimedean-absolute-values	12J05	12J10 12J25	complete fields and locally compact fields with a non-Archimedean absolute value (12J10, 12J25)
+12-field-theory/12-p-adic-numbers	12J25	11S80	arithmetic of the field of p-adic numbers (11S80)
+12-field-theory/13-henselian-rings	12J10	13J15 11S05 12J25	Henselian local rings (13J15); equations over the p-adic numbers (11S05)
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
@@ -214,6 +224,9 @@ stem	primary	secondary	note
 17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras	17B30	17B05 17B10	theorems of Engel and Lie
 17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras	17B20	17B05 17B40 17B50	Cartan's criteria; derivations (17B40); characteristic p (17B50)
 17-nonassociative-rings/04-universal-enveloping-algebras	17B35	16S30 17B10	Poincaré-Birkhoff-Witt theorem
+17-nonassociative-rings/05-root-systems	17B22	20F55 15A63	coroots, Weyl groups (20F55), the invariant bilinear form (15A63), root pairings
+17-nonassociative-rings/06-bases-of-root-systems	17B22	20F55	simple and positive roots, the length on the Weyl group, dominant vectors
+17-nonassociative-rings/07-cartan-matrices	17B22	20F55	isomorphism, decomposition into irreducible root systems, lengths of roots
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -262,6 +275,8 @@ stem	primary	secondary	note
 20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
 20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
+20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
+20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -683,6 +698,11 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)
 57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
+58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
+58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
+58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)
+58-global-analysis/04-smooth-partitions-of-unity	58A05	57R40 57R42 57R12	embeddings (57R40) and immersions (57R42) in differential topology; smooth approximations (57R12)
+58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
 60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
