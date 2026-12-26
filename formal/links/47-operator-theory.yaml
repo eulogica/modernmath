@@ -1656,6 +1656,20 @@ thm:coercive-form-semigroup:
       constant α/c² was not found.
     checked: 2026-12-26
 
+ex:dirichlet-heat-semigroup:
+  - decl:
+      - TauCeti.PDE.dirichletSemigroup
+      - TauCeti.PDE.dirichletSemigroup_generator
+      - TauCeti.PDE.mem_domain_dirichletOperator_laplacian_iff
+      - TauCeti.PDE.mem_graph_dirichletOperator_laplacian_iff
+      - TauCeti.PDE.exists_isCoercive_laplacian_of_isBounded
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations give the contraction semigroup on a bounded open set, the weak Laplacian as its
+      generator, and the domain. The exponential decay with the constant 1/d² was not found.
+    checked: 2026-12-26
+
 def:cauchy-problem-solutions:
   - decl:
       - TauCeti.Semigroups.IsClassicalSolution
@@ -1817,7 +1831,7 @@ ex:multiplication-group:
       - TauCeti.phaseGroup
       - TauCeti.fourier_phasePropagator
       - TauCeti.isUnitary_phaseGroup
-      - TauCeti.mem_complexGenerator_domain_phaseGroup_iff
+      - TauCeti.mem_domain_phaseGroup_iff
       - TauCeti.coeFn_fourier_complexGenerator_phaseGroup
     source: tauceti
     match: partial
