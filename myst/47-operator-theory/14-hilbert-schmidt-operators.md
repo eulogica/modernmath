@@ -1,5 +1,5 @@
 (sec-hilbert-schmidt-operators)=
-# Hilbert--Schmidt operators
+# Hilbert–Schmidt operators
 
 A Hilbert–Schmidt operator is an operator $T$ between Hilbert spaces for which the squares of the norms $\|Te_i\|$ have a finite sum over
 an orthonormal basis $(e_i)$. These operators are compact, and they form a Hilbert space. On spaces of square-integrable functions they are the
