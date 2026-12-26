@@ -10561,6 +10561,78 @@
    "start": 97,
    "kind": "theorem"
   },
+  "CategoryTheory.SimplicialObject": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 48,
+   "end": 49,
+   "start": 46,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialObject.δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 87,
+   "end": 88,
+   "start": 86,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 111,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_of_gt": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 176,
+   "end": 179,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_of_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 145,
+   "end": 148,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_self": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 152,
+   "end": 154,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_succ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 164,
+   "end": 166,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.σ_comp_σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 191,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
   "CategoryTheory.SingleObj.groupoid": {
    "file": "Mathlib/CategoryTheory/SingleObj.lean",
    "module": "Mathlib.CategoryTheory.SingleObj",
@@ -82686,6 +82758,46 @@
    "start": 41,
    "kind": "lemma"
   },
+  "SSet.Subcomplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 49,
+   "end": 49,
+   "start": 48,
+   "kind": "abbrev"
+  },
+  "SSet.Subcomplex.mem_degenerate_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 269,
+   "end": 280,
+   "start": 269,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.mem_ofSimplex_obj_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 165,
+   "end": 168,
+   "start": 165,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.ofSimplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 149,
+   "end": 149,
+   "start": 148,
+   "kind": "abbrev"
+  },
+  "SSet.Subcomplex.ofSimplex_le_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 161,
+   "end": 163,
+   "start": 161,
+   "kind": "lemma"
+  },
   "SSet.boundary": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Boundary",
@@ -82693,6 +82805,38 @@
    "end": 43,
    "start": 38,
    "kind": "def"
+  },
+  "SSet.degenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 40,
+   "end": 42,
+   "start": 38,
+   "kind": "def"
+  },
+  "SSet.degenerate_app_apply": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 332,
+   "end": 335,
+   "start": 332,
+   "kind": "lemma"
+  },
+  "SSet.degenerate_eq_iUnion_range_σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 101,
+   "end": 116,
+   "start": 101,
+   "kind": "lemma"
+  },
+  "SSet.exists_nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 118,
+   "end": 131,
+   "start": 118,
+   "kind": "lemma"
   },
   "SSet.horn": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
@@ -82702,12 +82846,116 @@
    "start": 27,
    "kind": "def"
   },
+  "SSet.iSup_skeletonOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 147,
+   "end": 152,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "SSet.mem_degenerate_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 74,
+   "end": 83,
+   "start": 74,
+   "kind": "lemma"
+  },
+  "SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 155,
+   "end": 159,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "SSet.nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 46,
+   "end": 46,
+   "start": 44,
+   "kind": "def"
+  },
+  "SSet.nonDegenerate_zero": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "SSet.relativeCellComplexOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 423,
+   "end": 442,
+   "start": 419,
+   "kind": "def"
+  },
+  "SSet.relativeCellComplexOfMono.isPushout": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 391,
+   "end": 414,
+   "start": 391,
+   "kind": "lemma"
+  },
+  "SSet.skeleton": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 49,
+   "end": 55,
+   "start": 47,
+   "kind": "def"
+  },
+  "SSet.skeletonOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 129,
+   "end": 134,
+   "start": 122,
+   "kind": "def"
+  },
+  "SSet.skeletonOfMono_zero": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "lemma"
+  },
   "SSet.stdSimplex": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
    "line": 39,
    "end": 39,
    "start": 36,
+   "kind": "def"
+  },
+  "SSet.stdSimplex.mem_nonDegenerate_iff_mono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 489,
+   "end": 498,
+   "start": 489,
+   "kind": "lemma"
+  },
+  "SSet.stdSimplex.nonDegenerateEquiv": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 507,
+   "end": 512,
+   "start": 504,
+   "kind": "def"
+  },
+  "SSet.stdSimplex.nonDegenerateEquiv'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 672,
+   "end": 674,
+   "start": 670,
    "kind": "def"
   },
   "SSet.toTop": {
@@ -82717,6 +82965,30 @@
    "end": 66,
    "start": 60,
    "kind": "def"
+  },
+  "SSet.unique_nonDegenerate_dim": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 221,
+   "end": 227,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "SSet.unique_nonDegenerate_map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 237,
+   "end": 261,
+   "start": 237,
+   "kind": "lemma"
+  },
+  "SSet.unique_nonDegenerate_simplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 229,
+   "end": 235,
+   "start": 229,
+   "kind": "lemma"
   },
   "Sbtw": {
    "file": "Mathlib/Analysis/Convex/Between.lean",
@@ -87412,6 +87684,110 @@
    "line": 275,
    "end": 276,
    "start": 274,
+   "kind": "def"
+  },
+  "SimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 50,
+   "end": 54,
+   "start": 45,
+   "kind": "structure"
+  },
+  "SimplexCategory.Hom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 70,
+   "end": 71,
+   "start": 69,
+   "kind": "def"
+  },
+  "SimplexCategory.epi_iff_surjective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 637,
+   "end": 642,
+   "start": 635,
+   "kind": "theorem"
+  },
+  "SimplexCategory.epi_induction": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 107,
+   "end": 115,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "SimplexCategory.factorThruImage_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 869,
+   "end": 871,
+   "start": 869,
+   "kind": "theorem"
+  },
+  "SimplexCategory.image_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 856,
+   "end": 861,
+   "start": 856,
+   "kind": "theorem"
+  },
+  "SimplexCategory.image_ι_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 863,
+   "end": 867,
+   "start": 863,
+   "kind": "theorem"
+  },
+  "SimplexCategory.mono_iff_injective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 627,
+   "end": 632,
+   "start": 625,
+   "kind": "theorem"
+  },
+  "SimplexCategory.mono_induction": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 95,
+   "end": 103,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "SimplexCategory.morphismProperty_eq_top": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 118,
+   "end": 130,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "SimplexCategory.smallCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 116,
+   "end": 119,
+   "start": 116,
+   "kind": "instance"
+  },
+  "SimplexCategory.δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "def"
+  },
+  "SimplexCategory.σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 238,
+   "end": 239,
+   "start": 237,
    "kind": "def"
   },
   "SimplyConnectedSpace": {

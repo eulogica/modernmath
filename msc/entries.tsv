@@ -727,6 +727,8 @@ stem	primary	secondary	note
 55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem; aspherical spaces (55P20) and the homology of groups (20J06)
 55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
+55-algebraic-topology/17-simplex-category-and-simplicial-operators	55U10		finite ordinals and simplicial operators
+55-algebraic-topology/18-nondegenerate-simplices-and-skeleta	55U10		nondegenerate decomposition and skeletal attachments
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
