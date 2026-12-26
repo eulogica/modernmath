@@ -20,14 +20,15 @@ This page contains the following statements.
 \end{itemize}
 
 Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, $n\geq1$, and all spaces are normed spaces over $\mathbb{F}$. The algebraic
-tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=2$ it is the tensor product of
-Definition~\ref{def:tensor-product-of-modules}, and for larger $n$ it is an iterated one. It is spanned by the \emph{elementary tensors}
+tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=1$ it is $E_1$, for $n=2$ it is the
+tensor product of Definition~\ref{def:tensor-product-of-modules}, and for larger $n$ it is formed by iterating this construction. It is spanned by the \emph{elementary tensors}
 $x_1\otimes\dots\otimes x_n$. For every multilinear map $f\colon E_1\times\dots\times E_n\to F$ there is a unique linear map
-$\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$. The space
+$\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$
+(Proposition~\ref{prop:tensor-product-isomorphisms}(2)). The space
 $L(E_1,\dots,E_n;F)$ of bounded multilinear maps and its norm are those of Definition~\ref{def:bounded-multilinear-map}.
 
 \begin{definition}[Projective norm]\label{def:projective-tensor-norm}
-\uses{def:normed-space, def:tensor-product-of-modules}
+\uses{def:normed-space, def:tensor-product-of-modules, prop:tensor-product-isomorphisms}
 \source{\cite[Definition~43.3 and Proposition~43.1]{Treves1967}; \cite[Section~A.1, p.~438]{Pisier2020}; \cite[2.3]{Floret1997}; \cite[Definition~2.5, p.~36]{Schatten1950} for $n=2$}
 Let $E_1,\dots,E_n$ be normed spaces. The \emph{projective norm} of $u\in E_1\otimes\dots\otimes E_n$ is
 \[
@@ -54,7 +55,7 @@ Let $E_1,\dots,E_n$ be normed spaces.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:norming-functionals, thm:hahn-banach, prop:multilinear-examples, thm:finite-dimensional-norms, prop:bounded-multilinear-maps}
+\uses{cor:norming-functionals, thm:hahn-banach, prop:multilinear-examples, thm:finite-dimensional-norms, prop:bounded-multilinear-maps, thm:tensor-product-free-modules}
 \source{\cite[proof of Proposition~43.2]{Treves1967} for the first part}
 Representations of $u$ and $v$ together give a representation of $u+v$, so $\pi(u+v)\leq\pi(u)+\pi(v)$. If $\lambda\neq0$, the
 representations of $\lambda u$ arise from those of $u$ by multiplying the vectors $x_{1j}$ by $\lambda$, so
@@ -65,7 +66,8 @@ then $\|\widetilde f(u)\|\leq\sum_j\|f(x_{1j},\dots,x_{nj})\|\leq\|f\|\sum_j\|x_
 \end{equation}
 
 (1) Let $u\neq0$. There are subspaces $M_i\subseteq E_i$ of finite dimension such that $u$ is a sum of elementary tensors of vectors in
-the spaces $M_i$. Choose a basis of every $M_i$. The elementary tensors of basis vectors are linearly independent, and $u$ is a linear
+the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$, so the elementary
+tensors of basis vectors are linearly independent (Theorem~\ref{thm:tensor-product-free-modules}(2)), and $u$ is a linear
 combination of them. Let $c\neq0$ be the coefficient of $e_1\otimes\dots\otimes e_n$ in it, where $e_i$ belongs to the basis of $M_i$. The
 coordinate of $e_i$ is a linear functional on $M_i$. It is continuous, because all norms on $M_i$ are equivalent
 (Theorem~\ref{thm:finite-dimensional-norms}). By the Hahn--Banach theorem (Theorem~\ref{thm:hahn-banach}) it has an extension

@@ -20,10 +20,11 @@ This page contains the following statements.
 * {prf:ref}`thm-projective-tensor-l1`: tensor products with $\ell^1$-sums.
 
 Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, $n\geq1$, and all spaces are normed spaces over $\mathbb{F}$. The algebraic
-tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=2$ it is the tensor product of
-{prf:ref}`def-tensor-product-of-modules`, and for larger $n$ it is an iterated one. It is spanned by the *elementary tensors*
+tensor product of vector spaces $E_1,\dots,E_n$ is denoted by $E_1\otimes\dots\otimes E_n$. For $n=1$ it is $E_1$, for $n=2$ it is the
+tensor product of {prf:ref}`def-tensor-product-of-modules`, and for larger $n$ it is formed by iterating this construction. It is spanned by the *elementary tensors*
 $x_1\otimes\dots\otimes x_n$. For every multilinear map $f\colon E_1\times\dots\times E_n\to F$ there is a unique linear map
-$\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$. The space
+$\widetilde f\colon E_1\otimes\dots\otimes E_n\to F$ with $\widetilde f(x_1\otimes\dots\otimes x_n)=f(x_1,\dots,x_n)$
+({prf:ref}`prop-tensor-product-isomorphisms`(2)). The space
 $L(E_1,\dots,E_n;F)$ of bounded multilinear maps and its norm are those of {prf:ref}`def-bounded-multilinear-map`.
 
 :::{prf:definition} Projective norm
@@ -64,7 +65,8 @@ $$
 $$ (eq-projective-norm-bound)
 
 (1) Let $u\neq0$. There are subspaces $M_i\subseteq E_i$ of finite dimension such that $u$ is a sum of elementary tensors of vectors in
-the spaces $M_i$. Choose a basis of every $M_i$. The elementary tensors of basis vectors are linearly independent, and $u$ is a linear
+the spaces $M_i$. Choose a basis of every $M_i$. These bases can be extended to bases of the spaces $E_i$, so the elementary
+tensors of basis vectors are linearly independent ({prf:ref}`thm-tensor-product-free-modules`(2)), and $u$ is a linear
 combination of them. Let $c\neq0$ be the coefficient of $e_1\otimes\dots\otimes e_n$ in it, where $e_i$ belongs to the basis of $M_i$. The
 coordinate of $e_i$ is a linear functional on $M_i$. It is continuous, because all norms on $M_i$ are equivalent
 ({prf:ref}`thm-finite-dimensional-norms`). By the Hahn–Banach theorem ({prf:ref}`thm-hahn-banach`) it has an extension
