@@ -260,6 +260,9 @@ $$
 Since $\varepsilon>0$ is arbitrary, both claims follow.
 :::
 
+For maps of class $C^1$ on open subsets of $\mathbb{R}^n$, {prf:ref}`lem-measure-differentiable-image` contains a version of (1) for
+integrals of nonnegative functions.
+
 (sec-cv-integrals)=
 ## Change of variables in integrals
 
