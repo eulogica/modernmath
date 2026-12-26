@@ -10711,6 +10711,78 @@
    "start": 97,
    "kind": "theorem"
   },
+  "CategoryTheory.SimplicialObject": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 48,
+   "end": 49,
+   "start": 46,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialObject.δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 87,
+   "end": 88,
+   "start": 86,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 111,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_of_gt": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 176,
+   "end": 179,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_of_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 145,
+   "end": 148,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_self": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 152,
+   "end": 154,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.δ_comp_σ_succ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 164,
+   "end": 166,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.σ_comp_σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 191,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
   "CategoryTheory.SingleObj.groupoid": {
    "file": "Mathlib/CategoryTheory/SingleObj.lean",
    "module": "Mathlib.CategoryTheory.SingleObj",
@@ -23916,6 +23988,118 @@
    "end": 252,
    "start": 245,
    "kind": "def"
+  },
+  "FDRep.average_char_eq_finrank_invariants": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 218,
+   "end": 223,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "FDRep.char_conj": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 201,
+   "end": 202,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "FDRep.char_dual": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 205,
+   "end": 206,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "FDRep.char_iso": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 188,
+   "end": 191,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "FDRep.char_linHom": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 209,
+   "end": 211,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "FDRep.char_one": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 179,
+   "end": 180,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "FDRep.char_orthonormal": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 252,
+   "end": 259,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "FDRep.char_tensor": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 184,
+   "end": 185,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "FDRep.character": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 172,
+   "end": 173,
+   "start": 170,
+   "kind": "def"
+  },
+  "FDRep.dualTensorIsoLinHom": {
+   "file": "Mathlib/RepresentationTheory/FDRep.lean",
+   "module": "Mathlib.RepresentationTheory.FDRep",
+   "line": 209,
+   "end": 212,
+   "start": 207,
+   "kind": "def"
+  },
+  "FDRep.isIntegral_character": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 213,
+   "end": 214,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "FDRep.scalar_product_char_eq_finrank_equivariant": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 230,
+   "end": 239,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "FDRep.simple_iff_char_is_norm_one": {
+   "file": "Mathlib/RepresentationTheory/FinGroupCharZero.lean",
+   "module": "Mathlib.RepresentationTheory.FinGroupCharZero",
+   "line": 121,
+   "end": 128,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "FDRep.simple_iff_end_is_rank_one": {
+   "file": "Mathlib/RepresentationTheory/FinGroupCharZero.lean",
+   "module": "Mathlib.RepresentationTheory.FinGroupCharZero",
+   "line": 90,
+   "end": 114,
+   "start": 85,
+   "kind": "lemma"
   },
   "FaithfulSMul": {
    "file": "Mathlib/Algebra/Group/Action/Faithful.lean",
@@ -83467,12 +83651,204 @@
    "start": 58,
    "kind": "def"
   },
+  "Representation.Equiv.dualTensorHom": {
+   "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+   "module": "Mathlib.RepresentationTheory.Intertwining",
+   "line": 860,
+   "end": 863,
+   "start": 859,
+   "kind": "def"
+  },
+  "Representation.IntertwiningMap.ker": {
+   "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+   "module": "Mathlib.RepresentationTheory.Intertwining",
+   "line": 138,
+   "end": 140,
+   "start": 136,
+   "kind": "def"
+  },
+  "Representation.IntertwiningMap.range": {
+   "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+   "module": "Mathlib.RepresentationTheory.Intertwining",
+   "line": 127,
+   "end": 130,
+   "start": 125,
+   "kind": "def"
+  },
+  "Representation.averageMap": {
+   "file": "Mathlib/RepresentationTheory/Invariants.lean",
+   "module": "Mathlib.RepresentationTheory.Invariants",
+   "line": 129,
+   "end": 130,
+   "start": 126,
+   "kind": "def"
+  },
+  "Representation.card_inv_mul_sum_char_eq_finrank": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 118,
+   "end": 122,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "Representation.card_inv_mul_sum_char_mul_char_eq_finrank": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 129,
+   "end": 133,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "Representation.char_conj": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 94,
+   "end": 95,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "Representation.char_dual": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 98,
+   "end": 99,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "Representation.char_iso": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 79,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "Representation.char_linHom": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 102,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "Representation.char_one": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 68,
+   "end": 69,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Representation.char_orthonormal": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 148,
+   "end": 158,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "Representation.char_tensor": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "Representation.character": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "def"
+  },
+  "Representation.dual": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 670,
+   "end": 676,
+   "start": 667,
+   "kind": "def"
+  },
+  "Representation.dual_apply": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 679,
+   "end": 680,
+   "start": 678,
+   "kind": "theorem"
+  },
   "Representation.invariants": {
    "file": "Mathlib/RepresentationTheory/Invariants.lean",
    "module": "Mathlib.RepresentationTheory.Invariants",
    "line": 76,
    "end": 80,
    "start": 74,
+   "kind": "def"
+  },
+  "Representation.isIntegral_character": {
+   "file": "Mathlib/RepresentationTheory/Character.lean",
+   "module": "Mathlib.RepresentationTheory.Character",
+   "line": 106,
+   "end": 114,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "Representation.isProj_averageMap": {
+   "file": "Mathlib/RepresentationTheory/Invariants.lean",
+   "module": "Mathlib.RepresentationTheory.Invariants",
+   "line": 144,
+   "end": 145,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Representation.leftRegular": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 402,
+   "end": 402,
+   "start": 401,
+   "kind": "abbrev"
+  },
+  "Representation.leftRegularMapEquiv": {
+   "file": "Mathlib/RepresentationTheory/Equiv.lean",
+   "module": "Mathlib.RepresentationTheory.Equiv",
+   "line": 162,
+   "end": 170,
+   "start": 160,
+   "kind": "def"
+  },
+  "Representation.leftRegularMapEquiv_symm_single": {
+   "file": "Mathlib/RepresentationTheory/Equiv.lean",
+   "module": "Mathlib.RepresentationTheory.Equiv",
+   "line": 172,
+   "end": 174,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "Representation.linearize": {
+   "file": "Mathlib/RepresentationTheory/Action.lean",
+   "module": "Mathlib.RepresentationTheory.Action",
+   "line": 44,
+   "end": 47,
+   "start": 41,
+   "kind": "def"
+  },
+  "Representation.linearize_single": {
+   "file": "Mathlib/RepresentationTheory/Action.lean",
+   "module": "Mathlib.RepresentationTheory.Action",
+   "line": 49,
+   "end": 51,
+   "start": 49,
+   "kind": "lemma"
+  },
+  "Representation.ofMulAction": {
+   "file": "Mathlib/RepresentationTheory/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Basic",
+   "line": 395,
+   "end": 399,
+   "start": 394,
    "kind": "def"
   },
   "Ring.DimensionLEOne": {
@@ -84433,6 +84809,46 @@
    "start": 41,
    "kind": "lemma"
   },
+  "SSet.Subcomplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 49,
+   "end": 49,
+   "start": 48,
+   "kind": "abbrev"
+  },
+  "SSet.Subcomplex.mem_degenerate_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 269,
+   "end": 280,
+   "start": 269,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.mem_ofSimplex_obj_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 165,
+   "end": 168,
+   "start": 165,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.ofSimplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 149,
+   "end": 149,
+   "start": 148,
+   "kind": "abbrev"
+  },
+  "SSet.Subcomplex.ofSimplex_le_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex",
+   "line": 161,
+   "end": 163,
+   "start": 161,
+   "kind": "lemma"
+  },
   "SSet.boundary": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Boundary",
@@ -84440,6 +84856,38 @@
    "end": 43,
    "start": 38,
    "kind": "def"
+  },
+  "SSet.degenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 40,
+   "end": 42,
+   "start": 38,
+   "kind": "def"
+  },
+  "SSet.degenerate_app_apply": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 332,
+   "end": 335,
+   "start": 332,
+   "kind": "lemma"
+  },
+  "SSet.degenerate_eq_iUnion_range_σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 101,
+   "end": 116,
+   "start": 101,
+   "kind": "lemma"
+  },
+  "SSet.exists_nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 118,
+   "end": 131,
+   "start": 118,
+   "kind": "lemma"
   },
   "SSet.horn": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
@@ -84449,12 +84897,116 @@
    "start": 27,
    "kind": "def"
   },
+  "SSet.iSup_skeletonOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 147,
+   "end": 152,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "SSet.mem_degenerate_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 74,
+   "end": 83,
+   "start": 74,
+   "kind": "lemma"
+  },
+  "SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 155,
+   "end": 159,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "SSet.nonDegenerate": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 46,
+   "end": 46,
+   "start": 44,
+   "kind": "def"
+  },
+  "SSet.nonDegenerate_zero": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "SSet.relativeCellComplexOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 423,
+   "end": 442,
+   "start": 419,
+   "kind": "def"
+  },
+  "SSet.relativeCellComplexOfMono.isPushout": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 391,
+   "end": 414,
+   "start": 391,
+   "kind": "lemma"
+  },
+  "SSet.skeleton": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 49,
+   "end": 55,
+   "start": 47,
+   "kind": "def"
+  },
+  "SSet.skeletonOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 129,
+   "end": 134,
+   "start": 122,
+   "kind": "def"
+  },
+  "SSet.skeletonOfMono_zero": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "lemma"
+  },
   "SSet.stdSimplex": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
    "line": 39,
    "end": 39,
    "start": 36,
+   "kind": "def"
+  },
+  "SSet.stdSimplex.mem_nonDegenerate_iff_mono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 489,
+   "end": 498,
+   "start": 489,
+   "kind": "lemma"
+  },
+  "SSet.stdSimplex.nonDegenerateEquiv": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 507,
+   "end": 512,
+   "start": 504,
+   "kind": "def"
+  },
+  "SSet.stdSimplex.nonDegenerateEquiv'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 672,
+   "end": 674,
+   "start": 670,
    "kind": "def"
   },
   "SSet.toTop": {
@@ -84464,6 +85016,30 @@
    "end": 66,
    "start": 60,
    "kind": "def"
+  },
+  "SSet.unique_nonDegenerate_dim": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 221,
+   "end": 227,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "SSet.unique_nonDegenerate_map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 237,
+   "end": 261,
+   "start": 237,
+   "kind": "lemma"
+  },
+  "SSet.unique_nonDegenerate_simplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
+   "line": 229,
+   "end": 235,
+   "start": 229,
+   "kind": "lemma"
   },
   "Sbtw": {
    "file": "Mathlib/Analysis/Convex/Between.lean",
@@ -89161,6 +89737,110 @@
    "start": 274,
    "kind": "def"
   },
+  "SimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 50,
+   "end": 54,
+   "start": 45,
+   "kind": "structure"
+  },
+  "SimplexCategory.Hom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 70,
+   "end": 71,
+   "start": 69,
+   "kind": "def"
+  },
+  "SimplexCategory.epi_iff_surjective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 637,
+   "end": 642,
+   "start": 635,
+   "kind": "theorem"
+  },
+  "SimplexCategory.epi_induction": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 107,
+   "end": 115,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "SimplexCategory.factorThruImage_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 869,
+   "end": 871,
+   "start": 869,
+   "kind": "theorem"
+  },
+  "SimplexCategory.image_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 856,
+   "end": 861,
+   "start": 856,
+   "kind": "theorem"
+  },
+  "SimplexCategory.image_ι_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 863,
+   "end": 867,
+   "start": 863,
+   "kind": "theorem"
+  },
+  "SimplexCategory.mono_iff_injective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 627,
+   "end": 632,
+   "start": 625,
+   "kind": "theorem"
+  },
+  "SimplexCategory.mono_induction": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 95,
+   "end": 103,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "SimplexCategory.morphismProperty_eq_top": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty",
+   "line": 118,
+   "end": 130,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "SimplexCategory.smallCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
+   "line": 116,
+   "end": 119,
+   "start": 116,
+   "kind": "instance"
+  },
+  "SimplexCategory.δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "def"
+  },
+  "SimplexCategory.σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+   "line": 238,
+   "end": 239,
+   "start": 237,
+   "kind": "def"
+  },
   "SimplyConnectedSpace": {
    "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
    "module": "Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected",
@@ -91621,6 +92301,38 @@
    "end": 98,
    "start": 90,
    "kind": "theorem"
+  },
+  "Subrepresentation": {
+   "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+   "module": "Mathlib.RepresentationTheory.Subrepresentation",
+   "line": 32,
+   "end": 35,
+   "start": 28,
+   "kind": "structure"
+  },
+  "Subrepresentation.quotient": {
+   "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+   "module": "Mathlib.RepresentationTheory.Subrepresentation",
+   "line": 116,
+   "end": 118,
+   "start": 115,
+   "kind": "def"
+  },
+  "Subrepresentation.subrepresentationSubmoduleOrderIso": {
+   "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+   "module": "Mathlib.RepresentationTheory.Subrepresentation",
+   "line": 197,
+   "end": 202,
+   "start": 194,
+   "kind": "def"
+  },
+  "Subrepresentation.toRepresentation": {
+   "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+   "module": "Mathlib.RepresentationTheory.Subrepresentation",
+   "line": 56,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
   },
   "Subring.center": {
    "file": "Mathlib/Algebra/Ring/Subring/Basic.lean",

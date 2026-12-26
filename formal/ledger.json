@@ -18519,6 +18519,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.SimplicialObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "abbrev",
+  "line": 48,
+  "labels": [
+   "def:simplicial-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "def:simplicial-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ_comp_δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ_comp_σ_of_gt",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ_comp_σ_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ_comp_σ_self",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.δ_comp_σ_succ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.σ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:simplicial-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.σ_comp_σ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SingleObj.groupoid",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/SingleObj.lean",
@@ -39607,6 +39724,188 @@
   "line": 248,
   "labels": [
    "lem:irreducible-homeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.average_char_eq_finrank_invariants",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "lem:average-character-invariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_conj",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_dual",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_iso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_linHom",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_one",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_orthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:orthogonality-of-irreducible-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.char_tensor",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.character",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "def:finite-group-representation-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.dualTensorIsoLinHom",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/FDRep.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "prop:representation-dual-tensor-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.isIntegral_character",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:finite-group-character-values-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.scalar_product_char_eq_finrank_equivariant",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:character-inner-product-intertwiner-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.simple_iff_char_is_norm_one",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/FinGroupCharZero.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "cor:irreducibility-character-norm-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FDRep.simple_iff_end_is_rank_one",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/FinGroupCharZero.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "lem:irreducible-representation-endomorphism-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -135332,6 +135631,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Representation.Equiv.dualTensorHom",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+  "kind": "def",
+  "line": 860,
+  "labels": [
+   "prop:representation-dual-tensor-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.IntertwiningMap.ker",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "prop:intertwiner-kernel-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.IntertwiningMap.range",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Intertwining.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "prop:intertwiner-kernel-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.averageMap",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Invariants.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:finite-group-invariant-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.card_inv_mul_sum_char_eq_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "lem:average-character-invariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.card_inv_mul_sum_char_mul_char_eq_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:character-inner-product-intertwiner-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_conj",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_dual",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_iso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_linHom",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_one",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:representation-character-basic-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_orthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:orthogonality-of-irreducible-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.char_tensor",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:characters-of-representation-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.character",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:finite-group-representation-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.dual",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Basic.lean",
+  "kind": "def",
+  "line": 670,
+  "labels": [
+   "def:dual-group-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.dual_apply",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Basic.lean",
+  "kind": "theorem",
+  "line": 679,
+  "labels": [
+   "def:dual-group-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Representation.invariants",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Invariants.lean",
@@ -135339,6 +135846,110 @@
   "line": 76,
   "labels": [
    "def:g-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.isIntegral_character",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Character.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:finite-group-character-values-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.isProj_averageMap",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Invariants.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:finite-group-invariant-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.leftRegular",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Basic.lean",
+  "kind": "abbrev",
+  "line": 402,
+  "labels": [
+   "def:permutation-and-regular-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.leftRegularMapEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Equiv.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "prop:regular-representation-evaluation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.leftRegularMapEquiv_symm_single",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Equiv.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "prop:regular-representation-evaluation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.linearize",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Action.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:permutation-and-regular-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.linearize_single",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Action.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "def:permutation-and-regular-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.ofMulAction",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Basic.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "def:permutation-and-regular-representations"
   ],
   "sha256": null,
   "group": 2,
@@ -136900,6 +137511,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Subcomplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+  "kind": "abbrev",
+  "line": 49,
+  "labels": [
+   "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.mem_degenerate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 269,
+  "labels": [
+   "prop:simplicial-subset-degeneracy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.mem_ofSimplex_obj_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.ofSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+  "kind": "abbrev",
+  "line": 149,
+  "labels": [
+   "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.ofSimplex_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.boundary",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
@@ -136907,6 +137583,58 @@
   "line": 41,
   "labels": [
    "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.degenerate",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:degenerate-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.degenerate_app_apply",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 332,
+  "labels": [
+   "prop:simplicial-subset-degeneracy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.degenerate_eq_iUnion_range_σ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:degeneracy-via-elementary-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.exists_nonDegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "thm:eilenberg-zilber-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -136926,6 +137654,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.iSup_skeletonOfMono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "prop:simplicial-skeletal-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.mem_degenerate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:degeneracy-via-elementary-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:simplicial-skeletal-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.nonDegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:degenerate-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.nonDegenerate_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:degeneracy-via-elementary-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.relativeCellComplexOfMono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "def",
+  "line": 423,
+  "labels": [
+   "thm:simplicial-skeletal-attachment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.relativeCellComplexOfMono.isPushout",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "lemma",
+  "line": 391,
+  "labels": [
+   "thm:simplicial-skeletal-attachment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.skeleton",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:simplicial-skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.skeletonOfMono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "def:simplicial-skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.skeletonOfMono_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:simplicial-skeletal-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.stdSimplex",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
@@ -136939,6 +137797,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.stdSimplex.mem_nonDegenerate_iff_mono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 489,
+  "labels": [
+   "prop:nondegenerate-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.nonDegenerateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 507,
+  "labels": [
+   "prop:nondegenerate-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.nonDegenerateEquiv'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 672,
+  "labels": [
+   "prop:nondegenerate-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.toTop",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
@@ -136946,6 +137843,45 @@
   "line": 65,
   "labels": [
    "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.unique_nonDegenerate_dim",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "thm:eilenberg-zilber-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.unique_nonDegenerate_map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "thm:eilenberg-zilber-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.unique_nonDegenerate_simplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "thm:eilenberg-zilber-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -144540,6 +145476,175 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimplexCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+  "kind": "structure",
+  "line": 50,
+  "labels": [
+   "def:simplex-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:simplex-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.epi_iff_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 637,
+  "labels": [
+   "prop:simplex-category-image-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.epi_induction",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:simplex-category-generated-by-cofaces-and-codegeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.factorThruImage_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 869,
+  "labels": [
+   "prop:simplex-category-image-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 856,
+  "labels": [
+   "prop:simplex-category-image-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.image_ι_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 863,
+  "labels": [
+   "prop:simplex-category-image-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.mono_iff_injective",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 627,
+  "labels": [
+   "prop:simplex-category-image-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.mono_induction",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:simplex-category-generated-by-cofaces-and-codegeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.morphismProperty_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:simplex-category-generated-by-cofaces-and-codegeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.smallCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
+  "kind": "instance",
+  "line": 116,
+  "labels": [
+   "def:simplex-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "def",
+  "line": 234,
+  "labels": [
+   "def:simplex-category-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.σ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "def:simplex-category-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimplyConnectedSpace",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
@@ -148507,6 +149612,58 @@
   "line": 92,
   "labels": [
    "lem:fekete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subrepresentation",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+  "kind": "structure",
+  "line": 32,
+  "labels": [
+   "def:subquotient-group-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subrepresentation.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:subquotient-group-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subrepresentation.subrepresentationSubmoduleOrderIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "prop:subrepresentations-group-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subrepresentation.toRepresentation",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Subrepresentation.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:subquotient-group-representations"
   ],
   "sha256": null,
   "group": 2,

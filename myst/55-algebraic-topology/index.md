@@ -24,6 +24,10 @@ bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their lo
 [direct sums, bundles of linear maps, and Riemannian metrics](#sec-vector-bundle-constructions). Permanent tags assigned in this area begin
 with X.
 
+*55Uxx Applied homological algebra and category theory in algebraic topology* treats
+[the simplex category and simplicial operators](#sec-simplex-category-and-simplicial-operators),
+and [nondegenerate simplices and skeleta](#sec-nondegenerate-simplices-and-skeleta).
+
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area with
 its sub-areas and subjects. The page on homotopy groups contains the notions that the
