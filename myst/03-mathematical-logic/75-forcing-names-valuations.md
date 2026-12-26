@@ -6,14 +6,15 @@ $p$ is a condition in $P$. A filter $G$ on $P$ turns every name $\sigma$ into a 
 $\sigma^G$: the elements of $\sigma^G$ are the valuations $\tau^G$ of those $\tau$ for which there
 is a pair $(\tau,p)$ in $\sigma$ with $p\in G$. So a name describes a set that depends on a filter
 that is not yet known. In the method of forcing the names belong to a given model of set theory, the
-filter does not, and the valuations of the names in the model form a larger model, which contains
+filter in general does not, and the valuations of the names in the model form a model that contains
 the filter.
 
 For example, let $P$ be the set of the finite partial functions from $\mathbb{N}$ to $\{0,1\}$. The
 union $g$ of a filter $G$ on $P$ is a function from a subset of $\mathbb{N}$ to $\{0,1\}$, and there
 is a name, which does not depend on $G$, whose valuation is the set of the numbers $n$ with $g(n)=1$
-({prf:ref}`ex-forcing-names`). Every set $x$ has a canonical name, whose valuation is $x$ for every
-filter, and there is a name whose valuation is the filter itself.
+({prf:ref}`ex-forcing-names`). If $P$ has a weakest condition, then every set $x$ has a canonical
+name, whose valuation is $x$ for every filter, and there is a name whose valuation is the filter
+itself.
 
 This page contains:
 
@@ -83,8 +84,8 @@ $\sigma\in V^P_{\beta+1}$.
 
 (2) Let $(\tau,p)\in\sigma$. The pair is $\{\{\tau\},\{\tau,p\}\}$, so
 $\tau\in\{\tau\}\in(\tau,p)\in\sigma$, and the rank of an element of a set is less than the rank of
-the set ({prf:ref}`def-von-neumann-hierarchy`). A sequence as described would give a strictly
-decreasing sequence of ordinals.
+the set ({prf:ref}`prop-rank-rules`(2)). A sequence as described would give a strictly decreasing
+sequence of ordinals.
 
 (3) Otherwise there is a $P$-name $\sigma\notin\mathcal{C}$ of least rank. By (2),
 $\operatorname{dom}(\sigma)\subseteq\mathcal{C}$, so $\sigma\in\mathcal{C}$, a contradiction.
@@ -162,9 +163,9 @@ Let $P$ be a forcing notion and $G\subseteq P$.
 (2) Suppose that this holds for the immediate subnames of $\sigma$. By (1), every element of
 $\sigma^G$ is equal to $\tau^G$ for some $\tau\in\operatorname{dom}(\sigma)$, and
 $\operatorname{rank}(\tau^G)+1\leq\operatorname{rank}(\tau)+1\leq\operatorname{rank}(\sigma)$ by
-{prf:ref}`prop-forcing-names-induction`(2). Since $\operatorname{rank}(\sigma^G)$ is the supremum of
-the ordinals $\operatorname{rank}(z)+1$ with $z\in\sigma^G$, the inequality holds for $\sigma$. So
-it holds for all $P$-names, by {prf:ref}`prop-forcing-names-induction`(3).
+{prf:ref}`prop-forcing-names-induction`(2). So the inequality holds for $\sigma$, by
+{prf:ref}`prop-rank-rules`(1). So it holds for all $P$-names, by
+{prf:ref}`prop-forcing-names-induction`(3).
 
 (3) Let $z\in\sigma^G$ with $\sigma\in N$. By (1) there is $\tau\in\operatorname{dom}(\sigma)$ with
 $z=\tau^G$, and $\tau\in N$.
@@ -173,11 +174,12 @@ $z=\tau^G$, and $\tau\in N$.
 (sec-canonical-generic-names)=
 ## Canonical names and the name of the filter
 
-In this section the forcing notion $P$ has a condition $1$ with $p\leq1$ for every $p\in P$. Every
-nonempty upper set in $P$ contains $1$; in particular every filter on $P$ does. One can always add
-such a condition: the forcing notion that is obtained from $P$ by adding a new condition that is
-weaker than all conditions in $P$ is forcing equivalent to $P$
-({prf:ref}`prop-forcing-equivalence-examples`(4)).
+In this section the forcing notion $P$ has a condition $1$ with $p\leq1$ for every $p\in P$. If
+there are several such conditions, then one of them is chosen and kept fixed, and the names that are
+defined below depend on this choice. Every nonempty upper set in $P$ contains $1$; in particular
+every filter on $P$ does. One can always add such a condition: the forcing notion that is obtained
+from $P$ by adding a new condition that is weaker than all conditions in $P$ is forcing equivalent
+to $P$ ({prf:ref}`prop-forcing-equivalence-examples`(4)).
 
 :::{prf:definition} Canonical name of a set
 :label: def-canonical-forcing-name
@@ -304,7 +306,10 @@ For a bijective map $f$ apply this to $f^{-1}\circ f$ and $f\circ f^{-1}$.
 
 (2) If the statement holds for the immediate subnames of $\sigma$, then
 $$
-f_*(\sigma)^H=\{f_*(\tau)^H:(\tau,p)\in\sigma,\ f(p)\in H\}=\{\tau^{f^{-1}(H)}:(\tau,p)\in\sigma,\ p\in f^{-1}(H)\}=\sigma^{f^{-1}(H)}.
+\begin{aligned}
+f_*(\sigma)^H&=\{f_*(\tau)^H:(\tau,p)\in\sigma,\ f(p)\in H\}\\
+&=\{\tau^{f^{-1}(H)}:(\tau,p)\in\sigma,\ p\in f^{-1}(H)\}=\sigma^{f^{-1}(H)}.
+\end{aligned}
 $$
 
 (3) If $f$ is injective, then $f^{-1}(f(G))=G$, and (2) applies.
@@ -334,13 +339,13 @@ carried out directly for an ordered set, without a Boolean algebra (p. 235 of {c
 
 The definitions of this page are those of Kunen's books, in which a name is a set of pairs of a name
 and a condition (Definitions VII.2.5, VII.2.6, VII.2.7, VII.2.10, and VII.2.12 of {cite}`Kunen1980`;
-Definitions IV.2.5, IV.2.7, IV.2.9, and IV.2.11 of {cite}`Kunen2011`). There $P$ belongs to a
-transitive model of set theory and has a greatest element, and only the names in the model are used;
-the statements on valuations hold for every subset $G$ of $P$ that contains the greatest element, as
-Kunen remarks (p. 191 of {cite}`Kunen1980`). The examples are from the same book (pp. 189–192, and
-Lemma VII.2.17 of {cite}`Kunen1980`), and so are the images of names under a map (Definition
-VII.7.12 and Lemma VII.7.13 of {cite}`Kunen1980`). Classes of names that are closed under subnames,
-in the place of the names in a model, follow the formalisation in Tau Ceti.
+Definitions IV.2.5, IV.2.7, IV.2.9, and IV.2.11 of {cite}`Kunen2011`). There $P$ has a greatest
+element, and in the applications it belongs to a transitive model of set theory, and only the names
+in the model are used; the statements on valuations hold for every subset $G$ of $P$ that contains
+the greatest element, as Kunen remarks (p. 191 of {cite}`Kunen1980`). The examples are from the same
+book (pp. 189–192, and Lemma VII.2.17 of {cite}`Kunen1980`), and so are the images of names under a
+map (Definition VII.7.12 and Lemma VII.7.13 of {cite}`Kunen1980`). Classes of names that are closed
+under subnames, in the place of the names in a model, follow the formalisation in Tau Ceti.
 
 % formalisation-note
 

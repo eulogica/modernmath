@@ -113,9 +113,9 @@ $$
 \bigl\lVert\varphi\bigl(\widehat{f_*(\sigma_1)},\dots,\widehat{f_*(\sigma_n)}\bigr)\bigr\rVert_{\widehat{N}}=\bar{f}\bigl(\lVert\varphi(\widehat{\sigma_1},\dots,\widehat{\sigma_n})\rVert_{\widehat{N}}\bigr).
 $$
 So for every $p\in P$,
-$e(p)\leq\lVert\varphi(\widehat{\sigma_1},\dots,\widehat{\sigma_n})\rVert_{\widehat{N}}$ if and only
-if
-$e(f(p))\leq\bigl\lVert\varphi\bigl(\widehat{f_*(\sigma_1)},\dots,\widehat{f_*(\sigma_n)}\bigr)\bigr\rVert_{\widehat{N}}$.
+$$
+e(p)\leq\lVert\varphi(\widehat{\sigma_1},\dots,\widehat{\sigma_n})\rVert_{\widehat{N}}\iff e(f(p))\leq\bigl\lVert\varphi\bigl(\widehat{f_*(\sigma_1)},\dots,\widehat{f_*(\sigma_n)}\bigr)\bigr\rVert_{\widehat{N}}.
+$$
 For $N=V^P$ both statements also hold with the class $V^B$ in the place of $\widehat{N}$.
 :::
 
@@ -227,8 +227,9 @@ order of $Q$, $a\leq a$, and no other relation between $a$ and the elements of $
    $e(q_1)\leq u_n\wedge\lVert\tau=\check{s}\rVert\leq\lVert\check{n}\in\check{s}\rVert=0$. Both cases
    are impossible.
 
-   Finally, $e(a)\vee e(\emptyset)=1$, because every condition is compatible with $a$ or with
-   $\emptyset$. So $b=b\wedge(e(a)\vee e(\emptyset))=e(a)$.
+   Finally, $e(a)\vee e(\emptyset)=1$ by {prf:ref}`prop-boolean-completion-antichains`(2), because
+   every condition is compatible with $a$ or with $\emptyset$. So
+   $b=b\wedge(e(a)\vee e(\emptyset))=e(a)$.
 :::
 
 % history

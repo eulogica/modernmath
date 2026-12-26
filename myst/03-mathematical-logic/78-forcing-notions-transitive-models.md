@@ -41,7 +41,7 @@ that meets all of them.
 Let $M$ be a transitive set. A *forcing notion in $M$* is a forcing notion $P$ such that the set $P$
 and the set
 $$
-L_P=\{(p,q)\in P\times P:p\leq q\}
+R_P=\{(p,q)\in P\times P:p\leq q\}
 $$
 are elements of $M$.
 :::
@@ -54,11 +54,11 @@ element of $M$.
 
 For each of the following statements there is a $\Delta_0$-formula $\varphi$ such that for every
 transitive set $M$ the statement holds if and only if $M$ satisfies $\varphi$ at the sets that occur
-in the statement, together with $P$ and $L_P$ in (2)–(6). The formula depends neither on $M$ nor on
+in the statement, together with $P$ and $R_P$ in (2)–(6). The formula depends neither on $M$ nor on
 $P$. In (2)–(6), $P$ is a forcing notion in $M$.
 
-1. For $C,L\in M$: $C$ is a forcing notion with the order $\{(p,q):(p,q)\in L\}$, and
-   $L\subseteq C\times C$.
+1. For $C,R\in M$: $R\subseteq C\times C$, and $C$ is a forcing notion with the order in which
+   $p\leq q$ if and only if $(p,q)\in R$.
 1. For $D\in M$: $D$ is a dense subset of $P$, a lower set, an upper set, a filter, an antichain, or a
    predense set in $P$.
 1. For $U\in M$: $U$ is a regular cut in $P$.
@@ -72,18 +72,18 @@ $P$. In (2)–(6), $P$ is a forcing notion in $M$.
 A $\Delta_0$-formula holds in $M$ at elements of $M$ if and only if it holds in every transitive set
 that contains $M$ ({prf:ref}`prop-delta-zero-absolute`), and there its bounded quantifiers range
 over all elements of the sets that bound them. So it is enough to express the statements with
-quantifiers that are bounded by the given sets, by $P$ and $L_P$, or by elements of these sets.
+quantifiers that are bounded by the given sets, by $P$ and $R_P$, or by elements of these sets.
 
 By {prf:ref}`ex-delta-zero-formulas`(2) the relation $z=\{x,y\}$ is given by a $\Delta_0$-formula.
 So $z=(x,y)$ is given by the $\Delta_0$-formula
 $$
 \exists u\in z\;\exists v\in z\;\bigl(u=\{x,x\}\wedge v=\{x,y\}\wedge\forall w\in z\;(w=u\vee w=v)\bigr),
 $$
-and $p\leq q$ by $\exists z\in L_P\;z=(p,q)$. Below, $p$, $q$, $r$, and $s$ are bounded by $P$, or
+and $p\leq q$ by $\exists z\in R_P\;z=(p,q)$. Below, $p$, $q$, $r$, and $s$ are bounded by $P$, or
 by $C$ in (1).
 
-(1) The set $C$ has an element, every $z\in L$ is equal to $(p,q)$ for some $p\in C$ and $q\in C$,
-and the relation $\exists z\in L\;z=(p,q)$ is reflexive and transitive on $C$.
+(1) The set $C$ has an element, every $z\in R$ is equal to $(p,q)$ for some $p\in C$ and $q\in C$,
+and the relation $\exists z\in R\;z=(p,q)$ is reflexive and transitive on $C$.
 
 (4) The conditions $p$ and $q$ are compatible if there is $r$ with $r\leq p$ and $r\leq q$, and
 $p\leq^*q$ means that every $r$ with $r\leq p$ is compatible with $q$.
@@ -127,11 +127,11 @@ Let $M$ be a transitive set, $P$ a forcing notion in $M$, and $\kappa\in M$.
 
 1. There is an $L_\in$-formula $\chi(x,y,z)$, which depends neither on $M$ nor on $P$ and $\kappa$,
    such that $P$ satisfies the $\kappa$-chain condition in $M$ if and only if
-   $M\models\chi(P,L_P,\kappa)$.
+   $M\models\chi(P,R_P,\kappa)$.
 1. If every antichain $A\in M$ in $P$ has cardinality $|A|<|\kappa|$, then $P$ satisfies the
    $\kappa$-chain condition in $M$.
-1. If $P$ satisfies the countable chain condition and $\kappa$ is uncountable, then $P$ satisfies the
-   $\kappa$-chain condition in $M$.
+1. If $P$ satisfies the countable chain condition and the set $\kappa$ is uncountable, not only in the
+   sense of $M$, then $P$ satisfies the $\kappa$-chain condition in $M$.
 1. Suppose that $\kappa\neq\emptyset$ and that $P$ is the set $\kappa$ with the order in which
    $p\leq q$ only if $p=q$. Then $P$ does not satisfy the $\kappa$-chain condition in $M$. If $M$ is
    countable, then $P$, like every forcing notion in $M$, satisfies the countable chain condition.
@@ -152,14 +152,15 @@ $\Delta_0$-formulas are absolute for $M$ ({prf:ref}`prop-delta-zero-absolute`).
 (3) If $A$ is a countable set and $\kappa$ is uncountable, then $|A|<|\kappa|$.
 
 (4) Any two distinct elements of $P$ are incompatible, so $A=\kappa=P$ is an antichain that belongs
-to $M$. The identity map of $\kappa$ is the set $\{(x,x):x\in\kappa\}=L_P$, which belongs to $M$
+to $M$. The identity map of $\kappa$ is the set $\{(x,x):x\in\kappa\}=R_P$, which belongs to $M$
 because $P$ is a forcing notion in $M$. If $M$ is countable, then so are all subsets of $M$, and all
 antichains in forcing notions in $M$ are subsets of $M$.
 :::
 
-By (4), a forcing notion can satisfy the countable chain condition although it does not satisfy the
-$\kappa$-chain condition in $M$ for an element $\kappa$ of $M$ that is an uncountable cardinal in
-the sense of $M$. So the notion is not absolute, in contrast to the notions in
+For example, let $M$ be a countable transitive model of ZF, and let $\kappa$ be the first
+uncountable cardinal in the sense of $M$. By (4) the forcing notion $\kappa$, with the order in
+which $p\leq q$ only if $p=q$, satisfies the countable chain condition, but not the $\kappa$-chain
+condition in $M$. So the notion is not absolute, in contrast to the notions in
 {prf:ref}`thm-absolute-order-notions`. In the theory of forcing the condition in the sense of $M$ is
 the relevant one.
 
@@ -201,9 +202,9 @@ belong to $M$.
 1. If $F\in M$ and $F\subseteq\operatorname{RO}^M(P)$, then the supremum and the infimum of $F$ in
    $\operatorname{RO}(P)$ belong to $\operatorname{RO}^M(P)$. They are also the supremum and the
    infimum of $F$ in $\operatorname{RO}^M(P)$.
-1. $\operatorname{RO}^M(P)$ is an element of $M$. It is the only $R\in M$ such that for every $U\in M$,
-   $U\in R$ if and only if $M$ satisfies the formula of {prf:ref}`thm-absolute-order-notions`(3) at
-   $U$, $P$, and $L_P$.
+1. $\operatorname{RO}^M(P)$ is an element of $M$. It is the only $A\in M$ such that for every $U\in M$,
+   $U\in A$ if and only if $M$ satisfies the formula of {prf:ref}`thm-absolute-order-notions`(3) at
+   $U$, $P$, and $R_P$.
 1. The map $p\mapsto e_P(p)$ is a completion map from $P$ to the Boolean algebra
    $\operatorname{RO}^M(P)$.
 :::
@@ -222,7 +223,7 @@ lower bounds.
 with $M\models U\subseteq P$. As $M$ is transitive and $U\subseteq P$ is given by a
 $\Delta_0$-formula, $Q=\{U\in M:U\subseteq P\}$. By the axiom of separation in $M$, applied to $Q$
 and the formula of {prf:ref}`thm-absolute-order-notions`(3), the set
-$\{U\in M:U\text{ is a regular cut in }P\}=\operatorname{RO}^M(P)$ belongs to $M$. An element $R$ of
+$\{U\in M:U\text{ is a regular cut in }P\}=\operatorname{RO}^M(P)$ belongs to $M$. An element $A$ of
 $M$ is determined by its elements, which belong to $M$.
 
 (4) By {prf:ref}`prop-definable-sets-conditions`(2) the values of the map belong to
@@ -234,7 +235,7 @@ $p\in U$, then $e_P(p)\subseteq U$ by part (1) of the same proposition.
 
 So $\operatorname{RO}^M(P)$ is the set that $M$ takes for the Boolean algebra of all regular cuts in
 $P$, and all suprema and infima that can be formed in $M$ exist in it. The next proposition shows
-that it is usually not complete.
+that it is usually not complete if $M$ is countable.
 
 :::{prf:proposition} Completeness is not absolute
 :label: prop-internal-completion-incomplete

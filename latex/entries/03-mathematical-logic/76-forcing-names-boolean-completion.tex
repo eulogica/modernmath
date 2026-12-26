@@ -7,8 +7,8 @@ that the values $\lVert\widehat{\sigma}=\widehat{\tau}\rVert$ and $\lVert\wideha
 
 The second subject of the page is the comparison of these values with the valuations $\sigma^G$ and $\tau^G$ at a filter $G$. If $G$ meets certain dense
 subsets of $P$, then $\sigma^G=\tau^G$ holds if and only if some condition $p$ in $G$ satisfies $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$, where $e$ is the map from $P$ to $B$, and the same is true for membership.
-This is the truth lemma for atomic formulas. The dense sets are written down explicitly, one for each pair of names and each of the two relations, so no model of set theory is needed, and for countably
-many names there is a filter that meets all these sets.
+This is the truth lemma for atomic formulas. The dense sets are written down explicitly, one for each pair of names and each of the two relations, so no model of set theory is needed. For a countable
+set of names that is closed under subnames there is a filter that meets all these sets.
 
 This page contains:
 \begin{itemize}
@@ -102,22 +102,23 @@ $e(r)\leq\lVert\widehat{\rho}\in\widehat{\tau}\rVert$ for every $(\rho,s)\in\sig
 
 \begin{theorem}[Recursion for equality]\label{thm:equality-recursion-conditions}
 \uses{thm:atomic-values-conditions}
-\source{see also \cite[Definition~VII.3.3, p.~195]{Kunen1980}; \cite[Definition~IV.2.35]{Kunen2011}}
-Let $E(p,\sigma,\tau)$ be a relation between conditions $p$ and pairs of $P$-names $\sigma$ and $\tau$. Suppose that $E(p,\sigma,\tau)$ holds if and only if the following two conditions hold.
+\source{see also \cite[Definition~VII.3.3, p.~195]{Kunen1980}}
+Let $\Phi(p,\sigma,\tau)$ be a relation between conditions $p$ and pairs of $P$-names $\sigma$ and $\tau$. Suppose that for all $p$, $\sigma$, and $\tau$, $\Phi(p,\sigma,\tau)$ holds if and only if the following two conditions hold.
 \begin{enumerate}
-\item For every $(\rho,s)\in\sigma$, each common strengthening of $p$ and $s$ has a strengthening $q$ such that $q\leq s'$ and $E(q,\rho,\rho')$ for some $(\rho',s')\in\tau$.
-\item For every $(\rho',s')\in\tau$, each common strengthening of $p$ and $s'$ has a strengthening $q$ such that $q\leq s$ and $E(q,\rho,\rho')$ for some $(\rho,s)\in\sigma$.
+\item For every $(\rho,s)\in\sigma$, each common strengthening of $p$ and $s$ has a strengthening $q$ such that $q\leq s'$ and $\Phi(q,\rho,\rho')$ for some $(\rho',s')\in\tau$.
+\item For every $(\rho',s')\in\tau$, each common strengthening of $p$ and $s'$ has a strengthening $q$ such that $q\leq s$ and $\Phi(q,\rho,\rho')$ for some $(\rho,s)\in\sigma$.
 \end{enumerate}
-Then $E(p,\sigma,\tau)$ holds if and only if $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$. So the relations $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$ and
+Then for all $p$, $\sigma$, and $\tau$, $\Phi(p,\sigma,\tau)$ holds if and only if $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$. So the relations $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$ and
 $e(p)\leq\lVert\widehat{\sigma}\in\widehat{\tau}\rVert$ depend only on the forcing notion $P$, and not on the choice of its Boolean completion.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:atomic-values-conditions, prop:forcing-names-induction}
-Let $\sigma$ be a $P$-name such that the equivalence holds for every $\rho\in\operatorname{dom}(\sigma)$, every $P$-name $\rho'$ in the place of $\tau$, and every condition. In conditions (1) and (2) the relation $E$ occurs only in the form
-$E(q,\rho,\rho')$ with $\rho\in\operatorname{dom}(\sigma)$. So these conditions do not change if $E(q,\rho,\rho')$ is replaced by $e(q)\leq\lVert\widehat{\rho}=\widehat{\rho'}\rVert$, and then they are the conditions of
-Theorem~\ref{thm:atomic-values-conditions}(2). Hence the equivalence holds for $\sigma$, every $P$-name $\tau$, and every condition $p$. By Proposition~\ref{prop:forcing-names-induction}(3) it holds for all $P$-names. The last statement
-follows, because conditions (1) and (2) do not mention the completion, and by Theorem~\ref{thm:atomic-values-conditions}(1).
+Let $\sigma$ be a $P$-name such that the equivalence holds for every $\rho\in\operatorname{dom}(\sigma)$, every $P$-name $\rho'$ in the place of $\tau$, and every condition. In conditions (1) and (2) the relation $\Phi$ occurs only in the form
+$\Phi(q,\rho,\rho')$ with $\rho\in\operatorname{dom}(\sigma)$. So these conditions do not change if $\Phi(q,\rho,\rho')$ is replaced by $e(q)\leq\lVert\widehat{\rho}=\widehat{\rho'}\rVert$, and then they are the conditions of
+Theorem~\ref{thm:atomic-values-conditions}(2). Hence the equivalence holds for $\sigma$, every $P$-name $\tau$, and every condition $p$. By Proposition~\ref{prop:forcing-names-induction}(3) it holds for all $P$-names. 
+Let $e'\colon P\to B'$ be another completion map. By Theorem~\ref{thm:atomic-values-conditions}(2), the relation $e'(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$, in which the translations and the value are formed with $e'$ and $B'$, satisfies the hypothesis on $\Phi$, because conditions (1) and (2)
+do not mention the completion. So it agrees with the relation $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$. For membership the statement follows by Theorem~\ref{thm:atomic-values-conditions}(1).
 \end{proof}
 
 The relation $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$ is read as ``$p$ forces $\sigma=\tau$''. By Theorem~\ref{thm:equality-recursion-conditions} it can be defined by recursion on the names, without the Boolean completion.
@@ -125,7 +126,7 @@ The relation $e(p)\leq\lVert\widehat{\sigma}=\widehat{\tau}\rVert$ is read as ``
 \subsection{From Boolean-valued names to names over $P$}\label{sec:names-from-boolean-names}
 
 \begin{definition}[Name over $P$ read off from a Boolean-valued name]\label{def:names-from-boolean-names}
-\uses{def:boolean-valued-name, prop:names-induction, def:forcing-name, def:boolean-completion-map}
+\uses{def:boolean-valued-name, prop:names-induction, def:forcing-name, def:boolean-completion-map, prop:boolean-completion-map-order, prop:boolean-completion-refining}
 \source{see also \cite[Definition~VII.5.11, p.~208]{Kunen1980}}
 A \emph{choice of conditions} for $e$ is a map $R$ that assigns to every $b\in B$ a set $R(b)\subseteq P$ with $\bigvee_{p\in R(b)}e(p)=b$. Given $R$, the $P$-name $x_R$ of a $B$-name $x$ is defined by recursion on the rank of $x$ by
 \[
@@ -149,7 +150,10 @@ Let $x$ be a $B$-name.
 (1) Suppose that $\lVert\widehat{y_R}=y\rVert=1$ for every $y\in\operatorname{dom}(x)$. Let $z$ be a $B$-name. By Theorem~\ref{thm:boolean-equality-laws}(4), $\lVert z=\widehat{y_R}\rVert=\lVert z=y\rVert$ for every $y\in\operatorname{dom}(x)$. By
 Proposition~\ref{prop:translated-names-rules}(1), the choice of $R$, and the distributive law in $B$ (Theorem~\ref{thm:frame-heyting}),
 \[
-\lVert z\in\widehat{x_R}\rVert=\bigvee_{y\in\operatorname{dom}(x)}\bigvee_{p\in R(x(y))}\bigl(e(p)\wedge\lVert z=\widehat{y_R}\rVert\bigr)=\bigvee_{y\in\operatorname{dom}(x)}\bigl(x(y)\wedge\lVert z=y\rVert\bigr)=\lVert z\in x\rVert.
+\begin{aligned}
+\lVert z\in\widehat{x_R}\rVert&=\bigvee_{y\in\operatorname{dom}(x)}\bigvee_{p\in R(x(y))}\bigl(e(p)\wedge\lVert z=\widehat{y_R}\rVert\bigr)\\
+&=\bigvee_{y\in\operatorname{dom}(x)}\bigl(x(y)\wedge\lVert z=y\rVert\bigr)=\lVert z\in x\rVert.
+\end{aligned}
 \]
 So $\lVert\widehat{x_R}=x\rVert=1$ by Theorem~\ref{thm:boolean-extensionality}(2). The statement follows by induction (Proposition~\ref{prop:names-induction}(3)).
 
@@ -203,8 +207,8 @@ Let $D$ be a class of $B$-names. A filter $F$ in $B$ is \emph{generic over $D$} 
 \end{enumerate}
 \end{definition}
 
-The element $\lVert x\in y\rVert$ is a supremum, and by Proposition~\ref{prop:boolean-values-rules}(4) so is the complement of $\lVert x=y\rVert$. The definition says that $F$ respects these suprema. A
-filter that is generic over $D$ is generic over every subclass of $D$.
+The element $\lVert x\in y\rVert$ is a supremum, and by Proposition~\ref{prop:boolean-values-rules}(4) so is the complement of $\lVert x=y\rVert$. For an ultrafilter $F$ the definition says that $F$ respects these suprema:
+if one of them belongs to $F$, then so does one of the elements of which it is the supremum. For other filters condition (2) asks for more. A filter that is generic over $D$ is generic over every subclass of $D$.
 
 \begin{theorem}[Genericity and atomic truth]\label{thm:generic-filter-atomic-truth}
 \uses{def:filter-generic-over-names, def:name-valuation, def:boolean-atom}
@@ -271,8 +275,8 @@ of $\sigma^G$ and $\widehat{\sigma}^{\,\widehat{G}}$.
 
 \begin{example}[A filter that is not generic]\label{ex:non-generic-valuation}
 \uses{def:translated-forcing-name, def:forcing-name-valuation, def:name-valuation, def:generated-completion-filter}
-Let $P=\{1,p,q\}$, where $p\leq1$, $q\leq1$, and $p$ and $q$ are incompatible, and let $B$ be the Boolean algebra of the subsets of $\{p,q\}$, with $e(1)=\{p,q\}$, $e(p)=\{p\}$, and $e(q)=\{q\}$. This is a completion map. Let
-$\sigma=\{(\emptyset,p),(\emptyset,q)\}$. The $B$-name $\widehat{\sigma}$ has the domain $\{\emptyset\}$, and the weight of $\emptyset$ is $\{p\}\cup\{q\}=1$. For the filter $G=\{1\}$ one has $\widehat{G}=\{1\}$, so $\widehat{\sigma}^{\,\widehat{G}}=\{\emptyset\}$ and
+Let $P=\{r,p,q\}$, where $p\leq r$, $q\leq r$, and $p$ and $q$ are incompatible, and let $B$ be the Boolean algebra of the subsets of $\{p,q\}$, with $e(r)=\{p,q\}=1$, $e(p)=\{p\}$, and $e(q)=\{q\}$. This is a completion map. Let
+$\sigma=\{(\emptyset,p),(\emptyset,q)\}$. The $B$-name $\widehat{\sigma}$ has the domain $\{\emptyset\}$, and the weight of $\emptyset$ is $\{p\}\cup\{q\}=1$. For the filter $G=\{r\}$ one has $\widehat{G}=\{1\}$, so $\widehat{\sigma}^{\,\widehat{G}}=\{\emptyset\}$ and
 $\lVert\widehat{\emptyset}\in\widehat{\sigma}\rVert=1\in\widehat{G}$, but $\sigma^G=\emptyset$.
 \end{example}
 
@@ -342,14 +346,30 @@ By Theorem~\ref{thm:rasiowa-sikorski} there is a filter $G$ with $p\in G$ that m
 (2), take the sets $M_{\sigma,\tau}$ and $E_{\sigma,\tau}$ with $\sigma,\tau\in N$ (Theorem~\ref{thm:atomic-truth-lemma}).
 \end{proof}
 
+In (2) it is not enough that $N$ is countable.
+
+\begin{example}[Two names with different valuations at every filter]\label{ex:names-without-generic-filter}
+\uses{thm:atomic-truth-lemma, def:finite-partial-functions, def:canonical-forcing-name, prop:generic-filter-name, prop:compatible-partial-functions, prop:dense-partial-functions,
+  prop:boolean-completion-antichains, prop:boolean-completion-map-order, prop:boolean-values-rules}
+Let $J$ be an uncountable set and $P=\operatorname{Fn}(\mathbb{N},J)$, with the empty function as the condition $1$. Let $\tau=\check{J}$, and let
+$\sigma=\{(\check{j},p):p\in P,\ j\in\operatorname{ran}(p)\}$.
+
+The $B$-names $\widehat{\sigma}$ and $\widehat{\tau}$ are equal. Both have the domain $\{\widehat{\check{j}}:j\in J\}$. All weights of $\widehat{\tau}$ are $e(1)=1$. For $j\in J$ the set $\{p\in P:j\in\operatorname{ran}(p)\}$ is dense, because $\mathbb{N}$ is infinite, so the supremum
+of the elements $e(p)$ with $j\in\operatorname{ran}(p)$ is $1$ (Proposition~\ref{prop:boolean-completion-antichains}(2)), and all weights of $\widehat{\sigma}$ are $1$, too. Hence $\lVert\widehat{\sigma}=\widehat{\tau}\rVert=1$.
+
+Let $G$ be a filter on $P$. By Proposition~\ref{prop:generic-filter-name}(1), $\tau^G=J$, and $\sigma^G$ is the set of all $j\in J$ with $j\in\operatorname{ran}(p)$ for some $p\in G$. Any two elements of $G$ are compatible, so $\bigcup G$ is a function from a subset of $\mathbb{N}$ to $J$
+(Proposition~\ref{prop:compatible-partial-functions}), and $\sigma^G$ is its range. So $\sigma^G$ is countable, and $\sigma^G\neq\tau^G$. Hence statement (2) of Theorem~\ref{thm:atomic-truth-lemma} is false for $N=\{\sigma,\tau\}$ and every filter $G$. The set $N$ is not closed under subnames, and
+every class of names that is closed under subnames and contains $\sigma$ is uncountable.
+\end{example}
+
 In the usual presentation of forcing, $N$ is the set of the $P$-names in a countable transitive model of set theory, and $G$ meets all dense sets that belong to the model.
 
 \history
 
 Scott, Solovay, and Vop\v{e}nka observed that forcing can be described by Boolean-valued models \cite[Historical Notes to Chapter~14]{Jech2003}, and Scott and Solovay that every partially ordered set can be embedded densely in a complete Boolean algebra, so that nothing is
 lost by this approach \cite[p.~235]{Kunen1980}. In Jech's book the names over a forcing notion are the Boolean-valued names over its completion, and the relation between names, conditions, and the
-generic filter is derived from the calculus of Boolean values \cite[Definitions~14.25--14.27 and Lemma~14.28]{Jech2003}. Kunen defines the forcing relation for atomic formulas directly, by the recursion of
-Theorem~\ref{thm:equality-recursion-conditions} \cite[Definition~VII.3.3]{Kunen1980}, \cite[Definition~IV.2.35]{Kunen2011}, and compares it with truth values in the completion \cite[Definition~VII.7.14 and Exercise~VII.D7]{Kunen1980}. That names over a complete
+generic filter is derived from the calculus of Boolean values \cite[Definitions~14.25--14.27 and Lemma~14.28]{Jech2003}. Kunen defines the forcing relation for atomic formulas directly, in his first book by the recursion of
+Theorem~\ref{thm:equality-recursion-conditions} \cite[Definition~VII.3.3]{Kunen1980}, and in the second one by a recursion for equality and membership together \cite[Definition~IV.2.35]{Kunen2011}. If the forcing notion is a complete Boolean algebra in the model, he derives truth values from this relation \cite[Definition~VII.7.14]{Kunen1980}. That names over a complete
 Boolean algebra can be replaced by functions is an exercise in his second book \cite[Exercise~IV.4.23]{Kunen2011}.
 
 The truth lemma for atomic formulas is in these books a statement on a transitive model $M$ and a filter that meets every dense set in $M$ \cite[Theorem~VII.3.5]{Kunen1980}, \cite[Lemma~IV.2.40]{Kunen2011}, \cite[Lemma~14.28]{Jech2003}.
@@ -360,5 +380,5 @@ Vop\v{e}nka considered, for an algebra that is complete in the sense of a model,
 The results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the files \texttt{BName/Generic.lean}, \texttt{PName.lean}, \texttt{PName/Completion.lean}, \texttt{PName/Generic.lean}, and \texttt{PName/Translation.lean} of the folder
 \texttt{TauCeti/SetTheory/Forcing}, with the exceptions named below. There a name is a tree indexed by types, and the translation of a name over $P$ applies the map $e$ to all conditions and joins no weights. So Theorem~\ref{thm:atomic-truth-lemma} is formalised in a
 different form: the filter in $B$ is generic over the translated names, and a condition belongs to $G$ if and only if its image belongs to this filter. The dense sets of
-Proposition~\ref{prop:dense-sets-boolean-names} are formalised, those of Theorem~\ref{thm:atomic-truth-lemma} are not. Also not formalised are Example~\ref{ex:non-generic-valuation}, and Proposition~\ref{prop:translated-names-rules}(3); part~(4) of
+Proposition~\ref{prop:dense-sets-boolean-names} are formalised, those of Theorem~\ref{thm:atomic-truth-lemma} are not. Also not formalised are Examples~\ref{ex:non-generic-valuation} and~\ref{ex:names-without-generic-filter}, Corollary~\ref{cor:generic-filters-countable-names}, and Proposition~\ref{prop:translated-names-rules}(3); part~(4) of
 this proposition is formalised for isomorphisms.
