@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14842 | 3543 | 0 | 18385 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 14889 | 3543 | 0 | 18432 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1435,6 +1435,15 @@ group.
 | `CategoryTheory.Sieve.pullback` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Basic.lean`, line 367 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 90 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 97 | `def:sieve` | Mathlib |  |
+| `CategoryTheory.SimplicialObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 48 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 87 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_δ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 111 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_of_gt` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 176 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_of_le` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 145 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_self` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 152 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.δ_comp_σ_succ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 164 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 93 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.σ_comp_σ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 191 | `prop:simplicial-identities` | Mathlib |  |
 | `CategoryTheory.SingleObj.groupoid` | Mathlib | instance | `Mathlib/CategoryTheory/SingleObj.lean`, line 84 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.Skeletal` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 72 | `def:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Skeleton` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 117 | `def:skeleton-category` | Mathlib |  |
@@ -10326,10 +10335,35 @@ group.
 | `SSet.Homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 52 | `def:simplicial-set` | Mathlib |  |
 | `SSet.KanComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
 | `SSet.KanComplex.hornFilling` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 44 | `def:simplicial-set` | Mathlib |  |
+| `SSet.Subcomplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 49 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 269 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
+| `SSet.Subcomplex.mem_ofSimplex_obj_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 165 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.ofSimplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 149 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.ofSimplex_le_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 161 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.boundary` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 41 | `def:simplicial-set` | Mathlib |  |
+| `SSet.degenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 40 | `def:degenerate-simplex` | Mathlib |  |
+| `SSet.degenerate_app_apply` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 332 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
+| `SSet.degenerate_eq_iUnion_range_σ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 101 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.exists_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 118 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `SSet.horn` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 32 | `def:simplicial-set` | Mathlib |  |
+| `SSet.iSup_skeletonOfMono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 147 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 74 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 155 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.nonDegenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 46 | `def:degenerate-simplex` | Mathlib |  |
+| `SSet.nonDegenerate_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 56 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.relativeCellComplexOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 423 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.relativeCellComplexOfMono.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 391 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.skeleton` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 49 | `def:simplicial-skeleton` | Mathlib |  |
+| `SSet.skeletonOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 129 | `def:simplicial-skeleton` | Mathlib |  |
+| `SSet.skeletonOfMono_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 143 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
 | `SSet.stdSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
+| `SSet.stdSimplex.mem_nonDegenerate_iff_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 489 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
+| `SSet.stdSimplex.nonDegenerateEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 507 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
+| `SSet.stdSimplex.nonDegenerateEquiv'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 672 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
 | `SSet.toTop` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 65 | `def:simplicial-set` | Mathlib |  |
+| `SSet.unique_nonDegenerate_dim` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 221 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.unique_nonDegenerate_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 237 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.unique_nonDegenerate_simplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 229 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `Sbtw` | Mathlib | def | `Mathlib/Analysis/Convex/Between.lean`, line 139 | `def:euclidean-lines` | Mathlib |  |
 | `SchwartzMap` | Mathlib | structure | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 75 | `def:schwartz-space` | Mathlib |  |
 | `SchwartzMap.denseRange_toLpCLM` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 1405 | `prop:schwartz-space` | Mathlib |  |
@@ -10912,6 +10946,19 @@ group.
 | `SimpleGraph.zarankiewicz` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 32 | `def:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 119 | `prop:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.«end»` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 275 | `def:graph-end` | Mathlib |  |
+| `SimplexCategory` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 50 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.Hom` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 70 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.epi_iff_surjective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 637 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.epi_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 107 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.factorThruImage_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 869 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.image_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 856 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.image_ι_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 863 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.mono_iff_injective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 627 | `prop:simplex-category-image-factorisation` | Mathlib |  |
+| `SimplexCategory.mono_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 95 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.morphismProperty_eq_top` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 118 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.smallCategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 116 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 234 | `def:simplex-category-generators` | Mathlib |  |
+| `SimplexCategory.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 238 | `def:simplex-category-generators` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
 | `SmoothBumpFunction` | Mathlib | structure | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 69 | `prop:smooth-bump-functions` | Mathlib |  |
