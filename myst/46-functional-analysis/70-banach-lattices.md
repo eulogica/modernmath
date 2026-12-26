@@ -1616,3 +1616,26 @@ preadjoint is from a preprint of Bihlmaier of 2023 (Theorems 2.2 and 3.1 of
 preprint of 2026 that a positive operator with spectral radius $1$ whose spectrum contains
 $\lambda\in\mathbb{T}$ has all powers of $\lambda$ in its spectrum (Theorem 1.2 of
 {cite}`Dobrick2026`).
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Order/Defs/Lattice.lean` (by Johannes Hölzl);
+`Mathlib/Algebra/Order/Monoid/Defs.lean` (by Jeremy Avigad, Leonardo de Moura, Mario
+Carneiro, Johannes Hölzl, and Yuyang Zhao); `Defs.lean` (by Yaël Dillies) and
+`PositiveLinearMap.lean` (by Frédéric Dupuis) of the directory
+`Mathlib/Algebra/Order/Module`; `Lattice.lean` and `PosPart.lean` (by Christopher Hoskin and
+Yaël Dillies) of the directory `Mathlib/Algebra/Order/Group`;
+`Mathlib/Algebra/Order/Group/Unbundled/Abs.lean` (by Jeremy Avigad, Leonardo de Moura, Mario
+Carneiro, and Johannes Hölzl); `Mathlib/Analysis/Normed/Order/Lattice.lean` (by Christopher
+Hoskin); `Mathlib/Topology/Order/MonotoneConvergence.lean` (by Heather Macbeth and Yury
+Kudryashov); `Mathlib/MeasureTheory/Function/LpOrder.lean` (by Rémy Degenne);
+`Mathlib/Topology/ContinuousMap/Bounded/Normed.lean` (by Sébastien Gouëzel, Mario Carneiro,
+Yury Kudryashov, and Heather Macbeth); and
+`Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean` (by Kim Morrison and Heather
+Macbeth). Mathlib treats lattice ordered groups, in multiplicative and in additive notation,
+and has no name for vector lattices or Banach lattices. The theorems on operators between
+vector lattices and the representation theorems were not found in either library. The
+$C_0$-semigroups are linked to Tau Ceti, to the files
+`TauCeti/Analysis/Semigroups/Basic.lean` and
+`TauCeti/Analysis/Semigroups/Generator/Basic.lean`.

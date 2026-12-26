@@ -904,3 +904,11 @@ function spaces by Lukeš, Malý, Netuka, and Spurný {cite:p}`LukesMalyNetukaSp
 simplices see also the survey of Fonf, Lindenstrauss, and Phelps
 {cite:p}`FonfLindenstraussPhelps2001`. Alfsen defines a simplex by the lattice property of
 {prf:ref}`thm-simplex-order`(3).
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the file
+`TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`. Of the theory of this page, only the
+$\sigma$-algebra of the Baire sets was found. Barycentres of measures on compact convex
+sets, maximal measures, and Choquet simplices were not found in either library; the theorem
+of Krein and Milman is there (see {prf:ref}`thm-krein-milman`).

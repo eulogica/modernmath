@@ -158,3 +158,14 @@ for Glimm's lemma, the finite-dimensional algebras, and the automorphisms. The s
 Calkin algebra is also in Pedersen's book \cite[1.5.15]{Pedersen2018}, and Dixmier's book treats the
 representations and the isomorphisms of the algebras of compact operators on arbitrary Hilbert spaces
 \cite[Section~4.1]{Dixmier1977}.
+
+% formalisation-note
+
+In Mathlib, the file \texttt{Mathlib/Analysis/Normed/Operator/ContinuousAlgEquiv.lean} by Monica
+Omar shows that every continuous automorphism of $B(H)$ is given by a unitary. Two results are
+formalised in Tau Ceti by the Tau Ceti contributors: Proposition~\ref{prop:calkin} is in
+\texttt{TauCeti/Analysis/CStarAlgebra/Calkin.lean}, and the assertion of
+Theorem~\ref{thm:finite-dimensional} on multiplicities is in the folder
+\texttt{TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix}. That every
+finite-dimensional C*-algebra is a direct sum of matrix algebras, and the results on the algebras of
+compact operators and their representations, were not found in Mathlib or in Tau Ceti.

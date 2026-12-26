@@ -194,3 +194,10 @@ with an extension property ({cite}`HakedaTomiyama1967`; IV.2.2.19 of {cite}`Blac
 Connes proved in 1976 that they are hyperfinite when the predual is separable
 {cite:p}`Connes1976`, and Haagerup gave a much simpler proof in 1985 {cite:p}`Haagerup1985`. The
 text follows Blackadar's book.
+
+% formalisation-note
+
+The von Neumann algebra of a discrete group, its commutant, and its trace are formalised in Tau Ceti
+by the Tau Ceti contributors, in the folder `TauCeti/Analysis/VonNeumannAlgebra/Group`, whose file
+`Factor.lean` characterises the groups that give a factor. The other results on this page were not
+found in Mathlib or in Tau Ceti.

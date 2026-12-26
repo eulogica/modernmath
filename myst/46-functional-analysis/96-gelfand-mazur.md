@@ -232,4 +232,6 @@ Mathlib contains two versions of the Gelfand–Mazur theorem. The one for comple
 invertible is in `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean` by Jireh Loreaux. The ones for multiplicative norms, on
 complex algebras and on real fields, are in `Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean` by Michael Stoll. Their proofs are
 different from the one given here and do not use the spectrum; the proof for complex algebras is, according to the file, a variant of an
-argument of Ostrowski. Mathlib has no statement on topological divisors of zero.
+argument of Ostrowski. Mathlib has no statement on topological divisors of zero. That
+isomorphisms onto $\mathbb{R}$ and $\mathbb{C}$ preserve a multiplicative norm is linked to
+Tau Ceti, to the file `TauCeti/Analysis/Normed/Algebra/RealField.lean`.

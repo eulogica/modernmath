@@ -124,4 +124,6 @@ of {cite}`Cater1961`). Blackadar states the theorem of Fuglede for C*-algebras
 
 The theorem of Fuglede and Putnam is proved in Mathlib for the elements of a C*-algebra, by the argument of Rosenblum, in the file
 `Mathlib/Analysis/CStarAlgebra/Fuglede.lean` by Jireh Loreaux. This file also contains the results on commuting normal elements and
-{prf:ref}`prop-normality-exponentials`. The theorem on similar normal elements is not in Mathlib.
+{prf:ref}`prop-normality-exponentials`. {prf:ref}`thm-similar-normal-elements` follows from this theorem and from a result on the
+unitary part of an invertible element in Tau Ceti, by the Tau Ceti contributors, in
+`TauCeti/Analysis/CStarAlgebra/Unitary/Polar.lean`.

@@ -119,3 +119,11 @@ the functional calculus.
 The duality of {prf:ref}`thm-gelfand-duality` is stated for categories as in Blackadar's book
 (II.2.2.6 of {cite}`Blackadar2006`). The other statements follow Section I.3 of Davidson's book {cite:p}`Davidson1996`; they are also in
 the first section of Pedersen's book {cite:p}`Pedersen2018`.
+
+% formalisation-note
+
+In Mathlib, {prf:ref}`thm-commutative-gelfand-naimark` for algebras with unit and the functors of
+{prf:ref}`thm-gelfand-duality` are in `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, and the
+functional calculus is in the folder `ContinuousFunctionalCalculus` next to this file, both by Jireh
+Loreaux. {prf:ref}`thm-commutative-gelfand-naimark` for algebras without unit is proved in Tau Ceti
+by the Tau Ceti contributors, in `TauCeti/Analysis/CStarAlgebra/GelfandDuality.lean`.

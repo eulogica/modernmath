@@ -179,6 +179,11 @@ Takesaki \cite[Lemmas~IV.3.1 and~IV.3.2]{Takesaki1979}. Lance remarks that such 
 
 % formalisation-note
 
-In Mathlib the C*-algebra of the matrices over a C*-algebra is constructed in \texttt{Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean} by
-Fr\'ed\'eric Dupuis, also by the action on a Hilbert module. This file contains the first inequality of
-Theorem~\ref{thm:matrices-cstar-algebra}(3). The results on positive matrices are not in Mathlib.
+In Mathlib the C*-algebra of the matrices over a C*-algebra is constructed in \texttt{Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean}
+by Fr\'ed\'eric Dupuis, also by the action on a Hilbert module. This file contains the first inequality of
+Theorem~\ref{thm:matrices-cstar-algebra}(3). The second inequality there and the equivalence of (1) and (2) in
+Theorem~\ref{thm:positive-matrices} are in Tau Ceti by the Tau Ceti contributors, in the folder
+\texttt{TauCeti/Analysis/CStarAlgebra/Matrix}, and the matrices of inner products are in
+\texttt{TauCeti/Analysis/CStarAlgebra/Module/Gram.lean}. That injective homomorphisms are isometric on matrices is in
+\texttt{TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Isometry.lean}. Proposition~\ref{prop:two-by-two-positive} was not found in
+Mathlib or in Tau Ceti.

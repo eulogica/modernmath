@@ -1222,4 +1222,10 @@ Monica Omar), and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
 often allows a semi-inner product, or an incomplete space where this page
 assumes a Hilbert space; the links of the statements say so. Its inner product
 is conjugate linear in the first variable, so that the inner product of $x$ and
-$y$ there is $\langle y,x\rangle$ in the notation of this page.
+$y$ there is $\langle y,x\rangle$ in the notation of this page. The Pythagorean identity for
+several vectors, the uniqueness of the projection onto a convex set and its Lipschitz
+estimate, separable spaces, and the dimension are linked to Tau Ceti, to the files
+`TauCeti/Analysis/InnerProductSpace/OrthogonalFamily.lean`,
+`TauCeti/Analysis/InnerProductSpace/Projection/MetricProj.lean`,
+`TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean`, and
+`TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean`.

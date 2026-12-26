@@ -172,3 +172,14 @@ decomposition of a measure and was found by Grothendieck in 1957 ({cite}`Grothen
 3.2.7 of {cite}`Pedersen2018`). The text follows Section I.9 of Davidson's book, whose notes
 contain the credits to Gelfand, Naimark, and Segal (Chapter I, Notes and Remarks of
 {cite}`Davidson1996`).
+
+% formalisation-note
+
+In Mathlib, the Hilbert space and the representation of a positive functional are constructed in
+`Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean` by Gregory Wickham, and
+{prf:ref}`lem-positive-continuous` is in `Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean` by
+Frédéric Dupuis. The rest is formalised in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/CStarAlgebra`: the cyclic vector, the uniqueness, and
+{prf:ref}`thm-gelfand-naimark` are in its folder `GNS`, and states and pure states are in its folder
+`State`. {prf:ref}`thm-pure-irreducible` and the results that depend on it were not found in Mathlib
+or in Tau Ceti.

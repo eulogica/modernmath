@@ -203,3 +203,22 @@ and Tzafriri proved it in 1971 (Theorem 1 of {cite}`LindenstraussTzafriri1971`).
 
 The text follows Chapter 2 of the book of Brezis {cite:p}`Brezis2011` and Sections 2.4, 2.7, and
 5.2 of the book of Davidson {cite:p}`Davidson2025`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files `BanachSteinhaus.lean`
+(by Jireh Loreaux) and `Banach.lean` (by Sébastien Gouëzel) of the directory
+`Mathlib/Analysis/Normed/Operator`; `Barrelled.lean` (by Anatole Dedecker) and
+`HahnBanach.lean` (by Yongxi Lin) of the directory `Mathlib/Analysis/LocallyConvex`;
+`WeakDual.lean` (by Kalle Kytölä, Yury Kudryashov, and Michał Świętek) and
+`Complemented.lean` (by Yury Kudryashov and Sharvil Kesarwani) of the directory
+`Mathlib/Analysis/Normed/Module`; `Mathlib/Topology/Maps/Strict/Module.lean` (by Anatole
+Dedecker); `Complement.lean` (by Anatole Dedecker and Sharvil Kesarwani) and
+`FiniteDimension.lean` (by Sébastien Gouëzel and Anatole Dedecker) of the directory
+`Mathlib/Topology/Algebra/Module`; and
+`Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean` (by Zhouhang Zhou, Frédéric
+Dupuis, and Heather Macbeth). The other links point to Tau Ceti, to the files
+`TauCeti/Analysis/LocallyConvex/StrongOperatorTopology/Basic.lean` and
+`TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean`. The Banach--Steinhaus theorem is
+stated in Mathlib for operators on a barrelled space, and a subspace is complemented there,
+`Submodule.ClosedComplemented`, if it is the range of a continuous projection.

@@ -1411,3 +1411,15 @@ The text follows these two preprints. {prf:ref}`prop-maurey-inverse` is due to M
 of {cite}`Maurey2003`), as is {prf:ref}`lem-derivative-logarithm`, which Maurey proves by the
 three lines theorem (Lemma 14 and proof of Theorem 13 of {cite}`Maurey2003`); the proof by
 harmonic measure is Lemma 2.3 of {cite}`LupiniKConvexity2026`.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to the files `Atom.lean` and
+`BochnerDual.lean` of the directory `TauCeti/MeasureTheory/Function/Lp`; `TypeCotype.lean`,
+`Basic.lean`, and `Kahane.lean` of the directory
+`TauCeti/Analysis/Normed/Module/RademacherSum`;
+`TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean`; and
+`TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean`. In Tau Ceti the sign cube is the
+set of the functions with values in the group of the units of $\mathbb{Z}$, for type and
+cotype, or in $\mathbb{Z}/2$, for the Walsh functions. K-convexity and the Walsh norms were
+not found in either library.

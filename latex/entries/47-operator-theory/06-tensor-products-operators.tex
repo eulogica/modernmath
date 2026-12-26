@@ -452,4 +452,12 @@ product of Proposition~\ref{prop:tensor-product-inner-product}, and does not com
 operator \texttt{TensorProduct.mapL} is a bounded operator between algebraic tensor products, for
 which it proves the inequality $\|S\otimes T\|\leq\|S\|\,\|T\|$. When one of the factors is
 finite-dimensional the algebraic tensor product of Hilbert spaces is complete
-(Proposition~\ref{prop:tensor-hilbert-sum}(2)), and Mathlib's operators are those of this page.
+(Proposition~\ref{prop:tensor-hilbert-sum}(2)), and Mathlib's operators are those of this
+page. Tau Ceti works with the completion of the algebraic tensor product, which is the
+Hilbert tensor product of this page. For it, the orthonormal bases, the canonical unitary
+operators, and the tensor product of bounded operators with its norm, products, and adjoints
+are linked to Tau Ceti, to the files \texttt{Completion.lean} and \texttt{HilbertBasis.lean}
+of the directory \texttt{TauCeti/Analysis/InnerProductSpace/TensorProduct};
+\texttt{Equiv.lean} and \texttt{HilbertSum.lean} of the directory
+\texttt{TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion}; and
+\texttt{TauCeti/Analysis/CStarAlgebra/SpatialNorm.lean}.

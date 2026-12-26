@@ -208,3 +208,14 @@ definition. The Toeplitz algebra and Coburn's theorem are told as in Davidson's 
 names the theorem after Coburn (Sections V.1 and V.2 and Chapter V, Notes and Remarks of
 {cite}`Davidson1996`). Some authors call $M(A)/A$ the outer multiplier algebra (II.8.4.4 of
 {cite}`Blackadar2006`).
+
+% formalisation-note
+
+In Mathlib, the multiplier algebra is defined by double centralizers in
+`Mathlib/Analysis/CStarAlgebra/Multiplier.lean` by Jireh Loreaux and Jon Bannon. The other results
+are formalised in Tau Ceti by the Tau Ceti contributors: the strict topology, the extension of
+homomorphisms, and the embedding of an algebra into the multiplier algebra of an essential ideal are
+in the folder `TauCeti/Analysis/CStarAlgebra/Multiplier`, quasicentral approximate units are in
+`TauCeti/Analysis/CStarAlgebra/ApproximateUnit/Quasicentral.lean`, and Toeplitz operators are in the
+folder `TauCeti/Analysis/Fourier/Hardy`. The corona algebra and the correspondence of
+{prf:ref}`thm-busby` were not found in Mathlib or in Tau Ceti.

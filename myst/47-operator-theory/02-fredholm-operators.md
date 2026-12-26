@@ -290,10 +290,11 @@ the links to results stated with Mathlib's definition rest on this. For
 {prf:ref}`thm-fredholm-characterisations`, Mathlib covers the finite-rank conditions and
 Tau Ceti the compact-parametrix condition and its form in the quotient algebra. Tau Ceti
 proves {prf:ref}`cor-index-homotopy` and {prf:ref}`cor-compact-perturbation` as stated,
-and {prf:ref}`prop-identity-minus-compact-index` for $\lambda=1$; Mathlib proves
-only that the Fredholm property survives perturbations of finite rank. Two links, to Tau
-Ceti and to Mathlib, together cover {prf:ref}`prop-fredholm-closed-range`. The
-algebraic index identity in
+{prf:ref}`prop-identity-minus-compact-index` for $\lambda=1$, and, for Banach spaces, that
+an operator is Fredholm of index $0$ if and only if it differs from an invertible operator
+by a compact one; Mathlib proves only that the Fredholm property survives perturbations of
+finite rank. Two links, to Tau Ceti and to Mathlib, together cover
+{prf:ref}`prop-fredholm-closed-range`. The algebraic index identity in
 {prf:ref}`thm-index-product` is also linked to `LinearMap.index_comp` in
-`Mathlib/Algebra/Module/LinearMap/Index.lean` (by Oliver Nash), whose hypotheses
-are finite-dimensional kernels and cokernels.
+`Mathlib/Algebra/Module/LinearMap/Index.lean` (by Oliver Nash), whose hypotheses are
+finite-dimensional kernels and cokernels.

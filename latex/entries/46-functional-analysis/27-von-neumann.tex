@@ -185,3 +185,17 @@ convex hull of its unitary elements \cite{RussoDye1966}. Kadison and Pedersen st
 many unitary elements a convex combination needs \cite{KadisonPedersen1985}, and the proof in
 Davidson's book is theirs \cite[Chapter~I, Notes and Remarks]{Davidson1996}. The text follows
 Sections~I.6 to~I.8 of that book.
+
+% formalisation-note
+
+In Mathlib, a von Neumann algebra is defined as a $*$-algebra of operators that is equal to its
+double commutant, in \texttt{Mathlib/Analysis/VonNeumannAlgebra/Basic.lean} by Kim Morrison. The
+weak operator topology is in \texttt{Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean} by
+Frédéric Dupuis. The theorems are formalised in Tau Ceti by the Tau Ceti contributors, most of them
+in the folder \texttt{TauCeti/Analysis/VonNeumannAlgebra}: the double commutant theorem is in
+\texttt{Bicommutant.lean} and \texttt{NonUnital.lean}, Kaplansky's theorem for algebras that contain
+the identity is in \texttt{Kaplansky.lean}, and the polar decomposition is in \texttt{Polar.lean}.
+Lemma~\ref{lem:monotone-convergence} is in
+\texttt{TauCeti/Analysis/InnerProductSpace/Positive/Monotone.lean}.
+Proposition~\ref{prop:ball-metrizable} and Theorem~\ref{thm:russo-dye} were not found in Mathlib or
+in Tau Ceti.

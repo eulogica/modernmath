@@ -154,3 +154,22 @@ of Ambrose of 1945 {cite:p}`Ambrose1945`.
 
 The text follows the first two sections of the first chapter of Davidson's book
 {cite:p}`Davidson1996`.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the files
+`Mathlib/Analysis/Normed/Ring/Basic.lean` (by Patrick Massot and Johannes Hölzl);
+`Mathlib/Analysis/Normed/Module/Basic.lean` (by Patrick Massot and Johannes Hölzl);
+`Mathlib/Topology/UniformSpace/Cauchy.lean` (by Johannes Hölzl and Mario Carneiro);
+`Mathlib/Algebra/Star/Basic.lean` (by Kim Morrison);
+`Mathlib/Algebra/Algebra/Spectrum/Basic.lean` (by Jireh Loreaux); `Spectrum.lean` and
+`GelfandFormula.lean` (by Jireh Loreaux) and `Basic.lean` (by Frédéric Dupuis) of the
+directory `Mathlib/Analysis/Normed/Algebra`; `Mathlib/Analysis/SpecificLimits/Normed.lean`
+(by Anatole Dedecker, Sébastien Gouëzel, Yury Kudryashov, Dylan MacKenzie, and Patrick
+Massot); `CharacterSpace.lean` (by Frédéric Dupuis) and `WeakDual.lean` (by Kalle Kytölä and
+Moritz Doll) of the directory `Mathlib/Topology/Algebra/Module/Spaces`; and
+`Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean` (by Jireh Loreaux). The other links
+point to Tau Ceti, to the file `TauCeti/Analysis/Normed/Algebra/Character/Basic.lean`. The
+characters form the space `WeakDual.characterSpace` of the nonzero continuous multiplicative
+functionals, with the weak\* topology, and the Gelfand transform is defined there for
+algebras with unit.

@@ -15,14 +15,19 @@ def:invertible-operator:
     checked: 2026-12-21
 
 prop:invertibility-criteria:
-  - decl: ContinuousLinearEquiv.ofBijective
-    match: partial
+  - decl: [ContinuousLinearEquiv.ofBijective,
+      ContinuousLinearMap.bijective_iff_dense_range_and_antilipschitz,
+      ContinuousLinearEquiv.antilipschitzWith,
+      ContinuousLinearEquiv.norm_symm_pos, AntilipschitzWith.injective]
+    match: same
     note: >-
-      The implication from (2) to (1), between Banach spaces over any
-      nontrivially normed field: a continuous linear map with trivial kernel and
-      full range is a continuous linear equivalence. Condition (3) and the lower
-      bounds are not stated by this declaration.
-    checked: 2026-12-21
+      For Banach spaces over any nontrivially normed field. Bounded below is
+      AntilipschitzWith c for some c, and AntilipschitzWith c T means ‖x‖ ≤
+      c‖Tx‖. The first declaration is the implication from (2) to (1), whose
+      converse is clear, and the second one is the equivalence of (2) and (3).
+      The third and the fourth ones are the sharper bound and ‖T⁻¹‖ > 0; the
+      bound with 1 + ‖T⁻¹‖ is weaker.
+    checked: 2026-12-26
 
 prop:closed-range-bounded-below:
   - decl: ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective
@@ -45,6 +50,15 @@ prop:neumann-series:
       since Lean's real inverse is totalised. The product criterion for operators
       between arbitrary X and Y is not stated by this declaration bundle.
     checked: 2026-12-21
+  - decl: ContinuousLinearMap.IsInvertible.of_mul_norm_sub_lt
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim, for an invertible operator between normed spaces over any
+      nontrivially normed field, the first of which is complete: here ‖T⁻¹‖ is
+      bounded by a number M with M‖S − T‖ < 1. With the link to Mathlib, which
+      has the claims on I − A, this gives the proposition.
+    checked: 2026-12-26
 
 prop:invertible-operators-open:
   - decl: [ContinuousLinearMap.isOpen_setOfPred_isInvertible, NormedRing.inverse_continuousAt]
@@ -88,14 +102,26 @@ prop:one-sided-inverses:
     checked: 2026-12-21
 
 thm:right-inverse-complemented-kernel:
-  - decl: ContinuousLinearMap.closedComplemented_ker_of_rightInverse
+  - decl: [ContinuousLinearMap.closedComplemented_ker_of_rightInverse,
+      ContinuousLinearMap.isQuotientMap]
     match: partial
     note: >-
-      The forward implication, for continuous linear maps between topological
-      modules over a ring with continuous subtraction in the domain: if T has a
-      continuous linear right inverse, then ker T is complemented. The converse
-      is not stated.
-    checked: 2026-12-21
+      The first declaration is the forward implication, for continuous linear
+      maps between topological modules over a ring with continuous subtraction
+      in the domain: if T has a continuous linear right inverse, then ker T is
+      complemented. The second one says that a surjective bounded linear map of
+      Banach spaces is a quotient map; it is used for the converse in the link
+      to Tau Ceti.
+    checked: 2026-12-26
+  - decl: ContinuousLinearMap.exists_rightInverse_iff_closedComplemented_ker
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence for a continuous linear map of topological modules that is
+      a quotient map. A surjective bounded linear map of Banach spaces is one by
+      the open mapping theorem (the second declaration of the link to Mathlib),
+      so the two links together give the theorem.
+    checked: 2026-12-26
 
 thm:left-inverse-complemented-range:
   - decl:
@@ -246,16 +272,24 @@ cor:index-homotopy:
     checked: 2026-12-21
 
 prop:identity-minus-compact-index:
-  - decl: [TauCeti.isFredholm_one_sub, ContinuousLinearMap.index_one_sub_eq_zero]
+  - decl: [TauCeti.isFredholm_one_sub,
+      ContinuousLinearMap.index_one_sub_eq_zero,
+      ContinuousLinearMap.IsFredholm.exists_isInvertible_sub_isCompactOperator_of_index_eq_zero,
+      ContinuousLinearMap.IsFredholm.add_of_isCompactOperator,
+      ContinuousLinearMap.index_add_of_isCompactOperator]
     source: tauceti
     match: partial
     note: >-
-      The case λ = 1, for Banach spaces over ℝ or ℂ (an IsRCLikeNormedField),
-      with Mathlib's definition of a Fredholm operator: I - K is Fredholm of
-      index 0. The general case follows from λI - K = λ(I - λ⁻¹K), since λ⁻¹K is
-      compact and a non-zero multiple of a Fredholm operator is Fredholm with the
-      same kernel and range.
-    checked: 2026-12-21
+      For Banach spaces over ℝ or ℂ (an IsRCLikeNormedField), with Mathlib's
+      definition of a Fredholm operator. The first two declarations say that I −
+      K is Fredholm of index 0. The general case follows from λI − K = λ(I −
+      λ⁻¹K), since λ⁻¹K is compact and a non-zero multiple of a Fredholm
+      operator is Fredholm with the same kernel and range. The other three are
+      the more general claim for Banach spaces: a Fredholm operator of index 0
+      differs from an invertible operator by a compact one, and compact
+      perturbations do not change the Fredholm property and the index. The case
+      of locally convex spaces is not treated.
+    checked: 2026-12-26
 
 thm:index-product:
   - decl: [ContinuousLinearMap.IsFredholm.comp, ContinuousLinearMap.IsFredholm.index_comp, LinearMap.index_comp]
@@ -352,6 +386,20 @@ thm:fredholm-alternative:
       field: for μ ≠ 0, either μ is an eigenvalue of T or μ lies in the
       resolvent set of T.
     checked: 2026-12-21
+
+prop:fredholm-alternative-converse:
+  - decl: [IsCompactOperator.isUnit_one_sub_iff_injective,
+      TauCeti.isFredholm_one_sub, ContinuousLinearMap.index_one_sub_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For λ = 1, from which the general case follows since λI − K = λ(I − λ⁻¹K).
+      The first declaration says that I − K is invertible if it is injective,
+      over any nontrivially normed field. By the other two, for real or complex
+      scalars, I − K is a Fredholm operator of index 0, so that its kernel has
+      the dimension of the quotient by its range. Hence I − K is injective if it
+      is surjective, which is not stated separately.
+    checked: 2026-12-26
 
 cor:compact-bounded-below:
   - decl: IsCompactOperator.antilipschitz_of_not_hasEigenvalue
@@ -1132,6 +1180,15 @@ prop:elementary-tensors:
       estimate of (1), the statements on sets with dense linear spans, and (4) are
       not stated.
     checked: 2026-12-23
+  - decl: [TensorProduct.dense_span_coe_tmul, TensorProduct.completion_ext_iff,
+      TensorProduct.ext_iff_completion_inner_tmul_right]
+    source: tauceti
+    match: partial
+    note: >-
+      Tau Ceti works with the completion of the algebraic tensor product E ⊗[𝕜]
+      F. The declarations are (2) and the two claims of (3) for S = H and T = K.
+      The case of other sets with dense linear spans and (4) are not stated.
+    checked: 2026-12-26
 
 prop:tensor-canonical-unitaries:
   - decl: [TensorProduct.commIsometry, TensorProduct.lidIsometry, TensorProduct.ridIsometry, TensorProduct.assocIsometry]
@@ -1142,6 +1199,22 @@ prop:tensor-canonical-unitaries:
       tensor products whose extensions to the completions are the unitary
       operators of the statement.
     checked: 2026-12-23
+  - decl: [TensorProduct.lidIsometryCompletion,
+      TensorProduct.lidIsometryCompletion_tmul,
+      TensorProduct.ridIsometryCompletion,
+      TensorProduct.ridIsometryCompletion_tmul,
+      TensorProduct.assocIsometryCompletion,
+      TensorProduct.eq_assocIsometryCompletion_iff,
+      TensorProduct.completion_ext_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      (2) and (3) for the completed tensor products, with the uniqueness, which
+      for (2) is completion_ext_iff. The operator σ in (1) has no declaration of
+      its own; it is the extension to the completions of
+      TensorProduct.commIsometry, which the link to Mathlib names, by
+      LinearIsometryEquiv.completion.
+    checked: 2026-12-26
 
 prop:tensor-orthonormal-basis:
   - decl: [Orthonormal.tmul, Orthonormal.basisTensorProduct, OrthonormalBasis.tensorProduct, OrthonormalBasis.tensorProduct_apply, OrthonormalBasis.tensorProduct_repr_tmul_apply]
@@ -1154,6 +1227,28 @@ prop:tensor-orthonormal-basis:
       not complete. The case of infinite orthonormal bases of Hilbert spaces is
       not stated.
     checked: 2026-12-23
+  - decl: [HilbertBasis.tensorProduct, HilbertBasis.tensorProduct_apply,
+      HilbertBasis.tensorProduct_repr_coe_tmul_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      (1), for arbitrary orthonormal bases of the two spaces and the completion
+      of their algebraic tensor product. (2) and (3), which follow from it, are
+      not stated.
+    checked: 2026-12-26
+
+prop:tensor-hilbert-sum:
+  - decl: [HilbertBasis.tensorCompletionEquiv,
+      HilbertBasis.tensorCompletionEquiv_symm_single,
+      HilbertBasis.tensorCompletionEquiv_tmul_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The unitary operator in (1), given as its inverse from the completed
+      tensor product onto ℓ²(B, H), and its values: the family with the only
+      non-zero term x at β is sent to x ⊗ f_β, and the coordinates of x ⊗ y are
+      ⟨y, f_β⟩x. (2) is not stated.
+    checked: 2026-12-26
 
 thm:tensor-product-operators:
   - decl: [TensorProduct.mapL, TensorProduct.mapL_tmul, TensorProduct.norm_mapL_le, ContinuousLinearMap.rTensor, ContinuousLinearMap.lTensor, ContinuousLinearMap.norm_rTensor_le, ContinuousLinearMap.norm_lTensor_le]
@@ -1165,6 +1260,15 @@ thm:tensor-product-operators:
       (norm_mapL_le); it is made of the operators f ⊗ I (rTensor) and I ⊗ g
       (lTensor). The equality of the norms is not stated.
     checked: 2026-12-23
+  - decl: [TensorProduct.mapLCompletion, TensorProduct.mapLCompletion_tmul,
+      TensorProduct.eq_mapLCompletion_iff, TensorProduct.norm_mapLCompletion]
+    source: tauceti
+    match: same
+    note: >-
+      For inner product spaces over ℝ or ℂ, complete or not, and the completions
+      of their algebraic tensor products: the operator, its values on the
+      elementary tensors, its uniqueness, and its norm.
+    checked: 2026-12-26
 
 prop:tensor-operator-rules:
   - decl: [TensorProduct.mapL_add_left, TensorProduct.mapL_add_right, TensorProduct.mapL_smul_left, TensorProduct.mapL_smul_right, TensorProduct.mapL_comp, TensorProduct.mapL_id_id, TensorProduct.mapL_pow, ContinuousLinearMap.lTensor_comp_rTensor, ContinuousLinearMap.rTensor_comp_lTensor, TensorProduct.adjoint_mapL, TensorProduct.adjoint_map, TensorProduct.congrL, TensorProduct.symm_congrL]
@@ -1178,6 +1282,22 @@ prop:tensor-operator-rules:
       congrL, for continuous linear equivalences, with symm_congrL. Item (5) is
       not stated.
     checked: 2026-12-23
+  - decl: [TensorProduct.mapLCompletion_add_left,
+      TensorProduct.mapLCompletion_add_right,
+      TensorProduct.mapLCompletion_smul_left,
+      TensorProduct.mapLCompletion_smul_right,
+      TensorProduct.mapLCompletion_comp, TensorProduct.mapLCompletion_id,
+      ContinuousLinearMap.rTensorCompletion_comp_lTensorCompletion,
+      ContinuousLinearMap.lTensorCompletion_comp_rTensorCompletion,
+      TensorProduct.adjoint_mapLCompletion]
+    source: tauceti
+    match: partial
+    note: >-
+      The linearity in (1), the rules in (2), and (3), for the completed tensor
+      products; rTensorCompletion is S ⊗ I and lTensorCompletion is I ⊗ T. The
+      second claim of (1) follows from TensorProduct.norm_mapLCompletion and (4)
+      from (2); they are not stated. (5) was not found.
+    checked: 2026-12-26
 
 prop:tensor-operator-classes:
   - decl: [TensorProduct.inner_map_map, TensorProduct.mapIsometry, TensorProduct.congrIsometry, TensorProduct.mapInclIsometry, LinearIsometry.lTensor, LinearIsometry.rTensor]
@@ -1189,6 +1309,26 @@ prop:tensor-operator-classes:
       isometry of (3) for two submodules (mapInclIsometry). Item (2) and the
       projection of (3) are not stated.
     checked: 2026-12-23
+  - decl: [ContinuousLinearMap.norm_rTensorCompletion_apply_of_adjoint_comp_self,
+      ContinuousLinearMap.norm_lTensorCompletion_apply_of_adjoint_comp_self]
+    source: tauceti
+    match: partial
+    note: >-
+      (1) for the operators S ⊗ I and I ⊗ T of isometries S and T of Hilbert
+      spaces, in the form that they preserve the norm on the completed tensor
+      products; S ⊗ T is the product of two such operators. (2) and (3) are not
+      stated.
+    checked: 2026-12-26
+
+prop:tensor-operator-matrices:
+  - decl: [HilbertBasis.tensorCompletionEquiv_comp_rTensorCompletion,
+      HilbertBasis.inner_tensorProduct_mapLCompletion_tensorProduct]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the formula for S ⊗ I in (1), and the second one
+      is (2). The formula for S ⊗ T in (1) is not stated.
+    checked: 2026-12-26
 
 cor:kronecker-product:
   - decl: TensorProduct.toMatrix_map
@@ -1202,6 +1342,50 @@ cor:kronecker-product:
     checked: 2026-12-23
 
 # 07-operator-monotone-functions
+
+prop:tensor-operators-independent:
+  - decl: [TauCeti.spatialTensorLinearMap, TauCeti.spatialTensorLinearMap_tmul,
+      TauCeti.spatialTensorLinearMap_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim, for inner product spaces over ℝ or ℂ, complete or not.
+      The first claim, which is equivalent to it by linear algebra, is not
+      stated.
+    checked: 2026-12-26
+
+def:operator-monotone-function:
+  - decl: [TauCeti.IsOperatorMonotoneOn, TauCeti.IsOperatorConvexOn,
+      TauCeti.IsOperatorConcaveOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequalities of the definition for the Hermitian complex matrices of
+      every size n whose spectrum lies in a set of real numbers. The definition
+      here asks for them in all C*-algebras with unit, and for a continuous
+      function on an interval; that the two notions agree for such functions is
+      not stated.
+    checked: 2026-12-26
+
+prop:operator-monotone-rules:
+  - decl: [TauCeti.isOperatorMonotoneOn_const, TauCeti.isOperatorMonotoneOn_id,
+      TauCeti.isOperatorConvexOn_const, TauCeti.isOperatorConvexOn_id,
+      TauCeti.isOperatorConcaveOn_const, TauCeti.isOperatorConcaveOn_id,
+      TauCeti.IsOperatorMonotoneOn.add, TauCeti.IsOperatorMonotoneOn.smul,
+      TauCeti.isOperatorMonotoneOn_of_tendsto,
+      TauCeti.IsOperatorMonotoneOn.comp, TauCeti.IsOperatorConvexOn.add,
+      TauCeti.IsOperatorConvexOn.smul, TauCeti.IsOperatorConcaveOn.add,
+      TauCeti.IsOperatorConcaveOn.smul]
+    source: tauceti
+    match: partial
+    note: >-
+      For the notions defined by complex matrices of all sizes. These are the
+      constants and the identity for (1), sums, nonnegative multiples, and
+      limits, even pointwise, for (2), sums and nonnegative multiples for (4),
+      and the composition of operator monotone functions for (5). The integrals
+      in (3), the limits of operator convex functions, and the other two claims
+      in (5) are not stated.
+    checked: 2026-12-26
 
 prop:inverse-operator-convex:
   - decl: [CStarAlgebra.antitoneOn_ringInverse, CStarAlgebra.convexOn_ringInverse]
@@ -1261,3 +1445,13 @@ thm:logarithm-operator-monotone:
       The declarations say that the logarithm is monotone and concave on the set of the positive invertible
       elements. The function λ log λ is not treated.
     checked: 2026-12-25
+
+ex:not-operator-monotone:
+  - decl: TauCeti.isOperatorConvexOn_sq_and_not_isMatrixMonotoneOn
+    source: tauceti
+    match: partial
+    note: >-
+      The case p = 2 of (1): the inequality fails for the square, already for 2
+      × 2 matrices, although the square is operator convex. The other exponents,
+      the exponential function, and the cube are not treated.
+    checked: 2026-12-26

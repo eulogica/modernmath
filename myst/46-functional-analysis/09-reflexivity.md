@@ -122,3 +122,19 @@ criterion holds for weakly closed sets {cite:p}`Klee1962`. James proved this in 
 1964, the source of {prf:ref}`thm-james`, and describes the earlier steps there (introduction of
 {cite}`James1964WeaklyCompact`). The other results follow the books of Brezis
 {cite:p}`Brezis2011` and Davidson.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the file
+`Mathlib/Analysis/Normed/Module/DoubleDual.lean` (by Heather Macbeth and Michał Świętek).
+The other links point to Tau Ceti, to the files `Basic.lean`, `WeakCompact.lean`,
+`Submodule.lean`, and `NormAttaining.lean` of the directory
+`TauCeti/Analysis/Normed/Module/Dual/Reflexive`;
+`TauCeti/Analysis/Convex/Uniform/Basic.lean`;
+`TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`;
+`TauCeti/Analysis/Normed/Lp/Reflexive.lean`;
+`TauCeti/Topology/ContinuousMap/ZeroAtInfty/Reflexive.lean`; and
+`TauCeti/Analysis/Normed/Module/WeakSpace/EberleinSmulian.lean`. Neither library has a name
+for reflexive spaces; the declarations of Tau Ceti state that the map
+`NormedSpace.inclusionInDoubleDual` is surjective. James's theorem is there for separable
+spaces only, and {prf:ref}`thm-krein-smulian-weak` was not found in either library.

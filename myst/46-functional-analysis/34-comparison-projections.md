@@ -143,3 +143,12 @@ it speaks of closed subspaces invariant under $M$ and $M'$. Kaplansky extended t
 used {cite:p}`Kaplansky1951Projections`.
 
 The text follows the books of Blackadar and Dixmier {cite:p}`Blackadar2006, Dixmier1981`.
+
+% formalisation-note
+
+Most of the results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the
+folder `TauCeti/Analysis/VonNeumannAlgebra`. Factors are in `Factor.lean`, the ideals are in
+`Ideal.lean`, and the equivalence of projections, central supports, and
+{prf:ref}`thm-comparison-theorem` are in the files `Equivalence.lean`, `CentralSupport.lean`, and
+`Comparison.lean` of the folder `Projection`. {prf:ref}`thm-vn-schroeder-bernstein` and the sums of
+infinite families in {prf:ref}`prop-equivalence-additive` were not found in Mathlib or in Tau Ceti.

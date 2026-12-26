@@ -147,3 +147,14 @@ functions on simple C*-algebras {cite:p}`Cuntz1978`, and Rørdam took up the com
 with those of Cuntz and of Rørdam, which are written with the same symbols (II.3.4.8 of
 {cite}`Blackadar2006`). The text follows Blackadar's book, and Pedersen's book for the left
 ideals and the strictly positive elements.
+
+% formalisation-note
+
+Most of the results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the
+folder `TauCeti/Analysis/CStarAlgebra`. Hereditary subalgebras are in its folder `Hereditary`,
+strictly positive elements are in `ApproximateUnit/StrictlyPositive.lean`, the unitary equivalence
+of close projections is in `Projection/Perturbation.lean`, and the relation of Cuntz is in the
+folder `Cuntz`. The equivalence of projections is defined in
+`TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`. The assertion on $C_0(X)$ in
+{prf:ref}`prop-sigma-unital` and the relation $x^*x\approx xx^*$ of
+{prf:ref}`prop-cuntz-subequivalence` were not found.

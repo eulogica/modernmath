@@ -216,6 +216,10 @@ Example~\ref{ex:product-spectrum}(2) are not in the book. They are in the author
 
 % formalisation-note
 
-In \texttt{Mathlib/Analysis/Normed/Lp/lpSpace.lean} by Heather Macbeth and Jireh Loreaux the product of a family of normed rings, normed
-algebras, or C*-algebras is the space \texttt{lp} with exponent $\infty$. The identification with the bounded continuous functions on a
-discrete space is in \texttt{Mathlib/Analysis/Normed/Lp/LpEquiv.lean} by Jireh Loreaux.
+In \texttt{Mathlib/Analysis/Normed/Lp/lpSpace.lean} by Heather Macbeth and Jireh Loreaux the product of a family of normed rings,
+normed algebras, or C*-algebras is the space \texttt{lp} with exponent $\infty$. The identification with the bounded continuous
+functions on a discrete space is in \texttt{Mathlib/Analysis/Normed/Lp/LpEquiv.lean} by Jireh Loreaux. The other results are formalised
+in Tau Ceti by the Tau Ceti contributors. The direct sum as a closed ideal of the product, and the norm of the quotient, are in
+\texttt{VanishingAtInfinity.lean} and \texttt{C0Ideal.lean} in the folder \texttt{TauCeti/Analysis/Normed/Lp}, and the case of
+C*-algebras is in \texttt{BoundedProduct.lean} and \texttt{C0DirectSum.lean} in the folder \texttt{TauCeti/Analysis/CStarAlgebra}. The
+results on the spectrum and on the functional calculus in a product were not found in Mathlib or in Tau Ceti.

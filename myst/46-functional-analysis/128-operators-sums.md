@@ -190,3 +190,7 @@ no. 4 of {cite}`Koethe1969`).
 In Mathlib, Hölder's inequality, the pairings, and the diagonal operators for families of bilinear and linear maps are in
 `Mathlib/Analysis/Normed/Lp/lpHolder.lean` by Jireh Loreaux. The sum of a family in $\ell^1(I,G)$ and the coordinates of Lipschitz
 maps are in `Mathlib/Analysis/Normed/Lp/lpSpace.lean` by Heather Macbeth and Jireh Loreaux.
+The norm of a diagonal operator, operators into $\ell^\infty$-sums, and the representation
+of a Banach space as a quotient of an $\ell^1$-space are linked to Tau Ceti, to the files
+`MapCLM.lean`, `Basic.lean`, `BoundedContinuous.lean`, and `Summation.lean` of the directory
+`TauCeti/Analysis/Normed/Lp`.

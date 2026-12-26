@@ -148,3 +148,15 @@ That an operator commuting with a normal operator commutes with its adjoint was 
 \cite{Rosenblum1958}, \cite[I.6.2.5]{Blackadar2006}. The text follows Blackadar's book. Dixmier's
 book on von Neumann algebras treats spectral measures in its first appendix
 \cite[Appendix~I]{Dixmier1981}.
+
+% formalisation-note
+
+In Mathlib, Theorem~\ref{thm:fuglede-putnam} is proved for the elements of a C*-algebra in
+\texttt{Mathlib/Analysis/CStarAlgebra/Fuglede.lean} by Jireh Loreaux. The other results are
+formalised in Tau Ceti by the Tau Ceti contributors. The spectral theorem and the Borel functional
+calculus are in the folder \texttt{TauCeti/Analysis/InnerProductSpace/BorelCalculus}, and
+projection-valued measures are in the folder \texttt{ProjValMeasure} next to it, whose file
+\texttt{Basic.lean} is by Jon Crall with two language models, after a file of the project Spectra
+by Adam Bornemann. The projections of a von Neumann algebra, and the von Neumann algebra generated
+by a normal operator, are in the folder \texttt{TauCeti/Analysis/VonNeumannAlgebra}.
+Theorem~\ref{thm:normal-multiplication} was not found in Mathlib or in Tau Ceti.

@@ -199,3 +199,13 @@ failure, among them $K_s(A)$ {cite:p}`Archbold1978`, and Somerset computed it fr
 ideal space in 1993 {cite:p}`Somerset1993`. The relation between automorphisms and Čech
 cohomology in {prf:ref}`thm-phillips-raeburn` was found by Phillips and Raeburn
 {cite:p}`PhillipsRaeburn1980`.
+
+% formalisation-note
+
+The theorem of Johnson and Sinclair, that every derivation of a semisimple Banach algebra is
+continuous, is proved in Tau Ceti by the Tau Ceti contributors, in the folder
+`TauCeti/Analysis/Normed/Algebra/SeparatingIdeal`. That such a derivation is zero if the algebra is
+commutative is in the folder `Derivation` next to it. The automorphisms given by the unitary
+elements of the multiplier algebra are in `TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean`.
+That C*-algebras are semisimple, and the theorems on inner derivations, were not found in Mathlib or
+in Tau Ceti.
