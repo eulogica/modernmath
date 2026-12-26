@@ -272,7 +272,7 @@ $\|RTQ|_{Q^{-1}(M)}\|\leq\|R\|\|T|_M\|\|Q\|$. If $V\subseteq Y$ has dimension le
 $M=\ker T$ and $V=T(X)$ to get (4). A subspace $M$ of $\mathbb{F}^n$ of codimension less than $n$ contains a unit vector, and for a subspace $V$ of dimension less than $n$ there is a unit vector orthogonal to $V$, whose distance to $V$ is $1$. This proves (5). The last claim follows from
 Theorem~\ref{thm:s-numbers}.
 
-(2) Recall that $T$ is compact if and only if $T(B_X)$ is totally bounded, since $Y$ is complete (Theorem~\ref{cor:compact-closure-complete}).
+(2) Recall that $T$ is compact if and only if $T(B_X)$ is totally bounded, since $Y$ is complete (Corollary~\ref{cor:compact-closure-complete}).
 
 Let $T$ be compact and $\varepsilon>0$. There are $y_1,\dots,y_m\in Y$ such that every point of $T(B_X)$ has distance at most $\varepsilon$ from some $y_i$. For the span $V$ of $y_1,\dots,y_m$ we get $\|Q_VT\|\leq\varepsilon$, so $d_n(T)\leq\varepsilon$ for $n>m$. Choose $g_i\in Y^*$ with
 $\|g_i\|\leq1$ and $g_i(y_i)=\|y_i\|$ (Theorem~\ref{thm:hahn-banach}), and let $M$ be the set of $x\in X$ with $g_i(Tx)=0$ for all $i$. This is a closed subspace of codimension at most $m$. Let $x\in M$ with $\|x\|\leq1$, and choose $i$ with $\|Tx-y_i\|\leq\varepsilon$. Then
@@ -301,5 +301,5 @@ later. Schmidt had introduced the singular numbers for Hilbert spaces in 1907, a
 
 % formalisation-note
 
-The links on this page point to Tau Ceti, by the Tau Ceti contributors, to the files in the directory \texttt{TauCeti/Analysis/Normed/Operator}, in particular \texttt{Nuclear.lean} and the directories \texttt{AbsolutelySumming} and \texttt{SNumbers}. There the norm $\pi_p$ is called \texttt{summingENorm} and has
+The links on this page point to Tau Ceti, by the Tau Ceti contributors, to the files in the directory \texttt{TauCeti/Analysis/Normed/Operator}, in particular \texttt{Nuclear.lean} and the directories \texttt{AbsolutelySumming} and \texttt{SNumbers}, and, for Grothendieck's inequality, to the file \texttt{TauCeti/Analysis/Matrix/Grothendieck.lean}. There the norm $\pi_p$ is called \texttt{summingENorm} and has
 values in $[0,\infty]$, and all sequences of numbers begin with the index $0$.

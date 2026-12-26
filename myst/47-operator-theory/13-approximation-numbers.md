@@ -436,8 +436,9 @@ triangle inequality for the sums of the $k$ largest singular values (Section 3 o
 % formalisation-note
 
 The spectral theorem for compact self-adjoint operators is proved in Mathlib, in the file
-`Mathlib/Analysis/InnerProductSpace/Spectrum.lean` by Heather Macbeth. The other links on this page point to the directory
-`TauCeti/Analysis/OperatorIdeal/ApproximationNumber` of Tau Ceti, by the Tau Ceti contributors. There the approximation numbers are
+`Mathlib/Analysis/InnerProductSpace/Spectrum.lean` by Heather Macbeth. The other links on this page point to Tau Ceti, by the Tau Ceti
+contributors: the basis of eigenvectors is in the file `TauCeti/Analysis/InnerProductSpace/Spectrum.lean`, and everything else in the directory
+`TauCeti/Analysis/OperatorIdeal/ApproximationNumber`. There the approximation numbers are
 numbered from $0$, so that the $n$-th one is the number $a_{n+1}(T)$ of this page. They are defined for operators between seminormed spaces over a
 non-trivially normed field. The Schmidt decomposition is proved there as a sum over a countable index set, and the singular values are the
 decreasing rearrangement of its coefficients.

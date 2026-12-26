@@ -299,5 +299,5 @@ for Hilbert spaces in 1907, and most of the other numbers were known in the 1960
 
 % formalisation-note
 
-The links on this page point to Tau Ceti, by the Tau Ceti contributors, to the files in the directory `TauCeti/Analysis/Normed/Operator`, in particular `Nuclear.lean` and the directories `AbsolutelySumming` and `SNumbers`. There the norm $\pi_p$ is called `summingENorm` and has
+The links on this page point to Tau Ceti, by the Tau Ceti contributors, to the files in the directory `TauCeti/Analysis/Normed/Operator`, in particular `Nuclear.lean` and the directories `AbsolutelySumming` and `SNumbers`, and, for Grothendieck's inequality, to the file `TauCeti/Analysis/Matrix/Grothendieck.lean`. There the norm $\pi_p$ is called `summingENorm` and has
 values in $[0,\infty]$, and all sequences of numbers begin with the index $0$.
