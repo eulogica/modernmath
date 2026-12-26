@@ -1,0 +1,114 @@
+# Formalisations of statements of the area Approximations and expansions (41-XX)
+# (see formal/README.md).
+
+# 01-approximation-by-polynomials
+def:bernstein-polynomials:
+  - decl: [bernstein, bernsteinApproximation]
+    match: definition
+    note: >-
+      bernstein n k is the polynomial bₙₖ as a continuous function on [0, 1], and
+      bernsteinApproximation n f is B_n f, for continuous functions f from [0, 1] to a real
+      topological vector space.
+    checked: 2026-12-26
+
+prop:bernstein-moments:
+  - decl: [bernstein.probability, bernsteinPolynomial.sum_smul, bernstein.variance]
+    match: partial
+    note: >-
+      The three formulas. The first and the third are stated for x in [0, 1], and the second,
+      without the factor 1/n, for polynomials over a commutative ring. The statements on the
+      operator B_n are not among these declarations.
+    checked: 2026-12-26
+
+thm:bernstein-approximation:
+  - decl: [bernsteinApproximation_uniform]
+    match: partial
+    note: >-
+      The uniform convergence, for continuous functions with values in a locally convex space.
+      The bound by the modulus of continuity is not part of the declaration.
+    checked: 2026-12-26
+
+thm:bernstein-derivatives:
+  - decl: [bernsteinPolynomial.derivative_succ, bernsteinPolynomial.derivative_zero]
+    match: partial
+    note: >-
+      The derivatives of the polynomials bₙₖ, over a commutative ring. The formula of the
+      theorem follows from them. The statements on increasing functions and on the convergence
+      of the derivatives are not among these declarations.
+    checked: 2026-12-26
+
+thm:lagrange-interpolation:
+  - decl: [Lagrange.interpolate, Lagrange.eq_interpolate_iff]
+    match: general
+    note: >-
+      For polynomials over a field, and a finite family of points that are distinct. The
+      second declaration says that a polynomial has degree less than the number of the points
+      and the given values there if and only if it is the polynomial of the first one.
+    checked: 2026-12-26
+
+thm:best-approximation-existence:
+  - decl: [IsClosed.exists_infDist_eq_dist]
+    match: partial
+    note: >-
+      For a nonempty closed subset of a metric space whose closed balls are compact. For a
+      subspace V of finite dimension this gives the theorem if it is applied in the space
+      spanned by V and f, which has finite dimension.
+    checked: 2026-12-26
+
+def:haar-space:
+  - decl: [TauCeti.IsHaarSpace, TauCeti.isHaarSpace_iff_forall_eq_zero]
+    source: tauceti
+    match: definition
+    note: >-
+      For subspaces of the space of continuous functions on a topological space K. The
+      definition is the condition (b) of Theorem~\ref{thm:haar-spaces}, unique interpolation
+      at any N distinct points. By the second declaration it is equivalent to the definition
+      of the page, if N is at most the dimension of V.
+    checked: 2026-12-26
+
+thm:haar-spaces:
+  - decl: [TauCeti.isHaarSpace_iff_forall_eq_zero, TauCeti.isHaarSpace_iff_det_ne_zero, TauCeti.isHaarSpace_polyRestrict]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (a) and (b), and the second describes these
+      conditions by determinants. The third says that the polynomials of degree less than N
+      are a Haar space on every subset of ℝ with at least N points. The condition (c) on best
+      approximations is not among these declarations.
+    checked: 2026-12-26
+
+def:chebyshev-polynomials:
+  - decl: [Polynomial.Chebyshev.T, Polynomial.Chebyshev.T_add_two]
+    match: definition
+    note: >-
+      For polynomials over a commutative ring, with an index in ℤ. The second declaration is
+      the recursion.
+    checked: 2026-12-26
+
+prop:chebyshev-polynomials:
+  - decl: [Polynomial.Chebyshev.T_real_cos, Polynomial.Chebyshev.abs_eval_T_real_le_one, Polynomial.Chebyshev.degree_T, Polynomial.Chebyshev.leadingCoeff_T, Polynomial.Chebyshev.roots_T_real]
+    match: general
+    note: >-
+      The first two declarations are (1), and the next two are (2), over every integral domain
+      in which 2 ≠ 0. The last one is the statement of (3) on the zeros. The values of (3) at
+      the points cos(jπ/n) are the first declaration for θ = jπ/n.
+    checked: 2026-12-26
+
+thm:chebyshev-least-deviation:
+  - decl: [Polynomial.Chebyshev.coeff_le_of_forall_abs_le_one, Polynomial.Chebyshev.coeff_eq_iff_of_forall_abs_le_one]
+    match: general
+    note: >-
+      In Lean the maximum is fixed instead of the leading coefficient: if P has degree at most
+      n and |P| ≤ 1 on [−1, 1], then its coefficient of xⁿ is at most 2ⁿ⁻¹, with equality only
+      for P = T_n. For P = q/m, where m is the maximum of |q| on [−1, 1], this is the
+      statement of the page.
+    checked: 2026-12-26
+
+thm:chebyshev-growth:
+  - decl: [Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one]
+    match: partial
+    note: >-
+      For x ≥ 1 the k-th derivative of P is at most that of T_n. For k = 0 this is the upper
+      bound for p(x). The lower bound and the case x ≤ −1 follow if it is applied to −p(x) and
+      ±p(−x).
+    checked: 2026-12-26

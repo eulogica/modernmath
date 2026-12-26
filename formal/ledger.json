@@ -5258,7 +5258,8 @@
   "line": 224,
   "labels": [
    "lem:image-of-disc",
-   "thm:harmonic-analytic"
+   "thm:harmonic-analytic",
+   "thm:identity-theorem-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -5350,6 +5351,7 @@
   "kind": "theorem",
   "line": 165,
   "labels": [
+   "cor:open-mapping-liouville-several-variables",
    "thm:open-mapping-holomorphic"
   ],
   "sha256": null,
@@ -22131,7 +22133,8 @@
   "line": 283,
   "labels": [
    "cor:constant-real-part",
-   "thm:maximum-modulus"
+   "thm:maximum-modulus",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -22144,7 +22147,8 @@
   "kind": "theorem",
   "line": 353,
   "labels": [
-   "thm:maximum-modulus"
+   "thm:maximum-modulus",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -22170,7 +22174,8 @@
   "kind": "theorem",
   "line": 387,
   "labels": [
-   "cor:maximum-modulus-boundary"
+   "cor:maximum-modulus-boundary",
+   "thm:maximum-modulus-several-variables"
   ],
   "sha256": null,
   "group": 2,
@@ -32823,6 +32828,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Differentiable.apply_eq_apply_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Liouville.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "cor:open-mapping-liouville-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Differentiable.eq_const_of_tendsto_cocompact",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Liouville.lean",
@@ -32882,7 +32900,34 @@
   "kind": "def",
   "line": 166,
   "labels": [
-   "def:holomorphic-function"
+   "def:holomorphic-function",
+   "def:holomorphic-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -32909,6 +32954,19 @@
   "line": 292,
   "labels": [
    "thm:primitive-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableOn.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Mul.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -63715,7 +63773,8 @@
   "kind": "theorem",
   "line": 621,
   "labels": [
-   "prop:minimum-proper-space"
+   "prop:minimum-proper-space",
+   "thm:best-approximation-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -76443,6 +76502,32 @@
   "line": 133,
   "labels": [
    "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.eq_interpolate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "thm:lagrange-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.interpolate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "thm:lagrange-interpolation"
   ],
   "sha256": null,
   "group": 2,
@@ -95356,6 +95441,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrable_posConvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convolution.lean",
+  "kind": "theorem",
+  "line": 1022,
+  "labels": [
+   "thm:laplace-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_prod_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Prod.lean",
@@ -95587,6 +95685,19 @@
   "line": 204,
   "labels": [
    "thm:existence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_posConvolution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convolution.lean",
+  "kind": "theorem",
+  "line": 1032,
+  "labels": [
+   "thm:laplace-convolution"
   ],
   "sha256": null,
   "group": 2,
@@ -121001,6 +121112,136 @@
   "line": 93,
   "labels": [
    "def:diophantine-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T_add_two",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.T_real_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Basic.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.abs_eval_T_real_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.coeff_eq_iff_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:chebyshev-least-deviation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.coeff_le_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:chebyshev-least-deviation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.degree_T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:chebyshev-growth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.leadingCoeff_T",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Chebyshev.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:chebyshev-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.Chebyshev.roots_T_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/RootsExtrema.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:chebyshev-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -167295,6 +167536,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "bernstein",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:bernstein-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernstein.probability",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernstein.variance",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:bernstein-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation_uniform",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:bernstein-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.derivative_succ",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:bernstein-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.derivative_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:bernstein-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.sum_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "biUnion_associatedPrimes_eq_zero_divisors",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
@@ -172112,6 +172457,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "differentiableOn_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "differentiable_completedZeta₀",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
@@ -174618,6 +174976,19 @@
   "line": 161,
   "labels": [
    "def:differentiability-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fderiv_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:holomorphic-several-variables-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -183900,6 +184271,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mellinInv_mellin_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/MellinInversion.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:laplace-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "memHolder_zero",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
@@ -192675,6 +193059,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AnalyticOnNhd.eqOn_id_of_fderiv_eq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CartanUniqueness.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:cartan-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AnalyticOnNhd.exists_eq_prod_pow_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
@@ -192838,6 +193235,19 @@
   "line": 85,
   "labels": [
    "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Asymptotics.hasAsymptoticExpansion_laplace_sector",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Watson/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:watson-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -193824,6 +194234,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Complex.integrableOn_cpow_mul_exp_neg_mul_Ioi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Gamma/IntegralComplexRate.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.integral_cpow_mul_exp_neg_mul_Ioi_of_re_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Gamma/IntegralComplexRate.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Complex.not_differentiableAt_conj",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
@@ -194534,6 +194970,19 @@
   "line": 76,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.torusIntegral_prod_sub_inv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:cauchy-formula-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -195584,6 +196033,47 @@
   "line": 321,
   "labels": [
    "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.hasSum_mvTaylorCoeff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc",
+   "thm:power-series-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.mvTaylorCoeff_eq_torusIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "thm:power-series-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DifferentiableOn.norm_mvTaylorCoeff_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PowerSeries/Polydisc.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc",
+   "thm:power-series-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -198774,6 +199264,19 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MellinTransform/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "thm:laplace-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -211577,6 +212080,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "def:laplace-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.const_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.indicator_Ici_comp_sub_right",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasLaplace.integrableOn_of_re_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:laplace-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/RadonNikodym.lean",
@@ -212555,6 +213123,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsCompletelyMonotone.isDifferenceCompletelyMonotone",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/FiniteDifference/Basic.lean",
+  "kind": "theorem",
+  "line": 475,
+  "labels": [
+   "lem:completely-monotone-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompletelyMonotoneOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "def",
+  "line": 329,
+  "labels": [
+   "def:completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompletelyMonotoneOnIoi.isCompletelyMonotone_comp_add_const",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "lemma",
+  "line": 430,
+  "labels": [
+   "lem:completely-monotone-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsContinuousCompletelyMonotoneOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Basic.lean",
+  "kind": "def",
+  "line": 480,
+  "labels": [
+   "def:completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsDeltaSystem",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
@@ -212667,6 +213287,19 @@
   "line": 122,
   "labels": [
    "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHaarSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:haar-space"
   ],
   "sha256": null,
   "group": 2,
@@ -214275,6 +214908,19 @@
   "line": 190,
   "labels": [
    "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Measure.ext_of_forall_laplaceTransform_natCast_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "theorem",
+  "line": 709,
+  "labels": [
+   "thm:laplace-measures-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -218789,6 +219435,32 @@
   "line": 101,
   "labels": [
    "thm:complete-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RepresentsLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 506,
+  "labels": [
+   "def:laplace-transform-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RepresentsLaplaceOnIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 614,
+  "labels": [
+   "def:laplace-transform-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -225654,6 +226326,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.analyticOnNhd_iff_continuousOn_and_differentiableAt_update",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "thm:osgood-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.analyticOnNhd_iff_differentiableOn_of_finiteDimensional",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "thm:osgood-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -226786,6 +227484,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.differentiableOn_of_hasLaplace_re_gt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "thm:laplace-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.differentiable_partialDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PartialDeriv.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.dihedralGroupMulEquiv",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean",
@@ -227252,6 +227976,45 @@
   "line": 135,
   "labels": [
    "cor:group-algebra-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/RiemannExtension.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:riemann-extension-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "cor:isolated-singularities-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_analyticOnNhd_prod_ball_eqOn_sdiff_prod_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:hartogs-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -228301,6 +229064,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.frequently_nhdsNE_eq_zero_of_analyticAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "cor:isolated-singularities-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.frobeniusFixedSubfield_inf",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
@@ -228952,6 +229728,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasLaplace_cexp_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_cexp_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_cexp_mul_smul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_comp_mul_left_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:laplace-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_deriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 738,
+  "labels": [
+   "thm:laplace-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_neg_pow_smul_iteratedDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Basic.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "thm:laplace-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_ofReal_of_ae_nonneg_of_mem_ball",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Landau.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:landau-laplace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLaplace_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Elementary.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:laplace-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
@@ -229142,6 +230022,58 @@
   "line": 49,
   "labels": [
    "prop:higher-weak-derivative-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/HausdorffBernsteinWidder.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_existsUnique",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/HausdorffBernsteinWidder.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_onIoi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/OpenHalfLine.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "thm:bernstein-completely-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hausdorff_bernstein_widder_onIoi_existsUnique",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Bernstein/OpenHalfLine.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "thm:bernstein-completely-monotone"
   ],
   "sha256": null,
   "group": 2,
@@ -229391,6 +230323,19 @@
   "line": 63,
   "labels": [
    "cor:separating-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integrableOn_cexp_neg_mul_smul_ofReal_of_ae_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Landau.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:landau-laplace"
   ],
   "sha256": null,
   "group": 2,
@@ -230108,6 +231053,46 @@
   "line": 296,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_iff_det_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:haar-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_iff_forall_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:haar-space",
+   "thm:haar-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHaarSpace_polyRestrict",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Approximation/HaarSpace.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:haar-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -230962,6 +231947,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.laplaceTransform",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:laplace-transform-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.laplaceTransform_conv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Convolution.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:laplace-measure-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.laplacian_integral_ballGreenKernel_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
@@ -231536,6 +232547,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.montel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:montel-several-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mul_card_cuspOrbit_Gamma",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean",
@@ -231861,6 +232885,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_smul_iteratedDeriv_sub_le_of_hasLaplace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/PostWidder.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:post-widder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_sq_one_sub_conj_mul_sub_norm_sq_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean",
@@ -232011,6 +233048,19 @@
   "line": 142,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_exists_continuousAt_and_eqOn_inv_compl_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Hartogs.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "ex:extension-hypotheses"
   ],
   "sha256": null,
   "group": 2,
@@ -232284,6 +233334,19 @@
   "line": 415,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partialDeriv_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PartialDeriv.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:cauchy-inequalities-polydisc"
   ],
   "sha256": null,
   "group": 2,
@@ -233640,6 +234703,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_integral_Ici_smul_cexp_neg_mul_cocompact",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Decay.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:laplace-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -233712,6 +234788,19 @@
   "line": 149,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_pow_succ_smul_integral_exp_neg_mul_mul_pow_smul_nhdsGT_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LaplaceTransform/Real.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:laplace-abelian"
   ],
   "sha256": null,
   "group": 2,
@@ -234446,6 +235535,19 @@
   "line": 335,
   "labels": [
    "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TendstoLocallyUniformlyOn.differentiableOn_of_locallyCompactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UniformLimit.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:limits-holomorphic-several-variables"
   ],
   "sha256": null,
   "group": 2,
