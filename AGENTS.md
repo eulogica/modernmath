@@ -880,6 +880,12 @@ way upstream").
   MSC2020 codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
+* The dependency graph of the areas (`/latex/graph.html`) is written by
+  `latex/tools/area_overview.py`: a box for each area that holds statements, which opens
+  its graph at `/depgraph/<area>/`, and an arrow from an area to one that uses its
+  statements, if it does so at least 25 times (`LEAST`) or if this is the strongest link of
+  one of the two. The page does not draw the statements themselves: Graphviz needed six
+  minutes for 7,777 of them, more with every page, and the drawing was too wide to read.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
   `\uses` lists, the flags, the formal links and, when they are there, the ledger
   (`formal/ledger.json`) and the certificates. Each statement lies farther from the
