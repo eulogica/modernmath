@@ -140,7 +140,7 @@ If $\Omega$ is a bounded Lipschitz domain, then $W^{1,p}(\Omega)\subseteq W^{s,p
 Let $a=2\,\|u\|_p$ and $b=\|\nabla u\|_p$. By the triangle inequality and Proposition~\ref{prop:sobolev-translations} we have $\|u(\cdot+h)-u\|_p\le\min(a,b\,|h|)$ for $h\in\mathbb{R}^n$. If $a=0$ or $b=0$, then $[u]_{s,p}=0$ by Proposition~\ref{prop:fractional-sobolev-comparison}(1). Otherwise let $R=a/b$. The same formula gives
 \[
 \begin{aligned}
-[u]_{s,p}^p&\le\int_{|h|<R}\frac{b^p\,|h|^p}{|h|^{n+sp}}\,dh+\int_{|h|\ge R}\frac{a^p}{|h|^{n+sp}}\,dh\\
+{}[u]_{s,p}^p&\le\int_{|h|<R}\frac{b^p\,|h|^p}{|h|^{n+sp}}\,dh+\int_{|h|\ge R}\frac{a^p}{|h|^{n+sp}}\,dh\\
 &=n\,\omega_n\Bigl(\frac{b^p\,R^{(1-s)p}}{(1-s)p}+\frac{a^p\,R^{-sp}}{sp}\Bigr)=\frac{n\,\omega_n}{s(1-s)p}\,a^{(1-s)p}\,b^{sp}.
 \end{aligned}
 \]
@@ -363,7 +363,7 @@ f(x'+h)-f(x')={}&-\int_0^t\partial_n\varphi(x'+h,\tau)\,d\tau+\int_0^1\nabla\var
 By Minkowski's inequality for integrals $\|f(\cdot+h)-f\|_p\le2\int_0^ta(\tau)\,d\tau+t\,a(t)$. We insert this in Proposition~\ref{prop:fractional-sobolev-comparison}(1) and use polar coordinates in $\mathbb{R}^m$. As $m-1-(n+p-2)=-p$, the result is
 \[
 \begin{aligned}
-[f]_{\sigma,p}^p&\le m\,\omega_m\int_0^\infty t^{-p}\Bigl(2\int_0^ta(\tau)\,d\tau+t\,a(t)\Bigr)^p\,dt\\
+{}[f]_{\sigma,p}^p&\le m\,\omega_m\int_0^\infty t^{-p}\Bigl(2\int_0^ta(\tau)\,d\tau+t\,a(t)\Bigr)^p\,dt\\
 &=m\,\omega_m\int_0^\infty\Bigl(2\int_0^1a(\lambda t)\,d\lambda+a(t)\Bigr)^p\,dt.
 \end{aligned}
 \]
