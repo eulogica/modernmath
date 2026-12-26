@@ -210,7 +210,11 @@ Project (Tag 00OW of {cite}`StacksProject`).
 The deduction of part (2) of {prf:ref}`thm-nullstellensatz` from part (1) by means of an
 additional variable is the content of a one-page paper that Rabinowitsch published in 1930
 {cite:p}`Rabinowitsch1930`. Jacobson rings were studied by Goldman and by Krull, according to the
-book of Matsumura (p. 34 of {cite}`Matsumura1986`).
+book of Matsumura (p. 34 of {cite}`Matsumura1986`). The statements on finitely generated
+algebras over them in {prf:ref}`thm-nullstellensatz-jacobson-rings` are in the third part of the
+fourth chapter of the *Éléments de géométrie algébrique*, of 1966, which refers to the volume of
+Bourbaki on commutative algebra for a part of the proof (10.4.3, 10.4.5, and 10.4.6 of
+{cite}`EGAIV3`).
 
 The text on this page follows the books of Matsumura (Section 5 of {cite}`Matsumura1986`), Lang
 (Chapter IX, Sections 1 and 2 of {cite}`Lang2002`), and Jacobson (Section 7.12 of

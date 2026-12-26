@@ -17,7 +17,7 @@ This page contains
 
 The gamma function is used on Page~\ref{sec:beta-function} to evaluate the beta function.
 
-\paragraph{Conventions.} Integrals are Lebesgue integrals. The \emph{non-positive integers} are $0,-1,-2,\dots$. The exponential function is that of Definition~\ref{def:banach-exponential} for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of Proposition~\ref{prop:exponential-logarithm-powers}. An empty product is $1$.
+\paragraph{Conventions.} Integrals are Lebesgue integrals (Definition~\ref{def:integrable-function}). The \emph{non-positive integers} are $0,-1,-2,\dots$. The exponential function is that of Definition~\ref{def:banach-exponential} for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of Proposition~\ref{prop:exponential-logarithm-powers}. An empty product is $1$.
 
 \begin{lemma}[Powers with complex exponents]\label{lem:exponential-logarithm}
 \uses{def:banach-exponential, prop:exponential-logarithm-powers, def:holomorphic-function}
@@ -39,7 +39,7 @@ For a real number $x>0$ and $s\in\mathbb{C}$ let $x^s=\exp(s\ln x)$. Let $x,y>0$
 \end{proof}
 
 \begin{proposition}[Convergence of Euler's integral]\label{prop:gamma-integral-converges}
-\uses{lem:exponential-logarithm}
+\uses{lem:exponential-logarithm, def:integrable-function}
 \origin{\cite[Theorem~1.3.1]{Aycock2019}; \cite[Definition~8.17]{Rudin1976} (for real $s$)}
 Let $s\in\mathbb{C}$ with $\operatorname{Re}s>0$. Then the function $x\mapsto e^{-x}x^{s-1}$ is integrable on $(0,\infty)$. If $s$ is real, its integral is a positive real number.
 \end{proposition}
@@ -99,12 +99,12 @@ So $\Gamma$ has a simple pole with residue $(-1)^n/n!$ at $-n$, and $|\Gamma(s)|
 \end{theorem}
 
 \begin{proof}
-\uses{lem:exponential-logarithm, prop:gamma-integral-converges, thm:gamma-functional-equation, prop:holomorphic-rules}
+\uses{lem:exponential-logarithm, prop:gamma-integral-converges, thm:gamma-functional-equation, prop:holomorphic-rules, thm:integrals-with-parameter}
 We first show that $\Gamma$ is holomorphic for $\operatorname{Re}s>0$. Let $0<a<b$, and let $a<\operatorname{Re}s<b$. The derivative of $e^{-x}x^{s-1}$ with respect to $s$ is $e^{-x}x^{s-1}\ln x$. Let $c=\frac a2$. For $x>0$ we have $|\ln x|\leq\frac1c(x^c+x^{-c})$, because $r\leq e^r$ for every real number $r$, in particular for $r=\pm c\ln x$. So
 \[
 \bigl|e^{-x}x^{s-1}\ln x\bigr|\leq\frac1c\,e^{-x}(x^{a-1}+x^{b-1})(x^c+x^{-c}).
 \]
-The right-hand side does not depend on $s$. It is a sum of four functions $\frac1ce^{-x}x^{r-1}$ with $r\geq a-c>0$, so it is integrable by Proposition~\ref{prop:gamma-integral-converges}. By the theorem on dominated convergence, we can differentiate Euler's integral under the integral sign. So $\Gamma$ is holomorphic for $a<\operatorname{Re}s<b$.
+The right-hand side does not depend on $s$. It is a sum of four functions $\frac1ce^{-x}x^{r-1}$ with $r\geq a-c>0$, so it is integrable by Proposition~\ref{prop:gamma-integral-converges}. By Theorem~\ref{thm:integrals-with-parameter}~(2), applied to the open discs in the strip $a<\operatorname{Re}s<b$, we can differentiate Euler's integral under the integral sign. So $\Gamma$ is holomorphic for $a<\operatorname{Re}s<b$.
 
 Let $k\in\mathbb{N}$. We apply the functional equation (Theorem~\ref{thm:gamma-functional-equation}) $k$ times and get
 \[
@@ -127,12 +127,12 @@ Let $s\in\mathbb{C}$ not be a non-positive integer. Then
 \end{theorem}
 
 \begin{proof}
-\uses{prop:gamma-integral-converges, thm:gamma-functional-equation, def:beta-integral, prop:beta-positive-integer}
+\uses{prop:gamma-integral-converges, thm:gamma-functional-equation, def:beta-integral, prop:beta-positive-integer, thm:dominated-convergence}
 For $n\geq1$ let $a_n(s)=n^sn!/(s(s+1)\cdots(s+n))$. First let $\operatorname{Re}s>0$, and let $\sigma=\operatorname{Re}s$. By Proposition~\ref{prop:beta-positive-integer}, whose proof does not use the gamma function, and with the substitution $x=nu$ we have
 \[
 a_n(s)=n^s\int_0^1u^{s-1}(1-u)^n\,du=\int_0^n\Bigl(1-\frac xn\Bigr)^nx^{s-1}\,dx.
 \]
-For $0\leq y<1$ we have $\ln(1-y)\leq-y$, so $(1-\frac xn)^n\leq e^{-x}$ for $0\leq x\leq n$. For fixed $x$ we have $n\ln(1-\frac xn)\to-x$, because the derivative of the logarithm at $1$ is $1$, so $(1-\frac xn)^n\to e^{-x}$ as $n\to\infty$. The function $e^{-x}x^{\sigma-1}$ is integrable by Proposition~\ref{prop:gamma-integral-converges}. So $a_n(s)\to\int_0^\infty e^{-x}x^{s-1}\,dx=\Gamma(s)$ by the theorem on dominated convergence.
+For $0\leq y<1$ we have $\ln(1-y)\leq-y$, so $(1-\frac xn)^n\leq e^{-x}$ for $0\leq x\leq n$. For fixed $x$ we have $n\ln(1-\frac xn)\to-x$, because the derivative of the logarithm at $1$ is $1$, so $(1-\frac xn)^n\to e^{-x}$ as $n\to\infty$. The function $e^{-x}x^{\sigma-1}$ is integrable by Proposition~\ref{prop:gamma-integral-converges}. So $a_n(s)\to\int_0^\infty e^{-x}x^{s-1}\,dx=\Gamma(s)$ by the dominated convergence theorem (Theorem~\ref{thm:dominated-convergence}).
 
 For the other $s$ we use induction on the number $m$ of Definition~\ref{def:gamma-integral}. Let $m\geq1$. The definition of $a_n$ gives
 \[
@@ -213,12 +213,12 @@ For $z=\frac12$ we get $\Gamma(\frac12)^2=\pi$, and $\Gamma(\frac12)>0$ by Theor
 \end{theorem}
 
 \begin{proof}
-\uses{lem:exponential-logarithm, thm:gamma-functional-equation, thm:gamma-limit}
+\uses{lem:exponential-logarithm, thm:gamma-functional-equation, thm:gamma-limit, thm:lp-spaces}
 (1) Let $x,y>0$ and $a,b>0$ with $a+b=1$. We have
 \[
 e^{-r}r^{ax+by-1}=\bigl(e^{-r}r^{x-1}\bigr)^a\bigl(e^{-r}r^{y-1}\bigr)^b
 \]
-for $r>0$. So Hölder's inequality for the exponents $\frac1a$ and $\frac1b$ gives $\Gamma(ax+by)\leq\Gamma(x)^a\Gamma(y)^b$, and the claim follows by taking logarithms.
+for $r>0$. So Hölder's inequality (Theorem~\ref{thm:lp-spaces}) for the exponents $\frac1a$ and $\frac1b$ gives $\Gamma(ax+by)\leq\Gamma(x)^a\Gamma(y)^b$, and the claim follows by taking logarithms.
 
 (2) Let $0<x\leq1$, and let $n\geq2$ be an integer. The functional equation of $f$ gives $f(n)=(n-1)!$ and
 \[

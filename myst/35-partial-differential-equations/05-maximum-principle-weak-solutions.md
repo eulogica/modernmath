@@ -65,9 +65,11 @@ outside this neighbourhood gives $a_L(u,\varphi)>\int_\Omega f\varphi\,dx$.
 ## The weak maximum principle
 
 We use the Sobolev inequality in the following form. Let $|\Omega|<\infty$, and let $2\le s<\infty$ be such that $\delta=\frac12-\frac1s<\frac1n$. By {prf:ref}`thm-sobolev-finite-measure` there is a constant $S$ that depends only on $n$ and $s$ such that
+
 $$
-\|v\|_s\le S\,|\Omega|^{1/n-\delta}\,\|\nabla v\|_2\qquad\text{for all }v\in H^1_0(\Omega).\tag{1}
-$$
+\|v\|_s\le S\,|\Omega|^{1/n-\delta}\,\|\nabla v\|_2\qquad\text{for all }v\in H^1_0(\Omega).
+$$ (eq-sobolev-finite-measure-exponent)
+
 If $v$ vanishes almost everywhere outside a measurable set $E$, then $\|v\|_2\le|E|^\delta\|v\|_s$ by Hölder's inequality.
 
 :::{prf:theorem} Weak maximum principle for weak solutions
@@ -83,11 +85,11 @@ $$
 \lambda\|\nabla w\|_2^2\le\int_\Omega A\nabla u\cdot\nabla w\,dx\le-\int_\Omega(b\cdot\nabla u)\,w\,dx\le\beta\int_{E}|\nabla w|\,w\,dx
 $$
 with $E=\{u>l\}\cap\{\nabla u\ne0\}$.
-Let $s>2$ and $\delta$ be as in (1). The right-hand side is at most
+Let $s>2$ and $\delta$ be as in {eq}`eq-sobolev-finite-measure-exponent`. The right-hand side is at most
 $$
 \beta\,\|\nabla w\|_2\,|E|^\delta\,\|w\|_s\le\beta S\,|\Omega|^{1/n-\delta}\,|E|^\delta\,\|\nabla w\|_2^2.
 $$
-We have $w\ne0$, since $l<M$, and hence $\nabla w\ne0$ by (1). So $\lambda\le\beta S|\Omega|^{1/n-\delta}|E|^\delta$. But by {prf:ref}`cor-gradient-level-sets`(3) the measure of $E$ tends to $0$ for $l\to M$. This is a contradiction, so $M\le k$.
+We have $w\ne0$, since $l<M$, and hence $\nabla w\ne0$ by {eq}`eq-sobolev-finite-measure-exponent`. So $\lambda\le\beta S|\Omega|^{1/n-\delta}|E|^\delta$. But by {prf:ref}`cor-gradient-level-sets`(3) the measure of $E$ tends to $0$ for $l\to M$. This is a contradiction, so $M\le k$.
 :::
 
 :::{prf:corollary} Comparison of weak solutions
@@ -127,11 +129,13 @@ there is for every $m\in H^{-1}(\Omega)$ exactly one $Rm\in H^1_0(\Omega)$ with 
 bounded operator into $H^1_0(\Omega)$ with the compact inclusion of this space in $L^2(\Omega)$ ({prf:ref}`thm-rellich-kondrachov`).
 
 A function $u=g+w$ with $w\in H^1_0(\Omega)$ is a weak solution if and only if $a_L(w,v)=m(v)$ for all $v\in H^1_0(\Omega)$, where $m(v)=\ell(v)-a_L(g,v)$. This means that $a_\sigma(w,v)=m(v)+\sigma\int_\Omega wv\,dx$ for all $v$, that is,
+
 $$
-w-\sigma Tw=Rm.\tag{2}
-$$
-Every $w\in L^2(\Omega)$ that satisfies (2) belongs to $H^1_0(\Omega)$. For $m=0$ such a function is a weak solution of the problem with $\ell=0$ and $g=0$, so $w=0$ by {prf:ref}`cor-weak-comparison`(2). Hence $I-\sigma T$ is injective on $L^2(\Omega)$, and by the Fredholm alternative ({prf:ref}`thm-fredholm-alternative`) it is invertible. So
-(2) has exactly one solution $w$, and $\|w\|_2\le C_1\|Rm\|_2$, where $C_1$ is the norm of $(I-\sigma T)^{-1}$. By (2)
+w-\sigma Tw=Rm.
+$$ (eq-resolvent-equation-lower-order)
+
+Every $w\in L^2(\Omega)$ that satisfies {eq}`eq-resolvent-equation-lower-order` belongs to $H^1_0(\Omega)$. For $m=0$ such a function is a weak solution of the problem with $\ell=0$ and $g=0$, so $w=0$ by {prf:ref}`cor-weak-comparison`(2). Hence $I-\sigma T$ is injective on $L^2(\Omega)$, and by the Fredholm alternative ({prf:ref}`thm-fredholm-alternative`) it is invertible. So
+{eq}`eq-resolvent-equation-lower-order` has exactly one solution $w$, and $\|w\|_2\le C_1\|Rm\|_2$, where $C_1$ is the norm of $(I-\sigma T)^{-1}$. By {eq}`eq-resolvent-equation-lower-order`
 $$
 \|w\|_{1,2}\le\|Rm\|_{1,2}+\sigma\|Tw\|_{1,2}\le\frac2\lambda\bigl(\|m\|+\sigma\|w\|_2\bigr)\le\frac2\lambda\Bigl(1+\frac{2\sigma C_1}\lambda\Bigr)\|m\|,
 $$
@@ -178,8 +182,8 @@ where $C_0$ depends only on $n$ and $q$.
 :::
 
 :::{prf:proof}
-Let $N=\max(n,2)$, $\delta=\frac12(\frac1q+\frac1N)$, and $\frac1s=\frac12-\delta$. Then $\frac1q<\delta<\frac1N$, so $2<s<\infty$ and (1) holds with a constant $S\ge1$ that depends only on $n$ and $q$. Let $E_l=\{u>l\}$. By {prf:ref}`prop-truncation-zero-boundary`(2) we have $w_l\in H^1_0(\Omega)$ for $l\ge k_0$, and $w_l$ and $\nabla w_l$ vanish outside $E_l$. The
-exponent $1-\frac2q-\frac1s=(\frac12-\frac1q)+(\delta-\frac1q)$ is positive. Hölder's inequality and (1) give
+Let $N=\max(n,2)$, $\delta=\frac12(\frac1q+\frac1N)$, and $\frac1s=\frac12-\delta$. Then $\frac1q<\delta<\frac1N$, so $2<s<\infty$ and {eq}`eq-sobolev-finite-measure-exponent` holds with a constant $S\ge1$ that depends only on $n$ and $q$. Let $E_l=\{u>l\}$. By {prf:ref}`prop-truncation-zero-boundary`(2) we have $w_l\in H^1_0(\Omega)$ for $l\ge k_0$, and $w_l$ and $\nabla w_l$ vanish outside $E_l$. The
+exponent $1-\frac2q-\frac1s=(\frac12-\frac1q)+(\delta-\frac1q)$ is positive. Hölder's inequality and {eq}`eq-sobolev-finite-measure-exponent` give
 $$
 \begin{aligned}
 \int_\Omega G_1w_l\,dx&\le\|G_1\|_{q/2}\,\|w_l\|_s\,|E_l|^{1-2/q-1/s}\\
@@ -191,7 +195,7 @@ where we used $|E_l|^{\delta-1/q}\le|\Omega|^{\delta-1/q}$. Let $H=S|\Omega|^{1/
 $$
 (h-l)\,|E_h|^{1/s}\le\|w_l\|_s\le S\,|\Omega|^{1/n-\delta}\,\frac H\mu\,|E_l|^{1/2-1/q}.
 $$
-If $H=0$, then $\nabla w_{k_0}=0$, so $w_{k_0}=0$ by (1), and the claim holds. Otherwise {prf:ref}`lem-stampacchia-iteration` applies to $\varphi(l)=|E_l|$ with $\alpha=s$, $\sigma=s(\frac12-\frac1q)$, and $C=(S|\Omega|^{1/n-\delta}H/\mu)^s$, because $\frac1s=\frac12-\delta<\frac12-\frac1q$ and hence $\sigma>1$. As $\frac{\sigma-1}s=\delta-\frac1q$, we obtain
+If $H=0$, then $\nabla w_{k_0}=0$, so $w_{k_0}=0$ by {eq}`eq-sobolev-finite-measure-exponent`, and the claim holds. Otherwise {prf:ref}`lem-stampacchia-iteration` applies to $\varphi(l)=|E_l|$ with $\alpha=s$, $\sigma=s(\frac12-\frac1q)$, and $C=(S|\Omega|^{1/n-\delta}H/\mu)^s$, because $\frac1s=\frac12-\delta<\frac12-\frac1q$ and hence $\sigma>1$. As $\frac{\sigma-1}s=\delta-\frac1q$, we obtain
 $|E_{k_0+d}|=0$ for
 $$
 d\le S\,|\Omega|^{1/n-\delta}\,\frac H\mu\,2^{\sigma/(\sigma-1)}\,|\Omega|^{\delta-1/q}=2^{\sigma/(\sigma-1)}\,S\,|\Omega|^{1/n-1/q}\,\frac H\mu.
@@ -199,7 +203,7 @@ $$
 This is the claim, with $C_0=2^{\sigma/(\sigma-1)}S^2$.
 :::
 
-Let $|\Omega|<\infty$ and $q>\max(n,2)$, and let $f\in L^{q/2}(\Omega)$ and $F\in L^q(\Omega;\mathbb{R}^n)$. Then $f+\operatorname{div}F$ is an element of $H^{-1}(\Omega)$. To see this, let $N$, $\delta$, and $s$ be as in the proof of {prf:ref}`prop-truncation-supremum-bound`. As $\frac2q+\frac1s=\frac12+\frac2q-\delta<1$ and $\frac1q+\frac12<1$, Hölder's inequality and (1) show
+Let $|\Omega|<\infty$ and $q>\max(n,2)$, and let $f\in L^{q/2}(\Omega)$ and $F\in L^q(\Omega;\mathbb{R}^n)$. Then $f+\operatorname{div}F$ is an element of $H^{-1}(\Omega)$. To see this, let $N$, $\delta$, and $s$ be as in the proof of {prf:ref}`prop-truncation-supremum-bound`. As $\frac2q+\frac1s=\frac12+\frac2q-\delta<1$ and $\frac1q+\frac12<1$, Hölder's inequality and {eq}`eq-sobolev-finite-measure-exponent` show
 that $v\mapsto\int_\Omega(fv-F\cdot\nabla v)\,dx$ is bounded on $H^1_0(\Omega)$.
 
 :::{prf:theorem} Bound for the supremum of weak solutions
@@ -220,11 +224,12 @@ There is a constant $C$ that depends only on $n$, $q$, and $\beta|\Omega|^{1/n}/
 Let $\delta$ and $s$ be as in the proof of {prf:ref}`prop-truncation-supremum-bound`.
 
 (1) Let $w=(u-k)^+\in H^1_0(\Omega)$. Let $v\in H^1_0(\Omega)$ satisfy $v\ge0$, and let $v=0$ almost everywhere on $\{w=0\}$. Then $\nabla v=0$ almost everywhere on this set ({prf:ref}`cor-gradient-level-sets`), while $\nabla u=\nabla w$ and $cuv\ge0$ on $\{w>0\}=\{u>k\}$. So $Lu\le f+\operatorname{div}F$ gives
-$$
-\int_\Omega A\nabla w\cdot\nabla v\,dx\le\int_\Omega\bigl(|f|\,v+|F|\,|\nabla v|+\beta\,|\nabla w|\,v\bigr)\,dx.\tag{3}
-$$
 
-*Step 1: $w$ is bounded.* For $l\ge0$ we take $v=w_l=(w-l)^+$ in (3). With $E_l=\{w>l\}$ we have, as in the proof of {prf:ref}`thm-weak-maximum-principle-divergence`,
+$$
+\int_\Omega A\nabla w\cdot\nabla v\,dx\le\int_\Omega\bigl(|f|\,v+|F|\,|\nabla v|+\beta\,|\nabla w|\,v\bigr)\,dx.
+$$ (eq-supremum-bound-tested)
+
+*Step 1: $w$ is bounded.* For $l\ge0$ we take $v=w_l=(w-l)^+$ in {eq}`eq-supremum-bound-tested`. With $E_l=\{w>l\}$ we have, as in the proof of {prf:ref}`thm-weak-maximum-principle-divergence`,
 $$
 \beta\int_\Omega|\nabla w|\,w_l\,dx\le\beta S\,|\Omega|^{1/n-\delta}\,|E_l|^\delta\,\|\nabla w_l\|_2^2.
 $$
@@ -246,7 +251,7 @@ This is a piecewise continuously differentiable function of $z$ on the range $[0
 $$
 \nabla v=Z'(w)\,\nabla z_l+Z'(w)\,z_l\,\nabla z=Z'(w)\,\nabla z_l+Z'(w)^2z_l\,\nabla w.
 $$
-Where $z_l>0$, we have $\nabla z_l=\nabla z=Z'(w)\nabla w$. Hence the left-hand side of (3) is
+Where $z_l>0$, we have $\nabla z_l=\nabla z=Z'(w)\nabla w$. Hence the left-hand side of {eq}`eq-supremum-bound-tested` is
 $$
 \int_\Omega\bigl(A\nabla z_l\cdot\nabla z_l+z_l\,A\nabla z\cdot\nabla z\bigr)\,dx\ge\lambda\int_\Omega\bigl(|\nabla z_l|^2+z_l\,|\nabla z|^2\bigr)\,dx,
 $$

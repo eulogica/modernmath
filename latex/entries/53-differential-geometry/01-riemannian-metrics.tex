@@ -220,6 +220,7 @@ $\nabla$ is compatible with $g$.
 
 \begin{proposition}[Levi-Civita connection of a conformal metric]\label{prop:conformal-levi-civita-connection}
 \uses{thm:levi-civita-connection, def:riemannian-metric-open-set, def:levi-civita-connection}
+\source{\cite[Chapter~8, Exercise~5]{DoCarmo1992}}
 Let $f\colon U\to\mathbb{R}$ be smooth, let $\operatorname{grad}f=\sum_i(\partial_if)e_i$, and let $g$ be the conformal metric
 $g_p(u,v)=e^{2f(p)}\,u\cdot v$ on $U$. Its Levi-Civita connection is given by
 \[
@@ -255,7 +256,7 @@ R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z .
 
 \begin{proposition}[Symmetries of the curvature tensor]\label{prop:curvature-tensor-symmetries}
 \uses{def:riemann-curvature-tensor, def:riemannian-metric-open-set}
-\source{\cite[Proposition~3.1.1]{Petersen2016}}
+\source{\cite[Proposition~3.1.1]{Petersen2016}; \cite[Chapter~4, Propositions~2.2, 2.4, and~2.5 and Remark~2.6]{DoCarmo1992}}
 Let $g$ be a Riemannian metric on $U$ with curvature tensor $R$.
 \begin{enumerate}
 \item The value of $R(X,Y)Z$ at $p\in U$ depends only on $X(p)$, $Y(p)$, and $Z(p)$. So for each $p\in U$ there is a trilinear map
@@ -276,7 +277,7 @@ The second identity is the first \emph{Bianchi identity}.
 
 \begin{proof}
 \uses{def:riemann-curvature-tensor, def:levi-civita-connection}
-\source{\cite[Proposition~3.1.1]{Petersen2016}}
+\source{\cite[Proposition~3.1.1]{Petersen2016}; \cite[Chapter~4, Propositions~2.2 and~2.5]{DoCarmo1992}}
 (1) The map $(X,Y,Z)\mapsto R(X,Y)Z$ is additive in each variable. We show that a smooth function $f$ can be taken out of each. As
 $[X,fY]=f[X,Y]+(\partial_Xf)Y$,
 \[
@@ -519,19 +520,31 @@ The notions of this page go back to Riemann's lecture of 1854, which appeared in
 $n$ coordinates, the length of a line is the integral of the square root of a quadratic form in the differentials of the
 coordinates, whose coefficients are continuous functions of the place, and the measure of curvature is given at each point and in each direction of a
 surface through it \cite[Part~II, Sections~1--4]{Riemann1868}. Riemann discusses the spaces of constant curvature and gives the
-line element for them \cite[Part~II, Section~4]{Riemann1868}. Theorem~\ref{thm:constant-sectional-curvature} is credited to Riemann, with the date 1854, in Petersen's
+line element for them \cite[Part~II, Section~4]{Riemann1868}. According to do Carmo, Riemann did not say how to compute this
+curvature from the metric, and Christoffel did so a few years later \cite[Chapter~4, p.~88]{DoCarmo1992}. Theorem~\ref{thm:constant-sectional-curvature} is credited to Riemann, with the date 1854, in Petersen's
 book \cite[Proposition~3.1.3]{Petersen2016}.
 
 The connection came later than the curvature. According to Petersen, Lipschitz, Killing, and Christoffel introduced it in various ways as
 an intermediate step in the computation of the curvature. Levi-Civita, Ricci, Bianchi, and others then studied Riemannian metrics
 systematically by means of tensor analysis, and they defined parallel translation, which clarified the use of the connection \cite[Chapter~2, p.~41]{Petersen2016}.
+Do Carmo dates the parallelism of Levi-Civita to 1917 \cite[Chapter~2, p.~48]{DoCarmo1992}.
 
 The definitions and results of the page are those of Petersen's book, which treats Riemannian manifolds
 \cite[Sections~2.2, 2.4, 3.1, 5.3, and~5.6]{Petersen2016}; Lang proves the existence and the uniqueness of the Levi-Civita
 connection on manifolds modelled on Hilbert spaces \cite[Chapter~VIII, Theorem~4.1]{Lang1999}. The proof of Theorem~\ref{thm:riemannian-distance} is that of Bridson and Haefliger
 \cite[Proposition~I.3.18]{BridsonHaefliger1999}, for whom a Riemannian metric is only continuous \cite[p.~39]{BridsonHaefliger1999}. The survey of hyperbolic geometry by Cannon, Floyd, Kenyon, and Parry recalls Riemannian metrics on $\mathbb{R}^n$, with lengths, distances, and the volume element, before it turns to the models
-\cite[Section~6]{CannonFloydKenyonParry1997}. The sign of the curvature tensor varies in the literature; the
-one used here agrees with Petersen \cite[Section~3.1.1]{Petersen2016}, and it makes the sectional curvature of a sphere positive.
+\cite[Section~6]{CannonFloydKenyonParry1997}.
+
+Most of the page is also in the book of do Carmo on Riemannian manifolds \cite[Chapters~1, 2, 4, and~7]{DoCarmo1992}. The proof of the last identity of
+Proposition~\ref{prop:curvature-tensor-symmetries}, which adds four Bianchi identities, is the one given there
+\cite[Chapter~4, Proposition~2.5]{DoCarmo1992}, and Proposition~\ref{prop:conformal-levi-civita-connection} is an exercise there, for any two conformal metrics on a
+manifold \cite[Chapter~8, Exercise~5]{DoCarmo1992}.
+
+The sign of the curvature tensor varies in the literature; the
+one used here agrees with Petersen \cite[Section~3.1.1]{Petersen2016}, and it makes the sectional curvature of a sphere positive. Do Carmo takes the
+opposite sign and has $g(R(u,v)u,v)$ in the numerator of the sectional curvature, which is therefore the same
+\cite[Chapter~4, Definition~2.1 and Proposition~3.1]{DoCarmo1992}. The Ricci curvature and the scalar curvature of that book are averages: they are those of
+Definition~\ref{def:ricci-curvature} divided by $n-1$ and by $n(n-1)$ \cite[Chapter~4, Section~4]{DoCarmo1992}.
 
 % formalisation-note
 

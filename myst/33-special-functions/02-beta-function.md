@@ -11,7 +11,7 @@ This page contains
 * the formula $\Gamma(s)\Gamma(t)=\Gamma(s+t)B(s,t)$ ({prf:ref}`thm-beta-gamma`);
 * the values $B(u,n+1)=n!/(u(u+1)\cdots(u+n))$ for $n\in\mathbb{N}$ ({prf:ref}`prop-beta-positive-integer`).
 
-The gamma function $\Gamma$ is that of {prf:ref}`def-gamma-integral`. The values at the positive integers give the limit formula for the gamma function ({prf:ref}`thm-gamma-limit`). Integrals are Lebesgue integrals, and the powers with complex exponents are those of {prf:ref}`lem-exponential-logarithm`.
+The gamma function $\Gamma$ is that of {prf:ref}`def-gamma-integral`. The values at the positive integers give the limit formula for the gamma function ({prf:ref}`thm-gamma-limit`). Integrals are Lebesgue integrals ({prf:ref}`def-integrable-function`), and the powers with complex exponents are those of {prf:ref}`lem-exponential-logarithm`.
 
 :::{prf:proposition} Convergence of the beta integral
 :label: prop-beta-integral-converges
@@ -52,7 +52,7 @@ $$
 &=\int_0^\infty e^{-z}\int_0^zx^{s-1}(z-x)^{t-1}\,dx\,dz.
 \end{aligned}
 $$
-Fubini's theorem allows the exchange. Indeed, the absolute value of the integrand arises when $s$ and $t$ are replaced by $\operatorname{Re}s$ and $\operatorname{Re}t$ ({prf:ref}`lem-exponential-logarithm` (1)), and the first two integrals are then equal to $\Gamma(\operatorname{Re}s)\Gamma(\operatorname{Re}t)$, which is finite. In the inner integral on the right-hand side we substitute $x=zw$. It becomes
+Fubini's theorem ({prf:ref}`thm-fubini`) allows the exchange. Indeed, the absolute value of the integrand arises when $s$ and $t$ are replaced by $\operatorname{Re}s$ and $\operatorname{Re}t$ ({prf:ref}`lem-exponential-logarithm` (1)), and the first two integrals are then equal to $\Gamma(\operatorname{Re}s)\Gamma(\operatorname{Re}t)$, which is finite. In the inner integral on the right-hand side we substitute $x=zw$. It becomes
 $$
 \int_0^zx^{s-1}(z-x)^{t-1}\,dx=z^{s+t-1}\int_0^1w^{s-1}(1-w)^{t-1}\,dw=z^{s+t-1}B(s,t).
 $$

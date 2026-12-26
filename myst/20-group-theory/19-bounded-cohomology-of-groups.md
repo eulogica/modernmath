@@ -218,7 +218,10 @@ $$
 of normed $G$-modules and bounded $G$-maps such that $\varepsilon$ is isometric, $d^0\circ\varepsilon=0$, and $d^{n+1}\circ d^n=0$ for all $n\ge0$. It is a *strong resolution* of $V$ if there are linear maps $k^0\colon E^0\to V$ and $k^n\colon E^n\to E^{n-1}$ for $n\ge1$ with $\|k^n\|\le1$ for all $n\ge0$ and
 
 $$
-k^0\circ\varepsilon=\mathrm{id},\qquad k^1\circ d^0+\varepsilon\circ k^0=\mathrm{id},\qquad k^{n+1}\circ d^n+d^{n-1}\circ k^n=\mathrm{id}\quad(n\ge1).
+\begin{aligned}
+&k^0\circ\varepsilon=\mathrm{id},\qquad k^1\circ d^0+\varepsilon\circ k^0=\mathrm{id},\\
+&k^{n+1}\circ d^n+d^{n-1}\circ k^n=\mathrm{id}\quad(n\ge1).
+\end{aligned}
 $$
 
 The maps $k^n$ need not be $G$-maps. The spaces $(E^n)^G$ of the invariant elements form a normed cochain complex $(E^\bullet)^G$, whose cohomology carries the seminorm of {prf:ref}`def-homology-seminorm`. A *$G$-chain map* between augmented $G$-complexes consists of bounded $G$-maps in all degrees $n\ge0$ that commute with the differentials.
@@ -241,8 +244,8 @@ These maps have norm at most $1$, and $k^0\circ\varepsilon=\mathrm{id}$. For $F\
 
 $$
 \begin{aligned}
-k^{n+1}(d^nF)(x_0,\dots,x_n)&=(d^nF)(x,x_0,\dots,x_n)\\
-&=F(x_0,\dots,x_n)-\sum_{i=0}^n(-1)^iF(x,x_0,\dots,\widehat{x_i},\dots,x_n).
+&k^{n+1}(d^nF)(x_0,\dots,x_n)=(d^nF)(x,x_0,\dots,x_n)\\
+&\qquad=F(x_0,\dots,x_n)-\sum_{i=0}^n(-1)^iF(x,x_0,\dots,\widehat{x_i},\dots,x_n).
 \end{aligned}
 $$
 
@@ -331,7 +334,10 @@ and this is the term of $d(\operatorname{alt}F)(g_0,\dots,g_n)$ in which $g_j$ i
 Let $S$ be a non-empty $G$-set such that the stabiliser of every point is amenable, and let $V$ be a dual normed $G$-module. Let $s\in S$. The maps
 
 $$
-a^n\colon\ell^\infty(S^{n+1},V)\to\ell^\infty(G^{n+1},V),\qquad a^n(F)(g_0,\dots,g_n)=F(g_0s,\dots,g_ns),
+\begin{aligned}
+a^n&\colon\ell^\infty(S^{n+1},V)\to\ell^\infty(G^{n+1},V),\\
+a^n(F)(g_0,\dots,g_n)&=F(g_0s,\dots,g_ns),
+\end{aligned}
 $$
 
 form a $G$-chain map. It induces isometric isomorphisms $H^n(\ell^\infty(S^{\bullet+1},V)^G)\cong H_b^n(G;V)$ for all $n$, which do not depend on the choice of $s$.
@@ -343,7 +349,10 @@ The complexes $\ell^\infty(S^{\bullet+1},V)$ and $\ell^\infty(G^{\bullet+1},V)$ 
 Let $V=W^*$, and let $M_t$ for $t\in S$ be the maps of {prf:ref}`lem-equivariant-means`. For $F\in\ell^\infty(G^{n+1},V)$ let
 
 $$
-b^n(F)(s_0,\dots,s_n)=M_{s_0}\bigl(x_0\mapsto M_{s_1}\bigl(x_1\mapsto\cdots M_{s_n}(x_n\mapsto F(x_0,\dots,x_n))\cdots\bigr)\bigr).
+\begin{aligned}
+&b^n(F)(s_0,\dots,s_n)\\
+&\qquad=M_{s_0}\bigl(x_0\mapsto M_{s_1}\bigl(x_1\mapsto\cdots M_{s_n}(x_n\mapsto F(x_0,\dots,x_n))\cdots\bigr)\bigr).
+\end{aligned}
 $$
 
 Then $\|b^n\|\le1$, and constant functions are mapped to constant functions with the same value. If a function does not depend on the variable $x_i$, the operator $M_{s_i}$ can be left out, by {prf:ref}`lem-equivariant-means`(1). So the maps $b^n$ commute with the differentials. For $g\in G$ we apply {prf:ref}`lem-equivariant-means`(2) successively to the variables $x_n,\dots,x_0$ and obtain $b^n(gF)(gs_0,\dots,gs_n)=g\bigl(b^n(F)(s_0,\dots,s_n)\bigr)$. So $b^n$ is a $G$-map.

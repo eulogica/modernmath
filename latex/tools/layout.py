@@ -61,14 +61,15 @@ CODES = "msc/entries.tsv"  # the MSC2020 codes of each page, by its stem
 # 1,296 tags each); an area whose block fills up is given a second one, as a tuple
 # ("Z3", "ZJ"), and tags.py takes the first block of the tuple that has room. The
 # blocks 0-8 belonged to the nine parts that the areas replaced (2 December 2026); the
-# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZI are assigned. The
-# 17 blocks ZJ-ZZ are for the 15 areas of MSC2020 still without one, each taking the
+# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZK are assigned. The
+# 15 blocks ZL-ZZ are for the 13 areas of MSC2020 still without one, each taking the
 # first free block when it is added, and then for second blocks; the areas 00, 01 and
 # 97 get none (AGENTS.md, "Permanent tags"). Never reuse an assigned or legacy prefix.
 PARTS = [
     ("03-mathematical-logic", "Mathematical logic and foundations", "9"),  # 03-XX, tags 9...
     ("05-combinatorics", "Combinatorics", "L"),  # 05-XX, tags L...
     ("06-order", "Order, lattices, ordered algebraic structures", "A"),  # 06-XX, tags A...
+    ("08-general-algebraic-systems", "General algebraic systems", "ZJ"),  # 08-XX, tags ZJ...
     ("11-number-theory", "Number theory", "M"),  # 11-XX, tags M...
     ("12-field-theory", "Field theory and polynomials", "B"),  # 12-XX, tags B...
     ("13-commutative-algebra", "Commutative algebra", "N"),  # 13-XX, tags N...
@@ -77,6 +78,7 @@ PARTS = [
     ("16-associative-rings", "Associative rings and algebras", "C"),  # 16-XX, tags C...
     ("17-nonassociative-rings", "Nonassociative rings and algebras", "Q"),  # 17-XX, tags Q...
     ("18-category-theory", "Category theory; homological algebra", "D"),  # 18-XX, tags D...
+    ("19-k-theory", "K-theory", "ZK"),  # 19-XX, tags ZK...
     ("20-group-theory", "Group theory and generalizations", "E"),  # 20-XX, tags E...
     ("22-topological-groups", "Topological groups, Lie groups", "F"),  # 22-XX, tags F...
     ("26-real-functions", "Real functions", "R"),  # 26-XX, tags R...
@@ -197,7 +199,14 @@ def strands(latex_dir=LATEX):
 def primary_codes(latex_dir=LATEX):
     """The primary MSC2020 code of each page, by its stem (msc/entries.tsv, beside the folder
     of the LaTeX sources). msc/tools/msc.py check says what is wrong with the file."""
-    lines = (Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8").splitlines()
+    return read_codes((Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8"))
+
+
+def read_codes(text):
+    """The same, from the text of msc/entries.tsv."""
+    lines = text.splitlines()
+    if not lines:
+        return {}
     rows = [line.split("\t") for line in lines if line.strip() and not line.startswith("#")]
     stem, primary = rows[0].index("stem"), rows[0].index("primary")
     return {row[stem].strip(): row[primary].strip() for row in rows[1:]}
@@ -210,7 +219,8 @@ def page_labels(latex_dir=LATEX):
     "18-XX", and the front matter, the root of the tree, has "0".
 
     The labels are not stored: a new page, or a page whose code changes, can change those of
-    the pages after it under its code. The permanent name of a page is its tag."""
+    the pages after it under its code. The permanent name of a page is its tag
+    (page_tags.py), as 05C35+triangle-removal-lemma."""
     codes, count, out = primary_codes(latex_dir), {}, {}
     for stem in stems(latex_dir):
         if stem == FRONT:

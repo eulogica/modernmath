@@ -17,7 +17,7 @@ This page contains
 
 The gamma function is used on [](#sec-beta-function) to evaluate the beta function.
 
-**Conventions.** Integrals are Lebesgue integrals. The *non-positive integers* are $0,-1,-2,\dots$. The exponential function is that of {prf:ref}`def-banach-exponential` for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of {prf:ref}`prop-exponential-logarithm-powers`. An empty product is $1$.
+**Conventions.** Integrals are Lebesgue integrals ({prf:ref}`def-integrable-function`). The *non-positive integers* are $0,-1,-2,\dots$. The exponential function is that of {prf:ref}`def-banach-exponential` for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of {prf:ref}`prop-exponential-logarithm-powers`. An empty product is $1$.
 
 :::{prf:lemma} Powers with complex exponents
 :label: lem-exponential-logarithm
@@ -100,7 +100,7 @@ We first show that $\Gamma$ is holomorphic for $\operatorname{Re}s>0$. Let $0<a<
 $$
 \bigl|e^{-x}x^{s-1}\ln x\bigr|\leq\frac1c\,e^{-x}(x^{a-1}+x^{b-1})(x^c+x^{-c}).
 $$
-The right-hand side does not depend on $s$. It is a sum of four functions $\frac1ce^{-x}x^{r-1}$ with $r\geq a-c>0$, so it is integrable by {prf:ref}`prop-gamma-integral-converges`. By the theorem on dominated convergence, we can differentiate Euler's integral under the integral sign. So $\Gamma$ is holomorphic for $a<\operatorname{Re}s<b$.
+The right-hand side does not depend on $s$. It is a sum of four functions $\frac1ce^{-x}x^{r-1}$ with $r\geq a-c>0$, so it is integrable by {prf:ref}`prop-gamma-integral-converges`. By {prf:ref}`thm-integrals-with-parameter` (2), applied to the open discs in the strip $a<\operatorname{Re}s<b$, we can differentiate Euler's integral under the integral sign. So $\Gamma$ is holomorphic for $a<\operatorname{Re}s<b$.
 
 Let $k\in\mathbb{N}$. We apply the functional equation ({prf:ref}`thm-gamma-functional-equation`) $k$ times and get
 $$
@@ -127,7 +127,7 @@ For $n\geq1$ let $a_n(s)=n^sn!/(s(s+1)\cdots(s+n))$. First let $\operatorname{Re
 $$
 a_n(s)=n^s\int_0^1u^{s-1}(1-u)^n\,du=\int_0^n\Bigl(1-\frac xn\Bigr)^nx^{s-1}\,dx.
 $$
-For $0\leq y<1$ we have $\ln(1-y)\leq-y$, so $(1-\frac xn)^n\leq e^{-x}$ for $0\leq x\leq n$. For fixed $x$ we have $n\ln(1-\frac xn)\to-x$, because the derivative of the logarithm at $1$ is $1$, so $(1-\frac xn)^n\to e^{-x}$ as $n\to\infty$. The function $e^{-x}x^{\sigma-1}$ is integrable by {prf:ref}`prop-gamma-integral-converges`. So $a_n(s)\to\int_0^\infty e^{-x}x^{s-1}\,dx=\Gamma(s)$ by the theorem on dominated convergence.
+For $0\leq y<1$ we have $\ln(1-y)\leq-y$, so $(1-\frac xn)^n\leq e^{-x}$ for $0\leq x\leq n$. For fixed $x$ we have $n\ln(1-\frac xn)\to-x$, because the derivative of the logarithm at $1$ is $1$, so $(1-\frac xn)^n\to e^{-x}$ as $n\to\infty$. The function $e^{-x}x^{\sigma-1}$ is integrable by {prf:ref}`prop-gamma-integral-converges`. So $a_n(s)\to\int_0^\infty e^{-x}x^{s-1}\,dx=\Gamma(s)$ by the dominated convergence theorem ({prf:ref}`thm-dominated-convergence`).
 
 For the other $s$ we use induction on the number $m$ of {prf:ref}`def-gamma-integral`. Let $m\geq1$. The definition of $a_n$ gives
 $$
@@ -210,7 +210,7 @@ For $z=\frac12$ we get $\Gamma(\frac12)^2=\pi$, and $\Gamma(\frac12)>0$ by {prf:
 $$
 e^{-r}r^{ax+by-1}=\bigl(e^{-r}r^{x-1}\bigr)^a\bigl(e^{-r}r^{y-1}\bigr)^b
 $$
-for $r>0$. So Hölder's inequality for the exponents $\frac1a$ and $\frac1b$ gives $\Gamma(ax+by)\leq\Gamma(x)^a\Gamma(y)^b$, and the claim follows by taking logarithms.
+for $r>0$. So Hölder's inequality ({prf:ref}`thm-lp-spaces`) for the exponents $\frac1a$ and $\frac1b$ gives $\Gamma(ax+by)\leq\Gamma(x)^a\Gamma(y)^b$, and the claim follows by taking logarithms.
 
 (2) Let $0<x\leq1$, and let $n\geq2$ be an integer. The functional equation of $f$ gives $f(n)=(n-1)!$ and
 $$
