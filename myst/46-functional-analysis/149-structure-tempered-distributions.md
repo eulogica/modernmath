@@ -111,7 +111,10 @@ $$
 
 (1) The estimate for $|(g*u)(x)|=|u(g_x)|$ follows. Let $i\in\{1,\dots,n\}$, and let $h\in\mathbb{R}$ with $0<|h|\le1$. By Taylor's formula, $h^{-1}(g_{x+he_i}-g_x)-(\partial_ig)_x$ is $h\int_0^1(1-s)\,(\partial_i^2g)_{x+she_i}\,ds$, and so
 $$
-p_N\bigl(h^{-1}(g_{x+he_i}-g_x)-(\partial_ig)_x\bigr)\le|h|\,\sup_{0\le s\le1}p_N\bigl((\partial_i^2g)_{x+she_i}\bigr)\le|h|\,2^N\,(3+2|x|^2)^N\,p_N(\partial_i^2g).
+\begin{aligned}
+p_N\bigl(h^{-1}(g_{x+he_i}-g_x)-(\partial_ig)_x\bigr)&\le|h|\,\sup_{0\le s\le1}p_N\bigl((\partial_i^2g)_{x+she_i}\bigr)\\
+&\le|h|\,2^N\,(3+2|x|^2)^N\,p_N(\partial_i^2g).
+\end{aligned}
 $$
 This tends to $0$ with $h$. We apply $u$ and get $\partial_i(g*u)=(\partial_ig)*u$. In the same way $p_N(g_{x'}-g_x)\to0$ for $x'\to x$, so $g*u$ and $(\partial_ig)*u$ are continuous. By induction $g*u$ is smooth, and $\partial^\alpha(g*u)=(\partial^\alpha g)*u$. Since $\partial^\alpha(g_x)=(-1)^{|\alpha|}(\partial^\alpha g)_x$, this is also equal to $g*(\partial^\alpha u)$. By the estimate for $\partial^\alpha g$ in place of $g$ the function $g*u$ has temperate growth.
 

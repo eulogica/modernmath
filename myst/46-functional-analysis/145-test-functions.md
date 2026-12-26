@@ -187,7 +187,10 @@ All these maps are linear, and in each case we verify condition (d) of {prf:ref}
 
 Let $\varphi\in\mathcal{D}^m(\Omega)$, let $K=\operatorname{supp}\varphi$, and let $\varepsilon_0>0$ be such that the compact set $L=\{x\in\mathbb{R}^n:\operatorname{dist}(x,K)\le\varepsilon_0\}$ is contained in $\Omega$. For $0<\varepsilon\le\varepsilon_0$ we have
 $$
-\varrho_\varepsilon*\varphi\in\mathcal{D}_L,\qquad\partial^\alpha(\varrho_\varepsilon*\varphi)=\varrho_\varepsilon*\partial^\alpha\varphi\ \ (|\alpha|\le m),\qquad\|\varrho_\varepsilon*\varphi\|_{C^N}\le\|\varphi\|_{C^N}\ \ (0\le N\le m),
+\begin{aligned}
+&\varrho_\varepsilon*\varphi\in\mathcal{D}_L,\qquad\partial^\alpha(\varrho_\varepsilon*\varphi)=\varrho_\varepsilon*\partial^\alpha\varphi\quad(|\alpha|\le m),\\
+&\|\varrho_\varepsilon*\varphi\|_{C^N}\le\|\varphi\|_{C^N}\quad(0\le N\le m),
+\end{aligned}
 $$
 and $\varrho_\varepsilon*\varphi\to\varphi$ in $\mathcal{D}^m(\Omega)$ for $\varepsilon\to0$. In particular $\mathcal{D}(\Omega)$ is dense in $\mathcal{D}^m(\Omega)$.
 :::
@@ -195,7 +198,10 @@ and $\varrho_\varepsilon*\varphi\to\varphi$ in $\mathcal{D}^m(\Omega)$ for $\var
 :::{prf:proof}
 Let $K=\emptyset$. Then $\varphi=0$, and there is nothing to prove. Let $K\ne\emptyset$. By {prf:ref}`lem-mollification`(1) $\varrho_\varepsilon*\varphi$ is smooth and vanishes outside $L$. In the formula $(\varrho_\varepsilon*\varphi)(x)=\int\varrho_\varepsilon(z)\,\varphi(x-z)\,dz$ we can differentiate $|\alpha|\le m$ times under the integral sign ({prf:ref}`thm-integrals-with-parameter`), because the derivatives of $\varphi$ are bounded. This gives the second formula. As $\varrho_\varepsilon\ge0$ and $\int\varrho_\varepsilon\,dz=1$, the third formula follows. Moreover
 $$
-|\partial^\alpha(\varrho_\varepsilon*\varphi)(x)-\partial^\alpha\varphi(x)|\le\int\varrho_\varepsilon(z)\,|\partial^\alpha\varphi(x-z)-\partial^\alpha\varphi(x)|\,dz\le\sup_{|y-x|\le\varepsilon}|\partial^\alpha\varphi(y)-\partial^\alpha\varphi(x)|.
+\begin{aligned}
+|\partial^\alpha(\varrho_\varepsilon*\varphi)(x)-\partial^\alpha\varphi(x)|&\le\int\varrho_\varepsilon(z)\,|\partial^\alpha\varphi(x-z)-\partial^\alpha\varphi(x)|\,dz\\
+&\le\sup_{|y-x|\le\varepsilon}|\partial^\alpha\varphi(y)-\partial^\alpha\varphi(x)|.
+\end{aligned}
 $$
 The right-hand side tends to $0$ uniformly in $x$, because $\partial^\alpha\varphi$ is uniformly continuous. So $\varrho_\varepsilon*\varphi\to\varphi$ in $\mathcal{D}^m_L$ and hence in $\mathcal{D}^m(\Omega)$.
 :::

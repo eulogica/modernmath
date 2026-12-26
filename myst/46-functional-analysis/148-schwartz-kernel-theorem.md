@@ -1,5 +1,5 @@
 (sec-schwartz-kernel-theorem)=
-# Regularisation, tensor products, and the Schwartz kernel theorem
+# Tensor products and the Schwartz kernel theorem
 
 If $X$ and $Y$ are open subsets of Euclidean spaces, a distribution $k$ on $X\times Y$ defines a continuous linear operator from the test functions on $Y$ to the distributions on $X$. The Schwartz kernel theorem says that every such operator is obtained in this way from exactly one distribution $k$, which is called its kernel. No theorem of this kind holds for functions as kernels: the kernel of the identity is a distribution on the diagonal.
 

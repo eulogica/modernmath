@@ -6328,7 +6328,7 @@ prop:singular-support:
       derivatives and products in (2) are not among them.
     checked: 2026-12-26
 
-# 148 Regularisation, tensor products, and the Schwartz kernel theorem
+# 148 Tensor products and the Schwartz kernel theorem
 
 thm:distributions-with-parameter:
   - decl: [Distribution.partialPairing, Distribution.lineDerivOp_partialPairing]

@@ -231,7 +231,10 @@ A constant function has the derivatives $0$ ({prf:ref}`prop-operations-distribut
 
 First let $Q=(a_1,b_1)\times\dots\times(a_n,b_n)$ be an open box with $Q\subseteq\Omega$. We show that there is a number $c_Q$ with $u(\varphi)=c_Q\int\varphi\,dx$ for all $\varphi\in\mathcal{D}(Q)$. For every $i$ let $\theta_i$ be a test function on the interval $(a_i,b_i)$ with integral $1$. Let $\varphi\in\mathcal{D}(Q)$, and let $\varphi_0=\varphi$. For $i=1,\dots,n$ let
 $$
-\varphi_i(x)=\theta_i(x_i)\int_{a_i}^{b_i}\varphi_{i-1}(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt,\quad\psi_i(x)=\int_{a_i}^{x_i}(\varphi_{i-1}-\varphi_i)(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt.
+\begin{aligned}
+\varphi_i(x)&=\theta_i(x_i)\int_{a_i}^{b_i}\varphi_{i-1}(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt,\\
+\psi_i(x)&=\int_{a_i}^{x_i}(\varphi_{i-1}-\varphi_i)(x_1,\dots,x_{i-1},t,x_{i+1},\dots,x_n)\,dt.
+\end{aligned}
 $$
 We can differentiate under the integral signs ({prf:ref}`thm-integrals-with-parameter`), so these functions are smooth, and the support of $\varphi_i$ is a compact subset of $Q$. The integral of $\varphi_{i-1}-\varphi_i$ over the variable $x_i$ is $0$. Therefore $\psi_i$ vanishes also for $x_i$ near $b_i$, and $\psi_i\in\mathcal{D}(Q)$. As $\partial_i\psi_i=\varphi_{i-1}-\varphi_i$, we have $u(\varphi_{i-1})-u(\varphi_i)=u(\partial_i\psi_i)=-(\partial_iu)(\psi_i)=0$. Hence $u(\varphi)=u(\varphi_n)$. By construction $\varphi_n(x)=\theta_1(x_1)\cdots\theta_n(x_n)\int\varphi\,dx$. This proves the claim, where $c_Q$ is the value of $u$ at the function $\theta_1(x_1)\cdots\theta_n(x_n)$.
 
@@ -254,7 +257,10 @@ Let $I\subseteq\mathbb{R}$ be an open interval that is not empty, and let $u\in\
 
 (2) Let $f$ be a function of this form, and let $\varphi\in\mathcal{D}(I)$ have its support in $[s,t]\subset I$. Then $f(x)=f(s)+\int_s^xg(y)\,dy$. As $\int\varphi'\,dx=0$, Fubini's theorem ({prf:ref}`thm-fubini`) gives
 $$
--\int_If\varphi'\,dx=-\int_s^t\int_s^xg(y)\,dy\,\varphi'(x)\,dx=-\int_s^tg(y)\int_y^t\varphi'(x)\,dx\,dy=\int_s^tg(y)\,\varphi(y)\,dy.
+\begin{aligned}
+-\int_If\varphi'\,dx&=-\int_s^t\int_s^xg(y)\,dy\,\varphi'(x)\,dx\\
+&=-\int_s^tg(y)\int_y^t\varphi'(x)\,dx\,dy=\int_s^tg(y)\,\varphi(y)\,dy.
+\end{aligned}
 $$
 So $(u_f)'=u_g$. If $u'=u_g$, then $(u-u_f)'=0$, and by {prf:ref}`thm-vanishing-derivatives-distributions` $u-u_f$ is a constant function. If $g$ is continuous, then $f$ is continuously differentiable with $f'=g$ by the fundamental theorem of calculus.
 
