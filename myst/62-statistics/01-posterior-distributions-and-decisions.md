@@ -106,7 +106,10 @@ roles. (3) Let $B\subseteq\Theta$ and $C\subseteq X'$ be measurable, and let $h(
 $(Q\bullet P)\bullet\pi=Q\bullet\mu$. The definition of $Q^\mu$, extended from sets to the function $h$, gives
 
 $$
-\int_C(P^\pi\bullet Q^\mu)(x')(B)\,d(Q\bullet\mu)(x')=\int_C\int h\,dQ^\mu(x')\,d(Q\bullet\mu)(x')=\int Q(x)(C)\,h(x)\,d\mu(x).
+\begin{gathered}
+\int_C(P^\pi\bullet Q^\mu)(x')(B)\,d(Q\bullet\mu)(x')=\int_C\int h\,dQ^\mu(x')\,d(Q\bullet\mu)(x')\\
+=\int Q(x)(C)\,h(x)\,d\mu(x).
+\end{gathered}
 $$
 
 The definition of $P^\pi$, extended to the function $x\mapsto Q(x)(C)$, shows that this is
@@ -213,8 +216,7 @@ $\int\int\ell(\theta,y)\,d\pi(\theta)\,d(\kappa\bullet\nu)(y)\geq\inf_y\int\ell(
 :::
 
 The kernel $Q$ describes a further processing of the data, possibly with the help of chance. The theorem says that this processing cannot
-make the data more useful. The difference between $\inf_y\int\ell(\theta,y)\,d\pi(\theta)$, the Bayes risk without data, and $R_\pi(P)$
-measures the value of the data for the decision; it is not negative, and by the theorem it does not grow if the data are processed.
+make the data more useful. The number $\inf_y\int\ell(\theta,y)\,d\pi(\theta)$ is the Bayes risk without data. If it is finite, then its difference from $R_\pi(P)$ measures the value of the data for the decision. This difference is not negative, and by the theorem it does not grow if the data are processed.
 
 (sec-sd-bayes-rules)=
 ## Bayes rules

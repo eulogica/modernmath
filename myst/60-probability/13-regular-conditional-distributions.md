@@ -95,8 +95,10 @@ In particular, if $h$ is a function on $Y$ such that $h(\eta)$ is integrable, th
 {prf:ref}`thm-products-of-kernels`(2) and (3)
 
 $$
-\int_{\{\xi\in A\}}f(\xi,\eta)\,dP=\int1_A(x)f(x,y)\,d(P_\xi\otimes\kappa)(x,y)=\int_A\int f(x,y)\,d\kappa(x)(y)\,dP_\xi(x)
-=\int_{\{\xi\in A\}}\int f(\xi,y)\,d\kappa(\xi)(y)\,dP,
+\begin{gathered}
+\int_{\{\xi\in A\}}f(\xi,\eta)\,dP=\int1_A(x)f(x,y)\,d(P_\xi\otimes\kappa)(x,y)\\
+=\int_A\int f(x,y)\,d\kappa(x)(y)\,dP_\xi(x)=\int_{\{\xi\in A\}}\int f(\xi,y)\,d\kappa(\xi)(y)\,dP,
+\end{gathered}
 $$
 
 where in the second case the inner integrals exist for $P_\xi$-almost every $x$. By {prf:ref}`lem-integrals-against-a-kernel` the
@@ -230,7 +232,10 @@ Let $\kappa$ be a regular conditional distribution of $\eta$ given $\xi$, and le
 {prf:ref}`thm-representation-of-kernels` for $\kappa$. By independence and Tonelli's theorem
 
 $$
-P(\xi'\in A,\,f(\xi',U)\in B)=\int_A\ell(\{u:f(x,u)\in B\})\,dP_\xi(x)=\int_A\kappa(x)(B)\,dP_\xi(x)=P(\xi\in A,\,\eta\in B)
+\begin{gathered}
+P(\xi'\in A,\,f(\xi',U)\in B)=\int_A\ell(\{u:f(x,u)\in B\})\,dP_\xi(x)\\
+=\int_A\kappa(x)(B)\,dP_\xi(x)=P(\xi\in A,\,\eta\in B)
+\end{gathered}
 $$
 
 for all measurable sets $A\subseteq X$ and $B\subseteq Y$, where $\ell$ is Lebesgue measure on $[0,1]$.

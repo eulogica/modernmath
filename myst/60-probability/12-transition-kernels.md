@@ -195,8 +195,13 @@ $$
 $$
 
 (5) For measurable sets $B\subseteq Y$ and $C\subseteq Z$ the definition gives
-$(\kappa\otimes\lambda)(x)(B\times Z)=\int_B\lambda(x,y)(Z)\,d\kappa(x)(y)$ and
-$(\kappa\otimes\lambda)(x)(Y\times C)=\int\lambda(x,y)(C)\,d\kappa(x)(y)$.
+
+$$
+\begin{gathered}
+(\kappa\otimes\lambda)(x)(B\times Z)=\int_B\lambda(x,y)(Z)\,d\kappa(x)(y),\\
+(\kappa\otimes\lambda)(x)(Y\times C)=\int\lambda(x,y)(C)\,d\kappa(x)(y).
+\end{gathered}
+$$
 :::
 
 If $\kappa(x)=\mu$ and $\lambda(x,y)=\nu$ are constant, then (2) and (3) are Tonelli's theorem and Fubini's theorem for the product measure

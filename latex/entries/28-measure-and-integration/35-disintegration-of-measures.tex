@@ -36,7 +36,7 @@ Let $Y$ be countably generated, and let $\kappa$ and $\lambda$ be finite kernels
 $f\colon X\times Y\to[0,\infty)$ and a measurable set $N\subseteq X\times Y$ such that, for every $x\in X$, we have $\lambda(x)(N_x)=0$
 and
 \[
-\kappa(x)(B)=\int_Bf(x,y)\,d\lambda(x)(y)+\kappa(x)(B\cap N_x)\qquad\text{for every measurable set }B\subseteq Y.
+\kappa(x)(B)=\int_Bf(x,y)\,d\lambda(x)(y)+\kappa(x)(B\cap N_x)\quad\text{for all measurable sets }B\subseteq Y.
 \]
 So $f(x,\cdot)$ is a Radon--Nikodym derivative of $\kappa(x)$ with respect to $\lambda(x)$ for every $x\in X$. Moreover the sets
 $\{x:\kappa(x)\ll\lambda(x)\}$ and $\{x:\kappa(x)\perp\lambda(x)\}$ are measurable.
@@ -122,8 +122,10 @@ satisfies
 \]
 We may assume that $g=0$ on $M$ and $f=0$ on $N$. If $D\subseteq X\times Y$ is measurable and disjoint from $L$, then
 \[
-(\mu\otimes\kappa)(D)=\int_{X\setminus M}\kappa(x)(D_x)\,d\mu(x)=\int g(x)\int_{D_x}f(x,y)\,d\lambda(x)(y)\,d\nu(x)
+\begin{gathered}
+(\mu\otimes\kappa)(D)=\int_{X\setminus M}\kappa(x)(D_x)\,d\mu(x)=\int g(x)\int_{D_x}f(x,y)\,d\lambda(x)(y)\,d\nu(x)\\
 =\int_Dg(x)f(x,y)\,d(\nu\otimes\lambda)(x,y).
+\end{gathered}
 \]
 So $\mu\otimes\kappa$ is the sum of the measure with the density $gf$ with respect to $\nu\otimes\lambda$ and of its restriction to the
 null set $L$ of $\nu\otimes\lambda$. This is the Lebesgue decomposition of $\mu\otimes\kappa$.
@@ -133,8 +135,8 @@ $\int_M\kappa(x)(Y)\,d\mu(x)=0$ and $\int\kappa(x)(N_x)\,d\mu(x)=0$. Since $\kap
 $\mu(M)=0$, that is, $\mu\ll\nu$. The second says that $\kappa(x)(N_x)=0$ for $\mu$-almost every $x$, that is, $\kappa(x)\ll\lambda(x)$.
 
 (4) Let $\nu=\mu$ and $g=1$ in (2). By the uniqueness of the Lebesgue decomposition the two measures are mutually singular if and only if
-$\int\int f(x,y)\,d\lambda(x)(y)\,d\mu(x)=0$, that is, if and only if $\int f(x,y)\,d\lambda(x)(y)=0$ for $\mu$-almost every $x$. This
-says that $\kappa(x)\perp\lambda(x)$.
+the integral $\int\int f(x,y)\,d\lambda(x)(y)\,d\mu(x)$ is $0$. This holds if and only if $\int f(x,y)\,d\lambda(x)(y)=0$ for
+$\mu$-almost every $x$, and the last equation says that $\kappa(x)\perp\lambda(x)$.
 \end{proof}
 
 \subsection{Disintegrations}\label{sec:dm-disintegrations}
@@ -239,8 +241,10 @@ $(\pi_X\otimes\kappa)(w)$ agree on the sets $A\times B$. So they are equal (Theo
 $g<\infty$ holds $\mu$-almost everywhere. The map $\kappa$ is a probability kernel by Proposition~\ref{prop:kernels-with-density}(1). For
 a measurable set $D\subseteq X\times Y$
 \[
-\int\kappa(x)(D_x)\,d\rho_X(x)=\int_{\{0<g<\infty\}}\frac{1}{g(x)}\int_{D_x}f(x,y)\,d\nu(y)\,g(x)\,d\mu(x)
+\begin{gathered}
+\int\kappa(x)(D_x)\,d\rho_X(x)=\int_{\{0<g<\infty\}}\frac{1}{g(x)}\int_{D_x}f(x,y)\,d\nu(y)\,g(x)\,d\mu(x)\\
 =\int\int_{D_x}f(x,y)\,d\nu(y)\,d\mu(x)=\rho(D),
+\end{gathered}
 \]
 because the inner integral is $0$ if $g(x)=0$.
 \end{proof}

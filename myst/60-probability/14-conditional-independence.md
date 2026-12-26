@@ -137,8 +137,10 @@ The following conditions are equivalent.
 (a)$\Rightarrow$(b). Let $B\in\mathcal{H}_2$ and $p=P(B\mid\mathcal{G})$. For $A\in\mathcal{H}_1$ and $G\in\mathcal{G}$
 
 $$
-\int_{A\cap G}p\,dP=\int_G\mathbb{E}(1_Ap\mid\mathcal{G})\,dP=\int_GP(A\mid\mathcal{G})P(B\mid\mathcal{G})\,dP
+\begin{gathered}
+\int_{A\cap G}p\,dP=\int_G\mathbb{E}(1_Ap\mid\mathcal{G})\,dP=\int_GP(A\mid\mathcal{G})P(B\mid\mathcal{G})\,dP\\
 =\int_GP(A\cap B\mid\mathcal{G})\,dP=P(B\cap A\cap G).
+\end{gathered}
 $$
 
 The sets $A\cap G$ form a $\pi$-system that generates $\mathcal{G}\vee\mathcal{H}_1$, and both sides are finite measures as functions of

@@ -102,7 +102,10 @@ Let $P^\pi$ be a posterior distribution for $P$ and $\pi$, and let $\mu=P\bullet
 roles. (3) Let $B\subseteq\Theta$ and $C\subseteq X'$ be measurable, and let $h(x)=P^\pi(x)(B)$. We have
 $(Q\bullet P)\bullet\pi=Q\bullet\mu$. The definition of $Q^\mu$, extended from sets to the function $h$, gives
 \[
-\int_C(P^\pi\bullet Q^\mu)(x')(B)\,d(Q\bullet\mu)(x')=\int_C\int h\,dQ^\mu(x')\,d(Q\bullet\mu)(x')=\int Q(x)(C)\,h(x)\,d\mu(x).
+\begin{gathered}
+\int_C(P^\pi\bullet Q^\mu)(x')(B)\,d(Q\bullet\mu)(x')=\int_C\int h\,dQ^\mu(x')\,d(Q\bullet\mu)(x')\\
+=\int Q(x)(C)\,h(x)\,d\mu(x).
+\end{gathered}
 \]
 The definition of $P^\pi$, extended to the function $x\mapsto Q(x)(C)$, shows that this is
 $\int_B\int Q(x)(C)\,dP(\theta)(x)\,d\pi(\theta)=\int_B(Q\bullet P)(\theta)(C)\,d\pi(\theta)$.
@@ -206,8 +209,9 @@ $\int\int\ell(\theta,y)\,d\pi(\theta)\,d(\kappa\bullet\nu)(y)\geq\inf_y\int\ell(
 \end{proof}
 
 The kernel $Q$ describes a further processing of the data, possibly with the help of chance. The theorem says that this processing cannot
-make the data more useful. The difference between $\inf_y\int\ell(\theta,y)\,d\pi(\theta)$, the Bayes risk without data, and $R_\pi(P)$
-measures the value of the data for the decision; it is not negative, and by the theorem it does not grow if the data are processed.
+make the data more useful. The number $\inf_y\int\ell(\theta,y)\,d\pi(\theta)$ is the Bayes risk without data. If it is
+finite, then its difference from $R_\pi(P)$ measures the value of the data for the decision. This difference is not negative, and by the
+theorem it does not grow if the data are processed.
 
 \subsection{Bayes rules}\label{sec:sd-bayes-rules}
 

@@ -44,7 +44,10 @@ Let $0\leq l\leq m\leq n$, let $u\in X^{(l)}$, and let $f\colon X^{(n)}\to[0,\in
 \begin{enumerate}
 \item If $l<n$, then
 \[
-\int f\,d\pi_{l,n}(u)=\int\dots\int f(u,x_{l+1},\dots,x_n)\,d\kappa_{n-1}(u,x_{l+1},\dots,x_{n-1})(x_n)\dots d\kappa_l(u)(x_{l+1}).
+\begin{gathered}
+\int f\,d\pi_{l,n}(u)\\
+=\int\dots\int f(u,x_{l+1},\dots,x_n)\,d\kappa_{n-1}(u,x_{l+1},\dots,x_{n-1})(x_n)\dots d\kappa_l(u)(x_{l+1}).
+\end{gathered}
 \]
 \item $\pi_{l,n}=\pi_{m,n}\bullet\pi_{l,m}$.
 \item The image of $\pi_{l,n}(u)$ under $p_m\colon X^{(n)}\to X^{(m)}$ is $\pi_{l,m}(u)$. In particular $\pi_{l,n}(u)$ is concentrated on
@@ -60,7 +63,10 @@ Let $0\leq l\leq m\leq n$, let $u\in X^{(l)}$, and let $f\colon X^{(n)}\to[0,\in
 holds for $n$. For a measurable set $D\subseteq X^{(n)}\times X_{n+1}$ let $h(v)=\kappa_n(v)(D_v)$. By definition
 $\pi_{l,n+1}(u)(D)=\int h\,d\pi_{l,n}(u)$, and by Proposition~\ref{prop:composition-of-kernels}(4) this is
 \[
-\int\int h\,d\pi_{m,n}(w)\,d\pi_{l,m}(u)(w)=\int\pi_{m,n+1}(w)(D)\,d\pi_{l,m}(u)(w)=(\pi_{m,n+1}\bullet\pi_{l,m})(u)(D).
+\begin{gathered}
+\int\int h\,d\pi_{m,n}(w)\,d\pi_{l,m}(u)(w)=\int\pi_{m,n+1}(w)(D)\,d\pi_{l,m}(u)(w)\\
+=(\pi_{m,n+1}\bullet\pi_{l,m})(u)(D).
+\end{gathered}
 \]
 
 (3) Since $\kappa_n$ is a probability kernel, the image of $\pi_{l,n+1}(u)=(\pi_{l,n}\otimes\kappa_n)(u)$ under the projection to
@@ -116,7 +122,10 @@ kernels. So this function is measurable for every measurable set $C$ (Theorem~\r
 Let $\mu$ be a probability measure on $X_0$. There is exactly one probability measure $P$ on $X^{(\infty)}$ such that, for every $n\geq0$,
 the image of $P$ under $p_n$ is $\mu\otimes\kappa_0\otimes\dots\otimes\kappa_{n-1}$. It is $P=\pi_0\bullet\mu$, and it satisfies
 \[
-P(x_0\in A_0,\dots,x_n\in A_n)=\int_{A_0}\int_{A_1}\dots\int_{A_n}d\kappa_{n-1}(x_0,\dots,x_{n-1})(x_n)\dots d\kappa_0(x_0)(x_1)\,d\mu(x_0)
+\begin{gathered}
+P(x_0\in A_0,\dots,x_n\in A_n)\\
+=\int_{A_0}\int_{A_1}\dots\int_{A_n}d\kappa_{n-1}(x_0,\dots,x_{n-1})(x_n)\dots d\kappa_0(x_0)(x_1)\,d\mu(x_0)
+\end{gathered}
 \]
 for all measurable sets $A_i\subseteq X_i$.
 \end{corollary}
