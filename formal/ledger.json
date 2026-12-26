@@ -168045,6 +168045,266 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Cardinal.PartitionRel",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.PartitionRel.exists_subset_isHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.PartitionRel.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:erdos-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado_beth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.erdos_rado_beth_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_beth",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_succ",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.iteratedTwoPow_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "def:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.le_iteratedTwoPow",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Beth.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:iterated-powers-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_beth_add",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:erdos-rado-beth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_iff_of_mk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_iff_powersetCard",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "def:partition-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_of_isRegular",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_one_of_lt_cof",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_succ_one",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:partition-relation-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Cardinal.partitionRel_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
@@ -179236,6 +179496,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:end-homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsEndHomogeneousOn.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsEssential",
   "source": "tauceti",
   "file": "TauCeti/Order/Essential.lean",
@@ -179256,6 +179542,45 @@
   "line": 66,
   "labels": [
    "def:disc-automorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn.isEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHomogeneousOn.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:partition-relation-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -191392,6 +191717,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_forall_eq_of_apply_zero_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:end-homogeneous-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_forall_unitDisc_eq_unitDiscStandardAutomorphismEquiv_of_pseudoHyperbolicExpr_map_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/SchwarzPick/Rigidity.lean",
@@ -191620,6 +191958,19 @@
   "line": 204,
   "labels": [
    "lem:delta-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isEndHomogeneousOn",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:end-homogeneous-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -193531,6 +193882,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isEndHomogeneousOn_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "def:end-homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isEndHomogeneousOn_of_encard_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:end-homogeneous-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -193577,6 +193954,45 @@
   "line": 296,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "def:homogeneous-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHomogeneousOn_zero",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:partition-relation-basic"
   ],
   "sha256": null,
   "group": 2,

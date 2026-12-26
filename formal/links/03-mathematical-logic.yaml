@@ -5382,6 +5382,102 @@ prop:forcing-dense-embeddings:
       strengthening, this is (2). Parts (1) and (3) are not stated in Tau Ceti.
     checked: 2026-12-25
 
+def:homogeneous-set:
+  - decl: [TauCeti.IsHomogeneousOn, TauCeti.isHomogeneousOn_def, TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      IsHomogeneousOn is about colourings of the increasing n-tuples of a preordered set.
+      The last declaration says that in a linearly ordered set this is the notion for
+      colourings of the subsets with n elements.
+    checked: 2026-12-25
+
+def:partition-relation:
+  - decl: [Cardinal.PartitionRel, Cardinal.partitionRel_def, Cardinal.partitionRel_iff_powersetCard]
+    source: tauceti
+    match: definition
+    note: >-
+      PartitionRel κ lam n μ is defined with colourings of the increasing n-tuples of linear
+      orders of cardinality κ. The last declaration is the form given here, with colourings
+      of the subsets with n elements. In Lean the homogeneous set has cardinality at least
+      lam; as subsets of homogeneous sets are homogeneous, this is the same.
+    checked: 2026-12-25
+
+prop:partition-relation-basic:
+  - decl: [TauCeti.IsHomogeneousOn.mono, TauCeti.isHomogeneousOn_zero, Cardinal.PartitionRel.mono, Cardinal.partitionRel_iff_of_mk_eq, Cardinal.PartitionRel.exists_subset_isHomogeneousOn, Cardinal.partitionRel_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2), (3), (4), and (5). In (3)
+      and (4) Lean colours the increasing n-tuples of a linearly ordered set.
+    checked: 2026-12-25
+
+prop:partition-relation-pigeonhole:
+  - decl: [Cardinal.partitionRel_one_iff, Cardinal.partitionRel_one_of_lt_cof, Cardinal.partitionRel_one_of_isRegular, Cardinal.partitionRel_succ_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), and the last two are (3).
+    checked: 2026-12-25
+
+def:end-homogeneous-set:
+  - decl: [TauCeti.IsEndHomogeneousOn, TauCeti.isEndHomogeneousOn_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Lean colours increasing (n + 2)-tuples for a natural number n, so its n + 1 is the n
+      of the definition. Two increasing tuples with entries in H that agree except perhaps
+      in the last entry have the same colour.
+    checked: 2026-12-25
+
+prop:end-homogeneous-basic:
+  - decl: [TauCeti.IsEndHomogeneousOn.mono, TauCeti.IsHomogeneousOn.isEndHomogeneousOn, TauCeti.isEndHomogeneousOn_of_encard_le]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), (2), and (3), for colourings of increasing (n + 2)-tuples.
+    checked: 2026-12-25
+
+thm:end-homogeneous-sets:
+  - decl: [TauCeti.exists_isEndHomogeneousOn, TauCeti.exists_forall_eq_of_apply_zero_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that the successor of 2 ^ lam is at most the cardinality of J, and
+      the end-homogeneous set has cardinality at least the successor of lam. Lean colours
+      increasing (n + 2)-tuples. The second declaration is the case of pairs.
+    checked: 2026-12-25
+
+def:iterated-powers-of-two:
+  - decl: [Cardinal.iteratedTwoPow, Cardinal.iteratedTwoPow_zero, Cardinal.iteratedTwoPow_succ]
+    source: tauceti
+    match: definition
+    checked: 2026-12-25
+
+prop:iterated-powers-of-two:
+  - decl: [Cardinal.le_iteratedTwoPow, Cardinal.iteratedTwoPow_beth]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1) and (2).
+    checked: 2026-12-25
+
+thm:erdos-rado:
+  - decl: Cardinal.erdos_rado
+    source: tauceti
+    match: same
+    note: >-
+      The relation is stated with PartitionRel, for every natural number n.
+    checked: 2026-12-25
+
+cor:erdos-rado-beth:
+  - decl: [Cardinal.erdos_rado_beth, Cardinal.erdos_rado_beth_add_one, Cardinal.partitionRel_beth_add]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), (2), and (3).
+    checked: 2026-12-25
+
 def:delta-system:
   - decl: [TauCeti.IsDeltaSystem, TauCeti.isDeltaSystem_iff]
     source: tauceti
