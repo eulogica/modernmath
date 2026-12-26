@@ -57459,6 +57459,14 @@
    "start": 1118,
    "kind": "theorem"
   },
+  "Measurable.lintegral_kernel_prod_right": {
+   "file": "Mathlib/Probability/Kernel/MeasurableLIntegral.lean",
+   "module": "Mathlib.Probability.Kernel.MeasurableLIntegral",
+   "line": 119,
+   "end": 146,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Measurable.lintegral_prod_right'": {
    "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
    "module": "Mathlib.MeasureTheory.Measure.Prod",
@@ -58587,6 +58595,14 @@
    "start": 1092,
    "kind": "theorem"
   },
+  "MeasureTheory.Integrable.condDistrib_ae": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 260,
+   "end": 263,
+   "start": 260,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.fintype_prod_dep": {
    "file": "Mathlib/MeasureTheory/Integral/Pi.lean",
    "module": "Mathlib.MeasureTheory.Integral.Pi",
@@ -59517,6 +59533,22 @@
    "start": 441,
    "kind": "class"
   },
+  "MeasureTheory.Measure.IsCondKernel": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Basic",
+   "line": 57,
+   "end": 58,
+   "start": 55,
+   "kind": "class"
+  },
+  "MeasureTheory.Measure.IsCondKernel.apply_of_ne_zero": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Basic",
+   "line": 91,
+   "end": 97,
+   "start": 89,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant": {
    "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
    "module": "Mathlib.MeasureTheory.Measure.EverywherePos",
@@ -59709,6 +59741,14 @@
    "start": 1079,
    "kind": "instance"
   },
+  "MeasureTheory.Measure.absolutelyContinuous_compProd_iff'": {
+   "file": "Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous",
+   "line": 84,
+   "end": 86,
+   "start": 84,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
    "module": "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
@@ -59892,6 +59932,22 @@
    "start": 94,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
+   "line": 45,
+   "end": 46,
+   "start": 45,
+   "kind": "def"
+  },
+  "MeasureTheory.Measure.compProd_apply": {
+   "file": "Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.MeasureCompProd",
+   "line": 63,
+   "end": 65,
+   "start": 63,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.compl_support_eq_sUnion": {
    "file": "Mathlib/MeasureTheory/Measure/Support.lean",
    "module": "Mathlib.MeasureTheory.Measure.Support",
@@ -59923,6 +59979,14 @@
    "end": 492,
    "start": 490,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.condKernel": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.StandardBorel",
+   "line": 361,
+   "end": 363,
+   "start": 361,
+   "kind": "def"
   },
   "MeasureTheory.Measure.count": {
    "file": "Mathlib/MeasureTheory/Measure/Count.lean",
@@ -59990,6 +60054,14 @@
    "end": 83,
    "start": 78,
    "kind": "theorem"
+  },
+  "MeasureTheory.Measure.disintegrate": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Basic",
+   "line": 62,
+   "end": 62,
+   "start": 62,
+   "kind": "lemma"
   },
   "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos": {
    "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
@@ -60869,6 +60941,14 @@
    "start": 98,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.mutuallySingular_compProd_right_iff": {
+   "file": "Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous",
+   "line": 68,
+   "end": 71,
+   "start": 68,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.mutuallySingular_iff_disjoint": {
    "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
    "module": "Mathlib.MeasureTheory.Measure.MutuallySingular",
@@ -61436,6 +61516,14 @@
    "end": 677,
    "start": 649,
    "kind": "instance"
+  },
+  "MeasureTheory.Measure.withDensity_compProd_withDensity": {
+   "file": "Mathlib/Probability/Kernel/Composition/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.WithDensity",
+   "line": 73,
+   "end": 78,
+   "start": 73,
+   "kind": "lemma"
   },
   "MeasureTheory.Measure.withDensityᵥ": {
    "file": "Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean",
@@ -62273,6 +62361,14 @@
    "end": 53,
    "start": 30,
    "kind": "lemma"
+  },
+  "MeasureTheory.StronglyMeasurable.integral_kernel_prod_right": {
+   "file": "Mathlib/Probability/Kernel/MeasurableIntegral.lean",
+   "module": "Mathlib.Probability.Kernel.MeasurableIntegral",
+   "line": 79,
+   "end": 124,
+   "start": 79,
+   "kind": "theorem"
   },
   "MeasureTheory.StronglyMeasurable.measurableSet_eq_fun": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
@@ -83957,6 +84053,54 @@
    "start": 563,
    "kind": "def"
   },
+  "ProbabilityTheory.CondIndep": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 114,
+   "end": 117,
+   "start": 110,
+   "kind": "def"
+  },
+  "ProbabilityTheory.CondIndepFun": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 154,
+   "end": 156,
+   "start": 148,
+   "kind": "def"
+  },
+  "ProbabilityTheory.CondIndepFun.comp": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 702,
+   "end": 706,
+   "start": 702,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.CondIndepSets.condIndep": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 540,
+   "end": 546,
+   "start": 540,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.HasCondDistrib": {
+   "file": "Mathlib/Probability/HasCondDistrib.lean",
+   "module": "Mathlib.Probability.HasCondDistrib",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "ProbabilityTheory.HasCondDistrib.comp_left": {
+   "file": "Mathlib/Probability/HasCondDistrib.lean",
+   "module": "Mathlib.Probability.HasCondDistrib",
+   "line": 69,
+   "end": 77,
+   "start": 69,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.HasGaussianLaw": {
    "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean",
    "module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def",
@@ -84181,6 +84325,54 @@
    "start": 439,
    "kind": "theorem"
   },
+  "ProbabilityTheory.IsArgminEstimator": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 113,
+   "end": 117,
+   "start": 110,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.IsArgminEstimator.avgRisk_eq_lintegral_iInf": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 126,
+   "end": 132,
+   "start": 124,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsArgminEstimator.isBayesEstimator": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 135,
+   "end": 140,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.IsBayesEstimator": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "def"
+  },
+  "ProbabilityTheory.IsDeterministic": {
+   "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+   "module": "Mathlib.Probability.Kernel.Deterministic",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "class"
+  },
+  "ProbabilityTheory.IsFiniteKernel": {
+   "file": "Mathlib/Probability/Kernel/Defs.lean",
+   "module": "Mathlib.Probability.Kernel.Defs",
+   "line": 146,
+   "end": 147,
+   "start": 145,
+   "kind": "class"
+  },
   "ProbabilityTheory.IsGaussian": {
    "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
    "module": "Mathlib.Probability.Distributions.Gaussian.Basic",
@@ -84260,6 +84452,22 @@
    "start": 183,
    "kind": "lemma"
   },
+  "ProbabilityTheory.IsMarkovKernel": {
+   "file": "Mathlib/Probability/Kernel/Defs.lean",
+   "module": "Mathlib.Probability.Kernel.Defs",
+   "line": 138,
+   "end": 139,
+   "start": 137,
+   "kind": "class"
+  },
+  "ProbabilityTheory.IsSFiniteKernel": {
+   "file": "Mathlib/Probability/Kernel/Defs.lean",
+   "module": "Mathlib.Probability.Kernel.Defs",
+   "line": 338,
+   "end": 339,
+   "start": 337,
+   "kind": "class"
+  },
   "ProbabilityTheory.IsSetBernoulli": {
    "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
    "module": "Mathlib.Probability.Distributions.SetBernoulli",
@@ -84267,6 +84475,677 @@
    "end": 167,
    "start": 165,
    "kind": "abbrev"
+  },
+  "ProbabilityTheory.Kernel": {
+   "file": "Mathlib/Probability/Kernel/Defs.lean",
+   "module": "Mathlib.Probability.Kernel.Defs",
+   "line": 54,
+   "end": 63,
+   "start": 50,
+   "kind": "structure"
+  },
+  "ProbabilityTheory.Kernel.Invariant": {
+   "file": "Mathlib/Probability/Kernel/Invariance.lean",
+   "module": "Mathlib.Probability.Kernel.Invariance",
+   "line": 38,
+   "end": 39,
+   "start": 36,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.Invariant.comp": {
+   "file": "Mathlib/Probability/Kernel/Invariance.lean",
+   "module": "Mathlib.Probability.Kernel.Invariance",
+   "line": 49,
+   "end": 51,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.IsCondKernel": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Basic",
+   "line": 126,
+   "end": 127,
+   "start": 124,
+   "kind": "class"
+  },
+  "ProbabilityTheory.Kernel.IsDeterministic.exists_eq_deterministic": {
+   "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+   "module": "Mathlib.Probability.Kernel.Deterministic",
+   "line": 109,
+   "end": 123,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.IsFiniteKernel.comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 223,
+   "end": 228,
+   "start": 223,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsFiniteKernel.compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 453,
+   "end": 456,
+   "start": 453,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsIrreducible": {
+   "file": "Mathlib/Probability/Kernel/Irreducible.lean",
+   "module": "Mathlib.Probability.Kernel.Irreducible",
+   "line": 55,
+   "end": 57,
+   "start": 50,
+   "kind": "class"
+  },
+  "ProbabilityTheory.Kernel.IsMarkovKernel.comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 210,
+   "end": 216,
+   "start": 210,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsMarkovKernel.compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 430,
+   "end": 432,
+   "start": 430,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsReversible": {
+   "file": "Mathlib/Probability/Kernel/Invariance.lean",
+   "module": "Mathlib.Probability.Kernel.Invariance",
+   "line": 57,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.IsReversible.invariant": {
+   "file": "Mathlib/Probability/Kernel/Invariance.lean",
+   "module": "Mathlib.Probability.Kernel.Invariance",
+   "line": 62,
+   "end": 69,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.IsSFiniteKernel.comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 230,
+   "end": 233,
+   "start": 230,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsSFiniteKernel.compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 458,
+   "end": 461,
+   "start": 458,
+   "kind": "instance"
+  },
+  "ProbabilityTheory.Kernel.IsSFiniteKernel.withDensity": {
+   "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.WithDensity",
+   "line": 251,
+   "end": 259,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 49,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 68,
+   "end": 71,
+   "start": 64,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.compProd_apply": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 88,
+   "end": 116,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.compProd_assoc": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 465,
+   "end": 492,
+   "start": 463,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.compProd_eq_iff": {
+   "file": "Mathlib/Probability/Kernel/CompProdEqIff.lean",
+   "module": "Mathlib.Probability.Kernel.CompProdEqIff",
+   "line": 61,
+   "end": 63,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.comp_assoc": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 143,
+   "end": 146,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.comp_deterministic_eq_comap": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompMap.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompMap",
+   "line": 46,
+   "end": 50,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.comp_eq_snd_compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/KernelLemmas.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.KernelLemmas",
+   "line": 39,
+   "end": 43,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.comp_id": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 83,
+   "end": 86,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.comp_parallelComp_comp_copy": {
+   "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+   "module": "Mathlib.Probability.Kernel.Deterministic",
+   "line": 128,
+   "end": 179,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.condDistrib_trajMeasure": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 785,
+   "end": 789,
+   "start": 783,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.condExp_traj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 720,
+   "end": 737,
+   "start": 720,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.condKernel": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.StandardBorel",
+   "line": 406,
+   "end": 410,
+   "start": 406,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.const": {
+   "file": "Mathlib/Probability/Kernel/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Basic",
+   "line": 181,
+   "end": 184,
+   "start": 180,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.deterministic": {
+   "file": "Mathlib/Probability/Kernel/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Basic",
+   "line": 61,
+   "end": 66,
+   "start": 60,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.deterministic_comp_eq_map": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompMap.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompMap",
+   "line": 40,
+   "end": 44,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.disintegrate": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Basic",
+   "line": 132,
+   "end": 132,
+   "start": 132,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.eq_traj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 567,
+   "end": 569,
+   "start": 565,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.exists_measurable_map_eq_unitInterval": {
+   "file": "Mathlib/Probability/Kernel/Representation.lean",
+   "module": "Mathlib.Probability.Kernel.Representation",
+   "line": 110,
+   "end": 121,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.ext_fun": {
+   "file": "Mathlib/Probability/Kernel/Defs.lean",
+   "module": "Mathlib.Probability.Kernel.Defs",
+   "line": 247,
+   "end": 252,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.fst_compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 565,
+   "end": 567,
+   "start": 564,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.fst_compProd_apply": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 555,
+   "end": 562,
+   "start": 554,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.id": {
+   "file": "Mathlib/Probability/Kernel/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Basic",
+   "line": 114,
+   "end": 114,
+   "start": 114,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.id_comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 78,
+   "end": 81,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure": {
+   "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+   "module": "Mathlib.Probability.Kernel.Deterministic",
+   "line": 84,
+   "end": 102,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.isFiniteKernel_withDensity_of_bounded": {
+   "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.WithDensity",
+   "line": 183,
+   "end": 194,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.isIrreducible_of_le_measure": {
+   "file": "Mathlib/Probability/Kernel/Irreducible.lean",
+   "module": "Mathlib.Probability.Kernel.Irreducible",
+   "line": 73,
+   "end": 77,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.isSFiniteKernel_const": {
+   "file": "Mathlib/Probability/Kernel/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Basic",
+   "line": 219,
+   "end": 221,
+   "start": 219,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.lintegral_comp": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 138,
+   "end": 140,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.lintegral_compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.CompProd",
+   "line": 368,
+   "end": 375,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.lintegral_withDensity": {
+   "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.WithDensity",
+   "line": 107,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.lmarginalPartialTraj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 308,
+   "end": 309,
+   "start": 303,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.lmarginalPartialTraj_succ": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 342,
+   "end": 352,
+   "start": 341,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.map_frestrictLe_trajMeasure_compProd_eq_map_trajMeasure": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 774,
+   "end": 781,
+   "start": 774,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.measurableSet_absolutelyContinuous": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 462,
+   "end": 467,
+   "start": 460,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.measurableSet_mutuallySingular": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 471,
+   "end": 476,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.measurable_kernel_prodMk_left": {
+   "file": "Mathlib/Probability/Kernel/MeasurableLIntegral.lean",
+   "module": "Mathlib.Probability.Kernel.MeasurableLIntegral",
+   "line": 79,
+   "end": 87,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.measurable_rnDeriv": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 236,
+   "end": 239,
+   "start": 235,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.mutuallySingular_singularPart": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 370,
+   "end": 375,
+   "start": 369,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.ofFunOfCountable": {
+   "file": "Mathlib/Probability/Kernel/Basic.lean",
+   "module": "Mathlib.Probability.Kernel.Basic",
+   "line": 240,
+   "end": 243,
+   "start": 238,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.partialTraj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 102,
+   "end": 106,
+   "start": 93,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.partialTraj_comp_partialTraj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 185,
+   "end": 190,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 270,
+   "end": 277,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.partialTraj_self": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 117,
+   "end": 117,
+   "start": 116,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.partialTraj_succ_of_le": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj",
+   "line": 132,
+   "end": 138,
+   "start": 132,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.pow_add": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 249,
+   "end": 250,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral": {
+   "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Comp",
+   "line": 253,
+   "end": 256,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.Kernel.prod": {
+   "file": "Mathlib/Probability/Kernel/Composition/Prod.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Prod",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.prodMkLeft": {
+   "file": "Mathlib/Probability/Kernel/Composition/MapComap.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.MapComap",
+   "line": 236,
+   "end": 237,
+   "start": 235,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.prodMkRight": {
+   "file": "Mathlib/Probability/Kernel/Composition/MapComap.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.MapComap",
+   "line": 240,
+   "end": 241,
+   "start": 239,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.prod_apply": {
+   "file": "Mathlib/Probability/Kernel/Composition/Prod.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.Prod",
+   "line": 84,
+   "end": 88,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.rnDeriv": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 228,
+   "end": 229,
+   "start": 228,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.rnDeriv_add_singularPart": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 380,
+   "end": 392,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure": {
+   "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.RadonNikodym",
+   "line": 504,
+   "end": 506,
+   "start": 504,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.traj": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 519,
+   "end": 521,
+   "start": 511,
+   "kind": "def",
+   "lists": [
+    [
+     "1000",
+     "Q25378690",
+     "Ionescu-Tulcea theorem"
+    ]
+   ]
+  },
+  "ProbabilityTheory.Kernel.trajMeasure": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 763,
+   "end": 766,
+   "start": 763,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.traj_map_frestrictLe": {
+   "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+   "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
+   "line": 531,
+   "end": 534,
+   "start": 531,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.withDensity": {
+   "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.WithDensity",
+   "line": 50,
+   "end": 57,
+   "start": 47,
+   "kind": "def"
+  },
+  "ProbabilityTheory.Kernel.withDensity_apply": {
+   "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+   "module": "Mathlib.Probability.Kernel.WithDensity",
+   "line": 62,
+   "end": 66,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.absolutelyContinuous_posterior_iff": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 222,
+   "end": 223,
+   "start": 222,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.ae_eq_posterior_of_compProd_eq": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 111,
+   "end": 114,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.avgRisk": {
+   "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Defs",
+   "line": 49,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "ProbabilityTheory.avgRisk_eq_lintegral_lintegral_lintegral": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 80,
+   "end": 86,
+   "start": 80,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.bayesRisk": {
+   "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Defs",
+   "line": 56,
+   "end": 57,
+   "start": 56,
+   "kind": "def"
+  },
+  "ProbabilityTheory.bayesRisk_const": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 134,
+   "end": 137,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.bayesRisk_le_bayesRisk_comp": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 238,
+   "end": 244,
+   "start": 236,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.bayesRisk_le_iInf": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.bayesRisk_le_minimaxRisk": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 59,
+   "end": 61,
+   "start": 59,
+   "kind": "lemma"
   },
   "ProbabilityTheory.bernoulliMeasure": {
    "file": "Mathlib/Probability/Distributions/Bernoulli.lean",
@@ -84396,6 +85275,22 @@
    "start": 245,
    "kind": "lemma"
   },
+  "ProbabilityTheory.compProd_map_condDistrib": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 84,
+   "end": 86,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.compProd_posterior_eq_map_swap": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 79,
+   "end": 80,
+   "start": 78,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.complexMGF": {
    "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
    "module": "Mathlib.Probability.Moments.ComplexMGF",
@@ -84422,6 +85317,158 @@
    "wikidata": [
     "Q327069"
    ]
+  },
+  "ProbabilityTheory.condDistrib": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 66,
+   "end": 68,
+   "start": 60,
+   "kind": "def"
+  },
+  "ProbabilityTheory.condDistrib_ae_eq_condExp": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 316,
+   "end": 328,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 178,
+   "end": 182,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condDistrib_apply_of_ne_zero": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 77,
+   "end": 82,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condDistrib_comp": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 184,
+   "end": 193,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condDistrib_comp_map": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 88,
+   "end": 90,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condDistrib_comp_self": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 195,
+   "end": 199,
+   "start": 195,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condExpKernel": {
+   "file": "Mathlib/Probability/Kernel/Condexp.lean",
+   "module": "Mathlib.Probability.Kernel.Condexp",
+   "line": 68,
+   "end": 73,
+   "start": 62,
+   "kind": "def"
+  },
+  "ProbabilityTheory.condExpKernel_ae_eq_condExp": {
+   "file": "Mathlib/Probability/Kernel/Condexp.lean",
+   "module": "Mathlib.Probability.Kernel.Condexp",
+   "line": 217,
+   "end": 220,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condExpKernel_comp_trim": {
+   "file": "Mathlib/Probability/Kernel/Condexp.lean",
+   "module": "Mathlib.Probability.Kernel.Condexp",
+   "line": 103,
+   "end": 106,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condExp_ae_eq_integral_condDistrib": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 376,
+   "end": 380,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condExp_ae_eq_integral_condExpKernel": {
+   "file": "Mathlib/Probability/Kernel/Condexp.lean",
+   "module": "Mathlib.Probability.Kernel.Condexp",
+   "line": 253,
+   "end": 256,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condExp_prod_ae_eq_integral_condDistrib": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 368,
+   "end": 374,
+   "start": 366,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condIndepFun_iff_condDistrib_prod_ae_eq_prodMkRight": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 861,
+   "end": 903,
+   "start": 858,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 811,
+   "end": 856,
+   "start": 808,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condIndepFun_of_measurable_left": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 726,
+   "end": 741,
+   "start": 726,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condIndep_iSup_of_disjoint": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 566,
+   "end": 569,
+   "start": 566,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condIndep_of_condIndep_of_le_left": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 459,
+   "end": 464,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.condIndep_of_condIndep_of_le_right": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 466,
+   "end": 471,
+   "start": 466,
+   "kind": "theorem"
   },
   "ProbabilityTheory.cond_apply": {
    "file": "Mathlib/Probability/ConditionalProbability.lean",
@@ -84549,6 +85596,22 @@
    "end": 296,
    "start": 265,
    "kind": "lemma"
+  },
+  "ProbabilityTheory.eq_condKernel_of_kernel_eq_compProd": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Unique.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Unique",
+   "line": 175,
+   "end": 181,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.eq_condKernel_of_measure_eq_compProd": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Unique.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Unique",
+   "line": 82,
+   "end": 125,
+   "start": 80,
+   "kind": "theorem"
   },
   "ProbabilityTheory.evariance": {
    "file": "Mathlib/Probability/Moments/Variance.lean",
@@ -84686,6 +85749,54 @@
    "start": 849,
    "kind": "lemma"
   },
+  "ProbabilityTheory.iCondIndep": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 104,
+   "end": 106,
+   "start": 97,
+   "kind": "def"
+  },
+  "ProbabilityTheory.iCondIndepFun": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 144,
+   "end": 146,
+   "start": 138,
+   "kind": "def"
+  },
+  "ProbabilityTheory.iCondIndepFun_iff_condExp_inter_preimage_eq_mul": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 668,
+   "end": 688,
+   "start": 668,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.iCondIndepSet": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 128,
+   "end": 129,
+   "start": 124,
+   "kind": "def"
+  },
+  "ProbabilityTheory.iCondIndepSets.iCondIndep": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 611,
+   "end": 615,
+   "start": 609,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.iCondIndep_iff": {
+   "file": "Mathlib/Probability/Independence/Conditional.lean",
+   "module": "Mathlib.Probability.Independence.Conditional",
+   "line": 270,
+   "end": 277,
+   "start": 270,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.iIndep": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
    "module": "Mathlib.Probability.Independence.Basic",
@@ -84782,6 +85893,14 @@
    "start": 551,
    "kind": "theorem"
   },
+  "ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.indep_iSup_of_disjoint": {
    "file": "Mathlib/Probability/Independence/Basic.lean",
    "module": "Mathlib.Probability.Independence.Basic",
@@ -84806,6 +85925,14 @@
    "start": 549,
    "kind": "lemma"
   },
+  "ProbabilityTheory.integrable_compProd_iff": {
+   "file": "Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.IntegralCompProd",
+   "line": 133,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
   "ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet": {
    "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
    "module": "Mathlib.Probability.Moments.IntegrableExpMul",
@@ -84821,6 +85948,14 @@
    "end": 100,
    "start": 95,
    "kind": "lemma"
+  },
+  "ProbabilityTheory.integral_compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.IntegralCompProd",
+   "line": 231,
+   "end": 255,
+   "start": 231,
+   "kind": "theorem"
   },
   "ProbabilityTheory.integral_id_gaussianReal": {
    "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
@@ -84918,6 +86053,14 @@
    "start": 100,
    "kind": "lemma"
   },
+  "ProbabilityTheory.lintegral_iInf_posterior_le_bayesRisk": {
+   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+   "module": "Mathlib.Probability.Decision.BayesEstimator",
+   "line": 96,
+   "end": 100,
+   "start": 96,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun": {
    "file": "Mathlib/Probability/Independence/Integration.lean",
    "module": "Mathlib.Probability.Independence.Integration",
@@ -84948,6 +86091,14 @@
    "line": 415,
    "end": 422,
    "start": 413,
+   "kind": "theorem"
+  },
+  "ProbabilityTheory.measurableSet_kernel_integrable": {
+   "file": "Mathlib/Probability/Kernel/MeasurableIntegral.lean",
+   "module": "Mathlib.Probability.Kernel.MeasurableIntegral",
+   "line": 43,
+   "end": 47,
+   "start": 43,
    "kind": "theorem"
   },
   "ProbabilityTheory.measure_ge_le_exp_mul_mgf": {
@@ -85046,6 +86197,22 @@
    "start": 490,
    "kind": "theorem"
   },
+  "ProbabilityTheory.minimaxRisk": {
+   "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Defs",
+   "line": 62,
+   "end": 63,
+   "start": 62,
+   "kind": "def"
+  },
+  "ProbabilityTheory.minimaxRisk_le_minimaxRisk_comp": {
+   "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+   "module": "Mathlib.Probability.Decision.Risk.Basic",
+   "line": 264,
+   "end": 270,
+   "start": 262,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.moment": {
    "file": "Mathlib/Probability/Moments/Basic.lean",
    "module": "Mathlib.Probability.Moments.Basic",
@@ -85108,6 +86275,78 @@
    "line": 320,
    "end": 324,
    "start": 320,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 68,
+   "end": 70,
+   "start": 68,
+   "kind": "def"
+  },
+  "ProbabilityTheory.posterior_boolKernel_apply_false": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 311,
+   "end": 317,
+   "start": 311,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior_boolKernel_apply_true": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 319,
+   "end": 325,
+   "start": 319,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior_comp": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 184,
+   "end": 201,
+   "start": 183,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior_comp_self": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 123,
+   "end": 125,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior_eq_withDensity": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 285,
+   "end": 293,
+   "start": 281,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.posterior_posterior": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 175,
+   "end": 181,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.rnDeriv_measure_compProd": {
+   "file": "Mathlib/Probability/Kernel/Composition/RadonNikodym.lean",
+   "module": "Mathlib.Probability.Kernel.Composition.RadonNikodym",
+   "line": 128,
+   "end": 151,
+   "start": 126,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.rnDeriv_posterior": {
+   "file": "Mathlib/Probability/Kernel/Posterior.lean",
+   "module": "Mathlib.Probability.Kernel.Posterior",
+   "line": 266,
+   "end": 272,
+   "start": 266,
    "kind": "lemma"
   },
   "ProbabilityTheory.setBernoulli": {

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 15933 | 4913 | 0 | 20846 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16087 | 4913 | 0 | 21000 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -7174,6 +7174,7 @@ group.
 | `Measurable.iSup` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 956 | `prop:operations-on-measurable-functions` | Mathlib |  |
 | `Measurable.liminf` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 1105 | `prop:operations-on-measurable-functions` | Mathlib |  |
 | `Measurable.limsup` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 1121 | `prop:operations-on-measurable-functions` | Mathlib |  |
+| `Measurable.lintegral_kernel_prod_right` | Mathlib | theorem | `Mathlib/Probability/Kernel/MeasurableLIntegral.lean`, line 119 | `lem:integrals-against-a-kernel` | Mathlib |  |
 | `Measurable.lintegral_prod_right'` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 123 | `lem:measures-of-sections` | Mathlib |  |
 | `Measurable.lmarginal` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Marginal.lean`, line 90 | `thm:partial-integration` | Mathlib |  |
 | `Measurable.map_measurableSpace_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 562 | `thm:borel-surjection` | Mathlib |  |
@@ -7312,6 +7313,7 @@ group.
 | `MeasureTheory.Integrable.add` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 450 | `prop:rules-for-integrable-functions` | Mathlib |  |
 | `MeasureTheory.Integrable.ae_eq_of_forall_setIntegral_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean`, line 364 | `prop:rules-for-integrable-functions` | Mathlib |  |
 | `MeasureTheory.Integrable.bdd_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 1093 | `prop:rules-for-integrable-functions` | Mathlib |  |
+| `MeasureTheory.Integrable.condDistrib_ae` | Mathlib | theorem | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 260 | `thm:conditional-expectations-as-integrals` | Mathlib |  |
 | `MeasureTheory.Integrable.fintype_prod_dep` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Pi.lean`, line 56 | `cor:integrals-of-products-of-functions` | Mathlib |  |
 | `MeasureTheory.Integrable.fourierInv_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/Inversion.lean`, line 166 | `thm:fourier-inversion` | Mathlib |  |
 | `MeasureTheory.Integrable.integral_prod_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Prod.lean`, line 334 | `thm:bochner-fubini`, `thm:fubini` | Mathlib |  |
@@ -7427,6 +7429,8 @@ group.
 | `MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 608 | `lem:regularity-from-open-sets` | Mathlib |  |
 | `MeasureTheory.Measure.IsAtom` | Mathlib | structure | `Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`, line 48 | `def:atom-of-measure` | Mathlib |  |
 | `MeasureTheory.Measure.IsComplete` | Mathlib | class | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 445 | `def:complete-measure` | Mathlib |  |
+| `MeasureTheory.Measure.IsCondKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Disintegration/Basic.lean`, line 57 | `def:disintegration` | Mathlib |  |
+| `MeasureTheory.Measure.IsCondKernel.apply_of_ne_zero` | Mathlib | lemma | `Mathlib/Probability/Kernel/Disintegration/Basic.lean`, line 91 | `ex:disintegrations-by-formulas` | Mathlib |  |
 | `MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/EverywherePos.lean`, line 224 | `thm:haar-measure-completion-regular` | Mathlib |  |
 | `MeasureTheory.Measure.IsHaarMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Group/Measure.lean`, line 795 | `def:haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.IsHaarMeasure.isInvInvariant_of_regular` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Haar/Unique.lean`, line 981 | `prop:haar-measure-compact-abelian` | Mathlib |  |
@@ -7451,6 +7455,7 @@ group.
 | `MeasureTheory.Measure.WeaklyRegular` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 324 | `def:regular-measure` | Mathlib |  |
 | `MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_of_isFiniteMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 1072 | `thm:regularity-metrizable` | Mathlib |  |
 | `MeasureTheory.Measure.WeaklyRegular.of_pseudoMetrizableSpace_secondCountable_of_locallyFinite` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Regular.lean`, line 1081 | `thm:regularity-metrizable` | Mathlib |  |
+| `MeasureTheory.Measure.absolutelyContinuous_compProd_iff'` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean`, line 84 | `prop:comparison-of-products-with-kernels` | Mathlib |  |
 | `MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean`, line 69 | `thm:radon-nikodym` | Mathlib |  |
 | `MeasureTheory.Measure.absolutelyContinuous_of_add_of_mutuallySingular` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/MutuallySingular.lean`, line 169 | `prop:mutually-singular-measures` | Mathlib |  |
 | `MeasureTheory.Measure.absolutelyContinuous_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean`, line 55 | `prop:absolute-continuity` | Mathlib |  |
@@ -7473,10 +7478,13 @@ group.
 | `MeasureTheory.Measure.bind_map` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/GiryMonad.lean`, line 334 | `thm:integrals-of-families-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.comap` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Comap.lean`, line 68 | `def:restriction-of-measure` | Mathlib |  |
 | `MeasureTheory.Measure.comap_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Comap.lean`, line 94 | `prop:subspace-measure` | Mathlib |  |
+| `MeasureTheory.Measure.compProd` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean`, line 45 | `def:composition-of-kernels` | Mathlib |  |
+| `MeasureTheory.Measure.compProd_apply` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean`, line 63 | `def:composition-of-kernels` | Mathlib |  |
 | `MeasureTheory.Measure.compl_support_eq_sUnion` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Support.lean`, line 131 | `prop:locally-finite-measures` | Mathlib |  |
 | `MeasureTheory.Measure.completion` | Mathlib | def | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 475 | `prop:measure-completion` | Mathlib |  |
 | `MeasureTheory.Measure.completion.isComplete` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 483 | `prop:measure-completion` | Mathlib |  |
 | `MeasureTheory.Measure.completion_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 490 | `prop:measure-completion`, `prop:negligible-sets` | Mathlib |  |
+| `MeasureTheory.Measure.condKernel` | Mathlib | def | `Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean`, line 361 | `thm:existence-of-disintegrations` | Mathlib |  |
 | `MeasureTheory.Measure.count` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Count.lean`, line 35 | `ex:counting-point-measures` | Mathlib |  |
 | `MeasureTheory.Measure.countable_meas_pos_of_disjoint_iUnion₀` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean`, line 285 | `lem:disjoint-positive-sets` | Mathlib |  |
 | `MeasureTheory.Measure.dense_of_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/OpenPos.lean`, line 108 | `prop:strictly-positive-measures` | Mathlib |  |
@@ -7485,6 +7493,7 @@ group.
 | `MeasureTheory.Measure.dirac_mconv` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/Convolution.lean`, line 60 | `thm:rules-for-convolution-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.dirac_mconv_dirac` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/Convolution.lean`, line 74 | `thm:rules-for-convolution-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.dirac_one_mconv` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Convolution.lean`, line 81 | `thm:rules-for-convolution-of-measures` | Mathlib |  |
+| `MeasureTheory.Measure.disintegrate` | Mathlib | lemma | `Mathlib/Probability/Kernel/Disintegration/Basic.lean`, line 62 | `thm:existence-of-disintegrations` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 640 | `thm:positive-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 626 | `thm:positive-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.eq_infinitePi` | Mathlib | theorem | `Mathlib/Probability/ProductMeasure.lean`, line 384 | `thm:infinite-product-measures` | Mathlib |  |
@@ -7593,6 +7602,7 @@ group.
 | `MeasureTheory.Measure.modularCharacterFun_eq_haarScalarFactor` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/ModularCharacter.lean`, line 52 | `thm:modular-function` | Mathlib |  |
 | `MeasureTheory.Measure.modularCharacterFun_map_mul` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/ModularCharacter.lean`, line 109 | `thm:modular-function` | Mathlib |  |
 | `MeasureTheory.Measure.modularCharacterFun_pos` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/ModularCharacter.lean`, line 99 | `thm:modular-function` | Mathlib |  |
+| `MeasureTheory.Measure.mutuallySingular_compProd_right_iff` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean`, line 68 | `prop:comparison-of-products-with-kernels` | Mathlib |  |
 | `MeasureTheory.Measure.mutuallySingular_iff_disjoint` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/MutuallySingular.lean`, line 283 | `prop:mutually-singular-measures` | Mathlib |  |
 | `MeasureTheory.Measure.mutually_singular_measure_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/Decomposition/JordanSub.lean`, line 55 | `prop:difference-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.nonempty_support` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Support.lean`, line 222 | `prop:locally-finite-measures` | Mathlib |  |
@@ -7664,6 +7674,7 @@ group.
 | `MeasureTheory.Measure.variation_withDensityᵥ` | Mathlib | lemma | `Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean`, line 349 | `prop:complex-densities`, `thm:vector-measures-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensity` | Mathlib | def | `Mathlib/MeasureTheory/Measure/WithDensity.lean`, line 38 | `def:measure-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensity.instSFinite` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/WithDensity.lean`, line 650 | `prop:finiteness-of-measures-with-density` | Mathlib |  |
+| `MeasureTheory.Measure.withDensity_compProd_withDensity` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/WithDensity.lean`, line 73 | `prop:kernels-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensityᵥ` | Mathlib | def | `Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean`, line 46 | `def:complex-measure-with-density`, `def:vector-measure-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensityᵥ_absolutelyContinuous` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean`, line 146 | `thm:vector-measures-with-density` | Mathlib |  |
 | `MeasureTheory.MeasurePreserving.skew_product` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 904 | `prop:skew-products` | Mathlib |  |
@@ -7766,6 +7777,7 @@ group.
 | `MeasureTheory.StronglyMeasurable.comp_measurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 367 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.exists_eq_measurable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/FactorsThrough.lean`, line 59 | `thm:doob-dynkin-lemma` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.exists_isCompact_measure_preimage_compl_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/AlmostCompactRange.lean`, line 32 | `thm:almost-compact-range` | Mathlib |  |
+| `MeasureTheory.StronglyMeasurable.integral_kernel_prod_right` | Mathlib | theorem | `Mathlib/Probability/Kernel/MeasurableIntegral.lean`, line 79 | `lem:integrals-against-a-kernel` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.measurableSet_eq_fun` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 1047 | `prop:coincidence-and-convergence-sets` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.prodMk` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 359 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `MeasureTheory.Subgroup.index_mul_measure` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/Measure.lean`, line 290 | `prop:rules-for-measurable-groups` | Mathlib |  |
@@ -10427,6 +10439,12 @@ group.
 | `PrincipalSeg.top_eq` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 399 | `prop:well-order-rigidity`, `thm:comparison-well-orders` | Mathlib |  |
 | `PrincipalSeg.trans` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 355 | `thm:comparison-well-orders` | Mathlib |  |
 | `PrincipalSeg.trichotomy` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 564 | `thm:comparison-well-orders` | Mathlib |  |
+| `ProbabilityTheory.CondIndep` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 114 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.CondIndepFun` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 154 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.CondIndepFun.comp` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 702 | `prop:rules-for-conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.CondIndepSets.condIndep` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 540 | `thm:conditional-independence-pi-systems` | Mathlib |  |
+| `ProbabilityTheory.HasCondDistrib` | Mathlib | def | `Mathlib/Probability/HasCondDistrib.lean`, line 43 | `def:regular-conditional-distribution` | Mathlib |  |
+| `ProbabilityTheory.HasCondDistrib.comp_left` | Mathlib | lemma | `Mathlib/Probability/HasCondDistrib.lean`, line 69 | `prop:rules-for-conditional-distributions` | Mathlib |  |
 | `ProbabilityTheory.HasGaussianLaw` | Mathlib | structure | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean`, line 33 | `def:gaussian-measure` | Mathlib |  |
 | `ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean`, line 261 | `thm:independence-of-gaussian-variables` | Mathlib |  |
 | `ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean`, line 192 | `thm:independence-of-gaussian-variables` | Mathlib |  |
@@ -10455,6 +10473,12 @@ group.
 | `ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map` | Mathlib | theorem | `Mathlib/Probability/Independence/Basic.lean`, line 1120 | `cor:product-of-independent-variables` | Mathlib |  |
 | `ProbabilityTheory.IndepFun.mgf_add` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 296 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.IndepFun.variance_sum` | Mathlib | theorem | `Mathlib/Probability/Moments/Variance.lean`, line 441 | `thm:variance-of-sums` | Mathlib |  |
+| `ProbabilityTheory.IsArgminEstimator` | Mathlib | structure | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 113 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
+| `ProbabilityTheory.IsArgminEstimator.avgRisk_eq_lintegral_iInf` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 126 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
+| `ProbabilityTheory.IsArgminEstimator.isBayesEstimator` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 135 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
+| `ProbabilityTheory.IsBayesEstimator` | Mathlib | def | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 105 | `def:decision-problem` | Mathlib |  |
+| `ProbabilityTheory.IsDeterministic` | Mathlib | class | `Mathlib/Probability/Kernel/Deterministic.lean`, line 60 | `thm:deterministic-kernels` | Mathlib |  |
+| `ProbabilityTheory.IsFiniteKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 146 | `def:transition-kernel` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian` | Mathlib | class | `Mathlib/Probability/Distributions/Gaussian/Basic.lean`, line 44 | `def:gaussian-measure` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.charFunDual_eq'` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/CharFun.lean`, line 60 | `thm:mean-and-covariance-gaussian` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.exists_integrable_exp_sq` | Mathlib | theorem | `Mathlib/Probability/Distributions/Gaussian/Fernique.lean`, line 162 | `thm:fernique` | Mathlib |  |
@@ -10464,7 +10488,92 @@ group.
 | `ProbabilityTheory.IsGaussian.map_rotation_eq_self` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Fernique.lean`, line 251 | `thm:fernique` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.memLp_dual` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Basic.lean`, line 122 | `prop:rules-for-gaussian-measures` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.memLp_id` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Fernique.lean`, line 185 | `thm:fernique` | Mathlib |  |
+| `ProbabilityTheory.IsMarkovKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 138 | `def:transition-kernel` | Mathlib |  |
+| `ProbabilityTheory.IsSFiniteKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 338 | `def:transition-kernel` | Mathlib |  |
 | `ProbabilityTheory.IsSetBernoulli` | Mathlib | abbrev | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 167 | `def:random-subset` | Mathlib |  |
+| `ProbabilityTheory.Kernel` | Mathlib | structure | `Mathlib/Probability/Kernel/Defs.lean`, line 54 | `def:transition-kernel` | Mathlib |  |
+| `ProbabilityTheory.Kernel.Invariant` | Mathlib | def | `Mathlib/Probability/Kernel/Invariance.lean`, line 38 | `def:invariant-measure-of-kernel` | Mathlib |  |
+| `ProbabilityTheory.Kernel.Invariant.comp` | Mathlib | theorem | `Mathlib/Probability/Kernel/Invariance.lean`, line 49 | `prop:invariant-measures-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsCondKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Disintegration/Basic.lean`, line 126 | `def:disintegration` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsDeterministic.exists_eq_deterministic` | Mathlib | theorem | `Mathlib/Probability/Kernel/Deterministic.lean`, line 109 | `thm:deterministic-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsFiniteKernel.comp` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 223 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsFiniteKernel.compProd` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 453 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsIrreducible` | Mathlib | class | `Mathlib/Probability/Kernel/Irreducible.lean`, line 55 | `def:irreducible-kernel` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsMarkovKernel.comp` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 210 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsMarkovKernel.compProd` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 430 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsReversible` | Mathlib | def | `Mathlib/Probability/Kernel/Invariance.lean`, line 57 | `def:invariant-measure-of-kernel` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsReversible.invariant` | Mathlib | theorem | `Mathlib/Probability/Kernel/Invariance.lean`, line 62 | `prop:invariant-measures-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsSFiniteKernel.comp` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 230 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsSFiniteKernel.compProd` | Mathlib | instance | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 458 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.IsSFiniteKernel.withDensity` | Mathlib | theorem | `Mathlib/Probability/Kernel/WithDensity.lean`, line 251 | `prop:kernels-with-density` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 49 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.compProd` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 68 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.compProd_apply` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 88 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.compProd_assoc` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 465 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.compProd_eq_iff` | Mathlib | lemma | `Mathlib/Probability/Kernel/CompProdEqIff.lean`, line 61 | `prop:comparison-of-products-with-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp_assoc` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 143 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp_deterministic_eq_comap` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/CompMap.lean`, line 46 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp_eq_snd_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/KernelLemmas.lean`, line 39 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp_id` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 83 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.comp_parallelComp_comp_copy` | Mathlib | lemma | `Mathlib/Probability/Kernel/Deterministic.lean`, line 128 | `thm:deterministic-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.condDistrib_trajMeasure` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 785 | `prop:conditional-expectations-of-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.condExp_traj` | Mathlib | theorem | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 720 | `prop:conditional-expectations-of-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.condKernel` | Mathlib | def | `Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean`, line 406 | `thm:existence-of-disintegrations` | Mathlib |  |
+| `ProbabilityTheory.Kernel.const` | Mathlib | def | `Mathlib/Probability/Kernel/Basic.lean`, line 181 | `ex:kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.deterministic` | Mathlib | def | `Mathlib/Probability/Kernel/Basic.lean`, line 61 | `ex:kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.deterministic_comp_eq_map` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/CompMap.lean`, line 40 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.disintegrate` | Mathlib | lemma | `Mathlib/Probability/Kernel/Disintegration/Basic.lean`, line 132 | `thm:existence-of-disintegrations` | Mathlib |  |
+| `ProbabilityTheory.Kernel.eq_traj` | Mathlib | theorem | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 567 | `thm:ionescu-tulcea` | Mathlib |  |
+| `ProbabilityTheory.Kernel.exists_measurable_map_eq_unitInterval` | Mathlib | theorem | `Mathlib/Probability/Kernel/Representation.lean`, line 110 | `thm:representation-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.ext_fun` | Mathlib | theorem | `Mathlib/Probability/Kernel/Defs.lean`, line 247 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.fst_compProd` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 565 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.fst_compProd_apply` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 555 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.id` | Mathlib | def | `Mathlib/Probability/Kernel/Basic.lean`, line 114 | `ex:kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.id_comp` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 78 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure` | Mathlib | lemma | `Mathlib/Probability/Kernel/Deterministic.lean`, line 84 | `thm:deterministic-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.isFiniteKernel_withDensity_of_bounded` | Mathlib | theorem | `Mathlib/Probability/Kernel/WithDensity.lean`, line 183 | `prop:kernels-with-density` | Mathlib |  |
+| `ProbabilityTheory.Kernel.isIrreducible_of_le_measure` | Mathlib | lemma | `Mathlib/Probability/Kernel/Irreducible.lean`, line 73 | `prop:irreducible-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.isSFiniteKernel_const` | Mathlib | lemma | `Mathlib/Probability/Kernel/Basic.lean`, line 219 | `ex:kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.lintegral_comp` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 138 | `prop:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.lintegral_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/CompProd.lean`, line 368 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.lintegral_withDensity` | Mathlib | theorem | `Mathlib/Probability/Kernel/WithDensity.lean`, line 107 | `prop:kernels-with-density` | Mathlib |  |
+| `ProbabilityTheory.Kernel.lmarginalPartialTraj` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 308 | `prop:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.lmarginalPartialTraj_succ` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 342 | `prop:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.map_frestrictLe_trajMeasure_compProd_eq_map_trajMeasure` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 774 | `cor:random-sequence-from-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.measurableSet_absolutelyContinuous` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 462 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.measurableSet_mutuallySingular` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 471 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.measurable_kernel_prodMk_left` | Mathlib | theorem | `Mathlib/Probability/Kernel/MeasurableLIntegral.lean`, line 79 | `lem:integrals-against-a-kernel` | Mathlib |  |
+| `ProbabilityTheory.Kernel.measurable_rnDeriv` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 236 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.mutuallySingular_singularPart` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 370 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.ofFunOfCountable` | Mathlib | def | `Mathlib/Probability/Kernel/Basic.lean`, line 240 | `ex:kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.partialTraj` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 102 | `def:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.partialTraj_comp_partialTraj` | Mathlib | theorem | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 185 | `prop:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂` | Mathlib | theorem | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 270 | `prop:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.partialTraj_self` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 117 | `def:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.partialTraj_succ_of_le` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean`, line 132 | `def:kernels-of-finite-trajectories` | Mathlib |  |
+| `ProbabilityTheory.Kernel.pow_add` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 249 | `cor:chapman-kolmogorov` | Mathlib |  |
+| `ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/Comp.lean`, line 253 | `cor:chapman-kolmogorov` | Mathlib |  |
+| `ProbabilityTheory.Kernel.prod` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/Prod.lean`, line 52 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.prodMkLeft` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/MapComap.lean`, line 236 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.prodMkRight` | Mathlib | def | `Mathlib/Probability/Kernel/Composition/MapComap.lean`, line 240 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.prod_apply` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/Prod.lean`, line 84 | `def:composition-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.rnDeriv` | Mathlib | def | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 228 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.rnDeriv_add_singularPart` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 380 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 504 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.traj` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 519 | `thm:ionescu-tulcea` | Mathlib |  |
+| `ProbabilityTheory.Kernel.trajMeasure` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 763 | `cor:random-sequence-from-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.traj_map_frestrictLe` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 531 | `thm:ionescu-tulcea` | Mathlib |  |
+| `ProbabilityTheory.Kernel.withDensity` | Mathlib | def | `Mathlib/Probability/Kernel/WithDensity.lean`, line 50 | `prop:kernels-with-density` | Mathlib |  |
+| `ProbabilityTheory.Kernel.withDensity_apply` | Mathlib | theorem | `Mathlib/Probability/Kernel/WithDensity.lean`, line 62 | `prop:kernels-with-density` | Mathlib |  |
+| `ProbabilityTheory.absolutelyContinuous_posterior_iff` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 222 | `prop:existence-of-posteriors` | Mathlib |  |
+| `ProbabilityTheory.ae_eq_posterior_of_compProd_eq` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 111 | `prop:existence-of-posteriors` | Mathlib |  |
+| `ProbabilityTheory.avgRisk` | Mathlib | def | `Mathlib/Probability/Decision/Risk/Defs.lean`, line 49 | `def:decision-problem` | Mathlib |  |
+| `ProbabilityTheory.avgRisk_eq_lintegral_lintegral_lintegral` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 80 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
+| `ProbabilityTheory.bayesRisk` | Mathlib | def | `Mathlib/Probability/Decision/Risk/Defs.lean`, line 56 | `def:decision-problem` | Mathlib |  |
+| `ProbabilityTheory.bayesRisk_const` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 134 | `thm:risk-and-processing-of-data` | Mathlib |  |
+| `ProbabilityTheory.bayesRisk_le_bayesRisk_comp` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 238 | `thm:risk-and-processing-of-data` | Mathlib |  |
+| `ProbabilityTheory.bayesRisk_le_iInf` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 104 | `thm:risk-and-processing-of-data` | Mathlib |  |
+| `ProbabilityTheory.bayesRisk_le_minimaxRisk` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 59 | `thm:bayes-risk-and-minimax-risk` | Mathlib |  |
 | `ProbabilityTheory.bernoulliMeasure` | Mathlib | def | `Mathlib/Probability/Distributions/Bernoulli.lean`, line 45 | `def:binomial-geometric-poisson` | Mathlib |  |
 | `ProbabilityTheory.betaMeasure` | Mathlib | def | `Mathlib/Probability/Distributions/Beta.lean`, line 133 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
 | `ProbabilityTheory.binomial` | Mathlib | def | `Mathlib/Probability/Distributions/Binomial.lean`, line 56 | `def:binomial-geometric-poisson`, `thm:binomial-distribution` | Mathlib |  |
@@ -10481,9 +10590,30 @@ group.
 | `ProbabilityTheory.charFun_inv_sqrt_mul_sum` | Mathlib | lemma | `Mathlib/Probability/CentralLimitTheorem.lean`, line 54 | `thm:central-limit-theorem` | Mathlib |  |
 | `ProbabilityTheory.charFun_map_cast_poissonMeasure` | Mathlib | lemma | `Mathlib/Probability/Distributions/Poisson/Basic.lean`, line 140 | `thm:sums-of-poisson-variables` | Mathlib |  |
 | `ProbabilityTheory.charFun_multivariateGaussian` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Multivariate.lean`, line 245 | `thm:multivariate-normal-distributions` | Mathlib |  |
+| `ProbabilityTheory.compProd_map_condDistrib` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 84 | `thm:disintegration-along-a-map`, `thm:existence-of-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.compProd_posterior_eq_map_swap` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 79 | `def:posterior-distribution`, `prop:existence-of-posteriors` | Mathlib |  |
 | `ProbabilityTheory.complexMGF` | Mathlib | def | `Mathlib/Probability/Moments/ComplexMGF.lean`, line 72 | `thm:holomorphic-moment-generating-function` | Mathlib |  |
 | `ProbabilityTheory.complexMGF_gaussianReal` | Mathlib | theorem | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 477 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.cond` | Mathlib | def | `Mathlib/Probability/ConditionalProbability.lean`, line 75 | `def:conditional-probability` | Mathlib |  |
+| `ProbabilityTheory.condDistrib` | Mathlib | def | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 66 | `def:regular-conditional-distribution` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_ae_eq_condExp` | Mathlib | theorem | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 316 | `thm:existence-of-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 178 | `thm:disintegration-along-a-map`, `thm:existence-of-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_apply_of_ne_zero` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 77 | `prop:rules-for-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_comp` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 184 | `prop:rules-for-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_comp_map` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 88 | `prop:rules-for-conditional-distributions`, `thm:disintegration-along-a-map` | Mathlib |  |
+| `ProbabilityTheory.condDistrib_comp_self` | Mathlib | lemma | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 195 | `prop:rules-for-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condExpKernel` | Mathlib | def | `Mathlib/Probability/Kernel/Condexp.lean`, line 68 | `def:regular-conditional-distribution`, `prop:conditional-probabilities-on-atoms` | Mathlib |  |
+| `ProbabilityTheory.condExpKernel_ae_eq_condExp` | Mathlib | lemma | `Mathlib/Probability/Kernel/Condexp.lean`, line 217 | `prop:conditional-probabilities-on-atoms`, `thm:existence-of-conditional-distributions` | Mathlib |  |
+| `ProbabilityTheory.condExpKernel_comp_trim` | Mathlib | lemma | `Mathlib/Probability/Kernel/Condexp.lean`, line 103 | `prop:conditional-probabilities-on-atoms` | Mathlib |  |
+| `ProbabilityTheory.condExp_ae_eq_integral_condDistrib` | Mathlib | theorem | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 376 | `thm:conditional-expectations-as-integrals` | Mathlib |  |
+| `ProbabilityTheory.condExp_ae_eq_integral_condExpKernel` | Mathlib | theorem | `Mathlib/Probability/Kernel/Condexp.lean`, line 253 | `thm:conditional-expectations-as-integrals` | Mathlib |  |
+| `ProbabilityTheory.condExp_prod_ae_eq_integral_condDistrib` | Mathlib | theorem | `Mathlib/Probability/Kernel/CondDistrib.lean`, line 368 | `thm:conditional-expectations-as-integrals` | Mathlib |  |
+| `ProbabilityTheory.condIndepFun_iff_condDistrib_prod_ae_eq_prodMkRight` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 861 | `thm:conditional-independence-and-distributions` | Mathlib |  |
+| `ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 811 | `thm:conditional-independence-and-distributions` | Mathlib |  |
+| `ProbabilityTheory.condIndepFun_of_measurable_left` | Mathlib | lemma | `Mathlib/Probability/Independence/Conditional.lean`, line 726 | `prop:rules-for-conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.condIndep_iSup_of_disjoint` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 566 | `thm:conditional-independence-pi-systems` | Mathlib |  |
+| `ProbabilityTheory.condIndep_of_condIndep_of_le_left` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 459 | `prop:rules-for-conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.condIndep_of_condIndep_of_le_right` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 466 | `prop:rules-for-conditional-independence` | Mathlib |  |
 | `ProbabilityTheory.cond_apply` | Mathlib | theorem | `Mathlib/Probability/ConditionalProbability.lean`, line 214 | `def:conditional-probability` | Mathlib |  |
 | `ProbabilityTheory.cond_eq_inv_mul_cond_mul` | Mathlib | theorem | `Mathlib/Probability/ConditionalProbability.lean`, line 273 | `prop:total-probability-bayes` | Mathlib |  |
 | `ProbabilityTheory.convex_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 121 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
@@ -10499,6 +10629,8 @@ group.
 | `ProbabilityTheory.deriv_cgf_zero` | Mathlib | lemma | `Mathlib/Probability/Moments/MGFAnalytic.lean`, line 200 | `prop:cumulants-and-tilted-measures` | Mathlib |  |
 | `ProbabilityTheory.differentiableOn_complexMGF` | Mathlib | theorem | `Mathlib/Probability/Moments/ComplexMGF.lean`, line 177 | `thm:holomorphic-moment-generating-function` | Mathlib |  |
 | `ProbabilityTheory.eqOn_complexMGF_of_mgf'` | Mathlib | lemma | `Mathlib/Probability/Moments/ComplexMGF.lean`, line 271 | `thm:uniqueness-moment-generating-functions` | Mathlib |  |
+| `ProbabilityTheory.eq_condKernel_of_kernel_eq_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Disintegration/Unique.lean`, line 175 | `thm:existence-of-disintegrations` | Mathlib |  |
+| `ProbabilityTheory.eq_condKernel_of_measure_eq_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Disintegration/Unique.lean`, line 82 | `thm:existence-of-disintegrations` | Mathlib |  |
 | `ProbabilityTheory.evariance` | Mathlib | def | `Mathlib/Probability/Moments/Variance.lean`, line 58 | `def:variance-covariance` | Mathlib |  |
 | `ProbabilityTheory.evariance_eq_zero_iff` | Mathlib | theorem | `Mathlib/Probability/Moments/Variance.lean`, line 181 | `prop:rules-for-variance` | Mathlib |  |
 | `ProbabilityTheory.exists_hasLaw_indepFun` | Mathlib | lemma | `Mathlib/Probability/HasLawExists.lean`, line 34 | `thm:independent-variables-and-products` | Mathlib |  |
@@ -10516,6 +10648,12 @@ group.
 | `ProbabilityTheory.geometricMeasure_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/Geometric.lean`, line 71 | `def:binomial-geometric-poisson` | Mathlib |  |
 | `ProbabilityTheory.hasFPowerSeriesAt_mgf` | Mathlib | lemma | `Mathlib/Probability/Moments/MGFAnalytic.lean`, line 123 | `thm:holomorphic-moment-generating-function` | Mathlib |  |
 | `ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 850 | `lem:hoeffding-lemma` | Mathlib |  |
+| `ProbabilityTheory.iCondIndep` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 104 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.iCondIndepFun` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 144 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.iCondIndepFun_iff_condExp_inter_preimage_eq_mul` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 668 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.iCondIndepSet` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 128 | `def:conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.iCondIndepSets.iCondIndep` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 611 | `thm:conditional-independence-pi-systems` | Mathlib |  |
+| `ProbabilityTheory.iCondIndep_iff` | Mathlib | lemma | `Mathlib/Probability/Independence/Conditional.lean`, line 270 | `def:conditional-independence` | Mathlib |  |
 | `ProbabilityTheory.iIndep` | Mathlib | def | `Mathlib/Probability/Independence/Basic.lean`, line 109 | `def:independence` | Mathlib |  |
 | `ProbabilityTheory.iIndepFun` | Mathlib | def | `Mathlib/Probability/Independence/Basic.lean`, line 134 | `def:independence` | Mathlib |  |
 | `ProbabilityTheory.iIndepFun.comp` | Mathlib | lemma | `Mathlib/Probability/Independence/Basic.lean`, line 667 | `prop:independent-blocks` | Mathlib |  |
@@ -10528,11 +10666,14 @@ group.
 | `ProbabilityTheory.iIndepSet_iff_meas_biInter` | Mathlib | theorem | `Mathlib/Probability/Independence/Basic.lean`, line 621 | `cor:independence-criteria` | Mathlib |  |
 | `ProbabilityTheory.iIndepSets` | Mathlib | def | `Mathlib/Probability/Independence/Basic.lean`, line 94 | `def:independence` | Mathlib |  |
 | `ProbabilityTheory.iIndepSets.iIndep` | Mathlib | theorem | `Mathlib/Probability/Independence/Basic.lean`, line 552 | `thm:independent-pi-systems` | Mathlib |  |
+| `ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 64 | `thm:bayes-risk-and-minimax-risk` | Mathlib |  |
 | `ProbabilityTheory.indep_iSup_of_disjoint` | Mathlib | theorem | `Mathlib/Probability/Independence/Basic.lean`, line 509 | `prop:independent-blocks` | Mathlib |  |
 | `ProbabilityTheory.integrableExpSet` | Mathlib | def | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 114 | `def:moment-generating-function` | Mathlib |  |
 | `ProbabilityTheory.integrable_cexp_mul_of_re_mem_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 549 | `thm:holomorphic-moment-generating-function` | Mathlib |  |
+| `ProbabilityTheory.integrable_compProd_iff` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean`, line 133 | `thm:products-of-kernels` | Mathlib |  |
 | `ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 462 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.integral_cauchyPDFReal_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Cauchy.lean`, line 95 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
+| `ProbabilityTheory.integral_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean`, line 231 | `thm:products-of-kernels` | Mathlib |  |
 | `ProbabilityTheory.integral_id_gaussianReal` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 537 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.integral_id_multivariateGaussian` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Multivariate.lean`, line 188 | `thm:multivariate-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.integral_of_hasLaw_binomial` | Mathlib | theorem | `Mathlib/Probability/Distributions/Binomial.lean`, line 185 | `thm:binomial-distribution` | Mathlib |  |
@@ -10545,10 +10686,12 @@ group.
 | `ProbabilityTheory.iteratedDeriv_mgf_zero` | Mathlib | lemma | `Mathlib/Probability/Moments/MGFAnalytic.lean`, line 92 | `thm:holomorphic-moment-generating-function` | Mathlib |  |
 | `ProbabilityTheory.lintegral_betaPDF_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Beta.lean`, line 109 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
 | `ProbabilityTheory.lintegral_gammaPDF_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gamma.lean`, line 102 | `def:gamma-exponential-distributions` | Mathlib |  |
+| `ProbabilityTheory.lintegral_iInf_posterior_le_bayesRisk` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 96 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
 | `ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun` | Mathlib | theorem | `Mathlib/Probability/Independence/Integration.lean`, line 109 | `thm:expectation-of-independent-product` | Mathlib |  |
 | `ProbabilityTheory.lintegral_paretoPDF_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Pareto.lean`, line 96 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
 | `ProbabilityTheory.map_ncard_setBernoulli_real_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 127 | `prop:random-subsets-and-graphs` | Mathlib |  |
 | `ProbabilityTheory.meas_ge_le_variance_div_sq` | Mathlib | theorem | `Mathlib/Probability/Moments/Variance.lean`, line 415 | `thm:chebyshev-inequality` | Mathlib |  |
+| `ProbabilityTheory.measurableSet_kernel_integrable` | Mathlib | theorem | `Mathlib/Probability/Kernel/MeasurableIntegral.lean`, line 43 | `lem:integrals-against-a-kernel` | Mathlib |  |
 | `ProbabilityTheory.measure_ge_le_exp_mul_mgf` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 433 | `prop:chernoff-bound` | Mathlib |  |
 | `ProbabilityTheory.measure_le_le_exp_mul_mgf` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 455 | `prop:chernoff-bound` | Mathlib |  |
 | `ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self` | Mathlib | lemma | `Mathlib/Probability/Distributions/Fernique.lean`, line 117 | `thm:fernique` | Mathlib |  |
@@ -10561,6 +10704,8 @@ group.
 | `ProbabilityTheory.mgf_add_const` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 251 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.mgf_const_mul` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 243 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.mgf_gaussianReal` | Mathlib | theorem | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 492 | `prop:rules-for-normal-distributions` | Mathlib |  |
+| `ProbabilityTheory.minimaxRisk` | Mathlib | def | `Mathlib/Probability/Decision/Risk/Defs.lean`, line 62 | `def:decision-problem` | Mathlib |  |
+| `ProbabilityTheory.minimaxRisk_le_minimaxRisk_comp` | Mathlib | lemma | `Mathlib/Probability/Decision/Risk/Basic.lean`, line 264 | `thm:risk-and-processing-of-data` | Mathlib |  |
 | `ProbabilityTheory.moment` | Mathlib | def | `Mathlib/Probability/Moments/Basic.lean`, line 59 | `def:variance-covariance` | Mathlib |  |
 | `ProbabilityTheory.monotone_cdf` | Mathlib | lemma | `Mathlib/Probability/CDF.lean`, line 72 | `prop:distribution-functions` | Mathlib |  |
 | `ProbabilityTheory.multivariateGaussian` | Mathlib | def | `Mathlib/Probability/Distributions/Gaussian/Multivariate.lean`, line 165 | `thm:multivariate-normal-distributions` | Mathlib |  |
@@ -10569,6 +10714,15 @@ group.
 | `ProbabilityTheory.poissonMeasure_conv_poissonMeasure` | Mathlib | theorem | `Mathlib/Probability/Distributions/Poisson/Basic.lean`, line 173 | `thm:sums-of-poisson-variables` | Mathlib |  |
 | `ProbabilityTheory.poissonMeasure_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/Poisson/Basic.lean`, line 49 | `def:binomial-geometric-poisson` | Mathlib |  |
 | `ProbabilityTheory.posSemidef_covariance` | Mathlib | lemma | `Mathlib/Probability/Moments/Variance.lean`, line 320 | `thm:variance-of-sums` | Mathlib |  |
+| `ProbabilityTheory.posterior` | Mathlib | def | `Mathlib/Probability/Kernel/Posterior.lean`, line 68 | `def:posterior-distribution`, `prop:existence-of-posteriors` | Mathlib |  |
+| `ProbabilityTheory.posterior_boolKernel_apply_false` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 311 | `ex:testing-two-hypotheses` | Mathlib |  |
+| `ProbabilityTheory.posterior_boolKernel_apply_true` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 319 | `ex:testing-two-hypotheses` | Mathlib |  |
+| `ProbabilityTheory.posterior_comp` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 184 | `prop:rules-for-posteriors` | Mathlib |  |
+| `ProbabilityTheory.posterior_comp_self` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 123 | `prop:rules-for-posteriors` | Mathlib |  |
+| `ProbabilityTheory.posterior_eq_withDensity` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 285 | `thm:bayes-formula-for-densities` | Mathlib |  |
+| `ProbabilityTheory.posterior_posterior` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 175 | `prop:rules-for-posteriors` | Mathlib |  |
+| `ProbabilityTheory.rnDeriv_measure_compProd` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/RadonNikodym.lean`, line 128 | `prop:comparison-of-products-with-kernels` | Mathlib |  |
+| `ProbabilityTheory.rnDeriv_posterior` | Mathlib | lemma | `Mathlib/Probability/Kernel/Posterior.lean`, line 266 | `thm:bayes-formula-for-densities` | Mathlib |  |
 | `ProbabilityTheory.setBernoulli` | Mathlib | def | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 44 | `def:random-subset` | Mathlib |  |
 | `ProbabilityTheory.setBernoulli_real_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 123 | `prop:random-subsets-and-graphs` | Mathlib |  |
 | `ProbabilityTheory.strong_law_Lp` | Mathlib | theorem | `Mathlib/Probability/StrongLaw.lean`, line 831 | `thm:strong-law-of-large-numbers` | Mathlib |  |
