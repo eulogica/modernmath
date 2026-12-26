@@ -1377,13 +1377,14 @@ def:ky-fan-norm:
     checked: 2026-12-26
 
 thm:ky-fan-maximum-principle:
-  - decl: [ContinuousLinearMap.norm_sum_inner_le_kyFanGauge, ContinuousLinearMap.IsPositive.kyFanGauge_le_iff]
+  - decl: [ContinuousLinearMap.norm_sum_inner_le_kyFanGauge, ContinuousLinearMap.IsPositive.kyFanGauge_le_iff, LinearMap.kyFanSum_le_iff]
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the inequality ≥ in (1). The second one is (2): it says that c is an
-      upper bound of the sums ⟨Tx₁,x₁⟩+...+⟨Txₘ,xₘ⟩ with m ≤ k if and only if the Ky Fan norm is at most
-      c. The other inequality in (1) was not found.
+      The first declaration is the inequality ≥ in (1). The second one is (2): it says that c is an upper
+      bound of the sums ⟨Tx₁,x₁⟩+...+⟨Txₘ,xₘ⟩ with m ≤ k if and only if the Ky Fan norm is at most c. For
+      positive T the equation in (1) follows from (2) with yᵢ = xᵢ. For general T the inequality ≤ in (1) was
+      found only between spaces of finite dimension, where the last declaration is (1).
     checked: 2026-12-26
 
 cor:ky-fan-norms:
@@ -1443,13 +1444,13 @@ thm:hilbert-schmidt-hilbert-space:
     checked: 2026-12-26
 
 thm:hilbert-schmidt-integral-operators:
-  - decl: [TauCeti.integralOperatorL2, TauCeti.coeFn_integralOperatorL2, TauCeti.hilbertSchmidtNorm_integralOperatorL2, TauCeti.integralOperatorL2_injective, TauCeti.exists_isKernelOperatorL2_iff]
+  - decl: [TauCeti.integralOperatorL2, TauCeti.coeFn_integralOperatorL2, TauCeti.hilbertSchmidtNorm_integralOperatorL2, TauCeti.integralOperatorL2_injective, TauCeti.exists_isKernelOperatorL2_iff, TauCeti.ae_integrable_kernel_mul]
     source: tauceti
     match: same
     note: >-
-      The first declaration is the linear map k ↦ T_k. The next two are the formula for T_k and the
-      norm, and the last two are (2). The number schattenGauge 2 T in the last one is the
-      Hilbert--Schmidt norm.
+      The first declaration is the linear map k ↦ T_k. The next two are the formula for T_k and the norm, and
+      the two after them are (2). The number schattenGauge 2 T in the fifth one is the Hilbert--Schmidt norm.
+      The absolute convergence for almost every x is the last declaration.
     checked: 2026-12-26
 
 ex:hilbert-schmidt-operators:
@@ -1473,12 +1474,13 @@ def:trace-class-operator:
     checked: 2026-12-26
 
 prop:trace-norm:
-  - decl: [ContinuousLinearMap.enorm_le_nuclearENorm, ContinuousLinearMap.isCompactOperator_of_nuclearENorm_ne_top, ContinuousLinearMap.nuclearENorm_add_le, ContinuousLinearMap.nuclearENorm_smul, ContinuousLinearMap.nuclearENorm_adjoint, ContinuousLinearMap.nuclearENorm_comp_comp_le, ContinuousLinearMap.nuclearENorm_ne_top_of_rank_le, ContinuousLinearMap.nuclearENorm_rankOne, Submodule.nuclearENorm_starProjection, TauCeti.schattenGauge_le_of_le, TauCeti.schattenGauge_one, TauCeti.schattenGauge_two, TauCeti.schattenGauge_starProjection_of_not_finiteDimensional, TauCeti.schattenGauge_le_liminf_schattenGauge_of_tendsto, TauCeti.OperatorIdealFamily.traceClass_isComplete, TauCeti.SchattenClass.dense_setOf_rank_le]
+  - decl: [ContinuousLinearMap.enorm_le_nuclearENorm, ContinuousLinearMap.isCompactOperator_of_nuclearENorm_ne_top, ContinuousLinearMap.nuclearENorm_add_le, ContinuousLinearMap.nuclearENorm_smul, ContinuousLinearMap.nuclearENorm_adjoint, ContinuousLinearMap.nuclearENorm_comp_comp_le, ContinuousLinearMap.nuclearENorm_ne_top_of_rank_le, ContinuousLinearMap.nuclearENorm_rankOne, Submodule.nuclearENorm_starProjection, TauCeti.schattenGauge_le_of_le, TauCeti.schattenGauge_one, TauCeti.schattenGauge_two, TauCeti.schattenGauge_starProjection_of_not_finiteDimensional, TauCeti.schattenGauge_le_liminf_schattenGauge_of_tendsto, TauCeti.OperatorIdealFamily.traceClass_isComplete, TauCeti.SchattenClass.dense_setOf_rank_le, ContinuousLinearMap.enorm_sq_le_hilbertSchmidtEnergy]
     source: tauceti
     match: same
     note: >-
-      The declarations about schattenGauge and SchattenClass are used for p = 1, where schattenGauge is
-      the trace norm, and for p = 2 in (1). In (5) the family runs along a filter.
+      The declarations about schattenGauge and SchattenClass are used for p = 1, where schattenGauge is the
+      trace norm, and for p = 2 in (1). The last declaration is ‖T‖ ≤ ‖T‖₂ in (1). In (5) the family runs
+      along a filter.
     checked: 2026-12-26
 
 thm:trace-class-series:
@@ -1558,9 +1560,9 @@ ex:trace-class-operators:
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the second claim of (1) for decreasing sequences of non-negative numbers.
-      The other two are (2). The trace of a diagonal operator and the example of the shift were not
-      found.
+      The first declaration is the second claim of (1) for decreasing sequences of non-negative numbers. The
+      next two are (2). The formula for the trace norm of a general diagonal operator, its trace, and the
+      example of the shift were not found.
     checked: 2026-12-26
 
 # 16-schatten-classes
@@ -1580,8 +1582,9 @@ thm:gauge-operator-ideal:
     match: partial
     note: >-
       The first two declarations are (1), the next one is (2), and the others are (3) without the
-      completeness, and (4). The completeness in (3) and the inequality in (5) were not found for
-      general symmetric gauge functions.
+      completeness, and (4). The completeness in (3) and the inequality in (5) were not found for general
+      symmetric gauge functions. The completeness exists there for the gauges of weights and for the Schatten,
+      Lorentz, Ky Fan, and logarithmic ideals.
     checked: 2026-12-26
 
 def:schatten-class:
@@ -1677,8 +1680,9 @@ ex:dixmier-trace:
     source: tauceti
     match: same
     note: >-
-      The first declaration does not suppose that T is positive. The second one holds for every sequence
-      of scalars with the absolute values 1/n.
+      The first declaration does not suppose that T is positive. The second one holds for every sequence of
+      scalars with the absolute values 1/n. The value 1 there shows that D belongs to the ideal, because the
+      trace is 0 by convention outside it.
     checked: 2026-12-26
 
 # 17-operator-ideals-banach-spaces
@@ -1694,23 +1698,24 @@ def:nuclear-operator:
     checked: 2026-12-26
 
 prop:nuclear-operators:
-  - decl: [TauCeti.NuclearOperator.quotKerEquiv, TauCeti.nuclearGauge_comp_comp_le, TauCeti.nuclearGauge_smulRight]
+  - decl: [TauCeti.NuclearOperator.quotKerEquiv, TauCeti.nuclearGauge_comp_comp_le, TauCeti.nuclearGauge_smulRight, TauCeti.smulRight_mem_nuclearOperators]
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the isometric isomorphism in (4), which also gives the completeness in
-      (1). The other two are (2) and the first claim of (3). It was not found that the operators of
-      finite rank are dense and that nuclear operators are compact.
+      The first declaration is the isometric isomorphism in (4), which also gives the completeness in (1). The
+      next two are (2) and the first claim of (3), and the last one says that the operators x ↦ f(x)y are
+      nuclear, and so are their finite sums. The uniqueness of the map in (4) is not stated there. It was not
+      found that the operators of finite rank are dense and that nuclear operators are compact.
     checked: 2026-12-26
 
 thm:nuclear-trace-class:
-  - decl: [ContinuousLinearMap.nuclearENorm_le_nuclearGauge, ContinuousLinearMap.exists_hasSum_rankOne_of_mem_traceClass]
+  - decl: [ContinuousLinearMap.nuclearENorm_le_nuclearGauge, ContinuousLinearMap.exists_hasSum_rankOne_of_mem_traceClass, TauCeti.nuclearGauge_le_tsum_of_hasSum]
     source: tauceti
-    match: partial
+    match: same
     note: >-
-      The first declaration is the inequality ‖T‖₁ ≤ ν(T). The second one represents an operator of
-      trace class by a sum of operators of rank one for which the sum of the norms is at most ‖T‖₁. The
-      equation of the two norms was not found as a separate statement.
+      The first declaration is ‖T‖₁ ≤ ν(T). The other two give ν(T) ≤ ‖T‖₁: an operator of trace class is a
+      sum of operators of rank one for which the sum of the norms is at most ‖T‖₁. The equation of the two
+      norms is not a separate statement there.
     checked: 2026-12-26
 
 def:absolutely-summing-operator:

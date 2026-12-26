@@ -28,6 +28,8 @@ $$
 The *nuclear norm* $\nu(T)$ is the infimum of the numbers $\sum_n\|f_n\|\|y_n\|$ over all such sequences. The set of nuclear operators from $X$ to $Y$ is written $\mathcal{N}(X,Y)$.
 :::
 
+This notion of a nuclear operator is the same as in {prf:ref}`def-toi-nuclear`.
+
 :::{prf:proposition} Properties of nuclear operators
 :label: prop-nuclear-operators
 

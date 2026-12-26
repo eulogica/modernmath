@@ -115,7 +115,8 @@ $\ell^q$ ({prf:ref}`ex-sequence-spaces`); for $q=\infty$ note that $\|T\|=s_1(T)
 $s_m(T),s_{m+1}(T),\dots$ So $\|T-R_m\|_p\to0$ for $m\to\infty$.
 :::
 
-The last part fails for $p=\infty$: the projections onto the spans of the first $m$ unit vectors of $\ell^2$ have norm $1$ and converge strongly to the identity, which is not compact.
+For $p<\infty$, part (5) shows that $T$ belongs to $S_p(H,K)$ if $\liminf_i\|T_i\|_p$ is finite. For $p=\infty$ the inequality also holds, but this conclusion fails: the projections onto the spans of the
+first $m$ unit vectors of $\ell^2$ are in $S_\infty(\ell^2)$, have norm $1$, and converge strongly to the identity, which is not compact.
 
 :::{prf:proposition} Strongly convergent factors
 :label: prop-schatten-strong-convergence
@@ -285,14 +286,13 @@ $\log(1+N)\leq\sum_{n\leq N}\frac1n\leq1+\log N$, the quotients $\|D\|_{(N)}/\lo
 
 % history
 
-Von Neumann showed that the unitarily invariant norms of matrices are exactly the symmetric gauge
-functions of the singular values (Section 7 of {cite}`Stewart1993`). Ky Fan proved the triangle
-inequality for the sums of the largest singular values in 1951, and also the dominance theorem for
-all unitarily invariant norms of matrices (Section 3 of {cite}`Moslehian2012`). The Schatten
-classes, also called Schatten–von Neumann classes, are named after Schatten. He was, like Calkin,
-a student of von Neumann (1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`). Weidmann treats the
-classes for all $p>0$ and for operators between two Hilbert spaces (Section 7.1 of
-{cite}`Weidmann1980`).
+Von Neumann showed that every unitarily invariant norm of matrices is a symmetric gauge function
+of the singular values (Section 7 of {cite}`Stewart1993`). Ky Fan proved the triangle inequality
+for the sums of the largest singular values in 1951, and also the dominance theorem for all
+unitarily invariant norms of matrices (Section 3 of {cite}`Moslehian2012`). The Schatten classes,
+also called Schatten–von Neumann classes, are named after Schatten, who worked with von Neumann
+(1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`). Weidmann treats the classes for all $p>0$ and
+for operators between two Hilbert spaces (Section 7.1 of {cite}`Weidmann1980`).
 
 Dixmier constructed his trace in a note of 1966. It answers in the negative the question whether
 the algebra of all operators on a Hilbert space has a unique non-trivial trace. The trace became

@@ -38,7 +38,6 @@ Let $T\in B(H)$ be compact and self-adjoint.
 :::
 
 :::{prf:proof}
-prop:orthogonal-complement}
 A self-adjoint operator is symmetric ({prf:ref}`prop-self-adjoint-symmetric`). So (1) is
 {prf:ref}`prop-self-adjoint-eigenvalues`(1) and (2), and (2) is contained in {prf:ref}`thm-riesz-compact`.
 
@@ -92,6 +91,8 @@ a_n(T)=\inf\{\|T-R\|:R\in B(X,Y)\text{ has rank less than }n\}.
 $$
 For an operator $T\in B(H,K)$ between Hilbert spaces, $a_n(T)$ is also written $s_n(T)$ and called the $n$-th *singular value* of $T$.
 :::
+
+For operators between Banach spaces, the approximation numbers are the same as in {prf:ref}`def-toi-nuclear`.
 
 For compact operators the singular values are those of {prf:ref}`def-singular-values`, and in finite dimension those of
 {prf:ref}`def-finite-dimensional-singular-values`. This is shown in {prf:ref}`cor-singular-values-eigenvalues`.
@@ -245,7 +246,6 @@ $$
 :::
 
 :::{prf:proof}
-prop:compact-operators, prop:compact-operator-ideal, prop:self-adjoint-symmetric}
 (2) Let $T_m$ be the partial sum over the indices $n<m$. By {prf:ref}`thm-orthonormal-sets`, for $m\leq l$ and $x\in H$,
 $$
 \|(T_l-T_m)x\|^2=\sum_{m\leq n<l}\sigma_n^2|\langle x,e_n\rangle|^2\leq\sigma_m^2\|x\|^2.
@@ -349,7 +349,6 @@ $$
 :::
 
 :::{prf:proof}
-cor:singular-values-comparison, cor:singular-values-eigenvalues, cor:compact-self-adjoint-diagonalisation, prop:hilbert-positive-operators}
 (1) Let $(x_i)_{i\leq m}$ and $(y_i)_{i\leq m}$ be orthonormal with $m\leq k$, and let $M$ be the span of the $x_i$. The operator
 $S=T|_M\in B(M,K)$ has rank at most $m$. Let $S=\sum_{n\leq N}s_n(S)\theta_{f_n,e_n}$ be its Schmidt decomposition
 ({prf:ref}`thm-schmidt-decomposition`), where $N\leq m$. Then

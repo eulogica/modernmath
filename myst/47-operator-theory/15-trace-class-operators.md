@@ -50,7 +50,6 @@ For complex Hilbert spaces this agrees with {prf:ref}`def-sigma-topologies`, whe
 :::
 
 :::{prf:proof}
-cor:singular-values-comparison, ex:approximation-numbers-diagonal, thm:schmidt-decomposition}
 (1) By {prf:ref}`thm-hilbert-schmidt-singular-values`, $\|T\|_2^2=\sum_ns_n(T)^2\leq(\sum_ns_n(T))^2$. The rest is contained in {prf:ref}`prop-hilbert-schmidt-norm`(1) and
 {prf:ref}`thm-hilbert-schmidt-singular-values`.
 
@@ -155,7 +154,6 @@ The inequality follows from (1) and {prf:ref}`prop-trace-norm`(3).
 :::
 
 :::{prf:proof}
-lem:hilbert-schmidt-sum, thm:schmidt-decomposition, thm:hilbert-schmidt-singular-values, thm:orthonormal-basis-characterisation}
 (1) Let $(x_i)_{i\leq m}$ and $(y_i)_{i\leq m}$ be orthonormal families in $H$ and $L$. They can be extended to orthonormal bases
 ({prf:ref}`thm-orthonormal-basis-existence`), so by {prf:ref}`prop-hilbert-schmidt-norm`(2)
 $$

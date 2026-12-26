@@ -206,8 +206,8 @@ These operators go back to the integral equations with square-integrable kernels
 proved in 1907 for a continuous symmetric kernel that the sum of the squares of its eigenvalues is
 at most the integral of the square of the kernel (Section 5 of {cite}`Stewart1993`); with the
 convention of that paper the eigenvalues are the reciprocals of ours. The theory of ideals of
-operators on a Hilbert space, to which the Hilbert–Schmidt class belongs, goes back to von Neumann
-and his students Calkin and Schatten (1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`).
+operators on a Hilbert space, to which the Hilbert–Schmidt class belongs, goes back to von
+Neumann, Calkin, and Schatten (1.21, p. 447 of {cite}`DiestelJarchowPietsch2001`).
 
 Weidmann defines Hilbert–Schmidt operators between two Hilbert spaces, real or complex, by the sum
 over an orthonormal basis, and proves the theorem on integral operators for measurable subsets of

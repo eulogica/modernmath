@@ -39,8 +39,7 @@ Let $T\in B(H)$ be compact and self-adjoint.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:self-adjoint-eigenvalues, prop:self-adjoint-symmetric, thm:riesz-compact, prop:rayleigh-norm, thm:fredholm-alternative, prop:compact-restriction,
-prop:orthogonal-complement}
+\uses{prop:self-adjoint-eigenvalues, prop:self-adjoint-symmetric, thm:riesz-compact, prop:rayleigh-norm, thm:fredholm-alternative, prop:compact-restriction, prop:orthogonal-complement}
 A self-adjoint operator is symmetric (Proposition~\ref{prop:self-adjoint-symmetric}). So (1) is
 Proposition~\ref{prop:self-adjoint-eigenvalues}(1) and~(2), and (2) is contained in Theorem~\ref{thm:riesz-compact}.
 
@@ -97,6 +96,8 @@ a_n(T)=\inf\{\|T-R\|:R\in B(X,Y)\text{ has rank less than }n\}.
 For an operator $T\in B(H,K)$ between Hilbert spaces, $a_n(T)$ is also written $s_n(T)$ and called the $n$-th \emph{singular value} of $T$.
 \end{definition}
 
+For operators between Banach spaces, the approximation numbers are the same as in Definition~\ref{def:toi-nuclear}.
+
 For compact operators the singular values are those of Definition~\ref{def:singular-values}, and in finite dimension those of
 Definition~\ref{def:finite-dimensional-singular-values}. This is shown in Corollary~\ref{cor:singular-values-eigenvalues}.
 
@@ -145,7 +146,6 @@ dimension $n$, so there is a unit vector $x$ with $Rx=0$, and $\|I_X-R\|\geq\|x\
 
 \begin{proposition}[Approximation numbers and compactness]\label{prop:approximation-numbers-compact}
 \uses{def:approximation-numbers, def:compact-operator}
-\source{\cite[3.1 and~3.2, pp.~452--453]{DiestelJarchowPietsch2001}}
 Let $X$ and $Y$ be Banach spaces over $\mathbb{F}$ and $T\in B(X,Y)$.
 \begin{enumerate}
 \item The sequence $(a_n(T))$ tends to $0$ if and only if $T$ is a limit in norm of operators of finite rank. In this case $T$ is compact.
@@ -216,7 +216,7 @@ $s_n(T|_M)^2\geq s_n(T)^2-\delta^2-\frac12k^2\delta(1+\|T\|^2)$ for all $n\leq k
 
 \begin{corollary}[Comparison, adjoints, and strong limits]\label{cor:singular-values-comparison}
 \uses{def:approximation-numbers, def:hilbert-adjoint, def:operator-absolute-value}
-\source{\cite[Theorem~7.6(b), p.~170]{Weidmann1980} (the adjoint of a compact operator)}
+\source{\cite[Theorem~7.6, p.~170]{Weidmann1980} (the adjoint of a compact operator)}
 Let $T\in B(H,K)$ and $n\geq1$.
 \begin{enumerate}
 \item If $S\in B(H,L)$ and $c\geq0$ satisfy $\|Sx\|\leq c\|Tx\|$ for all $x\in H$, then $s_n(S)\leq cs_n(T)$. In particular
@@ -259,8 +259,7 @@ $s_n(T)=\sigma_n$ for $1\leq n\leq N$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:compact-self-adjoint-diagonalisation, thm:singular-values-min-max, thm:orthonormal-sets, prop:approximation-numbers,
-prop:compact-operators, prop:compact-operator-ideal, prop:self-adjoint-symmetric}
+\uses{cor:compact-self-adjoint-diagonalisation, thm:singular-values-min-max, thm:orthonormal-sets, prop:approximation-numbers, prop:compact-operators, prop:compact-operator-ideal, prop:self-adjoint-symmetric}
 (2) Let $T_m$ be the partial sum over the indices $n<m$. By Theorem~\ref{thm:orthonormal-sets}, for $m\leq l$ and $x\in H$,
 \[
 \|(T_l-T_m)x\|^2=\sum_{m\leq n<l}\sigma_n^2|\langle x,e_n\rangle|^2\leq\sigma_m^2\|x\|^2.
@@ -283,7 +282,7 @@ $x\in H$, and $T$ is the operator that (2) assigns to $(e_n)$, $(f_n)$, and $(\s
 \end{proof}
 
 \begin{corollary}[Eigenvalues and best approximation]\label{cor:singular-values-eigenvalues}
-\uses{def:approximation-numbers, thm:schmidt-decomposition, def:operator-absolute-value, def:singular-values, def:finite-dimensional-singular-values}
+\uses{def:approximation-numbers, thm:schmidt-decomposition, def:operator-absolute-value, def:singular-values, def:finite-dimensional-singular-values, def:positive-operator}
 \source{\cite[Theorem~VI.17, p.~203]{ReedSimon1980}; \cite[1.21, pp.~446--447]{DiestelJarchowPietsch2001}}
 Let $T\in B(H,K)$ be compact.
 \begin{enumerate}
@@ -370,8 +369,7 @@ where the supremum is taken over all $0\leq m\leq k$ and all orthonormal familie
 \end{theorem}
 
 \begin{proof}
-\uses{thm:singular-values-min-max, thm:schmidt-decomposition, thm:orthonormal-sets, prop:cauchy-schwarz, prop:approximation-numbers,
-cor:singular-values-comparison, cor:singular-values-eigenvalues, cor:compact-self-adjoint-diagonalisation, prop:hilbert-positive-operators}
+\uses{thm:singular-values-min-max, thm:schmidt-decomposition, thm:orthonormal-sets, prop:cauchy-schwarz, prop:approximation-numbers, cor:singular-values-comparison, cor:singular-values-eigenvalues, cor:compact-self-adjoint-diagonalisation, prop:hilbert-positive-operators}
 (1) Let $(x_i)_{i\leq m}$ and $(y_i)_{i\leq m}$ be orthonormal with $m\leq k$, and let $M$ be the span of the $x_i$. The operator
 $S=T|_M\in B(M,K)$ has rank at most $m$. Let $S=\sum_{n\leq N}s_n(S)\theta_{f_n,e_n}$ be its Schmidt decomposition
 (Theorem~\ref{thm:schmidt-decomposition}), where $N\leq m$. Then

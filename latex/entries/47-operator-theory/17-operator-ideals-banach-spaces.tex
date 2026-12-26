@@ -28,6 +28,8 @@ An operator $T\in B(X,Y)$ is \emph{nuclear} if there are sequences $(f_n)_{n\geq
 The \emph{nuclear norm} $\nu(T)$ is the infimum of the numbers $\sum_n\|f_n\|\|y_n\|$ over all such sequences. The set of nuclear operators from $X$ to $Y$ is written $\mathcal{N}(X,Y)$.
 \end{definition}
 
+This notion of a nuclear operator is the same as in Definition~\ref{def:toi-nuclear}.
+
 \begin{proposition}[Properties of nuclear operators]\label{prop:nuclear-operators}
 \uses{def:nuclear-operator, def:compact-operator, def:projective-tensor-product}
 \source{\cite[2.3, p.~449]{DiestelJarchowPietsch2001}}
@@ -258,7 +260,7 @@ where $Q_V\colon Y\to Y/V$ is the quotient map. So $\|Q_VT\|$ is the supremum of
 
 \begin{proposition}[Properties of Gelfand and Kolmogorov numbers]\label{prop:gelfand-kolmogorov-numbers}
 \uses{def:gelfand-kolmogorov-numbers, def:s-numbers, def:approximation-numbers, def:compact-operator}
-\source{\cite[Section~1]{Ullrich2024} (for (1)); \cite[3.8, p.~454]{DiestelJarchowPietsch2001}}
+\source{\cite[Section~1]{Ullrich2024} (for (1)); compare \cite[3.8, p.~454]{DiestelJarchowPietsch2001} (for (2))}
 \begin{enumerate}
 \item $(c_n)$ and $(d_n)$ are $s$-number sequences. So $c_n(T)\leq a_n(T)$ and $d_n(T)\leq a_n(T)$ for every operator $T$ between Banach spaces, with equality if the spaces are Hilbert spaces.
 \item For $T\in B(X,Y)$ the following are equivalent: $T$ is compact; $c_n(T)\to0$ for $n\to\infty$; $d_n(T)\to0$ for $n\to\infty$.
