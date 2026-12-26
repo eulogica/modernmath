@@ -18,6 +18,7 @@ import re
 import sys
 import tempfile
 import threading
+import time
 import unittest
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -235,6 +236,20 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(self.request("POST", "/logibot/ask", asked, Content_Type="text/plain")[0], 403)
         self.assertEqual(self.request("GET", "/logibot/status", Host="elsewhere.example")[0], 403)
         self.assertFalse((self.site / "questions.jsonl").exists())
+
+    def test_a_refusal_arrives_when_the_question_comes_late(self):
+        self.start()
+        for kind, size in (("text/plain", 16), ("application/json", 100_000)):
+            c = http.client.HTTPConnection("127.0.0.1", self.port, timeout=10)
+            self.addCleanup(c.close)
+            c.putrequest("POST", "/logibot/ask")
+            c.putheader("Content-Type", kind)
+            c.putheader("Content-Length", str(size))
+            c.endheaders()
+            time.sleep(0.1)   # an answer that does not wait for the question is sent now, and lost
+            c.send(b"x" * size)
+            time.sleep(0.1)
+            self.assertIn(c.getresponse().status, (400, 403))
 
     def test_files_and_addresses(self):
         self.start()
