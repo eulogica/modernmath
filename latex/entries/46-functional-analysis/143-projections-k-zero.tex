@@ -15,6 +15,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:k-zero-unital}: algebras with unit, and the group $K_0$ of a ring.
 \item Proposition~\ref{prop:standard-picture-k-zero}: the elements of $K_0(A)$.
 \item Proposition~\ref{prop:k-zero-functorial}: induced homomorphisms and direct sums.
+\item Definition~\ref{def:homotopic-homomorphisms}: homotopic homomorphisms, contractible algebras, and cones.
 \item Theorem~\ref{thm:k-zero-homotopy}: homotopies and limits of homomorphisms.
 \end{itemize}
 
@@ -156,25 +157,27 @@ $y_ty_t^*$ leads from $0\oplus q$ to $q\oplus0$.
 
 In particular, projections that are joined by a path of projections are equivalent (see also Lemma~\ref{lem:close-projections}).
 
-For the definition of $K_0(A)$ we need a unit. Let $A^+=A\oplus\mathbb{C}$ as a vector space, with
-$(a,\lambda)(b,\mu)=(ab+\lambda b+\mu a,\lambda\mu)$ and $(a,\lambda)^*=(a^*,\bar\lambda)$. If $A$ has no unit, this is the C*-algebra
-$\widetilde{A}$ of Proposition~\ref{prop:unitisation}. If $A$ has a unit $e$, then $(a,\lambda)\mapsto(a+\lambda e,\lambda)$ is a
-$*$-isomorphism of $A^+$ onto the C*-algebra $A\times\mathbb{C}$. So $A^+$ is a C*-algebra in both cases. Its unit is $(0,1)$. We regard $A$
-and $\mathbb{C}$ as subalgebras of $A^+$, and let $\varepsilon\colon A^+\to\mathbb{C}$ be the $*$-homomorphism
-$\varepsilon(a,\lambda)=\lambda$. For a matrix $x\in M_{m,n}(A^+)$ let $s(x)\in M_{m,n}(\mathbb{C})\subseteq M_{m,n}(A^+)$ be the matrix with
-the entries $\varepsilon(x_{ij})$, the \emph{scalar part} of $x$. So $x-s(x)\in M_{m,n}(A)$, and $s$ is compatible with sums, products, and
-adjoints.
+For the definition of $K_0(A)$ we adjoin a unit to $A$, also if $A$ has a unit already.
 
 \begin{definition}[The group $K_0$ of a C*-algebra]\label{def:k-zero-cstar}
 \uses{def:matrix-projections, prop:matrix-projections-sum, def:group-completion, thm:universal-property-of-the-group-completion, prop:unitisation}
-\source{\cite[5.1.2, 5.3.1, and Definition~5.5.1]{Blackadar1998}; \cite[12.1.2 and~12.3.1]{Strung2021}}
+\source{\cite[Definitions~3.2.1 and~5.5.1, 5.1.2, and~5.3.1]{Blackadar1998}; \cite[12.1.2 and~12.3.1]{Strung2021}}
 Let $V(A)$ be the set of the equivalence classes of the projections over $A$. By Proposition~\ref{prop:matrix-projections-sum} it is a
 commutative monoid with the sum that is induced by $p\oplus q$, and the class of $0$ is the neutral element. Let $K_{00}(A)$ be its group
 completion (Definition~\ref{def:group-completion}). The class of a projection $p$ in $K_{00}(A)$ is $[p]$.
 
 Every $*$-homomorphism $\varphi\colon A\to B$ induces homomorphisms $V(A)\to V(B)$ and $\varphi_*\colon K_{00}(A)\to K_{00}(B)$ with
-$\varphi_*([p])=[\varphi(p)]$, where $\varphi$ is applied to the entries of $p$. The group $K_0(A)$ is the kernel of
-$\varepsilon_*\colon K_{00}(A^+)\to K_{00}(\mathbb{C})$.
+$\varphi_*([p])=[\varphi(p)]$, where $\varphi$ is applied to the entries of $p$.
+
+Let $A^+=A\oplus\mathbb{C}$ as a vector space, with $(a,\lambda)(b,\mu)=(ab+\lambda b+\mu a,\lambda\mu)$ and
+$(a,\lambda)^*=(a^*,\bar\lambda)$. If $A$ has no unit, this is the C*-algebra $\widetilde{A}$ of Proposition~\ref{prop:unitisation}. If $A$
+has a unit $e$, then $(a,\lambda)\mapsto(a+\lambda e,\lambda)$ is a $*$-isomorphism of $A^+$ onto the C*-algebra $A\times\mathbb{C}$. So $A^+$
+is a C*-algebra in both cases. Its unit is $(0,1)$. We regard $A$ and $\mathbb{C}$ as subalgebras of $A^+$, and let
+$\varepsilon\colon A^+\to\mathbb{C}$ be the $*$-homomorphism $\varepsilon(a,\lambda)=\lambda$. For a matrix $x\in M_{m,n}(A^+)$ let
+$s(x)\in M_{m,n}(\mathbb{C})\subseteq M_{m,n}(A^+)$ be the matrix with the entries $\varepsilon(x_{ij})$, the \emph{scalar part} of $x$. So
+$x-s(x)\in M_{m,n}(A)$, and $s$ is compatible with sums, products, and adjoints.
+
+The group $K_0(A)$ is the kernel of $\varepsilon_*\colon K_{00}(A^+)\to K_{00}(\mathbb{C})$.
 \end{definition}
 
 \begin{proposition}[Algebras with unit]\label{prop:k-zero-unital}
@@ -293,20 +296,24 @@ of $A\oplus A$, so they are equal by (2). We apply $\omega_*$ and get
 $(\varphi+\psi)_*(x)=(\omega\iota_1)_*(x)+(\omega\iota_2)_*(x)=\varphi_*(x)+\psi_*(x)$.
 \end{proof}
 
+\begin{definition}[Homotopic homomorphisms]\label{def:homotopic-homomorphisms}
+\uses{def:cstar-algebra}
+\source{\cite[II.5.5.6, II.5.5.8, and~II.5.5.10]{Blackadar2006}}
 Let $\varphi$ and $\psi$ be $*$-homomorphisms $A\to B$. They are \emph{homotopic} if there is a family $(\varphi_t)$ of $*$-homomorphisms
 $A\to B$ for $0\leq t\leq1$ with $\varphi_0=\varphi$ and $\varphi_1=\psi$ such that $t\mapsto\varphi_t(a)$ is continuous for every $a\in A$. The
-algebra $A$ is \emph{contractible} if the identity of $A$ is homotopic to $0$.
+algebra $A$ is \emph{contractible} if the identity of $A$ is homotopic to $0$. The \emph{cone} over $A$ is the C*-algebra
+$CA=\{f\colon[0,1]\to A\text{ continuous}:f(0)=0\}$ with the pointwise operations and the norm $\|f\|=\sup_t\|f(t)\|$.
+\end{definition}
 
 \begin{theorem}[Homotopies and limits of homomorphisms]\label{thm:k-zero-homotopy}
-\uses{prop:k-zero-functorial}
+\uses{prop:k-zero-functorial, def:homotopic-homomorphisms}
 \source{\cite[5.2.2]{Blackadar1998}}
 Let $\varphi,\psi\colon A\to B$ be $*$-homomorphisms.
 \begin{enumerate}
 \item If $\varphi$ and $\psi$ are homotopic, then $\varphi_*=\psi_*$ on $K_0(A)$. If $\alpha\colon A\to B$ and $\beta\colon B\to A$ are
   $*$-homomorphisms such that $\beta\alpha$ and $\alpha\beta$ are homotopic to the identities, then $\alpha_*\colon K_0(A)\to K_0(B)$ is an
   isomorphism.
-\item If $A$ is contractible, then $K_0(A)=0$. In particular, $K_0(CA)=0$ for the \emph{cone}
-  $CA=\{f\colon[0,1]\to A\text{ continuous}:f(0)=0\}$.
+\item If $A$ is contractible, then $K_0(A)=0$. In particular, the cone over $A$ has the group $K_0(CA)=0$.
 \item Let $(\varphi_i)$ be a net of $*$-homomorphisms $A\to B$ with $\varphi_i(a)\to\varphi(a)$ for every $a\in A$. Then for every
   $x\in K_0(A)$ there is $i_0$ with $(\varphi_i)_*(x)=\varphi_*(x)$ for all $i\geq i_0$. In particular, if $(u_i)$ is a net of unitary
   elements of $B^+$ with $u_i\varphi(a)u_i^*\to\psi(a)$ for every $a\in A$, then $\varphi_*=\psi_*$.
@@ -333,10 +340,17 @@ $a\in A$, the first claim gives $\psi_*=\varphi_*$.
 
 \history
 
+Blackadar traces the first notions of K-theory to the work of Grothendieck on the Riemann--Roch theorem, and the K-theory of topological
+spaces to Atiyah and Hirzebruch, who began it with vector bundles \cite[Section~1]{Blackadar1998}. For a compact space $X$ the vector bundles
+correspond to the finitely generated projective modules over $C(X)$; this formulation applies to other algebras too
+\cite[Section~1.7]{Blackadar1998}. For projections in an algebra of operators Blackadar names the comparison theory of Murray and von Neumann for
+finite factors as the prototype of the group $K_0$ \cite[Section~2.2]{Blackadar1998}.
+
 The definition of the page is the one in the books of Blackadar and of Strung \cite[Sections~5.1--5.5]{Blackadar1998} \cite[Sections~12.1
 and~12.3]{Strung2021}. Blackadar defines $V(A)$ with idempotents, for a larger class of normed algebras, and shows then that projections are
 enough in a C*-algebra \cite[Proposition~4.6.2]{Blackadar1998}. For close projections he gives an explicit path between them
-\cite[Proposition~4.6.6]{Blackadar1998}.
+\cite[Proposition~4.6.6]{Blackadar1998}. Homotopic homomorphisms, contractible algebras, and cones are defined as in his later book
+\cite[II.5.5.6 to~II.5.5.10]{Blackadar2006}.
 
 That the groups $K_{00}(A)$ and $K_0(A)$ can be different for an algebra without unit is shown by the algebra $A=C_0(\mathbb{R}^2)$ of the
 continuous functions on the plane that vanish at infinity. There $K_{00}(A)=0$, because a projection over $A$ is a continuous function whose

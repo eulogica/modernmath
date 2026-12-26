@@ -310,6 +310,12 @@ Let $H$ be an infinite-dimensional Hilbert space.
 
 % history
 
+In the comparison theory of Murray and von Neumann for finite factors, which Blackadar regards as
+the $K_0$-theory of factors, the equivalence of projections is decided by a dimension function
+with real values. In the case of type II$_1$ it gives the group $\mathbb{R}$; for other
+C*-algebras the group $K_0(A)$ takes the place of the real numbers (Section 2.2 of
+{cite}`Blackadar1998`).
+
 Blackadar's book contains the exactness of the sequence in the middle, the two examples that show
 that the outer maps need not be injective or surjective (Theorem 5.6.1 and 5.6.2 of
 {cite}`Blackadar1998`), and the order of $K_0(A)$ for stably finite algebras (Proposition 6.3.3 of

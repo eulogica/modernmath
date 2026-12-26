@@ -165,7 +165,7 @@ $\|\eta_j\|=\|w\eta_j\|=\|\xi_j\|$.
 
 \begin{theorem}[Smith's lemma]\label{thm:smith-completely-bounded}
 \uses{def:completely-bounded}
-\source{\cite[Proposition~8.11]{Paulsen2002}}
+\source{\cite[Theorem~2.10]{Smith1983}; \cite[Proposition~8.11]{Paulsen2002}}
 Let $n\geq1$, and let $u\colon A\to M_n$ be a bounded linear map. Then $u$ is completely bounded, $\|u_k\|\leq\|u_n\|$ for all $k\geq1$, and
 $\|u\|_{\mathrm{cb}}=\|u_n\|$.
 \end{theorem}
@@ -206,10 +206,12 @@ C*-algebras \cite[Definition~1.2.1]{Arveson1969}. The theory of the completely b
 was found in the early 1980s in independent works of Wittstock, Haagerup, and Paulsen \cite[Section~1.8]{Pisier2020}. The factorisation and
 the extension theorems that belong to it are not treated here.
 
-Paulsen credits Theorem~\ref{thm:smith-completely-bounded} to Smith \cite[Chapter~8, Notes]{Paulsen2002}. His own proof goes through a
-positive functional on the matrices over an operator system; the proof given here uses only vectors in $\mathbb{C}^k$. The transposition on
-an infinite-dimensional Hilbert space is Paulsen's first example of a bounded map that is not completely bounded
-\cite[Chapter~1, pp.~5--6]{Paulsen2002}. Paulsen and Pisier define the completely bounded maps on operator spaces, that is, on linear subspaces
+Smith proved Theorem~\ref{thm:smith-completely-bounded} for C*-algebras with unit \cite[Theorem~2.10]{Smith1983}, and Paulsen credits it to
+him \cite[Chapter~8, Notes]{Paulsen2002}. Smith reports that Loebl had conjectured it \cite[p.~163]{Smith1983}. The proof given here is in
+substance the one of Smith: vectors are moved into $n$ coordinates, and one takes the corresponding corner of the matrix. Paulsen proves the
+theorem for maps on operator spaces, with a positive functional on the matrices over an operator system
+\cite[Proposition~8.11]{Paulsen2002}. The transposition on an infinite-dimensional Hilbert space is Paulsen's first example of a bounded map
+that is not completely bounded \cite[Chapter~1, pp.~5--6]{Paulsen2002}. Paulsen and Pisier define the completely bounded maps on operator spaces, that is, on linear subspaces
 of C*-algebras with the norms of the matrices over them. The page treats only maps that are defined on C*-algebras.
 
 % formalisation-note

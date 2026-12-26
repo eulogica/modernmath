@@ -5995,8 +5995,8 @@ thm:uniqueness-minimal-dilation:
     match: partial
     note: >-
       The first is (1), the second is (3), and the last two are ‖V‖² = ‖u‖ and
-      the non-degeneracy of π in (2). The limits along an approximate unit are
-      not among them.
+      the non-degeneracy of π in (2). The limits along an approximate unit and
+      the equation V*V = u(1), for A with unit, are not among them.
     checked: 2026-12-26
 
 def:completely-positive-order:
@@ -6004,6 +6004,9 @@ def:completely-positive-order:
       CompletelyPositiveMap.le_iff_exists_forall_add]
     source: tauceti
     match: definition
+    note: >-
+      The inequality v ≤ u means there that u = v + w for a completely positive
+      map w.
     checked: 2026-12-26
 
 thm:radon-nikodym-completely-positive:
@@ -6026,9 +6029,10 @@ def:multiplicative-domain:
   - decl: [TauCeti.IsNPositive.multiplicativeDomain,
       TauCeti.IsNPositive.mem_multiplicativeDomain]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      For 2-positive maps u of algebras with unit such that u(1) = 1.
+      Only for 2-positive maps u of algebras with unit such that u(1) = 1. The
+      conditions on the elements are the same.
     checked: 2026-12-26
 
 thm:multiplicative-domain:
@@ -6119,6 +6123,9 @@ def:completely-bounded:
       LinearMap.IsCompleteQuotient]
     source: tauceti
     match: definition
+    note: >-
+      The norm cbNorm is a real number. It is 0, and not ∞, if the map is not
+      completely bounded.
     checked: 2026-12-26
 
 prop:cb-norm:
@@ -6128,7 +6135,8 @@ prop:cb-norm:
     source: tauceti
     match: partial
     note: >-
-      The first four are (2), and the last is (3).
+      The first four are (2), and the last is (3). The inequalities in (1) are not
+      among them.
     checked: 2026-12-26
 
 prop:homomorphisms-completely-contractive:
@@ -6142,11 +6150,14 @@ prop:homomorphisms-completely-contractive:
 thm:completely-positive-cb-norm:
   - decl: [CompletelyPositiveMapClass.isCompletelyBounded,
       CompletelyPositiveMapClass.cbNorm_eq_opNorm_ofClass,
-      CompletelyPositiveMapClass.cbNorm_eq_norm_map_one]
+      CompletelyPositiveMapClass.cbNorm_eq_norm_map_one,
+      CompletelyPositiveMap.norm_mapCStarMatrix_apply_le]
     source: tauceti
     match: partial
     note: >-
-      For an algebra A with unit.
+      The last declaration gives ‖u_n‖ ≤ ‖u‖, for algebras without unit too. The
+      others are for an algebra A with unit. The inequality ‖u‖ ≤ ‖u_n‖ is not
+      among them.
     checked: 2026-12-26
 
 thm:cb-commutative-range:
@@ -6193,21 +6204,22 @@ prop:complemented-submodules:
       TauCeti.CStarSubmodule.isOrthogonallyComplemented_iff_exists_adjoint_subtypeL,
       TauCeti.CStarSubmodule.IsOrthogonallyComplemented.isClosed,
       TauCeti.CStarSubmodule.IsOrthogonallyComplemented.eq_starProjection_of_isAdjointPair_idempotent,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.range_starProjection,
+      TauCeti.CStarSubmodule.IsOrthogonallyComplemented.starProjection_orthogonal,
       TauCeti.CStarSubmodule.IsOrthogonallyComplemented.orthogonal_orthogonal]
     source: tauceti
-    match: partial
-    note: >-
-      All but the equation for the submodule F^⊥ in the last line.
+    match: same
     checked: 2026-12-26
 
 prop:kernels-ranges-adjointable:
   - decl: [TauCeti.AdjointableMap.kerSubmodule_eq_orthogonal_rangeSubmodule_adjoint,
+      TauCeti.AdjointableMap.kerSubmodule_adjoint_comp_self,
       TauCeti.AdjointableMap.topologicalClosure_rangeSubmodule_adjoint_comp_self,
       TauCeti.AdjointableMap.topologicalClosure_rangeSubmodule_abs]
     source: tauceti
-    match: partial
+    match: same
     note: >-
-      The first is the first equation in (1), and the others are (2).
+      The first two are (1), and the others are (2).
     checked: 2026-12-26
 
 thm:surjective-adjointable:
@@ -6228,9 +6240,15 @@ prop:factorisation-hilbert-module:
     checked: 2026-12-26
 
 thm:multipliers-module-operators:
-  - decl: TauCeti.AdjointableMap.multiplierStarAlgEquiv
+  - decl: [TauCeti.AdjointableMap.multiplierStarAlgEquiv,
+      TauCeti.AdjointableMap.multiplierMulOppositeStarAlgEquiv,
+      TauCeti.AdjointableMap.coe_multiplierStarAlgEquiv_fst_apply,
+      TauCeti.AdjointableMap.coe_multiplierStarAlgEquiv_snd_apply]
     source: tauceti
     match: same
+    note: >-
+      The second declaration is the case of the algebra B as a right module over
+      B, and the last two are the formulas for the isomorphism.
     checked: 2026-12-26
 
 cor:strict-topology-module-operators:
@@ -6251,12 +6269,14 @@ def:countably-generated-module:
 thm:countably-generated-module:
   - decl: [CStarModule.isCountablyGenerated_iff_exists_isStrictlyPositive,
       CStarModule.isCountablyGenerated_of_separableSpace,
-      CStarModule.isCountablyGenerated_self_iff]
+      CStarModule.isCountablyGenerated_self_iff,
+      TauCeti.CStarAlgebra.exists_isStrictlyPositive_iff_exists_seq_isIncreasingApproximateUnit]
     source: tauceti
     match: same
     note: >-
-      The condition on the algebra is that it has a strictly positive element,
-      which is equivalent by Proposition~\ref{prop:sigma-unital}.
+      The condition on the algebra is that it has a strictly positive element. By
+      the last declaration this means that a sequence is an approximate unit; see
+      also Proposition~\ref{prop:sigma-unital}.
     checked: 2026-12-26
 
 thm:finitely-generated-hilbert-module:
@@ -6273,12 +6293,16 @@ thm:finitely-generated-hilbert-module:
 
 lem:interior-tensor-form:
   - decl: [TauCeti.InteriorTensor.innerForm,
+      TauCeti.InteriorTensor.innerForm_tmul_tmul,
+      TauCeti.InteriorTensor.star_innerForm,
+      TauCeti.InteriorTensor.innerForm_coeffAction_right,
       TauCeti.InteriorTensor.innerForm_self_nonneg]
     source: tauceti
     match: partial
     note: >-
-      The form and its positivity. The quotient by the set N is taken in the
-      completion of Definition~\ref{def:interior-tensor-product}.
+      The form, its formula, its symmetry, its linearity over B, and its
+      positivity. The uniqueness is not among them. The quotient by the set N is
+      taken in the completion of Definition~\ref{def:interior-tensor-product}.
     checked: 2026-12-26
 
 def:interior-tensor-product:
@@ -6326,12 +6350,15 @@ prop:matrix-projections-sum:
       Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm,
       Matrix.IsMurrayVonNeumannEquivalent.fromBlocks,
       TauCeti.ProjectionMonoid.mk_add_of_mul_eq_zero,
+      TauCeti.ProjectionMonoid.mk_fromBlocks,
+      TauCeti.ProjectionMonoid.mk_eq_mk_iff,
       Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star]
     source: tauceti
     match: general
     note: >-
       For matrices over rings with an involution. Statement (3) is there an
-      equation between classes, and in (4) the matrix q stands in the other
+      equation between classes, which mk_fromBlocks and mk_eq_mk_iff translate
+      into an equivalence of projections. In (4) the matrix q stands in the other
       corner.
     checked: 2026-12-26
 
@@ -6370,32 +6397,49 @@ def:k-zero-cstar:
 
 prop:k-zero-unital:
   - decl: [TauCeti.UnitizationKZero.unitalEquiv,
-      TauCeti.ProjectionKZero.kZeroEquiv]
+      TauCeti.ProjectionKZero.kZeroEquiv,
+      TauCeti.UnitizationKZero.prodEquiv]
     source: tauceti
     match: partial
     note: >-
-      The first is (3), and the second is (4). For (1) see
+      The first is (3), the second is (4), and the third is (2). For (1) see
       Theorem~\ref{thm:k-zero-finite-dimensional}.
     checked: 2026-12-26
 
 prop:standard-picture-k-zero:
   - decl: [TauCeti.ProjectionKZero.exists_eq_sub_one,
       TauCeti.ProjectionKZero.of_mk_eq_of_mk_iff_exists_one,
-      TauCeti.ProjectionMonoid.instCountableOfSeparableSpace]
+      TauCeti.ProjectionMonoid.instCountableOfSeparableSpace,
+      TauCeti.ProjectionKZero.instCountableOfSeparableSpace]
     source: tauceti
     match: partial
     note: >-
       The first two are statements on K₀₀ of a ring with unit; for the algebra
-      A⁺ they are the main steps of (1) and (2). The last is (3) for V(A).
+      A⁺ they are the main steps of (1) and (2). The last two are (3) for V(A)
+      and for K₀₀(A), which is K₀(A) if A has a unit.
     checked: 2026-12-26
 
 prop:k-zero-functorial:
   - decl: [TauCeti.UnitizationKZero.map, TauCeti.UnitizationKZero.map_id,
       TauCeti.UnitizationKZero.map_comp, TauCeti.UnitizationKZero.map_zero,
+      TauCeti.UnitizationKZero.coe_map,
       TauCeti.UnitizationKZero.prodFstSndEquiv,
       TauCeti.UnitizationKZero.map_eq_add_of_orthogonal]
     source: tauceti
-    match: same
+    match: partial
+    note: >-
+      All but the last claim of (1), on algebras with unit. The declaration
+      coe_map is the formula for φ_*, on K₀(A) as a subgroup of K₀₀(A⁺).
+    checked: 2026-12-26
+
+def:homotopic-homomorphisms:
+  - decl: [NonUnitalStarAlgHom.Homotopic, TauCeti.IsContractibleCStarAlgebra,
+      TauCeti.CStarCone]
+    source: tauceti
+    match: definition
+    note: >-
+      A homotopy is there a homomorphism of A into the continuous functions from
+      [0,1] to B, and the cone is the algebra C₀((0,1], A).
     checked: 2026-12-26
 
 thm:k-zero-homotopy:
@@ -6420,9 +6464,13 @@ thm:k-zero-half-exact:
 
 def:inductive-limit-cstar:
   - decl: [TauCeti.CStarInductiveLimit, TauCeti.CStarInductiveLimit.lift,
+      TauCeti.CStarInductiveLimit.lift_of,
       TauCeti.CStarInductiveLimit.lift_unique]
     source: tauceti
     match: definition
+    note: >-
+      One inductive limit is constructed, as a completion. The other declarations
+      are its universal property.
     checked: 2026-12-26
 
 prop:inductive-limit-cstar:
@@ -6457,13 +6505,19 @@ thm:k-zero-continuous:
     checked: 2026-12-26
 
 def:k-zero-order:
+  - decl: [IsDedekindFiniteMonoid, IsStablyFiniteRing]
+    match: definition
+    note: >-
+      Finite and stably finite, with the condition that ab = 1 implies ba = 1.
+      For a C*-algebra it is equivalent to the condition on isometries: if
+      ab = 1, then b*b is invertible, and b(b*b)^(−1/2) is an isometry.
+    checked: 2026-12-26
   - decl: [TauCeti.ProjectionKZero.positiveCone, TauCeti.ProjectionKZero.scale,
       TauCeti.ProjectionKZero.orderUnit]
     source: tauceti
     match: definition
     note: >-
-      These are the cone, the scale, and the class of 1. A finite algebra is one
-      for which IsDedekindFiniteMonoid holds in Mathlib.
+      The cone, the scale, and the class of 1.
     checked: 2026-12-26
 
 prop:k-zero-order:
@@ -6499,7 +6553,11 @@ thm:k-zero-finite-dimensional:
       TauCeti.ProjectionKZero.mem_positiveCone_iff_cstarMatrixPiRankEquiv_nonneg,
       TauCeti.ProjectionKZero.cstarMatrixPiRankEquiv_orderUnit,
       TauCeti.ProjectionKZero.mem_scale_iff_cstarMatrixPiRankEquiv_mem_Icc,
-      NonUnitalStarAlgHom.cstarMatrixPiRankEquiv_map]
+      NonUnitalStarAlgHom.cstarMatrixPiRankEquiv_map,
+      NonUnitalStarAlgHom.multiplicityMatrix_apply_eq_rank_single]
     source: tauceti
     match: same
+    note: >-
+      The matrix in (2) is multiplicityMatrix there; by the last declaration its
+      entries are the ranks a_lk.
     checked: 2026-12-26

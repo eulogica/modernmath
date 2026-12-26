@@ -218,13 +218,17 @@ found in the early 1980s in independent works of Wittstock, Haagerup, and Paulse
 {cite}`Pisier2020`). The factorisation and the extension theorems that belong to it are not
 treated here.
 
-Paulsen credits {prf:ref}`thm-smith-completely-bounded` to Smith (Chapter 8, Notes of
-{cite}`Paulsen2002`). His own proof goes through a positive functional on the matrices over an
-operator system; the proof given here uses only vectors in $\mathbb{C}^k$. The transposition on an
-infinite-dimensional Hilbert space is Paulsen's first example of a bounded map that is not
-completely bounded (Chapter 1, pp. 5–6 of {cite}`Paulsen2002`). Paulsen and Pisier define the
-completely bounded maps on operator spaces, that is, on linear subspaces of C*-algebras with the
-norms of the matrices over them. The page treats only maps that are defined on C*-algebras.
+Smith proved {prf:ref}`thm-smith-completely-bounded` for C*-algebras with unit (Theorem 2.10 of
+{cite}`Smith1983`), and Paulsen credits it to him (Chapter 8, Notes of {cite}`Paulsen2002`). Smith
+reports that Loebl had conjectured it (p. 163 of {cite}`Smith1983`). The proof given here is in
+substance the one of Smith: vectors are moved into $n$ coordinates, and one takes the
+corresponding corner of the matrix. Paulsen proves the theorem for maps on operator spaces, with a
+positive functional on the matrices over an operator system (Proposition 8.11 of
+{cite}`Paulsen2002`). The transposition on an infinite-dimensional Hilbert space is Paulsen's
+first example of a bounded map that is not completely bounded (Chapter 1, pp. 5–6 of
+{cite}`Paulsen2002`). Paulsen and Pisier define the completely bounded maps on operator spaces,
+that is, on linear subspaces of C*-algebras with the norms of the matrices over them. The page
+treats only maps that are defined on C*-algebras.
 
 % formalisation-note
 

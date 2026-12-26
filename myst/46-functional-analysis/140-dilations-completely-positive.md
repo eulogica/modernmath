@@ -5,8 +5,8 @@ By Stinespring's theorem a completely positive map of a C*-algebra into $B(H)$ i
 $\pi$. If the space of $\pi$ is as small as possible, then the map determines $\pi$ and $V$ up to exactly one unitary operator, and the
 commutant of $\pi$ describes all completely positive maps that lie below the given one. For a completely positive map of norm at most $1$
 the elements at which the Kadison–Schwarz inequality is an equation form a C*-subalgebra, on which the map is multiplicative. It follows
-that a positive projection onto a C*-subalgebra is completely positive if and only if it is linear over the subalgebra. For maps between
-algebras of matrices, complete positivity is the positivity of a single matrix.
+that a positive projection onto a C*-subalgebra is linear over the subalgebra if and only if it is completely positive and has norm at most
+$1$. For maps between algebras of matrices, complete positivity is the positivity of a single matrix.
 
 This page contains the following statements.
 
@@ -412,13 +412,14 @@ $V\neq0$ (Corollary 1.4.3 of {cite}`Arveson1969`). {prf:ref}`cor-order-interval-
 case of the identity of $B(H)$.
 
 Paulsen credits the theorem on the multiplicative domain and the corollary on linearity over a
-subalgebra to Choi (Chapter 3, Notes of {cite}`Paulsen2002`). His proof applies the
-Kadison–Schwarz inequality to matrices of size two and uses that the map is $4$-positive; the
-proof given here, with the Cauchy–Schwarz inequality for a form, needs only the inequality itself.
-The book of Pisier states the theorem for completely positive maps of norm at most $1$ without
-units (Theorem 5.1 of {cite}`Pisier2020`). The equivalence of complete positivity with the
-positivity of the matrix $C_u$ is attributed by Paulsen to Arveson and Choi, and the form
-$\sum_kV_k^*aV_k$ to Choi (Chapter 3, Notes, and Chapter 4, Notes of {cite}`Paulsen2002`).
+subalgebra to a paper of Choi (Chapter 3, Notes of {cite}`Paulsen2002`) {cite:p}`Choi1974`.
+Paulsen's proof applies the Kadison–Schwarz inequality to matrices of size two and uses that the
+map is $4$-positive; the proof given here, with the Cauchy–Schwarz inequality for a form, needs
+only the inequality itself. The book of Pisier states the theorem for completely positive maps of
+norm at most $1$ without units (Theorem 5.1 of {cite}`Pisier2020`). The equivalence of complete
+positivity with the positivity of the matrix $C_u$ is attributed by Paulsen to Arveson and Choi,
+and the form $\sum_kV_k^*aV_k$ to Choi (Chapter 3, Notes, and Chapter 4, Notes of
+{cite}`Paulsen2002`) {cite:p}`Choi1975`.
 
 For conditional expectations, Blackadar takes complete positivity, the norm, and the linearity
 over the subalgebra as the definition, and proves the theorem of Tomiyama that every projection of
