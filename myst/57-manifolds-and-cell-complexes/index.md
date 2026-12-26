@@ -12,7 +12,8 @@ covering maps, with the action of the fundamental group on the fibres, and the
 [covering maps that come from group actions](#sec-deck-transformations), with deck transformations and the fundamental
 groups of orbit spaces. In the sub-area 57Nxx Topological manifolds they treat [orientations, fundamental classes, degrees of maps, and
 connected sums](#sec-orientations-and-fundamental-classes), the [simplicial volume](#sec-simplicial-volume) of closed manifolds, and
-[hyperbolic manifolds](#sec-hyperbolic-manifolds) as quotients of hyperbolic space by discrete groups.
+[hyperbolic manifolds](#sec-hyperbolic-manifolds) as quotients of hyperbolic space by discrete groups of isometries that
+act freely.
 In the sub-area 57Kxx Low-dimensional topology in specific dimensions they treat the [rigidity and the volume of hyperbolic
 manifolds](#sec-hyperbolic-rigidity-volume).
 In the sub-area 57Qxx PL-topology they treat [relative CW complexes](#sec-relative-cw-complexes), with their

@@ -1,7 +1,7 @@
 (sec-linear-recurrences)=
 # Linear recurrence sequences
 
-A linear recurrence sequence is a sequence in which each term, from some fixed index onward, is a linear combination, with fixed coefficients, of a fixed number of the terms before it. The sequence given by $u(0)=0$, $u(1)=1$, and $u(n+2)=u(n+1)+u(n)$ is the sequence of Fibonacci numbers.
+A linear recurrence sequence is a sequence in which each term, from some fixed index onward, is a linear combination, with fixed coefficients, of a fixed number of the terms immediately before it. The sequence given by $u(0)=0$, $u(1)=1$, and $u(n+2)=u(n+1)+u(n)$ is the sequence of Fibonacci numbers.
 
 Over a commutative semiring there is exactly one solution with given initial values ({prf:ref}`thm-linear-recurrence-unique`), and the solutions form a free semimodule of rank equal to the order. When the coefficients lie in a field, that rank is the dimension of the solution space ({prf:ref}`thm-linear-recurrence-dimension`). Over a commutative ring, a geometric sequence $n\mapsto q^n$ is a solution if and only if $q$ is a root of the characteristic polynomial ({prf:ref}`thm-geometric-solution-root`).
 
