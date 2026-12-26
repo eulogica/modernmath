@@ -138544,6 +138544,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.condVar",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:conditional-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:law-of-total-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condVar_of_ae_eq_zero_or_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/TwoValued.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:law-of-total-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.cond_apply",
   "source": "mathlib",
   "file": "Mathlib/Probability/ConditionalProbability.lean",
@@ -139318,6 +139357,19 @@
   "line": 231,
   "labels": [
    "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_condVar_add_variance_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:law-of-total-variance"
   ],
   "sha256": null,
   "group": 2,

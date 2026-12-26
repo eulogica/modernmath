@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16087 | 4913 | 0 | 21000 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16091 | 4913 | 0 | 21004 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -10614,6 +10614,9 @@ group.
 | `ProbabilityTheory.condIndep_iSup_of_disjoint` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 566 | `thm:conditional-independence-pi-systems` | Mathlib |  |
 | `ProbabilityTheory.condIndep_of_condIndep_of_le_left` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 459 | `prop:rules-for-conditional-independence` | Mathlib |  |
 | `ProbabilityTheory.condIndep_of_condIndep_of_le_right` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 466 | `prop:rules-for-conditional-independence` | Mathlib |  |
+| `ProbabilityTheory.condVar` | Mathlib | def | `Mathlib/Probability/CondVar.lean`, line 41 | `def:conditional-variance` | Mathlib |  |
+| `ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp` | Mathlib | lemma | `Mathlib/Probability/CondVar.lean`, line 109 | `thm:law-of-total-variance` | Mathlib |  |
+| `ProbabilityTheory.condVar_of_ae_eq_zero_or_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/TwoValued.lean`, line 57 | `thm:law-of-total-variance` | Mathlib |  |
 | `ProbabilityTheory.cond_apply` | Mathlib | theorem | `Mathlib/Probability/ConditionalProbability.lean`, line 214 | `def:conditional-probability` | Mathlib |  |
 | `ProbabilityTheory.cond_eq_inv_mul_cond_mul` | Mathlib | theorem | `Mathlib/Probability/ConditionalProbability.lean`, line 273 | `prop:total-probability-bayes` | Mathlib |  |
 | `ProbabilityTheory.convex_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 121 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
@@ -10674,6 +10677,7 @@ group.
 | `ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 462 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.integral_cauchyPDFReal_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Cauchy.lean`, line 95 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
 | `ProbabilityTheory.integral_compProd` | Mathlib | theorem | `Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean`, line 231 | `thm:products-of-kernels` | Mathlib |  |
+| `ProbabilityTheory.integral_condVar_add_variance_condExp` | Mathlib | lemma | `Mathlib/Probability/CondVar.lean`, line 136 | `thm:law-of-total-variance` | Mathlib |  |
 | `ProbabilityTheory.integral_id_gaussianReal` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 537 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.integral_id_multivariateGaussian` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Multivariate.lean`, line 188 | `thm:multivariate-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.integral_of_hasLaw_binomial` | Mathlib | theorem | `Mathlib/Probability/Distributions/Binomial.lean`, line 185 | `thm:binomial-distribution` | Mathlib |  |

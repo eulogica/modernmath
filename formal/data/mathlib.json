@@ -85470,6 +85470,30 @@
    "start": 466,
    "kind": "theorem"
   },
+  "ProbabilityTheory.condVar": {
+   "file": "Mathlib/Probability/CondVar.lean",
+   "module": "Mathlib.Probability.CondVar",
+   "line": 41,
+   "end": 41,
+   "start": 36,
+   "kind": "def"
+  },
+  "ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp": {
+   "file": "Mathlib/Probability/CondVar.lean",
+   "module": "Mathlib.Probability.CondVar",
+   "line": 109,
+   "end": 127,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.condVar_of_ae_eq_zero_or_one": {
+   "file": "Mathlib/Probability/Distributions/TwoValued.lean",
+   "module": "Mathlib.Probability.Distributions.TwoValued",
+   "line": 57,
+   "end": 89,
+   "start": 55,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.cond_apply": {
    "file": "Mathlib/Probability/ConditionalProbability.lean",
    "module": "Mathlib.Probability.ConditionalProbability",
@@ -85956,6 +85980,14 @@
    "end": 255,
    "start": 231,
    "kind": "theorem"
+  },
+  "ProbabilityTheory.integral_condVar_add_variance_condExp": {
+   "file": "Mathlib/Probability/CondVar.lean",
+   "module": "Mathlib.Probability.CondVar",
+   "line": 136,
+   "end": 147,
+   "start": 135,
+   "kind": "lemma"
   },
   "ProbabilityTheory.integral_id_gaussianReal": {
    "file": "Mathlib/Probability/Distributions/Gaussian/Real.lean",
