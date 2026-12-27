@@ -5,50 +5,34 @@ description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with doubl
 (sec-about-combinatorics)=
 # Combinatorics
 
-This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 05Axx Enumerative combinatorics,
-[double counting](#sec-double-counting), the [inclusion–exclusion principle](#sec-inclusion-exclusion),
-[derangements](#sec-derangements), [Stirling numbers](#sec-stirling-numbers), [Bell numbers](#sec-bell-numbers) and partitions of
-sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
-[Schröder numbers](#sec-schroeder-numbers), [compositions of integers](#sec-integer-compositions),
-[partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem,
-[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem), and [Young diagrams](#sec-young-diagrams); in the sub-area 05Bxx Designs and configurations,
-[matroids](#sec-matroids) on finite and infinite sets, their [duality and minors](#sec-matroid-duality-minors),
-[closures and flats](#sec-matroid-closure), [circuits](#sec-matroid-circuits), the [rank function](#sec-matroid-rank),
-[loops, preimages, and direct sums](#sec-matroid-loops-sums),
-[incidence systems and block designs](#sec-incidence-systems-and-designs), [projective planes](#sec-projective-planes) with the
-De Bruijn–Erdős theorem on points and lines, and [tiles and tilings](#sec-tiles-and-tilings); in the sub-area 05Cxx Graph theory,
-[graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
-[walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
-[connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
-[trees and forests](#sec-trees-and-forests), [distances in graphs](#sec-distance-in-graphs),
-[cliques, independent sets, and vertex covers](#sec-cliques-and-independent-sets),
-[colourings of graphs](#sec-graph-colourings), [matchings](#sec-matchings-and-tutte-theorem) with Tutte's theorem,
-extremal graph theory with [Turán's theorem](#sec-turan-theorem), the
-[Andrásfai–Erdős–Sós theorem](#sec-andrasfai-erdos-sos-theorem), the [Erdős–Stone theorem](#sec-erdos-stone-theorem), the
-[Zarankiewicz problem](#sec-zarankiewicz-problem), [Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma), the
-[triangle removal lemma](#sec-triangle-removal-lemma), [quivers and directed graphs](#sec-quivers), their
-[paths and free categories](#sec-paths-in-quivers), [connected and strongly connected quivers](#sec-connected-quivers),
-[arborescences](#sec-arborescences), [coverings of quivers and Schreier graphs](#sec-coverings-of-quivers), the
-[digraphs of nonnegative matrices](#sec-digraphs-of-matrices), [multigraphs](#sec-multigraphs),
-[edge cuts and bonds](#sec-edge-cuts-and-bonds), [hypergraphs](#sec-hypergraphs),
-[Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
-sets, trees, and sequences of finite sets, and the [ends of infinite graphs](#sec-graph-ends); in the sub-area 05Dxx Extremal combinatorics,
-[Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
-the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
-progressions, [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
-principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, the
-[pigeonhole principle](#sec-pigeonhole-principle), extremal set theory with
-[Sperner's theorem](#sec-sperner-theorem) on antichains, the
-[Kruskal–Katona theorem](#sec-kruskal-katona-theorem) on shadows,
-[intersecting families](#sec-intersecting-families) and correlation inequalities, and the
-[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension), and the
-[combinatorial Nullstellensatz](#sec-combinatorial-nullstellensatz); and, in the sub-area 05Exx Algebraic combinatorics,
-[semistandard Young tableaux](#sec-semistandard-tableaux). Permanent tags assigned in this area begin with L.
+This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/05-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with L.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area with
-its sub-areas and subjects. The graphs in which every edge has an inverse edge and the
+* [05Axx Enumerative combinatorics](https://modernmath.com/msc/05Axx/): double counting
+  and the inclusion–exclusion principle, derangements, Stirling, Bell, Catalan, and
+  Schröder numbers, compositions and partitions of integers, Euler's pentagonal number
+  theorem, and Young diagrams.
+* [05Bxx Designs and configurations](https://modernmath.com/msc/05Bxx/): incidence
+  systems and block designs, projective planes, matroids with their duality, minors,
+  closure, circuits, and rank, and tilings.
+* [05Cxx Graph theory](https://modernmath.com/msc/05Cxx/): graphs and their degrees,
+  paths, connectedness, Eulerian trails, trees, distances, cliques, colourings, and
+  matchings; extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
+  quivers and directed graphs; Borel colourings and quasi-kernels, and oriented
+  colourings and continuous homomorphisms of the graphs of lattice actions; multigraphs
+  and hypergraphs; and infinite graphs, with Kőnig's infinity lemma and ends.
+* [05Dxx Extremal combinatorics](https://modernmath.com/msc/05Dxx/): extremal set theory
+  with Sperner's theorem, the Kruskal–Katona theorem, intersecting families, and the
+  Vapnik–Chervonenkis dimension; Ramsey theory with Hindman's theorem and the
+  Hales–Jewett theorem; Hall's marriage theorem, the combinatorial Nullstellensatz, and
+  the pigeonhole principle.
+* [05Exx Algebraic combinatorics](https://modernmath.com/msc/05Exx/): semistandard Young
+  tableaux and the Kostka numbers.
+
+The graphs in which every edge has an inverse edge and the
 trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
 finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
@@ -56,8 +40,6 @@ finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of gene
 inclusion and exclusion, is treated in the area of ordered sets. The
 [semigroups of ultrafilters](#sec-ultrafilter-semigroups) that are used for Hindman's theorem are
 treated in the area of topological groups.
-
-How much of a directed graph can one reach from an independent set in two steps ([](#sec-outward-quasi-kernels))? On a standard Borel space one must also choose the set or colouring measurably ([](#sec-borel-kernels-and-colourings)). For lattice actions we treat oriented colourings ([](#sec-oriented-lattice-colourings)) and continuous homomorphisms ([](#sec-lattice-graph-homomorphisms)). [](#sec-borel-edge-colourings) concerns colours on edges.
 
 ```{toctree}
 :maxdepth: 1

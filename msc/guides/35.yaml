@@ -1,0 +1,279 @@
+# The reading guides of the area 35-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+35-XX:
+  title: Partial differential equations
+  topics: elliptic equations, maximum principles, and regularity
+  description: >-
+    An introduction to elliptic partial differential equations: weak solutions, maximum
+    principles, regularity, and the Dirichlet and Neumann problems.
+  about:
+    - >-
+      The pages of this area treat linear elliptic equations of second order, such as the
+      equation of Laplace and Poisson with variable coefficients. The
+      [Dirichlet problem](35-partial-differential-equations/01-dirichlet-problem) asks for a
+      solution of such an equation in an open set with given values on the boundary. In its
+      weak form it is solved by methods of functional analysis.
+    - >-
+      The [regularity](35-partial-differential-equations/02-interior-regularity) of the weak
+      solutions is a question of its own: they have as many derivatives as the coefficients
+      and the data allow, and they are
+      [Hölder continuous](35-partial-differential-equations/09-holder-continuity-weak-solutions)
+      even if the coefficients are only bounded and measurable.
+      [Maximum principles](35-partial-differential-equations/04-classical-maximum-principles)
+      and [Schauder estimates](35-partial-differential-equations/13-schauder-estimates) bound
+      the solutions by the data.
+35Axx:
+  title: General topics in partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    General topics in partial differential equations: the sub-area 35Axx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for general methods for partial differential equations: existence and
+      uniqueness, fundamental solutions, variational and topological methods, characteristics,
+      transforms, inequalities, and microlocal analysis.
+35Bxx:
+  title: Qualitative properties of solutions to partial differential equations
+  topics: maximum principles, Hölder continuity, and Harnack's inequality
+  description: >-
+    Properties of solutions of elliptic equations: maximum principles, Harnack's inequality,
+    Hölder continuity, and Schauder estimates, and where to start.
+  about:
+    - >-
+      A [maximum principle](35-partial-differential-equations/04-classical-maximum-principles)
+      says that a solution of an elliptic equation has its maximum on the boundary. For
+      [weak solutions](35-partial-differential-equations/05-maximum-principle-weak-solutions),
+      which need not have second derivatives, the principle has another proof, and the
+      [Aleksandrov–Bakelman–Pucci estimate](35-partial-differential-equations/06-aleksandrov-bakelman-pucci)
+      extends it by an integral of the right-hand side.
+    - >-
+      Weak solutions of equations in divergence form are
+      [Hölder continuous](35-partial-differential-equations/09-holder-continuity-weak-solutions),
+      even if the coefficients are only bounded and measurable, and by
+      [Harnack's inequality](35-partial-differential-equations/10-harnack-inequality-weak-solutions)
+      the values of a solution at two points of a ball are comparable if it is nonnegative on
+      a larger ball. If the coefficients are Hölder continuous, the
+      [Schauder estimates](35-partial-differential-equations/13-schauder-estimates) bound the
+      second derivatives.
+    - >-
+      This sub-area is also for symmetries, periodic and positive solutions, perturbations,
+      homogenization, bifurcations, stability, asymptotic behaviour, attractors, and blow-up.
+  start:
+    - heading: Maximum principles
+      entries:
+        - entry: 35-partial-differential-equations/04-classical-maximum-principles
+          text: Classical solutions
+          about: The weak and the strong maximum principle.
+        - entry: 35-partial-differential-equations/05-maximum-principle-weak-solutions
+          text: Weak solutions
+          about: The principle without second derivatives.
+        - entry: 35-partial-differential-equations/06-aleksandrov-bakelman-pucci
+          text: The Aleksandrov–Bakelman–Pucci estimate
+          about: A bound by an integral of the data.
+    - heading: Continuity and derivatives
+      entries:
+        - entry: 35-partial-differential-equations/09-holder-continuity-weak-solutions
+          text: Hölder continuity of weak solutions
+          about: Regularity with bounded measurable coefficients.
+        - entry: 35-partial-differential-equations/10-harnack-inequality-weak-solutions
+          text: Harnack's inequality
+          about: The values of nonnegative solutions are comparable.
+        - entry: 35-partial-differential-equations/13-schauder-estimates
+          text: Schauder estimates
+          about: Bounds for the second derivatives.
+35Cxx:
+  title: Representations of solutions to partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Representations of solutions to partial differential equations: the sub-area 35Cxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for formulas for solutions of partial differential equations: solutions
+      in closed form, self-similar solutions, travelling waves and solitons, series, integral
+      representations, and asymptotic expansions.
+35Dxx:
+  title: Generalized solutions to partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Generalized solutions of partial differential equations: weak, strong, and viscosity
+    solutions: the sub-area 35Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for generalized solutions of partial differential equations: weak,
+      strong, and viscosity solutions.
+    - >-
+      [Weak solutions of elliptic equations](35-partial-differential-equations/01-dirichlet-problem)
+      are treated in the sub-area [35Jxx](35Jxx).
+35Exx:
+  title: Partial differential equations and systems of partial differential equations with constant coefficients
+  topics: MSC2020 subjects
+  description: >-
+    Partial differential equations and systems of partial differential equations with constant
+    coefficients: the sub-area 35Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for partial differential equations with constant coefficients:
+      fundamental solutions, convexity, and initial value problems.
+35Fxx:
+  title: General first-order partial differential equations and systems of first-order partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    General first-order partial differential equations and systems of first-order partial
+    differential equations: the sub-area 35Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for first-order partial differential equations and systems, linear and
+      nonlinear, with their initial and boundary value problems, and Hamilton–Jacobi
+      equations.
+35Gxx:
+  title: General higher-order partial differential equations and systems of higher-order partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    General higher-order partial differential equations and systems of higher-order partial
+    differential equations: the sub-area 35Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for partial differential equations and systems of higher order, linear
+      and nonlinear, with their initial and boundary value problems.
+35Hxx:
+  title: Close-to-elliptic equations
+  topics: MSC2020 subjects
+  description: >-
+    Equations that are close to elliptic ones: hypoelliptic, subelliptic, and quasielliptic
+    equations: the sub-area 35Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for equations that are close to elliptic ones: hypoelliptic,
+      subelliptic, and quasielliptic equations.
+35Jxx:
+  title: Elliptic equations and elliptic systems
+  topics: the Dirichlet and Neumann problems, and regularity
+  description: >-
+    Elliptic equations: the Dirichlet and Neumann problems, regularity in the interior and at
+    the boundary, and the Fredholm alternative, and where to start.
+  about:
+    - >-
+      The [Dirichlet problem](35-partial-differential-equations/01-dirichlet-problem)
+      prescribes the values of a solution on the boundary, and the
+      [Neumann problem](35-partial-differential-equations/07-neumann-problem) its derivative
+      in the direction of the normal. In the weak form of these problems the solution is
+      sought in a [Sobolev space](46-functional-analysis/97-sobolev-spaces), and only its
+      derivatives of first order are used.
+    - >-
+      If the coefficients and the right-hand side are regular, the weak solution is regular
+      [in the interior](35-partial-differential-equations/02-interior-regularity), and also
+      [up to the boundary](35-partial-differential-equations/03-boundary-regularity) if the
+      boundary is regular. The
+      [Fredholm alternative](35-partial-differential-equations/08-elliptic-fredholm-alternative)
+      says when the problem is solvable if the homogeneous problem has solutions other than
+      zero. With Hölder continuous data there are
+      [classical solutions](35-partial-differential-equations/14-dirichlet-problem-holder-spaces).
+  start:
+    - heading: Boundary value problems
+      entries:
+        - entry: 35-partial-differential-equations/01-dirichlet-problem
+          text: The Dirichlet problem
+          about: Weak solutions with given boundary values.
+        - entry: 35-partial-differential-equations/07-neumann-problem
+          text: The Neumann problem
+          about: Given normal derivatives, and mixed conditions.
+        - entry: 35-partial-differential-equations/08-elliptic-fredholm-alternative
+          text: The Fredholm alternative
+          about: When the problem has a solution.
+        - entry: 35-partial-differential-equations/14-dirichlet-problem-holder-spaces
+          text: The Dirichlet problem in Hölder spaces
+          about: Classical solutions.
+    - heading: Regularity
+      entries:
+        - entry: 35-partial-differential-equations/02-interior-regularity
+          text: Interior regularity
+          about: Weak solutions with more derivatives.
+        - entry: 35-partial-differential-equations/03-boundary-regularity
+          text: Regularity up to the boundary
+          about: The part of the boundary in it.
+35Kxx:
+  title: Parabolic equations and parabolic systems
+  topics: heat equation, parabolic equations, and reaction–diffusion equations
+  description: >-
+    The heat equation, parabolic problems, and reaction–diffusion equations: the sub-area
+    35Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for parabolic equations and systems: the heat equation and its kernel,
+      initial and boundary value problems, and semilinear, quasilinear, degenerate, and
+      reaction–diffusion equations.
+35Lxx:
+  title: Hyperbolic equations and hyperbolic systems
+  topics: wave equation, hyperbolic systems, and conservation laws
+  description: >-
+    The wave equation, hyperbolic systems, conservation laws, and shocks: the sub-area 35Lxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for hyperbolic equations and systems: the wave equation, initial and
+      boundary value problems, conservation laws, shocks, and nonlinear hyperbolic equations.
+35Mxx:
+  title: Partial differential equations of mixed type and mixed-type systems of partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Partial differential equations of mixed type, with their initial and boundary value
+    problems: the sub-area 35Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for partial differential equations of mixed type, with their initial
+      and boundary value problems.
+35Nxx:
+  title: Overdetermined problems for partial differential equations and systems of partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Overdetermined systems of partial differential equations, and ∂-Neumann problems: the
+    sub-area 35Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for overdetermined systems of partial differential equations, and
+      \(\overline\partial\)-Neumann problems.
+35Pxx:
+  title: Spectral theory and eigenvalue problems for partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Spectral theory and eigenvalue problems for partial differential equations: the sub-area
+    35Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the spectral theory of partial differential operators: eigenvalues
+      and eigenfunctions, their estimates and distribution, scattering, and nonlinear
+      eigenvalue problems.
+35Qxx:
+  title: Partial differential equations of mathematical physics and other areas of application
+  topics: Navier–Stokes, Schrödinger, Boltzmann, and Einstein equations
+  description: >-
+    The Navier–Stokes, Boltzmann, Schrödinger, Maxwell, and Einstein equations: the sub-area
+    35Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the partial differential equations of mathematical physics and of
+      other sciences, among them the Navier–Stokes equations, the Boltzmann equation, the
+      Schrödinger equation, the Korteweg–de Vries equation, the Maxwell equations, and the
+      Einstein equations.
+35Rxx:
+  title: Miscellaneous topics in partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Miscellaneous topics in partial differential equations: the sub-area 35Rxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for other topics on partial differential equations: equations on
+      manifolds, graphs, and groups, with measures, with delay, or of fractional order,
+      inverse and ill-posed problems, free boundary problems, and stochastic equations.
+35Sxx:
+  title: Pseudodifferential operators and other generalizations of partial differential operators
+  topics: MSC2020 subjects
+  description: >-
+    Pseudodifferential, Fourier integral, and paradifferential operators applied to partial
+    differential equations: the sub-area 35Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for pseudodifferential, Fourier integral, and paradifferential
+      operators applied to partial differential equations.

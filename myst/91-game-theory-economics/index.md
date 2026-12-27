@@ -5,13 +5,32 @@ description: "Game theory, economics, finance, and other social and behavioral s
 (sec-about-game-theory-economics)=
 # Game theory, economics, finance, and other social and behavioral sciences
 
-This area of [ModernMath](#sec-modernmath) is the area 91-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZH.
+This area of [ModernMath](#sec-modernmath) is the area 91-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/91-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZH.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/91-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
+* [91Axx Game theory](https://modernmath.com/msc/91Axx/): games with two and with more
+  players, noncooperative and cooperative games, equilibria, stochastic, repeated,
+  evolutionary, and differential games, incomplete information, and combinatorial and
+  algorithmic game theory.
+* [91Bxx Mathematical economics](https://modernmath.com/msc/91Bxx/): decision theory and
+  preferences, voting and social choice, utility, markets and auctions, production,
+  general equilibrium, growth, macroeconomic models, and matching.
+* [91Cxx Social and behavioral sciences: general topics](https://modernmath.com/msc/91Cxx/):
+  measurement, scaling, and clustering.
+* [91Dxx Mathematical sociology (including anthropology)](https://modernmath.com/msc/91Dxx/):
+  models of societies, social learning, geography and demography, and social networks.
+* [91Exx Mathematical psychology](https://modernmath.com/msc/91Exx/): cognition,
+  perception, memory and learning, and measurement.
+* [91Fxx Other social and behavioral sciences (mathematical treatment)](https://modernmath.com/msc/91Fxx/):
+  the mathematical treatment of history, political science, and linguistics.
+* [91Gxx Actuarial science and mathematical finance](https://modernmath.com/msc/91Gxx/):
+  insurance, portfolios, financial markets, derivative securities, interest rates,
+  credit risk, financial networks, corporate finance, and risk measures.
+
+The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
 
 ```{toctree}

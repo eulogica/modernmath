@@ -5,16 +5,33 @@ description: "Calculus of variations and optimal control, the area 49-XX of MSC2
 (sec-about-calculus-of-variations)=
 # Calculus of variations and optimal control; optimization
 
-This area of [ModernMath](#sec-modernmath) is the area 49-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the
-sub-area 49Jxx Existence theories in calculus of variations and optimal control, [the direct method](#sec-direct-method), by which functionals on
-Banach spaces and integrals on Sobolev spaces are shown to have minima, and [variational inequalities](#sec-variational-inequalities), the
-conditions that the minima satisfy. Permanent tags assigned in this area begin
-with Z9.
+This area of [ModernMath](#sec-modernmath) is the area 49-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/49-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z9.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/49-XX/) shows the area with
-its sub-areas and subjects. The functions among which one
+* [49Jxx Existence theories in calculus of variations and optimal control](https://modernmath.com/msc/49Jxx/):
+  the direct method in the calculus of variations, and variational inequalities.
+* [49Kxx Optimality conditions](https://modernmath.com/msc/49Kxx/): the conditions that
+  are satisfied at an optimum, for free problems, for optimal control, and for minimax
+  problems, and the sensitivity of the solutions.
+* [49Lxx Hamilton-Jacobi theories](https://modernmath.com/msc/49Lxx/): Hamilton–Jacobi
+  equations in optimal control and differential games, dynamic programming, and
+  viscosity solutions.
+* [49Mxx Numerical methods in optimal control](https://modernmath.com/msc/49Mxx/):
+  Newton-type methods, relaxation, discrete approximations, decomposition, duality, and
+  nonlinear programming.
+* [49Nxx Miscellaneous topics in calculus of variations and optimal control](https://modernmath.com/msc/49Nxx/):
+  linear-quadratic problems, duality, periodic and impulsive control, incomplete
+  information, feedback, regularity, differential games, and mean field games.
+* [49Qxx Manifolds and measure-geometric topics](https://modernmath.com/msc/49Qxx/):
+  minimal surfaces, the optimization of shapes, geometric measure theory with currents,
+  and optimal transportation.
+* [49Rxx Variational methods for eigenvalues of operators](https://modernmath.com/msc/49Rxx/).
+* [49Sxx Variational principles of physics](https://modernmath.com/msc/49Sxx/).
+
+The functions among which one
 minimises belong to [Sobolev spaces](#sec-sobolev-spaces), in the area of functional analysis, and the results are applied to
 elliptic equations in [](#sec-dirichlet-problem), in the area of partial differential equations.
 

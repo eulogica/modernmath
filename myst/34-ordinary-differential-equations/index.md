@@ -5,17 +5,44 @@ description: "Ordinary differential equations, the area 34-XX of MSC2020 in Mode
 (sec-about-ordinary-differential-equations)=
 # Ordinary differential equations
 
-This area of [ModernMath](#sec-modernmath) is the area 34-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z2.
+This area of [ModernMath](#sec-modernmath) is the area 34-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/34-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z2.
 
-Its pages treat local integral curves of time-dependent vector fields. In the sub-area 34Axx, the Picard–Lindelöf theorem gives a local integral curve on a real Banach space, uniqueness under a Lipschitz condition, and Lipschitz dependence on the initial value ([the Picard–Lindelöf theorem](#sec-picard-lindelof)); Grönwall's inequality bounds the norm of a curve whose right derivative has norm at most a linear function of the norm of the curve ([Grönwall's inequality](#sec-gronwall)).
+* [34Axx General theory for ordinary differential equations](https://modernmath.com/msc/34Axx/):
+  the Picard–Lindelöf theorem on integral curves of time-dependent vector fields, and
+  Grönwall's inequality.
+* [34Bxx Boundary value problems for ordinary differential equations](https://modernmath.com/msc/34Bxx/):
+  linear and nonlinear problems, eigenvalue problems, Sturm–Liouville and Weyl theory,
+  Green's functions, and problems on graphs.
+* [34Cxx Qualitative theory for ordinary differential equations](https://modernmath.com/msc/34Cxx/):
+  singular points and limit cycles, oscillation, periodic solutions, normal forms,
+  bifurcation, chaotic systems, averaging, and invariant manifolds.
+* [34Dxx Stability theory for ordinary differential equations](https://modernmath.com/msc/34Dxx/):
+  asymptotic properties, Lyapunov exponents, dichotomies, perturbations, structural
+  stability, and attractors.
+* [34Exx Asymptotic theory for ordinary differential equations](https://modernmath.com/msc/34Exx/):
+  asymptotic expansions, perturbations, multiple scales, canard solutions, and turning
+  points.
+* [34Fxx Ordinary differential equations and systems with randomness](https://modernmath.com/msc/34Fxx/):
+  ordinary differential equations with randomness, their bifurcations, and resonance.
+* [34Gxx Differential equations in abstract spaces](https://modernmath.com/msc/34Gxx/):
+  linear and nonlinear equations, and evolution inclusions.
+* [34Hxx Control problems involving ordinary differential equations](https://modernmath.com/msc/34Hxx/):
+  control of chaos and of bifurcations, and stabilization.
+* [34Kxx Functional-differential equations (including equations with delayed, advanced or state-dependent argument)](https://modernmath.com/msc/34Kxx/):
+  general theory, stability, oscillation, periodic solutions, bifurcation, and control.
+* [34Lxx Ordinary differential operators](https://modernmath.com/msc/34Lxx/): spectral
+  theory, eigenvalues and eigenfunctions, scattering, and particular operators such as
+  Schrödinger and Dirac operators.
+* [34Mxx Ordinary differential equations in the complex domain](https://modernmath.com/msc/34Mxx/):
+  meromorphic solutions, singularities and monodromy, Stokes phenomena, the
+  Riemann–Hilbert problem, and Painlevé equations.
+* [34Nxx Dynamic equations on time scales or measure chains](https://modernmath.com/msc/34Nxx/).
 
 **Conventions.** On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of {prf:ref}`def-normed-space`, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in {prf:ref}`def-integral-curve`. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
-
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/34-XX/) shows the area with
-its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1
