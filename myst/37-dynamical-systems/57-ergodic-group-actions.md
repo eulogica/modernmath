@@ -7,8 +7,8 @@ translations $x\mapsto x+q$. This action is ergodic for Lebesgue measure: a meas
 null set or the complement of a null set. But no single translation of the line is ergodic. So a group can act ergodically without
 containing an ergodic element.
 
-This page contains, as its main results, the theorems that a measurable function with values in a standard Borel space is equal almost
-everywhere to an invariant function if it is invariant up to null sets, for an action of a countable group by measurable maps
+This page contains, as its main results, the theorems that a measurable function with values in a countably separated measurable space is
+equal almost everywhere to an invariant function if it is invariant up to null sets, for an action of a countable group by measurable maps
 ({prf:ref}`thm-almost-invariant-functions-of-countable-semigroups`) and for a measurable action of a locally compact group with a countable
 base and a $\sigma$-finite measure ({prf:ref}`thm-almost-invariant-functions-of-measurable-groups`), so that the ergodicity of these actions
 can be tested on the invariant sets ({prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`); the theorem that a transitive measurable
@@ -29,12 +29,14 @@ action are constant almost everywhere ({prf:ref}`thm-invariant-functions-of-ergo
 with a finite ergodic one ({prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` and
 {prf:ref}`cor-ergodic-measures-of-actions-are-singular`); the theorem that the finite ergodic measures are the extreme points of the sets of
 the invariant measures with a given finite total mass ({prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points`); images of ergodic
-measures ({prf:ref}`prop-factors-of-ergodic-actions`); the continuity of the preimages of a set in measure
+measures ({prf:ref}`prop-factors-of-ergodic-actions`); the elements that preserve a finite measure
+({prf:ref}`prop-elements-that-preserve-a-finite-measure`); the continuity of the preimages of a set in measure
 ({prf:ref}`lem-continuity-of-preimages-in-measure`) and the sets that are invariant under a dense set of elements
 ({prf:ref}`thm-sets-invariant-under-a-dense-set`); monoids that act minimally on another monoid
 ({prf:ref}`thm-ergodicity-through-a-minimal-action`); elements whose powers are dense ({prf:ref}`thm-elements-with-dense-powers`); the
-density of the subgroups that act ergodically by translations ({prf:ref}`prop-density-of-ergodic-subgroups`); endomorphisms of compact
-groups with dense iterated kernels ({prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`); and examples ({prf:ref}`ex-ergodic-actions`,
+density of the subgroups that act ergodically by translations for a strictly positive measure
+({prf:ref}`prop-density-of-ergodic-subgroups`); endomorphisms of compact groups with dense iterated kernels
+({prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`); and examples ({prf:ref}`ex-ergodic-actions`,
 {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`, and {prf:ref}`ex-translations-by-dense-subgroups`).
 
 **Conventions.** An action of a semigroup $S$ on a set $X$ is a map $S\times X\to X$, $(s,x)\mapsto sx$, with $s(tx)=(st)x$ for all
@@ -67,11 +69,12 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $S$ be a semigroup that ac
    $\mu$.
 :::
 
-For a group the invariant measures are those of {prf:ref}`def-measure-invariant-under-action`, the action is nonsingular if and only if the
-measure is quasi-invariant in the sense of that definition, and a set is almost invariant if and only if its almost stabiliser is the whole
-group ({prf:ref}`def-almost-stabiliser`). As for single maps, the word ergodic is reserved here for actions that preserve the measure;
-quasi-ergodic actions are often called ergodic as well. On [](#sec-minimal) the word invariant has another meaning: a set $A$ is called
-invariant there if $sA\subseteq A$ for every $s$ in the acting monoid. For groups the two meanings agree.
+For a group the invariant measures are those of {prf:ref}`def-measure-invariant-under-action`, and the action is nonsingular if and only if
+the measure is quasi-invariant in the sense of that definition. In this case a set in $\mathcal{A}_\mu$ is almost invariant if and only if
+its almost stabiliser is the whole group ({prf:ref}`def-almost-stabiliser`). As for single maps, the word ergodic is reserved here for
+actions that preserve the measure; quasi-ergodic actions are often called ergodic as well. On [](#sec-minimal) the word invariant has
+another meaning: a set $A$ is called invariant there if $sA\subseteq A$ for every $s$ in the acting monoid. For groups the two meanings
+agree.
 
 For an almost invariant set $A$ the null set $s^{-1}(A)\mathbin{\triangle}A$ depends on $s$, and if $S$ is not countable, the union of these
 null sets need not be negligible. The definition uses almost invariant sets, because the invariant sets alone can be too few
@@ -208,8 +211,8 @@ every $x$ is constant almost everywhere: for an almost invariant set $A\in\mathc
 {prf:ref}`prop-criteria-for-ergodic-actions`(3). The theorem applies to functions with values in $[-\infty,\infty]$, in a separable metric
 space, or in a standard Borel space ({prf:ref}`prop-countably-generated` and {prf:ref}`prop-countably-generated-cantor`).
 
-The density of one invariant measure with respect to another is an invariant function. So the last theorem determines the finite invariant
-measures that are absolutely continuous with respect to an ergodic one.
+The density of a finite invariant measure with respect to a $\sigma$-finite invariant one is an invariant function, up to null sets. So the
+last theorem determines the finite invariant measures that are absolutely continuous with respect to a finite ergodic one.
 
 :::{prf:theorem} Invariant measures and an ergodic measure
 :label: thm-absolutely-continuous-invariant-measures-of-actions
@@ -228,7 +231,8 @@ then $\nu=c\mu$ with $c\,\mu(X)=\nu(X)<\infty$. So $c<\infty$, and $c=1$ if $\nu
 :::
 
 If $\nu$ is an infinite measure, the same proof, with item (2) of {prf:ref}`thm-density-of-an-invariant-measure` in place of (1), gives
-$\nu=c\mu$ with $c=\infty$.
+$\nu=c\mu$ with $c=\infty$. If both measures are infinite, the conclusion can fail, even for a single map and $\sigma$-finite measures
+({prf:ref}`ex-densities-of-infinite-invariant-measures`).
 
 :::{prf:corollary} Ergodic measures of an action are mutually singular
 :label: cor-ergodic-measures-of-actions-are-singular
@@ -253,8 +257,8 @@ The ergodic measures can also be found from the set of all invariant measures al
 :label: thm-ergodic-measures-of-actions-are-extreme-points
 
 Let a semigroup $S$ act on a measurable space $X$ by measurable maps, and let $\mu$ be a finite measure on $X$ that is invariant under $S$.
-The measures $\nu$ on $X$ that are invariant under $S$ and satisfy $\nu(X)=\mu(X)$ form a convex set $K$, and $\mu$ is ergodic for $S$ if
-and only if $\mu$ is an extreme point of $K$.
+The measures $\nu$ on $X$ that are invariant under $S$ and satisfy $\nu(X)=\mu(X)$ form a convex subset $K$ of the vector space of the
+finite signed measures on $X$, and $\mu$ is ergodic for $S$ if and only if $\mu$ is an extreme point of $K$.
 :::
 
 :::{prf:proof}
@@ -325,37 +329,38 @@ concerns groups that need not be countable. It applies to every locally compact 
 
 Let $(G,\mathcal{G})$ be a measurable group on which there is an s-finite left invariant measure $\lambda\neq0$. Let $G$ act on a measurable
 space $(X,\mathcal{A})$ such that the map $G\times X\to X$, $(g,x)\mapsto gx$, is measurable, and let $\mu$ be an s-finite measure on
-$\mathcal{A}$. Let $Z$ be a standard Borel space, and let $f\colon X\to Z$ be a measurable map such that, for every $g\in G$, $f(gx)=f(x)$
-for almost every $x\in X$. Then there is a measurable map $h\colon X\to Z$ with $h(gx)=h(x)$ for all $g\in G$ and $x\in X$ that is equal to
-$f$ almost everywhere.
+$\mathcal{A}$. Let $Z$ be a countably separated measurable space, and let $f\colon X\to Z$ be a measurable map such that, for every
+$g\in G$, $f(gx)=f(x)$ for almost every $x\in X$. Then there is a measurable map $h\colon X\to Z$ with $h(gx)=h(x)$ for all $g\in G$ and
+$x\in X$ that is equal to $f$ almost everywhere.
 :::
 
 :::{prf:proof}
-We may assume that $X$ is not empty. By {prf:ref}`cor-standard-borel-real` we may assume that $Z$ is a Borel subset of $\mathbb{R}$ with its
-Borel sets, and since $\mathbb{R}$ is homeomorphic to $(0,1)$, also that $Z\subseteq(0,1)$. By {prf:ref}`prop-s-finite-measures`(3) there is
-a finite measure $\nu$ on $\mathcal{G}$ with the same null sets as $\lambda$. It is not zero, and we may assume that $\nu(G)=1$.
+We may assume that $X$ is not empty. There is an injective measurable map from $Z$ to $2^{\mathbb{N}}$
+({prf:ref}`prop-countably-generated`(2)), and the map $(z_n)\mapsto\sum_n2z_n3^{-n-1}$ from $2^{\mathbb{N}}$ to $[0,1]$ is continuous and
+injective. So there is an injective measurable map $j\colon Z\to[0,1]$. Let $F=j\circ f$. By {prf:ref}`prop-s-finite-measures`(3) there is a
+finite measure $\nu$ on $\mathcal{G}$ with the same null sets as $\lambda$. It is not zero, and we may assume that $\nu(G)=1$.
 
-The function $(g,x)\mapsto f(gx)$ on $G\times X$ is measurable, and so the set $\{(g,x):f(gx)\neq f(x)\}$ is measurable
+The function $(g,x)\mapsto F(gx)$ on $G\times X$ is measurable, and so the set $\{(g,x):F(gx)\neq F(x)\}$ is measurable
 ({prf:ref}`thm-measurable-diagonal`). For every $g\in G$ its section at $g$ is a null set of $\mu$. By
-{prf:ref}`prop-null-sets-in-products`(1), for almost every $x\in X$ we have $f(gx)=f(x)$ for $\lambda$-almost every $g\in G$. Let
+{prf:ref}`prop-null-sets-in-products`(1), for almost every $x\in X$ we have $F(gx)=F(x)$ for $\lambda$-almost every $g\in G$. Let
 
 $$
 \begin{aligned}
-m(x)&=\int f(gx)\,d\nu(g),\\
-v(x)&=\int\big(f(gx)-m(x)\big)^2\,d\nu(g)=\int f(gx)^2\,d\nu(g)-m(x)^2 .
+m(x)&=\int F(gx)\,d\nu(g),\\
+v(x)&=\int\big(F(gx)-m(x)\big)^2\,d\nu(g)=\int F(gx)^2\,d\nu(g)-m(x)^2 .
 \end{aligned}
 $$
 
 These functions are measurable ({prf:ref}`lem-measures-of-sections`). Let $X_0=\{x\in X:v(x)=0\}$. A point $x$ belongs to $X_0$ if and only
-if the function $g\mapsto f(gx)$ is equal $\lambda$-almost everywhere to a constant, and the constant is then $m(x)$. Hence $X_0$ is conull,
-and $m(x)=f(x)$ for almost every $x$. For $x\in X_0$ there is at least one $g$ with $f(gx)=m(x)$, because $\lambda\neq0$, and so
-$m(x)\in Z$.
+if the function $g\mapsto F(gx)$ is equal $\lambda$-almost everywhere to a constant. Hence $X_0$ is conull. Let $x\in X_0$. Since $j$ is
+injective and $\lambda\neq0$, there is exactly one point $h(x)\in Z$ with $f(gx)=h(x)$ for $\lambda$-almost every $g$. We have $h(x)=f(x)$
+for almost every $x$. For a measurable set $B\subseteq Z$ the points $x\in X_0$ with $h(x)\in B$ are the points $x\in X_0$ with
+$\nu(\{g\in G:f(gx)\in B\})=1$. So $h$ is measurable on $X_0$ by {prf:ref}`lem-measures-of-sections`.
 
-Let $x\in X_0$ and $k\in G$. The set $N=\{g\in G:f(gx)\neq m(x)\}$ is a null set of $\lambda$. The set of the elements $g$ with
-$f(gkx)\neq m(x)$ is $Nk^{-1}$, and it is a null set as well by {prf:ref}`prop-null-sets-of-invariant-measures`(1). So $kx\in X_0$ and
-$m(kx)=m(x)$. The same holds for $k^{-1}$, and so $x\in X_0$ if and only if $kx\in X_0$. Let $h=m$ on $X_0$, and let $h$ be a constant map
-with a value in $Z$ on $X\setminus X_0$. This map is measurable ({prf:ref}`prop-measurable-in-pieces`(1)), and it has the required
-properties.
+Let $x\in X_0$ and $k\in G$. The set $N=\{g\in G:f(gx)\neq h(x)\}$ is a null set of $\lambda$. The set of the elements $g$ with
+$f(gkx)\neq h(x)$ is $Nk^{-1}$, and it is a null set as well by {prf:ref}`prop-null-sets-of-invariant-measures`(1). So $kx\in X_0$ and
+$h(kx)=h(x)$. The same holds for $k^{-1}$, and so $x\in X_0$ if and only if $kx\in X_0$. On $X\setminus X_0$ let $h$ be a constant map with
+a value in $Z$. The map $h$ is measurable ({prf:ref}`prop-measurable-in-pieces`(1)), and it has the required properties.
 :::
 
 :::{prf:corollary} Ergodicity and invariant sets
@@ -380,9 +385,12 @@ one of the two sets is null or conull, then so is the other, and the second stat
 {prf:ref}`prop-criteria-for-ergodic-actions`(3).
 :::
 
-So an action of a countable group that preserves an atomless probability measure on a standard Borel space is ergodic if and only if it is
-ergodic in the sense of {prf:ref}`def-pmp-actions`, where invariant sets are used. The next example shows that the condition on the
-multiples in (a) cannot be omitted, and that the corollary fails for some groups that are not countable.
+For a countable group and a quasi-invariant measure the first claim is {prf:ref}`prop-almost-stabiliser`(3). So a nonsingular action of a
+countable group on a standard Borel space with a probability measure $\mu$ is quasi-ergodic if and only if $\mu$ is ergodic for the orbit
+equivalence relation of the action ({prf:ref}`def-ergodic`), and an action of a countable group that preserves an atomless probability
+measure on a standard Borel space is ergodic if and only if it is ergodic in the sense of {prf:ref}`def-pmp-actions`. Both definitions use
+invariant sets. The next example shows that the condition on the multiples in (a) cannot be omitted, and that the corollary fails for some
+groups that are not countable.
 
 :::{prf:example} Almost invariant sets without an invariant version
 :label: ex-almost-invariant-sets-without-invariant-versions
@@ -392,7 +400,8 @@ multiples in (a) cannot be omitted, and that the corollary fails for some groups
    and the set $\{y\}$ is almost invariant and has the measure $\frac12$. But the only invariant sets are $\emptyset$ and $X$.
 1. Let $G$ be the group of all bijections $g$ of the interval $[0,1]$ such that $gx\neq x$ for only finitely many $x\in[0,1]$. It acts on
    $[0,1]$ and preserves Lebesgue measure $\mu$. Every Borel subset of $[0,1]$ is almost invariant under $G$, but the only invariant sets
-   are $\emptyset$ and $[0,1]$.
+   are $\emptyset$ and $[0,1]$. Moreover, with a suitable $\sigma$-algebra $G$ is a standard Borel group, and the map
+   $G\times[0,1]\to[0,1]$, $(g,x)\mapsto gx$, is Borel.
 
 In both cases the action is not ergodic, although every invariant set is null or conull.
 :::
@@ -407,9 +416,23 @@ if $ax=y\in B$, and if and only if $bx=z\in B$. So $B$ contains all points of $X
 $g^{-1}(A)\mathbin{\triangle}A$ consists of points that are moved by $g$, and so it is finite and a null set. Hence $\mu(g^{-1}(A))=\mu(A)$,
 and $A$ is almost invariant. For $x\neq y$ in $[0,1]$ the map that exchanges $x$ and $y$ and fixes all other points is in $G$. So $G$ acts
 transitively, and an invariant set that is not empty is $[0,1]$. The set $[0,\frac12]$ is almost invariant, but neither null nor conull.
+
+For $n\geq0$ let $\Delta_n$ be the set of the points $x\in[0,1]^n$ with $x_1<\dots<x_n$, and let $F_n$ be the finite set of the permutations
+of $\{1,\dots,n\}$ without fixed points. A pair $(x,\varrho)\in\Delta_n\times F_n$ gives the element $g\in G$ with $gx_i=x_{\varrho(i)}$ for
+$i\leq n$ that fixes all other points, and every element of $G$ comes from exactly one such pair with exactly one $n$. So $G$ is identified
+with the disjoint union of the spaces $\Delta_n\times F_n$, which are standard Borel spaces ({prf:ref}`cor-borel-subspace-standard`), and
+with this $\sigma$-algebra $G$ is a standard Borel space. If $g$ is given by $(x,\varrho)$, then $gt=x_{\varrho(i)}$ for $t=x_i$, and $gt=t$
+if $t$ is not a coordinate of $x$. The inverse of $g$ is given by $(x,\varrho^{-1})$. Let $h$ be given by $(y,\tau)\in\Delta_m\times F_m$.
+There are finitely many possibilities for the order relations between the coordinates of $x$ and those of $y$, and each of them holds on a
+Borel set of pairs $(x,y)$. On this set, for fixed $\varrho$ and $\tau$, the points that are moved by $gh$ are given by certain coordinates
+of $x$ and $y$, which do not depend on $(x,y)$, and the permutation that belongs to $gh$ does not depend on $(x,y)$ either. So on each of
+countably many Borel sets that cover the spaces in question the action, the inversion, and the multiplication are Borel maps, and hence they
+are Borel ({prf:ref}`prop-measurable-in-pieces`(1)).
 :::
 
-In (1) we have $Sa=\{a\}$ and $Sb=\{b\}$, and these sets are disjoint.
+In (1) we have $Sa=\{a\}$ and $Sb=\{b\}$, and these sets are disjoint. By (b) there is no s-finite left invariant measure different from $0$
+on the standard Borel group $G$ in (2). So this condition on the group cannot be omitted in the corollary and in
+{prf:ref}`thm-almost-invariant-functions-of-measurable-groups`.
 
 (sec-ega-images)=
 ## Images of ergodic measures
@@ -459,8 +482,9 @@ to measurable sets, as (2) requires.
 ## Transitive actions
 
 An action with a single orbit has no invariant sets except the empty set and the whole space. If the group is not countable, this does not
-exclude other almost invariant sets, by {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`(2). For measurable actions of
-measurable groups it does.
+exclude other almost invariant sets, by {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`(2). It does so for a measurable
+action of a measurable group that has an s-finite left invariant measure different from $0$, if the measure on the space is s-finite. The
+example shows that the condition on the group is needed.
 
 :::{prf:theorem} Transitive actions are ergodic
 :label: thm-transitive-actions-are-ergodic
@@ -508,11 +532,38 @@ $\iota(gx)=x^{-1}g^{-1}=\iota(x)g^{-1}$, the claim follows from {prf:ref}`prop-f
 (sec-ega-dense)=
 ## Continuous actions and dense sets of elements
 
-Let a group act continuously on a space with a measure. If the measure can be approximated by compact sets, then the elements that fix a
-given measurable set up to null sets form a closed subgroup. So if a dense set of elements fixes the set in this sense, then the whole group
-does. In the statements of this subsection $X$ is a Hausdorff space, and $\mu$ is a Borel measure on $X$ that is locally finite,
-$\sigma$-finite, and inner regular. Every finite Borel measure on a Polish space has these properties ({prf:ref}`thm-tightness-polish`), and
-so has every $\sigma$-finite regular Borel measure on a locally compact Hausdorff space ({prf:ref}`prop-regular-measures`(1) and
+Let a group act continuously on a space and preserve a measure on it. If the measure is locally finite and can be approximated by compact
+sets, then the elements that fix a given measurable set up to null sets form a closed subgroup. So if a dense set of elements fixes the set
+in this sense, then the whole group does. The elements that preserve a given finite measure form a closed set, too, and this is the first
+result.
+
+:::{prf:proposition} Elements that preserve a finite measure
+:label: prop-elements-that-preserve-a-finite-measure
+
+Let $X$ be a perfectly normal space, for example a metrizable space, and let $\mu$ be a finite Borel measure on $X$. Let $S$ be a semigroup
+with a first countable topology that acts on $X$ such that the map $S\times X\to X$, $(s,x)\mapsto sx$, is continuous. The set of the
+elements $s\in S$ for which the map $x\mapsto sx$ preserves $\mu$ is closed in $S$.
+:::
+
+:::{prf:proof}
+Let $s$ belong to the closure of this set $D$. Since $S$ is first countable, $s$ has a fundamental system of neighbourhoods
+$V_1\supseteq V_2\supseteq\cdots$ ({prf:ref}`prop-first-countable`(1)). Let $s_n\in D\cap V_n$ for $n\geq1$. Then $s_n\to s$. Let
+$f\colon X\to[0,\infty)$ be a bounded continuous function. Then $f(s_nx)\to f(sx)$ for every $x\in X$. By the dominated convergence theorem
+({prf:ref}`thm-dominated-convergence`) and {prf:ref}`prop-invariant-measures-and-integrals`(1),
+
+$$
+\int f(sx)\,d\mu(x)=\lim_{n\to\infty}\int f(s_nx)\,d\mu(x)=\int f\,d\mu .
+$$
+
+So $x\mapsto sx$ preserves $\mu$ by {prf:ref}`prop-invariant-measures-and-integrals`(1).
+:::
+
+If $S$ is a group, the elements that preserve $\mu$ form a subgroup ({prf:ref}`prop-criteria-for-ergodic-actions`(1)). So if $\mu$ is
+preserved by an element whose powers $s^n$ with $n\in\mathbb{Z}$ are dense in $S$, then $\mu$ is invariant under $S$.
+
+In the other statements of this subsection $X$ is a Hausdorff space, and $\mu$ is a Borel measure on $X$ that is locally finite and inner
+regular. Every finite Borel measure on a Polish space has these properties ({prf:ref}`thm-tightness-polish`), and so has every
+$\sigma$-finite regular Borel measure on a locally compact Hausdorff space ({prf:ref}`prop-regular-measures`(1) and
 {prf:ref}`prop-locally-finite-measures`(1)).
 
 :::{prf:lemma} Continuity of preimages in measure
@@ -546,22 +597,23 @@ $\mu\big(p^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<4\delta=\varepsilon$.
 :::{prf:theorem} Sets that are invariant under a dense set of elements
 :label: thm-sets-invariant-under-a-dense-set
 
-Let $X$ be a Hausdorff space, and let $\mu$ be a locally finite, $\sigma$-finite, and inner regular Borel measure on $X$. Let $S$ be a
-semigroup with a topology that acts on $X$ such that the map $S\times X\to X$, $(s,x)\mapsto sx$, is continuous and the action preserves
-$\mu$. Let $A$ be in the domain of the completion of $\mu$, and let $D$ be the set of the elements $s\in S$ with $s^{-1}(A)=A$ almost
-everywhere.
+Let $X$ be a Hausdorff space, and let $\mu$ be a locally finite and inner regular Borel measure on $X$. Let $S$ be a semigroup with a
+topology that acts on $X$ such that the map $S\times X\to X$, $(s,x)\mapsto sx$, is continuous and the action preserves $\mu$. Let $A$ be in
+the domain of the completion of $\mu$, and let $D$ be the set of the elements $s\in S$ with $s^{-1}(A)=A$ almost everywhere.
 
 1. The set $D$ is closed in $S$.
 1. If the action of $S$ is ergodic for $\mu$ and $D$ is dense in $S$, then $\mu(A)=0$ or $\mu(X\setminus A)=0$.
 :::
 
 :::{prf:proof}
-(1) Let $q$ belong to the closure of $D$, let $B\subseteq A$ be a set in the domain of the completion with $\mu(B)<\infty$, and let
-$\varepsilon>0$. By {prf:ref}`lem-continuity-of-preimages-in-measure` there is $s\in D$ with
-$\mu\big(s^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<\varepsilon$. We have $s^{-1}(B)\subseteq s^{-1}(A)=A$ almost everywhere, and so
-$\mu(q^{-1}(B)\setminus A)<\varepsilon$. Since $\varepsilon$ is arbitrary, $q^{-1}(B)\subseteq A$ almost everywhere. The measure is
-$\sigma$-finite, and so $A$ is the union of countably many such sets $B$. Hence $q^{-1}(A)\subseteq A$ almost everywhere. The elements of
-$D$ also satisfy $s^{-1}(X\setminus A)=X\setminus A$ almost everywhere, and the same argument gives
+(1) Let $q$ belong to the closure of $D$, and suppose that $q^{-1}(A)\setminus A$ is not negligible. This set contains a Borel set of
+positive measure ({prf:ref}`prop-negligible-sets`(5)), and hence, since $\mu$ is inner regular, a compact set $K$ with $\mu(K)>0$. The set
+$B=\{qx:x\in K\}$ is compact ({prf:ref}`prop-compact-sets`(3)), and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`), and
+$\mu(B)<\infty$ ({prf:ref}`prop-locally-finite-measures`(1)). It is contained in $A$. Let $\varepsilon>0$. By
+{prf:ref}`lem-continuity-of-preimages-in-measure` there is $s\in D$ with $\mu\big(s^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<\varepsilon$.
+We have $s^{-1}(B)\subseteq s^{-1}(A)=A$ almost everywhere, and so $\mu(q^{-1}(B)\setminus A)<\varepsilon$. But
+$K\subseteq q^{-1}(B)\setminus A$, and for $\varepsilon\leq\mu(K)$ this is a contradiction. Hence $q^{-1}(A)\subseteq A$ almost everywhere.
+The elements of $D$ also satisfy $s^{-1}(X\setminus A)=X\setminus A$ almost everywhere, and the same argument gives
 $q^{-1}(X\setminus A)\subseteq X\setminus A$ almost everywhere. Together, $q^{-1}(A)=A$ almost everywhere, that is, $q\in D$.
 
 (2) By (1) we have $D=S$. So $A$ is almost invariant under $S$, and it is null or conull.
@@ -583,8 +635,9 @@ Let $\Gamma$ be a dense subgroup of $G$, and let $A$ be almost invariant under $
 conull.
 :::
 
-With the same proof the theorem holds for a semigroup with a topology that acts continuously and ergodically on $X$, and for each of its
-dense subsemigroups. The next theorem is a variant in which the smaller monoid need not be contained in the larger one.
+The proof does not use that $\mu$ is $\sigma$-finite, and this condition can be omitted. With the same proof the theorem holds for a
+semigroup with a topology that acts continuously and ergodically on $X$, and for each of its dense subsemigroups. The next theorem is a
+variant in which the smaller monoid need not be contained in the larger one.
 
 :::{prf:theorem} Ergodicity through a minimal action
 :label: thm-ergodicity-through-a-minimal-action
@@ -626,7 +679,7 @@ of {prf:ref}`thm-sets-invariant-under-a-dense-set` contains the powers of $g$, a
 ergodic by {prf:ref}`thm-ergodicity-and-invariant-sets`(1).
 :::
 
-The last two theorems hold with the same proofs for measures $\mu$ that are not finite, but locally finite and $\sigma$-finite.
+The last two theorems hold with the same proofs for measures $\mu$ that are not finite, but only locally finite.
 
 (sec-ega-translations)=
 ## Translations of topological groups
@@ -703,7 +756,8 @@ continuous. The measure $\lambda$ is inner regular by {prf:ref}`prop-regular-mea
 :::
 
 A left Haar measure is strictly positive ({prf:ref}`prop-haar-measure-properties`(1)). So the condition that $\Gamma$ is dense is also
-necessary, by {prf:ref}`prop-density-of-ergodic-subgroups`.
+necessary, by {prf:ref}`prop-density-of-ergodic-subgroups`. If $\lambda$ is $\sigma$-finite, for example if $G$ has a countable base, then
+every dense subgroup of $G$, countable or not, acts ergodically for $\lambda$ by left translations: this is the second half of the proof.
 
 If the group is compact, a single element can suffice.
 
@@ -820,6 +874,11 @@ Halmos and von Neumann of 1942 (Theorem 5, pp. 348–349 of {cite}`HalmosVonNeum
 with a countable base (pp. 26–28 of {cite}`Halmos1956`), and Walters states it for every compact group (Theorem 1.9, p. 30 of
 {cite}`Walters1982`). In these proofs the characters of the group show that the condition is sufficient.
 
+That the ergodic probability measures of a countable group are the extreme points of the set of the invariant ones is called well known in a
+note of Varadarajan of 1962 (p. 346 of {cite}`Varadarajan1962`). Kallenberg has it for measurable actions of $\mathbb{R}^d$ on standard
+Borel spaces (Theorem 25.24(i), p. 575 of {cite}`Kallenberg2021`). {prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points` needs no
+condition on the semigroup or on the space.
+
 The map of an ergodic flow at a given time need not be ergodic, as {prf:ref}`ex-translations-by-dense-subgroups`(3) shows. Pugh and Shub
 considered in 1971 an ergodic action of $\mathbb{R}^k$ on a space of finite measure such that $L^2$ is separable and the action on $L^2$ is
 continuous. They proved that all elements outside a countable family of hyperplanes, which need not contain the origin, are ergodic (Theorem
@@ -836,10 +895,10 @@ there in the form of two instances without a name. The proofs on this page that 
 set up to a null set follow `OfMinimal.lean`, and the proof of {prf:ref}`lem-continuity-of-preimages-in-measure` follows
 `ContinuousPreimage.lean`. In Tau Ceti the files are `DenseSubgroup.lean`, `Factor.lean`, `Map.lean`, `TimeMap.lean`, and `WithOne.lean` of
 the directory `TauCeti/Dynamics/Ergodic/Action`, the file `TauCeti/Dynamics/Ergodic/AddCircleAdd.lean` for the translations of the circle,
-and `AEStabilizer.lean`, `CountableAction.lean`, and `ErgodicExtreme.lean` of the directory `TauCeti/MeasureTheory/Group` (all by the Tau
-Ceti contributors). The proof of {prf:ref}`thm-translations-of-locally-compact-groups` applies the uniqueness of Haar measure to the
-restriction of the measure to an almost invariant set, as `DenseSubgroup.lean` does. Mathlib defines ergodicity for a set that acts on the
-space, without a multiplication, and Tau Ceti uses this definition. In both libraries the theorems on continuous actions do not need the
-Hausdorff property. Of the theorems on almost invariant functions, Tau Ceti has the case of measurable sets and countable groups, and of the
-theorem on transitive actions, Mathlib has the case of the translations of a group. That two ergodic measures of an action are proportional
-or mutually singular is not in these files.
+and `AEStabilizer.lean`, `CountableAction.lean`, `ErgodicExtreme.lean`, and `TranslationStabilizer.lean` of the directory
+`TauCeti/MeasureTheory/Group` (all by the Tau Ceti contributors). The proof of {prf:ref}`thm-translations-of-locally-compact-groups` applies
+the uniqueness of Haar measure to the restriction of the measure to an almost invariant set, as `DenseSubgroup.lean` does. Mathlib defines
+ergodicity for a set that acts on the space, without a multiplication, and Tau Ceti uses this definition. In both libraries the theorems on
+continuous actions do not need the Hausdorff property. Of the theorems on almost invariant functions, Tau Ceti has the case of measurable
+sets and countable groups, and of the theorem on transitive actions, Mathlib has the case of the translations of a group. That two ergodic
+measures of an action are proportional or mutually singular is not in these files.
