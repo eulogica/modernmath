@@ -20,11 +20,11 @@ topologically transitive if any two nonempty open sets are joined by one of its 
 
 It also contains the definition of topologically transitive maps and flows ({prf:ref}`def-topologically-transitive-map`); the behaviour
 under semiconjugacies, inverses, and iterates ({prf:ref}`prop-rules-for-transitive-maps`); flows with a topologically transitive time map
-({prf:ref}`prop-flows-with-transitive-time-maps`); transitive maps of spaces with isolated points
-({prf:ref}`prop-isolated-points-of-transitive-maps`); visits at late times for flows of groups ({prf:ref}`prop-late-visits-of-flows`) and
-for continuous maps with a dense image ({prf:ref}`prop-late-visits-of-maps`); three lemmas for these results, on disjoint open subsets
+({prf:ref}`prop-flows-with-transitive-time-maps`); visits at late times for flows of groups ({prf:ref}`prop-late-visits-of-flows`) and for
+continuous maps with a dense image ({prf:ref}`prop-late-visits-of-maps`); three lemmas for these results, on disjoint open subsets
 ({prf:ref}`lem-disjoint-open-subsets`), on the image of a transitive map ({prf:ref}`lem-image-of-a-transitive-map`), and on transitivity by
-positive and negative powers ({prf:ref}`lem-transitivity-by-two-sided-powers`); transitive flows of $\mathbb{R}$ with meagre orbits
+positive and negative powers ({prf:ref}`lem-transitivity-by-two-sided-powers`); transitive maps of spaces with isolated points
+({prf:ref}`prop-isolated-points-of-transitive-maps`); flows of $\mathbb{R}$ with a dense orbit that is meagre
 ({prf:ref}`thm-transitive-flows-with-meagre-orbits`); points with a dense forward orbit and a dense backward orbit under a homeomorphism
 ({prf:ref}`cor-dense-forward-and-backward-orbits`); a finite set of times that suffices for all transitions on a compact space up to a given
 error ({prf:ref}`prop-finitely-many-transition-times`); minimal maps of compact spaces ({prf:ref}`prop-minimal-maps-of-compact-spaces`); and
@@ -160,29 +160,6 @@ The converse is false, even for a flow of $\mathbb{R}$ on the circle ({prf:ref}`
 (sec-dense-forward-orbits)=
 ## Dense forward orbits
 
-Isolated points play a special role, because a dense orbit has to pass through each of them.
-
-:::{prf:proposition} Isolated points
-:label: prop-isolated-points-of-transitive-maps
-
-Let $X$ be a $T_1$ space with an isolated point, and let $f\colon X\to X$ be a continuous map. Then $f$ is topologically transitive if and
-only if $X$ is finite and consists of the points of one periodic orbit.
-:::
-
-:::{prf:proof}
-If $X$ consists of the points $x,f(x),\dots,f^{k-1}(x)$ with $f^k(x)=x$ and $k\geq1$, then every point is carried to every point by some
-iterate of $f$, and $f$ is topologically transitive.
-
-Conversely let $f$ be topologically transitive, and let $p\in X$ be isolated. For every nonempty open set $V$ there is $n$ with
-$f^n(p)\in V$, because $N_f(\{p\},V)\neq\emptyset$. So the forward orbit of $p$ is dense. If $X=\{p\}$, there is nothing else to show.
-Otherwise $X\setminus\{p\}$ is open and not empty, and there is $n\in N_f(X\setminus\{p\},\{p\})$. Here $n\geq1$. The set $f^{-n}(\{p\})$ is
-open and not empty, and so it contains $f^m(p)$ for some $m\in\mathbb{N}$. Hence $f^{m+n}(p)=p$ with $m+n\geq1$, and $p$ is periodic. Its
-forward orbit is finite, and so it is closed in the $T_1$ space $X$. Since it is dense, it is equal to $X$.
-:::
-
-Without the hypothesis that $X$ is a $T_1$ space this is false. In {prf:ref}`ex-topologically-transitive-maps`(7) the point $a$ is isolated
-and the map is topologically transitive, but the space is not a periodic orbit.
-
 If the times of a flow form a group and every nonempty open set can be reached from every nonempty open set in forward time, then it can
 also be reached at arbitrarily late times.
 
@@ -302,9 +279,32 @@ $m\in\mathbb{N}$. By {prf:ref}`prop-t1-spaces`(2) the forward orbit of $x$ remai
 from it. So there is $n>m$ with $f^n(x)\in V$. Hence $\omega(x)=X$, and (b) and (d) are equivalent.
 :::
 
-If $X$ has isolated points, then (d) does not imply the other conditions ({prf:ref}`ex-topologically-transitive-maps`(5)). In (a) the
-density of $f(X)$ cannot be omitted if $X$ is not a $T_1$ space ({prf:ref}`ex-topologically-transitive-maps`(7)). For flows of the integers
-and of the real line neither isolated points nor the separation of points matter.
+In (a) the density of $f(X)$ cannot be omitted if $X$ is not a $T_1$ space ({prf:ref}`ex-topologically-transitive-maps`(7)). If $X$ has
+isolated points, then (d) does not imply the other conditions ({prf:ref}`ex-topologically-transitive-maps`(5)). Isolated points play a
+special role, because a dense orbit has to pass through each of them.
+
+:::{prf:proposition} Isolated points
+:label: prop-isolated-points-of-transitive-maps
+
+Let $X$ be a $T_1$ space with an isolated point, and let $f\colon X\to X$ be a continuous map. Then $f$ is topologically transitive if and
+only if $X$ is finite and consists of the points of one periodic orbit.
+:::
+
+:::{prf:proof}
+If $X$ consists of the points $x,f(x),\dots,f^{k-1}(x)$ with $f^k(x)=x$ and $k\geq1$, then every point is carried to every point by some
+iterate of $f$, and $f$ is topologically transitive.
+
+Conversely let $f$ be topologically transitive, and let $p\in X$ be isolated. For every nonempty open set $V$ there is $n$ with
+$f^n(p)\in V$, because $N_f(\{p\},V)\neq\emptyset$. So the forward orbit of $p$ is dense. If $X=\{p\}$, there is nothing else to show.
+Otherwise $X\setminus\{p\}$ is open and not empty, and there is $n\in N_f(X\setminus\{p\},\{p\})$. Here $n\geq1$. The set $f^{-n}(\{p\})$ is
+open and not empty, and so it contains $f^m(p)$ for some $m\in\mathbb{N}$. Hence $f^{m+n}(p)=p$ with $m+n\geq1$, and $p$ is periodic. Its
+forward orbit is finite, and so it is closed in the $T_1$ space $X$. Since it is dense, it is equal to $X$.
+:::
+
+Without the hypothesis that $X$ is a $T_1$ space this is false. In {prf:ref}`ex-topologically-transitive-maps`(7) the point $a$ is isolated
+and the map is topologically transitive, but the space is not a periodic orbit.
+
+For flows of the integers and of the real line neither isolated points nor the separation of points matter.
 
 :::{prf:theorem} Forward transitive flows and dense forward orbits
 :label: thm-dense-forward-orbits-of-flows
@@ -386,28 +386,32 @@ For $T_1$ spaces in general the statement is false, and neither the second axiom
 For flows of the real line the corresponding statement is false, even on a compact metrizable space without isolated points
 ({prf:ref}`ex-topologically-transitive-maps`(4)). For a flow the argument with two disjoint open sets in the proof of
 {prf:ref}`lem-transitivity-by-two-sided-powers` gives a return after some positive time, but this time can be short, and the later steps
-need returns after arbitrarily long times. In the example one orbit is open. If all orbits are meagre, then there are such late returns.
+need returns after arbitrarily long times. In the example the dense orbit is open. If a dense orbit is meagre, then there are such late
+returns.
 
-:::{prf:theorem} Transitive flows with meagre orbits
+:::{prf:theorem} Flows with a meagre dense orbit
 :label: thm-transitive-flows-with-meagre-orbits
 
-Let $X$ be a second countable Hausdorff space that is a Baire space, and let $\varphi$ be a topologically transitive flow of $\mathbb{R}$ on
-$X$ such that every orbit is meagre in $X$. Then $\varphi$ is forward transitive.
+Let $X$ be a Hausdorff space that is a Baire space, and let $\varphi$ be a flow of $\mathbb{R}$ on $X$ with a dense orbit that is meagre in
+$X$. Then $\varphi$ is forward transitive. In particular this holds if $X$ is second countable and not empty, $\varphi$ is topologically
+transitive, and every orbit is meagre in $X$.
 :::
 
 :::{prf:proof}
-We can assume that $X$ is not empty. Let $W$ be a nonempty open set, and let $s>0$. We show that there is $t\geq s$ with
+Let $\Gamma$ be a dense orbit that is meagre in $X$. Let $W$ be a nonempty open set, and let $s>0$. We show that there is $t\geq s$ with
 $\varphi_t(W)\cap W\neq\emptyset$. Suppose that there is no such $t$. Since $\varphi_t(W)\cap W=\varphi_t(W\cap\varphi_{-t}(W))$, this set
-is empty for $t\leq-s$ as well. By {prf:ref}`thm-dense-orbits-of-group-actions`(2) the points with a dense orbit form a comeagre set, which
-is dense by {prf:ref}`prop-baire-space-equivalences`. So $W$ contains a point $x$ with a dense orbit. If $\varphi_t(x)\in W$, then $|t|<s$.
-So the intersection of $W$ and the orbit of $x$ is contained in the set $K=\{\varphi_t(x):-s\leq t\leq s\}$. This set is compact as a
-continuous image of a compact interval, and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`(2)). Since the orbit is dense and $W$ is
-open, $W$ is contained in the closure of its intersection with the orbit, and hence in $K$. So $W$ is meagre, as a subset of the orbit of
-$x$. But a nonempty open subset of a Baire space is not meagre ({prf:ref}`prop-baire-space-equivalences`).
+is empty for $t\leq-s$ as well. Since $\Gamma$ is dense, $W$ contains a point $x$ of $\Gamma$, and $\Gamma$ is the orbit of $x$. If
+$\varphi_t(x)\in W$, then $|t|<s$. So $W\cap\Gamma$ is contained in the set $K=\{\varphi_t(x):-s\leq t\leq s\}$. This set is compact as a
+continuous image of a compact interval, and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`(2)). Since $\Gamma$ is dense and $W$ is
+open, $W$ is contained in the closure of $W\cap\Gamma$, and hence in $K$. So $W$ is meagre, as a subset of $\Gamma$. But a nonempty open
+subset of a Baire space is not meagre ({prf:ref}`prop-baire-space-equivalences`).
 
-Now let $U$ and $V$ be nonempty open sets. There is $t\in\mathbb{R}$ such that the open set $O=U\cap\varphi_t^{-1}(V)$ is not empty. By the
-first part, applied to $W=O$, there are $z\in O$ and $r\geq|t|+1$ with $\varphi_r(z)\in O$. Then $z\in U$ and
-$\varphi_{t+r}(z)=\varphi_t(\varphi_r(z))\in V$ with $t+r\geq0$. So $\varphi$ is forward transitive.
+Now let $U$ and $V$ be nonempty open sets. By {prf:ref}`thm-dense-orbits-of-group-actions`(1) the flow is topologically transitive. So there
+is $t\in\mathbb{R}$ such that the open set $O=U\cap\varphi_t^{-1}(V)$ is not empty. By the first part, applied to $W=O$, there are $z\in O$
+and $r\geq|t|+1$ with $\varphi_r(z)\in O$. Then $z\in U$ and $\varphi_{t+r}(z)=\varphi_t(\varphi_r(z))\in V$ with $t+r\geq0$. So $\varphi$
+is forward transitive.
+
+Under the hypotheses of the last claim there is a dense orbit by {prf:ref}`thm-dense-orbits-of-group-actions`(2), and it is meagre.
 :::
 
 :::{prf:corollary} Dense forward and backward orbits
@@ -606,7 +610,7 @@ translate of each compact set. On a complete separable metric space it holds if 
 non-wandering (9.17 and 9.22, pp. 76–77 of {cite}`GottschalkHedlund1955`). For homeomorphisms and flows of the real line on such a space
 transitivity alone suffices if all orbits are of the first category (9.23, p. 77 of {cite}`GottschalkHedlund1955`). In a metric space
 without isolated points every orbit of a homeomorphism is of the first category, because it is countable. So for complete separable metric
-spaces this result of 1955 contains {prf:ref}`thm-two-sided-and-forward-transitivity` and
+spaces this result of 1955 contains {prf:ref}`thm-two-sided-and-forward-transitivity` and the last claim of
 {prf:ref}`thm-transitive-flows-with-meagre-orbits`. The proofs on this page also pass through the absence of wandering points. For a flow of
 $\mathbb{R}^n$ on a second countable space that satisfies the condition on late times, the vectors $t$ for which the powers of the map
 $\varphi_t$ satisfy it as well form a residual set (9.24, pp. 77–78 of {cite}`GottschalkHedlund1955`). In 1967 Furstenberg considered
@@ -616,15 +620,15 @@ II, Section 3, p. 26 of {cite}`Furstenberg1967`).
 The definitions of topological transitivity in the literature are not all equivalent, because of isolated points, of the direction of time,
 and of the number $0$ as a transition time. Akin and Carlson compared seven conditions in 2012, for continuous maps. For Hausdorff spaces
 without isolated points, and without a condition of countability, they prove that two-sided transitivity implies that every set $N_f(U,V)$
-of transition times between nonempty open sets is infinite (Proposition 4.2 of {cite}`AkinCarlson2012`). A Hausdorff space with an isolated
-point and a topologically transitive map is a single periodic orbit (Theorem 5.1(a) of {cite}`AkinCarlson2012`). For Hausdorff spaces
-without isolated points that are second countable and not of the first category all seven conditions are equivalent, among them topological
-transitivity, the existence of a dense forward orbit, and the existence of a point $x$ with $\omega(x)=X$ (Theorem 1.4 of
-{cite}`AkinCarlson2012`). They also show that on a $T_1$ space without isolated points a map is topologically transitive if there is a dense
-orbit that is infinite in both directions or begins at a point without preimages (Proposition 9.1(a) of {cite}`AkinCarlson2012`).
-{prf:ref}`thm-two-sided-transitivity-in-baire-spaces` can be deduced from this, because the residual set in (9.19(5), p. 77 of
-{cite}`GottschalkHedlund1955`) contains a point with a dense two-sided orbit. We cite the article of Akin and Carlson in the version on
-arXiv.
+of transition times between nonempty open sets is infinite (Proposition 4.2 of {cite}`AkinCarlson2012`), and that the image of the map is
+dense (Corollary 4.4 of {cite}`AkinCarlson2012`). A Hausdorff space with an isolated point and a topologically transitive map is a single
+periodic orbit (Theorem 5.1(a) of {cite}`AkinCarlson2012`). For Hausdorff spaces without isolated points that are second countable and not
+of the first category all seven conditions are equivalent, among them topological transitivity, the existence of a dense forward orbit, and
+the existence of a point $x$ with $\omega(x)=X$ (Theorem 1.4 of {cite}`AkinCarlson2012`). They also show that on a $T_1$ space without
+isolated points a map is topologically transitive if there is a dense orbit that is infinite in both directions or begins at a point without
+preimages (Proposition 9.1(a) of {cite}`AkinCarlson2012`). {prf:ref}`thm-two-sided-transitivity-in-baire-spaces` can be deduced from this,
+because in a nonempty second countable Baire space the residual set in (9.19(5), p. 77 of {cite}`GottschalkHedlund1955`) is not empty, so
+that there is a point with a dense two-sided orbit. We cite the article of Akin and Carlson in the version on arXiv.
 
 % formalisation-note
 
