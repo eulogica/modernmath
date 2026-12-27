@@ -1,3 +1,7 @@
+<!-- This pull request is public, with your name and the e-mail address in your commits, and
+stays in the history of the repository. CONTRIBUTING.md ("What becomes public") says how to
+keep your address private. -->
+
 ## What this changes
 
 <!-- Which pages or statements, and why. -->

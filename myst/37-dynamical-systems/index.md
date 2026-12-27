@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -12,7 +12,8 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with G; items that already had a tag
 keep it.
 
-* [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): the classification of
+* [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
+  conservative, and ergodic maps, Poincaré recurrence, and the classification of
   measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): flows and minimal
   flows, the greatest ambit and the universal minimal flow, extreme amenability, the
@@ -73,7 +74,10 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
 except on the pages about topological entropy and on fixed points and periodic
-points, which say so. Actions
+points, which say so. Measures, measurable maps, and the words almost everywhere are
+those of the area [Measure and integration](#sec-about-measure-and-integration);
+the pages on single maps fix the rest of their notation on the page on
+[measure-preserving maps](#sec-measure-preserving-maps). Actions
 are left actions. Which uniform structure of a group is called left and which right is
 a matter of convention; the names used here are fixed in {prf:ref}`def-ruc`.
 
@@ -104,7 +108,10 @@ results in 2005 by a correspondence with structural Ramsey theory {cite:p}`KPT20
 Melleray, and Tsankov proved in 2017 that a metrizable universal minimal flow of a Polish group
 has a comeagre orbit {cite:p}`BYMT2017`.
 
-In ergodic theory Halmos asked in 1956 when two measure-preserving transformations are conjugate
+Ergodic theory grew out of mechanics as well. Poincaré proved the recurrence theorem in 1890, for
+solutions of differential equations that preserve a volume (§ 8, pp. 69–73 of {cite}`Poincare1890TroisCorps`), and
+Birkhoff and Smith introduced ergodic transformations in 1928, under the name metrically transitive
+(p. 365 of {cite}`BirkhoffSmith1928`). Halmos asked in 1956 when two measure-preserving transformations are conjugate
 {cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
 transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
 equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in

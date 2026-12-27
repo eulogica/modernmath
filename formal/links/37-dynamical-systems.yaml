@@ -260,3 +260,385 @@ prop:topologically-transitive:
       Items (1) to (3) in order; the continuity of the maps x ↦ m • x in (2) is
       the class ContinuousConstSMul, and (3) is an instance.
     checked: 2026-12-10
+
+# Measure-preserving, conservative, and ergodic maps (pages 25 to 27, 27 December 2026).
+
+# 25-measure-preserving-maps
+
+def:measure-preserving-map:
+  - decl: [MeasureTheory.MeasurePreserving, MeasureTheory.QuasiMeasurePreserving]
+    match: definition
+    note: >-
+      The first is (1), and (2) is its case of one space with one measure. The second, for one
+      space with one measure, is (3), except that Mathlib asks only that the map is measurable
+      up to a null set.
+    checked: 2026-12-27
+
+ex:measure-preserving-maps:
+  - decl: [MeasureTheory.measurePreserving_mul_right, MeasureTheory.Measure.measurePreserving_zpow,
+      MeasureTheory.Measure.quasiMeasurePreserving_smul]
+    match: partial
+    note: >-
+      The first two are stated for groups written multiplicatively, and the attribute to_additive
+      derives the additive versions measurePreserving_add_right and measurePreserving_zsmul from
+      them. The first says that translations preserve an invariant measure, which gives (1) and the
+      first claim of (3). The second is the first claim of (2), for a compact abelian group in which
+      one can divide by every nonzero integer. The third contains the claim of (3) that x ↦ 2x is
+      nonsingular. The number of preimages in (2) and the claim on constant maps are not among them.
+    checked: 2026-12-27
+  - decl: [Equiv.measurePreserving_uniformOn_univ,
+      TauCeti.Examples.LpKoopman.not_measurePreserving_two_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is one implication of (4): a permutation preserves the uniform measure. The second
+      is the claim of (3) that x ↦ 2x does not preserve Lebesgue measure. The other implication of
+      (4) is not among them.
+    checked: 2026-12-27
+
+prop:nonsingular-maps:
+  - decl: [MeasureTheory.QuasiMeasurePreserving.iterate,
+      MeasureTheory.QuasiMeasurePreserving.comp,
+      MeasureTheory.QuasiMeasurePreserving.preimage_mono_ae,
+      MeasureTheory.QuasiMeasurePreserving.preimage_ae_eq,
+      MeasureTheory.NullMeasurableSet.preimage,
+      MeasureTheory.QuasiMeasurePreserving.ae_eq_comp,
+      MeasureTheory.QuasiMeasurePreserving.preimage_iterate_ae_eq,
+      MeasureTheory.QuasiMeasurePreserving.mono,
+      MeasureTheory.QuasiMeasurePreserving.restrict]
+    match: same
+    note: >-
+      The first two are (1). The next four are (2) for n = 1, and for every n because Tⁿ is
+      nonsingular by (1). The seventh is (3). The eighth contains (4), since each of two equivalent
+      measures is absolutely continuous with respect to the other. The last contains (5), as the
+      case of one set A, which need not be measurable there. Mathlib's maps need only be measurable
+      up to a null set, and NullMeasurableSet is the property of belonging to the σ-algebra of the
+      completion.
+    checked: 2026-12-27
+
+prop:rules-for-measure-preserving-maps:
+  - decl: [MeasureTheory.MeasurePreserving.id, MeasureTheory.MeasurePreserving.comp,
+      MeasureTheory.MeasurePreserving.iterate, MeasureTheory.MeasurePreserving.congr,
+      MeasureTheory.MeasurePreserving.map_of_comp, MeasureTheory.MeasurePreserving.symm,
+      MeasureTheory.MeasurePreserving.comp_right_iff, MeasureTheory.MeasurePreserving.comp_left_iff,
+      MeasureTheory.MeasurePreserving.measure_preimage, MeasureTheory.MeasurePreserving.sigmaFinite,
+      MeasureTheory.MeasurePreserving.sfinite, MeasureTheory.MeasurePreserving.add_measure,
+      MeasureTheory.MeasurePreserving.smul_measure]
+    match: same
+    note: >-
+      In the order of the statement: the first three are (1), the fourth is (2), and the fifth is
+      (3), where the measure on Y is written as the image of μ. The next three are (4); a bijection
+      that is measurable in both directions is a MeasurableEquiv. Then come μ(X) = ν(Y), as the case
+      of the whole space, and the two other claims of (5). The last two are (6); the factor c may
+      be any extended nonnegative real number, with ∞ · 0 = 0.
+    checked: 2026-12-27
+
+prop:measures-of-preimages:
+  - decl: [MeasureTheory.NullMeasurableSet.preimage,
+      MeasureTheory.MeasurePreserving.measure_preimage,
+      MeasureTheory.MeasurePreserving.measure_preimage_le,
+      MeasureTheory.MeasurePreserving.measure_preimage_emb,
+      MeasureTheory.MeasurePreserving.aeconst_comp]
+    match: partial
+    note: >-
+      The first two are (1), the next two are (2), and the last is (4). In Mathlib a measure is
+      extended to all sets as an outer measure, and NullMeasurableSet is the property of belonging to
+      the σ-algebra of the completion. A MeasurableEmbedding is an injective measurable map that sends
+      measurable sets to measurable sets.
+    checked: 2026-12-27
+  - decl: MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff
+    source: tauceti
+    match: partial
+    note: This is (3).
+    checked: 2026-12-27
+
+prop:restriction-and-gluing-of-measure-preserving-maps:
+  - decl: [MeasureTheory.MeasurePreserving.restrict_preimage,
+      MeasureTheory.MeasurePreserving.restrict_image_emb]
+    match: partial
+    note: >-
+      The first is (1). The second is (2), where the set A need not be measurable; a
+      MeasurableEmbedding is a map with the properties that (2) requires.
+    checked: 2026-12-27
+  - decl: MeasureTheory.MeasurePreserving.piecewise
+    source: tauceti
+    match: partial
+    note: This is (3).
+    checked: 2026-12-27
+
+prop:images-of-invariant-measures:
+  - decl: MeasureTheory.MeasurePreserving.of_semiconj
+    match: partial
+    note: >-
+      The first claim, if φ ∘ T = S ∘ φ holds at every point. The image of μ under φ is given there
+      as a measure on Y for which φ is measure-preserving.
+    checked: 2026-12-27
+  - decl: TauCeti.IsFactorMap.measurePreserving_target
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim, with φ ∘ T = S ∘ φ almost everywhere. IsFactorMap says that φ is
+      measure-preserving and satisfies this equation. The claim on nonsingular maps is not stated.
+    checked: 2026-12-27
+
+prop:invariant-measures-and-integrals:
+  - decl: [MeasureTheory.MeasurePreserving.lintegral_comp, MeasureTheory.Measure.ext_of_lintegral,
+      MeasureTheory.Lp.compMeasurePreservingₗ, MeasureTheory.Lp.norm_compMeasurePreserving,
+      MeasureTheory.Lp.compMeasurePreserving_iterate]
+    match: partial
+    note: >-
+      The first is one implication of the first claim of (1). The second says that two measures with
+      the same integrals of all measurable functions with values in [0, ∞] are equal; for μ and the
+      image of μ under T this is the other implication. The next three are the operator of (2) as a
+      linear map, the equality of the norms, and the formula for its powers, for every exponent p. The
+      criterion with continuous functions follows from
+      Theorem~\ref{thm:measures-determined-by-continuous-functions}, but it is not stated, and neither
+      is the equality of the integrals for p = 1.
+    checked: 2026-12-27
+  - decl: [MeasureTheory.Lp.leftInverse_compMeasurePreserving,
+      MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      These are (3). The first, for T and T⁻¹ in both orders, says that the operators of T and T⁻¹ are
+      inverse to each other, for every exponent p. The second is the operator of T as a bijective linear
+      isometry for p ≥ 1, which for p = 2 is a unitary operator. The two maps need to be inverse to each
+      other only almost everywhere.
+    checked: 2026-12-27
+
+prop:displacement-under-iterates:
+  - decl: MeasureTheory.MeasurePreserving.measure_symmDiff_preimage_iterate_le
+    match: same
+    note: >-
+      NullMeasurableSet is the property of belonging to the σ-algebra of the completion.
+    checked: 2026-12-27
+
+thm:monotone-measure-preserving-maps:
+  - decl: [MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono,
+      MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the first claim of (1); the second claim of (1) is the same declaration for the
+      opposite order, which satisfies the same hypotheses. The second is (2). CompactIccSpace says that
+      all intervals [a, b] are compact, which for the order topology is equivalent to Dedekind
+      completeness by Theorem~\ref{thm:compact-linear-order}. OpensMeasurableSpace says that the open
+      sets are measurable, and IsOpenPosMeasure that the measure is strictly positive.
+    checked: 2026-12-27
+
+# 26-conservative-maps
+
+def:conservative-map:
+  - decl: MeasureTheory.Conservative
+    match: partial
+    note: >-
+      This is (1), except that the map need only be measurable up to a null set. Wandering sets are
+      not defined in Mathlib, and the words of (3) have no names there: that a point returns to a set
+      infinitely often is written out with ∃ᶠ n in atTop.
+    checked: 2026-12-27
+
+thm:conservative-criteria:
+  - decl: MeasureTheory.Conservative.measure_mem_forall_ge_image_notMem_eq_zero
+    match: partial
+    note: >-
+      For n = 1 this is the implication from (a) to (c): the points of A that do not return to A form
+      a set of measure zero. The conditions (b), (d), and (e) are not in Mathlib.
+    checked: 2026-12-27
+
+thm:finite-invariant-measures-are-conservative:
+  - decl: [MeasureTheory.MeasurePreserving.exists_mem_iterate_mem_of_measure_univ_lt_mul_measure,
+      MeasureTheory.MeasurePreserving.conservative]
+    match: partial
+    note: >-
+      The first is the last claim of (1), the existence of a point x ∈ A with Tᵐ(x) ∈ A and
+      0 < m < n; that the set of these points has positive measure for some m is not stated. The
+      second is (2).
+    checked: 2026-12-27
+
+prop:operations-on-conservative-maps:
+  - decl: [MeasureTheory.Conservative.of_absolutelyContinuous, MeasureTheory.Conservative.congr_ae,
+      MeasureTheory.Conservative.measureRestrict]
+    match: partial
+    note: >-
+      The first two are (1); two measures are equivalent if and only if the same statements hold
+      almost everywhere for them. The third is (2), where the set A need not be measurable. The
+      statements (3), (4), and (5) are not among them.
+    checked: 2026-12-27
+
+thm:poincare-recurrence:
+  - decl: [MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem,
+      MeasureTheory.Conservative.ae_forall_image_mem_imp_frequently_image_mem,
+      MeasureTheory.Conservative.frequently_measure_inter_ne_zero,
+      MeasureTheory.MeasurePreserving.conservative]
+    match: same
+    note: >-
+      The first three are (1), (2), and (3), for a conservative map and a set in the σ-algebra of the
+      completion. The last says that a map that preserves a finite measure is conservative. That
+      something holds for infinitely many n is written ∃ᶠ n in atTop.
+    checked: 2026-12-27
+
+thm:almost-every-point-is-recurrent:
+  - decl: MeasureTheory.Conservative.ae_frequently_mem_of_mem_nhds
+    match: same
+    note: >-
+      The property of x that every neighbourhood of x contains Tⁿ(x) for infinitely many n, which is
+      written ∃ᶠ n in atTop, is recurrence in the sense of Definition~\ref{def:recurrent-point}.
+      OpensMeasurableSpace says that the open sets are measurable.
+    checked: 2026-12-27
+
+cor:recurrence-under-strictly-positive-measures:
+  - decl: MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1). IsOpenPosMeasure says that the measure is strictly positive. Statement (2), that the
+      recurrent points are dense, is not stated.
+    checked: 2026-12-27
+
+thm:iterates-of-conservative-maps:
+  - decl: MeasureTheory.Conservative.iterate
+    match: partial
+    note: >-
+      The iterates of a conservative map are conservative, with T⁰ included. The converse is not
+      stated.
+    checked: 2026-12-27
+
+ex:conservative-maps:
+  - decl: [MeasureTheory.Conservative.id, Real.exists_int_int_abs_mul_sub_le]
+    match: partial
+    note: >-
+      The first is (1) for the identity, and the second is (4). The statements (2) and (3), and (1) for
+      other maps, are not among them.
+    checked: 2026-12-27
+
+# 27-ergodic-maps
+
+def:ergodic-map:
+  - decl: [PreErgodic, QuasiErgodic, Ergodic]
+    match: definition
+    note: >-
+      PreErgodic is the condition of (2) on almost invariant sets, without a hypothesis on the map.
+      QuasiErgodic is (2), except that the map need only be measurable up to a null set, and Ergodic
+      is (3). The notions of (1) have no names there, but PreErgodic writes them out. Of the words of
+      (4), Filter.EventuallyConst, for the filter ae μ, says that a map is constant almost everywhere,
+      and EventuallyEmptyOrUniv, its case for sets, that a set is null or conull.
+    checked: 2026-12-27
+
+thm:ergodicity-and-invariant-sets:
+  - decl: [QuasiErgodic.of_preimage_eq_of_measurable, PreErgodic.measure_self_or_compl_eq_zero,
+      PreErgodic.prob_eq_zero_or_one, Ergodic.of_preimage_eq]
+    match: same
+    note: >-
+      The first two are the two implications of (1), and the last two are those of (2). The second and
+      the third are stated for almost invariant sets. EventuallyEmptyOrUniv says that a set is null or
+      conull.
+    checked: 2026-12-27
+
+prop:subinvariant-sets-of-ergodic-maps:
+  - decl: [Ergodic.ae_empty_or_univ_of_preimage_ae_le', Ergodic.ae_empty_or_univ_of_ae_le_preimage',
+      Ergodic.ae_empty_or_univ_of_image_ae_le']
+    match: partial
+    note: >-
+      The three conditions on A, under the hypothesis (1). The case (2) of conservative maps is not
+      stated.
+    checked: 2026-12-27
+
+thm:orbits-of-ergodic-maps:
+  - decl: Ergodic.measure_iUnion_preimage_iterate_eq_measure_univ
+    source: tauceti
+    match: partial
+    note: >-
+      For an ergodic map and a finite measure: for almost every x there is n with Tⁿ(x) ∈ A. That there
+      are infinitely many such n, which is the last claim, then follows from
+      Theorem~\ref{thm:poincare-recurrence}(2). The equivalence of (a) and (b) is not stated.
+    checked: 2026-12-27
+
+prop:rules-for-ergodic-maps:
+  - decl: [QuasiErgodic.smul_measure, Ergodic.smul_measure, Ergodic.symm, PreErgodic.of_iterate]
+    match: partial
+    note: >-
+      The first is the first claim of (1) for the measures ν = cμ only; for other measures it is not
+      stated. The second is the second claim of (1), the third is the second claim of (2), and the last
+      is (3), stated for the condition on almost invariant sets.
+    checked: 2026-12-27
+
+prop:factors-of-ergodic-maps:
+  - decl: [MeasureTheory.MeasurePreserving.ergodic_of_ergodic_semiconj,
+      MeasureTheory.MeasurePreserving.preErgodic_of_preErgodic_semiconj,
+      MeasureTheory.MeasurePreserving.ergodic_conjugate_iff,
+      MeasureTheory.MeasurePreserving.preErgodic_conjugate_iff]
+    match: partial
+    note: >-
+      The first two are (1) and the last two are (2), if φ ∘ T = S ∘ φ holds at every point, for ergodic
+      maps and for the condition on almost invariant sets. That S is nonsingular if T is nonsingular is
+      not stated.
+    checked: 2026-12-27
+  - decl: [TauCeti.IsFactorMap.ergodic, TauCeti.IsFactorMap.preErgodic]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1), with φ ∘ T = S ∘ φ almost everywhere, for ergodic maps and for the condition on
+      almost invariant sets. That S is nonsingular if T is nonsingular is not stated. Statement (2)
+      follows from (1) for φ and for its inverse.
+    checked: 2026-12-27
+
+thm:ergodicity-and-invariant-functions:
+  - decl: [QuasiErgodic.ae_eq_const_of_ae_eq_comp₀, QuasiErgodic.ae_eq_const_of_ae_eq_comp_ae]
+    match: partial
+    note: >-
+      The first is (1), and the second is (2), for a metrizable space. NullMeasurable is
+      measurability for the σ-algebra of the completion. The converse (3) is not among them.
+    checked: 2026-12-27
+
+prop:lebesgue-decomposition-of-invariant-measures:
+  - decl: [MeasureTheory.MeasurePreserving.singularPart,
+      MeasureTheory.MeasurePreserving.withDensity_rnDeriv]
+    match: same
+    note: >-
+      The first is the singular part and the second is the absolutely continuous part, which
+      Mathlib writes as the measure with the density μ.rnDeriv ν with respect to ν. As here, μ is
+      finite and ν is σ-finite.
+    checked: 2026-12-27
+
+thm:density-of-an-invariant-measure:
+  - decl: MeasureTheory.MeasurePreserving.rnDeriv_comp_aeEq
+    match: partial
+    note: >-
+      Statement (1) if both measures are finite, which contains (2) for a finite measure μ. The case of
+      a σ-finite measure ν in (1) and the case of an infinite measure μ in (2) are not stated.
+    checked: 2026-12-27
+  - decl: MeasureTheory.MeasurePreserving.withDensity_comp
+    source: tauceti
+    match: partial
+    note: >-
+      This contains (3), for any measure ν: the map T takes the measure with the density f ∘ T to the
+      measure with the density f, and these are equal if f ∘ T = f almost everywhere.
+    checked: 2026-12-27
+
+thm:invariant-measures-absolutely-continuous-to-ergodic:
+  - decl: [Ergodic.eq_smul_of_absolutelyContinuous,
+      Ergodic.eq_of_absolutelyContinuous_measure_univ_eq]
+    match: partial
+    note: >-
+      The first is the first claim for a finite measure ν; here ν may be infinite. The second is the
+      second claim, in which ν is finite because ν(X) = μ(X).
+    checked: 2026-12-27
+
+ex:ergodic-maps:
+  - decl: [AddCircle.ergodic_add_right, DenseRange.zpow_of_ergodic_mul_left]
+    match: partial
+    note: >-
+      The first contains (4): a rotation of the circle is ergodic if and only if the angle has infinite
+      order. The second is stated for groups written multiplicatively, and the attribute to_additive
+      derives the additive version from it: if the translation by t is ergodic for a measure that is
+      positive on nonempty open sets, then the integer multiples of t are dense. This gives (5), since
+      the multiples of a real number are not dense in ℝ. The statements (1), (2), and (3) are not among
+      them.
+    checked: 2026-12-27
+  - decl: [TauCeti.ergodic_not_count, TauCeti.not_ergodic_id_count]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (2), for counting measure on the two truth values, which is twice the uniform
+      measure: the exchange of the two points is ergodic, and its square, the identity, is not.
+    checked: 2026-12-27

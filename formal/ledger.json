@@ -2258,6 +2258,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.ergodic_add_right",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/AddCircleAdd.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "ex:ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.exists_norm_eq_of_isOfFinAddOrder",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
@@ -35839,6 +35852,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DenseRange.zpow_of_ergodic_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "ex:ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DenselyOrdered",
   "source": "mathlib",
   "file": "Mathlib/Order/Basic.lean",
@@ -41336,6 +41362,123 @@
   "line": 1036,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "def:ergodic-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.ae_empty_or_univ_of_ae_le_preimage'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:subinvariant-sets-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.ae_empty_or_univ_of_image_ae_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:subinvariant-sets-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.ae_empty_or_univ_of_preimage_ae_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:subinvariant-sets-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.eq_of_absolutelyContinuous_measure_univ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:invariant-measures-absolutely-continuous-to-ergodic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.eq_smul_of_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:invariant-measures-absolutely-continuous-to-ergodic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.of_preimage_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:ergodicity-and-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.smul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:rules-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:rules-for-ergodic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -97665,6 +97808,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Conservative",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:conservative-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.ae_forall_image_mem_imp_frequently_image_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:poincare-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.ae_frequently_mem_of_mem_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:almost-every-point-is-recurrent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:poincare-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.congr_ae",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:operations-on-conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.frequently_measure_inter_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:poincare-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "ex:conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:iterates-of-conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.measureRestrict",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:operations-on-conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.measure_mem_forall_ge_image_notMem_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:conservative-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.of_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:operations-on-conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Content",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Content.lean",
@@ -99680,6 +99966,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Lp.compMeasurePreserving_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 692,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.compMeasurePreservingₗ",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+  "kind": "def",
+  "line": 706,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Lp.compMeasurePreservingₗᵢ",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
@@ -99820,6 +100132,19 @@
   "line": 216,
   "labels": [
    "prop:functions-tempered-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.norm_compMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 658,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -101262,6 +101587,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.ext_of_lintegral",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean",
+  "kind": "theorem",
+  "line": 583,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.finiteSpanningSetsInOpen",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
@@ -102270,6 +102608,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.measurePreserving_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "theorem",
+  "line": 1031,
+  "labels": [
+   "ex:measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.measure_compl_support",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
@@ -102706,6 +103057,19 @@
   "line": 710,
   "labels": [
    "thm:product-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.quasiMeasurePreserving_smul",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "ex:measure-preserving-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -103379,6 +103743,372 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.MeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "structure",
+  "line": 44,
+  "labels": [
+   "def:measure-preserving-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.add_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.aeconst_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:measures-of-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.comp_left_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.comp_right_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.congr",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.conservative",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:finite-invariant-measures-are-conservative",
+   "thm:poincare-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ergodic_conjugate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ergodic_of_ergodic_semiconj",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.exists_mem_iterate_mem_of_measure_univ_lt_mul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:finite-invariant-measures-are-conservative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.lintegral_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Map.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.map_of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.measure_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:measures-of-preimages",
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.measure_preimage_emb",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:measures-of-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.measure_preimage_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:measures-of-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.measure_symmDiff_preimage_iterate_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "prop:displacement-under-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.of_semiconj",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:images-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.preErgodic_conjugate_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.preErgodic_of_preErgodic_semiconj",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.restrict_image_emb",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:restriction-and-gluing-of-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.restrict_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:restriction-and-gluing-of-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.rnDeriv_comp_aeEq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:density-of-an-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.sfinite",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.sigmaFinite",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:lebesgue-decomposition-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.skew_product",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -103386,6 +104116,45 @@
   "line": 904,
   "labels": [
    "prop:skew-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.smul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:rules-for-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.withDensity_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:lebesgue-decomposition-of-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -103608,6 +104377,20 @@
   "line": 199,
   "labels": [
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.NullMeasurableSet.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:measures-of-preimages",
+   "prop:nonsingular-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -103998,6 +104781,123 @@
   "line": 340,
   "labels": [
    "prop:weak-topology-on-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:measure-preserving-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.ae_eq_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.mono",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.preimage_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.preimage_iterate_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.preimage_mono_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:nonsingular-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:nonsingular-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -110481,6 +111381,19 @@
   "line": 135,
   "labels": [
    "prop:shear-maps-on-products-of-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurePreserving_mul_right",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "ex:measure-preserving-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -139677,6 +140590,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PreErgodic",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "def:ergodic-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreErgodic.measure_self_or_compl_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:ergodicity-and-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreErgodic.of_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:rules-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreErgodic.prob_eq_zero_or_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:ergodicity-and-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PreInnerProductSpace.Core",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
@@ -147816,6 +148781,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuasiErgodic",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:ergodic-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiErgodic.ae_eq_const_of_ae_eq_comp_ae",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Function.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:ergodicity-and-invariant-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiErgodic.ae_eq_const_of_ae_eq_comp₀",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Function.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:ergodicity-and-invariant-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiErgodic.of_preimage_eq_of_measurable",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:ergodicity-and-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiErgodic.smul_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:rules-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuasiIso",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
@@ -150981,6 +152011,19 @@
   "line": 307,
   "labels": [
    "thm:bohr-mollerup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.exists_int_int_abs_mul_sub_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "ex:conservative-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -229212,6 +230255,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Equiv.measurePreserving_uniformOn_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/Uniform/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "ex:measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.measure_iUnion_preimage_iterate_eq_measure_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:orbits-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "EuclideanGeometry.inner_fderiv_inversion",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Euclidean/Inversion.lean",
@@ -233894,6 +234963,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Conservative.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "cor:recurrence-under-strictly-positive-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
@@ -234050,6 +235132,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+  "kind": "def",
+  "line": 215,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.curryEquiv",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
@@ -234096,6 +235191,19 @@
   "line": 464,
   "labels": [
    "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.leftInverse_compMeasurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:invariant-measures-and-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -234228,6 +235336,71 @@
   "line": 79,
   "labels": [
    "ex:convolutions-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:monotone-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:monotone-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.piecewise",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:restriction-and-gluing-of-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:measures-of-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.withDensity_comp",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/WithDensity.lean",
+  "kind": "theorem",
+  "line": 426,
+  "labels": [
+   "thm:density-of-an-invariant-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -246014,6 +247187,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.LpKoopman.not_measurePreserving_two_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/RepresentationTheory/Continuous/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "ex:measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
@@ -253582,6 +254768,45 @@
   "line": 38,
   "labels": [
    "def:goldie-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.ergodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.measurePreserving_target",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:images-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.preErgodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:factors-of-ergodic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -272146,6 +273371,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ergodic_not_count",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "ex:ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_gt_of_deriv_deriv_neg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
@@ -278727,6 +279965,19 @@
   "line": 142,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_ergodic_id_count",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "ex:ergodic-maps"
   ],
   "sha256": null,
   "group": 2,

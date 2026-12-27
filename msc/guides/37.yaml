@@ -16,27 +16,37 @@
       [extremely amenable](37-dynamical-systems/06-extreme-amenability): each of its flows has
       a fixed point.
     - >-
-      Ergodic theory studies the actions that preserve a measure, and
-      [classifies](37-dynamical-systems/01-measure-preserving-classification) them up to
+      Ergodic theory studies the maps and the group actions that preserve a measure. If the
+      measure is finite, almost every point of a set
+      [returns to it](37-dynamical-systems/26-conservative-maps) infinitely often. The actions
+      are [classified](37-dynamical-systems/01-measure-preserving-classification) up to
       conjugacy and orbit equivalence. The
       [topological entropy](37-dynamical-systems/24-topological-entropy) of a map measures the
       exponential growth of the number of orbits that can be told apart.
 37Axx:
   title: Ergodic theory
-  topics: classification of measure-preserving actions
+  topics: recurrence, ergodic maps, and measure-preserving actions
   description: >-
-    Ergodic theory in ModernMath: the classification of measure-preserving actions up to
-    conjugacy and up to orbit equivalence.
+    Ergodic theory: measure-preserving maps, the Poincaré recurrence theorem, ergodic maps,
+    and the classification of measure-preserving actions.
   about:
     - >-
-      Ergodic theory
-      [classifies measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
-      up to conjugacy and, more coarsely, up to orbit equivalence. Some classes have concrete
-      invariants, and Borel reducibility measures the complexity of the others.
+      Ergodic theory studies the maps that
+      [preserve a measure](37-dynamical-systems/25-measure-preserving-maps): the preimage of
+      every measurable set has the same measure as the set. If the measure is finite, almost
+      every point of a set returns to it infinitely often, by the
+      [Poincaré recurrence theorem](37-dynamical-systems/26-conservative-maps). A
+      measure-preserving map is [ergodic](37-dynamical-systems/27-ergodic-maps) if the space
+      cannot be divided into two invariant sets of positive measure.
     - >-
-      This sub-area is for measure-preserving and nonsingular transformations, homogeneous
-      flows, cocycles, mixing, ergodic theorems, entropy, and the relations of ergodic theory
-      with number theory, probability theory, and operator algebras.
+      The
+      [classification of measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
+      of a group is up to conjugacy or, more coarsely, up to orbit equivalence. Some classes
+      have concrete invariants, and Borel reducibility measures the complexity of the others.
+    - >-
+      This sub-area is also for homogeneous flows, cocycles, mixing, ergodic theorems,
+      entropy, and the relations of ergodic theory with number theory, probability theory, and
+      operator algebras.
 37Bxx:
   title: Topological dynamics
   topics: minimal flows, extreme amenability, and entropy
