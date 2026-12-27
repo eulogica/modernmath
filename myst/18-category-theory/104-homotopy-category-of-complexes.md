@@ -174,11 +174,11 @@ equivalence. An object of an additive category is zero if and only if its identi
 (2) The functor $\overline G$ has to be $G$ on objects and to map the class of $f$ to $G(f)$. This
 is well defined by the assumption, and it is a functor since $G$ is one.
 
-(3) Compose the functors $X\mapsto X[k]$, $F$, and $H^n$ on complexes with the quotient functors,
-where they have values in complexes. By {prf:ref}`prop-homotopies-of-complexes` the composites map
-homotopic morphisms to the same morphism. So they factor through $\mathrm K(\mathcal A)$ by (2). The
-equations $X[k][l]=X[k+l]$ and $F(X[k])=F(X)[k]$ hold in $\mathrm C(\mathcal A)$ and in
-$\mathrm C(\mathcal B)$.
+(3) The functors $X\mapsto X[k]$ and $F$ on complexes have values in complexes, and we compose them
+with the quotient functors. By {prf:ref}`prop-homotopies-of-complexes` the composites and the
+functors $H^n$ map homotopic morphisms to the same morphism. So they factor through
+$\mathrm K(\mathcal A)$ by (2). The equations $X[k][l]=X[k+l]$ and $F(X[k])=F(X)[k]$ hold in
+$\mathrm C(\mathcal A)$ and in $\mathrm C(\mathcal B)$.
 :::
 
 ## The cylinder
@@ -244,9 +244,10 @@ homotopic morphisms to the same morphism, then it factors through $\mathrm K(\ma
 Let $W$ be the class of homotopy equivalences. By the first assertion and
 {prf:ref}`thm-homotopy-category-of-complexes`(2), every functor on $\mathrm C(\mathcal A)$ that
 inverts $W$ factors uniquely through $\mathrm K(\mathcal A)$. The canonical functor
-$\mathrm C(\mathcal A)\to\mathrm C(\mathcal A)[W^{-1}]$ of {prf:ref}`def-categorical-localisation`
-has the same property. Hence the functor $\mathrm C(\mathcal A)[W^{-1}]\to\mathrm K(\mathcal A)$
-induced by the quotient functor is an isomorphism of categories.
+$\mathrm C(\mathcal A)\to\mathrm C(\mathcal A)[W^{-1}]$ has the same property by
+{prf:ref}`thm-existence-of-categorical-localisation`. Hence the functor
+$\mathrm C(\mathcal A)[W^{-1}]\to\mathrm K(\mathcal A)$ induced by the quotient functor is an
+isomorphism of categories.
 :::
 
 ## The cone of a morphism
@@ -484,7 +485,7 @@ $$
 $$
 
 Its last square commutes, because $f[1]p_f$ is zero in $\mathrm K(\mathcal A)$, by
-{prf:ref}`lem-successive-arrows-in-distinguished-triangles` for the rotation of $T(f)$. By
+{prf:ref}`lem-successive-arrows-in-distinguished-triangles` for $T(f)$. By
 {prf:ref}`thm-isomorphisms-of-distinguished-triangles` the morphism $f$ is an isomorphism in
 $\mathrm K(\mathcal A)$ if and only if $\mathrm{Cone}(f)\to0$ is one.
 :::
@@ -666,8 +667,9 @@ complexes.
 assertion follows from {prf:ref}`thm-five-lemma`(3).
 :::
 
-So the acyclic complexes form a full triangulated subcategory of $\mathrm K(\mathcal A)$ that is
-closed under direct summands, and the quasi-isomorphisms are the morphisms whose cones belong to it.
+So the acyclic complexes form a full subcategory of $\mathrm K(\mathcal A)$ that is closed under
+shifts and direct summands and contains the third object of a distinguished triangle if it contains
+the other two. The quasi-isomorphisms are the morphisms whose cones belong to it.
 
 :::{prf:example} Acyclic complexes and morphisms that are zero on the cohomology
 :label: ex-homotopy-category-of-complexes
@@ -684,7 +686,7 @@ The following examples show that homotopies contain more information than the co
    $f\colon P\to P[1]$ be the morphism that is the identity of $\mathbb Z$ in degree $-1$. Then
    $H^n(f)=0$ for all $n$, since the cohomology of $P$ is concentrated in degree $0$ and that of $P[1]$
    in degree $-1$. But $f$ is not null-homotopic. A homotopy would consist of two integers $a$ and $b$
-   with $1=-2a+2b$, where $-2$ is the differential of $P[1]$.
+   with $1=-2a+2b$, where $-2$ is the differential of $P[1]$, but the right-hand side is even.
 3. Suppose that every short exact sequence in the abelian category $\mathcal A$ splits, as for vector
    spaces over a field. Let $B^n$ be the image of $d^{n-1}$. The splittings of
    $0\to B^n\to Z^n(X)\to H^n(X)\to0$ and of $0\to Z^n(X)\to X^n\to B^{n+1}\to0$ show that $X$ is
@@ -704,14 +706,14 @@ quotient of the cellular chain complex of the topological mapping cone, and the 
 similar description (Section 1.5 of {cite}`Weibel1994`).
 
 Verdier introduced triangulated categories in his thesis on derived categories, and the homotopy
-category of an additive category is its first example (Chapter I, Section 3 of {cite}`Verdier1996`).
-A summary of its results was distributed in 1963, he defended the thesis in 1967, and its text
-appeared in print in 1996 (Preface of {cite}`Verdier1996`). According to Weibel, Puppe had already
-defined stable categories in 1962, which satisfy the axioms of a triangulated category except for
-the octahedron axiom, and he discussed the category $\mathrm K(\mathcal A)$ (Section 4.4 of
-{cite}`Weibel1999`). Verdier also describes the cone by the universal property of
-{prf:ref}`prop-universal-property-of-the-cone` (Chapter I, Proposition 3.1.3 of
-{cite}`Verdier1996`). The proof of {prf:ref}`thm-homotopy-category-is-triangulated` on this page
+category of an additive category is his first example (Chapter I, Section 3.3, and Chapter II, 1.3.1
+and 1.3.2 of {cite}`Verdier1996`). A summary of its results was distributed in 1963, he defended the
+thesis in 1967, and its text appeared in print in 1996 (Preface of {cite}`Verdier1996`). According
+to Weibel, Puppe had already defined stable categories in 1962, which satisfy the axioms of a
+triangulated category except for the octahedron axiom, and he discussed the category
+$\mathrm K(\mathcal A)$ (Section 4.4 of {cite}`Weibel1999`). Verdier also describes the cone by the
+universal property of {prf:ref}`prop-universal-property-of-the-cone` (Chapter I, Proposition 3.1.3
+of {cite}`Verdier1996`). The proof of {prf:ref}`thm-homotopy-category-is-triangulated` on this page
 uses explicit homotopies, as the one of Kashiwara and Schapira (Theorem 11.2.6 of
 {cite}`KashiwaraSchapira2006`) does. The Stacks Project obtains the distinguished triangles from
 sequences that are split in each degree (Tags 014I, 014L, 014Q, and 014S of {cite}`StacksProject`),
@@ -719,8 +721,8 @@ as in {prf:ref}`thm-triangles-of-degreewise-split-sequences`. The description of
 $\mathrm K(\mathcal A)$ by the property of {prf:ref}`thm-localisation-at-homotopy-equivalences`(3),
 with a proof by the cylinder, is in the book of Weibel (Proposition 10.1.2 of {cite}`Weibel1994`).
 
-The literature uses two conventions for the last morphism in the triangle of a cone. Verdier and
-Kashiwara and Schapira take $p_f$ (Chapter I, 3.2.2 of {cite}`Verdier1996`; (11.1.1) of
+The literature uses two conventions for the last morphism in the triangle of a cone. Verdier, and
+also Kashiwara and Schapira, take $p_f$ (Chapter I, 3.2.2 of {cite}`Verdier1996`; (11.1.1) of
 {cite}`KashiwaraSchapira2006`). The morphisms $H^n(Z)\to H^{n+1}(X)$ that this triangle gives for a
 short exact sequence of complexes are then the negatives of the connecting morphisms (Proposition
 12.3.6 of {cite}`KashiwaraSchapira2006`). This page takes $-p_f$, as the Stacks Project does (Tag

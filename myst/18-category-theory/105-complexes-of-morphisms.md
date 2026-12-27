@@ -240,8 +240,8 @@ be the compositions with $f$. The following conditions are equivalent.
 :::{prf:proof}
 Let $u\colon X\to Y$ be null-homotopic. By {prf:ref}`thm-cohomology-of-complexes-of-morphisms`(2) we
 have $u=dh$ with a cochain $h$ of degree $-1$. For every cochain $a$ from $W$ to $X$ the Leibniz
-rule gives $ua=(dh)a=d(ha)+h(da)$. So $a\mapsto ha$ is a homotopy from $u_*$ to $0$. Hence
-$W\mapsto\mathrm{Hom}^\bullet(W,-)$ maps homotopic morphisms to homotopic morphisms, and (1) implies
+rule gives $ua=(dh)a=d(ha)+h(da)$. So $a\mapsto ha$ is a homotopy from $u_*$ to $0$. Hence the
+functor $\mathrm{Hom}^\bullet(W,-)$ maps homotopic morphisms to homotopic morphisms, and (1) implies
 (2). If $a$ is a cochain of degree $n$ from $Y$ to $W$, then $d(ah)=(da)h+(-1)^nau$. So
 $a\mapsto(-1)^nah$ is a homotopy $s$ from $u^*$ to $0$, since
 
@@ -257,7 +257,9 @@ Suppose that (3) holds. In degree $0$ we find with
 $\mathrm{Hom}_{\mathrm K(\mathcal A)}(W,X)\to\mathrm{Hom}_{\mathrm K(\mathcal A)}(W,Y)$ for all $W$.
 By the Yoneda lemma ({prf:ref}`thm-yoneda`) $f$ is an isomorphism in $\mathrm K(\mathcal A)$, and
 hence a homotopy equivalence by {prf:ref}`thm-homotopy-category-of-complexes`(1). The same argument
-in the opposite category shows that (4) implies (1).
+with the maps
+$\mathrm{Hom}_{\mathrm K(\mathcal A)}(Y,W)\to\mathrm{Hom}_{\mathrm K(\mathcal A)}(X,W)$ shows that
+(4) implies (1).
 :::
 
 ## Exact sequences and complexes in one degree
@@ -299,7 +301,7 @@ right inverse, then the last homomorphism is surjective. The long exact sequence
 Applied to $\mathcal A^{\mathrm{op}}$, the proposition gives the corresponding statement for
 $\mathrm{Hom}^\bullet(-,X)$ with injective objects $X^k$.
 
-:::{prf:proposition} Complexes of morphisms from an object
+:::{prf:proposition} Complexes of morphisms from an object and to an object
 :label: prop-complexes-of-morphisms-in-one-degree
 
 Let $A$ be an object of $\mathcal A$, and let $X$ be a complex in $\mathcal A$. We regard $A$ as the
@@ -360,14 +362,15 @@ there are no non-zero cochains of degree $2$.
 Weibel constructs the complex of morphisms from a double complex with the groups
 $\mathrm{Hom}(P_p,I^q)$, by a change of signs, and remarks that different conventions for the signs
 are in use (2.7.4 of {cite}`Weibel1994`). He shows that its cocycles and coboundaries are the
-morphisms to a shift and the null-homotopic ones (2.7.5 of {cite}`Weibel1994`), and that the complex
-is a functor of two variables on homotopy categories that is compatible with their triangulated
-structure (Section 10.7 of {cite}`Weibel1994`). The definition on this page has the signs of
-Kashiwara and Schapira (Section 11.7 of {cite}`KashiwaraSchapira2006`) and of the Stacks Project,
-where the composition and the Leibniz rule are part of the construction of the differential graded
-category of complexes (Tag 09L9 of {cite}`StacksProject`).
-{prf:ref}`thm-cohomology-of-complexes-of-morphisms` is Proposition 11.7.3 of the book of Kashiwara
-and Schapira for $n=0$ (Proposition 11.7.3 of {cite}`KashiwaraSchapira2006`).
+morphisms to a shift and the null-homotopic ones (2.7.5 of {cite}`Weibel1994`). He also states, and
+leaves the proof as an exercise, that the complex is a functor of two variables on homotopy
+categories that is compatible with their triangulated structure (Section 10.7 of
+{cite}`Weibel1994`). The definition on this page has the signs of Kashiwara and Schapira (Section
+11.7 of {cite}`KashiwaraSchapira2006`) and of the Stacks Project, where the composition and the
+Leibniz rule are part of the construction of the differential graded category of complexes (Tag 09L9
+of {cite}`StacksProject`). {prf:ref}`thm-cohomology-of-complexes-of-morphisms` is Proposition 11.7.3
+of the book of Kashiwara and Schapira for $n=0$ (Proposition 11.7.3 of
+{cite}`KashiwaraSchapira2006`).
 
 % formalisation-note
 

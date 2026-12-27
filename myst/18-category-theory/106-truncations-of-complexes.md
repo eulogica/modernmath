@@ -1,11 +1,11 @@
 (sec-truncations-of-complexes)=
 # Truncations of complexes
 
-A truncation of a complex replaces its objects above or below a given degree by zero. The canonical
-truncations of a complex in an abelian category keep its cohomology on one side of the degree and
-remove it on the other side. For example, let $X$ be the complex of abelian groups with
-$\mathbb Z/4$ in every degree and with the multiplication by $2$ as its differentials. It is
-acyclic. Its canonical truncation in the degrees $n\ge0$ is the complex
+A truncation of a complex keeps the part of the complex on one side of a given degree and removes
+the part on the other side. The canonical truncations of a complex in an abelian category keep its
+cohomology on one side of the degree and remove it on the other side. For example, let $X$ be the
+complex of abelian groups with $\mathbb Z/4$ in every degree and with the multiplication by $2$ as
+its differentials. It is acyclic. Its canonical truncation in the degrees $n\ge0$ is the complex
 $\mathbb Z/2\to\mathbb Z/4\to\mathbb Z/4\to\cdots$, which is acyclic as well, and the complex
 $\mathbb Z/4\to\mathbb Z/4\to\cdots$ in the degrees $n\ge0$ is not acyclic.
 
@@ -63,10 +63,10 @@ Let $*$ be one of the symbols $+$, $-$, and $b$.
 :::
 
 :::{prf:proof}
-(1) Let $X^k=0$ and $Y^k=0$ for all $k<n$. The complex $X[m]$ is zero in the degrees $k<n-m$. The
-complexes $\mathrm{Cone}(f)$ and $\mathrm{Cyl}(X)$ with the objects $X^{k+1}\oplus Y^k$ and
-$X^k\oplus X^{k+1}\oplus X^k$ are zero in the degrees $k<n-1$. The argument for complexes that are
-bounded above is the same.
+(1) Let $X^k=0$ and $Y^k=0$ for all $k<n$. The complex $X[m]$ is zero in the degrees $k<n-m$ for
+every integer $m$. The complexes $\mathrm{Cone}(f)$ and $\mathrm{Cyl}(X)$ with the objects
+$X^{k+1}\oplus Y^k$ and $X^k\oplus X^{k+1}\oplus X^k$ are zero in the degrees $k<n-1$. The argument
+for complexes that are bounded above is the same.
 
 (2) The category $\mathrm K^*(\mathcal A)$ is a full subcategory of $\mathrm K(\mathcal A)$ that
 contains the zero complex and biproducts, and by (1) it is closed under shifts. By (1) and
@@ -283,9 +283,9 @@ to $H^k(f)$ for $k\le n$, and it is a morphism between zero objects for $k>n$.
 :::{prf:proposition} Consecutive truncations
 :label: prop-exact-sequences-of-truncations
 
-Let $X$ be a complex in $\mathcal A$, let $n$ be an integer, and let $B^{n+1}$ be the image of
-$d^n$. We write $X/\tau^{\le n}X$ for the cokernel of $\iota_n$, and we regard $\tau^{\le n-1}X$ as
-a subobject of $\tau^{\le n}X$.
+Let $X$ be a complex in $\mathcal A$, let $n$ be an integer, and let $B^m$ be the image of $d^{m-1}$
+for every integer $m$. We write $X/\tau^{\le n}X$ for the cokernel of $\iota_n$, and we regard
+$\tau^{\le n-1}X$ as a subobject of $\tau^{\le n}X$.
 
 1. The complex $X/\tau^{\le n}X$ is $B^{n+1}\to X^{n+1}\to X^{n+2}\to\cdots$ in the degrees $k\ge n$,
    up to isomorphism. The morphism $\pi_{n+1}$ induces an epimorphism
@@ -371,7 +371,11 @@ $h'^k\colon W^k\to(\tau^{\le n}X)^{k-1}$ with $\iota_nh'=h$. Hence $\iota_n(dh'+
 $h'$ is a homotopy from $g$ to $0$, since $\iota_n$ is a monomorphism in each degree. So the second
 map is injective, as it is a homomorphism of groups.
 
-(2) This is (1) for the category $\mathcal A^{\mathrm{op}}$.
+(2) This is (1) for the category $\mathcal A^{\mathrm{op}}$. The isomorphism
+$\mathrm C(\mathcal A)^{\mathrm{op}}\to\mathrm C(\mathcal A^{\mathrm{op}})$ of
+{prf:ref}`prop-opposite-complexes` preserves homotopies: a homotopy with the components
+$h^k\colon X^k\to Y^{k-1}$ corresponds to the one with the components
+$h^{1-k}\colon(Y^{\mathrm{op}})^k\to(X^{\mathrm{op}})^{k-1}$ in $\mathcal A^{\mathrm{op}}$.
 
 (3) Let $f$ and $g$ be homotopic morphisms $X\to Y$. Then $\iota_n\tau^{\le n}f=f\iota_n$ and
 $\iota_n\tau^{\le n}g=g\iota_n$ are homotopic, and $\tau^{\le n}f$ and $\tau^{\le n}g$ are homotopic
@@ -413,8 +417,9 @@ acyclic.
 2. The complex $\tau^{\ge0}X$ is $\mathbb Z/2\to\mathbb Z/4\to\mathbb Z/4\to\cdots$, where the first
    homomorphism maps the class of $a$ to $2a$. It is acyclic.
 3. The stupid truncations do not define functors on the homotopy category. Let $A\ne0$ be an object of
-   an abelian category. The complex $\mathrm{Cone}(1_A)$ with $A$ in the degrees $-1$ and $0$ is
-   contractible, and $\sigma^{\ge0}\mathrm{Cone}(1_A)=A[0]$ is not contractible, since $H^0(A[0])=A$.
+   an abelian category. The complex $\mathrm{Cone}(1_{A[0]})$ with $A$ in the degrees $-1$ and $0$ is
+   contractible, and $\sigma^{\ge0}\mathrm{Cone}(1_{A[0]})=A[0]$ is not contractible, since
+   $H^0(A[0])=A$.
 :::
 
 % history
@@ -434,15 +439,17 @@ quasi-isomorphisms that relate the canonical truncations (Section 12.3 of
 {cite}`KashiwaraSchapira2006`), and they state that these truncations preserve homotopies (Lemma
 12.3.2 of {cite}`KashiwaraSchapira2006`). The distinguished triangles of the stupid truncations and
 the fact that these do not define functors on the homotopy category are an exercise in their book
-(Exercise 11.12 of {cite}`KashiwaraSchapira2006`). The examples of this page are elementary.
+(Exercise 11.12 of {cite}`KashiwaraSchapira2006`). The complex of the groups $\mathbb Z/4$ in
+{prf:ref}`ex-truncations` is an example of Weibel for an acyclic complex that is not contractible
+(Example 1.4.2 of {cite}`Weibel1994`).
 
 % formalisation-note
 
-In Mathlib truncations are defined for every embedding of one complex shape into another one, in the
-files of the directory `Mathlib/Algebra/Homology/Embedding`, by Joël Riou. The documentation of the
-file `Extend.lean` says that the extension of complexes by zero first appeared in the Liquid Tensor
-Experiment. The file `CochainComplex.lean` of this directory gives the case of complexes indexed by
-the integers. The categories of bounded complexes are in
+In Mathlib truncations are defined for embeddings of one complex shape into another one with
+suitable conditions, in the files of the directory `Mathlib/Algebra/Homology/Embedding`, by Joël
+Riou. The documentation of the file `Extend.lean` says that the extension of complexes by zero first
+appeared in the Liquid Tensor Experiment. The file `CochainComplex.lean` of this directory gives the
+case of complexes indexed by the integers. The categories of bounded complexes are in
 `Mathlib/Algebra/Homology/CochainComplexPlus.lean`,
 `Mathlib/Algebra/Homology/CochainComplexMinus.lean`, and
 `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, also by Joël Riou.

@@ -31,7 +31,7 @@ lemma, the formula determines the morphism.
 
 \begin{definition}[Complexes in an additive category and their shifts]\label{def:shift-of-complexes}
 \uses{def:additive-category, def:complex-in-an-abelian-category}
-\origin{\cite[Definition~11.3.1 and Section~11.3]{KashiwaraSchapira2006}; \cite[Tag~011G]{StacksProject}}
+\origin{\cite[Definition~11.3.1 and Notations~11.3.2]{KashiwaraSchapira2006}; \cite[Tag~011G]{StacksProject}}
 Complexes in $\mathcal A$ and their morphisms are defined as in Definition~\ref{def:complex-in-an-abelian-category}, since this part of the definition uses only composites and zero
 morphisms. They form a category $\mathrm C(\mathcal A)$. It is additive, with the biproducts $(X\oplus Y)^n=X^n\oplus Y^n$.
 
@@ -139,7 +139,7 @@ by the quotient functor. The assertion on isomorphisms is the definition of a ho
 
 (2) The functor $\overline G$ has to be $G$ on objects and to map the class of $f$ to $G(f)$. This is well defined by the assumption, and it is a functor since $G$ is one.
 
-(3) Compose the functors $X\mapsto X[k]$, $F$, and $H^n$ on complexes with the quotient functors, where they have values in complexes. By Proposition~\ref{prop:homotopies-of-complexes} the composites map homotopic
+(3) The functors $X\mapsto X[k]$ and $F$ on complexes have values in complexes, and we compose them with the quotient functors. By Proposition~\ref{prop:homotopies-of-complexes} the composites and the functors $H^n$ map homotopic
 morphisms to the same morphism. So they factor through $\mathrm K(\mathcal A)$ by (2). The equations $X[k][l]=X[k+l]$ and $F(X[k])=F(X)[k]$ hold in $\mathrm C(\mathcal A)$ and in $\mathrm C(\mathcal B)$.
 \end{proof}
 
@@ -171,7 +171,7 @@ The cylinder of a complex $X$ in $\mathcal A$ describes homotopies and makes the
 \end{theorem}
 
 \begin{proof}
-\uses{thm:homotopy-category-of-complexes, def:categorical-localisation}
+\uses{thm:homotopy-category-of-complexes, def:categorical-localisation, thm:existence-of-categorical-localisation}
 (1) A family of morphisms $\varphi^n\colon\mathrm{Cyl}(X)^n\to Y^n$ has the form $\varphi(a,x,b)=fa+hx+gb$. We have
 \[
 d\varphi(a,x,b)=dfa+dhx+dgb,\qquad\varphi d(a,x,b)=fda+fx-hdx+gdb-gx.
@@ -189,7 +189,7 @@ morphism of (1). Then $G(f)=G(\varphi)G(i_0)=G(\varphi)G(i_1)=G(g)$. Conversely,
 Theorem~\ref{thm:homotopy-category-of-complexes}(2), and homotopy equivalences are isomorphisms there.
 
 Let $W$ be the class of homotopy equivalences. By the first assertion and Theorem~\ref{thm:homotopy-category-of-complexes}(2), every functor on $\mathrm C(\mathcal A)$ that inverts $W$ factors uniquely through
-$\mathrm K(\mathcal A)$. The canonical functor $\mathrm C(\mathcal A)\to\mathrm C(\mathcal A)[W^{-1}]$ of Definition~\ref{def:categorical-localisation} has the same property. Hence the functor
+$\mathrm K(\mathcal A)$. The canonical functor $\mathrm C(\mathcal A)\to\mathrm C(\mathcal A)[W^{-1}]$ has the same property by Theorem~\ref{thm:existence-of-categorical-localisation}. Hence the functor
 $\mathrm C(\mathcal A)[W^{-1}]\to\mathrm K(\mathcal A)$ induced by the quotient functor is an isomorphism of categories.
 \end{proof}
 
@@ -240,7 +240,7 @@ morphisms $\varphi\colon\mathrm{Cone}(1_X)\to Y$ with $\varphi i_{1_X}=f$.
 
 \begin{proposition}[Morphisms of cones]\label{prop:morphisms-of-cones}
 \uses{def:cone-of-a-morphism-of-complexes, def:homotopy-of-complexes}
-\origin{\cite[Proposition~11.1.4]{KashiwaraSchapira2006}; \cite[Tag~014F]{StacksProject}}
+\origin{\cite[Chapter~I, 3.1.2]{Verdier1996}; \cite[Section~11.1, p.~271, and Remark~11.1.5]{KashiwaraSchapira2006}; \cite[Tag~014F]{StacksProject}}
 Let $f\colon X\to Y$, $f'\colon X'\to Y'$, $u\colon X\to X'$, and $v\colon Y\to Y'$ be morphisms of complexes in $\mathcal A$, and let $s$ be a homotopy from $vf$ to $f'u$.
 \begin{enumerate}
 \item The formula $c(x,y)=(ux,vy+sx)$ defines a morphism of complexes $c\colon\mathrm{Cone}(f)\to\mathrm{Cone}(f')$ with $ci_f=i_{f'}v$ and $p_{f'}c=u[1]p_f$.
@@ -347,6 +347,7 @@ The last assertion follows from Proposition~\ref{prop:morphisms-of-cones}(3), si
 
 \begin{corollary}[Homotopy equivalences and contractible cones]\label{cor:contractible-cones}
 \uses{def:homotopy-of-complexes, def:cone-of-a-morphism-of-complexes, prop:morphisms-of-cones}
+\origin{\cite[Exercise~11.5]{KashiwaraSchapira2006}}
 \source{\cite[Tags~014A and~05QR]{StacksProject}}
 A morphism $f\colon X\to Y$ of complexes in $\mathcal A$ is a homotopy equivalence if and only if $\mathrm{Cone}(f)$ is contractible. In the situation of Proposition~\ref{prop:morphisms-of-cones}, if two of the morphisms $u$, $v$, and $c$ are homotopy equivalences,
 then so is the third.
@@ -358,7 +359,7 @@ The morphisms $(u,v,c)$ form a morphism of the distinguished triangles $T(f)$ an
 \[
 (f,1_Y,0)\colon T(f)\to\bigl(Y\xrightarrow{1}Y\to0\to Y[1]\bigr).
 \]
-Its last square commutes, because $f[1]p_f$ is zero in $\mathrm K(\mathcal A)$, by Lemma~\ref{lem:successive-arrows-in-distinguished-triangles} for the rotation of $T(f)$. By Theorem~\ref{thm:isomorphisms-of-distinguished-triangles} the morphism $f$ is an isomorphism in $\mathrm K(\mathcal A)$ if and only if
+Its last square commutes, because $f[1]p_f$ is zero in $\mathrm K(\mathcal A)$, by Lemma~\ref{lem:successive-arrows-in-distinguished-triangles} for $T(f)$. By Theorem~\ref{thm:isomorphisms-of-distinguished-triangles} the morphism $f$ is an isomorphism in $\mathrm K(\mathcal A)$ if and only if
 $\mathrm{Cone}(f)\to0$ is one.
 \end{proof}
 
@@ -379,7 +380,7 @@ in each degree. The morphisms $s^n$ and $r^n$ need not commute with the differen
 
 \begin{theorem}[Triangles of degreewise split sequences]\label{thm:triangles-of-degreewise-split-sequences}
 \uses{def:degreewise-split-sequence, thm:homotopy-category-is-triangulated}
-\origin{\cite[Tags~014I, 014L, and~014Q]{StacksProject}}
+\origin{\cite[Tags~014I, 014L, and~014Q]{StacksProject}; \cite[Exercise~11.8]{KashiwaraSchapira2006}}
 Let $X\xrightarrow{i}Y\xrightarrow{q}Z$ with $s$ and $r$ be a degreewise split sequence of complexes in $\mathcal A$.
 \begin{enumerate}
 \item The connecting morphism is a morphism of complexes $\partial\colon Z\to X[1]$ with $ds-sd=i\partial$ in each degree.
@@ -433,7 +434,7 @@ For example, $Y\xrightarrow{i_f}\mathrm{Cone}(f)\xrightarrow{p_f}X[1]$ with $sx=
 
 \begin{theorem}[Cohomology of cones]\label{thm:cohomology-of-cones}
 \uses{thm:homotopy-category-is-triangulated, thm:homotopy-category-of-complexes, thm:long-exact-cohomology-sequence, def:cone-of-a-morphism-of-complexes}
-\origin{\cite[Corollaries~12.3.4 and~12.3.5]{KashiwaraSchapira2006}; \cite[Lemma~1.5.3]{Weibel1994}; \cite[Tags~05RS and~05ST]{StacksProject}}
+\origin{\cite[Corollaries~12.3.4 and~12.3.5 and Proposition~12.3.6]{KashiwaraSchapira2006}; \cite[Lemma~1.5.3, 1.5.8, and Exercise~1.5.6]{Weibel1994}; \cite[Tags~05RS and~05ST]{StacksProject}}
 Let $\mathcal A$ be abelian.
 \begin{enumerate}
 \item For every distinguished triangle $X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1]$ in $\mathrm K(\mathcal A)$ the sequence of the morphisms $H^n(f)$, $H^n(g)$, and $H^n(h)$,
@@ -481,7 +482,7 @@ complexes.
 (3) The morphism of triangles induces a morphism between the two long exact sequences, so the assertion follows from Theorem~\ref{thm:five-lemma}(3).
 \end{proof}
 
-So the acyclic complexes form a full triangulated subcategory of $\mathrm K(\mathcal A)$ that is closed under direct summands, and the quasi-isomorphisms are the morphisms whose cones belong to it.
+So the acyclic complexes form a full subcategory of $\mathrm K(\mathcal A)$ that is closed under shifts and direct summands and contains the third object of a distinguished triangle if it contains the other two. The quasi-isomorphisms are the morphisms whose cones belong to it.
 
 \begin{example}[Acyclic complexes and morphisms that are zero on the cohomology]\label{ex:homotopy-category-of-complexes}
 \uses{thm:homotopy-category-of-complexes, prop:homotopies-of-complexes, def:shift-of-complexes}
@@ -490,7 +491,7 @@ The following examples show that homotopies contain more information than the co
 \item The exact sequence $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ is an acyclic complex of abelian groups. It is not contractible: a homotopy from the identity to $0$ would contain a homomorphism $h\colon\mathbb Z/2\to\mathbb Z$ whose composite with
   $\mathbb Z\to\mathbb Z/2$ is the identity of $\mathbb Z/2$, but every homomorphism $\mathbb Z/2\to\mathbb Z$ is zero. So an acyclic complex need not be zero in $\mathrm K(\mathcal A)$.
 \item Let $P$ be the complex of abelian groups with $P^{-1}=P^0=\mathbb Z$, with $d^{-1}=2$, and with zero in the other degrees. The complex $P[1]$ has the group $\mathbb Z$ in the degrees $-2$ and $-1$. Let $f\colon P\to P[1]$ be the morphism that is the identity of $\mathbb Z$ in degree $-1$. Then
-  $H^n(f)=0$ for all $n$, since the cohomology of $P$ is concentrated in degree $0$ and that of $P[1]$ in degree $-1$. But $f$ is not null-homotopic. A homotopy would consist of two integers $a$ and $b$ with $1=-2a+2b$, where $-2$ is the differential of $P[1]$.
+  $H^n(f)=0$ for all $n$, since the cohomology of $P$ is concentrated in degree $0$ and that of $P[1]$ in degree $-1$. But $f$ is not null-homotopic. A homotopy would consist of two integers $a$ and $b$ with $1=-2a+2b$, where $-2$ is the differential of $P[1]$, but the right-hand side is even.
 \item Suppose that every short exact sequence in the abelian category $\mathcal A$ splits, as for vector spaces over a field. Let $B^n$ be the image of $d^{n-1}$. The splittings of $0\to B^n\to Z^n(X)\to H^n(X)\to0$ and of $0\to Z^n(X)\to X^n\to B^{n+1}\to0$ show that $X$ is
   isomorphic to the direct sum of the complex of the objects $H^n(X)$, with zero differentials, and of the complex with the objects $B^n\oplus B^{n+1}$ and the differentials $(b,b')\mapsto(b',0)$. The second complex is contractible by $(b,b')\mapsto(0,b)$. So $X$ is
   isomorphic to the complex of its cohomology objects in $\mathrm K(\mathcal A)$, and it is contractible if and only if it is acyclic.
@@ -503,13 +504,13 @@ Cartan and Eilenberg define homotopies of maps of complexes of modules and note 
 have their names from topology. For a cellular map between cell complexes, the cone of the induced map of cellular chain complexes is a quotient of the cellular chain complex of the topological mapping cone, and the cylinder has a similar
 description \cite[Section~1.5]{Weibel1994}.
 
-Verdier introduced triangulated categories in his thesis on derived categories, and the homotopy category of an additive category is its first example \cite[Chapter~I, Section~3]{Verdier1996}. A summary of its results was distributed in 1963, he defended the thesis in 1967, and its text appeared in print in 1996 \cite[Preface]{Verdier1996}. According to
+Verdier introduced triangulated categories in his thesis on derived categories, and the homotopy category of an additive category is his first example \cite[Chapter~I, Section~3.3, and Chapter~II, 1.3.1 and~1.3.2]{Verdier1996}. A summary of its results was distributed in 1963, he defended the thesis in 1967, and its text appeared in print in 1996 \cite[Preface]{Verdier1996}. According to
 Weibel, Puppe had already defined stable categories in 1962, which satisfy the axioms of a triangulated category except for the octahedron axiom, and he discussed the category $\mathrm K(\mathcal A)$ \cite[Section~4.4]{Weibel1999}. Verdier also describes the cone by the universal property of
 Proposition~\ref{prop:universal-property-of-the-cone} \cite[Chapter~I, Proposition~3.1.3]{Verdier1996}. The proof of Theorem~\ref{thm:homotopy-category-is-triangulated} on this page uses explicit homotopies, as the one of Kashiwara and Schapira
 \cite[Theorem~11.2.6]{KashiwaraSchapira2006} does. The Stacks Project obtains the distinguished triangles from sequences that are split in each degree \cite[Tags~014I, 014L, 014Q, and~014S]{StacksProject}, as in Theorem~\ref{thm:triangles-of-degreewise-split-sequences}. The description
 of $\mathrm K(\mathcal A)$ by the property of Theorem~\ref{thm:localisation-at-homotopy-equivalences}(3), with a proof by the cylinder, is in the book of Weibel \cite[Proposition~10.1.2]{Weibel1994}.
 
-The literature uses two conventions for the last morphism in the triangle of a cone. Verdier and Kashiwara and Schapira take $p_f$ \cite[Chapter~I, 3.2.2]{Verdier1996}, \cite[(11.1.1)]{KashiwaraSchapira2006}. The morphisms $H^n(Z)\to H^{n+1}(X)$ that this triangle gives for a short exact sequence of complexes
+The literature uses two conventions for the last morphism in the triangle of a cone. Verdier, and also Kashiwara and Schapira, take $p_f$ \cite[Chapter~I, 3.2.2]{Verdier1996}, \cite[(11.1.1)]{KashiwaraSchapira2006}. The morphisms $H^n(Z)\to H^{n+1}(X)$ that this triangle gives for a short exact sequence of complexes
 are then the negatives of the connecting morphisms \cite[Proposition~12.3.6]{KashiwaraSchapira2006}. This page takes $-p_f$, as the Stacks Project does \cite[Tag~014L]{StacksProject}, and there is no sign in Theorem~\ref{thm:cohomology-of-cones}(2). The two classes of distinguished triangles correspond to each
 other by the change of the sign of the third morphism.
 

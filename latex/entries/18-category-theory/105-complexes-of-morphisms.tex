@@ -105,7 +105,7 @@ since $h$ has the degree $n-1$. The second assertion is the case $n=0$ for $f-g$
 
 \begin{proposition}[Shifts of complexes of morphisms]\label{prop:shifts-of-complexes-of-morphisms}
 \uses{def:complex-of-morphisms, def:shift-of-complexes}
-\source{\cite[Section~11.7]{KashiwaraSchapira2006}}
+\source{see also \cite[Section~11.7]{KashiwaraSchapira2006}}
 Let $X$ and $Y$ be complexes in $\mathcal A$, and let $k$ be an integer.
 \begin{enumerate}
 \item We have $\mathrm{Hom}^\bullet(X,Y[k])=\mathrm{Hom}^\bullet(X,Y)[k]$.
@@ -122,7 +122,7 @@ $\mathrm{Hom}^\bullet(X,Y)$. The differential of $\mathrm{Hom}^\bullet(X,Y)[-k]$
 
 \begin{theorem}[Complexes of morphisms and cones]\label{thm:cones-and-complexes-of-morphisms}
 \uses{def:complex-of-morphisms, def:cone-of-a-morphism-of-complexes, prop:composition-of-cochains}
-\source{\cite[Section~10.7]{Weibel1994}}
+\source{see also \cite[Section~10.7]{Weibel1994}}
 Let $f\colon X\to Y$ be a morphism of complexes in $\mathcal A$, and let $W$ be a complex in $\mathcal A$.
 \begin{enumerate}
 \item Let $f_*\colon\mathrm{Hom}^\bullet(W,X)\to\mathrm{Hom}^\bullet(W,Y)$ be the morphism $a\mapsto fa$. There is an isomorphism of complexes
@@ -178,22 +178,22 @@ be the compositions with $f$. The following conditions are equivalent.
 
 \begin{proof}
 \uses{thm:cohomology-of-complexes-of-morphisms, prop:composition-of-cochains, prop:homotopies-of-complexes, thm:homotopy-category-of-complexes, thm:yoneda}
-Let $u\colon X\to Y$ be null-homotopic. By Theorem~\ref{thm:cohomology-of-complexes-of-morphisms}(2) we have $u=dh$ with a cochain $h$ of degree $-1$. For every cochain $a$ from $W$ to $X$ the Leibniz rule gives $ua=(dh)a=d(ha)+h(da)$. So $a\mapsto ha$ is a homotopy from $u_*$ to $0$. Hence
-$W\mapsto\mathrm{Hom}^\bullet(W,-)$ maps homotopic morphisms to homotopic morphisms, and (1) implies (2). If $a$ is a cochain of degree $n$ from $Y$ to $W$, then $d(ah)=(da)h+(-1)^nau$. So $a\mapsto(-1)^nah$ is a homotopy $s$ from $u^*$ to $0$, since
+Let $u\colon X\to Y$ be null-homotopic. By Theorem~\ref{thm:cohomology-of-complexes-of-morphisms}(2) we have $u=dh$ with a cochain $h$ of degree $-1$. For every cochain $a$ from $W$ to $X$ the Leibniz rule gives $ua=(dh)a=d(ha)+h(da)$. So $a\mapsto ha$ is a homotopy from $u_*$ to $0$. Hence the functor
+$\mathrm{Hom}^\bullet(W,-)$ maps homotopic morphisms to homotopic morphisms, and (1) implies (2). If $a$ is a cochain of degree $n$ from $Y$ to $W$, then $d(ah)=(da)h+(-1)^nau$. So $a\mapsto(-1)^nah$ is a homotopy $s$ from $u^*$ to $0$, since
 \[
 (ds+sd)a=(-1)^nd(ah)+(-1)^{n+1}(da)h=au.
 \]
 Hence (1) also implies that $f^*$ is a homotopy equivalence, and therefore (4), by Proposition~\ref{prop:homotopies-of-complexes}(3). In the same way (2) implies (3).
 
 Suppose that (3) holds. In degree $0$ we find with Theorem~\ref{thm:cohomology-of-complexes-of-morphisms}(3) that the composition with $f$ is a bijection $\mathrm{Hom}_{\mathrm K(\mathcal A)}(W,X)\to\mathrm{Hom}_{\mathrm K(\mathcal A)}(W,Y)$ for all $W$. By the Yoneda lemma (Theorem~\ref{thm:yoneda}) $f$ is an
-isomorphism in $\mathrm K(\mathcal A)$, and hence a homotopy equivalence by Theorem~\ref{thm:homotopy-category-of-complexes}(1). The same argument in the opposite category shows that (4) implies (1).
+isomorphism in $\mathrm K(\mathcal A)$, and hence a homotopy equivalence by Theorem~\ref{thm:homotopy-category-of-complexes}(1). The same argument with the maps $\mathrm{Hom}_{\mathrm K(\mathcal A)}(Y,W)\to\mathrm{Hom}_{\mathrm K(\mathcal A)}(X,W)$ shows that (4) implies (1).
 \end{proof}
 
 \subsection{Exact sequences and complexes in one degree}
 
 \begin{proposition}[Exactness of complexes of morphisms]\label{prop:exactness-of-complexes-of-morphisms}
 \uses{def:complex-of-morphisms, def:exact-sequence, def:projective-injective, thm:homotopy-category-of-complexes, def:degreewise-split-sequence}
-\source{\cite[Section~10.7]{Weibel1994}}
+\source{see also \cite[2.7.4]{Weibel1994}}
 Let $\mathcal A$ be abelian, let $0\to Y'\to Y\to Y''\to0$ be an exact sequence of complexes in $\mathcal A$, and let $X$ be a complex in $\mathcal A$. The sequence
 \[
 0\to\mathrm{Hom}^\bullet(X,Y')\to\mathrm{Hom}^\bullet(X,Y)\to\mathrm{Hom}^\bullet(X,Y'')
@@ -217,9 +217,9 @@ Theorem~\ref{thm:long-exact-cohomology-sequence}, with the groups of Theorem~\re
 
 Applied to $\mathcal A^{\mathrm{op}}$, the proposition gives the corresponding statement for $\mathrm{Hom}^\bullet(-,X)$ with injective objects $X^k$.
 
-\begin{proposition}[Complexes of morphisms from an object]\label{prop:complexes-of-morphisms-in-one-degree}
+\begin{proposition}[Complexes of morphisms from an object and to an object]\label{prop:complexes-of-morphisms-in-one-degree}
 \uses{def:complex-of-morphisms, def:projective-injective, prop:cohomology-functors, thm:homotopy-category-of-complexes}
-\source{\cite[2.7.5]{Weibel1994}}
+\source{see also \cite[2.7.5]{Weibel1994}}
 Let $A$ be an object of $\mathcal A$, and let $X$ be a complex in $\mathcal A$. We regard $A$ as the complex $A[0]$.
 \begin{enumerate}
 \item The complex $\mathrm{Hom}^\bullet(A,X)$ consists of the groups $\mathrm{Hom}_{\mathcal A}(A,X^n)$ with the differentials $u\mapsto du$. So $\mathrm{Hom}_{\mathrm K(\mathcal A)}(A,X[n])$ is the quotient of the group of all $u\colon A\to X^n$ with $du=0$ by the subgroup of all $dv$ with $v\colon A\to X^{n-1}$.
@@ -256,7 +256,7 @@ a graded ring. It is $(\mathbb Z/2)[\theta]$ with $\theta^2=0$, since there are 
 \history
 
 Weibel constructs the complex of morphisms from a double complex with the groups $\mathrm{Hom}(P_p,I^q)$, by a change of signs, and remarks that different conventions for the signs are in use \cite[2.7.4]{Weibel1994}. He shows that its cocycles and coboundaries are the morphisms to a shift and the
-null-homotopic ones \cite[2.7.5]{Weibel1994}, and that the complex is a functor of two variables on homotopy categories that is compatible with their triangulated structure \cite[Section~10.7]{Weibel1994}. The definition on this page has the signs of Kashiwara and Schapira
+null-homotopic ones \cite[2.7.5]{Weibel1994}. He also states, and leaves the proof as an exercise, that the complex is a functor of two variables on homotopy categories that is compatible with their triangulated structure \cite[Section~10.7]{Weibel1994}. The definition on this page has the signs of Kashiwara and Schapira
 \cite[Section~11.7]{KashiwaraSchapira2006} and of the Stacks Project, where the composition and the Leibniz rule are part of the construction of the differential graded category of complexes \cite[Tag~09L9]{StacksProject}. Theorem~\ref{thm:cohomology-of-complexes-of-morphisms} is Proposition~11.7.3 of the book of
 Kashiwara and Schapira for $n=0$ \cite[Proposition~11.7.3]{KashiwaraSchapira2006}.
 

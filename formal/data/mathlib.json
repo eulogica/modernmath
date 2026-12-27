@@ -14678,6 +14678,22 @@
    "start": 557,
    "kind": "lemma"
   },
+  "CochainComplex.HomComplex.Cocycle.fromSingleMk_mem_coboundaries_iff": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle",
+   "line": 332,
+   "end": 345,
+   "start": 332,
+   "kind": "lemma"
+  },
+  "CochainComplex.HomComplex.Cocycle.fromSingleMk_surjective": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle",
+   "line": 292,
+   "end": 299,
+   "start": 292,
+   "kind": "lemma"
+  },
   "CochainComplex.HomComplex.Cocycle.shiftedHomComp_equivHomShift_symm": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
    "module": "Mathlib.Algebra.Homology.HomotopyCategory.HomComplexShift",
@@ -14740,6 +14756,14 @@
    "line": 950,
    "end": 957,
    "start": 949,
+   "kind": "lemma"
+  },
+  "CochainComplex.HomComplex.δ_ofHom": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.HomComplex",
+   "line": 532,
+   "end": 538,
+   "start": 531,
    "kind": "lemma"
   },
   "CochainComplex.HomComplex.δ_ofHom_comp": {
@@ -14838,6 +14862,14 @@
    "start": 235,
    "kind": "lemma"
   },
+  "CochainComplex.isGE_iff": {
+   "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+   "module": "Mathlib.Algebra.Homology.Embedding.CochainComplex",
+   "line": 162,
+   "end": 170,
+   "start": 162,
+   "kind": "lemma"
+  },
   "CochainComplex.isIso_ιTruncLE_iff": {
    "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
    "module": "Mathlib.Algebra.Homology.Embedding.CochainComplex",
@@ -14852,6 +14884,22 @@
    "line": 289,
    "end": 290,
    "start": 289,
+   "kind": "lemma"
+  },
+  "CochainComplex.isLE_iff": {
+   "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+   "module": "Mathlib.Algebra.Homology.Embedding.CochainComplex",
+   "line": 172,
+   "end": 180,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "CochainComplex.isStrictlyGE_iff": {
+   "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+   "module": "Mathlib.Algebra.Homology.Embedding.CochainComplex",
+   "line": 142,
+   "end": 150,
+   "start": 142,
    "kind": "lemma"
   },
   "CochainComplex.isStrictlyGE_mappingCone": {
@@ -14869,6 +14917,22 @@
    "end": 385,
    "start": 381,
    "kind": "lemma"
+  },
+  "CochainComplex.isStrictlyLE_iff": {
+   "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+   "module": "Mathlib.Algebra.Homology.Embedding.CochainComplex",
+   "line": 152,
+   "end": 160,
+   "start": 152,
+   "kind": "lemma"
+  },
+  "CochainComplex.isoHomologyπ₀": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 788,
+   "end": 789,
+   "start": 786,
+   "kind": "abbrev"
   },
   "CochainComplex.mappingCone": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
@@ -14966,6 +15030,14 @@
    "start": 70,
    "kind": "def"
   },
+  "CochainComplex.mappingCone.inl_descCochain": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.MappingCone",
+   "line": 318,
+   "end": 320,
+   "start": 317,
+   "kind": "lemma"
+  },
   "CochainComplex.mappingCone.inr": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
    "module": "Mathlib.Algebra.Homology.HomotopyCategory.MappingCone",
@@ -14973,6 +15045,14 @@
    "end": 75,
    "start": 74,
    "kind": "def"
+  },
+  "CochainComplex.mappingCone.inr_descCochain": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.MappingCone",
+   "line": 323,
+   "end": 325,
+   "start": 322,
+   "kind": "lemma"
   },
   "CochainComplex.mappingCone.lift": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
@@ -14989,6 +15069,22 @@
    "end": 430,
    "start": 426,
    "kind": "def"
+  },
+  "CochainComplex.mappingCone.liftCochain_fst": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.MappingCone",
+   "line": 435,
+   "end": 437,
+   "start": 434,
+   "kind": "lemma"
+  },
+  "CochainComplex.mappingCone.liftCochain_snd": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.MappingCone",
+   "line": 440,
+   "end": 442,
+   "start": 439,
+   "kind": "lemma"
   },
   "CochainComplex.mappingCone.mapHomologicalComplexIso": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
@@ -15012,6 +15108,14 @@
    "line": 347,
    "end": 355,
    "start": 344,
+   "kind": "def"
+  },
+  "CochainComplex.mappingCone.mapTrianglehIso": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated",
+   "line": 360,
+   "end": 367,
+   "start": 357,
    "kind": "def"
   },
   "CochainComplex.mappingCone.quasiIso_descShortComplex": {
@@ -16958,6 +17062,14 @@
    "end": 264,
    "start": 260,
    "kind": "lemma"
+  },
+  "ComplexShape.strictUniversalPropertyFixedTargetQuotient": {
+   "file": "Mathlib/Algebra/Homology/Localization.lean",
+   "module": "Mathlib.Algebra.Homology.Localization",
+   "line": 249,
+   "end": 258,
+   "start": 247,
+   "kind": "def"
   },
   "Composition": {
    "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
@@ -40042,6 +40154,14 @@
    "start": 128,
    "kind": "def"
   },
+  "HomologicalComplex.cyclesIsKernel": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 172,
+   "end": 175,
+   "start": 171,
+   "kind": "def"
+  },
   "HomologicalComplex.cyclesOpIso": {
    "file": "Mathlib/Algebra/Homology/Opposite.lean",
    "module": "Mathlib.Algebra.Homology.Opposite",
@@ -40250,6 +40370,14 @@
    "start": 441,
    "kind": "def"
   },
+  "HomologicalComplex.isIso_quotient_map_iff_homotopyEquivalences": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCategory",
+   "line": 338,
+   "end": 349,
+   "start": 338,
+   "kind": "lemma"
+  },
   "HomologicalComplex.isIso_ιStupidTrunc_iff": {
    "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
    "module": "Mathlib.Algebra.Homology.Embedding.StupidTrunc",
@@ -40360,6 +40488,14 @@
    "line": 41,
    "end": 66,
    "start": 38,
+   "kind": "def"
+  },
+  "HomologicalComplex.singleObjHomologySelfIso": {
+   "file": "Mathlib/Algebra/Homology/SingleHomology.lean",
+   "module": "Mathlib.Algebra.Homology.SingleHomology",
+   "line": 66,
+   "end": 68,
+   "start": 65,
    "kind": "def"
   },
   "HomologicalComplex.stupidTrunc": {
