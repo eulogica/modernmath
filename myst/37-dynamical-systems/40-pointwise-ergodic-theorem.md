@@ -168,7 +168,7 @@ This is {prf:ref}`thm-birkhoff-ergodic-theorem`, since $\mathbb{E}(f\mid\mathcal
 right by {prf:ref}`thm-mean-ergodic-theorem-for-ergodic-maps`(1).
 :::
 
-Conversely, let $T$ preserve the finite measure $\mu$, and let $A_n1_A\to\frac{\mu(A)}{\mu(X)}$ almost everywhere for every
+Conversely, let $T$ preserve the finite measure $\mu$ with $\mu(X)>0$, and let $A_n1_A\to\frac{\mu(A)}{\mu(X)}$ almost everywhere for every
 $A\in\mathcal{A}$. Then $T$ is ergodic. Indeed, if $A\in\mathcal{I}_T$, then $A_n1_A=1_A$ for every $n$. So $1_A$ is constant almost
 everywhere, that is, $A$ is null or conull, and $T$ is ergodic by {prf:ref}`thm-ergodicity-and-invariant-sets`(1); compare
 {prf:ref}`thm-ergodicity-and-averages`.

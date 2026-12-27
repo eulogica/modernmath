@@ -276,8 +276,9 @@ Let (a) hold, let $f\in L^1(\mu;V)$, and let $g=\mathbb{E}(f\mid\mathcal{I}_T)$.
 $\mathcal{I}_T$ of finite measure with the union $X$. Let $C$ be one of them, let $D=X\setminus C$, and let $\mu|_C$ be the restriction of
 $\mu$ to $C$, that is, the finite measure $A\mapsto\mu(A\cap C)$ on $X$. Since $T^{-1}(C)=C$, we have
 $\mu|_C(T^{-1}(A))=\mu(T^{-1}(A\cap C))=\mu|_C(A)$ for every $A\in\mathcal{A}$, and so $T$ preserves $\mu|_C$. For $G\in\mathcal{I}_T$ we
-have $G\cap C\in\mathcal{I}_T$ and hence $\int_Gg\,d\mu|_C=\int_{G\cap C}g\,d\mu=\int_{G\cap C}f\,d\mu=\int_Gf\,d\mu|_C$. So $g$ is also a
-conditional expectation of $f$ given $\mathcal{I}_T$ for the measure $\mu|_C$, and $\int_C\|A_nf-g\|\,d\mu\to0$ by
+have $G\cap C\in\mathcal{I}_T$ and hence $\int_Gg\,d\mu|_C=\int_{G\cap C}g\,d\mu=\int_{G\cap C}f\,d\mu=\int_Gf\,d\mu|_C$; for values in $V$
+the first and the last equation follow from the case of simple functions, by {prf:ref}`def-bochner-integral`. So $g$ is also a conditional
+expectation of $f$ given $\mathcal{I}_T$ for the measure $\mu|_C$, and $\int_C\|A_nf-g\|\,d\mu\to0$ by
 {prf:ref}`thm-mean-ergodic-theorem-in-lebesgue-spaces`.
 
 On $D$ we use only bounds. Since $T^{-1}(D)=D$, we have $1_D\,(\|f\|\circ T^k)=(1_D\|f\|)\circ T^k$, and therefore
@@ -303,7 +304,9 @@ $\{x\in X:g(x)>\frac1k\}$ with $k\geq1$ belong to $\mathcal{I}_T$, they have fin
 :::
 
 An ergodic map with an infinite measure does not satisfy (a), as was shown after {prf:ref}`prop-fixed-space-of-the-koopman-operator`. So for
-such a map and a $\sigma$-finite measure there is an integrable function whose averages do not converge in $L^1$.
+such a map and a $\sigma$-finite measure there is an integrable function whose averages do not converge in $L^1$. The hypothesis that $\mu$
+is $\sigma$-finite is needed for the implication from (b) to (a): for the identity map of an uncountable set with counting measure, (b)
+holds and (a) does not.
 
 (sec-ko-ergodic-maps)=
 ## Ergodic maps
