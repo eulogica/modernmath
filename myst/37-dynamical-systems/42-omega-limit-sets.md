@@ -675,10 +675,12 @@ the articles of Kalies, Mischaikow, and Vandervorst and of Nishiguchi in the ver
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. The definition of limit sets along a filter, their rules, their
 compactness and attraction, and their invariance are in `Mathlib/Dynamics/OmegaLimit.lean` (by Jean Lo). As here, the definition is for
-arbitrary families of maps, and only the statements on invariance assume a flow. The connectedness of limit sets, the behaviour of time maps
-on them, the limits of trajectories, and the attraction to the maximal invariant subset are in `TauCeti/Dynamics/Flow/OmegaLimit.lean`, and
-the compactness of limit sets and the limit sets of convergent trajectories are in `TauCeti/Dynamics/OmegaLimit.lean` (both by the Tau Ceti
-contributors). The statement on continuous images is in `TauCeti/Topology/MapClusterPt.lean`, as a statement on the cluster points of a map.
-This statement and those on connectedness and on the time maps that map a limit set onto itself concern the limit set of a point.
-{prf:ref}`prop-limit-sets-by-sequences`, {prf:ref}`prop-smallest-attracting-set`,
+arbitrary families of maps, and only the statements on invariance and on the images of a set under time maps assume a flow. The
+connectedness of limit sets, the behaviour of time maps on them, the limits of trajectories, and the attraction to the maximal invariant
+subset are in `TauCeti/Dynamics/Flow/OmegaLimit.lean`, and the compactness of limit sets and the limit sets of convergent trajectories are
+in `TauCeti/Dynamics/OmegaLimit.lean` (both by the Tau Ceti contributors). The statement on continuous images is in
+`TauCeti/Topology/MapClusterPt.lean`, as a statement on the cluster points of a map. This statement and those on connectedness and on the
+time maps that map a limit set onto itself concern the limit set of a point, and so do the statements of Mathlib that give the description
+by sequences. Translation invariant filters have no name there: the condition is a hypothesis of the statements that use it.
+{prf:ref}`def-translation-invariant-filter`, {prf:ref}`prop-smallest-attracting-set`,
 {prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set`, and {prf:ref}`prop-closure-of-a-forward-orbit` have no links.

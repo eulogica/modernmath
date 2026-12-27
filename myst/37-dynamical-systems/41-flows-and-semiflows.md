@@ -766,10 +766,13 @@ Bhatia and Szegő, nor the papers of Nemytskii of the 1930s.
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. Flows, invariant sets, orbits, restriction, reversal,
-semiconjugacies, and factors are in `Mathlib/Dynamics/Flow.lean` (by Jean Lo). There the times form a set with a topology, an addition, and
-an element $0$, and the addition need not be associative or continuous. The files of Tau Ceti (by the Tau Ceti contributors) are in
-`TauCeti/Dynamics/Flow`: the rules for time maps, the statements on compact sets and on homotopies, products, and changes of time in
-`Basic.lean`, transported flows and the convergence under inducing maps in `Conjugacy.lean`, time coordinates in `TimeSlice.lean`, the time
-skew map in `TimeSkew.lean`, maximal invariant subsets in `OmegaLimit.lean`, and integrals along orbits in `OrbitIntegral.lean`. The forward
-orbits of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`. {prf:ref}`lem-points-joined-by-compact-times`,
+semiconjugacies, and factors are in `Mathlib/Dynamics/Flow.lean` (by Jean Lo). In the definition of a flow there the times form a set with a
+topology, an addition, and an element $0$, and the addition need not be associative or continuous. Orbits and semiconjugacies are defined
+for monoids of times. The files of Tau Ceti (by the Tau Ceti contributors) are in `TauCeti/Dynamics/Flow`: the rules for time maps, the
+statements on compact sets and on homotopies, products, and changes of time in `Basic.lean`, transported flows and the convergence under
+inducing maps in `Conjugacy.lean`, time coordinates in `TimeSlice.lean`, the time skew map in `TimeSkew.lean`, maximal invariant subsets in
+`OmegaLimit.lean`, integrals along orbits in `OrbitIntegral.lean`, and the translation flow in `ConstantVelocity.lean`. The forward orbits
+of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`, and the criterion for a finite forward orbit is in
+`TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`. Time coordinates and parallelisable flows have no names there: a time coordinate is given
+by its two properties. {prf:ref}`def-parallelisable-flow`, {prf:ref}`lem-points-joined-by-compact-times`,
 {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`, and {prf:ref}`cor-time-averages-along-an-orbit` have no links.
