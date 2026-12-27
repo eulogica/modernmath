@@ -5,15 +5,19 @@ description: "Harmonic analysis on Euclidean spaces: the Stockwell transform, a 
 (sec-about-harmonic-analysis)=
 # Harmonic analysis on Euclidean spaces
 
-This area of [ModernMath](#sec-modernmath) is the area 42-XX of MSC2020, the
-Mathematics Subject Classification. Its page treats the Stockwell transform, a
-time-frequency transform on the real line. Permanent tags assigned in this area begin
-with Z6.
+This area of [ModernMath](#sec-modernmath) is the area 42-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/42-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z6.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/42-XX/) shows the area with
-its sub-areas and subjects. *42Axx Harmonic analysis in one variable* treats the
-[Stockwell transform](#sec-stockwell-transform), with its inversion formulas.
+* [42Axx Harmonic analysis in one variable](https://modernmath.com/msc/42Axx/): the
+  Stockwell transform.
+* [42Bxx Harmonic analysis in several variables](https://modernmath.com/msc/42Bxx/):
+  Fourier series and transforms, multipliers, singular integrals, maximal functions,
+  Hardy spaces, and relations with partial differential equations.
+* [42Cxx Nontrigonometric harmonic analysis](https://modernmath.com/msc/42Cxx/):
+  orthogonal functions and polynomials, frames, completeness, and wavelets.
 
 **Conventions.** Functions are complex-valued, and the Fourier transform of an integrable
 function $f$ on $\mathbb{R}^n$ is
