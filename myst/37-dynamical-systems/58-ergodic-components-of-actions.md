@@ -664,11 +664,16 @@ not an extreme point of the set of the invariant probability measures (Sections 
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to files of the directory `TauCeti/Dynamics/Ergodic/Action` (all by the Tau Ceti
-contributors). The $\sigma$-algebra of the almost invariant sets is defined in `AEInvariants.lean`, its behaviour under products is in
-`AEInvariants/Prod.lean` and under the adjunction of an identity element in `WithOne.lean`, and the component measures are in
-`ComponentKernel.lean`. There a set acts on the space, without a multiplication, and the component measures are defined for finite measures;
-they are the values of Mathlib's kernel `condExpKernel`, and the last of their laws is stated for this kernel in
-`TauCeti/Probability/Kernel/ConditionalExpectation.lean`. The random ergodic theorem, the ergodicity of the component measures of an action,
-and the uniqueness of the decomposition are not in these files. For a single map the ergodicity of the components is proved in
-`TauCeti/Probability/Ergodic/Decomposition.lean`.
+The formalisation links on this page point to Mathlib and to Tau Ceti. The main files are in the directory `TauCeti/Dynamics/Ergodic/Action`
+(by the Tau Ceti contributors, as are all files of Tau Ceti that are named here). The $\sigma$-algebra of the almost invariant sets is
+defined in `AEInvariants.lean`, its behaviour under products is in `AEInvariants/Prod.lean` and under the adjunction of an identity element
+in `WithOne.lean`, and the component measures are in `ComponentKernel.lean`. There a set acts on the space, without a multiplication, and
+the component measures are defined for finite measures. They are the values of the kernel `condExpKernel` of
+`Mathlib/Probability/Kernel/Condexp.lean` (by Rémy Degenne), and the last of their laws is stated for this kernel in
+`TauCeti/Probability/Kernel/ConditionalExpectation.lean`. That an almost invariant set is equal almost everywhere to an invariant one is
+proved for countable groups in `TauCeti/MeasureTheory/Group/CountableAction.lean`. The invariant sets of random products, the random ergodic
+theorem, the ergodicity of the component measures of an action, the uniqueness of the decomposition, and the theorem on Polish groups are
+not in these files. Two cases are formalised: for a single map the ergodicity of the components is proved in
+`TauCeti/Probability/Ergodic/Decomposition.lean`, and that an ergodic measure is not a mixture of other invariant measures is proved in
+`TauCeti/MeasureTheory/Group/ErgodicExtreme.lean`. A theorem of `TauCeti/Probability/Ergodic/Bernoulli/Action.lean` contains the ergodicity
+of the product measures in {prf:ref}`ex-ergodic-components`(4).

@@ -811,13 +811,17 @@ given to them by J.~Auslander and Parthasarathy \cite[p.~115]{PughShub1971}.
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib, ergodic actions are in the directory
-\nolinkurl{Mathlib/Dynamics/Ergodic/Action}, in the files \nolinkurl{Basic.lean}, \nolinkurl{Regular.lean}, and \nolinkurl{OfMinimal.lean}
-(by Yury Kudryashov), and the continuity of preimages in measure is in \nolinkurl{Mathlib/MeasureTheory/Measure/ContinuousPreimage.lean} (by
-the same author). The theorem on the translations of a measurable group is there in the form of two instances without a name. The proofs on
-this page that use the closed set of the elements which fix a measurable set up to a null set follow \nolinkurl{OfMinimal.lean}. In Tau Ceti
-the files are \nolinkurl{DenseSubgroup.lean}, \nolinkurl{Factor.lean}, \nolinkurl{Map.lean}, \nolinkurl{TimeMap.lean}, and
-\nolinkurl{WithOne.lean} of the directory \nolinkurl{TauCeti/Dynamics/Ergodic/Action}, and \nolinkurl{AEStabilizer.lean},
+\nolinkurl{Mathlib/Dynamics/Ergodic/Action}, in the files \nolinkurl{Basic.lean}, \nolinkurl{Regular.lean}, and \nolinkurl{OfMinimal.lean};
+the almost stabiliser is in \nolinkurl{Mathlib/MeasureTheory/Group/AEStabilizer.lean}, and the continuity of preimages in measure is in
+\nolinkurl{Mathlib/MeasureTheory/Measure/ContinuousPreimage.lean} (all by Yury Kudryashov). The theorem on the translations of a measurable
+group is there in the form of two instances without a name. The proofs on this page that use the closed set of the elements which fix a
+measurable set up to a null set follow \nolinkurl{OfMinimal.lean}, and the proof of Lemma~\ref{lem:continuity-of-preimages-in-measure}
+follows \nolinkurl{ContinuousPreimage.lean}. In Tau Ceti the files are \nolinkurl{DenseSubgroup.lean}, \nolinkurl{Factor.lean},
+\nolinkurl{Map.lean}, \nolinkurl{TimeMap.lean}, and \nolinkurl{WithOne.lean} of the directory \nolinkurl{TauCeti/Dynamics/Ergodic/Action},
+the file \nolinkurl{TauCeti/Dynamics/Ergodic/AddCircleAdd.lean} for the translations of the circle, and \nolinkurl{AEStabilizer.lean},
 \nolinkurl{CountableAction.lean}, and \nolinkurl{ErgodicExtreme.lean} of the directory \nolinkurl{TauCeti/MeasureTheory/Group} (all by the
-Tau Ceti contributors). In both libraries ergodicity is defined for a set that acts on the space, without a multiplication, and the theorems
-on continuous actions do not need the Hausdorff property. The theorems on almost invariant functions and on transitive actions of measurable
-groups are not formalised in this generality.
+Tau Ceti contributors). The proof of Theorem~\ref{thm:translations-of-locally-compact-groups}, by the uniqueness of Haar measure, follows
+\nolinkurl{DenseSubgroup.lean}. Mathlib defines ergodicity for a set that acts on the space, without a multiplication, and Tau Ceti uses
+this definition. In both libraries the theorems on continuous actions do not need the Hausdorff property. Of the theorems on almost
+invariant functions, Tau Ceti has the case of measurable sets and countable groups, and of the theorem on transitive actions, Mathlib has
+the case of the translations of a group. That two ergodic measures of an action are proportional or mutually singular is not in these files.
