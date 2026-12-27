@@ -1,0 +1,184 @@
+# The reading guides of the area 22-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+22-XX:
+  title: Topological groups, Lie groups
+  topics: topological groups, Polish groups, and Pontryagin duality
+  description: >-
+    An introduction to topological groups: subgroups and completions, Polish groups, locally
+    compact groups, Pontryagin duality, and groupoids.
+  about:
+    - >-
+      A [topological group](22-topological-groups/01-topological-groups) is a group with a
+      topology in which multiplication and inversion are continuous. Each such group is a
+      [uniform space](22-topological-groups/05-group-uniformities) in several ways, and it has
+      a [completion](22-topological-groups/06-group-completions). Two classes of these groups
+      are studied most: the
+      [locally compact groups](22-topological-groups/19-locally-compact-groups), which have an
+      invariant measure, and the [Polish groups](22-topological-groups/07-polish-groups),
+      whose topology is separable and completely metrizable.
+    - >-
+      The continuous characters of a locally compact abelian group form another group of this
+      kind, its dual, and by [Pontryagin duality](22-topological-groups/17-pontryagin-duality)
+      the dual of the dual is the group itself. For groups that are not abelian the
+      irreducible [unitary representations](22-topological-groups/22-unitary-representations)
+      take the place of the characters.
+22Axx:
+  title: Topological and differentiable algebraic systems
+  topics: topological groups, Polish groups, and groupoids
+  description: >-
+    Topological groups: uniformities and completions, Polish groups and their classes,
+    ultrafilter semigroups, and topological groupoids, and where to start.
+  about:
+    - >-
+      In a [topological group](22-topological-groups/01-topological-groups) the translations
+      are homeomorphisms, so that the topology is determined near the identity. For this
+      reason the [separation axioms](22-topological-groups/03-separation) collapse: a
+      topological group is always regular. The translations also give
+      [uniform structures](22-topological-groups/05-group-uniformities), and with them a
+      notion of [completeness](22-topological-groups/06-group-completions).
+    - >-
+      A [Polish group](22-topological-groups/07-polish-groups) is a topological group whose
+      topology is separable and completely metrizable, such as the groups of symmetries of
+      separable structures. A Polish group is
+      [non-Archimedean](22-topological-groups/10-non-archimedean) when the identity has a
+      basis of open subgroups, and it is [TSI](22-topological-groups/11-tsi-groups) or
+      [CLI](22-topological-groups/12-cli-groups) when it has compatible metrics with stronger
+      properties of invariance and completeness.
+    - >-
+      A [groupoid](22-topological-groups/14-topological-groupoids) records symmetries that are
+      defined only between specified points. The
+      [ultrafilters on a semigroup](22-topological-groups/27-ultrafilter-semigroups) form a
+      semigroup, which is used in Ramsey theory.
+  start:
+    - heading: Topological groups
+      entries:
+        - entry: 22-topological-groups/01-topological-groups
+          text: Topological groups
+          about: The definition, and the first properties.
+        - entry: 22-topological-groups/02-subgroups-quotients-products
+          text: Subgroups, quotients, and products
+          about: New topological groups from given ones.
+        - entry: 22-topological-groups/05-group-uniformities
+          text: Uniform structures on groups
+          about: Uniform continuity on a topological group.
+        - entry: 22-topological-groups/06-group-completions
+          text: Completeness and completions
+          about: Raikov and Weil completeness.
+    - heading: Polish groups
+      entries:
+        - entry: 22-topological-groups/07-polish-groups
+          text: Polish groups
+          about: Separable and completely metrizable groups.
+        - entry: 22-topological-groups/09-universal-groups
+          text: Universal Polish groups
+          about: Polish groups that contain every other one.
+        - entry: 22-topological-groups/10-non-archimedean
+          text: Non-Archimedean Polish groups
+          about: The closed subgroups of the infinite symmetric group.
+    - heading: Semigroups and groupoids
+      entries:
+        - entry: 22-topological-groups/27-ultrafilter-semigroups
+          text: Semigroups of ultrafilters
+          about: The product of two ultrafilters.
+        - entry: 22-topological-groups/14-topological-groupoids
+          text: Topological groupoids
+          about: Partial symmetries, and their cohomology.
+22Bxx:
+  title: Locally compact abelian groups (LCA groups)
+  topics: Pontryagin duality
+  description: >-
+    Locally compact abelian groups: the circle group, continuous characters and Pontryagin
+    duality, and categories of abelian topological groups.
+  about:
+    - >-
+      The continuous characters of an abelian topological group are its homomorphisms into the
+      [circle group](22-topological-groups/31-circle-group), and with the compact-open
+      topology they form its dual group. By
+      [Pontryagin duality](22-topological-groups/17-pontryagin-duality) a locally compact
+      abelian group is the dual of its dual. The Hausdorff abelian topological groups form an
+      additive [category](22-topological-groups/18-categories-abelian-groups), in which
+      kernels are closed subgroups.
+    - >-
+      This sub-area is also for the group algebras of locally compact abelian groups.
+22Cxx:
+  title: Compact groups
+  topics: MSC2020 subjects
+  description: >-
+    Compact groups: the sub-area 22Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for compact groups.
+    - >-
+      The [Bohr compactification](22-topological-groups/30-bohr-compactification) of a
+      topological group is treated in the sub-area [22Axx](22Axx), and compact groups are
+      among the [Moore groups](22-topological-groups/23-moore-groups).
+22Dxx:
+  title: Locally compact groups and their algebras
+  topics: locally compact groups and their representations
+  description: >-
+    Locally compact groups: van Dantzig's theorem, locally compact Polish groups, unitary
+    representations, the unitary dual, and Moore groups.
+  about:
+    - >-
+      A [locally compact group](22-topological-groups/19-locally-compact-groups) is a
+      Hausdorff group with a compact neighbourhood of the identity. If it is
+      [totally disconnected](22-topological-groups/20-van-dantzig), then by van Dantzig's
+      theorem its compact open subgroups form a basis of neighbourhoods of the identity.
+    - >-
+      The irreducible
+      [unitary representations](22-topological-groups/22-unitary-representations) of a group
+      form its unitary dual. In a [Moore group](22-topological-groups/23-moore-groups) all of
+      them are finite-dimensional, as in abelian and in compact groups. The way in which their
+      dimensions drop in a limit is measured by the
+      [Fell and Pedersen ranks](22-topological-groups/24-ranks-moore-groups).
+    - >-
+      This sub-area is also for group algebras, induced representations, duality theorems,
+      rigidity, and Kazhdan's property (T).
+  start:
+    - heading: Locally compact groups
+      entries:
+        - entry: 22-topological-groups/19-locally-compact-groups
+          text: Locally compact groups
+          about: Their quotients and products, and Haar measure.
+        - entry: 22-topological-groups/20-van-dantzig
+          text: Totally disconnected groups
+          about: Van Dantzig's theorem on their compact open subgroups.
+        - entry: 22-topological-groups/21-locally-compact
+          text: Locally compact Polish groups
+          about: The locally compact groups with a countable base.
+    - heading: Representations
+      entries:
+        - entry: 22-topological-groups/22-unitary-representations
+          text: Unitary representations
+          about: The unitary groups, and the dual of a group.
+        - entry: 22-topological-groups/23-moore-groups
+          text: Moore groups
+          about: The groups whose irreducible representations are finite-dimensional.
+        - entry: 22-topological-groups/24-ranks-moore-groups
+          text: Fell and Pedersen ranks
+          about: Two invariants of Moore groups.
+22Exx:
+  title: Lie groups
+  topics: structure, representations, and discrete subgroups of Lie groups
+  description: >-
+    The structure, representations, and discrete subgroups of Lie groups: the sub-area 22Exx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Lie groups: structure and Lie algebras, representations and
+      analysis, over the real, complex, and local fields and over adèle rings, discrete
+      subgroups, and infinite-dimensional Lie groups.
+22Fxx:
+  title: Noncompact transformation groups
+  topics: properly discontinuous actions
+  description: >-
+    Transformation groups in ModernMath: properly discontinuous actions of discrete groups and
+    the spaces of their orbits.
+  about:
+    - >-
+      A discrete group
+      [acts properly discontinuously](22-topological-groups/26-properly-discontinuous-actions)
+      on a space when only finitely many of its elements move a given compact set so little
+      that it still meets another given compact set.
+    - >-
+      This sub-area is for actions of groups and pseudogroups, measurable actions, homogeneous
+      spaces, and groups of automorphisms of other structures.

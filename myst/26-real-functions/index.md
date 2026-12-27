@@ -5,28 +5,29 @@ description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real 
 (sec-about-real-functions)=
 # Real functions
 
-This area of [ModernMath](#sec-modernmath) is the area 26-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Functions of one variable,
-[the topology of the real line](#sec-topology-of-the-line), with the rational and the irrational numbers, the subgroups of the
-line, and the closed subfields of the complex numbers; [the extended real numbers](#sec-extended-real-numbers), with the
-continuity of their operations and the rules for limits superior; [derivatives and the mean value theorem](#sec-derivatives-one-variable);
-[Taylor's theorem](#sec-taylor-theorem); [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
-inequality; [functions of bounded variation](#sec-functions-of-bounded-variation), with the signed measures that they define, and
-absolutely continuous functions, with their description as indefinite integrals;
-[the derivatives almost everywhere of monotone functions and of indefinite integrals](#sec-derivatives-almost-everywhere);
-[integrals over intervals](#sec-integrals-over-intervals), with the fundamental theorem of calculus, integration by parts, and the
-substitution rule; and [improper integrals](#sec-improper-integrals). In the
-sub-area 26Bxx Functions of several variables they treat
-[the derivative of maps between normed spaces](#sec-frechet-derivative),
-[the inverse and implicit function theorems](#sec-inverse-implicit-functions),
-[the change of variables in integrals](#sec-change-of-variables),
-[the divergence theorem on boxes](#sec-divergence-theorem-on-boxes), and
-[integrals along curves](#sec-curve-integrals), with the Poincaré lemma for differential forms of degree one. Permanent tags assigned in this area begin
-with R.
+This area of [ModernMath](#sec-modernmath) is the area 26-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/26-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with R.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area with
-its sub-areas and subjects. [The connected sets of real numbers](#sec-connected-spaces),
+* [26Axx Functions of one variable](https://modernmath.com/msc/26Axx/): the topology of
+  the real line, the extended real numbers, derivatives and Taylor's theorem, convex
+  functions, functions of bounded variation, derivatives almost everywhere, integrals
+  over intervals, and improper integrals.
+* [26Bxx Functions of several variables](https://modernmath.com/msc/26Bxx/): the
+  derivative of maps between normed spaces, the inverse and implicit function theorems,
+  the change of variables, the divergence theorem on boxes, and integrals along curves.
+* [26Cxx Polynomials, rational functions in real analysis](https://modernmath.com/msc/26Cxx/):
+  analytic properties, and the location of zeros.
+* [26Dxx Inequalities in real analysis](https://modernmath.com/msc/26Dxx/): inequalities
+  for trigonometric functions, polynomials, derivatives, integral operators, sums,
+  series, and integrals.
+* [26Exx Miscellaneous topics in real functions](https://modernmath.com/msc/26Exx/):
+  real-analytic, smooth, and set-valued functions, calculus in infinite dimensions,
+  non-Archimedean, nonstandard, and constructive analysis, means, and time scales.
+
+[The connected sets of real numbers](#sec-connected-spaces),
 [monotone functions](#sec-monotone-maps), and [semicontinuous functions](#sec-semicontinuous-functions) are treated in the area
 of general topology, and [the group of real numbers modulo a period](#sec-circle-group) in the area of topological
 groups.

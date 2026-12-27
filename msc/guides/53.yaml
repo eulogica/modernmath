@@ -1,0 +1,90 @@
+# The reading guides of the area 53-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+53-XX:
+  title: Differential geometry
+  topics: Riemannian metrics and manifolds
+  description: >-
+    Differential geometry in ModernMath: Riemannian metrics, Riemannian manifolds and their
+    local isometries, and hyperbolic metrics on surfaces.
+  about:
+    - >-
+      A [Riemannian metric](53-differential-geometry/01-riemannian-metrics) gives an inner
+      product at each point of a space, in a smooth way, so that curves have a length and the
+      space has a distance. A smooth manifold with such a metric is a
+      [Riemannian manifold](53-differential-geometry/02-riemannian-manifolds).
+    - >-
+      Two metrics on a surface are
+      [conformal](53-differential-geometry/03-conformal-hyperbolic-metrics) if one is a
+      positive function times the other. They measure the same angles, but their curvatures
+      can differ.
+53Axx:
+  title: Classical differential geometry
+  topics: MSC2020 subjects
+  description: >-
+    Classical differential geometry: the sub-area 53Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for classical differential geometry: curves and surfaces in Euclidean
+      and other spaces, minimal surfaces, affine and projective differential geometry, webs,
+      and discrete differential geometry.
+53Bxx:
+  title: Local differential geometry
+  topics: Riemannian metrics on open sets
+  description: >-
+    Local differential geometry in ModernMath: Riemannian metrics on open subsets of Euclidean
+    space, lengths of curves, and distance.
+  about:
+    - >-
+      A [Riemannian metric](53-differential-geometry/01-riemannian-metrics) on an open set of
+      Euclidean space measures the velocities of curves, and so their lengths. The distance of
+      two points is the infimum of the lengths of the curves between them.
+    - >-
+      This sub-area is also for linear, projective, and other connections, information
+      geometry, submanifolds, Lorentz metrics, Hermitian and Kählerian structures, and Finsler
+      spaces.
+53Cxx:
+  title: Global differential geometry
+  topics: Riemannian manifolds and hyperbolic metrics
+  description: >-
+    Global differential geometry in ModernMath: Riemannian manifolds, local isometries,
+    coverings, and hyperbolic metrics on closed surfaces.
+  about:
+    - >-
+      A [Riemannian manifold](53-differential-geometry/02-riemannian-manifolds) is a smooth
+      manifold with an inner product on each tangent space. Its page treats local isometries
+      and coverings. The page about
+      [hyperbolic metrics on closed surfaces](53-differential-geometry/03-conformal-hyperbolic-metrics)
+      changes a metric by a conformal factor.
+    - >-
+      This sub-area is also for connections and curvature, foliations, geodesics, Einstein and
+      other special manifolds, symmetric and homogeneous spaces, spin geometry, submanifolds,
+      and minimal surfaces.
+53Dxx:
+  title: Symplectic geometry, contact geometry
+  topics: symplectic manifolds, contact manifolds, and Floer homology
+  description: >-
+    Symplectic, contact, and Poisson manifolds and Floer homology: the sub-area 53Dxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for symplectic and contact geometry: symplectic, contact, and Poisson
+      manifolds, Lagrangian submanifolds, momentum maps, Floer homology, Gromov–Witten
+      invariants, and geometric and deformation quantization.
+53Exx:
+  title: Geometric evolution equations
+  topics: MSC2020 subjects
+  description: >-
+    Geometric evolution equations: the sub-area 53Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for geometric evolution equations: mean curvature flows, Ricci flows,
+      flows of complex, symplectic, and contact structures, and flows of higher order.
+53Zxx:
+  title: Applications of differential geometry to sciences and engineering
+  topics: MSC2020 subjects
+  description: >-
+    Applications of differential geometry to sciences and engineering: the sub-area 53Zxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of differential geometry to physics, biology,
+      chemistry, engineering, and data and computer science.

@@ -1,0 +1,61 @@
+# The reading guides of the area 93-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+93-XX:
+  title: Systems theory; control
+  topics: controllability, feedback, stability, and stochastic control
+  description: >-
+    Systems theory and control: controllability, observability, feedback, stability, and
+    stochastic control: the area 93-XX of MSC2020.
+  about:
+    - >-
+      This area is for systems that are influenced by inputs and observed through outputs:
+      which states can be reached, what can be inferred from observations, how a system is
+      stabilised by feedback, and how it is controlled when it is disturbed at random.
+93Axx:
+  title: General systems theory
+  topics: MSC2020 subjects
+  description: >-
+    General systems theory: axiomatic, hierarchical, decentralized, large-scale, and
+    multi-agent systems: the sub-area 93Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general systems theory: axiomatic, hierarchical, decentralized,
+      large-scale, and multi-agent systems.
+93Bxx:
+  title: Controllability, observability, and system structure
+  topics: MSC2020 subjects
+  description: >-
+    Controllability, observability, and system structure: the sub-area 93Bxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the structure of control systems: controllability and
+      observability, canonical forms, realizations, linearization, identification, robustness,
+      model predictive control, feedback, and observers.
+93Cxx:
+  title: Model systems in control theory
+  topics: MSC2020 subjects
+  description: >-
+    Model systems in control theory: the sub-area 93Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for model systems in control theory: linear and nonlinear systems,
+      systems governed by differential equations, impulsive, hybrid, adaptive, fuzzy, delay,
+      discrete-time, and discrete event systems.
+93Dxx:
+  title: Stability of control systems
+  topics: MSC2020 subjects
+  description: >-
+    Stability of control systems: the sub-area 93Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the stability of control systems: Lyapunov, robust, asymptotic,
+      exponential, and finite-time stability, stabilization by feedback, and consensus.
+93Exx:
+  title: Stochastic systems and control
+  topics: MSC2020 subjects
+  description: >-
+    Stochastic systems and control: the sub-area 93Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for stochastic systems and control: estimation, filtering,
+      identification, stochastic stability, optimal stochastic control, and learning.

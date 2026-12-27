@@ -1,0 +1,60 @@
+# The reading guides of the area 92-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+92-XX:
+  title: Biology and other natural sciences
+  topics: mathematical biology, genetics, and chemistry
+  description: >-
+    Biology and other natural sciences: physiology, cells, genetics, population dynamics,
+    epidemics, and chemistry: the area 92-XX of MSC2020.
+  about:
+    - >-
+      This area is for the mathematics of living organisms and of chemistry: physiology and
+      medicine, cells and molecules, neural biology, genetics and evolution, populations,
+      epidemics, and ecology, and molecular structure.
+92Bxx:
+  title: Mathematical biology in general
+  topics: MSC2020 subjects
+  description: >-
+    Mathematical biology in general: biostatistics, taxonomy, neural networks in biology, and
+    biological rhythms: the sub-area 92Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical biology in general: biostatistics, taxonomy, neural
+      networks in biology, and biological rhythms.
+92Cxx:
+  title: Physiological, cellular and medical topics
+  topics: MSC2020 subjects
+  description: >-
+    Physiological, cellular and medical topics: the sub-area 92Cxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for physiological, cellular, and medical topics: biophysics,
+      biomechanics, pattern formation, cell movement, neural biology, molecular and systems
+      biology, biochemical kinetics, medical imaging, and epidemiology.
+92Dxx:
+  title: Genetics and population dynamics
+  topics: MSC2020 subjects
+  description: >-
+    Genetics and population dynamics: the sub-area 92Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for genetics and population dynamics: evolution, protein and DNA
+      sequences, population dynamics, epidemiology, ecology, and animal behaviour.
+92Exx:
+  title: Chemistry
+  topics: MSC2020 subjects
+  description: >-
+    Chemistry: molecular structure, and flows and reactions: the sub-area 92Exx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for chemistry: molecular structure, and flows and reactions.
+92Fxx:
+  title: Other natural sciences (mathematical treatment)
+  topics: MSC2020 subjects
+  description: >-
+    The mathematical treatment of other natural sciences: the sub-area 92Fxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the mathematical treatment of other natural sciences.
