@@ -18,7 +18,8 @@ It also contains the definition of ergodic and quasi-ergodic maps (Definition~\r
 (Proposition~\ref{prop:subinvariant-sets-of-ergodic-maps}); the rules for changes of the measure, inverses, and iterates
 (Proposition~\ref{prop:rules-for-ergodic-maps}) and for factors (Proposition~\ref{prop:factors-of-ergodic-maps}); the invariance of the
 absolutely continuous and the singular part of an invariant measure (Proposition~\ref{prop:lebesgue-decomposition-of-invariant-measures});
-the mutual singularity of ergodic measures (Corollary~\ref{cor:ergodic-measures-are-mutually-singular}); and examples
+the mutual singularity of ergodic measures, for finite measures (Corollary~\ref{cor:ergodic-measures-are-mutually-singular}) and for
+$\sigma$-finite measures of a bijective map (Proposition~\ref{prop:ergodic-measures-of-bijective-maps}); and examples
 (Examples~\ref{ex:ergodic-maps} and~\ref{ex:densities-of-infinite-invariant-measures}).
 
 \paragraph{Conventions.} The conventions are those of Pages~\ref{sec:measure-preserving-maps} and~\ref{sec:conservative-maps-recurrence}. In
@@ -47,11 +48,10 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsin
 
 Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps. Here the word ergodic is reserved
 for maps that preserve the measure. The zero measure is ergodic for every measurable map. Often only probability measures are called
-ergodic, which excludes it. In older texts on statistical mechanics the word quasi-ergodic has another meaning: there a flow is called
-quasi-ergodic if it has dense orbits.
+ergodic, which excludes it. The word quasi-ergodic also has an older meaning: a flow is called quasi-ergodic if it has a dense orbit.
 
 \begin{theorem}[Ergodicity and invariant sets]\label{thm:ergodicity-and-invariant-sets}
-\uses{def:ergodic-map, def:almost-everywhere, def:complete-measure, prop:measure-completion}
+\uses{def:ergodic-map, def:complete-measure, prop:measure-completion}
 \source{\cite[Lemma~3.1.5]{Hochman2013} (for probability measures)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsingular for $\mu$.
 \begin{enumerate}
@@ -106,8 +106,6 @@ Some hypothesis of this kind is needed. The map $x\mapsto x+1$ of $\mathbb{Z}$ i
 
 \begin{theorem}[Orbits of ergodic maps]\label{thm:orbits-of-ergodic-maps}
 \uses{def:ergodic-map, def:conservative-map, def:almost-everywhere}
-\source{\cite[Remark~1, p.~9]{BlackmoreBalinskyKyciaPrykarpatski2021} (statement, with one visit in place of infinitely
-  many, for maps that are nonsingular in the narrower sense)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsingular for $\mu$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T$ is quasi-ergodic and conservative for $\mu$;
@@ -322,7 +320,7 @@ $\nu=c\mu$. If $\nu(X)=\mu(X)$, then $c=1$ or $\mu(X)=0$, and in both cases $\nu
 The measure $\nu$ is not assumed to be finite. For infinite $\mu$ the theorem fails
 (Example~\ref{ex:densities-of-infinite-invariant-measures}).
 
-\begin{corollary}[Ergodic measures are mutually singular]\label{cor:ergodic-measures-are-mutually-singular}
+\begin{corollary}[Finite ergodic measures are mutually singular]\label{cor:ergodic-measures-are-mutually-singular}
 \uses{def:ergodic-map, def:mutually-singular-measures}
 \origin{\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary} (for maps onto the space)}
 Let $T\colon X\to X$ be a measurable map, and let $\mu$ and $\nu$ be finite measures on $X$ that are ergodic for $T$. Then $\mu\perp\nu$, or
@@ -341,10 +339,48 @@ the three measures are finite and $\nu_a\neq0$, the numbers $a$ and $b$ are posi
 $\mu(X)=\nu(X)=1$, then $\frac ab=1$.
 \end{proof}
 
+For $\sigma$-finite measures the corollary fails in general (Example~\ref{ex:densities-of-infinite-invariant-measures}), but it holds for
+bijective maps.
+
+\begin{proposition}[Ergodic $\sigma$-finite measures of bijective maps]\label{prop:ergodic-measures-of-bijective-maps}
+\uses{def:ergodic-map, def:mutually-singular-measures}
+\origin{\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary} (with the proof written out for finite measures)}
+Let $T\colon X\to X$ be a bijective measurable map of a measurable space $X$, let $T^{-1}$ be measurable, and let $\mu$ and $\nu$ be
+$\sigma$-finite measures on $X$ that are ergodic for $T$. Then $\mu\perp\nu$, or $\nu=c\mu$ for some $c\in(0,\infty)$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:lebesgue-decomposition, thm:radon-nikodym, thm:ergodicity-and-invariant-functions, prop:rules-for-ergodic-maps,
+  prop:rules-for-measure-preserving-maps, prop:invariant-measures-and-integrals, prop:measure-properties, def:mutually-singular-measures,
+  def:ergodic-map, def:countably-generated}
+Suppose that $\mu$ and $\nu$ are not mutually singular. Then both are different from the zero measure. Let $\nu=\nu_a+\nu_s$ be the Lebesgue
+decomposition with respect to $\mu$ (Theorem~\ref{thm:lebesgue-decomposition}), and let $N$ be a measurable set with $\mu(N)=0$ and
+$\nu_s(X\setminus N)=0$. The map $T^{-1}$ preserves $\mu$ by Proposition~\ref{prop:rules-for-measure-preserving-maps}(4), and so every power
+$T^n$ with $n\in\mathbb{Z}$ preserves $\mu$. Hence all the sets $T^n(N)$ are null sets of $\mu$, and so is their union
+$N'=\bigcup_{n\in\mathbb{Z}}T^n(N)$. It satisfies $T^{-1}(N')=N'$. Since $\nu$ is ergodic, $\nu(N')=0$ or $\nu(X\setminus N')=0$. In the
+second case $\mu$ and $\nu$ would be mutually singular. So $\nu(N')=0$, and $\nu_s(N)\leq\nu(N)\leq\nu(N')=0$. It follows that $\nu_s=0$ and
+$\nu\ll\mu$.
+
+By Theorem~\ref{thm:radon-nikodym} there is a measurable function $f\colon X\to[0,\infty]$ with $\nu=f\mu$. For a measurable set $A$ we
+have, by Proposition~\ref{prop:invariant-measures-and-integrals}(1) for the measure $\mu$ and the function $1_A\,(f\circ T^{-1})$,
+\[
+\nu(A)=\nu(T^{-1}(A))=\int(1_A\circ T)\,f\,d\mu=\int\big(1_A\,(f\circ T^{-1})\big)\circ T\,d\mu=\int_Af\circ T^{-1}\,d\mu .
+\]
+So $f$ and $f\circ T^{-1}$ are densities of $\nu$ with respect to $\mu$, and they are equal almost everywhere for $\mu$ by the uniqueness in
+Theorem~\ref{thm:radon-nikodym}. The map $T^{-1}$ is ergodic for $\mu$ by Proposition~\ref{prop:rules-for-ergodic-maps}(2), and the sets
+$(r,\infty]$ with rational $r\geq0$ separate the points of $[0,\infty]$. By Theorem~\ref{thm:ergodicity-and-invariant-functions}(1), applied
+to $T^{-1}$, there is $c\in[0,\infty]$ with $f=c$ almost everywhere for $\mu$, and so $\nu=c\mu$. We have $c>0$ because $\nu\neq0$. Since
+$\nu$ is $\sigma$-finite, $f$ is finite almost everywhere for $\mu$ by Theorem~\ref{thm:radon-nikodym}, and so $c<\infty$ because
+$\mu\neq0$.
+\end{proof}
+
+In this proof the $\sigma$-finiteness of the measures is used for the Lebesgue decomposition, for the density and its uniqueness, and for
+$c<\infty$. The bijectivity is used for the sets $T^n(N)$ with $n\geq1$ and for the function $f\circ T^{-1}$.
+
 \subsection{Examples}\label{sec:em-examples}
 
 \begin{example}[Permutations, translations, and rational rotations]\label{ex:ergodic-maps}
-\uses{def:ergodic-map, ex:measure-preserving-maps, ex:counting-point-measures}
+\uses{def:ergodic-map, ex:measure-preserving-maps, ex:counting-point-measures, def:conservative-map}
 \begin{enumerate}
 \item The identity map of a measure space $(X,\mathcal{A},\mu)$ is ergodic if and only if every set in $\mathcal{A}$ is null or conull.
 \item Let $X$ be a finite nonempty set with the uniform measure on all its subsets. A permutation of $X$ is ergodic if and only if it consists
@@ -375,7 +411,7 @@ invariant, and $A$ and its complement contain intervals of positive length.
 \end{proof}
 
 \begin{example}[Infinite invariant measures with different densities]\label{ex:densities-of-infinite-invariant-measures}
-\uses{def:ergodic-map, prop:measures-on-countable-spaces, def:absolute-continuity, def:measure-with-density}
+\uses{def:ergodic-map, prop:measures-on-countable-spaces, def:absolute-continuity, def:measure-with-density, def:almost-everywhere}
 Let $X$ be the disjoint union of the set $\{1,2,3,\dots\}$ and of the set of all finite sequences of zeros and ones, including the empty
 sequence $e$, and let all subsets of $X$ be measurable. Let $T\colon X\to X$ be the map that removes the last term of a nonempty sequence, with
 $T(e)=1$ and $T(k)=k+1$ for $k\geq1$. For $0<p<1$ let $\mu_p$ be the measure on $X$ with $\mu_p(\{k\})=1$ for $k\geq1$ and
@@ -415,34 +451,35 @@ Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} is the gen
 transitive transformation is a translation of the torus \cite[p.~368]{BirkhoffSmith1928}.
 
 Von Neumann called a flow ergodic if the limit of the mean time that an orbit spends in a set does not depend on the orbit, up to a null
-set. As a consequence of the mean ergodic theorem, published in 1932, a flow is ergodic if and only if all invariant functions in $L^2$ are
-constant, and if and only if every measurable set that is invariant up to a null set is null or conull
-\cite[pp.~78--79]{vonNeumann1932Ergodic}. This second condition is the present definition. Halmos's survey of 1949 uses the word
-indecomposable, mentions metrically transitive and ergodic as the usual names \cite[p.~1018]{Halmos1949}, and adds that ergodicity means
-that $1$ is a simple eigenvalue of the operator $g\mapsto g\circ T$ \cite[p.~1023]{Halmos1949}.
+set. As a consequence of the mean ergodic theorem, published in 1932, a flow that preserves a finite measure is ergodic if and only if all
+invariant functions in $L^2$ are constant, and if and only if every measurable set that is invariant up to a null set is null or conull
+\cite[pp.~78--79]{vonNeumann1932Ergodic}. This second condition is the present definition. The paper also treats infinite measures. The
+limit is then zero for an ergodic flow \cite[p.~78]{vonNeumann1932Ergodic}, and only the invariant sets of finite measure enter into the
+condition \cite[pp.~74 and~78]{vonNeumann1932Ergodic}. Halmos's survey of 1949 uses the word indecomposable, mentions metrically transitive
+and ergodic as the usual names \cite[p.~1018]{Halmos1949}, and adds that ergodicity means that $1$ is a simple eigenvalue of the operator
+$g\mapsto g\circ T$ \cite[p.~1023]{Halmos1949}.
 
-The title of von Neumann's paper speaks of the quasi-ergodic hypothesis. An article of Birkhoff and Koopman of the same year traces it to
-the kinetic theory of matter. The hypothesis says that the share of the time which an orbit spends in a region is proportional to the volume
-of the region, up to exceptional orbits. The article also uses the word quasi-ergodic for systems that have dense orbits
-\cite[p.~279]{BirkhoffKoopman1932}, and it ends with the remark that one now asks for metric transitivity instead
-\cite[p.~282]{BirkhoffKoopman1932}.
+The title of von Neumann's paper speaks of the quasi-ergodic hypothesis. An article of Birkhoff and Koopman of the same year credits it to
+P. and T. Ehrenfest, who put it in the place of the ergodic hypothesis of Boltzmann and Maxwell. It says that the share of the time which an
+orbit spends in a region is proportional to the volume of the region, up to exceptional orbits. The article also uses the word quasi-ergodic
+for systems in which dense orbits exist \cite[p.~279]{BirkhoffKoopman1932}, and it ends with the remark that one now asks for metric
+transitivity instead \cite[p.~282]{BirkhoffKoopman1932}.
 
-In 1958 Lamperti proved Corollary~\ref{cor:ergodic-measures-are-mutually-singular} with the pointwise ergodic theorem
-\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary}. The lemma is stated there for $\sigma$-finite measures and for maps of the space onto
-itself, and its proof is written out for finite measures and indicated for infinite ones. With the definitions of this page it does not hold
-for all infinite measures: the map of Example~\ref{ex:densities-of-infinite-invariant-measures} is onto, and for $p\neq q$ the measures
-$\mu_p$ and $\mu_q$ are neither proportional nor mutually singular. In 1960 Blum and Hanson, who mention an earlier special case of Harris,
-gave a proof without an ergodic theorem for bijective maps and probability measures. Their argument also gives
+In 1958 Lamperti proved Corollary~\ref{cor:ergodic-measures-are-mutually-singular} for maps of a space onto itself, with the pointwise
+ergodic theorem \cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary}. The lemma is stated there for $\sigma$-finite measures; the proof is
+written out for finite measures, and for infinite ones it refers to Hopf's ratio ergodic theorem. For bijective maps this is
+Proposition~\ref{prop:ergodic-measures-of-bijective-maps}. In 1960 Blum and Hanson, who mention an earlier special case of Harris, gave a
+proof without an ergodic theorem for bijective maps and probability measures. Their argument also gives
 Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} in this case \cite[Corollaries~1 and~2, p.~1126]{BlumHanson1960}.
 
 The equivalence of the definitions with invariant and with almost invariant sets and functions is in the lecture notes of Hochman, for
 probability measures \cite[Lemma~3.1.5]{Hochman2013}, which also contain the mutual singularity of ergodic measures
 \cite[Corollary~3.4.3]{Hochman2013}. Theorem~\ref{thm:orbits-of-ergodic-maps} is proved in the text of Kotus and Urbański
 \cite[Theorem~2.1.10]{KotusUrbanski2020}. It is stated in the survey of Danilenko and Silva for invertible maps
-\cite[Proposition~2.3]{DanilenkoSilva2022}, and in the paper of Blackmore, Balinsky, Kycia, and Prykarpatski
-\cite[Remark~1, p.~9]{BlackmoreBalinskyKyciaPrykarpatski2021}. The survey uses the word ergodic also for the maps that are called
-quasi-ergodic here \cite[Glossary]{DanilenkoSilva2022}. The notes, the text of Kotus and Urbański, and the survey are cited in the versions
-that their authors have posted.
+\cite[Proposition~2.3]{DanilenkoSilva2022}, and, with one visit in place of infinitely many, in the paper of Blackmore, Balinsky, Kycia, and
+Prykarpatski \cite[Remark~1, p.~9]{BlackmoreBalinskyKyciaPrykarpatski2021}. The survey uses the word ergodic also for the maps that are
+called quasi-ergodic here \cite[Glossary]{DanilenkoSilva2022}. The notes, the text of Kotus and Urbański, and the survey are cited in the
+versions that their authors have posted.
 
 % formalisation-note
 

@@ -11,14 +11,15 @@ recurrence is an additional property.
 This page contains, as its main results, the equivalent forms of conservativity ({prf:ref}`thm-conservative-criteria`); the conservativity
 of the maps that preserve a finite measure, with a bound for the first return ({prf:ref}`thm-finite-invariant-measures-are-conservative`);
 the Poincaré recurrence theorem ({prf:ref}`thm-poincare-recurrence`); the theorem that almost every point of a space with a countable base
-is recurrent ({prf:ref}`thm-almost-every-point-is-recurrent`); and the theorem that the iterates of a conservative map are conservative
-({prf:ref}`thm-iterates-of-conservative-maps`).
+is recurrent for a conservative map ({prf:ref}`thm-almost-every-point-is-recurrent`); and the theorem that the iterates of a conservative
+map are conservative ({prf:ref}`thm-iterates-of-conservative-maps`).
 
 It also contains the definitions of conservative maps and wandering sets ({prf:ref}`def-conservative-map`) and of recurrent points
 ({prf:ref}`def-recurrent-point`); the first properties of wandering sets ({prf:ref}`lem-wandering-sets`); the behaviour of conservative maps
 under changes of the measure, restriction, and inversion ({prf:ref}`prop-operations-on-conservative-maps`); a criterion for infinite
-invariant measures ({prf:ref}`prop-conservative-by-visits-to-a-finite-set`); and examples, among them the rotations, whose recurrence gives
-Dirichlet's approximation theorem again ({prf:ref}`ex-conservative-maps`), and Boole's transformation of the real line
+invariant measures ({prf:ref}`prop-conservative-by-visits-to-a-finite-set`); recurrence in open sets for strictly positive measures
+({prf:ref}`cor-recurrence-under-strictly-positive-measures`); and examples, among them the rotations, whose recurrence gives Dirichlet's
+approximation theorem again ({prf:ref}`ex-conservative-maps`), and Boole's transformation of the real line
 ({prf:ref}`ex-boole-transformation`).
 
 **Conventions.** The conventions are those of [](#sec-measure-preserving-maps). In particular $(X,\mathcal{A},\mu)$ is a measure space,
@@ -227,24 +228,31 @@ $T^{n_k}(x)\to x$. This notion concerns points; for recurrent sets of integers s
 :::{prf:theorem} Recurrence of almost every point
 :label: thm-almost-every-point-is-recurrent
 
-Let $X$ be a topological space, let $\mu$ be a measure on a $\sigma$-algebra $\mathcal{A}$ that contains the open subsets of $X$, and let
-$T\colon X\to X$ be conservative for $\mu$.
-
-1. If $X$ is second countable, then almost every point of $X$ is recurrent.
-1. If $\mu$ is strictly positive, then every nonempty open set $U\subseteq X$ contains a point $x$ with $T^n(x)\in U$ for infinitely many
-   $n$.
-1. If $X$ is second countable and $\mu$ is strictly positive, then the recurrent points are dense in $X$.
+Let $X$ be a second countable topological space, let $\mu$ be a measure on a $\sigma$-algebra that contains the open subsets of $X$, and let
+$T\colon X\to X$ be conservative for $\mu$. Then almost every point of $X$ is recurrent for $T$.
 :::
 
 :::{prf:proof}
-(1) Let $U_1,U_2,\dots$ be a base of the topology. By {prf:ref}`thm-poincare-recurrence`(1) the set $N_k$ of the points of $U_k$ that do not
+Let $U_1,U_2,\dots$ be a base of the topology. By {prf:ref}`thm-poincare-recurrence`(1) the set $N_k$ of the points of $U_k$ that do not
 return to $U_k$ infinitely often is negligible. So $N=\bigcup_kN_k$ is negligible. Let $x\in X\setminus N$, and let $U$ be a neighbourhood
 of $x$. There is $k$ with $x\in U_k\subseteq U$, and $x$ returns to $U_k$ infinitely often. So $x$ is recurrent.
+:::
 
-(2) We have $\mu(U)>0$, and almost every point of $U$ has the required property by {prf:ref}`thm-poincare-recurrence`(1).
+:::{prf:corollary} Recurrence for strictly positive measures
+:label: cor-recurrence-under-strictly-positive-measures
 
-(3) By (1) the points that are not recurrent form a negligible set. A nonempty open set has positive measure, and so it contains a recurrent
-point.
+Let $X$ be a topological space, let $\mu$ be a strictly positive measure on a $\sigma$-algebra that contains the open subsets of $X$, and
+let $T\colon X\to X$ be conservative for $\mu$.
+
+1. Every nonempty open set $U\subseteq X$ contains a point that returns to $U$ infinitely often.
+1. If $X$ is second countable, then the recurrent points of $T$ are dense in $X$.
+:::
+
+:::{prf:proof}
+(1) We have $\mu(U)>0$, and almost every point of $U$ returns to $U$ infinitely often by {prf:ref}`thm-poincare-recurrence`(1).
+
+(2) By {prf:ref}`thm-almost-every-point-is-recurrent` the points that are not recurrent form a negligible set. A nonempty open set has
+positive measure, and so it contains a recurrent point.
 :::
 
 :::{prf:theorem} Iterates of conservative maps
@@ -340,32 +348,35 @@ solutions that need not be bounded if the invariant of the whole space is finite
 In 1935 Khintchine stated the theorem for a flow on a set $V$ that preserves a measure $\mu$, in the form of
 {prf:ref}`thm-poincare-recurrence`(3), and sharpened it: for a set $E$ of positive measure and $\varepsilon>0$, the times at which $E$ and
 its image have an intersection of measure greater than $\mu(E)^2/\mu(V)-\varepsilon$ are relatively dense (p. 177 of
-{cite}`Khintchine1935`). For measurable sets and for almost every point the theorem is stated in Halmos's survey of 1949 (p. 1015 of
-{cite}`Halmos1949`), which refers for it to a paper of Carathéodory of 1919 {cite:p}`Caratheodory1919`. We have not seen that paper.
+{cite}`Khintchine1935`). An article of Birkhoff and Koopman of 1932 credits the form of the theorem with an exceptional set of measure zero
+(p. 280, and note 7, p. 282 of {cite}`BirkhoffKoopman1932`) to a paper of Carathéodory of 1919 {cite:p}`Caratheodory1919`. Halmos's survey
+of 1949 states the theorem for measurable sets and for almost every point and refers for it to the same paper (p. 1015 of
+{cite}`Halmos1949`). We have not seen that paper.
 
 The word wandering is used in the paper of Birkhoff and Smith of 1928, for regions no two of whose images under the iterates of a map meet
 (pp. 368–369 of {cite}`BirkhoffSmith1928`). In 1932 Hopf characterised the transformations that have a finite invariant measure by a
 property of incompressibility that involves divisions of the sets into countably many pieces (pp. 374 and 387 of {cite}`Hopf1932Measure`).
-Halmos's survey of 1949 calls a bijective map that respects null sets incompressible if a set that is contained in its image is always equal
-to it up to a null set, and uses this condition in an ergodic theorem for maps that need not preserve a measure (Section 3, p. 1017 of
-{cite}`Halmos1949`). Maharam's paper of 1964 states the equivalence of the conditions (b) and (d) of {prf:ref}`thm-conservative-criteria`,
-in terms of wandering sets and incompressible maps, for bijective maps of $\sigma$-finite measure spaces that respect null sets in both
-directions (2.3, pp. 36–37 of {cite}`Maharam1964`). It credits the statement on iterates in {prf:ref}`thm-iterates-of-conservative-maps` to
-Halmos (footnote 2, p. 37 of {cite}`Maharam1964`) and names p. 738 of a paper of 1947 {cite:p}`Halmos1947`, which we have not seen.
+Halmos's survey of 1949 uses the word incompressible for bijective maps that respect null sets, in an ergodic theorem for maps that need not
+preserve a measure (Section 3, p. 1017 of {cite}`Halmos1949`). Maharam's paper of 1964 states the equivalence of the conditions (b) and (d)
+of {prf:ref}`thm-conservative-criteria`, in terms of wandering sets and incompressible maps, for bijective maps of $\sigma$-finite measure
+spaces that respect null sets in both directions, and adds that such a map is incompressible if and only if its inverse is (2.3, pp. 36–37
+of {cite}`Maharam1964`); this is {prf:ref}`prop-operations-on-conservative-maps`(5) for these maps. The paper credits the statement on
+iterates in {prf:ref}`thm-iterates-of-conservative-maps` to Halmos (footnote 2, p. 37 of {cite}`Maharam1964`) and names p. 738 of a paper of
+1947 {cite:p}`Halmos1947`, which we have not seen.
 
 The survey of Danilenko and Silva collects the equivalent forms of conservativity for invertible maps (Proposition 2.1 of
 {cite}`DanilenkoSilva2022`). For maps that need not be bijective Kotus and Urbański prove the recurrence theorem, under the name of Halmos's
 recurrence theorem (Theorem 2.1.7 and Corollary 2.1.8 of {cite}`KotusUrbanski2020`). Frantzikinakis and McCutcheon give the forms of the
 theorem for sets, for points, and for metric spaces, with the remark that they hold for conservative systems (Theorems 2.1–2.3 of
 {cite}`FrantzikinakisMcCutcheon2007`). For probability measures on metric spaces with a countable base,
-{prf:ref}`thm-almost-every-point-is-recurrent`(1) is stated in a paper of Hussain, Li, Simmons, and Wang (Section 1 of
+{prf:ref}`thm-almost-every-point-is-recurrent` is stated in a paper of Hussain, Li, Simmons, and Wang (Section 1 of
 {cite}`HussainLiSimmonsWang2022`) and proved in the lecture notes of Hochman (Proposition 2.2.5 of {cite}`Hochman2013`). The surveys and
 notes of this paragraph are cited in the versions that their authors have posted.
 
 Blackmore, Balinsky, Kycia, and Prykarpatski attribute the map of {prf:ref}`ex-boole-transformation` to a memoir of Boole of 1857, and they
 check that it preserves Lebesgue measure. They report that Adler and Weiss proved in 1973 that it is ergodic, by means of the interval
-$[-1,1]$, which almost every orbit visits (Section 3, pp. 8–9 of {cite}`BlackmoreBalinskyKyciaPrykarpatski2021`). The proof of
-conservativity in {prf:ref}`ex-boole-transformation` uses the same interval.
+$[-1,1]$, which almost every orbit visits (Section 3, pp. 8–9 of {cite}`BlackmoreBalinskyKyciaPrykarpatski2021`). We have seen neither the
+memoir of Boole nor the paper of Adler and Weiss. The proof of conservativity in {prf:ref}`ex-boole-transformation` uses the same interval.
 
 % formalisation-note
 
