@@ -634,13 +634,18 @@ the one-sided subshifts on which the shift is surjective is stated, for finite a
 The formalisation links on this page point to Mathlib and to Tau Ceti. The full shift over a monoid, its shift maps, cylinders, patterns,
 forbidden patterns, subshifts, and the language of a set of configurations are in Mathlib, in the file
 `Mathlib/Dynamics/SymbolicDynamics/Basic.lean` (by Silvère Gangloff). A pattern is there a configuration together with a finite support
-outside of which it has a default value. This amounts to a map on the support. Mathlib proves that forbidden patterns define a subshift if
-the monoid is left cancellative; {prf:ref}`prop-forbidden-patterns-define-subshifts` does not need this hypothesis. The general fact behind
-{prf:ref}`prop-injective-and-surjective-shift-maps`, on the composition with a fixed map, is in `Mathlib/Logic/Function/Basic.lean` (by
-Johannes Hölzl and Mario Carneiro). The links to Tau Ceti lead to the directory `TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti
-contributors). The base of cylinders and the map from two-sided to one-sided sequences are in `Basic.lean`, the iterates of the shift maps,
-their periodic points, and the correspondence between words and periodic points of the one-sided shift in `Shift.lean`, and the words of a
-set of one-sided sequences in `Language.lean`. The subshifts of an action on a set are in `Subshift.lean` and `Subshift/StandardBorel.lean`,
-and `MulSubshift.lean` compares them with the subshifts of Mathlib. The theorem that every subshift over a discrete alphabet is given by
-forbidden patterns and determined by its language, the description of the languages of subshifts of sequences, and the bijection between
-two-sided and one-sided subshifts are not in these files.
+outside of which it has a default value. This amounts to a map on the support. For a discrete alphabet Mathlib proves that the occurrence of
+a pattern at a given element is an open and closed condition, and that forbidden patterns define a subshift, if the monoid is left
+cancellative; {prf:ref}`prop-occurrences-of-patterns`(3) and {prf:ref}`prop-forbidden-patterns-define-subshifts` do not need this
+hypothesis. The general fact behind {prf:ref}`prop-injective-and-surjective-shift-maps`, on the composition with a fixed map, is in
+`Mathlib/Logic/Function/Basic.lean` (by Johannes Hölzl and Mario Carneiro). The general facts on closures, compact spaces, products, and
+Polish spaces behind {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and
+{prf:ref}`prop-reading-from-a-coordinate` are in the directory `Mathlib/Topology`. The links to Tau Ceti lead to the directory
+`TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti contributors), except that the bijectivity of the shift maps of a group is in
+`TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean`. The base of cylinders and the map from two-sided to one-sided sequences are in
+`Basic.lean`, the iterates of the shift maps, their periodic points, and the correspondence between words and periodic points of the
+one-sided shift in `Shift.lean`, and the words of a set of one-sided sequences in `Language.lean`. The subshifts of an action on a set are
+in `Subshift.lean` and `Subshift/StandardBorel.lean`, and `MulSubshift.lean` compares them with the subshifts of Mathlib. The theorem that
+every subshift over a discrete alphabet is given by forbidden patterns and determined by its language, the description of the languages of
+subshifts of sequences, the bijection between two-sided and one-sided subshifts, and the density of the periodic points are not in these
+files.

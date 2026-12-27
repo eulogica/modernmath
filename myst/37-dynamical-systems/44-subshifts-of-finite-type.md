@@ -644,6 +644,10 @@ The formalisation links on this page point to Tau Ceti. The topological Markov s
 the directory `TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti contributors), the one-sided ones in `FiniteType.lean`, and the two-sided
 ones in `FiniteType/TwoSided.lean`. These files contain the results on admissible words, on the extension of words, on the two halves of a
 two-sided sequence, and on the number of admissible words. The last one rests on the sum of the path weights of a matrix in
-`TauCeti/LinearAlgebra/Matrix/PathWeight.lean`. Subshifts of finite type over a monoid are mentioned in the documentation of the file
-`Mathlib/Dynamics/SymbolicDynamics/Basic.lean` of Mathlib, but there is no declaration for them. The number of periodic points, the zeta
-function, the passage to topological Markov shifts, and the criterion for transitivity are not in these files.
+`TauCeti/LinearAlgebra/Matrix/PathWeight.lean`. The entries and the traces of the powers of a matrix are written as sums over words in
+`TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean`. The formula for the exponential of the series of these traces, from which
+{prf:ref}`thm-zeta-function-of-markov-shifts` follows with {prf:ref}`thm-periodic-points-and-traces`, is in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`. The logarithm of the zeta function of the one-sided full shift is a special case of a
+result on weighted words in `TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean`. Subshifts of finite type over a monoid are defined
+neither in Mathlib nor in Tau Ceti. The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix,
+the passage from subshifts of finite type to topological Markov shifts, and the criterion for transitivity are not in these files.
