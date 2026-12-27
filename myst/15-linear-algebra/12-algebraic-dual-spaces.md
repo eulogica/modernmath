@@ -389,7 +389,8 @@ functionals on vectors is the main example. The correspondence between the subsp
 subspaces of the dual space is there. For spaces of finite dimension, the books of Knapp (Chapter II, Section 4 of {cite}`Knapp2016a`) and
 Axler (Section 3F of {cite}`Axler2024`) contain the same material with bases and with dimensions. Conrad's notes treat dual modules, transposed
 maps, and perfect pairings over commutative rings, with the dual basis of a free module of finite rank (Theorems 2.4
-and 4.2 of {cite}`ConradDualModules`) and the first two items of {prf:ref}`prop-perfect-pairings` (Section 6, p. 19 of {cite}`ConradDualModules`).
+and 4.2 of {cite}`ConradDualModules`), and with item (1) and the first statement of item (2) of {prf:ref}`prop-perfect-pairings`
+(Section 6, p. 19 of {cite}`ConradDualModules`).
 
 % formalisation-note
 

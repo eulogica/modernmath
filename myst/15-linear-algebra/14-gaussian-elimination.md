@@ -339,8 +339,8 @@ geodesy.
 Knapp develops the theory of vector spaces from row reduction (Chapters I and II of {cite}`Knapp2016a`). Artin derives the theorems on the
 solutions of linear equations from the duality of vector spaces, and remarks that an actual solution is still best found by successive
 elimination (pp. 23–26 of {cite}`Artin1957`). In Weibel's book on algebraic $K$-theory only the transvections are called elementary matrices,
-over any ring $R$. The quotient of $\operatorname{GL}_n(R)$ by the subgroup that they generate measures the obstruction to the reduction
-of a matrix to the unit matrix by row operations of the first kind, and over a field this obstruction is the determinant
+over any ring $R$. The set of the cosets in $\operatorname{GL}_n(R)$ of the subgroup that they generate measures the obstruction to the
+reduction of a matrix to the unit matrix by row operations of the first kind, and over a field this obstruction is the determinant
 (Chapter III, Definition 1.2 and 1.2.2 of {cite}`Weibel2013`).
 
 % formalisation-note
