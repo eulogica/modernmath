@@ -26,7 +26,7 @@ Equations and inequalities between random variables are understood to hold almos
 (sec-ma-definition)=
 ## Definition and first properties
 
-:::{prf:definition} Martingales, submartingales, and supermartingales
+:::{prf:definition} Martingales and submartingales
 :label: def-martingale
 
 1. An adapted process $M=(M_t)_{t\in T}$ with values in $V$ is a *martingale* if all the variables are integrable and if, for all

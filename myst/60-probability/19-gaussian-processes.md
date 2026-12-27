@@ -331,7 +331,7 @@ have the distributions $\mu_{t_1-t_0'},\mu_{t_2-t_1},\dots$. Increments between 
 increments. The law is unique by {prf:ref}`prop-rules-for-independent-increments`(2).
 :::
 
-:::{prf:example} Processes with stationary independent increments
+:::{prf:example} Poisson processes and gamma processes
 :label: ex-poisson-and-gamma-processes
 
 1. The normal distributions $\mu_t=N(0,t)$ satisfy $\mu_s*\mu_t=\mu_{s+t}$. The process that
@@ -363,7 +363,7 @@ kernels.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`: the files
-`Process/FiniteDimensionalLaws.lean`, by Rémy Degenne and Jonas Bayer, `Process/Indistinguishable.lean`, by Etienne
-Marion, the files of `Distributions/Gaussian/IsGaussianProcess`, by Etienne Marion, and the files of
-`Independence/Process/HasIndepIncrements`, by Etienne Marion and Joris van Winden.
+The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`. The files of its subdirectory
+`Distributions/Gaussian/IsGaussianProcess` are by Etienne Marion, and so is `Process/Indistinguishable.lean`. The
+files of `Independence/Process/HasIndepIncrements` are by Etienne Marion and Joris van Winden. Rémy Degenne and Jonas Bayer
+wrote the file `Process/FiniteDimensionalLaws.lean`.
