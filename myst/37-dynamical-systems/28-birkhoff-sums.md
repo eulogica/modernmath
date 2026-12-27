@@ -475,6 +475,10 @@ $\mu(E)\leq a^{-p}\|f\|_p^p$. So $f$ is integrable on $E$, and the last inequali
 (2) The function $h$ is integrable, and the two inequalities are those of {prf:ref}`thm-maximal-ergodic-theorem` for $h$.
 :::
 
+For an infinite measure and an integrable function $f$ the two inequalities hold for $a\leq0$ as well, but they say nothing new. For $a=0$
+they are those of {prf:ref}`thm-maximal-ergodic-theorem`. For $a<0$ the complement of $E_N$ is contained in $\{x\in X:f(x)\leq a\}$, which
+has finite measure, so that $\mu(E_N)=\mu(E)=\infty$ and the left sides are $-\infty$.
+
 :::{prf:corollary} Weak type inequality for Birkhoff averages
 :label: cor-weak-type-inequality-for-birkhoff-averages
 
@@ -583,8 +587,9 @@ one-to-one map that preserves a finite or infinite measure, an integrable functi
 $a\,\mu(E)\leq\int_Ef\,d\mu$ for the set $E=\{f^*>a\}$ (Theorem 2, pp. 165–167 of {cite}`YosidaKakutani1939`). They report that the weaker
 inequality $a\,\mu(E)\leq\int f\,d\mu$ for nonnegative functions on a space of finite measure had been obtained by Wiener (p. 166 of
 {cite}`YosidaKakutani1939`) in a paper of the same year {cite:p}`Wiener1939`. The dominated ergodic theorem for real functions on a space of
-finite measure, with the constant $\frac p{p-1}$, is in a note of Fukamiya, who adds that it was already in Wiener's paper (Theorem I and
-the last note, pp. 150–151 of {cite}`Fukamiya1940`). Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
+finite measure was found independently by Wiener and by Fukamiya, as Yosida and Kakutani report (p. 166 of {cite}`YosidaKakutani1939`).
+Fukamiya's note has the constant $\frac p{p-1}$, and it mentions Wiener's paper in a remark that was added in proof (Theorem I and the last
+note, pp. 150–151 of {cite}`Fukamiya1940`). Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
 $f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ (p. 168 of {cite}`YosidaKakutani1939`). We have not seen Wiener's paper.
 
 F. Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
@@ -608,7 +613,7 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 maximal function is the supremum over all $n\geq0$, that is, $\max(0,f^*)$. The maximal ergodic theorem is stated for arbitrary measures,
 and the maximal inequality for finite measures, integrable functions, and numbers $a\geq0$. The maximal inequality for infinite measures and
 for $L^p$ with $p>1$, the dominated ergodic theorem, and the convergence of the averages at periodic points that are not fixed are not among
-the formalised results. The directory `TauCeti/Dynamics/BirkhoffSum` has files with the same names, except for
+the formalised results. The directory `TauCeti/Dynamics/BirkhoffSum` has, among others, files with the same names, except for
 `QuasiMeasurePreserving.lean`, and the files `Semiconj.lean`, `Cyclic.lean`, and `Limsup.lean` (by the Tau Ceti contributors; the author
 named in `Basic.lean` and `Semiconj.lean` is Claude). They contain the rules for semiconjugate maps, iterates, and coboundaries, the
 equation on finite cycles, and the invariance of the upper and lower limits. The contraction of the norms is in

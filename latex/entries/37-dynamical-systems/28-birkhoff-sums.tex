@@ -161,7 +161,7 @@ If all points are periodic with a common period, then every function with values
 invariant function.
 
 \begin{theorem}[The cohomological equation on finite cycles]\label{thm:cohomological-equation-on-cycles}
-\uses{def:birkhoff-sum, def:coboundary-of-a-map, def:periodic-point}
+\uses{def:birkhoff-sum, def:coboundary-of-a-map}
 Let $m\geq1$ be an integer, let $T\colon X\to X$ be a map of a set such that $T^m$ is the identity, let $E$ be a vector space over a field
 in which $m\neq0$, and let $b\colon X\to E$ be a function.
 \begin{enumerate}
@@ -467,6 +467,10 @@ $\mu(E)\leq a^{-p}\|f\|_p^p$. So $f$ is integrable on $E$, and the last inequali
 (2) The function $h$ is integrable, and the two inequalities are those of Theorem~\ref{thm:maximal-ergodic-theorem} for $h$.
 \end{proof}
 
+For an infinite measure and an integrable function $f$ the two inequalities hold for $a\leq0$ as well, but they say nothing new. For $a=0$ they
+are those of Theorem~\ref{thm:maximal-ergodic-theorem}. For $a<0$ the complement of $E_N$ is contained in $\{x\in X:f(x)\leq a\}$, which has finite
+measure, so that $\mu(E_N)=\mu(E)=\infty$ and the left sides are $-\infty$.
+
 \begin{corollary}[Weak type inequality for Birkhoff averages]\label{cor:weak-type-inequality-for-birkhoff-averages}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space, def:almost-everywhere}
 \source{\cite[Corollary~11.12, p.~217]{EisnerFarkasHaaseNagel2015} (the first inequality, for the nonnegative function $\|f\|$)}
@@ -574,8 +578,9 @@ one-to-one map that preserves a finite or infinite measure, an integrable functi
 $a\,\mu(E)\leq\int_Ef\,d\mu$ for the set $E=\{f^*>a\}$ \cite[Theorem~2, pp.~165--167]{YosidaKakutani1939}. They report that the weaker
 inequality $a\,\mu(E)\leq\int f\,d\mu$ for nonnegative functions on a space of finite measure had been obtained by Wiener
 \cite[p.~166]{YosidaKakutani1939} in a paper of the same year \cite{Wiener1939}. The dominated ergodic theorem for real functions on a space
-of finite measure, with the constant $\frac p{p-1}$, is in a note of Fukamiya, who adds that it was already in Wiener's paper \cite[Theorem~I
-and the last note, pp.~150--151]{Fukamiya1940}. Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
+of finite measure was found independently by Wiener and by Fukamiya, as Yosida and Kakutani report \cite[p.~166]{YosidaKakutani1939}.
+Fukamiya's note has the constant $\frac p{p-1}$, and it mentions Wiener's paper in a remark that was added in proof \cite[Theorem~I and the
+last note, pp.~150--151]{Fukamiya1940}. Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
 $f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ \cite[p.~168]{YosidaKakutani1939}. We have not seen Wiener's paper.
 
 F.~Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
@@ -601,9 +606,9 @@ Butterley and Lua Viana Reis). The average for $n=0$ is defined there, with the 
 $n\geq0$, that is, $\max(0,f^*)$. The maximal ergodic theorem is stated for arbitrary measures, and the maximal inequality for finite
 measures, integrable functions, and numbers $a\geq0$. The maximal inequality for infinite measures and for $L^p$ with $p>1$, the dominated
 ergodic theorem, and the convergence of the averages at periodic points that are not fixed are not among the formalised results. The
-directory \nolinkurl{TauCeti/Dynamics/BirkhoffSum} has files with the same names, except for \nolinkurl{QuasiMeasurePreserving.lean}, and
-the files \nolinkurl{Semiconj.lean}, \nolinkurl{Cyclic.lean}, and \nolinkurl{Limsup.lean} (by the Tau Ceti contributors; the author named in
-\nolinkurl{Basic.lean} and \nolinkurl{Semiconj.lean} is Claude). They contain the rules for semiconjugate maps, iterates, and coboundaries,
-the equation on finite cycles, and the invariance of the upper and lower limits. The contraction of the norms is in
-\nolinkurl{TauCeti/Probability/Ergodic/BirkhoffLp.lean} (by the Tau Ceti contributors). Empirical measures are in
-\nolinkurl{Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean} (by Jeremy Parker and Lua Viana Reis).
+directory \nolinkurl{TauCeti/Dynamics/BirkhoffSum} has, among others, files with the same names, except for
+\nolinkurl{QuasiMeasurePreserving.lean}, and the files \nolinkurl{Semiconj.lean}, \nolinkurl{Cyclic.lean}, and \nolinkurl{Limsup.lean} (by
+the Tau Ceti contributors; the author named in \nolinkurl{Basic.lean} and \nolinkurl{Semiconj.lean} is Claude). They contain the rules for
+semiconjugate maps, iterates, and coboundaries, the equation on finite cycles, and the invariance of the upper and lower limits. The
+contraction of the norms is in \nolinkurl{TauCeti/Probability/Ergodic/BirkhoffLp.lean} (by the Tau Ceti contributors). Empirical measures
+are in \nolinkurl{Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean} (by Jeremy Parker and Lua Viana Reis).

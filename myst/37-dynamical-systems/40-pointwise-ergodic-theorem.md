@@ -86,8 +86,9 @@ It belongs to $L^p(\mu;V)$, and $\|\overline f\|_p\leq\|f\|_p$. If $p>1$, then a
 Let $D_p(V)$ be the closed subspace of $L^p(\mu;V)$ of {prf:ref}`lem-closedness-of-convergence-almost-everywhere`.
 
 (a) We show that $D_2(\mathbb{K})=L^2(\mu)$. Let $f\in L^2(\mu)$, and let $Pf$ be the limit of the averages $A_nf$ in $L^2(\mu)$
-({prf:ref}`thm-mean-ergodic-theorem-for-maps`). We have $(Pf)\circ T=Pf$ almost everywhere, and so $A_n(Pf)=Pf$ almost everywhere for every
-$n$, and $Pf\in D_2(\mathbb{K})$. By {prf:ref}`prop-rules-for-birkhoff-sums`(5) we have $f-f\circ T^k=S_kf-(S_kf)\circ T$, and therefore
+({prf:ref}`thm-mean-ergodic-theorem-for-maps`). We have $(Pf)\circ T=Pf$ almost everywhere, and hence $(Pf)\circ T^k=Pf$ almost everywhere
+for every $k$ ({prf:ref}`prop-fixed-space-of-the-koopman-operator`). So $A_n(Pf)=Pf$ almost everywhere for every $n$, and
+$Pf\in D_2(\mathbb{K})$. By {prf:ref}`prop-rules-for-birkhoff-sums`(5) we have $f-f\circ T^k=S_kf-(S_kf)\circ T$, and therefore
 
 $$
 f-A_nf=\frac1n\sum_{k=0}^{n-1}(f-f\circ T^k)=g_n-g_n\circ T\qquad\text{with}\qquad g_n=\frac1n\sum_{k=0}^{n-1}S_kf\in L^2(\mu) .
@@ -144,7 +145,9 @@ and so a subsequence converges to this function almost everywhere ({prf:ref}`thm
 $\overline f=\mathbb{E}(f\mid\mathcal{I}_T)$ almost everywhere.
 :::
 
-In particular the limit has the same integral as $f$ over $X$, and over every set in $\mathcal{I}_T$.
+In particular the limit has the same integral as $f$ over $X$, and over every set in $\mathcal{I}_T$. The theorem also holds, with the same
+proof, for an infinite invariant measure that is $\sigma$-finite on $\mathcal{I}_T$, because the averages then converge to
+$\mathbb{E}(f\mid\mathcal{I}_T)$ in $L^1(\mu;V)$ as well ({prf:ref}`prop-convergence-in-l1-for-infinite-measures`).
 
 (sec-pe-consequences)=
 ## Consequences
@@ -164,6 +167,11 @@ $$
 This is {prf:ref}`thm-birkhoff-ergodic-theorem`, since $\mathbb{E}(f\mid\mathcal{I}_T)$ is equal almost everywhere to the constant on the
 right by {prf:ref}`thm-mean-ergodic-theorem-for-ergodic-maps`(1).
 :::
+
+Conversely, let $T$ preserve the finite measure $\mu$, and let $A_n1_A\to\frac{\mu(A)}{\mu(X)}$ almost everywhere for every
+$A\in\mathcal{A}$. Then $T$ is ergodic. Indeed, if $A\in\mathcal{I}_T$, then $A_n1_A=1_A$ for every $n$. So $1_A$ is constant almost
+everywhere, that is, $A$ is null or conull, and $T$ is ergodic by {prf:ref}`thm-ergodicity-and-invariant-sets`(1); compare
+{prf:ref}`thm-ergodicity-and-averages`.
 
 :::{prf:corollary} Frequency of visits
 :label: cor-frequency-of-visits
@@ -494,22 +502,28 @@ Halmos's lectures contain this version, with the remarks that the limit is the m
 zero for ergodic maps of a space of infinite measure, and that a nonnegative function is integrable if its averages under an ergodic map of
 a space of finite measure converge to finite limits almost everywhere (pp. 18–21 and 31–32 of {cite}`Halmos1956`). They also contain the
 convergence in {prf:ref}`cor-frequency-of-visits` (p. 33 of {cite}`Halmos1956`).
-{prf:ref}`ex-convergent-averages-of-a-nonintegrable-function` is taken from these lectures, where the map $R$ is invertible and the example
-is credited to Gerstenhaber (pp. 32–33 of {cite}`Halmos1956`).
+{prf:ref}`ex-convergent-averages-of-a-nonintegrable-function` is taken, up to the sign of the function, from these lectures, where the map
+$R$ is invertible and the example is credited to Gerstenhaber (pp. 29–30 and 32–33 of {cite}`Halmos1956`).
 
-In 1982 Katznelson and Weiss gave a short proof for probability measures that does not use a maximal inequality, and noted that it
-identifies the limit as a conditional expectation given the invariant sets (pp. 291–293 of {cite}`KatznelsonWeiss1982`). The proof of this
+In 1982 Katznelson and Weiss, adapting an idea of Kamae, gave a short proof for probability measures that does not use a maximal inequality,
+and noted that it identifies the limit as a conditional expectation given the invariant sets (pp. 291–293 of {cite}`KatznelsonWeiss1982`).
+Yosida and Kakutani report that Wiener derived Birkhoff's theorem from the mean ergodic theorem with his maximal inequality, for a space of
+finite measure (p. 166 of {cite}`YosidaKakutani1939`), in a paper of 1939 {cite:p}`Wiener1939` that we have not seen. The proof of this
 page, with a dense set of functions and a maximal inequality, is outlined for finite measures in the survey of del Junco (pp. 82–84 of
 {cite}`delJunco2023`). The book of Eisner, Farkas, Haase, and Nagel carries it out for scalar functions, an arbitrary measure, and positive
 operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$; the analogue of
 {prf:ref}`lem-closedness-of-convergence-almost-everywhere` is called Banach's principle there (Theorem 11.4, p. 212, and Section 11.2, pp.
 214–218 of {cite}`EisnerFarkasHaaseNagel2015`). It also deduces Borel's theorem on decimal digits, which is
-{prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=10$ (Theorem 11.15, p. 219 of {cite}`EisnerFarkasHaaseNagel2015`).
+{prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=10$ (Theorem 11.15, p. 219 of {cite}`EisnerFarkasHaaseNagel2015`). The convergence at
+every point in {prf:ref}`ex-pointwise-ergodic-theorem`(2) belongs to the theorem on uniform distribution. Riesz reports that several authors
+proved this theorem about 1910, and that Weyl's proof of it uses trigonometric polynomials and holds for all Riemann integrable functions
+(pp. 222–223 of {cite}`Riesz1944Ergodique`).
 
 Eisner and Farkas (p. 171 of {cite}`EisnerFarkas2025`) name a paper of Maker of 1940 {cite:p}`Maker1940` and one of Breiman of 1957
 {cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus
 and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a probability space and scalar functions
-with an integrable supremum (Theorem 1.22 of {cite}`KulagaPrzymusLemanczyk2023`). Under the same hypotheses O'Brien credits
+with an integrable supremum, and call the ergodicity an extra assumption (Theorem 1.22 and the text before it of
+{cite}`KulagaPrzymusLemanczyk2023`). For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
 {prf:ref}`prop-averages-of-a-sequence-of-functions` to Breiman (Theorem 1.1 of {cite}`OBrien2026`), in a preprint.
 
 % formalisation-note
