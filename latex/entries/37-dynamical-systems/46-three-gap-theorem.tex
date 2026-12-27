@@ -232,8 +232,8 @@ The intervals $0\leq k<N-r$, $N-r\leq k<s$, and $s\leq k<N$ contain $N-r$, $r+s-
 \origin{\cite[p.~256]{Sos1957ContinuedFractions} (for irrational $\alpha$); \cite[pp.~127--131]{Sos1958} (for irrational $\alpha$);
   \cite[Corollary~1, p.~187]{Swierczkowski1958} (for different points); \cite[Section~7, p.~111]{Suranyi1958} (for different points)}
 \source{\cite[p.~22]{KuipersNiederreiter1974} (for all $\alpha$ and $N$, without the values of the lengths);
-  \cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} (with the values, for irrational $\alpha$, and for rational $\alpha$ with a denominator
-  that is at least $N$)}
+  \cite[Theorem~2.2 and pp.~361--362]{vanRavenstein1988} (with the values by (1), p.~361, for irrational $\alpha$, and for rational
+  $\alpha$ with a denominator that is at least $N$)}
 Let $\alpha\in\mathbb{R}$, and let $N\geq1$ be an integer. The gaps of the set $S_N(\alpha)$ of the first $N$ points of the forward orbit of
 $0$ under the rotation by $\pi(\alpha)$ have at most three different lengths. If they have three different lengths, then the greatest one is
 the sum of the other two. More precisely, let $K$ be the number of elements of $S_N(\alpha)$. If $K\geq2$, then every gap is equal to
@@ -367,9 +367,8 @@ orbit, in the positive direction if $k$ is even and in the negative direction if
 
 \begin{proposition}[Properties of the convergents]\label{prop:convergents-of-continued-fractions}
 \uses{def:continued-fraction-expansion}
-\source{\cite[Theorems~150, 155, 157, 163, 164, and~171, and Sections~10.6 and~10.15]{HardyWright2008};
-  \cite[Lemma~II, p.~463]{Sos1957Approximations} (for the last two equations of (3), for irrational $\alpha$); \cite[(7), p.~363, and
-  p.~368]{vanRavenstein1988} (for the same equations, also for rational $\alpha$)}
+\source{\cite[Theorems~149, 150, 155, 157, 163, 164, and~171, and Sections~10.6 and~10.15]{HardyWright2008};
+  \cite[Lemma~II, p.~463]{Sos1957Approximations} (for the last two equations of (3), for irrational $\alpha$)}
 Let $\alpha\in\mathbb{R}$, and let $k\geq0$ be an integer for which $a_k$ is defined.
 \begin{enumerate}
 \item We have $p_{k-1}q_k-p_kq_{k-1}=(-1)^k$. So $p_k$ and $q_k$ are coprime, and for all integers $n$ and $m$ there are integers $a$ and
@@ -634,7 +633,7 @@ rotation are nearly equal in the sense of Corollary~\ref{cor:golden-rotation-rat
 
 \begin{proposition}[Convergents of the golden ratio]\label{prop:golden-ratio-convergents}
 \uses{def:continued-fraction-expansion}
-\source{\cite[Sections~10.9 and~10.14]{HardyWright2008} (for the partial quotients, the convergents, and the irrationality);
+\source{\cite[Sections~10.9, 10.13, and~10.14]{HardyWright2008} (for the partial quotients, the convergents, and the irrationality);
   \cite[p.~189]{Swierczkowski1958} (for the numbers $\delta_k$)}
 Let $\varphi=\frac{1+\sqrt5}2$, and let $F_0,F_1,F_2,\dots$ be the Fibonacci numbers $0,1,1,2,3,5,\dots$. For $\alpha=\varphi$ and every
 $k\in\mathbb{N}$ we have
@@ -767,11 +766,11 @@ as the first to prove it \cite[Section~3]{AlessandriBerthe1998}.
 The statement on the times at which an orbit visits an arc appeared in print before the three gap theorem. Let $\xi$ be an irrational
 number, and let $I\subseteq[0,1)$ be an interval of length $|I|$ that contains its left end point but not its right one. In a session of the
 Polish Mathematical Society in Wrocław on 1 December 1950 Florek stated that the differences of the successive natural numbers $n$ with
-$\{n\xi\}\in I$ have at most three values: the least number $q_1$ with $\{q_1\xi\}<|I|$, the least number $q_2$ with $\{q_2\xi\}>1-|I|$, and
-the sum $q_1+q_2$. The note says that its proof makes no use of continued fractions, and that Slater \cite{Slater1950} had found, for
-intervals with the left end point $0$, that there are at most three values, and had described them by the continued fraction of $\xi$
-\cite[pp.~323--324]{Florek1951}. Kuipers and Niederreiter credit the result to Slater and Florek, and list further literature up to 1974
-\cite[p.~22]{KuipersNiederreiter1974}.
+$\{n\xi\}\in I$ have at most three values: the least integer $q_1\geq1$ with $\{q_1\xi\}<|I|$, the least integer $q_2\geq1$ with
+$\{q_2\xi\}>1-|I|$, and the sum $q_1+q_2$. The note says that its proof makes no use of continued fractions, and that Slater
+\cite{Slater1950} had found, for intervals with the left end point $0$, that there are at most three values, and had described them by the
+continued fraction of $\xi$ \cite[pp.~323--324]{Florek1951}. Kuipers and Niederreiter credit the result to Slater and Florek, and list
+further literature \cite[p.~22]{KuipersNiederreiter1974}.
 
 Halton \cite{Halton1965} and Slater \cite{Slater1967} gave further proofs of the three gap theorem \cite[p.~368]{vanRavenstein1988}. In 1976
 Chung and Graham proved a conjecture of Graham: the points $n\theta+\alpha_i$ with $1\leq i\leq d$ and $0\leq n<N_i$ divide the circle into

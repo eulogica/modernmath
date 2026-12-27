@@ -756,11 +756,11 @@ whereas Alessandri and Berthé name Sós as the first to prove it (Section 3 of 
 The statement on the times at which an orbit visits an arc appeared in print before the three gap theorem. Let $\xi$ be an irrational
 number, and let $I\subseteq[0,1)$ be an interval of length $|I|$ that contains its left end point but not its right one. In a session of the
 Polish Mathematical Society in Wrocław on 1 December 1950 Florek stated that the differences of the successive natural numbers $n$ with
-$\{n\xi\}\in I$ have at most three values: the least number $q_1$ with $\{q_1\xi\}<|I|$, the least number $q_2$ with $\{q_2\xi\}>1-|I|$, and
-the sum $q_1+q_2$. The note says that its proof makes no use of continued fractions, and that Slater {cite:p}`Slater1950` had found, for
-intervals with the left end point $0$, that there are at most three values, and had described them by the continued fraction of $\xi$ (pp.
-323–324 of {cite}`Florek1951`). Kuipers and Niederreiter credit the result to Slater and Florek, and list further literature up to 1974 (p.
-22 of {cite}`KuipersNiederreiter1974`).
+$\{n\xi\}\in I$ have at most three values: the least integer $q_1\geq1$ with $\{q_1\xi\}<|I|$, the least integer $q_2\geq1$ with
+$\{q_2\xi\}>1-|I|$, and the sum $q_1+q_2$. The note says that its proof makes no use of continued fractions, and that Slater
+{cite:p}`Slater1950` had found, for intervals with the left end point $0$, that there are at most three values, and had described them by
+the continued fraction of $\xi$ (pp. 323–324 of {cite}`Florek1951`). Kuipers and Niederreiter credit the result to Slater and Florek, and
+list further literature (p. 22 of {cite}`KuipersNiederreiter1974`).
 
 Halton {cite:p}`Halton1965` and Slater {cite:p}`Slater1967` gave further proofs of the three gap theorem (p. 368 of
 {cite}`vanRavenstein1988`). In 1976 Chung and Graham proved a conjecture of Graham: the points $n\theta+\alpha_i$ with $1\leq i\leq d$ and
