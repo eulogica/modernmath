@@ -579,7 +579,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       results = all.slice(0, 12);
       if (opts.onResults) opts.onResults(all);
       const instead = all.query ? `<div class="mm-s-note">Results for “${esc(all.query)}”</div>` : "";
-      const more = `<a class="mm-s-all" href="${esc(BASE + "?q=" + encodeURIComponent(q))}"${opts.target ? ` target="${esc(opts.target)}"` : ""}>` +
+      const more = `<a class="mm-s-all" href="${esc(BASE + "#q=" + encodeURIComponent(q))}"${opts.target ? ` target="${esc(opts.target)}"` : ""}>` +
         (all.length > results.length ? `All ${all.length} results for “${esc(q)}”` : "Open the search page") + " →</a>";
       pop.innerHTML = results.length
         ? `${instead}<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: all.query || q }, opts))}</li>`).join("")}</ul>${more}`
@@ -599,7 +599,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         if (!input.value.trim()) return;
         ev.preventDefault();
         if (results[active]) go(results[active]);
-        else if (!RECS) location.href = BASE + "?q=" + encodeURIComponent(input.value.trim());
+        else if (!RECS) location.href = BASE + "#q=" + encodeURIComponent(input.value.trim());
       } else if (ev.key === "Escape") {
         if (!pop.hidden) { ev.preventDefault(); ev.stopPropagation(); close(); }
       }
