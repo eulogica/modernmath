@@ -498,16 +498,23 @@ Pierre-Alexandre Bazin), \nolinkurl{Free.lean} and \nolinkurl{Pi.lean} in the sa
 \nolinkurl{Mathlib/RingTheory/Flat/TorsionFree.lean} (by Matthew Jasper and Kevin Buzzard); on localisation,
 \nolinkurl{Mathlib/Algebra/Module/LocalizedModule/Basic.lean} and \nolinkurl{Mathlib/RingTheory/Localization/BaseChange.lean} (both by
 Andrew Yang and Jujian Zhang) and \nolinkurl{Mathlib/RingTheory/Localization/Module.lean} (by Junyan Xu and Anne Baanen); on algebraic
-extensions and transcendental elements, \nolinkurl{Mathlib/RingTheory/Algebraic/Integral.lean} and \nolinkurl{LinearIndependent.lean} in
-the same directory (both by Johan Commelin), and, for the rank of a field of rational functions,
-\nolinkurl{Mathlib/FieldTheory/MvRatFunc/Rank.lean} (by Jz Pan); and on ranks, in the directory
-\nolinkurl{Mathlib/LinearAlgebra/Dimension}, \nolinkurl{Localization.lean}, \nolinkurl{RankNullity.lean}, and
-\nolinkurl{Torsion/Basic.lean} (by Andrew Yang), \nolinkurl{Domain.lean} (by Albert Smith), \nolinkurl{Torsion/Finite.lean} (by Mario
-Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison), \nolinkurl{Constructions.lean} (by these four with Chris Hughes and Anne
-Baanen), and \nolinkurl{DivisionRing.lean} (by these six with Junyan Xu). Mathlib defines torsion over every commutative semiring, with
-the elements that are not zero divisors as the scalars, and over an integral domain these are the nonzero elements. A module is called
+extensions and transcendental elements, \nolinkurl{Mathlib/RingTheory/Algebraic/Integral.lean} and \nolinkurl{LinearIndependent.lean} in the
+same directory (both by Johan Commelin), and, for the rank of a field of rational functions,
+\nolinkurl{Mathlib/FieldTheory/MvRatFunc/Rank.lean} (by Jz Pan); and on ranks, in the directory \nolinkurl{Mathlib/LinearAlgebra/Dimension},
+\nolinkurl{Localization.lean}, \nolinkurl{RankNullity.lean}, and \nolinkurl{Torsion/Basic.lean} (by Andrew Yang), \nolinkurl{Domain.lean}
+(by Albert Smith), \nolinkurl{Torsion/Finite.lean} (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison),
+\nolinkurl{Constructions.lean} (by these four with Chris Hughes and Anne Baanen), and \nolinkurl{DivisionRing.lean} (by these six with
+Junyan Xu). Maximal independent subfamilies of a finite family are in \nolinkurl{Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean} (by
+Johannes Hölzl, Mario Carneiro, Alexander Bentkamp, and Anne Baanen). Mathlib defines torsion over every commutative semiring, with the
+elements that are not zero divisors as the scalars, and over an integral domain these are the nonzero elements. A module is called
 torsion-free there if these scalars act injectively. The function \texttt{Module.rank} is a cardinal, as on this page. The function
 \texttt{Module.finrank} is the natural number that agrees with it if the rank is finite, and it is $0$ if the rank is infinite; so the
-additivity of \texttt{Module.finrank} is stated for finitely generated modules. The additivity of the rank is expressed by a class of
-rings, \texttt{HasRankNullity}, and every integral domain belongs to it. The tower law of Theorem~\ref{thm:tower-law-for-ranks} is in the
-file \nolinkurl{Domain.lean} for a homomorphism $R\to T$ that need not be injective; if it is not injective, all ranks over $R$ are $0$.
+additivity of \texttt{Module.finrank} is stated for finitely generated modules. The additivity of the rank is expressed by a class of rings,
+\texttt{HasRankNullity}, and every integral domain belongs to it. The tower law of Theorem~\ref{thm:tower-law-for-ranks} is in the file
+\nolinkurl{Domain.lean} for a homomorphism $R\to T$ that need not be injective; if it is not injective, all ranks over $R$ are $0$. The
+links to Tau Ceti (by the Tau Ceti contributors) point to files in the directory \nolinkurl{TauCeti}: on torsion,
+\nolinkurl{Algebra/Module/Torsion/Basic.lean}, \nolinkurl{Localization.lean} and \nolinkurl{Int.lean} in the same directory, and, for
+$\mathbb{Q}/\mathbb{Z}$, \nolinkurl{Algebra/AddCircle.lean}; on independent families and localisation,
+\nolinkurl{LinearAlgebra/LinearIndependent/BaseChange.lean}; and on ranks, \nolinkurl{LinearAlgebra/Dimension/LinearMap.lean} and
+\nolinkurl{LinearAlgebra/Dimension/Localization.lean}, the second of which contains the embedding of a finitely generated torsion-free
+module into a free module.

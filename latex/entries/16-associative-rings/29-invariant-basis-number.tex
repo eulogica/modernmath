@@ -634,8 +634,8 @@ The formalisation links to Mathlib on this page point to the directory \nolinkur
 conditions are in \nolinkurl{InvariantBasisNumber.lean} (by Markus Himmel and Kim Morrison), \nolinkurl{Matrix/InvariantBasisNumber.lean}
 (by Kim Morrison), and \nolinkurl{Matrix/ToLin.lean} (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the Orzech
 property is in \nolinkurl{Mathlib/RingTheory/OrzechProperty.lean} (by Jz Pan), \nolinkurl{Mathlib/RingTheory/Noetherian/Orzech.lean} (by
-Mario Carneiro and Kevin Buzzard), and \nolinkurl{Mathlib/RingTheory/FiniteType.lean} (by Johan Commelin). The strong rank
-condition for commutative rings is in \nolinkurl{FreeModule/StrongRankCondition.lean} (by Riccardo Brasca). Bases are compared in
+Mario Carneiro and Kevin Buzzard), and \nolinkurl{Mathlib/RingTheory/FiniteType.lean} (by Johan Commelin). The strong rank condition for
+commutative rings is in \nolinkurl{FreeModule/StrongRankCondition.lean} (by Riccardo Brasca). Bases are compared in
 \nolinkurl{Basis/Cardinality.lean} (by Johannes Hölzl, Mario Carneiro, Alexander Bentkamp, and Kim Morrison) and
 \nolinkurl{Dimension/StrongRankCondition.lean} (by Kim Morrison). The rank is in the other files of \texttt{Dimension}:
 \nolinkurl{Basic.lean} and \nolinkurl{Finite.lean} (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison),
@@ -645,4 +645,7 @@ condition for commutative rings is in \nolinkurl{FreeModule/StrongRankCondition.
 \nolinkurl{Mathlib/RingTheory/AlgebraTower.lean} (by Kenny Lau). Mathlib uses left modules, as this page does, and states most of these
 results for semirings. Its rank is the supremum over linearly independent subsets, as in Definition~\ref{def:rank-of-a-module}, and it is
 $1$ over the zero ring. Next to the cardinal \texttt{Module.rank} there is the natural number \texttt{Module.finrank}, which is $0$ if the
-rank is infinite. The implications between the conditions are instances of type classes, some of which have no name.
+rank is infinite. The implications between the conditions are instances of type classes, some of which have no name. Two links are to Tau
+Ceti (by the Tau Ceti contributors): the descent of the rank condition along a homomorphism of rings is in
+\nolinkurl{TauCeti/LinearAlgebra/InvariantBasisNumber.lean}, and the rank of a direct sum of finitely many free submodules is in
+\nolinkurl{TauCeti/LinearAlgebra/Dimension/DirectSum.lean}.

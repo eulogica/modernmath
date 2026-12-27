@@ -469,15 +469,20 @@ The formalisation links to Mathlib on this page point to several files. Direct l
 `Mathlib/Algebra/Colimit/Module.lean` (by Kenny Lau, Chris Hughes, and Jujian Zhang), and the direct limit of the finitely
 generated submodules is in `Mathlib/Algebra/Colimit/Finiteness.lean` (by Junyan Xu) and in
 `Mathlib/RingTheory/TensorProduct/DirectLimitFG.lean` (by Antoine Chambert-Loir and María-Inés de Frutos Fernández). Tensor
-products of direct limits are in `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean` (by Jujian Zhang), finite sets of
-tensors in `Mathlib/LinearAlgebra/TensorProduct/Finiteness.lean` (by Jz Pan) and in
-`Mathlib/Algebra/Colimit/TensorProduct.lean` (by Junyan Xu), and products in
-`Mathlib/LinearAlgebra/TensorProduct/Pi.lean` (by Judith Ludwig and Christian Merten). Finitely presented modules are in
-`Mathlib/Algebra/Module/FinitePresentation.lean` (by Andrew Yang). Trivially vanishing expressions are in
+products of direct limits are in `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean` (by Jujian Zhang), finite sets of tensors
+in `Mathlib/LinearAlgebra/TensorProduct/Finiteness.lean` (by Jz Pan) and in `Mathlib/Algebra/Colimit/TensorProduct.lean`
+(by Junyan Xu), and products in `Mathlib/LinearAlgebra/TensorProduct/Pi.lean` (by Judith Ludwig and Christian Merten). Finitely
+presented modules are in `Mathlib/Algebra/Module/FinitePresentation.lean` (by Andrew Yang). Trivially vanishing expressions are in
 `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean` (by Mitchell Lee and Junyan Xu), and their relation to flat modules is in
 `Mathlib/RingTheory/Flat/EquationalCriterion.lean` (by the same authors) and `Mathlib/RingTheory/Flat/Tensor.lean` (by
-Johan Commelin and Jujian Zhang). Linearly independent families over integral domains are in
-`Mathlib/RingTheory/Flat/Domain.lean` (by Andrew Yang). Mathlib defines direct limits for all sets of indices with a preorder
-and for modules over semirings, and it assumes that the order is directed only where this is needed. In its definition of trivial
-vanishing the new elements $z_j$ also belong to the second module. No declarations were found for the flatness of direct limits, for the
-behaviour of $\tau_M$ for infinite families, and for the examples.
+Johan Commelin and Jujian Zhang). Linearly independent families over integral domains are in `Mathlib/RingTheory/Flat/Domain.lean`
+(by Andrew Yang), and tensor products with a module $R/I$ are in `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean` (by
+Antoine Chambert-Loir). Mathlib defines direct limits for all sets of indices with a preorder and for modules over semirings, and it assumes
+that the order is directed only where this is needed. In its definition of trivial vanishing the new elements $z_j$ also belong to the
+second module. The links to Tau Ceti (by the Tau Ceti contributors) point to files in the directory `TauCeti`: elements of tensor
+products of direct limits are in `Algebra/Colimit/Module.lean`, the flatness of direct limits is in
+`RingTheory/Flat/Colimit.lean` in the language of categories, the bijectivity of $\tau_M$ for a finitely presented module $M$ is
+in `LinearAlgebra/TensorProduct/Pi/Basic.lean`, and annihilators of tensors are in
+`LinearAlgebra/TensorProduct/Quotient.lean` and `RingTheory/Flat/Annihilator.lean`. No declarations were found in either
+library for the surjectivity of $\tau_M$ for finitely generated modules, for the converses in
+{prf:ref}`thm-tensor-products-and-products`, and for the examples.

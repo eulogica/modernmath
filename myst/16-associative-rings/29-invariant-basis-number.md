@@ -625,8 +625,8 @@ The formalisation links to Mathlib on this page point to the directory `Mathlib/
 conditions are in `InvariantBasisNumber.lean` (by Markus Himmel and Kim Morrison), `Matrix/InvariantBasisNumber.lean`
 (by Kim Morrison), and `Matrix/ToLin.lean` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the Orzech
 property is in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan), `Mathlib/RingTheory/Noetherian/Orzech.lean` (by
-Mario Carneiro and Kevin Buzzard), and `Mathlib/RingTheory/FiniteType.lean` (by Johan Commelin). The strong rank
-condition for commutative rings is in `FreeModule/StrongRankCondition.lean` (by Riccardo Brasca). Bases are compared in
+Mario Carneiro and Kevin Buzzard), and `Mathlib/RingTheory/FiniteType.lean` (by Johan Commelin). The strong rank condition for
+commutative rings is in `FreeModule/StrongRankCondition.lean` (by Riccardo Brasca). Bases are compared in
 `Basis/Cardinality.lean` (by Johannes Hölzl, Mario Carneiro, Alexander Bentkamp, and Kim Morrison) and
 `Dimension/StrongRankCondition.lean` (by Kim Morrison). The rank is in the other files of `Dimension`:
 `Basic.lean` and `Finite.lean` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison),
@@ -636,4 +636,7 @@ condition for commutative rings is in `FreeModule/StrongRankCondition.lean` (by 
 `Mathlib/RingTheory/AlgebraTower.lean` (by Kenny Lau). Mathlib uses left modules, as this page does, and states most of these
 results for semirings. Its rank is the supremum over linearly independent subsets, as in {prf:ref}`def-rank-of-a-module`, and it is
 $1$ over the zero ring. Next to the cardinal `Module.rank` there is the natural number `Module.finrank`, which is $0$ if the
-rank is infinite. The implications between the conditions are instances of type classes, some of which have no name.
+rank is infinite. The implications between the conditions are instances of type classes, some of which have no name. Two links are to Tau
+Ceti (by the Tau Ceti contributors): the descent of the rank condition along a homomorphism of rings is in
+`TauCeti/LinearAlgebra/InvariantBasisNumber.lean`, and the rank of a direct sum of finitely many free submodules is in
+`TauCeti/LinearAlgebra/Dimension/DirectSum.lean`.

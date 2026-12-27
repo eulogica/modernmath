@@ -64376,6 +64376,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.primaryComponent_torsionBySet_of_isCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.prod_eq_iInf_of_pairwise_isCoprime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Operations.lean",
@@ -86886,6 +86899,19 @@
   "line": 470,
   "labels": [
    "thm:kernel-image-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.ker_tensorProductMk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
+  "kind": "lemma",
+  "line": 416,
+  "labels": [
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -198290,6 +198316,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_linearIndepOn_smul_mem_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean",
+  "kind": "theorem",
+  "line": 541,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_lt_ack_of_nat_primrec",
   "source": "mathlib",
   "file": "Mathlib/Computability/Ackermann.lean",
@@ -218890,6 +218929,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.isAddTorsion_rat",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AddCircle.lean",
+  "kind": "theorem",
+  "line": 694,
+  "labels": [
+   "ex:torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddValuation.eq_ofNorm_of_norm_eq_rpow",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Valuation/NormNormalization.lean",
@@ -227417,6 +227469,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.mem_primaryComponent_span_singleton_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.nonempty_linearEquiv_of_quotient_smul_top",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/Projective/Reduction/Basic.lean",
@@ -229026,6 +229091,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.baseChange_bijective_iff_isTorsion",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.card_quotient_range_eq_card_quotient_span_det",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/CardQuotient.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras",
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.cbNorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean",
@@ -229125,6 +229217,19 @@
   "labels": [
    "cor:trace-determinant-eigenvalues",
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.comap_torsion_of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -229287,6 +229392,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.exists_smul_mem_range_of_rank_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/LinearMap.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:rank-zero-and-torsion",
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.index_range_eq_natAbs_det_toMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.isBaseChange_complex_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Complex/RealForm.lean",
@@ -229320,6 +229452,32 @@
   "line": 402,
   "labels": [
    "thm:ky-fan-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.le_comap_torsion",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.minorsIdeal_range_finrank_eq_span_det",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Determinant.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -229979,6 +230137,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.associated_invariant_factor_zero_gcd",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 814,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.compound_mul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Compound.lean",
@@ -230018,6 +230189,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.dvd_prod_of_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.eq_of_mul_mul_eq_diagonal_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_gl_mul_eq_mul_of_map",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Conjugacy/Descent.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean",
@@ -230031,6 +230241,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Diagonal.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_ne_zero_int_abs_sum_mul_le",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean",
@@ -230038,6 +230261,32 @@
   "line": 50,
   "labels": [
    "thm:minkowski-linear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_smith_normal_form_of_det_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 685,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_smith_normal_form_of_preValuationRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -230214,6 +230463,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.minorsIdeal_range_eq_span_det_submatrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Matrix.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.natCard_quotient_range_mulVecLin_eq_natAbs_det",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.norm_sum_sum_mul_inner_le_sixteen_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/Grothendieck.lean",
@@ -230221,6 +230496,32 @@
   "line": 212,
   "labels": [
    "thm:grothendieck-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.smith_normal_form_unique",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 735,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -230802,6 +231103,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.AEval'.nonempty_linearEquiv_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/Module/AEval.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean",
@@ -230971,6 +231285,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.DirectLimit.exists_lTensor_eq_of_lTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.DirectLimit.exists_lTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.JordanChainBasis.exists_equiv_len_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.End.exists_basis_apply_eq_smul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
@@ -230978,6 +231344,32 @@
   "line": 111,
   "labels": [
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_jordanChainBasis",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_linearEquiv_conj_eq_iff_jordanPartition_parts_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Partition.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:rational-canonical-form"
   ],
   "sha256": null,
   "group": 2,
@@ -231030,6 +231422,97 @@
   "line": 148,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Finite.exists_injective_linearMap_pi_of_isTorsionFree",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Flat.of_isColimit",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Colimit.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Free.of_injective_of_projective_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.pi",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.prod",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -232683,6 +233166,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.charpoly_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.companion_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.existsUnique_isRoot_addVal_lt",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean",
@@ -232751,6 +233273,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.leftMulMatrix_root_eq_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
@@ -232758,6 +233293,19 @@
   "line": 56,
   "labels": [
    "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.minpoly_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:rational-canonical-form"
   ],
   "sha256": null,
   "group": 2,
@@ -233317,6 +233865,19 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RankCondition.of_ringHom",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -237148,6 +237709,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.free_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.free_of_projective_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
@@ -237235,6 +237822,71 @@
   "labels": [
    "prop:annihilators",
    "prop:weak-star-closed-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_eq_span_smithNormalForm_products",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/SmithNormalForm.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_map_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_map_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_mono",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -237548,6 +238200,59 @@
   "line": 86,
   "labels": [
    "thm:symmetric-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.existsUnique_invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "def:invariant-factors",
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.getLast_invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "cor:annihilator-and-number-of-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "def",
+  "line": 273,
+  "labels": [
+   "def:invariant-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.nonempty_addEquiv_iff_invariantFactors_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
   ],
   "sha256": null,
   "group": 2,
@@ -248585,6 +249290,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsDiscreteValuationRing.exists_equiv_of_linearEquiv_pi_quotient_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDiscreteValuationRing.finrank_pow_maximalIdeal_smul_top_quotient_smul_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsEndHomogeneousOn",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
@@ -250153,6 +250884,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LocallyFree.not_free_of_not_isPrincipal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/DedekindDomain/LocallyFree/Basic.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "ex:limits-of-the-structure-theory",
+   "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Sobolev/Regularity.lean",
@@ -251174,6 +251919,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Module.equiv_pi_prod_pi_quotient_span_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.isTorsion_iff_subsingleton_tensorProduct",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MonoidAlgebra.subsingleton_of_infinite_group",
   "source": "tauceti",
   "file": "TauCeti/Algebra/MonoidAlgebra/CosetBasis.lean",
@@ -251531,7 +252302,8 @@
   "kind": "theorem",
   "line": 107,
   "labels": [
-   "ex:dedekind-domains"
+   "ex:dedekind-domains",
+   "ex:limits-of-the-structure-theory"
   ],
   "sha256": null,
   "group": 2,
@@ -266123,6 +266895,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.constantCompositum",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/GeometricDegree.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -266761,6 +267546,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.element_annihilator_flat_baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Annihilator.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:vanishing-of-pure-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
@@ -267245,6 +268043,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean",
@@ -267668,6 +268479,19 @@
   "line": 119,
   "labels": [
    "lem:decay-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_linearIndependent_smul_mem_span",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -268223,6 +269047,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/DirectSum.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finrank_constantCompositum_eq_finrank_of_linearDisjoint",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/GeometricDegree.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finrank_eq_sum_sq_finrank",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Matrix/Pi.lean",
@@ -268230,6 +269080,19 @@
   "line": 211,
   "labels": [
    "thm:group-algebra-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/DirectSum.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -271748,6 +272611,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.jordanBlock",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanBlock_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.kZero_of_isLocalRing",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
@@ -272125,6 +273014,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/Basis.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.linearDixmierTrace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
@@ -272132,6 +273034,19 @@
   "line": 451,
   "labels": [
    "thm:dixmier-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.linearIndependent_algebraMap_comp_iff_of_flat",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/LinearIndependent/BaseChange.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:rank-and-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -272575,6 +273490,19 @@
   "line": 413,
   "labels": [
    "def:state"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_torsion_int_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Int.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "ex:torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -274153,6 +275081,19 @@
   "line": 331,
   "labels": [
    "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.productMap_bijective_of_constantCompositum_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:linearly-disjoint-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -277197,6 +278138,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TensorProduct.piRightHom_bijective_of_finitePresentation",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Pi/Basic.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TensorProduct.projectiveSeminorm_eq_zero_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/TensorProduct/InjectiveSeminorm.lean",
@@ -277217,7 +278171,8 @@
   "line": 158,
   "labels": [
    "ex:tensor-products-of-cyclic-groups",
-   "prop:tensor-product-with-quotient-ring"
+   "prop:tensor-product-with-quotient-ring",
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -277231,7 +278186,8 @@
   "line": 170,
   "labels": [
    "ex:tensor-products-of-cyclic-groups",
-   "prop:tensor-product-with-quotient-ring"
+   "prop:tensor-product-with-quotient-ring",
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -281990,6 +282946,19 @@
   "line": 39,
   "labels": [
    "lem:thue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZMod.nonempty_ringEquiv_gcd_lcm",
+  "source": "tauceti",
+  "file": "TauCeti/Data/ZMod/ChineseRemainder.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
   ],
   "sha256": null,
   "group": 2,

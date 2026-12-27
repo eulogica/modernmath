@@ -1658,6 +1658,14 @@ prop:relations-between-the-rank-conditions:
       without a name in the file of the last two declarations. Statement (4) is not
       among these declarations.
     checked: 2026-12-27
+  - decl: RankCondition.of_ringHom
+    source: tauceti
+    match: partial
+    note: >-
+      The second half of (4), for semirings: if there is a homomorphism R → S and S
+      satisfies the rank condition, then so does R. The first half of (4), the same
+      for invariant basis number, was found in neither library.
+    checked: 2026-12-27
 
 def:orzech-property:
   - decl: OrzechProperty
@@ -1762,7 +1770,19 @@ prop:rank-of-submodules-and-quotients:
     note: >-
       The first two declarations are (1), and the third one is (2). The fourth one is
       the inequality of (3) for the direct sum of two modules; the inequality for a
-      family of submodules was not found. The last one is the bound for the number of
-      nonzero submodules, for torsion-free modules over a ring that has no zero divisors
-      and need not be commutative.
+      family of submodules was not found in Mathlib. The last one is the bound for the
+      number of nonzero submodules, for torsion-free modules over a ring that has no zero
+      divisors and need not be commutative.
+    checked: 2026-12-27
+  - decl: [TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep,
+      TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep]
+    source: tauceti
+    match: partial
+    note: >-
+      A special case of (3): the ring satisfies the strong rank condition, and the N_i are
+      finitely many submodules that are free of finite rank. The sum of their ranks is then
+      the rank of the submodule ∑ N_i, which is at most the rank of M by Submodule.rank_le
+      of Mathlib. In the second declaration the family may be infinite, and the sum is over
+      a finite set of indices. The inequality for arbitrary submodules was found in neither
+      library.
     checked: 2026-12-27

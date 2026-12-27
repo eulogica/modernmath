@@ -39311,6 +39311,14 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Ideal.primaryComponent_torsionBySet_of_isCoprime": {
+   "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+   "module": "Mathlib.Algebra.Module.Torsion.PrimaryComponent",
+   "line": 88,
+   "end": 99,
+   "start": 88,
+   "kind": "theorem"
+  },
   "Ideal.prod_eq_iInf_of_pairwise_isCoprime": {
    "file": "Mathlib/RingTheory/Ideal/Operations.lean",
    "module": "Mathlib.RingTheory.Ideal.Operations",
@@ -53335,6 +53343,14 @@
    "end": 474,
    "start": 470,
    "kind": "theorem"
+  },
+  "LinearMap.ker_tensorProductMk": {
+   "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
+   "module": "Mathlib.LinearAlgebra.TensorProduct.RightExactness",
+   "line": 416,
+   "end": 422,
+   "start": 416,
+   "kind": "lemma"
   },
   "LinearMap.lTensor_surjective": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -122467,6 +122483,14 @@
    "line": 148,
    "end": 166,
    "start": 148,
+   "kind": "theorem"
+  },
+  "exists_linearIndepOn_smul_mem_span": {
+   "file": "Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+   "line": 541,
+   "end": 558,
+   "start": 539,
    "kind": "theorem"
   },
   "exists_lt_ack_of_nat_primrec": {

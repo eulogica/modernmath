@@ -730,19 +730,29 @@ pp.~2--3]{Stanley2016}. The uniqueness of the Smith normal form by means of mino
 % formalisation-note
 
 The formalisation links to Mathlib on this page point mainly to the directory \nolinkurl{Mathlib/LinearAlgebra/FreeModule}: submodules of
-free modules and the Smith normal form of a submodule are in \nolinkurl{PID.lean} (by Anne Baanen), quotients by submodules of full rank
-in \nolinkurl{Finite/Quotient.lean} (by Anne Baanen and Xavier Roblot), the index and the determinant in
-\nolinkurl{Finite/CardQuotient.lean} (by Anne Baanen, Alex J. Best, and Xavier Roblot) and \nolinkurl{Int.lean} (by Joseph Myers), ideals
-in \nolinkurl{IdealQuotient.lean} (by Anne Baanen), norms in \nolinkurl{Norm.lean} (by Junyan Xu), and the quotient $G/nG$ in
-\nolinkurl{ModN.lean} (by Yaël Dillies). The structure theorem and the primary decomposition are in
-\nolinkurl{Mathlib/Algebra/Module/PID.lean} and \nolinkurl{Mathlib/Algebra/Module/Torsion/Basic.lean} (both by Pierre-Alexandre Bazin) and
-in \nolinkurl{Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean} (by Xavier Généreux and María Inés de Frutos Fernández), finitely
-generated abelian groups in \nolinkurl{Mathlib/GroupTheory/FiniteAbelian/Basic.lean} (by Pierre-Alexandre Bazin), flat modules in
+free modules and the Smith normal form of a submodule are in \nolinkurl{PID.lean} (by Anne Baanen), quotients by submodules of full rank in
+\nolinkurl{Finite/Quotient.lean} (by Anne Baanen and Xavier Roblot), the index and the determinant in \nolinkurl{Finite/CardQuotient.lean}
+(by Anne Baanen, Alex J. Best, and Xavier Roblot) and \nolinkurl{Int.lean} (by Joseph Myers), ideals in \nolinkurl{IdealQuotient.lean} (by
+Anne Baanen), norms in \nolinkurl{Norm.lean} (by Junyan Xu), and the quotient $G/nG$ in \nolinkurl{ModN.lean} (by Yaël Dillies). The
+structure theorem and the primary decomposition are in \nolinkurl{Mathlib/Algebra/Module/PID.lean} and
+\nolinkurl{Mathlib/Algebra/Module/Torsion/Basic.lean} (both by Pierre-Alexandre Bazin) and in
+\nolinkurl{Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean} (by Xavier Généreux and María Inés de Frutos Fernández), finitely generated
+abelian groups in \nolinkurl{Mathlib/GroupTheory/FiniteAbelian/Basic.lean} (by Pierre-Alexandre Bazin), flat modules in
 \nolinkurl{Mathlib/RingTheory/Flat/TorsionFree.lean} (by Matthew Jasper and Kevin Buzzard), and the trace in
-\nolinkurl{Mathlib/LinearAlgebra/PID.lean} (by Oliver Nash). The number of the elements of the quotient of a Dedekind domain by a
-principal ideal is in \nolinkurl{Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean} (by Anne Baanen and Alex J. Best). The module $V_f$ over
-$k[X]$ of Theorem~\ref{thm:rational-canonical-form} is in the directory \nolinkurl{Mathlib/Algebra/Polynomial/Module}, in
-\nolinkurl{AEval.lean} (by Richard M. Hill) and \nolinkurl{FiniteDimensional.lean} (by Oliver Nash). In the linked declarations the
-coefficients of the Smith normal form need not divide one another, the submodules of free modules have finite rank, and the structure
-theorem is the existence of a decomposition into a free module and modules $R/(p^e)$, where $e=0$ is allowed. The uniqueness statements,
-the invariant factors, the rational canonical form, and the Jordan normal form are not linked.
+\nolinkurl{Mathlib/LinearAlgebra/PID.lean} (by Oliver Nash). The number of the elements of the quotient of a Dedekind domain by a principal
+ideal is in \nolinkurl{Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean} (by Anne Baanen and Alex J. Best). The module $V_f$ over $k[X]$ of
+Theorem~\ref{thm:rational-canonical-form} is in the directory \nolinkurl{Mathlib/Algebra/Polynomial/Module}, in \nolinkurl{AEval.lean} (by
+Richard M. Hill) and \nolinkurl{FiniteDimensional.lean} (by Oliver Nash). In the linked declarations of Mathlib the coefficients of the
+Smith normal form need not divide one another, the submodules of free modules have finite rank, and the structure theorem is the existence
+of a decomposition into a free module and modules $R/(p^e)$, where $e=0$ is allowed.
+
+Tau Ceti (by the Tau Ceti contributors, if no other author is named) has further cases. The links point mainly to the directories
+\nolinkurl{LinearAlgebra/FreeModule}, \nolinkurl{LinearAlgebra/Matrix}, \nolinkurl{LinearAlgebra/End/JordanChain},
+\nolinkurl{RingTheory/FittingIdeal}, and \nolinkurl{Algebra/Module} of \nolinkurl{TauCeti} and to the file
+\nolinkurl{TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean}. There the submodules of free modules may have any rank, the invariant
+factors and their uniqueness are treated for finite abelian groups, the divisibility in the Smith normal form is proved for square matrices
+of integers with a nonzero determinant, in \nolinkurl{Int.lean} in the directory \nolinkurl{LinearAlgebra/Matrix/SmithNormalForm} (by Chris
+Birkbeck), and for square matrices over valuation rings, and the Jordan normal form is that of nilpotent endomorphisms. No declarations were
+found in either library for the Smith normal form of matrices that are not square, for the divisibility of its coefficients and the
+uniqueness of the invariant factors over an arbitrary principal ideal domain, for the rational canonical form of matrices with more than two
+rows, and for the Jordan normal form of endomorphisms that are not nilpotent.

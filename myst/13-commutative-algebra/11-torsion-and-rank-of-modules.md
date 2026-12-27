@@ -479,16 +479,23 @@ Pierre-Alexandre Bazin), `Free.lean` and `Pi.lean` in the same directory (by Ya�
 `Mathlib/RingTheory/Flat/TorsionFree.lean` (by Matthew Jasper and Kevin Buzzard); on localisation,
 `Mathlib/Algebra/Module/LocalizedModule/Basic.lean` and `Mathlib/RingTheory/Localization/BaseChange.lean` (both by
 Andrew Yang and Jujian Zhang) and `Mathlib/RingTheory/Localization/Module.lean` (by Junyan Xu and Anne Baanen); on algebraic
-extensions and transcendental elements, `Mathlib/RingTheory/Algebraic/Integral.lean` and `LinearIndependent.lean` in
-the same directory (both by Johan Commelin), and, for the rank of a field of rational functions,
-`Mathlib/FieldTheory/MvRatFunc/Rank.lean` (by Jz Pan); and on ranks, in the directory
-`Mathlib/LinearAlgebra/Dimension`, `Localization.lean`, `RankNullity.lean`, and
-`Torsion/Basic.lean` (by Andrew Yang), `Domain.lean` (by Albert Smith), `Torsion/Finite.lean` (by Mario
-Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison), `Constructions.lean` (by these four with Chris Hughes and Anne
-Baanen), and `DivisionRing.lean` (by these six with Junyan Xu). Mathlib defines torsion over every commutative semiring, with
-the elements that are not zero divisors as the scalars, and over an integral domain these are the nonzero elements. A module is called
+extensions and transcendental elements, `Mathlib/RingTheory/Algebraic/Integral.lean` and `LinearIndependent.lean` in the
+same directory (both by Johan Commelin), and, for the rank of a field of rational functions,
+`Mathlib/FieldTheory/MvRatFunc/Rank.lean` (by Jz Pan); and on ranks, in the directory `Mathlib/LinearAlgebra/Dimension`,
+`Localization.lean`, `RankNullity.lean`, and `Torsion/Basic.lean` (by Andrew Yang), `Domain.lean`
+(by Albert Smith), `Torsion/Finite.lean` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim Morrison),
+`Constructions.lean` (by these four with Chris Hughes and Anne Baanen), and `DivisionRing.lean` (by these six with
+Junyan Xu). Maximal independent subfamilies of a finite family are in `Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean` (by
+Johannes Hölzl, Mario Carneiro, Alexander Bentkamp, and Anne Baanen). Mathlib defines torsion over every commutative semiring, with the
+elements that are not zero divisors as the scalars, and over an integral domain these are the nonzero elements. A module is called
 torsion-free there if these scalars act injectively. The function `Module.rank` is a cardinal, as on this page. The function
 `Module.finrank` is the natural number that agrees with it if the rank is finite, and it is $0$ if the rank is infinite; so the
-additivity of `Module.finrank` is stated for finitely generated modules. The additivity of the rank is expressed by a class of
-rings, `HasRankNullity`, and every integral domain belongs to it. The tower law of {prf:ref}`thm-tower-law-for-ranks` is in the
-file `Domain.lean` for a homomorphism $R\to T$ that need not be injective; if it is not injective, all ranks over $R$ are $0$.
+additivity of `Module.finrank` is stated for finitely generated modules. The additivity of the rank is expressed by a class of rings,
+`HasRankNullity`, and every integral domain belongs to it. The tower law of {prf:ref}`thm-tower-law-for-ranks` is in the file
+`Domain.lean` for a homomorphism $R\to T$ that need not be injective; if it is not injective, all ranks over $R$ are $0$. The
+links to Tau Ceti (by the Tau Ceti contributors) point to files in the directory `TauCeti`: on torsion,
+`Algebra/Module/Torsion/Basic.lean`, `Localization.lean` and `Int.lean` in the same directory, and, for
+$\mathbb{Q}/\mathbb{Z}$, `Algebra/AddCircle.lean`; on independent families and localisation,
+`LinearAlgebra/LinearIndependent/BaseChange.lean`; and on ranks, `LinearAlgebra/Dimension/LinearMap.lean` and
+`LinearAlgebra/Dimension/Localization.lean`, the second of which contains the embedding of a finitely generated torsion-free
+module into a free module.
