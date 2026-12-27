@@ -16,8 +16,9 @@ compact metrizable group by an element with dense powers (Theorem~\ref{thm:rotat
 irrational rotations of the circle (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}), with the equidistribution theorem
 (Theorem~\ref{thm:equidistribution-of-multiples} and Corollary~\ref{cor:equidistribution-in-arcs}); and Furstenberg's theorem that a group
 extension of a uniquely ergodic map is uniquely ergodic if the product of the invariant measure and the Haar measure is ergodic for it
-(Theorem~\ref{thm:furstenberg-group-extensions}), with the equidistribution of the numbers $k^2\alpha+k\beta+\gamma$ for irrational $\alpha$
-(Theorem~\ref{thm:equidistribution-of-squares}).
+(Theorem~\ref{thm:furstenberg-group-extensions}), with the unique ergodicity of the maps $(u,v)\mapsto(u+a,v+bu+s)$ of the torus for an
+element $a$ of infinite order and an integer $b\neq0$ (Theorem~\ref{thm:uniquely-ergodic-maps-of-the-torus}) and the equidistribution of the
+numbers $k^2\alpha+k\beta+\gamma$ for irrational $\alpha$ (Theorem~\ref{thm:equidistribution-of-squares}).
 
 It also contains the definition of uniquely ergodic, minimal, and strictly ergodic maps (Definition~\ref{def:uniquely-ergodic-map}); the
 ergodicity of the unique invariant measure (Proposition~\ref{prop:unique-invariant-measure-is-ergodic}); and, for continuous maps of compact
@@ -123,7 +124,7 @@ $C(X,\mathbb{R})$, since $|A_nf-A_ng|\leq\sup|f-g|$ for all $f$ and $g$.
 Convergence at every point to a constant is also enough, if it holds for every continuous function.
 
 \begin{corollary}[Unique ergodicity and generic points]\label{cor:unique-ergodicity-and-generic-points}
-\uses{def:uniquely-ergodic-map, def:generic-point, def:birkhoff-sum, def:compact-space, def:metrizable-space}
+\uses{def:uniquely-ergodic-map, def:generic-point-of-an-invariant-measure, def:birkhoff-sum, def:compact-space, def:metrizable-space}
 \source{\cite[Theorem~6.19, pp.~160--161]{Walters1982}}
 Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. The following are equivalent:
 \begin{enumerate}
@@ -135,8 +136,8 @@ Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be cont
 \end{corollary}
 
 \begin{proof}
-\uses{thm:unique-ergodicity-and-uniform-convergence, thm:riesz-markov-kakutani, def:generic-point, prop:integrals-of-birkhoff-averages,
-  thm:dominated-convergence, thm:measures-determined-by-continuous-functions, thm:krylov-bogolyubov}
+\uses{thm:unique-ergodicity-and-uniform-convergence, thm:riesz-markov-kakutani, def:generic-point-of-an-invariant-measure,
+  prop:integrals-of-birkhoff-averages, thm:dominated-convergence, thm:measures-determined-by-continuous-functions, thm:krylov-bogolyubov}
 \source{\cite[p.~161]{Walters1982}}
 By Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} (a) implies (c). Let (c) hold, and let $I(f)$ be the limit for $f$. Then $I$
 is a positive linear functional on $C(X,\mathbb{R})$ with $I(1)=1$, and so there is a measure $\mu\in\mathcal{P}(X)$ with
@@ -221,10 +222,15 @@ map is strictly ergodic, then every orbit visits every nonempty open set $U$ wit
 Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}(1), and the lower bound $\mu(U)$ for the lower limit of the frequencies is the same
 for all orbits.
 
+A minimal homeomorphism of a compact metrizable space need not be uniquely ergodic. There are such maps of $\mathbb{T}\times\mathbb{T}$ that
+have the form $(u,v)\mapsto(u+a,v+g(u))$ with a continuous map $g\colon\mathbb{T}\to\mathbb{T}$ and preserve the Haar measure; this is
+stated here without proof.
+
 \subsection{Rotations of compact groups}\label{sec:ue-rotations}
 
-A topological group is called monothetic if the powers of one of its elements are dense in it, and such an element is called a topological
-generator of the group. The rotation of a compact metrizable group by a topological generator has only one invariant probability measure.
+An element of a topological group whose powers are dense in the group is called a topological generator of the group, and a group with such
+an element is monothetic (see Page~\ref{sec:bohr-recurrence}). The rotation of a compact metrizable group by a topological generator has
+only one invariant probability measure.
 
 \begin{theorem}[Rotations with dense powers]\label{thm:rotations-with-dense-powers}
 \uses{def:uniquely-ergodic-map, def:topological-group, def:haar-measure, def:compact-space, def:metrizable-space, def:dense}
@@ -285,7 +291,7 @@ $\lambda_p(\mathbb{T}_p)=1$. Then
 
 \begin{proof}
 \uses{cor:irrational-rotations-are-uniquely-ergodic, thm:unique-ergodicity-and-uniform-convergence, thm:circle-topology,
-  prop:circle-metric, prop:rules-for-circle-rotations, def:generic-point}
+  prop:circle-metric, prop:rules-for-circle-rotations, def:generic-point-of-an-invariant-measure}
 The space $\mathbb{T}_p$ is compact and metrizable (Theorem~\ref{thm:circle-topology}(2) and Proposition~\ref{prop:circle-metric}(1)), and
 the rotation $R_u$ is uniquely ergodic with the invariant measure $\lambda_p$
 (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}). By Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} the averages
@@ -294,8 +300,8 @@ $R_u$. Since $R_u^k(0)=ku$ (Proposition~\ref{prop:rules-for-circle-rotations}(1)
 of the orbit of $0$.
 \end{proof}
 
-In terms of real numbers and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the
-sequence begins.
+For the circle $\mathbb{T}$ and an arbitrary starting point compare Example~\ref{ex:pointwise-ergodic-theorem}(2). In terms of real numbers
+and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the sequence begins.
 
 \begin{corollary}[Equidistribution theorem]\label{cor:equidistribution-in-arcs}
 \origin{\cite[\S~8, p.~222]{Bohl1909} (for $0<\ell<1$)}
@@ -309,15 +315,17 @@ uniformly for $x\in\mathbb{R}$.
 \end{corollary}
 
 \begin{proof}
-\uses{cor:irrational-rotations-are-uniquely-ergodic, prop:circle-torsion, prop:rules-for-circle-rotations,
-  prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:haar-measure}
+\uses{cor:irrational-rotations-are-uniquely-ergodic, prop:circle-torsion, prop:rules-for-circle-rotations, thm:circle-topology,
+  prop:circle-metric, prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:haar-measure}
 Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The element $\pi(\alpha)$ has infinite order
 (Proposition~\ref{prop:circle-torsion}(1)), and so the rotation $R=R_{\pi(\alpha)}$ is uniquely ergodic with the invariant measure $\lambda$
 (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}). The set $A=\pi(J)$ has the measure $\ell$
-(Proposition~\ref{prop:integrals-of-periodic-functions}(3)), and its frontier consists of at most two points. A point is a null set of
-$\lambda$, because all points have the same measure and $\mathbb{T}$ is infinite. We have $R^k(\pi(x))=\pi(x_k)$
-(Proposition~\ref{prop:rules-for-circle-rotations}(1)), and this point lies in $A$ if and only if $x_k-\lfloor x_k\rfloor$ lies in $J$. So
-the claim is Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}(2).
+(Proposition~\ref{prop:integrals-of-periodic-functions}(3)), and its frontier consists of at most two points
+(Theorem~\ref{thm:circle-topology}(1) and~(3)). A point is a null set of $\lambda$, because all points have the same measure and
+$\mathbb{T}$ is infinite. We have $R^k(\pi(x))=\pi(x_k)$ (Proposition~\ref{prop:rules-for-circle-rotations}(1)), and by
+Theorem~\ref{thm:circle-topology}(3) this point lies in $A$ if and only if $x_k-\lfloor x_k\rfloor$ lies in $J$. The space $\mathbb{T}$ is
+compact and metrizable (Theorem~\ref{thm:circle-topology}(2) and Proposition~\ref{prop:circle-metric}(1)). So the claim is
+Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}(2).
 \end{proof}
 
 \subsection{Group extensions}\label{sec:ue-group-extensions}
@@ -329,7 +337,8 @@ ergodicity passes from $S$ to $T$ if the natural invariant measure is ergodic.
 \begin{theorem}[Furstenberg's theorem on group extensions]\label{thm:furstenberg-group-extensions}
 \uses{def:uniquely-ergodic-map, def:ergodic-map, def:haar-measure, def:product-measure, def:topological-group, def:compact-space,
   def:metrizable-space}
-\source{\cite[Proposition~3.10 and the text before it, pp.~66--67]{Furstenberg1981}}
+\source{\cite[Proposition~3.10 and the text before it, pp.~66--67]{Furstenberg1981};
+  \cite[Theorem~10.15 and Corollary~10.16, pp.~199--201]{EisnerFarkasHaaseNagel2015}}
 Let $S\colon Y\to Y$ be a continuous and uniquely ergodic map of a compact metrizable space, and let $\nu$ be its invariant probability
 measure. Let $G$ be a compact metrizable group with the Haar measure $\lambda_G$, $\lambda_G(G)=1$, let $\varphi\colon Y\to G$ be
 continuous, and let $T\colon Y\times G\to Y\times G$ be the map $T(y,g)=(S(y),\varphi(y)g)$.
@@ -341,7 +350,7 @@ continuous, and let $T\colon Y\times G\to Y\times G$ be the map $T(y,g)=(S(y),\v
 
 \begin{proof}
 \uses{prop:skew-products, prop:haar-measure-compact-abelian, thm:generic-points-of-ergodic-measures, prop:separability-classical,
-  prop:operations-on-measurable-functions, def:generic-point, prop:images-weak-topology, def:product-measure,
+  prop:operations-on-measurable-functions, def:generic-point-of-an-invariant-measure, prop:images-weak-topology, def:product-measure,
   prop:images-of-invariant-measures, prop:integrals-of-birkhoff-averages, thm:dominated-convergence,
   thm:measures-determined-by-continuous-functions, prop:orbit-averages-of-measures, prop:rules-for-product-measures,
   prop:borel-sets-of-products}
@@ -368,61 +377,74 @@ $Y\times G$ the averages $A_nf$ converge to $\int f\,d\kappa$ at every point of 
 by dominated convergence. So $\mu=\kappa$ (Theorem~\ref{thm:measures-determined-by-continuous-functions}(1)).
 \end{proof}
 
-Without the hypothesis of ergodicity the theorem fails (Example~\ref{ex:uniquely-ergodic-maps}(4)). With a group extension of a rotation of
-the circle one obtains the equidistribution of the values of a quadratic polynomial.
+Without the hypothesis of ergodicity the theorem fails (Example~\ref{ex:uniquely-ergodic-maps}(4)). For the following group extensions of an
+irrational rotation the ergodicity can be proved with Fourier coefficients.
 
-\begin{theorem}[Equidistribution of quadratic polynomials]\label{thm:equidistribution-of-squares}
+\begin{theorem}[Uniquely ergodic maps of the torus]\label{thm:uniquely-ergodic-maps-of-the-torus}
 \uses{def:uniquely-ergodic-map, def:circle-group, def:haar-measure, def:product-measure}
-Let $\alpha$ be an irrational number, and let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$.
-\begin{enumerate}
-\item The map $T(u,v)=(u+\pi(\alpha),v+2u+\pi(\alpha))$ of $\mathbb{T}\times\mathbb{T}$ into itself is uniquely ergodic, and its invariant
-  probability measure is $\lambda\otimes\lambda$.
-\item Let $J\subseteq[0,1)$ be an interval of length $\ell$. For $\beta,\gamma\in\mathbb{R}$ and $k\in\mathbb{N}$ let
-  $y_k=k^2\alpha+k\beta+\gamma$. Then
-\[
-\frac1n\big|\{k\in\mathbb{N}:k<n,\ y_k-\lfloor y_k\rfloor\in J\}\big|\to\ell\qquad\text{as }n\to\infty,
-\]
-  uniformly for $\beta,\gamma\in\mathbb{R}$.
-\end{enumerate}
+\source{\cite[Theorem~2.1, p.~581]{Furstenberg1961}}
+Let $a\in\mathbb{T}$ be an element of infinite order, let $b\neq0$ be an integer, let $s\in\mathbb{T}$, and let $\lambda$ be the Haar
+measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The map $T(u,v)=(u+a,v+bu+s)$ of $\mathbb{T}\times\mathbb{T}$ into itself is uniquely
+ergodic, and its invariant probability measure is $\lambda\otimes\lambda$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:furstenberg-group-extensions, cor:irrational-rotations-are-uniquely-ergodic, prop:circle-torsion, thm:circle-topology,
-  prop:circle-metric, thm:ergodicity-and-invariant-functions, thm:fubini, thm:tonelli, ex:eigenvalues-on-the-circle,
-  thm:orthonormal-basis-characterisation, prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:ergodic-map,
-  def:product-measure, prop:markov-inequality, def:circle-rotation, prop:borel-sets-of-products}
-(1) Let $a=\pi(\alpha)$. It has infinite order (Proposition~\ref{prop:circle-torsion}(1)). So the rotation $R_a$ is uniquely ergodic with
-the invariant measure $\lambda$ (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}), and $T$ is its group extension by the map
-$\varphi(u)=2u+a$. By Theorem~\ref{thm:furstenberg-group-extensions} the measure $\lambda\otimes\lambda$ is invariant, and it is enough to
-show that it is ergodic. So let $F$ be a bounded measurable real function on $\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it
-is constant almost everywhere (Theorem~\ref{thm:ergodicity-and-invariant-functions}(3)).
+\uses{thm:furstenberg-group-extensions, cor:irrational-rotations-are-uniquely-ergodic, thm:circle-topology, prop:circle-metric,
+  thm:ergodicity-and-invariant-functions, thm:fubini, thm:tonelli, ex:eigenvalues-on-the-circle, thm:orthonormal-basis-characterisation,
+  def:ergodic-map, def:product-measure, prop:markov-inequality, def:circle-rotation, prop:borel-sets-of-products}
+The rotation $R_a$ is uniquely ergodic with the invariant measure $\lambda$ (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}),
+and $T$ is its group extension by the map $\varphi(u)=bu+s$. By Theorem~\ref{thm:furstenberg-group-extensions} the measure
+$\lambda\otimes\lambda$ is invariant, and it is enough to show that it is ergodic. So let $F$ be a bounded measurable real function on
+$\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it is constant almost everywhere
+(Theorem~\ref{thm:ergodicity-and-invariant-functions}(3)).
 
 For $n\in\mathbb{Z}$ let $e_n(\pi(x))=e^{2\pi inx}$. The functions $e_n$ form an orthonormal basis of $L^2(\lambda)$
 (Example~\ref{ex:eigenvalues-on-the-circle}). The function $F_n(u)=\int F(u,v)\overline{e_n(v)}\,d\lambda(v)$ is bounded and measurable.
-Since $\lambda$ is invariant under translations, the substitution $w=v+2u+a$ gives
+Since $\lambda$ is invariant under translations, the substitution $w=v+bu+s$ gives
 \[
 \begin{aligned}
-F_n(u)&=\int F(u+a,v+2u+a)\,\overline{e_n(v)}\,d\lambda(v)\\
-&=e_n(2u+a)\int F(u+a,w)\,\overline{e_n(w)}\,d\lambda(w)=e_n(2u+a)F_n(u+a)
+F_n(u)&=\int F(u+a,v+bu+s)\,\overline{e_n(v)}\,d\lambda(v)\\
+&=e_n(bu+s)\int F(u+a,w)\,\overline{e_n(w)}\,d\lambda(w)=e_n(bu+s)F_n(u+a)
 \end{aligned}
 \]
-for every $u\in\mathbb{T}$. So $F_n(u+a)=\overline{e_n(a)}\,\overline{e_{2n}(u)}\,F_n(u)$. Let $c_k=\int F_n\overline{e_k}\,d\lambda$ for
-$k\in\mathbb{Z}$. We multiply this equation by $\overline{e_k(u)}$ and integrate, and obtain $e_k(a)c_k=\overline{e_n(a)}\,c_{k+2n}$ for
+for every $u\in\mathbb{T}$. So $F_n(u+a)=\overline{e_n(s)}\,\overline{e_{bn}(u)}\,F_n(u)$. Let $c_k=\int F_n\overline{e_k}\,d\lambda$ for
+$k\in\mathbb{Z}$. We multiply this equation by $\overline{e_k(u)}$ and integrate, and obtain $e_k(a)c_k=\overline{e_n(s)}\,c_{k+bn}$ for
 every $k$.
 
-Let $n\neq0$. Then $|c_k|=|c_{k+2n}|$ for every $k$. Since $\sum_k|c_k|^2<\infty$, all the numbers $c_k$ are $0$, and $F_n=0$ almost
-everywhere. Let $n=0$. Then $e_k(a)c_k=c_k$, and $e_k(a)\neq1$ for $k\neq0$ because $\alpha$ is irrational. So $c_k=0$ for $k\neq0$, and
-$F_0$ is equal to $c_0$ almost everywhere. Hence for almost every $u$ the bounded function $v\mapsto F(u,v)-c_0$ is orthogonal to all the
-functions $e_n$, and so it vanishes for almost every $v$. By Tonelli's theorem (Theorem~\ref{thm:tonelli}) $F=c_0$ almost everywhere for
+Let $n\neq0$. Then $bn\neq0$, and $|c_k|=|c_{k+bn}|$ for every $k$. Since $\sum_k|c_k|^2<\infty$, all the numbers $c_k$ are $0$, and $F_n=0$
+almost everywhere. Let $n=0$. Then $e_k(a)c_k=c_k$, and $e_k(a)\neq1$ for $k\neq0$ because $a$ has infinite order. So $c_k=0$ for $k\neq0$,
+and $F_0$ is equal to $c_0$ almost everywhere. Hence for almost every $u$ the bounded function $v\mapsto F(u,v)-c_0$ is orthogonal to all
+the functions $e_n$, and so it vanishes for almost every $v$. By Tonelli's theorem (Theorem~\ref{thm:tonelli}) $F=c_0$ almost everywhere for
 $\lambda\otimes\lambda$.
+\end{proof}
 
-(2) By induction on $k$ we have $T^k(u,v)=(u+ka,v+2ku+k^2a)$ for every $k\in\mathbb{N}$, since
+For $b=0$ and $s=a$ the map is not uniquely ergodic (Example~\ref{ex:uniquely-ergodic-maps}(4)). The orbits of the map with $b=2$ and $s=a$
+contain the values of the quadratic polynomials with an irrational leading coefficient.
+
+\begin{theorem}[Equidistribution of quadratic polynomials]\label{thm:equidistribution-of-squares}
+Let $\alpha$ be an irrational number, and let $J\subseteq[0,1)$ be an interval of length $\ell$. For $\beta,\gamma\in\mathbb{R}$ and
+$k\in\mathbb{N}$ let $y_k=k^2\alpha+k\beta+\gamma$. Then
+\[
+\frac1n\big|\{k\in\mathbb{N}:k<n,\ y_k-\lfloor y_k\rfloor\in J\}\big|\to\ell\qquad\text{as }n\to\infty,
+\]
+uniformly for $\beta,\gamma\in\mathbb{R}$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:uniquely-ergodic-maps-of-the-torus, prop:circle-torsion, thm:circle-topology, prop:circle-metric,
+  prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:product-measure, def:haar-measure,
+  prop:borel-sets-of-products}
+Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The element $a=\pi(\alpha)$ has infinite order
+(Proposition~\ref{prop:circle-torsion}(1)), and so the map $T(u,v)=(u+a,v+2u+a)$ of $\mathbb{T}\times\mathbb{T}$ into itself is uniquely
+ergodic with the invariant measure $\lambda\otimes\lambda$ (Theorem~\ref{thm:uniquely-ergodic-maps-of-the-torus}). By induction on $k$ we
+have $T^k(u,v)=(u+ka,v+2ku+k^2a)$ for every $k\in\mathbb{N}$, since
 \[
 v+2ku+k^2a+2(u+ka)+a=v+2(k+1)u+(k+1)^2a .
 \]
 For $u=\pi(\frac\beta2)$ and $v=\pi(\gamma)$ the second coordinate of $T^k(u,v)$ is $\pi(y_k)$. So $y_k-\lfloor y_k\rfloor$ lies in $J$ if
-and only if $T^k(u,v)$ lies in the set $A=\mathbb{T}\times\pi(J)$. The set $\pi(J)$ has the measure $\ell$
-(Proposition~\ref{prop:integrals-of-periodic-functions}(3)), and its frontier has at most two points and is a null set. So
+and only if $T^k(u,v)$ lies in the set $A=\mathbb{T}\times\pi(J)$ (Theorem~\ref{thm:circle-topology}(3)). The set $\pi(J)$ has the measure
+$\ell$ (Proposition~\ref{prop:integrals-of-periodic-functions}(3)). Its frontier has at most two points
+(Theorem~\ref{thm:circle-topology}(1) and~(3)), and so it is a null set, because all points of $\mathbb{T}$ have the same measure. So
 $(\lambda\otimes\lambda)(A)=\ell$, and the frontier of $A$, which is $\mathbb{T}\times\partial(\pi(J))$, is a null set. The claim is
 Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}(2).
 \end{proof}
@@ -438,7 +460,7 @@ In particular the fractional parts of the numbers $k^2\alpha$ are uniformly dist
   $k\in\mathbb{Z}$ and $T(\infty)=\infty$. This homeomorphism is uniquely ergodic with the invariant measure $\delta_\infty$, and it is not
   minimal.
 \item Let $u\in\mathbb{T}$ be an element of finite order. The rational rotation $R_u$ is not uniquely ergodic.
-\item Let $b$ be an integer with $|b|\geq2$. The map $v\mapsto bv$ of $\mathbb{T}$ is not uniquely ergodic.
+\item Let $b\neq0$ be an integer. The map $v\mapsto bv$ of $\mathbb{T}$ is not uniquely ergodic.
 \item Let $a\in\mathbb{T}$ be an element of infinite order. The irrational rotation $R=R_a$ is uniquely ergodic, but the map $R\times R$,
   $(u,v)\mapsto(R(u),R(v))$, of $\mathbb{T}\times\mathbb{T}$ is not.
 \end{enumerate}
@@ -446,8 +468,8 @@ In particular the fractional parts of the numbers $k^2\alpha$ are uniformly dist
 
 \begin{proof}
 \uses{ex:measure-preserving-maps, prop:ergodic-measures-with-atoms, cor:irrational-rotations-are-uniquely-ergodic,
-  prop:images-of-invariant-measures, prop:rules-for-product-measures, def:haar-measure, def:invariant-probability-measures,
-  thm:orbits-of-rational-rotations, prop:borel-sets-of-products}
+  prop:images-of-invariant-measures, prop:rules-for-product-measures, def:product-measure, def:haar-measure,
+  def:invariant-probability-measures, thm:orbits-of-rational-rotations, prop:borel-sets-of-products}
 Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. All points of $\mathbb{T}$ are null sets for it.
 
 (1) Let $\mu$ be an invariant probability measure. The set $\{k\}$ is the preimage of $\{k+1\}$ for every $k\in\mathbb{Z}$. So all these
@@ -471,28 +493,30 @@ the measure $\lambda\otimes\lambda$ is not ergodic for it.
 \history
 
 The theorem on the uniform distribution of the multiples of an irrational number is older than the notion of an invariant measure of a map.
-Weyl reports in 1916 that Bohl, Sierpiński, and he himself proved it in 1909 and 1910, and that these proofs approximate the irrational
-number by fractions \cite[p.~316]{Weyl1916}. We have not seen Sierpiński's paper. Bohl came to the theorem from the theory of secular
-perturbations in astronomy. He winds a thread with equidistant knots around a circle of circumference one, and shows that the share of the
-first $n$ knots that fall on a given arc converges to the length of the arc if the distance of the knots is irrational, uniformly for all
-positions of the arc and of the thread \cite[\S~8, p.~222]{Bohl1909}. This is Corollary~\ref{cor:equidistribution-in-arcs}. Weyl's own paper
-of 1910 uses the approximation by fractions to pass from rational to irrational numbers in a limit formula for a series
-\cite[pp.~406--407]{Weyl1910}.
+Weyl reports that it was proved in 1909 and 1910 by Bohl, by Sierpiński, and in a paper of Weyl's own, and that these proofs approximate the
+irrational number by fractions \cite[p.~316]{Weyl1916}. We have not seen Sierpiński's paper. Bohl came to the theorem from the theory of
+secular perturbations in astronomy. In Bohl's paper a thread with equidistant knots is wound around a circle of circumference one, and it is
+shown that the share of the first $n$ knots that fall on a given arc converges to the length of the arc if the distance of the knots is
+irrational, uniformly for all positions of the arc and of the thread \cite[\S~8, p.~222]{Bohl1909}. This is
+Corollary~\ref{cor:equidistribution-in-arcs}. Weyl's paper of 1910 uses the approximation by fractions to pass from rational to irrational
+numbers in a limit formula for a series \cite[pp.~406--407]{Weyl1910}.
 
-In 1916 Weyl gave the proof with trigonometric sums, and characterised the uniformly distributed sequences by such sums
-\cite[Satz~1 and Satz~2, pp.~315--316]{Weyl1916}. He proved in this way that the values $\varphi(1),\varphi(2),\dots$ of a real polynomial
-are uniformly distributed modulo one if a coefficient other than the constant term is irrational. The estimate for the sums is uniform in
-the coefficients of lower degree than the highest irrational one \cite[Satz~9 with its supplement, p.~326]{Weyl1916}, which for quadratic
-polynomials gives the uniformity in Theorem~\ref{thm:equidistribution-of-squares}(2). For the numbers $k^q\alpha$ he credits the statement
-on the sums to a lecture of Hardy and Littlewood of 1912, and he says that a paper of theirs has a proof for polynomials of degree two
-\cite[p.~326]{Weyl1916}. We have not seen this paper, which is of 1914 \cite{HardyLittlewood1914}.
+A note of Weyl of 1914 gave the proof with trigonometric sums: a sequence $\alpha_1,\alpha_2,\dots$ of real numbers is uniformly distributed
+modulo one if the sums $\sum_{h=1}^ne^{2\pi im\alpha_h}$ are $o(n)$ for every integer $m\neq0$ \cite[pp.~235--236]{Weyl1914}. The note also
+estimates the sums for a real polynomial with an irrational leading coefficient, uniformly in the other coefficients
+\cite[Satz~1 with its supplement, p.~237]{Weyl1914}; for quadratic polynomials this gives the uniformity in
+Theorem~\ref{thm:equidistribution-of-squares}. It says that Hardy and Littlewood had announced the uniform distribution of the numbers
+$k^q\alpha$ in 1912, and in an addition that they had proved the estimate completely \cite[pp.~237 and~244]{Weyl1914}. The paper of 1916 is
+the full account: the condition on the sums is also necessary, and the estimate holds if any coefficient other than the constant term is
+irrational \cite[p.~315, and Satz~9 with its supplement, p.~326]{Weyl1916}. A proof for polynomials of degree two is, according to this
+paper, in an article of Hardy and Littlewood of 1914 \cite{HardyLittlewood1914}, which we have not seen \cite[p.~326]{Weyl1916}.
 
 The case of a single invariant measure was isolated by Kryloff and Bogoliouboff in their memoir of 1937. They speak of the strictly ergodic
 case if a flow on a compact metric space has only one normalised invariant measure. They prove that the time averages of every continuous
 function then converge at every point to its integral, and that the support of the measure is a minimal set
 \cite[\S~2, Theorems~XV and~XVI, pp.~107--108]{KryloffBogoliouboff1937}. As an example they give flows on the two-dimensional torus with an
 irrational rotation number \cite[p.~109]{KryloffBogoliouboff1937}. Oxtoby's survey of 1952 calls a homeomorphism of a compact metric space
-uniquely ergodic if there is only one normalised invariant measure. He proves that the averages of the continuous functions then converge
+uniquely ergodic if there is only one normalised invariant measure. It proves that the averages of the continuous functions then converge
 uniformly, that this property characterises these systems, and that there is only one minimal set
 \cite[(5.1) to~(5.3), pp.~123--124]{Oxtoby1952}. A system is called strictly ergodic there if the whole space is a single ergodic set
 \cite[p.~123]{Oxtoby1952}, that is, if it is uniquely ergodic and minimal.
@@ -500,13 +524,18 @@ uniformly, that this property characterises these systems, and that there is onl
 Furstenberg's paper of 1961 on the transformations of the torus calls strictly ergodic what is called uniquely ergodic here
 \cite[pp.~574--575]{Furstenberg1961}. For a homeomorphism of a compact metric space it proves that the uniqueness of the invariant measure,
 the uniform convergence of the averages of the continuous functions, and the genericity of every point are equivalent
-\cite[Theorem~1.1, pp.~575--576]{Furstenberg1961}. It has Theorem~\ref{thm:furstenberg-group-extensions} for extensions by the circle group,
-with the proof by generic points that is given here \cite[Lemma~2.1, pp.~578--579]{Furstenberg1961}, and it obtains from it uniquely ergodic
-maps of tori and a proof of Weyl's theorem on polynomials \cite[Theorem~2.1, p.~581, and \S~2.4, p.~583]{Furstenberg1961}. In his book of
-1981 Furstenberg proves the theorem for all compact metrizable groups \cite[Proposition~3.10, pp.~66--67]{Furstenberg1981}, and he deduces
-Weyl's theorem by induction on the dimension of a torus \cite[Theorems~3.12 and~3.13, pp.~68--69]{Furstenberg1981}. The proof of
-Theorem~\ref{thm:equidistribution-of-squares} follows this method for polynomials of degree two. Walters names the paper of 1961 for a
-minimal homeomorphism of the torus that is not uniquely ergodic \cite[p.~160]{Walters1982}.
+\cite[Theorem~1.1, pp.~575--576]{Furstenberg1961}. The proof of its Lemma~2.1 contains Theorem~\ref{thm:furstenberg-group-extensions} for
+extensions by the circle group, with the argument by generic points that is given here; the lemma itself characterises unique ergodicity by
+a functional equation \cite[Lemma~2.1, pp.~578--579]{Furstenberg1961}. The paper obtains from it uniquely ergodic maps of tori, among them
+those of Theorem~\ref{thm:uniquely-ergodic-maps-of-the-torus}, and a proof of Weyl's theorem on polynomials
+\cite[Theorem~2.1, p.~581, and \S~2.4, p.~583]{Furstenberg1961}. Furstenberg's book of 1981 has the theorem for all compact metrizable
+groups \cite[Proposition~3.10, pp.~66--67]{Furstenberg1981}, and it deduces Weyl's theorem by induction on the dimension of a torus
+\cite[Theorems~3.12 and~3.13, pp.~68--69]{Furstenberg1981}. The proofs of Theorems~\ref{thm:uniquely-ergodic-maps-of-the-torus}
+and~\ref{thm:equidistribution-of-squares} follow this method in dimension two. The book of Eisner, Farkas, Haase, and Nagel has the theorem
+on group extensions for compact Hausdorff spaces and all compact groups, with a proof that does not use generic points
+\cite[Theorem~10.15 and Corollary~10.16, pp.~199--201]{EisnerFarkasHaaseNagel2015}, and Weyl's theorem on polynomials
+\cite[Theorem~10.23, pp.~205--206]{EisnerFarkasHaaseNagel2015}. Walters names the paper of 1961 for a minimal homeomorphism of the torus
+that is not uniquely ergodic \cite[p.~160]{Walters1982}.
 
 For continuous maps of compact metrizable spaces, which need not be invertible, the book of Walters has
 Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} and Corollary~\ref{cor:unique-ergodicity-and-generic-points}
@@ -516,7 +545,7 @@ Furstenberg \cite[Proposition~3.6, pp.~63--64]{Furstenberg1981}. The book of Eis
 compact Hausdorff spaces by means of operators, and proves that for a rotation of a compact group the density of the powers, minimality,
 unique ergodicity, and the ergodicity of the Haar measure are equivalent
 \cite[Theorem~10.6, p.~195, and Theorem~10.13, pp.~198--199]{EisnerFarkasHaaseNagel2015}. In 1972 Krieger proved that every ergodic
-invertible map that preserves the measure of a Lebesgue space is isomorphic to a uniquely ergodic homeomorphism of the Cantor set. He
+invertible map that preserves the measure of a Lebesgue space is isomorphic to a uniquely ergodic homeomorphism of the Cantor set. The paper
 reports that Jewett had shown this for weakly mixing maps \cite[p.~327]{Krieger1972Unique}. We have not seen Jewett's paper.
 
 % formalisation-note

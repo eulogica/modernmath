@@ -23,7 +23,8 @@ measurability if the $\sigma$-algebra is countably generated ({prf:ref}`prop-set
 set for a continuous map of a metrizable space, and its compactness if the space is compact
 ({prf:ref}`thm-compactness-of-invariant-probability-measures`); the rules for orbit averages ({prf:ref}`prop-orbit-averages-of-measures`)
 and the integrals for their limits ({prf:ref}`lem-integrals-for-limits-of-orbit-averages`); the images of regular measures under continuous
-maps ({prf:ref}`prop-regular-measures-and-continuous-maps`); invariant measures on a compact set that a map sends into itself
+maps ({prf:ref}`prop-regular-measures-and-continuous-maps`) and the invariance of a regular measure in terms of the integrals of the
+continuous functions ({prf:ref}`prop-invariance-of-regular-measures`); invariant measures on a compact set that a map sends into itself
 ({prf:ref}`cor-invariant-measures-on-compact-invariant-sets`); the support of an invariant regular measure
 ({prf:ref}`prop-support-of-invariant-measures`); the theorem that, for compact Hausdorff spaces, every invariant regular measure of a factor
 is the image of an invariant regular measure of the original map ({prf:ref}`thm-invariant-measures-of-factors`); and maps with many, with
@@ -189,26 +190,33 @@ $A_{n_j}^{*}\delta_{x_{n_j}}$ converge weakly to a measure $\nu$ for a sequence 
 ## Existence of invariant measures
 
 If a compact Hausdorff space is not metrizable, then a Borel measure on it need not be determined by the integrals of the continuous
-functions. For regular measures this difficulty does not arise.
+functions. For regular measures this difficulty does not arise, and their images under continuous maps are regular again.
 
-:::{prf:proposition} Regular measures and continuous maps
+:::{prf:proposition} Images of regular measures
 :label: prop-regular-measures-and-continuous-maps
 
-1. Let $\varphi\colon X\to Y$ be a continuous map between Hausdorff spaces, and let $\mu$ be a finite regular Borel measure on $X$. Then
-   $\varphi_{*}\mu$ is regular.
-1. Let $X$ be a compact Hausdorff space, let $T\colon X\to X$ be continuous, and let $\mu\in\mathcal{P}^{\mathrm{r}}(X)$. Then $\mu$ is
-   invariant under $T$ if and only if $\int f\circ T\,d\mu=\int f\,d\mu$ for every continuous function $f\colon X\to\mathbb{R}$.
+Let $\varphi\colon X\to Y$ be a continuous map between Hausdorff spaces, and let $\mu$ be a finite regular Borel measure on $X$. Then the
+measure $\varphi_{*}\mu$ on $Y$ is regular.
 :::
 
 :::{prf:proof}
-(1) Let $B\subseteq Y$ be a Borel set, and let $\varepsilon>0$. By {prf:ref}`prop-regular-measures`(3) the measure $\mu$ is inner regular,
-and so there is a compact set $K\subseteq\varphi^{-1}(B)$ with $\mu(K)>\mu(\varphi^{-1}(B))-\varepsilon$. The set $\varphi(K)$ is compact,
-it is contained in $B$, and $\varphi_{*}\mu(\varphi(K))\geq\mu(K)>\varphi_{*}\mu(B)-\varepsilon$. So $\varphi_{*}\mu$ is inner regular. It
-is finite, and hence regular by the same proposition.
+Let $B\subseteq Y$ be a Borel set, and let $\varepsilon>0$. By {prf:ref}`prop-regular-measures`(3) the measure $\mu$ is inner regular, and
+so there is a compact set $K\subseteq\varphi^{-1}(B)$ with $\mu(K)>\mu(\varphi^{-1}(B))-\varepsilon$. The set $\varphi(K)$ is compact, it is
+contained in $B$, and $\varphi_{*}\mu(\varphi(K))\geq\mu(K)>\varphi_{*}\mu(B)-\varepsilon$. So $\varphi_{*}\mu$ is inner regular. It is
+finite, and hence regular by the same proposition.
+:::
 
-(2) We have $\int f\,d(T_{*}\mu)=\int f\circ T\,d\mu$ for every continuous $f$. By (1) the measures $T_{*}\mu$ and $\mu$ are regular. So
-they are equal if and only if they give the same integral to every continuous function, by the uniqueness in
-{prf:ref}`thm-riesz-markov-kakutani`.
+:::{prf:proposition} Invariance of regular measures
+:label: prop-invariance-of-regular-measures
+
+Let $X$ be a compact Hausdorff space, let $T\colon X\to X$ be continuous, and let $\mu\in\mathcal{P}^{\mathrm{r}}(X)$. Then $\mu$ is
+invariant under $T$ if and only if $\int f\circ T\,d\mu=\int f\,d\mu$ for every continuous function $f\colon X\to\mathbb{R}$.
+:::
+
+:::{prf:proof}
+We have $\int f\,d(T_{*}\mu)=\int f\circ T\,d\mu$ for every continuous $f$ ({prf:ref}`prop-integrable-for-derived-measures`(1)). The measure
+$\mu$ is regular, and so is $T_{*}\mu$ by {prf:ref}`prop-regular-measures-and-continuous-maps`. So they are equal if and only if they give
+the same integral to every continuous function, by the uniqueness in {prf:ref}`thm-riesz-markov-kakutani`.
 :::
 
 :::{prf:theorem} Krylov–Bogolyubov theorem
@@ -223,7 +231,7 @@ Let $x\in X$. The space $\mathcal{P}(X)$ is compact ({prf:ref}`thm-measures-on-c
 measures $A_n^{*}\delta_x$ has a cluster point $\nu\in\mathcal{P}(X)$ ({prf:ref}`thm-compact-criteria`). By
 {prf:ref}`cor-regular-measure-same-integrals` there is a regular Borel measure $\mu$ with $\mu(X)=\nu(X)=1$ and $\int f\,d\mu=\int f\,d\nu$
 for every continuous function $f\colon X\to\mathbb{R}$. By {prf:ref}`lem-integrals-for-limits-of-orbit-averages` we have
-$\int f\circ T\,d\mu=\int f\,d\mu$ for all these $f$, and so $\mu$ is invariant by {prf:ref}`prop-regular-measures-and-continuous-maps`(2).
+$\int f\circ T\,d\mu=\int f\,d\mu$ for all these $f$, and so $\mu$ is invariant by {prf:ref}`prop-invariance-of-regular-measures`.
 :::
 
 The compactness of $X$ and the continuity of $T$ cannot be omitted ({prf:ref}`ex-invariant-probability-measures`(3) and (4)). But it is
@@ -240,8 +248,8 @@ on $X$ that is invariant under $T$ and whose support is contained in $K$. It sat
 :::{prf:proof}
 By {prf:ref}`thm-krylov-bogolyubov` there is a regular Borel probability measure $\mu_0$ on the compact space $K$ that is invariant under
 the restriction of $T$. Let $\mu$ be its image under the inclusion $\iota\colon K\to X$. It is regular
-({prf:ref}`prop-regular-measures-and-continuous-maps`(1)), and it is invariant under $T$ by {prf:ref}`prop-images-of-invariant-measures`,
-since $\iota\circ T|_K=T\circ\iota$. Moreover $\mu(X\setminus K)=\mu_0(\varnothing)=0$. The set $K$ is closed in $X$
+({prf:ref}`prop-regular-measures-and-continuous-maps`), and it is invariant under $T$ by {prf:ref}`prop-images-of-invariant-measures`, since
+$\iota\circ T|_K=T\circ\iota$. Moreover $\mu(X\setminus K)=\mu_0(\varnothing)=0$. The set $K$ is closed in $X$
 ({prf:ref}`thm-compact-sets-hausdorff`(2)). So $X\setminus K$ is an open null set, and no point of it belongs to the support of $\mu$.
 :::
 
@@ -256,10 +264,10 @@ $I(f\circ T)=I(f)$ for every $f\in C(X,\mathbb{R})$. If $X$ is metrizable, then 
 
 :::{prf:proof}
 By the Riesz–Markov–Kakutani theorem ({prf:ref}`thm-riesz-markov-kakutani`) the measures in $\mathcal{P}^{\mathrm{r}}(X)$ correspond to the
-positive linear functionals $I$ on $C(X,\mathbb{R})$ with $I(1)=1$, and by {prf:ref}`prop-regular-measures-and-continuous-maps`(2) the
-measure is invariant if and only if $I(f\circ T)=I(f)$ for every $f$. This is the statement on the bijection. The set
-$\mathcal{P}^{\mathrm{r}}(X)$ is weak* compact and convex ({prf:ref}`def-affine-functions`). The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a
-closed subset of it, because for every $f$ the function $I\mapsto I(f\circ T)-I(f)$ is weak* continuous. The set is convex by
+positive linear functionals $I$ on $C(X,\mathbb{R})$ with $I(1)=1$, and by {prf:ref}`prop-invariance-of-regular-measures` the measure is
+invariant if and only if $I(f\circ T)=I(f)$ for every $f$. This is the statement on the bijection. The set $\mathcal{P}^{\mathrm{r}}(X)$ is
+weak* compact and convex ({prf:ref}`def-affine-functions`). The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a closed subset of it, because for
+every $f$ the function $I\mapsto I(f\circ T)-I(f)$ is weak* continuous. The set is convex by
 {prf:ref}`prop-set-of-invariant-probability-measures`(1), since it is the intersection of $\mathcal{P}_T(X)$ and the convex set
 $\mathcal{P}^{\mathrm{r}}(X)$. If $X$ is metrizable, every measure in $\mathcal{P}(X)$ is regular ({prf:ref}`thm-regularity-metrizable`(2)).
 :::
@@ -302,7 +310,7 @@ Their integrals $\int f\,d(A_{n_j}^{*}\delta_{x_{n_j}})=m_{n_j}$ converge to $\b
 measure. Hence $\int f\,d\nu=\beta$. Let $\mu$ be the regular Borel measure with the same integrals of continuous functions as $\nu$
 ({prf:ref}`cor-regular-measure-same-integrals`). The measure $\nu$ is a cluster point of the whole sequence
 $(A_n^{*}\delta_{x_n})_{n\geq1}$. So $\mu$ is invariant by {prf:ref}`lem-integrals-for-limits-of-orbit-averages` and
-{prf:ref}`prop-regular-measures-and-continuous-maps`(2), and $\int f\,d\mu=\beta$.
+{prf:ref}`prop-invariance-of-regular-measures`, and $\int f\,d\mu=\beta$.
 :::
 
 For the function $-f$ the theorem says that the minimum of $\int f\,d\mu$ is the limit of the numbers $\min_{x\in X}A_nf(x)$. So the
@@ -342,24 +350,25 @@ as well.
 :::{prf:theorem} Invariant measures of factors
 :label: thm-invariant-measures-of-factors
 
-Let $X$ and $Y$ be nonempty compact Hausdorff spaces, let $T\colon X\to X$ and $S\colon Y\to Y$ be continuous, and let
-$\varphi\colon X\to Y$ be a continuous surjective map with $\varphi\circ T=S\circ\varphi$. For every measure
-$\nu\in\mathcal{P}^{\mathrm{r}}_S(Y)$ there is a measure $\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$ with $\varphi_{*}\mu=\nu$.
+Let $X$ and $Y$ be compact Hausdorff spaces, let $T\colon X\to X$ and $S\colon Y\to Y$ be continuous, and let $\varphi\colon X\to Y$ be a
+continuous surjective map with $\varphi\circ T=S\circ\varphi$. For every measure $\nu\in\mathcal{P}^{\mathrm{r}}_S(Y)$ there is a measure
+$\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$ with $\varphi_{*}\mu=\nu$.
 :::
 
 :::{prf:proof}
-First we find a measure $\mu_0\in\mathcal{P}^{\mathrm{r}}(X)$ with $\varphi_{*}\mu_0=\nu$. By
-{prf:ref}`prop-regular-measures-and-continuous-maps`(1) and {prf:ref}`prop-images-weak-topology`(1) the map $\varphi_{*}$ is a continuous
-map from $\mathcal{P}^{\mathrm{r}}(X)$ to $\mathcal{P}^{\mathrm{r}}(Y)$, and it preserves convex combinations. So its image is a compact
-convex subset of $\mathcal{P}^{\mathrm{r}}(Y)$, and hence it is closed. It contains all point masses, because
-$\varphi_{*}\delta_x=\delta_{\varphi(x)}$ and $\varphi$ is surjective. The point masses are the extreme points of
-$\mathcal{P}^{\mathrm{r}}(Y)$ ({prf:ref}`prop-probability-simplex`), and so their closed convex hull is $\mathcal{P}^{\mathrm{r}}(Y)$ by the
-Krein–Milman theorem ({prf:ref}`thm-krein-milman`). Hence the image is $\mathcal{P}^{\mathrm{r}}(Y)$.
+Since there is a probability measure $\nu$ on $Y$, the space $Y$ is not empty, and so $X$ is not empty. First we find a measure
+$\mu_0\in\mathcal{P}^{\mathrm{r}}(X)$ with $\varphi_{*}\mu_0=\nu$. By {prf:ref}`prop-regular-measures-and-continuous-maps` and
+{prf:ref}`prop-images-weak-topology`(1) the map $\varphi_{*}$ is a continuous map from $\mathcal{P}^{\mathrm{r}}(X)$ to
+$\mathcal{P}^{\mathrm{r}}(Y)$, and it preserves convex combinations. So its image is a compact convex subset of
+$\mathcal{P}^{\mathrm{r}}(Y)$, and hence it is closed. It contains all point masses, because $\varphi_{*}\delta_x=\delta_{\varphi(x)}$ and
+$\varphi$ is surjective. The point masses are the extreme points of $\mathcal{P}^{\mathrm{r}}(Y)$ ({prf:ref}`prop-probability-simplex`), and
+so their closed convex hull is $\mathcal{P}^{\mathrm{r}}(Y)$ by the Krein–Milman theorem ({prf:ref}`thm-krein-milman`). Hence the image is
+$\mathcal{P}^{\mathrm{r}}(Y)$.
 
 We have $\varphi_{*}T^k_{*}\mu_0=S^k_{*}\varphi_{*}\mu_0=\nu$ for every $k\in\mathbb{N}$, and so $\varphi_{*}(A_n^{*}\mu_0)=\nu$ for every
 $n\geq1$. Let $\varrho\in\mathcal{P}(X)$ be a cluster point of the sequence $(A_n^{*}\mu_0)_{n\geq1}$, which exists because $\mathcal{P}(X)$
 is compact, and let $\mu$ be the regular Borel measure with the same integrals of continuous functions as $\varrho$. It is invariant under
-$T$ by {prf:ref}`lem-integrals-for-limits-of-orbit-averages` and {prf:ref}`prop-regular-measures-and-continuous-maps`(2). Let
+$T$ by {prf:ref}`lem-integrals-for-limits-of-orbit-averages` and {prf:ref}`prop-invariance-of-regular-measures`. Let
 $g\colon Y\to\mathbb{R}$ be continuous. Then $\int g\circ\varphi\,d(A_n^{*}\mu_0)=\int g\,d\nu$ for every $n$, and therefore
 
 $$
@@ -467,12 +476,13 @@ Single maps, and spaces that are not compact, came next. In 1939 Oxtoby and Ulam
 single homeomorphism (pp. 560–561 of {cite}`OxtobyUlam1939`). They proved that a homeomorphism of a complete separable metric space onto
 itself has a finite invariant measure if and only if there are a point and a compact set such that the share of the time that the orbit of
 the point spends in the compact set has a positive limit, and that a positive upper limit is already sufficient (Theorem 1, p. 561 of
-{cite}`OxtobyUlam1939`). This is {prf:ref}`thm-invariant-measures-on-polish-spaces` for homeomorphisms. In 1943 Fomin studied continuous
-flows on a complete separable metric space. He showed that the limits of the averages are invariant, and that a flow has a finite invariant
-measure if and only if there is a point whose trajectory spends, for every $\varepsilon>0$, a share of the time greater than $1-\varepsilon$
-in some compact set (Theorems 4 to 6, pp. 102–104 of {cite}`Fomin1943`). Oxtoby's survey of 1952 has the theorem of 1939 for a homeomorphism
-of a Borel subset of a complete separable metric space, and it embeds such a system in the shift on a product of Hilbert cubes ((7.1) and
-(7.2), p. 128 of {cite}`Oxtoby1952`). The proof of {prf:ref}`thm-invariant-measures-on-polish-spaces` uses this embedding.
+{cite}`OxtobyUlam1939`). This is {prf:ref}`thm-invariant-measures-on-polish-spaces` for homeomorphisms. A paper of Fomin of 1943 is about
+continuous flows on a complete separable metric space. It shows that the limits of the averages are invariant, and that a flow has a finite
+invariant measure if and only if there is a point whose trajectory spends, for every $\varepsilon>0$, a share of the time greater than
+$1-\varepsilon$ in some compact set (Theorems 4 to 6 and the corollary, pp. 102–104 of {cite}`Fomin1943`). Oxtoby's survey of 1952 has the
+theorem of 1939 for a homeomorphism of a Borel subset of a complete separable metric space, and it embeds such a system in the shift on a
+product of Hilbert cubes ((7.1) and (7.2), p. 128 of {cite}`Oxtoby1952`). The proof of {prf:ref}`thm-invariant-measures-on-polish-spaces`
+uses this embedding.
 
 For a continuous map of a compact metrizable space, which need not be invertible, the book of Walters shows that the limits of the averages
 are invariant, deduces the existence of an invariant measure, and proves that the set of the invariant measures is compact and convex
