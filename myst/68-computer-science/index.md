@@ -37,9 +37,6 @@ in it. Permanent tags assigned in this area begin with ZF.
   distributed, randomized, approximation, and online algorithms, symbolic computation,
   algorithms on strings, and the analysis of algorithms.
 
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
-
 ```{toctree}
 :maxdepth: 1
 :glob:
