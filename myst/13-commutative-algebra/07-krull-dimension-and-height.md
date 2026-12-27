@@ -210,6 +210,8 @@ are at most $r$ strict inclusions, as in {prf:ref}`thm-krull-height-theorem`.
 The definitions of dimension and height agree with those of the Stacks Project
 (Tags 0055, 00KE, and 00KF of {cite}`StacksProject`), which gives the supremum formula
 and both height bounds in terms of localisations (Tags 00KG, 00KV, and 0BBZ of {cite}`StacksProject`).
+The inequality $\dim(R/I)\leq\dim R$ is in Grothendieck's *Éléments de géométrie
+algébrique* (Chapter 0, 16.1.2, p. 22 of {cite}`EGAIV1`).
 
 % formalisation-note
 
