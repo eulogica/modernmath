@@ -25135,6 +25135,22 @@
    "start": 73,
    "kind": "theorem"
   },
+  "Ergodic.iff_mem_extremePoints": {
+   "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Extreme",
+   "line": 114,
+   "end": 116,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Ergodic.iff_mem_extremePoints_measure_univ_eq": {
+   "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Extreme",
+   "line": 110,
+   "end": 112,
+   "start": 110,
+   "kind": "theorem"
+  },
   "Ergodic.of_preimage_eq": {
    "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
    "module": "Mathlib.Dynamics.Ergodic.Ergodic",
@@ -63659,6 +63675,14 @@
    "start": 327,
    "kind": "class"
   },
+  "MeasureTheory.Measure.InnerRegular.map_of_continuous": {
+   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Regular",
+   "line": 737,
+   "end": 741,
+   "start": 737,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite": {
    "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
    "module": "Mathlib.MeasureTheory.Measure.Regular",
@@ -65595,6 +65619,14 @@
    "start": 176,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.support_subset_of_isClosed": {
+   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Support",
+   "line": 127,
+   "end": 129,
+   "start": 127,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.tilted": {
    "file": "Mathlib/MeasureTheory/Measure/Tilted.lean",
    "module": "Mathlib.MeasureTheory.Measure.Tilted",
@@ -66256,6 +66288,14 @@
    "line": 789,
    "end": 820,
    "start": 781,
+   "kind": "lemma"
+  },
+  "MeasureTheory.ProbabilityMeasure.integral_comp_eq_integral_of_mapClusterPt": {
+   "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "Mathlib.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 92,
+   "end": 104,
+   "start": 89,
    "kind": "lemma"
   },
   "MeasureTheory.ProbabilityMeasure.le_liminf_measure_open_of_tendsto": {
@@ -68548,6 +68588,14 @@
    "start": 67,
    "kind": "def"
   },
+  "MeasureTheory.empiricalMeasure": {
+   "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "Mathlib.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 58,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
   "MeasureTheory.exists_eq_setAverage": {
    "file": "Mathlib/MeasureTheory/Integral/Average.lean",
    "module": "Mathlib.MeasureTheory.Integral.Average",
@@ -68618,6 +68666,22 @@
    "line": 204,
    "end": 206,
    "start": 203,
+   "kind": "theorem"
+  },
+  "MeasureTheory.exists_measurePreserving_probabilityMeasure": {
+   "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "Mathlib.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 108,
+   "end": 138,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "MeasureTheory.exists_measurePreserving_probabilityMeasure_of_compact_forwardInvariant": {
+   "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "Mathlib.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 141,
+   "end": 169,
+   "start": 140,
    "kind": "theorem"
   },
   "MeasureTheory.exists_measure_iUnion_gt_of_isCompact_closure": {

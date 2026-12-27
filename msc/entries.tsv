@@ -472,6 +472,9 @@ stem	primary	secondary	note
 37-dynamical-systems/28-birkhoff-sums	37A30	28D05	measure-preserving transformations (28D05)
 37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem	37A30	47A35 28D05	ergodic theory of linear operators (47A35)
 37-dynamical-systems/40-pointwise-ergodic-theorem	37A30	28D05 37A05	measure-preserving transformations (28D05)
+37-dynamical-systems/54-invariant-measures-of-continuous-maps	37A05	37B02 28A33	topological dynamics (37B02); spaces of measures (28A33)
+37-dynamical-systems/55-ergodic-measures	37A25	37A05 46A55 28D05	invariant measures (37A05); simplices of measures (46A55); measure-preserving transformations (28D05)
+37-dynamical-systems/56-unique-ergodicity	37A30	37B05 11K06 37E10	minimality (37B05); uniform distribution modulo one (11K06); rotations of the circle (37E10)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -497,6 +500,9 @@ stem	primary	secondary	note
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
 37-dynamical-systems/43-subshifts	37B10	54H15	actions of groups and semigroups on topological spaces (54H15)
 37-dynamical-systems/44-subshifts-of-finite-type	37B10	15B48 05C20 37C30	nonnegative matrices (15B48); directed graphs (05C20); zeta functions (37C30)
+37-dynamical-systems/47-non-wandering-points	37B20	37A05 37B02 37C10	strictly positive invariant measures (37A05); non-wandering sets and the Birkhoff centre (37B02); flows (37C10)
+37-dynamical-systems/48-topological-transitivity	37B02	37B05 37C10 54H15	transitive and minimal maps (37B05); flows (37C10); actions of monoids and groups (54H15)
+37-dynamical-systems/49-topological-mixing	37B02	37B05 37B10 37C10	transitive maps (37B05); topological Markov shifts and spacing shifts (37B10); flows (37C10)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
