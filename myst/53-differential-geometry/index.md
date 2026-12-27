@@ -5,22 +5,29 @@ description: "Differential geometry, the area 53-XX of MSC2020 in ModernMath: Ri
 (sec-about-differential-geometry)=
 # Differential geometry
 
-This area of [ModernMath](#sec-modernmath) is the area 53-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat Riemannian metrics on open subsets of Euclidean space and on manifolds, with their distances, their
-Levi-Civita connections, their curvature, and their volumes. Permanent tags assigned in this area begin
-with ZA.
+This area of [ModernMath](#sec-modernmath) is the area 53-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/53-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZA.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/53-XX/) shows the area with
-its sub-areas and subjects.
-
-*53Bxx Local differential geometry* begins with [Riemannian metrics](#sec-riemannian-metrics-open-sets). A metric gives the lengths of curves
-and a distance, it has exactly one Levi-Civita connection, and this connection gives the curvature tensor and the sectional, Ricci, and scalar
-curvatures. All of these are preserved by Riemannian isometries.
-
-*53Cxx Global differential geometry* begins with [Riemannian manifolds](#sec-riemannian-manifolds), their local isometries, and their coverings.
-A local isometry from a complete manifold is a covering map. The next page treats [conformal metrics on closed
-surfaces](#sec-conformal-hyperbolic-metrics): a conformal class with negative total curvature contains exactly one metric of curvature $-1$.
+* [53Axx Classical differential geometry](https://modernmath.com/msc/53Axx/): curves and
+  surfaces in Euclidean and other spaces, minimal surfaces, affine and projective
+  differential geometry, webs, and discrete differential geometry.
+* [53Bxx Local differential geometry](https://modernmath.com/msc/53Bxx/): Riemannian
+  metrics on open subsets of Euclidean space, with the length of curves and the
+  distance.
+* [53Cxx Global differential geometry](https://modernmath.com/msc/53Cxx/): Riemannian
+  manifolds, local isometries, and coverings, and hyperbolic metrics on closed surfaces.
+* [53Dxx Symplectic geometry, contact geometry](https://modernmath.com/msc/53Dxx/):
+  symplectic, contact, and Poisson manifolds, Lagrangian submanifolds, momentum maps,
+  Floer homology, Gromov–Witten invariants, and geometric and deformation quantization.
+* [53Exx Geometric evolution equations](https://modernmath.com/msc/53Exx/): mean
+  curvature flows, Ricci flows, flows of complex, symplectic, and contact structures,
+  and flows of higher order.
+* [53Zxx Applications of differential geometry to sciences and engineering](https://modernmath.com/msc/53Zxx/):
+  applications of differential geometry to physics, biology, chemistry, engineering, and
+  data and computer science.
 
 The first application is in the area Geometry: hyperbolic space is the upper half-space with a
 [conformal metric of constant sectional curvature $-1$](#sec-hyperbolic-space-riemannian). [Hyperbolic manifolds](#sec-hyperbolic-manifolds) are in the

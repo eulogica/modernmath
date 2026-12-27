@@ -1,26 +1,33 @@
 (sec-ideals-natural-numbers)=
 # Ideals on the natural numbers
 
-An ideal on a countably infinite set is a family of subsets that contains the finite sets and is
-closed under subsets and finite unions. Identified with the set of characteristic functions of
-its members, it is a subset of a Cantor space, and so it has a place in the Borel hierarchy. The
-ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ are
-complete for the classes $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and
-$\boldsymbol{\Sigma}^0_4$ ({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`).
-Lower semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
+An ideal on a countably infinite set is a family of subsets that contains the finite sets
+and is closed under subsets and finite unions. Identified with the set of characteristic functions
+of its members, it is a subset of a Cantor space, and so it has a place in the Borel
+hierarchy. The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and
+$\mathrm{Fin}\otimes\mathrm{Fin}$ are complete for the classes
+$\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and $\boldsymbol{\Sigma}^0_4$
+({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`). Lower
+semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
-({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the ideals
-$\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
+({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the
+ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
 $(\mathcal{P}(\mathbb{N}),\triangle)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
-({prf:ref}`cor-analytic-p-ideal-complexity`). No proper ideal is $\boldsymbol{\Pi}^0_2$
-({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that is the intersection of a
+({prf:ref}`cor-analytic-p-ideal-complexity`). Nonpathological submeasures, the suprema of
+the measures they dominate, define nonpathological ideals in two senses
+({prf:ref}`def-nonpathological-submeasure` and {prf:ref}`def-nonpathological-ideal`); summable
+ideals and Farah ideals are examples ({prf:ref}`def-summable-farah-ideals`), and a proper
+ideal that is nonpathological in the first sense is an intersection of summable ideals ({prf:ref}`lem-nonpathological-summable-extension`). No proper ideal is
+$\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that
+is the intersection of a
 $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set is already
-$\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal is homeomorphic
-to $\mathbb{Q}\times\mathcal{N}$ ({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal
-fails to be a P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise
-disjoint finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the
-Jalali-Naini–Talagrand theorem on meagre hereditary families
+$\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal is
+homeomorphic to $\mathbb{Q}\times\mathcal{N}$
+({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal fails to be a
+P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise disjoint
+finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the Jalali-Naini–Talagrand
+theorem on meagre hereditary families
 ({prf:ref}`thm-hereditary-nonmeagre`).
 
 This page contains:
@@ -31,8 +38,11 @@ This page contains:
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, Mazur's theorem and
   Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
-- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the
-  Jalali-Naini–Talagrand theorem, and partitions into finite cells of meagre hereditary families.
+  nonpathological submeasures and ideals, summable and Farah ideals, and summable extensions of
+  nonpathological ideals; isomorphisms and direct sums of ideals;
+- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the Jalali-Naini–Talagrand
+  theorem, and partitions into finite cells of meagre hereditary
+  families.
 
 (sec-ideals-borel-classes)=
 ## Ideals and their Borel classes
@@ -465,6 +475,109 @@ $\boldsymbol{\Sigma}^0_2$, and {prf:ref}`cor-analytic-p-ideal-complexity` shows 
 is $\boldsymbol{\Pi}^0_3$-complete.
 :::
 
+:::{prf:definition} Nonpathological submeasures
+:label: def-nonpathological-submeasure
+
+Let $M$ be $\mathbb{N}$ or a nonempty finite set. Submeasures on $\mathbb{N}$ are as in
+{prf:ref}`def-lsc-submeasure`; for finite $M$, a *submeasure* on $M$ is a map
+$\varphi\colon\mathcal{P}(M)\to[0,\infty)$ with $\varphi(\emptyset)=0$ that is monotone and
+subadditive. For $w\colon M\to[0,\infty)$ the *measure* $\mu_w$ on $M$ is
+$\mu_w(A)=\sum_{n\in A}w(n)$. For maps $\psi,\varphi\colon\mathcal{P}(M)\to[0,\infty]$ write
+$\psi\leq\varphi$ if $\psi(A)\leq\varphi(A)$ for every $A\subseteq M$. A submeasure $\varphi$ on $M$
+is *nonpathological* if
+
+$$
+\varphi(A)=\sup\{\mu_w(A):\mu_w\leq\varphi\}\qquad(A\subseteq M),
+$$
+
+and *pathological* otherwise. If $W$ is a set of maps $w\colon\mathbb{N}\to[0,\infty)$ with
+$\sup_{w\in W}w(n)<\infty$ for every $n$, then $\varphi(A)=\sup_{w\in W}\mu_w(A)$ is a
+nonpathological lower semicontinuous submeasure on $\mathbb{N}$: it vanishes at $\emptyset$, it is
+monotone and subadditive because every $\mu_w$ is, it is finite on singletons by assumption, it is
+lower semicontinuous because
+$\varphi(A)=\sup_{w\in W}\sup_n\mu_w(A\cap\{0,\dots,n-1\})=\sup_n\varphi(A\cap\{0,\dots,n-1\})$,
+and $\mu_w\leq\varphi$ for every $w\in W$. In particular a nonpathological submeasure on
+$\mathbb{N}$ is lower semicontinuous, taking for $W$ the set of $w$ with $\mu_w\leq\varphi$, and
+every measure $\mu_w$ is a nonpathological submeasure. The supremum is sometimes taken over all
+finitely additive measures $\mu\leq\varphi$ on $M$; for lower semicontinuous submeasures this gives
+the same notion.
+:::
+
+:::{prf:definition} Nonpathological ideals
+:label: def-nonpathological-ideal
+
+An ideal $\mathcal{I}$ on $\mathbb{N}$ is *nonpathological in the $\mathrm{Fin}$ sense* if
+$\mathcal{I}=\mathrm{Fin}(\varphi)$ for a nonpathological submeasure $\varphi$ on $\mathbb{N}$, and
+*nonpathological in the $\mathrm{Exh}$ sense* if $\mathcal{I}=\mathrm{Exh}(\varphi)$ for a
+nonpathological submeasure $\varphi$ on $\mathbb{N}$.
+:::
+
+:::{prf:definition} Summable and Farah ideals
+:label: def-summable-farah-ideals
+
+For $h\colon\mathbb{N}\to[0,\infty)$ the *summable ideal* of $h$ is
+
+$$
+\mathcal{I}_h=\Bigl\{A\subseteq\mathbb{N}:\sum_{n\in A}h(n)<\infty\Bigr\}
+=\mathrm{Fin}(\mu_h)=\mathrm{Exh}(\mu_h),
+$$
+
+the last equality because the tails of a convergent series tend to $0$. Let $(P_k)_{k\in\mathbb{N}}$
+be a partition of $\mathbb{N}$ into finite nonempty sets and, for each $k$, let $\vartheta_k$ be a
+submeasure on $P_k$ ({prf:ref}`def-nonpathological-submeasure`). The *Farah ideal* of
+$(\vartheta_k)$ is
+
+$$
+\mathcal{J}=\Bigl\{A\subseteq\mathbb{N}:\sum_k\vartheta_k(A\cap P_k)<\infty\Bigr\}.
+$$
+
+The map $\varphi(A)=\sum_k\vartheta_k(A\cap P_k)$ is a lower semicontinuous submeasure, as every
+$P_k$ is finite, and $\mathcal{J}=\mathrm{Fin}(\varphi)=\mathrm{Exh}(\varphi)$: if
+$\varphi(A)<\infty$, then $\varphi(A\setminus\{0,\dots,n-1\})$ is at most the sum of
+$\vartheta_k(A\cap P_k)$ over the $k$ with $P_k\not\subseteq\{0,\dots,n-1\}$, which tends to $0$ as
+$n\to\infty$. Partitioning $\mathbb{N}$ into singletons shows that summable ideals are Farah ideals.
+:::
+
+:::{prf:lemma} Summable ideals containing a nonpathological ideal
+:label: lem-nonpathological-summable-extension
+
+Let $\psi$ be a nonpathological submeasure on $\mathbb{N}$, and let $X\subseteq\mathbb{N}$ with
+$X\notin\mathrm{Fin}(\psi)$. There is $h\colon\mathbb{N}\to[0,\infty)$ with
+$\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$ and $X\notin\mathcal{I}_h$. In particular a proper ideal
+that is nonpathological in the $\mathrm{Fin}$ sense is contained in a proper summable ideal, and it is
+the intersection of the summable ideals that contain it.
+:::
+
+:::{prf:proof}
+As $\psi(X)=\infty$ and $\psi$ is lower semicontinuous, for every $l\geq1$ there is a finite
+$F_l\subseteq X$ with $\psi(F_l)>2^l$, and as $\psi$ is nonpathological there is $w_l$ with
+$\mu_{w_l}\leq\psi$ and $\mu_{w_l}(F_l)\geq2^l$. Let $h(n)=\sum_{l\geq1}2^{-l}w_l(n)$; then
+$h(n)\leq\sum_l2^{-l}\psi(\{n\})=\psi(\{n\})<\infty$. For $A\subseteq\mathbb{N}$,
+$\sum_{n\in A}h(n)=\sum_l2^{-l}\mu_{w_l}(A)\leq\psi(A)$, so $\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$;
+and $\sum_{n\in X}h(n)\geq\sum_l2^{-l}\mu_{w_l}(F_l)\geq\sum_l1=\infty$. If
+$\mathcal{I}=\mathrm{Fin}(\psi)$ is proper, taking $X=\mathbb{N}$ gives a proper summable ideal
+containing $\mathcal{I}$, and taking every $X\notin\mathcal{I}$ shows that $\mathcal{I}$ is the
+intersection of the summable ideals containing it.
+:::
+
+:::{prf:definition} Isomorphic ideals and direct sums
+:label: def-ideal-isomorphism
+
+Ideals $\mathcal{I}$ on a countably infinite set $M$ and $\mathcal{J}$ on a countably infinite set
+$N$ are *isomorphic* if there is a bijection $f\colon N\to M$ such that, for every
+$A\subseteq M$, $f^{-1}[A]\in\mathcal{J}$ if and only if $A\in\mathcal{I}$. The *direct sum* of
+$\mathcal{I}$ and $\mathcal{J}$ is the ideal
+
+$$
+\mathcal{I}\oplus\mathcal{J}=\bigl\{A\subseteq(\{0\}\times M)\cup(\{1\}\times N):A(0)\in\mathcal{I},\
+A(1)\in\mathcal{J}\bigr\}
+$$
+
+on $(\{0\}\times M)\cup(\{1\}\times N)$, where $A(0)=\{m:(0,m)\in A\}$ and $A(1)=\{n:(1,n)\in A\}$.
+Isomorphism of ideals is also defined with an arbitrary map $f\colon N\to M$ in place of a
+bijection; here $f$ is a bijection.
+:::
+
 (sec-ideals-finite-cells)=
 ## Finite cells and P$^+$-ideals
 
@@ -651,6 +764,25 @@ ideals are P$^+$-ideals is attributed to Just and Krawczyk {cite:p}`JustKrawczyk
 Meza-Alcántara, Thümmel, and Uzcátegui (Lemma 3.3 of {cite}`HrusakMezaThummelUzcategui2017`). The
 properties of the density-zero ideal are recalled by Kwela and Swaczyna (Example 1.3 of
 {cite}`KwelaSwaczyna2025`).
+
+Farah introduced the degree of pathology of a lower semicontinuous submeasure in his memoir of 2000
+{cite:p}`Farah2000`; the submeasures of degree 1, the suprema of measures, are the nonpathological ones,
+and the $\boldsymbol{\Sigma}^0_2$ ideals that they define are called nonpathological
+(Section 1 and Definition 3.1 of {cite}`MartinezMezaUzcategui2024`). Borodulin-Nadzieja and Farkas called
+an analytic P-ideal nonpathological when it is $\mathrm{Exh}(\varphi)$ for a nonpathological
+submeasure $\varphi$ (Section 4 of {cite}`BorodulinNadziejaFarkas2020`), and they introduced the Farah
+ideals, a class that contains the summable ideals, after an example of Farah of a
+$\boldsymbol{\Sigma}^0_2$ P-ideal that is not summable (Example 2.2 of {cite}`BorodulinNadziejaFarkas2020`).
+Filipów and Tryba study both kinds of nonpathological ideals (Definition 8.3 of {cite}`FilipowTryba2024`);
+they define nonpathological submeasures with finitely additive measures, which gives the same
+notion for lower semicontinuous submeasures (Definition 3.1 and
+Proposition 4.1(7)(a) of {cite}`FilipowTryba2024`). In a preprint of 2024, which has not been refereed, they
+proved that a nonpathological $\boldsymbol{\Sigma}^0_2$ ideal is the intersection of the summable
+ideals that contain it (Theorem 11.2 and Corollary 11.3 of {cite}`FilipowTryba2024`):
+{prf:ref}`lem-nonpathological-summable-extension` is this theorem, with its proof, which is also
+in Lupini's preprint (Lemma 7.9 of {cite}`LupiniCriticalIdeals2026`). The text follows that preprint
+for isomorphisms of ideals (Section 1.2 of {cite}`LupiniCriticalIdeals2026`), and the paper of Kwela and
+Swaczyna for direct sums (Section 1.1 of {cite}`KwelaSwaczyna2025`).
 
 Van Engelen described in 1994 the homogeneous Borel spaces of first category that are
 homeomorphic to an ideal {cite:p}`VanEngelen1994`. The list contains

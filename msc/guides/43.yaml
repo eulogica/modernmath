@@ -1,0 +1,36 @@
+# The reading guides of the area 43-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+43-XX:
+  title: Abstract harmonic analysis
+  topics: amenable groups and convolution of measures
+  description: >-
+    Abstract harmonic analysis in ModernMath: invariant means, amenable groups, and the
+    convolution of measures on groups.
+  about:
+    - >-
+      Abstract harmonic analysis studies functions and measures on groups. A group is
+      [amenable](43-abstract-harmonic-analysis/01-amenable-groups) if there is a mean for the
+      bounded functions on it that does not change when a function is translated. The
+      [convolution](43-abstract-harmonic-analysis/02-convolution-of-measures) of two measures
+      on a group is the distribution of a product of independent elements.
+43Axx:
+  title: Abstract harmonic analysis
+  topics: amenable groups and convolution of measures
+  description: >-
+    Abstract harmonic analysis: invariant means on groups, amenable groups, and the
+    convolution of measures on topological and measurable groups.
+  about:
+    - >-
+      A mean on a group assigns to every bounded real function on the group an average value,
+      and an [amenable group](43-abstract-harmonic-analysis/01-amenable-groups) is one with an
+      invariant mean. The
+      [convolution](43-abstract-harmonic-analysis/02-convolution-of-measures) of two measures
+      on a group is the distribution of the product \(xy\) if \(x\) and \(y\) are distributed
+      independently by these measures.
+    - >-
+      This sub-area, the only one of its area, is also for function spaces and algebras on
+      groups, Fourier transforms, positive definite functions, spectral synthesis, special
+      sets, almost periodic functions, hypergroups, and homogeneous spaces.
+    - >-
+      [Haar measure](28-measure-and-integration/23-haar-measure) and
+      [Pontryagin duality](22-topological-groups/17-pontryagin-duality) have pages in the
+      areas [Measure and integration](28-XX) and [Topological groups, Lie groups](22-XX).

@@ -1,0 +1,84 @@
+# The reading guides of the area 91-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+91-XX:
+  title: Game theory, economics, finance, and other social and behavioral sciences
+  topics: game theory, mathematical economics, and finance
+  description: >-
+    Game theory, economics, finance, and other social and behavioral sciences: the area 91-XX
+    of MSC2020, with its sub-areas and subjects.
+  about:
+    - >-
+      This area is for the mathematics of decisions and of society: games with two or more
+      players, economic models with preferences, markets, and equilibria, sociology and
+      psychology, and actuarial and financial mathematics.
+91Axx:
+  title: Game theory
+  topics: games, equilibria, and repeated games
+  description: >-
+    Noncooperative, cooperative, repeated, and evolutionary games: the sub-area 91Axx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for game theory: games with two and with more players, noncooperative
+      and cooperative games, equilibria, stochastic, repeated, evolutionary, and differential
+      games, incomplete information, and combinatorial and algorithmic game theory.
+91Bxx:
+  title: Mathematical economics
+  topics: MSC2020 subjects
+  description: >-
+    Mathematical economics: the sub-area 91Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical economics: decision theory and preferences, voting and
+      social choice, utility, markets and auctions, production, general equilibrium, growth,
+      macroeconomic models, and matching.
+91Cxx:
+  title: "Social and behavioral sciences: general topics"
+  topics: MSC2020 subjects
+  description: >-
+    General topics of the social and behavioral sciences: measurement, scaling, and
+    clustering: the sub-area 91Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general topics of the social and behavioral sciences: measurement,
+      scaling, and clustering.
+91Dxx:
+  title: Mathematical sociology (including anthropology)
+  topics: MSC2020 subjects
+  description: >-
+    Mathematical sociology: models of societies, social learning, geography and demography,
+    and social networks: the sub-area 91Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical sociology: models of societies, social learning,
+      geography and demography, and social networks.
+91Exx:
+  title: Mathematical psychology
+  topics: MSC2020 subjects
+  description: >-
+    Mathematical psychology: cognition, perception, memory and learning, and measurement: the
+    sub-area 91Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical psychology: cognition, perception, memory and
+      learning, and measurement.
+91Fxx:
+  title: Other social and behavioral sciences (mathematical treatment)
+  topics: MSC2020 subjects
+  description: >-
+    The mathematical treatment of history, political science, and linguistics: the sub-area
+    91Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the mathematical treatment of history, political science, and
+      linguistics.
+91Gxx:
+  title: Actuarial science and mathematical finance
+  topics: insurance, portfolios, and option pricing
+  description: >-
+    Actuarial science and mathematical finance: the sub-area 91Gxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for actuarial science and mathematical finance: insurance, portfolios,
+      financial markets, derivative securities, interest rates, credit risk, financial
+      networks, corporate finance, and risk measures.

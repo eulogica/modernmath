@@ -5,56 +5,27 @@ description: "Measure and integration: sigma-algebras, measures and their extens
 (sec-about-measure-and-integration)=
 # Measure and integration
 
-This area of [ModernMath](#sec-modernmath) is the area 28-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat $\sigma$-algebras and measures, the construction of measures from
-their values on simple sets, the operations on measures and the finiteness conditions that are used
-most, the integral with its theorems on limits and on products, the convergence of sequences of
-measurable functions, measures with signed, complex, and vector values, and measures on topological
-spaces and on groups. Permanent tags assigned in this area begin with S.
+This area of [ModernMath](#sec-modernmath) is the area 28-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/28-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with S.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/28-XX/) shows the area with its
-sub-areas and subjects.
-*28Axx Classical measure theory* treats [sigma-algebras, measures, the extension of a measure from
-a semiring of sets and its uniqueness, and Lebesgue measure on the
-line](#sec-measures-and-extension); [products and other constructions of measurable
-spaces](#sec-constructions-of-measurable-spaces); [finitely additive contents and their countable
-additivity](#sec-contents-on-rings-of-sets); [null sets and the metric space of measurable
-sets](#sec-null-sets); [images, restrictions, sums, and the lattice of
-measures](#sec-operations-on-measures); [$\sigma$-finite measures and
-atoms](#sec-sigma-finite-measures-and-atoms); [the integral of nonnegative functions, with the
-monotone convergence theorem](#sec-lebesgue-integral); [integrable functions and the dominated
-convergence theorem](#sec-integrable-functions); [measures with a
-density](#sec-densities-of-measures); [product measures and Fubini's
-theorem](#sec-product-measures); [finite products and Lebesgue measure on Euclidean
-space](#sec-finite-products-of-measures); [strongly measurable functions, which are the
-pointwise limits of sequences of simple functions with values in a metric space](#sec-strongly-measurable-functions); [convergence in
-measure and Egorov's theorem](#sec-convergence-in-measure); [uniform integrability and Vitali's
-convergence theorem](#sec-uniform-integrability); [locally integrable
-functions](#sec-locally-integrable-functions); [signed and complex measures, with the Hahn and Jordan
-decompositions](#sec-signed-and-complex-measures); the [Radon–Nikodym
-theorem](#sec-radon-nikodym-theorem); [Kolmogorov's extension theorem for measures on infinite
-products](#sec-kolmogorov-extension-theorem); [Hausdorff measures and the Hausdorff
-dimension](#sec-hausdorff-measures); [linear images of Lebesgue measure and the volumes of
-balls](#sec-volumes-in-finite-dimensional-spaces); [covering theorems for families of
-balls](#sec-covering-theorems); the [differentiation of measures, with Lebesgue's density
-theorem](#sec-differentiation-of-measures); the [weak convergence of measures, with the portmanteau
-theorem](#sec-weak-convergence-of-measures); [tight sets of measures and Prokhorov's
-theorem](#sec-prokhorov-theorem); the [measurable space of all measures on a space, with the Giry
-monad](#sec-giry-monad); and the [disintegration of a measure on a product into measures on the
-sections](#sec-disintegration-of-measures). *28Bxx Set functions, measures and integrals with values
-in abstract spaces* treats the [operators on integrable functions that are defined by set
-functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
-space](#sec-vector-measures); and the [integrals with respect to
-them](#sec-integrals-for-vector-measures). *28Cxx Set functions and measures on spaces with additional
-structure* treats [regular measures on topological spaces, with Lusin's
-theorem](#sec-regular-measures); the [Riesz–Markov–Kakutani representation
-theorem](#sec-riesz-markov-kakutani-theorem); [Haar measure on locally compact
-groups](#sec-haar-measure); [invariant measures on groups that have a $\sigma$-algebra but need not have a
-topology](#sec-measurable-groups); and the [modular function of a locally compact group, with the invariant measures on its
-quotients by discrete subgroups](#sec-modular-function-and-lattices). *28Dxx Measure-theoretic ergodic theory* treats the
-[measures that are invariant under the action of a group, and the fundamental domains of such
-actions](#sec-measurable-fundamental-domains).
+* [28Axx Classical measure theory](https://modernmath.com/msc/28Axx/): measures and
+  their extension, null sets, signed and complex measures, the Lebesgue integral, modes
+  of convergence and uniform integrability, product measures with Fubini's theorem, the
+  Radon–Nikodym theorem, weak convergence, disintegration, covering theorems, and
+  Hausdorff measures.
+* [28Bxx Set functions, measures and integrals with values in abstract spaces](https://modernmath.com/msc/28Bxx/):
+  operators on integrable functions, vector measures, and integration with respect to
+  vector measures.
+* [28Cxx Set functions and measures on spaces with additional structure](https://modernmath.com/msc/28Cxx/):
+  regular measures, the Riesz–Markov–Kakutani theorem, Haar measure, invariant measures
+  on measurable groups, and the modular function with quotients by discrete subgroups.
+* [28Dxx Measure-theoretic ergodic theory](https://modernmath.com/msc/28Dxx/): invariant
+  measures and fundamental domains of group actions.
+* [28Exx Miscellaneous topics in measure theory](https://modernmath.com/msc/28Exx/):
+  nonstandard and fuzzy measure theory, and connections with logic and set theory.
 
 The area is the basis of the area [Probability theory and stochastic
 processes](#sec-about-probability), where a probability is a measure of total mass one. The Borel

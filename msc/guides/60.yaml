@@ -1,0 +1,206 @@
+# The reading guides of the area 60-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+60-XX:
+  title: Probability theory and stochastic processes
+  topics: independence, limit theorems, martingales, and Brownian motion
+  description: >-
+    An introduction to probability theory: independence, conditional expectation, the law of
+    large numbers, martingales, and Brownian motion.
+  about:
+    - >-
+      A [probability space](60-probability/01-probability-spaces-and-independence) is a
+      measure space of total mass one, whose measurable sets are the events. Random variables
+      that do not influence each other are independent. The mean of many independent
+      repetitions of an experiment approaches the expectation, by the
+      [strong law of large numbers](60-probability/10-strong-law-of-large-numbers), and the
+      sum of many small independent variables has approximately a normal distribution, by the
+      [central limit theorem](60-probability/11-central-limit-theorem).
+    - >-
+      The [conditional expectation](60-probability/02-conditional-expectation) of a random
+      variable is its mean value given a part of the information. A
+      [martingale](60-probability/17-martingales) is a process whose expected value at any
+      later time, given what is known at present, is its present value, and
+      [Brownian motion](60-probability/21-brownian-motion) is a process with continuous paths
+      and independent, normally distributed increments.
+60Axx:
+  title: Foundations of probability theory
+  topics: independence, conditional expectation, and transition kernels
+  description: >-
+    Foundations of probability: probability spaces, independence, conditional expectation,
+    transition kernels, and conditional distributions.
+  about:
+    - >-
+      Events of a [probability space](60-probability/01-probability-spaces-and-independence)
+      are independent if the probability that they occur together is the product of their
+      probabilities. An
+      [infinite product](60-probability/08-independent-variables-infinite-products) of
+      probability spaces describes a sequence of experiments that do not influence each other.
+      The [conditional expectation](60-probability/02-conditional-expectation) of a random
+      variable is the best prediction of it from a part of the information.
+    - >-
+      A [transition kernel](60-probability/12-transition-kernels) assigns to every point a
+      measure on another space, and by the
+      [Ionescu Tulcea theorem](60-probability/15-ionescu-tulcea-theorem) a random sequence can
+      be described step by step with such kernels.
+      [Regular conditional distributions](60-probability/13-regular-conditional-distributions)
+      are kernels too, and with them one describes
+      [conditional independence](60-probability/14-conditional-independence).
+  start:
+    - heading: Probability spaces
+      entries:
+        - entry: 60-probability/01-probability-spaces-and-independence
+          text: Probability spaces and independence
+          about: Events, random variables, and expectations.
+        - entry: 60-probability/02-conditional-expectation
+          text: Conditional expectation
+          about: The mean value given a part of the information.
+        - entry: 60-probability/08-independent-variables-infinite-products
+          text: Infinite products
+          about: Sequences of independent random variables.
+    - heading: Kernels
+      entries:
+        - entry: 60-probability/12-transition-kernels
+          text: Transition kernels
+          about: Measures that depend on a point.
+        - entry: 60-probability/13-regular-conditional-distributions
+          text: Regular conditional distributions
+          about: Conditional probabilities as measures.
+        - entry: 60-probability/15-ionescu-tulcea-theorem
+          text: The Ionescu Tulcea theorem
+          about: Random sequences step by step.
+60Bxx:
+  title: Probability theory on algebraic and topological structures
+  topics: convergence in distribution and Gaussian measures
+  description: >-
+    Probability on topological spaces in ModernMath: convergence of random variables in
+    distribution, and Gaussian measures on Banach spaces.
+  about:
+    - >-
+      Random variables
+      [converge in distribution](60-probability/04-convergence-in-distribution) if their
+      distributions converge weakly. A probability measure on a Banach space is
+      [Gaussian](60-probability/09-gaussian-measures) if its images under the continuous
+      linear functionals are normal distributions.
+    - >-
+      This sub-area is also for limit theorems for vector-valued random variables, probability
+      measures on groups and semigroups, and random matrices.
+60Cxx:
+  title: Combinatorial probability
+  topics: MSC2020 subjects
+  description: >-
+    Combinatorial probability: the sub-area 60Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for combinatorial probability.
+60Dxx:
+  title: Geometric probability and stochastic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Geometric probability and stochastic geometry: the sub-area 60Dxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for geometric probability and stochastic geometry.
+60Exx:
+  title: Distribution theory
+  topics: usual distributions, characteristic functions, and variance
+  description: >-
+    Distribution theory: the usual probability distributions, characteristic functions, moment
+    generating functions, variance, and covariance.
+  about:
+    - >-
+      A few [families of probability measures](60-probability/07-usual-distributions) on the
+      real line occur again and again, among them those that describe the number of successes
+      in independent trials. The [variance](60-probability/05-variance-and-covariance)
+      measures how far the values of a random variable are spread.
+    - >-
+      The [characteristic function](60-probability/03-characteristic-functions) of a random
+      vector is the Fourier transform of its distribution, and it determines the distribution.
+      The [moment generating function](60-probability/06-moment-generating-functions) gives
+      bounds for the probability of large deviations from the mean.
+    - >-
+      This sub-area is also for infinitely divisible and stable distributions, and for
+      stochastic orderings.
+60Fxx:
+  title: Limit theorems in probability theory
+  topics: the law of large numbers and the central limit theorem
+  description: >-
+    Limit theorems of probability theory: the strong law of large numbers and the central
+    limit theorem.
+  about:
+    - >-
+      The [strong law of large numbers](60-probability/10-strong-law-of-large-numbers) says
+      that the means of independent repetitions of an experiment converge to the expectation,
+      almost surely. The [central limit theorem](60-probability/11-central-limit-theorem) says
+      that a sum of many independent random variables, each of which contributes only little,
+      has approximately a normal distribution.
+    - >-
+      This sub-area is also for large deviations, functional limit theorems, and zero-one
+      laws.
+60Gxx:
+  title: Stochastic processes
+  topics: martingales, stopping times, and Gaussian processes
+  description: >-
+    Stochastic processes: filtrations and stopping times, martingales and their convergence,
+    Gaussian processes, and continuity of paths.
+  about:
+    - >-
+      A [filtration](60-probability/16-filtrations-and-stopping-times) describes how the
+      information about a random experiment grows in the course of time, and a stopping time
+      is a random time that is known when it comes. A
+      [martingale](60-probability/17-martingales) is a process that is a fair game with
+      respect to a filtration, and if its expected absolute values are bounded, it
+      [converges](60-probability/18-convergence-of-martingales) almost surely.
+    - >-
+      All finite linear combinations of the variables of a
+      [Gaussian process](60-probability/19-gaussian-processes) are normally distributed.
+      [Kolmogorov's continuity theorem](60-probability/20-kolmogorov-continuity-theorem) gives
+      a condition under which the paths of a process can be chosen continuous.
+    - >-
+      This sub-area is also for stationary, self-similar, and fractional processes, sums of
+      independent variables and random walks, Lévy processes, point processes, random
+      measures, and random fields.
+60Hxx:
+  title: Stochastic analysis
+  topics: MSC2020 subjects
+  description: >-
+    Stochastic analysis: the sub-area 60Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for stochastic analysis: stochastic integrals, Malliavin calculus,
+      stochastic differential, integral, and partial differential equations, white noise, and
+      numerical methods.
+60Jxx:
+  title: Markov processes
+  topics: Brownian motion
+  description: >-
+    Markov processes in ModernMath: Brownian motion, its existence, and the properties of its
+    paths.
+  about:
+    - >-
+      A [Brownian motion](60-probability/21-brownian-motion) is a real process with continuous
+      paths whose increments over disjoint intervals of time are independent and normally
+      distributed.
+    - >-
+      This sub-area is also for Markov chains and Markov processes in discrete and in
+      continuous time, transition functions, potential theory, local times, diffusions,
+      Schramm–Loewner evolution, jump processes, and branching processes.
+60Kxx:
+  title: Special processes
+  topics: MSC2020 subjects
+  description: >-
+    Special processes: the sub-area 60Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special random processes: renewal processes, queues, interacting
+      particle systems and percolation, processes in random environments, and anomalous
+      diffusion.
+60Lxx:
+  title: Rough analysis
+  topics: MSC2020 subjects
+  description: >-
+    Rough analysis: signatures, rough paths, regularity structures, and rough partial
+    differential equations: the sub-area 60Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for rough analysis: signatures, rough paths, regularity structures, and
+      rough partial differential equations.

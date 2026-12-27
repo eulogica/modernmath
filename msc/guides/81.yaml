@@ -1,0 +1,93 @@
+# The reading guides of the area 81-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+81-XX:
+  title: Quantum theory
+  topics: quantum mechanics, quantum information, and quantum fields
+  description: >-
+    Quantum theory: quantum information, Schrödinger operators, quantization, quantum field
+    theory, and scattering: the area 81-XX of MSC2020.
+  about:
+    - >-
+      This area is for the mathematics of quantum physics: its foundations and quantum
+      information, the equations of quantum mechanics and their operators, groups and algebras
+      in quantum theory, quantization, quantum field theory, scattering, and applications to
+      physical systems.
+    - >-
+      The operators of quantum mechanics are studied in the area [Operator theory](47-XX),
+      with the [unbounded operators](47-operator-theory/05-unbounded-operators) on Hilbert
+      spaces.
+81Pxx:
+  title: Foundations, quantum information and its processing, quantum axioms, and philosophy
+  topics: quantum information, entanglement, and quantum computation
+  description: >-
+    Quantum information, entanglement, and quantum computation: the sub-area 81Pxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for the foundations of quantum theory and quantum information: quantum
+      logic, measurement, states and entropies, entanglement, quantum channels, quantum
+      computation, error correction, and cryptography.
+81Qxx:
+  title: General mathematical topics and methods in quantum theory
+  topics: MSC2020 subjects
+  description: >-
+    General mathematical topics and methods in quantum theory: the sub-area 81Qxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical methods in quantum theory: solutions of the
+      Schrödinger and Dirac equations, self-adjoint operators, perturbation theory,
+      semiclassical methods, Feynman integrals, quantum chaos, supersymmetry, and geometric
+      phases.
+81Rxx:
+  title: Groups and algebras in quantum theory
+  topics: MSC2020 subjects
+  description: >-
+    Groups and algebras in quantum theory: the sub-area 81Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for groups and algebras in quantum theory: representations of Lie,
+      Virasoro, and Kac–Moody algebras, operator algebras, wave equations, spinors, coherent
+      states, quantum groups, and noncommutative geometry.
+81Sxx:
+  title: General quantum mechanics and problems of quantization
+  topics: MSC2020 subjects
+  description: >-
+    General quantum mechanics and problems of quantization: the sub-area 81Sxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for general quantum mechanics and quantization: commutation and
+      uncertainty relations, canonical, geometric, and stochastic quantization, open systems,
+      phase-space methods, and path integrals.
+81Txx:
+  title: Quantum field theory; related classical field theories
+  topics: gauge theories, renormalization, and conformal field theory
+  description: >-
+    Gauge theories, renormalization, strings, and conformal field theory: the sub-area 81Txx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for quantum field theory: axiomatic and constructive theory, gauge
+      theories, renormalization, Feynman diagrams, lattice theories, strings, dualities,
+      conformal and topological field theories, and supersymmetry.
+81Uxx:
+  title: Quantum scattering theory
+  topics: MSC2020 subjects
+  description: >-
+    Quantum scattering theory: the sub-area 81Uxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for quantum scattering theory: potential scattering of two and of
+      several bodies, solvable systems, the \(S\)-matrix, resonances, tunnelling, dispersion
+      relations, and inverse scattering.
+81Vxx:
+  title: Applications of quantum theory to specific physical systems
+  topics: MSC2020 subjects
+  description: >-
+    Applications of quantum theory to specific physical systems: the sub-area 81Vxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of quantum theory to physical systems: strong,
+      electromagnetic, weak, and gravitational interactions, nuclear, atomic, and molecular
+      physics, many-body systems, and quantum optics.

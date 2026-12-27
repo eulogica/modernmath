@@ -5,16 +5,40 @@ description: "K-theory: finitely generated projective modules and the Grothendie
 (sec-about-k-theory)=
 # $K$-theory
 
-This area of [ModernMath](#sec-modernmath) is the area 19-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat groups that are attached to rings by means of their projective
-modules. Permanent tags assigned in this area begin with ZK.
+This area of [ModernMath](#sec-modernmath) is the area 19-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/19-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZK.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/19-XX/) shows the area with its
-sub-areas and subjects.
-*19Axx Grothendieck groups and $K_0$* treats [projective modules, the group $K_0$ of a ring, and
-its values for local rings, principal ideal domains, and semisimple
-rings](#sec-grothendieck-group-of-a-ring).
+* [19Axx Grothendieck groups and $K_0$](https://modernmath.com/msc/19Axx/): the
+  Grothendieck group $K_0$ of a ring.
+* [19Bxx Whitehead groups and $K_1$](https://modernmath.com/msc/19Bxx/): stable range
+  conditions, the stability of linear groups, $K_1$ of group rings and orders, and
+  congruence subgroup problems.
+* [19Cxx Steinberg groups and $K_2$](https://modernmath.com/msc/19Cxx/): central
+  extensions and Schur multipliers, symbols, the relation of $K_2$ with the Brauer
+  group, and excision.
+* [19Dxx Higher algebraic $K$-theory](https://modernmath.com/msc/19Dxx/): the
+  $Q$-construction and the plus-construction, $K$-theory of spaces, negative $K$-theory,
+  Milnor $K$-theory, computations, and relations with cyclic homology.
+* [19Exx $K$-theory in geometry](https://modernmath.com/msc/19Exx/): the $K$-theory of
+  schemes, algebraic cycles and motivic cohomology, and relations with cohomology
+  theories.
+* [19Fxx $K$-theory in number theory](https://modernmath.com/msc/19Fxx/): generalized
+  class field theory, symbols, étale cohomology, regulators, and zeta functions.
+* [19Gxx $K$-theory of forms](https://modernmath.com/msc/19Gxx/): quadratic modules,
+  Witt groups, $L$-theory of group rings, and Hermitian $K$-theory.
+* [19Jxx Obstructions from topology](https://modernmath.com/msc/19Jxx/): finiteness
+  obstructions in $K_0$, Whitehead torsion, surgery obstructions, and obstructions to
+  group actions.
+* [19Kxx $K$-theory and operator algebras](https://modernmath.com/msc/19Kxx/): $K_0$ as
+  an ordered group, Ext and $K$-homology, Kasparov's $KK$-theory, and index theory.
+* [19Lxx Topological $K$-theory](https://modernmath.com/msc/19Lxx/): Riemann–Roch
+  theorems and Chern characters, Adams operations, connective, equivariant, twisted, and
+  differential $K$-theory, and geometric applications.
+* [19Mxx Miscellaneous applications of $K$-theory](https://modernmath.com/msc/19Mxx/):
+  applications of $K$-theory that have no place in the other sub-areas.
 
 The area rests on the area [Associative rings and algebras](#sec-about-associative-rings). There
 the page on [unit-regular rings](#sec-unit-regular) studies the monoid of the isomorphism classes

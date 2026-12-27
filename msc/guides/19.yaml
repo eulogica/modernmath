@@ -1,0 +1,130 @@
+# The reading guides of the area 19-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+19-XX:
+  title: K-theory
+  topics: the Grothendieck group of a ring
+  description: >-
+    K-theory in ModernMath: the Grothendieck group K₀ of a ring, made from the isomorphism
+    classes of its finitely generated projective modules.
+  about:
+    - >-
+      \(K\)-theory attaches groups to rings, to spaces, and to operator algebras. The first of
+      these groups, the [Grothendieck group](19-k-theory/01-grothendieck-group-of-a-ring)
+      \(K_0(R)\) of a ring \(R\), is made from the isomorphism classes of the finitely
+      generated projective modules over \(R\), with direct sums as addition.
+    - >-
+      The group \(K_0\) of a C*-algebra, built from
+      [projections in matrix algebras](46-functional-analysis/142-projections-k-zero), is
+      treated in the area [Functional analysis](46-XX).
+19Axx:
+  title: Grothendieck groups and K₀
+  topics: the Grothendieck group of a ring
+  description: >-
+    Grothendieck groups in ModernMath: the group K₀ of a ring, made from its finitely
+    generated projective modules with direct sums as addition.
+  about:
+    - >-
+      The finitely generated projective modules over a ring \(R\) are the direct summands of
+      the modules \(R^n\). Their isomorphism classes can be added by taking direct sums, and
+      the [group \(K_0(R)\)](19-k-theory/01-grothendieck-group-of-a-ring) is made from them.
+    - >-
+      This sub-area is also for the stability and the efficient generation of modules, for
+      Burnside and representation rings, and for \(K_0\) of group rings and orders.
+19Bxx:
+  title: Whitehead groups and K₁
+  topics: MSC2020 subjects
+  description: >-
+    Whitehead groups and K₁: the sub-area 19Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Whitehead groups and \(K_1\): stable range conditions, the
+      stability of linear groups, \(K_1\) of group rings and orders, and congruence subgroup
+      problems.
+19Cxx:
+  title: Steinberg groups and K₂
+  topics: MSC2020 subjects
+  description: >-
+    Steinberg groups and K₂: the sub-area 19Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Steinberg groups and \(K_2\): central extensions and Schur
+      multipliers, symbols, the relation of \(K_2\) with the Brauer group, and excision.
+19Dxx:
+  title: Higher algebraic K-theory
+  topics: MSC2020 subjects
+  description: >-
+    Higher algebraic K-theory: the sub-area 19Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for higher algebraic \(K\)-theory: the \(Q\)-construction and the
+      plus-construction, \(K\)-theory of spaces, negative \(K\)-theory, Milnor \(K\)-theory,
+      computations, and relations with cyclic homology.
+19Exx:
+  title: K-theory in geometry
+  topics: MSC2020 subjects
+  description: >-
+    K-theory in geometry: the sub-area 19Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for \(K\)-theory in geometry: the \(K\)-theory of schemes, algebraic
+      cycles and motivic cohomology, and relations with cohomology theories.
+19Fxx:
+  title: K-theory in number theory
+  topics: MSC2020 subjects
+  description: >-
+    K-theory in number theory: the sub-area 19Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for \(K\)-theory in number theory: generalized class field theory,
+      symbols, étale cohomology, regulators, and zeta functions.
+19Gxx:
+  title: K-theory of forms
+  topics: MSC2020 subjects
+  description: >-
+    The K-theory of forms: quadratic modules, Witt groups, L-theory of group rings, and
+    Hermitian K-theory: the sub-area 19Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the \(K\)-theory of forms: quadratic modules, Witt groups,
+      \(L\)-theory of group rings, and Hermitian \(K\)-theory.
+19Jxx:
+  title: Obstructions from topology
+  topics: MSC2020 subjects
+  description: >-
+    Obstructions from topology: the sub-area 19Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for obstructions from topology: finiteness obstructions in \(K_0\),
+      Whitehead torsion, surgery obstructions, and obstructions to group actions.
+19Kxx:
+  title: K-theory and operator algebras
+  topics: MSC2020 subjects
+  description: >-
+    K-theory and operator algebras: the sub-area 19Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for \(K\)-theory of operator algebras: \(K_0\) as an ordered group, Ext
+      and \(K\)-homology, Kasparov's \(KK\)-theory, and index theory.
+    - >-
+      The [\(K_0\) group of a C*-algebra](46-functional-analysis/142-projections-k-zero) and
+      [its order](46-functional-analysis/143-limits-order-k-zero) are treated in the area
+      [Functional analysis](46-XX).
+19Lxx:
+  title: Topological K-theory
+  topics: MSC2020 subjects
+  description: >-
+    Topological K-theory: the sub-area 19Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for topological \(K\)-theory: Riemann–Roch theorems and Chern
+      characters, Adams operations, connective, equivariant, twisted, and differential
+      \(K\)-theory, and geometric applications.
+19Mxx:
+  title: Miscellaneous applications of K-theory
+  topics: MSC2020 subjects
+  description: >-
+    Applications of K-theory that have no place in the other sub-areas: the sub-area 19Mxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of \(K\)-theory that have no place in the other
+      sub-areas.

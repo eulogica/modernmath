@@ -1,0 +1,22 @@
+# The reading guides of the area 86-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+86-XX:
+  title: Geophysics
+  topics: oceans, climate, atmosphere, and earthquakes
+  description: >-
+    Geophysics: oceanography, climate, meteorology, seismology, geomagnetism, and geodesy: the
+    area 86-XX of MSC2020.
+  about:
+    - >-
+      This area is for the mathematics of the Earth: its waters, climate, and atmosphere,
+      earthquakes, magnetism, geodesy, glaciers, volcanoes, and the inverse problems by which
+      its interior is explored.
+86Axx:
+  title: Geophysics
+  topics: MSC2020 subjects
+  description: >-
+    Geophysics: the sub-area 86Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for geophysics: hydrology and oceanography, climate, meteorology,
+      seismology, inverse problems, geomagnetism, geodesy, geostatistics, glaciology, and
+      volcanology.
