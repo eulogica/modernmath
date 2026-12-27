@@ -186,10 +186,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes and triangulated categories
+  topics: chain complexes, the Dold–Kan correspondence, and triangulated categories
   description: >-
-    Homological algebra in ModernMath: chain complexes, their homology and long exact
-    sequences, and triangulated categories.
+    Homological algebra in ModernMath: chain complexes and their homology, the Dold–Kan
+    correspondence, and triangulated categories.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -198,9 +198,16 @@
       distinguished triangles take the place of short exact sequences, and representable
       functors turn them into long exact sequences.
     - >-
+      A simplicial object of an abelian category has a chain complex with the alternating sums
+      of its faces as differentials, and the degenerate simplices can be removed without a
+      change of the homology. The
+      [normalised complex](18-category-theory/46-normalised-chain-complexes) that remains
+      determines the simplicial object, by the
+      [Dold–Kan correspondence](18-category-theory/47-dold-kan-correspondence).
+    - >-
       This sub-area is also for projective and injective objects, derived functors, Ext and
-      Tor, homological dimension, simplicial modules, spectral sequences, nonabelian
-      homological algebra, and derived categories.
+      Tor, homological dimension, spectral sequences, nonabelian homological algebra, and
+      derived categories.
 18Mxx:
   title: Monoidal categories and operads
   topics: monoidal categories

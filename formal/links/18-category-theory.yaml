@@ -1689,3 +1689,102 @@ prop:pushout-product-lifting:
   - decl: [CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff]
     match: same
     checked: 2026-12-27
+
+def:alternating-face-map-complex:
+  - decl: [AlgebraicTopology.alternatingFaceMapComplex, AlgebraicTopology.alternatingCofaceMapComplex]
+    match: definition
+    note: >-
+      Both are defined as functors.
+    checked: 2026-12-28
+
+prop:alternating-face-map-complex:
+  - decl: [AlgebraicTopology.AlternatingFaceMapComplex.d_squared, AlgebraicTopology.alternatingFaceMapComplex, AlgebraicTopology.map_alternatingFaceMapComplex]
+    match: same
+    note: >-
+      The first declaration is part (1), the second one is the functor of part (2), and the last one is part (3). An instance
+      without a name says that the functor is additive.
+    checked: 2026-12-28
+
+thm:simplicial-homotopy-chain-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy, CategoryTheory.SimplicialObject.Homotopy.map_homology_eq]
+    match: same
+    note: >-
+      The second declaration is the statement on homology, for every preadditive category in which complexes have homology.
+    checked: 2026-12-28
+
+lem:normalisation-projector:
+  - decl: [AlgebraicTopology.DoldKan.PInfty, AlgebraicTopology.DoldKan.HigherFacesVanish.of_P, AlgebraicTopology.DoldKan.σ_comp_PInfty, AlgebraicTopology.DoldKan.decomposition_Q, AlgebraicTopology.DoldKan.PInfty_f_idem, AlgebraicTopology.DoldKan.PInfty_f_naturality]
+    match: partial
+    note: >-
+      Mathlib defines the projector as a composite of endomorphisms of the complex that is finite in every degree, and not by the
+      product formula. The declarations contain the equations in (1), the first formula in (2), the idempotence in (3), and the
+      naturality in (4). By the uniqueness in (3) the projector is the one of this lemma.
+    checked: 2026-12-28
+
+lem:normalisation-homotopy:
+  - decl: [AlgebraicTopology.DoldKan.homotopyPInftyToId]
+    match: partial
+    note: >-
+      A chain homotopy from the projector to the identity. That it is given by integral combinations of operators that do not
+      depend on X is not stated.
+    checked: 2026-12-28
+
+def:normalised-chain-complex:
+  - decl: [AlgebraicTopology.normalizedMooreComplex, AlgebraicTopology.inclusionOfMooreComplex]
+    match: definition
+    note: >-
+      The complex N(X) and its inclusion. Mathlib does not define the degenerate part D(X).
+    checked: 2026-12-28
+
+thm:normalisation:
+  - decl: [AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex, AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap]
+    match: partial
+    note: >-
+      The inclusion of N(X) is a chain homotopy equivalence and has a left inverse. The degenerate part, the quotient by it, and
+      part (3) are not formalised.
+    checked: 2026-12-28
+
+def:split-simplicial-object:
+  - decl: [CategoryTheory.SimplicialObject.Splitting]
+    match: definition
+    note: >-
+      The condition is that a cofan is a colimit, so finite coproducts are not assumed to exist.
+    checked: 2026-12-28
+
+prop:split-simplicial-objects:
+  - decl: [SSet.splitting, CategoryTheory.SimplicialObject.Splitting.map]
+    match: partial
+    note: >-
+      The first statement of part (1), and part (2).
+    checked: 2026-12-28
+
+prop:split-nondegenerate-complex:
+  - decl: [CategoryTheory.SimplicialObject.Splitting.nondegComplex, CategoryTheory.SimplicialObject.Splitting.toNondegComplex, CategoryTheory.SimplicialObject.Splitting.fromNondegComplex, CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex]
+    match: partial
+    note: >-
+      Part (1), with the projector of Mathlib, for preadditive categories.
+    checked: 2026-12-28
+
+def:dold-kan-functor:
+  - decl: [AlgebraicTopology.DoldKan.Γ₀, AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono]
+    match: definition
+    note: >-
+      The second declaration is the morphism that belongs to a monotone injection.
+    checked: 2026-12-28
+
+prop:dold-kan-functor:
+  - decl: [AlgebraicTopology.DoldKan.Γ₀, AlgebraicTopology.DoldKan.Γ₀.splitting, AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id]
+    match: same
+    note: >-
+      The first declaration is part (1), and the second one is part (2). The last one describes the action of a monotone injection
+      on the summand of the identity. For the cofaces this is part (3).
+    checked: 2026-12-28
+
+thm:dold-kan:
+  - decl: [CategoryTheory.Idempotents.DoldKan.equivalence, CategoryTheory.Abelian.DoldKan.equivalence]
+    match: same
+    note: >-
+      The first declaration is for additive categories in which idempotents split. The second one is for abelian categories, with
+      the functor of the normalised complex. The explicit formulas of the isomorphisms in (2) and (3) are not part of the Lean
+      statements.
+    checked: 2026-12-28

@@ -146,7 +146,7 @@ For $m,n\geq0$ let $L^n_m$ be the free abelian group on the set of the morphisms
 
 First we show that for $m\geq1$ every $z\in L^n_m$ with $\partial_mz=0$ has the form $\partial_{m+1}w$ with $w\in L^n_{m+1}$. For $\theta\colon[m]\to[n]$ let $c\theta\colon[m+1]\to[n]$ be the morphism with $0\mapsto0$ and $i+1\mapsto\theta(i)$. Then $(c\theta)\delta_0=\theta$ and $(c\theta)\delta_{i+1}=c(\theta\delta_i)$ for $0\leq i\leq m$. We extend $c$ linearly and obtain $\partial_{m+1}(cz)=z-c(\partial_mz)=z$.
 
-Now we construct elements $\tau_n\in L^n_{n+1}$ by recursion such that the morphisms $t_n=\tau_n^*$ satisfy the equation in the lemma for every $X$. Let $\tau_0=0$. This is a correct choice, since $P_0=1$. Let $n\geq1$, and suppose that $\tau_0,\dots,\tau_{n-1}$ have been constructed. The morphism $1-P_n-t_{n-1}\partial_n$ is given by the same integral combination of operators for every $X$. So it has the form $z^*$ for an element $z\in L^n_n$ that does not depend on $X$. By the choice of $\tau_{n-1}$ and since $P$ is a chain map,
+Now we construct elements $\tau_n\in L^n_{n+1}$ by recursion such that the morphisms $t_n=\tau_n^*$ satisfy the equation in the lemma for every $X$. Let $\tau_0=0$. This is a correct choice, since $P_0=1$. Let $n\geq1$, and suppose that $\tau_0,\dots,\tau_{n-1}$ have been constructed. The morphism $1-P_n-t_{n-1}\partial_n$ is given by the same integral combination of operators for every $X$. So it has the form $z^*$ for an element $z\in L^n_n$ that does not depend on $X$. By the choice of $\tau_{n-1}$ and since $P$ is a chain map by Lemma~\ref{lem:normalisation-projector}(4),
 \[
 \begin{aligned}
 \partial_nz^*&=\partial_n-\partial_nP_n-\partial_nt_{n-1}\partial_n\\
@@ -220,7 +220,7 @@ with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs thro
 \end{proposition}
 
 \begin{proof}
-\uses{def:split-simplicial-object, thm:eilenberg-zilber-lemma, prop:degeneracy-via-elementary-degeneracies, def:normalised-chain-complex, lem:normalisation-projector, thm:normalisation, prop:simplex-category-generated-by-cofaces-and-codegeneracies, cor:yoneda-embedding}
+\uses{def:split-simplicial-object, thm:eilenberg-zilber-lemma, prop:degeneracy-via-elementary-degeneracies, def:normalised-chain-complex, lem:normalisation-projector, thm:normalisation, cor:yoneda-embedding}
 (1) By Theorem~\ref{thm:eilenberg-zilber-lemma} every $n$-simplex has the form $\sigma^*y$ for exactly one pair of a monotone surjection $\sigma\colon[n]\to[m]$ and a nondegenerate simplex $y\in X_m$. This is the first statement. Now let $(N_m,\iota_m)$ be any splitting of $X$. The map $\iota_n$ is injective, since it is a component of a bijection from a disjoint union. Let $x\in X_n$, and write $x=\sigma^*\iota_m(y)$ with $\sigma\colon[n]\to[m]$ and $y\in N_m$. If $x$ is nondegenerate, then $\sigma=\mathrm{id}$ and $x=\iota_n(y)$. If $x$ is degenerate, then $x=\tau^*x'$ for a monotone surjection $\tau\colon[n]\to[l]$ with $l<n$ by Proposition~\ref{prop:degeneracy-via-elementary-degeneracies}. We have $x'=\varrho^*\iota_k(y')$ for a surjection $\varrho$ and some $y'\in N_k$, so $x=(\varrho\tau)^*\iota_k(y')$ with $\varrho\tau\neq\mathrm{id}$. Since $x$ belongs to only one summand, it is not in the image of $\iota_n$.
 
 (2) The functor $F$ maps the isomorphisms of the splitting of $X$ to those for $F\circ X$.
