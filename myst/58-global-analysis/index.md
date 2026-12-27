@@ -5,20 +5,38 @@ description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 
 (sec-about-global-analysis)=
 # Global analysis, analysis on manifolds
 
-This area of [ModernMath](#sec-modernmath) is the area 58-XX of MSC2020, the Mathematics Subject
-Classification. Its pages extend the differential calculus of $\mathbb{R}^n$ to smooth manifolds:
-they treat smooth maps, tangent bundles, partitions of unity, and vector fields with their
-integral curves. Permanent tags assigned in this area begin with ZC.
+This area of [ModernMath](#sec-modernmath) is the area 58-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/58-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZC.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/58-XX/) shows the area with its
-sub-areas and subjects.
-*58Axx General theory of differentiable manifolds* treats [smooth manifolds with their charts and
-atlases, spheres, and projective spaces](#sec-smooth-manifolds), [smooth maps and
-diffeomorphisms](#sec-smooth-maps-diffeomorphisms), [tangent vectors, derivatives of smooth maps,
-and the tangent bundle](#sec-tangent-bundle-smooth-manifold), [smooth partitions of unity,
-immersions, and embeddings](#sec-smooth-partitions-of-unity), and [vector fields with their Lie
-brackets and integral curves](#sec-vector-fields-integral-curves).
+* [58Axx General theory of differentiable manifolds](https://modernmath.com/msc/58Axx/):
+  smooth manifolds, smooth maps and diffeomorphisms, the tangent bundle, smooth
+  partitions of unity with embeddings of compact manifolds, and vector fields with their
+  integral curves.
+* [58Bxx Infinite-dimensional manifolds](https://modernmath.com/msc/58Bxx/): topology,
+  differentiability, and geometric structures, quantum groups, and noncommutative
+  geometry.
+* [58Cxx Calculus on manifolds; nonlinear operators](https://modernmath.com/msc/58Cxx/):
+  mappings between manifolds, implicit function theorems, fixed-point theorems,
+  integration, spectral theory, and supermanifolds.
+* [58Dxx Spaces and manifolds of mappings (including nonlinear versions of 46Exx)](https://modernmath.com/msc/58Dxx/):
+  groups of diffeomorphisms, embeddings and immersions, manifolds of metrics, measures
+  on spaces of maps, evolution equations, and moduli problems.
+* [58Exx Variational problems in infinite-dimensional spaces](https://modernmath.com/msc/58Exx/):
+  critical point theory, geodesics, minimal surfaces, Yang–Mills functionals, harmonic
+  maps, and variational inequalities.
+* [58Hxx Pseudogroups, differentiable groupoids and general structures on manifolds](https://modernmath.com/msc/58Hxx/):
+  pseudogroups and differentiable groupoids, the cohomology of their classifying spaces,
+  and deformations of structures on manifolds.
+* [58Jxx Partial differential equations on manifolds; differential operators](https://modernmath.com/msc/58Jxx/):
+  elliptic, parabolic, and hyperbolic equations, index theory, eta-invariants, boundary
+  value problems, pseudodifferential operators, spectral geometry, and analytic torsion.
+* [58Kxx Theory of singularities and catastrophe theory](https://modernmath.com/msc/58Kxx/):
+  critical points, monodromy, stability, classification, normal forms, deformations, and
+  topological invariants.
+* [58Zxx Applications of global analysis to the sciences](https://modernmath.com/msc/58Zxx/).
 
 **Conventions.** On these pages a smooth manifold has a finite dimension, which is the same at all
 points, and no boundary, and it is a Hausdorff space with a countable base. *Smooth* means

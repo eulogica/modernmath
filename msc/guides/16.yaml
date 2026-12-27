@@ -1,0 +1,258 @@
+# The reading guides of the area 16-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+16-XX:
+  title: Associative rings and algebras
+  topics: semisimple rings, division rings, and Hopf algebras
+  description: >-
+    An introduction to associative rings: modules, semisimple and division rings, the Jacobson
+    radical, Goldie's theorem, group rings, and Hopf algebras.
+  about:
+    - >-
+      This area treats rings whose multiplication need not be commutative, and their modules.
+      A ring is [semisimple](16-associative-rings/02-wedderburn-artin) when all its modules
+      are sums of simple ones, and the Wedderburn–Artin theorem says that such rings are the
+      finite products of matrix rings over
+      [division rings](16-associative-rings/07-division-rings). The
+      [Jacobson radical](16-associative-rings/10-jacobson-radical) is the set of the elements
+      that act as zero on every simple module.
+    - >-
+      Rings also arise from other structures. A [group ring](16-associative-rings/14-maschke)
+      combines a ring with a group, and a
+      [Hopf algebra](16-associative-rings/26-hopf-algebras) carries operations in the opposite
+      direction beside its product. [Semirings](16-associative-rings/21-semirings) and
+      [near-rings](16-associative-rings/18-near-rings) satisfy only some of the axioms of a
+      ring.
+16Bxx:
+  title: General and miscellaneous
+  topics: MSC2020 subjects
+  description: >-
+    General methods for associative rings: methods of category theory and of logic: the
+    sub-area 16Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general methods for associative rings: methods of category theory
+      and of logic.
+16Dxx:
+  title: Modules, bimodules and ideals in associative algebras
+  topics: semisimple modules and the Wedderburn–Artin theorem
+  description: >-
+    Modules over associative rings: simple and semisimple modules, the Wedderburn–Artin
+    theorem, the density theorem, and invariant basis number.
+  about:
+    - >-
+      The modules of a ring are its representations. A module is
+      [semisimple](16-associative-rings/01-semisimple-modules) when every submodule has a
+      complement, or, equivalently, when it is a sum of simple modules. The
+      [Wedderburn–Artin theorem](16-associative-rings/02-wedderburn-artin) describes the rings
+      all of whose modules are semisimple, and the
+      [Jacobson density theorem](16-associative-rings/03-density-theorem) compares a ring that
+      acts on a semisimple module with the endomorphisms of this module.
+    - >-
+      A ring has [invariant basis number](16-associative-rings/29-invariant-basis-number) if
+      any two bases of a free module have the same number of elements, as is the case for
+      vector spaces. The [quotient](16-associative-rings/28-quotient-modules-and-projections)
+      of a module by a submodule is on a page of its own.
+    - >-
+      This sub-area is also for bimodules, ideals, projective, flat, and injective modules,
+      the decomposition of modules into direct sums, and module categories.
+16Exx:
+  title: Homological methods in associative algebras
+  topics: von Neumann regular and unit-regular rings
+  description: >-
+    Homological methods for associative rings in ModernMath: von Neumann regular rings,
+    unit-regular rings, and separative exchange rings.
+  about:
+    - >-
+      In a [von Neumann regular ring](16-associative-rings/04-regular-rings) every element has
+      an inner inverse. The principal right ideals of such a ring form a
+      [complemented modular lattice](16-associative-rings/05-principal-right-ideals), and the
+      ring is [unit-regular](16-associative-rings/06-unit-regular) if the inner inverses can
+      be chosen invertible. A ring is
+      [separative](16-associative-rings/23-separative-exchange-rings) if its finitely
+      generated projective modules satisfy a weak form of cancellation.
+    - >-
+      This sub-area is also for resolutions, homological dimension, \(K\)-theory, Tor and Ext,
+      derived categories, Hochschild and cyclic homology, and hereditary rings.
+16Gxx:
+  title: Representation theory of associative rings and algebras
+  topics: MSC2020 subjects
+  description: >-
+    Representation theory of associative rings and algebras: the sub-area 16Gxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the representation theory of Artinian rings, quivers, partially
+      ordered sets, and orders, representation type, and Auslander–Reiten sequences.
+16Hxx:
+  title: Associative algebras and orders
+  topics: MSC2020 subjects
+  description: >-
+    Separable algebras, such as quaternion and Azumaya algebras, and the orders in them: the
+    sub-area 16Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for separable algebras, such as quaternion and Azumaya algebras, and
+      the orders in them.
+16Kxx:
+  title: Division rings and semisimple Artin rings
+  topics: division rings and the Brauer group
+  description: >-
+    Division rings: Wedderburn's little theorem, maximal subfields, central simple algebras,
+    the Skolem–Noether theorem, and the Brauer group.
+  about:
+    - >-
+      In a [division ring](16-associative-rings/07-division-rings) every nonzero element is
+      invertible. The real quaternions are the first example, and by Wedderburn's little
+      theorem every finite division ring is a field. The
+      [maximal subfields](16-associative-rings/08-maximal-subfields) of a division ring
+      contain much of its structure.
+    - >-
+      A [central simple algebra](16-associative-rings/09-central-simple-algebras) over a field
+      is a finite-dimensional simple algebra whose centre is this field, and it is a matrix
+      algebra over a division algebra. The classes of these algebras form the Brauer group of
+      the field.
+16Lxx:
+  title: Local rings and generalizations
+  topics: MSC2020 subjects
+  description: >-
+    Noncommutative local, semilocal, and perfect rings, and quasi-Frobenius rings: the
+    sub-area 16Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for noncommutative local, semilocal, and perfect rings, and
+      quasi-Frobenius rings.
+16Nxx:
+  title: Radicals and radical properties of associative rings
+  topics: the Jacobson radical, prime and primitive rings
+  description: >-
+    Radicals of associative rings: the Jacobson radical, Nakayama's lemma, and semiprime,
+    prime, and primitive rings.
+  about:
+    - >-
+      The [Jacobson radical](16-associative-rings/10-jacobson-radical) of a ring is the
+      intersection of its maximal left ideals, and it is the set of the elements that act as
+      zero on every simple module. The conditions that define
+      [prime and primitive rings](16-associative-rings/11-primitive-rings) are conditions on
+      ideals, which replace the conditions on elements that define integral domains and
+      fields.
+    - >-
+      This sub-area is also for nil and nilpotent ideals and for radicals in general.
+16Pxx:
+  title: Chain conditions, growth conditions, and other forms of finiteness for associative rings and algebras
+  topics: Artinian rings and Goldie's theorem
+  description: >-
+    Finiteness conditions on associative rings: Artinian rings, the Hopkins–Levitzki theorem,
+    and Goldie's theorem on rings of quotients.
+  about:
+    - >-
+      In a left [Artinian ring](16-associative-rings/12-hopkins-levitzki) the Jacobson radical
+      is nilpotent and the quotient by it is semisimple, and by the Hopkins–Levitzki theorem
+      such a ring satisfies the ascending chain condition on left ideals too.
+      [Goldie's theorem](16-associative-rings/13-goldie) says which rings have a semisimple
+      classical ring of quotients.
+    - >-
+      This sub-area is also for finite rings, finite-dimensional algebras, noncommutative
+      Noetherian rings, localization, and the growth of algebras.
+16Rxx:
+  title: Rings with polynomial identity
+  topics: MSC2020 subjects
+  description: >-
+    Rings with polynomial identity: the sub-area 16Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for rings with polynomial identities: varieties of algebras, rings of
+      matrices over commutative rings, trace rings, and functional and other identities.
+16Sxx:
+  title: Associative rings and algebras arising under various constructions
+  topics: group rings, free algebras, and free products
+  description: >-
+    Constructions of associative rings: group rings, Maschke's theorem, zero divisors in group
+    rings, free algebras, and free products of algebras.
+  about:
+    - >-
+      The elements of a [group ring](16-associative-rings/14-maschke) are the finite formal
+      sums of the elements of a group with coefficients in a ring. Maschke's theorem says when
+      this ring is semisimple, for a finite group. If the group has an
+      [order](16-associative-rings/15-group-rings), then the order helps to decide whether the
+      group ring has zero divisors.
+    - >-
+      The [free product](16-associative-rings/30-free-algebras-and-free-products) of a family
+      of algebras is the algebra that they generate together when no relations are imposed
+      between the elements of different members.
+    - >-
+      This sub-area is also for enveloping algebras, rings of differential operators, crossed
+      products, skew polynomial rings, Koszul algebras, endomorphism rings, deformations,
+      rings of fractions, and Leavitt path algebras.
+16Txx:
+  title: Hopf algebras, quantum groups and related topics
+  topics: coalgebras, bialgebras, and Hopf algebras
+  description: >-
+    Hopf algebras: coalgebras, bialgebras, Hopf algebras with their antipode, and group-like
+    elements, with group algebras as the main example.
+  about:
+    - >-
+      A [coalgebra](16-associative-rings/24-coalgebras) is a module with a coassociative
+      comultiplication and a counit, and a [bialgebra](16-associative-rings/25-bialgebras) is
+      an algebra with a coalgebra structure that is compatible with the product. A
+      [Hopf algebra](16-associative-rings/26-hopf-algebras) is a bialgebra with an antipode;
+      in a group algebra the antipode sends every element of the group to its inverse. The
+      [group-like elements](16-associative-rings/27-group-like-elements) of a Hopf algebra
+      form a group. The pages build on each other in this order.
+    - >-
+      This sub-area is also for quantum groups, Yang–Baxter equations, and connections of Hopf
+      algebras with combinatorics.
+16Uxx:
+  title: Conditions on elements
+  topics: Ore localisation
+  description: >-
+    Conditions on elements of associative rings in ModernMath: Ore localisation and the
+    embedding of noncommutative domains in division rings.
+  about:
+    - >-
+      A commutative ring has a field of fractions exactly when it is an integral domain. For
+      noncommutative rings this is not enough, and
+      [Ore localisation](16-associative-rings/16-ore-localisation) gives a condition under
+      which fractions can be formed.
+    - >-
+      This sub-area is for integral domains, divisibility, idempotents, units, the centre, and
+      other conditions on the elements of a ring.
+16Wxx:
+  title: Associative rings and algebras with additional structure
+  topics: topological rings and modules
+  description: >-
+    Associative rings with additional structure in ModernMath: topological rings and modules,
+    and their completions.
+  about:
+    - >-
+      A [topological ring](16-associative-rings/17-topological-rings) is a ring with a
+      topology in which addition, negation, and multiplication are continuous. Its additive
+      group is an abelian topological group.
+    - >-
+      This sub-area is also for rings with involution, automorphisms, derivations, group
+      actions, graded, filtered, and ordered rings, and superalgebras.
+16Yxx:
+  title: Generalizations
+  topics: near-rings and semirings
+  description: >-
+    Generalizations of rings: near-rings, their N-groups and ideals, and semirings with their
+    ideals, congruences, and semimodules.
+  about:
+    - >-
+      A [near-ring](16-associative-rings/18-near-rings) satisfies the axioms of a ring except
+      two: its addition need not be commutative, and only one distributive law is required.
+      The maps of a group into itself form a near-ring. Its modules are called
+      [N-groups](16-associative-rings/19-near-ring-modules), and the endomorphisms of a group
+      generate a [distributively generated](16-associative-rings/20-dg-near-rings) near-ring.
+    - >-
+      A [semiring](16-associative-rings/21-semirings) is a ring without subtraction, such as
+      the natural numbers or a bounded distributive lattice. Its
+      [ideals and congruences](16-associative-rings/22-semiring-ideals) no longer determine
+      each other.
+16Zxx:
+  title: Computational aspects of associative rings
+  topics: MSC2020 subjects
+  description: >-
+    Computation in associative rings, with Gröbner–Shirshov bases: the sub-area 16Zxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computation in associative rings, with Gröbner–Shirshov bases.

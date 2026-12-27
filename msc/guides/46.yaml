@@ -1,0 +1,472 @@
+# The reading guides of the area 46-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+46-XX:
+  title: Functional analysis
+  topics: Banach spaces, Hilbert spaces, and operator algebras
+  description: >-
+    An introduction to functional analysis: Banach and Hilbert spaces, weak topologies,
+    Sobolev spaces, distributions, Banach algebras, and C*-algebras.
+  about:
+    - >-
+      Functional analysis studies vector spaces with a topology and the continuous linear maps
+      between them. A [Banach space](46-functional-analysis/04-normed-spaces) is a complete
+      normed space. The [Hahn–Banach theorem](46-functional-analysis/01-hahn-banach) provides
+      it with enough continuous linear functionals, and the
+      [open mapping theorem](46-functional-analysis/02-baire-principles) and the uniform
+      boundedness principle follow from completeness. A
+      [Hilbert space](46-functional-analysis/20-hilbert-spaces) is a Banach space whose norm
+      comes from an inner product.
+    - >-
+      The spaces of analysis are among them:
+      [Lebesgue spaces](46-functional-analysis/137-lebesgue-spaces),
+      [Sobolev spaces](46-functional-analysis/97-sobolev-spaces), and spaces of
+      [distributions](46-functional-analysis/145-distributions). In a
+      [Banach algebra](46-functional-analysis/21-banach-algebras) vectors can be multiplied,
+      and every element has a spectrum. The
+      [C*-algebras](46-functional-analysis/22-cstar-algebras) are the algebras of operators on
+      a Hilbert space that are closed in the norm and contain the adjoints of their elements,
+      up to isomorphism, and [operator algebras](46Lxx) have a guide of their own.
+46Axx:
+  title: Topological linear spaces and related structures
+  topics: the Hahn–Banach theorem, locally convex spaces, and Choquet theory
+  description: >-
+    Topological vector spaces: the Hahn–Banach theorem, locally convex spaces and their
+    duality, the Krein–Milman theorem, and Choquet theory.
+  about:
+    - >-
+      The [Hahn–Banach theorem](46-functional-analysis/01-hahn-banach) extends linear
+      functionals that are dominated by a sublinear function, and it separates convex sets.
+      The
+      [uniform boundedness principle and the open mapping theorem](46-functional-analysis/02-baire-principles)
+      rest on the Baire category theorem.
+    - >-
+      A [locally convex space](46-functional-analysis/79-locally-convex-spaces) is a
+      topological vector space in which every point has a base of convex neighbourhoods; its
+      topology is given by seminorms. Its [duality](46-functional-analysis/81-dual-pairs) with
+      the space of its continuous linear functionals leads to polars and to the bipolar
+      theorem, and the [barrelled spaces](46-functional-analysis/82-barrelled-spaces) are the
+      locally convex spaces in which the uniform boundedness principle holds.
+    - >-
+      By the Krein–Milman theorem a compact convex set in a locally convex space is generated
+      by its [extreme points](46-functional-analysis/03-extreme-points).
+      [Choquet theory](46-functional-analysis/68-choquet-theory) represents its points by
+      measures that live on the extreme points.
+  start:
+    - heading: The main theorems
+      entries:
+        - entry: 46-functional-analysis/01-hahn-banach
+          text: The Hahn–Banach theorem
+          about: The extension of functionals and the separation of convex sets.
+        - entry: 46-functional-analysis/02-baire-principles
+          text: The open mapping theorem
+          about: Completeness, and the uniform boundedness principle.
+    - heading: Locally convex spaces
+      entries:
+        - entry: 46-functional-analysis/79-locally-convex-spaces
+          text: Seminorms and locally convex spaces
+          about: Topologies given by seminorms.
+        - entry: 46-functional-analysis/81-dual-pairs
+          text: Duality
+          about: Polars and weak topologies.
+        - entry: 46-functional-analysis/82-barrelled-spaces
+          text: Barrelled spaces
+          about: Where the uniform boundedness principle holds.
+    - heading: Convex sets
+      entries:
+        - entry: 46-functional-analysis/03-extreme-points
+          text: Extreme points
+          about: The Krein–Milman theorem.
+        - entry: 46-functional-analysis/68-choquet-theory
+          text: Choquet theory
+          about: Integral representations.
+46Bxx:
+  title: Normed linear spaces and Banach spaces; Banach lattices
+  topics: bases, weak topologies, geometry, and Banach lattices
+  description: >-
+    Banach spaces: duality, weak topologies, reflexivity, bases, the classical spaces,
+    geometry of the norm, and Banach lattices, and where to start.
+  about:
+    - >-
+      A [normed space](46-functional-analysis/04-normed-spaces) is a vector space with a norm,
+      and it is a Banach space if it is complete. On a
+      [finite-dimensional space](46-functional-analysis/06-finite-dimension) all norms are
+      equivalent. The closed unit ball of an infinite-dimensional space is not compact, and
+      [weak topologies](46-functional-analysis/08-weak-topologies) are the remedy: a Banach
+      space is [reflexive](46-functional-analysis/09-reflexivity) if and only if its unit ball
+      is weakly compact.
+    - >-
+      A [Schauder basis](46-functional-analysis/11-schauder-bases) gives every vector a unique
+      expansion as a convergent series, and an
+      [unconditional basis](46-functional-analysis/12-unconditional-bases) one that converges
+      in every order. The [classical spaces](46-functional-analysis/05-classical-spaces)
+      \(c_0\), \(\ell^p\), \(L^p\), and \(C(K)\) are the first examples, and one asks which of
+      them a [general Banach space](46-functional-analysis/14-subspace-structure) contains.
+    - >-
+      The shape of the unit ball is measured by
+      [uniform convexity and smoothness](46-functional-analysis/15-uniform-convexity) and by
+      the [type and the cotype](46-functional-analysis/76-type-cotype-k-convexity) of the
+      space. In a [Banach lattice](46-functional-analysis/70-banach-lattices) the vectors have
+      an order that agrees with the norm.
+  start:
+    - heading: First notions
+      entries:
+        - entry: 46-functional-analysis/04-normed-spaces
+          text: Normed spaces and Banach spaces
+          about: Norms, completeness, and bounded operators.
+        - entry: 46-functional-analysis/05-classical-spaces
+          text: The classical spaces
+          about: Spaces of sequences and of functions.
+        - entry: 46-functional-analysis/07-duality
+          text: Dual spaces and adjoint operators
+          about: The duals of the classical spaces.
+        - entry: 46-functional-analysis/08-weak-topologies
+          text: Weak and weak* topologies
+          about: Compactness of the unit ball in a coarser topology.
+        - entry: 46-functional-analysis/09-reflexivity
+          text: Reflexivity and weak compactness
+          about: The spaces that are their own biduals.
+    - heading: Bases and subspaces
+      entries:
+        - entry: 46-functional-analysis/11-schauder-bases
+          text: Schauder bases
+          about: Unique expansions as series.
+        - entry: 46-functional-analysis/12-unconditional-bases
+          text: Unconditional bases
+          about: Series that converge in every order.
+        - entry: 46-functional-analysis/14-subspace-structure
+          text: Subspaces of Banach spaces
+          about: Which spaces a Banach space must contain.
+    - heading: Geometry and order
+      entries:
+        - entry: 46-functional-analysis/15-uniform-convexity
+          text: Uniform convexity
+          about: The roundness of the unit ball.
+        - entry: 46-functional-analysis/76-type-cotype-k-convexity
+          text: Type and cotype
+          about: The size of random signed sums.
+        - entry: 46-functional-analysis/70-banach-lattices
+          text: Banach lattices
+          about: Banach spaces with a compatible order.
+46Cxx:
+  title: Inner product spaces and their generalizations, Hilbert spaces
+  topics: Hilbert spaces and orthonormal bases
+  description: >-
+    Inner product spaces: Hilbert spaces, nearest points, orthogonal projections, orthonormal
+    bases, and finite-dimensional inner product spaces.
+  about:
+    - >-
+      A [Hilbert space](46-functional-analysis/20-hilbert-spaces) is a Banach space whose norm
+      comes from an inner product. Every closed convex set in it has a nearest point to each
+      vector, and this gives orthogonal projections and complements.
+      [Finite-dimensional inner product spaces](46-functional-analysis/84-finite-dimensional-inner-product-spaces)
+      are on a page of their own.
+    - >-
+      This sub-area is also for operator ranges, characterizations of Hilbert spaces, spaces
+      with an indefinite inner product, and generalizations of inner products.
+46Exx:
+  title: Linear function spaces and their duals
+  topics: Lebesgue spaces, Sobolev spaces, and vector-valued functions
+  description: >-
+    Function spaces: Lebesgue and Hölder spaces, Sobolev spaces with their inequalities,
+    embeddings, and traces, and the Bochner integral, and where to start.
+  about:
+    - >-
+      The [Lebesgue space](46-functional-analysis/137-lebesgue-spaces) \(L^p\) consists of the
+      functions whose \(p\)th power is integrable, and the
+      [Hölder spaces](46-functional-analysis/136-holder-spaces) measure how fast a function
+      can change. A
+      [reproducing kernel Hilbert space](46-functional-analysis/83-reproducing-kernels) is a
+      Hilbert space of functions in which evaluation at a point is continuous.
+    - >-
+      The [Sobolev space](46-functional-analysis/97-sobolev-spaces) \(W^{1,p}(\Omega)\)
+      consists of the functions in \(L^p(\Omega)\) whose weak derivatives are in
+      \(L^p(\Omega)\). By the
+      [Sobolev inequalities](46-functional-analysis/98-sobolev-inequalities) such a function
+      on the whole space \(\mathbb{R}^n\) is integrable to a greater power if \(p<n\), and by
+      [Morrey's inequality](46-functional-analysis/99-morrey-inequality) it is continuous if
+      \(p>n\). On a bounded
+      [Lipschitz domain](46-functional-analysis/101-sobolev-lipschitz-domains) the same is
+      true, and the functions have
+      [traces](46-functional-analysis/102-traces-sobolev-functions).
+    - >-
+      The [Bochner integral](46-functional-analysis/118-bochner-integral) extends the Lebesgue
+      integral to functions with values in a Banach space, and is used for equations that
+      contain the time.
+  start:
+    - heading: Spaces of functions
+      entries:
+        - entry: 46-functional-analysis/137-lebesgue-spaces
+          text: Lebesgue spaces
+          about: Functions with an integrable power.
+        - entry: 46-functional-analysis/136-holder-spaces
+          text: Hölder spaces
+          about: Functions with a bound on their increments.
+        - entry: 46-functional-analysis/83-reproducing-kernels
+          text: Reproducing kernel Hilbert spaces
+          about: Hilbert spaces in which functions have values.
+    - heading: Sobolev spaces
+      entries:
+        - entry: 46-functional-analysis/97-sobolev-spaces
+          text: Sobolev spaces
+          about: Functions with weak derivatives.
+        - entry: 46-functional-analysis/98-sobolev-inequalities
+          text: Sobolev inequalities
+          about: Derivatives exchanged for integrability.
+        - entry: 46-functional-analysis/99-morrey-inequality
+          text: Morrey's inequality
+          about: Derivatives exchanged for continuity.
+        - entry: 46-functional-analysis/102-traces-sobolev-functions
+          text: Traces
+          about: The boundary values of Sobolev functions.
+    - heading: Functions of time
+      entries:
+        - entry: 46-functional-analysis/118-bochner-integral
+          text: The Bochner integral
+          about: Integrals with values in a Banach space.
+        - entry: 46-functional-analysis/120-aubin-lions-lemma
+          text: The Aubin–Lions lemma
+          about: Compactness for functions of time.
+46Fxx:
+  title: Distributions, generalized functions, distribution spaces
+  topics: distributions and tempered distributions
+  description: >-
+    Distributions: test functions, operations and supports, the Schwartz kernel theorem, and
+    the Fourier transform of tempered distributions.
+  about:
+    - >-
+      A [test function](46-functional-analysis/144-test-functions) is an infinitely
+      differentiable function with compact support, and a
+      [distribution](46-functional-analysis/145-distributions) is a continuous linear
+      functional on the space of the test functions. Every distribution can be differentiated,
+      and it has a [support](46-functional-analysis/146-supports-of-distributions), though it
+      has no values at points. By the
+      [Schwartz kernel theorem](46-functional-analysis/147-schwartz-kernel-theorem) the
+      distributions on a product give all continuous linear maps from test functions to
+      distributions.
+    - >-
+      The
+      [tempered distributions](46-functional-analysis/148-structure-tempered-distributions)
+      satisfy a condition of growth at infinity, and the
+      [Fourier transform](46-functional-analysis/115-fourier-tempered-distributions) extends
+      to them. It turns derivatives into multiplications with polynomials.
+    - >-
+      This sub-area is also for ultradistributions, hyperfunctions, boundary values of
+      analytic functions, distributions in infinite dimensions, and generalized functions for
+      nonlinear analysis.
+  start:
+    - heading: Distributions
+      entries:
+        - entry: 46-functional-analysis/144-test-functions
+          text: Test functions
+          about: Smooth functions with compact support, and their topology.
+        - entry: 46-functional-analysis/145-distributions
+          text: Distributions
+          about: Functions and measures as functionals, and their derivatives.
+        - entry: 46-functional-analysis/146-supports-of-distributions
+          text: Supports of distributions
+          about: Where a distribution is not zero, and where it is not smooth.
+        - entry: 46-functional-analysis/147-schwartz-kernel-theorem
+          text: The Schwartz kernel theorem
+          about: Operators on test functions as distributions on a product.
+    - heading: Fourier transform
+      entries:
+        - entry: 46-functional-analysis/115-fourier-tempered-distributions
+          text: The Fourier transform
+          about: From integrable functions to tempered distributions.
+        - entry: 46-functional-analysis/148-structure-tempered-distributions
+          text: Tempered distributions
+          about: Their form as derivatives of continuous functions.
+46Gxx:
+  title: Measures, integration, derivative, holomorphy (all involving infinite-dimensional spaces)
+  topics: multilinear maps and derivatives
+  description: >-
+    Multilinear maps and derivatives between normed spaces: bounded multilinear and
+    alternating maps, currying, and derivatives of bi-Lipschitz maps.
+  about:
+    - >-
+      A [multilinear map](46-functional-analysis/131-bounded-multilinear-maps) between normed
+      spaces is continuous if and only if it is bounded on the product of the unit balls.
+      [Currying](46-functional-analysis/132-multilinear-currying) regards a map of several
+      variables as a map whose values are maps of the remaining ones. Its
+      [derivative](46-functional-analysis/133-derivatives-multilinear-maps) and the
+      [bounded alternating maps](46-functional-analysis/134-bounded-alternating-maps) have
+      pages of their own.
+    - >-
+      The derivative of a
+      [bi-Lipschitz bijection](46-functional-analysis/64-bilipschitz-derivatives) is
+      invertible wherever it exists, in finite dimensions. In infinite dimensions it is still
+      injective with closed range, but it need not be onto.
+    - >-
+      This sub-area is also for vector-valued measures, integration on linear spaces, lifting
+      theory, and holomorphy in infinite dimensions.
+46Hxx:
+  title: Topological algebras, normed rings and algebras, Banach algebras
+  topics: Banach algebras and the spectrum
+  description: >-
+    Banach algebras: the spectrum, the spectral radius, ideals and characters, the
+    Gelfand–Mazur theorem, and the exponential function.
+  about:
+    - >-
+      The [spectrum](46-functional-analysis/21-banach-algebras) of an element of a Banach
+      algebra plays the role of the set of the eigenvalues of a matrix, and it is never empty
+      in a complex Banach algebra. The numbers \(\|a^n\|^{1/n}\)
+      [converge](46-functional-analysis/93-gelfand-radius), and their limit is linked with the
+      size of the spectrum. By the
+      [Gelfand–Mazur theorem](46-functional-analysis/96-gelfand-mazur) the complex numbers are
+      the only complex Banach algebra in which every nonzero element is invertible.
+    - >-
+      The [ideals and characters](46-functional-analysis/92-ideals-characters-banach-algebras)
+      of a Banach algebra have topological properties that follow from algebraic ones. The
+      spectrum depends on the algebra, and it can be larger in a
+      [closed subalgebra](46-functional-analysis/94-spectra-closed-subalgebras). The
+      [exponential function](46-functional-analysis/95-exponential-banach-algebras) turns sums
+      of commuting elements into products.
+    - >-
+      This sub-area is also for representations of topological algebras, Banach modules,
+      functional calculus, topological algebras of operators, and automatic continuity.
+  start:
+    - heading: The spectrum
+      entries:
+        - entry: 46-functional-analysis/90-spectra-in-algebras
+          text: Spectra in algebras
+          about: What holds in every algebra with unit over a field.
+        - entry: 46-functional-analysis/21-banach-algebras
+          text: Banach algebras
+          about: The spectrum of an element, and the Gelfand transform.
+        - entry: 46-functional-analysis/93-gelfand-radius
+          text: The Gelfand radius
+          about: The limit of the numbers \(\|a^n\|^{1/n}\).
+        - entry: 46-functional-analysis/94-spectra-closed-subalgebras
+          text: Closed subalgebras
+          about: How the spectrum changes in a smaller algebra.
+    - heading: Structure
+      entries:
+        - entry: 46-functional-analysis/91-unitisation-quasi-spectrum
+          text: Unitisation
+          about: How an algebra without a unit is given one.
+        - entry: 46-functional-analysis/92-ideals-characters-banach-algebras
+          text: Ideals and characters
+          about: Closed maximal ideals, and characters that are continuous by themselves.
+        - entry: 46-functional-analysis/95-exponential-banach-algebras
+          text: The exponential function
+          about: Sums of commuting elements become products.
+        - entry: 46-functional-analysis/96-gelfand-mazur
+          text: The Gelfand–Mazur theorem
+          about: Banach algebras in which one can divide.
+46Jxx:
+  title: Commutative Banach algebras and commutative topological algebras
+  topics: MSC2020 subjects
+  description: >-
+    Commutative Banach algebras and commutative topological algebras: the sub-area 46Jxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for commutative Banach algebras and commutative topological algebras:
+      function algebras, algebras of differentiable and analytic functions, ideals,
+      representations, and radical algebras.
+    - >-
+      [Ideals and characters](46-functional-analysis/92-ideals-characters-banach-algebras) of
+      Banach algebras are treated in the sub-area [46Hxx](46Hxx).
+46Kxx:
+  title: Topological (rings and) algebras with an involution
+  topics: MSC2020 subjects
+  description: >-
+    Topological (rings and) algebras with an involution: the sub-area 46Kxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for topological algebras with an involution: general theory,
+      representations, Hilbert algebras, and nonselfadjoint subalgebras.
+    - >-
+      The C*-algebras have a sub-area of their own, [46Lxx](46Lxx).
+46Lxx:
+  title: Operator algebras
+  topics: C*-algebras and von Neumann algebras
+  description: >-
+    An introduction to operator algebras: what C*-algebras and von Neumann algebras are,
+    how they differ, and where to start reading, with definitions and proofs.
+  about:
+    - >-
+      The operator algebras of this subject are algebras of bounded operators on a Hilbert
+      space that contain the adjoint of each of their elements. There are two main kinds.
+      A C*-algebra of operators is closed in the norm; a von Neumann algebra contains the
+      identity and is closed in the weak operator topology, so it is also a C*-algebra.
+    - >-
+      C*-algebras can be defined without a Hilbert space, by the C*-identity
+      \(\|a^*a\|=\|a\|^2\), and every one of them is isomorphic to an algebra of operators.
+      The commutative ones are the algebras \(C_0(X)\) of continuous functions.
+      [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
+      of a C*-algebra connects the two theories.
+  start:
+    - heading: C*-algebras
+      entries:
+        - entry: 46-functional-analysis/22-cstar-algebras
+          text: C*-algebras and the C*-identity
+          about: The definition, and the first examples, algebras of operators and of continuous functions.
+        - entry: 46-functional-analysis/23-commutative
+          text: Commutative C*-algebras and the functional calculus
+          about: Commutative C*-algebras as algebras of functions, and continuous functions of a normal element.
+        - entry: 46-functional-analysis/29-states
+          text: States and the Gelfand–Naimark–Segal construction
+          about: Why every C*-algebra is an algebra of operators on a Hilbert space.
+        - entry: 46-functional-analysis/41-af-algebras
+          text: AF algebras and their classification
+          about: Limits of finite-dimensional C*-algebras, Bratteli diagrams, and Elliott's theorem.
+    - heading: Von Neumann algebras
+      entries:
+        - entry: 46-functional-analysis/27-von-neumann
+          text: Von Neumann algebras and the double commutant theorem
+          about: The weak and strong operator topologies, the definition, and the density theorems.
+        - entry: 46-functional-analysis/30-spectral-theorem
+          text: The spectral theorem and the Borel functional calculus
+          about: Normal operators as integrals against projection-valued measures.
+        - entry: 46-functional-analysis/35-type-classification
+          text: The types I, II, and III of von Neumann algebras
+          about: The classification by types, from the comparison of projections.
+        - entry: 46-functional-analysis/39-factors
+          text: Examples of factors
+          about: Factors from groups and their actions, and the hyperfinite factor of type II₁.
+46Mxx:
+  title: Methods of category theory in functional analysis
+  topics: normed chain complexes
+  description: >-
+    Methods of category theory in functional analysis: normed chain complexes and the
+    seminorms of their homology.
+  about:
+    - >-
+      A [normed chain complex](46-functional-analysis/127-normed-chain-complexes) is a chain
+      complex of normed spaces with bounded differentials, and its homology carries a
+      seminorm.
+    - >-
+      This sub-area is for tensor products, ultraproducts, projective and injective objects,
+      homological methods, and inductive and projective limits in functional analysis.
+46Nxx:
+  title: Miscellaneous applications of functional analysis
+  topics: MSC2020 subjects
+  description: >-
+    Miscellaneous applications of functional analysis: the sub-area 46Nxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for applications of functional analysis in optimization, differential
+      and integral equations, probability theory, numerical analysis, quantum and statistical
+      physics, and biology.
+46Sxx:
+  title: Other (nonclassical) types of functional analysis
+  topics: MSC2020 subjects
+  description: >-
+    Other (nonclassical) types of functional analysis: the sub-area 46Sxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for other types of functional analysis: quaternionic, non-Archimedean,
+      nonstandard, constructive, and fuzzy functional analysis, and analysis on superspaces.
+46Txx:
+  title: Nonlinear functional analysis
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear functional analysis: the sub-area 46Txx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonlinear functional analysis: infinite-dimensional manifolds and
+      manifolds of mappings, measures and integrals on manifolds, and differentiable and
+      holomorphic maps.

@@ -5,60 +5,30 @@ description: "Topological and Polish groups, locally compact groups, Pontryagin 
 (sec-about-topological-groups)=
 # Topological groups, Lie groups
 
-This area of [ModernMath](#sec-modernmath) is the area 22-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat topological groups: their
-general theory, without assuming them metrizable; Polish groups, the
-topological groups whose topology is separable and completely metrizable, and
-their main classes; locally compact groups, Pontryagin duality, and
-categories of topological abelian groups; unitary representations of locally
-compact groups and Moore groups; topological groupoids and their
-cohomology; semigroups of ultrafilters; increasing unions of groups, free Boolean groups, and Bohr compactifications; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
-begin with F; items that already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 22-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/22-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with F; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its
-sub-areas and subjects. *22Axx Topological and differentiable algebraic systems* covers
-[group topologies and the neighbourhoods of the identity](#sec-topological-groups),
-[subgroups, quotients, products, inverse limits, the isomorphism theorems, and short exact sequences](#sec-subgroups-quotients-products),
-[separation](#sec-separation), where a $T_0$ group turns out to be completely regular,
-[the connected component and its relatives](#sec-connectedness), the
-[left, right, two-sided, and Roelcke uniformities and uniform groups](#sec-group-uniformities),
-the [Raikov and Weil completions](#sec-group-completions), and the
-[groups of units](#sec-groups-of-units) of topological rings, with the general and special
-linear groups. It then turns to [Polish groups and their metrics](#sec-polish-groups),
-[subgroups, quotients, and homomorphisms](#sec-subgroups-quotients), and
-[universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
-turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
-[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It treats increasing unions of groups and
-[the groups whose topology is determined by a sequence of compact sets](#sec-k-omega-groups),
-[free Boolean topological groups](#sec-free-boolean-groups), the
-[Bohr compactification](#sec-bohr-compactification) with the minimally almost periodic groups, and the
-idempotents of compact semigroups and the
-[semigroup of the ultrafilters on a semigroup](#sec-ultrafilter-semigroups). It ends with
-[topological groupoids and their continuous cohomology](#sec-topological-groupoids), the
-[cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
-[exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
-groupoids. *22Bxx Locally compact abelian groups (LCA groups)* treats
-[the group of real numbers modulo a period](#sec-circle-group), which is isomorphic to the circle group, with its dense
-subgroups, and [Pontryagin duality](#sec-pontryagin-duality), and shows that
-[the Hausdorff, the locally compact, and the Polish abelian groups](#sec-categories-abelian-groups)
-form quasi-abelian categories that are not abelian, with many thick subcategories, Pontryagin
-duality as an equivalence, and the known projective and injective objects. *22Dxx Locally compact
-groups and their algebras* treats
-[locally compact groups, the open mapping theorem, and Haar
-measure](#sec-locally-compact-groups),
-[van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig),
-[locally compact Polish groups](#sec-locally-compact),
-[unitary representations,
-group C*-algebras, and the dual of a locally compact group](#sec-unitary-duals),
-and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
-finite-dimensional. It also determines
-[the pairs of Fell and Pedersen
-ranks of Moore groups](#sec-ranks-moore-groups). *22Fxx
-Noncompact transformation groups* treats the
-[properly discontinuous actions](#sec-properly-discontinuous-actions) of discrete groups, such
-as those of the discrete subgroups of a locally compact group on its quotients by compact
-subgroups, and the covering maps that they give.
+* [22Axx Topological and differentiable algebraic systems](https://modernmath.com/msc/22Axx/):
+  topological groups with their subgroups, quotients, uniformities, and completions;
+  Polish groups and their classes, non-Archimedean, TSI, CLI, and abelian; free Boolean
+  groups and the Bohr compactification; semigroups of ultrafilters; and topological
+  groupoids.
+* [22Bxx Locally compact abelian groups (LCA groups)](https://modernmath.com/msc/22Bxx/):
+  the circle group, Pontryagin duality, and categories of abelian topological groups.
+* [22Cxx Compact groups](https://modernmath.com/msc/22Cxx/).
+* [22Dxx Locally compact groups and their algebras](https://modernmath.com/msc/22Dxx/):
+  locally compact groups, the totally disconnected ones with van Dantzig's theorem,
+  locally compact Polish groups, unitary representations and the unitary dual, and Moore
+  groups with their ranks.
+* [22Exx Lie groups](https://modernmath.com/msc/22Exx/): structure and Lie algebras,
+  representations and analysis, over the real, complex, and local fields and over adèle
+  rings, discrete subgroups, and infinite-dimensional Lie groups.
+* [22Fxx Noncompact transformation groups](https://modernmath.com/msc/22Fxx/): properly
+  discontinuous actions.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and

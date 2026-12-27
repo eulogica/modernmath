@@ -1382,8 +1382,9 @@ def main():
         return "".join(out)
 
     def certificate_row(label):
-        """The line under a statement whose own Lean proof has a certificate that is not
-        stale (a stale one is shown only on the tag page)."""
+        """The line under a statement whose own Lean proof has a current certificate:
+        authenticated at this build, not stale and consistent with the repository (any
+        other is shown only on the tag page, with the reasons)."""
         return (f'<b>Certificate</b> {html.escape(formal.certificate_phrase(CERTS[label]))}'
                 f' · <a href="tag/{items[label]["tag"]}.html#certificate">details</a>')
 
@@ -1432,10 +1433,30 @@ def main():
                        + ' proved, not that ' + ("it says" if n == 1 else "they say")
                        + ' what the result says. Until a person has, the result keeps the flag '
                        'that its sources give it.</p>')
+        prov = c.get("provenance") or {}
+        if c["authenticated"]:
+            out.append('<p><b>Provenance.</b> When this site was built, the signed provenance of the '
+                       'certificate was verified (<code>gh attestation verify</code>): GitHub signed '
+                       'exactly this file, as <code>'
+                       + html.escape(prov.get("subject", "")) + '</code>, for the workflow certify.yml '
+                       f'on the branch main at commit {html.escape(at[:7])}, run on GitHub\'s machines '
+                       f'(<a href="{html.escape(prov.get("run", ""))}">the signing run</a>). This says '
+                       'who issued the certificate, not that the proof is correct: that is the '
+                       'comparison below, which anyone can run again.</p>')
+        else:
+            out.append('<p class="stale"><b>Provenance not verified.</b> When this site was built, '
+                       'the signed provenance of this certificate could not be verified, so it counts '
+                       'for nothing on this site.</p>')
+        if not c["stale"] and not c["consistent"]:
+            out.append('<p class="stale"><b>Inconsistent.</b> The certificate does not agree with the '
+                       'repository (its tag, declarations, statements, coverage or configuration), so '
+                       'it counts for nothing.</p>')
         if c["stale"]:
-            why = (("these files have changed: " + ", ".join(
-                        f"<code>{html.escape(f.removeprefix('formal/lean/'))}</code>" for f in c["changed"]))
-                   if c["changed"] else "ModernMath has moved to another commit of Mathlib")
+            why = "; ".join(
+                (["these files have changed: " + ", ".join(
+                    f"<code>{html.escape(f.removeprefix('formal/lean/'))}</code>" for f in c["changed"])]
+                 if c["changed"] else [])
+                + [html.escape(d) + " has changed" for d in c.get("drift", [])])
             out.append(f'<p class="stale"><b>Stale.</b> Since the certificate was issued, {why}. It is '
                        'kept for the record and counts for nothing until the workflow issues a new '
                        'one.</p>')
@@ -1455,13 +1476,19 @@ def main():
                    f'<a href="{REPO}/fork">fork ModernMath</a> on GitHub, enable Actions in the fork, and '
                    f'run its workflow <a href="{REPO}/blob/main/.github/workflows/recheck.yml">Check a '
                    f'certificate again</a> with the tag {html.escape(items[label]["tag"])}: on GitHub\'s '
-                   'machines, under your account, it checks the signature, checks out the files at '
-                   f'commit {html.escape(at[:7])}, and runs the comparison again. To check only that '
-                   'this repository\'s workflow issued it, download it and run <code>gh attestation '
-                   f'verify {html.escape(name)} --repo eulogica/modernmath</code>. To check the proof on '
+                   'machines, under your account, it verifies the tag, declarations, authenticated '
+                   f'commit {html.escape(at[:7])}, dependency pins and comparator report. An optional '
+                   'formal-data commit selects an issuance and a SHA-256 pins the bytes. This checks Lean proofs, not human '
+                   'review of their meaning. To check provenance alone, download it and run '
+                   f'<code>gh attestation verify {html.escape(name)} --repo eulogica/modernmath '
+                   '--signer-workflow eulogica/modernmath/.github/workflows/certify.yml '
+                   f'--source-ref refs/heads/main --source-digest {html.escape(at)} '
+                   f'--signer-digest {html.escape(at)} --deny-self-hosted-runners</code>. '
+                   'To check the proof on '
                    'a Linux computer with bubblewrap, the sandbox of lake comparator, clone ModernMath '
                    f'at commit {html.escape(at[:7])} and, in <code>formal/lean</code>, run <code>lake '
-                   'update</code>, <code>lake exe cache get</code>, and <code>lake comparator --config '
+                   'exe cache get</code> (first <code>lake update</code> only if that commit has no '
+                   '<code>lake-manifest.json</code>), and <code>lake comparator --config '
                    f'comparator/{html.escape(c.get("entry", ""))}.json --paranoid</code>. '
                    '<a href="formalisation.html#certificates">About the certificates</a>.</p>')
         return '<div class="formal certificate">' + "".join(out) + "</div>"
@@ -1853,15 +1880,18 @@ def main():
         m = n + len(c.get("not_yet_proved") or [])
         coverage = "full" if c.get("coverage") == "full" else f"part ({n} of {m})"
         review = "reviewed" if c["reviewed"] else "not yet reviewed"
+        provenance = "verified at build" if c["authenticated"] else "not verified"
         state = (f'{html.escape(c.get("issued", "")[:10])}'
-                 + (' <span class="lean-flag review-none">stale</span>' if c["stale"] else ""))
+                 + (' <span class="lean-flag review-none">stale</span>' if c["stale"] else "")
+                 + (' <span class="lean-flag review-none">inconsistent</span>'
+                    if not c["stale"] and not c["consistent"] else ""))
         cert_rows.append(
             f'<tr><td><a href="tag/{items[label]["tag"]}.html#certificate">{items[label]["tag"]}</a></td>'
-            f'<td>{html.escape(name_of(label))}</td><td>{coverage}</td><td>{review}</td>'
-            f'<td>{state}</td></tr>')
+            f'<td>{html.escape(name_of(label))}</td><td>{provenance}</td><td>{coverage}</td>'
+            f'<td>{review}</td><td>{state}</td></tr>')
     cert_table = scroll_box(
-        '<table class="tag-index cert-table"><thead><tr><th>Tag</th><th>Statement</th><th>Lean statements '
-        'proved</th><th>Review by a person</th><th>Issued</th></tr></thead><tbody>'
+        '<table class="tag-index cert-table"><thead><tr><th>Tag</th><th>Statement</th><th>Signed provenance</th>'
+        '<th>Lean statements proved</th><th>Review by a person</th><th>Issued</th></tr></thead><tbody>'
         + "".join(cert_rows) + '</tbody></table>') if cert_rows else '<p>None yet.</p>'
     # ModernMath's own Lean code: every declaration of formal/lean/ModernMath, with its
     # review by a person and its way upstream (formal/LEDGER.md, formal/upstream.yaml).
@@ -1927,11 +1957,15 @@ def main():
         f'with the workflow <a href="{REPO}/blob/main/.github/workflows/recheck.yml">Check a '
         'certificate again</a> run from a fork of ModernMath on GitHub. A certificate makes the '
         'result <span class="status-badge '
-        'st-certified">Certified</span> once it covers all the Lean statements of the result and a '
-        'person has read them against the encyclopaedia (formal/reviews.yaml). When its Lean '
-        'files change, or ModernMath moves to another commit of Mathlib, a certificate is '
-        '<span class="lean-flag review-none">stale</span> and counts for nothing until the '
-        'workflow issues a new one.</p>' + cert_table +
+        'st-certified">Certified</span> once it covers all the Lean statements of the result, a '
+        'person has read them against the encyclopaedia (formal/reviews.yaml), its signed '
+        'provenance is verified when the site is built, and it agrees with the repository (its '
+        'tag, declarations, statements and configuration). These are separate facts, shown '
+        'separately: the provenance says who issued it, the comparison that the proofs prove the '
+        'Lean statements, the coverage how many of them, and the review whether they say what the '
+        'result says. When its Lean files, the Lean toolchain or the pins of Mathlib or Tau Ceti '
+        'change, a certificate is <span class="lean-flag review-none">stale</span> and counts for '
+        'nothing until the workflow issues a new one.</p>' + cert_table +
         '<h2 id="provenance">Where the Lean code comes from</h2>'
         '<p>Every declaration of Lean code shown on these pages carries a flag that says where '
         'it comes from.</p>'
@@ -2120,7 +2154,7 @@ def main():
         if lean:
             rows.append(lean_row(label))
             code = lean_code_details(label)
-        cert = label in CERTS and not CERTS[label]["stale"]
+        cert = label in CERTS and CERTS[label]["current"]
         if cert:
             rows.append(certificate_row(label))
         rows.append(" · ".join(last))

@@ -1,0 +1,245 @@
+# The reading guides of the area 37-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+37-XX:
+  title: Dynamical systems and ergodic theory
+  topics: flows, universal minimal flows, and extreme amenability
+  description: >-
+    An introduction to dynamical systems: flows, minimal flows, extreme amenability,
+    measure-preserving actions, entropy, and recurrence.
+  about:
+    - >-
+      Topological dynamics studies the continuous actions of topological groups on compact
+      spaces, which are called [flows](37-dynamical-systems/02-flows). A
+      [minimal flow](37-dynamical-systems/03-minimal-flows) has no smaller subflow, and every
+      topological group has a
+      [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow) that maps onto
+      all others. If it is a single point, the group is
+      [extremely amenable](37-dynamical-systems/06-extreme-amenability): each of its flows has
+      a fixed point.
+    - >-
+      Ergodic theory studies the maps and the group actions that preserve a measure. If the
+      measure is finite, almost every point of a set
+      [returns to it](37-dynamical-systems/26-conservative-maps) infinitely often. The actions
+      are [classified](37-dynamical-systems/01-measure-preserving-classification) up to
+      conjugacy and orbit equivalence. The
+      [topological entropy](37-dynamical-systems/24-topological-entropy) of a map measures the
+      exponential growth of the number of orbits that can be told apart.
+37Axx:
+  title: Ergodic theory
+  topics: recurrence, ergodic maps, and measure-preserving actions
+  description: >-
+    Ergodic theory: measure-preserving maps, the Poincaré recurrence theorem, ergodic maps,
+    and the classification of measure-preserving actions.
+  about:
+    - >-
+      Ergodic theory studies the maps that
+      [preserve a measure](37-dynamical-systems/25-measure-preserving-maps): the preimage of
+      every measurable set has the same measure as the set. If the measure is finite, almost
+      every point of a set returns to it infinitely often, by the
+      [Poincaré recurrence theorem](37-dynamical-systems/26-conservative-maps). A
+      measure-preserving map is [ergodic](37-dynamical-systems/27-ergodic-maps) if the space
+      cannot be divided into two invariant sets of positive measure.
+    - >-
+      The
+      [classification of measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
+      of a group is up to conjugacy or, more coarsely, up to orbit equivalence. Some classes
+      have concrete invariants, and Borel reducibility measures the complexity of the others.
+    - >-
+      This sub-area is also for homogeneous flows, cocycles, mixing, ergodic theorems,
+      entropy, and the relations of ergodic theory with number theory, probability theory, and
+      operator algebras.
+37Bxx:
+  title: Topological dynamics
+  topics: minimal flows, extreme amenability, and entropy
+  description: >-
+    Topological dynamics: minimal flows, universal minimal flows, extreme amenability, the KPT
+    correspondence, subshifts, and entropy, and where to start.
+  about:
+    - >-
+      A [flow](37-dynamical-systems/02-flows) is a continuous action of a topological group on
+      a compact space, and it is [minimal](37-dynamical-systems/03-minimal-flows) if every
+      orbit is dense. Every topological group has a largest flow with a distinguished point of
+      dense orbit, its [greatest ambit](37-dynamical-systems/04-greatest-ambit), and in it
+      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow).
+    - >-
+      For a locally compact group the universal minimal flow is large, since the group acts on
+      it freely, by [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can
+      be a point, and then the group is
+      [extremely amenable](37-dynamical-systems/06-extreme-amenability). By the
+      [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
+      automorphism group of a countable homogeneous structure is extremely amenable exactly
+      when its finite substructures have the Ramsey property.
+    - >-
+      Other pages treat [subshifts](37-dynamical-systems/23-subshift-conjugacy), the closed
+      invariant sets of sequences of symbols,
+      [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
+      matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
+      the orbits of lattice actions, sets of
+      [recurrence](37-dynamical-systems/36-bohr-recurrence), and
+      [topological entropy](37-dynamical-systems/24-topological-entropy).
+  start:
+    - heading: Flows and minimal flows
+      entries:
+        - entry: 37-dynamical-systems/02-flows
+          text: Flows
+          about: The objects and the morphisms of topological dynamics.
+        - entry: 37-dynamical-systems/03-minimal-flows
+          text: Minimal flows
+          about: The flows without smaller subflows.
+        - entry: 37-dynamical-systems/04-greatest-ambit
+          text: The greatest ambit
+          about: The largest flow with a point of dense orbit.
+        - entry: 37-dynamical-systems/05-universal-minimal-flow
+          text: The universal minimal flow
+          about: The minimal flow that maps onto all others.
+    - heading: Extreme amenability and Ramsey theory
+      entries:
+        - entry: 37-dynamical-systems/06-extreme-amenability
+          text: Extreme amenability
+          about: Groups whose flows all have fixed points.
+        - entry: 37-dynamical-systems/07-veech
+          text: Veech's theorem
+          about: Locally compact groups act freely on some flow.
+        - entry: 37-dynamical-systems/11-kpt
+          text: The Kechris–Pestov–Todorcevic correspondence
+          about: Extreme amenability and the Ramsey property.
+        - entry: 37-dynamical-systems/19-ea-catalogue
+          text: Extremely amenable groups
+          about: A catalogue.
+    - heading: Symbolic dynamics and entropy
+      entries:
+        - entry: 37-dynamical-systems/23-subshift-conjugacy
+          text: Topological conjugacy of subshifts
+          about: Its complexity as an equivalence relation.
+        - entry: 37-dynamical-systems/24-topological-entropy
+          text: Topological entropy
+          about: The growth of the number of orbits.
+37Cxx:
+  title: "Smooth dynamical systems: general theory"
+  topics: fixed points and periodic points
+  description: >-
+    Smooth dynamical systems in ModernMath: the elementary theory of fixed points and periodic
+    points of maps.
+  about:
+    - >-
+      A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
+      iterate of the map returns it to itself, and fixed when the map itself does.
+    - >-
+      This sub-area is for smooth maps and flows: conjugacy and classification, structural
+      stability, homoclinic orbits, transfer operators, smooth ergodic theory, attractors,
+      stability, equivariant systems, and actions of other groups.
+37Dxx:
+  title: Dynamical systems with hyperbolic behavior
+  topics: MSC2020 subjects
+  description: >-
+    Dynamical systems with hyperbolic behavior: the sub-area 37Dxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for systems with hyperbolic behaviour: hyperbolic sets, invariant
+      manifolds, uniformly, nonuniformly, and partially hyperbolic systems, thermodynamic
+      formalism, geodesic flows, and strange attractors.
+37Exx:
+  title: Low-dimensional dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Low-dimensional dynamical systems: the sub-area 37Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for dynamical systems of low dimension: maps of the interval, the
+      circle, and trees, periodic orbits, renormalization, homeomorphisms and flows of
+      surfaces, twist maps, and rotation numbers.
+37Fxx:
+  title: Dynamical systems over complex numbers
+  topics: Julia sets, rational maps, and the Mandelbrot set
+  description: >-
+    The iteration of rational maps, Julia sets, and the Mandelbrot set: the sub-area 37Fxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for holomorphic dynamical systems: the iteration of polynomials and
+      rational maps, Fatou and Julia sets, the Mandelbrot set, renormalization, quasiconformal
+      methods, and Kleinian groups as dynamical systems.
+37Gxx:
+  title: Local and nonlocal bifurcation theory for dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Local and nonlocal bifurcation theory for dynamical systems: the sub-area 37Gxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for bifurcation theory for dynamical systems: normal forms,
+      bifurcations of singular points, limit cycles, and attractors, and symmetries.
+37Hxx:
+  title: Random dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Random dynamical systems: generation, random iteration, Lyapunov exponents, bifurcation,
+    and stability: the sub-area 37Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for random dynamical systems: generation, random iteration, Lyapunov
+      exponents, bifurcation, and stability.
+37Jxx:
+  title: Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems
+  topics: Hamiltonian systems, integrability, and symplectic maps
+  description: >-
+    Hamiltonian systems, symplectic maps, and complete integrability: the sub-area 37Jxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Hamiltonian and Lagrangian systems of finite dimension: symplectic
+      maps, fixed and periodic points, bifurcation, stability, complete integrability and
+      obstructions to it, and relations with algebra and geometry.
+37Kxx:
+  title: Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems
+  topics: MSC2020 subjects
+  description: >-
+    Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems: the
+    sub-area 37Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Hamiltonian and Lagrangian systems of infinite dimension:
+      integrable hierarchies, inverse scattering, solitons, and relations with algebraic
+      geometry and Lie algebras.
+37Lxx:
+  title: Infinite-dimensional dissipative dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Infinite-dimensional dissipative dynamical systems: the sub-area 37Lxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for dissipative systems of infinite dimension: nonlinear semigroups,
+      bifurcation, stability, inertial manifolds, attractors and their dimensions, invariant
+      measures, and lattice dynamics.
+37Mxx:
+  title: Approximation methods and numerical treatment of dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Approximation methods and numerical treatment of dynamical systems: the sub-area 37Mxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the numerical treatment of dynamical systems: simulation, time
+      series, integrators, and the computation of bifurcations, invariant manifolds,
+      attractors, and entropy.
+37Nxx:
+  title: Applications of dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Applications of dynamical systems: the sub-area 37Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of dynamical systems in mechanics, physics,
+      meteorology, biology, numerical analysis, control, and economics.
+37Pxx:
+  title: Arithmetic and non-Archimedean dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Arithmetic and non-Archimedean dynamical systems: the sub-area 37Pxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for arithmetic and non-Archimedean dynamical systems: iteration of
+      rational and analytic maps over number fields, local fields, and finite fields, height
+      functions, periodic points, and Berkovich spaces.

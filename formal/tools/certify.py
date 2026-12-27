@@ -33,6 +33,8 @@ NAMESPACE = re.compile(r"^namespace\s+(\S+)", re.M)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ledger  # noqa: E402
+from certificate_checks import (declarations, dependency_lock, git_head, read_json, reconcile,
+                                require, validate_certificate, validate_report)
 
 
 def sha256(text):
@@ -44,16 +46,10 @@ def module_file(module):
 
 
 def statements(module):
-    """The theorems of a statement file: full name -> (label, statement text)."""
-    text = module_file(module).read_text(encoding="utf-8")
-    ns = NAMESPACE.search(text)
-    prefix = ns.group(1) + "." if ns else ""
-    out = {}
-    for m in DOC_THEOREM.finditer(text):
-        lab = LABEL.search(m.group("doc"))
-        stmt = " ".join(m.group("stmt").split())
-        out[prefix + m.group("name")] = (lab.group(1) if lab else None, stmt)
-    return out
+    """The theorems of a statement file: full name -> (label, statement text), read with
+    the shared fail-closed docstring convention (certificate_checks.declarations); also
+    used by formalization_yaml.py."""
+    return declarations(module_file(module).read_text(encoding="utf-8"))
 
 
 def tags():
@@ -83,14 +79,6 @@ def repo_commit():
     return out.stdout.strip()
 
 
-def judgements(report):
-    """The verdict of each step of the comparison, and of each kernel."""
-    r = report.get("report", {})
-    steps = {k: v.get("judgement") for k, v in r.items() if isinstance(v, dict) and "judgement" in v}
-    kernels = {k: v.get("judgement") for k, v in r.get("kernel_reports", {}).items()}
-    return steps, kernels
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("reports")
@@ -99,26 +87,32 @@ def main():
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
+    require(not any(out.iterdir()), "certificate output directory is not empty")
     tag_of = tags()
     toolchain = (LEAN / "lean-toolchain").read_text(encoding="utf-8").strip()
-    common = dict(toolchain=toolchain, mathlib=mathlib_commit(), modernmath=repo_commit(),
+    commit = repo_commit()
+    require(commit == git_head(ROOT), "issuer checkout commit mismatch")
+    mathlib = mathlib_commit()
+    lock = dependency_lock(LEAN, mathlib)
+    common = dict(toolchain=toolchain, mathlib=mathlib, modernmath=commit,
+                  dependency_lock=lock,
                   run=a.run, issued=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    written, failed = 0, 0
-    for path in sorted(Path(a.reports).glob("*.json")):
+    issued = {}  # name -> certificate; nothing is written until every report has passed
+    reports = sorted(Path(a.reports).glob("*.json"))
+    configs = {f"{p.parent.name}__{p.stem}.json"
+               for p in (LEAN / "comparator").glob("*/*.json")}
+    require(bool(configs) and {p.name for p in reports} == configs,
+            "reports do not cover the complete nonempty configuration set")
+    for path in reports:
         area, entry = path.stem.split("__", 1)
         config_path = LEAN / "comparator" / area / f"{entry}.json"
-        config = json.loads(config_path.read_text(encoding="utf-8"))
-        try:
-            report = json.loads(path.read_text(encoding="utf-8") or "{}")
-        except json.JSONDecodeError:
-            report = {}
-        steps, kernels = judgements(report)
-        accepted = report.get("judgement") == "accepted"
-        if not accepted:
-            failed += 1
-            print(f"{area}/{entry}: not accepted ({report.get('judgement')}); steps: {steps}")
-            continue
-        stmts = statements(config["challenge_module"])
+        config = read_json(config_path)
+        report = read_json(path)
+        # The workflow has already required every comparator exit status to be 0.
+        # Independently require all report judgements and the reported config here.
+        checks = validate_report(report, config)
+        # The shared, fail-closed reading of the docstring convention (certificate_checks).
+        stmts = declarations(module_file(config["challenge_module"]).read_text(encoding="utf-8"))
         files = [module_file(config["challenge_module"]), module_file(config["solution_module"]),
                  config_path]
         files += sorted((LEAN / "ModernMath" / "Defs").rglob("*.lean"))
@@ -131,8 +125,7 @@ def main():
         for name in config["theorem_names"]:
             label, stmt = stmts.get(name, (None, None))
             if not label:
-                print(f"{area}/{entry}: {name} names no statement of ModernMath; skipped")
-                continue
+                raise ValueError(f"{area}/{entry}: {name} names no statement of ModernMath")
             by_label.setdefault(label, []).append(dict(decl=name, statement=stmt,
                                                        statement_sha256=sha256(stmt),
                                                        reviewed=reviewed.get(name)))
@@ -147,21 +140,27 @@ def main():
                 statement_file=module_file(config["challenge_module"]).relative_to(ROOT).as_posix(),
                 proof_file=module_file(config["solution_module"]).relative_to(ROOT).as_posix(),
                 axioms=config["permitted_axioms"],
-                checks=dict(tool="lake comparator --paranoid", sandboxed=report.get("sandboxed"),
-                            steps=steps, kernels=kernels, judgement=report.get("judgement")),
+                checks=checks,
                 # Whether a person has read the Lean statements against the entry, from
                 # formal/reviews.yaml (see formal/LEDGER.md): until every certified Lean
                 # statement has a current review, the certificate shows that the Lean
                 # statements are proved, not that they say what the entry says.
                 reviewed=all(d["reviewed"] for d in decls),
                 sources=sources, **common)
-            name = f"{tag or label.replace(':', '-')}.json"
-            (out / name).write_text(json.dumps(cert, ensure_ascii=False, indent=1) + "\n",
-                                     encoding="utf-8", newline="\n")
-            written += 1
+            validate_certificate(cert, tag)
+            reconcile(cert, ROOT)
+            name = f"{tag}.json"
+            require(name not in issued, f"duplicate certificate for {tag}")
+            issued[name] = cert
             print(f"{label} ({tag}): {cert['coverage']}, {len(decls)} of {len(all_decls)} Lean statements")
-    print(f"Wrote {written} certificates; {failed} comparisons not accepted")
-    return 1 if failed else 0
+    require(bool(issued), "no certificates produced")
+    # Every report and certificate has passed: only now is anything written, so that a
+    # failure never leaves a partial set of certificates behind.
+    for name, cert in sorted(issued.items()):
+        (out / name).write_text(json.dumps(cert, ensure_ascii=False, indent=1) + "\n",
+                                encoding="utf-8", newline="\n")
+    print(f"Wrote {len(issued)} certificates; every comparison accepted")
+    return 0
 
 
 if __name__ == "__main__":

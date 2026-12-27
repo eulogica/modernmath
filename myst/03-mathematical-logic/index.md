@@ -26,10 +26,12 @@ had a tag keep it.
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
-  Zermelo–Fraenkel set theory; forcing notions with their generic filters, chain conditions, names, and
-  Boolean completions, Boolean-valued models, and the $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard Borel
-  spaces and the Borel hierarchy, the classification of equivalence relations by Borel
-  reducibility, and ideals on the natural numbers.
+  Zermelo–Fraenkel set theory; forcing notions with their generic filters, chain
+  conditions, names, and Boolean completions, Boolean-valued models, and the
+  $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard
+  Borel spaces and the Borel hierarchy, the classification of equivalence relations by
+  Borel reducibility, its upper bounds and its form on conull sets, Borel graphings, and
+  ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
   ordinal notations and fundamental sequences, and Presburger arithmetic.
 * [03Gxx Algebraic logic](https://modernmath.com/msc/03Gxx/): Heyting algebras, the
@@ -59,8 +61,6 @@ $\boldsymbol{\Sigma}^1_1$. In [](#sec-actions)
 the identity of a group $G$ is $1_G$, and for a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$. In
 [](#sec-polish-subgroups) to [](#sec-operator-ranges) other conventions apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
-
-[](#sec-borel-upper-bounds) asks whether all $F_\sigma$ equivalence relations have a common Borel upper bound. [](#sec-reductions-on-conull-sets) asks what changes if one can discard null sets. Two sources of examples are shifts on a quadrant ([](#sec-quadrant-shifts)) and actions of solvable groups ([](#sec-hyperfinite-solvable-actions)). Other pages treat graphings ([](#sec-borel-graphings)), cones of degrees ([](#sec-splitting-game)) and countable families of analytic sets ([](#sec-analytic-generators)).
 
 ```{toctree}
 :maxdepth: 1
