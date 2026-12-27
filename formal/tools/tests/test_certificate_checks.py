@@ -463,8 +463,19 @@ end ModernMath
         cc.validate_certificate(self.c, "9300")
         cc.write_lock(self.c, lean)
         self.assertEqual(cc.read_json(lean/"lake-manifest.json"), self.c["dependency_lock"])
-        with self.assertRaisesRegex(ValueError, "already exists"):
+        # A commit with a manifest of its own (main since c460c78c): kept when it is the
+        # issued one, byte for byte, and refused, unchanged, when it is another.
+        manifest = lean/"lake-manifest.json"
+        manifest.write_text(json.dumps(self.c["dependency_lock"]), encoding="utf-8")
+        before = manifest.read_bytes()
+        cc.write_lock(self.c, lean)
+        self.assertEqual(manifest.read_bytes(), before)
+        other = copy.deepcopy(self.c["dependency_lock"])
+        other["packages"][0]["rev"] = "c"*40
+        manifest.write_text(json.dumps(other), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "differs from the issued lock"):
             cc.write_lock(self.c, lean)
+        self.assertEqual(cc.read_json(manifest), other)
 
     def test_invalid_dependency_lock(self):
         self.c["dependency_lock"] = {"packages": [{"name": "mathlib", "rev": "c"*40}]}

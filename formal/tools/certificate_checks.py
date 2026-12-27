@@ -413,13 +413,17 @@ def publication(folder, commit, run_url):
 
 def write_lock(c, lean):
     """Materialise the issued dependency lock as formal/lean/lake-manifest.json, so that
-    Lake fetches exactly the recorded revisions instead of resolving them anew."""
+    Lake fetches exactly the recorded revisions instead of resolving them anew. A commit
+    that carries its own manifest must carry the issued one, and it is then left as it is."""
     require("dependency_lock" in c, "legacy certificate: no dependency lock to materialise")
     lock = c["dependency_lock"]
     require(isinstance(lock, dict) and isinstance(lock.get("packages"), list),
             "invalid issued dependency lock")
     target = Path(lean) / "lake-manifest.json"
-    require(not target.exists(), "a lake-manifest.json already exists; refusing to overwrite it")
+    if target.exists() or target.is_symlink():
+        require(read_json(local_file(Path(lean).resolve(), target.name)) == lock,
+                "the lake-manifest.json of the certified commit differs from the issued lock")
+        return
     target.write_text(json.dumps(lock, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -468,7 +472,7 @@ def run(argv=None):
         if args.phase == "lock":
             require(git_head(args.root) == c["modernmath"], "source checkout commit mismatch")
             write_lock(c, args.root / "formal/lean")
-            print("Issued dependency lock written as lake-manifest.json.")
+            print("The issued dependency lock is in place as lake-manifest.json.")
             return 0
         require(git_head(args.root) == c["modernmath"], "source checkout commit mismatch")
         config = reconcile(c, args.root)
