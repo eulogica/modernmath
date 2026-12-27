@@ -10,6 +10,7 @@ name: Build and deploy ModernMath
 #                      Obsidian vaults of tools/obsidian/make_vaults.py to download
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
+#   /privacy/          the privacy notice (latex/tools/privacy.html)
 #   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
 #                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
@@ -124,9 +125,13 @@ jobs:
           # a minute instead. A build that fails all the same is repeated from nothing, twice
           # at most, so a real error still fails here. So does a site without our style sheet,
           # which the theme leaves out without a word when it cannot read it.
+          # Node gives a program about 4 GB of memory unless told otherwise. With some 900 pages
+          # mystmd needs nearly all of it, and on 27 December 2026 a build stopped in all three
+          # attempts ("JavaScript heap out of memory"): it may take 8 GB of the runner's 16.
           build() {
             rm -rf _build
-            NODE_OPTIONS=--network-family-autoselection-attempt-timeout=60000 myst build --html &&
+            NODE_OPTIONS="--network-family-autoselection-attempt-timeout=60000 --max-old-space-size=8192" \
+              myst build --html &&
               grep -qF "$(head -n 1 encyclopaedia.css)" _build/html/myst-theme.css
           }
           for attempt in 1 2 3; do
@@ -206,6 +211,11 @@ jobs:
         run: |
           python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
           node --test latex/tools/tests/search.test.mjs
+
+      - name: Write the privacy notice at /privacy/
+        run: |
+          mkdir -p _site/privacy
+          cp latex/tools/privacy.html _site/privacy/index.html
 
       - name: Link previews for the pages that are not MyST pages
         run: python3 myst/tools/head_tags.py --rest _site

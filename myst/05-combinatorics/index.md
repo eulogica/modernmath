@@ -57,6 +57,8 @@ inclusion and exclusion, is treated in the area of ordered sets. The
 [semigroups of ultrafilters](#sec-ultrafilter-semigroups) that are used for Hindman's theorem are
 treated in the area of topological groups.
 
+How much of a directed graph can one reach from an independent set in two steps ([](#sec-outward-quasi-kernels))? On a standard Borel space one must also choose the set or colouring measurably ([](#sec-borel-kernels-and-colourings)). For lattice actions we treat oriented colourings ([](#sec-oriented-lattice-colourings)) and continuous homomorphisms ([](#sec-lattice-graph-homomorphisms)). [](#sec-borel-edge-colourings) concerns colours on edges.
+
 ```{toctree}
 :maxdepth: 1
 :glob:

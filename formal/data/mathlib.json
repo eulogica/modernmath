@@ -124718,6 +124718,14 @@
    "start": 640,
    "kind": "theorem"
   },
+  "compl_unique": {
+   "file": "Mathlib/Order/Heyting/Basic.lean",
+   "module": "Mathlib.Order.Heyting.Basic",
+   "line": 621,
+   "end": 622,
+   "start": 620,
+   "kind": "theorem"
+  },
   "completeBipartiteGraph": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
@@ -131662,6 +131670,14 @@
    "line": 1174,
    "end": 1175,
    "start": 1173,
+   "kind": "theorem"
+  },
+  "isCompl_compl": {
+   "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+   "module": "Mathlib.Order.BooleanAlgebra.Basic",
+   "line": 425,
+   "end": 426,
+   "start": 425,
    "kind": "theorem"
   },
   "isComplete_iff_clusterPt": {
