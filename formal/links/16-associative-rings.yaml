@@ -1547,3 +1547,80 @@ thm:group-like-spanning-hopf-algebra:
       precisely torsion-freeness here. Lean forms the inverse of the
       resulting bialgebra equivalence to exhibit the group algebra.
     checked: 2026-12-26
+
+# 28-quotient-modules-and-projections
+
+def:quotient-module:
+  - decl: [Submodule.hasQuotient, Submodule.mkQ, Submodule.ker_mkQ]
+    match: definition
+    note: >-
+      The quotient, the quotient map, and its kernel, for modules over any ring.
+    checked: 2026-12-27
+
+prop:maps-out-of-quotient-modules:
+  - decl: [Submodule.liftQ, Submodule.liftQ_mkQ, Submodule.range_liftQ,
+      Submodule.ker_liftQ, Submodule.linearMap_qext]
+    match: same
+    note: >-
+      The map, the equation that characterises it, its image, its kernel, and
+      its uniqueness.
+    checked: 2026-12-27
+
+thm:isomorphism-theorems-for-modules:
+  - decl: [LinearMap.quotKerEquivRange, LinearMap.quotientInfEquivSupQuotient,
+      Submodule.quotientQuotientEquivQuotient]
+    match: same
+    note: >-
+      The three isomorphisms. The intersection in (2) is written as the inverse
+      image under the inclusion of L.
+    checked: 2026-12-27
+
+prop:submodules-of-quotient-modules:
+  - decl: [Submodule.comapMkQRelIso,
+      Submodule.card_quotient_mul_card_quotient,
+      Submodule.card_eq_card_quotient_mul_card]
+    match: same
+    note: >-
+      The first is (1), as an isomorphism of ordered sets, and the others are
+      (2). Infinite sets have the cardinal 0 there.
+    checked: 2026-12-27
+
+thm:projections-and-idempotents:
+  - decl: [Submodule.projection, Submodule.isIdempotentElem_projection,
+      Submodule.range_projection, Submodule.ker_projection,
+      Submodule.projection_eq_self_iff,
+      Submodule.projection_eq_id_sub_projection,
+      LinearMap.IsIdempotentElem.isCompl,
+      LinearMap.IsIdempotentElem.eq_projection, Submodule.isComplEquivProj]
+    match: same
+    note: >-
+      The first six are (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-27
+
+prop:complements-and-quotients:
+  - decl: [Submodule.quotientEquivOfIsCompl,
+      Submodule.quotientEquivOfIsCompl_apply_mk, LinearMap.ofIsCompl,
+      LinearMap.ofIsCompl_eq, LinearMap.range_ofIsCompl]
+    match: same
+    note: >-
+      The first two are (1), and the others are the map of (2), its uniqueness,
+      and its image.
+    checked: 2026-12-27
+
+prop:idempotents-and-invariant-submodules:
+  - decl: [LinearMap.IsIdempotentElem.range_mem_invtSubmodule_iff,
+      LinearMap.IsIdempotentElem.ker_mem_invtSubmodule_iff,
+      LinearMap.IsIdempotentElem.commute_iff]
+    match: same
+    note: >-
+      Items (1), (2), and (3), in this order.
+    checked: 2026-12-27
+
+thm:goursat-lemma-for-modules:
+  - decl: [Submodule.goursat_surjective, Submodule.goursat]
+    match: partial
+    note: >-
+      The first treats submodules whose projections are surjective, and the
+      second treats all submodules. The uniqueness of the isomorphism and the
+      converse in (2) are not part of the declarations.
+    checked: 2026-12-27
