@@ -260,7 +260,7 @@ $\nu_a\neq0$, both numbers are positive, and $\nu=\frac ab\mu$. If $\mu(X)=\nu(X
 The ergodic measures can also be found from the set of all invariant measures alone.
 
 \begin{theorem}[Ergodic measures of an action are the extreme points]\label{thm:ergodic-measures-of-actions-are-extreme-points}
-\uses{def:ergodic-action, def:convex-set, def:extreme-point}
+\uses{def:ergodic-action, def:signed-measure, def:convex-set, def:extreme-point}
 Let a semigroup $S$ act on a measurable space $X$ by measurable maps, and let $\mu$ be a finite measure on $X$ that is invariant under $S$.
 The measures $\nu$ on $X$ that are invariant under $S$ and satisfy $\nu(X)=\mu(X)$ form a convex subset $K$ of the vector space of the
 finite signed measures on $X$, and $\mu$ is ergodic for $S$ if and only if $\mu$ is an extreme point of $K$.
@@ -488,9 +488,9 @@ sets to measurable sets, as (2) requires.
 \subsection{Transitive actions}\label{sec:ega-transitive}
 
 An action with a single orbit has no invariant sets except the empty set and the whole space. If the group is not countable, this does not
-exclude other almost invariant sets, by Example~\ref{ex:almost-invariant-sets-without-invariant-versions}(2). It does so for a measurable
-action of a measurable group that has an s-finite left invariant measure different from $0$, if the measure on the space is s-finite. The
-example shows that the condition on the group is needed.
+exclude almost invariant sets that are neither null nor conull, by Example~\ref{ex:almost-invariant-sets-without-invariant-versions}(2). It
+does so for a nonsingular measurable action of a measurable group that has an s-finite left invariant measure different from $0$, if the
+measure on the space is s-finite. The example shows that the condition on the group is needed.
 
 \begin{theorem}[Transitive actions are ergodic]\label{thm:transitive-actions-are-ergodic}
 \uses{def:ergodic-action, def:measurable-group, def:s-finite-measure, def:orbits, def:product-sigma-algebra, def:almost-everywhere}
@@ -602,7 +602,8 @@ $\mu\big(p^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<4\delta=\varepsilon$.
 \end{proof}
 
 \begin{theorem}[Sets that are invariant under a dense set of elements]\label{thm:sets-invariant-under-a-dense-set}
-\uses{def:ergodic-action, def:regular-measure, def:locally-finite-measure, def:hausdorff-space, def:borel-sets, def:dense}
+\uses{def:ergodic-action, def:regular-measure, def:locally-finite-measure, def:hausdorff-space, def:borel-sets, def:dense,
+  def:complete-measure, prop:measure-completion}
 Let $X$ be a Hausdorff space, and let $\mu$ be a locally finite and inner regular Borel measure on $X$. Let $S$ be a semigroup with a
 topology that acts on $X$ such that the map $S\times X\to X$, $(s,x)\mapsto sx$, is continuous and the action preserves $\mu$. Let $A$ be in
 the domain of the completion of $\mu$, and let $D$ be the set of the elements $s\in S$ with $s^{-1}(A)=A$ almost everywhere.
@@ -613,18 +614,18 @@ the domain of the completion of $\mu$, and let $D$ be the set of the elements $s
 \end{theorem}
 
 \begin{proof}
-\uses{lem:continuity-of-preimages-in-measure, prop:negligible-sets, prop:locally-finite-measures, prop:compact-sets,
-  thm:compact-sets-hausdorff, def:regular-measure, def:ergodic-action}
-(1) Let $q$ belong to the closure of $D$, and suppose that $q^{-1}(A)\setminus A$ is not negligible. This set contains a Borel set of
-positive measure (Proposition~\ref{prop:negligible-sets}(5)), and hence, since $\mu$ is inner regular, a compact set $K$ with $\mu(K)>0$.
-The set $B=\{qx:x\in K\}$ is compact (Proposition~\ref{prop:compact-sets}(3)), and so it is closed
-(Theorem~\ref{thm:compact-sets-hausdorff}), and $\mu(B)<\infty$ (Proposition~\ref{prop:locally-finite-measures}(1)). It is contained in $A$.
-Let $\varepsilon>0$. By Lemma~\ref{lem:continuity-of-preimages-in-measure} there is $s\in D$ with
-$\mu\big(s^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<\varepsilon$. We have $s^{-1}(B)\subseteq s^{-1}(A)=A$ almost everywhere, and so
-$\mu(q^{-1}(B)\setminus A)<\varepsilon$. But $K\subseteq q^{-1}(B)\setminus A$, and for $\varepsilon\leq\mu(K)$ this is a contradiction.
-Hence $q^{-1}(A)\subseteq A$ almost everywhere. The elements of $D$ also satisfy $s^{-1}(X\setminus A)=X\setminus A$ almost everywhere, and
-the same argument gives $q^{-1}(X\setminus A)\subseteq X\setminus A$ almost everywhere. Together, $q^{-1}(A)=A$ almost everywhere, that is,
-$q\in D$.
+\uses{lem:continuity-of-preimages-in-measure, prop:nonsingular-maps, prop:measure-completion, prop:negligible-sets,
+  prop:locally-finite-measures, prop:compact-sets, thm:compact-sets-hausdorff, def:regular-measure, def:ergodic-action}
+(1) Let $q$ belong to the closure of $D$, and suppose that $q^{-1}(A)\setminus A$ is not negligible. This set is in the domain of the
+completion of $\mu$ (Proposition~\ref{prop:nonsingular-maps}(2)), and so it contains a Borel set of the same measure
+(Proposition~\ref{prop:measure-completion}). Since $\mu$ is inner regular, it contains a compact set $K$ with $\mu(K)>0$. The set
+$B=\{qx:x\in K\}$ is compact (Proposition~\ref{prop:compact-sets}(3)), and so it is closed (Theorem~\ref{thm:compact-sets-hausdorff}), and
+$\mu(B)<\infty$ (Proposition~\ref{prop:locally-finite-measures}(1)). It is contained in $A$. Let $\varepsilon>0$. By
+Lemma~\ref{lem:continuity-of-preimages-in-measure} there is $s\in D$ with $\mu\big(s^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<\varepsilon$.
+We have $s^{-1}(B)\subseteq s^{-1}(A)=A$ almost everywhere, and so $\mu(q^{-1}(B)\setminus A)<\varepsilon$. But
+$K\subseteq q^{-1}(B)\setminus A$, and for $\varepsilon\leq\mu(K)$ this is a contradiction. Hence $q^{-1}(A)\subseteq A$ almost everywhere.
+The elements of $D$ also satisfy $s^{-1}(X\setminus A)=X\setminus A$ almost everywhere, and the same argument gives
+$q^{-1}(X\setminus A)\subseteq X\setminus A$ almost everywhere. Together, $q^{-1}(A)=A$ almost everywhere, that is, $q\in D$.
 
 (2) By (1) we have $D=S$. So $A$ is almost invariant under $S$, and it is null or conull.
 \end{proof}

@@ -482,9 +482,9 @@ to measurable sets, as (2) requires.
 ## Transitive actions
 
 An action with a single orbit has no invariant sets except the empty set and the whole space. If the group is not countable, this does not
-exclude other almost invariant sets, by {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`(2). It does so for a measurable
-action of a measurable group that has an s-finite left invariant measure different from $0$, if the measure on the space is s-finite. The
-example shows that the condition on the group is needed.
+exclude almost invariant sets that are neither null nor conull, by {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`(2). It
+does so for a nonsingular measurable action of a measurable group that has an s-finite left invariant measure different from $0$, if the
+measure on the space is s-finite. The example shows that the condition on the group is needed.
 
 :::{prf:theorem} Transitive actions are ergodic
 :label: thm-transitive-actions-are-ergodic
@@ -606,10 +606,11 @@ the domain of the completion of $\mu$, and let $D$ be the set of the elements $s
 :::
 
 :::{prf:proof}
-(1) Let $q$ belong to the closure of $D$, and suppose that $q^{-1}(A)\setminus A$ is not negligible. This set contains a Borel set of
-positive measure ({prf:ref}`prop-negligible-sets`(5)), and hence, since $\mu$ is inner regular, a compact set $K$ with $\mu(K)>0$. The set
-$B=\{qx:x\in K\}$ is compact ({prf:ref}`prop-compact-sets`(3)), and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`), and
-$\mu(B)<\infty$ ({prf:ref}`prop-locally-finite-measures`(1)). It is contained in $A$. Let $\varepsilon>0$. By
+(1) Let $q$ belong to the closure of $D$, and suppose that $q^{-1}(A)\setminus A$ is not negligible. This set is in the domain of the
+completion of $\mu$ ({prf:ref}`prop-nonsingular-maps`(2)), and so it contains a Borel set of the same measure
+({prf:ref}`prop-measure-completion`). Since $\mu$ is inner regular, it contains a compact set $K$ with $\mu(K)>0$. The set $B=\{qx:x\in K\}$
+is compact ({prf:ref}`prop-compact-sets`(3)), and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`), and $\mu(B)<\infty$
+({prf:ref}`prop-locally-finite-measures`(1)). It is contained in $A$. Let $\varepsilon>0$. By
 {prf:ref}`lem-continuity-of-preimages-in-measure` there is $s\in D$ with $\mu\big(s^{-1}(B)\mathbin{\triangle}q^{-1}(B)\big)<\varepsilon$.
 We have $s^{-1}(B)\subseteq s^{-1}(A)=A$ almost everywhere, and so $\mu(q^{-1}(B)\setminus A)<\varepsilon$. But
 $K\subseteq q^{-1}(B)\setminus A$, and for $\varepsilon\leq\mu(K)$ this is a contradiction. Hence $q^{-1}(A)\subseteq A$ almost everywhere.

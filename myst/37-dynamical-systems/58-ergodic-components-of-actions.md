@@ -11,8 +11,10 @@ Borel space are invariant for a countable semigroup ({prf:ref}`thm-component-mea
 products of independent random elements of a countable semigroup that acts on a probability space and preserves the measure
 ({prf:ref}`thm-random-ergodic-theorem`); the ergodic decomposition of an invariant probability measure on a standard Borel space for a
 countable semigroup ({prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`) and its uniqueness
-({prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`); and the ergodic decomposition for a Borel action of a Polish group
-({prf:ref}`thm-ergodic-decomposition-for-polish-groups`).
+({prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`); one such decomposition for all invariant probability measures at once
+({prf:ref}`thm-simultaneous-ergodic-decomposition-for-countable-semigroups`), and the bijection between these measures and the probability
+measures on the set of the ergodic ones ({prf:ref}`cor-mixtures-of-ergodic-measures-for-countable-semigroups`); and the ergodic
+decomposition for a Borel action of a Polish group ({prf:ref}`thm-ergodic-decomposition-for-polish-groups`).
 
 It also contains the $\sigma$-algebra of the almost invariant sets ({prf:ref}`def-almost-invariant-sigma-algebra`) with its rules
 ({prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`), the comparison with the invariant sets
@@ -501,6 +503,127 @@ $\kappa(z)(Q')=0$ otherwise. Hence $\mu(Q')=\int\kappa(z)(Q')\,d\pi(z)=\pi(\{z\i
 In particular, let $\mathcal{E}$ be a measurable subset of $\mathcal{P}(X)$ all of whose members are ergodic for $S$. By (2), for the
 inclusion $\kappa$ of $\mathcal{E}$, two probability measures on $\mathcal{E}$ with the same mixture are equal.
 
+The component measures were defined by means of $\mu$. For a countable semigroup they can be chosen for all invariant probability measures
+at once.
+
+:::{prf:theorem} Simultaneous ergodic decomposition
+:label: thm-simultaneous-ergodic-decomposition-for-countable-semigroups
+
+Let a countable semigroup $S$ act on a standard Borel space $X$ by measurable maps, and suppose that there is a probability measure on $X$
+that is invariant under $S$. Let $\mathcal{E}_S(X)$ be the set of the probability measures on $X$ that are ergodic for $S$.
+
+1. The set $\mathcal{E}_S(X)$ is a nonempty measurable subset of $\mathcal{P}(X)$.
+1. There is a measurable map $\varepsilon\colon X\to\mathcal{E}_S(X)$ such that, for every probability measure $\mu$ on $X$ that is
+   invariant under $S$, the measures $\varepsilon(x)$, $x\in X$, are component measures of $\mu$ for $S$.
+:::
+
+:::{prf:proof}
+As in the proof of {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` we may adjoin an identity element to $S$. By
+{prf:ref}`prop-adjoining-an-identity-to-an-action` and {prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`(4) this changes neither
+the invariant nor the ergodic probability measures, nor their almost invariant sets. We choose $p$, $\Omega$, $P$, and the countable
+$\pi$-system $\mathcal{C}$, and define the measurable functions $a_n(C)$ in the same way. They do not depend on an invariant measure. For
+$C\in\mathcal{C}$ and $x\in X$ let
+
+$$
+\varphi_C(x)=\int\limsup_{n\to\infty}a_n(C)(\omega,x)\,dP(\omega)\in[0,1] .
+$$
+
+The function $\varphi_C$ is measurable by {prf:ref}`prop-operations-on-measurable-functions`(3) and {prf:ref}`lem-measures-of-sections`.
+
+*The components.* Let $\mu$ be an invariant probability measure on $X$, and let $(\mu_x)_{x\in X}$ be its component measures. Let
+$C\in\mathcal{C}$. By {prf:ref}`thm-random-ergodic-theorem` we have $a_n(C)(\omega,x)\to\mu_x(C)$ for almost every $(\omega,x)$ with respect
+to $P\otimes\mu$. So for $\mu$-almost every $x$ this holds for $P$-almost every $\omega$ ({prf:ref}`prop-null-sets-in-products`), and then
+$\varphi_C(x)=\mu_x(C)$. Since $\mathcal{C}$ is countable, $\mu$-almost every $x$ satisfies
+
+$$
+\varphi_C(x)=\mu_x(C)\quad\text{for every }C\in\mathcal{C} .
+$$
+
+(1) By {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` the set $\mathcal{E}_S(X)$ is not empty. A measure
+$\nu\in\mathcal{P}(X)$ is invariant if and only if $\nu(s^{-1}(C))=\nu(C)$ for every $s\in S$ and every $C\in\mathcal{C}$
+({prf:ref}`thm-uniqueness-of-measures`). These are countably many conditions, and each of them defines a measurable subset of
+$\mathcal{P}(X)$. So the set of the invariant probability measures is measurable. We show that an invariant $\nu\in\mathcal{P}(X)$ is
+ergodic if and only if
+
+$$
+\nu(\{x\in X:\varphi_C(x)=\nu(C)\text{ for every }C\in\mathcal{C}\})=1 .
+$$
+
+Let $(\nu_x)_{x\in X}$ be the component measures of $\nu$. By the preceding step the condition says that, for $\nu$-almost every $x$,
+$\nu_x(C)=\nu(C)$ for every $C\in\mathcal{C}$, that is, $\nu_x=\nu$ ({prf:ref}`thm-uniqueness-of-measures`). If $\nu$ is ergodic, this holds
+by {prf:ref}`thm-component-measures-of-an-ergodic-measure`. Conversely, $\nu_x$ is ergodic for $\nu$-almost every $x$
+({prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`), and so $\nu$ is ergodic if $\nu_x=\nu$ for $\nu$-almost every $x$. The set
+of the pairs $(\nu,x)\in\mathcal{P}(X)\times X$ with $\varphi_C(x)=\nu(C)$ for every $C\in\mathcal{C}$ is measurable
+({prf:ref}`prop-operations-on-measurable-functions`(2)). Hence the left-hand side of the condition is a measurable function of
+$\nu\in\mathcal{P}(X)$ by {prf:ref}`lem-integrals-against-a-kernel`(1), applied to the kernel $\nu\mapsto\nu$ from $\mathcal{P}(X)$ to $X$.
+So $\mathcal{E}_S(X)$ is measurable.
+
+(2) The space $X$ is isomorphic to a Polish space with its Borel sets. So $\mathcal{P}(X)$ is a standard Borel space by
+{prf:ref}`thm-polish-space-of-measures`(3) and {prf:ref}`thm-borel-sets-of-space-of-measures`. The countable product $[0,1]^{\mathcal{C}}$
+is a standard Borel space as well. The maps
+
+$$
+\begin{aligned}
+\theta&\colon\mathcal{P}(X)\to[0,1]^{\mathcal{C}},&\nu&\mapsto(\nu(C))_{C\in\mathcal{C}},\\
+\varphi&\colon X\to[0,1]^{\mathcal{C}},&x&\mapsto(\varphi_C(x))_{C\in\mathcal{C}},
+\end{aligned}
+$$
+
+are measurable ({prf:ref}`prop-maps-into-products`(1)), and $\theta$ is injective ({prf:ref}`thm-uniqueness-of-measures`). By
+{prf:ref}`thm-lusin-souslin` the set $E=\theta(\mathcal{E}_S(X))$ is measurable, and $\theta$ restricts to an isomorphism of measurable
+spaces from $\mathcal{E}_S(X)$ to $E$. Let $e_0\in\mathcal{E}_S(X)$. For $x\in\varphi^{-1}(E)$ let $\varepsilon(x)$ be the measure
+$e\in\mathcal{E}_S(X)$ with $\theta(e)=\varphi(x)$, and for the other $x\in X$ let $\varepsilon(x)=e_0$. The map
+$\varepsilon\colon X\to\mathcal{E}_S(X)$ is measurable.
+
+Let $\mu$ be an invariant probability measure on $X$ with the component measures $(\mu_x)_{x\in X}$. For $\mu$-almost every $x$ we have
+$\varphi(x)=\theta(\mu_x)$ by the first step, and $\mu_x\in\mathcal{E}_S(X)$ by
+{prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`. For these $x$ we have $x\in\varphi^{-1}(E)$ and $\varepsilon(x)=\mu_x$. Let
+$B\subseteq X$ be measurable. The measurable function $x\mapsto\varepsilon(x)(B)$ is equal $\mu$-almost everywhere to $x\mapsto\mu_x(B)$,
+and this function is measurable for $\mathcal{I}_S(\mu)$ and a conditional expectation of $1_B$ given $\mathcal{I}_S(\mu)$. A measurable set
+that is equal almost everywhere to a set in $\mathcal{I}_S(\mu)$ is itself in $\mathcal{I}_S(\mu)$, because the elements of $S$ preserve
+$\mu$ ({prf:ref}`prop-nonsingular-maps`(2)). So $x\mapsto\varepsilon(x)(B)$ is also measurable for $\mathcal{I}_S(\mu)$. Hence the measures
+$\varepsilon(x)$ are component measures of $\mu$.
+:::
+
+If $e\in\mathcal{E}_S(X)$, then $\varepsilon(x)=e$ for $e$-almost every $x\in X$, by
+{prf:ref}`thm-component-measures-of-an-ergodic-measure`. So the ergodic probability measures are concentrated on the sets
+$\{x\in X:\varepsilon(x)=e\}$. These are pairwise disjoint, and they are measurable, because the sets with one element are measurable in the
+standard Borel space $\mathcal{P}(X)$.
+
+:::{prf:corollary} Invariant measures of a countable semigroup as mixtures
+:label: cor-mixtures-of-ergodic-measures-for-countable-semigroups
+
+Let $S$, $X$, $\mathcal{E}_S(X)$, and $\varepsilon$ be as in {prf:ref}`thm-simultaneous-ergodic-decomposition-for-countable-semigroups`. The
+map
+
+$$
+m\mapsto\int e\,dm(e)
+$$
+
+is a bijection from the set of the probability measures on $\mathcal{E}_S(X)$ onto the set of the probability measures on $X$ that are
+invariant under $S$. Its inverse is $\mu\mapsto\varepsilon_{*}\mu$.
+:::
+
+:::{prf:proof}
+Let $m$ be a probability measure on $\mathcal{E}_S(X)$. The mixture $\mu=\int e\,dm(e)$ is a probability measure
+({prf:ref}`thm-integrals-of-families-of-measures`(2)), and it is invariant, since
+
+$$
+\mu(s^{-1}(A))=\int e(s^{-1}(A))\,dm(e)=\int e(A)\,dm(e)=\mu(A)
+$$
+
+for every $s\in S$ and every measurable set $A\subseteq X$. The measures $\varepsilon(x)$ are component measures of $\mu$. So
+{prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`(2), for the inclusion $\kappa$ of $\mathcal{E}_S(X)$ in $\mathcal{P}(X)$, says that
+$m=\varepsilon_{*}\mu$. Conversely, let $\mu$ be an invariant probability measure on $X$. Then
+
+$$
+\int e\,d(\varepsilon_{*}\mu)(e)=\int\varepsilon(x)\,d\mu(x)=\mu
+$$
+
+by {prf:ref}`thm-integrals-of-families-of-measures`(5) and {prf:ref}`thm-laws-of-the-component-measures`(2). So the two maps are inverse to
+each other.
+:::
+
 A Polish group has a countable dense subgroup, and by {prf:ref}`thm-sets-invariant-under-a-dense-set` such a subgroup has the same almost
 invariant sets. So the results for countable groups extend to Polish groups, and in particular to the locally compact groups with a
 countable base.
@@ -635,11 +758,13 @@ probability measure is the mixture of the ergodic ones for exactly one probabili
 350 of {cite}`Varadarajan1962`). Varadarajan's paper of 1963 has such a map and the unique representation as a mixture for locally compact
 groups with a countable base (Theorem 4.2, p. 208, and Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For such groups, among them the
 countable ones, {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`, {prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`, and
-{prf:ref}`thm-ergodic-decomposition-for-polish-groups` follow from these results. According to this paper, Farrell had reached results that
-are close to some of its own (pp. 191–192 of {cite}`Varadarajan1963`); Farrell's paper is of 1962 {cite:p}`Farrell1962`, and we have not
-seen it. Kallenberg credits to both of them the insight that the $\sigma$-algebra of the invariant sets is the basis of the decomposition
-(p. 877 of {cite}`Kallenberg2021`), and proves the theorem for measurable actions of $\mathbb{R}^d$ (Proposition 25.22 and Theorem 25.24,
-pp. 573–575 of {cite}`Kallenberg2021`).
+{prf:ref}`thm-ergodic-decomposition-for-polish-groups` follow from these results. For countable groups
+{prf:ref}`thm-simultaneous-ergodic-decomposition-for-countable-semigroups` and
+{prf:ref}`cor-mixtures-of-ergodic-measures-for-countable-semigroups` follow from the theorems of the note of 1962. According to the paper of
+1963, Farrell had reached results that are close to some of its own (pp. 191–192 of {cite}`Varadarajan1963`); Farrell's paper is of 1962
+{cite:p}`Farrell1962`, and we have not seen it. Kallenberg credits to both of them the insight that the $\sigma$-algebra of the invariant
+sets is the basis of the decomposition (p. 877 of {cite}`Kallenberg2021`), and proves the theorem for measurable actions of $\mathbb{R}^d$
+(Proposition 25.22 and Theorem 25.24, pp. 573–575 of {cite}`Kallenberg2021`).
 
 For measures that are only quasi-invariant, Greschonig and Schmidt state the ergodic decomposition for Borel actions of locally compact
 groups with a countable base on standard Borel spaces, and they call it a part of the folklore (Theorem 1.1, pp. 495–496 of
@@ -675,7 +800,7 @@ paper of Fomin of 1950: the group of all permutations of the integers acts on th
 integers, and every invariant set is null or conull for the mean of two different Bernoulli measures without atoms, although this mean is
 not an extreme point of the set of the invariant probability measures (Sections 1.3.2 and 5.1 of the arXiv version of {cite}`Bufetov2014`).
 {prf:ref}`ex-ergodic-components`(4) is of this kind. The note of Varadarajan of 1962 already refers to an example of Kolmogorov, with the
-same reference, and says that it shows that the decomposition may fail for groups that are not countable (p. 349 of
+same reference, and says that it indicates that the decomposition may fail for groups that are not countable (p. 349 of
 {cite}`Varadarajan1962`). We have not seen the paper of Fomin {cite:p}`Fomin1950`.
 
 % formalisation-note
@@ -688,7 +813,8 @@ the component measures are defined for finite measures. They are the values of t
 `Mathlib/Probability/Kernel/Condexp.lean` (by Rémy Degenne), and the last of their laws is stated for this kernel in
 `TauCeti/Probability/Kernel/ConditionalExpectation.lean`. That an almost invariant set is equal almost everywhere to an invariant one is
 proved for countable groups in `TauCeti/MeasureTheory/Group/CountableAction.lean`. The invariant sets of random products, the random ergodic
-theorem, the ergodicity of the component measures of an action, the uniqueness of the decomposition, and the theorem on Polish groups are
-not in these files; for a single map the ergodicity of the components is proved in `TauCeti/Probability/Ergodic/Decomposition.lean`. That an
-ergodic measure is not a mixture of other invariant measures is proved in `TauCeti/MeasureTheory/Group/ErgodicExtreme.lean`. A theorem of
-`TauCeti/Probability/Ergodic/Bernoulli/Action.lean` contains the ergodicity of the product measures in {prf:ref}`ex-ergodic-components`(4).
+theorem, the ergodicity of the component measures of an action, the uniqueness of the decomposition, one decomposition for all invariant
+measures, and the theorem on Polish groups are not in these files; for a single map the ergodicity of the components is proved in
+`TauCeti/Probability/Ergodic/Decomposition.lean`. That an ergodic measure is not a mixture of other invariant measures is proved in
+`TauCeti/MeasureTheory/Group/ErgodicExtreme.lean`. A theorem of `TauCeti/Probability/Ergodic/Bernoulli/Action.lean` contains the ergodicity
+of the product measures in {prf:ref}`ex-ergodic-components`(4).
