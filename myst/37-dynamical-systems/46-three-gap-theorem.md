@@ -2,27 +2,37 @@
 # The three gap theorem
 
 The three gap theorem says that the first points of an orbit of a rotation of the circle, however many are taken, cut the circle into arcs
-of at most three different lengths, and that the greatest length is the sum of the other two if there are three. For example, five steps of
-the rotation by three tenths of the full turn, beginning at $0$, give the points $0,\frac3{10},\frac6{10},\frac9{10},\frac2{10}$. In their
-order on the circle they are $0,\frac2{10},\frac3{10},\frac6{10},\frac9{10}$, and the gaps between them are
-$\frac2{10},\frac1{10},\frac3{10},\frac3{10},\frac1{10}$.
+of at most three different lengths, and that the greatest length is the sum of the other two if there are three. For example, the first five
+points of the orbit of $0$ under the rotation by three tenths of the full turn are $0,\frac3{10},\frac6{10},\frac9{10},\frac2{10}$. In their
+order on the circle they are $0,\frac2{10},\frac3{10},\frac6{10},\frac9{10}$, and the gaps after them are
+$\frac2{10},\frac1{10},\frac3{10},\frac3{10},\frac1{10}$. The three lengths are $\frac1{10}$, $\frac2{10}$, and their sum $\frac3{10}$.
 
-This page contains, as its main results, the rule for the next point of the orbit on the circle, with the number of the gaps of each length
-({prf:ref}`thm-neighbours-in-the-orbit`); the three gap theorem ({prf:ref}`thm-three-gap`); the lengths of the gaps and their numbers in
-terms of the continued fraction of the angle ({prf:ref}`thm-gaps-and-continued-fractions`); the numbers of points for which there are only
-two lengths ({prf:ref}`thm-two-gap-lengths`); and the gaps of the rotation by the golden ratio ({prf:ref}`thm-gaps-of-the-golden-rotation`).
+The lengths come from the two gaps at the first point of the orbit. Let $0,u,2u,\dots,(N-1)u$ be the first $N\geq2$ points of the orbit of
+$0$ under the rotation by $u$, and let them be different. Let $\eta^+$ be the length of the gap after $0$, and $\eta^-$ the length of the
+gap before $0$. If a gap is moved by the rotation, step by step, it remains a gap of the same length until one of two things happens. Either
+one of its ends is the last point $(N-1)u$; the two gaps at this point have the lengths $\eta^+$ and $\eta^-$ as well. Or the next image
+contains the point $0$ in its interior; then it is composed of the two gaps at $0$. So every gap is equal to $\eta^+$, to $\eta^-$, or to
+$\eta^++\eta^-$. When points are added, the smaller one of the two numbers $\eta^+$ and $\eta^-$ is subtracted from the greater one, again
+and again. This is the Euclidean algorithm in its form with subtractions, and therefore the lengths can be read off from the continued
+fraction of the angle.
+
+This page contains, as its main results, the three gap theorem ({prf:ref}`thm-three-gap`); the rule that tells which point follows a given
+one on the circle, with the number of the gaps of each length ({prf:ref}`thm-neighbours-in-the-orbit`); the lengths of the gaps and their
+numbers in terms of the continued fraction of the angle ({prf:ref}`thm-gaps-and-continued-fractions`); the numbers of points for which an
+irrational rotation gives only two lengths ({prf:ref}`thm-two-gap-lengths`); and the gaps of the rotation by the golden ratio
+({prf:ref}`thm-gaps-of-the-golden-rotation`).
 
 It also contains the definitions of the gaps of a finite set ({prf:ref}`def-gaps-on-the-circle`), of the first $N$ points of an orbit
 ({prf:ref}`def-orbit-segment`), and of the neighbours of $0$ ({prf:ref}`def-return-indices`), with their properties
-({prf:ref}`prop-gaps-on-the-circle` and {prf:ref}`prop-orbit-segment`); a lemma on the shift of a gap ({prf:ref}`lem-shifting-gaps`); the
-number of different lengths ({prf:ref}`prop-number-of-gap-lengths`); the gap into which the next point of the orbit falls
+({prf:ref}`prop-gaps-on-the-circle` and {prf:ref}`prop-orbit-segment`); the lemma on the shift of a gap by the rotation
+({prf:ref}`lem-shifting-gaps`); the number of different lengths ({prf:ref}`prop-number-of-gap-lengths`); the gap that a new point divides
 ({prf:ref}`prop-adding-a-point`); the continued fraction expansion of a real number ({prf:ref}`def-continued-fraction-expansion`) and the
-properties of its convergents ({prf:ref}`prop-convergents-of-continued-fractions`); the gaps of few points
-({prf:ref}`prop-gaps-before-the-first-denominator`) and of a number of points that is the denominator of a convergent
-({prf:ref}`cor-gaps-at-denominators`); the quotient of the longest and the shortest gap ({prf:ref}`cor-longest-and-shortest-gaps`); the
-convergents of the golden ratio ({prf:ref}`prop-golden-ratio-convergents`) and the consequences for its rotation (Corollaries
-{prf:ref}`cor-golden-rotation-two-lengths` and {prf:ref}`cor-golden-rotation-ratios`); and examples, among them musical scales
-({prf:ref}`ex-three-gap-theorem`).
+properties of its convergents ({prf:ref}`prop-convergents-of-continued-fractions`); the gaps during the first turn around the circle
+({prf:ref}`prop-gaps-before-the-first-denominator`) and for a number of points that is the denominator of a convergent
+({prf:ref}`cor-gaps-at-denominators`); bounds for the quotient of the longest and the shortest gap of an irrational rotation
+({prf:ref}`cor-longest-and-shortest-gaps`); the convergents of the golden ratio ({prf:ref}`prop-golden-ratio-convergents`) and two
+consequences for its rotation (Corollaries {prf:ref}`cor-golden-rotation-two-lengths` and {prf:ref}`cor-golden-rotation-ratios`); and
+examples, among them musical scales ({prf:ref}`ex-three-gap-theorem`).
 
 The theorem is also called the three distance theorem, the three step theorem, and the Steinhaus theorem. The name three gap theorem is used
 as well for a statement on the times at which an orbit visits an arc, which is not treated here.
@@ -33,6 +43,16 @@ theorems are stated for the forward orbit of $0$ under the rotation of $\mathbb{
 $k\in\mathbb{N}$. The forward orbit of another point is a translate of it, and the isomorphism $\pi(x)\mapsto\pi_p(px)$ of $\mathbb{T}$ onto
 the circle $\mathbb{T}_p$ of length $p$ multiplies the lengths of arcs by $p$. So the theorems hold for all orbits of all rotations on
 [](#sec-circle-rotations), with all lengths multiplied by $p$.
+
+The following symbols have the same meaning on the whole page.
+
+- $S_N(\alpha)=\{ku:0\leq k<N\}$ is the set of the first $N$ points of the orbit of $0$, and $k$ is an index of the point $ku$
+  ({prf:ref}`def-orbit-segment`).
+- $\eta^+$ is the gap after $0$ in $S_N(\alpha)$, and $r$ is the index of the point that follows $0$; $\eta^-$ is the gap before $0$, and
+  $s$ is the index of the point that $0$ follows ({prf:ref}`def-return-indices`).
+- $a_k$ is the $k$th partial quotient of $\alpha$, the fraction $\frac{p_k}{q_k}$ is the $k$th convergent, and $\delta_k=|q_k\alpha-p_k|$ is
+  the distance of $q_k\alpha$ from the integer $p_k$ ({prf:ref}`def-continued-fraction-expansion`).
+- $\varphi=\frac{1+\sqrt5}2$ is the golden ratio, and $F_0,F_1,F_2,\dots$ are the Fibonacci numbers $0,1,1,2,3,5,\dots$.
 
 (sec-tg-gaps)=
 ## Gaps
@@ -46,8 +66,9 @@ The *gaps of* $S$ are the gaps after the points of $S$. They are counted with mu
 of $S$ if there are exactly $m$ points $x\in S$ after which the gap is $\ell$.
 :::
 
-The least number $t$ exists, because $t=1$ has the required property and $S$ is finite. If $S$ has only one point, this point follows
-itself, and the gap is $1$.
+The least number $t$ exists, because $t=1$ has the required property and $S$ is finite. If $S$ has only one point, then this point follows
+itself, and the only gap is $1$. The next proposition says that the gaps are the lengths of the arcs into which $S$ divides the circle, and
+how a new point changes them.
 
 :::{prf:proposition} Properties of the gaps
 :label: prop-gaps-on-the-circle
@@ -76,6 +97,8 @@ with the gap $t+t'$, and the other gaps are not changed by the removal of $z$. I
 positive and less than the gap after $x'$ in $S$, then no point of $S$ is of the form $x'+\pi(r)$ with $0<r\leq t''$. So $z$ follows $x'$ in
 $S\cup\{z\}$, and hence $x'=x$ and $t''=t$.
 :::
+
+The sets $S$ of interest are the first points of an orbit. They are indexed by the number of steps that lead to them from $0$.
 
 :::{prf:definition} First points of an orbit
 :label: def-orbit-segment
@@ -122,25 +145,30 @@ By definition $ru=\pi(\eta^+)$ and $su=-\pi(\eta^-)$. Since $S_N(\alpha)$ has at
 $\eta^+$ and $\eta^-$ are less than $1$. The numbers $\{k\alpha\}$ with $1\leq k<N$ are the representatives of the points different from
 $0$. So $\eta^+$ is the least one of these numbers, and $1-\eta^-$ is the greatest one.
 
+The rotation carries the gap after a point to the gap after the image of this point, with two exceptions: one of the ends of the gap can be
+the last one of the $N$ points, and the image of the gap can contain $0$ in its interior. The next lemma makes this precise.
+
 :::{prf:lemma} Shift of a gap
 :label: lem-shifting-gaps
 
 In the situation of {prf:ref}`def-return-indices` let $0\leq j,k<N-1$, and let $ju$ follow $ku$ in $S_N(\alpha)$ with the gap $\ell$. Then
-one of the following holds:
+one of the following holds.
 
-- (a) $(j+1)u$ follows $(k+1)u$ with the gap $\ell$;
-- (b) $0$ follows $(k+1)u$, and $(j+1)u$ follows $0$. In this case $k+1=s$, $j+1=r$, and $\ell=\eta^++\eta^-$.
+- (a) The point $(j+1)u$ follows $(k+1)u$ with the gap $\ell$.
+- (b) The point $0$ follows $(k+1)u$, and $(j+1)u$ follows $0$. In this case $k+1=s$, $j+1=r$, and $\ell=\eta^++\eta^-$.
 :::
 
 :::{prf:proof}
 The points $(k+1)u$ and $(j+1)u=(k+1)u+\pi(\ell)$ belong to $S_N(\alpha)$. Let $0<t<\ell$ and $(k+1)u+\pi(t)=iu$ with $0\leq i<N$. If
 $i\geq1$, then $ku+\pi(t)=(i-1)u$ would be in $S_N(\alpha)$, although $\ell$ is the gap after $ku$. So $i=0$. This means that $0$ is the
-only point of $S_N(\alpha)$ that can be of the form $(k+1)u+\pi(t)$ with $0<t<\ell$. If it is not of this form, then (a) holds. If it is,
+only point of $S_N(\alpha)$ that can be of the form $(k+1)u+\pi(t)$ with $0<t<\ell$. If $0$ is not of this form, then (a) holds. If it is,
 then $0$ follows $(k+1)u$ with the gap $t$, and $(j+1)u$ follows $0$ with the gap $\ell-t$. By the definition of $r$, $s$, $\eta^+$, and
 $\eta^-$ this is (b), because the points of $S_N(\alpha)$ have only one index.
 :::
 
-:::{prf:theorem} The next point of the orbit
+The lemma, applied again and again, determines which point follows a given one.
+
+:::{prf:theorem} The next point on the circle
 :label: thm-neighbours-in-the-orbit
 
 Let $\alpha\in\mathbb{R}$, let $u=\pi(\alpha)$, let $N\geq2$ be an integer such that the points $ku$ with $0\leq k<N$ are different, and let
@@ -167,9 +195,9 @@ the gap $\eta^-$ for $s\leq k\leq N-1$.
 If there were an index $k$ with $s\leq k<N-r$, then the point that follows $ku$ would have the two different indices $k+r$ and $k-s$. So
 $N-r\leq s$, that is, $r+s\geq N$.
 
-It remains to consider the indices $k$ with $N-r\leq k<s$. We show by induction, beginning with $k=s-1$ and going down, that $(k+r-s)u$
-follows $ku$ with the gap $\eta^++\eta^-$. Let $ju$ be the point that follows $ku$. The point $(N-1)u$ follows $(N-1-r)u$, as was shown, and
-it follows only one point ({prf:ref}`prop-gaps-on-the-circle`(1)). Since $k\geq N-r$, we have $j\neq N-1$. Moreover $k<s\leq N-1$. So
+It remains to consider the indices $k$ with $N-r\leq k<s$. We show by descending induction, beginning with $k=s-1$, that $(k+r-s)u$ follows
+$ku$ with the gap $\eta^++\eta^-$. Let $ju$ be the point that follows $ku$. The point $(N-1)u$ follows $(N-1-r)u$, as was shown, and it
+follows only one point ({prf:ref}`prop-gaps-on-the-circle`(1)). Since $k\geq N-r$, we have $j\neq N-1$. Moreover $k<s\leq N-1$. So
 {prf:ref}`lem-shifting-gaps` applies. If $k=s-1$, then case (a) would say that $(j+1)u$ follows $su$, whereas $0$ follows $su$ and
 $j+1\neq0$. So case (b) holds, and $j=r-1=k+r-s$, and the gap is $\eta^++\eta^-$. If $k<s-1$, then case (b) is impossible, because
 $k+1\neq s$. So $(j+1)u$ follows $(k+1)u$ with the same gap. By the induction hypothesis $j+1=k+1+r-s$, and the gap is $\eta^++\eta^-$.
@@ -183,7 +211,7 @@ The intervals $0\leq k<N-r$, $N-r\leq k<s$, and $s\leq k<N$ contain $N-r$, $r+s-
 Let $\alpha\in\mathbb{R}$, and let $N\geq1$ be an integer. The gaps of the set $S_N(\alpha)$ of the first $N$ points of the forward orbit of
 $0$ under the rotation by $\pi(\alpha)$ have at most three different lengths. If they have three different lengths, then the greatest one is
 the sum of the other two. More precisely, let $K$ be the number of elements of $S_N(\alpha)$. If $K\geq2$, then every gap is equal to
-$\eta_K^+$, to $\eta_K^-$, or to $\eta_K^++\eta_K^-$, and if $K=1$, then the only gap is $1$.
+$\eta_K^+$, to $\eta_K^-$, or to $\eta_K^++\eta_K^-$. If $K=1$, then the only gap is $1$.
 :::
 
 :::{prf:proof}
@@ -193,8 +221,7 @@ place of $N$ shows that every gap is one of the three numbers. If all three occu
 greatest one.
 :::
 
-{prf:ref}`lem-shifting-gaps` shows why there are only three lengths. The rotation takes the arc between two neighbouring points to an arc of
-the same kind, except when one of its end points is the last one of the $N$ points, or when the rotated arc contains $0$ in its interior.
+Not all of the three lengths need to occur, and two of them can be equal. This depends on the sum $r+s$.
 
 :::{prf:proposition} Number of different lengths
 :label: prop-number-of-gap-lengths
@@ -226,7 +253,10 @@ the only lengths. If $r+s=n$, then $\eta^+=\eta^-$, and $2\eta^+$ occurs $n-N>0$
 $\eta^++\eta^-$ are different, and all three occur.
 :::
 
-:::{prf:proposition} The next point divides a longest gap
+The set $S_{N+1}(\alpha)$ arises from $S_N(\alpha)$ by the addition of the point $Nu$. If this point is new, it divides one gap and leaves
+the others unchanged ({prf:ref}`prop-gaps-on-the-circle`(3)). The gap that it divides is always a longest one.
+
+:::{prf:proposition} A new point divides a longest gap
 :label: prop-adding-a-point
 
 Let $\alpha\in\mathbb{R}$, let $u=\pi(\alpha)$, and let $N\geq2$ be an integer such that the points $ku$ with $0\leq k\leq N$ are different.
@@ -248,7 +278,7 @@ By {prf:ref}`thm-neighbours-in-the-orbit` we have $r+s\geq N$. If $r+s=N$, then 
 
 (1) Let $k=N-r$. Then $N-r\leq k<s$, and by {prf:ref}`thm-neighbours-in-the-orbit` the gap after $ku$ is $\eta^++\eta^-$, which is the
 greatest length. Since $Nu=ku+ru=ku+\pi(\eta^+)$, the point $Nu$ divides this gap into $\eta^+$ and $\eta^-$. The points $ku$ and $(N-s)u$
-that surround the gap are different from $0$, because $r,s<N$. So the gaps after $0$ and before $0$ are not changed.
+at the ends of the gap are different from $0$, because $r,s<N$. So the gaps after $0$ and before $0$ are not changed.
 
 (2) and (3) Now $Nu=ru+su=\pi(\eta^+-\eta^-)$, and only the lengths $\eta^+$ and $\eta^-$ occur. If $\eta^+>\eta^-$, then
 $0<\eta^+-\eta^-<\eta^+$, and $Nu$ divides the gap after $0$ into $\eta^+-\eta^-$ and $\eta^-$. So $Nu$ is the point that follows $0$ in
@@ -258,11 +288,14 @@ the gap after $0$ is not changed.
 :::
 
 For $N=2$ we have $\eta^+=\{\alpha\}$, $\eta^-=1-\{\alpha\}$, and $r=s=1$. As $N$ grows, the smaller one of the two numbers $\eta^+$ and
-$\eta^-$ is subtracted from the greater one, again and again. This is the Euclidean algorithm for the numbers $\{\alpha\}$ and
-$1-\{\alpha\}$, with subtractions in place of divisions, and it is the reason for the connection with continued fractions.
+$\eta^-$ is subtracted from the greater one, again and again, and the index of the greater one is replaced by $r+s$. This is the Euclidean
+algorithm for the numbers $\{\alpha\}$ and $1-\{\alpha\}$, with subtractions in place of divisions.
 
 (sec-tg-continued-fractions)=
 ## Continued fractions
+
+The Euclidean algorithm for the numbers $1$ and $\{\alpha\}$ is recorded by the continued fraction expansion of $\alpha$. Its partial
+quotients $a_1,a_2,\dots$ count how often the smaller number is subtracted from the greater one before the roles change.
 
 :::{prf:definition} Continued fraction expansion
 :label: def-continued-fraction-expansion
@@ -273,9 +306,9 @@ $$
 \alpha_0=\alpha,\qquad a_k=\lfloor\alpha_k\rfloor,\qquad\alpha_{k+1}=\frac1{\alpha_k-a_k}\quad\text{if }\alpha_k\notin\mathbb{Z}.
 $$
 
-If there is an index $K$ with $\alpha_K\in\mathbb{Z}$, then the *continued fraction expansion* of $\alpha$ *ends* at $K$, and $\alpha_k$ and
-$a_k$ are defined only for $k\leq K$. The numbers $a_k$ are the *partial quotients* of $\alpha$. Let $p_{-1}=1$, $q_{-1}=0$, $p_0=a_0$, and
-$q_0=1$, and let
+The sequence $a_0,a_1,a_2,\dots$ is the *continued fraction expansion* of $\alpha$. If there is an index $L$ with $\alpha_L\in\mathbb{Z}$,
+then the expansion *ends* at $L$, and $\alpha_k$ and $a_k$ are defined only for $k\leq L$. The numbers $a_k$ are the *partial quotients* of
+$\alpha$. Let $p_{-1}=1$, $q_{-1}=0$, $p_0=a_0$, and $q_0=1$, and let
 
 $$
 p_k=a_kp_{k-1}+p_{k-2},\qquad q_k=a_kq_{k-1}+q_{k-2}
@@ -285,7 +318,9 @@ for every $k\geq1$ for which $a_k$ is defined. The fractions $\frac{p_k}{q_k}$ w
 $\delta_k=|q_k\alpha-p_k|$ for $k\geq-1$; in particular $\delta_{-1}=1$ and $\delta_0=\{\alpha\}$.
 :::
 
-For $k\geq1$ we have $\alpha_k>1$, and so $a_k\geq1$. The partial quotient $a_1$ is defined if and only if $\alpha$ is not an integer.
+For $k\geq1$ we have $\alpha_k>1$, and so $a_k\geq1$. The partial quotient $a_1$ is defined if and only if $\alpha$ is not an integer. By
+the next proposition an arc of the length $\delta_k$ leads from $0$ to the point $q_k\pi(\alpha)$ of the orbit, in the positive direction if
+$k$ is even and in the negative direction if $k$ is odd, and these lengths decrease.
 
 :::{prf:proposition} Properties of the convergents
 :label: prop-convergents-of-continued-fractions
@@ -298,7 +333,7 @@ Let $\alpha\in\mathbb{R}$, and let $k\geq0$ be an integer for which $a_k$ is def
 1. If $a_{k+1}$ is defined, then $\delta_{k-1}=\alpha_{k+1}\delta_k=a_{k+1}\delta_k+\delta_{k+1}$ and $q_{k+1}\delta_k+q_k\delta_{k+1}=1$.
 1. If $a_{k+1}$ is defined, then $q_k\leq q_{k+1}$, and $q_k<q_{k+1}$ if $k\geq1$.
 1. The expansion of $\alpha$ ends if and only if $\alpha$ is rational. If $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$ and the
-   expansion ends at $K$, then $p_K=m$ and $q_K=n$.
+   expansion ends at $L$, then $p_L=m$ and $q_L=n$.
 :::
 
 :::{prf:proof}
@@ -331,17 +366,19 @@ and (1) for $k+1$.
 
 (4) We have $q_0=1\leq a_1=q_1$. By induction $q_k\geq1$ for $k\geq0$. If $k\geq1$, then $q_{k+1}\geq q_k+q_{k-1}>q_k$.
 
-(5) If the expansion ends at $K$, then $\alpha=\frac{p_K}{q_K}$ by (2), and this fraction is in lowest terms by (1). If $\alpha=\frac mn$,
+(5) If the expansion ends at $L$, then $\alpha=\frac{p_L}{q_L}$ by (2), and this fraction is in lowest terms by (1). If $\alpha=\frac mn$,
 then the numbers $n\delta_k=|q_km-np_k|$ are nonnegative integers, which decrease strictly by (2). So there are only finitely many of them,
 and the expansion ends.
 :::
 
-:::{prf:proposition} Gaps of few points
+As long as the orbit has not completed the first turn around the circle, its points are in their natural order.
+
+:::{prf:proposition} Gaps during the first turn
 :label: prop-gaps-before-the-first-denominator
 
 Let $\alpha\in\mathbb{R}$ be not an integer, and let $N$ be an integer with $1\leq N\leq q_1$. Then the points of $S_N(\alpha)$ have the
-representatives $k\{\alpha\}<1$ with $0\leq k<N$. So the gaps of $S_N(\alpha)$ are $\{\alpha\}$, for $N-1$ points, and $1-(N-1)\{\alpha\}$,
-for one point.
+representatives $k\{\alpha\}<1$ with $0\leq k<N$. So $N-1$ of the gaps of $S_N(\alpha)$ are equal to $\{\alpha\}$, and the remaining one is
+$1-(N-1)\{\alpha\}$.
 :::
 
 :::{prf:proof}
@@ -351,6 +388,10 @@ for $0\leq k<N$. These numbers are different, because $\{\alpha\}>0$, and they r
 :::
 
 The two numbers in the proposition are equal only if $\{\alpha\}=\frac1N$. Then all $N$ gaps are equal.
+
+After the first turn, let the number $N$ of points lie between two consecutive denominators $q_k$ and $q_{k+1}$. Then one of the two
+neighbours of $0$ is the point with the index $q_k$. The other one is reached from the point with the index $q_{k-1}$ by $m$ steps of length
+$\delta_k$ towards $0$, where $m$ is as great as the number of points permits.
 
 :::{prf:theorem} Gaps and continued fractions
 :label: thm-gaps-and-continued-fractions
@@ -362,11 +403,11 @@ $$
 m=\Bigl\lfloor\frac{N-1-q_{k-1}}{q_k}\Bigr\rfloor .
 $$
 
-Then $0\leq m<a_{k+1}$, and the points $j\pi(\alpha)$ with $0\leq j<N$ are different. The gaps of $S_N(\alpha)$ are
+Then $0\leq m<a_{k+1}$, and the points $j\pi(\alpha)$ with $0\leq j<N$ are different. The gaps after these $N$ points are
 
-- (a) $\delta_k$, for $N-q_k$ points;
-- (b) $\delta_{k-1}-m\delta_k$, for $N-q_{k-1}-mq_k$ points;
-- (c) $\delta_{k-1}-(m-1)\delta_k$, for $q_{k-1}+(m+1)q_k-N$ points.
+- (a) $\delta_k$, after $N-q_k$ of the points;
+- (b) $\delta_{k-1}-m\delta_k$, after $N-q_{k-1}-mq_k$ of the points;
+- (c) $\delta_{k-1}-(m-1)\delta_k$, after the other $q_{k-1}+(m+1)q_k-N$ points.
 
 If $k$ is even, then $\eta^+=\delta_k$, $r=q_k$, $\eta^-=\delta_{k-1}-m\delta_k$, and $s=q_{k-1}+mq_k$. If $k$ is odd, then
 $\eta^-=\delta_k$, $s=q_k$, $\eta^+=\delta_{k-1}-m\delta_k$, and $r=q_{k-1}+mq_k$.
@@ -427,17 +468,18 @@ The numbers of points in (a), (b), and (c) now follow from {prf:ref}`thm-neighbo
 $\eta^++\eta^-=\delta_{k-1}-(m-1)\delta_k$ and $r+s-N=q_{k-1}+(m+1)q_k-N$.
 :::
 
-For $k=0$ and $2\leq N\leq q_1$ the formulas of the theorem give $m=N-1$ and the lengths $\delta_0=\{\alpha\}$ and
-$\delta_{-1}-(N-1)\delta_0$ of {prf:ref}`prop-gaps-before-the-first-denominator`. If $\alpha$ is irrational, then every integer $N\geq2$
-satisfies either $N\leq q_1$ or $q_k<N\leq q_{k+1}$ for exactly one $k\geq1$, because the numbers $q_1<q_2<\dots$ increase without bound. If
-$\alpha=\frac mn$ in lowest terms, this holds for $2\leq N\leq n$, and for $N\geq n$ all gaps are $\frac1n$
+The lengths in (a) and (b) are equal if and only if $\delta_{k+1}=0$ and $m=a_{k+1}-1$. Then $\alpha$ is rational, and this length is the
+gap after $2N-q_{k-1}-(m+1)q_k$ of the points. For $k=0$ and $2\leq N\leq q_1$ the formulas of the theorem give $m=N-1$ and the lengths
+$\delta_0=\{\alpha\}$ and $\delta_{-1}-(N-1)\delta_0$ of {prf:ref}`prop-gaps-before-the-first-denominator`. If $\alpha$ is irrational, then
+every integer $N\geq2$ satisfies either $N\leq q_1$ or $q_k<N\leq q_{k+1}$ for exactly one $k\geq1$, because the numbers $q_1<q_2<\dots$
+increase without bound. If $\alpha=\frac mn$ in lowest terms, this holds for $2\leq N\leq n$, and for $N\geq n$ all gaps are $\frac1n$
 ({prf:ref}`prop-orbit-segment`(2)).
 
 :::{prf:corollary} Gaps at the denominators of convergents
 :label: cor-gaps-at-denominators
 
 Let $\alpha\in\mathbb{R}$, and let $k\geq1$ be an integer for which $a_{k+1}$ is defined. The gaps of the set $S_N(\alpha)$ with $N=q_{k+1}$
-points are $\delta_k$, for $q_{k+1}-q_k$ points, and $\delta_k+\delta_{k+1}$, for $q_k$ points.
+points are $\delta_k$, after $q_{k+1}-q_k$ of the points, and $\delta_k+\delta_{k+1}$, after the other $q_k$ points.
 :::
 
 :::{prf:proof}
@@ -446,6 +488,8 @@ Let $N=q_{k+1}=a_{k+1}q_k+q_{k-1}$; it is greater than $q_k$ by {prf:ref}`prop-c
 $\delta_{k-1}-a_{k+1}\delta_k+\delta_k=\delta_k+\delta_{k+1}$, and it occurs $N-q_{k-1}-(a_{k+1}-1)q_k=q_k$ times. The length in (c) does
 not occur.
 :::
+
+For an irrational number the numbers of points that give only two lengths are now easy to list.
 
 :::{prf:theorem} Numbers of points with two lengths
 :label: thm-two-gap-lengths
@@ -475,8 +519,11 @@ and $m=a_i$.
 :::
 
 The fractions $\frac{p_{j-1}+mp_j}{q_{j-1}+mq_j}$ with $j\geq0$ and $1\leq m<a_{j+1}$ are called the intermediate convergents of $\alpha$.
-For $m=a_{j+1}$ the fraction is the convergent $\frac{p_{j+1}}{q_{j+1}}$. So there are two lengths if and only if $N$ is the denominator of
-a convergent or of an intermediate convergent. This holds for infinitely many $N$.
+For $m=a_{j+1}$ the fraction is the convergent $\frac{p_{j+1}}{q_{j+1}}$. So for $N\geq2$ there are two lengths if and only if $N$ is the
+denominator of a convergent or of an intermediate convergent. This holds for infinitely many $N$.
+
+The next corollary compares the longest gap with the shortest one. A great partial quotient makes the gaps very unequal for some numbers of
+points.
 
 :::{prf:corollary} Longest and shortest gaps
 :label: cor-longest-and-shortest-gaps
@@ -504,7 +551,9 @@ finitely many $N\leq q_1$.
 
 The golden ratio is the number $\varphi=\frac{1+\sqrt5}2$. It satisfies $\varphi^2=\varphi+1$ and $\varphi^{-1}=\varphi-1$. The Fibonacci
 numbers are $F_0=0$, $F_1=1$, and $F_{n+2}=F_{n+1}+F_n$ for $n\in\mathbb{N}$. Since $\varphi$ and $\varphi^{-1}$ differ by $1$, the
-rotations of $\mathbb{T}$ by $\pi(\varphi)$ and by $\pi(\varphi^{-1})$ are the same map, which is called the golden rotation.
+rotations of $\mathbb{T}$ by $\pi(\varphi)$ and by $\pi(\varphi^{-1})$ are the same map, which is called the golden rotation. All partial
+quotients of $\varphi$ are equal to $1$, the least value that a partial quotient $a_k$ with $k\geq1$ can have, and the gaps of the golden
+rotation are nearly equal in the sense of {prf:ref}`cor-golden-rotation-ratios`.
 
 :::{prf:proposition} Convergents of the golden ratio
 :label: prop-golden-ratio-convergents
@@ -574,9 +623,10 @@ numbers occur.
 :::{prf:example}
 :label: ex-three-gap-theorem
 
-1. Let $\alpha=\frac3{10}$ and $N=5$, as at the beginning of this page. The point $\pi(\frac2{10})$ with the index $r=4$ follows $0$, and
-   $0$ follows the point $\pi(\frac9{10})$ with the index $s=3$. So $\eta^+=\frac2{10}$ and $\eta^-=\frac1{10}$. Among the gaps $\eta^+$
-   occurs $N-r=1$ time, $\eta^-$ occurs $N-s=2$ times, and $\eta^++\eta^-=\frac3{10}$ occurs $r+s-N=2$ times.
+1. Let $\alpha=\frac3{10}$ and $N=5$. In their order on the circle the points are $0,\frac2{10},\frac3{10},\frac6{10},\frac9{10}$ modulo
+   $1$. The point $\pi(\frac2{10})$ with the index $r=4$ follows $0$, and $0$ follows the point $\pi(\frac9{10})$ with the index $s=3$. So
+   $\eta^+=\frac2{10}$ and $\eta^-=\frac1{10}$. Among the gaps the length $\eta^+$ occurs $N-r=1$ time, $\eta^-$ occurs $N-s=2$ times, and
+   $\eta^++\eta^-=\frac3{10}$ occurs $r+s-N=2$ times.
 1. Let $\alpha=\frac25$ and $N=4$. The points are $0,\frac25,\frac45,\frac15$ modulo $1$, and $r=3$ and $s=2$. Here $\eta^+=\eta^-=\frac15$,
    and $r+s=5$ is the order of $\pi(\alpha)$. The gap $\frac15$ occurs three times, and $\frac25$ occurs once.
 1. Let $\theta=\log_2\frac32=0.58496\dots$, as in {prf:ref}`ex-circle-rotations`(2). The expansion of $\theta$ begins with the partial
@@ -591,52 +641,72 @@ numbers occur.
 
 % history
 
-The theorem was conjectured by Steinhaus, and three papers with proofs are dated 1958. Vera T. Sós attributes the conjecture to him, for all
-$\alpha$ and $N$, and adds that Erdős, Hajós, Świerczkowski, Szüsz, and Surányi had proved it independently in the meantime (p. 127 of
-{cite}`Sos1958`). Surányi writes that Steinhaus made the observation, and that Świerczkowski proved it first (p. 107 of
-{cite}`Suranyi1958`). Świerczkowski says that the proof given there uses ideas of Erdős and Sós, who had found proofs of their own, and that
-Szüsz had one by continued fractions (p. 187 of {cite}`Swierczkowski1958`). Alessandri and Berthé name Sós as the first to give a proof
-(Section 3 of {cite}`AlessandriBerthe1998`).
-
-All three papers determine more than the lengths: they give the index of the point that follows a given one, as in
-{prf:ref}`thm-neighbours-in-the-orbit` (Theorem I of {cite}`Sos1958`), (Satz II of {cite}`Suranyi1958`), (p. 187 of
-{cite}`Swierczkowski1958`). Sós, who treats irrational $\alpha$, also counts the arcs of each length and concludes that there are infinitely
-many $N$ with only two lengths (Section 4 of {cite}`Sos1958`). The same paper shows how the neighbours of $0$ change when points are added
-(Lemma I of {cite}`Sos1958`), and identifies their indices with the denominators of the convergents and of the intermediate convergents
-(Section 5 of {cite}`Sos1958`). Surányi describes the neighbours of $0$ by the two consecutive terms of a Farey series between which
-$\alpha$ lies (Satz I of {cite}`Suranyi1958`). Świerczkowski derives the possible lengths for the golden ratio, which Oderfeld had
-conjectured (Corollary 2 of {cite}`Swierczkowski1958`).
-
-Steinhaus also made conjectures on the longest arc $H_N$ and the shortest arc $h_N$ between the points $0,\alpha,\dots,N\alpha$ for a number
-$\alpha$ with unbounded partial quotients: the products $NH_N$ and $Nh_N$ have the lower limits $1$ and $0$ and the upper limits $\infty$
-and $1$. Sós reports that Hartman {cite:p}`Hartman1952` proved them first, with continued fractions, and gives another proof (pp. 127–128
-and 132–134 of {cite}`Sos1958`). {prf:ref}`cor-longest-and-shortest-gaps` is a statement of the same kind on the quotient $H_N/h_N$.
-
-Van Ravenstein gave a new proof in 1988, for irrational numbers and for rational numbers with a denominator greater than $N$. The paper
-contains the indices in terms of the continued fraction (Theorems 2.2 and 3.3 of {cite}`vanRavenstein1988`) and the theorem that each new
-point divides the oldest one of the longest gaps (Proposition 4.2 of {cite}`vanRavenstein1988`). It also compares the earlier proofs, among
-them those of Halton {cite:p}`Halton1965` and Slater {cite:p}`Slater1967`, and reports a generalisation: Chung and Graham
-{cite:p}`ChungGraham1976` proved that $d$ orbit segments with different first points divide the circle into arcs of at most $3d$ lengths,
-and Liang {cite:p}`Liang1979` found a short proof (pp. 367–368 of {cite}`vanRavenstein1988`). The notes of Kuipers and Niederreiter list the
-literature up to 1974, also for the times at which an orbit visits an arc (p. 22 of {cite}`KuipersNiederreiter1974`). The numbers of arcs of
-each length in terms of the continued fraction are in the survey of Alessandri and Berthé, for irrational $\alpha$ (Section 3 of
-{cite}`AlessandriBerthe1998`). Marklof and Strömbergsson deduce the theorem, for every real number $\alpha$, from a property of lattices in
-the plane {cite:p}`MarklofStrombergsson2017`. The proof of van Ravenstein was the basis of a formal proof in the system Coq by Mayero
-{cite:p}`Mayero2000`.
-
-The facts on continued fractions in {prf:ref}`prop-convergents-of-continued-fractions` are classical and are presented as in the book of
-Hardy and Wright (Chapter X of {cite}`HardyWright2008`). The expansion of a pair of integers in two consecutive convergents, by which
+The facts on continued fractions in {prf:ref}`prop-convergents-of-continued-fractions` are classical and are given as in the book of Hardy
+and Wright (Chapter X of {cite}`HardyWright2008`). The representation of a pair of integers by two consecutive convergents, by which
 {prf:ref}`thm-gaps-and-continued-fractions` is proved, is the method by which they show that the convergents are the best approximations of
-a number (Theorem 182 of {cite}`HardyWright2008`).
+a number (Theorem 182 of {cite}`HardyWright2008`). That the best approximations from one side are given by the convergents and the
+intermediate convergents is recalled as known in a paper of Chebyshev of 1866: among the positive differences $y-ax$ with $x$ up to a given
+bound, and likewise among the negative ones, the least in absolute value comes from such a fraction (p. 643 of {cite}`Tchebychef1866`). In
+the language of this page, the indices $r$ and $s$ of the neighbours of $0$ are denominators of convergents or of intermediate convergents.
+
+The three gap theorem was a conjecture of Steinhaus, for every real number $\alpha$ and every number of points (p. 256 of
+{cite}`Sos1957ContinuedFractions`), (p. 127 of {cite}`Sos1958`). Steinhaus made further conjectures on the longest arc $H_N$ and the
+shortest arc $h_N$ between the points $0,\alpha,\dots,N\alpha$, for a number $\alpha$ with unbounded partial quotients: the products $NH_N$
+and $Nh_N$ have the lower limits $1$ and $0$ and the upper limits $\infty$ and $1$. According to Sós, these were first proved by Hartman
+{cite:p}`Hartman1952`, with continued fractions (pp. 127–128 of {cite}`Sos1958`); we have not seen Hartman's paper.
+{prf:ref}`cor-longest-and-shortest-gaps` is a statement of the same kind on the quotient $H_N/h_N$.
+
+The theorem appeared in print in 1957, in a Hungarian paper of Vera T. Sós on a geometric approach to continued fractions. For irrational
+$\alpha$, Theorem II of this paper gives the index of the point that follows a given one, as in {prf:ref}`thm-neighbours-in-the-orbit`, with
+the indices of the neighbours of $0$ expressed by the denominators $q_k$, as in {prf:ref}`thm-gaps-and-continued-fractions` (pp. 254–255 of
+{cite}`Sos1957ContinuedFractions`). The paper deduces the conjecture of Steinhaus, with the three lengths in terms of the errors $\delta_k$,
+and adds that there are only two lengths if the number of points is the denominator of a convergent or of an intermediate convergent (p. 256
+of {cite}`Sos1957ContinuedFractions`). How the neighbours of $0$ change when a point is added is also shown in another paper of Sós of the
+same year (Lemma I, p. 463 of {cite}`Sos1957Approximations`).
+
+Three papers with proofs are dated 1958. That of Sós was received on 30 October 1957, and its subject was part of a dissertation that was
+defended in June 1957 (p. 127 of {cite}`Sos1958`). It repeats the theorem on the indices for irrational $\alpha$ (Theorem I, pp. 128–129 of
+{cite}`Sos1958`), counts the arcs of each length, concludes that there are infinitely many $N$ with only two lengths (Section 4, pp. 131–132
+of {cite}`Sos1958`), and proves the statements on $H_N$ and $h_N$ in the same way (Section 6, pp. 132–134 of {cite}`Sos1958`). The paper of
+Surányi was received a day earlier. For the points $0,\alpha,\dots,n\alpha$ and a number $\alpha$ that is not a term of the Farey series of
+order $n$, it shows that the denominators of the two consecutive terms between which $\alpha$ lies are the indices of the neighbours of $0$
+(Satz I, p. 107 of {cite}`Suranyi1958`), and it derives the index of the next point and the three lengths (Satz II and Section 7, p. 111 of
+{cite}`Suranyi1958`). The paper of Świerczkowski was received on 3 March 1958. It assumes only that the points are different, so that
+$\alpha$ may be rational (Theorem and Corollary 1, p. 187 of {cite}`Swierczkowski1958`), and it derives the possible lengths for the golden
+ratio, which Oderfeld had conjectured (Corollary 2, p. 187 of {cite}`Swierczkowski1958`).
+
+These papers do not agree on the order of the proofs. Surányi writes that Świerczkowski was the first to prove the statement on the lengths,
+that Erdős, Szüsz, Hajós, and Sós proved it afterwards, and that Sós sharpened it by determining the order of the points (p. 107 of
+{cite}`Suranyi1958`). Świerczkowski uses ideas of Erdős and Sós and says that they had proved the theorem independently, and that Szüsz had
+another proof, by continued fractions, all of them unpublished (p. 187 of {cite}`Swierczkowski1958`). Sós calls the proofs of the other five
+independent (p. 127 of {cite}`Sos1958`). In the later literature, Chung and Graham credit the theorem to Świerczkowski and mention
+independent proofs by Erdős, Sós, and Szüsz (p. 57 of {cite}`ChungGraham1976`), whereas Alessandri and Berthé name Sós as the first to prove
+it (Section 3 of {cite}`AlessandriBerthe1998`).
+
+Halton {cite:p}`Halton1965` and Slater {cite:p}`Slater1967` gave further proofs, and Slater showed that the successive numbers $j$ with
+$\{j\alpha\}<\Phi$, for a given $\Phi$ with $0<\Phi<1$, have at most three different differences (p. 368 of {cite}`vanRavenstein1988`). The
+notes of Kuipers and Niederreiter list the literature up to 1974 (p. 22 of {cite}`KuipersNiederreiter1974`). In 1976 Chung and Graham proved
+a conjecture of Graham: the points $n\theta+\alpha_i$ with $1\leq i\leq d$ and $0\leq n<N_i$ divide the circle into arcs of at most $3d$
+different lengths (p. 57 of {cite}`ChungGraham1976`). A short proof was found by Liang {cite:p}`Liang1979`, as van Ravenstein reports (p.
+368 of {cite}`vanRavenstein1988`). We have not seen the papers of Halton, Slater, and Liang. In 1988 van Ravenstein gave a new proof of the
+three gap theorem, for irrational numbers and for rational numbers with a denominator greater than the number of points (p. 361 and Theorem
+2.2 of {cite}`vanRavenstein1988`), with the indices in terms of the continued fraction (Theorem 3.3 of {cite}`vanRavenstein1988`), and
+showed that each new point divides the oldest one of the longest gaps (Proposition 4.2 of {cite}`vanRavenstein1988`). This proof is the
+basis of a formal proof in the system Coq by Mayero, who presents the argument for irrational $\alpha$ (Section 2 of {cite}`Mayero2000`).
+The survey of Alessandri and Berthé gives the numbers of arcs of each length in terms of the continued fraction, for irrational $\alpha$
+(Section 3 of {cite}`AlessandriBerthe1998`). In 2017 Marklof and Strömbergsson deduced the theorem, for every real number $\alpha$, from a
+property of lattices in the plane {cite:p}`MarklofStrombergsson2017`.
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. The points, the gaps, and the three gap theorem are in the directory
-`TauCeti/Dynamics/Rotation/ThreeGap`, in the files `Basic.lean` (the theorem, with the numbers of the gaps), `ContFract.lean` (continued
-fractions), and `Golden.lean` (the golden ratio), by the Tau Ceti contributors. There the points are given by their fractional parts, and
-the gaps form a multiset of real numbers. The directory `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` contains the
-numerators and denominators of the convergents, the errors, and their recursions, on the basis of the continued fractions of Mathlib in
-`Mathlib/Algebra/ContinuedFractions`. The Lean statements need no assumption that the first $N$ points are different. The division of a
-longest gap by the next point ({prf:ref}`prop-adding-a-point`), the numbers of points with two lengths for a general irrational number
+`TauCeti/Dynamics/Rotation/ThreeGap` (by the Tau Ceti contributors): `Basic.lean` contains the theorem, with the numbers of the gaps,
+`ContFract.lean` the lengths in terms of the continued fraction, and `Golden.lean` the golden rotation. There the points are given by their
+fractional parts, the gaps form a multiset of real numbers, and the statements need no assumption that the first $N$ points are different.
+The numerators and denominators of the convergents, the errors, and their recursions are in
+`TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` (by the same authors). They rest on the continued fractions of Mathlib,
+in `Mathlib/Algebra/ContinuedFractions` (by Kevin Kappelmann), and on the convergents in
+`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` (by Michael Geißer and Michael Stoll). The division of a longest gap by a new
+point ({prf:ref}`prop-adding-a-point`), the numbers of points with two lengths for a general irrational number
 ({prf:ref}`thm-two-gap-lengths`), and the quotient of the longest and the shortest gap ({prf:ref}`cor-longest-and-shortest-gaps`) are not
 formalised there.

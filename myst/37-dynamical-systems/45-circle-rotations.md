@@ -2,25 +2,31 @@
 # Rotations of the circle
 
 A rotation of the circle moves every point by the same angle. If the angle is a rational multiple of the full turn, every point returns to
-its place after a fixed number of steps; if it is an irrational multiple, no point ever returns, and every orbit is dense in the circle. For
-example, the rotation by two fifths of the full turn brings every point back after five steps, which add up to two full turns.
+its place after a fixed number of steps, and its orbit is finite. If the angle is an irrational multiple of the full turn, no point ever
+returns, and every orbit is dense in the circle. For example, the rotation by two fifths of the full turn brings every point back after five
+steps, which add up to two full turns. After $n$ steps of the rotation by $\alpha$ full turns a point is close to its first place if and
+only if $n\alpha$ is close to an integer. So statements on the orbits of rotations are statements on the approximation of real numbers by
+fractions.
 
 This page contains, as its main results, the description of the orbits of rational rotations ({prf:ref}`thm-orbits-of-rational-rotations`);
-the theorem that an orbit is dense or finite ({prf:ref}`thm-dense-or-finite-orbits`); the theorem that an irrational rotation maps no closed
-set into itself except the empty set and the whole circle ({prf:ref}`thm-closed-invariant-sets-of-irrational-rotations`); and the theorem
-that two rotations are topologically conjugate only if they are equal or inverse to each other ({prf:ref}`thm-conjugate-circle-rotations`).
+the theorem that every orbit of a rotation is dense or finite ({prf:ref}`thm-dense-or-finite-orbits`); the theorem that an irrational
+rotation maps no closed set into itself except the empty set and the whole circle
+({prf:ref}`thm-closed-invariant-sets-of-irrational-rotations`); and the theorem that two rotations are topologically conjugate only if they
+are equal or inverse to each other ({prf:ref}`thm-conjugate-circle-rotations`).
 
 It also contains the definition of a rotation ({prf:ref}`def-circle-rotation`); the rules for powers and distances
-({prf:ref}`prop-rules-for-circle-rotations`); the description of all isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`);
-bounds for the times at which orbits come close to a given point ({prf:ref}`prop-uniform-returns-of-irrational-rotations`) and to their
-first point ({prf:ref}`prop-dirichlet-returns-of-rotations`, which is Dirichlet's approximation theorem); the approximation of irrational
-numbers by fractions from one side ({prf:ref}`cor-approximation-from-below`); and examples ({prf:ref}`ex-circle-rotations`).
+({prf:ref}`prop-rules-for-circle-rotations`); the description of all isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`); a
+bound for the time that an orbit of an irrational rotation needs to come close to a given point
+({prf:ref}`prop-uniform-returns-of-irrational-rotations`); Dirichlet's approximation theorem, which bounds the time that an orbit of any
+rotation needs to come close to its first point ({prf:ref}`prop-dirichlet-returns-of-rotations`); the approximation of irrational numbers by
+fractions from one side ({prf:ref}`cor-approximation-from-below`); and examples, among them the sequence of perfect fifths in music
+({prf:ref}`ex-circle-rotations`).
 
 The lengths of the arcs into which the first $N$ points of an orbit divide the circle are the subject of [](#sec-three-gap-theorem).
 
 **Conventions.** The notation is that of [](#sec-circle-group). For a real number $p>0$ the circle of length $p$ is the compact group
 $\mathbb{T}_p=\mathbb{R}/p\mathbb{Z}$, written additively, with the projection $\pi_p\colon\mathbb{R}\to\mathbb{T}_p$ and the invariant
-metric $d_p$ of {prf:ref}`prop-circle-metric`; and $\mathbb{T}=\mathbb{T}_1$, $\pi=\pi_1$, and $d=d_1$. Moreover
+metric $d_p$ of {prf:ref}`prop-circle-metric`. For $p=1$ we write $\mathbb{T}=\mathbb{T}_1$, $\pi=\pi_1$, and $d=d_1$. Further,
 $\mathbb{N}=\{0,1,2,\dots\}$, and $f^n$ is the $n$th iterate of a map $f$ of a set into itself; if $f$ is bijective, $f^{-n}$ is the $n$th
 iterate of $f^{-1}$.
 
@@ -44,14 +50,14 @@ Let $p>0$, and let $u\in\mathbb{T}_p$.
 
 Let $p>0$, and let $u,v\in\mathbb{T}_p$.
 
-1. We have $R_u\circ R_v=R_{u+v}=R_v\circ R_u$. So $R_0$ is the identity, $R_u$ is bijective with the inverse $R_{-u}$, and $R_u^n=R_{nu}$
-   for every $n\in\mathbb{Z}$.
+1. We have $R_u\circ R_v=R_{u+v}=R_v\circ R_u$. In particular $R_0$ is the identity, $R_u$ is bijective with the inverse $R_{-u}$, and
+   $R_u^n=R_{nu}$ for every $n\in\mathbb{Z}$.
 1. We have $d_p(R_u(w),R_v(w))=d_p(u,v)$ for every $w\in\mathbb{T}_p$. Every rotation is an isometry of $\mathbb{T}_p$ onto itself for the
-   metric $d_p$, and $u\mapsto R_u$ is an injective homomorphism from $\mathbb{T}_p$ to the group of these isometries.
+   metric $d_p$, and the map $u\mapsto R_u$ is an injective homomorphism from $\mathbb{T}_p$ to the group of these isometries.
 1. If $u\neq0$, then $R_u$ has no fixed point.
 1. Let $e\colon\mathbb{T}_p\to\mathbb{S}$, $e(\pi_p(x))=e^{2\pi ix/p}$, be the isomorphism onto the group $\mathbb{S}$ of the complex
-   numbers of absolute value $1$. Then $e(R_u(w))=e(u)e(w)$ for every $w\in\mathbb{T}_p$. So for $u=\pi_p(a)$ the map $R_u$ corresponds to
-   the rotation of the unit circle by the angle $2\pi\frac ap$.
+   numbers of absolute value $1$. Then $e(R_u(w))=e(u)e(w)$ for every $w\in\mathbb{T}_p$. For $u=\pi_p(a)$ the map $R_u$ therefore
+   corresponds to the rotation of the unit circle by the angle $2\pi\frac ap$.
 :::
 
 :::{prf:proof}
@@ -66,21 +72,23 @@ $R_u(0)=u$.
 (4) The map $e$ is a homomorphism ({prf:ref}`thm-circle-isomorphism`(1)).
 :::
 
+Besides the rotations, the only isometries of the circle are the reflections.
+
 :::{prf:proposition} Isometries of the circle
 :label: prop-isometries-of-the-circle
 
 Let $p>0$, and let $f\colon\mathbb{T}_p\to\mathbb{T}_p$ be an isometric map for the metric $d_p$. Then there is $v\in\mathbb{T}_p$ such that
-$f(w)=w+v$ for all $w\in\mathbb{T}_p$, or $f(w)=v-w$ for all $w\in\mathbb{T}_p$.
+$f=R_v$, that is, $f(w)=w+v$ for all $w\in\mathbb{T}_p$, or $f(w)=v-w$ for all $w\in\mathbb{T}_p$.
 :::
 
 :::{prf:proof}
-Let $v=f(0)$. The map $g$ with $g(w)=f(w)-v$ is isometric, and $g(0)=0$. Let $w=\pi_p(x)$ with $|x|\leq\frac p2$. By
-{prf:ref}`prop-circle-metric`(2) the points at the distance $|x|$ from $0$ are $w$ and $-w$. Since $d_p(g(w),0)=d_p(w,0)=|x|$, we have
-$g(w)=w$ or $g(w)=-w$.
+Let $v=f(0)$. The map $g$ with $g(w)=f(w)-v$ is isometric, and $g(0)=0$. We show that $g(w)=w$ for all $w$, or $g(w)=-w$ for all $w$. Let
+$w=\pi_p(x)$ with $|x|\leq\frac p2$. By {prf:ref}`prop-circle-metric`(2) the points at the distance $|x|$ from $0$ are $w$ and $-w$. Since
+$d_p(g(w),0)=d_p(w,0)=|x|$, we have $g(w)=w$ or $g(w)=-w$.
 
-Let $c=\pi_p(\frac p4)$. Replacing $g$ by $-g$ if necessary, we may assume that $g(c)=c$. We show that $g(w)=w$ for all $w$. If $w=-w$, this
-is clear. Otherwise $w=\pi_p(x)$ with $0<|x|<\frac p2$. If $x>0$, then $d_p(w,c)=|x-\frac p4|<\frac p4$, whereas $d_p(-w,c)$ is the smaller
-one of the numbers $x+\frac p4$ and $\frac{3p}4-x$, and both are greater than $\frac p4$. If $x<0$, then in the same way
+Let $c=\pi_p(\frac p4)$. Replacing $g$ by $-g$ if necessary, we may assume that $g(c)=c$, and we have to show that $g(w)=w$ for all $w$. If
+$w=-w$, this is clear. Otherwise $w=\pi_p(x)$ with $0<|x|<\frac p2$. If $x>0$, then $d_p(w,c)=|x-\frac p4|<\frac p4$, whereas $d_p(-w,c)$ is
+the smaller one of the numbers $x+\frac p4$ and $\frac{3p}4-x$, and both are greater than $\frac p4$. If $x<0$, then in the same way
 $d_p(w,c)>\frac p4>d_p(-w,c)$. So $d_p(w,c)\neq d_p(-w,c)$. Since $d_p(g(w),c)=d_p(g(w),g(c))=d_p(w,c)$, it follows that $g(w)=w$.
 :::
 
@@ -90,6 +98,9 @@ and $\pi_p(\frac{b+p}2)$.
 (sec-cr-orbits)=
 ## Orbits
 
+Since $R_u^n(v)=v+nu$, all orbits of $R_u$ are translates of the orbit of $0$, which consists of the multiples of $u$. The behaviour of the
+orbits therefore depends only on the order of $u$.
+
 :::{prf:theorem} Orbits of rational rotations
 :label: thm-orbits-of-rational-rotations
 
@@ -98,7 +109,7 @@ Let $p>0$, and let $u=\pi_p(a)$ with $\frac ap=\frac mn$, where $m$ and $n\geq1$
 1. The map $R_u^n$ is the identity, and every point of $\mathbb{T}_p$ is a periodic point of $R_u$ with the minimal period $n$.
 1. The forward orbit of a point $v\in\mathbb{T}_p$ consists of the $n$ points $v+\pi_p(\frac{kp}n)$ with $0\leq k<n$.
 1. If a set $A\subseteq\mathbb{T}_p$ satisfies $R_u(A)\subseteq A$, then $R_u(A)=A$, and $A$ is a union of forward orbits. The forward
-   orbits are the preimages of the points of $\mathbb{T}_p$ under the map $w\mapsto nw$ from $\mathbb{T}_p$ onto itself. So the closed sets
+   orbits are the preimages of the points of $\mathbb{T}_p$ under the map $w\mapsto nw$ from $\mathbb{T}_p$ onto itself. The closed sets
    $F\subseteq\mathbb{T}_p$ with $R_u(F)\subseteq F$ are the preimages of the closed sets under this map.
 :::
 
@@ -152,6 +163,9 @@ In other words, the action of the monoid $\mathbb{N}$ on $\mathbb{T}_p$ by the p
 (sec-cr-returns)=
 ## Times of return
 
+Every orbit of an irrational rotation comes close to every point of the circle. The time that this takes is bounded, and the bound depends
+neither on the orbit nor on the point.
+
 :::{prf:proposition} Uniform returns of irrational rotations
 :label: prop-uniform-returns-of-irrational-rotations
 
@@ -167,6 +181,8 @@ $d_p(ju,w-v-ku)<\varepsilon$. For $n=k+j$ we obtain $d_p(R_u^n(v),w)=d_p(v+ku+ju
 translations.
 :::
 
+For the return of an orbit to its first point there is an explicit bound, which holds for all rotations.
+
 :::{prf:proposition} Dirichlet's approximation theorem
 :label: prop-dirichlet-returns-of-rotations
 
@@ -176,7 +192,7 @@ $$
 d_p(nu,0)\leq\frac p{N+1}.
 $$
 
-So $d_p(R_u^n(v),v)\leq\frac p{N+1}$ for every $v\in\mathbb{T}_p$. In particular for every real number $\alpha$ there are integers $m$ and
+So $d_p(R_u^n(v),v)\leq\frac p{N+1}$ for every $v\in\mathbb{T}_p$. In particular, for every real number $\alpha$ there are integers $m$ and
 $n$ with $1\leq n\leq N$ and $|n\alpha-m|\leq\frac1{N+1}$.
 :::
 
@@ -187,9 +203,11 @@ their sum is $p$. So one of them is at most $\frac p{N+1}$. Since $\pi_p(p)=0=\p
 representatives of $ju$ and $ku$ for two different indices $j<k$ between $0$ and $N$. By {prf:ref}`prop-circle-metric` we have
 $d_p((k-j)u,0)=d_p(ku,ju)\leq\frac p{N+1}$, and $n=k-j$ has the required property.
 
-The second claim follows from $R_u^n(v)=v+nu$ and the invariance of the metric. The last one is the case $p=1$ and $u=\pi(\alpha)$, since
+The second claim follows from $R_u^n(v)=v+nu$ and the invariance of the metric. The last claim is the case $p=1$ and $u=\pi(\alpha)$, since
 $d(\pi(n\alpha),0)$ is the minimum of the numbers $|n\alpha-m|$ with $m\in\mathbb{Z}$.
 :::
+
+Dirichlet's theorem does not tell on which side of its first point the orbit returns. For an irrational rotation both sides occur.
 
 :::{prf:corollary} Approximation from below
 :label: cor-approximation-from-below
@@ -203,10 +221,16 @@ The set $W=\pi((-\varepsilon,0))$ is open and not empty. By {prf:ref}`thm-circle
 $\pi(n\alpha)\in W$. So there is an integer $m$ with $-\varepsilon<n\alpha-m<0$.
 :::
 
-The number $-\alpha$ is irrational as well. So there are also integers $m$ and $n\geq1$ with $0<n\alpha-m<\varepsilon$.
+Applied to the irrational number $-\alpha$, the corollary gives also integers $m$ and $n\geq1$ with $0<n\alpha-m<\varepsilon$.
 
 (sec-cr-conjugacy)=
 ## Conjugate rotations
+
+Two maps $f$ and $f'$ of a topological space into itself are called topologically conjugate if there is a homeomorphism $h$ of the space
+onto itself with $h\circ f=f'\circ h$. Such a homeomorphism carries the orbits of $f$ to the orbits of $f'$. The size and the density of the
+orbits do not distinguish all rotations: all orbits of irrational rotations are dense, and the orbits of rational rotations with the same
+denominator have the same number of points. The next theorem shows that rotations by different angles are nevertheless not conjugate, unless
+they are inverse to each other.
 
 :::{prf:theorem} Conjugate rotations
 :label: thm-conjugate-circle-rotations
@@ -247,9 +271,8 @@ $h(w)=w$ for all $w\in C_n$. The union of the groups $C_n$ is an infinite subgro
 {prf:ref}`thm-circle-dense-subgroups`(1). So $h$ is the identity, again by {prf:ref}`prop-coincidence-set`(2), and $v=h(u)=u$.
 :::
 
-Two maps $f$ and $f'$ of a topological space into itself for which there is a homeomorphism $h$ with $h\circ f=f'\circ h$ are called
-topologically conjugate. The theorem shows that the rotations of $\mathbb{T}$ by $\pi(\frac15)$ and by $\pi(\frac25)$ are not topologically
-conjugate, although all forward orbits of both maps have five points.
+For example, the rotations of $\mathbb{T}$ by $\pi(\frac15)$ and by $\pi(\frac25)$ are not topologically conjugate, although all forward
+orbits of both maps have five points.
 
 :::{prf:example}
 :label: ex-circle-rotations
@@ -261,44 +284,55 @@ conjugate, although all forward orbits of both maps have five points.
    $\pi(\log_2f)$ of $\mathbb{T}$. A perfect fifth multiplies the frequency by $\frac32$. So passing from a note to its fifth is the
    rotation by $\pi(\theta)$ with $\theta=\log_2\frac32$. The number $\theta$ is irrational: if $n\theta=m$ with integers $n\geq1$ and $m$,
    then $3^n=2^{m+n}$, which is impossible, because $3^n$ is odd and greater than $1$. So a sequence of perfect fifths never returns to its
-   first note, but it comes arbitrarily close to every note. After twelve fifths it is close to the first note, because
-   $\bigl(\tfrac32\bigr)^{12}\approx129.7$ and $2^7=128$. In equal temperament the factor $\frac32$ is replaced by $2^{7/12}$. This gives
-   the rotation by $\pi(\frac7{12})$, whose forward orbits have twelve points.
+   first note, but by {prf:ref}`thm-dense-or-finite-orbits` it comes arbitrarily close to every note. After twelve fifths it is close to the
+   first note, because $\bigl(\tfrac32\bigr)^{12}\approx129.7$ and $2^7=128$. In equal temperament the factor $\frac32$ is replaced by
+   $2^{7/12}$. This gives the rotation by $\pi(\frac7{12})$, whose forward orbits have twelve points.
 :::
 
 % history
 
-The density of the orbits of irrational rotations is a theorem on Diophantine approximation. In a paper of 1884 on systems of linear
-equations Kronecker showed that, for two real numbers $a$ and $a'$ with irrational ratio, the numbers $aw+a'w'$ with integers $w$ and $w'$
-come arbitrarily close to every real number (§1 of {cite}`Kronecker1884`). Hardy and Wright state the density of the fractional parts of the
-multiples of an irrational number under the name of Kronecker's theorem in one dimension, with several proofs (Theorem 439 and Section 23.2
-of {cite}`HardyWright2008`). One of them takes place on the circle. A longest open arc without points of the orbit would be carried by the
-rotations by $-u$, $-2u$, $-3u$, and so on to infinitely many arcs of the same length, no two of which overlap (Section 23.2(iii) of
+The return of an orbit to its first point is the older subject. In a note of 1842 Dirichlet recalls, as known for a long time from the
+theory of continued fractions, that for an irrational number $\alpha$ there are infinitely many pairs of integers $x$ and $y$ for which
+$x-\alpha y$ is smaller than $\frac1y$ in absolute value (p. 93 of {cite}`Dirichlet1842`). The note extends this to linear forms
+$x_0+\alpha_1x_1+\dots+\alpha_mx_m$ that vanish for no integers except $x_0=\dots=x_m=0$: there are infinitely many systems of integers with
+$x_1,\dots,x_m$ not all zero for which the form is smaller in absolute value than $s^{-m}$, where $s$ is the greatest of the numbers
+$|x_1|,\dots,|x_m|$. The proof divides the interval from $0$ to $1$ into $(2n)^m$ equal parts and considers $(2n+1)^m$ values of the form
+modulo $1$, two of which must lie in the same part (p. 94 of {cite}`Dirichlet1842`). For $m=1$ this is the idea of
+{prf:ref}`prop-dirichlet-returns-of-rotations`. Hardy and Wright present it for one number. They add that it does not tell on which side of
+an integer the multiple lies, and that continued fractions give both sides, as in {prf:ref}`cor-approximation-from-below` (Section 11.3 of
 {cite}`HardyWright2008`).
 
-{prf:ref}`prop-dirichlet-returns-of-rotations` is older. In 1842 Dirichlet called it long known from the theory of continued fractions that
-for an irrational number $\alpha$ there are infinitely many pairs of integers $x$ and $y$ for which $x-\alpha y$ is smaller than $\frac1y$
-in absolute value (p. 635 of {cite}`Dirichlet1842`). He extended this to linear forms in several variables. The proof divides the interval
-from $0$ to $1$ into fewer equal parts than there are values of the form modulo $1$, so that two of the values lie in the same part (p. 636
-of {cite}`Dirichlet1842`). Hardy and Wright give the argument for one number (Section 11.3 of {cite}`HardyWright2008`). They add that it
-does not tell on which side of an integer the multiple lies, and that continued fractions give both sides, as in
-{prf:ref}`cor-approximation-from-below`.
+That the orbit of an irrational rotation comes close to every point follows from a theorem that Chebyshev published in 1866. For an
+irrational number $a$ and a given number $b$ there are infinitely many pairs of integers $x$ and $y$ for which $y-ax$ differs from $b$ by
+less than $\frac2x$; for some of these pairs $y-ax$ is greater than $b$, and for others it is smaller (p. 679 of {cite}`Tchebychef1866`).
+Chebyshev restates this for the terms $ax+b$ of an arithmetic progression with irrational difference: the fractional part of $ax+b$ is less
+than $\frac2x$ for infinitely many positive integers $x$ (p. 680 of {cite}`Tchebychef1866`). In 1884 Kronecker studied the approximate
+solution of systems of linear equations in integers. The simplest case is that, for two real numbers $a$ and $a'$ with irrational ratio, the
+numbers $aw+a'w'$ with integers $w$ and $w'$ of either sign come arbitrarily close to every real number; Kronecker mentions that Chebyshev
+had already given certain approximate solutions (§1 of {cite}`Kronecker1884`). The density of the fractional parts of the multiples
+$n\vartheta$ with $n\geq1$ of an irrational number $\vartheta$ is called Kronecker's theorem in one dimension by Hardy and Wright, who give
+several proofs (Theorem 439 and Section 23.2 of {cite}`HardyWright2008`). One of them takes place on the circle: a longest open arc without
+points of the orbit would be carried by the rotations by $-u$, $-2u$, $-3u$, and so on to infinitely many arcs of the same length, no two of
+which overlap.
 
-The history of minimal sets is told on [](#sec-minimal). The text of Walters proves that the rotation of a compact metric group by an
-element $a$ is minimal if and only if the powers of $a$ are dense (Theorem 5.4 of {cite}`Walters1982`). It also contains the theorem that
-two minimal homeomorphisms of compact metric spaces with topological discrete spectrum are topologically conjugate if and only if they have
-the same eigenvalues (Theorem 5.19 of {cite}`Walters1982`). The eigenvalues of a minimal rotation of a compact abelian metric group by $a$
-are the values at $a$ of the characters of the group (p. 136 of {cite}`Walters1982`). For an irrational rotation of the circle they form an
+The history of minimal sets is told on [](#sec-minimal). Walters proves that the rotation of a compact metric group by an element $a$ is
+minimal if and only if the powers of $a$ are dense (Theorem 5.4 of {cite}`Walters1982`). The same book contains the theorem that two minimal
+homeomorphisms of compact metric spaces, both with topological discrete spectrum, are topologically conjugate if and only if they have the
+same eigenvalues (Theorem 5.19 of {cite}`Walters1982`). The eigenvalues of a minimal rotation of a compact abelian metric group by $a$ are
+the values at $a$ of the characters of the group (p. 136 of {cite}`Walters1982`). For an irrational rotation of the circle they form an
 infinite cyclic group, which determines $u$ up to the sign. So {prf:ref}`thm-conjugate-circle-rotations` for irrational rotations is a case
 of that theorem.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the circle of length $p$ is `AddCircle p`, and the density
-of the integer multiples of an element of infinite order is in `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury
-Kudryashov). The file `Mathlib/NumberTheory/WellApproximable.lean` (by Oliver Nash) contains Dirichlet's approximation theorem for the
-circle. Forward orbits, their dichotomy, and closed invariant sets are in `TauCeti/Dynamics/Rotation/Orbit.lean`, and the finite orbits are
-in `TauCeti/Algebra/AddCircle.lean` (both by the Tau Ceti contributors). The description of the isometries of the circle
-({prf:ref}`prop-isometries-of-the-circle`), the uniform bound for the times of return
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the circle of length $p$ is the group `AddCircle` with the
+parameter $p$. The density of the integer multiples of an element of infinite order is in
+`Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury Kudryashov). Dirichlet's approximation theorem is in
+`Mathlib/NumberTheory/WellApproximable.lean` for the circle (by Oliver Nash) and in
+`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` for real numbers (by Michael Geißer and Michael Stoll). Forward orbits of
+irrational rotations, the alternative between dense and finite orbits, closed invariant sets, and the approximation from below are in
+`TauCeti/Dynamics/Rotation/Orbit.lean`, and the points of the orbit of $0$ under a rational rotation are in `TauCeti/Algebra/AddCircle.lean`
+(both by the Tau Ceti contributors). The closed invariant sets of rational rotations ({prf:ref}`thm-orbits-of-rational-rotations`(3)), the
+description of the isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`), the uniform bound for the times of return
 ({prf:ref}`prop-uniform-returns-of-irrational-rotations`), and the classification of the rotations up to conjugacy
 ({prf:ref}`thm-conjugate-circle-rotations`) are not formalised there.
