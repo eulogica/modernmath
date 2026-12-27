@@ -1,17 +1,18 @@
 \section{Ergodic maps}\label{sec:ergodic-maps}
 
-A map that preserves a measure is called ergodic if the space cannot be divided into two invariant measurable sets of positive measure. So
-the dynamics of an ergodic map does not split into two separate parts. For example, a permutation of a finite set with the uniform measure
-is ergodic if and only if it consists of a single cycle, and the rotation of a circle by a rational multiple of the full angle is not
-ergodic, because there are invariant sets made of finitely many short arcs. Every measurable function that is invariant under an ergodic map
-is constant almost everywhere, and two different ergodic probability measures of the same map live on disjoint sets.
+A map that preserves a measure is called ergodic if the space cannot be divided into two invariant measurable sets of positive measure. For
+example, a permutation of a finite set with the uniform measure is ergodic if and only if it consists of a single cycle. The rotation of a
+circle by a rational multiple of the full angle is not ergodic, because some sets made of finitely many short arcs are invariant under it.
+Every measurable real function that is invariant under an ergodic map is constant almost everywhere, and two different ergodic probability
+measures of the same map live on disjoint sets.
 
-This page contains, as its main results, the reduction to sets that are invariant without exception
-(Theorem~\ref{thm:ergodicity-and-invariant-sets}); the theorem that almost every orbit of an ergodic map visits every set of positive
-measure (Theorem~\ref{thm:orbits-of-ergodic-maps}); the description by invariant functions
-(Theorem~\ref{thm:ergodicity-and-invariant-functions}); the invariance of the density of one invariant measure with respect to another
-(Theorem~\ref{thm:density-of-an-invariant-measure}); and the theorem that an ergodic finite measure is, up to a factor, the only invariant
-measure that is absolutely continuous with respect to it (Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic}).
+This page contains, as its main results, the theorem that ergodicity can be tested on the sets that are equal to their preimages, without an
+exceptional null set (Theorem~\ref{thm:ergodicity-and-invariant-sets}); the theorem that a given set of positive measure is visited
+infinitely often by almost every orbit of a conservative ergodic map (Theorem~\ref{thm:orbits-of-ergodic-maps}); the description of
+ergodicity by invariant functions (Theorem~\ref{thm:ergodicity-and-invariant-functions}); the invariance of the density of one invariant
+measure with respect to another (Theorem~\ref{thm:density-of-an-invariant-measure}); and the theorem that an ergodic finite measure is, up
+to a factor, the only invariant measure that is absolutely continuous with respect to it
+(Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic}).
 
 It also contains the definition of ergodic and quasi-ergodic maps (Definition~\ref{def:ergodic-map}); sets that a map sends into themselves
 (Proposition~\ref{prop:subinvariant-sets-of-ergodic-maps}); the rules for changes of the measure, inverses, and iterates
@@ -44,8 +45,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsin
 \end{enumerate}
 \end{definition}
 
-Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps; here the two words tell apart
-whether the measure is invariant or not. The zero measure is ergodic for every measurable map. Often only probability measures are called
+Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps. Here the word ergodic is reserved
+for maps that preserve the measure. The zero measure is ergodic for every measurable map. Often only probability measures are called
 ergodic, which excludes it.
 
 \begin{theorem}[Ergodicity and invariant sets]\label{thm:ergodicity-and-invariant-sets}
@@ -94,16 +95,18 @@ Then $\mu(A)=0$ or $\mu(X\setminus A)=0$.
 If $T(A)\setminus A$ is negligible, then so is $A\setminus T^{-1}(A)$, which is contained in $T^{-1}(T(A)\setminus A)$. So the third
 condition implies the second one, and it is enough to show that $A$ is almost invariant in the first two cases.
 
-Suppose that (1) holds. The sets $A$ and $T^{-1}(A)$ have the same finite measure by Proposition~\ref{prop:measures-of-preimages}(1). If one of
-them is contained in the other almost everywhere, their difference is therefore a null set, and they are equal almost everywhere. Under the
-hypothesis (2) the claim is Theorem~\ref{thm:conservative-criteria}(d) and~(e).
+Suppose that (1) holds. The sets $A$ and $T^{-1}(A)$ have the same finite measure by Proposition~\ref{prop:measures-of-preimages}(1). If one
+of them is contained in the other almost everywhere, their difference is therefore a null set, and they are equal almost everywhere. Under
+the hypothesis (2) the set $A$ is almost invariant by Theorem~\ref{thm:conservative-criteria}(d) and~(e).
 \end{proof}
 
 Some hypothesis of this kind is needed. The map $x\mapsto x+1$ of $\mathbb{Z}$ is ergodic for counting measure
-(Example~\ref{ex:ergodic-maps}(3)), and it maps the set $\mathbb{N}$ into itself.
+(Example~\ref{ex:ergodic-maps}(3)) and maps $\mathbb{N}$ into itself, but neither $\mathbb{N}$ nor its complement is a null set.
 
 \begin{theorem}[Orbits of ergodic maps]\label{thm:orbits-of-ergodic-maps}
 \uses{def:ergodic-map, def:conservative-map}
+\source{\cite[Remark~1, p.~9]{BlackmoreBalinskyKyciaPrykarpatski2021} (statement, with one visit in place of infinitely
+  many, for maps that are nonsingular in the narrower sense)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsingular for $\mu$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $T$ is quasi-ergodic and conservative for $\mu$;
@@ -115,7 +118,7 @@ In particular (b) holds if $\mu$ is finite and $T$ is ergodic for $\mu$.
 \begin{proof}
 \uses{prop:subinvariant-sets-of-ergodic-maps, thm:poincare-recurrence, thm:conservative-criteria, thm:ergodicity-and-invariant-sets,
   thm:finite-invariant-measures-are-conservative}
-\source{\cite[Theorem~2.1.10]{KotusUrbanski2020}}
+\source{\cite[Theorem~2.1.10]{KotusUrbanski2020}; see also \cite[Proposition~2.3]{DanilenkoSilva2022} (for invertible maps)}
 Let (a) hold, and let $A\in\mathcal{A}$ with $\mu(A)>0$. The set $V=\bigcup_{n\geq0}T^{-n}(A)$ satisfies $T^{-1}(V)\subseteq V$ and
 $\mu(V)\geq\mu(A)>0$. By Proposition~\ref{prop:subinvariant-sets-of-ergodic-maps} we have $\mu(X\setminus V)=0$. So for almost every $x$ there
 is $k$ with $T^k(x)\in A$, and (b) follows from Theorem~\ref{thm:poincare-recurrence}(2).
@@ -144,9 +147,9 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 \begin{proof}
 \uses{thm:ergodicity-and-invariant-sets, prop:rules-for-measure-preserving-maps, prop:nonsingular-maps, def:ergodic-map,
   def:absolute-continuity}
-(1) Let $A\in\mathcal{A}$ with $T^{-1}(A)=A$. One of the sets $A$ and $X\setminus A$ is a null set of $\mu$, and hence of $\nu$. So the first
-statement follows from Theorem~\ref{thm:ergodicity-and-invariant-sets}(1). For the second one note that $c\mu\ll\mu$, and that $T$ preserves
-$c\mu$ by Proposition~\ref{prop:rules-for-measure-preserving-maps}(6).
+(1) Let $A\in\mathcal{A}$ with $T^{-1}(A)=A$. One of the sets $A$ and $X\setminus A$ is a null set of $\mu$, and hence of $\nu$. So the
+first statement follows from Theorem~\ref{thm:ergodicity-and-invariant-sets}(1). It implies the second one, because $c\mu\ll\mu$ and $T$
+preserves $c\mu$ by Proposition~\ref{prop:rules-for-measure-preserving-maps}(6).
 
 (2) The map $T^{-1}$ preserves $\mu$ by Proposition~\ref{prop:rules-for-measure-preserving-maps}(4). A set $A\in\mathcal{A}$ that is equal
 to its preimage $T(A)$ under $T^{-1}$ satisfies $T^{-1}(A)=A$, and so it is null or conull.
@@ -155,7 +158,7 @@ to its preimage $T(A)$ under $T^{-1}$ satisfies $T^{-1}(A)=A$, and so it is null
 So $A$ is almost invariant under $T^n$, and it is null or conull.
 \end{proof}
 
-The converse of (3) fails: the exchange of two points is ergodic for the uniform measure, but its square is the identity, which is not
+The converse of (3) fails: the exchange of two points is ergodic for the uniform measure, but its square, the identity, is not
 (Example~\ref{ex:ergodic-maps}(2)).
 
 \begin{proposition}[Factors of ergodic maps]\label{prop:factors-of-ergodic-maps}
@@ -281,7 +284,8 @@ we call $D_1$, is contained in $\{f>c\}$, and the other one, $D_2$, is contained
 \int_{D_1}(f-c)\,d\nu+c\,\nu(D_1)=\mu(D_1)=\mu(D_2)\leq c\,\nu(D_2)=c\,\nu(D_1)<\infty .
 \]
 So the integral of the positive function $f-c$ over $D_1$ is zero, and $\nu(D_1)=0$ by Proposition~\ref{prop:markov-inequality}(2). Hence
-$\nu(D_2)=0$ as well, and $A=T^{-1}(A)$ almost everywhere for $\nu$. This is the claim, or the claim for the complements.
+$\nu(D_2)=0$ as well, and $A=T^{-1}(A)$ almost everywhere for $\nu$. This is the claim if $A=\{f>c\}$, and it gives the claim by taking
+complements if $A=\{f\leq c\}$.
 
 If $f(T(x))\neq f(x)$, then there is a rational number $c>0$ such that exactly one of the numbers $f(T(x))$ and $f(x)$ is greater than $c$.
 So $x$ lies in one of the countably many null sets $T^{-1}(\{f>c\})\mathbin{\triangle}\{f>c\}$.
@@ -296,6 +300,7 @@ $1_Af$,
 \begin{theorem}[Uniqueness of absolutely continuous invariant measures]\label{thm:invariant-measures-absolutely-continuous-to-ergodic}
 \uses{def:ergodic-map, def:absolute-continuity}
 \origin{\cite[pp.~366--368]{BirkhoffSmith1928} (for bijective transformations of a surface and measures with bounded densities)}
+\source{see also \cite[Corollary~1, p.~1126]{BlumHanson1960} (for bijective maps and probability measures)}
 Let $\mu$ be a finite measure on a measurable space $X$, let $T\colon X\to X$ be ergodic for $\mu$, and let $\nu$ be a measure on $X$ with
 $\nu\ll\mu$ that is preserved by $T$. Then $\nu=c\mu$ for some $c\in[0,\infty]$. If moreover $\nu(X)=\mu(X)$, then $\nu=\mu$.
 \end{theorem}
@@ -314,13 +319,14 @@ The measure $\nu$ is not assumed to be finite. For infinite $\mu$ the theorem fa
 
 \begin{corollary}[Ergodic measures are mutually singular]\label{cor:ergodic-measures-are-mutually-singular}
 \uses{def:ergodic-map, def:mutually-singular-measures}
+\origin{\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary} (for maps onto the space)}
 Let $T\colon X\to X$ be a measurable map, and let $\mu$ and $\nu$ be finite measures on $X$ that are ergodic for $T$. Then $\mu\perp\nu$, or
 $\nu=c\mu$ for some $c\in(0,\infty)$. In particular two different ergodic probability measures of $T$ are mutually singular.
 \end{corollary}
 
 \begin{proof}
 \uses{prop:lebesgue-decomposition-of-invariant-measures, thm:invariant-measures-absolutely-continuous-to-ergodic, thm:lebesgue-decomposition}
-\source{see also \cite[Corollary~3.4.3]{Hochman2013}}
+\source{see also \cite[Corollary~2, p.~1126]{BlumHanson1960}; see also \cite[Corollary~3.4.3]{Hochman2013}}
 Let $\nu=\nu_a+\nu_s$ be the Lebesgue decomposition with respect to $\mu$. If $\nu_a=0$, then $\nu=\nu_s\perp\mu$. Let $\nu_a\neq0$. The map $T$
 preserves $\nu_a$ by Proposition~\ref{prop:lebesgue-decomposition-of-invariant-measures}, and $\nu_a$ is absolutely continuous with respect to
 $\mu$ and to $\nu$. By Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} there are $a,b\in[0,\infty]$ with $\nu_a=a\mu$ and
@@ -398,21 +404,31 @@ set has a measure strictly between zero and the measure of the surface \cite[p.~
 paper for the name \cite[p.~1018]{Halmos1949}. Birkhoff and Smith proved that a transformation with an invariant integral has this property
 if and only if no two of its invariant integrals are linearly independent \cite[pp.~366--368]{BirkhoffSmith1928}. The proof shows that the
 quotient of the densities of two invariant integrals is almost invariant, as in Theorem~\ref{thm:density-of-an-invariant-measure}, and
-Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} is the general form of one implication. Their first example is a
-translation of the torus \cite[p.~368]{BirkhoffSmith1928}.
+Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} is the general form of one implication. Their example of a metrically
+transitive transformation is a translation of the torus \cite[p.~368]{BirkhoffSmith1928}.
 
-Von Neumann called a flow ergodic if the mean time that its orbits spend in a set does not depend on the orbit, up to a null set. As a
-consequence of the mean ergodic theorem, published in 1932, a flow is ergodic if and only if all invariant functions in $L^2$ are constant,
-and if and only if every measurable set that is invariant up to a null set is null or conull \cite[pp.~78--79]{vonNeumann1932Ergodic}. This
-second condition is the present definition. Halmos's survey of 1949 uses the word indecomposable, mentions metrically transitive and ergodic
-as the usual names, and adds that ergodicity means that $1$ is a simple eigenvalue of the operator $g\mapsto g\circ T$
-\cite[pp.~1018 and~1023]{Halmos1949}.
+Von Neumann called a flow ergodic if the limit of the mean time that an orbit spends in a set does not depend on the orbit, up to a null
+set. As a consequence of the mean ergodic theorem, published in 1932, a flow is ergodic if and only if all invariant functions in $L^2$ are
+constant, and if and only if every measurable set that is invariant up to a null set is null or conull
+\cite[pp.~78--79]{vonNeumann1932Ergodic}. This second condition is the present definition. Halmos's survey of 1949 uses the word
+indecomposable, mentions metrically transitive and ergodic as the usual names \cite[p.~1018]{Halmos1949}, and adds that ergodicity means
+that $1$ is a simple eigenvalue of the operator $g\mapsto g\circ T$ \cite[p.~1023]{Halmos1949}.
+
+In 1958 Lamperti proved Corollary~\ref{cor:ergodic-measures-are-mutually-singular} with the pointwise ergodic theorem
+\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary}. The lemma is stated there for all $\sigma$-finite measures; for infinite measures it
+needs a further hypothesis on the map, as Example~\ref{ex:densities-of-infinite-invariant-measures} shows. In 1960 Blum and Hanson, who
+mention an earlier special case of Harris, gave a proof without an ergodic theorem for bijective maps and probability measures. Their
+argument also gives Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} in this case
+\cite[Corollaries~1 and~2, p.~1126]{BlumHanson1960}.
 
 The equivalence of the definitions with invariant and with almost invariant sets and functions is in the lecture notes of Hochman, for
 probability measures \cite[Lemma~3.1.5]{Hochman2013}, which also contain the mutual singularity of ergodic measures
-\cite[Corollary~3.4.3]{Hochman2013}. Theorem~\ref{thm:orbits-of-ergodic-maps} is in the text of Kotus and Urbański
-\cite[Theorem~2.1.10]{KotusUrbanski2020}. Both are cited in the versions that their authors have posted. The survey of Danilenko and Silva
-uses the word ergodic also for the maps that are called quasi-ergodic here \cite[Glossary]{DanilenkoSilva2022}.
+\cite[Corollary~3.4.3]{Hochman2013}. Theorem~\ref{thm:orbits-of-ergodic-maps} is proved in the text of Kotus and Urbański
+\cite[Theorem~2.1.10]{KotusUrbanski2020}. It is stated in the survey of Danilenko and Silva for invertible maps
+\cite[Proposition~2.3]{DanilenkoSilva2022}, and in the paper of Blackmore, Balinsky, Kycia, and Prykarpatski
+\cite[Remark~1, p.~9]{BlackmoreBalinskyKyciaPrykarpatski2021}. The survey uses the word ergodic also for the maps that are called
+quasi-ergodic here \cite[Glossary]{DanilenkoSilva2022}. The notes, the text of Kotus and Urbański, and the survey are cited in the versions
+that their authors have posted.
 
 % formalisation-note
 
@@ -422,5 +438,5 @@ invariant sets alone. Invariant functions are in \nolinkurl{Mathlib/Dynamics/Erg
 \nolinkurl{Mathlib/Dynamics/Ergodic/RadonNikodym.lean}, and the measures that are absolutely continuous with respect to an ergodic measure
 in \nolinkurl{Mathlib/Dynamics/Ergodic/Extreme.lean} (all by Yury Kudryashov). For the invariance of the density and for the uniqueness
 Mathlib assumes that both measures are finite; Theorems~\ref{thm:density-of-an-invariant-measure}
-and~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} need this for one of them only. Factors, with the equation $\varphi\circ T=S\circ\varphi$ up to a null set, are in
-\nolinkurl{TauCeti/Dynamics/Ergodic/Factor.lean} (by the Tau Ceti contributors).
+and~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} need this for one of them only. Factors, with the equation
+$\varphi\circ T=S\circ\varphi$ up to a null set, are in \nolinkurl{TauCeti/Dynamics/Ergodic/Factor.lean} (by the Tau Ceti contributors).

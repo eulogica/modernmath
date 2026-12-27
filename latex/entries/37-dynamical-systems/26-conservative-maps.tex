@@ -1,24 +1,24 @@
 \section{Conservative maps and Poincaré recurrence}\label{sec:conservative-maps-recurrence}
 
-A conservative map of a measure space is a map that respects null sets and for which every set of positive measure contains a point that
-returns to the set. Then almost every point of the set returns to it, and does so infinitely often. A map that preserves a finite measure is
-conservative, and so almost every point of a set returns to it: this is the Poincaré recurrence theorem. For example, if a circle is rotated
-again and again by the same angle, then almost every point of a given arc comes back to the arc infinitely often. A translation of the real
-line preserves the length, but no point of a short interval comes back to it: for infinite measures the recurrence is an additional
-property.
+A conservative map of a measure space is a measurable map under which the preimages of null sets are null sets and every measurable set of
+positive measure contains a point that returns to it. Then almost every point of a measurable set returns to the set infinitely often. Every
+map that preserves a finite measure is conservative, and for such maps this is the Poincaré recurrence theorem. For example, if a circle is
+rotated again and again by the same angle, then almost every point of a given arc comes back to the arc infinitely often. The translation of
+the real line by a distance $t>0$ preserves length, but no point of an interval shorter than $t$ comes back to it. So for infinite measures
+recurrence is an additional property.
 
 This page contains, as its main results, the equivalent forms of conservativity (Theorem~\ref{thm:conservative-criteria}); the
 conservativity of the maps that preserve a finite measure, with a bound for the first return
-(Theorem~\ref{thm:finite-invariant-measures-are-conservative}); the Poincaré recurrence theorem (Theorem~\ref{thm:poincare-recurrence}); its
-form for topological spaces (Theorem~\ref{thm:almost-every-point-is-recurrent}); and the theorem that the iterates of a conservative map are
-conservative (Theorem~\ref{thm:iterates-of-conservative-maps}).
+(Theorem~\ref{thm:finite-invariant-measures-are-conservative}); the Poincaré recurrence theorem (Theorem~\ref{thm:poincare-recurrence}); the
+theorem that almost every point of a space with a countable base is recurrent (Theorem~\ref{thm:almost-every-point-is-recurrent}); and the
+theorem that the iterates of a conservative map are conservative (Theorem~\ref{thm:iterates-of-conservative-maps}).
 
 It also contains the definitions of conservative maps and wandering sets (Definition~\ref{def:conservative-map}) and of recurrent points
 (Definition~\ref{def:recurrent-point}); the first properties of wandering sets (Lemma~\ref{lem:wandering-sets}); the behaviour of
 conservative maps under changes of the measure, restriction, and inversion (Proposition~\ref{prop:operations-on-conservative-maps}); a
-criterion for infinite invariant measures (Proposition~\ref{prop:conservative-by-visits-to-a-finite-set}); and examples, among them
-Dirichlet's approximation theorem (Example~\ref{ex:conservative-maps}) and Boole's transformation of the real line
-(Example~\ref{ex:boole-transformation}).
+criterion for infinite invariant measures (Proposition~\ref{prop:conservative-by-visits-to-a-finite-set}); and examples, among them the
+rotations, whose recurrence gives Dirichlet's approximation theorem again (Example~\ref{ex:conservative-maps}), and Boole's transformation
+of the real line (Example~\ref{ex:boole-transformation}).
 
 \paragraph{Conventions.} The conventions are those of Page~\ref{sec:measure-preserving-maps}. In particular $(X,\mathcal{A},\mu)$ is a
 measure space, $\mathcal{A}_\mu$ is the domain of the completion of $\mu$, $\mathbb{N}=\{0,1,2,\dots\}$, and $T^{-n}(A)$ is the preimage of
@@ -80,7 +80,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsin
 
 \begin{proof}
 \uses{lem:wandering-sets, prop:nonsingular-maps, prop:negligible-sets, def:conservative-map}
-\source{\cite[Proposition~2.1]{DanilenkoSilva2022} (statement of the equivalence, for $\sigma$-finite measures on standard Borel spaces)}
+\source{\cite[Proposition~2.1]{DanilenkoSilva2022} (statement of the equivalence, for invertible maps
+  and $\sigma$-finite measures on standard Borel spaces)}
 If (a) holds, then a wandering set of positive measure would contain a point that returns to it, in contradiction to
 Lemma~\ref{lem:wandering-sets}(1). So (b) holds. By Lemma~\ref{lem:wandering-sets}(2) the condition (b) implies (c), and (c) clearly implies
 (a).
@@ -150,7 +151,7 @@ returns to it.
 contains one that returns under $T^{-1}$.
 \end{proof}
 
-For an infinite invariant measure the following criterion is often enough.
+If an invariant measure is infinite, the following criterion often shows that the map is conservative.
 
 \begin{proposition}[Conservativity from visits to a set of finite measure]\label{prop:conservative-by-visits-to-a-finite-set}
 \uses{def:conservative-map, def:measure-preserving-map}
@@ -226,6 +227,7 @@ $T^{n_k}(x)\to x$. This notion concerns points; for recurrent sets of integers s
 
 \begin{theorem}[Recurrence of almost every point]\label{thm:almost-every-point-is-recurrent}
 \uses{def:conservative-map, def:recurrent-point, def:countability-axioms, def:strictly-positive-measure, def:dense}
+\source{\cite[Section~1]{HussainLiSimmonsWang2022} (statement of item (1), for probability measures on metric spaces)}
 Let $X$ be a topological space, let $\mu$ be a measure on a $\sigma$-algebra $\mathcal{A}$ that contains the open subsets of $X$, and let
 $T\colon X\to X$ be conservative for $\mu$.
 \begin{enumerate}
@@ -267,7 +269,7 @@ $j=\frac{n-m}k\geq1$.
 
 \subsection{Examples}\label{sec:cons-examples}
 
-\begin{example}[Translations, rotations, and Dirichlet's approximation theorem]\label{ex:conservative-maps}
+\begin{example}[Translations, rotations, and approximation by fractions]\label{ex:conservative-maps}
 \uses{def:conservative-map, thm:finite-invariant-measures-are-conservative, ex:measure-preserving-maps, ex:counting-point-measures,
   def:product-measure}
 \begin{enumerate}
@@ -302,11 +304,13 @@ class of $m\theta$. So $|m\theta-q|<\varepsilon$ for some integer $q$. We do thi
 $\frac1{N+1}$. One number $m$ occurs infinitely often, and the distance from $m\theta$ to the nearest integer is at most $\frac1{N+1}$.
 \end{proof}
 
-Item (4) is Dirichlet's approximation theorem; for the approximation of several numbers compare
-Corollary~\ref{cor:simultaneous-approximation}.
+Item (4) is Dirichlet's approximation theorem, which the bound for the first return in
+Theorem~\ref{thm:finite-invariant-measures-are-conservative}(1) proves again. The form with $1\leq m\leq N+1$ and $|m\theta-q|<\frac1{N+1}$
+is the case of one number in Corollary~\ref{cor:simultaneous-approximation}, which follows from Minkowski's theorem on linear forms.
 
 \begin{example}[Boole's transformation]\label{ex:boole-transformation}
 \uses{def:conservative-map, def:measure-preserving-map, thm:lebesgue-measure, prop:conservative-by-visits-to-a-finite-set}
+\source{\cite[Section~3, pp.~8--9]{BlackmoreBalinskyKyciaPrykarpatski2021} (invariance of Lebesgue measure)}
 Let $T\colon\mathbb{R}\to\mathbb{R}$ be the map with $T(x)=x-\frac1x$ for $x\neq0$ and $T(0)=0$. It preserves Lebesgue measure $\lambda$, and it
 is conservative for $\lambda$.
 \end{example}
@@ -330,32 +334,45 @@ from $T(-x)=-T(x)$. So $T$ is conservative by Proposition~\ref{prop:conservative
 
 \history
 
-The recurrence theorem is in Poincaré's memoir of 1890 on the three-body problem. It concerns the solutions of a system of differential
-equations that remain in a bounded region and preserve the volume, and it says that every region, however small, is crossed infinitely often
-by some of them. The proof compares the volumes of the images of the region at equidistant times, as in
+The recurrence theorem is in Poincaré's memoir of 1890 on the three-body problem. It concerns a system of differential equations whose
+solutions remain in a bounded region and preserve the volume, and it says that every region, however small, is crossed infinitely often by
+some solutions. The proof compares the volumes of the images of the region at equidistant times, as in
 Theorem~\ref{thm:finite-invariant-measures-are-conservative} \cite[\S~8, Théorème~I, pp.~69--70]{Poincare1890TroisCorps}. A corollary makes
 precise in which sense the solutions that cross the region only finitely often are exceptional: with probabilities that are proportional to
 volumes, the probability that a solution which starts in the region crosses it at most $k$ times is zero for every $k$
 \cite[\S~8, pp.~71--72]{Poincare1890TroisCorps}. The memoir then extends the theorem to positive integral invariants in any number of
 variables, and to solutions that need not be bounded if the invariant of the whole space is finite
-\cite[\S~8, pp.~72--73]{Poincare1890TroisCorps}. For measurable sets and for almost every point the theorem is stated in Halmos's survey of
-1949 \cite[p.~1015]{Halmos1949}, which refers for it to a paper of Carathéodory of 1919 \cite{Caratheodory1919}. We have not seen that
-paper.
+\cite[\S~8, pp.~72--73]{Poincare1890TroisCorps}.
 
-In 1932 Hopf characterised the transformations that have a finite invariant measure by a property of incompressibility that involves
-divisions of the sets into countably many pieces \cite[pp.~374 and~387]{Hopf1932Measure}. Wandering sets, and the equivalence of the
-conditions (b) and (d) of Theorem~\ref{thm:conservative-criteria}, are in Maharam's paper of 1964, for bijective maps of $\sigma$-finite
-measure spaces that respect null sets in both directions; the maps with these properties are called incompressible there
-\cite[2.3, pp.~36--37]{Maharam1964}. The same paper credits the statement on iterates in Theorem~\ref{thm:iterates-of-conservative-maps} to
-Halmos \cite[footnote~2, p.~37]{Maharam1964} and names p.~738 of a paper of 1947 \cite{Halmos1947}, which we have not seen.
+In 1935 Khintchine stated the theorem for a flow on a set $V$ that preserves a measure $\mu$, in the form of
+Theorem~\ref{thm:poincare-recurrence}(3), and sharpened it: for a set $E$ of positive measure and $\varepsilon>0$, the times at which $E$
+and its image have an intersection of measure greater than $\mu(E)^2/\mu(V)-\varepsilon$ are relatively dense \cite[p.~177]{Khintchine1935}.
+For measurable sets and for almost every point the theorem is stated in Halmos's survey of 1949 \cite[p.~1015]{Halmos1949}, which refers for
+it to a paper of Carathéodory of 1919 \cite{Caratheodory1919}. We have not seen that paper.
 
-For maps that need not be bijective the equivalent forms of conservativity are collected in the survey of Danilenko and Silva
-\cite[Proposition~2.1]{DanilenkoSilva2022}, and Kotus and Urbański prove the recurrence theorem in this generality, under the name of
-Halmos's recurrence theorem \cite[Theorem~2.1.7 and Corollary~2.1.8]{KotusUrbanski2020}. Frantzikinakis and McCutcheon give the forms of the
-theorem for sets, for points, and for metric spaces, with the remark that they hold for conservative systems
-\cite[Theorems~2.1--2.3]{FrantzikinakisMcCutcheon2007}. The form for second countable spaces in
-Theorem~\ref{thm:almost-every-point-is-recurrent} is proved for separable metric spaces in the lecture notes of Hochman
-\cite[Proposition~2.2.5]{Hochman2013}. The surveys and notes of this paragraph are cited in the versions that their authors have posted.
+The word wandering is used in the paper of Birkhoff and Smith of 1928, for regions no two of whose images under the iterates of a map meet
+\cite[pp.~368--369]{BirkhoffSmith1928}. In 1932 Hopf characterised the transformations that have a finite invariant measure by a property of
+incompressibility that involves divisions of the sets into countably many pieces \cite[pp.~374 and~387]{Hopf1932Measure}. Halmos's survey of
+1949 calls a bijective map that respects null sets incompressible if a set that is contained in its image is always equal to it up to a null
+set, and uses this condition in an ergodic theorem for maps that need not preserve a measure \cite[Section~3, p.~1017]{Halmos1949}.
+Maharam's paper of 1964 states the equivalence of the conditions (b) and (d) of Theorem~\ref{thm:conservative-criteria}, in terms of
+wandering sets and incompressible maps, for bijective maps of $\sigma$-finite measure spaces that respect null sets in both directions
+\cite[2.3, pp.~36--37]{Maharam1964}. It credits the statement on iterates in Theorem~\ref{thm:iterates-of-conservative-maps} to Halmos
+\cite[footnote~2, p.~37]{Maharam1964} and names p.~738 of a paper of 1947 \cite{Halmos1947}, which we have not seen.
+
+The survey of Danilenko and Silva collects the equivalent forms of conservativity for invertible maps
+\cite[Proposition~2.1]{DanilenkoSilva2022}. For maps that need not be bijective Kotus and Urbański prove the recurrence theorem, under the
+name of Halmos's recurrence theorem \cite[Theorem~2.1.7 and Corollary~2.1.8]{KotusUrbanski2020}. Frantzikinakis and McCutcheon give the
+forms of the theorem for sets, for points, and for metric spaces, with the remark that they hold for conservative systems
+\cite[Theorems~2.1--2.3]{FrantzikinakisMcCutcheon2007}. For probability measures on metric spaces with a countable base,
+Theorem~\ref{thm:almost-every-point-is-recurrent}(1) is stated in a paper of Hussain, Li, Simmons, and Wang
+\cite[Section~1]{HussainLiSimmonsWang2022} and proved in the lecture notes of Hochman \cite[Proposition~2.2.5]{Hochman2013}. The surveys and
+notes of this paragraph are cited in the versions that their authors have posted.
+
+Blackmore, Balinsky, Kycia, and Prykarpatski attribute the map of Example~\ref{ex:boole-transformation} to a memoir of Boole of 1857, and
+they check that it preserves Lebesgue measure. They report that Adler and Weiss proved in 1973 that it is ergodic, by means of the interval
+$[-1,1]$, which almost every orbit visits \cite[Section~3, pp.~8--9]{BlackmoreBalinskyKyciaPrykarpatski2021}. The proof of conservativity in
+Example~\ref{ex:boole-transformation} uses the same interval.
 
 % formalisation-note
 

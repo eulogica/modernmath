@@ -1,18 +1,18 @@
 (sec-ergodic-maps)=
 # Ergodic maps
 
-A map that preserves a measure is called ergodic if the space cannot be divided into two invariant measurable sets of positive measure. So
-the dynamics of an ergodic map does not split into two separate parts. For example, a permutation of a finite set with the uniform measure
-is ergodic if and only if it consists of a single cycle, and the rotation of a circle by a rational multiple of the full angle is not
-ergodic, because there are invariant sets made of finitely many short arcs. Every measurable function that is invariant under an ergodic map
-is constant almost everywhere, and two different ergodic probability measures of the same map live on disjoint sets.
+A map that preserves a measure is called ergodic if the space cannot be divided into two invariant measurable sets of positive measure. For
+example, a permutation of a finite set with the uniform measure is ergodic if and only if it consists of a single cycle. The rotation of a
+circle by a rational multiple of the full angle is not ergodic, because some sets made of finitely many short arcs are invariant under it.
+Every measurable real function that is invariant under an ergodic map is constant almost everywhere, and two different ergodic probability
+measures of the same map live on disjoint sets.
 
-This page contains, as its main results, the reduction to sets that are invariant without exception
-({prf:ref}`thm-ergodicity-and-invariant-sets`); the theorem that almost every orbit of an ergodic map visits every set of positive measure
-({prf:ref}`thm-orbits-of-ergodic-maps`); the description by invariant functions ({prf:ref}`thm-ergodicity-and-invariant-functions`); the
-invariance of the density of one invariant measure with respect to another ({prf:ref}`thm-density-of-an-invariant-measure`); and the theorem
-that an ergodic finite measure is, up to a factor, the only invariant measure that is absolutely continuous with respect to it
-({prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic`).
+This page contains, as its main results, the theorem that ergodicity can be tested on the sets that are equal to their preimages, without an
+exceptional null set ({prf:ref}`thm-ergodicity-and-invariant-sets`); the theorem that a given set of positive measure is visited infinitely
+often by almost every orbit of a conservative ergodic map ({prf:ref}`thm-orbits-of-ergodic-maps`); the description of ergodicity by
+invariant functions ({prf:ref}`thm-ergodicity-and-invariant-functions`); the invariance of the density of one invariant measure with respect
+to another ({prf:ref}`thm-density-of-an-invariant-measure`); and the theorem that an ergodic finite measure is, up to a factor, the only
+invariant measure that is absolutely continuous with respect to it ({prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic`).
 
 It also contains the definition of ergodic and quasi-ergodic maps ({prf:ref}`def-ergodic-map`); sets that a map sends into themselves
 ({prf:ref}`prop-subinvariant-sets-of-ergodic-maps`); the rules for changes of the measure, inverses, and iterates
@@ -40,8 +40,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsin
 1. The map $T$ is *ergodic* for $\mu$, and the measure $\mu$ is *ergodic* for $T$, if $T$ preserves $\mu$ and is quasi-ergodic for $\mu$.
 :::
 
-Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps; here the two words tell apart
-whether the measure is invariant or not. The zero measure is ergodic for every measurable map. Often only probability measures are called
+Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps. Here the word ergodic is reserved
+for maps that preserve the measure. The zero measure is ergodic for every measurable map. Often only probability measures are called
 ergodic, which excludes it.
 
 :::{prf:theorem} Ergodicity and invariant sets
@@ -89,11 +89,11 @@ condition implies the second one, and it is enough to show that $A$ is almost in
 
 Suppose that (1) holds. The sets $A$ and $T^{-1}(A)$ have the same finite measure by {prf:ref}`prop-measures-of-preimages`(1). If one of
 them is contained in the other almost everywhere, their difference is therefore a null set, and they are equal almost everywhere. Under the
-hypothesis (2) the claim is {prf:ref}`thm-conservative-criteria`(d) and (e).
+hypothesis (2) the set $A$ is almost invariant by {prf:ref}`thm-conservative-criteria`(d) and (e).
 :::
 
 Some hypothesis of this kind is needed. The map $x\mapsto x+1$ of $\mathbb{Z}$ is ergodic for counting measure
-({prf:ref}`ex-ergodic-maps`(3)), and it maps the set $\mathbb{N}$ into itself.
+({prf:ref}`ex-ergodic-maps`(3)) and maps $\mathbb{N}$ into itself, but neither $\mathbb{N}$ nor its complement is a null set.
 
 :::{prf:theorem} Orbits of ergodic maps
 :label: thm-orbits-of-ergodic-maps
@@ -135,7 +135,7 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 
 :::{prf:proof}
 (1) Let $A\in\mathcal{A}$ with $T^{-1}(A)=A$. One of the sets $A$ and $X\setminus A$ is a null set of $\mu$, and hence of $\nu$. So the
-first statement follows from {prf:ref}`thm-ergodicity-and-invariant-sets`(1). For the second one note that $c\mu\ll\mu$, and that $T$
+first statement follows from {prf:ref}`thm-ergodicity-and-invariant-sets`(1). It implies the second one, because $c\mu\ll\mu$ and $T$
 preserves $c\mu$ by {prf:ref}`prop-rules-for-measure-preserving-maps`(6).
 
 (2) The map $T^{-1}$ preserves $\mu$ by {prf:ref}`prop-rules-for-measure-preserving-maps`(4). A set $A\in\mathcal{A}$ that is equal to its
@@ -145,7 +145,7 @@ preimage $T(A)$ under $T^{-1}$ satisfies $T^{-1}(A)=A$, and so it is null or con
 $A$ is almost invariant under $T^n$, and it is null or conull.
 :::
 
-The converse of (3) fails: the exchange of two points is ergodic for the uniform measure, but its square is the identity, which is not
+The converse of (3) fails: the exchange of two points is ergodic for the uniform measure, but its square, the identity, is not
 ({prf:ref}`ex-ergodic-maps`(2)).
 
 :::{prf:proposition} Factors of ergodic maps
@@ -269,7 +269,8 @@ $$
 $$
 
 So the integral of the positive function $f-c$ over $D_1$ is zero, and $\nu(D_1)=0$ by {prf:ref}`prop-markov-inequality`(2). Hence
-$\nu(D_2)=0$ as well, and $A=T^{-1}(A)$ almost everywhere for $\nu$. This is the claim, or the claim for the complements.
+$\nu(D_2)=0$ as well, and $A=T^{-1}(A)$ almost everywhere for $\nu$. This is the claim if $A=\{f>c\}$, and it gives the claim by taking
+complements if $A=\{f\leq c\}$.
 
 If $f(T(x))\neq f(x)$, then there is a rational number $c>0$ such that exactly one of the numbers $f(T(x))$ and $f(x)$ is greater than $c$.
 So $x$ lies in one of the countably many null sets $T^{-1}(\{f>c\})\mathbin{\triangle}\{f>c\}$.
@@ -381,20 +382,30 @@ this paper for the name (p. 1018 of {cite}`Halmos1949`). Birkhoff and Smith prov
 property if and only if no two of its invariant integrals are linearly independent (pp. 366–368 of {cite}`BirkhoffSmith1928`). The proof
 shows that the quotient of the densities of two invariant integrals is almost invariant, as in
 {prf:ref}`thm-density-of-an-invariant-measure`, and {prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic` is the general form
-of one implication. Their first example is a translation of the torus (p. 368 of {cite}`BirkhoffSmith1928`).
+of one implication. Their example of a metrically transitive transformation is a translation of the torus (p. 368 of
+{cite}`BirkhoffSmith1928`).
 
-Von Neumann called a flow ergodic if the mean time that its orbits spend in a set does not depend on the orbit, up to a null set. As a
-consequence of the mean ergodic theorem, published in 1932, a flow is ergodic if and only if all invariant functions in $L^2$ are constant,
-and if and only if every measurable set that is invariant up to a null set is null or conull (pp. 78–79 of {cite}`vonNeumann1932Ergodic`).
-This second condition is the present definition. Halmos's survey of 1949 uses the word indecomposable, mentions metrically transitive and
-ergodic as the usual names, and adds that ergodicity means that $1$ is a simple eigenvalue of the operator $g\mapsto g\circ T$ (pp. 1018 and
-1023 of {cite}`Halmos1949`).
+Von Neumann called a flow ergodic if the limit of the mean time that an orbit spends in a set does not depend on the orbit, up to a null
+set. As a consequence of the mean ergodic theorem, published in 1932, a flow is ergodic if and only if all invariant functions in $L^2$ are
+constant, and if and only if every measurable set that is invariant up to a null set is null or conull (pp. 78–79 of
+{cite}`vonNeumann1932Ergodic`). This second condition is the present definition. Halmos's survey of 1949 uses the word indecomposable,
+mentions metrically transitive and ergodic as the usual names (p. 1018 of {cite}`Halmos1949`), and adds that ergodicity means that $1$ is a
+simple eigenvalue of the operator $g\mapsto g\circ T$ (p. 1023 of {cite}`Halmos1949`).
+
+In 1958 Lamperti proved {prf:ref}`cor-ergodic-measures-are-mutually-singular` with the pointwise ergodic theorem (Lemma 1, pp. 127–128 of
+{cite}`Lamperti1958Stationary`). The lemma is stated there for all $\sigma$-finite measures; for infinite measures it needs a further
+hypothesis on the map, as {prf:ref}`ex-densities-of-infinite-invariant-measures` shows. In 1960 Blum and Hanson, who mention an earlier
+special case of Harris, gave a proof without an ergodic theorem for bijective maps and probability measures. Their argument also gives
+{prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic` in this case (Corollaries 1 and 2, p. 1126 of {cite}`BlumHanson1960`).
 
 The equivalence of the definitions with invariant and with almost invariant sets and functions is in the lecture notes of Hochman, for
 probability measures (Lemma 3.1.5 of {cite}`Hochman2013`), which also contain the mutual singularity of ergodic measures (Corollary 3.4.3 of
-{cite}`Hochman2013`). {prf:ref}`thm-orbits-of-ergodic-maps` is in the text of Kotus and Urbański (Theorem 2.1.10 of
-{cite}`KotusUrbanski2020`). Both are cited in the versions that their authors have posted. The survey of Danilenko and Silva uses the word
-ergodic also for the maps that are called quasi-ergodic here (Glossary of {cite}`DanilenkoSilva2022`).
+{cite}`Hochman2013`). {prf:ref}`thm-orbits-of-ergodic-maps` is proved in the text of Kotus and Urbański (Theorem 2.1.10 of
+{cite}`KotusUrbanski2020`). It is stated in the survey of Danilenko and Silva for invertible maps (Proposition 2.3 of
+{cite}`DanilenkoSilva2022`), and in the paper of Blackmore, Balinsky, Kycia, and Prykarpatski (Remark 1, p. 9 of
+{cite}`BlackmoreBalinskyKyciaPrykarpatski2021`). The survey uses the word ergodic also for the maps that are called quasi-ergodic here
+(Glossary of {cite}`DanilenkoSilva2022`). The notes, the text of Kotus and Urbański, and the survey are cited in the versions that their
+authors have posted.
 
 % formalisation-note
 

@@ -2,15 +2,16 @@
 
 A measure-preserving map is a measurable map between measure spaces such that the preimage of every measurable set has the same measure as
 the set itself. If the two spaces are the same, the measure is said to be invariant under the map. For example, the map that doubles the
-angle on a circle preserves the length: the preimage of an arc consists of two arcs of half its length. So a measure-preserving map need
-not be injective, and the definition speaks of preimages, not of images. The maps that preserve a measure, and the more general nonsingular
-maps, for which the preimages of null sets are null sets, are the objects of ergodic theory.
+angle on a circle preserves length: the preimage of an arc consists of two arcs, each of half its length. So a measure-preserving map need
+not be injective, and the definition speaks of preimages, not of images. Ergodic theory studies the maps that preserve a measure and, more
+generally, the nonsingular maps, for which the preimages of null sets are null sets.
 
-This page contains, as its main results, the rules for composition, inverses, and measures
-(Proposition~\ref{prop:rules-for-measure-preserving-maps}); the measures of preimages of arbitrary sets
-(Proposition~\ref{prop:measures-of-preimages}); the criterion on a set of generators
-(Proposition~\ref{prop:measure-preserving-on-generators}); and the theorem that a strictly increasing map that preserves a measure fixes
-every point between two fixed points (Theorem~\ref{thm:monotone-measure-preserving-maps}).
+This page contains, as its main results, the rules for compositions, inverses, and sums of measures
+(Proposition~\ref{prop:rules-for-measure-preserving-maps}); the comparison of a set with its preimage, also for sets that are not measurable
+(Proposition~\ref{prop:measures-of-preimages}); the criterion that it is enough to check the preimages of a generating family of sets
+(Proposition~\ref{prop:measure-preserving-on-generators}); and the theorem that a strictly increasing map of an interval that preserves a
+locally finite and strictly positive measure fixes every point between two fixed points
+(Theorem~\ref{thm:monotone-measure-preserving-maps}).
 
 It also contains the definition of measure-preserving maps, invariant measures, and nonsingular maps
 (Definition~\ref{def:measure-preserving-map}); rotations, translations, and permutations as examples
@@ -62,8 +63,8 @@ measure on $[0,1)$ under the projection $\mathbb{R}\to\mathbb{T}$.
 \item For every integer $n\neq0$ the map $E_n\colon\mathbb{T}\to\mathbb{T}$, $E_n(u)=nu$, preserves $\lambda$, although every point of
   $\mathbb{T}$ has $|n|$ preimages under $E_n$.
 \item For every $t\in\mathbb{R}$ the translation $x\mapsto x+t$ of $\mathbb{R}$ preserves Lebesgue measure. The map $x\mapsto2x$ of
-  $\mathbb{R}$ does not preserve Lebesgue measure, but it is nonsingular. The constant maps $\mathbb{R}\to\mathbb{R}$ are not nonsingular
-  for Lebesgue measure.
+  $\mathbb{R}$ does not preserve Lebesgue measure, but it is nonsingular. No constant map $\mathbb{R}\to\mathbb{R}$ is nonsingular for
+  Lebesgue measure.
 \item Let $X$ be a finite nonempty set, all of whose subsets are measurable, and let $\mu(A)=|A|/|X|$ be the uniform measure. A map
   $T\colon X\to X$ preserves $\mu$ if and only if it is a permutation of $X$.
 \end{enumerate}
@@ -216,7 +217,9 @@ Let $\varphi$ and $\psi$ be measure-preserving maps from $(X,\mathcal{A},\mu)$ t
 \begin{proof}
 \uses{prop:restrictions-of-measures, prop:measurable-in-pieces, def:measure-preserving-map}
 (1) By Proposition~\ref{prop:restrictions-of-measures}(2) the image of $\mu|_{\varphi^{-1}(B)}$ under $\varphi$ is
-$(\varphi_{*}\mu)|_B=\nu|_B$. (2) This is (1) for $B=\varphi(A)$, since $\varphi^{-1}(\varphi(A))=A$.
+$(\varphi_{*}\mu)|_B=\nu|_B$.
+
+(2) This is (1) for $B=\varphi(A)$, since $\varphi^{-1}(\varphi(A))=A$.
 
 (3) The map $\chi$ is measurable by Proposition~\ref{prop:measurable-in-pieces}(1). Let $D\in\mathcal{B}$. Then
 \[
@@ -342,7 +345,8 @@ the first one for the opposite order.
 (2) Let $y_1\leq x\leq y_2$ with fixed points $y_1$ and $y_2$. By (1) we have $h(x)\leq x$ and $h(x)\geq x$.
 \end{proof}
 
-Without a fixed point the conclusion fails: the translations of the real line are strictly increasing and preserve Lebesgue measure.
+A strictly increasing map that preserves such a measure need not have a fixed point: the translation $x\mapsto x+1$ of the real line
+preserves Lebesgue measure.
 
 \history
 
@@ -351,17 +355,21 @@ such as the volume of a region that is carried along by the solutions of the dif
 return near their initial position are exceptional \cite[\S~8, pp.~67--73]{Poincare1890TroisCorps}. In 1928 Birkhoff and Smith studied the
 integrals $\int F\,d\sigma$ that are invariant under a transformation of a surface \cite[pp.~365--368]{BirkhoffSmith1928}. Koopman observed
 in 1931 that a flow with a positive integral invariant acts by unitary operators $\varphi\mapsto\varphi\circ S_t$ on a Hilbert space of
-functions \cite[p.~316]{Koopman1931}, which is Proposition~\ref{prop:invariant-measures-and-integrals}(3), and these operators are the
-starting point of von Neumann's ergodic theorem \cite[p.~70]{vonNeumann1932Ergodic}.
+functions \cite[p.~316]{Koopman1931}, which is Proposition~\ref{prop:invariant-measures-and-integrals}(3). These operators are the starting
+point of von Neumann's ergodic theorem \cite[p.~70]{vonNeumann1932Ergodic}. His paper of 1932 also leaves mechanics behind: it remarks that
+the spectral representation of these operators remains valid for every one-parameter group of bijections that depends measurably on the time
+and carries measurable sets to measurable sets of the same measure \cite[p.~79]{vonNeumann1932Ergodic}.
 
-In these works the maps are bijective. Halmos's survey of 1949 begins with bijective maps for which images and preimages of measurable sets
-have the same measure, and then turns to maps that need not be injective, for which the preimage of every measurable set is measurable and
-has the same measure; the example is $x\mapsto2x$ modulo $1$ on the unit interval \cite[pp.~1015 and~1017]{Halmos1949}. This is the present
-definition. The lecture notes of Hochman give the rotations and the map $x\mapsto2x$ as first examples
-\cite[Examples~2.1.4 and~2.1.5]{Hochman2013}. In the literature on maps that do not preserve a measure, the word nonsingular often means
-that a set and its preimage are null sets at the same time \cite[Glossary]{DanilenkoSilva2022}; the condition of
-Definition~\ref{def:measure-preserving-map}(3) is there also called quasi-invariance of the measure
-\cite[Definitions~2.1.1 and~2.1.11]{KotusUrbanski2020}.
+In these works the maps are bijective. Halmos's survey of 1949 begins with bijective maps for which the image and the preimage of a
+measurable set have the same measure as the set \cite[p.~1015]{Halmos1949}. It then turns to maps that need not be injective, for which the
+preimage of every measurable set is measurable and has the same measure as the set; the example is $x\mapsto2x$ modulo $1$ on the unit
+interval \cite[p.~1017]{Halmos1949}. This is the present definition. The lecture notes of Hochman give the rotations and the map
+$x\mapsto2x$ as first examples \cite[Examples~2.1.4 and~2.1.5]{Hochman2013}.
+
+In the literature on maps that do not preserve a measure, the word nonsingular often means that a set and its preimage are null sets at the
+same time \cite[Glossary]{DanilenkoSilva2022}. Kotus and Urbański also use it in this sense \cite[Definition~2.1.11]{KotusUrbanski2020}, and
+they express the condition of Definition~\ref{def:measure-preserving-map}(3) by calling the measure quasi-invariant
+\cite[Definition~2.1.1]{KotusUrbanski2020}.
 
 % formalisation-note
 
