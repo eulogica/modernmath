@@ -17,8 +17,8 @@ $1$, which consists of the infinite paths in the digraph of the matrix, the crit
 ({prf:ref}`thm-nonempty-markov-shifts`), the number of its periodic points ({prf:ref}`thm-periodic-points-and-traces`), and its zeta
 function ({prf:ref}`thm-zeta-function-of-markov-shifts`). Every subshift of finite type of sequences is a topological Markov shift up to a
 change of the alphabet ({prf:ref}`thm-recoding-by-blocks`). If the matrix has no zero row and no zero column, then it is irreducible if and
-only if for all nonempty open sets $V$ and $V'$ some power $\sigma^n$ of the shift with $n\geq0$ maps a point of $V$ into $V'$
-({prf:ref}`thm-transitive-markov-shifts`).
+only if for all nonempty open subsets $V$ and $V'$ of the topological Markov shift some power $\sigma^n$ with $n\geq0$ maps a point of $V$
+into $V'$ ({prf:ref}`thm-transitive-markov-shifts`).
 
 It also contains subshifts of finite type over a monoid and the finite windows through which they are recognised
 ({prf:ref}`def-subshift-of-finite-type` and {prf:ref}`prop-windows`); for sequences, the description of these subshifts by finitely many
@@ -723,7 +723,7 @@ two-sided sequence, and on the number of admissible words. The last one rests on
 The zeta function of a family of periodic orbits is in the directory `TauCeti/RingTheory/NovikovSeries/OrbitZeta`. It is defined in
 `Basic.lean`, and `FixedPoint.lean` writes its logarithm as a sum over the periodic points of a map. The logarithm of the zeta function of
 the one-sided full shift is a special case of a result on weighted words in `ReturnWord.lean`. The matrices of
-{prf:ref}`ex-markov-shifts`(1) and (3), and the one-sided shift of the second one, are in
-`TauCeti/Examples/Dynamics/Entropy/FiniteType.lean`. Subshifts of finite type over a monoid are defined neither in Mathlib nor in Tau Ceti.
-The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix, the passage from subshifts of finite
-type to topological Markov shifts, and the criterion for transitivity are not in these files.
+{prf:ref}`ex-markov-shifts`(1) and (3), and the one-sided shift in (3), are in `TauCeti/Examples/Dynamics/Entropy/FiniteType.lean`.
+Subshifts of finite type over a monoid are defined neither in Mathlib nor in Tau Ceti. The number of periodic points of a topological Markov
+shift, its zeta function for an arbitrary matrix, the passage from subshifts of finite type to topological Markov shifts, and the criterion
+for transitivity are not in these files.
