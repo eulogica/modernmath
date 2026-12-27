@@ -16,13 +16,15 @@ only if every decreasing sequence of subshifts whose intersection is the given s
 $1$, which consists of the infinite paths in the digraph of the matrix, the criteria for it to be nonempty
 ({prf:ref}`thm-nonempty-markov-shifts`), the number of its periodic points ({prf:ref}`thm-periodic-points-and-traces`), and its zeta
 function ({prf:ref}`thm-zeta-function-of-markov-shifts`). Every subshift of finite type of sequences is a topological Markov shift up to a
-change of the alphabet ({prf:ref}`thm-recoding-by-blocks`). If the matrix has no zero row and no zero column, then the shift is
-topologically transitive if and only if the matrix is irreducible ({prf:ref}`thm-transitive-markov-shifts`).
+change of the alphabet ({prf:ref}`thm-recoding-by-blocks`). If the matrix has no zero row and no zero column, then it is irreducible if and
+only if for all nonempty open sets $V$ and $V'$ some power $\sigma^n$ of the shift with $n\geq0$ maps a point of $V$ into $V'$
+({prf:ref}`thm-transitive-markov-shifts`).
 
 It also contains subshifts of finite type over a monoid and the finite windows through which they are recognised
-({prf:ref}`def-subshift-of-finite-type` and {prf:ref}`prop-windows`); topological Markov shifts over a discrete alphabet, which are
-subshifts ({prf:ref}`def-topological-markov-shift` and {prf:ref}`prop-markov-shifts-are-subshifts`); the admissible words of a matrix and
-the question which of them occur in a one-sided or in a two-sided sequence ({prf:ref}`prop-admissible-words`, {prf:ref}`prop-pruning`, and
+({prf:ref}`def-subshift-of-finite-type` and {prf:ref}`prop-windows`); for sequences, the description of these subshifts by finitely many
+forbidden words ({prf:ref}`prop-finite-type-and-words`); topological Markov shifts over a discrete alphabet, which are subshifts
+({prf:ref}`def-topological-markov-shift` and {prf:ref}`prop-markov-shifts-are-subshifts`); the admissible words of a matrix and the question
+which of them occur in a one-sided or in a two-sided sequence ({prf:ref}`prop-admissible-words`, {prf:ref}`prop-pruning`, and
 {prf:ref}`prop-numbers-of-words-and-admissible-words`, {prf:ref}`lem-closing-a-cycle`, and {prf:ref}`cor-words-of-two-sided-markov-shifts`);
 the composition of a two-sided sequence from two halves ({prf:ref}`prop-halves-of-two-sided-sequences`); the number of admissible words with
 given ends ({prf:ref}`prop-admissible-words-with-given-ends`), with equal ends ({prf:ref}`cor-admissible-words-with-equal-ends`), and in all
@@ -34,9 +36,9 @@ two rows, the even shift, which is not of finite type, and the colourings of a C
 
 **Conventions.** The conventions and the notation are those of [](#sec-subshifts). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $\sigma_g$ is
 the shift map with $(\sigma_gx)(h)=x(gh)$, $\sigma=\sigma_1$ is the shift of sequences, $L_U(X)$ is the set of the restrictions of the
-elements of $X$ to $U$, $W_n(X)$ is the set of the words of length $n$ of a set $X$ of sequences, and $\rho_c$ sends a two-sided sequence
-$x$ to the one-sided sequence $(x_{c+n})_{n\in\mathbb{N}}$. The index set of a matrix is never empty, and $1$ also denotes an identity
-matrix.
+elements of $X$ to $U$, $W_n(X)$ is the set of the words of length $n$ of a set $X$ of sequences, $[p]$ is the cylinder of a pattern $p$,
+$X_P$ is the set of all configurations in which no element of the set $P$ of patterns occurs, and $\rho_c$ sends a two-sided sequence $x$ to
+the one-sided sequence $(x_{c+n})_{n\in\mathbb{N}}$. The index set of a matrix is never empty, and $1$ also denotes an identity matrix.
 
 (sec-finite-type-over-a-monoid)=
 ## Finite type over a monoid
@@ -85,6 +87,31 @@ $(\sigma_{gh}x)|_U=(\sigma_hy)|_U$, and $\sigma_hy\in X$. As $g$ runs through $M
 $k\in M$, and $x\in X$.
 
 (3) If $X=X_P$ and $Y=X_Q$, then $X\cap Y=X_{P\cup Q}$.
+:::
+
+For sequences it does not matter whether finitely many patterns or finitely many words are forbidden.
+
+:::{prf:proposition} Subshifts of finite type and forbidden words
+:label: prop-finite-type-and-words
+
+Let $A$ be a finite nonempty set, and let $X$ be a subshift of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$. The following are equivalent:
+
+- (a) $X$ is of finite type;
+- (b) $X=X_P$ for a finite set $P$ of words over $A$;
+- (c) there is $N\geq1$ such that $\{0,\dots,N-1\}$ is a window of $X$;
+- (d) there are $N\geq1$ and a set $P$ of words of length $N$ over $A$ with $X=X_P$.
+:::
+
+:::{prf:proof}
+Let (a) hold. By {prf:ref}`prop-windows`(1) there is a window $U$ of $X$. For two-sided sequences all translates of $U$ are windows by
+{prf:ref}`prop-windows`(2), and so we can choose $U\subseteq\mathbb{N}$. Let $N\geq1$ be such that $U\subseteq\{0,\dots,N-1\}$. By
+{prf:ref}`prop-windows`(2) the larger set is a window as well. So (c) holds.
+
+Let (c) hold, and let $P$ be the set of all words of length $N$ over $A$ that do not belong to $W_N(X)$. No word in $P$ occurs in a sequence
+$x$ if and only if $(\sigma_gx)|_{\{0,\dots,N-1\}}$ belongs to $L_{\{0,\dots,N-1\}}(X)$ for every position $g$. This holds for the elements
+of $X$, because $X$ is invariant, and it holds for no other sequence, because $\{0,\dots,N-1\}$ is a window. So $X=X_P$, which gives (d).
+
+There are only finitely many words of length $N$ over $A$, and words are patterns. So (d) implies (b), and (b) implies (a).
 :::
 
 :::{prf:theorem} Finite type and decreasing sequences of subshifts
@@ -290,7 +317,7 @@ The following are equivalent:
 - (c) there is an admissible word with $d+1$ letters;
 - (d) in the digraph $D(T)$ there is a path of positive length from some letter to itself;
 - (e) $X_T$ contains a periodic point of the shift;
-- (f) the matrix $T$ is not nilpotent.
+- (f) $T^k\neq0$ for every $k\geq1$, that is, $T$ is not nilpotent.
 :::
 
 :::{prf:proof}
@@ -320,6 +347,8 @@ We use induction on $n$. For $n=0$ there is one such word if $a=b$, and none oth
 $a_0=a$ and $a_{n+1}=b$ consist of an admissible word $a_0\cdots a_n$ with $a_0=a$ and of the letter $b$, where $t_{a_nb}=1$. If the claim
 holds for $n$, then their number is $\sum_{c\in A}(T^n)_{ac}t_{cb}=(T^{n+1})_{ab}$.
 :::
+
+For the walks in a graph and its adjacency matrix compare {prf:ref}`thm-adjacency-matrix-powers`.
 
 :::{prf:corollary} Admissible words with equal ends
 :label: cor-admissible-words-with-equal-ends
@@ -453,10 +482,10 @@ the one-sided shift $X_T^+$ or onto the two-sided shift $X_T$, respectively, suc
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-windows`, parts (1) and (2), the subshift $X$ has a window $\{0,\dots,N-1\}$ for some $N\geq1$. For two-sided sequences
-one has to translate a window for this. Let $S=W_N(X)$ be the set of the words of length $N$ of $X$, and let $B=A^N$ be the set of all words
-of length $N$ over $A$. For $u=u_0\cdots u_{N-1}$ and $v=v_0\cdots v_{N-1}$ in $B$ let $t_{uv}=1$ if $u,v\in S$ and $u_{i+1}=v_i$ for
-$0\leq i<N-1$, and let $t_{uv}=0$ otherwise. For $x\in X$ let $\varphi(x)$ be the sequence with the terms
+By {prf:ref}`prop-finite-type-and-words` the subshift $X$ has a window $\{0,\dots,N-1\}$ for some $N\geq1$. Let $S=W_N(X)$ be the set of the
+words of length $N$ of $X$, and let $B=A^N$ be the set of all words of length $N$ over $A$. For $u=u_0\cdots u_{N-1}$ and
+$v=v_0\cdots v_{N-1}$ in $B$ let $t_{uv}=1$ if $u,v\in S$ and $u_{i+1}=v_i$ for $0\leq i<N-1$, and let $t_{uv}=0$ otherwise. For $x\in X$
+let $\varphi(x)$ be the sequence with the terms
 
 $$
 \varphi(x)_n=x_nx_{n+1}\cdots x_{n+N-1}\in B.
@@ -488,15 +517,16 @@ Let $T$ and $\varphi$ be as in {prf:ref}`thm-recoding-by-blocks`. By {prf:ref}`p
 $\varphi^{-1}$, the map $\varphi$ sends the periodic points of period $n$ in $X$ bijectively onto those in $X_T^+$ or $X_T$. So (1) follows
 from {prf:ref}`thm-periodic-points-and-traces` and {prf:ref}`thm-zeta-function-of-markov-shifts`. For (2) it is enough to show that $X_T^+$
 or $X_T$ contains a periodic point if it is not empty. By {prf:ref}`thm-nonempty-markov-shifts` there is a periodic point $x$ in $X_T$ in
-both cases, and $\rho_0(x)$ is a periodic point in $X_T^+$.
+both cases. By {prf:ref}`prop-reading-from-a-coordinate`, {prf:ref}`prop-periodic-points`(3), and
+{prf:ref}`prop-halves-of-two-sided-sequences`(1) the sequence $\rho_0(x)$ is a periodic point in $X_T^+$.
 :::
 
 (sec-transitive-markov-shifts)=
 ## Transitivity
 
-A path in the digraph of $T$ leads from one letter to another one, and an orbit of the shift leads from one open set to another one. If
-every letter has a successor and a predecessor, then all pairs of letters are joined by paths if and only if all pairs of nonempty open sets
-are joined by orbits.
+A path in the digraph of $T$ leads from one letter to another one, and a forward orbit of the shift leads from one open set to another one.
+If every letter has a successor and a predecessor, then all pairs of letters are joined by paths if and only if all pairs of nonempty open
+sets are joined by forward orbits.
 
 :::{prf:theorem} Transitive topological Markov shifts
 :label: thm-transitive-markov-shifts
@@ -504,7 +534,7 @@ are joined by orbits.
 Let $A$ be a nonempty discrete space, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Suppose
 that every letter has a successor and a predecessor. The following are equivalent:
 
-- (a) the matrix $T$ is irreducible;
+- (a) the matrix $T$ is irreducible ({prf:ref}`def-irreducible-matrix`);
 - (b) for all nonempty open sets $V,V'\subseteq X_T$ there is $n\in\mathbb{N}$ with $\sigma^n(V)\cap V'\neq\varnothing$;
 - (c) for all nonempty open sets $V,V'\subseteq X_T^+$ there is $n\in\mathbb{N}$ with $\sigma^n(V)\cap V'\neq\varnothing$.
 
@@ -534,14 +564,17 @@ is irreducible.
 Finally let (a) hold, let $V\subseteq X_T$ be nonempty and open, and choose $x\in V$ and $k$ as above. There is a path of some length
 $r\geq1$ from $x_k$ to $x_{-k}$, with the vertices $x_k,c_1,\dots,c_{r-1},x_{-k}$. Let $y$ be the two-sided sequence of period $2k+r$ in
 which the word $x_{-k}\cdots x_kc_1\cdots c_{r-1}$ occurs at $-k$. Then $y\in X_T$ and $y\in V$, and $y$ is a periodic point by
-{prf:ref}`prop-periodic-points-of-shift-maps`. So the periodic points are dense in $X_T$. The map $\rho_0$ is continuous, it sends periodic
-points to periodic points, and $\rho_0(X_T)=X_T^+$ by {prf:ref}`prop-halves-of-two-sided-sequences`(3). So the periodic points are dense in
-$X_T^+$.
+{prf:ref}`prop-periodic-points-of-shift-maps`. So the periodic points are dense in $X_T$. The map $\rho_0$ is continuous and commutes with
+the shift ({prf:ref}`prop-reading-from-a-coordinate`). So it sends periodic points to periodic points by {prf:ref}`prop-periodic-points`(3),
+and it sends a dense subset of $X_T$ to a dense subset of $\rho_0(X_T)$ by {prf:ref}`thm-continuity-criteria`. Since $\rho_0(X_T)=X_T^+$ by
+{prf:ref}`prop-halves-of-two-sided-sequences`(3), the periodic points are dense in $X_T^+$.
 :::
 
 Condition (b) says that the action of the monoid $\mathbb{N}$ on $X_T$ by the powers $\sigma^n$ is topologically transitive in the sense of
 {prf:ref}`def-minimal-action`. The action of the group $\mathbb{Z}$ on $X_T$ can be topologically transitive although $T$ is not
-irreducible, as {prf:ref}`ex-markov-shifts`(2) shows.
+irreducible, as {prf:ref}`ex-markov-shifts`(2) shows. The hypothesis on the letters cannot be omitted. For the matrix of
+{prf:ref}`ex-markov-shifts`(3) each of the spaces $X_T$ and $X_T^+$ has only one point, so that (b) and (c) hold, but the matrix is not
+irreducible.
 
 (sec-finite-type-examples)=
 ## Examples
@@ -586,10 +619,10 @@ otherwise. This map commutes with the shift.
 :::
 
 :::{prf:proof}
-Let $X$ be the even shift. Suppose that it is of finite type. By {prf:ref}`prop-windows` it has a window $U=\{0,\dots,N-1\}$ with $N\geq1$.
-Let $x\in\{0,1\}^{\mathbb{Z}}$ be the sequence with $x_0=x_{2N}=1$ and with $x_n=0$ for all other $n$. Let $g\in\mathbb{Z}$. At most one of
-the positions $0$ and $2N$ belongs to $\{g,\dots,g+N-1\}$. So there is a sequence $y$ with at most one term equal to $1$ and with
-$(\sigma_gx)|_U=y|_U$. Then $y\in X$ and $(\sigma_gx)|_U\in L_U(X)$. Since $U$ is a window, we get $x\in X$. But there are $2N-1$ zeros
+Let $X$ be the even shift. Suppose that it is of finite type. By {prf:ref}`prop-finite-type-and-words` it has a window $U=\{0,\dots,N-1\}$
+with $N\geq1$. Let $x\in\{0,1\}^{\mathbb{Z}}$ be the sequence with $x_0=x_{2N}=1$ and with $x_n=0$ for all other $n$. Let $g\in\mathbb{Z}$.
+At most one of the positions $0$ and $2N$ belongs to $\{g,\dots,g+N-1\}$. So there is a sequence $y$ with at most one term equal to $1$ and
+with $(\sigma_gx)|_U=y|_U$. Then $y\in X$ and $(\sigma_gx)|_U\in L_U(X)$. Since $U$ is a window, we get $x\in X$. But there are $2N-1$ zeros
 between the two successive ones of $x$, and this number is odd.
 
 Each term of $\psi(x)$ depends only on two terms of $x$, so $\psi$ is continuous by {prf:ref}`prop-product-continuity`(1), and clearly
@@ -604,14 +637,15 @@ let zeros and ones alternate in $x_{i+1},x_{i+2},\dots$, beginning with $0$. If 
 alternate in $\dots,x_{j-1},x_j$, ending with $0$. Then $x$ is in the golden mean shift, and $\psi(x)=y$.
 :::
 
-So the image of a subshift of finite type under a continuous map that commutes with the shift need not be of finite type.
+So the image of a subshift of finite type under a continuous map that commutes with the shift need not be of finite type. Over finite
+alphabets the images of subshifts of finite type under such maps are called sofic shifts.
 
 :::{prf:example} Colourings of Cayley graphs
 :label: ex-colourings-of-cayley-graphs
 
-Let $\Gamma$ be a group, let $S\subseteq\Gamma$ be finite, and let $A$ be a finite nonempty set. The set $X$ of all colourings of the Cayley
-graph $\operatorname{Cay}(\Gamma,S)$ with colours in $A$ is a subshift of finite type of $A^\Gamma$. For $\Gamma=\mathbb{Z}^2$,
-$S=\{(1,0),(0,1)\}$, and $|A|=2$ it has exactly two elements.
+Let $\Gamma$ be a group, let $S\subseteq\Gamma$ be finite, and let $A$ be a finite nonempty set. The set $X$ of all colourings
+({prf:ref}`def-graph-colouring`) of the Cayley graph $\operatorname{Cay}(\Gamma,S)$ ({prf:ref}`def-cayley-graph`) with colours in $A$ is a
+subshift of finite type of $A^\Gamma$. For $\Gamma=\mathbb{Z}^2$, $S=\{(1,0),(0,1)\}$, and $|A|=2$ it has exactly two elements.
 :::
 
 :::{prf:proof}
@@ -626,12 +660,13 @@ $2$. Both maps of this kind are colourings.
 The two-sided sequences by which Morse described geodesics on surfaces of negative curvature in 1921 form a subshift of finite type: they
 are sequences of finitely many symbols, and the only condition is that no symbol is followed by its inverse (p. 90 of
 {cite}`Morse1921Recurrent`). Morse and Hedlund's paper of 1938 calls this the restriction of inverses. It treats more generally the
-sequences all of whose blocks are admissible, for sets of blocks that satisfy four conditions (pp. 822–823 of {cite}`MorseHedlund1938`), and
-Coven and Nitecki remark that these rules appear to be of finite type (p. 233 of {cite}`CovenNitecki2008`). In 1948 Shannon described the
-sequences of symbols that can be sent through a channel by a graph, whose vertices are the finitely many states of the channel and whose
-lines are the symbols that are possible in a state. The symbols may have different durations. A theorem of this paper says that the
-exponential growth rate of the number of the possible sequences of a given duration is the logarithm of the largest real root of an equation
-with a determinant (Section 1 and Theorem 1, pp. 382–384 of {cite}`Shannon1948`).
+sequences all of whose blocks are admissible, for sets of blocks that satisfy four conditions (pp. 822–823 of {cite}`MorseHedlund1938`).
+Coven and Nitecki remark that the rules for admissible blocks in this paper appear to be of finite type, but that the four conditions
+exclude much more (p. 233 of {cite}`CovenNitecki2008`). In 1948 Shannon described the sequences of symbols that can be sent through a
+channel by a graph, whose vertices are the finitely many states of the channel and whose lines are the symbols that are possible in a state.
+The symbols may have different durations. A theorem of this paper says that the exponential growth rate of the number of the possible
+sequences of a given duration is the logarithm of the largest real root of an equation with a determinant (Section 1 and Theorem 1, pp.
+382–384 of {cite}`Shannon1948`).
 
 Parry introduced the sequences of {prf:ref}`def-topological-markov-shift` in 1964, together with a measure, under the name intrinsic Markov
 chain. The paper considers one-sided sequences over a finite set and a probability measure on them. A matrix with entries $0$ and $1$
@@ -647,15 +682,19 @@ also contains the zeta function of a diffeomorphism (p. 764 of {cite}`Smale1967`
 counts the isolated periodic points of a map (pp. 3 and 5 of the Russian translation of {cite}`ArtinMazur1965`). Smale states the theorem of
 Lanford that the zeta function of a subshift of finite type is rational (Theorem 9.5, p. 787 of {cite}`Smale1967`). In a paper of 1970,
 which we have not seen, Bowen and Lanford described these subshifts by matrices with entries $0$ and $1$ and proved the formula of
-{prf:ref}`thm-zeta-function-of-markov-shifts` {cite:p}`BowenLanford1970`. This is reported by Williams, who adds that the idea of the matrix
-goes back to Parry (p. 439 of {cite}`Williams1971Symbol`).
+{prf:ref}`thm-zeta-function-of-markov-shifts` for two-sided sequences {cite:p}`BowenLanford1970`. This is reported by Williams, who adds
+that the idea of the matrix goes back to Parry (p. 439 of {cite}`Williams1971Symbol`).
 
 The space of the two-sided sequences of a matrix with entries $0$ and $1$ is defined in this form in Williams's paper of 1971, which studies
 when two such spaces are homeomorphic by a map that commutes with the shift (p. 440 of {cite}`Williams1971Symbol`). Marcus's survey contains
-the passage from an arbitrary subshift of finite type of two-sided sequences to a topological Markov shift, and the irreducible case (p. 434
-of {cite}`Marcus2023`). It works with the sequences of the edges of a digraph instead of the sequences of its vertices, and it counts words
-and periodic points in this form (pp. 436–437 of {cite}`Marcus2023`). It also contains the even shift (pp. 431 and 433–434 of
-{cite}`Marcus2023`).
+the passage from an arbitrary subshift of finite type of two-sided sequences to a topological Markov shift (p. 434 of {cite}`Marcus2023`).
+It works with the sequences of the edges of a digraph instead of the sequences of its vertices, and it counts words and periodic points in
+this form (pp. 436–437 of {cite}`Marcus2023`). It states that the space of the edge sequences of a finite digraph in which edges enter and
+leave every vertex is irreducible if and only if there are paths from every vertex to every vertex. Irreducible means here that for any two
+words $u$ and $w$ of the space there is a word $v$ such that $uvw$ is a word of the space (p. 434 of {cite}`Marcus2023`). The survey derives
+from a cycle in the digraph that a subshift of finite type of two-sided sequences is not empty if and only if it contains a periodic point
+(p. 449 of {cite}`Marcus2023`). It also contains the even shift (pp. 431 and 433–434 of {cite}`Marcus2023`) and the sofic shifts (pp.
+434–435 of {cite}`Marcus2023`).
 
 For arbitrary groups, subshifts of finite type and their windows are treated in the exercises of the book of Ceccherini-Silberstein and
 Coornaert, where a window is called a memory set (Exercise 1.24 of {cite}`CeccheriniSilbersteinCoornaert2010`). The characterisation by
@@ -663,13 +702,14 @@ decreasing sequences is called well known for finite alphabets in a paper of Cec
 analogue over countable groups for linear subshifts whose alphabet is a vector space of finite dimension (Introduction and Theorem 1.1 of
 {cite}`CeccheriniSilbersteinCoornaertPhung2022`).
 
-The tilings of the plane by translates of finitely many given unit squares with coloured edges, in which abutting edges have the same
-colour, form a subshift of finite type over the group $\mathbb{Z}^2$. Wang asked whether there is a method to decide which finite sets of
-squares admit such a tiling (p. 177 of {cite}`Robinson1971`). Berger proved in a paper of 1966, which we have not seen, that there is none,
-and found a finite set of squares that admits tilings of the plane but no periodic ones; Robinson reduced the number of the squares in such
-a set to $52$ (pp. 178 and 180 of {cite}`Robinson1971`). So {prf:ref}`cor-zeta-functions-of-finite-type`(2) fails over $\mathbb{Z}^2$: a
-nonempty subshift of finite type need not contain a configuration with a finite orbit. Moreover, no algorithm decides whether finitely many
-forbidden patterns define a nonempty subshift (pp. 448–449 of {cite}`Marcus2023`).
+The tilings of the plane by translates of finitely many given unit squares with coloured edges, in which the vertices of the squares have
+integer coordinates and abutting edges have the same colour, form a subshift of finite type over the group $\mathbb{Z}^2$. Wang asked
+whether there is a method to decide which finite sets of squares admit such a tiling (p. 177 of {cite}`Robinson1971`). Berger proved in a
+paper of 1966, which we have not seen, that there is none, and found a finite set of squares that admits tilings of the plane but no
+periodic ones; Robinson reduced the number of the squares in such a set to $52$ (pp. 178 and 180 of {cite}`Robinson1971`). So
+{prf:ref}`cor-zeta-functions-of-finite-type`(2) fails over $\mathbb{Z}^2$: a nonempty subshift of finite type need not contain a
+configuration with a finite orbit. Moreover, no algorithm decides whether finitely many forbidden patterns define a nonempty subshift over
+$\mathbb{Z}^2$ (pp. 448–449 of {cite}`Marcus2023`).
 
 % formalisation-note
 
@@ -680,7 +720,10 @@ two-sided sequence, and on the number of admissible words. The last one rests on
 `TauCeti/LinearAlgebra/Matrix/PathWeight.lean`. The entries and the traces of the powers of a matrix are written as sums over words in
 `TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean`. {prf:ref}`lem-traces-of-powers-and-determinant` is in
 `TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`, where it is proved for matrices over any commutative algebra over the rational numbers.
-The logarithm of the zeta function of the one-sided full shift is a special case of a result on weighted words in
-`TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean`. Subshifts of finite type over a monoid are defined neither in Mathlib nor in
-Tau Ceti. The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix, the passage from subshifts
-of finite type to topological Markov shifts, and the criterion for transitivity are not in these files.
+The zeta function of a family of periodic orbits is in the directory `TauCeti/RingTheory/NovikovSeries/OrbitZeta`. It is defined in
+`Basic.lean`, and `FixedPoint.lean` writes its logarithm as a sum over the periodic points of a map. The logarithm of the zeta function of
+the one-sided full shift is a special case of a result on weighted words in `ReturnWord.lean`. The matrices of
+{prf:ref}`ex-markov-shifts`(1) and (3), and the one-sided shift of the second one, are in
+`TauCeti/Examples/Dynamics/Entropy/FiniteType.lean`. Subshifts of finite type over a monoid are defined neither in Mathlib nor in Tau Ceti.
+The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix, the passage from subshifts of finite
+type to topological Markov shifts, and the criterion for transitivity are not in these files.

@@ -18,9 +18,9 @@ infinite, and it is determined by the words that occur in its elements.
 This page contains, as its main results, the theorem that the subshifts over a discrete alphabet are the sets that are given by forbidden
 patterns, and that such a subshift is determined by its language ({prf:ref}`thm-subshifts-and-forbidden-patterns`); the description of the
 languages of subshifts of sequences over a discrete alphabet ({prf:ref}`thm-languages-of-sequences`); the bijection between the two-sided
-subshifts and the one-sided subshifts that the shift maps onto themselves, over a compact Hausdorff alphabet
-({prf:ref}`thm-one-sided-and-two-sided-subshifts`); and the periodic points of the full shift, which correspond to words and form a dense
-set ({prf:ref}`thm-periodic-sequences`).
+subshifts and the one-sided subshifts that the shift maps onto themselves, over a compact alphabet
+({prf:ref}`thm-one-sided-and-two-sided-subshifts`); and the periodic points of the shift of one-sided and of two-sided sequences, which
+correspond to words and form a dense set ({prf:ref}`thm-periodic-sequences`).
 
 It also contains the full shift over a monoid and its shift maps, their composition and powers, and the conditions under which they are
 injective or surjective ({prf:ref}`def-full-shift` and {prf:ref}`prop-shift-maps`, {prf:ref}`prop-powers-of-shift-maps`, and
@@ -261,7 +261,7 @@ Let $M$ be a monoid, and let $A$ be a topological space.
 1. The intersection of a nonempty family of subshifts and the union of a finite family of subshifts are subshifts.
 1. The closure of an invariant set $S\subseteq A^M$ is the smallest subshift that contains $S$. In particular the closure of the orbit
    $\{\sigma_gx:g\in M\}$ of a configuration $x$ is the smallest subshift that contains $x$.
-1. The subshifts over $M$ with the alphabet $A$, ordered by inclusion, form a complete lattice.
+1. The subshifts over $M$ with the alphabet $A$, ordered by inclusion, form a complete lattice ({prf:ref}`def-transfinite-iteration`).
 :::
 
 :::{prf:proof}
@@ -390,12 +390,13 @@ $x\in Y$.
 :::
 
 Subshifts over $\mathbb{N}$ and $\mathbb{Z}$ are already determined by their words, and the sets of words that belong to them can be
-described. A word $u$ is a *factor* of a word $w$ if $w=vuv'$ for some words $v$ and $v'$.
+described.
 
 :::{prf:theorem} Languages of one-sided and two-sided subshifts
 :label: thm-languages-of-sequences
 
-Let $A$ be a discrete space. In (2) and (3) let $L$ be a set of words over $A$ that contains every factor of each of its elements.
+A word $u$ is a *factor* of a word $w$ if $w=vuv'$ for some words $v$ and $v'$. Let $A$ be a discrete space. In (2) and (3) let $L$ be a set
+of words over $A$ that contains every factor of each of its elements.
 
 1. A subshift $X$ of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$ consists of all sequences $x$ such that every word that occurs in $x$ belongs
    to $W(X)$. In particular it is determined by $W(X)$.
@@ -431,8 +432,8 @@ is infinite.
 (sec-subshifts-sides)=
 ## One-sided and two-sided subshifts
 
-If a two-sided sequence is read from some coordinate on, then it gives a one-sided sequence. Over a compact Hausdorff alphabet a two-sided
-subshift can be recovered from the one-sided sequences that arise from its elements in this way.
+If a two-sided sequence is read from some coordinate on, then it gives a one-sided sequence. Over a compact alphabet a two-sided subshift
+can be recovered from the one-sided sequences that arise from its elements in this way.
 
 :::{prf:proposition} Reading a two-sided sequence from a coordinate on
 :label: prop-reading-from-a-coordinate
@@ -449,7 +450,7 @@ equation send $x$ to the sequence $(x_{c+n+1})_{n\in\mathbb{N}}$.
 :::{prf:theorem} One-sided and two-sided subshifts
 :label: thm-one-sided-and-two-sided-subshifts
 
-Let $A$ be a compact Hausdorff space, for example a finite set.
+Let $A$ be a compact space, for example a finite set.
 
 1. Let $X\subseteq A^{\mathbb{Z}}$ be a subshift. The set $\rho_c(X)$ is the same for all $c\in\mathbb{Z}$. It is a subshift
    $Y\subseteq A^{\mathbb{N}}$ with $\sigma(Y)=Y$, and $W(Y)=W(X)$.
@@ -460,18 +461,20 @@ Let $A$ be a compact Hausdorff space, for example a finite set.
 
 :::{prf:proof}
 (1) For $c\in\mathbb{Z}$ we have $\rho_c=\rho_0\circ\sigma_c$, and $\sigma_c(X)=X$ by {prf:ref}`prop-invariant-sets-of-configurations`(1).
-So $\rho_c(X)=\rho_0(X)$. Let $Y$ be this set. The space $X$ is compact by {prf:ref}`prop-topology-of-subshifts`(1), and $\rho_0$ is
-continuous. So $Y$ is a compact subset of the Hausdorff space $A^{\mathbb{N}}$, and it is closed ({prf:ref}`prop-compact-sets`(3) and
-{prf:ref}`prop-hausdorff-permanence`(3) and {prf:ref}`thm-compact-sets-hausdorff`(2)). Moreover
-$\sigma(Y)=\sigma(\rho_0(X))=\rho_0(\sigma(X))=\rho_0(X)=Y$, and so $Y$ is a subshift. The first $n$ letters of $\rho_0(x)$ are
-$x_0,\dots,x_{n-1}$, which gives $W(Y)=W(X)$.
+So $\rho_c(X)=\rho_0(X)$. Let $Y$ be this set. The space $A^{\mathbb{Z}}$ is the product of $A^{\mathbb{N}}$ and of the space of all maps
+from the set of the negative integers to $A$ ({prf:ref}`prop-product-associativity`(3)), and $\rho_0$ is the projection onto
+$A^{\mathbb{N}}$. The other factor is compact by Tychonoff's theorem ({prf:ref}`thm-tychonoff`). So $\rho_0$ is a closed map by
+{prf:ref}`thm-closed-projection`, and $Y$ is closed. Moreover $\sigma(Y)=\sigma(\rho_0(X))=\rho_0(\sigma(X))=\rho_0(X)=Y$ by
+{prf:ref}`prop-reading-from-a-coordinate`, and so $Y$ is a subshift. The first $n$ letters of $\rho_0(x)$ are $x_0,\dots,x_{n-1}$, which
+gives $W(Y)=W(X)$.
 
 (2) Let $Y\subseteq A^{\mathbb{N}}$ be a subshift with $\sigma(Y)=Y$, and let $\widehat Y$ be the set of all $x\in A^{\mathbb{Z}}$ with
-$\rho_c(x)\in Y$ for every $c\in\mathbb{Z}$. It is closed, because the maps $\rho_c$ are continuous, and it is invariant, because
-$\rho_c(\sigma_nx)=\rho_{c+n}(x)$. By definition $\rho_0(\widehat Y)\subseteq Y$. Let $y\in Y$. Since $\sigma(Y)=Y$, there are
-$y^{(k)}\in Y$ for $k\in\mathbb{N}$ with $y^{(0)}=y$ and $\sigma(y^{(k+1)})=y^{(k)}$. Then $\sigma^j(y^{(k+j)})=y^{(k)}$ for all $j$ and
-$k$, so there is exactly one $x\in A^{\mathbb{Z}}$ with $\rho_{-k}(x)=y^{(k)}$ for every $k\in\mathbb{N}$. We have $\rho_0(x)=y$. For
-$c\geq0$ also $\rho_c(x)=\sigma^c(y)\in Y$. So $x\in\widehat Y$, and hence $\rho_0(\widehat Y)=Y$.
+$\rho_c(x)\in Y$ for every $c\in\mathbb{Z}$. It is closed, because the maps $\rho_c$ are continuous
+({prf:ref}`prop-reading-from-a-coordinate`), and it is invariant, because $\rho_c(\sigma_nx)=\rho_{c+n}(x)$. By definition
+$\rho_0(\widehat Y)\subseteq Y$. Let $y\in Y$. Since $\sigma(Y)=Y$, there are $y^{(k)}\in Y$ for $k\in\mathbb{N}$ with $y^{(0)}=y$ and
+$\sigma(y^{(k+1)})=y^{(k)}$. Then $\sigma^j(y^{(k+j)})=y^{(k)}$ for all $j$ and $k$, so there is exactly one $x\in A^{\mathbb{Z}}$ with
+$\rho_{-k}(x)=y^{(k)}$ for every $k\in\mathbb{N}$. We have $\rho_0(x)=y$. For $c\geq0$ also $\rho_c(x)=\sigma^c(y)\in Y$. So
+$x\in\widehat Y$, and hence $\rho_0(\widehat Y)=Y$.
 
 It remains to show that a subshift $X\subseteq A^{\mathbb{Z}}$ with $\rho_0(X)=Y$ is equal to $\widehat Y$. By (1) we have $\rho_c(X)=Y$ for
 every $c$, and so $X\subseteq\widehat Y$. Let $x\in\widehat Y$. For every $k\in\mathbb{N}$ there is $z^{(k)}\in X$ with
@@ -492,8 +495,8 @@ The periodic points of the shift are the periodic sequences. Such a sequence rep
 :label: prop-periodic-points-of-shift-maps
 
 Let $M$ be a monoid, let $A$ be a topological space, let $g\in M$ and $n\in\mathbb{N}$, and let $x\in A^M$. Then $x$ is a periodic point of
-period $n$ of $\sigma_g$ if and only if $x(g^nh)=x(h)$ for every $h\in M$. In particular a sequence $x$ in $A^{\mathbb{N}}$ or in
-$A^{\mathbb{Z}}$ is a periodic point of period $n$ of the shift if and only if $x_{m+n}=x_m$ for every position $m$.
+period $n$ of $\sigma_g$ ({prf:ref}`def-periodic-point`) if and only if $x(g^nh)=x(h)$ for every $h\in M$. In particular a sequence $x$ in
+$A^{\mathbb{N}}$ or in $A^{\mathbb{Z}}$ is a periodic point of period $n$ of the shift if and only if $x_{m+n}=x_m$ for every position $m$.
 :::
 
 :::{prf:proof}
@@ -606,23 +609,25 @@ curve up to a cyclic permutation, where two curves belong to the same class if o
 of {cite}`Hadamard1898`). By a theorem of this paper each class of curves that cannot be contracted to a point contains exactly one closed
 geodesic, except for the classes of the curves around certain infinite ends of the surface (§ 37, pp. 54–55 of {cite}`Hadamard1898`).
 
-Infinite sequences appear in two papers of Morse of 1921. On certain surfaces of negative curvature the geodesics that stay in a bounded
-part of the surface correspond to the two-sided sequences of finitely many symbols in which no symbol is followed by its inverse; two
-sequences are regarded as the same if one is a translate of the other (Theorem III, p. 48 of {cite}`Morse1921Representation`), (p. 90 of
-{cite}`Morse1921Recurrent`). A geodesic is closed if and only if its sequence is periodic. Each finite part of a sequence is also part of a
-periodic one, and so every geodesic of this kind is a limit of closed geodesics (Theorems 7 and 9, pp. 91–93 of {cite}`Morse1921Recurrent`).
-With the sequence in two symbols that is now called the Thue–Morse sequence, Morse finds geodesics that are recurrent without being closed
-(pp. 95–98 of {cite}`Morse1921Recurrent`).
+Infinite sequences appear in two papers of Morse of 1921. On certain surfaces of negative curvature the geodesics, each with a direction,
+that stay in a bounded part of the surface correspond to the two-sided sequences of finitely many symbols in which no symbol is followed by
+its inverse; two sequences are regarded as the same if one is a translate of the other (p. 90 of {cite}`Morse1921Recurrent`). The other
+paper has such a correspondence with sequences of copies of a piece of the surface (Theorem III, p. 48 of {cite}`Morse1921Representation`).
+A geodesic is closed if and only if its sequence is periodic. Each finite part of a sequence is also part of a periodic one, and so every
+geodesic of this kind is a limit of closed geodesics (Theorems 7 and 9, pp. 91–93 of {cite}`Morse1921Recurrent`). With the sequence in two
+symbols that is now called the Thue–Morse sequence, Morse finds geodesics that are recurrent without being closed (pp. 95–98 of
+{cite}`Morse1921Recurrent`).
 
 In 1938 Morse and Hedlund studied such sequences for their own sake, in a paper with the title *Symbolic dynamics*. They define a distance
-between two-sided sequences over a finite alphabet, each with a distinguished position, and prove that the space is compact, perfect, and
-totally disconnected, and so homeomorphic to the Cantor set (Theorem 3.2 and its corollary, pp. 819–820 of {cite}`MorseHedlund1938`). They
-also consider the sequences all of whose blocks belong to a given set of admissible blocks, under four conditions on this set, and show that
-these sequences form a compact subset (Theorem 5.1, pp. 822–823 of {cite}`MorseHedlund1938`). Coven and Nitecki remark that the shift is not
-treated there as a map that generates a dynamical system (p. 234 of {cite}`CovenNitecki2008`). This is done in Hedlund's paper of 1944 on
-Sturmian minimal sets. It proves that the shift is a one-to-one continuous map of the space of sequences onto itself with a continuous
-inverse (Theorem 3.1, p. 609 of {cite}`Hedlund1944`), and it states that the periodic orbits are dense (p. 610 of {cite}`Hedlund1944`). In
-this paper Coven and Nitecki see the beginning of symbolic dynamics as it is known today (p. 227 of {cite}`CovenNitecki2008`).
+between two-sided sequences over a finite alphabet with at least two letters, each with a distinguished position, and prove that the space
+is compact, perfect, and totally disconnected, and so homeomorphic to the Cantor set (Theorem 3.2 and its corollary, pp. 819–820 of
+{cite}`MorseHedlund1938`). They also consider the sequences all of whose blocks belong to a given set of admissible blocks, under four
+conditions on this set, and show that these sequences form a compact subset (Theorem 5.1, pp. 822–823 of {cite}`MorseHedlund1938`). Coven
+and Nitecki remark that the shift is not treated there as a map that generates a dynamical system (p. 234 of {cite}`CovenNitecki2008`). This
+is done in Hedlund's paper of 1944 on Sturmian minimal sets. It proves that the shift is a one-to-one continuous map of the space of
+sequences onto itself with a continuous inverse (Theorem 3.1, p. 609 of {cite}`Hedlund1944`), and it states that the periodic orbits are
+dense (p. 610 of {cite}`Hedlund1944`). In this paper Coven and Nitecki see the beginning of symbolic dynamics as it is known today (p. 227
+of {cite}`CovenNitecki2008`).
 
 Smale's survey of 1967 describes the shift of the two-sided sequences over a set of $N$ elements as a homeomorphism of a compact space. It
 proves that the periodic points are dense and that $N^k$ of them have the period $k$ (Proposition 5.1, p. 770 of {cite}`Smale1967`). A
@@ -632,10 +637,11 @@ words and closed invariant sets give the same notion, that the language determin
 {cite}`Marcus2023`).
 
 Configurations on an arbitrary group, with an arbitrary set as the alphabet, are treated in the book of Ceccherini-Silberstein and Coornaert
-(Sections 1.1–1.3 of {cite}`CeccheriniSilbersteinCoornaert2010`). Subshifts are the subject of its exercises, among them the description by
-forbidden patterns (Exercise 1.23 of {cite}`CeccheriniSilbersteinCoornaert2010`) and, for the group $\mathbb{Z}$, the characterisation of
-the languages of subshifts (Exercise 1.36 of {cite}`CeccheriniSilbersteinCoornaert2010`). The relation between the two-sided subshifts and
-the one-sided subshifts on which the shift is surjective is stated, for finite alphabets, in Brix's survey (p. 23 of {cite}`Brix2024`).
+(Sections 1.1–1.3 of {cite}`CeccheriniSilbersteinCoornaert2010`). Subshifts are the subject of its exercises, among them their
+intersections, finite unions, and orbit closures (Exercise 1.21 of {cite}`CeccheriniSilbersteinCoornaert2010`), the description by forbidden
+patterns (Exercise 1.23 of {cite}`CeccheriniSilbersteinCoornaert2010`), and, for the group $\mathbb{Z}$, the characterisation of the
+languages of subshifts (Exercise 1.36 of {cite}`CeccheriniSilbersteinCoornaert2010`). The relation between the two-sided subshifts and the
+one-sided subshifts on which the shift is surjective is stated, for finite alphabets, in Brix's survey (p. 23 of {cite}`Brix2024`).
 
 % formalisation-note
 
@@ -653,7 +659,8 @@ Polish spaces behind {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-top
 `TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean`. The base of cylinders and the map from two-sided to one-sided sequences are in
 `Basic.lean`, the iterates of the shift maps, their periodic points, and the correspondence between words and periodic points of the
 one-sided shift in `Shift.lean`, and the words of a set of one-sided sequences in `Language.lean`. The subshifts of an action on a set are
-in `Subshift.lean` and `Subshift/StandardBorel.lean`, and `MulSubshift.lean` compares them with the subshifts of Mathlib. The theorem that
-every subshift over a discrete alphabet is given by forbidden patterns and determined by its language, the description of the languages of
+in `Subshift.lean` and `Subshift/StandardBorel.lean`, and `MulSubshift.lean` compares them with the subshifts of Mathlib. The action by
+which they are defined is in Mathlib, in the file `Mathlib/Algebra/Group/Action/Basic.lean` (by Chris Hughes). The theorem that every
+subshift over a discrete alphabet is given by forbidden patterns and determined by its language, the description of the languages of
 subshifts of sequences, the bijection between two-sided and one-sided subshifts, and the density of the periodic points are not in these
 files.
