@@ -61408,6 +61408,7 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "thm:boolean-heyting",
    "thm:regular-boolean"
   ],
   "sha256": null,
@@ -195781,6 +195782,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compl_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 621,
+  "labels": [
+   "thm:boolean-heyting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "completeBipartiteGraph",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -206657,6 +206671,19 @@
   "line": 1174,
   "labels": [
    "thm:tychonoff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompl_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "thm:boolean-heyting"
   ],
   "sha256": null,
   "group": 2,
