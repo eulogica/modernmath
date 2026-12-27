@@ -1,0 +1,54 @@
+# The reading guides of the area 82-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+82-XX:
+  title: Statistical mechanics, structure of matter
+  topics: lattice models, phase transitions, and kinetic theory
+  description: >-
+    Statistical mechanics: lattice systems, phase transitions, percolation, and nonequilibrium
+    dynamics: the area 82-XX of MSC2020.
+  about:
+    - >-
+      This area is for systems with a large number of particles: equilibrium with its lattice
+      models and phase transitions, dynamics away from equilibrium, the kinetic theory of
+      gases, particular materials, and the methods for these problems.
+82Bxx:
+  title: Equilibrium statistical mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Equilibrium statistical mechanics: the sub-area 82Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for equilibrium statistical mechanics: classical and quantum systems,
+      lattice models such as the Ising model, solvable models, phase transitions, critical
+      phenomena, renormalization, percolation, and disordered systems.
+82Cxx:
+  title: Time-dependent statistical mechanics (dynamic and nonequilibrium)
+  topics: MSC2020 subjects
+  description: >-
+    Time-dependent statistical mechanics (dynamic and nonequilibrium): the sub-area 82Cxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for statistical mechanics away from equilibrium: classical and quantum
+      dynamics, interacting particle systems, dynamic phase transitions, stochastic methods,
+      the kinetic theory of gases, and transport.
+82Dxx:
+  title: Applications of statistical mechanics to specific types of physical systems
+  topics: MSC2020 subjects
+  description: >-
+    Applications of statistical mechanics to specific types of physical systems: the sub-area
+    82Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of statistical mechanics to gases, plasmas, liquids,
+      solids, crystals, magnetic materials, superconductors, polymers, nuclear reactors, and
+      nanostructures.
+82Mxx:
+  title: Basic methods in statistical mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Basic methods in statistical mechanics: the sub-area 82Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for methods in statistical mechanics: finite elements, volumes, and
+      differences, spectral, variational, and Monte Carlo methods, molecular dynamics, and
+      stochastic analysis.

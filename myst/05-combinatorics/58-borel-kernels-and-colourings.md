@@ -1,3 +1,7 @@
+---
+description: "If a Borel digraph has a finite Borel colouring, the number of colours that it needs is bounded in terms of its outdegree alone, and if moreover every vertex has countably many neighbours, the digraph has a Borel quasi-kernel."
+---
+
 (sec-borel-kernels-and-colourings)=
 # Borel kernels and colourings of digraphs
 

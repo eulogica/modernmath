@@ -5,13 +5,60 @@ description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its s
 (sec-about-numerical-analysis)=
 # Numerical analysis
 
-This area of [ModernMath](#sec-modernmath) is the area 65-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZE.
+This area of [ModernMath](#sec-modernmath) is the area 65-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/65-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZE.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/65-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
+* [65Axx Tables in numerical analysis](https://modernmath.com/msc/65Axx/).
+* [65Bxx Acceleration of convergence in numerical analysis](https://modernmath.com/msc/65Bxx/):
+  extrapolation, the numerical summation of series, and the Euler–Maclaurin formula.
+* [65Cxx Probabilistic methods, stochastic differential equations](https://modernmath.com/msc/65Cxx/):
+  Monte Carlo methods, random numbers, stochastic differential equations, particle
+  methods, and Markov chains.
+* [65Dxx Numerical approximation and computational geometry (primarily algorithms)](https://modernmath.com/msc/65Dxx/):
+  interpolation, splines, smoothing, computer-aided design, special functions, and
+  numerical differentiation and integration.
+* [65Exx Numerical methods in complex analysis (potential theory, etc.)](https://modernmath.com/msc/65Exx/):
+  numerical methods in complex analysis, potential theory, and conformal mapping.
+* [65Fxx Numerical linear algebra](https://modernmath.com/msc/65Fxx/): direct and
+  iterative methods for linear systems, eigenvalues, orthogonalization, conditioning,
+  sparse and low-rank matrices, and matrix functions.
+* [65Gxx Error analysis and interval analysis](https://modernmath.com/msc/65Gxx/):
+  roundoff errors, interval arithmetic, and algorithms that verify their results.
+* [65Hxx Nonlinear algebraic or transcendental equations](https://modernmath.com/msc/65Hxx/):
+  roots of polynomials, systems of equations, nonlinear eigenvalue problems, and
+  homotopy methods.
+* [65Jxx Numerical analysis in abstract spaces](https://modernmath.com/msc/65Jxx/):
+  evolution equations, linear and nonlinear operator equations, and ill-posed and
+  inverse problems.
+* [65Kxx Numerical methods for mathematical programming, optimization and variational techniques](https://modernmath.com/msc/65Kxx/):
+  numerical methods for mathematical programming, optimization, and variational
+  inequalities.
+* [65Lxx Numerical methods for ordinary differential equations](https://modernmath.com/msc/65Lxx/):
+  initial and boundary value problems, stiff equations, multistep and Runge–Kutta
+  methods, finite elements, stability, and error bounds.
+* [65Mxx Numerical methods for partial differential equations, initial value and time-dependent initial-boundary value problems](https://modernmath.com/msc/65Mxx/):
+  finite differences, volumes, and elements, spectral methods, stability, error bounds,
+  and adaptive and multigrid methods.
+* [65Nxx Numerical methods for partial differential equations, boundary value problems](https://modernmath.com/msc/65Nxx/):
+  finite differences, volumes, and elements, spectral and boundary element methods,
+  error bounds, and multigrid methods.
+* [65Pxx Numerical problems in dynamical systems](https://modernmath.com/msc/65Pxx/):
+  symplectic integrators, chaos, bifurcation, and nonlinear stability.
+* [65Qxx Numerical methods for difference and functional equations, recurrence relations](https://modernmath.com/msc/65Qxx/).
+* [65Rxx Numerical methods for integral equations, integral transforms](https://modernmath.com/msc/65Rxx/).
+* [65Sxx Graphical methods in numerical analysis](https://modernmath.com/msc/65Sxx/).
+* [65Txx Numerical methods in Fourier analysis](https://modernmath.com/msc/65Txx/):
+  trigonometric approximation, the fast Fourier transform, and wavelets.
+* [65Yxx Computer aspects of numerical algorithms](https://modernmath.com/msc/65Yxx/):
+  computer arithmetic, parallel computation, architectures, software packages, and
+  complexity.
+* [65Zxx Applications to the sciences](https://modernmath.com/msc/65Zxx/): applications
+  of numerical analysis to the sciences.
+
+The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
 
 ```{toctree}

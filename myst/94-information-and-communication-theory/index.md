@@ -5,18 +5,21 @@ description: "Information and communication theory: codes on a finite alphabet, 
 (sec-about-information-and-communication-theory)=
 # Information and communication theory, circuits
 
-This area of [ModernMath](#sec-modernmath) is the area 94-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat codes, which are sets of finite
-words on a finite alphabet, and the Hamming distance on a finite product of sets.
-Permanent tags assigned in this area begin with ZI.
+This area of [ModernMath](#sec-modernmath) is the area 94-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/94-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZI.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area with
-its sub-areas and subjects. *94Axx Communication, information* treats
-[prefix-free codes, unique decodability, Kraft's inequality, and the Kraft–McMillan
-inequality](#sec-prefix-free-codes). *94Bxx Theory of
-error-correcting codes and error-detecting codes* treats [the Hamming distance and
-the Hamming weight on a finite product of sets](#sec-hamming-distance).
+* [94Axx Communication, information](https://modernmath.com/msc/94Axx/): prefix-free and
+  uniquely decodable codes.
+* [94Bxx Theory of error-correcting codes and error-detecting codes](https://modernmath.com/msc/94Bxx/):
+  the Hamming distance.
+* [94Cxx Circuits, networks](https://modernmath.com/msc/94Cxx/): circuit theory,
+  switching theory with Boolean algebras, the detection of faults, and applications of
+  graph theory and design theory.
+* [94Dxx Miscellaneous topics in information and communication theory](https://modernmath.com/msc/94Dxx/):
+  fuzzy sets and Boolean functions in information and communication theory.
 
 **Conventions.** An alphabet is a finite set. A word is a finite sequence of
 elements of an alphabet, the empty word is allowed, and a code is a set of words.

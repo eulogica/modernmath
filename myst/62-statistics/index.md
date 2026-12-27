@@ -5,15 +5,51 @@ description: "Statistics: posterior distributions, Bayes's formula for densities
 (sec-about-statistics)=
 # Statistics
 
-This area of [ModernMath](#sec-modernmath) is the area 62-XX of MSC2020, the
-Mathematics Subject Classification. Its page on statistical decisions treats
-posterior distributions, Bayes's formula for densities, the Bayes risk, and the
-minimax risk. Permanent tags assigned in this area begin with ZD.
+This area of [ModernMath](#sec-modernmath) is the area 62-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/62-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZD.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/62-XX/) shows the area with
-its sub-areas and subjects. *62Cxx Statistical decision theory* treats [posterior
-distributions and statistical decisions](#sec-statistical-decisions).
+* [62Axx Foundational topics in statistics](https://modernmath.com/msc/62Axx/): the
+  foundations of statistics, graphical methods, and fuzzy analysis.
+* [62Bxx Sufficiency and information](https://modernmath.com/msc/62Bxx/): sufficient
+  statistics, the relations of statistics with information theory, information geometry,
+  and the theory of statistical experiments.
+* [62Cxx Statistical decision theory](https://modernmath.com/msc/62Cxx/): posterior
+  distributions and statistical decisions, with the Bayes risk and the minimax risk.
+* [62Dxx Statistical sampling theory and related topics](https://modernmath.com/msc/62Dxx/):
+  sampling theory and sample surveys, missing data, and causal inference.
+* [62Exx Statistical distribution theory](https://modernmath.com/msc/62Exx/):
+  characterization, exact distributions, approximations, and asymptotic theory.
+* [62Fxx Parametric inference](https://modernmath.com/msc/62Fxx/): tests of hypotheses,
+  ranking and selection, point estimation, Bayesian inference, confidence regions,
+  robustness, and resampling methods.
+* [62Gxx Nonparametric inference](https://modernmath.com/msc/62Gxx/): estimation of
+  densities and regression functions, tests, confidence regions, order statistics,
+  extreme values, and robustness.
+* [62Hxx Multivariate analysis](https://modernmath.com/msc/62Hxx/): multivariate
+  distributions and copulas, estimation and tests, contingency tables, graphical models,
+  principal components, classification, and cluster analysis.
+* [62Jxx Linear inference, regression](https://modernmath.com/msc/62Jxx/): linear,
+  nonlinear, and generalized linear models, ridge regression and the Lasso, the analysis
+  of variance, multiple testing, and diagnostics.
+* [62Kxx Design of statistical experiments](https://modernmath.com/msc/62Kxx/): optimal,
+  block, factorial, response surface, and robust designs.
+* [62Lxx Sequential statistical methods](https://modernmath.com/msc/62Lxx/): design,
+  analysis, and estimation, optimal stopping, and stochastic approximation.
+* [62Mxx Inference from stochastic processes](https://modernmath.com/msc/62Mxx/): Markov
+  and hidden Markov models, time series, spectral analysis, prediction, spatial
+  processes, and neural nets.
+* [62Nxx Survival analysis and censored data](https://modernmath.com/msc/62Nxx/):
+  models, estimation, tests, and reliability.
+* [62Pxx Applications of statistics](https://modernmath.com/msc/62Pxx/): applications of
+  statistics in finance, biology and medicine, environmental sciences, psychology,
+  economics, social sciences, engineering, and physics.
+* [62Qxx Statistical tables](https://modernmath.com/msc/62Qxx/).
+* [62Rxx Statistics on algebraic and topological structures](https://modernmath.com/msc/62Rxx/):
+  algebraic statistics, big data, functional data, statistics on metric spaces and
+  manifolds, and topological data analysis.
 
 The area rests on the area [Probability theory and stochastic
 processes](#sec-about-probability), in particular on the pages on [transition

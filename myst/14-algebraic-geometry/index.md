@@ -5,22 +5,63 @@ description: "Algebraic geometry: the prime spectrum of a commutative ring, the 
 (sec-about-algebraic-geometry)=
 # Algebraic geometry
 
-This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat the spaces that are attached to commutative rings, and elliptic curves. Permanent tags
-assigned in this area begin with O.
+This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/14-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with O.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its
-sub-areas and subjects.
-*14Axx Foundations of algebraic geometry* treats [the prime spectrum of a commutative ring with
-the Zariski topology, the maps between spectra, and the structure sheaf](#sec-prime-spectrum).
-*14Hxx Curves in algebraic geometry* treats elliptic curves over an arbitrary field, which are given by
-Weierstrass equations. Its pages treat the [discriminant, the changes of variables, and the normal
-forms in every characteristic](#sec-weierstrass-equations), the classification by the
-[$j$-invariant and the automorphisms](#sec-j-invariant-elliptic-curve), the
-[group law](#sec-group-law-elliptic-curve), the
-[division polynomials](#sec-division-polynomials-elliptic-curve), and the
-[points of finite order](#sec-torsion-points-elliptic-curve).
+* [14Axx Foundations of algebraic geometry](https://modernmath.com/msc/14Axx/): the
+  prime spectrum of a commutative ring with the Zariski topology, the maps between
+  spectra, and the structure sheaf.
+* [14Bxx Local theory in algebraic geometry](https://modernmath.com/msc/14Bxx/):
+  singularities and their deformations, infinitesimal methods, local cohomology, and the
+  local structure of morphisms.
+* [14Cxx Cycles and subschemes](https://modernmath.com/msc/14Cxx/): Chow and Hilbert
+  schemes, Chow groups and motives, intersection theory, divisors and linear systems,
+  Picard groups, Hodge theory, and Riemann–Roch theorems.
+* [14Dxx Families, fibrations in algebraic geometry](https://modernmath.com/msc/14Dxx/):
+  monodromy, degenerations, the variation of Hodge structures, deformations, moduli
+  spaces and stacks, and the geometric Langlands program.
+* [14Exx Birational geometry](https://modernmath.com/msc/14Exx/): rational and
+  birational maps, rationality questions, the resolution of singularities, coverings and
+  ramification, embeddings, and the minimal model program.
+* [14Fxx (Co)homology theory in algebraic geometry](https://modernmath.com/msc/14Fxx/):
+  sheaves and their derived categories, vanishing theorems, étale, de Rham, crystalline,
+  and motivic cohomology, Brauer groups, and fundamental groups.
+* [14Gxx Arithmetic problems in algebraic geometry; Diophantine geometry](https://modernmath.com/msc/14Gxx/):
+  rational points, zeta functions, the Hasse principle, varieties over finite, local,
+  and global fields, rigid analytic and perfectoid spaces, Shimura varieties, and
+  Arakelov theory.
+* [14Hxx Curves in algebraic geometry](https://modernmath.com/msc/14Hxx/): elliptic
+  curves over an arbitrary field, given by Weierstrass equations: the discriminant, the
+  $j$-invariant, the group law, division polynomials, and the points of finite order.
+* [14Jxx Surfaces and higher-dimensional varieties](https://modernmath.com/msc/14Jxx/):
+  moduli and classification, K3 surfaces, Enriques surfaces, elliptic surfaces,
+  Calabi–Yau manifolds, Fano varieties, mirror symmetry, and vector bundles on them.
+* [14Kxx Abelian varieties and schemes](https://modernmath.com/msc/14Kxx/): isogenies,
+  moduli, subvarieties, complex multiplication, theta functions, and Jacobians.
+* [14Lxx Algebraic groups](https://modernmath.com/msc/14Lxx/): formal groups, group
+  varieties and group schemes, affine algebraic groups, geometric invariant theory, and
+  group actions on varieties.
+* [14Mxx Special varieties](https://modernmath.com/msc/14Mxx/): complete intersections,
+  determinantal varieties, Grassmannians and flag manifolds, homogeneous spaces,
+  rational and rationally connected varieties, toric varieties, and character varieties.
+* [14Nxx Projective and enumerative algebraic geometry](https://modernmath.com/msc/14Nxx/):
+  secant varieties, enumerative problems, Schubert calculus, arrangements of linear
+  subspaces, varieties of low degree, and Gromov–Witten invariants.
+* [14Pxx Real algebraic and real-analytic geometry](https://modernmath.com/msc/14Pxx/):
+  real algebraic, semialgebraic, and semi-analytic sets, Nash functions, and the
+  topology of real varieties.
+* [14Qxx Computational aspects in algebraic geometry](https://modernmath.com/msc/14Qxx/):
+  curves, surfaces, and varieties of higher dimension, effectivity and complexity, and
+  numerical algebraic geometry.
+* [14Rxx Affine geometry](https://modernmath.com/msc/14Rxx/): the classification of
+  affine varieties, affine spaces, the Jacobian problem, group actions, and affine
+  fibrations.
+* [14Txx Tropical geometry](https://modernmath.com/msc/14Txx/): foundations, the
+  combinatorial, geometric, and arithmetic sides of tropical varieties, and
+  applications.
 
 The area rests on the area [Commutative algebra](#sec-about-commutative-algebra), and in
 particular on the page on [prime ideals and rings of
