@@ -12,17 +12,12 @@ This page contains the following statements.
 
 * {prf:ref}`def-dense-functor` describes dense functors.
 * {prf:ref}`prop-dense-characterisation` characterises dense functors by Kan extensions and by hom-sets.
+* {prf:ref}`def-presheaf-elements` describes the category of elements of a presheaf.
 * {prf:ref}`thm-density` expresses every presheaf as a colimit of representable presheaves.
 * {prf:ref}`thm-free-cocompletion` describes the free cocompletion of a small category.
 * {prf:ref}`prop-presheaf-functoriality` describes the functors between categories of presheaves given by a functor.
 * {prf:ref}`thm-slice-of-presheaves` describes the slices of a category of presheaves.
 * {prf:ref}`ex-dense-functors` describes dense subcategories of sets, modules, and abelian groups.
-
-For a small category $\mathcal C$, the category of presheaves is $\mathbf{Set}^{\mathcal C^{\mathrm{op}}}$, and
-$y\colon\mathcal C\to\mathbf{Set}^{\mathcal C^{\mathrm{op}}}$ is the Yoneda embedding, with $yc=\mathcal C(-,c)$. The *category of elements* of a presheaf $P$ is written $\int P$.
-Its objects are the pairs $(c,a)$ with $a\in Pc$, and a morphism $(c,a)\to(c',a')$ is a morphism $f\colon c\to c'$ with
-$Pf(a')=a$. The natural transformation $yc\Rightarrow P$ that corresponds to $a\in Pc$ in the Yoneda lemma is written $\hat a$. It sends
-$h\colon b\to c$ to $Ph(a)$. The category $\int P$ is isomorphic to $y\downarrow P$, where $(c,a)$ corresponds to $(c,\hat a)$.
 
 :::{prf:definition} Dense functor
 :label: def-dense-functor
@@ -35,7 +30,7 @@ $$
 c\cong\mathrm{colim}\bigl(K\downarrow c\xrightarrow{\;P_c\;}\mathcal M\xrightarrow{\;K\;}\mathcal C\bigr).
 $$
 
-A subcategory is *dense* if its inclusion is a dense functor.
+If the category $K\downarrow c$ is not small, cones and colimits over it are defined as for small diagrams. A subcategory is *dense* if its inclusion is a dense functor.
 :::
 
 :::{prf:proposition} Characterisations of dense functors
@@ -63,6 +58,19 @@ $$
 are bijective for all $c$ and $x$ if and only if all the canonical cones are colimit cones.
 :::
 
+:::{prf:definition} Category of elements of a presheaf
+:label: def-presheaf-elements
+
+Let $\mathcal C$ be a small category, and let $y\colon\mathcal C\to\mathbf{Set}^{\mathcal C^{\mathrm{op}}}$ be the Yoneda embedding, with $yc=\mathcal C(-,c)$. Let $P$ be a presheaf on
+$\mathcal C$, that is, a functor $\mathcal C^{\mathrm{op}}\to\mathbf{Set}$. The *category of elements* $\int P$ of $P$ has as objects the pairs $(c,a)$ with $a\in Pc$, and a morphism
+$(c,a)\to(c',a')$ is a morphism $f\colon c\to c'$ of $\mathcal C$ with $Pf(a')=a$. It is the opposite of the category of elements that {prf:ref}`def-universal-element` assigns to $P$ as a functor on
+$\mathcal C^{\mathrm{op}}$.
+
+For $a\in Pc$, the natural transformation $yc\Rightarrow P$ that corresponds to $a$ in the Yoneda lemma, {prf:ref}`thm-yoneda`, is written $\hat a$. It sends
+$h\colon b\to c$ to $Ph(a)$. For $f\colon c\to c'$ and $a'\in Pc'$ the composite of $yf$ and $\hat a'$ corresponds to $Pf(a')$. So $(c,a)\mapsto(c,\hat a)$ is an isomorphism of categories from $\int P$ to the comma category
+$y\downarrow P$.
+:::
+
 :::{prf:theorem} Density of the Yoneda embedding
 :label: thm-density
 
@@ -81,7 +89,7 @@ Let $Q$ be a presheaf. By the Yoneda lemma, {prf:ref}`thm-yoneda`, a cone under 
 $Qf(q_{(c',a')})=q_{(c,a)}$ for every morphism $f\colon(c,a)\to(c',a')$ of $\int P$. Here $a=Pf(a')$. So, if $\tau_c\colon Pc\to Qc$ sends $a$ to $q_{(c,a)}$, the
 condition says that $Qf\circ\tau_{c'}=\tau_c\circ Pf$ for every $f\colon c\to c'$. Thus cones with nadir $Q$ correspond bijectively to natural
 transformations $\tau\colon P\Rightarrow Q$. The component at $(c,a)$ of the cone of $\tau$ is the natural transformation $yc\Rightarrow Q$ that corresponds to $\tau_c(a)$, which is
-$\tau\circ\hat a$. So every cone factors uniquely through the cone with components $\hat a$. The last statement follows from the isomorphism $\int P\cong y\downarrow P$.
+$\tau\circ\hat a$. So every cone factors uniquely through the cone with components $\hat a$. The last statement follows from the isomorphism $\int P\cong y\downarrow P$ of {prf:ref}`def-presheaf-elements`.
 :::
 
 :::{prf:theorem} Free cocompletion of a small category
@@ -112,7 +120,7 @@ By {prf:ref}`thm-adjoints-preserve-limits` the left adjoint $A_!$ is cocontinuou
 cones of {prf:ref}`thm-density` to colimit cones, so the morphisms $L\hat a\colon Lyc\to LP$ form a colimit cone for every $P$. This says that $L$, with the identity transformation of $Ly$, is a pointwise left Kan extension of $Ly$ along $y$. By
 {prf:ref}`thm-pointwise-kan` it is a left Kan extension, so for every functor $L'\colon\mathbf{Set}^{\mathcal C^{\mathrm{op}}}\to\mathcal E$ the map
 $\mathrm{Nat}(L,L')\to\mathrm{Nat}(Ly,L'y)$ given by composition with $y$ is bijective. Therefore composition with $y$ is fully faithful on cocontinuous functors. It is essentially surjective, because $A_!y\cong A$ for every
-$A$.
+$A$. So it is an equivalence by {prf:ref}`thm-equivalence-criterion`.
 :::
 
 :::{prf:proposition} Functors between categories of presheaves
@@ -122,12 +130,12 @@ Let $F\colon\mathcal C\to\mathcal D$ be a functor between small categories, and 
 $F^*\colon\mathbf{Set}^{\mathcal D^{\mathrm{op}}}\to\mathbf{Set}^{\mathcal C^{\mathrm{op}}}$ send $Q$ to $QF^{\mathrm{op}}$.
 
 1. The functor $F^*$ has a left adjoint $F_!$ and a right adjoint $F_*$, given by the left and the right Kan extension along $F^{\mathrm{op}}$.
-1. The functor $F_!$ extends $F$: there is an isomorphism $F_!(yc)\cong y(Fc)$, natural in $c$.
+1. The functor $F_!$ extends $F$: there is an isomorphism $F_!(yc)\cong y(Fc)$, natural in $c$, where $y$ denotes the Yoneda embeddings of $\mathcal C$ and of $\mathcal D$.
 1. If $F$ is fully faithful, then so are $F_!$ and $F_*$.
 :::
 
 :::{prf:proof}
-The category of sets is complete and cocomplete, so the first part is {prf:ref}`cor-kan-existence`. For a presheaf $Q$ on $\mathcal D$ there are bijections
+The category of sets is complete and cocomplete ({prf:ref}`ex-limits`), so the first part is {prf:ref}`cor-kan-existence`. For a presheaf $Q$ on $\mathcal D$ there are bijections
 
 $$
 \mathrm{Nat}(F_!(yc),Q)\cong\mathrm{Nat}(yc,F^*Q)\cong Q(Fc)\cong\mathrm{Nat}(y(Fc),Q),
@@ -193,15 +201,14 @@ of elements of $yx$ is $\mathcal C/x$.
 
 % history
 
-Isbell introduced dense functors in 1960 under the name left adequate. He defined them by the third condition of {prf:ref}`prop-dense-characterisation`, for subcategories, and gave as
+Isbell introduced dense functors in 1960 under the name left adequate. He defined them by the third condition of {prf:ref}`prop-dense-characterisation`, for full subcategories, and gave as
 examples a single point in the category of sets and a free algebra on $n$ generators in a category of algebras with $n$-ary operations (pp. 541–542 of {cite}`Isbell1960`).
 Mac Lane notes that his definition of density by colimits agrees with Isbell's notion (Notes to Chapter X, p. 250 of {cite}`MacLane1998`).
 
 Kan's paper on adjoint functors of 1958 already contains the adjunction of {prf:ref}`thm-free-cocompletion`. He defined the tensor product of a presheaf of sets
 and a functor as a colimit over the category of elements of the presheaf, and he proved that a category has all small colimits if and only if, for every small category, the resulting hom functor with values in presheaves has a left adjoint
-(Section 14, Theorem 14.1 of {cite}`Kan1958`). The seminar SGA 4 of 1963–64 contains {prf:ref}`thm-density`, the three functors of {prf:ref}`prop-presheaf-functoriality`, and
-{prf:ref}`thm-slice-of-presheaves` (Exposé I, Propositions 3.4, 5.1, 5.4, 5.6, and 5.11 of {cite}`ArtinGrothendieckVerdier1972`). The extension of a functor to presheaves by
-colimits is a case of the construction that Mac Lane attributes to Kan {cite:p}`Kan1958`, (Section X.3, p. 239 of {cite}`MacLane1998`).
+(Section 14, Theorem 14.1 of {cite}`Kan1958`). The seminar SGA 4, in the enlarged edition of 1972, contains {prf:ref}`thm-density`, the three functors of {prf:ref}`prop-presheaf-functoriality`, and
+{prf:ref}`thm-slice-of-presheaves` (Exposé I, Propositions 3.4, 5.1, 5.4, 5.6, and 5.11 of {cite}`ArtinGrothendieckVerdier1972`).
 
 Kashiwara and Schapira characterise the extension by its preservation of colimits (Proposition 2.7.1 of {cite}`KashiwaraSchapira2006`) and derive the equivalence of
 {prf:ref}`thm-free-cocompletion` (Corollary 2.7.4 of {cite}`KashiwaraSchapira2006`). They also prove {prf:ref}`thm-slice-of-presheaves` (Lemma 1.4.12 of {cite}`KashiwaraSchapira2006`). {prf:ref}`thm-density` is in the books of Mac Lane
@@ -210,7 +217,7 @@ Kashiwara and Schapira characterise the extension by its preservation of colimit
 
 % formalisation-note
 
-In Mathlib, dense functors are defined by Joël Riou in `Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean`, and
+In Mathlib, the category of elements of a functor is defined by Kim Morrison and Joël Riou in `Mathlib/CategoryTheory/Elements.lean`. Dense functors are defined by Joël Riou in `Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean`, and
 `DenseIff.lean` in the same directory contains the characterisations. The density of the Yoneda embedding, the extension of functors to presheaves, and the functor $F_!$ are in
 `DenseAtYoneda.lean`, `RestrictedYoneda.lean`, and `Yoneda.lean` in that directory, by Joël Riou and Bhavik Mehta. The slices of a category of presheaves are in
 `Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean`, by Markus Himmel. The links do not cover {prf:ref}`ex-dense-functors`.

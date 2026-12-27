@@ -158,24 +158,25 @@ monomorphism.
 % history
 
 Mac Lane treats pullbacks among the first examples of limits, and records the names “cartesian square”
-and “fibered product” (Section III.4, pp. 71–72 of {cite}`MacLane1998`). According to his notes,
+and “fibered product” (Section III.4, p. 71 of {cite}`MacLane1998`). According to his notes,
 limits had long been used only for diagrams indexed by ordered sets, until Kan considered them for all functors
 (Notes to Chapter III, p. 78 of {cite}`MacLane1998`). Kan's definition is in his paper on adjoint functors
-{cite:p}`Kan1958`.
+(Chapter II of {cite}`Kan1958`).
 
 {prf:ref}`thm-pullback-pasting` is an exercise in the books of Mac Lane
 (Section III.4, Exercise 8 of {cite}`MacLane1998`) and Riehl (Exercise 3.1.viii of {cite}`Riehl2016`), and Borceux proves
 it, where one implication assumes that the category has pullbacks (Proposition 2.5.9 of {cite}`Borceux1994Vol1`). The page follows Borceux for
 {prf:ref}`prop-pullback-stability` and {prf:ref}`prop-mono-kernel-pair`
 (Propositions 2.5.3 and 2.5.6 of {cite}`Borceux1994Vol1`) and for the squares of sets
-(Example 2.5.10 of {cite}`Borceux1994Vol1`). The first of these facts is also in the exercises of the other two books
-(Section III.4, Exercise 5 of {cite}`MacLane1998`), (Exercise 3.1.vii of {cite}`Riehl2016`), whose definitions
-(Definition 3.1.15 of {cite}`Riehl2016`) agree with the one used here.
+(Example 2.5.10 of {cite}`Borceux1994Vol1`). He does not state the third part of {prf:ref}`prop-pullback-stability` and the fourth condition of
+{prf:ref}`prop-mono-kernel-pair`, which are proved here directly. That a pullback of a monomorphism is a monomorphism is also an exercise in the other two books
+(Section III.4, Exercise 5 of {cite}`MacLane1998`), (Exercise 3.1.vii of {cite}`Riehl2016`). The definition of a pullback used here agrees with theirs
+(Section III.4, p. 71 of {cite}`MacLane1998`), (Definition 3.1.15 of {cite}`Riehl2016`).
 
 % formalisation-note
 
 In Mathlib, Kim Morrison, Joël Riou, and Calle Sönne define pullback squares and pushout squares as properties of commutative squares
 in `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean`, and
-`Basic.lean` in the same directory contains the pasting theorem and the results on isomorphisms. The results on
-monomorphisms are in `Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean`. The links do not cover
+`Basic.lean` in the same directory contains the pasting theorem and the results on isomorphisms. The characterisation of
+monomorphisms by kernel pairs is in `Mathlib/CategoryTheory/Limits/EpiMono.lean`, by Joël Riou. The links do not cover
 {prf:ref}`ex-pullback-squares`.

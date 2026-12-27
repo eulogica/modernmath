@@ -1608,13 +1608,12 @@ prop:pullback-stability:
     checked: 2026-12-27
 
 prop:mono-kernel-pair:
-  - decl: [CategoryTheory.Limits.PullbackCone.isLimitMkIdId, CategoryTheory.Limits.PullbackCone.mono_of_isLimitMkIdId, CategoryTheory.Limits.PullbackCone.fst_eq_snd_of_mono_eq, CategoryTheory.Limits.PullbackCone.isIso_fst_of_mono_of_isLimit]
-    match: partial
+  - decl: [CategoryTheory.mono_iff_isPullback, CategoryTheory.mono_iff_fst_eq_snd, CategoryTheory.mono_iff_isIso_fst]
+    match: same
     note: >-
-      The first two declarations give the equivalence of (1) and (2). The
-      other two show that a monomorphism satisfies (3) and (4) for every
-      kernel pair. The converse implications, from (3) and from (4) to
-      (1), are not stated in these declarations.
+      The three declarations give the equivalence of (1) with (2), with
+      (3), and with (4). The last two are stated for any given kernel pair
+      of f. By (2), a monomorphism has one.
     checked: 2026-12-27
 
 def:comma-category:
@@ -1681,12 +1680,13 @@ thm:slice-limits:
 
 prop:base-change:
   - decl: [CategoryTheory.Over.pullback, CategoryTheory.Over.mapPullbackAdj, CategoryTheory.Over.pullbackId, CategoryTheory.Over.pullbackComp, CategoryTheory.Over.star, CategoryTheory.Over.forgetAdjStar, CategoryTheory.Under.pushout, CategoryTheory.Under.mapPushoutAdj]
-    match: same
+    match: partial
     note: >-
       Base change along f needs only pullbacks along f, as here. For (3),
       Over.star is built from the comonad X × − and assumes that the
-      binary products with X exist. The declarations on Under give the
-      dual statements for pushouts.
+      category has all binary products, while the proposition needs only
+      the products with c. The declarations on Under give the dual
+      statements for pushouts.
     checked: 2026-12-27
 
 def:connected-category:
@@ -1748,7 +1748,7 @@ lem:hom-colimit-components:
 
 thm:final-functor-colimits:
   - decl: [CategoryTheory.Functor.Final.coconesEquiv, CategoryTheory.Functor.Final.isColimitWhiskerEquiv, CategoryTheory.Functor.Final.colimit_pre_isIso, CategoryTheory.Functor.Final.colimitIso, CategoryTheory.Functor.Final.hasColimit_comp_iff, CategoryTheory.Functor.final_iff_isIso_colimit_pre, CategoryTheory.Functor.final_of_colimit_comp_coyoneda_iso_pUnit, CategoryTheory.Functor.Final.colimitCompCoyonedaIso, CategoryTheory.Functor.Initial.isLimitWhiskerEquiv, CategoryTheory.Functor.Initial.limitIso]
-    match: same
+    match: partial
     note: >-
       The declarations in the namespace Final deduce (2), (3), and (5)
       from finality. The equivalence with (4) is
@@ -1770,12 +1770,12 @@ prop:final-composition:
     checked: 2026-12-27
 
 prop:final-examples:
-  - decl: [CategoryTheory.Functor.final_fromPUnit_of_isTerminal, CategoryTheory.Functor.final_of_adjunction, CategoryTheory.Functor.final_of_isRightAdjoint, CategoryTheory.Functor.initial_of_adjunction]
+  - decl: [CategoryTheory.Functor.final_fromPUnit_of_isTerminal, CategoryTheory.Functor.final_of_adjunction, CategoryTheory.Functor.final_of_isRightAdjoint, CategoryTheory.Functor.initial_of_adjunction, CategoryTheory.isConnected_iff_final_of_unique]
     match: partial
     note: >-
       The first declaration is one implication of (1), from a terminal
-      object to finality. The next two give (2). The converse in (1) and
-      item (3) are not stated in these declarations.
+      object to finality. The next two give (2), and the last one gives
+      (3). The converse in (1) is not stated in these declarations.
     checked: 2026-12-27
 
 thm:final-functor-filtered:
@@ -1799,10 +1799,11 @@ def:dinatural-transformation:
   - decl: [CategoryTheory.DinatTrans, CategoryTheory.Limits.Wedge, CategoryTheory.Limits.Cowedge]
     match: definition
     note: >-
-      The functors are written in curried form, Cᵒᵖ ⥤ C ⥤ D. Wedges and
-      cowedges are defined as multiforks and multicoforks of the pairs of
-      arrows F(j, j) → F(i, j) that belong to the morphisms of the index
-      category, and not through DinatTrans.
+      The functors are written in curried form, Cᵒᵖ ⥤ C ⥤ D. Wedges are
+      defined as multiforks of the pairs of arrows F(i, i) → F(i, j) and
+      F(j, j) → F(i, j), one pair for each morphism i ⟶ j, and cowedges as
+      multicoforks of the pairs F(j, i) → F(i, i) and F(j, i) → F(j, j).
+      They are not defined through DinatTrans.
     checked: 2026-12-27
 
 def:end:
@@ -1937,12 +1938,13 @@ cor:kan-existence:
     checked: 2026-12-27
 
 prop:kan-fully-faithful:
-  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isIso_hom, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom, CategoryTheory.Functor.coreflective']
+  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isIso_hom, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom, CategoryTheory.Functor.coreflective', CategoryTheory.Functor.reflective']
     match: same
     note: >-
-      The first two declarations are the statement. By the third, the unit
-      of the adjunction with left adjoint L.lan is an isomorphism when L
-      is fully faithful.
+      The first two declarations are the statement. By the other two, the
+      unit of the adjunction with left adjoint L.lan and the counit of the
+      one with right adjoint L.ran are isomorphisms when L is fully
+      faithful.
     checked: 2026-12-27
 
 prop:adjoints-preserve-kan:
@@ -1995,6 +1997,17 @@ prop:dense-characterisation:
       for a functor that is not full.
     checked: 2026-12-27
 
+def:presheaf-elements:
+  - decl: [CategoryTheory.Functor.Elements, CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence]
+    match: definition
+    note: >-
+      Functor.Elements is defined for a functor F : C ⥤ Type w. For a
+      presheaf P it is the opposite of the category ∫ P. The second
+      declaration is the equivalence of (P.Elements)ᵒᵖ with the comma
+      category CostructuredArrow yoneda P, which is stated there as an
+      equivalence and not as an isomorphism.
+    checked: 2026-12-27
+
 thm:density:
   - decl: [CategoryTheory.Functor.Elements.isColimitYonedaCocone, CategoryTheory.Functor.Elements.isColimitShrinkYonedaCocone, CategoryTheory.denseAtYoneda]
     match: same
@@ -2019,13 +2032,14 @@ thm:free-cocompletion:
     checked: 2026-12-27
 
 prop:presheaf-functoriality:
-  - decl: [CategoryTheory.Functor.lanAdjunction, CategoryTheory.Functor.ranAdjunction, CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan, CategoryTheory.Presheaf.isPointwiseLeftKanExtensionLanOp, CategoryTheory.Functor.coreflective']
+  - decl: [CategoryTheory.Functor.lanAdjunction, CategoryTheory.Functor.ranAdjunction, CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan, CategoryTheory.Presheaf.isPointwiseLeftKanExtensionLanOp, CategoryTheory.Functor.coreflective', CategoryTheory.Functor.reflective']
     match: partial
     note: >-
       Items (1) and (2) are the two adjunctions, applied to F.op, and the
       isomorphism with the Yoneda embedding. For (3), Mathlib shows that
-      the unit of the adjunction for F.op.lan is an isomorphism, which is
-      equivalent to the full faithfulness of F_!.
+      the unit of the adjunction for F.op.lan and the counit of the one
+      for F.op.ran are isomorphisms. This is equivalent to the full
+      faithfulness of F_! and of F_*.
     checked: 2026-12-27
 
 thm:slice-of-presheaves:

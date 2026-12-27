@@ -24,7 +24,7 @@ This page contains the following statements.
 * {prf:ref}`cor-final-full-subcategory` describes final full subcategories of filtered categories.
 * {prf:ref}`ex-final-functors` describes some functors that are final and some that are not.
 
-Another name for final functors is *cofinal functors*. On this page a *discrete* category is a category whose only morphisms are identities.
+Another name for final functors is *cofinal functors*.
 
 :::{prf:definition} Connected category
 :label: def-connected-category
@@ -45,12 +45,12 @@ Let $\mathcal J$ be a category.
    in $a$. Each $\mathcal J_a$ is connected, and every morphism of $\mathcal J$ lies in exactly one of these subcategories. Thus $\mathcal J$ is the disjoint union of
    the categories $\mathcal J_a$.
 1. If $\mathcal J$ has an object, then $\mathcal J$ is connected if and only if every functor from $\mathcal J$ to a
-   discrete category is constant.
+   discrete category, that is, to a category whose only morphisms are identities, is constant.
 :::
 
 :::{prf:proof}
 A morphism $i\to j$ is a zigzag, so $i$ and $j$ lie in the same component, and the morphism lies in $\mathcal J_a$ for
-this component $a$ only. Every object of a zigzag that starts in $a$ is in $a$, and so are its morphisms. Therefore two
+this component $a$ only. Every object of a zigzag that starts in $a$ is in $a$, so the zigzag lies in $\mathcal J_a$. Therefore two
 objects of $\mathcal J_a$ are joined by a zigzag in $\mathcal J_a$.
 
 A functor from $\mathcal J$ to a discrete category sends every morphism to an identity, so it takes the same value at any two objects joined
@@ -160,8 +160,8 @@ $(j,1_{Kj})$ of $Kj\downarrow K$ gives $\lambda_{Kj}=\mu_j$. Any cone $\lambda$ 
 $\lambda_d=\lambda_{Kj}\circ Fu=\mu_j\circ Fu$, so it is unique. Thus the first condition implies the second.
 
 Assume the second condition. The bijections are natural in $c$. So the functor that sends $c$ to the set of cones under $F$ with nadir $c$ is
-representable if and only if the corresponding functor for $FK$ is, and restriction to $FK$ sends a colimit cone under $F$ to a colimit cone under $FK$. This is
-the third condition. It implies the fourth, because the category of sets is cocomplete.
+representable if and only if the corresponding functor for $FK$ is, and restriction along $K$ sends a colimit cone under $F$ to a colimit cone under $FK$. This is
+the third condition. It implies the fourth, because the category of sets is cocomplete ({prf:ref}`ex-limits`).
 
 Assume the fourth condition. {prf:ref}`lem-hom-colimit-components`, for the identity functor of $\mathcal D$, identifies the colimit of $\mathcal D(d,-)$
 with $\pi_0(d\downarrow1_{\mathcal D})$. The object $(d,1_d)$ has a morphism to every object of $d\downarrow1_{\mathcal D}$, so this category is connected, and the colimit
@@ -288,24 +288,25 @@ $t\colon j\to e$ in $\mathcal D$ with $ts=ts'$, and composing $t$ with a morphis
 
 % history
 
-The seminar SGA 4 of 1963–64 calls a functor cofinal if restriction along it does not change colimits, and it gives the two conditions
+The seminar SGA 4, in the enlarged edition of 1972, calls a functor cofinal if restriction along it does not change colimits, and it gives the two conditions
 of {prf:ref}`thm-final-functor-filtered` for filtered categories (Exposé I, Définition 8.1.1 and Proposition 8.1.3 of {cite}`ArtinGrothendieckVerdier1972`).
 In a paper of 1973, Paré calls such functors final and describes the characterisation by connected comma categories as well known.
 He assigned to every diagram $K\colon\mathcal J\to\mathcal D$ the functor that sends $d$ to the set of components of $d\downarrow K$, and he proved that two diagrams in $\mathcal D$ have the
 same colimits after composition with every functor on $\mathcal D$ precisely when these functors are isomorphic. This contains the characterisation of
 final functors (p. 21 of {cite}`Pare1973`).
 
-Mac Lane defines final functors by connected comma categories. He notes that the older literature calls final subsets of
-directed sets “cofinal” (Section IX.3, p. 217 of {cite}`MacLane1998`). Kashiwara and Schapira keep the word
+Mac Lane defines final functors by connected comma categories. He notes that an infinite subset of the ordered set of natural numbers
+was called “cofinal” in classical terminology (Section IX.3, p. 217 of {cite}`MacLane1998`). Kashiwara and Schapira keep the word
 cofinal (Definition 2.5.1 of {cite}`KashiwaraSchapira2006`), and the page follows them for
-{prf:ref}`lem-hom-colimit-components`, {prf:ref}`thm-final-functor-colimits`, {prf:ref}`prop-final-composition`, and
+{prf:ref}`lem-hom-colimit-components`, {prf:ref}`thm-final-functor-colimits`, {prf:ref}`prop-final-composition`, the second part of {prf:ref}`prop-final-examples`, and
 the filtered case (Lemma 2.4.7, Propositions 2.5.2, 2.5.4, 3.2.2, and 3.2.4, and Lemma 3.3.10 of {cite}`KashiwaraSchapira2006`). In Borceux's book a
 final functor is one along which limits can be restricted, so the word has the opposite meaning there
 (Definition 2.11.1 of {cite}`Borceux1994Vol1`).
 
 Connected categories and the statements on constant diagrams are in the books of Mac Lane
 (Section IV.2, p. 88 and Exercises 7 and 8 of {cite}`MacLane1998`) and of Kashiwara and Schapira
-(Definition 1.2.17, Lemma 2.1.12, and Corollaries 2.4.4 and 2.4.5 of {cite}`KashiwaraSchapira2006`). Riehl proves
+(p. 13, Definition 1.2.17, Lemma 2.1.12, and Corollaries 2.4.4 and 2.4.5 of {cite}`KashiwaraSchapira2006`). In Mac Lane's definition a connected category
+may have no object, while Riehl (Section 3.3, p. 91 of {cite}`Riehl2016`) and Kashiwara and Schapira ask for at least one. Riehl proves
 {prf:ref}`prop-slice-connected-limits` for coslices (Proposition 3.3.8 of {cite}`Riehl2016`).
 
 % formalisation-note
@@ -313,6 +314,9 @@ Connected categories and the statements on constant diagrams are in the books of
 In Mathlib, connected categories are treated by Bhavik Mehta and Jakob von Raumer in
 `Mathlib/CategoryTheory/IsConnected.lean`, their components by Bhavik Mehta in
 `Mathlib/CategoryTheory/ConnectedComponents.lean`, and the colimit of a constant diagram of sets by Paul Reichert in
-`Mathlib/CategoryTheory/Limits/IsConnected.lean`. Final functors are in
-`Mathlib/CategoryTheory/Limits/Final.lean`, by Kim Morrison and Jakob von Raumer, and the results on filtered categories are in
+`Mathlib/CategoryTheory/Limits/IsConnected.lean`. The limits and colimits of constant diagrams are in
+`Mathlib/CategoryTheory/Limits/Connected.lean`, by Bhavik Mehta and Joël Riou, and the connected limits in slices are in
+`Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean`, by Johan Commelin, Reid Barton, and Bhavik Mehta. Final functors are in
+`Mathlib/CategoryTheory/Limits/Final.lean`, by Kim Morrison and Jakob von Raumer, those to the point in
+`Mathlib/CategoryTheory/Limits/Final/Connected.lean`, by Joël Riou, and the results on filtered categories are in
 `Mathlib/CategoryTheory/Filtered/Final.lean`, by Markus Himmel. The links do not cover {prf:ref}`ex-final-functors`.

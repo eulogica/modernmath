@@ -23,11 +23,11 @@ This page contains the following statements.
 * {prf:ref}`thm-adjoints-as-kan` characterises functors with a left adjoint by Kan extensions.
 * {prf:ref}`ex-kan-extensions` describes induced representations and some Kan extensions that do not extend the functor or do not exist.
 
-For functors $S\colon\mathcal D\to\mathcal E$ and $K\colon\mathcal C\to\mathcal D$ and a natural transformation $\sigma\colon S\Rightarrow S'$, the natural
-transformation $SK\Rightarrow S'K$ with components $\sigma_{Kc}$ is written $\sigma K$. For a functor $H$ on $\mathcal E$, the one with components $H\sigma_d$ is written $H\sigma$.
-
 :::{prf:definition} Kan extension
 :label: def-kan-extension
+
+For functors $S,S'\colon\mathcal D\to\mathcal E$ and $K\colon\mathcal C\to\mathcal D$ and a natural transformation $\sigma\colon S\Rightarrow S'$, the natural
+transformation $SK\Rightarrow S'K$ with components $\sigma_{Kc}$ is written $\sigma K$. For a functor $H$ on $\mathcal E$, the one with components $H\sigma_d$ is written $H\sigma$.
 
 Let $K\colon\mathcal C\to\mathcal D$ and $T\colon\mathcal C\to\mathcal E$ be functors. A *left Kan extension* of $T$ along $K$ is a functor
 $L\colon\mathcal D\to\mathcal E$ with a natural transformation $\eta\colon T\Rightarrow LK$, its *unit*, such that for every functor
@@ -42,6 +42,9 @@ A *right Kan extension* of $T$ along $K$ is a functor $R\colon\mathcal D\to\math
 $\varepsilon\colon RK\Rightarrow T$, its *counit*, such that for every $S\colon\mathcal D\to\mathcal E$ and every
 $\alpha\colon SK\Rightarrow T$ there is a unique $\sigma\colon S\Rightarrow R$ with $\varepsilon\circ\sigma K=\alpha$. The functors are written
 $L=\mathrm{Lan}_KT$ and $R=\mathrm{Ran}_KT$.
+
+A functor $H\colon\mathcal E\to\mathcal X$ *preserves* the left Kan extension $(L,\eta)$ if $(HL,H\eta)$ is a left Kan extension of $HT$ along $K$. It
+*preserves* the right Kan extension $(R,\varepsilon)$ if $(HR,H\varepsilon)$ is a right Kan extension of $HT$ along $K$.
 :::
 
 A right Kan extension of $T$ along $K$ is a left Kan extension of $T^{\mathrm{op}}$ along $K^{\mathrm{op}}$, with the arrows of the natural transformations reversed. So
@@ -81,7 +84,8 @@ $$
 
 form a colimit cone under $TP_d$. Dually, $R\colon\mathcal D\to\mathcal E$ with $\varepsilon\colon RK\Rightarrow T$ is a
 *pointwise right Kan extension* if for every $d$ the morphisms $\varepsilon_c\circ Ru\colon Rd\to Tc$, for $u\colon d\to Kc$, form a limit cone over the
-diagram $(c,u)\mapsto Tc$ on $d\downarrow K$.
+diagram $(c,u)\mapsto Tc$ on $d\downarrow K$. If the categories $K\downarrow d$ and $d\downarrow K$ are not small, cones, limits, and colimits over them are defined as for small
+diagrams.
 :::
 
 The morphisms $Lu\circ\eta_c$ always form a cone. If $f\colon(c,u)\to(c',u')$ is a morphism of $K\downarrow d$, then $u'\circ Kf=u$, and
@@ -137,9 +141,9 @@ Thus $\eta$ is natural. As $Lu\circ\eta_c=\lambda^d_{(c,u)}$ for $u\colon Kc\to 
 Let $K\colon\mathcal C\to\mathcal D$ be a functor between small categories and $\mathcal E$ a locally small category.
 
 1. If $\mathcal E$ is cocomplete, then every functor $\mathcal C\to\mathcal E$ has a pointwise left Kan extension along $K$, and the functor
-   $K^*\colon\mathcal E^{\mathcal D}\to\mathcal E^{\mathcal C}$ has the left adjoint $\mathrm{Lan}_K$.
-1. If $\mathcal E$ is complete, then every functor $\mathcal C\to\mathcal E$ has a pointwise right Kan extension along $K$, and $K^*$ has the
-   right adjoint $\mathrm{Ran}_K$.
+   $K^*\colon\mathcal E^{\mathcal D}\to\mathcal E^{\mathcal C}$ that sends $S$ to $SK$ has a left adjoint, which sends $T$ to $\mathrm{Lan}_KT$.
+1. If $\mathcal E$ is complete, then every functor $\mathcal C\to\mathcal E$ has a pointwise right Kan extension along $K$, and $K^*$ has a
+   right adjoint, which sends $T$ to $\mathrm{Ran}_KT$.
 
 The statements on the existence of Kan extensions hold also when $\mathcal D$ is only locally small.
 :::
@@ -153,7 +157,7 @@ adjoints are given by {prf:ref}`prop-kan-adjunction`.
 :label: prop-kan-coend
 
 Let $K\colon\mathcal C\to\mathcal D$ and $T\colon\mathcal C\to\mathcal E$ be functors, where $\mathcal C$ is small and $\mathcal D$ is locally small. For a set $A$
-and an object $x$ of $\mathcal E$ let $A\cdot x$ be the coproduct of copies of $x$ indexed by $A$, and suppose that the coproducts $\mathcal D(Kc,d)\cdot Tc'$ exist. A colimit of $TP_d$ is the same thing as a coend of the
+and an object $x$ of $\mathcal E$ let $A\cdot x$ be the coproduct of copies of $x$ indexed by $A$, and suppose that the coproducts $\mathcal D(Kc,d)\cdot Tc'$ exist for all $c$, $c'$, and $d$. A colimit of $TP_d$ is the same thing as a coend of the
 functor $(c,c')\mapsto\mathcal D(Kc,d)\cdot Tc'$. So, if these coends exist for all $d$, then $T$ has a pointwise left Kan extension along $K$, with
 
 $$
@@ -192,7 +196,7 @@ colimit cone of {prf:ref}`def-pointwise-kan-extension` at $d=Kc$, this component
 :label: prop-adjoints-preserve-kan
 
 Let $(L,\eta)$ be a left Kan extension of $T\colon\mathcal C\to\mathcal E$ along $K\colon\mathcal C\to\mathcal D$, and let $H\colon\mathcal E\to\mathcal X$ be a
-functor that has a right adjoint. Then $(HL,H\eta)$ is a left Kan extension of $HT$ along $K$. Dually, functors that have a left adjoint preserve right Kan extensions.
+functor that has a right adjoint. Then $H$ preserves $(L,\eta)$, that is, $(HL,H\eta)$ is a left Kan extension of $HT$ along $K$. Dually, functors that have a left adjoint preserve right Kan extensions.
 :::
 
 :::{prf:proof}
@@ -243,7 +247,7 @@ Let $T\colon\mathcal C\to\mathcal E$ be a diagram on a small category $\mathcal 
 
 1. Let $\mathbf 1$ be the category with one object and one morphism. A left Kan extension of $T$ along the functor $\mathcal C\to\mathbf 1$ is the same thing as a colimit of $T$, where the unit is the
    colimit cone.
-1. Let $(L,\eta)$ be a left Kan extension of $T$ along a functor $K\colon\mathcal C\to\mathcal D$, where $\mathcal D$ is small. Then $T$ has a colimit if and only if $L$ has one, and
+1. Let $(L,\eta)$ be a left Kan extension of $T$ along a functor $K\colon\mathcal C\to\mathcal D$, where $\mathcal D$ is small. Then $T$ has a colimit if and only if $L$ has one, and in that case
    $\mathrm{colim}\,T\cong\mathrm{colim}\,L$.
 
 The dual statements hold for limits and right Kan extensions.
@@ -304,9 +308,11 @@ The last statement is the dual.
 
 1. Let $H$ be a subgroup of a group $G$, let $k$ be a commutative ring, and regard the groups as categories with one object. A functor $V$ from $H$ to $k$-modules is
    a module over the group ring $k[H]$. Its left Kan extension along the inclusion $H\to G$ is the induced module $k[G]\otimes_{k[H]}V$, and its right Kan extension is the coinduced module
-   $\mathrm{Hom}_{k[H]}(k[G],V)$, because these are the values of the left and of the right adjoint of restriction.
+   $\mathrm{Hom}_{k[H]}(k[G],V)$ ({prf:ref}`def-induced-module`). By {prf:ref}`prop-kan-adjunction` this says that they are the values of the left and of the right adjoint of restriction.
+   Indeed, for a $k[G]$-module $W$, sending $\varphi\colon k[G]\otimes_{k[H]}V\to W$ to the map $v\mapsto\varphi(1\otimes v)$ is a bijection from the $k[G]$-linear maps to the $k[H]$-linear maps $V\to W$, and sending
+   $\psi\colon W\to\mathrm{Hom}_{k[H]}(k[G],V)$ to the map $w\mapsto\psi(w)(1)$ is a bijection from the $k[G]$-linear maps to the $k[H]$-linear maps $W\to V$.
 1. A left Kan extension need not extend the functor. Let $\mathcal C$ be the category with two objects and only identities. The left Kan extension of $T\colon\mathcal C\to\mathbf{Set}$ along
-   $\mathcal C\to\mathbf 1$ is the disjoint union of the two values of $T$, and the unit consists of the two inclusions.
+   $\mathcal C\to\mathbf 1$ is, by {prf:ref}`thm-colimits-as-kan`, the disjoint union of the two values of $T$, and the unit consists of the two inclusions.
 1. A Kan extension need not exist. Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ have only identities as morphisms, and let $\mathcal E$ have at least two objects. If $K\colon\mathcal C\to\mathcal D$ is not surjective on objects, no functor
    $T\colon\mathcal C\to\mathcal E$ has a Kan extension along $K$. For natural transformations are then equalities, and a functor
    $L$ with $LK=T$ can be changed at an object outside the image of $K$.
@@ -319,11 +325,11 @@ Kan constructed these extensions by colimits and limits, for functors with value
 importance of the construction was understood only gradually. In his thesis of 1963, Lawvere used the extensions for the semantics of algebraic theories, and he later counted them among its main ideas
 (Author's comments, Section 1, p. 8 of {cite}`Lawvere2004`), (Notes to Chapter X, p. 250 of {cite}`MacLane1998`). Mac Lane attributes the coend formula of {prf:ref}`prop-kan-coend` to an unpublished
 paper of Ulmer. For categories enriched in a closed category he names unpublished work of Bénabou, the paper of Day and Kelly {cite:p}`DayKelly1969`, and the book of
-Dubuc {cite:p}`Dubuc1970`, in which this formula has a central role. He attributes the criterion of {prf:ref}`thm-adjoints-as-kan` to Bénabou {cite:p}`Benabou1965`,
+Dubuc {cite:p}`Dubuc1970`, in which this formula has a central role (Notes to Chapter X, p. 250 of {cite}`MacLane1998`). He attributes the criterion of {prf:ref}`thm-adjoints-as-kan` to Bénabou {cite:p}`Benabou1965`,
 (Notes to Chapter X, p. 250 of {cite}`MacLane1998`).
 
-Pointwise Kan extensions are defined in Mac Lane's book as those preserved by representable functors, which is the second condition of {prf:ref}`thm-pointwise-representables`, and he thanks Kelly for suggesting their use
-(Section X.5 and Notes to Chapter X of {cite}`MacLane1998`). In his own book Kelly reserves the name Kan extension for them (Chapter 4 of {cite}`Kelly2005`).
+In Mac Lane's book a right Kan extension is pointwise if representable functors preserve it. The second condition of {prf:ref}`thm-pointwise-representables` is the dual form of this for left Kan extensions. Mac Lane thanks Kelly for suggesting the use of pointwise Kan extensions
+(Section X.5 and Notes to Chapter X of {cite}`MacLane1998`). In his own book Kelly reserves the name Kan extension for them (Section 4.3, p. 65 of {cite}`Kelly2005`).
 
 The page follows Mac Lane's Chapter X {cite:p}`MacLane1998` and Riehl's Chapter 6 {cite:p}`Riehl2016`. Borceux (Section 3.7 of {cite}`Borceux1994Vol1`) and Kashiwara and Schapira
 (Section 2.3 of {cite}`KashiwaraSchapira2006`) treat the case in which the colimits of the formula exist. The derived functors of homological algebra are another example of Kan extensions, as Mac Lane notes

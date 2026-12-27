@@ -9469,6 +9469,14 @@
     "001M"
    ]
   },
+  "CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence": {
+   "file": "Mathlib/CategoryTheory/Elements.lean",
+   "module": "Mathlib.CategoryTheory.Elements",
+   "line": 457,
+   "end": 458,
+   "start": 457,
+   "kind": "alias"
+  },
   "CategoryTheory.Comma": {
    "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
    "module": "Mathlib.CategoryTheory.Comma.Basic",
@@ -10730,6 +10738,14 @@
    "start": 331,
    "kind": "def"
   },
+  "CategoryTheory.Functor.reflective'": {
+   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+   "module": "Mathlib.CategoryTheory.Functor.KanExtension.Adjunction",
+   "line": 422,
+   "end": 424,
+   "start": 422,
+   "kind": "instance"
+  },
   "CategoryTheory.Functor.reprx": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -11647,38 +11663,6 @@
    "end": 96,
    "start": 90,
    "kind": "abbrev"
-  },
-  "CategoryTheory.Limits.PullbackCone.fst_eq_snd_of_mono_eq": {
-   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono",
-   "line": 192,
-   "end": 194,
-   "start": 192,
-   "kind": "theorem"
-  },
-  "CategoryTheory.Limits.PullbackCone.isIso_fst_of_mono_of_isLimit": {
-   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono",
-   "line": 206,
-   "end": 211,
-   "start": 206,
-   "kind": "lemma"
-  },
-  "CategoryTheory.Limits.PullbackCone.isLimitMkIdId": {
-   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono",
-   "line": 68,
-   "end": 71,
-   "start": 64,
-   "kind": "def"
-  },
-  "CategoryTheory.Limits.PullbackCone.mono_of_isLimitMkIdId": {
-   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono",
-   "line": 77,
-   "end": 81,
-   "start": 73,
-   "kind": "theorem"
   },
   "CategoryTheory.Limits.ReflectsLimit": {
    "file": "Mathlib/CategoryTheory/Limits/Preserves/Basic.lean",
@@ -14039,6 +14023,14 @@
    "start": 343,
    "kind": "theorem"
   },
+  "CategoryTheory.isConnected_iff_final_of_unique": {
+   "file": "Mathlib/CategoryTheory/Limits/Final/Connected.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Final.Connected",
+   "line": 33,
+   "end": 40,
+   "start": 33,
+   "kind": "lemma"
+  },
   "CategoryTheory.isConnected_of_zigzag": {
    "file": "Mathlib/CategoryTheory/IsConnected.lean",
    "module": "Mathlib.CategoryTheory.IsConnected",
@@ -14182,6 +14174,30 @@
    "end": 405,
    "start": 399,
    "kind": "instance"
+  },
+  "CategoryTheory.mono_iff_fst_eq_snd": {
+   "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.EpiMono",
+   "line": 45,
+   "end": 53,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "CategoryTheory.mono_iff_isIso_fst": {
+   "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.EpiMono",
+   "line": 55,
+   "end": 67,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "CategoryTheory.mono_iff_isPullback": {
+   "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.EpiMono",
+   "line": 74,
+   "end": 79,
+   "start": 74,
+   "kind": "lemma"
   },
   "CategoryTheory.overEquivPresheafCostructuredArrow": {
    "file": "Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean",

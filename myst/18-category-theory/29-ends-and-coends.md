@@ -26,11 +26,11 @@ This page contains the following statements.
 * {prf:ref}`thm-profunctor-composition` shows that the composition of profunctors is unital and associative.
 * {prf:ref}`ex-ends-coends` describes tensor products, geometric realisations, and centres of monoids.
 
-A functor $F\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ sends a morphism $f\colon c\to c'$ to
-$F(f,1)\colon F(c',x)\to F(c,x)$ in the first variable and to $F(1,f)\colon F(x,c)\to F(x,c')$ in the second.
-
 :::{prf:definition} Dinatural transformations, wedges, and cowedges
 :label: def-dinatural-transformation
+
+A functor $F\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ sends a morphism $f\colon c\to c'$ to
+$F(f,1)\colon F(c',x)\to F(c,x)$ in the first variable and to $F(1,f)\colon F(x,c)\to F(x,c')$ in the second.
 
 Let $F,G\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ be functors. A *dinatural transformation* from $F$ to
 $G$ is a family of morphisms $\alpha_c\colon F(c,c)\to G(c,c)$, one for every object $c$ of $\mathcal C$, such that for every morphism
@@ -57,7 +57,7 @@ there is a unique morphism $h\colon\int^cF(c,c)\to x$ with $hv_c=u_c$ for all $c
 :::
 
 An end, when it exists, is unique up to a unique isomorphism compatible with the wedges, and so is a coend. A coend of $F$ is an
-end in $\mathcal D^{\mathrm{op}}$ of the functor $(c,c')\mapsto F(c',c)$ on $(\mathcal C^{\mathrm{op}})^{\mathrm{op}}\times\mathcal C^{\mathrm{op}}$. So every statement on ends has a dual on coends.
+end in $\mathcal D^{\mathrm{op}}$ of the functor $\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D^{\mathrm{op}}$ that sends $(c,c')$ to $F(c',c)$. So every statement on ends has a dual on coends.
 
 :::{prf:proposition} Ends as limits
 :label: prop-ends-as-limits
@@ -65,8 +65,8 @@ end in $\mathcal D^{\mathrm{op}}$ of the functor $(c,c')\mapsto F(c',c)$ on $(\m
 Let $\mathcal C$ be a small category.
 
 1. Let $\mathcal C^{\mathrm{sd}}$ be the category whose objects are the objects $\bar c$, for $c$ an object of $\mathcal C$, and $\bar f$, for $f$ a morphism of $\mathcal C$, and
-   whose morphisms besides identities are a morphism $\bar c\to \bar f$ and a morphism $\bar{c'}\to \bar f$ for each
-   $f\colon c\to c'$. An end of a functor $F\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ is the same thing as a limit of the diagram
+   whose morphisms besides identities are, for each $f\colon c\to c'$, a morphism $\bar c\to \bar f$ and a morphism $\bar{c'}\to \bar f$, which are different also when
+   $c=c'$. An end of a functor $F\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ is the same thing as a limit of the diagram
    $F^{\mathrm{sd}}\colon\mathcal C^{\mathrm{sd}}\to\mathcal D$ that sends $\bar c$ to $F(c,c)$, $\bar f$ to $F(c,c')$, and the two morphisms to $F(1,f)$ and $F(f,1)$.
 1. If $\mathcal D$ has products, an end of $F$ is the same thing as an equaliser of the two morphisms
 
@@ -185,15 +185,15 @@ $Gf\circ\alpha_c=\alpha_{c'}\circ Ff$ for every $f\colon c\to c'$. These are the
 :label: thm-fubini-ends
 
 Let $F\colon(\mathcal C\times\mathcal E)^{\mathrm{op}}\times(\mathcal C\times\mathcal E)\to\mathcal D$ be a functor such that the end
-$E(c,c')=\int_eF((c,e),(c',e))$ exists for all objects $c$ and $c'$ of $\mathcal C$. Regard $E$ as a functor
+$I(c,c')=\int_eF((c,e),(c',e))$ exists for all objects $c$ and $c'$ of $\mathcal C$. Regard $I$ as a functor
 $\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ by {prf:ref}`prop-ends-parameters`. Then $F$ has an end if
-and only if $E$ has one, and in that case
+and only if $I$ has one, and in that case
 
 $$
 \int_{(c,e)}F((c,e),(c,e))\cong\int_c\int_eF((c,e),(c,e)).
 $$
 
-If the ends $\int_cF((c,e),(c,e'))$ exist too, for all objects $e$ and $e'$ of $\mathcal E$, then
+If the ends $\int_cF((c,e),(c,e'))$ exist too, for all objects $e$ and $e'$ of $\mathcal I$, then
 
 $$
 \int_c\int_eF((c,e),(c,e))\cong\int_e\int_cF((c,e),(c,e)),
@@ -216,18 +216,18 @@ F(1,(f,g))\,u_{c,e}&=F(1,(f,1))\,F(1,(1,g))\,u_{c,e}\\
 \end{aligned}
 $$
 
-Let $w^{c,c'}$ be the universal wedge of $E(c,c')$. Families $u$ that are wedges in $e$ for every $c$ correspond to families of
-morphisms $h_c\colon x\to E(c,c)$, with $u_{c,e}=w^{c,c}_eh_c$. By the naturality of $w^{c,c'}_e$ in $c$ and $c'$, for $f\colon c\to c'$
+Let $w^{c,c'}$ be the universal wedge of $I(c,c')$. Families $u$ that are wedges in $e$ for every $c$ correspond to families of
+morphisms $h_c\colon x\to I(c,c)$, with $u_{c,e}=w^{c,c}_eh_c$. By the naturality of $w^{c,c'}_e$ in $c$ and $c'$, for $f\colon c\to c'$
 
 $$
 \begin{aligned}
-F(1,(f,1))\,u_{c,e}&=w^{c,c'}_e\,E(1,f)\,h_c ,\\
-F((f,1),1)\,u_{c',e}&=w^{c,c'}_e\,E(f,1)\,h_{c'} .
+F(1,(f,1))\,u_{c,e}&=w^{c,c'}_e\,I(1,f)\,h_c ,\\
+F((f,1),1)\,u_{c',e}&=w^{c,c'}_e\,I(f,1)\,h_{c'} .
 \end{aligned}
 $$
 
-A morphism into $E(c,c')$ is determined by its composites with all the $w^{c,c'}_e$. So $u$ is also a wedge in $c$ for every $e$ if and only
-if $(h_c)$ is a wedge to $E$. Thus the wedges from $x$ to $F$ correspond to those from $x$ to $E$, compatibly with morphisms $x'\to x$, and
+A morphism into $I(c,c')$ is determined by its composites with all the $w^{c,c'}_e$. So $u$ is also a wedge in $c$ for every $e$ if and only
+if $(h_c)$ is a wedge to $I$. Thus the wedges from $x$ to $F$ correspond to those from $x$ to $I$, compatibly with morphisms $x'\to x$, and
 the universal ones correspond. This is the first statement. The second follows by applying the first to the two orders of the variables.
 :::
 
@@ -269,7 +269,7 @@ v_c(h,a)=v_x(1_x,Fh(a))=t(Fh(a)),
 $$
 
 so $v$ factors through $t$. A map $t$ with this property satisfies $t(a)=t(F1_x(a))=v_x(1_x,a)$, so it is unique. Naturality in $x$ is clear from the formula for the maps. The second part
-is the first one for $\mathcal C^{\mathrm{op}}$.
+is the first one for $\mathcal C^{\mathrm{op}}$, after the two factors are exchanged.
 :::
 
 :::{prf:definition} Profunctors
@@ -329,17 +329,19 @@ For the third part, {prf:ref}`thm-coyoneda` for the functor $\mathcal E(e,G-)$ a
 $$
 \int^d\mathcal E(e,Gd)\times\mathcal D(d,Fc)\cong\mathcal E(e,GFc).
 $$
+
+It sends the class of $(g,h)$ to $Gh\circ g$, so it is natural in $e$ and $c$.
 :::
 
 :::{prf:example} Tensor products, geometric realisations, and centres
 :label: ex-ends-coends
 
 1. Let $R$ be a ring, $M$ a right $R$-module, and $N$ a left $R$-module. Regard the multiplicative monoid of $R$ as a category with one object. Then $M\otimes_{\mathbb Z}N$ is the value of a
-   functor on this category of two variables with values in abelian groups, where $R$ acts on $M$ and on $N$. A cowedge to an abelian group $A$ is a homomorphism
+   functor of two variables from this category to abelian groups, contravariant in the first and covariant in the second. An element $r$ acts by $m\otimes n\mapsto mr\otimes n$ in the first variable and by $m\otimes n\mapsto m\otimes rn$ in the second. A cowedge to an abelian group $A$ is a homomorphism
    $v\colon M\otimes_{\mathbb Z}N\to A$ with $v(mr\otimes n)=v(m\otimes rn)$. So the coend is $M\otimes_RN$.
 1. Let $\Delta$ be the category of the finite non-empty ordered sets $[n]=\{0,\dots,n\}$ and order-preserving maps, and let $\Delta^n$ be the standard topological simplex of
    dimension $n$. Let $S\colon\Delta^{\mathrm{op}}\to\mathbf{Set}$ be a simplicial set. The coend $\int^{[n]}S_n\times\Delta^n$ in topological spaces, where $S_n$ is discrete, is the geometric
-   realisation of $S$. It is obtained from the disjoint union of one simplex $\Delta^n$ for every element of $S_n$ by gluing them along the faces and the
+   realisation of $S$. It is obtained from the disjoint union of one simplex $\Delta^n$ for every $n\geq0$ and every element of $S_n$ by gluing them along the faces and the
    degeneracies.
 1. Let $\mathcal C$ have one object, so that its morphisms form a monoid $M$. The end $\int_c\mathcal C(c,c)$ is the set of natural transformations from the identity functor of $\mathcal C$ to
    itself, by {prf:ref}`thm-natural-transformations-end`. This is the centre of $M$: the elements $z$ with $zm=mz$ for all $m\in M$.
@@ -354,11 +356,11 @@ enriched in closed categories other than sets {cite:p}`DayKelly1969`, (Notes to 
 Eilenberg and Kelly {cite:p}`EilenbergKelly1966` and the dinatural transformations to Dubuc and Street {cite:p}`DubucStreet1970`, (Notes to Chapter IX, p. 232 of {cite}`MacLane1998`).
 
 The page follows Mac Lane for the reduction of ends to limits, the ends with parameters, and the iterated ends (Sections IX.4–IX.8 of {cite}`MacLane1998`). The name “Fubini theorem” for
-the last of these is in Kelly's book on enriched categories, first published in 1982. The book proves the theorem for enriched categories and describes the formulas of
+the last of these is used by Mac Lane (pp. 230 and 241 of {cite}`MacLane1998`) and in Kelly's book on enriched categories, first published in 1982. Kelly's book proves the theorem for enriched categories and describes the formulas of
 {prf:ref}`thm-coyoneda` as a form of the Yoneda lemma (Section 2.1, (2.8), and Section 3.10, (3.71) of {cite}`Kelly2005`).
 
 Borceux introduces distributors as the generalisation of relations from sets to categories, mentions the names “profunctor” and “bimodule”, and proves
-that they form a bicategory (Definition 7.8.1 and Proposition 7.8.2 of {cite}`Borceux1994Vol1`).
+that they form a bicategory and that the passage from functors to distributors is compatible with composition (Definition 7.8.1 and Propositions 7.8.2 and 7.8.5 of {cite}`Borceux1994Vol1`).
 
 % formalisation-note
 

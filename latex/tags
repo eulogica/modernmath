@@ -14062,3 +14062,4 @@ D03C thm:free-cocompletion
 D03D prop:presheaf-functoriality
 D03E thm:slice-of-presheaves
 D03F ex:dense-functors
+D03G def:presheaf-elements

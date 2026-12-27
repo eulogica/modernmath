@@ -25,7 +25,7 @@ and kernel pairs.
 
 \begin{definition}[Pullback squares and pushout squares]\label{def:cartesian-square}
 \uses{def:special-limits, def:opposite-category}
-\source{\cite[Section~III.4, pp.~71--72]{MacLane1998}; \cite[Definition~3.1.15]{Riehl2016}}
+\source{\cite[Section~III.3, pp.~65--66, and Section~III.4, pp.~71--72]{MacLane1998}; \cite[Definitions~3.1.15 and~3.1.23]{Riehl2016}}
 A commutative square
 \[
 \begin{array}{ccc}
@@ -142,8 +142,8 @@ monomorphism.
 \end{proof}
 
 \begin{example}[Pullback squares of sets, and two counterexamples]\label{ex:pullback-squares}
-\uses{def:cartesian-square, thm:pullback-pasting, prop:pullback-stability, def:special-morphisms}
-\source{\cite[Example~2.5.10]{Borceux1994Vol1}; \cite[Section~III.4, Exercise~1, p.~72]{MacLane1998}}
+\uses{def:cartesian-square, thm:pullback-pasting, def:special-morphisms}
+\source{\cite[p.~52 and Example~2.5.10]{Borceux1994Vol1}; \cite[Section~III.4, Exercise~1, p.~72]{MacLane1998}}
 \begin{enumerate}
 \item In the category of sets, the pullback of $f\colon B\to A$ and $g\colon C\to A$ is the set of the
   pairs $(b,c)$ with $f(b)=g(c)$, with the two projections. If $g$ is the inclusion of a subset $C$, this
@@ -163,24 +163,25 @@ monomorphism.
 \history
 
 Mac Lane treats pullbacks among the first examples of limits, and records the names ``cartesian square''
-and ``fibered product'' \cite[Section~III.4, pp.~71--72]{MacLane1998}. According to his notes,
+and ``fibered product'' \cite[Section~III.4, p.~71]{MacLane1998}. According to his notes,
 limits had long been used only for diagrams indexed by ordered sets, until Kan considered them for all functors
 \cite[Notes to Chapter~III, p.~78]{MacLane1998}. Kan's definition is in his paper on adjoint functors
-\cite{Kan1958}.
+\cite[Chapter~II]{Kan1958}.
 
 Theorem~\ref{thm:pullback-pasting} is an exercise in the books of Mac Lane
 \cite[Section~III.4, Exercise~8]{MacLane1998} and Riehl \cite[Exercise~3.1.viii]{Riehl2016}, and Borceux proves
 it, where one implication assumes that the category has pullbacks \cite[Proposition~2.5.9]{Borceux1994Vol1}. The page follows Borceux for
 Propositions~\ref{prop:pullback-stability} and~\ref{prop:mono-kernel-pair}
 \cite[Propositions~2.5.3 and~2.5.6]{Borceux1994Vol1} and for the squares of sets
-\cite[Example~2.5.10]{Borceux1994Vol1}. The first of these facts is also in the exercises of the other two books
-\cite[Section~III.4, Exercise~5]{MacLane1998}, \cite[Exercise~3.1.vii]{Riehl2016}, whose definitions
-\cite[Definition~3.1.15]{Riehl2016} agree with the one used here.
+\cite[Example~2.5.10]{Borceux1994Vol1}. He does not state the third part of Proposition~\ref{prop:pullback-stability} and the fourth condition of
+Proposition~\ref{prop:mono-kernel-pair}, which are proved here directly. That a pullback of a monomorphism is a monomorphism is also an exercise in the other two books
+\cite[Section~III.4, Exercise~5]{MacLane1998}, \cite[Exercise~3.1.vii]{Riehl2016}. The definition of a pullback used here agrees with theirs
+\cite[Section~III.4, p.~71]{MacLane1998}, \cite[Definition~3.1.15]{Riehl2016}.
 
 % formalisation-note
 
 In Mathlib, Kim Morrison, Joël Riou, and Calle Sönne define pullback squares and pushout squares as properties of commutative squares
 in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean}, and
-\texttt{Basic.lean} in the same directory contains the pasting theorem and the results on isomorphisms. The results on
-monomorphisms are in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean}. The links do not cover
+\texttt{Basic.lean} in the same directory contains the pasting theorem and the results on isomorphisms. The characterisation of
+monomorphisms by kernel pairs is in \nolinkurl{Mathlib/CategoryTheory/Limits/EpiMono.lean}, by Joël Riou. The links do not cover
 Example~\ref{ex:pullback-squares}.

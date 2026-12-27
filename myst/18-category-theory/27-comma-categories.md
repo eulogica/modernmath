@@ -1,8 +1,8 @@
 (sec-comma-categories)=
 # Comma categories and slice categories
 
-A comma category has as objects the morphisms from the values of one functor to the values of another
-with the same codomain, and as morphisms the commutative squares between them.
+A comma category is built from two functors into the same category. Its objects are the morphisms from a value of the first
+functor to a value of the second, and its morphisms are commutative squares between them.
 For example, the objects of the slice category $\mathbf{Set}/I$ over a set $I$ are the maps $f\colon X\to I$.
 Such a map is the same thing as a family of sets indexed by $I$, namely the family of the fibres $f^{-1}(i)$, and a morphism
 is a family of maps between the fibres.
@@ -18,9 +18,6 @@ This page contains the following statements.
 * {prf:ref}`thm-slice-limits` describes limits and colimits in slice categories.
 * {prf:ref}`prop-base-change` shows that base change is right adjoint to composition.
 * {prf:ref}`ex-comma-categories` describes some slices and coslices.
-
-Let $\mathbf 1$ be the category with one object and one morphism. An object $c$ of a category
-$\mathcal C$ is regarded as the functor $\mathbf 1\to\mathcal C$ with value $c$.
 
 :::{prf:definition} Comma category
 :label: def-comma-category
@@ -38,7 +35,8 @@ Composition is that of $\mathcal A$ and $\mathcal B$. The *projections* are the 
 $P\colon S\downarrow T\to\mathcal A$ and $Q\colon S\downarrow T\to\mathcal B$ that send $(a,b,h)$ to
 $a$ and to $b$. The morphisms $h$ form a natural transformation $\kappa\colon SP\Rightarrow TQ$.
 
-If $S$ is an object $c$ of $\mathcal C$, the comma category is written $c\downarrow T$. Its
+An object $c$ of $\mathcal C$ is regarded as the functor with value $c$ from the category $\mathbf 1$, which has one object and one morphism.
+If $S$ is this functor, the comma category is written $c\downarrow T$. Its
 objects are the pairs $(b,h)$ with $h\colon c\to Tb$. Similarly, the objects of $S\downarrow c$ are the pairs $(a,h)$ with
 $h\colon Sa\to c$. The *arrow category* of $\mathcal C$ is
 $1_{\mathcal C}\downarrow1_{\mathcal C}$. Its objects are the morphisms of $\mathcal C$, and
@@ -233,6 +231,7 @@ the morphisms $(x,h)\to(c\times_dy,p)$ of $\mathcal C/c$. So $q$ is a universal 
 the functor $\Sigma_f$ to $(y,k)$, and $\Sigma_f$ has the stated right adjoint by the dual of {prf:ref}`prop-adjoint-universal-arrows`.
 
 By {prf:ref}`thm-pullback-pasting`, the pullbacks along $gf$ exist and are obtained by pulling back along $g$ and then along $f$.
+The pullback of a morphism $k\colon y\to c$ along $1_c$ is $y$ itself, so it always exists.
 Since $\Sigma_{gf}=\Sigma_g\Sigma_f$ and $\Sigma_{1_c}$ is the identity, the second part follows from the
 uniqueness of adjoints in {prf:ref}`prop-adjoints-unique`.
 
@@ -245,11 +244,11 @@ $h\colon x\to c$, that is, to the morphisms from $(x,h)$ to $c\times y$ in $\mat
 :label: ex-comma-categories
 
 1. The coslice of the category of sets under a set with one element is the category of sets with a chosen
-   element and maps that preserve it. The coslice of the category of commutative rings under $k$ is the category of commutative $k$-algebras.
+   element and maps that preserve it. The coslice of the category of commutative rings under a commutative ring $k$ is the category of commutative $k$-algebras.
 1. Let $X$ be an ordered set, regarded as a category. The slice over $x\in X$ is the ordered set of the
-   elements $y\leq x$. If $X$ is not a lattice, the slices can still have finite products: these are the greatest lower bounds in $X$ of pairs that have
-   $x$ as an upper bound.
-1. For a map $f\colon I\to J$ of sets, the functor $\Sigma_f$ sends the family $(X_i)_{i\in I}$ to the family of the
+   elements $y\leq x$. A product of two elements of the slice is a greatest lower bound of them in $X$, and the empty product is $x$. So the slices can have finite products
+   when $X$ is not a lattice.
+1. Identify a map of sets $X\to I$ with the family $(X_i)_{i\in I}$ of its fibres. For a map $f\colon I\to J$ of sets, the functor $\Sigma_f$ sends the family $(X_i)_{i\in I}$ to the family of the
    disjoint unions $\coprod_{f(i)=j}X_i$, and $f^*$ sends $(Y_j)_{j\in J}$ to $(Y_{f(i)})_{i\in I}$.
 1. The forgetful functor from a slice need not preserve products. In $\mathbf{Set}/I$ the product of $X\to I$
    and $Y\to I$ is $X\times_IY$, and the terminal object is $I$ itself.
@@ -269,8 +268,9 @@ The definitions follow Mac Lane (Section II.6 of {cite}`MacLane1998`), Borceux (
 according to Mac Lane (Section II.6, Exercise 4 of {cite}`MacLane1998`), and Borceux proves it in this form
 (Proposition 1.6.3 of {cite}`Borceux1994Vol1`). For {prf:ref}`prop-comma-limits`, Borceux assumes that both functors
 preserve limits and that both categories are complete (Proposition 2.16.1 of {cite}`Borceux1994Vol1`). The proof shows that a condition on one of the
-functors is enough. {prf:ref}`thm-slice-limits` is proved by Riehl for coslices
-(Propositions 3.3.8 and 3.5.5 of {cite}`Riehl2016`) and by Borceux for slices of complete and of cocomplete categories
+functors is enough. Of {prf:ref}`thm-slice-limits`, Riehl proves the first part for coslices
+(Proposition 3.3.8 of {cite}`Riehl2016`), and that the slices and coslices of a complete and cocomplete category are complete and cocomplete
+(Proposition 3.5.5 of {cite}`Riehl2016`). The last part is also proved by Borceux for slices of complete and of cocomplete categories
 (Proposition 2.16.3 of {cite}`Borceux1994Vol1`). Kashiwara and Schapira give the statements on fibre products and on colimits as exercises
 (Exercises 2.11 and 2.12 of {cite}`KashiwaraSchapira2006`), and they prove that faithful functors reflect
 monomorphisms and epimorphisms (Proposition 1.2.12 of {cite}`KashiwaraSchapira2006`).

@@ -16634,6 +16634,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Elements.lean",
+  "kind": "alias",
+  "line": 457,
+  "labels": [
+   "def:presheaf-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Comma",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
@@ -17227,6 +17240,7 @@
   "kind": "structure",
   "line": 50,
   "labels": [
+   "def:presheaf-elements",
    "def:universal-element"
   ],
   "sha256": null,
@@ -18615,6 +18629,20 @@
   "labels": [
    "cor:kan-existence",
    "prop:kan-adjunction",
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.reflective'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "instance",
+  "line": 422,
+  "labels": [
+   "prop:kan-fully-faithful",
    "prop:presheaf-functoriality"
   ],
   "sha256": null,
@@ -20064,58 +20092,6 @@
   "line": 95,
   "labels": [
    "def:special-limits"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "CategoryTheory.Limits.PullbackCone.fst_eq_snd_of_mono_eq",
-  "source": "mathlib",
-  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-  "kind": "theorem",
-  "line": 192,
-  "labels": [
-   "prop:mono-kernel-pair"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "CategoryTheory.Limits.PullbackCone.isIso_fst_of_mono_of_isLimit",
-  "source": "mathlib",
-  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-  "kind": "lemma",
-  "line": 206,
-  "labels": [
-   "prop:mono-kernel-pair"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "CategoryTheory.Limits.PullbackCone.isLimitMkIdId",
-  "source": "mathlib",
-  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-  "kind": "def",
-  "line": 68,
-  "labels": [
-   "prop:mono-kernel-pair"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "CategoryTheory.Limits.PullbackCone.mono_of_isLimitMkIdId",
-  "source": "mathlib",
-  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean",
-  "kind": "theorem",
-  "line": 77,
-  "labels": [
-   "prop:mono-kernel-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -23834,6 +23810,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.isConnected_iff_final_of_unique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final/Connected.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.isConnected_of_zigzag",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/IsConnected.lean",
@@ -24063,6 +24052,45 @@
   "line": 401,
   "labels": [
    "def:monadic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_fst_eq_snd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_isIso_fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_isPullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:mono-kernel-pair"
   ],
   "sha256": null,
   "group": 2,
