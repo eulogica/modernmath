@@ -1,0 +1,186 @@
+\section{Pullback squares}\label{sec:pullback-squares}
+
+A pullback square is a commutative square whose upper left corner is the universal object with
+compatible morphisms to the two adjacent corners.
+For example, let $f\colon B\to A$ be a map of sets and $C$ a subset of $A$. The square with corners
+$f^{-1}(C)$, $B$, $C$, and $A$, formed by $f$, its restriction $f^{-1}(C)\to C$, and the two
+inclusions, is a pullback square: a map into $B$ whose composite with $f$ takes its values in $C$
+is the same thing as a map into $f^{-1}(C)$.
+
+Pullbacks are limits (Definition~\ref{def:special-limits}). This page treats them as a property of
+squares, which can be placed side by side and compared.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:cartesian-square} describes pullback squares and pushout squares.
+\item Theorem~\ref{thm:pullback-pasting} describes when two adjacent squares form a pullback rectangle.
+\item Proposition~\ref{prop:pullback-stability} shows that pullbacks preserve monomorphisms and isomorphisms.
+\item Proposition~\ref{prop:mono-kernel-pair} characterises monomorphisms by their kernel pairs.
+\item Example~\ref{ex:pullback-squares} describes pullback squares of sets and two counterexamples.
+\end{itemize}
+
+Each statement has a dual, obtained in the opposite category (Definition~\ref{def:opposite-category}),
+in which pushout squares, epimorphisms, and cokernel pairs replace pullback squares, monomorphisms,
+and kernel pairs.
+
+\begin{definition}[Pullback squares and pushout squares]\label{def:cartesian-square}
+\uses{def:special-limits, def:opposite-category}
+\source{\cite[Section~III.4, pp.~71--72]{MacLane1998}; \cite[Definition~3.1.15]{Riehl2016}}
+A commutative square
+\[
+\begin{array}{ccc}
+P & \xrightarrow{\;p\;} & B\\
+{\scriptstyle q}\downarrow & & \downarrow{\scriptstyle f}\\
+C & \xrightarrow{\;g\;} & A
+\end{array}
+\]
+in a category $\mathcal C$, so that $fp=gq$, is a \emph{pullback square}, or a \emph{cartesian square}, if for every
+object $T$ and all morphisms $b\colon T\to B$ and $c\colon T\to C$ with $fb=gc$ there is a unique
+morphism $t\colon T\to P$ with $pt=b$ and $qt=c$. Equivalently, $P$ with the morphisms $p$ and $q$ is a
+pullback of $f$ and $g$ (Definition~\ref{def:special-limits}). Then $p$ is called the \emph{pullback
+of $g$ along $f$}, and $q$ the \emph{pullback of $f$ along $g$}.
+
+Dually, the square is a \emph{pushout square}, or a \emph{cocartesian square}, if it is a pullback square in the
+opposite category. This means that for all morphisms $b\colon B\to T$ and $c\colon C\to T$ with
+$bp=cq$ there is a unique morphism $t\colon A\to T$ with $tf=b$ and $tg=c$.
+\end{definition}
+
+\begin{theorem}[Pasting of pullback squares]\label{thm:pullback-pasting}
+\uses{def:cartesian-square}
+\origin{\cite[Section~III.4, Exercise~8, p.~72]{MacLane1998}; \cite[Exercise~3.1.viii]{Riehl2016};
+  \cite[Proposition~2.5.9]{Borceux1994Vol1}}
+Consider a commutative diagram
+\[
+\begin{array}{ccccc}
+X_1 & \xrightarrow{\;u\;} & X_2 & \xrightarrow{\;v\;} & X_3\\
+{\scriptstyle a}\downarrow & & \downarrow{\scriptstyle b} & & \downarrow{\scriptstyle c}\\
+Y_1 & \xrightarrow{\;s\;} & Y_2 & \xrightarrow{\;t\;} & Y_3
+\end{array}
+\]
+in a category.
+\begin{enumerate}
+\item Suppose that the right square is a pullback square. Then the left square is a pullback square if and only
+  if the outer rectangle, with horizontal sides $vu$ and $ts$, is a pullback square.
+\item Suppose that the left square is a pushout square. Then the right square is a pushout square if and only
+  if the outer rectangle is a pushout square.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:cartesian-square, def:opposite-category}
+The second part is the first one in the opposite category. For the first, suppose that the right
+square is a pullback square.
+
+Let the left square be a pullback square as well, and let $x\colon T\to X_3$ and $y\colon T\to Y_1$
+satisfy $cx=tsy$. Since the right square is a pullback square, there is a unique $x'\colon T\to X_2$ with $vx'=x$ and
+$bx'=sy$. Since the left square is a pullback square, there is a unique $w\colon T\to X_1$ with $uw=x'$ and $aw=y$.
+Then $vuw=x$ and $aw=y$. If $w'$ also satisfies $vuw'=x$ and $aw'=y$, then $v(uw')=x$ and
+$b(uw')=saw'=sy$, so $uw'=x'$ and hence $w'=w$.
+
+Conversely, let the outer rectangle be a pullback square, and let $x'\colon T\to X_2$ and
+$y\colon T\to Y_1$ satisfy $bx'=sy$. Then $cvx'=tbx'=tsy$, so there is a unique $w\colon T\to X_1$
+with $vuw=vx'$ and $aw=y$. Moreover $b(uw)=saw=sy=bx'$. Thus $uw$ and $x'$ have the same
+composites with $v$ and with $b$, and the uniqueness in the right square gives $uw=x'$. A morphism
+$w'$ with $uw'=x'$ and $aw'=y$ satisfies $vuw'=vx'$ too, so $w'=w$.
+\end{proof}
+
+\begin{proposition}[Pullbacks of monomorphisms and isomorphisms]\label{prop:pullback-stability}
+\uses{def:cartesian-square, def:special-morphisms}
+\origin{\cite[Proposition~2.5.3]{Borceux1994Vol1}; \cite[Section~III.4, Exercise~5, p.~72]{MacLane1998};
+  \cite[Exercise~3.1.vii]{Riehl2016}}
+Consider a commutative square with morphisms $p\colon P\to B$, $q\colon P\to C$, $f\colon B\to A$, and
+$g\colon C\to A$, where $fp=gq$.
+\begin{enumerate}
+\item If the square is a pullback square and $g$ is a monomorphism, then $p$ is a monomorphism.
+\item If the square is a pullback square and $g$ is an isomorphism, then $p$ is an isomorphism.
+\item If $g$ and $p$ are isomorphisms, then the square is a pullback square.
+\end{enumerate}
+Dually, in a pushout square $g$ is an epimorphism if $p$ is one, and $g$ is an isomorphism if $p$ is one. A
+commutative square in which $g$ and $p$ are isomorphisms is a pushout square too.
+\end{proposition}
+
+\begin{proof}
+\uses{def:cartesian-square, def:special-morphisms, def:opposite-category}
+Suppose that the square is a pullback square and that $g$ is a monomorphism. If $ph=pk$, then
+$gqh=fph=fpk=gqk$, so $qh=qk$. As $h$ and $k$ have the same composites with $p$ and with $q$, they
+are equal.
+
+Suppose now that $g$ is an isomorphism. The morphisms $1_B$ and $g^{-1}f\colon B\to C$ satisfy
+$f1_B=g(g^{-1}f)$, so there is $s\colon B\to P$ with $ps=1_B$. Then $p(sp)=p1_P$. By the first part $p$ is a
+monomorphism, hence $sp=1_P$.
+
+Finally, let $g$ and $p$ be isomorphisms, and let $b\colon T\to B$ and $c\colon T\to C$ satisfy $fb=gc$. The
+only morphism $t$ with $pt=b$ is $t=p^{-1}b$. It satisfies $gqt=fpt=fb=gc$, hence $qt=c$.
+
+The remaining statements are these three in the opposite category.
+\end{proof}
+
+\begin{proposition}[Monomorphisms and kernel pairs]\label{prop:mono-kernel-pair}
+\uses{def:cartesian-square, def:special-limits, def:special-morphisms}
+\origin{\cite[Proposition~2.5.6]{Borceux1994Vol1}; \cite[Section~III.4, Exercise~4, p.~72, for the dual]{MacLane1998}}
+For a morphism $f\colon B\to A$ the following conditions are equivalent.
+\begin{enumerate}
+\item The morphism $f$ is a monomorphism.
+\item The square with $p=q=1_B$ and $f=g$ is a pullback square, so that the object $B$ with the pair $(1_B,1_B)$ is a
+  kernel pair of $f$.
+\item The morphism $f$ has a kernel pair $(p,q)$ with $p=q$.
+\item The morphism $f$ has a kernel pair $(p,q)$ in which $p$ is an isomorphism.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:cartesian-square, def:special-morphisms}
+Let $f$ be a monomorphism. If $fb=fc$ then $b=c$, and $t=b$ is the only morphism with $1_Bt=b$ and
+$1_Bt=c$. So the first condition implies the second, which clearly implies the other two.
+
+Let $(p,q)$ be a kernel pair of $f$ with $p\colon P\to B$ an isomorphism. Since $f1_B=f1_B$, there is
+$d\colon B\to P$ with $pd=qd=1_B$. Then $d=p^{-1}$, and $q=qdp=p$. So the fourth condition implies
+the third.
+
+Finally, let $(p,p)$ be a kernel pair of $f$. If $fb=fc$, there is $t$ with $b=pt=c$, so $f$ is a
+monomorphism.
+\end{proof}
+
+\begin{example}[Pullback squares of sets, and two counterexamples]\label{ex:pullback-squares}
+\uses{def:cartesian-square, thm:pullback-pasting, prop:pullback-stability, def:special-morphisms}
+\source{\cite[Example~2.5.10]{Borceux1994Vol1}; \cite[Section~III.4, Exercise~1, p.~72]{MacLane1998}}
+\begin{enumerate}
+\item In the category of sets, the pullback of $f\colon B\to A$ and $g\colon C\to A$ is the set of the
+  pairs $(b,c)$ with $f(b)=g(c)$, with the two projections. If $g$ is the inclusion of a subset $C$, this
+  set is identified by the first projection with $f^{-1}(C)$. If $f$ and $g$ are both inclusions, it is the intersection $B\cap C$.
+\item In Theorem~\ref{thm:pullback-pasting}, if the left square and the outer rectangle are
+  pullback squares, the right square need not be one. Let $X_1$, $X_2$, and $Y_1$ be empty sets, and let
+  $X_3$, $Y_2$, and $Y_3$ be sets with one element. The pullback of $Y_1\to Y_2\leftarrow X_2$ and that of
+  $Y_1\to Y_3\leftarrow X_3$ are empty, but the pullback of $Y_2\to Y_3\leftarrow X_3$ has one element.
+\item Pullbacks do not preserve epimorphisms in general. In the category of Hausdorff topological
+  spaces and continuous maps the inclusion $\mathbb Q\to\mathbb R$ is an epimorphism, because
+  two continuous maps into a Hausdorff space that agree on a dense subset are equal. Its pullback along the
+  inclusion of the subspace $\{\sqrt2\}$ is the map from the empty space to $\{\sqrt2\}$. This is not an
+  epimorphism: a point has two different maps to a discrete space with two points.
+\end{enumerate}
+\end{example}
+
+\history
+
+Mac Lane treats pullbacks among the first examples of limits, and records the names ``cartesian square''
+and ``fibered product'' \cite[Section~III.4, pp.~71--72]{MacLane1998}. According to his notes,
+limits had long been used only for diagrams indexed by ordered sets, until Kan considered them for all functors
+\cite[Notes to Chapter~III, p.~78]{MacLane1998}. Kan's definition is in his paper on adjoint functors
+\cite{Kan1958}.
+
+Theorem~\ref{thm:pullback-pasting} is an exercise in the books of Mac Lane
+\cite[Section~III.4, Exercise~8]{MacLane1998} and Riehl \cite[Exercise~3.1.viii]{Riehl2016}, and Borceux proves
+it, where one implication assumes that the category has pullbacks \cite[Proposition~2.5.9]{Borceux1994Vol1}. The page follows Borceux for
+Propositions~\ref{prop:pullback-stability} and~\ref{prop:mono-kernel-pair}
+\cite[Propositions~2.5.3 and~2.5.6]{Borceux1994Vol1} and for the squares of sets
+\cite[Example~2.5.10]{Borceux1994Vol1}. The first of these facts is also in the exercises of the other two books
+\cite[Section~III.4, Exercise~5]{MacLane1998}, \cite[Exercise~3.1.vii]{Riehl2016}, whose definitions
+\cite[Definition~3.1.15]{Riehl2016} agree with the one used here.
+
+% formalisation-note
+
+In Mathlib, Kim Morrison, Joël Riou, and Calle Sönne define pullback squares and pushout squares as properties of commutative squares
+in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean}, and
+\texttt{Basic.lean} in the same directory contains the pasting theorem and the results on isomorphisms. The results on
+monomorphisms are in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.lean}. The links do not cover
+Example~\ref{ex:pullback-squares}.

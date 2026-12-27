@@ -30,7 +30,10 @@ treats universal properties, [limits, and colimits](#sec-limits), their
 commutation of filtered colimits with finite limits of sets, [adjunctions](#sec-adjunctions),
 their units and counits, reflective subcategories, and the
 [preservation of limits by right adjoints, the general and special adjoint functor theorems](#sec-adjoint-functor-theorems)
-with the Stone–Čech compactification. *18Cxx Categories and theories* treats
+with the Stone–Čech compactification. It continues with [pullback squares](#sec-pullback-squares),
+[comma and slice categories](#sec-comma-categories), [connected categories and final functors](#sec-final-functors),
+[ends, coends, and profunctors](#sec-ends-and-coends), [Kan extensions](#sec-kan-extensions), and
+[dense functors and categories of presheaves](#sec-dense-functors). *18Cxx Categories and theories* treats
 [monads](#sec-monads), their Eilenberg–Moore and Kleisli categories, and Beck's monadicity
 theorem. *18Exx Categorical algebra* treats
 [additive and abelian categories](#sec-abelian-categories), Grothendieck categories and their
@@ -116,8 +119,10 @@ The left heart of the abelian Polish groups was described by Lupini {cite:p}`Lup
 and the exact completion of all Polish groups in a preprint of Lupini
 {cite:p}`LupiniExactCompletion2026` that has not been refereed.
 
-The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016`, and
-those on categorical algebra and sheaves often the books of Borceux ({cite}`Borceux1994Vol2`;
+The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016` and, from
+pullback squares to categories of presheaves, also those of Mac Lane {cite:p}`MacLane1998` and of
+Kashiwara and Schapira {cite:p}`KashiwaraSchapira2006`. Those on categorical algebra and sheaves
+often follow the books of Borceux ({cite}`Borceux1994Vol2`;
 {cite}`Borceux1994Vol3`). The informal treatment of size is that of Riehl (Remark 1.1.5 of
 {cite}`Riehl2016`); the seminar SGA 4 uses universes (Exposé I of
 {cite}`ArtinGrothendieckVerdier1972`). Semi-abelian categories are those of the book of Borceux
