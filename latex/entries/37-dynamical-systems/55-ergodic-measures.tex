@@ -64,13 +64,13 @@ measures for which some point has positive measure.
 
 \begin{proposition}[Ergodic measures and periodic orbits]\label{prop:ergodic-measures-with-atoms}
 \uses{def:ergodic-map, def:invariant-probability-measures, def:periodic-point}
-Let $X$ be a measurable space in which every set with one element is measurable, let $T\colon X\to X$ be a measurable map, and let $x\in X$.
+Let $X$ be a measurable space, let $T\colon X\to X$ be a measurable map, and let $x\in X$.
 \begin{enumerate}
 \item If $x$ is a periodic point with the minimal period $p\geq1$, then the empirical measure
   $A_p^{*}\delta_x=\frac1p\sum_{k=0}^{p-1}\delta_{T^k(x)}$ is an ergodic probability measure for $T$. In particular $\delta_x$ is ergodic
   for $T$ if $x$ is a fixed point.
-\item If $\mu$ is an ergodic probability measure for $T$ with $\mu(\{x\})>0$, then $x$ is a periodic point, and $\mu=A_p^{*}\delta_x$ for
-  its minimal period $p$.
+\item Suppose that every subset of $X$ with one element is measurable. If $\mu$ is an ergodic probability measure for $T$ with
+  $\mu(\{x\})>0$, then $x$ is a periodic point, and $\mu=A_p^{*}\delta_x$ for its minimal period $p$.
 \end{enumerate}
 \end{proposition}
 
@@ -108,8 +108,8 @@ Let $X$ be a nonempty compact Hausdorff space, and let $T\colon X\to X$ be conti
 \end{theorem}
 
 \begin{proof}
-\uses{thm:ergodic-measures-are-extreme-points, prop:regular-measures, thm:set-of-regular-invariant-measures, thm:krein-milman,
-  def:extreme-point}
+\uses{thm:ergodic-measures-are-extreme-points, prop:regular-measures, thm:set-of-regular-invariant-measures, thm:krylov-bogolyubov,
+  thm:krein-milman, def:extreme-point}
 (1) An ergodic measure in $\mathcal{P}^{\mathrm{r}}_T(X)$ is an extreme point of the larger convex set $\mathcal{P}_T(X)$ by
 Theorem~\ref{thm:ergodic-measures-are-extreme-points}, and so it is an extreme point of $\mathcal{P}^{\mathrm{r}}_T(X)$. Let
 $\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$ not be ergodic. As in the proof of that theorem, there is a Borel set $A$ with $0<\mu(A)<1$ such that
@@ -117,9 +117,9 @@ $\mu$ is a proper convex combination of the two different invariant probability 
 $\mu(X\setminus A)^{-1}\mu|_{X\setminus A}$. They are regular by Proposition~\ref{prop:regular-measures}(4), and so $\mu$ is not an extreme
 point of $\mathcal{P}^{\mathrm{r}}_T(X)$.
 
-(2) By Theorem~\ref{thm:set-of-regular-invariant-measures} the set $\mathcal{P}^{\mathrm{r}}_T(X)$ is nonempty, convex, and weak* compact.
-So it is the closed convex hull of its extreme points by the Krein--Milman theorem (Theorem~\ref{thm:krein-milman}), and these are the
-ergodic measures by (1). In particular there is an extreme point.
+(2) By Theorem~\ref{thm:set-of-regular-invariant-measures} the set $\mathcal{P}^{\mathrm{r}}_T(X)$ is convex and weak* compact. So it is the
+closed convex hull of its extreme points by the Krein--Milman theorem (Theorem~\ref{thm:krein-milman}), and these are the ergodic measures
+by (1). The set is not empty by Theorem~\ref{thm:krylov-bogolyubov}, and hence there is an extreme point.
 \end{proof}
 
 Among the invariant measures for which a continuous function has its largest integral there is always an ergodic one.
@@ -171,7 +171,6 @@ is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic
   prop:negligible-sets, thm:birkhoff-ergodic-theorem, def:conditional-expectation-random-variable,
   thm:measures-determined-by-continuous-functions, thm:ergodicity-and-invariant-sets, def:generic-point,
   prop:integrals-for-derived-measures}
-
 Let $\mu$ be ergodic. The space $X$ has a countable base (Theorem~\ref{thm:separable-metric-spaces}), and the finite intersections of its
 members form a countable base $\mathcal{S}$ that is a $\pi$-system. By Corollary~\ref{cor:frequency-of-visits} we have
 $A_n^{*}\delta_x(S)=A_n1_S(x)\to\mu(S)$ for almost every $x$, for every $S\in\mathcal{S}$. Since $\mathcal{S}$ is countable, this holds for
@@ -372,13 +371,14 @@ measures has measure one.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:set-of-regular-invariant-measures, thm:polish-space-of-measures, thm:ergodic-measures-are-extreme-points,
+\uses{thm:set-of-regular-invariant-measures, thm:krylov-bogolyubov, thm:polish-space-of-measures, thm:ergodic-measures-are-extreme-points,
   prop:extreme-points-gdelta, thm:barycentre, thm:choquet-representation, thm:mixtures-of-ergodic-measures,
   thm:borel-sets-of-space-of-measures, thm:measures-determined-by-continuous-functions, def:choquet-simplex,
   thm:integrals-of-families-of-measures, def:standard-borel, ex:polish-spaces}
-By Theorem~\ref{thm:set-of-regular-invariant-measures} the set $K=\mathcal{P}_T(X)$ is a nonempty compact convex subset of the dual of
-$C(X,\mathbb{R})$ with the weak* topology, and it is metrizable (Theorem~\ref{thm:polish-space-of-measures}(2)). Its extreme points are the
-ergodic measures by Theorem~\ref{thm:ergodic-measures-are-extreme-points}, and they form a $G_\delta$ set $\mathcal{E}$ by
+By Theorem~\ref{thm:set-of-regular-invariant-measures} the set $K=\mathcal{P}_T(X)$ is a compact convex subset of the dual of
+$C(X,\mathbb{R})$ with the weak* topology. It is not empty (Theorem~\ref{thm:krylov-bogolyubov}), and it is metrizable
+(Theorem~\ref{thm:polish-space-of-measures}(2)). Its extreme points are the ergodic measures by
+Theorem~\ref{thm:ergodic-measures-are-extreme-points}, and they form a $G_\delta$ set $\mathcal{E}$ by
 Proposition~\ref{prop:extreme-points-gdelta}.
 
 Let $m$ be a Borel probability measure on $K$, and let $\mu$ be its barycentre (Theorem~\ref{thm:barycentre}(1)). For $f\in C(X,\mathbb{R})$
@@ -395,8 +395,8 @@ The set of the ergodic measures need not be closed: a limit of ergodic measures 
 where the ergodic decomposition can be seen directly.
 
 \begin{example}[Rotations by varying angles]\label{ex:rotations-by-varying-angles}
-\uses{def:ergodic-map, def:invariant-probability-measures, def:circle-group, def:circle-rotation, def:haar-measure,
-  def:product-measure, def:regular-conditional-distribution, def:invariant-sigma-algebra, def:weak-topology-on-measures}
+\uses{def:ergodic-map, def:invariant-probability-measures, def:circle-group, def:circle-rotation, def:haar-measure, def:product-measure,
+  def:regular-conditional-distribution, def:invariant-sigma-algebra, def:weak-topology-on-measures}
 Let $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$, and let
 $T\colon\mathbb{T}\times\mathbb{T}\to\mathbb{T}\times\mathbb{T}$ be the continuous map $T(r,u)=(r,u+r)$.
 \begin{enumerate}

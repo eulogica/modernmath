@@ -12,11 +12,12 @@ compact Hausdorff space converge uniformly to a constant if and only if all inva
 same integral (Theorem~\ref{thm:averages-with-a-constant-limit}); the characterisation of the uniquely ergodic continuous maps of compact
 metrizable spaces by uniform convergence (Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence}); the theorem that such a map is
 minimal on the support of its measure (Theorem~\ref{thm:minimality-of-uniquely-ergodic-maps}); the unique ergodicity of the rotation of a
-compact metrizable group by an element with dense powers (Theorem~\ref{thm:rotations-with-dense-powers}), with the equidistribution theorem
-for irrational rotations of the circle (Theorem~\ref{thm:equidistribution-of-multiples} and Corollary~\ref{cor:equidistribution-in-arcs});
-and Furstenberg's theorem that a group extension of a uniquely ergodic map is uniquely ergodic if the product of the invariant measure and
-the Haar measure is ergodic for it (Theorem~\ref{thm:furstenberg-group-extensions}), with the equidistribution of the numbers
-$k^2\alpha+k\beta+\gamma$ for irrational $\alpha$ (Theorem~\ref{thm:equidistribution-of-squares}).
+compact metrizable group by an element with dense powers (Theorem~\ref{thm:rotations-with-dense-powers}), and in particular of the
+irrational rotations of the circle (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}), with the equidistribution theorem
+(Theorem~\ref{thm:equidistribution-of-multiples} and Corollary~\ref{cor:equidistribution-in-arcs}); and Furstenberg's theorem that a group
+extension of a uniquely ergodic map is uniquely ergodic if the product of the invariant measure and the Haar measure is ergodic for it
+(Theorem~\ref{thm:furstenberg-group-extensions}), with the equidistribution of the numbers $k^2\alpha+k\beta+\gamma$ for irrational $\alpha$
+(Theorem~\ref{thm:equidistribution-of-squares}).
 
 It also contains the definition of uniquely ergodic, minimal, and strictly ergodic maps (Definition~\ref{def:uniquely-ergodic-map}); the
 ergodicity of the unique invariant measure (Proposition~\ref{prop:unique-invariant-measure-is-ergodic}); and, for continuous maps of compact
@@ -47,9 +48,9 @@ map of a compact metrizable space has only one such measure, then the averages o
 \begin{enumerate}
 \item A measurable map $T\colon X\to X$ of a measurable space $X$ is \emph{uniquely ergodic} if it has exactly one invariant probability
   measure, that is, if the set $\mathcal{P}_T(X)$ has exactly one element.
-\item A continuous map $T\colon X\to X$ of a topological space is \emph{minimal} if the set $\{T^n(x):n\in\mathbb{N}\}$ is dense in $X$ for
-  every $x\in X$, that is, if the action of the additive monoid $\mathbb{N}$ on $X$ by the maps $T^n$ is minimal
-  (Definition~\ref{def:minimal-action}).
+\item A continuous map $T\colon X\to X$ of a topological space is \emph{minimal} if the action of the additive monoid $\mathbb{N}$ on $X$ by
+  the maps $T^n$ is minimal (Definition~\ref{def:minimal-action}), that is, if for every point $x\in X$ the forward orbit
+  $\{T^n(x):n\in\mathbb{N}\}$ is dense in $X$.
 \item A continuous map of a nonempty compact metrizable space into itself is \emph{strictly ergodic} if it is uniquely ergodic and minimal.
 \end{enumerate}
 \end{definition}
@@ -104,12 +105,13 @@ uniquely ergodic and $\mu$ is its invariant probability measure, then this const
 \end{theorem}
 
 \begin{proof}
-\uses{thm:averages-with-a-constant-limit, thm:set-of-regular-invariant-measures, thm:measures-determined-by-continuous-functions}
-By Theorem~\ref{thm:set-of-regular-invariant-measures} we have $\mathcal{P}^{\mathrm{r}}_T(X)=\mathcal{P}_T(X)\neq\varnothing$. If $T$ is
-uniquely ergodic, then the condition (b) of Theorem~\ref{thm:averages-with-a-constant-limit} holds for every $f$ with $c=\int f\,d\mu$.
-Conversely let the averages of every continuous function converge uniformly to a constant, and let $\mu,\nu\in\mathcal{P}_T(X)$. By the same
-theorem $\int f\,d\mu=\int f\,d\nu$ for every continuous $f$, and so $\mu=\nu$
-(Theorem~\ref{thm:measures-determined-by-continuous-functions}(1)).
+\uses{thm:averages-with-a-constant-limit, thm:set-of-regular-invariant-measures, thm:krylov-bogolyubov,
+  thm:measures-determined-by-continuous-functions}
+We have $\mathcal{P}^{\mathrm{r}}_T(X)=\mathcal{P}_T(X)$ by Theorem~\ref{thm:set-of-regular-invariant-measures}, and this set is not empty
+by Theorem~\ref{thm:krylov-bogolyubov}. If $T$ is uniquely ergodic, then the condition (b) of
+Theorem~\ref{thm:averages-with-a-constant-limit} holds for every $f$ with $c=\int f\,d\mu$. Conversely let the averages of every continuous
+function converge uniformly to a constant, and let $\mu,\nu\in\mathcal{P}_T(X)$. By Theorem~\ref{thm:averages-with-a-constant-limit} we have
+$\int f\,d\mu=\int f\,d\nu$ for every continuous $f$, and so $\mu=\nu$ (Theorem~\ref{thm:measures-determined-by-continuous-functions}(1)).
 \end{proof}
 
 With the Riesz--Markov--Kakutani theorem (Theorem~\ref{thm:riesz-markov-kakutani}) in the place of
@@ -256,28 +258,44 @@ The topological generators of the circle are its elements of infinite order. The
 (Theorem~\ref{thm:closed-invariant-sets-of-irrational-rotations}). Unique ergodicity says more: it gives the frequencies with which the
 orbits visit the arcs.
 
-\begin{theorem}[Equidistribution of multiples]\label{thm:equidistribution-of-multiples}
-\uses{def:uniquely-ergodic-map, def:circle-group, def:circle-rotation, def:haar-measure, def:weak-topology-on-measures,
-  ex:counting-point-measures}
+\begin{corollary}[Irrational rotations are uniquely ergodic]\label{cor:irrational-rotations-are-uniquely-ergodic}
+\uses{def:uniquely-ergodic-map, def:circle-group, def:circle-rotation, def:haar-measure}
 Let $p>0$, let $u\in\mathbb{T}_p$ be an element of infinite order, and let $\lambda_p$ be the Haar measure on $\mathbb{T}_p$ with
 $\lambda_p(\mathbb{T}_p)=1$. The irrational rotation $R_u$ of $\mathbb{T}_p$ is uniquely ergodic, and its invariant probability measure is
-$\lambda_p$. Moreover
+$\lambda_p$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:rotations-with-dense-powers, thm:dense-or-finite-orbits, thm:circle-topology, prop:circle-metric}
+The group $\mathbb{T}_p$ is compact and metrizable (Theorem~\ref{thm:circle-topology}(2) and Proposition~\ref{prop:circle-metric}(1)), and
+the multiples of $u$ are dense in it (Theorem~\ref{thm:dense-or-finite-orbits}). So the claim is
+Theorem~\ref{thm:rotations-with-dense-powers}.
+\end{proof}
+
+Since an irrational rotation is also minimal, it is strictly ergodic. For the orbit of $0$ this gives the following theorem.
+
+\begin{theorem}[Equidistribution of multiples]\label{thm:equidistribution-of-multiples}
+\uses{def:circle-group, def:haar-measure, def:weak-topology-on-measures, ex:counting-point-measures}
+Let $p>0$, let $u\in\mathbb{T}_p$ be an element of infinite order, and let $\lambda_p$ be the Haar measure on $\mathbb{T}_p$ with
+$\lambda_p(\mathbb{T}_p)=1$. Then
 \[
 \frac1n\sum_{k=0}^{n-1}\delta_{ku}\to\lambda_p\qquad\text{weakly as }n\to\infty .
 \]
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rotations-with-dense-powers, thm:dense-or-finite-orbits, thm:circle-topology, prop:circle-metric,
-  thm:unique-ergodicity-and-uniform-convergence, def:generic-point}
-The group $\mathbb{T}_p$ is compact and metrizable (Theorem~\ref{thm:circle-topology}(2) and Proposition~\ref{prop:circle-metric}(1)), and
-the multiples of $u$ are dense in it (Theorem~\ref{thm:dense-or-finite-orbits}). So the first claim is
-Theorem~\ref{thm:rotations-with-dense-powers}. By Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} every point is generic for
-$\lambda_p$, and the measures on the left side are the empirical measures of the orbit of $0$.
+\uses{cor:irrational-rotations-are-uniquely-ergodic, thm:unique-ergodicity-and-uniform-convergence, thm:circle-topology,
+  prop:circle-metric, prop:rules-for-circle-rotations, def:generic-point}
+The space $\mathbb{T}_p$ is compact and metrizable (Theorem~\ref{thm:circle-topology}(2) and Proposition~\ref{prop:circle-metric}(1)), and
+the rotation $R_u$ is uniquely ergodic with the invariant measure $\lambda_p$
+(Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}). By Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} the averages
+of every continuous function converge to its integral for $\lambda_p$ at every point, that is, every point is generic for $\lambda_p$ and
+$R_u$. Since $R_u^k(0)=ku$ (Proposition~\ref{prop:rules-for-circle-rotations}(1)), the measures on the left side are the empirical measures
+of the orbit of $0$.
 \end{proof}
 
-Since an irrational rotation is also minimal, it is strictly ergodic. In terms of real numbers and intervals the theorem has the following
-form. The convergence is uniform with respect to the point at which the sequence begins.
+In terms of real numbers and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the
+sequence begins.
 
 \begin{corollary}[Equidistribution theorem]\label{cor:equidistribution-in-arcs}
 \origin{\cite[\S~8, p.~222]{Bohl1909} (for $0<\ell<1$)}
@@ -291,11 +309,11 @@ uniformly for $x\in\mathbb{R}$.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:equidistribution-of-multiples, prop:circle-torsion, prop:rules-for-circle-rotations,
+\uses{cor:irrational-rotations-are-uniquely-ergodic, prop:circle-torsion, prop:rules-for-circle-rotations,
   prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:haar-measure}
 Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The element $\pi(\alpha)$ has infinite order
 (Proposition~\ref{prop:circle-torsion}(1)), and so the rotation $R=R_{\pi(\alpha)}$ is uniquely ergodic with the invariant measure $\lambda$
-(Theorem~\ref{thm:equidistribution-of-multiples}). The set $A=\pi(J)$ has the measure $\ell$
+(Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}). The set $A=\pi(J)$ has the measure $\ell$
 (Proposition~\ref{prop:integrals-of-periodic-functions}(3)), and its frontier consists of at most two points. A point is a null set of
 $\lambda$, because all points have the same measure and $\mathbb{T}$ is infinite. We have $R^k(\pi(x))=\pi(x_k)$
 (Proposition~\ref{prop:rules-for-circle-rotations}(1)), and this point lies in $A$ if and only if $x_k-\lfloor x_k\rfloor$ lies in $J$. So
@@ -369,12 +387,12 @@ Let $\alpha$ be an irrational number, and let $\lambda$ be the Haar measure on $
 \end{theorem}
 
 \begin{proof}
-\uses{thm:furstenberg-group-extensions, thm:equidistribution-of-multiples, prop:circle-torsion, thm:circle-topology, prop:circle-metric,
-  thm:ergodicity-and-invariant-functions, thm:fubini, thm:tonelli, ex:eigenvalues-on-the-circle, thm:orthonormal-basis-characterisation,
-  prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:ergodic-map, def:product-measure,
-  prop:markov-inequality, def:circle-rotation, prop:borel-sets-of-products}
+\uses{thm:furstenberg-group-extensions, cor:irrational-rotations-are-uniquely-ergodic, prop:circle-torsion, thm:circle-topology,
+  prop:circle-metric, thm:ergodicity-and-invariant-functions, thm:fubini, thm:tonelli, ex:eigenvalues-on-the-circle,
+  thm:orthonormal-basis-characterisation, prop:visits-of-uniquely-ergodic-maps, prop:integrals-of-periodic-functions, def:ergodic-map,
+  def:product-measure, prop:markov-inequality, def:circle-rotation, prop:borel-sets-of-products}
 (1) Let $a=\pi(\alpha)$. It has infinite order (Proposition~\ref{prop:circle-torsion}(1)). So the rotation $R_a$ is uniquely ergodic with
-the invariant measure $\lambda$ (Theorem~\ref{thm:equidistribution-of-multiples}), and $T$ is its group extension by the map
+the invariant measure $\lambda$ (Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}), and $T$ is its group extension by the map
 $\varphi(u)=2u+a$. By Theorem~\ref{thm:furstenberg-group-extensions} the measure $\lambda\otimes\lambda$ is invariant, and it is enough to
 show that it is ergodic. So let $F$ be a bounded measurable real function on $\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it
 is constant almost everywhere (Theorem~\ref{thm:ergodicity-and-invariant-functions}(3)).
@@ -427,9 +445,9 @@ In particular the fractional parts of the numbers $k^2\alpha$ are uniformly dist
 \end{example}
 
 \begin{proof}
-\uses{ex:measure-preserving-maps, prop:ergodic-measures-with-atoms, thm:equidistribution-of-multiples, prop:images-of-invariant-measures,
-  prop:rules-for-product-measures, def:haar-measure, def:invariant-probability-measures, thm:orbits-of-rational-rotations,
-  prop:borel-sets-of-products}
+\uses{ex:measure-preserving-maps, prop:ergodic-measures-with-atoms, cor:irrational-rotations-are-uniquely-ergodic,
+  prop:images-of-invariant-measures, prop:rules-for-product-measures, def:haar-measure, def:invariant-probability-measures,
+  thm:orbits-of-rational-rotations, prop:borel-sets-of-products}
 Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. All points of $\mathbb{T}$ are null sets for it.
 
 (1) Let $\mu$ be an invariant probability measure. The set $\{k\}$ is the preimage of $\{k+1\}$ for every $k\in\mathbb{Z}$. So all these
@@ -441,7 +459,7 @@ measure on its finite orbit is invariant as well (Proposition~\ref{prop:ergodic-
 
 (3) The measure $\lambda$ is invariant (Example~\ref{ex:measure-preserving-maps}(2)), and so is $\delta_0$, because $0$ is a fixed point.
 
-(4) The rotation $R$ is uniquely ergodic by Theorem~\ref{thm:equidistribution-of-multiples}. The map $R\times R$ preserves
+(4) The rotation $R$ is uniquely ergodic by Corollary~\ref{cor:irrational-rotations-are-uniquely-ergodic}. The map $R\times R$ preserves
 $\lambda\otimes\lambda$. It also preserves the image $\varrho$ of $\lambda$ under the map $v\mapsto(v,v)$, which takes $R$ to $R\times R$
 (Proposition~\ref{prop:images-of-invariant-measures}). The diagonal $\{(v,v):v\in\mathbb{T}\}$ has the measure $1$ for $\varrho$ and the
 measure $\int\lambda(\{u\})\,d\lambda(u)=0$ for $\lambda\otimes\lambda$. So the two measures are different.
@@ -466,8 +484,8 @@ In 1916 Weyl gave the proof with trigonometric sums, and characterised the unifo
 are uniformly distributed modulo one if a coefficient other than the constant term is irrational. The estimate for the sums is uniform in
 the coefficients of lower degree than the highest irrational one \cite[Satz~9 with its supplement, p.~326]{Weyl1916}, which for quadratic
 polynomials gives the uniformity in Theorem~\ref{thm:equidistribution-of-squares}(2). For the numbers $k^q\alpha$ he credits the statement
-on the sums to a lecture of Hardy and Littlewood of 1912, and a proof for $q=2$ to a paper of theirs \cite[p.~326]{Weyl1916}. We have not
-seen this paper, which is of 1914 \cite{HardyLittlewood1914}.
+on the sums to a lecture of Hardy and Littlewood of 1912, and he says that a paper of theirs has a proof for polynomials of degree two
+\cite[p.~326]{Weyl1916}. We have not seen this paper, which is of 1914 \cite{HardyLittlewood1914}.
 
 The case of a single invariant measure was isolated by Kryloff and Bogoliouboff in their memoir of 1937. They speak of the strictly ergodic
 case if a flow on a compact metric space has only one normalised invariant measure. They prove that the time averages of every continuous

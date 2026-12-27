@@ -248,11 +248,10 @@ since $\iota\circ T|_K=T\circ\iota$. Moreover $\mu(X\setminus K)=\mu_0(\varnothi
 :::{prf:theorem} The set of regular invariant measures
 :label: thm-set-of-regular-invariant-measures
 
-Let $X$ be a nonempty compact Hausdorff space, and let $T\colon X\to X$ be continuous. The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a nonempty
-compact convex subset of the dual of $C(X,\mathbb{R})$ with the weak* topology. The map that assigns to $\mu$ the functional
-$f\mapsto\int f\,d\mu$ is a bijection from $\mathcal{P}^{\mathrm{r}}_T(X)$ onto the set of the positive linear functionals $I$ on
-$C(X,\mathbb{R})$ with $I(1)=1$ and $I(f\circ T)=I(f)$ for every $f\in C(X,\mathbb{R})$. If $X$ is metrizable, then
-$\mathcal{P}^{\mathrm{r}}_T(X)=\mathcal{P}_T(X)$.
+Let $X$ be a compact Hausdorff space, and let $T\colon X\to X$ be continuous. The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a compact convex
+subset of the dual of $C(X,\mathbb{R})$ with the weak* topology. The map that assigns to $\mu$ the functional $f\mapsto\int f\,d\mu$ is a
+bijection from $\mathcal{P}^{\mathrm{r}}_T(X)$ onto the set of the positive linear functionals $I$ on $C(X,\mathbb{R})$ with $I(1)=1$ and
+$I(f\circ T)=I(f)$ for every $f\in C(X,\mathbb{R})$. If $X$ is metrizable, then $\mathcal{P}^{\mathrm{r}}_T(X)=\mathcal{P}_T(X)$.
 :::
 
 :::{prf:proof}
@@ -260,17 +259,19 @@ By the Riesz–Markov–Kakutani theorem ({prf:ref}`thm-riesz-markov-kakutani`) 
 positive linear functionals $I$ on $C(X,\mathbb{R})$ with $I(1)=1$, and by {prf:ref}`prop-regular-measures-and-continuous-maps`(2) the
 measure is invariant if and only if $I(f\circ T)=I(f)$ for every $f$. This is the statement on the bijection. The set
 $\mathcal{P}^{\mathrm{r}}(X)$ is weak* compact and convex ({prf:ref}`def-affine-functions`). The set $\mathcal{P}^{\mathrm{r}}_T(X)$ is a
-closed subset of it, because for every $f$ the function $I\mapsto I(f\circ T)-I(f)$ is weak* continuous, and it is convex. It is not empty
-by {prf:ref}`thm-krylov-bogolyubov`. If $X$ is metrizable, every measure in $\mathcal{P}(X)$ is regular
-({prf:ref}`thm-regularity-metrizable`(2)).
+closed subset of it, because for every $f$ the function $I\mapsto I(f\circ T)-I(f)$ is weak* continuous. The set is convex by
+{prf:ref}`prop-set-of-invariant-probability-measures`(1), since it is the intersection of $\mathcal{P}_T(X)$ and the convex set
+$\mathcal{P}^{\mathrm{r}}(X)$. If $X$ is metrizable, every measure in $\mathcal{P}(X)$ is regular ({prf:ref}`thm-regularity-metrizable`(2)).
 :::
+
+By {prf:ref}`thm-krylov-bogolyubov` the set $\mathcal{P}^{\mathrm{r}}_T(X)$ is not empty if $X$ is not empty.
 
 (sec-im-maxima)=
 ## Invariant measures and averages of functions
 
-On a compact Hausdorff space the invariant regular probability measures form a compact set, and the integral of a continuous function
-depends continuously on the measure. So the function has a largest integral for these measures. This number can be computed without knowing
-any invariant measure.
+For a continuous map of a nonempty compact Hausdorff space the invariant regular probability measures form a nonempty compact set, and the
+integral of a continuous function depends continuously on the measure. So the function has a largest integral for these measures. This
+number can be computed without knowing any invariant measure.
 
 :::{prf:theorem} Maxima of the averages of a function
 :label: thm-maximal-orbit-averages

@@ -64,13 +64,13 @@ measures for which some point has positive measure.
 :::{prf:proposition} Ergodic measures and periodic orbits
 :label: prop-ergodic-measures-with-atoms
 
-Let $X$ be a measurable space in which every set with one element is measurable, let $T\colon X\to X$ be a measurable map, and let $x\in X$.
+Let $X$ be a measurable space, let $T\colon X\to X$ be a measurable map, and let $x\in X$.
 
 1. If $x$ is a periodic point with the minimal period $p\geq1$, then the empirical measure
    $A_p^{*}\delta_x=\frac1p\sum_{k=0}^{p-1}\delta_{T^k(x)}$ is an ergodic probability measure for $T$. In particular $\delta_x$ is ergodic
    for $T$ if $x$ is a fixed point.
-1. If $\mu$ is an ergodic probability measure for $T$ with $\mu(\{x\})>0$, then $x$ is a periodic point, and $\mu=A_p^{*}\delta_x$ for its
-   minimal period $p$.
+1. Suppose that every subset of $X$ with one element is measurable. If $\mu$ is an ergodic probability measure for $T$ with $\mu(\{x\})>0$,
+   then $x$ is a periodic point, and $\mu=A_p^{*}\delta_x$ for its minimal period $p$.
 :::
 
 :::{prf:proof}
@@ -110,9 +110,9 @@ $\mu$ is a proper convex combination of the two different invariant probability 
 $\mu(X\setminus A)^{-1}\mu|_{X\setminus A}$. They are regular by {prf:ref}`prop-regular-measures`(4), and so $\mu$ is not an extreme point
 of $\mathcal{P}^{\mathrm{r}}_T(X)$.
 
-(2) By {prf:ref}`thm-set-of-regular-invariant-measures` the set $\mathcal{P}^{\mathrm{r}}_T(X)$ is nonempty, convex, and weak* compact. So
-it is the closed convex hull of its extreme points by the Krein–Milman theorem ({prf:ref}`thm-krein-milman`), and these are the ergodic
-measures by (1). In particular there is an extreme point.
+(2) By {prf:ref}`thm-set-of-regular-invariant-measures` the set $\mathcal{P}^{\mathrm{r}}_T(X)$ is convex and weak* compact. So it is the
+closed convex hull of its extreme points by the Krein–Milman theorem ({prf:ref}`thm-krein-milman`), and these are the ergodic measures by
+(1). The set is not empty by {prf:ref}`thm-krylov-bogolyubov`, and hence there is an extreme point.
 :::
 
 Among the invariant measures for which a continuous function has its largest integral there is always an ergodic one.
@@ -163,7 +163,6 @@ is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic
 :::
 
 :::{prf:proof}
-
 Let $\mu$ be ergodic. The space $X$ has a countable base ({prf:ref}`thm-separable-metric-spaces`), and the finite intersections of its
 members form a countable base $\mathcal{S}$ that is a $\pi$-system. By {prf:ref}`cor-frequency-of-visits` we have
 $A_n^{*}\delta_x(S)=A_n1_S(x)\to\mu(S)$ for almost every $x$, for every $S\in\mathcal{S}$. Since $\mathcal{S}$ is countable, this holds for
@@ -356,10 +355,10 @@ measures has measure one.
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-set-of-regular-invariant-measures` the set $K=\mathcal{P}_T(X)$ is a nonempty compact convex subset of the dual of
-$C(X,\mathbb{R})$ with the weak* topology, and it is metrizable ({prf:ref}`thm-polish-space-of-measures`(2)). Its extreme points are the
-ergodic measures by {prf:ref}`thm-ergodic-measures-are-extreme-points`, and they form a $G_\delta$ set $\mathcal{E}$ by
-{prf:ref}`prop-extreme-points-gdelta`.
+By {prf:ref}`thm-set-of-regular-invariant-measures` the set $K=\mathcal{P}_T(X)$ is a compact convex subset of the dual of $C(X,\mathbb{R})$
+with the weak* topology. It is not empty ({prf:ref}`thm-krylov-bogolyubov`), and it is metrizable
+({prf:ref}`thm-polish-space-of-measures`(2)). Its extreme points are the ergodic measures by
+{prf:ref}`thm-ergodic-measures-are-extreme-points`, and they form a $G_\delta$ set $\mathcal{E}$ by {prf:ref}`prop-extreme-points-gdelta`.
 
 Let $m$ be a Borel probability measure on $K$, and let $\mu$ be its barycentre ({prf:ref}`thm-barycentre`(1)). For $f\in C(X,\mathbb{R})$
 the function $\nu\mapsto\int f\,d\nu$ on $K$ is continuous and affine, and so $\int f\,d\mu=\int\big(\int f\,d\nu\big)\,dm(\nu)$. This is
