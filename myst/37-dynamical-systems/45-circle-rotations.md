@@ -15,8 +15,9 @@ rotation maps no closed set into itself except the empty set and the whole circl
 are equal or inverse to each other ({prf:ref}`thm-conjugate-circle-rotations`).
 
 It also contains the definition of a rotation ({prf:ref}`def-circle-rotation`); the rules for powers and distances
-({prf:ref}`prop-rules-for-circle-rotations`); the description of all isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`); a
-bound for the time that an orbit of an irrational rotation needs to come close to a given point
+({prf:ref}`prop-rules-for-circle-rotations`); the description of all isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`);
+the description of the sets that a rational rotation maps into themselves ({prf:ref}`prop-invariant-sets-of-rational-rotations`); a bound
+for the time that an orbit of an irrational rotation needs to come close to a given point
 ({prf:ref}`prop-uniform-returns-of-irrational-rotations`); Dirichlet's approximation theorem, which bounds the time that an orbit of any
 rotation needs to come close to its first point ({prf:ref}`prop-dirichlet-returns-of-rotations`); the approximation of irrational numbers by
 fractions from one side ({prf:ref}`cor-approximation-from-below`); and examples, among them the sequence of perfect fifths in music
@@ -108,9 +109,6 @@ Let $p>0$, and let $u=\pi_p(a)$ with $\frac ap=\frac mn$, where $m$ and $n\geq1$
 
 1. The map $R_u^n$ is the identity, and every point of $\mathbb{T}_p$ is a periodic point of $R_u$ with the minimal period $n$.
 1. The forward orbit of a point $v\in\mathbb{T}_p$ consists of the $n$ points $v+\pi_p(\frac{kp}n)$ with $0\leq k<n$.
-1. If a set $A\subseteq\mathbb{T}_p$ satisfies $R_u(A)\subseteq A$, then $R_u(A)=A$, and $A$ is a union of forward orbits. The forward
-   orbits are the preimages of the points of $\mathbb{T}_p$ under the map $w\mapsto nw$ from $\mathbb{T}_p$ onto itself. The closed sets
-   $F\subseteq\mathbb{T}_p$ with $R_u(F)\subseteq F$ are the preimages of the closed sets under this map.
 :::
 
 :::{prf:proof}
@@ -122,28 +120,58 @@ $v$ if and only if $ku=0$, that is, if and only if $n$ divides $k$.
 (2) The elements $ku$ with $0\leq k<n$ are $n$ different elements $w$ with $nw=0$. By {prf:ref}`prop-circle-torsion`(2) there are only $n$
 such elements, the elements $\pi_p(\frac{kp}n)$ with $0\leq k<n$. So $\{ku:k\in\mathbb{N}\}$ is the set of these elements, and the forward
 orbit of $v$ is obtained by adding $v$.
-
-(3) If $R_u(A)\subseteq A$, then $A=R_u^n(A)\subseteq R_u(A)$, and $A$ contains the forward orbit of each of its points. For
-$w,w'\in\mathbb{T}_p$ we have $nw=nw'$ if and only if $n(w'-w)=0$, that is, by the proof of (2), if and only if $w'$ is in the forward orbit
-of $w$. The map $w\mapsto nw$ is surjective, because $n\pi_p(\frac xn)=\pi_p(x)$. If $F$ is closed and $R_u(F)\subseteq F$, then $F$ is a
-union of preimages of points, and so it is the preimage of its image $nF=\{nw:w\in F\}$. This image is compact, since $F$ is compact, and
-hence closed, because $\mathbb{T}_p$ is a Hausdorff space. Conversely, the preimage of a closed set is closed, and it is mapped into itself
-by $R_u$, because $n(w+u)=nw$.
 :::
+
+A rational rotation maps many closed sets into themselves, for example each of its forward orbits. All of them are obtained from the map
+that multiplies every point by the order of $u$.
+
+:::{prf:proposition} Invariant sets of rational rotations
+:label: prop-invariant-sets-of-rational-rotations
+
+Let $p>0$, let $u\in\mathbb{T}_p$ have the finite order $n$, and let $\nu\colon\mathbb{T}_p\to\mathbb{T}_p$ be the map with $\nu(w)=nw$.
+
+1. If a set $A\subseteq\mathbb{T}_p$ satisfies $R_u(A)\subseteq A$, then $R_u(A)=A$, and $A$ is a union of forward orbits of $R_u$.
+1. The map $\nu$ is surjective, and the forward orbits of $R_u$ are the preimages of the points of $\mathbb{T}_p$ under $\nu$.
+1. The closed sets $F\subseteq\mathbb{T}_p$ with $R_u(F)\subseteq F$ are the preimages of the closed subsets of $\mathbb{T}_p$ under $\nu$.
+:::
+
+:::{prf:proof}
+(1) If $R_u(A)\subseteq A$, then $A$ contains the forward orbit of each of its points, and so it is the union of these orbits. Since $nu=0$,
+the map $R_u^n$ is the identity ({prf:ref}`prop-rules-for-circle-rotations`(1)), and $A=R_u^n(A)\subseteq R_u(A)$.
+
+(2) The map $\nu$ is surjective, because $n\pi_p(\frac xn)=\pi_p(x)$ for every $x\in\mathbb{R}$. The elements $ku$ with $0\leq k<n$ are $n$
+different elements $c$ with $nc=0$, and by {prf:ref}`prop-circle-torsion`(2) there are no others. For $w,w'\in\mathbb{T}_p$ we have
+$\nu(w)=\nu(w')$ if and only if $n(w'-w)=0$. So this holds if and only if $w'=w+ku$ with $0\leq k<n$, that is, if and only if $w'$ is in the
+forward orbit of $w$.
+
+(3) Let $F$ be closed with $R_u(F)\subseteq F$. By (1) and (2) it is a union of preimages of points under $\nu$, and so it is the preimage
+of its image $\nu(F)$. The set $F$ is compact, because $\mathbb{T}_p$ is compact, and $\nu$ is continuous. So $\nu(F)$ is compact, and hence
+closed, because $\mathbb{T}_p$ is a Hausdorff space. Conversely, the preimage of a closed set under $\nu$ is closed, and $R_u$ maps it into
+itself, because $\nu(w+u)=nw+nu=\nu(w)$.
+:::
+
+The orbits of irrational rotations are of the opposite kind: they are dense.
 
 :::{prf:theorem} Orbits are dense or finite
 :label: thm-dense-or-finite-orbits
 
-Let $p>0$, and let $u,v\in\mathbb{T}_p$. The forward orbit of $v$ under $R_u$ is dense in $\mathbb{T}_p$ or finite, and never both. It is
-dense if and only if $u$ has infinite order, that is, if and only if the rotation $R_u$ is irrational.
+Let $p>0$, and let $u\in\mathbb{T}_p$. The forward orbit $\{nu:n\in\mathbb{N}\}$ of $0$ under $R_u$ is dense in $\mathbb{T}_p$ or finite,
+and never both. For every $v\in\mathbb{T}_p$ the forward orbit $\{v+nu:n\in\mathbb{N}\}$ of $v$ is dense if and only if $u$ has infinite
+order, that is, if and only if the rotation $R_u$ is irrational.
 :::
 
 :::{prf:proof}
-If $u$ has infinite order, then $\{nu:n\geq1\}$ is dense by {prf:ref}`thm-circle-dense-subgroups`(2). Its image under the homeomorphism
-$R_v$ is contained in the forward orbit of $v$, which is therefore dense. If $u$ has finite order, then the rotation is rational, and the
-forward orbit of $v$ is finite by {prf:ref}`thm-orbits-of-rational-rotations`(2). A finite set is compact, and hence closed in the Hausdorff
-space $\mathbb{T}_p$. So it is not dense, because $\mathbb{T}_p$ is not finite.
+By {prf:ref}`prop-rules-for-circle-rotations`(1) we have $R_u^n(v)=v+nu$. If $u$ has infinite order, then $\{nu:n\geq1\}$ is dense by
+{prf:ref}`thm-circle-dense-subgroups`(2). Its image under the homeomorphism $R_v$ is contained in the forward orbit of $v$, which is
+therefore dense. If $u$ has finite order, then the rotation is rational, and the forward orbit of $v$ is finite by
+{prf:ref}`thm-orbits-of-rational-rotations`(2). A finite set is compact, and hence closed in the Hausdorff space $\mathbb{T}_p$. So no
+finite set is dense, because $\mathbb{T}_p$ is not finite. This proves the second claim. Moreover the forward orbit of $0$ is dense if $u$
+has infinite order and finite if $u$ has finite order, and it is never both, which is the first claim.
 :::
+
+The forward orbit of $v$ is the translate of the forward orbit of $0$ by $v$. So every forward orbit of a rotation is dense or finite, and
+never both. In contrast to {prf:ref}`prop-invariant-sets-of-rational-rotations`, the only closed sets that an irrational rotation maps into
+themselves are the empty set and the whole circle.
 
 :::{prf:theorem} Closed invariant sets of irrational rotations
 :label: thm-closed-invariant-sets-of-irrational-rotations
@@ -327,12 +355,13 @@ of that theorem.
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the circle of length $p$ is the group `AddCircle` with the
 parameter $p$. The orders of its elements are in `Mathlib/Topology/Instances/AddCircle/Defs.lean` (by Oliver Nash), and the density of the
-integer multiples of an element of infinite order is in `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury Kudryashov).
-Dirichlet's approximation theorem is in `Mathlib/NumberTheory/WellApproximable.lean` for the circle (by Oliver Nash) and in
-`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` for real numbers (by Michael Geißer and Michael Stoll). Forward orbits of
-irrational rotations, the alternative between dense and finite orbits, closed invariant sets, and the approximation from below are in
-`TauCeti/Dynamics/Rotation/Orbit.lean`, and the points of the orbit of $0$ under a rational rotation are in `TauCeti/Algebra/AddCircle.lean`
-(both by the Tau Ceti contributors). The invariant sets of rational rotations ({prf:ref}`thm-orbits-of-rational-rotations`(3)), the
-description of the isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`), the uniform bound for the times of return
+integer multiples of an element of infinite order is in `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury Kudryashov). The
+file `Mathlib/NumberTheory/WellApproximable.lean` (by Oliver Nash) contains Dirichlet's approximation theorem for the circle, and
+`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` (by Michael Geißer and Michael Stoll) contains it for real numbers. Forward
+orbits of irrational rotations, the alternative between dense and finite orbits, closed invariant sets, and the approximation from below are
+in `TauCeti/Dynamics/Rotation/Orbit.lean`, and the points of the orbit of $0$ under a rational rotation are in
+`TauCeti/Algebra/AddCircle.lean` (both by the Tau Ceti contributors). The invariant sets of rational rotations
+({prf:ref}`prop-invariant-sets-of-rational-rotations`), the description of the isometries of the circle
+({prf:ref}`prop-isometries-of-the-circle`), the uniform bound for the times of return
 ({prf:ref}`prop-uniform-returns-of-irrational-rotations`), and the classification of the rotations up to conjugacy
 ({prf:ref}`thm-conjugate-circle-rotations`) are not formalised in these libraries.

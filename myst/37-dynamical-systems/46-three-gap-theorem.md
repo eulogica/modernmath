@@ -17,18 +17,21 @@ and again. This is the Euclidean algorithm in its form with subtractions, and th
 fraction of the angle.
 
 This page contains, as its main results, the three gap theorem ({prf:ref}`thm-three-gap`); the rule that tells which point follows a given
-one on the circle, with the number of the gaps of each length ({prf:ref}`thm-neighbours-in-the-orbit`); the lengths of the gaps and their
-numbers in terms of the continued fraction of the angle ({prf:ref}`thm-gaps-and-continued-fractions`); the numbers of points for which an
-irrational rotation gives only two lengths ({prf:ref}`thm-two-gap-lengths`); and the gaps of the rotation by the golden ratio
+one on the circle, and with which gap ({prf:ref}`thm-neighbours-in-the-orbit`); the lengths of the gaps and their numbers in terms of the
+continued fraction of the angle ({prf:ref}`thm-gaps-and-continued-fractions`); the numbers of points for which an irrational rotation gives
+only two lengths ({prf:ref}`thm-two-gap-lengths`); and the gaps of the rotation by the golden ratio
 ({prf:ref}`thm-gaps-of-the-golden-rotation`).
 
 It also contains the definitions of the gaps of a finite set ({prf:ref}`def-gaps-on-the-circle`), of the first $N$ points of an orbit
 ({prf:ref}`def-orbit-segment`), and of the neighbours of $0$ ({prf:ref}`def-return-indices`), with their properties
-({prf:ref}`prop-gaps-on-the-circle` and {prf:ref}`prop-orbit-segment`); the lemma on the shift of a gap by the rotation
-({prf:ref}`lem-shifting-gaps`); the number of different lengths ({prf:ref}`prop-number-of-gap-lengths`); the gap that a new point divides
-({prf:ref}`prop-adding-a-point`); the continued fraction expansion of a real number ({prf:ref}`def-continued-fraction-expansion`) and the
-properties of its convergents ({prf:ref}`prop-convergents-of-continued-fractions`); the gaps during the first turn around the circle
-({prf:ref}`prop-gaps-before-the-first-denominator`) and for a number of points that is the denominator of a convergent
+({prf:ref}`prop-gaps-on-the-circle` and {prf:ref}`prop-orbit-segment`); the gaps of a finite orbit ({prf:ref}`prop-gaps-of-finite-orbits`);
+the lemma on the shift of a gap by the rotation ({prf:ref}`lem-shifting-gaps`); the number of the gaps of each length
+({prf:ref}`prop-number-of-gaps-of-each-length`) and the number of different lengths ({prf:ref}`prop-number-of-gap-lengths`); the gap that a
+new point divides ({prf:ref}`prop-adding-a-point`); the continued fraction expansion of a real number
+({prf:ref}`def-continued-fraction-expansion`), the properties of its convergents ({prf:ref}`prop-convergents-of-continued-fractions`), and
+the statement that it ends if and only if the number is rational ({prf:ref}`prop-finite-continued-fractions`); the gaps during the first
+turn around the circle ({prf:ref}`prop-gaps-before-the-first-denominator`); a lemma on the position of the number of points between two
+denominators ({prf:ref}`lem-position-between-denominators`); the gaps for a number of points that is the denominator of a convergent
 ({prf:ref}`cor-gaps-at-denominators`); bounds for the quotient of the longest and the shortest gap of an irrational rotation
 ({prf:ref}`cor-longest-and-shortest-gaps`); the convergents of the golden ratio ({prf:ref}`prop-golden-ratio-convergents`) and two
 consequences for its rotation (Corollaries {prf:ref}`cor-golden-rotation-two-lengths` and {prf:ref}`cor-golden-rotation-ratios`); and
@@ -114,8 +117,7 @@ $S_N(\alpha)$.
 Let $\alpha\in\mathbb{R}$, let $u=\pi(\alpha)$, and let $N\geq1$ be an integer.
 
 1. If $\alpha$ is irrational, then the points $ku$ with $k\in\mathbb{N}$ are different, and $S_N(\alpha)$ has $N$ elements.
-1. Let $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$. Then $S_N(\alpha)$ has $\min(N,n)$ elements. If $N\geq n$, then
-   $S_N(\alpha)$ consists of the points $\pi(\frac kn)$ with $0\leq k<n$, and all its gaps are $\frac1n$.
+1. Let $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$. Then $S_N(\alpha)$ has $\min(N,n)$ elements.
 1. Let $K$ be the number of elements of $S_N(\alpha)$. Then $S_N(\alpha)=S_K(\alpha)$, and the points $ku$ with $0\leq k<K$ are different.
 :::
 
@@ -123,11 +125,27 @@ Let $\alpha\in\mathbb{R}$, let $u=\pi(\alpha)$, and let $N\geq1$ be an integer.
 (1) If $ju=ku$ with $j<k$, then $(k-j)u=0$, and $\alpha$ is rational by {prf:ref}`prop-circle-torsion`(1).
 
 (2) The element $u$ has the order $n$ by {prf:ref}`prop-circle-torsion`(1). So $ju=ku$ if and only if $n$ divides $k-j$, and the number of
-elements of $S_N(\alpha)$ is $\min(N,n)$. If $N\geq n$, then $S_N(\alpha)$ is the forward orbit of $0$, which is described in
-{prf:ref}`thm-orbits-of-rational-rotations`(2). Its gaps are $\frac1n$ by {prf:ref}`prop-gaps-on-the-circle`(1).
+elements of $S_N(\alpha)$ is $\min(N,n)$.
 
 (3) If $\alpha$ is irrational, then $K=N$. In the situation of (2) we have $K=\min(N,n)$. The points $ku$ with $0\leq k<n$ are different,
 and $S_N(\alpha)=S_n(\alpha)$ if $N\geq n$.
+:::
+
+If $\alpha$ is rational and $N$ is large enough, then the orbit is finite and $S_N(\alpha)$ is the whole orbit. In this case all gaps are
+equal.
+
+:::{prf:proposition} Gaps of a finite orbit
+:label: prop-gaps-of-finite-orbits
+
+Let $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$, and let $N\geq n$ be an integer. Then $S_N(\alpha)$ is the whole forward orbit
+of $0$ under the rotation by $\pi(\alpha)$. It consists of the $n$ points $\pi(\frac kn)$ with $0\leq k<n$, and all its gaps are equal to
+$\frac1n$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-orbits-of-rational-rotations`(2) the forward orbit of $0$ consists of the $n$ points $\pi(\frac kn)$ with $0\leq k<n$. Its
+subset $S_N(\alpha)$ has $n$ elements by {prf:ref}`prop-orbit-segment`(2), and so it is the whole orbit. The gaps are $\frac1n$ by
+{prf:ref}`prop-gaps-on-the-circle`(1), applied to the representatives $\frac kn$ with $0\leq k<n$.
 :::
 
 (sec-tg-theorem)=
@@ -221,7 +239,24 @@ place of $N$ shows that every gap is one of the three numbers. If all three occu
 greatest one.
 :::
 
-Not all of the three lengths need to occur, and two of them can be equal. This depends on the sum $r+s$.
+How often each of the three lengths occurs follows from {prf:ref}`thm-neighbours-in-the-orbit`. One has to take into account that the
+numbers $\eta^+$ and $\eta^-$ can be equal.
+
+:::{prf:proposition} Number of gaps of each length
+:label: prop-number-of-gaps-of-each-length
+
+In the situation of {prf:ref}`def-return-indices` the number $\eta^++\eta^-$ occurs exactly $r+s-N$ times among the gaps of $S_N(\alpha)$.
+If $\eta^+\neq\eta^-$, then $\eta^+$ occurs exactly $N-r$ times, and $\eta^-$ occurs exactly $N-s$ times. If $\eta^+=\eta^-$, then this
+number occurs exactly $2N-r-s$ times.
+:::
+
+:::{prf:proof}
+The number $\eta^++\eta^-$ is different from $\eta^+$ and from $\eta^-$, because both are positive. So the claims follow from
+{prf:ref}`thm-neighbours-in-the-orbit`, in which the gaps $\eta^+$, $\eta^++\eta^-$, and $\eta^-$ belong to $N-r$, $r+s-N$, and $N-s$
+points.
+:::
+
+Not all of the three lengths need to occur. How many different ones there are depends on the sum $r+s$.
 
 :::{prf:proposition} Number of different lengths
 :label: prop-number-of-gap-lengths
@@ -230,9 +265,7 @@ In the situation of {prf:ref}`def-return-indices` the following hold.
 
 1. We have $\eta^+=\eta^-$ if and only if $u$ has finite order and $r+s$ is this order. In particular $\eta^+\neq\eta^-$ if $\alpha$ is
    irrational.
-1. The number $\eta^++\eta^-$ occurs exactly $r+s-N$ times among the gaps of $S_N(\alpha)$. If $\eta^+\neq\eta^-$, then $\eta^+$ occurs
-   exactly $N-r$ times, and $\eta^-$ occurs exactly $N-s$ times. If $\eta^+=\eta^-$, then this number occurs $2N-r-s$ times.
-1. If $\alpha$ is irrational, then there are exactly two different lengths if $r+s=N$, and exactly three if $r+s>N$.
+1. If $\alpha$ is irrational, then the gaps of $S_N(\alpha)$ have exactly two different lengths if $r+s=N$, and exactly three if $r+s>N$.
 1. Let $u$ have the finite order $n$. If $N=n$, then all gaps are equal to $\frac1n$. If $N<n$, then there are exactly two different lengths
    if $r+s=N$ or $r+s=n$, and exactly three otherwise.
 :::
@@ -242,15 +275,13 @@ In the situation of {prf:ref}`def-return-indices` the following hold.
 finite order $n$, and $n$ divides $r+s$. Since the points $ku$ with $0\leq k<N$ are different, $N\leq n$. Hence $0<r+s\leq2(N-1)<2n$, and so
 $r+s=n$. The converse is clear. If $\alpha$ is irrational, then $u$ has infinite order ({prf:ref}`prop-circle-torsion`(1)).
 
-(2) The number $\eta^++\eta^-$ is different from $\eta^+$ and from $\eta^-$. So the claims follow from
-{prf:ref}`thm-neighbours-in-the-orbit`.
+(2) By (1) the numbers $\eta^+$ and $\eta^-$ are different. Since $N-r$ and $N-s$ are positive, both of them occur by
+{prf:ref}`prop-number-of-gaps-of-each-length`, and $\eta^++\eta^-$ occurs if and only if $r+s>N$. By {prf:ref}`thm-neighbours-in-the-orbit`
+there are no other lengths.
 
-(3) The numbers $N-r$ and $N-s$ are positive. By (1) and (2) both $\eta^+$ and $\eta^-$ occur, they are different, and $\eta^++\eta^-$
-occurs if and only if $r+s>N$.
-
-(4) The case $N=n$ is contained in {prf:ref}`prop-orbit-segment`(2). Let $N<n$. If $r+s=N$, then $\eta^+\neq\eta^-$ by (1), and these are
-the only lengths. If $r+s=n$, then $\eta^+=\eta^-$, and $2\eta^+$ occurs $n-N>0$ times. In all other cases $\eta^+$, $\eta^-$, and
-$\eta^++\eta^-$ are different, and all three occur.
+(3) The case $N=n$ is contained in {prf:ref}`prop-gaps-of-finite-orbits`. Let $N<n$. If $r+s=N$, then $\eta^+\neq\eta^-$ by (1), and these
+are the only lengths. If $r+s=n$, then $\eta^+=\eta^-$ by (1), and $\eta^++\eta^-=2\eta^+$ occurs $n-N>0$ times. In all other cases
+$\eta^+\neq\eta^-$ by (1) and $r+s>N$, and so $\eta^+$, $\eta^-$, and $\eta^++\eta^-$ are different, and all three occur.
 :::
 
 The set $S_{N+1}(\alpha)$ arises from $S_N(\alpha)$ by the addition of the point $Nu$. If this point is new, it divides one gap and leaves
@@ -332,8 +363,7 @@ Let $\alpha\in\mathbb{R}$, and let $k\geq0$ be an integer for which $a_k$ is def
 1. We have $q_k\alpha-p_k=(-1)^k\delta_k$ and $\delta_k<\delta_{k-1}$. Moreover $\delta_k=0$ if and only if $\alpha_k\in\mathbb{Z}$.
 1. If $a_{k+1}$ is defined, then $\delta_{k-1}=\alpha_{k+1}\delta_k=a_{k+1}\delta_k+\delta_{k+1}$ and $q_{k+1}\delta_k+q_k\delta_{k+1}=1$.
 1. If $a_{k+1}$ is defined, then $q_k\leq q_{k+1}$, and $q_k<q_{k+1}$ if $k\geq1$.
-1. The expansion of $\alpha$ ends if and only if $\alpha$ is rational. If $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$ and the
-   expansion ends at $L$, then $p_L=m$ and $q_L=n$.
+1. If $\alpha=\frac mn$ with coprime integers $m$ and $n\geq1$, and if the expansion of $\alpha$ ends at $L$, then $p_L=m$ and $q_L=n$.
 :::
 
 :::{prf:proof}
@@ -366,9 +396,22 @@ and (1) for $k+1$.
 
 (4) We have $q_0=1\leq a_1=q_1$. By induction $q_k\geq1$ for $k\geq0$. If $k\geq1$, then $q_{k+1}\geq q_k+q_{k-1}>q_k$.
 
-(5) If the expansion ends at $L$, then $\alpha=\frac{p_L}{q_L}$ by (2), and this fraction is in lowest terms by (1). If $\alpha=\frac mn$,
-then the numbers $n\delta_k=|q_km-np_k|$ are nonnegative integers, which decrease strictly by (2). So there are only finitely many of them,
-and the expansion ends.
+(5) If the expansion ends at $L$, then $\alpha_L\in\mathbb{Z}$, and so $\alpha=\frac{p_L}{q_L}$ by (2). This fraction is in lowest terms by
+(1), and $q_L\geq1$ by (4). So its numerator is $m$, and its denominator is $n$.
+:::
+
+:::{prf:proposition} Finite continued fractions
+:label: prop-finite-continued-fractions
+
+Let $\alpha\in\mathbb{R}$. The continued fraction expansion of $\alpha$ ends if and only if $\alpha$ is rational.
+:::
+
+:::{prf:proof}
+If the expansion ends at $L$, then $\alpha_L\in\mathbb{Z}$, and so $\delta_L=0$ by {prf:ref}`prop-convergents-of-continued-fractions`(2).
+Since $q_L\geq1$ by {prf:ref}`prop-convergents-of-continued-fractions`(4), it follows that $\alpha=\frac{p_L}{q_L}$ is rational. Conversely
+let $\alpha=\frac mn$ with integers $m$ and $n\geq1$. For every $k\geq0$ for which $a_k$ is defined, $n\delta_k=|q_km-np_k|$ is a
+nonnegative integer. By {prf:ref}`prop-convergents-of-continued-fractions`(2) these integers decrease strictly. So there are only finitely
+many of them, and the expansion ends.
 :::
 
 As long as the orbit has not completed the first turn around the circle, its points are in their natural order.
@@ -391,7 +434,26 @@ The two numbers in the proposition are equal only if $\{\alpha\}=\frac1N$. Then 
 
 After the first turn, let the number $N$ of points lie between two consecutive denominators $q_k$ and $q_{k+1}$. Then one of the two
 neighbours of $0$ is the point with the index $q_k$. The other one is reached from the point with the index $q_{k-1}$ by $m$ steps of length
-$\delta_k$ towards $0$, where $m$ is as great as the number of points permits.
+$\delta_k$ towards $0$, where $m$ is as great as the number of points permits. The next lemma determines this number.
+
+:::{prf:lemma} Position between two denominators
+:label: lem-position-between-denominators
+
+Let $\alpha\in\mathbb{R}$, let $k\geq1$ be an integer for which $a_{k+1}$ is defined, and let $N$ be an integer with $q_k<N\leq q_{k+1}$.
+There is exactly one integer $m$ with
+
+$$
+q_{k-1}+mq_k<N\leq q_{k-1}+(m+1)q_k .
+$$
+
+It is the number $m=\lfloor\frac{N-1-q_{k-1}}{q_k}\rfloor$, and $0\leq m<a_{k+1}$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-convergents-of-continued-fractions`(4) we have $1\leq q_{k-1}\leq q_k$. The two inequalities say that
+$mq_k\leq N-1-q_{k-1}<(m+1)q_k$, that is, that $m$ is the greatest integer that is at most $\frac{N-1-q_{k-1}}{q_k}$. Since
+$q_{k-1}\leq q_k\leq N-1$, we have $m\geq0$. Since $q_{k-1}+mq_k<N\leq q_{k+1}=a_{k+1}q_k+q_{k-1}$, we have $m<a_{k+1}$.
+:::
 
 :::{prf:theorem} Gaps and continued fractions
 :label: thm-gaps-and-continued-fractions
@@ -403,7 +465,7 @@ $$
 m=\Bigl\lfloor\frac{N-1-q_{k-1}}{q_k}\Bigr\rfloor .
 $$
 
-Then $0\leq m<a_{k+1}$, and the points $j\pi(\alpha)$ with $0\leq j<N$ are different. The gaps after these $N$ points are
+Then the points $j\pi(\alpha)$ with $0\leq j<N$ are different. The gaps after these $N$ points are
 
 - (a) $\delta_k$, after $N-q_k$ of the points;
 - (b) $\delta_{k-1}-m\delta_k$, after $N-q_{k-1}-mq_k$ of the points;
@@ -414,15 +476,15 @@ $\eta^-=\delta_k$, $s=q_k$, $\eta^+=\delta_{k-1}-m\delta_k$, and $r=q_{k-1}+mq_k
 :::
 
 :::{prf:proof}
-Since $q_{k-1}\leq q_k\leq N-1$, we have $m\geq0$. The number $m$ is the integer with
+By {prf:ref}`lem-position-between-denominators` we have $0\leq m<a_{k+1}$ and
 
 $$
 q_{k-1}+mq_k<N\leq q_{k-1}+(m+1)q_k .
 $$
 
-Since $N\leq q_{k+1}=a_{k+1}q_k+q_{k-1}$, it follows that $m<a_{k+1}$. If $\alpha$ is irrational, then the points $j\pi(\alpha)$ are
-different by {prf:ref}`prop-orbit-segment`(1). If $\alpha$ is rational with the denominator $n$ in lowest terms, then $N\leq q_{k+1}\leq n$
-by {prf:ref}`prop-convergents-of-continued-fractions`(4) and (5), and the points are different by {prf:ref}`prop-orbit-segment`(2).
+If $\alpha$ is irrational, then the points $j\pi(\alpha)$ are different by {prf:ref}`prop-orbit-segment`(1). If $\alpha$ is rational with
+the denominator $n$ in lowest terms, then its expansion ends by {prf:ref}`prop-finite-continued-fractions`. So $N\leq q_{k+1}\leq n$ by
+{prf:ref}`prop-convergents-of-continued-fractions`(4) and (5), and the points are different by {prf:ref}`prop-orbit-segment`(2).
 
 Because $a_{k+1}$ is defined, $\delta_k>0$. By {prf:ref}`prop-convergents-of-continued-fractions`(3)
 
@@ -471,9 +533,9 @@ $\eta^++\eta^-=\delta_{k-1}-(m-1)\delta_k$ and $r+s-N=q_{k-1}+(m+1)q_k-N$.
 The lengths in (a) and (b) are equal if and only if $\delta_{k+1}=0$ and $m=a_{k+1}-1$. Then $\alpha$ is rational, and this length is the
 gap after $2N-q_{k-1}-(m+1)q_k$ of the points. For $k=0$ and $2\leq N\leq q_1$ the formulas of the theorem give $m=N-1$ and the lengths
 $\delta_0=\{\alpha\}$ and $\delta_{-1}-(N-1)\delta_0$ of {prf:ref}`prop-gaps-before-the-first-denominator`. If $\alpha$ is irrational, then
-every integer $N\geq2$ satisfies either $N\leq q_1$ or $q_k<N\leq q_{k+1}$ for exactly one $k\geq1$, because the numbers $q_1<q_2<\dots$
-increase without bound. If $\alpha=\frac mn$ in lowest terms, this holds for $2\leq N\leq n$, and for $N\geq n$ all gaps are $\frac1n$
-({prf:ref}`prop-orbit-segment`(2)).
+its expansion does not end ({prf:ref}`prop-finite-continued-fractions`), and the integers $q_1<q_2<\dots$ increase without bound. So every
+integer $N\geq2$ satisfies either $N\leq q_1$ or $q_k<N\leq q_{k+1}$ for exactly one $k\geq1$. If $\alpha=\frac mn$ in lowest terms and
+$n\geq2$, this holds for $2\leq N\leq n$, and for $N\geq n$ all gaps are $\frac1n$ ({prf:ref}`prop-gaps-of-finite-orbits`).
 
 :::{prf:corollary} Gaps at the denominators of convergents
 :label: cor-gaps-at-denominators
@@ -508,11 +570,13 @@ and exactly three different lengths otherwise. In particular there are exactly t
 Let $N\leq q_1=a_1$. Then $N=q_{-1}+Nq_0$ has the required form. By {prf:ref}`prop-gaps-before-the-first-denominator` both $\{\alpha\}$ and
 $1-(N-1)\{\alpha\}$ occur, and no other length. They are different, because $N\{\alpha\}\neq1$. So there are exactly two lengths.
 
-Let $N>q_1$, and let $k\geq1$ be the index with $q_k<N\leq q_{k+1}$. Let $m'$ be the number that is called $m$ in
-{prf:ref}`thm-gaps-and-continued-fractions`. By this theorem $r+s=q_{k-1}+(m'+1)q_k$. By {prf:ref}`prop-number-of-gap-lengths`(3) there are
-two lengths if $N=q_{k-1}+(m'+1)q_k$, and three otherwise. In the first case $N$ has the required form with $j=k$ and $m=m'+1\leq a_{k+1}$.
-Conversely let $N=q_{j-1}+mq_j$ with $1\leq m\leq a_{j+1}$. If $j=0$, then $N=m\leq a_1=q_1$, which is excluded. So $j\geq1$ and
-$q_j<N\leq q_{j+1}$, and hence $j=k$. It follows that $m'=\lfloor m-\frac1{q_k}\rfloor=m-1$, and there are two lengths.
+Let $N>q_1$. The expansion of $\alpha$ does not end by {prf:ref}`prop-finite-continued-fractions`, and the integers $q_1<q_2<\dots$ increase
+by {prf:ref}`prop-convergents-of-continued-fractions`(4). So there is an index $k\geq1$ with $q_k<N\leq q_{k+1}$. Let $m'$ be the number
+that is called $m$ in {prf:ref}`thm-gaps-and-continued-fractions`. By this theorem $r+s=q_{k-1}+(m'+1)q_k$. By
+{prf:ref}`prop-number-of-gap-lengths`(2) there are two lengths if $N=q_{k-1}+(m'+1)q_k$, and three otherwise. In the first case $N$ has the
+required form with $j=k$ and $m=m'+1\leq a_{k+1}$ ({prf:ref}`lem-position-between-denominators`). Conversely let $N=q_{j-1}+mq_j$ with
+$1\leq m\leq a_{j+1}$. If $j=0$, then $N=m\leq a_1=q_1$, which is excluded. So $j\geq1$ and $q_j<N\leq q_{j+1}$, and hence $j=k$. It follows
+that $m'=\lfloor m-\frac1{q_k}\rfloor=m-1$, and there are two lengths.
 
 If $N\geq2$ is the denominator of a convergent, then $N=q_i=q_{i-2}+a_iq_{i-1}$ with $i\geq1$, and this is the required form with $j=i-1$
 and $m=a_i$.
@@ -537,13 +601,14 @@ Let $\alpha$ be an irrational number. For $N\geq2$ let $\lambda_N$ be the quotie
 
 :::{prf:proof}
 (1) By {prf:ref}`thm-gaps-and-continued-fractions` the gap $\delta_k$ occurs. The other lengths are at least $\delta_{k-1}-m\delta_k$ with
-$m\leq a_{k+1}-1$, and so they are at least $\delta_k+\delta_{k+1}$. All lengths are at most $\delta_{k-1}+\delta_k$. Since
-$\delta_{k-1}=\alpha_{k+1}\delta_k$, we obtain $\lambda_N\leq\alpha_{k+1}+1<a_{k+1}+2$. If $N=q_k+1$, then
+$m\leq a_{k+1}-1$ ({prf:ref}`lem-position-between-denominators`), and so they are at least $\delta_k+\delta_{k+1}$. All lengths are at most
+$\delta_{k-1}+\delta_k$. Since $\delta_{k-1}=\alpha_{k+1}\delta_k$, we obtain $\lambda_N\leq\alpha_{k+1}+1<a_{k+1}+2$. If $N=q_k+1$, then
 $m=\lfloor\frac{q_k-q_{k-1}}{q_k}\rfloor=0$, because $q_{k-1}\geq1$. So the length $\delta_{k-1}$ occurs, for $q_k+1-q_{k-1}\geq1$ points,
-and $\lambda_N\geq\alpha_{k+1}$. This number is greater than $a_{k+1}$, because the expansion does not end.
+and $\lambda_N\geq\alpha_{k+1}$. This number is greater than $a_{k+1}$, because the expansion does not end
+({prf:ref}`prop-finite-continued-fractions`).
 
-(2) By (1) the numbers $\lambda_N$ with $N>q_1$ are bounded if and only if the numbers $a_{k+1}$ with $k\geq1$ are bounded. There are only
-finitely many $N\leq q_1$.
+(2) Every $N>q_1$ satisfies $q_k<N\leq q_{k+1}$ for some $k\geq1$. By (1) the numbers $\lambda_N$ with $N>q_1$ are therefore bounded if and
+only if the numbers $a_{k+1}$ with $k\geq1$ are bounded. There are only finitely many $N\leq q_1$.
 :::
 
 (sec-tg-golden)=
@@ -570,8 +635,8 @@ In particular $\varphi$ is irrational.
 
 :::{prf:proof}
 Since $1<\varphi<2$ and $\frac1{\varphi-1}=\varphi$, we have $\alpha_k=\varphi$ and $a_k=1$ for every $k$. So the expansion does not end,
-and $\varphi$ is irrational by {prf:ref}`prop-convergents-of-continued-fractions`(5). The sequences $(p_k)$ and $(q_k)$ satisfy the
-recursion of the Fibonacci numbers, and $p_{-1}=1=F_1$, $p_0=1=F_2$, $q_{-1}=0=F_0$, and $q_0=1=F_1$. By
+and $\varphi$ is irrational by {prf:ref}`prop-finite-continued-fractions`. The sequences $(p_k)$ and $(q_k)$ satisfy the recursion of the
+Fibonacci numbers, and $p_{-1}=1=F_1$, $p_0=1=F_2$, $q_{-1}=0=F_0$, and $q_0=1=F_1$. By
 {prf:ref}`prop-convergents-of-continued-fractions`(3) $\delta_k=\varphi^{-1}\delta_{k-1}$, and $\delta_{-1}=1$.
 :::
 
@@ -641,13 +706,14 @@ numbers occur.
 
 % history
 
-The facts on continued fractions in {prf:ref}`prop-convergents-of-continued-fractions` are classical and are given as in the book of Hardy
-and Wright (Chapter X of {cite}`HardyWright2008`). The representation of a pair of integers by two consecutive convergents, by which
-{prf:ref}`thm-gaps-and-continued-fractions` is proved, is the method by which they show that the convergents are the best approximations of
-a number (Theorem 182 of {cite}`HardyWright2008`). That the best approximations from one side are given by the convergents and the
-intermediate convergents is recalled as known in a paper of Chebyshev of 1866: among the positive differences $y-ax$ with $x$ up to a given
-bound, and likewise among the negative ones, the least in absolute value comes from such a fraction (p. 643 of {cite}`Tchebychef1866`). In
-the language of this page, the indices $r$ and $s$ of the neighbours of $0$ are denominators of convergents or of intermediate convergents.
+The facts on continued fractions in {prf:ref}`prop-convergents-of-continued-fractions` and {prf:ref}`prop-finite-continued-fractions` are
+classical and are given as in the book of Hardy and Wright (Chapter X of {cite}`HardyWright2008`). The representation of a pair of integers
+by two consecutive convergents, by which {prf:ref}`thm-gaps-and-continued-fractions` is proved, is the method by which they show that the
+convergents are the best approximations of a number (Theorem 182 of {cite}`HardyWright2008`). That the best approximations from one side are
+given by the convergents and the intermediate convergents is recalled as known in a paper of Chebyshev of 1866: among the positive
+differences $y-ax$ with $x$ up to a given bound, and likewise among the negative ones, the least in absolute value comes from such a
+fraction (p. 643 of {cite}`Tchebychef1866`). In the language of this page, the indices $r$ and $s$ of the neighbours of $0$ are denominators
+of convergents or of intermediate convergents.
 
 The three gap theorem was a conjecture of Steinhaus, for every real number $\alpha$ and every number of points (p. 256 of
 {cite}`Sos1957ContinuedFractions`), (p. 127 of {cite}`Sos1958`). Steinhaus made further conjectures on the longest arc $H_N$ and the
@@ -703,12 +769,15 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. The point
 `TauCeti/Dynamics/Rotation/ThreeGap` (by the Tau Ceti contributors): `Basic.lean` contains the theorem, with the numbers of the gaps,
 `ContFract.lean` the lengths in terms of the continued fraction, and `Golden.lean` the golden rotation. There the points are given by their
 fractional parts, the gaps are defined only for the first points of an orbit and form a multiset of real numbers, and the statements need no
-assumption that the first $N$ points are different. The numerators and denominators of the convergents, the errors, and their recursions are
-in `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` (by the same authors). They rest on the continued fractions of
-Mathlib, in the files of Kevin Kappelmann in `Mathlib/Algebra/ContinuedFractions`, and on the convergents in
+assumption that the first $N$ points are different. The directory `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` (by the
+same authors) contains the numerators and denominators of the convergents, the errors, and their recursions. They rest on the continued
+fractions of Mathlib, in the files of Kevin Kappelmann in `Mathlib/Algebra/ContinuedFractions`, among them the theorem on finite continued
+fractions ({prf:ref}`prop-finite-continued-fractions`), and on the convergents of real numbers in
 `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` (by Michael Geißer and Michael Stoll). The irrationality of the golden ratio is
-in `Mathlib/NumberTheory/Real/GoldenRatio.lean` (by Anatole Dedecker, Alexey Soloyev, Junyan Xu, and Kamila Szewczyk). The number of
-different lengths in terms of $r+s$ ({prf:ref}`prop-number-of-gap-lengths`(3) and (4)), the division of a longest gap by a new point
-({prf:ref}`prop-adding-a-point`), and the quotient of the longest and the shortest gap ({prf:ref}`cor-longest-and-shortest-gaps`) are not
-formalised in these libraries. Of the numbers of points with two lengths for a general irrational number ({prf:ref}`thm-two-gap-lengths`)
-they contain only the denominators $q_k$ with $k\geq2$, by the formal version of {prf:ref}`cor-gaps-at-denominators`.
+in `Mathlib/NumberTheory/Real/GoldenRatio.lean` (by Anatole Dedecker, Alexey Soloyev, Junyan Xu, and Kamila Szewczyk). That all gaps of a
+finite orbit are equal ({prf:ref}`prop-gaps-of-finite-orbits`), the range of the number $m$ ({prf:ref}`lem-position-between-denominators`),
+the division of a longest gap by a new point ({prf:ref}`prop-adding-a-point`), and the quotient of the longest and the shortest gap
+({prf:ref}`cor-longest-and-shortest-gaps`) are not stated in these libraries. Of {prf:ref}`prop-number-of-gap-lengths` they contain only
+that $\eta^+\neq\eta^-$ for irrational $\alpha$. Of the numbers of points with two lengths for a general irrational number
+({prf:ref}`thm-two-gap-lengths`) they contain only the denominators $q_k$ with $k\geq2$, by the formal version of
+{prf:ref}`cor-gaps-at-denominators`.
