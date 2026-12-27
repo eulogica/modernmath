@@ -18,7 +18,8 @@ with at least two points ({prf:ref}`thm-specification-and-entropy`); and the cha
 alphabets that have the weak or the strong property ({prf:ref}`thm-specification-of-markov-shifts`).
 
 It also contains the definition for maps ({prf:ref}`def-specification-property`) and the equivalent form with prescribed interruptions
-({prf:ref}`prop-specification-with-prescribed-gaps`); the independence of the metric on compact spaces
+({prf:ref}`prop-specification-with-prescribed-gaps`); the surjectivity of continuous maps of compact spaces that have the weak property
+({prf:ref}`cor-weak-specification-and-surjectivity`); the independence of the metric on compact spaces
 ({prf:ref}`cor-specification-on-compact-spaces`); iterates and products ({prf:ref}`prop-specification-of-iterates-and-products`); full
 shifts over arbitrary alphabets ({prf:ref}`prop-specification-of-one-sided-full-shifts`); isometries
 ({prf:ref}`prop-specification-of-isometries`); examples ({prf:ref}`ex-exchange-of-two-points` and {prf:ref}`ex-specification-property`); and
@@ -70,7 +71,7 @@ periodic. Weak specification also denotes a condition in which the necessary gap
 actions of groups, a condition that corresponds to the strong form of this page. Moreover, for strong specification one sometimes requires
 $d(T^n(y),T^n(x_i))<\varepsilon$ for $s_i\leq n<s_i+n_i$. For a surjective map this gives the same property, because one passes from one
 form to the other by replacing $x_i$ by $T^{s_i}(x_i)$ or by a point $z$ with $T^{s_i}(z)=x_i$. A constant map of a space with two points
-has the property in this second form, but by {prf:ref}`thm-specification-and-transitivity` it does not have strong specification.
+has the property in this second form, but by {prf:ref}`cor-weak-specification-and-surjectivity` it does not even have weak specification.
 
 In the strong form all gaps can be prescribed, as long as they are not too short.
 
@@ -109,7 +110,18 @@ $u$ and $v$. By weak specification the list $(u,1),(v,1)$ is $\varepsilon$-shado
 $d(y,u)<\varepsilon$ and $d(T^{1+g}(y),v)<\varepsilon$. Hence $y\in U$ and $T^{1+g}(y)\in V$.
 :::
 
-For $U=X$ this shows that $T(X)$ is dense in $X$. So $T$ is surjective if $X$ is compact and $T$ is continuous.
+:::{prf:corollary} Surjectivity
+:label: cor-weak-specification-and-surjectivity
+
+Let $T\colon X\to X$ be a map of a nonempty metric space with weak specification. Then $T(X)$ is dense in $X$. If $X$ is compact and $T$ is
+continuous, then $T$ is surjective.
+:::
+
+:::{prf:proof}
+Let $V\subseteq X$ be a nonempty open set. By {prf:ref}`thm-specification-and-transitivity` for $U=X$ there are $n\geq1$ and $y\in X$ with
+$T(T^{n-1}(y))=T^n(y)\in V$. So $V$ meets $T(X)$. By {prf:ref}`prop-dense`(1) the set $T(X)$ is dense in $X$. If $X$ is compact and $T$ is
+continuous, then $T(X)$ is closed by {prf:ref}`thm-compact-to-hausdorff`(1), and so $T(X)=X$.
+:::
 
 :::{prf:theorem} Strong specification and mixing
 :label: thm-strong-specification-and-mixing
@@ -215,10 +227,9 @@ begin. For $0\leq n<n_i$ write $n=kj+r$ with $0\leq r<k$. Then $j<q_i$, so that 
 $d(T^{ks_i'+n}(y),T^n(x_i))<\varepsilon$. So $y$ $\varepsilon$-shadows the given list for the map $T$, and the segments begin at the times
 $ks_i'$. The gaps are $k(q_i+g_i')-n_i$. They lie between $0$ and $k-1+k\tau'$.
 
-(3) The map $T^k$ is surjective by the remark after {prf:ref}`thm-specification-and-transitivity`, and so $T$ is surjective. Let
-$\tau=k\tau'+2k$, and let $s_i$ be the times at which the given segments begin if all gaps are equal to $\tau$. Write $s_i=ka_i+r_i$ with
-$0\leq r_i<k$, choose $z_i\in X$ with $T^{r_i}(z_i)=x_i$, and let $p_i$ be the least integer with $r_i+n_i\leq kp_i$. From
-$s_{i+1}=s_i+n_i+\tau$ we get
+(3) The map $T^k$ is surjective by {prf:ref}`cor-weak-specification-and-surjectivity`, and so $T$ is surjective. Let $\tau=k\tau'+2k$, and
+let $s_i$ be the times at which the given segments begin if all gaps are equal to $\tau$. Write $s_i=ka_i+r_i$ with $0\leq r_i<k$, choose
+$z_i\in X$ with $T^{r_i}(z_i)=x_i$, and let $p_i$ be the least integer with $r_i+n_i\leq kp_i$. From $s_{i+1}=s_i+n_i+\tau$ we get
 
 $$
 k(a_{i+1}-a_i-p_i)=\tau-r_{i+1}-(kp_i-r_i-n_i)>\tau-2k=k\tau'.
@@ -373,23 +384,32 @@ map only the times matter at which an orbit comes near to a given point.
 
 Let $T\colon X\to X$ be an isometric map of a nonempty metric space.
 
-1. If $T$ has weak specification, then the forward orbit $\{T^n(x):n\in\mathbb{N}\}$ of every point $x\in X$ is dense in $X$. If $X$ is
-   compact, then the converse holds as well.
+1. The map $T$ has weak specification if and only if $X$ is totally bounded and the forward orbit $\{T^n(x):n\in\mathbb{N}\}$ of every point
+   $x\in X$ is dense in $X$. If $X$ is compact, then $T$ has weak specification if and only if all forward orbits are dense.
 1. The map $T$ has strong specification if and only if $X$ has only one point.
 :::
 
 :::{prf:proof}
-(1) All powers $T^n$ are isometric ({prf:ref}`prop-isometric-maps`(2)). Let $T$ have weak specification, let $x,v\in X$, and let
-$\varepsilon>0$. By {prf:ref}`thm-specification-and-transitivity` there are $n\geq1$ and $y\in X$ with $d(y,x)<\varepsilon$ and
-$d(T^n(y),v)<\varepsilon$. So $d(T^n(x),v)\leq d(T^n(x),T^n(y))+d(T^n(y),v)<2\varepsilon$.
+(1) All powers $T^n$ are isometric ({prf:ref}`prop-isometric-maps`(2)). Let $T$ have weak specification, let $\varepsilon>0$, let $\tau$
+belong to $\varepsilon$, and let $x,v\in X$. The list $(x,1),(v,1)$ is $\varepsilon$-shadowed by a point $y$ with some gap $g\leq\tau$. So
+$d(y,x)<\varepsilon$ and $d(T^{1+g}(y),v)<\varepsilon$, which gives
+$d(T^{1+g}(x),v)\leq d(T^{1+g}(x),T^{1+g}(y))+d(T^{1+g}(y),v)<2\varepsilon$. Hence the open balls with the radius $2\varepsilon$ and the
+centres $T(x),T^2(x),\dots,T^{\tau+1}(x)$ cover $X$. As $\varepsilon$ is arbitrary, $X$ is totally bounded, and the forward orbit of $x$ is
+dense.
 
-Conversely, let $X$ be compact, let all forward orbits be dense, and let $\varepsilon>0$. There are points $v_1,\dots,v_r\in X$ such that
-the open balls $B_j$ with the centres $v_j$ and the radius $\frac\varepsilon2$ cover $X$. For every $j$ the open sets $\{x:T^n(x)\in B_j\}$
-with $n\in\mathbb{N}$ cover $X$, and so finitely many of them cover $X$. Hence there is $\tau\in\mathbb{N}$ such that for all $z\in X$ and
-all $j$ there is $g\leq\tau$ with $T^g(z)\in B_j$. As every $v\in X$ belongs to some $B_j$, for all $z,v\in X$ there is $g\leq\tau$ with
-$d(T^g(z),v)<\varepsilon$. Let $(x_1,n_1),\dots,(x_k,n_k)$ be a list of orbit segments. Let $y=x_1$ and $s_1=0$. If $s_i$ is already chosen,
-then choose $g_i\leq\tau$ with $d(T^{g_i}(T^{s_i+n_i}(y)),x_{i+1})<\varepsilon$, and let $s_{i+1}=s_i+n_i+g_i$. Since $T$ is isometric,
-$d(T^{s_i+j}(y),T^j(x_i))=d(T^{s_i}(y),x_i)<\varepsilon$ for all $i$ and $j$. So $y$ $\varepsilon$-shadows the list with the gaps $g_i$.
+Conversely, let $X$ be totally bounded, let all forward orbits be dense, and let $\varepsilon>0$. There are points $v_1,\dots,v_r\in X$ such
+that the open balls with these centres and the radius $\frac\varepsilon3$ cover $X$. For $1\leq p,q\leq r$ choose $g_{pq}\in\mathbb{N}$ with
+$d(T^{g_{pq}}(v_p),v_q)<\frac\varepsilon3$, and let $\tau$ be the largest of these numbers. Let $z,v\in X$. There are $p$ and $q$ with
+$d(z,v_p)<\frac\varepsilon3$ and $d(v,v_q)<\frac\varepsilon3$. For $g=g_{pq}\leq\tau$ we get
+
+$$
+d(T^g(z),v)\leq d(T^g(z),T^g(v_p))+d(T^g(v_p),v_q)+d(v_q,v)<\varepsilon,
+$$
+
+because $T^g$ is isometric. Let $(x_1,n_1),\dots,(x_k,n_k)$ be a list of orbit segments. Let $y=x_1$ and $s_1=0$. If $s_i$ is already
+chosen, then choose $g_i\leq\tau$ with $d(T^{g_i}(T^{s_i+n_i}(y)),x_{i+1})<\varepsilon$, and let $s_{i+1}=s_i+n_i+g_i$. Since $T$ is
+isometric, $d(T^{s_i+j}(y),T^j(x_i))=d(T^{s_i}(y),x_i)<\varepsilon$ for all $i$ and $j$. So $y$ $\varepsilon$-shadows the list with the gaps
+$g_i$. The last statement of (1) holds because compact sets are totally bounded ({prf:ref}`prop-totally-bounded-sets`(3)).
 
 (2) A map of a space with one point has strong specification. Conversely, let $T$ have strong specification, let $\varepsilon>0$, let $\tau$
 belong to $\varepsilon$, and let $a,b,b'\in X$. The list $(a,1),(b,1)$ is $\varepsilon$-shadowed by a point $y$ with the gap $\tau$. So
@@ -558,23 +578,36 @@ necessary gaps may grow with the lengths of the pieces, but more slowly than the
 
 For symbolic systems, Weiss remarked in 1973 that irreducible sofic systems, which are images of subshifts of finite type, have the
 specification property. This is deduced from a result of Sigmund {cite:p}`Sigmund1974`, in a paper that we have not seen, and said to follow
-also from a direct argument (§ 6, Remark 2, p. 472 of {cite}`Weiss1973`). In a survey of 2021 Climenhaga and Thompson note that transitive
-subshifts of finite type have the property with bounded gaps, that mixing ones have the property with equal gaps, and that the latter
-property implies mixing (Section 3.1 of {cite}`ClimenhagaThompson2021`). {prf:ref}`thm-specification-of-markov-shifts` is the corresponding
-statement for matrices.
+also from a direct argument (§ 6, Remark 2, p. 472 of {cite}`Weiss1973`). The remark does not say which form of the property is meant. It is
+true for weak specification, because in these systems any two admissible words can be joined by a word whose length is at most a fixed
+number. It is not true for strong specification, because an irreducible system need not be mixing. The shift exchanges the two sequences in
+which the letters $1$ and $2$ alternate. These sequences form an irreducible system, which has only weak specification
+({prf:ref}`ex-exchange-of-two-points`). The survey of Kwietniak, Łącka, and Oprocha reports the remark for mixing sofic shifts and the
+periodic form of the property (Section 2 of {cite}`KwietniakLackaOprocha2016`).
 
-The form for flows with gaps that are only bounded is used by Climenhaga and Thompson in their work on equilibrium states, for families of
-orbit segments on compact metric spaces, and so is the corresponding form for homeomorphisms (Sections 2.3 and 5.3 of
-{cite}`ClimenhagaThompson2016`). They call it weak specification, and they distinguish it from the form in which all gaps are equal. They
-compare it with a definition for flows in a paper of Franco of 1977 {cite:p}`Franco1977`, which we have not seen: there the gaps are close
-to a fixed number, and the point can be chosen periodic (Section 2.3 of {cite}`ClimenhagaThompson2016`). They also consider families for
-which only the segments above a certain length can be followed (Definitions 2.5 and 5.2 of {cite}`ClimenhagaThompson2016`).
+In a survey of 2021 Climenhaga and Thompson note that transitive subshifts of finite type have the property with bounded gaps, that mixing
+ones have the property with equal gaps, and that the latter property implies mixing (Section 3.1 of {cite}`ClimenhagaThompson2021`).
+{prf:ref}`thm-specification-of-markov-shifts` is the corresponding statement for matrices.
 
-Specification has also been studied for actions of groups. As Chung and Li report, Ruelle extended the notion to actions of $\mathbb{Z}^d$
-{cite:p}`Ruelle1973`, in a paper that we have not seen. For continuous actions of a countable group on a compact metrizable space Chung and
-Li define weak specification, in which finite subsets of the group take the place of the intervals, and strong specification, which also
-provides periodic points (Section 6, Definition 6.1 of {cite}`ChungLi2015`). Ceccherini-Silberstein and Coornaert treat the weak form for
-uniformly continuous actions on uniform spaces, and they show that it is passed on to factors and to arbitrary products (Section 6 of
+Constantine, Lafont, and Thompson report that Bowen introduced the specification property for flows in the early 1970s. They say that in the
+original form the point that follows the pieces has to be periodic and the gaps have to be close to a fixed number. For the exact definition
+they refer to Bowen's paper of 1972 on the periodic orbits of hyperbolic flows {cite:p}`Bowen1972`, which we have not seen, and to a
+textbook (Sections 1 and 2.1 of {cite}`ConstantineLafontThompson2020`). The form for flows with gaps that are only bounded is used by
+Climenhaga and Thompson in their work on equilibrium states, for families of orbit segments on compact metric spaces, and so is the
+corresponding form for homeomorphisms (Sections 2.3 and 5.3 of {cite}`ClimenhagaThompson2016`). They call it weak specification, and they
+distinguish it from the form in which all gaps are equal. They compare it with a definition for flows in a paper of Franco of 1977
+{cite:p}`Franco1977`, which we have not seen: there the gaps are close to a fixed number, and the point can be chosen periodic (Section 2.3
+of {cite}`ClimenhagaThompson2016`). They also consider families for which only the segments above a certain length can be followed
+(Definitions 2.5 and 5.2 of {cite}`ClimenhagaThompson2016`).
+
+Specification has also been studied for actions of groups. In an announcement of 1972 Ruelle extended the notion, in the periodic form, to
+actions of $\mathbb{Z}^\nu$ by homeomorphisms on compact metrizable spaces (2.2, pp. 988–989 of {cite}`Ruelle1972`). The full paper appeared
+in 1973 {cite:p}`Ruelle1973`. We have not seen it in print. A typescript with the same title, of February 1972, which is on the author's
+page, defines weak specification without periodic points and strong specification with periodic points (Sections 1.2 and 1.3 there). For
+continuous actions of a countable group on a compact metrizable space Chung and Li define weak specification, in which finite subsets of the
+group take the place of the intervals, and strong specification, which also provides periodic points (Section 6, Definition 6.1 of
+{cite}`ChungLi2015`). Ceccherini-Silberstein and Coornaert treat the weak form for uniformly continuous actions on uniform spaces, and they
+show that it is passed on to factors by uniformly continuous maps, and to arbitrary products (Section 6 of
 {cite}`CeccheriniSilbersteinCoornaert2021`). In these papers the gaps can be prescribed. So their weak specification corresponds, for the
 group $\mathbb{Z}$, to the strong specification of this page.
 
@@ -585,5 +618,6 @@ Mathlib does not define the specification property. The definitions for maps and
 factors are in `Basic.lean`. They are given there for pseudometric spaces, and a segment is described by the time at which it begins. The
 passage from long to short orbit segments of a flow is in `ShortSegment.lean`. The strong specification of the one-sided full shift and the
 exchange of two points ({prf:ref}`ex-exchange-of-two-points`) are in the files `FullShift.lean` and `Swap.lean` of the directory
-`TauCeti/Examples/Dynamics/Specification`. Prescribed gaps, mixing, iterates and products, the positive entropy, topological Markov shifts,
-isometric maps in general, and the other examples are not in these files.
+`TauCeti/Examples/Dynamics/Specification`. Prescribed gaps, the surjectivity in {prf:ref}`cor-weak-specification-and-surjectivity`, mixing,
+compact spaces with two metrics or with a homeomorphism ({prf:ref}`cor-specification-on-compact-spaces`), iterates and products, the
+positive entropy, topological Markov shifts, isometric maps in general, and the other examples are not in these files.

@@ -3,7 +3,7 @@
 
 A homeomorphism of a metric space is expansive if there is a positive number such that any two different points are, at some time in the
 past or in the future, further apart than this number. A map that need not be invertible is positively expansive if this happens at some
-time $n\geq0$. More generally, an action of a monoid on a space is expansive if there is one bound for the distance such that any two
+time $n\geq0$. More generally, an action of a monoid on a metric space is expansive if there is one bound for the distance such that any two
 different points are moved further apart than this bound by some element of the monoid.
 
 For example, the map $x\mapsto2x$ of the circle $\mathbb{R}/\mathbb{Z}$ doubles every distance that is at most $\frac14$. So the images of
@@ -225,22 +225,27 @@ $T^k$ is positively expansive.
 :::{prf:proposition} Products of expansive actions
 :label: prop-products-of-expansive-actions
 
-Let a monoid $M$ act on uniform spaces $X_i$ for $i\in I$, and let $M$ act on $X=\prod_{i\in I}X_i$ by $m(x_i)_{i\in I}=(mx_i)_{i\in I}$.
-
-1. If $I$ is finite and the action on $X_i$ is expansive for every $i\in I$, then the action on $X$ is expansive.
-1. If $I$ is infinite and every $X_i$ has at least two points, then the action on $X$ is not expansive.
+Let a monoid $M$ act on nonempty uniform spaces $X_i$ for $i\in I$, and let $M$ act on $X=\prod_{i\in I}X_i$ by
+$m(x_i)_{i\in I}=(mx_i)_{i\in I}$. The action on $X$ is expansive if and only if the action on $X_i$ is expansive for every $i\in I$ and all
+but finitely many of the spaces $X_i$ have exactly one point.
 :::
 
 :::{prf:proof}
-(1) Let $U_i$ be an expansive entourage of $X_i$. The set $U$ of all pairs $(x,y)$ with $(x_i,y_i)\in U_i$ for every $i\in I$ is an
-entourage of $X$, because $I$ is finite. If $x\neq y$, then $x_i\neq y_i$ for some $i$, and there is $m\in M$ with $(mx_i,my_i)\notin U_i$.
-So $(mx,my)\notin U$.
+Let the two conditions hold, and let $J$ be the finite set of all $i\in I$ for which $X_i$ has at least two points. For $i\in J$ let $U_i$
+be an expansive entourage of $X_i$. The set $U$ of all pairs $(x,y)\in X\times X$ with $(x_i,y_i)\in U_i$ for every $i\in J$ is an entourage
+of $X$, because $J$ is finite. If $x\neq y$, then $x_i\neq y_i$ for some $i$, and this $i$ belongs to $J$. So there is $m\in M$ with
+$(mx_i,my_i)\notin U_i$, and $(mx,my)\notin U$. Hence $U$ is expansive.
 
-(2) Let $U$ be an entourage of $X$. By {prf:ref}`def-initial-uniformity` there are a finite set $F\subseteq I$ and entourages $V_i$ of $X_i$
-for $i\in F$ such that $U$ contains all pairs $(x,y)$ with $(x_i,y_i)\in V_i$ for every $i\in F$. Choose $j\in I\setminus F$ and points
-$x,y\in X$ with $x_j\neq y_j$ and with $x_i=y_i$ for all $i\neq j$. For every $m\in M$ we have $mx_i=my_i$ for $i\in F$, and so
-$(mx,my)\in U$. Hence $U$ is not expansive.
+Conversely, let $U$ be an expansive entourage of $X$. By {prf:ref}`def-initial-uniformity` there are a finite set $F\subseteq I$ and
+entourages $V_i$ of $X_i$ for $i\in F$ such that $U$ contains all pairs $(x,y)$ with $(x_i,y_i)\in V_i$ for every $i\in F$. Let $j\in I$,
+and let $a$ and $b$ be different points of $X_j$. Since the spaces $X_i$ are not empty, there are $x,y\in X$ with $x_j=a$, $y_j=b$, and
+$x_i=y_i$ for all $i\neq j$. There is $m\in M$ with $(mx,my)\notin U$, and so $(mx_i,my_i)\notin V_i$ for some $i\in F$. This is impossible
+for $i\neq j$, because then $mx_i=my_i$. So $i=j$. Hence $j\in F$, and $(ma,mb)\notin V_j$. This shows that $X_j$ has only one point if
+$j\notin F$, and that $V_j$ is an expansive entourage of $X_j$ if $j\in F$. An action on a space with one point is expansive.
 :::
+
+In particular finite products of expansive actions are expansive. An infinite product is not expansive if every factor has at least two
+points.
 
 A map that preserves distances does not move points further apart. So it is expansive only if they are far apart from the beginning.
 
@@ -424,7 +429,8 @@ $n\in\mathbb{N}$, and so $x_i=x_j$, a contradiction. Hence $X$ has at most $r$ p
 
 By {prf:ref}`thm-metrizability-and-expansive-actions` the assumption that $X$ is a metric space can be replaced by the assumption that $X$
 is a compact space. The doubling map of {prf:ref}`ex-expansive-maps`(1) shows that a map that is not injective can be positively expansive
-on an infinite compact space.
+on an infinite compact space. Compactness cannot be omitted. The map $x\mapsto2x$ of $\mathbb{R}$ is injective, and it is positively
+expansive for the metric $|x-y|$, because for $x\neq y$ the numbers $2^n|x-y|$ with $n\in\mathbb{N}$ are not bounded.
 
 (sec-expansive-subshifts)=
 ## Subshifts and symbolic descriptions
@@ -750,15 +756,16 @@ such points for $n\to-\infty$ (10.36, p. 87 of {cite}`GottschalkHedlund1955`). I
 1952, which we have not seen, and a weaker form of it to Utz (10.45, p. 89 of {cite}`GottschalkHedlund1955`).
 
 Bryant carried the definition over to compact uniform spaces in 1960 and proved that such a space is metrizable if it has an expansive
-homeomorphism (p. 1163, and the corollary to Theorem 1, p. 1164 of {cite}`Bryant1960`). In 1966 Eisenberg defined expansive actions of
-topological semigroups with an identity element on uniform spaces, and with them positively expansive maps. The paper proves that a compact
-uniform space with an expansive action of a separable semigroup is metrizable (Theorem 1, p. 314 of {cite}`Eisenberg1966`); a countable
-monoid with the discrete topology is separable. It also states that the shift action of every discrete semigroup with an identity element is
-expansive, over every discrete alphabet, it shows by an example that some countability assumption is needed for the metrizability, and it
-says which products of expansive actions are expansive (p. 315 of {cite}`Eisenberg1966`). Ceccherini-Silberstein and Coornaert treat
-expansive actions of groups on uniform spaces, among them the subshifts over an arbitrary group and an arbitrary alphabet. For actions of
-groups by continuous maps on compact spaces their paper contains {prf:ref}`thm-finite-windows`(1), from which it deduces the metrizability
-if the group is countable (Section 3 of {cite}`CeccheriniSilbersteinCoornaert2021`). The proofs on this page are of the same kind.
+homeomorphism (p. 1163, and the corollary to Theorem 1, p. 1164 of {cite}`Bryant1960`). In 1966 Eisenberg defined expansive actions on
+uniform spaces of semigroups with an identity element that carry a topology, and with them positively expansive maps. The paper proves that
+a compact uniform space with an expansive action of a separable semigroup is metrizable (Theorem 1, p. 314 of {cite}`Eisenberg1966`); a
+countable monoid with the discrete topology is separable. It also states that the shift action of every discrete semigroup with an identity
+element is expansive, over every discrete alphabet, it shows by an example that some countability assumption is needed for the
+metrizability, and it states for continuous actions which products are expansive, as in {prf:ref}`prop-products-of-expansive-actions` (p.
+315 of {cite}`Eisenberg1966`). Ceccherini-Silberstein and Coornaert treat expansive actions of groups on uniform spaces, among them the
+subshifts over an arbitrary group and an arbitrary alphabet. For actions of groups by continuous maps on compact spaces their paper contains
+{prf:ref}`thm-finite-windows`(1), from which it deduces the metrizability if the group is countable (Section 3 of
+{cite}`CeccheriniSilbersteinCoornaert2021`). The proofs on this page are of the same kind.
 
 Several papers show that certain spaces do not admit an expansive homeomorphism. Jakobsen and Utz report that Gottschalk had asked whether
 the closed $n$-cell can have one, and that Bryant's thesis of 1954, which we have not seen, shows in essence that an arc has none; they
@@ -769,12 +776,13 @@ circle is also in Walters's book (Theorem 5.27, p. 145 of {cite}`Walters1982`).
 For homeomorphisms of compact metric spaces, {prf:ref}`thm-injective-positively-expansive-maps` was first proved in Schwartzman's
 dissertation, as Coven and Keane report (p. 304 of {cite}`CovenKeane2006`). The book of Gottschalk and Hedlund states that for every
 homeomorphism of a compact metric space without isolated points, and for every $\varepsilon>0$, there are two different points whose images
-at all times $n\geq1$ have a distance less than $\varepsilon$ (10.30, pp. 85–86 of {cite}`GottschalkHedlund1955`); so such a homeomorphism
-is not positively expansive. According to Coven and Keane the proof in the first edition of the book has a mistake, which was corrected in
-the second one. Coven and Keane state the theorem for continuous injective maps, which need not be surjective, and give a short proof, whose
-basic idea they trace back to Boyle, Geller, and Propp in the late 1980s (pp. 304–305 of {cite}`CovenKeane2006`). The proof on this page has
-the same two steps: closeness at finitely many positive times implies closeness at the time before them, and a finite cover then bounds the
-number of points.
+at all times $n\geq1$ have a distance less than $\varepsilon$ (10.30, pp. 85–86 of {cite}`GottschalkHedlund1955`). If $T$ is the
+homeomorphism and $x$ and $y$ are these points, then $T(x)$ and $T(y)$ are different as well, and their images at all times $n\geq0$ have a
+distance less than $\varepsilon$. So $T$ is not positively expansive. According to Coven and Keane the proof in the first edition of the
+book has a mistake, which was corrected in the second one. Coven and Keane state the theorem for continuous injective maps, which need not
+be surjective, and give a short proof, whose basic idea they trace back to Boyle, Geller, and Propp in the late 1980s (pp. 304–305 of
+{cite}`CovenKeane2006`). The proof on this page has the same two steps: closeness at finitely many positive times implies closeness at the
+time before them, and a finite cover then bounds the number of points.
 
 According to Bowen and Walters, symbolic dynamics was brought into the subject by papers of Reddy {cite:p}`Reddy1968` and of Keynes and
 Robertson {cite:p}`KeynesRobertson1969`, which we have not seen, and it was proved there that every expansive homeomorphism of a compact
@@ -806,5 +814,6 @@ identity maps. Two general facts are in the directory `TauCeti/Topology`. The on
 of maps that separate the points of a set, is in `MetricSpace/Pseudo/Basic.lean`, and the one behind {prf:ref}`thm-finite-windows`(1), on
 families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The metric of first differences and its uniformity
 ({prf:ref}`prop-uniformity-of-first-differences`) are in `Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel). Powers, products,
-submonoids, homeomorphisms of intervals, the metrizability theorem, periodic points, injective positively expansive maps, and the two
-theorems on factors and conjugates of subshifts are not in these files.
+submonoids with finitely many translates, compact spaces with two metrics or with a homeomorphism
+({prf:ref}`cor-expansive-actions-on-compact-spaces`), homeomorphisms of intervals, the metrizability theorem, periodic points, injective
+positively expansive maps, and the two theorems on factors and conjugates of subshifts are not in these files.
