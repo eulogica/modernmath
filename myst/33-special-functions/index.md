@@ -5,16 +5,26 @@ description: "Special functions in ModernMath, the area 33-XX of MSC2020: the ga
 (sec-about-special-functions)=
 # Special functions
 
-This area of [ModernMath](#sec-modernmath) is the area 33-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with T.
+This area of [ModernMath](#sec-modernmath) is the area 33-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/33-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with T.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/33-XX/) shows the area with
-its sub-areas and subjects.
-
-*33Bxx Elementary classical functions* treats [the gamma function](#sec-gamma-function), with its functional
-equation, its poles, the reflection formula, the duplication formula, and the Bohr–Mollerup theorem, and [the beta function](#sec-beta-function), which is expressed in terms of the gamma function.
+* [33Bxx Elementary classical functions](https://modernmath.com/msc/33Bxx/): the gamma
+  function and the beta function.
+* [33Cxx Hypergeometric functions](https://modernmath.com/msc/33Cxx/): the classical,
+  confluent, and generalized ones, Bessel functions, orthogonal polynomials, spherical
+  harmonics, elliptic integrals, and functions of several variables.
+* [33Dxx Basic hypergeometric functions](https://modernmath.com/msc/33Dxx/): $q$-gamma
+  and $q$-beta functions, basic orthogonal polynomials, Macdonald polynomials, and
+  relations with quantum groups.
+* [33Exx Other special functions](https://modernmath.com/msc/33Exx/): elliptic functions
+  and integrals, Lamé functions, Mathieu functions, and other wave functions,
+  Mittag-Leffler functions, Painlevé-type functions, and special functions in
+  characteristic $p$.
+* [33Fxx Computational aspects of special functions](https://modernmath.com/msc/33Fxx/):
+  the numerical evaluation and the symbolic computation of special functions.
 
 **Conventions.** For a real number $x>0$ and $s\in\mathbb{C}$ the power $x^s$ is $\exp(s\ln x)$
 ({prf:ref}`lem-exponential-logarithm`). Integrals are Lebesgue integrals. The gamma function is not defined at the

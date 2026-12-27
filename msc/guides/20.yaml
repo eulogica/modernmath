@@ -1,0 +1,287 @@
+# The reading guides of the area 20-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+20-XX:
+  title: Group theory and generalizations
+  topics: permutation groups, representations, and geometric group theory
+  description: >-
+    An introduction to group theory: group actions, Sylow's theorems, representations,
+    generators and relations, ordered groups, and hyperbolic groups.
+  about:
+    - >-
+      A group [acts](20-group-theory/22-group-actions) on a set when each of its elements
+      permutes the points of the set. Actions on sets lead to
+      [Sylow's theorems](20-group-theory/23-sylow-theorems) on finite groups, linear actions
+      to the [representations](20-group-theory/29-finite-group-representations) and the
+      [characters](20-group-theory/30-finite-group-characters) of finite groups, and actions
+      on [trees](20-group-theory/02-groups-acting-on-trees) to the structure of free groups
+      and amalgams.
+    - >-
+      A group can be described by
+      [generators and relations](20-group-theory/15-generators-and-relations), and a finite
+      set of generators makes it a [metric space](20-group-theory/16-cayley-graphs). Geometric
+      group theory studies the properties of this space that do not depend on the generators:
+      its [quasi-isometry type](20-group-theory/10-quasi-isometries), its
+      [growth](20-group-theory/17-growth-of-groups), and whether it is
+      [hyperbolic](20-group-theory/11-hyperbolic-groups).
+20Axx:
+  title: Foundations
+  topics: MSC2020 subjects
+  description: >-
+    The foundations of group theory: axioms and elementary properties of groups, and relations
+    with logic: the sub-area 20Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the foundations of group theory: axioms and elementary properties
+      of groups, and relations with logic.
+20Bxx:
+  title: Permutation groups
+  topics: group actions, primitive groups, and automorphism groups
+  description: >-
+    Permutation groups: group actions, the class equation, primitive groups, the alternating
+    groups, and automorphism groups of countable structures.
+  about:
+    - >-
+      A group [acts](20-group-theory/22-group-actions) on a set when each of its elements
+      permutes the points of the set and products correspond to compositions. A transitive
+      action is [primitive](20-group-theory/26-primitive-groups) if it preserves no partition
+      of the set except the two trivial ones. The page about primitive groups also treats the
+      alternating groups.
+    - >-
+      The [automorphism group](20-group-theory/01-automorphism-groups) of a structure consists
+      of the permutations of its points that preserve the structure in both directions.
+    - >-
+      This sub-area is also for multiply transitive groups and for the symmetric groups and
+      their subgroups.
+20Cxx:
+  title: Representation theory of groups
+  topics: representations and characters of finite groups
+  description: >-
+    Representation theory of finite groups: actions by linear maps, invariant subspaces, and
+    characters, which determine complex representations.
+  about:
+    - >-
+      A [representation](20-group-theory/29-finite-group-representations) of a finite group is
+      an action of the group on a vector space by invertible linear maps. The
+      [character](20-group-theory/30-finite-group-characters) of a complex representation of
+      finite dimension records the trace of every element, and it determines the
+      representation up to equivalence.
+    - >-
+      This sub-area is also for group rings and their modules, Hecke algebras, integral,
+      \(p\)-adic, modular, and projective representations, and the representations of
+      symmetric groups and of finite groups of Lie type.
+20Dxx:
+  title: Abstract finite groups
+  topics: Sylow's theorems
+  description: >-
+    Finite groups in ModernMath: finite p-groups and Sylow's theorems on the subgroups whose
+    order is the highest power of a prime number.
+  about:
+    - >-
+      [Sylow's theorems](20-group-theory/23-sylow-theorems) say that a finite group has, for
+      every prime number \(p\), a subgroup whose order is the highest power of \(p\) that
+      divides the order of the group, and they describe all these subgroups.
+    - >-
+      This sub-area is also for finite simple groups and their classification, finite solvable
+      and nilpotent groups, series and lattices of subgroups, and automorphisms of finite
+      groups.
+20Exx:
+  title: Structure and classification of infinite or finite groups
+  topics: groups acting on trees, and profinite groups
+  description: >-
+    The structure of groups: Bass–Serre theory of groups acting on trees, free groups and
+    amalgams, and profinite groups.
+  about:
+    - >-
+      Bass–Serre theory describes a
+      [group that acts on a tree](20-group-theory/02-groups-acting-on-trees) by the quotient
+      graph and the stabilisers of its vertices and edges. The free groups are the groups that
+      act freely on a tree. A [profinite group](20-group-theory/03-profinite-groups) is an
+      inverse limit of finite groups.
+    - >-
+      This sub-area is also for free products and HNN extensions, subgroup growth, varieties
+      of groups, extensions and wreath products, residually finite groups, simple groups, and
+      buildings.
+20Fxx:
+  title: Special aspects of infinite or finite groups
+  topics: presentations, ordered groups, and hyperbolic groups
+  description: >-
+    Infinite groups: presentations, solvable and nilpotent groups, Coxeter groups,
+    left-orderable groups, and hyperbolic groups, and where to start.
+  about:
+    - >-
+      A [presentation](20-group-theory/15-generators-and-relations) of a group consists of
+      generators and of relations between them.
+      [Small cancellation](20-group-theory/09-small-cancellation) makes the word problem of
+      some presentations easy, and in a [Coxeter group](20-group-theory/27-coxeter-groups) all
+      relations follow from the orders of the products of two generators.
+      [Solvable](20-group-theory/24-solvable-groups) and
+      [nilpotent](20-group-theory/25-nilpotent-groups) groups are built from abelian groups by
+      extensions.
+    - >-
+      The [word metric](20-group-theory/16-cayley-graphs) of a finite set of generators makes
+      a group a metric space, whose geometry is well defined up to
+      [quasi-isometry](20-group-theory/10-quasi-isometries). In a
+      [hyperbolic group](20-group-theory/11-hyperbolic-groups) the triangles of this space are
+      thin, and the [growth](20-group-theory/17-growth-of-groups) of a group is the growth of
+      the balls.
+    - >-
+      A group is [left-orderable](20-group-theory/04-left-orderable-groups) if it has a total
+      order that multiplication from the left preserves. The countable groups of this kind are
+      the countable groups that act faithfully on the real line by homeomorphisms that
+      [preserve its order](20-group-theory/06-dynamical-realisation).
+  start:
+    - heading: Presentations and classes of groups
+      entries:
+        - entry: 20-group-theory/15-generators-and-relations
+          text: Generators and relations
+          about: Presentations of groups.
+        - entry: 20-group-theory/24-solvable-groups
+          text: Solvable groups
+          about: Groups built from abelian groups by extensions.
+        - entry: 20-group-theory/25-nilpotent-groups
+          text: Nilpotent groups
+          about: Groups built by central extensions.
+        - entry: 20-group-theory/27-coxeter-groups
+          text: Coxeter groups
+          about: Groups generated by elements of order 2.
+    - heading: Orders on groups
+      entries:
+        - entry: 20-group-theory/04-left-orderable-groups
+          text: Left-orderable groups
+          about: Total orders that one multiplication preserves.
+        - entry: 20-group-theory/06-dynamical-realisation
+          text: Orders and actions on the line
+          about: Left orders as actions by homeomorphisms.
+        - entry: 20-group-theory/08-spaces-of-orders
+          text: Spaces of orders
+          about: All left orders of a group as a compact space.
+    - heading: Geometric group theory
+      entries:
+        - entry: 20-group-theory/16-cayley-graphs
+          text: Cayley graphs and word metrics
+          about: A group as a metric space.
+        - entry: 20-group-theory/10-quasi-isometries
+          text: Quasi-isometries
+          about: The geometry that does not depend on the generators.
+        - entry: 20-group-theory/17-growth-of-groups
+          text: Growth of groups
+          about: The number of the elements in a ball.
+        - entry: 20-group-theory/11-hyperbolic-groups
+          text: Hyperbolic groups
+          about: Groups whose geodesic triangles are thin.
+20Gxx:
+  title: Linear algebraic groups and related topics
+  topics: transvections and the simplicity of PSL
+  description: >-
+    Linear groups over fields: transvections, the groups that they generate, and the simplicity
+    of the projective special linear groups, with its two exceptions.
+  about:
+    - >-
+      A [transvection](20-group-theory/32-projective-special-linear-groups) of a vector space
+      is a linear map that fixes every vector of a hyperplane and moves the other vectors by
+      multiples of one vector of this hyperplane. The transvections of a space of finite
+      dimension generate its special linear group. If the dimension is at least \(2\), the
+      quotient of this group by the scalar maps that it contains is a simple group, except in
+      dimension \(2\) over the fields with two and three elements.
+    - >-
+      This sub-area is also for linear algebraic groups: their structure, representations, and
+      cohomology, over the real, local, global, and finite fields, and for exceptional,
+      quantum, and Kac–Moody groups.
+20Hxx:
+  title: Other groups of matrices
+  topics: linear, unitary, orthogonal, and symplectic groups
+  description: >-
+    Groups of matrices: general, special, and projective linear groups, with their orders over
+    finite fields, and unitary, orthogonal, and symplectic groups.
+  about:
+    - >-
+      The [general linear group](20-group-theory/31-general-and-special-linear-groups) consists
+      of the invertible matrices of a given size over a commutative ring, and the special
+      linear group consists of those with determinant \(1\). The projective linear groups are
+      the quotients of these groups by the scalar matrices that they contain. Over a finite
+      field the orders of all these groups are given by formulas.
+    - >-
+      The [unitary, orthogonal, and symplectic
+      groups](20-group-theory/33-unitary-orthogonal-and-symplectic-groups) consist of the
+      invertible matrices that preserve the standard Hermitian form, the standard symmetric
+      form, and the standard alternating form. Symplectic matrices have the determinant \(1\)
+      over every commutative ring. The orthogonal group of a nondegenerate quadratic form on a
+      space of finite dimension, over a field in which \(2\neq0\), is generated by reflections.
+    - >-
+      This sub-area is also for unimodular and congruence subgroups, crystallographic groups,
+      and other matrix groups over fields and rings.
+      [Fuchsian groups](30-complex-variable/03-fuchsian-cusps) are treated in the area
+      [Functions of a complex variable](30-XX).
+20Jxx:
+  title: Connections of group theory with homological algebra and category theory
+  topics: group cohomology, bounded cohomology, and quasimorphisms
+  description: >-
+    Homological methods in group theory: homology and cohomology of groups, bounded
+    cohomology, ℓ¹-homology, and quasimorphisms.
+  about:
+    - >-
+      The [homology and the cohomology](20-group-theory/18-homology-of-groups) of a group with
+      coefficients in a module are defined by explicit complexes of functions. If the
+      functions are required to be bounded, one obtains the
+      [bounded cohomology](20-group-theory/19-bounded-cohomology-of-groups) of the group, and
+      with infinite sums of finite norm its
+      [\(\ell^1\)-homology](20-group-theory/20-l1-homology-of-groups).
+    - >-
+      A [quasimorphism](20-group-theory/21-quasimorphisms) is a real function on a group that
+      is a homomorphism up to a bounded error. The pages build on each other in this order.
+20Kxx:
+  title: Abelian groups
+  topics: classification of countable abelian groups
+  description: >-
+    Abelian groups in ModernMath: the classification of countable torsion groups by Ulm
+    invariants, of torsion-free groups of rank one, and beyond.
+  about:
+    - >-
+      [Countable abelian groups](20-group-theory/14-countable-abelian-groups) are classified
+      completely in two classical cases: the torsion groups by their Ulm invariants, and the
+      torsion-free groups of rank one. For torsion-free groups of higher rank the complexity
+      of the classification is measured by
+      [Borel reducibility](03-mathematical-logic/09-borel-reducibility).
+    - >-
+      This sub-area is also for finite abelian groups, mixed groups, direct sums and products,
+      endomorphisms, extensions, and homological and topological methods.
+20Lxx:
+  title: Groupoids (i.e. small categories in which all morphisms are isomorphisms)
+  topics: MSC2020 subjects
+  description: >-
+    Groupoids, the small categories in which all morphisms are isomorphisms: the sub-area
+    20Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for groupoids, the small categories in which all morphisms are
+      isomorphisms.
+    - >-
+      [Topological groupoids](22-topological-groups/14-topological-groupoids) are treated in
+      the area [Topological groups, Lie groups](22-XX).
+20Mxx:
+  title: Semigroups
+  topics: free, inverse, regular, and commutative semigroups
+  description: >-
+    Free, inverse, regular, and commutative semigroups, and semigroups of transformations: the
+    sub-area 20Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for semigroups: free semigroups, varieties, ideals, commutative,
+      regular, and inverse semigroups, semigroups of transformations, representations,
+      algebraic monoids, and relations with automata.
+20Nxx:
+  title: Other generalizations of groups
+  topics: MSC2020 subjects
+  description: >-
+    Other generalizations of groups: the sub-area 20Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other generalizations of groups: sets with one binary operation,
+      loops and quasigroups, heaps, \(n\)-ary systems, hypergroups, and fuzzy groups.
+20Pxx:
+  title: Probabilistic methods in group theory
+  topics: MSC2020 subjects
+  description: >-
+    Probabilistic methods in group theory: the sub-area 20Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for probabilistic methods in group theory.

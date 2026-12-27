@@ -1,0 +1,176 @@
+# The reading guides of the area 62-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+62-XX:
+  title: Statistics
+  topics: posterior distributions and statistical decisions
+  description: >-
+    Statistics in ModernMath: posterior distributions, Bayes's formula for densities, decision
+    problems, the Bayes risk, and the minimax risk.
+  about:
+    - >-
+      In statistics one observes data whose distribution depends on an unknown parameter, and
+      one wants to draw conclusions about the parameter. The page about
+      [posterior distributions and statistical decisions](62-statistics/01-posterior-distributions-and-decisions)
+      treats the case in which the parameter is itself random, and the loss that a decision
+      can cause.
+    - >-
+      The area rests on [probability theory](60-XX).
+62Axx:
+  title: Foundational topics in statistics
+  topics: MSC2020 subjects
+  description: >-
+    The foundations of statistics, graphical methods, and fuzzy analysis: the sub-area 62Axx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the foundations of statistics, graphical methods, and fuzzy
+      analysis.
+62Bxx:
+  title: Sufficiency and information
+  topics: MSC2020 subjects
+  description: >-
+    Sufficiency and information: the sub-area 62Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for sufficient statistics, the relations of statistics with information
+      theory, information geometry, and the theory of statistical experiments.
+62Cxx:
+  title: Statistical decision theory
+  topics: posterior distributions, Bayes risk, and minimax risk
+  description: >-
+    Statistical decision theory: posterior distributions, Bayes's formula for densities,
+    decision problems, and the Bayes and minimax risks.
+  about:
+    - >-
+      If the unknown parameter is random with a known distribution, then the data change this
+      distribution into the
+      [posterior distribution](62-statistics/01-posterior-distributions-and-decisions), which
+      Bayes's formula gives by densities. The Bayes risk is the smallest mean loss of a
+      decision, and the minimax risk the smallest mean loss in the worst case.
+    - >-
+      This sub-area is also for complete classes, empirical Bayes procedures, admissibility,
+      and compound decision problems.
+62Dxx:
+  title: Statistical sampling theory and related topics
+  topics: MSC2020 subjects
+  description: >-
+    Sampling theory and sample surveys, missing data, and causal inference: the sub-area 62Dxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for sampling theory and sample surveys, missing data, and causal
+      inference.
+62Exx:
+  title: Statistical distribution theory
+  topics: MSC2020 subjects
+  description: >-
+    Statistical distribution theory: the sub-area 62Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the theory of statistical distributions: characterization, exact
+      distributions, approximations, and asymptotic theory.
+62Fxx:
+  title: Parametric inference
+  topics: tests, estimation, and Bayesian inference
+  description: >-
+    Parametric inference: the sub-area 62Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for parametric inference: tests of hypotheses, ranking and selection,
+      point estimation, Bayesian inference, confidence regions, robustness, and resampling
+      methods.
+62Gxx:
+  title: Nonparametric inference
+  topics: MSC2020 subjects
+  description: >-
+    Nonparametric inference: the sub-area 62Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonparametric inference: estimation of densities and regression
+      functions, tests, confidence regions, order statistics, extreme values, and robustness.
+62Hxx:
+  title: Multivariate analysis
+  topics: MSC2020 subjects
+  description: >-
+    Multivariate analysis: the sub-area 62Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for multivariate analysis: multivariate distributions and copulas,
+      estimation and tests, contingency tables, graphical models, principal components,
+      classification, and cluster analysis.
+62Jxx:
+  title: Linear inference, regression
+  topics: MSC2020 subjects
+  description: >-
+    Linear inference, regression: the sub-area 62Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for linear inference and regression: linear, nonlinear, and generalized
+      linear models, ridge regression and the Lasso, the analysis of variance, multiple
+      testing, and diagnostics.
+62Kxx:
+  title: Design of statistical experiments
+  topics: MSC2020 subjects
+  description: >-
+    The design of statistical experiments: optimal, block, factorial, response surface, and
+    robust designs: the sub-area 62Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the design of statistical experiments: optimal, block, factorial,
+      response surface, and robust designs.
+62Lxx:
+  title: Sequential statistical methods
+  topics: MSC2020 subjects
+  description: >-
+    Sequential statistical methods: the sub-area 62Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for sequential statistical methods: design, analysis, and estimation,
+      optimal stopping, and stochastic approximation.
+62Mxx:
+  title: Inference from stochastic processes
+  topics: MSC2020 subjects
+  description: >-
+    Inference from stochastic processes: the sub-area 62Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for inference from stochastic processes: Markov and hidden Markov
+      models, time series, spectral analysis, prediction, spatial processes, and neural nets.
+62Nxx:
+  title: Survival analysis and censored data
+  topics: MSC2020 subjects
+  description: >-
+    Survival analysis and censored data: models, estimation, tests, and reliability: the
+    sub-area 62Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for survival analysis and censored data: models, estimation, tests, and
+      reliability.
+62Pxx:
+  title: Applications of statistics
+  topics: MSC2020 subjects
+  description: >-
+    Applications of statistics: the sub-area 62Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of statistics in finance, biology and medicine,
+      environmental sciences, psychology, economics, social sciences, engineering, and
+      physics.
+62Qxx:
+  title: Statistical tables
+  topics: MSC2020 subjects
+  description: >-
+    Statistical tables: the sub-area 62Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for statistical tables.
+62Rxx:
+  title: Statistics on algebraic and topological structures
+  topics: MSC2020 subjects
+  description: >-
+    Statistics on algebraic and topological structures: the sub-area 62Rxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for statistics on algebraic and topological structures: algebraic
+      statistics, big data, functional data, statistics on metric spaces and manifolds, and
+      topological data analysis.

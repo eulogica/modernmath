@@ -5,28 +5,44 @@ description: "Commutative algebra: prime ideals, rings of fractions, primary dec
 (sec-about-commutative-algebra)=
 # Commutative algebra
 
-This area of [ModernMath](#sec-modernmath) is the area 13-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat the prime ideals of commutative rings, rings of fractions, integral
-extensions, Noetherian rings, Dedekind domains, and the zeros of polynomials. Permanent tags
-assigned in this area begin with N.
+This area of [ModernMath](#sec-modernmath) is the area 13-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/13-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with N.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/13-XX/) shows the area with its
-sub-areas and subjects.
-*13Axx General commutative ring theory* treats [prime and maximal ideals, the radical of an ideal,
-the Chinese remainder theorem, local rings, and localisation](#sec-prime-ideals-and-localisation),
-and [associated prime ideals and primary decomposition](#sec-primary-decomposition). *13Bxx
-Commutative ring extensions* treats [integral elements, integrally closed domains, and the prime
-ideals of integral extensions](#sec-integral-extensions), and [adic completion of rings and modules](#sec-adic-completion). *13Cxx Theory of modules and ideals in commutative rings* treats [Krull dimension and
-the height of prime ideals](#sec-krull-dimension-of-rings), [faithfully flat
-modules](#sec-faithfully-flat-modules), and [torsion and the rank of modules over integral
-domains](#sec-torsion-and-rank-of-modules). *13Exx Chain conditions* treats [Noetherian
-rings, their minimal prime ideals, commutative Artinian rings, and Krull's intersection
-theorem](#sec-commutative-noetherian-rings). *13Fxx Arithmetic rings and polynomial rings* treats
-[discrete valuation rings and Dedekind domains](#sec-dedekind-domains), [modules over principal ideal
-domains, with the Smith normal form](#sec-modules-over-principal-ideal-domains), and [Noether's normalisation
-theorem, Hilbert's Nullstellensatz, and Jacobson rings](#sec-nullstellensatz).
-*13Nxx Differential algebra* treats [derivations and Kähler differentials](#sec-kaehler-differentials).
+* [13Axx General commutative ring theory](https://modernmath.com/msc/13Axx/): prime and
+  maximal ideals, the radical of an ideal, the Chinese remainder theorem, local rings,
+  localisation, associated prime ideals, and primary decomposition.
+* [13Bxx Commutative ring extensions and related topics](https://modernmath.com/msc/13Bxx/):
+  integral elements, integrally closed domains, the prime ideals of integral extensions,
+  and the adic completion of rings and modules.
+* [13Cxx Theory of modules and ideals in commutative rings](https://modernmath.com/msc/13Cxx/):
+  the Krull dimension of a ring and the height of its prime ideals, faithfully flat
+  modules, and the torsion and the rank of modules over integral domains.
+* [13Dxx Homological methods in commutative ring theory](https://modernmath.com/msc/13Dxx/):
+  resolutions, homological dimension, Tor and Ext, derived categories, deformations,
+  $K$-theory, Hilbert functions, and local cohomology.
+* [13Exx Chain conditions, finiteness conditions in commutative ring theory](https://modernmath.com/msc/13Exx/):
+  Noetherian rings and their minimal prime ideals, commutative Artinian rings, and
+  Krull's intersection theorem.
+* [13Fxx Arithmetic rings and other special commutative rings](https://modernmath.com/msc/13Fxx/):
+  discrete valuation rings and Dedekind domains, modules over principal ideal domains
+  with the Smith normal form, and Noether's normalisation theorem with Hilbert's
+  Nullstellensatz.
+* [13Gxx Integral domains](https://modernmath.com/msc/13Gxx/).
+* [13Hxx Local rings and semilocal rings](https://modernmath.com/msc/13Hxx/): regular,
+  Cohen–Macaulay, and Gorenstein rings, and the theory of multiplicity.
+* [13Jxx Topological rings and modules](https://modernmath.com/msc/13Jxx/): power series
+  rings, complete rings, Henselian rings, ordered rings, and real algebra.
+* [13Lxx Applications of logic to commutative algebra](https://modernmath.com/msc/13Lxx/).
+* [13Mxx Finite commutative rings](https://modernmath.com/msc/13Mxx/): structure theory,
+  and polynomials over them.
+* [13Nxx Differential algebra](https://modernmath.com/msc/13Nxx/): derivations and
+  Kähler differentials.
+* [13Pxx Computational aspects and applications of commutative rings](https://modernmath.com/msc/13Pxx/):
+  factorization of polynomials, Gröbner bases, the solution of polynomial systems,
+  computational homological algebra, and applications.
 
 The area is the commutative part of the area [Associative rings and
 algebras](#sec-about-associative-rings). For a commutative ring the prime ideals treated here are

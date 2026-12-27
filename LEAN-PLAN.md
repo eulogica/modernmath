@@ -86,13 +86,14 @@ declaration `ModernMath.X`, `certificates/<tag>.json` on the branch `formal-data
 | Field | What it holds |
 |---|---|
 | `label`, `tag`, `decl` | the statement of ModernMath and the declaration of its Lean proof |
-| `statement` | the Lean statement, as Lean prints it, and the hash of its kernel term |
-| `reviewed` | who read the Lean statement against the text, when, and with which match (`same`, `general`), from `formal/links/` |
-| `axioms` | the axioms the proof rests on (`#print axioms`); a certificate is issued only when these are among propext, Classical.choice and Quot.sound, so that no `sorry` and no added axiom can hide |
+| `certified` | declaration names, whitespace-normalised statement source text, SHA-256 of that text (not an elaborated kernel-term hash), and issuance-time review metadata |
+| `reviewed` | whether all certified declarations had a current human review at issuance, from `formal/reviews.yaml` through the ledger |
+| `axioms` | the permitted axiom allowlist from the comparator configuration; the comparator checks it, not an enumeration of axioms actually used |
 | `checks` | the checks it passed: `lake comparator --paranoid` (below), with the Lean kernel and the other checkers bundled with Lean (`leanchecker-paranoid`, `lean4lean`, nanoda, `con-leche`, `con-ron`) |
 | `toolchain`, `mathlib`, `modernmath` | the Lean version and the commits of Mathlib and of this repository |
-| `sources` | the hash of the Lean files read, so that a certificate whose files have changed is known to be stale |
-| `run`, `attestation` | the GitHub Actions run that issued it, and its signed provenance |
+| `sources` | text SHA-256 of the statement, proof, configuration and local definitions, not an exhaustive dependency-closure manifest |
+| `dependency_lock` | resolved Lake dependency manifest, recorded for new certificates |
+| `run`, `issued` | issuance run URL and date; the signed artifact attestation is stored separately by GitHub |
 
 How the checks are made. Each page has, in Lean, a **statement file** that holds
 its definitions and the statements of its results with `sorry` in place of the
@@ -112,22 +113,30 @@ standard for validating a proof, above `#print axioms` and `leanchecker`.
 Who checks the meaning. `lake comparator` guarantees that the Lean proof proves the Lean
 statement. Whether the Lean statement says what the text says is a judgement, made
 by a person, as for the links to Mathlib today: someone reads the statement file
-against the page and records the match and the date in `formal/links/<area>.yaml`.
-A certificate counts for the flags only when this review exists and the reviewed
-statement is the one certified (the hash in the certificate equals the hash in the
-review); when the Lean statement changes, the review must be made again.
+against the page and records a review in `formal/reviews.yaml`. The ledger checks the
+review against the current declaration source under its own hash convention. For the
+site to flag a result Certified, it also needs a full-coverage certificate that is
+authenticated when the site is built, not stale and consistent with the repository
+(formal/README.md, "Certificates").
+The certificate statement hash and ledger review hash use different input text; do not
+compare these hashes directly. When the reviewed Lean statement changes, review it again.
 
 How a reader checks a certificate. The section *Certificate* of each tag page gives three
 ways. Without installing anything: fork the repository on GitHub, enable Actions in the
 fork and run the workflow *Check a certificate again* (`.github/workflows/recheck.yml`)
-with the tag, which, on GitHub's machines and under the reader's account, verifies the
-signed provenance, checks out the commit named in the certificate, checks that the files
-it read have the SHA-256 it records, and runs `lake comparator --paranoid` again. More
-quickly, verify the signed provenance alone with `gh attestation verify`, which proves
-that the certificate was issued by this repository's workflow at that commit. On a Linux
-computer with bubblewrap, the sandbox of `lake comparator`: clone the repository at the
-commit named in the certificate, run `lake update` and `lake exe cache get`, then run
-`lake comparator --config comparator/<area>/<entry>.json --paranoid` in `formal/lean`.
+with the tag and optionally the formal-data commit and certificate SHA-256 (to select exact bytes).
+The workflow binds the tag to the authenticated certificate and the tag/label and
+declarations in the pinned source, restricts provenance to the issuer's GitHub-hosted
+main-branch certify.yml at the recorded commit, verifies source hashes and dependencies,
+and reruns the sandboxed paranoid comparator with its reported configuration.
+New certificates record the resolved Lake dependency manifest; old ones do not prove
+historical transitive resolution. The summary distinguishes kernel checking from human
+review of meaning. A different issuer is a different trust root. More quickly, verify
+provenance alone with the restricted gh attestation command in formal/tools/certificates-README.md;
+it is an issuance claim, not a proof or a human review.
+On a Linux computer with bubblewrap: clone the recorded commit, run lake exe cache get (first
+`MATHLIB_NO_CACHE_ON_UPDATE=1 lake update` only if that commit has no lake-manifest.json), then lake comparator --config comparator/<area>/<entry>.json
+--paranoid in formal/lean, and independently check the certificate metadata and report.
 
 ## The Lean library
 

@@ -1,0 +1,71 @@
+# The reading guides of the area 33-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+33-XX:
+  title: Special functions
+  topics: the gamma and beta functions
+  description: >-
+    Special functions in ModernMath: the gamma function, which extends the factorial to the
+    complex numbers, and the beta function.
+  about:
+    - >-
+      This area treats the functions that occur so often in analysis that they have names of
+      their own. The [gamma function](33-special-functions/01-gamma-function) extends the
+      factorial to the complex numbers, and the
+      [beta function](33-special-functions/02-beta-function), an integral with two parameters,
+      is expressed by the gamma function.
+33Bxx:
+  title: Elementary classical functions
+  topics: the gamma and beta functions
+  description: >-
+    Elementary classical functions in ModernMath: the gamma function with its functional
+    equation, and the beta function.
+  about:
+    - >-
+      The [gamma function](33-special-functions/01-gamma-function) satisfies
+      \(\Gamma(n+1)=n!\) for all natural numbers \(n\) and the functional equation
+      \(\Gamma(s+1)=s\Gamma(s)\). The [beta function](33-special-functions/02-beta-function)
+      is the integral of \(x^{u-1}(1-x)^{v-1}\) from \(0\) to \(1\), and it is expressed in
+      terms of the gamma function.
+    - >-
+      This sub-area is also for exponential and trigonometric functions, incomplete gamma
+      functions, and higher logarithms.
+33Cxx:
+  title: Hypergeometric functions
+  topics: Bessel functions, orthogonal polynomials, and spherical harmonics
+  description: >-
+    Hypergeometric and Bessel functions, orthogonal polynomials, and spherical harmonics: the
+    sub-area 33Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for hypergeometric functions: the classical, confluent, and generalized
+      ones, Bessel functions, orthogonal polynomials, spherical harmonics, elliptic integrals,
+      and functions of several variables.
+33Dxx:
+  title: Basic hypergeometric functions
+  topics: MSC2020 subjects
+  description: >-
+    Basic hypergeometric functions: the sub-area 33Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for basic hypergeometric functions: \(q\)-gamma and \(q\)-beta
+      functions, basic orthogonal polynomials, Macdonald polynomials, and relations with
+      quantum groups.
+33Exx:
+  title: Other special functions
+  topics: MSC2020 subjects
+  description: >-
+    Other special functions: the sub-area 33Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other special functions: elliptic functions and integrals, Lamé
+      functions, Mathieu functions, and other wave functions, Mittag-Leffler functions,
+      Painlevé-type functions, and special functions in characteristic \(p\).
+33Fxx:
+  title: Computational aspects of special functions
+  topics: MSC2020 subjects
+  description: >-
+    The numerical evaluation and the symbolic computation of special functions: the sub-area
+    33Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the numerical evaluation and the symbolic computation of special
+      functions.
