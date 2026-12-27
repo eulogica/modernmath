@@ -1,3 +1,7 @@
+---
+description: "Integrals between two points of the line: the two fundamental theorems of calculus, integration by parts, and substitution, for functions with values in a Banach space."
+---
+
 (sec-integrals-over-intervals)=
 # Integrals over intervals
 

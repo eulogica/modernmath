@@ -1,3 +1,7 @@
+---
+description: "Stinespring's theorem dilates completely positive maps of C*-algebras to representations; their multiplicative domains come from equality in the Kadison–Schwarz inequality."
+---
+
 (sec-dilations-completely-positive)=
 # Dilations and multiplicative domains of completely positive maps
 

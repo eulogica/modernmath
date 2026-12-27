@@ -1,3 +1,7 @@
+---
+description: "The infinite places of a number field come from its embeddings in the complex numbers, which make its ring of integers a lattice in a real vector space."
+---
+
 (sec-infinite-places-number-field)=
 # Infinite places and the canonical embedding of a number field
 

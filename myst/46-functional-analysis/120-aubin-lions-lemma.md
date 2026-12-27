@@ -1,3 +1,7 @@
+---
+description: "The Aubin–Lions lemma gives strong convergence of approximate solutions of evolution equations from a bound on their time derivatives in a larger space."
+---
+
 (sec-aubin-lions)=
 # The Aubin–Lions lemma
 

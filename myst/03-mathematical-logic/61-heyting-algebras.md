@@ -1,3 +1,7 @@
+---
+description: "Heyting algebras are lattices with an implication, the algebraic counterpart of intuitionistic propositional logic. The open sets of a space are the main example."
+---
+
 (sec-heyting-algebras)=
 # Heyting algebras
 

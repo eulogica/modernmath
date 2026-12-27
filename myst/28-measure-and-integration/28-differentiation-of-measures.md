@@ -1,3 +1,7 @@
+---
+description: "Differentiation of measures on a metric space: quotients of the measures of small balls converge almost everywhere to the Radon–Nikodym derivative."
+---
+
 (sec-differentiation-of-measures)=
 # Differentiation of measures
 

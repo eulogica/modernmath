@@ -1,3 +1,7 @@
+---
+description: "Moment generating functions determine distributions and moments, and with Markov's inequality they give exponentially small bounds for the probability of large values."
+---
+
 (sec-moment-generating-functions)=
 # Moment generating functions and exponential inequalities
 
