@@ -33,7 +33,7 @@ It is \emph{finite-dimensional} if it has dimension at most $k$ for some $k$, an
 \end{definition}
 
 \begin{proposition}[Dimension of subsets, images, and colimits]\label{prop:simplicial-dimension}
-\uses{def:simplicial-dimension, def:simplicial-subset, def:simplicial-skeleton, def:simplex-face, def:special-morphisms, def:limit}
+\uses{def:simplicial-dimension, def:simplicial-subset, def:simplicial-skeleton, def:special-morphisms, def:limit}
 \origin{\cite[Section~II.3.6]{GabrielZisman1967}; \cite[Example~1.1.3.2, Remarks~1.1.3.3--1.1.3.5, Proposition~1.1.3.11, and Proposition~1.1.4.6]{Kerodon}}
 Let $k\geq-1$, and let $X$ and $Y$ be simplicial sets.
 \begin{enumerate}
@@ -82,7 +82,7 @@ of diagrams of finite simplicial sets that are indexed by a category with finite
 \end{proposition}
 
 \begin{proof}
-\uses{def:finite-simplicial-set, def:simplicial-dimension, prop:simplicial-dimension, prop:simplicial-yoneda, prop:simplicial-limits-colimits, prop:simplicial-subset-degeneracy, thm:eilenberg-zilber-lemma, def:simplex-category, def:special-limits}
+\uses{def:finite-simplicial-set, def:simplicial-dimension, prop:simplicial-dimension, prop:simplicial-yoneda, prop:simplicial-limits-colimits, thm:eilenberg-zilber-lemma, def:simplex-category, def:special-limits}
 Suppose that (1) holds, and let $x_1,\dots,x_r$ be the nondegenerate simplices of $X$, where $x_i$ has dimension $n_i$. By Proposition~\ref{prop:simplicial-yoneda} they define
 a simplicial map $\coprod_i\Delta[n_i]\to X$. It is surjective in every degree by Theorem~\ref{thm:eilenberg-zilber-lemma}, so
 it is an epimorphism by Proposition~\ref{prop:simplicial-limits-colimits}, and (3) holds.
@@ -109,7 +109,7 @@ Let $p,q\geq0$, and order $[p]\times[q]$ by $(a,b)\leq(a',b')$ if $a\leq a'$ and
 \end{proposition}
 
 \begin{proof}
-\uses{def:simplicial-set, def:simplicial-subset, def:degenerate-simplex, def:simplex-category, prop:degeneracy-via-elementary-degeneracies}
+\uses{def:simplicial-set, def:simplicial-subset, def:degenerate-simplex, def:simplex-category}
 A pair of monotone maps $[m]\to[p]$ and $[m]\to[q]$ is a monotone map to $[p]\times[q]$. If $z=w\circ\theta$ with $\theta\colon[m]\to[\ell]$ and $\ell<m$, then $z$ is not injective.
 Conversely, suppose that a monotone $z$ is not injective. Then $z(i)=z(j)$ for some $i<j$, and $z(i)\leq z(i+1)\leq z(j)$ gives $z(i)=z(i+1)$. So $z$ factors through $\sigma_i\colon[m]\to[m-1]$ and is
 degenerate. A monotone map $z$ is injective if and only if $z(i)\neq z(i+1)$ for all $i$. This proves (1).
@@ -223,7 +223,7 @@ $(Y_j)$ of simplicial sets, then every simplicial map $X\to Y$ factors through s
 \end{theorem}
 
 \begin{proof}
-\uses{def:finite-simplicial-set, def:filtered, def:special-limits, prop:finite-simplicial-sets, prop:simplicial-yoneda, prop:simplicial-limits-colimits, prop:simplicial-product-dimension, prop:representables-preserve-limits, thm:filtered-colimits-finite-limits, thm:eilenberg-zilber-lemma}
+\uses{def:finite-simplicial-set, def:filtered, def:special-limits, prop:finite-simplicial-sets, prop:simplicial-yoneda, prop:simplicial-limits-colimits, prop:simplicial-product-dimension, prop:representables-preserve-limits, thm:filtered-colimits-finite-limits}
 For $X=\Delta[n]$ the functor $\mathrm{Hom}(X,-)$ is isomorphic to $Y\mapsto Y_n$ by Proposition~\ref{prop:simplicial-yoneda}. It preserves all small colimits by Proposition~\ref{prop:simplicial-limits-colimits}.
 If $X$ is a colimit of a finite diagram $(X_i)$ such that the functors $\mathrm{Hom}(X_i,-)$ preserve filtered colimits, then so does $\mathrm{Hom}(X,-)$. Indeed, $\mathrm{Hom}(X,-)$ is the limit of the functors
 $\mathrm{Hom}(X_i,-)$ by Proposition~\ref{prop:representables-preserve-limits}, and finite limits commute with filtered colimits of sets by Theorem~\ref{thm:filtered-colimits-finite-limits}. This applies to coproducts of finitely many standard simplices.

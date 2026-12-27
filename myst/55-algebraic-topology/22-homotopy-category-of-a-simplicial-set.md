@@ -5,7 +5,7 @@ Every simplicial set generates a category: its edges become morphisms, and its t
 simplicial set by a category, and its connected components are the coarsest information that it contains.
 
 For example, take the simplicial circle, which has one vertex and one nondegenerate edge $e$. There is no triangle that gives a relation for $e$, so the morphisms of the category are the powers $1,e,e^2,\dots$, and
-the category is the additive monoid of the natural numbers. If we add a triangle whose three edges are $e$, $e$, and the degenerate edge, then the relation $e^2=1$ appears, and
+the category is the additive monoid of the natural numbers. If we add a triangle $w$ such that $d_2w=d_0w=e$ and $d_1w$ is the degenerate edge, then the relation $e^2=1$ appears, and
 we obtain the group with two elements.
 
 This page contains the following statements.
@@ -149,7 +149,7 @@ For $z\in X_n$ let $z_i\in X_0$ be the vertex that belongs to the map $[0]\to[n]
 A simplicial map $g\colon X\to\underline S$ satisfies $g(z)=g(z_0)$, so it is determined by its values at the vertices, and $g(d_1e)=g(e)=g(d_0e)$. Conversely, let $f\colon X_0\to S$ be constant on the connected components, and let $g(z)=f(z_0)$. For a monotone map $\theta$ we have $(\theta^*z)_0=z_{\theta(0)}$, so $g(\theta^*z)=g(z)$. This proves the first claim
 of (2). The bijection is natural, and the last claim of (2) is {prf:ref}`thm-adjoints-preserve-limits`.
 
-The vertices of $\theta^*z$ are vertices of $z$, so $X_c$ is a simplicial subset. Every simplex belongs to exactly one $X_c$, since its vertices belong to the same component. So $X$ is the coproduct of the $X_c$. Two vertices in $c$ are joined by a finite chain of edges of $X$. The vertices of these edges belong to $c$, so the edges belong to $X_c$, and $X_c$ is connected.
+The vertices of $\theta^*z$ are vertices of $z$, so $X_c$ is a simplicial subset. Every simplex belongs to exactly one $X_c$, since its vertices belong to the same component. Coproducts of simplicial sets are computed degree by degree ({prf:ref}`prop-simplicial-limits-colimits`), so $X$ is the coproduct of the $X_c$. Two vertices in $c$ are joined by a finite chain of edges of $X$. The vertices of these edges belong to $c$, so the edges belong to $X_c$, and $X_c$ is connected.
 This proves (3).
 
 The map $\pi_0(X\times Y)\to\pi_0(X)\times\pi_0(Y)$ is surjective, since $(X\times Y)_0=X_0\times Y_0$. If $e$ is an edge of $X$ and $y$ is a vertex of $Y$, then $(e,s_0y)$ is an edge of $X\times Y$ that joins $(d_1e,y)$ and $(d_0e,y)$. So $(x,y)$ and $(x',y)$ belong to the same component if $x$ and $x'$ do, and the same holds with the factors exchanged. So the map is injective.

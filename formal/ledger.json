@@ -160148,6 +160148,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 723,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.stdSimplex.not_hasDimensionLT",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",

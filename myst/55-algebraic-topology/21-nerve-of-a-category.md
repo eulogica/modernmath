@@ -47,8 +47,8 @@ $(f_1,\dots,f_n)$ for this simplex if $n\geq1$. The vertices of $N\mathcal C$ ar
 Let $\mathcal C$ be a small category.
 
 1. For a morphism $f\colon x\to y$ we have $d_1f=x$ and $d_0f=y$, and for an object $x$ we have $s_0x=1_x$.
-1. Let $n\geq2$. The faces of $(f_1,\dots,f_n)$ are $d_0(f_1,\dots,f_n)=(f_2,\dots,f_n)$, $d_n(f_1,\dots,f_n)=(f_1,\dots,f_{n-1})$, and
-   $d_i(f_1,\dots,f_n)=(f_1,\dots,f_{i+1}\circ f_i,\dots,f_n)$ for $0<i<n$. The degeneracy $s_i$ inserts $1_{x_i}$ between $f_i$ and $f_{i+1}$.
+1. For $n\geq1$ the degeneracy $s_i(f_1,\dots,f_n)$ with $0\leq i\leq n$ is obtained by inserting $1_{x_i}$ between $f_i$ and $f_{i+1}$. For $n\geq2$ the faces of $(f_1,\dots,f_n)$ are $d_0(f_1,\dots,f_n)=(f_2,\dots,f_n)$, $d_n(f_1,\dots,f_n)=(f_1,\dots,f_{n-1})$, and
+   $d_i(f_1,\dots,f_n)=(f_1,\dots,f_{i+1}\circ f_i,\dots,f_n)$ for $0<i<n$.
 1. Let $f$, $g$, and $h$ be morphisms of $\mathcal C$. There is a $2$-simplex $w$ of $N\mathcal C$ with $d_2w=f$, $d_0w=g$, and $d_1w=h$ if and only if $g\circ f$ is defined and equal to $h$. This $w$ is unique.
 1. A simplex $(f_1,\dots,f_n)$ is degenerate if and only if one of the $f_i$ is an identity morphism.
 1. The functors $x\mapsto x^{\mathrm{op}}$ define an isomorphism $(N\mathcal C)^{\mathrm{op}}\cong N(\mathcal C^{\mathrm{op}})$, which reverses strings.

@@ -98822,6 +98822,14 @@
    "start": 670,
    "kind": "def"
   },
+  "SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 723,
+   "end": 728,
+   "start": 723,
+   "kind": "lemma"
+  },
   "SSet.stdSimplex.not_hasDimensionLT": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",

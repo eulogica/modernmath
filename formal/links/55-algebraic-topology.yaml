@@ -1234,7 +1234,13 @@ prop:simplex-faces:
     match: partial
     note: >-
       Part (2). The first declaration takes an order isomorphism from Fin (m + 1) to S. The last one is the
-      isomorphism for the facets. Part (3) is not stated in Mathlib.
+      isomorphism for the facets.
+    checked: 2026-12-27
+  - decl: "SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le"
+    match: partial
+    note: >-
+      The first claim of part (3) for nondegenerate simplices, which correspond to their sets of vertices. For
+      arbitrary simplices it is not stated in Mathlib.
     checked: 2026-12-27
 
 prop:boundary-union-of-facets:
@@ -1339,8 +1345,8 @@ prop:finite-simplicial-sets:
   - decl: [SSet.Finite.exists_epi_from_isCardinalPresentable, SSet.finite_of_mono, SSet.finite_of_epi, SSet.finite_iSup_iff, SSet.finite_of_isColimit]
     match: partial
     note: >-
-      The implication from (1) to (3), in a form that says that the simplicial set is a quotient of a finitely
-      presentable coproduct of standard simplices, and the statements after the list.
+      The statements after the list, and a form of the implication from (1) to (3). It gives an epimorphism from
+      some finite and finitely presentable simplicial set. The proof takes a coproduct of standard simplices.
     checked: 2026-12-27
 
 prop:nondegenerate-product-simplices:
@@ -1417,7 +1423,8 @@ prop:nerve-faces-degeneracies:
   - decl: [CategoryTheory.nerve.δ_obj, CategoryTheory.nerve.σ_obj, CategoryTheory.nerve.δ₂_mk₂_eq, CategoryTheory.nerve.δ₀_mk₂_eq, CategoryTheory.nerve.δ₁_mk₂_eq]
     match: partial
     note: >-
-      Part (2) on objects, and in full for n = 2.
+      Part (2). The first two declarations describe the objects of faces and degeneracies. The others give the
+      faces in full for n = 2.
     checked: 2026-12-27
   - decl: [CategoryTheory.nerve.nonempty_compStruct_iff]
     match: partial

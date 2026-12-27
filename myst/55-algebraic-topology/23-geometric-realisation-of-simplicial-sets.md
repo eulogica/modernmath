@@ -43,7 +43,7 @@ $[\theta^*y,t]=[y,\theta_*(t)]$ for every monotone map $\theta\colon[m]\to[n]$, 
 :::{prf:proof}
 (1) The formula defines an affine and continuous map with the correct values at the vertices. The affine maps $(\theta\circ\eta)_*$ and $\theta_*\circ\eta_*$ agree on the vertices, so they are equal.
 
-(2) The maps $(\varphi,t)\mapsto\varphi_*(t)$ for the simplices $\varphi$ of $\Delta[n]$ are compatible with the identifications, since $(\varphi\circ\theta)_*(t)=\varphi_*(\theta_*(t))$. So they define a continuous map $a\colon|\Delta[n]|\to\Delta^n$ ({prf:ref}`prop-quotient-universal`). The map
+(2) The maps $(\varphi,t)\mapsto\varphi_*(t)$ for the simplices $\varphi$ of $\Delta[n]$ are compatible with the identifications, since $(\varphi\circ\theta)_*(t)=\varphi_*(\theta_*(t))$. So they define a continuous map $a\colon|\Delta[n]|\to\Delta^n$ ({prf:ref}`prop-sum-topology` and {prf:ref}`prop-quotient-universal`). The map
 $b\colon t\mapsto[\mathrm{id}_{[n]},t]$ is continuous, and $a\circ b$ is the identity. For a simplex $\varphi=\varphi^*(\mathrm{id}_{[n]})$ we have $[\varphi,t]=[\mathrm{id}_{[n]},\varphi_*(t)]$, so $b\circ a$ is the identity. For a monotone map $\theta\colon[m]\to[n]$ the map $|\Delta[m]|\to|\Delta[n]|$ that belongs to
 $\theta$ sends $[\mathrm{id}_{[m]},t]$ to $[\theta,t]=[\mathrm{id}_{[n]},\theta_*(t)]$, which shows that $b$ is natural.
 The map $t\mapsto t_1$ is a homeomorphism from $\Delta^1$ to $[0,1]$.
@@ -129,7 +129,7 @@ $\Delta^n_y$ of $\Delta^n$ for every $y\in J_n$, in which each point $s\in\parti
 The map $X_{n-1}\to X_n$ is injective. If $F\subseteq X_{n-1}$ is closed, then the inverse image in $Q_n$ of the image of $F$ consists of $F$ and of the sets $\varphi_y^{-1}(F)$, which are closed in $\partial\Delta^n_y$ and hence in $\Delta^n_y$. So $X_{n-1}\to X_n$ is a homeomorphism onto a closed subspace. Thus $X_n$ is obtained from $X_{n-1}$ by attaching $n$-cells in the sense of
 {prf:ref}`def-cw-decomposition`, with the characteristic maps $t\mapsto[y,t]$.
 
-By {prf:ref}`prop-simplicial-skeletal-filtration` the simplicial set $K$ is the union of its skeleta $\operatorname{sk}_nK$, that is, their colimit. So $|K|$ is the colimit of the sequence $X_{-1}\to X_0\to X_1\to\cdots$. As a set it is the union of the increasing sequence of the $X_n$, and a set $F\subseteq|K|$ is closed if and only if $F\cap X_n$ is closed in $X_n$ for every $n$. In particular a closed subset
+By {prf:ref}`prop-simplicial-skeletal-filtration` the simplicial set $K$ is the union of its skeleta $\operatorname{sk}_nK$, that is, their colimit ({prf:ref}`prop-simplicial-union-colimit`). So $|K|$ is the colimit of the sequence $X_{-1}\to X_0\to X_1\to\cdots$. As a set it is the union of the increasing sequence of the $X_n$, and a set $F\subseteq|K|$ is closed if and only if $F\cap X_n$ is closed in $X_n$ for every $n$. In particular a closed subset
 of $X_n$ is closed in $X_m$ for all $m\geq n$, and hence in $|K|$. So the $X_n$ are closed subspaces of $|K|$, and the topology of $|K|$ is coherent with them ({prf:ref}`prop-coherent-criteria`).
 
 Hence the $X_n$ form a CW decomposition of the pair $(|K|,\varnothing)$. By {prf:ref}`thm-cw-decomposition`(2) the space $|K|$ is a CW complex with the skeletons $X_n$ and with the cells and characteristic maps of the theorem. The last claim says that the cells form a partition of $|K|$ and that $\Phi_y$ is injective on the interior of $\Delta^n$.
@@ -141,7 +141,7 @@ Hence the $X_n$ form a CW decomposition of the pair $(|K|,\varnothing)$. By {prf
 Let $K$ be a simplicial set.
 
 1. If $L$ is a simplicial subset of $K$, then the map $|L|\to|K|$ is a homeomorphism onto a subcomplex. Every subcomplex of $|K|$ is the image of $|L|$ for exactly one simplicial subset $L$ of $K$.
-1. The dimension of the CW complex $|K|$ is the dimension of $K$.
+1. Let $k\geq-1$. The CW complex $|K|$ has no cells of dimension greater than $k$ if and only if $K$ has dimension at most $k$.
 1. The space $|K|$ is compact if and only if $K$ is finite.
 
 :::
@@ -154,7 +154,7 @@ $|L|$. Hence $|L|\to Y$ is a homeomorphism.
 Now let $Y$ be a subcomplex of $|K|$, and let $L$ consist of the simplices $y\in K_n$, $n\geq0$, with $[y,t]\in Y$ for all $t\in\Delta^n$. Since $[\theta^*y,t]=[y,\theta_*(t)]$, this is a simplicial subset. A nondegenerate simplex $y$ belongs to $L$ if and only if $e_y\subseteq Y$, because $Y$ is a union of cells and contains
 $\Phi_y(\Delta^n)$ if it contains $e_y$. So $Y$ is the image of $|L|$. By {prf:ref}`thm-eilenberg-zilber-lemma` a simplicial subset is determined by its nondegenerate simplices, so $L$ is unique.
 
-(2) Both dimensions are the supremum of the dimensions of the nondegenerate simplices of $K$. (3) By {prf:ref}`prop-cw-compact-subsets` the space $|K|$ is compact if and only if it has only finitely many cells.
+(2) By {prf:ref}`thm-realisation-cw-complex` the $n$-cells of $|K|$ correspond to the nondegenerate $n$-simplices of $K$. (3) By {prf:ref}`prop-cw-compact-subsets` the space $|K|$ is compact if and only if it has only finitely many cells.
 :::
 
 ## Connected components and discrete spaces
