@@ -63,7 +63,7 @@ doubles their distance.
 1. For $n\in\mathbb{N}$ we have $D^n(u)=2^nu$ for all $u\in\mathbb{T}$. The map $D^n$ is continuous, and every point of $\mathbb{T}$ has
    exactly $2^n$ preimages under $D^n$.
 1. If $d(u,v)\leq\frac14$, then $d(D(u),D(v))=2\,d(u,v)$. If $u\neq v$, then there is $n\in\mathbb{N}$ with $d(D^n(u),D^n(v))>\frac14$.
-1. For every nonempty open set $W\subseteq\mathbb{T}$ there is $n\in\mathbb{N}$ with $D^n(W)=\mathbb{T}$.
+1. For every nonempty open set $W\subseteq\mathbb{T}$ there is $n\geq1$ with $D^n(W)=\mathbb{T}$.
 :::
 
 :::{prf:proof}
@@ -75,11 +75,11 @@ The other preimages arise from one of them by adding the elements $w$ with $2^nw
 $d(2u,2v)=|2x-2y|$ by {prf:ref}`prop-circle-metric`(2). If $d(D^n(u),D^n(v))\leq\frac14$ for all $n\in\mathbb{N}$, then
 $2^nd(u,v)=d(D^n(u),D^n(v))\leq\frac14$ for all $n$, and so $u=v$.
 
-(3) The set $\pi^{-1}(W)$ is open and not empty. So it contains an interval $[a,a+2^{-n}]$ for some $n\in\mathbb{N}$, and
+(3) The set $\pi^{-1}(W)$ is open and not empty. So it contains an interval $[a,a+2^{-n}]$ for some $n\geq1$, and
 $D^n(W)\supseteq\pi([2^na,2^na+1])=\mathbb{T}$.
 :::
 
-By {prf:ref}`prop-properties-of-the-doubling-map`(3), for all nonempty open sets $W,W'\subseteq\mathbb{T}$ there is $n\in\mathbb{N}$ with
+By {prf:ref}`prop-properties-of-the-doubling-map`(3), for all nonempty open sets $W,W'\subseteq\mathbb{T}$ there is $n\geq1$ with
 $D^n(W)\cap W'\neq\varnothing$. So the action of the monoid $\mathbb{N}$ by the powers of $D$ is topologically transitive
 ({prf:ref}`def-minimal-action`). It is not minimal, because $\{0\}$ is invariant.
 
@@ -244,7 +244,9 @@ of odd order form an infinite subgroup of $\mathbb{T}$, which is dense by {prf:r
 
 In {prf:ref}`thm-periodic-points-of-the-doubling-map`(1) both words $00\cdots0$ and $11\cdots1$ of length $n$ give the fixed point $0$,
 since $k_w=2^n-1$ for the second one. This is the only coincidence. So $D$ has one periodic point of period $n$ less than the shift, which
-has $2^n$ of them ({prf:ref}`thm-periodic-sequences`).
+has $2^n$ of them ({prf:ref}`thm-periodic-sequences`). A point has the period $n$ if and only if its minimal period divides $n$
+({prf:ref}`thm-minimal-period`(1)). So $2^n-1$ is the sum of the numbers of the points with the minimal period $m$ for the divisors $m$ of
+$n$. For $m=1,2,3,4,5,6$ there are $1$, $2$, $6$, $12$, $30$, and $54$ such points.
 
 The points of even order are not periodic. But an even order is halved in every step of the orbit, until it is odd. So the orbit reaches a
 periodic point.
@@ -427,11 +429,11 @@ $\frac k{b^n}$, and there are $b^n-1$ periodic points of period $n$ for every $n
 % history
 
 In 1909 Borel studied the expansions $\sum_{n\geq1}b_nq^{-n}$ of the numbers between $0$ and $1$ in a base $q$ under two hypotheses: the
-digits are independent, and each of them takes each of its $q$ values with the probability $\frac1q$. The paper notes that these hypotheses
-are together equivalent to a single one: for every interval, the probability that the number lies in it is equal to its length (no. 8, p.
-258 of {cite}`Borel1909`). For $q=2$ this is {prf:ref}`thm-binary-expansion-and-haar-measure`. The same paper introduces the normal numbers,
-for which all words of the same length have the same relative frequency in the expansion, and states that a number is normal with the
-probability $1$ (nos. 10–13, pp. 259–261 of {cite}`Borel1909`).
+digits are independent, and each of them takes each of its $q$ values with the probability $\frac1q$. The paper states, without a proof,
+that these hypotheses are together equivalent to a single one: for every interval, the probability that the number lies in it is equal to
+its length (no. 8, p. 258 of {cite}`Borel1909`). For $q=2$ this is {prf:ref}`thm-binary-expansion-and-haar-measure`. The same paper
+introduces the normal numbers, for which all words of the same length have the same relative frequency in the expansion, and states that a
+number is normal with the probability $1$ (nos. 10–13, pp. 259–261 of {cite}`Borel1909`).
 
 In two lectures that were published in 1944 Riesz reads Borel's theorem on the decimal digits as a statement on the map that deletes the
 first digit after the point. This map is not injective, because every point has ten preimages, and it was the reason for Riesz to state the
