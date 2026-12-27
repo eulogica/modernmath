@@ -240,7 +240,8 @@ Coxeter (Introduction of {cite}`BauerSenZvengrowski2015`). Caprace and de la Har
 
 Anderson and Fuller call the isomorphism theorems Noether's isomorphism theorems (p. 46 of {cite}`AndersonFuller1992`); Knapp has the first two
 of them under the names first and second isomorphism theorem (Theorems 8.3 and 8.4 of {cite}`Knapp2016a`). The text on quotients and on
-projections follows Sections 2, 3, and 5 of their book, where endomorphisms of a left module are written on the right.
+projections follows Sections 2, 3, and 5 of the book of Anderson and Fuller, where endomorphisms of a left module are written on the
+right.
 
 % formalisation-note
 
