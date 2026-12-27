@@ -179,7 +179,7 @@ this exposition from these unreviewed sources.
 
 % formalisation-note
 
-The [four-page note](https://github.com/RayjunWang/ResearchNotes/blob/dffb14ed98100ace1fdcf03c734ef7dc3d361616/borel-edge-chromatic-number.pdf)
+The four-page note in Wang's collection {cite:p}`WangResearchNotes2026`
 has a separate Lean counterpart in Wang's BorelKernel project. See the
 [definitions](https://github.com/RayjunWang/BorelKernel/blob/935061f889f930162e328f572ac04132973ae694/BorelGraphMission/EdgeCore.lean#L21-L47),
 [three-colour lemma](https://github.com/RayjunWang/BorelKernel/blob/935061f889f930162e328f572ac04132973ae694/BorelGraphMission/EdgeLineGraph.lean#L205),
