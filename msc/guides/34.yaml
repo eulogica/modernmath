@@ -1,0 +1,146 @@
+# The reading guides of the area 34-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+34-XX:
+  title: Ordinary differential equations
+  topics: existence and uniqueness of solutions
+  description: >-
+    Ordinary differential equations in ModernMath: the Picard–Lindelöf theorem on existence
+    and uniqueness, and Grönwall's inequality.
+  about:
+    - >-
+      An ordinary differential equation prescribes the velocity of a curve at each time and at
+      each point. The
+      [Picard–Lindelöf theorem](34-ordinary-differential-equations/01-picard-lindelof) says
+      when there is exactly one solution with a given starting point, and
+      [Grönwall's inequality](34-ordinary-differential-equations/02-gronwall) bounds a
+      solution whose velocity grows at most linearly with its size.
+34Axx:
+  title: General theory for ordinary differential equations
+  topics: the Picard–Lindelöf theorem and Grönwall's inequality
+  description: >-
+    The general theory of ordinary differential equations: the Picard–Lindelöf theorem on
+    integral curves, and Grönwall's inequality.
+  about:
+    - >-
+      An [integral curve](34-ordinary-differential-equations/01-picard-lindelof) of a
+      time-dependent vector field is a curve whose velocity at each time is the value of the
+      field at that time and at that point of the curve.
+      [Grönwall's inequality](34-ordinary-differential-equations/02-gronwall) bounds a curve
+      whose derivative grows at most linearly with its norm.
+    - >-
+      This sub-area is also for explicit solutions, linear and nonlinear systems, generalized,
+      fractional, implicit, discontinuous, and impulsive equations, hybrid systems, inverse
+      problems, and differential inclusions.
+34Bxx:
+  title: Boundary value problems for ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Boundary value problems for ordinary differential equations: the sub-area 34Bxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for boundary value problems for ordinary differential equations: linear
+      and nonlinear problems, eigenvalue problems, Sturm–Liouville and Weyl theory, Green's
+      functions, and problems on graphs.
+34Cxx:
+  title: Qualitative theory for ordinary differential equations
+  topics: limit cycles, oscillation, bifurcation, and invariant manifolds
+  description: >-
+    Limit cycles, oscillation, periodic solutions, bifurcation, and chaos: the sub-area 34Cxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the qualitative theory of ordinary differential equations: singular
+      points and limit cycles, oscillation, periodic solutions, normal forms, bifurcation,
+      chaotic systems, averaging, and invariant manifolds.
+34Dxx:
+  title: Stability theory for ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Stability theory for ordinary differential equations: the sub-area 34Dxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the stability of ordinary differential equations: asymptotic
+      properties, Lyapunov exponents, dichotomies, perturbations, structural stability, and
+      attractors.
+34Exx:
+  title: Asymptotic theory for ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Asymptotic theory for ordinary differential equations: the sub-area 34Exx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the asymptotic theory of ordinary differential equations:
+      asymptotic expansions, perturbations, multiple scales, canard solutions, and turning
+      points.
+34Fxx:
+  title: Ordinary differential equations and systems with randomness
+  topics: MSC2020 subjects
+  description: >-
+    Ordinary differential equations with randomness, their bifurcations, and resonance: the
+    sub-area 34Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for ordinary differential equations with randomness, their
+      bifurcations, and resonance.
+34Gxx:
+  title: Differential equations in abstract spaces
+  topics: MSC2020 subjects
+  description: >-
+    Differential equations in abstract spaces: linear and nonlinear equations, and evolution
+    inclusions: the sub-area 34Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for differential equations in abstract spaces: linear and nonlinear
+      equations, and evolution inclusions.
+34Hxx:
+  title: Control problems involving ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    The control of ordinary differential equations: control of chaos and of bifurcations, and
+    stabilization: the sub-area 34Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the control of ordinary differential equations: control of chaos
+      and of bifurcations, and stabilization.
+34Kxx:
+  title: Functional-differential equations (including equations with delayed, advanced or state-dependent argument)
+  topics: delay equations and functional-differential equations
+  description: >-
+    Functional-differential equations (including equations with delayed, advanced or
+    state-dependent argument): the sub-area 34Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for functional-differential equations, among them equations with a
+      delay: general theory, stability, oscillation, periodic solutions, bifurcation, and
+      control.
+34Lxx:
+  title: Ordinary differential operators
+  topics: MSC2020 subjects
+  description: >-
+    Ordinary differential operators: the sub-area 34Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for ordinary differential operators: spectral theory, eigenvalues and
+      eigenfunctions, scattering, and particular operators such as Schrödinger and Dirac
+      operators.
+34Mxx:
+  title: Ordinary differential equations in the complex domain
+  topics: MSC2020 subjects
+  description: >-
+    Ordinary differential equations in the complex domain: the sub-area 34Mxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for ordinary differential equations in the complex domain: meromorphic
+      solutions, singularities and monodromy, Stokes phenomena, the Riemann–Hilbert problem,
+      and Painlevé equations.
+34Nxx:
+  title: Dynamic equations on time scales or measure chains
+  topics: MSC2020 subjects
+  description: >-
+    Dynamic equations on time scales: the sub-area 34Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for dynamic equations on time scales.

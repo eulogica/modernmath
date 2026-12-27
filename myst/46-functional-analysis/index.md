@@ -5,212 +5,61 @@ description: "Functional analysis, including Banach and Hilbert spaces, Banach a
 (sec-about-functional-analysis)=
 # Functional analysis
 
-This area of [ModernMath](#sec-modernmath) is the area 46-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the fundamentals of the
-theory of Banach spaces and some of the main classes of Banach spaces, Hilbert
-spaces, and the fundamentals of the theory of Banach algebras, C\*-algebras,
-and von Neumann algebras. Permanent tags assigned in this area begin with H; items that
-already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 46-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/46-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with H; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/46-XX/) shows the area with its
-sub-areas and subjects. *46Axx Topological linear spaces and related structures* treats
-[the Hahn–Banach theorem in its analytic and geometric
-forms](#sec-hahn-banach),
-[the uniform boundedness principle, the open mapping and closed graph theorems,
-and complemented subspaces](#sec-baire-principles),
-seminorms and locally convex spaces ([](#sec-locally-convex-spaces)), bounded sets in
-topological vector spaces ([](#sec-bounded-sets)), [bornologies on sets and groups](#sec-bornologies), the duality of locally convex spaces, with
-the separation theorems, polars, and the bipolar theorem ([](#sec-dual-pairs)), barrelled spaces,
-the Banach–Steinhaus theorem, and the topologies on spaces of operators
-([](#sec-barrelled-spaces)), [the Krein–Milman theorem](#sec-extreme-points),
-[Choquet theory, with integral representations and simplices](#sec-choquet-theory),
-[the boundary measures of function spaces without constants](#sec-boundary-measures), and
-[simplicial function spaces and their dilations](#sec-simplicial-function-spaces). *46Bxx Normed
-linear spaces and Banach spaces; Banach lattices* introduces
-[normed spaces, bounded operators, quotients, and direct sums](#sec-normed-spaces),
-[the classical sequence and function spaces](#sec-classical-spaces), and
-[finite-dimensional spaces and Riesz's lemma](#sec-finite-dimension). It treats
-[the duals of the classical spaces and adjoint operators](#sec-duality),
-[the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem,
-and the Krein–Šmulian theorem](#sec-weak-topologies),
-[the weak-star derived sets of subspaces and convex sets](#sec-weak-star-derived-sets),
-[reflexivity, with the Eberlein–Šmulian theorem and James's theorem](#sec-reflexivity), and
-[separable spaces and universal spaces](#sec-separability); then
-[Schauder bases and basic sequences and a separable space without a
-basis](#sec-schauder-bases),
-[unconditional bases and the James space](#sec-unconditional-bases),
-[the subspaces and complemented subspaces of $c_0$ and
-$\ell^p$](#sec-sequence-spaces-structure),
-[the sums of a family of normed spaces for an exponent $p$](#sec-sums-normed-spaces), with
-[the operators between them](#sec-operators-sums) and
-[the case of finitely many spaces](#sec-finite-products-lp-norms),
-[the projective norm on tensor products](#sec-projective-tensor-norm),
-and
-[Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
-spaces](#sec-subspace-structure);
-and finally classes of Banach spaces:
-[uniformly convex and uniformly smooth spaces and the Milman–Pettis
-theorem](#sec-uniform-convexity),
-[superreflexivity and Enflo's renorming theorem](#sec-superreflexivity),
-[Rademacher type and cotype and $K$-convexity, with $K$-convexity under finite cotype of a space
-and of its dual and polynomial bounds for the norm of the Rademacher
-projection](#sec-type-cotype-k-convexity),
-[weakly compactly generated and weakly Lindelöf determined spaces and the
-Amir–Lindenstrauss theorem](#sec-wcg-wld),
-[Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
-[the standard Borel space of separable Banach spaces](#sec-banach-descriptive), with the
-complexity of isomorphism and of linear isometry,
-[ideal Schauder bases, the Borel classes of their critical ideals, and the covering widths that
-decide the P-property](#sec-ideal-schauder-bases),
-[the trichotomy for the Borel classes of critical ideals](#sec-borel-complexity-critical-ideals),
-[ordered Banach spaces, normal cones, the sequential Dini property, and Lipschitz
-decompositions](#sec-ordered-banach-spaces),
-[Banach lattices, Kakutani's representation theorem, order continuous norms,
-$p$-convexity, and eigenvectors of positive contractions](#sec-banach-lattices),
-[free Banach lattices, their norms for classes defined by homogeneous
-inequalities, and nonisomorphic spaces with isomorphic free
-lattices](#sec-free-banach-lattices),
-and
-[projective and semiprojective Banach lattices, which are defined by liftings of lattice
-homomorphisms](#sec-projective-banach-lattices).
-*46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
-[Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
-[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels), the [spaces
-$L^p(\mu)$ with Hölder's inequality and Minkowski's inequality](#sec-lebesgue-spaces) and their [dense
-subspaces](#sec-dense-subspaces-lebesgue-spaces), and
-[Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives, with their
-embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
-[spaces of continuous functions](#sec-morrey-inequality) and the
-[borderline case](#sec-trudinger-inequality) between them, their
-[extension from Lipschitz domains](#sec-sobolev-lipschitz-domains), their
-[traces on the boundary](#sec-traces-sobolev-functions), the
-[spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
-their [embeddings](#sec-sobolev-embeddings-higher-order), the
-[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
-[difference quotients](#sec-difference-quotients), their
-[truncations](#sec-truncations-sobolev-functions), and the
-Sobolev spaces of fractional order, which are defined by
-[the differences of a function](#sec-fractional-sobolev-spaces) or by
-[its Fourier transform](#sec-bessel-potential-spaces). It also treats
-[Hölder spaces and Campanato's theorem](#sec-holder-spaces). For functions with values in a Banach space it
-treats [the Bochner integral](#sec-bochner-integral),
-[weak derivatives with respect to the time](#sec-weak-time-derivatives), and
-[the Aubin–Lions lemma](#sec-aubin-lions).
-*46Fxx Distributions, generalized functions, distribution spaces* treats
-[the spaces of test functions](#sec-test-functions), [distributions](#sec-distributions) and
-[their supports](#sec-supports-of-distributions),
-[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions),
-[the regularisation of distributions, their tensor products, and the Schwartz kernel theorem](#sec-schwartz-kernel-theorem),
-and [the structure of tempered distributions](#sec-structure-tempered-distributions).
-*46Gxx Measures, integration, derivative, holomorphy (all
-involving infinite-dimensional spaces)* treats
-[the derivatives of
-bi-Lipschitz maps and the complexity
-of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives).
-It continues with [bounded multilinear maps](#sec-bounded-multilinear-maps),
-[their currying](#sec-multilinear-currying) and [derivatives](#sec-derivatives-multilinear-maps), and
-[bounded alternating maps](#sec-bounded-alternating-maps).
-*46Hxx Topological algebras, normed rings and algebras, Banach algebras* treats
-[Banach algebras and the spectrum](#sec-banach-algebras). It continues with
-[spectra in algebras over a field](#sec-spectra-in-algebras),
-[algebras without unit](#sec-unitisation-quasi-spectrum),
-[ideals and characters](#sec-ideals-characters-banach-algebras),
-[the Gelfand radius and the resolvent](#sec-gelfand-radius),
-[spectra in closed subalgebras](#sec-spectra-closed-subalgebras),
-[the exponential function](#sec-exponential-banach-algebras), and
-[the Gelfand–Mazur theorem on normed division algebras](#sec-gelfand-mazur).
-*46Lxx Selfadjoint operator algebras
-(C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
-[the C\*-identity](#sec-cstar-algebras) through
-[commutative C\*-algebras and the functional calculus](#sec-commutative) and
-[positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and to
-[hereditary subalgebras, $\sigma$-unital algebras, and the comparison of
-projections and positive elements](#sec-hereditary-subalgebras). Five pages treat
-[the unitary group](#sec-unitary-group-cstar),
-[projections and the extreme points of the unit ball](#sec-projections-extreme-points),
-[Hilbert C\*-modules](#sec-hilbert-cstar-modules),
-[matrices over a C\*-algebra](#sec-matrices-over-cstar-algebras), and
-[the products and direct sums of families of C\*-algebras](#sec-products-cstar-algebras). The sub-area then treats [von Neumann algebras and the density theorems](#sec-von-neumann),
-[irreducible representations](#sec-representations), and
-[states and the Gelfand–Naimark theorem](#sec-states). The theory of von Neumann algebras
-continues with [the spectral theorem and the Borel functional
-calculus](#sec-spectral-theorem),
-[normal elements of C\*-algebras and commutation](#sec-normal-elements),
-the continuous functional calculus in more detail, with [its rules](#sec-rules-functional-calculus),
-[its continuity](#sec-continuity-functional-calculus),
-[powers and logarithms](#sec-powers-logarithms-cstar), and
-[the relation between order and norm](#sec-order-norm-cstar),
-[normal functionals and the
-predual
-([](#sec-normal-functionals)), the characterisation of
-W*-algebras and the enveloping von Neumann algebra of a C\*-algebra](#sec-w-star-algebras),
-[abelian von Neumann algebras](#sec-abelian-von-neumann),
-[the comparison of
-projections](#sec-comparison-projections),
-[the type
-classification](#sec-type-classification),
-[tensor products](#sec-von-neumann-tensor-products),
-[algebras of type I](#sec-type-i-von-neumann),
-[traces and Dixmier's
-approximation theorem](#sec-traces-von-neumann), and
-[examples of factors, among
-them the hyperfinite factor of type II$_1$](#sec-factors). The
-pages then treat [compact operators](#sec-compact-operators),
-[symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
-[AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
-[completely positive maps](#sec-completely-positive),
-[positive linear maps and their norms](#sec-positive-linear-maps),
-[the dilations and the multiplicative domain of a completely positive map](#sec-dilations-completely-positive),
-[completely bounded maps](#sec-completely-bounded-maps),
-[complemented submodules and tensor products of Hilbert modules](#sec-complemented-submodules-tensor-products),
-projections and the group $K_0$ of a C\*-algebra ([](#sec-projections-k-zero)),
-exactness, inductive limits, and order in $K_0$ ([](#sec-limits-order-k-zero)), [tensor products](#sec-tensor-products),
-and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
-C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
-to [the Pedersen ideal and prime and simple
-C\*-algebras](#sec-dense-ideals-prime-simple), to
-[C\*-algebras of type I and
-Glimm's theorem](#sec-type-i-cstar-algebras), to
-[crossed products by actions of
-locally compact groups](#sec-crossed-products), and to the
-classical results on derivations and automorphisms ([](#sec-derivations-automorphisms)). The
-ideals of the corona and multiplier algebras of simple AF algebras are studied with traces
-([](#sec-corona-ideals)). Two further pages treat the derivation length and automorphism
-length of separable unital C*-algebras ([](#sec-derivation-automorphism-length)) and their
-dependence on the primitive ideal space ([](#sec-lengths-primitive-ideal-space)). Cartan pairs
-and their model by twisted groupoids ([](#sec-cartan-pairs)), with normaliser correction for
-them ([](#sec-normaliser-correction-cartan-pairs)), lead to the relative lengths of a
-Cartan pair, which grade its derivations and automorphisms that preserve the diagonal
-([](#sec-relative-lengths-cartan-pairs)), and to its dynamical length, which compares the
-cohomological lengths of its Weyl groupoid with these lengths
-([](#sec-dynamical-length-cartan-pairs)). Fell algebras, subhomogeneous and scattered
-C*-algebras, and the standard diagonals of AF algebras ([](#sec-fell-algebras)) lead to the
-dynamical spectra of AF algebras, which already contain every dynamical length of a separable
-unital C*-algebra, and of scattered algebras ([](#sec-dynamical-spectra-af)), and to the AF
-algebras whose lengths are fractional ([](#sec-fractional-dynamical-lengths-af)). The
-subhomogeneous von Neumann algebras are also those whose self-adjoint normal functionals are differences of
-positive ones in a Lipschitz way ([](#sec-positive-decompositions-preduals)). The next page
-treats the C*-algebras and factors that are not isomorphic to their opposite algebras
-([](#sec-opposite-algebras)), with a simple nuclear example generated by uncountably many
-unitaries. The page after it describes AF algebras, their ideals, their type, and their
-$K_0$-groups by the paths in directed graphs ([](#sec-graph-models-af)). The structure of
-homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra, and
-Morita equivalence ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
-preliminary algebras ([](#sec-spectral-ranks)), and to their joint classification with the
-automorphism length ([](#sec-dynamical-lengths-preliminary-algebras)). Matrix bundles and their classification by nonabelian Čech
-cohomology, prestacks and stacks, and the primitive ideal space of an extension
-([](#sec-matrix-bundles)) lead to the exact classification of the separable preliminary algebras
-with a prescribed weighted spectrum, by recursion along a canonical filtration and by admissible
-descent ([](#sec-recursive-classification)). For the group C*-algebras of Moore groups the Fell
-and Pedersen ranks are determined in the area Topological groups, Lie groups
-([](#sec-ranks-moore-groups)). The last page of the sub-area measures the
-[classification of separable operator algebras](#sec-operator-algebra-classification) by Borel
-reducibility: AF algebras are classified by countable structures, simple nuclear C\*-algebras
-are not, and isomorphism of separable C\*-algebras is a complete orbit equivalence relation. *46Mxx Methods of category theory in functional analysis*
-treats [chain complexes of normed spaces](#sec-normed-chain-complexes), the seminorm on their homology, and their bounded
-cohomology, with applications to the [bounded cohomology of groups](#sec-bounded-cohomology-of-groups) in the area
-Group theory and generalizations.
+* [46Axx Topological linear spaces and related structures](https://modernmath.com/msc/46Axx/):
+  the Hahn–Banach theorem, the uniform boundedness principle, and the open mapping
+  theorem, locally convex spaces with their duality, barrelled spaces, bounded sets and
+  bornologies, the Krein–Milman theorem, and Choquet theory.
+* [46Bxx Normed linear spaces and Banach spaces; Banach lattices](https://modernmath.com/msc/46Bxx/):
+  normed and Banach spaces, dual spaces, weak topologies, and reflexivity, Schauder
+  bases, the classical spaces, the structure of subspaces, uniform convexity, type and
+  cotype, Asplund spaces and the Radon–Nikodým property, nonseparable spaces, tensor
+  norms, and Banach lattices.
+* [46Cxx Inner product spaces and their generalizations, Hilbert spaces](https://modernmath.com/msc/46Cxx/):
+  Hilbert spaces, and finite-dimensional inner product spaces.
+* [46Exx Linear function spaces and their duals](https://modernmath.com/msc/46Exx/):
+  Lebesgue spaces, Hölder spaces, reproducing kernel Hilbert spaces, Sobolev spaces with
+  their inequalities, embeddings, traces, and spaces of higher and fractional order, and
+  the Bochner integral with functions of time.
+* [46Fxx Distributions, generalized functions, distribution spaces](https://modernmath.com/msc/46Fxx/):
+  test functions, distributions with their supports, the Schwartz kernel theorem, and
+  the Fourier transform with tempered distributions.
+* [46Gxx Measures, integration, derivative, holomorphy (all involving infinite-dimensional spaces)](https://modernmath.com/msc/46Gxx/):
+  bounded multilinear and alternating maps, currying, the derivatives of multilinear
+  maps, and the derivatives of bi-Lipschitz maps.
+* [46Hxx Topological algebras, normed rings and algebras, Banach algebras](https://modernmath.com/msc/46Hxx/):
+  Banach algebras and the spectrum, spectra in algebras over a field, unitisation, the
+  spectral radius and the resolvent, ideals and characters, spectra in closed
+  subalgebras, the Gelfand–Mazur theorem, and the exponential function.
+* [46Jxx Commutative Banach algebras and commutative topological algebras](https://modernmath.com/msc/46Jxx/):
+  function algebras, algebras of differentiable and analytic functions, ideals,
+  representations, and radical algebras.
+* [46Kxx Topological (rings and) algebras with an involution](https://modernmath.com/msc/46Kxx/):
+  general theory, representations, Hilbert algebras, and nonselfadjoint subalgebras.
+* [46Lxx Selfadjoint operator algebras ($C^*$-algebras, von Neumann ($W^*$-) algebras, etc.)](https://modernmath.com/msc/46Lxx/):
+  C\*-algebras with their functional calculus, positive elements, ideals,
+  representations, states, and tensor products, completely positive maps, Hilbert
+  modules, von Neumann algebras with their types and factors, AF algebras, crossed
+  products, Cartan pairs, derivations and automorphisms with their lengths, and the
+  group $K_0$.
+* [46Mxx Methods of category theory in functional analysis](https://modernmath.com/msc/46Mxx/):
+  normed chain complexes.
+* [46Nxx Miscellaneous applications of functional analysis](https://modernmath.com/msc/46Nxx/):
+  applications of functional analysis in optimization, differential and integral
+  equations, probability theory, numerical analysis, quantum and statistical physics,
+  and biology.
+* [46Sxx Other (nonclassical) types of functional analysis](https://modernmath.com/msc/46Sxx/):
+  quaternionic, non-Archimedean, nonstandard, constructive, and fuzzy functional
+  analysis, and analysis on superspaces.
+* [46Txx Nonlinear functional analysis](https://modernmath.com/msc/46Txx/):
+  infinite-dimensional manifolds and manifolds of mappings, measures and integrals on
+  manifolds, and differentiable and holomorphic maps.
 
 The pages on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

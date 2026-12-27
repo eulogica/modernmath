@@ -1,0 +1,157 @@
+# The reading guides of the area 28-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+28-XX:
+  title: Measure and integration
+  topics: measures, integrals, and invariant measures
+  description: >-
+    An introduction to measure theory: measures, the Lebesgue integral, product measures, the
+    Radon–Nikodym theorem, Haar and Hausdorff measures.
+  about:
+    - >-
+      A [measure](28-measure-and-integration/01-measures-and-extension) assigns to each set of
+      a sigma-algebra a size, so that the size of a countable disjoint union is the sum of the
+      sizes of its parts. A measure leads to the
+      [Lebesgue integral](28-measure-and-integration/07-lebesgue-integral), first of functions
+      with finitely many values, and then of
+      [integrable functions](28-measure-and-integration/08-integrable-functions), and
+      [Fubini's theorem](28-measure-and-integration/10-product-measures) computes integrals
+      over a product by integrating twice.
+    - >-
+      By the [Radon–Nikodym theorem](28-measure-and-integration/18-radon-nikodym-theorem) a
+      measure that vanishes on the null sets of another one is given by a density. On a
+      locally compact space the positive functionals on the continuous functions with compact
+      support are [integrals](28-measure-and-integration/22-riesz-markov-kakutani), and every
+      locally compact group has a [Haar measure](28-measure-and-integration/23-haar-measure),
+      which translations preserve.
+28Axx:
+  title: Classical measure theory
+  topics: measures, the Lebesgue integral, and product measures
+  description: >-
+    Classical measure theory: extension of measures, the Lebesgue integral, Fubini's theorem,
+    densities, and weak convergence, and where to start.
+  about:
+    - >-
+      A [measure](28-measure-and-integration/01-measures-and-extension) is defined on a
+      sigma-algebra of subsets of a space, and it is often obtained by
+      [extension from a ring of sets](28-measure-and-integration/03-contents-on-rings-of-sets).
+      The [Lebesgue integral](28-measure-and-integration/07-lebesgue-integral) of a
+      nonnegative function is the supremum of the integrals of the functions with finitely
+      many values below it, and a function is
+      [integrable](28-measure-and-integration/08-integrable-functions) if its absolute value
+      has a finite integral.
+    - >-
+      The [product](28-measure-and-integration/10-product-measures) of two measures measures
+      sets by the integral of the sizes of their sections. The
+      [Lebesgue decomposition](28-measure-and-integration/18-radon-nikodym-theorem) splits a
+      measure into a part that has a density with respect to another measure and a part that
+      is singular to it. Measures on a topological space
+      [converge weakly](28-measure-and-integration/29-weak-convergence-of-measures) if the
+      integrals of all bounded continuous functions converge, and by
+      [Prokhorov's theorem](28-measure-and-integration/30-tight-sets-of-measures) tight sets
+      of probability measures are relatively compact.
+  start:
+    - heading: Measures
+      entries:
+        - entry: 28-measure-and-integration/01-measures-and-extension
+          text: Measures and their extension
+          about: Sigma-algebras, measures, and outer measures.
+        - entry: 28-measure-and-integration/04-null-sets
+          text: Null sets
+          about: What can be disregarded.
+        - entry: 28-measure-and-integration/05-operations-on-measures
+          text: Operations on measures
+          about: Images, restrictions, and sums.
+        - entry: 28-measure-and-integration/17-signed-and-complex-measures
+          text: Signed and complex measures
+          about: Measures that take negative or complex values.
+    - heading: The integral
+      entries:
+        - entry: 28-measure-and-integration/07-lebesgue-integral
+          text: The Lebesgue integral
+          about: From simple functions to measurable functions.
+        - entry: 28-measure-and-integration/08-integrable-functions
+          text: Integrable functions
+          about: Functions with real and complex values.
+        - entry: 28-measure-and-integration/10-product-measures
+          text: Product measures
+          about: Fubini's theorem.
+        - entry: 28-measure-and-integration/18-radon-nikodym-theorem
+          text: The Radon–Nikodym theorem
+          about: Which measures have a density.
+    - heading: Convergence and geometry
+      entries:
+        - entry: 28-measure-and-integration/14-convergence-in-measure
+          text: Convergence in measure
+          about: How it compares with convergence almost everywhere.
+        - entry: 28-measure-and-integration/29-weak-convergence-of-measures
+          text: Weak convergence of measures
+          about: Convergence tested on continuous functions.
+        - entry: 28-measure-and-integration/25-hausdorff-measures
+          text: Hausdorff measures
+          about: Lengths, areas, and dimensions that need not be integers.
+28Bxx:
+  title: Set functions, measures and integrals with values in abstract spaces
+  topics: vector measures
+  description: >-
+    Measures with values in abstract spaces: operators on integrable functions, vector
+    measures in Banach spaces, and integration with respect to them.
+  about:
+    - >-
+      A [vector measure](28-measure-and-integration/19-vector-measures) is a countably
+      additive function on a sigma-algebra with values in a Banach space. The
+      [integral](28-measure-and-integration/20-integrals-for-vector-measures) with respect to
+      it extends the integral with respect to a measure, and the function and the measure may
+      both have values in Banach spaces.
+      [Operators on integrable functions](28-measure-and-integration/12-operators-on-integrable-functions)
+      are obtained in the same way, from the images of the simple functions.
+    - >-
+      This sub-area is also for measures and integrals with values in groups, semigroups, and
+      ordered spaces, for set-valued measures, and for measurable selections.
+28Cxx:
+  title: Set functions and measures on spaces with additional structure
+  topics: regular measures and Haar measure
+  description: >-
+    Measures on topological spaces and groups: regular measures, the Riesz–Markov–Kakutani
+    theorem, Haar measure, and the modular function.
+  about:
+    - >-
+      A measure on a topological space is
+      [regular](28-measure-and-integration/21-regular-measures) if the measure of a set can be
+      computed from the outside by open sets and from the inside by compact sets. By the
+      [Riesz–Markov–Kakutani theorem](28-measure-and-integration/22-riesz-markov-kakutani) the
+      positive linear functionals on the continuous functions with compact support on a
+      locally compact Hausdorff space are the integrals with respect to such measures.
+    - >-
+      Every locally compact group has a
+      [Haar measure](28-measure-and-integration/23-haar-measure), a regular measure that is
+      invariant under translations from one side and is not zero. The
+      [modular function](28-measure-and-integration/34-modular-function-and-lattices) says how
+      translations from the other side change it. There are invariant measures also on
+      [measurable groups](28-measure-and-integration/33-measurable-groups).
+    - >-
+      This sub-area is also for measures and integrals in infinite-dimensional spaces.
+28Dxx:
+  title: Measure-theoretic ergodic theory
+  topics: invariant measures and fundamental domains
+  description: >-
+    Measure-theoretic ergodic theory in ModernMath: invariant measures of group actions and
+    their fundamental domains.
+  about:
+    - >-
+      A measure on a space on which a group acts is
+      [invariant](28-measure-and-integration/32-measurable-fundamental-domains) if every
+      element of the group preserves it. A fundamental domain contains one point of almost
+      every orbit.
+    - >-
+      This sub-area is for measure-preserving transformations, flows, and group actions, and
+      for entropy and other invariants. The area [Dynamical systems and ergodic theory](37-XX)
+      has pages on ergodic theory too.
+28Exx:
+  title: Miscellaneous topics in measure theory
+  topics: MSC2020 subjects
+  description: >-
+    Other topics in measure theory: nonstandard and fuzzy measure theory, and connections with
+    logic and set theory: the sub-area 28Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other topics in measure theory: nonstandard and fuzzy measure
+      theory, and connections with logic and set theory.

@@ -5,13 +5,39 @@ description: "Computer science, the area 68-XX of MSC2020 in ModernMath: its sub
 (sec-about-computer-science)=
 # Computer science
 
-This area of [ModernMath](#sec-modernmath) is the area 68-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZF.
+This area of [ModernMath](#sec-modernmath) is the area 68-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/68-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZF.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/68-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
+* [68Mxx Computer system organization](https://modernmath.com/msc/68Mxx/): architecture,
+  networks and protocols, distributed systems, fault tolerance, performance, and
+  security.
+* [68Nxx Theory of software](https://modernmath.com/msc/68Nxx/): programming languages,
+  logic and functional programming, compilers, operating systems, and software
+  engineering.
+* [68Pxx Theory of data](https://modernmath.com/msc/68Pxx/): data structures, searching
+  and sorting, databases, information retrieval, encryption, privacy, and coding.
+* [68Qxx Theory of computing](https://modernmath.com/msc/68Qxx/): models of computation,
+  circuits, complexity classes, quantum computing, algorithmic information theory,
+  formal languages and automata, semantics, verification, and concurrency.
+* [68Rxx Discrete mathematics in relation to computer science](https://modernmath.com/msc/68Rxx/):
+  combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
+* [68Txx Artificial intelligence](https://modernmath.com/msc/68Txx/): learning, neural
+  networks, pattern recognition, problem solving, knowledge representation, reasoning
+  under uncertainty, robotics, machine vision, and natural language processing.
+* [68Uxx Computing methodologies and applications](https://modernmath.com/msc/68Uxx/):
+  digital topology, computer graphics, computational geometry, computer-aided design,
+  and the processing of images and texts.
+* [68Vxx Computer science support for mathematical research and practice](https://modernmath.com/msc/68Vxx/):
+  computer-assisted proofs, theorem provers, the formalization of mathematics,
+  mathematical knowledge management, and digital libraries.
+* [68Wxx Algorithms in computer science](https://modernmath.com/msc/68Wxx/): parallel,
+  distributed, randomized, approximation, and online algorithms, symbolic computation,
+  algorithms on strings, and the analysis of algorithms.
+
+The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
 
 ```{toctree}

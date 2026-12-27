@@ -1,0 +1,214 @@
+# The reading guides of the area 47-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+47-XX:
+  title: Operator theory
+  topics: compact, trace-class, and unbounded operators, and semigroups
+  description: >-
+    An introduction to operator theory: invertible, Fredholm, compact, and trace-class
+    operators, unbounded operators, and semigroups of operators.
+  about:
+    - >-
+      Operator theory studies the linear operators between Banach spaces, one at a time or in
+      families. A [compact operator](47-operator-theory/03-compact-operators) maps the unit
+      ball onto a relatively compact set, and a
+      [Fredholm operator](47-operator-theory/02-fredholm-operators) is invertible up to finite
+      dimensions. Operators on a
+      [Hilbert space](47-operator-theory/04-hilbert-space-operators) have adjoints, with which
+      self-adjoint, unitary, and normal operators are defined.
+    - >-
+      The operators of differential equations are often
+      [unbounded](47-operator-theory/05-unbounded-operators). They generate
+      [strongly continuous semigroups](47-operator-theory/08-strongly-continuous-semigroups)
+      of bounded operators, which solve the
+      [abstract Cauchy problem](47-operator-theory/11-abstract-cauchy-problem) \(u'=Au\) with
+      a given starting value.
+47Axx:
+  title: General theory of linear operators
+  topics: invertible and Fredholm operators
+  description: >-
+    Linear operators in general: invertible operators, Fredholm operators and their index,
+    tensor products, and operator monotone functions.
+  about:
+    - >-
+      An operator between Banach spaces is
+      [invertible](47-operator-theory/01-invertible-operators) exactly when it is bijective.
+      It is a [Fredholm operator](47-operator-theory/02-fredholm-operators) if its kernel is
+      finite-dimensional and its range has finite codimension, and the difference of these
+      numbers is its index.
+    - >-
+      The [tensor product](47-operator-theory/06-tensor-products-operators) of two Hilbert
+      spaces is a Hilbert space on which the tensor products of operators act. A function is
+      [operator monotone](47-operator-theory/07-operator-monotone-functions) if, applied to
+      self-adjoint operators, it preserves their order; not every increasing function does.
+    - >-
+      This sub-area is also for the spectrum and the numerical range, invariant subspaces,
+      dilations, hypercyclic operators, scattering, perturbation theory, functional calculus,
+      and operator inequalities.
+47Bxx:
+  title: Special classes of linear operators
+  topics: compact, Hilbert–Schmidt, and trace-class operators
+  description: >-
+    Classes of operators: compact, Hilbert–Schmidt, and trace-class operators, Schatten
+    classes, and unbounded operators, and where to start.
+  about:
+    - >-
+      The [compact operators](47-operator-theory/03-compact-operators) are the operators that
+      behave most like matrices: for a compact operator \(K\) on a Banach space the equation
+      \(x-Kx=y\) obeys the Fredholm alternative. The
+      [approximation numbers](47-operator-theory/13-approximation-numbers) of an operator
+      measure how well operators of small rank approximate it.
+    - >-
+      Between Hilbert spaces these numbers are the singular values, and conditions on their
+      decay define the [trace-class operators](47-operator-theory/15-trace-class-operators),
+      the [Hilbert–Schmidt operators](47-operator-theory/14-hilbert-schmidt-operators), and
+      the other [Schatten classes](47-operator-theory/16-schatten-classes). On Banach spaces
+      they are replaced by
+      [operator ideals](47-operator-theory/17-operator-ideals-banach-spaces), such as that of
+      the nuclear operators. A partially defined, or
+      [unbounded](47-operator-theory/05-unbounded-operators), operator is given on a subspace,
+      its domain.
+    - >-
+      This sub-area is also for normal and subnormal operators, composition operators,
+      Toeplitz and Hankel operators, Jacobi operators, and other particular classes.
+  start:
+    - heading: Operators on Hilbert spaces
+      entries:
+        - entry: 47-operator-theory/04-hilbert-space-operators
+          text: Operators on Hilbert spaces
+          about: Adjoints, and self-adjoint, unitary, and normal operators.
+        - entry: 47-operator-theory/05-unbounded-operators
+          text: Unbounded operators
+          about: Operators that are defined on a subspace.
+    - heading: Compact operators and ideals
+      entries:
+        - entry: 47-operator-theory/03-compact-operators
+          text: Compact operators
+          about: The Fredholm alternative.
+        - entry: 47-operator-theory/14-hilbert-schmidt-operators
+          text: Hilbert–Schmidt operators
+          about: Square summable matrices.
+        - entry: 47-operator-theory/15-trace-class-operators
+          text: Trace-class operators
+          about: The operators that have a trace.
+        - entry: 47-operator-theory/16-schatten-classes
+          text: Schatten classes
+          about: Singular values that are summable to a power.
+47Cxx:
+  title: Individual linear operators as elements of algebraic systems
+  topics: MSC2020 subjects
+  description: >-
+    Individual linear operators as elements of algebraic systems: the sub-area 47Cxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for linear operators as elements of algebras, of algebras with
+      involution, and of C*-algebras and von Neumann algebras.
+47Dxx:
+  title: Groups and semigroups of linear operators, their generalizations and applications
+  topics: strongly continuous semigroups and their generators
+  description: >-
+    Semigroups of operators: strongly continuous semigroups, generators, the Hille–Yosida
+    theorem, the abstract Cauchy problem, and unitary groups.
+  about:
+    - >-
+      A [strongly continuous semigroup](47-operator-theory/08-strongly-continuous-semigroups)
+      is a family of bounded operators \(S(t)\) on a Banach space, for \(t\geq0\), with
+      \(S(0)=I\) and \(S(s+t)=S(s)S(t)\), which depends continuously on \(t\) at every vector.
+      Its [generator](47-operator-theory/09-semigroup-generators) is its derivative at \(0\),
+      a partially defined operator.
+    - >-
+      The [Hille–Yosida theorem](47-operator-theory/10-generation-of-semigroups) characterises
+      the generators of these semigroups, and the orbits of the semigroup solve the
+      [abstract Cauchy problem](47-operator-theory/11-abstract-cauchy-problem). The
+      [one-parameter groups](47-operator-theory/12-one-parameter-operator-groups) are the
+      families that are defined for all real \(t\). The pages build on each other in this
+      order.
+    - >-
+      This sub-area is also for Markov and Schrödinger semigroups, cosine functions, and
+      integrated and regularized semigroups.
+47Exx:
+  title: Ordinary differential operators
+  topics: MSC2020 subjects
+  description: >-
+    Ordinary differential operators and functional-differential operators: the sub-area 47Exx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for ordinary differential operators and functional-differential
+      operators.
+47Fxx:
+  title: Partial differential operators
+  topics: MSC2020 subjects
+  description: >-
+    Partial differential operators, elliptic operators, and their generalizations: the
+    sub-area 47Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for partial differential operators, elliptic operators, and their
+      generalizations.
+47Gxx:
+  title: Integral, integro-differential, and pseudodifferential operators
+  topics: MSC2020 subjects
+  description: >-
+    Integral, integro-differential, pseudodifferential, and potential operators: the sub-area
+    47Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integral, integro-differential, pseudodifferential, and potential
+      operators.
+47Hxx:
+  title: Nonlinear operators and their properties
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear operators and their properties: the sub-area 47Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonlinear operators: set-valued, monotone, and accretive operators,
+      nonexpansive mappings, fixed-point theorems, degree theory, semigroups of nonlinear
+      operators, and nonlinear ergodic theorems.
+47Jxx:
+  title: Equations and inequalities involving nonlinear operators
+  topics: MSC2020 subjects
+  description: >-
+    Equations and inequalities involving nonlinear operators: the sub-area 47Jxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for equations and inequalities with nonlinear operators: inverse and
+      implicit function theorems, nonlinear spectral theory, bifurcation, variational
+      inequalities, iterative methods, and evolution equations.
+47Lxx:
+  title: Linear spaces and algebras of operators
+  topics: MSC2020 subjects
+  description: >-
+    Linear spaces and algebras of operators: the sub-area 47Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for spaces and algebras of operators: operator ideals, operator spaces,
+      abstract and nonselfadjoint operator algebras, nest algebras, dual algebras, and crossed
+      products.
+    - >-
+      The [operator ideals](47-operator-theory/17-operator-ideals-banach-spaces) on Banach
+      spaces are treated in the sub-area [47Bxx](47Bxx), and
+      [completely bounded maps](46-functional-analysis/140-completely-bounded-maps) in the
+      area [Functional analysis](46-XX).
+47Nxx:
+  title: Miscellaneous applications of operator theory
+  topics: MSC2020 subjects
+  description: >-
+    Miscellaneous applications of operator theory: the sub-area 47Nxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for applications of operator theory in optimization, differential
+      equations, probability theory, numerical analysis, the physical and life sciences, and
+      systems theory.
+47Sxx:
+  title: Other (nonclassical) types of operator theory
+  topics: MSC2020 subjects
+  description: >-
+    Other (nonclassical) types of operator theory: the sub-area 47Sxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for other types of operator theory: quaternionic, non-Archimedean,
+      nonstandard, constructive, and fuzzy operator theory.

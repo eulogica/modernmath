@@ -1,0 +1,211 @@
+# The reading guides of the area 14-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+14-XX:
+  title: Algebraic geometry
+  topics: the prime spectrum and elliptic curves
+  description: >-
+    Algebraic geometry in ModernMath: the prime spectrum of a commutative ring with its
+    structure sheaf, and elliptic curves over an arbitrary field.
+  about:
+    - >-
+      Algebraic geometry attaches spaces to commutative rings. The
+      [prime spectrum](14-algebraic-geometry/01-prime-spectrum) of a ring is the set of its
+      prime ideals, with a topology whose closed sets are defined by elements of the ring, and
+      with a sheaf of rings.
+    - >-
+      An [elliptic curve](14-algebraic-geometry/02-weierstrass-equations) over a field is
+      given by a cubic equation of a particular form. Its points form an
+      [abelian group](14-algebraic-geometry/04-group-law), in which the sum of three points is
+      the neutral element if and only if they lie on a line.
+14Axx:
+  title: Foundations of algebraic geometry
+  topics: the prime spectrum of a commutative ring
+  description: >-
+    Foundations of algebraic geometry in ModernMath: the prime spectrum of a commutative ring,
+    the Zariski topology, and the structure sheaf.
+  about:
+    - >-
+      The [prime spectrum](14-algebraic-geometry/01-prime-spectrum) of a commutative ring is
+      the set of its prime ideals with the Zariski topology. A homomorphism of rings gives a
+      continuous map between their spectra in the opposite direction, and the structure sheaf
+      recovers the ring from its spectrum.
+    - >-
+      This sub-area is for varieties, schemes, and their generalizations, such as stacks,
+      logarithmic, noncommutative, and derived geometry.
+14Bxx:
+  title: Local theory in algebraic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Local theory in algebraic geometry: the sub-area 14Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the local theory of algebraic geometry: singularities and their
+      deformations, infinitesimal methods, local cohomology, and the local structure of
+      morphisms.
+14Cxx:
+  title: Cycles and subschemes
+  topics: algebraic cycles, divisors, and intersection theory
+  description: >-
+    Algebraic cycles, divisors, intersection theory, Hodge theory, and Riemann–Roch theorems:
+    the sub-area 14Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for algebraic cycles and subschemes: Chow and Hilbert schemes, Chow
+      groups and motives, intersection theory, divisors and linear systems, Picard groups,
+      Hodge theory, and Riemann–Roch theorems.
+14Dxx:
+  title: Families, fibrations in algebraic geometry
+  topics: families, fibrations, and moduli
+  description: >-
+    Families, fibrations in algebraic geometry: the sub-area 14Dxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for families and fibrations of varieties: monodromy, degenerations, the
+      variation of Hodge structures, deformations, moduli spaces and stacks, and the geometric
+      Langlands program.
+14Exx:
+  title: Birational geometry
+  topics: rational maps, resolution of singularities, and minimal models
+  description: >-
+    Birational maps, resolution of singularities, coverings, and minimal models: the sub-area
+    14Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for birational geometry: rational and birational maps, rationality
+      questions, the resolution of singularities, coverings and ramification, embeddings, and
+      the minimal model program.
+14Fxx:
+  title: (Co)homology theory in algebraic geometry
+  topics: sheaves, étale cohomology, and motivic cohomology
+  description: >-
+    Sheaves and étale, de Rham, crystalline, and motivic cohomology: the sub-area 14Fxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the cohomology theories of algebraic geometry: sheaves and their
+      derived categories, vanishing theorems, étale, de Rham, crystalline, and motivic
+      cohomology, Brauer groups, and fundamental groups.
+14Gxx:
+  title: Arithmetic problems in algebraic geometry; Diophantine geometry
+  topics: rational points and varieties over arithmetic fields
+  description: >-
+    Rational points, the Hasse principle, and varieties over arithmetic fields: the sub-area
+    14Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the arithmetic of algebraic varieties: rational points, zeta
+      functions, the Hasse principle, varieties over finite, local, and global fields, rigid
+      analytic and perfectoid spaces, Shimura varieties, and Arakelov theory.
+14Hxx:
+  title: Curves in algebraic geometry
+  topics: elliptic curves
+  description: >-
+    Algebraic curves in ModernMath: elliptic curves over an arbitrary field, their
+    j-invariant, group law, division polynomials, and torsion points.
+  about:
+    - >-
+      An [elliptic curve](14-algebraic-geometry/02-weierstrass-equations) over a field \(K\)
+      is given by a Weierstrass equation with coefficients in \(K\) whose discriminant is not
+      zero. Its [\(j\)-invariant](14-algebraic-geometry/03-j-invariant) is an element of \(K\)
+      that determines the curve up to isomorphism over a separably closed field.
+    - >-
+      The nonsingular points of a Weierstrass equation form an
+      [abelian group](14-algebraic-geometry/04-group-law). The
+      [division polynomials](14-algebraic-geometry/05-division-polynomials) describe the
+      multiplication by an integer in this group, and with them one finds the
+      [points of finite order](14-algebraic-geometry/06-torsion-points). The pages build on
+      each other in this order.
+    - >-
+      This sub-area is also for families and moduli of curves, their singularities, coverings,
+      automorphisms, and Jacobians, special divisors, Riemann surfaces, and vector bundles on
+      curves.
+14Jxx:
+  title: Surfaces and higher-dimensional varieties
+  topics: surfaces, threefolds, and Calabi–Yau manifolds
+  description: >-
+    Surfaces, threefolds, Calabi–Yau and Fano varieties, and their moduli: the sub-area 14Jxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for algebraic surfaces and varieties of higher dimension: moduli and
+      classification, K3 surfaces, Enriques surfaces, elliptic surfaces, Calabi–Yau manifolds,
+      Fano varieties, mirror symmetry, and vector bundles on them.
+14Kxx:
+  title: Abelian varieties and schemes
+  topics: MSC2020 subjects
+  description: >-
+    Abelian varieties and schemes: the sub-area 14Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for abelian varieties and schemes: isogenies, moduli, subvarieties,
+      complex multiplication, theta functions, and Jacobians.
+14Lxx:
+  title: Algebraic groups
+  topics: MSC2020 subjects
+  description: >-
+    Algebraic groups: the sub-area 14Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for algebraic groups in algebraic geometry: formal groups, group
+      varieties and group schemes, affine algebraic groups, geometric invariant theory, and
+      group actions on varieties.
+14Mxx:
+  title: Special varieties
+  topics: toric varieties, Grassmannians, and flag manifolds
+  description: >-
+    Complete intersections, Grassmannians, flag manifolds, and toric varieties: the sub-area
+    14Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special varieties: complete intersections, determinantal varieties,
+      Grassmannians and flag manifolds, homogeneous spaces, rational and rationally connected
+      varieties, toric varieties, and character varieties.
+14Nxx:
+  title: Projective and enumerative algebraic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Projective and enumerative algebraic geometry: the sub-area 14Nxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for projective and enumerative geometry: secant varieties, enumerative
+      problems, Schubert calculus, arrangements of linear subspaces, varieties of low degree,
+      and Gromov–Witten invariants.
+14Pxx:
+  title: Real algebraic and real-analytic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Real algebraic and real-analytic geometry: the sub-area 14Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for real algebraic and real-analytic geometry: real algebraic,
+      semialgebraic, and semi-analytic sets, Nash functions, and the topology of real
+      varieties.
+14Qxx:
+  title: Computational aspects in algebraic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Computational aspects in algebraic geometry: the sub-area 14Qxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for computation in algebraic geometry: curves, surfaces, and varieties
+      of higher dimension, effectivity and complexity, and numerical algebraic geometry.
+14Rxx:
+  title: Affine geometry
+  topics: MSC2020 subjects
+  description: >-
+    Affine geometry: the sub-area 14Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for affine geometry: the classification of affine varieties, affine
+      spaces, the Jacobian problem, group actions, and affine fibrations.
+14Txx:
+  title: Tropical geometry
+  topics: MSC2020 subjects
+  description: >-
+    Tropical geometry: the sub-area 14Txx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for tropical geometry: foundations, the combinatorial, geometric, and
+      arithmetic sides of tropical varieties, and applications.

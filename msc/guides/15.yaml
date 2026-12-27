@@ -1,0 +1,103 @@
+# The reading guides of the area 15-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+15-XX:
+  title: Linear and multilinear algebra; matrix theory
+  topics: bases, determinants, eigenvalues, forms, and tensor products
+  description: >-
+    An introduction to linear algebra: bases and dimension, matrices, determinants,
+    eigenvalues, bilinear and quadratic forms, and tensor products.
+  about:
+    - >-
+      Linear algebra studies vector spaces and the linear maps between them. Every vector
+      space has a [basis](15-linear-algebra/01-bases-and-dimension), and when bases are
+      chosen, a linear map is described by a
+      [matrix](15-linear-algebra/13-matrices-of-linear-maps). The
+      [determinant](15-linear-algebra/02-determinants) of a square matrix decides whether the
+      matrix is invertible, and an [eigenvalue](15-linear-algebra/03-eigenvalues) of a linear
+      map is the scalar by which the map multiplies some nonzero vector.
+    - >-
+      Multilinear algebra studies maps that are linear in each of several variables. The
+      [tensor product](15-linear-algebra/07-tensor-products-of-modules) of two modules turns
+      bilinear maps into linear maps, and the
+      [exterior algebra](15-linear-algebra/10-exterior-algebra), the
+      [symmetric algebra](15-linear-algebra/09-tensor-and-symmetric-algebras), and the
+      [Clifford algebra](15-linear-algebra/11-clifford-algebras) of a quadratic form are built
+      with it.
+15Axx:
+  title: Basic linear algebra
+  topics: vector spaces, determinants, eigenvalues, and tensor algebra
+  description: >-
+    Basic linear algebra: bases, matrices, determinants, eigenvalues, bilinear and quadratic
+    forms, tensor products, and exterior algebra, and where to start.
+  about:
+    - >-
+      A [basis](15-linear-algebra/01-bases-and-dimension) of a vector space is a set of
+      vectors such that every vector is a linear combination of them in exactly one way. All
+      bases of a space have the same number of elements, its dimension. A linear map between
+      spaces with finite bases is given by a
+      [matrix](15-linear-algebra/13-matrices-of-linear-maps), and a system of linear equations
+      is solved by [Gaussian elimination](15-linear-algebra/14-gaussian-elimination).
+    - >-
+      The [determinant](15-linear-algebra/02-determinants) of a square matrix is a polynomial
+      in its entries that decides whether the matrix is invertible. A linear map from a
+      finite-dimensional space to itself is
+      [diagonalisable](15-linear-algebra/04-diagonalisation) if the space has a basis of
+      [eigenvectors](15-linear-algebra/03-eigenvalues).
+    - >-
+      A [bilinear form](15-linear-algebra/05-bilinear-forms) is a scalar-valued function of
+      two vectors that is linear in each of them, and the
+      [tensor product](15-linear-algebra/07-tensor-products-of-modules) of two modules over a
+      commutative ring turns all bilinear maps on them into linear maps. The
+      [exterior algebra](15-linear-algebra/10-exterior-algebra) does the same for alternating
+      maps, and [Clifford algebras](15-linear-algebra/11-clifford-algebras) are attached to
+      [quadratic forms](15-linear-algebra/06-quadratic-forms).
+  start:
+    - heading: Vector spaces and matrices
+      entries:
+        - entry: 15-linear-algebra/01-bases-and-dimension
+          text: Bases and dimension
+          about: Linear independence, bases, and the rank–nullity theorem.
+        - entry: 15-linear-algebra/13-matrices-of-linear-maps
+          text: Matrices of linear maps
+          about: How a linear map becomes a matrix, and the rank.
+        - entry: 15-linear-algebra/14-gaussian-elimination
+          text: Gaussian elimination
+          about: The solution of systems of linear equations.
+        - entry: 15-linear-algebra/02-determinants
+          text: Determinants
+          about: The polynomial that decides whether a matrix is invertible.
+    - heading: Linear maps and forms
+      entries:
+        - entry: 15-linear-algebra/03-eigenvalues
+          text: Eigenvalues
+          about: Eigenvectors, the characteristic polynomial, and the minimal polynomial.
+        - entry: 15-linear-algebra/04-diagonalisation
+          text: Diagonalisation
+          about: Bases of eigenvectors, and the Jordan–Chevalley decomposition.
+        - entry: 15-linear-algebra/05-bilinear-forms
+          text: Bilinear forms
+          about: Functions that are linear in each of two vectors.
+        - entry: 15-linear-algebra/06-quadratic-forms
+          text: Quadratic forms
+          about: Homogeneous polynomials of degree 2, and Sylvester's law of inertia.
+    - heading: Multilinear algebra
+      entries:
+        - entry: 15-linear-algebra/07-tensor-products-of-modules
+          text: Tensor products of modules
+          about: From bilinear maps to linear maps.
+        - entry: 15-linear-algebra/10-exterior-algebra
+          text: The exterior algebra
+          about: Alternating maps, and their relation with determinants.
+        - entry: 15-linear-algebra/11-clifford-algebras
+          text: Clifford algebras
+          about: The algebra of a quadratic form.
+15Bxx:
+  title: Special matrices
+  topics: orthogonal, positive, stochastic, and random matrices
+  description: >-
+    Orthogonal, Hermitian, positive, stochastic, and random matrices: the sub-area 15Bxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special matrices: Toeplitz, orthogonal, Hermitian, positive,
+      stochastic, Boolean, and Hadamard matrices, matrices of integers, matrices over special
+      rings, and random matrices.

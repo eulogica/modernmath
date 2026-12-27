@@ -16,4 +16,5 @@ against the publisher, MathSciNet, zbMATH or arXiv. -->
 - [ ] The text of each changed page names people only in the names of mathematical objects and cites no work; its History credits the original authors (`python3 latex/tools/house_style.py`; AGENTS.md, "People, works and links").
 - [ ] No LaTeX stands outside formulas in the MyST pages, no text after a list stands in its last item, and no `[` or `*` comes after `\\` in a formula (`python3 latex/tools/check_myst.py`).
 - [ ] Each changed page is under 2 MB on the web (its MyST file under 250 KB) and opens with a sentence that says what its topic is (CONTRIBUTING.md, "Writing pages that readers find").
+- [ ] For a page that is new, moved or on another topic: the guide of its sub-area (`msc/guides/<NN>.yaml`) and the line of the sub-area in the introduction of the area, in both versions, fit it (AGENTS.md, "The pages of areas, sub-areas and subjects").
 - [ ] The build workflow passes.

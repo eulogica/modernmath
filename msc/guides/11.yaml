@@ -1,0 +1,350 @@
+# The reading guides of the area 11-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+11-XX:
+  title: Number theory
+  topics: primes, sums of sets, zeta functions, and number fields
+  description: >-
+    An introduction to number theory: prime numbers, congruences, sets with small sumsets,
+    Dirichlet's theorem, the zeta function, and number fields.
+  about:
+    - >-
+      Number theory studies the integers and the numbers that behave like them. Every positive
+      integer is a product of [prime numbers](11-number-theory/13-prime-numbers) in exactly
+      one way, up to the order of the factors, and the
+      [residue classes](11-number-theory/14-congruences-primitive-roots) modulo an integer
+      form a finite ring. The law of
+      [quadratic reciprocity](11-number-theory/15-quadratic-reciprocity) compares the squares
+      modulo two different odd prime numbers.
+    - >-
+      Analytic methods study the integers through functions of a complex variable, such as the
+      [Riemann zeta function and the Dirichlet L-functions](11-number-theory/27-riemann-zeta-dirichlet-l-functions);
+      with them one proves that there are infinitely many primes in every
+      [arithmetic progression](11-number-theory/28-primes-arithmetic-progressions) whose first
+      term and difference are coprime. Algebraic number theory extends the arithmetic of the
+      integers to the [ring of integers](11-number-theory/20-ring-of-integers) of a number
+      field, and additive number theory studies
+      [sums of sets](11-number-theory/01-cauchy-davenport-theorem) of integers.
+11Axx:
+  title: Elementary number theory
+  topics: prime numbers, congruences, and arithmetic functions
+  description: >-
+    Elementary number theory: prime numbers, congruences and primitive roots, quadratic
+    reciprocity, arithmetic functions, and Dirichlet characters.
+  about:
+    - >-
+      Every positive integer is a product of
+      [prime numbers](11-number-theory/13-prime-numbers) in exactly one way, up to the order
+      of the factors, and there are infinitely many prime numbers. Two integers are
+      [congruent](11-number-theory/14-congruences-primitive-roots) modulo \(n\) if \(n\)
+      divides their difference. An integer is a quadratic residue modulo a prime number \(p\)
+      if it is congruent to a square and not divisible by \(p\), and the law of
+      [quadratic reciprocity](11-number-theory/15-quadratic-reciprocity) relates the residues
+      for two different odd prime numbers.
+    - >-
+      An [arithmetic function](11-number-theory/16-arithmetic-functions) is a function on the
+      positive integers. With the Dirichlet convolution these functions form a commutative
+      ring. The [Dirichlet characters](11-number-theory/24-dirichlet-characters) are periodic
+      functions that take products to products.
+11Bxx:
+  title: Sequences and sets
+  topics: sumsets, arithmetic progressions, and approximate groups
+  description: >-
+    Additive combinatorics: sumsets, sets without arithmetic progressions, Roth's theorem,
+    sets of small doubling, and approximate groups, and where to start.
+  about:
+    - >-
+      The sumset of two sets of numbers, or of two subsets of a group, consists of the sums of
+      an element of the first and an element of the second. The
+      [Cauchy–Davenport theorem](11-number-theory/01-cauchy-davenport-theorem) says that
+      sumsets modulo a prime number are large. The sets whose sumset is not much larger than
+      the set itself have a structure close to that of a subgroup: by the
+      [Plünnecke–Ruzsa inequality](11-number-theory/08-plunnecke-ruzsa-inequality) their
+      longer sums are small too, and in groups that need not be abelian they lead to
+      [approximate groups](11-number-theory/09-approximate-groups).
+    - >-
+      A set of integers is [progression-free](11-number-theory/05-progression-free-sets) if it
+      contains no three different numbers in arithmetic progression. By
+      [Roth's theorem](11-number-theory/06-corners-and-roth-theorem) such a set is sparse, and
+      [Behrend's construction](11-number-theory/07-behrend-construction) shows that it can
+      still be large.
+  start:
+    - heading: Sums of sets
+      entries:
+        - entry: 11-number-theory/01-cauchy-davenport-theorem
+          text: The Cauchy–Davenport theorem
+          about: How small the sumset of two sets modulo a prime number can be.
+        - entry: 11-number-theory/02-erdos-ginzburg-ziv-theorem
+          text: The Erdős–Ginzburg–Ziv theorem
+          about: Among any 2n − 1 integers there are n whose sum is divisible by n.
+        - entry: 11-number-theory/03-schnirelmann-density
+          text: Schnirelmann density
+          about: A density that measures how the sums of a set fill the natural numbers.
+    - heading: Arithmetic progressions
+      entries:
+        - entry: 11-number-theory/05-progression-free-sets
+          text: Sets without three-term progressions
+          about: Their largest size, and first bounds.
+        - entry: 11-number-theory/06-corners-and-roth-theorem
+          text: Roth's theorem
+          about: Dense sets contain three-term progressions.
+        - entry: 11-number-theory/07-behrend-construction
+          text: Behrend's construction
+          about: Large sets without three-term progressions.
+    - heading: Sets of small doubling
+      entries:
+        - entry: 11-number-theory/10-additive-energy
+          text: Additive energy
+          about: The number of solutions of a + b = a′ + b′ in a set.
+        - entry: 11-number-theory/08-plunnecke-ruzsa-inequality
+          text: The Plünnecke–Ruzsa inequality
+          about: A set with a small sumset has small longer sums.
+        - entry: 11-number-theory/09-approximate-groups
+          text: Approximate groups
+          about: Small tripling in groups that need not be abelian.
+        - entry: 11-number-theory/12-very-small-doubling
+          text: Sets of very small doubling
+          about: Sets that are close to a finite subgroup.
+11Cxx:
+  title: Polynomials and matrices
+  topics: MSC2020 subjects
+  description: >-
+    Polynomials, matrices, and determinants in number theory: the sub-area 11Cxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for polynomials, matrices, and determinants in number theory.
+11Dxx:
+  title: Diophantine equations
+  topics: linear, quadratic, and higher Diophantine equations
+  description: >-
+    Diophantine equations, from linear and quadratic ones to Fermat's equation, and
+    inequalities: the sub-area 11Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Diophantine equations: linear, quadratic, cubic, quartic,
+      exponential, and norm form equations, Fermat's equation, Diophantine inequalities, and
+      equations over \(p\)-adic fields.
+    - >-
+      Pell equations are treated with the units of quadratic fields, on the page about
+      [Dirichlet's unit theorem](11-number-theory/23-unit-theorem), and the sets of integers
+      that Diophantine equations define on the page about
+      [Diophantine sets](03-mathematical-logic/50-diophantine-sets).
+11Exx:
+  title: Forms and linear algebraic groups
+  topics: sums of two and four squares
+  description: >-
+    Quadratic forms in ModernMath: which positive integers are sums of two squares, and that
+    all of them are sums of four squares.
+  about:
+    - >-
+      This sub-area is for quadratic, bilinear, and Hermitian forms over fields and rings, for
+      the numbers that they represent, and for class numbers, Clifford algebras, Witt groups,
+      and classical groups.
+    - >-
+      A prime number is a [sum of two squares](11-number-theory/17-sums-of-squares) of
+      integers if and only if it is \(2\) or congruent to \(1\) modulo \(4\), and the prime
+      factorisation of a positive integer shows whether it is a sum of two squares. The same
+      page treats sums of four squares.
+11Fxx:
+  title: Discontinuous groups and automorphic forms
+  topics: Bianchi groups
+  description: >-
+    Discontinuous groups and automorphic forms in ModernMath: the Bianchi groups, which act on
+    hyperbolic three-space as the modular group acts on the plane.
+  about:
+    - >-
+      This sub-area is for modular forms and automorphic forms, in one and in several
+      variables, and for the groups that act on them, with Hecke operators, theta series,
+      automorphic \(L\)-functions, and Galois representations.
+    - >-
+      A [Bianchi group](11-number-theory/18-bianchi-groups) is the group
+      \(\operatorname{PSL}_2(\mathcal{O})\) for the ring of integers \(\mathcal{O}\) of an
+      imaginary quadratic number field. It acts on hyperbolic three-space as the modular group
+      acts on the hyperbolic plane.
+11Gxx:
+  title: Arithmetic algebraic geometry (Diophantine geometry)
+  topics: elliptic curves, abelian varieties, and L-functions of varieties
+  description: >-
+    The arithmetic of elliptic curves, abelian varieties, and other varieties: the sub-area
+    11Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the arithmetic of algebraic varieties: elliptic curves, abelian
+      varieties, curves, and varieties over number fields, local fields, and finite fields,
+      their \(L\)-functions, modular and Shimura varieties, and heights.
+    - >-
+      [Elliptic curves](14-algebraic-geometry/02-weierstrass-equations) over an arbitrary
+      field are treated in the area [Algebraic geometry](14-XX).
+11Hxx:
+  title: Geometry of numbers
+  topics: Minkowski's and Blichfeldt's theorems
+  description: >-
+    Geometry of numbers in ModernMath: Blichfeldt's theorem and Minkowski's theorem on the
+    points of a lattice in sets of large volume.
+  about:
+    - >-
+      This sub-area is for lattices in Euclidean spaces: their points in convex and other
+      bodies, packings and coverings, the minima and the reduction of quadratic forms, and
+      relations with coding theory.
+    - >-
+      By Blichfeldt's theorem a set of large volume in \(\mathbb{R}^n\) contains two points
+      whose difference has integral coordinates. It leads to Minkowski's theorem: a
+      [convex set](11-number-theory/29-lattice-points-in-convex-sets) that is symmetric about
+      the origin and has large volume contains a point with integral coordinates other than
+      the origin.
+11Jxx:
+  title: Diophantine approximation, transcendental number theory
+  topics: Diophantine approximation, irrationality, and transcendence
+  description: >-
+    Diophantine approximation, transcendental number theory: the sub-area 11Jxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the approximation of numbers by rational and by algebraic numbers,
+      continued fractions, irrationality, and transcendence, with linear forms in logarithms
+      and algebraic independence.
+11Kxx:
+  title: "Probabilistic theory: distribution modulo 1; metric theory of algorithms"
+  topics: MSC2020 subjects
+  description: >-
+    Probabilistic theory: distribution modulo 1; metric theory of algorithms: the sub-area
+    11Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the distribution of sequences modulo \(1\), normal numbers,
+      discrepancy, pseudo-random numbers, the metric theory of continued fractions, and
+      probabilistic number theory.
+11Lxx:
+  title: Exponential sums and character sums
+  topics: Gauss sums and Jacobi sums
+  description: >-
+    Exponential sums and character sums in ModernMath: Gauss sums, Jacobi sums, and the
+    Pólya–Vinogradov inequality.
+  about:
+    - >-
+      A [Gauss sum](11-number-theory/25-gauss-sums) is a finite sum of roots of unity, each
+      multiplied by a value of a
+      [Dirichlet character](11-number-theory/24-dirichlet-characters). The page about them
+      also treats Jacobi sums and the Pólya–Vinogradov inequality.
+    - >-
+      This sub-area is for finite sums of this kind and their estimates, among them
+      Kloosterman sums, Weyl sums, and sums over primes.
+11Mxx:
+  title: "Zeta and L-functions: analytic theory"
+  topics: the Riemann zeta function and Dirichlet L-functions
+  description: >-
+    Zeta and L-functions: Dirichlet series and their Euler products, the Riemann zeta
+    function, and Dirichlet L-functions with their functional equations.
+  about:
+    - >-
+      A [Dirichlet series](11-number-theory/26-dirichlet-series) is a series
+      \(\sum_{n=1}^\infty f(n)n^{-s}\) in a complex variable \(s\). If it converges absolutely
+      at some point, then it does so on a half-plane. For \(f=1\) the series is the
+      [Riemann zeta function](11-number-theory/27-riemann-zeta-dirichlet-l-functions), and for
+      a Dirichlet character it is a Dirichlet \(L\)-function.
+    - >-
+      This sub-area is also for the zeros of these functions, multiple zeta values, other zeta
+      functions, Tauberian theorems, and relations with random matrices.
+11Nxx:
+  title: Multiplicative number theory
+  topics: Dirichlet's theorem on arithmetic progressions
+  description: >-
+    Multiplicative number theory in ModernMath: Dirichlet's theorem that arithmetic
+    progressions with coprime terms contain infinitely many primes.
+  about:
+    - >-
+      [Dirichlet's theorem](11-number-theory/28-primes-arithmetic-progressions) says that an
+      arithmetic progression contains infinitely many prime numbers if its first term and its
+      difference are coprime. The proof rests on the
+      [Dirichlet L-functions](11-number-theory/27-riemann-zeta-dirichlet-l-functions).
+    - >-
+      This sub-area is for the distribution of prime numbers, sieves, and the values and the
+      growth of arithmetic functions.
+11Pxx:
+  title: Additive number theory; partitions
+  topics: MSC2020 subjects
+  description: >-
+    Additive number theory; partitions: the sub-area 11Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the representation of integers as sums of powers, of primes, and of
+      elements of a given set, and the arithmetic of partitions of integers.
+    - >-
+      [Partitions of integers](05-combinatorics/33-integer-partitions) are treated in the area
+      [Combinatorics](05-XX), and [sums of sets](11-number-theory/01-cauchy-davenport-theorem)
+      in the sub-area [11Bxx](11Bxx).
+11Rxx:
+  title: "Algebraic number theory: global fields"
+  topics: rings of integers, class numbers, and units
+  description: >-
+    Algebraic number theory: number fields, their rings of integers, trace, norm, and
+    discriminant, class numbers, and Dirichlet's unit theorem.
+  about:
+    - >-
+      A number field is a finite extension of the field of rational numbers. Its
+      [ring of integers](11-number-theory/20-ring-of-integers) consists of the roots of monic
+      polynomials with coefficients in \(\mathbb{Z}\), and has the place in the number field
+      that \(\mathbb{Z}\) has in \(\mathbb{Q}\). The
+      [trace, the norm, and the discriminant](11-number-theory/19-trace-norm-discriminant)
+      turn questions about an extension into questions about the smaller field.
+    - >-
+      The [class number](11-number-theory/22-class-number) is finite and measures how far the
+      ring of integers is from being a principal ideal domain. By
+      [Dirichlet's unit theorem](11-number-theory/23-unit-theorem) the group of the units of
+      this ring is finitely generated, and its rank is given by the numbers of real and
+      complex [places](11-number-theory/21-infinite-places).
+11Sxx:
+  title: "Algebraic number theory: local fields"
+  topics: local fields, ramification, and class field theory
+  description: >-
+    The arithmetic of local fields, with ramification and class field theory: the sub-area
+    11Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the arithmetic of local fields: ramification, extensions, Galois
+      groups and their cohomology, class field theory, zeta functions, \(K\)-theory, and
+      \(p\)-adic integration.
+    - >-
+      The [\(p\)-adic numbers](12-field-theory/12-p-adic-numbers) and
+      [Hensel's lemma](12-field-theory/13-henselian-rings) are treated in the area
+      [Field theory and polynomials](12-XX).
+11Txx:
+  title: Finite fields and commutative rings (number-theoretic aspects)
+  topics: MSC2020 subjects
+  description: >-
+    Finite fields and commutative rings (number-theoretic aspects): the sub-area 11Txx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the arithmetic of finite fields: polynomials over them, exponential
+      and character sums, cyclotomy, and applications to codes and cryptography.
+    - >-
+      The [finite fields](12-field-theory/08-finite-fields) themselves are treated in the area
+      [Field theory and polynomials](12-XX).
+11Uxx:
+  title: Connections of number theory and logic
+  topics: MSC2020 subjects
+  description: >-
+    Connections of number theory and logic: the sub-area 11Uxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the connections of number theory with logic: decidability,
+      ultraproducts, model theory, and nonstandard arithmetic.
+11Yxx:
+  title: Computational number theory
+  topics: MSC2020 subjects
+  description: >-
+    Computational number theory: the sub-area 11Yxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computation in number theory: factorization, primality, algorithms,
+      and the calculation of integer sequences, constants, and tables.
+11Zxx:
+  title: Miscellaneous applications of number theory
+  topics: MSC2020 subjects
+  description: >-
+    Applications of number theory that have no place in the other sub-areas: the sub-area
+    11Zxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for applications of number theory that have no place in the other
+      sub-areas.

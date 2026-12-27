@@ -1,0 +1,29 @@
+# The reading guides of the area 44-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+44-XX:
+  title: Integral transforms, operational calculus
+  topics: the Laplace transform
+  description: >-
+    Integral transforms in ModernMath: the Laplace transform, its domain of convergence, its
+    rules, and its inversion.
+  about:
+    - >-
+      An integral transform replaces a function by the integrals of its products with a family
+      of kernels. The [Laplace transform](44-integral-transforms/01-laplace-transform) of a
+      function \(f\) on the half-line is the function \(s\mapsto\int_0^\infty
+      e^{-st}f(t)\,dt\) of a complex variable \(s\).
+    - >-
+      The [Fourier transform](46-functional-analysis/115-fourier-tempered-distributions) is
+      treated in the area [Functional analysis](46-XX).
+44Axx:
+  title: Integral transforms, operational calculus
+  topics: the Laplace transform
+  description: >-
+    Integral transforms and operational calculus in ModernMath: the Laplace transform of
+    functions on the half-line.
+  about:
+    - >-
+      The [Laplace transform](44-integral-transforms/01-laplace-transform) of a function on
+      the half-line \((0,\infty)\) is a function of a complex variable.
+    - >-
+      This sub-area, the only one of its area, is also for the Radon, Legendre, Hilbert, and
+      other transforms, for convolution, operational calculi, and moment problems.

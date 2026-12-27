@@ -1,0 +1,140 @@
+# The reading guides of the area 06-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+06-XX:
+  title: Order, lattices, ordered algebraic structures
+  topics: ordered sets, lattices, and ordered groups
+  description: >-
+    Ordered sets, lattices, and ordered algebraic structures: Galois connections, fixed points
+    on complete lattices, ordered groups, and ordered rings.
+  about:
+    - >-
+      This area treats sets with an order, lattices, and algebraic structures with an order
+      that their operations preserve. A [Galois connection](06-order/10-galois-connections)
+      between ordered sets is a pair of maps that determine each other, and every one of them
+      gives a [closure operator](06-order/11-closure-operators). A monotone self-map of a
+      complete lattice has a [least and a greatest fixed point](06-order/12-fixed-points).
+    - >-
+      A [partially ordered group](06-order/01-partially-ordered-groups) has an order that both
+      multiplications preserve. If the order is total, the group is
+      [bi-orderable](06-order/02-bi-orderable-groups), and by Hölder's theorem the
+      [Archimedean](06-order/03-archimedean-groups) ordered groups are exactly the subgroups
+      of the additive group of the real numbers. In a
+      [lattice-ordered group](06-order/05-lattice-ordered-groups) the order is a lattice.
+      [Ordered rings](06-order/06-ordered-rings) and
+      [lattice-ordered rings](06-order/07-lattice-ordered-rings) have an order that
+      multiplication by positive elements preserves.
+06Axx:
+  title: Ordered sets
+  topics: Galois connections, closure operators, and Möbius inversion
+  description: >-
+    Ordered sets in ModernMath: the Möbius function of a partially ordered set, Galois
+    connections, and closure operators.
+  about:
+    - >-
+      A [Galois connection](06-order/10-galois-connections) between partially ordered sets is
+      a pair of maps, each determined by the other. The
+      [closure operators](06-order/11-closure-operators) are the monotone maps that send every
+      element upwards and do not move an element that they have already produced, and every
+      Galois connection gives some.
+    - >-
+      The [Möbius function](06-order/08-incidence-algebras) of a partially ordered set makes
+      it possible to recover a function from its sums over the elements below a given one.
+      Partial orders, chains, and Zorn's lemma are on the page about
+      [ordinals](03-mathematical-logic/52-ordinals), in the area
+      [Mathematical logic and foundations](03-XX).
+06Bxx:
+  title: Lattices
+  topics: fixed points on complete lattices
+  description: >-
+    Lattices in ModernMath: the fixed points of monotone self-maps of complete lattices, with
+    the Knaster–Tarski theorem and Kleene's fixed point theorem.
+  about:
+    - >-
+      This sub-area is for lattices in general: their structure, ideals, congruences, and
+      representations, varieties of lattices, free, complete, topological, and continuous
+      lattices.
+    - >-
+      In a complete lattice every monotone self-map has fixed points. The
+      [least one](06-order/12-fixed-points) is the infimum of the elements that the map sends
+      downwards, and the greatest one is the supremum of the elements that it sends upwards.
+06Cxx:
+  title: Modular lattices, complemented lattices
+  topics: MSC2020 subjects
+  description: >-
+    Modular lattices, complemented lattices: the sub-area 06Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for modular and semimodular lattices, geometric lattices, complemented
+      and orthocomplemented lattices, and continuous geometries.
+06Dxx:
+  title: Distributive lattices
+  topics: Heyting algebras, frames, and MV-algebras
+  description: >-
+    Distributive lattices, Heyting algebras, frames, and MV-algebras, and the duality of
+    lattices: the sub-area 06Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for distributive lattices and their representation, complete
+      distributivity, Heyting algebras and frames, MV-algebras, De Morgan algebras, and the
+      duality of lattices.
+    - >-
+      [Heyting algebras](03-mathematical-logic/61-heyting-algebras) as the algebras of
+      intuitionistic logic are on a page in the area
+      [Mathematical logic and foundations](03-XX).
+06Exx:
+  title: Boolean algebras (Boolean rings)
+  topics: MSC2020 subjects
+  description: >-
+    Boolean algebras (Boolean rings): the sub-area 06Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Boolean algebras: structure theory, chain conditions and
+      completeness, Stone spaces, Boolean rings, Boolean functions, and Boolean algebras with
+      additional operations.
+06Fxx:
+  title: Ordered structures
+  topics: ordered groups and ordered rings
+  description: >-
+    Ordered groups and rings: partially ordered and bi-orderable groups, Hölder's and Hahn's
+    theorems, lattice-ordered groups, and ordered rings.
+  about:
+    - >-
+      A [partially ordered group](06-order/01-partially-ordered-groups) is a group with a
+      partial order that both multiplications preserve, and it is determined by its positive
+      elements. A group is [bi-orderable](06-order/02-bi-orderable-groups) if it has a total
+      order of this kind; such a group has no torsion and unique roots. By Hölder's theorem
+      the [Archimedean](06-order/03-archimedean-groups) ordered groups are exactly the
+      subgroups of the additive group of the real numbers, and the
+      [convex subgroups](06-order/04-convex-subgroups) of an ordered group form a chain whose
+      steps are Archimedean.
+    - >-
+      In a [lattice-ordered group](06-order/05-lattice-ordered-groups) the lattice is
+      distributive, and every element is the quotient of its positive and its negative part.
+      In an [ordered ring](06-order/06-ordered-rings) multiplication by positive elements
+      preserves the order; the [f-rings](06-order/07-lattice-ordered-rings) are the
+      lattice-ordered rings that are embedded in products of totally ordered rings.
+  start:
+    - heading: Ordered groups
+      entries:
+        - entry: 06-order/01-partially-ordered-groups
+          text: Partially ordered groups
+          about: The order of a group and its positive elements.
+        - entry: 06-order/02-bi-orderable-groups
+          text: Bi-orderable groups
+          about: Total orders that both multiplications preserve.
+        - entry: 06-order/03-archimedean-groups
+          text: Archimedean ordered groups
+          about: "Hölder's theorem: they are the subgroups of the real line."
+        - entry: 06-order/04-convex-subgroups
+          text: Convex subgroups
+          about: The chain of convex subgroups, and Hahn's embedding theorem.
+    - heading: Lattices and rings
+      entries:
+        - entry: 06-order/05-lattice-ordered-groups
+          text: Lattice-ordered groups
+          about: The interplay of the lattice operations and the product.
+        - entry: 06-order/06-ordered-rings
+          text: Ordered rings
+          about: Rings whose order is preserved by the positive elements.
+        - entry: 06-order/07-lattice-ordered-rings
+          text: Lattice-ordered rings and f-rings
+          about: Rings that are lattices, and those of functions.

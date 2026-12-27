@@ -1,3 +1,7 @@
+---
+description: "Euler's pentagonal number theorem expands the infinite product of the factors 1 − xⁱ into a power series whose exponents are the pentagonal numbers. It leads to a recurrence for the numbers of partitions of integers."
+---
+
 (sec-pentagonal-number-theorem)=
 # Euler's pentagonal number theorem
 
