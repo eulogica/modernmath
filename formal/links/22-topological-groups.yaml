@@ -1108,6 +1108,22 @@ thm:circle-dense-subgroups:
     note: >-
       The equivalence of (a), (b), and (c) in item (2).
     checked: 2026-12-23
+  - decl: denseRange_zpow_iff_pow
+    match: partial
+    note: >-
+      The equivalence of (c) and (d) in item (2), for every compact group, with the multiples n u for
+      n ≥ 0 in place of n ≥ 1. It is stated for groups written multiplicatively, and the attribute
+      to_additive derives the additive version.
+    checked: 2026-12-27
+  - decl: [AddCircle.denseRange_nsmul_iff, AddCircle.denseRange_nsmul_coe_iff,
+      AddCircle.denseRange_add_nsmul_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      In item (2), the equivalence of (d) with (b) and with (a), again for the multiples n u with n ≥ 0,
+      and the equivalence of (e) with (b): the orbit of every point v under n · v = v + n u is dense if
+      and only if u has infinite order. Item (3) is not stated.
+    checked: 2026-12-27
 
 prop:circle-cut-points:
   - decl: [Circle.isPathConnected_compl_singleton, Circle.not_isPreconnected_compl_pair]

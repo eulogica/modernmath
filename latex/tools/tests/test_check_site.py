@@ -89,7 +89,7 @@ class Formulas(unittest.TestCase):
         self.assertEqual(found, [])
 
     def test_names_are_those_of_the_version_of_the_site(self):
-        self.assertIn("/mathjax@3/es5/tex-svg.js", (ROOT / "latex" / "build.sh").read_text(encoding="utf-8"))
+        self.assertIn("/mathjax@3.2.2/es5/tex-svg.js", (ROOT / "latex" / "build.sh").read_text(encoding="utf-8"))
 
 
 class SectionNumbers(unittest.TestCase):

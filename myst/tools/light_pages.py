@@ -19,7 +19,7 @@ more than LIMIT bytes:
 * a script draws each formula with KaTeX, from its TeX, when it comes near the screen, so
   that the page looks as before. It must be the version of KaTeX that mystmd uses (KATEX):
   on 17 December 2026 it gave the same HTML as mystmd for each of the 33,735 different
-  formulas of the site;
+  formulas of the site. latex/tools/libraries.py puts that version on the site;
 * the data for the theme are written with no more escapes than they need.
 
 The other pages stay as mystmd wrote them. The content of a page that is still longer than
@@ -37,7 +37,6 @@ from pathlib import Path
 
 LIMIT = 2_000_000   # bytes: "2 MB" in the stricter reading
 KATEX = "0.15.6"
-INTEGRITY = "sha384-ljao5I1l+8KYFXG7LNEA7DyaFvuvSCmedUf6Y6JI7LJqiu8q5dEivP2nDdFH31V4"
 DONE = "<!-- light_pages.py -->"
 XMLNS = ' xmlns={q}http://www.w3.org/1998/Math/MathML{q}'
 DATA = re.compile(r'(<script>window\.__reactRouterContext\.streamController\.enqueue\()'
@@ -75,8 +74,7 @@ else watch(n)})})})
 .observe(document.body,{childList:true,subtree:true});
 addEventListener("beforeprint",function(){document.querySelectorAll("math").forEach(draw)})
 })</script>"""
-HEAD = (f'{DONE}<script defer src="https://cdn.jsdelivr.net/npm/katex@{KATEX}/dist/katex.min.js" '
-        f'integrity="{INTEGRITY}" crossorigin="anonymous"></script>{DRAW}'
+HEAD = (f'{DONE}<script defer src="/libraries/katex@{KATEX}/dist/katex.min.js"></script>{DRAW}'
         "<style>:not(.katex-mathml)>math{font-size:1.15em}</style>")
 
 

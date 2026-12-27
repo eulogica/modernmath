@@ -642,3 +642,1894 @@ ex:ergodic-maps:
       The last claim of (2), for counting measure on the two truth values, which is twice the uniform
       measure: the exchange of the two points is ergodic, and its square, the identity, is not.
     checked: 2026-12-27
+
+# Flows and semiflows, and omega-limit sets (pages 41 and 42, 27 December 2026).
+
+# 41-flows-and-semiflows
+
+def:topological-flow:
+  - decl: Flow
+    match: definition
+    note: >-
+      The times form a type with a topology, an addition, and an element 0. Neither the associativity
+      of the addition nor its continuity is assumed, so the definition is more general. A semiflow is
+      the case of the times in [0, ∞). The condition on the preorder of an ordered topological monoid
+      is the class AddLeftMono, and T₊ is AddSubmonoid.nonneg.
+    checked: 2026-12-27
+
+prop:discrete-time-flows:
+  - decl: [Flow.fromIter, Homeomorph.flow, Homeomorph.toHomeomorph_flow_eq]
+    match: partial
+    note: >-
+      The first two construct the flow of ℕ from a continuous map and the flow of ℤ from a
+      homeomorphism, which are the first claims of (1) and (2). The third says that the time maps of
+      the second flow are the powers of the homeomorphism. That every flow of ℕ or of ℤ arises in this
+      way is not stated.
+    checked: 2026-12-27
+  - decl: Flow.map_nsmul
+    source: tauceti
+    match: partial
+    note: >-
+      For the time 1 of ℕ this is the formula φₙ = (φ₁)ⁿ, from which the second claim of (1) follows.
+      The second claim of (2) is not stated.
+    checked: 2026-12-27
+
+prop:time-maps:
+  - decl: [Flow.continuous, Flow.continuous_toFun, Flow.toHomeomorph]
+    match: partial
+    note: >-
+      The first says that y ↦ ϕ (t y) (f y) is continuous if t and f are. If t is the identity and f is
+      constant, this is the continuity of the trajectories, and the second is the continuity of the
+      time maps. The third is (3): it constructs the homeomorphism with the map φₜ and the inverse φ₋ₜ,
+      for a group of times whose addition need not be continuous.
+    checked: 2026-12-27
+  - decl: [Flow.map_nsmul, Flow.apply_comm]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the time nt in (1), where (ϕ t)^[n] is the n-th iterate, and (2). Together with
+      the link to Mathlib this is the whole proposition.
+    checked: 2026-12-27
+
+prop:flows-of-connected-monoids:
+  - decl: Flow.eq_id_of_discreteTopology
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) for discrete spaces. Statement (1) and the case of totally disconnected spaces are
+      not stated.
+    checked: 2026-12-27
+
+prop:uniform-convergence-of-time-maps:
+  - decl: IsCompact.mem_uniformity_of_prod
+    match: general
+    note: >-
+      For a map f that is continuous on the product of a set s and a compact set k, with values in a
+      uniform space, and for a point q of s and an entourage u, the pairs (f p x, f q x) with x ∈ k
+      belong to u for all p in a neighbourhood of q in s. If s is the space of the times, k = X, and
+      f = ϕ, this is the statement for the inverse of the entourage, which is an entourage as well.
+    checked: 2026-12-27
+  - decl: Flow.tendstoUniformly_nhds
+    source: tauceti
+    match: same
+    note: >-
+      TendstoUniformly along the filter 𝓝 s of the neighbourhoods of s is the condition with entourages
+      in the statement.
+    checked: 2026-12-27
+
+ex:topological-flows:
+  - decl: Flow.id
+    match: partial
+    note: >-
+      This is (1), the flow of identity maps.
+    checked: 2026-12-27
+  - decl: TauCeti.constantVelocityFlow
+    source: tauceti
+    match: partial
+    note: >-
+      The flow of ℝ with the time maps x ↦ x + tv on a real topological vector space, where v is a
+      vector. For the space ℝ and v = 1 this is (2).
+    checked: 2026-12-27
+
+def:flow-invariant-set:
+  - decl: [IsInvariant, IsForwardInvariant]
+    match: definition
+    note: >-
+      Both are defined for arbitrary families of maps X → X indexed by times, not only for flows. The
+      maximal invariant subset has no name: it is written {x | ∀ t, ϕ t x ∈ P}.
+    checked: 2026-12-27
+
+def:operations-on-flows:
+  - decl: [Flow.restrictAddSubmonoid, Flow.reverse, Flow.restrict]
+    match: definition
+    note: >-
+      The first is the restriction to a submonoid in (1), the second is (2), and the third is (3). The
+      change of time along an arbitrary homomorphism in (1) is not defined.
+    checked: 2026-12-27
+  - decl: [Flow.timeChange, Flow.reverse_eq_timeChange_neg_one, Flow.prod, Homeomorph.conjFlow]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is the change of time along t ↦ ct in (1), for times in a semiring with a continuous
+      multiplication, and the second says that the reversed flow is this change of time for c = −1. The
+      third is (4), and the fourth is (5).
+    checked: 2026-12-27
+
+prop:flow-invariant-sets:
+  - decl: [Flow.isInvariant_iff_image_eq, Set.mapsTo_iUnion_iUnion, Set.mapsTo_iInter_iInter,
+      Set.MapsTo.closure]
+    match: partial
+    note: >-
+      The first is the equivalence of (a) and (b) in (2). The other three give (1): a set A is invariant
+      if every time map maps A into A, which is written MapsTo (ϕ t) A A, and for one continuous map this
+      condition passes to unions, to intersections, and to closures. Statement (3) is not stated for
+      flows.
+    checked: 2026-12-27
+  - decl: [IsInvariant.flow_apply_mem_iff, IsInvariant.apply_mem_iff,
+      Flow.isInvariant_setOf_forall_apply_mem, Flow.setOf_forall_apply_mem_subset,
+      Flow.isClosed_setOf_forall_apply_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first gives the implication from (a) to (c) in (2). The second is the same for a family of maps
+      in place of a flow, if another map of the family sends the image of x back to x. The other three
+      are (4), except for the claim that Inv(P) contains every invariant subset of P.
+    checked: 2026-12-27
+
+def:flow-orbit:
+  - decl: [Flow.orbit, Flow.forwardOrbit]
+    match: definition
+    note: >-
+      The orbit is that of the additive action of the times, and the forward orbit is the orbit for the
+      restriction of the flow to the times t ≥ 0. Rest points have no name for flows: the condition is
+      written ∀ t, ϕ t x = x.
+    checked: 2026-12-27
+  - decl: Function.forwardOrbit
+    source: tauceti
+    match: definition
+    note: >-
+      The forward orbit of a point under a map of a set to itself.
+    checked: 2026-12-27
+
+prop:flow-orbits:
+  - decl: [Flow.isInvariant_orbit, Flow.mem_orbit_self, Flow.isForwardInvariant_forwardOrbit,
+      Flow.forwardOrbit_subset_orbit]
+    match: partial
+    note: >-
+      The orbit is invariant and contains x, the forward orbit is forward invariant, and it is contained
+      in the orbit. These are the claims of (1), except that x belongs to the forward orbit and that the
+      two sets are the smallest ones.
+    checked: 2026-12-27
+  - decl: [Flow.orbit_eq_iff, Flow.apply_eq_self_of_forall_pos, Function.self_mem_forwardOrbit,
+      Function.mapsTo_forwardOrbit, Set.MapsTo.forwardOrbit_subset_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the equivalence in (2), which is AddAction.orbit_eq_iff of Mathlib for the action of
+      the times. The second is (3) for commutative groups. The last three are the claim of (1) on the
+      forward orbit for the iterates of a map: it is the smallest set that contains x and that the map
+      sends into itself. Statement (4) is not among them.
+    checked: 2026-12-27
+
+prop:invariance-and-change-of-time:
+  - decl: Flow.orbit_restrict
+    match: partial
+    note: >-
+      This is (3). The orbit under the restricted flow is a subset of the subtype A, and it is written
+      as the preimage of the orbit under the inclusion.
+    checked: 2026-12-27
+  - decl: [Flow.orbit_reverse, IsInvariant.flow_reverse, IsInvariant.flow_timeChange]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the claims of (2) on orbits and, in one direction, on invariant sets. The third
+      is the claim of (1) on invariant sets for the change of time t ↦ ct. General homomorphisms and
+      rest points are not treated.
+    checked: 2026-12-27
+
+prop:finite-forward-orbits:
+  - decl: [Function.forwardOrbit_apply, Function.forwardOrbit_eq_insert,
+      Function.isPreperiodicPt_iff_finite_forwardOrbit,
+      Function.isPreperiodicPt_iff_exists_iterate_add_eq,
+      Function.mem_forwardOrbit_iff_exists_lt_ncard]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1). The next two are (2): IsPreperiodicPt f x is the condition (c), the third
+      declaration says that it is equivalent to (a), and the fourth that it is equivalent to (b), where
+      n is written m + k with k > 0. The fifth is (3).
+    checked: 2026-12-27
+
+def:semiconjugacy-of-flows:
+  - decl: [Flow.IsSemiconjugacy, Flow.IsFactorOf]
+    match: definition
+    note: >-
+      The semiconjugacies and the factors, where IsFactorOf ψ ϕ says that ψ is a factor of ϕ. That π is
+      equivariant is written ∀ t, Function.Semiconj π (ϕ t) (ψ t). A conjugacy is a homeomorphism that is
+      a semiconjugacy, and it has no name.
+    checked: 2026-12-27
+
+prop:semiconjugacies-of-flows:
+  - decl: [Flow.IsSemiconjugacy.comp, Flow.IsFactorOf.self, Flow.IsFactorOf.trans,
+      Flow.isSemiconjugacy_id_iff_eq]
+    match: partial
+    note: >-
+      The first three are (1), and the fourth is (2). Statements (3) and (4) are not in Mathlib.
+    checked: 2026-12-27
+  - decl: [Homeomorph.map_flow_symm, Homeomorph.isSemiconjugacy_conjFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (3): it says that the inverse homeomorphism is equivariant. The second says that k is
+      a semiconjugacy from φ to the transported flow in (4); the uniqueness of this flow is not stated.
+    checked: 2026-12-27
+
+prop:orbits-under-semiconjugacies:
+  - decl: [Function.Semiconj.mapsTo_image, Function.Semiconj.mapsTo_preimage]
+    match: partial
+    note: >-
+      These are the two claims of (2) for one time t: Function.Semiconj π (ϕ t) (ψ t) is the equivariance
+      for this time, and a set is invariant if every time map maps it into itself.
+    checked: 2026-12-27
+  - decl: Function.Semiconj.image_forwardOrbit
+    source: tauceti
+    match: partial
+    note: >-
+      This is the claim of (1) on forward orbits for the iterates of two maps of sets, that is, for
+      flows of ℕ. Orbits for other times, rest points, and (3) are not treated.
+    checked: 2026-12-27
+
+prop:divergence-of-times:
+  - decl: Flow.tendsto_abs_atTop_of_forall_apply_ne
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis that z does not belong to the orbit of y is written as φₜ(y) ≠ z for all t. The
+      proof contains Lemma~\ref{lem:points-joined-by-compact-times} for the interval [−K, K].
+    checked: 2026-12-27
+
+prop:uniform-hitting-time:
+  - decl: Flow.exists_forall_exists_mem_Ioo_apply_mem
+    source: tauceti
+    match: same
+    note: >-
+      The preorder is assumed to be directed and without maximal elements. This is equivalent to the
+      condition that any two times s and t have a common upper bound u with s < u and t < u.
+    checked: 2026-12-27
+
+prop:homotopy-along-trajectories:
+  - decl: Flow.homotopic_of_eq_apply
+    source: tauceti
+    match: same
+    note: >-
+      In place of a subspace Z there is a space with an embedding ι into X. The two maps F₀ and F₁ to Z
+      are given as continuous maps with ι(F₀(y)) = ϕ (τ₀ y) (p y) and ι(F₁(y)) = ϕ (τ₁ y) (p y), because
+      the relation of being homotopic is defined for continuous maps. So their continuity, which the
+      statement mentions as well, is a hypothesis there; it is Flow.continuous of Mathlib.
+    checked: 2026-12-27
+
+cor:time-maps-homotopic-to-the-identity:
+  - decl: [Flow.homotopic_id, Flow.homotopic_id_restrict]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the second is (2).
+    checked: 2026-12-27
+
+thm:time-coordinates:
+  - decl: [Flow.timeSliceHomeomorph, Flow.timeSliceHomeomorph_fst, Flow.timeSliceHomeomorph_snd_coe,
+      Flow.timeSliceHomeomorph_symm_apply, Flow.timeSliceHomeomorph_flow]
+    source: tauceti
+    match: same
+    note: >-
+      The first constructs the homeomorphism, the next three give its two components and its inverse, and
+      the last says that it carries φₜ to the translation by t.
+    checked: 2026-12-27
+
+cor:parallelisable-flows:
+  - decl: [Flow.timeSliceHomeomorph, Flow.timeSliceHomeomorph_flow]
+    source: tauceti
+    match: partial
+    note: >-
+      A flow with a time coordinate is conjugate to a translation flow, and so it is parallelisable. The
+      converse is not stated.
+    checked: 2026-12-27
+
+prop:flows-with-a-time-coordinate-are-proper:
+  - decl: Flow.isProperMap_flow_pair_of_timeCoordinate
+    source: tauceti
+    match: same
+    note: >-
+      The space is Hausdorff, and the time coordinate is a continuous function c with
+      c(φₜ(x)) = t + c(x).
+    checked: 2026-12-27
+
+prop:phase-shift-of-orbit-integrals:
+  - decl: Flow.abs_sub_intervalIntegral_phase_le
+    source: tauceti
+    match: same
+    note: >-
+      The integrals are interval integrals, which change their sign with the order of the limits.
+    checked: 2026-12-27
+
+# 42-omega-limit-sets
+
+def:limit-set:
+  - decl: omegaLimit
+    match: definition
+    note: >-
+      The limit set along a filter, for an arbitrary family of maps. The omega-limit set is its case of
+      the filter atTop and the alpha-limit set its case of the filter atBot, with the notations ω⁺ and
+      ω⁻.
+    checked: 2026-12-27
+
+prop:points-of-a-limit-set:
+  - decl: [mem_omegaLimit_iff_frequently₂, mem_omegaLimit_singleton_iff_mapClusterPt]
+    match: same
+    note: >-
+      The first is (1), and the second is (2). That a condition holds frequently along a filter means
+      that every set of the filter contains an index for which it holds.
+    checked: 2026-12-27
+
+prop:limit-sets-by-sequences:
+  - decl: [mem_omegaLimit_singleton_iff_mapClusterPt, MapClusterPt.exists_seq_tendsto,
+      Filter.Tendsto.mapClusterPt, MapClusterPt.of_comp]
+    match: partial
+    note: >-
+      The case in which A is a point z, for every filter that is generated by countably many sets. The
+      first says that the points of the limit set are the cluster points of the trajectory of z, and the
+      second gives the times tₙ for a cluster point. For the converse, the limit of the sequence is a
+      cluster point of it by the third, and by the fourth it is a cluster point of the trajectory.
+    checked: 2026-12-27
+
+prop:rules-for-limit-sets:
+  - decl: [isClosed_omegaLimit, omegaLimit_subset_closure_image2, omegaLimit_eq_biInter_inter,
+      omegaLimit_mono_right, omegaLimit_mono_left, omegaLimit_union, omegaLimit_inter,
+      omegaLimit_iUnion, closure_minimal]
+    match: same
+    note: >-
+      The first three are (1), where the sets M ⊆ N are written M ∩ N. The next two are (2), where f₁ ≤ f₂
+      says that the filter f₁ is finer than f₂, and the next three are (3). Statement (4) is the second
+      declaration followed by the last one, by which a closed set that contains φ_M(A) contains its
+      closure.
+    checked: 2026-12-27
+  - decl: TauCeti.omegaLimit_subset_of_isClosed_absorbing
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4) in one declaration.
+    checked: 2026-12-27
+
+lem:limit-sets-and-maps:
+  - decl: ["mapsTo_omegaLimit'", omegaLimit_image_eq, omegaLimit_subset_of_tendsto]
+    match: partial
+    note: >-
+      The first is (1), with an arbitrary set that contains g(A) in place of g(A). The second is the
+      case of (1) in which k is the identity, with an equality. The third is the last claim of (2) for a
+      map m of the set of times into itself, so that S = T. The equation in (2) is not stated.
+    checked: 2026-12-27
+
+thm:limit-sets-and-compactness:
+  - decl: [isClosed_omegaLimit, omegaLimit_subset_closure_image2, IsCompact.of_isClosed_subset,
+      nonempty_omegaLimit_of_isCompact_absorbing,
+      "eventually_closure_subset_of_isCompact_absorbing_of_isOpen_of_omegaLimit_subset'"]
+    match: same
+    note: >-
+      The first three are (1): the limit set is closed, it is contained in the closure of φ_N(A) and so
+      in K, and a closed subset of a compact set is compact. The fourth is (2), and the fifth is (3), for
+      open sets in place of neighbourhoods. The version of the fifth for Hausdorff spaces, without the
+      prime at the end of its name, has the hypothesis φ_N(A) ⊆ K.
+    checked: 2026-12-27
+  - decl: TauCeti.isCompact_omegaLimit_of_isCompact_absorbing
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in (1) in one declaration, for Hausdorff spaces.
+    checked: 2026-12-27
+
+prop:limit-set-of-a-convergent-trajectory:
+  - decl: [mem_omegaLimit_singleton_iff_mapClusterPt, IsCompact.tendsto_nhds_of_unique_mapClusterPt]
+    match: partial
+    note: >-
+      These give (2), also for spaces that are not Hausdorff spaces: by the first the points of the limit
+      set are the cluster points of the trajectory, and by the second a map with values in a compact set
+      from some point of the filter on tends to its only cluster point in this set.
+    checked: 2026-12-27
+  - decl: TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1). Together with the link to Mathlib this is the whole proposition.
+    checked: 2026-12-27
+
+thm:connected-limit-sets:
+  - decl: [Flow.isConnected_omegaLimit_of_hasBasis, Filter.HasBasis.isConnected_setOf_mapClusterPt]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which A is a point. The first is for flows. The second is for the set of the cluster
+      points of an arbitrary map of the times, so that it covers every family of maps, and it asks for
+      the continuity of this map only on the sets of a base of the filter. The hypothesis on the filter
+      is that it has a base of preconnected sets.
+    checked: 2026-12-27
+
+thm:continuous-images-of-limit-sets:
+  - decl: mapsTo_omegaLimit
+    match: partial
+    note: >-
+      The inclusion of the image of the limit set in the limit set of the composed family, for every set
+      A and without a condition of compactness: the case in which ga is the identity and gb = k.
+    checked: 2026-12-27
+  - decl: IsCompact.exists_mapClusterPt_of_comp
+    source: tauceti
+    match: partial
+    note: >-
+      The other inclusion in the case in which A is a point, written with cluster points: every cluster
+      point of k ∘ u is the image of a cluster point of u in the compact set. The map k need only be
+      continuous on this set.
+    checked: 2026-12-27
+
+lem:translation-invariant-filters:
+  - decl: [Filter.map_add_atTop_eq, Filter.map_add_atTop_eq_nat]
+    match: partial
+    note: >-
+      The first is (2) for ℤ and ℝ, stated for directed ordered commutative groups. It applies to the
+      usual order and to the opposite order. The second is (2) for ℕ. Both are written with the
+      translation a ↦ a + k.
+    checked: 2026-12-27
+  - decl: [TauCeti.map_add_atTop_nonneg_eq, TauCeti.map_add_atBot_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2) for [0, ∞), and the second is (2) for the opposite order of ℤ and ℝ, written with
+      the filter atBot. Statement (1) is not among them.
+    checked: 2026-12-27
+
+thm:invariance-of-limit-sets:
+  - decl: [isClosed_omegaLimit, Flow.isInvariant_omegaLimit]
+    match: same
+    note: >-
+      The first says that the limit set is closed, and the second that it is invariant. The hypothesis
+      that s ↦ t + s tends to f along f for every t is the translation invariance of the filter.
+    checked: 2026-12-27
+
+prop:limit-sets-of-limit-points:
+  - decl: Flow.omegaLimit_omegaLimit
+    match: partial
+    note: >-
+      The second claim, for commutative groups of times.
+    checked: 2026-12-27
+  - decl: [Flow.omegaLimit_subset_of_subset_omegaLimit,
+      Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the first claim, for two filters on an arbitrary monoid of times. The other claims are
+      cases of it: B is the limit set itself or a point y, and the filters are those of
+      Lemma~\ref{lem:translation-invariant-filters}(2). The second declaration states the claim on
+      alpha-limit sets for the omega-limit set of a point.
+    checked: 2026-12-27
+
+prop:limit-sets-of-time-images:
+  - decl: [Flow.omegaLimit_image_eq, Flow.omegaLimit_image_subset]
+    match: partial
+    note: >-
+      The first is the equation ω(φₜ(A)) = ω(A) for commutative groups of times and filters that are
+      invariant under all translations. It covers the omega-limit and the alpha-limit sets for ℤ and ℝ.
+      The second is the inclusion ⊆ for monoids, such as ℕ and [0, ∞), for which the other inclusion is
+      not stated. The formula with the image of the filter is not stated.
+    checked: 2026-12-27
+
+thm:time-maps-on-limit-sets:
+  - decl: Flow.image_omegaLimit_eq_of_eventually_mem
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which A is a point. The equation for the filter is written as two inclusions.
+    checked: 2026-12-27
+
+prop:limits-of-trajectories-are-rest-points:
+  - decl: Flow.isFixedPt_of_tendsto_of_tendsto_add
+    source: tauceti
+    match: general
+    note: >-
+      The conclusion φₜ(p) = p is stated for one time t, under the hypothesis on the translation by this
+      time alone. For a translation invariant filter this gives the statement.
+    checked: 2026-12-27
+
+thm:limit-set-of-a-trajectory-in-a-compact-set:
+  - decl: [TauCeti.isCompact_omegaLimit_of_eventually_mem, Flow.isConnected_omegaLimit_of_hasBasis,
+      Flow.image_omegaLimit_eq_of_eventually_mem]
+    source: tauceti
+    match: general
+    note: >-
+      The first is (3) for open sets, and (1) without the connectedness. The second is the connectedness,
+      and the third is (2). They are stated for general times and for a filter f on the times. The theorem
+      is the case in which the times are those of ℝ or of [0, ∞) and f is atTop. The second asks for a
+      base of f of preconnected sets, which the intervals [s, ∞) form, and the third asks that the
+      translation by t preserve f, which is Lemma~\ref{lem:translation-invariant-filters}(2).
+    checked: 2026-12-27
+
+cor:convergence-to-a-totally-disconnected-set:
+  - decl: [TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset_of_isTotallyDisconnected,
+      TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset, Flow.isFixedPt_of_tendsto_of_tendsto_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the convergence to a point of C for every map u of ℝ into X that is continuous on
+      [a, ∞) and maps [a, ∞) into K, and the second is its case of a finite set C. The limit set is
+      written as the set of the cluster points of u, which is the same by
+      Proposition~\ref{prop:points-of-a-limit-set}(2). The trajectory of x is such a map with a = t₀; for
+      a semiflow it is continued to the times t < 0 with the value x. The third says for one time t that
+      the limit is fixed by φₜ.
+    checked: 2026-12-27
+
+thm:attraction-to-the-maximal-invariant-subset:
+  - decl: [Flow.omegaLimit_subset_setOf_forall_apply_mem, Flow.eventually_mapsTo_of_isCompact_of_isOpen]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the second is (2), for open sets in place of neighbourhoods. The maximal
+      invariant subset of P is written {x | ∀ t, ϕ t x ∈ P}.
+    checked: 2026-12-27
+
+cor:limit-sets-under-semiconjugacies:
+  - decl: mapsTo_omegaLimit
+    match: partial
+    note: >-
+      This is (1), for arbitrary families of maps. Statement (2) is not stated. If A is a point, its case
+      of a Hausdorff space follows from the link of
+      Theorem~\ref{thm:continuous-images-of-limit-sets} to Tau Ceti.
+    checked: 2026-12-27
+
+# Birkhoff sums, the Koopman operator, and the ergodic theorems (pages 28, 29, and 40, 27 December 2026).
+
+# Birkhoff sums and the ergodic theorems (pages 28, 29, and 40, 27 December 2026).
+
+# 28-birkhoff-sums
+
+def:birkhoff-sum:
+  - decl: [birkhoffSum, birkhoffAverage]
+    match: definition
+    note: >-
+      birkhoffSum f g n x is S_n g(x) for the map f. The average is defined for a module over a
+      division semiring R and for every n, as (n : R)⁻¹ times the sum, so that it is 0 if n is 0 in R.
+    checked: 2026-12-27
+
+prop:rules-for-birkhoff-sums:
+  - decl: [birkhoffSum_zero, birkhoffSum_one, birkhoffSum_add_right, birkhoffSum_succ,
+      birkhoffSum_succ', birkhoffSum_add, map_comp_birkhoffSum, birkhoffSum_comp,
+      birkhoffSum_of_comp_eq, Function.IsFixedPt.birkhoffSum_eq, birkhoffSum_comp_sub_birkhoffSum,
+      birkhoffAverage_add, map_comp_birkhoffAverage, birkhoffAverage_comp,
+      birkhoffAverage_comp_sub_birkhoffAverage, birkhoffAverage_of_comp_eq,
+      birkhoffAverage_congr_ring]
+    match: same
+    note: >-
+      The first five are (1), and the next two are (2). Then come (3), the two claims of (4), and (5).
+      The following five are (6), over a division semiring; the scalar multiples are the case of
+      map_comp_birkhoffAverage in which the homomorphism is the multiplication by a scalar. The last
+      declaration is the remark after Definition~\ref{def:birkhoff-sum} that the average does not
+      depend on the field.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-semiconjugacies-iterates:
+  - decl: [Function.Semiconj.birkhoffSum_comp, TauCeti.birkhoffSum_iterate_birkhoffSum]
+    source: tauceti
+    match: same
+    note: The first is (1), and the second is (2).
+    checked: 2026-12-27
+
+prop:birkhoff-sums-of-coboundaries:
+  - decl: [TauCeti.birkhoffSum_comp_sub_self_apply, TauCeti.add_apply_sub_eq_iff_sub_comp_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the formula for S_n(ψ ∘ T − ψ), which is one implication of (1); the other one is the
+      case n = 1 of the condition, because S_1 f = f. The second says that if b + c ∘ T − c = a, then
+      b + d ∘ T − d = a holds if and only if d − c is invariant; (2) is the case b = 0 and a = f.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-at-periodic-points:
+  - decl: Function.IsPeriodicPt.birkhoffSum_apply_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The first equation of (1), for values in a commutative monoid. The formula for the sum of qp + r
+      terms is not stated.
+    checked: 2026-12-27
+  - decl: Function.IsFixedPt.tendsto_birkhoffAverage
+    match: partial
+    note: Statement (2) for a fixed point, that is, for the period 1.
+    checked: 2026-12-27
+
+thm:cohomological-equation-on-cycles:
+  - decl: [TauCeti.cyclicCorrection, TauCeti.cyclicCorrection_apply_sub_cyclicCorrection,
+      Function.IsPeriodicPt.birkhoffSum_apply_eq, TauCeti.exists_add_apply_sub_eq_iff,
+      TauCeti.birkhoffAverage_eq_of_birkhoffSum_eq_nsmul]
+    source: tauceti
+    match: same
+    note: >-
+      cyclicCorrection is the function c of (1). The second declaration is the equation for c, and the
+      third the invariance of S_m b, both at a point x with T^m(x) = x; so they give the last statement
+      of the theorem, and (1) if every point is of this kind. The fourth says that an invariant function
+      a is cohomologous to b if and only if S_m b = m a, and by the last one a is then the average; this
+      is (2). The scalars form a division ring.
+    checked: 2026-12-27
+
+prop:birkhoff-averages-in-normed-spaces:
+  - decl: [dist_birkhoffSum_birkhoffSum_le, dist_birkhoffAverage_birkhoffAverage,
+      dist_birkhoffSum_apply_birkhoffSum, dist_birkhoffAverage_apply_birkhoffAverage,
+      tendsto_birkhoffAverage_apply_sub_birkhoffAverage]
+    match: same
+    note: The first two are (1), and the others are (2), with distances in place of norms.
+    checked: 2026-12-27
+
+prop:convergence-of-birkhoff-averages:
+  - decl: [TauCeti.norm_birkhoffAverage_le, TauCeti.tendsto_inv_add_smul_birkhoffSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1). The second is the first claim of (2), for values in a topological module over ℝ.
+      The limit of (1/n) f(T^n(x)) and statement (3) are not among them.
+    checked: 2026-12-27
+
+prop:upper-and-lower-limits-of-birkhoff-averages:
+  - decl: [TauCeti.limsup_birkhoffAverage_apply_eq_limsup_birkhoffAverage,
+      TauCeti.liminf_birkhoffAverage_apply_eq_liminf_birkhoffAverage]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equation for the upper limit and the second that for the lower limit, at every
+      point x. The limits are taken in EReal.
+    checked: 2026-12-27
+
+prop:birkhoff-averages-of-nonexpansive-maps:
+  - decl: [uniformEquicontinuous_birkhoffAverage, isClosed_setOfPred_tendsto_birkhoffAverage]
+    match: same
+    note: >-
+      LipschitzWith 1 is the hypothesis on T. The distance may take the value ∞ and may be 0 for two
+      different points. The family in (1) contains also the average for n = 0, which is 0 in Mathlib.
+    checked: 2026-12-27
+
+prop:measurability-of-birkhoff-sums:
+  - decl: [measurable_birkhoffSum, measurable_birkhoffAverage,
+      MeasureTheory.QuasiMeasurePreserving.birkhoffSum_ae_eq_of_ae_eq,
+      MeasureTheory.QuasiMeasurePreserving.birkhoffAverage_ae_eq_of_ae_eq,
+      aestronglyMeasurable_birkhoffSum, aestronglyMeasurable_birkhoffAverage,
+      integrable_birkhoffSum, integrable_birkhoffAverage]
+    match: same
+    note: >-
+      The first two are (1), for values in a measurable monoid; the next four are (2); and the last two
+      are (3). The equality almost everywhere is stated for each n; that almost every point satisfies
+      all of them follows because the numbers n are countable.
+    checked: 2026-12-27
+
+prop:integrals-of-birkhoff-averages:
+  - decl: [MeasureTheory.MeasurePreserving.integral_birkhoffSum,
+      MeasureTheory.MeasurePreserving.integral_birkhoffAverage,
+      MeasureTheory.Lp.coe_compMeasurePreservingₗᵢ,
+      MeasureTheory.Lp.coeFn_birkhoffAverage_compMeasurePreserving,
+      MeasureTheory.MeasurePreserving.eLpNorm_birkhoffAverage_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the others are (2). The third says that the composition with T on L^p is
+      the function that underlies Mathlib's linear isometry MeasureTheory.Lp.compMeasurePreservingₗᵢ, for
+      1 ≤ p ≤ ∞. The fourth says that the average of the
+      elements U^k g of L^p is represented by the average of a function that represents g, so that this
+      average belongs to L^p. The last is the bound on the norm; it is stated without a hypothesis on
+      the measurability of f, because eLpNorm is ∞ for a function that is not almost everywhere
+      strongly measurable.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-of-measures:
+  - decl: [MeasureTheory.integrable_finsetSum_measure, integral_birkhoffSum_measure,
+      integral_birkhoffAverage_measure, MeasureTheory.integral_dirac',
+      MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage]
+    match: same
+    note: >-
+      The measures form a commutative monoid and a module over ℝ≥0, so that σ is birkhoffSum f μ n x and
+      σ/n is birkhoffAverage ℝ≥0 f μ n x for the map f and the family μ. The functions have values in a
+      normed space. The last claim is the case in which μ y is Measure.dirac y, by the fourth
+      declaration. The last declaration states it for n + 1 points and every function g, if the sets
+      with one element are measurable.
+    checked: 2026-12-27
+
+def:maximal-function:
+  - decl: [birkhoffMax, birkhoffAverageSup]
+    match: definition
+    note: >-
+      birkhoffMax f g n is the function M_n g for the map f, also for values in an ordered monoid.
+      birkhoffAverageSup f g is the supremum in EReal of the averages for all n ≥ 0, where the average
+      for n = 0 is 0, and so it is max(0, g*). For a ≥ 0 it is greater than a at the same points as g*.
+    checked: 2026-12-27
+
+lem:maxima-of-birkhoff-sums:
+  - decl: [birkhoffMax_succ, birkhoffMax_le_indicator_add_comp]
+    match: same
+    note: >-
+      The first is (1), for values in a lattice-ordered abelian group, and the second is (2), for values
+      in a linearly ordered one. The support of birkhoffMax f g n is the set on which M_n g > 0, since
+      M_n g ≥ 0.
+    checked: 2026-12-27
+
+thm:maximal-ergodic-theorem:
+  - decl: [setIntegral_support_birkhoffMax_nonneg, setIntegral_birkhoffSumSup_nonneg]
+    match: same
+    note: >-
+      The first is the inequality for E_n and the second that for E, for an arbitrary measure. The
+      support of birkhoffMax f g n is E_n, and E is the set on which birkhoffSumSup f g > 0; the sum for
+      n = 0, which is 0, does not change this set.
+    checked: 2026-12-27
+
+thm:maximal-inequality:
+  - decl: mul_measureReal_lt_birkhoffAverageSup_le_integral
+    match: partial
+    note: >-
+      The inequality for the set E, for a finite measure, an integrable function, and a ≥ 0. The sets
+      E_N, negative numbers a, infinite measures, and functions in L^p with p > 1 are not among the
+      cases.
+    checked: 2026-12-27
+
+cor:weak-type-inequality-for-birkhoff-averages:
+  - decl: mul_measureReal_lt_birkhoffAverageSup_le_norm
+    match: partial
+    note: The inequality for a finite measure and p = 1.
+    checked: 2026-12-27
+  - decl: [MeasureTheory.MeasurePreserving.ae_birkhoffAverageSup_norm_lt_top,
+      TauCeti.norm_birkhoffAverage_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim for a finite measure and p = 1: the first says that the maximal function of ‖f‖ is
+      finite almost everywhere, and the second that the averages of ‖f‖ bound the norms of those of f.
+    checked: 2026-12-27
+
+# 29-koopman-operator-mean-ergodic-theorem
+
+def:koopman-operator:
+  - decl: [MeasureTheory.AEEqFun.compQuasiMeasurePreserving,
+      MeasureTheory.AEEqFun.coeFn_compQuasiMeasurePreserving, MeasureTheory.Lp.compMeasurePreservingₗ,
+      MeasureTheory.Lp.compMeasurePreservingₗᵢ]
+    match: definition
+    note: >-
+      The first is the map g ↦ g ∘ T on the classes of almost everywhere strongly measurable functions,
+      for a nonsingular map T and values in any topological space, and the second is its description by
+      representatives. The third is the linear map on L^p for every p, if T preserves the measure, and
+      the last is the linear isometry for 1 ≤ p ≤ ∞.
+    checked: 2026-12-27
+  - decl: [TauCeti.Probability.koopmanMarkov, TauCeti.Probability.coeFn_koopmanMarkov]
+    source: tauceti
+    match: definition
+    note: >-
+      The same map as a linear map on the classes of measurable real functions, for a map T that
+      preserves the measure.
+    checked: 2026-12-27
+
+prop:rules-for-the-koopman-operator:
+  - decl: [MeasureTheory.AEEqFun.compQuasiMeasurePreserving_id,
+      MeasureTheory.AEEqFun.compQuasiMeasurePreserving_comp,
+      MeasureTheory.AEEqFun.compQuasiMeasurePreserving_iterate,
+      MeasureTheory.AEEqFun.comp_compQuasiMeasurePreserving]
+    match: partial
+    note: >-
+      For nonsingular maps. The first three are (2). The last says that U_T commutes with the composition
+      with a continuous function; the complex conjugate and the absolute value in (1) are cases of it.
+    checked: 2026-12-27
+  - decl: [TauCeti.Probability.koopmanMarkov, TauCeti.Probability.koopmanMarkov_one,
+      TauCeti.Probability.koopmanMarkov_mul, TauCeti.Probability.koopmanMarkov_monotone]
+    source: tauceti
+    match: partial
+    note: >-
+      The other rules of (1), for real functions and maps that preserve the measure: koopmanMarkov is a
+      linear map, and the next three are the rules for the function 1, for products, and for
+      inequalities. They are not stated for complex functions or for nonsingular maps.
+    checked: 2026-12-27
+
+def:invariant-sigma-algebra:
+  - decl: [MeasurableSpace.invariants, MeasurableSpace.measurableSet_invariants]
+    match: definition
+    note: >-
+      The σ-algebra invariants f consists of the measurable sets s with f⁻¹(s) = s. It is defined for
+      every map f.
+    checked: 2026-12-27
+
+prop:functions-measurable-for-invariant-sets:
+  - decl: [MeasurableSpace.invariants, MeasurableSpace.le_invariants_iterate,
+      MeasurableSpace.measurable_invariants_dom, MeasurableSpace.comp_eq_of_measurable_invariants,
+      MeasurableSpace.measurable_invariants_of_semiconj]
+    match: same
+    note: >-
+      The first two are (1); that the invariant sets form a σ-algebra is part of the definition of
+      invariants. The next two are (2): a map g is measurable for the invariant sets if and only if it
+      is measurable and (g ∘ T)⁻¹(s) = g⁻¹(s) for every measurable set s, and if the sets with one
+      element are measurable, then g ∘ T = g. The last one is (3).
+    checked: 2026-12-27
+
+thm:almost-invariant-functions:
+  - decl: [TauCeti.Probability.aestronglyMeasurable_invariants_iff_comp_ae_eq,
+      TauCeti.Probability.AEStronglyMeasurable.comp_ae_eq_of_invariants]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2) for real functions. The second is the implication from right to left in (2), for
+      values in a pseudometrizable space in which the sets with one element are measurable. Statement (1)
+      and the other implication of (2) for values in a metric space are not among them.
+    checked: 2026-12-27
+  - decl: TauCeti.aestronglyMeasurable_aeSMulInvariants_iff
+    source: tauceti
+    match: related
+    note: >-
+      The equivalence for values in every metrizable space, but with the measurable sets that are almost
+      invariant in place of the invariant sets. It is stated for actions; a map acts by its iterates.
+      Theorem~\ref{thm:almost-invariant-sets} compares the two kinds of sets.
+    checked: 2026-12-27
+
+prop:fixed-space-of-the-koopman-operator:
+  - decl: [TauCeti.Probability.fixedSpace, TauCeti.Probability.compMeasurePreserving_eq_self_iff,
+      TauCeti.Probability.isClosed_fixedSpace, TauCeti.Probability.mem_fixedSpace_iterate,
+      TauCeti.Probability.mem_fixedSpace_iff_aestronglyMeasurable_invariants,
+      TauCeti.Probability.fixedSpace_eq_lpMeas_invariants]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are the first and the last statement, for values in a normed space: fixedSpace is
+      the linear subspace F, it is closed, and its elements are fixed by the iterates. The last two are
+      the description by functions that are measurable for the invariant sets, for real functions only.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-for-maps:
+  - decl: [TauCeti.Probability.metProjection, TauCeti.Probability.birkhoffAverage_tendsto_metProjection]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a Hilbert space and an arbitrary invariant measure; the theorem is the
+      case in which this space is the field of the scalars. metProjection is the orthogonal projection of
+      L² onto fixedSpace, the space of the g with g ∘ T = g almost everywhere, and the averages are those
+      of the isometry g ↦ g ∘ T of L².
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-conditional-expectation:
+  - decl: [TauCeti.Probability.metProjection_ae_eq_condExp,
+      TauCeti.Probability.tendsto_eLpNorm_birkhoffAverage_sub_condExp]
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: the restriction of the measure to the invariant sets
+      (Measure.trim) is σ-finite, and f is a real function that is integrable and square integrable. The
+      first is the statement on the projection, for metProjection as in
+      Theorem~\ref{thm:mean-ergodic-theorem-for-maps}, and the second is the convergence.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-in-lebesgue-spaces:
+  - decl: MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure, values in a Banach space, and 1 ≤ p < ∞. The declaration has the same short
+      name as the one for L² in the namespace TauCeti.Probability.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-for-ergodic-maps:
+  - decl: [PreErgodic.condExp_invariants_ae_eq_average,
+      Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_average]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), for a map whose almost invariant sets are null or conull. It needs no hypothesis
+      on f, because both sides are 0 in Lean if f is not integrable. The second is (2). The average
+      ⨍ f ∂μ is the mean value m(f). The measure 0, for which both statements are trivial, is allowed.
+    checked: 2026-12-27
+
+thm:ergodicity-and-averages:
+  - decl: [PreErgodic.condExp_invariants_ae_eq_integral,
+      MeasureTheory.MeasurePreserving.ergodic_of_condExp_indicator,
+      Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains the implication from (a) to (b), and the second is the one from (b) to (a), for
+      a π-system that contains the whole space X. If X is not in 𝒞, one can add it, because
+      E(1 | I_T) = 1 = μ(X). The third, for p = 1, is the implication from (a) to (d). Condition (c) and
+      the implication from (d) to (a) are not among them.
+    checked: 2026-12-27
+
+def:eigenfunction-of-a-map:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢ, Module.End.HasEigenvalue,
+      Module.End.HasEigenvector]
+    match: definition
+    note: >-
+      Eigenvalues and eigenvectors are defined for the endomorphisms of a module, here for the linear map
+      g ↦ g ∘ T of L^p that compMeasurePreservingₗᵢ gives.
+    checked: 2026-12-27
+  - decl: MeasureTheory.Lp.mem_eigenspace_compMeasurePreservingₗᵢ_iff
+    source: tauceti
+    match: related
+    note: >-
+      An element f of L^p is in the eigenspace of g ↦ g ∘ T for c if and only if f ∘ T = c f almost
+      everywhere.
+    checked: 2026-12-27
+
+prop:eigenfunctions-of-measure-preserving-maps:
+  - decl: [LinearIsometry.norm_eq_one_of_hasEigenvalue,
+      MeasureTheory.Lp.hasEigenvector_compMeasurePreservingₗᵢ_star]
+    source: tauceti
+    match: partial
+    note: >-
+      Two claims of (1): |c| = 1 for every eigenvalue c of a linear isometry, and the complex conjugate
+      of an eigenfunction for c is one for the conjugate of c. The invariance of |f| and the statements
+      (2) and (3) are not among them.
+    checked: 2026-12-27
+
+prop:averages-with-a-factor:
+  - decl: ContinuousLinearMap.tendsto_twistedAverage_starProjection_eigenspace
+    source: tauceti
+    match: general
+    note: >-
+      For every operator on a real or complex Hilbert space whose norm is at most 1, and every scalar c
+      with |c| = 1. The limit is the orthogonal projection onto the eigenspace for c. The proposition is
+      the case of the isometry g ↦ g ∘ T of L², whose eigenspace for c consists of the functions g with
+      g ∘ T = c g almost everywhere (MeasureTheory.Lp.mem_eigenspace_compMeasurePreservingₗᵢ_iff).
+    checked: 2026-12-27
+
+thm:eigenfunctions-of-ergodic-maps:
+  - decl: [Ergodic.exists_ae_eq_const_norm_of_hasEigenvector, Ergodic.ae_ne_zero_of_hasEigenvector,
+      Ergodic.eigenspace_eq_span_singleton, Ergodic.finrank_eigenspace_eq_one,
+      Ergodic.eigenspace_one_eq_span_const]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a normed field, an arbitrary measure, and 1 ≤ p ≤ ∞. The first two are
+      (1), and the next two are (2). The last is the case c = 1 of (2) for a finite measure, where the
+      eigenspace consists of the constant functions.
+    checked: 2026-12-27
+
+thm:group-of-eigenvalues:
+  - decl: [Ergodic.koopmanEigenvalues, Ergodic.mem_koopmanEigenvalues_iff,
+      Ergodic.image_coe_koopmanEigenvalues]
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure that is not 0. koopmanEigenvalues h p is a subgroup of the circle, which
+      consists of the eigenvalues on L^p of modulus 1; the last declaration says that these are all the
+      eigenvalues in ℂ.
+    checked: 2026-12-27
+
+ex:eigenvalues-on-the-circle:
+  - decl: [AddCircle.fourierBasis, AddCircle.coe_fourierBasis, AddCircle.ergodic_add_right,
+      AddCircle.ergodic_zsmul]
+    match: partial
+    note: >-
+      The first two say that the functions e_n form an orthonormal basis of L², on a circle of any
+      length. The third contains the ergodicity of the rotation in (1): it is ergodic if and only if α
+      has infinite order. The last is the ergodicity in (2). The claims on eigenvalues are not among
+      them.
+    checked: 2026-12-27
+
+# 40-pointwise-ergodic-theorem
+
+thm:convergence-of-birkhoff-averages-almost-everywhere:
+  - decl: [MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp,
+      MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp]
+    source: tauceti
+    match: partial
+    note: >-
+      For a finite measure, where every function in L^p is integrable and the limit is the conditional
+      expectation. The first is the convergence almost everywhere, and the second the convergence in
+      L^p, for p = 1 as well. Infinite measures are not treated.
+    checked: 2026-12-27
+
+thm:birkhoff-ergodic-theorem:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure and an integrable function with values in a Banach space, as here. The
+      σ-algebra of the invariant sets is MeasurableSpace.invariants T.
+    checked: 2026-12-27
+
+thm:birkhoff-theorem-for-ergodic-maps:
+  - decl: [Ergodic.ae_tendsto_birkhoffAverage_average, Ergodic.ae_tendsto_birkhoffAverage_integral]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the theorem, where the average ⨍ f ∂μ is the integral of f divided by μ(X). The second
+      is its case of a probability measure.
+    checked: 2026-12-27
+
+cor:frequency-of-visits:
+  - decl: [Ergodic.ae_tendsto_card_filter_iterate_mem_div,
+      Ergodic.ae_eventually_card_filter_iterate_mem_le_floor]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the convergence, for a finite measure and a set that is measurable for the completion
+      (NullMeasurableSet). The last statement follows from it, because the frequencies are less than a
+      for all large n if their limit is; the second declaration states it for a probability measure,
+      with the integer part of a n as the bound.
+    checked: 2026-12-27
+
+prop:averages-in-both-directions:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp
+    source: tauceti
+    match: partial
+    note: >-
+      Applied to T and to the inverse map, the declaration gives the convergence of the two averages to
+      the conditional expectations given the invariant sets of T and of the inverse map. That these are
+      the same sets is not stated.
+    checked: 2026-12-27
+
+thm:maker-ergodic-theorem:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_inv_smul_sum_comp_iterate_condExp
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: a finite measure, values in a Banach space, functions g_j
+      that are almost everywhere strongly measurable and dominated by one integrable function, and
+      convergence to f almost everywhere.
+    checked: 2026-12-27
+
+thm:maker-theorem-in-lebesgue-spaces:
+  - decl: MeasureTheory.MeasurePreserving.tendsto_eLpNorm_inv_smul_sum_comp_iterate_sub_condExp
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: a finite measure, values in a Banach space, 1 ≤ p < ∞, and
+      convergence of the functions g_j to f in L^p.
+    checked: 2026-12-27
+
+cor:maker-theorem-for-ergodic-maps:
+  - decl: [Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_average,
+      Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_integral]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the corollary, where the average ⨍ f ∂μ is the integral of f divided by μ(X). The
+      second is its case of a probability measure.
+    checked: 2026-12-27
+
+ex:pointwise-ergodic-theorem:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage]
+    source: tauceti
+    match: partial
+    note: >-
+      Together they contain (2) for real functions, and the convergence is even uniform. The first is
+      stated for groups written multiplicatively, and the attribute to_additive derives the additive
+      version from it: a translation of a compact metrizable group by an element whose integer multiples
+      are dense has only one invariant probability measure. The second says that for such a map the
+      averages of a continuous real function converge uniformly to its integral. The statements (1) and
+      (3) are not among them.
+    checked: 2026-12-27
+
+# Full shifts, subshifts, and subshifts of finite type (pages 43 and 44, 27 December 2026).
+
+# Links of batch C1 (pages 43-subshifts and 44-subshifts-of-finite-type), for formal/links/37-dynamical-systems.yaml.
+# Each declaration was read at Mathlib 9a422c5b and Tau Ceti f98bd9c3 against the statement on 27 December 2026.
+
+# 43-subshifts
+
+def:full-shift:
+  - decl: [SymbolicDynamics.FullShift.mulShift, SymbolicDynamics.FullShift.mulFullShift]
+    match: definition
+    note: >-
+      mulShift g x is the configuration h ↦ x (g * h), that is, σ_g x, for a monoid G. The attribute
+      to_additive derives from it the additive version h ↦ x (g + h), whose name is shift; for ℕ and ℤ
+      the map σ is shift 1. The second is the full shift as a subshift, whose carrier is the set of all
+      maps G → A.
+    checked: 2026-12-27
+
+prop:shift-maps:
+  - decl: [SymbolicDynamics.FullShift.mulShift_one, SymbolicDynamics.FullShift.mulShift_mul,
+      SymbolicDynamics.FullShift.continuous_mulShift]
+    match: same
+    note: >-
+      The first two are (1), and the third is (2). The attribute to_additive derives the additive
+      versions, for example for ℕ and ℤ.
+    checked: 2026-12-27
+
+prop:powers-of-shift-maps:
+  - decl: [SymbolicDynamics.FullShift.mulShift_iterate, SymbolicDynamics.FullShift.mulShiftEquiv,
+      SymbolicDynamics.FullShift.arrowAction_smul_eq_mulShift,
+      SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last is (3). mulShiftEquiv g is mulShift g as a
+      bijection whose inverse is mulShift g⁻¹, and which is measurable in both directions for any
+      σ-algebra on A. The third says that mulShift g⁻¹ x is g • x for Mathlib's action arrowAction of a
+      group on the maps G → A, so that this formula defines an action. All but the third have additive
+      versions.
+    checked: 2026-12-27
+
+prop:injective-and-surjective-shift-maps:
+  - decl: [Function.surjective_comp_right_iff_injective, Function.injective_comp_right_iff_surjective]
+    match: general
+    note: >-
+      For any map f between two types and a type γ with two different elements, the map x ↦ x ∘ f on
+      the maps with values in γ is surjective if and only if f is injective, and it is injective if and
+      only if f is surjective. With f the map h ↦ g h of the monoid these are (1) and (2).
+    checked: 2026-12-27
+
+def:pattern:
+  - decl: [SymbolicDynamics.FullShift.Pattern, SymbolicDynamics.FullShift.cylinder,
+      SymbolicDynamics.FullShift.Pattern.mulOccursInAt, SymbolicDynamics.FullShift.mulForbidden]
+    match: definition
+    note: >-
+      A Pattern A G is a configuration together with a finite set, its support, outside of which the
+      configuration has the default value of A; so A has a chosen element. This is the same as a map on
+      the support. cylinder U x is the cylinder of the restriction of x to U. The other two are
+      occurrence at an element of the monoid, and the set X_P for a set P of patterns.
+    checked: 2026-12-27
+
+prop:occurrences-of-patterns:
+  - decl: [SymbolicDynamics.FullShift.isClosed_cylinder, SymbolicDynamics.FullShift.isOpen_cylinder,
+      SymbolicDynamics.FullShift.Pattern.mulOccursInAt_mulShift,
+      SymbolicDynamics.FullShift.mulOccursInAt_eq_cylinder]
+    match: same
+    note: >-
+      The first two are (1), the third is (2), and the last is (3), as an equation between the set of all x
+      in which p occurs at g and a cylinder. The alphabet has a chosen element there for (2) and (3), so
+      that only the trivial case of an empty alphabet is left out.
+    checked: 2026-12-27
+
+prop:occurrences-at-a-given-element:
+  - decl: [SymbolicDynamics.FullShift.isClosed_mulOccursInAt,
+      SymbolicDynamics.FullShift.isOpen_mulOccursInAt]
+    match: partial
+    note: >-
+      The set is closed for a T₁ space A, and it is open for a discrete A. Mathlib assumes that the monoid
+      is left cancellative, which is not needed.
+    checked: 2026-12-27
+
+prop:cylinders-form-a-base:
+  - decl: SymbolicDynamics.FullShift.isTopologicalBasis_cylinders
+    source: tauceti
+    match: same
+    note: >-
+      The sets cylinder U x for finite U and x : G → A form a basis of the topology, for a discrete
+      space A and any index type G.
+    checked: 2026-12-27
+
+def:subshift-over-monoid:
+  - decl: [SymbolicDynamics.FullShift.MulSubshift, SymbolicDynamics.FullShift.Subshift]
+    match: definition
+    note: >-
+      A structure that consists of a set of configurations, a proof that it is closed, and a proof that
+      every shift map sends it into itself. The second is the additive version. The empty set is allowed.
+    checked: 2026-12-27
+
+prop:invariant-sets-of-configurations:
+  - decl: SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The additive version, for ℤ and the element 1, says that a set S with σ⁻¹(S) = S satisfies
+      σ_n⁻¹(S) = S for every integer n. This is one direction of (3). The other parts are not in it.
+    checked: 2026-12-27
+
+prop:operations-on-subshifts:
+  - decl: [SymbolicDynamics.FullShift.mulFullShift, Set.MapsTo.closure, closure_minimal]
+    match: partial
+    note: >-
+      The first says that the set of all configurations is a subshift, which is a part of (1). The others
+      are general facts of topology: a continuous map that sends S into itself sends the closure of S
+      into itself, and every closed set that contains S contains the closure of S. For the maps σ_g they
+      give the first claim of (3). The statements on intersections, unions, and orbits, and (4), are not
+      among them.
+    checked: 2026-12-27
+
+prop:topology-of-subshifts:
+  - decl: [Pi.compactSpace, IsClosed.isCompact,
+      TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable,
+      TopologicalSpace.secondCountableTopology_iInf,
+      TopologicalSpace.secondCountableTopology_induced, IsClosed.polishSpace,
+      standardBorel_of_polish]
+    match: general
+    note: >-
+      These are facts on all closed subsets of a product, and a subshift is closed by definition. The
+      first two are (1): a product of compact spaces is compact, and so is a closed subset of a compact
+      space. The others are (2). A Polish space is there a second countable completely metrizable space.
+      By the third a product of countably many completely metrizable spaces is completely metrizable. By
+      the next two it is second countable if the factors are, because the topology of the product is the
+      infimum of the topologies that the projections induce. By the last two a closed subset of a Polish
+      space is Polish, and a Polish space with its Borel σ-algebra is a standard Borel space.
+    checked: 2026-12-27
+
+prop:forbidden-patterns-define-subshifts:
+  - decl: [SymbolicDynamics.FullShift.MulSubshift.ofForbidden,
+      SymbolicDynamics.FullShift.isClosed_mulForbidden,
+      SymbolicDynamics.FullShift.Pattern.mapsTo_mulShift_mulForbidden]
+    match: partial
+    note: >-
+      The first is the subshift X_P, and its two proofs are the other declarations. Mathlib assumes that
+      the monoid is left cancellative for the closedness, which is not needed. The invariance is proved
+      for all monoids.
+    checked: 2026-12-27
+
+def:language-of-subshift:
+  - decl: [SymbolicDynamics.FullShift.LanguageOn, SymbolicDynamics.FullShift.MulSubshift.languageOn]
+    match: definition
+    note: >-
+      LanguageOn X U is the set L_U(X), where a restriction is a Pattern, that is, a configuration with
+      the default value outside of U. The second is the case of a subshift. The union L(X) of these sets
+      has no name.
+    checked: 2026-12-27
+  - decl: [TauCeti.wordsOf, TauCeti.languageCount]
+    source: tauceti
+    match: definition
+    note: >-
+      For a set F of one-sided sequences wordsOf F n is the set W_n(F), as a set of maps from Fin n, and
+      languageCount F n is the number of its elements (0 if the set is infinite). The words of a set of
+      two-sided sequences are those of the set of the restrictions of its elements to ℕ.
+    checked: 2026-12-27
+
+prop:rules-for-languages:
+  - decl: [SymbolicDynamics.FullShift.languageOn_mono, SymbolicDynamics.FullShift.languageOn_union,
+      SymbolicDynamics.FullShift.languageOn_inter_subset,
+      SymbolicDynamics.FullShift.finite_setOfPred_pattern_support_eq]
+    match: same
+    note: >-
+      The first three are (1), and the last is (2). The alphabet has a chosen element there, so that only
+      the trivial case of an empty alphabet is left out.
+    checked: 2026-12-27
+
+prop:number-of-patterns:
+  - decl: TauCeti.languageCount_mono
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement, for one-sided sequences over a finite alphabet: the number of the words of
+      length n is monotone in n. For two-sided sequences one applies it to the restrictions to ℕ, which
+      have the same words. The statements on patterns with other supports, and the bound by the number
+      of all patterns, are not in it.
+    checked: 2026-12-27
+
+prop:reading-from-a-coordinate:
+  - decl: Pi.continuous_precomp'
+    match: partial
+    note: >-
+      The continuity: for any map φ of index sets the map x ↦ x ∘ φ between the products is continuous,
+      and for φ(n) = c + n this map is ρ_c.
+    checked: 2026-12-27
+  - decl: [TauCeti.restrictNat, TauCeti.semiconj_restrictNat]
+    source: tauceti
+    match: partial
+    note: >-
+      restrictNat c is the map ρ_c, and the second is the equation ρ_c ∘ σ = σ ∘ ρ_c.
+    checked: 2026-12-27
+
+prop:periodic-points-of-shift-maps:
+  - decl: [SymbolicDynamics.FullShift.isPeriodicPt_shift_iff,
+      SymbolicDynamics.FullShift.isPeriodicPt_shift_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the statement for a commutative monoid, written additively, which contains the
+      two-sided shift; Function.Periodic x c says that x(h + c) = x(h) for every h. The second is the
+      case of the one-sided shift. Monoids that are not commutative are not included; for them the
+      statement follows from Proposition~\ref{prop:powers-of-shift-maps}(1).
+    checked: 2026-12-27
+
+thm:periodic-sequences:
+  - decl: [SymbolicDynamics.FullShift.wordEquivPeriodicPair,
+      SymbolicDynamics.FullShift.coe_wordEquivPeriodicPair_apply,
+      SymbolicDynamics.FullShift.wordEquivPeriodicPair_symm_apply,
+      SymbolicDynamics.FullShift.finite_setOf_periodicPair_fst_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1) for the one-sided shift, for all n ≥ 1 together: a bijection from the words
+      of positive length onto the pairs of a number n > 0 and a periodic point of period n, its value,
+      which is the sequence with the term w(m mod n) at m, and its inverse, which reads the first n
+      letters. The last says that only finitely many of these pairs have n below a given bound if the
+      alphabet is finite. The two-sided shift, the number in (2), and (3) are not among them.
+    checked: 2026-12-27
+
+def:subshift-of-an-action:
+  - decl: arrowAction
+    match: definition
+    note: >-
+      The action of the group on the maps I → A by the formula of the definition, (γ • x)(i) = x(γ⁻¹ • i).
+    checked: 2026-12-27
+  - decl: TauCeti.Subshift
+    source: tauceti
+    match: definition
+    note: >-
+      Subshift Γ I S is the structure of the subshifts of the maps I → S for an action of a group Γ on
+      I. The condition of invariance is the one for the maps i ↦ ω(g⁻¹ • i).
+    checked: 2026-12-27
+
+prop:subshifts-of-actions:
+  - decl: [TauCeti.Subshift.coe_smul_eq_mulShift, TauCeti.Subshift.equivMulSubshift]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equation for γ · x, for the elements of any subshift, and so for all
+      configurations. The second is the bijection between the subshifts of Γ acting on itself and
+      Mathlib's subshifts over Γ. It does not change the set of configurations
+      (TauCeti.Subshift.toMulSubshift_carrier).
+    checked: 2026-12-27
+
+# 44-subshifts-of-finite-type
+
+def:topological-markov-shift:
+  - decl: [TauCeti.sftTransitionMatrix, TauCeti.sftOneSided, TauCeti.sftTwoSided,
+      TauCeti.sftAdmissibleWords]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti starts from a relation A : α → α → Bool on a type α, which may be empty. The first is its
+      matrix with the entries 0 and 1. The next two are the sets X_T⁺ and X_T. sftAdmissibleWords A n is
+      the finite set of the admissible words with n + 1 letters, for a finite alphabet.
+    checked: 2026-12-27
+
+prop:markov-shifts-are-subshifts:
+  - decl: [TauCeti.mapsTo_shift_sftOneSided, TauCeti.mapsTo_shift_sftTwoSided,
+      TauCeti.sftOneSided_true, TauCeti.sftTwoSided_true]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the invariance in (1): of X_T⁺ under σ, which is enough by
+      Proposition~\ref{prop:invariant-sets-of-configurations}(2), and of X_T under σ_n for every integer
+      n. The others are the last statement of (1). That the sets are closed, and (2), are not among them.
+    checked: 2026-12-27
+
+prop:admissible-words:
+  - decl: [TauCeti.admissible_of_mem_wordsOf_sftOneSided,
+      TauCeti.exists_mem_sftOneSided_of_admissible, TauCeti.mem_wordsOf_sftOneSided]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1). The others are the two statements of (2), where the hypothesis says that every
+      letter i has some j with A i j.
+    checked: 2026-12-27
+
+prop:halves-of-two-sided-sequences:
+  - decl: [TauCeti.restrictNat_mem_sftOneSided,
+      TauCeti.exists_mem_sftTwoSided_restrictNat_zero_eq_of_flip,
+      TauCeti.image_restrictNat_sftTwoSided]
+    source: tauceti
+    match: same
+    note: >-
+      In order (1), (2), and (3). The relation flip A belongs to the transposed matrix.
+    checked: 2026-12-27
+
+cor:words-of-two-sided-markov-shifts:
+  - decl: [TauCeti.exists_mem_sftOneSided_of_admissible,
+      TauCeti.exists_mem_sftTwoSided_restrictNat_eq, TauCeti.mem_wordsOf_sftOneSided,
+      TauCeti.image_restrictNat_sftTwoSided]
+    source: tauceti
+    match: partial
+    note: >-
+      The corollary is not stated, but it follows from these declarations. By the first an admissible word
+      begins a sequence y in X_T⁺, and by the second y = ρ_c(x) for some x in X_T; this is the last
+      statement. By the third the nonempty words of X_T⁺ are the admissible words, and by the last X_T⁺
+      is ρ₀(X_T), which has the same words as X_T.
+    checked: 2026-12-27
+
+lem:closing-a-cycle:
+  - decl: TauCeti.exists_mem_sftOneSided_of_cycle
+    source: tauceti
+    match: same
+    note: >-
+      The word is given by the first q + 1 terms of a sequence v.
+    checked: 2026-12-27
+
+prop:pruning:
+  - decl: [TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible,
+      TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible]
+    source: tauceti
+    match: same
+    note: >-
+      In order (1) and (2). The second says that the word in the middle is read from the coordinate 0 on
+      in an element of X_T. The hypothesis d ≥ 1 is not needed, because an admissible word has a letter.
+    checked: 2026-12-27
+
+prop:numbers-of-words-and-admissible-words:
+  - decl: [TauCeti.languageCount_sftOneSided_le, TauCeti.card_sftAdmissibleWords_le_mul_languageCount,
+      TauCeti.card_sftAdmissibleWords_le_mul_languageCount_sftTwoSided]
+    source: tauceti
+    match: same
+    note: >-
+      The three inequalities in order. In the last one the words of X_T are read from the coordinate 0 on,
+      as words of the set of the restrictions of its elements to ℕ.
+    checked: 2026-12-27
+
+thm:nonempty-markov-shifts:
+  - decl: [TauCeti.restrictNat_mem_sftOneSided, TauCeti.admissible_of_mem_wordsOf_sftOneSided,
+      TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible,
+      TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible,
+      TauCeti.exists_mem_sftOneSided_of_cycle]
+    source: tauceti
+    match: partial
+    note: >-
+      The first gives that (a) implies (b). By the second, for n = d, (b) implies (c), and by the third,
+      for n = 0, (c) implies (b). The fourth, for n = 0, gives an element of X_T if there is an admissible
+      word with 2d + 1 letters, and so (b) implies (a), again by the second. The last gives that (d)
+      implies (b). That the other conditions imply (d), and the conditions (e) and (f), are not among
+      them.
+    checked: 2026-12-27
+
+prop:admissible-words-with-given-ends:
+  - decl: Matrix.pow_succ_apply_eq_sum_prod
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≥ 1 and any square matrix over a commutative semiring, the entry of the n-th power at (a, b)
+      is the sum, over the words a₁…aₙ₋₁, of the products of the entries at (a₀, a₁), …, (aₙ₋₁, aₙ), where
+      a₀ = a and aₙ = b. If the entries are 0 and 1, then such a product is 1 for an admissible word and 0
+      otherwise. The case n = 0, in which the power is the identity matrix, is not in it.
+    checked: 2026-12-27
+
+cor:admissible-words-with-equal-ends:
+  - decl: Matrix.trace_pow_eq_sum_prod
+    source: tauceti
+    match: general
+    note: >-
+      For n ≥ 1 and any square matrix over a commutative semiring, the trace of the n-th power is the sum,
+      over all words a₀…aₙ₋₁, of the products of the entries at (a₀, a₁), …, (aₙ₋₁, a₀). If the entries are
+      0 and 1, then such a product is 1 if the word a₀…aₙ₋₁a₀ is admissible, and it is 0 otherwise. So the
+      sum, in ℕ, is the number of these words.
+    checked: 2026-12-27
+
+cor:number-of-admissible-words:
+  - decl: TauCeti.card_sftAdmissibleWords
+    source: tauceti
+    match: same
+    note: >-
+      The number is the image in a commutative semiring R, for example in ℕ, and the sum of the entries
+      of the power is written as the sum of the entries of its product with the vector of ones.
+    checked: 2026-12-27
+
+def:dynamical-zeta-function:
+  - decl: [TauCeti.NovikovSeries.orbitZeta, TauCeti.NovikovSeries.hasSum_single_div_orbitLog]
+    source: tauceti
+    match: related
+    note: >-
+      orbitZeta is defined for a family of exponents γ, one for each periodic orbit, and of signs, as the
+      exponential of the sum of the terms (sign/k)·e^(kγ) over all orbits and all k ≥ 1. The second
+      declaration rewrites this sum as a sum over all pairs of a number n ≥ 1 and a periodic point of
+      period n of a map f. If γ is the least period of the orbit, in ℤ, and if all signs are 1, then this
+      is the sum of |Per_n(f)| zⁿ/n with z = e¹, and orbitZeta is the zeta function of f.
+    checked: 2026-12-27
+
+lem:traces-of-powers-and-determinant:
+  - decl: Matrix.subst_exp_eq_inv_charpolyRev
+    source: tauceti
+    match: same
+    note: >-
+      For a square matrix T over a field that is a ℚ-algebra, that is, over a field of characteristic 0,
+      the series exp(∑ tr(Tⁿ) zⁿ/n) is the inverse of det(1 − zT), which is charpolyRev T. The series in
+      the exponent has the constant term 0.
+    checked: 2026-12-27
+  - decl: Matrix.subst_exp_mul_charpolyRev
+    source: tauceti
+    match: general
+    note: >-
+      The equation in the form of the lemma, for a square matrix over any commutative ℚ-algebra.
+    checked: 2026-12-27
+
+thm:zeta-function-of-markov-shifts:
+  - decl: TauCeti.NovikovSeries.hasSum_single_div_neg_zsmul_log_one_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim, for the one-sided shift over an alphabet with d letters, in the form of a logarithm.
+      If all letters have the exponent 1 in ℤ and the weight 1, and if c = 1, then the terms zⁿ/n with
+      z = e¹, for all pairs of a number n ≥ 1 and a periodic point of period n, add up to −log(1 − dz).
+      Other matrices, and two-sided sequences, are not in it.
+    checked: 2026-12-27
+
+ex:markov-shifts:
+  - decl: [TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_goldenMean,
+      TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_deadEnd,
+      TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the matrix in (1) belongs to the relation "i = 0 or j = 0", and the second that
+      the matrix in (3) belongs to the relation "i = 0". The third is the statement of (3) on the
+      one-sided shift. The other claims are not among them.
+    checked: 2026-12-27
+
+# Rotations of the circle and the three gap theorem (pages 45 and 46, 27 December 2026).
+
+# 45-circle-rotations
+
+def:circle-rotation:
+  - decl: IsometryEquiv.mulRight
+    match: definition
+    note: >-
+      The attribute to_additive derives the additive form IsometryEquiv.addRight from it. For the
+      group AddCircle p, the circle of length p, this is the map x ↦ x + u as an isometry of the
+      group onto itself. Tau Ceti writes the rotation as the map (u + ·) and the forward orbit of x
+      as the range of n ↦ x + n • u for n : ℕ. The words rational and irrational have no names in
+      either library: the hypotheses are that u has the additive order 0, which means infinite order,
+      or that a / p is irrational.
+    checked: 2026-12-27
+
+prop:rules-for-circle-rotations:
+  - decl: [Equiv.mulRight_one, Equiv.mulRight_mul, Equiv.inv_mulRight, Equiv.zpow_mulRight,
+      dist_mul_left, IsometryEquiv.mulRight, mul_eq_left, AddCircle.toCircle_add]
+    match: partial
+    note: >-
+      All but the last are written multiplicatively, and the attribute to_additive derives the additive
+      versions from them. The first four are (1), for the translations as elements of the group of the
+      permutations. The next two are the equation and the second claim of
+      (2), for a group with an invariant metric. The seventh is (3): w + u = w if and only if u = 0.
+      The last is (4). That u ↦ R_u is an injective homomorphism into the group of the isometries is
+      not stated.
+    checked: 2026-12-27
+
+prop:isometries-of-the-circle:
+  - decl: linear_isometry_complex
+    match: related
+    note: >-
+      The bijective real linear isometries of ℂ are the rotations about 0 and their composites with
+      the complex conjugation. There is no statement in Mathlib on the isometries of AddCircle p.
+      Tau Ceti has the set AddCircle.isometryDiffeomorphs of the maps θ ↦ a ± θ, which are called
+      isometries there by definition, without the metric.
+    checked: 2026-12-27
+
+thm:orbits-of-rational-rotations:
+  - decl: [AddCircle.addOrderOf_div_of_gcd_eq_one', AddCircle.nsmul_eq_zero_iff]
+    match: partial
+    note: >-
+      The first says that the class of (m/n) p has the order n if m and n are coprime. The additive
+      order of u is defined as the minimal period of 0 under x ↦ u + x, so this is (1) for the
+      point 0. The second says that the elements u with n • u = 0 are the classes of (k/n) p with
+      0 ≤ k < n, which are the points in (2) for v = 0.
+    checked: 2026-12-27
+  - decl: [AddCircle.range_nsmul_coe_rat, AddCircle.ncard_range_nsmul_coe_rat]
+    source: tauceti
+    match: partial
+    note: >-
+      The rest of (2) for v = 0: for a rational number q the multiples k • (q p) with k : ℕ are the
+      elements that are killed by the denominator of q, and their number is this denominator. The
+      period p is a positive element of any linearly ordered field. The other forward orbits are
+      translates of this one.
+    checked: 2026-12-27
+
+thm:dense-or-finite-orbits:
+  - decl: [AddCircle.denseRange_zsmul_iff, denseRange_zpow_iff_pow,
+      AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div]
+    match: partial
+    note: >-
+      The first two together give the second claim for v = 0: the multiples of u by all integers are
+      dense if and only if u has infinite order, and in a compact group the multiples by the natural
+      numbers are dense if and only if those by all integers are. The second is stated for groups
+      written multiplicatively. The third says that the class of a has finite order if and only if
+      a / p is rational.
+    checked: 2026-12-27
+  - decl: [AddCircle.denseRange_add_nsmul_iff, AddCircle.denseRange_nsmul_xor_finite_range]
+    source: tauceti
+    match: same
+    note: >-
+      The second is the first claim: the forward orbit of 0 is dense or finite, and not both. The first is
+      the second claim, for the forward orbit of every point; the additive order 0 means infinite order.
+    checked: 2026-12-27
+
+thm:closed-invariant-sets-of-irrational-rotations:
+  - decl: AddCircle.eq_univ_of_isClosed_of_mapsTo_add
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis MapsTo (a + ·) s s says that the rotation by a maps s into itself, and
+      addOrderOf a = 0 that a has infinite order.
+    checked: 2026-12-27
+
+prop:dirichlet-returns-of-rotations:
+  - decl: [AddCircle.exists_norm_nsmul_le, Real.exists_int_int_abs_mul_sub_le]
+    match: same
+    note: >-
+      The norm of AddCircle T is the distance from 0, so the first is the first claim; the second claim
+      is the same for a translation-invariant metric. The second declaration is the last claim, for a
+      real number ξ in place of α.
+    checked: 2026-12-27
+
+cor:approximation-from-below:
+  - decl: Irrational.exists_int_sub_nat_mul_mem_Ioo
+    source: tauceti
+    match: same
+    note: >-
+      The numbers n and m of the page are q : ℕ and p : ℤ.
+    checked: 2026-12-27
+
+thm:conjugate-circle-rotations:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.translationNumber_translate]
+    match: related
+    note: >-
+      A CircleDeg1Lift is a monotone map f of ℝ into itself with f(x + 1) = f(x) + 1, such as a lift of
+      a homeomorphism of the circle of length 1 that preserves the orientation. The first says that two
+      such maps that are semiconjugate by a third one have the same translation number, and the second
+      that the translation number of x ↦ a + x is a. So a = b if f(a + x) = b + f(x) for all x.
+      The theorem itself is not stated: the passage from a homeomorphism of the circle to a lift, and the
+      homeomorphisms that reverse the orientation, are missing.
+    checked: 2026-12-27
+
+# 46-three-gap-theorem
+
+def:gaps-on-the-circle:
+  - decl: TauCeti.Rotation.gaps
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for the sets S_N(α) only: the multiset of the differences of consecutive entries of
+      the increasing list of the fractional parts, closed up by 1. For these sets, where 0 is the
+      least entry, the last difference is the gap after the greatest point. The empty set (N = 0)
+      has the empty multiset of gaps.
+    checked: 2026-12-27
+
+prop:gaps-on-the-circle:
+  - decl: [TauCeti.Rotation.mem_gaps_iff_exists, TauCeti.Rotation.card_gaps,
+      TauCeti.Rotation.pos_of_mem_gaps, TauCeti.Rotation.sum_gaps]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the sets S_N(α): the gaps in terms of the next greater fractional part, or of 1 for
+      the greatest one, their number, their positivity, and their sum 1. Items (2) and (3), on
+      translates and on a new point, are not stated.
+    checked: 2026-12-27
+
+def:orbit-segment:
+  - decl: TauCeti.Rotation.orbitFract
+    source: tauceti
+    match: definition
+    note: >-
+      The finite set of the fractional parts Int.fract (n * α) for n < N, which are the
+      representatives in [0, 1) of the points of S_N(α). As on the page there are N indices, from 0 to
+      N - 1. The case N = 0 is allowed and gives the empty set.
+    checked: 2026-12-27
+
+prop:orbit-segment:
+  - decl: [Irrational.injective_fract_natCast_mul, TauCeti.Rotation.card_orbitFract_of_irrational,
+      TauCeti.Rotation.card_orbitFract_ratCast, TauCeti.Rotation.orbitFract_card_orbitFract,
+      TauCeti.Rotation.card_orbitFract_card_orbitFract, TauCeti.Rotation.card_orbitFract_eq_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the third is (2), with q.den in place of n. The next two are (3), in which
+      K is the number of elements of S_N(α): S_K(α) = S_N(α), and S_K(α) has K elements. By the last one this
+      means that the points of index below K are different.
+    checked: 2026-12-27
+
+prop:gaps-of-finite-orbits:
+  - decl: AddCircle.nsmul_eq_zero_iff
+    match: partial
+    note: >-
+      The elements w of the circle with n • w = 0 are the classes of k/n with 0 ≤ k < n.
+    checked: 2026-12-27
+  - decl: [AddCircle.range_nsmul_coe_rat, TauCeti.Rotation.gaps_convDen_add_two]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the forward orbit of 0 under the rotation by a rational number consists of the
+      elements that are killed by its denominator n, which are the points of the proposition. The second
+      gives the gaps for N = n if the expansion of α ends at an index L ≥ 2, since then n = q_L and δ_L = 0,
+      so that both lengths are δ_(L-1) = 1/n. In general the gaps of a finite orbit are not stated.
+    checked: 2026-12-27
+
+def:return-indices:
+  - decl: [TauCeti.Rotation.etaPos, TauCeti.Rotation.etaNeg, TauCeti.Rotation.returnPos,
+      TauCeti.Rotation.returnNeg]
+    source: tauceti
+    match: definition
+    note: >-
+      η⁺ is the least positive fractional part, η⁻ is 1 minus the greatest one, and r and s are the
+      least natural numbers n for which the fractional part of n α is η⁺ and 1 - η⁻. They are
+      defined for all α and N, also when points of index below N coincide; with fewer than two
+      points the values are η⁺ = 0, η⁻ = 1, and r = s = 0.
+    checked: 2026-12-27
+
+thm:neighbours-in-the-orbit:
+  - decl: [TauCeti.Rotation.le_returnPos_add_returnNeg, TauCeti.Rotation.sub_eq_ite_of_isLeast,
+      TauCeti.Rotation.fract_returnPos_mul, TauCeti.Rotation.fract_returnNeg_mul,
+      TauCeti.Rotation.isGreatest_one_sub_etaNeg, TauCeti.Rotation.gaps_eq_map_range,
+      TauCeti.Rotation.gaps_eq_replicate_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first is r + s ≥ N. The second gives the gap after the point of index n < N in the three
+      cases, if this point is not the greatest one. The next two say that r u and s u are the classes of
+      η⁺ and -η⁻, and so the gap gives the index of the next point: it is n + r, n + r - s, or n - s. The
+      fifth says that the greatest fractional part is 1 - η⁻, that is, that 0 follows s u with the gap
+      η⁻. The last two describe the multiset of all gaps by the three cases and by the three numbers.
+      The points of index below N need not be different: the first and the last two are stated with the
+      number K of points in place of N.
+    checked: 2026-12-27
+
+thm:three-gap:
+  - decl: [TauCeti.Rotation.card_toFinset_gaps_le_three,
+      TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three, TauCeti.Rotation.gaps_toFinset_subset,
+      TauCeti.Rotation.gaps_card_orbitFract, TauCeti.Rotation.etaPos_card_orbitFract,
+      TauCeti.Rotation.etaNeg_card_orbitFract, TauCeti.Rotation.gaps_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first three hold for all real α and all N: there are at most three different gaps; if there
+      are three, they are η⁺, η⁻, and η⁺ + η⁻, of which the sum is the greatest, because gaps are
+      positive; and in every case each gap is one of these numbers. The next three say that the gaps, η⁺,
+      and η⁻ at N are those at the number K of points. The last is the case K = 1.
+    checked: 2026-12-27
+
+prop:number-of-gaps-of-each-length:
+  - decl: [TauCeti.Rotation.count_etaPos_add_etaNeg_gaps, TauCeti.Rotation.count_etaPos_gaps,
+      TauCeti.Rotation.count_etaNeg_gaps, TauCeti.Rotation.gaps_eq_replicate_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first three are the first two sentences. The last says that the multiset of the gaps consists of
+      N - r copies of η⁺, N - s copies of η⁻, and r + s - N copies of η⁺ + η⁻, which contains the case
+      η⁺ = η⁻ of the last sentence. The points of index below N need not be different: the number K of
+      points stands in place of N, and the proposition is the case K = N.
+    checked: 2026-12-27
+
+prop:number-of-gap-lengths:
+  - decl: TauCeti.Rotation.etaPos_ne_etaNeg
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence of (1), for every N. The criterion in (1) and the statements (2) and (3) on the
+      number of different lengths are not stated.
+    checked: 2026-12-27
+
+def:continued-fraction-expansion:
+  - decl: [GenContFract.of, GenContFract.IntFractPair.stream, GenContFract.contsAux, GenContFract.nums,
+      GenContFract.dens, Real.convergent]
+    match: definition
+    note: >-
+      GenContFract.of α is the continued fraction of α: the head a₀ and the sequence of the partial
+      denominators a₁, a₂, …, with all partial numerators equal to 1. It ends where the expansion ends.
+      IntFractPair.stream computes it: its entry at k is the pair of aₖ and αₖ - aₖ as long as αₖ is
+      defined. The entry of contsAux at k is the pair (pₖ₋₁, qₖ₋₁), beginning with (1, 0), by the
+      recursion of the page, and nums and dens are the sequences pₖ and qₖ, as real numbers. Real.convergent
+      α k is pₖ/qₖ as a rational number. These sequences are constant from the end of the expansion on.
+    checked: 2026-12-27
+  - decl: [Real.convNum, Real.convDen, Real.convErr, Real.partQuot]
+    source: tauceti
+    match: definition
+    note: >-
+      The integers pₖ and qₖ, defined as the numerator and the denominator of the convergent in lowest
+      terms, and the number qₖα - pₖ with its sign, whose absolute value is δₖ, for k ≥ 0; and aₖ₊₁ as a
+      natural number, which is partQuot α k. After the end of the expansion this number is given the
+      value 0. The index -1 is not used.
+    checked: 2026-12-27
+
+prop:convergents-of-continued-fractions:
+  - decl: [SimpContFract.determinant, GenContFract.compExactValue_correctness_of_stream_eq_some,
+      GenContFract.of_den_mono, GenContFract.of_correctness_of_terminatedAt]
+    match: partial
+    note: >-
+      The first is the equation of (1), for the indices n and n + 1 with n ≥ 0 in place of k - 1 and k; it
+      holds for every continued fraction whose partial numerators are 1. The second says that
+      α = (αₖ₊₁ pₖ + pₖ₋₁) / (αₖ₊₁ qₖ + qₖ₋₁) if aₖ₊₁ is defined, which by the signs in (2) is the
+      equation δₖ₋₁ = αₖ₊₁ δₖ of (3). The third is qₖ ≤ qₖ₊₁ in (4), and the last is the equation
+      α = p_L/q_L, by which (5) is proved.
+    checked: 2026-12-27
+  - decl: [Real.isCoprime_convNum_convDen, Real.exists_eq_mul_convDen_add_mul_convDen, Real.abs_convErr,
+      Real.abs_convErr_succ_lt, Real.convErr_eq_zero_iff, Real.abs_convErr_eq_mul_abs_convErr_succ_add,
+      Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen,
+      Real.convDen_succ_lt_convDen_add_two, Real.convergent_eq_self_of_terminatedAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the other claims of (1), and the next three are (2). Then come the equations
+      δₖ₋₁ = aₖ₊₁ δₖ + δₖ₊₁ and qₖ₊₁ δₖ + qₖ δₖ₊₁ = 1 of (3), the strict inequality of (4), and (5),
+      since pₖ and qₖ are defined by the convergent in lowest terms. The statements are for the
+      indices n, n + 1, and n + 2 with n ≥ 0, so the cases in which p₋₁, q₋₁, or δ₋₁ occurs are not
+      among them. That a partial quotient is defined is written as the hypothesis that the expansion has
+      not terminated.
+    checked: 2026-12-27
+
+prop:finite-continued-fractions:
+  - decl: GenContFract.terminates_iff_rat
+    match: general
+    note: >-
+      For every linearly ordered field with a floor function in place of ℝ. That the continued fraction of
+      α terminates means that the expansion ends.
+    checked: 2026-12-27
+
+prop:gaps-before-the-first-denominator:
+  - decl: TauCeti.Rotation.gaps_toFinset_subset_of_le_convDen_one
+    source: tauceti
+    match: partial
+    note: >-
+      For N ≤ q₁ every gap is {α}, 1 - (N - 1){α}, or their sum. The page gives the points, counts the
+      gaps, and shows that the sum does not occur. In Lean α may be an integer; then q₁ is given the
+      value 1.
+    checked: 2026-12-27
+
+lem:position-between-denominators:
+  - decl: Real.convDen_add_two_eq_partQuot_mul_add
+    source: tauceti
+    match: related
+    note: >-
+      The recursion qₖ₊₂ = aₖ₊₂ qₖ₊₁ + qₖ of the denominators, by which N ≤ qₖ₊₂ gives m < aₖ₊₂. The index k
+      of the page is k + 1 here. The two inequalities for m = (N - 1 - qₖ) / qₖ₊₁, a quotient of natural
+      numbers, are a private lemma of ThreeGap/ContFract.lean. The uniqueness of m and the bound m < aₖ₊₂
+      are not stated.
+    checked: 2026-12-27
+
+thm:gaps-and-continued-fractions:
+  - decl: [TauCeti.Rotation.card_orbitFract_of_le_convDen,
+      TauCeti.Rotation.gaps_eq_replicate_of_convDen_lt,
+      TauCeti.Rotation.etaPos_eq_abs_convErr_succ_of_odd,
+      TauCeti.Rotation.returnPos_eq_convDen_succ_of_odd,
+      TauCeti.Rotation.etaNeg_eq_abs_convErr_sub_mul_of_odd,
+      TauCeti.Rotation.returnNeg_eq_convDen_add_mul_of_odd,
+      TauCeti.Rotation.etaNeg_eq_abs_convErr_succ_of_even,
+      TauCeti.Rotation.returnNeg_eq_convDen_succ_of_even,
+      TauCeti.Rotation.etaPos_eq_abs_convErr_sub_mul_of_even,
+      TauCeti.Rotation.returnPos_eq_convDen_add_mul_of_even]
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 1 in Lean, so that even and odd are exchanged, the hypothesis
+      is qₖ₊₁ < N ≤ qₖ₊₂, and m is the quotient (N - 1 - qₖ) / qₖ₊₁ of natural numbers. The first
+      says that the points are different, the second counts the gaps of the three lengths, and the
+      others give η⁺, r, η⁻, and s in the two cases. That aₖ₊₂ is defined follows in Lean from qₖ₊₁
+      < qₖ₊₂, since the denominators are constant from the end of the expansion on.
+    checked: 2026-12-27
+
+cor:gaps-at-denominators:
+  - decl: TauCeti.Rotation.gaps_convDen_add_two
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 1 in Lean. The hypothesis qₖ₊₁ < qₖ₊₂ says that aₖ₊₂ is defined.
+    checked: 2026-12-27
+
+thm:two-gap-lengths:
+  - decl: TauCeti.Rotation.gaps_convDen_add_two
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence for N = qₖ with k ≥ 2: the gaps are δₖ₋₁ and δₖ₋₁ + δₖ, both occur, and they are
+      different, because δₖ ≠ 0 for an irrational number. The case N = q₁ and the numbers N = qⱼ₋₁ + m qⱼ
+      in general are not treated, nor is it stated that all other N give three lengths.
+    checked: 2026-12-27
+
+prop:golden-ratio-convergents:
+  - decl: [TauCeti.floor_goldenRatio, Real.partQuot_goldenRatio, TauCeti.num_convergent_goldenRatio,
+      Real.convDen_goldenRatio, Real.abs_convErr_goldenRatio]
+    source: tauceti
+    match: same
+    note: >-
+      The first is a₀ = 1, and the second is aₖ₊₁ = 1 for every k ≥ 0. The others are pₖ, qₖ, and δₖ. The
+      last is given as (-ψ)ᵏ⁺¹ with the conjugate ψ of φ, and -ψ = φ⁻¹. That φ is irrational is
+      Real.goldenRatio_irrational in Mathlib.
+    checked: 2026-12-27
+  - decl: [Real.goldenRatio_irrational, Real.inv_goldenRatio]
+    match: partial
+    note: >-
+      The first is the last sentence. The second is the equation φ⁻¹ = -ψ, where ψ is the conjugate of φ.
+    checked: 2026-12-27
+
+thm:gaps-of-the-golden-rotation:
+  - decl: TauCeti.Rotation.gaps_goldenRatio
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 2 in Lean, so that the range is F_(k+2) < N ≤ F_(k+3) with
+      k ≥ 0. The powers of φ are written as powers of φ⁻¹.
+    checked: 2026-12-27
+
+cor:golden-rotation-two-lengths:
+  - decl: [TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_two_iff,
+      TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_three_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Both are equivalences. The second holds for every N, also for N = 0 and N = 1, which are
+      Fibonacci numbers.
+    checked: 2026-12-27
+
+cor:golden-rotation-ratios:
+  - decl: [TauCeti.Rotation.gaps_goldenRatio_le_sq_mul,
+      TauCeti.Rotation.exists_mem_gaps_goldenRatio_eq_sq_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The two sentences of the corollary, for every natural number N.
+    checked: 2026-12-27
