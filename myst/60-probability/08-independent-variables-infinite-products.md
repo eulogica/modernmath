@@ -67,8 +67,8 @@ $X$, and $x\in A_n$. This holds for all $n$, so $x\in\bigcap_nA_n$.
 :::
 
 For complete separable metric spaces $X_i$ the theorem is a case of Kolmogorov's extension theorem
-({prf:ref}`thm-kolmogorov-extension`). The proof above does not use a topology. There is no such theorem for measures of infinite total
-mass, since infinite products of numbers greater than $1$ have no meaning in general.
+({prf:ref}`thm-kolmogorov-extension`). The proof above does not use a topology. The hypothesis that all $\mu_i$ are probability measures
+is necessary: the formula of the theorem gives $\mu(X)=1$ for $J=\emptyset$, and $\mu(X)=\mu_i(X_i)$ for $J=\{i\}$ and $A_i=X_i$.
 
 :::{prf:proposition} Rules for infinite products
 :label: prop-rules-for-infinite-products
