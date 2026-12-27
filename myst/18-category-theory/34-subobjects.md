@@ -18,7 +18,7 @@ This page contains the following statements.
 * {prf:ref}`prop-special-subobjects` describes the subobjects given by equalisers, kernels, and images.
 * {prf:ref}`ex-subobjects` describes subobjects in some categories.
 
-Images and strong epi–mono factorisations are treated in [](#sec-images).
+Images and strong epi–mono factorisations are treated on [](#sec-images).
 
 :::{prf:definition} Subobjects and well-powered categories
 :label: def-subobject

@@ -19,7 +19,7 @@ This page contains the following statements.
 * {prf:ref}`cor-regular-strong-extremal` identifies the regular, strong, and extremal epimorphisms of a regular category.
 * {prf:ref}`ex-images` describes images in some categories.
 
-Strong, extremal, and regular epimorphisms are treated in [](#sec-special-epimorphisms).
+Strong, extremal, and regular epimorphisms are treated on [](#sec-special-epimorphisms).
 
 :::{prf:definition} Image of a morphism
 :label: def-image
