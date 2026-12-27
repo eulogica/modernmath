@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, and volume forms."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
@@ -13,12 +13,12 @@ in it. Permanent tags assigned in this area begin with P.
 
 * [15Axx Basic linear algebra](https://modernmath.com/msc/15Axx/): bases and dimension,
   dual spaces, matrices and their rank, Gaussian elimination, Schur complements,
-  determinants, eigenvalues, diagonalisation with the Jordan–Chevalley decomposition,
-  bilinear and quadratic forms, tensor products, and the tensor, symmetric, exterior,
-  and Clifford algebras.
-* [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Toeplitz, orthogonal,
-  Hermitian, positive, stochastic, Boolean, and Hadamard matrices, matrices of integers,
-  matrices over special rings, and random matrices.
+  determinants, eigenvalues, Gershgorin's circle theorem, diagonalisation with the
+  Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor and Kronecker
+  products, and the tensor, symmetric, exterior, and Clifford algebras.
+* [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
+  definite matrices, permutation matrices and stochastic matrices, circulant matrices
+  and Hadamard matrices, and totally unimodular and totally nonnegative matrices.
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).

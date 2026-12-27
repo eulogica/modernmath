@@ -41,7 +41,9 @@
       in its entries that decides whether the matrix is invertible. A linear map from a
       finite-dimensional space to itself is
       [diagonalisable](15-linear-algebra/04-diagonalisation) if the space has a basis of
-      [eigenvectors](15-linear-algebra/03-eigenvalues).
+      [eigenvectors](15-linear-algebra/03-eigenvalues). By
+      [Gershgorin's circle theorem](15-linear-algebra/24-gershgorin-circle-theorem) the
+      eigenvalues of a matrix lie in discs that are read off its entries.
     - >-
       A [bilinear form](15-linear-algebra/05-bilinear-forms) is a scalar-valued function of
       two vectors that is linear in each of them, and the
@@ -70,6 +72,9 @@
         - entry: 15-linear-algebra/03-eigenvalues
           text: Eigenvalues
           about: Eigenvectors, the characteristic polynomial, and the minimal polynomial.
+        - entry: 15-linear-algebra/24-gershgorin-circle-theorem
+          text: Gershgorin's circle theorem
+          about: Bounds for the eigenvalues, read off the entries.
         - entry: 15-linear-algebra/04-diagonalisation
           text: Diagonalisation
           about: Bases of eigenvectors, and the Jordan–Chevalley decomposition.
@@ -92,12 +97,24 @@
           about: The algebra of a quadratic form.
 15Bxx:
   title: Special matrices
-  topics: orthogonal, positive, stochastic, and random matrices
+  topics: positive definite, stochastic, and Hadamard matrices
   description: >-
-    Orthogonal, Hermitian, positive, stochastic, and random matrices: the sub-area 15Bxx of
-    MSC2020 and its subjects.
+    Special matrices: Hermitian and positive definite, permutation, stochastic, circulant,
+    Hadamard, totally unimodular, and totally nonnegative matrices.
   about:
     - >-
-      This sub-area is for special matrices: Toeplitz, orthogonal, Hermitian, positive,
-      stochastic, Boolean, and Hadamard matrices, matrices of integers, matrices over special
-      rings, and random matrices.
+      A square matrix is [positive definite](15-linear-algebra/23-positive-definite-matrices)
+      if it is equal to its conjugate transpose and if \(x^*Ax>0\) for every column
+      \(x\neq0\). A [doubly stochastic matrix](15-linear-algebra/26-stochastic-matrices) has
+      nonnegative entries whose sum is 1 in every row and every column. By the Birkhoff–von
+      Neumann theorem these matrices are the convex combinations of the permutation matrices.
+    - >-
+      In a [circulant matrix](15-linear-algebra/27-circulant-and-hadamard-matrices) every row
+      is the row above it, moved cyclically by one place, and in a Hadamard matrix the entries
+      are 1 and −1 and the rows are orthogonal. A matrix is
+      [totally unimodular](15-linear-algebra/28-totally-unimodular-matrices) if all its minors
+      are 0, 1, or −1. This explains why many systems of linear equations and inequalities
+      with integral coefficients have integral solutions.
+    - >-
+      This sub-area is also for Toeplitz, orthogonal, and Boolean matrices, matrices of
+      integers, matrices over special rings, and random matrices.
