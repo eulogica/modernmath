@@ -17,8 +17,9 @@ It also contains the definition of the doubling map (Definition~\ref{def:doublin
 every nonempty open set is mapped onto the circle by one of its iterates (Proposition~\ref{prop:properties-of-the-doubling-map}); the
 definition of binary expansions on the circle, and the arcs that belong to finite words (Definition~\ref{def:binary-expansion-on-the-circle}
 and Proposition~\ref{prop:cylinders-and-dyadic-arcs}); the description of the binary digits by the orbit of a point
-(Proposition~\ref{prop:binary-digits-as-itineraries}); the isomorphism of the doubling map with the shift for the measure of a fair coin
-(Corollary~\ref{cor:doubling-map-and-bernoulli-shift}); a family of further invariant measures, which come from biased coins
+(Proposition~\ref{prop:binary-digits-as-itineraries}); the points with a finite forward orbit
+(Proposition~\ref{prop:finite-orbits-of-the-doubling-map}); the isomorphism of the doubling map with the shift for the measure of a fair
+coin (Corollary~\ref{cor:doubling-map-and-bernoulli-shift}); a family of further invariant measures, which come from biased coins
 (Proposition~\ref{prop:invariant-measures-of-the-doubling-map}); and examples (Example~\ref{ex:doubling-map}).
 
 \paragraph{Conventions.} The notation for the circle $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, the projection $\pi\colon\mathbb{R}\to\mathbb{T}$,
@@ -225,8 +226,6 @@ neither finite nor dense. All these orbits are described by their sequences of d
 \item A point $u\in\mathbb{T}$ is a periodic point of $D$ of some period $n\geq1$ if and only if it has a finite and odd order $m$ in
   $\mathbb{T}$. In this case its minimal period is the least $n\geq1$ for which $m$ divides $2^n-1$. The periodic points are dense in
   $\mathbb{T}$.
-\item The forward orbit $\{D^n(u):n\in\mathbb{N}\}$ of a point $u\in\mathbb{T}$ is finite if and only if $u$ has finite order in
-  $\mathbb{T}$, that is, if and only if $u=\pi(t)$ with a rational number $t$.
 \end{enumerate}
 \end{theorem}
 
@@ -238,14 +237,28 @@ Proposition~\ref{prop:cylinders-and-dyadic-arcs}(1) we have $s(w^\infty)=2^{-n}(
 (2) If $(2^n-1)u=0$ with $n\geq1$, then the order of $u$ divides the odd number $2^n-1$. Conversely let $u$ have the odd order $m$. Then $2$
 is invertible modulo $m$, and so $m$ divides $2^n-1$ for some $n\geq1$. We have $D^n(u)=u$ if and only if $m$ divides $2^n-1$. The elements
 of odd order form an infinite subgroup of $\mathbb{T}$, which is dense by Theorem~\ref{thm:circle-dense-subgroups}(1).
-
-(3) If $u$ has finite order, then the forward orbit is contained in the finite group that $u$ generates. If the forward orbit is finite,
-then there are $i<j$ with $2^iu=2^ju$, and so $(2^j-2^i)u=0$. The last claim is Proposition~\ref{prop:circle-torsion}(1).
 \end{proof}
 
 In Theorem~\ref{thm:periodic-points-of-the-doubling-map}(1) both words $00\cdots0$ and $11\cdots1$ of length $n$ give the fixed point $0$,
 since $k_w=2^n-1$ for the second one. This is the only coincidence. So $D$ has one periodic point of period $n$ less than the shift, which
 has $2^n$ of them (Theorem~\ref{thm:periodic-sequences}).
+
+The points of even order are not periodic. But an even order is halved in every step of the orbit, until it is odd. So the orbit reaches a
+periodic point.
+
+\begin{proposition}[Finite orbits of the doubling map]\label{prop:finite-orbits-of-the-doubling-map}
+\uses{def:doubling-map}
+Let $u\in\mathbb{T}$. The forward orbit $\{D^n(u):n\in\mathbb{N}\}$ is finite if and only if $u$ has finite order in $\mathbb{T}$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:finite-forward-orbits, thm:periodic-points-of-the-doubling-map, prop:properties-of-the-doubling-map}
+By Proposition~\ref{prop:finite-forward-orbits}(2) the forward orbit is finite if and only if $D^n(u)=2^nu$ is a periodic point for some
+$n\in\mathbb{N}$. By Theorem~\ref{thm:periodic-points-of-the-doubling-map}(2) this means that $2^nu$ has a finite and odd order. Then $u$
+has finite order as well. Conversely, if $u$ has the order $2^nm$ with an odd number $m$, then $2^nu$ has the order $m$.
+\end{proof}
+
+By Proposition~\ref{prop:circle-torsion}(1) the points of finite order are the points $\pi(t)$ with a rational number $t$.
 
 \begin{theorem}[Dense orbits of the doubling map]\label{thm:dense-orbits-of-the-doubling-map}
 \uses{def:doubling-map, def:binary-expansion-on-the-circle, def:pattern, def:dense, def:almost-everywhere, def:haar-measure}
@@ -394,9 +407,10 @@ We write $\bar t$ for the point $\pi(t)$.
 \end{example}
 
 \begin{proof}
-\uses{thm:periodic-points-of-the-doubling-map, thm:dense-orbits-of-the-doubling-map, prop:cylinders-and-dyadic-arcs,
-  thm:binary-expansion-semiconjugacy, thm:points-with-two-binary-expansions, thm:closed-invariant-sets-of-irrational-rotations,
-  thm:compact-to-hausdorff, prop:circle-torsion, thm:tychonoff, prop:forbidden-patterns-define-subshifts, thm:circle-topology}
+\uses{thm:periodic-points-of-the-doubling-map, prop:finite-orbits-of-the-doubling-map, thm:dense-orbits-of-the-doubling-map,
+  prop:cylinders-and-dyadic-arcs, thm:binary-expansion-semiconjugacy, thm:points-with-two-binary-expansions,
+  thm:closed-invariant-sets-of-irrational-rotations, thm:compact-to-hausdorff, prop:circle-torsion, thm:tychonoff,
+  prop:forbidden-patterns-define-subshifts, thm:circle-topology}
 (1) By Theorem~\ref{thm:periodic-points-of-the-doubling-map}(1) the words give the points $\overline{1/3}$, $\overline{1/7}$, and
 $\overline{3/15}=\overline{1/5}$. By Proposition~\ref{prop:cylinders-and-dyadic-arcs}(1) we have
 $s(0(01)^\infty)=\frac12\cdot\frac13=\frac16$. The order of $\overline{1/6}$ is $6$ by Proposition~\ref{prop:circle-torsion}(1), and so
@@ -412,7 +426,8 @@ all $i\in\mathbb{N}$ lies in $S$. So $S$ is uncountable, and $\gamma(S)$ is unco
 s(x)=\sum_{i\in\mathbb{N}}(2x_{2i}+x_{2i+1})\,4^{-i-1}\leq\sum_{i\in\mathbb{N}}2\cdot4^{-i-1}=\frac23 .
 \]
 So $\gamma(S)$ does not meet the open set $\pi((\frac23,1))$. A forward orbit that begins in $\gamma(S)$ stays in $\gamma(S)$. By
-Theorem~\ref{thm:periodic-points-of-the-doubling-map}(3) only countably many points of $\mathbb{T}$ have a finite forward orbit.
+Proposition~\ref{prop:finite-orbits-of-the-doubling-map} only countably many points of $\mathbb{T}$ have a finite forward orbit, because
+$\mathbb{T}$ has only countably many elements of finite order (Proposition~\ref{prop:circle-torsion}(2)).
 \end{proof}
 
 The results of this page have counterparts for the maps $u\mapsto bu$ with an integer $b\geq2$ and for the expansions in the base $b$, and
@@ -460,9 +475,9 @@ that it is continuous and surjective and carries the shift to the doubling map. 
 \nolinkurl{TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean} contains Theorem~\ref{thm:binary-expansion-and-haar-measure}, with a proof by
 Fourier coefficients, and the statement that the doubling map with the Haar measure is a factor of the shift for a fair coin. In the
 directory \nolinkurl{TauCeti/Dynamics/PeriodicPts} the file \nolinkurl{ToralEndomorphism.lean} counts the points of a given period for the
-endomorphisms of a torus, and \nolinkurl{Preperiodic.lean} characterises the finite forward orbits of the maps $g\mapsto g^d$. All these
-files of Tau Ceti are by the Tau Ceti contributors. The description of the points with two expansions
-(Theorem~\ref{thm:points-with-two-binary-expansions}), the minimal periods and the density of the periodic points
-(Theorem~\ref{thm:periodic-points-of-the-doubling-map}(2)), the criterion for dense orbits
+endomorphisms of a torus, and \nolinkurl{Preperiodic.lean} characterises the finite forward orbits of the maps $g\mapsto g^d$, which gives
+Proposition~\ref{prop:finite-orbits-of-the-doubling-map}. All these files of Tau Ceti are by the Tau Ceti contributors. The description of
+the points with two expansions (Theorem~\ref{thm:points-with-two-binary-expansions}), the minimal periods and the density of the periodic
+points (Theorem~\ref{thm:periodic-points-of-the-doubling-map}(2)), the criterion for dense orbits
 (Theorem~\ref{thm:dense-orbits-of-the-doubling-map}(1)), and the measures from biased coins
 (Proposition~\ref{prop:invariant-measures-of-the-doubling-map}) are not formalised in these libraries.

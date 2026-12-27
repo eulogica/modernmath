@@ -24,18 +24,23 @@ that preserve the orientation and have an irrational rotation number (Theorem~\r
 It also contains the definition of the monotone maps of degree one and the rules for them (Definition~\ref{def:monotone-degree-one-map} and
 Proposition~\ref{prop:rules-for-degree-one-maps}); the comparison of their iterates with integral translations
 (Proposition~\ref{prop:iterates-and-integral-translations}); a characterisation of the continuous ones and of the invertible ones
-(Proposition~\ref{prop:continuous-degree-one-maps}); their relation to the homeomorphisms of the circle
-(Theorem~\ref{thm:lifts-of-circle-homeomorphisms} and Definition~\ref{def:orientation-preserving-circle-homeomorphism}); the definition of
-the translation number and the rules for it (Definition~\ref{def:translation-number} and
-Proposition~\ref{prop:rules-for-translation-numbers}); the comparison of the translation number with integers, and the bound $1$ for the
-distance between $F^n(x)-x$ and $n$ times the translation number of $F$ (Propositions~\ref{prop:translation-number-and-integers}
-and~\ref{prop:displacement-bound}); the existence of a point that a continuous map moves by its translation number, with the consequences
-for integral values (Theorem~\ref{thm:point-moved-by-the-translation-number} and Corollary~\ref{cor:integral-translation-numbers}); the
-strict comparison of two continuous maps, one of which has an irrational translation number
-(Theorem~\ref{thm:strict-comparison-of-translation-numbers}); the translation numbers of the maps $x\mapsto F(x)+t$ for a continuous map $F$
-(Theorem~\ref{thm:translation-numbers-of-translates}); a common semiconjugacy for two actions of a group with equal translation numbers
-(Theorem~\ref{thm:actions-with-equal-translation-numbers}); the definition of the rotation number and the rules for it
-(Definition~\ref{def:rotation-number} and Proposition~\ref{prop:rules-for-rotation-numbers}); its relation to periodic points
+(Propositions~\ref{prop:continuous-degree-one-maps} and~\ref{prop:injective-continuous-maps-of-degree-one}); the maps of the circle that
+they induce (Proposition~\ref{prop:maps-induced-on-the-circle}); the lifts of the homeomorphisms of the circle, and the homeomorphisms that
+preserve the orientation (Theorem~\ref{thm:lifts-of-circle-homeomorphisms} and
+Definition~\ref{def:orientation-preserving-circle-homeomorphism}); the definition of the translation number and the rules for it
+(Definition~\ref{def:translation-number} and Propositions~\ref{prop:orbits-at-bounded-distance}
+and~\ref{prop:rules-for-translation-numbers}); the comparison of the translation number with integers, its value if an iterate moves a point
+by an integer, and the bound $1$ for the distance between $F^n(x)-x$ and $n$ times the translation number of $F$
+(Proposition~\ref{prop:translation-number-and-integers}, Corollary~\ref{cor:point-moved-by-an-integer}, and
+Proposition~\ref{prop:displacement-bound}); the extreme values of the displacement of a continuous map, the existence of a point that the
+map moves by its translation number, and the consequences for strict bounds and for integral values
+(Proposition~\ref{prop:extreme-values-of-the-displacement}, Theorem~\ref{thm:point-moved-by-the-translation-number}, and
+Corollaries~\ref{cor:strict-bounds-for-the-displacement} and~\ref{cor:integral-translation-numbers}); the strict comparison of two
+continuous maps, one of which has an irrational translation number (Theorem~\ref{thm:strict-comparison-of-translation-numbers}); the
+translation numbers of the maps $x\mapsto F(x)+t$ for a continuous map $F$ (Theorem~\ref{thm:translation-numbers-of-translates}); a common
+semiconjugacy for two actions of a group with equal translation numbers (Theorem~\ref{thm:actions-with-equal-translation-numbers}); the
+definition of the rotation number and the rules for it (Definition~\ref{def:rotation-number} and
+Proposition~\ref{prop:rules-for-rotation-numbers}); its relation to periodic points
 (Theorem~\ref{thm:periodic-points-and-rotation-numbers}); homeomorphisms with an irrational rotation number and without dense orbits
 (Proposition~\ref{prop:homeomorphisms-without-dense-orbits}); the translation number as an integral with respect to an invariant measure
 (Theorem~\ref{thm:mean-displacement}); the maps with a rational translation number and an invariant measure of full support
@@ -129,15 +134,11 @@ Let $F\in\mathcal{M}$.
 \item The map $F$ is continuous if and only if it is surjective.
 \item The following are equivalent: $F$ is bijective; $F\in\mathcal{H}$; there is $G\in\mathcal{M}$ such that $F\circ G$ and $G\circ F$ are
   the identity. So $\mathcal{H}$ is a group under composition.
-\item Every injective continuous map $E\colon\mathbb{R}\to\mathbb{R}$ with $E(x+1)=E(x)+1$ for all $x\in\mathbb{R}$ belongs to
-  $\mathcal{H}$.
-\item If $F$ is continuous, then the displacement $\varphi_F$ has a least and a greatest value on $\mathbb{R}$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-degree-one-maps, thm:intermediate-value-order, thm:connected-subsets-line, prop:monotone-dense-image,
-  thm:injective-continuous-order, thm:extreme-values}
+\uses{prop:rules-for-degree-one-maps, thm:intermediate-value-order, thm:connected-subsets-line, prop:monotone-dense-image}
 (1) We have $F(m)=F(0)+m$ for $m\in\mathbb{Z}$, so $F$ has arbitrarily small and arbitrarily large values. If $F$ is continuous, it is
 surjective by the intermediate value theorem (Theorem~\ref{thm:intermediate-value-order}(2)). If $F$ is surjective, it is continuous by
 Proposition~\ref{prop:monotone-dense-image}(1).
@@ -145,18 +146,25 @@ Proposition~\ref{prop:monotone-dense-image}(1).
 (2) If $F$ is bijective, then it is strictly increasing, and it is a homeomorphism by Proposition~\ref{prop:monotone-dense-image}(2). If
 $F\in\mathcal{H}$, then $F$ is strictly increasing, and so is $G=F^{-1}$. From $F(G(y)+1)=y+1$ we get $G(y+1)=G(y)+1$, so $G\in\mathcal{M}$.
 A map with an inverse is bijective.
-
-(3) By Theorem~\ref{thm:injective-continuous-order} the map $E$ is strictly increasing or strictly decreasing, and it is not decreasing,
-because $E(1)=E(0)+1$. So $E\in\mathcal{M}$. It is surjective by (1), and $E\in\mathcal{H}$ by (2).
-
-(4) By Proposition~\ref{prop:rules-for-degree-one-maps}(1) the values of $\varphi_F$ are its values on $[0,1]$. So the claim follows from
-Theorem~\ref{thm:extreme-values}.
 \end{proof}
 
-The elements of $\mathcal{M}$ describe maps of the circle. If $F\in\mathcal{M}$, then $\pi(F(x))$ depends only on $\pi(x)$. Conversely every
-homeomorphism of the circle comes from a homeomorphism of the line.
+For continuous maps it is enough to know that they are injective, and the monotonicity follows.
 
-\begin{theorem}[Lifts of homeomorphisms of the circle]\label{thm:lifts-of-circle-homeomorphisms}
+\begin{proposition}[Injective continuous maps]\label{prop:injective-continuous-maps-of-degree-one}
+\uses{def:monotone-degree-one-map}
+Let $E\colon\mathbb{R}\to\mathbb{R}$ be an injective continuous map with $E(x+1)=E(x)+1$ for all $x\in\mathbb{R}$. Then $E\in\mathcal{H}$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:continuous-degree-one-maps, thm:injective-continuous-order}
+By Theorem~\ref{thm:injective-continuous-order} the map $E$ is strictly increasing or strictly decreasing, and it is not decreasing, because
+$E(1)=E(0)+1$. So $E\in\mathcal{M}$, and $E$ is surjective by Proposition~\ref{prop:continuous-degree-one-maps}(1). Hence $E\in\mathcal{H}$
+by Proposition~\ref{prop:continuous-degree-one-maps}(2).
+\end{proof}
+
+The elements of $\mathcal{M}$ describe maps of the circle: if $F\in\mathcal{M}$, then $\pi(F(x))$ depends only on $\pi(x)$.
+
+\begin{proposition}[Maps induced on the circle]\label{prop:maps-induced-on-the-circle}
 \uses{def:monotone-degree-one-map, def:circle-group, def:homeomorphism}
 \begin{enumerate}
 \item For every $F\in\mathcal{M}$ there is exactly one map $f\colon\mathbb{T}\to\mathbb{T}$ with $f\circ\pi=\pi\circ F$. We say that $F$
@@ -164,15 +172,11 @@ homeomorphism of the circle comes from a homeomorphism of the line.
   $g$, then $F\circ G$ induces $f\circ g$.
 \item If $F,G\colon\mathbb{R}\to\mathbb{R}$ are continuous maps with $\pi\circ F=\pi\circ G$, then $F-G$ is constant, and its value is an
   integer.
-\item Let $f$ be a homeomorphism of $\mathbb{T}$ onto itself. There is a homeomorphism $F$ of $\mathbb{R}$ onto itself with
-  $f\circ\pi=\pi\circ F$, and either $F$ or the map $x\mapsto-F(x)$ belongs to $\mathcal{H}$.
 \end{enumerate}
-\end{theorem}
+\end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-degree-one-maps, prop:continuous-degree-one-maps, prop:periodic-maps, thm:connected-subsets-line, thm:connected-image,
-  ex:quotient-covering-maps, prop:quotient-covering-maps, thm:lifting-criterion, prop:simply-connected-permanence,
-  thm:contractible-characterisations}
+\uses{prop:continuous-degree-one-maps, prop:periodic-maps, thm:connected-subsets-line, thm:connected-image}
 (1) The map $\pi\circ F$ has the period $1$, because $\pi(F(x)+1)=\pi(F(x))$. So the first two claims follow from
 Proposition~\ref{prop:periodic-maps}(1). If $G$ induces $g$, then $f\circ g\circ\pi=f\circ\pi\circ G=\pi\circ F\circ G$. If
 $F\in\mathcal{H}$, then $F^{-1}\in\mathcal{H}$ by Proposition~\ref{prop:continuous-degree-one-maps}(2), and the map that it induces is the
@@ -180,31 +184,43 @@ inverse of $f$.
 
 (2) The map $F-G$ is continuous and has integral values, and $\mathbb{R}$ is connected (Theorem~\ref{thm:connected-subsets-line}). So $F-G$
 is constant by Theorem~\ref{thm:connected-image}.
+\end{proof}
 
-(3) The projection $\pi$ is a covering map (Example~\ref{ex:quotient-covering-maps}(1) and Proposition~\ref{prop:quotient-covering-maps}).
-The line is contractible, by the homotopy $(x,t)\mapsto(1-t)x$, and so it is simply connected
-(Theorem~\ref{thm:contractible-characterisations} and Proposition~\ref{prop:simply-connected-permanence}(2)). By
-Theorem~\ref{thm:lifting-criterion}(2) there is a continuous map $F\colon\mathbb{R}\to\mathbb{R}$ with $\pi\circ F=f\circ\pi$, and then
-there is a continuous map $E\colon\mathbb{R}\to\mathbb{R}$ with $\pi\circ E=f^{-1}\circ\pi$ and $E(F(0))=0$. We have
-$\pi\circ E\circ F=f^{-1}\circ f\circ\pi=\pi$. By (2) the difference of $E\circ F$ and the identity is constant, and it is $0$ at the point
-$0$. In the same way $F\circ E$ differs from the identity by a constant, which is $0$ because $F(E(F(0)))=F(0)$. So $F$ is a homeomorphism
-with the inverse $E$.
+Conversely every homeomorphism of the circle comes from a homeomorphism of the line.
 
-By (2) there are integers $k$ and $l$ with $F(x+1)=F(x)+k$ and $E(x+1)=E(x)+l$ for all $x\in\mathbb{R}$. Then $E(y+k)=E(y)+kl$ for all
-$y\in\mathbb{R}$, and for $y=F(x)$ this gives $x+1=E(F(x+1))=E(F(x)+k)=x+kl$. So $kl=1$, and $k=1$ or $k=-1$. By
-Proposition~\ref{prop:continuous-degree-one-maps}(3) we have $F\in\mathcal{H}$ in the first case and $-F\in\mathcal{H}$ in the second case.
+\begin{theorem}[Lifts of homeomorphisms of the circle]\label{thm:lifts-of-circle-homeomorphisms}
+\uses{def:monotone-degree-one-map, def:circle-group, def:homeomorphism}
+Let $f$ be a homeomorphism of $\mathbb{T}$ onto itself. There is a homeomorphism $F$ of $\mathbb{R}$ onto itself with
+$f\circ\pi=\pi\circ F$, and either $F$ or the map $x\mapsto-F(x)$ belongs to $\mathcal{H}$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:maps-induced-on-the-circle, prop:injective-continuous-maps-of-degree-one, ex:quotient-covering-maps,
+  prop:quotient-covering-maps, thm:lifting-criterion, prop:simply-connected-permanence, thm:contractible-characterisations}
+The projection $\pi$ is a covering map (Example~\ref{ex:quotient-covering-maps}(1) and Proposition~\ref{prop:quotient-covering-maps}). The
+line is contractible, by the homotopy $(x,t)\mapsto(1-t)x$, and so it is simply connected (Theorem~\ref{thm:contractible-characterisations}
+and Proposition~\ref{prop:simply-connected-permanence}(2)). By Theorem~\ref{thm:lifting-criterion}(2) there is a continuous map
+$F\colon\mathbb{R}\to\mathbb{R}$ with $\pi\circ F=f\circ\pi$, and then there is a continuous map $E\colon\mathbb{R}\to\mathbb{R}$ with
+$\pi\circ E=f^{-1}\circ\pi$ and $E(F(0))=0$. We have $\pi\circ E\circ F=f^{-1}\circ f\circ\pi=\pi$. By
+Proposition~\ref{prop:maps-induced-on-the-circle}(2) the difference of $E\circ F$ and the identity is constant, and it is $0$ at the point
+$0$. So $E\circ F$ is the identity, and $F$ is injective.
+
+By the same proposition there are integers $k$ and $l$ with $F(x+1)=F(x)+k$ and $E(x+1)=E(x)+l$ for all $x\in\mathbb{R}$. Then
+$E(y+k)=E(y)+kl$ for all $y\in\mathbb{R}$, and for $y=F(x)$ this gives $x+1=E(F(x+1))=E(F(x)+k)=x+kl$. So $kl=1$, and $k=1$ or $k=-1$. By
+Proposition~\ref{prop:injective-continuous-maps-of-degree-one} we have $F\in\mathcal{H}$ in the first case and $-F\in\mathcal{H}$ in the
+second case. In both cases $F$ is a homeomorphism of $\mathbb{R}$ onto itself.
 \end{proof}
 
 \begin{definition}[Homeomorphisms that preserve the orientation]\label{def:orientation-preserving-circle-homeomorphism}
-\uses{thm:lifts-of-circle-homeomorphisms}
+\uses{def:monotone-degree-one-map, prop:maps-induced-on-the-circle}
 A homeomorphism $f$ of $\mathbb{T}$ onto itself \emph{preserves the orientation} if it is induced by an element of $\mathcal{H}$, and it
 \emph{reverses the orientation} otherwise. The elements of $\mathcal{H}$ that induce $f$ are called the \emph{lifts} of $f$.
 \end{definition}
 
-By Theorem~\ref{thm:lifts-of-circle-homeomorphisms}, if $F$ is a lift of $f$, then the lifts of $f$ are the maps $T_m\circ F$ with
-$m\in\mathbb{Z}$. The homeomorphisms that preserve the orientation form a group. The rotation by $\pi(a)$ preserves the orientation, and its
-lifts are the translations $T_{a+m}$. The reflection $u\mapsto-u$ reverses the orientation. The composition of two homeomorphisms that
-reverse the orientation preserves it.
+By Proposition~\ref{prop:maps-induced-on-the-circle}, if $F$ is a lift of $f$, then the lifts of $f$ are the maps $T_m\circ F$ with
+$m\in\mathbb{Z}$, and the homeomorphisms that preserve the orientation form a group. The rotation by $\pi(a)$ preserves the orientation, and
+its lifts are the translations $T_{a+m}$. The reflection $u\mapsto-u$ reverses the orientation. By
+Theorem~\ref{thm:lifts-of-circle-homeomorphisms} the composition of two homeomorphisms that reverse the orientation preserves it.
 
 \subsection{The translation number}\label{sec:rn-translation}
 
@@ -238,7 +254,17 @@ The \emph{translation number} of $F\in\mathcal{M}$ is the number $\tau(F)=\lim_{
 \end{definition}
 
 For $x=0$ the definition gives $\tau(F)=\lim_{n\to\infty}\frac1nF^n(0)$. So for $F\in\mathcal{H}$ this is the translation number of
-Example~\ref{ex:translation-number}.
+Example~\ref{ex:translation-number}. A bounded change of the numbers $F^n(0)$ does not matter for this limit.
+
+\begin{proposition}[Orbits at a bounded distance]\label{prop:orbits-at-bounded-distance}
+\uses{def:translation-number}
+Let $F,G\in\mathcal{M}$. If the sequence $(F^n(0)-G^n(0))_{n\in\mathbb{N}}$ is bounded, then $\tau(F)=\tau(G)$.
+\end{proposition}
+
+\begin{proof}
+The numbers $\frac1n(F^n(0)-G^n(0))$ converge to $\tau(F)-\tau(G)$ by the definition, and they converge to $0$ if the sequence is bounded.
+\end{proof}
+
 
 \begin{proposition}[Rules for translation numbers]\label{prop:rules-for-translation-numbers}
 \uses{def:translation-number}
@@ -287,8 +313,20 @@ $n$ and let $n$ tend to infinity. The second claim follows in the same way.
 (2) This is the contraposition of (1).
 \end{proof}
 
-So one value of the displacement gives a bound for the translation number, and the translation number gives bounds for all values of the
-displacement. If the second statement is applied to the iterates, it becomes a sharper form of
+\begin{corollary}[A point that an iterate moves by an integer]\label{cor:point-moved-by-an-integer}
+\uses{def:translation-number}
+Let $F\in\mathcal{M}$, and let $p\in\mathbb{Z}$ and $q\geq1$ be integers. If $F^q(x)=x+p$ for some $x\in\mathbb{R}$, then
+$\tau(F)=\frac pq$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:translation-number-and-integers, prop:rules-for-translation-numbers, prop:rules-for-degree-one-maps}
+We have $\tau(F^q)=p$ by Proposition~\ref{prop:translation-number-and-integers}(1), and $\tau(F^q)=q\,\tau(F)$ by
+Proposition~\ref{prop:rules-for-translation-numbers}(3).
+\end{proof}
+
+By Proposition~\ref{prop:translation-number-and-integers} one value of the displacement gives a bound for the translation number, and the
+translation number gives bounds for all values of the displacement. If item (2) is applied to the iterates, it becomes a sharper form of
 Theorem~\ref{thm:existence-of-the-translation-number}.
 
 \begin{proposition}[Bounds for the displacement]\label{prop:displacement-bound}
@@ -298,21 +336,22 @@ Let $F\in\mathcal{M}$.
 \item For every $x\in\mathbb{R}$ we have $\lceil\tau(F)\rceil-1<F(x)-x<\lfloor\tau(F)\rfloor+1$.
 \item For all $x\in\mathbb{R}$ and $n\in\mathbb{N}$ we have $|F^n(x)-x-n\,\tau(F)|<1$. In particular the convergence in
   Theorem~\ref{thm:existence-of-the-translation-number} is uniform in $x$.
-\item The number $\tau(F)$ is the only $t\in\mathbb{R}$ for which the sequence $(F^n(0)-nt)_{n\in\mathbb{N}}$ is bounded.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-\uses{prop:translation-number-and-integers, prop:rules-for-translation-numbers, prop:rules-for-degree-one-maps,
-  thm:existence-of-the-translation-number}
+\uses{prop:translation-number-and-integers, prop:rules-for-translation-numbers, prop:rules-for-degree-one-maps}
 (1) The integers $\lfloor\tau(F)\rfloor+1$ and $\lceil\tau(F)\rceil-1$ are greater and less than $\tau(F)$. So the claim follows from
 Proposition~\ref{prop:translation-number-and-integers}(2).
 
 (2) By (1) the displacement of $F$ differs from $\tau(F)$ by less than $1$ at every point. We apply this to $F^n$, which has the translation
 number $n\,\tau(F)$ by Proposition~\ref{prop:rules-for-translation-numbers}(3).
-
-(3) The sequence is bounded for $t=\tau(F)$ by (2). If it is bounded for $t$, then $\frac1nF^n(0)\to t$, and so $t=\tau(F)$.
 \end{proof}
+
+Let $F,G\in\mathcal{M}$ with $\tau(F)=\tau(G)$. By Proposition~\ref{prop:displacement-bound}(2) the numbers $F^n(x)$ and $G^n(x)$ differ by
+less than $2$ for all $x\in\mathbb{R}$ and $n\in\mathbb{N}$. So the converse of Proposition~\ref{prop:orbits-at-bounded-distance} holds as
+well. For the translations $G=T_t$ this says that $\tau(F)$ is the only number $t$ for which the sequence $(F^n(0)-nt)_{n\in\mathbb{N}}$ is
+bounded.
 
 Let $F,G\in\mathcal{M}$. A \emph{semiconjugacy} from $F$ to $G$ is a map $H\in\mathcal{M}$ with $H\circ F=G\circ H$. It carries the orbits
 of $F$ to orbits of $G$, and it need be neither continuous nor injective. Since its displacement is bounded, it does not change the averages
@@ -325,14 +364,14 @@ $F\in\mathcal{M}$ and $H\in\mathcal{H}$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:rules-for-degree-one-maps, thm:existence-of-the-translation-number}
-By induction $H\circ F^n=G^n\circ H$ for all $n\geq1$. So
+\uses{prop:rules-for-degree-one-maps, prop:orbits-at-bounded-distance}
+By induction $H\circ F^n=G^n\circ H$ for all $n\in\mathbb{N}$, and so
 \[
 F^n(0)+\varphi_H(F^n(0))=H(F^n(0))=G^n(H(0)) .
 \]
-The function $\varphi_H$ is bounded by Proposition~\ref{prop:rules-for-degree-one-maps}(2). If we divide by $n$ and let $n$ tend to
-infinity, the left-hand side converges to $\tau(F)$, and the right-hand side converges to $\tau(G)$ by
-Theorem~\ref{thm:existence-of-the-translation-number}, applied to the point $H(0)$. In the second claim $G=H\circ F\circ H^{-1}$.
+By Proposition~\ref{prop:rules-for-degree-one-maps}(2) the function $\varphi_H$ is bounded, and the displacements of $G^n$ at the points
+$H(0)$ and $0$ differ by less than $1$, so that $|G^n(H(0))-G^n(0)|<|H(0)|+1$. Hence the sequence $(F^n(0)-G^n(0))$ is bounded, and the
+first claim follows from Proposition~\ref{prop:orbits-at-bounded-distance}. In the second claim $G=H\circ F\circ H^{-1}$.
 \end{proof}
 
 \subsection{Continuous maps}\label{sec:rn-continuous}
@@ -340,16 +379,42 @@ Theorem~\ref{thm:existence-of-the-translation-number}, applied to the point $H(0
 If $F$ is continuous, then its translation number is not only an average of displacements, but the displacement of a point. This connects
 the translation number with fixed points and, for the iterates of $F$, with periodic points.
 
+\begin{proposition}[Extreme values of the displacement]\label{prop:extreme-values-of-the-displacement}
+\uses{def:monotone-degree-one-map}
+Let $F\in\mathcal{M}$ be continuous. Then the displacement $\varphi_F$ has a least and a greatest value on $\mathbb{R}$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:rules-for-degree-one-maps, thm:extreme-values}
+By Proposition~\ref{prop:rules-for-degree-one-maps}(1) the values of $\varphi_F$ are its values on $[0,1]$. So the claim follows from
+Theorem~\ref{thm:extreme-values}.
+\end{proof}
+
 \begin{theorem}[A point moved by the translation number]\label{thm:point-moved-by-the-translation-number}
 \uses{def:translation-number}
 Let $F\in\mathcal{M}$ be continuous. Then there is $x\in\mathbb{R}$ with $F(x)=x+\tau(F)$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:continuous-degree-one-maps, prop:rules-for-translation-numbers, thm:intermediate-value-order, thm:connected-subsets-line}
-By Proposition~\ref{prop:continuous-degree-one-maps}(4) the displacement $\varphi_F$ has a least value $a$ and a greatest value $b$, and
-$a\leq\tau(F)\leq b$ by Proposition~\ref{prop:rules-for-translation-numbers}(4). By the intermediate value theorem
+\uses{prop:extreme-values-of-the-displacement, prop:rules-for-translation-numbers, thm:intermediate-value-order, thm:connected-subsets-line}
+By Proposition~\ref{prop:extreme-values-of-the-displacement} the displacement $\varphi_F$ has a least value $a$ and a greatest value $b$,
+and $a\leq\tau(F)\leq b$ by Proposition~\ref{prop:rules-for-translation-numbers}(4). By the intermediate value theorem
 (Theorem~\ref{thm:intermediate-value-order}(2)) the number $\tau(F)$ is a value of $\varphi_F$.
+\end{proof}
+
+If $F(x)\leq x+z$ for all $x$, then $\tau(F)\leq z$ by Proposition~\ref{prop:rules-for-translation-numbers}(4). For continuous maps strict
+inequalities are preserved as well.
+
+\begin{corollary}[Strict bounds for the displacement]\label{cor:strict-bounds-for-the-displacement}
+\uses{def:translation-number}
+Let $F\in\mathcal{M}$ be continuous, and let $z\in\mathbb{R}$. If $F(x)<x+z$ for all $x\in\mathbb{R}$, then $\tau(F)<z$. If $F(x)>x+z$ for
+all $x\in\mathbb{R}$, then $\tau(F)>z$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:point-moved-by-the-translation-number}
+Let $x_0$ be a point with $F(x_0)=x_0+\tau(F)$ (Theorem~\ref{thm:point-moved-by-the-translation-number}). In the first case
+$x_0+\tau(F)<x_0+z$, and in the second case $x_0+\tau(F)>x_0+z$.
 \end{proof}
 
 \begin{corollary}[Integral translation numbers]\label{cor:integral-translation-numbers}
@@ -364,13 +429,15 @@ In particular $\tau(F)=0$ if and only if $F$ has a fixed point.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:point-moved-by-the-translation-number, prop:translation-number-and-integers}
-Let $x_0$ be a point with $F(x_0)=x_0+\tau(F)$ (Theorem~\ref{thm:point-moved-by-the-translation-number}). If $\tau(F)=m$, then
-$F(x_0)=x_0+m$. If $F(x)<x+m$ for all $x$, then $\tau(F)<m$, and if $F(x)>x+m$ for all $x$, then $\tau(F)>m$, by the choice $x=x_0$. The
-other implications are Proposition~\ref{prop:translation-number-and-integers}.
+\uses{thm:point-moved-by-the-translation-number, prop:translation-number-and-integers, cor:strict-bounds-for-the-displacement}
+(1) If $\tau(F)=m$, then $F(x)=x+m$ for the point $x$ in Theorem~\ref{thm:point-moved-by-the-translation-number}. The converse is part of
+Proposition~\ref{prop:translation-number-and-integers}(1).
+
+(2) The implications from the right to the left are Corollary~\ref{cor:strict-bounds-for-the-displacement}, and those from the left to the
+right are Proposition~\ref{prop:translation-number-and-integers}(2).
 \end{proof}
 
-The equivalences in Corollary~\ref{cor:integral-translation-numbers}(2) can fail for numbers $m$ that are not integers; see
+The converse of Corollary~\ref{cor:strict-bounds-for-the-displacement} holds for integers $z$, but it can fail for other numbers; see
 Example~\ref{ex:translation-numbers}(2). For a fraction with the denominator $q$ one passes to the $q$th iterate.
 
 \begin{theorem}[Rational translation numbers]\label{thm:rational-translation-numbers}
@@ -380,9 +447,11 @@ $F^q(x)=x+p$ for some $x\in\mathbb{R}$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:integral-translation-numbers, prop:rules-for-translation-numbers, prop:rules-for-degree-one-maps}
-The map $F^q\in\mathcal{M}$ is continuous, and $\tau(F^q)=q\,\tau(F)$ by Proposition~\ref{prop:rules-for-translation-numbers}(3). So the
-claim is Corollary~\ref{cor:integral-translation-numbers}(1) for the map $F^q$ and the integer $p$.
+\uses{cor:point-moved-by-an-integer, thm:point-moved-by-the-translation-number, prop:rules-for-translation-numbers,
+  prop:rules-for-degree-one-maps}
+If $F^q(x)=x+p$ for some $x$, then $\tau(F)=\frac pq$ by Corollary~\ref{cor:point-moved-by-an-integer}. Conversely let $\tau(F)=\frac pq$.
+The map $F^q\in\mathcal{M}$ is continuous, and $\tau(F^q)=q\,\tau(F)=p$ by Proposition~\ref{prop:rules-for-translation-numbers}(3). So
+$F^q(x)=x+p$ for some $x$ by Theorem~\ref{thm:point-moved-by-the-translation-number}.
 \end{proof}
 
 The integers $p$ and $q$ need not be coprime. If $p=cp'$ and $q=cq'$ with an integer $c\geq1$, and if $F^q(x)=x+p$, then already
@@ -463,7 +532,8 @@ Let $F\in\mathcal{M}$ be continuous. For $t\in\mathbb{R}$ let $F_t=T_t\circ F$, 
 
 \begin{proof}
 \uses{prop:rules-for-translation-numbers, thm:continuity-of-the-translation-number, prop:continuous-degree-one-maps,
-  thm:strict-comparison-of-translation-numbers, prop:rules-for-degree-one-maps, prop:translation-number-and-integers}
+  thm:strict-comparison-of-translation-numbers, prop:rules-for-degree-one-maps, prop:translation-number-and-integers,
+  cor:point-moved-by-an-integer}
 (1) If $s\leq t$, then $F_s\leq F_t$, and so $r(s)\leq r(t)$. We have $F_{t+1}=T_1\circ F_t$, and so $r(t+1)=r(t)+1$. The function $r$ is
 continuous by Theorem~\ref{thm:continuity-of-the-translation-number}. So $r$ is a continuous element of $\mathcal{M}$, and it is surjective
 by Proposition~\ref{prop:continuous-degree-one-maps}(1).
@@ -472,8 +542,8 @@ by Proposition~\ref{prop:continuous-degree-one-maps}(1).
 $\alpha$ by Theorem~\ref{thm:strict-comparison-of-translation-numbers}.
 
 (3) By (1) this set is not empty, it is closed and bounded, and it contains with two points all points between them. So it is a compact
-interval $[a,b]$. Suppose that $(F_t)^q=T_p$ for some $t$. Then $r(t)=\frac pq$ by Proposition~\ref{prop:rules-for-translation-numbers}. For
-$s>t$ we have $F_t(x)+(s-t)=F_s(x)$ for all $x$, and so $(F_s)^q(x)\geq x+p+(s-t)$ for all $x$ by
+interval $[a,b]$. Suppose that $(F_t)^q=T_p$ for some $t$. Then $r(t)=\frac pq$ by Corollary~\ref{cor:point-moved-by-an-integer}. For $s>t$
+we have $F_t(x)+(s-t)=F_s(x)$ for all $x$, and so $(F_s)^q(x)\geq x+p+(s-t)$ for all $x$ by
 Proposition~\ref{prop:rules-for-degree-one-maps}(4). By Proposition~\ref{prop:rules-for-translation-numbers} this gives
 $q\,r(s)\geq p+(s-t)>p$. In the same way $q\,r(s)\leq p-(t-s)<p$ for $s<t$. So $a=b=t$.
 
@@ -535,8 +605,8 @@ whose fixed points are the integers. Then $\tau(F)=0$, and a map $H\in\mathcal{M
 $n\in\mathbb{Z}$. For $0<x<1$ one of the sequences $(F^n(x))$ and $(F^{-n}(x))$ converges to $0$ for $n\to\infty$, and the other one
 converges to $1$. If $H$ were continuous at the integers, then $H(0)=H(x)=H(1)=H(0)+1$, which is impossible.
 
-For invertible maps there is a common semiconjugacy for all elements of a group. The limit superior over the iterates of one map is replaced
-by a supremum over the group.
+If two actions of a group by invertible maps have equal translation numbers, then one semiconjugacy serves for all elements of the group.
+The limit superior over the iterates of one map is replaced by a supremum over the group.
 
 \begin{theorem}[Actions with equal translation numbers]\label{thm:actions-with-equal-translation-numbers}
 \uses{def:translation-number}
@@ -598,7 +668,8 @@ Let $f$ and $g$ be homeomorphisms of $\mathbb{T}$ onto itself that preserve the 
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-translation-numbers, thm:semiconjugate-maps-have-equal-translation-numbers, thm:lifts-of-circle-homeomorphisms,
+\uses{prop:rules-for-translation-numbers, thm:semiconjugate-maps-have-equal-translation-numbers, prop:maps-induced-on-the-circle,
+  thm:lifts-of-circle-homeomorphisms,
   thm:continuity-of-the-translation-number, cor:integral-translation-numbers, thm:connected-image, thm:connected-subsets-line,
   thm:circle-topology, prop:circle-metric}
 Let $F$ and $G$ be lifts of $f$ and $g$.
@@ -606,8 +677,9 @@ Let $F$ and $G$ be lifts of $f$ and $g$.
 (1) The translation $T_a$ is a lift of $R_{\pi(a)}$, and $F^n$ is a lift of $f^n$. So the claims follow from
 Proposition~\ref{prop:rules-for-translation-numbers}(1) and~(3).
 
-(2) The maps $F\circ G$ and $G\circ F$ are lifts of the same homeomorphism. So there is $m\in\mathbb{Z}$ with $F\circ G=T_m\circ G\circ F$,
-and $\tau(F\circ G)=\tau(G\circ F)+m$. Since $F\circ G=F\circ(G\circ F)\circ F^{-1}$, the two translation numbers are equal by
+(2) The maps $F\circ G$ and $G\circ F$ are lifts of the same homeomorphism. So there is $m\in\mathbb{Z}$ with $F\circ G=T_m\circ G\circ F$
+(Proposition~\ref{prop:maps-induced-on-the-circle}(2)), and $\tau(F\circ G)=\tau(G\circ F)+m$. Since
+$F\circ G=F\circ(G\circ F)\circ F^{-1}$, the two translation numbers are equal by
 Theorem~\ref{thm:semiconjugate-maps-have-equal-translation-numbers}. So $m=0$, and the claim follows from
 Proposition~\ref{prop:rules-for-translation-numbers}(2).
 
@@ -615,7 +687,7 @@ Proposition~\ref{prop:rules-for-translation-numbers}(2).
 Theorem~\ref{thm:semiconjugate-maps-have-equal-translation-numbers} gives the claim. Let $s(v)=-v$. The map $F^*(x)=-F(-x)$ belongs to
 $\mathcal{H}$, and it is a lift of $s\circ f\circ s^{-1}$. By induction $(F^*)^n(x)=-F^n(-x)$, and so $\tau(F^*)=-\tau(F)$. This is the
 claim for $h=s$. If $h$ reverses the orientation, then $h=s\circ h'$, where $h'=s\circ h$ preserves the orientation by
-Theorem~\ref{thm:lifts-of-circle-homeomorphisms}(3). So the claim follows from the two cases.
+Theorem~\ref{thm:lifts-of-circle-homeomorphisms}. So the claim follows from the two cases.
 
 (4) For large $k$ we have $d(f_k(v),f(v))<\frac14$ for all $v\in\mathbb{T}$. Let $F_k$ be the lift of $f_k$ with $|F_k(0)-F(0)|<\frac14$. By
 the choice of $k$ the continuous function $F_k-F$ has its values in the union of the intervals $(m-\frac14,m+\frac14)$ with
@@ -647,13 +719,13 @@ Let $f$ be a homeomorphism of $\mathbb{T}$ onto itself that preserves the orient
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rational-translation-numbers, prop:circle-torsion, prop:iterates-and-integral-translations, prop:rules-for-degree-one-maps,
-  prop:continuous-degree-one-maps, thm:monotone-convergence, thm:circle-topology}
+\uses{thm:rational-translation-numbers, cor:point-moved-by-an-integer, prop:circle-torsion, prop:iterates-and-integral-translations,
+  prop:rules-for-degree-one-maps, prop:continuous-degree-one-maps, thm:monotone-convergence, thm:circle-topology}
 Let $F$ be a lift of $f$. If $v=\pi(x)$ and $k\geq1$, then $f^k(v)=v$ if and only if $F^k(x)=x+m$ for some $m\in\mathbb{Z}$, and in this
-case $\tau(F)=\frac mk$ by Theorem~\ref{thm:rational-translation-numbers}.
+case $\tau(F)=\frac mk$ by Corollary~\ref{cor:point-moved-by-an-integer}.
 
-(1) If $f$ has a periodic point, then $\tau(F)$ is rational. Conversely, if $\tau(F)=\frac pq$, then there is $x$ with $F^q(x)=x+p$ by the
-same theorem, and $f^q(\pi(x))=\pi(x)$.
+(1) If $f$ has a periodic point, then $\tau(F)$ is rational. Conversely, if $\tau(F)=\frac pq$, then there is $x$ with $F^q(x)=x+p$ by
+Theorem~\ref{thm:rational-translation-numbers}, and $f^q(\pi(x))=\pi(x)$.
 
 (2) By Proposition~\ref{prop:circle-torsion}(1) we have $\tau(F)=\frac pq$ with an integer $p$ that is coprime to $q$. Let
 $G=T_{-p}\circ F^q\in\mathcal{H}$. Let $v=\pi(x)$ be a periodic point with the minimal period $k$. Then $F^k(x)=x+m$ with
@@ -673,7 +745,7 @@ rotation. The question is whether this map is injective.
 
 \begin{theorem}[Poincaré's classification theorem]\label{thm:poincare-classification}
 \uses{def:rotation-number, def:orientation-preserving-circle-homeomorphism, def:circle-rotation, def:monotone-degree-one-map,
-  thm:lifts-of-circle-homeomorphisms, def:dense}
+  prop:maps-induced-on-the-circle, def:dense}
 \source{\cite[Chapter~II, Sections~3.2 and~7.1--7.3, pp.~22 and~25--27]{Herman1979}; \cite[Sections~9--13, pp.~342--347]{Denjoy1932}
   (item (1), the equivalence of (a), (c), and (d), and item (3)); \cite[Theorem~5.9 and p.~354]{Ghys2001} (item (1), from (c) to (a), and
   item (3))}
@@ -694,17 +766,18 @@ Let $f$ be a homeomorphism of $\mathbb{T}$ onto itself that preserves the orient
 \end{theorem}
 
 \begin{proof}
-\uses{thm:semiconjugacy-with-a-translation, prop:continuous-degree-one-maps, thm:dense-or-finite-orbits, thm:circle-topology}
+\uses{thm:semiconjugacy-with-a-translation, prop:maps-induced-on-the-circle, prop:injective-continuous-maps-of-degree-one,
+  thm:dense-or-finite-orbits, thm:circle-topology}
 Let $F$ be a lift of $f$, and let $\alpha=\tau(F)$, so that $u=\pi(\alpha)$ and $\alpha$ is irrational.
 
 (1) By Theorem~\ref{thm:semiconjugacy-with-a-translation} there is a continuous surjective map $H\in\mathcal{M}$ with
 $H\circ F=T_\alpha\circ H$. It induces a continuous surjective map $h$, and $h\circ f=R_u\circ h$ by
-Theorem~\ref{thm:lifts-of-circle-homeomorphisms}(1).
+Proposition~\ref{prop:maps-induced-on-the-circle}(1).
 
 (2) and (3) Let $h$ be as in (1), induced by the continuous map $H\in\mathcal{M}$.
 
-If $H$ is injective, then $H\in\mathcal{H}$ by Proposition~\ref{prop:continuous-degree-one-maps}(3). So $h$ is a homeomorphism that
-preserves the orientation, and (a) and (b) hold.
+If $H$ is injective, then $H\in\mathcal{H}$ by Proposition~\ref{prop:injective-continuous-maps-of-degree-one}. So $h$ is a homeomorphism
+that preserves the orientation, and (a) and (b) hold.
 
 If (b) holds, then $f^n(v)=g^{-1}(R_u^n(g(v)))$ for all $v\in\mathbb{T}$ and $n\in\mathbb{N}$. The forward orbits of $R_u$ are dense by
 Theorem~\ref{thm:dense-or-finite-orbits}, and so are their images under the homeomorphism $g^{-1}$. So (b) implies (c), and (c) implies (d).
@@ -737,7 +810,7 @@ rotation number $\pi(\alpha)$, but for which no set $\{f^n(v):n\in\mathbb{Z}\}$ 
 
 \begin{proof}
 \uses{thm:semiconjugate-maps-have-equal-translation-numbers, prop:rules-for-translation-numbers, prop:continuous-degree-one-maps,
-  thm:circle-dense-subgroups, thm:circle-topology, thm:lifts-of-circle-homeomorphisms}
+  thm:circle-dense-subgroups, thm:circle-topology, prop:maps-induced-on-the-circle}
 Let $w_n=\frac13\,2^{-|n|}$ for $n\in\mathbb{Z}$, so that $\sum_nw_n=1$. For $y<y'$ and $n\in\mathbb{Z}$ let $N_n(y,y')$ be the number of
 the integers $m$ with $y\leq n\alpha+m<y'$. This is at most $y'-y+1$, and it is $1$ if $y'=y+1$. Let $K\colon\mathbb{R}\to\mathbb{R}$ be the
 function with $K(0)=0$ and
@@ -773,7 +846,7 @@ The translation number is an average along orbits. It is also an average over th
 under the map. Measures on $\mathbb{T}$ and on $\mathbb{R}$ are defined on the Borel sets in this subsection.
 
 \begin{theorem}[The translation number as a mean displacement]\label{thm:mean-displacement}
-\uses{def:translation-number, thm:lifts-of-circle-homeomorphisms, def:measure-preserving-map, def:probability-space, def:borel-sets,
+\uses{def:translation-number, prop:maps-induced-on-the-circle, def:measure-preserving-map, def:probability-space, def:borel-sets,
   def:integrable-function}
 Let $F\in\mathcal{M}$, let $f\colon\mathbb{T}\to\mathbb{T}$ be the map that $F$ induces, and let $\psi\colon\mathbb{T}\to\mathbb{R}$ be the
 function with $\psi(\pi(x))=F(x)-x$. Then $f$ and $\psi$ are Borel maps, and $\psi$ is bounded. If $\mu$ is a probability measure on
@@ -845,8 +918,8 @@ Let $f$ be a homeomorphism of $\mathbb{T}$ onto itself that preserves the orient
 
 \begin{proof}
 \uses{ex:measure-preserving-maps, def:haar-measure, prop:images-of-invariant-measures, thm:poincare-classification,
-  thm:periodic-points-and-rotation-numbers, thm:rational-translation-number-and-invariant-measure, thm:lifts-of-circle-homeomorphisms,
-  thm:rational-translation-numbers, prop:continuous-degree-one-maps, prop:rules-for-degree-one-maps, prop:measure-properties,
+  thm:periodic-points-and-rotation-numbers, thm:rational-translation-number-and-invariant-measure, prop:maps-induced-on-the-circle,
+  cor:point-moved-by-an-integer, prop:injective-continuous-maps-of-degree-one, prop:rules-for-degree-one-maps, prop:measure-properties,
   thm:circle-topology, prop:sums-of-measures, def:locally-finite-measure}
 (a) implies (b). Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. It is strictly positive, and it is
 preserved by $R_u$ (Example~\ref{ex:measure-preserving-maps}(1)). We have $g^{-1}\circ R_u=f\circ g^{-1}$. So $f$ preserves the image $\mu$
@@ -879,13 +952,13 @@ the order of $u$. By Theorem~\ref{thm:periodic-points-and-rotation-numbers}(2) t
 $0\leq j<q$ converge. So the forward orbit and the $q$ limits form a closed set, which is countable and therefore different from
 $\mathbb{T}$, in contradiction to the density. So (a) holds by Theorem~\ref{thm:poincare-classification}(2).
 
-Suppose now that $f^q$ is the identity for some $q\geq1$. Let $F$ be a lift of $f$. By Theorem~\ref{thm:lifts-of-circle-homeomorphisms}(2)
-there is $p\in\mathbb{Z}$ with $F^q=T_p$, and $\tau(F)=\frac pq$ by Theorem~\ref{thm:rational-translation-numbers}. Let
+Suppose now that $f^q$ is the identity for some $q\geq1$. Let $F$ be a lift of $f$. By Proposition~\ref{prop:maps-induced-on-the-circle}(2)
+there is $p\in\mathbb{Z}$ with $F^q=T_p$, and $\tau(F)=\frac pq$ by Corollary~\ref{cor:point-moved-by-an-integer}. Let
 \[
 G(x)=\frac1q\sum_{i=0}^{q-1}\Bigl(F^i(x)-\frac{ip}q\Bigr) .
 \]
 The map $G$ is continuous and strictly increasing, and $G(x+1)=G(x)+1$. So $G\in\mathcal{H}$ by
-Proposition~\ref{prop:continuous-degree-one-maps}(3). Since $F^q(x)-p=x$, we have
+Proposition~\ref{prop:injective-continuous-maps-of-degree-one}. Since $F^q(x)-p=x$, we have
 \[
 G(F(x))=\frac1q\sum_{i=1}^q\Bigl(F^i(x)-\frac{ip}q\Bigr)+\frac pq=G(x)+\frac pq .
 \]
@@ -898,7 +971,7 @@ $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orien
 \subsection{Examples}\label{sec:rn-examples}
 
 \begin{example}[Plateaus and discontinuous maps]\label{ex:translation-numbers}
-\uses{def:translation-number, thm:translation-numbers-of-translates, cor:integral-translation-numbers,
+\uses{def:translation-number, thm:translation-numbers-of-translates, cor:strict-bounds-for-the-displacement,
   thm:point-moved-by-the-translation-number, thm:continuity-of-the-translation-number, prop:iterates-and-integral-translations}
 \source{see also \cite[p.~358]{Ghys2001} (for the maps in (1))}
 \begin{enumerate}
@@ -907,11 +980,14 @@ $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orien
   length $\frac k\pi$, although $F_s(x)<F_t(x)$ for all $x$ and $s<t$. For $k=0$ we have $\tau(F_t)=t$.
 \item For $k>0$ and $t=\frac12$ in (1) we have $F_t(0)=\frac12$ and $F_t(\frac12)=1$. So $(F_t)^2(0)=1$, and $\tau(F_t)=\frac12$. But
   $F_t(\frac34)-\frac34=\frac12-\frac k{2\pi}$. If $\frac12-\frac k{2\pi}<z<\frac12$, then $\tau(F_t)>z$, although $F_t(x)<x+z$ for
-  $x=\frac34$. So Corollary~\ref{cor:integral-translation-numbers}(2) does not hold for all real numbers $m$, and neither does
-  Proposition~\ref{prop:iterates-and-integral-translations}: since $\frac1n((F_t)^n(\frac34)-\frac34)$ converges to $\frac12$, we have
-  $(F_t)^n(\frac34)>\frac34+nz$ for large $n$, although $F_t(\frac34)<\frac34+z$.
+  $x=\frac34$. So the converse of Corollary~\ref{cor:strict-bounds-for-the-displacement} does not hold for all real numbers $z$.
+  Proposition~\ref{prop:iterates-and-integral-translations} does not hold for all real numbers $m$ either: since
+  $\frac1n((F_t)^n(\frac34)-\frac34)$ converges to $\frac12$, we have $(F_t)^n(\frac34)>\frac34+nz$ for large $n$, although
+  $F_t(\frac34)<\frac34+z$.
 \item Let $G\in\mathcal{M}$ be the map with $G(x)=\frac{x+1}2$ for $0\leq x<1$. It is not continuous at the integers. We have $G(x)>x$ for
-  all $x\in\mathbb{R}$. But $G^n(0)=1-2^{-n}$ for all $n\in\mathbb{N}$, and so $\tau(G)=0$. There is no $x$ with $G(x)=x+\tau(G)$.
+  all $x\in\mathbb{R}$. But $G^n(0)=1-2^{-n}$ for all $n\in\mathbb{N}$, and so $\tau(G)=0$. So
+  Theorem~\ref{thm:point-moved-by-the-translation-number} and Corollary~\ref{cor:strict-bounds-for-the-displacement} do not hold for all
+  maps in $\mathcal{M}$.
 \item Let $F\in\mathcal{M}$ be the map with $F(x)=\frac34$ for $0<x\leq\frac12$ and $F(x)=1$ for $\frac12<x\leq1$. We have $F(0)=F(1)-1=0$,
   and so $\tau(F)=0$. For $0<t\leq\frac14$ the map $F+t$ sends $0$ to $t$, then $t$ to $\frac34+t$, and $\frac34+t$ to $1+t$. So its square
   moves the point $t$ by $1$, and $\tau(F+t)=\frac12$. The maps $F+t$ converge uniformly to $F$ as $t\to0$, but their translation numbers do
@@ -920,20 +996,20 @@ $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orien
 \end{example}
 
 \begin{proof}
-\uses{prop:continuous-degree-one-maps, prop:rules-for-translation-numbers, prop:translation-number-and-integers,
-  thm:rational-translation-numbers, thm:existence-of-the-translation-number}
+\uses{prop:continuous-degree-one-maps, prop:translation-number-and-integers, prop:rules-for-translation-numbers,
+  cor:integral-translation-numbers, cor:point-moved-by-an-integer, thm:existence-of-the-translation-number}
 (1) The derivative $1+k\cos(2\pi x)$ of $F_t$ is nonnegative, and it is $0$ at most at a discrete set of points. So $F_t$ is strictly
 increasing, and it is continuous. By Corollary~\ref{cor:integral-translation-numbers}(1) we have $\tau(F_t)=0$ if and only if
 $t=-\frac k{2\pi}\sin(2\pi x)$ for some $x$.
 
-(2) The value of $\tau(F_t)$ follows from Theorem~\ref{thm:rational-translation-numbers} with $p=1$ and $q=2$.
+(2) The value of $\tau(F_t)$ follows from Corollary~\ref{cor:point-moved-by-an-integer} with $p=1$ and $q=2$.
 
 (3) The map $G$ is nondecreasing on $[0,1)$ with values in $[\frac12,1)$, and $G(1)=\frac32$. For $x=\lfloor x\rfloor+y$ we have
 $G(x)-x=\frac{1-y}2>0$.
 
-(4) The map $F$ is nondecreasing on $(0,1]$ with values in $[\frac34,1]$, and $F(x)\geq\frac74$ for $x>1$. By
-Proposition~\ref{prop:translation-number-and-integers}(1), applied to $(F+t)^2$ and the point $t$, and by
-Proposition~\ref{prop:rules-for-translation-numbers}(3) we have $2\,\tau(F+t)=1$.
+(4) The map $F$ is nondecreasing on $(0,1]$ with values in $[\frac34,1]$, and $F(x)\geq\frac74$ for $x>1$. The value of $\tau(F)$ is given
+by Proposition~\ref{prop:translation-number-and-integers}(1) for the point $0$, and that of $\tau(F+t)$ by
+Corollary~\ref{cor:point-moved-by-an-integer} for the point $t$ with $p=1$ and $q=2$.
 \end{proof}
 
 \history
@@ -979,6 +1055,14 @@ $\frac1{mn}f^{mn}(0)$ with $\frac1nf^n(0)$ and with $\frac1mf^m(0)$, as the proo
 does. Van Kampen says that it uses a proof of Nielsen, whose paper of 1928 \cite{Nielsen1928} was not seen for this page
 \cite[p.~142]{VanKampen1935Curve}.
 
+Furstenberg showed in 1961 that a homeomorphism of the circle for which no power has a fixed point has exactly one invariant probability
+measure \cite[Theorem~1.3, pp.~576--577]{Furstenberg1961}. The proof carries the homeomorphism to an irrational rotation by means of the
+distribution function of an invariant measure. Furstenberg remarks that the result follows from known facts on the transformations of the
+circle \cite[p.~576]{Furstenberg1961}. In the book of Walters the theorem is stated together with this semiconjugacy
+\cite[Theorem~6.18, pp.~159--160]{Walters1982}. For homeomorphisms that preserve the orientation the uniqueness can also be read off from
+Theorem~\ref{thm:semiconjugacy-with-a-translation}(2): an invariant probability measure has a distribution function on the line that belongs
+to $\mathcal{M}$ and is a semiconjugacy from a lift to a translation, and two such semiconjugacies differ only by a constant.
+
 Herman's memoir of 1979 contains a systematic account for the lifts of the homeomorphisms of the circle that preserve the orientation. It
 starts from an invariant probability measure and obtains the existence of the limit together with the formula of
 Theorem~\ref{thm:mean-displacement} and the bound $|F^n(x)-x-n\tau(F)|<1$ \cite[Chapter~II, 2.3--2.6, pp.~20--21]{Herman1979}. It also has
@@ -1014,16 +1098,17 @@ preserve the orientation and a given probability measure.
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the file
 \nolinkurl{Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean} (by Yury Kudryashov) defines the monoid \nolinkurl{CircleDeg1Lift}
 of the monotone maps of degree one and their translation numbers. It contains the existence of the translation number, the rules for it, the
-comparison with integers, the point that is moved by the translation number, the criterion for rational translation numbers, and
-Theorem~\ref{thm:actions-with-equal-translation-numbers}, which it calls a version of a proposition of Ghys
+comparison with integers and with strict bounds, the point that is moved by the translation number, the criterion for rational translation
+numbers, and Theorem~\ref{thm:actions-with-equal-translation-numbers}, which it calls a version of a proposition of Ghys
 \cite[Proposition~5-4, p.~95]{Ghys1987}. Tau Ceti adds, in the directory \nolinkurl{TauCeti/Dynamics/Circle/RotationNumber}, the continuous
 injective maps and the extreme values of the displacement (\nolinkurl{Displacement.lean}, which also states the criteria for integral values
 as equivalences), the strict comparison at irrational values (\nolinkurl{Comparison.lean}), and
 Theorem~\ref{thm:rational-translation-number-and-invariant-measure} (\nolinkurl{InvariantMeasure.lean}). Its file
-\nolinkurl{TauCeti/Topology/Instances/AddCircle/Lift.lean} treats the lifts of the homeomorphisms of the circle and contains most of
-Theorem~\ref{thm:lifts-of-circle-homeomorphisms}. All these files of Tau Ceti are by the Tau Ceti contributors. The rotation number of a
-homeomorphism of the circle is not defined in these libraries. So the results that need it, among them Poincaré's classification theorem,
-are not formalised there. The same holds for the continuity of the translation number
+\nolinkurl{TauCeti/Topology/Instances/AddCircle/Lift.lean} treats the lifts of the maps of the circle. It contains the main part of
+Theorem~\ref{thm:lifts-of-circle-homeomorphisms}, to which Proposition~\ref{prop:injective-continuous-maps-of-degree-one} adds that the lift
+is invertible, and parts of Proposition~\ref{prop:maps-induced-on-the-circle}. All these files of Tau Ceti are by the Tau Ceti contributors.
+The rotation number of a homeomorphism of the circle is not defined in these libraries. So the results that need it, among them Poincaré's
+classification theorem, are not formalised there. The same holds for the continuity of the translation number
 (Theorem~\ref{thm:continuity-of-the-translation-number}), for Theorem~\ref{thm:translation-numbers-of-translates}, and for the formula for
 the mean displacement (Theorem~\ref{thm:mean-displacement}). Of Theorem~\ref{thm:semiconjugacy-with-a-translation} only the existence of the
 semiconjugacy for an invertible map is formalised, without the bound for its displacement.
