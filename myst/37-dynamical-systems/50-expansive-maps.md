@@ -706,8 +706,10 @@ quotient of a subshift, and they add that it is conjugate to a subshift if the s
 {cite}`BowenWalters1972`). Walters's book proves the first statement for homeomorphisms (Theorem 5.24, pp. 142–143 of {cite}`Walters1982`).
 It also characterises expansive homeomorphisms of compact metric spaces by finite open covers that are called generators. The book credits
 the notion of a generator to Keynes and Robertson, and the characterisation to Reddy and to Keynes and Robertson (Definition 5.10 and
-Theorem 5.22, pp. 137–139 of {cite}`Walters1982`). For actions of countable groups Meyerovitch calls it well known that an expansive action
-on a totally disconnected compact metrizable space is isomorphic to a subshift (Section 2 of {cite}`Meyerovitch2019`).
+Theorem 5.22, pp. 137–139 of {cite}`Walters1982`). The book also remarks that finite products of expansive homeomorphisms are expansive and
+that infinite ones are not, and it gives examples of expansive homeomorphisms with factors that are not expansive (pp. 140–142 of
+{cite}`Walters1982`). For actions of countable groups Meyerovitch calls it well known that an expansive action on a totally disconnected
+compact metrizable space is isomorphic to a subshift (Section 2 of {cite}`Meyerovitch2019`).
 
 Bowen and Walters introduced expansive flows in 1972, for compact metric spaces (Definition 1, p. 181 of {cite}`BowenWalters1972`). They
 explain why the condition for homeomorphisms cannot be taken over, prove that the rest points of an expansive flow are isolated (Lemma 1, p.
