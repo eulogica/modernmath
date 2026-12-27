@@ -360,7 +360,11 @@ sets of probability measures, with Prokhorov's theorem, by which a set of probab
 on a Polish space is tight if and only if its closure in the space of probability measures,
 with the topology of weak convergence, is compact; the Lévy–Prokhorov metric, with the theorem
 that the probability measures on a Polish space form a Polish space; and the measurable space
-of all measures on a measurable space, with the Giry monad of probability measures.
+of all measures on a measurable space, with the Giry monad of probability measures. Another
+page treats the Radon–Nikodym theorem for transition kernels and the disintegration of
+measures: if $Y$ is a nonempty standard Borel space, then every finite measure on a product
+$X\times Y$ is an integral over $X$ of probability measures, one on each section
+$\{x\}\times Y$.
 
 [Functions of a complex variable](#sec-about-complex-variable) treats holomorphic functions,
 with the Cauchy–Riemann equations and power series; Cauchy's integral theorem and integral
@@ -586,7 +590,31 @@ Kolmogorov's zero-one law. It also treats the conditional expectation given a $\
 with Jensen's inequality. Further pages treat characteristic functions, which determine the
 distributions of random vectors, with Lévy's continuity theorem; and convergence in
 distribution, with its relation to convergence in probability, the continuous mapping theorem,
-Slutsky's theorem, and the criterion by distribution functions.
+Slutsky's theorem, and the criterion by distribution functions. The area also treats the
+variance and the covariance, with Chebyshev's inequality; moment generating functions, with
+Hoeffding's inequality for sums of bounded independent variables; the usual distributions,
+among them the binomial, Poisson, exponential, and gamma distributions; the normal
+distributions and, more generally, Gaussian measures on separable Banach spaces, with
+Fernique's theorem; and products of arbitrarily many probability spaces, which give
+independent random variables with given distributions. Among the limit theorems it treats the
+strong law of large numbers, with the Glivenko–Cantelli theorem; and the central limit
+theorem, with Lindeberg's theorem. Another group of pages treats transition kernels, which
+describe the steps of Markov chains; regular conditional distributions, which exist for random
+variables with values in a standard Borel space; conditional independence; and the Ionescu
+Tulcea theorem on random sequences, which gives the existence of Markov chains with a given
+transition kernel on any measurable space. From the theory of stochastic processes the area
+treats filtrations and stopping times; martingales, with the optional stopping theorem, Doob's
+inequalities, and Doob's convergence theorem; Gaussian processes and processes with
+independent increments; Kolmogorov's continuity theorem, which gives a sufficient condition
+for a process to have a modification with continuous paths; and Brownian motion, with the
+strong Markov property, the reflection principle, and the theorem that almost all its paths
+are nowhere differentiable.
+
+[Statistics](#sec-about-statistics) treats posterior distributions, with Bayes's formula for
+their densities; and statistical decisions, with the Bayes risk, the minimax risk, and the
+theorem that a decision rule has the smallest mean risk with respect to a prior distribution
+if, for every observation, its decision minimises the mean loss with respect to the posterior
+distribution.
 
 [Information and communication theory,
 circuits](#sec-about-information-and-communication-theory) treats prefix-free and uniquely
@@ -603,9 +631,8 @@ actions under Borel reducibility.
 
 The other areas that have an introduction hold no further pages so far. Their introductions
 list the folders and files of Mathlib on their subjects, by sub-area and subject:
-[Statistics](#sec-about-statistics), [Numerical
-analysis](#sec-about-numerical-analysis), [Computer science](#sec-about-computer-science),
-[Operations research, mathematical programming](#sec-about-operations-research), and [Game
-theory, economics, finance, and other social and behavioral
-sciences](#sec-about-game-theory-economics). The introductions of many of the areas described
-above have such lists too.
+[Numerical analysis](#sec-about-numerical-analysis), [Computer
+science](#sec-about-computer-science), [Operations research, mathematical
+programming](#sec-about-operations-research), and [Game theory, economics, finance, and other
+social and behavioral sciences](#sec-about-game-theory-economics). The introductions of many
+of the areas described above have such lists too.
