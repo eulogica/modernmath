@@ -373,10 +373,15 @@ theorem for sets, for points, and for metric spaces, with the remark that they h
 {cite}`HussainLiSimmonsWang2022`) and proved in the lecture notes of Hochman (Proposition 2.2.5 of {cite}`Hochman2013`). The surveys and
 notes of this paragraph are cited in the versions that their authors have posted.
 
-Blackmore, Balinsky, Kycia, and Prykarpatski attribute the map of {prf:ref}`ex-boole-transformation` to a memoir of Boole of 1857, and they
-check that it preserves Lebesgue measure. They report that Adler and Weiss proved in 1973 that it is ergodic, by means of the interval
-$[-1,1]$, which almost every orbit visits (Section 3, pp. 8–9 of {cite}`BlackmoreBalinskyKyciaPrykarpatski2021`). We have seen neither the
-memoir of Boole nor the paper of Adler and Weiss. The proof of conservativity in {prf:ref}`ex-boole-transformation` uses the same interval.
+In a memoir of 1857 Boole proved that the integrals of $f\big(x-\frac{a_1}{x-\lambda_1}-\dots-\frac{a_n}{x-\lambda_n}\big)$ and of $f(x)$
+over the real line are equal, for positive numbers $a_1,\dots,a_n$, real numbers $\lambda_1,\dots,\lambda_n$, and an arbitrary function $f$,
+which may be discontinuous (Articles 31–33, pp. 778–780 of {cite}`Boole1857`). This is a statement about integrals; the case of
+$f(x-\frac1x)$ expresses that the map of {prf:ref}`ex-boole-transformation` preserves Lebesgue measure. According to the memoir the equation
+had been published before, without a proof (Article 1, p. 745, and Article 33, p. 780 of {cite}`Boole1857`). Blackmore, Balinsky, Kycia, and
+Prykarpatski attribute the map to this memoir and check that it preserves Lebesgue measure. They report that Adler and Weiss proved in 1973
+that it is ergodic, by means of the interval $[-1,1]$, which almost every orbit visits (Section 3, pp. 8–9 of
+{cite}`BlackmoreBalinskyKyciaPrykarpatski2021`). We have not seen the paper of Adler and Weiss. The proof of conservativity in
+{prf:ref}`ex-boole-transformation` uses the same interval.
 
 % formalisation-note
 

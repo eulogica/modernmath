@@ -439,10 +439,10 @@ transitive and ergodic as the usual names (p. 1018 of {cite}`Halmos1949`), and a
 the operator $g\mapsto g\circ T$ (p. 1023 of {cite}`Halmos1949`).
 
 The title of von Neumann's paper speaks of the quasi-ergodic hypothesis. An article of Birkhoff and Koopman of the same year credits it to
-P. and T. Ehrenfest, who put it in the place of the ergodic hypothesis of Boltzmann and Maxwell. It says that the share of the time which an
-orbit spends in a region is proportional to the volume of the region, up to exceptional orbits. The article also uses the word quasi-ergodic
-for systems in which dense orbits exist (p. 279 of {cite}`BirkhoffKoopman1932`), and it ends with the remark that one now asks for metric
-transitivity instead (p. 282 of {cite}`BirkhoffKoopman1932`).
+P. and T. Ehrenfest, as a modification of the ergodic hypothesis of Boltzmann and Maxwell. The quasi-ergodic hypothesis says that the share
+of the time which an orbit spends in a region is proportional to the volume of the region, up to exceptional orbits. The article also uses
+the word quasi-ergodic for systems in which dense orbits exist (p. 279 of {cite}`BirkhoffKoopman1932`), and it ends with the remark that one
+now asks for metric transitivity instead (p. 282 of {cite}`BirkhoffKoopman1932`).
 
 In 1958 Lamperti proved {prf:ref}`cor-ergodic-measures-are-mutually-singular` for maps of a space onto itself, with the pointwise ergodic
 theorem (Lemma 1, pp. 127–128 of {cite}`Lamperti1958Stationary`). The lemma is stated there for $\sigma$-finite measures; the proof is

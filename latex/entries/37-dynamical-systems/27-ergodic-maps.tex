@@ -344,7 +344,8 @@ bijective maps.
 
 \begin{proposition}[Ergodic $\sigma$-finite measures of bijective maps]\label{prop:ergodic-measures-of-bijective-maps}
 \uses{def:ergodic-map, def:mutually-singular-measures}
-\origin{\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary} (with the proof written out for finite measures)}
+\origin{\cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary} (with the proof written out for finite measures and indicated
+  for infinite ones)}
 Let $T\colon X\to X$ be a bijective measurable map of a measurable space $X$, let $T^{-1}$ be measurable, and let $\mu$ and $\nu$ be
 $\sigma$-finite measures on $X$ that are ergodic for $T$. Then $\mu\perp\nu$, or $\nu=c\mu$ for some $c\in(0,\infty)$.
 \end{proposition}
@@ -352,7 +353,7 @@ $\sigma$-finite measures on $X$ that are ergodic for $T$. Then $\mu\perp\nu$, or
 \begin{proof}
 \uses{thm:lebesgue-decomposition, thm:radon-nikodym, thm:ergodicity-and-invariant-functions, prop:rules-for-ergodic-maps,
   prop:rules-for-measure-preserving-maps, prop:invariant-measures-and-integrals, prop:measure-properties, def:mutually-singular-measures,
-  def:ergodic-map, def:countably-generated}
+  def:ergodic-map, def:countably-generated, prop:integral-of-nonnegative-functions, prop:s-finite-measures}
 Suppose that $\mu$ and $\nu$ are not mutually singular. Then both are different from the zero measure. Let $\nu=\nu_a+\nu_s$ be the Lebesgue
 decomposition with respect to $\mu$ (Theorem~\ref{thm:lebesgue-decomposition}), and let $N$ be a measurable set with $\mu(N)=0$ and
 $\nu_s(X\setminus N)=0$. The map $T^{-1}$ preserves $\mu$ by Proposition~\ref{prop:rules-for-measure-preserving-maps}(4), and so every power
@@ -460,10 +461,10 @@ and ergodic as the usual names \cite[p.~1018]{Halmos1949}, and adds that ergodic
 $g\mapsto g\circ T$ \cite[p.~1023]{Halmos1949}.
 
 The title of von Neumann's paper speaks of the quasi-ergodic hypothesis. An article of Birkhoff and Koopman of the same year credits it to
-P. and T. Ehrenfest, who put it in the place of the ergodic hypothesis of Boltzmann and Maxwell. It says that the share of the time which an
-orbit spends in a region is proportional to the volume of the region, up to exceptional orbits. The article also uses the word quasi-ergodic
-for systems in which dense orbits exist \cite[p.~279]{BirkhoffKoopman1932}, and it ends with the remark that one now asks for metric
-transitivity instead \cite[p.~282]{BirkhoffKoopman1932}.
+P. and T. Ehrenfest, as a modification of the ergodic hypothesis of Boltzmann and Maxwell. The quasi-ergodic hypothesis says that the share
+of the time which an orbit spends in a region is proportional to the volume of the region, up to exceptional orbits. The article also uses
+the word quasi-ergodic for systems in which dense orbits exist \cite[p.~279]{BirkhoffKoopman1932}, and it ends with the remark that one now
+asks for metric transitivity instead \cite[p.~282]{BirkhoffKoopman1932}.
 
 In 1958 Lamperti proved Corollary~\ref{cor:ergodic-measures-are-mutually-singular} for maps of a space onto itself, with the pointwise
 ergodic theorem \cite[Lemma~1, pp.~127--128]{Lamperti1958Stationary}. The lemma is stated there for $\sigma$-finite measures; the proof is
