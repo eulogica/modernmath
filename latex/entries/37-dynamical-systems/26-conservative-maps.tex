@@ -22,8 +22,7 @@ of the real line (Example~\ref{ex:boole-transformation}).
 
 \paragraph{Conventions.} The conventions are those of Page~\ref{sec:measure-preserving-maps}. In particular $(X,\mathcal{A},\mu)$ is a
 measure space, $\mathcal{A}_\mu$ is the domain of the completion of $\mu$, $\mathbb{N}=\{0,1,2,\dots\}$, and $T^{-n}(A)$ is the preimage of
-$A$ under the $n$th iterate $T^n$ of a map $T\colon X\to X$. For such a map and a set $A\subseteq X$ we say that a point $x\in A$
-\emph{returns} to $A$ if $T^n(x)\in A$ for some $n\geq1$, and that it returns infinitely often if $T^n(x)\in A$ for infinitely many $n$.
+$A$ under the $n$th iterate $T^n$ of a map $T\colon X\to X$.
 
 \subsection{Conservative maps}\label{sec:cons-definition}
 
@@ -35,6 +34,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 \item The map $T$ is \emph{conservative} for $\mu$ if it is nonsingular for $\mu$ and for every $A\in\mathcal{A}$ with $\mu(A)>0$ there are a
   point $x\in A$ and an integer $n\geq1$ with $T^n(x)\in A$.
 \item A set $W\in\mathcal{A}$ is \emph{wandering} for $T$ if the sets $W,T^{-1}(W),T^{-2}(W),\dots$ are pairwise disjoint.
+\item The \emph{orbit} of a point $x\in X$ is the set $\{T^n(x):n\in\mathbb{N}\}$. A point $x$ of a set $A\subseteq X$ \emph{returns} to $A$ if
+  $T^n(x)\in A$ for some $n\geq1$, and it \emph{returns infinitely often} to $A$ if $T^n(x)\in A$ for infinitely many $n\in\mathbb{N}$.
 \end{enumerate}
 \end{definition}
 
@@ -66,7 +67,7 @@ $x\notin T^{-1}(C)$. So $x$ does not return to $C$, and we apply (1).
 \end{proof}
 
 \begin{theorem}[Equivalent forms of conservativity]\label{thm:conservative-criteria}
-\uses{def:conservative-map, lem:wandering-sets, def:almost-everywhere, def:complete-measure}
+\uses{def:conservative-map, def:almost-everywhere, def:complete-measure}
 \source{\cite[2.3, pp.~36--37]{Maharam1964} (conditions (b) and (d), for bijective maps and $\sigma$-finite measures)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsingular for $\mu$. The following are equivalent:
 \begin{enumerate}
@@ -100,7 +101,7 @@ $T^{-1}(C)=\bigcup_{n\geq1}T^{-n}(W)\subseteq C$, and $W$ is contained in $C\set
 A map with the property (d) is also called \emph{incompressible}.
 
 \begin{theorem}[Maps that preserve a finite measure]\label{thm:finite-invariant-measures-are-conservative}
-\uses{def:conservative-map, def:measure-preserving-map, def:complete-measure}
+\uses{def:conservative-map, def:measure-preserving-map, def:complete-measure, prop:measure-completion}
 \origin{\cite[\S~8, p.~69]{Poincare1890TroisCorps} (for flows that preserve a volume)}
 Let $T\colon X\to X$ preserve the measure $\mu$ of the measure space $(X,\mathcal{A},\mu)$.
 \begin{enumerate}
@@ -111,7 +112,8 @@ Let $T\colon X\to X$ preserve the measure $\mu$ of the measure space $(X,\mathca
 \end{theorem}
 
 \begin{proof}
-\uses{prop:almost-disjoint-sets, prop:measures-of-preimages, prop:rules-for-measure-preserving-maps, def:conservative-map}
+\uses{prop:almost-disjoint-sets, prop:measures-of-preimages, prop:rules-for-measure-preserving-maps, def:conservative-map,
+  prop:measure-completion}
 \source{\cite[Theorem~2.1]{FrantzikinakisMcCutcheon2007} (for probability measures)}
 (1) The $n$ sets $A,T^{-1}(A),\dots,T^{-(n-1)}(A)$ have the measure $\mu(A)$, by Proposition~\ref{prop:measures-of-preimages}(1). If the
 intersection of any two of them had measure zero, then their union would have the measure $n\,\mu(A)>\mu(X)$ by
@@ -129,15 +131,16 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 \item Let $T$ be conservative for $\mu$. If $\nu$ is a measure on $\mathcal{A}$ with $\nu\ll\mu$, and if $T$ is nonsingular for $\nu$, then $T$
   is conservative for $\nu$. In particular $T$ is conservative for every measure that is equivalent to $\mu$.
 \item If $T$ is conservative for $\mu$, and if $A\in\mathcal{A}$ satisfies $T(A)\subseteq A$, then $T$ is conservative for $\mu|_A$.
-\item Let $X$ be the union of a sequence of sets $A_1,A_2,\dots\in\mathcal{A}$ with $T(A_k)\subseteq A_k$. If $T$ is conservative for $\mu|_{A_k}$
-  for every $k$, then $T$ is conservative for $\mu$.
-\item Let $T$ be bijective, let $T^{-1}$ be measurable, and let $T$ and $T^{-1}$ be nonsingular for $\mu$. Then $T$ is conservative for $\mu$ if
-  and only if $T^{-1}$ is.
+\item Let $X$ be the union of a sequence of sets $A_1,A_2,\dots\in\mathcal{A}$. If $T$ is conservative for $\mu|_{A_k}$ for every $k$, then
+  $T$ is conservative for $\mu$.
+\item If $T$ is conservative for $\mu$, then a set $N\in\mathcal{A}$ is a null set if and only if $T^{-1}(N)$ is a null set.
+\item Let $T$ be bijective, and let $T^{-1}$ be measurable. Then $T$ is conservative for $\mu$ if and only if $T^{-1}$ is.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-\uses{prop:nonsingular-maps, def:conservative-map, prop:absolute-continuity, def:restriction-of-measure, prop:measure-properties}
+\uses{prop:nonsingular-maps, def:conservative-map, prop:absolute-continuity, def:restriction-of-measure, prop:measure-properties,
+  thm:conservative-criteria, prop:negligible-sets}
 (1) A set $A\in\mathcal{A}$ with $\nu(A)>0$ has $\mu(A)>0$, and so it contains a point that returns to it. The second statement follows with
 Proposition~\ref{prop:nonsingular-maps}(4).
 
@@ -147,14 +150,22 @@ Proposition~\ref{prop:nonsingular-maps}(4).
 $\mu(T^{-1}(N))=0$, and $T$ is nonsingular for $\mu$. If $\mu(A)>0$, then $\mu(A_k\cap A)>0$ for some $k$, and so $A$ contains a point that
 returns to it.
 
-(4) If $x\in A$ and $y=T^n(x)\in A$ with $n\geq1$, then $T^{-n}(y)=x$. So $A$ contains a point that returns to $A$ under $T$ if and only if it
-contains one that returns under $T^{-1}$.
+(4) If $N$ is a null set, then so is $T^{-1}(N)$, because $T$ is nonsingular. Conversely let $T^{-1}(N)$ be a null set. If $x\in N$ and
+$T^n(x)\in N$ with $n\geq1$, then $T^{n-1}(x)\in T^{-1}(N)$. So the points of $N$ that return to $N$ are contained in
+$\bigcup_{m\geq0}T^{-m}(T^{-1}(N))$, which is a null set by Proposition~\ref{prop:nonsingular-maps}(1). By
+Theorem~\ref{thm:conservative-criteria}(c) almost every point of $N$ returns to $N$. Hence $N$ is a null set.
+
+(5) Let $T$ be conservative for $\mu$. If $N\in\mathcal{A}$ is a null set, then $T(N)$ is in $\mathcal{A}$, since $T^{-1}$ is measurable,
+and its preimage under $T$ is $N$. So $T(N)$ is a null set by (4). This set is the preimage of $N$ under $T^{-1}$, and so $T^{-1}$ is
+nonsingular for $\mu$. Let $A\in\mathcal{A}$ with $\mu(A)>0$. There are $x\in A$ and $n\geq1$ such that $y=T^n(x)$ is in $A$. Then
+$(T^{-1})^n(y)=x$, and so $y$ is a point of $A$ that returns to $A$ under $T^{-1}$. Hence $T^{-1}$ is conservative for $\mu$. The converse
+follows by exchanging $T$ and $T^{-1}$.
 \end{proof}
 
 If an invariant measure is infinite, the following criterion often shows that the map is conservative.
 
 \begin{proposition}[Conservativity from visits to a set of finite measure]\label{prop:conservative-by-visits-to-a-finite-set}
-\uses{def:conservative-map, def:measure-preserving-map}
+\uses{def:conservative-map, def:measure-preserving-map, def:almost-everywhere}
 Let $T\colon X\to X$ preserve the measure $\mu$ of the measure space $(X,\mathcal{A},\mu)$. Suppose that there is a set $A\in\mathcal{A}$ with
 $\mu(A)<\infty$ such that for almost every $x\in X$ there is $n\in\mathbb{N}$ with $T^n(x)\in A$. Then $T$ is conservative for $\mu$.
 \end{proposition}
@@ -181,7 +192,7 @@ Theorem~\ref{thm:conservative-criteria}.
 \subsection{Recurrence}\label{sec:cons-recurrence}
 
 \begin{theorem}[Poincaré recurrence theorem]\label{thm:poincare-recurrence}
-\uses{def:conservative-map, def:almost-everywhere, def:complete-measure}
+\uses{def:conservative-map, def:almost-everywhere, def:complete-measure, prop:measure-completion}
 \origin{\cite[\S~8, Théorème~I and Corollaire, pp.~69--72, and the extension, pp.~72--73]{Poincare1890TroisCorps} (items (1) and (3), for
   flows with a finite positive integral invariant)}
 Let $T\colon X\to X$ be conservative for the measure $\mu$ of the measure space $(X,\mathcal{A},\mu)$; this holds if $T$ preserves $\mu$ and
@@ -226,7 +237,7 @@ Every periodic point is recurrent. If $X$ is a metric space, then $x$ is recurre
 $T^{n_k}(x)\to x$. This notion concerns points; for recurrent sets of integers see Definition~\ref{def:recurrent-set}.
 
 \begin{theorem}[Recurrence of almost every point]\label{thm:almost-every-point-is-recurrent}
-\uses{def:conservative-map, def:recurrent-point, def:countability-axioms, def:strictly-positive-measure, def:dense}
+\uses{def:conservative-map, def:recurrent-point, def:countability-axioms, def:strictly-positive-measure, def:dense, def:almost-everywhere}
 \source{\cite[Section~1]{HussainLiSimmonsWang2022} (statement of item (1), for probability measures on metric spaces)}
 Let $X$ be a topological space, let $\mu$ be a measure on a $\sigma$-algebra $\mathcal{A}$ that contains the open subsets of $X$, and let
 $T\colon X\to X$ be conservative for $\mu$.
@@ -270,8 +281,7 @@ $j=\frac{n-m}k\geq1$.
 \subsection{Examples}\label{sec:cons-examples}
 
 \begin{example}[Translations, rotations, and approximation by fractions]\label{ex:conservative-maps}
-\uses{def:conservative-map, thm:finite-invariant-measures-are-conservative, ex:measure-preserving-maps, ex:counting-point-measures,
-  def:product-measure}
+\uses{def:conservative-map, ex:measure-preserving-maps, ex:counting-point-measures, def:product-measure, def:measure-preserving-map}
 \begin{enumerate}
 \item Let $T$ be a measurable map with $T^k=\mathrm{id}$ for some $k\geq1$, for instance the identity. It is conservative for every measure for
   which it is nonsingular.
@@ -285,12 +295,13 @@ $j=\frac{n-m}k\geq1$.
 \end{example}
 
 \begin{proof}
-\uses{lem:wandering-sets, thm:conservative-criteria, thm:finite-invariant-measures-are-conservative, prop:operations-on-conservative-maps,
-  prop:skew-products, prop:restriction-and-gluing-of-measure-preserving-maps, ex:measure-preserving-maps, def:conservative-map}
+\uses{thm:finite-invariant-measures-are-conservative, prop:operations-on-conservative-maps, prop:skew-products,
+  prop:restriction-and-gluing-of-measure-preserving-maps, ex:measure-preserving-maps, def:conservative-map}
 (1) Every point of a set returns to it.
 
-(2) No point of $\{0\}\subseteq\mathbb{Z}$ returns to this set, and no point of $[0,|t|)$ returns to this interval. Both sets have positive
-measure.
+(2) A bijection of a set onto itself preserves counting measure, and the translations of $\mathbb{R}$ preserve Lebesgue measure by
+Example~\ref{ex:measure-preserving-maps}(3). No point of $\{0\}\subseteq\mathbb{Z}$ returns to this set, and no point of $[0,|t|)$ returns
+to this interval. Both sets have positive measure.
 
 (3) The map preserves the measure by Proposition~\ref{prop:skew-products}, since every rotation of $\mathbb{T}$ preserves $\lambda$. Each of
 the sets $\{k\}\times\mathbb{T}$ is its own preimage, and so the map preserves the restriction of the measure to this set
@@ -309,14 +320,14 @@ Theorem~\ref{thm:finite-invariant-measures-are-conservative}(1) proves again. Th
 is the case of one number in Corollary~\ref{cor:simultaneous-approximation}, which follows from Minkowski's theorem on linear forms.
 
 \begin{example}[Boole's transformation]\label{ex:boole-transformation}
-\uses{def:conservative-map, def:measure-preserving-map, thm:lebesgue-measure, prop:conservative-by-visits-to-a-finite-set}
+\uses{def:conservative-map, def:measure-preserving-map, thm:lebesgue-measure}
 \source{\cite[Section~3, pp.~8--9]{BlackmoreBalinskyKyciaPrykarpatski2021} (invariance of Lebesgue measure)}
 Let $T\colon\mathbb{R}\to\mathbb{R}$ be the map with $T(x)=x-\frac1x$ for $x\neq0$ and $T(0)=0$. It preserves Lebesgue measure $\lambda$, and it
 is conservative for $\lambda$.
 \end{example}
 
 \begin{proof}
-\uses{thm:lebesgue-measure, prop:conservative-by-visits-to-a-finite-set, prop:measurable-in-pieces, def:image-measure}
+\uses{thm:lebesgue-measure, prop:conservative-by-visits-to-a-finite-set, prop:measurable-in-pieces, def:image-measure, def:conservative-map}
 The map is measurable by Proposition~\ref{prop:measurable-in-pieces}(1). For $y\in\mathbb{R}$ the equation $x-\frac1x=y$ is equivalent to
 $x^2-yx-1=0$. It has a negative solution $x_1(y)$ and a positive solution $x_2(y)$, and $x_1(y)+x_2(y)=y$. The function $x\mapsto x-\frac1x$ is
 continuous and strictly increasing on $(-\infty,0)$ and on $(0,\infty)$, and it maps both intervals onto $\mathbb{R}$. So for $a<b$ the

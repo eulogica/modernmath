@@ -24,8 +24,7 @@ singularity of ergodic measures ({prf:ref}`cor-ergodic-measures-are-mutually-sin
 **Conventions.** The conventions are those of [](#sec-measure-preserving-maps) and [](#sec-conservative-maps-recurrence). In particular
 $\mathcal{A}_\mu$ is the domain of the completion of a measure $\mu$ on $\mathcal{A}$, and $\mu(A)$ is also written for the value of the
 completion at $A\in\mathcal{A}_\mu$; $\mathbb{N}=\{0,1,2,\dots\}$; and $T^{-n}(A)$ is the preimage of $A$ under the $n$th iterate $T^n$ of a
-map $T\colon X\to X$. A set $A\in\mathcal{A}_\mu$ is *conull* if $\mu(X\setminus A)=0$. A map $g$ on $X$ is *constant almost everywhere* if
-it is equal almost everywhere to a constant map. The measure with the density $f$ with respect to $\nu$ is written $f\nu$.
+map $T\colon X\to X$. The measure with the density $f$ with respect to $\nu$ is written $f\nu$.
 
 (sec-em-definition)=
 ## Ergodicity and invariant sets
@@ -38,11 +37,14 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be nonsin
 1. A set $A\in\mathcal{A}_\mu$ is *invariant* under $T$ if $T^{-1}(A)=A$, and *almost invariant* if $T^{-1}(A)=A$ almost everywhere.
 1. The map $T$ is *quasi-ergodic* for $\mu$ if $\mu(A)=0$ or $\mu(X\setminus A)=0$ for every almost invariant set $A\in\mathcal{A}_\mu$.
 1. The map $T$ is *ergodic* for $\mu$, and the measure $\mu$ is *ergodic* for $T$, if $T$ preserves $\mu$ and is quasi-ergodic for $\mu$.
+1. A set $A\in\mathcal{A}_\mu$ is *conull* if $\mu(X\setminus A)=0$. A map on $X$ is *constant almost everywhere* if it is equal almost
+   everywhere to a constant map.
 :::
 
 Both notions are often called ergodic, and quasi-ergodic maps are then called ergodic nonsingular maps. Here the word ergodic is reserved
 for maps that preserve the measure. The zero measure is ergodic for every measurable map. Often only probability measures are called
-ergodic, which excludes it.
+ergodic, which excludes it. In older texts on statistical mechanics the word quasi-ergodic has another meaning: there a flow is called
+quasi-ergodic if it has dense orbits.
 
 :::{prf:theorem} Ergodicity and invariant sets
 :label: thm-ergodicity-and-invariant-sets
@@ -62,13 +64,13 @@ the condition holds, then $B$ is null or conull, and so is $A$.
 (2) If $\mu(X)=1$, then $\mu(X\setminus A)=0$ means that $\mu(A)=1$. So the claims follow from the definition and from (1).
 :::
 
-A set $A$ with $T^{-1}(A)=A$ contains, with a point $x$, every point $y$ such that $T^m(x)=T^n(y)$ for some $m,n\in\mathbb{N}$, and the
-invariant sets are the unions of classes of this equivalence relation. If $T$ is bijective, the classes are the orbits of $T$. So for a
-Borel isomorphism $T$ of a standard Borel space and a Borel probability measure for which $T$ is nonsingular, the theorem says that $T$ is
-quasi-ergodic if and only if the measure is ergodic for the equivalence relation whose classes are the orbits of $T$; compare
-{prf:ref}`def-ergodic`, where ergodicity is a property of a measure and an equivalence relation. If $T$ preserves an atomless probability
-measure on such a space, then $T$ is ergodic if and only if the action of the group $\mathbb{Z}$ by the powers of $T$ is ergodic; compare
-{prf:ref}`def-pmp-actions`.
+A set $A$ with $T^{-1}(A)=A$ contains, with a point $x$, every point $y$ such that $T^m(x)=T^n(y)$ for some $m,n\in\mathbb{N}$, and the sets
+$A\subseteq X$ with $T^{-1}(A)=A$ are the unions of classes of this equivalence relation. If $T$ is bijective, the classes are the orbits of
+the action of the group $\mathbb{Z}$ by the powers of $T$. So for a Borel isomorphism $T$ of a standard Borel space and a Borel probability
+measure for which $T$ is nonsingular, the theorem says that $T$ is quasi-ergodic if and only if the measure is ergodic for the equivalence
+relation whose classes are these orbits; compare {prf:ref}`def-ergodic`, where ergodicity is a property of a measure and an equivalence
+relation. If $T$ preserves an atomless probability measure on such a space, then $T$ is ergodic if and only if this action of $\mathbb{Z}$
+is ergodic; compare {prf:ref}`def-pmp-actions`.
 
 :::{prf:proposition} Sets that a map sends into themselves
 :label: prop-subinvariant-sets-of-ergodic-maps
@@ -128,7 +130,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 
 1. If $T$ is quasi-ergodic for $\mu$ and nonsingular for a measure $\nu$ on $\mathcal{A}$ with $\nu\ll\mu$, then $T$ is quasi-ergodic for
    $\nu$. If $T$ is ergodic for $\mu$, then it is ergodic for $c\mu$ for every $c\in[0,\infty]$.
-1. Let $T$ be bijective, and let $T^{-1}$ be measurable. If $T$ is ergodic for $\mu$, then so is $T^{-1}$.
+1. Let $T$ be bijective, and let $T^{-1}$ be measurable. If $T$ is quasi-ergodic for $\mu$ and $T^{-1}$ is nonsingular for $\mu$, then
+   $T^{-1}$ is quasi-ergodic for $\mu$. If $T$ is ergodic for $\mu$, then so is $T^{-1}$.
 1. Let $n\in\mathbb{N}$. If $T$ is nonsingular for $\mu$ and $T^n$ is quasi-ergodic for $\mu$, then $T$ is quasi-ergodic for $\mu$. If $T$
    preserves $\mu$ and $T^n$ is ergodic for $\mu$, then $T$ is ergodic for $\mu$.
 :::
@@ -138,8 +141,10 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 first statement follows from {prf:ref}`thm-ergodicity-and-invariant-sets`(1). It implies the second one, because $c\mu\ll\mu$ and $T$
 preserves $c\mu$ by {prf:ref}`prop-rules-for-measure-preserving-maps`(6).
 
-(2) The map $T^{-1}$ preserves $\mu$ by {prf:ref}`prop-rules-for-measure-preserving-maps`(4). A set $A\in\mathcal{A}$ that is equal to its
-preimage $T(A)$ under $T^{-1}$ satisfies $T^{-1}(A)=A$, and so it is null or conull.
+(2) A set $A\in\mathcal{A}$ that is equal to its preimage $T(A)$ under $T^{-1}$ satisfies $T^{-1}(A)=A$, and so it is null or conull if $T$
+is quasi-ergodic. The first statement follows from this with {prf:ref}`thm-ergodicity-and-invariant-sets`(1). If $T$ is ergodic, then
+$T^{-1}$ preserves $\mu$ by {prf:ref}`prop-rules-for-measure-preserving-maps`(4), and so it is nonsingular, and the second statement follows
+from the first one.
 
 (3) If $A\in\mathcal{A}_\mu$ is almost invariant under $T$, then $T^{-n}(A)=A$ almost everywhere by {prf:ref}`prop-nonsingular-maps`(3). So
 $A$ is almost invariant under $T^n$, and it is null or conull.
@@ -211,8 +216,8 @@ countably generated and separate points, and so $\overline F$ is countably separ
 
 (3) Let $A\in\mathcal{A}$ with $T^{-1}(A)=A$. The function $1_A$ is bounded and measurable, and $1_A\circ T=1_A$. If it is equal almost
 everywhere to a constant, then $A$ is null or conull. So $T$ is quasi-ergodic by {prf:ref}`thm-ergodicity-and-invariant-sets`(1). If $\mu$
-is finite, then $1_A\in L^p(\mu)$. This gives one implication of the last statement, and the other one follows from (1) for $Z=\mathbb{R}$
-or $Z=\mathbb{C}$.
+is finite, then $1_A\in L^p(\mu)$. This gives one implication of the last statement. The other one follows from (1) for $Z=\mathbb{R}$ or
+$Z=\mathbb{C}$, since separable metric spaces are countably separated, as was shown in the proof of (2).
 :::
 
 Item (1) applies to functions with values in $[-\infty,\infty]$, in a separable metric space, or in a standard Borel space. If $T$ preserves
@@ -292,7 +297,8 @@ $\nu\ll\mu$ that is preserved by $T$. Then $\nu=c\mu$ for some $c\in[0,\infty]$.
 :::{prf:proof}
 By the Radon–Nikodym theorem ({prf:ref}`thm-radon-nikodym`) there is a measurable function $f\colon X\to[0,\infty]$ with
 $\nu(A)=\int_Af\,d\mu$ for every measurable set $A$. By {prf:ref}`thm-density-of-an-invariant-measure`(2) we have $f\circ T=f$ almost
-everywhere for $\mu$. By {prf:ref}`thm-ergodicity-and-invariant-functions`(1) there is $c\in[0,\infty]$ with $f=c$ almost everywhere, and so
+everywhere for $\mu$. The sets $(r,\infty]$ with rational $r\geq0$ separate the points of $[0,\infty]$, and so this space is countably
+separated. By {prf:ref}`thm-ergodicity-and-invariant-functions`(1) there is $c\in[0,\infty]$ with $f=c$ almost everywhere, and so
 $\nu=c\mu$. If $\nu(X)=\mu(X)$, then $c=1$ or $\mu(X)=0$, and in both cases $\nu=\mu$.
 :::
 
@@ -308,10 +314,11 @@ $\nu=c\mu$ for some $c\in(0,\infty)$. In particular two different ergodic probab
 
 :::{prf:proof}
 Let $\nu=\nu_a+\nu_s$ be the Lebesgue decomposition with respect to $\mu$. If $\nu_a=0$, then $\nu=\nu_s\perp\mu$. Let $\nu_a\neq0$. The map
-$T$ preserves $\nu_a$ by {prf:ref}`prop-lebesgue-decomposition-of-invariant-measures`, and $\nu_a$ is absolutely continuous with respect to
-$\mu$ and to $\nu$. By {prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic` there are $a,b\in[0,\infty]$ with $\nu_a=a\mu$ and
-$\nu_a=b\nu$. Since the three measures are finite and $\nu_a\neq0$, the numbers $a$ and $b$ are positive and finite. Hence
-$\nu=\frac ab\mu$. If $\mu(X)=\nu(X)=1$, then $\frac ab=1$.
+$T$ preserves $\nu_a$ by {prf:ref}`prop-lebesgue-decomposition-of-invariant-measures`, and $\nu_a\ll\mu$. Since $\nu_a(A)\leq\nu(A)$ for
+every measurable set $A$, we also have $\nu_a\ll\nu$ ({prf:ref}`prop-absolute-continuity`(2)). By
+{prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic` there are $a,b\in[0,\infty]$ with $\nu_a=a\mu$ and $\nu_a=b\nu$. Since
+the three measures are finite and $\nu_a\neq0$, the numbers $a$ and $b$ are positive and finite. Hence $\nu=\frac ab\mu$. If
+$\mu(X)=\nu(X)=1$, then $\frac ab=1$.
 :::
 
 (sec-em-examples)=
@@ -335,8 +342,8 @@ We use {prf:ref}`thm-ergodicity-and-invariant-sets`(1). (1) Every set is invaria
 (2) A permutation preserves the uniform measure ({prf:ref}`ex-measure-preserving-maps`(4)). Its invariant sets are the unions of its cycles,
 and the empty set is the only null set. The identity of a set with two points has two cycles.
 
-(3) An invariant set that contains $x$ contains $x+1$ and $x-1$. So the invariant sets are $\varnothing$ and $\mathbb{Z}$. The map is not
-conservative by {prf:ref}`ex-conservative-maps`(2).
+(3) By {prf:ref}`ex-conservative-maps`(2) the map preserves counting measure, and it is not conservative. An invariant set that contains $x$
+contains $x+1$ and $x-1$. So the invariant sets are $\varnothing$ and $\mathbb{Z}$.
 
 (4) Let $q\geq1$ be an integer with $q\alpha=0$, let $J$ be the image of $[0,\frac12)$ in $\mathbb{T}$, and let
 $A=\{u\in\mathbb{T}:qu\in J\}$. This set is invariant, since $q(u+\alpha)=qu$. The map $u\mapsto qu$ preserves the Haar measure $\lambda$
@@ -355,8 +362,8 @@ with $T(e)=1$ and $T(k)=k+1$ for $k\geq1$. For $0<p<1$ let $\mu_p$ be the measur
 $\mu_p(\{w\})=p^i(1-p)^j$ for a sequence $w$ that consists of $i$ ones and $j$ zeros.
 
 1. The measures $\mu_p$ are $\sigma$-finite and infinite, and $T$ is ergodic for each of them.
-1. If $p\neq q$, then $\mu_p$ and $\mu_q$ are equivalent, but neither is a multiple of the other, and the density of $\mu_q$ with respect to
-   $\mu_p$ is not invariant under $T$.
+1. If $p\neq q$, then $\mu_p$ and $\mu_q$ are equivalent, but neither is a multiple of the other, and the density $f$ of $\mu_q$ with
+   respect to $\mu_p$ does not satisfy $f\circ T=f$ almost everywhere.
 :::
 
 :::{prf:proof}
@@ -372,7 +379,8 @@ $\frac qp\neq1$ at the sequence $(1)$, which $T$ maps to $e$.
 :::
 
 So the finiteness of one of the two measures cannot be omitted in {prf:ref}`thm-density-of-an-invariant-measure`, and the finiteness of
-$\mu$ cannot be omitted in {prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic`.
+$\mu$ cannot be omitted in {prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic`. The map of the example is not conservative:
+every set with one point is wandering, because $T^n(x)\neq x$ for every $x\in X$ and every $n\geq1$.
 
 % history
 
@@ -392,10 +400,18 @@ constant, and if and only if every measurable set that is invariant up to a null
 mentions metrically transitive and ergodic as the usual names (p. 1018 of {cite}`Halmos1949`), and adds that ergodicity means that $1$ is a
 simple eigenvalue of the operator $g\mapsto g\circ T$ (p. 1023 of {cite}`Halmos1949`).
 
+The title of von Neumann's paper speaks of the quasi-ergodic hypothesis. An article of Birkhoff and Koopman of the same year traces it to
+the kinetic theory of matter. The hypothesis says that the share of the time which an orbit spends in a region is proportional to the volume
+of the region, up to exceptional orbits. The article also uses the word quasi-ergodic for systems that have dense orbits (p. 279 of
+{cite}`BirkhoffKoopman1932`), and it ends with the remark that one now asks for metric transitivity instead (p. 282 of
+{cite}`BirkhoffKoopman1932`).
+
 In 1958 Lamperti proved {prf:ref}`cor-ergodic-measures-are-mutually-singular` with the pointwise ergodic theorem (Lemma 1, pp. 127–128 of
-{cite}`Lamperti1958Stationary`). The lemma is stated there for all $\sigma$-finite measures; for infinite measures it needs a further
-hypothesis on the map, as {prf:ref}`ex-densities-of-infinite-invariant-measures` shows. In 1960 Blum and Hanson, who mention an earlier
-special case of Harris, gave a proof without an ergodic theorem for bijective maps and probability measures. Their argument also gives
+{cite}`Lamperti1958Stationary`). The lemma is stated there for $\sigma$-finite measures and for maps of the space onto itself, and its proof
+is written out for finite measures and indicated for infinite ones. With the definitions of this page it does not hold for all infinite
+measures: the map of {prf:ref}`ex-densities-of-infinite-invariant-measures` is onto, and for $p\neq q$ the measures $\mu_p$ and $\mu_q$ are
+neither proportional nor mutually singular. In 1960 Blum and Hanson, who mention an earlier special case of Harris, gave a proof without an
+ergodic theorem for bijective maps and probability measures. Their argument also gives
 {prf:ref}`thm-invariant-measures-absolutely-continuous-to-ergodic` in this case (Corollaries 1 and 2, p. 1126 of {cite}`BlumHanson1960`).
 
 The equivalence of the definitions with invariant and with almost invariant sets and functions is in the lecture notes of Hochman, for

@@ -47,10 +47,11 @@ Let $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ be measure spaces.
 :::
 
 A map that preserves $\mu$ is nonsingular for $\mu$. The word nonsingular is also used in a narrower sense, in which $\mu(T^{-1}(N))=0$
-holds for a measurable set $N$ if and only if $\mu(N)=0$; here only one of the two implications is required. If $T$ is bijective and
-$T^{-1}$ is measurable, then $\mu$ is invariant under $T$ if and only if it is invariant under the action of the group $\mathbb{Z}$ by the
-powers of $T$; compare {prf:ref}`prop-rules-for-measures-invariant-under-actions`(5). The measure $\mu$ is invariant under $T$ if and only
-if it is invariant for the kernel $x\mapsto\delta_{T(x)}$; compare {prf:ref}`prop-invariant-measures-of-kernels`(4).
+holds for a measurable set $N$ if and only if $\mu(N)=0$; here only one of the two implications is required. For conservative maps the two
+senses agree; compare {prf:ref}`prop-operations-on-conservative-maps`(4). If $T$ is bijective and $T^{-1}$ is measurable, then $\mu$ is
+invariant under $T$ if and only if it is invariant under the action of the group $\mathbb{Z}$ by the powers of $T$; compare
+{prf:ref}`prop-rules-for-measures-invariant-under-actions`(5). The measure $\mu$ is invariant under $T$ if and only if it is invariant for
+the kernel $x\mapsto\delta_{T(x)}$; compare {prf:ref}`prop-invariant-measures-of-kernels`(4).
 
 :::{prf:example} Rotations, translations, and permutations
 :label: ex-measure-preserving-maps
@@ -75,8 +76,8 @@ The description of $\lambda$ is {prf:ref}`prop-integrals-of-periodic-functions`(
 
 (2) The group $\mathbb{T}$ is compact by {prf:ref}`thm-circle-topology`(2). The map $E_n$ is a continuous homomorphism of $\mathbb{T}$ to
 itself, and it is surjective, since it maps the class of $\frac xn$ to the class of $x$. By {prf:ref}`prop-haar-measure-compact-abelian`(3)
-the image of $\lambda$ under $E_n$ is $\lambda$. If $nv=u$, then the preimages of $u$ are the points $v+w$ with $nw=0$, and there are $|n|$
-such points $w$ by {prf:ref}`prop-circle-torsion`(2).
+the image of $\lambda$ under $E_n$ is $\lambda$. If $nv=u$, then the preimages of $u$ are the points $v+w$ with $nw=0$. We have $nw=0$ if
+and only if $|n|w=0$, and so there are $|n|$ such points $w$ by {prf:ref}`prop-circle-torsion`(2).
 
 (3) The first statement is {prf:ref}`thm-lebesgue-measure`(2). The preimage of a Borel set $A$ under $x\mapsto2x$ is $\frac12A$, and its
 Lebesgue measure is half the measure of $A$ by {prf:ref}`thm-linear-images-of-lebesgue-measure`(1). The preimage of the null set $\{x_0\}$
@@ -189,7 +190,8 @@ $\varphi^{-1}(C)\setminus\varphi^{-1}(B)$. A set in $\mathcal{A}_\mu$ or in $\ma
 zero, by {prf:ref}`prop-negligible-sets`(2) and (5).
 
 (4) For $c\in Z$ the set of the points $y$ with $g(y)\neq c$ is in $\mathcal{B}_\nu$, and its preimage is the set of the points $x$ with
-$g(\varphi(x))\neq c$. By (1) one of the two sets is negligible if and only if the other is.
+$g(\varphi(x))\neq c$. By (1) the two sets have the same measure. So one of them is negligible if and only if the other is, by
+{prf:ref}`prop-negligible-sets`(2) and (5).
 :::
 
 The inequality in (2) can be strict. Let $X=\{1\}$ with $\mu(X)=1$, let $Y=\{1,2\}$ with the $\sigma$-algebra $\{\varnothing,Y\}$ and
@@ -219,7 +221,7 @@ $$
 \chi^{-1}(D)\cap A=\varphi^{-1}(D\cap B)\qquad\text{and}\qquad\chi^{-1}(D)\setminus A=\psi^{-1}(D\setminus B),
 $$
 
-and therefore $\mu(\chi^{-1}(D))=\nu(D\cap B)+\nu(D\setminus B)=\nu(D)$.
+and therefore $\mu(\chi^{-1}(D))=\nu(D\cap B)+\nu(D\setminus B)=\nu(D)$ by {prf:ref}`prop-measure-properties`(1).
 :::
 
 :::{prf:proposition} Images of invariant measures
@@ -287,7 +289,9 @@ preserves $\|\cdot\|_p$. The formula for $U_T^n$ follows by induction, and the o
 {prf:ref}`prop-integrable-for-derived-measures`(1).
 
 (3) By {prf:ref}`prop-rules-for-measure-preserving-maps`(4) the map $T^{-1}$ preserves $\mu$, and
-$f\circ T\circ T^{-1}=f\circ T^{-1}\circ T=f$. So $U_T$ is a surjective linear isometry of $L^2(\mu)$.
+$f\circ T\circ T^{-1}=f\circ T^{-1}\circ T=f$. So $U_T$ is bijective, and its inverse is $U_{T^{-1}}$. The space $L^2(\mu)$ is a Hilbert
+space by {prf:ref}`ex-hilbert-spaces`(2), and by (2) the map $U_T$ is a linear isometry of it onto itself, that is, a unitary operator
+({prf:ref}`def-self-adjoint-operator`(3)).
 :::
 
 The operator $U_T$ is called the *Koopman operator* of $T$. The means $\frac1N\sum_{n<N}U_T^nf$ converge in $L^2(\mu)$, by the mean ergodic
@@ -339,13 +343,14 @@ $$
 The interval $[x,y]$ is compact by {prf:ref}`thm-compact-linear-order`(2), and so its measure is finite by
 {prf:ref}`prop-locally-finite-measures`(1). It follows that $\mu((x,h(x)])=\mu((x,y])-\mu((h(x),y])=0$. But the open interval $(x,h(x))$ is
 not empty, because $X$ is densely ordered, and so it has positive measure. This is a contradiction. The second statement is the first one
-for the opposite order.
+for the opposite order, which has the same topology and the same closed intervals, and so is Dedekind complete by
+{prf:ref}`thm-compact-linear-order`(2).
 
 (2) Let $y_1\leq x\leq y_2$ with fixed points $y_1$ and $y_2$. By (1) we have $h(x)\leq x$ and $h(x)\geq x$.
 :::
 
-A strictly increasing map that preserves such a measure need not have a fixed point: the translation $x\mapsto x+1$ of the real line
-preserves Lebesgue measure.
+In item (1) the point $y$ must be a fixed point: the translation $x\mapsto x+1$ of the real line is strictly increasing and preserves
+Lebesgue measure, but it moves every point to the right.
 
 % history
 
@@ -355,7 +360,7 @@ return near their initial position are exceptional (§ 8, pp. 67–73 of {cite}
 the integrals $\int F\,d\sigma$ that are invariant under a transformation of a surface (pp. 365–368 of {cite}`BirkhoffSmith1928`). Koopman
 observed in 1931 that a flow with a positive integral invariant acts by unitary operators $\varphi\mapsto\varphi\circ S_t$ on a Hilbert
 space of functions (p. 316 of {cite}`Koopman1931`), which is {prf:ref}`prop-invariant-measures-and-integrals`(3). These operators are the
-starting point of von Neumann's ergodic theorem (p. 70 of {cite}`vonNeumann1932Ergodic`). His paper of 1932 also leaves mechanics behind: it
+starting point of von Neumann's ergodic theorem (p. 70 of {cite}`vonNeumann1932Ergodic`). The paper of 1932 also goes beyond mechanics: it
 remarks that the spectral representation of these operators remains valid for every one-parameter group of bijections that depends
 measurably on the time and carries measurable sets to measurable sets of the same measure (p. 79 of {cite}`vonNeumann1932Ergodic`).
 

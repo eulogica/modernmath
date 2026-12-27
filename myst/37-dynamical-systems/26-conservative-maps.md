@@ -23,8 +23,7 @@ Dirichlet's approximation theorem again ({prf:ref}`ex-conservative-maps`), and B
 
 **Conventions.** The conventions are those of [](#sec-measure-preserving-maps). In particular $(X,\mathcal{A},\mu)$ is a measure space,
 $\mathcal{A}_\mu$ is the domain of the completion of $\mu$, $\mathbb{N}=\{0,1,2,\dots\}$, and $T^{-n}(A)$ is the preimage of $A$ under the
-$n$th iterate $T^n$ of a map $T\colon X\to X$. For such a map and a set $A\subseteq X$ we say that a point $x\in A$ *returns* to $A$ if
-$T^n(x)\in A$ for some $n\geq1$, and that it returns infinitely often if $T^n(x)\in A$ for infinitely many $n$.
+$n$th iterate $T^n$ of a map $T\colon X\to X$.
 
 (sec-cons-definition)=
 ## Conservative maps
@@ -37,6 +36,8 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 1. The map $T$ is *conservative* for $\mu$ if it is nonsingular for $\mu$ and for every $A\in\mathcal{A}$ with $\mu(A)>0$ there are a point
    $x\in A$ and an integer $n\geq1$ with $T^n(x)\in A$.
 1. A set $W\in\mathcal{A}$ is *wandering* for $T$ if the sets $W,T^{-1}(W),T^{-2}(W),\dots$ are pairwise disjoint.
+1. The *orbit* of a point $x\in X$ is the set $\{T^n(x):n\in\mathbb{N}\}$. A point $x$ of a set $A\subseteq X$ *returns* to $A$ if
+   $T^n(x)\in A$ for some $n\geq1$, and it *returns infinitely often* to $A$ if $T^n(x)\in A$ for infinitely many $n\in\mathbb{N}$.
 :::
 
 A conservative map is often defined as a nonsingular map for which every wandering set is a null set. The two definitions agree by
@@ -121,10 +122,10 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 1. Let $T$ be conservative for $\mu$. If $\nu$ is a measure on $\mathcal{A}$ with $\nu\ll\mu$, and if $T$ is nonsingular for $\nu$, then $T$
    is conservative for $\nu$. In particular $T$ is conservative for every measure that is equivalent to $\mu$.
 1. If $T$ is conservative for $\mu$, and if $A\in\mathcal{A}$ satisfies $T(A)\subseteq A$, then $T$ is conservative for $\mu|_A$.
-1. Let $X$ be the union of a sequence of sets $A_1,A_2,\dots\in\mathcal{A}$ with $T(A_k)\subseteq A_k$. If $T$ is conservative for
-   $\mu|_{A_k}$ for every $k$, then $T$ is conservative for $\mu$.
-1. Let $T$ be bijective, let $T^{-1}$ be measurable, and let $T$ and $T^{-1}$ be nonsingular for $\mu$. Then $T$ is conservative for $\mu$
-   if and only if $T^{-1}$ is.
+1. Let $X$ be the union of a sequence of sets $A_1,A_2,\dots\in\mathcal{A}$. If $T$ is conservative for $\mu|_{A_k}$ for every $k$, then $T$
+   is conservative for $\mu$.
+1. If $T$ is conservative for $\mu$, then a set $N\in\mathcal{A}$ is a null set if and only if $T^{-1}(N)$ is a null set.
+1. Let $T$ be bijective, and let $T^{-1}$ be measurable. Then $T$ is conservative for $\mu$ if and only if $T^{-1}$ is.
 :::
 
 :::{prf:proof}
@@ -137,8 +138,16 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be a meas
 $\mu(T^{-1}(N))=0$, and $T$ is nonsingular for $\mu$. If $\mu(A)>0$, then $\mu(A_k\cap A)>0$ for some $k$, and so $A$ contains a point that
 returns to it.
 
-(4) If $x\in A$ and $y=T^n(x)\in A$ with $n\geq1$, then $T^{-n}(y)=x$. So $A$ contains a point that returns to $A$ under $T$ if and only if
-it contains one that returns under $T^{-1}$.
+(4) If $N$ is a null set, then so is $T^{-1}(N)$, because $T$ is nonsingular. Conversely let $T^{-1}(N)$ be a null set. If $x\in N$ and
+$T^n(x)\in N$ with $n\geq1$, then $T^{n-1}(x)\in T^{-1}(N)$. So the points of $N$ that return to $N$ are contained in
+$\bigcup_{m\geq0}T^{-m}(T^{-1}(N))$, which is a null set by {prf:ref}`prop-nonsingular-maps`(1). By {prf:ref}`thm-conservative-criteria`(c)
+almost every point of $N$ returns to $N$. Hence $N$ is a null set.
+
+(5) Let $T$ be conservative for $\mu$. If $N\in\mathcal{A}$ is a null set, then $T(N)$ is in $\mathcal{A}$, since $T^{-1}$ is measurable,
+and its preimage under $T$ is $N$. So $T(N)$ is a null set by (4). This set is the preimage of $N$ under $T^{-1}$, and so $T^{-1}$ is
+nonsingular for $\mu$. Let $A\in\mathcal{A}$ with $\mu(A)>0$. There are $x\in A$ and $n\geq1$ such that $y=T^n(x)$ is in $A$. Then
+$(T^{-1})^n(y)=x$, and so $y$ is a point of $A$ that returns to $A$ under $T^{-1}$. Hence $T^{-1}$ is conservative for $\mu$. The converse
+follows by exchanging $T$ and $T^{-1}$.
 :::
 
 If an invariant measure is infinite, the following criterion often shows that the map is conservative.
@@ -272,8 +281,9 @@ $j=\frac{n-m}k\geq1$.
 :::{prf:proof}
 (1) Every point of a set returns to it.
 
-(2) No point of $\{0\}\subseteq\mathbb{Z}$ returns to this set, and no point of $[0,|t|)$ returns to this interval. Both sets have positive
-measure.
+(2) A bijection of a set onto itself preserves counting measure, and the translations of $\mathbb{R}$ preserve Lebesgue measure by
+{prf:ref}`ex-measure-preserving-maps`(3). No point of $\{0\}\subseteq\mathbb{Z}$ returns to this set, and no point of $[0,|t|)$ returns to
+this interval. Both sets have positive measure.
 
 (3) The map preserves the measure by {prf:ref}`prop-skew-products`, since every rotation of $\mathbb{T}$ preserves $\lambda$. Each of the
 sets $\{k\}\times\mathbb{T}$ is its own preimage, and so the map preserves the restriction of the measure to this set

@@ -48,10 +48,11 @@ Let $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ be measure spaces.
 \end{definition}
 
 A map that preserves $\mu$ is nonsingular for $\mu$. The word nonsingular is also used in a narrower sense, in which $\mu(T^{-1}(N))=0$
-holds for a measurable set $N$ if and only if $\mu(N)=0$; here only one of the two implications is required. If $T$ is bijective and
-$T^{-1}$ is measurable, then $\mu$ is invariant under $T$ if and only if it is invariant under the action of the group $\mathbb{Z}$ by the
-powers of $T$; compare Proposition~\ref{prop:rules-for-measures-invariant-under-actions}(5). The measure $\mu$ is invariant under $T$ if and
-only if it is invariant for the kernel $x\mapsto\delta_{T(x)}$; compare Proposition~\ref{prop:invariant-measures-of-kernels}(4).
+holds for a measurable set $N$ if and only if $\mu(N)=0$; here only one of the two implications is required. For conservative maps the two
+senses agree; compare Proposition~\ref{prop:operations-on-conservative-maps}(4). If $T$ is bijective and $T^{-1}$ is measurable, then $\mu$
+is invariant under $T$ if and only if it is invariant under the action of the group $\mathbb{Z}$ by the powers of $T$; compare
+Proposition~\ref{prop:rules-for-measures-invariant-under-actions}(5). The measure $\mu$ is invariant under $T$ if and only if it is
+invariant for the kernel $x\mapsto\delta_{T(x)}$; compare Proposition~\ref{prop:invariant-measures-of-kernels}(4).
 
 \begin{example}[Rotations, translations, and permutations]\label{ex:measure-preserving-maps}
 \uses{def:measure-preserving-map, def:circle-group, def:haar-measure, prop:haar-measure-compact-abelian, thm:lebesgue-measure}
@@ -80,7 +81,8 @@ The description of $\lambda$ is Proposition~\ref{prop:integrals-of-periodic-func
 (2) The group $\mathbb{T}$ is compact by Theorem~\ref{thm:circle-topology}(2). The map $E_n$ is a continuous homomorphism of $\mathbb{T}$ to
 itself, and it is surjective, since it maps the class of $\frac xn$ to the class of $x$. By
 Proposition~\ref{prop:haar-measure-compact-abelian}(3) the image of $\lambda$ under $E_n$ is $\lambda$. If $nv=u$, then the preimages of $u$
-are the points $v+w$ with $nw=0$, and there are $|n|$ such points $w$ by Proposition~\ref{prop:circle-torsion}(2).
+are the points $v+w$ with $nw=0$. We have $nw=0$ if and only if $|n|w=0$, and so there are $|n|$ such points $w$ by
+Proposition~\ref{prop:circle-torsion}(2).
 
 (3) The first statement is Theorem~\ref{thm:lebesgue-measure}(2). The preimage of a Borel set $A$ under $x\mapsto2x$ is $\frac12A$, and its
 Lebesgue measure is half the measure of $A$ by Theorem~\ref{thm:linear-images-of-lebesgue-measure}(1). The preimage of the null set
@@ -166,7 +168,7 @@ the product measure $\mu\otimes\nu$; this is a case of Proposition~\ref{prop:rul
 $(x,y)\mapsto(T(x),S_x(y))$, in which the second map depends on $x$, see Proposition~\ref{prop:skew-products}.
 
 \begin{proposition}[Measures of preimages]\label{prop:measures-of-preimages}
-\uses{def:measure-preserving-map, def:almost-everywhere, def:complete-measure}
+\uses{def:measure-preserving-map, def:almost-everywhere, def:complete-measure, prop:measure-completion}
 Let $\varphi\colon X\to Y$ be a measure-preserving map between the measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$.
 \begin{enumerate}
 \item If $B\in\mathcal{B}_\nu$, then $\varphi^{-1}(B)\in\mathcal{A}_\mu$ and $\mu(\varphi^{-1}(B))=\nu(B)$.
@@ -179,7 +181,7 @@ Let $\varphi\colon X\to Y$ be a measure-preserving map between the measure space
 \end{proposition}
 
 \begin{proof}
-\uses{prop:negligible-sets, def:measure-preserving-map, def:almost-everywhere, def:complete-measure}
+\uses{prop:negligible-sets, def:measure-preserving-map, def:almost-everywhere, def:complete-measure, prop:measure-completion}
 (1) There are $C,D\in\mathcal{B}$ with $C\subseteq B\subseteq D$ and $\nu(D\setminus C)=0$. Then
 $\varphi^{-1}(C)\subseteq\varphi^{-1}(B)\subseteq\varphi^{-1}(D)$, and $\mu(\varphi^{-1}(D)\setminus\varphi^{-1}(C))=\nu(D\setminus C)=0$. So
 $\varphi^{-1}(B)\in\mathcal{A}_\mu$, and its measure is $\mu(\varphi^{-1}(C))=\nu(C)=\nu(B)$.
@@ -195,7 +197,8 @@ $\varphi^{-1}(C)\setminus\varphi^{-1}(B)$. A set in $\mathcal{A}_\mu$ or in $\ma
 zero, by Proposition~\ref{prop:negligible-sets}(2) and~(5).
 
 (4) For $c\in Z$ the set of the points $y$ with $g(y)\neq c$ is in $\mathcal{B}_\nu$, and its preimage is the set of the points $x$ with
-$g(\varphi(x))\neq c$. By (1) one of the two sets is negligible if and only if the other is.
+$g(\varphi(x))\neq c$. By (1) the two sets have the same measure. So one of them is negligible if and only if the other is, by
+Proposition~\ref{prop:negligible-sets}(2) and~(5).
 \end{proof}
 
 The inequality in (2) can be strict. Let $X=\{1\}$ with $\mu(X)=1$, let $Y=\{1,2\}$ with the $\sigma$-algebra $\{\varnothing,Y\}$ and
@@ -215,7 +218,7 @@ Let $\varphi$ and $\psi$ be measure-preserving maps from $(X,\mathcal{A},\mu)$ t
 \end{proposition}
 
 \begin{proof}
-\uses{prop:restrictions-of-measures, prop:measurable-in-pieces, def:measure-preserving-map}
+\uses{prop:restrictions-of-measures, prop:measurable-in-pieces, def:measure-preserving-map, prop:measure-properties}
 (1) By Proposition~\ref{prop:restrictions-of-measures}(2) the image of $\mu|_{\varphi^{-1}(B)}$ under $\varphi$ is
 $(\varphi_{*}\mu)|_B=\nu|_B$.
 
@@ -225,7 +228,7 @@ $(\varphi_{*}\mu)|_B=\nu|_B$.
 \[
 \chi^{-1}(D)\cap A=\varphi^{-1}(D\cap B)\qquad\text{and}\qquad\chi^{-1}(D)\setminus A=\psi^{-1}(D\setminus B),
 \]
-and therefore $\mu(\chi^{-1}(D))=\nu(D\cap B)+\nu(D\setminus B)=\nu(D)$.
+and therefore $\mu(\chi^{-1}(D))=\nu(D\cap B)+\nu(D\setminus B)=\nu(D)$ by Proposition~\ref{prop:measure-properties}(1).
 \end{proof}
 
 \begin{proposition}[Images of invariant measures]\label{prop:images-of-invariant-measures}
@@ -265,7 +268,8 @@ For instance, a map of $[0,1)$ into itself preserves Lebesgue measure if the pre
 union of disjoint intervals whose lengths have the sum $b-a$.
 
 \begin{proposition}[Invariant measures and integrals]\label{prop:invariant-measures-and-integrals}
-\uses{def:measure-preserving-map, def:lebesgue-integral, def:lebesgue-space, def:perfectly-normal, def:borel-sets, def:self-adjoint-operator}
+\uses{def:measure-preserving-map, def:lebesgue-integral, def:lebesgue-space, def:perfectly-normal, def:borel-sets,
+  def:self-adjoint-operator, ex:hilbert-spaces}
 \origin{\cite[p.~316]{Koopman1931} (items (2) and (3) for $p=2$ and the maps of a flow that preserves a measure with a positive density)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be measurable.
 \begin{enumerate}
@@ -282,7 +286,7 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $T\colon X\to X$ be measur
 
 \begin{proof}
 \uses{prop:integrals-for-derived-measures, prop:integrable-for-derived-measures, thm:measures-determined-by-continuous-functions,
-  prop:lebesgue-spaces-and-maps, prop:rules-for-measure-preserving-maps, def:self-adjoint-operator}
+  prop:lebesgue-spaces-and-maps, prop:rules-for-measure-preserving-maps, def:self-adjoint-operator, ex:hilbert-spaces}
 (1) By Proposition~\ref{prop:integrals-for-derived-measures}(1) we have $\int f\circ T\,d\mu=\int f\,d(T_{*}\mu)$. If $T_{*}\mu=\mu$, this is
 $\int f\,d\mu$. Conversely the equation for the functions $1_A$ with $A\in\mathcal{A}$ says that $T_{*}\mu=\mu$. In the second case it is enough
 to know the equation for bounded continuous functions, by Theorem~\ref{thm:measures-determined-by-continuous-functions}(1).
@@ -292,7 +296,9 @@ preserves $\|\cdot\|_p$. The formula for $U_T^n$ follows by induction, and the o
 Proposition~\ref{prop:integrable-for-derived-measures}(1).
 
 (3) By Proposition~\ref{prop:rules-for-measure-preserving-maps}(4) the map $T^{-1}$ preserves $\mu$, and
-$f\circ T\circ T^{-1}=f\circ T^{-1}\circ T=f$. So $U_T$ is a surjective linear isometry of $L^2(\mu)$.
+$f\circ T\circ T^{-1}=f\circ T^{-1}\circ T=f$. So $U_T$ is bijective, and its inverse is $U_{T^{-1}}$. The space $L^2(\mu)$ is a Hilbert
+space by Example~\ref{ex:hilbert-spaces}(2), and by (2) the map $U_T$ is a linear isometry of it onto itself, that is, a unitary operator
+(Definition~\ref{def:self-adjoint-operator}(3)).
 \end{proof}
 
 The operator $U_T$ is called the \emph{Koopman operator} of $T$. The means $\frac1N\sum_{n<N}U_T^nf$ converge in $L^2(\mu)$, by the mean
@@ -301,7 +307,7 @@ ergodic theorem (Theorem~\ref{thm:mean-ergodic-hilbert}).
 \subsection{Iterates and monotone maps}\label{sec:mpm-iterates}
 
 \begin{proposition}[Displacement of a set under iterates]\label{prop:displacement-under-iterates}
-\uses{def:measure-preserving-map, def:complete-measure}
+\uses{def:measure-preserving-map, def:complete-measure, prop:measure-completion}
 Let $T\colon X\to X$ preserve the measure $\mu$ of the measure space $(X,\mathcal{A},\mu)$, and let $A\in\mathcal{A}_\mu$. Then
 \[
 \mu\big(A\mathbin{\triangle}T^{-n}(A)\big)\leq n\,\mu\big(A\mathbin{\triangle}T^{-1}(A)\big)\qquad\text{for every }n\in\mathbb{N}.
@@ -340,13 +346,14 @@ satisfies $h(x)<h(z)\leq h(y)$ if and only if $x<z\leq y$. So the preimage of th
 The interval $[x,y]$ is compact by Theorem~\ref{thm:compact-linear-order}(2), and so its measure is finite by
 Proposition~\ref{prop:locally-finite-measures}(1). It follows that $\mu((x,h(x)])=\mu((x,y])-\mu((h(x),y])=0$. But the open interval
 $(x,h(x))$ is not empty, because $X$ is densely ordered, and so it has positive measure. This is a contradiction. The second statement is
-the first one for the opposite order.
+the first one for the opposite order, which has the same topology and the same closed intervals, and so is Dedekind complete by
+Theorem~\ref{thm:compact-linear-order}(2).
 
 (2) Let $y_1\leq x\leq y_2$ with fixed points $y_1$ and $y_2$. By (1) we have $h(x)\leq x$ and $h(x)\geq x$.
 \end{proof}
 
-A strictly increasing map that preserves such a measure need not have a fixed point: the translation $x\mapsto x+1$ of the real line
-preserves Lebesgue measure.
+In item (1) the point $y$ must be a fixed point: the translation $x\mapsto x+1$ of the real line is strictly increasing and preserves
+Lebesgue measure, but it moves every point to the right.
 
 \history
 
@@ -356,7 +363,7 @@ return near their initial position are exceptional \cite[\S~8, pp.~67--73]{Poinc
 integrals $\int F\,d\sigma$ that are invariant under a transformation of a surface \cite[pp.~365--368]{BirkhoffSmith1928}. Koopman observed
 in 1931 that a flow with a positive integral invariant acts by unitary operators $\varphi\mapsto\varphi\circ S_t$ on a Hilbert space of
 functions \cite[p.~316]{Koopman1931}, which is Proposition~\ref{prop:invariant-measures-and-integrals}(3). These operators are the starting
-point of von Neumann's ergodic theorem \cite[p.~70]{vonNeumann1932Ergodic}. His paper of 1932 also leaves mechanics behind: it remarks that
+point of von Neumann's ergodic theorem \cite[p.~70]{vonNeumann1932Ergodic}. The paper of 1932 also goes beyond mechanics: it remarks that
 the spectral representation of these operators remains valid for every one-parameter group of bijections that depends measurably on the time
 and carries measurable sets to measurable sets of the same measure \cite[p.~79]{vonNeumann1932Ergodic}.
 
