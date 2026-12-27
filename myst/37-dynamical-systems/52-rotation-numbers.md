@@ -9,33 +9,38 @@ irrational, then no point is periodic, and the homeomorphism becomes the rotatio
 shrunk to points.
 
 To count full turns, one lifts the homeomorphism to a map $F$ of the real line with $F(x+1)=F(x)+1$. The average displacement of $F$ is a
-real number, the translation number of $F$. The rotation number is its class modulo $1$. The translation number exists for all nondecreasing
-maps with this property, also for those that are not continuous or not injective.
+real number, the translation number of $F$, and the rotation number is its class modulo $1$. A monotone map of degree one is a nondecreasing
+map $F\colon\mathbb{R}\to\mathbb{R}$ with $F(x+1)=F(x)+1$ for all $x$. Every such map has a translation number, also if it is not continuous
+or not injective.
 
-This page contains, as its main results, the existence of the translation number ({prf:ref}`thm-existence-of-the-translation-number`); its
-invariance under semiconjugacies ({prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers`); the theorem that a continuous map has
-the translation number $\frac pq$ if and only if its $q$th iterate moves some point by exactly $p$
-({prf:ref}`thm-rational-translation-numbers`); the continuity of the translation number
-({prf:ref}`thm-continuity-of-the-translation-number`); the semiconjugacy of every map to the translation by its translation number
-({prf:ref}`thm-semiconjugacy-with-a-translation`); and Poincaré's classification of the homeomorphisms with an irrational rotation number
-({prf:ref}`thm-poincare-classification`).
+This page contains, as its main results, the existence of the translation number of a monotone map of degree one
+({prf:ref}`thm-existence-of-the-translation-number`); its invariance under semiconjugacies
+({prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers`); the theorem that a continuous monotone map of degree one has the
+translation number $\frac pq$ if and only if its $q$th iterate moves some point by exactly $p$
+({prf:ref}`thm-rational-translation-numbers`); the continuity of the translation number at continuous maps
+({prf:ref}`thm-continuity-of-the-translation-number`); the semiconjugacy of every monotone map of degree one to the translation by its
+translation number ({prf:ref}`thm-semiconjugacy-with-a-translation`); and Poincaré's classification of the homeomorphisms of the circle that
+preserve the orientation and have an irrational rotation number ({prf:ref}`thm-poincare-classification`).
 
-It also contains the definition of the monotone maps of degree one, the rules for them, and their relation to the homeomorphisms of the
-circle ({prf:ref}`def-monotone-degree-one-map` and {prf:ref}`def-orientation-preserving-circle-homeomorphism`,
-{prf:ref}`prop-rules-for-degree-one-maps`, {prf:ref}`prop-iterates-and-integral-translations`, and
-{prf:ref}`prop-continuous-degree-one-maps`, and {prf:ref}`thm-lifts-of-circle-homeomorphisms`); the definition of the translation number and
-the rules for it ({prf:ref}`def-translation-number` and {prf:ref}`prop-rules-for-translation-numbers`); the comparison with integers and the
-bound for the displacement of the iterates ({prf:ref}`prop-translation-number-and-integers` and {prf:ref}`prop-displacement-bound`); the
-existence of a point that a continuous map moves by its translation number, with the consequences for integral values
-({prf:ref}`thm-point-moved-by-the-translation-number` and {prf:ref}`cor-integral-translation-numbers`); the strict comparison at irrational
-values, and the translation numbers of the maps $x\mapsto F(x)+t$ ({prf:ref}`thm-strict-comparison-of-translation-numbers` and
-{prf:ref}`thm-translation-numbers-of-translates`); actions of a group with equal translation numbers
-({prf:ref}`thm-actions-with-equal-translation-numbers`); the definition of the rotation number, the rules for it, and its relation to
-periodic points ({prf:ref}`def-rotation-number`, {prf:ref}`prop-rules-for-rotation-numbers`, and
-{prf:ref}`thm-periodic-points-and-rotation-numbers`); homeomorphisms with an irrational rotation number and without dense orbits
-({prf:ref}`prop-homeomorphisms-without-dense-orbits`); the relations to invariant measures, with a characterisation of the homeomorphisms
-that are conjugate to rotations ({prf:ref}`thm-mean-displacement`, {prf:ref}`thm-rational-translation-number-and-invariant-measure`, and
-{prf:ref}`thm-homeomorphisms-conjugate-to-rotations`); and examples ({prf:ref}`ex-translation-numbers`).
+It also contains the definition of the monotone maps of degree one and the rules for them ({prf:ref}`def-monotone-degree-one-map` and
+{prf:ref}`prop-rules-for-degree-one-maps`); the comparison of their iterates with integral translations
+({prf:ref}`prop-iterates-and-integral-translations`); a characterisation of the continuous ones and of the invertible ones
+({prf:ref}`prop-continuous-degree-one-maps`); their relation to the homeomorphisms of the circle
+({prf:ref}`thm-lifts-of-circle-homeomorphisms` and {prf:ref}`def-orientation-preserving-circle-homeomorphism`); the definition of the
+translation number and the rules for it ({prf:ref}`def-translation-number` and {prf:ref}`prop-rules-for-translation-numbers`); the
+comparison of the translation number with integers, and the bound $1$ for the distance between $F^n(x)-x$ and $n$ times the translation
+number of $F$ ({prf:ref}`prop-translation-number-and-integers` and {prf:ref}`prop-displacement-bound`); the existence of a point that a
+continuous map moves by its translation number, with the consequences for integral values
+({prf:ref}`thm-point-moved-by-the-translation-number` and {prf:ref}`cor-integral-translation-numbers`); the strict comparison of two
+continuous maps, one of which has an irrational translation number ({prf:ref}`thm-strict-comparison-of-translation-numbers`); the
+translation numbers of the maps $x\mapsto F(x)+t$ for a continuous map $F$ ({prf:ref}`thm-translation-numbers-of-translates`); a common
+semiconjugacy for two actions of a group with equal translation numbers ({prf:ref}`thm-actions-with-equal-translation-numbers`); the
+definition of the rotation number and the rules for it ({prf:ref}`def-rotation-number` and {prf:ref}`prop-rules-for-rotation-numbers`); its
+relation to periodic points ({prf:ref}`thm-periodic-points-and-rotation-numbers`); homeomorphisms with an irrational rotation number and
+without dense orbits ({prf:ref}`prop-homeomorphisms-without-dense-orbits`); the translation number as an integral with respect to an
+invariant measure ({prf:ref}`thm-mean-displacement`); the maps with a rational translation number and an invariant measure of full support
+({prf:ref}`thm-rational-translation-number-and-invariant-measure`); a characterisation of the homeomorphisms that are conjugate to rotations
+({prf:ref}`thm-homeomorphisms-conjugate-to-rotations`); and examples ({prf:ref}`ex-translation-numbers`).
 
 **Conventions.** The notation is that of [](#sec-circle-group) and [](#sec-circle-rotations). In particular
 $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ is the circle, $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection, $d$ is the invariant metric of
@@ -46,6 +51,10 @@ $f^{-1}$. A map $F\colon\mathbb{R}\to\mathbb{R}$ is nondecreasing if $x\leq y$ i
 
 (sec-rn-maps)=
 ## Monotone maps of degree one
+
+A homeomorphism of the circle that preserves the orientation comes from an increasing map of the line that commutes with the translation by
+$1$. It is useful to study all nondecreasing maps with this property at once, because limits and suprema of such maps have it as well, even
+if they are no longer continuous or injective.
 
 :::{prf:definition} Monotone maps of degree one
 :label: def-monotone-degree-one-map
@@ -60,6 +69,10 @@ $f^{-1}$. A map $F\colon\mathbb{R}\to\mathbb{R}$ is nondecreasing if $x\leq y$ i
 
 A map in $\mathcal{M}$ need not be continuous. For example, $x\mapsto\lfloor x\rfloor$ belongs to $\mathcal{M}$. The set $\mathcal{H}$ is
 the group of {prf:ref}`ex-translation-number`.
+
+The displacement of a map in $\mathcal{M}$ is constant up to an error that is less than $1$, and under composition displacements add up with
+an error that is less than $1$ as well. These two estimates, items (2) and (3) of the next proposition, are the reason why the average
+displacement exists.
 
 :::{prf:proposition} Rules for monotone maps of degree one
 :label: prop-rules-for-degree-one-maps
@@ -87,6 +100,10 @@ difference is $0$.
 (4) For $n=1$ this is the hypothesis. If it holds for $n$, then $F^{n+1}(x)+\varepsilon\leq G(F^n(x))\leq G(G^n(x))=G^{n+1}(x)$.
 :::
 
+Let $F(x)\leq x+m$ with an integer $m$. Then $F^{n+1}(x)\leq F^n(x+m)=F^n(x)+m$, and so every later step on the orbit of $x$ is at most $m$
+as well. In this way the comparison of a map with an integral translation at one point passes to the iterates. This can fail for numbers $m$
+that are not integers; see {prf:ref}`ex-translation-numbers`(2).
+
 :::{prf:proposition} Iterates and integral translations
 :label: prop-iterates-and-integral-translations
 
@@ -99,6 +116,9 @@ Let $F(x)<x+m$. If $F^n(x)<x+nm$, then $F^{n+1}(x)\leq F(x+nm)=F(x)+nm<x+(n+1)m$
 $F^n(x)<x+nm$ for all $n\geq1$ by induction. In the same way $F(x)>x+m$ implies $F^n(x)>x+nm$, and $F(x)=x+m$ implies $F^n(x)=x+nm$. Exactly
 one of these three cases occurs, and so all the equivalences follow.
 :::
+
+A nondecreasing map of the line is discontinuous only where it jumps over some values. So the values of a map in $\mathcal{M}$ tell whether
+it is continuous.
 
 :::{prf:proposition} Continuous and invertible maps
 :label: prop-continuous-degree-one-maps
@@ -121,8 +141,8 @@ surjective by the intermediate value theorem ({prf:ref}`thm-intermediate-value-o
 $F\in\mathcal{H}$, then $F$ is strictly increasing, and so is $G=F^{-1}$. From $F(G(y)+1)=y+1$ we get $G(y+1)=G(y)+1$, so $G\in\mathcal{M}$.
 A map with an inverse is bijective.
 
-(3) By {prf:ref}`thm-injective-continuous-order` the map $E$ is strictly increasing or strictly decreasing, and $E(1)=E(0)+1$. So
-$E\in\mathcal{M}$. It is surjective by (1), and $E\in\mathcal{H}$ by (2).
+(3) By {prf:ref}`thm-injective-continuous-order` the map $E$ is strictly increasing or strictly decreasing, and it is not decreasing,
+because $E(1)=E(0)+1$. So $E\in\mathcal{M}$. It is surjective by (1), and $E\in\mathcal{H}$ by (2).
 
 (4) By {prf:ref}`prop-rules-for-degree-one-maps`(1) the values of $\varphi_F$ are its values on $[0,1]$. So the claim follows from
 {prf:ref}`thm-extreme-values`.
@@ -144,9 +164,9 @@ homeomorphism of the circle comes from a homeomorphism of the line.
 :::
 
 :::{prf:proof}
-(1) The map $\pi\circ F$ has the period $1$. So the first two claims follow from {prf:ref}`prop-periodic-maps`(1). If $G$ induces $g$, then
-$f\circ g\circ\pi=f\circ\pi\circ G=\pi\circ F\circ G$. If $F\in\mathcal{H}$, then $F^{-1}\in\mathcal{H}$ by
-{prf:ref}`prop-continuous-degree-one-maps`(2), and the map that it induces is the inverse of $f$.
+(1) The map $\pi\circ F$ has the period $1$, because $\pi(F(x)+1)=\pi(F(x))$. So the first two claims follow from
+{prf:ref}`prop-periodic-maps`(1). If $G$ induces $g$, then $f\circ g\circ\pi=f\circ\pi\circ G=\pi\circ F\circ G$. If $F\in\mathcal{H}$, then
+$F^{-1}\in\mathcal{H}$ by {prf:ref}`prop-continuous-degree-one-maps`(2), and the map that it induces is the inverse of $f$.
 
 (2) The map $F-G$ is continuous and has integral values, and $\mathbb{R}$ is connected ({prf:ref}`thm-connected-subsets-line`). So $F-G$ is
 constant by {prf:ref}`thm-connected-image`.
@@ -178,6 +198,8 @@ reverse the orientation preserves it.
 
 (sec-rn-translation)=
 ## The translation number
+
+The displacement of a map in $\mathcal{M}$ depends in general on the point. Its average along an orbit does not.
 
 :::{prf:theorem} Existence of the translation number
 :label: thm-existence-of-the-translation-number
@@ -236,8 +258,8 @@ $\tau(F)+\tau(F^{-1})=0$. The claim for $n<0$ follows from the claim for $-n$ an
 (4) By {prf:ref}`prop-rules-for-degree-one-maps`(4) we have $F^n(0)\leq G^n(0)$ for $n\geq1$. In the second claim $T_a\leq F\leq T_b$.
 :::
 
-The formula in {prf:ref}`prop-rules-for-translation-numbers`(2) fails for maps that do not commute; see {prf:ref}`ex-translation-number`(3),
-where two maps with the translation number $0$ have a composition with the translation number $1$.
+The formula in {prf:ref}`prop-rules-for-translation-numbers`(2) can fail for maps that do not commute. In
+{prf:ref}`ex-translation-number`(3) two maps with the translation number $0$ have a composition with the translation number $1$.
 
 :::{prf:proposition} The translation number and integers
 :label: prop-translation-number-and-integers
@@ -256,8 +278,9 @@ let $n$ tend to infinity. The second claim follows in the same way.
 (2) This is the contraposition of (1).
 :::
 
-So one value of the displacement gives bounds for the translation number, and the translation number gives bounds for all values of the
-displacement. The same bounds hold for all iterates.
+So one value of the displacement gives a bound for the translation number, and the translation number gives bounds for all values of the
+displacement. If the second statement is applied to the iterates, it becomes a sharper form of
+{prf:ref}`thm-existence-of-the-translation-number`.
 
 :::{prf:proposition} Bounds for the displacement
 :label: prop-displacement-bound
@@ -280,6 +303,10 @@ number $n\,\tau(F)$ by {prf:ref}`prop-rules-for-translation-numbers`(3).
 (3) The sequence is bounded for $t=\tau(F)$ by (2). If it is bounded for $t$, then $\frac1nF^n(0)\to t$, and so $t=\tau(F)$.
 :::
 
+Let $F,G\in\mathcal{M}$. A *semiconjugacy* from $F$ to $G$ is a map $H\in\mathcal{M}$ with $H\circ F=G\circ H$. It carries the orbits of $F$
+to orbits of $G$, and it need be neither continuous nor injective. Since its displacement is bounded, it does not change the averages along
+the orbits.
+
 :::{prf:theorem} Invariance under semiconjugacies
 :label: thm-semiconjugate-maps-have-equal-translation-numbers
 
@@ -299,13 +326,11 @@ left-hand side converges to $\tau(F)$, and the right-hand side converges to $\ta
 applied to the point $H(0)$. In the second claim $G=H\circ F\circ H^{-1}$.
 :::
 
-The map $H$ in the theorem need be neither continuous nor injective.
-
 (sec-rn-continuous)=
 ## Continuous maps
 
-If $F$ is continuous, then its translation number is one of the values of its displacement. This connects the translation number with fixed
-points and periodic points.
+If $F$ is continuous, then its translation number is not only an average of displacements, but the displacement of a point. This connects
+the translation number with fixed points and, for the iterates of $F$, with periodic points.
 
 :::{prf:theorem} A point moved by the translation number
 :label: thm-point-moved-by-the-translation-number
@@ -337,7 +362,8 @@ If $F(x)<x+m$ for all $x$, then $\tau(F)<m$, and if $F(x)>x+m$ for all $x$, then
 are {prf:ref}`prop-translation-number-and-integers`.
 :::
 
-In {prf:ref}`cor-integral-translation-numbers`(2) the number $m$ must be an integer; see {prf:ref}`ex-translation-numbers`(2).
+The equivalences in {prf:ref}`cor-integral-translation-numbers`(2) can fail for numbers $m$ that are not integers; see
+{prf:ref}`ex-translation-numbers`(2). For a fraction with the denominator $q$ one passes to the $q$th iterate.
 
 :::{prf:theorem} Rational translation numbers
 :label: thm-rational-translation-numbers
@@ -351,12 +377,15 @@ The map $F^q\in\mathcal{M}$ is continuous, and $\tau(F^q)=q\,\tau(F)$ by {prf:re
 {prf:ref}`cor-integral-translation-numbers`(1) for the map $F^q$ and the integer $p$.
 :::
 
-The integers $p$ and $q$ need not be coprime. So if $F^q(x)=x+p$ for some $x$, and if $\frac pq=\frac{p'}{q'}$ with coprime $p'$ and
-$q'\geq1$, then $F^{q'}(y)=y+p'$ for some $y$; by {prf:ref}`prop-iterates-and-integral-translations`, applied to $T_{-p'}\circ F^{q'}$, one
-can take $y=x$.
+The integers $p$ and $q$ need not be coprime. If $p=cp'$ and $q=cq'$ with an integer $c\geq1$, and if $F^q(x)=x+p$, then already
+$F^{q'}(x)=x+p'$, by {prf:ref}`prop-iterates-and-integral-translations` for the map $T_{-p'}\circ F^{q'}$, its $c$th iterate, and the
+integer $0$.
 
 (sec-rn-dependence)=
 ## Dependence on the map
+
+The iterates of two maps that are close to each other can move far apart. The bound in {prf:ref}`prop-displacement-bound`(2), which is the
+same for all maps, shows that the translation number is continuous nevertheless.
 
 :::{prf:theorem} Continuity of the translation number
 :label: thm-continuity-of-the-translation-number
@@ -383,11 +412,12 @@ arbitrary, the theorem follows.
 :::
 
 In particular $\tau$ is a continuous function on the set of the continuous elements of $\mathcal{M}$ with the metric $\sup_x|F(x)-G(x)|$.
-The maps $F_k$ in the theorem need not be continuous, but the limit $F$ must be continuous; see {prf:ref}`ex-translation-numbers`(4).
+The maps $F_k$ in the theorem need not be continuous. If the limit $F$ is not continuous, the conclusion can fail, even for uniform
+convergence; see {prf:ref}`ex-translation-numbers`(4).
 
 By {prf:ref}`prop-rules-for-translation-numbers`(4) the translation number is a nondecreasing function of the map. It is not strictly
-increasing. If $F(x)<G(x)$ for all $x$, and if both maps are continuous and have fixed points, then $\tau(F)=\tau(G)=0$. This cannot happen
-at irrational values.
+increasing: if $F(x)<G(x)$ for all $x$, and if both maps have fixed points, then $\tau(F)=\tau(G)=0$. For continuous maps the two numbers
+can be equal only if they are rational.
 
 :::{prf:theorem} Strict comparison at irrational values
 :label: thm-strict-comparison-of-translation-numbers
@@ -410,7 +440,8 @@ Let $\beta=\tau(G)$ be irrational. By the same corollary, applied to $-\beta$, t
 $0<q\beta-p<\varepsilon$. There is $x$ with $G^q(x)=x+q\beta$. Then $F^q(x)\leq x+q\beta-\varepsilon<x+p$, and so $q\,\tau(F)\leq p<q\beta$.
 :::
 
-The last two theorems describe how the translation number changes if one adds a constant to a map.
+Suppose that a constant $t$ is added to a continuous map $F$, and that $t$ grows. Then the translation number grows from $-\infty$ to
+$\infty$ without jumps. It passes through every irrational value without a stop, but it can stop for a while at a rational value.
 
 :::{prf:theorem} Translation numbers of the maps $F+t$
 :label: thm-translation-numbers-of-translates
@@ -432,9 +463,9 @@ continuous by {prf:ref}`thm-continuity-of-the-translation-number`. So $r$ is a c
 (2) There is at least one such $t$ by (1). If $s<t$, then $F_s(x)<F_t(x)$ for all $x$, and so $r(s)$ and $r(t)$ are not both equal to
 $\alpha$ by {prf:ref}`thm-strict-comparison-of-translation-numbers`.
 
-(3) By (1) this set is not empty, closed, and bounded, and it contains with two points all points between them. So it is a compact interval
-$[a,b]$. Suppose that $(F_t)^q=T_p$ for some $t$. Then $r(t)=\frac pq$ by {prf:ref}`prop-rules-for-translation-numbers`. For $s>t$ we have
-$F_t(x)+(s-t)=F_s(x)$ for all $x$, and so $(F_s)^q(x)\geq x+p+(s-t)$ for all $x$ by {prf:ref}`prop-rules-for-degree-one-maps`(4). By
+(3) By (1) this set is not empty, it is closed and bounded, and it contains with two points all points between them. So it is a compact
+interval $[a,b]$. Suppose that $(F_t)^q=T_p$ for some $t$. Then $r(t)=\frac pq$ by {prf:ref}`prop-rules-for-translation-numbers`. For $s>t$
+we have $F_t(x)+(s-t)=F_s(x)$ for all $x$, and so $(F_s)^q(x)\geq x+p+(s-t)$ for all $x$ by {prf:ref}`prop-rules-for-degree-one-maps`(4). By
 {prf:ref}`prop-rules-for-translation-numbers` this gives $q\,r(s)\geq p+(s-t)>p$. In the same way $q\,r(s)\leq p-(t-s)<p$ for $s<t$. So
 $a=b=t$.
 
@@ -451,8 +482,8 @@ value $0$; see {prf:ref}`ex-translation-numbers`(1).
 (sec-rn-semiconjugacy)=
 ## Semiconjugacy with a translation
 
-By {prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers`, if a map $F$ is semiconjugate to the translation $T_\alpha$, then
-$\alpha=\tau(F)$. The next theorem is the converse.
+By {prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers` there can be a semiconjugacy from $F\in\mathcal{M}$ to a translation
+$T_\alpha$ only for $\alpha=\tau(F)$. For this $\alpha$ there is one.
 
 :::{prf:theorem} Semiconjugacy with a translation
 :label: thm-semiconjugacy-with-a-translation
@@ -491,13 +522,13 @@ sequence in $C$ we obtain $K(y_2)=K(x)$ in the same way. So $H'(y_1)=H(y)+K(x)=H
 $[y_1,y_2]$, and $H'(y)=H(y)+K(x)$, that is, $K(y)=K(x)$.
 :::
 
-If $\alpha$ is rational, then $H$ need not be continuous. For example, let $F\in\mathcal{H}$ be a map whose fixed points are the integers.
-Then $\tau(F)=0$, and a map $H\in\mathcal{M}$ with $H\circ F=H$ is constant on every orbit of $F$. For $0<x<1$ the points $F^n(x)$ and
-$F^{-n}(x)$ converge for $n\to\infty$ to different ones of the points $0$ and $1$. If $H$ were continuous at the integers, then
-$H(0)=H(x)=H(1)=H(0)+1$, which is impossible.
+If $\alpha$ is rational, then it can happen that no continuous map $H$ has the property in (1). For example, let $F\in\mathcal{H}$ be a map
+whose fixed points are the integers. Then $\tau(F)=0$, and a map $H\in\mathcal{M}$ with $H\circ F=H$ satisfies $H(F^n(x))=H(x)$ for all
+$n\in\mathbb{Z}$. For $0<x<1$ one of the sequences $(F^n(x))$ and $(F^{-n}(x))$ converges to $0$ for $n\to\infty$, and the other one
+converges to $1$. If $H$ were continuous at the integers, then $H(0)=H(x)=H(1)=H(0)+1$, which is impossible.
 
-The same idea gives a common semiconjugacy for all elements of a group. In the next theorem the supremum over the group takes the place of
-the limit superior.
+For invertible maps there is a common semiconjugacy for all elements of a group. The limit superior over the iterates of one map is replaced
+by a supremum over the group.
 
 :::{prf:theorem} Actions with equal translation numbers
 :label: thm-actions-with-equal-translation-numbers
@@ -588,9 +619,13 @@ projection $\pi$ is continuous.
 there is $x\in\mathbb{R}$ such that $F(x)-x$ is an integer, that is, $f(\pi(x))=\pi(x)$.
 :::
 
-Two rotations are conjugate by a homeomorphism that preserves the orientation only if they are equal, by
-{prf:ref}`prop-rules-for-rotation-numbers`(1) and (3). With reflections one obtains {prf:ref}`thm-conjugate-circle-rotations` for the circle
-$\mathbb{T}$ again.
+By {prf:ref}`prop-rules-for-rotation-numbers`(1) and (3), if $h\circ R_u=R_v\circ h$ for a homeomorphism $h$ of $\mathbb{T}$ onto itself,
+then $v=u$ if $h$ preserves the orientation, and $v=-u$ if $h$ reverses it. This gives another proof of
+{prf:ref}`thm-conjugate-circle-rotations` for the circle $\mathbb{T}$.
+
+The periodic points of $f$ are the fixed points of its iterates. So {prf:ref}`thm-rational-translation-numbers` tells which homeomorphisms
+have periodic points. It turns out that all periodic points of a homeomorphism that preserves the orientation have the same minimal period,
+and that every orbit approaches a periodic one if there is any.
 
 :::{prf:theorem} Rational rotation numbers and periodic points
 :label: thm-periodic-points-and-rotation-numbers
@@ -620,8 +655,9 @@ nonincreasing otherwise. So it converges to a number $y$, and $G(y)=y$ because $
 sequence $(f^{nq}(v))$ converges to $\pi(y)$, and $f^q(\pi(y))=\pi(y)$.
 :::
 
-For irrational rotation numbers there are no periodic points, and the theorem on the semiconjugacy with a translation gives a map from the
-circle to itself that carries $f$ to a rotation. The question is whether this map is injective.
+A homeomorphism with an irrational rotation number has no periodic points. In this case the semiconjugacy with a translation
+({prf:ref}`thm-semiconjugacy-with-a-translation`) is continuous, and it induces a map of the circle onto itself that carries $f$ to a
+rotation. The question is whether this map is injective.
 
 :::{prf:theorem} Poincaré's classification theorem
 :label: thm-poincare-classification
@@ -654,24 +690,24 @@ orientation, and (a) and (b) hold.
 If (b) holds, then $f^n(v)=g^{-1}(R_u^n(g(v)))$ for all $v\in\mathbb{T}$ and $n\in\mathbb{N}$. The forward orbits of $R_u$ are dense by
 {prf:ref}`thm-dense-or-finite-orbits`, and so are their images under the homeomorphism $g^{-1}$. So (b) implies (c), and (c) implies (d).
 
-Suppose now that $H$ is not injective. Then there are $a<b$ with $H(a)=H(b)$, and we may assume that $b<a+1$. Since $H$ is nondecreasing, it
-is constant on $[a,b]$, and so $h$ is constant on the nonempty open set $J=\pi((a,b))$. In particular $h$ is not injective, and (a) does not
-hold. If $v\in J$ and $f^n(v)\in J$ for some $n\geq1$, then $h(v)=h(f^n(v))=h(v)+nu$, which is impossible, because $u$ has infinite order.
-So $J\cap f^{-n}(J)=\varnothing$ for all $n\geq1$, and the sets $f^n(J)$ with $n\in\mathbb{Z}$ are pairwise disjoint, because $f$ is
-bijective. A forward orbit $\{f^n(v):n\in\mathbb{N}\}$ has at most one point in $J$: if $f^m(v)$ and $f^n(v)$ with $m<n$ are in $J$, then
-$f^m(v)$ is in $J\cap f^{-(n-m)}(J)$. But $J$ minus one point is a nonempty open set. So the forward orbit is not dense, and (d) does not
-hold.
+Suppose now that $H$ is not injective. Then there are $a<b$ with $H(a)=H(b)$. Since $H$ is nondecreasing, it is constant on $[a,b]$, and so
+$h$ is constant on the nonempty open set $J=\pi((a,b))$. In particular $h$ is not injective, and (a) does not hold. If $v\in J$ and
+$f^n(v)\in J$ for some $n\geq1$, then $h(v)=h(f^n(v))=h(v)+nu$, which is impossible, because $u$ has infinite order. So
+$J\cap f^{-n}(J)=\varnothing$ for all $n\geq1$, and the sets $f^n(J)$ with $n\in\mathbb{Z}$ are pairwise disjoint, because $f$ is bijective.
+A forward orbit $\{f^n(v):n\in\mathbb{N}\}$ has at most one point in $J$: if $f^m(v)$ and $f^n(v)$ with $m<n$ are in $J$, then $f^m(v)$ is
+in $J\cap f^{-(n-m)}(J)$. But $J$ minus one point is a nonempty open set. So the forward orbit is not dense, and (d) does not hold.
 
 This shows that each of the conditions (a), (b), (c), and (d) is equivalent to the injectivity of $H$, and it proves (3).
 :::
 
-By {prf:ref}`thm-semiconjugacy-with-a-translation`(2) the map $h$ is unique up to a rotation. If $H$ and $H'$ are continuous elements of
-$\mathcal{M}$ that induce maps as in (1), then $H'\circ F-H'-\alpha$ is a continuous function with integral values, hence a constant $m$,
-and $\alpha=\tau(T_{\alpha+m})=\alpha+m$ by {prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers`. So
-$H'\circ F=T_\alpha\circ H'$, and $H'-H$ is constant.
+The map $h$ is unique up to a rotation. Indeed, let $H'$ be a continuous element of $\mathcal{M}$ that induces a map as in (1). Then
+$H'\circ F-H'-\alpha$ is a continuous function with integral values, hence a constant $m$. So $H'$ is a semiconjugacy from $F$ to
+$T_{\alpha+m}$, and $\alpha=\alpha+m$ by {prf:ref}`thm-semiconjugate-maps-have-equal-translation-numbers`. Hence $m=0$, and $H'$ differs
+from the map $H$ of the proof by a constant ({prf:ref}`thm-semiconjugacy-with-a-translation`(2)).
 
-The situation of {prf:ref}`thm-poincare-classification`(3) does occur. The next construction replaces every point of one orbit of an
-irrational rotation by an arc.
+In the proof of {prf:ref}`thm-poincare-classification`(3) the set $J$ is an open arc that is disjoint from all its images under the powers
+$f^n$ with $n\neq0$. Homeomorphisms with such arcs exist for every irrational rotation number. To construct them, one replaces every point
+of one orbit of a rotation by an arc.
 
 :::{prf:proposition} Irrational rotation numbers without dense orbits
 :label: prop-homeomorphisms-without-dense-orbits
@@ -689,12 +725,12 @@ $$
 K(y')-K(y)=\sum_{n\in\mathbb{Z}}w_n\,N_n(y,y')\qquad\text{for }y<y' .
 $$
 
-It exists, because $N_n(y,y'')=N_n(y,y')+N_n(y',y'')$ for $y<y'<y''$. We have $K(y+1)=K(y)+1$. The function $K$ is strictly increasing,
-because the numbers $n\alpha+m$ with $n,m\in\mathbb{Z}$ are dense in $\mathbb{R}$ by {prf:ref}`thm-circle-dense-subgroups`(2). For $y'-y<1$
-all numbers $N_n(y,y')$ are at most $1$. If $y$ increases to $y'$, then $N_n(y,y')$ becomes $0$ for every $n$, and so $K$ is
-left-continuous. If $y'$ decreases to $y$, then $N_n(y,y')$ becomes the number of the integers $m$ with $n\alpha+m=y$. So the limit $K(y+)$
-of $K$ from the right at $y$ is $K(y)+w_n$ if $y=n\alpha+m$ with integers $n$ and $m$, which are then unique, and it is $K(y)$ if $y$ is not
-of this form.
+It exists, because the series converges and $N_n(y,y'')=N_n(y,y')+N_n(y',y'')$ for $y<y'<y''$. We have $K(y+1)=K(y)+1$. The function $K$ is
+strictly increasing, because the numbers $n\alpha+m$ with $n,m\in\mathbb{Z}$ are dense in $\mathbb{R}$ by
+{prf:ref}`thm-circle-dense-subgroups`(2). For $y'-y<1$ all numbers $N_n(y,y')$ are at most $1$. So the series converges uniformly, and one
+can take limits term by term. If $y$ increases to $y'$, then $N_n(y,y')$ becomes $0$ for every $n$, and so $K$ is left-continuous. If $y'$
+decreases to $y$, then $N_n(y,y')$ becomes the number of the integers $m$ with $n\alpha+m=y$. So the limit $K(y+)$ of $K$ from the right at
+$y$ is $K(y)+w_n$ if $y=n\alpha+m$ with integers $n$ and $m$, which are then unique, and it is $K(y)$ if $y$ is not of this form.
 
 For $y\in\mathbb{R}$ let $I_y=[K(y),K(y+)]$. If $y<y'$, then $K(y+)<K(y')$, because $K$ is strictly increasing. So the intervals $I_y$ are
 disjoint, and they lie on the line in the order of their indices. Every $x\in\mathbb{R}$ belongs to one of them. Indeed, let $y$ be the
@@ -748,15 +784,16 @@ The maps $f^k$ preserve $\mu$ ({prf:ref}`prop-rules-for-measure-preserving-maps`
 $|\int\psi\,d\mu-\tau(F)|\leq\frac1n$. This holds for every $n\geq1$.
 :::
 
-So the integral is the same for all invariant probability measures. If $F$ and $G$ in $\mathcal{M}$ induce maps that preserve the same
-probability measure $\mu$, then $\tau(F\circ G)=\tau(F)+\tau(G)$, also if the maps do not commute: the displacement of $F\circ G$ is
-$\varphi_F\circ G+\varphi_G$, and the map that $G$ induces preserves $\mu$.
+So the integral has the same value for all invariant probability measures. If $F$ and $G$ in $\mathcal{M}$ induce maps that preserve the
+same probability measure $\mu$, then $\tau(F\circ G)=\tau(F)+\tau(G)$, also if the maps do not commute. For the displacement of $F\circ G$
+is $\varphi_F\circ G+\varphi_G$, and the map that $G$ induces preserves $\mu$.
 
-If the rotation number of a homeomorphism $f$ has the finite order $q$, then the periodic points carry all invariant probability measures
-$\mu$. Indeed, for every $n\in\mathbb{N}$ the integral of $d(v,f^q(v))$ with respect to $\mu$ is equal to the integral of
-$d(f^{nq}(v),f^{(n+1)q}(v))$, and by {prf:ref}`thm-periodic-points-and-rotation-numbers`(2) this tends to $0$ for $n\to\infty$. So
-$f^q(v)=v$ for almost every $v$. For measures that are positive on nonempty open sets this means that all points are periodic. The next
-theorem states this for the measures on the line that are lifts of measures on the circle.
+Let $f$ be a homeomorphism of $\mathbb{T}$ that preserves the orientation, and suppose that $\rho(f)$ has the finite order $q$. If $f$
+preserves a probability measure $\mu$, then almost every point is periodic. Indeed, for every $n\in\mathbb{N}$ the integral of $d(v,f^q(v))$
+with respect to $\mu$ is equal to the integral of $d(f^{nq}(v),f^{(n+1)q}(v))$, and by
+{prf:ref}`thm-periodic-points-and-rotation-numbers`(2) this tends to $0$ for $n\to\infty$. So $f^q(v)=v$ for almost every $v$. If $\mu$ is
+positive on every nonempty open set, then all points are periodic, because the fixed points of $f^q$ form a closed set. The next theorem is
+the corresponding statement on the line, for measures that are invariant under the translation by $1$.
 
 :::{prf:theorem} Rational translation numbers and measures of full support
 :label: thm-rational-translation-number-and-invariant-measure
@@ -773,8 +810,8 @@ there is $z\in\mathbb{R}$ with $G(z)=z$, and then $G(z+m)=z+m$ for all $m\in\mat
 fixed points. So $G(x)=x$ by {prf:ref}`thm-monotone-measure-preserving-maps`(2).
 :::
 
-A rotation preserves the Haar measure of the circle, which is positive on every nonempty open set. This property characterises the
-homeomorphisms that become rotations after a change of the coordinate.
+A rotation preserves the Haar measure of the circle, which is positive on every nonempty open set. Among the homeomorphisms that preserve
+the orientation, those that become rotations after a change of the coordinate are characterised by an invariant measure of this kind.
 
 :::{prf:theorem} Homeomorphisms that are conjugate to rotations
 :label: thm-homeomorphisms-conjugate-to-rotations
@@ -852,8 +889,10 @@ $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orien
    $\tau(F_t)=0$ if and only if $|t|\leq\frac k{2\pi}$. So for $k>0$ the function $t\mapsto\tau(F_t)$ is constant on an interval of the
    length $\frac k\pi$, although $F_s(x)<F_t(x)$ for all $x$ and $s<t$. For $k=0$ we have $\tau(F_t)=t$.
 1. For $k>0$ and $t=\frac12$ in (1) we have $F_t(0)=\frac12$ and $F_t(\frac12)=1$. So $(F_t)^2(0)=1$, and $\tau(F_t)=\frac12$. But
-   $F_t(\frac34)-\frac34=\frac12-\frac k{2\pi}$. If $\frac12-\frac k{2\pi}<z<\frac12$, then $\tau(F_t)>z$, although $F_t(x)<x+z$ for some
-   $x$. So {prf:ref}`cor-integral-translation-numbers`(2) does not hold for all real numbers $m$.
+   $F_t(\frac34)-\frac34=\frac12-\frac k{2\pi}$. If $\frac12-\frac k{2\pi}<z<\frac12$, then $\tau(F_t)>z$, although $F_t(x)<x+z$ for
+   $x=\frac34$. So {prf:ref}`cor-integral-translation-numbers`(2) does not hold for all real numbers $m$, and neither does
+   {prf:ref}`prop-iterates-and-integral-translations`: since $\frac1n((F_t)^n(\frac34)-\frac34)$ converges to $\frac12$, we have
+   $(F_t)^n(\frac34)>\frac34+nz$ for large $n$, although $F_t(\frac34)<\frac34+z$.
 1. Let $G\in\mathcal{M}$ be the map with $G(x)=\frac{x+1}2$ for $0\leq x<1$. It is not continuous at the integers. We have $G(x)>x$ for all
    $x\in\mathbb{R}$. But $G^n(0)=1-2^{-n}$ for all $n\in\mathbb{N}$, and so $\tau(G)=0$. There is no $x$ with $G(x)=x+\tau(G)$.
 1. Let $F\in\mathcal{M}$ be the map with $F(x)=\frac34$ for $0<x\leq\frac12$ and $F(x)=1$ for $\frac12<x\leq1$. We have $F(0)=F(1)-1=0$, and
@@ -865,9 +904,14 @@ $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orien
 :::{prf:proof}
 (1) The derivative $1+k\cos(2\pi x)$ of $F_t$ is nonnegative, and it is $0$ at most at a discrete set of points. So $F_t$ is strictly
 increasing, and it is continuous. By {prf:ref}`cor-integral-translation-numbers`(1) we have $\tau(F_t)=0$ if and only if
-$t=-\frac k{2\pi}\sin(2\pi x)$ for some $x$. (2) We use {prf:ref}`thm-rational-translation-numbers`. (3) The map $G$ is nondecreasing on
-$[0,1)$ with values in $[\frac12,1)$, and $G(1)=\frac32$. For $x=\lfloor x\rfloor+y$ we have $G(x)-x=\frac{1-y}2>0$. (4) The map $F$ is
-nondecreasing on $(0,1]$ with values in $[\frac34,1]$, and $F(x)\geq\frac74$ for $x>1$. By
+$t=-\frac k{2\pi}\sin(2\pi x)$ for some $x$.
+
+(2) The value of $\tau(F_t)$ follows from {prf:ref}`thm-rational-translation-numbers` with $p=1$ and $q=2$.
+
+(3) The map $G$ is nondecreasing on $[0,1)$ with values in $[\frac12,1)$, and $G(1)=\frac32$. For $x=\lfloor x\rfloor+y$ we have
+$G(x)-x=\frac{1-y}2>0$.
+
+(4) The map $F$ is nondecreasing on $(0,1]$ with values in $[\frac34,1]$, and $F(x)\geq\frac74$ for $x>1$. By
 {prf:ref}`prop-translation-number-and-integers`(1), applied to $(F+t)^2$ and the point $t$, and by
 {prf:ref}`prop-rules-for-translation-numbers`(3) we have $2\,\tau(F+t)=1$.
 :::
@@ -878,48 +922,72 @@ Poincaré came to the rotation number in 1885 in the study of the curves that ar
 singular points (Chapter XV of {cite}`Poincare1885Courbes`). A solution that starts at the angle $\omega_0$ on a meridian returns to the
 meridian at an angle $\omega_1=\psi(\omega_0)$, where $\psi$ is continuous and increasing and $\psi(\omega_0+2\pi)=\psi(\omega_0)+2\pi$ (pp.
 226–227 of {cite}`Poincare1885Courbes`). Poincaré leaves aside the case of closed solutions and shows that the average length of the arcs
-between successive points of return has a limit, which does not depend on the point where one begins and is incommensurable with the
-circumference (pp. 230–234 of {cite}`Poincare1885Courbes`). The points of return lie on the circle in the same order as the numbers
+between successive points of return has a limit, which does not depend on the point of return with which one begins and is incommensurable
+with the circumference (pp. 230–234 of {cite}`Poincare1885Courbes`). The points of return lie on the circle in the same order as the numbers
 $\mu i-\lfloor\mu i\rfloor$ for an irrational number $\mu$ (p. 235 of {cite}`Poincare1885Courbes`). Either every solution comes close to
 every point of the meridian, or the limit points of the points of return form a perfect set that contains no arc and is the same for all
 solutions (pp. 236–240 of {cite}`Poincare1885Courbes`). In both cases there is a continuous function $\theta$ with the period $2\pi$ such
 that $\omega_1+\theta(\omega_1)=\omega_0+\theta(\omega_0)+2\pi\mu$, and in the second case $\omega+\theta(\omega)$ is constant on the arcs
 outside the perfect set (pp. 238 and 240–241 of {cite}`Poincare1885Courbes`). This is the semiconjugacy in
 {prf:ref}`thm-poincare-classification`. Poincaré states that the second case is compatible with the continuity and the monotonicity of
-$\psi$, leaves open whether it is possible for analytic $\psi$ (p. 241 of {cite}`Poincare1885Courbes`), and mentions that $\mu$ depends
-continuously on the coefficients of the equation (p. 242 of {cite}`Poincare1885Courbes`).
+$\psi$, leaves open whether it is possible for analytic $\psi$, with the opinion that it is (p. 241 of {cite}`Poincare1885Courbes`), and
+mentions that $\mu$ depends continuously on the coefficients of the equation (p. 242 of {cite}`Poincare1885Courbes`).
 
-Denjoy took up the question in 1932. The number $\alpha$ appears there as the common limit of the least and the greatest value of the
-displacement of the $n$th return, divided by $2\pi n$ (Section 6, p. 339 of {cite}`Denjoy1932`). Denjoy shows that $\alpha$ is rational if
-and only if there is a closed solution, that all other solutions then approach closed ones, and that for irrational $\alpha$ there are only
-the two cases of Poincaré (Sections 7–9, pp. 339–344 of {cite}`Denjoy1932`). For every perfect set without arcs on the circle Denjoy
-constructs a return map for which it is the set of the limit points (Section 15, pp. 348–349 of {cite}`Denjoy1932`), and also return maps of
-this kind with a continuous derivative (Section 18, p. 352 of {cite}`Denjoy1932`). The main theorem of the paper is that the second case is
-impossible for an equation $\frac{d\theta}{d\varphi}=A(\varphi,\theta)$ if the total variation of $\frac{\partial A}{\partial\theta}$ in
-$\theta$ is bounded uniformly in $\varphi$, in particular if $A$ is analytic (p. 335 of {cite}`Denjoy1932`).
+Kneser studied families of curves on the torus in 1924 and treated for this purpose the homeomorphisms of a closed curve onto itself. If
+such a homeomorphism preserves the orientation and has the lift $f$, then there is exactly one number $c$ with $m_n\leq nc\leq m_n+1$ for
+all $n\geq1$, where $m_n$ is an integer with $m_n\leq f^n(0)\leq m_n+1$ (pp. 142–143 of {cite}`Kneser1924`). As a supremum along the orbit
+of $0$ Kneser obtains a nondecreasing function $\chi$ with $\chi(s+1)=\chi(s)+1$ and $\chi(f(s))=\chi(s)+c$, for rational and for irrational
+$c$ (p. 143 of {cite}`Kneser1924`). This is the semiconjugacy of {prf:ref}`thm-semiconjugacy-with-a-translation`(1) for homeomorphisms. For
+rational $c$ there is a periodic point, and for irrational $c$ the homeomorphism becomes a rotation if at most countably many intervals are
+regarded as points (pp. 143–144 of {cite}`Kneser1924`).
+
+Denjoy took up the question of Poincaré in 1932. The number $\alpha$ appears there as the common limit of the least and the greatest value
+of the displacement of the $n$th return, divided by $2\pi n$ (Section 6, p. 339 of {cite}`Denjoy1932`). Denjoy shows that $\alpha$ is
+rational if and only if there is a closed solution, that all other solutions then approach closed ones, and that for irrational $\alpha$
+there are only the two cases of Poincaré (Sections 7–9, pp. 339–344 of {cite}`Denjoy1932`). For every perfect set without arcs on the circle
+Denjoy constructs a return map for which it is the set of the limit points (Section 15, pp. 348–349 of {cite}`Denjoy1932`), and also return
+maps of this kind with a continuous derivative (Section 18, p. 352 of {cite}`Denjoy1932`). The main theorem of the paper is that the second
+case is impossible for an equation $\frac{d\theta}{d\varphi}=A(\varphi,\theta)$ if the total variation of
+$\frac{\partial A}{\partial\theta}$ in $\theta$ is bounded uniformly in $\varphi$, in particular if $A$ is analytic (p. 335 of
+{cite}`Denjoy1932`).
+
+In 1935 van Kampen gave a simplified account that is restricted to the homeomorphisms of a simple closed curve, without the curves on the
+torus, and that leaves aside the homeomorphisms that reverse the orientation (p. 142 of {cite}`VanKampen1935Curve`). It contains the
+existence of the limit of $\frac1nf^n(x)$, the theorem that this number is irrational if and only if no power of the homeomorphism has a
+fixed point, and, for irrational values, the two cases of Poincaré together with the transformation into a rotation, which in the second
+case is preceded by the contraction of countably many segments to points (pp. 143–146 of {cite}`VanKampen1935Curve`). Its proof of the
+existence compares $\frac1{mn}f^{mn}(0)$ with $\frac1nf^n(0)$ and with $\frac1mf^m(0)$, as the proof of
+{prf:ref}`thm-existence-of-the-translation-number` does. Van Kampen says that it uses a proof of Nielsen, whose paper of 1928
+{cite:p}`Nielsen1928` was not seen for this page (p. 142 of {cite}`VanKampen1935Curve`).
 
 Herman's memoir of 1979 contains a systematic account for the lifts of the homeomorphisms of the circle that preserve the orientation. It
 starts from an invariant probability measure and obtains the existence of the limit together with the formula of
 {prf:ref}`thm-mean-displacement` and the bound $|F^n(x)-x-n\tau(F)|<1$ (Chapter II, 2.3–2.6, pp. 20–21 of {cite}`Herman1979`). It also has
-the invariance under a semiconjugacy that need not be invertible, the rule for commuting maps, and the criterion that a homeomorphism with
-the translation number $\frac pq$ is conjugate to a translation if and only if its $q$th iterate is $T_p$, with the mean that is used in the
-proof of {prf:ref}`thm-homeomorphisms-conjugate-to-rotations` (Chapter II, 2.10, 2.11, and 6, pp. 21–25 of {cite}`Herman1979`). Herman
-ascribes the continuity of the rotation number to Arnold, and also the fact that the function $t\mapsto\tau(F+t)$ takes every irrational
-value only once; the description of the intervals on which it is rational is given as well (pp. 19, 30, 32, and 34 of {cite}`Herman1979`).
-For the maps $x\mapsto x+a+\varepsilon\sin(2\pi x)$ Ghys describes this function as an example of Arnold (p. 358 of {cite}`Ghys2001`).
-Arnold's paper of 1961 {cite:p}`Arnold1961` was not seen for this page.
+the invariance under a continuous semiconjugacy that need not be invertible, the rule for commuting maps, and the criterion that a
+homeomorphism with the translation number $\frac pq$ is conjugate to a translation if and only if its $q$th iterate is $T_p$, with the mean
+that is used in the proof of {prf:ref}`thm-homeomorphisms-conjugate-to-rotations` (Chapter II, 2.10, 2.11, and 6, pp. 21–25 of
+{cite}`Herman1979`). For irrational translation numbers the semiconjugacy with the translation is constructed as the distribution function
+of an invariant probability measure, and it is a homeomorphism if and only if the support of the measure is the whole circle (Chapter II,
+7.1 and 7.2.1, pp. 25–26 of {cite}`Herman1979`). Herman ascribes the continuity of the rotation number to Arnold, and also the fact that the
+function $t\mapsto\tau(F+t)$ takes every irrational value only once; the description of the intervals on which it is rational is given as
+well (pp. 19, 30, 32, and 34 of {cite}`Herman1979`). For the maps $x\mapsto x+a+\varepsilon\sin(2\pi x)$ Ghys describes this function as an
+example of Arnold (p. 358 of {cite}`Ghys2001`). Arnold's paper of 1961 {cite:p}`Arnold1961` was not seen for this page.
 
-The translation number is also a quasimorphism on the group $\mathcal{H}$. In this form Ghys obtains its existence and its invariance under
-conjugation, and distinguishes the translation number of a lift from the rotation number of a homeomorphism (pp. 349–350 of
-{cite}`Ghys2001`). In a paper of 1987 {cite:p}`Ghys1987`, which was not seen for this page, Ghys introduced the semiconjugacy of actions of
-a group on the circle and showed that it is governed by a class in bounded cohomology; this is the account of Bucher, Frigerio, and Hartnick
-(pp. 317–319 of {cite}`BucherFrigerioHartnick2016`). They use monotone maps of degree one that need not be continuous, and deduce that two
-homeomorphisms that preserve the orientation are semiconjugate in both directions if and only if they have the same rotation number
-(Definition 2.2, Lemma 2.4, and Corollary 5.2 of {cite}`BucherFrigerioHartnick2016`). The supremum in the proof of
-{prf:ref}`thm-actions-with-equal-translation-numbers` is used by Ghys for actions with dense orbits (p. 371 of {cite}`Ghys2001`), and for
-one homeomorphism by Ghys (p. 353 of {cite}`Ghys2001`) and by Navas (p. 35 of {cite}`Navas2011`). The invariant probability measures of a
-homeomorphism that preserves the orientation are described by Ghys (pp. 384–385 of {cite}`Ghys2001`) and by Navas (Section 2.2.2 of
-{cite}`Navas2011`).
+In 1987 Ghys extended the notion of a semiconjugacy to the actions of a group on the circle by homeomorphisms that preserve the orientation.
+The maps are those that are induced by monotone maps of degree one, which need not be continuous. Ghys proves that two actions are
+semiconjugate if and only if they have the same class in the second bounded cohomology of the group with integral coefficients, and that for
+the group $\mathbb{Z}$ this class is the rotation number (pp. 81–83 of {cite}`Ghys1987`). The semiconjugacy is a supremum over a central
+extension of the group (Proposition 5-4, pp. 95–97 of {cite}`Ghys1987`), and the proof of
+{prf:ref}`thm-actions-with-equal-translation-numbers` follows the same way. In 2016 Bucher, Frigerio, and Hartnick compared the definitions
+of semiconjugacy in use, among them that of 1987, which needs a correction for actions with a common fixed point (pp. 319–320 of
+{cite}`BucherFrigerioHartnick2016`). They deduce that two homeomorphisms that preserve the orientation are semiconjugate in both directions
+if and only if they have the same rotation number (Corollary 5.2, p. 344 of {cite}`BucherFrigerioHartnick2016`). In the survey of 2001 Ghys
+treats the translation number as a quasimorphism on the group $\mathcal{H}$ and distinguishes it from the rotation number of a homeomorphism
+(pp. 349–350 of {cite}`Ghys2001`). For one homeomorphism with an irrational rotation number, a supremum over all powers gives the
+semiconjugacy with a rotation there (pp. 353–354 of {cite}`Ghys2001`) and in the book of Navas (pp. 34–35 of {cite}`Navas2011`). The
+invariant probability measures of a homeomorphism that preserves the orientation are described by Ghys (pp. 384–385 of {cite}`Ghys2001`) and
+by Navas (Section 2.2.2, pp. 37–38 of {cite}`Navas2011`). Both show that the rotation number is a homomorphism on the group of those
+homeomorphisms that preserve the orientation and a given probability measure.
 
 % formalisation-note
 
@@ -927,12 +995,12 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean` (by Yury Kudryashov) defines the monoid `CircleDeg1Lift` of the monotone
 maps of degree one and their translation numbers. It contains the existence of the translation number, the rules for it, the comparison with
 integers, the point that is moved by the translation number, the criterion for rational translation numbers, and
-{prf:ref}`thm-actions-with-equal-translation-numbers`, which it calls a version of a proposition of Ghys. Tau Ceti adds, in the directory
-`TauCeti/Dynamics/Circle/RotationNumber`, the criteria for integral values and the continuous injective maps (`Displacement.lean`), the
-strict comparison at irrational values (`Comparison.lean`), and {prf:ref}`thm-rational-translation-number-and-invariant-measure`
-(`InvariantMeasure.lean`), all by the Tau Ceti contributors. The rotation number of a homeomorphism of the circle is not defined in these
-libraries. So the results that need it, among them Poincaré's classification theorem, are not formalised there, and neither is
-{prf:ref}`thm-lifts-of-circle-homeomorphisms`. The same holds for the continuity of the translation number
-({prf:ref}`thm-continuity-of-the-translation-number`), for {prf:ref}`thm-translation-numbers-of-translates`, for the continuity and the
-uniqueness of the semiconjugacy ({prf:ref}`thm-semiconjugacy-with-a-translation`(2)), and for the formula for the mean displacement
-({prf:ref}`thm-mean-displacement`).
+{prf:ref}`thm-actions-with-equal-translation-numbers`, which it calls a version of a proposition of Ghys (Proposition 5-4, p. 95 of
+{cite}`Ghys1987`). Tau Ceti adds, in the directory `TauCeti/Dynamics/Circle/RotationNumber`, the criteria for integral values and the
+continuous injective maps (`Displacement.lean`), the strict comparison at irrational values (`Comparison.lean`), and
+{prf:ref}`thm-rational-translation-number-and-invariant-measure` (`InvariantMeasure.lean`), all by the Tau Ceti contributors. The rotation
+number of a homeomorphism of the circle is not defined in these libraries. So the results that need it, among them Poincaré's classification
+theorem, are not formalised there, and neither is {prf:ref}`thm-lifts-of-circle-homeomorphisms`. The same holds for the continuity of the
+translation number ({prf:ref}`thm-continuity-of-the-translation-number`), for {prf:ref}`thm-translation-numbers-of-translates`, for the
+continuity and the uniqueness of the semiconjugacy ({prf:ref}`thm-semiconjugacy-with-a-translation`(2)), and for the formula for the mean
+displacement ({prf:ref}`thm-mean-displacement`).

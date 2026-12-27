@@ -3,19 +3,19 @@
 
 The doubling map sends every point of the circle to the point at twice its angle. If the angle is measured in full turns and written as a
 binary number, then the doubling map deletes the first digit after the point. For example, one third of the full turn has the binary
-expansion $0.010101\dots$, its double, two thirds, has the expansion $0.101010\dots$, and the double of two thirds is one third again. So
-the doubling map is, apart from the ambiguity of some binary expansions, the shift of the sequences of zeros and ones. Questions about its
-orbits become questions about the words that occur in a sequence, and random orbits are described by the tosses of a coin.
+expansion $0.010101\dots$, its double, two thirds, has the expansion $0.101010\dots$, and the double of two thirds is one third again. So,
+apart from the ambiguity of some binary expansions, the doubling map is the shift of the sequences of zeros and ones. Questions about its
+orbits become questions about the words that occur in a sequence, and the orbit of a random point is described by the tosses of a fair coin.
 
 This page contains, as its main results, the theorem that binary expansion is a continuous map from the space of the sequences of zeros and
 ones onto the circle that carries the shift to the doubling map ({prf:ref}`thm-binary-expansion-semiconjugacy`); the description of the
 points with two binary expansions ({prf:ref}`thm-points-with-two-binary-expansions`); the periodic points of the doubling map
-({prf:ref}`thm-periodic-points-of-the-doubling-map`); the criterion that an orbit is dense if and only if every word occurs in the binary
-expansion of its first point ({prf:ref}`thm-dense-orbits-of-the-doubling-map`); and the theorem that the tosses of a fair coin give the Haar
-measure of the circle ({prf:ref}`thm-binary-expansion-and-haar-measure`).
+({prf:ref}`thm-periodic-points-of-the-doubling-map`); the criterion that a forward orbit is dense if and only if every word occurs in the
+binary expansion of its first point ({prf:ref}`thm-dense-orbits-of-the-doubling-map`); and the theorem that a point whose binary digits are
+the tosses of a fair coin is distributed by the Haar measure of the circle ({prf:ref}`thm-binary-expansion-and-haar-measure`).
 
-It also contains the definition of the doubling map, and the facts that it expands small distances and that its iterates map every nonempty
-open set onto the circle in the end ({prf:ref}`def-doubling-map` and {prf:ref}`prop-properties-of-the-doubling-map`); the definition of
+It also contains the definition of the doubling map ({prf:ref}`def-doubling-map`); the facts that it doubles small distances and that every
+nonempty open set is mapped onto the circle by one of its iterates ({prf:ref}`prop-properties-of-the-doubling-map`); the definition of
 binary expansions on the circle, and the arcs that belong to finite words ({prf:ref}`def-binary-expansion-on-the-circle` and
 {prf:ref}`prop-cylinders-and-dyadic-arcs`); the description of the binary digits by the orbit of a point
 ({prf:ref}`prop-binary-digits-as-itineraries`); the isomorphism of the doubling map with the shift for the measure of a fair coin
@@ -53,6 +53,9 @@ The bijection $[0,1)\to\mathbb{T}$, $t\mapsto\pi(t)$, carries $D$ to the map $t\
 also called the doubling map. On the unit circle in the complex plane the doubling map is $z\mapsto z^2$
 ({prf:ref}`thm-circle-isomorphism`).
 
+The doubling map is far from injective, and it stretches the circle: as long as two different points are close to each other, every step
+doubles their distance.
+
 :::{prf:proposition} Preimages, expansion, and images of open sets
 :label: prop-properties-of-the-doubling-map
 
@@ -75,12 +78,15 @@ $2^nd(u,v)=d(D^n(u),D^n(v))\leq\frac14$ for all $n$, and so $u=v$.
 $D^n(W)\supseteq\pi([2^na,2^na+1])=\mathbb{T}$.
 :::
 
-By {prf:ref}`prop-properties-of-the-doubling-map`(3), for all nonempty open sets $W$ and $W'$ there is $n$ with
+By {prf:ref}`prop-properties-of-the-doubling-map`(3), for all nonempty open sets $W,W'\subseteq\mathbb{T}$ there is $n\in\mathbb{N}$ with
 $D^n(W)\cap W'\neq\varnothing$. So the action of the monoid $\mathbb{N}$ by the powers of $D$ is topologically transitive
 ({prf:ref}`def-minimal-action`). It is not minimal, because $\{0\}$ is invariant.
 
 (sec-dm-expansions)=
 ## Binary expansions
+
+A sequence of zeros and ones is the binary expansion of a number between $0$ and $1$, and this number is the angle of a point of the circle
+in full turns. In this way every sequence describes a point.
 
 :::{prf:definition} Binary expansion on the circle
 :label: def-binary-expansion-on-the-circle
@@ -112,7 +118,7 @@ $$
 and $x_0$ is an integer. So $D(\gamma(x))=\gamma(\sigma x)$. The last claim follows by induction.
 :::
 
-A finite word fixes the first digits of an expansion. The points with these first digits form an arc.
+A finite word prescribes the first digits of an expansion. The points that have an expansion with these first digits form an arc.
 
 :::{prf:proposition} Cylinders and dyadic arcs
 :label: prop-cylinders-and-dyadic-arcs
@@ -132,6 +138,9 @@ $s(x)$ runs through $[0,1]$ by {prf:ref}`lem-binary-expansions`.
 integer. Since $0<t<1$, they are equal. Let $w'$ be the word $x_0\cdots x_{n-1}$. By (1) the number $s(x)$ lies between $\frac{k_{w'}}{2^n}$
 and $\frac{k_{w'}+1}{2^n}$. So $k_{w'}=k_w$, and $w'=w$.
 :::
+
+The map $\gamma$ is not injective. For example, $0111\cdots$ and $1000\cdots$ are both binary expansions of the point $\pi(\frac12)$. Up to
+common first digits, and apart from the expansions $000\cdots$ and $111\cdots$ of the point $0$, there are no other coincidences.
 
 :::{prf:theorem} Points with two binary expansions
 :label: thm-points-with-two-binary-expansions
@@ -167,7 +176,7 @@ $Y$, which is continuous. The space $\{0,1\}^{\mathbb{N}}$ is compact ({prf:ref}
 $Y$. So the inverse of the bijection is continuous.
 :::
 
-The digits of a point can be read off from its orbit: they say on which half of the circle the points $u,D(u),D^2(u),\dots$ lie.
+The digits of a point $u$ can be read off from its orbit. They tell on which half of the circle the points $u,D(u),D^2(u),\dots$ lie.
 
 :::{prf:proposition} Binary digits and the orbit
 :label: prop-binary-digits-as-itineraries
@@ -188,7 +197,8 @@ $\lfloor2^{n+1}t\rfloor=2\lfloor2^nt\rfloor+\lfloor2r\rfloor$.
 (2) Let $u=\pi(t)$ with $0\leq t<1$. By (1) we have
 
 $$
-\sum_{n=0}^{N-1}\iota(u)_n\,2^{-n-1}=\sum_{n=0}^{N-1}\bigl(2^{-n-1}\lfloor2^{n+1}t\rfloor-2^{-n}\lfloor2^nt\rfloor\bigr)=2^{-N}\lfloor2^Nt\rfloor .
+\sum_{n=0}^{N-1}\iota(u)_n\,2^{-n-1}
+=\sum_{n=0}^{N-1}\bigl(2^{-n-1}\lfloor2^{n+1}t\rfloor-2^{-n}\lfloor2^nt\rfloor\bigr)=2^{-N}\lfloor2^Nt\rfloor .
 $$
 
 This converges to $t$ for $N\to\infty$, and so $s(\iota(u))=t$. The second formula holds because $D^n(D(u))=D^{n+1}(u)$.
@@ -208,6 +218,9 @@ which begins the numbering with $1$.
 
 (sec-dm-orbits)=
 ## Orbits
+
+The orbits of a rotation of the circle are all alike. The doubling map has finite orbits of every length, dense orbits, and orbits that are
+neither finite nor dense. All these orbits are described by their sequences of digits.
 
 :::{prf:theorem} Periodic points of the doubling map
 :label: thm-periodic-points-of-the-doubling-map
@@ -265,18 +278,18 @@ of the set of these points is a null set. It contains no nonempty open set, beca
 $\lambda(A_w)=2^{-n}$ for a word $w$ of length $n$. So the points with a dense forward orbit form a dense set.
 :::
 
-Almost every point has even more than a dense orbit. By Borel's theorem ({prf:ref}`thm-borel-normal-numbers`), for almost every point the
-relative frequency with which its orbit visits $\gamma([w])$ is $2^{-n}$ for every word $w$ of length $n$. On the other hand, uncountably
-many forward orbits of the doubling map are neither finite nor dense ({prf:ref}`ex-doubling-map`(3)). This is different for the rotations of
-the circle, for which every forward orbit is finite or dense ({prf:ref}`thm-dense-or-finite-orbits`).
+For almost every point more is true. By Borel's theorem ({prf:ref}`thm-borel-normal-numbers`), for almost every point the relative frequency
+with which its orbit visits $\gamma([w])$ is $2^{-n}$ for every word $w$ of length $n$. On the other hand, there are uncountably many points
+whose forward orbits are neither finite nor dense ({prf:ref}`ex-doubling-map`(3)). This cannot occur for a rotation of the circle, for which
+every forward orbit is finite or dense ({prf:ref}`thm-dense-or-finite-orbits`).
 
 (sec-dm-measures)=
 ## Invariant measures
 
 For $p\in[0,1]$ let $\beta_p$ be the product measure on $\{0,1\}^{\mathbb{N}}$ of {prf:ref}`ex-infinite-coin-tossing`. Its coordinates are
-independent, and each of them is $1$ with the probability $p$. So $\beta_{1/2}$ describes the tosses of a fair coin. The measure $\beta_p$
-is defined on the Borel sets of $\{0,1\}^{\mathbb{N}}$ ({prf:ref}`prop-borel-sets-of-products`(2)), and so continuous maps on this space are
-measurable.
+independent, and each of them is $1$ with the probability $p$. So $\beta_p$ describes the tosses of a coin, which is fair for $p=\frac12$
+and biased for all other $p$. The measure $\beta_p$ is defined on the Borel sets of $\{0,1\}^{\mathbb{N}}$
+({prf:ref}`prop-borel-sets-of-products`(2)), and so continuous maps on this space are measurable.
 
 :::{prf:theorem} Fair digits give the Haar measure
 :label: thm-binary-expansion-and-haar-measure
@@ -290,6 +303,9 @@ The image of $\beta_{1/2}$ under $s$ is Lebesgue measure on $[0,1]$ by {prf:ref}
 $\lambda$ by {prf:ref}`prop-integrals-of-periodic-functions`(3), because the point $0$ is a null set. Since $\gamma=\pi\circ s$, the claim
 follows from {prf:ref}`prop-image-measures`(1).
 :::
+
+By {prf:ref}`thm-points-with-two-binary-expansions` the map $\gamma$ is a bijection after two countable sets are removed. For the measures
+$\beta_{1/2}$ and $\lambda$ these sets are negligible.
 
 :::{prf:corollary} The doubling map and the shift for a fair coin
 :label: cor-doubling-map-and-bernoulli-shift
@@ -307,8 +323,8 @@ complements are countable. Every point is a null set for $\beta_{1/2}$ and for $
 {prf:ref}`thm-lebesgue-measure`(1). So $X$ and $Y$ are Borel sets of measure $1$.
 :::
 
-So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. Biased coins give other
-invariant measures of the doubling map.
+So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. The Haar measure is not
+the only invariant probability measure of the doubling map that is strictly positive and has no point masses. Biased coins give others.
 
 :::{prf:proposition} Invariant measures from biased coins
 :label: prop-invariant-measures-of-the-doubling-map
@@ -325,7 +341,7 @@ For $p\in[0,1]$ let $\mu_p$ be the image of $\beta_p$ under $\gamma$.
 (1) The shift preserves $\beta_p$ by {prf:ref}`prop-rules-for-infinite-products`(2). So $D$ preserves $\mu_p$ by
 {prf:ref}`thm-binary-expansion-semiconjugacy` and {prf:ref}`prop-images-of-invariant-measures`. We have $\mu_{1/2}=\lambda$ by
 {prf:ref}`thm-binary-expansion-and-haar-measure`. The measures $\beta_0$ and $\beta_1$ are the point masses at $0^\infty$ and at $1^\infty$,
-and $\gamma(0^\infty)=\gamma(1^\infty)=0$.
+and $\gamma(0^\infty)=\gamma(1^\infty)=0$. So their images are $\delta_0$ ({prf:ref}`prop-image-measures`(2)).
 
 (2) A point has at most two preimages under $\gamma$ ({prf:ref}`thm-points-with-two-binary-expansions`(2)), and points are null sets of
 $\beta_p$ by {prf:ref}`ex-infinite-coin-tossing`(1). A nonempty open set $W\subseteq\mathbb{T}$ contains $\gamma([w])$ for some word $w$, by
@@ -390,39 +406,48 @@ So $\gamma(S)$ does not meet the open set $\pi((\frac23,1))$. A forward orbit th
 {prf:ref}`thm-periodic-points-of-the-doubling-map`(3) only countably many points of $\mathbb{T}$ have a finite forward orbit.
 :::
 
-All results of this page have counterparts for the maps $u\mapsto bu$ with an integer $b\geq2$ and for the expansions in the base $b$, with
-the same proofs. The sequences then have the letters $0,\dots,b-1$, the points with two expansions are the classes of the fractions
-$\frac k{b^n}$, and there are $b^n-1$ periodic points of period $n$.
+The results of this page have counterparts for the maps $u\mapsto bu$ with an integer $b\geq2$ and for the expansions in the base $b$, and
+the proofs are the same. The sequences then have the letters $0,\dots,b-1$, the points with two expansions are the classes of the fractions
+$\frac k{b^n}$, and there are $b^n-1$ periodic points of period $n$ for every $n\geq1$.
 
 % history
 
-Kuipers and Niederreiter name Borel's paper of 1909 {cite:p}`Borel1909` as the origin of the notion of a normal number, that is, of a number
-in whose expansion all words of the same length have the same relative frequency (p. 74 of {cite}`KuipersNiederreiter1974`). They write that
-the connection of normal numbers with ergodic theory was first pointed out by Riesz (p. 75 of {cite}`KuipersNiederreiter1974`). In Halmos's
-survey of 1949 the map $x\mapsto2x$ modulo $1$ is the example of a measure-preserving map that is not injective (p. 1017 of
-{cite}`Halmos1949`). Walters derives Borel's theorem for the binary digits from the ergodic theorem for this map (Theorem 1.15, p. 35 of
-{cite}`Walters1982`). The same book uses the map to motivate the definition of an isomorphism of measure-preserving maps: the shift for a
-fair coin and the map $x\mapsto2x$ modulo $1$ correspond to each other after sets of measure zero are removed (Section 2.2, pp. 57–58 of
-{cite}`Walters1982`). This is {prf:ref}`cor-doubling-map-and-bernoulli-shift`.
+In 1909 Borel studied the expansions $\sum_{n\geq1}b_nq^{-n}$ of the numbers between $0$ and $1$ in a base $q$ under two hypotheses: the
+digits are independent, and each of them takes each of its $q$ values with the probability $\frac1q$. The paper notes that these hypotheses
+are together equivalent to a single one: for every interval, the probability that the number lies in it is equal to its length (no. 8, p.
+258 of {cite}`Borel1909`). For $q=2$ this is {prf:ref}`thm-binary-expansion-and-haar-measure`. The same paper introduces the normal numbers,
+for which all words of the same length have the same relative frequency in the expansion, and states that a number is normal with the
+probability $1$ (nos. 10–13, pp. 259–261 of {cite}`Borel1909`).
+
+In two lectures that were published in 1944 Riesz reads Borel's theorem on the decimal digits as a statement on the map that deletes the
+first digit after the point. This map is not injective, because every point has ten preimages, and it was the reason for Riesz to state the
+ergodic theorem without the hypothesis that the map is bijective (pp. 223–224 of {cite}`Riesz1944Ergodique`). Kuipers and Niederreiter
+regard this as the first mention of the connection between normal numbers and ergodic theory (p. 75 of {cite}`KuipersNiederreiter1974`). In
+Halmos's survey of 1949 the map $x\mapsto2x$ modulo $1$ is the example of a measure-preserving map that is not injective (p. 1017 of
+{cite}`Halmos1949`). Walters's book of 1982 derives Borel's theorem for the single binary digits from the ergodic theorem for this map
+(Theorem 1.15, pp. 35–36 of {cite}`Walters1982`). It also uses the map to motivate the definition of an isomorphism of measure-preserving
+maps: the shift for a fair coin and the map $x\mapsto2x$ modulo $1$ correspond to each other by a bijection after sets of measure zero are
+removed (Section 2.2, pp. 57–58 of {cite}`Walters1982`). This is {prf:ref}`cor-doubling-map-and-bernoulli-shift`, apart from the continuity
+of the inverse map.
 
 Rényi considered in 1957 general expansions of real numbers and the maps that delete their first digit. For an integer $q\geq2$ the map
 $x\mapsto qx$ modulo $1$ preserves Lebesgue measure, and Rényi obtains Borel's theorem on normal numbers as a special case of an ergodic
 theorem for such maps (Section 3, Example 1, p. 487 of {cite}`Renyi1957`). For a number $\beta>1$ that is not an integer the map
 $x\mapsto\beta x$ modulo $1$ preserves a measure that is equivalent to Lebesgue measure (Theorem 2, pp. 489–490 of {cite}`Renyi1957`). Parry
-determined this measure explicitly in 1960, up to a constant factor (Theorem 2, p. 404 of {cite}`Parry1960`).
+determined this measure explicitly in 1960, up to a constant factor (p. 402 and Theorem 2, p. 404 of {cite}`Parry1960`).
 
 Furstenberg pointed out in 1967 that the map $z\mapsto z^2$ of the unit circle has uncountably many minimal closed invariant sets, and that
 binary expansions reduce their study to that of the minimal sets of the shift (pp. 1–2 of {cite}`Furstenberg1967`). In the same paper it is
 proved that a multiplicative semigroup of positive integers has only dense orbits at the irrational points of the circle if it is not
-contained in the set of the powers of one integer. An example is the semigroup generated by $2$ and $3$ (Theorem IV.1, p. 48 of
+contained in the set of the powers of one integer. An example is the semigroup of the numbers $2^m3^n$ (Theorem IV.1, p. 48 of
 {cite}`Furstenberg1967`).
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the sum $s(x)$ is `Real.ofDigits`, for digits in any base,
-in `Mathlib/Analysis/Real/OfDigits.lean`. This file also shows that the digits of a number in $[0,1)$ give the number back. Tau Ceti defines
-the map $\gamma$ in `TauCeti/Dynamics/Circle/BinaryExpansion.lean` and proves there that it is continuous and surjective and carries the
-shift to the doubling map. The file `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean` contains
+in `Mathlib/Analysis/Real/OfDigits.lean` (by Vasilii Nesterov). This file also shows that the digits of a number in $[0,1)$ give the number
+back. Tau Ceti defines the map $\gamma$ in `TauCeti/Dynamics/Circle/BinaryExpansion.lean` and proves there that it is continuous and
+surjective and carries the shift to the doubling map. The file `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean` contains
 {prf:ref}`thm-binary-expansion-and-haar-measure`, with a proof by Fourier coefficients, and the statement that the doubling map with the
 Haar measure is a factor of the shift for a fair coin (both files by the Tau Ceti contributors). The description of the points with two
 expansions ({prf:ref}`thm-points-with-two-binary-expansions`), the periodic points ({prf:ref}`thm-periodic-points-of-the-doubling-map`), the
