@@ -22,8 +22,8 @@ This page contains the following statements.
 \item Example~\ref{ex:special-epimorphisms} describes these classes in categories of sets, rings, topological spaces, and small categories.
 \end{itemize}
 
-Regular epimorphisms are defined in Definition~\ref{def:regular-category}. Every notion for epimorphisms has a dual for monomorphisms, and each result below has a dual,
-which is stated only when it is used later.
+Regular epimorphisms are defined in Definition~\ref{def:regular-category}. Every notion for epimorphisms has a dual for monomorphisms. Each result below also has a dual,
+and some of these duals are stated explicitly.
 
 \begin{definition}[Strong and extremal epimorphisms]\label{def:strong-epimorphism}
 \uses{def:special-morphisms, def:special-limits, def:opposite-category, def:regular-category}
@@ -59,13 +59,13 @@ $(f_i)_i$, there is a unique morphism $e\colon B\to Z$ with $ef_i=e_i$ for all $
 \emph{effective epimorphism} if the family with the single member $f$ is effective epimorphic.
 \end{definition}
 
-An effective epimorphism is an epimorphism. Indeed, if $hf=kf$, then $hf$ is compatible with $f$, and the uniqueness in the definition gives $h=k$.
+An effective epimorphism is an epimorphism, as the proof of the next proposition shows.
 Effective epimorphisms and effective epimorphic families are also called \emph{strict}, and the word effective is then used only if the fibre
 products $A_i\times_BA_j$ exist.
 
 \begin{proposition}[Comparison of classes of epimorphisms]\label{prop:epimorphism-hierarchy}
 \uses{def:strong-epimorphism, def:effective-epimorphism, def:regular-category, def:special-morphisms}
-\origin{\cite[Propositions~4.3.3 and~4.3.6]{Borceux1994Vol1}; \cite[Propositions~7.66 and~7.75]{AdamekHerrlichStrecker2006}}
+\origin{\cite[Propositions~4.3.3 and~4.3.6]{Borceux1994Vol1}; \cite[Propositions~7.66 and~7.75 and Remark~7.76]{AdamekHerrlichStrecker2006}; \cite[D\'efinition~2.2]{Grothendieck1960Descent}}
 In every category the following statements hold.
 \begin{enumerate}
 \item Every split epimorphism is a regular epimorphism.
@@ -84,7 +84,7 @@ as $h=(hs)r$, in a unique way because $r$ is an epimorphism. So $r$ is the coequ
 Let $f\colon A\to B$ be the coequaliser of $a,b\colon R\to A$, and let $e\colon A\to Z$ be compatible with $f$. Since $fa=fb$, also $ea=eb$. So $e$ factors
 uniquely through $f$, and $f$ is an effective epimorphism.
 
-Let $f\colon A\to B$ be an effective epimorphism and let $zu=vf$ with $z$ a monomorphism. If $fg=fh$, then $zug=vfg=vfh=zuh$, and hence
+Let $f\colon A\to B$ be an effective epimorphism. If $hf=kf$, then $hf$ is compatible with $f$, and the uniqueness in the definition gives $h=k$. So $f$ is an epimorphism. Let $zu=vf$ with $z$ a monomorphism. If $fg=fh$, then $zug=vfg=vfh=zuh$, and hence
 $ug=uh$. So $u$ is compatible with $f$, and there is $w$ with $wf=u$. Then $zwf=zu=vf$, and hence $zw=v$ because $f$ is an epimorphism. So
 $f$ is strong.
 
@@ -96,7 +96,7 @@ If $f\colon A\to B$ is a monomorphism and an extremal epimorphism, then the fact
 
 \begin{theorem}[Regular epimorphisms and kernel pairs]\label{thm:regular-effective}
 \uses{def:regular-category, def:effective-epimorphism, def:special-limits}
-\origin{\cite[Proposition~5.1.5]{KashiwaraSchapira2006}; \cite[Section~2.1, p.~89]{Borceux1994Vol2}; \cite[D\'efinition~2.2]{Grothendieck1960Descent}}
+\origin{\cite[Proposition~5.1.5]{KashiwaraSchapira2006}; \cite[Proposition~2.5.7]{Borceux1994Vol1} and \cite[Section~2.1, p.~89]{Borceux1994Vol2}; \cite[D\'efinition~2.2]{Grothendieck1960Descent}}
 Let $f\colon A\to B$ be a morphism with a kernel pair $p,q\colon A\times_BA\to A$. The following conditions are equivalent.
 \begin{enumerate}
 \item The morphism $f$ is a regular epimorphism.
@@ -106,7 +106,7 @@ Let $f\colon A\to B$ be a morphism with a kernel pair $p,q\colon A\times_BA\to A
 \end{theorem}
 
 \begin{proof}
-\uses{prop:epimorphism-hierarchy, def:effective-epimorphism, def:special-limits}
+\uses{prop:epimorphism-hierarchy, def:effective-epimorphism, def:special-limits, def:regular-category}
 The first condition implies the second by Proposition~\ref{prop:epimorphism-hierarchy}, and the third implies the first by definition. Let $f$ be an
 effective epimorphism, and let $e\colon A\to Z$ satisfy $ep=eq$. If $g,h\colon T\to A$ satisfy $fg=fh$, then there is $t\colon T\to A\times_BA$ with $g=pt$ and $h=qt$. So
 $eg=ept=eqt=eh$. Therefore $e$ is compatible with $f$, and it factors uniquely through $f$. Since $fp=fq$, this shows that $f$ is the coequaliser of $p$ and $q$.
@@ -228,8 +228,8 @@ Proposition~\ref{prop:epimorphism-hierarchy}, and regular monomorphisms are extr
 \end{proof}
 
 \begin{example}[Special epimorphisms in some categories]\label{ex:special-epimorphisms}
-\uses{def:strong-epimorphism, def:effective-epimorphism, def:balanced-category, prop:epimorphism-hierarchy, prop:strong-extremal, thm:abelian-properties}
-\source{\cite[Examples~4.3.10.a, 4.3.10.b, 4.3.10.c, and~4.5.17.h]{Borceux1994Vol1}}
+\uses{def:strong-epimorphism, def:effective-epimorphism, def:regular-category, def:balanced-category, prop:epimorphism-hierarchy, thm:regular-effective, prop:strong-extremal, thm:abelian-properties}
+\source{\cite[Examples~1.8.5.b, 1.8.5.f, 4.3.10.a, 4.3.10.b, 4.3.10.c, and~4.5.17.h]{Borceux1994Vol1}}
 \begin{enumerate}
 \item In the category of sets every epimorphism $f\colon A\to B$ is surjective and is the quotient map for the relation $f(a)=f(a')$. So it is a regular
   epimorphism. Every monomorphism $f\colon A\to B$ is regular as well: it is the equaliser of the characteristic function of $f(A)$ and the constant function with value $1$ from
@@ -244,7 +244,7 @@ Proposition~\ref{prop:epimorphism-hierarchy}, and regular monomorphisms are extr
 \item In the category of small categories there are strong epimorphisms that are not regular. Let $\mathcal E$ have one object and the two morphisms $1$ and $e$, with $ee=e$. Let
   $\mathcal A$ be the disjoint union of two categories $x_0\to y_0$ and $x_1\to y_1$, each with one morphism that is not an identity, and let $Q\colon\mathcal A\to\mathcal E$ send $x_0\to y_0$ to $1$ and
   $x_1\to y_1$ to $e$. A monomorphism of small categories is injective on objects and on morphisms. If $Q$ factors through a monomorphism $M$ with codomain $\mathcal E$, then $M$
-  is bijective on objects and morphisms, and hence an isomorphism. As this category has all limits, $Q$ is a strong epimorphism by Proposition~\ref{prop:strong-extremal}. The coequaliser of the kernel pair of $Q$ identifies
+  is bijective on objects and morphisms, because $Q$ is surjective on them, and hence $M$ is an isomorphism. As this category has all limits, $Q$ is a strong epimorphism by Proposition~\ref{prop:strong-extremal}. The coequaliser of the kernel pair of $Q$ identifies
   all the objects of $\mathcal A$, sends $x_0\to y_0$ to an identity, and imposes no relation on the image $n$ of $x_1\to y_1$. So it is the category with one object and the morphisms $1,n,n^2,\dots$, and not
   $\mathcal E$. By Theorem~\ref{thm:regular-effective}, $Q$ is not regular.
 \end{enumerate}
@@ -257,13 +257,13 @@ coequaliser is a strict epimorphism, and that a strict epimorphism that is a mon
 strict family effective if the fibre products exist \cite[Expos\'e~I, 10.3]{ArtinGrothendieckVerdier1972}. Kashiwara and Schapira call the same morphisms strict and prove a version of
 Theorem~\ref{thm:regular-effective} in categories with finite limits and colimits \cite[Proposition~5.1.5 and Definition~5.1.6]{KashiwaraSchapira2006}.
 
-The definition of strong and extremal epimorphisms and the results on them follow Borceux \cite[Section~4.3]{Borceux1994Vol1}. Ad\'amek, Herrlich, and Strecker treat regular and extremal
-monomorphisms, which they use as the categorical form of embeddings, and characterise balanced categories by them \cite[Section~7]{AdamekHerrlichStrecker2006}. The relation between regular epimorphisms and kernel pairs is recalled in the second volume of his
-book \cite[Section~2.1, p.~89]{Borceux1994Vol2}.
+The definition of strong and extremal epimorphisms and the results on them follow Borceux \cite[Section~4.3]{Borceux1994Vol1}. The relation between regular epimorphisms and kernel pairs is in the first
+volume of the same book \cite[Proposition~2.5.7]{Borceux1994Vol1}, and the second volume recalls it \cite[Section~2.1, p.~89]{Borceux1994Vol2}. Ad\'amek, Herrlich, and Strecker treat regular and extremal
+monomorphisms, which correspond to embeddings in many categories, and characterise balanced categories by extremal monomorphisms \cite[Section~7]{AdamekHerrlichStrecker2006}.
 
 % formalisation-note
 
-In Mathlib, strong epimorphisms are defined by Markus Himmel in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean}, extremal epimorphisms by Joël Riou in
+In Mathlib, strong epimorphisms are defined by Julia Himmel in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean}, extremal epimorphisms by Joël Riou in
 \nolinkurl{Mathlib/CategoryTheory/ExtremalEpi.lean}, and regular epimorphisms by Kim Morrison and Bhavik Mehta in \nolinkurl{Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean}. Effective epimorphisms are defined by Adam Topaz in
-\nolinkurl{Mathlib/CategoryTheory/EffectiveEpi/Basic.lean}, and balanced categories by Markus Himmel in \nolinkurl{Mathlib/CategoryTheory/Balanced.lean}. The preservation of epimorphisms by left adjoints is in
+\nolinkurl{Mathlib/CategoryTheory/EffectiveEpi/Basic.lean}, and balanced categories by Julia Himmel in \nolinkurl{Mathlib/CategoryTheory/Balanced.lean}. The preservation of epimorphisms by left adjoints is in
 \nolinkurl{Mathlib/CategoryTheory/Functor/EpiMono.lean}. The links do not cover Example~\ref{ex:special-epimorphisms}.

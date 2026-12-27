@@ -58,7 +58,8 @@ equaliser and a coequaliser of $Fe$ and $1_{FX}$. The last statement holds becau
 Let $e\colon X\to X$ be an idempotent of a preadditive category $\mathcal C$.
 
 1. The morphism $1-e$ is an idempotent, and $e(1-e)=(1-e)e=0$.
-1. The idempotent $e$ splits if and only if $1-e$ has a kernel. So $\mathcal C$ is idempotent complete if and only if every idempotent of $\mathcal C$ has a kernel. In particular, every abelian category is idempotent complete.
+1. The idempotent $e$ splits if and only if $1-e$ has a kernel. So $\mathcal C$ is idempotent complete if and only if every idempotent of $\mathcal C$ has a kernel. In particular, every abelian category is idempotent complete. Here a kernel of a
+   morphism $f$ is an equaliser of $f$ and $0$, also if $\mathcal C$ has no zero object.
 1. If $(Y,i,r)$ is a splitting of $e$ and $(Z,j,s)$ is a splitting of $1-e$, then $X$ with the morphisms $i$, $j$, $r$, and $s$ is a biproduct of $Y$ and $Z$.
 :::
 
@@ -161,7 +162,7 @@ $P=(X,e)$. So $\Phi P$ and $Y$ are both objects of splittings of $\Phi Je=Ke$, a
 Let $\mathcal A$ be a small category and $\mathcal C$ a category.
 
 1. If $\mathcal C$ is idempotent complete, then so is the category of functors $\mathcal A\to\mathcal C$.
-1. Let $\varepsilon$ be an idempotent of a functor $F\colon\mathcal A\to\mathcal C$. Sending an object $a$ to $(Fa,\varepsilon_a)$ and a morphism $u\colon a\to b$ to $F(u)\varepsilon_a$ is a functor $\mathcal A\to\mathrm{Kar}(\mathcal C)$. This defines
+1. Let $\varepsilon$ be an idempotent of a functor $F\colon\mathcal A\to\mathcal C$. Sending an object $a$ to $(Fa,\varepsilon_a)$ and a morphism $u\colon a\to b$ to $F(u)\varepsilon_a$ is a functor $\mathcal A\to\mathrm{Kar}(\mathcal C)$. If a morphism $\varphi$ of the envelope goes to the natural transformation with the components $\varphi_a$, this defines
    a fully faithful functor from the Karoubi envelope of the category of functors $\mathcal A\to\mathcal C$ to the category of functors $\mathcal A\to\mathrm{Kar}(\mathcal C)$.
 :::
 
@@ -169,8 +170,8 @@ Let $\mathcal A$ be a small category and $\mathcal C$ a category.
 Let $\varepsilon$ be an idempotent of $F\colon\mathcal A\to\mathcal C$. If $\mathcal C$ is idempotent complete, then $\varepsilon_a$ and $1_{Fa}$ have an equaliser for every $a$, by {prf:ref}`prop-split-idempotent`. So $\varepsilon$ and $1_F$ have an equaliser by
 {prf:ref}`prop-limits-functor-categories`, and $\varepsilon$ splits by {prf:ref}`prop-split-idempotent`.
 
-For the second part, naturality of $\varepsilon$ gives $F(u)\varepsilon_a=\varepsilon_bF(u)=\varepsilon_bF(u)\varepsilon_a$, so $F(u)\varepsilon_a$ is a morphism $(Fa,\varepsilon_a)\to(Fb,\varepsilon_b)$. It is $\varepsilon_a$, an identity, for $u=1_a$, and for $v\colon b\to c$ we have
-$F(v)\varepsilon_bF(u)\varepsilon_a=F(vu)\varepsilon_a$. So this is a functor. Let $\delta$ be an idempotent of $G\colon\mathcal A\to\mathcal C$. A morphism $\varphi\colon(F,\varepsilon)\to(G,\delta)$ of the envelope is a natural transformation
+For the second part, naturality of $\varepsilon$ gives $F(u)\varepsilon_a=\varepsilon_bF(u)=\varepsilon_bF(u)\varepsilon_a$, so $F(u)\varepsilon_a$ is a morphism $(Fa,\varepsilon_a)\to(Fb,\varepsilon_b)$. It is $\varepsilon_a$, an identity, for $u=1_a$, and
+$F(v)\varepsilon_bF(u)\varepsilon_a=F(vu)\varepsilon_a$ for $v\colon b\to c$. So this is a functor. Let $\delta$ be an idempotent of $G\colon\mathcal A\to\mathcal C$. A morphism $\varphi\colon(F,\varepsilon)\to(G,\delta)$ of the envelope is a natural transformation
 $\varphi\colon F\to G$ with $\delta\varphi\varepsilon=\varphi$. Its components are morphisms $\varphi_a\colon(Fa,\varepsilon_a)\to(Ga,\delta_a)$ of $\mathrm{Kar}(\mathcal C)$. A family of such morphisms satisfies $\varphi_bF(u)\varepsilon_a=\varphi_b\varepsilon_bF(u)=\varphi_bF(u)$ and
 $G(u)\delta_a\varphi_a=G(u)\varphi_a$. So it is natural for the functors to $\mathrm{Kar}(\mathcal C)$ if and only if it is natural as a family of morphisms $Fa\to Ga$. This proves that the functor is fully faithful.
 :::
@@ -186,7 +187,7 @@ Let $\mathcal C$ be an additive category.
 
 :::{prf:proof}
 The morphisms $f\colon X\to X'$ with $e'fe=f$ form a subgroup of the group of all morphisms $X\to X'$, and composition is bilinear. The object $(0,0)$ is a zero object. Let $s,s'$ and $p,p'$ be the injections and projections of the biproduct $X\oplus X'$ in
-$\mathcal C$, and let $d=e\oplus e'=sep+s'e'p'$. Then $dse=se$ and $epd=ep$, so $se\colon(X,e)\to(X\oplus X',d)$ and $ep\colon(X\oplus X',d)\to(X,e)$ are morphisms, and so are $s'e'$ and $e'p'$. They satisfy $(ep)(se)=e$, $(e'p')(s'e')=e'$, $(ep)(s'e')=0$, $(e'p')(se)=0$, and
+$\mathcal C$, and let $d=e\oplus e'=sep+s'e'p'$. Since $ps=1$, $p's'=1$, $ps'=0$, and $p's=0$, one has $dd=d$. Moreover $dse=se$ and $epd=ep$, so $se\colon(X,e)\to(X\oplus X',d)$ and $ep\colon(X\oplus X',d)\to(X,e)$ are morphisms, and so are $s'e'$ and $e'p'$. They satisfy $(ep)(se)=e$, $(e'p')(s'e')=e'$, $(ep)(s'e')=0$, $(e'p')(se)=0$, and
 $(se)(ep)+(s'e')(e'p')=d$. As $e$, $e'$, and $d$ are the identities of the three objects, these are the equations of a biproduct. The functor $J$ is additive by definition.
 
 The idempotents $Je$ and $J(1-e)=1-Je$ of $JX$ have splittings with the objects $(X,e)$ and $(X,1-e)$ by {prf:ref}`thm-karoubi-envelope`. So the second part follows from {prf:ref}`prop-idempotents-additive`.
@@ -198,7 +199,7 @@ The idempotents $Je$ and $J(1-e)=1-Je$ of $JX$ have splittings with the objects 
 1. Let $R$ be a ring. The category of finitely generated projective left $R$-modules is idempotent complete, since a direct summand of such a module is of the same kind, and each of its objects is a direct summand of a free module $R^n$. By
    {prf:ref}`cor-karoubi-characterisation`, it is equivalent to the Karoubi envelope of the category of free left $R$-modules of finite rank.
 1. Let $R=\mathbb Z/6$. Multiplication by $3$ is an idempotent of $R$, because $9=3$ in $R$. Its image has two elements, and a free module of rank $n$ has $6^n$ elements. So this idempotent does not split in the category of free $R$-modules of finite rank.
-1. Let $\mathcal C$ have one object $X$ and the two morphisms $1$ and $e$, with $ee=e$. Its Karoubi envelope has the two objects $(X,1)$ and $(X,e)$, and $(X,e)$ is a retract of $(X,1)$. By {prf:ref}`thm-karoubi-universal`, a functor from this category to an idempotent complete category is, up to
+1. Let $\mathcal C$ have one object $X$ and the two morphisms $1$ and $e$, with $ee=e$. Its Karoubi envelope has the two objects $(X,1)$ and $(X,e)$, and $(X,e)$ is a retract of $(X,1)$. By {prf:ref}`thm-karoubi-universal`, a functor from the envelope to an idempotent complete category is, up to
    isomorphism, an object with an idempotent.
 1. A category with equalisers, or with coequalisers, is idempotent complete by {prf:ref}`prop-split-idempotent`.
 :::
@@ -206,10 +207,12 @@ The idempotents $Je$ and $J(1-e)=1-Je$ of $JX$ have splittings with the objects 
 % history
 
 Karoubi called an additive category pseudo-abelian if every idempotent has a kernel, and constructed the pseudo-abelian category associated with an additive category in his work on $K$-theory (Définition 1.2.1 and Lemme 1.2.2 of {cite}`Karoubi1968`). His
-morphisms are equivalence classes of morphisms that commute with the idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with {prf:ref}`def-karoubi-envelope`. The seminar SGA 4 gave the universal property for arbitrary categories
-and the name Karoubi envelope (Exposé I, Exercice 8.7.8 of {cite}`ArtinGrothendieckVerdier1972`).
+morphisms are equivalence classes of morphisms that commute with the idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with {prf:ref}`def-karoubi-envelope`. The seminar SGA 4 introduced the name
+Karoubi envelope, constructed the envelope of an arbitrary category by the morphisms with $e'fe=f$, and gave its universal property (Exposé I, Exercice 8.7.8, and Exposé IV, Exercice 7.5 of {cite}`ArtinGrothendieckVerdier1972`). Mitchell credits the
+idempotent completion to Freyd (Section 1 of {cite}`Mitchell1972`). Bühler works out the additive case and extends it to exact categories (Section 6 of {cite}`Buhler2010`), and Kashiwara and Schapira treat the decomposition given by an idempotent in an exercise
+(Exercise 8.5 of {cite}`KashiwaraSchapira2006`).
 
-Borceux proves the characterisation of split idempotents, and constructs the envelope of a small category as a category of presheaves (Section 6.5 of {cite}`Borceux1994Vol1`). There an idempotent complete category is called Cauchy complete.
+Borceux proves the characterisation of split idempotents, and constructs the envelope of a small category as a full subcategory of the category of presheaves (Section 6.5 of {cite}`Borceux1994Vol1`). There an idempotent complete category is called Cauchy complete.
 
 % formalisation-note
 

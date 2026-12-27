@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17442 | 5245 | 0 | 22687 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17445 | 5245 | 0 | 22690 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1739,6 +1739,7 @@ group.
 | `CategoryTheory.NatTrans.isIso_iff_isIso_app` | Mathlib | lemma | `Mathlib/CategoryTheory/NatIso.lean`, line 221 | `def:functor-category` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.IsCodetecting` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 97 | `def:separating-family` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.IsCoseparating` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 82 | `cor:saft-cocomplete`, `def:separating-family`, `thm:special-adjoint-functor` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 191 | `prop:separating-adjoint` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.IsDetecting` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 89 | `def:separating-family` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 232 | `prop:detecting-separating` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.IsDetecting.isSeparating` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 202 | `prop:detecting-separating` | Mathlib |  |
@@ -1912,12 +1913,14 @@ group.
 | `CategoryTheory.Subobject.existsPullbackAdj` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 756 | `thm:subobject-images` | Mathlib |  |
 | `CategoryTheory.Subobject.exists_comp` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 772 | `thm:subobject-images` | Mathlib |  |
 | `CategoryTheory.Subobject.exists_iso_map` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 740 | `thm:subobject-images` | Mathlib |  |
+| `CategoryTheory.Subobject.factors_of_le` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/FactorThru.lean`, line 101 | `prop:subobject-order` | Mathlib |  |
 | `CategoryTheory.Subobject.functor` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 332 | `prop:subobject-pullback` | Mathlib |  |
 | `CategoryTheory.Subobject.inf_eq_map_pullback` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 449 | `prop:subobject-pullback` | Mathlib |  |
 | `CategoryTheory.Subobject.inf_factors` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 385 | `prop:subobject-pullback` | Mathlib |  |
 | `CategoryTheory.Subobject.inf_pullback` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 467 | `prop:subobject-pullback` | Mathlib |  |
 | `CategoryTheory.Subobject.isIso_iff_mk_eq_top` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 234 | `prop:subobject-order` | Mathlib |  |
 | `CategoryTheory.Subobject.isoOfMkEqMk` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 439 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.le_of_factors` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/FactorThru.lean`, line 161 | `prop:subobject-order` | Mathlib |  |
 | `CategoryTheory.Subobject.le_sInf` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 648 | `prop:subobject-lattice` | Mathlib |  |
 | `CategoryTheory.Subobject.le_sSup` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 679 | `prop:subobject-lattice` | Mathlib |  |
 | `CategoryTheory.Subobject.mapPullbackAdj` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 692 | `prop:subobject-pullback` | Mathlib |  |

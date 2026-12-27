@@ -13161,6 +13161,14 @@
    "start": 79,
    "kind": "def"
   },
+  "CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 191,
+   "end": 198,
+   "start": 191,
+   "kind": "lemma"
+  },
   "CategoryTheory.ObjectProperty.IsDetecting": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -14596,6 +14604,14 @@
    "start": 738,
    "kind": "theorem"
   },
+  "CategoryTheory.Subobject.factors_of_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 101,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
+  },
   "CategoryTheory.Subobject.functor": {
    "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
    "module": "Mathlib.CategoryTheory.Subobject.Lattice",
@@ -14643,6 +14659,14 @@
    "end": 442,
    "start": 437,
    "kind": "def"
+  },
+  "CategoryTheory.Subobject.le_of_factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 161,
+   "end": 162,
+   "start": 161,
+   "kind": "theorem"
   },
   "CategoryTheory.Subobject.le_sInf": {
    "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",

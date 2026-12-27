@@ -2237,12 +2237,14 @@ def:subobject:
     checked: 2026-12-27
 
 prop:subobject-order:
-  - decl: [CategoryTheory.Subobject.mk_eq_mk_of_comm, CategoryTheory.Subobject.isoOfMkEqMk, CategoryTheory.Subobject.isIso_iff_mk_eq_top, CategoryTheory.Subobject.subobjectOrderIso]
+  - decl: [CategoryTheory.Subobject.mk_eq_mk_of_comm, CategoryTheory.Subobject.isoOfMkEqMk, CategoryTheory.Subobject.isIso_iff_mk_eq_top, CategoryTheory.Subobject.subobjectOrderIso, CategoryTheory.Subobject.factors_of_le, CategoryTheory.Subobject.le_of_factors]
     match: same
     note: >-
       The first two declarations are the two directions of (1), and the
-      third is (2). The last is the isomorphism of ordered sets of (3),
-      with the subobjects below a given one as an interval.
+      third is (2). The fourth is the isomorphism of ordered sets of (3),
+      with the subobjects below a given one as an interval. The last two
+      are the two directions of (4), where the condition is needed only
+      for the inclusion of the smaller subobject.
     checked: 2026-12-27
 
 prop:subobject-pullback:
@@ -2378,11 +2380,11 @@ thm:coseparating-initial:
     checked: 2026-12-27
 
 prop:separating-adjoint:
-  - decl: [CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint]
-    match: partial
+  - decl: [CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint, CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint]
+    match: same
     note: >-
-      The declaration is (1), and strictMap is the class of the objects
-      FS. Part (2), on detecting classes, is not stated.
+      The two declarations are (1) and (2). Here strictMap is the class of
+      the images of the objects under the functor.
     checked: 2026-12-27
 
 def:split-idempotent:

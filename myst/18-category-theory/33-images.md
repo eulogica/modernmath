@@ -89,7 +89,7 @@ For the second part, $m'(e'a)=(bm)e$, where $e$ is a strong epimorphism and $m'$
 
 For the first part, let $(m,e)$ be a strong epi–mono factorisation of $f\colon A\to B$ and let $(m',e')$ be a mono factorisation of $f$. As $m'e'=me$, there is $t$ with $te=e'$ and $m't=m$. So
 $(m,e)$ is an image of $f$. By {prf:ref}`prop-image-basic`, any image of $f$ has the form $(m't,t^{-1}e')$ for an isomorphism $t$ and a strong epi–mono factorisation $(m',e')$, and
-$t^{-1}e'$ is a strong epimorphism.
+$t^{-1}e'$ is a strong epimorphism, as a composite of strong epimorphisms ({prf:ref}`prop-epimorphism-hierarchy` and {prf:ref}`prop-strong-epi-calculus`).
 
 For the third part, $h=1_I$ satisfies the equations for $a=1_A$ and $b=1_B$. If $h$ and $h'$ satisfy the equations for $(a,b)$ and $(a',b')$, then $h'h$ satisfies those for
 $(a'a,b'b)$. By uniqueness, the assignment is a functor.
@@ -127,7 +127,7 @@ Let $\mathcal C$ be a regular category and $f\colon A\to B$ a morphism of $\math
 
 :::{prf:proof}
 Let $(p,q)$ be the kernel pair of $f$, with $p,q\colon P\to A$. Since $fp=fq$, there is a unique $m$ with $f=me$. Let $(r,s)$ be the kernel pair of $m$, with $r,s\colon R\to I$. Since $mep=meq$, there is a
-unique $k\colon P\to R$ with $rk=ep$ and $sk=eq$. The next paragraph shows that $k$ is an epimorphism. As $e$ is the coequaliser of $p$ and $q$, we have $rk=ep=eq=sk$, and hence $r=s$. By
+unique $k\colon P\to R$ with $rk=ep$ and $sk=eq$. The next paragraph shows that $k$ is an epimorphism. As $e$ is the coequaliser of $p$ and $q$, it follows that $rk=ep=eq=sk$, and hence $r=s$. By
 {prf:ref}`prop-mono-kernel-pair`, $m$ is a monomorphism.
 
 Let $Q$ be the pullback of $e$ along $r\colon R\to I$, with projections $x\colon Q\to A$ and $k_1\colon Q\to R$, so that $ex=rk_1$. It exists, and $k_1$ is a regular epimorphism, because $\mathcal C$ is regular. By the pasting law
@@ -171,13 +171,13 @@ Regular epimorphisms are strong and strong ones are extremal by {prf:ref}`prop-e
 % history
 
 Grothendieck defined the image of a morphism in an additive category as the kernel of its cokernel. In a footnote he remarks that it would be more natural to define it as the smallest subobject through which the morphism
-factors, if there is one, and that the two definitions agree in abelian categories (p. 126 of {cite}`Grothendieck1957`). Johnstone takes the smallest subobject as the definition, and characterises regular
-categories by the existence and stability of images (Section A1.3 of {cite}`Johnstone2002Vol1`). Kashiwara and Schapira define images by an equaliser, as in {prf:ref}`ex-images` (Definition 5.1.1 of {cite}`KashiwaraSchapira2006`).
+factors, if there is one, and that this definition is equivalent to the first one only when the category is abelian (p. 126 of {cite}`Grothendieck1957`). Johnstone takes the smallest subobject as the definition, and defines regular
+categories as the categories with finite limits and images in which images are stable under pullback (Section A1.3 of {cite}`Johnstone2002Vol1`). Kashiwara and Schapira define images by an equaliser, as in {prf:ref}`ex-images` (Definition 5.1.1 of {cite}`KashiwaraSchapira2006`).
 
 Barr proved the first part of {prf:ref}`thm-regular-factorisation` when he introduced regular categories, and he notes that it is essentially a theorem of Kelly ((2.3) and (2.4) of {cite}`Barr1971`). The results on strong epi–mono
 factorisations follow Borceux (Section 4.4 of {cite}`Borceux1994Vol1`), who also treats regular categories (Section 2.1 of {cite}`Borceux1994Vol2`).
 
 % formalisation-note
 
-In Mathlib, images and strong epi–mono factorisations are defined by Kim Morrison and Markus Himmel in `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`. Regular categories and the factorisation in them are due to
+In Mathlib, images and strong epi–mono factorisations are defined by Kim Morrison and Julia Himmel in `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`. Regular categories and the factorisation in them are due to
 Fernando Chu, in `Mathlib/CategoryTheory/RegularCategory/Basic.lean`. The links do not cover {prf:ref}`ex-images`.

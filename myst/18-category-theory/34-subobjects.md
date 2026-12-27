@@ -1,7 +1,7 @@
 (sec-subobjects)=
 # Subobjects
 
-A subset of a set $X$ is determined by its inclusion in $X$. In a category there are no elements, and a subobject of an object $X$ is described by a monomorphism to $X$, where two monomorphisms
+A subset of a set $X$ is determined by its inclusion in $X$. The objects of a category need not have elements, so a subobject of an object $X$ is described by a monomorphism to $X$; two monomorphisms
 that differ by an isomorphism of their domains describe the same subobject.
 
 The subobjects of $X$ are ordered by inclusion, that is, by factorisation. Operations on subsets become constructions with limits and images: the intersection is a pullback, the preimage under a
@@ -34,8 +34,7 @@ The category $\mathcal C$ is *well-powered* if $\mathrm{Sub}(X)$ is a set for ev
 equivalence class of epimorphisms with domain $X$, and $\mathcal C$ is *well-copowered* if $\mathcal C^{\mathrm{op}}$ is well-powered.
 :::
 
-Whether $g$ factors through $[m]$ depends only on the subobject $[m]$. Moreover, $[m]\le[n]$ if and only if $m$ factors through $[n]$. So a subobject is determined by the class of the morphisms that factor through it, and
-$[m]\le[n]$ if and only if every morphism that factors through $[m]$ factors through $[n]$.
+Whether $g$ factors through $[m]$ depends only on the subobject $[m]$, because $g=mh$ and $m=nt$ give $g=n(th)$. By the last part of the next proposition, a subobject is determined by the class of the morphisms that factor through it.
 
 :::{prf:proposition} Order on subobjects
 :label: prop-subobject-order
@@ -45,6 +44,7 @@ Let $X$ be an object of a category.
 1. Monomorphisms $m\colon M\to X$ and $n\colon N\to X$ are equivalent if and only if there is an isomorphism $t\colon M\to N$ with $nt=m$.
 1. The subobject $[1_X]$ is the largest subobject of $X$, and $[m]=[1_X]$ if and only if $m$ is an isomorphism.
 1. Let $s\colon S\to X$ be a monomorphism. The map $[n]\mapsto[sn]$ is an isomorphism of ordered classes from $\mathrm{Sub}(S)$ to the class of the subobjects $[m]$ of $X$ with $[m]\le[s]$.
+1. For subobjects $[m]$ and $[n]$ of $X$, one has $[m]\le[n]$ if and only if every morphism that factors through $[m]$ factors through $[n]$.
 :::
 
 :::{prf:proof}
@@ -53,6 +53,8 @@ first part $[m]=[1_X]$ if and only if $m$ is an isomorphism.
 
 For the third part, let $n\colon N\to S$ and $n'\colon N'\to S$ be monomorphisms. Since $s$ is a monomorphism, $sn't=sn$ if and only if $n't=n$. So $[sn]\le[sn']$ if and only if $[n]\le[n']$. If
 $[m]\le[s]$, then $m=st$ for a monomorphism $t$, and $[m]$ is the image of $[t]$.
+
+For the last part, let $m=nt$. If $g=mh$, then $g=n(th)$ factors through $[n]$. Conversely, $m$ factors through $[m]$, so the condition implies that $m$ factors through $[n]$, that is, $[m]\le[n]$.
 :::
 
 :::{prf:proposition} Preimages and intersections of subobjects
@@ -74,7 +76,7 @@ Let $\mathcal C$ be a category with pullbacks, and let $f\colon X\to Y$ be a mor
 The pullback $n'$ is a monomorphism by {prf:ref}`prop-pullback-stability`. By the universal property of the pullback, $g$ factors through $n'$ if and only if $fg$ factors through $n$. This condition depends only on
 $[n]$, and it determines the subobject $[n']$. This proves the first part.
 
-The other parts compare classes of morphisms that factor through subobjects. If $b\le b'$ and $g$ factors through $f^*b$, then $fg$ factors through $b$, hence through $b'$, and so $g$ factors through $f^*b'$. A morphism $h$ factors
+The other parts compare classes of morphisms that factor through subobjects, which is enough by {prf:ref}`prop-subobject-order`. If $b\le b'$ and $g$ factors through $f^*b$, then $fg$ factors through $b$, hence through $b'$, and so $g$ factors through $f^*b'$. A morphism $h$ factors
 through $(gf)^*c$ if and only if $gfh$ factors through $c$, if and only if $fh$ factors through $g^*c$, if and only if $h$ factors through $f^*g^*c$. The equation $1_X^*=1$ is clear.
 
 Let $m^*b=[k]$. A morphism factors through $[mk]$ if and only if it has the form $mh$ with $h$ factoring through $m^*b$, that is, with $mh$ factoring through $b$. So a morphism factors through $[mk]$ if and only if it factors through both
@@ -185,7 +187,7 @@ $\mathrm{im}\,f\le\ker g$ if and only if $f$ factors through $\ker g$, that is, 
 :label: ex-subobjects
 
 1. Let $X$ be a set. Sending $[m]$ to the set of the values of $m$ is an isomorphism from $\mathrm{Sub}(X)$ to the set of the subsets of $X$, ordered by inclusion. For a map $f\colon X\to Y$, the map $f^*$ is the preimage of subsets and
-   $\exists_f$ is the direct image. {prf:ref}`thm-subobject-frobenius-reciprocity` becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
+   $\exists_f$ is the direct image. The second part of {prf:ref}`thm-subobject-frobenius-reciprocity` becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
 1. In the categories of groups, of rings, and of modules over a ring, the monomorphisms are the injective homomorphisms, and $\mathrm{Sub}(X)$ is the lattice of the subgroups, of the subrings, or of the submodules of $X$.
 1. In the category of topological spaces, a subobject of $X$ is a subset of $X$ with a topology that is finer than the topology induced from $X$. The subobjects given by regular monomorphisms are the subsets with the induced
    topology.
@@ -195,11 +197,13 @@ $\mathrm{im}\,f\le\ker g$ if and only if $f$ factors through $\ker g$, that is, 
 
 % history
 
-Grothendieck defined subobjects as classes of equivalent monomorphisms, and used them to define kernels and images (Sections 1.1 and 1.3 of {cite}`Grothendieck1957`). Mac Lane gives the same definition (Section V.7 of {cite}`MacLane1998`). The constructions of unions and
+Grothendieck chose one monomorphism in each class of equivalent monomorphisms, called the chosen ones subobjects, and used them to define kernels and images (Sections 1.1 and 1.3 of {cite}`Grothendieck1957`). Mac Lane takes the classes themselves as the subobjects
+(Section V.7 of {cite}`MacLane1998`), and expresses the equation $gf=0$ in an abelian category by the image of $f$ and the kernel of $g$ (Section VIII.3 of {cite}`MacLane1998`). The constructions of unions and
 intersections of subobjects follow Borceux (Sections 4.1, 4.2, and 4.4 of {cite}`Borceux1994Vol1`).
 
 The adjunction between direct images and preimages, and Frobenius reciprocity in regular categories, are in the book of Johnstone (Section A1.3 of {cite}`Johnstone2002Vol1`). The notation $\exists_f$ comes from logic, where direct images interpret existential
-quantifiers, and the first part of {prf:ref}`thm-subobject-frobenius-reciprocity` is a form of the Beck–Chevalley condition (Lemma A1.4.11 of {cite}`Johnstone2002Vol1`).
+quantifiers, and the first part of {prf:ref}`thm-subobject-frobenius-reciprocity` is a form of the Beck–Chevalley condition (Lemma A1.4.11 of {cite}`Johnstone2002Vol1`). Adámek, Herrlich, and Strecker describe the
+regular monomorphisms of several categories (Examples 7.58 of {cite}`AdamekHerrlichStrecker2006`).
 
 % formalisation-note
 

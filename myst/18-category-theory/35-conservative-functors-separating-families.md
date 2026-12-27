@@ -1,12 +1,12 @@
 (sec-conservative-separating)=
 # Conservative functors and separating families
 
-Many categories are studied through functors to simpler categories, such as the functor that sends a group to its underlying set. Such a functor forgets part of the structure, and it is important to know what it
-still sees. A faithful functor distinguishes parallel morphisms, and a conservative functor recognises isomorphisms.
+A conservative functor is a functor that recognises isomorphisms: a morphism is an isomorphism whenever its image is one. Many categories are studied through functors to simpler categories, such as the functor that sends a group to its
+underlying set. Such a functor forgets part of the structure. If it is faithful, it still distinguishes parallel morphisms, and if it is conservative, it still recognises isomorphisms.
 
 The functors $\mathcal C(G,-)$ represented by objects $G$ of a category are an important case. A family of objects is separating if these functors together distinguish parallel morphisms, and it is detecting if they
-together recognise isomorphisms. One point separates and detects sets, and one point separates topological spaces without detecting them. A small detecting or coseparating family bounds the size of a category, and it is a
-hypothesis of several existence theorems.
+together recognise isomorphisms. One point separates and detects sets, and one point separates topological spaces without detecting them. In a category with pullbacks, a small detecting family bounds the number of
+subobjects of each object. A small coseparating family is a hypothesis of several existence theorems.
 
 This page contains the following statements.
 
@@ -16,7 +16,7 @@ This page contains the following statements.
 * {prf:ref}`prop-detecting-separating` compares the two notions, and {prf:ref}`prop-separating-coproduct` describes them by coproducts.
 * {prf:ref}`thm-detecting-well-powered` shows that a category with a detecting set is well-powered.
 * {prf:ref}`thm-coseparating-initial` is the special initial-object theorem.
-* {prf:ref}`prop-separating-adjoint` describes the image of a separating family under a left adjoint.
+* {prf:ref}`prop-separating-adjoint` describes the image of a separating family under a left adjoint and that of a coseparating family under a right adjoint.
 * {prf:ref}`ex-separating-families` gives separating and detecting families in some categories.
 
 :::{prf:definition} Conservative functor
@@ -104,12 +104,12 @@ Let $\mathcal G$ be a class of objects of a category $\mathcal C$.
 :::{prf:proof}
 Let $\mathcal G$ be detecting, and let $u,v\colon X\to Y$ satisfy $ug=vg$ for all $G\in\mathcal G$ and $g\colon G\to X$. Then every such $g$ factors uniquely through the equaliser $k$ of $u$ and $v$. So $k$ is an isomorphism, and $u=v$.
 
-Let $\mathcal C$ be balanced and $\mathcal G$ separating, and let $u\colon X\to Y$ be a morphism such that every $h\colon G\to Y$ with $G\in\mathcal G$ has the form $ug$ for a unique $g$. If $ua=ub$ with $a,b\colon T\to X$, then for every $g\colon G\to T$ we
-have $uag=ubg$, and hence $ag=bg$ by uniqueness. So $a=b$, and $u$ is a monomorphism. If $au=bu$ with $a,b\colon Y\to T$, then $ah=bh$ for every $h\colon G\to Y$, since $h=ug$. So $a=b$, and $u$ is an epimorphism. Hence $u$ is an isomorphism.
+Let $\mathcal C$ be balanced and $\mathcal G$ separating, and let $u\colon X\to Y$ be a morphism such that every $h\colon G\to Y$ with $G\in\mathcal G$ has the form $ug$ for a unique $g$. If $ua=ub$ with $a,b\colon T\to X$, then every $g\colon G\to T$ satisfies
+$uag=ubg$, and hence $ag=bg$ by uniqueness. So $a=b$, and $u$ is a monomorphism. If $au=bu$ with $a,b\colon Y\to T$, then $ah=bh$ for every $h\colon G\to Y$, since $h=ug$. So $a=b$, and $u$ is an epimorphism. Hence $u$ is an isomorphism.
 
 For the third part, let $m$ be a monomorphism. A morphism that factors through $m$ does so in a unique way. So if $\mathcal G$ is detecting and every $g\colon G\to X$ with $G\in\mathcal G$ factors through $m$, then $m$ is an isomorphism. Conversely,
 suppose that the condition on monomorphisms holds, and let $u\colon X\to Y$ be as in the definition of a detecting class. Let $(p,q)$ be the kernel pair of $u$, with $p,q\colon P\to X$, and let $d\colon X\to P$ be the diagonal, with $pd=qd=1_X$. It
-is a monomorphism. For $g\colon G\to P$ with $G\in\mathcal G$ we have $upg=uqg$, and hence $pg=qg$, so that $g=dpg$ factors through $d$. So $d$ is an isomorphism. Then $pd=qd$ gives $p=q$, and $u$ is a monomorphism. Every morphism $G\to Y$ with
+is a monomorphism. Every $g\colon G\to P$ with $G\in\mathcal G$ satisfies $upg=uqg$, and hence $pg=qg$, so that $g=dpg$ factors through $d$. So $d$ is an isomorphism. Then $pd=qd$ gives $p=q$, and $u$ is a monomorphism by {prf:ref}`prop-mono-kernel-pair`. Every morphism $G\to Y$ with
 $G\in\mathcal G$ factors through $u$, so $u$ is an isomorphism.
 :::
 
@@ -175,20 +175,20 @@ Let $u,v\colon I\to X$, and let $k\colon E\to I$ be their equaliser. Then $ik$ i
 :::{prf:proposition} Separating families and adjoint functors
 :label: prop-separating-adjoint
 
-Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to $G\colon\mathcal D\to\mathcal C$, and let $\mathcal S$ be a class of objects of $\mathcal C$. Let $F\mathcal S$ be the class of the objects $FS$ for $S\in\mathcal S$.
+Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to $G\colon\mathcal D\to\mathcal C$.
 
-1. If $\mathcal S$ is separating and $G$ is faithful, then $F\mathcal S$ is separating.
-1. If $\mathcal S$ is detecting and $G$ is conservative, then $F\mathcal S$ is detecting.
+1. If $\mathcal S$ is a separating class of objects of $\mathcal C$ and $G$ is faithful, then the class $F\mathcal S$ of the objects $FS$ with $S\in\mathcal S$ is separating.
+1. If $\mathcal T$ is a coseparating class of objects of $\mathcal D$ and $F$ is faithful, then the class $G\mathcal T$ of the objects $GT$ with $T\in\mathcal T$ is coseparating.
 :::
 
 :::{prf:proof}
 For $g\colon FS\to X$ let $g^\flat\colon S\to GX$ be the corresponding morphism. If $u\colon X\to Y$ is a morphism of $\mathcal D$, then $(ug)^\flat=Gu\circ g^\flat$, and every morphism $S\to GX$ has the form $g^\flat$ for a unique $g$.
 
-Let $u\neq v\colon X\to Y$. If $G$ is faithful, then $Gu\neq Gv$. If $\mathcal S$ is separating, then there are $S\in\mathcal S$ and $g\colon FS\to X$ with $Gu\circ g^\flat\neq Gv\circ g^\flat$, that is, $ug\neq vg$.
-
-Let $u\colon X\to Y$ be a morphism such that every $h\colon FS\to Y$ with $S\in\mathcal S$ has the form $ug$ for a unique $g$. Then every morphism $S\to GY$ has the form $Gu\circ g'$ for a unique $g'$. If $\mathcal S$ is detecting, then $Gu$ is an
-isomorphism, and if $G$ is conservative, then so is $u$.
+Let $u\neq v\colon X\to Y$. If $G$ is faithful, then $Gu\neq Gv$. If $\mathcal S$ is separating, then there are $S\in\mathcal S$ and $g\colon FS\to X$ with $Gu\circ g^\flat\neq Gv\circ g^\flat$, that is, $ug\neq vg$. This proves the first part. The second part is the first one for the opposite categories, because $G^{\mathrm{op}}$ is left adjoint to $F^{\mathrm{op}}$.
 :::
+
+There is a similar statement for detecting classes. If $\mathcal S$ is detecting and $G$ is conservative, then $F\mathcal S$ is detecting. Indeed, let $u\colon X\to Y$ be a morphism of $\mathcal D$ such that every $h\colon FS\to Y$ with $S\in\mathcal S$ has the form
+$ug$ for a unique $g$. By the adjunction, every morphism $S\to GY$ has the form $Gu\circ g'$ for a unique $g'$. So $Gu$ is an isomorphism, and hence so is $u$.
 
 :::{prf:example} Separating and detecting families
 :label: ex-separating-families
@@ -210,7 +210,7 @@ Grothendieck introduced families of generators in 1957. His definition is the co
 (Section 1.9, p. 134 of {cite}`Grothendieck1957`). The seminar SGA 4 defines conservative families of functors and proves the statements of {prf:ref}`thm-conservative-reflects` (Exposé I, Section 6 of {cite}`ArtinGrothendieckVerdier1972`). It defines
 generators as detecting families, and compares them with families that generate by epimorphisms, which are the separating families (Exposé I, Section 7 of {cite}`ArtinGrothendieckVerdier1972`).
 
-The description by coproducts and the distinction between generators, which are the separating families, and strong generators follow Borceux (Section 4.5 of {cite}`Borceux1994Vol1`). Kashiwara and Schapira call detecting families systems of generators, and prove the equivalence of these notions in balanced categories
+The description by coproducts and the distinction between generators, which are the separating families, and strong generators follow Borceux (Section 4.5 of {cite}`Borceux1994Vol1`). Kashiwara and Schapira call detecting families systems of generators, and prove the equivalence of these notions in balanced categories with finite limits and small coproducts
 (Proposition 5.2.4 of {cite}`KashiwaraSchapira2006`). {prf:ref}`thm-coseparating-initial` is in the book of Mac Lane, who deduces the special adjoint functor theorem from it and credits this form of the theorem to Kelly
 (Section V.8 and Notes to Chapter V of {cite}`MacLane1998`). The name separator is used
 by Adámek, Herrlich, and Strecker (Definition 7.10 of {cite}`AdamekHerrlichStrecker2006`).
@@ -218,5 +218,5 @@ by Adámek, Herrlich, and Strecker (Definition 7.10 of {cite}`AdamekHerrlichStre
 % formalisation-note
 
 In Mathlib, functors that reflect isomorphisms are defined by Bhavik Mehta in `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`. Joint reflection by a family of functors is due to Joël Riou and Christian Merten, in
-`Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`. Separating and detecting families are defined by Markus Himmel in `Mathlib/CategoryTheory/Generator/Basic.lean`, and strong generators by Joël Riou in
+`Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`. Separating and detecting families are defined by Julia Himmel in `Mathlib/CategoryTheory/Generator/Basic.lean`, and strong generators by Joël Riou in
 `Mathlib/CategoryTheory/Generator/StrongGenerator.lean`. The links do not cover {prf:ref}`ex-separating-families`.

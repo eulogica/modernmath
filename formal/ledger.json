@@ -22493,6 +22493,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:separating-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.IsDetecting",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
@@ -24752,6 +24765,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Subobject.factors_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:subobject-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Subobject.functor",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
@@ -24822,6 +24848,19 @@
   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
   "kind": "def",
   "line": 439,
+  "labels": [
+   "prop:subobject-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Subobject.le_of_factors",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+  "kind": "theorem",
+  "line": 161,
   "labels": [
    "prop:subobject-order"
   ],

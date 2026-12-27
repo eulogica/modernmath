@@ -22,8 +22,8 @@ This page contains the following statements.
 * {prf:ref}`def-balanced-category` describes balanced categories, and {prf:ref}`prop-balanced-categories` characterises them.
 * {prf:ref}`ex-special-epimorphisms` describes these classes in categories of sets, rings, topological spaces, and small categories.
 
-Regular epimorphisms are defined in {prf:ref}`def-regular-category`. Every notion for epimorphisms has a dual for monomorphisms, and each result below has a dual,
-which is stated only when it is used later.
+Regular epimorphisms are defined in {prf:ref}`def-regular-category`. Every notion for epimorphisms has a dual for monomorphisms. Each result below also has a dual,
+and some of these duals are stated explicitly.
 
 :::{prf:definition} Strong and extremal epimorphisms
 :label: def-strong-epimorphism
@@ -63,7 +63,7 @@ $(f_i)_i$, there is a unique morphism $e\colon B\to Z$ with $ef_i=e_i$ for all $
 *effective epimorphism* if the family with the single member $f$ is effective epimorphic.
 :::
 
-An effective epimorphism is an epimorphism. Indeed, if $hf=kf$, then $hf$ is compatible with $f$, and the uniqueness in the definition gives $h=k$.
+An effective epimorphism is an epimorphism, as the proof of the next proposition shows.
 Effective epimorphisms and effective epimorphic families are also called *strict*, and the word effective is then used only if the fibre
 products $A_i\times_BA_j$ exist.
 
@@ -86,7 +86,7 @@ as $h=(hs)r$, in a unique way because $r$ is an epimorphism. So $r$ is the coequ
 Let $f\colon A\to B$ be the coequaliser of $a,b\colon R\to A$, and let $e\colon A\to Z$ be compatible with $f$. Since $fa=fb$, also $ea=eb$. So $e$ factors
 uniquely through $f$, and $f$ is an effective epimorphism.
 
-Let $f\colon A\to B$ be an effective epimorphism and let $zu=vf$ with $z$ a monomorphism. If $fg=fh$, then $zug=vfg=vfh=zuh$, and hence
+Let $f\colon A\to B$ be an effective epimorphism. If $hf=kf$, then $hf$ is compatible with $f$, and the uniqueness in the definition gives $h=k$. So $f$ is an epimorphism. Let $zu=vf$ with $z$ a monomorphism. If $fg=fh$, then $zug=vfg=vfh=zuh$, and hence
 $ug=uh$. So $u$ is compatible with $f$, and there is $w$ with $wf=u$. Then $zwf=zu=vf$, and hence $zw=v$ because $f$ is an epimorphism. So
 $f$ is strong.
 
@@ -235,7 +235,7 @@ The second part follows from the first and {prf:ref}`prop-strong-extremal`. For 
 1. In the category of small categories there are strong epimorphisms that are not regular. Let $\mathcal E$ have one object and the two morphisms $1$ and $e$, with $ee=e$. Let
    $\mathcal A$ be the disjoint union of two categories $x_0\to y_0$ and $x_1\to y_1$, each with one morphism that is not an identity, and let $Q\colon\mathcal A\to\mathcal E$ send $x_0\to y_0$ to $1$ and
    $x_1\to y_1$ to $e$. A monomorphism of small categories is injective on objects and on morphisms. If $Q$ factors through a monomorphism $M$ with codomain $\mathcal E$, then $M$
-   is bijective on objects and morphisms, and hence an isomorphism. As this category has all limits, $Q$ is a strong epimorphism by {prf:ref}`prop-strong-extremal`. The coequaliser of the kernel pair of $Q$ identifies
+   is bijective on objects and morphisms, because $Q$ is surjective on them, and hence $M$ is an isomorphism. As this category has all limits, $Q$ is a strong epimorphism by {prf:ref}`prop-strong-extremal`. The coequaliser of the kernel pair of $Q$ identifies
    all the objects of $\mathcal A$, sends $x_0\to y_0$ to an identity, and imposes no relation on the image $n$ of $x_1\to y_1$. So it is the category with one object and the morphisms $1,n,n^2,\dots$, and not
    $\mathcal E$. By {prf:ref}`thm-regular-effective`, $Q$ is not regular.
 :::
@@ -247,13 +247,13 @@ coequaliser is a strict epimorphism, and that a strict epimorphism that is a mon
 strict family effective if the fibre products exist (Exposé I, 10.3 of {cite}`ArtinGrothendieckVerdier1972`). Kashiwara and Schapira call the same morphisms strict and prove a version of
 {prf:ref}`thm-regular-effective` in categories with finite limits and colimits (Proposition 5.1.5 and Definition 5.1.6 of {cite}`KashiwaraSchapira2006`).
 
-The definition of strong and extremal epimorphisms and the results on them follow Borceux (Section 4.3 of {cite}`Borceux1994Vol1`). Adámek, Herrlich, and Strecker treat regular and extremal
-monomorphisms, which they use as the categorical form of embeddings, and characterise balanced categories by them (Section 7 of {cite}`AdamekHerrlichStrecker2006`). The relation between regular epimorphisms and kernel pairs is recalled in the second volume of his
-book (Section 2.1, p. 89 of {cite}`Borceux1994Vol2`).
+The definition of strong and extremal epimorphisms and the results on them follow Borceux (Section 4.3 of {cite}`Borceux1994Vol1`). The relation between regular epimorphisms and kernel pairs is in the first
+volume of the same book (Proposition 2.5.7 of {cite}`Borceux1994Vol1`), and the second volume recalls it (Section 2.1, p. 89 of {cite}`Borceux1994Vol2`). Adámek, Herrlich, and Strecker treat regular and extremal
+monomorphisms, which correspond to embeddings in many categories, and characterise balanced categories by extremal monomorphisms (Section 7 of {cite}`AdamekHerrlichStrecker2006`).
 
 % formalisation-note
 
-In Mathlib, strong epimorphisms are defined by Markus Himmel in `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, extremal epimorphisms by Joël Riou in
+In Mathlib, strong epimorphisms are defined by Julia Himmel in `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, extremal epimorphisms by Joël Riou in
 `Mathlib/CategoryTheory/ExtremalEpi.lean`, and regular epimorphisms by Kim Morrison and Bhavik Mehta in `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`. Effective epimorphisms are defined by Adam Topaz in
-`Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, and balanced categories by Markus Himmel in `Mathlib/CategoryTheory/Balanced.lean`. The preservation of epimorphisms by left adjoints is in
+`Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, and balanced categories by Julia Himmel in `Mathlib/CategoryTheory/Balanced.lean`. The preservation of epimorphisms by left adjoints is in
 `Mathlib/CategoryTheory/Functor/EpiMono.lean`. The links do not cover {prf:ref}`ex-special-epimorphisms`.
