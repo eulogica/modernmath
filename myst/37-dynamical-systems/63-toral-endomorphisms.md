@@ -1,37 +1,41 @@
 (sec-toral-endomorphisms)=
 # Toral endomorphisms
 
-A square matrix with integer entries maps the space $\mathbb{R}^d$ into itself and the points with integer coordinates to such points. So it
-induces a continuous homomorphism of the torus $\mathbb{R}^d/\mathbb{Z}^d$ into itself, which is called a toral endomorphism. For example,
-the matrix with the rows $(2,1)$ and $(1,1)$ sends a point $(x,y)$ of the two-dimensional torus to $(2x+y,x+y)$, where the coordinates are
-taken modulo $1$. This map, the cat map, is bijective and preserves the area. It stretches the torus in one direction and compresses it in
-another one, and it is ergodic: every measurable set that is equal to its preimage has the area $0$ or $1$.
+A toral endomorphism is a continuous homomorphism of a torus into itself, and it is given by a square matrix with integer entries, which
+acts on the coordinates modulo $1$. If the determinant of the matrix is not $0$, the endomorphism preserves the Haar measure, and it is
+ergodic if and only if no eigenvalue of the matrix is a root of unity.
+
+For example, the matrix with the rows $(2,1)$ and $(1,1)$ sends a point $(x,y)$ of the two-dimensional torus $\mathbb{R}^2/\mathbb{Z}^2$ to
+$(2x+y,x+y)$. This map, the cat map, is bijective and preserves the area. It stretches the torus in one direction and compresses it in
+another, and it is ergodic: every measurable set that is equal to its preimage has the area $0$ or $1$. The quarter turn
+$(x,y)\mapsto(-y,x)$ also preserves the area, but it is not ergodic. Its fourth power is the identity, and so a small disc and its three
+images form together an invariant set whose area is neither $0$ nor $1$.
 
 This page contains, as its main results, the theorem that the kernel of a toral endomorphism whose matrix $A$ has a nonzero determinant is
 isomorphic to $\mathbb{Z}^d/A\mathbb{Z}^d$ and has $|\det A|$ elements ({prf:ref}`thm-kernel-of-a-toral-endomorphism`); the theorem that a
 toral endomorphism preserves the Haar measure if and only if $\det A\neq0$ ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`); the
-orthonormal basis of the characters ({prf:ref}`thm-fourier-series-on-the-torus`); the criterion for ergodicity by the orbits of the
-characters ({prf:ref}`thm-ergodicity-and-orbits-of-characters`); the theorem that a toral endomorphism is ergodic if and only if
-$\det A\neq0$ and no eigenvalue of $A$ is a root of unity ({prf:ref}`thm-ergodic-toral-endomorphisms`); and the description of the ergodic
-affine maps of the torus ({prf:ref}`thm-ergodic-affine-maps-of-tori`).
+theorem that the characters of the torus form an orthonormal basis ({prf:ref}`thm-fourier-series-on-the-torus`); the criterion for
+ergodicity by the orbits of the characters ({prf:ref}`thm-ergodicity-and-orbits-of-characters`); the theorem that a toral endomorphism is
+ergodic if and only if $\det A\neq0$ and no eigenvalue of $A$ is a root of unity ({prf:ref}`thm-ergodic-toral-endomorphisms`); and the
+description of the ergodic affine maps of the torus ({prf:ref}`thm-ergodic-affine-maps-of-tori`).
 
-It also contains the definition of the torus ({prf:ref}`def-torus`) with its basic properties ({prf:ref}`prop-properties-of-the-torus`); the
-definition of toral endomorphisms ({prf:ref}`def-toral-endomorphism`), the rules for them ({prf:ref}`prop-rules-for-toral-endomorphisms`),
-and the theorem that all continuous homomorphisms between tori are given by integer matrices
-({prf:ref}`thm-continuous-homomorphisms-of-tori`); the numbers of points of the kernels ({prf:ref}`cor-number-of-points-in-the-kernel`),
-surjective toral endomorphisms ({prf:ref}`prop-surjective-toral-endomorphisms`), and toral automorphisms
-({prf:ref}`prop-toral-automorphisms`); the definition of the characters and of the Fourier coefficients
-({prf:ref}`def-characters-of-the-torus`), with their rules ({prf:ref}`prop-rules-for-the-characters-of-the-torus`) and their behaviour under
-toral endomorphisms ({prf:ref}`prop-fourier-coefficients-and-toral-endomorphisms` and
-{prf:ref}`cor-fourier-coefficients-of-invariant-functions`); a lemma on the finite orbits of integer matrices
-({prf:ref}`lem-finite-orbits-of-integer-matrices`); a criterion for ergodicity by determinants ({prf:ref}`cor-ergodicity-and-determinants`),
-the ergodicity of powers and of the transposed map ({prf:ref}`cor-powers-of-ergodic-toral-endomorphisms`), and an eigenvalue outside the
-unit disc ({prf:ref}`prop-eigenvalue-outside-the-unit-disc`); the ergodic automorphisms of the two-dimensional torus
-({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`); affine maps and rotations of circles of any length
-({prf:ref}`lem-circles-of-different-lengths` and Corollaries {prf:ref}`cor-affine-maps-of-the-circle` and
-{prf:ref}`cor-ergodic-rotations-of-circles`), and sets that are almost invariant under rotations of finite order
-({prf:ref}`thm-sets-almost-invariant-under-finite-rotations` and {prf:ref}`cor-sets-invariant-under-finite-rotations`); and the cat map and
-further examples ({prf:ref}`def-cat-map` and {prf:ref}`ex-cat-map`, {prf:ref}`ex-toral-endomorphisms`, and
+It also contains the definition of the torus ({prf:ref}`def-torus`) and its basic properties ({prf:ref}`prop-properties-of-the-torus`); the
+definition of toral endomorphisms and toral automorphisms ({prf:ref}`def-toral-endomorphism`), the rules for them
+({prf:ref}`prop-rules-for-toral-endomorphisms`), and the theorem that every continuous homomorphism between tori is given by an integer
+matrix ({prf:ref}`thm-continuous-homomorphisms-of-tori`); the number of points in the kernel ({prf:ref}`cor-number-of-points-in-the-kernel`)
+and the criteria for surjective ({prf:ref}`prop-surjective-toral-endomorphisms`) and for bijective toral endomorphisms
+({prf:ref}`prop-toral-automorphisms`); the characters and the Fourier coefficients ({prf:ref}`def-characters-of-the-torus`), with their
+rules ({prf:ref}`prop-rules-for-the-characters-of-the-torus`) and their behaviour under toral endomorphisms
+({prf:ref}`prop-fourier-coefficients-and-toral-endomorphisms` and {prf:ref}`cor-fourier-coefficients-of-invariant-functions`); the finite
+orbits of integer matrices ({prf:ref}`lem-finite-orbits-of-integer-matrices`); a criterion for ergodicity by determinants
+({prf:ref}`cor-ergodicity-and-determinants`), the ergodicity of the powers and of the transposed map
+({prf:ref}`cor-powers-of-ergodic-toral-endomorphisms`), and the existence of an eigenvalue outside the unit disc
+({prf:ref}`prop-eigenvalue-outside-the-unit-disc`); the ergodic automorphisms of the two-dimensional torus
+({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`); circles of any length ({prf:ref}`lem-circles-of-different-lengths`), their
+ergodic affine maps ({prf:ref}`cor-affine-maps-of-the-circle`), and their ergodic rotations ({prf:ref}`cor-ergodic-rotations-of-circles`);
+sets that are almost invariant ({prf:ref}`thm-sets-almost-invariant-under-finite-rotations`) or invariant
+({prf:ref}`cor-sets-invariant-under-finite-rotations`) under rotations of finite order; and the cat map ({prf:ref}`def-cat-map` and
+{prf:ref}`ex-cat-map`) and further examples ({prf:ref}`ex-toral-endomorphisms` and
 {prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The letters $d$, $l$, and $m$ stand for elements of $\mathbb{N}$, and $M_{m,d}(R)$ is the set
@@ -60,9 +64,9 @@ $$
 and let $\lambda$ be the Haar measure on $\mathbb{T}^d$ with $\lambda(\mathbb{T}^d)=1$.
 :::
 
-The minimum exists, because in each coordinate only finitely many of the numbers $x_j+k$ with $k\in\mathbb{Z}$ lie in a bounded interval.
-The torus of dimension $0$ has one point. In dimension $1$ the distance of $u$ and $v$ in the metric of $\mathbb{T}$ is $\|u-v\|$. The Haar
-measure exists and is unique by {prf:ref}`prop-haar-measure-compact-abelian`(2), since $\mathbb{T}^d$ is compact.
+The minimum exists, because for each coordinate only finitely many of the numbers $x_j+k$ with $k\in\mathbb{Z}$ lie in a given bounded
+interval. The torus of dimension $0$ has one point. In dimension $1$ the distance of $u$ and $v$ in the metric of $\mathbb{T}$ is $\|u-v\|$.
+The Haar measure exists and is unique by {prf:ref}`prop-haar-measure-compact-abelian`(2), since $\mathbb{T}^d$ is compact.
 
 :::{prf:proposition} Properties of the torus
 :label: prop-properties-of-the-torus
@@ -225,8 +229,9 @@ preimages. The preimage of a small disc consists of two pieces, and each of them
 (sec-te-fourier-series)=
 ## Fourier series
 
-The characters of the torus are the products of the functions $x_j\mapsto e^{2\pi in_jx_j}$. A toral endomorphism maps characters to
-characters, and this makes it possible to compute with them.
+The characters of the torus are the products of the functions $x_j\mapsto e^{2\pi in_jx_j}$ with integers $n_j$. A character composed with a
+toral endomorphism is again a character, whose index is the image of the old one under the transposed matrix. So the action of the
+endomorphism on functions can be read off from Fourier series.
 
 :::{prf:definition} Characters and Fourier coefficients
 :label: def-characters-of-the-torus
@@ -321,8 +326,8 @@ $\widehat f(A^{\mathsf T}n)=\widehat{f\circ T_A}(A^{\mathsf T}n)=\widehat f(n)$ 
 (sec-te-ergodic)=
 ## Ergodic toral endomorphisms
 
-The Fourier coefficients of an invariant function are constant along the orbits of the transposed matrix. If such an orbit is infinite, they
-are zero on it, because the sum of their squares is finite.
+The Fourier coefficients of an invariant function are constant along the orbits of the transposed matrix. If the function is square
+integrable, they are zero on every infinite orbit, because the sum of the squares of their absolute values is finite.
 
 :::{prf:theorem} Ergodicity and the orbits of the characters
 :label: thm-ergodicity-and-orbits-of-characters
@@ -363,7 +368,7 @@ Let $A\in M_d(\mathbb{Z})$, and let $K$ be an algebraically closed field of char
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`cor-invertible-matrices`(2) for the matrix $1-A^p$ the conditions (a) and (c) are equivalent. By
+(1) By {prf:ref}`cor-invertible-matrices`(2), applied to the matrix $1-A^p$, the conditions (a) and (c) are equivalent. By
 {prf:ref}`thm-triangularisable-endomorphisms` there is an invertible matrix $P$ over $K$ such that $P^{-1}AP$ is upper triangular. The
 entries $\mu_1,\dots,\mu_d$ on its diagonal are the eigenvalues of $A$ in $K$ ({prf:ref}`thm-eigenvalues-as-zeros`(1) and
 {prf:ref}`prop-characteristic-polynomial`(3)). The matrix $P^{-1}(1-A^p)P$ is upper triangular with the entries $1-\mu_i^p$ on the diagonal,
@@ -405,9 +410,10 @@ $\det(1-A^p)\neq0$ for every integer $p\geq1$.
 Combine {prf:ref}`thm-ergodic-toral-endomorphisms` for $K=\mathbb{C}$ with {prf:ref}`lem-finite-orbits-of-integer-matrices`(1).
 :::
 
-The number $|\det(1-A^p)|$ is the number of the points $u\in\mathbb{T}^d$ with $T_A^p(u)=u$, if it is not $0$, because these points form the
-kernel of $T_{1-A^p}$ ({prf:ref}`cor-number-of-points-in-the-kernel`). So a toral endomorphism that preserves $\lambda$ is ergodic if and
-only if it has only finitely many periodic points of each period.
+The points $u\in\mathbb{T}^d$ with $T_A^p(u)=u$ form the kernel of $T_{1-A^p}$. By {prf:ref}`cor-number-of-points-in-the-kernel` their
+number is $|\det(1-A^p)|$ if this is not $0$, and otherwise there are infinitely many of them. So a toral endomorphism that preserves
+$\lambda$ is ergodic if and only if it has only finitely many periodic points of each period $p\geq1$ (see
+[](#sec-periodic-points-of-toral-automorphisms)).
 
 :::{prf:corollary} Powers and the transposed map
 :label: cor-powers-of-ergodic-toral-endomorphisms
@@ -443,7 +449,7 @@ $\mu_1$ is a root of unity. This contradicts {prf:ref}`thm-ergodic-toral-endomor
 In dimension $1$ the toral endomorphisms are the maps $u\mapsto nu$ of the circle, and by {prf:ref}`thm-ergodic-toral-endomorphisms` they
 are ergodic for $|n|\geq2$ and not ergodic for $n\in\{-1,0,1\}$. In dimension $2$ the determinant and the trace decide.
 
-:::{prf:proposition} Automorphisms of the two-dimensional torus
+:::{prf:proposition} Ergodic automorphisms of the two-dimensional torus
 :label: prop-automorphisms-of-the-two-dimensional-torus
 
 Let $A\in M_2(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$. The following are equivalent:
@@ -463,7 +469,7 @@ holds. By {prf:ref}`thm-ergodic-toral-endomorphisms` (b) implies (a), because ro
 
 Suppose that (c) does not hold. If $\delta=-1$ and $\tau=0$, then $1$ is an eigenvalue. If $\delta=1$ and $\tau=\pm2$, then $\pm1$ is an
 eigenvalue. If $\delta=1$ and $\tau=0$, then $\mu^2=-1$. If $\delta=1$ and $\tau=\pm1$, then $\mu^2\mp\mu+1=0$, and so
-$\mu^3\pm1=(\mu\pm1)(\mu^2\mp\mu+1)=0$. In all cases some eigenvalue is a root of unity, and $T_A$ is not ergodic by
+$\mu^3\pm1=(\mu\pm1)(\mu^2\mp\mu+1)=0$. In each case some eigenvalue is a root of unity, and $T_A$ is not ergodic by
 {prf:ref}`thm-ergodic-toral-endomorphisms`.
 :::
 
@@ -472,8 +478,9 @@ In dimension $4$ the conditions (a) and (b) are no longer equivalent ({prf:ref}`
 (sec-te-affine)=
 ## Affine maps
 
-An affine map of the torus is a toral endomorphism followed by a translation. Its linear part may now have the eigenvalue $1$, if the
-translation moves the torus in the corresponding directions.
+An affine map of the torus is a toral endomorphism followed by a translation. The linear part of an ergodic affine map may have the
+eigenvalue $1$, provided that the translation multiplies every nontrivial character that the linear part fixes by a number different from
+$1$.
 
 :::{prf:theorem} Ergodic affine maps of tori
 :label: thm-ergodic-affine-maps-of-tori
@@ -644,7 +651,7 @@ P=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad\text{that is,}\qquad T_P(u,v)=(2u+
 $$
 :::
 
-The exchange of the two coordinates carries $T_P$ to the toral endomorphism $(u,v)\mapsto(u+v,u+2v)$, which is also called the cat map.
+The exchange of the two coordinates turns $T_P$ into the toral endomorphism $(u,v)\mapsto(u+v,u+2v)$, which is also called the cat map.
 
 :::{prf:example} The cat map
 :label: ex-cat-map
@@ -678,8 +685,8 @@ Let $\lambda$ be the Haar measure on $\mathbb{T}^2$.
 
 (2) The matrix has the rows $(0,-1)$ and $(1,0)$, the determinant $1$, and the eigenvalues $i$ and $-i$.
 
-(3) The determinant of the matrix is $0$. The diagonal is a null set of the product measure $\lambda$
-({prf:ref}`prop-null-sets-in-products`), since the points of $\mathbb{T}$ are null sets.
+(3) The determinant of the matrix is $0$, and {prf:ref}`thm-toral-endomorphisms-and-haar-measure` applies. The diagonal is a null set of the
+product measure $\lambda$ ({prf:ref}`prop-null-sets-in-products`), since the points of $\mathbb{T}$ are null sets.
 
 (4) The matrix $A$ has the rows $(1,0)$ and $(1,1)$, the determinant $1$, and the only eigenvalue $1$. For $n=(n_1,n_2)$ we have
 $A^{\mathsf T}n=(n_1+n_2,n_2)$. So $A^{\mathsf T}n=n$ if and only if $n_2=0$. For $b=(a,0)$ and $a=\pi(s)$ with $s\in\mathbb{R}$ we have
@@ -702,7 +709,7 @@ is ergodic for the Haar measure, although two of the four eigenvalues of $A$ hav
 :::{prf:proof}
 Let $b_1,\dots,b_4$ be the unit vectors. Then $b_2=Ab_1$, $b_3=A^2b_1$, $b_4=A^3b_1$, and $A^4b_1=-b_1+b_2+b_3+b_4$. So $q(A)b_1=0$ for the
 polynomial $q(t)=t^4-t^3-t^2-t+1$. For a polynomial $r\neq0$ of degree at most $3$ we have $r(A)b_1\neq0$. By the Cayley–Hamilton theorem
-({prf:ref}`thm-cayley-hamilton`) $\chi_A(A)b_1=0$. The polynomial $\chi_A-q$ has a degree of at most $3$ and satisfies $(\chi_A-q)(A)b_1=0$.
+({prf:ref}`thm-cayley-hamilton`) $\chi_A(A)b_1=0$. The polynomial $\chi_A-q$ has at most the degree $3$ and satisfies $(\chi_A-q)(A)b_1=0$.
 So $\chi_A=q$, and $\det A=q(0)=1$.
 
 For $t\neq0$ let $s=t+t^{-1}$. Then $q(t)=t^2(s^2-s-3)$. So the zeros of $q$ are the solutions $t$ of $t+t^{-1}=s_1$ and of $t+t^{-1}=s_2$
@@ -716,34 +723,44 @@ constant, all its zeros have the absolute value $1$, and they are simple. Since 
 $\overline\mu$, and $g=t^2-s_2t+1$. But $s_2$ is irrational, a contradiction. By {prf:ref}`thm-ergodic-toral-endomorphisms` the automorphism
 is ergodic.
 :::
+
 % history
 
 Halmos proved in 1943 that a continuous automorphism of a compact abelian group is ergodic for the Haar measure if and only if the induced
 automorphism of the character group has no finite orbits besides that of the trivial character (Theorem 1, p. 620 of {cite}`Halmos1943`).
 The paper describes the automorphisms of the torus of dimension $n$ by the integer matrices with the determinant $1$ or $-1$ and deduces
-that ergodicity means that no eigenvalue is a root of unity (p. 623 of {cite}`Halmos1943`). Rokhlin published the corresponding theorem for
-endomorphisms in 1949: an endomorphism of a compact commutative group is ergodic if and only if the dual endomorphism of the character group
-is aperiodic (p. 333 of {cite}`Rokhlin1949`). The first example there is the torus with a nonsingular integer matrix. According to it the
-endomorphism is an automorphism if and only if the determinant is $1$ or $-1$, it is ergodic if and only if no eigenvalue is a root of
-unity, and in dimension $2$ the automorphisms that are not ergodic are those with the determinant $-1$ and the trace $0$, and those with the
-determinant $1$ and a trace of absolute value at most $2$ (pp. 339–340 of {cite}`Rokhlin1949`); this is a part of
-{prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`. Rokhlin adds that the main results were the subject of a report at the
-University of Moscow in February 1941, and that Halmos had published their essential part in 1943 {cite:p}`Rokhlin1949`. Both papers also
-show that ergodic maps of this kind are mixing.
+that such an automorphism is ergodic if and only if no eigenvalue of its matrix is a root of unity (p. 623 of {cite}`Halmos1943`). Kaplansky
+extended the criterion in 1949 to all compact groups: a continuous automorphism is ergodic if and only if the trivial representation is the
+only irreducible representation that has a finite orbit (p. 111 of {cite}`Kaplansky1949Groups`).
 
-Halmos's lectures of 1956 treat automorphisms of compact abelian groups by the same method, with the sum of the characters in a finite orbit
-as the invariant function (pp. 53–54 of {cite}`Halmos1956`), and work out the two-dimensional torus (pp. 8 and 55 of {cite}`Halmos1956`).
-Walters's book determines all continuous endomorphisms of the torus and decides which of them are surjective or bijective (Theorem 0.15, p.
-15 of {cite}`Walters1982`). It contains the criterion by characters for surjective endomorphisms of compact abelian groups, which it credits
-to Rokhlin and Halmos independently, and its consequence for the eigenvalues in the case of the torus (Theorem 1.10 and Corollary 1.10.1,
-pp. 30–31 of {cite}`Walters1982`). The proofs on this page follow this method. For affine maps with a surjective linear part on compact,
-connected, metrizable abelian groups the book has a criterion (Theorem 1.11, pp. 31–32 of {cite}`Walters1982`). On the torus it says that no
-eigenvalue is a root of unity different from $1$, and that the translation vector and the image of $T_{A-1}$ together generate a dense
-subgroup. In {prf:ref}`thm-ergodic-affine-maps-of-tori` the condition (c) stands in place of the second one.
+Rokhlin's paper of 1949 treats the continuous endomorphisms of a compact commutative group onto itself. Such a map is ergodic if and only if
+no character other than the trivial one has a finite orbit under the dual endomorphism (p. 333 of {cite}`Rokhlin1949`), and then it is
+mixing of all orders (p. 334 of {cite}`Rokhlin1949`). The first example is the torus with a nonsingular integer matrix. According to it the
+endomorphism is an automorphism if and only if the determinant is $1$ or $-1$, and it is ergodic if and only if no eigenvalue is a root of
+unity. In dimension $2$ the automorphisms that are not ergodic are those with the determinant $-1$ and the trace $0$, and those with the
+determinant $1$ and a trace of absolute value at most $2$ (pp. 339–340 of {cite}`Rokhlin1949`); this is the equivalence of (a) and (c) in
+{prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`. The introduction says that the contents of two sections, among them the one with
+the criterion for ergodicity, had been reported at the University of Moscow in February 1941, and that Halmos had published their essential
+part in 1943 (p. 329 of {cite}`Rokhlin1949`).
+
+Halmos's lectures of 1956 treat the automorphisms of compact abelian groups by the same method, with the sum of the characters in a finite
+orbit as the invariant function, and show that the ergodic ones are mixing (pp. 53–54 of {cite}`Halmos1956`). They work out the
+two-dimensional torus (pp. 8 and 55 of {cite}`Halmos1956`). Walters's book determines all continuous endomorphisms of the torus and decides
+which of them are surjective or bijective (Theorem 0.15, p. 15 of {cite}`Walters1982`). It contains the criterion by characters for
+surjective endomorphisms of compact abelian groups, which it credits to Rokhlin and Halmos independently, and its consequence for the
+eigenvalues in the case of the torus (Theorem 1.10 and Corollary 1.10.1, pp. 30–31 of {cite}`Walters1982`). The proofs on this page follow
+this method.
+
+For affine maps with a surjective linear part on compact, connected, metrizable abelian groups Walters's book has a criterion for
+ergodicity. On the torus it says that no eigenvalue of the matrix $A$ is a root of unity different from $1$, and that the translation vector
+and the image of $T_{A-1}$ together generate a dense subgroup (Theorem 1.11, pp. 31–32 of {cite}`Walters1982`). In
+{prf:ref}`thm-ergodic-affine-maps-of-tori` the condition (c) stands in place of the second one. The book adds that Hahn, Hoare, and Parry
+investigated the equivalence (p. 31 of {cite}`Walters1982`). A paper of Hahn of 1963 on the affine transformations of compact abelian
+groups, which we have not seen {cite:p}`Hahn1963`, is the one that Hoare and Parry say they supplement (p. 88 of {cite}`HoareParry1966`).
 
 The cat map is an example in the book of Arnold and Avez on classical mechanics. A figure shows the head of a cat, drawn in the unit square,
-and its images under the map and under its square (Example 1.16 and Figure 1.17, pp. 5–6 of {cite}`ArnoldAvez1968`). The book computes the
-orbits of the characters for this map, too (Example 10.1, p. 28 of {cite}`ArnoldAvez1968`).
+and its images under the map and under its square (Example 1.16 and Figure 1.17, pp. 5–6 of {cite}`ArnoldAvez1968`). The book also shows for
+this map that the trivial character is the only one with a finite orbit (Example 10.1, p. 28 of {cite}`ArnoldAvez1968`).
 
 % formalisation-note
 
@@ -752,10 +769,12 @@ factor of absolute value at least $2$ is in `Mathlib/Dynamics/Ergodic/AddCircle.
 on sets that are almost invariant under rotations of finite order, whose proof uses Lebesgue's density theorem in place of Fourier series.
 The ergodic rotations are in `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` (by Yury Kudryashov), and the characters of the torus and their
 orthonormal basis are in `Mathlib/Analysis/Fourier/AddCircleMulti.lean` (by David Loeffler). The other links point to Tau Ceti (by the Tau
-Ceti contributors). The toral endomorphisms, their iterates, kernels, and inverses, and the invariance of the Haar measure are in
-`TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`. In the directory of the same name `Ergodic.lean` has the Fourier coefficients and the
-criterion by the orbits of the characters, and `RootOfUnity.lean` has the two criteria by eigenvalues and by determinants. The lemma on
-finite orbits is in `TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices over an integral domain, and the matrix of the cat map
-with its determinant and its eigenvalues is in `TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic is in
+Ceti contributors). The toral endomorphisms, their iterates, kernels, and inverses, and the invariance of the Haar measure for $\det A\neq0$
+are in `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`. In the directory of the same name `Ergodic.lean` has the converse of this
+invariance, the Fourier coefficients, and the criterion by the orbits of the characters, and `RootOfUnity.lean` has the two criteria by
+eigenvalues and by determinants. The isomorphism of {prf:ref}`thm-kernel-of-a-toral-endomorphism` is in
+`TauCeti/Topology/Instances/AddCircle/Torus.lean`, for a power of a circle of any length. The lemma on finite orbits is in
+`TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices over an integral domain, and the matrix of the cat map with its determinant
+and its eigenvalues is in `TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic is in
 `TauCeti/Examples/Dynamics/Ergodic/CatMapErgodic.lean`. These files do not contain the classification of the continuous homomorphisms
 between tori, the ergodic affine maps of the torus, and the examples in dimensions $2$ and $4$ other than the first one and the cat map.

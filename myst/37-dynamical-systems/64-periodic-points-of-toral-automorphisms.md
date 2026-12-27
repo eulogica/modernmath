@@ -1,51 +1,49 @@
 (sec-periodic-points-of-toral-automorphisms)=
-# Periodic points and entropy of toral automorphisms
+# Periodic points of toral automorphisms
 
-A square matrix $A$ with integer entries acts on the torus $\mathbb{R}^d/\mathbb{Z}^d$, and the points that return to their place after $n$
-steps form a subgroup. If the number $|\det(1-A^n)|$ is not zero, it is the number of these points. For example, the matrix with the rows
-$(2,1)$ and $(1,1)$ gives the cat map of the two-dimensional torus. It has $1$ fixed point, $5$ points that return after two steps, $16$
-that return after three steps, and $45$ that return after four steps. The numbers grow like the powers of $\frac{3+\sqrt5}2$, the eigenvalue
-of the matrix outside the unit disc, and the topological entropy of the map is the logarithm of this eigenvalue.
+A periodic point of a toral automorphism is a point of the torus that returns to its place after finitely many steps. If no eigenvalue of
+the integer matrix $A$ of the automorphism is a root of unity, these are the points with rational coordinates, and exactly $|\det(1-A^n)|$
+points return after $n\geq1$ steps.
+
+For example, the matrix with the rows $(2,1)$ and $(1,1)$ gives the cat map of the two-dimensional torus. It has $1$ fixed point, $5$ points
+that return after two steps, $16$ that return after three steps, and $45$ that return after four steps. The numbers grow like the powers of
+$\frac{3+\sqrt5}2$, the eigenvalue of the matrix outside the unit disc. The cat map is also expansive: there is a distance $r>0$ such that
+any two different points are at some time, in the past or in the future, further apart than $r$. The reason is that no eigenvalue of the
+matrix has the absolute value $1$. Toral automorphisms with this property are called hyperbolic.
 
 This page contains, as its main results, the number of the periodic points of a toral endomorphism
 ({prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`); the theorem that the periodic points of a toral automorphism with only
-finitely many periodic points of each period are the points with rational coordinates
-({prf:ref}`thm-periodic-points-of-toral-automorphisms`); the zeta function, which is a rational function
-({prf:ref}`thm-zeta-function-of-toral-endomorphisms`); the expansiveness of the toral endomorphisms all of whose eigenvalues lie outside the
-closed unit disc ({prf:ref}`thm-expanding-toral-endomorphisms`) and of the hyperbolic toral automorphisms
-({prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`); and the theorem that the topological entropy is the sum of the logarithms of
-the absolute values of the eigenvalues outside the unit disc ({prf:ref}`thm-spectral-bound-for-the-entropy` and
-{prf:ref}`thm-entropy-of-toral-endomorphisms`).
+finitely many periodic points of each period $n\geq1$ are the points with rational coordinates
+({prf:ref}`thm-periodic-points-of-toral-automorphisms`); the zeta function of a toral endomorphism whose matrix has no root of unity as an
+eigenvalue, which is a rational function ({prf:ref}`thm-zeta-function-of-toral-endomorphisms`); and the expansiveness of the toral
+endomorphisms all of whose eigenvalues lie outside the closed unit disc ({prf:ref}`thm-expanding-toral-endomorphisms`) and of the hyperbolic
+toral automorphisms ({prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`).
 
 It also contains the description of the periodic points as a kernel ({prf:ref}`prop-periodic-points-as-a-kernel`); the orders of periodic
-points and the orbits of the points of finite order ({prf:ref}`prop-order-of-periodic-points` and
-{prf:ref}`prop-orbits-of-points-of-finite-order`); the density of the periodic points
+points ({prf:ref}`prop-order-of-periodic-points`) and the orbits of the points of finite order
+({prf:ref}`prop-orbits-of-points-of-finite-order`); the density of the periodic points
 ({prf:ref}`cor-density-of-periodic-points-of-toral-endomorphisms`) and the growth of their number
 ({prf:ref}`prop-growth-of-the-number-of-periodic-points`); the signs of the determinants $\det(1-A^n)$
-({prf:ref}`lem-signs-of-determinants`) and the signed zeta function ({prf:ref}`def-signed-zeta-function`,
-{prf:ref}`prop-signed-zeta-function` and {prf:ref}`prop-signed-zeta-function-in-dimension-two`), with the zeta function in dimension $2$
-({prf:ref}`cor-zeta-function-in-dimension-two`); the classes of periodic points modulo the image of $1-A$
-({prf:ref}`def-class-of-a-periodic-point` and {prf:ref}`prop-rules-for-classes-of-periodic-points`), their equidistribution
-({prf:ref}`thm-equidistribution-of-classes`), and the zeta function with classes ({prf:ref}`thm-zeta-function-with-classes`); lemmas on real
-matrices, on their powers and orbits, and on small orbits in the torus ({prf:ref}`lem-splitting-by-the-eigenvalues`,
-{prf:ref}`lem-growth-of-powers`, {prf:ref}`lem-bounded-orbits-of-matrices`, and {prf:ref}`lem-small-orbits-in-the-torus`); the definition of
-hyperbolic toral automorphisms ({prf:ref}`def-hyperbolic-toral-automorphism`) and the eigenvalues of expansive toral maps
-({prf:ref}`prop-eigenvalues-of-expansive-toral-maps`); Bowen balls of endomorphisms of groups
-({prf:ref}`prop-bowen-balls-of-endomorphisms`), of matrices ({prf:ref}`lem-volumes-of-bowen-balls-of-matrices`), and of the torus
-({prf:ref}`prop-bowen-balls-of-the-torus`), with the entropy as the rate at which their measure decreases
-({prf:ref}`prop-nets-covers-and-bowen-balls` and {prf:ref}`prop-entropy-by-bowen-balls`); the relation between the entropy and the periodic
-points ({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`); and examples ({prf:ref}`ex-periodic-points-of-the-cat-map` and
-{prf:ref}`ex-periodic-points-of-toral-endomorphisms`).
+({prf:ref}`lem-signs-of-determinants`); the signed zeta function ({prf:ref}`def-signed-zeta-function`) as a rational function
+({prf:ref}`prop-signed-zeta-function`) and in dimension $2$ ({prf:ref}`prop-signed-zeta-function-in-dimension-two`), with the zeta function
+in dimension $2$ ({prf:ref}`cor-zeta-function-in-dimension-two`); lemmas on real matrices, on the splitting of the space by the eigenvalues
+({prf:ref}`lem-splitting-by-the-eigenvalues`), on the growth of the powers ({prf:ref}`lem-growth-of-powers`), and on bounded orbits
+({prf:ref}`lem-bounded-orbits-of-matrices`), and a lemma on small orbits in the torus ({prf:ref}`lem-small-orbits-in-the-torus`); the
+definition of hyperbolic toral automorphisms ({prf:ref}`def-hyperbolic-toral-automorphism`) and the eigenvalues of expansive toral maps
+({prf:ref}`prop-eigenvalues-of-expansive-toral-maps`); the classes of periodic points modulo the image of $1-A$
+({prf:ref}`def-class-of-a-periodic-point`), with their rules ({prf:ref}`prop-rules-for-classes-of-periodic-points`), their equidistribution
+({prf:ref}`thm-equidistribution-of-classes`), and the signed zeta function with classes ({prf:ref}`thm-zeta-function-with-classes`); and
+examples ({prf:ref}`ex-periodic-points-of-the-cat-map` and {prf:ref}`ex-periodic-points-of-toral-endomorphisms`). The entropy of toral
+endomorphisms is the topic of [](#sec-entropy-of-toral-endomorphisms).
 
 **Conventions.** The notation is that of [](#sec-toral-endomorphisms): the torus $\mathbb{T}^d$ with $d\in\mathbb{N}$, the projection
-$\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$, the Haar
-measure $\lambda$ with $\lambda(\mathbb{T}^d)=1$, and the toral endomorphism $T_A$ of a matrix $A\in M_d(\mathbb{Z})$. The torus carries the
-metric $(u,v)\mapsto\|u-v\|$. For $M\in M_d(\mathbb{R})$ let $\|M\|$ be the maximum of $\|Mx\|$ for $\|x\|\leq1$. The eigenvalues of a real
-matrix, and of an endomorphism of a real vector space of finite dimension, are the complex zeros of its characteristic polynomial. If we say
-*with multiplicities*, each of them is repeated according to its multiplicity as a zero. Empty products are $1$, and empty sums are $0$. The
-volume $\operatorname{vol}(B)$ of a Borel set $B\subseteq\mathbb{R}^d$ is its Lebesgue measure. Periodic points and the sets
-$\mathrm{Per}_n(f)$ and $\mathrm{Per}(f)$ are as in {prf:ref}`def-periodic-point`. So a periodic point of period $n$ satisfies $f^n(u)=u$,
-and $n$ need not be the minimal period.
+$\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$, and the toral
+endomorphism $T_A$ of a matrix $A\in M_d(\mathbb{Z})$. The torus carries the metric $(u,v)\mapsto\|u-v\|$. For $M\in M_d(\mathbb{R})$ let
+$\|M\|$ be the maximum of $\|Mx\|$ for $\|x\|\leq1$. The eigenvalues of a real matrix, and of an endomorphism of a real vector space of
+finite dimension, are the complex zeros of its characteristic polynomial. If we say *with multiplicities*, each of them is repeated
+according to its multiplicity as a zero. Empty products are $1$, and empty sums are $0$. Periodic points and the sets $\mathrm{Per}_n(f)$
+and $\mathrm{Per}(f)$ are as in {prf:ref}`def-periodic-point`. So a periodic point of period $n$ satisfies $f^n(u)=u$, and $n$ need not be
+the minimal period.
 
 (sec-pt-periodic-points)=
 ## Periodic points
@@ -80,7 +78,7 @@ $$
 
 as one sees from an upper triangular matrix that is similar to $A$ over $\mathbb{C}$. So $T_A$ has only finitely many periodic points of
 each period $n\geq1$ if and only if no eigenvalue of $A$ is a root of unity. If $\det A\neq0$, this means that $T_A$ is ergodic for the Haar
-measure ({prf:ref}`thm-ergodic-toral-endomorphisms`).
+measure $\lambda$ with $\lambda(\mathbb{T}^d)=1$ ({prf:ref}`thm-ergodic-toral-endomorphisms`).
 
 :::{prf:proposition} Orders of periodic points
 :label: prop-order-of-periodic-points
@@ -163,14 +161,16 @@ The matrix $A$ is similar over $\mathbb{C}$ to an upper triangular matrix with t
 $\log|1-\mu_i^n|\to0$. If $|\mu_i|>1$, then $\frac1n\log|1-\mu_i^n|=\log|\mu_i|+\frac1n\log|1-\mu_i^{-n}|$, and the last term tends to $0$.
 :::
 
-If there are eigenvalues of absolute value $1$ that are not roots of unity, the numbers $|1-\mu_i^n|$ can be small, and the argument does
-not apply.
+The limit is the topological entropy of $T_A$ (see {prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`). If there are
+eigenvalues of absolute value $1$ that are not roots of unity, the numbers $|1-\mu_i^n|$ are small for some $n$, and the argument does not
+apply.
 
 (sec-pt-zeta)=
 ## The zeta function
 
-The number of the periodic points of period $n$ is the absolute value of $\det(1-A^n)$, and this determinant can be negative. Its sign
-depends on $n$ in a simple way.
+The number of the periodic points of period $n$ is the absolute value of $\det(1-A^n)$, if this determinant is not $0$. The determinants
+themselves are combinations of traces of powers of matrices, and so the zeta function that is formed with them is a rational function. The
+absolute values differ from them by signs, which depend on $n$ in a simple way.
 
 :::{prf:lemma} Signs of the determinants
 :label: lem-signs-of-determinants
@@ -194,8 +194,8 @@ $(-1)^a=\varepsilon\delta$ if $n$ is odd and $(-1)^{a+b}=\varepsilon$ if $n$ is 
 
 The derivative of $T_A^n$ at every point of the torus is the matrix $A^n$, and the sign of $\det(1-A^n)$ is the index of each fixed point of
 $T_A^n$, if this determinant is not $0$. If every point of $\mathrm{Per}_n(T_A)$ is counted with this sign, then the result is $\det(1-A^n)$
-by {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`. These numbers are also defined if $\det(1-A^n)=0$, and they are
-combinations of traces.
+by {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`. The numbers $\det(1-A^n)$ are also defined if $T_A^n$ has infinitely
+many fixed points, and for matrices over any field.
 
 :::{prf:definition} Signed zeta function
 :label: def-signed-zeta-function
@@ -308,6 +308,164 @@ $Z_A(\sigma z)^{-1}$, and the formula follows from {prf:ref}`prop-signed-zeta-fu
 $\sigma\operatorname{tr}A=|\operatorname{tr}A|$.
 :::
 
+(sec-pt-matrices)=
+## Matrices with eigenvalues inside and outside the unit disc
+
+The following lemmas on linear maps are used below for the expansiveness, and on [](#sec-entropy-of-toral-endomorphisms) for the entropy.
+
+:::{prf:lemma} Splitting by the eigenvalues
+:label: lem-splitting-by-the-eigenvalues
+
+Let $M\in M_d(\mathbb{R})$. There are linear subspaces $S$ and $U$ of $\mathbb{R}^d$ with $\mathbb{R}^d=S\oplus U$, $MS\subseteq S$, and
+$MU\subseteq U$ such that the eigenvalues with multiplicities of the restriction of $M$ to $S$ are the eigenvalues $\mu$ of $M$ with
+$|\mu|\leq1$, and those of the restriction to $U$ are the eigenvalues $\mu$ of $M$ with $|\mu|>1$.
+:::
+
+:::{prf:proof}
+The eigenvalues that are not real come in complex conjugate pairs with equal multiplicities and equal absolute values. So $\chi_M=gh$ with
+monic polynomials $g,h\in\mathbb{R}[t]$, where the zeros of $g$ are the eigenvalues with $|\mu|\leq1$ and those of $h$ are the others. The
+polynomials $g$ and $h$ are coprime. Let $S=\ker g(M)$ and $U=\ker h(M)$. By the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`)
+and {prf:ref}`prop-kernels-of-coprime-polynomials` the space $\mathbb{R}^d$ is the direct sum of $S$ and $U$, and both are invariant under
+$M$. The minimal polynomial of the restriction of $M$ to $S$ divides $g$. By {prf:ref}`prop-minimal-polynomial-endomorphism`(2) the
+characteristic polynomial $g'$ of this restriction has the same irreducible factors as the minimal polynomial. So all complex zeros of $g'$
+are zeros of $g$. In the same way all zeros of the characteristic polynomial $h'$ of the restriction to $U$ are zeros of $h$. By
+{prf:ref}`prop-characteristic-polynomial`(3) we have $g'h'=\chi_M=gh$, and so $g'=g$ and $h'=h$.
+:::
+
+:::{prf:lemma} Growth of the powers
+:label: lem-growth-of-powers
+
+Let $E$ be a real normed space of finite dimension, let $f\colon E\to E$ be linear, and let $\varrho>0$ be a number such that
+$|\mu|<\varrho$ for every eigenvalue $\mu$ of $f$. There is a constant $C\geq1$ with $\|f^n(x)\|\leq C\varrho^n\|x\|$ for all
+$n\in\mathbb{N}$ and $x\in E$.
+:::
+
+:::{prf:proof}
+By a choice of a basis we may assume that $E=\mathbb{R}^k$, and by {prf:ref}`thm-finite-dimensional-norms` that the norm is the maximum
+norm. The case $k=0$ is trivial. Let $k\geq1$, and let $M$ be the matrix of $f$. The matrices in $M_k(\mathbb{C})$ with the operator norm of
+the maximum norm on $\mathbb{C}^k$ form a Banach algebra, and the spectrum of $M$ in it is the set of the eigenvalues of $M$. So the Gelfand
+radius of $M$ is the largest absolute value of an eigenvalue ({prf:ref}`thm-spectral-radius-gelfand-radius`), and it is less than $\varrho$.
+By {prf:ref}`thm-gelfand-radius-limit`(2) there is a constant $C$ with $\|M^n\|\leq C\varrho^n$ for all $n\geq1$, and we may take $C\geq1$,
+so that it also holds for $n=0$.
+:::
+
+:::{prf:lemma} Bounded orbits
+:label: lem-bounded-orbits-of-matrices
+
+Let $M\in M_d(\mathbb{R})$.
+
+1. Let $|\mu|>1$ for every eigenvalue $\mu$ of $M$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{N}\}$ is bounded, then $x=0$.
+1. Let $M$ be invertible and without eigenvalues of absolute value $1$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{Z}\}$ is
+   bounded, then $x=0$.
+1. Let $M$ have an eigenvalue $\mu$ with $|\mu|\leq1$. There is $x\neq0$ in $\mathbb{R}^d$ for which $\{M^nx:n\in\mathbb{N}\}$ is bounded.
+   If $M$ is invertible and $|\mu|=1$, then there is $x\neq0$ for which $\{M^nx:n\in\mathbb{Z}\}$ is bounded.
+:::
+
+:::{prf:proof}
+(1) The same statement holds for a linear map $f$ of a real vector space $E$ of finite dimension into itself, and we prove it in this form.
+The number $0$ is not an eigenvalue, and so $f$ is bijective. The eigenvalues of $f^{-1}$ are the inverses of those of $f$. So there is
+$\varrho<1$ that is greater than all their absolute values, and by {prf:ref}`lem-growth-of-powers`
+$\|x\|=\|f^{-n}(f^n(x))\|\leq C\varrho^n\|f^n(x)\|$ for a norm on $E$ and all $n\in\mathbb{N}$. If the elements $f^n(x)$ are bounded, the
+right-hand side tends to $0$.
+
+(2) Let $\mathbb{R}^d=S\oplus U$ be the splitting of {prf:ref}`lem-splitting-by-the-eigenvalues`, and let $x=y+z$ with $y\in S$ and
+$z\in U$. The projections onto $S$ and $U$ are linear, hence continuous, and they commute with $M$. So the sets $\{M^ny:n\in\mathbb{Z}\}$
+and $\{M^nz:n\in\mathbb{Z}\}$ are bounded. By (1) for the restriction of $M$ to $U$ we have $z=0$. The restriction of $M$ to $S$ has only
+eigenvalues $\mu$ with $0<|\mu|<1$, and (1) for its inverse gives $y=0$.
+
+(3) There is $w\in\mathbb{C}^d$ with $w\neq0$ and $Mw=\mu w$. If the real part of $w$ is $0$, we replace $w$ by $iw$. So we may assume that
+the real part $x$ of $w$ is not $0$. The vector $M^nx$ is the real part of $\mu^nw$. So its coordinates are bounded by $|\mu|^n\max_j|w_j|$,
+for $n\in\mathbb{N}$, and also for negative $n$ if $M$ is invertible.
+:::
+
+The next lemma connects the torus with these linear maps: an orbit in the torus that stays small is the image of an orbit of the matrix that
+stays small.
+
+:::{prf:lemma} Small orbits in the torus
+:label: lem-small-orbits-in-the-torus
+
+Let $A\in M_d(\mathbb{Z})$, let $r\geq0$ with $\|A\|\,r\leq\frac12$, let $n\in\mathbb{N}$, and let $u\in\mathbb{T}^d$ with
+$\|T_A^k(u)\|\leq r$ for $0\leq k\leq n$. If $x\in\mathbb{R}^d$ with $\pi(x)=u$ and $\|x\|=\|u\|$, then $\|A^kx\|=\|T_A^k(u)\|\leq r$ for
+$0\leq k\leq n$.
+:::
+
+:::{prf:proof}
+We use induction on $k$. For $k=0$ this is the choice of $x$. Let the claim hold for some $k<n$. Then
+$\|A^{k+1}x\|\leq\|A\|\,\|A^kx\|\leq\|A\|\,r\leq\frac12$. By {prf:ref}`prop-properties-of-the-torus`(2) this implies
+$\|A^{k+1}x\|=\|\pi(A^{k+1}x)\|=\|T_A^{k+1}(u)\|\leq r$.
+:::
+
+(sec-pt-expansive)=
+## Expansive toral maps
+
+Two points of the torus whose orbits stay close to each other differ by a point whose orbit stays small. By the preceding lemmas the
+eigenvalues of the matrix decide whether there is such a point other than $0$.
+
+:::{prf:definition} Hyperbolic toral automorphism
+:label: def-hyperbolic-toral-automorphism
+
+A real square matrix is *hyperbolic* if none of its eigenvalues has the absolute value $1$. A *hyperbolic toral automorphism* is a map $T_A$
+for a hyperbolic matrix $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$.
+:::
+
+A hyperbolic toral automorphism is ergodic for the Haar measure ({prf:ref}`thm-ergodic-toral-endomorphisms`). For $d\leq1$ the only one is
+the map of the torus with one point. For $d=2$ the hyperbolic toral automorphisms are the ergodic ones
+({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`), and for $d=4$ there are ergodic toral automorphisms that are not hyperbolic
+({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
+
+:::{prf:theorem} Expanding toral endomorphisms
+:label: thm-expanding-toral-endomorphisms
+
+Let $A\in M_d(\mathbb{Z})$, and let $|\mu|>1$ for every eigenvalue $\mu$ of $A$. Then the toral endomorphism $T_A$ is positively expansive.
+:::
+
+:::{prf:proof}
+Choose $r>0$ with $\|A\|\,r\leq\frac12$. Let $u,v\in\mathbb{T}^d$ with $\|T_A^k(u)-T_A^k(v)\|\leq r$ for every $k\in\mathbb{N}$, and let
+$w=u-v$. Then $\|T_A^k(w)\|\leq r$ for every $k$. By {prf:ref}`prop-properties-of-the-torus`(2) there is $x\in\mathbb{R}^d$ with $\pi(x)=w$
+and $\|x\|=\|w\|$, and by {prf:ref}`lem-small-orbits-in-the-torus` we have $\|A^kx\|\leq r$ for every $k$. So $x=0$ by
+{prf:ref}`lem-bounded-orbits-of-matrices`(1), and $u=v$. Hence $r$ is an expansive constant, and $T_A$ is positively expansive by
+{prf:ref}`prop-expansive-constants`(1).
+:::
+
+:::{prf:theorem} Hyperbolic toral automorphisms are expansive
+:label: thm-hyperbolic-toral-automorphisms-are-expansive
+
+Every hyperbolic toral automorphism is expansive.
+:::
+
+:::{prf:proof}
+Let $T_A$ be such a map. The matrix $A^{-1}$ has integer entries, and $T_A^{-1}=T_{A^{-1}}$ ({prf:ref}`prop-toral-automorphisms`). Choose
+$r>0$ with $\|A\|\,r\leq\frac12$ and $\|A^{-1}\|\,r\leq\frac12$. Let $u,v\in\mathbb{T}^d$ with $\|T_A^k(u)-T_A^k(v)\|\leq r$ for every
+$k\in\mathbb{Z}$, let $w=u-v$, and let $x\in\mathbb{R}^d$ with $\pi(x)=w$ and $\|x\|=\|w\|$. By {prf:ref}`lem-small-orbits-in-the-torus` for
+$A$ and for $A^{-1}$ we have $\|A^kx\|\leq r$ for every $k\in\mathbb{Z}$. So $x=0$ by {prf:ref}`lem-bounded-orbits-of-matrices`(2), and
+$u=v$. Hence $r$ is an expansive constant, and $T_A$ is expansive by {prf:ref}`prop-expansive-constants`(1).
+:::
+
+The conditions on the eigenvalues are also necessary.
+
+:::{prf:proposition} Eigenvalues of expansive toral maps
+:label: prop-eigenvalues-of-expansive-toral-maps
+
+Let $A\in M_d(\mathbb{Z})$.
+
+1. If $T_A$ is positively expansive, then $|\mu|>1$ for every eigenvalue $\mu$ of $A$.
+1. If $T_A$ is bijective and expansive, then $T_A$ is a hyperbolic toral automorphism.
+:::
+
+:::{prf:proof}
+If the conclusion of (1) does not hold, then by {prf:ref}`lem-bounded-orbits-of-matrices`(3) there are $x\neq0$ in $\mathbb{R}^d$ and $c>0$
+with $\|A^nx\|\leq c$ for every $n\in\mathbb{N}$. In (2) we have $\det A=\pm1$ by {prf:ref}`prop-toral-automorphisms`, and if $A$ is not
+hyperbolic, there are such $x$ and $c$ with $\|A^nx\|\leq c$ for every $n\in\mathbb{Z}$. Let $r>0$, choose $t>0$ with
+$tc\leq\min(r,\frac12)$, and let $u=\pi(tx)$. Since $0<\|tx\|\leq\frac12$, we have $u\neq0$. For all these $n$ we have
+$\|T_A^n(u)-T_A^n(0)\|=\|\pi(tA^nx)\|\leq tc\leq r$. So $T_A$ is not positively expansive in (1), or not expansive in (2), with the constant
+$r$. Since $r$ is arbitrary, the claims follow from {prf:ref}`prop-expansive-constants`(1).
+:::
+
+So a toral automorphism is expansive if and only if it is hyperbolic. In particular the circle has no expansive automorphisms. For every
+$d\geq2$ the torus $\mathbb{T}^d$ has some: the polynomial $t^3-t-1$ has one real zero $\mu>1$ and two complex conjugate zeros of absolute
+value $\mu^{-1/2}<1$, and so one can take a block diagonal matrix whose blocks are copies of its companion matrix and of the matrix of the
+cat map. By {prf:ref}`cor-expansive-actions-on-compact-spaces` expansiveness does not depend on the metric that is chosen on the torus.
+
 (sec-pt-classes)=
 ## Classes of periodic points
 
@@ -400,385 +558,6 @@ The double sum can be ordered by the periodic orbits. Let $O$ be an orbit with $
 points belong to $\mathrm{Per}_n(T_A)$ if and only if $n=mk$ with $k\geq1$, and then their class is $kc_O$ by
 {prf:ref}`prop-rules-for-classes-of-periodic-points`(3). So $O$ contributes $\sum_{k\geq1}\frac{s_{mk}}k\,[kc_O]\,z^{mk}$.
 
-(sec-pt-matrices)=
-## Matrices with eigenvalues inside and outside the unit disc
-
-The following lemmas on linear maps are used for the expansiveness and for the entropy.
-
-:::{prf:lemma} Splitting by the eigenvalues
-:label: lem-splitting-by-the-eigenvalues
-
-Let $M\in M_d(\mathbb{R})$. There are linear subspaces $S$ and $U$ of $\mathbb{R}^d$ with $\mathbb{R}^d=S\oplus U$, $MS\subseteq S$, and
-$MU\subseteq U$ such that the eigenvalues with multiplicities of the restriction of $M$ to $S$ are the eigenvalues $\mu$ of $M$ with
-$|\mu|\leq1$, and those of the restriction to $U$ are the eigenvalues $\mu$ of $M$ with $|\mu|>1$.
-:::
-
-:::{prf:proof}
-The eigenvalues that are not real come in complex conjugate pairs with equal multiplicities and equal absolute values. So $\chi_M=gh$ with
-monic polynomials $g,h\in\mathbb{R}[t]$, where the zeros of $g$ are the eigenvalues with $|\mu|\leq1$ and those of $h$ are the others. The
-polynomials $g$ and $h$ are coprime. Let $S=\ker g(M)$ and $U=\ker h(M)$. By the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`)
-and {prf:ref}`prop-kernels-of-coprime-polynomials` the space $\mathbb{R}^d$ is the direct sum of $S$ and $U$, and both are invariant under
-$M$. The minimal polynomial of the restriction of $M$ to $S$ divides $g$. By {prf:ref}`prop-minimal-polynomial-endomorphism`(2) the
-characteristic polynomial $g'$ of this restriction has the same irreducible factors as the minimal polynomial. So all complex zeros of $g'$
-are zeros of $g$. In the same way all zeros of the characteristic polynomial $h'$ of the restriction to $U$ are zeros of $h$. By
-{prf:ref}`prop-characteristic-polynomial`(3) we have $g'h'=\chi_M=gh$, and so $g'=g$ and $h'=h$.
-:::
-
-:::{prf:lemma} Growth of the powers
-:label: lem-growth-of-powers
-
-Let $E$ be a real normed space of finite dimension, let $f\colon E\to E$ be linear, and let $\varrho>0$ be a number such that
-$|\mu|<\varrho$ for every eigenvalue $\mu$ of $f$. There is a constant $C\geq1$ with $\|f^n(x)\|\leq C\varrho^n\|x\|$ for all
-$n\in\mathbb{N}$ and $x\in E$.
-:::
-
-:::{prf:proof}
-By a choice of a basis we may assume that $E=\mathbb{R}^k$, and by {prf:ref}`thm-finite-dimensional-norms` that the norm is the maximum
-norm. The case $k=0$ is trivial. Let $k\geq1$, and let $M$ be the matrix of $f$. The matrices in $M_k(\mathbb{C})$ with the operator norm of
-the maximum norm on $\mathbb{C}^k$ form a Banach algebra, and the spectrum of $M$ in it is the set of the eigenvalues of $M$. So the Gelfand
-radius of $M$ is the largest absolute value of an eigenvalue ({prf:ref}`thm-spectral-radius-gelfand-radius`), and it is less than $\varrho$.
-By {prf:ref}`thm-gelfand-radius-limit`(2) there is a constant $C$ with $\|M^n\|\leq C\varrho^n$ for all $n\geq1$, and we may take $C\geq1$,
-so that it also holds for $n=0$.
-:::
-
-:::{prf:lemma} Bounded orbits
-:label: lem-bounded-orbits-of-matrices
-
-Let $M\in M_d(\mathbb{R})$.
-
-1. Let $|\mu|>1$ for every eigenvalue $\mu$ of $M$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{N}\}$ is bounded, then $x=0$.
-1. Let $M$ be invertible and without eigenvalues of absolute value $1$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{Z}\}$ is
-   bounded, then $x=0$.
-1. Let $M$ have an eigenvalue $\mu$ with $|\mu|\leq1$. There is $x\neq0$ in $\mathbb{R}^d$ for which $\{M^nx:n\in\mathbb{N}\}$ is bounded.
-   If $M$ is invertible and $|\mu|=1$, then there is $x\neq0$ for which $\{M^nx:n\in\mathbb{Z}\}$ is bounded.
-:::
-
-:::{prf:proof}
-(1) The same statement holds for a linear map $f$ of a real vector space $E$ of finite dimension into itself, and we prove it in this form.
-The number $0$ is not an eigenvalue, and so $f$ is bijective. The eigenvalues of $f^{-1}$ are the inverses of those of $f$. So there is
-$\varrho<1$ that is greater than all their absolute values, and by {prf:ref}`lem-growth-of-powers`
-$\|x\|=\|f^{-n}(f^n(x))\|\leq C\varrho^n\|f^n(x)\|$ for a norm on $E$ and all $n\in\mathbb{N}$. If the elements $f^n(x)$ are bounded, the
-right-hand side tends to $0$.
-
-(2) Let $\mathbb{R}^d=S\oplus U$ be the splitting of {prf:ref}`lem-splitting-by-the-eigenvalues`, and let $x=y+z$ with $y\in S$ and
-$z\in U$. The projections onto $S$ and $U$ are linear, hence continuous, and they commute with $M$. So the sets $\{M^ny:n\in\mathbb{Z}\}$
-and $\{M^nz:n\in\mathbb{Z}\}$ are bounded. By (1) for the restriction of $M$ to $U$ we have $z=0$. The restriction of $M$ to $S$ has only
-eigenvalues $\mu$ with $0<|\mu|<1$, and (1) for its inverse gives $y=0$.
-
-(3) There is $w\in\mathbb{C}^d$ with $w\neq0$ and $Mw=\mu w$. If the real part of $w$ is $0$, we replace $w$ by $iw$. So we may assume that
-the real part $x$ of $w$ is not $0$. The vector $M^nx$ is the real part of $\mu^nw$. So its coordinates are bounded by $|\mu|^n\max_j|w_j|$,
-for $n\in\mathbb{N}$, and also for negative $n$ if $M$ is invertible.
-:::
-
-A small orbit in the torus can be lifted to an orbit of the matrix.
-
-:::{prf:lemma} Small orbits in the torus
-:label: lem-small-orbits-in-the-torus
-
-Let $A\in M_d(\mathbb{Z})$, let $r\geq0$ with $\|A\|\,r\leq\frac12$, let $n\in\mathbb{N}$, and let $u\in\mathbb{T}^d$ with
-$\|T_A^k(u)\|\leq r$ for $0\leq k\leq n$. If $x\in\mathbb{R}^d$ with $\pi(x)=u$ and $\|x\|=\|u\|$, then $\|A^kx\|=\|T_A^k(u)\|\leq r$ for
-$0\leq k\leq n$.
-:::
-
-:::{prf:proof}
-We use induction on $k$. For $k=0$ this is the choice of $x$. Let the claim hold for some $k<n$. Then
-$\|A^{k+1}x\|\leq\|A\|\,\|A^kx\|\leq\|A\|\,r\leq\frac12$. By {prf:ref}`prop-properties-of-the-torus`(2) this implies
-$\|A^{k+1}x\|=\|\pi(A^{k+1}x)\|=\|T_A^{k+1}(u)\|\leq r$.
-:::
-
-(sec-pt-expansive)=
-## Expansive toral maps
-
-:::{prf:definition} Hyperbolic toral automorphism
-:label: def-hyperbolic-toral-automorphism
-
-A real square matrix is *hyperbolic* if none of its eigenvalues has the absolute value $1$. A *hyperbolic toral automorphism* is a map $T_A$
-for a hyperbolic matrix $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$.
-:::
-
-A hyperbolic toral automorphism is ergodic for the Haar measure ({prf:ref}`thm-ergodic-toral-endomorphisms`). For $d\leq1$ the only one is
-the map of the torus with one point. For $d=2$ the hyperbolic toral automorphisms are the ergodic ones
-({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`), and for $d=4$ there are ergodic toral automorphisms that are not hyperbolic
-({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
-
-:::{prf:theorem} Expanding toral endomorphisms
-:label: thm-expanding-toral-endomorphisms
-
-Let $A\in M_d(\mathbb{Z})$, and let $|\mu|>1$ for every eigenvalue $\mu$ of $A$. Then the toral endomorphism $T_A$ is positively expansive.
-:::
-
-:::{prf:proof}
-Choose $r>0$ with $\|A\|\,r\leq\frac12$. Let $u,v\in\mathbb{T}^d$ with $\|T_A^k(u)-T_A^k(v)\|\leq r$ for every $k\in\mathbb{N}$, and let
-$w=u-v$. Then $\|T_A^k(w)\|\leq r$ for every $k$. By {prf:ref}`prop-properties-of-the-torus`(2) there is $x\in\mathbb{R}^d$ with $\pi(x)=w$
-and $\|x\|=\|w\|$, and by {prf:ref}`lem-small-orbits-in-the-torus` we have $\|A^kx\|\leq r$ for every $k$. So $x=0$ by
-{prf:ref}`lem-bounded-orbits-of-matrices`(1), and $u=v$. Hence $T_A$ is positively expansive with the constant $r$, and it is positively
-expansive by {prf:ref}`prop-expansive-constants`(1).
-:::
-
-:::{prf:theorem} Hyperbolic toral automorphisms are expansive
-:label: thm-hyperbolic-toral-automorphisms-are-expansive
-
-Every hyperbolic toral automorphism is expansive.
-:::
-
-:::{prf:proof}
-Let $T_A$ be such a map. The matrix $A^{-1}$ has integer entries, and $T_A^{-1}=T_{A^{-1}}$ ({prf:ref}`prop-toral-automorphisms`). Choose
-$r>0$ with $\|A\|\,r\leq\frac12$ and $\|A^{-1}\|\,r\leq\frac12$. Let $u,v\in\mathbb{T}^d$ with $\|T_A^k(u)-T_A^k(v)\|\leq r$ for every
-$k\in\mathbb{Z}$, let $w=u-v$, and let $x\in\mathbb{R}^d$ with $\pi(x)=w$ and $\|x\|=\|w\|$. By {prf:ref}`lem-small-orbits-in-the-torus` for
-$A$ and for $A^{-1}$ we have $\|A^kx\|\leq r$ for every $k\in\mathbb{Z}$. So $x=0$ by {prf:ref}`lem-bounded-orbits-of-matrices`(2), and
-$u=v$. Hence $T_A$ is expansive with the constant $r$.
-:::
-
-The conditions on the eigenvalues are also necessary.
-
-:::{prf:proposition} Eigenvalues of expansive toral maps
-:label: prop-eigenvalues-of-expansive-toral-maps
-
-Let $A\in M_d(\mathbb{Z})$.
-
-1. If $T_A$ is positively expansive, then $|\mu|>1$ for every eigenvalue $\mu$ of $A$.
-1. If $T_A$ is bijective and expansive, then $T_A$ is a hyperbolic toral automorphism.
-:::
-
-:::{prf:proof}
-If the conclusion of (1) does not hold, then by {prf:ref}`lem-bounded-orbits-of-matrices`(3) there are $x\neq0$ in $\mathbb{R}^d$ and $c>0$
-with $\|A^nx\|\leq c$ for every $n\in\mathbb{N}$. In (2) we have $\det A=\pm1$ by {prf:ref}`prop-toral-automorphisms`, and if $A$ is not
-hyperbolic, there are such $x$ and $c$ with $\|A^nx\|\leq c$ for every $n\in\mathbb{Z}$. Let $r>0$, choose $t>0$ with
-$tc\leq\min(r,\frac12)$, and let $u=\pi(tx)$. Since $0<\|tx\|\leq\frac12$, we have $u\neq0$. For all these $n$ we have
-$\|T_A^n(u)-T_A^n(0)\|=\|\pi(tA^nx)\|\leq tc\leq r$. So $T_A$ is not positively expansive in (1), or not expansive in (2), with the constant
-$r$. Since $r$ is arbitrary, the claims follow from {prf:ref}`prop-expansive-constants`(1).
-:::
-
-So a toral automorphism is expansive if and only if it is hyperbolic. In particular the circle has no expansive automorphisms. For every
-$d\geq2$ the torus $\mathbb{T}^d$ has some: the polynomial $t^3-t-1$ has one real zero $\mu>1$ and two complex conjugate zeros of absolute
-value $\mu^{-1/2}<1$, and so one can take a block diagonal matrix whose blocks are its companion matrix and the matrix of the cat map. By
-{prf:ref}`cor-expansive-actions-on-compact-spaces` expansiveness does not depend on the metric that is chosen on the torus.
-
-(sec-pt-bowen-balls)=
-## Bowen balls
-
-The points that stay close to a given point during the first $n$ steps form a Bowen ball. For an endomorphism of a group all Bowen balls
-with the same radius and the same $n$ are translates of each other. So they have the same measure for an invariant measure, and their number
-in a covering of the group is determined by this measure.
-
-:::{prf:proposition} Bowen balls of endomorphisms
-:label: prop-bowen-balls-of-endomorphisms
-
-Let $G$ be a topological group with the identity element $e$ whose topology is induced by a metric $\varrho$ with
-$\varrho(gx,gy)=\varrho(x,y)$ for all $g,x,y\in G$. Let $T\colon G\to G$ be a homomorphism, let $r>0$ and $n\in\mathbb{N}$, and for $x\in G$
-let
-
-$$
-D_n(x,r)=\{y\in G:\varrho(T^k(x),T^k(y))<r\text{ for }0\leq k<n\}.
-$$
-
-Then $D_n(x,r)=x\,D_n(e,r)$ for every $x\in G$. If $T$ is continuous and $\mu$ is a left invariant Borel measure on $G$, then the sets
-$D_n(x,r)$ with $x\in G$ are open and have the same measure.
-:::
-
-:::{prf:proof}
-For $y\in G$ and $k\in\mathbb{N}$
-
-$$
-\varrho(T^k(x),T^k(y))=\varrho(e,T^k(x)^{-1}T^k(y))=\varrho(e,T^k(x^{-1}y)) .
-$$
-
-So $y\in D_n(x,r)$ if and only if $x^{-1}y\in D_n(e,r)$. If $T$ is continuous, then $D_n(x,r)$ is an intersection of finitely many open
-sets, and $\mu(D_n(x,r))=\mu(x\,D_n(e,r))=\mu(D_n(e,r))$.
-:::
-
-In the notation of {prf:ref}`def-dynamical-entourage` the set $D_n(x,r)$ is $U^T_n(x)$ for the entourage $U_r=\{(x,y):\varrho(x,y)<r\}$.
-
-:::{prf:proposition} Nets, covers, and Bowen balls
-:label: prop-nets-covers-and-bowen-balls
-
-Let $G$, $\varrho$, and $D_n(x,r)$ be as in {prf:ref}`prop-bowen-balls-of-endomorphisms`, let $T\colon G\to G$ be a continuous homomorphism,
-and let $\mu$ be a left invariant Borel measure on $G$ with $\mu(G)=1$. For $r>0$ let $U_r=\{(x,y)\in G\times G:\varrho(x,y)<r\}$. For all
-$n\in\mathbb{N}$ and $r>0$
-
-$$
-\begin{gathered}
-\mathrm{net}_n(T,G,U_r)\leq\frac1{\mu(D_n(e,r))},\\
-\mathrm{cov}_n(T,G,U_{2r})\leq\frac1{\mu(D_n(e,r))}\leq\mathrm{cov}_n(T,G,U_r),
-\end{gathered}
-$$
-
-where $\frac10=\infty$.
-:::
-
-:::{prf:proof}
-Let $c=\mu(D_n(e,r))$. This is the measure of $D_n(x,r)$ for every $x\in G$. If $s$ is a finite $(U_r,n)$-dynamical net, then the sets
-$D_n(x,r)$ with $x\in s$ are pairwise disjoint, and so $|s|\,c\leq1$. This is the first inequality. By the triangle inequality
-$U_r\circ U_r\subseteq U_{2r}$. So
-
-$$
-\mathrm{cov}_n(T,G,U_{2r})\leq\mathrm{cov}_n(T,G,U_r\circ U_r)\leq\mathrm{net}_n(T,G,U_r)
-$$
-
-by {prf:ref}`prop-cover-numbers`(1) and {prf:ref}`prop-covers-nets`(2). If $s$ is a finite $(U_r,n)$-dynamical cover of $G$, then for every
-$x\in G$ there is $y\in s$ with $x\in D_n(y,r)$. So $G$ is the union of the sets $D_n(y,r)$ with $y\in s$, and $1\leq|s|\,c$. This is the
-last inequality.
-:::
-
-:::{prf:proposition} Entropy by Bowen balls
-:label: prop-entropy-by-bowen-balls
-
-Under the hypotheses of {prf:ref}`prop-nets-covers-and-bowen-balls`, and for the uniformity of the metric $\varrho$, the topological entropy
-of $T$ is
-
-$$
-h(T,G)=\sup_{r>0}\ \limsup_{n\to\infty}\Bigl(-\frac1n\log\mu(D_n(e,r))\Bigr) .
-$$
-
-The upper limit does not increase if $r$ is replaced by a larger number.
-:::
-
-:::{prf:proof}
-Let $b(r)$ be the upper limit. If $r\leq r'$, then $D_n(e,r)\subseteq D_n(e,r')$, and so $b(r)\geq b(r')$. By
-{prf:ref}`prop-nets-covers-and-bowen-balls` we have $h_{\mathrm{net}}(T,G,U_r)\leq b(r)\leq h_{\mathrm{cov}}(T,G,U_r)$. The sets $U_r$ form
-a fundamental system of entourages ({prf:ref}`prop-metric-balls`(5)). So $h(T,G)$ is the supremum of the numbers $h_{\mathrm{cov}}(T,G,U_r)$
-by {prf:ref}`prop-entropy-basic`(4). It is also the supremum of the numbers $h_{\mathrm{net}}(T,G,U_r)$ by {prf:ref}`thm-entropy-nets`,
-since $h_{\mathrm{net}}(T,G,U)\leq h_{\mathrm{net}}(T,G,U_r)$ for $U_r\subseteq U$ ({prf:ref}`prop-cover-numbers`(1)).
-:::
-
-For linear maps the volumes of the Bowen balls can be computed up to subexponential factors.
-
-:::{prf:lemma} Volumes of Bowen balls of a matrix
-:label: lem-volumes-of-bowen-balls-of-matrices
-
-Let $M\in M_d(\mathbb{R})$, let $D$ be the product of the absolute values $|\mu|>1$ of the eigenvalues of $M$ outside the closed unit disc,
-with multiplicities, and let $r>0$. For $n\in\mathbb{N}$ let
-
-$$
-B_n=\{x\in\mathbb{R}^d:\|M^kx\|<r\text{ for }0\leq k<n\}.
-$$
-
-For every $\varrho>1$ there are constants $c>0$ and $C>0$ with $c\,(\varrho D)^{-n}\leq\operatorname{vol}(B_n)\leq C\,D^{-n}$ for all
-$n\geq1$. So $\frac1n\log\operatorname{vol}(B_n)\to-\log D$ for $n\to\infty$.
-:::
-
-:::{prf:proof}
-Let $d\geq1$; for $d=0$ all volumes are $1$, and $D=1$. Let $\mathbb{R}^d=S\oplus U$ be the splitting of
-{prf:ref}`lem-splitting-by-the-eigenvalues`, and let $f$ and $g$ be the restrictions of $M$ to $S$ and to $U$. Then $g$ is bijective, and
-$|\det g|=D$ by {prf:ref}`cor-trace-determinant-eigenvalues`. A basis of $S$ and a basis of $U$ form a basis of $\mathbb{R}^d$. In the
-coordinates of these bases Lebesgue measure on $\mathbb{R}^d$ is a multiple of the product of the Lebesgue measures on the coordinates of
-$S$ and of $U$ ({prf:ref}`prop-haar-measures-on-vector-spaces`(1)). So there are Haar measures $\mu_S$ and $\mu_U$ on $S$ and $U$ with
-$\operatorname{vol}(\{y+z:y\in V,z\in W\})=\mu_S(V)\,\mu_U(W)$ for all Borel sets $V\subseteq S$ and $W\subseteq U$, where the measure of a
-space of dimension $0$ is a multiple of the unit mass at its point. The projections onto $S$ and $U$ are continuous. So there is
-$\kappa\geq1$ with $\|y\|\leq\kappa\|y+z\|$ and $\|z\|\leq\kappa\|y+z\|$ for all $y\in S$ and $z\in U$.
-
-If $n\geq1$ and $x=y+z\in B_n$ with $y\in S$ and $z\in U$, then $\|y\|<\kappa r$ and $\|g^{n-1}(z)\|<\kappa r$, because $g^{n-1}(z)$ is the
-component of $M^{n-1}x$ in $U$. So $\operatorname{vol}(B_n)\leq\mu_S(V)\,\mu_U(g^{-(n-1)}(W))=\mu_S(V)\,\mu_U(W)\,D^{-(n-1)}$ with the balls
-$V=\{y\in S:\|y\|<\kappa r\}$ and $W=\{z\in U:\|z\|<\kappa r\}$ ({prf:ref}`prop-haar-measures-on-vector-spaces`(2)). This is the upper
-bound.
-
-Let $\varrho>1$ and $\varrho_0=\varrho^{1/d}>1$. All eigenvalues of $f$ have an absolute value less than $\varrho_0$, and those of $g^{-1}$
-have an absolute value less than $1$. By {prf:ref}`lem-growth-of-powers` there is $C_0\geq1$ with $\|f^k(y)\|\leq C_0\varrho_0^k\|y\|$ and
-$\|g^{-k}(z)\|\leq C_0\|z\|$ for all $k\in\mathbb{N}$, $y\in S$, and $z\in U$. Let $\eta=\frac r{2C_0}$, and let $V$ and $W$ now be the open
-balls of radius $\eta$ in $S$ and $U$ with the centre $0$. Let $n\geq1$, $y\in\varrho_0^{-n}V$, and $z\in g^{-n}(W)$. For $0\leq k<n$ we
-have $\|f^k(y)\|<C_0\varrho_0^{k-n}\eta\leq\frac r2$ and $\|g^k(z)\|=\|g^{-(n-k)}(g^n(z))\|<C_0\eta=\frac r2$. So $\|M^k(y+z)\|<r$, and
-$y+z\in B_n$. Hence
-
-$$
-\begin{aligned}
-\operatorname{vol}(B_n)&\geq\mu_S(\varrho_0^{-n}V)\,\mu_U(g^{-n}(W))=\varrho_0^{-n\dim S}\,D^{-n}\,\mu_S(V)\,\mu_U(W)\\
-&\geq(\varrho D)^{-n}\,\mu_S(V)\,\mu_U(W) .
-\end{aligned}
-$$
-
-The last claim follows, because $\varrho>1$ is arbitrary.
-:::
-
-:::{prf:proposition} Bowen balls of the torus
-:label: prop-bowen-balls-of-the-torus
-
-Let $A\in M_d(\mathbb{Z})$, let $0<r\leq\frac12$ and $n\geq1$, and let
-
-$$
-\begin{aligned}
-B_n&=\{x\in\mathbb{R}^d:\|A^kx\|<r\text{ for }0\leq k<n\},\\
-D_n&=\{u\in\mathbb{T}^d:\|T_A^k(u)\|<r\text{ for }0\leq k<n\}.
-\end{aligned}
-$$
-
-Then $\operatorname{vol}(B_n)\leq\lambda(D_n)$. If moreover $\|A\|\,r\leq\frac12$, then $\operatorname{vol}(B_n)=\lambda(D_n)$.
-:::
-
-:::{prf:proof}
-Let $Q=\prod_j(-\frac12,\frac12]$. By {prf:ref}`prop-properties-of-the-torus`(3) we have
-$\lambda(D_n)=\operatorname{vol}(Q\cap\pi^{-1}(D_n))$. Let $x\in B_n$. Then $\|x\|<r\leq\frac12$, and so $x\in Q$. Moreover
-$\|T_A^k(\pi(x))\|=\|\pi(A^kx)\|\leq\|A^kx\|<r$ for $0\leq k<n$, and so $\pi(x)\in D_n$. Hence $B_n\subseteq Q\cap\pi^{-1}(D_n)$, and the
-inequality follows.
-
-Let $\|A\|\,r\leq\frac12$, and let $x\in Q$ with $u=\pi(x)\in D_n$. Then $\|x\|\leq\frac12$, and so $\|x\|=\|u\|$
-({prf:ref}`prop-properties-of-the-torus`(2)). By {prf:ref}`lem-small-orbits-in-the-torus` $\|A^kx\|=\|T_A^k(u)\|<r$ for $0\leq k<n$. So
-$x\in B_n$, and $B_n=Q\cap\pi^{-1}(D_n)$.
-:::
-
-(sec-pt-entropy)=
-## Entropy
-
-:::{prf:theorem} Spectral bound for the entropy
-:label: thm-spectral-bound-for-the-entropy
-
-Let $A\in M_d(\mathbb{Z})$, and let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The topological entropy of $T_A$
-satisfies
-
-$$
-h(T_A,\mathbb{T}^d)\leq\sum_{|\mu_i|>1}\log|\mu_i| .
-$$
-:::
-
-:::{prf:proof}
-The metric $\|u-v\|$ of $\mathbb{T}^d$ is invariant under translations and induces the topology
-({prf:ref}`prop-properties-of-the-torus`(2)), and $\lambda$ is an invariant Borel measure with $\lambda(\mathbb{T}^d)=1$. So
-{prf:ref}`prop-entropy-by-bowen-balls` applies to $T_A$, and it is enough to consider radii $r\leq\frac12$. For such $r$ and $n\geq1$ let
-$B_n$ and $D_n$ be as in {prf:ref}`prop-bowen-balls-of-the-torus`. Then
-
-$$
--\frac1n\log\lambda(D_n)\leq-\frac1n\log\operatorname{vol}(B_n) ,
-$$
-
-and by {prf:ref}`lem-volumes-of-bowen-balls-of-matrices` the right-hand side converges to $\sum_{|\mu_i|>1}\log|\mu_i|$ for $n\to\infty$.
-:::
-
-:::{prf:theorem} Entropy of toral endomorphisms
-:label: thm-entropy-of-toral-endomorphisms
-
-Let $A\in M_d(\mathbb{Z})$, and let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The topological entropy of $T_A$ is
-
-$$
-h(T_A,\mathbb{T}^d)=\sum_{|\mu_i|>1}\log|\mu_i| .
-$$
-:::
-
-:::{prf:proof}
-The inequality $\leq$ is {prf:ref}`thm-spectral-bound-for-the-entropy`. Choose $r>0$ with $r\leq\frac12$ and $\|A\|\,r\leq\frac12$, and let
-$B_n$ and $D_n$ be as in {prf:ref}`prop-bowen-balls-of-the-torus`. Then $\lambda(D_n)=\operatorname{vol}(B_n)$ for every $n\geq1$. So
-$-\frac1n\log\lambda(D_n)$ converges to $\sum_{|\mu_i|>1}\log|\mu_i|$ by {prf:ref}`lem-volumes-of-bowen-balls-of-matrices`, and by
-{prf:ref}`prop-entropy-by-bowen-balls`, applied to $T_A$, $\lambda$, and the metric $\|u-v\|$, this limit is at most $h(T_A,\mathbb{T}^d)$.
-:::
-
-No condition on the determinant is needed. If all eigenvalues have an absolute value of at most $1$, the entropy is $0$, although the powers
-of $A$ need not be bounded, as for the map $(u,v)\mapsto(u+v,v)$.
-
-:::{prf:corollary} Entropy and periodic points
-:label: cor-entropy-and-periodic-points-of-toral-endomorphisms
-
-Let $A\in M_d(\mathbb{Z})$.
-
-1. If $d\geq1$ and $T_A$ is ergodic for the Haar measure, then $h(T_A,\mathbb{T}^d)>0$.
-1. If no eigenvalue of $A$ has the absolute value $1$, and if $p_n$ is the number of the points $u\in\mathbb{T}^d$ with $T_A^n(u)=u$, then
-   $\frac1n\log p_n\to h(T_A,\mathbb{T}^d)$ for $n\to\infty$.
-:::
-
-:::{prf:proof}
-(1) By {prf:ref}`prop-eigenvalue-outside-the-unit-disc` the matrix $A$ has an eigenvalue outside the closed unit disc, and
-{prf:ref}`thm-entropy-of-toral-endomorphisms` applies. (2) By {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms` we have
-$p_n=|\det(1-A^n)|$, and the claim follows from {prf:ref}`prop-growth-of-the-number-of-periodic-points` and
-{prf:ref}`thm-entropy-of-toral-endomorphisms`.
-:::
-
 (sec-pt-examples)=
 ## Examples
 
@@ -792,8 +571,7 @@ Let $T_P$ be the cat map $(u,v)\mapsto(2u+v,u+v)$ of $\mathbb{T}^2$.
 1. The point $0$ is the only fixed point of $T_P$. The four other points $u$ with $T_P^2(u)=u$ are the points $\pi(\frac j5,\frac{2j}5)$
    with $j=1,2,3,4$. They have the minimal period $2$.
 1. The zeta function of $T_P$ is $\frac{(1-z)^2}{1-3z+z^2}$, and the signed zeta function of $P$ is $1-\sum_{n\geq1}nz^n$.
-1. The periodic points of $T_P$ are the points with rational coordinates. The map $T_P$ is expansive, and its topological entropy is
-   $\log\frac{3+\sqrt5}2$.
+1. The periodic points of $T_P$ are the points with rational coordinates, and $T_P$ is expansive.
 :::
 
 :::{prf:proof}
@@ -811,97 +589,85 @@ period of the others is $2$ by {prf:ref}`thm-minimal-period`(2).
 (3) This is {prf:ref}`cor-zeta-function-in-dimension-two` with $\sigma=1$, and {prf:ref}`prop-signed-zeta-function-in-dimension-two`(2) with
 $\det(1-P)=-1$.
 
-(4) By (1) we have $\det(1-P^n)\neq0$ for every $n\geq1$, and {prf:ref}`thm-periodic-points-of-toral-automorphisms` applies. The other
-claims are {prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive` and {prf:ref}`thm-entropy-of-toral-endomorphisms`.
+(4) By (1) we have $\det(1-P^n)\neq0$ for every $n\geq1$, and {prf:ref}`thm-periodic-points-of-toral-automorphisms` applies. The second
+claim is {prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`.
 :::
 
 :::{prf:example} Periodic points of toral endomorphisms
 :label: ex-periodic-points-of-toral-endomorphisms
 
 1. Let $d\geq1$, and let $m$ be an integer with $|m|\geq2$. The map $u\mapsto mu$ of $\mathbb{T}^d$ has $|m^n-1|^d$ periodic points of
-   period $n\geq1$. It is positively expansive, and its topological entropy is $d\log|m|$.
-1. The fixed points of the toral automorphism $(u,v)\mapsto(u+v,v)$ of $\mathbb{T}^2$ are the infinitely many points $(u,0)$. Its
-   topological entropy is $0$, and it is not expansive.
+   period $n\geq1$, and it is positively expansive.
+1. The fixed points of the toral automorphism $(u,v)\mapsto(u+v,v)$ of $\mathbb{T}^2$ are the infinitely many points $(u,0)$, and it is not
+   expansive.
 1. The point $(0,\frac12+\mathbb{Z})$ is a fixed point of the map $(u,v)\mapsto(2u,3v)$, although its order $2$ divides the determinant $6$
    of the matrix. The point $(\frac12+\mathbb{Z},0)$ has the same order, but it is not a periodic point.
 1. The ergodic toral automorphism of $\mathbb{T}^4$ in {prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues` has only finitely many
-   periodic points of each period $n\geq1$, but it is not expansive. Its topological entropy is $\log\mu$, where $\mu>1$ is the larger
-   solution of $\mu+\mu^{-1}=\frac{1+\sqrt{13}}2$.
+   periodic points of each period $n\geq1$, but it is not expansive.
 :::
 
 :::{prf:proof}
 (1) The matrix is $A=m1$, and $\det(1-A^n)=(1-m^n)^d$. The only eigenvalue is $m$, with the multiplicity $d$. So the claims follow from
-{prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`, {prf:ref}`thm-expanding-toral-endomorphisms`, and
-{prf:ref}`thm-entropy-of-toral-endomorphisms`.
+{prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms` and {prf:ref}`thm-expanding-toral-endomorphisms`.
 
-(2) The equation $(u+v,v)=(u,v)$ means that $v=0$. The only eigenvalue of the matrix is $1$. So the entropy is $0$ by
-{prf:ref}`thm-entropy-of-toral-endomorphisms`, and the map is not expansive by {prf:ref}`prop-eigenvalues-of-expansive-toral-maps`(2).
+(2) The equation $(u+v,v)=(u,v)$ means that $v=0$. The only eigenvalue of the matrix is $1$, and so the map is not expansive by
+{prf:ref}`prop-eigenvalues-of-expansive-toral-maps`(2).
 
 (3) We have $3\cdot\frac12=\frac12+1$ and $2\cdot\frac12=1$. So the second point is mapped to the fixed point $0$.
 
 (4) The first claim follows from {prf:ref}`cor-ergodicity-and-determinants` and
 {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`, and the second one from
-{prf:ref}`prop-eigenvalues-of-expansive-toral-maps`(2). By the proof of {prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues` the matrix
-has the eigenvalues $\mu$ and $\mu^{-1}$, which are the solutions of the equation, and two eigenvalues of absolute value $1$. So the entropy
-is $\log\mu$ by {prf:ref}`thm-entropy-of-toral-endomorphisms`.
+{prf:ref}`prop-eigenvalues-of-expansive-toral-maps`(2), because the matrix has eigenvalues of absolute value $1$.
 :::
 
 % history
 
-In a survey of 1967 Smale takes the diffeomorphisms of the torus $\mathbb{T}^n$ given by hyperbolic matrices in $GL(n,\mathbb{Z})$ as the
-simplest examples of Anosov diffeomorphisms. The survey says that their periodic points are dense, and counts them with the trace formula of
-Lefschetz (pp. 757–758 of {cite}`Smale1967`). According to Smale, Thom had communicated the two-dimensional example (p. 763 of
-{cite}`Smale1967`). For the zeta function in which every fixed point of an iterate is counted with its index, Smale gives the product of
-{prf:ref}`prop-signed-zeta-function`, written with the eigenvalues, and obtains the zeta function itself from it by a change of the sign of
-the variable or by taking the inverse, where this is necessary (Propositions 4.14 and 4.15, pp. 768–769 of {cite}`Smale1967`). Baake,
-Roberts, and Weiss have the zeta function of {prf:ref}`cor-zeta-function-in-dimension-two` for hyperbolic matrices in $GL(2,\mathbb{Z})$
-(Proposition 1 of {cite}`BaakeRobertsWeiss2008`). Baake, Lau, and Paskunas proved {prf:ref}`thm-zeta-function-of-toral-endomorphisms`. They
-count isolated fixed points and show that with this convention the formula holds for every integer matrix, also if there are roots of unity
-among the eigenvalues (Theorem 1 of {cite}`BaakeLauPaskunas2010`).
+The zeta function of {prf:ref}`def-dynamical-zeta-function` goes back to a paper of Artin and Mazur of 1965, which counts the isolated
+periodic points of a map (pp. 3 and 5 of the Russian translation of {cite}`ArtinMazur1965`). Smale's survey of 1967 uses it for
+diffeomorphisms with only finitely many periodic points of each period (p. 764 of {cite}`Smale1967`). The survey takes the diffeomorphisms
+of the torus $\mathbb{T}^n$ given by hyperbolic matrices in $GL(n,\mathbb{Z})$ as the simplest examples of Anosov diffeomorphisms, says that
+their periodic points are dense, and counts them with the trace formula of Lefschetz (pp. 757–758 of {cite}`Smale1967`). The two-dimensional
+example had been communicated to Smale by Thom (p. 764 of {cite}`Smale1967`). For these diffeomorphisms Smale gives the zeta function in
+which every fixed point of an iterate is counted with its index. It is the product of {prf:ref}`prop-signed-zeta-function`, written with the
+eigenvalues. The zeta function itself is obtained from it by a change of the sign of the variable or by taking the inverse, where this is
+necessary (Propositions 4.14 and 4.15, pp. 768–769 of {cite}`Smale1967`).
 
-That the periodic points of an ergodic toral automorphism are the points with rational coordinates is a theorem in the book of Walters,
-which remarks that the points with rational coordinates are periodic points of every toral automorphism (Theorem 5.11 and its proof, pp.
-129–130 of {cite}`Walters1982`). The proofs of {prf:ref}`prop-order-of-periodic-points` and {prf:ref}`prop-orbits-of-points-of-finite-order`
-on this page also give statements on endomorphisms.
+Baake, Roberts, and Weiss have the zeta function of {prf:ref}`cor-zeta-function-in-dimension-two` for hyperbolic matrices in
+$GL(2,\mathbb{Z})$, as a generalisation of a result of a paper of Degli Esposti and Isola {cite:p}`DegliEspostiIsola1995`, which we have not
+seen (Introduction and Proposition 1 of {cite}`BaakeRobertsWeiss2008`). Baake, Lau, and Paskunas call the formula of
+{prf:ref}`thm-zeta-function-of-toral-endomorphisms` well known for integer matrices without roots of unity among their eigenvalues, with
+references to Smale and to a monograph of Fel'shtyn (pp. 2 and 5 of {cite}`BaakeLauPaskunas2010`). The monograph proves the corresponding
+formula for the Nielsen zeta function of a continuous map of a nilmanifold into itself, if the Reidemeister numbers of all iterates are
+finite (Theorem 45 of {cite}`Felshtyn1996`). Baake, Lau, and Paskunas give an elementary proof, by the signs of the determinants and the
+traces of the exterior powers, which is also the proof on this page. They count isolated fixed points and show that with this convention the
+formula holds for every integer matrix, also if there are roots of unity among the eigenvalues (Theorem 1 of {cite}`BaakeLauPaskunas2010`).
+The two papers and the monograph are cited in the versions that their authors have posted.
 
 Eisenberg proved in 1966 that an automorphism of a real or complex vector space of finite dimension is expansive if and only if no
 eigenvalue has the absolute value $1$ (Theorem 1, p. 307 of {cite}`Eisenberg1966Automorphisms`), and in a second paper that for $n>1$ the
 expansive automorphisms of the $n$-dimensional torus are those given by the matrices with this property (Theorem 4, p. 319 of
-{cite}`Eisenberg1966`). There Eisenberg mentions an earlier result of Reddy on matrices with $n$ distinct real eigenvalues (p. 318 of
-{cite}`Eisenberg1966`). The book of Walters has the criterion for tori of every dimension, with the sketch of a proof (Section 5.6, Example
-(2), pp. 143–144 of {cite}`Walters1982`).
+{cite}`Eisenberg1966`). This paper mentions an earlier result of Reddy on matrices with $n$ distinct real eigenvalues (p. 318 of
+{cite}`Eisenberg1966`); Reddy's paper we have not seen {cite:p}`Reddy1965`. For an integer $k$ with $|k|\geq2$ Eisenberg also proved that
+the map $x\mapsto x^k$ of a compact connected group is positively expansive if and only if the group is a torus (Theorem 6, p. 320 of
+{cite}`Eisenberg1966`). The book of Walters has the criterion for the automorphisms of tori, with the sketch of a proof (Section 5.6,
+Example (2), pp. 143–144 of {cite}`Walters1982`).
 
-Arnold and Avez attribute the formula for the entropy to Sinai in the case of the ergodic automorphisms of the two-dimensional torus with
-the determinant $1$. They state it for an ergodic automorphism of a torus of any dimension whose matrix has distinct eigenvalues, with a
-reference to Genis and to a correction by Abramov (Example 12.29, p. 43 of {cite}`ArnoldAvez1968`). In these statements the entropy is that
-of the Haar measure. Bowen introduced in 1971 the topological entropy of a uniformly continuous map of a metric space. The paper proves that
-it is the rate at which the measure of the sets of points with nearby orbits decreases, if there is a measure for which these sets have
-comparable measures for all centres (Proposition 7, p. 405 of {cite}`Bowen1971`). For an endomorphism of a Lie group it deduces that the
-entropy is the sum of the logarithms of the absolute values of the eigenvalues of the derivative at the identity outside the unit disc
-(Corollary 16, p. 409 of {cite}`Bowen1971`). It calls the formula for tori well known (p. 402 of {cite}`Bowen1971`). Walters has it for
-affine maps of the torus with a surjective linear part (Theorem 8.15, p. 203 of {cite}`Walters1982`). The proof of
-{prf:ref}`thm-entropy-of-toral-endomorphisms` follows this method.
-
-Walters also shows that the entropy of an expansive toral automorphism is the exponential growth rate of the number of its periodic points,
-and adds that this holds for every ergodic toral automorphism, with a more delicate proof (Theorem 8.18, p. 205 of {cite}`Walters1982`).
-Lind explains the difficulty for an ergodic toral automorphism that has eigenvalues of absolute value $1$. The existence of the limit is
-equivalent to a theorem of Gelfond, by which for such an eigenvalue $\mu$ and $\varepsilon>0$ the inequality $|\mu^k-1|<e^{-\varepsilon k}$
-has only finitely many solutions $k$ (p. 55 of {cite}`Lind1982`).
+That the periodic points of an ergodic toral automorphism are the points with rational coordinates is a theorem in the book of Walters,
+which adds that the points with rational coordinates are periodic points of every toral automorphism (Theorem 5.11 and its proof, pp.
+129–130 of {cite}`Walters1982`). The proofs of {prf:ref}`prop-order-of-periodic-points` and {prf:ref}`prop-orbits-of-points-of-finite-order`
+on this page also give statements on endomorphisms.
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The periodic points, their number, and their orders
 are in `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`. The file `TauCeti/Dynamics/TorusAutomorphism.lean` treats invertible integer
 matrices on a power of a circle of any length, with the signed count of the periodic points and the signed zeta function in dimension $2$.
-The files `Basic.lean` and `Zeta.lean` of the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic
-points. The zeta function with classes is given there for invertible integer matrices, as a product over the periodic orbits in a Novikov
-ring. The expansive toral maps are in `TauCeti/Dynamics/Expansive/Toral.lean`, and the lemmas on real matrices in
-`TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean` and in the files `SpectralPower.lean` and `BoundedOrbit.lean` of the directory
-`TauCeti/Analysis/Normed/Operator`. In the directory `TauCeti/Dynamics/TopologicalEntropy` the file `AdditiveBowen.lean` treats the Bowen
-balls of an endomorphism of a commutative group, `LinearBowenVolume.lean` has the lower bound for the volumes of the Bowen balls of a
-matrix, and `ToralEndomorphism.lean` and `ToralEndomorphism/Spectral.lean` have the comparison of the volumes and the upper bound for the
-entropy. The cat map is in `TauCeti/Dynamics/CatMap.lean`, and some of its periodic points are in
-`TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`. The signed zeta function of a matrix with two rows is in
-`TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`. These files do not contain the zeta function of a toral endomorphism without signs, the
-lower bound for the entropy, the necessity of the conditions on the eigenvalues in {prf:ref}`prop-eigenvalues-of-expansive-toral-maps`, and
-the statements on the density of the periodic points and on the growth of their number.
+The signed zeta function of a matrix with two rows is in `TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`. The expansive toral maps are in
+`TauCeti/Dynamics/Expansive/Toral.lean`, and the lemmas on real matrices in `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean` and in the
+files `SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The files `Basic.lean` and
+`Zeta.lean` of the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic points. The zeta function with
+classes is given there for invertible integer matrices, as a product over the periodic orbits in a Novikov ring. The cat map is in
+`TauCeti/Dynamics/CatMap.lean`, and some of its periodic points are in `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`. These
+files do not contain the zeta function of a toral endomorphism without signs, the necessity of the conditions on the eigenvalues in
+{prf:ref}`prop-eigenvalues-of-expansive-toral-maps`, and the statements on the density of the periodic points and on the growth of their
+number.
