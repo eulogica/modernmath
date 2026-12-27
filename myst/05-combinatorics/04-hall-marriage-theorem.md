@@ -205,5 +205,7 @@ Rado's selection principle is formalised in Mathlib in the file
 relations, in the folder `Mathlib/Combinatorics/Hall` by Alena Gusakov, Bhavik Mehta, and Kyle Miller.
 The theorem of De Bruijn and Erdős is contained in a theorem on homomorphisms of graphs in
 `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean` by Joanna Choules, and the versions for matchings are in
-`Mathlib/Combinatorics/SimpleGraph/Hall.lean` by Vlad Tsyrklevich.
+`Mathlib/Combinatorics/SimpleGraph/Hall.lean` by Vlad Tsyrklevich. That the conditions for the matchings are also necessary is
+formalised in Tau Ceti, in the files `Basic.lean` and `Konig.lean` of the folder
+`TauCeti/Combinatorics/SimpleGraph/Matching` (by the Tau Ceti contributors).
 {prf:ref}`ex-hall-infinite-set` is not in Mathlib.
