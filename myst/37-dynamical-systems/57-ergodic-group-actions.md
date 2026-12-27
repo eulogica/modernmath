@@ -1,35 +1,38 @@
 (sec-ergodic-group-actions)=
 # Ergodic group actions
 
-An action of a group on a measure space by measure-preserving maps is called ergodic if every measurable set that each element of the group
-changes only by a null set is itself a null set or the complement of a null set. For example, the rational numbers act on the real line by
-the translations $x\mapsto x+q$. This action is ergodic for Lebesgue measure, although no single translation of the line is ergodic. So a
-group can act ergodically without containing an ergodic element.
+An action of a group by measure-preserving maps is called ergodic if the space cannot be divided into two measurable sets of positive
+measure that every element of the group leaves unchanged up to null sets. For example, the rational numbers act on the real line by the
+translations $x\mapsto x+q$. This action is ergodic for Lebesgue measure: a measurable set that has every rational number as a period is a
+null set or the complement of a null set. But no single translation of the line is ergodic. So a group can act ergodically without
+containing an ergodic element.
 
-This page contains, as its main results, the theorem that a function which is invariant up to null sets is equal almost everywhere to an
-invariant function, for an action of a countable group by measurable maps, or for a measurable action of a locally compact group with a
-countable base and a $\sigma$-finite measure ({prf:ref}`thm-almost-invariant-functions-of-countable-semigroups` and
-{prf:ref}`thm-almost-invariant-functions-of-measurable-groups`), so that the ergodicity of these actions can be tested on the invariant sets
-({prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`); the ergodicity of transitive measurable actions of such groups
-({prf:ref}`thm-transitive-actions-are-ergodic`) and of the translations of a group for its $\sigma$-finite invariant measures
-({prf:ref}`thm-translations-of-measurable-groups` and {prf:ref}`thm-translations-of-locally-compact-groups`); the theorem that a dense
-subgroup of a group that acts continuously and ergodically also acts ergodically, if the measure is $\sigma$-finite, locally finite, and
-inner regular ({prf:ref}`thm-dense-subgroups-act-ergodically`), so that a countable dense subgroup of a locally compact group acts
-ergodically on it by translations ({prf:ref}`thm-countable-dense-subgroups-act-ergodically`); and the theorem that the translation of a
-compact group by an element is ergodic if and only if the powers of the element are dense
-({prf:ref}`thm-ergodic-translations-of-compact-groups`).
+This page contains, as its main results, the theorems that a measurable function with values in a standard Borel space is equal almost
+everywhere to an invariant function if it is invariant up to null sets, for an action of a countable group by measurable maps
+({prf:ref}`thm-almost-invariant-functions-of-countable-semigroups`) and for a measurable action of a locally compact group with a countable
+base and a $\sigma$-finite measure ({prf:ref}`thm-almost-invariant-functions-of-measurable-groups`), so that the ergodicity of these actions
+can be tested on the invariant sets ({prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`); the theorem that a transitive measurable
+action of a locally compact group with a countable base is ergodic for every $\sigma$-finite invariant measure
+({prf:ref}`thm-transitive-actions-are-ergodic`); the ergodicity of the translations of a measurable group, for its s-finite invariant
+measures ({prf:ref}`thm-translations-of-measurable-groups`), and of a locally compact group, for its left Haar measure if this is
+$\sigma$-finite ({prf:ref}`thm-translations-of-locally-compact-groups`); the theorem that a dense subgroup of a group which acts
+continuously and ergodically on a Hausdorff space acts ergodically as well, if the measure is $\sigma$-finite, locally finite, and inner
+regular ({prf:ref}`thm-dense-subgroups-act-ergodically`); the ergodicity of the translations of a locally compact group by the elements of a
+countable dense subgroup ({prf:ref}`thm-countable-dense-subgroups-act-ergodically`); and the theorem that the translation of a compact group
+by an element is ergodic if and only if the powers of the element are dense ({prf:ref}`thm-ergodic-translations-of-compact-groups`).
 
 It also contains the definition of ergodic actions of semigroups ({prf:ref}`def-ergodic-action`); criteria for ergodicity
-({prf:ref}`prop-criteria-for-ergodic-actions`); the comparison with ergodic maps ({prf:ref}`thm-ergodic-maps-as-actions`); actions in which
-one element is ergodic ({prf:ref}`thm-one-ergodic-element`); the theorem that invariant functions are constant
-({prf:ref}`thm-invariant-functions-of-ergodic-actions`); the comparison of an invariant measure with an ergodic one
-({prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` and {prf:ref}`cor-ergodic-measures-of-actions-are-singular`); images of
-ergodic measures ({prf:ref}`prop-factors-of-ergodic-actions` and {prf:ref}`prop-ergodicity-and-equivariant-embeddings`); the continuity of
-the preimages of a set ({prf:ref}`lem-continuity-of-preimages-in-measure`) and the sets that are invariant under a dense set of elements
-({prf:ref}`thm-sets-invariant-under-a-dense-set`); minimal actions on the acting monoid
+({prf:ref}`prop-criteria-for-ergodic-actions`); the comparison with ergodic maps ({prf:ref}`thm-ergodic-maps-as-actions`); the ergodicity of
+actions with an ergodic element ({prf:ref}`thm-one-ergodic-element`); the theorem that the invariant functions of an ergodic action are
+constant almost everywhere ({prf:ref}`thm-invariant-functions-of-ergodic-actions`); the comparison of a finite invariant measure with a
+finite ergodic one ({prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` and
+{prf:ref}`cor-ergodic-measures-of-actions-are-singular`); images of ergodic measures ({prf:ref}`prop-factors-of-ergodic-actions` and
+{prf:ref}`prop-ergodicity-and-equivariant-embeddings`); the continuity of the preimages of a set in measure
+({prf:ref}`lem-continuity-of-preimages-in-measure`) and the sets that are invariant under a dense set of elements
+({prf:ref}`thm-sets-invariant-under-a-dense-set`); monoids that act minimally on another monoid
 ({prf:ref}`thm-ergodicity-through-a-minimal-action`); elements whose powers are dense ({prf:ref}`thm-elements-with-dense-powers`); the
 density of the subgroups that act ergodically by translations ({prf:ref}`prop-density-of-ergodic-subgroups`); endomorphisms of compact
-groups ({prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`); and examples ({prf:ref}`ex-ergodic-actions`,
+groups with dense iterated kernels ({prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`); and examples ({prf:ref}`ex-ergodic-actions`,
 {prf:ref}`ex-almost-invariant-sets-without-invariant-versions`, and {prf:ref}`ex-translations-by-dense-subgroups`).
 
 **Conventions.** An action of a semigroup $S$ on a set $X$ is a map $S\times X\to X$, $(s,x)\mapsto sx$, with $s(tx)=(st)x$ for all
@@ -42,6 +45,9 @@ is assumed to be a Hausdorff space, and $\mathbb{T}=\mathbb{R}/\mathbb{Z}$.
 
 (sec-ega-definition)=
 ## Definition and first properties
+
+The definition follows that of ergodic maps ({prf:ref}`def-ergodic-map`), with all elements of a semigroup in place of the iterates of one
+map. These elements need not act by bijective maps, and so invariance is expressed by preimages.
 
 :::{prf:definition} Ergodic actions
 :label: def-ergodic-action
@@ -61,9 +67,9 @@ Let $(X,\mathcal{A},\mu)$ be a measure space, and let $S$ be a semigroup that ac
 
 For a group the invariant measures are those of {prf:ref}`def-measure-invariant-under-action`, the action is nonsingular if and only if the
 measure is quasi-invariant in the sense of that definition, and a set is almost invariant if and only if its almost stabiliser is the whole
-group ({prf:ref}`def-almost-stabiliser`). As for single maps, the word ergodic is reserved here for actions that preserve the measure; often
-quasi-ergodic actions are called ergodic, too. On [](#sec-minimal) the word invariant has another meaning: a set $A$ is called invariant
-there if $sA\subseteq A$ for every $s$ in the acting monoid. For groups the two meanings agree.
+group ({prf:ref}`def-almost-stabiliser`). As for single maps, the word ergodic is reserved here for actions that preserve the measure;
+quasi-ergodic actions are often called ergodic as well. On [](#sec-minimal) the word invariant has another meaning: a set $A$ is called
+invariant there if $sA\subseteq A$ for every $s$ in the acting monoid. For groups the two meanings agree.
 
 For an almost invariant set $A$ the null set $s^{-1}(A)\mathbin{\triangle}A$ depends on $s$, and if $S$ is not countable, the union of these
 null sets need not be negligible. The definition uses almost invariant sets, because the invariant sets alone can be too few
@@ -134,8 +140,8 @@ A set in $\mathcal{A}_\mu$ that is almost invariant under $S$ is almost invarian
 :::
 
 For instance, a flow $(\varphi_t)_{t\in\mathbb{R}}$ that preserves $\mu$ is ergodic if one of the maps $\varphi_t$ is ergodic. The converse
-fails for some groups, which act ergodically without any ergodic element, and an ergodic flow can have maps $\varphi_t$ with $t\neq0$ that
-are not ergodic ({prf:ref}`ex-translations-by-dense-subgroups`).
+of the theorem fails: some groups act ergodically without any ergodic element. An ergodic flow can have maps $\varphi_t$ with $t\neq0$ that
+are not ergodic. Both are shown in {prf:ref}`ex-translations-by-dense-subgroups`.
 
 :::{prf:example} Trivial actions, point masses, and finite sets
 :label: ex-ergodic-actions
@@ -163,6 +169,9 @@ unions of orbits. They are null or conull if and only if there is only one orbit
 (sec-ega-functions)=
 ## Invariant functions and invariant measures
 
+Ergodicity can be expressed by functions as well as by sets: an ergodic action has no invariant functions except the constant ones, up to
+null sets.
+
 :::{prf:theorem} Invariant functions of ergodic actions
 :label: thm-invariant-functions-of-ergodic-actions
 
@@ -185,6 +194,9 @@ action of $S$ is quasi-ergodic if every bounded measurable function $g\colon X\t
 every $x$ is constant almost everywhere: for an almost invariant set $A\in\mathcal{A}$ take $g=1_A$ and
 {prf:ref}`prop-criteria-for-ergodic-actions`(3). The theorem applies to functions with values in $[-\infty,\infty]$, in a separable metric
 space, or in a standard Borel space ({prf:ref}`prop-countably-generated` and {prf:ref}`prop-countably-generated-cantor`).
+
+The density of one invariant measure with respect to another is an invariant function. So the last theorem determines the finite invariant
+measures that are absolutely continuous with respect to an ergodic one.
 
 :::{prf:theorem} Invariant measures and an ergodic measure
 :label: thm-absolutely-continuous-invariant-measures-of-actions
@@ -358,6 +370,8 @@ In (1) we have $Sa=\{a\}$ and $Sb=\{b\}$, and these sets are disjoint.
 (sec-ega-images)=
 ## Images of ergodic measures
 
+Ergodicity passes to images under maps that commute with the actions, even if they do so only up to null sets.
+
 :::{prf:proposition} Images of ergodic measures of actions
 :label: prop-factors-of-ergodic-actions
 
@@ -457,11 +471,11 @@ $\iota(gx)=x^{-1}g^{-1}=\iota(x)g^{-1}$, the claim follows from {prf:ref}`prop-f
 (sec-ega-dense)=
 ## Continuous actions and dense sets of elements
 
-Let a group act continuously on a space with a measure. The elements that fix a given measurable set up to null sets then form a closed
-subgroup, if the measure can be approximated by compact sets. So it is enough to know a dense set of these elements. In the statements of
-this subsection $X$ is a Hausdorff space, and $\mu$ is a Borel measure on $X$ that is locally finite, $\sigma$-finite, and inner regular.
-Every finite Borel measure on a Polish space has these properties ({prf:ref}`thm-tightness-polish`), and so has every $\sigma$-finite
-regular Borel measure on a locally compact Hausdorff space ({prf:ref}`prop-regular-measures`(1) and
+Let a group act continuously on a space with a measure. If the measure can be approximated by compact sets, then the elements that fix a
+given measurable set up to null sets form a closed subgroup. So if a dense set of elements fixes the set in this sense, then the whole group
+does. In the statements of this subsection $X$ is a Hausdorff space, and $\mu$ is a Borel measure on $X$ that is locally finite,
+$\sigma$-finite, and inner regular. Every finite Borel measure on a Polish space has these properties ({prf:ref}`thm-tightness-polish`), and
+so has every $\sigma$-finite regular Borel measure on a locally compact Hausdorff space ({prf:ref}`prop-regular-measures`(1) and
 {prf:ref}`prop-locally-finite-measures`(1)).
 
 :::{prf:lemma} Continuity of preimages in measure
@@ -516,6 +530,8 @@ $q^{-1}(X\setminus A)\subseteq X\setminus A$ almost everywhere. Together, $q^{-1
 (2) By (1) we have $D=S$. So $A$ is almost invariant under $S$, and it is null or conull.
 :::
 
+In particular a dense subgroup has the same almost invariant sets as the whole group.
+
 :::{prf:theorem} Dense subgroups act ergodically
 :label: thm-dense-subgroups-act-ergodically
 
@@ -549,9 +565,11 @@ and the action of $M$ on $X$ preserves $\mu$. Let $A$ be almost invariant under 
 $A$ is null or conull.
 :::
 
-For example, let $G$ be a topological group that acts continuously and ergodically on $X$, and let $\pi\colon M\to G$ be a homomorphism of
-monoids with a dense image. The monoid $M$ acts on $G$ by $(m,g)\mapsto\pi(m)g$, and this action is minimal, because the maps $h\mapsto hg$
-are homeomorphisms of $G$. So the action $(m,x)\mapsto\pi(m)x$ of $M$ on $X$ is ergodic.
+For example, let $G$ be a topological group that acts continuously on $X$ such that the action is ergodic for $\mu$, and let
+$\pi\colon M\to G$ be a homomorphism of monoids with a dense image. The monoid $M$ acts on $G$ by $(m,g)\mapsto\pi(m)g$, and this action is
+minimal, because the maps $h\mapsto hg$ are homeomorphisms of $G$. So the action $(m,x)\mapsto\pi(m)x$ of $M$ on $X$ is ergodic for $\mu$.
+
+If the powers of a single element are dense, then this element alone acts ergodically.
 
 :::{prf:theorem} Elements with dense powers
 :label: thm-elements-with-dense-powers
@@ -575,6 +593,9 @@ The last two theorems hold with the same proofs for measures $\mu$ that are not 
 
 (sec-ega-translations)=
 ## Translations of topological groups
+
+A topological group acts on itself by left translations, and so do its subgroups. A countable subgroup of a locally compact group acts
+ergodically for a left Haar measure if and only if it is dense. That the subgroup has to be dense is true more generally.
 
 :::{prf:proposition} Subgroups that act ergodically by translations are dense
 :label: prop-density-of-ergodic-subgroups
@@ -628,6 +649,27 @@ $c\,\lambda(G\setminus A)=\nu(G\setminus A)=0$. So $\lambda(G\setminus A)=0$, or
 A left Haar measure is $\sigma$-finite if the group is $\sigma$-compact, because it is finite on the compact sets. In particular the theorem
 applies to every compact group.
 
+:::{prf:theorem} Translations by a countable dense subgroup
+:label: thm-countable-dense-subgroups-act-ergodically
+
+Let $G$ be a locally compact group with a left Haar measure $\lambda$, and let $\Gamma$ be a countable dense subgroup of $G$. The action of
+$\Gamma$ on $G$ by the left translations $(\gamma,x)\mapsto\gamma x$ is ergodic for $\lambda$.
+:::
+
+:::{prf:proof}
+Let $K$ be a compact neighbourhood of the identity element, and let $U$ be its interior. For $x\in G$ the set $xU^{-1}$ is open and not
+empty ({prf:ref}`prop-translations`), and so it contains an element $\gamma\in\Gamma$. Then $\gamma^{-1}x\in U$ and $x\in\gamma K$. Hence
+$G$ is the union of the countably many compact sets $\gamma K$, which have finite measure, and $\lambda$ is $\sigma$-finite. By
+{prf:ref}`thm-translations-of-locally-compact-groups` the action of $G$ on itself by left translations is ergodic for $\lambda$, and it is
+continuous. The measure $\lambda$ is inner regular by {prf:ref}`prop-regular-measures`(1), and it is locally finite by
+{prf:ref}`prop-locally-finite-measures`(1). So the claim follows from {prf:ref}`thm-dense-subgroups-act-ergodically`.
+:::
+
+A left Haar measure is strictly positive ({prf:ref}`prop-haar-measure-properties`(1)). So the condition that $\Gamma$ is dense is also
+necessary, by {prf:ref}`prop-density-of-ergodic-subgroups`.
+
+If the group is compact, a single element can suffice.
+
 :::{prf:theorem} Ergodic translations of compact groups
 :label: thm-ergodic-translations-of-compact-groups
 
@@ -673,24 +715,6 @@ of {prf:ref}`thm-translations-of-measurable-groups`, the proof applies to every 
 $|m|\geq2$. The kernel of the $n$th iterate of $u\mapsto mu$ on $\mathbb{T}$ is the set of the classes of the numbers $jm^{-n}$ with
 $j\in\mathbb{Z}$, and the union of these kernels is dense. So the map $u\mapsto mu$ is ergodic for the Haar measure on $\mathbb{T}$.
 
-:::{prf:theorem} Translations by a countable dense subgroup
-:label: thm-countable-dense-subgroups-act-ergodically
-
-Let $G$ be a locally compact group with a left Haar measure $\lambda$, and let $\Gamma$ be a countable dense subgroup of $G$. The action of
-$\Gamma$ on $G$ by the left translations $(\gamma,x)\mapsto\gamma x$ is ergodic for $\lambda$.
-:::
-
-:::{prf:proof}
-Let $K$ be a compact neighbourhood of the identity element, and let $U$ be its interior. For $x\in G$ the set $xU^{-1}$ is open and not
-empty ({prf:ref}`prop-translations`), and so it contains an element $\gamma\in\Gamma$. Then $\gamma^{-1}x\in U$ and $x\in\gamma K$. Hence
-$G$ is the union of the countably many compact sets $\gamma K$, which have finite measure, and $\lambda$ is $\sigma$-finite. By
-{prf:ref}`thm-translations-of-locally-compact-groups` the action of $G$ on itself by left translations is ergodic for $\lambda$, and it is
-continuous. The measure $\lambda$ is inner regular by {prf:ref}`prop-regular-measures`(1), and it is locally finite by
-{prf:ref}`prop-locally-finite-measures`(1). So the claim follows from {prf:ref}`thm-dense-subgroups-act-ergodically`.
-:::
-
-By {prf:ref}`prop-density-of-ergodic-subgroups` the condition that $\Gamma$ is dense is also necessary.
-
 :::{prf:example} Ergodic actions by translations
 :label: ex-translations-by-dense-subgroups
 
@@ -722,38 +746,48 @@ measure. So the action of $\mathbb{R}$ is ergodic by {prf:ref}`thm-one-ergodic-e
 
 % history
 
-The history of ergodicity for single maps and for flows is told on [](#sec-ergodic-maps). For groups of transformations that need not be
-cyclic or commutative the notion is in the first paper of Murray and von Neumann on rings of operators, of 1936. They consider a countable
-group that acts on a measure space by maps which preserve the measure, such that every element different from the identity moves almost
-every point. The group is called ergodic if every measurable set that differs from each of its images only by a null set is a null set or
-the complement of one. They point out that this differs from the customary definitions, because the group need not consist of translations,
-and because sets of infinite measure are admitted (Definition 12.1.5, p. 195 of {cite}`MurrayvonNeumann1936`). Their examples are given by
-the countable subgroups of $\mathbb{R}$. They show that such a group acts ergodically on the line by translations if and only if it is not
-cyclic, and that the same holds for the translations modulo $1$ if the group contains $1$. The groups of the rational numbers and of the
-numbers $m+n\theta$ with an irrational number $\theta$ are singled out (Lemma 13.2.1 and pp. 206–208 of {cite}`MurrayvonNeumann1936`).
-Ergodic actions of this kind yield factors, and these examples yield factors of the types II$_1$ and II$_\infty$; see
-{prf:ref}`ex-group-measure-space-translations`.
+The history of ergodicity for single maps and for flows is told on [](#sec-ergodic-maps). In 1934 and 1935 the notion was used for Fuchsian
+groups, which act on the unit circle and preserve its null sets, but not the lengths of its arcs. According to Seidel, Martin proved in 1934
+that the modular group is metrically transitive on the circle (pp. 477–478, with note 9 of {cite}`Seidel1935`); we have not seen Martin's
+paper {cite:p}`Martin1934`. Seidel's note of 1935 calls a Fuchsian group metrically transitive on the circle if every measurable set that is
+invariant under the group has the measure $0$ or $2\pi$, and refers to Birkhoff and Smith for the corresponding definition in dynamics (p.
+475, with note 2 on p. 478 of {cite}`Seidel1935`). The theorem of the note says that this holds if and only if every bounded harmonic
+function in the unit disc that is invariant under the group is constant (p. 475 of {cite}`Seidel1935`). It follows for the groups with a
+fundamental domain that lies in a smaller concentric disc (p. 477 of {cite}`Seidel1935`). In the words of {prf:ref}`def-ergodic-action`
+these actions are quasi-ergodic, by {prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`.
 
-Mackey studied actions of locally compact groups with a countable base on standard Borel spaces with a quasi-invariant measure. In 1962 he
-remarked that an invariant element of the Boolean algebra of the measurable sets modulo null sets might not be given by an invariant set, so
-that two notions of ergodicity could be different, and he proved that they agree for these actions if the measure is finite: a Borel set
-that is almost invariant differs by a null set from an invariant Borel set (Section 6 and Theorem 3, pp. 333–334 of {cite}`Mackey1962`).
-This is a case of {prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`. His paper on virtual groups of 1966 treats ergodic actions as a
-generalisation of transitive ones. He notes that transitive actions, and actions with a conull orbit, are ergodic (pp. 188–189 of
-{cite}`Mackey1966`). The book of Zimmer defines ergodic actions of these groups by means of invariant sets (Definition 2.1.1, p. 8 of
-{cite}`Zimmer1984`). It proves the theorem on almost invariant functions with Fubini's theorem, for functions with values in a countably
-generated Borel space (Lemma 2.2.16, pp. 21–22 of {cite}`Zimmer1984`). It also shows that a subgroup of a locally compact group with a
-countable base acts ergodically by translations if and only if it is dense (Lemma 2.2.13, p. 20 of {cite}`Zimmer1984`).
+In 1936 the first paper of Murray and von Neumann on rings of operators defined ergodicity for every countable group that acts on a measure
+space by maps which preserve the measure, such that each element different from the identity moves almost every point. The group is called
+ergodic if every measurable set that differs from each of its images only by a null set is a null set or the complement of one. They point
+out two differences from the customary definitions: the group need not be commutative, and sets of infinite measure are admitted (Definition
+12.1.5, p. 195 of {cite}`MurrayvonNeumann1936`). Their examples are the countable subgroups of $\mathbb{R}$. They show that such a group
+acts ergodically on the line by translations if and only if it is not cyclic, and that the same holds for the translations modulo $1$ if the
+group contains $1$. They single out the group of the rational numbers and the groups of the numbers $m+n\theta$ with an irrational number
+$\theta$ (Lemma 13.2.1 and pp. 206–208 of {cite}`MurrayvonNeumann1936`). These ergodic actions yield factors of the types II$_1$ and
+II$_\infty$; see {prf:ref}`ex-group-measure-space-translations`.
+
+Mackey studied actions of locally compact groups with a countable base on standard Borel spaces with a quasi-invariant measure. A paper of
+1962 remarks that a set which is invariant up to null sets might not come from an invariant set, so that two notions of ergodicity could be
+different. It proves that they agree for these actions if the measure is finite: a Borel set that is almost invariant differs by a null set
+from an invariant Borel set (Section 6 and Theorem 3, pp. 333–334 of {cite}`Mackey1962`). This is a case of
+{prf:ref}`cor-ergodicity-and-invariant-sets-for-actions`. Mackey's paper of 1966 on virtual groups treats ergodic actions as a
+generalisation of transitive ones. Ergodicity is defined there by means of invariant sets, and so transitive actions, and actions with a
+conull orbit, are ergodic (p. 189 of {cite}`Mackey1966`). Together with the theorem of 1962 this gives
+{prf:ref}`thm-transitive-actions-are-ergodic` for these groups and spaces. The book of Zimmer has the same definition (Definition 2.1.1, p.
+8 of {cite}`Zimmer1984`). It proves the theorem on almost invariant functions with Fubini's theorem, for functions with values in a
+countably generated Borel space (Lemma 2.2.16, pp. 21–22 of {cite}`Zimmer1984`), and it shows that a subgroup of a locally compact group
+with a countable base acts ergodically by translations if and only if it is dense (Lemma 2.2.13, p. 20 of {cite}`Zimmer1984`).
 
 That the translation of a compact abelian group by an element is ergodic if and only if the powers of the element are dense is a theorem of
-Halmos and von Neumann of 1942 (Theorem 5, pp. 348–349 of {cite}`HalmosVonNeumann1942`). Halmos repeats it in his lectures of 1956, for
-groups with a countable base (pp. 26–28 of {cite}`Halmos1956`), and Walters states it for every compact group (Theorem 1.9, p. 30 of
-{cite}`Walters1982`). In these proofs the sufficiency of the condition is shown by means of the characters of the group.
+Halmos and von Neumann of 1942 (Theorem 5, pp. 348–349 of {cite}`HalmosVonNeumann1942`). The lectures of Halmos of 1956 repeat it for groups
+with a countable base (pp. 26–28 of {cite}`Halmos1956`), and Walters states it for every compact group (Theorem 1.9, p. 30 of
+{cite}`Walters1982`). In these proofs the characters of the group show that the condition is sufficient.
 
-The map of an ergodic flow at a given time need not be ergodic, but there are only few exceptions. Pugh and Shub proved in 1971 that for an
-ergodic action of $\mathbb{R}^k$ on a space of finite measure with a separable space $L^2$ all elements outside a countable family of
-hyperplanes are ergodic (Theorem 1, p. 116 of {cite}`PughShub1971`). For $k=1$ this means all times outside a countable set, a result for
-which they credit J. Auslander and Parthasarathy with the proof (p. 115 of {cite}`PughShub1971`).
+The map of an ergodic flow at a given time need not be ergodic, as {prf:ref}`ex-translations-by-dense-subgroups`(3) shows. Pugh and Shub
+considered in 1971 an ergodic action of $\mathbb{R}^k$ on a space of finite measure such that $L^2$ is separable and the action on $L^2$ is
+continuous. They proved that all elements outside a countable family of hyperplanes, which need not contain the origin, are ergodic (Theorem
+1, p. 116 of {cite}`PughShub1971`). For $k=1$ this means all times outside a countable set. They say that the proof of this case was given
+to them by J. Auslander and Parthasarathy (p. 115 of {cite}`PughShub1971`).
 
 % formalisation-note
 
@@ -764,5 +798,6 @@ of a measurable group is there in the form of two instances without a name. The 
 which fix a measurable set up to a null set follow `OfMinimal.lean`. In Tau Ceti the files are `DenseSubgroup.lean`, `Factor.lean`,
 `Map.lean`, `TimeMap.lean`, and `WithOne.lean` of the directory `TauCeti/Dynamics/Ergodic/Action`, and `AEStabilizer.lean`,
 `CountableAction.lean`, and `ErgodicExtreme.lean` of the directory `TauCeti/MeasureTheory/Group` (all by the Tau Ceti contributors). In both
-libraries a set, without a multiplication, acts on the space, and the spaces need not be Hausdorff. The theorems on almost invariant
-functions and on transitive actions of measurable groups are not formalised in this generality.
+libraries ergodicity is defined for a set that acts on the space, without a multiplication, and the theorems on continuous actions do not
+need the Hausdorff property. The theorems on almost invariant functions and on transitive actions of measurable groups are not formalised in
+this generality.

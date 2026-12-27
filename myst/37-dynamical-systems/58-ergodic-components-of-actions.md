@@ -2,13 +2,13 @@
 # Ergodic components of group actions
 
 The ergodic decomposition of a measurable action of a countable group on a standard Borel space writes every invariant probability measure
-as an average of ergodic ones, its ergodic components. They are the conditional probabilities given the almost invariant sets. For example,
-let a finite group $G$ act on a standard Borel space by measurable maps that preserve a probability measure. The component at the point $x$
-is then the measure $\frac1{|G|}\sum_{g\in G}\delta_{gx}$, the uniform distribution on the orbit of $x$.
+as a mixture of ergodic ones, its ergodic components. They are the conditional probabilities given the sets that are invariant up to null
+sets. For example, let a finite group $G$ act on a standard Borel space by measurable maps that preserve a probability measure. For almost
+every point $x$ the component at $x$ is the measure $\frac1{|G|}\sum_{g\in G}\delta_{gx}$, the uniform distribution on the orbit of $x$.
 
-This page contains, as its main results, the theorem that the component measures of an invariant probability measure on a standard Borel
-space are invariant for a countable semigroup ({prf:ref}`thm-component-measures-are-invariant`); the random ergodic theorem for the products
-of independent random elements of a countable semigroup that acts on a probability space and preserves the measure
+This page contains, as its main results, the theorem that almost all component measures of an invariant probability measure on a standard
+Borel space are invariant for a countable semigroup ({prf:ref}`thm-component-measures-are-invariant`); the random ergodic theorem, for the
+products of independent random elements of a countable semigroup that acts on a probability space and preserves the measure
 ({prf:ref}`thm-random-ergodic-theorem`); the ergodic decomposition of an invariant probability measure on a standard Borel space for a
 countable semigroup ({prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`) and its uniqueness
 ({prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`); and the ergodic decomposition for a Borel action of a Polish group
@@ -21,17 +21,24 @@ It also contains the $\sigma$-algebra of the almost invariant sets ({prf:ref}`de
 ({prf:ref}`prop-preimages-of-almost-invariant-sets` and {prf:ref}`prop-almost-invariant-sets-in-products`); the component measures
 ({prf:ref}`def-component-measures`), their laws ({prf:ref}`thm-laws-of-the-component-measures`), and the component measures of an ergodic
 measure ({prf:ref}`thm-component-measures-of-an-ergodic-measure`); the invariant sets of random products
-({prf:ref}`thm-invariant-sets-of-random-products`); and examples ({prf:ref}`ex-ergodic-components`).
+({prf:ref}`thm-invariant-sets-of-random-products`); and examples, among them an action of a group for which there is no such decomposition
+({prf:ref}`ex-ergodic-components`).
 
 **Conventions.** The conventions are those of [](#sec-ergodic-group-actions). In particular $s^{-1}(A)=\{x\in X:sx\in A\}$ for an element
 $s$ of a semigroup that acts on $X$ and a set $A\subseteq X$, and $\mathbb{N}=\{0,1,2,\dots\}$. The set of the probability measures on a
-measurable space $X$ is denoted by $\mathcal{P}(X)$, with the $\sigma$-algebra of {prf:ref}`def-measurable-space-of-measures`. The point
-mass at $x$ is $\delta_x$. A countable set is finite or infinite, and as a measurable space it carries all its subsets. For a finite measure
-$\mu$ and a $\sigma$-algebra $\mathcal{J}$ of measurable sets, $\mathbb{E}_\mu(f\mid\mathcal{J})$ is the conditional expectation for the
-measure $\mu$, and $\mu(B\mid\mathcal{J})=\mathbb{E}_\mu(1_B\mid\mathcal{J})$.
+measurable space $X$ is denoted by $\mathcal{P}(X)$, with the $\sigma$-algebra of {prf:ref}`def-measurable-space-of-measures`. The integral
+$\int\kappa(z)\,d\pi(z)$ of a measurable family of measures ({prf:ref}`def-integral-of-family-of-measures`) for a probability measure $\pi$
+is also called the mixture of the measures $\kappa(z)$ for $\pi$. The point mass at $x$ is $\delta_x$. A countable set is finite or
+infinite, and as a measurable space it carries all its subsets. For a finite measure $\mu$ and a $\sigma$-algebra $\mathcal{J}$ of
+measurable sets, $\mathbb{E}_\mu(f\mid\mathcal{J})$ is the conditional expectation for the measure $\mu$, and
+$\mu(B\mid\mathcal{J})=\mathbb{E}_\mu(1_B\mid\mathcal{J})$.
 
 (sec-eca-almost-invariant-sets)=
 ## The sigma-algebra of the almost invariant sets
+
+The sets that every element of a semigroup changes only by a null set form a $\sigma$-algebra. An action that preserves the measure is
+ergodic if and only if every set in it is null or conull. If a countable semigroup preserves a probability measure on a standard Borel
+space, then the conditional probabilities given this $\sigma$-algebra are the ergodic parts of the measure.
 
 :::{prf:definition} The sigma-algebra of the almost invariant sets
 :label: def-almost-invariant-sigma-algebra
@@ -101,7 +108,8 @@ expectation of $f$ given $\mathcal{I}_S(\mu)$, and conditional expectations are 
 :::
 
 So for the action of $\mathbb{N}$ by the powers of a single map the conditional expectations that follow can be taken given the invariant
-sets of the map. For a group that is not countable the invariant sets can be too few, as {prf:ref}`ex-ergodic-components`(4) shows.
+sets of the map, and the theorems of this page contain the ergodic decomposition for a single map. For a group that is not countable the
+invariant sets can be too few, as {prf:ref}`ex-ergodic-components`(4) shows.
 
 :::{prf:theorem} Functions that are measurable for the almost invariant sets
 :label: thm-functions-measurable-for-almost-invariant-sets
@@ -173,8 +181,8 @@ $x\mapsto\mu_x(B)$ is measurable for $\mathcal{I}_S(\mu)$ and $\mu_x(B)=\mu(B\mi
 
 Such a family exists, and if $(\mu_x)$ and $(\mu'_x)$ are two of them, then $\mu_x=\mu'_x$ for almost every $x$
 ({prf:ref}`thm-existence-of-conditional-distributions`(2)). The definition does not require that $\mu$ is invariant. If $\mu$ is invariant
-and $S$ is countable, the component measures are the ergodic components of $\mu$
-({prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`).
+and $S$ is countable, the component measures are also called the ergodic components of $\mu$, because almost all of them are invariant and
+ergodic ({prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`).
 
 :::{prf:theorem} Laws of the component measures
 :label: thm-laws-of-the-component-measures
@@ -256,9 +264,10 @@ for every $A\in\mathcal{I}_S(\mu)$ and almost every $x$. In these statements $S$
 (sec-eca-random-products)=
 ## Random products
 
-A theorem on averages connects the component measures with the action. For the powers of one map it is Birkhoff's ergodic theorem. For a
-countable semigroup it can be replaced by a theorem on random products $\omega_{n-1}\cdots\omega_1\omega_0$ of elements that are chosen
-independently with a fixed distribution. These products are described by a single map on a larger space.
+That almost all component measures are ergodic follows from a theorem on averages, which connects these measures with the action. For the
+powers of one map it is Birkhoff's ergodic theorem. For a countable semigroup it can be replaced by a theorem on random products
+$\omega_{n-1}\cdots\omega_1\omega_0$ of elements that are chosen independently with a fixed distribution. These products are described by a
+single map on a larger space.
 
 :::{prf:theorem} Invariant sets of random products
 :label: thm-invariant-sets-of-random-products
@@ -387,6 +396,10 @@ $p(\{1\})=1$, the theorem is Birkhoff's ergodic theorem for this map, since the 
 (sec-eca-decomposition)=
 ## The ergodic decomposition
 
+By the random ergodic theorem the number $\mu_x(B)$ is, for almost every $x$, the limit of the frequencies with which the random products
+lead from $x$ into the set $B$. The proof of the next theorem shows that, for almost every $x$, this limit is the same at almost every point
+for the measure $\mu_x$ itself, and this makes $\mu_x$ ergodic.
+
 :::{prf:theorem} Ergodic decomposition for countable semigroups
 :label: thm-ergodic-decomposition-for-countable-semigroups
 
@@ -432,8 +445,9 @@ $B=A$ we obtain $\nu(A)=\nu(A)^2$. So $\nu(A)\in\{0,1\}$, and $\nu$ is ergodic b
 :::
 
 Together with {prf:ref}`thm-laws-of-the-component-measures`(2) this gives the ergodic decomposition $\mu=\int\mu_x\,d\mu(x)$ of an invariant
-probability measure $\mu$ into ergodic ones. In particular, if a countable semigroup that acts on a standard Borel space by measurable maps
-has an invariant probability measure, then it has an ergodic one.
+probability measure $\mu$ as a mixture of ergodic ones. In particular, if a countable semigroup that acts on a standard Borel space by
+measurable maps has an invariant probability measure, then it has an ergodic one. The next theorem says that there is only one such
+decomposition.
 
 :::{prf:theorem} Uniqueness of the ergodic decomposition
 :label: thm-uniqueness-of-the-ergodic-decomposition
@@ -469,8 +483,12 @@ $C\in\mathcal{C}$, and then $\mu_y=\kappa(z)$ by {prf:ref}`thm-uniqueness-of-mea
 $\kappa(z)(Q')=0$ otherwise. Hence $\mu(Q')=\int\kappa(z)(Q')\,d\pi(z)=\pi(\{z\in Z:\kappa(z)\in Q\})$.
 :::
 
+In particular, let $\mathcal{E}$ be a measurable subset of $\mathcal{P}(X)$ all of whose members are ergodic for $S$. By (2), for the
+inclusion $\kappa$ of $\mathcal{E}$, two probability measures on $\mathcal{E}$ with the same mixture are equal.
+
 A Polish group has a countable dense subgroup, and by {prf:ref}`thm-sets-invariant-under-a-dense-set` such a subgroup has the same almost
-invariant sets. So the results for countable groups extend to Polish groups. These include the locally compact groups with a countable base.
+invariant sets. So the results for countable groups extend to Polish groups, and in particular to the locally compact groups with a
+countable base.
 
 :::{prf:theorem} Ergodic decomposition for Polish groups
 :label: thm-ergodic-decomposition-for-polish-groups
@@ -599,35 +617,50 @@ permutations of this kind.
 % history
 
 In 1932 von Neumann decomposed every flow that preserves a finite measure on a complete separable metric space, after passing to an
-equivalent flow, into ergodic flows (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`). Varadarajan turned to groups in 1962.
-For a countable group that acts on a standard Borel space he constructed a map from the space onto the set of the ergodic probability
-measures, with the help of which every invariant probability measure is an average of ergodic ones, and he showed that the conditional
-expectations given the invariant sets can be chosen in the same way for all invariant probability measures (Theorems 2 to 4, pp. 347–348 of
-{cite}`Varadarajan1962`). His paper of 1963 has the decomposition for locally compact groups with a countable base (Theorem 4.2, p. 208, and
-Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For countable groups, and for locally compact groups with a countable base, the existence
-of the ergodic decomposition in {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` and
-{prf:ref}`thm-ergodic-decomposition-for-polish-groups` is contained in these results. Kallenberg credits Varadarajan and Farrell with the
-insight that the $\sigma$-algebra of the invariant sets is the basis of the decomposition (p. 877 of {cite}`Kallenberg2021`). Farrell's
-paper is of 1962 {cite:p}`Farrell1962`; we have not seen it. Kallenberg proves the theorem for measurable actions of $\mathbb{R}^d$
-(Proposition 25.22 and Theorem 25.24, pp. 573–575 of {cite}`Kallenberg2021`).
+equivalent flow, into ergodic flows (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`). A note of Varadarajan of 1962 turns to
+groups. For a countable group that acts on a standard Borel space and has an invariant probability measure it announces that the conditional
+expectations given the invariant sets can be chosen in the same way for all invariant probability measures, that they are given by a map of
+the space, without a set that is null for all these measures, onto the set of the ergodic probability measures, and that every invariant
+probability measure is the mixture of the ergodic ones for exactly one probability measure on their set (Theorems 2 to 4, pp. 347–348 of
+{cite}`Varadarajan1962`). Varadarajan's paper of 1963 has such a map and the unique representation as a mixture for locally compact groups
+with a countable base (Theorem 4.2, p. 208, and Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For such groups, among them the countable
+ones, {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups`, {prf:ref}`thm-uniqueness-of-the-ergodic-decomposition`, and
+{prf:ref}`thm-ergodic-decomposition-for-polish-groups` follow from these results. According to this paper, Farrell had reached results that
+are close to some of its own (pp. 191–192 of {cite}`Varadarajan1963`); Farrell's paper is of 1962 {cite:p}`Farrell1962`, and we have not
+seen it. Kallenberg credits to both of them the insight that the $\sigma$-algebra of the invariant sets is the basis of the decomposition
+(p. 877 of {cite}`Kallenberg2021`), and proves the theorem for measurable actions of $\mathbb{R}^d$ (Proposition 25.22 and Theorem 25.24,
+pp. 573–575 of {cite}`Kallenberg2021`).
 
-According to Kakutani, Ulam and von Neumann announced a random ergodic theorem for finitely many measure-preserving maps in an abstract, and
-their proof was not published (p. 247 of {cite}`Kakutani1951`). We have not seen the abstract {cite:p}`UlamvonNeumann1945`. Kakutani's paper
-of 1951 has a measurable family of maps that preserve a probability measure, and a probability measure on the set of the parameters. He
-proves that for almost every sequence of parameters the averages of a function in $L^p$, with $p\geq1$, along the random products converge
-almost everywhere and in $L^p$ (Theorem 1, p. 249 of {cite}`Kakutani1951`). The proof applies the ergodic theorems to one map of a product
-space, which is the map $T$ of {prf:ref}`thm-invariant-sets-of-random-products` (pp. 249–250 of {cite}`Kakutani1951`). He calls the family
-ergodic if every measurable set that almost every map of the family changes only by a null set is null or conull, and he proves that this
-holds if and only if the map of the product space is ergodic (p. 250 and Theorem 3, p. 258 of {cite}`Kakutani1951`). For countable families
-this is the third item of {prf:ref}`thm-invariant-sets-of-random-products`.
+Greschonig and Schmidt published in 2000 a decomposition of the probability measures that are only quasi-invariant, for Borel actions of
+locally compact groups with a countable base on standard Borel spaces (Theorem 1.1, pp. 495–496 of {cite}`GreschonigSchmidt2000`). For a
+countable group they find one map from the space to the ergodic measures that gives the conditional expectations given the invariant sets,
+for all quasi-invariant probability measures with the same Radon–Nikodym derivatives (Theorem 1.5, pp. 497–498 of
+{cite}`GreschonigSchmidt2000`). They pass to locally compact groups by means of a countable dense subgroup (Proposition 5.1 and Theorem 5.2,
+pp. 511–512 of {cite}`GreschonigSchmidt2000`). The proof of {prf:ref}`thm-ergodic-decomposition-for-polish-groups` makes the same reduction.
 
-For groups that are not locally compact the invariant sets can be too few. Bufetov reports an example of Kolmogorov, for which he refers to
-a paper of Fomin of 1950: the group of all permutations of the integers acts on the sequences of zeros and ones that are indexed by the
+According to Yoshimoto, Pitt proved the first random ergodic theorem in 1942, for finitely many measure-preserving maps, and Ulam and von
+Neumann found it independently (pp. 1–2 of {cite}`Yoshimoto2013`). They announced it in 1945 in an abstract, and their proof was not
+published (p. 247 of {cite}`Kakutani1951`). We have seen neither the paper of Pitt {cite:p}`Pitt1942` nor the abstract
+{cite:p}`UlamvonNeumann1945`. Kakutani's paper of 1951 has a measurable family of bijective maps that preserve a probability measure, and a
+probability measure on the set of the parameters. It proves that for almost every sequence of parameters the averages of a function in
+$L^p$, with $p\geq1$, along the random products converge almost everywhere and in $L^p$ (Theorem 1, p. 249 of {cite}`Kakutani1951`). The
+proof applies the ergodic theorems to one map of a product space, which is the map $T$ of {prf:ref}`thm-invariant-sets-of-random-products`
+(pp. 249–250 of {cite}`Kakutani1951`). The family is called ergodic if every measurable set that almost every map of the family changes only
+by a null set is null or conull, and Kakutani proves that this holds if and only if the map of the product space is ergodic (p. 250 and
+Theorem 3, p. 258 of {cite}`Kakutani1951`).
+
+In 1954 Ryll-Nardzewski gave a short proof for maps that need not be bijective. The paper shows that a measurable function on the product
+space that is almost invariant under the map of this space depends only on the point of the original space, up to a null set, and is almost
+invariant under almost every map of the family. Hence the limit of the averages of an integrable function does not depend on the parameters
+(pp. 298–301 of {cite}`RyllNardzewski1954`). This is the general form of {prf:ref}`thm-invariant-sets-of-random-products`.
+{prf:ref}`thm-random-ergodic-theorem` treats countably many maps, writes the limit as a conditional expectation, and admits functions with
+values in a Banach space.
+
+For groups that are not locally compact the invariant sets can be too few. Bufetov reports an example of Kolmogorov, with a reference to a
+paper of Fomin of 1950: the group of all permutations of the integers acts on the sequences of zeros and ones that are indexed by the
 integers, and every invariant set is null or conull for the mean of two different Bernoulli measures without atoms, although this mean is
 not an extreme point of the set of the invariant probability measures (Sections 1.3.2 and 5.1 of the arXiv version of {cite}`Bufetov2014`).
-{prf:ref}`ex-ergodic-components`(4) is of this kind. We have not seen the paper of Fomin {cite:p}`Fomin1950`. For measures that are only
-quasi-invariant, a general ergodic decomposition for locally compact groups is due to Greschonig and Schmidt, as Bufetov says (Section 1.1
-of the arXiv version of {cite}`Bufetov2014`); their paper is of 2000 {cite:p}`GreschonigSchmidt2000`, and we have not seen it either.
+{prf:ref}`ex-ergodic-components`(4) is of this kind. We have not seen the paper of Fomin {cite:p}`Fomin1950`.
 
 % formalisation-note
 
