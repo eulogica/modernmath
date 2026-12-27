@@ -221,6 +221,31 @@ def links():
     return out
 
 
+def name_parts(name):
+    """The components of a Lean name, as Lean reads them (`String.toName`): the name is
+    split at its dots, except inside «...», which quotes one component, dots included.
+    So `A.«structure»` and `A.structure` are the same name (Lean prints a keyword such as
+    `structure` without the quotes), while `A.«b.c»` (two components) and `A.b.c` (three)
+    are different names. A string that Lean does not read as a name (a « never closed, an
+    empty component) gives only a best guess: a « that is never closed is kept as written."""
+    parts, cur, quoted = [], [], False
+    for i, c in enumerate(name):
+        if quoted:
+            if c == "»":
+                quoted = False
+            else:
+                cur.append(c)
+        elif c == "«" and "»" in name[i + 1:]:
+            quoted = True
+        elif c == ".":
+            parts.append("".join(cur))
+            cur = []
+        else:
+            cur.append(c)
+    parts.append("".join(cur))
+    return tuple(parts)
+
+
 def data():
     """source -> {"commit": ..., "declarations": {name: info}}, merging the Lean extraction."""
     out = {}
