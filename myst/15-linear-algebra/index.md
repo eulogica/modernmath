@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, and tensor, symmetric, exterior, and Clifford algebras."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, and tensor, symmetric, exterior, and Clifford algebras."
 ---
 
 (sec-about-linear-algebra)=
@@ -15,7 +15,10 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 sub-areas and subjects.
 *15Axx Basic linear algebra* treats [linear independence, bases, the dimension of a vector space,
 and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over commutative
-rings](#sec-determinants); [eigenvalues, the characteristic polynomial, and the minimal
+rings](#sec-determinants); [dual spaces and transposes](#sec-algebraic-dual-spaces); [matrices of
+linear maps and the rank](#sec-matrices-of-linear-maps); [Gaussian elimination and systems of linear
+equations](#sec-gaussian-elimination); [block matrices and Schur
+complements](#sec-schur-complements); [eigenvalues, the characteristic polynomial, and the minimal
 polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
 Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
 and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of

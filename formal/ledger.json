@@ -7403,6 +7403,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Basis.linearEquiv_dual_iff_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "cor:infinite-dimensional-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Basis.piTensorProduct",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/PiTensorProduct/Basis.lean",
@@ -40302,6 +40315,19 @@
   "line": 117,
   "labels": [
    "thm:extended-real-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Echelon.Decomposition.rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Decomposition.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:pivots-and-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -83759,6 +83785,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearEquiv.dualMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "prop:transpose-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearEquiv.finrank_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
@@ -84558,6 +84597,123 @@
    "prop:clifford-exterior-isomorphism",
    "prop:quadratic-and-bilinear-forms",
    "thm:clifford-algebra-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsIdempotentElem.commute_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 772,
+  "labels": [
+   "prop:idempotents-and-invariant-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsIdempotentElem.eq_projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsIdempotentElem.isCompl",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 652,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsIdempotentElem.ker_mem_invtSubmodule_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 764,
+  "labels": [
+   "prop:idempotents-and-invariant-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsIdempotentElem.range_mem_invtSubmodule_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 751,
+  "labels": [
+   "prop:idempotents-and-invariant-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPerfPair",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "class",
+  "line": 39,
+  "labels": [
+   "def:perfect-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPerfPair.of_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:perfect-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPerfPair.of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:perfect-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPerfPair.of_injective'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "prop:perfect-pairings"
   ],
   "sha256": null,
   "group": 2,
@@ -85584,6 +85740,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.dualMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "def:dual-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualMap_comp_dualMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:transpose-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualMap_id",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:transpose-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualMap_injective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 942,
+  "labels": [
+   "thm:kernel-image-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualMap_injective_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:transpose-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualMap_surjective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 834,
+  "labels": [
+   "thm:kernel-image-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.eq_adjoint_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -85643,6 +85877,19 @@
   "line": 680,
   "labels": [
    "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.finrank_range_dualMap_eq_finrank_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 932,
+  "labels": [
+   "thm:kernel-image-transpose"
   ],
   "sha256": null,
   "group": 2,
@@ -85923,6 +86170,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.ker_dualMap_eq_dualAnnihilator_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "thm:kernel-image-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.lTensor_surjective",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -86009,6 +86269,32 @@
   "line": 151,
   "labels": [
    "prop:isometries-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.ofIsCompl",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "def",
+  "line": 375,
+  "labels": [
+   "prop:complements-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.ofIsCompl_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:complements-and-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -86158,6 +86444,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.quotKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Isomorphisms.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "thm:isomorphism-theorems-for-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.quotientInfEquivSupQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Isomorphisms.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "thm:isomorphism-theorems-for-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.rTensor_surjective",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -86178,6 +86490,32 @@
   "line": 671,
   "labels": [
    "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.range_dualMap_eq_dualAnnihilator_ker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 827,
+  "labels": [
+   "thm:kernel-image-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.range_ofIsCompl",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "prop:complements-and-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -86327,6 +86665,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "def",
+  "line": 624,
+  "labels": [
+   "def:matrix-of-a-linear-map",
+   "thm:matrices-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrixAlgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "def",
+  "line": 849,
+  "labels": [
+   "thm:matrices-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.toMatrixOrthonormal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -86360,6 +86725,58 @@
   "line": 1027,
   "labels": [
    "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrix_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "theorem",
+  "line": 661,
+  "labels": [
+   "def:matrix-of-a-linear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrix_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "theorem",
+  "line": 800,
+  "labels": [
+   "thm:matrices-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrix_mulVec_repr",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "theorem",
+  "line": 710,
+  "labels": [
+   "thm:matrices-and-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrix_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Dual.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:matrix-of-the-transpose"
   ],
   "sha256": null,
   "group": 2,
@@ -89696,6 +90113,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.BlockTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:block-triangular-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.BlockTriangular.add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:block-triangular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.BlockTriangular.det_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 596,
+  "labels": [
+   "prop:block-triangular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.BlockTriangular.mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:block-triangular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.GeneralLinearGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
@@ -89703,6 +90172,19 @@
   "line": 43,
   "labels": [
    "def:matrix-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup.center_eq_range_scalar",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Basic.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:commuting-with-transvections"
   ],
   "sha256": null,
   "group": 2,
@@ -89865,6 +90347,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.IsLeadingEntry",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:row-echelon-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.IsParabolic",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
@@ -89872,6 +90367,32 @@
   "line": 38,
   "labels": [
    "def:elliptic-parabolic-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsPivotedBy",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Pivot.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "def:row-echelon-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsPivotedBy.rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Pivot.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:pivots-and-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -89898,6 +90419,58 @@
   "line": 183,
   "labels": [
    "prop:primitive-irreducible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsReducedRowEchelon",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Basic.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "def:row-echelon-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsRowEchelon",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:row-echelon-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsUpperTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "abbrev",
+  "line": 70,
+  "labels": [
+   "def:block-triangular-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.Pivot.exists_list_transvec_mul_diagonal_mul_list_transvec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 677,
+  "labels": [
+   "thm:reduction-by-transvections"
   ],
   "sha256": null,
   "group": 2,
@@ -89931,6 +90504,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.RowEquivalent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "abbrev",
+  "line": 113,
+  "labels": [
+   "def:row-echelon-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.SpecialLinearGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean",
@@ -89938,6 +90524,19 @@
   "line": 71,
   "labels": [
    "def:matrix-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.exists_list_transvec_mul_diagonal_mul_list_transvec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean",
+  "kind": "theorem",
+  "line": 810,
+  "labels": [
+   "thm:special-linear-group-transvections"
   ],
   "sha256": null,
   "group": 2,
@@ -89996,6 +90595,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.SpecialLinearGroup.mem_center_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:commuting-with-transvections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.add_mul_mul_inv_eq_sub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 616,
+  "labels": [
+   "thm:woodbury-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.adjugate",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
@@ -90043,6 +90668,32 @@
   "line": 233,
   "labels": [
    "thm:cayley-hamilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.blockTriangular_inv_of_blockTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 704,
+  "labels": [
+   "prop:block-triangular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.center_eq_range",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Matrix/Basis.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "prop:commuting-with-transvections"
   ],
   "sha256": null,
   "group": 2,
@@ -90257,6 +90908,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.det_add_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:matrix-determinant-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_add_replicateCol_mul_replicateRow",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 426,
+  "labels": [
+   "thm:matrix-determinant-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.det_apply",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -90342,6 +91019,32 @@
   "line": 702,
   "labels": [
    "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_fromBlocks₁₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:schur-determinant-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_fromBlocks₂₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "thm:schur-determinant-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -90517,6 +91220,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.det_transvection_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.det_updateCol_add_smul_self",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -90608,6 +91324,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.exists_rank_normal_form",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "thm:rank-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.finrank_span_range_col",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "def:rank-of-a-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.fromBlocks_eq_of_invertible₁₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:block-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.fromBlocks_eq_of_invertible₂₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:block-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.iSup_eigenspace_toLin_diagonal_eq_top",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Matrix.lean",
@@ -90628,6 +91396,45 @@
   "line": 307,
   "labels": [
    "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.invOf_add_mul_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Invertible.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:woodbury-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.invOf_fromBlocks₁₁_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "thm:inverse-of-a-block-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.invOf_fromBlocks₂₂_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:inverse-of-a-block-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -90712,6 +91519,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.isUnit_fromBlocks_iff_of_invertible₁₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "thm:inverse-of-a-block-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isUnit_fromBlocks_iff_of_invertible₂₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "thm:inverse-of-a-block-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.isUnit_iff_isUnit_det",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
@@ -90719,6 +91552,32 @@
   "line": 125,
   "labels": [
    "cor:invertible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.ker_mulVecLin_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.ker_mulVecLin_transpose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "prop:rank-of-gram-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -90777,6 +91636,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.linearIndependent_col_iff_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:rank-and-surjectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.linearIndependent_cols_of_det_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -90829,6 +91701,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.mem_range_scalar_iff_commute_transvectionStruct",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:commuting-with-transvections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.mem_unitaryGroup_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -90868,13 +91753,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.mulVec_injective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:rank-and-surjectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mulVec_surjective_iff_exists_right_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:rank-and-surjectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.mulVec_surjective_iff_isUnit",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
   "kind": "theorem",
   "line": 347,
   "labels": [
-   "cor:invertible-matrices"
+   "cor:invertible-matrices",
+   "prop:rank-and-surjectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mulVec_surjective_iff_rank_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "prop:rank-and-surjectivity"
   ],
   "sha256": null,
   "group": 2,
@@ -90888,6 +91813,19 @@
   "line": 263,
   "labels": [
    "thm:adjugate-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mul_transvection_apply_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:elementary-row-operations"
   ],
   "sha256": null,
   "group": 2,
@@ -90914,6 +91852,383 @@
   "line": 116,
   "labels": [
    "thm:matrix-powers-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:rank-of-a-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_add_rank_le_card_of_mul_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "lemma",
+  "line": 638,
+  "labels": [
+   "thm:sylvester-rank-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_eq_finrank_range_toLin",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "def:rank-of-a-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_eq_finrank_span_row",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 602,
+  "labels": [
+   "thm:row-rank-column-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_le_card_height",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_le_card_width",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_mul_eq_left_of_isUnit_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_mul_eq_right_of_isUnit_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_mul_ge",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:sylvester-rank-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_of_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:rank-and-surjectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_self_mul_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_self_mul_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_submatrix_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:rank-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 582,
+  "labels": [
+   "thm:row-rank-column-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rank_transpose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+  "kind": "theorem",
+  "line": 570,
+  "labels": [
+   "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowEquivalent_rowScale",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:row-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowEquivalent_swap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "prop:row-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowEquivalent_transvection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "prop:row-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowScale",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:elementary-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowScale_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.rowScale_mul_rowScale",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.swap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:elementary-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.swap_mul_apply_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.swap_mul_apply_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.swap_mul_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.toLin_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Dual.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:matrix-of-the-transpose"
   ],
   "sha256": null,
   "group": 2,
@@ -91084,6 +92399,58 @@
   "line": 235,
   "labels": [
    "prop:trace-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transvection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:elementary-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transvection_mul_apply_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transvection_mul_apply_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:elementary-row-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transvection_mul_transvection_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:elementary-row-operations"
   ],
   "sha256": null,
   "group": 2,
@@ -113207,12 +114574,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.coe_dualBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.constr",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
   "kind": "def",
   "line": 506,
   "labels": [
+   "prop:dual-basis",
    "prop:linear-maps-on-a-basis"
   ],
   "sha256": null,
@@ -113285,6 +114666,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.dualBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "prop:dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.dualBasis_apply_self",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
@@ -113305,6 +114699,32 @@
   "line": 450,
   "labels": [
    "thm:extension-of-complete-absolute-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.eval_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.eval_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:dual-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -113455,6 +114875,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.sum_dual_apply_smul_coord",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.symmetricAlgebra",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean",
@@ -113502,6 +114935,32 @@
   "labels": [
    "prop:dual-of-tensor-product",
    "thm:tensor-product-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.toMatrix_mulVec_repr",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Basis.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.toMatrix_mul_toMatrix_flip",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Basis.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:change-of-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -113560,6 +115019,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Dual",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "abbrev",
+  "line": 60,
+  "labels": [
+   "def:dual-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Dual.eq_of_preReflection_mapsTo",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Reflection.lean",
@@ -113567,6 +115039,32 @@
   "line": 339,
   "labels": [
    "lem:unique-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Dual.eval",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:dual-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Dual.eval_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:transpose-of-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -113606,6 +115104,19 @@
   "line": 50,
   "labels": [
    "thm:locally-convex-hahn-banach"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Dual.transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "prop:transpose-of-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -114558,6 +116069,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.IsReflexive",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "class",
+  "line": 202,
+  "labels": [
+   "def:dual-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsReflexive.of_isPerfPair",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:perfect-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.IsTrivialRelation",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/EquationalCriterion.lean",
@@ -114591,6 +116128,19 @@
   "line": 279,
   "labels": [
    "prop:projective-modules-are-direct-summands"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Projective.exists_dual_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:extension-of-linear-functionals"
   ],
   "sha256": null,
   "group": 2,
@@ -114649,6 +116199,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.dualProdDualEquivDual",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:transpose-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.exists_dual_forall_apply_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/Submodule/Union.lean",
@@ -114696,6 +116259,32 @@
   "line": 77,
   "labels": [
    "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.finrank_of_isPerfPair",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PerfectPairing/Basic.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:perfect-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.forall_dual_apply_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:extension-of-linear-functionals"
   ],
   "sha256": null,
   "group": 2,
@@ -160980,6 +162569,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.card_eq_card_quotient_mul_card",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Card.lean",
+  "kind": "theorem",
+  "line": 24,
+  "labels": [
+   "prop:submodules-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.card_quotient_mul_card_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Isomorphisms.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:submodules-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Complemented.lean",
@@ -161019,6 +162634,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.comapMkQRelIso",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "def",
+  "line": 285,
+  "labels": [
+   "prop:submodules-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.continuousSMul_quotient",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Basic.lean",
@@ -161026,6 +162654,110 @@
   "line": 350,
   "labels": [
    "prop:module-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualAnnihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 326,
+  "labels": [
+   "def:dual-annihilator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualAnnihilator_dualCoannihilator_dualAnnihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualAnnihilator_gc",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualAnnihilator_sup_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualCoannihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [
+   "def:dual-annihilator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualCoannihilator_dualAnnihilator_dualCoannihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualCoannihilator_sup_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.dualQuotEquivDualAnnihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "def",
+  "line": 653,
+  "labels": [
+   "thm:duality-subspaces-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -161091,6 +162823,19 @@
   "line": 488,
   "labels": [
    "prop:orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.exists_dual_map_eq_bot_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:extension-of-linear-functionals"
   ],
   "sha256": null,
   "group": 2,
@@ -161169,6 +162914,45 @@
   "line": 110,
   "labels": [
    "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.goursat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Goursat.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:goursat-lemma-for-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.goursat_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Goursat.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:goursat-lemma-for-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.hasQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Defs.lean",
+  "kind": "instance",
+  "line": 54,
+  "labels": [
+   "def:quotient-module"
   ],
   "sha256": null,
   "group": 2,
@@ -161308,6 +163092,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.isComplEquivProj",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "def",
+  "line": 514,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.isCompl_orthogonal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
@@ -161315,6 +163112,19 @@
   "line": 98,
   "labels": [
    "prop:orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isIdempotentElem_projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:projections-and-idempotents"
   ],
   "sha256": null,
   "group": 2,
@@ -161399,6 +163209,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.ker_liftQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:maps-out-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.ker_mkQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "def:quotient-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.ker_projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.ker_starProjection",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
@@ -161413,6 +163262,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.le_dualAnnihilator_dualCoannihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 400,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.le_dualCoannihilator_dualAnnihilator",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.le_orthogonal_orthogonal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
@@ -161420,6 +163295,45 @@
   "line": 182,
   "labels": [
    "prop:orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.liftQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "prop:maps-out-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.liftQ_mkQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:maps-out-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.linearMap_qext",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Defs.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:maps-out-of-quotient-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -161459,6 +163373,19 @@
   "line": 271,
   "labels": [
    "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.mkQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Defs.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "def:quotient-module"
   ],
   "sha256": null,
   "group": 2,
@@ -161677,6 +163604,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.projection_eq_id_sub_projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.projection_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.quotientEquivOfIsCompl",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "def",
+  "line": 296,
+  "labels": [
+   "prop:complements-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.quotientEquivOfIsCompl_apply_mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:complements-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.quotientEquivOfIsTopCompl",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
@@ -161698,6 +163690,45 @@
   "labels": [
    "prop:orthogonal-decomposition",
    "thm:rkhs-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.quotientQuotientEquivQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Isomorphisms.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "thm:isomorphism-theorems-for-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.range_liftQ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Quotient/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:maps-out-of-quotient-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.range_projection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projection.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:projections-and-idempotents"
   ],
   "sha256": null,
   "group": 2,
@@ -162342,6 +164373,149 @@
   "line": 494,
   "labels": [
    "prop:ring-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.dualAnnihilator_dualCoannihilator_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.dualAnnihilator_inf_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 873,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.dualAnnihilator_le_dualAnnihilator_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 465,
+  "labels": [
+   "prop:dual-annihilator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.dualCoannihilator_dualAnnihilator_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 999,
+  "labels": [
+   "thm:finite-codimension-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.dualRestrict_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:extension-of-linear-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.finiteDimensional_quot_dualCoannihilator_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 1007,
+  "labels": [
+   "thm:finite-codimension-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.finrank_add_finrank_dualAnnihilator_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "thm:duality-subspaces-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.orderIsoFiniteCodimDim",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "def",
+  "line": 1032,
+  "labels": [
+   "thm:finite-codimension-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.orderIsoFiniteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "def",
+  "line": 1046,
+  "labels": [
+   "thm:finite-codimension-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.quotAnnihilatorEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "def",
+  "line": 509,
+  "labels": [
+   "thm:duality-subspaces-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subspace.quotDualCoannihilatorToDual_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 989,
+  "labels": [
+   "thm:finite-codimension-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -186381,6 +188555,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Basis.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "bergelson",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/Intersectivity.lean",
@@ -202870,6 +205057,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "lift_rank_lt_rank_dual",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "cor:infinite-dimensional-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "lift_rank_mul_lift_rank",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
@@ -204118,6 +206318,19 @@
   "line": 216,
   "labels": [
    "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "max_aleph0_card_le_rank_fun_nat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "lem:dimension-of-sequence-space"
   ],
   "sha256": null,
   "group": 2,
@@ -207941,6 +210154,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "rank_dual_eq_card_dual_of_aleph0_le_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:erdos-kaplansky"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "rank_finsupp_self",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
@@ -207948,6 +210174,19 @@
   "line": 184,
   "labels": [
    "ex:vector-space-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_fun_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:erdos-kaplansky"
   ],
   "sha256": null,
   "group": 2,

@@ -16,6 +16,7 @@ tags assigned in this area begin with C; items that already had a tag keep it.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
 [tree of ModernMath](https://modernmath.com/msc/16-XX/) shows the area with its
 sub-areas and subjects. *16Dxx Modules, bimodules and ideals in associative algebras*
+treats [quotient modules, projections, and complements](#sec-quotient-modules-and-projections),
 runs from
 [simple and semisimple modules and Schur's lemma](#sec-semisimple-modules) to
 [semisimple rings and the Wedderburn–Artin theorem](#sec-wedderburn-artin), and proves

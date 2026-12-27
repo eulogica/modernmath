@@ -1916,3 +1916,403 @@ cor:clifford-algebra-hyperbolic-ring:
       field. In general this follows, since both sides are free modules of the
       same finite rank.
     checked: 2026-12-26
+
+# 12-algebraic-dual-spaces
+
+def:dual-module:
+  - decl: [Module.Dual, LinearMap.dualMap, Module.Dual.eval,
+      Module.IsReflexive]
+    match: definition
+    note: >-
+      The four notions in the order of the page, for modules over a commutative
+      semiring.
+    checked: 2026-12-27
+
+prop:transpose-of-linear-maps:
+  - decl: [Module.Dual.transpose, LinearMap.dualMap_id,
+      LinearMap.dualMap_comp_dualMap, LinearEquiv.dualMap,
+      LinearMap.dualMap_injective_of_surjective, Module.Dual.eval_naturality,
+      Module.dualProdDualEquivDual]
+    match: same
+    note: >-
+      The first is the linear map of (1), the next three are (2), and the last
+      three are (3), (4), and (5).
+    checked: 2026-12-27
+
+prop:dual-basis:
+  - decl: [Module.Basis.constr, Module.Basis.eval_injective,
+      Module.Basis.dualBasis, Module.Basis.coe_dualBasis,
+      Module.Basis.sum_dual_apply_smul_coord, Module.Basis.eval_range]
+    match: partial
+    note: >-
+      The first is (1), for linear maps to any module. The second is the last
+      claim of (2), and the others are (3). The linear independence of the
+      coordinates of an infinite basis and (4) are not among the declarations.
+    checked: 2026-12-27
+
+prop:extension-of-linear-functionals:
+  - decl: [Subspace.dualRestrict_surjective,
+      Submodule.exists_dual_map_eq_bot_of_notMem,
+      Module.Projective.exists_dual_eq_one,
+      Module.forall_dual_apply_eq_zero_iff]
+    match: same
+    note: >-
+      The extension of a linear functional on a subspace, a functional that is 0
+      on a subspace but not at a vector outside of it, a functional with the
+      value 1 at a nonzero vector, and the vector on which all functionals are
+      0. The second one is stated for submodules with projective quotients, and
+      it gives a value that is not 0, which can be scaled to 1 over a field.
+    checked: 2026-12-27
+
+def:dual-annihilator:
+  - decl: [Submodule.dualAnnihilator, Submodule.dualCoannihilator]
+    match: definition
+    note: >-
+      The annihilator in the dual module and the common kernel of a submodule of
+      the dual module.
+    checked: 2026-12-27
+
+prop:dual-annihilator-rules:
+  - decl: [Submodule.dualAnnihilator_gc,
+      Submodule.le_dualAnnihilator_dualCoannihilator,
+      Submodule.le_dualCoannihilator_dualAnnihilator,
+      Submodule.dualAnnihilator_dualCoannihilator_dualAnnihilator,
+      Submodule.dualCoannihilator_dualAnnihilator_dualCoannihilator,
+      Submodule.dualAnnihilator_sup_eq, Submodule.dualCoannihilator_sup_eq,
+      Subspace.dualAnnihilator_dualCoannihilator_eq,
+      Subspace.dualAnnihilator_inf_eq,
+      Subspace.dualAnnihilator_le_dualAnnihilator_iff]
+    match: same
+    note: >-
+      The first is (1), as a Galois connection, the next four are (2), the next
+      two are (3), and the last three are (4).
+    checked: 2026-12-27
+
+thm:duality-subspaces-quotients:
+  - decl: [Submodule.dualQuotEquivDualAnnihilator,
+      Subspace.quotAnnihilatorEquiv,
+      Subspace.finrank_add_finrank_dualAnnihilator_eq]
+    match: partial
+    note: >-
+      The first is (1), the second is (2), and the third is the last claim of
+      (3). The dimension of the annihilator of a subspace of finite codimension
+      follows from the first and from the dimension of a dual space.
+    checked: 2026-12-27
+
+thm:kernel-image-transpose:
+  - decl: [LinearMap.ker_dualMap_eq_dualAnnihilator_range,
+      LinearMap.range_dualMap_eq_dualAnnihilator_ker,
+      LinearMap.dualMap_injective_iff, LinearMap.dualMap_surjective_iff,
+      LinearMap.finrank_range_dualMap_eq_finrank_range]
+    match: partial
+    note: >-
+      The first two are (1), the next two are (2), and the last one is the claim
+      on dimensions in (3). There finrank is 0 for spaces of infinite dimension.
+      The isomorphism of (3) is not among the declarations.
+    checked: 2026-12-27
+
+thm:finite-codimension-duality:
+  - decl: [Subspace.finiteDimensional_quot_dualCoannihilator_iff,
+      Subspace.quotDualCoannihilatorToDual_bijective,
+      Subspace.dualCoannihilator_dualAnnihilator_eq,
+      Subspace.orderIsoFiniteCodimDim, Subspace.orderIsoFiniteDimensional]
+    match: same
+    note: >-
+      The first three are (1). The second one says that the map from the
+      quotient to the dual space of the given subspace, which has finite
+      dimension, is bijective, so the two dimensions are equal. The last two are
+      (2), as isomorphisms of ordered sets onto the opposite order.
+    checked: 2026-12-27
+
+lem:dimension-of-sequence-space:
+  - decl: max_aleph0_card_le_rank_fun_nat
+    match: general
+    note: >-
+      For the functions from the natural numbers to a division ring.
+    checked: 2026-12-27
+
+thm:erdos-kaplansky:
+  - decl: [rank_fun_infinite, rank_dual_eq_card_dual_of_aleph0_le_rank]
+    match: same
+    note: >-
+      The two claims. The cardinal of the space is written as the cardinal of
+      the set of functions, and of the dual space.
+    checked: 2026-12-27
+
+cor:infinite-dimensional-dual:
+  - decl: [lift_rank_lt_rank_dual,
+      Basis.linearEquiv_dual_iff_finiteDimensional]
+    match: partial
+    note: >-
+      The inequality, and the equivalence of (1) and (2). That a reflexive space
+      has finite dimension is not among the declarations.
+    checked: 2026-12-27
+
+def:perfect-pairing:
+  - decl: LinearMap.IsPerfPair
+    match: definition
+    note: >-
+      A pairing is a linear map from the first module to the dual of the second.
+    checked: 2026-12-27
+
+prop:perfect-pairings:
+  - decl: [Module.IsReflexive.of_isPerfPair,
+      LinearMap.IsPerfPair.of_bijective, LinearMap.IsPerfPair.of_injective,
+      LinearMap.IsPerfPair.of_injective', Module.finrank_of_isPerfPair]
+    match: partial
+    note: >-
+      The first two are (2), and the others are (3). Item (1) follows from the
+      definitions.
+    checked: 2026-12-27
+
+# 13-matrices-of-linear-maps
+
+def:matrix-of-a-linear-map:
+  - decl: [LinearMap.toMatrix, LinearMap.toMatrix_apply]
+    match: definition
+    note: >-
+      The matrix is given by a linear isomorphism from the linear maps to the
+      matrices. The second declaration says that its entries are the coordinates
+      of the images of the elements of the basis.
+    checked: 2026-12-27
+
+thm:matrices-and-linear-maps:
+  - decl: [LinearMap.toMatrix, LinearMap.toMatrix_mulVec_repr,
+      LinearMap.toMatrix_comp, LinearMap.toMatrixAlgEquiv]
+    match: partial
+    note: >-
+      Items (1), (2), and (3), and the first claim of (4), in this order. The
+      matrix of the inverse of an isomorphism is not among the declarations.
+    checked: 2026-12-27
+
+prop:change-of-basis:
+  - decl: [Module.Basis.toMatrix_mul_toMatrix_flip,
+      Module.Basis.toMatrix_mulVec_repr,
+      basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix]
+    match: partial
+    note: >-
+      The first two are (1), and the third is (2). Item (3) is not among the
+      declarations.
+    checked: 2026-12-27
+
+prop:matrix-of-the-transpose:
+  - decl: [LinearMap.toMatrix_transpose, Matrix.toLin_transpose]
+    match: same
+    note: >-
+      The second one is the statement for the linear map of a matrix.
+    checked: 2026-12-27
+
+def:rank-of-a-matrix:
+  - decl: [Matrix.rank, Matrix.finrank_span_range_col,
+      Matrix.rank_eq_finrank_range_toLin]
+    match: definition
+    note: >-
+      Over any semiring, the rank is the rank of the module that is spanned by
+      the columns. The third declaration says that it is the rank of the image
+      of a linear map with this matrix.
+    checked: 2026-12-27
+
+thm:row-rank-column-rank:
+  - decl: [Matrix.rank_transpose, Matrix.rank_eq_finrank_span_row]
+    match: same
+    note: >-
+      The two claims, for matrices over a field.
+    checked: 2026-12-27
+
+prop:rank-inequalities:
+  - decl: [Matrix.rank_le_card_height, Matrix.rank_le_card_width,
+      Matrix.rank_submatrix_le, Matrix.rank_mul_le,
+      Matrix.rank_mul_eq_left_of_isUnit_det,
+      Matrix.rank_mul_eq_right_of_isUnit_det]
+    match: partial
+    note: >-
+      The first three are (1), the fourth is (2), and the last two are (3), over
+      commutative rings with the strong rank condition or over all commutative
+      rings. The rank of a sum of matrices is not among the declarations.
+    checked: 2026-12-27
+
+thm:sylvester-rank-inequality:
+  - decl: [Matrix.rank_mul_ge, Matrix.rank_add_rank_le_card_of_mul_eq_zero]
+    match: general
+    note: >-
+      The inequality holds for matrices over an integral domain. The second
+      declaration is the special case, over a field.
+    checked: 2026-12-27
+
+thm:rank-normal-form:
+  - decl: Matrix.exists_rank_normal_form
+    match: partial
+    note: >-
+      The normal form for square matrices.
+    checked: 2026-12-27
+
+prop:rank-and-surjectivity:
+  - decl: [Matrix.mulVec_injective_iff,
+      Matrix.mulVec_surjective_iff_rank_eq_card,
+      Matrix.mulVec_surjective_iff_exists_right_inverse,
+      Matrix.rank_of_isUnit, Matrix.linearIndependent_col_iff_isUnit,
+      Matrix.mulVec_surjective_iff_isUnit]
+    match: partial
+    note: >-
+      The first is a part of (1): the map is injective if and only if the
+      columns are linearly independent. The next two are parts of (2), on the
+      rank and on right inverses of a matrix whose map is surjective. The others
+      treat square matrices.
+    checked: 2026-12-27
+
+prop:rank-of-gram-matrices:
+  - decl: [Matrix.ker_mulVecLin_transpose_mul_self,
+      Matrix.rank_transpose_mul_self, Matrix.rank_self_mul_transpose,
+      Matrix.ker_mulVecLin_conjTranspose_mul_self,
+      Matrix.rank_conjTranspose_mul_self, Matrix.rank_self_mul_conjTranspose,
+      Matrix.rank_conjTranspose]
+    match: general
+    note: >-
+      The first three are (1), over any ordered field, and the others are (2),
+      over fields with an involution and a compatible order.
+    checked: 2026-12-27
+
+# 14-gaussian-elimination
+
+def:elementary-matrices:
+  - decl: [Matrix.transvection, Matrix.rowScale, Matrix.swap]
+    match: definition
+    note: >-
+      The three kinds of matrices in the order of the page. The factor of a row
+      can be any element of the ring there.
+    checked: 2026-12-27
+
+prop:elementary-row-operations:
+  - decl: [Matrix.transvection_mul_apply_same,
+      Matrix.transvection_mul_apply_of_ne, Matrix.mul_transvection_apply_same,
+      Matrix.rowScale_mul, Matrix.swap_mul_apply_left,
+      Matrix.swap_mul_apply_right, Matrix.swap_mul_of_ne,
+      Matrix.transvection_mul_transvection_same, Matrix.rowScale_mul_rowScale,
+      Matrix.det_transvection_of_ne]
+    match: partial
+    note: >-
+      The first seven are (1), the next two are the products that give the
+      inverses of transvections and of diagonal matrices in (2), and the last
+      one is the first claim of (3). The other two determinants are not among
+      the declarations.
+    checked: 2026-12-27
+
+def:row-echelon-form:
+  - decl: [Matrix.IsRowEchelon, Matrix.IsReducedRowEchelon,
+      Matrix.IsLeadingEntry, Matrix.IsPivotedBy, Matrix.RowEquivalent]
+    match: definition
+    note: >-
+      The echelon form is defined by the criterion that is stated after the
+      definition of the page. A pivot is called a leading entry. IsPivotedBy
+      adds a function that gives the column of the pivot of every row.
+    checked: 2026-12-27
+
+prop:pivots-and-rank:
+  - decl: [Matrix.IsPivotedBy.rank_eq, Echelon.Decomposition.rank_eq]
+    match: partial
+    note: >-
+      The rank is the number of the rows with a pivot, for matrices in echelon
+      form over an integral domain and for matrices that are brought to this
+      form by a lower triangular matrix and a permutation of the rows. The bases
+      of the row space and of the column space are not among the declarations.
+    checked: 2026-12-27
+
+prop:row-equivalence:
+  - decl: [Matrix.rowEquivalent_swap, Matrix.rowEquivalent_rowScale,
+      Matrix.rowEquivalent_transvection]
+    match: partial
+    note: >-
+      A matrix is row equivalent to the matrices that arise from it by an
+      elementary row operation. So (2) implies (1). The other implications are
+      not among the declarations.
+    checked: 2026-12-27
+
+thm:reduction-by-transvections:
+  - decl: Matrix.Pivot.exists_list_transvec_mul_diagonal_mul_list_transvec
+    match: same
+    note: >-
+      The products are given by lists of transvections.
+    checked: 2026-12-27
+
+thm:special-linear-group-transvections:
+  - decl: Matrix.SpecialLinearGroup.exists_list_transvec_mul_diagonal_mul_list_transvec
+    match: partial
+    note: >-
+      A matrix with the determinant 1 is the product of transvections, of a
+      diagonal matrix with the determinant 1, and of transvections. The proof of
+      the page shows that the diagonal matrix is also a product of
+      transvections. Item (2) is not among the declarations.
+    checked: 2026-12-27
+
+prop:commuting-with-transvections:
+  - decl: [Matrix.mem_range_scalar_iff_commute_transvectionStruct,
+      Matrix.center_eq_range,
+      Matrix.GeneralLinearGroup.center_eq_range_scalar,
+      Matrix.SpecialLinearGroup.mem_center_iff]
+    match: same
+    note: >-
+      The equivalence, and the centres of the ring of matrices, of the general
+      linear group, and of the special linear group.
+    checked: 2026-12-27
+
+# 15-schur-complements
+
+thm:block-factorisation:
+  - decl: [Matrix.fromBlocks_eq_of_invertible₁₁,
+      Matrix.fromBlocks_eq_of_invertible₂₂]
+    match: same
+    note: >-
+      The two factorisations. The Schur complement has no name of its own there.
+    checked: 2026-12-27
+
+thm:schur-determinant-formula:
+  - decl: [Matrix.det_fromBlocks₁₁, Matrix.det_fromBlocks₂₂]
+    match: same
+    note: >-
+      The two formulas.
+    checked: 2026-12-27
+
+thm:inverse-of-a-block-matrix:
+  - decl: [Matrix.isUnit_fromBlocks_iff_of_invertible₁₁,
+      Matrix.invOf_fromBlocks₁₁_eq,
+      Matrix.isUnit_fromBlocks_iff_of_invertible₂₂,
+      Matrix.invOf_fromBlocks₂₂_eq]
+    match: same
+    note: >-
+      The criterion and the formula for the block in the upper left corner, and
+      those for the block in the lower right corner.
+    checked: 2026-12-27
+
+thm:matrix-determinant-lemma:
+  - decl: [Matrix.det_add_mul, Matrix.det_add_replicateCol_mul_replicateRow]
+    match: same
+    note: >-
+      The two formulas. The matrix A is supposed to have a determinant that is a
+      unit.
+    checked: 2026-12-27
+
+thm:woodbury-identity:
+  - decl: [Matrix.add_mul_mul_inv_eq_sub, Matrix.invOf_add_mul_mul]
+    match: partial
+    note: >-
+      The formula, in two versions, if the matrix with the inverse on the right
+      side is invertible. That this is also necessary follows from the criterion
+      for the inverse of a block matrix.
+    checked: 2026-12-27
+
+def:block-triangular-matrix:
+  - decl: [Matrix.BlockTriangular, Matrix.IsUpperTriangular]
+    match: definition
+    note: >-
+      The blocks are given by a function from the set of indices to an ordered
+      set, so that the indices of a block need not be consecutive.
+    checked: 2026-12-27
+
+prop:block-triangular-matrices:
+  - decl: [Matrix.BlockTriangular.add, Matrix.BlockTriangular.mul,
+      Matrix.BlockTriangular.det_fintype,
+      Matrix.blockTriangular_inv_of_blockTriangular]
+    match: same
+    note: >-
+      The first two are (1), and the others are (2) and (3).
+    checked: 2026-12-27
