@@ -1,0 +1,67 @@
+# The reading guides of the area 83-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+83-XX:
+  title: Relativity and gravitational theory
+  topics: special and general relativity, black holes, and cosmology
+  description: >-
+    Relativity and gravitational theory: special and general relativity, gravitational waves,
+    black holes, and cosmology: the area 83-XX of MSC2020.
+  about:
+    - >-
+      This area is for the theories of space, time, and gravitation: special relativity,
+      Einstein's equations and their solutions, gravitational waves and black holes, other
+      theories of gravitation, unified theories, and cosmology.
+83Axx:
+  title: Special relativity
+  topics: MSC2020 subjects
+  description: >-
+    Special relativity: the sub-area 83Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special relativity.
+83Bxx:
+  title: Observational and experimental questions in relativity and gravitational theory
+  topics: MSC2020 subjects
+  description: >-
+    Observations and experiments on relativity and gravitation: the sub-area 83Bxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for observations and experiments on relativity and gravitation.
+83Cxx:
+  title: General relativity
+  topics: Einstein's equations, gravitational waves, and black holes
+  description: >-
+    Einstein's equations, exact solutions, gravitational waves, and black holes: the sub-area
+    83Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general relativity: Einstein's equations and their exact solutions,
+      equations of motion, approximations, gravitational waves and energy, quantization of the
+      gravitational field, black holes, and singularities.
+83Dxx:
+  title: Relativistic gravitational theories other than Einstein's, including asymmetric field theories
+  topics: MSC2020 subjects
+  description: >-
+    Relativistic theories of gravitation other than Einstein's: the sub-area 83Dxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for relativistic theories of gravitation other than Einstein's.
+83Exx:
+  title: Unified, higher-dimensional and super field theories
+  topics: MSC2020 subjects
+  description: >-
+    Unified, higher-dimensional and super field theories: the sub-area 83Exx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for unified and higher-dimensional field theories: the holographic
+      principle, Kaluza–Klein theories, strings, and supergravity.
+83Fxx:
+  title: Relativistic cosmology
+  topics: MSC2020 subjects
+  description: >-
+    Relativistic cosmology: the sub-area 83Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for relativistic cosmology.

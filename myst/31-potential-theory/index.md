@@ -5,16 +5,25 @@ description: "Potential theory, the area 31-XX of MSC2020 in ModernMath: harmoni
 (sec-about-potential-theory)=
 # Potential theory
 
-This area of [ModernMath](#sec-modernmath) is the area 31-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the
-sub-area 31Bxx Higher-dimensional potential theory, [harmonic functions](#sec-harmonic-functions) and their mean value property,
-the [Poisson integral](#sec-poisson-integral) on balls and half-spaces, [Newtonian potentials and Green functions](#sec-newtonian-potentials),
-and [Perron’s method](#sec-perron-method) for the Dirichlet problem. Permanent tags assigned in this area begin
-with Z0.
+This area of [ModernMath](#sec-modernmath) is the area 31-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/31-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z0.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/31-XX/) shows the area with
-its sub-areas and subjects. The results are used for elliptic equations with variable
+* [31Axx Two-dimensional potential theory](https://modernmath.com/msc/31Axx/): harmonic
+  and subharmonic functions of two variables, integral representations, capacity and
+  harmonic measure, boundary behaviour, and boundary value problems.
+* [31Bxx Higher-dimensional potential theory](https://modernmath.com/msc/31Bxx/):
+  harmonic functions, the Poisson integral, Newtonian potentials and Green functions,
+  and Perron's method for the Dirichlet problem.
+* [31Cxx Generalizations of potential theory](https://modernmath.com/msc/31Cxx/):
+  plurisubharmonic functions, potential theory on manifolds and on graphs, Dirichlet
+  forms, the Martin boundary, and fine and nonlinear potential theory.
+* [31Dxx Axiomatic potential theory](https://modernmath.com/msc/31Dxx/).
+* [31Exx Potential theory on fractals and metric spaces](https://modernmath.com/msc/31Exx/).
+
+The results are used for elliptic equations with variable
 coefficients, in the area of partial differential equations,
 for example for [the Dirichlet problem](#sec-dirichlet-problem) and for [maximum principles](#sec-classical-maximum-principles).
 

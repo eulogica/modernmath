@@ -5,15 +5,19 @@ description: "General algebraic systems: algebras with operations, congruences, 
 (sec-about-general-algebraic-systems)=
 # General algebraic systems
 
-This area of [ModernMath](#sec-modernmath) is the area 08-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat sets with operations in general, without fixing which operations
-there are. Permanent tags assigned in this area begin with ZJ.
+This area of [ModernMath](#sec-modernmath) is the area 08-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/08-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZJ.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/08-XX/) shows the area with its
-sub-areas and subjects.
-*08Bxx Varieties* treats [congruences, products, free algebras, and the classes of algebras that
-are defined by identities](#sec-varieties-of-algebras).
+* [08Axx Algebraic structures](https://modernmath.com/msc/08Axx/): structure theory,
+  subalgebras, congruences, endomorphisms, operations and polynomials, and partial,
+  unary, infinitary, and heterogeneous algebras.
+* [08Bxx Varieties](https://modernmath.com/msc/08Bxx/): congruences, products, free
+  algebras, and the classes of algebras that are defined by identities.
+* [08Cxx Other classes of algebras](https://modernmath.com/msc/08Cxx/): categories of
+  algebras, axiomatic model classes, quasivarieties, and natural dualities.
 
 The algebras of this area are the structures of first-order logic in languages without relation
 symbols. The basic facts on [structures, homomorphisms, substructures, and

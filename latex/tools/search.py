@@ -4,7 +4,7 @@
 Writes SITE/search/: index-v2.json, the index; text-<id>.json, the text of the statements
 and proofs, named by its id; search.js (next to this file), the search box that every view
 loads; and index.html (template: search.html, next to this file), the search page, at
-/search/?q=... The index is read from the LaTeX sources with
+/search/#q=... The index is read from the LaTeX sources with
 site_map.read(), as the map on the front page, the proof trees, the dependency graphs and
 the atlas are, so its statements, numbers and titles are those of both sites. It holds:
 

@@ -45,11 +45,12 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   <a href="../depgraph/">Dependency graphs</a>
   <a href="../msc/">Tree of ModernMath</a>
   <a href="../atlas/">Atlas</a>
+  <a href="../privacy/">Privacy</a>
 </nav>
 <main>
   <h1>Search</h1>
   <form role="search" action="./" method="get" onsubmit="return false">
-    <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
+    <input type="search" id="q" placeholder="A title, a tag, a label, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
   </form>
   <p class="note">The search finds statements by title, tag, label, kind, and number
   (“Theorem 18A40.1.3”, “000I”, “thm:ellis”) and by the words of their text and of their
@@ -93,7 +94,8 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   function render() {
     const v = q.value.trim();
     const url = new URL(location.href);
-    if (v) url.searchParams.set("q", v); else url.searchParams.delete("q");
+    url.searchParams.delete("q");
+    url.hash = v ? "q=" + encodeURIComponent(v) : "";
     history.replaceState(null, "", url);
     document.title = (v ? `${v} · ` : "") + "Search · ModernMath";
     built();
@@ -127,7 +129,10 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     clearTimeout(timer);
     timer = setTimeout(render, 120);
   });
-  q.value = new URLSearchParams(location.search).get("q") || "";
+  // The words stand after "#", which a browser does not send to the server; older links have them after "?".
+  const words = () => new URLSearchParams(location.hash.slice(1)).get("q") || new URLSearchParams(location.search).get("q") || "";
+  q.value = words();
+  window.addEventListener("hashchange", () => { q.value = words(); render(); });
   out.innerHTML = q.value ? '<p class="note">Loading the index…</p>' : "";
   MMSearch.load().then(render).catch((err) => { out.innerHTML += `<p>${esc(err.message)}</p>`; });
 }

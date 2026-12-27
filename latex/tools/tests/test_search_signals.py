@@ -56,13 +56,13 @@ class ClassPagesTest(unittest.TestCase):
         cls.codes = [c for c in cls.tree.node if c != pages.msc.ROOT and c not in cls.tree.entries]
 
     def test_no_class_is_marked_noindex(self):
-        # Readers arrive from search results at classes without entries too, such as 62Nxx.
-        for code in self.codes[::40] + ["62Nxx", "76Xxx"] + sorted(pages.SUBJECT_HUBS):
+        # Readers arrive from search results at classes without entries too, such as 62N05.
+        for code in self.codes[::40] + ["62N05", "76X05"] + sorted(pages.SUBJECT_HUBS):
             self.assertIsNone(sitemap.ROBOTS.search(pages.page(self.tree, code)), code)
 
-    def test_the_sitemap_leaves_out_the_classes_without_entries(self):
+    def test_the_sitemap_leaves_out_the_subjects_without_entries(self):
         listed = set(sitemap.hub_paths(self.tree))
-        self.assertNotIn(pages.url("62Nxx"), listed)
+        self.assertNotIn(pages.url("62N05"), listed)
         self.assertEqual(listed & set(map(pages.url, self.codes)),
                          {pages.url(c) for c in self.codes if self.tree.is_hub(c)})
 
@@ -70,7 +70,7 @@ class ClassPagesTest(unittest.TestCase):
         for stem, entry in self.tree.entries.items():
             for code in (entry["primary"], *entry["secondary"]):
                 self.assertTrue(self.tree.is_hub(code), (stem, code))
-        for code in pages.guides(self.tree):
+        for code in self.tree.guides:
             self.assertTrue(self.tree.is_hub(code), code)
         self.assertLess(sum(map(self.tree.is_hub, self.codes)), len(self.codes) / 4)
 

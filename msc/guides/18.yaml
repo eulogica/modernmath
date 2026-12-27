@@ -1,0 +1,217 @@
+# The reading guides of the area 18-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+18-XX:
+  title: Category theory; homological algebra
+  topics: functors, limits, adjunctions, abelian categories, and sheaves
+  description: >-
+    An introduction to category theory: functors, limits, adjunctions, monads, abelian and
+    regular categories, sheaves, and triangulated categories.
+  about:
+    - >-
+      A [category](18-category-theory/01-categories) consists of objects and of morphisms
+      between them, with an associative composition. A
+      [functor](18-category-theory/02-functors) is a morphism of categories, and a
+      [natural transformation](18-category-theory/03-natural-transformations) compares two
+      functors. By the [Yoneda lemma](18-category-theory/05-yoneda-lemma) an object is
+      determined, up to a unique isomorphism, by the morphisms into it.
+    - >-
+      Many constructions of mathematics are
+      [limits or colimits](18-category-theory/06-limits), or parts of an
+      [adjunction](18-category-theory/08-adjunctions). Homological algebra works in
+      [abelian categories](18-category-theory/11-abelian-categories), with
+      [chain complexes](18-category-theory/21-chain-complexes), and geometry uses
+      [sheaves](18-category-theory/17-sheaves-on-spaces) on spaces and on
+      [sites](18-category-theory/19-sites).
+18Axx:
+  title: General theory of categories and functors
+  topics: functors, limits, adjunctions, and the Yoneda lemma
+  description: >-
+    The general theory of categories: functors, natural transformations, equivalences, the
+    Yoneda lemma, limits, and adjunctions, and where to start.
+  about:
+    - >-
+      A [category](18-category-theory/01-categories) consists of objects and morphisms, such
+      as groups and homomorphisms, or topological spaces and continuous maps. A
+      [functor](18-category-theory/02-functors) preserves domains, codomains, identities, and
+      composition. Two categories are [equivalent](18-category-theory/04-equivalences) if they
+      describe the same structures, though they may differ in the number of isomorphic copies
+      of an object.
+    - >-
+      Products, kernels, and inverse limits are [limits](18-category-theory/06-limits), and
+      coproducts, cokernels, and unions are colimits. In an
+      [adjunction](18-category-theory/08-adjunctions) two functors in opposite directions are
+      linked by a natural bijection between morphisms.
+      [Right adjoints preserve limits](18-category-theory/09-adjoint-functor-theorems), and
+      left adjoints preserve colimits.
+  start:
+    - heading: The basic notions
+      entries:
+        - entry: 18-category-theory/01-categories
+          text: Categories, objects, and morphisms
+          about: The definition, and the first examples.
+        - entry: 18-category-theory/02-functors
+          text: Functors
+          about: The morphisms of categories.
+        - entry: 18-category-theory/03-natural-transformations
+          text: Natural transformations
+          about: What makes an isomorphism natural.
+        - entry: 18-category-theory/04-equivalences
+          text: Equivalences of categories
+          about: When two categories describe the same structures.
+    - heading: Universal constructions
+      entries:
+        - entry: 18-category-theory/05-yoneda-lemma
+          text: The Yoneda lemma
+          about: Objects described by the morphisms into them.
+        - entry: 18-category-theory/06-limits
+          text: Limits and colimits
+          about: Universal cones over a diagram.
+        - entry: 18-category-theory/08-adjunctions
+          text: Adjunctions
+          about: Pairs of functors in opposite directions.
+        - entry: 18-category-theory/09-adjoint-functor-theorems
+          text: Adjoints and limits
+          about: The adjoint functor theorems.
+18Bxx:
+  title: Special categories
+  topics: MSC2020 subjects
+  description: >-
+    Special categories: the sub-area 18Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special categories: categories of sets, relations, and automata,
+      topoi, and ordered sets, groupoids, and groups viewed as categories.
+18Cxx:
+  title: Categories and theories
+  topics: monads and their algebras
+  description: >-
+    Categories and theories in ModernMath: monads, their algebras, and how every monad comes
+    from an adjunction.
+  about:
+    - >-
+      A [monad](18-category-theory/10-monads) is an endofunctor of a category with a unit and
+      an associative multiplication. Every adjunction induces a monad, and every monad arises
+      from an adjunction.
+    - >-
+      This sub-area is also for equational and algebraic theories, sketches, accessible and
+      locally presentable categories, structured objects, and the categorical semantics of
+      formal languages.
+18Dxx:
+  title: Categorical structures
+  topics: MSC2020 subjects
+  description: >-
+    Categorical structures: the sub-area 18Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for categories with structure: closed, enriched, fibred, and internal
+      categories, actions of monoidal categories, profunctors, and formal category theory.
+18Exx:
+  title: Categorical algebra
+  topics: abelian, exact, and regular categories, and localisation
+  description: >-
+    Categorical algebra: abelian, exact, quasi-abelian, and regular categories, their left
+    hearts and exact completions, and localisation of categories.
+  about:
+    - >-
+      In an additive category the morphisms between two objects form an abelian group, and
+      [abelian categories](18-category-theory/11-abelian-categories) are the additive
+      categories with well-behaved kernels and cokernels. Other additive categories, such as
+      that of finitely generated projective modules, are
+      [exact](18-category-theory/12-exact-categories) or
+      [quasi-abelian](18-category-theory/13-quasi-abelian-categories).
+      [Regular and Barr-exact categories](18-category-theory/14-regular-categories) recapture
+      the exactness properties of abelian categories without addition.
+    - >-
+      The abelian Polish groups form a quasi-abelian category, whose
+      [left heart](18-category-theory/15-left-heart-polish) consists of groups with a Polish
+      cover, and the category of all Polish groups has an
+      [exact completion](18-category-theory/16-exact-completion-polish).
+      [Localisation](18-category-theory/22-localisation-of-categories) makes a class of arrows
+      of a category invertible, and a
+      [calculus of fractions](18-category-theory/23-calculus-of-fractions) describes the
+      arrows that this produces.
+  start:
+    - heading: Abelian and exact categories
+      entries:
+        - entry: 18-category-theory/11-abelian-categories
+          text: Additive and abelian categories
+          about: Kernels, cokernels, and exact sequences.
+        - entry: 18-category-theory/12-exact-categories
+          text: Exact categories
+          about: Short exact sequences in additive categories that need not be abelian.
+        - entry: 18-category-theory/13-quasi-abelian-categories
+          text: Quasi-abelian categories
+          about: Strict morphisms, and the left heart.
+        - entry: 18-category-theory/14-regular-categories
+          text: Regular and exact categories
+          about: Exactness without addition.
+    - heading: Localisation
+      entries:
+        - entry: 18-category-theory/22-localisation-of-categories
+          text: Localisation of categories
+          about: Making arrows invertible.
+        - entry: 18-category-theory/23-calculus-of-fractions
+          text: Calculus of fractions
+          about: Arrows as fractions with one denominator.
+18Fxx:
+  title: Categories in geometry and topology
+  topics: sheaves, sites, and Grothendieck toposes
+  description: >-
+    Categories in geometry and topology: presheaves and sheaves on a space, sheafification,
+    Grothendieck topologies, and Grothendieck toposes.
+  about:
+    - >-
+      A [presheaf](18-category-theory/17-sheaves-on-spaces) on a topological space assigns a
+      set of sections to each open set, and it is a sheaf when the sections are determined by
+      compatible restrictions to the sets of a cover. Every presheaf has an
+      [associated sheaf](18-category-theory/18-sheafification).
+    - >-
+      A [Grothendieck topology](18-category-theory/19-sites) says what a cover is in an
+      arbitrary category, and the categories of sheaves for such topologies are the
+      [Grothendieck toposes](18-category-theory/20-grothendieck-toposes). The pages build on
+      each other in this order.
+    - >-
+      This sub-area is also for stacks and descent, the categorical side of \(K\)-theory,
+      synthetic differential geometry, functor calculus, categories of topological spaces, and
+      frames and locales.
+18Gxx:
+  title: Homological algebra in category theory, derived categories and functors
+  topics: chain complexes and triangulated categories
+  description: >-
+    Homological algebra in ModernMath: chain complexes, their homology and long exact
+    sequences, and triangulated categories.
+  about:
+    - >-
+      In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
+      consecutive homomorphisms is zero, and its homology measures how far it is from being
+      exact. In a [triangulated category](18-category-theory/24-triangulated-categories)
+      distinguished triangles take the place of short exact sequences, and representable
+      functors turn them into long exact sequences.
+    - >-
+      This sub-area is also for projective and injective objects, derived functors, Ext and
+      Tor, homological dimension, simplicial modules, spectral sequences, nonabelian
+      homological algebra, and derived categories.
+18Mxx:
+  title: Monoidal categories and operads
+  topics: monoidal categories
+  description: >-
+    Monoidal categories and operads in ModernMath: monoidal categories, with a tensor product,
+    a unit object, and coherent isomorphisms.
+  about:
+    - >-
+      A [monoidal category](18-category-theory/25-monoidal-categories) has a tensor product
+      and a unit object, with coherent isomorphisms that reassociate products and remove
+      units.
+    - >-
+      This sub-area is also for braided, ribbon, and fusion categories, Tannakian categories,
+      string diagrams, dagger categories, and operads with their generalizations.
+18Nxx:
+  title: Higher categories and homotopical algebra
+  topics: 2-categories, model categories, and ∞-categories
+  description: >-
+    2-categories, model categories, simplicial sets, and ∞-categories: the sub-area 18Nxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for higher categories and homotopical algebra: 2-categories and
+      bicategories, weak \(n\)-categories, model categories, simplicial sets, localizations,
+      \((\infty,1)\)-categories, and \(\infty\)-operads.
