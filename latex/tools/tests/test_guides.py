@@ -39,7 +39,9 @@ class GuidesTest(unittest.TestCase):
                 linked = {to for text in guide["about"] for _, to in pages.GUIDE_LINK.findall(text)}
                 linked |= {e["entry"] for group in guide.get("start", []) for e in group["entries"]}
                 self.assertTrue(any(to in self.tree.entries and self.tree.entries[to]["primary"][:3] == code[:3]
-                                    for to in linked), code)
+                                    for to in linked),
+                                f"the guide of {code} in msc/guides/{code[:2]}.yaml names none of its pages: write a new one "
+                                '(AGENTS.md, "The pages of areas, sub-areas and subjects")')
 
     def test_a_guide_gives_the_page_one_title_one_heading_and_links_to_its_entries(self):
         for code, guide in self.guides.items():

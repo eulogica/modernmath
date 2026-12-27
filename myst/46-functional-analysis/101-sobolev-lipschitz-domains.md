@@ -1,5 +1,5 @@
 ---
-description: "On a bounded Lipschitz domain every Sobolev function extends to the whole space, so that the Sobolev embeddings and the compact embeddings hold without conditions on the boundary values, and the Poincaré–Wirtinger inequality holds if the domain is connected."
+description: "Sobolev functions on a bounded Lipschitz domain extend to the whole space, so the Sobolev inequalities and compact embeddings hold on such domains."
 ---
 
 (sec-sobolev-lipschitz-domains)=

@@ -125,7 +125,9 @@ class AreaPagesTest(unittest.TestCase):
             self.assertEqual([box.select_one("summary a")["href"] for box in boxes],
                              [self.tree.entries[s]["url"] for s in stems], code)
             for stem, box in zip(stems, boxes):
-                self.assertGreater(len(box.select_one(".body p").get_text()), 80, stem)
+                self.assertGreater(len(box.select_one(".body p").get_text()), 80,
+                                   f"the opening of {stem} says too little by itself: begin it with the subject of the page, "
+                                   'or give its MyST file a description (AGENTS.md, "The pages of areas, sub-areas and subjects")')
             self.assertEqual("no pages under this subject" in soup.main.get_text(), not stems)
 
     def test_the_statements_of_a_highlight_are_on_its_page(self):
