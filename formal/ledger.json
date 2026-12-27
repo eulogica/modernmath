@@ -8426,6 +8426,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BirdDet.birdDet",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "thm:bird-algorithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BirdDet.det_eq_birdDet",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Correctness.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "thm:bird-algorithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BirdDet.stepEntry",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "thm:bird-algorithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BooleanAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/BooleanAlgebra/Defs.lean",
@@ -10724,6 +10763,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CFC.isUnit_sqrt_iff_isStrictlyPositive",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 715,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CFC.log",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
@@ -11090,13 +11142,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CFC.sq_sqrt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 636,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CFC.sqrt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
   "kind": "def",
   "line": 229,
   "labels": [
-   "cor:square-root"
+   "cor:square-root",
+   "thm:square-root-of-a-positive-semidefinite-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -11135,7 +11201,8 @@
   "kind": "lemma",
   "line": 232,
   "labels": [
-   "cor:square-root"
+   "cor:square-root",
+   "thm:square-root-of-a-positive-semidefinite-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -11149,7 +11216,8 @@
   "line": 276,
   "labels": [
    "cor:square-root",
-   "prop:absolute-value-cstar-rules"
+   "prop:absolute-value-cstar-rules",
+   "thm:square-root-of-a-positive-semidefinite-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -11391,6 +11459,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.isStrictlyPositive_iff_eq_star_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "theorem",
+  "line": 842,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra.isStrictlyPositive_tfae",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
@@ -11436,7 +11517,8 @@
   "kind": "theorem",
   "line": 375,
   "labels": [
-   "prop:positive-spectrum"
+   "prop:positive-spectrum",
+   "thm:characterisations-of-positive-semidefinite-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -23620,6 +23702,19 @@
   "line": 161,
   "labels": [
    "prop:functional-calculus-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.cfcₙ_nnreal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -41219,6 +41314,19 @@
   "line": 360,
   "labels": [
    "cor:symmetric-group-solvable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.permMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "abbrev",
+  "line": 36,
+  "labels": [
+   "def:permutation-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -87356,7 +87464,9 @@
   "kind": "lemma",
   "line": 204,
   "labels": [
-   "prop:generalised-eigenspaces"
+   "prop:decomposition-triangularisable",
+   "prop:generalised-eigenspaces",
+   "thm:triangularisable-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -87630,7 +87740,8 @@
   "kind": "theorem",
   "line": 179,
   "labels": [
-   "prop:quadratic-form"
+   "prop:quadratic-form",
+   "prop:rules-for-hermitian-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -91673,6 +91784,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Mathlib.Tactic.Hessenberg.charpoly_eq_hessCharpoly",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Mathlib.Tactic.Hessenberg.hessP_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Mathlib.Tactic.Hessenberg.hessP_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.BlockTriangular",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
@@ -91725,6 +91875,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.C_det_mul_charpoly_of_mul_eq_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.GeneralLinearGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
@@ -91758,6 +91921,32 @@
   "line": 61,
   "labels": [
    "prop:general-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
+  "kind": "def",
+  "line": 377,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.Hessenberg.Similarity.charpoly_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Similarity.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -91842,13 +92031,339 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.IsHadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "def:hadamard-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.card_eq_mul_star_of_const_col_sum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:orders-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.card_eq_star_mul_of_const_row_sum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:orders-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.det_mul_star_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:determinant-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.four_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "thm:orders-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.neg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.of_mul_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.reindex",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.star_det_mul_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:determinant-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHadamard.transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.IsHermitian",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
   "kind": "def",
   "line": 44,
   "labels": [
+   "def:hermitian-matrix",
    "def:positive-semidefinite-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.commute_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.det_eq_prod_eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.ext_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "def:hermitian-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.im_star_dotProduct_mulVec_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Hermitian.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.inv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.neg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.posDef_iff_eigenvalues_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.rank_eq_card_non_zero_eigs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+  "kind": "lemma",
+  "line": 202,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.spectral_theorem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian.submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -92011,6 +92526,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.IsTotallyNonneg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:totally-nonnegative-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyNonneg.diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:operations-on-totally-nonnegative-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyNonneg.nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:operations-on-totally-nonnegative-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyNonneg.smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:operations-on-totally-nonnegative-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyNonneg.submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:operations-on-totally-nonnegative-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyNonneg.transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:operations-on-totally-nonnegative-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:totally-unimodular-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsUnit.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "thm:determinant-and-rank-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsUpperHessenberg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:hessenberg-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.IsUpperTriangular",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
@@ -92037,12 +92695,195 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.PosDef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "def:positive-definite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.add_posSemidef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.conjTranspose_mul_mul_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 536,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 550,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.det_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.diag_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 299,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.fromBlocks₁₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 699,
+  "labels": [
+   "thm:positive-semidefinite-block-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.fromBlocks₂₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 721,
+  "labels": [
+   "thm:positive-semidefinite-block-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:schur-product-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.inv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:schur-product-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.star_dotProduct_mulVec_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 731,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosDef.submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.PosSemidef",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
   "kind": "def",
   "line": 63,
   "labels": [
+   "def:positive-definite-matrix",
    "def:positive-semidefinite-kernel",
    "prop:positive-semidefinite-kernel-forms"
   ],
@@ -92057,7 +92898,125 @@
   "kind": "lemma",
   "line": 106,
   "labels": [
-   "cor:rkhs-kernel-sum"
+   "cor:rkhs-kernel-sum",
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.conjTranspose_mul_mul_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.diag_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.dotProduct_mulVec_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:schur-product-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:schur-product-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.posDef_iff_det_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 659,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.posDef_iff_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 655,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -92162,6 +93121,32 @@
   "line": 369,
   "labels": [
    "prop:commuting-with-transvections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.add_hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.add_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:properties-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -92286,6 +93271,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.charpoly_eq_of_mul_eq_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "thm:hessenberg-form-and-characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.charpoly_fromBlocks_zero₁₂",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
@@ -92397,6 +93395,228 @@
   "line": 179,
   "labels": [
    "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:circulant-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "def:circulant-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_isSymm_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_single_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.circulant_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.colStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:stochastic-matrix",
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:hermitian-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.conjTranspose_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.conjTranspose_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.conjTranspose_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.conjTranspose_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.convex_colStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.convex_rowStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -92522,6 +93742,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.det_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.det_eq_prod_roots_charpoly",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
@@ -92613,6 +93846,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.det_gram_ne_zero_iff_linearIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 400,
+  "labels": [
+   "thm:determinant-and-rank-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.det_mul",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -92633,6 +93892,32 @@
   "line": 182,
   "labels": [
    "thm:determinant-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_ne_zero_of_sum_col_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+  "kind": "lemma",
+  "line": 273,
+  "labels": [
+   "thm:nonpositive-entries-off-the-diagonal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_ne_zero_of_sum_row_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "thm:nonpositive-entries-off-the-diagonal"
   ],
   "sha256": null,
   "group": 2,
@@ -92685,6 +93970,19 @@
   "line": 399,
   "labels": [
    "prop:characteristic-polynomials-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_permutation",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -92873,6 +94171,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.discr",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean",
+  "kind": "def",
+  "line": 28,
+  "labels": [
+   "def:elliptic-parabolic-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.discr_fin_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "def:elliptic-parabolic-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.dotProduct_hadamard_mulVec_eq_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.dotProduct_vecMul_hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.exists_mulVec_eq_zero_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
@@ -92932,6 +94282,136 @@
   "line": 59,
   "labels": [
    "thm:block-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.fromCols_one_isTotallyUnimodular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.fromRows_isTotallyUnimodular_iff_rows",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.fromRows_one_isTotallyUnimodular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:hadamard-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "def:hadamard-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_kronecker_hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.hadamard_of_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:properties-of-hadamard-products"
   ],
   "sha256": null,
   "group": 2,
@@ -93016,6 +94496,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.inv_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 750,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHadamard_iff_mul_conjTranspose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:operations-on-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHermitian_conjTranspose_mul_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHermitian_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHermitian_iff_isSymm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "def:hermitian-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHermitian_mul_conjTranspose_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isHermitian_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.isIrreducible_iff_exists_pow_pos",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
@@ -93042,6 +94613,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.isStrictlyPositive_iff_posDef",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices",
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.isSymm_toBilin'_iff_isSymm",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
@@ -93049,6 +94634,32 @@
   "line": 304,
   "labels": [
    "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isSymmetric_toEuclideanLin_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Hermitian.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:rules-for-hermitian-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isTotallyUnimodular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -93120,6 +94731,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.isUpperHessenberg_fin_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "def:hessenberg-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.ker_mulVecLin_conjTranspose_mul_self",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
@@ -93140,6 +94764,19 @@
   "line": 559,
   "labels": [
    "prop:rank-of-gram-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "def",
+  "line": 273,
+  "labels": [
+   "def:kronecker-product"
   ],
   "sha256": null,
   "group": 2,
@@ -93172,6 +94809,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.kroneckerMap_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "def:kronecker-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_assoc'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_mulVec_vec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_mulVec_vec_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.kronecker_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.l2_opNorm_conjTranspose_mul_self",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
@@ -93192,6 +94920,45 @@
   "line": 196,
   "labels": [
    "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.l2_opNorm_le_one_of_mem_doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.le_one_of_mem_colStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.le_one_of_mem_rowStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -93381,6 +95148,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.mul_kronecker_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.mul_transvection_apply_same",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
@@ -93394,6 +95174,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.nonneg_iff_posSemidef",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Matrix/Order.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices",
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.nonneg_vecMul_of_mem_rowStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.of_one_hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.one_kronecker_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.orthogonalGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -93401,6 +95234,203 @@
   "line": 319,
   "labels": [
    "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permMatrixHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:permutation-matrix",
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permMatrix_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permMatrix_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:permanent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent_permute_cols",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent_permute_rows",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent_updateCol_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.permanent_updateRow_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posDef_gram_iff_linearIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posDef_iff_dotProduct_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "def:positive-definite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posSemidef_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices",
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posSemidef_gram",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posSemidef_iff_dotProduct_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "def:positive-definite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.posSemidef_iff_eq_sum_vecMulVec",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -93732,6 +95762,85 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.rowStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:stochastic-matrix",
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.smul_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:properties-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.star_dotProduct_gram_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.star_dotProduct_hadamard_mulVec_eq_kronecker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.sum_hadamard_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.sum_mulVec_of_mem_colStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.swap",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
@@ -93954,6 +96063,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.trace_permutation",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.trace_units_conj'",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
@@ -93961,6 +96083,71 @@
   "line": 235,
   "labels": [
    "prop:trace-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transpose_circulant",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transpose_hadamard",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transpose_isTotallyUnimodular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transpose_mem_colStochastic_iff_mem_rowStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.transpose_permMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -94039,6 +96226,71 @@
   "line": 88,
   "labels": [
    "prop:vandermonde-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vec_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vec_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vec_mul_eq_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vec_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:vectorisation-of-matrix-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -135359,6 +137611,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PEquiv.mul_toMatrix_toPEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Matrix/PEquiv.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PEquiv.toMatrix_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Matrix/PEquiv.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PEquiv.toMatrix_toPEquiv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Matrix/PEquiv.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PFun.fix",
   "source": "mathlib",
   "file": "Mathlib/Data/PFun.lean",
@@ -154528,6 +156819,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ring.jacobson_polynomial_eq_bot_of_jacobson_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Polynomial.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "ex:radicals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ring.jacobson_quotient_jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Jacobson/Radical.lean",
@@ -173184,6 +175488,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.map_injective_of_flat_flat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/Basic.lean",
+  "kind": "lemma",
+  "line": 485,
+  "labels": [
+   "thm:determinant-and-rank-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.map_ker",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -173216,7 +175533,8 @@
   "kind": "theorem",
   "line": 192,
   "labels": [
-   "prop:tensor-product-of-maps"
+   "prop:tensor-product-of-maps",
+   "thm:determinant-and-rank-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -182146,6 +184464,32 @@
   "line": 283,
   "labels": [
    "lem:matrix-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TwoSidedIdeal.jacobson_matrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Ideal.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "ex:radicals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TwoSidedIdeal.matrix_jacobson_bot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Ideal.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "ex:radicals"
   ],
   "sha256": null,
   "group": 2,
@@ -198783,6 +201127,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convex_doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convex_iInter",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Basic.lean",
@@ -199606,6 +201963,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "det_ne_zero_of_sum_col_lt_diag",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:strictly-diagonally-dominant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "det_ne_zero_of_sum_row_lt_diag",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:strictly-diagonally-dominant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "differentiableAt_complex_iff_differentiableAt_real",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Conformal.lean",
@@ -200024,6 +202407,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:stochastic-matrix",
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "doublyStochastic_eq_convexHull_permMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:birkhoff-von-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dslope",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/DSlope.lean",
@@ -200278,6 +202688,19 @@
   "line": 55,
   "labels": [
    "prop:products-of-functions-of-bounded-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eigenvalue_mem_ball",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "thm:gershgorin-circle-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -201241,6 +203664,20 @@
   "line": 103,
   "labels": [
    "thm:first-mean-value-theorem-for-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_eq_sum_perm_of_mem_doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "thm:birkhoff-von-neumann",
+   "thm:decomposition-into-permutation-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -202626,6 +205063,19 @@
   "line": 49,
   "labels": [
    "prop:extremally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "extremePoints_doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:birkhoff-von-neumann"
   ],
   "sha256": null,
   "group": 2,
@@ -213209,6 +215659,7 @@
   "kind": "lemma",
   "line": 370,
   "labels": [
+   "thm:birkhoff-von-neumann",
    "thm:convex-hull-combinations"
   ],
   "sha256": null,
@@ -215857,6 +218308,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "permMatrix_mem_doublyStochastic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "pi_le_borel_pi",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
@@ -216302,6 +218766,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quadraticCharFun_mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:paley-construction-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quadraticChar_isQuadratic",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
@@ -216328,13 +218805,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quadraticChar_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:paley-construction-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quadraticChar_sum_zero",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
   "kind": "theorem",
   "line": 239,
   "labels": [
-   "prop:legendre-symbol-properties"
+   "prop:legendre-symbol-properties",
+   "thm:paley-construction-of-hadamard-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -224052,6 +226543,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CartanMatrix.A_det",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Cartan/Classical.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "ex:gershgorin-discs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
@@ -230671,6 +233175,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Graph.IsBipartition.exists_perfectMatching_decomposition",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Matching/Regular.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:decomposition-into-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HasFDerivAt.clm_inverse_of_completeSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean",
@@ -233187,6 +235704,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.IsPositive.commute_sqrt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsPositive.ker_sqrt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsPositive.sqrt_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsPositive.sqrt_isUnit_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.IsSymm.sesqExteriorPower",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean",
@@ -233345,6 +235914,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.charpoly_dvd_charpoly_aeval_comp",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Aeval/Comp.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:minimal-polynomial-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Charpoly/Quotient.lean",
@@ -233366,6 +235948,19 @@
   "labels": [
    "cor:trace-determinant-eigenvalues",
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.charpoly_tensorProduct_of_splits",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -233457,6 +236052,19 @@
   "line": 75,
   "labels": [
    "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.det_tensorProductMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Determinant/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:determinant-and-rank-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -234207,6 +236815,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsHermitian.posSemidef_iff_trace_nonneg_and_det_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/FinTwo.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:sylvester-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.arborescenceSum_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:stationary-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreduciblyDiagDominant",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "thm:weakly-diagonally-dominant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsLowerTriangular.inv_apply_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/MMatrix.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:nonpositive-entries-off-the-diagonal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsMurrayVonNeumannEquivalent",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean",
@@ -234293,6 +236953,227 @@
   "line": 360,
   "labels": [
    "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.exists_integral_isMaxOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:hoffman-kruskal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:hoffman-kruskal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:hoffman-kruskal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsTotallyUnimodular.signType_mul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:operations-on-totally-unimodular-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsUpperTriangular.kronecker",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosDef.map_ofReal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/OfReal.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosDef.map_re",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/OfReal.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosDef.mul_mul_conjTranspose_same_iff_vecMul_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PosDef/Rank.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.det_le_prod_diag",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "thm:hadamard-determinant-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.det_mul_prod_diag_le_det_hadamard",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/Oppenheim.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:schur-product-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_left",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/Basic.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_right",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/Basic.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.map_re",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/OfReal.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.normSq_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:rules-for-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.range_toEuclideanLin_toBlocks₁₂_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/PosSemidef/Block.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:positive-semidefinite-block-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.rank_sqrt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Sqrt.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:square-root-of-a-positive-semidefinite-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.PosSemidef.schur_complement₁₁",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:positive-semidefinite-block-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -234455,6 +237336,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.bijective_sylvesterMap_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.brauerSet_subset_iUnion_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/BrauerOvals.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:gershgorin-circle-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.charpoly_kronecker_eq_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.charpoly_kronecker_of_isUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.charpoly_kronecker_of_splits",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.commute_circulant_single_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.commute_circulant_single_iff_of_zmultiples_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.compound_mul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Compound.lean",
@@ -234462,6 +237434,32 @@
   "line": 169,
   "labels": [
    "prop:minors-exterior-power"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.det_gram_eq_prod_norm_sq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "thm:hadamard-determinant-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.det_ne_zero_of_isIrreduciblyDiagDominant",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:weakly-diagonally-dominant-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -234494,6 +237492,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.disjoint_spectrum_of_bijective_sylvesterMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.dvd_prod_of_mul_mul_eq_diagonal",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
@@ -234520,6 +237531,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.existsUnique_mul_sub_mul_eq_of_isAlgClosed",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.existsUnique_mul_sub_mul_eq_of_isCoprime",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_contDiff_det_pos",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/PositiveDeterminant.lean",
@@ -234527,6 +237564,19 @@
   "line": 87,
   "labels": [
    "thm:deformation-of-oriented-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_eq_circulant_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Circulant.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:properties-of-circulant-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -234572,6 +237622,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_natCast_mulVec_eq_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/NonnegSolution.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:hoffman-kruskal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_ne_zero_int_abs_sum_mul_le",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean",
@@ -234611,6 +237674,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.forall_reflTransGen_ne_and_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Connected.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:irreducible-matrix-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.gram_mulVec_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.image2_sub_subset_spectrum_sylvesterMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.isAlt_toBilin'_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/BilinearForm.lean",
@@ -234618,6 +237720,32 @@
   "line": 275,
   "labels": [
    "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isIrreducibleGenerator_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Communication.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:irreducible-matrix-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isIrreducible_iff_isIrreducibleGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Communication.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:irreducible-matrix-partition"
   ],
   "sha256": null,
   "group": 2,
@@ -234670,6 +237798,58 @@
   "line": 69,
   "labels": [
    "thm:alternating-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isTotallyUnimodular_iff_forall_extremePoints",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:hoffman-kruskal-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isTotallyUnimodular_of_col_eq_indicator_ordConnected",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:total-unimodularity-of-incidence-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isTotallyUnimodular_of_col_eq_indicator_sub_indicator",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:total-unimodularity-of-incidence-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isUnit_mulLeft_sub_mulRight_of_isCoprime",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -234755,6 +237935,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.leadsTo_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Communication.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:irreducible-matrix-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.lie_single_lie_single_of_ne",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/Matrix/Single.lean",
@@ -234775,6 +237968,19 @@
   "line": 43,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.map_charpoly_kronecker",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:eigenvalues-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -234807,6 +238013,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.mulVec_dotProduct_mulVec_le_of_mem_doublyStochastic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:properties-of-stochastic-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.mul_permMatrixHom_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.natCard_quotient_range_mulVecLin_eq_natAbs_det",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
@@ -234814,6 +238046,34 @@
   "line": 153,
   "labels": [
    "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.norm_det_eq_prod_norm_toLp_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:determinant-of-hadamard-matrices",
+   "thm:hadamard-determinant-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.norm_det_le_prod_norm_toLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "thm:determinant-of-hadamard-matrices",
+   "thm:hadamard-determinant-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -234833,6 +238093,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.permMatrixHom_mul_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Permutation.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:properties-of-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.permanent_eq_sum_powerset",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Permanent/Ryser.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.permanent_submatrix_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Permanent/Basic.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.permanent_succ_column",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Permanent/Basic.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:rules-for-permanents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.posDef_iff_forall_det_leadingMinor_pos",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PosDef/Sylvester.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:sylvester-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.posSemidef_and_rank_le_iff_eq_conjTranspose_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/GramFactorization.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.posSemidef_iff_eq_conjTranspose_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/GramFactorization.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.posSemidef_iff_exists_eq_gram",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/GramFactorization.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:characterisations-of-positive-semidefinite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
@@ -234846,6 +238210,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.rank_gram",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:characterisations-of-positive-definite-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.rank_hadamard_le",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Rank/Hadamard.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.smith_normal_form_unique",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
@@ -234853,6 +238243,58 @@
   "line": 735,
   "labels": [
    "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.spectrum_subset_brauerSet",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/BrauerOvals.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:gershgorin-circle-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.spectrum_sylvesterMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.sum_smul_permMatrix_mem_doublyStochastic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:birkhoff-von-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.sylvesterMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -235825,6 +239267,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.End.IsFinitelySemisimple.rootMultiplicity_charpoly",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:decomposition-triangularisable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.End.JordanChainBasis.exists_equiv_len_eq",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
@@ -235895,6 +239350,19 @@
   "file": "TauCeti/LinearAlgebra/End/Aeval.lean",
   "kind": "theorem",
   "line": 159,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.mapsTo_genEigenspace_aeval_of_comm",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Commute.lean",
+  "kind": "theorem",
+  "line": 45,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
   ],
@@ -238262,6 +241730,32 @@
   "line": 46,
   "labels": [
    "prop:wot-sot-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:eigenvalues-in-separated-gershgorin-discs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.Monic.exists_rel_roots_norm_sub_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:eigenvalues-in-separated-gershgorin-discs"
   ],
   "sha256": null,
   "group": 2,
@@ -241128,6 +244622,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:total-unimodularity-of-incidence-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartiteWith.exists_isMatching_verts_superset_iff_forall_ncard_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "cor:hall-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartiteWith.exists_isPerfectMatching_iff_ncard_eq_and_forall_ncard_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:frobenius-koenig-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "cor:hall-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isTotallyUnimodular_incMatrix_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:total-unimodularity-of-incidence-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "StarAlgHom.cstarMatrixConditionalExpectation",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Matrix.lean",
@@ -242844,6 +246403,19 @@
   "line": 40,
   "labels": [
    "lem:riesz-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.finrank_map₂_tensorProductMk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:determinant-and-rank-of-kronecker-products"
   ],
   "sha256": null,
   "group": 2,
@@ -256919,6 +260491,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Matrix.of_div_mulVec_monoidHom",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GroupMatrix.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Matrix.sum_mul_dvd_det_of_div",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GroupMatrix.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MaxTensorProduct",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/MaxTensor/Product.lean",
@@ -262769,6 +266367,19 @@
   "line": 85,
   "labels": [
    "cor:jacobson-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Ring.jacobson_eq_bot_of_infinite_setOf_isMaximal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Jacobson/DimensionLEOne.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "ex:radicals"
   ],
   "sha256": null,
   "group": 2,
@@ -272028,6 +275639,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.charpoly_circulant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups",
+   "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.charpoly_lsmul_eq_minpoly_pow",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/End/MulGenerator.lean",
@@ -272113,6 +275738,19 @@
   "line": 87,
   "labels": [
    "prop:tangent-bundle-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.circulant_eq_inv_dftMatrix_mul_diagonal_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:eigenvalues-of-circulant-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -272426,6 +276064,19 @@
   "line": 220,
   "labels": [
    "thm:dixmier-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -272861,6 +276512,73 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.det_circulant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups",
+   "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.det_of_div_eq_prod",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.det_of_div_ne_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dftMatrix_mul_circulant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups",
+   "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dftMatrix_mul_conjTranspose_dftMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:fourier-matrices-of-finite-abelian-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Subgradient/Image.lean",
@@ -273188,6 +276906,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_arborescenceSum_div_of_vecMul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:stationary-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Calkin.lean",
@@ -273457,6 +277188,19 @@
   "line": 241,
   "labels": [
    "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.existsUnique_mul_sub_mul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Algebra/Sylvester.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:solvability-of-sylvester-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -274303,6 +278047,19 @@
   "line": 108,
   "labels": [
    "thm:basic-sequences-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_sub_eval_interpolate_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:interpolation-error"
   ],
   "sha256": null,
   "group": 2,
@@ -276538,6 +280295,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inv_dftMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.inv_smul_dirichletFace",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean",
@@ -277891,6 +281661,7 @@
   "kind": "theorem",
   "line": 56,
   "labels": [
+   "prop:decomposition-triangularisable",
    "thm:diagonalisable-endomorphisms",
    "thm:semisimple-endomorphisms"
   ],
@@ -277972,6 +281743,19 @@
   "line": 288,
   "labels": [
    "def:uniformly-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isUnit_circulant_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:eigenvalues-of-circulant-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -280348,6 +284132,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.paleyGraph_isSRGWith",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Paley/Basic.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:paley-construction-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.partialDeriv_comm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/PartialDeriv.lean",
@@ -280807,6 +284604,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.quadraticChar_sub_comm",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:paley-construction-of-hadamard-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.quadraticExpSum_one_eq_gaussSum",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
@@ -281050,6 +284860,19 @@
   "line": 82,
   "labels": [
    "thm:roots-of-unity-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.roots_charpoly_circulant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:eigenvalues-of-circulant-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -281790,6 +285613,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.spectrum_circulant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sphereTangentEquiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean",
@@ -281897,6 +285733,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.stationary_iff_eq_arborescenceSum_div",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:stationary-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.stereographic'_mem_maximalAtlas",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/Sphere.lean",
@@ -281995,6 +285844,19 @@
   "line": 171,
   "labels": [
    "prop:laplace-beltrami-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sum_quadraticChar_add_mul_add",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:paley-construction-of-hadamard-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -285554,6 +289416,19 @@
   "line": 109,
   "labels": [
    "prop:elementary-valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.map_mulVec_of_forall_lt_diag",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Valuation/Dominant.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:strictly-diagonally-dominant-matrices"
   ],
   "sha256": null,
   "group": 2,

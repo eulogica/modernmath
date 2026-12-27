@@ -617,6 +617,28 @@ prop:regular-j-semisimple:
       vector space is not semisimple, are not among these declarations.
     checked: 2026-12-25
 
+ex:radicals:
+  - decl: [TwoSidedIdeal.jacobson_matrix, TwoSidedIdeal.matrix_jacobson_bot,
+      Ring.jacobson_polynomial_eq_bot_of_jacobson_eq_bot]
+    match: partial
+    note: >-
+      The second declaration is (3), and the first one is the same statement for the
+      radical of any two-sided ideal in the place of the ideal 0. By the last one,
+      the polynomial ring in one variable over a J-semisimple commutative ring is
+      J-semisimple. If we apply it several times, we get (4) for polynomial rings in
+      finitely many variables over a field. The other rings of (4), and the
+      statements (1) and (2), are not among these declarations.
+    checked: 2026-12-27
+  - decl: TauCeti.Ring.jacobson_eq_bot_of_infinite_setOf_isMaximal
+    source: tauceti
+    match: partial
+    note: >-
+      A commutative Noetherian ring with infinitely many maximal ideals is
+      J-semisimple if every nonzero prime ideal is maximal. The ring ℤ has these
+      properties, which is the first statement of (1). The statement on simple rings
+      was not found in the two libraries.
+    checked: 2026-12-27
+
 prop:algebraic-radical:
   - decl: [IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero, Submodule.le_jacobson_iff_forall_isIdempotentElem_eq_zero_of_isAlgebraic, TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul]
     source: tauceti
