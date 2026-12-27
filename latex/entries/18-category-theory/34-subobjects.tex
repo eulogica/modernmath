@@ -11,7 +11,7 @@ This page contains the following statements.
 \item Definition~\ref{def:subobject} describes subobjects, quotient objects, and well-powered categories.
 \item Proposition~\ref{prop:subobject-order} gives the basic properties of the order on subobjects.
 \item Proposition~\ref{prop:subobject-pullback} describes preimages and intersections of subobjects.
-\item Theorem~\ref{thm:subobject-images} shows that direct images are left adjoint to preimages, and Theorem~\ref{thm:frobenius-reciprocity} gives two compatibility formulas for them in a regular category.
+\item Theorem~\ref{thm:subobject-images} shows that direct images are left adjoint to preimages, and Theorem~\ref{thm:subobject-frobenius-reciprocity} gives two compatibility formulas for them in a regular category.
 \item Proposition~\ref{prop:subobject-lattice} constructs unions and intersections of families of subobjects.
 \item Proposition~\ref{prop:images-from-intersections} deduces the existence of images from that of intersections.
 \item Proposition~\ref{prop:special-subobjects} describes the subobjects given by equalisers, kernels, and images.
@@ -113,7 +113,7 @@ For the third part, $a\le a'\le f^*\exists_fa'$ gives $\exists_fa\le\exists_fa'$
 $\exists_fa_i\le b$ for all $i$. So $\exists_fa$ is the union of the family $(\exists_fa_i)_i$. The statement on $f^*$ is proved in the same way.
 \end{proof}
 
-\begin{theorem}[Base change and Frobenius reciprocity]\label{thm:frobenius-reciprocity}
+\begin{theorem}[Base change and Frobenius reciprocity]\label{thm:subobject-frobenius-reciprocity}
 \uses{thm:subobject-images, def:regular-category, def:cartesian-square}
 \origin{\cite[Lemma~A1.3.3]{Johnstone2002Vol1}, for the second part}
 Let $\mathcal C$ be a regular category with pullbacks, and let $f\colon X\to Y$ be a morphism of $\mathcal C$.
@@ -197,7 +197,7 @@ $\mathrm{im}\,f\le\ker g$ if and only if $f$ factors through $\ker g$, that is, 
 \source{\cite[Section~4.1]{Borceux1994Vol1}}
 \begin{enumerate}
 \item Let $X$ be a set. Sending $[m]$ to the set of the values of $m$ is an isomorphism from $\mathrm{Sub}(X)$ to the set of the subsets of $X$, ordered by inclusion. For a map $f\colon X\to Y$, the map $f^*$ is the preimage of subsets and
-  $\exists_f$ is the direct image. Theorem~\ref{thm:frobenius-reciprocity} becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
+  $\exists_f$ is the direct image. Theorem~\ref{thm:subobject-frobenius-reciprocity} becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
 \item In the categories of groups, of rings, and of modules over a ring, the monomorphisms are the injective homomorphisms, and $\mathrm{Sub}(X)$ is the lattice of the subgroups, of the subrings, or of the submodules of $X$.
 \item In the category of topological spaces, a subobject of $X$ is a subset of $X$ with a topology that is finer than the topology induced from $X$. The subobjects given by regular monomorphisms are the subsets with the induced
   topology.
@@ -212,10 +212,10 @@ Grothendieck defined subobjects as classes of equivalent monomorphisms, and used
 intersections of subobjects follow Borceux \cite[Sections~4.1, 4.2, and~4.4]{Borceux1994Vol1}.
 
 The adjunction between direct images and preimages, and Frobenius reciprocity in regular categories, are in the book of Johnstone \cite[Section~A1.3]{Johnstone2002Vol1}. The notation $\exists_f$ comes from logic, where direct images interpret existential
-quantifiers, and the first part of Theorem~\ref{thm:frobenius-reciprocity} is a form of the Beck--Chevalley condition \cite[Lemma~A1.4.11]{Johnstone2002Vol1}.
+quantifiers, and the first part of Theorem~\ref{thm:subobject-frobenius-reciprocity} is a form of the Beck--Chevalley condition \cite[Lemma~A1.4.11]{Johnstone2002Vol1}.
 
 % formalisation-note
 
 In Mathlib, subobjects are defined by Bhavik Mehta and Kim Morrison in \nolinkurl{Mathlib/CategoryTheory/Subobject/Basic.lean}. The same authors construct intersections and unions in \nolinkurl{Mathlib/CategoryTheory/Subobject/Lattice.lean}, and
 the subobjects given by equalisers, kernels, and images in \nolinkurl{Mathlib/CategoryTheory/Subobject/Limits.lean}. Well-powered categories are defined by Kim Morrison in \nolinkurl{Mathlib/CategoryTheory/Subobject/WellPowered.lean}, and Frobenius
-reciprocity is due to Fernando Chu, in \nolinkurl{Mathlib/CategoryTheory/RegularCategory/Basic.lean}. The links do not cover the first part of Theorem~\ref{thm:frobenius-reciprocity} or Proposition~\ref{prop:images-from-intersections}.
+reciprocity is due to Fernando Chu, in \nolinkurl{Mathlib/CategoryTheory/RegularCategory/Basic.lean}. The links do not cover the first part of Theorem~\ref{thm:subobject-frobenius-reciprocity} or Proposition~\ref{prop:images-from-intersections}.

@@ -12,7 +12,7 @@ This page contains the following statements.
 * {prf:ref}`def-subobject` describes subobjects, quotient objects, and well-powered categories.
 * {prf:ref}`prop-subobject-order` gives the basic properties of the order on subobjects.
 * {prf:ref}`prop-subobject-pullback` describes preimages and intersections of subobjects.
-* {prf:ref}`thm-subobject-images` shows that direct images are left adjoint to preimages, and {prf:ref}`thm-frobenius-reciprocity` gives two compatibility formulas for them in a regular category.
+* {prf:ref}`thm-subobject-images` shows that direct images are left adjoint to preimages, and {prf:ref}`thm-subobject-frobenius-reciprocity` gives two compatibility formulas for them in a regular category.
 * {prf:ref}`prop-subobject-lattice` constructs unions and intersections of families of subobjects.
 * {prf:ref}`prop-images-from-intersections` deduces the existence of images from that of intersections.
 * {prf:ref}`prop-special-subobjects` describes the subobjects given by equalisers, kernels, and images.
@@ -108,7 +108,7 @@ $\exists_fa_i\le b$ for all $i$. So $\exists_fa$ is the union of the family $(\e
 :::
 
 :::{prf:theorem} Base change and Frobenius reciprocity
-:label: thm-frobenius-reciprocity
+:label: thm-subobject-frobenius-reciprocity
 
 Let $\mathcal C$ be a regular category with pullbacks, and let $f\colon X\to Y$ be a morphism of $\mathcal C$.
 
@@ -185,7 +185,7 @@ $\mathrm{im}\,f\le\ker g$ if and only if $f$ factors through $\ker g$, that is, 
 :label: ex-subobjects
 
 1. Let $X$ be a set. Sending $[m]$ to the set of the values of $m$ is an isomorphism from $\mathrm{Sub}(X)$ to the set of the subsets of $X$, ordered by inclusion. For a map $f\colon X\to Y$, the map $f^*$ is the preimage of subsets and
-   $\exists_f$ is the direct image. {prf:ref}`thm-frobenius-reciprocity` becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
+   $\exists_f$ is the direct image. {prf:ref}`thm-subobject-frobenius-reciprocity` becomes the formula $f(A\cap f^{-1}(B))=f(A)\cap B$.
 1. In the categories of groups, of rings, and of modules over a ring, the monomorphisms are the injective homomorphisms, and $\mathrm{Sub}(X)$ is the lattice of the subgroups, of the subrings, or of the submodules of $X$.
 1. In the category of topological spaces, a subobject of $X$ is a subset of $X$ with a topology that is finer than the topology induced from $X$. The subobjects given by regular monomorphisms are the subsets with the induced
    topology.
@@ -199,10 +199,10 @@ Grothendieck defined subobjects as classes of equivalent monomorphisms, and used
 intersections of subobjects follow Borceux (Sections 4.1, 4.2, and 4.4 of {cite}`Borceux1994Vol1`).
 
 The adjunction between direct images and preimages, and Frobenius reciprocity in regular categories, are in the book of Johnstone (Section A1.3 of {cite}`Johnstone2002Vol1`). The notation $\exists_f$ comes from logic, where direct images interpret existential
-quantifiers, and the first part of {prf:ref}`thm-frobenius-reciprocity` is a form of the Beck–Chevalley condition (Lemma A1.4.11 of {cite}`Johnstone2002Vol1`).
+quantifiers, and the first part of {prf:ref}`thm-subobject-frobenius-reciprocity` is a form of the Beck–Chevalley condition (Lemma A1.4.11 of {cite}`Johnstone2002Vol1`).
 
 % formalisation-note
 
 In Mathlib, subobjects are defined by Bhavik Mehta and Kim Morrison in `Mathlib/CategoryTheory/Subobject/Basic.lean`. The same authors construct intersections and unions in `Mathlib/CategoryTheory/Subobject/Lattice.lean`, and
 the subobjects given by equalisers, kernels, and images in `Mathlib/CategoryTheory/Subobject/Limits.lean`. Well-powered categories are defined by Kim Morrison in `Mathlib/CategoryTheory/Subobject/WellPowered.lean`, and Frobenius
-reciprocity is due to Fernando Chu, in `Mathlib/CategoryTheory/RegularCategory/Basic.lean`. The links do not cover the first part of {prf:ref}`thm-frobenius-reciprocity` or {prf:ref}`prop-images-from-intersections`.
+reciprocity is due to Fernando Chu, in `Mathlib/CategoryTheory/RegularCategory/Basic.lean`. The links do not cover the first part of {prf:ref}`thm-subobject-frobenius-reciprocity` or {prf:ref}`prop-images-from-intersections`.

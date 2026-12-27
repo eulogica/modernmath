@@ -2051,3 +2051,469 @@ thm:slice-of-presheaves:
       equivalence sends the arrows from representable presheaves to P to
       representable presheaves.
     checked: 2026-12-27
+
+def:strong-epimorphism:
+  - decl: [CategoryTheory.StrongEpi, CategoryTheory.StrongMono, CategoryTheory.ExtremalEpi, CategoryTheory.IsRegularMono]
+    match: definition
+    note: >-
+      StrongEpi asks for an epimorphism with the left lifting property
+      with respect to every monomorphism, which is condition (1).
+      ExtremalEpi is condition (2) for an epimorphism. IsRegularMono says
+      that the morphism is an equaliser of some pair. Extremal
+      monomorphisms have no declaration of their own.
+    checked: 2026-12-27
+
+def:effective-epimorphism:
+  - decl: [CategoryTheory.EffectiveEpiFamily, CategoryTheory.EffectiveEpi, CategoryTheory.effectiveEpi_iff_effectiveEpiFamily]
+    match: definition
+    note: >-
+      Both classes assert that the data of the structures
+      EffectiveEpiFamilyStruct and EffectiveEpiStruct exist: a morphism
+      out of B for each compatible family, with its equations and its
+      uniqueness. The third declaration says that a morphism is an
+      effective epimorphism if and only if the family with this single
+      member is effective epimorphic.
+    checked: 2026-12-27
+
+prop:epimorphism-hierarchy:
+  - decl: [CategoryTheory.RegularEpi.ofSplitEpi, CategoryTheory.RegularEpi.effectiveEpi, CategoryTheory.strongEpi_of_effectiveEpi, CategoryTheory.isIso_of_mono_of_strongEpi]
+    match: partial
+    note: >-
+      The first three declarations are (1), (2), and (3). Part (4) is an
+      unnamed instance in ExtremalEpi.lean. The last declaration is part
+      (5) for strong epimorphisms. For extremal epimorphisms, (5) is the
+      defining condition applied to the factorisation of f as f after the
+      identity, and Mathlib does not state it separately.
+    checked: 2026-12-27
+
+thm:regular-effective:
+  - decl: [CategoryTheory.isRegularEpi_iff_effectiveEpi, CategoryTheory.EffectiveEpiStruct.isColimitCoforkOfIsPullback, CategoryTheory.regularEpiOfKernelPair]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (1) and (2), for a
+      morphism whose pullback along itself exists. The second is the
+      implication from (2) to (3), for any kernel pair, and the third is
+      the implication from (3) to (1).
+    checked: 2026-12-27
+
+prop:strong-epi-calculus:
+  - decl: [CategoryTheory.strongEpi_comp, CategoryTheory.strongEpi_of_strongEpi]
+    match: partial
+    note: >-
+      The two declarations are (1) and (2). Part (3), on extremal
+      epimorphisms, is not stated.
+    checked: 2026-12-27
+
+prop:strong-extremal:
+  - decl: [CategoryTheory.ExtremalEpi.mk_of_hasEqualizers, CategoryTheory.extremalEpi_iff_strongEpi_of_hasPullbacks]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In Mathlib an extremal
+      epimorphism is an epimorphism by definition, as here.
+    checked: 2026-12-27
+
+prop:special-epi-stability:
+  - decl: [CategoryTheory.regularOfIsPushoutSndOfRegular, CategoryTheory.regularOfIsPushoutFstOfRegular, CategoryTheory.regularOfIsPullbackSndOfRegular, CategoryTheory.regularOfIsPullbackFstOfRegular]
+    match: partial
+    note: >-
+      These declarations are the statements on regular epimorphisms in a
+      pushout square and on regular monomorphisms in a pullback square,
+      for each of the two sides of the square. The statements on strong
+      epimorphisms and strong monomorphisms are not covered.
+    checked: 2026-12-27
+
+prop:adjoints-special-epi:
+  - decl: [CategoryTheory.Functor.preservesEpimorphisms_of_adjunction, CategoryTheory.Adjunction.strongEpi_map_of_strongEpi]
+    match: partial
+    note: >-
+      The first declaration is the statement on epimorphisms and the
+      second the one on strong epimorphisms, with the preservation of
+      epimorphisms and monomorphisms as assumptions, which hold for
+      adjoint functors. The dual statements are generated from them.
+      Regular epimorphisms and regular monomorphisms are not covered.
+    checked: 2026-12-27
+
+def:balanced-category:
+  - decl: [CategoryTheory.Balanced]
+    match: definition
+    note: >-
+      The class asks that every morphism that is a monomorphism and an
+      epimorphism is an isomorphism.
+    checked: 2026-12-27
+
+prop:balanced-categories:
+  - decl: [CategoryTheory.balanced_of_strongEpiCategory, CategoryTheory.strongEpiCategory_of_regularEpiCategory, CategoryTheory.balanced_opposite]
+    match: partial
+    note: >-
+      The first declaration is one implication of (2), without the
+      assumption on pullbacks. The first two together are part (3) for
+      epimorphisms. The third says that the opposite of a balanced
+      category is balanced. The characterisation (1) and the converse in
+      (2) are not stated.
+    checked: 2026-12-27
+
+def:image:
+  - decl: [CategoryTheory.Limits.MonoFactorisation, CategoryTheory.Limits.IsImage, CategoryTheory.Limits.HasImage, CategoryTheory.Limits.HasImages]
+    match: definition
+    note: >-
+      In a MonoFactorisation of f, the object is I, the monomorphism is m,
+      and the other morphism is e. IsImage gives, for every other
+      factorisation, a morphism between the intermediate objects that is
+      compatible with the two monomorphisms.
+    checked: 2026-12-27
+
+prop:image-basic:
+  - decl: [CategoryTheory.Limits.IsImage.isoExt, CategoryTheory.Limits.IsImage.e_isoExt_hom, CategoryTheory.Limits.image.preComp, CategoryTheory.Limits.imageSubobject_comp_of_strongEpi]
+    match: partial
+    note: >-
+      The first two declarations are the isomorphism of (1) and its
+      compatibility with e. The morphism s of (4) is image.preComp, and
+      that it is a monomorphism is an unnamed instance. The last
+      declaration says that the two images are the same subobject if the
+      morphism f is a strong epimorphism. It assumes that the category has
+      strong epi-mono factorisations. Part (2) is not stated. For (3),
+      Mathlib shows that e is an epimorphism if the category has
+      equalisers.
+    checked: 2026-12-27
+
+def:strong-epi-mono-factorisation:
+  - decl: [CategoryTheory.Limits.StrongEpiMonoFactorisation, CategoryTheory.Limits.HasStrongEpiMonoFactorisations]
+    match: definition
+    note: >-
+      The structure extends MonoFactorisation by the condition that e is a
+      strong epimorphism. The class asks for such a factorisation of every
+      morphism.
+    checked: 2026-12-27
+
+thm:strong-epi-mono-factorisation:
+  - decl: [CategoryTheory.Limits.StrongEpiMonoFactorisation.toMonoIsImage, CategoryTheory.Limits.strongEpi_of_strongEpiMonoFactorisation, CategoryTheory.Limits.hasImageMapsOfHasStrongEpiImages, CategoryTheory.Limits.im]
+    match: partial
+    note: >-
+      The first two declarations are (1). The third gives the morphism h
+      of (2) for the chosen images in a category whose images are strong
+      epi-mono factorisations, and not for two single morphisms with such
+      factorisations. The last declaration is the functor of (3), from the
+      arrow category to the category.
+    checked: 2026-12-27
+
+prop:images-strong:
+  - decl: [CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers]
+    match: partial
+    note: >-
+      The declaration says that, in a category with images, pullbacks, and
+      equalisers, the morphism e of every chosen image is a strong
+      epimorphism. This is the main part of (2). Part (1) is not stated.
+    checked: 2026-12-27
+
+thm:regular-factorisation:
+  - decl: [CategoryTheory.Regular.strongEpiMonoFactorisation, CategoryTheory.Regular.hasStrongEpiMonoFactorisations]
+    match: partial
+    note: >-
+      The factorisation is part (1), through the coequaliser of the kernel
+      pair. Mathlib assumes that a regular category has all finite limits.
+      The definition used here asks for less. The stability of images
+      under pullback in (2) is not stated.
+    checked: 2026-12-27
+
+cor:regular-strong-extremal:
+  - decl: [CategoryTheory.Regular.isRegularEpi_of_extremalEpi, CategoryTheory.strongEpi_of_effectiveEpi]
+    match: partial
+    note: >-
+      The first declaration says that every extremal epimorphism of a
+      regular category is regular, where Mathlib assumes all finite
+      limits. The implications in the other direction hold in every
+      category. The statements on composites are not given for regular
+      epimorphisms.
+    checked: 2026-12-27
+
+def:subobject:
+  - decl: [CategoryTheory.Subobject, CategoryTheory.Subobject.Factors, CategoryTheory.WellPowered]
+    match: definition
+    note: >-
+      Subobject X is the set of isomorphism classes of the preorder
+      MonoOver X of monomorphisms with codomain X. The relation Factors is
+      the one of the definition. WellPowered is stated for a universe w,
+      and asks that the subobjects of every object form a w-small type.
+    checked: 2026-12-27
+
+prop:subobject-order:
+  - decl: [CategoryTheory.Subobject.mk_eq_mk_of_comm, CategoryTheory.Subobject.isoOfMkEqMk, CategoryTheory.Subobject.isIso_iff_mk_eq_top, CategoryTheory.Subobject.subobjectOrderIso]
+    match: same
+    note: >-
+      The first two declarations are the two directions of (1), and the
+      third is (2). The last is the isomorphism of ordered sets of (3),
+      with the subobjects below a given one as an interval.
+    checked: 2026-12-27
+
+prop:subobject-pullback:
+  - decl: [CategoryTheory.Subobject.pullback, CategoryTheory.Limits.pullback_factors_iff, CategoryTheory.Subobject.pullback_id, CategoryTheory.Subobject.pullback_comp, CategoryTheory.Subobject.functor, CategoryTheory.Subobject.inf_eq_map_pullback, CategoryTheory.Subobject.inf_factors, CategoryTheory.Subobject.inf_pullback, CategoryTheory.Subobject.pullback_top, CategoryTheory.Subobject.mapPullbackAdj, CategoryTheory.Subobject.pullback_map_self]
+    match: same
+    note: >-
+      The first two declarations are (1). The next three are (2), where
+      the functor has values in sets and the order is part of
+      Subobject.pullback. The next two are (3), and the two after them are
+      (4). The last two are (5), where Subobject.map is the composition
+      with a monomorphism.
+    checked: 2026-12-27
+
+thm:subobject-images:
+  - decl: ["CategoryTheory.Subobject.«exists»", CategoryTheory.Subobject.existsPullbackAdj, CategoryTheory.Subobject.exists_comp, CategoryTheory.Subobject.exists_iso_map]
+    match: partial
+    note: >-
+      The direct image is Subobject.exists. The adjunction is (1), the
+      third declaration is the first equation of (2), and the last is (4).
+      The statements of (3) on unions and intersections follow from the
+      adjunction and are not given separately.
+    checked: 2026-12-27
+
+thm:subobject-frobenius-reciprocity:
+  - decl: [CategoryTheory.Regular.exists_inf_pullback_eq_exists_inf]
+    match: partial
+    note: >-
+      The declaration is part (2). Mathlib assumes that a regular category
+      has all finite limits. Part (1), the base change for direct images,
+      is not stated for a regular category.
+    checked: 2026-12-27
+
+prop:subobject-lattice:
+  - decl: [CategoryTheory.Subobject.sInf_le, CategoryTheory.Subobject.le_sInf, CategoryTheory.Subobject.le_sSup, CategoryTheory.Subobject.sSup_le, CategoryTheory.Subobject.sup_eq_imageSubobject]
+    match: partial
+    note: >-
+      Intersections are constructed from wide pullbacks, and unions from
+      images and coproducts, as in (1) and (2). Mathlib assumes that these
+      limits, or images and coproducts, exist in the whole category, and
+      that the category is well-powered. The complete lattice in Mathlib
+      is an unnamed instance that also assumes images and coproducts. Part
+      (3) needs only limits.
+    checked: 2026-12-27
+
+prop:special-subobjects:
+  - decl: [CategoryTheory.Limits.equalizerSubobject_factors_iff, CategoryTheory.Limits.pullback_equalizer, CategoryTheory.Limits.kernelSubobject_comp_le, CategoryTheory.Limits.kernelSubobject_comp_mono, image_le_kernel, CategoryTheory.Limits.kernelSubobject_factors_iff]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the next two are the
+      inequality and the equality for kernels in (2). The fifth says that
+      the image of f lies below the kernel of g if the composite is zero.
+      The converse is not stated. It follows from the last declaration.
+      Mathlib needs only zero morphisms where the statement has a zero
+      object.
+    checked: 2026-12-27
+
+def:conservative-functor:
+  - decl: [CategoryTheory.Functor.ReflectsIsomorphisms, CategoryTheory.JointlyReflectIsomorphisms, CategoryTheory.JointlyFaithful]
+    match: definition
+    note: >-
+      The first declaration is the notion for one functor, and the other
+      two are those for a family of functors, which may have different
+      codomains.
+    checked: 2026-12-27
+
+prop:conservative-basic:
+  - decl: [CategoryTheory.Functor.FullyFaithful.reflectsIsomorphisms, CategoryTheory.reflectsIsomorphisms_comp, CategoryTheory.reflectsIsomorphisms_of_comp, CategoryTheory.JointlyFaithful.jointlyReflectMonomorphisms, CategoryTheory.JointlyFaithful.jointlyReflectEpimorphisms, CategoryTheory.JointlyFaithful.jointlyReflectsIsomorphisms]
+    match: same
+    note: >-
+      The first declaration is (1), and the next two are (2). The last
+      three are (3) and (4).
+    checked: 2026-12-27
+
+thm:conservative-reflects:
+  - decl: [CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsLimit, CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsColimit, CategoryTheory.JointlyReflectIsomorphisms.jointlyFaithful, CategoryTheory.JointlyReflectIsomorphisms.mono, CategoryTheory.JointlyReflectIsomorphisms.epi]
+    match: partial
+    note: >-
+      The first two declarations are the implication of (1) that needs a
+      proof. The third is (2) for equalisers, and the form with
+      coequalisers is not stated. The last two are (3), where only the
+      pullback or the pushout of the given morphism along itself has to
+      exist and to be preserved.
+    checked: 2026-12-27
+
+def:separating-family:
+  - decl: [CategoryTheory.ObjectProperty.IsSeparating, CategoryTheory.ObjectProperty.IsDetecting, CategoryTheory.ObjectProperty.IsCoseparating, CategoryTheory.ObjectProperty.IsCodetecting, CategoryTheory.IsSeparator, CategoryTheory.IsDetector]
+    match: definition
+    note: >-
+      A class of objects is given in Mathlib by a property of objects.
+      IsSeparating is the condition in its contrapositive form: morphisms
+      that agree on all the objects of the class are equal. The
+      declarations IsCoseparator and IsCodetector are the dual notions for
+      one object.
+    checked: 2026-12-27
+
+prop:detecting-separating:
+  - decl: [CategoryTheory.ObjectProperty.IsDetecting.isSeparating, CategoryTheory.ObjectProperty.IsSeparating.isDetecting, CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono]
+    match: partial
+    note: >-
+      The first two declarations are (1) and (2). The third gives the
+      implication of (3) for a detecting class, in every category. The
+      converse in (3) is not stated.
+    checked: 2026-12-27
+
+prop:separating-coproduct:
+  - decl: [CategoryTheory.ObjectProperty.isSeparating_iff_epi, CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi, CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom]
+    match: partial
+    note: >-
+      The first declaration is (1). The other two are the two directions
+      of (2) for strong generators, which Mathlib defines as separating
+      classes such that no proper subobject contains all the morphisms
+      from the objects of the class. In a category with equalisers a
+      detecting class is a strong generator, and Mathlib does not relate
+      the two notions.
+    checked: 2026-12-27
+
+thm:detecting-well-powered:
+  - decl: [CategoryTheory.wellPowered_of_isDetecting, CategoryTheory.Subobject.eq_of_isDetecting]
+    match: same
+    note: >-
+      The category is locally w-small and the detecting class is w-small,
+      for a universe w. The second declaration is the last sentence of the
+      theorem.
+    checked: 2026-12-27
+
+thm:coseparating-initial:
+  - decl: [CategoryTheory.hasInitial_of_isCoseparating]
+    match: same
+    note: >-
+      The hypotheses are stated for a universe w: the category is locally
+      w-small and well-powered, has all limits of size w, and has a
+      w-small coseparating class.
+    checked: 2026-12-27
+
+prop:separating-adjoint:
+  - decl: [CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint]
+    match: partial
+    note: >-
+      The declaration is (1), and strictMap is the class of the objects
+      FS. Part (2), on detecting classes, is not stated.
+    checked: 2026-12-27
+
+def:split-idempotent:
+  - decl: [CategoryTheory.IsIdempotentComplete, CategoryTheory.Retract]
+    match: definition
+    note: >-
+      The class IsIdempotentComplete asks for a splitting of every
+      idempotent. Retract is the structure formed by the two morphisms i
+      and r and their equation.
+    checked: 2026-12-27
+
+prop:split-idempotent:
+  - decl: [CategoryTheory.Idempotents.isIdempotentComplete_iff_hasEqualizer_of_id_and_idempotent, CategoryTheory.Idempotents.isIdempotentComplete_iff_opposite]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) and (2) for all
+      idempotents of a category at once. The second is the last statement
+      of the proposition. The equivalence for one idempotent and the
+      statements on coequalisers and on uniqueness are not given.
+    checked: 2026-12-27
+
+prop:idempotents-additive:
+  - decl: [CategoryTheory.Idempotents.idem_of_id_sub_idem, CategoryTheory.Idempotents.isIdempotentComplete_iff_idempotents_have_kernels, CategoryTheory.Idempotents.isIdempotentComplete_of_abelian]
+    match: partial
+    note: >-
+      The first declaration is the first statement of (1). The other two
+      are the last two statements of (2). The equivalence for one
+      idempotent in (2) and the biproduct of (3) are not stated in these
+      declarations.
+    checked: 2026-12-27
+
+def:karoubi-envelope:
+  - decl: [CategoryTheory.Idempotents.Karoubi, CategoryTheory.Idempotents.toKaroubi]
+    match: definition
+    note: >-
+      An object of Karoubi C is an object of C with an idempotent, and a
+      morphism f satisfies the same equation as here. The functor J is
+      toKaroubi C.
+    checked: 2026-12-27
+
+thm:karoubi-envelope:
+  - decl: [CategoryTheory.Idempotents.fullyFaithfulToKaroubi, CategoryTheory.Idempotents.Karoubi.decompId, CategoryTheory.Idempotents.Karoubi.decomp_p, CategoryTheory.Idempotents.Karoubi.retract, CategoryTheory.Idempotents.toKaroubi_isEquivalence, CategoryTheory.Idempotents.isIdempotentComplete_iff_of_equivalence]
+    match: same
+    note: >-
+      The first declaration is (1), and the next three are (2). Part (3)
+      is an unnamed instance in Karoubi.lean. The last two declarations
+      give the two directions of (4): idempotent completeness is invariant
+      under equivalences of categories.
+    checked: 2026-12-27
+
+thm:karoubi-universal:
+  - decl: [CategoryTheory.Idempotents.karoubiUniversal, CategoryTheory.Idempotents.functorExtension, CategoryTheory.Idempotents.whiskeringLeftObjToKaroubiFullyFaithful]
+    match: partial
+    note: >-
+      The first declaration is an equivalence between the two functor
+      categories whose inverse is isomorphic to the composition with J,
+      and that this composition is an equivalence is an unnamed instance.
+      The third is (2). The extension of a functor in Mathlib restricts to
+      the given functor up to an isomorphism, and not with an equality as
+      in (1).
+    checked: 2026-12-27
+
+prop:karoubi-functor-category:
+  - decl: [CategoryTheory.Idempotents.functor_category_isIdempotentComplete, CategoryTheory.Idempotents.karoubiFunctorCategoryEmbedding]
+    match: same
+    note: >-
+      The first declaration is (1). The second is the functor of (2), and
+      that it is full and faithful is stated in two unnamed instances.
+    checked: 2026-12-27
+
+prop:karoubi-additive:
+  - decl: [CategoryTheory.Idempotents.Karoubi.karoubi_hasFiniteBiproducts, CategoryTheory.Idempotents.Karoubi.Biproducts.bicone, CategoryTheory.Idempotents.Karoubi.decomposition]
+    match: same
+    note: >-
+      The first two declarations are the biproducts of (1), for finite
+      families. The addition of morphisms and the additivity of J are
+      unnamed instances in Karoubi.lean. The third declaration is (2),
+      where the second summand is called the complement of the first.
+    checked: 2026-12-27
+
+def:congruence:
+  - decl: [CategoryTheory.Congruence, CategoryTheory.Quotient, CategoryTheory.Quotient.functor]
+    match: definition
+    note: >-
+      A family of relations on the sets of morphisms is a HomRel. Mathlib
+      defines the quotient category for any HomRel, as the quotient by the
+      congruence that it generates. For a congruence this is the category
+      of the definition.
+    checked: 2026-12-27
+
+prop:generated-congruence:
+  - decl: [CategoryTheory.HomRel.CompClosure, CategoryTheory.Quotient.compClosure.congruence, CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen]
+    match: partial
+    note: >-
+      The relation CompClosure relates the composites of related morphisms
+      with the same morphisms on the two sides. The second declaration
+      says that the equivalence relation generated by it is a congruence,
+      and the third that two morphisms are related by it if and only if
+      the quotient functor identifies them. That it is the smallest
+      congruence containing the given relation is not stated.
+    checked: 2026-12-27
+
+thm:quotient-universal:
+  - decl: [CategoryTheory.Quotient.full_functor, CategoryTheory.Quotient.functor_map_eq_iff, CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen, CategoryTheory.Quotient.lift, CategoryTheory.Quotient.lift_spec, CategoryTheory.Quotient.lift_unique, CategoryTheory.Quotient.natTransLift, CategoryTheory.Quotient.natTrans_ext, CategoryTheory.Quotient.full_whiskeringLeft_functor, CategoryTheory.Quotient.faithful_whiskeringLeft_functor]
+    match: same
+    note: >-
+      The first three declarations are (1), for a congruence and for any
+      relation. The next three are (2), and the two after them are (3).
+      The last two say that the composition with the quotient functor is
+      full and faithful.
+    checked: 2026-12-27
+
+prop:functor-congruence:
+  - decl: [CategoryTheory.Functor.homRel, CategoryTheory.Functor.congruence_homRel, CategoryTheory.Quotient.lift, CategoryTheory.Quotient.lift_unique]
+    match: same
+    note: >-
+      The first two declarations are the relation and the proof that it is
+      a congruence. The functor on the quotient is Quotient.lift applied
+      to this relation. Three unnamed instances at the end of
+      Quotient.lean say that it is faithful, that it is full if F is full,
+      and that it is an equivalence if F is full and essentially
+      surjective.
+    checked: 2026-12-27
+
+prop:quotient-additive:
+  - decl: [CategoryTheory.Quotient.preadditive, CategoryTheory.Quotient.functor_additive]
+    match: partial
+    note: >-
+      Mathlib starts from a congruence that is compatible with addition,
+      and not from an ideal. The two declarations are the preadditive
+      structure on the quotient and the additivity of the quotient
+      functor. The correspondence with ideals in (1), the last sentence of
+      (2), and part (3) are not stated.
+    checked: 2026-12-27
