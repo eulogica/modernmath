@@ -1,5 +1,5 @@
 ---
-description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, rings of fractions, group rings, and semirings."
+description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, rings of fractions, free products of algebras, group rings, and semirings."
 ---
 
 (sec-about-associative-rings)=
@@ -42,7 +42,8 @@ group](#sec-central-simple).
 and other forms of finiteness* treats
 [artinian rings and the Hopkins–Levitzki theorem](#sec-hopkins-levitzki) and
 [Goldie's theorem](#sec-goldie). *16Sxx Associative rings and algebras arising under various
-constructions* treats [group rings and Maschke's theorem](#sec-maschke), and
+constructions* treats [group rings and Maschke's theorem](#sec-maschke), [free algebras and free products
+of algebras](#sec-free-algebras-and-free-products), and
 [orders and zero divisors in group rings](#sec-group-rings). *16Txx Hopf algebras, quantum groups and related topics* treats [coalgebras](#sec-coalgebras),
 [bialgebras](#sec-bialgebras),
 [Hopf algebras](#sec-hopf-algebras),

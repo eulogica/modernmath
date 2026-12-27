@@ -1,0 +1,587 @@
+\section{Symmetric powers of modules}\label{sec:symmetric-powers-of-modules}
+
+The symmetric power of degree $n$ of a module turns the symmetric multilinear maps in $n$ variables into linear maps. It is the quotient of
+the tensor power of degree $n$ in which the order of the factors does not matter. For example, the symmetric power of degree $n$ of the free
+module $R^r$ is isomorphic to the module of the homogeneous polynomials of degree $n$ in $r$ variables, and the product of $n$ elements of
+$R^r$ corresponds to the product of $n$ linear forms.
+
+Symmetric powers are often replaced by other modules. In place of the symmetric power of a module $M$ one takes the module of the symmetric
+tensors, which is a submodule of the tensor power and not a quotient. In place of the symmetric power of the dual module $M^*$ one takes the
+symmetric multilinear forms on $M$, or the functions on $M$ that are given by homogeneous polynomials. If $n!$ is invertible in the ring of
+scalars, the symmetric power of degree $n$ of $M$ is naturally isomorphic to the module of the symmetric tensors of degree $n$. If moreover
+$M$ is free of finite rank, the symmetric power of degree $n$ of $M^*$ is naturally isomorphic to the module of the symmetric multilinear
+forms in $n$ variables on $M$, and to the module of the functions on $M$ that are given by homogeneous polynomials of degree $n$. In general
+these modules are different. Over a field with two elements the tensor $e_1\otimes e_2+e_2\otimes e_1$ is symmetric, but its image in the
+symmetric power is $2e_1e_2=0$, and the polynomial $X_1^2X_2-X_1X_2^2$ is not $0$, but all its values are $0$.
+
+This page contains the definition of symmetric powers (Definition~\ref{def:symmetric-power}) with their universal property and the
+comparison with the symmetric algebra (Theorem~\ref{thm:universal-property-of-symmetric-powers}); the symmetric powers of quotients, direct
+summands, and free modules, with their ranks (Proposition~\ref{prop:symmetric-powers-of-quotients-and-free-modules}); symmetric tensors
+(Definition~\ref{def:symmetric-tensors}) and their comparison with the symmetric powers by symmetrisation
+(Theorem~\ref{thm:symmetrisation-and-symmetric-tensors}); the polarisation formula
+(Proposition~\ref{prop:polarisation-over-commutative-rings}); and the symmetric powers of the dual module as homogeneous polynomials and as
+symmetric multilinear forms (Proposition~\ref{prop:symmetric-powers-of-the-dual-module}).
+
+\paragraph{Conventions.} On this page $R$ is a commutative ring with unit element, which may be the zero ring, and modules are modules over
+$R$. The module of the linear maps from $M$ to $N$ is $\operatorname{Hom}(M,N)$, and $M^*=\operatorname{Hom}(M,R)$ is the dual module. A
+\emph{basis} of a module is a family of elements such that every element of the module is a linear combination of them in exactly one way.
+Its set of indices may be infinite or empty. The letter $I$ stands for a finite set, which may be empty, and $\mathfrak{S}_I$ is the group
+of the permutations of $I$, that is, of the bijections $I\to I$. If $I$ has $n$ elements, then $\mathfrak{S}_I$ has $n!$ elements, also for
+$n=0$. For $I=\{1,\dots,n\}$ this group is written $\mathfrak{S}_n$. An empty sum is $0$, and an empty product is $1$. An integer $m$ is
+\emph{invertible in $R$} if $m\cdot1$ is a unit of $R$, and it is a \emph{zero divisor in $R$} if there is an $a\neq0$ in $R$ with $ma=0$.
+If $m$ is invertible in $R$ or is no zero divisor in $R$, then the same holds for every divisor of $m$.
+
+For a set $J$ let $\mathbb{N}^{(J)}$ be the set of the families $\alpha=(\alpha_j)_{j\in J}$ of natural numbers with $\alpha_j=0$ for all
+but finitely many $j$. For such a family let $|\alpha|=\sum_{j\in J}\alpha_j$ and $\alpha!=\prod_{j\in J}\alpha_j!$. A map $p\colon I\to J$
+has the \emph{type} $\alpha\in\mathbb{N}^{(J)}$ if it takes every value $j\in J$ exactly $\alpha_j$ times. If $I$ has $n$ elements, the
+types of the maps $I\to J$ are the families $\alpha$ with $|\alpha|=n$.
+
+\subsection{Definition and universal property}\label{sec:symmetric-powers-definition}
+
+\begin{definition}[Symmetric multilinear maps and symmetric powers]\label{def:symmetric-power}
+\uses{def:multilinear-map-on-a-family, def:tensor-product-of-a-family}
+\source{\cite[Chapter~VI, Section~8, pp.~284--285]{Knapp2016a} (symmetric multilinear maps, and the symmetric power as a quotient of the
+  tensor power, for vector spaces and $I=\{1,\dots,n\}$);
+  \cite[Tag~00DP]{StacksProject} (the quotient by the differences of tensors with two factors exchanged, for $I=\{1,\dots,n\}$ with
+  $n\geq2$)}
+Let $M$ and $N$ be modules, and let $I$ be a finite set. For a family $x=(x_i)_{i\in I}$ in $M^I$ and a permutation $\sigma$ of $I$ let
+$x\sigma=(x_{\sigma(i)})_{i\in I}$. A multilinear map $f\colon M^I\to N$ is \emph{symmetric} if $f(x\sigma)=f(x)$ for all $x\in M^I$ and all
+permutations $\sigma$ of $I$. The symmetric multilinear maps form a submodule
+\[
+\operatorname{Mult}_{\mathrm{s}}(M^I;N)
+\]
+of the module $\operatorname{Mult}(M^I;N)$ of all multilinear maps $M^I\to N$.
+
+Let $C$ be the submodule of $\bigotimes_{i\in I}M$ that is generated by the elements
+$\bigotimes_{i\in I}x_{\sigma(i)}-\bigotimes_{i\in I}x_i$ for all $x\in M^I$ and all permutations $\sigma$ of $I$. The \emph{symmetric
+power} of $M$ with the set of indices $I$ is the module
+\[
+S^I(M)=\Bigl(\bigotimes_{i\in I}M\Bigr)\Big/C.
+\]
+The class of $\bigotimes_{i\in I}x_i$ in $S^I(M)$ is written $\prod_{i\in I}x_i$ and called the \emph{product} of the elements $x_i$. If $I$
+is empty, then $C=0$ and $S^I(M)=R$, and the product of the empty family is $1$.
+\end{definition}
+
+For $I=\{1,\dots,n\}$ the symmetric maps are those of Definition~\ref{def:symmetric-algebra}. We have $(x\sigma)\tau=x(\sigma\tau)$ for
+$\sigma,\tau\in\mathfrak{S}_I$. Since every permutation of a finite set is a product of transpositions, a multilinear map is symmetric if
+its values do not change when two of the variables are exchanged.
+
+\begin{theorem}[Universal property of symmetric powers]\label{thm:universal-property-of-symmetric-powers}
+\uses{def:symmetric-power, def:symmetric-algebra}
+\source{\cite[Chapter~VI, Section~8, p.~285, with Proposition~6.23(a), and Corollary~6.24, p.~286]{Knapp2016a} (the first sentence
+  of item (1), the second one for $E=M$, and item (2), for vector spaces);
+  \cite[Tag~00DM]{StacksProject} (the first sentence of item (1), and the second one for $E=M$);
+  \cite[Chapter~IV, Proposition~4.9(2), p.~194]{LombardiQuitte2024} (the second sentence of item (1), for finite sets $E$ and finitely
+  presented modules);
+  \cite[Chapter~IV, Section~4, p.~194]{LombardiQuitte2024} (the first sentence of item (2), as a diagram);
+  \cite[Tag~00DP]{StacksProject} (item (3), for $I=\{1,\dots,n\}$ with $n\geq2$, as an exact sequence, without a proof)}
+Let $M$ be a module, let $I$ be a finite set with $n$ elements, and let $S^I(M)$ be the symmetric power with the products
+$\prod_{i\in I}x_i$ for $x\in M^I$.
+\begin{enumerate}
+\item The map $M^I\to S^I(M)$ that takes $x$ to $\prod_{i\in I}x_i$ is multilinear and symmetric. If $E$ is a subset of $M$ that generates
+  $M$, then the products $\prod_{i\in I}s_i$ with $s_i\in E$ generate $S^I(M)$. In particular $S^I(M)$ is finitely generated if $M$ is.
+\item For every module $N$ and every symmetric multilinear map $f\colon M^I\to N$ there is exactly one linear map
+  $\tilde f\colon S^I(M)\to N$ with $\tilde f\bigl(\prod_{i\in I}x_i\bigr)=f(x)$ for all $x\in M^I$. The map $f\mapsto\tilde f$ is an
+  isomorphism of modules
+  \[
+  \operatorname{Mult}_{\mathrm{s}}(M^I;N)\to\operatorname{Hom}(S^I(M),N).
+  \]
+\item Let $S^n(M)$ be the module of the elements of degree $n$ of the symmetric algebra $S(M)$, and let $\beta\colon\{1,\dots,n\}\to I$ be a
+  bijection. There is exactly one linear map $S^I(M)\to S^n(M)$ that takes $\prod_{i\in I}x_i$ to the product
+  $x_{\beta(1)}\cdots x_{\beta(n)}$ in $S(M)$ for all $x\in M^I$. It is an isomorphism, and it does not depend on $\beta$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:symmetric-power, thm:universal-property-tensor-product-of-a-family, prop:currying-on-a-family,
+  thm:symmetric-algebra-universal-property}
+\source{\cite[Theorem~33.33 with its proof, pp.~1216--1218]{GallierQuaintance2026} (items (1) and~(2), for vector spaces)}
+Let $T=\bigotimes_{i\in I}M$, and let $C$ be as in Definition~\ref{def:symmetric-power}, so that $S^I(M)=T/C$.
+
+(1) The map is the composite of the multilinear map $x\mapsto\bigotimes_{i\in I}x_i$ with the quotient map $T\to T/C$, which is linear. So
+it is multilinear. It is symmetric, because the generators of $C$ are $0$ in $T/C$. By
+Theorem~\ref{thm:universal-property-tensor-product-of-a-family}(5) the tensors $\bigotimes_{i\in I}s_i$ with $s_i\in E$ generate $T$, so
+their classes generate $T/C$. If $E$ is finite, there are finitely many of them.
+
+(2) Let $\bar f\colon T\to N$ be the linear map with $\bar f\bigl(\bigotimes_{i\in I}x_i\bigr)=f(x)$ from
+Theorem~\ref{thm:universal-property-tensor-product-of-a-family}(2). It is $0$ on the generators of $C$, because $f$ is symmetric. So it
+gives a linear map $\tilde f$ on $T/C$ with the required values. It is unique, because the products generate $S^I(M)$ by (1). If
+$h\colon S^I(M)\to N$ is linear, then $x\mapsto h\bigl(\prod_{i\in I}x_i\bigr)$ is a symmetric multilinear map by (1). This assignment is
+linear in $h$, and it is the inverse of $f\mapsto\tilde f$.
+
+(3) The algebra $S(M)$ is commutative by Theorem~\ref{thm:symmetric-algebra-universal-property}(1). So $x_{\beta(1)}\cdots x_{\beta(n)}$ is
+the product of the elements $x_i$ of $S(M)$ over $i\in I$, in any order. It does not depend on $\beta$, and as a function of $x$ it is
+symmetric. It is multilinear, because the multiplication of $S(M)$ is bilinear. By (2) there is exactly one linear map
+$u\colon S^I(M)\to S^n(M)$ with the given values. If $n=0$, then $u$ is the identity of $R$.
+
+Let $n\geq1$. The map $M^n\to S^I(M)$ that takes $y=(y_1,\dots,y_n)$ to $\prod_{i\in I}y_{\beta^{-1}(i)}$ is multilinear by (1) and
+Proposition~\ref{prop:currying-on-a-family}(2). It is symmetric: for a permutation $\rho$ of $\{1,\dots,n\}$ and
+$\sigma=\beta\rho\beta^{-1}\in\mathfrak{S}_I$ we have $y_{\rho(\beta^{-1}(i))}=y_{\beta^{-1}(\sigma(i))}$, and the product in $S^I(M)$ does
+not change if the family is composed with $\sigma$. So Theorem~\ref{thm:symmetric-algebra-universal-property}(3) gives a linear map
+$v\colon S^n(M)\to S^I(M)$ with $v(y_1\cdots y_n)=\prod_{i\in I}y_{\beta^{-1}(i)}$. The composites $v\circ u$ and $u\circ v$ fix the
+products, and the products generate both modules. So $u$ and $v$ are inverse to each other.
+\end{proof}
+
+By (3) the symmetric power depends only on the number $n$ of the elements of $I$, up to an isomorphism that involves no choice, and for
+$I=\{1,\dots,n\}$ it is the module $S^n(M)$ of Definition~\ref{def:symmetric-algebra}. For this set of indices and $n\geq1$ the first
+sentence of (2) is Theorem~\ref{thm:symmetric-algebra-universal-property}(3). A linear map $g\colon M\to M'$ gives a linear map
+$S^n(g)\colon S^n(M)\to S^n(M')$, the part of degree $n$ of the homomorphism in Theorem~\ref{thm:symmetric-algebra-universal-property}(2).
+The symmetric powers of a direct sum are in Proposition~\ref{prop:symmetric-algebra-direct-sum}, and the extension of scalars is in
+Proposition~\ref{prop:tensor-algebra-extension-of-scalars}.
+
+\subsection{Quotients, direct summands, and free modules}\label{sec:symmetric-powers-of-free-modules}
+
+\begin{proposition}[Symmetric powers of quotients, direct summands, and free modules]\label{prop:symmetric-powers-of-quotients-and-free-modules}
+\uses{def:symmetric-algebra, thm:symmetric-algebra-universal-property, def:projective-module, def:rank-of-a-module, def:cardinality}
+\source{\cite[Tag~00DO]{StacksProject} (item (1), as an exact sequence, without a proof);
+  \cite[Chapter~IV, Remark, p.~195]{LombardiQuitte2024} (item (1), by the method for exterior powers, whose proof is sketched);
+  \cite[Tag~00DN]{StacksProject} (that $S^n(M)$ is free if $M$ is free);
+  \cite[Chapter~VI, Proposition~6.26, p.~286, and Corollary~6.27(a), p.~287]{Knapp2016a} (items (4) and~(5), for vector spaces, with finite
+  dimension in item (5))}
+Let $n\in\mathbb{N}$. For a module $M$ let $S^n(M)$ be the module of the elements of degree $n$ of the symmetric algebra $S(M)$. For a
+linear map $g\colon M\to M'$ let $S^n(g)\colon S^n(M)\to S^n(M')$ be the linear map with $x_1\cdots x_n\mapsto g(x_1)\cdots g(x_n)$ for
+$x_1,\dots,x_n\in M$, which is the identity of $R$ for $n=0$.
+\begin{enumerate}
+\item If $g$ is surjective with the kernel $L$, then $S^n(g)$ is surjective. If moreover $n\geq1$, then the kernel of $S^n(g)$ is generated
+  by the products $x_1x_2\cdots x_n$ with $x_1\in L$ and $x_2,\dots,x_n\in M$.
+\item If $g$ has a linear left inverse, then so has $S^n(g)$. If $M$ is projective, then so is $S^n(M)$.
+\item If $g$ is only injective, then $S^n(g)$ need not be injective: let $R=\mathbb{Z}$, let $p$ be a prime number, and let $g$ be the
+  inclusion of $L=\{x\in\mathbb{Q}/\mathbb{Z}:px=0\}$ into $\mathbb{Q}/\mathbb{Z}$. Then $S^2(L)\cong\mathbb{Z}/p\mathbb{Z}$ and
+  $S^2(\mathbb{Q}/\mathbb{Z})=0$.
+\item Let $M$ have a basis $(e_j)_{j\in J}$. The monomials $e^\alpha=\prod_{j\in J}e_j^{\alpha_j}$, for the families
+  $\alpha=(\alpha_j)_{j\in J}$ of natural numbers with $\sum_{j\in J}\alpha_j=n$, form a basis of $S^n(M)$.
+\item Let $R\neq0$, and let $M$ have a basis $(e_j)_{j\in J}$. Then $S^0(M)$ has the rank $1$. If $n\geq1$ and $J$ has $r<\infty$ elements,
+  then $S^n(M)$ has the rank $\binom{n+r-1}{n}$, which is $0$ for $r=0$. If $n\geq1$ and $J$ is infinite, then $S^n(M)$ has the rank $|J|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:universal-property-of-symmetric-powers, thm:symmetric-algebra-universal-property, thm:symmetric-algebra-of-free-module,
+  ex:tensor-algebras, prop:projective-modules-are-direct-summands, prop:rank-of-free-modules, thm:commutative-rings-orzech-property,
+  thm:finite-sequences-cardinality, prop:cardinality-basic}
+By Theorem~\ref{thm:universal-property-of-symmetric-powers}(3) we can use Theorem~\ref{thm:universal-property-of-symmetric-powers}(1)
+and~(2) for $S^n(M)$, with $I=\{1,\dots,n\}$.
+
+(1) The products generate $S^n(M')$, and each of them is the image of a product, because $g$ is surjective. So $S^n(g)$ is surjective. Let
+$n\geq1$, and let $D$ be the submodule of $S^n(M)$ that is generated by the products $x_1\cdots x_n$ with $x_1\in L$. Since $S(M)$ is
+commutative, $D$ contains all products of $n$ elements of $M$ in which at least one factor is in $L$. We have $S^n(g)(D)=0$. For
+$y\in(M')^n$ choose $x_1,\dots,x_n\in M$ with $g(x_k)=y_k$, and let $\mu(y)\in S^n(M)/D$ be the class of $x_1\cdots x_n$. If one $x_k$ is
+replaced by another element with the same image, the product changes by a product with a factor in $L$, so its class does not change. Hence
+$\mu(y)$ is well defined. The map $\mu\colon(M')^n\to S^n(M)/D$ is multilinear, because $x_k+ax_k'$ is a possible choice for $y_k+ay_k'$ if
+$x_k$ and $x_k'$ are possible choices for $y_k$ and $y'_k$, and it is symmetric. So there is a linear map $w\colon S^n(M')\to S^n(M)/D$ with
+$w(y_1\cdots y_n)=\mu(y)$. The map $w\circ S^n(g)$ takes every product, and hence every element of $S^n(M)$, to its class. So the kernel of
+$S^n(g)$ is contained in $D$.
+
+(2) If $h\circ g=\mathrm{id}_M$, then $S^n(h)\circ S^n(g)=S^n(\mathrm{id}_M)=\mathrm{id}$ by
+Theorem~\ref{thm:symmetric-algebra-universal-property}(2). If $M$ is projective, there is a module $Q$ such that $F=M\oplus Q$ is free
+(Proposition~\ref{prop:projective-modules-are-direct-summands}(2)). The inclusion $g\colon M\to F$ has a linear left inverse $h$. So
+$S^n(F)$ is the direct sum of the image of $S^n(g)$, which is isomorphic to $S^n(M)$, and the kernel of $S^n(h)$. By (4), whose proof does
+not use this item, $S^n(F)$ is free. So $S^n(M)$ is projective.
+
+(3) By Example~\ref{ex:tensor-algebras}(2) all products $xy$ with $x,y\in\mathbb{Q}/\mathbb{Z}$ are $0$ in the tensor algebra. So they are
+$0$ in its quotient $S(\mathbb{Q}/\mathbb{Z})$, and $S^2(\mathbb{Q}/\mathbb{Z})=0$. The group $L$ is generated by the class $z$ of $1/p$, so
+$S^2(L)$ is generated by $z^2$, and $pz^2=(pz)z=0$. The map $L\times L\to\mathbb{Z}/p\mathbb{Z}$ that takes $(az,bz)$ to the class of $ab$
+is well defined, bilinear, and symmetric. So there is a linear map $S^2(L)\to\mathbb{Z}/p\mathbb{Z}$ that takes $z^2$ to the class of $1$.
+Hence $S^2(L)$ is cyclic of the order $p$.
+
+(4) By Theorem~\ref{thm:symmetric-algebra-of-free-module} there is an isomorphism of algebras from $S(M)$ to the polynomial ring
+$R[X_j:j\in J]$ with $e_j\mapsto X_j$, and it maps $S^n(M)$ onto the module of the homogeneous polynomials of degree $n$. It takes
+$e^\alpha$ to the monomial $\prod_{j\in J}X_j^{\alpha_j}$, and the monomials of degree $n$ form a basis of the module of the homogeneous
+polynomials of degree $n$.
+
+(5) A commutative ring $R\neq0$ satisfies the strong rank condition (Theorem~\ref{thm:commutative-rings-orzech-property}(3)). So by (4) and
+Proposition~\ref{prop:rank-of-free-modules}(1) the rank of $S^n(M)$ is the cardinality of the set $A_n$ of the $\alpha\in\mathbb{N}^{(J)}$
+with $|\alpha|=n$. The set $A_0$ contains only the family $0$. Let $n\geq1$. If $J$ is empty, then $A_n$ is empty, and
+$\binom{n-1}{n}=0$. If $J$ has $r\geq1$ elements, the number is given by Theorem~\ref{thm:symmetric-algebra-of-free-module}. Let $J$ be
+infinite, and for $j\in J$ let $\delta_j\in\mathbb{N}^{(J)}$ be the family with the value $1$ at $j$ and $0$ elsewhere. The map
+$j\mapsto n\delta_j$ from $J$ to $A_n$ is injective. The map $J^n\to A_n$ that takes $(j_1,\dots,j_n)$ to
+$\delta_{j_1}+\dots+\delta_{j_n}$ is surjective, and $|J^n|\leq|J|$ by Theorem~\ref{thm:finite-sequences-cardinality}(1). So
+$|A_n|=|J|$ by Proposition~\ref{prop:cardinality-basic}(2).
+\end{proof}
+
+If $n\geq1$, the kernel in (1) is the image of the linear map $L\otimes S^{n-1}(M)\to S^n(M)$ with $x\otimes t\mapsto xt$. So a description
+of a module by generators and relations gives a description of its symmetric powers by generators and relations. The rank of the tensor
+power of a free module is in Theorem~\ref{thm:basis-of-a-tensor-product-of-a-family}(2).
+
+\subsection{Symmetric tensors and symmetrisation}\label{sec:symmetric-tensors}
+
+\begin{definition}[Symmetric tensors]\label{def:symmetric-tensors}
+\uses{def:tensor-product-of-a-family, prop:regrouping-tensor-products-of-families}
+\source{\cite[Chapitre~III, Section~5, p.~252]{Roby1963} (for $I=\{1,\dots,n\}$);
+  \cite[Definition~1.1, p.~2]{Lundkvist2008} (for $I=\{1,\dots,n\}$)}
+Let $M$ be a module and $I$ a finite set. For a permutation $\sigma$ of $I$ let $P_\sigma$ be the linear map from $\bigotimes_{i\in I}M$ to
+itself with
+\[
+P_\sigma\Bigl(\bigotimes_{i\in I}x_i\Bigr)=\bigotimes_{i\in I}x_{\sigma(i)}\qquad(x\in M^I),
+\]
+which exists and is an isomorphism by Proposition~\ref{prop:regrouping-tensor-products-of-families}(2). A tensor $t\in\bigotimes_{i\in I}M$
+is \emph{symmetric} if $P_\sigma(t)=t$ for all permutations $\sigma$ of $I$. The symmetric tensors form a submodule $TS^I(M)$ of
+$\bigotimes_{i\in I}M$.
+\end{definition}
+
+For $\sigma,\tau\in\mathfrak{S}_I$ we have $P_\sigma\circ P_\tau=P_{\tau\sigma}$. If $I$ has at most one element, all tensors are symmetric.
+For every $y\in M$ the tensor $\bigotimes_{i\in I}y$ with equal factors is symmetric.
+
+\begin{theorem}[Symmetrisation and symmetric tensors]\label{thm:symmetrisation-and-symmetric-tensors}
+\uses{def:symmetric-power, def:symmetric-tensors}
+\source{\cite[Chapitre~III, Section~6, pp.~255--256, with Proposition~III.3 and its corollary]{Roby1963} (item (1), and item (2) without the
+  direct sum if $R$ contains a field of characteristic $0$);
+  \cite[Chapitre~IV, Proposition~IV.5 with its proof, pp.~272--273]{Roby1963} (the basis of $TS^I(M)$ in item (3));
+  \cite[Proof of Proposition~2.4, p.~5]{Lundkvist2008} (the basis of $TS^I(M)$ in item (3), without a proof);
+  \cite[Chapter~VI, Proposition~6.29, p.~290]{Knapp2016a} (item (2), for vector spaces over a field of characteristic $0$, with the
+  image of $s$ in place of $TS^I(M)$)}
+Let $M$ be a module and $I$ a finite set with $n$ elements. Let $C$ be the kernel of the quotient map $\bigotimes_{i\in I}M\to S^I(M)$, and
+let $\pi\colon TS^I(M)\to S^I(M)$ be the restriction of this map to the submodule of the symmetric tensors.
+\begin{enumerate}
+\item There is exactly one linear map $s\colon S^I(M)\to TS^I(M)$ with
+  \[
+  s\Bigl(\prod_{i\in I}x_i\Bigr)=\sum_{\sigma\in\mathfrak{S}_I}\,\bigotimes_{i\in I}x_{\sigma(i)}\qquad(x\in M^I),
+  \]
+  where $\mathfrak{S}_I$ is the group of the permutations of $I$. The maps $\pi\circ s$ and $s\circ\pi$ are the multiplication by $n!$. So
+  $n!\,t=0$ for every $t$ in the kernel of $\pi$, and the image of $\pi$ contains $n!\,u$ for every $u\in S^I(M)$.
+\item If $n!$ is invertible in $R$, then $\pi$ is an isomorphism with the inverse $\frac1{n!}s$, and
+  $\bigotimes_{i\in I}M=TS^I(M)\oplus C$.
+\item Let $M$ have a basis $(e_j)_{j\in J}$, and let $A_n$ be the set of the families $\alpha=(\alpha_j)_{j\in J}$ of natural numbers with
+  $\sum_{j\in J}\alpha_j=n$. For $\alpha\in A_n$ let $\alpha!=\prod_{j\in J}\alpha_j!$, let $m_\alpha$ be the sum of the tensors
+  $\bigotimes_{i\in I}e_{p(i)}$ over all maps $p\colon I\to J$ that take every value $j\in J$ exactly $\alpha_j$ times, and let
+  $e^\alpha=\prod_{i\in I}e_{p(i)}$ for one such map $p$. The element $e^\alpha$ does not depend on the choice of $p$. The elements
+  $m_\alpha$ with $\alpha\in A_n$ form a basis of $TS^I(M)$, the elements $e^\alpha$ with $\alpha\in A_n$ form a basis of $S^I(M)$, and
+  \[
+  \pi(m_\alpha)=\frac{n!}{\alpha!}\,e^\alpha,\qquad s(e^\alpha)=\alpha!\,m_\alpha .
+  \]
+\item In the situation of (3), $\pi$ is injective if and only if none of the integers $n!/\alpha!$ with $\alpha\in A_n$ is a zero divisor in
+  $R$, and $\pi$ is bijective if and only if all of them are invertible in $R$. If $J$ has at least $n$ elements, these conditions say that
+  $n!$ is no zero divisor in $R$ and that $n!$ is invertible in $R$, respectively. If $J$ is not empty, then $s$ is injective if and only if
+  $n!$ is no zero divisor in $R$, and $s$ is bijective if and only if $n!$ is invertible in $R$.
+\item Let $R\neq0$, let $p$ be a prime number with $p=0$ in $R$, let $n=p$, and let $a$ and $b$ be two different members of a basis of $M$.
+  For $l\in I$ let $t_l=\bigotimes_{i\in I}x_i$ with $x_l=b$ and $x_i=a$ for $i\neq l$. Then $t=\sum_{l\in I}t_l$ is a nonzero symmetric
+  tensor with $\pi(t)=0$, and the product in $S^I(M)$ of $p-1$ factors $a$ and one factor $b$ is not in the image of $\pi$. So $\pi$ is
+  neither injective nor surjective.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:symmetric-tensors, thm:universal-property-of-symmetric-powers, thm:universal-property-tensor-product-of-a-family,
+  thm:basis-of-a-tensor-product-of-a-family, prop:symmetric-powers-of-quotients-and-free-modules}
+Let $T=\bigotimes_{i\in I}M$, let $q\colon T\to S^I(M)$ be the quotient map, and let $P_\sigma$ be the maps of
+Definition~\ref{def:symmetric-tensors}.
+
+(1) Let $f(x)=\sum_{\sigma\in\mathfrak{S}_I}P_\sigma\bigl(\bigotimes_{i\in I}x_i\bigr)$ for $x\in M^I$. This is a multilinear map
+$M^I\to T$. For $\rho\in\mathfrak{S}_I$ we have $f(x\rho)=\sum_\sigma\bigotimes_{i\in I}x_{\rho\sigma(i)}=f(x)$, because
+$\sigma\mapsto\rho\sigma$ is a bijection of $\mathfrak{S}_I$, and $P_\rho(f(x))=\sum_\sigma\bigotimes_{i\in I}x_{\sigma\rho(i)}=f(x)$ for
+the same reason. So $f$ is symmetric and has its values in $TS^I(M)$, and Theorem~\ref{thm:universal-property-of-symmetric-powers}(2) gives
+the map $s$. In $S^I(M)$ all products $\prod_{i\in I}x_{\sigma(i)}$ are equal, so
+$\pi\bigl(s\bigl(\prod_{i\in I}x_i\bigr)\bigr)=n!\prod_{i\in I}x_i$. Since the products generate $S^I(M)$, the map $\pi\circ s$ is the
+multiplication by $n!$. The equation $s(q(t))=\sum_{\sigma\in\mathfrak{S}_I}P_\sigma(t)$ holds for pure tensors $t$ by the definition of
+$s$. The pure tensors generate $T$ by Theorem~\ref{thm:universal-property-tensor-product-of-a-family}(1), so it holds for all $t\in T$. If
+$t$ is symmetric, it says that $s(\pi(t))=n!\,t$. The last sentence follows, since $\pi(t)=0$ implies $n!\,t=s(\pi(t))=0$, and
+$n!\,u=\pi(s(u))$.
+
+(2) By (1) the map $\frac1{n!}s$ is a left and a right inverse of $\pi$. Since $\pi$ is injective, $TS^I(M)\cap C=0$. For $t\in T$ there is
+a $t'\in TS^I(M)$ with $q(t')=q(t)$, because $\pi$ is surjective, and then $t-t'\in C$.
+
+(3) For $p\in J^I$ let $e_p=\bigotimes_{i\in I}e_{p(i)}$. By Theorem~\ref{thm:basis-of-a-tensor-product-of-a-family}(1) these tensors form a
+basis of $T$. Two maps $p,p'\colon I\to J$ have the same type if and only if $p'=p\circ\sigma$ for some $\sigma\in\mathfrak{S}_I$. For if
+the types are equal, then $p^{-1}(j)$ and $p'^{-1}(j)$ have the same number of elements for every $j\in J$, and bijections
+$p'^{-1}(j)\to p^{-1}(j)$ for all $j$ give such a $\sigma$. The converse holds because $\sigma$ is a bijection. In particular the product
+$\prod_{i\in I}e_{p(i)}$ depends only on the type of $p$.
+
+Let $t=\sum_{p\in J^I}a_pe_p$ with $a_p\in R$ and $a_p=0$ for all but finitely many $p$. Since $P_\sigma(e_p)=e_{p\circ\sigma}$, the tensor
+$t$ is symmetric if and only if $a_{p\circ\sigma}=a_p$ for all $p$ and $\sigma$, that is, if and only if $a_p$ depends only on the type of
+$p$. There are only finitely many maps $p$ of a given type. So the symmetric tensors are the linear combinations of the elements $m_\alpha$,
+and the coefficients are unique, because different elements $m_\alpha$ have no $e_p$ in common. The isomorphism $S^I(M)\to S^n(M)$ of
+Theorem~\ref{thm:universal-property-of-symmetric-powers}(3) takes the elements $e^\alpha$ to the basis of
+Proposition~\ref{prop:symmetric-powers-of-quotients-and-free-modules}(4).
+
+Let $p$ have the type $\alpha$. The permutations $\sigma$ with $p\circ\sigma=p$ are those that map every set $p^{-1}(j)$ into itself, and
+their number is $\alpha!$. So every map $p'$ of the type $\alpha$ is equal to $p\circ\sigma$ for exactly $\alpha!$ permutations $\sigma$,
+and there are $n!/\alpha!$ maps of this type. This gives $\pi(m_\alpha)=\frac{n!}{\alpha!}e^\alpha$ and
+$s(e^\alpha)=\sum_\sigma e_{p\circ\sigma}=\alpha!\,m_\alpha$.
+
+(4) By (3) both maps take the elements of a basis to multiples $c_\alpha b_\alpha$ of the elements $b_\alpha$ of a basis with integers
+$c_\alpha$. Such a map takes $\sum_\alpha a_\alpha m_\alpha$ or $\sum_\alpha a_\alpha e^\alpha$ to $\sum_\alpha a_\alpha c_\alpha b_\alpha$.
+So it is injective if and only if no $c_\alpha$ is a zero divisor in $R$, and surjective if and only if all $c_\alpha$ are invertible in
+$R$. An invertible integer is no zero divisor in $R$. All numbers $n!/\alpha!$ and $\alpha!$ divide $n!$. If $J$ has $n$ different elements,
+let $\alpha$ have the value $1$ at these elements and $0$ elsewhere; then $n!/\alpha!=n!$. If $J$ contains an element $j$, let $\alpha$ have
+the value $n$ at $j$ and $0$ elsewhere; then $\alpha!=n!$.
+
+(5) Let $(e_j)_{j\in J}$ be the basis, and let $a=e_j$ and $b=e_k$ with $j\neq k$. Let $\alpha\in\mathbb{N}^{(J)}$ have the value $p-1$ at
+$j$, the value $1$ at $k$, and the value $0$ elsewhere. The maps $I\to J$ of the type $\alpha$ take the value $k$ at one $l\in I$ and the
+value $j$ elsewhere, so $t=m_\alpha$, which is not $0$ because $R\neq0$. By (3) we have $\pi(t)=p\,e^\alpha=0$, and the elements
+$\pi(m_\gamma)$ with $|\gamma|=p$ generate the image of $\pi$. The coordinate of $\pi(m_\gamma)$ at $e^\alpha$ is $p=0$ for $\gamma=\alpha$,
+and it is $0$ for $\gamma\neq\alpha$. So the coordinate at $e^\alpha$ is $0$ for all elements of the image, and $e^\alpha$ is not in the
+image, because $R\neq0$.
+\end{proof}
+
+In particular, if $M$ is free and $n!$ is no zero divisor in $R$, then $\pi$ is injective. It need not be surjective: for $R=\mathbb{Z}$,
+$M=\mathbb{Z}^2$, and $n=2$ the image of $\pi$ is generated by $e_1^2$, $e_2^2$, and $2e_1e_2$. On the other hand, $\pi$ can be bijective
+although $n!$ is not invertible. If $J$ has two elements, the numbers $n!/\alpha!$ are the binomial coefficients $\binom nk$. For $n=3$ they
+are $1$, $3$, $3$, and $1$. So $\pi$ is bijective for $n=3$ and $M=R^2$ if $2=0$ in $R$, but then $s$ is not bijective unless $R=0$.
+
+\subsection{Polarisation}\label{sec:polarisation-over-commutative-rings}
+
+\begin{proposition}[Polarisation over a commutative ring]\label{prop:polarisation-over-commutative-rings}
+\uses{def:symmetric-power, thm:universal-property-of-symmetric-powers, def:dual-module, prop:dual-basis}
+\origin{\cite[p.~52, and statement~8, p.~62, with formula~(22), p.~63]{MazurOrlicz1934} (items (1) and~(2), for symmetric maps on real
+  vector spaces that are additive in each variable, with $y=0$ in item (1))}
+\source{\cite[Theorem~1 with formula~(3), pp.~2--3, and formula~(7), p.~4]{Thomas2014} (item (1), for symmetric maps on vector spaces and
+  $y=0$, and item (2), for fields of characteristic $0$);
+  \cite[Theorem~A with its proof, pp.~60--61]{BochnakSiciak1971} (item (1), for symmetric maps on real or complex vector spaces);
+  \cite[Proposition~3.3, p.~9]{DrapalVojtechovsky2009} (item (1), for $y=0$ and symmetric forms on a vector space over a field whose
+  characteristic is $0$ or greater than $n$)}
+Let $M$ and $N$ be modules, let $I$ be a finite set with $n$ elements, and let $f\colon M^I\to N$ be a multilinear map. The \emph{diagonal}
+of $f$ is the map $d\colon M\to N$ whose value $d(y)$ is the value of $f$ at the family in $M^I$ with all members equal to $y$. For
+$x\in M^I$ and $A\subseteq I$ let $x_A=\sum_{i\in A}x_i$, and let $|A|$ be the number of the elements of $A$. Let $\mathfrak{S}_I$ be the
+group of the permutations of $I$.
+\begin{enumerate}
+\item For all $x\in M^I$ and $y\in M$ we have
+  \[
+  \sum_{A\subseteq I}(-1)^{n-|A|}\,d(y+x_A)=\sum_{\sigma\in\mathfrak{S}_I}f\bigl((x_{\sigma(i)})_{i\in I}\bigr).
+  \]
+  If $f$ is symmetric, the right-hand side is $n!\,f(x)$.
+\item If $f$ is symmetric and the multiplication by $n!$ is injective on $N$, then $f$ is the only symmetric multilinear map $M^I\to N$ with
+  the diagonal $d$.
+\item For $z\in M$ let $z^I\in S^I(M)$ be the product of the family with all members equal to $z$, which is $z^n$ for $I=\{1,\dots,n\}$. For
+  all $x\in M^I$ we have
+  \[
+  n!\prod_{i\in I}x_i=\sum_{A\subseteq I}(-1)^{n-|A|}\,(x_A)^I .
+  \]
+  If $n!$ is invertible in $R$, then the elements $z^I$ with $z\in M$ generate the module $S^I(M)$.
+\item Let $a\neq0$ be an element of $R$ with $n!\,a=0$. Let $e_1,\dots,e_n$ be the standard basis of $R^n$, let $e_1^*,\dots,e_n^*$ be the
+  dual basis, and let $\mathfrak{S}_n$ be the group of the permutations of $\{1,\dots,n\}$. The map
+  \[
+  g\colon(R^n)^n\to R,\qquad g(x_1,\dots,x_n)=a\sum_{\sigma\in\mathfrak{S}_n}\,\prod_{i=1}^ne_{\sigma(i)}^*(x_i),
+  \]
+  is a symmetric multilinear map with $g(e_1,\dots,e_n)=a\neq0$, and its diagonal is $0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:expansion-of-multilinear-maps, thm:universal-property-of-symmetric-powers}
+(1) Let $*$ be an element that is not in $I$, let $I'=I\cup\{*\}$, and let $x_*=y$. For $A\subseteq I$ we have
+$y+x_A=\sum_{j\in A\cup\{*\}}x_j$. So Proposition~\ref{prop:expansion-of-multilinear-maps}(2) gives
+\[
+d(y+x_A)=\sum_uf\bigl((x_{u(i)})_{i\in I}\bigr),
+\]
+where $u$ runs over the maps $u\colon I\to I'$ whose image is contained in $A\cup\{*\}$. For a map $u\colon I\to I'$ let $B=u(I)\cap I$. In
+the left-hand side of (1) the element $f\bigl((x_{u(i)})_{i\in I}\bigr)$ has the coefficient
+\[
+\sum_{B\subseteq A\subseteq I}(-1)^{n-|A|}=(1-1)^{n-|B|},
+\]
+which is $1$ for $B=I$ and $0$ otherwise. If $B=I$, then all $n$ elements of $I$ are values of $u$. Since $I$ has only $n$ elements, $u$ is
+a bijection $I\to I$. This gives the formula. If $f$ is symmetric, all $n!$ summands on the right-hand side are $f(x)$.
+
+(2) If $f'$ is another symmetric multilinear map with the diagonal $d$, then $n!\,(f(x)-f'(x))=0$ for all $x\in M^I$ by (1).
+
+(3) This is (1) for $y=0$ and the symmetric multilinear map $x\mapsto\prod_{i\in I}x_i$ of
+Theorem~\ref{thm:universal-property-of-symmetric-powers}(1). If $n!$ is invertible in $R$, it follows that every product is a linear
+combination of elements $z^I$, and the products generate $S^I(M)$.
+
+(4) The map $g$ is multilinear. For $\rho\in\mathfrak{S}_n$ we have
+$\prod_ie^*_{\sigma(i)}(x_{\rho(i)})=\prod_ie^*_{\sigma\rho^{-1}(i)}(x_i)$, and $\sigma\mapsto\sigma\rho^{-1}$ is a bijection of
+$\mathfrak{S}_n$. So $g$ is symmetric. We have $\prod_ie_{\sigma(i)}^*(e_i)=0$ unless $\sigma$ is the identity, so $g(e_1,\dots,e_n)=a$. For
+$y\in R^n$ all summands of $g(y,\dots,y)$ are equal, and $g(y,\dots,y)=n!\,a\prod_{i=1}^ne_i^*(y)=0$.
+\end{proof}
+
+By (2) and~(4) the symmetric multilinear maps $M^n\to R$ are determined by their diagonals for all modules $M$ if and only if $n!$ is no
+zero divisor in $R$. For $n=2$ and $y=0$ the formula in (1) is $d(x_1+x_2)-d(x_1)-d(x_2)=f(x_1,x_2)+f(x_2,x_1)$, which gives the polar form
+of a quadratic form in Proposition~\ref{prop:quadratic-and-bilinear-forms}(1). If $2$ is invertible in $R$, the choice
+$y=-\frac12\sum_{i\in I}x_i$ turns the arguments $y+x_A$ into the elements $\frac12\sum_{i\in I}\varepsilon_ix_i$ with
+$\varepsilon_i\in\{1,-1\}$. If $n!$ is invertible as well and $f$ is symmetric, this is the formula of
+Proposition~\ref{prop:multilinear-polarization}, which also has the estimates for normed spaces.
+
+\subsection{Homogeneous polynomials and symmetric forms}\label{sec:homogeneous-polynomials-and-symmetric-forms}
+
+Homogeneous polynomials on a module can be defined as the functions that are given by homogeneous polynomials in the coordinates. Over a
+finite ring such a function need not determine the polynomial. The symmetric algebra of the dual module keeps the polynomials, and it needs
+no choice of a basis.
+
+\begin{proposition}[Symmetric powers of the dual module]\label{prop:symmetric-powers-of-the-dual-module}
+\uses{def:symmetric-algebra, def:symmetric-power, def:dual-module, prop:dual-basis, prop:polarisation-over-commutative-rings}
+\source{\cite[Chapter~VI, Section~8, pp.~288--289, with Proposition~6.28, p.~289]{Knapp2016a} (item (1), and item (2) for infinite fields);
+  \cite[Theorem~1, p.~2]{MercierRolland1998} (it implies item (2) for finite fields and $r\geq2$, and the second sentence of item (3));
+  \cite[Chapter~VI, Corollary~6.27(b) with its proof, pp.~287--288]{Knapp2016a} (the map $\Phi$ with
+  values in the dual of $S^n(M)$, and its bijectivity in item (4), for fields of characteristic $0$);
+  \cite[Theorem~3.4, p.~10]{DrapalVojtechovsky2009} (the values of $\Phi$ on the monomials in item (4), in the form of the
+  inverse map, for fields whose characteristic is $0$ or greater than $n$)}
+Let $M$ be a module with a finite basis $(e_1,\dots,e_r)$, where $r\in\mathbb{N}$, let $(e_1^*,\dots,e_r^*)$ be the dual basis of $M^*$, and
+let $n\in\mathbb{N}$. Let $S^n(M^*)$ be the module of the elements of degree $n$ of the symmetric algebra $S(M^*)$.
+\begin{enumerate}
+\item There is exactly one homomorphism of algebras $\varepsilon$ from $S(M^*)$ to the algebra of all functions $M\to R$, with the pointwise
+  operations, such that $\varepsilon(\varphi)=\varphi$ for all $\varphi\in M^*$. There is exactly one isomorphism of algebras
+  $S(M^*)\to R[X_1,\dots,X_r]$ with $e_k^*\mapsto X_k$ for all $k$. It maps $S^n(M^*)$ onto the module of the homogeneous polynomials of
+  degree $n$. If it takes $P$ to the polynomial $F$, then
+  \[
+  \varepsilon(P)(t_1e_1+\dots+t_re_r)=F(t_1,\dots,t_r)\qquad(t_1,\dots,t_r\in R).
+  \]
+\item Let $R$ be an integral domain. If $R$ is infinite, then $\varepsilon$ is injective. If $R$ has at least $n$ elements, then the
+  restriction of $\varepsilon$ to $S^n(M^*)$ is injective.
+\item If $R\neq0$ is finite and $r\geq1$, then $\varepsilon$ is not injective. If $R$ is a finite field with $q$ elements and $r\geq2$, then
+  the restriction of $\varepsilon$ to $S^n(M^*)$ is injective if and only if $n\leq q$.
+\item There is exactly one linear map $\Phi\colon S^n(M^*)\to\operatorname{Mult}_{\mathrm{s}}(M^n;R)$ such that
+  \[
+  \Phi(\varphi_1\cdots\varphi_n)(x_1,\dots,x_n)=\sum_{\sigma\in\mathfrak{S}_n}\,\prod_{i=1}^n\varphi_{\sigma(i)}(x_i)
+  \qquad(\varphi_i\in M^*,\ x_i\in M),
+  \]
+  where $\mathfrak{S}_n$ is the group of the permutations of $\{1,\dots,n\}$. The diagonal of the form $\Phi(P)$, that is, the function
+  $x\mapsto\Phi(P)(x,\dots,x)$, is $n!\,\varepsilon(P)$. For $\alpha\in\mathbb{N}^r$ with $\alpha_1+\dots+\alpha_r=n$ there is exactly one
+  symmetric multilinear form $g_\alpha$ on $M^n$ such that $g_\alpha(e_{p(1)},\dots,e_{p(n)})$ is $1$ if the map
+  $p\colon\{1,\dots,n\}\to\{1,\dots,r\}$ takes every value $k$ exactly $\alpha_k$ times, and $0$ otherwise. The forms $g_\alpha$ are a basis
+  of $\operatorname{Mult}_{\mathrm{s}}(M^n;R)$, and
+  \[
+  \Phi\bigl((e_1^*)^{\alpha_1}\cdots(e_r^*)^{\alpha_r}\bigr)=\alpha_1!\cdots\alpha_r!\,g_\alpha .
+  \]
+  If $r\geq1$, then $\Phi$ is bijective if and only if $n!$ is invertible in $R$. In this case the restriction of $\varepsilon$ to
+  $S^n(M^*)$ is injective, and for every $P\in S^n(M^*)$ the form $\frac1{n!}\Phi(P)$ is the only symmetric multilinear form on $M^n$ with
+  the diagonal $\varepsilon(P)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:symmetric-algebra-universal-property, thm:symmetric-algebra-of-free-module, lem:polynomial-vanishing-grid, thm:finite-field-order,
+  thm:universal-property-of-symmetric-powers, prop:symmetric-powers-of-quotients-and-free-modules,
+  prop:polarisation-over-commutative-rings, prop:dual-basis}
+\source{\cite[Section~33.12, p.~1225]{GallierQuaintance2026} (the values of $\Phi$ on the monomials in item (4), for fields of
+  characteristic $0$)}
+(1) The algebra of all functions $M\to R$ is commutative, so $\varepsilon$ exists and is unique by
+Theorem~\ref{thm:symmetric-algebra-universal-property}(1). The isomorphism is the one of Theorem~\ref{thm:symmetric-algebra-of-free-module}
+for the module $M^*$ and its basis $(e_1^*,\dots,e_r^*)$. It is unique, because the elements $e_k^*$ generate the algebra $S(M^*)$. For
+fixed $t_1,\dots,t_r$ both sides of the equation are values at $P$ of homomorphisms of algebras $S(M^*)\to R$, and both take $e_k^*$ to
+$t_k$. So they are equal.
+
+(2) By (1) we have to consider polynomials $F\in R[X_1,\dots,X_r]$ with $F(t)=0$ for all $t\in R^r$. If $R$ is infinite, then there are
+finite subsets of $R$ with more elements than the degree of $F$ in each variable, so $F=0$ by Lemma~\ref{lem:polynomial-vanishing-grid}.
+
+Let $R$ have at least $n$ elements, and let $F$ be homogeneous of degree $n$. We show that $F=0$ by induction on $r$. If $r=0$, then $F$ is
+a constant, and it is equal to its value $0$. Let $r\geq1$, and let
+\[
+F=\sum_{i=0}^nF_iX_r^i,
+\]
+where $F_i\in R[X_1,\dots,X_{r-1}]$ is homogeneous of degree $n-i$. Then $F_n$ is a constant, and $F_n=F(0,\dots,0,1)=0$. So for every
+$t\in R^{r-1}$ the polynomial $\sum_{i<n}F_i(t)X_r^i$ in one variable has a degree less than $n$, or it is $0$, and it vanishes at all
+elements of $R$. Since $R$ has at least $n$ elements, this polynomial is $0$ by Lemma~\ref{lem:polynomial-vanishing-grid}. So $F_i(t)=0$ for
+all $i<n$ and all $t\in R^{r-1}$. By the induction hypothesis for the degrees $n-i\leq n$ we get $F_i=0$ for all $i<n$, and $F=0$.
+
+(3) Let $R\neq0$ be finite and $r\geq1$. The polynomial $\prod_{a\in R}(X_1-a)$ is not $0$, because its leading coefficient is $1$, and it
+has the value $0$ at every element of $R^r$. So $\varepsilon$ is not injective. Let $R$ be a field with $q$ elements and $r\geq2$. If
+$n\leq q$, the restriction is injective by (2). If $n\geq q+1$, let
+\[
+F=X_1^{n-q-1}(X_1^qX_2-X_1X_2^q)=X_1^{n-1}X_2-X_1^{n-q}X_2^q .
+\]
+The two monomials are different, because $q\geq2$. So $F\neq0$, and $F$ is homogeneous of degree $n$. Since $a^q=a$ for all $a\in R$ by
+Theorem~\ref{thm:finite-field-order}(2), all values of $F$ are $0$.
+
+(4) For $\varphi\in(M^*)^n$ and $x\in M^n$ let $G(\varphi,x)=\sum_{\sigma\in\mathfrak{S}_n}\prod_{i=1}^n\varphi_{\sigma(i)}(x_i)$. This is
+linear in every $\varphi_i$ and in every $x_i$. Since $\sigma\mapsto\rho\sigma$ is a bijection of $\mathfrak{S}_n$ for every
+$\rho\in\mathfrak{S}_n$, the value does not change if $\varphi_1,\dots,\varphi_n$ are permuted. Since
+$\prod_i\varphi_{\sigma(i)}(x_{\rho(i)})=\prod_i\varphi_{\sigma\rho^{-1}(i)}(x_i)$, it does not change either if $x_1,\dots,x_n$ are
+permuted. So $\varphi\mapsto G(\varphi,\cdot)$ is a symmetric multilinear map from $(M^*)^n$ to $\operatorname{Mult}_{\mathrm{s}}(M^n;R)$,
+and Theorem~\ref{thm:universal-property-of-symmetric-powers}(2) and~(3) give the linear map $\Phi$, which is unique. If all $x_i$ are equal
+to $x$, then $G(\varphi,x)=n!\,\varphi_1(x)\cdots\varphi_n(x)=n!\,\varepsilon(\varphi_1\cdots\varphi_n)(x)$. Both $n!\,\varepsilon(P)$ and
+the diagonal of $\Phi(P)$ are linear in $P$, so they are equal for all $P$.
+
+By Theorem~\ref{thm:universal-property-of-symmetric-powers}(2) and~(3) the module $\operatorname{Mult}_{\mathrm{s}}(M^n;R)$ is isomorphic to
+the dual module of $S^n(M)$. By Proposition~\ref{prop:symmetric-powers-of-quotients-and-free-modules}(4) the module $S^n(M)$ has the finite
+basis of the monomials $e^\alpha=e_1^{\alpha_1}\cdots e_r^{\alpha_r}$ with $|\alpha|=n$, and $e_{p(1)}\cdots e_{p(n)}=e^\alpha$ if and only
+if $p$ has the type $\alpha$. So the forms $g_\alpha$ exist and are unique, and they correspond to the dual basis of $(e^\alpha)$. By
+Proposition~\ref{prop:dual-basis}(3) they are a basis.
+
+Let $w\colon\{1,\dots,n\}\to\{1,\dots,r\}$ be a map of the type $\alpha$. For a map $p\colon\{1,\dots,n\}\to\{1,\dots,r\}$ the value of
+$\Phi(e_{w(1)}^*\cdots e_{w(n)}^*)$ at $(e_{p(1)},\dots,e_{p(n)})$ is the number of the permutations $\sigma$ with $w\circ\sigma=p$. If $p$
+does not have the type $\alpha$, there is none. If $p$ has the type $\alpha$, a permutation $\sigma$ satisfies $w\circ\sigma=p$ if and only
+if it maps $p^{-1}(k)$ onto $w^{-1}(k)$ for every $k$, and there are $\alpha_1!\cdots\alpha_r!$ such permutations. This is the formula for
+$\Phi$ on the monomials, which are a basis of $S^n(M^*)$ by Proposition~\ref{prop:symmetric-powers-of-quotients-and-free-modules}(4). So
+$\Phi$ is bijective if and only if all integers $\alpha_1!\cdots\alpha_r!$ with $|\alpha|=n$ are invertible in $R$. They divide $n!$, and if
+$r\geq1$, then $n!$ is one of them, for $\alpha=(n,0,\dots,0)$. Let $n!$ be invertible in $R$. The diagonal of $\frac1{n!}\Phi(P)$ is
+$\varepsilon(P)$, and there is no other symmetric multilinear form with this diagonal by
+Proposition~\ref{prop:polarisation-over-commutative-rings}(2). If $\varepsilon(P)=0$, it follows that $\Phi(P)=0$, and $P=0$ because $\Phi$
+is injective.
+\end{proof}
+
+For $n=2$ the image of $S^2(M^*)$ under $\varepsilon$ is the module of the quadratic forms on $M$, and the restriction of $\varepsilon$ to
+$S^2(M^*)$ is injective over every ring $R$, by Proposition~\ref{prop:quadratic-and-bilinear-forms}(2). In higher degrees the condition in
+(2) that $R$ is an integral domain cannot be omitted. If $R$ is the product of infinitely many copies of the field with two elements, then
+$a^2=a$ for all $a\in R$, and the homogeneous polynomial $X_1^2X_2-X_1X_2^2$ has only the value $0$. The condition $r\geq2$ in (3) is needed
+as well: for $r=1$ the polynomial $aX_1^n$ has the value $a$ at $1$, so the restriction of $\varepsilon$ to $S^n(M^*)$ is injective for
+every ring $R$. The element $\Phi(\varphi_1\cdots\varphi_n)(x_1,\dots,x_n)$ of $R$ is the permanent of the matrix with the entries
+$\varphi_i(x_k)$. For exterior powers the determinant takes its place, and for every module $M$ with a finite basis and every commutative
+ring it gives an isomorphism from $\Lambda^n(M^*)$ to $\Lambda^n(M)^*$ (Proposition~\ref{prop:exterior-power-duality}).
+
+\history
+
+The construction of the symmetric powers as quotients of the tensor powers, with their universal property and the basis of monomials, is
+given for vector spaces by Knapp~\cite[Chapter~VI, Section~8, pp.~284--287]{Knapp2016a} and by Gallier and Quaintance~\cite[Sections~33.10
+and~33.11, pp.~1216--1223]{GallierQuaintance2026}, who also compare them with the parts of the symmetric algebra~\cite[Section~33.13,
+pp.~1227--1228]{GallierQuaintance2026}. Over commutative rings the universal property is given as a diagram by Lombardi and
+Quitt\'e~\cite[Chapter~IV, Section~4, p.~194]{LombardiQuitte2024}. They describe the symmetric powers of a finitely presented module by
+generators and relations~\cite[Chapter~IV, Proposition~4.9(2), p.~194]{LombardiQuitte2024}. They prove the exact sequence for the exterior
+powers of a quotient module in outline, and they say that the result holds for symmetric powers too~\cite[Chapter~IV, Remark,
+p.~195]{LombardiQuitte2024}. The Stacks Project defines the symmetric powers over commutative rings as the parts of the symmetric
+algebra~\cite[Tag~00DM]{StacksProject}. It states, without complete proofs, that the symmetric powers of a free module are free, that there
+is an exact sequence for a quotient module, and that the symmetric powers of degree at least $2$ are the quotients of the tensor powers by
+the differences of tensors with two factors exchanged~\cite[Tags~00DN, 00DO, and~00DP]{StacksProject}.
+
+Roby~\cite[p.~252]{Roby1963} defines the symmetric tensors of a module over a commutative ring. He compares them with the symmetric algebra
+and with the algebra of divided powers, and he shows that every element of degree $n$ is multiplied by $n!$ when it is taken through the
+three modules once~\cite[Section~6, pp.~255--256, with Proposition~III.3]{Roby1963}. His maps are bijective if the ring contains a field of
+characteristic $0$. He also proves that the sums $m_\alpha$ form a basis of the module of the symmetric tensors of a free
+module~\cite[Proposition~IV.5, pp.~272--273]{Roby1963}. Lundkvist~\cite[Definition~1.1, p.~2, and Proof of Proposition~2.4,
+p.~5]{Lundkvist2008} uses the same module and basis. He gives examples in which the map from the divided powers to the symmetric tensors is
+not injective or not surjective. For vector spaces over fields of characteristic $0$ the symmetrisation is given by
+Knapp~\cite[Proposition~6.29, p.~290]{Knapp2016a} and by Gallier and Quaintance~\cite[pp.~1226--1227]{GallierQuaintance2026}.
+Conrad~\cite[p.~24]{ConradTensorProductsII} treats symmetric tensors in vector spaces.
+
+Mazur and Orlicz~\cite[pp.~51--52]{MazurOrlicz1934} study maps $U(x)=U^*(x,\dots,x)$ between real vector spaces, where $U^*$ is additive in
+each of its $k$ variables. They show that a symmetric $U^*$ is determined by $U$, and they write $U^*$ as $1/k!$ times an iterated
+difference of $U$ at $0$~\cite[Statement~8, p.~62, and formula~(22), p.~63]{MazurOrlicz1934}. Thomas~\cite[Theorem~1, p.~2]{Thomas2014}
+proves the formula for vector spaces over a field of characteristic $0$, and the formula with the factor $n!$ on the other side for every
+field~\cite[Formula~(3), p.~2, and p.~3]{Thomas2014}. Bochnak and Siciak~\cite[Theorem~A, pp.~60--61]{BochnakSiciak1971} prove the formula
+with an arbitrary base point $y$ for real and complex vector spaces, as a known theorem of Mazur and Orlicz. Koornwinder did not find this
+form in the paper of Mazur and Orlicz~\cite[Appendix, p.~6]{Thomas2014}. It follows from the formula at $0$ and from their statement that
+the differences of $U$ of the order $k+1$ are $0$~\cite[Statement~2, p.~53]{MazurOrlicz1934}. The choice of $y$ that gives the signs
+$\varepsilon_i$ is in the same appendix. Drápal and Vojtěchovský~\cite[Proposition~3.3, p.~9]{DrapalVojtechovsky2009} treat symmetric forms
+over fields whose characteristic is $0$ or greater than $n$, and they write the polynomial of such a form in coordinates~\cite[Theorem~3.4,
+p.~10]{DrapalVojtechovsky2009}.
+
+Knapp~\cite[pp.~288--289, and Proposition~6.28, p.~289]{Knapp2016a} defines the algebra of the polynomials on a finite-dimensional vector
+space as the symmetric algebra of the dual space. He shows that a polynomial is determined by its function if the field is infinite. For a
+finite field with $q$ elements, Mercier and Rolland~\cite[Theorem~1 with its proof, pp.~2--6]{MercierRolland1998} prove that the homogeneous
+polynomials that vanish at all points generate the same ideal as the polynomials $X_i^qX_j-X_iX_j^q$ with $i<j$. According to
+them~\cite[p.~2]{MercierRolland1998}, this is stated in a lemma of Bayer-Fluckiger and Serre of 1994. The polynomials $X_i^qX_j-X_iX_j^q$
+have the degree $q+1$, which gives the second sentence of item (3) of Proposition~\ref{prop:symmetric-powers-of-the-dual-module}. For fields
+of characteristic $0$ the pairing by permanents is given by Knapp~\cite[Corollary~6.27(b), p.~287]{Knapp2016a} and by Gallier and
+Quaintance~\cite[Section~33.12, pp.~1223--1226]{GallierQuaintance2026}. The latter add that the isomorphism holds for finitely generated
+projective modules over commutative $\mathbb{Q}$-algebras, with a reference to Bourbaki. The work of Gallier and Quaintance is a manuscript,
+and the text of Conrad is a set of lecture notes; neither has been refereed.
+
+% formalisation-note
+Mathlib defines the symmetric power in \nolinkurl{Mathlib/LinearAlgebra/TensorPower/Symmetric.lean} by Kenny Lau, for every type of indices
+and over commutative semirings, as the quotient of the tensor power by the additive congruence relation that is generated by the permuted
+pure tensors. This file has the symmetry of the products and shows that they generate the module. The universal property is in the library
+Tau Ceti, in \nolinkurl{TauCeti/LinearAlgebra/SymmetricPower/Lift.lean} and \nolinkurl{TauCeti/LinearAlgebra/SymmetricPower/Basic.lean}. The
+second file also has the induced maps, the symmetrisation $s$ with values in the tensor power, and the equation $\pi\circ s=n!$. The basis
+and the rank are in \nolinkurl{TauCeti/LinearAlgebra/SymmetricPower/Basis.lean}, and the comparison with the symmetric algebra is in
+\nolinkurl{TauCeti/LinearAlgebra/SymmetricPower/Algebra.lean}. In the file on the basis the monomials are indexed by multisets, and the rank
+is a natural number, which is $0$ if $M$ has infinite rank and $n\geq1$. The kernel for a surjective map is in
+\nolinkurl{TauCeti/LinearAlgebra/SymmetricAlgebra/Functoriality.lean}, as an ideal of the symmetric algebra and not for one degree, and the
+parts of degree $n$ of the symmetric algebra of a free module and of the polynomial ring are compared in
+\nolinkurl{TauCeti/LinearAlgebra/SymmetricAlgebra/BasisComparison.lean}. The symmetric tensors in the tensor power with $n$ factors are a
+submodule in \nolinkurl{TauCeti/LinearAlgebra/TensorPower/Symmetric.lean}.
+That $s$ is an isomorphism onto the symmetric tensors if $n!$ is invertible is in
+\nolinkurl{TauCeti/RepresentationTheory/Symmetric/TensorAction/Invariants.lean}, where they are the invariants of the permutations of the
+factors. The formula in Proposition~\ref{prop:polarisation-over-commutative-rings}(1) for $y=0$ is in
+\nolinkurl{TauCeti/LinearAlgebra/Multilinear/Polarization.lean}, for modules over any ring, together with a form of item~(2) for values in a
+module without additive torsion. That the powers of the elements of $M$ generate the part of degree $n$ of the symmetric algebra if $n!$ is
+invertible is in \nolinkurl{TauCeti/LinearAlgebra/SymmetricAlgebra/Powers.lean} (by Codex), and the values of the elements of $S(M^*)$ at
+the points of $M$ are expressed in coordinates in \nolinkurl{TauCeti/LinearAlgebra/SymmetricAlgebra/Evaluation.lean}. All the other files
+of Tau Ceti that are named here are by the Tau Ceti contributors. Mathlib shows that
+a polynomial over an infinite integral domain and a homogeneous polynomial of degree $n$ over an integral domain with at least $n$ elements
+are determined by their values, in \nolinkurl{Mathlib/Algebra/MvPolynomial/Funext.lean} by Johan Commelin and
+\nolinkurl{Mathlib/RingTheory/MvPolynomial/Homogeneous.lean} by Johan Commelin and Eric Wieser, for any set of variables. The isomorphism of
+the symmetric algebra of a free module with a polynomial ring is in \nolinkurl{Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean} by Raphael
+Douglas Giles, Zhixuan Dai, Zhenyan Fu, Yiming Fu, Jingting Wang, and Eric Wieser. The values $\varepsilon(P)(m)$ are those of the lift of
+the evaluation $M^*\to R$ at $m$ to the symmetric algebra; the map $\varepsilon$ into the algebra of functions was found neither in Mathlib
+nor in Tau Ceti. The same holds for the basis $(m_\alpha)$ in Theorem~\ref{thm:symmetrisation-and-symmetric-tensors}, for the
+decomposition $TS^I(M)\oplus C$ there with $n\geq3$, for item~(5) there, for the formula in
+Proposition~\ref{prop:polarisation-over-commutative-rings}(1) with $y\neq0$, for item~(4) there, and for the map $\Phi$. The decomposition
+for $n=2$ is in \nolinkurl{TauCeti/LinearAlgebra/TensorProduct/Symmetric.lean}, with the antisymmetric tensors in place of $C$.

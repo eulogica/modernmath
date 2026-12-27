@@ -226,8 +226,13 @@ stem	primary	secondary	note
 15-linear-algebra/08-tensor-products-of-algebras	15A69	16S10 13B02	algebras given by universal properties (16S10); extension of scalars (13B02)
 15-linear-algebra/16-vanishing-of-tensors	15A69	13C11 18A30	flat modules (13C11); direct limits (18A30)
 15-linear-algebra/17-linearly-disjoint-submodules	15A69	12F05 16S99	algebraic field extensions (12F05); subalgebras (16S99)
+15-linear-algebra/18-tensor-products-of-families	15A69	15A72 16D10	tensor algebra (15A72); general module theory (16D10)
 15-linear-algebra/09-tensor-and-symmetric-algebras	15A78	15A69 16S10	tensor powers (15A69); free algebras (16S10)
+15-linear-algebra/20-symmetric-powers	15A72	15A69 13A50	multilinear algebra (15A69); invariants of group actions (13A50)
 15-linear-algebra/10-exterior-algebra	15A75	15A15 15A69	determinants and minors (15A15); alternating maps (15A69)
+15-linear-algebra/19-products-of-alternating-maps	15A75	15A69	multilinear algebra (15A69)
+15-linear-algebra/21-rays-and-orientations	15A75	15A03 15A15	bases (15A03); determinants (15A15)
+15-linear-algebra/22-volume-forms-and-the-hodge-star	15A75	15A63 15A69	inner products (15A63); multilinear algebra (15A69)
 15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
 16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03	noetherian rings (16P40); bases and rank (15A03)
@@ -246,6 +251,7 @@ stem	primary	secondary	note
 16-associative-rings/12-hopkins-levitzki	16P20	16P40 16N20	
 16-associative-rings/13-goldie	16P60	16U20	
 16-associative-rings/14-maschke	16S34	16D60	
+16-associative-rings/30-free-algebras-and-free-products	16S10	16S15 08B25	normal forms (16S15); free products of algebras (08B25)
 16-associative-rings/15-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
 16-associative-rings/24-coalgebras	16T15		coalgebra maps, tensor products, and quotients
 16-associative-rings/25-bialgebras	16T10		bialgebra structures, maps, and constructions
