@@ -18,8 +18,8 @@ of the circle ({prf:ref}`cor-irrational-rotations-are-uniquely-ergodic`), with t
 ({prf:ref}`thm-equidistribution-of-multiples` and {prf:ref}`cor-equidistribution-in-arcs`); and Furstenberg's theorem that a group extension
 of a uniquely ergodic map is uniquely ergodic if the product of the invariant measure and the Haar measure is ergodic for it
 ({prf:ref}`thm-furstenberg-group-extensions`), with the unique ergodicity of the maps $(u,v)\mapsto(u+a,v+bu+s)$ of the torus for an element
-$a$ of infinite order and an integer $b\neq0$ ({prf:ref}`thm-uniquely-ergodic-maps-of-the-torus`) and the equidistribution of the numbers
-$k^2\alpha+k\beta+\gamma$ for irrational $\alpha$ ({prf:ref}`thm-equidistribution-of-squares`).
+$a$ of infinite order, an integer $b\neq0$, and every $s\in\mathbb{T}$ ({prf:ref}`thm-uniquely-ergodic-maps-of-the-torus`) and the
+equidistribution of the numbers $k^2\alpha+k\beta+\gamma$ for irrational $\alpha$ ({prf:ref}`thm-equidistribution-of-squares`).
 
 It also contains the definition of uniquely ergodic, minimal, and strictly ergodic maps ({prf:ref}`def-uniquely-ergodic-map`); the
 ergodicity of the unique invariant measure ({prf:ref}`prop-unique-invariant-measure-is-ergodic`); and, for continuous maps of compact
@@ -399,8 +399,9 @@ the functions $e_n$, and so it vanishes for almost every $v$. By Tonelli's theor
 $\lambda\otimes\lambda$.
 :::
 
-For $b=0$ and $s=a$ the map is not uniquely ergodic ({prf:ref}`ex-uniquely-ergodic-maps`(4)). The orbits of the map with $b=2$ and $s=a$
-contain the values of the quadratic polynomials with an irrational leading coefficient.
+For $b=0$ and $s=a$ the map is not uniquely ergodic ({prf:ref}`ex-uniquely-ergodic-maps`(4)). If $a=\pi(\alpha)$ for a real number $\alpha$,
+then the second coordinates of the orbits of the map with $b=2$ and $s=a$ are the classes modulo one of the values of the quadratic
+polynomials with the leading coefficient $\alpha$ at the natural numbers.
 
 :::{prf:theorem} Equidistribution of quadratic polynomials
 :label: thm-equidistribution-of-squares
@@ -486,11 +487,13 @@ A note of Weyl of 1914 gave the proof with trigonometric sums: a sequence $\alph
 modulo one if the sums $\sum_{h=1}^ne^{2\pi im\alpha_h}$ are $o(n)$ for every integer $m\neq0$ (pp. 235–236 of {cite}`Weyl1914`). The note
 also estimates the sums for a real polynomial with an irrational leading coefficient, uniformly in the other coefficients (Satz 1 with its
 supplement, p. 237 of {cite}`Weyl1914`); for quadratic polynomials this gives the uniformity in {prf:ref}`thm-equidistribution-of-squares`.
-It says that Hardy and Littlewood had announced the uniform distribution of the numbers $k^q\alpha$ in 1912, and in an addition that they
-had proved the estimate completely (pp. 237 and 244 of {cite}`Weyl1914`). The paper of 1916 is the full account: the condition on the sums
-is also necessary, and the estimate holds if any coefficient other than the constant term is irrational (p. 315, and Satz 9 with its
-supplement, p. 326 of {cite}`Weyl1916`). A proof for polynomials of degree two is, according to this paper, in an article of Hardy and
-Littlewood of 1914 {cite:p}`HardyLittlewood1914`, which we have not seen (p. 326 of {cite}`Weyl1916`).
+It remarks that the estimate stays valid if the leading coefficient is rational and another one, different from the constant term, is
+irrational (p. 237, note 3 of {cite}`Weyl1914`). It also says that Hardy and Littlewood had announced the uniform distribution of the
+numbers $k^q\alpha$ in 1912, and in an addition that they had proved the estimate completely (pp. 237 and 244 of {cite}`Weyl1914`). The
+paper of 1916 is the full account: the condition on the sums is also necessary (p. 315 of {cite}`Weyl1916`), and the estimate is stated for
+all these polynomials, uniformly in the coefficients of lower degree than the highest irrational one (Satz 9 with its supplement, p. 326 of
+{cite}`Weyl1916`). A proof for polynomials of degree two is, according to this paper, in an article of Hardy and Littlewood of 1914
+{cite:p}`HardyLittlewood1914`, which we have not seen (p. 326 of {cite}`Weyl1916`).
 
 The case of a single invariant measure was isolated by Kryloff and Bogoliouboff in their memoir of 1937. They speak of the strictly ergodic
 case if a flow on a compact metric space has only one normalised invariant measure. They prove that the time averages of every continuous

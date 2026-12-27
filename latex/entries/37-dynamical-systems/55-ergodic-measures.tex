@@ -18,9 +18,9 @@ mixture of the ergodic ones for exactly one probability measure on their set (Th
 It also contains the ergodic probability measures for which some point has positive measure
 (Proposition~\ref{prop:ergodic-measures-with-atoms}); ergodic measures for which a given continuous function on a compact Hausdorff space
 has the largest integral (Corollary~\ref{cor:maximising-ergodic-measures}); generic points
-(Definition~\ref{def:generic-point-of-an-invariant-measure}) and the theorem that an invariant probability measure on a separable metrizable
-space is ergodic if and only if almost every point is generic for it (Theorem~\ref{thm:generic-points-of-ergodic-measures}); the theorem
-that the invariant probability measures of a continuous map of a compact metrizable space form a Choquet simplex
+(Definition~\ref{def:generic-point-for-a-measure}) and the theorem that an invariant probability measure on a separable metrizable space is
+ergodic if and only if almost every point is generic for it (Theorem~\ref{thm:generic-points-of-ergodic-measures}); the theorem that the
+invariant probability measures of a continuous map of a compact metrizable space form a Choquet simplex
 (Corollary~\ref{cor:simplex-of-invariant-measures}); and an example of a map whose ergodic measures do not form a closed set
 (Example~\ref{ex:rotations-by-varying-angles}). Two different ergodic probability measures of a map are mutually singular; this is
 Corollary~\ref{cor:ergodic-measures-are-mutually-singular}.
@@ -148,7 +148,7 @@ Theorem~\ref{thm:existence-of-ergodic-measures}(1).
 
 On a separable metrizable space an ergodic measure can be recovered from the orbit of a single point, and almost every point will do.
 
-\begin{definition}[Generic points]\label{def:generic-point-of-an-invariant-measure}
+\begin{definition}[Generic points]\label{def:generic-point-for-a-measure}
 \uses{def:invariant-probability-measures, def:weak-topology-on-measures}
 Let $X$ be a topological space, let $T\colon X\to X$ be measurable for the Borel sets, and let $\mu$ be a Borel probability measure on $X$.
 A point $x\in X$ is \emph{generic} for $\mu$ and $T$ if the empirical measures $A_n^{*}\delta_x$ converge weakly to $\mu$ as $n\to\infty$,
@@ -159,8 +159,8 @@ The two conditions are the same because $\int f\,d(A_n^{*}\delta_x)=A_nf(x)$ (Pr
 metrizable space a point is generic for at most one measure (Theorem~\ref{thm:weak-limits-unique}).
 
 \begin{theorem}[Generic points of ergodic measures]\label{thm:generic-points-of-ergodic-measures}
-\uses{def:generic-point-of-an-invariant-measure, def:ergodic-map, def:invariant-probability-measures, def:almost-everywhere,
-  def:metrizable-space, def:separable}
+\uses{def:generic-point-for-a-measure, def:ergodic-map, def:invariant-probability-measures, def:almost-everywhere, def:metrizable-space,
+  def:separable}
 Let $X$ be a separable metrizable space, let $T\colon X\to X$ be measurable for the Borel sets, and let $\mu\in\mathcal{P}_T(X)$. Then $\mu$
 is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic for $\mu$.
 \end{theorem}
@@ -168,7 +168,7 @@ is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic
 \begin{proof}
 \uses{cor:frequency-of-visits, thm:pi-system-weak-convergence, prop:orbit-averages-of-measures, thm:separable-metric-spaces,
   prop:negligible-sets, thm:birkhoff-ergodic-theorem, def:conditional-expectation-random-variable,
-  thm:measures-determined-by-continuous-functions, thm:ergodicity-and-invariant-sets, def:generic-point-of-an-invariant-measure,
+  thm:measures-determined-by-continuous-functions, thm:ergodicity-and-invariant-sets, def:generic-point-for-a-measure,
   prop:integrals-for-derived-measures}
 Let $\mu$ be ergodic. The space $X$ has a countable base (Theorem~\ref{thm:separable-metric-spaces}), and the finite intersections of its
 members form a countable base $\mathcal{S}$ that is a $\pi$-system. By Corollary~\ref{cor:frequency-of-visits} we have

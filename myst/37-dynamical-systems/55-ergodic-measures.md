@@ -18,8 +18,8 @@ the ergodic ones for exactly one probability measure on their set ({prf:ref}`thm
 
 It also contains the ergodic probability measures for which some point has positive measure ({prf:ref}`prop-ergodic-measures-with-atoms`);
 ergodic measures for which a given continuous function on a compact Hausdorff space has the largest integral
-({prf:ref}`cor-maximising-ergodic-measures`); generic points ({prf:ref}`def-generic-point-of-an-invariant-measure`) and the theorem that an
-invariant probability measure on a separable metrizable space is ergodic if and only if almost every point is generic for it
+({prf:ref}`cor-maximising-ergodic-measures`); generic points ({prf:ref}`def-generic-point-for-a-measure`) and the theorem that an invariant
+probability measure on a separable metrizable space is ergodic if and only if almost every point is generic for it
 ({prf:ref}`thm-generic-points-of-ergodic-measures`); the theorem that the invariant probability measures of a continuous map of a compact
 metrizable space form a Choquet simplex ({prf:ref}`cor-simplex-of-invariant-measures`); and an example of a map whose ergodic measures do
 not form a closed set ({prf:ref}`ex-rotations-by-varying-angles`). Two different ergodic probability measures of a map are mutually
@@ -141,7 +141,7 @@ and $\nu_1=\nu_2=\mu$. Hence $\mu$ is an extreme point of $\mathcal{P}^{\mathrm{
 On a separable metrizable space an ergodic measure can be recovered from the orbit of a single point, and almost every point will do.
 
 :::{prf:definition} Generic points
-:label: def-generic-point-of-an-invariant-measure
+:label: def-generic-point-for-a-measure
 
 Let $X$ be a topological space, let $T\colon X\to X$ be measurable for the Borel sets, and let $\mu$ be a Borel probability measure on $X$.
 A point $x\in X$ is *generic* for $\mu$ and $T$ if the empirical measures $A_n^{*}\delta_x$ converge weakly to $\mu$ as $n\to\infty$, that
