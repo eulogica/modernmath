@@ -1577,3 +1577,310 @@ thm:monoidal-coherence:
       equality gives the conclusion for structural maps with the same formal
       endpoints.
     checked: 2026-12-26
+
+def:short-complex:
+  - decl: [CategoryTheory.ShortComplex, CategoryTheory.ShortComplex.Hom, CategoryTheory.ShortComplex.opEquiv, CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.ShortExact]
+    match: definition
+    note: >-
+      Short complexes are defined in every category with zero morphisms. Exact
+      says that some homology data have zero homology, which in an abelian
+      category means that the image of f is the kernel of g. opEquiv is the
+      passage to the opposite short complexes, as an equivalence of
+      categories.
+    checked: 2026-12-27
+
+prop:generalised-elements:
+  - decl: [CategoryTheory.Preadditive.mono_iff_cancel_zero, CategoryTheory.epi_iff_surjective_up_to_refinements, CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements]
+    match: same
+    note: >-
+      The three declarations are the three parts. A generalised element is a
+      morphism x : A ⟶ X, and a refinement of it is π ≫ x for an epimorphism
+      π : A' ⟶ A. The first declaration holds in every preadditive category.
+    checked: 2026-12-27
+
+thm:two-descriptions-of-homology:
+  - decl: [CategoryTheory.ShortComplex.LeftHomologyData, CategoryTheory.ShortComplex.RightHomologyData, CategoryTheory.ShortComplex.leftRightHomologyComparison, CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison]
+    match: general
+    note: >-
+      The left homology is the cokernel of X₁ → ker g, and the right homology
+      is the kernel of coker f → X₃. The last declaration says that the
+      comparison morphism is an isomorphism if the short complex has homology.
+      In an abelian category every short complex has homology.
+    checked: 2026-12-27
+
+def:homology-of-a-short-complex:
+  - decl: [CategoryTheory.ShortComplex.HomologyData, CategoryTheory.ShortComplex.homology, CategoryTheory.ShortComplex.cycles, CategoryTheory.ShortComplex.opcycles, CategoryTheory.ShortComplex.homologyπ, CategoryTheory.ShortComplex.homologyι, CategoryTheory.ShortComplex.homology_π_ι, CategoryTheory.ShortComplex.homologyIsCokernel, CategoryTheory.ShortComplex.homologyIsKernel]
+    match: definition
+    note: >-
+      Mathlib defines the homology from chosen homology data, a left and a
+      right description with an isomorphism between them. The last three
+      declarations are the equation π ≫ ι = i ≫ p and the two descriptions of
+      H(S), as a cokernel and as a kernel. The class of x with gx = 0 is
+      liftCycles x ≫ homologyπ.
+    checked: 2026-12-27
+
+prop:homology-classes:
+  - decl: [CategoryTheory.ShortComplex.eq_liftCycles_homologyπ_up_to_refinements, CategoryTheory.ShortComplex.liftCycles_comp_homologyπ_eq_iff_up_to_refinements]
+    match: same
+    note: >-
+      The two declarations are part (1) and the second assertion of part (2).
+      The additivity of the class of x follows from the bilinearity of the
+      composition.
+    checked: 2026-12-27
+
+prop:homology-of-short-complexes-functor:
+  - decl: [CategoryTheory.ShortComplex.homologyMap, CategoryTheory.ShortComplex.homologyMap_id, CategoryTheory.ShortComplex.homologyMap_comp, CategoryTheory.ShortComplex.homologyMap_add, CategoryTheory.ShortComplex.homologyFunctor, CategoryTheory.ShortComplex.exact_iff_isZero_homology, CategoryTheory.ShortComplex.exact_iff_iCycles_pOpcycles_zero, CategoryTheory.ShortComplex.homologyOpIso, CategoryTheory.ShortComplex.exact_op_iff]
+    match: same
+    note: >-
+      The first five declarations are part (1), the next two part (2), and the
+      last two part (3). They hold in every preadditive category in which the
+      homology exists.
+    checked: 2026-12-27
+
+prop:epi-iso-mono-homology:
+  - decl: [CategoryTheory.ShortComplex.mono_homologyMap_iff_up_to_refinements, CategoryTheory.ShortComplex.epi_homologyMap_iff_up_to_refinements, CategoryTheory.ShortComplex.quasiIso_of_epi_of_isIso_of_mono, CategoryTheory.ShortComplex.exact_iff_of_epi_of_isIso_of_mono]
+    match: same
+    note: >-
+      The first two declarations are parts (1) and (2). The last two are part
+      (3), in every category with zero morphisms in which the homology exists.
+    checked: 2026-12-27
+
+thm:exact-functors-and-homology:
+  - decl: [CategoryTheory.Functor.PreservesHomology, CategoryTheory.ShortComplex.mapHomologyIso, CategoryTheory.ShortComplex.mapHomologyIso_hom_naturality, CategoryTheory.ShortComplex.exact_map_iff_of_faithful]
+    match: general
+    note: >-
+      PreservesHomology says that a functor preserves the kernels and the
+      cokernels of all morphisms, which holds for exact functors. The next two
+      declarations are part (1), and the last one is the assertion on exact
+      short complexes in part (2). The assertions on monomorphisms,
+      epimorphisms, and isomorphisms are not among these declarations.
+    checked: 2026-12-27
+
+def:splitting:
+  - decl: CategoryTheory.ShortComplex.Splitting
+    match: definition
+    note: >-
+      A Splitting is the data of r and s with the three equations, in every
+      preadditive category.
+    checked: 2026-12-27
+
+thm:splittings:
+  - decl: [CategoryTheory.ShortComplex.Splitting.shortExact, CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct, CategoryTheory.ShortComplex.Splitting.map, CategoryTheory.ShortComplex.Splitting.ofExactOfSection, CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction, CategoryTheory.ShortComplex.ShortExact.splittingOfInjective, CategoryTheory.ShortComplex.ShortExact.splittingOfProjective]
+    match: same
+    note: >-
+      The first two declarations are part (1), the third one part (2), the
+      next two part (3), and the last two part (4). In part (3) Mathlib
+      constructs the splitting from the section or from the retraction.
+    checked: 2026-12-27
+
+ex:short-complexes:
+  - decl: [CategoryTheory.ShortComplex.moduleCat_exact_iff, CategoryTheory.ShortComplex.ab_exact_iff, CategoryTheory.ShortComplex.moduleCatHomologyIso]
+    match: partial
+    note: >-
+      Part (1), for modules over a ring and for abelian groups. The other
+      parts are not linked.
+    checked: 2026-12-27
+
+prop:four-term-exact-sequences:
+  - decl: [CategoryTheory.ComposableArrows.Exact, CategoryTheory.ComposableArrows.Exact.cokerIsoKer]
+    match: same
+    note: >-
+      The declarations concern any four consecutive objects of an exact
+      sequence. The last assertion of the proposition is not among them.
+    checked: 2026-12-27
+
+thm:five-lemma:
+  - decl: [CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono, CategoryTheory.Abelian.epi_of_epi_of_epi_of_mono, CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono]
+    match: same
+    note: >-
+      The three declarations are the three parts. The first two concern
+      diagrams with four columns, since each part of the four lemma uses only
+      four of the five.
+    checked: 2026-12-27
+
+def:snake-diagram:
+  - decl: [CategoryTheory.ShortComplex.SnakeInput, CategoryTheory.ShortComplex.SnakeInput.Hom]
+    match: definition
+    note: >-
+      A SnakeInput consists of four rows. The second and the third row are the
+      rows of the snake diagram, and the first and the fourth one consist of
+      chosen kernels and cokernels of the vertical morphisms.
+    checked: 2026-12-27
+
+thm:snake-lemma:
+  - decl: [CategoryTheory.ShortComplex.SnakeInput.δ, CategoryTheory.ShortComplex.SnakeInput.δ_eq, CategoryTheory.ShortComplex.SnakeInput.snake_lemma, CategoryTheory.ShortComplex.SnakeInput.mono_L₀_f, CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g, CategoryTheory.ShortComplex.SnakeInput.mono_δ, CategoryTheory.ShortComplex.SnakeInput.epi_δ, CategoryTheory.ShortComplex.SnakeInput.isIso_δ]
+    match: same
+    note: >-
+      The first two declarations are part (1), without the uniqueness. The
+      third one is part (2), the next two are part (3), and the last three are
+      part (4).
+    checked: 2026-12-27
+
+prop:naturality-of-the-snake-lemma:
+  - decl: [CategoryTheory.ShortComplex.SnakeInput.naturality_δ, CategoryTheory.ShortComplex.SnakeInput.op_δ]
+    match: same
+    note: The two declarations are the assertions on the connecting morphism in parts (1) and (2).
+    checked: 2026-12-27
+
+thm:kernels-and-cokernels-of-a-composite:
+  - decl: [CategoryTheory.kernelCokernelCompSequence, CategoryTheory.kernelCokernelCompSequence_exact, CategoryTheory.kernelCokernelCompSequence.δ_fac]
+    match: same
+    note: >-
+      Mathlib obtains the sequence from the snake lemma. By the last
+      declaration its middle morphism ker g → coker f is the negative of the
+      composite ker g → Y → coker f, which does not change the exactness.
+    checked: 2026-12-27
+
+thm:nine-lemma:
+  - decl: [TauCeti.ExactStructure.conflation_X₁_iff_conflation_X₃, TauCeti.ExactStructure.conflation_X₂_of_conflation_X₁_of_conflation_X₃, TauCeti.ExactStructure.abelian]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is parts (1) and (2), and the second one is part
+      (3). They hold in every Quillen exact category
+      (Definition~\ref{def:exact-structure}), and the last declaration is the
+      exact structure of all short exact sequences of an abelian category.
+      The rows are short complexes, so their composites are zero.
+    checked: 2026-12-27
+
+thm:squares-and-exact-sequences:
+  - decl: [CategoryTheory.CommSq.isLimitEquivIsLimitKernelFork, CategoryTheory.CommSq.isColimitEquivIsColimitCokernelCofork, CategoryTheory.IsPullback.exact_shortComplex', CategoryTheory.IsPushout.exact_shortComplex, CategoryTheory.Abelian.mono_cokernel_map_of_isPullback, CategoryTheory.Abelian.epi_kernel_map_of_isPushout]
+    match: partial
+    note: >-
+      The first two declarations are part (1), in every preadditive category,
+      and the next two are the exact sequences in an abelian category. The
+      last two are the assertion on the cokernels in part (2) and the one on
+      the kernels in part (3). The two isomorphisms and part (4) are not
+      linked.
+    checked: 2026-12-27
+
+thm:pullbacks-of-short-exact-sequences:
+  - decl: [CategoryTheory.ShortComplex.pull, CategoryTheory.ShortComplex.ShortExact.pull, CategoryTheory.ShortComplex.push, CategoryTheory.ShortComplex.ShortExact.push]
+    match: partial
+    note: >-
+      The first two declarations are part (1), and the last two are part (2).
+      Part (3) is not linked.
+    checked: 2026-12-27
+
+def:complex-in-an-abelian-category:
+  - decl: [ComplexShape, HomologicalComplex, HomologicalComplex.Hom, ChainComplex, HomologicalComplex.cycles, HomologicalComplex.opcycles, HomologicalComplex.homology, HomologicalComplex.Acyclic, QuasiIso]
+    match: definition
+    note: >-
+      The degrees form any type ι with a complex shape, a relation on ι that
+      says between which degrees the differentials are allowed to be non-zero.
+      ChainComplex C ℤ is the category of the complexes with differentials of
+      degree −1. The category CochainComplex C ℤ of the complexes of the
+      definition is generated from it by the attribute to_dual.
+    checked: 2026-12-27
+
+thm:abelian-category-of-complexes:
+  - decl: [HomologicalComplex.exact_iff_degreewise_exact, HomologicalComplex.shortExact_iff_degreewise_shortExact, HomologicalComplex.eval]
+    match: general
+    note: >-
+      For complexes of any shape. That they form an abelian category is an
+      unnamed instance in
+      Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean. The functor
+      eval maps a complex to its object in one degree.
+    checked: 2026-12-27
+
+prop:cohomology-functors:
+  - decl: [HomologicalComplex.homologyMap, HomologicalComplex.homologyMap_add, HomologicalComplex.homologyFunctor, quasiIso_comp, quasiIso_of_comp_left, quasiIso_of_comp_right, HomologicalComplex.opcyclesToCycles, HomologicalComplex.HomologySequence.composableArrows₃_exact]
+    match: general
+    note: >-
+      For complexes of any shape. The first three declarations are part (1),
+      the next three part (2), and the last two the exact sequence of part
+      (3).
+    checked: 2026-12-27
+
+prop:opposite-complexes:
+  - decl: [HomologicalComplex.op, HomologicalComplex.opEquivalence, HomologicalComplex.cyclesOpIso, HomologicalComplex.opcyclesOpIso, HomologicalComplex.homologyOp, HomologicalComplex.acyclic_op_iff, HomologicalComplex.quasiIso_opFunctor_map_iff, CochainComplex.opEquivalence]
+    match: same
+    note: >-
+      In Mathlib the opposite of a complex keeps the degrees and reverses the
+      complex shape. The last declaration combines this with the change of the
+      degree n to −n for cochain complexes.
+    checked: 2026-12-27
+
+thm:exact-functors-and-complexes:
+  - decl: [CategoryTheory.Functor.mapHomologicalComplex, CategoryTheory.ShortComplex.mapHomologyIso, HomologicalComplex.quasiIso_map_of_preservesHomology, HomologicalComplex.quasiIso_map_iff_of_preservesHomology]
+    match: partial
+    note: >-
+      The first declaration is the functor on complexes. The second one is the
+      isomorphism of part (1), stated for the short complexes that define the
+      cohomology. The last two are the assertions on quasi-isomorphisms in
+      parts (2) and (3), where F preserves homology and in part (3) reflects
+      isomorphisms. The assertions on acyclic complexes are not linked.
+    checked: 2026-12-27
+
+def:complex-in-one-degree:
+  - decl: HomologicalComplex.single
+    match: definition
+    note: >-
+      The functor single C c j maps an object A to the complex of shape c with
+      A in degree j.
+    checked: 2026-12-27
+
+prop:complexes-in-one-degree:
+  - decl: [HomologicalComplex.homologyFunctorSingleIso, HomologicalComplex.isZero_single_obj_homology, HomologicalComplex.mkHomFromSingle, HomologicalComplex.mkHomToSingle, CochainComplex.fromSingle₀Equiv, ChainComplex.toSingle₀Equiv]
+    match: partial
+    note: >-
+      The first two declarations are the cohomology in part (1). That the
+      functor is full and faithful is proved by unnamed instances in
+      Mathlib/Algebra/Homology/Single.lean. The other declarations are part
+      (2), the last two as bijections for complexes that are indexed by the
+      natural numbers. Part (3) is not linked.
+    checked: 2026-12-27
+
+thm:long-exact-cohomology-sequence:
+  - decl: [CategoryTheory.ShortComplex.ShortExact.δ, CategoryTheory.ShortComplex.ShortExact.δ_eq, CategoryTheory.ShortComplex.ShortExact.homology_exact₁, CategoryTheory.ShortComplex.ShortExact.homology_exact₂, CategoryTheory.ShortComplex.ShortExact.homology_exact₃, HomologicalComplex.HomologySequence.δ_naturality]
+    match: general
+    note: >-
+      For complexes of any shape and two degrees i and j with a differential
+      from i to j. The first two declarations are part (1), without the
+      uniqueness, the next three are the exactness at the three kinds of
+      objects, and the last one is part (3).
+    checked: 2026-12-27
+
+thm:two-out-of-three-for-complexes:
+  - decl: [CategoryTheory.ShortComplex.ShortExact.acyclic_X₁, CategoryTheory.ShortComplex.ShortExact.acyclic_X₂, CategoryTheory.ShortComplex.ShortExact.acyclic_X₃, HomologicalComplex.HomologySequence.quasiIso_τ₃]
+    match: partial
+    note: >-
+      For complexes of any shape. The second declaration is part (1) for the
+      middle complex. The first and the third one are one direction of each
+      assertion of part (2), and the last one is part (3) for the third
+      morphism.
+    checked: 2026-12-27
+  - decl: [CategoryTheory.ShortComplex.ShortExact.quasiIso_f_iff, CategoryTheory.ShortComplex.ShortExact.quasiIso_g_iff, HomologicalComplex.HomologySequence.quasiIso_τ₁, HomologicalComplex.HomologySequence.quasiIso_τ₂]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (2), and the last two are the other
+      two cases of part (3). Together with the declarations of Mathlib they
+      give parts (2) and (3).
+    checked: 2026-12-27
+
+thm:euler-poincare-formula:
+  - decl: HomologicalComplex.sum_χ_smul_X_eq_sum_χ_smul_homology
+    source: tauceti
+    match: general
+    note: >-
+      For complexes of any shape with alternating signs that vanish outside a
+      finite set of degrees, and for maps v that are additive on the short
+      exact sequences whose objects have a property that is closed under
+      kernels and cokernels.
+    checked: 2026-12-27
+  - decl: [HomologicalComplex.eulerChar, HomologicalComplex.homologyEulerChar]
+    match: related
+    note: >-
+      The two sums of the formula for complexes of modules over a ring and the
+      rank. Mathlib defines them and does not compare them.
+    checked: 2026-12-27
+
+ex:complexes-in-abelian-categories:
+  - decl: [HomologicalComplex.alternatingConst, HomologicalComplex.alternatingConstHomologyIsoEven, HomologicalComplex.alternatingConstHomologyIsoOdd, ChainComplex.alternatingConst, ChainComplex.alternatingConst_exactAt, ChainComplex.alternatingConstHomologyZero]
+    match: partial
+    note: >-
+      The complexes of parts (2) and (3), for degrees that are natural
+      numbers, and their homology. The numerical examples and part (1) are not
+      linked.
+    checked: 2026-12-27

@@ -312,11 +312,14 @@ stem	primary	secondary	note
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
 18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
 18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
+18-category-theory/101-short-complexes	18E10	18G35	homology of a pair of composable morphisms, generalised elements, splittings
+18-category-theory/102-snake-lemma	18E10	18G35	five lemma, snake lemma, nine lemma, pullbacks and pushouts of exact sequences
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/103-complexes-in-abelian-categories	18G35	18E10	long exact cohomology sequence, quasi-isomorphisms, Euler-Poincaré formula
 18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)

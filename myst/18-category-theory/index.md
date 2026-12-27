@@ -43,14 +43,18 @@ exact completion of a regular category; it then describes the
 abelian groups with a Polish cover and Borel-definable homomorphisms, and the
 [exact completion of the category of all Polish groups](#sec-exact-completion-polish) in the
 same way. The strand also treats the [localisation of categories](#sec-localisation-of-categories)
- and the [calculus of fractions](#sec-calculus-of-fractions). *18Fxx Categories in geometry and topology* treats
+ and the [calculus of fractions](#sec-calculus-of-fractions), the
+[homology of short complexes](#sec-short-complexes) in an abelian category, and
+[the five lemma, the snake lemma, and the nine lemma](#sec-snake-lemma). *18Fxx Categories in geometry and topology* treats
 [presheaves and sheaves on a topological space](#sec-sheaves-on-spaces), stalks,
 [the associated sheaf, sheaves of abelian groups, and étale spaces](#sec-sheafification),
 [Grothendieck topologies and sites](#sec-sites), and
 [sheaves on a site, Grothendieck toposes, and Giraud's theorem](#sec-grothendieck-toposes).
 *18Gxx Homological algebra in category theory, derived categories and functors* treats
 [chain complexes](#sec-chain-complexes), chain homotopies, projective resolutions, and the functors $\mathrm{Tor}$ and
-$\mathrm{Ext}$, and [triangulated categories](#sec-triangulated-categories).
+$\mathrm{Ext}$,
+[complexes in an abelian category and the long exact cohomology sequence](#sec-complexes-in-abelian-categories),
+and [triangulated categories](#sec-triangulated-categories).
 *18Mxx Monoidal categories and operads* treats [monoidal categories,
 monoidal functors, and coherence](#sec-monoidal-categories). The [homology of groups](#sec-homology-of-groups) and the
 [singular homology of spaces](#sec-singular-homology) are treated in the areas of group theory and of algebraic topology.

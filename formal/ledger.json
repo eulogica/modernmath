@@ -16031,6 +16031,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Abelian.epi_kernel_map_of_isPushout",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/CommSq.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "thm:squares-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.epi_of_epi_of_epi_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:five-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Abelian.freyd_mitchell",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/FreydMitchell.lean",
@@ -16115,7 +16141,8 @@
   "kind": "theorem",
   "line": 137,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:five-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -16141,7 +16168,8 @@
   "kind": "lemma",
   "line": 134,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:squares-and-exact-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -16155,6 +16183,19 @@
   "line": 784,
   "labels": [
    "thm:abelian-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:five-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -16543,13 +16584,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.CommSq.isColimitEquivIsColimitCokernelCofork",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CommSq.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:squares-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommSq.isLimitEquivIsLimitKernelFork",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CommSq.lean",
+  "kind": "def",
+  "line": 141,
+  "labels": [
+   "thm:squares-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ComposableArrows.Exact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ExactSequence.lean",
   "kind": "structure",
   "line": 130,
   "labels": [
-   "def:exact-sequence"
+   "def:exact-sequence",
+   "prop:four-term-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ComposableArrows.Exact.cokerIsoKer",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ExactSequenceFour.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "prop:four-term-exact-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -17195,6 +17276,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.PreservesHomology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean",
+  "kind": "class",
+  "line": 42,
+  "labels": [
+   "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.RepresentableBy",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -17411,6 +17505,19 @@
   "line": 205,
   "labels": [
    "prop:functors-preserve-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapHomologicalComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Additive.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "thm:exact-functors-and-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -17806,6 +17913,32 @@
   "line": 104,
   "labels": [
    "def:barr-exact-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.exact_shortComplex'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/CommSq.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:squares-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.exact_shortComplex",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/CommSq.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "thm:squares-and-exact-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -19869,6 +20002,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Preadditive.mono_iff_cancel_zero",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:generalised-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Preadditive.mono_iff_isZero_kernel",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Preadditive/Basic.lean",
@@ -20535,13 +20681,79 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Basic.lean",
+  "kind": "structure",
+  "line": 38,
+  "labels": [
+   "def:short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.Exact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
   "kind": "structure",
   "line": 45,
   "labels": [
-   "def:exact-sequence"
+   "def:exact-sequence",
+   "def:short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Basic.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "def:short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.HomologyData",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "structure",
+  "line": 49,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.LeftHomologyData",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean",
+  "kind": "structure",
+  "line": 49,
+  "labels": [
+   "thm:two-descriptions-of-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.RightHomologyData",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "thm:two-descriptions-of-homology"
   ],
   "sha256": null,
   "group": 2,
@@ -20554,7 +20766,47 @@
   "kind": "structure",
   "line": 36,
   "labels": [
-   "def:exact-sequence"
+   "def:exact-sequence",
+   "def:short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.acyclic_X₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.acyclic_X₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.acyclic_X₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -20567,6 +20819,7 @@
   "kind": "lemma",
   "line": 292,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
   ],
   "sha256": null,
@@ -20580,6 +20833,7 @@
   "kind": "lemma",
   "line": 297,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
   ],
   "sha256": null,
@@ -20593,7 +20847,60 @@
   "kind": "lemma",
   "line": 312,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.pull",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Pullback.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:pullbacks-of-short-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.push",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Pushout.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:pullbacks-of-short-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.splittingOfInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.splittingOfProjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "thm:splittings"
   ],
   "sha256": null,
   "group": 2,
@@ -20606,6 +20913,7 @@
   "kind": "def",
   "line": 281,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
   ],
   "sha256": null,
@@ -20619,7 +20927,125 @@
   "kind": "lemma",
   "line": 322,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "def:snake-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "structure",
+  "line": 400,
+  "labels": [
+   "def:snake-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "instance",
+  "line": 202,
+  "labels": [
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.epi_δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.isIso_δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.mono_L₀_f",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "instance",
+  "line": 165,
+  "labels": [
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.mono_δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.naturality_δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "lemma",
+  "line": 505,
+  "labels": [
+   "prop:naturality-of-the-snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.op_δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "lemma",
+  "line": 338,
+  "labels": [
+   "prop:naturality-of-the-snake-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -20632,7 +21058,8 @@
   "kind": "lemma",
   "line": 366,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:snake-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -20645,7 +21072,21 @@
   "kind": "def",
   "line": 270,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.δ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "lemma",
+  "line": 372,
+  "labels": [
+   "thm:snake-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -20658,7 +21099,151 @@
   "kind": "structure",
   "line": 490,
   "labels": [
-   "def:exact-sequence"
+   "def:exact-sequence",
+   "def:splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "def",
+  "line": 705,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.map",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "def",
+  "line": 623,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "def",
+  "line": 994,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.ofExactOfSection",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "def",
+  "line": 983,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.shortExact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ab_exact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Ab.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "ex:short-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.cycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean",
+  "kind": "def",
+  "line": 424,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.epi_homologyMap_iff_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:epi-iso-mono-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.eq_liftCycles_homologyπ_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:homology-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:generalised-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.exact_iff_iCycles_pOpcycles_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -20678,6 +21263,227 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.exact_iff_isZero_homology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.exact_iff_of_epi_of_isIso_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:epi-iso-mono-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.exact_map_iff_of_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.exact_op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 818,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyIsCokernel",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 889,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyIsKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 896,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyMap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 425,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyMap_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Preadditive.lean",
+  "kind": "lemma",
+  "line": 345,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyMap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "lemma",
+  "line": 516,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyMap_id",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "lemma",
+  "line": 491,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyOpIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 1056,
+  "labels": [
+   "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homology_π_ι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "lemma",
+  "line": 960,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 860,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.homologyπ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 856,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "instance",
+  "line": 643,
+  "labels": [
+   "thm:two-descriptions-of-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean",
@@ -20685,6 +21491,163 @@
   "line": 145,
   "labels": [
    "thm:diagram-lemmas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.leftRightHomologyComparison",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "def",
+  "line": 590,
+  "labels": [
+   "thm:two-descriptions-of-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.liftCycles_comp_homologyπ_eq_iff_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "prop:homology-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.mapHomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean",
+  "kind": "def",
+  "line": 447,
+  "labels": [
+   "thm:exact-functors-and-complexes",
+   "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.mapHomologyIso_hom_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean",
+  "kind": "lemma",
+  "line": 576,
+  "labels": [
+   "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.moduleCatHomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/ModuleCat.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "ex:short-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.moduleCat_exact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/ModuleCat.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "ex:short-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.mono_homologyMap_iff_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:epi-iso-mono-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.opEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Basic.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "def:short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.opcycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean",
+  "kind": "def",
+  "line": 524,
+  "labels": [
+   "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.pull",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Pullback.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:pullbacks-of-short-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.push",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Pushout.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:pullbacks-of-short-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.quasiIso_of_epi_of_isIso_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:epi-iso-mono-homology"
   ],
   "sha256": null,
   "group": 2,
@@ -21160,6 +22123,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.epi_iff_surjective_up_to_refinements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Refinements.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:generalised-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.epi_of_epi",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Category/Basic.lean",
@@ -21394,13 +22370,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.kernelCokernelCompSequence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
+  "kind": "abbrev",
+  "line": 200,
+  "labels": [
+   "thm:kernels-and-cokernels-of-a-composite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.kernelCokernelCompSequence.δ_fac",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "thm:kernels-and-cokernels-of-a-composite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.kernelCokernelCompSequence_exact",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
   "kind": "lemma",
   "line": 214,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:kernels-and-cokernels-of-a-composite"
   ],
   "sha256": null,
   "group": 2,
@@ -21888,7 +22891,47 @@
   "kind": "abbrev",
   "line": 165,
   "labels": [
-   "def:chain-complex"
+   "def:chain-complex",
+   "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex.alternatingConst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex.alternatingConstHomologyZero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex.alternatingConst_exactAt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -21902,6 +22945,19 @@
   "line": 102,
   "labels": [
    "thm:quasi-isomorphism-projective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex.toSingle₀Equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Single.lean",
+  "kind": "def",
+  "line": 222,
+  "labels": [
+   "prop:complexes-in-one-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -23311,6 +24367,32 @@
   "line": 36,
   "labels": [
    "def:coalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.fromSingle₀Equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Single.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "prop:complexes-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.opEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CochainComplexOpposite.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "prop:opposite-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -25826,6 +26908,19 @@
   "line": 226,
   "labels": [
    "cor:volumes-of-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ComplexShape.lean",
+  "kind": "structure",
+  "line": 62,
+  "labels": [
+   "def:complex-in-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -62773,7 +63868,8 @@
   "kind": "structure",
   "line": 59,
   "labels": [
-   "def:chain-complex"
+   "def:chain-complex",
+   "def:complex-in-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -62786,7 +63882,8 @@
   "kind": "def",
   "line": 721,
   "labels": [
-   "def:chain-complex"
+   "def:chain-complex",
+   "def:complex-in-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -62799,7 +63896,21 @@
   "kind": "structure",
   "line": 201,
   "labels": [
-   "def:chain-map"
+   "def:chain-map",
+   "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.HomologySequence.composableArrows₃_exact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:cohomology-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -62812,7 +63923,8 @@
   "kind": "lemma",
   "line": 169,
   "labels": [
-   "cor:quasi-isomorphism-two-of-three"
+   "cor:quasi-isomorphism-two-of-three",
+   "thm:two-out-of-three-for-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -62825,7 +63937,60 @@
   "kind": "lemma",
   "line": 57,
   "labels": [
+   "thm:long-exact-cohomology-sequence",
    "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.acyclic_op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "lemma",
+  "line": 299,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.alternatingConst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.alternatingConstHomologyIsoEven",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.alternatingConstHomologyIsoOdd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/AlternatingConst.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "ex:complexes-in-abelian-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -62838,7 +64003,47 @@
   "kind": "def",
   "line": 130,
   "labels": [
-   "def:chain-complex"
+   "def:chain-complex",
+   "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cyclesOpIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "def",
+  "line": 320,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.eulerChar",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/EulerCharacteristic.lean",
+  "kind": "abbrev",
+  "line": 150,
+  "labels": [
+   "thm:euler-poincare-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.eval",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 322,
+  "labels": [
+   "thm:abelian-category-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -62851,7 +64056,8 @@
   "kind": "lemma",
   "line": 61,
   "labels": [
-   "prop:category-of-complexes"
+   "prop:category-of-complexes",
+   "thm:abelian-category-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -62864,7 +64070,21 @@
   "kind": "def",
   "line": 126,
   "labels": [
-   "def:chain-complex"
+   "def:chain-complex",
+   "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyEulerChar",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/EulerCharacteristic.lean",
+  "kind": "abbrev",
+  "line": 156,
+  "labels": [
+   "thm:euler-poincare-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -62877,7 +64097,21 @@
   "kind": "def",
   "line": 513,
   "labels": [
+   "prop:cohomology-functors",
    "prop:homology-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyFunctorSingleIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/SingleHomology.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "prop:complexes-in-one-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -62890,7 +64124,8 @@
   "kind": "def",
   "line": 356,
   "labels": [
-   "def:chain-map"
+   "def:chain-map",
+   "prop:cohomology-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -62903,6 +64138,7 @@
   "kind": "lemma",
   "line": 817,
   "labels": [
+   "prop:cohomology-functors",
    "prop:homology-functor"
   ],
   "sha256": null,
@@ -62936,6 +64172,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomologicalComplex.homologyOp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "def",
+  "line": 305,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomologicalComplex.homotopyCofiber",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
@@ -62949,13 +64198,170 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomologicalComplex.isZero_single_obj_homology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/SingleHomology.lean",
+  "kind": "lemma",
+  "line": 40,
+  "labels": [
+   "prop:complexes-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.mkHomFromSingle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Single.lean",
+  "kind": "def",
+  "line": 168,
+  "labels": [
+   "prop:complexes-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.mkHomToSingle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Single.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "prop:complexes-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.op",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.opEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.opcycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.opcyclesOpIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.opcyclesToCycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "prop:cohomology-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.quasiIso_map_iff_of_preservesHomology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "thm:exact-functors-and-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.quasiIso_map_of_preservesHomology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "instance",
+  "line": 280,
+  "labels": [
+   "thm:exact-functors-and-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.quasiIso_opFunctor_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Opposite.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomologicalComplex.shortExact_iff_degreewise_shortExact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
   "kind": "lemma",
   "line": 68,
   "labels": [
-   "prop:category-of-complexes"
+   "prop:category-of-complexes",
+   "thm:abelian-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.single",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Single.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:complex-in-one-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -151144,7 +152550,8 @@
   "kind": "class",
   "line": 140,
   "labels": [
-   "def:chain-map"
+   "def:chain-map",
+   "def:complex-in-an-abelian-category"
   ],
   "sha256": null,
   "group": 2,
@@ -218885,6 +220292,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quasiIso_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "instance",
+  "line": 160,
+  "labels": [
+   "prop:cohomology-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasiIso_of_comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:cohomology-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasiIso_of_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 220,
+  "labels": [
+   "prop:cohomology-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quasispectrum",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
@@ -226661,6 +228107,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.quasiIso_f_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.quasiIso_g_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ChainComplex.projective_cycles_of_projective_homology",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/Split.lean",
@@ -233700,6 +235172,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HomologicalComplex.HomologySequence.quasiIso_τ₁",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomologicalComplex.HomologySequence.quasiIso_τ₂",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HomologicalComplex.free_cycles_of_isPrincipalIdealRing",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/PrincipalIdealRing.lean",
@@ -233720,6 +235218,19 @@
   "line": 72,
   "labels": [
    "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomologicalComplex.sum_χ_smul_X_eq_sum_χ_smul_homology",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/EulerCharacteristic/ComplexShape.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:euler-poincare-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -250583,7 +252094,8 @@
   "line": 127,
   "labels": [
    "thm:abelian-properties",
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:nine-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -250609,7 +252121,8 @@
   "kind": "theorem",
   "line": 244,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:nine-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -250622,7 +252135,8 @@
   "kind": "theorem",
   "line": 254,
   "labels": [
-   "thm:diagram-lemmas"
+   "thm:diagram-lemmas",
+   "thm:nine-lemma"
   ],
   "sha256": null,
   "group": 2,
