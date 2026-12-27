@@ -5,48 +5,48 @@ description: "Group theory and geometric group theory, including profinite, hype
 (sec-about-group-theory)=
 # Group theory and generalizations
 
-This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat group actions, Sylow's theorems on
-finite groups, solvable and nilpotent groups, the simplicity of the alternating groups, automorphism groups of
-countable structures, profinite groups, groups acting on trees, and one-sided orders on
-groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
-hyperbolic groups, word metrics, and growth, Coxeter groups, the homology and cohomology of groups, their bounded cohomology, and the classification of finitely generated groups and of
-countable abelian groups, measured by Borel reducibility.
-Permanent tags assigned in this area begin with E; items that already had a
-tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/20-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with E; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its
-sub-areas and subjects. *20Bxx Permutation groups* treats
-[group actions](#sec-group-actions), with the orbit–stabiliser theorem, the class equation, and Cauchy's theorem,
-[primitive permutation groups and the simplicity of the alternating groups](#sec-primitive-groups), and
-[automorphism groups of countable structures](#sec-automorphism-groups).
-*20Cxx Representation theory of groups* treats [representations of finite groups](#sec-finite-group-representations),
-and [their characters and orthogonality](#sec-finite-group-characters).
-*20Dxx Abstract finite groups* treats
-[finite $p$-groups and Sylow's theorems](#sec-sylow-theorems). *20Exx Structure and
-classification of infinite or finite groups* treats
-[groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products, HNN
-extensions, and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects
-of infinite or finite groups* begins with [solvable groups, composition series, and the Jordan–Hölder theorem](#sec-solvable-groups)
-and with [nilpotent groups and the Frattini subgroup](#sec-nilpotent-groups). It turns to [left-orderable groups](#sec-left-orderable) and
-[the criteria for left-orderability](#sec-orderability-criteria), the
-[realisation of orders by actions on the line](#sec-dynamical-realisation),
-[Conradian orders](#sec-conradian), and [spaces of orders](#sec-spaces-of-orders); then to
-[generators and relations](#sec-generators-and-relations), [small cancellation](#sec-small-cancellation),
-[quasi-isometries of finitely generated groups](#sec-quasi-isometries),
-[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups),
-[acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic),
-[Cayley graphs and word metrics](#sec-cayley-graphs), the [growth of groups](#sec-growth-of-groups), and [Coxeter groups with the exchange property](#sec-coxeter-groups)
-and [their geometric representation](#sec-geometric-representation-coxeter-groups), and ends with the
-[classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
-commensurability, virtual isomorphism, and quasi-isometry. *20Jxx Connections of group theory with homological algebra and category theory* treats the
-[homology and cohomology of groups](#sec-homology-of-groups), their [bounded cohomology](#sec-bounded-cohomology-of-groups) and
-[$\ell^1$-homology](#sec-l1-homology-of-groups), which rest on the [normed chain complexes](#sec-normed-chain-complexes) of the area
-Functional analysis, and [quasimorphisms](#sec-quasimorphisms). *20Kxx Abelian groups* treats the
-[classification of countable abelian groups](#sec-abelian-classification), from the Ulm
-invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
-the Borel completeness of torsion-free abelian groups.
+* [20Axx Foundations](https://modernmath.com/msc/20Axx/): axioms and elementary
+  properties of groups, and relations with logic.
+* [20Bxx Permutation groups](https://modernmath.com/msc/20Bxx/): group actions with the
+  class equation, primitive permutation groups and the alternating groups, and
+  automorphism groups of countable structures.
+* [20Cxx Representation theory of groups](https://modernmath.com/msc/20Cxx/):
+  representations of finite groups and their characters.
+* [20Dxx Abstract finite groups](https://modernmath.com/msc/20Dxx/): finite $p$-groups
+  and Sylow's theorems.
+* [20Exx Structure and classification of infinite or finite groups](https://modernmath.com/msc/20Exx/):
+  groups acting on trees with Bass–Serre theory, and profinite groups.
+* [20Fxx Special aspects of infinite or finite groups](https://modernmath.com/msc/20Fxx/):
+  generators and relations, small cancellation, solvable and nilpotent groups, Coxeter
+  groups, left-orderable groups and their spaces of orders, and geometric group theory
+  with Cayley graphs, quasi-isometries, growth, and hyperbolic groups.
+* [20Gxx Linear algebraic groups and related topics](https://modernmath.com/msc/20Gxx/):
+  structure, representations, and cohomology, over the real, local, global, and finite
+  fields, and exceptional, quantum, and Kac–Moody groups.
+* [20Hxx Other groups of matrices](https://modernmath.com/msc/20Hxx/): unimodular and
+  congruence subgroups, Fuchsian groups, crystallographic groups, and matrix groups over
+  fields and rings.
+* [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
+  homology and cohomology of groups, bounded cohomology, $\ell^1$-homology, and
+  quasimorphisms.
+* [20Kxx Abelian groups](https://modernmath.com/msc/20Kxx/): the classification of
+  countable abelian groups, with the Ulm invariants of torsion groups and the types of
+  the torsion-free groups of rank one.
+* [20Lxx Groupoids (i.e. small categories in which all morphisms are isomorphisms)](https://modernmath.com/msc/20Lxx/).
+* [20Mxx Semigroups](https://modernmath.com/msc/20Mxx/): free semigroups, varieties,
+  ideals, commutative, regular, and inverse semigroups, semigroups of transformations,
+  representations, algebraic monoids, and relations with automata.
+* [20Nxx Other generalizations of groups](https://modernmath.com/msc/20Nxx/): sets with
+  one binary operation, loops and quasigroups, heaps, $n$-ary systems, hypergroups, and
+  fuzzy groups.
+* [20Pxx Probabilistic methods in group theory](https://modernmath.com/msc/20Pxx/).
 
 The Weyl groups of root systems, which are treated in the area [Nonassociative rings and algebras](#sec-about-nonassociative-rings), are Coxeter groups
 ({prf:ref}`thm-weyl-group-coxeter`).

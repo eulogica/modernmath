@@ -5,37 +5,35 @@ description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with 
 (sec-about-algebraic-topology)=
 # Algebraic topology
 
-This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
-topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free actions of finite groups;
-in the sub-area 55Nxx Homology and cohomology theories in algebraic topology, [singular homology and cohomology](#sec-singular-homology), and
-[bounded cohomology and $\ell^1$-homology of spaces](#sec-bounded-cohomology-of-spaces);
-in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes),
-[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes,
-[homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
-[H-spaces](#sec-h-spaces); in the
-sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
-contractibility of the unitary group of an infinite-dimensional separable Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
-[the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
-higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers; and, in the sub-area 55Rxx Fiber spaces and
-bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes,
-[their pullbacks, products, and construction from coordinate changes](#sec-fibre-bundle-constructions),
-[vector bundles](#sec-vector-bundles) with their homomorphisms and frames, and
-[direct sums, bundles of linear maps, and Riemannian metrics](#sec-vector-bundle-constructions). Permanent tags assigned in this area begin
-with X.
+This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/55-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with X.
 
-*55Uxx Applied homological algebra and category theory in algebraic topology* treats
-[the simplex category and simplicial operators](#sec-simplex-category-and-simplicial-operators),
-[nondegenerate simplices and skeleta](#sec-nondegenerate-simplices-and-skeleta),
-[boundaries and horns](#sec-boundaries-and-horns-of-standard-simplices),
-[finite simplicial sets, products, and function complexes](#sec-finite-simplicial-sets-and-products),
-[the nerve of a category](#sec-nerve-of-a-category),
-[the homotopy category and the connected components of a simplicial set](#sec-homotopy-category-of-a-simplicial-set),
-and [the geometric realisation](#sec-geometric-realisation-of-simplicial-sets).
+* [55Mxx Classical topics in algebraic topology](https://modernmath.com/msc/55Mxx/): the
+  Borsuk–Ulam theorem.
+* [55Nxx Homology and cohomology theories in algebraic topology](https://modernmath.com/msc/55Nxx/):
+  singular homology, and the bounded cohomology of spaces.
+* [55Pxx Homotopy theory](https://modernmath.com/msc/55Pxx/): homotopy equivalences and
+  contractible spaces, H-spaces, infinite loop spaces, and equivariant CW complexes.
+* [55Qxx Homotopy groups](https://modernmath.com/msc/55Qxx/): the fundamental groupoid
+  and the fundamental group, that of the circle, loop spaces and higher homotopy groups,
+  and the homotopy groups of CW complexes.
+* [55Rxx Fiber spaces and bundles in algebraic topology](https://modernmath.com/msc/55Rxx/):
+  fibre bundles and their constructions, and vector bundles and their constructions.
+* [55Sxx Operations and obstructions in algebraic topology](https://modernmath.com/msc/55Sxx/):
+  the Steenrod algebra, secondary operations, Massey products, obstruction theory, the
+  classification of maps, and Postnikov systems.
+* [55Txx Spectral sequences in algebraic topology](https://modernmath.com/msc/55Txx/):
+  spectral sequences in algebraic topology, among them the Serre spectral sequence, the
+  Adams spectral sequence, and the Eilenberg–Moore spectral sequence.
+* [55Uxx Applied homological algebra and category theory in algebraic topology](https://modernmath.com/msc/55Uxx/):
+  the simplex category with its simplicial operators, nondegenerate simplices and skeleta,
+  boundaries and horns, products and function complexes of simplicial sets, nerves and
+  homotopy categories, and the geometric realisation.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area with
-its sub-areas and subjects. The page on homotopy groups contains the notions that the
+The page on homotopy groups contains the notions that the
 other pages use. The
 results are applied to the actions of topological groups on compact spaces in
 [](#sec-torsion-fixed-points), in the area of dynamical systems.

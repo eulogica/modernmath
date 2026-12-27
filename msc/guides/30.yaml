@@ -1,0 +1,191 @@
+# The reading guides of the area 30-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+30-XX:
+  title: Functions of a complex variable
+  topics: holomorphic functions, Fuchsian groups, and Riemann surfaces
+  description: >-
+    Complex analysis in one variable: holomorphic functions, Cauchy's integral formula, the
+    maximum modulus principle, and Riemann surfaces.
+  about:
+    - >-
+      A [holomorphic function](30-complex-variable/07-holomorphic-functions) is a function on
+      an open set of complex numbers that has a complex derivative at every point. By
+      [Cauchy's integral formula](30-complex-variable/11-cauchy-integral-formula) its values
+      in a disc are determined by its values on the boundary, and by the
+      [maximum modulus principle](30-complex-variable/08-maximum-modulus-principle) its
+      absolute value has no maximum unless it is constant. A bounded function that is
+      holomorphic on the whole plane is constant, by
+      [Liouville's theorem](30-complex-variable/10-liouville-theorem).
+    - >-
+      A [Riemann surface](30-complex-variable/01-riemann-surfaces) is a connected complex
+      manifold of dimension one. Many of them are quotients of the hyperbolic plane by
+      [Fuchsian groups](30-complex-variable/06-fuchsian-riemann-surfaces), the discrete groups
+      of its isometries that preserve the orientation, and
+      [Kleinian groups](30-complex-variable/12-kleinian-groups) act in the same way on
+      hyperbolic three-space.
+30Axx:
+  title: General properties of functions of one complex variable
+  topics: holomorphic functions
+  description: >-
+    Holomorphic functions of one complex variable: the complex derivative, the Cauchy–Riemann
+    equations, and first properties.
+  about:
+    - >-
+      A [holomorphic function](30-complex-variable/07-holomorphic-functions) has a complex
+      derivative at every point of an open set. This condition is much stronger than the
+      existence of a derivative for functions of a real variable.
+    - >-
+      This sub-area is for general properties of functions of one complex variable and for
+      inequalities in the complex plane.
+30Bxx:
+  title: Series expansions of functions of one complex variable
+  topics: MSC2020 subjects
+  description: >-
+    Series expansions of functions of one complex variable: the sub-area 30Bxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for series expansions of functions of one complex variable: power
+      series and their behaviour at the boundary, analytic continuation, Dirichlet series,
+      completeness problems, and continued fractions.
+30Cxx:
+  title: Geometric function theory
+  topics: the maximum modulus principle and the Schwarz lemma
+  description: >-
+    Geometric function theory in ModernMath: the maximum modulus principle, the
+    Phragmén–Lindelöf principle, and the Schwarz lemma.
+  about:
+    - >-
+      The absolute value of a nonconstant holomorphic function on a connected open set has
+      [no maximum](30-complex-variable/08-maximum-modulus-principle). The
+      [Phragmén–Lindelöf principle](30-complex-variable/09-phragmen-lindelof-principle)
+      extends this to unbounded regions such as strips and sectors, for functions that do not
+      grow too fast.
+    - >-
+      By the [Schwarz lemma](30-complex-variable/02-schwarz-lemma) a holomorphic map of the
+      unit disc into itself that fixes \(0\) does not increase the absolute value of any
+      point.
+    - >-
+      This sub-area is also for conformal and quasiconformal mappings, univalent functions,
+      the zeros of polynomials, and extremal problems.
+30Dxx:
+  title: Entire and meromorphic functions of one complex variable, and related topics
+  topics: Liouville's theorem and removable singularities
+  description: >-
+    Entire and meromorphic functions in ModernMath: Liouville's theorem on bounded entire
+    functions, and removable singularities.
+  about:
+    - >-
+      [Liouville's theorem](30-complex-variable/10-liouville-theorem) says that a bounded
+      function that is holomorphic on the whole complex plane is constant. The page about it
+      also treats removable singularities.
+    - >-
+      This sub-area is for the iteration of analytic functions, the growth and the
+      representation of entire functions, the values of meromorphic functions, and normal
+      families.
+30Exx:
+  title: Miscellaneous topics of analysis in the complex plane
+  topics: Cauchy's integral theorem and integral formula
+  description: >-
+    Integration in the complex plane: Cauchy's integral theorem and Cauchy's integral formula,
+    with their first consequences.
+  about:
+    - >-
+      [Cauchy's integral theorem](30-complex-variable/11-cauchy-integral-formula) says that
+      the integral of a holomorphic function along the boundary of a disc or a rectangle on
+      which it is defined is zero. The integral formula expresses the values of the function
+      inside by its values on the boundary.
+    - >-
+      This sub-area is also for moment and interpolation problems, approximation, asymptotics,
+      and boundary value problems in the complex plane.
+30Fxx:
+  title: Riemann surfaces
+  topics: Riemann surfaces, Fuchsian groups, and Kleinian groups
+  description: >-
+    Riemann surfaces and discrete groups: classification, Fuchsian groups with cusps and limit
+    sets, Jørgensen's inequality, and Kleinian groups.
+  about:
+    - >-
+      [Riemann surfaces](30-complex-variable/01-riemann-surfaces) are classified up to
+      conformal equivalence. The quotient of the hyperbolic plane by a
+      [Fuchsian group](30-complex-variable/06-fuchsian-riemann-surfaces) is a Riemann surface.
+      The [limit set](30-complex-variable/05-limit-sets-fuchsian) of such a group consists of
+      the points at infinity at which its orbits accumulate, and a
+      [cusp](30-complex-variable/03-fuchsian-cusps) is a point at infinity that is fixed by a
+      parabolic element.
+    - >-
+      [Jørgensen's inequality](30-complex-variable/04-jorgensen-inequality) says that two
+      elements of a Fuchsian group cannot both be close to the identity, except in special
+      cases. A [Kleinian group](30-complex-variable/12-kleinian-groups) is a discrete subgroup
+      of \(\operatorname{PSL}_2(\mathbb{C})\), and its
+      [covolume](30-complex-variable/13-covolume-kleinian-groups) is the hyperbolic volume of
+      a set that contains one point of almost every orbit.
+  start:
+    - heading: Fuchsian groups
+      entries:
+        - entry: 30-complex-variable/03-fuchsian-cusps
+          text: Cusps of Fuchsian groups
+          about: Points at infinity fixed by parabolic elements.
+        - entry: 30-complex-variable/05-limit-sets-fuchsian
+          text: Limit sets of Fuchsian groups
+          about: Where the orbits accumulate.
+        - entry: 30-complex-variable/06-fuchsian-riemann-surfaces
+          text: Riemann surfaces of Fuchsian groups
+          about: The quotients of the hyperbolic plane.
+    - heading: Riemann surfaces and Kleinian groups
+      entries:
+        - entry: 30-complex-variable/01-riemann-surfaces
+          text: Classification of Riemann surfaces
+          about: Conformal equivalence as a classification problem.
+        - entry: 30-complex-variable/12-kleinian-groups
+          text: Kleinian groups
+          about: Discrete groups that act on hyperbolic three-space.
+30Gxx:
+  title: Generalized function theory
+  topics: MSC2020 subjects
+  description: >-
+    Generalized function theory: the sub-area 30Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for generalizations of the theory of analytic functions:
+      non-Archimedean, finely holomorphic, pseudoanalytic, and discrete analytic functions,
+      and functions of hypercomplex variables.
+30Hxx:
+  title: Spaces and algebras of analytic functions of one complex variable
+  topics: MSC2020 subjects
+  description: >-
+    Spaces and algebras of analytic functions of one complex variable: the sub-area 30Hxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for spaces and algebras of analytic functions of one complex variable:
+      Hardy spaces, Bergman spaces, Besov spaces, Bloch spaces, and others, algebras of
+      analytic functions, and corona theorems.
+30Jxx:
+  title: Function theory on the disc
+  topics: MSC2020 subjects
+  description: >-
+    Functions on the disc: inner functions and Blaschke products: the sub-area 30Jxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for functions on the disc: inner functions and Blaschke products.
+30Kxx:
+  title: Universal holomorphic functions of one complex variable
+  topics: MSC2020 subjects
+  description: >-
+    Universal holomorphic functions of one complex variable: the sub-area 30Kxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for universal holomorphic functions: universal Taylor series, universal
+      Dirichlet series, and compositional universality.
+30Lxx:
+  title: Analysis on metric spaces
+  topics: MSC2020 subjects
+  description: >-
+    Analysis on metric spaces: geometric embeddings, quasiconformal mappings, and
+    inequalities: the sub-area 30Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for analysis on metric spaces: geometric embeddings, quasiconformal
+      mappings, and inequalities.

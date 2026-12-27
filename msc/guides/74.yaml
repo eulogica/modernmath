@@ -1,0 +1,183 @@
+# The reading guides of the area 74-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+74-XX:
+  title: Mechanics of deformable solids
+  topics: elasticity, plasticity, waves, and fracture
+  description: >-
+    Mechanics of deformable solids: elasticity, plasticity, vibrations and waves, thin bodies,
+    and fracture: the area 74-XX of MSC2020.
+  about:
+    - >-
+      This area is for the deformation of solid bodies under forces: the foundations of
+      continuum mechanics, elastic, plastic, and other materials, equilibrium and motion,
+      waves, strings, rods, plates, and shells, phase transformations, homogenization, and
+      fracture.
+74Axx:
+  title: Generalities, axiomatics, foundations of continuum mechanics of solids
+  topics: MSC2020 subjects
+  description: >-
+    Generalities, axiomatics, foundations of continuum mechanics of solids: the sub-area 74Axx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the foundations of the mechanics of solids: deformation, stress,
+      thermodynamics, constitutive functions, composite and other materials, fracture,
+      friction, and micromechanics.
+74Bxx:
+  title: Elastic materials
+  topics: MSC2020 subjects
+  description: >-
+    Elastic materials: linear and nonlinear elasticity, and elasticity with initial stresses:
+    the sub-area 74Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for elastic materials: linear and nonlinear elasticity, and elasticity
+      with initial stresses.
+74Cxx:
+  title: Plastic materials, materials of stress-rate and internal-variable type
+  topics: MSC2020 subjects
+  description: >-
+    Plastic materials: the theories of plasticity and viscoplasticity for small and for large
+    strains: the sub-area 74Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for plastic materials: the theories of plasticity and viscoplasticity
+      for small and for large strains.
+74Dxx:
+  title: Materials of strain-rate type and history type, other materials with memory (including elastic materials with viscous damping, various viscoelastic materials)
+  topics: MSC2020 subjects
+  description: >-
+    Materials with memory, among them viscoelastic materials, with linear and nonlinear
+    constitutive equations: the sub-area 74Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for materials with memory, among them viscoelastic materials, with
+      linear and nonlinear constitutive equations.
+74Exx:
+  title: Material properties given special treatment
+  topics: MSC2020 subjects
+  description: >-
+    Material properties given special treatment: the sub-area 74Exx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for special properties of materials: inhomogeneity, anisotropy,
+      crystalline, granular, composite, and random structure, and texture.
+74Fxx:
+  title: Coupling of solid mechanics with other effects
+  topics: MSC2020 subjects
+  description: >-
+    Coupling of solid mechanics with other effects: the sub-area 74Fxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for the coupling of solids with other effects: heat, fluids,
+      electromagnetic fields, mixtures, and chemical reactions.
+74Gxx:
+  title: Equilibrium (steady-state) problems in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Equilibrium (steady-state) problems in solid mechanics: the sub-area 74Gxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for equilibrium problems in the mechanics of solids: solutions and
+      their approximation, existence, uniqueness, and regularity, Saint-Venant's principle,
+      buckling, energy minimization, and stress concentrations.
+74Hxx:
+  title: Dynamical problems in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Dynamical problems in solid mechanics: the sub-area 74Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for dynamical problems in the mechanics of solids: solutions and their
+      approximation, existence, uniqueness, and regularity, vibrations, stability,
+      bifurcation, and long-time behaviour.
+74Jxx:
+  title: Waves in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Waves in solids: linear, bulk, and surface waves, scattering, nonlinear and solitary
+    waves, and shocks: the sub-area 74Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for waves in solids: linear, bulk, and surface waves, scattering,
+      nonlinear and solitary waves, and shocks.
+74Kxx:
+  title: Thin bodies, structures
+  topics: MSC2020 subjects
+  description: >-
+    Thin bodies and structures: strings, rods, membranes, plates, shells, junctions, and thin
+    films: the sub-area 74Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for thin bodies and structures: strings, rods, membranes, plates,
+      shells, junctions, and thin films.
+74Lxx:
+  title: Special subfields of solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Special subfields of solid mechanics: the sub-area 74Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special subfields of the mechanics of solids: geophysical and
+      biomechanical problems, and the mechanics of soil and rock.
+74Mxx:
+  title: Special kinds of problems in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Special problems in the mechanics of solids: smart materials, friction, contact, impact,
+    and micromechanics: the sub-area 74Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special problems in the mechanics of solids: smart materials,
+      friction, contact, impact, and micromechanics.
+74Nxx:
+  title: Phase transformations in solids
+  topics: MSC2020 subjects
+  description: >-
+    Phase transformations in solids: the sub-area 74Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for phase transformations in solids: crystals, displacive and diffusive
+      transformations, microstructure, phase boundaries, and hysteresis.
+74Pxx:
+  title: Optimization problems in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Optimization problems in solid mechanics: the sub-area 74Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for optimization problems in the mechanics of solids: compliance and
+      weight, and topological and geometrical methods.
+74Qxx:
+  title: Homogenization, determination of effective properties in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Homogenization, determination of effective properties in solid mechanics: the sub-area
+    74Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for homogenization in the mechanics of solids: equilibrium and
+      dynamical problems, effective equations, and bounds on effective properties.
+74Rxx:
+  title: Fracture and damage
+  topics: MSC2020 subjects
+  description: >-
+    Fracture and damage of solids: brittle, high-velocity, and other fracture: the sub-area
+    74Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for fracture and damage of solids: brittle, high-velocity, and other
+      fracture.
+74Sxx:
+  title: Numerical and other methods in solid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Numerical and other methods in solid mechanics: the sub-area 74Sxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for numerical and other methods in the mechanics of solids: finite
+      elements, volumes, and differences, boundary elements, spectral and stochastic methods,
+      and complex variables.

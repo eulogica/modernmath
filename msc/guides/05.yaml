@@ -1,0 +1,266 @@
+# The reading guides of the area 05-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+05-XX:
+  title: Combinatorics
+  topics: enumeration, matroids, graphs, and Ramsey theory
+  description: >-
+    An introduction to combinatorics: counting, matroids and designs, graphs, extremal set
+    theory, Ramsey theory, and Young tableaux.
+  about:
+    - >-
+      Combinatorics studies finite and discrete structures: how many there are of a given
+      kind, and how large or how regular they can be. Enumerative combinatorics counts them,
+      for instance by [double counting](05-combinatorics/25-double-counting), by the
+      [inclusion–exclusion principle](05-combinatorics/26-inclusion-exclusion), or with a
+      recurrence, as for the [Catalan numbers](05-combinatorics/30-catalan-numbers). A
+      [graph](05-combinatorics/10-graphs-and-degrees) records which pairs of points are
+      joined, and a [matroid](05-combinatorics/35-matroids) is a family of sets that behaves
+      like the linearly independent sets of vectors.
+    - >-
+      Extremal combinatorics asks how large a structure can be when some pattern is forbidden
+      in it, as in [Turán's theorem](05-combinatorics/19-turan-theorem) on graphs and
+      [Sperner's theorem](05-combinatorics/06-sperner-theorem) on families of sets. Ramsey
+      theory finds patterns that cannot be avoided: by
+      [Hindman's theorem](05-combinatorics/02-hindman-theorem), whenever the positive integers
+      are divided into finitely many classes, one class contains all the finite sums of an
+      infinite sequence.
+05Axx:
+  title: Enumerative combinatorics
+  topics: partitions, Catalan numbers, and double counting
+  description: >-
+    Counting finite objects: double counting, inclusion–exclusion, derangements, Stirling,
+    Bell, and Catalan numbers, partitions of integers, and where to start.
+  about:
+    - >-
+      Enumerative combinatorics finds the number of the finite objects of a given kind.
+      [Double counting](05-combinatorics/25-double-counting) counts the pairs of a relation in
+      two ways, and the
+      [inclusion–exclusion principle](05-combinatorics/26-inclusion-exclusion) computes the
+      number of elements of a union of finite sets from those of the intersections.
+    - >-
+      Many counting problems lead to the same sequences of numbers. The
+      [Catalan numbers](05-combinatorics/30-catalan-numbers) count binary trees, words of
+      balanced brackets, and other objects that are built from two smaller ones of the same
+      kind; the [Bell numbers](05-combinatorics/29-bell-numbers) count the partitions of a
+      set, and the [Stirling numbers](05-combinatorics/28-stirling-numbers) those with a given
+      number of blocks. A [partition of an integer](05-combinatorics/33-integer-partitions)
+      writes it as a sum of positive integers without regard to their order, and a
+      [Young diagram](05-combinatorics/53-young-diagrams) draws the partition as rows of
+      cells.
+  start:
+    - heading: Methods of counting
+      entries:
+        - entry: 05-combinatorics/25-double-counting
+          text: Double counting
+          about: Counting the pairs of a relation in two ways, and the equations and inequalities this gives.
+        - entry: 05-combinatorics/26-inclusion-exclusion
+          text: The inclusion–exclusion principle
+          about: The number of elements of a union of finite sets.
+        - entry: 05-combinatorics/27-derangements
+          text: Derangements
+          about: The permutations that move every element.
+    - heading: Sequences of numbers
+      entries:
+        - entry: 05-combinatorics/28-stirling-numbers
+          text: Stirling numbers
+          about: Permutations by their cycles, and partitions of a set by their blocks.
+        - entry: 05-combinatorics/29-bell-numbers
+          text: Bell numbers
+          about: The number of all partitions of a set.
+        - entry: 05-combinatorics/30-catalan-numbers
+          text: Catalan numbers
+          about: Binary trees, balanced brackets, and divisions of a polygon.
+    - heading: Partitions of integers
+      entries:
+        - entry: 05-combinatorics/32-integer-compositions
+          text: Compositions of integers
+          about: Sums of positive integers in which the order matters.
+        - entry: 05-combinatorics/33-integer-partitions
+          text: Partitions of integers
+          about: Sums of positive integers in which the order does not matter.
+        - entry: 05-combinatorics/53-young-diagrams
+          text: Young diagrams
+          about: The partitions of integers as arrangements of cells.
+05Bxx:
+  title: Designs and configurations
+  topics: matroids, block designs, and tilings
+  description: >-
+    Designs and configurations: block designs, projective planes, matroids with their bases,
+    circuits, rank, and duality, and tilings, and where to start.
+  about:
+    - >-
+      An [incidence system](05-combinatorics/50-incidence-systems-and-designs) consists of
+      points and of blocks, which are sets of points, and a block design is a finite incidence
+      system that satisfies conditions of regularity. In a
+      [projective plane](05-combinatorics/51-projective-planes) any two points lie on exactly
+      one line and any two lines meet in exactly one point.
+    - >-
+      A [matroid](05-combinatorics/35-matroids) is a set with a family of independent subsets
+      that behaves like the linearly independent subsets of a vector space. It has bases, a
+      [rank](05-combinatorics/39-matroid-rank), a
+      [closure operator](05-combinatorics/37-matroid-closure), and
+      [circuits](05-combinatorics/38-matroid-circuits), its minimal dependent sets, and the
+      complements of its bases are the bases of its
+      [dual](05-combinatorics/36-matroid-duality-minors). A
+      [tiling](05-combinatorics/52-tiles-and-tilings) covers a space with copies of given
+      sets, so that every point belongs to exactly one copy.
+  start:
+    - heading: Designs, planes, and tilings
+      entries:
+        - entry: 05-combinatorics/50-incidence-systems-and-designs
+          text: Incidence systems and block designs
+          about: Points and blocks, and the finite systems with conditions of regularity.
+        - entry: 05-combinatorics/51-projective-planes
+          text: Projective planes
+          about: Points and lines, any two of which determine a line or a point.
+        - entry: 05-combinatorics/52-tiles-and-tilings
+          text: Tiles and tilings
+          about: Tilings in a discrete setting, by the translates of prototiles under a group.
+    - heading: Matroids
+      entries:
+        - entry: 05-combinatorics/35-matroids
+          text: Matroids
+          about: Independent sets and bases.
+        - entry: 05-combinatorics/38-matroid-circuits
+          text: Circuits of a matroid
+          about: The minimal dependent sets, which are the cycles in the matroid of a graph.
+        - entry: 05-combinatorics/36-matroid-duality-minors
+          text: Duality and minors
+          about: The dual matroid, and the matroids obtained by deletion and contraction.
+05Cxx:
+  title: Graph theory
+  topics: trees, colourings, matchings, and extremal problems
+  description: >-
+    An introduction to graph theory: degrees, paths, trees, colourings, matchings, extremal
+    graph theory, directed graphs, and infinite graphs, and where to start.
+  about:
+    - >-
+      A [graph](05-combinatorics/10-graphs-and-degrees) consists of vertices, some of which
+      are joined in pairs by edges. It is [connected](05-combinatorics/12-connected-graphs) if
+      one can walk along its edges from every vertex to every other one, and a
+      [tree](05-combinatorics/14-trees-and-forests) is a connected graph without cycles. A
+      [colouring](05-combinatorics/17-graph-colourings) gives different colours to adjacent
+      vertices, and a [matching](05-combinatorics/18-matchings-and-tutte-theorem) is a set of
+      edges no two of which have a common end.
+    - >-
+      Extremal graph theory asks how many edges a graph can have if it does not contain a
+      given graph. [Turán's theorem](05-combinatorics/19-turan-theorem) answers this for
+      complete graphs, and the [Erdős–Stone theorem](05-combinatorics/21-erdos-stone-theorem)
+      gives the order of growth for the other graphs that are not bipartite.
+      [Szemerédi's regularity lemma](05-combinatorics/23-szemeredi-regularity-lemma) divides
+      every large graph into a bounded number of parts whose pairs mostly look like random
+      graphs.
+    - >-
+      The edges of a [quiver](05-combinatorics/41-quivers) have a direction, and those of a
+      [hypergraph](05-combinatorics/49-hypergraphs) can have any number of elements. By
+      [Kőnig's infinity lemma](05-combinatorics/01-koenig-infinity-lemma), an infinite
+      connected graph in which every vertex has only finitely many neighbours contains an
+      infinite path. For a graph on a standard Borel space one asks how many colours a
+      [Borel edge colouring](05-combinatorics/61-borel-edge-colourings) needs, and for the
+      graphs of lattice actions how many an
+      [oriented colouring](05-combinatorics/59-oriented-lattice-colourings) needs.
+  start:
+    - heading: First notions
+      entries:
+        - entry: 05-combinatorics/10-graphs-and-degrees
+          text: Graphs and degrees
+          about: Vertices, edges, and the number of the neighbours of a vertex.
+        - entry: 05-combinatorics/11-walks-paths-cycles
+          text: Walks, paths, and cycles
+          about: The ways through a graph.
+        - entry: 05-combinatorics/14-trees-and-forests
+          text: Trees and forests
+          about: The connected graphs without cycles.
+        - entry: 05-combinatorics/17-graph-colourings
+          text: Colourings of graphs
+          about: How many colours the vertices of a graph need.
+        - entry: 05-combinatorics/18-matchings-and-tutte-theorem
+          text: Matchings and Tutte's theorem
+          about: When the vertices can be paired off with neighbours.
+    - heading: Extremal graph theory
+      entries:
+        - entry: 05-combinatorics/19-turan-theorem
+          text: Turán's theorem
+          about: The largest number of edges of a graph without a given complete subgraph.
+        - entry: 05-combinatorics/21-erdos-stone-theorem
+          text: The Erdős–Stone theorem
+          about: The order of growth of that number for forbidden graphs that are not bipartite.
+        - entry: 05-combinatorics/23-szemeredi-regularity-lemma
+          text: Szemerédi's regularity lemma
+          about: The division of every large graph into parts that look random.
+    - heading: Directed and infinite graphs
+      entries:
+        - entry: 05-combinatorics/41-quivers
+          text: Quivers and directed graphs
+          about: Vertices joined by arrows.
+        - entry: 05-combinatorics/01-koenig-infinity-lemma
+          text: Kőnig's infinity lemma
+          about: Infinite paths in infinite graphs.
+        - entry: 05-combinatorics/56-ends-of-graphs
+          text: Ends of graphs
+          about: The ways in which an infinite graph goes to infinity.
+05Dxx:
+  title: Extremal combinatorics
+  topics: Ramsey theory and extremal set theory
+  description: >-
+    Extremal combinatorics: Sperner's theorem, intersecting families, Hindman's theorem, the
+    Hales–Jewett theorem, and Hall's marriage theorem, and where to start.
+  about:
+    - >-
+      Extremal set theory asks how large a family of sets can be if a configuration is
+      forbidden in it. [Sperner's theorem](05-combinatorics/06-sperner-theorem) treats the
+      families in which no member contains another one, and an
+      [intersecting family](05-combinatorics/08-intersecting-families) is one in which any two
+      members have a common element.
+      [Hall's marriage theorem](05-combinatorics/04-hall-marriage-theorem) says when pairwise
+      different elements can be chosen from finite sets, one from each.
+    - >-
+      Ramsey theory shows that some patterns occur in one of the classes whenever a structure
+      is divided into finitely many classes. By
+      [Hindman's theorem](05-combinatorics/02-hindman-theorem) the pattern can be all the
+      finite sums of an infinite sequence of positive integers, and by the
+      [Hales–Jewett theorem](05-combinatorics/03-hales-jewett-theorem) a combinatorial line of
+      words. The [pigeonhole principle](05-combinatorics/05-pigeonhole-principle) says that,
+      if more objects than boxes are given, one of the boxes contains at least two objects.
+  start:
+    - heading: Families of sets
+      entries:
+        - entry: 05-combinatorics/06-sperner-theorem
+          text: Sperner's theorem
+          about: The families in which no set contains another.
+        - entry: 05-combinatorics/07-kruskal-katona-theorem
+          text: The Kruskal–Katona theorem
+          about: How small the shadow of a family can be.
+        - entry: 05-combinatorics/08-intersecting-families
+          text: Intersecting families
+          about: The families in which any two sets meet.
+        - entry: 05-combinatorics/04-hall-marriage-theorem
+          text: Hall's marriage theorem
+          about: Different representatives of finite sets.
+    - heading: Ramsey theory
+      entries:
+        - entry: 05-combinatorics/05-pigeonhole-principle
+          text: The pigeonhole principle
+          about: More objects than boxes.
+        - entry: 05-combinatorics/03-hales-jewett-theorem
+          text: The Hales–Jewett theorem
+          about: Combinatorial lines of one colour.
+        - entry: 05-combinatorics/02-hindman-theorem
+          text: Hindman's theorem
+          about: Infinite sequences whose finite sums have one colour.
+05Exx:
+  title: Algebraic combinatorics
+  topics: semistandard Young tableaux
+  description: >-
+    Algebraic combinatorics in ModernMath: semistandard Young tableaux and the Kostka numbers,
+    in the sub-area for symmetric functions and group actions.
+  about:
+    - >-
+      This sub-area is for the combinatorics of algebraic structures: symmetric functions, the
+      combinatorial side of representation theory, algebraic geometry, and commutative
+      algebra, group actions on combinatorial structures, association schemes, and simplicial
+      complexes.
+    - >-
+      A [semistandard Young tableau](05-combinatorics/54-semistandard-tableaux) is a filling
+      of the cells of a [Young diagram](05-combinatorics/53-young-diagrams) with nonnegative
+      integers that increase weakly along the rows and strictly down the columns. The numbers
+      of such fillings with a given content are the Kostka numbers.

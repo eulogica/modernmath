@@ -1,0 +1,39 @@
+# The reading guides of the area 41-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+41-XX:
+  title: Approximations and expansions
+  topics: approximation by polynomials and quadrature
+  description: >-
+    Approximation theory in ModernMath: approximation by polynomials and Weierstrass's
+    theorem, approximate identities, and the trapezoidal rule.
+  about:
+    - >-
+      Approximation theory asks how closely a function can be approximated by simpler
+      functions. The page about
+      [approximation by polynomials](41-approximations-and-expansions/01-approximation-by-polynomials)
+      treats continuous functions on a compact interval, and that about
+      [peak functions](41-approximations-and-expansions/02-peak-functions) the integrals that
+      concentrate near a point. The
+      [trapezoidal rule](41-approximations-and-expansions/03-trapezoidal-rule) approximates an
+      integral by a finite sum.
+41Axx:
+  title: Approximations and expansions
+  topics: polynomials, peak functions, and the trapezoidal rule
+  description: >-
+    Approximations and expansions: approximation by polynomials, peak functions and
+    approximate identities, and the trapezoidal rule.
+  about:
+    - >-
+      How closely can a continuous function on a compact interval be approximated by
+      [polynomials](41-approximations-and-expansions/01-approximation-by-polynomials) of a
+      given degree? If nonnegative functions have total mass close to \(1\), concentrated near
+      one point, then the integrals of a function against them tend to its value at this
+      point; such functions are called
+      [peak functions](41-approximations-and-expansions/02-peak-functions).
+    - >-
+      The [trapezoidal rule](41-approximations-and-expansions/03-trapezoidal-rule) divides an
+      interval into parts of the same length and replaces the function by a linear function on
+      each part.
+    - >-
+      This sub-area, the only one of its area, is also for interpolation, splines, rational
+      and Padé approximation, inequalities, widths, best approximation, and asymptotic
+      expansions.

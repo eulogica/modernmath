@@ -5,18 +5,15 @@ description: "Approximations and expansions: approximation of continuous functio
 (sec-about-approximations-and-expansions)=
 # Approximations and expansions
 
-This area of [ModernMath](#sec-modernmath) is the area 41-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat the approximation of functions by simpler functions, and in
-particular the error of the approximation. Permanent tags assigned in this area begin with Z5.
+This area of [ModernMath](#sec-modernmath) is the area 41-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/41-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z5.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/41-XX/) shows the area with its
-sub-areas and subjects.
-*41Axx Approximations and expansions* treats [Bernstein polynomials, interpolation, the best
-approximation by polynomials, and its error](#sec-approximation-by-polynomials); [integrals of a
-function against peak functions](#sec-peak-functions), which approximate its value at a point; and
-[the trapezoidal rule](#sec-trapezoidal-rule), which approximates an integral over an interval by a
-finite sum.
+* [41Axx Approximations and expansions](https://modernmath.com/msc/41Axx/):
+  approximation by polynomials, peak functions and approximate identities, and the
+  trapezoidal rule.
 
 That polynomials are dense in the space of the continuous functions on a compact interval is a
 special case of the [Stone–Weierstrass theorem](#sec-stone-weierstrass) of general topology. On

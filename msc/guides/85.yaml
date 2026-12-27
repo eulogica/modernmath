@@ -1,0 +1,22 @@
+# The reading guides of the area 85-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+85-XX:
+  title: Astronomy and astrophysics
+  topics: stars, galaxies, and cosmology
+  description: >-
+    Astronomy and astrophysics: the dynamics and the structure of stars and galaxies,
+    radiation, and cosmology: the area 85-XX of MSC2020.
+  about:
+    - >-
+      This area is for the mathematics of stars, galaxies, and planets: their dynamics and
+      structure, planetary atmospheres, radiation, the motion of cosmic gases, statistical
+      astronomy, and cosmology.
+85Axx:
+  title: Astronomy and astrophysics
+  topics: MSC2020 subjects
+  description: >-
+    Astronomy and astrophysics: the sub-area 85Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for astronomy and astrophysics: the dynamics and structure of stars and
+      galaxies, planetary atmospheres, radiative transfer, hydrodynamic problems, statistical
+      astronomy, and astrophysical cosmology.

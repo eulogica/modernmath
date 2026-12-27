@@ -1,0 +1,147 @@
+# The reading guides of the area 57-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+57-XX:
+  title: Manifolds and cell complexes
+  topics: covering spaces, hyperbolic manifolds, and simplicial volume
+  description: >-
+    Manifolds and cell complexes in ModernMath: covering spaces, CW complexes, orientations,
+    hyperbolic manifolds, and simplicial volume.
+  about:
+    - >-
+      A [covering map](57-manifolds-and-cell-complexes/01-covering-maps) wraps a space over
+      another one in such a way that every small open set is covered by disjoint copies of
+      itself, as the line covers the circle. A
+      [CW complex](57-manifolds-and-cell-complexes/04-relative-cw-complexes) is a space that
+      is built by attaching cells.
+    - >-
+      A closed manifold with an
+      [orientation](57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes)
+      has a fundamental class, whose size is the
+      [simplicial volume](57-manifolds-and-cell-complexes/06-simplicial-volume) of the
+      manifold. For a
+      [hyperbolic manifold](57-manifolds-and-cell-complexes/07-hyperbolic-manifolds), whose
+      curvature is \(-1\) everywhere, it is proportional to the volume, which
+      [rigidity](57-manifolds-and-cell-complexes/08-rigidity-and-volume) makes an invariant of
+      the topology in dimension at least three.
+57Kxx:
+  title: Low-dimensional topology in specific dimensions
+  topics: rigidity and volume of hyperbolic manifolds
+  description: >-
+    Topology in specific dimensions in ModernMath: the rigidity of hyperbolic manifolds of
+    dimension at least three, and their volumes.
+  about:
+    - >-
+      In dimension at least three a manifold has, up to isometry, at most one complete
+      [hyperbolic metric](57-manifolds-and-cell-complexes/08-rigidity-and-volume) of finite
+      volume, so that this volume is an invariant of its topology.
+    - >-
+      This sub-area is for knots and their invariants, surfaces and their mapping class
+      groups, 3-manifolds and 4-manifolds with their invariants and structures, and knots in
+      higher dimensions.
+57Mxx:
+  title: General low-dimensional topology
+  topics: covering spaces and deck transformations
+  description: >-
+    Covering spaces: covering maps, the lifting of paths and homotopies, group actions with
+    their orbit spaces, and deck transformations.
+  about:
+    - >-
+      A map is a [covering map](57-manifolds-and-cell-complexes/01-covering-maps) if every
+      point of the target has an open neighbourhood whose inverse image is a disjoint union of
+      copies of it. Paths and homotopies can be
+      [lifted](57-manifolds-and-cell-complexes/02-covering-lifts) in exactly one way from a
+      given initial point. A group that acts in a suitable way gives a covering of its orbit
+      space, and its elements are then
+      [deck transformations](57-manifolds-and-cell-complexes/03-deck-transformations). The
+      pages build on each other in this order.
+    - >-
+      This sub-area is also for fundamental groups and presentations, topological methods in
+      group theory, branched coverings, wild embeddings, and geometric structures and group
+      actions in low dimensions.
+57Nxx:
+  title: Topological manifolds
+  topics: orientations, simplicial volume, and hyperbolic manifolds
+  description: >-
+    Topological manifolds in ModernMath: orientations and fundamental classes, simplicial
+    volume, and hyperbolic manifolds.
+  about:
+    - >-
+      An
+      [orientation](57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes)
+      of a manifold is a consistent choice of generators of its local homology groups, and a
+      closed connected oriented manifold has a fundamental class. The
+      [simplicial volume](57-manifolds-and-cell-complexes/06-simplicial-volume) is the infimum
+      of the sums of the absolute values of the coefficients of the real cycles that represent
+      this class.
+    - >-
+      A [hyperbolic manifold](57-manifolds-and-cell-complexes/07-hyperbolic-manifolds) is a
+      complete Riemannian manifold whose sectional curvature is \(-1\) everywhere.
+    - >-
+      This sub-area is also for infinite-dimensional manifolds, embeddings, isotopy, tameness,
+      the Schoenflies problem, microbundles, cobordism, transversality, and stratifications.
+57Pxx:
+  title: Generalized manifolds
+  topics: MSC2020 subjects
+  description: >-
+    Generalized manifolds: local properties, and Poincaré duality spaces: the sub-area 57Pxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for generalized manifolds: local properties, and Poincaré duality
+      spaces.
+57Qxx:
+  title: PL-topology
+  topics: relative CW complexes
+  description: >-
+    Complexes in ModernMath: relative CW complexes, spaces that are built from a subspace by
+    attaching cells of increasing dimension.
+  about:
+    - >-
+      A [CW complex](57-manifolds-and-cell-complexes/04-relative-cw-complexes) is partitioned
+      into cells, which are open discs of various dimensions, and every cell is attached along
+      its boundary to cells of smaller dimension. A relative CW complex starts from a given
+      space.
+    - >-
+      This sub-area is for simple homotopy type and torsion, triangulations, PL-structures,
+      embeddings, isotopy, cobordism, and transversality in PL-topology, and discrete Morse
+      theory.
+57Rxx:
+  title: Differential topology
+  topics: smooth structures, embeddings, foliations, and cobordism
+  description: >-
+    Smooth structures, embeddings, foliations, surgery, and cobordism: the sub-area 57Rxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for differential topology: smoothing and triangulation, characteristic
+      classes, vector fields, foliations, embeddings and immersions, singularities of maps,
+      diffeomorphisms, exotic structures, Morse theory, surgery, and cobordism.
+57Sxx:
+  title: Topological transformation groups
+  topics: MSC2020 subjects
+  description: >-
+    Topological transformation groups: the sub-area 57Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for topological transformation groups: groups of homeomorphisms and
+      diffeomorphisms, toric topology, actions of compact Lie groups, finite groups, and
+      noncompact Lie groups, and discontinuous groups.
+57Txx:
+  title: Homology and homotopy of topological groups and related structures
+  topics: MSC2020 subjects
+  description: >-
+    Homology and homotopy of topological groups and related structures: the sub-area 57Txx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the homology and the homotopy of topological groups, Lie groups,
+      homogeneous spaces, and H-spaces, with Hopf algebras and bar constructions.
+57Zxx:
+  title: Relations of manifolds and cell complexes with science and engineering
+  topics: MSC2020 subjects
+  description: >-
+    Relations of manifolds and cell complexes with science and engineering: the sub-area 57Zxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for relations of manifolds and cell complexes with physics, biology,
+      chemistry, engineering, and computer and data science.

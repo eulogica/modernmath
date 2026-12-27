@@ -1,0 +1,96 @@
+# The reading guides of the area 49-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+49-XX:
+  title: Calculus of variations and optimal control; optimization
+  topics: the direct method and variational inequalities
+  description: >-
+    Calculus of variations in ModernMath: the direct method, which proves that functionals
+    have minima, and variational inequalities.
+  about:
+    - >-
+      The calculus of variations looks for the functions at which a functional, such as an
+      energy or a length, is smallest. The
+      [direct method](49-calculus-of-variations/01-direct-method) proves that a minimum exists
+      by taking a sequence of functions along which the values of the functional tend to its
+      infimum. A minimiser on a convex set satisfies a
+      [variational inequality](49-calculus-of-variations/02-variational-inequalities).
+49Jxx:
+  title: Existence theories in calculus of variations and optimal control
+  topics: the direct method and variational inequalities
+  description: >-
+    Existence of minima: the direct method in the calculus of variations, weak lower
+    semicontinuity, and variational inequalities.
+  about:
+    - >-
+      The [direct method](49-calculus-of-variations/01-direct-method) takes a sequence along
+      which a functional tends to its infimum, extracts a subsequence that converges in a weak
+      topology, and uses the semicontinuity of the functional. On a convex set the derivative
+      at a minimiser need not vanish; the condition that it satisfies instead is a
+      [variational inequality](49-calculus-of-variations/02-variational-inequalities).
+    - >-
+      This sub-area is also for the existence of optimal controls, minimax problems, nonsmooth
+      analysis, and set-valued analysis.
+49Kxx:
+  title: Optimality conditions
+  topics: MSC2020 subjects
+  description: >-
+    Optimality conditions: the sub-area 49Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the conditions that are satisfied at an optimum, for free problems,
+      for optimal control, and for minimax problems, and the sensitivity of the solutions.
+49Lxx:
+  title: Hamilton-Jacobi theories
+  topics: MSC2020 subjects
+  description: >-
+    Hamilton-Jacobi theories: the sub-area 49Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Hamilton–Jacobi equations in optimal control and differential
+      games, dynamic programming, and viscosity solutions.
+49Mxx:
+  title: Numerical methods in optimal control
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods in optimal control: the sub-area 49Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods in optimal control: Newton-type methods,
+      relaxation, discrete approximations, decomposition, duality, and nonlinear programming.
+49Nxx:
+  title: Miscellaneous topics in calculus of variations and optimal control
+  topics: MSC2020 subjects
+  description: >-
+    Miscellaneous topics in calculus of variations and optimal control: the sub-area 49Nxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other topics in optimal control: linear-quadratic problems,
+      duality, periodic and impulsive control, incomplete information, feedback, regularity,
+      differential games, and mean field games.
+49Qxx:
+  title: Manifolds and measure-geometric topics
+  topics: minimal surfaces, geometric measure theory, and optimal transport
+  description: >-
+    Manifolds and measure-geometric topics: the sub-area 49Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for variational problems of geometry: minimal surfaces, the
+      optimization of shapes, geometric measure theory with currents, and optimal
+      transportation.
+49Rxx:
+  title: Variational methods for eigenvalues of operators
+  topics: MSC2020 subjects
+  description: >-
+    Variational methods for the eigenvalues of operators: the sub-area 49Rxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for variational methods for the eigenvalues of operators.
+49Sxx:
+  title: Variational principles of physics
+  topics: MSC2020 subjects
+  description: >-
+    The variational principles of physics: the sub-area 49Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the variational principles of physics.
