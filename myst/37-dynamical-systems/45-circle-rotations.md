@@ -326,13 +326,13 @@ of that theorem.
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the circle of length $p$ is the group `AddCircle` with the
-parameter $p$. The density of the integer multiples of an element of infinite order is in
-`Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury Kudryashov). Dirichlet's approximation theorem is in
-`Mathlib/NumberTheory/WellApproximable.lean` for the circle (by Oliver Nash) and in
+parameter $p$. The orders of its elements are in `Mathlib/Topology/Instances/AddCircle/Defs.lean` (by Oliver Nash), and the density of the
+integer multiples of an element of infinite order is in `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean` (by Yury Kudryashov).
+Dirichlet's approximation theorem is in `Mathlib/NumberTheory/WellApproximable.lean` for the circle (by Oliver Nash) and in
 `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` for real numbers (by Michael Geißer and Michael Stoll). Forward orbits of
 irrational rotations, the alternative between dense and finite orbits, closed invariant sets, and the approximation from below are in
 `TauCeti/Dynamics/Rotation/Orbit.lean`, and the points of the orbit of $0$ under a rational rotation are in `TauCeti/Algebra/AddCircle.lean`
-(both by the Tau Ceti contributors). The closed invariant sets of rational rotations ({prf:ref}`thm-orbits-of-rational-rotations`(3)), the
+(both by the Tau Ceti contributors). The invariant sets of rational rotations ({prf:ref}`thm-orbits-of-rational-rotations`(3)), the
 description of the isometries of the circle ({prf:ref}`prop-isometries-of-the-circle`), the uniform bound for the times of return
 ({prf:ref}`prop-uniform-returns-of-irrational-rotations`), and the classification of the rotations up to conjugacy
-({prf:ref}`thm-conjugate-circle-rotations`) are not formalised there.
+({prf:ref}`thm-conjugate-circle-rotations`) are not formalised in these libraries.

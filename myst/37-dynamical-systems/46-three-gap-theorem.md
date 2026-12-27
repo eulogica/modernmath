@@ -702,11 +702,13 @@ property of lattices in the plane {cite:p}`MarklofStrombergsson2017`.
 The formalisation links on this page point to Mathlib and to Tau Ceti. The points, the gaps, and the three gap theorem are in the directory
 `TauCeti/Dynamics/Rotation/ThreeGap` (by the Tau Ceti contributors): `Basic.lean` contains the theorem, with the numbers of the gaps,
 `ContFract.lean` the lengths in terms of the continued fraction, and `Golden.lean` the golden rotation. There the points are given by their
-fractional parts, the gaps form a multiset of real numbers, and the statements need no assumption that the first $N$ points are different.
-The numerators and denominators of the convergents, the errors, and their recursions are in
-`TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` (by the same authors). They rest on the continued fractions of Mathlib,
-in `Mathlib/Algebra/ContinuedFractions` (by Kevin Kappelmann), and on the convergents in
-`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` (by Michael Geißer and Michael Stoll). The division of a longest gap by a new
-point ({prf:ref}`prop-adding-a-point`), the numbers of points with two lengths for a general irrational number
-({prf:ref}`thm-two-gap-lengths`), and the quotient of the longest and the shortest gap ({prf:ref}`cor-longest-and-shortest-gaps`) are not
-formalised there.
+fractional parts, the gaps are defined only for the first points of an orbit and form a multiset of real numbers, and the statements need no
+assumption that the first $N$ points are different. The numerators and denominators of the convergents, the errors, and their recursions are
+in `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions` (by the same authors). They rest on the continued fractions of
+Mathlib, in the files of Kevin Kappelmann in `Mathlib/Algebra/ContinuedFractions`, and on the convergents in
+`Mathlib/NumberTheory/DiophantineApproximation/Basic.lean` (by Michael Geißer and Michael Stoll). The irrationality of the golden ratio is
+in `Mathlib/NumberTheory/Real/GoldenRatio.lean` (by Anatole Dedecker, Alexey Soloyev, Junyan Xu, and Kamila Szewczyk). The number of
+different lengths in terms of $r+s$ ({prf:ref}`prop-number-of-gap-lengths`(3) and (4)), the division of a longest gap by a new point
+({prf:ref}`prop-adding-a-point`), and the quotient of the longest and the shortest gap ({prf:ref}`cor-longest-and-shortest-gaps`) are not
+formalised in these libraries. Of the numbers of points with two lengths for a general irrational number ({prf:ref}`thm-two-gap-lengths`)
+they contain only the denominators $q_k$ with $k\geq2$, by the formal version of {prf:ref}`cor-gaps-at-denominators`.
