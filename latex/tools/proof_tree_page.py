@@ -547,7 +547,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 .graph-wrap svg a{text-decoration:none}
 </style><script src="../../search/search.js" defer></script>
 </head><body>
-<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
+<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>

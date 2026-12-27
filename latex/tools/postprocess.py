@@ -674,7 +674,7 @@ def add_chrome(soup, depth):
     elif toc:
         toc.insert(0, frag(f'<form class="mm-search" action="{p}../search/" role="search" '
                            'style="margin:.4em .6em .8em">'
-                           '<input type="search" name="q" placeholder="Search ModernMath (/)" '
+                           '<input type="search" placeholder="Search ModernMath (/)" '
                            'aria-label="Search ModernMath"/></form>')[0])
     if toc and not toc.find("ul", class_="extra-nav"):
         for a in toc.find_all("a", href=re.compile(r"dep_graph_document\.html$")):

@@ -473,7 +473,7 @@ def page(t, code, guide=None, lib=None):
                    + guide_html(t, code, guide))
     return f'''<!DOCTYPE html>
 <html lang="en">{head_html(t, code, guide, f'<link rel="stylesheet" href="{BASE}msc.css">')}<body>
-<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
+<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
 {heading}
@@ -716,7 +716,7 @@ def area_page(t, code, guide=None, lib=None):
 <button class="burger" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false">{icon(BARS)}</button>
 <a class="home" href="/"><img class="light" src="{BASE}img/logo.svg" alt=""><img class="dark" src="{BASE}img/logo-dark.svg" alt="">ModernMath</a>
 <nav aria-label="ModernMath">{nav_html()}</nav>
-<form class="mm-search" action="/search/" role="search">{icon(LENS)}<input type="search" name="q" placeholder="Search" aria-label="Search ModernMath"><span class="keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span></form>
+<form class="mm-search" action="/search/" role="search">{icon(LENS)}<input type="search" placeholder="Search" aria-label="Search ModernMath"><span class="keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span></form>
 <a class="lens" href="/search/" aria-label="Search">{icon(LENS)}</a>
 <button class="theme" type="button" aria-label="Switch between the light and the dark theme">{icon(SUN, "light")}{icon(MOON, "dark")}</button>
 </div></header>
