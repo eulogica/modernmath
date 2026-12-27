@@ -422,3 +422,540 @@ cor:convergence-in-distribution-characteristic-functions:
       and (c), for random variables with values in a finite-dimensional real
       space with an inner product.
     checked: 2026-12-26
+
+# 05-variance-and-covariance
+
+def:expectation:
+  - decl: [ProbabilityTheory.IdentDistrib, ProbabilityTheory.HasLaw,
+      MeasureTheory.HasPDF, MeasureTheory.pdf]
+    match: definition
+    note: >-
+      The expectation is the integral and has only a notation. IdentDistrib and
+      HasLaw say that two random variables have the same distribution, and that
+      a random variable has a given distribution. HasPDF says that a random
+      variable has a density, and pdf is a choice of this density.
+    checked: 2026-12-26
+
+prop:expectation-from-distribution:
+  - decl: [ProbabilityTheory.HasLaw.integral_comp,
+      ProbabilityTheory.HasLaw.lintegral_comp,
+      ProbabilityTheory.HasLaw.integrable_comp,
+      MeasureTheory.pdf.integral_pdf_smul,
+      MeasureTheory.pdf.lintegral_pdf_mul,
+      MeasureTheory.pdf.integrable_pdf_smul_iff,
+      ProbabilityTheory.IdentDistrib.comp,
+      ProbabilityTheory.IdentDistrib.integrable_iff,
+      ProbabilityTheory.IdentDistrib.integral_eq]
+    match: same
+    note: >-
+      The first three are (1), where the third one is one direction of the
+      equivalence; the next three are (2), for the density pdf; and the last
+      three are (3).
+    checked: 2026-12-26
+
+thm:expectation-of-independent-product:
+  - decl: [ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun,
+      ProbabilityTheory.IndepFun.integrable_mul,
+      ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral,
+      ProbabilityTheory.iIndepFun.integral_prod_eq_prod_integral,
+      ProbabilityTheory.IndepFun.integrable_bilin,
+      ProbabilityTheory.IndepFun.integral_bilin]
+    match: same
+    note: >-
+      In this order: (1), the two claims of (2), the formula of (3), and the two
+      claims of (4). The formulas for real variables hold in Mathlib without the
+      assumption of integrability, since the integral of a function that is not
+      integrable is defined to be 0.
+    checked: 2026-12-26
+
+def:variance-covariance:
+  - decl: [ProbabilityTheory.variance, ProbabilityTheory.evariance,
+      ProbabilityTheory.covariance, ProbabilityTheory.moment,
+      ProbabilityTheory.centralMoment]
+    match: definition
+    note: >-
+      evariance is the variance with values in [0, ∞], and it is infinite if X
+      is not square integrable. The variance as a real number is 0 in this case.
+    checked: 2026-12-26
+
+prop:rules-for-variance:
+  - decl: [ProbabilityTheory.covariance_eq_sub,
+      ProbabilityTheory.variance_eq_sub, ProbabilityTheory.covariance_comm,
+      ProbabilityTheory.covariance_add_left,
+      ProbabilityTheory.covariance_const_mul_left,
+      ProbabilityTheory.covariance_add_const_left,
+      ProbabilityTheory.variance_const_mul,
+      ProbabilityTheory.variance_add_const,
+      ProbabilityTheory.evariance_eq_zero_iff,
+      ProbabilityTheory.IndepFun.covariance_eq_zero]
+    match: partial
+    note: >-
+      The first two are (1); the next six are (2), with separate statements for
+      sums, products with a number, and the addition of a constant; the next is
+      (3) for the variance with values in [0, ∞]; and the last is (6). Items (4)
+      and (5) are not among the declarations. Item (4) for a = 0 is contained in
+      variance_le_expectation_sq as an inequality.
+    checked: 2026-12-26
+
+thm:variance-of-sums:
+  - decl: [ProbabilityTheory.variance_sum',
+      ProbabilityTheory.posSemidef_covariance,
+      ProbabilityTheory.IndepFun.variance_sum]
+    match: partial
+    note: >-
+      The first is the formula of (1) with all numbers t equal to 1, which gives
+      the general one with the rules for the covariance, and the second says
+      that the matrix is positive semidefinite. The last one is (2) for
+      variables that are independent in pairs.
+    checked: 2026-12-26
+
+thm:chebyshev-inequality:
+  - decl: ProbabilityTheory.meas_ge_le_variance_div_sq
+    match: partial
+    note: >-
+      This is the first inequality. The second one is not in Mathlib.
+    checked: 2026-12-26
+
+thm:variance-of-bounded-variables:
+  - decl: [ProbabilityTheory.variance_le_sub_mul_sub,
+      ProbabilityTheory.variance_le_sq_of_bounded]
+    match: partial
+    note: >-
+      The first is the first inequality, and the second is the inequality of the
+      first and the last term. The cases of equality are not in Mathlib.
+    checked: 2026-12-26
+
+# 06-moment-generating-functions
+
+def:moment-generating-function:
+  - decl: [ProbabilityTheory.mgf, ProbabilityTheory.cgf,
+      ProbabilityTheory.integrableExpSet]
+    match: definition
+    note: >-
+      The last one is the set of the numbers t for which exp(tX) is integrable.
+      For other numbers t the functions mgf and cgf have the value 0.
+    checked: 2026-12-26
+
+prop:rules-for-moment-generating-functions:
+  - decl: [ProbabilityTheory.convex_integrableExpSet,
+      ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet,
+      ProbabilityTheory.memLp_of_mem_interior_integrableExpSet,
+      ProbabilityTheory.mgf_const_mul, ProbabilityTheory.mgf_add_const,
+      ProbabilityTheory.IndepFun.integrable_exp_mul_add,
+      ProbabilityTheory.IndepFun.mgf_add, ProbabilityTheory.IndepFun.cgf_add]
+    match: partial
+    note: >-
+      The first is the first claim of (1), the next two are (2), the next two
+      are (3), and the last three are (4). That the cumulant generating function
+      is convex is not among the declarations; the formula for its second
+      derivative gives it in the interior.
+    checked: 2026-12-26
+
+thm:holomorphic-moment-generating-function:
+  - decl: [ProbabilityTheory.integrable_cexp_mul_of_re_mem_integrableExpSet,
+      ProbabilityTheory.complexMGF,
+      ProbabilityTheory.differentiableOn_complexMGF,
+      ProbabilityTheory.iteratedDeriv_complexMGF,
+      ProbabilityTheory.iteratedDeriv_mgf_zero,
+      ProbabilityTheory.hasFPowerSeriesAt_mgf]
+    match: partial
+    note: >-
+      The last one is the power series of the moment generating function near a
+      real point in the interior. It does not say that the series converges in
+      the whole disc.
+    checked: 2026-12-26
+
+thm:uniqueness-moment-generating-functions:
+  - decl: [MeasureTheory.Measure.ext_of_complexMGF_eq,
+      ProbabilityTheory.eqOn_complexMGF_of_mgf']
+    match: partial
+    note: >-
+      The first says that the distribution is determined by the values of
+      E(exp(zX)) for all complex numbers z, and the second that these values are
+      determined on the open strip by the moment generating function. The second
+      one assumes that the two functions are equal on the whole real line.
+    checked: 2026-12-26
+
+prop:chernoff-bound:
+  - decl: [ProbabilityTheory.measure_ge_le_exp_mul_mgf,
+      ProbabilityTheory.measure_le_le_exp_mul_mgf]
+    match: same
+    note: >-
+      The two inequalities, for finite measures.
+    checked: 2026-12-26
+
+def:tilted-measure:
+  - decl: [MeasureTheory.Measure.tilted,
+      MeasureTheory.isProbabilityMeasure_tilted,
+      MeasureTheory.tilted_absolutelyContinuous,
+      MeasureTheory.absolutelyContinuous_tilted]
+    match: definition
+    note: >-
+      Defined for every function f in the place of tX. If exp(f) is not
+      integrable, then the tilted measure is 0. The last two say that the two
+      measures have the same null sets.
+    checked: 2026-12-26
+
+prop:cumulants-and-tilted-measures:
+  - decl: [ProbabilityTheory.memLp_tilted_mul,
+      ProbabilityTheory.integral_tilted_mul_self,
+      ProbabilityTheory.variance_tilted_mul, ProbabilityTheory.deriv_cgf_zero]
+    match: same
+    note: >-
+      The first three are the claims on the tilted measure, and the last is the
+      first derivative at 0. For t = 0 the tilted measure is P, so the second
+      derivative at 0 is a special case.
+    checked: 2026-12-26
+
+lem:hoeffding-lemma:
+  - decl: ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc
+    match: same
+    note: >-
+      The lemma says that X − E(X) is sub-Gaussian with the parameter (b −
+      a)²/4.
+    checked: 2026-12-26
+
+def:sub-gaussian:
+  - decl: ProbabilityTheory.HasSubgaussianMGF
+    match: definition
+    note: >-
+      The parameter is a number c ≥ 0, as on the page. The definition is a
+      special case of one for kernels and conditional expectations.
+    checked: 2026-12-26
+
+prop:rules-for-sub-gaussian-variables:
+  - decl: [ProbabilityTheory.HasSubgaussianMGF.const_mul,
+      ProbabilityTheory.HasSubgaussianMGF.add_of_indepFun,
+      ProbabilityTheory.HasSubgaussianMGF.add,
+      ProbabilityTheory.HasSubgaussianMGF.measure_ge_le]
+    match: partial
+    note: >-
+      In this order: (2), (3), (4), and the first inequality of (5). Item (1) is
+      not in Mathlib.
+    checked: 2026-12-26
+
+thm:hoeffding-inequality:
+  - decl: ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun
+    match: general
+    note: >-
+      The first inequality for independent sub-Gaussian variables. With
+      Hoeffding's lemma it gives the inequality of the page for bounded
+      variables, and the second one follows by symmetry.
+    checked: 2026-12-26
+
+# 07-usual-distributions
+
+def:probability-mass-function:
+  - decl: [PMF, PMF.toMeasure]
+    match: definition
+    note: >-
+      A probability mass function has its values in [0, ∞], with the sum 1.
+    checked: 2026-12-26
+
+prop:probability-mass-functions:
+  - decl: [PMF.support_countable, PMF.toMeasure_apply_singleton,
+      PMF.toMeasure_injective, MeasureTheory.Measure.toPMF,
+      MeasureTheory.Measure.toPMF_toMeasure, PMF.toMeasure_toPMF,
+      PMF.integral_eq_tsum]
+    match: partial
+    note: >-
+      The first two are (1), and the next four are (2). The last one is the
+      formula of (3) for functions that are integrable; the criterion for the
+      integrability is not stated there.
+    checked: 2026-12-26
+
+def:binomial-geometric-poisson:
+  - decl: [ProbabilityTheory.binomial,
+      ProbabilityTheory.binomial_real_singleton,
+      ProbabilityTheory.bernoulliMeasure,
+      ProbabilityTheory.binomial_one_eq_bernoulliMeasure,
+      ProbabilityTheory.geometricMeasure,
+      ProbabilityTheory.geometricMeasure_singleton,
+      ProbabilityTheory.poissonMeasure,
+      ProbabilityTheory.poissonMeasure_singleton]
+    match: definition
+    note: >-
+      Mathlib defines the binomial distribution as the distribution of the
+      number of elements of a random subset, and the second declaration gives
+      its values. The Bernoulli distribution is defined on any two points. The
+      other measures are defined by their values.
+    checked: 2026-12-26
+
+thm:binomial-distribution:
+  - decl: [ProbabilityTheory.binomial,
+      ProbabilityTheory.integral_of_hasLaw_binomial]
+    match: partial
+    note: >-
+      The binomial distribution is defined there as the distribution of the
+      number of successes, and its values are proved. The second declaration is
+      the expectation. The variance is not in Mathlib.
+    checked: 2026-12-26
+
+thm:sums-of-poisson-variables:
+  - decl: [ProbabilityTheory.charFun_map_cast_poissonMeasure,
+      ProbabilityTheory.poissonMeasure_conv_poissonMeasure,
+      ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure]
+    match: partial
+    note: >-
+      The first is the characteristic function in (1), and the last two are (3).
+      The formula for complex numbers and item (2) are not in Mathlib.
+    checked: 2026-12-26
+
+thm:poisson-limit-theorem:
+  - decl: ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop
+    match: partial
+    note: >-
+      This is the limit of the probabilities. The convergence in distribution is
+      not stated.
+    checked: 2026-12-26
+
+def:uniform-distribution:
+  - decl: [MeasureTheory.pdf.IsUniform, MeasureTheory.Measure.uniformOfFinset]
+    match: definition
+    note: >-
+      The first is the definition of the page for a set in a measure space, and
+      the second is the uniform distribution on a finite set.
+    checked: 2026-12-26
+
+ex:uniform-distributions:
+  - decl: MeasureTheory.pdf.IsUniform.integral_eq
+    match: partial
+    note: >-
+      The expectation of a real variable that is uniformly distributed on a set
+      is the mean of x over the set.
+    checked: 2026-12-26
+
+def:gamma-exponential-distributions:
+  - decl: [ProbabilityTheory.gammaPDFReal,
+      ProbabilityTheory.lintegral_gammaPDF_eq_one,
+      ProbabilityTheory.gammaMeasure, ProbabilityTheory.expMeasure]
+    match: definition
+    note: >-
+      The exponential distribution is defined as the gamma distribution with the
+      shape parameter 1.
+    checked: 2026-12-26
+
+thm:exponential-distributions-without-memory:
+  - decl: ProbabilityTheory.cdf_expMeasure_eq
+    match: partial
+    note: >-
+      This is the first formula of (1), in terms of the distribution function.
+      The absence of memory and item (2) are not in Mathlib.
+    checked: 2026-12-26
+
+def:beta-pareto-cauchy-distributions:
+  - decl: [ProbabilityTheory.betaMeasure,
+      ProbabilityTheory.lintegral_betaPDF_eq_one,
+      ProbabilityTheory.paretoMeasure,
+      ProbabilityTheory.lintegral_paretoPDF_eq_one,
+      ProbabilityTheory.cauchyMeasure,
+      ProbabilityTheory.integral_cauchyPDFReal_eq_one]
+    match: definition
+    note: >-
+      Each measure is followed by the proof that the integral of its density is
+      1. The Cauchy distribution with the scale 0 is defined as the point mass
+      at the centre.
+    checked: 2026-12-26
+
+# 08-independent-variables-infinite-products
+
+thm:infinite-product-measures:
+  - decl: [MeasureTheory.Measure.infinitePi,
+      MeasureTheory.Measure.infinitePi_pi, MeasureTheory.Measure.eq_infinitePi]
+    match: same
+    note: >-
+      The measure, its values, and the uniqueness. That it is a probability
+      measure is an instance.
+    checked: 2026-12-26
+
+prop:rules-for-infinite-products:
+  - decl: [MeasureTheory.Measure.infinitePi_pi_of_countable,
+      MeasureTheory.Measure.infinitePi_map_restrict',
+      MeasureTheory.Measure.infinitePi_eq_pi,
+      MeasureTheory.Measure.infinitePi_map_pi,
+      MeasureTheory.Measure.infinitePi_map_piCurry]
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last two are (3) and (4).
+      In (4) the index set is a disjoint sum of sets.
+    checked: 2026-12-26
+
+thm:independent-variables-and-products:
+  - decl: [ProbabilityTheory.iIndepFun_iff_map_fun_eq_infinitePi_map,
+      ProbabilityTheory.iIndepFun_infinitePi,
+      ProbabilityTheory.exists_hasLaw_indepFun, ProbabilityTheory.exists_iid]
+    match: same
+    note: >-
+      The first is (1). The second says that functions of the single coordinates
+      are independent for the product measure, and the third is (2). The last
+      one is (3) for any index set.
+    checked: 2026-12-26
+
+ex:infinite-coin-tossing:
+  - decl: MeasureTheory.Measure.infinitePi_singleton
+    match: partial
+    note: >-
+      The measure of a point is the product of the measures of its coordinates,
+      which gives (1). Item (2) is not in Mathlib.
+    checked: 2026-12-26
+
+def:random-subset:
+  - decl: [ProbabilityTheory.setBernoulli, ProbabilityTheory.IsSetBernoulli,
+      SimpleGraph.binomialRandom]
+    match: definition
+    note: >-
+      The first is the distribution of a random subset of a given set, as a
+      measure on the set of all subsets, and the second says that a random set
+      has this distribution. The last one is the distribution of the binomial
+      random graph.
+    checked: 2026-12-26
+
+prop:random-subsets-and-graphs:
+  - decl: [ProbabilityTheory.setBernoulli_real_singleton,
+      ProbabilityTheory.map_ncard_setBernoulli_real_singleton,
+      SimpleGraph.binomialRandom_singleton]
+    match: partial
+    note: >-
+      The first two are (1), and the last is the first claim of (2). The
+      distribution of the number of edges and the case p = 1/2 are not stated.
+    checked: 2026-12-26
+
+# 09-gaussian-measures
+
+def:normal-distribution:
+  - decl: ProbabilityTheory.gaussianReal
+    match: definition
+    note: >-
+      The parameters are the mean and the variance, which may be 0.
+    checked: 2026-12-26
+
+prop:rules-for-normal-distributions:
+  - decl: [ProbabilityTheory.complexMGF_gaussianReal,
+      ProbabilityTheory.charFun_gaussianReal,
+      ProbabilityTheory.mgf_gaussianReal,
+      ProbabilityTheory.memLp_id_gaussianReal,
+      ProbabilityTheory.integral_id_gaussianReal,
+      ProbabilityTheory.variance_id_gaussianReal,
+      ProbabilityTheory.gaussianReal_const_mul,
+      ProbabilityTheory.gaussianReal_add_const,
+      ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun]
+    match: same
+    note: >-
+      The first three are (1), the next three are (2), the next two are (3), and
+      the last is (4).
+    checked: 2026-12-26
+
+def:gaussian-measure:
+  - decl: [ProbabilityTheory.IsGaussian, ProbabilityTheory.HasGaussianLaw]
+    match: definition
+    note: >-
+      Defined for topological vector spaces. The first says that a measure is
+      Gaussian, and the second that a random variable has a Gaussian
+      distribution. Jointly Gaussian variables are expressed by the second for
+      the variable with values in the product.
+    checked: 2026-12-26
+
+prop:rules-for-gaussian-measures:
+  - decl: [ProbabilityTheory.IsGaussian.memLp_dual,
+      ProbabilityTheory.isGaussian_iff_charFunDual_eq,
+      ProbabilityTheory.isGaussian_map, ProbabilityTheory.isGaussian_conv]
+    match: partial
+    note: >-
+      The first two are (1), where the second one uses the value 0 of an
+      integral of a function that is not integrable. The third is the linear
+      part of (2), and the last is the second claim of (3). The cases of
+      translations and of products of measures are instances without names.
+    checked: 2026-12-26
+
+thm:fernique:
+  - decl: [ProbabilityTheory.IsGaussian.exists_integrable_exp_sq,
+      ProbabilityTheory.IsGaussian.memLp_id,
+      ProbabilityTheory.IsGaussian.map_rotation_eq_self,
+      ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self,
+      ProbabilityTheory.exists_integrable_exp_sq_of_map_rotation_eq_self]
+    match: same
+    note: >-
+      The first two are the statement. The others are the steps of the proof:
+      the invariance under rotations, the inequality for the tails, and the
+      theorem for every finite measure whose square is invariant under the
+      rotation by 45 degrees.
+    checked: 2026-12-26
+
+thm:mean-and-covariance-gaussian:
+  - decl: [ProbabilityTheory.IsGaussian.integrable_id,
+      ProbabilityTheory.IsGaussian.integral_dual,
+      ProbabilityTheory.covarianceBilinDual,
+      ProbabilityTheory.covarianceBilinDual_apply,
+      ProbabilityTheory.IsGaussian.charFunDual_eq',
+      ProbabilityTheory.gaussian_charFunDual_congr,
+      ProbabilityTheory.isGaussian_iff_gaussian_charFunDual,
+      ProbabilityTheory.IsGaussian.ext_covarianceBilinDual]
+    match: same
+    note: >-
+      The first five are (1), the next two are (2), and the last is (3).
+    checked: 2026-12-26
+
+thm:multivariate-normal-distributions:
+  - decl: [ProbabilityTheory.multivariateGaussian,
+      ProbabilityTheory.charFun_multivariateGaussian,
+      ProbabilityTheory.integral_id_multivariateGaussian,
+      ProbabilityTheory.covariance_eval_multivariateGaussian]
+    match: partial
+    note: >-
+      They are the existence, the characteristic function, the mean, and the
+      covariances in (1). If the matrix is not positive semidefinite, the
+      measure is defined to be a point mass. Items (2) and (3) are not among the
+      declarations.
+    checked: 2026-12-26
+
+thm:independence-of-gaussian-variables:
+  - decl: [ProbabilityTheory.iIndepFun.hasGaussianLaw,
+      ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual,
+      ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero]
+    match: same
+    note: >-
+      The first is (1). The second is the converse direction in (2), and the
+      last is its case of real variables. The other direction is the rule that
+      independent variables are uncorrelated.
+    checked: 2026-12-26
+
+# 10-strong-law-of-large-numbers
+
+thm:strong-law-of-large-numbers:
+  - decl: [ProbabilityTheory.strong_law_ae_real,
+      ProbabilityTheory.strong_law_ae, ProbabilityTheory.strong_law_Lp]
+    match: same
+    note: >-
+      The first is (1) for real variables, the second is (1), and the last is
+      (2).
+    checked: 2026-12-26
+
+cor:relative-frequencies:
+  - decl: ProbabilityTheory.strong_law_ae_real
+    match: general
+    note: >-
+      The corollary is the case of the indicator functions.
+    checked: 2026-12-26
+
+# 11-central-limit-theorem
+
+lem:products-and-exponentials:
+  - decl: Complex.tendsto_pow_exp_of_isLittleO_sub_add_div
+    match: partial
+    note: >-
+      This is (2), where the condition is written with the difference of the
+      number and 1 + c/n. Item (1) is not among the declarations.
+    checked: 2026-12-26
+
+thm:central-limit-theorem:
+  - decl: [ProbabilityTheory.charFun_inv_sqrt_mul_sum,
+      ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub,
+      ProbabilityTheory.tendstoInDistribution_inv_sqrt_smul_sum_sub]
+    match: same
+    note: >-
+      The first is the characteristic function of the normalised sum. The second
+      is the theorem for real variables, and the last one is the theorem for
+      random vectors. The limit is a random variable with the normal
+      distribution. The convergence of the probabilities of intervals is not
+      stated separately.
+    checked: 2026-12-26

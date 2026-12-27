@@ -1,0 +1,339 @@
+\section{The usual probability distributions}\label{sec:usual-distributions}
+
+A few families of probability measures on the real line occur again and again: they describe the number of successes in a series of
+independent trials, the waiting time for an event, or a point that is chosen at random in an interval. For example, the number of heads in
+$n$ tosses of a coin has a binomial distribution. If $n$ is large and heads is rare, then this distribution is close to a Poisson
+distribution, which has only one parameter.
+
+This page contains, as its main results, the theorem that a sum of independent trials has a binomial distribution
+(Theorem~\ref{thm:binomial-distribution}), the Poisson limit theorem (Theorem~\ref{thm:poisson-limit-theorem}), and the characterisation
+of the exponential distributions as the distributions without memory (Theorem~\ref{thm:exponential-distributions-without-memory}).
+
+It also contains probability mass functions (Definition~\ref{def:probability-mass-function} and
+Proposition~\ref{prop:probability-mass-functions}); the waiting time for the first success
+(Proposition~\ref{prop:waiting-time-first-success}); the moments and sums of variables with a Poisson distribution
+(Theorem~\ref{thm:sums-of-poisson-variables}) and with a gamma distribution (Theorem~\ref{thm:rules-for-gamma-distributions}); uniform
+distributions (Definition~\ref{def:uniform-distribution}); and the beta, Pareto, and Cauchy distributions
+(Definition~\ref{def:beta-pareto-cauchy-distributions} and Proposition~\ref{prop:cauchy-distributions}). The normal distributions are
+treated on Page~\ref{sec:gaussian-measures}.
+
+\paragraph{Conventions.} On this page $(\Omega,\mathcal{F},P)$ is a probability space, and all random variables are defined on it, if
+nothing else is said. We put $0^0=1$. A distribution on $\mathbb{N}=\{0,1,2,\dots\}$ is also regarded as a distribution on $\mathbb{R}$.
+
+\subsection{Discrete distributions}\label{sec:usd-discrete}
+
+\begin{definition}[Probability mass function]\label{def:probability-mass-function}
+\uses{def:probability-space, def:measure}
+\source{\cite[p.~256]{Billingsley1995} (for the real line)}
+Let $X$ be a set. A \emph{probability mass function} on $X$ is a function $p\colon X\to[0,1]$ with $\sum_{x\in X}p(x)=1$. Its
+\emph{distribution} is the measure $\mu_p$ on the $\sigma$-algebra of all subsets of $X$ with
+\[
+\mu_p(A)=\sum_{x\in A}p(x)\qquad(A\subseteq X) .
+\]
+\end{definition}
+
+\begin{proposition}[Distributions of probability mass functions]\label{prop:probability-mass-functions}
+\uses{def:probability-mass-function, def:probability-space, def:integrable-function}
+Let $X$ be a set.
+\begin{enumerate}
+\item If $p$ is a probability mass function on $X$, then $p(x)\neq0$ for only countably many $x$, and $\mu_p$ is a probability measure
+  with $\mu_p(\{x\})=p(x)$ for all $x\in X$.
+\item Let $X$ be countable. Then $p\mapsto\mu_p$ is a bijection from the probability mass functions on $X$ to the probability measures on
+  the $\sigma$-algebra of all subsets of $X$.
+\item Let $p$ be a probability mass function on $X$, and let $f\colon X\to\mathbb{C}$ be a function. Then $f$ is integrable with respect
+  to $\mu_p$ if and only if $\sum_xp(x)|f(x)|<\infty$, and in this case $\int f\,d\mu_p=\sum_xp(x)f(x)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:sums-of-measures}
+(1) For every integer $n\geq1$ there are at most $n$ points with $p(x)\geq\frac1n$. So the set $\{p\neq0\}$ is countable. A sum of
+nonnegative numbers can be formed in blocks, so $\mu_p$ is $\sigma$-additive, and $\mu_p(X)=1$. (2) If $\mu$ is a probability measure on
+all subsets of $X$, then $p(x)=\mu(\{x\})$ is a probability mass function with $\mu=\mu_p$, because $X$ is countable. It is the only one
+by~(1). (3) We have $\mu_p=\sum_xp(x)\,\delta_x$, where the sum has only countably many summands that are not $0$, and
+Proposition~\ref{prop:sums-of-measures} applies.
+\end{proof}
+
+\begin{definition}[Binomial, geometric, and Poisson distributions]\label{def:binomial-geometric-poisson}
+\uses{def:probability-mass-function}
+\source{\cite[(1.1) and (1.4), p.~1, and (1.25), p.~6]{LastPenrose2018}; \cite[(20.6) and (20.7), pp.~256--257]{Billingsley1995}}
+These distributions on $\mathbb{N}$ are given by their probability mass functions.
+\begin{enumerate}
+\item The \emph{binomial distribution} with the parameters $n\in\mathbb{N}$ and $p\in[0,1]$ has the values $\binom nkp^k(1-p)^{n-k}$ for
+  $k\leq n$ and $0$ for $k>n$. For $n=1$ it is the \emph{Bernoulli distribution} with the parameter $p$, with the values $1-p$ at $0$ and
+  $p$ at $1$.
+\item The \emph{geometric distribution} with the parameter $p\in(0,1]$ has the values $(1-p)^kp$ for $k\in\mathbb{N}$.
+\item The \emph{Poisson distribution} with the parameter $\lambda\in[0,\infty)$ has the values $e^{-\lambda}\frac{\lambda^k}{k!}$ for
+  $k\in\mathbb{N}$.
+\end{enumerate}
+\end{definition}
+
+The sum of the values is $1$ in each case, by the binomial theorem, the geometric series, and the exponential series. For $\lambda=0$ the
+Poisson distribution is the point mass at $0$.
+
+\begin{theorem}[Number of successes in independent trials]\label{thm:binomial-distribution}
+\uses{def:binomial-geometric-poisson, def:independence, def:variance-covariance}
+\source{\cite[(1.2) and (1.3), p.~1]{LastPenrose2018}}
+Let $X_1,\dots,X_n$ be independent random variables that have the Bernoulli distribution with the parameter $p\in[0,1]$. Then
+$S=X_1+\dots+X_n$ has the binomial distribution with the parameters $n$ and $p$. Moreover, $\mathbb{E}(S)=np$ and
+$\operatorname{Var}(S)=np(1-p)$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:variance-of-sums, prop:rules-for-variance}
+Let $k\leq n$. For a set $K\subseteq\{1,\dots,n\}$ with $k$ elements, the probability that $X_i=1$ holds exactly for the $i\in K$ is
+$p^k(1-p)^{n-k}$ by independence. The event $S=k$ is the disjoint union of these events, and there are $\binom nk$ sets $K$. Since
+$X_i^2=X_i$, we have $\mathbb{E}(X_i)=p$ and $\operatorname{Var}(X_i)=p-p^2$, and the variances add up by
+Theorem~\ref{thm:variance-of-sums}.
+\end{proof}
+
+\begin{proposition}[Waiting time for the first success]\label{prop:waiting-time-first-success}
+\uses{def:binomial-geometric-poisson, def:independence, def:expectation}
+\source{\cite[p.~6]{LastPenrose2018} (the distribution)}
+Let $X_1,X_2,\dots$ be independent random variables that have the Bernoulli distribution with the parameter $p\in(0,1]$. Let $T$ be the
+number of zeros before the first $1$ in the sequence $X_1,X_2,\dots$, with $T=\infty$ if all $X_i$ are $0$. Then $T<\infty$ almost surely,
+$T$ has the geometric distribution with the parameter $p$, and $\mathbb{E}(T)=\frac{1-p}p$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:tonelli}
+The event $T\geq n$ means that $X_1=\dots=X_n=0$, so $P(T\geq n)=(1-p)^n$. This converges to $0$ for $n\to\infty$. The event $T=n$ means
+that $X_1=\dots=X_n=0$ and $X_{n+1}=1$, so $P(T=n)=(1-p)^np$. Finally $T=\sum_{n\geq1}1_{\{T\geq n\}}$, so
+$\mathbb{E}(T)=\sum_{n\geq1}(1-p)^n=\frac{1-p}p$.
+\end{proof}
+
+\begin{theorem}[Moments and sums of Poisson variables]\label{thm:sums-of-poisson-variables}
+\uses{def:binomial-geometric-poisson, def:independence, def:variance-covariance, def:moment-generating-function,
+  def:characteristic-function}
+\source{\cite[Example~21.4, p.~279, and Problem~20.13, p.~271]{Billingsley1995}}
+Let $X$ be a random variable that has the Poisson distribution with the parameter $\lambda$.
+\begin{enumerate}
+\item We have $\mathbb{E}(e^{zX})=e^{\lambda(e^z-1)}$ for every complex number $z$. In particular, the characteristic function of $X$ is
+  $t\mapsto e^{\lambda(e^{it}-1)}$.
+\item $\mathbb{E}(X)=\operatorname{Var}(X)=\lambda$.
+\item If $Y$ is independent of $X$ and has the Poisson distribution with the parameter $\kappa$, then $X+Y$ has the Poisson distribution
+  with the parameter $\lambda+\kappa$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:probability-mass-functions, prop:cumulants-and-tilted-measures, prop:rules-for-characteristic-functions,
+  thm:uniqueness-characteristic-functions}
+(1) By Proposition~\ref{prop:probability-mass-functions}(3) the expectation is
+$e^{-\lambda}\sum_k\frac{(\lambda e^z)^k}{k!}=e^{-\lambda}e^{\lambda e^z}$. (2) The cumulant generating function is
+$K_X(t)=\lambda(e^t-1)$, and $K_X'(0)=K_X''(0)=\lambda$. So Proposition~\ref{prop:cumulants-and-tilted-measures} gives the claim. (3) The
+characteristic function of $X+Y$ is the product $e^{\lambda(e^{it}-1)}e^{\kappa(e^{it}-1)}$, and
+Theorem~\ref{thm:uniqueness-characteristic-functions} applies.
+\end{proof}
+
+\begin{theorem}[Poisson limit theorem]\label{thm:poisson-limit-theorem}
+\uses{def:binomial-geometric-poisson, def:convergence-in-distribution}
+\source{\cite[(1.5), p.~2]{LastPenrose2018}; \cite[Theorem~23.2, p.~302]{Billingsley1995} (for unequal probabilities)}
+Let $p_1,p_2,\dots$ be numbers in $[0,1]$ such that $np_n$ converges to a number $\lambda\in[0,\infty)$. Then
+\[
+\lim_{n\to\infty}\binom nkp_n^k(1-p_n)^{n-k}=e^{-\lambda}\frac{\lambda^k}{k!}\qquad(k\in\mathbb{N}) .
+\]
+So random variables $X_n$ that have the binomial distributions with the parameters $n$ and $p_n$ converge in distribution to a random
+variable that has the Poisson distribution with the parameter $\lambda$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:convergence-of-distribution-functions}
+We have
+\[
+\binom nkp_n^k(1-p_n)^{n-k}=\frac{(np_n)^k}{k!}\cdot\prod_{j=0}^{k-1}\Big(1-\frac jn\Big)\cdot(1-p_n)^{-k}\cdot(1-p_n)^n
+\]
+as soon as $p_n<1$. The first factor converges to $\frac{\lambda^k}{k!}$. The second and the third one converge to $1$, since $p_n\to0$.
+Since $\log(1-x)=-x+O(x^2)$ for $x\to0$, we have $n\log(1-p_n)=-np_n+O(np_n^2)\to-\lambda$, so the last factor converges to
+$e^{-\lambda}$. For a real number $x$ the probability $P(X_n\leq x)$ is the sum of the values for the finitely many $k\leq x$. So the
+distribution functions converge at every point, and Theorem~\ref{thm:convergence-of-distribution-functions} applies.
+\end{proof}
+
+\subsection{Uniform and exponential distributions}\label{sec:usd-uniform}
+
+\begin{definition}[Uniform distribution on a set]\label{def:uniform-distribution}
+\uses{def:probability-space, def:restriction-of-measure}
+\source{\cite[(20.13), p.~258]{Billingsley1995} (for intervals)}
+Let $(E,\mathcal{E},\mu)$ be a measure space, and let $S\in\mathcal{E}$ be a set with $0<\mu(S)<\infty$. A measurable map
+$X\colon\Omega\to E$ is \emph{uniformly distributed} on $S$ if
+\[
+P(X\in A)=\frac{\mu(A\cap S)}{\mu(S)}\qquad(A\in\mathcal{E}) .
+\]
+For a subset of $\mathbb{R}^d$ the measure $\mu$ is Lebesgue measure, and for a finite set it is the counting measure, if nothing else is
+said.
+\end{definition}
+
+\begin{example}[Uniform distributions on finite sets and on intervals]\label{ex:uniform-distributions}
+\uses{def:uniform-distribution, def:variance-covariance}
+\begin{enumerate}
+\item If $X$ is uniformly distributed on the set $\{1,\dots,6\}$, then every number has the probability $\frac16$. This is the model of a
+  fair die, with $\mathbb{E}(X)=\frac72$ and $\operatorname{Var}(X)=\frac{35}{12}$.
+\item If $X$ is uniformly distributed on the interval $[a,b]$ with $a<b$, then $\mathbb{E}(X)=\frac{a+b}2$ and
+  $\operatorname{Var}(X)=\frac{(b-a)^2}{12}$.
+\end{enumerate}
+\end{example}
+
+\begin{proof}
+\uses{prop:rules-for-variance}
+(1) We have $\mathbb{E}(X)=\frac{21}6$ and $\mathbb{E}(X^2)=\frac{91}6$, and $\frac{91}6-\frac{49}4=\frac{35}{12}$. (2) By
+Proposition~\ref{prop:rules-for-variance} it is enough to consider $a=0$ and $b=1$, where $\mathbb{E}(X)=\frac12$,
+$\mathbb{E}(X^2)=\frac13$, and $\frac13-\frac14=\frac1{12}$.
+\end{proof}
+
+\begin{definition}[Gamma and exponential distributions]\label{def:gamma-exponential-distributions}
+\uses{def:measure-with-density, def:gamma-integral, def:probability-space}
+\source{\cite[(20.47), p.~272, and (20.10), p.~258]{Billingsley1995}; \cite[(1.27), p.~6]{LastPenrose2018}}
+Let $a>0$ and $r>0$. The \emph{gamma distribution} with the shape parameter $a$ and the rate $r$ is the probability measure on
+$\mathbb{R}$ with the density
+\[
+x\mapsto\frac{r^a}{\Gamma(a)}\,x^{a-1}e^{-rx}\quad(x>0),\qquad x\mapsto0\quad(x\leq0)
+\]
+with respect to Lebesgue measure. For $a=1$ it is the \emph{exponential distribution} with the rate $r$, with the density $re^{-rx}$ for
+$x>0$.
+\end{definition}
+
+The substitution $y=rx$ shows that the integral of the density is $1$.
+
+\begin{theorem}[Rules for gamma distributions]\label{thm:rules-for-gamma-distributions}
+\uses{def:gamma-exponential-distributions, def:moment-generating-function, def:variance-covariance, def:independence}
+\source{\cite[Problem~20.17, p.~272, and Example~21.3, p.~279]{Billingsley1995}}
+Let $X$ be a random variable that has the gamma distribution with the shape parameter $a$ and the rate $r$.
+\begin{enumerate}
+\item The variable $e^{tX}$ is integrable if and only if $t<r$, and $\mathbb{E}(e^{tX})=\big(\frac r{r-t}\big)^a$ for $t<r$.
+\item $\mathbb{E}(X)=\frac ar$ and $\operatorname{Var}(X)=\frac a{r^2}$.
+\item If $Y$ is independent of $X$ and has the gamma distribution with the shape parameter $b$ and the same rate $r$, then $X+Y$ has the
+  gamma distribution with the shape parameter $a+b$ and the rate $r$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:integration-with-density, prop:cumulants-and-tilted-measures, prop:rules-for-moment-generating-functions,
+  thm:uniqueness-moment-generating-functions}
+(1) By Theorem~\ref{thm:integration-with-density} the expectation is $\frac{r^a}{\Gamma(a)}\int_0^\infty x^{a-1}e^{-(r-t)x}\,dx$. For
+$t<r$ the substitution $y=(r-t)x$ gives $\frac{r^a}{(r-t)^a}$, and for $t\geq r$ the integral is infinite. (2) We have
+$K_X(t)=a\log r-a\log(r-t)$, so $K_X'(0)=\frac ar$ and $K_X''(0)=\frac a{r^2}$, and Proposition~\ref{prop:cumulants-and-tilted-measures}
+gives the claim. (3) By Proposition~\ref{prop:rules-for-moment-generating-functions}(4) the moment generating function of $X+Y$ on
+$(-\infty,r)$ is $\big(\frac r{r-t}\big)^{a+b}$. Theorem~\ref{thm:uniqueness-moment-generating-functions} gives the claim.
+\end{proof}
+
+So the sum of $n$ independent variables that have the exponential distribution with the rate $r$ has the gamma distribution with the shape
+parameter $n$ and the rate $r$.
+
+\begin{theorem}[Distributions without memory]\label{thm:exponential-distributions-without-memory}
+\uses{def:gamma-exponential-distributions, def:conditional-probability}
+\source{\cite[(14.6) and (14.7), p.~190]{Billingsley1995}}
+\begin{enumerate}
+\item Let $X$ have the exponential distribution with the rate $r$. Then $P(X>t)=e^{-rt}$ for all $t\geq0$, and so
+  $P(X>s+t\mid X>s)=P(X>t)$ for all $s,t\geq0$.
+\item Conversely, let $X$ be a real random variable with $P(X>0)=1$ and $P(X>s+t)=P(X>s)\,P(X>t)$ for all $s,t\geq0$. Then $X$ has the
+  exponential distribution with a rate $r>0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:distribution-functions}
+(1) The first formula follows by integration of the density, and the second one from $e^{-r(s+t)}=e^{-rs}e^{-rt}$. (2) Let $G(t)=P(X>t)$
+for $t\geq0$. This function is decreasing and continuous from the right, $G(0)=1$, $G(t)\to0$ for $t\to\infty$, and $G(s+t)=G(s)G(t)$. So
+$G(\frac mn)=G(\frac1n)^m$ and $G(1)=G(\frac1n)^n$ for all integers $m\geq0$ and $n\geq1$. If $G(1)$ were $0$, then $G(\frac1n)=0$ for all
+$n$, and $G$ would not be continuous from the right at $0$. If $G(1)$ were $1$, then $G(m)=1$ for all $m$, which contradicts $G(t)\to0$.
+So $G(1)=e^{-r}$ with a number $r>0$, and $G(q)=e^{-rq}$ for all rational numbers $q\geq0$. Since $G$ is decreasing, this holds for all
+real $q\geq0$. So $X$ has the distribution function of the exponential distribution, and the claim follows from
+Proposition~\ref{prop:distribution-functions}.
+\end{proof}
+
+\subsection{Beta, Pareto, and Cauchy distributions}\label{sec:usd-beta}
+
+\begin{definition}[Beta, Pareto, and Cauchy distributions]\label{def:beta-pareto-cauchy-distributions}
+\uses{def:measure-with-density, def:beta-integral, def:probability-space}
+\source{\cite[(20.45), p.~271]{Billingsley1995} (the Cauchy distribution)}
+The following functions, which are $0$ outside the given intervals, are the densities of probability measures on $\mathbb{R}$ with respect
+to Lebesgue measure.
+\begin{enumerate}
+\item The \emph{beta distribution} with the parameters $a,b>0$ has the density $\frac1{B(a,b)}\,x^{a-1}(1-x)^{b-1}$ for $0<x<1$, where $B$
+  is the beta function.
+\item The \emph{Pareto distribution} with the scale $s>0$ and the exponent $r>0$ has the density $r\,s^r\,x^{-(r+1)}$ for $x\geq s$.
+\item The \emph{Cauchy distribution} with the centre $m\in\mathbb{R}$ and the scale $c>0$ has the density $\frac c{\pi((x-m)^2+c^2)}$ for
+  $x\in\mathbb{R}$.
+\end{enumerate}
+\end{definition}
+
+The integral of the first density is $1$ by the definition of the beta function. The second one has the primitive $-s^rx^{-r}$, and the
+third one has the primitive $\frac1\pi\arctan\frac{x-m}c$.
+
+\begin{example}[Images of uniform and exponential variables]\label{ex:images-of-uniform-variables}
+\uses{def:beta-pareto-cauchy-distributions, def:uniform-distribution, def:gamma-exponential-distributions}
+\source{\cite[Problem~20.15(b), p.~271]{Billingsley1995} (item (3))}
+Let $U$ be uniformly distributed on $(0,1)$.
+\begin{enumerate}
+\item For $r>0$ the variable $-\frac1r\log U$ has the exponential distribution with the rate $r$.
+\item If $Y$ has the exponential distribution with the rate $r$ and $s>0$, then $se^Y$ has the Pareto distribution with the scale $s$ and
+  the exponent $r$. So $sU^{-1/r}$ has this distribution as well.
+\item The variable $m+c\tan\big(\pi(U-\frac12)\big)$ has the Cauchy distribution with the centre $m$ and the scale $c$.
+\item If $U_1,\dots,U_n$ are independent and uniformly distributed on $(0,1)$, then $\max(U_1,\dots,U_n)$ has the beta distribution with
+  the parameters $n$ and $1$.
+\end{enumerate}
+\end{example}
+
+\begin{proof}
+\uses{prop:distribution-functions, cor:independence-criteria}
+By Proposition~\ref{prop:distribution-functions} it is enough to compute the distribution functions. (1) For $t\geq0$ we have
+$P(-\frac1r\log U>t)=P(U<e^{-rt})=e^{-rt}$. (2) For $x\geq s$ we have $P(se^Y>x)=P(Y>\log\frac xs)=\big(\frac sx\big)^r$. (3) We have
+$P\big(m+c\tan(\pi(U-\frac12))\leq x\big)=P\big(U\leq\frac12+\frac1\pi\arctan\frac{x-m}c\big)$, which is the number
+$\frac12+\frac1\pi\arctan\frac{x-m}c$. (4) For $0<x<1$ we have $P(\max U_i\leq x)=x^n$, which is the integral of $nt^{n-1}$ over $(0,x)$,
+and $B(n,1)=\frac1n$.
+\end{proof}
+
+\begin{proposition}[Properties of Cauchy distributions]\label{prop:cauchy-distributions}
+\uses{def:beta-pareto-cauchy-distributions, def:characteristic-function, def:expectation, def:independence}
+\source{\cite[Problem~20.14, p.~271, Problem~21.4, p.~280, and p.~348]{Billingsley1995}}
+Let $X$ be a random variable that has the Cauchy distribution with the centre $m$ and the scale $c$.
+\begin{enumerate}
+\item The variable $X$ is not integrable, so it has no expectation.
+\item The characteristic function of $X$ is $t\mapsto e^{imt-c|t|}$.
+\item If $Y$ is independent of $X$ and has the Cauchy distribution with the centre $m'$ and the scale $c'$, then $X+Y$ has the Cauchy
+  distribution with the centre $m+m'$ and the scale $c+c'$.
+\item If $X_1,\dots,X_n$ are independent and have the same distribution as $X$, then their mean $\frac1n(X_1+\dots+X_n)$ has this
+  distribution as well.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:fourier-inversion, prop:rules-for-characteristic-functions, thm:uniqueness-characteristic-functions}
+Since $X=m+cZ$, where $Z$ has the Cauchy distribution with the centre $0$ and the scale $1$, it is enough for (1) and~(2) to consider
+$m=0$ and $c=1$. (1) The integral of $\frac{x}{\pi(1+x^2)}$ over $(0,\infty)$ is infinite. (2) For real $x$ we have
+\[
+\int_{-\infty}^\infty e^{-itx}e^{-|t|}\,dt=\frac1{1+ix}+\frac1{1-ix}=\frac2{1+x^2} .
+\]
+The function $t\mapsto e^{-|t|}$ is integrable, and so is this transform. So $e^{-|t|}=\frac1{2\pi}\int e^{itx}\frac2{1+x^2}\,dx$ for
+almost every $t$ by Theorem~\ref{thm:fourier-inversion}, and for every $t$, because both sides are continuous. (3) The characteristic
+function of $X+Y$ is $e^{i(m+m')t-(c+c')|t|}$, and Theorem~\ref{thm:uniqueness-characteristic-functions} applies. (4) The characteristic
+function of the mean at $t$ is the $n$th power of $e^{imt/n-c|t|/n}$.
+\end{proof}
+
+So the mean of independent variables with a Cauchy distribution does not approach a number, however many of them there are. The law of
+large numbers needs an assumption on the expectation.
+
+\history
+
+The Poisson distribution was derived by Poisson as the limit of binomial probabilities, and de Moivre had already used a certain Poisson
+approximation of binomial probabilities; so Last and Penrose report, who also name the ``law of small numbers'' of von Bortkiewicz as an
+early application \cite[Appendix~C, note~1]{LastPenrose2018}. We have not read the works of these three authors for this page. Billingsley
+proves the limit theorem for sums of independent trials with unequal probabilities, by a construction that puts all variables on one
+probability space \cite[Theorem~23.2, p.~302]{Billingsley1995}. The exponential distributions appear there as the distributions of waiting
+times without memory \cite[pp.~189--190]{Billingsley1995}, and the Cauchy distribution as an example of a distribution that is reproduced
+by the mean of independent observations \cite[Problem~20.14, p.~271]{Billingsley1995}. This page does not trace the other distributions to
+their first appearance.
+
+The text follows Billingsley \cite[Sections~14, 20, 21, and~23]{Billingsley1995}, Last and Penrose \cite[Chapter~1]{LastPenrose2018}, and
+Mathlib.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib, to the directories \nolinkurl{Mathlib/Probability/Distributions} and
+\nolinkurl{Mathlib/Probability/ProbabilityMassFunction}. In the first one the files are \nolinkurl{Bernoulli.lean} (by Etienne Marion and
+David Ledvinka), \nolinkurl{Binomial.lean} (by Yaël Dillies and Etienne Marion), \nolinkurl{Geometric.lean} (by Josha Dekker and Etienne
+Marion), \nolinkurl{Poisson/Basic.lean} (by Josha Dekker, Etienne Marion, and Hanzhang Cheng), \nolinkurl{Poisson/PoissonLimitThm.lean}
+(by Yi Yuan), \nolinkurl{Uniform.lean} (by Josha Dekker, Devon Tuma, and Kexing Ying), \nolinkurl{Gamma.lean} (by Josha Dekker),
+\nolinkurl{Exponential.lean} (by Claus Clausen and Patrick Massot), \nolinkurl{Beta.lean} (by Tommy Löfgren), \nolinkurl{Pareto.lean} (by
+Alvan Caleb Arulandu), and \nolinkurl{Cauchy.lean} (by David Ledvinka). In the second one they are \nolinkurl{Basic.lean} and
+\nolinkurl{Constructions.lean} (by Johannes Hölzl and Devon Tuma), and \nolinkurl{Integrals.lean} (by Joachim Breitner).

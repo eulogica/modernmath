@@ -1,5 +1,5 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations, convergence in distribution, and characteristic functions."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, and the central limit theorem."
 ---
 
 (sec-about-probability)=
@@ -7,18 +7,24 @@ description: "Probability theory: probability spaces, random variables and their
 
 This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
 Classification. Its pages treat probability spaces, random variables, independence, conditional
-expectations, convergence in distribution, and characteristic functions. Permanent tags assigned in this area begin with Y.
+expectations, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the
+law of large numbers, and the central limit theorem. Permanent tags assigned in this area begin with Y.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
 [tree of ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its
 sub-areas and subjects.
 *60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
 probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
-law](#sec-probability-spaces-and-independence); and the [conditional expectation given a
-$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation). *60Bxx Probability theory on
+law](#sec-probability-spaces-and-independence); the [conditional expectation given a
+$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation); and [infinite products of probability spaces,
+with the existence of independent random variables](#sec-independent-variables-infinite-products). *60Bxx Probability theory on
 algebraic and topological structures* treats the [convergence of random variables in
-distribution](#sec-convergence-in-distribution). *60Exx Distribution theory* treats [characteristic
-functions, with Lévy's continuity theorem](#sec-characteristic-functions).
+distribution](#sec-convergence-in-distribution) and [Gaussian measures](#sec-gaussian-measures). *60Exx Distribution
+theory* treats the [variance and the covariance, with Chebyshev's inequality](#sec-variance-and-covariance); the [usual
+distributions](#sec-usual-distributions); [characteristic functions, with Lévy's continuity
+theorem](#sec-characteristic-functions); and [moment generating functions, with exponential
+inequalities](#sec-moment-generating-functions). *60Fxx Limit theorems in probability theory* treats the [strong law of
+large numbers](#sec-strong-law-of-large-numbers) and the [central limit theorem](#sec-central-limit-theorem).
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
 particular on the pages on [measures and their extension](#sec-measures-and-extension), on the
