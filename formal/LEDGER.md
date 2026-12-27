@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17010 | 5229 | 0 | 22239 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17090 | 5245 | 0 | 22335 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -191,6 +191,7 @@ group.
 | `AddCircle.dense_addSubgroup_iff_ne_zmultiples` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 75 | `thm:circle-dense-subgroups` | Mathlib |  |
 | `AddCircle.equivAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 512 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.equivIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 318 | `thm:circle-topology` | Mathlib |  |
+| `AddCircle.ergodic_add_right` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean`, line 35 | `ex:ergodic-maps` | Mathlib |  |
 | `AddCircle.exists_norm_eq_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 199 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.homeoIccQuot` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 786 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.homeomorphAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 537 | `thm:circle-isomorphism` | Mathlib |  |
@@ -2766,6 +2767,7 @@ group.
 | `DenseRange.piMap` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 438 | `prop:closed-conditions-dense` | Mathlib |  |
 | `DenseRange.preconnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 741 | `prop:completion-properties`, `prop:connected-closure`, `prop:connected-compactifications` | Mathlib |  |
 | `DenseRange.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 398 | `prop:separable-spaces` | Mathlib |  |
+| `DenseRange.zpow_of_ergodic_mul_left` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean`, line 174 | `ex:ergodic-maps` | Mathlib |  |
 | `DenselyOrdered` | Mathlib | class | `Mathlib/Order/Basic.lean`, line 977 | `def:dense-linear-order-theory`, `def:order-topology` | Mathlib |  |
 | `DenselyOrdered.subsingleton_of_discreteTopology` | Mathlib | lemma | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 210 | `prop:densely-ordered-spaces` | Mathlib |  |
 | `Denumerable.denumerableList` | Mathlib | instance | `Mathlib/Logic/Equiv/List.lean`, line 153 | `prop:finite-sequences-primitive-recursive` | Mathlib |  |
@@ -3189,6 +3191,15 @@ group.
 | `Equiv.polishSpace_induced` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 94 | `def:standard-borel` | Mathlib |  |
 | `Equiv.toUniformEquivOfIsUniformInducing` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 431 | `prop:uniform-embeddings` | Mathlib |  |
 | `Equivalence.eqvGen_eq` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 1036 | `prop:relation-closures` | Mathlib |  |
+| `Ergodic` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 51 | `def:ergodic-map` | Mathlib |  |
+| `Ergodic.ae_empty_or_univ_of_ae_le_preimage'` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 232 | `prop:subinvariant-sets-of-ergodic-maps` | Mathlib |  |
+| `Ergodic.ae_empty_or_univ_of_image_ae_le'` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 239 | `prop:subinvariant-sets-of-ergodic-maps` | Mathlib |  |
+| `Ergodic.ae_empty_or_univ_of_preimage_ae_le'` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 225 | `prop:subinvariant-sets-of-ergodic-maps` | Mathlib |  |
+| `Ergodic.eq_of_absolutelyContinuous_measure_univ_eq` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Extreme.lean`, line 85 | `thm:invariant-measures-absolutely-continuous-to-ergodic` | Mathlib |  |
+| `Ergodic.eq_smul_of_absolutelyContinuous` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Extreme.lean`, line 74 | `thm:invariant-measures-absolutely-continuous-to-ergodic` | Mathlib |  |
+| `Ergodic.of_preimage_eq` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 87 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
+| `Ergodic.smul_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 254 | `prop:rules-for-ergodic-maps` | Mathlib |  |
+| `Ergodic.symm` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 247 | `prop:rules-for-ergodic-maps` | Mathlib |  |
 | `EuclideanGeometry.Concyclic` | Mathlib | structure | `Mathlib/Geometry/Euclidean/Sphere/Basic.lean`, line 238 | `def:euclidean-sphere` | Mathlib |  |
 | `EuclideanGeometry.Cospherical` | Mathlib | def | `Mathlib/Geometry/Euclidean/Sphere/Basic.lean`, line 149 | `def:euclidean-sphere` | Mathlib |  |
 | `EuclideanGeometry.Cospherical.two_zsmul_oangle_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 263 | `thm:inscribed-angles` | Mathlib |  |
@@ -7661,6 +7672,17 @@ group.
 | `MeasureTheory.AnalyticSet.preimage` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 367 | `prop:analytic-closure` | Mathlib |  |
 | `MeasureTheory.ComplexMeasure` | Mathlib | abbrev | `Mathlib/MeasureTheory/Measure/Complex.lean`, line 51 | `def:signed-measure` | Mathlib |  |
 | `MeasureTheory.ComplexMeasure.singularPart_add_withDensity_rnDeriv_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/Decomposition/Lebesgue.lean`, line 442 | `thm:decomposition-of-complex-measures` | Mathlib |  |
+| `MeasureTheory.Conservative` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 57 | `def:conservative-map` | Mathlib |  |
+| `MeasureTheory.Conservative.ae_forall_image_mem_imp_frequently_image_mem` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 177 | `thm:poincare-recurrence` | Mathlib |  |
+| `MeasureTheory.Conservative.ae_frequently_mem_of_mem_nhds` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 196 | `thm:almost-every-point-is-recurrent` | Mathlib |  |
+| `MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 158 | `thm:poincare-recurrence` | Mathlib |  |
+| `MeasureTheory.Conservative.congr_ae` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 86 | `prop:operations-on-conservative-maps` | Mathlib |  |
+| `MeasureTheory.Conservative.frequently_measure_inter_ne_zero` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 107 | `thm:poincare-recurrence` | Mathlib |  |
+| `MeasureTheory.Conservative.id` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 70 | `ex:conservative-maps` | Mathlib |  |
+| `MeasureTheory.Conservative.iterate` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 206 | `thm:iterates-of-conservative-maps` | Mathlib |  |
+| `MeasureTheory.Conservative.measureRestrict` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 81 | `prop:operations-on-conservative-maps` | Mathlib |  |
+| `MeasureTheory.Conservative.measure_mem_forall_ge_image_notMem_eq_zero` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 144 | `thm:conservative-criteria` | Mathlib |  |
+| `MeasureTheory.Conservative.of_absolutelyContinuous` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 75 | `prop:operations-on-conservative-maps` | Mathlib |  |
 | `MeasureTheory.Content` | Mathlib | structure | `Mathlib/MeasureTheory/Measure/Content.lean`, line 72 | `def:content-on-compact-sets` | Mathlib |  |
 | `MeasureTheory.Content.ContentRegular` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Content.lean`, line 395 | `def:content-on-compact-sets` | Mathlib |  |
 | `MeasureTheory.Content.borel_le_caratheodory` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Content.lean`, line 319 | `thm:measure-from-content` | Mathlib |  |
@@ -7815,6 +7837,8 @@ group.
 | `MeasureTheory.Lp` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 89 | `def:bochner-lp`, `def:lebesgue-space`, `thm:lp-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.SecondCountableTopology` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/SeparableMeasure.lean`, line 426 | `prop:separability-classical`, `prop:separability-lebesgue-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreserving_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean`, line 54 | `prop:bochner-mollification`, `thm:continuity-of-composition-lebesgue` | Mathlib |  |
+| `MeasureTheory.Lp.compMeasurePreserving_iterate` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 692 | `prop:invariant-measures-and-integrals` | Mathlib |  |
+| `MeasureTheory.Lp.compMeasurePreservingₗ` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 706 | `prop:invariant-measures-and-integrals` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreservingₗᵢ` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 713 | `prop:lebesgue-spaces-and-maps` | Mathlib |  |
 | `MeasureTheory.Lp.dense_hasCompactSupport_contDiff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/SmoothApprox.lean`, line 104 | `thm:bochner-lp` | Mathlib |  |
 | `MeasureTheory.Lp.eLpNorm_lim_le_liminf_eLpNorm` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/Complete.lean`, line 75 | `thm:completeness-lebesgue-spaces` | Mathlib |  |
@@ -7826,6 +7850,7 @@ group.
 | `MeasureTheory.Lp.instCompleteSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Function/LpSpace/Complete.lean`, line 387 | `ex:hilbert-spaces`, `thm:bochner-lp`, `thm:completeness-lebesgue-spaces`, `thm:lp-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.instHasSolidNorm` | Mathlib | instance | `Mathlib/MeasureTheory/Function/LpOrder.lean`, line 108 | `ex:banach-lattices` | Mathlib |  |
 | `MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 216 | `prop:functions-tempered-distributions` | Mathlib |  |
+| `MeasureTheory.Lp.norm_compMeasurePreserving` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 658 | `prop:invariant-measures-and-integrals` | Mathlib |  |
 | `MeasureTheory.Lp.norm_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/LpSpace.lean`, line 88 | `thm:fourier-plancherel` | Mathlib |  |
 | `MeasureTheory.Lp.simpleFunc.dense` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean`, line 704 | `thm:density-simple-functions` | Mathlib |  |
 | `MeasureTheory.Lp.simpleFunc.denseRange` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean`, line 700 | `thm:bochner-lp` | Mathlib |  |
@@ -7936,6 +7961,7 @@ group.
 | `MeasureTheory.Measure.ext_of_complexMGF_eq` | Mathlib | theorem | `Mathlib/Probability/Moments/ComplexMGF.lean`, line 320 | `thm:uniqueness-moment-generating-functions` | Mathlib |  |
 | `MeasureTheory.Measure.ext_of_generateFrom_of_iUnion` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Restrict.lean`, line 491 | `thm:uniqueness-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.ext_of_integral_eq_on_compactlySupported` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/RieszMarkovKakutani/Real.lean`, line 410 | `thm:riesz-markov-kakutani` | Mathlib |  |
+| `MeasureTheory.Measure.ext_of_lintegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`, line 583 | `prop:invariant-measures-and-integrals` | Mathlib |  |
 | `MeasureTheory.Measure.finiteSpanningSetsInOpen` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean`, line 612 | `prop:locally-finite-measures` | Mathlib |  |
 | `MeasureTheory.Measure.finite_const_le_meas_of_disjoint_iUnion₀` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Typeclasses/SFinite.lean`, line 225 | `lem:disjoint-positive-sets` | Mathlib |  |
 | `MeasureTheory.Measure.haarMeasure` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 522 | `thm:existence-of-haar-measure`, `thm:haar`, `thm:haar-integral` | Mathlib |  |
@@ -8013,6 +8039,7 @@ group.
 | `MeasureTheory.Measure.measurable_map` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/GiryMonad.lean`, line 103 | `prop:measurable-operations-on-measures` | Mathlib |  |
 | `MeasureTheory.Measure.measurable_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/GiryMonad.lean`, line 77 | `prop:maps-into-space-of-measures` | Mathlib |  |
 | `MeasureTheory.Measure.measurePreserving_homeomorphUnitSphereProd` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/HaarToSphere.lean`, line 143 | `thm:integration-in-polar-coordinates` | Mathlib |  |
+| `MeasureTheory.Measure.measurePreserving_zpow` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Unique.lean`, line 1031 | `ex:measure-preserving-maps` | Mathlib |  |
 | `MeasureTheory.Measure.measure_compl_support` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Support.lean`, line 202 | `prop:locally-finite-measures` | Mathlib |  |
 | `MeasureTheory.Measure.measure_prod_null` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 406 | `prop:null-sets-in-products` | Mathlib |  |
 | `MeasureTheory.Measure.measure_toMeasurable_inter` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Basic.lean`, line 472 | `thm:measurable-hulls` | Mathlib |  |
@@ -8047,6 +8074,7 @@ group.
 | `MeasureTheory.Measure.prod_restrict` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 799 | `prop:rules-for-product-measures` | Mathlib |  |
 | `MeasureTheory.Measure.prod_sum` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 565 | `thm:product-measure` | Mathlib |  |
 | `MeasureTheory.Measure.prod_swap` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 710 | `thm:product-measure` | Mathlib |  |
+| `MeasureTheory.Measure.quasiMeasurePreserving_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean`, line 345 | `ex:measure-preserving-maps` | Mathlib |  |
 | `MeasureTheory.Measure.regular_haarMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 552 | `thm:existence-of-haar-measure`, `thm:haar-integral` | Mathlib |  |
 | `MeasureTheory.Measure.restrict` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Restrict.lean`, line 50 | `def:restriction-of-measure` | Mathlib |  |
 | `MeasureTheory.Measure.restrict_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Restrict.lean`, line 75 | `def:restriction-of-measure` | Mathlib |  |
@@ -8098,7 +8126,38 @@ group.
 | `MeasureTheory.Measure.withDensity_compProd_withDensity` | Mathlib | lemma | `Mathlib/Probability/Kernel/Composition/WithDensity.lean`, line 73 | `prop:kernels-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensityᵥ` | Mathlib | def | `Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean`, line 46 | `def:complex-measure-with-density`, `def:vector-measure-with-density` | Mathlib |  |
 | `MeasureTheory.Measure.withDensityᵥ_absolutelyContinuous` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean`, line 146 | `thm:vector-measures-with-density` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 44 | `def:measure-preserving-map` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.add_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 181 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.aeconst_comp` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 169 | `prop:measures-of-preimages` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.comp` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 98 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.comp_left_iff` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 122 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.comp_right_iff` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 128 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.congr` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 61 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.conservative` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Conservative.lean`, line 63 | `thm:finite-invariant-measures-are-conservative`, `thm:poincare-recurrence` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.ergodic_conjugate_iff` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 174 | `prop:factors-of-ergodic-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.ergodic_of_ergodic_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 162 | `prop:factors-of-ergodic-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.exists_mem_iterate_mem_of_measure_univ_lt_mul_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 213 | `thm:finite-invariant-measures-are-conservative` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.id` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 55 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.iterate` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 193 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.lintegral_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Map.lean`, line 126 | `prop:invariant-measures-and-integrals` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.map_of_comp` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 103 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.measure_preimage` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 143 | `prop:measures-of-preimages`, `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.measure_preimage_emb` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 152 | `prop:measures-of-preimages` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.measure_preimage_le` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 160 | `prop:measures-of-preimages` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.measure_symmDiff_preimage_iterate_le` | Mathlib | lemma | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 199 | `prop:displacement-under-iterates` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.of_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 108 | `prop:images-of-invariant-measures` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.preErgodic_conjugate_iff` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 167 | `prop:factors-of-ergodic-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.preErgodic_of_preErgodic_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 154 | `prop:factors-of-ergodic-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.restrict_image_emb` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 86 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.restrict_preimage` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 77 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.rnDeriv_comp_aeEq` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/RadonNikodym.lean`, line 75 | `thm:density-of-an-invariant-measure` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.sfinite` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 138 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.sigmaFinite` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 134 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.singularPart` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/RadonNikodym.lean`, line 41 | `prop:lebesgue-decomposition-of-invariant-measures` | Mathlib |  |
 | `MeasureTheory.MeasurePreserving.skew_product` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Prod.lean`, line 904 | `prop:skew-products` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.smul_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 186 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.symm` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/MeasurePreserving.lean`, line 72 | `prop:rules-for-measure-preserving-maps` | Mathlib |  |
+| `MeasureTheory.MeasurePreserving.withDensity_rnDeriv` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/RadonNikodym.lean`, line 63 | `prop:lebesgue-decomposition-of-invariant-measures` | Mathlib |  |
 | `MeasureTheory.MeasuredSets` | Mathlib | def | `Mathlib/MeasureTheory/Measure/MeasuredSets.lean`, line 42 | `thm:metric-of-measurable-sets` | Mathlib |  |
 | `MeasureTheory.MeasuredSets.dist_def` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/MeasuredSets.lean`, line 72 | `thm:metric-of-measurable-sets` | Mathlib |  |
 | `MeasureTheory.MeasuredSets.edist_def` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/MeasuredSets.lean`, line 54 | `thm:metric-of-measurable-sets` | Mathlib |  |
@@ -8116,6 +8175,7 @@ group.
 | `MeasureTheory.NoAtoms` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`, line 93 | `def:atom-of-measure` | Mathlib |  |
 | `MeasureTheory.NullMeasurable.aemeasurable` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/AEMeasurable.lean`, line 376 | `prop:almost-everywhere-equal-maps` | Mathlib |  |
 | `MeasureTheory.NullMeasurableSet.exists_measurable_superset_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 199 | `prop:negligible-sets` | Mathlib |  |
+| `MeasureTheory.NullMeasurableSet.preimage` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 141 | `prop:measures-of-preimages`, `prop:nonsingular-maps` | Mathlib |  |
 | `MeasureTheory.NullMeasurableSet.smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Action.lean`, line 303 | `prop:rules-for-measures-invariant-under-actions` | Mathlib |  |
 | `MeasureTheory.NullMeasurableSpace` | Mathlib | def | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 70 | `def:complete-measure` | Mathlib |  |
 | `MeasureTheory.OuterMeasure` | Mathlib | structure | `Mathlib/MeasureTheory/OuterMeasure/Defs.lean`, line 51 | `def:outer-measure` | Mathlib |  |
@@ -8146,6 +8206,15 @@ group.
 | `MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_charFun` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/LevyConvergence.lean`, line 203 | `thm:levy-continuity` | Mathlib |  |
 | `MeasureTheory.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/LevyConvergence.lean`, line 154 | `thm:tight-separating-subalgebra` | Mathlib |  |
 | `MeasureTheory.ProbabilityMeasure.toFiniteMeasure_isEmbedding` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean`, line 340 | `prop:weak-topology-on-measures` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving` | Mathlib | structure | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 40 | `def:measure-preserving-map` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.ae_eq_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 120 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 84 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.iterate` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 92 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.mono` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 79 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.preimage_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 135 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.preimage_iterate_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 146 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.preimage_mono_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 130 | `prop:nonsingular-maps` | Mathlib |  |
+| `MeasureTheory.QuasiMeasurePreserving.restrict` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 209 | `prop:nonsingular-maps` | Mathlib |  |
 | `MeasureTheory.QuotientMeasureEqMeasurePreimage.haarMeasure_quotient` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Quotient.lean`, line 222 | `prop:haar-measure-of-quotient-by-discrete-subgroup` | Mathlib |  |
 | `MeasureTheory.QuotientMeasureEqMeasurePreimage.sigmaFiniteQuotient` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/FundamentalDomain.lean`, line 831 | `thm:measure-on-orbit-space` | Mathlib |  |
 | `MeasureTheory.QuotientMeasureEqMeasurePreimage.smulInvariantMeasure_quotient` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Haar/Quotient.lean`, line 90 | `thm:invariant-measure-on-quotient-by-discrete-subgroup` | Mathlib |  |
@@ -8642,6 +8711,7 @@ group.
 | `MeasureTheory.measurable_stoppedValue` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 1041 | `prop:measurability-of-stopped-processes` | Mathlib |  |
 | `MeasureTheory.measurablySeparable_range_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 401 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.measurePreserving_mul_prod_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Prod.lean`, line 135 | `prop:shear-maps-on-products-of-groups` | Mathlib |  |
+| `MeasureTheory.measurePreserving_mul_right` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Measure.lean`, line 102 | `ex:measure-preserving-maps` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piCongrLeft` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 734 | `prop:rules-for-finite-products` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piEquivPiSubtypeProd` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 717 | `prop:rules-for-finite-products` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piFinTwo` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 852 | `prop:rules-for-finite-products` | Mathlib |  |
@@ -10876,6 +10946,10 @@ group.
 | `PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 100 | `thm:schroeder-functional-equation` | Mathlib |  |
 | `PowerSeries.pentagonalSeries` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 81 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.residueFieldOfPowerSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Inverse.lean`, line 335 | `ex:laurent-series-fields` | Mathlib |  |
+| `PreErgodic` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 46 | `def:ergodic-map` | Mathlib |  |
+| `PreErgodic.measure_self_or_compl_eq_zero` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 118 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
+| `PreErgodic.of_iterate` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 131 | `prop:rules-for-ergodic-maps` | Mathlib |  |
+| `PreErgodic.prob_eq_zero_or_one` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 127 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
 | `PreInnerProductSpace.Core` | Mathlib | structure | `Mathlib/Analysis/InnerProductSpace/Defs.lean`, line 143 | `def:hilbert-space` | Mathlib |  |
 | `PreQuasiregular` | Mathlib | structure | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 71 | `def:quasi-regular` | Mathlib |  |
 | `PreQuasiregular.val_mul` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 95 | `def:quasi-regular` | Mathlib |  |
@@ -11499,6 +11573,11 @@ group.
 | `QuadraticMap.radical_eq_ker_associated` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Radical.lean`, line 138 | `def:quadratic-radical` | Mathlib |  |
 | `QuadraticMap.sum_repr_sq_add_sum_repr_mul_polar` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Basis.lean`, line 73 | `prop:quadratic-and-bilinear-forms` | Mathlib |  |
 | `QuasiCompleteSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 569 | `def:quasi-complete` | Mathlib |  |
+| `QuasiErgodic` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 56 | `def:ergodic-map` | Mathlib |  |
+| `QuasiErgodic.ae_eq_const_of_ae_eq_comp_ae` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Function.lean`, line 85 | `thm:ergodicity-and-invariant-functions` | Mathlib |  |
+| `QuasiErgodic.ae_eq_const_of_ae_eq_comp₀` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Function.lean`, line 63 | `thm:ergodicity-and-invariant-functions` | Mathlib |  |
+| `QuasiErgodic.of_preimage_eq_of_measurable` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 101 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
+| `QuasiErgodic.smul_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 207 | `prop:rules-for-ergodic-maps` | Mathlib |  |
 | `QuasiIso` | Mathlib | class | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 140 | `def:chain-map` | Mathlib |  |
 | `QuasiSeparatedSpace` | Mathlib | class | `Mathlib/Topology/QuasiSeparated.lean`, line 46 | `def:quasi-separated-space` | Mathlib |  |
 | `QuasiSeparatedSpace.isRetrocompact_iff_isCompact` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 335 | `prop:quasi-separated-spaces` | Mathlib |  |
@@ -11741,6 +11820,7 @@ group.
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.eq_Gamma_of_log_convex` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 307 | `thm:bohr-mollerup` | Mathlib |  |
+| `Real.exists_int_int_abs_mul_sub_le` | Mathlib | theorem | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 97 | `ex:conservative-maps` | Mathlib |  |
 | `Real.exists_seq_rat_strictAnti_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 91 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exists_seq_rat_strictMono_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 87 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exp_eq_exp_ℝ` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 214 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -17738,6 +17818,8 @@ group.
 | `DoubleCentralizer.eq_congr_of_apply_coe` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Multiplier/Basic.lean`, line 262 | `prop:multiplier-extension` | Tau Ceti |  |
 | `Equiv.Perm.center_eq_bot` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Centralizer/Basic.lean`, line 114 | `ex:nilpotent-groups` | Tau Ceti |  |
 | `Equiv.exists_conj_permutationRepresentation_quotient_iff` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 373 | `prop:transitive-actions-cosets` | Tau Ceti |  |
+| `Equiv.measurePreserving_uniformOn_univ` | Tau Ceti | theorem | `TauCeti/Probability/Distributions/Uniform/Finite/Basic.lean`, line 229 | `ex:measure-preserving-maps` | Tau Ceti |  |
+| `Ergodic.measure_iUnion_preimage_iterate_eq_measure_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 75 | `thm:orbits-of-ergodic-maps` | Tau Ceti |  |
 | `EuclideanGeometry.inner_fderiv_inversion` | Tau Ceti | theorem | `TauCeti/Geometry/Euclidean/Inversion.lean`, line 159 | `thm:inversion-preserves-angles` | Tau Ceti |  |
 | `EuclideanSpace.volumeForm_basisFun_orientation_three` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Euclidean/CrossProduct.lean`, line 66 | `prop:hodge-star-in-dimensions-two-and-three` | Tau Ceti |  |
 | `ExteriorAlgebra.ιMulti_mem_span_of_mem_span` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Subspace.lean`, line 44 | `thm:exterior-product-linear-independence` | Tau Ceti |  |
@@ -18168,6 +18250,7 @@ group.
 | `MeasureTheory.AEFinStronglyMeasurable.exists_simpleFunc_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/DominatedApproximation.lean`, line 99 | `thm:pettis-measurability` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_measurable_uniformization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean`, line 131 | `thm:jankov-von-neumann` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/PerfectSet.lean`, line 101 | `thm:perfect-set-analytic` | Tau Ceti |  |
+| `MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Conservative.lean`, line 54 | `cor:recurrence-under-strictly-positive-measures` | Tau Ceti |  |
 | `MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/IntegrableUniqueness.lean`, line 42 | `thm:fourier-inversion` | Tau Ceti |  |
 | `MeasureTheory.Integrable.coeFn_fourier_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 83 | `thm:fourier-plancherel` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.exists_measure_le_mul_encard` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/GeometryOfNumbers.lean`, line 58 | `prop:packing-and-covering` | Tau Ceti |  |
@@ -18180,10 +18263,12 @@ group.
 | `MeasureTheory.Lp.ae_ae_curryₗᵢ_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 421 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 504 | `thm:fourier-inversion` | Tau Ceti |  |
 | `MeasureTheory.Lp.coeFn_fourierInv` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 183 | `thm:fourier-plancherel` | Tau Ceti |  |
+| `MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean`, line 215 | `prop:invariant-measures-and-integrals` | Tau Ceti |  |
 | `MeasureTheory.Lp.curryEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 493 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 347 | `thm:lp-duals` | Tau Ceti |  |
 | `MeasureTheory.Lp.dualEquiv_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 356 | `thm:lp-duals` | Tau Ceti |  |
 | `MeasureTheory.Lp.fourier_toTemperedDistribution_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 464 | `thm:fourier-tempered` | Tau Ceti |  |
+| `MeasureTheory.Lp.leftInverse_compMeasurePreserving` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean`, line 85 | `prop:invariant-measures-and-integrals` | Tau Ceti |  |
 | `MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Basic.lean`, line 104 | `thm:bessel-potential-fourier`, `thm:bessel-potential-integer-order` | Tau Ceti |  |
 | `MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/L2Multiplier/Basic.lean`, line 194 | `prop:fourier-multipliers` | Tau Ceti |  |
 | `MeasureTheory.Lp.strongDualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 149 | `thm:lp-duals` | Tau Ceti |  |
@@ -18194,6 +18279,11 @@ group.
 | `MeasureTheory.Measure.ae_tendsto_average_ball` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Covering/MovingBall.lean`, line 163 | `thm:bochner-lebesgue-points` | Tau Ceti |  |
 | `MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean`, line 105 | `thm:fundamental-domains-of-properly-discontinuous-actions`, `thm:kleinian-fundamental-domain-existence` | Tau Ceti |  |
 | `MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean`, line 79 | `ex:convolutions-of-measures` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 112 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 138 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.piecewise` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 87 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 78 | `prop:measures-of-preimages` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.withDensity_comp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/WithDensity.lean`, line 426 | `thm:density-of-an-invariant-measure` | Tau Ceti |  |
 | `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean`, line 241 | `thm:riesz-representation` | Tau Ceti |  |
@@ -19106,6 +19196,7 @@ group.
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 194 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 247 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
 | `TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean`, line 50 | `ex:eigenvalue-examples` | Tau Ceti |  |
+| `TauCeti.Examples.LpKoopman.not_measurePreserving_two_mul` | Tau Ceti | theorem | `TauCeti/Examples/RepresentationTheory/Continuous/LpKoopman.lean`, line 216 | `ex:measure-preserving-maps` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean`, line 404 | `prop:contraction-exterior-algebra` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.contractLeft_ιMulti` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean`, line 434 | `prop:contraction-exterior-algebra` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.mul_eq_neg_one_pow_smul_mul_of_mem` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Basic.lean`, line 805 | `prop:exterior-product-rules`, `thm:pairing-of-complementary-exterior-powers` | Tau Ceti |  |
@@ -19686,6 +19777,9 @@ group.
 | `TauCeti.IsEndHomogeneousOn` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 89 | `def:end-homogeneous-set` | Tau Ceti |  |
 | `TauCeti.IsEndHomogeneousOn.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 103 | `prop:end-homogeneous-basic` | Tau Ceti |  |
 | `TauCeti.IsEssential` | Tau Ceti | def | `TauCeti/Order/Essential.lean`, line 38 | `def:goldie-conditions` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.ergodic` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 170 | `prop:factors-of-ergodic-maps` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.measurePreserving_target` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 131 | `prop:images-of-invariant-measures` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.preErgodic` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 162 | `prop:factors-of-ergodic-maps` | Tau Ceti |  |
 | `TauCeti.IsFunctionField.ratFunc` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/Basic.lean`, line 122 | `prop:product-formula` | Tau Ceti |  |
 | `TauCeti.IsHaarSpace` | Tau Ceti | def | `TauCeti/Analysis/Approximation/HaarSpace.lean`, line 65 | `def:haar-space` | Tau Ceti |  |
 | `TauCeti.IsHereditary` | Tau Ceti | def | `TauCeti/Order/Hereditary.lean`, line 39 | `def:hereditary` | Tau Ceti |  |
@@ -21117,6 +21211,7 @@ group.
 | `TauCeti.eq_zero_of_isBigO_sum_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean`, line 189 | `thm:taylor-peano` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 450 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.equivalent_binary_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean`, line 282 | `ex:quadratic-forms` | Tau Ceti |  |
+| `TauCeti.ergodic_not_count` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 564 | `ex:ergodic-maps` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_mem_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 250 | `lem:local-integral-curves` | Tau Ceti |  |
@@ -21626,6 +21721,7 @@ group.
 | `TauCeti.not_amenable_freeGroup` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/FreeGroup.lean`, line 40 | `cor:amenable-solvable-free` | Tau Ceti |  |
 | `TauCeti.not_amenable_of_injective_freeGroup` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/FreeGroup.lean`, line 46 | `cor:amenable-solvable-free` | Tau Ceti |  |
 | `TauCeti.not_continuousAt_of_ae_eq_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 142 | `ex:log-log-sobolev` | Tau Ceti |  |
+| `TauCeti.not_ergodic_id_count` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 584 | `ex:ergodic-maps` | Tau Ceti |  |
 | `TauCeti.not_exists_continuousAt_and_eqOn_inv_compl_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 383 | `ex:extension-hypotheses` | Tau Ceti |  |
 | `TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean`, line 96 | `ex:poincare-whole-space` | Tau Ceti |  |
 | `TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv_euclideanSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean`, line 126 | `ex:poincare-whole-space` | Tau Ceti |  |

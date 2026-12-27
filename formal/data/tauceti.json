@@ -4790,6 +4790,22 @@
    "start": 370,
    "kind": "theorem"
   },
+  "Equiv.measurePreserving_uniformOn_univ": {
+   "file": "TauCeti/Probability/Distributions/Uniform/Finite/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.Uniform.Finite.Basic",
+   "line": 229,
+   "end": 243,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "Ergodic.measure_iUnion_preimage_iterate_eq_measure_univ": {
+   "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InducedMap.Kac",
+   "line": 75,
+   "end": 87,
+   "start": 73,
+   "kind": "theorem"
+  },
   "EuclideanGeometry.inner_fderiv_inversion": {
    "file": "TauCeti/Geometry/Euclidean/Inversion.lean",
    "module": "TauCeti.Geometry.Euclidean.Inversion",
@@ -8233,6 +8249,14 @@
    "start": 99,
    "kind": "theorem"
   },
+  "MeasureTheory.Conservative.exists_mem_frequently_iterate_mem_of_isOpen": {
+   "file": "TauCeti/Dynamics/Ergodic/Conservative.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Conservative",
+   "line": 54,
+   "end": 57,
+   "start": 51,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero": {
    "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
    "module": "TauCeti.Analysis.Fourier.IntegrableUniqueness",
@@ -8329,6 +8353,14 @@
    "start": 181,
    "kind": "theorem"
   },
+  "MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv",
+   "line": 215,
+   "end": 221,
+   "start": 203,
+   "kind": "def"
+  },
   "MeasureTheory.Lp.curryEquiv": {
    "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.Curry",
@@ -8359,6 +8391,14 @@
    "line": 464,
    "end": 477,
    "start": 460,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.leftInverse_compMeasurePreserving": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv",
+   "line": 85,
+   "end": 92,
+   "start": 83,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq": {
@@ -8439,6 +8479,46 @@
    "line": 79,
    "end": 86,
    "start": 75,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasurePreserving",
+   "line": 112,
+   "end": 134,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasurePreserving",
+   "line": 138,
+   "end": 146,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.piecewise": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasurePreserving",
+   "line": 87,
+   "end": 99,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasurePreserving",
+   "line": 78,
+   "end": 82,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.withDensity_comp": {
+   "file": "TauCeti/MeasureTheory/Measure/WithDensity.lean",
+   "module": "TauCeti.MeasureTheory.Measure.WithDensity",
+   "line": 426,
+   "end": 431,
+   "start": 423,
    "kind": "theorem"
   },
   "MeasureTheory.MemLp.ae_convolutionExistsAt": {
@@ -15740,6 +15820,14 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.Examples.LpKoopman.not_measurePreserving_two_mul": {
+   "file": "TauCeti/Examples/RepresentationTheory/Continuous/LpKoopman.lean",
+   "module": "TauCeti.Examples.RepresentationTheory.Continuous.LpKoopman",
+   "line": 216,
+   "end": 222,
+   "start": 214,
+   "kind": "theorem"
+  },
   "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower": {
    "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
    "module": "TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction",
@@ -20379,6 +20467,30 @@
    "end": 39,
    "start": 36,
    "kind": "def"
+  },
+  "TauCeti.IsFactorMap.ergodic": {
+   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Factor",
+   "line": 170,
+   "end": 172,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMap.measurePreserving_target": {
+   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Factor",
+   "line": 131,
+   "end": 138,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMap.preErgodic": {
+   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Factor",
+   "line": 162,
+   "end": 167,
+   "start": 161,
+   "kind": "theorem"
   },
   "TauCeti.IsFunctionField.ratFunc": {
    "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -31828,6 +31940,14 @@
    "start": 276,
    "kind": "theorem"
   },
+  "TauCeti.ergodic_not_count": {
+   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.IsomorphicModNull",
+   "line": 564,
+   "end": 581,
+   "start": 563,
+   "kind": "theorem"
+  },
   "TauCeti.eventually_gt_of_deriv_deriv_neg": {
    "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
    "module": "TauCeti.Analysis.Calculus.DerivativeTest",
@@ -35901,6 +36021,14 @@
    "line": 142,
    "end": 146,
    "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.not_ergodic_id_count": {
+   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.IsomorphicModNull",
+   "line": 584,
+   "end": 590,
+   "start": 583,
    "kind": "theorem"
   },
   "TauCeti.not_exists_continuousAt_and_eqOn_inv_compl_zero": {
