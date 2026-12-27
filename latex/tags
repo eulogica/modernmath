@@ -14034,3 +14034,5 @@ D02K thm:long-exact-cohomology-sequence
 D02L thm:two-out-of-three-for-complexes
 D02M thm:euler-poincare-formula
 D02N ex:complexes-in-abelian-categories
+D02O def:generalised-element
+D02P def:cycles-and-opcycles

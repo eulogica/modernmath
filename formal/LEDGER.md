@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17201 | 5250 | 0 | 22451 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17214 | 5250 | 0 | 22464 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1290,6 +1290,7 @@ group.
 | `CategoryTheory.CommSq.isLimitEquivIsLimitKernelFork` | Mathlib | def | `Mathlib/Algebra/Homology/CommSq.lean`, line 141 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.ComposableArrows.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 130 | `def:exact-sequence`, `prop:four-term-exact-sequences` | Mathlib |  |
 | `CategoryTheory.ComposableArrows.Exact.cokerIsoKer` | Mathlib | def | `Mathlib/Algebra/Homology/ExactSequenceFour.lean`, line 185 | `prop:four-term-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ComposableArrows.Exact.isIso_map'` | Mathlib | lemma | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 327 | `prop:four-term-exact-sequences` | Mathlib |  |
 | `CategoryTheory.Coreflective` | Mathlib | class | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 180 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.Coyoneda.fullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 198 | `cor:yoneda-embedding` | Mathlib |  |
 | `CategoryTheory.CreatesLimit` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Creates.lean`, line 72 | `def:preserve-reflect-create` | Mathlib |  |
@@ -1349,6 +1350,7 @@ group.
 | `CategoryTheory.Functor.category` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/Category.lean`, line 56 | `def:functor-category` | Mathlib |  |
 | `CategoryTheory.Functor.corepresentableByEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 404 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.coreprx` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 629 | `def:universal-element` | Mathlib |  |
+| `CategoryTheory.Functor.epi_map_iff_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/EpiMono.lean`, line 206 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.Functor.exact_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 215 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.hom` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Hom.lean`, line 35 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:representable-exactness-for-triangles` | Mathlib |  |
@@ -1621,6 +1623,7 @@ group.
 | `CategoryTheory.ShortComplex.ShortExact.δ_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 322 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 63 | `def:snake-diagram` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 400 | `def:snake-diagram` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.composableArrowsFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 536 | `prop:naturality-of-the-snake-lemma` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g` | Mathlib | instance | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 202 | `thm:snake-lemma` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput.epi_δ` | Mathlib | theorem | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 384 | `thm:snake-lemma` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput.isIso_δ` | Mathlib | theorem | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 387 | `thm:snake-lemma` | Mathlib |  |
@@ -1632,13 +1635,16 @@ group.
 | `CategoryTheory.ShortComplex.SnakeInput.δ` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 270 | `thm:diagram-lemmas`, `thm:snake-lemma` | Mathlib |  |
 | `CategoryTheory.ShortComplex.SnakeInput.δ_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 372 | `thm:snake-lemma` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 490 | `def:exact-sequence`, `def:splitting` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ext_r` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 538 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ext_s` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 545 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 705 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting.map` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 623 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 994 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting.ofExactOfSection` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 983 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.s_r` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 533 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.Splitting.shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 194 | `thm:splittings` | Mathlib |  |
 | `CategoryTheory.ShortComplex.ab_exact_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Ab.lean`, line 106 | `ex:short-complexes` | Mathlib |  |
-| `CategoryTheory.ShortComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 424 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 424 | `def:cycles-and-opcycles`, `def:homology-of-a-short-complex` | Mathlib |  |
 | `CategoryTheory.ShortComplex.epi_homologyMap_iff_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 217 | `prop:epi-iso-mono-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.eq_liftCycles_homologyπ_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 120 | `prop:homology-classes` | Mathlib |  |
 | `CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 100 | `prop:generalised-elements` | Mathlib |  |
@@ -1648,6 +1654,7 @@ group.
 | `CategoryTheory.ShortComplex.exact_iff_of_epi_of_isIso_of_mono` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 139 | `prop:epi-iso-mono-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.exact_map_iff_of_faithful` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 235 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.exact_op_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 192 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.fromOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 534 | `def:cycles-and-opcycles` | Mathlib |  |
 | `CategoryTheory.ShortComplex.homology` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 376 | `def:homology-of-a-short-complex` | Mathlib |  |
 | `CategoryTheory.ShortComplex.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 818 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
 | `CategoryTheory.ShortComplex.homologyIsCokernel` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 889 | `def:homology-of-a-short-complex` | Mathlib |  |
@@ -1660,6 +1667,7 @@ group.
 | `CategoryTheory.ShortComplex.homology_π_ι` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 960 | `def:homology-of-a-short-complex` | Mathlib |  |
 | `CategoryTheory.ShortComplex.homologyι` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 860 | `def:homology-of-a-short-complex` | Mathlib |  |
 | `CategoryTheory.ShortComplex.homologyπ` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 856 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.iCycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 430 | `def:cycles-and-opcycles` | Mathlib |  |
 | `CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison` | Mathlib | instance | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 643 | `thm:two-descriptions-of-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 145 | `thm:diagram-lemmas` | Mathlib |  |
 | `CategoryTheory.ShortComplex.leftRightHomologyComparison` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 590 | `thm:two-descriptions-of-homology` | Mathlib |  |
@@ -1670,10 +1678,13 @@ group.
 | `CategoryTheory.ShortComplex.moduleCat_exact_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ModuleCat.lean`, line 48 | `ex:short-complexes` | Mathlib |  |
 | `CategoryTheory.ShortComplex.mono_homologyMap_iff_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 188 | `prop:epi-iso-mono-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.opEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Basic.lean`, line 307 | `def:short-complex` | Mathlib |  |
-| `CategoryTheory.ShortComplex.opcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 524 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.opcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 524 | `def:cycles-and-opcycles`, `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.pOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 531 | `def:cycles-and-opcycles` | Mathlib |  |
 | `CategoryTheory.ShortComplex.pull` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Pullback.lean`, line 35 | `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
 | `CategoryTheory.ShortComplex.push` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Pushout.lean`, line 35 | `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
 | `CategoryTheory.ShortComplex.quasiIso_of_epi_of_isIso_of_mono` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/QuasiIso.lean`, line 143 | `prop:epi-iso-mono-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.toCycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 435 | `def:cycles-and-opcycles` | Mathlib |  |
+| `CategoryTheory.ShortComplex.π_leftRightHomologyComparison_ι` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 595 | `thm:two-descriptions-of-homology` | Mathlib |  |
 | `CategoryTheory.Sieve` | Mathlib | structure | `Mathlib/CategoryTheory/Sites/Sieves/Basic.lean`, line 53 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.functor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 48 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.functorInclusion` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 61 | `def:sieve` | Mathlib |  |
@@ -1720,6 +1731,7 @@ group.
 | `CategoryTheory.hasLimitsOfShape_of_reflective` | Mathlib | theorem | `Mathlib/CategoryTheory/Monad/Limits.lean`, line 344 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.isIso_iff_coyoneda_map_bijective` | Mathlib | lemma | `Mathlib/CategoryTheory/Yoneda.lean`, line 1127 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.isIso_iff_mono_and_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Balanced.lean`, line 45 | `thm:abelian-properties` | Mathlib |  |
+| `CategoryTheory.isIso_iff_of_reflects_iso` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 51 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.isIso_iff_yoneda_map_bijective` | Mathlib | lemma | `Mathlib/CategoryTheory/Yoneda.lean`, line 889 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.isIso_of_fully_faithful` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/FullyFaithful.lean`, line 266 | `def:full-faithful` | Mathlib |  |
 | `CategoryTheory.isRegularEpiCategory_sheaf` | Mathlib | lemma | `Mathlib/CategoryTheory/Sites/RegularEpi.lean`, line 49 | `prop:topos-properties` | Mathlib |  |
@@ -1746,6 +1758,7 @@ group.
 | `CategoryTheory.quotientPathsEquiv` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 285 | `prop:category-quotient-free` | Mathlib |  |
 | `CategoryTheory.quotientPathsTo` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 278 | `prop:category-quotient-free` | Mathlib |  |
 | `CategoryTheory.reflectorAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 51 | `def:reflective-subcategory` | Mathlib |  |
+| `CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.lean`, line 31 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.sheafIsAbelian` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Abelian.lean`, line 42 | `thm:abelian-sheaves-site`, `thm:sheaves-abelian` | Mathlib |  |
 | `CategoryTheory.sheafificationAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 83 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
 | `CategoryTheory.shiftEquiv` | Mathlib | abbrev | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 419 | `def:integer-shift-of-category` | Mathlib |  |

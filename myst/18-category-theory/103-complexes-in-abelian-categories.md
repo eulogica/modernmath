@@ -25,8 +25,8 @@ This page contains the following statements.
 
 Throughout, $\mathcal A$ is an abelian category ({prf:ref}`def-abelian-category`).
 [](#sec-chain-complexes) treats complexes of modules, and works with their elements. Here we use the
-generalised elements of [](#sec-short-complexes) in their place, and we often keep the name of a
-generalised element after a refinement. We index complexes cohomologically, so that the
+generalised elements of {prf:ref}`def-generalised-element` in their place, and we often keep the
+name of a generalised element after a refinement. We index complexes cohomologically, so that the
 differentials raise the degree by one. All statements hold for chain complexes as well, since a
 chain complex $(X_n,d_n)$ becomes a cochain complex by $X^n=X_{-n}$.
 
@@ -378,7 +378,7 @@ The complexes in these examples have at most two different non-zero differential
    $\varphi=\psi=4$ the cohomology is isomorphic to $\mathbb Z/2$ in every degree.
 3. Let $X^n=A$ for $n\le0$ and $X^n=0$ for $n>0$, with $d^{-1}=0$, $d^{-2}=1$, $d^{-3}=0$, and so on.
    Then $H^0(X)=A$, and $H^n(X)=0$ for $n\ne0$. So the identity of $X^0$ defines a quasi-isomorphism
-   $X\to A[0]$.
+   $X\to A[0]$ ({prf:ref}`prop-complexes-in-one-degree`).
 :::
 
 % history
@@ -389,23 +389,25 @@ the name in 1947 (pp. 803 and 813 of {cite}`Weibel1999`). They constructed the c
 complex and a subcomplex, and proved that the long homology sequence is exact. Cartan and Eilenberg
 derive the long exact sequence for modules with a differential from the exact sequence of the
 kernels and cokernels, applied to cycles and their dual objects (Chapter IV, Theorem 1.1 of
-{cite}`CartanEilenberg1956`). Buchsbaum proved it in the categories that are now called abelian, by
-the same argument (Part II, Theorem 1.2 of {cite}`Buchsbaum1955`). The proof on this page is also
+{cite}`CartanEilenberg1956`). Buchsbaum proved it by the same argument in his exact categories,
+which are the abelian categories without the requirement that direct sums exist (p. 815 of
+{cite}`Weibel1999`; Part II, Theorem 1.2 of {cite}`Buchsbaum1955`). The proof on this page is also
 the one of Kashiwara and Schapira (Theorems 12.2.4 and 12.3.3 of {cite}`KashiwaraSchapira2006`),
 whose notation for complexes is used here. For a contravariant functor they multiply the
 differential in degree $n$ by $(-1)^n$ (Definition 11.3.12 of {cite}`KashiwaraSchapira2006`). The
 complexes $X^{\mathrm{op}}$ on this page have no signs.
 
 That the complexes in an abelian category form an abelian category is proved in the book of Weibel
-(Theorem 1.2.3 of {cite}`Weibel1994`) and in the Stacks Project (Tag 0114 of {cite}`StacksProject`).
-The description of a resolution as a quasi-isomorphism from an object, regarded as a complex, is
-part of the definition of an injective resolution in the Stacks Project (Tag 013I of
-{cite}`StacksProject`). {prf:ref}`thm-exact-functors-and-complexes` goes back to Cartan and
-Eilenberg, who treat a functor on modules with a differential (Chapter IV, Section 7, Theorem 7.2 of
-{cite}`CartanEilenberg1956`). The first part of {prf:ref}`thm-two-out-of-three-for-complexes` is an
-exercise of Weibel (Exercise 1.3.1 of {cite}`Weibel1994`). The Euler–Poincaré formula is stated by
-Weibel for the class of a bounded complex in the Grothendieck group of an abelian category (Chapter
-II, Proposition 6.6 of {cite}`Weibel2013`).
+(Theorem 1.2.3 of {cite}`Weibel1994`) and stated in the Stacks Project (Tag 0114 of
+{cite}`StacksProject`). The description of a resolution as a quasi-isomorphism from an object,
+regarded as a complex, is part of the definition of an injective resolution in the Stacks Project
+(Tag 013I of {cite}`StacksProject`). {prf:ref}`thm-exact-functors-and-complexes` goes back to Cartan
+and Eilenberg, who treat functors of several variables on modules with a differential (Chapter IV,
+Section 7, Theorem 7.2 of {cite}`CartanEilenberg1956`). The first part of
+{prf:ref}`thm-two-out-of-three-for-complexes` is an exercise of Weibel (Exercise 1.3.1 of
+{cite}`Weibel1994`). The Euler–Poincaré formula is stated by Weibel for the class of a bounded
+complex in the Grothendieck group of an abelian category (Chapter II, Proposition 6.6 of
+{cite}`Weibel2013`).
 
 % formalisation-note
 

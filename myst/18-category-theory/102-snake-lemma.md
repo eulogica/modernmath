@@ -25,14 +25,12 @@ This page contains the following statements.
 - {prf:ref}`ex-snake-lemma` computes a connecting morphism.
 
 Throughout, $\mathcal A$ is an abelian category ({prf:ref}`def-abelian-category`). The proofs use
-generalised elements, which are morphisms $x\colon T\to X$ from any object $T$, and their
-refinements $xq$ along epimorphisms $q\colon T'\to T$ ([](#sec-short-complexes)). We often keep the
-name of a generalised element after a refinement. This is allowed, because a generalised element is
-zero if one of its refinements is zero, and because we refine only finitely often. The class of a
-generalised element $y$ of $Y$ in the cokernel of a morphism $X\to Y$ is written $[y]$. By
-{prf:ref}`prop-generalised-elements`, every generalised element of the cokernel is a class after a
-refinement, and $[y]=0$ if and only if $y$ comes from a generalised element of $X$ after a
-refinement.
+generalised elements, their refinements, and their classes in cokernels
+({prf:ref}`def-generalised-element`). We often keep the name of a generalised element after a
+refinement. This is allowed, because a generalised element is zero if one of its refinements is
+zero, and because we refine only finitely often. By {prf:ref}`prop-generalised-elements`, every
+generalised element of the cokernel of a morphism $X\to Y$ is a class $[y]$ after a refinement, and
+$[y]=0$ if and only if $y$ comes from a generalised element of $X$ after a refinement.
 
 ## Exact sequences with four and five terms
 
@@ -302,20 +300,18 @@ the identity of $X$.
 
 ## Pullbacks, pushouts, and exact sequences
 
+:::{prf:theorem} Squares and exact sequences
+:label: thm-squares-and-exact-sequences
+
 Consider a commutative square in $\mathcal A$ with morphisms
 
 $$
 p\colon P\to B,\qquad q\colon P\to C,\qquad f\colon B\to A,\qquad g\colon C\to A,\qquad fp=gq.
 $$
 
-We write $(p,q)\colon P\to B\oplus C$ for the morphism with the components $p$ and $q$, and
-$(f,-g)\colon B\oplus C\to A$ for the morphism that is $f$ on $B$ and $-g$ on $C$. Since $fp=gq$,
-the composite $(f,-g)(p,q)$ is zero.
-
-:::{prf:theorem} Squares and exact sequences
-:label: thm-squares-and-exact-sequences
-
-Consider a commutative square in $\mathcal A$ with the notation above.
+Let $(p,q)\colon P\to B\oplus C$ be the morphism with the components $p$ and $q$, and let
+$(f,-g)\colon B\oplus C\to A$ be the morphism that is $f$ on $B$ and $-g$ on $C$. Their composite is
+$fp-gq=0$.
 
 1. The object $P$ with $p$ and $q$ is a pullback of $f$ and $g$ if and only if
    $0\to P\xrightarrow{(p,q)}B\oplus C\xrightarrow{(f,-g)}A$ is exact. The object $A$ with $f$ and $g$
@@ -393,24 +389,33 @@ can take $b=\frac1n$ in $\mathbb Q$, and then $nb=1$ is the image of $a'=1$.
 
 % history
 
-Cartan and Eilenberg proved the five lemma at the beginning of their book, under that name (Chapter
-I, Proposition 1.1 of {cite}`CartanEilenberg1956`). Before they define connecting homomorphisms,
-they prove for modules that the six kernels and cokernels form an exact sequence, with the
-connecting homomorphism described by the choice of elements (Chapter III, Lemma 3.3 of
-{cite}`CartanEilenberg1956`). Buchsbaum proved both results in the categories that are now called
-abelian (Part I, Theorems 5.8 and 5.9 of {cite}`Buchsbaum1955`). He gave two constructions of the
-connecting morphism that are dual to each other, and showed that they give the same morphism. This
-is the content of {prf:ref}`prop-naturality-of-the-snake-lemma`(2).
+According to Weibel, the five lemma occurs for the first time in the book of Eilenberg and Steenrod
+from 1952, and the snake lemma in the book of Cartan and Eilenberg (p. 813 of {cite}`Weibel1999`).
+Cartan and Eilenberg prove the five lemma at the beginning of their book (Chapter I, Proposition 1.1
+of {cite}`CartanEilenberg1956`). Before they define connecting homomorphisms, they state for modules
+that the six kernels and cokernels form an exact sequence, with the connecting homomorphism
+described by the choice of elements, and they leave the verification to the reader (Chapter III,
+Lemma 3.3 of {cite}`CartanEilenberg1956`). They also remark that the sequence is natural (Chapter
+III, Section 3, p. 40 of {cite}`CartanEilenberg1956`). Buchsbaum proved both lemmas in his exact
+categories, which are the abelian categories without the requirement that direct sums exist (p. 815
+of {cite}`Weibel1999`; Part I, Theorems 5.8 and 5.9 of {cite}`Buchsbaum1955`). He gave two
+constructions of the connecting morphism that are dual to each other, and showed that they give the
+same morphism. This is the content of {prf:ref}`prop-naturality-of-the-snake-lemma`(2). He also
+proved {prf:ref}`thm-nine-lemma`(1) there (Part I, Theorem 5.5 of {cite}`Buchsbaum1955`).
 
 In the book of Mac Lane the exact sequence of {prf:ref}`thm-snake-lemma` is called the Ker–Coker
 sequence (Chapter II, Lemma 5.2 of {cite}`MacLane1995`), and the exact sequence of a composite is
-one of the exercises on it (Chapter II, Section 5, Exercise 6 of {cite}`MacLane1995`). Weibel uses
-the name snake lemma and explains it by the shape of the connecting morphism in the diagram. The
-nine lemma is an exercise there, with the name $3\times3$ lemma (Exercise 1.3.2 and pp. 11–12 of
-{cite}`Weibel1994`). Borceux proves these lemmas with pseudo-elements (Section 1.10 of
-{cite}`Borceux1994Vol2`). The proofs of the five lemma and of the snake lemma on this page follow
-Kashiwara and Schapira (Lemmas 8.3.13 and 12.1.1 of {cite}`KashiwaraSchapira2006`). The Stacks
-Project proves the naturality of the connecting morphism (Tags 010H and 08N7 of
+one of the exercises on it (Chapter II, Section 5, Exercise 6 of {cite}`MacLane1995`). The nine
+lemma has the name $3\times3$ lemma there. Mac Lane proves its first two parts for modules, and the
+third one is an exercise (Chapter II, Lemma 5.1 and Section 5, Exercise 2 of {cite}`MacLane1995`).
+Weibel uses the name snake lemma and explains it by the shape of the connecting morphism in the
+diagram. The nine lemma is an exercise in his book (Exercise 1.3.2 and pp. 11–12 of
+{cite}`Weibel1994`). Borceux proves the five lemma, the nine lemma, and the snake lemma with
+pseudo-elements (Section 1.10 of {cite}`Borceux1994Vol2`). The proofs of the five lemma and of the
+snake lemma on this page follow Kashiwara and Schapira (Lemmas 8.3.13 and 12.1.1 of
+{cite}`KashiwaraSchapira2006`). The Stacks Project characterises the connecting morphism by the
+equation in the proof of {prf:ref}`prop-naturality-of-the-snake-lemma`(2) (Tag 010H of
+{cite}`StacksProject`), and it states the naturality of the sequence (Tag 08N7 of
 {cite}`StacksProject`).
 
 The relation of pullback and pushout squares to exact sequences is in the Stacks Project (Tags 08N2,

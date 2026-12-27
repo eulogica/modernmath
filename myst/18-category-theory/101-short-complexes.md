@@ -12,9 +12,9 @@ This page contains the following statements.
 - {prf:ref}`def-short-complex` and {prf:ref}`def-homology-of-a-short-complex` introduce short
   complexes and their homology, and {prf:ref}`thm-two-descriptions-of-homology` shows that the
   homology is a quotient of the cycles and also a subobject of the cokernel of the first morphism.
-- {prf:ref}`prop-generalised-elements` and {prf:ref}`prop-homology-classes` replace the elements of a
-  module by morphisms into an object, so that arguments with elements remain possible in every abelian
-  category.
+- {prf:ref}`def-generalised-element`, {prf:ref}`prop-generalised-elements`, and
+  {prf:ref}`prop-homology-classes` replace the elements of a module by morphisms into an object, so
+  that arguments with elements remain possible in every abelian category.
 - {prf:ref}`prop-homology-of-short-complexes-functor` and {prf:ref}`prop-epi-iso-mono-homology`
   describe the maps between homology objects, and {prf:ref}`thm-exact-functors-and-homology` shows
   that exact functors preserve homology.
@@ -52,11 +52,21 @@ epimorphism.
 :::
 
 An element $x$ of an $R$-module $X$ is the same thing as a homomorphism $R\to X$. In a general
-abelian category no single object plays the role of $R$. For this reason a morphism $x\colon T\to X$
-from any object $T$ is called a *generalised element* of $X$, defined over $T$. A morphism
-$f\colon X\to Y$ maps it to the generalised element $fx$ of $Y$. If $q\colon T'\to T$ is an
-epimorphism, then $xq$ is a generalised element over $T'$, which is called a *refinement* of $x$. A
-generalised element is zero if and only if one of its refinements is zero.
+abelian category no single object plays the role of $R$. For this reason we use the morphisms from
+all objects.
+
+:::{prf:definition} Generalised elements and refinements
+:label: def-generalised-element
+
+Let $X$ be an object of $\mathcal A$. A *generalised element* of $X$, defined over an object $T$, is
+a morphism $x\colon T\to X$. A morphism $f\colon X\to Y$ maps it to the generalised element $fx$ of
+$Y$. If $q\colon T'\to T$ is an epimorphism, then the generalised element $xq$ over $T'$ is called a
+*refinement* of $x$. Let $p\colon X\to\operatorname{coker}f'$ be the cokernel of a morphism
+$f'\colon X'\to X$. The generalised element $px$ of $\operatorname{coker}f'$ is called the *class*
+of $x$ and is written $[x]$.
+:::
+
+A generalised element is zero if and only if one of its refinements is zero.
 
 :::{prf:proposition} Exactness on generalised elements
 :label: prop-generalised-elements
@@ -96,26 +106,32 @@ proof for every abelian category, if each choice is made after a refinement.
 
 ## Homology
 
-Let $S$ be the short complex $X_1\xrightarrow{f}X_2\xrightarrow{g}X_3$. We write
+:::{prf:definition} Cycles and opcycles
+:label: def-cycles-and-opcycles
+
+Let $S$ be a short complex $X_1\xrightarrow{f}X_2\xrightarrow{g}X_3$ in $\mathcal A$. The object of
+*cycles* $Z(S)$ of $S$ is the kernel of $g$, and the object of *opcycles* $Q(S)$ is the cokernel of
+$f$, with the canonical morphisms
 
 $$
-i\colon Z(S)=\ker g\to X_2\qquad\text{and}\qquad p\colon X_2\to Q(S)=\operatorname{coker}f
+i\colon Z(S)=\ker g\to X_2\qquad\text{and}\qquad p\colon X_2\to Q(S)=\operatorname{coker}f.
 $$
 
-for the kernel of $g$ and the cokernel of $f$. The object $Z(S)$ is called the object of *cycles*,
-and $Q(S)$ the object of *opcycles*. Since $gf=0$, there are unique morphisms
+Since $gf=0$, there are unique morphisms
 
 $$
 f_0\colon X_1\to Z(S)\qquad\text{and}\qquad g_0\colon Q(S)\to X_3
 $$
 
 with $if_0=f$ and $g_0p=g$.
+:::
 
 :::{prf:theorem} Two descriptions of homology
 :label: thm-two-descriptions-of-homology
 
-Let $S$ be a short complex in $\mathcal A$. Let $\pi\colon Z(S)\to\operatorname{coker}f_0$ and
-$\iota\colon\ker g_0\to Q(S)$ be the canonical morphisms. There is a unique morphism
+Let $S$ be a short complex in $\mathcal A$, with the notation of {prf:ref}`def-cycles-and-opcycles`.
+Let $\pi\colon Z(S)\to\operatorname{coker}f_0$ and $\iota\colon\ker g_0\to Q(S)$ be the canonical
+morphisms. There is a unique morphism
 
 $$
 c\colon\operatorname{coker}f_0\to\ker g_0\qquad\text{with}\qquad\iota c\pi=pi,
@@ -156,8 +172,8 @@ X_1\xrightarrow{f_0}Z(S)\xrightarrow{\;\pi\;}H(S)\to0\qquad\text{and}\qquad0\to 
 $$
 
 are exact, and $\iota\pi=pi$. Let $x\colon T\to X_2$ be a generalised element with $gx=0$, and let
-$z\colon T\to Z(S)$ be the morphism with $iz=x$. The generalised element $\pi z$ of $H(S)$ is called
-the *class* of $x$ and is written $[x]$.
+$z\colon T\to Z(S)$ be the morphism with $iz=x$. The class $\pi z$ of $z$ in $H(S)$ is also called
+the *class* of $x$ in $H(S)$ and is written $[x]$.
 :::
 
 The factorisation $pi=\iota\pi$ shows that $H(S)$ is the image of the morphism
@@ -375,9 +391,10 @@ Cartan and Eilenberg took care to keep their treatment of homology self-dual. Be
 the kernel of the differential $d$ of a module, they introduced a dual object, the cokernel of $d$,
 and showed that the homology is equally well a submodule of this cokernel (Introduction to Chapter
 IV, p. 53 of {cite}`CartanEilenberg1956`). Buchsbaum gave the same treatment for objects with a
-differential in the categories that are now called abelian, and noted that the definition of the
-homology is its own dual (Part II, Section 1, pp. 13–14 of {cite}`Buchsbaum1955`). Kashiwara and
-Schapira define the cohomology of a complex $X'\to X\to X''$ as any one of the isomorphic objects of
+differential in his exact categories, which are the abelian categories without the requirement that
+direct sums exist (p. 815 of {cite}`Weibel1999`). He noted that the definition of the homology is
+its own dual (Part II, Section 1, pp. 13–14 of {cite}`Buchsbaum1955`). Kashiwara and Schapira define
+the cohomology of a complex $X'\to X\to X''$ as any one of the isomorphic objects of
 {prf:ref}`thm-two-descriptions-of-homology` (Definition 8.3.8 of {cite}`KashiwaraSchapira2006`).
 Cartan and Eilenberg also proved that an exact functor commutes with homology (Chapter IV, Section
 7, Theorem 7.2 of {cite}`CartanEilenberg1956`).
@@ -406,5 +423,5 @@ which is also by Jujian Zhang, the characterisations of exact functors. The argu
 generalised elements are in `Mathlib/CategoryTheory/Abelian/Refinements.lean`, also by Joël Riou.
 Mathlib defines the homology of a short complex in any category with zero morphisms, as a pair of a
 left and a right description with an isomorphism between them, and it proves that such pairs exist
-in every abelian category. The links do not cover the last two parts of
+in every abelian category. The links do not cover the last three parts of
 {prf:ref}`ex-short-complexes`.

@@ -19,16 +19,17 @@ This page contains the following statements.
 \item Example~\ref{ex:snake-lemma} computes a connecting morphism.
 \end{itemize}
 
-Throughout, $\mathcal A$ is an abelian category (Definition~\ref{def:abelian-category}). The proofs use generalised elements, which are morphisms $x\colon T\to X$ from any
-object $T$, and their refinements $xq$ along epimorphisms $q\colon T'\to T$ (Page~\ref{sec:short-complexes}). We often keep the name of a generalised element after a refinement. This is allowed, because a
-generalised element is zero if one of its refinements is zero, and because we refine only finitely often. The class of a generalised element $y$ of $Y$ in the cokernel of a morphism
-$X\to Y$ is written $[y]$. By Proposition~\ref{prop:generalised-elements}, every generalised element of the cokernel is a class after a
+Throughout, $\mathcal A$ is an abelian category (Definition~\ref{def:abelian-category}). The proofs use generalised elements, their refinements, and
+their classes in cokernels (Definition~\ref{def:generalised-element}). We often keep the name of a generalised element after a refinement. This is allowed, because a
+generalised element is zero if one of its refinements is zero, and because we refine only finitely often. By
+Proposition~\ref{prop:generalised-elements}, every generalised element of the cokernel of a morphism $X\to Y$ is a class $[y]$ after a
 refinement, and $[y]=0$ if and only if $y$ comes from a generalised element of $X$ after a refinement.
 
 \subsection{Exact sequences with four and five terms}
 
 \begin{proposition}[The middle morphism of an exact sequence with four terms]\label{prop:four-term-exact-sequences}
 \uses{def:exact-sequence}
+\source{\cite[Definition~8.3.5]{KashiwaraSchapira2006}}
 Let $A\xrightarrow{a}B\xrightarrow{b}C\xrightarrow{c}D$ be an exact sequence in $\mathcal A$. The morphism $b$ induces an isomorphism from
 $\operatorname{coker}a$ onto $\ker c$. In particular $b$ is an isomorphism if $a=0$ and $c=0$.
 \end{proposition}
@@ -94,7 +95,7 @@ The morphisms $f$ and $g$ restrict to morphisms $\ker\alpha\to\ker\beta\to\ker\g
 $\operatorname{coker}\alpha\to\operatorname{coker}\beta\to\operatorname{coker}\gamma$.
 
 \begin{theorem}[Snake lemma]\label{thm:snake-lemma}
-\uses{def:snake-diagram}
+\uses{def:snake-diagram, def:generalised-element, def:exact-sequence}
 \origin{\cite[Lemma~12.1.1]{KashiwaraSchapira2006}; \cite[Chapter~III, Lemma~3.3]{CartanEilenberg1956};
   \cite[Part~I, Theorem~5.8]{Buchsbaum1955}; \cite[Tag~010H]{StacksProject}}
 Consider a snake diagram as in Definition~\ref{def:snake-diagram}.
@@ -152,7 +153,9 @@ Theorem~\ref{thm:abelian-properties}(3).
 
 \begin{proposition}[Naturality and duality of the connecting morphism]\label{prop:naturality-of-the-snake-lemma}
 \uses{thm:snake-lemma}
-\origin{\cite[Tag~08N7]{StacksProject}; \cite[Chapter~II, Lemma~5.2]{MacLane1995}; \cite[Part~I, Theorem~5.8]{Buchsbaum1955}}
+\origin{\cite[Chapter~III, Section~3, p.~40]{CartanEilenberg1956}; \cite[Tag~08N7]{StacksProject};
+  \cite[Part~I, Theorem~5.8]{Buchsbaum1955}}
+\source{\cite[Tag~010H]{StacksProject}}
 The exact sequence of Theorem~\ref{thm:snake-lemma}(2) is natural and self-dual in the following sense.
 \begin{enumerate}
 \item A morphism of snake diagrams induces a morphism between the exact sequences of Theorem~\ref{thm:snake-lemma}(2). In particular it commutes with the connecting
@@ -163,7 +166,7 @@ The exact sequence of Theorem~\ref{thm:snake-lemma}(2) is natural and self-dual 
 \end{proposition}
 
 \begin{proof}
-\uses{thm:snake-lemma, prop:generalised-elements}
+\uses{thm:snake-lemma, prop:generalised-elements, thm:abelian-properties, def:special-limits}
 (1) Let $\psi$ denote the six morphisms, and let $\delta_1$ and $\delta_2$ be the connecting morphisms. Let $c$ be a generalised element of $\ker\gamma$, and choose
 $b$ and $a'$ after a refinement as in Theorem~\ref{thm:snake-lemma}(1). The generalised elements $\psi c$, $\psi b$, and $\psi a'$ satisfy the same equations in the second diagram, so
 $\delta_2\psi c=[\psi a']=\psi[a']=\psi\delta_1c$. The other squares commute because the morphisms on kernels and cokernels are induced by
@@ -204,7 +207,8 @@ $\operatorname{coker}f$. If $[z]=0$ in $\operatorname{coker}g$, then $z=gy$, so 
 
 \begin{theorem}[Nine lemma]\label{thm:nine-lemma}
 \uses{def:exact-sequence}
-\origin{\cite[Exercise~1.3.2]{Weibel1994}; \cite[Lemma~1.10.5]{Borceux1994Vol2}}
+\origin{\cite[Part~I, Theorem~5.5]{Buchsbaum1955}; \cite[Chapter~II, Lemma~5.1 and Section~5, Exercise~2]{MacLane1995};
+  \cite[Exercise~1.3.2]{Weibel1994}; \cite[Lemma~1.10.5]{Borceux1994Vol2}}
 Consider a commutative diagram in $\mathcal A$
 \[
 \begin{array}{ccccccccc}
@@ -251,17 +255,15 @@ $A_2\to C_2$ is the identity of $X$.
 
 \subsection{Pullbacks, pushouts, and exact sequences}
 
+\begin{theorem}[Squares and exact sequences]\label{thm:squares-and-exact-sequences}
+\uses{def:special-limits, def:exact-sequence, def:additive-category}
+\origin{\cite[Tags~08N2, 08N3, and~08N4]{StacksProject}; \cite[Section~8.3, p.~179, and Lemma~8.3.11]{KashiwaraSchapira2006}}
 Consider a commutative square in $\mathcal A$ with morphisms
 \[
 p\colon P\to B,\qquad q\colon P\to C,\qquad f\colon B\to A,\qquad g\colon C\to A,\qquad fp=gq.
 \]
-We write $(p,q)\colon P\to B\oplus C$ for the morphism with the components $p$ and $q$, and $(f,-g)\colon B\oplus C\to A$ for the morphism that is $f$ on $B$ and
-$-g$ on $C$. Since $fp=gq$, the composite $(f,-g)(p,q)$ is zero.
-
-\begin{theorem}[Squares and exact sequences]\label{thm:squares-and-exact-sequences}
-\uses{def:special-limits, def:exact-sequence, def:additive-category}
-\origin{\cite[Tags~08N2, 08N3, and~08N4]{StacksProject}; \cite[Section~8.3, p.~179, and Lemma~8.3.11]{KashiwaraSchapira2006}}
-Consider a commutative square in $\mathcal A$ with the notation above.
+Let $(p,q)\colon P\to B\oplus C$ be the morphism with the components $p$ and $q$, and let $(f,-g)\colon B\oplus C\to A$ be the morphism that is $f$ on $B$ and
+$-g$ on $C$. Their composite is $fp-gq=0$.
 \begin{enumerate}
 \item The object $P$ with $p$ and $q$ is a pullback of $f$ and $g$ if and only if
   $0\to P\xrightarrow{(p,q)}B\oplus C\xrightarrow{(f,-g)}A$ is exact. The object $A$ with $f$ and $g$ is a pushout of $p$ and $q$ if and only if
@@ -327,17 +329,20 @@ $nb=1$ is the image of $a'=1$.
 
 \history
 
-Cartan and Eilenberg proved the five lemma at the beginning of their book, under that name \cite[Chapter~I, Proposition~1.1]{CartanEilenberg1956}. Before they define connecting homomorphisms, they
-prove for modules that the six kernels and cokernels form an exact sequence, with the connecting homomorphism described by the choice of elements
-\cite[Chapter~III, Lemma~3.3]{CartanEilenberg1956}. Buchsbaum proved both results in the categories that are now called abelian \cite[Part~I, Theorems~5.8 and~5.9]{Buchsbaum1955}.
+According to Weibel, the five lemma occurs for the first time in the book of Eilenberg and Steenrod from 1952, and the snake lemma in the book of Cartan and Eilenberg \cite[p.~813]{Weibel1999}. Cartan and Eilenberg
+prove the five lemma at the beginning of their book \cite[Chapter~I, Proposition~1.1]{CartanEilenberg1956}. Before they define connecting homomorphisms, they
+state for modules that the six kernels and cokernels form an exact sequence, with the connecting homomorphism described by the choice of elements, and they leave the verification to the reader
+\cite[Chapter~III, Lemma~3.3]{CartanEilenberg1956}. They also remark that the sequence is natural \cite[Chapter~III, Section~3, p.~40]{CartanEilenberg1956}. Buchsbaum proved both lemmas in his exact categories, which are the abelian
+categories without the requirement that direct sums exist \cite[p.~815]{Weibel1999}, \cite[Part~I, Theorems~5.8 and~5.9]{Buchsbaum1955}.
 He gave two constructions of the connecting morphism that are dual to each other, and showed that they give the same morphism. This is the content of
-Proposition~\ref{prop:naturality-of-the-snake-lemma}(2).
+Proposition~\ref{prop:naturality-of-the-snake-lemma}(2). He also proved Theorem~\ref{thm:nine-lemma}(1) there \cite[Part~I, Theorem~5.5]{Buchsbaum1955}.
 
 In the book of Mac Lane the exact sequence of Theorem~\ref{thm:snake-lemma} is called the Ker--Coker sequence \cite[Chapter~II, Lemma~5.2]{MacLane1995}, and the exact sequence of a composite is
-one of the exercises on it \cite[Chapter~II, Section~5, Exercise~6]{MacLane1995}. Weibel uses the name snake lemma and explains it by the shape of the connecting morphism in the diagram. The nine lemma is an exercise there, with the
-name $3\times3$ lemma \cite[Exercise~1.3.2 and pp.~11--12]{Weibel1994}. Borceux proves these lemmas with pseudo-elements \cite[Section~1.10]{Borceux1994Vol2}. The proofs of the five lemma and of the
-snake lemma on this page follow Kashiwara and Schapira \cite[Lemmas~8.3.13 and~12.1.1]{KashiwaraSchapira2006}. The Stacks Project proves the naturality of the
-connecting morphism \cite[Tags~010H and~08N7]{StacksProject}.
+one of the exercises on it \cite[Chapter~II, Section~5, Exercise~6]{MacLane1995}. The nine lemma has the name $3\times3$ lemma there. Mac Lane proves its first two parts for modules, and the third one is an exercise
+\cite[Chapter~II, Lemma~5.1 and Section~5, Exercise~2]{MacLane1995}. Weibel uses the name snake lemma and explains it by the shape of the connecting morphism in the diagram. The nine lemma is an exercise in his book
+\cite[Exercise~1.3.2 and pp.~11--12]{Weibel1994}. Borceux proves the five lemma, the nine lemma, and the snake lemma with pseudo-elements \cite[Section~1.10]{Borceux1994Vol2}. The proofs of the five lemma and of the
+snake lemma on this page follow Kashiwara and Schapira \cite[Lemmas~8.3.13 and~12.1.1]{KashiwaraSchapira2006}. The Stacks Project characterises the connecting morphism by the equation in the proof of
+Proposition~\ref{prop:naturality-of-the-snake-lemma}(2) \cite[Tag~010H]{StacksProject}, and it states the naturality of the sequence \cite[Tag~08N7]{StacksProject}.
 
 The relation of pullback and pushout squares to exact sequences is in the Stacks Project \cite[Tags~08N2, 08N3, and~08N4]{StacksProject} and in the book of Kashiwara and
 Schapira \cite[p.~179 and Lemma~8.3.11]{KashiwaraSchapira2006}. Mac Lane constructs the pullback and the pushout of a short exact sequence, in the study of the extensions of modules

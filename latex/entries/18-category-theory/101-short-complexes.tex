@@ -10,8 +10,8 @@ This page contains the following statements.
 \item Definition~\ref{def:short-complex} and Definition~\ref{def:homology-of-a-short-complex} introduce short complexes and
   their homology, and Theorem~\ref{thm:two-descriptions-of-homology} shows that the homology is a quotient of the
   cycles and also a subobject of the cokernel of the first morphism.
-\item Proposition~\ref{prop:generalised-elements} and Proposition~\ref{prop:homology-classes} replace the elements of a module by
-  morphisms into an object, so that arguments with elements remain possible in every abelian category.
+\item Definition~\ref{def:generalised-element}, Proposition~\ref{prop:generalised-elements}, and Proposition~\ref{prop:homology-classes} replace the
+  elements of a module by morphisms into an object, so that arguments with elements remain possible in every abelian category.
 \item Proposition~\ref{prop:homology-of-short-complexes-functor} and
   Proposition~\ref{prop:epi-iso-mono-homology} describe the maps between homology objects, and
   Theorem~\ref{thm:exact-functors-and-homology} shows that exact functors preserve homology.
@@ -44,13 +44,20 @@ Definition~\ref{def:exact-sequence}. It is \emph{short exact} if moreover $f$ is
 \end{definition}
 
 An element $x$ of an $R$-module $X$ is the same thing as a homomorphism $R\to X$. In a general abelian category no single object plays the
-role of $R$. For this reason a morphism $x\colon T\to X$ from any object $T$ is called a \emph{generalised element} of $X$, defined over $T$. A morphism
-$f\colon X\to Y$ maps it to the generalised element $fx$ of $Y$. If $q\colon T'\to T$ is an epimorphism, then $xq$ is a
-generalised element over $T'$, which is called a \emph{refinement} of $x$. A generalised element is zero if and only if one of its refinements is
-zero.
+role of $R$. For this reason we use the morphisms from all objects.
+
+\begin{definition}[Generalised elements and refinements]\label{def:generalised-element}
+\uses{def:abelian-category, def:special-morphisms, def:special-limits}
+Let $X$ be an object of $\mathcal A$. A \emph{generalised element} of $X$, defined over an object $T$, is a morphism $x\colon T\to X$. A morphism
+$f\colon X\to Y$ maps it to the generalised element $fx$ of $Y$. If $q\colon T'\to T$ is an epimorphism, then the generalised element $xq$ over $T'$ is
+called a \emph{refinement} of $x$. Let $p\colon X\to\operatorname{coker}f'$ be the cokernel of a morphism $f'\colon X'\to X$. The generalised element $px$ of
+$\operatorname{coker}f'$ is called the \emph{class} of $x$ and is written $[x]$.
+\end{definition}
+
+A generalised element is zero if and only if one of its refinements is zero.
 
 \begin{proposition}[Exactness on generalised elements]\label{prop:generalised-elements}
-\uses{def:short-complex, def:special-morphisms}
+\uses{def:short-complex, def:generalised-element, def:special-morphisms}
 \origin{\cite[Lemma~8.3.12]{KashiwaraSchapira2006}; \cite[Tag~08N5]{StacksProject}}
 \begin{enumerate}
 \item A morphism $f\colon X\to Y$ of $\mathcal A$ is a monomorphism if and only if the only generalised element $x$ of $X$ with
@@ -86,21 +93,25 @@ refinement.
 
 \subsection{Homology}
 
-Let $S$ be the short complex $X_1\xrightarrow{f}X_2\xrightarrow{g}X_3$. We write
+\begin{definition}[Cycles and opcycles]\label{def:cycles-and-opcycles}
+\uses{def:short-complex, def:special-limits}
+\origin{\cite[Part~II, Section~1, p.~13]{Buchsbaum1955}; \cite[Introduction to Chapter~IV, p.~53]{CartanEilenberg1956}}
+Let $S$ be a short complex $X_1\xrightarrow{f}X_2\xrightarrow{g}X_3$ in $\mathcal A$. The object of \emph{cycles} $Z(S)$ of $S$ is the kernel of $g$, and the object of
+\emph{opcycles} $Q(S)$ is the cokernel of $f$, with the canonical morphisms
 \[
-i\colon Z(S)=\ker g\to X_2\qquad\text{and}\qquad p\colon X_2\to Q(S)=\operatorname{coker}f
+i\colon Z(S)=\ker g\to X_2\qquad\text{and}\qquad p\colon X_2\to Q(S)=\operatorname{coker}f.
 \]
-for the kernel of $g$ and the cokernel of $f$. The object $Z(S)$ is called the object of \emph{cycles}, and $Q(S)$ the object of
-\emph{opcycles}. Since $gf=0$, there are unique morphisms
+Since $gf=0$, there are unique morphisms
 \[
 f_0\colon X_1\to Z(S)\qquad\text{and}\qquad g_0\colon Q(S)\to X_3
 \]
 with $if_0=f$ and $g_0p=g$.
+\end{definition}
 
 \begin{theorem}[Two descriptions of homology]\label{thm:two-descriptions-of-homology}
-\uses{def:short-complex}
+\uses{def:cycles-and-opcycles}
 \origin{\cite[Part~II, Section~1, pp.~13--14]{Buchsbaum1955}; \cite[Section~8.3, (8.3.4)]{KashiwaraSchapira2006}}
-Let $S$ be a short complex in $\mathcal A$. Let $\pi\colon Z(S)\to\operatorname{coker}f_0$ and $\iota\colon\ker g_0\to Q(S)$ be the canonical
+Let $S$ be a short complex in $\mathcal A$, with the notation of Definition~\ref{def:cycles-and-opcycles}. Let $\pi\colon Z(S)\to\operatorname{coker}f_0$ and $\iota\colon\ker g_0\to Q(S)$ be the canonical
 morphisms. There is a unique morphism
 \[
 c\colon\operatorname{coker}f_0\to\ker g_0\qquad\text{with}\qquad\iota c\pi=pi,
@@ -126,7 +137,7 @@ Theorem~\ref{thm:abelian-properties}(3).
 \end{proof}
 
 \begin{definition}[Homology of a short complex]\label{def:homology-of-a-short-complex}
-\uses{thm:two-descriptions-of-homology}
+\uses{thm:two-descriptions-of-homology, def:cycles-and-opcycles, def:generalised-element}
 \origin{\cite[Part~II, Section~1, p.~14]{Buchsbaum1955}; \cite[Definition~8.3.8]{KashiwaraSchapira2006}}
 Let $S$ be a short complex in $\mathcal A$. The \emph{homology} of $S$ is the object $H(S)=\operatorname{coker}f_0$ with the
 epimorphism $\pi\colon Z(S)\to H(S)$ and with the monomorphism $\iota\colon H(S)\to Q(S)$ that Theorem~\ref{thm:two-descriptions-of-homology} gives by
@@ -135,13 +146,14 @@ the identification of $\operatorname{coker}f_0$ with $\ker g_0$ along $c$. So
 X_1\xrightarrow{f_0}Z(S)\xrightarrow{\;\pi\;}H(S)\to0\qquad\text{and}\qquad0\to H(S)\xrightarrow{\;\iota\;}Q(S)\xrightarrow{g_0}X_3
 \]
 are exact, and $\iota\pi=pi$. Let $x\colon T\to X_2$ be a generalised element with $gx=0$, and let $z\colon T\to Z(S)$ be the
-morphism with $iz=x$. The generalised element $\pi z$ of $H(S)$ is called the \emph{class} of $x$ and is written $[x]$.
+morphism with $iz=x$. The class $\pi z$ of $z$ in $H(S)$ is also called the \emph{class} of $x$ in $H(S)$ and is written $[x]$.
 \end{definition}
 
 The factorisation $pi=\iota\pi$ shows that $H(S)$ is the image of the morphism $pi\colon Z(S)\to Q(S)$.
 
 \begin{proposition}[Classes in the homology]\label{prop:homology-classes}
-\uses{def:homology-of-a-short-complex}
+\uses{def:homology-of-a-short-complex, def:generalised-element}
+\source{\cite[Lemma~8.3.12]{KashiwaraSchapira2006}}
 Let $S$ be a short complex $X_1\xrightarrow{f}X_2\xrightarrow{g}X_3$ in $\mathcal A$.
 \begin{enumerate}
 \item For every generalised element $h\colon T\to H(S)$ there are an epimorphism $q\colon T'\to T$ and a generalised element
@@ -193,7 +205,8 @@ By the symmetry in (3), $H(\varphi)$ is also the unique morphism with $\iota'H(\
 $\varphi_Q\colon Q(S)\to Q(S')$ is induced by $\varphi_2$.
 
 \begin{proposition}[A criterion for isomorphisms on homology]\label{prop:epi-iso-mono-homology}
-\uses{prop:homology-of-short-complexes-functor}
+\uses{prop:homology-of-short-complexes-functor, def:generalised-element}
+\source{\cite[Lemma~8.3.12]{KashiwaraSchapira2006}}
 Let $\varphi\colon S\to S'$ be a morphism of short complexes in $\mathcal A$.
 \begin{enumerate}
 \item The morphism $H(\varphi)$ is a monomorphism if and only if for all generalised elements $x\colon T\to X_2$ and $y\colon T\to X_1'$ with
@@ -240,7 +253,7 @@ Let $F\colon\mathcal A\to\mathcal B$ be an exact functor between abelian categor
 \end{theorem}
 
 \begin{proof}
-\uses{def:exact-functor-abelian, thm:abelian-properties, prop:homology-of-short-complexes-functor}
+\uses{def:exact-functor-abelian, def:exact-sequence, thm:abelian-properties, prop:homology-of-short-complexes-functor}
 (1) An exact functor preserves kernels and cokernels, since it preserves finite limits and finite colimits
 (Definition~\ref{def:exact-functor-abelian}). So $F(i)$ is a kernel of $F(g)$, the morphism $F(f_0)$ is the one that
 $F(f)$ induces into this kernel, and $F(\pi)$ is a cokernel of $F(f_0)$. Hence $F(H(S))$ with the morphism $F(\pi)$ is a homology object of
@@ -328,8 +341,8 @@ the sets $U_j$.
 
 Cartan and Eilenberg took care to keep their treatment of homology self-dual. Besides the cycles, the kernel of the differential $d$ of a module, they
 introduced a dual object, the cokernel of $d$, and showed that the homology is equally well a submodule of this cokernel
-\cite[Introduction to Chapter~IV, p.~53]{CartanEilenberg1956}. Buchsbaum gave the same treatment for objects with a differential in the
-categories that are now called abelian, and noted that the definition of the homology is its own dual \cite[Part~II, Section~1,
+\cite[Introduction to Chapter~IV, p.~53]{CartanEilenberg1956}. Buchsbaum gave the same treatment for objects with a differential in his exact
+categories, which are the abelian categories without the requirement that direct sums exist \cite[p.~815]{Weibel1999}. He noted that the definition of the homology is its own dual \cite[Part~II, Section~1,
 pp.~13--14]{Buchsbaum1955}. Kashiwara and Schapira define the cohomology of a complex $X'\to X\to X''$ as any one of the isomorphic
 objects of Theorem~\ref{thm:two-descriptions-of-homology} \cite[Definition~8.3.8]{KashiwaraSchapira2006}. Cartan and Eilenberg also proved that an exact functor commutes
 with homology \cite[Chapter~IV, Section~7, Theorem~7.2]{CartanEilenberg1956}.
@@ -354,4 +367,4 @@ exactness and splittings, \texttt{PreservesHomology.lean} the functors that pres
 by Jujian Zhang, the characterisations of exact functors. The arguments with generalised elements are in
 \nolinkurl{Mathlib/CategoryTheory/Abelian/Refinements.lean}, also by Joël Riou. Mathlib defines the homology of a short complex in any
 category with zero morphisms, as a pair of a left and a right description with an isomorphism between them, and it proves that such pairs
-exist in every abelian category. The links do not cover the last two parts of Example~\ref{ex:short-complexes}.
+exist in every abelian category. The links do not cover the last three parts of Example~\ref{ex:short-complexes}.

@@ -1598,13 +1598,23 @@ prop:generalised-elements:
       π : A' ⟶ A. The first declaration holds in every preadditive category.
     checked: 2026-12-27
 
+def:cycles-and-opcycles:
+  - decl: [CategoryTheory.ShortComplex.cycles, CategoryTheory.ShortComplex.opcycles, CategoryTheory.ShortComplex.iCycles, CategoryTheory.ShortComplex.pOpcycles, CategoryTheory.ShortComplex.toCycles, CategoryTheory.ShortComplex.fromOpcycles]
+    match: definition
+    note: >-
+      The six declarations are the objects Z(S) and Q(S) and the morphisms i,
+      p, f₀, and g₀. Mathlib defines them in every category with zero
+      morphisms in which the kernel and the cokernel exist.
+    checked: 2026-12-27
+
 thm:two-descriptions-of-homology:
-  - decl: [CategoryTheory.ShortComplex.LeftHomologyData, CategoryTheory.ShortComplex.RightHomologyData, CategoryTheory.ShortComplex.leftRightHomologyComparison, CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison]
+  - decl: [CategoryTheory.ShortComplex.LeftHomologyData, CategoryTheory.ShortComplex.RightHomologyData, CategoryTheory.ShortComplex.leftRightHomologyComparison, CategoryTheory.ShortComplex.π_leftRightHomologyComparison_ι, CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison]
     match: general
     note: >-
       The left homology is the cokernel of X₁ → ker g, and the right homology
-      is the kernel of coker f → X₃. The last declaration says that the
-      comparison morphism is an isomorphism if the short complex has homology.
+      is the kernel of coker f → X₃. The third and the fourth declaration are
+      the comparison morphism and the equation that characterises it. The last
+      one says that it is an isomorphism if the short complex has homology.
       In an abelian category every short complex has homology.
     checked: 2026-12-27
 
@@ -1646,14 +1656,17 @@ prop:epi-iso-mono-homology:
     checked: 2026-12-27
 
 thm:exact-functors-and-homology:
-  - decl: [CategoryTheory.Functor.PreservesHomology, CategoryTheory.ShortComplex.mapHomologyIso, CategoryTheory.ShortComplex.mapHomologyIso_hom_naturality, CategoryTheory.ShortComplex.exact_map_iff_of_faithful]
+  - decl: [CategoryTheory.Functor.PreservesHomology, CategoryTheory.ShortComplex.mapHomologyIso, CategoryTheory.ShortComplex.mapHomologyIso_hom_naturality, CategoryTheory.ShortComplex.exact_map_iff_of_faithful, CategoryTheory.Functor.epi_map_iff_epi, CategoryTheory.isIso_iff_of_reflects_iso, CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms]
     match: general
     note: >-
       PreservesHomology says that a functor preserves the kernels and the
       cokernels of all morphisms, which holds for exact functors. The next two
-      declarations are part (1), and the last one is the assertion on exact
-      short complexes in part (2). The assertions on monomorphisms,
-      epimorphisms, and isomorphisms are not among these declarations.
+      declarations are part (1). The others are part (2). The assertion on
+      monomorphisms is mono_map_iff_mono, which Mathlib generates from the one
+      on epimorphisms by duality. Faithful functors reflect monomorphisms and
+      epimorphisms, by an instance in the same file. By the last declaration
+      they reflect isomorphisms if every morphism of the source that is a
+      monomorphism and an epimorphism is an isomorphism.
     checked: 2026-12-27
 
 def:splitting:
@@ -1665,12 +1678,13 @@ def:splitting:
     checked: 2026-12-27
 
 thm:splittings:
-  - decl: [CategoryTheory.ShortComplex.Splitting.shortExact, CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct, CategoryTheory.ShortComplex.Splitting.map, CategoryTheory.ShortComplex.Splitting.ofExactOfSection, CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction, CategoryTheory.ShortComplex.ShortExact.splittingOfInjective, CategoryTheory.ShortComplex.ShortExact.splittingOfProjective]
+  - decl: [CategoryTheory.ShortComplex.Splitting.shortExact, CategoryTheory.ShortComplex.Splitting.s_r, CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct, CategoryTheory.ShortComplex.Splitting.map, CategoryTheory.ShortComplex.Splitting.ofExactOfSection, CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction, CategoryTheory.ShortComplex.Splitting.ext_r, CategoryTheory.ShortComplex.Splitting.ext_s, CategoryTheory.ShortComplex.ShortExact.splittingOfInjective, CategoryTheory.ShortComplex.ShortExact.splittingOfProjective]
     match: same
     note: >-
-      The first two declarations are part (1), the third one part (2), the
-      next two part (3), and the last two part (4). In part (3) Mathlib
-      constructs the splitting from the section or from the retraction.
+      The first three declarations are part (1), the fourth one part (2), the
+      next four part (3), and the last two part (4). In part (3) Mathlib
+      constructs the splitting from the section or from the retraction, and
+      ext_r and ext_s are the uniqueness.
     checked: 2026-12-27
 
 ex:short-complexes:
@@ -1682,11 +1696,11 @@ ex:short-complexes:
     checked: 2026-12-27
 
 prop:four-term-exact-sequences:
-  - decl: [CategoryTheory.ComposableArrows.Exact, CategoryTheory.ComposableArrows.Exact.cokerIsoKer]
+  - decl: [CategoryTheory.ComposableArrows.Exact, CategoryTheory.ComposableArrows.Exact.cokerIsoKer, CategoryTheory.ComposableArrows.Exact.isIso_map']
     match: same
     note: >-
       The declarations concern any four consecutive objects of an exact
-      sequence. The last assertion of the proposition is not among them.
+      sequence. The last one is the assertion on isomorphisms.
     checked: 2026-12-27
 
 thm:five-lemma:
@@ -1711,15 +1725,19 @@ thm:snake-lemma:
   - decl: [CategoryTheory.ShortComplex.SnakeInput.δ, CategoryTheory.ShortComplex.SnakeInput.δ_eq, CategoryTheory.ShortComplex.SnakeInput.snake_lemma, CategoryTheory.ShortComplex.SnakeInput.mono_L₀_f, CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g, CategoryTheory.ShortComplex.SnakeInput.mono_δ, CategoryTheory.ShortComplex.SnakeInput.epi_δ, CategoryTheory.ShortComplex.SnakeInput.isIso_δ]
     match: same
     note: >-
-      The first two declarations are part (1), without the uniqueness. The
-      third one is part (2), the next two are part (3), and the last three are
-      part (4).
+      The first two declarations are part (1). The uniqueness of δ follows
+      from the second one and the existence of b and a' after a refinement.
+      The third declaration is part (2), the next two are part (3), and the
+      last three are part (4).
     checked: 2026-12-27
 
 prop:naturality-of-the-snake-lemma:
-  - decl: [CategoryTheory.ShortComplex.SnakeInput.naturality_δ, CategoryTheory.ShortComplex.SnakeInput.op_δ]
+  - decl: [CategoryTheory.ShortComplex.SnakeInput.composableArrowsFunctor, CategoryTheory.ShortComplex.SnakeInput.naturality_δ, CategoryTheory.ShortComplex.SnakeInput.op_δ]
     match: same
-    note: The two declarations are the assertions on the connecting morphism in parts (1) and (2).
+    note: >-
+      The first declaration maps a morphism of snake diagrams to the morphism
+      of the sequences with six terms, and the second one is its compatibility
+      with the connecting morphisms. The last one is part (2).
     checked: 2026-12-27
 
 thm:kernels-and-cokernels-of-a-composite:
@@ -1826,7 +1844,8 @@ prop:complexes-in-one-degree:
     note: >-
       The first two declarations are the cohomology in part (1). That the
       functor is full and faithful is proved by unnamed instances in
-      Mathlib/Algebra/Homology/Single.lean. The other declarations are part
+      Mathlib/Algebra/Homology/Single.lean, and that it is exact by unnamed
+      instances in Mathlib/Algebra/Homology/HomologicalComplexLimits.lean. The other declarations are part
       (2), the last two as bijections for complexes that are indexed by the
       natural numbers. Part (3) is not linked.
     checked: 2026-12-27
@@ -1856,7 +1875,9 @@ thm:two-out-of-three-for-complexes:
     note: >-
       The first two declarations are part (2), and the last two are the other
       two cases of part (3). Together with the declarations of Mathlib they
-      give parts (2) and (3).
+      give parts (2) and (3). The cases of part (1) for the first and the
+      third complex are not separate declarations. They follow from part (2),
+      since every morphism between acyclic complexes is a quasi-isomorphism.
     checked: 2026-12-27
 
 thm:euler-poincare-formula:

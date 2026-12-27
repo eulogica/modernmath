@@ -16637,6 +16637,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ComposableArrows.Exact.isIso_map'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ExactSequence.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "prop:four-term-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Coreflective",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Reflective.lean",
@@ -17400,6 +17413,19 @@
   "line": 629,
   "labels": [
    "def:universal-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.epi_map_iff_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/EpiMono.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:exact-functors-and-homology"
   ],
   "sha256": null,
   "group": 2,
@@ -20961,6 +20987,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.SnakeInput.composableArrowsFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
+  "kind": "def",
+  "line": 536,
+  "labels": [
+   "prop:naturality-of-the-snake-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean",
@@ -21107,6 +21146,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.Splitting.ext_r",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 538,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.Splitting.ext_s",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 545,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
@@ -21159,6 +21224,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.Splitting.s_r",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Exact.lean",
+  "kind": "lemma",
+  "line": 533,
+  "labels": [
+   "thm:splittings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.Splitting.shortExact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean",
@@ -21191,6 +21269,7 @@
   "kind": "def",
   "line": 424,
   "labels": [
+   "def:cycles-and-opcycles",
    "def:homology-of-a-short-complex"
   ],
   "sha256": null,
@@ -21309,6 +21388,19 @@
   "line": 192,
   "labels": [
    "prop:homology-of-short-complexes-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.fromOpcycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean",
+  "kind": "def",
+  "line": 534,
+  "labels": [
+   "def:cycles-and-opcycles"
   ],
   "sha256": null,
   "group": 2,
@@ -21471,6 +21563,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.iCycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean",
+  "kind": "def",
+  "line": 430,
+  "labels": [
+   "def:cycles-and-opcycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
@@ -21608,7 +21713,21 @@
   "kind": "def",
   "line": 524,
   "labels": [
+   "def:cycles-and-opcycles",
    "def:homology-of-a-short-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.pOpcycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean",
+  "kind": "def",
+  "line": 531,
+  "labels": [
+   "def:cycles-and-opcycles"
   ],
   "sha256": null,
   "group": 2,
@@ -21648,6 +21767,32 @@
   "line": 143,
   "labels": [
    "prop:epi-iso-mono-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.toCycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean",
+  "kind": "def",
+  "line": 435,
+  "labels": [
+   "def:cycles-and-opcycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.π_leftRightHomologyComparison_ι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/Homology.lean",
+  "kind": "lemma",
+  "line": 595,
+  "labels": [
+   "thm:two-descriptions-of-homology"
   ],
   "sha256": null,
   "group": 2,
@@ -22253,6 +22398,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.isIso_iff_of_reflects_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "thm:exact-functors-and-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.isIso_iff_yoneda_map_bijective",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -22587,6 +22745,19 @@
   "line": 51,
   "labels": [
    "def:reflective-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.lean",
+  "kind": "instance",
+  "line": 31,
+  "labels": [
+   "thm:exact-functors-and-homology"
   ],
   "sha256": null,
   "group": 2,
