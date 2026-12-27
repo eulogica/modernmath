@@ -5,31 +5,33 @@ description: "Field theory and polynomials, with definitions, theorems, and proo
 (sec-about-field-theory)=
 # Field theory and polynomials
 
-This area of [ModernMath](#sec-modernmath) is the area 12-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the extensions of a field
-and their Galois groups, in the sub-area 12Fxx Field extensions; finite fields,
-in the sub-area 12Exx General field theory; and fields with an order or a
-topology: real closed fields, in the sub-area 12Dxx Real and complex fields,
-and ordered fields, topological fields, and fields with a valuation, in the sub-area 12Jxx Topological
-fields. Permanent tags assigned in this area begin with B; items that already
-had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 12-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/12-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with B; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/12-XX/) shows the area with
-its sub-areas and subjects. *12Dxx Real and complex fields* treats
-[real closed fields](#sec-real-closed). *12Exx General field theory* treats
-[finite fields](#sec-finite-fields). *12Fxx Field extensions* treats
-[algebraic extensions and minimal polynomials](#sec-algebraic-extensions),
-[splitting fields, algebraic closures, and normal extensions](#sec-normal-extensions),
-[separable extensions](#sec-separable-extensions), and
-[the Galois correspondence](#sec-galois-correspondence). *12Jxx Topological fields* treats
-[ordered fields](#sec-ordered-fields),
-[topological division rings and fields with absolute values](#sec-topological-fields),
-[valuations and valuation rings](#sec-valuation-rings),
-[the extensions of valuations to larger fields](#sec-extensions-of-valuations),
-[non-Archimedean absolute values](#sec-non-archimedean-absolute-values),
-[the $p$-adic numbers](#sec-p-adic-numbers), and
-[Hensel's lemma and Henselian rings](#sec-henselian-rings).
+* [12Dxx Real and complex fields](https://modernmath.com/msc/12Dxx/): real closed
+  fields, their unique ordering, and their extension by a square root of $-1$.
+* [12Exx General field theory](https://modernmath.com/msc/12Exx/): finite fields, one
+  for each power of a prime number.
+* [12Fxx Field extensions](https://modernmath.com/msc/12Fxx/): algebraic extensions and
+  minimal polynomials, splitting fields and algebraic closures, separable and purely
+  inseparable extensions, and the Galois correspondence.
+* [12Gxx Homological methods (field theory)](https://modernmath.com/msc/12Gxx/): Galois
+  cohomology and the cohomological dimension of fields.
+* [12Hxx Differential and difference algebra](https://modernmath.com/msc/12Hxx/):
+  differential and difference algebra over fields, abstract differential equations, and
+  $p$-adic differential equations.
+* [12Jxx Topological fields](https://modernmath.com/msc/12Jxx/): ordered fields,
+  topological division rings and absolute values, valuations and valuation rings with
+  their extensions, non-Archimedean absolute values, the $p$-adic numbers, and Henselian
+  rings.
+* [12Kxx Generalizations of fields](https://modernmath.com/msc/12Kxx/): near-fields and
+  semifields.
+* [12Lxx Connections between field theory and logic](https://modernmath.com/msc/12Lxx/):
+  decidability, ultraproducts, the model theory of fields, and nonstandard arithmetic.
 
 The pages on field extensions build on each other in the order in which they are listed. The page on
 finite fields uses them. Conversely, its theorem on finite groups of nonzero elements of a field is used in

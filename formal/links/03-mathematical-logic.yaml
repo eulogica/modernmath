@@ -5199,15 +5199,17 @@ prop:heyting-examples:
     checked: 2026-12-19
 
 thm:boolean-heyting:
-  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq]
-    match: partial
+  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_top, isCompl_compl, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq, compl_unique]
+    match: same
     note: >-
-      BooleanAlgebra.ofRegular makes a Heyting algebra in which every a ⊔ aᶜ is regular a
-      Boolean algebra with the same pseudocomplement, which gives (1) from (2) or from (3).
-      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top, and himp_eq give (2),
-      (3), and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
-      a Heyting algebra.
-    checked: 2026-12-19
+      In a Heyting algebra, compl_unique says that every complement of a is aᶜ, which gives
+      (2) from (1) and that ¬a is the only complement of a. BooleanAlgebra.ofRegular makes
+      a Heyting algebra in which every a ⊔ aᶜ is regular a Boolean algebra with the same
+      lattice, implication, and pseudocomplement: from (3), or from (2), since isRegular_top
+      makes a ⊔ aᶜ = ⊤ regular. In that Boolean algebra, isCompl_compl says that aᶜ is a
+      complement of a, which gives (1); isRegular_of_boolean gives (3), sup_compl_eq_top
+      gives (2), and himp_eq gives a ⇒ b = ¬a ∨ b.
+    checked: 2026-12-27
 
 def:frame:
   - decl: [Order.Frame.MinimalAxioms, Order.Frame]

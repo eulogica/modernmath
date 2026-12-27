@@ -67,12 +67,68 @@
    "start": 51,
    "kind": "theorem"
   },
+  "AddCircle.denseRange_add_nsmul_iff": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 77,
+   "end": 84,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "AddCircle.denseRange_nsmul_coe_iff": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 71,
+   "end": 73,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "AddCircle.denseRange_nsmul_iff": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 65,
+   "end": 66,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "AddCircle.denseRange_nsmul_xor_finite_range": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 97,
+   "end": 101,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "AddCircle.eq_univ_of_isClosed_of_mapsTo_add": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 88,
+   "end": 93,
+   "start": 86,
+   "kind": "theorem"
+  },
   "AddCircle.isAddTorsion_rat": {
    "file": "TauCeti/Algebra/AddCircle.lean",
    "module": "TauCeti.Algebra.AddCircle",
    "line": 694,
    "end": 694,
    "start": 693,
+   "kind": "theorem"
+  },
+  "AddCircle.ncard_range_nsmul_coe_rat": {
+   "file": "TauCeti/Algebra/AddCircle.lean",
+   "module": "TauCeti.Algebra.AddCircle",
+   "line": 497,
+   "end": 500,
+   "start": 495,
+   "kind": "theorem"
+  },
+  "AddCircle.range_nsmul_coe_rat": {
+   "file": "TauCeti/Algebra/AddCircle.lean",
+   "module": "TauCeti.Algebra.AddCircle",
+   "line": 485,
+   "end": 493,
+   "start": 483,
    "kind": "theorem"
   },
   "AddValuation.eq_ofNorm_of_norm_eq_rpow": {
@@ -6225,6 +6281,22 @@
    "start": 66,
    "kind": "theorem"
   },
+  "Irrational.exists_int_sub_nat_mul_mem_Ioo": {
+   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+   "module": "TauCeti.Dynamics.Rotation.Orbit",
+   "line": 109,
+   "end": 133,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "Irrational.injective_fract_natCast_mul": {
+   "file": "TauCeti/NumberTheory/Real/Irrational.lean",
+   "module": "TauCeti.NumberTheory.Real.Irrational",
+   "line": 162,
+   "end": 171,
+   "start": 160,
+   "kind": "theorem"
+  },
   "IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero": {
    "file": "TauCeti/RingTheory/Idempotents/Algebraic.lean",
    "module": "TauCeti.RingTheory.Idempotents.Algebraic",
@@ -11474,6 +11546,142 @@
    "line": 104,
    "end": 115,
    "start": 103,
+   "kind": "theorem"
+  },
+  "Real.abs_convErr": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 327,
+   "end": 328,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Real.abs_convErr_eq_mul_abs_convErr_succ_add": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 366,
+   "end": 370,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "Real.abs_convErr_goldenRatio": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio",
+   "line": 157,
+   "end": 159,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 347,
+   "end": 352,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "Real.abs_convErr_succ_lt": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 374,
+   "end": 388,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "Real.convDen": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 89,
+   "end": 89,
+   "start": 87,
+   "kind": "def"
+  },
+  "Real.convDen_add_two_eq_partQuot_mul_add": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 181,
+   "end": 183,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "Real.convDen_goldenRatio": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio",
+   "line": 124,
+   "end": 125,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "Real.convDen_succ_lt_convDen_add_two": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 207,
+   "end": 212,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "Real.convErr": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 253,
+   "end": 253,
+   "start": 252,
+   "kind": "def"
+  },
+  "Real.convErr_eq_zero_iff": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 309,
+   "end": 311,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "Real.convNum": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 85,
+   "end": 85,
+   "start": 83,
+   "kind": "def"
+  },
+  "Real.convergent_eq_self_of_terminatedAt": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Basic.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic",
+   "line": 151,
+   "end": 153,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "Real.exists_eq_mul_convDen_add_mul_convDen": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 240,
+   "end": 248,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "Real.isCoprime_convNum_convDen": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 110,
+   "end": 111,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Real.partQuot": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents",
+   "line": 163,
+   "end": 164,
+   "start": 162,
+   "kind": "def"
+  },
+  "Real.partQuot_goldenRatio": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio",
+   "line": 84,
+   "end": 85,
+   "start": 82,
    "kind": "theorem"
   },
   "RelSeries.exists_relSeries_isCompositionStep_refinement": {
@@ -26412,6 +26620,406 @@
    "start": 118,
    "kind": "theorem"
   },
+  "TauCeti.Rotation.card_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 309,
+   "end": 311,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_orbitFract_card_orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 273,
+   "end": 275,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_orbitFract_eq_iff": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 225,
+   "end": 227,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_orbitFract_of_irrational": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 230,
+   "end": 231,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_orbitFract_of_le_convDen": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 84,
+   "end": 96,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_orbitFract_ratCast": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 245,
+   "end": 250,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_three_iff": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Golden",
+   "line": 163,
+   "end": 172,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_two_iff": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Golden",
+   "line": 153,
+   "end": 158,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.card_toFinset_gaps_le_three": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 931,
+   "end": 932,
+   "start": 929,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.count_etaNeg_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1115,
+   "end": 1125,
+   "start": 1113,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.count_etaPos_add_etaNeg_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1130,
+   "end": 1134,
+   "start": 1127,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.count_etaPos_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1109,
+   "end": 1111,
+   "start": 1107,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaNeg": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 379,
+   "end": 380,
+   "start": 378,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.etaNeg_card_orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 398,
+   "end": 400,
+   "start": 395,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaNeg_eq_abs_convErr_sub_mul_of_odd": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 257,
+   "end": 268,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaNeg_eq_abs_convErr_succ_of_even": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 272,
+   "end": 282,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaPos": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 375,
+   "end": 376,
+   "start": 373,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.etaPos_card_orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 391,
+   "end": 393,
+   "start": 388,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaPos_eq_abs_convErr_sub_mul_of_even": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 286,
+   "end": 304,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaPos_eq_abs_convErr_succ_of_odd": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 245,
+   "end": 253,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.etaPos_ne_etaNeg": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1091,
+   "end": 1105,
+   "start": 1090,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.exists_mem_gaps_goldenRatio_eq_sq_mul": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Golden",
+   "line": 201,
+   "end": 214,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.fract_returnNeg_mul": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 588,
+   "end": 595,
+   "start": 586,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.fract_returnPos_mul": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 578,
+   "end": 584,
+   "start": 576,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 290,
+   "end": 292,
+   "start": 286,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.gaps_card_orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 323,
+   "end": 324,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_convDen_add_two": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 392,
+   "end": 418,
+   "start": 389,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_eq_map_range": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1024,
+   "end": 1030,
+   "start": 1019,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_eq_replicate_add": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 1081,
+   "end": 1088,
+   "start": 1074,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_eq_replicate_of_convDen_lt": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 340,
+   "end": 368,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_goldenRatio": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Golden",
+   "line": 65,
+   "end": 85,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_goldenRatio_le_sq_mul": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Golden",
+   "line": 176,
+   "end": 197,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_one": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 318,
+   "end": 319,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_toFinset_subset": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 919,
+   "end": 927,
+   "start": 916,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.gaps_toFinset_subset_of_le_convDen_one": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 425,
+   "end": 457,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.isGreatest_one_sub_etaNeg": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 424,
+   "end": 428,
+   "start": 423,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.le_returnPos_add_returnNeg": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 986,
+   "end": 989,
+   "start": 984,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.mem_gaps_iff_exists": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 334,
+   "end": 363,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 188,
+   "end": 189,
+   "start": 186,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.orbitFract_card_orbitFract": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 256,
+   "end": 269,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.pos_of_mem_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 366,
+   "end": 369,
+   "start": 365,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.returnNeg": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 536,
+   "end": 537,
+   "start": 534,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.returnNeg_eq_convDen_add_mul_of_odd": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 314,
+   "end": 319,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.returnNeg_eq_convDen_succ_of_even": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 322,
+   "end": 325,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.returnPos": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 531,
+   "end": 532,
+   "start": 529,
+   "kind": "def"
+  },
+  "TauCeti.Rotation.returnPos_eq_convDen_add_mul_of_even": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 329,
+   "end": 334,
+   "start": 327,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.returnPos_eq_convDen_succ_of_odd": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.ContFract",
+   "line": 307,
+   "end": 310,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.sub_eq_ite_of_isLeast": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 893,
+   "end": 905,
+   "start": 889,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.sum_gaps": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 327,
+   "end": 329,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three": {
+   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+   "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
+   "line": 936,
+   "end": 938,
+   "start": 934,
+   "kind": "theorem"
+  },
   "TauCeti.SNumbers.IsSNumberSequence": {
    "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Operator.SNumbers.Basic",
@@ -33948,6 +34556,14 @@
    "start": 156,
    "kind": "theorem"
   },
+  "TauCeti.floor_goldenRatio": {
+   "file": "TauCeti/NumberTheory/Real/GoldenRatio.lean",
+   "module": "TauCeti.NumberTheory.Real.GoldenRatio",
+   "line": 96,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
   "TauCeti.flowOf_add": {
    "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Flow.Basic",
@@ -37509,6 +38125,14 @@
    "line": 78,
    "end": 80,
    "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.num_convergent_goldenRatio": {
+   "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+   "module": "TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio",
+   "line": 129,
+   "end": 132,
+   "start": 127,
    "kind": "theorem"
   },
   "TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero": {
