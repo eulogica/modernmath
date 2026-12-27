@@ -15,12 +15,12 @@ This page contains, as its main results, the existence of Gaussian processes wit
 increments from convolution semigroups ({prf:ref}`thm-processes-from-convolution-semigroups`).
 
 It also contains the definitions of finite-dimensional distributions and of modifications
-({prf:ref}`def-finite-dimensional-distributions`), which are compared in {prf:ref}`prop-comparison-of-processes` and
-{prf:ref}`ex-modification-with-discontinuous-paths`; Gaussian processes ({prf:ref}`def-gaussian-process`) with the rules for them
-({prf:ref}`prop-rules-for-gaussian-processes`) and examples such as white noise and the Brownian bridge
-({prf:ref}`ex-covariance-functions`); and processes with independent increments ({prf:ref}`def-independent-increments`), the
-rules for them ({prf:ref}`prop-rules-for-independent-increments`), and the Poisson process as an example
-({prf:ref}`ex-poisson-and-gamma-processes`).
+({prf:ref}`def-finite-dimensional-distributions`), which are compared in {prf:ref}`prop-comparison-of-processes` and in an
+example ({prf:ref}`ex-modification-with-discontinuous-paths`); the definition of Gaussian processes
+({prf:ref}`def-gaussian-process`) with the rules for them ({prf:ref}`prop-rules-for-gaussian-processes`) and examples such as
+white noise and the Brownian bridge ({prf:ref}`ex-covariance-functions`); and processes with independent increments
+({prf:ref}`def-independent-increments`), the rules for them ({prf:ref}`prop-rules-for-independent-increments`), and the
+Poisson process as an example ({prf:ref}`ex-poisson-and-gamma-processes`).
 
 **Conventions.** Let $T$ be a set and $E$ a measurable space. A *process* with the index set $T$ and with values in $E$ is a
 family $X=(X_t)_{t\in T}$ of random variables $X_t\colon\Omega\to E$ on a probability space $(\Omega,\mathcal{F},P)$. For
@@ -143,9 +143,9 @@ on the covariances follows from $4\operatorname{Cov}(Y_s,Y_t)=\operatorname{Var}
 :::{prf:theorem} Existence of Gaussian processes
 :label: thm-existence-of-gaussian-processes
 
-1. Let $X=(X_t)_{t\in T}$ be a real process with square integrable $X_t$. Then the function $c(s,t)=\operatorname{Cov}(X_s,X_t)$ on
-   $T\times T$ is positive semidefinite, that is, $c(s,t)=c(t,s)$ and $\sum_{s,t\in J}a_sa_tc(s,t)\geq0$ for every finite set
-   $J\subseteq T$ and all real numbers $a_t$.
+1. Let $X=(X_t)_{t\in T}$ be a real process with square integrable $X_t$. Then its covariance function, with the values
+   $c(s,t)=\operatorname{Cov}(X_s,X_t)$ for $s,t\in T$, is positive semidefinite, that is, $c(s,t)=c(t,s)$ and
+   $\sum_{s,t\in J}a_sa_tc(s,t)\geq0$ for every finite set $J\subseteq T$ and all real numbers $a_t$.
 1. Let $m\colon T\to\mathbb{R}$ be a function, and let $c\colon T\times T\to\mathbb{R}$ be a positive semidefinite function. Then there
    is a Gaussian process with the index set $T$, the mean function $m$, and the covariance function $c$, and its law is unique.
 :::
@@ -189,9 +189,10 @@ The following functions are positive semidefinite. So each of them is the covari
 1. Let $T$ be any set, and let $c(s,t)=1$ if $s=t$ and $c(s,t)=0$ otherwise. By {prf:ref}`thm-independence-in-gaussian-processes`
    the variables $X_t$ are independent, and each of them has a standard normal distribution. For $T=\mathbb{N}$ this process is called
    *Gaussian white noise*.
-1. Let $T$ be a real Hilbert space, and let $c(g,h)=\langle g,h\rangle$. Here
-   $\sum_{g,h\in J}a_ga_h\langle g,h\rangle=\big\|\sum_{g\in J}a_gg\big\|^2$. The process $(X_h)_{h\in T}$ is the *isonormal process*
-   of $T$. For $a,b\in\mathbb{R}$ and $g,h\in T$ the variance of $X_{ag+bh}-aX_g-bX_h$ is $0$, and so $X_{ag+bh}=aX_g+bX_h$ almost surely.
+1. Let $T$ be a real Hilbert space, and let $c(g,h)=\langle g,h\rangle$. This function is positive semidefinite, since
+   $\sum_{g,h\in J}a_ga_h\langle g,h\rangle$ is the square of the norm of $\sum_{g\in J}a_gg$. The process $(X_h)_{h\in T}$ is the
+   *isonormal process* of $T$. For $a,b\in\mathbb{R}$ and $g,h\in T$ the variance of $X_{ag+bh}-aX_g-bX_h$ is $0$, and so
+   $X_{ag+bh}=aX_g+bX_h$ almost surely.
 1. Let $T=[0,\infty)$ and $c(s,t)=\min(s,t)$. This is the inner product of the indicator functions of $[0,s]$ and $[0,t]$ in
    $L^2([0,\infty))$. So an isonormal process on $L^2([0,\infty))$ gives a process $B$ with this covariance function, where $B_t$ is the
    variable of the indicator function of $[0,t]$. With continuous paths it is a Brownian motion, the subject of
@@ -333,9 +334,9 @@ increments. The law is unique by {prf:ref}`prop-rules-for-independent-increments
 :::{prf:example} Processes with stationary independent increments
 :label: ex-poisson-and-gamma-processes
 
-1. The normal distributions $\mu_t=N(0,t)$ satisfy $\mu_s*\mu_t=\mu_{s+t}$. The process of
-   {prf:ref}`thm-processes-from-convolution-semigroups` is the centred Gaussian process with the covariance function $\min(s,t)$ of
-   {prf:ref}`ex-covariance-functions`(3).
+1. The normal distributions $\mu_t=N(0,t)$ satisfy $\mu_s*\mu_t=\mu_{s+t}$. The process that
+   {prf:ref}`thm-processes-from-convolution-semigroups` gives for them is the centred Gaussian process with the covariance function
+   $\min(s,t)$ of {prf:ref}`ex-covariance-functions`(3).
 1. Let $\lambda>0$, let $\mu_0=\delta_0$, and for $t>0$ let $\mu_t$ be the Poisson distribution with the parameter $\lambda t$. By
    {prf:ref}`thm-sums-of-poisson-variables`(3) we have $\mu_s*\mu_t=\mu_{s+t}$. A process $N$ as in
    {prf:ref}`thm-processes-from-convolution-semigroups` is called a *Poisson process* with the rate $\lambda$. The processes

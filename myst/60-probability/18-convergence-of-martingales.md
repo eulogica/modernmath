@@ -6,11 +6,11 @@ some interval upwards infinitely often, while a player in a fair game who buys b
 that is proportional to the number of crossings. Conditional expectations given more and more information therefore converge, and this has
 consequences for zero-one laws, for the lemma of Borel and Cantelli, and for the densities of measures.
 
-This page contains, as its main results, the bound for the number of upcrossings ({prf:ref}`thm-upcrossing-inequality`); Doob's
-convergence theorem ({prf:ref}`thm-martingale-convergence`); the description of the uniformly integrable martingales
-({prf:ref}`thm-uniformly-integrable-martingales`); the convergence of conditional expectations along increasing and decreasing
-sequences of $\sigma$-algebras ({prf:ref}`thm-levy-convergence-theorem`); and the conditional form of the Borel–Cantelli lemma
-({prf:ref}`thm-conditional-borel-cantelli`).
+This page contains, as its main results, the bound for the number of upcrossings ({prf:ref}`thm-upcrossing-inequality`); the theorem of
+Doob on the convergence of submartingales ({prf:ref}`thm-martingale-convergence`); the description of the uniformly integrable
+martingales ({prf:ref}`thm-uniformly-integrable-martingales`); the convergence of conditional expectations along increasing and
+decreasing sequences of $\sigma$-algebras ({prf:ref}`thm-levy-convergence-theorem`); and the conditional form of the Borel–Cantelli
+lemma ({prf:ref}`thm-conditional-borel-cantelli`).
 
 It also contains the definition of upcrossings ({prf:ref}`def-upcrossings`) and their role for convergence
 ({prf:ref}`lem-upcrossings-and-limits`); a martingale that converges almost surely but not in the mean
@@ -93,8 +93,8 @@ $$
 :label: thm-martingale-convergence
 
 Let $X$ be a submartingale with $\sup_n\mathbb{E}(X_n^+)<\infty$. Then $X_n$ converges almost surely to an integrable random variable. In
-particular, every real martingale with $\sup_n\mathbb{E}(|X_n|)<\infty$ converges almost surely, and so does every supermartingale $X$
-with $X_n\geq0$ for every $n$.
+particular, a real martingale $X$ converges almost surely if $\sup_n\mathbb{E}(|X_n|)<\infty$, and so does every supermartingale $X$ with
+$X_n\geq0$ for every $n$.
 :::
 
 :::{prf:proof}

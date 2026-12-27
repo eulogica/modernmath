@@ -11,9 +11,9 @@ whole space ({prf:ref}`thm-kolmogorov-continuity`); the criterion for Gaussian p
 ({prf:ref}`cor-continuity-of-gaussian-processes`); and the theorem that a Gaussian process with continuous paths on a compact space
 is a Gaussian random variable with values in the space of continuous functions ({prf:ref}`thm-processes-with-continuous-paths`).
 
-It also contains the definition of the moment condition ({prf:ref}`def-kolmogorov-condition`); a process which shows that the
-exponent in the theorem is optimal ({prf:ref}`ex-jump-at-a-uniform-time`); and fractional Brownian motions as an example of the
-criterion ({prf:ref}`ex-fractional-brownian-motion`).
+It also contains the condition on the moments ({prf:ref}`def-kolmogorov-condition`); a process which shows that the exponent in the
+theorem is optimal ({prf:ref}`ex-jump-at-a-uniform-time`); and fractional Brownian motions as an example of the criterion
+({prf:ref}`ex-fractional-brownian-motion`).
 
 **Conventions.** Processes, their laws, and their modifications are as in {prf:ref}`def-finite-dimensional-distributions`.
 All processes on this page are defined on a probability space $(\Omega,\mathcal{F},P)$. On $\mathbb{R}^d$ we use the norm
@@ -39,7 +39,7 @@ probability for $s\to t$. This does not say that the paths are continuous. The e
 :::{prf:theorem} Kolmogorov's continuity theorem
 :label: thm-kolmogorov-continuity
 
-Let $E$ be a nonempty complete separable metric space with the metric $\rho$, let $d\geq1$ be an integer, and let $p,\beta>0$.
+Let $d\geq1$ be an integer, let $p,\beta>0$, and let $E$ be a nonempty complete separable metric space with the metric $\rho$.
 
 1. Let $X$ be a process with the index set $[0,1]^d$ and with values in $E$ that satisfies Kolmogorov's condition with the exponents
    $p$ and $d+\beta$ and the constant $M$. Then $X$ has a modification $Y$ all of whose paths are $\gamma$-Hölder for every

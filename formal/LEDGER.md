@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16091 | 4913 | 0 | 21004 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16210 | 4913 | 0 | 21123 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -2443,6 +2443,7 @@ group.
 | `ContinuousMap.Nullhomotopic.comp_right` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 35 | `prop:null-homotopic-maps` | Mathlib |  |
 | `ContinuousMap.abs_mem_subalgebra_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 115 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.aeStronglyMeasurable_mkD_of_uncurry` | Mathlib | lemma | `Mathlib/MeasureTheory/SpecificCodomains/ContinuousMap.lean`, line 101 | `prop:integrals-in-spaces-of-continuous-functions` | Mathlib |  |
+| `ContinuousMap.borel_eq_iSup_comap_eval` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean`, line 77 | `thm:processes-with-continuous-paths` | Mathlib |  |
 | `ContinuousMap.coev` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 466 | `def:curried-map` | Mathlib |  |
 | `ContinuousMap.compStarAlgHom'` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Star.lean`, line 91 | `thm:homomorphisms-continuous` | Mathlib |  |
 | `ContinuousMap.compactConvergenceUniformSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 172 | `thm:compact-open-compact-convergence` | Mathlib |  |
@@ -2500,6 +2501,7 @@ group.
 | `ContinuousMap.isInducing_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 154 | `prop:compact-open-maps` | Mathlib |  |
 | `ContinuousMap.isUnit_iff_forall_ne_zero` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Units.lean`, line 102 | `prop:spectrum-continuous` | Mathlib |  |
 | `ContinuousMap.isometryEquivBoundedOfCompact` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 92 | `prop:bounded-continuous-maps` | Mathlib |  |
+| `ContinuousMap.measurable_iff_eval` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean`, line 155 | `thm:processes-with-continuous-paths` | Mathlib |  |
 | `ContinuousMap.normedSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 309 | `ex:continuous-function-spaces` | Mathlib |  |
 | `ContinuousMap.prodHomeomorph` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 238 | `prop:compact-open-products` | Mathlib |  |
 | `ContinuousMap.prodHomeomorph'` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 248 | `prop:compact-open-products` | Mathlib |  |
@@ -7257,6 +7259,8 @@ group.
 | `MeasureTheory.AEStronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 68 | `def:strongly-measurable`, `def:strongly-measurable-map` | Mathlib |  |
 | `MeasureTheory.AEStronglyMeasurable.comp_quasiMeasurePreserving` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 631 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `MeasureTheory.AEStronglyMeasurable.exists_isCompact_measure_preimage_compl_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/AlmostCompactRange.lean`, line 57 | `thm:almost-compact-range` | Mathlib |  |
+| `MeasureTheory.Adapted` | Mathlib | def | `Mathlib/Probability/Process/Adapted.lean`, line 58 | `def:adapted-process` | Mathlib |  |
+| `MeasureTheory.Adapted.isStoppingTime_hittingAfter` | Mathlib | theorem | `Mathlib/Probability/Process/HittingTime.lean`, line 412 | `thm:hitting-times` | Mathlib |  |
 | `MeasureTheory.AddContent` | Mathlib | structure | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 78 | `def:ring-of-sets`, `def:semiring-of-sets` | Mathlib |  |
 | `MeasureTheory.AddContent.isCaratheodory_inducedOuterMeasure` | Mathlib | theorem | `Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean`, line 126 | `thm:measure-extension` | Mathlib |  |
 | `MeasureTheory.AddContent.measure` | Mathlib | def | `Mathlib/MeasureTheory/OuterMeasure/OfAddContent.lean`, line 166 | `thm:measure-extension` | Mathlib |  |
@@ -7288,6 +7292,12 @@ group.
 | `MeasureTheory.Dieudonne.measure_of_not_isCofinal` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 143 | `prop:dieudonne-measure` | Mathlib |  |
 | `MeasureTheory.Dieudonne.support_measure` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Dieudonne.lean`, line 158 | `prop:dieudonne-measure` | Mathlib |  |
 | `MeasureTheory.DominatedFinMeasAdditive` | Mathlib | def | `Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean`, line 174 | `def:dominated-set-function` | Mathlib |  |
+| `MeasureTheory.Filtration` | Mathlib | structure | `Mathlib/Probability/Process/Filtration.lean`, line 51 | `def:filtration` | Mathlib |  |
+| `MeasureTheory.Filtration.IsComplete` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 396 | `def:filtration` | Mathlib |  |
+| `MeasureTheory.Filtration.IsRightContinuous` | Mathlib | class | `Mathlib/Probability/Process/Filtration.lean`, line 375 | `def:filtration` | Mathlib |  |
+| `MeasureTheory.Filtration.natural` | Mathlib | def | `Mathlib/Probability/Process/Filtration.lean`, line 434 | `def:adapted-process` | Mathlib |  |
+| `MeasureTheory.Filtration.predictable` | Mathlib | def | `Mathlib/Probability/Process/Predictable.lean`, line 51 | `def:adapted-process` | Mathlib |  |
+| `MeasureTheory.Filtration.rightCont` | Mathlib | def | `Mathlib/Probability/Process/Filtration.lean`, line 271 | `def:filtration` | Mathlib |  |
 | `MeasureTheory.FinMeasAdditive` | Mathlib | def | `Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean`, line 54 | `def:dominated-set-function` | Mathlib |  |
 | `MeasureTheory.FinStronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 78 | `prop:functions-on-sigma-finite-sets` | Mathlib |  |
 | `MeasureTheory.FiniteMeasure` | Mathlib | def | `Mathlib/MeasureTheory/Measure/FiniteMeasure.lean`, line 117 | `def:weak-topology-on-measures` | Mathlib |  |
@@ -7323,7 +7333,9 @@ group.
 | `MeasureTheory.Integrable.of_bound` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/IntegrableOn.lean`, line 173 | `prop:rules-for-integrable-functions` | Mathlib |  |
 | `MeasureTheory.Integrable.prod_vectorMeasure` | Mathlib | lemma | `Mathlib/MeasureTheory/VectorMeasure/Prod.lean`, line 212 | `thm:fubini-vector-measures` | Mathlib |  |
 | `MeasureTheory.Integrable.smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 988 | `prop:rules-for-integrable-functions` | Mathlib |  |
+| `MeasureTheory.Integrable.tendsto_ae_condExp` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 349 | `cor:levy-zero-one-law` | Mathlib |  |
 | `MeasureTheory.Integrable.uniformIntegrable_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean`, line 302 | `prop:uniform-integrability-of-conditional-expectations` | Mathlib |  |
+| `MeasureTheory.Integrable.uniformIntegrable_condExp_filtration` | Mathlib | theorem | `Mathlib/Probability/Process/Filtration.lean`, line 215 | `thm:uniformly-integrable-martingales` | Mathlib |  |
 | `MeasureTheory.Integrable.withDensityᵥ_eq_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/VectorMeasure/WithDensity.lean`, line 170 | `prop:complex-densities`, `thm:vector-measures-with-density` | Mathlib |  |
 | `MeasureTheory.IntegrableOn` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntegrableOn.lean`, line 94 | `def:integrable-function` | Mathlib |  |
 | `MeasureTheory.IsFiniteMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean`, line 38 | `def:measure` | Mathlib |  |
@@ -7354,6 +7366,8 @@ group.
 | `MeasureTheory.IsFundamentalDomain.smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/FundamentalDomain.lean`, line 200 | `prop:fundamental-domain-criteria` | Mathlib |  |
 | `MeasureTheory.IsLocallyFiniteMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean`, line 298 | `def:locally-finite-measure` | Mathlib |  |
 | `MeasureTheory.IsProbabilityMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/Probability.lean`, line 67 | `def:probability-space` | Mathlib |  |
+| `MeasureTheory.IsProgressive` | Mathlib | def | `Mathlib/Probability/Process/Adapted.lean`, line 190 | `def:adapted-process` | Mathlib |  |
+| `MeasureTheory.IsProgressive.adapted` | Mathlib | theorem | `Mathlib/Probability/Process/Adapted.lean`, line 202 | `prop:adapted-progressive-predictable` | Mathlib |  |
 | `MeasureTheory.IsProjectiveLimit` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Projective.lean`, line 117 | `def:projective-family-measures` | Mathlib |  |
 | `MeasureTheory.IsProjectiveLimit.isProbabilityMeasure` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Projective.lean`, line 141 | `thm:kolmogorov-extension` | Mathlib |  |
 | `MeasureTheory.IsProjectiveLimit.unique` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Projective.lean`, line 152 | `prop:content-of-projective-family` | Mathlib |  |
@@ -7365,6 +7379,23 @@ group.
 | `MeasureTheory.IsSetSemiring` | Mathlib | structure | `Mathlib/MeasureTheory/SetSemiring.lean`, line 62 | `def:semiring-of-sets` | Mathlib |  |
 | `MeasureTheory.IsSetSemiring.disjointOfDiffUnion` | Mathlib | def | `Mathlib/MeasureTheory/SetSemiring.lean`, line 289 | `lem:semiring-additivity` | Mathlib |  |
 | `MeasureTheory.IsSetSemiring.isSetRing_supClosure` | Mathlib | theorem | `Mathlib/MeasureTheory/SetSemiring.lean`, line 200 | `prop:generated-ring` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 74 | `def:stopping-time` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.add` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 423 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.iInf` | Mathlib | lemma | `Mathlib/Probability/Process/Stopping.lean`, line 387 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.max` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 353 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurable` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 647 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSet_eq_stopping_time_min` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 772 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSet_inter_le` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 706 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSet_stopping_time_le_min` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 759 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSpace` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 447 | `def:stopping-time` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSpace_const` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 488 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSpace_min` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 678 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.measurableSpace_mono` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 471 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStoppingTime.min` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 364 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.IsStronglyPredictable` | Mathlib | def | `Mathlib/Probability/Process/Predictable.lean`, line 162 | `def:adapted-process` | Mathlib |  |
+| `MeasureTheory.IsStronglyPredictable.iff_measurable_add_one` | Mathlib | lemma | `Mathlib/Probability/Process/Predictable.lean`, line 249 | `prop:adapted-progressive-predictable` | Mathlib |  |
+| `MeasureTheory.IsStronglyPredictable.isStronglyProgressive` | Mathlib | lemma | `Mathlib/Probability/Process/Predictable.lean`, line 171 | `prop:adapted-progressive-predictable` | Mathlib |  |
+| `MeasureTheory.IsStronglyProgressive.stoppedProcess` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 991 | `prop:measurability-of-stopped-processes` | Mathlib |  |
 | `MeasureTheory.IsTightMeasureSet` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Tight.lean`, line 56 | `def:tight-set-of-measures` | Mathlib |  |
 | `MeasureTheory.IsTightMeasureSet.map` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Tight.lean`, line 130 | `prop:rules-for-tight-sets` | Mathlib |  |
 | `MeasureTheory.IsTightMeasureSet.of_compactSpace` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Tight.lean`, line 110 | `prop:rules-for-tight-sets` | Mathlib |  |
@@ -7416,6 +7447,11 @@ group.
 | `MeasureTheory.Lp.toTemperedDistribution` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 161 | `prop:functions-tempered-distributions` | Mathlib |  |
 | `MeasureTheory.Lp.toTemperedDistributionCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 196 | `prop:functions-tempered-distributions` | Mathlib |  |
 | `MeasureTheory.Lp.toTemperedDistribution_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 170 | `prop:functions-tempered-distributions` | Mathlib |  |
+| `MeasureTheory.Martingale` | Mathlib | def | `Mathlib/Probability/Martingale/Basic.lean`, line 52 | `def:martingale` | Mathlib |  |
+| `MeasureTheory.Martingale.ae_eq_condExp_limitProcess` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 337 | `thm:uniformly-integrable-martingales` | Mathlib |  |
+| `MeasureTheory.Martingale.bddAbove_range_iff_bddBelow_range` | Mathlib | theorem | `Mathlib/Probability/Martingale/BorelCantelli.lean`, line 212 | `thm:martingales-with-bounded-increments` | Mathlib |  |
+| `MeasureTheory.Martingale.eq_condExp_of_tendsto_eLpNorm` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 320 | `thm:uniformly-integrable-martingales` | Mathlib |  |
+| `MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalSampling.lean`, line 196 | `thm:optional-sampling` | Mathlib |  |
 | `MeasureTheory.MeasurableSet.eq_preimage_restrict_countable` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Cylinders.lean`, line 475 | `prop:measurable-cylinders` | Mathlib |  |
 | `MeasureTheory.MeasurablySeparable` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 381 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.Measure` | Mathlib | structure | `Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean`, line 77 | `def:measure` | Mathlib |  |
@@ -7773,6 +7809,8 @@ group.
 | `MeasureTheory.SimpleFunc.tendsto_approxOn_range_Lp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean`, line 192 | `thm:density-simple-functions` | Mathlib |  |
 | `MeasureTheory.SimpleFunc.tendsto_nearestPt` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDense.lean`, line 111 | `prop:nearest-point-approximation` | Mathlib |  |
 | `MeasureTheory.SimpleFunc.tsum_eapproxDiff` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFunc.lean`, line 943 | `thm:simple-approximation` | Mathlib |  |
+| `MeasureTheory.StronglyAdapted.isStronglyProgressive_of_continuous` | Mathlib | theorem | `Mathlib/Probability/Process/Adapted.lean`, line 351 | `prop:adapted-progressive-predictable` | Mathlib |  |
+| `MeasureTheory.StronglyAdapted.isStronglyProgressive_of_discrete` | Mathlib | theorem | `Mathlib/Probability/Process/Adapted.lean`, line 362 | `prop:adapted-progressive-predictable` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 65 | `def:strongly-measurable`, `def:strongly-measurable-map` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.comp_measurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 367 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.exists_eq_measurable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/FactorsThrough.lean`, line 59 | `thm:doob-dynkin-lemma` | Mathlib |  |
@@ -7781,6 +7819,25 @@ group.
 | `MeasureTheory.StronglyMeasurable.measurableSet_eq_fun` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 1047 | `prop:coincidence-and-convergence-sets` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable.prodMk` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 359 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `MeasureTheory.Subgroup.index_mul_measure` | Mathlib | lemma | `Mathlib/MeasureTheory/Group/Measure.lean`, line 290 | `prop:rules-for-measurable-groups` | Mathlib |  |
+| `MeasureTheory.Submartingale` | Mathlib | def | `Mathlib/Probability/Martingale/Basic.lean`, line 64 | `def:martingale` | Mathlib |  |
+| `MeasureTheory.Submartingale.add` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 222 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.Submartingale.ae_tendsto_limitProcess` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 207 | `thm:martingale-convergence` | Mathlib |  |
+| `MeasureTheory.Submartingale.ae_tendsto_limitProcess_of_uniformIntegrable` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 313 | `thm:uniformly-integrable-martingales` | Mathlib |  |
+| `MeasureTheory.Submartingale.bddAbove_iff_exists_tendsto` | Mathlib | theorem | `Mathlib/Probability/Martingale/BorelCantelli.lean`, line 165 | `thm:martingales-with-bounded-increments` | Mathlib |  |
+| `MeasureTheory.Submartingale.exists_ae_tendsto_of_bdd` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 189 | `thm:martingale-convergence` | Mathlib |  |
+| `MeasureTheory.Submartingale.expected_stoppedValue_mono` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalStopping.lean`, line 42 | `thm:optional-stopping` | Mathlib |  |
+| `MeasureTheory.Submartingale.integrable_stoppedValue` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 548 | `thm:optional-stopping` | Mathlib |  |
+| `MeasureTheory.Submartingale.memLp_limitProcess` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 229 | `thm:martingale-convergence`, `thm:martingale-convergence-in-lebesgue-spaces` | Mathlib |  |
+| `MeasureTheory.Submartingale.monotone_predictablePart` | Mathlib | lemma | `Mathlib/Probability/Martingale/Centering.lean`, line 84 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part` | Mathlib | theorem | `Mathlib/Probability/Martingale/Upcrossing.lean`, line 676 | `thm:upcrossing-inequality` | Mathlib |  |
+| `MeasureTheory.Submartingale.mul_lintegral_upcrossings_le_lintegral_pos_part` | Mathlib | theorem | `Mathlib/Probability/Martingale/Upcrossing.lean`, line 784 | `thm:upcrossing-inequality` | Mathlib |  |
+| `MeasureTheory.Submartingale.setIntegral_le` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 241 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.Submartingale.smul_nonneg` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 365 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.Submartingale.stoppedProcess` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalStopping.lean`, line 94 | `thm:optional-stopping` | Mathlib |  |
+| `MeasureTheory.Submartingale.sum_smul_sub'` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 595 | `prop:martingale-transforms` | Mathlib |  |
+| `MeasureTheory.Submartingale.sup` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 256 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.Submartingale.tendsto_eLpNorm_one_limitProcess` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 305 | `thm:uniformly-integrable-martingales` | Mathlib |  |
+| `MeasureTheory.Supermartingale` | Mathlib | def | `Mathlib/Probability/Martingale/Basic.lean`, line 58 | `def:martingale` | Mathlib |  |
 | `MeasureTheory.TendstoInDistribution` | Mathlib | structure | `Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean`, line 63 | `def:convergence-in-distribution` | Mathlib |  |
 | `MeasureTheory.TendstoInDistribution.add_of_tendstoInMeasure_const` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean`, line 343 | `thm:slutsky` | Mathlib |  |
 | `MeasureTheory.TendstoInDistribution.congr` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean`, line 106 | `prop:convergence-in-distribution-integrals` | Mathlib |  |
@@ -7887,6 +7944,7 @@ group.
 | `MeasureTheory.ae_le_of_forall_setLIntegral_le_of_sigmaFinite` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AEEqOfLIntegral.lean`, line 103 | `thm:uniqueness-of-densities` | Mathlib |  |
 | `MeasureTheory.ae_lt_top'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean`, line 154 | `prop:markov-inequality` | Mathlib |  |
 | `MeasureTheory.ae_map_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Map.lean`, line 250 | `prop:image-measures` | Mathlib |  |
+| `MeasureTheory.ae_mem_limsup_atTop_iff` | Mathlib | theorem | `Mathlib/Probability/Martingale/BorelCantelli.lean`, line 350 | `thm:conditional-borel-cantelli` | Mathlib |  |
 | `MeasureTheory.ae_restrict_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Restrict.lean`, line 615 | `prop:restrictions-of-measures` | Mathlib |  |
 | `MeasureTheory.aemeasurable_fderivWithin` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 688 | `prop:relative-derivatives-almost-everywhere` | Mathlib |  |
 | `MeasureTheory.aemeasurable_of_exist_almost_disjoint_supersets` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean`, line 38 | `prop:measurability-from-level-sets` | Mathlib |  |
@@ -7923,12 +7981,14 @@ group.
 | `MeasureTheory.condExp_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 146 | `prop:rules-for-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condExp_indep_eq` | Mathlib | theorem | `Mathlib/Probability/ConditionalExpectation.lean`, line 42 | `prop:conditional-expectation-independence` | Mathlib |  |
 | `MeasureTheory.condExp_indicator` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean`, line 74 | `prop:locality-of-conditional-expectations` | Mathlib |  |
+| `MeasureTheory.condExp_min_stopping_time_ae_eq_restrict_le` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 1445 | `prop:conditional-expectations-at-stopping-times` | Mathlib |  |
 | `MeasureTheory.condExp_mono` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 483 | `prop:rules-for-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condExp_mul_of_aestronglyMeasurable_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean`, line 235 | `thm:pull-out-property` | Mathlib |  |
 | `MeasureTheory.condExp_nonneg` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 492 | `thm:existence-of-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condExp_of_aestronglyMeasurable'` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 214 | `prop:rules-for-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condExp_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 314 | `thm:existence-of-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condExp_smul_of_aestronglyMeasurable_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/PullOut.lean`, line 223 | `thm:pull-out-property` | Mathlib |  |
+| `MeasureTheory.condExp_stopping_time_ae_eq_restrict_eq` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 1437 | `prop:conditional-expectations-at-stopping-times` | Mathlib |  |
 | `MeasureTheory.condExp_tsum` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 430 | `thm:convergence-of-conditional-expectations` | Mathlib |  |
 | `MeasureTheory.condLExp` | Mathlib | def | `Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean`, line 70 | `thm:conditional-expectation-nonnegative` | Mathlib |  |
 | `MeasureTheory.condLExp_lt_top` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean`, line 153 | `thm:conditional-expectation-nonnegative` | Mathlib |  |
@@ -8093,12 +8153,16 @@ group.
 | `MeasureTheory.isLocallyFiniteMeasure_of_smulInvariant` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Action.lean`, line 334 | `prop:invariant-measures-of-open-sets` | Mathlib |  |
 | `MeasureTheory.isMulLeftInvariant_map` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Measure.lean`, line 160 | `prop:rules-for-measurable-groups` | Mathlib |  |
 | `MeasureTheory.isOpenPosMeasure_of_mulLeftInvariant_of_regular` | Mathlib | instance | `Mathlib/MeasureTheory/Group/Measure.lean`, line 616 | `prop:haar-measure-properties` | Mathlib |  |
+| `MeasureTheory.isPredictable_predictablePart` | Mathlib | lemma | `Mathlib/Probability/Martingale/Centering.lean`, line 115 | `thm:doob-decomposition` | Mathlib |  |
 | `MeasureTheory.isProbabilityMeasure_bind` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean`, line 705 | `thm:integrals-of-families-of-measures` | Mathlib |  |
 | `MeasureTheory.isProbabilityMeasure_tilted` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Tilted.lean`, line 127 | `def:tilted-measure` | Mathlib |  |
 | `MeasureTheory.isProjectiveLimit_projectiveLimit` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean`, line 127 | `thm:kolmogorov-extension` | Mathlib |  |
 | `MeasureTheory.isSeparable_of_sigmaFinite` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/SeparableMeasure.lean`, line 351 | `prop:separable-measure-criterion` | Mathlib |  |
 | `MeasureTheory.isSetAlgebra_measurableCylinders` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean`, line 54 | `prop:measurable-cylinders` | Mathlib |  |
 | `MeasureTheory.isSigmaSubadditive_of_addContent_iUnion_eq_tsum` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 642 | `thm:countably-additive-contents` | Mathlib |  |
+| `MeasureTheory.isStoppingTime_const` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 77 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.isStoppingTime_of_measurableSet_eq` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 266 | `prop:rules-for-stopping-times` | Mathlib |  |
+| `MeasureTheory.isStoppingTime_of_measurableSet_lt_of_isRightContinuous` | Mathlib | lemma | `Mathlib/Probability/Process/Stopping.lean`, line 341 | `prop:rules-for-stopping-times` | Mathlib |  |
 | `MeasureTheory.isTightMeasureSet_iff_exists_isCompact_measure_compl_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Tight.lean`, line 61 | `def:tight-set-of-measures` | Mathlib |  |
 | `MeasureTheory.isTightMeasureSet_iff_inner_tendsto` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/TightNormed.lean`, line 187 | `prop:tight-sets-in-proper-spaces` | Mathlib |  |
 | `MeasureTheory.isTightMeasureSet_iff_tendsto_measure_compl_closedBall` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/TightNormed.lean`, line 69 | `prop:tight-sets-in-proper-spaces` | Mathlib |  |
@@ -8171,6 +8235,14 @@ group.
 | `MeasureTheory.locallyIntegrableOn_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LocallyIntegrable.lean`, line 193 | `prop:rules-for-locally-integrable-functions` | Mathlib |  |
 | `MeasureTheory.lpMeas` | Mathlib | def | `Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean`, line 87 | `thm:conditional-expectation-projection` | Mathlib |  |
 | `MeasureTheory.lpMeasToLpTrimLie` | Mathlib | def | `Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean`, line 284 | `thm:conditional-expectation-projection` | Mathlib |  |
+| `MeasureTheory.martingalePart` | Mathlib | def | `Mathlib/Probability/Martingale/Centering.lean`, line 126 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.martingalePart_add_ae_eq` | Mathlib | theorem | `Mathlib/Probability/Martingale/Centering.lean`, line 216 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.martingalePart_add_predictablePart` | Mathlib | theorem | `Mathlib/Probability/Martingale/Centering.lean`, line 156 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.martingale_condExp` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 140 | `ex:martingales` | Mathlib |  |
+| `MeasureTheory.martingale_iff` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 135 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.martingale_martingalePart` | Mathlib | theorem | `Mathlib/Probability/Martingale/Centering.lean`, line 174 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.martingale_nat` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 478 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.maximal_ineq` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalStopping.lean`, line 143 | `thm:doob-maximal-inequality` | Mathlib |  |
 | `MeasureTheory.mconv_withDensity_eq_mlconvolution` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/WithDensity.lean`, line 804 | `thm:convolution-of-densities` | Mathlib |  |
 | `MeasureTheory.meas_ge_le_lintegral_div` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean`, line 106 | `prop:markov-inequality` | Mathlib |  |
 | `MeasureTheory.measurableCylinders` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Cylinders.lean`, line 274 | `def:measurable-cylinder` | Mathlib |  |
@@ -8182,6 +8254,7 @@ group.
 | `MeasureTheory.measurable_condLExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalLExpectation.lean`, line 112 | `thm:conditional-expectation-nonnegative` | Mathlib |  |
 | `MeasureTheory.measurable_image_of_fderivWithin` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 762 | `thm:measure-of-differentiable-images` | Mathlib |  |
 | `MeasureTheory.measurable_mlconvolution` | Mathlib | theorem | `Mathlib/Analysis/LConvolution.lean`, line 93 | `thm:convolution-of-densities` | Mathlib |  |
+| `MeasureTheory.measurable_stoppedValue` | Mathlib | theorem | `Mathlib/Probability/Process/Stopping.lean`, line 1041 | `prop:measurability-of-stopped-processes` | Mathlib |  |
 | `MeasureTheory.measurablySeparable_range_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 401 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.measurePreserving_mul_prod_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Prod.lean`, line 135 | `prop:shear-maps-on-products-of-groups` | Mathlib |  |
 | `MeasureTheory.measurePreserving_piCongrLeft` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 734 | `prop:rules-for-finite-products` | Mathlib |  |
@@ -8239,6 +8312,8 @@ group.
 | `MeasureTheory.pdf.integrable_pdf_smul_iff` | Mathlib | theorem | `Mathlib/Probability/Density.lean`, line 201 | `prop:expectation-from-distribution` | Mathlib |  |
 | `MeasureTheory.pdf.integral_pdf_smul` | Mathlib | theorem | `Mathlib/Probability/Density.lean`, line 212 | `prop:expectation-from-distribution` | Mathlib |  |
 | `MeasureTheory.pdf.lintegral_pdf_mul` | Mathlib | theorem | `Mathlib/Probability/Density.lean`, line 193 | `prop:expectation-from-distribution` | Mathlib |  |
+| `MeasureTheory.predictablePart` | Mathlib | def | `Mathlib/Probability/Martingale/Centering.lean`, line 47 | `thm:doob-decomposition` | Mathlib |  |
+| `MeasureTheory.predictablePart_add_ae_eq` | Mathlib | theorem | `Mathlib/Probability/Martingale/Centering.lean`, line 236 | `thm:doob-decomposition` | Mathlib |  |
 | `MeasureTheory.prod_withDensity` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/WithDensity.lean`, line 742 | `prop:rules-for-product-measures` | Mathlib |  |
 | `MeasureTheory.projectiveFamilyContent` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean`, line 119 | `prop:content-of-projective-family` | Mathlib |  |
 | `MeasureTheory.projectiveFamilyContent_cylinder` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean`, line 133 | `prop:content-of-projective-family` | Mathlib |  |
@@ -8261,8 +8336,12 @@ group.
 | `MeasureTheory.smulInvariantMeasure_map` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Action.lean`, line 213 | `prop:rules-for-measures-invariant-under-actions` | Mathlib |  |
 | `MeasureTheory.smulInvariantMeasure_tfae` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Action.lean`, line 256 | `prop:rules-for-measures-invariant-under-actions` | Mathlib |  |
 | `MeasureTheory.smul_set_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Action.lean`, line 167 | `prop:rules-for-measures-invariant-under-actions` | Mathlib |  |
+| `MeasureTheory.stoppedProcess` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 840 | `def:stopped-process` | Mathlib |  |
+| `MeasureTheory.stoppedValue` | Mathlib | def | `Mathlib/Probability/Process/Stopping.lean`, line 804 | `def:stopped-process` | Mathlib |  |
 | `MeasureTheory.stronglyMeasurable_condExp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 186 | `def:conditional-expectation-random-variable` | Mathlib |  |
 | `MeasureTheory.stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 1330 | `prop:caratheodory-functions` | Mathlib |  |
+| `MeasureTheory.submartingale_nat` | Mathlib | theorem | `Mathlib/Probability/Martingale/Basic.lean`, line 411 | `prop:rules-for-martingales` | Mathlib |  |
+| `MeasureTheory.submartingale_of_expected_stoppedValue_mono` | Mathlib | theorem | `Mathlib/Probability/Martingale/OptionalStopping.lean`, line 67 | `thm:optional-stopping` | Mathlib |  |
 | `MeasureTheory.sum_addContent_eq_of_sUnion_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 191 | `thm:content-extension` | Mathlib |  |
 | `MeasureTheory.sum_addContent_le_of_subset` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 284 | `prop:content-properties` | Mathlib |  |
 | `MeasureTheory.summable_norm_of_tsum_eLpNorm_ne_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/InfiniteSum.lean`, line 33 | `thm:completeness-lebesgue-spaces` | Mathlib |  |
@@ -8286,8 +8365,10 @@ group.
 | `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto'` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Egorov.lean`, line 264 | `thm:egorov` | Mathlib |  |
 | `MeasureTheory.tendsto_Lp_finite_of_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/UniformIntegrable.lean`, line 453 | `thm:vitali-convergence` | Mathlib |  |
 | `MeasureTheory.tendsto_Lp_of_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/UnifTight.lean`, line 269 | `thm:vitali-convergence` | Mathlib |  |
+| `MeasureTheory.tendsto_ae_condExp` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 415 | `thm:levy-convergence-theorem` | Mathlib |  |
 | `MeasureTheory.tendsto_atTop_addContent_iUnion_of_addContent_iUnion_eq_tsum` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/AddContent.lean`, line 625 | `thm:countably-additive-contents` | Mathlib |  |
 | `MeasureTheory.tendsto_condExpL1_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean`, line 422 | `thm:convergence-of-conditional-expectations` | Mathlib |  |
+| `MeasureTheory.tendsto_eLpNorm_condExp` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 428 | `thm:levy-convergence-theorem` | Mathlib |  |
 | `MeasureTheory.tendsto_iff_forall_lipschitz_integral_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Portmanteau.lean`, line 683 | `thm:portmanteau` | Mathlib |  |
 | `MeasureTheory.tendsto_integral_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 58 | `prop:bochner-integral-properties`, `thm:dominated-convergence` | Mathlib |  |
 | `MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean`, line 429 | `prop:bochner-integral-properties`, `thm:dominated-convergence` | Mathlib |  |
@@ -8300,6 +8381,7 @@ group.
 | `MeasureTheory.tendsto_of_forall_isCompact_of_isTightMeasureSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Portmanteau.lean`, line 650 | `prop:tight-nets` | Mathlib |  |
 | `MeasureTheory.tendsto_of_forall_isOpen_le_liminf` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Portmanteau.lean`, line 587 | `thm:portmanteau` | Mathlib |  |
 | `MeasureTheory.tendsto_of_integral_tendsto_of_monotone` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 866 | `prop:monotone-sequences-of-integrable-functions` | Mathlib |  |
+| `MeasureTheory.tendsto_of_upcrossings_lt_top` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 137 | `lem:upcrossings-and-limits` | Mathlib |  |
 | `MeasureTheory.tendsto_setIntegral_of_antitone` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 294 | `cor:integration-of-series` | Mathlib |  |
 | `MeasureTheory.tendsto_setIntegral_of_monotone` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 287 | `cor:integration-of-series` | Mathlib |  |
 | `MeasureTheory.tendsto_setToFun_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/SetToL1/DominatedConvergence.lean`, line 108 | `prop:rules-for-operators-from-set-functions` | Mathlib |  |
@@ -8317,6 +8399,9 @@ group.
 | `MeasureTheory.uniformIntegrable_finite` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/UniformIntegrable.lean`, line 702 | `prop:stability-of-uniform-integrability` | Mathlib |  |
 | `MeasureTheory.uniformIntegrable_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/UniformIntegrable.lean`, line 805 | `thm:criteria-for-uniform-integrability` | Mathlib |  |
 | `MeasureTheory.uniformIntegrable_of` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/UniformIntegrable.lean`, line 725 | `thm:criteria-for-uniform-integrability` | Mathlib |  |
+| `MeasureTheory.upcrossings` | Mathlib | def | `Mathlib/Probability/Martingale/Upcrossing.lean`, line 758 | `def:upcrossings` | Mathlib |  |
+| `MeasureTheory.upcrossingsBefore` | Mathlib | def | `Mathlib/Probability/Martingale/Upcrossing.lean`, line 414 | `def:upcrossings` | Mathlib |  |
+| `MeasureTheory.upcrossings_eq_top_of_frequently_lt` | Mathlib | theorem | `Mathlib/Probability/Martingale/Convergence.lean`, line 128 | `lem:upcrossings-and-limits` | Mathlib |  |
 | `MeasureTheory.volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Pi.lean`, line 662 | `def:lebesgue-measure-on-euclidean-space` | Mathlib |  |
 | `MeasureTheory.volume_sum_rpow_lt_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 153 | `cor:volumes-of-balls` | Mathlib |  |
 | `MeasureTheory.withDensity_absolutelyContinuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/WithDensity.lean`, line 159 | `prop:rules-for-densities` | Mathlib |  |
@@ -10439,6 +10524,7 @@ group.
 | `PrincipalSeg.top_eq` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 399 | `prop:well-order-rigidity`, `thm:comparison-well-orders` | Mathlib |  |
 | `PrincipalSeg.trans` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 355 | `thm:comparison-well-orders` | Mathlib |  |
 | `PrincipalSeg.trichotomy` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 564 | `thm:comparison-well-orders` | Mathlib |  |
+| `ProbabilityTheory.BrownianReal.posSemidef_covMatrix` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean`, line 67 | `ex:covariance-functions` | Mathlib |  |
 | `ProbabilityTheory.CondIndep` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 114 | `def:conditional-independence` | Mathlib |  |
 | `ProbabilityTheory.CondIndepFun` | Mathlib | def | `Mathlib/Probability/Independence/Conditional.lean`, line 154 | `def:conditional-independence` | Mathlib |  |
 | `ProbabilityTheory.CondIndepFun.comp` | Mathlib | theorem | `Mathlib/Probability/Independence/Conditional.lean`, line 702 | `prop:rules-for-conditional-independence` | Mathlib |  |
@@ -10448,6 +10534,10 @@ group.
 | `ProbabilityTheory.HasGaussianLaw` | Mathlib | structure | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean`, line 33 | `def:gaussian-measure` | Mathlib |  |
 | `ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean`, line 261 | `thm:independence-of-gaussian-variables` | Mathlib |  |
 | `ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Independence.lean`, line 192 | `thm:independence-of-gaussian-variables` | Mathlib |  |
+| `ProbabilityTheory.HasIndepIncrements` | Mathlib | def | `Mathlib/Probability/Independence/Process/HasIndepIncrements/Basic.lean`, line 60 | `def:independent-increments` | Mathlib |  |
+| `ProbabilityTheory.HasIndepIncrements.indepFun_eval_sub` | Mathlib | lemma | `Mathlib/Probability/Independence/Process/HasIndepIncrements/Basic.lean`, line 106 | `prop:rules-for-independent-increments` | Mathlib |  |
+| `ProbabilityTheory.HasIndepIncrements.isGaussianProcess` | Mathlib | lemma | `Mathlib/Probability/Independence/Process/HasIndepIncrements/IsGaussianProcess.lean`, line 116 | `thm:gaussian-processes-with-independent-increments` | Mathlib |  |
+| `ProbabilityTheory.HasIndepIncrements.isPreBrownianReal_of_hasLaw` | Mathlib | theorem | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 187 | `def:brownian-motion` | Mathlib |  |
 | `ProbabilityTheory.HasLaw` | Mathlib | structure | `Mathlib/Probability/HasLaw.lean`, line 42 | `def:expectation` | Mathlib |  |
 | `ProbabilityTheory.HasLaw.integrable_comp` | Mathlib | lemma | `Mathlib/Probability/HasLaw.lean`, line 165 | `prop:expectation-from-distribution` | Mathlib |  |
 | `ProbabilityTheory.HasLaw.integral_comp` | Mathlib | lemma | `Mathlib/Probability/HasLaw.lean`, line 174 | `prop:expectation-from-distribution` | Mathlib |  |
@@ -10458,6 +10548,7 @@ group.
 | `ProbabilityTheory.HasSubgaussianMGF.const_mul` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 676 | `prop:rules-for-sub-gaussian-variables` | Mathlib |  |
 | `ProbabilityTheory.HasSubgaussianMGF.measure_ge_le` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 695 | `prop:rules-for-sub-gaussian-variables` | Mathlib |  |
 | `ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 771 | `thm:hoeffding-inequality` | Mathlib |  |
+| `ProbabilityTheory.HasSubgaussianMGF.sum_of_hasCondSubgaussianMGF` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 894 | `thm:azuma-hoeffding-inequality` | Mathlib |  |
 | `ProbabilityTheory.IdentDistrib` | Mathlib | structure | `Mathlib/Probability/IdentDistrib.lean`, line 68 | `def:expectation` | Mathlib |  |
 | `ProbabilityTheory.IdentDistrib.comp` | Mathlib | theorem | `Mathlib/Probability/IdentDistrib.lean`, line 106 | `prop:expectation-from-distribution` | Mathlib |  |
 | `ProbabilityTheory.IdentDistrib.integrable_iff` | Mathlib | theorem | `Mathlib/Probability/IdentDistrib.lean`, line 236 | `prop:expectation-from-distribution` | Mathlib |  |
@@ -10473,10 +10564,17 @@ group.
 | `ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map` | Mathlib | theorem | `Mathlib/Probability/Independence/Basic.lean`, line 1120 | `cor:product-of-independent-variables` | Mathlib |  |
 | `ProbabilityTheory.IndepFun.mgf_add` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 296 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
 | `ProbabilityTheory.IndepFun.variance_sum` | Mathlib | theorem | `Mathlib/Probability/Moments/Variance.lean`, line 441 | `thm:variance-of-sums` | Mathlib |  |
+| `ProbabilityTheory.Indistinguishable` | Mathlib | def | `Mathlib/Probability/Process/Indistinguishable.lean`, line 38 | `def:finite-dimensional-distributions` | Mathlib |  |
+| `ProbabilityTheory.Indistinguishable.ae_eq_eval` | Mathlib | lemma | `Mathlib/Probability/Process/Indistinguishable.lean`, line 104 | `prop:comparison-of-processes` | Mathlib |  |
+| `ProbabilityTheory.IsAEKolmogorovProcess` | Mathlib | def | `Mathlib/Probability/Process/Kolmogorov.lean`, line 66 | `def:kolmogorov-condition` | Mathlib |  |
 | `ProbabilityTheory.IsArgminEstimator` | Mathlib | structure | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 113 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
 | `ProbabilityTheory.IsArgminEstimator.avgRisk_eq_lintegral_iInf` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 126 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
 | `ProbabilityTheory.IsArgminEstimator.isBayesEstimator` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 135 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
 | `ProbabilityTheory.IsBayesEstimator` | Mathlib | def | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 105 | `def:decision-problem` | Mathlib |  |
+| `ProbabilityTheory.IsBrownianReal` | Mathlib | structure | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 301 | `def:brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsBrownianReal.neg` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 305 | `prop:symmetries-of-brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsBrownianReal.shift` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 318 | `prop:symmetries-of-brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsBrownianReal.smul` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 311 | `prop:symmetries-of-brownian-motion` | Mathlib |  |
 | `ProbabilityTheory.IsDeterministic` | Mathlib | class | `Mathlib/Probability/Kernel/Deterministic.lean`, line 60 | `thm:deterministic-kernels` | Mathlib |  |
 | `ProbabilityTheory.IsFiniteKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 146 | `def:transition-kernel` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian` | Mathlib | class | `Mathlib/Probability/Distributions/Gaussian/Basic.lean`, line 44 | `def:gaussian-measure` | Mathlib |  |
@@ -10488,7 +10586,25 @@ group.
 | `ProbabilityTheory.IsGaussian.map_rotation_eq_self` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Fernique.lean`, line 251 | `thm:fernique` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.memLp_dual` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Basic.lean`, line 122 | `prop:rules-for-gaussian-measures` | Mathlib |  |
 | `ProbabilityTheory.IsGaussian.memLp_id` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Fernique.lean`, line 185 | `thm:fernique` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess` | Mathlib | structure | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Def.lean`, line 30 | `def:gaussian-process` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.comp_right` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean`, line 140 | `prop:rules-for-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.congr` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean`, line 54 | `prop:rules-for-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.iIndepFun_of_covariance_eq_zero` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Independence.lean`, line 104 | `thm:independence-in-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.indepFun_of_covariance_eq_zero` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Independence.lean`, line 156 | `thm:independence-in-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.isPreBrownianReal_of_covariance` | Mathlib | theorem | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 130 | `prop:brownian-motion-as-gaussian-process` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.of_isGaussianProcess` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean`, line 125 | `prop:rules-for-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsGaussianProcess.smul` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean`, line 155 | `prop:rules-for-gaussian-processes` | Mathlib |  |
+| `ProbabilityTheory.IsKolmogorovProcess` | Mathlib | structure | `Mathlib/Probability/Process/Kolmogorov.lean`, line 58 | `def:kolmogorov-condition` | Mathlib |  |
 | `ProbabilityTheory.IsMarkovKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 138 | `def:transition-kernel` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal` | Mathlib | structure | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 74 | `def:brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.covariance_eval` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 116 | `prop:brownian-motion-as-gaussian-process` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.eval_zero_ae_eq_zero` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 98 | `def:brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.hasIndepIncrements` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 168 | `def:brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.hasLaw_sub` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 104 | `def:brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.indepFun_shift` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 252 | `thm:markov-property-of-brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.integral_eval` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 109 | `prop:brownian-motion-as-gaussian-process` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.inv` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 276 | `prop:symmetries-of-brownian-motion` | Mathlib |  |
+| `ProbabilityTheory.IsPreBrownianReal.isGaussianProcess` | Mathlib | lemma | `Mathlib/Probability/BrownianMotion/Basic.lean`, line 87 | `prop:brownian-motion-as-gaussian-process` | Mathlib |  |
 | `ProbabilityTheory.IsSFiniteKernel` | Mathlib | class | `Mathlib/Probability/Kernel/Defs.lean`, line 338 | `def:transition-kernel` | Mathlib |  |
 | `ProbabilityTheory.IsSetBernoulli` | Mathlib | abbrev | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 167 | `def:random-subset` | Mathlib |  |
 | `ProbabilityTheory.Kernel` | Mathlib | structure | `Mathlib/Probability/Kernel/Defs.lean`, line 54 | `def:transition-kernel` | Mathlib |  |
@@ -10693,6 +10809,8 @@ group.
 | `ProbabilityTheory.lintegral_iInf_posterior_le_bayesRisk` | Mathlib | lemma | `Mathlib/Probability/Decision/BayesEstimator.lean`, line 96 | `thm:bayes-estimators-from-posteriors` | Mathlib |  |
 | `ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun` | Mathlib | theorem | `Mathlib/Probability/Independence/Integration.lean`, line 109 | `thm:expectation-of-independent-product` | Mathlib |  |
 | `ProbabilityTheory.lintegral_paretoPDF_eq_one` | Mathlib | lemma | `Mathlib/Probability/Distributions/Pareto.lean`, line 96 | `def:beta-pareto-cauchy-distributions` | Mathlib |  |
+| `ProbabilityTheory.map_eq_iff_forall_finset_map_restrict_eq` | Mathlib | lemma | `Mathlib/Probability/Process/FiniteDimensionalLaws.lean`, line 63 | `prop:comparison-of-processes` | Mathlib |  |
+| `ProbabilityTheory.map_eq_of_forall_ae_eq` | Mathlib | lemma | `Mathlib/Probability/Process/FiniteDimensionalLaws.lean`, line 101 | `prop:comparison-of-processes` | Mathlib |  |
 | `ProbabilityTheory.map_ncard_setBernoulli_real_singleton` | Mathlib | lemma | `Mathlib/Probability/Distributions/SetBernoulli.lean`, line 127 | `prop:random-subsets-and-graphs` | Mathlib |  |
 | `ProbabilityTheory.meas_ge_le_variance_div_sq` | Mathlib | theorem | `Mathlib/Probability/Moments/Variance.lean`, line 415 | `thm:chebyshev-inequality` | Mathlib |  |
 | `ProbabilityTheory.measurableSet_kernel_integrable` | Mathlib | theorem | `Mathlib/Probability/Kernel/MeasurableIntegral.lean`, line 43 | `lem:integrals-against-a-kernel` | Mathlib |  |
@@ -10700,6 +10818,7 @@ group.
 | `ProbabilityTheory.measure_le_le_exp_mul_mgf` | Mathlib | theorem | `Mathlib/Probability/Moments/Basic.lean`, line 455 | `prop:chernoff-bound` | Mathlib |  |
 | `ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self` | Mathlib | lemma | `Mathlib/Probability/Distributions/Fernique.lean`, line 117 | `thm:fernique` | Mathlib |  |
 | `ProbabilityTheory.measure_limsup_eq_one` | Mathlib | theorem | `Mathlib/Probability/BorelCantelli.lean`, line 69 | `thm:borel-cantelli` | Mathlib |  |
+| `ProbabilityTheory.measure_sum_ge_le_of_hasCondSubgaussianMGF` | Mathlib | lemma | `Mathlib/Probability/Moments/SubGaussian.lean`, line 914 | `thm:azuma-hoeffding-inequality` | Mathlib |  |
 | `ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop` | Mathlib | theorem | `Mathlib/Probability/Independence/ZeroOne.lean`, line 290 | `thm:kolmogorov-zero-one` | Mathlib |  |
 | `ProbabilityTheory.memLp_id_gaussianReal` | Mathlib | lemma | `Mathlib/Probability/Distributions/Gaussian/Real.lean`, line 577 | `prop:rules-for-normal-distributions` | Mathlib |  |
 | `ProbabilityTheory.memLp_of_mem_interior_integrableExpSet` | Mathlib | lemma | `Mathlib/Probability/Moments/IntegrableExpMul.lean`, line 528 | `prop:rules-for-moment-generating-functions` | Mathlib |  |
