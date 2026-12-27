@@ -2,11 +2,11 @@
 
 This area of ModernMath (Page~\ref{sec:modernmath}) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
-conservative, and ergodic maps and the classification of measure-preserving
-actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the topological dynamics of topological
+conservative, and ergodic maps, the ergodic theorems, and the classification of measure-preserving
+actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
-of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, the
-fixed points and periodic points of maps. Permanent tags assigned in this area
+of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
+semiflows and the fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -18,11 +18,17 @@ them, their invariant measures, and the first examples. It continues with
 conservative maps and the Poincar\'e recurrence theorem
 (Page~\ref{sec:conservative-maps-recurrence}), by which almost every point of a set
 returns to it infinitely often if the measure is finite, and with ergodic maps
-(Page~\ref{sec:ergodic-maps}), whose invariant sets are null or conull. It also
+(Page~\ref{sec:ergodic-maps}), whose invariant sets are null or conull. Then it turns to
+the averages of a function along the orbits: Birkhoff sums and the maximal ergodic theorem
+(Page~\ref{sec:birkhoff-sums}), the mean ergodic theorem for the operator that composes a function
+with the map (Page~\ref{sec:koopman-operator-mean-ergodic-theorem}), and the convergence at almost every
+point, Birkhoff's pointwise ergodic theorem (Page~\ref{sec:pointwise-ergodic-theorem}). It also
 treats the classification of measure-preserving actions
 (Page~\ref{sec:measure-preserving-classification}) up to conjugacy and orbit
-equivalence, measured by Borel reducibility. \emph{37Bxx Topological dynamics} introduces
-flows (Page~\ref{sec:flows}), minimal flows (Page~\ref{sec:minimal}),
+equivalence, measured by Borel reducibility. \emph{37Bxx Topological dynamics} begins with
+the omega-limit sets of maps and flows (Page~\ref{sec:omega-limit-sets}), which describe where the orbits
+go in the long run. It introduces
+the flows of topological groups on compact spaces (Page~\ref{sec:flows}), minimal flows (Page~\ref{sec:minimal}),
 the greatest ambit (Page~\ref{sec:ambit}), the universal minimal flow (Page~\ref{sec:umf}),
 extremely amenable groups (Page~\ref{sec:ea}), whose universal minimal flow is a point,
 and Veech's theorem (Page~\ref{sec:veech}) for locally compact groups. It turns to
@@ -53,8 +59,9 @@ Three more pages treat the fixed points of elements of finite order in flows, wi
 compact space (Page~\ref{sec:torsion-fixed-points}), minimal flows with meagre orbits and what they say on the
 universal minimal flow (Page~\ref{sec:meagre-orbits}), and topological and Bohr recurrence of sets of integers
 (Page~\ref{sec:bohr-recurrence}).
-\emph{37Cxx Smooth dynamical systems: general theory} treats the
-fixed points and periodic points of maps of sets
+\emph{37Cxx Smooth dynamical systems: general theory} treats flows and semiflows
+on topological spaces (Page~\ref{sec:flows-and-semiflows}), their orbits, invariant sets, and
+semiconjugacies, and the fixed points and periodic points of maps of sets
 (Page~\ref{sec:periodic-points}).
 
 Many of the groups studied here are Polish groups, the subject of pages of
@@ -76,8 +83,11 @@ and the theorems of Borsuk--Ulam type (Page~\ref{sec:borsuk-ulam}) in the area A
 (Page~\ref{sec:about-algebraic-topology}).
 
 \paragraph{Conventions.} Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy and on fixed points and periodic
-points, which say so. Measures, measurable maps, and the words almost everywhere are
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+on fixed points and periodic points, which say so. A flow is a continuous action of a topological
+group on a compact space (Definition~\ref{def:flow}); on the pages about flows and semiflows and about
+omega-limit sets it is, more generally, a continuous action of a topological monoid of times
+on a topological space (Definition~\ref{def:topological-flow}). Measures, measurable maps, and the words almost everywhere are
 those of the area Measure and integration (Page~\ref{sec:about-measure-and-integration});
 the pages on single maps fix the rest of their notation on
 Page~\ref{sec:measure-preserving-maps}. Actions
@@ -104,7 +114,9 @@ a metrizable universal minimal flow of a Polish group has a comeagre orbit \cite
 Ergodic theory grew out of mechanics as well. Poincar\'e proved the recurrence theorem in 1890, for
 solutions of differential equations that preserve a volume \cite[\S~8, pp.~69--73]{Poincare1890TroisCorps}, and
 Birkhoff and Smith introduced ergodic transformations in 1928, under the name metrically transitive
-\cite[p.~365]{BirkhoffSmith1928}. Halmos asked in 1956 when two measure-preserving transformations are conjugate
+\cite[p.~365]{BirkhoffSmith1928}. In 1931 von Neumann proved the mean ergodic theorem
+\cite{vonNeumann1932Ergodic}, and Birkhoff, shortly afterwards, the pointwise ergodic theorem
+\cite{Birkhoff1931}. Halmos asked in 1956 when two measure-preserving transformations are conjugate
 \cite{Halmos1956}. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic transformations is not Borel
 \cite{ForemanRudolphWeiss2011}. The coarser relation of orbit equivalence was introduced by Dye in
 1959 \cite{Dye1959}. Topological entropy was defined in 1965 by Adler, Konheim, and McAndrew

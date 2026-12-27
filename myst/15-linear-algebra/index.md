@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, and volume forms."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
@@ -19,11 +19,14 @@ rings](#sec-determinants); [dual spaces and transposes](#sec-algebraic-dual-spac
 linear maps and the rank](#sec-matrices-of-linear-maps); [Gaussian elimination and systems of linear
 equations](#sec-gaussian-elimination); [block matrices and Schur
 complements](#sec-schur-complements); [eigenvalues, the characteristic polynomial, and the minimal
-polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
+polynomial](#sec-eigenvalues); [Gershgorin's circle theorem and diagonally dominant
+matrices](#sec-gershgorin-circle-theorem); [Hessenberg matrices and determinants without
+divisions](#sec-hessenberg-matrices-and-division-free-determinants); [diagonalisable and semisimple endomorphisms and the
 Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
 and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
 this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
-products of algebras](#sec-tensor-products-of-algebras); [direct limits and products of tensor products and
+products of algebras](#sec-tensor-products-of-algebras); [Kronecker products and Hadamard products
+of matrices](#sec-kronecker-products); [direct limits and products of tensor products and
 the vanishing of tensors](#sec-vanishing-of-tensors); [linearly disjoint submodules and
 fields](#sec-linearly-disjoint-submodules); [tensor products of finite families of modules, with
 multilinear maps](#sec-tensor-products-of-families); [tensor algebras and symmetric
@@ -33,6 +36,12 @@ determinants](#sec-exterior-algebra); [products of alternating
 maps](#sec-products-of-alternating-maps); [rays and orientations](#sec-rays-and-orientations);
 [volume forms and the Hodge star](#sec-volume-forms-and-the-hodge-star); and [the Clifford algebras of quadratic
 forms](#sec-clifford-algebras).
+
+*15Bxx Special matrices* treats [Hermitian and positive definite
+matrices](#sec-positive-definite-matrices); [permutation matrices, stochastic matrices, and
+permanents](#sec-stochastic-matrices); [circulant matrices and Hadamard
+matrices](#sec-circulant-and-hadamard-matrices); and [totally unimodular and totally nonnegative
+matrices](#sec-totally-unimodular-matrices).
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).
