@@ -435,17 +435,19 @@ prop:minimal-polynomial-endomorphism:
       polynomial divides a power of the minimal polynomial is not among these
       declarations.
     checked: 2026-12-25
-  - decl: LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero
+  - decl: [LinearMap.charpoly_dvd_charpoly_aeval_comp,
+      LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      Every zero of the characteristic polynomial, in any extension field of K,
-      is a zero of the minimal polynomial. So the two polynomials have the same
-      irreducible factors, as stated in part (2). That the characteristic
-      polynomial divides the n-th power of the minimal polynomial was not found
-      in the two libraries. It follows, because the multiplicity of an
-      irreducible factor in the characteristic polynomial is at most n.
-    checked: 2026-12-25
+      The first declaration says that for every polynomial q the characteristic
+      polynomial of f divides χ(q), where χ is the characteristic polynomial of
+      q(f). For q = μ_f we have q(f) = 0 and χ = tⁿ, so the characteristic
+      polynomial of f divides the n-th power of μ_f, as in (2). It holds for free
+      modules of finite rank over a commutative ring. The second declaration says
+      that every zero of the characteristic polynomial, in any extension field of K,
+      is a zero of the minimal polynomial.
+    checked: 2026-12-27
 
 thm:eigenvalues-as-zeros:
   - decl: [Module.End.hasEigenvalue_iff_mem_spectrum,
@@ -533,18 +535,21 @@ prop:kernels-of-coprime-polynomials:
       these declarations.
     checked: 2026-12-25
   - decl: [Module.End.isCompl_ker_aeval_of_isCoprime,
-      Module.End.range_aeval_mul_eq_ker_aeval]
+      Module.End.range_aeval_mul_eq_ker_aeval,
+      Module.End.mapsTo_genEigenspace_aeval_of_comm]
     source: tauceti
     match: partial
     note: >-
-      Two coprime polynomials A and B with (AB)(f) = 0, over a commutative ring:
-      the kernels of A(f) and B(f) are complements of each other, and if uA + vB
-      = 1, then the image of (vB)(f) is the kernel of A(f). So (vB)(f) is the
-      projection onto the kernel of A(f), and vB is the polynomial e₁ of the
-      page for k = 2. The projections for more factors, and the stability of the
-      kernels under every endomorphism that commutes with f, are not among these
-      declarations.
-    checked: 2026-12-25
+      The first two declarations are about two coprime polynomials A and B with
+      (AB)(f) = 0, over a commutative ring: the kernels of A(f) and B(f) are
+      complements of each other, and if uA + vB = 1, then the image of (vB)(f) is
+      the kernel of A(f). So (vB)(f) is the projection onto the kernel of A(f), and
+      vB is the polynomial e₁ of the page for k = 2. The last declaration says that
+      an endomorphism that commutes with f maps the generalised eigenspaces of p(f)
+      to themselves, for every polynomial p. The eigenspace for 0 is the kernel of
+      p(f), so this gives the stability of the kernels. The projections for more
+      factors are not among these declarations.
+    checked: 2026-12-27
 
 def:generalised-eigenspace:
   - decl: [Module.End.maxGenEigenspace, Module.End.mem_maxGenEigenspace]
@@ -572,17 +577,21 @@ prop:generalised-eigenspaces:
 thm:triangularisable-endomorphisms:
   - decl: [Module.End.iSup_maxGenEigenspace_eq_top,
       Module.End.independent_maxGenEigenspace,
-      Module.End.genEigenspace_restrict_eq_top]
+      Module.End.genEigenspace_restrict_eq_top,
+      LinearMap.finrank_maxGenEigenspace_eq]
     match: partial
     note: >-
       Mathlib expresses the notion by condition (4). A definition for a single
-      endomorphism was not found in Mathlib; the class
-      LieModule.IsTriangularizable is condition (4) for every element of a Lie
-      algebra that acts on the space. The declarations say that (4) holds over
-      an algebraically closed field, that the sum is direct, and that (4) passes
-      to stable subspaces. The equivalences and the statement on V/U are not
-      among them.
-    checked: 2026-12-25
+      endomorphism was not found in Mathlib; the class LieModule.IsTriangularizable
+      is condition (4) for every element of a Lie algebra that acts on the space.
+      The first three declarations say that (4) holds over an algebraically closed
+      field, that the sum is direct, and that (4) passes to stable subspaces. By the
+      last one, the dimension of the generalised eigenspace for λ is the
+      multiplicity of λ as a zero of the characteristic polynomial. Under (2) these
+      numbers have the sum dim V, and since the sum of the spaces is direct, (2)
+      implies (4). The equivalences and the statement on V/U are not among the
+      declarations.
+    checked: 2026-12-27
   - decl: [LinearMap.exists_basis_toMatrix_isUpperTriangular,
       Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag,
       LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero,
@@ -593,15 +602,15 @@ thm:triangularisable-endomorphisms:
       The first two declarations are the equivalence of (1) and (2): if the
       characteristic polynomial splits, then there is a basis with an upper
       triangular matrix, and conversely an upper triangular matrix gives the
-      factorisation, over any commutative ring. By the third one, every zero of
-      the characteristic polynomial is a zero of the minimal polynomial, so (3)
-      implies (2). The last one says that under (4) the minimal polynomial
-      divides a power of the product of the t − μ for the eigenvalues μ, which
-      gives (3). That (2) or (3) implies (4), and that V/U inherits the
-      property, are not among these declarations. The second fact follows from
-      (2) and the product formula
+      factorisation, over any commutative ring. By the third one, every zero of the
+      characteristic polynomial is a zero of the minimal polynomial, so (3) implies
+      (2). The last one says that under (4) the minimal polynomial divides a power
+      of the product of the t − μ for the eigenvalues μ, which gives (3). That (2)
+      implies (4), and that V/U inherits the property, are not among these
+      declarations. The first fact follows from the dimensions in Mathlib (above),
+      and the second one from (2) and the product formula
       LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ.
-    checked: 2026-12-25
+    checked: 2026-12-27
 
 thm:diagonalisable-endomorphisms:
   - decl: [Matrix.iSup_eigenspace_toLin_diagonal_eq_top,
@@ -728,18 +737,32 @@ thm:jordan-chevalley-decomposition:
 
 prop:decomposition-triangularisable:
   - decl: [Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow,
-      Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil]
+      Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil,
+      LinearMap.finrank_maxGenEigenspace_eq]
     match: partial
     note: >-
       Over any field, if the minimal polynomial divides a power of a separable
-      polynomial, here of the product of the t − λ for the eigenvalues λ, then f
-      is the sum of a semisimple and a nilpotent polynomial in f. By the second
+      polynomial, here of the product of the t − λ for the eigenvalues λ, then f is
+      the sum of a semisimple and a nilpotent polynomial in f. By the second
       declaration, a semisimple g that commutes with f and for which f − g is
-      nilpotent is the multiplication by λ on the generalised eigenspace for λ;
-      so g = d. That a diagonalisable endomorphism is semisimple, and that the
-      characteristic polynomials of f and d are equal, is not among these
-      declarations.
-    checked: 2026-12-25
+      nilpotent is the multiplication by λ on the generalised eigenspace for λ; so g
+      = d. By the last one, the dimension of the generalised eigenspace for λ is the
+      multiplicity of λ as a zero of the characteristic polynomial. That a
+      diagonalisable endomorphism is semisimple is not among these declarations.
+    checked: 2026-12-27
+  - decl: [TauCeti.isSemisimple_of_iSup_eigenspace_eq_top,
+      Module.End.IsFinitelySemisimple.rootMultiplicity_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      An endomorphism is semisimple if its eigenspaces span the space. So the
+      uniqueness in Mathlib (above) applies to every diagonalisable d₁. By the
+      second declaration, the multiplicity of λ as a zero of the characteristic
+      polynomial of a semisimple endomorphism is the dimension of the eigenspace for
+      λ. The eigenspace of d for λ is the generalised eigenspace of f for λ, so d
+      and f have the same zeros with the same multiplicities, and their
+      characteristic polynomials are equal. This equality is not stated.
+    checked: 2026-12-27
 
 # 05-bilinear-forms
 
@@ -3722,4 +3745,1012 @@ ex:hodge-star-of-minkowski-space:
       values of the star on the six products of two vectors of an orthonormal basis, its
       square, the expansion of an element a with ⋆a = a in the first list, and the
       dimension 3 of both spaces. Items (1) to (4), on Minkowski space, were not found.
+    checked: 2026-12-27
+
+def:kronecker-product:
+  - decl: [Matrix.kronecker, Matrix.kronecker_apply]
+    match: definition
+    note: >-
+      The same product of entries, for index types of any size and entries in
+      any type with a multiplication. The page has finite sets of indices and
+      entries in a ring.
+    checked: 2026-12-27
+
+prop:properties-of-kronecker-products:
+  - decl: [Matrix.add_kronecker, Matrix.kronecker_add, Matrix.smul_kronecker,
+      Matrix.kronecker_smul, "Matrix.kronecker_assoc'",
+      Matrix.kroneckerMap_transpose, Matrix.conjTranspose_kronecker,
+      Matrix.one_kronecker_one, Matrix.mul_kronecker_mul,
+      Matrix.GeneralLinearGroup.kronecker, Matrix.inv_kronecker]
+    match: partial
+    note: >-
+      The first four declarations are the sums and the outer scalars in (1),
+      the next one is (2), the next two are (3), and the others are (5) and
+      (6), with the rule for mixed products over commutative semirings and the
+      inverse over commutative rings. Matrix.conjTranspose_kronecker
+      needs only a commutative multiplication with a star operation that
+      reverses products, and Matrix.kroneckerMap_transpose holds for any
+      function of two variables. Without commutativity Mathlib has
+      Matrix.conjTranspose_kronecker', with the factors exchanged. Not in the list are the
+      rule for the inner scalar in (1), the exchange of the factors in (4), the rule for
+      mixed products under the condition that the entries of B and C commute, and the
+      inverse over a noncommutative ring.
+    checked: 2026-12-27
+
+thm:determinant-and-rank-of-kronecker-products:
+  - decl: [Matrix.det_kronecker, Matrix.IsUnit.kronecker]
+    match: partial
+    note: >-
+      The first declaration is the formula in (1), with the same exponents. The
+      second one is one direction of the second statement in (1): if A and B
+      are invertible, then so is their Kronecker product. The other direction
+      is missing, and so are (2) and (3), for which see the next entries.
+    checked: 2026-12-27
+  - decl: [TensorProduct.map_injective_of_flat_flat, TensorProduct.map_surjective]
+    match: partial
+    note: >-
+      One direction of (2), in the language of modules: the tensor product of
+      two injective linear maps is injective if the target of the first map and
+      the source of the second one are flat, and the tensor product of two
+      surjective linear maps is surjective. By Proposition
+      prop:kronecker-product the Kronecker product is the matrix of the tensor
+      product of the maps. The other direction is missing.
+    checked: 2026-12-27
+  - decl: Submodule.finrank_map₂_tensorProductMk
+    source: tauceti
+    match: partial
+    note: >-
+      This gives (3) in the language of modules. Over an integral domain, the
+      submodule spanned by the pure tensors of two free submodules P and Q has
+      the finrank finrank P * finrank Q. For the images P and Q of two linear
+      maps over a field, TensorProduct.range_map of Mathlib says that this
+      submodule is the image of the tensor product of the maps. The form for
+      the ranks of matrices is missing.
+    checked: 2026-12-27
+  - decl: LinearMap.det_tensorProductMap
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (1) for the tensor product of two endomorphisms of finitely
+      generated free modules over a commutative ring. By Proposition
+      prop:kronecker-product its matrix is the Kronecker product.
+    checked: 2026-12-27
+
+thm:eigenvalues-of-kronecker-products:
+  - decl: [Matrix.charpoly_kronecker_of_splits, Matrix.IsUpperTriangular.kronecker,
+      Matrix.charpoly_kronecker_of_isUpperTriangular, Matrix.map_charpoly_kronecker,
+      Matrix.charpoly_kronecker_eq_companion]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the characteristic polynomial of the Kronecker
+      product over a field over which the two characteristic polynomials split,
+      with the multisets of their roots. The next two are the step on upper
+      triangular matrices and the lexicographic order, over a commutative ring
+      in the case of the characteristic polynomial. The fourth one starts with
+      matrices over a commutative ring and a homomorphism to a field over which
+      the polynomials split. By the last one the characteristic polynomial of
+      the Kronecker product depends only on those of the factors, over every
+      commutative ring. The Kronecker sum and the matrices
+      φ(A, B) for other polynomials φ are missing.
+    checked: 2026-12-27
+  - decl: LinearMap.charpoly_tensorProduct_of_splits
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration above for the tensor product of two endomorphisms of
+      vector spaces of finite dimension.
+    checked: 2026-12-27
+
+prop:vectorisation-of-matrix-equations:
+  - decl: [Matrix.vec, Matrix.vec_bijective, Matrix.vec_add, Matrix.vec_smul,
+      Matrix.vec_mul_eq_mulVec, Matrix.kronecker_mulVec_vec,
+      Matrix.kronecker_mulVec_vec_of_commute]
+    match: partial
+    note: >-
+      Matrix.vec has the convention of the page: the entry of X in the row j
+      and the column k has the index (k, j), so the columns are put one below
+      the other. The next three declarations are (1), the fifth is (2) over any
+      semiring, and the sixth is the formula in (3), written with the transpose
+      on the other side. The last one is the same formula over any semiring if
+      the entries of B are central. The statement on a sum of products
+      A_s X B_s follows from it with Matrix.vec_inj and Matrix.vec_sum and is
+      not a declaration.
+    checked: 2026-12-27
+
+thm:solvability-of-sylvester-equation:
+  - decl: [Matrix.existsUnique_mul_sub_mul_eq_of_isCoprime,
+      Matrix.isUnit_mulLeft_sub_mulRight_of_isCoprime,
+      Matrix.existsUnique_mul_sub_mul_eq_of_isAlgClosed,
+      TauCeti.existsUnique_mul_sub_mul_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (2) for matrices A and B of the same size. It
+      writes the equation as Y Λ − Λ X = Z, so its Y is the matrix A of the page
+      and its X is the matrix B. The second one says that the map is invertible,
+      and the third one has the condition that there is no common zero, over an
+      algebraically closed field. The last one is the statement for elements of
+      an algebra over a commutative ring with p(x) = 0 and p(y) invertible for a
+      polynomial p. Matrices of different sizes are missing.
+    checked: 2026-12-27
+  - decl: [Matrix.sylvesterMap, Matrix.bijective_sylvesterMap_iff,
+      Matrix.spectrum_sylvesterMap, Matrix.disjoint_spectrum_of_bijective_sylvesterMap,
+      Matrix.image2_sub_subset_spectrum_sylvesterMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The map X ↦ AX − XB for rectangular X. Over an algebraically closed field
+      it is bijective if and only if the spectra of A and B are disjoint, which
+      is (3) over such a field, and its spectrum is the set of the differences
+      of the eigenvalues. The last two declarations are one direction of these
+      two statements over any field, for eigenvalues in this field. Missing are the matrix
+      of the map, its characteristic polynomial and its determinant in (1), and (3) over a
+      field that is not algebraically closed.
+    checked: 2026-12-27
+
+def:hadamard-product:
+  - decl: [Matrix.hadamard, Matrix.hadamard_apply]
+    match: definition
+    note: >-
+      The same product of entries, for index types of any size and entries in
+      any type with a multiplication.
+    checked: 2026-12-27
+
+prop:properties-of-hadamard-products:
+  - decl: [Matrix.hadamard_assoc, Matrix.hadamard_add, Matrix.add_hadamard,
+      Matrix.hadamard_of_one, Matrix.of_one_hadamard, Matrix.hadamard_comm,
+      Matrix.transpose_hadamard, Matrix.hadamard_kronecker_hadamard,
+      Matrix.dotProduct_vecMul_hadamard, Matrix.sum_hadamard_eq]
+    match: partial
+    note: >-
+      The first seven declarations are the laws in (1), the next one is (4) for
+      commutative semigroups, and the last two are (5), where the sum of the
+      diagonal entries is called the trace over every semiring. Missing are
+      the inequality (3) and (4) under the condition that the entries of B and C
+      commute. For (2) see the next entry.
+    checked: 2026-12-27
+  - decl: [Matrix.dotProduct_hadamard_mulVec_eq_kronecker,
+      Matrix.star_dotProduct_hadamard_mulVec_eq_kronecker]
+    match: partial
+    note: >-
+      This is (2) as an identity of bilinear forms, over every semiring. The
+      column vec(diagonal x) is E_I x, so the first declaration is the formula
+      A ∘ B = E_Iᵀ(A ⊗ B)E_J multiplied by xᵀ from the left and by a column from
+      the right. The second one has the star of x in place of x. The entrywise
+      form, that A ∘ B is a submatrix of A ⊗ B, is not a declaration.
+    checked: 2026-12-27
+  - decl: Matrix.rank_hadamard_le
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality (3), for matrices over a field with finitely many
+      columns and any set of rows. The proof factors the two matrices and does
+      not use the Kronecker product.
+    checked: 2026-12-27
+
+thm:strictly-diagonally-dominant-matrices:
+  - decl: [det_ne_zero_of_sum_row_lt_diag, det_ne_zero_of_sum_col_lt_diag]
+    match: partial
+    note: >-
+      Statement (1), for the rows and for the columns, over a normed field and with
+      any finite type of indices. The conclusion is that the determinant is not zero.
+      Statement (2) was not found.
+    checked: 2026-12-27
+  - decl: Valuation.map_mulVec_of_forall_lt_diag
+    source: tauceti
+    match: related
+    note: >-
+      For a valuation on a ring and a matrix with the condition of (2) on
+      the rows, the value of Ax at a coordinate where x has its largest value is the
+      product of the values of the diagonal entry and of that coordinate. So Ax = 0
+      only for x = 0 over a field, which gives that the determinant in (2) is not
+      zero. The value of the determinant and the condition on the columns are not
+      there.
+    checked: 2026-12-27
+
+thm:weakly-diagonally-dominant-matrices:
+  - decl: [Matrix.IsIrreduciblyDiagDominant, Matrix.det_ne_zero_of_isIrreduciblyDiagDominant]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (2), over a normed field. The first declaration is the assumption on
+      the matrix. It uses Matrix.IsIrreducible of Mathlib for the matrix of the
+      absolute values, which demands paths of positive length and is equivalent to the
+      condition on the sets I if there are at least two indices. For one index the
+      strict inequality says that the entry is not zero, and the conditions agree
+      again. Statement (1), with chains of indices, was not found.
+    checked: 2026-12-27
+
+thm:gershgorin-circle-theorem:
+  - decl: eigenvalue_mem_ball
+    match: partial
+    note: >-
+      Statement (1) for one index: every eigenvalue in the field of a matrix over a
+      normed field lies in the closed ball of at least one row. The number of the
+      indices, statement (2) for the columns, statement (3) for scaled matrices, and
+      statement (4) with maxima were not found.
+    checked: 2026-12-27
+  - decl: [Matrix.spectrum_subset_brauerSet, Matrix.brauerSet_subset_iUnion_closedBall]
+    source: tauceti
+    match: related
+    note: >-
+      A sharper set for the rows of a matrix with at least two indices. Every
+      eigenvalue satisfies the product of the inequalities for two different indices,
+      and the set of these points is contained in the union of the discs.
+    checked: 2026-12-27
+
+thm:eigenvalues-in-separated-gershgorin-discs:
+  - decl: [Polynomial.Monic.exists_rel_roots_norm_sub_lt,
+      Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity]
+    source: tauceti
+    match: related
+    note: >-
+      The continuity of the zeros of a monic polynomial, counted with their
+      multiplicities, over an algebraically closed normed field in which closed balls
+      are compact. This is the main step in the proof of (1), where the page uses
+      sequences. The theorem on the number of the eigenvalues was not found.
+    checked: 2026-12-27
+
+ex:gershgorin-discs:
+  - decl: CartanMatrix.A_det
+    source: tauceti
+    match: partial
+    note: >-
+      The determinant n + 1 in (3), for the matrix with integer entries and for all
+      n ≥ 0. The other statements of the example were not found.
+    checked: 2026-12-27
+
+thm:nonpositive-entries-off-the-diagonal:
+  - decl: [Matrix.det_ne_zero_of_sum_row_pos, Matrix.det_ne_zero_of_sum_col_pos]
+    match: partial
+    note: >-
+      A part of (1), over the same rings: if all entries off the diagonal are negative
+      and all sums of rows, or all sums of columns, are positive, then the determinant
+      is not zero. The page allows entries 0 off the diagonal and gives a lower bound
+      for the determinant. Statements (2) and (3) were not found.
+    checked: 2026-12-27
+  - decl: Matrix.IsLowerTriangular.inv_apply_nonneg
+    source: tauceti
+    match: related
+    note: >-
+      Over the same rings, the conclusion of (3) for lower triangular matrices with a
+      nonnegative diagonal and entries ≤ 0 off the diagonal, without a condition on the
+      sums. If the determinant is not a unit, the inverse is 0 in Mathlib.
+    checked: 2026-12-27
+
+def:hessenberg-matrix:
+  - decl: [Matrix.IsUpperHessenberg, Matrix.isUpperHessenberg_fin_iff]
+    match: definition
+    note: >-
+      Upper Hessenberg matrices, for a set of indices with a preorder and a successor
+      function. The second declaration is the condition for the indices 0, ..., n-1.
+      Lower Hessenberg matrices are not defined.
+    checked: 2026-12-27
+
+thm:hessenberg-form-and-characteristic-polynomial:
+  - decl: [Mathlib.Tactic.Hessenberg.charpoly_eq_hessCharpoly,
+      Mathlib.Tactic.Hessenberg.hessP_zero, Mathlib.Tactic.Hessenberg.hessP_succ,
+      Matrix.charpoly_eq_of_mul_eq_mul, Matrix.C_det_mul_charpoly_of_mul_eq_mul,
+      Matrix.Hessenberg.Similarity.charpoly_eq]
+    match: partial
+    note: >-
+      The first three declarations are (1), except that the polynomials before the last
+      one are not identified with the characteristic polynomials of the submatrices by
+      a public statement. The matrix is stored in an array, and its indices begin with
+      0. The fourth one is (2) over an integral domain, and the fifth one is the equation
+      of the proof of (2), over every commutative ring and before det P is cancelled. The
+      last one is the last sentence of (3), over an integral domain and with any diagonal
+      entries different from 0 in L. That σ, L, and H exist for every matrix over a field
+      was not found.
+    checked: 2026-12-27
+
+thm:bird-algorithm:
+  - decl: [BirdDet.det_eq_birdDet, BirdDet.birdDet, BirdDet.stepEntry]
+    match: partial
+    note: >-
+      The formula for the determinant in (2). The matrix is stored in an array, its
+      indices begin with 0, and the recursion from one matrix F to the next is written
+      out for the single entries. The formula (1) for the entries is not a public
+      statement. The characteristic polynomial, the zero rows, and the number of
+      operations were not found.
+    checked: 2026-12-27
+
+def:hermitian-matrix:
+  - decl: [Matrix.conjTranspose, Matrix.IsHermitian, Matrix.IsHermitian.ext_iff,
+      Matrix.isHermitian_iff_isSymm]
+    match: definition
+    note: >-
+      The conjugate transpose, and the same condition, that it is equal to A, for
+      an index type of any size and entries in any type with an operation star. The page
+      has finite sets of indices and entries in a ring with an involution. The
+      last declaration says that for the trivial involution Hermitian means
+      symmetric.
+    checked: 2026-12-27
+
+prop:rules-for-hermitian-matrices:
+  - decl: [Matrix.conjTranspose_add, Matrix.conjTranspose_mul,
+      Matrix.conjTranspose_conjTranspose, Matrix.IsHermitian.add,
+      Matrix.IsHermitian.neg, Matrix.isHermitian_one, Matrix.IsHermitian.smul,
+      Matrix.IsHermitian.commute_iff, Matrix.isHermitian_conjTranspose_mul_mul,
+      Matrix.isHermitian_conjTranspose_mul_self,
+      Matrix.isHermitian_mul_conjTranspose_self, Matrix.IsHermitian.submatrix,
+      Matrix.IsHermitian.inv, Matrix.det_conjTranspose]
+    match: partial
+    note: >-
+      In this order: (1), (2), (3), and (4). The products are treated over
+      semirings with an involution. Matrix.IsHermitian.smul has scalars from
+      another type with an operation star; so an element of a noncommutative ring
+      that commutes only with the entries of A is not covered. The inverse is
+      treated for commutative rings. The last declaration gives the rule for the
+      determinant when A is Hermitian. Not in this list are the inverse over a
+      noncommutative ring, (5), and (6).
+    checked: 2026-12-27
+  - decl: [Matrix.isSymmetric_toEuclideanLin_iff,
+      Matrix.IsHermitian.im_star_dotProduct_mulVec_self,
+      LinearMap.isSymmetric_iff_inner_map_self_real,
+      Matrix.IsHermitian.spectral_theorem,
+      Matrix.IsHermitian.det_eq_prod_eigenvalues,
+      Matrix.IsHermitian.rank_eq_card_non_zero_eigs]
+    match: partial
+    note: >-
+      The first three declarations give the first statement in (5): the linear map
+      of a matrix is symmetric if and only if the matrix is Hermitian; the numbers
+      in (5) are real for a Hermitian matrix; and a linear map of a complex inner
+      product space is symmetric if and only if the inner products of x and its
+      image are real. The other declarations are (6): A is
+      unitarily equivalent to the diagonal matrix of its eigenvalues, with the
+      determinant and the rank. The formula with the symmetric part of a real
+      matrix is missing.
+    checked: 2026-12-27
+
+def:positive-definite-matrix:
+  - decl: [Matrix.PosSemidef, Matrix.PosDef, Matrix.posSemidef_iff_dotProduct_mulVec,
+      Matrix.posDef_iff_dotProduct_mulVec]
+    match: definition
+    note: >-
+      Both notions contain the condition that the matrix is Hermitian. Mathlib
+      has entries in a ring with an involution and a partial order and an index
+      type of any size, and the inequality is stated for vectors with finitely
+      many entries different from 0. The last two declarations give the form of
+      the page for finite index types. For real and complex matrices the order
+      is that in which z is nonnegative if it is real and nonnegative.
+    checked: 2026-12-27
+
+prop:rules-for-positive-semidefinite-matrices:
+  - decl: [Matrix.PosSemidef.add, Matrix.PosSemidef.smul, Matrix.PosDef.add_posSemidef,
+      Matrix.PosDef.smul, Matrix.PosSemidef.conjTranspose_mul_mul_same,
+      Matrix.PosDef.conjTranspose_mul_mul_same, Matrix.posSemidef_conjTranspose_mul_self,
+      Matrix.PosDef.conjTranspose_mul_self, Matrix.PosSemidef.submatrix,
+      Matrix.PosDef.submatrix, Matrix.PosSemidef.diag_nonneg, Matrix.PosDef.diag_pos,
+      Matrix.PosDef.star_dotProduct_mulVec_mul_le,
+      Matrix.PosSemidef.dotProduct_mulVec_zero_iff, Matrix.PosSemidef.posDef_iff_isUnit,
+      Matrix.PosDef.inv]
+    match: partial
+    note: >-
+      The first four declarations are (1), the next six are (2), the next two are
+      (3), then follow the inequality in (4) for a positive definite matrix over a
+      commutative ordered ring, (5), and the first two statements in (6). Most of
+      them hold over a ring with an involution and a partial order. The
+      inequality with the inverse in (6) is the inequality in (4) for the
+      vectors x and the product of the inverse with y; it is not stated in this
+      form. Missing are the converse in (2), that the columns of C are linearly
+      independent if the product is positive definite, the inequality in (4) for
+      semidefinite matrices, the case of equality in (6), and (7). The converse in
+      (2) and a part of (7) are in Tau Ceti.
+    checked: 2026-12-27
+  - decl: [Matrix.PosDef.mul_mul_conjTranspose_same_iff_vecMul_injective,
+      Matrix.PosSemidef.normSq_le, Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_left,
+      Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_right, Matrix.PosDef.map_ofReal,
+      Matrix.PosDef.map_re, Matrix.PosSemidef.map_re]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the statement on positive definite A in (2), in
+      both directions, for the product with the conjugate transpose on the right
+      and matrices over a field. The next three are the inequality for the entries
+      in (4) and the statement on a diagonal entry 0. The last three are from (7):
+      a real positive definite matrix is positive definite as a complex matrix, and
+      the real part of a complex positive definite or positive semidefinite matrix
+      is so. Missing are the inequality for vectors for semidefinite matrices, the
+      case of equality in (6), and in (7) that a real positive semidefinite matrix
+      is positive semidefinite as a complex matrix.
+    checked: 2026-12-27
+
+thm:characterisations-of-positive-semidefinite-matrices:
+  - decl: [Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg,
+      Matrix.posSemidef_iff_eq_sum_vecMulVec, Matrix.posSemidef_gram,
+      Matrix.posSemidef_conjTranspose_mul_self, Matrix.nonneg_iff_posSemidef,
+      CStarAlgebra.nonneg_iff_eq_star_mul_self]
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (1) and (2) and of (1)
+      and (5), for real and complex matrices. The next two say that (4) and (3)
+      imply (1). The entry of the Gram matrix in the row i and the column j is
+      written with v_i before v_j, because the inner product is conjugate linear
+      in the first variable; it is the same number. The last two declarations
+      together are the equivalence of (1) and (3) for square B: positive
+      semidefinite means nonnegative in the order of matrices, and the second one
+      is for a class of algebras that contains the matrices. The step from (1) to
+      (4), the condition on the number of rows, and the least number of terms in
+      (5) are missing.
+    checked: 2026-12-27
+  - decl: [Matrix.posSemidef_iff_eq_conjTranspose_mul_self,
+      Matrix.posSemidef_and_rank_le_iff_eq_conjTranspose_mul_self,
+      Matrix.posSemidef_iff_exists_eq_gram]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (3) for square B, the statement on the number of
+      rows of B, and the equivalence of (1) and (4) with vectors in a Euclidean
+      space, for real and complex matrices. The conditions (2) and (5) and the
+      least number of terms in (5) are not in these declarations.
+    checked: 2026-12-27
+
+thm:characterisations-of-positive-definite-matrices:
+  - decl: [Matrix.star_dotProduct_gram_mulVec, Matrix.posDef_gram_iff_linearIndependent,
+      Matrix.det_gram_ne_zero_iff_linearIndependent,
+      Matrix.IsHermitian.posDef_iff_eigenvalues_pos,
+      Matrix.PosSemidef.posDef_iff_det_ne_zero, Matrix.PosDef.det_pos,
+      Matrix.isStrictlyPositive_iff_posDef,
+      CStarAlgebra.isStrictlyPositive_iff_eq_star_mul_self]
+    match: partial
+    note: >-
+      The first three declarations are (1) without the rank of the Gram matrix;
+      the formula is stated there for two vectors x and y. The next three are
+      the conditions with the eigenvalues and with the determinant in (2), and the
+      sign of the determinant. The last two together are the condition with an
+      invertible B: positive definite means strictly positive in the order of
+      matrices. Missing are the rank, which is in Tau Ceti, and the statement that
+      every positive definite matrix is the Gram matrix of a linearly independent
+      family.
+    checked: 2026-12-27
+  - decl: [Matrix.rank_gram, Matrix.gram_mulVec_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The rank of the Gram matrix in (1), for a finite family in a real or complex
+      inner product space, and the step of the proof that the Gram matrix and the
+      linear map L have the same kernel.
+    checked: 2026-12-27
+
+thm:square-root-of-a-positive-semidefinite-matrix:
+  - decl: [CFC.sqrt, CFC.sqrt_nonneg, CFC.sq_sqrt, CFC.sqrt_unique,
+      Matrix.nonneg_iff_posSemidef, CFC.isUnit_sqrt_iff_isStrictlyPositive,
+      Matrix.isStrictlyPositive_iff_posDef, "Commute.cfcₙ_nnreal"]
+    match: partial
+    note: >-
+      The existence and the uniqueness, for a class of algebras that contains the
+      real and the complex matrices with the order of Mathlib. Nonnegative
+      in this order means positive semidefinite, by the fifth declaration. The
+      square root is defined there by the continuous functional calculus and not as
+      a polynomial in A. That it is positive definite if and only if A is follows
+      from the next two declarations, and that it commutes with the matrices that
+      commute with A is a case of the last one. The polynomial in (1), the
+      comparison of the real and the complex square root, and the kernel and the
+      rank in (2) are missing.
+    checked: 2026-12-27
+  - decl: [Matrix.PosSemidef.rank_sqrt, LinearMap.IsPositive.sqrt_eq_iff,
+      LinearMap.IsPositive.ker_sqrt, LinearMap.IsPositive.commute_sqrt,
+      LinearMap.IsPositive.sqrt_isUnit_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the rank in (2), for matrices. The others are for
+      positive linear maps of a finite-dimensional real or complex inner product
+      space: existence and uniqueness, the kernel in (2), the statement on commuting
+      maps in (1), and that the square root is invertible if and only if the map is.
+      The polynomial in (1) and the comparison of the real and the complex square
+      root are missing.
+    checked: 2026-12-27
+
+thm:positive-semidefinite-block-matrices:
+  - decl: ["Matrix.PosDef.fromBlocks₁₁", "Matrix.PosDef.fromBlocks₂₂"]
+    match: partial
+    note: >-
+      The first declaration is (2), over a commutative ring with an involution and
+      a partial order, and the second one is the same statement for the block D.
+      (1) and (3) are missing.
+    checked: 2026-12-27
+  - decl: ["Matrix.PosSemidef.schur_complement₁₁",
+      "Matrix.PosSemidef.range_toEuclideanLin_toBlocks₁₂_le"]
+    source: tauceti
+    match: partial
+    note: >-
+      One half of (1) without the condition that A is invertible. The first
+      declaration says that D minus the product of the conjugate transpose of B,
+      P, and B is positive semidefinite, for a Hermitian matrix P with PAP=P; for
+      a solution X of AX=B and P with APA=A too this product is that of the page.
+      The second one says that the image of B is contained in the image of A, for
+      real and complex matrices, and so that AX=B has a solution. The other half of
+      (1) and (3) are missing.
+    checked: 2026-12-27
+
+thm:sylvester-criterion:
+  - decl: [Matrix.posDef_iff_forall_det_leadingMinor_pos,
+      Matrix.IsHermitian.posSemidef_iff_trace_nonneg_and_det_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), for Hermitian matrices over a field with an involution
+      and a star order, with the determinant of the empty matrix as one more condition,
+      which always holds. The second one is the condition in (2) with the sums of the
+      principal minors for n=2, where they are the trace and the determinant, for real and
+      complex matrices. For other n, (2) is missing.
+    checked: 2026-12-27
+
+thm:schur-product-theorem:
+  - decl: [Matrix.PosSemidef.kronecker, Matrix.PosDef.kronecker,
+      Matrix.PosSemidef.hadamard, Matrix.PosDef.hadamard]
+    match: partial
+    note: >-
+      These are (1) and (2) in full, for real and complex matrices, both also for
+      infinite index types. The proof of (2) is the same as here, with the
+      Hadamard product as a submatrix of the Kronecker product. The bounds for the
+      eigenvalues in (3) are missing.
+    checked: 2026-12-27
+  - decl: Matrix.PosSemidef.det_mul_prod_diag_le_det_hadamard
+    source: tauceti
+    match: related
+    note: >-
+      Oppenheim's inequality: for positive semidefinite A and B the determinant of
+      A times the product of the diagonal entries of B is at most the determinant
+      of the Hadamard product.
+    checked: 2026-12-27
+
+thm:hadamard-determinant-inequality:
+  - decl: [Matrix.PosSemidef.det_le_prod_diag, Matrix.det_gram_eq_prod_norm_sq_iff,
+      Matrix.norm_det_le_prod_norm_toLp, Matrix.norm_det_eq_prod_norm_toLp_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the upper bound in (1). The second one is the case
+      of equality in (1) for a Gram matrix, and by (4) in the characterisations
+      every positive semidefinite matrix is one. The last two are (2) with its
+      case of equality, for the rows instead of the columns. The lower bound in
+      (1) is Matrix.PosSemidef.det_nonneg in Mathlib.
+    checked: 2026-12-27
+
+def:permutation-matrix:
+  - decl: [Matrix.permMatrixHom, Equiv.Perm.permMatrix]
+    match: definition
+    note: >-
+      The value of Matrix.permMatrixHom at σ is the matrix P_σ of the page.
+      Equiv.Perm.permMatrix R σ has the entry 1 in the row i and the column σ(i),
+      so it is the transpose of P_σ, which is the matrix of σ⁻¹. The indices form
+      any finite type, and the entries lie in a type with 0 and 1. There is no
+      predicate for permutation matrices; they are the elements of the set
+      {σ.permMatrix R | σ}.
+    checked: 2026-12-27
+
+prop:properties-of-permutation-matrices:
+  - decl: [Matrix.permMatrixHom, Matrix.permMatrix_mul, Matrix.permMatrix_one,
+      Matrix.transpose_permMatrix, PEquiv.toMatrix_toPEquiv_mul,
+      PEquiv.mul_toMatrix_toPEquiv, Matrix.trace_permutation,
+      Matrix.det_permutation, PEquiv.toMatrix_injective]
+    match: partial
+    note: >-
+      The first is (1) for P_σ, as a homomorphism of monoids. The other
+      declarations are for σ.permMatrix R, which is the transpose of P_σ: products
+      in the reversed order, the matrix of the identity, the transpose, the action
+      on rows and on columns in (2), and the trace and the determinant in (3). The
+      last one gives the uniqueness of σ in (4). That a matrix with exactly one
+      entry 1 in every row and every column and with all other entries 0 is a
+      permutation matrix was not found.
+    checked: 2026-12-27
+  - decl: [Matrix.permMatrixHom_mul_apply, Matrix.mul_permMatrixHom_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) with the convention of the page, over semirings.
+    checked: 2026-12-27
+
+def:permanent:
+  - decl: Matrix.permanent
+    match: definition
+    note: >-
+      The same sum, over commutative semirings, for matrices with rows and columns
+      indexed by any finite type. Matrix.permanent_isEmpty is the value 1 for the
+      empty matrix.
+    checked: 2026-12-27
+
+prop:rules-for-permanents:
+  - decl: [Matrix.permanent_transpose, Matrix.permanent_permute_cols,
+      Matrix.permanent_permute_rows, Matrix.permanent_updateCol_smul,
+      Matrix.permanent_updateRow_smul]
+    match: partial
+    note: >-
+      Over commutative semirings. The first three are (2), where the rows and the
+      columns are permuted by a change of the indices. The last two are the part of
+      (1) on scalars. The additivity in a column, the expansion (3), and Ryser's
+      formula (4) are not in Mathlib.
+    checked: 2026-12-27
+  - decl: [Matrix.permanent_submatrix_equiv, Matrix.permanent_succ_column,
+      Matrix.permanent_eq_sum_powerset]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains the invariance in (2) for rows and columns together. The
+      second one is the expansion along any column in (3), over commutative
+      semirings and for matrices indexed by {0, …, n}; the expansion along a row
+      follows with the transposed matrix. The last one is (4). The additivity in a
+      column in (1) was not found.
+    checked: 2026-12-27
+
+def:stochastic-matrix:
+  - decl: [Matrix.rowStochastic, Matrix.colStochastic, doublyStochastic]
+    match: definition
+    note: >-
+      Mathlib defines the three sets as submonoids of the monoid of square
+      matrices, over semirings with a partial order that is compatible with the
+      operations, and writes the conditions on the sums with the vector of ones.
+      Matrix.mem_rowStochastic_iff_sum, Matrix.mem_colStochastic_iff_sum, and
+      mem_doublyStochastic_iff_sum are the conditions of the page.
+    checked: 2026-12-27
+
+prop:properties-of-stochastic-matrices:
+  - decl: [Matrix.rowStochastic, Matrix.colStochastic, doublyStochastic,
+      permMatrix_mem_doublyStochastic,
+      Matrix.transpose_mem_colStochastic_iff_mem_rowStochastic,
+      Matrix.le_one_of_mem_rowStochastic, Matrix.le_one_of_mem_colStochastic,
+      Matrix.nonneg_vecMul_of_mem_rowStochastic,
+      Matrix.sum_mulVec_of_mem_colStochastic, Matrix.convex_rowStochastic,
+      Matrix.convex_colStochastic, convex_doublyStochastic,
+      Matrix.l2_opNorm_le_one_of_mem_doublyStochastic]
+    match: partial
+    note: >-
+      Items (1) to (4), over partially ordered semirings. The submonoids and the
+      next two declarations are (1). In (3) the equality of the sums is stated for
+      Ax with a column stochastic matrix A, and
+      Matrix.vecMul_dotProduct_one_eq_one_rowStochastic is the case of the sum 1
+      for xA. The last declaration is (5) for real matrices, as a bound for the
+      operator norm. Item (6) was not found.
+    checked: 2026-12-27
+  - decl: Matrix.mulVec_dotProduct_mulVec_le_of_mem_doublyStochastic
+    source: tauceti
+    match: partial
+    note: >-
+      Item (5) over ordered fields. Item (6) was not found.
+      Module.Basis.exists_equiv_apply_eq_of_repr_nonneg is a related statement for
+      mutually inverse matrices of nonnegative integers.
+    checked: 2026-12-27
+
+thm:stationary-distributions:
+  - decl: [TauCeti.stationary_iff_eq_arborescenceSum_div,
+      TauCeti.eq_arborescenceSum_div_of_vecMul_eq,
+      Matrix.IsIrreducible.arborescenceSum_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), over ordered fields: the first gives the existence, with a formula
+      for the stationary distribution, the second one the uniqueness without a
+      condition on the signs, and the third one the positivity. Item (1) was not found for
+      matrices that are not irreducible. Over the real numbers it follows from
+      Matrix.exists_mulVec_eq_smul_of_nonneg for the transposed matrix: this gives a
+      row v ≠ 0 with entries ≥ 0 and vA = rv, and r = 1, because every row of A has
+      the sum 1.
+      ProbabilityTheory.Kernel.existsUnique_invariant_probability is the statement
+      on the existence and uniqueness of an invariant probability measure for
+      irreducible Markov kernels on finite nonempty types.
+    checked: 2026-12-27
+
+thm:frobenius-koenig-theorem:
+  - decl: SimpleGraph.IsBipartiteWith.exists_isPerfectMatching_iff_ncard_eq_and_forall_ncard_le
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (3) and (4) in the language of graphs: a finite bipartite
+      graph with the sides L and R has a perfect matching if and only if L and R have
+      the same number of elements and every subset S of L has at least |S|
+      neighbours. For the graph in (3) let L be the set of the vertices c_j. The
+      permanent and condition (5) do not occur there.
+    checked: 2026-12-27
+
+thm:decomposition-into-permutation-matrices:
+  - decl: exists_eq_sum_perm_of_mem_doublyStochastic
+    match: partial
+    note: >-
+      The case s = 1 over ordered fields. For ordered fields the general case with
+      s > 0 follows after division by s. Matrices over ℤ and other ordered integral
+      domains are not covered.
+    checked: 2026-12-27
+  - decl: Graph.IsBipartition.exists_perfectMatching_decomposition
+    source: tauceti
+    match: related
+    note: >-
+      The set of the edges of a k-regular bipartite multigraph with finitely many
+      edges is the disjoint union of k perfect matchings. This is the case K = ℤ of
+      the theorem in the language of graphs; the translation to matrices was not
+      found.
+    checked: 2026-12-27
+
+thm:birkhoff-von-neumann:
+  - decl: [doublyStochastic_eq_convexHull_permMatrix,
+      exists_eq_sum_perm_of_mem_doublyStochastic,
+      mem_convexHull_of_exists_fintype, extremePoints_doublyStochastic]
+    match: same
+    note: >-
+      Over ordered fields and for any finite type of indices, which may be empty.
+      The first is the equality of sets in (1), and the second one gives the
+      coefficients w_σ of a doubly stochastic matrix. That conversely every sum
+      with such coefficients is doubly stochastic follows from the first with
+      mem_convexHull_of_exists_fintype, by which every convex combination of
+      finitely many points of a set lies in its convex hull. The last one is (2). Mathlib
+      writes the permutation matrices as the transposed matrices of the page. In Mathlib's
+      definition of an extreme point A it is required only that one of the two points is
+      equal to A; since the points can be exchanged, both are.
+    checked: 2026-12-27
+  - decl: Matrix.sum_smul_permMatrix_mem_doublyStochastic
+    source: tauceti
+    match: partial
+    note: >-
+      The second direction in the second sentence of (1): every convex combination
+      of permutation matrices is doubly stochastic, over partially ordered
+      semirings.
+    checked: 2026-12-27
+
+def:circulant-matrix:
+  - decl: [Matrix.circulant, Matrix.circulant_apply]
+    match: definition
+    note: >-
+      The same matrix with the entries v (i - j) and the first column v. The
+      index type is any type with a subtraction. So the declaration contains
+      the group matrices of the page, with the group written additively, and
+      the circulant matrices are the case ZMod n or Fin n. The page has a
+      finite group and entries in a ring.
+    checked: 2026-12-27
+
+prop:properties-of-circulant-matrices:
+  - decl: [Matrix.circulant_injective, Matrix.circulant_add,
+      Matrix.circulant_smul, Matrix.circulant_single_one, Matrix.circulant_mul,
+      Matrix.transpose_circulant, Matrix.circulant_isSymm_iff,
+      Matrix.circulant_mul_comm]
+    match: partial
+    note: >-
+      The first five declarations are the formulas in (1), the next two are
+      (3), and the last one is (4). The product is
+      given as the circulant matrix of the column C(v)w, for an additive group
+      that need not be commutative. Not in the list are the homomorphism from
+      the group ring, (2), and (5).
+    checked: 2026-12-27
+  - decl: [Matrix.exists_eq_circulant_iff,
+      Matrix.commute_circulant_single_iff_of_zmultiples_eq_top,
+      Matrix.commute_circulant_single_iff]
+    match: partial
+    source: tauceti
+    note: >-
+      Item (2): the description of group matrices by the entries, for every
+      additive group, and by the matrices that they commute with, for a
+      commutative group that is generated by one element, in particular ZMod N.
+      The page has the second description for every finite group and every
+      set of generators.
+    checked: 2026-12-27
+
+thm:eigenvalues-of-circulant-matrices:
+  - decl: [TauCeti.dftMatrix_mul_circulant,
+      TauCeti.circulant_eq_inv_dftMatrix_mul_diagonal_mul,
+      TauCeti.inv_dftMatrix, TauCeti.charpoly_circulant,
+      TauCeti.roots_charpoly_circulant, TauCeti.spectrum_circulant,
+      TauCeti.det_circulant, TauCeti.isUnit_circulant_iff]
+    match: partial
+    source: tauceti
+    note: >-
+      Items (2) and (3) and the condition for an invertible matrix in (1) over
+      the complex numbers, for matrices with the index type ZMod N. The matrix there has
+      the entries exp(-2 pi i jk/N), so it is F for the inverse of the root of unity of
+      the page. Not in the list are other fields, the rank in (1), the statement for
+      fields without an element of order n in (3), and (4).
+    checked: 2026-12-27
+
+def:hadamard-matrix:
+  - decl: Matrix.IsHadamard
+    match: definition
+    note: >-
+      The same three conditions, for a star semiring and one index type for the
+      rows and the columns. The page has a ring and allows two sets of indices
+      with the same number of elements.
+    checked: 2026-12-27
+
+prop:operations-on-hadamard-matrices:
+  - decl: [Matrix.IsHadamard.conjTranspose, Matrix.IsHadamard.transpose,
+      Matrix.IsHadamard.reindex, Matrix.IsHadamard.neg,
+      Matrix.IsHadamard.kronecker, Matrix.IsHadamard.of_mul_conjTranspose,
+      Matrix.isHadamard_iff_mul_conjTranspose]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third is the permutation of the
+      rows and the columns in (2), the fifth is the first statement of (3),
+      also for a noncommutative star semiring, and the last two are (4). Of the
+      multiplication by unitary elements in (2) only the case of the factor -1
+      is there, and the Sylvester-Hadamard matrices in (3) are missing.
+    checked: 2026-12-27
+
+thm:determinant-of-hadamard-matrices:
+  - decl: [Matrix.IsHadamard.det_mul_star_det,
+      Matrix.IsHadamard.star_det_mul_det]
+    match: partial
+    note: >-
+      The formula det(H) det(H)^* = n^n in (1), with the factors in both
+      orders. The absolute value over the
+      integers and the complex numbers and item (2) are missing.
+    checked: 2026-12-27
+  - decl: [Matrix.norm_det_le_prod_norm_toLp,
+      Matrix.norm_det_eq_prod_norm_toLp_iff]
+    match: related
+    source: tauceti
+    note: >-
+      The absolute value of a determinant over the real or complex numbers is
+      at most the product of the lengths of the rows, with equality if and
+      only if a row is zero or the rows are pairwise orthogonal. The bound and
+      the case of equality in (2) follow, since the rows there have at most
+      the length n^(1/2).
+    checked: 2026-12-27
+
+thm:orders-of-hadamard-matrices:
+  - decl: [Matrix.IsHadamard.four_dvd_card,
+      Matrix.IsHadamard.card_eq_star_mul_of_const_row_sum,
+      Matrix.IsHadamard.card_eq_mul_star_of_const_col_sum]
+    match: partial
+    note: >-
+      The first declaration is the statement on Hadamard matrices over the
+      integers in (1), for orders greater than 2; the page derives it from
+      three orthogonal rows. The other two are (2), over a star semiring in
+      which n is regular. Item (3) is missing.
+    checked: 2026-12-27
+
+prop:fourier-matrices-of-finite-abelian-groups:
+  - decl: [TauCeti.dftMatrix_mul_conjTranspose_dftMatrix,
+      TauCeti.conjTranspose_dftMatrix_mul_dftMatrix,
+      TauCeti.dftMatrix_mul_circulant, TauCeti.charpoly_circulant,
+      TauCeti.det_circulant]
+    match: partial
+    source: tauceti
+    note: >-
+      Items (1) and (2) for the group ZMod N, with the entries
+      exp(-2 pi i jk/N) of the matrix. Not in the list are other groups and
+      items (3) to (5).
+    checked: 2026-12-27
+  - decl: [TauCeti.det_of_div_eq_prod, TauCeti.det_of_div_ne_zero_iff]
+    match: partial
+    source: tauceti
+    note: >-
+      The determinant in (2) for the group of units of ZMod N, over every
+      domain of characteristic zero with enough roots of unity. The matrix
+      there has the entries g(t/s) in the row s and the column t, so it is the
+      transpose of the group matrix of the page. The second declaration says
+      that the determinant is not zero if and only if no factor is zero.
+    checked: 2026-12-27
+  - decl: [TauCeti.Matrix.of_div_mulVec_monoidHom,
+      TauCeti.Matrix.sum_mul_dvd_det_of_div]
+    match: related
+    source: tauceti
+    note: >-
+      For every finite group, homomorphisms to the multiplicative monoid of a
+      commutative ring are eigenvectors of the matrix with the entries g(t/s)
+      in the row s and the column t, which is the transpose of the group matrix
+      of the page, and the eigenvalue divides the determinant. In (2) the
+      first statement is one row of the equation for a character.
+    checked: 2026-12-27
+
+thm:paley-construction-of-hadamard-matrices:
+  - decl: [quadraticCharFun_mul, quadraticChar_neg_one,
+      quadraticChar_sum_zero]
+    match: partial
+    note: >-
+      The product rule, the value at -1, and the sum of the values of the
+      quadratic character in (1). The value at -1 is given as the value of a
+      character modulo 4 at the number of elements. Mathlib has the character,
+      with the values of the function of the page, and no Hadamard matrices
+      from it.
+    checked: 2026-12-27
+  - decl: [TauCeti.sum_quadraticChar_add_mul_add,
+      TauCeti.quadraticChar_sub_comm]
+    match: partial
+    source: tauceti
+    note: >-
+      The sum of the products of values of the quadratic character at u + b and
+      u + c, which gives the entries of the product of Q and its transpose in
+      (1), and the symmetry of Q if -1 is a square. The matrices in (2) to (4)
+      are missing.
+    checked: 2026-12-27
+  - decl: TauCeti.paleyGraph_isSRGWith
+    match: related
+    source: tauceti
+    note: >-
+      For a field with q elements and q = 1 modulo 4, the graph in which two
+      different elements are adjacent if their difference is a square is
+      strongly regular. Its adjacency matrix is (Q + J - 1)/2, where J is the
+      matrix with all entries 1, so the parameters of the graph correspond to
+      the formula for the product of Q and its transpose in (1).
+    checked: 2026-12-27
+
+def:totally-unimodular-matrix:
+  - decl: Matrix.IsTotallyUnimodular
+    match: definition
+    note: >-
+      For matrices over a commutative ring with arbitrary types of indices. The maps f
+      and g are injective, and the condition is that every determinant is in the range
+      of SignType.cast, which consists of 0, 1, and -1.
+    checked: 2026-12-27
+
+prop:operations-on-totally-unimodular-matrices:
+  - decl: [Matrix.isTotallyUnimodular_iff, Matrix.IsTotallyUnimodular.apply,
+      Matrix.IsTotallyUnimodular.submatrix, Matrix.transpose_isTotallyUnimodular_iff,
+      Matrix.fromRows_isTotallyUnimodular_iff_rows,
+      Matrix.fromRows_one_isTotallyUnimodular_iff, Matrix.fromCols_one_isTotallyUnimodular_iff]
+    match: partial
+    note: >-
+      The first three declarations are (1), the fourth one is (2), and the fifth one is
+      (4). The last two are the cases of the unit matrix in the text after the
+      proposition. Statements (3) and (5) were not found in Mathlib.
+    checked: 2026-12-27
+  - decl: Matrix.IsTotallyUnimodular.signType_mul
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (3) for the rows. The statement for the columns follows from it with
+      (2). Statement (5) was not found.
+    checked: 2026-12-27
+
+thm:total-unimodularity-of-incidence-matrices:
+  - decl: [Matrix.isTotallyUnimodular_of_col_eq_indicator_sub_indicator,
+      SimpleGraph.isTotallyUnimodular_incMatrix_iff,
+      SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix,
+      Matrix.isTotallyUnimodular_of_col_eq_indicator_ordConnected]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the case of (1) with an empty set I₂, for matrices over
+      every commutative ring in which every column has at most one entry 1 and at most
+      one entry -1. It contains (2), but no quiver is mentioned. The second one is
+      (3), where the matrix also has a column 0 for every unordered pair that is not
+      an edge, and the third one is one direction of (3) over every commutative ring.
+      The last one is (4) over every commutative ring. The criterion (1) with two
+      classes of rows was not found.
+    checked: 2026-12-27
+
+thm:hoffman-kruskal-theorem:
+  - decl: [Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints,
+      Matrix.IsTotallyUnimodular.exists_integral_isMaxOn,
+      Matrix.isTotallyUnimodular_iff_forall_extremePoints,
+      Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (1) over every linearly ordered field, the second part of (2), and (4)
+      over the real numbers. The first part of (2) is the case of the function 0 in the
+      second declaration. The last declaration is one direction of (4) over every
+      linearly ordered field: if A is totally unimodular, the extreme points are integral.
+      Statement (3) is not among these declarations.
+    checked: 2026-12-27
+  - decl: Matrix.exists_natCast_mulVec_eq_of_nonneg
+    source: tauceti
+    match: related
+    note: >-
+      Close to the second part of (3), over every linearly ordered field: the rows of
+      the matrix are linearly independent, and only the minors with all rows are
+      required to be 0, 1, or -1.
+    checked: 2026-12-27
+
+def:totally-nonnegative-matrix:
+  - decl: Matrix.IsTotallyNonneg
+    match: partial
+    note: >-
+      Only for square matrices, whose rows and columns are indexed by the same
+      partially ordered set, over a commutative ring with a partial order; the minors
+      are taken for strictly increasing maps. Totally positive matrices were not found.
+    checked: 2026-12-27
+
+prop:operations-on-totally-nonnegative-matrices:
+  - decl: [Matrix.IsTotallyNonneg.nonneg, Matrix.IsTotallyNonneg.transpose,
+      Matrix.IsTotallyNonneg.submatrix, Matrix.IsTotallyNonneg.smul,
+      Matrix.IsTotallyNonneg.diagonal]
+    match: partial
+    note: >-
+      For square matrices. The first three declarations are (1), but only for strictly
+      increasing maps, which may be different for the rows and the columns but have the
+      same source and the same target.
+      The fourth one is (2) for equal factors, and the last one is the statement on
+      diagonal matrices in (2). The other factors in (2) and statements (3), (4), and
+      (5) were not found.
     checked: 2026-12-27

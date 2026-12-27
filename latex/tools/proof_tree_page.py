@@ -509,7 +509,7 @@ let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().wi
 const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
 window.addEventListener('hashchange',fromHash);
 </script>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+<script src="../libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>
 </body></html>'''
 
 
@@ -569,6 +569,6 @@ for(const b of document.querySelectorAll('button.fit')){
   const w=b.closest('.result').querySelector('.graph-wrap'),on=w.classList.toggle('fit');
   b.textContent=on?'Actual size':'Fit to width';b.setAttribute('aria-pressed',on)}}
 }</script>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+<script src="../../libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>
 </body></html>
 '''
