@@ -449,7 +449,10 @@ in `Mathlib/Analysis/Real/OfDigits.lean` (by Vasilii Nesterov). This file also s
 back. Tau Ceti defines the map $\gamma$ in `TauCeti/Dynamics/Circle/BinaryExpansion.lean` and proves there that it is continuous and
 surjective and carries the shift to the doubling map. The file `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean` contains
 {prf:ref}`thm-binary-expansion-and-haar-measure`, with a proof by Fourier coefficients, and the statement that the doubling map with the
-Haar measure is a factor of the shift for a fair coin (both files by the Tau Ceti contributors). The description of the points with two
-expansions ({prf:ref}`thm-points-with-two-binary-expansions`), the periodic points ({prf:ref}`thm-periodic-points-of-the-doubling-map`), the
-criterion for dense orbits ({prf:ref}`thm-dense-orbits-of-the-doubling-map`), and the measures from biased coins
+Haar measure is a factor of the shift for a fair coin. In the directory `TauCeti/Dynamics/PeriodicPts` the file `ToralEndomorphism.lean`
+counts the points of a given period for the endomorphisms of a torus, and `Preperiodic.lean` characterises the finite forward orbits of the
+maps $g\mapsto g^d$. All these files of Tau Ceti are by the Tau Ceti contributors. The description of the points with two expansions
+({prf:ref}`thm-points-with-two-binary-expansions`), the minimal periods and the density of the periodic points
+({prf:ref}`thm-periodic-points-of-the-doubling-map`(2)), the criterion for dense orbits
+({prf:ref}`thm-dense-orbits-of-the-doubling-map`(1)), and the measures from biased coins
 ({prf:ref}`prop-invariant-measures-of-the-doubling-map`) are not formalised in these libraries.

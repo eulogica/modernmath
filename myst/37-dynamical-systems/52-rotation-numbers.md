@@ -996,11 +996,13 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 maps of degree one and their translation numbers. It contains the existence of the translation number, the rules for it, the comparison with
 integers, the point that is moved by the translation number, the criterion for rational translation numbers, and
 {prf:ref}`thm-actions-with-equal-translation-numbers`, which it calls a version of a proposition of Ghys (Proposition 5-4, p. 95 of
-{cite}`Ghys1987`). Tau Ceti adds, in the directory `TauCeti/Dynamics/Circle/RotationNumber`, the criteria for integral values and the
-continuous injective maps (`Displacement.lean`), the strict comparison at irrational values (`Comparison.lean`), and
-{prf:ref}`thm-rational-translation-number-and-invariant-measure` (`InvariantMeasure.lean`), all by the Tau Ceti contributors. The rotation
-number of a homeomorphism of the circle is not defined in these libraries. So the results that need it, among them Poincaré's classification
-theorem, are not formalised there, and neither is {prf:ref}`thm-lifts-of-circle-homeomorphisms`. The same holds for the continuity of the
-translation number ({prf:ref}`thm-continuity-of-the-translation-number`), for {prf:ref}`thm-translation-numbers-of-translates`, for the
-continuity and the uniqueness of the semiconjugacy ({prf:ref}`thm-semiconjugacy-with-a-translation`(2)), and for the formula for the mean
-displacement ({prf:ref}`thm-mean-displacement`).
+{cite}`Ghys1987`). Tau Ceti adds, in the directory `TauCeti/Dynamics/Circle/RotationNumber`, the continuous injective maps and the extreme
+values of the displacement (`Displacement.lean`, which also states the criteria for integral values as equivalences), the strict comparison
+at irrational values (`Comparison.lean`), and {prf:ref}`thm-rational-translation-number-and-invariant-measure` (`InvariantMeasure.lean`).
+Its file `TauCeti/Topology/Instances/AddCircle/Lift.lean` treats the lifts of the homeomorphisms of the circle and contains most of
+{prf:ref}`thm-lifts-of-circle-homeomorphisms`. All these files of Tau Ceti are by the Tau Ceti contributors. The rotation number of a
+homeomorphism of the circle is not defined in these libraries. So the results that need it, among them Poincaré's classification theorem,
+are not formalised there. The same holds for the continuity of the translation number ({prf:ref}`thm-continuity-of-the-translation-number`),
+for {prf:ref}`thm-translation-numbers-of-translates`, and for the formula for the mean displacement ({prf:ref}`thm-mean-displacement`). Of
+{prf:ref}`thm-semiconjugacy-with-a-translation` only the existence of the semiconjugacy for an invertible map is formalised, without the
+bound for its displacement.
