@@ -166,9 +166,10 @@ For $A,B\in M_{m,n}(K)$ the following are equivalent.
 :::
 
 :::{prf:proof}
-(1) and (2) are equivalent by {prf:ref}`prop-elementary-row-operations` and {prf:ref}`thm-invertible-and-elementary-matrices`,
-and (1) implies (3) by the argument for {prf:ref}`prop-pivots-and-rank`(2). If (3) holds, then so does (4), because $Ax=0$ if and
-only if $yx=0$ for every row $y$ in the row space of $A$.
+An elementary row operation is the multiplication by an elementary matrix ({prf:ref}`prop-elementary-row-operations`), and the
+products of elementary matrices are the invertible matrices ({prf:ref}`thm-invertible-and-elementary-matrices`). So (1) and (2) are
+equivalent, and (1) implies (3) by the argument for {prf:ref}`prop-pivots-and-rank`(2). If (3) holds, then so does (4), because
+$Ax=0$ if and only if $yx=0$ for every row $y$ in the row space of $A$.
 
 Suppose that (4) holds, and let $U$ and $W$ be the images of the linear maps $x\mapsto Ax$ and $x\mapsto Bx$ from $K^n$ to $K^m$. Since
 the two maps have the same kernel, there is a well-defined bijective linear map $g\colon U\to W$ with $g(Ax)=Bx$ for every $x\in K^n$.
@@ -336,8 +337,10 @@ known as the Gauss–Jordan algorithm, is attributed to Wilhelm Jordan, the auth
 
 Knapp develops the theory of vector spaces from row reduction (Chapters I and II of {cite}`Knapp2016a`). Artin derives the theorems on the
 solutions of linear equations from the duality of vector spaces, and remarks that an actual solution is still best found by successive
-elimination (pp. 23–26 of {cite}`Artin1957`). Lang treats the special linear group and its transvections after the fourth chapter of Artin's
-book (Chapter XIII, Section 9 of {cite}`Lang2002`).
+elimination (pp. 23–26 of {cite}`Artin1957`). O'Meara, Clark, and Vinsonhaler present the reduced row echelon form as an example of a
+canonical form: it is unique, it can be computed, and two matrices are row equivalent if and only if they have the same one
+(Section 1.7, pp. 35–36 of {cite}`OMearaClarkVinsonhaler2011`). Lang treats the special linear group and its transvections after the fourth
+chapter of Artin's book (Chapter XIII, Section 9 of {cite}`Lang2002`).
 
 % formalisation-note
 

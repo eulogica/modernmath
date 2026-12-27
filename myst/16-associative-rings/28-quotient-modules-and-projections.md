@@ -56,7 +56,7 @@ $\ker f\subseteq L$.
 :::{prf:theorem} Isomorphism theorems for modules
 :label: thm-isomorphism-theorems-for-modules
 
-1. If $f\colon M\to N$ is a linear map, then $x+\ker f\mapsto f(x)$ is an isomorphism from $M/\ker f$ to $f(M)$.
+1. For every linear map $f\colon M\to N$ the map $x+\ker f\mapsto f(x)$ is an isomorphism from $M/\ker f$ to $f(M)$.
 1. If $L$ and $P$ are submodules of $M$, then $x+(L\cap P)\mapsto x+P$ is an isomorphism from $L/(L\cap P)$ to $(L+P)/P$.
 1. If $L\subseteq P$ are submodules of $M$, then $P/L$ is a submodule of $M/L$, and $(x+L)+P/L\mapsto x+P$ is an isomorphism from
    $(M/L)/(P/L)$ to $M/P$.
@@ -238,14 +238,15 @@ According to Bauer, Sen, and Zvengrowski, Lambek was the first to attribute the 
 Coxeter (Introduction of {cite}`BauerSenZvengrowski2015`). Caprace and de la Harpe refer to a book of Lambek for the statement on modules
 (Section 3 of {cite}`CapraceDeLaHarpe2020`).
 
-Anderson and Fuller call the isomorphism theorems Noether's isomorphism theorems (p. 46 of {cite}`AndersonFuller1992`). The text on quotients
-and on projections follows Sections 2, 3, and 5 of their book, where endomorphisms of a left module are written on the right.
+Anderson and Fuller call the isomorphism theorems Noether's isomorphism theorems (p. 46 of {cite}`AndersonFuller1992`); Knapp has the first two
+of them under the names first and second isomorphism theorem (Theorems 8.3 and 8.4 of {cite}`Knapp2016a`). The text on quotients and on
+projections follows Sections 2, 3, and 5 of their book, where endomorphisms of a left module are written on the right.
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`. Quotient modules are in
-`Quotient` and the isomorphism theorems in `Isomorphisms.lean` (by Johannes Hölzl, Mario Carneiro, Kevin Buzzard, and
-Yury Kudryashov), projections and complements in `Projection.lean` (by Yury Kudryashov), and Goursat's lemma in
-`Goursat.lean` (by David Loeffler). In Mathlib a submodule that is contained in another one is not regarded as a submodule of it
-without a change of its type, so the quotients $P/L$, $L/(L\cap P)$, and $(L+P)/P$ are written with inverse images and images of
+The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`. Quotient modules are in the
+files of `Quotient`, and the isomorphism theorems are in `Isomorphisms.lean` (all by Johannes Hölzl, Mario Carneiro,
+Kevin Buzzard, and Yury Kudryashov), projections and complements in `Projection.lean` (by Yury Kudryashov), and Goursat's lemma
+in `Goursat.lean` (by David Loeffler). In Mathlib a submodule that is contained in another one is not regarded as a submodule of
+it without a change of its type, so the quotients $P/L$, $L/(L\cap P)$, and $(L+P)/P$ are written with inverse images and images of
 submodules.

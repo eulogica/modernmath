@@ -272,6 +272,9 @@ much attention. In 1949 Sherman and Morrison published an abstract on the change
 Bartlett generalised their result to {prf:ref}`cor-sherman-morrison-formula`, and a report of Woodbury of 1950 contains the general
 formula, which Plackett found independently in the same year.
 
+The determinant of a block triangular matrix is a part of the usual theory of determinants, for instance in the book of Knapp
+(Proposition 5.1(g), p. 216 of {cite}`Knapp2016a`).
+
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra/Matrix`. The factorisation, the

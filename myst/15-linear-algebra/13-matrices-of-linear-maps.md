@@ -208,12 +208,12 @@ is {prf:ref}`prop-rank-inequalities`(3).
 :::{prf:proposition} Injective and surjective matrices
 :label: prop-rank-and-surjectivity
 
-Let $A\in M_{m,n}(K)$.
+Let $A$ be a matrix in $M_{m,n}(K)$.
 
-1. The following are equivalent: $\operatorname{rank}A=n$; the columns of $A$ are linearly independent; the map $K^n\to K^m$,
-   $x\mapsto Ax$, is injective; there is $B\in M_{n,m}(K)$ with $BA=1_n$.
-1. The following are equivalent: $\operatorname{rank}A=m$; the rows of $A$ are linearly independent; the map $K^n\to K^m$,
-   $x\mapsto Ax$, is surjective; there is $B\in M_{n,m}(K)$ with $AB=1_m$.
+1. The following are equivalent: $\operatorname{rank}A=n$; the columns of $A$ are linearly independent; the map $x\mapsto Ax$ from
+   $K^n$ to $K^m$ is injective; there is a matrix $B\in M_{n,m}(K)$ with $BA=1_n$.
+1. The following are equivalent: $\operatorname{rank}A=m$; the rows of $A$ are linearly independent; the map $x\mapsto Ax$ from $K^n$
+   to $K^m$ is surjective; there is a matrix $B\in M_{n,m}(K)$ with $AB=1_m$.
 1. If $A$ has a left inverse $B$ and a right inverse $C$, that is, $BA=1_n$ and $AC=1_m$, then $m=n$ and $B=C=A^{-1}$. A matrix
    $A\in M_n(K)$ is invertible if and only if $\operatorname{rank}A=n$.
 :::
@@ -253,10 +253,10 @@ $s\leq\operatorname{rank}A$ by {prf:ref}`prop-rank-inequalities`(1).
 :::{prf:proposition} Rank of $A^{\mathsf T}A$
 :label: prop-rank-of-gram-matrices
 
-1. If $A\in M_{m,n}(\mathbb{R})$, then the matrices $A^{\mathsf T}A$ and $A$ have the same kernel, and
-   $\operatorname{rank}(A^{\mathsf T}A)=\operatorname{rank}(AA^{\mathsf T})=\operatorname{rank}A$.
-1. If $A\in M_{m,n}(\mathbb{C})$ and $A^*$ is the conjugate transpose of $A$, then $A^*A$ and $A$ have the same kernel, and
-   $\operatorname{rank}(A^*A)=\operatorname{rank}(AA^*)=\operatorname{rank}A^*=\operatorname{rank}A$.
+1. If $A\in M_{m,n}(\mathbb{R})$, then the matrices $A^{\mathsf T}A$ and $A$ have the same kernel, and the matrices $A^{\mathsf T}A$,
+   $AA^{\mathsf T}$, and $A$ have the same rank.
+1. If $A\in M_{m,n}(\mathbb{C})$ and $A^*$ is the conjugate transpose of $A$, then $A^*A$ and $A$ have the same kernel, and the
+   matrices $A^*A$, $AA^*$, $A^*$, and $A$ have the same rank.
 :::
 
 :::{prf:proof}

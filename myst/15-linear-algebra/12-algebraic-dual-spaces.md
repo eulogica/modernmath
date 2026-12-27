@@ -63,8 +63,11 @@ give $f^*\circ(f^{-1})^*=(f^{-1}\circ f)^*=\mathrm{id}_{M^*}$ and, in the same w
 
 (3) If $\psi\circ f=0$ and $f$ is surjective, then $\psi=0$.
 
-(4) For $x\in M$ and $\psi\in N^*$ both sides give $\psi(f(x))$: we have
-$f^{**}(\operatorname{ev}_M(x))(\psi)=\operatorname{ev}_M(x)(f^*(\psi))=\psi(f(x))$.
+(4) For $x\in M$ and $\psi\in N^*$ we have
+
+$$
+f^{**}(\operatorname{ev}_M(x))(\psi)=\operatorname{ev}_M(x)(f^*(\psi))=\psi(f(x))=\operatorname{ev}_N(f(x))(\psi).
+$$
 
 (5) The map is linear. The inverse takes $\chi\in(M\times N)^*$ to the pair of the linear forms $x\mapsto\chi(x,0)$ and
 $y\mapsto\chi(0,y)$, since $\chi(x,y)=\chi(x,0)+\chi(0,y)$.
@@ -343,7 +346,7 @@ pairing; see item (3) and {prf:ref}`thm-nondegenerate-bilinear-forms`, which giv
 :::{prf:proposition} Properties of perfect pairings
 :label: prop-perfect-pairings
 
-1. The map $M\times M^*\to R$, $(x,\varphi)\mapsto\varphi(x)$, is a perfect pairing if and only if $M$ is reflexive.
+1. The map $(x,\varphi)\mapsto\varphi(x)$ is a perfect pairing of $M$ and $M^*$ if and only if $M$ is reflexive.
 1. If there is a perfect pairing of $M$ and $N$, then $M$ and $N$ are reflexive. Conversely, if $N$ is reflexive and
    $B\colon M\times N\to R$ is linear in each variable, with $x\mapsto B(x,\,\cdot\,)$ bijective, then $B$ is a perfect pairing.
 1. Let $V$ and $W$ be vector spaces over $K$, and let $B\colon V\times W\to K$ be linear in each variable. Suppose that for every
@@ -383,13 +386,15 @@ The sections on annihilators and pairings follow the first chapter of Artin's bo
 Section 4 of {cite}`Artin1957`). Artin considers pairings of a left and a right vector space over a skew field, of which the evaluation of
 functionals on vectors is the main example. The correspondence between the subspaces of finite codimension and the finite-dimensional
 subspaces of the dual space is there. For spaces of finite dimension, the books of Knapp (Chapter II, Section 4 of {cite}`Knapp2016a`) and
-Axler (Section 3F of {cite}`Axler2024`) contain the same material with bases and with dimensions.
+Axler (Section 3F of {cite}`Axler2024`) contain the same material with bases and with dimensions. For modules, Lang treats dual bases and dual
+modules over commutative rings (Chapter III, Section 6 of {cite}`Lang2002`), and Anderson and Fuller define the evaluation maps for modules
+over rings that need not be commutative (Section 20, p. 244 of {cite}`AndersonFuller1992`).
 
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`. The dual module is in
 `Dual/Defs.lean`, `Dual/Basis.lean`, and `Dual/Lemmas.lean` (by Johan Commelin, Fabian Glöckle, and Kyle
-Miller), the theorem of Erdős and Kaplansky in `Dimension/ErdosKaplansky.lean` (by Junyan Xu), and perfect pairings in
-`PerfectPairing/Basic.lean` (by Oliver Nash and Yaël Dillies). In Mathlib most of the definitions are for semimodules over a
-commutative semiring, the dimension of an infinite-dimensional space is a cardinal in a universe, and the theorem of Erdős and Kaplansky
-is also proved for vector spaces over a division ring.
+Miller). The theorem on the dimension of the dual space is in the file `Dimension/ErdosKaplansky.lean` (by Junyan Xu), and
+perfect pairings are treated in the file `PerfectPairing/Basic.lean` (by Oliver Nash and Yaël Dillies). In Mathlib most of the
+definitions are for semimodules over a commutative semiring, the dimension of an infinite-dimensional space is a cardinal in a universe,
+and the theorem of Erdős and Kaplansky is also proved for vector spaces over a division ring.
