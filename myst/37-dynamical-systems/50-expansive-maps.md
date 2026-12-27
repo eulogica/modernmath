@@ -27,12 +27,14 @@ rules for these constants ({prf:ref}`prop-expansive-constants`); the behaviour u
 and for products ({prf:ref}`prop-products-of-expansive-actions`); isometries, which are expansive only if the points of the space are far
 apart from each other ({prf:ref}`prop-expansive-isometries`), and homeomorphisms of compact intervals, which are never expansive
 ({prf:ref}`prop-expansive-homeomorphisms-of-intervals`); finite windows and periodic points of maps of compact metric spaces
-({prf:ref}`cor-finite-windows-for-maps` and {prf:ref}`thm-periodic-points-of-expansive-maps`); subshifts and one-sided shifts
-({prf:ref}`prop-subshifts-of-an-action-are-expansive`, {prf:ref}`cor-subshifts-are-expansive`, and
-{prf:ref}`prop-one-sided-shifts-are-positively-expansive`); examples ({prf:ref}`ex-expansive-maps` and
-{prf:ref}`ex-factor-of-a-subshift-not-expansive`); and expansive flows of the real line ({prf:ref}`def-expansive-flow`), with their
-behaviour under equivariant maps ({prf:ref}`prop-expansive-flows-and-maps`), their rest points
-({prf:ref}`prop-rest-points-of-expansive-flows`), and examples ({prf:ref}`ex-expansive-flows`).
+({prf:ref}`cor-finite-windows-for-maps` and {prf:ref}`thm-periodic-points-of-expansive-maps`); subshifts
+({prf:ref}`prop-subshifts-of-an-action-are-expansive` and {prf:ref}`cor-subshifts-are-expansive`); the uniformity of the metric of first
+differences on the space of the one-sided sequences, and the expansiveness of the one-sided shifts
+({prf:ref}`prop-uniformity-of-first-differences` and {prf:ref}`prop-one-sided-shifts-are-positively-expansive`); examples
+({prf:ref}`ex-expansive-maps` and {prf:ref}`ex-factor-of-a-subshift-not-expansive`); and expansive flows of the real line
+({prf:ref}`def-expansive-flow`), with their behaviour under equivariant maps ({prf:ref}`prop-expansive-flows-and-maps`), their rest points
+({prf:ref}`prop-rest-points-of-expansive-flows`), the flow of the identity maps ({prf:ref}`cor-flow-of-the-identity-maps`), and examples on
+the circle and on an annulus ({prf:ref}`ex-rotation-flow-is-expansive` and {prf:ref}`ex-flow-on-an-annulus`).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. A monoid $M$ is written multiplicatively, with the neutral element $1$. An action of $M$ on a
 set $X$ is a map $M\times X\to X$, $(m,x)\mapsto mx$, with $1x=x$ and $m(nx)=(mn)x$. The maps $x\mapsto mx$ need not be continuous unless
@@ -86,7 +88,9 @@ Let $X$ be a metric space, and let $\delta>0$.
 1. An action of a monoid on $X$ is expansive if and only if it has an expansive constant. In particular a map $T\colon X\to X$ is positively
    expansive if and only if it is positively expansive with some constant, and a bijective map $T\colon X\to X$ is expansive if and only if
    it is expansive with some constant.
-1. If $\delta$ is an expansive constant of an action on $X$, then so is every number $\delta'$ with $0<\delta'\leq\delta$.
+1. Let $0<\delta'\leq\delta$. A map of $X$ into itself that is positively expansive with the constant $\delta$ is positively expansive with
+   the constant $\delta'$, and a bijective map of $X$ onto itself that is expansive with the constant $\delta$ is expansive with the
+   constant $\delta'$.
 1. A bijective map $T\colon X\to X$ that is positively expansive with the constant $\delta$ is expansive with the constant $\delta$.
 :::
 
@@ -96,8 +100,12 @@ entourage. By {prf:ref}`prop-metric-balls`(5) there is $\varepsilon>0$ such that
 If $x\neq y$, then there is $m$ with $(mx,my)\notin U$, and so $d(mx,my)\geq\varepsilon>\frac\varepsilon2$. Hence $\frac\varepsilon2$ is an
 expansive constant.
 
-(2) If $d(mx,my)>\delta$, then $d(mx,my)>\delta'$. (3) holds because $\mathbb{N}\subseteq\mathbb{Z}$.
+(2) If two points have a distance greater than $\delta$, then their distance is greater than $\delta'$. (3) holds because
+$\mathbb{N}\subseteq\mathbb{Z}$.
 :::
+
+For the same reason, if $\delta$ is an expansive constant of an action of an arbitrary monoid, then so is every number $\delta'$ with
+$0<\delta'\leq\delta$.
 
 Expansiveness passes from the target of an injective, equivariant, and uniformly continuous map to its source. This covers invariant subsets
 and conjugacy.
@@ -460,31 +468,46 @@ $\sigma^n(x)=(-n)\cdot x$. For an uncountable group $\Gamma$ the compact space $
 ({prf:ref}`ex-metrizable-spaces`), but the action of $\Gamma$ is expansive. So countability cannot be omitted in
 {prf:ref}`thm-metrizability-and-expansive-actions`.
 
-:::{prf:proposition} One-sided shifts are positively expansive
-:label: prop-one-sided-shifts-are-positively-expansive
+For one-sided sequences we use the metric of first differences ({prf:ref}`def-first-difference-metric`). In it two different sequences have
+the distance $2^{-k}$, where $k$ is the first position at which they differ.
 
-Let $A$ be a set with the discrete uniformity, and let $S\subseteq A^{\mathbb{N}}$ be a set with $\sigma(S)\subseteq S$.
+:::{prf:proposition} Uniformity of the metric of first differences
+:label: prop-uniformity-of-first-differences
 
-1. The shift $\sigma\colon S\to S$ is positively expansive.
-1. For $x,y\in A^{\mathbb{N}}$ with $x\neq y$ let $d(x,y)=2^{-k}$, where $k$ is the least number with $x_k\neq y_k$, and let $d(x,x)=0$.
-   This is a metric on $A^{\mathbb{N}}$, its uniformity is the product uniformity, and $\sigma\colon S\to S$ is positively expansive with
-   the constant $\frac12$ for this metric.
+Let $A$ be a set with the discrete uniformity. The uniformity of the metric of first differences on $A^{\mathbb{N}}$ is the product
+uniformity.
 :::
 
 :::{prf:proof}
-(2) If $x$ and $y$ are equal at the positions $0,\dots,k-1$, and if $y$ and $z$ are equal at these positions, then so are $x$ and $z$. Hence
-$d(x,z)\leq\max(d(x,y),d(y,z))$, and $d$ is a metric. We have $d(x,y)<2^{-k}$ if and only if $x$ and $y$ are equal at the positions
-$0,\dots,k$. So the sets $\{(x,y):d(x,y)<2^{-k}\}$ are entourages of the product uniformity, and every entourage of the product uniformity
-contains one of them. So by {prf:ref}`prop-metric-balls`(5) the uniformity of $d$ is the product uniformity. Let $x\neq y$, and let $k$ be
-the least number with $x_k\neq y_k$. Then $\sigma^k(x)$ and $\sigma^k(y)$ differ at the position $0$, and so
-$d(\sigma^k(x),\sigma^k(y))=1>\frac12$.
-
-(1) follows from (2) and {prf:ref}`prop-expansive-constants`(1).
+Let $d$ be the metric, and let $E_n$ be the set of all pairs $(x,y)$ of sequences with $x_i=y_i$ for every $i<n$. By
+{prf:ref}`prop-first-difference-metric`(2) it is the set of all pairs with $d(x,y)\leq2^{-n}$. It contains all pairs with $d(x,y)<2^{-n}$,
+and it is contained in the set of all pairs with $d(x,y)<\varepsilon$ if $2^{-n}<\varepsilon$. So by {prf:ref}`prop-metric-balls`(5) the
+sets $E_n$ with $n\in\mathbb{N}$ form a fundamental system of entourages of the uniformity of $d$. The diagonal of $A\times A$ is an
+entourage of $A$, and so $E_n$ is an entourage of the product uniformity by {prf:ref}`def-initial-uniformity`. By the same definition every
+entourage of the product uniformity contains, for some finite set $F\subseteq\mathbb{N}$, all pairs $(x,y)$ with $x_i=y_i$ for every
+$i\in F$. So it contains $E_n$ if $n$ is greater than all elements of $F$. Hence the two uniformities have a common fundamental system of
+entourages, and they are equal.
 :::
 
-The proof shows that every positive number $\delta<1$ is an expansive constant. By {prf:ref}`cor-subshifts-are-expansive` and
-{prf:ref}`prop-one-sided-shifts-are-positively-expansive` the topological Markov shifts of {prf:ref}`def-topological-markov-shift` are
-expansive if they are two-sided, and positively expansive if they are one-sided.
+:::{prf:proposition} One-sided shifts are positively expansive
+:label: prop-one-sided-shifts-are-positively-expansive
+
+Let $A$ be a set with the discrete uniformity, and let $S\subseteq A^{\mathbb{N}}$ be a set with $\sigma(S)\subseteq S$. The shift
+$\sigma\colon S\to S$ is positively expansive, and for the metric of first differences it is positively expansive with the constant
+$\frac12$.
+:::
+
+:::{prf:proof}
+Let $x,y\in S$ be different sequences, and let $k$ be the first position at which they differ. Then $\sigma^k(x)$ and $\sigma^k(y)$ differ
+at the position $0$, and so $d(\sigma^k(x),\sigma^k(y))=1>\frac12$ for the metric $d$ of first differences. This is the second claim. By
+{prf:ref}`prop-expansive-constants`(1) the map $\sigma\colon S\to S$ is positively expansive for the uniformity of $d$, which by
+{prf:ref}`prop-uniformity-of-first-differences` is the uniformity that is induced by the product uniformity. This is the first claim.
+:::
+
+The proof shows that, for this metric, $\sigma$ is positively expansive with every positive constant $\delta<1$.
+
+By {prf:ref}`cor-subshifts-are-expansive` and {prf:ref}`prop-one-sided-shifts-are-positively-expansive` the topological Markov shifts of
+{prf:ref}`def-topological-markov-shift` are expansive if they are two-sided, and positively expansive if they are one-sided.
 
 Conversely, every expansive action of a group by continuous maps on a compact space is a factor of a subshift over a finite alphabet, and
 positively expansive maps are factors of one-sided subshifts in the same way.
@@ -568,7 +591,7 @@ expansive by {prf:ref}`cor-expansive-actions-on-compact-spaces`(2).
 
 (2) The proof is the same, with $\varphi(x)_n=a$ if $T^n(x)\in C_a$, so that $\varphi(T(x))_n=\varphi(x)_{n+1}$, with
 {prf:ref}`prop-invariant-sets-of-configurations`(2) in place of {prf:ref}`prop-subshifts-of-actions`, and with
-{prf:ref}`prop-one-sided-shifts-are-positively-expansive`(1) in place of {prf:ref}`cor-subshifts-are-expansive`.
+{prf:ref}`prop-one-sided-shifts-are-positively-expansive` in place of {prf:ref}`cor-subshifts-are-expansive`.
 :::
 
 So the subshifts over finite alphabets are, up to conjugacy, the expansive actions of groups by continuous maps on compact zero-dimensional
@@ -656,41 +679,63 @@ choice of the metric.
 
 Let $\varphi$ be an expansive flow of $\mathbb{R}$ on a metric space $X$.
 
-1. Every rest point of $\varphi$ is an isolated point of $X$. In particular, if a metric space has a point that is not isolated, then the
-   flow of its identity maps is not expansive.
+1. Every rest point of $\varphi$ is an isolated point of $X$.
 1. If $X$ is compact, then $\varphi$ has only finitely many rest points.
 :::
 
 :::{prf:proof}
 (1) Let $\delta$ belong to $\varepsilon=1$ by {prf:ref}`def-expansive-flow`. Let $x$ be a rest point, and let $y\in X$ with $d(x,y)<\delta$.
 For the function $s=0$ we have $d(\varphi_t(x),\varphi_{s(t)}(y))=d(x,y)<\delta$ for all $t\in\mathbb{R}$. So there is $u$ with
-$y=\varphi_u(x)=x$. Hence the open ball with the centre $x$ and the radius $\delta$ contains only $x$. All points are rest points of the
-flow of the identity maps.
+$y=\varphi_u(x)=x$. Hence the open ball with the centre $x$ and the radius $\delta$ contains only $x$.
 
 (2) The set of the rest points is the intersection of the sets $\{x:\varphi_t(x)=x\}$ with $t\in\mathbb{R}$. They are closed by
 {prf:ref}`prop-coincidence-set`, because the maps $\varphi_t$ are continuous ({prf:ref}`prop-time-maps`(1)). So it is compact, and it is
 discrete by (1). By {prf:ref}`prop-compact-sets`(6) it is finite.
 :::
 
-:::{prf:example} Flows on the circle and on the annulus
-:label: ex-expansive-flows
+:::{prf:corollary} The flow of the identity maps
+:label: cor-flow-of-the-identity-maps
 
-1. On the circle $\mathbb{R}/\mathbb{Z}$ the flow $\varphi_t(x)=x+t+\mathbb{Z}$ of $\mathbb{R}$ is expansive.
-1. Let $Z$ be a metric space with a point that is not isolated, for example $Z=[1,2]$. Let $Z\times\mathbb{R}/\mathbb{Z}$ carry the metric
-   $\max(d(z,z'),d(x,x'))$. On this space the flow $\varphi_t(z,x)=(z,x+t+\mathbb{Z})$ has no rest points, but it is not expansive.
+If a metric space has a point that is not isolated, then the flow of its identity maps is not expansive.
 :::
 
 :::{prf:proof}
-(1) Let $\varepsilon>0$ and $\delta=\varepsilon$. Let $x$, $y$, and $s$ be as in {prf:ref}`def-expansive-flow`. For $t=0$ we get
-$d(x,y)<\varepsilon$. By the definition of the metric there is $u\in\mathbb{R}$ with $|u|=d(x,y)<\varepsilon$ and
-$y=x+u+\mathbb{Z}=\varphi_u(x)$.
-
-(2) Let $z\in Z$ be a point that is not isolated, let $\delta>0$, and choose $z'\neq z$ with $d(z,z')<\delta$. For $s(t)=t$ and every
-$x\in\mathbb{R}/\mathbb{Z}$ the points $\varphi_t(z,x)$ and $\varphi_t(z',x)$ have the distance $d(z,z')<\delta$ for all $t\in\mathbb{R}$,
-but $(z',x)$ is not in the orbit of $(z,x)$.
+All points are rest points of this flow. If it were expansive, then all points would be isolated by
+{prf:ref}`prop-rest-points-of-expansive-flows`(1).
 :::
 
-For $Z=[1,2]$ the space in (2) is an annulus, on which all points move on concentric circles with the same angular speed.
+In the following example all points lie on one orbit, and two points that are close to each other differ by a short time.
+
+:::{prf:example} The rotation flow of the circle is expansive
+:label: ex-rotation-flow-is-expansive
+
+The flow $\varphi_t(x)=x+t+\mathbb{Z}$ of $\mathbb{R}$ on the circle $\mathbb{R}/\mathbb{Z}$ is expansive.
+:::
+
+:::{prf:proof}
+Let $\varepsilon>0$ and $\delta=\varepsilon$. Let $x$, $y$, and $s$ be as in {prf:ref}`def-expansive-flow`. For $t=0$ we get
+$d(x,y)<\varepsilon$. By the definition of the metric there is $u\in\mathbb{R}$ with $|u|=d(x,y)<\varepsilon$ and
+$y=x+u+\mathbb{Z}=\varphi_u(x)$.
+:::
+
+A flow without rest points need not be expansive. If different orbits run next to each other at an arbitrarily small distance, then the flow
+is not expansive.
+
+:::{prf:example} A flow on an annulus that is not expansive
+:label: ex-flow-on-an-annulus
+
+Let $Z$ be a metric space with a point that is not isolated, for example $Z=[1,2]$. Let $Z\times(\mathbb{R}/\mathbb{Z})$ carry the metric
+$\max(d(z,z'),d(x,x'))$. On this space the flow $\varphi_t(z,x)=(z,x+t+\mathbb{Z})$ of $\mathbb{R}$ has no rest points, but it is not
+expansive.
+:::
+
+:::{prf:proof}
+We have $\varphi_t(z,x)\neq(z,x)$ if $t$ is not an integer. So there are no rest points. Let $z\in Z$ be a point that is not isolated, let
+$\delta>0$, and choose $z'\neq z$ with $d(z,z')<\delta$. For $s(t)=t$ and every $x\in\mathbb{R}/\mathbb{Z}$ the points $\varphi_t(z,x)$ and
+$\varphi_t(z',x)$ have the distance $d(z,z')<\delta$ for all $t\in\mathbb{R}$, but $(z',x)$ is not in the orbit of $(z,x)$.
+:::
+
+For $Z=[1,2]$ this space is homeomorphic to an annulus in the plane, and all points move on concentric circles with the same angular speed.
 
 % history
 
@@ -759,7 +804,7 @@ that the map generates. The finite windows are in `Expansive/FiniteWindow.lean`,
 is in `SymbolicDynamics/Expansive.lean`, and expansive flows are in `Expansive/Flow.lean`, where rest points occur only in the flow of the
 identity maps. Two general facts are in the directory `TauCeti/Topology`. The one behind {prf:ref}`prop-expansive-constants`(1), on families
 of maps that separate the points of a set, is in `MetricSpace/Pseudo/Basic.lean`, and the one behind {prf:ref}`thm-finite-windows`(1), on
-families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The metric of
-{prf:ref}`prop-one-sided-shifts-are-positively-expansive`(2) and its uniformity are in `Mathlib/Topology/MetricSpace/PiNat.lean` (by
-Sébastien Gouëzel). Powers, products, submonoids, homeomorphisms of intervals, the metrizability theorem, periodic points, injective
-positively expansive maps, and the two theorems on factors and conjugates of subshifts are not in these files.
+families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The metric of first differences and its uniformity
+({prf:ref}`prop-uniformity-of-first-differences`) are in `Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel). Powers, products,
+submonoids, homeomorphisms of intervals, the metrizability theorem, periodic points, injective positively expansive maps, and the two
+theorems on factors and conjugates of subshifts are not in these files.

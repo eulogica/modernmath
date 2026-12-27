@@ -21,10 +21,11 @@ It also contains the definition for maps ({prf:ref}`def-specification-property`)
 ({prf:ref}`prop-specification-with-prescribed-gaps`); the independence of the metric on compact spaces
 ({prf:ref}`cor-specification-on-compact-spaces`); iterates and products ({prf:ref}`prop-specification-of-iterates-and-products`); full
 shifts over arbitrary alphabets ({prf:ref}`prop-specification-of-one-sided-full-shifts`); isometries
-({prf:ref}`prop-specification-of-isometries`); examples ({prf:ref}`ex-specification-property`); and the corresponding definition for flows
-({prf:ref}`def-specification-of-flows`) with its first consequences ({prf:ref}`thm-consequences-of-specification-for-flows`), the passage
-from long pieces of orbits to arbitrary ones ({prf:ref}`prop-specification-from-long-segments` and
-{prf:ref}`cor-weak-specification-from-long-segments`), and an example ({prf:ref}`ex-specification-of-flows`).
+({prf:ref}`prop-specification-of-isometries`); examples ({prf:ref}`ex-exchange-of-two-points` and {prf:ref}`ex-specification-property`); and
+the corresponding definition for flows ({prf:ref}`def-specification-of-flows`) with its first consequences
+({prf:ref}`thm-consequences-of-specification-for-flows`), the passage from long pieces of orbits to arbitrary ones
+({prf:ref}`prop-specification-from-long-segments` and {prf:ref}`cor-weak-specification-from-long-segments`), and an example
+({prf:ref}`ex-specification-of-flows`).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. For a map $T$ of a set into itself $T^0$ is the identity, and $T^{n+1}=T\circ T^n$. Metric
 spaces need not be compact, and maps need not be continuous unless this is said. Compact spaces are Hausdorff spaces. The circle
@@ -124,9 +125,27 @@ $u$ and $v$, and let $\tau$ belong to $\varepsilon$ by strong specification. Let
 $n-1$. So $y\in U$ and $T^n(y)\in V$.
 :::
 
-A map with this property is called topologically mixing. Weak specification does not imply it. For example, the map that exchanges the two
-points of a space with two points has weak specification by {prf:ref}`prop-specification-of-isometries`(1), but it is not topologically
-mixing.
+A map with this property is called topologically mixing. Weak specification does not imply it. The following map visits its two points in
+turn, so that one can wait for the right moment, but one cannot prescribe it.
+
+:::{prf:example} The exchange of two points
+:label: ex-exchange-of-two-points
+
+Let $X$ be a metric space with exactly two points, and let $T\colon X\to X$ exchange them. Then $T$ has weak specification, but not strong
+specification.
+:::
+
+:::{prf:proof}
+For all $z,v\in X$ we have $z=v$ or $T(z)=v$. Let $(x_1,n_1),\dots,(x_k,n_k)$ be a list of orbit segments. Let $y=x_1$ and $s_1=0$. If $s_i$
+is already chosen for some $i<k$, then choose $g_i\in\{0,1\}$ with $T^{g_i}(T^{s_i+n_i}(y))=x_{i+1}$, and let $s_{i+1}=s_i+n_i+g_i$. Then
+$T^{s_i}(y)=x_i$, and so $T^{s_i+j}(y)=T^j(x_i)$ for all $i$ and $j$. Hence $y$ $\varepsilon$-shadows the list with the gaps $g_i\leq1$, for
+every $\varepsilon>0$, and $T$ has weak specification.
+
+Let $a$ and $b$ be the two points. The sets $\{a\}$ and $\{b\}$ are open, and $T^n(a)=b$ holds only for odd $n$. So $T$ does not have strong
+specification by {prf:ref}`thm-strong-specification-and-mixing`.
+:::
+
+Irrational rotations of the circle are further examples ({prf:ref}`ex-specification-property`(1)).
 
 (sec-specification-permanence)=
 ## Factors, iterates, and products
@@ -217,10 +236,10 @@ of the segments $(x_i,n_i)$ and $(y_i,n_i)$ with all gaps equal to $\tau$, by {p
 $\varepsilon$-shadows the given list with these gaps.
 :::
 
-Weak specification, by contrast, is not passed on to powers or to products. If $T$ exchanges the two points of a space with two points, then
-$T$ has weak specification by {prf:ref}`prop-specification-of-isometries`. But $T^2$ is the identity map, and the action of $\mathbb{N}$ by
-the powers of $T\times T$ on the space with four points is not transitive. So $T^2$ and $T\times T$ do not have weak specification, by
-{prf:ref}`thm-specification-and-transitivity`.
+Weak specification, by contrast, is not passed on to powers or to products. If $T$ exchanges the two points of a metric space with two
+points, then $T$ has weak specification by {prf:ref}`ex-exchange-of-two-points`. But $T^2$ is the identity map, and the action of
+$\mathbb{N}$ by the powers of $T\times T$ on the space with four points is not transitive. So $T^2$ and $T\times T$ do not have weak
+specification, by {prf:ref}`thm-specification-and-transitivity`.
 
 With strong specification an orbit can visit the neighbourhoods of two points in any prescribed order, at times that are fixed in advance.
 So the number of orbit segments that can be told apart grows exponentially with their length.
@@ -271,17 +290,20 @@ In a full shift an orbit segment is copied by writing down the corresponding wor
 :::{prf:proposition} Full shifts of one-sided sequences
 :label: prop-specification-of-one-sided-full-shifts
 
-Let $A$ be a nonempty set, and let $A^{\mathbb{N}}$ carry the metric $d$ with $d(x,x)=0$ and $d(x,y)=2^{-k}$ for $x\neq y$, where $k$ is the
-least number with $x_k\neq y_k$. The shift $\sigma$ of $A^{\mathbb{N}}$ has strong specification. If $m\in\mathbb{N}$ and
-$2^{-m}<\varepsilon$, then $\tau=m$ belongs to $\varepsilon$ in {prf:ref}`def-specification-property`(b).
+Let $A$ be a nonempty set, and let $A^{\mathbb{N}}$ carry the metric of first differences ({prf:ref}`def-first-difference-metric`). The
+shift $\sigma$ of $A^{\mathbb{N}}$ has strong specification.
 :::
 
 :::{prf:proof}
-Let $(x^{(1)},n_1),\dots,(x^{(k)},n_k)$ be a list of orbit segments, and let $s_1=0$ and $s_{i+1}=s_i+n_i+m$ for $i<k$. The sets
-$J_i=\{s_i,s_i+1,\dots,s_i+n_i+m-1\}$ of positions are pairwise disjoint. So there is $y\in A^{\mathbb{N}}$ with $y_{s_i+c}=x^{(i)}_c$ for
-$0\leq c<n_i+m$ and $1\leq i\leq k$. For $0\leq j<n_i$ and $0\leq c<m$ we have $j+c<n_i+m$, and hence
-$\sigma^{s_i+j}(y)_c=y_{s_i+j+c}=x^{(i)}_{j+c}=\sigma^j(x^{(i)})_c$. So $d(\sigma^{s_i+j}(y),\sigma^j(x^{(i)}))\leq2^{-m}<\varepsilon$.
+Let $\varepsilon>0$, and choose $m\in\mathbb{N}$ with $2^{-m}<\varepsilon$. Let $(x^{(1)},n_1),\dots,(x^{(k)},n_k)$ be a list of orbit
+segments, and let $s_1=0$ and $s_{i+1}=s_i+n_i+m$ for $i<k$. The sets $J_i=\{s_i,s_i+1,\dots,s_i+n_i+m-1\}$ of positions are pairwise
+disjoint. So there is $y\in A^{\mathbb{N}}$ with $y_{s_i+c}=x^{(i)}_c$ for $0\leq c<n_i+m$ and $1\leq i\leq k$. For $0\leq j<n_i$ and
+$0\leq c<m$ we have $j+c<n_i+m$, and hence $\sigma^{s_i+j}(y)_c=y_{s_i+j+c}=x^{(i)}_{j+c}=\sigma^j(x^{(i)})_c$. So $\sigma^{s_i+j}(y)$ and
+$\sigma^j(x^{(i)})$ are equal at the positions $0,\dots,m-1$, and by {prf:ref}`prop-first-difference-metric`(2) their distance is at most
+$2^{-m}<\varepsilon$. Hence $y$ $\varepsilon$-shadows the list with all gaps equal to $m$. So $\sigma$ has strong specification.
 :::
+
+The proof shows that the gap $\tau=m$ suffices for $\varepsilon$ if $2^{-m}<\varepsilon$.
 
 In a topological Markov shift a word can follow another one only after a path in the digraph of the matrix from the last letter of the first
 word to the first letter of the second one. If the matrix is irreducible, then there are such paths of bounded length. If the matrix is
@@ -399,10 +421,9 @@ claims follow from {prf:ref}`prop-specification-of-isometries`.
 
 (3) Let $\pi\colon\{0,1\}^{\mathbb{N}}\to\mathbb{R}/\mathbb{Z}$ be the map with $\pi(x)=\sum_{n\geq0}x_n2^{-n-1}+\mathbb{Z}$. It is
 continuous and surjective by {prf:ref}`lem-binary-expansions`, and $\pi(\sigma(x))=\sum_{n\geq0}x_{n+1}2^{-n-1}+\mathbb{Z}=2\pi(x)$, because
-$x_0$ is an integer. The metric of {prf:ref}`prop-specification-of-one-sided-full-shifts` induces the product topology of the compact space
-$\{0,1\}^{\mathbb{N}}$ by {prf:ref}`prop-one-sided-shifts-are-positively-expansive`(2), and so $\pi$ is uniformly continuous by
-{prf:ref}`thm-heine-cantor`(1). The claim follows from {prf:ref}`prop-specification-of-one-sided-full-shifts` and
-{prf:ref}`thm-specification-of-factors`.
+$x_0$ is an integer. The metric of first differences induces the product topology of the compact space $\{0,1\}^{\mathbb{N}}$ by
+{prf:ref}`prop-first-difference-metric`(3), and so $\pi$ is uniformly continuous by {prf:ref}`thm-heine-cantor`(1). The claim follows from
+{prf:ref}`prop-specification-of-one-sided-full-shifts` and {prf:ref}`thm-specification-of-factors`.
 :::
 
 (sec-specification-of-flows)=
@@ -562,7 +583,7 @@ group $\mathbb{Z}$, to the strong specification of this page.
 The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics/Specification` (by the Tau Ceti contributors).
 Mathlib does not define the specification property. The definitions for maps and for flows, their first consequences, and the statements on
 factors are in `Basic.lean`. They are given there for pseudometric spaces, and a segment is described by the time at which it begins. The
-passage from long to short orbit segments of a flow is in `ShortSegment.lean`. The strong specification of the one-sided full shift, and the
-exchange of two points as an example of a map with weak and without strong specification, are in the files `FullShift.lean` and `Swap.lean`
-of the directory `TauCeti/Examples/Dynamics/Specification`. Prescribed gaps, mixing, iterates and products, the positive entropy,
-topological Markov shifts, general isometries, and the examples of the circle are not in these files.
+passage from long to short orbit segments of a flow is in `ShortSegment.lean`. The strong specification of the one-sided full shift and the
+exchange of two points ({prf:ref}`ex-exchange-of-two-points`) are in the files `FullShift.lean` and `Swap.lean` of the directory
+`TauCeti/Examples/Dynamics/Specification`. Prescribed gaps, mixing, iterates and products, the positive entropy, topological Markov shifts,
+isometric maps in general, and the other examples are not in these files.
