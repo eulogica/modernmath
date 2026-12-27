@@ -118,7 +118,9 @@ Let $F\colon\mathcal C^{\mathrm{op}}\times\mathcal C\to\mathcal D$ be a functor 
 $\mathcal D$, and let $x$ be an object of $\mathcal D$. If $F$ has an end, respectively a coend, then there is a bijection
 \[
 \mathcal D\Bigl(x,\int_cF(c,c)\Bigr)\cong\int_c\mathcal D(x,F(c,c)),
-\qquad\text{respectively}\qquad
+\]
+respectively
+\[
 \mathcal D\Bigl(\int^cF(c,c),x\Bigr)\cong\int_c\mathcal D(F(c,c),x),
 \]
 natural in $x$, which sends a morphism to the family of its composites with the universal wedge or cowedge.
@@ -199,17 +201,21 @@ Let $u_{c,e}\colon x\to F((c,e),(c,e))$ be a family of morphisms. If it is a wed
 every $e$ the family $(u_{c,e})_c$ is a wedge to $F((-,e),(-,e))$. The converse holds as well. For $f\colon c\to c'$ and $g\colon e\to e'$ the morphism $(f,g)$ is $(f,1)(1,g)$, and
 \[
 \begin{aligned}
-F(1,(f,g))\,u_{c,e}&=F(1,(f,1))\,F(1,(1,g))\,u_{c,e}=F(1,(f,1))\,F((1,g),1)\,u_{c,e'}\\
-&=F((1,g),1)\,F(1,(f,1))\,u_{c,e'}=F((1,g),1)\,F((f,1),1)\,u_{c',e'}=F((f,g),1)\,u_{c',e'} .
+F(1,(f,g))\,u_{c,e}&=F(1,(f,1))\,F(1,(1,g))\,u_{c,e}\\
+&=F(1,(f,1))\,F((1,g),1)\,u_{c,e'}\\
+&=F((1,g),1)\,F(1,(f,1))\,u_{c,e'}\\
+&=F((1,g),1)\,F((f,1),1)\,u_{c',e'}\\
+&=F((f,g),1)\,u_{c',e'} .
 \end{aligned}
 \]
 
 Let $w^{c,c'}$ be the universal wedge of $E(c,c')$. Families $u$ that are wedges in $e$ for every $c$ correspond to families of
 morphisms $h_c\colon x\to E(c,c)$, with $u_{c,e}=w^{c,c}_eh_c$. By the naturality of $w^{c,c'}_e$ in $c$ and $c'$, for $f\colon c\to c'$
 \[
-F(1,(f,1))\,u_{c,e}=w^{c,c'}_e\,E(1,f)\,h_c
-\qquad\text{and}\qquad
-F((f,1),1)\,u_{c',e}=w^{c,c'}_e\,E(f,1)\,h_{c'} .
+\begin{aligned}
+F(1,(f,1))\,u_{c,e}&=w^{c,c'}_e\,E(1,f)\,h_c ,\\
+F((f,1),1)\,u_{c',e}&=w^{c,c'}_e\,E(f,1)\,h_{c'} .
+\end{aligned}
 \]
 A morphism into $E(c,c')$ is determined by its composites with all the $w^{c,c'}_e$. So $u$ is also a wedge in $c$ for every $e$ if and only
 if $(h_c)$ is a wedge to $E$. Thus the wedges from $x$ to $F$ correspond to those from $x$ to $E$, compatibly with morphisms $x'\to x$, and

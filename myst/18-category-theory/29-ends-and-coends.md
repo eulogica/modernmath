@@ -119,7 +119,11 @@ $\mathcal D$, and let $x$ be an object of $\mathcal D$. If $F$ has an end, respe
 
 $$
 \mathcal D\Bigl(x,\int_cF(c,c)\Bigr)\cong\int_c\mathcal D(x,F(c,c)),
-\qquad\text{respectively}\qquad
+$$
+
+respectively
+
+$$
 \mathcal D\Bigl(\int^cF(c,c),x\Bigr)\cong\int_c\mathcal D(F(c,c),x),
 $$
 
@@ -204,8 +208,11 @@ every $e$ the family $(u_{c,e})_c$ is a wedge to $F((-,e),(-,e))$. The converse 
 
 $$
 \begin{aligned}
-F(1,(f,g))\,u_{c,e}&=F(1,(f,1))\,F(1,(1,g))\,u_{c,e}=F(1,(f,1))\,F((1,g),1)\,u_{c,e'}\\
-&=F((1,g),1)\,F(1,(f,1))\,u_{c,e'}=F((1,g),1)\,F((f,1),1)\,u_{c',e'}=F((f,g),1)\,u_{c',e'} .
+F(1,(f,g))\,u_{c,e}&=F(1,(f,1))\,F(1,(1,g))\,u_{c,e}\\
+&=F(1,(f,1))\,F((1,g),1)\,u_{c,e'}\\
+&=F((1,g),1)\,F(1,(f,1))\,u_{c,e'}\\
+&=F((1,g),1)\,F((f,1),1)\,u_{c',e'}\\
+&=F((f,g),1)\,u_{c',e'} .
 \end{aligned}
 $$
 
@@ -213,9 +220,10 @@ Let $w^{c,c'}$ be the universal wedge of $E(c,c')$. Families $u$ that are wedges
 morphisms $h_c\colon x\to E(c,c)$, with $u_{c,e}=w^{c,c}_eh_c$. By the naturality of $w^{c,c'}_e$ in $c$ and $c'$, for $f\colon c\to c'$
 
 $$
-F(1,(f,1))\,u_{c,e}=w^{c,c'}_e\,E(1,f)\,h_c
-\qquad\text{and}\qquad
-F((f,1),1)\,u_{c',e}=w^{c,c'}_e\,E(f,1)\,h_{c'} .
+\begin{aligned}
+F(1,(f,1))\,u_{c,e}&=w^{c,c'}_e\,E(1,f)\,h_c ,\\
+F((f,1),1)\,u_{c',e}&=w^{c,c'}_e\,E(f,1)\,h_{c'} .
+\end{aligned}
 $$
 
 A morphism into $E(c,c')$ is determined by its composites with all the $w^{c,c'}_e$. So $u$ is also a wedge in $c$ for every $e$ if and only
