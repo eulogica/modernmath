@@ -195,9 +195,9 @@ $$
 Since $C(\ell,\ell)=\operatorname{Var}_\mu(\ell)$, the last formula is {prf:ref}`prop-rules-for-gaussian-measures`(1).
 
 (2) We have $\varphi_{\ell_{*}\mu}(s)=\varphi_\mu(s\ell)=e^{i\ell(m)s-C(\ell,\ell)s^2/2}$. So $\ell_{*}\mu$ is the normal distribution
-$N(\ell(m),C(\ell,\ell))$, and $\mu$ is Gaussian. Let $m'$ and $C'$ be its mean and covariance. Then $\ell(m')=\ell(m)$ for all $\ell$, so $m'=m$ by the Hahn–Banach theorem
-({prf:ref}`cor-norming-functionals`), and $C'(\ell,\ell)=C(\ell,\ell)$ for all $\ell$. A symmetric bilinear form is
-determined by its values at the pairs $(\ell,\ell)$.
+$N(\ell(m),C(\ell,\ell))$, and $\mu$ is Gaussian. Let $m'$ and $C'$ be its mean and covariance. Then $\ell(m')=\ell(m)$ for all $\ell$,
+so $m'=m$ by the Hahn–Banach theorem ({prf:ref}`cor-norming-functionals`), and $C'(\ell,\ell)=C(\ell,\ell)$ for all $\ell$. A symmetric
+bilinear form is determined by its values at the pairs $(\ell,\ell)$.
 
 (3) This follows from (1) and {prf:ref}`thm-uniqueness-characteristic-functions`.
 :::
