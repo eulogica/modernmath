@@ -230,7 +230,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    (`def:ruc` / `def-ruc`).
 6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
    "the editor": name him in the History of a page as its attributions do (Lupini, or
-   LogicArtificialis for the preprints whose results are credited to it).
+   LogicArtificialis for the preprints whose results are credited to it). The two roles are
+   kept apart: Martino Lupini is the controller of personal data, and the privacy notices
+   name him as that (`latex/tools/privacy.html`, `tools/logibot/privacy.html`);
+   LogicArtificialis is the editor everywhere else.
    The introductions of the areas carry no status notes on the pages.
 7. **Write every page so that it can become a roadmap for Tau Ceti** (LEAN-PLAN.md,
    "Exporting to Tau Ceti as roadmaps"): each statement unambiguous, with its
@@ -957,6 +960,21 @@ way upstream").
   covers. Copy code from elsewhere only if its licence allows it, with its notice. `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
   and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
   figures from works whose licence does not allow it.
+* **Privacy.** The notice at `/privacy/` is `latex/tools/privacy.html`, and every view links to
+  it. It must stay true: a change to what the site, its host or LogiBot does with personal data
+  changes the notice and its date in the same pull request. In particular:
+  * no page loads a script, a style sheet, a font, a picture or a frame from another host, which
+    would then know the network address of the reader. `latex/tools/libraries.py` copies the
+    libraries (MathJax, KaTeX, D3, dagre) from npm to `/vendor/`, at the versions and with the
+    checksums given there, and points the theme of the MyST site to them; `check_site.py` stops
+    the build at a page that loads from elsewhere;
+  * the site sets no cookies and counts no readers, and the words of a search stay in the
+    browser: in an address they stand after `#`, as in `/search/#q=...`, never after `?`;
+  * pages say of living people only what their published work shows: name, work, date, result.
+    Nothing from private letters or messages without the consent of the people in them, and
+    nothing about health, beliefs, family or private life;
+  * a request about personal data goes to Martino Lupini the same day, since it must be answered
+    within one month.
 * `latex/tools/dates.py` reads from the history when the text of each page last changed
   (moves, front matter and spacing do not count), for the foot and the head of the page,
   the sitemap and the copies. The workflow checks out the whole history for it.

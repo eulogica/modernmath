@@ -75,7 +75,7 @@ else watch(n)})})})
 .observe(document.body,{childList:true,subtree:true});
 addEventListener("beforeprint",function(){document.querySelectorAll("math").forEach(draw)})
 })</script>"""
-HEAD = (f'{DONE}<script defer src="https://cdn.jsdelivr.net/npm/katex@{KATEX}/dist/katex.min.js" '
+HEAD = (f'{DONE}<script defer src="/vendor/katex@{KATEX}/dist/katex.min.js" '
         f'integrity="{INTEGRITY}" crossorigin="anonymous"></script>{DRAW}'
         "<style>:not(.katex-mathml)>math{font-size:1.15em}</style>")
 

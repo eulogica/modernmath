@@ -108,6 +108,12 @@ specification and the programs that write the dropdown.
 
 ## Proposing a change
 
+**What becomes public.** This repository is public. Your GitHub name, the name and the email
+address in your commits, and what you write in issues and pull requests can be read and copied
+by anyone, and stay in the history. To keep your address private, turn on "Keep my email
+addresses private" in the email settings of GitHub before you commit. Do not write here about
+other people's private lives. The [privacy notice](https://modernmath.com/privacy/) says more.
+
 ### Small corrections, in the browser
 
 1. Click the pencil icon, or an "edit" link in the source links of the page.

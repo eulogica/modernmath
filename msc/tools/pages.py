@@ -74,7 +74,7 @@ SUBJECT_HUBS = {
     "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
 }
 MATHJAX = ('<script>MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"}};</script>\n'
-           '<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>')
+           '<script src="/vendor/mathjax@3.2.2/es5/tex-svg.js" async></script>')
 
 
 def esc(s):
@@ -473,7 +473,7 @@ def page(t, code, guide=None, lib=None):
                    + guide_html(t, code, guide))
     return f'''<!DOCTYPE html>
 <html lang="en">{head_html(t, code, guide, f'<link rel="stylesheet" href="{BASE}msc.css">')}<body>
-<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
+<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a><a href="/privacy/">Privacy</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
 {heading}
@@ -516,7 +516,7 @@ SUN = ("M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-
 SITE_NAV = [("Guide", "/guide/"), ("Search", "/search/"),
             ("Explore", [("Tree of subjects", BASE), ("Dependency graphs", "/depgraph/"),
                          ("Proof trees", "/proof-tree/"), ("Atlas", "/atlas/")]),
-            ("LaTeX version", "/latex/")]
+            ("LaTeX version", "/latex/"), ("Privacy", "/privacy/")]
 # The theme that the reader chose on a MyST page holds here too, and the other way round.
 THEME = ('<script>document.documentElement.classList.add(localStorage.getItem("myst:theme")??'
          '(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"))</script>')

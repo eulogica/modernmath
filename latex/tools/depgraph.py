@@ -184,7 +184,7 @@ body {{ font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-wid
 table {{ border-collapse: collapse; width: 100%; }} td, th {{ padding: .3rem .5rem; border-bottom: 1px solid #d6dbe0; text-align: left; }}
 td.n {{ text-align: right; }}
 </style></head><body>
-<p><a href="../">ModernMath</a></p>
+<p><a href="../">ModernMath</a> · <a href="../privacy/">Privacy</a></p>
 <h1>Dependency graphs</h1>
 <form class="mm-search" action="../search/" role="search" data-here="graph" style="max-width:28rem"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form>
 <p>One page for each area of ModernMath: the statements of the area and what each rests on,
