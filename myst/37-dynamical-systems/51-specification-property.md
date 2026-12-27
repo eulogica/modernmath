@@ -565,4 +565,4 @@ factors are in `Basic.lean`. They are given there for pseudometric spaces, and a
 passage from long to short orbit segments of a flow is in `ShortSegment.lean`. The strong specification of the one-sided full shift, and the
 exchange of two points as an example of a map with weak and without strong specification, are in the files `FullShift.lean` and `Swap.lean`
 of the directory `TauCeti/Examples/Dynamics/Specification`. Prescribed gaps, mixing, iterates and products, the positive entropy,
-topological Markov shifts, and general isometries are not in these files.
+topological Markov shifts, general isometries, and the examples of the circle are not in these files.

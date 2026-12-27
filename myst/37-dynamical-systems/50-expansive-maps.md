@@ -751,12 +751,15 @@ quotient of a suspension of a subshift (Theorem 6, p. 187, and Theorem 10, p. 19
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics` (by the Tau Ceti contributors). Mathlib does not
-define expansive maps. Expansive actions on uniform spaces, expansive permutations and positively expansive maps with a given constant, and
-the results on isometries are in `Expansive.lean`. There the constants are defined for pseudometric spaces and for arbitrary real numbers,
-and the expansiveness of a bijective map is expressed by the action of the cyclic group that the map generates. The finite windows are in
-`Expansive/FiniteWindow.lean`, the expansiveness of subshifts and of the one-sided shift is in `SymbolicDynamics/Expansive.lean`, and
-expansive flows are in `Expansive/Flow.lean`. The general fact behind {prf:ref}`prop-expansive-constants`(1), on families of maps that
-separate the points of a set, is in `TauCeti/Topology/MetricSpace/Pseudo/Basic.lean`. Powers, products, submonoids, homeomorphisms of
-intervals, the metrizability theorem, periodic points, injective positively expansive maps, and the two theorems on factors and conjugates
-of subshifts are not in these files.
+The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics` (by the Tau Ceti contributors), and to Mathlib
+for the metric on sequences. Mathlib does not define expansive maps. Expansive actions on uniform spaces, expansive permutations and
+positively expansive maps with a given constant, and the results on isometries are in `Expansive.lean`. There the constants are defined for
+pseudometric spaces and for arbitrary real numbers, and the expansiveness of a bijective map is expressed by the action of the cyclic group
+that the map generates. The finite windows are in `Expansive/FiniteWindow.lean`, the expansiveness of subshifts and of the one-sided shift
+is in `SymbolicDynamics/Expansive.lean`, and expansive flows are in `Expansive/Flow.lean`, where rest points occur only in the flow of the
+identity maps. Two general facts are in the directory `TauCeti/Topology`. The one behind {prf:ref}`prop-expansive-constants`(1), on families
+of maps that separate the points of a set, is in `MetricSpace/Pseudo/Basic.lean`, and the one behind {prf:ref}`thm-finite-windows`(1), on
+families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The metric of
+{prf:ref}`prop-one-sided-shifts-are-positively-expansive`(2) and its uniformity are in `Mathlib/Topology/MetricSpace/PiNat.lean` (by
+Sébastien Gouëzel). Powers, products, submonoids, homeomorphisms of intervals, the metrizability theorem, periodic points, injective
+positively expansive maps, and the two theorems on factors and conjugates of subshifts are not in these files.
