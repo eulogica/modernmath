@@ -1,40 +1,46 @@
 (sec-flows-and-semiflows)=
 # Flows and semiflows
 
-A flow on a topological space is a continuous action of time: every time gives a map of the space into itself, the time zero gives the
-identity, and the map of a sum of two times is the composite of the maps of the two times. If the time runs through the real numbers, a flow
-is a one-parameter group of homeomorphisms. For example the maps $\varphi_t(x)=e^{-t}x$ of $\mathbb{R}^n$ form a flow. It has one rest
-point, the origin, and every other point moves on a ray towards the origin without reaching it. If only the times $t\geq0$ are allowed, one
-speaks of a semiflow, and if the time runs through the natural numbers, a flow consists of the iterates of one continuous map.
+A flow on a topological space is a continuous action of time on the space: every time gives a map of the space into itself, the time zero
+gives the identity, and the sum of two times gives the composite of their maps. If the times are the real numbers, then a flow is a
+one-parameter group of homeomorphisms. If only the times $t\geq0$ are allowed, it is called a semiflow, and for the natural numbers it
+consists of the iterates of one continuous map. For example, the maps $\varphi_t(x)=e^{-t}x$ of $\mathbb{R}^n$ form a flow. The origin is
+its only rest point, and every other point moves on a ray towards the origin without reaching it. For $x\neq0$ the number $-\log\|x\|$ grows
+by $t$ in the time $t$. So it serves as a clock, and on the complement of the origin the flow is conjugate to a translation flow on the
+product of the real line and the unit sphere ({prf:ref}`thm-time-coordinates`).
 
-This page contains, as its main results, the description of the flows that are conjugate to a translation by means of time coordinates
-({prf:ref}`thm-time-coordinates` and {prf:ref}`cor-parallelisable-flows`); the theorem that the time maps of a flow of the real line are
-homotopic to the identity ({prf:ref}`cor-time-maps-homotopic-to-the-identity`); the behaviour of invariant sets and orbits
+This page contains, as its main results, the description, by means of time coordinates, of the flows of the real line that are conjugate to
+a translation ({prf:ref}`thm-time-coordinates` and {prf:ref}`cor-parallelisable-flows`); the theorem that the time maps of a flow of the
+real line are homotopic to the identity ({prf:ref}`cor-time-maps-homotopic-to-the-identity`); the behaviour of invariant sets and orbits
 ({prf:ref}`prop-flow-invariant-sets` and {prf:ref}`prop-flow-orbits`); and the description of the finite forward orbits of a map
 ({prf:ref}`prop-finite-forward-orbits`).
 
 It also contains the definitions of flows ({prf:ref}`def-topological-flow`), of invariant sets ({prf:ref}`def-flow-invariant-set`), of
-orbits and rest points ({prf:ref}`def-flow-orbit`), of the operations on flows, such as restriction and reversal
-({prf:ref}`def-operations-on-flows`), of semiconjugacies and factors ({prf:ref}`def-semiconjugacy-of-flows`), and of parallelisable flows
-({prf:ref}`def-parallelisable-flow`); the flows of $\mathbb{N}$ and $\mathbb{Z}$ ({prf:ref}`prop-discrete-time-flows`); the time maps
-({prf:ref}`prop-time-maps`) and their uniform convergence on compact spaces ({prf:ref}`prop-uniform-convergence-of-time-maps`); flows of
-connected monoids ({prf:ref}`prop-flows-of-connected-monoids`); examples ({prf:ref}`ex-topological-flows`); invariance under a change of
-time ({prf:ref}`prop-invariance-and-change-of-time`); the rules for semiconjugacies ({prf:ref}`prop-semiconjugacies-of-flows`,
-{prf:ref}`prop-orbits-under-semiconjugacies`, and {prf:ref}`prop-convergence-of-trajectories-under-inducing-maps`); two consequences of
-compactness for the times at which points and open sets are reached ({prf:ref}`lem-points-joined-by-compact-times`,
-{prf:ref}`prop-divergence-of-times`, and {prf:ref}`prop-uniform-hitting-time`); homotopies along trajectories
-({prf:ref}`prop-homotopy-along-trajectories` and {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`); the properness of flows
-with a time coordinate ({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); the time skew map ({prf:ref}`prop-time-skew-map`); and
-integrals along orbits ({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the
+operations on flows, such as restriction and reversal ({prf:ref}`def-operations-on-flows`), of orbits and rest points
+({prf:ref}`def-flow-orbit`), of semiconjugacies and factors ({prf:ref}`def-semiconjugacy-of-flows`), and of parallelisable flows
+({prf:ref}`def-parallelisable-flow`); the properties of the time maps ({prf:ref}`prop-time-maps`) and their uniform convergence on compact
+spaces ({prf:ref}`prop-uniform-convergence-of-time-maps`); the flows of $\mathbb{N}$ and $\mathbb{Z}$ ({prf:ref}`prop-discrete-time-flows`)
+and of connected monoids ({prf:ref}`prop-flows-of-connected-monoids`); examples ({prf:ref}`ex-topological-flows`); the invariant sets and
+the orbits after a change of time ({prf:ref}`prop-invariance-and-change-of-time`); the rules for semiconjugacies
+({prf:ref}`prop-semiconjugacies-of-flows`) and their effect on orbits and on convergence ({prf:ref}`prop-orbits-under-semiconjugacies` and
+{prf:ref}`prop-convergence-of-trajectories-under-inducing-maps`); consequences of compactness for the times at which points and open sets
+are reached ({prf:ref}`lem-points-joined-by-compact-times`, {prf:ref}`prop-divergence-of-times`, and {prf:ref}`prop-uniform-hitting-time`);
+homotopies along trajectories ({prf:ref}`prop-homotopy-along-trajectories` and
+{prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`); the properness of flows with a time coordinate
+({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); the time skew map ({prf:ref}`prop-time-skew-map`); and integrals and time
+averages along orbits ({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the
 subject of [](#sec-omega-limit-sets).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. A topological monoid ({prf:ref}`def-unit-topology`) whose elements are regarded as times is
 written additively, with the neutral element $0$, also if its addition is not commutative. The monoids $\mathbb{N}$ and $\mathbb{Z}$ carry
 the discrete topology, $[0,\infty)$ and $\mathbb{R}$ carry the usual topology, and all four carry the usual order. Unlike on other pages of
-this area, compact spaces need not be Hausdorff spaces.
+this area, compact spaces and topological groups need not be Hausdorff spaces.
 
 (sec-flow-time-maps)=
 ## Flows and their time maps
+
+The times of a flow form a topological monoid. So one definition covers the flows of the real line, the semiflows, and the iteration of a
+map.
 
 :::{prf:definition} Flow, semiflow
 :label: def-topological-flow
@@ -53,33 +59,10 @@ An *ordered topological monoid* is a topological monoid $T$ with a preorder $\le
 $r,s,t\in T$. In this case $T_+=\{t\in T:t\geq0\}$ is a submonoid of $T$, because $s+t\geq s+0=s\geq0$ for $s,t\geq0$.
 :::
 
-The conditions say that $T$ acts on $X$ and that the action is continuous. In {prf:ref}`def-flow` the word flow has a narrower meaning:
-there a topological group acts, and the space is compact and not empty. The word flow without further qualification often means a flow of
-$\mathbb{R}$. Local flows, in which a trajectory is defined only for a part of the times, are not treated here.
-
-:::{prf:proposition} Flows of the natural numbers and of the integers
-:label: prop-discrete-time-flows
-
-Let $X$ be a topological space.
-
-1. If $f\colon X\to X$ is a continuous map, then $\varphi_n=f^n$ defines a flow $\varphi$ of $\mathbb{N}$ on $X$. Every flow of $\mathbb{N}$
-   on $X$ is of this form for exactly one continuous map $f$, namely $f=\varphi_1$.
-1. If $f$ is a homeomorphism of $X$ onto itself, then $\varphi_n=f^n$ defines a flow $\varphi$ of $\mathbb{Z}$ on $X$. Every flow of
-   $\mathbb{Z}$ on $X$ is of this form for exactly one homeomorphism $f$, namely $f=\varphi_1$.
-:::
-
-:::{prf:proof}
-Let $T$ be $\mathbb{N}$ or $\mathbb{Z}$, and let $\varphi\colon T\times X\to X$ be a map. The sets $\{n\}\times X$ are open and cover
-$T\times X$. So $\varphi$ is continuous if and only if its restriction to each of them is continuous ({prf:ref}`prop-pasting`(1)), that is,
-if and only if every map $\varphi_n$ is continuous ({prf:ref}`prop-product-sections`(2)). The iterates of a continuous map are continuous,
-and so are all powers of a homeomorphism. Together with $f^0=\mathrm{id}$ and $f^{m+n}=f^m\circ f^n$ this gives the first claims of (1) and
-(2).
-
-Conversely let $\varphi$ be a flow of $T$, and let $f=\varphi_1$. From $\varphi_{n+1}=\varphi_1\circ\varphi_n$ we get $\varphi_n=f^n$ for
-$n\in\mathbb{N}$ by induction. If $T=\mathbb{Z}$, then $\varphi_{-n}\circ\varphi_n=\varphi_n\circ\varphi_{-n}=\varphi_0=\mathrm{id}$. So $f$
-is a homeomorphism with the inverse $\varphi_{-1}$, and $\varphi_{-n}=f^{-n}$ for $n\in\mathbb{N}$. The map $f$ is determined by $\varphi$,
-since $f=\varphi_1$.
-:::
+The conditions say that $T$ acts on $X$ and that the action is continuous. A flow in the narrower sense of {prf:ref}`def-flow` is a flow as
+here whose times form a Hausdorff topological group and whose space is a nonempty compact Hausdorff space. The word flow without further
+qualification often means a flow of $\mathbb{R}$. Local flows, in which a trajectory is defined only for a part of the times, are not
+treated here.
 
 :::{prf:proposition} Time maps
 :label: prop-time-maps
@@ -101,6 +84,35 @@ $\varphi_{(n+1)t}=\varphi_t\circ\varphi_{nt}$ by induction.
 (3) We have $\varphi_t\circ\varphi_{-t}=\varphi_{-t}\circ\varphi_t=\varphi_0=\mathrm{id}$, and both maps are continuous by (1).
 :::
 
+For the discrete monoids $\mathbb{N}$ and $\mathbb{Z}$ a flow is determined by its time map for the time $1$.
+
+:::{prf:proposition} Flows of the natural numbers and of the integers
+:label: prop-discrete-time-flows
+
+Let $X$ be a topological space.
+
+1. If $f\colon X\to X$ is a continuous map, then $\varphi_n=f^n$ defines a flow $\varphi$ of $\mathbb{N}$ on $X$. Every flow of $\mathbb{N}$
+   on $X$ is of this form for exactly one continuous map $f$, namely $f=\varphi_1$.
+1. If $f$ is a homeomorphism of $X$ onto itself, then $\varphi_n=f^n$ defines a flow $\varphi$ of $\mathbb{Z}$ on $X$. Every flow of
+   $\mathbb{Z}$ on $X$ is of this form for exactly one homeomorphism $f$, namely $f=\varphi_1$.
+:::
+
+:::{prf:proof}
+Let $T$ be $\mathbb{N}$ or $\mathbb{Z}$, and let $\varphi\colon T\times X\to X$ be a map. The sets $\{n\}\times X$ are open and cover
+$T\times X$. So $\varphi$ is continuous if and only if its restriction to each of them is continuous ({prf:ref}`prop-pasting`(1)), that is,
+if and only if every map $\varphi_n$ is continuous ({prf:ref}`prop-product-sections`(2)). The iterates of a continuous map are continuous,
+and so are all powers of a homeomorphism. Together with $f^0=\mathrm{id}$ and $f^{m+n}=f^m\circ f^n$ this gives the first claims of (1) and
+(2).
+
+Conversely let $\varphi$ be a flow of $T$, and let $f=\varphi_1$. By {prf:ref}`prop-time-maps`(1) the map $f$ is continuous, and
+$\varphi_n=f^n$ for $n\in\mathbb{N}$. If $T=\mathbb{Z}$, then $f$ is a homeomorphism, and $\varphi_{-n}$ is the inverse of $\varphi_n=f^n$
+for $n\in\mathbb{N}$, by {prf:ref}`prop-time-maps`(3). So $\varphi_{-n}=f^{-n}$. The map $f$ is determined by $\varphi$, since
+$f=\varphi_1$.
+:::
+
+If the times form a connected space, then every point stays in its connected component. In particular a flow of $\mathbb{R}$ on a discrete
+space moves no point.
+
 :::{prf:proposition} Flows of connected monoids
 :label: prop-flows-of-connected-monoids
 
@@ -119,6 +131,8 @@ contains $\varphi_0(x)=x$. Hence it is contained in the connected component of $
 (2) By (1) and the definition of a totally disconnected space the set consists of the point $x$ alone. Discrete spaces are totally
 disconnected by {prf:ref}`prop-totally-separated-spaces`.
 :::
+
+On a compact space the time maps depend continuously on the time, uniformly in the point.
 
 :::{prf:proposition} Uniform convergence of the time maps
 :label: prop-uniform-convergence-of-time-maps
@@ -165,6 +179,8 @@ $t$ have the same image under $\varphi_t$, whereas the time maps of a flow of $\
 (sec-flow-invariance)=
 ## Invariant sets and orbits
 
+A set is invariant if no trajectory that starts in the set leaves it.
+
 :::{prf:definition} Invariant set, forward invariant set, maximal invariant subset
 :label: def-flow-invariant-set
 
@@ -180,10 +196,10 @@ is the *maximal invariant subset* of $P$.
 :::
 
 This is the notion of invariance for actions of monoids in {prf:ref}`def-minimal-action`. Every invariant set is forward invariant, and the
-two notions agree if $t\geq0$ for all $t\in T$, as in $\mathbb{N}$ and in $[0,\infty)$. Often $\varphi_t(A)=A$ is required in place of
-$\varphi_t(A)\subseteq A$. For groups this is the same by {prf:ref}`prop-flow-invariant-sets`(2), but not for semiflows: in
-{prf:ref}`ex-topological-flows`(5) the set $[0,1]$ is invariant, and $\varphi_t([0,1])=\{0\}$ for $t\geq1$. The name of
-$\operatorname{Inv}_\varphi(P)$ is justified by {prf:ref}`prop-flow-invariant-sets`(4).
+two notions agree if $t\geq0$ for all $t\in T$, as in $\mathbb{N}$ and in $[0,\infty)$. The word invariant is also used for the stronger
+condition that $\varphi_t(A)=A$ for all $t\in T$. For groups the two conditions are equivalent by {prf:ref}`prop-flow-invariant-sets`(2),
+but not for semiflows: in {prf:ref}`ex-topological-flows`(5) the set $[0,1]$ is invariant, and $\varphi_t([0,1])=\{0\}$ for $t\geq1$. The
+name of $\operatorname{Inv}_\varphi(P)$ is justified by {prf:ref}`prop-flow-invariant-sets`(4).
 
 :::{prf:proposition} Invariant sets
 :label: prop-flow-invariant-sets
@@ -202,7 +218,6 @@ Let $\varphi$ be a flow of a topological monoid $T$ on a topological space $X$.
 :::
 
 :::{prf:proof}
-
 (1) The statements on unions and intersections are clear. Let $\varphi_t(A)\subseteq A$. Since $\varphi_t$ is continuous, we have
 $\varphi_t(\overline{A})\subseteq\overline{\varphi_t(A)}\subseteq\overline{A}$ ({prf:ref}`thm-continuity-criteria`).
 
@@ -218,6 +233,9 @@ $\varphi_t(x)\in\operatorname{Inv}_\varphi(P)$. With $t=0$ we get $x\in P$. If $
 $\varphi_t(x)\in A\subseteq P$ for all $t\in T$. Finally $\operatorname{Inv}_\varphi(P)$ is the intersection of the sets $\varphi_t^{-1}(P)$
 with $t\in T$, which are closed if $P$ is closed.
 :::
+
+New flows arise from a given flow by a change of the times, by restriction to an invariant set, by products, and by transport to another
+space.
 
 :::{prf:definition} Operations on flows
 :label: def-operations-on-flows
@@ -240,6 +258,8 @@ In each case the map is continuous, as a composite of continuous maps, and the t
 those for $\varphi$ and $\psi$, since $h(0)=0$ and $h(s+s')=h(s)+h(s')$ in (1). The map $t\mapsto-t$ is a homomorphism because $T$ is
 commutative.
 :::
+
+The orbit of a point is the set through which its trajectory runs.
 
 :::{prf:definition} Orbit, forward orbit, rest point
 :label: def-flow-orbit
@@ -285,6 +305,9 @@ $\varphi_t(x)=\varphi_t(\varphi_{-t}(x))=\varphi_0(x)=x$. The case $t=0$ is clea
 {prf:ref}`prop-coincidence-set`(1).
 :::
 
+The invariant sets, the orbits, and the rest points of a flow depend only on the set of its time maps, and not on the way in which the times
+label these maps. So they remain the same if the time is reversed.
+
 :::{prf:proposition} Invariance, orbits, and changes of time
 :label: prop-invariance-and-change-of-time
 
@@ -309,6 +332,9 @@ of them if $h$ is surjective. The three notions depend only on the set of the ti
 
 (sec-forward-orbits-of-a-map)=
 ## Forward orbits of a map
+
+The next proposition is about maps of sets and needs no topology. A forward orbit is finite if and only if the iterates reach a periodic
+point, and then the points of the orbit are the first iterates.
 
 :::{prf:proposition} Finite forward orbits
 :label: prop-finite-forward-orbits
@@ -347,6 +373,8 @@ $N$ points is reached after fewer than $N$ steps.
 (sec-flow-semiconjugacies)=
 ## Semiconjugacies
 
+Flows on different spaces with the same times are compared by maps that carry trajectories to trajectories.
+
 :::{prf:definition} Semiconjugacy, conjugacy, factor
 :label: def-semiconjugacy-of-flows
 
@@ -357,8 +385,8 @@ $\varphi$ to $\psi$ is an equivariant homeomorphism $X\to Y$. If there is one, t
 :::
 
 A map is equivariant if and only if it semiconjugates $\varphi_t$ to $\psi_t$ for every $t\in T$, in the sense of Page
-{prf:ref}`sec-periodic-points`. For the flows of a topological group on nonempty compact spaces the continuous equivariant maps are the
-$G$-maps of {prf:ref}`def-flow`, and the factors are the same as there.
+{prf:ref}`sec-periodic-points`. For the flows of {prf:ref}`def-flow` the continuous equivariant maps are the $G$-maps, and the factors are
+the same as there.
 
 :::{prf:proposition} Rules for semiconjugacies
 :label: prop-semiconjugacies-of-flows
@@ -428,6 +456,8 @@ $\psi_t(\pi(y))$ tends to $\pi(x)$. Homeomorphisms and inclusions of subspaces a
 (sec-flow-compactness)=
 ## Times and compactness
 
+The statements of this section use compactness to control the times at which a point or a set is reached.
+
 :::{prf:lemma} Points joined by times in a compact set
 :label: lem-points-joined-by-compact-times
 
@@ -440,6 +470,9 @@ The maps $(t,(x,y))\mapsto\varphi_t(x)$ and $(t,(x,y))\mapsto y$ from $K\times(X
 $\{(t,(x,y)):\varphi_t(x)=y\}$ is closed in $K\times(X\times X)$ ({prf:ref}`prop-coincidence-set`(1)). The set in question is its image
 under the projection to $X\times X$, and this projection is a closed map, because $K$ is a compact space ({prf:ref}`thm-closed-projection`).
 :::
+
+So a limit of points $(y_i,\varphi_{t_i}(y_i))$ with bounded times $t_i$ consists again of a point and of a point of its orbit. If the limit
+is not of this kind, then the times are unbounded.
 
 :::{prf:proposition} Times between points that no time joins
 :label: prop-divergence-of-times
@@ -475,6 +508,8 @@ $\varphi_t(x)\in W$ with $t>0$, then there is $u$ with $t<u$, and $x\in W_u$. So
 
 (sec-flow-homotopies)=
 ## Homotopies along trajectories
+
+A flow of the real line passes continuously from the identity to each of its time maps. More generally, the times may depend on the point.
 
 :::{prf:proposition} Homotopies along trajectories
 :label: prop-homotopy-along-trajectories
@@ -526,10 +561,14 @@ The two composites are the maps $A\to A$ and $B\to B$ that are given by $\varphi
 :::
 
 For semiflows {prf:ref}`prop-homotopy-along-trajectories` holds with the same proof if $\tau_0$ and $\tau_1$ have values in $[0,\infty)$. So
-the first corollary for $t\geq0$ and the second corollary hold for semiflows as well.
+{prf:ref}`cor-time-maps-homotopic-to-the-identity` for times $t\geq0$ and {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets` hold
+for semiflows as well.
 
 (sec-flow-time-coordinates)=
 ## Time coordinates and parallelisable flows
+
+The simplest flows without rest points move every point of a product $\mathbb{R}\times S$ along the first factor. The flows that are
+conjugate to such a translation are those for which a continuous function measures the time.
 
 :::{prf:definition} Time coordinate, parallelisable flow
 :label: def-parallelisable-flow
@@ -592,14 +631,17 @@ $(\varphi_t(x),x)$ to $(t,x)$. So the map in question has a continuous left inve
 By {prf:ref}`prop-coincidence-set`(4) it is a closed embedding, and closed embeddings are proper ({prf:ref}`prop-proper-map-examples`(1)).
 :::
 
-The proof shows that the map in {prf:ref}`prop-flows-with-a-time-coordinate-are-proper` is a closed embedding.
+The proof shows that this map is a closed embedding.
 
-The proofs of the last three statements use only that $\mathbb{R}$ is a topological group. So they hold for the flows of every topological
-group $T$, with $T$ in the place of $\mathbb{R}$, where $c(y)-c(x)$ stands for $c(y)+(-c(x))$. In {prf:ref}`ex-topological-flows`(2) the
-identity map is a time coordinate. The flow $\varphi_t(x)=e^{-t}x$ on $E\setminus\{0\}$, where $E$ is a real normed space, has the time
-coordinate $c(x)=-\log\|x\|$, and $S$ is the unit sphere. So $E\setminus\{0\}$ is homeomorphic to the product of $\mathbb{R}$ and the unit
-sphere. The flow on the circle in {prf:ref}`ex-topological-flows`(4) has no time coordinate, since $\varphi_{2\pi}(z)=z$, whereas
-$2\pi+c(z)\neq c(z)$.
+The proofs of {prf:ref}`thm-time-coordinates`, {prf:ref}`cor-parallelisable-flows`, and
+{prf:ref}`prop-flows-with-a-time-coordinate-are-proper` use only that $\mathbb{R}$ is a topological group. So these statements hold for the
+flows of every topological group $T$, with $T$ in the place of $\mathbb{R}$, where $c(y)-c(x)$ stands for $c(y)+(-c(x))$. For the
+translation flow in {prf:ref}`ex-topological-flows`(2) the identity map is a time coordinate. The flow $\varphi_t(x)=e^{-t}x$ on
+$E\setminus\{0\}$, where $E$ is a real normed space, has the time coordinate $c(x)=-\log\|x\|$, and $S$ is the unit sphere. So
+$E\setminus\{0\}$ is homeomorphic to the product of $\mathbb{R}$ and the unit sphere. The flow on the circle in
+{prf:ref}`ex-topological-flows`(4) has no time coordinate, since $\varphi_{2\pi}(z)=z$, whereas $2\pi+c(z)\neq c(z)$.
+
+The product of the translation flow of a group on itself and an arbitrary flow is always parallelisable. The conjugacy is explicit.
 
 :::{prf:proposition} Time skew map
 :label: prop-time-skew-map
@@ -632,6 +674,9 @@ open sets are open ({prf:ref}`prop-induced-sigma-algebras`).
 
 (sec-flow-orbit-integrals)=
 ## Integrals along orbits
+
+A trajectory that starts at another point of the same orbit is the same trajectory with a shift of the time. So the integral of a bounded
+function over a long time interval changes only by a bounded amount.
 
 :::{prf:proposition} Integrals along an orbit and the choice of its starting point
 :label: prop-phase-shift-of-orbit-integrals
@@ -671,40 +716,60 @@ $\frac{2M|v|}b$ for $b>0$.
 
 % history
 
-For Birkhoff in 1912 a dynamical system is a system of ordinary differential equations of the first order with analytic right-hand sides (p.
-306 of {cite}`Birkhoff1912`). Nemytskii's survey of 1949 discusses how the abstract notion arose, and says that its introduction cannot be
-ascribed to one person (pp. 102–103 of {cite}`Nemytskii1949`). It quotes Birkhoff's recollection that he had pointed out in lectures of 1920
-that his theory extends to abstract spaces, and it reports that Markov spoke on abstract dynamical systems in Moscow in 1930, that a note of
-Markov of 1931 on minimal sets contains the first published definition, and that at about the same time two notes of Whitney of 1932 on
-regular families of curves list all the conditions of a dynamical system. We have not seen these notes. In the survey itself a dynamical
-system is a one-parameter group of transformations of a complete separable metric space, continuous in the time and the point together
-(Chapter I, § 1, p. 92 of {cite}`Nemytskii1949`). It defines trajectories and half-trajectories (p. 92 of {cite}`Nemytskii1949`), and it
-calls a set invariant if every map of the group maps it onto itself (Definition 3, p. 93 of {cite}`Nemytskii1949`).
+For Birkhoff in 1912 a dynamical system is given by a system of ordinary differential equations of the first order with analytic right-hand
+sides (p. 306 of {cite}`Birkhoff1912`). Nemytskii's survey of 1949 discusses how the abstract notion arose, and says that its introduction
+cannot be ascribed to one person (p. 102 of {cite}`Nemytskii1949`). It quotes Birkhoff's recollection of lectures of 1920 in which it was
+pointed out that the theory extends to abstract spaces, and it reports that Markov spoke on abstract dynamical systems in Moscow in 1930,
+that a note of Markov of 1931 on minimal sets contains the first published definition, and that at about the same time two notes of Whitney
+of 1932 on regular families of curves list all the conditions of a dynamical system (p. 102 of {cite}`Nemytskii1949`). We have not seen the
+notes of Markov and Whitney. In the survey itself a dynamical system is a one-parameter group of transformations of a complete separable
+metric space, continuous in the time and the point together. It defines trajectories and half-trajectories (Chapter I, § 1, p. 92 of
+{cite}`Nemytskii1949`), and it calls a set invariant if every map of the group maps it onto itself (Definition 3, p. 93 of
+{cite}`Nemytskii1949`).
 
-Gottschalk's survey of 1958 takes an arbitrary topological group in the place of the real line. It speaks of a continuous flow if the group
-is the additive group of the real numbers and of a discrete flow if it is the group of the integers (pp. 337–338 of {cite}`Gottschalk1958`).
-The passage to topological groups is told on [](#sec-flows). In Teschl's textbook a dynamical system is an action of a semigroup on a set
-(Section 6.1 of {cite}`Teschl2012`). Its main example is the flow of a vector field on an open subset of $\mathbb{R}^n$, whose trajectories
-need not be defined for all times, and for these flows it proves the statements of {prf:ref}`prop-flow-invariant-sets`(1) (Lemma 6.4 of
-{cite}`Teschl2012`). Kalies, Mischaikow, and Vandervorst use the word dynamical system for the flows of $\mathbb{N}$ and of $[0,\infty)$ on
-compact metric spaces, and require $\varphi_t(A)=A$ for an invariant set (Section 1 of {cite}`KaliesMischaikowVandervorst2014`).
+The book of Gottschalk and Hedlund of 1955 treats continuous actions of an arbitrary topological group on a topological space (1.01, p. 1 of
+{cite}`GottschalkHedlund1955`), and keeps the word flow for the groups $\mathbb{Z}^n$ and $\mathbb{R}^n$ (1.30, p. 6 of
+{cite}`GottschalkHedlund1955`). A set $A$ is invariant there under a subset $S$ of the group if the elements of $S$ map $A$ into itself
+(1.22, p. 5 of {cite}`GottschalkHedlund1955`). For these actions the book states, and leaves to the reader, {prf:ref}`prop-time-maps`(3),
+the description of the flows of $\mathbb{Z}$ in {prf:ref}`prop-discrete-time-flows`, the statements of {prf:ref}`prop-flow-invariant-sets`
+on complements, interiors, closures, unions, and intersections, and {prf:ref}`prop-flow-orbits`(2) (1.10, 1.23, 1.28, and 1.31, pp. 2–6 of
+{cite}`GottschalkHedlund1955`). It also has the changes of time along homomorphisms, the restrictions, and the products of
+{prf:ref}`def-operations-on-flows` for groups (1.32, p. 6, and 1.49, p. 8 of {cite}`GottschalkHedlund1955`). Gottschalk's survey of 1958
+speaks of a discrete flow for the group $\mathbb{Z}$ and of a continuous flow for the group $\mathbb{R}$ (p. 337 of {cite}`Gottschalk1958`).
+The passage from one-parameter groups to topological groups is also told on [](#sec-flows).
+
+In Teschl's textbook a dynamical system is an action of a semigroup with an identity element on a set (Section 6.1 of {cite}`Teschl2012`).
+Its main example is the flow of a vector field on an open subset of $\mathbb{R}^n$, whose trajectories need not be defined for all times.
+For these flows it proves the statements of {prf:ref}`prop-flow-invariant-sets`(1) (Lemma 6.4 of {cite}`Teschl2012`). Kalies, Mischaikow,
+and Vandervorst use the word dynamical system for the flows of $\mathbb{N}$ and of $[0,\infty)$, study them on compact metric spaces, and
+require $\varphi_t(A)=A$ for an invariant set (Section 1 of {cite}`KaliesMischaikowVandervorst2014`). Teschl's book is cited in the
+preliminary version that its author has posted, and the article in the version on arXiv.
 
 The sets $S$ of {prf:ref}`thm-time-coordinates` are global versions of local sections. Nemytskii's survey ascribes the notion of a local
 section, and the statement that there is one through every point that is not a rest point, to Whitney, and the proof of the statement to
-Bebutov (pp. 99–100 and 102–103 of {cite}`Nemytskii1949`). The survey characterises the dynamical systems on a locally compact space with a
-countable base that can be mapped homeomorphically to a system of parallel straight lines in a Hilbert space: these are the ones for which
-all pairs of points are wandering (p. 122 of {cite}`Nemytskii1949`). It says that Nemytskii had proved such theorems for the $n$-dimensional
-space in the 1930s, and that Bebutov extended them to locally compact spaces in 1939 (p. 125 of {cite}`Nemytskii1949`). In a preprint of
-2010 Akin and Auslander define parallelisable flows as in {prf:ref}`def-parallelisable-flow`, for $T=\mathbb{R}$, and credit the theory to a
-paper of Antosiewicz and Dugundji of 1961 and to one of Markus of 1969 (Section 6 of {cite}`AkinAuslander2010`). The preprint has not been
-refereed. We have not seen the papers of Antosiewicz and Dugundji, Markus, Whitney, and Bebutov. For flows of the plane without rest points
-Leśniak uses the same notion (p. 2 of {cite}`Lesniak2007`).
+Bebutov (pp. 99–100 and 102–103 of {cite}`Nemytskii1949`). According to the survey a dynamical system on a locally compact space with a
+countable base can be mapped homeomorphically to a system of parallel straight lines in a Hilbert space if and only if any two points $p$
+and $q$ have neighbourhoods $U$ and $V$ such that $\varphi_t(U)$ does not meet $V$ for all $t$ with sufficiently large $|t|$ (pp. 121–122 of
+{cite}`Nemytskii1949`). Nemytskii had proved such theorems for the $n$-dimensional space in papers of the years 1934 to 1936, and Bebutov
+extended them to locally compact spaces in 1939, as the survey reports (p. 125 of {cite}`Nemytskii1949`).
+
+For flows of the plane without fixed points Leśniak calls in 2007 an invariant region parallelisable if the flow on it is conjugate to the
+translation flow on $\mathbb{R}\times\mathbb{R}$. With a reference to the book of Bhatia and Szegő of 1970 the article states that this
+holds if and only if the region has a closed subset that is homeomorphic to a line and meets every orbit in the region in exactly one point
+(p. 2 of {cite}`Lesniak2007`). In a preprint of 2010 Akin and Auslander define parallelisable flows as in {prf:ref}`def-parallelisable-flow`
+for $T=\mathbb{R}$ and for locally compact, $\sigma$-compact Hausdorff spaces, and describe results of a paper of Antosiewicz and Dugundji
+of 1961, with a reference also to one of Markus of 1969 (Section 6, pp. 94–96 of {cite}`AkinAuslander2010`). The condition on the
+neighbourhoods $U$ and $V$ for large times characterises the parallelisable flows on these spaces as well (Theorem 6.3(b) of
+{cite}`AkinAuslander2010`). The preprint has not been refereed. We have not seen the works of Bebutov, Antosiewicz and Dugundji, Markus, and
+Bhatia and Szegő, nor the papers of Nemytskii of the 1930s.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. Flows, invariant sets, orbits, semiconjugacies, and factors are in
-`Mathlib/Dynamics/Flow.lean` (by Jean Lo). There the times form a set with a topology, an addition, and an element $0$, and the addition
-need not be continuous. The files of Tau Ceti (by the Tau Ceti contributors) are in `TauCeti/Dynamics/Flow`: the rules for time maps, the
-statements on compact sets and on homotopies, products, and changes of time in `Basic.lean`, transported flows in `Conjugacy.lean`, time
-coordinates in `TimeSlice.lean`, the time skew map in `TimeSkew.lean`, maximal invariant subsets in `OmegaLimit.lean`, and integrals along
-orbits in `OrbitIntegral.lean`. The forward orbits of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`.
+The formalisation links on this page point to Mathlib and to Tau Ceti. Flows, invariant sets, orbits, restriction, reversal,
+semiconjugacies, and factors are in `Mathlib/Dynamics/Flow.lean` (by Jean Lo). There the times form a set with a topology, an addition, and
+an element $0$, and the addition need not be associative or continuous. The files of Tau Ceti (by the Tau Ceti contributors) are in
+`TauCeti/Dynamics/Flow`: the rules for time maps, the statements on compact sets and on homotopies, products, and changes of time in
+`Basic.lean`, transported flows and the convergence under inducing maps in `Conjugacy.lean`, time coordinates in `TimeSlice.lean`, the time
+skew map in `TimeSkew.lean`, maximal invariant subsets in `OmegaLimit.lean`, and integrals along orbits in `OrbitIntegral.lean`. The forward
+orbits of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`. {prf:ref}`lem-points-joined-by-compact-times`,
+{prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`, and {prf:ref}`cor-time-averages-along-an-orbit` have no links.

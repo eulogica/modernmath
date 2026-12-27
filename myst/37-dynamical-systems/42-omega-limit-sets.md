@@ -2,23 +2,24 @@
 # Omega-limit sets
 
 The omega-limit set of a point under a flow is the set of the points to which its trajectory comes arbitrarily close at arbitrarily late
-times. The alpha-limit set is defined in the same way with times that tend to minus infinity. For example there is a flow on the closed unit
-disc of the plane whose trajectories spiral from the centre to the boundary ({prf:ref}`ex-omega-limit-sets`(1)). The omega-limit set of
-every point other than the centre is the unit circle, although no trajectory that starts inside the circle reaches it, and the alpha-limit
-set of every point inside the circle is the centre. Limit sets are defined more generally for sets in the place of points and for all ways
-in which the time can tend to a limit.
+times. The alpha-limit set is defined in the same way with times that tend to minus infinity. These sets describe the behaviour of a
+trajectory for large times also if the trajectory does not converge. For example, there is a flow on the closed unit disc of the plane whose
+trajectories spiral from the centre to the boundary ({prf:ref}`ex-omega-limit-sets`(1)). The omega-limit set of every point other than the
+centre is the unit circle, although no trajectory that starts inside the circle reaches it, and the alpha-limit set of every point inside
+the circle is the centre. More generally, limit sets are defined for sets in the place of points, and for every filter on the times.
 
-This page contains, as its main results, the properties of the omega-limit set of a trajectory that stays in a compact set: it is not empty,
-compact, connected, and invariant, and it attracts the trajectory ({prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set`); the separate
-statements for limit sets of sets along filters, on compactness and attraction ({prf:ref}`thm-limit-sets-and-compactness`), on connectedness
-({prf:ref}`thm-connected-limit-sets`), on continuous images ({prf:ref}`thm-continuous-images-of-limit-sets`), and on invariance
-({prf:ref}`thm-invariance-of-limit-sets` and {prf:ref}`thm-time-maps-on-limit-sets`); and the attraction to the maximal invariant subset of
-a compact set ({prf:ref}`thm-attraction-to-the-maximal-invariant-subset`).
+This page contains, as its main results, the properties of the omega-limit set of a trajectory of a flow of the real line or a semiflow on a
+Hausdorff space that stays in a compact set from some time on: this set is not empty, compact, connected, and invariant, and it attracts the
+trajectory ({prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set`); the separate statements for limit sets of sets along filters, on
+compactness and attraction ({prf:ref}`thm-limit-sets-and-compactness`), on connectedness ({prf:ref}`thm-connected-limit-sets`), on
+continuous images ({prf:ref}`thm-continuous-images-of-limit-sets`), and on invariance ({prf:ref}`thm-invariance-of-limit-sets` and
+{prf:ref}`thm-time-maps-on-limit-sets`); and the attraction to the maximal invariant subset of a compact set
+({prf:ref}`thm-attraction-to-the-maximal-invariant-subset`).
 
 It also contains the definition of limit sets ({prf:ref}`def-limit-set`); their points ({prf:ref}`prop-points-of-a-limit-set` and
 {prf:ref}`prop-limit-sets-by-sequences`); the rules for them ({prf:ref}`prop-rules-for-limit-sets` and {prf:ref}`lem-limit-sets-and-maps`);
 a characterisation by attraction ({prf:ref}`prop-smallest-attracting-set`); the limit sets of convergent trajectories
-({prf:ref}`prop-limit-set-of-a-convergent-trajectory`) and the theorem that their limits are rest points
+({prf:ref}`prop-limit-set-of-a-convergent-trajectory`) and the statement that limits of trajectories are rest points
 ({prf:ref}`prop-limits-of-trajectories-are-rest-points`); translation invariant filters ({prf:ref}`def-translation-invariant-filter` and
 {prf:ref}`lem-translation-invariant-filters`); the limit sets of limit points ({prf:ref}`prop-limit-sets-of-limit-points`); the limit sets
 of the images of a set under time maps ({prf:ref}`prop-limit-sets-of-time-images`); forward invariant compact sets
@@ -33,6 +34,9 @@ are as in {prf:ref}`def-filter-convergence`.
 
 (sec-limit-sets-along-a-filter)=
 ## Limit sets along a filter
+
+The definition of a limit set uses neither the equations of a flow nor the continuity of the maps. So it is given for an arbitrary family of
+maps, and the way in which the index of the family varies is described by a filter.
 
 :::{prf:definition} Limit set, omega-limit set, alpha-limit set
 :label: def-limit-set
@@ -76,6 +80,8 @@ set, that is, if it meets $\varphi_t(A)$ for some $t\in M$.
 
 (2) This is (1) for $A=\{z\}$, together with {prf:ref}`prop-map-limits`(2).
 :::
+
+For the usual sets of times, sequences suffice if every point of the space has a countable fundamental system of neighbourhoods.
 
 :::{prf:proposition} Description by sequences
 :label: prop-limit-sets-by-sequences
@@ -128,6 +134,8 @@ The inclusion for families can be strict ({prf:ref}`ex-omega-limit-sets`(3)). If
 continuous, then $A$ and its closure have the same limit sets, because $\varphi_M(\overline{A})\subseteq\overline{\varphi_M(A)}$ for every
 $M\subseteq T$.
 
+The next lemma compares the limit sets of two families that are connected by maps of the spaces or by a map of the index sets.
+
 :::{prf:lemma} Limit sets and maps
 :label: lem-limit-sets-and-maps
 
@@ -159,6 +167,9 @@ claim is {prf:ref}`prop-rules-for-limit-sets`(2).
 (sec-limit-sets-compactness)=
 ## Compactness, attraction, and connectedness
 
+The following condition of compactness ensures that the limit set of a nonempty set along a proper filter is not empty, and that it attracts
+the images of the set.
+
 :::{prf:theorem} Limit sets and compactness
 :label: thm-limit-sets-and-compactness
 
@@ -176,13 +187,16 @@ $\overline{\varphi_N(A)}\subseteq K$; if $X$ is a Hausdorff space, then this fol
 Compact subsets of a Hausdorff space are closed. So in this case $\varphi_N(A)\subseteq K$ implies $\overline{\varphi_N(A)}\subseteq K$.
 
 By {prf:ref}`prop-rules-for-limit-sets`(1) the set $\omega_{\mathcal{F}}(A)$ is the intersection of the sets $\overline{\varphi_M(A)}$ with
-$M\in\mathcal{F}$ and $M\subseteq N$. These are closed subsets of the compact set $K$, and so they are compact. The set that belongs to
-$M\cap M'$ is contained in those that belong to $M$ and to $M'$. So (1) holds, and (3) and (2) are the two claims of
-{prf:ref}`prop-compact-intersections`(1); for (2) note that $\varphi_M(A)\neq\emptyset$ if $M\neq\emptyset$ and $A\neq\emptyset$.
+$M\in\mathcal{F}$ and $M\subseteq N$. These are closed subsets of the compact set $K$, and so they are compact. This gives (1). The set for
+$M\cap M'$ is contained in the sets for $M$ and for $M'$. So (3) is the first claim of {prf:ref}`prop-compact-intersections`(1). If
+$\mathcal{F}$ is proper and $A\neq\emptyset$, then $\varphi_M(A)\neq\emptyset$ for every $M\in\mathcal{F}$, and (2) is the second claim of
+this proposition.
 :::
 
 If $X$ is a compact space, the hypothesis is satisfied with $K=X$ and $N=T$. Without the hypothesis the limit set can be empty
 ({prf:ref}`ex-omega-limit-sets`(2)), and it need not attract the trajectory even if it is not empty ({prf:ref}`ex-omega-limit-sets`(5)).
+
+Under a condition of this kind the attraction characterises the limit set among the closed subsets of a regular space.
 
 :::{prf:proposition} Limit sets as smallest attracting sets
 :label: prop-smallest-attracting-set
@@ -219,6 +233,9 @@ $t$ we have $\varphi_t(z)\notin V$. So $q\notin\omega_{\mathcal{F}}(z)$ by {prf:
 (2) This is {prf:ref}`thm-limit-sets-and-compactness`(3).
 :::
 
+In a Hausdorff space the omega-limit set of a connected set under a semiflow is connected if the images of the set stay in a compact set.
+The reason is that the sets $\{t:t\geq s\}$ of times are connected.
+
 :::{prf:theorem} Connectedness of limit sets
 :label: thm-connected-limit-sets
 
@@ -244,6 +261,9 @@ $[s,\infty)$ are connected, but not for those of $\mathbb{N}$ and $\mathbb{Z}$. 
 than one point ({prf:ref}`ex-omega-limit-sets`(4)). Without the hypothesis on the compact set $K$ the omega-limit set of a point under a
 semiflow need not be connected ({prf:ref}`ex-omega-limit-sets`(5)).
 
+By {prf:ref}`lem-limit-sets-and-maps`(1) a continuous map sends limit points to limit points. Compactness ensures that all limit points of
+the composed family arise in this way.
+
 :::{prf:theorem} Continuous images of limit sets
 :label: thm-continuous-images-of-limit-sets
 
@@ -264,6 +284,8 @@ for all $t\in M$, and these sets do not meet $V$. So $y\notin\omega_{\mathcal{F}
 
 (sec-limit-sets-of-flows)=
 ## Limit sets of flows
+
+The limit sets of a flow are invariant if the filter on the times is compatible with translations in the following sense.
 
 :::{prf:definition} Translation invariant filter
 :label: def-translation-invariant-filter
@@ -346,6 +368,9 @@ set of $A$ along $\mathcal{F}$ for the family $(\varphi_{\varrho_t(s)})_{s\in T}
 
 So for a flow of $\mathbb{Z}$ or of $\mathbb{R}$ all points of an orbit have the same omega-limit set and the same alpha-limit set.
 
+By {prf:ref}`thm-invariance-of-limit-sets` the time maps send a limit set into itself. Under a condition of compactness, and if the
+translations preserve the filter, they map it onto itself.
+
 :::{prf:theorem} Time maps on limit sets
 :label: thm-time-maps-on-limit-sets
 
@@ -363,7 +388,7 @@ $\mathcal{F}$ for the family of the maps $\varphi_t\circ\varphi_s=\varphi_{\lamb
 :::
 
 If $T$ is a group and $\mathcal{F}$ is translation invariant, then the conclusion follows from the invariance of the limit set alone, by
-{prf:ref}`prop-flow-invariant-sets`(2), and no compact set is needed. For semiflows the theorem says more than invariance.
+{prf:ref}`prop-flow-invariant-sets`(2), and no compact set is needed. For semiflows the theorem says more than the invariance.
 
 :::{prf:proposition} Limits of trajectories are rest points
 :label: prop-limits-of-trajectories-are-rest-points
@@ -378,6 +403,8 @@ $\mathcal{F}$. If $U$ is a neighbourhood of $p$, then the set $M$ of the $r\in T
 the set of the $s\in T$ with $t+s\in M$ belongs to $\mathcal{F}$. So $\varphi_{t+s}(x)$ also tends to $p$. Limits in Hausdorff spaces along
 proper filters are unique ({prf:ref}`prop-unique-limits`(1)), and hence $\varphi_t(p)=p$.
 :::
+
+The preceding results, applied to the usual filters, give the main properties of the omega-limit set of a trajectory.
 
 :::{prf:theorem} Limit set of a trajectory in a compact set
 :label: thm-limit-set-of-a-trajectory-in-a-compact-set
@@ -400,6 +427,9 @@ are connected and every set of $\mathcal{F}$ contains one of them. So (1) and (3
 If $X$ is a metric space with the metric $d$, then (3) implies that $d(\varphi_t(x),\omega(x))\to0$ as $t\to\infty$, because for every
 $\varepsilon>0$ the set of the points $y\in X$ with $d(y,\omega(x))<\varepsilon$ is an open set that contains $\omega(x)$.
 
+In a Hausdorff space all sets whose images stay in the same compact set $P$ from some time on are attracted by one invariant set, the
+maximal invariant subset of $P$.
+
 :::{prf:theorem} Attraction to the maximal invariant subset
 :label: thm-attraction-to-the-maximal-invariant-subset
 
@@ -418,6 +448,9 @@ let $A,P\subseteq X$, and suppose that there is $N\in\mathcal{F}$ with $\varphi_
 (2) The set $P$ is closed, and so $U$ is a neighbourhood of $\omega_{\mathcal{F}}(A)$ by (1). We apply
 {prf:ref}`thm-limit-sets-and-compactness`(3) with $K=P$.
 :::
+
+The images of a forward invariant set decrease as the time grows. If the set is compact and lies in a Hausdorff space, then their
+intersection is its omega-limit set.
 
 :::{prf:proposition} Forward invariant compact sets
 :label: prop-limit-set-of-a-forward-invariant-compact-set
@@ -445,6 +478,8 @@ $\varphi_{-t}(S)=S$, and so it is invariant. Conversely an invariant set $S$ sat
 {prf:ref}`prop-flow-invariant-sets`(2). So the largest set of this kind in $P$ is $\operatorname{Inv}_\varphi(P)$
 ({prf:ref}`prop-flow-invariant-sets`(4)).
 :::
+
+In a Hausdorff space the points that the closure adds to a forward orbit are omega-limit points.
 
 :::{prf:proposition} Closure of a forward orbit
 :label: prop-closure-of-a-forward-orbit
@@ -581,40 +616,60 @@ a point with the first coordinate $0$, and the curve reaches it at a time that t
 
 % history
 
-In his memoir of 1882 on the curves defined by a differential equation of the first order Poincaré shows that a curve that is followed in
-one direction without end, and that neither ends in a node, nor winds around a focus, nor returns to its starting point, has a limit cycle:
-a cycle to every point of which it comes as close as one wishes (Chapitre VI, pp. 261–263 of {cite}`Poincare1882Courbes`). Hadamard
-considered in 1897 the set of the points to which a trajectory of a mechanical system comes arbitrarily close for arbitrarily large values
-of the time. He called it the domain of the trajectory, compared it with Cantor's derived set, and observed that it is closed (§ 50, p. 382
-of {cite}`Hadamard1897`). He showed that it is composed of whole trajectories (§ 51, pp. 382–383 of {cite}`Hadamard1897`), and that the
-domain of a point of the domain of a trajectory is contained in the latter (§ 52, p. 383 of {cite}`Hadamard1897`). These are the statements
-of {prf:ref}`thm-invariance-of-limit-sets` and {prf:ref}`prop-limit-sets-of-limit-points` in this case.
+Poincaré's memoir of 1881 and 1882 studies the curves that are defined by an equation $\frac{dx}{X}=\frac{dy}{Y}$ with polynomials $X$ and
+$Y$ in $x$ and $y$ (p. 377 of {cite}`Poincare1881Courbes`). The memoir shows that such a curve, followed in one direction without end, has a
+limit cycle if it neither ends in a node, nor winds around a focus, nor returns to its starting point. This is a cycle to every point of
+which the curve comes as close as one wishes (Chapitre VI, pp. 261–263 of {cite}`Poincare1882Courbes`). Hadamard's paper of 1897 considers
+the set of the points to which a trajectory of a mechanical system comes arbitrarily close for arbitrarily large values of the time. The
+paper calls it the domain of the trajectory, compares it with Cantor's derived set, and observes that it is closed (§ 50, p. 382 of
+{cite}`Hadamard1897`). It shows that the domain is composed of whole trajectories (§ 51, pp. 382–383 of {cite}`Hadamard1897`), and that it
+contains the domain of each of its points (§ 52, p. 383 of {cite}`Hadamard1897`). These are the statements of
+{prf:ref}`thm-invariance-of-limit-sets` and {prf:ref}`prop-limit-sets-of-limit-points` in this case.
 
-The names go back to Birkhoff, who spoke in 1912 of the limit points omega and alpha of a motion, for the times that tend to $+\infty$ and
-to $-\infty$, and referred to Hadamard (p. 308 of {cite}`Birkhoff1912`). His motions are the solutions of a system of ordinary differential
-equations of the first order with analytic right-hand sides. For a motion that stays, from some time on, in a bounded region and at a
-positive distance from the singularities of the system he proved that the omega-limit points form a set of motions that have the same
-property in both directions of the time, and that the distance of the moving point to this set tends to zero (Théorème I, pp. 309–310 of
-{cite}`Birkhoff1912`). He used the limit sets to define minimal sets and recurrent motions, which are the subject of Page
-{prf:ref}`sec-minimal`. Every point of a recurrent motion is an omega-limit point of the motion, and he remarks that this property, which is
-the one of {prf:ref}`prop-closure-of-a-forward-orbit`(2), does not characterise the recurrent motions (p. 311 of {cite}`Birkhoff1912`).
-Nemytskii's survey of 1949 gives the definitions for one-parameter groups of homeomorphisms of a complete separable metric space, credits
-them to Birkhoff, and classifies the trajectories by their limit sets (Chapter I, § 1, p. 93 of {cite}`Nemytskii1949`).
+The names go back to Birkhoff's paper of 1912, which speaks of the limit points omega and alpha of a motion, for the times that tend to
+$+\infty$ and to $-\infty$, and refers to Hadamard (p. 308 of {cite}`Birkhoff1912`). The motions are the solutions of a system of ordinary
+differential equations of the first order with analytic right-hand sides. For a motion that stays, from some time on, in a bounded region
+and at a positive distance from the singularities of the system the paper proves that the omega-limit points form a set of motions that have
+the same property in both directions of the time, and that the distance of the moving point to this set tends to zero (p. 307, and Théorème
+I, pp. 309–310 of {cite}`Birkhoff1912`). It uses the limit sets to define minimal sets and recurrent motions, which are the subject of
+[](#sec-minimal). Every point of a recurrent motion is an omega-limit point of the motion. This is the property in
+{prf:ref}`prop-closure-of-a-forward-orbit`(2), and the paper remarks that it does not characterise the recurrent motions (p. 311 of
+{cite}`Birkhoff1912`). Nemytskii's survey of 1949 gives the definitions for one-parameter groups of homeomorphisms of a complete separable
+metric space, credits them to Birkhoff, and classifies the trajectories by their limit sets (Chapter I, § 1, p. 93 of
+{cite}`Nemytskii1949`).
+
+In the book of Gottschalk and Hedlund of 1955 the times form a commutative topological group $T$ that is generated by a compact
+neighbourhood of $0$. For a subsemigroup $P$ of $T$ that contains a translate of every compact subset of $T$ the limit set of a point $x$ is
+the intersection of the closures of the sets $\{\varphi_{t+p}(x):p\in P\}$ with $t\in T$ (6.33, p. 63 of {cite}`GottschalkHedlund1955`).
+This is the limit set of $x$ along the filter that the sets $t+P$ generate. The book states, and leaves to the reader, that it is closed and
+invariant and the same for all points of an orbit, that it is not empty if the space is compact, and that it is connected if moreover $P$ is
+connected (6.34, p. 63 of {cite}`GottschalkHedlund1955`). For a homeomorphism of a compact metric space it states the first two items of
+{prf:ref}`prop-closure-of-a-forward-orbit` (10.17 and 10.20, pp. 83–84 of {cite}`GottschalkHedlund1955`).
 
 {prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set` is proved in Teschl's textbook for the flows of vector fields on open subsets of
-$\mathbb{R}^n$, with the connectedness of the limit set, which Birkhoff's theorem does not mention (Lemmas 6.5–6.7 of {cite}`Teschl2012`).
-Omega-limit sets of sets, in the form of an intersection of closures as in {prf:ref}`def-limit-set`, are used by Kalies, Mischaikow, and
-Vandervorst for the flows of $\mathbb{N}$ and of $[0,\infty)$ on compact metric spaces. They list the rules of
-{prf:ref}`prop-rules-for-limit-sets` and a form of {prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set`, without proofs (Proposition
-2.11 of {cite}`KaliesMischaikowVandervorst2014`). The numbers are those of the version on arXiv.
+$\mathbb{R}^n$ (Lemmas 6.5–6.7 of {cite}`Teschl2012`). The book shows by a vector field in the plane, for which the omega-limit set of a
+point consists of two parallel lines as in {prf:ref}`ex-omega-limit-sets`(5), that the compactness is needed (Section 6.3, pp. 194–195 of
+{cite}`Teschl2012`). Omega-limit sets of sets, in the form of an intersection of closures as in {prf:ref}`def-limit-set`, are used by
+Kalies, Mischaikow, and Vandervorst for the flows of $\mathbb{N}$ and of $[0,\infty)$ on compact metric spaces. They state without proofs
+that these sets are compact, that the time maps map them onto themselves, and that a set and its closure have the same omega-limit set,
+together with the rules of {prf:ref}`prop-rules-for-limit-sets` for two sets and a form of
+{prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set` (Section 2.2, Proposition 2.11 of {cite}`KaliesMischaikowVandervorst2014`).
 
-Nishiguchi defines the limit set of a net of subsets of a topological space, with the omega-limit sets of semiflows as a special case
-(Definition 2.13 and Remark 2.14 of {cite}`Nishiguchi2021`), and characterises its points by convergent nets (Theorem 2.15 of
-{cite}`Nishiguchi2021`). García-Ferreira and Rodríguez-López define the omega-limit set of a set along a family of subsets of a semigroup
-that acts on a compact metric space (Definition 2.2 of {cite}`GarciaFerreiraRodriguezLopez2026`), and state conditions on the family, such
-as the one of {prf:ref}`def-translation-invariant-filter`, under which it is not empty and invariant (Lemma 2.3 of
-{cite}`GarciaFerreiraRodriguezLopez2026`). Their article of 2026 is a preprint that has not been refereed. The article of Nishiguchi is
-cited in the numbering of the version on arXiv.
+In an article of 2021 Nishiguchi defines the limit set of a net of subsets of a topological space, with the omega-limit sets of semiflows as
+a special case (Definition 2.13 and Remark 2.14 of {cite}`Nishiguchi2021`), and describes its points by convergent nets (Theorem 2.15 of
+{cite}`Nishiguchi2021`) and, in first countable spaces, by sequences (Lemma 5.6 of {cite}`Nishiguchi2021`). If the sets of the net are not
+empty and are, from some index on, contained in a set with a compact closure, then the limit set is not empty and compact, and every
+neighbourhood of it contains the sets of the net from some index on (Lemma 3.13 of {cite}`Nishiguchi2021`). In a regular space it is
+contained in the closure of every set with this property (Lemma 2.52 of {cite}`Nishiguchi2021`). For the net of the sets $\varphi_M(A)$ with
+$M\in\mathcal{F}$ these are statements of {prf:ref}`thm-limit-sets-and-compactness` and {prf:ref}`prop-smallest-attracting-set`.
+
+García-Ferreira and Rodríguez-López define in 2026 the omega-limit set of a set along a family of subsets of a semigroup that acts on a
+compact metric space (Definition 2.2 of {cite}`GarciaFerreiraRodriguezLopez2026`). They quote from a paper of Braga Barros and Souza of 2010
+a condition on the family under which this set is invariant (Lemma 2.3 of {cite}`GarciaFerreiraRodriguezLopez2026`). For filters it is the
+condition of {prf:ref}`def-translation-invariant-filter`, which they find in Akin's book of 1997 on recurrence (p. 3 and Lemma 2.4 of
+{cite}`GarciaFerreiraRodriguezLopez2026`). We have not seen the paper of 2010 and the book of 1997. The article of García-Ferreira and
+Rodríguez-López is a preprint that has not been refereed. Teschl's book is cited in the preliminary version that its author has posted, and
+the articles of Kalies, Mischaikow, and Vandervorst and of Nishiguchi in the versions on arXiv.
 
 % formalisation-note
 
@@ -623,4 +678,7 @@ compactness and attraction, and their invariance are in `Mathlib/Dynamics/OmegaL
 arbitrary families of maps, and only the statements on invariance assume a flow. The connectedness of limit sets, the behaviour of time maps
 on them, the limits of trajectories, and the attraction to the maximal invariant subset are in `TauCeti/Dynamics/Flow/OmegaLimit.lean`, and
 the compactness of limit sets and the limit sets of convergent trajectories are in `TauCeti/Dynamics/OmegaLimit.lean` (both by the Tau Ceti
-contributors).
+contributors). The statement on continuous images is in `TauCeti/Topology/MapClusterPt.lean`, as a statement on the cluster points of a map.
+This statement and those on connectedness and on the time maps that map a limit set onto itself concern the limit set of a point.
+{prf:ref}`prop-limit-sets-by-sequences`, {prf:ref}`prop-smallest-attracting-set`,
+{prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set`, and {prf:ref}`prop-closure-of-a-forward-orbit` have no links.
