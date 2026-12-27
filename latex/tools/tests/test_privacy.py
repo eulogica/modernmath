@@ -3,6 +3,7 @@ is responsible and who the editor is.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
+import re
 import unittest
 from pathlib import Path
 
@@ -33,6 +34,15 @@ class Privacy(unittest.TestCase):
             with self.subTest(file=f):
                 self.assertNotIn("?q=", read(f))
                 self.assertIn("#q=", read(f))
+
+    def test_a_search_box_sends_nothing_before_its_script_runs(self):
+        """A browser sends the fields of a form that have a name, and these have none."""
+        for f in ("latex/tools/depgraph.py", "latex/tools/postprocess.py", "latex/tools/proof_tree_page.py",
+                  "latex/tools/search.html", "latex/tools/search.js", "msc/tools/pages.py", "myst/widgets/search-box.mjs"):
+            with self.subTest(file=f):
+                boxes = re.findall(r'<input type="search"[^>]*', read(f))
+                self.assertTrue(boxes)
+                self.assertFalse([b for b in boxes if " name=" in b])
 
 
 if __name__ == "__main__":

@@ -518,6 +518,13 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
     if (!input || input.dataset.mmSearch) return;
     opts = opts || {};
     input.dataset.mmSearch = "1";
+    if (input.form) input.form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const query = input.value.trim();
+      const url = query ? BASE + "#q=" + encodeURIComponent(query) : BASE;
+      if (opts.target === "_top" && window.top !== window) window.top.location.href = url;
+      else location.href = url;
+    });
     style();
     boxes.push(input);
     const id = "mm-s-" + ++count;
@@ -650,7 +657,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       dialog = document.createElement("dialog");
       dialog.className = "mm-s-dialog";
       dialog.setAttribute("aria-label", "Search ModernMath");
-      dialog.innerHTML = `<form class="mm-s-form" action="${esc(BASE)}" role="search"><input type="search" name="q" ` +
+      dialog.innerHTML = `<form class="mm-s-form" action="${esc(BASE)}" role="search"><input type="search" ` +
         `placeholder="A title, a tag, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">` +
         `<button type="button" class="mm-s-close">Close</button></form><div class="mm-s-into"></div>` +
         (themeButton() ? `<button type="button" class="mm-s-words">Search the words of the pages instead</button>` : "");
