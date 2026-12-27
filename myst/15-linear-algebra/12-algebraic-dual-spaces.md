@@ -200,9 +200,10 @@ $W$ and $\varphi-\psi$ is $0$ on $U$, so $\varphi=(\varphi-\psi)+\psi\in U^0+W^0
 
 :::{prf:proof}
 (1) The map $q^*$ is injective by {prf:ref}`prop-transpose-of-linear-maps`(3), and $\psi\circ q$ is $0$ on $L$ for every $\psi$. If
-$\varphi\in L^0$, then $\varphi(x)$ depends only on the coset $x+L$, so $\varphi=\psi\circ q$ with $\psi(x+L)=\varphi(x)$.
+$\varphi\in L^0$, then $\varphi=\psi\circ q$ for some $\psi\in(M/L)^*$ by {prf:ref}`prop-maps-out-of-quotient-modules`.
 
-(2) The map is surjective by {prf:ref}`prop-extension-of-linear-functionals`(1), and its kernel is $U^0$ by definition.
+(2) The map is surjective by {prf:ref}`prop-extension-of-linear-functionals`(1), and its kernel is $U^0$ by definition. So it gives
+an isomorphism from the quotient by $U^0$, again by {prf:ref}`prop-maps-out-of-quotient-modules`.
 
 (3) By (1) the space $U^0$ is isomorphic to the dual space of $V/U$. If $V/U$ has finite dimension, the two dimensions are equal by
 {prf:ref}`prop-dual-basis`. If $V/U$ has infinite dimension, then its dual space contains an infinite linearly independent family
