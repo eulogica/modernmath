@@ -181,14 +181,15 @@ groups: the Plünnecke--Ruzsa inequality, approximate groups, the additive energ
 very small doubling. Another page treats subset sums and dissociated sets, the sets whose
 subset sums are all different. From the theory of discontinuous groups the area treats the
 Bianchi groups, which are given by matrices over the ring of integers of an imaginary quadratic
-field and act on hyperbolic three-space. From algebraic number theory it treats number fields:
-the trace, the norm, and the discriminant of a finite extension; the ring of integers; the
-infinite places; the finiteness of the class number; and Dirichlet's unit theorem. From
-analytic number theory it treats Dirichlet characters, with Gauss sums and the
-Pólya--Vinogradov inequality; Dirichlet series, with Euler products for multiplicative
-coefficients; the Riemann zeta function and the Dirichlet $L$-functions, with their functional
-equations; and Dirichlet's theorem on prime numbers in arithmetic progressions. Its
-introduction also lists the folders and files of
+field and act on hyperbolic three-space. From the geometry of numbers it treats lattice points
+in sets of large volume, with Blichfeldt's theorem and Minkowski's theorems on convex sets and
+on linear forms. From algebraic number theory it treats number fields: the trace, the norm,
+and the discriminant of a finite extension; the ring of integers; the infinite places; the
+finiteness of the class number; and Dirichlet's unit theorem. From analytic number theory it
+treats Dirichlet characters, with Gauss sums and the Pólya--Vinogradov inequality; Dirichlet
+series, with Euler products for multiplicative coefficients; the Riemann zeta function and the
+Dirichlet $L$-functions, with their functional equations; and Dirichlet's theorem on prime
+numbers in arithmetic progressions. Its introduction also lists the folders and files of
 Mathlib on the subjects of the area.
 
 Field theory and polynomials (Page~\ref{sec:about-field-theory}) treats the extensions
@@ -344,16 +345,20 @@ connects measures with the topology, the metric, or the algebraic structure of a
 regular measures, with Lusin's theorem; the Riesz--Markov--Kakutani theorem, by which the
 positive linear functionals on the continuous functions with compact support on a locally
 compact Hausdorff space are the integrals with respect to the regular Borel measures; Haar
-measure on locally compact groups; Hausdorff measures and the Hausdorff dimension; volumes in
-finite-dimensional spaces, with the volumes of balls; the covering theorems of Vitali and
-Besicovitch; and the differentiation of measures, with Lebesgue's density theorem. Further
-pages treat spaces of measures: the weak convergence of finite Borel measures, with the
-portmanteau theorem; tight sets of probability measures, with Prokhorov's theorem, by which a
-set of probability measures on a Polish space is tight if and only if its closure in the space
-of probability measures, with the topology of weak convergence, is compact; the
-Lévy--Prokhorov metric, with the theorem that the probability measures on a Polish space form
-a Polish space; and the measurable space of all measures on a measurable space, with the Giry
-monad of probability measures.
+measure on locally compact groups; the modular function of such a group, and invariant
+measures on its quotients by discrete subgroups, in particular by lattices; invariant measures
+on groups that have a $\sigma$-algebra but need not have a topology; measures that are
+invariant under the action of a group, and fundamental domains of the actions of countable
+groups; Hausdorff measures and the Hausdorff dimension; volumes in finite-dimensional spaces,
+with the volumes of balls; the covering theorems of Vitali and Besicovitch; and the
+differentiation of measures, with Lebesgue's density theorem. Further pages treat spaces of
+measures: the weak convergence of finite Borel measures, with the portmanteau theorem; tight
+sets of probability measures, with Prokhorov's theorem, by which a set of probability measures
+on a Polish space is tight if and only if its closure in the space of probability measures,
+with the topology of weak convergence, is compact; the Lévy--Prokhorov metric, with the
+theorem that the probability measures on a Polish space form a Polish space; and the
+measurable space of all measures on a measurable space, with the Giry monad of probability
+measures.
 
 Functions of a complex variable (Page~\ref{sec:about-complex-variable}) treats holomorphic
 functions, with the Cauchy--Riemann equations and power series; Cauchy's integral theorem and
@@ -439,7 +444,8 @@ Stockwell transform, a time-frequency transform on the real line, with its inver
 formulas.
 
 Abstract harmonic analysis (Page~\ref{sec:about-abstract-harmonic-analysis}) treats
-invariant means on groups and amenable groups.
+invariant means on groups and amenable groups. It also treats the convolution of measures on
+groups and monoids, with its relation to the convolution of functions on groups.
 
 Integral transforms, operational calculus (Page~\ref{sec:about-integral-transforms}) treats
 the Laplace transform of functions and of measures: its half-plane of convergence, on which it
@@ -476,12 +482,21 @@ their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
-classification of separable operator algebras. It also treats the Lebesgue spaces $L^p(\mu)$,
-with Hölder's inequality, Minkowski's inequality, and their dense subspaces; Sobolev spaces,
-with the
-Poincar\'e inequality,
-the Rellich--Kondrachov compactness theorem, embedding and trace theorems, and spaces of
-fractional order; Hölder spaces, with Campanato's theorem; the Bochner integral; and bounded multilinear maps.
+classification of separable operator algebras. Further pages on C*-algebras treat the minimal
+dilations and the multiplicative domains of completely positive maps, with Choi's theorem on
+the completely positive maps between matrix algebras; completely bounded maps; complemented
+submodules and interior tensor products of Hilbert modules; and the group $K_0$ of a
+C*-algebra, with its behaviour under extensions and inductive limits, and with its order for
+stably finite algebras with unit. The area also treats the Lebesgue spaces $L^p(\mu)$, with
+Hölder's inequality, Minkowski's inequality, and their dense subspaces; Sobolev spaces, with
+the Poincar\'e inequality, the Rellich--Kondrachov compactness theorem, embedding and trace
+theorems, and spaces of fractional order; Hölder spaces, with Campanato's theorem; the Bochner
+integral; and bounded multilinear maps. From the theory of distributions the area treats test
+functions; distributions, with their derivatives and their supports; tensor products of
+distributions and the Schwartz kernel theorem, by which every continuous linear operator from
+test functions to distributions is given by exactly one distribution in both variables, its
+kernel; and tempered distributions, which are the finite sums of derivatives of continuous
+functions of at most polynomial growth.
 
 Operator theory (Page~\ref{sec:about-operator-theory}) treats bounded operators between
 Banach spaces: invertible operators, left and right inverses, and the spectrum of an
@@ -490,7 +505,17 @@ small and compact perturbations; and compact operators, with the Fredholm altern
 and the spectrum of a compact operator. It also treats operators on Hilbert spaces: the
 adjoint of a bounded operator, self-adjoint, normal, positive, and unitary operators and
 their spectra, partially defined operators with their adjoints and closures, and operator
-monotone functions.
+monotone functions. Further pages treat singular values and ideals of operators: approximation
+numbers, with the Schmidt decomposition of a compact operator between Hilbert spaces;
+Hilbert--Schmidt operators, among them the integral operators with square-integrable kernels;
+trace-class operators and the trace; Schatten classes and the Dixmier trace; nuclear operators
+between Banach spaces; and absolutely summing operators, with Pietsch's domination theorem and
+Grothendieck's inequality. The area also treats strongly continuous semigroups of operators:
+their generators, with the Hille--Yosida and Lumer--Phillips theorems; the initial value
+problem for the equation $u'=Au$, whose solutions are given by a semigroup if $A$ is its
+generator, with the Trotter--Kato theorem on the convergence of semigroups and the Lax
+equivalence theorem on the approximation of solutions in small time steps; and one-parameter
+groups, with Stone's theorem on groups of unitary operators.
 
 Calculus of variations and optimal control; optimization (Page~\ref{sec:about-calculus-of-variations}) treats the existence of
 minima: the direct method, with coercive and weakly lower semicontinuous functionals on
