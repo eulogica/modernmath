@@ -96,23 +96,23 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .sub.none-yet h3,.sub.none-yet .n{color:var(--mute);font-weight:400}
 .sub .body{padding:14px 16px 12px 14px}
 .sub .body ul{list-style:none;margin:0;padding:0}
-.sub .held>li{margin:0 0 14px}
+.sub .held>li{margin:0 0 6px}
 .area .sub .held>li>a{color:var(--ink);font-weight:600;text-decoration:none}
 .area .sub .held>li>a:hover{text-decoration:underline}
-.sub .held ul{margin:2px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line)}
-.sub .held ul,.sub .to+ul:not(.held),.sub .named{columns:2 18rem;column-gap:28px}
-.sub .held ul li,.sub .to+ul:not(.held) li,.sub .named li{break-inside:avoid;padding:2px 0;line-height:24px}
+.sub .pages,.sub .named{columns:2 18rem;column-gap:28px}
+.sub .pages li,.sub .named li{break-inside:avoid;padding:2px 0;line-height:24px}
 .sub h4{font-size:14px;line-height:20px;font-weight:500;color:var(--mute);margin:4px 0 6px}
 .sub .empty{columns:2 18rem;column-gap:28px;font-size:14px;line-height:20px}
 .sub .empty li{break-inside:avoid;padding:2px 0}
 .area .sub .empty a{display:grid;grid-template-columns:3.4rem minmax(0,1fr);color:var(--mute);font-weight:400;text-decoration:none}
 .area .sub .empty a:hover{text-decoration:underline}
 .sub .empty .code{margin:0;font-weight:500}
-.sub .to{margin:0 0 12px}
 .sub.rest{margin-top:20px}
-/* A page on the page of its subject: its title is a link, and the rest of the bar unfolds it. */
-.area .entry h3 a{color:var(--link);text-decoration:underline 1.6px var(--under);text-underline-offset:2.4px}
-.area .entry h3 a:hover{text-decoration-thickness:2.4px}
+/* The name of a class or of a page is the link to its page; the rest of the bar, with the arrow, unfolds it. */
+.area .sub h3 a{color:var(--link);text-decoration:underline 1.6px var(--under);text-underline-offset:2.4px}
+.area .sub h3 a:hover{text-decoration-thickness:2.4px}
+.sub h3 a .code{margin:0}
+.area .sub.none-yet h3 a{color:var(--mute);text-decoration-color:var(--strong)}
 .entry .n{color:var(--mute)}
 .entry .body p{max-width:46rem;margin:0 0 12px}
 
