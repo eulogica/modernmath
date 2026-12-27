@@ -28,7 +28,7 @@ from Definition~\ref{def:simplicial-subset}. We write $\mathbf{sSet}$ for the ca
 
 \begin{proposition}[Simplices as simplicial maps]\label{prop:simplicial-yoneda}
 \uses{def:simplicial-set, def:simplicial-object, def:simplex-category, def:full-faithful}
-\origin{\cite[Example~I.1.7]{GoerssJardine2009}; \cite[Proposition~1.1.0.12]{Kerodon}}
+\origin{\cite[Section~II.2.5]{GabrielZisman1967}; \cite[Example~I.1.7]{GoerssJardine2009}; \cite[Proposition~1.1.0.12]{Kerodon}}
 Let $X$ be a simplicial set and $n\geq0$. Every $x\in X_n$ determines a simplicial map
 $\Delta[n]\to X$, namely $\varphi\mapsto\varphi^*x$. This gives a bijection between $X_n$ and the set of simplicial maps
 $\Delta[n]\to X$, whose inverse sends $f$ to $f(\mathrm{id}_{[n]})$.
@@ -49,7 +49,7 @@ $(\theta\circ\varphi)^*x=\varphi^*(\theta^*x)$, which is the second claim.
 
 \begin{proposition}[Limits, colimits, monomorphisms, and epimorphisms]\label{prop:simplicial-limits-colimits}
 \uses{def:simplicial-set, def:limit, def:special-limits, def:special-morphisms}
-\origin{\cite[Remark~1.1.0.8]{Kerodon}}
+\origin{\cite[Section~II.1.1]{GabrielZisman1967}; \cite[Remark~1.1.0.8]{Kerodon}}
 \begin{enumerate}
 \item Every small diagram of simplicial sets has a limit and a colimit. Its $n$-simplices
   are the limit and the colimit of the sets of $n$-simplices, for every $n\geq0$.
@@ -198,7 +198,7 @@ The square in (1) is also a pullback, since this holds in every degree (Proposit
 
 \begin{theorem}[Maps out of boundaries and horns]\label{thm:boundary-horn-maps}
 \uses{def:simplicial-set, def:simplicial-object, def:simplex-face, prop:simplicial-yoneda}
-\origin{\cite[Lemma~I.3.1 and Corollary~I.3.2]{GoerssJardine2009}; \cite[Propositions~1.1.4.13 and~1.2.4.7]{Kerodon}}
+\origin{\cite[Section~II.3.9]{GabrielZisman1967}; \cite[Lemma~I.3.1 and Corollary~I.3.2]{GoerssJardine2009}; \cite[Propositions~1.1.4.13 and~1.2.4.7]{Kerodon}}
 Let $X$ be a simplicial set and $n\geq1$. Let $f$ be a simplicial map to $X$ from a simplicial subset of $\Delta[n]$ that contains the $j$-th
 facet, and let $f_{(j)}\in X_{n-1}$ be the value of $f$ at $\delta_j\colon[n-1]\to[n]$.
 \begin{enumerate}
@@ -230,7 +230,7 @@ the injectivity in (1) and (2).
 
 \begin{proposition}[Simplicial sets as colimits of simplices]\label{prop:simplicial-set-colimit-of-simplices}
 \uses{def:simplicial-set, def:simplicial-subset, def:degenerate-simplex, def:limit, prop:simplicial-yoneda}
-\origin{\cite[Lemma~I.2.1]{GoerssJardine2009}; \cite[Construction~1.1.3.9 and Remark~1.1.3.13]{Kerodon}}
+\origin{\cite[Section~II.1.1]{GabrielZisman1967}; \cite[Lemma~I.2.1]{GoerssJardine2009}; \cite[Construction~1.1.3.9 and Remark~1.1.3.13]{Kerodon}}
 Let $X$ be a simplicial set.
 \begin{enumerate}
 \item The \emph{category of simplices} of $X$ has as objects the pairs $([n],x)$ with $n\geq0$ and $x\in X_n$, and as morphisms
@@ -261,6 +261,11 @@ $g(\theta^*z)=g_{r(z)}(\theta^*z)=\theta^*g_{r(z)}(z)=\theta^*g(z)$, and $g$ is 
 \end{proof}
 
 \history
+
+Gabriel and Zisman identify the $n$-simplices of a simplicial set with the simplicial maps out of the standard simplex, and they present
+the boundary of a standard simplex as a coequaliser of standard simplices. For presheaves on any category they note that monomorphisms and
+epimorphisms can be recognised at each object, and that every presheaf is a colimit of representable ones
+\cite[Sections~II.1.1, II.2.5, and~II.3.9]{GabrielZisman1967}.
 
 Goerss and Jardine define the boundary of a standard simplex and its horns by their generating faces and present them
 as coequalisers of standard simplices. They deduce that a simplicial map out of a horn is a tuple of simplices with compatible faces, and

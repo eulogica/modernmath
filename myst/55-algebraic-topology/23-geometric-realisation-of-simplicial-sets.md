@@ -191,6 +191,11 @@ compatible with the product of two countable simplicial sets (pp. 357–359 of {
 Kan named the realisation, as the left adjoint of the singular functor, among the first examples
 of adjoint functors (§1, pp. 294–295 of {cite}`Kan1958`).
 
+Gabriel and Zisman obtain the singular functor and the realisation from a general construction of
+adjoint functors on presheaves, and they describe how the realisation of a skeleton arises by
+attaching simplices along their boundaries (Sections III.1.4 and III.1.5 of
+{cite}`GabrielZisman1967`).
+
 Goerss and Jardine define the realisation as a colimit over the category of simplices, derive the
 adjunction from this description, and show by means of the skeletons that the result is a CW
 complex (Section I.2 of {cite}`GoerssJardine2009`). Fritsch and Piccinini start from the unique

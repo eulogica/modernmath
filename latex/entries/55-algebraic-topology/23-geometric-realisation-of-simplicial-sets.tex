@@ -27,7 +27,7 @@ $[\theta^*y,t]=[y,\theta_*(t)]$ for every monotone map $\theta\colon[m]\to[n]$, 
 
 \begin{proposition}[Realisation of standard simplices]\label{prop:realisation-standard-simplex}
 \uses{def:simplicial-set, def:simplex-category, def:functor, def:singular-homology, def:homeomorphism}
-\origin{\cite[Example~I.1.1 and Section~I.2]{GoerssJardine2009}; \cite[Example~1.2.3.2]{Kerodon}}
+\origin{\cite[Section~III.1.4]{GabrielZisman1967}; \cite[Example~I.1.1 and Section~I.2]{GoerssJardine2009}; \cite[Example~1.2.3.2]{Kerodon}}
 \begin{enumerate}
 \item For a monotone map $\theta\colon[m]\to[n]$ the affine map $\theta_*\colon\Delta^m\to\Delta^n$ with $\theta_*(e_i)=e_{\theta(i)}$ is given by
 \[
@@ -51,7 +51,7 @@ The map $t\mapsto t_1$ is a homeomorphism from $\Delta^1$ to $[0,1]$.
 
 \begin{theorem}[Realisation and singular simplicial set]\label{thm:realisation-singular-adjunction}
 \uses{def:simplicial-set, def:adjunction, def:preserve-reflect-create}
-\origin{\cite[\S1, pp.~294--295]{Kan1958}; \cite[Proposition~I.2.2]{GoerssJardine2009}; \cite[Corollary~1.2.3.5]{Kerodon}}
+\origin{\cite[\S1, pp.~294--295]{Kan1958}; \cite[Section~III.1.4]{GabrielZisman1967}; \cite[Proposition~I.2.2]{GoerssJardine2009}; \cite[Corollary~1.2.3.5]{Kerodon}}
 Let $K$ be a simplicial set and $X$ a topological space. The formula $p([y,t])=q(y)(t)$ gives a bijection between the continuous maps $p\colon|K|\to X$ and the simplicial maps
 $q\colon K\to\operatorname{Sing}X$. It is natural in $K$ and $X$. So the functor $K\mapsto|K|$ from $\mathbf{sSet}$ to $\mathbf{Top}$ is left adjoint to the functor $X\mapsto\operatorname{Sing}X$. The unit
 $\eta_K\colon K\to\operatorname{Sing}|K|$ and the counit $\varepsilon_X\colon|\operatorname{Sing}X|\to X$ are given by
@@ -70,7 +70,7 @@ belongs to $\operatorname{Sing}(g)\circ q\circ f$, since $|f|([z,t])=[f(z),t]$. 
 
 \begin{proposition}[The realisation as a colimit]\label{prop:realisation-colimit}
 \uses{def:simplicial-set, def:limit, def:preserve-reflect-create, def:natural-transformation, prop:simplicial-set-colimit-of-simplices, prop:realisation-standard-simplex}
-\origin{\cite[Section~I.2]{GoerssJardine2009}; \cite[Proposition~1.2.3.15 and Remark~1.2.3.16]{Kerodon}}
+\origin{\cite[Section~III.1.4]{GabrielZisman1967}; \cite[Section~I.2]{GoerssJardine2009}; \cite[Proposition~1.2.3.15 and Remark~1.2.3.16]{Kerodon}}
 \begin{enumerate}
 \item Let $K$ be a simplicial set. The space $|K|$ is the colimit of the diagram $([n],y)\mapsto\Delta^n$, $\theta\mapsto\theta_*$ on the category of simplices of $K$, by the maps $t\mapsto[y,t]$.
 \item Let $F\colon\mathbf{sSet}\to\mathbf{Top}$ be a functor that preserves small colimits, and suppose that there are homeomorphisms $F(\Delta[n])\cong\Delta^n$ that are natural in $[n]$. Then $F$ is isomorphic to the functor $K\mapsto|K|$.
@@ -113,7 +113,7 @@ $\Delta^n$ spans. For the horn, let $h_s(t)=(1-s)t+se_k$ for $0\leq s\leq1$. If 
 
 \begin{theorem}[The realisation is a CW complex]\label{thm:realisation-cw-complex}
 \uses{def:simplicial-set, def:degenerate-simplex, def:simplicial-skeleton, def:cw-complex}
-\origin{\cite[Theorem~1]{Milnor1957}; \cite[Theorem~4.3.5 and Proposition~4.3.3]{FritschPiccinini1990}; \cite[Proposition~I.2.3]{GoerssJardine2009}; \cite[Remark~1.2.3.12]{Kerodon}}
+\origin{\cite[Theorem~1]{Milnor1957}; \cite[Section~III.1.5]{GabrielZisman1967}; \cite[Theorem~4.3.5 and Proposition~4.3.3]{FritschPiccinini1990}; \cite[Proposition~I.2.3]{GoerssJardine2009}; \cite[Remark~1.2.3.12]{Kerodon}}
 Let $K$ be a simplicial set. The space $|K|$ is a CW complex. Its $n$-cells are the sets
 \[
 e_y=\{[y,t]:t\text{ is an interior point of }\Delta^n\}
@@ -189,6 +189,8 @@ The space $\Delta^n$ is convex, so it is path-connected and hence connected (Pro
 
 Milnor defined the geometric realisation in 1957. Earlier constructions by Giever and Hu did not use the degeneracies, and Milnor remarked that this makes a difference for products. He proved that the realisation is a CW complex with one cell for each nondegenerate simplex, and that it is compatible with the product of two countable simplicial sets \cite[pp.~357--359]{Milnor1957}.
 Kan named the realisation, as the left adjoint of the singular functor, among the first examples of adjoint functors \cite[\S1, pp.~294--295]{Kan1958}.
+
+Gabriel and Zisman obtain the singular functor and the realisation from a general construction of adjoint functors on presheaves, and they describe how the realisation of a skeleton arises by attaching simplices along their boundaries \cite[Sections~III.1.4 and~III.1.5]{GabrielZisman1967}.
 
 Goerss and Jardine define the realisation as a colimit over the category of simplices, derive the adjunction from this description, and show by means of the skeletons that the result is a CW complex \cite[Section~I.2]{GoerssJardine2009}. Fritsch and Piccinini start from the unique representation of the points by nondegenerate simplices and interior points,
 and they show that subcomplexes correspond to simplicial subsets \cite[Section~4.3]{FritschPiccinini1990}. Lurie defines the realisation by its universal property, treats unions of faces of a simplex, and compares the connected components of a simplicial set with those of its realisation \cite[Section~1.2.3]{Kerodon}.

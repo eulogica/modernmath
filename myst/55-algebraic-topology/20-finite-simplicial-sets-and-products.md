@@ -238,6 +238,11 @@ The last claim spells out what it means that $\mathrm{Hom}(X,Y)$ is the colimit 
 
 % history
 
+Gabriel and Zisman define the dimension of a simplicial set by its skeletons, introduce the
+function complex together with its adjunction, and describe the product of two standard simplices
+by the maximal chains in the product of the ordered sets (Sections II.2.5.3, II.3.6, and II.5.5 of
+{cite}`GabrielZisman1967`).
+
 Goerss and Jardine list the simplices $h_0,\dots,h_n$ of the prism and their faces, and they
 attach them one after the other in order to compare different families of anodyne extensions
 (proof of Proposition I.4.2, pp. 17–18 of {cite}`GoerssJardine2009`). They introduce function

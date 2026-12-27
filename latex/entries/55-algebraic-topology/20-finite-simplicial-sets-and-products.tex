@@ -27,14 +27,14 @@ nondegenerate simplices from Definition~\ref{def:degenerate-simplex}.
 
 \begin{definition}[Dimension of a simplicial set]\label{def:simplicial-dimension}
 \uses{def:simplicial-set, def:degenerate-simplex}
-\origin{\cite[Definition~1.1.3.1]{Kerodon}}
+\origin{\cite[Section~II.3.6]{GabrielZisman1967}; \cite[Definition~1.1.3.1]{Kerodon}}
 Let $k\geq-1$ be an integer. A simplicial set $X$ has \emph{dimension at most $k$} if every $n$-simplex of $X$ with $n>k$ is degenerate.
 It is \emph{finite-dimensional} if it has dimension at most $k$ for some $k$, and the least such $k$ is its \emph{dimension}. The empty simplicial set has dimension $-1$.
 \end{definition}
 
 \begin{proposition}[Dimension of subsets, images, and colimits]\label{prop:simplicial-dimension}
 \uses{def:simplicial-dimension, def:simplicial-subset, def:simplicial-skeleton, def:simplex-face, def:special-morphisms, def:limit}
-\origin{\cite[Example~1.1.3.2, Remarks~1.1.3.3--1.1.3.5, Proposition~1.1.3.11, and Proposition~1.1.4.6]{Kerodon}}
+\origin{\cite[Section~II.3.6]{GabrielZisman1967}; \cite[Example~1.1.3.2, Remarks~1.1.3.3--1.1.3.5, Proposition~1.1.3.11, and Proposition~1.1.4.6]{Kerodon}}
 Let $k\geq-1$, and let $X$ and $Y$ be simplicial sets.
 \begin{enumerate}
 \item $X$ has dimension at most $k$ if and only if $\operatorname{sk}_kX=X$. If this holds, then every simplicial map $X\to Y$ has its values in $\operatorname{sk}_kY$.
@@ -96,7 +96,7 @@ and finite in number, then (3) holds for this coproduct.
 
 \begin{proposition}[Simplices of a product of standard simplices]\label{prop:nondegenerate-product-simplices}
 \uses{def:simplicial-set, def:simplicial-subset, def:degenerate-simplex}
-\origin{\cite[Notation~2.5.7.2]{Kerodon}}
+\origin{\cite[Sections~II.5.3 and~II.5.5]{GabrielZisman1967}; \cite[Notation~2.5.7.2]{Kerodon}}
 Let $p,q\geq0$, and order $[p]\times[q]$ by $(a,b)\leq(a',b')$ if $a\leq a'$ and $b\leq b'$.
 \begin{enumerate}
 \item The $m$-simplices of $\Delta[p]\times\Delta[q]$ are the monotone maps $z\colon[m]\to[p]\times[q]$, with
@@ -179,7 +179,7 @@ they are isomorphisms, and they identify the inclusion $\langle k_j\rangle\subse
 
 \begin{definition}[Function complex]\label{def:simplicial-function-complex}
 \uses{def:simplicial-set, prop:simplicial-yoneda}
-\origin{\cite[Section~I.5, p.~20]{GoerssJardine2009}}
+\origin{\cite[Section~II.2.5.3]{GabrielZisman1967}; \cite[Section~I.5, p.~20]{GoerssJardine2009}}
 Let $X$ and $Y$ be simplicial sets. The \emph{function complex} $\mathbf{Hom}(X,Y)$ is the simplicial set whose $n$-simplices are the simplicial maps $X\times\Delta[n]\to Y$. For $\theta\colon[m]\to[n]$ the operator $\theta^*$ is the composition
 with $\mathrm{id}_X\times\theta_*\colon X\times\Delta[m]\to X\times\Delta[n]$. The \emph{evaluation map} $\mathrm{ev}\colon X\times\mathbf{Hom}(X,Y)\to Y$ sends the pair $(x,f)$ of $n$-simplices to $f(x,\mathrm{id}_{[n]})$.
 \end{definition}
@@ -189,7 +189,7 @@ $\theta^*f(x,\mathrm{id}_{[n]})=f(\theta^*x,\theta)=(\theta^*f)(\theta^*x,\mathr
 
 \begin{theorem}[Exponential law]\label{thm:simplicial-exponential-law}
 \uses{def:simplicial-set, def:simplicial-function-complex, def:adjunction, def:preserve-reflect-create}
-\origin{\cite[Proposition~I.5.1]{GoerssJardine2009}; \cite[Proposition~1.5.3.2]{Kerodon}}
+\origin{\cite[Section~II.2.5.3]{GabrielZisman1967}; \cite[Proposition~I.5.1]{GoerssJardine2009}; \cite[Proposition~1.5.3.2]{Kerodon}}
 Let $K$, $X$, and $Y$ be simplicial sets. The rule that sends a simplicial map $g\colon K\to\mathbf{Hom}(X,Y)$ to
 \[
 X\times K\xrightarrow{\mathrm{id}_X\times g}X\times\mathbf{Hom}(X,Y)\xrightarrow{\mathrm{ev}}Y
@@ -238,6 +238,8 @@ The last claim spells out what it means that $\mathrm{Hom}(X,Y)$ is the colimit 
 \end{proof}
 
 \history
+
+Gabriel and Zisman define the dimension of a simplicial set by its skeletons, introduce the function complex together with its adjunction, and describe the product of two standard simplices by the maximal chains in the product of the ordered sets \cite[Sections~II.2.5.3, II.3.6, and~II.5.5]{GabrielZisman1967}.
 
 Goerss and Jardine list the simplices $h_0,\dots,h_n$ of the prism and their faces, and they attach them one after the other in order to compare different families of anodyne extensions \cite[proof of Proposition~I.4.2, pp.~17--18]{GoerssJardine2009}. They introduce
 function complexes and prove the exponential law \cite[Section~I.5 and Proposition~I.5.1]{GoerssJardine2009}.

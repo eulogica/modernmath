@@ -225,6 +225,11 @@ Segal gave the nerve its name in 1968. He quoted the characterisation as a remar
 noted that the nerve commutes with products, and called the geometric realisation of the nerve the
 classifying space of the category (Section 2, p. 106 of {cite}`Segal1968`).
 
+Gabriel and Zisman construct a left adjoint of the nerve and deduce that the nerve is fully
+faithful. They describe the nerve of an ordered set by its chains, and they note that a simplex of
+it is nondegenerate if and only if it is injective (Corollary II.4.3 and Sections II.5.2–II.5.5 of
+{cite}`GabrielZisman1967`).
+
 Cisinski states the characterisation by the spines of the standard simplices, as the
 Grothendieck–Segal condition, and he describes the simplicial maps from an arbitrary simplicial
 set to a nerve (Remark 1.4.8, Section 1.4.10, and Proposition 1.4.11 of {cite}`Cisinski2019`).

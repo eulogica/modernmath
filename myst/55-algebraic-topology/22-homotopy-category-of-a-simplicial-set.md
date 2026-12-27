@@ -170,6 +170,14 @@ is therefore equal to the relation that the edges generate.
 
 % history
 
+In their book of 1967 Gabriel and Zisman construct the left adjoint of the nerve. They show that
+its value at a simplicial set depends only on the $2$-skeleton, and they describe it as the
+quotient of the category of paths of edges by the relations that come from the degenerate edges
+and from the triangles. They deduce that the nerve is fully faithful (Section II.4.1, Proposition
+II.4.2, and Corollary II.4.3 of {cite}`GabrielZisman1967`). They also define the connected
+components of a simplicial set, by chains of edges that may be passed in both directions (Section
+II.7.3 of {cite}`GabrielZisman1967`).
+
 Lurie constructs the homotopy category of a simplicial set by generators and relations and shows
 that it is left adjoint to the nerve (Proposition 1.3.6.4 and Corollary 1.3.6.5 of
 {cite}`Kerodon`). He derives from the function complexes that it is compatible with finite

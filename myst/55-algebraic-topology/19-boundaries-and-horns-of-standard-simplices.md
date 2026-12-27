@@ -253,6 +253,12 @@ $g(\theta^*z)=g_{r(z)}(\theta^*z)=\theta^*g_{r(z)}(z)=\theta^*g(z)$, and $g$ is 
 
 % history
 
+Gabriel and Zisman identify the $n$-simplices of a simplicial set with the simplicial maps out of
+the standard simplex, and they present the boundary of a standard simplex as a coequaliser of
+standard simplices. For presheaves on any category they note that monomorphisms and epimorphisms
+can be recognised at each object, and that every presheaf is a colimit of representable ones
+(Sections II.1.1, II.2.5, and II.3.9 of {cite}`GabrielZisman1967`).
+
 Goerss and Jardine define the boundary of a standard simplex and its horns by their generating
 faces and present them as coequalisers of standard simplices. They deduce that a simplicial map
 out of a horn is a tuple of simplices with compatible faces, and they show that every simplicial
