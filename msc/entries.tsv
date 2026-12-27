@@ -309,6 +309,12 @@ stem	primary	secondary	note
 18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
 18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
 18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
+18-category-theory/32-special-epimorphisms	18A20	18A32	strong, extremal, regular, and effective epimorphisms; balanced categories
+18-category-theory/33-images	18A32	18E08	images, strong epi-mono factorisations, regular categories
+18-category-theory/34-subobjects	18A32	18A20 18E08	lattice of subobjects, preimages and direct images, well-powered categories
+18-category-theory/35-conservative-functors-separating-families	18A22	18A20	separating and detecting families of objects
+18-category-theory/36-karoubi-envelope	18A35	18E05	split idempotents, idempotent completion
+18-category-theory/37-quotient-categories	18A05	18A32	congruences on a category, quotients by ideals
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
