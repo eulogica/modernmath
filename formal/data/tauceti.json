@@ -4878,6 +4878,14 @@
    "start": 226,
    "kind": "theorem"
   },
+  "Ergodic.ae_ergodicComponentKernel_eq_of_ergodic": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 124,
+   "end": 128,
+   "start": 122,
+   "kind": "theorem"
+  },
   "Ergodic.ae_eventually_card_filter_iterate_mem_le_floor": {
    "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
    "module": "TauCeti.Probability.Ergodic.PointwiseErgodic",
@@ -9433,6 +9441,14 @@
    "start": 101,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow": {
+   "file": "TauCeti/MeasureTheory/Group/TranslationStabilizer.lean",
+   "module": "TauCeti.MeasureTheory.Group.TranslationStabilizer",
+   "line": 111,
+   "end": 116,
+   "start": 106,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant": {
    "file": "TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean",
    "module": "TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure",
@@ -9447,6 +9463,22 @@
    "line": 34,
    "end": 58,
    "start": 31,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 66,
+   "end": 101,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.ae_measurePreserving_ergodicComponentKernel": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 58,
+   "end": 63,
+   "start": 57,
    "kind": "theorem"
   },
   "MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp": {
@@ -26756,6 +26788,78 @@
    "start": 115,
    "kind": "def"
   },
+  "TauCeti.RadonProbability.equivFunctional": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 302,
+   "end": 308,
+   "start": 299,
+   "kind": "def"
+  },
+  "TauCeti.RadonProbability.ext_of_integral_eq_on_continuousMap": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 250,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.image_homeomorphProbabilityMeasure_setOf_map_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Radon.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities.Radon",
+   "line": 50,
+   "end": 64,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.instCompactSpace": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 352,
+   "end": 354,
+   "start": 350,
+   "kind": "instance"
+  },
+  "TauCeti.RadonProbability.integral_map": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 378,
+   "end": 380,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.isClosed_setOf_map_eq": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 424,
+   "end": 425,
+   "start": 423,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.isConvexSet_setOf_map_eq": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Barycenter.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Barycenter",
+   "line": 174,
+   "end": 180,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.isEmbedding_integralLinearMap": {
+   "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Measure.RadonProbability.Basic",
+   "line": 357,
+   "end": 359,
+   "start": 356,
+   "kind": "theorem"
+  },
+  "TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Radon.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities.Radon",
+   "line": 37,
+   "end": 45,
+   "start": 35,
+   "kind": "theorem"
+  },
   "TauCeti.RealProjectiveSpace.isLocalDiffeomorph_homeomorphProjectivization_comp_mk": {
    "file": "TauCeti/Geometry/Manifold/Projectivization/RealSphereCover.lean",
    "module": "TauCeti.Geometry.Manifold.Projectivization.RealSphereCover",
@@ -27468,12 +27572,28 @@
    "start": 326,
    "kind": "theorem"
   },
+  "TauCeti.Rotation.tendsto_empiricalMeasure_nsmul": {
+   "file": "TauCeti/Dynamics/Rotation/Equidistribution.lean",
+   "module": "TauCeti.Dynamics.Rotation.Equidistribution",
+   "line": 50,
+   "end": 67,
+   "start": 47,
+   "kind": "theorem"
+  },
   "TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three": {
    "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
    "module": "TauCeti.Dynamics.Rotation.ThreeGap.Basic",
    "line": 936,
    "end": 938,
    "start": 934,
+   "kind": "theorem"
+  },
+  "TauCeti.RotationUniquelyErgodicExamples.uniquelyErgodic_irrational": {
+   "file": "TauCeti/Examples/Dynamics/Ergodic/RotationUniquelyErgodic.lean",
+   "module": "TauCeti.Examples.Dynamics.Ergodic.RotationUniquelyErgodic",
+   "line": 29,
+   "end": 32,
+   "start": 28,
    "kind": "theorem"
   },
   "TauCeti.SNumbers.IsSNumberSequence": {
@@ -28908,12 +29028,36 @@
    "start": 34,
    "kind": "theorem"
   },
+  "TauCeti.UniquelyErgodic": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "def"
+  },
+  "TauCeti.UniquelyErgodic.ergodic": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme",
+   "line": 54,
+   "end": 60,
+   "start": 53,
+   "kind": "theorem"
+  },
   "TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage": {
    "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
    "module": "TauCeti.Dynamics.Ergodic.UniquelyErgodic",
    "line": 93,
    "end": 128,
    "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.UniquelyErgodicExamples.not_uniquelyErgodic_doubling": {
+   "file": "TauCeti/Examples/Dynamics/Ergodic/UniquelyErgodic.lean",
+   "module": "TauCeti.Examples.Dynamics.Ergodic.UniquelyErgodic",
+   "line": 55,
+   "end": 58,
+   "start": 54,
    "kind": "theorem"
   },
   "TauCeti.UnitizationKZero": {
@@ -32668,6 +32812,14 @@
    "start": 180,
    "kind": "theorem"
   },
+  "TauCeti.ae_eq_ergodicComponentKernel_of_indicator": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 105,
+   "end": 110,
+   "start": 103,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_of_separating_tests": {
    "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
    "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
@@ -33476,6 +33628,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 46,
+   "end": 50,
+   "start": 44,
+   "kind": "theorem"
+  },
   "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix": {
    "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
    "module": "TauCeti.Analysis.Fourier.ZMod.Matrix",
@@ -33578,6 +33738,14 @@
    "line": 122,
    "end": 132,
    "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.convex_setOf_measurePreserving": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 106,
+   "end": 113,
+   "start": 105,
    "kind": "theorem"
   },
   "TauCeti.convex_stateSpace": {
@@ -34130,6 +34298,22 @@
    "line": 282,
    "end": 298,
    "start": 276,
+   "kind": "theorem"
+  },
+  "TauCeti.ergodicComponentKernel": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 40,
+   "end": 42,
+   "start": 39,
+   "kind": "abbrev"
+  },
+  "TauCeti.ergodic_dirac_of_isFixedPt": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme",
+   "line": 63,
+   "end": 66,
+   "start": 62,
    "kind": "theorem"
   },
   "TauCeti.ergodic_not_count": {
@@ -36055,6 +36239,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "TauCeti.integral_eq_of_tendstoUniformly_birkhoffAverage": {
+   "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
+   "module": "TauCeti.Dynamics.Ergodic.UniquelyErgodic",
+   "line": 53,
+   "end": 69,
+   "start": 51,
+   "kind": "theorem"
+  },
   "TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal": {
    "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean",
    "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Flux",
@@ -36127,6 +36319,14 @@
    "start": 310,
    "kind": "theorem"
   },
+  "TauCeti.integral_measureOrbitAverage_bounded": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
+   "line": 76,
+   "end": 88,
+   "start": 74,
+   "kind": "theorem"
+  },
   "TauCeti.integral_mul_right_eq_modularCharacter_smul": {
    "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
    "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
@@ -36182,6 +36382,14 @@
    "end": 133,
    "start": 126,
    "kind": "theorem"
+  },
+  "TauCeti.invariantProbabilities": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 52,
+   "end": 53,
+   "start": 50,
+   "kind": "def"
   },
   "TauCeti.inversions": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Basic.lean",
@@ -36295,6 +36503,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.isClosed_invariantProbabilities": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 121,
+   "end": 124,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.isClosed_nonwanderingSet": {
    "file": "TauCeti/Dynamics/NonwanderingSet.lean",
    "module": "TauCeti.Dynamics.NonwanderingSet",
@@ -36365,6 +36581,14 @@
    "line": 129,
    "end": 147,
    "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompact_invariantProbabilities": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 128,
+   "end": 130,
+   "start": 126,
    "kind": "theorem"
   },
   "TauCeti.isCompact_omegaLimit_of_eventually_mem": {
@@ -36997,6 +37221,14 @@
    "line": 240,
    "end": 255,
    "start": 232,
+   "kind": "theorem"
+  },
+  "TauCeti.isProbabilityMeasure_measureOrbitAverage": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
+   "line": 59,
+   "end": 67,
+   "start": 58,
    "kind": "theorem"
   },
   "TauCeti.isQuotientCoveringMap_classifyingSpaceProj": {
@@ -37655,6 +37887,30 @@
    "start": 158,
    "kind": "theorem"
   },
+  "TauCeti.measurableSet_invariantProbabilities": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Measurable.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities.Measurable",
+   "line": 27,
+   "end": 38,
+   "start": 25,
+   "kind": "theorem"
+  },
+  "TauCeti.measureOrbitAverage": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
+   "line": 31,
+   "end": 32,
+   "start": 30,
+   "kind": "def"
+  },
+  "TauCeti.measure_eq_lintegral_ergodicComponentKernel": {
+   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+   "module": "TauCeti.Probability.Ergodic.Decomposition",
+   "line": 113,
+   "end": 115,
+   "start": 112,
+   "kind": "theorem"
+  },
   "TauCeti.memBMO_log_norm": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
@@ -37781,6 +38037,30 @@
    "line": 182,
    "end": 192,
    "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_invariantProbabilities_iff_map_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 62,
+   "end": 66,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_invariantProbabilities_of_mapClusterPt_empiricalMeasure": {
+   "file": "TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "TauCeti.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 68,
+   "end": 85,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_invariantProbabilities_of_mapClusterPt_measureOrbitAverage": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
+   "line": 120,
+   "end": 136,
+   "start": 119,
    "kind": "theorem"
   },
   "TauCeti.mem_nonUnitalJacobson_iff_forall_nonUnitalAlgHom_apply_eq_zero": {
@@ -38269,6 +38549,22 @@
    "line": 263,
    "end": 270,
    "start": 261,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le": {
+   "file": "TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "TauCeti.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 47,
+   "end": 63,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_integral_comp_sub_integral_measureOrbitAverage_le": {
+   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+   "module": "TauCeti.Dynamics.Ergodic.MeasureOrbitAverage",
+   "line": 92,
+   "end": 117,
+   "start": 90,
    "kind": "theorem"
   },
   "TauCeti.norm_jacobiSum_of_mul_ne_one": {
@@ -40197,6 +40493,22 @@
    "line": 107,
    "end": 112,
    "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.uniquelyErgodic_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+   "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
+   "line": 85,
+   "end": 88,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage": {
+   "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
+   "module": "TauCeti.Dynamics.Ergodic.UniquelyErgodic",
+   "line": 134,
+   "end": 140,
+   "start": 130,
    "kind": "theorem"
   },
   "TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow": {

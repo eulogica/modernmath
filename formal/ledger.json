@@ -41679,6 +41679,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ergodic.iff_mem_extremePoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:ergodic-measures-are-extreme-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ergodic.iff_mem_extremePoints_measure_univ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:ergodic-measures-are-extreme-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ergodic.of_preimage_eq",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
@@ -103620,6 +103646,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.InnerRegular.map_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "prop:regular-measures-and-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.InnerRegularWRT.weaklyRegular_of_finite",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Regular.lean",
@@ -105195,7 +105234,8 @@
   "kind": "lemma",
   "line": 115,
   "labels": [
-   "prop:locally-finite-measures"
+   "prop:locally-finite-measures",
+   "prop:support-of-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -106735,7 +106775,22 @@
   "kind": "lemma",
   "line": 177,
   "labels": [
-   "prop:self-supporting-sets"
+   "cor:invariant-measures-on-compact-invariant-sets",
+   "prop:self-supporting-sets",
+   "prop:support-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.support_subset_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Support.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:support-of-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -107808,6 +107863,19 @@
   "line": 789,
   "labels": [
    "thm:pi-system-weak-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.ProbabilityMeasure.integral_comp_eq_integral_of_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "lem:integrals-for-limits-of-orbit-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -111506,6 +111574,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.empiricalMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:invariant-probability-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.exists_eq_setAverage",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -111617,6 +111698,32 @@
   "line": 204,
   "labels": [
    "thm:measurable-hulls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_measurePreserving_probabilityMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:krylov-bogolyubov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_measurePreserving_probabilityMeasure_of_compact_forwardInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:invariant-measures-on-compact-invariant-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -112699,7 +112806,8 @@
   "kind": "lemma",
   "line": 71,
   "labels": [
-   "prop:birkhoff-sums-of-measures"
+   "prop:birkhoff-sums-of-measures",
+   "prop:orbit-averages-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -235220,6 +235328,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ergodic.ae_ergodicComponentKernel_eq_of_ergodic",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ergodic.ae_eventually_card_filter_iterate_mem_le_floor",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
@@ -242657,6 +242778,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/TranslationStabilizer.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "cor:irrational-rotations-are-uniquely-ergodic",
+   "thm:rotations-with-dense-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean",
@@ -242677,6 +242812,32 @@
   "line": 34,
   "labels": [
    "cor:weak-type-inequality-for-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_measurePreserving_ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:ergodic-decomposition"
   ],
   "sha256": null,
   "group": 2,
@@ -270939,6 +271100,125 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.RadonProbability.equivFunctional",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "def",
+  "line": 302,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.ext_of_integral_eq_on_continuousMap",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:invariance-of-regular-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.image_homeomorphProbabilityMeasure_setOf_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Radon.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.instCompactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "instance",
+  "line": 352,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.integral_map",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "prop:invariance-of-regular-measures",
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.isClosed_setOf_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.isConvexSet_setOf_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Barycenter.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.isEmbedding_integralLinearMap",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/RadonProbability/Basic.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Radon.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:invariance-of-regular-measures",
+   "thm:set-of-regular-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.RealProjectiveSpace.isLocalDiffeomorph_homeomorphProjectivization_comp_mk",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Projectivization/RealSphereCover.lean",
@@ -272111,6 +272391,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Rotation.tendsto_empiricalMeasure_nsmul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Equidistribution.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:equidistribution-of-multiples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
@@ -272118,6 +272411,19 @@
   "line": 936,
   "labels": [
    "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RotationUniquelyErgodicExamples.uniquelyErgodic_irrational",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/RotationUniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 29,
+  "labels": [
+   "ex:uniquely-ergodic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -274475,13 +274781,54 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UniquelyErgodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:uniquely-ergodic-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniquelyErgodic.ergodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:unique-invariant-measure-is-ergodic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
   "kind": "theorem",
   "line": 93,
   "labels": [
-   "ex:pointwise-ergodic-theorem"
+   "cor:unique-ergodicity-and-generic-points",
+   "ex:pointwise-ergodic-theorem",
+   "thm:unique-ergodicity-and-uniform-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniquelyErgodicExamples.not_uniquelyErgodic_doubling",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/UniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "ex:uniquely-ergodic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -280618,6 +280965,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ae_eq_ergodicComponentKernel_of_indicator",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_of_separating_tests",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
@@ -281936,6 +282296,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -282099,6 +282472,19 @@
   "line": 122,
   "labels": [
    "thm:modular-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.convex_setOf_measurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:set-of-invariant-probability-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -283001,6 +283387,32 @@
   "line": 282,
   "labels": [
    "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "abbrev",
+  "line": 40,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ergodic_dirac_of_isFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:ergodic-measures-with-atoms"
   ],
   "sha256": null,
   "group": 2,
@@ -286138,6 +286550,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_eq_of_tendstoUniformly_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:averages-with-a-constant-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean",
@@ -286255,6 +286680,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_measureOrbitAverage_bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:orbit-averages-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_mul_right_eq_modularCharacter_smul",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
@@ -286340,6 +286778,19 @@
   "line": 129,
   "labels": [
    "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:invariant-probability-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -286529,6 +286980,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isClosed_invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:compactness-of-invariant-probability-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isClosed_nonwanderingSet",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
@@ -286641,6 +287105,19 @@
   "line": 129,
   "labels": [
    "thm:kleinian-thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompact_invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:compactness-of-invariant-probability-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -287673,6 +288150,19 @@
   "line": 240,
   "labels": [
    "prop:galois-group-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isProbabilityMeasure_measureOrbitAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:orbit-averages-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -288751,6 +289241,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurableSet_invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Measurable.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:set-of-invariant-probability-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureOrbitAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:invariant-probability-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measure_eq_lintegral_ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.memBMO_log_norm",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
@@ -288953,6 +289482,45 @@
   "line": 182,
   "labels": [
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_invariantProbabilities_iff_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:invariant-probability-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_invariantProbabilities_of_mapClusterPt_empiricalMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:limits-of-orbit-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_invariantProbabilities_of_mapClusterPt_measureOrbitAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:limits-of-orbit-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -289751,6 +290319,32 @@
   "line": 263,
   "labels": [
    "prop:exponential-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:orbit-averages-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_integral_comp_sub_integral_measureOrbitAverage_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:orbit-averages-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -292910,13 +293504,41 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.uniquelyErgodic_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "def:uniquely-ergodic-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:unique-ergodicity-and-uniform-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean",
   "kind": "theorem",
   "line": 51,
   "labels": [
-   "ex:pointwise-ergodic-theorem"
+   "cor:irrational-rotations-are-uniquely-ergodic",
+   "ex:pointwise-ergodic-theorem",
+   "thm:rotations-with-dense-powers"
   ],
   "sha256": null,
   "group": 2,

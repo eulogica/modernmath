@@ -2837,3 +2837,299 @@ ex:topologically-mixing-maps:
       Theorem~\ref{thm:iterates-of-mixing-maps}(1). The transitivity of the flow on the circle is linked
       at Example~\ref{ex:topologically-transitive-maps}. The other examples are not there.
     checked: 2026-12-27
+
+# Invariant measures, ergodic measures, and unique ergodicity (pages 54, 55, and 56, 27 December 2026).
+
+# Invariant measures of continuous maps, ergodic measures, and unique ergodicity (pages 54, 55, and 56,
+# 27 December 2026).
+
+# 54-invariant-measures-of-continuous-maps
+
+def:invariant-probability-measures:
+  - decl: [TauCeti.invariantProbabilities, TauCeti.mem_invariantProbabilities_iff_map_eq,
+      TauCeti.measureOrbitAverage]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is defined for every map T: a member of invariantProbabilities T is a probability measure ν
+      with MeasurePreserving T ν ν, which includes that T is measurable. For a measurable map this says
+      that ν.map T = ν. The orbit average measureOrbitAverage T μ n is defined for every measure μ and every
+      n, as n⁻¹ times the sum of the images of μ under the first n iterates. It is 0 for n = 0, and so it is
+      a probability measure only for n ≥ 1. The set of the regular invariant measures has no name of its own
+      (Theorem~\ref{thm:set-of-regular-invariant-measures}).
+    checked: 2026-12-27
+  - decl: MeasureTheory.empiricalMeasure
+    match: definition
+    note: >-
+      empiricalMeasure f x n is the measure of (2) for a point mass, but with n + 1 points of the orbit
+      of x in the place of n. So it is a probability measure for every natural number n, and for n = 0 it is
+      the point mass at x.
+    checked: 2026-12-27
+
+prop:set-of-invariant-probability-measures:
+  - decl: [TauCeti.convex_setOf_measurePreserving, TauCeti.measurableSet_invariantProbabilities]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), with weights in ℝ≥0∞ whose sum is 1, for the set of the measures ν that are
+      probability measures and preserved by T. The second is (2). The σ-algebra on the type of the
+      probability measures is the trace of the one on the type of all measures, as in
+      Definition~\ref{def:measurable-space-of-measures}.
+    checked: 2026-12-27
+
+thm:compactness-of-invariant-probability-measures:
+  - decl: [TauCeti.isClosed_invariantProbabilities, TauCeti.isCompact_invariantProbabilities]
+    source: tauceti
+    match: general
+    note: >-
+      The space is assumed to be in the class HasOuterApproxClosed: the indicator function of a closed set F
+      is the pointwise limit of continuous functions fₙ with values in [0,1] that are equal to 1 on F. This
+      is the same as perfect normality. In a perfectly normal space F is the zero set of a continuous
+      function f with values in [0,1], and the powers of 1 − f have the limit. Conversely, F is the zero set
+      of the sum of the functions 2⁻ⁿ(1 − fₙ).
+    checked: 2026-12-27
+
+prop:orbit-averages-of-measures:
+  - decl: MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage
+    match: partial
+    note: >-
+      This is the last claim of (1), for n + 1 points of the orbit and for every function with values in a
+      Banach space, if the sets with one element are measurable. The average is taken with scalars in ℝ≥0.
+    checked: 2026-12-27
+  - decl: [TauCeti.isProbabilityMeasure_measureOrbitAverage, TauCeti.integral_measureOrbitAverage_bounded,
+      TauCeti.norm_integral_comp_sub_integral_measureOrbitAverage_le,
+      TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1). The second is the first equation of (1), and the third is the
+      inequality of (2), both for bounded continuous functions on a topological space; the map is continuous
+      in the third. The last is the inequality of (2) for point masses and n + 1 points of the orbit, for
+      bounded functions with values in a normed space, if the sets with one element are measurable. Bounded
+      measurable functions for an arbitrary measure μ, and the equation in (2), are not among them.
+    checked: 2026-12-27
+
+lem:integrals-for-limits-of-orbit-averages:
+  - decl: MeasureTheory.ProbabilityMeasure.integral_comp_eq_integral_of_mapClusterPt
+    match: general
+    note: >-
+      Here u is any family of probability measures along a filter F for which the difference of the
+      integrals of g ∘ f and g tends to 0 along F. For the orbit averages of the measures μₙ this holds by
+      Proposition~\ref{prop:orbit-averages-of-measures}(2).
+    checked: 2026-12-27
+
+thm:limits-of-orbit-averages:
+  - decl: [TauCeti.mem_invariantProbabilities_of_mapClusterPt_measureOrbitAverage,
+      TauCeti.mem_invariantProbabilities_of_mapClusterPt_empiricalMeasure]
+    source: tauceti
+    match: general
+    note: >-
+      The first has n + 1 in the place of n, and cluster points along any filter F ≤ atTop on ℕ, for
+      example along a subsequence. The second is the case of the empirical measures of points xₙ. The
+      class HasOuterApproxClosed is perfect normality, as in
+      Theorem~\ref{thm:compactness-of-invariant-probability-measures}.
+    checked: 2026-12-27
+
+prop:regular-measures-and-continuous-maps:
+  - decl: MeasureTheory.Measure.InnerRegular.map_of_continuous
+    match: general
+    note: >-
+      The declaration says that the image of an inner regular measure is inner regular; the measure need not
+      be finite. A finite Borel measure on a Hausdorff space is inner regular if and only if it is regular
+      (Proposition~\ref{prop:regular-measures}(3)).
+    checked: 2026-12-27
+
+prop:invariance-of-regular-measures:
+  - decl: [TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities,
+      TauCeti.RadonProbability.ext_of_integral_eq_on_continuousMap, TauCeti.RadonProbability.integral_map]
+    source: tauceti
+    match: general
+    note: >-
+      The equivalence is not stated as such. A regular probability measure μ is invariant if and only if it
+      is equal to its image map f μ, by the first declaration. Two regular probability measures are equal if
+      they give the same integral to every continuous function, by the second. The integral of h for map f μ
+      is the one of h ∘ f for μ, by the third.
+    checked: 2026-12-27
+
+thm:krylov-bogolyubov:
+  - decl: MeasureTheory.exists_measurePreserving_probabilityMeasure
+    match: same
+    note: >-
+      The conclusion is MeasurePreserving f μ μ for a measure μ that is regular and a probability measure.
+    checked: 2026-12-27
+
+cor:invariant-measures-on-compact-invariant-sets:
+  - decl: [MeasureTheory.exists_measurePreserving_probabilityMeasure_of_compact_forwardInvariant,
+      MeasureTheory.Measure.support_mem_ae_of_regular]
+    match: general
+    note: >-
+      The first is the corollary without the last sentence. The second says that the complement of the
+      support of a regular measure is a null set. Since the support is contained in K, this gives μ(K) = 1.
+    checked: 2026-12-27
+
+thm:set-of-regular-invariant-measures:
+  - decl: [TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities,
+      TauCeti.RadonProbability.isClosed_setOf_map_eq, TauCeti.RadonProbability.instCompactSpace,
+      TauCeti.RadonProbability.isConvexSet_setOf_map_eq, TauCeti.RadonProbability.equivFunctional,
+      TauCeti.RadonProbability.integral_map, TauCeti.RadonProbability.isEmbedding_integralLinearMap,
+      TauCeti.RadonProbability.image_homeomorphProbabilityMeasure_setOf_map_eq]
+    source: tauceti
+    match: general
+    note: >-
+      RadonProbability X is the space of the regular Borel probability measures. Its elements μ with
+      map f μ = μ are the regular invariant measures, by the first declaration. They form a closed set in a
+      compact space, by the next two, and a convex set by the fourth, where a convex combination is the one
+      of the functionals. The fifth is the bijection of all regular probability measures with the normalised
+      positive functionals. By the sixth the functional of map f μ is h ↦ I(h ∘ f), if I is the one of μ, and
+      so μ is invariant if and only if I is. By the seventh the topology is the one of the convergence of the
+      integrals of the continuous functions. The last is the claim on metrizable spaces.
+    checked: 2026-12-27
+
+prop:support-of-invariant-measures:
+  - decl: [MeasureTheory.Measure.isClosed_support, MeasureTheory.Measure.support_mem_ae_of_regular,
+      MeasureTheory.Measure.support_subset_of_isClosed]
+    match: partial
+    note: >-
+      These are the three claims of (1), for measures that need not be invariant: the support is closed, the
+      support of a regular measure has a complement of measure zero, and so it is not empty if the measure is
+      not zero, and it is contained in every closed set whose complement has measure zero. The statement (2)
+      on the image of the support is not among them.
+    checked: 2026-12-27
+
+# 55-ergodic-measures
+
+thm:ergodic-measures-are-extreme-points:
+  - decl: [Ergodic.iff_mem_extremePoints, Ergodic.iff_mem_extremePoints_measure_univ_eq]
+    match: same
+    note: >-
+      The measure μ is extreme in a set S of measures if μ = aν₁ + bν₂ with ν₁ and ν₂ in S, positive a and b
+      in ℝ≥0∞, and a + b = 1 is possible only for ν₁ = ν₂ = μ. Then a and b are real numbers, and this is
+      Definition~\ref{def:extreme-point}. In the first declaration S is the set of the probability measures ν
+      with MeasurePreserving f ν ν. The second is the same for a finite measure μ and the set of the
+      invariant measures with the total mass of μ.
+    checked: 2026-12-27
+
+prop:ergodic-measures-with-atoms:
+  - decl: TauCeti.ergodic_dirac_of_isFixedPt
+    source: tauceti
+    match: partial
+    note: >-
+      This is the last claim of (1), for a fixed point of a measurable map of any measurable space. Periodic
+      orbits with more than one point, and the statement (2), are not treated.
+    checked: 2026-12-27
+
+thm:ergodic-decomposition:
+  - decl: [TauCeti.ergodicComponentKernel, TauCeti.measure_eq_lintegral_ergodicComponentKernel,
+      TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel,
+      MeasureTheory.MeasurePreserving.ae_measurePreserving_ergodicComponentKernel,
+      MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel,
+      Ergodic.ae_ergodicComponentKernel_eq_of_ergodic,
+      TauCeti.ae_eq_ergodicComponentKernel_of_indicator]
+    source: tauceti
+    match: general
+    note: >-
+      The components are the values of one regular conditional probability, Mathlib's condExpKernel for
+      the σ-algebra of the invariant sets, and the last declaration says that any other one is equal to it
+      almost everywhere. The second and the third are (1), the next two are (2), and the sixth is (3). In (1)
+      and (2) the measure μ may be any finite measure, and in (1) it need not be invariant. The components
+      are probability measures at every point.
+    checked: 2026-12-27
+
+# 56-unique-ergodicity
+
+def:uniquely-ergodic-map:
+  - decl: [TauCeti.UniquelyErgodic, TauCeti.uniquelyErgodic_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      This is (1): the set of the invariant probability measures has exactly one element, that is, it is
+      not empty and any two of its elements are equal. The definition is stated for every map, and a uniquely
+      ergodic map is measurable, because this is a part of the invariance of its measure. Minimal and
+      strictly ergodic maps are not defined there.
+    checked: 2026-12-27
+
+prop:unique-invariant-measure-is-ergodic:
+  - decl: TauCeti.UniquelyErgodic.ergodic
+    source: tauceti
+    match: same
+    note: >-
+      The measure is given as a member of the set of the invariant probability measures.
+    checked: 2026-12-27
+
+thm:averages-with-a-constant-limit:
+  - decl: TauCeti.integral_eq_of_tendstoUniformly_birkhoffAverage
+    source: tauceti
+    match: partial
+    note: >-
+      This is the implication from (a) to (b), for an integrable function with values in a Banach space
+      and any invariant probability measure of a map of a measurable space. The implications from (b) and
+      from (c) to (a) are not treated.
+    checked: 2026-12-27
+
+thm:unique-ergodicity-and-uniform-convergence:
+  - decl: [TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage,
+      TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the equivalence, and the second says that the constant is the integral. The space is a
+      compact Hausdorff space in the class HasOuterApproxClosed, that is, a perfectly normal one
+      (Theorem~\ref{thm:compactness-of-invariant-probability-measures}). The compact metrizable spaces are of
+      this kind.
+    checked: 2026-12-27
+
+cor:unique-ergodicity-and-generic-points:
+  - decl: TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage
+    source: tauceti
+    match: partial
+    note: >-
+      For a uniquely ergodic map the averages of every continuous function converge even uniformly to the
+      integral. So (a) implies (b) and (c). The converse implications, from convergence at every point, are
+      not treated.
+    checked: 2026-12-27
+
+thm:rotations-with-dense-powers:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow]
+    source: tauceti
+    match: general
+    note: >-
+      The first says that x ↦ ax has exactly one invariant probability measure. The second says that a finite
+      measure that is invariant under this map is invariant under all left translations. So the only invariant
+      probability measure is the Haar measure of total mass 1: it is regular, because it is a finite Borel
+      measure on a compact metrizable space. The attribute to_additive derives the versions for additive
+      groups.
+    checked: 2026-12-27
+
+cor:irrational-rotations-are-uniquely-ergodic:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow]
+    source: tauceti
+    match: general
+    note: >-
+      The additive versions of the two declarations, which the attribute to_additive derives, are
+      Theorem~\ref{thm:rotations-with-dense-powers} for additive groups. The group 𝕋_p is compact and
+      metrizable, and the multiples of an element of infinite order are dense in it
+      (Theorem~\ref{thm:dense-or-finite-orbits}; AddCircle.denseRange_zsmul_iff in Mathlib).
+    checked: 2026-12-27
+
+thm:equidistribution-of-multiples:
+  - decl: TauCeti.Rotation.tendsto_empiricalMeasure_nsmul
+    source: tauceti
+    match: same
+    note: >-
+      The group 𝕋_p is AddCircle T with T = p, an element of infinite order is one with addOrderOf a = 0, and
+      haarAddCircle is the Haar measure of total mass 1. The averages are those of the first n + 1 terms of the
+      sequence of the multiples of a.
+    checked: 2026-12-27
+
+ex:uniquely-ergodic-maps:
+  - decl: [TauCeti.UniquelyErgodicExamples.not_uniquelyErgodic_doubling,
+      TauCeti.RotationUniquelyErgodicExamples.uniquelyErgodic_irrational]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (3) for b = 2, and the second is the first claim of (4), for the element of 𝕋 that is
+      given by an irrational number. The statements (1) and (2), the other numbers b, and the map R × R are
+      not among them.
+    checked: 2026-12-27

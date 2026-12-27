@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
 ---
 
 (sec-about-dynamical-systems)=
@@ -14,8 +14,9 @@ keep it.
 
 * [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
   conservative, and ergodic maps, Poincaré recurrence, Birkhoff sums, the mean and the
-  pointwise ergodic theorem, and the classification of measure-preserving actions up to
-  conjugacy and orbit equivalence.
+  pointwise ergodic theorem, invariant measures of continuous maps, the ergodic
+  decomposition, unique ergodicity, and the classification of measure-preserving actions
+  up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
   non-wandering points of maps and flows, topological transitivity and mixing, flows of
   topological groups and minimal flows, the greatest ambit and the universal minimal

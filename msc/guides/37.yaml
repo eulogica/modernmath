@@ -48,13 +48,17 @@
       [pointwise ergodic theorem](37-dynamical-systems/40-pointwise-ergodic-theorem). If the
       map is ergodic, the limit is the mean value of the function over the space.
     - >-
-      The
-      [classification of measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
-      of a group is up to conjugacy or, more coarsely, up to orbit equivalence. Some classes
-      have concrete invariants, and Borel reducibility measures the complexity of the others.
-      This sub-area is also for homogeneous flows, cocycles, mixing, entropy, and the
-      relations of ergodic theory with number theory, probability theory, and operator
-      algebras.
+      A continuous map of a nonempty compact Hausdorff space into itself has an
+      [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
+      On a standard Borel space every invariant probability measure of a map is a mixture of
+      [ergodic measures](37-dynamical-systems/55-ergodic-measures), and a map with only one
+      invariant probability measure is called
+      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). The actions of a group
+      that preserve a measure are
+      [classified](37-dynamical-systems/01-measure-preserving-classification) up to conjugacy
+      or, more coarsely, up to orbit equivalence. This sub-area is also for homogeneous flows,
+      cocycles, mixing, entropy, and the relations of ergodic theory with number theory,
+      probability theory, and operator algebras.
   start:
     - heading: Measure-preserving maps
       entries:
@@ -78,8 +82,17 @@
         - entry: 37-dynamical-systems/40-pointwise-ergodic-theorem
           text: The pointwise ergodic theorem
           about: Convergence at almost every point.
-    - heading: Classification
+    - heading: Invariant measures and classification
       entries:
+        - entry: 37-dynamical-systems/54-invariant-measures-of-continuous-maps
+          text: Invariant measures of continuous maps
+          about: They exist on compact spaces, and form a compact convex set.
+        - entry: 37-dynamical-systems/55-ergodic-measures
+          text: Ergodic measures and the ergodic decomposition
+          about: The extreme points among the invariant measures.
+        - entry: 37-dynamical-systems/56-unique-ergodicity
+          text: Unique ergodicity
+          about: One invariant measure, uniform convergence, and equidistribution.
         - entry: 37-dynamical-systems/01-measure-preserving-classification
           text: Classification of measure-preserving actions
           about: Up to conjugacy and orbit equivalence.
