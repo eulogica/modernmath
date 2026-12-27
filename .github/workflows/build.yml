@@ -10,6 +10,7 @@ name: Build and deploy ModernMath
 #                      Obsidian vaults of tools/obsidian/make_vaults.py to download
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
+#   /privacy/          the privacy notice (latex/tools/privacy.html)
 #   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
 #                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
@@ -210,6 +211,11 @@ jobs:
         run: |
           python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
           node --test latex/tools/tests/search.test.mjs
+
+      - name: Write the privacy notice at /privacy/
+        run: |
+          mkdir -p _site/privacy
+          cp latex/tools/privacy.html _site/privacy/index.html
 
       - name: Link previews for the pages that are not MyST pages
         run: python3 myst/tools/head_tags.py --rest _site

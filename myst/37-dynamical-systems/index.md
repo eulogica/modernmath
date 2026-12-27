@@ -18,7 +18,8 @@ keep it.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): flows and minimal
   flows, the greatest ambit and the universal minimal flow, extreme amenability, the
   Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
-  subshifts, recurrence, and topological entropy.
+  subshifts and strong shift equivalence, tilings of lattice actions, asymptotic
+  dimension, recurrence, and topological entropy.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   fixed points and periodic points of maps.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):

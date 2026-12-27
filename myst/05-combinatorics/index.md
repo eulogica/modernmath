@@ -21,8 +21,9 @@ in it. Permanent tags assigned in this area begin with L.
 * [05Cxx Graph theory](https://modernmath.com/msc/05Cxx/): graphs and their degrees,
   paths, connectedness, Eulerian trails, trees, distances, cliques, colourings, and
   matchings; extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
-  quivers and directed graphs; multigraphs and hypergraphs; and infinite graphs, with
-  Kőnig's infinity lemma and ends.
+  quivers and directed graphs; Borel colourings and quasi-kernels, and oriented
+  colourings and continuous homomorphisms of the graphs of lattice actions; multigraphs
+  and hypergraphs; and infinite graphs, with Kőnig's infinity lemma and ends.
 * [05Dxx Extremal combinatorics](https://modernmath.com/msc/05Dxx/): extremal set theory
   with Sperner's theorem, the Kruskal–Katona theorem, intersecting families, and the
   Vapnik–Chervonenkis dimension; Ramsey theory with Hindman's theorem and the

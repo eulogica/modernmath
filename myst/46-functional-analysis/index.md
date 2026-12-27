@@ -18,9 +18,9 @@ keep it.
   bornologies, the Krein–Milman theorem, and Choquet theory.
 * [46Bxx Normed linear spaces and Banach spaces; Banach lattices](https://modernmath.com/msc/46Bxx/):
   normed and Banach spaces, dual spaces, weak topologies, and reflexivity, Schauder
-  bases, the classical spaces, the structure of subspaces, uniform convexity, type and
-  cotype, Asplund spaces and the Radon–Nikodým property, nonseparable spaces, tensor
-  norms, and Banach lattices.
+  bases and their critical ideals, the classical spaces, the structure of subspaces,
+  uniform convexity, type and cotype, Asplund spaces and the Radon–Nikodým property,
+  nonseparable spaces, tensor norms, and Banach lattices.
 * [46Cxx Inner product spaces and their generalizations, Hilbert spaces](https://modernmath.com/msc/46Cxx/):
   Hilbert spaces, and finite-dimensional inner product spaces.
 * [46Exx Linear function spaces and their duals](https://modernmath.com/msc/46Exx/):

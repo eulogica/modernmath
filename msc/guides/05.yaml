@@ -154,7 +154,10 @@
       [hypergraph](05-combinatorics/49-hypergraphs) can have any number of elements. By
       [Kőnig's infinity lemma](05-combinatorics/01-koenig-infinity-lemma), an infinite
       connected graph in which every vertex has only finitely many neighbours contains an
-      infinite path.
+      infinite path. For a graph on a standard Borel space one asks how many colours a
+      [Borel edge colouring](05-combinatorics/61-borel-edge-colourings) needs, and for the
+      graphs of lattice actions how many an
+      [oriented colouring](05-combinatorics/59-oriented-lattice-colourings) needs.
   start:
     - heading: First notions
       entries:

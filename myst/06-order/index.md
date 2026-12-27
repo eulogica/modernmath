@@ -13,8 +13,8 @@ in it. Permanent tags assigned in this area begin with A; items that already had
 keep it.
 
 * [06Axx Ordered sets](https://modernmath.com/msc/06Axx/): the Möbius function of a
-  partially ordered set with its incidence algebra, Galois connections, and closure
-  operators.
+  partially ordered set with its incidence algebra, Galois connections, closure
+  operators, and partial automorphisms of finite ordered sets.
 * [06Bxx Lattices](https://modernmath.com/msc/06Bxx/): the fixed points of monotone
   self-maps of complete lattices, with the Knaster–Tarski theorem and Kleene's fixed
   point theorem.

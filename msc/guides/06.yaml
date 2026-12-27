@@ -37,8 +37,10 @@
       Galois connection gives some.
     - >-
       The [Möbius function](06-order/08-incidence-algebras) of a partially ordered set makes
-      it possible to recover a function from its sums over the elements below a given one.
-      Partial orders, chains, and Zorn's lemma are on the page about
+      it possible to recover a function from its sums over the elements below a given one. The
+      page about [partial automorphisms](06-order/13-partial-automorphisms-posets) asks how
+      far a finite ordered set with such maps must be enlarged for weak amalgamation. Partial
+      orders, chains, and Zorn's lemma are on the page about
       [ordinals](03-mathematical-logic/52-ordinals), in the area
       [Mathematical logic and foundations](03-XX).
 06Bxx:

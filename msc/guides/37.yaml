@@ -70,7 +70,10 @@
       when its finite substructures have the Ramsey property.
     - >-
       Other pages treat [subshifts](37-dynamical-systems/23-subshift-conjugacy), the closed
-      invariant sets of sequences of symbols, sets of
+      invariant sets of sequences of symbols,
+      [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
+      matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
+      the orbits of lattice actions, sets of
       [recurrence](37-dynamical-systems/36-bohr-recurrence), and
       [topological entropy](37-dynamical-systems/24-topological-entropy).
   start:
