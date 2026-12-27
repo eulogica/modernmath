@@ -1624,3 +1624,165 @@ thm:goursat-lemma-for-modules:
       second treats all submodules. The uniqueness of the isomorphism and the
       converse in (2) are not part of the declarations.
     checked: 2026-12-27
+
+def:rank-conditions:
+  - decl: [InvariantBasisNumber, RankCondition, StrongRankCondition]
+    match: definition
+    note: >-
+      Type classes for left modules over semirings, in the same order. Rⁿ is the
+      module of the functions Fin n → R. That a semiring with invariant basis
+      number is not zero is an instance without a name.
+    checked: 2026-12-27
+
+prop:reformulations-of-the-rank-conditions:
+  - decl: [invariantBasisNumber_iff_matrix, rankCondition_iff_matrix,
+      strongRankCondition_iff_succ, strongRankCondition_iff_forall_not_injective]
+    match: partial
+    note: >-
+      For semirings. The first declaration is (1), the second one is the form of the
+      rank condition with matrices in (2), and the last two are the third and the
+      fourth condition of (3). The conditions in (2) on maps Rⁿ → Rⁿ⁺¹ and on
+      numbers of generators, and the one in (3) on linear equations, are not among
+      these declarations.
+    checked: 2026-12-27
+
+prop:relations-between-the-rank-conditions:
+  - decl: [rankCondition_of_strongRankCondition, invariantBasisNumber_of_rankCondition,
+      isStablyFiniteRing_iff_injective_of_surjective,
+      MulOpposite.invariantBasisNumber_iff, MulOpposite.rankCondition_iff]
+    match: partial
+    note: >-
+      For semirings. The first two declarations, which are instances, are (1), the
+      third one is the criterion in (2), and the last two are (3). That a stably
+      finite semiring which is not zero satisfies the rank condition is an instance
+      without a name in the file of the last two declarations. Statement (4) is not
+      among these declarations.
+    checked: 2026-12-27
+  - decl: RankCondition.of_ringHom
+    source: tauceti
+    match: partial
+    note: >-
+      The second half of (4), for semirings: if there is a homomorphism R → S and S
+      satisfies the rank condition, then so does R. The first half of (4), the same
+      for invariant basis number, was found in neither library.
+    checked: 2026-12-27
+
+def:orzech-property:
+  - decl: OrzechProperty
+    match: definition
+    note: >-
+      A type class for left modules over semirings. The module M is required to be in
+      the universe of R, and injective_of_surjective_of_submodule in the same
+      namespace gives the property for all universes.
+    checked: 2026-12-27
+
+prop:consequences-of-the-orzech-property:
+  - decl: [OrzechProperty.bijective_of_surjective_of_injective,
+      OrzechProperty.bijective_of_surjective_endomorphism,
+      strongRankCondition_of_orzechProperty]
+    match: partial
+    note: >-
+      For semirings: (1), the first statement of (2), and (4). That a semiring with
+      the Orzech property is stably finite is an instance without a name. For (3) only
+      the case of noetherian modules M over rings was found, as
+      IsNoetherian.subsingleton_of_prod_injective.
+    checked: 2026-12-27
+
+thm:commutative-rings-orzech-property:
+  - decl: [IsNoetherian.injective_of_surjective_of_submodule, IsNoetherianRing.orzechProperty,
+      CommRing.orzechProperty, commRing_strongRankCondition]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last two are (3), where the
+      statement on endomorphisms follows with
+      OrzechProperty.bijective_of_surjective_endomorphism. The passage from subrings to
+      the ring in (2) occurs only inside the proof of CommRing.orzechProperty, for
+      commutative rings.
+    checked: 2026-12-27
+
+thm:cardinality-of-bases:
+  - decl: [basis_finite_of_finite_spans, infinite_basis_le_maximal_linearIndependent',
+      Module.Basis.le_span, mk_eq_mk_of_basis]
+    match: partial
+    note: >-
+      The first declaration is the first half of (1). The second one compares an
+      infinite basis with any maximal linearly independent family over a ring that is
+      not zero; applied to two bases it gives (2). The third one is (3), and the last
+      one is (4). The second half of (1) for spanning sets, without the rank condition,
+      is not among these declarations. Cardinalities in different universes are
+      compared with Cardinal.lift.
+    checked: 2026-12-27
+
+def:rank-of-a-module:
+  - decl: Module.rank
+    match: definition
+    note: >-
+      The same definition, for semirings. Module.finrank is the rank as a natural
+      number, with the value 0 if the rank is infinite. The remarks after the definition
+      are Module.le_rank_iff, Module.le_rank_iff_exists_linearMap,
+      Module.one_le_rank_iff, rank_subsingleton (rank 1 over the zero ring), and
+      rank_subsingleton' (the zero module).
+    checked: 2026-12-27
+
+prop:independent-and-spanning-families:
+  - decl: [linearIndependent_le_span'', rank_span_le, Module.rank_lt_aleph0,
+      strongRankCondition_iff_forall_rank_lt_aleph0,
+      infinite_basis_le_maximal_linearIndependent',
+      maximal_linearIndependent_eq_infinite_basis]
+    match: same
+    note: >-
+      The first three declarations are (1), the fourth one is (2), and the last two are
+      (3). In the first and in the last one the index sets are in one universe.
+      Mathlib defines a maximal linearly independent family by the condition that its
+      range is not properly contained in the range of another one.
+    checked: 2026-12-27
+
+prop:rank-of-free-modules:
+  - decl: [Module.Basis.mk_eq_rank, Module.finrank_fin_fun, Module.nonempty_linearEquiv_iff_rank_eq,
+      rank_le_iff_exists_linearMap, rank_directSum, rank_prod', rank_matrix'',
+      rank_mul_rank, lift_rank_mul_lift_rank, Module.Basis.smulTower, rank_tensorProduct, Module.rank_linearMap,
+      Module.rank_baseChange]
+    match: partial
+    note: >-
+      In this order: (1) by two declarations; (2) by two, without the criterion for
+      surjective maps; (3) by three; (4) by three, the last of which is the basis of L
+      over R; (5) by two; and (6). That the other modules are free is shown by
+      instances. The formula for linear maps M → N also holds
+      over a ring that need not be commutative, for the rank over a second ring that
+      acts on N. Declarations with lift are the forms for several universes.
+    checked: 2026-12-27
+
+prop:spanning-families-of-rank-many-elements:
+  - decl: [Module.finrank_eq_card_basis, finrank_le_of_span_eq_top,
+      linearIndependent_of_top_le_span_of_card_eq_finrank,
+      basisOfTopLeSpanOfCardEqFinrank, linearIndependent_iff_card_eq_finrank_span]
+    match: same
+    note: >-
+      With the rank as a natural number, which is the rank here because the modules are
+      finitely generated. The first declaration says that the rank is n if there is a
+      basis with n elements. The next three are (1), and the last one is (2).
+    checked: 2026-12-27
+
+prop:rank-of-submodules-and-quotients:
+  - decl: [LinearMap.rank_le_of_injective, LinearMap.rank_le_of_surjective,
+      rank_quotient_add_rank_le, rank_add_rank_le_rank_prod, iSupIndep.subtype_ne_bot_le_rank]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). The fourth one is
+      the inequality of (3) for the direct sum of two modules; the inequality for a
+      family of submodules was not found in Mathlib. The last one is the bound for the
+      number of nonzero submodules, for torsion-free modules over a ring that has no zero
+      divisors and need not be commutative.
+    checked: 2026-12-27
+  - decl: [TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep,
+      TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep]
+    source: tauceti
+    match: partial
+    note: >-
+      A special case of (3): the ring satisfies the strong rank condition, and the N_i are
+      finitely many submodules that are free of finite rank. The sum of their ranks is then
+      the rank of the submodule ∑ N_i, which is at most the rank of M by Submodule.rank_le
+      of Mathlib. In the second declaration the family may be infinite, and the sum is over
+      a finite set of indices. The inequality for arbitrary submodules was found in neither
+      library.
+    checked: 2026-12-27

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16384 | 4913 | 0 | 21297 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16623 | 4984 | 0 | 21607 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -221,12 +221,14 @@ group.
 | `AddCircle.windingNumber_eq_div` | Mathlib | theorem | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 64 | `def:winding-number`, `thm:fundamental-group-circle` | Mathlib |  |
 | `AddCircle.windingNumber_zsmulLoop` | Mathlib | theorem | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 78 | `thm:fundamental-group-circle` | Mathlib |  |
 | `AddCircle.zsmulLoop` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 36 | `thm:fundamental-group-circle` | Mathlib |  |
+| `AddCommGroup.equiv_directSum_zmod_of_finite` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Basic.lean`, line 138 | `thm:structure-of-modules-over-pid` | Mathlib |  |
+| `AddCommGroup.equiv_free_prod_directSum_zmod` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Basic.lean`, line 122 | `ex:fg-abelian`, `thm:structure-of-modules-over-pid` | Mathlib |  |
 | `AddDissociated.randomisation` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Randomisation.lean`, line 33 | `lem:dissociated-randomisation` | Mathlib |  |
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `AddMonoidHom.extension_coe` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 230 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.toRealLinearMap` | Mathlib | def | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 39 | `thm:continuous-additive-linear` | Mathlib |  |
-| `AddSubgroup.index_eq_natAbs_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 98 | `lem:subgroups-free-abelian-group` | Mathlib |  |
+| `AddSubgroup.index_eq_natAbs_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 98 | `lem:subgroups-free-abelian-group`, `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
 | `AddSubgroup.relIndex_eq_abs_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 114 | `prop:discriminant-index` | Mathlib |  |
 | `AddSubgroup.tendsto_zmultiples_subtype_cofinite` | Mathlib | theorem | `Mathlib/Topology/Instances/ZMultiples.lean`, line 72 | `prop:integers-in-line` | Mathlib |  |
 | `AddSubgroup.torsionBy` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 971 | `def:torsion-points-elliptic-curve` | Mathlib |  |
@@ -354,10 +356,14 @@ group.
 | `Algebra.IsAlgebraic` | Mathlib | class | `Mathlib/RingTheory/Algebraic/Defs.lean`, line 71 | `def:algebraic-element` | Mathlib |  |
 | `Algebra.IsAlgebraic.algHom_bijective` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Basic.lean`, line 499 | `prop:algebraic-subrings` | Mathlib |  |
 | `Algebra.IsAlgebraic.exists_integral_multiples` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Integral.lean`, line 176 | `prop:ring-of-integers` | Mathlib |  |
+| `Algebra.IsAlgebraic.finrank_mul_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 239 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Algebra.IsAlgebraic.isNormalClosure_normalClosure` | Mathlib | lemma | `Mathlib/FieldTheory/Normal/Closure.lean`, line 104 | `thm:normal-closure` | Mathlib |  |
 | `Algebra.IsAlgebraic.isSeparable_of_perfectField` | Mathlib | instance | `Mathlib/FieldTheory/Perfect.lean`, line 337 | `thm:perfect-fields`, `thm:primitive-element` | Mathlib |  |
+| `Algebra.IsAlgebraic.lift_rank_mul_lift_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 213 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Algebra.IsAlgebraic.of_finite` | Mathlib | instance | `Mathlib/RingTheory/Algebraic/Integral.lean`, line 111 | `thm:finite-extensions` | Mathlib |  |
 | `Algebra.IsAlgebraic.perfectField` | Mathlib | theorem | `Mathlib/FieldTheory/Perfect.lean`, line 343 | `thm:perfect-fields` | Mathlib |  |
+| `Algebra.IsAlgebraic.rank_mul_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 227 | `thm:tower-law-for-ranks` | Mathlib |  |
+| `Algebra.IsAlgebraic.rank_of_isFractionRing` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Integral.lean`, line 564 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Algebra.IsAlgebraic.tower_bot` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Basic.lean`, line 483 | `thm:algebraic-transitive` | Mathlib |  |
 | `Algebra.IsAlgebraic.tower_top` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Basic.lean`, line 478 | `thm:algebraic-transitive` | Mathlib |  |
 | `Algebra.IsAlgebraic.trans` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Integral.lean`, line 363 | `thm:algebraic-transitive` | Mathlib |  |
@@ -376,6 +382,8 @@ group.
 | `Algebra.TensorProduct.instAlgebra` | Mathlib | instance | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 247 | `def:tensor-product-of-algebras` | Mathlib |  |
 | `Algebra.TensorProduct.instCommRing` | Mathlib | instance | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 424 | `thm:tensor-product-of-algebras-universal-property` | Mathlib |  |
 | `Algebra.TensorProduct.instRing` | Mathlib | instance | `Mathlib/RingTheory/TensorProduct/Basic.lean`, line 403 | `def:tensor-product-of-algebras` | Mathlib |  |
+| `Algebra.TensorProduct.isAlgebraic_of_isField` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 668 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `Algebra.TensorProduct.isField_of_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 697 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
 | `Algebra.TensorProduct.lid` | Mathlib | def | `Mathlib/RingTheory/TensorProduct/Maps.lean`, line 248 | `prop:tensor-product-of-algebras-isomorphisms` | Mathlib |  |
 | `Algebra.TensorProduct.lift` | Mathlib | def | `Mathlib/RingTheory/TensorProduct/Maps.lean`, line 151 | `thm:tensor-product-of-algebras-universal-property` | Mathlib |  |
 | `Algebra.TensorProduct.lift_tmul` | Mathlib | theorem | `Mathlib/RingTheory/TensorProduct/Maps.lean`, line 164 | `thm:tensor-product-of-algebras-universal-property` | Mathlib |  |
@@ -1786,6 +1794,7 @@ group.
 | `CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 95 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity` | Mathlib | theorem | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 63 | `prop:finite-abelian-characters` | Mathlib |  |
 | `CommGroup.monoidHomMonoidHomEquiv` | Mathlib | def | `Mathlib/GroupTheory/FiniteAbelian/Duality.lean`, line 151 | `prop:finite-abelian-characters` | Mathlib |  |
+| `CommRing.orzechProperty` | Mathlib | instance | `Mathlib/RingTheory/FiniteType.lean`, line 627 | `thm:commutative-rings-orzech-property` | Mathlib |  |
 | `CommSemiring.toCoalgebra` | Mathlib | instance | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 207 | `prop:base-ring-coalgebra` | Mathlib |  |
 | `CommSemiring.toHopfAlgebra` | Mathlib | instance | `Mathlib/RingTheory/HopfAlgebra/Basic.lean`, line 161 | `prop:group-algebra-hopf-algebra` | Mathlib |  |
 | `Commute.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 76 | `prop:functional-calculus-commutation` | Mathlib |  |
@@ -4254,6 +4263,7 @@ group.
 | `Function.Injective.isSeparatedMap` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 70 | `prop:separated-maps` | Mathlib |  |
 | `Function.Injective.lieAlgebra_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 830 | `prop:lie-nilpotent` | Mathlib |  |
 | `Function.Injective.lieAlgebra_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 319 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `Function.Injective.moduleIsTorsionFree` | Mathlib | lemma | `Mathlib/Algebra/Module/Torsion/Free.lean`, line 57 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Function.Injective.wellFounded_map_iff` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 87 | `prop:well-founded-constructions` | Mathlib |  |
 | `Function.IsFixedPt` | Mathlib | def | `Mathlib/Logic/Function/Defs.lean`, line 217 | `def:periodic-point` | Mathlib |  |
 | `Function.IsFixedPt.iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 47 | `prop:fixed-points` | Mathlib |  |
@@ -4880,9 +4890,10 @@ group.
 | `Ideal.Quotient.normedCommRing` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/Quotient.lean`, line 515 | `prop:quotient-banach-algebra` | Mathlib |  |
 | `Ideal.ResidueField` | Mathlib | abbrev | `Mathlib/RingTheory/LocalRing/ResidueField/Ideal.lean`, line 36 | `thm:localisation-at-a-prime` | Mathlib |  |
 | `Ideal.absNorm` | Mathlib | def | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 261 | `def:ideal-norm`, `thm:ideal-norm-multiplicative` | Mathlib |  |
-| `Ideal.absNorm_eq_natCard` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 295 | `def:ideal-norm` | Mathlib |  |
+| `Ideal.absNorm_eq_natCard` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 295 | `def:ideal-norm`, `prop:ideals-of-finite-free-algebras` | Mathlib |  |
 | `Ideal.absNorm_eq_one_iff` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 332 | `def:ideal-norm` | Mathlib |  |
 | `Ideal.absNorm_mem` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 361 | `prop:ideal-norm-rules` | Mathlib |  |
+| `Ideal.absNorm_span_singleton` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 504 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
 | `Ideal.closure` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Ideal.lean`, line 33 | `prop:ring-ideals` | Mathlib |  |
 | `Ideal.closure_ne_top` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 222 | `prop:closed-maximal-ideals` | Mathlib |  |
 | `Ideal.comap_isPrime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maps.lean`, line 263 | `prop:prime-ideal-quotients` | Mathlib |  |
@@ -4900,7 +4911,8 @@ group.
 | `Ideal.exists_pow_inf_eq_pow_smul` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 387 | `thm:artin-rees` | Mathlib |  |
 | `Ideal.exists_prime_and_absNorm_eq_pow` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 536 | `prop:prime-ideal-norms` | Mathlib |  |
 | `Ideal.exists_radical_pow_le_of_fg` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Ideal.lean`, line 58 | `prop:power-of-the-radical` | Mathlib |  |
-| `Ideal.finiteQuotientOfFreeOfNeBot` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean`, line 45 | `thm:integral-bases` | Mathlib |  |
+| `Ideal.exists_smith_normal_form` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 659 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
+| `Ideal.finiteQuotientOfFreeOfNeBot` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean`, line 45 | `prop:ideals-of-finite-free-algebras`, `thm:integral-bases` | Mathlib |  |
 | `Ideal.finite_minimalPrimes_of_isNoetherianRing` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean`, line 27 | `thm:finitely-many-minimal-primes` | Mathlib |  |
 | `Ideal.height` | Mathlib | def | `Mathlib/RingTheory/Ideal/Height.lean`, line 38 | `def:height-of-a-prime-ideal` | Mathlib |  |
 | `Ideal.height_le_card_of_mem_minimalPrimes_span_finset` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean`, line 237 | `thm:krull-height-theorem` | Mathlib |  |
@@ -4910,6 +4922,8 @@ group.
 | `Ideal.iInf_pow_eq_bot_of_isDomain` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 462 | `thm:krull-intersection` | Mathlib |  |
 | `Ideal.iInf_pow_eq_bot_of_isLocalRing` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 430 | `thm:krull-intersection` | Mathlib |  |
 | `Ideal.iInf_pow_smul_eq_bot_of_le_jacobson` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 414 | `thm:krull-intersection` | Mathlib |  |
+| `Ideal.iSupIndep_primaryComponent` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 172 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.iSup_primaryComponent_eq_top` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 137 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
 | `Ideal.image_subset_nonunits_valuationSubring` | Mathlib | lemma | `Mathlib/RingTheory/Valuation/LocalSubring.lean`, line 143 | `cor:valuation-rings-with-given-centre` | Mathlib |  |
 | `Ideal.isMaximal_comap_of_isIntegral_of_isMaximal` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/GoingUp.lean`, line 225 | `thm:nullstellensatz-jacobson-rings` | Mathlib |  |
 | `Ideal.isMaximal_of_isIntegral_of_isMaximal_under` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/GoingUp.lean`, line 175 | `thm:lying-over` | Mathlib |  |
@@ -4929,7 +4943,11 @@ group.
 | `Ideal.minimalPrimes_eq_empty_iff` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 164 | `prop:minimal-primes` | Mathlib |  |
 | `Ideal.minimalPrimes_eq_subsingleton` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 132 | `prop:primary-ideals` | Mathlib |  |
 | `Ideal.pow_inertiaDeg` | Mathlib | theorem | `Mathlib/RingTheory/RamificationInertia/Inertia.lean`, line 215 | `prop:prime-ideal-norms` | Mathlib |  |
+| `Ideal.primaryComponent` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 47 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.primaryComponent_map_mem` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 61 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.primaryComponent_torsionBySet_of_isCoprime` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 88 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
 | `Ideal.prod_eq_iInf_of_pairwise_isCoprime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Operations.lean`, line 779 | `thm:chinese-remainder` | Mathlib |  |
+| `Ideal.quotientEquivPiSpan` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean`, line 31 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
 | `Ideal.quotientInfRingEquivPiQuotient` | Mathlib | def | `Mathlib/RingTheory/Ideal/Quotient/Operations.lean`, line 248 | `thm:chinese-remainder` | Mathlib |  |
 | `Ideal.quotientInfToPiQuotient_surj` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/Quotient/Operations.lean`, line 221 | `thm:chinese-remainder` | Mathlib |  |
 | `Ideal.radical` | Mathlib | def | `Mathlib/RingTheory/Ideal/Operations.lean`, line 792 | `def:radical-of-an-ideal` | Mathlib |  |
@@ -5101,6 +5119,26 @@ group.
 | `Int.tendsto_zmultiplesHom_cofinite` | Mathlib | theorem | `Mathlib/Topology/Instances/ZMultiples.lean`, line 60 | `prop:integers-in-line` | Mathlib |  |
 | `Integrable.norm_condExp_rpow_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean`, line 257 | `cor:contraction-in-lebesgue-spaces` | Mathlib |  |
 | `IntermediateField` | Mathlib | structure | `Mathlib/FieldTheory/IntermediateField/Basic.lean`, line 54 | `def:field-extension` | Mathlib |  |
+| `IntermediateField.LinearDisjoint` | Mathlib | abbrev | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 156 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_left_of_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 473 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_right_of_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 569 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.algEquiv_of_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 730 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.exists_field_of_isDomain` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 655 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.finrank_sup` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 411 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.iff_inf_eq_bot` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 467 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.inf_eq_bot` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 393 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.isDomain'` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 622 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.isField_of_forall` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 668 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.isField_of_isAlgebraic'` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 722 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.linearIndependent_left` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 242 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.linearIndependent_right` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 258 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_basis_left` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 250 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_basis_right` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 310 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_finrank_coprime` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 607 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_finrank_sup` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 417 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_inf_eq_bot` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 451 | `thm:linearly-disjoint-fields` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.of_isField'` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 643 | `thm:tensor-products-of-two-extensions` | Mathlib |  |
+| `IntermediateField.LinearDisjoint.rank_sup` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 402 | `thm:linearly-disjoint-fields` | Mathlib |  |
 | `IntermediateField.adjoin` | Mathlib | def | `Mathlib/FieldTheory/IntermediateField/Adjoin/Defs.lean`, line 34 | `def:field-extension` | Mathlib |  |
 | `IntermediateField.adjoin.finrank` | Mathlib | theorem | `Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean`, line 499 | `thm:simple-algebraic-extension` | Mathlib |  |
 | `IntermediateField.adjoin.powerBasis` | Mathlib | def | `Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean`, line 481 | `thm:simple-algebraic-extension` | Mathlib |  |
@@ -5119,6 +5157,7 @@ group.
 | `IntermediateField.fixingSubgroup_sup` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 260 | `thm:galois-correspondence` | Mathlib |  |
 | `IntermediateField.isAlgebraic_adjoin_iff_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/AlgebraicClosure.lean`, line 173 | `thm:algebraic-generation` | Mathlib |  |
 | `IntermediateField.isSeparable_adjoin_iff_isSeparable` | Mathlib | theorem | `Mathlib/FieldTheory/SeparableClosure.lean`, line 191 | `thm:separable-generation` | Mathlib |  |
+| `IntermediateField.linearDisjoint_iff'` | Mathlib | theorem | `Mathlib/FieldTheory/LinearDisjoint.lean`, line 167 | `def:linearly-disjoint-submodules` | Mathlib |  |
 | `IntermediateField.normalClosure_le_iff_of_normal` | Mathlib | theorem | `Mathlib/FieldTheory/Normal/Closure.lean`, line 306 | `thm:normal-closure` | Mathlib |  |
 | `IntermediateField.normal_iInf` | Mathlib | instance | `Mathlib/FieldTheory/Normal/Basic.lean`, line 143 | `prop:normal-towers` | Mathlib |  |
 | `IntermediateField.normal_iSup` | Mathlib | instance | `Mathlib/FieldTheory/Normal/Basic.lean`, line 99 | `prop:normal-towers` | Mathlib |  |
@@ -5130,9 +5169,11 @@ group.
 | `IntermediateField.restrictRestrictAlgEquivMapHom_injective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 656 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.restrictRestrictAlgEquivMapHom_surjective` | Mathlib | theorem | `Mathlib/FieldTheory/Galois/Basic.lean`, line 665 | `thm:galois-translation` | Mathlib |  |
 | `IntermediateField.splits_of_mem_adjoin` | Mathlib | theorem | `Mathlib/FieldTheory/Normal/Basic.lean`, line 123 | `thm:normal-extensions` | Mathlib |  |
+| `IntermediateField.sup_toSubalgebra_of_isAlgebraic` | Mathlib | theorem | `Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean`, line 243 | `thm:linearly-disjoint-fields` | Mathlib |  |
 | `IntervalIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 73 | `def:integral-between-two-points` | Mathlib |  |
 | `IntervalIntegrable.absolutelyContinuousOnInterval_intervalIntegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`, line 452 | `thm:absolutely-continuous-functions-and-measures`, `thm:fundamental-theorem-absolutely-continuous` | Mathlib |  |
 | `IntervalIntegrable.ae_hasDerivAt_integral` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean`, line 67 | `thm:derivatives-of-indefinite-integrals` | Mathlib |  |
+| `InvariantBasisNumber` | Mathlib | class | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 201 | `def:rank-conditions` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_div` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 78 | `prop:bounded-denominators` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_div_of_denom_le` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 91 | `prop:bounded-denominators` | Mathlib |  |
 | `Irrational.eventually_forall_le_dist_cast_rat_of_den_le` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 95 | `prop:bounded-denominators` | Mathlib |  |
@@ -5193,6 +5234,9 @@ group.
 | `IsAtom.inf_eq_bot_of_ne` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 248 | `prop:boolean-atoms` | Mathlib |  |
 | `IsAtom.not_le_iff_disjoint` | Mathlib | lemma | `Mathlib/Order/Atoms.lean`, line 240 | `prop:boolean-atoms` | Mathlib |  |
 | `IsAtomic` | Mathlib | class | `Mathlib/Order/Atoms.lean`, line 261 | `def:boolean-atom` | Mathlib |  |
+| `IsBaseChange.finrank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 254 | `cor:rank-and-extension-of-scalars` | Mathlib |  |
+| `IsBaseChange.lift_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 230 | `cor:rank-and-extension-of-scalars` | Mathlib |  |
+| `IsBaseChange.rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 257 | `cor:rank-and-extension-of-scalars` | Mathlib |  |
 | `IsBoundedBilinearMap.contDiff` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Basic.lean`, line 189 | `prop:ck-maps`, `prop:derivative-linear-bilinear` | Mathlib |  |
 | `IsBoundedBilinearMap.hasStrictFDerivAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean`, line 45 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 317 | `prop:bounded-operators` | Mathlib |  |
@@ -5494,6 +5538,7 @@ group.
 | `IsDiscreteValuationRing.ofHasUnitMulPowIrreducibleFactorization` | Mathlib | theorem | `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean`, line 291 | `thm:discrete-valuation-rings` | Mathlib |  |
 | `IsDiscreteValuationRing.unit_mul_pow_congr_pow` | Mathlib | theorem | `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean`, line 372 | `thm:discrete-valuation-rings`, `thm:noetherian-valuation-rings` | Mathlib |  |
 | `IsDiscreteValuationRing.unit_mul_pow_congr_unit` | Mathlib | theorem | `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean`, line 387 | `thm:discrete-valuation-rings`, `thm:noetherian-valuation-rings` | Mathlib |  |
+| `IsDomain.hasRankNullity` | Mathlib | instance | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 177 | `thm:additivity-of-rank` | Mathlib |  |
 | `IsEllipticSequence.normEDS` | Mathlib | theorem | `Mathlib/NumberTheory/EllipticDivisibilitySequence.lean`, line 928 | `thm:division-polynomials-relations` | Mathlib |  |
 | `IsEvenlyCovered` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 39 | `def:evenly-covered-set` | Mathlib |  |
 | `IsEvenlyCovered.discreteTopology_fiber` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 59 | `prop:local-triviality` | Mathlib |  |
@@ -5509,6 +5554,7 @@ group.
 | `IsFoelner.mean_union_eq_add_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/FoelnerFilter.lean`, line 153 | `prop:folner-sequences-invariant-means` | Mathlib |  |
 | `IsFoelner.mean_univ_eq_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/FoelnerFilter.lean`, line 146 | `prop:folner-sequences-invariant-means` | Mathlib |  |
 | `IsFoelner.univ_of_isFiniteMeasure` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/FoelnerFilter.lean`, line 104 | `prop:folner-sequences-invariant-means` | Mathlib |  |
+| `IsFractionRing.finrank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 147 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `IsFractional` | Mathlib | def | `Mathlib/RingTheory/FractionalIdeal/Basic.lean`, line 73 | `def:fractional-ideal` | Mathlib |  |
 | `IsFractional.inf_right` | Mathlib | theorem | `Mathlib/RingTheory/FractionalIdeal/Basic.lean`, line 475 | `prop:invertible-ideals` | Mathlib |  |
 | `IsFractional.mul` | Mathlib | theorem | `Mathlib/RingTheory/FractionalIdeal/Basic.lean`, line 552 | `prop:invertible-ideals` | Mathlib |  |
@@ -5684,10 +5730,14 @@ group.
 | `IsLocalization.map_under` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Ideal.lean`, line 121 | `thm:primes-of-a-localisation` | Mathlib |  |
 | `IsLocalization.mem_map_algebraMap_iff` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Ideal.lean`, line 64 | `thm:primes-of-a-localisation` | Mathlib |  |
 | `IsLocalization.orderIsoOfPrime` | Mathlib | def | `Mathlib/RingTheory/Localization/Ideal.lean`, line 233 | `thm:primes-of-a-localisation` | Mathlib |  |
+| `IsLocalization.rank_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 66 | `thm:rank-and-localisation` | Mathlib |  |
 | `IsLocalization.subsingleton_iff` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Defs.lean`, line 221 | `thm:localisation-universal-property` | Mathlib |  |
-| `IsLocalization.tensorProduct_isLocalizedModule` | Mathlib | instance | `Mathlib/RingTheory/Localization/BaseChange.lean`, line 101 | `ex:extension-of-scalars`, `prop:localisation-flat` | Mathlib |  |
-| `IsLocalizedModule.eq_zero_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/LocalizedModule/Basic.lean`, line 1132 | `ex:extension-of-scalars`, `prop:localisation-flat` | Mathlib |  |
+| `IsLocalization.tensorProduct_isLocalizedModule` | Mathlib | instance | `Mathlib/RingTheory/Localization/BaseChange.lean`, line 101 | `ex:extension-of-scalars`, `prop:localisation-flat`, `prop:properties-of-torsion-submodules` | Mathlib |  |
+| `IsLocalizedModule.eq_zero_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/LocalizedModule/Basic.lean`, line 1132 | `ex:extension-of-scalars`, `prop:localisation-flat`, `prop:properties-of-torsion-submodules` | Mathlib |  |
+| `IsLocalizedModule.lift_rank_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 45 | `thm:rank-and-localisation` | Mathlib |  |
 | `IsLocalizedModule.mk'_surjective` | Mathlib | theorem | `Mathlib/Algebra/Module/LocalizedModule/Basic.lean`, line 1135 | `prop:localisation-flat` | Mathlib |  |
+| `IsLocalizedModule.rank_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 62 | `thm:rank-and-localisation` | Mathlib |  |
+| `IsLocalizedModule.subsingleton_iff` | Mathlib | lemma | `Mathlib/Algebra/Module/LocalizedModule/Basic.lean`, line 1373 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `IsLocallyClosed` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 118 | `def:locally-closed` | Mathlib |  |
 | `IsLocallyClosed.inter` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 305 | `prop:locally-closed` | Mathlib |  |
 | `IsLocallyClosed.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 231 | `prop:locally-compact-constructions`, `prop:locally-compact-subspaces` | Mathlib |  |
@@ -5760,11 +5810,13 @@ group.
 | `IsMulIndecomposable.baseOf` | Mathlib | def | `Mathlib/Algebra/Group/Irreducible/Indecomposable.lean`, line 44 | `thm:root-system-bases-exist` | Mathlib |  |
 | `IsMulIndecomposable.mem_or_inv_mem_closure_baseOf` | Mathlib | lemma | `Mathlib/Algebra/Group/Irreducible/Indecomposable.lean`, line 174 | `thm:root-system-bases-exist` | Mathlib |  |
 | `IsNoetherian` | Mathlib | class | `Mathlib/RingTheory/Noetherian/Defs.lean`, line 61 | `def:chain-conditions` | Mathlib |  |
+| `IsNoetherian.injective_of_surjective_of_submodule` | Mathlib | theorem | `Mathlib/RingTheory/Noetherian/Orzech.lean`, line 52 | `thm:commutative-rings-orzech-property` | Mathlib |  |
 | `IsNoetherianRing` | Mathlib | abbrev | `Mathlib/RingTheory/Noetherian/Defs.lean`, line 190 | `def:chain-conditions` | Mathlib |  |
 | `IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean`, line 87 | `thm:prime-filtration` | Mathlib |  |
 | `IsNoetherianRing.isNilpotent_nilradical` | Mathlib | theorem | `Mathlib/RingTheory/Noetherian/Nilpotent.lean`, line 25 | `prop:power-of-the-radical` | Mathlib |  |
 | `IsNoetherianRing.of_prime` | Mathlib | theorem | `Mathlib/RingTheory/Noetherian/OfPrime.lean`, line 66 | `thm:cohen-noetherian` | Mathlib |  |
-| `IsNoetherianRing.strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 249 | `prop:non-ore` | Mathlib |  |
+| `IsNoetherianRing.orzechProperty` | Mathlib | instance | `Mathlib/RingTheory/Noetherian/Orzech.lean`, line 84 | `thm:commutative-rings-orzech-property` | Mathlib |  |
+| `IsNoetherianRing.strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 249 | `prop:classes-of-free-modules`, `prop:non-ore` | Mathlib |  |
 | `IsNormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 300 | `def:seminorm-topology` | Mathlib |  |
 | `IsNormalClosure` | Mathlib | class | `Mathlib/FieldTheory/Normal/Closure.lean`, line 43 | `def:normal-extension` | Mathlib |  |
 | `IsNormalClosure.equiv` | Mathlib | def | `Mathlib/FieldTheory/Normal/Closure.lean`, line 133 | `thm:normal-closure` | Mathlib |  |
@@ -6437,7 +6489,10 @@ group.
 | `LinearIndependent` | Mathlib | def | `Mathlib/LinearAlgebra/LinearIndependent/Defs.lean`, line 97 | `def:vector-space-basis` | Mathlib |  |
 | `LinearIndependent.cardinal_le_rank'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 101 | `prop:dimension-of-subspaces` | Mathlib |  |
 | `LinearIndependent.fintype_card_le_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Finite.lean`, line 170 | `thm:independence-of-eigenvectors` | Mathlib |  |
+| `LinearIndependent.iff_fractionRing` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Module.lean`, line 195 | `thm:rank-and-localisation` | Mathlib |  |
+| `LinearIndependent.of_isLocalizedModule` | Mathlib | theorem | `Mathlib/RingTheory/Localization/Module.lean`, line 56 | `thm:rank-and-localisation` | Mathlib |  |
 | `LinearIndependent.tmul_of_flat_left` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 511 | `cor:tensor-product-vector-spaces` | Mathlib |  |
+| `LinearIndependent.tmul_of_isDomain` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Domain.lean`, line 66 | `prop:vanishing-of-pure-tensors` | Mathlib |  |
 | `LinearIsometry` | Mathlib | structure | `Mathlib/Analysis/Normed/Operator/LinearIsometry.lean`, line 47 | `def:equivalent-norms`, `def:self-adjoint-operator` | Mathlib |  |
 | `LinearIsometry.angle_map` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean`, line 58 | `thm:inversion-preserves-angles` | Mathlib |  |
 | `LinearIsometry.extend` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1161 | `prop:extension-of-isometries`, `thm:congruent-families` | Mathlib |  |
@@ -6611,10 +6666,12 @@ group.
 | `LinearMap.isUnit_iff_isUnit_det` | Mathlib | lemma | `Mathlib/LinearAlgebra/Determinant.lean`, line 321 | `prop:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 334 | `prop:matrices-of-isometries` | Mathlib |  |
 | `LinearMap.ker_dualMap_eq_dualAnnihilator_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 470 | `thm:kernel-image-transpose` | Mathlib |  |
+| `LinearMap.ker_tensorProductMk` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean`, line 416 | `prop:vanishing-of-pure-tensors` | Mathlib |  |
 | `LinearMap.lTensor_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean`, line 116 | `thm:tensor-product-right-exact` | Mathlib |  |
 | `LinearMap.le_def` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 181 | `def:positive-operator`, `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.liftBaseChangeEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Lift.lean`, line 34 | `thm:extension-of-scalars-universal-property` | Mathlib |  |
 | `LinearMap.liftBaseChange_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Lift.lean`, line 42 | `thm:extension-of-scalars-universal-property` | Mathlib |  |
+| `LinearMap.lift_rank_range_add_rank_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 74 | `thm:additivity-of-rank`, `thm:rank-nullity` | Mathlib |  |
 | `LinearMap.mem_span_iff_bound` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 161 | `lem:span-functionals` | Mathlib |  |
 | `LinearMap.minpoly_dvd_charpoly` | Mathlib | theorem | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 95 | `prop:minimal-polynomial-endomorphism` | Mathlib |  |
 | `LinearMap.norm_map_iff_inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 151 | `prop:isometries-unitaries` | Mathlib |  |
@@ -6638,7 +6695,9 @@ group.
 | `LinearMap.range_dualMap_eq_dualAnnihilator_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 827 | `thm:kernel-image-transpose` | Mathlib |  |
 | `LinearMap.range_ofIsCompl` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 428 | `prop:complements-and-quotients` | Mathlib |  |
 | `LinearMap.range_self_comp_adjoint` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 676 | `prop:adjoint-finite-dimensional` | Mathlib |  |
-| `LinearMap.rank_range_add_rank_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 81 | `thm:rank-nullity` | Mathlib |  |
+| `LinearMap.rank_le_of_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 373 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
+| `LinearMap.rank_le_of_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 464 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
+| `LinearMap.rank_range_add_rank_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 81 | `thm:additivity-of-rank`, `thm:rank-nullity` | Mathlib |  |
 | `LinearMap.rightDualEquiv` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 194 | `thm:weak-dual-representation` | Mathlib |  |
 | `LinearMap.singularValues` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 95 | `def:finite-dimensional-singular-values` | Mathlib |  |
 | `LinearMap.singularValues_antitone` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 142 | `prop:singular-values` | Mathlib |  |
@@ -6662,6 +6721,7 @@ group.
 | `LinearMap.trace_eq_contract_of_basis'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Trace.lean`, line 169 | `prop:linear-maps-as-tensors` | Mathlib |  |
 | `LinearMap.trace_eq_matrix_trace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Trace.lean`, line 87 | `def:characteristic-polynomial-endomorphism` | Mathlib |  |
 | `LinearMap.trace_eq_sum_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Trace.lean`, line 28 | `cor:spectral-invariants` | Mathlib |  |
+| `LinearMap.trace_restrict_eq_of_forall_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/PID.lean`, line 38 | `prop:trace-and-image-in-a-submodule` | Mathlib |  |
 | `LinearMap.trace_tensorProduct'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Trace.lean`, line 265 | `prop:kronecker-product` | Mathlib |  |
 | `LinearMap.tripolar_eq_polar` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Polar.lean`, line 125 | `prop:polar-properties` | Mathlib |  |
 | `LinearMap.weakBilin_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 215 | `prop:weak-topology` | Mathlib |  |
@@ -8774,12 +8834,18 @@ group.
 | `MetricSpace.induced` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Basic.lean`, line 96 | `prop:induced-pseudometric` | Mathlib |  |
 | `MetricSpace.ofT0PseudoMetricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Basic.lean`, line 48 | `thm:metric-perfectly-normal` | Mathlib |  |
 | `Minimal` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 240 | `def:chain-partial-order` | Mathlib |  |
+| `ModN.basis` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/ModN.lean`, line 65 | `ex:computation-of-smith-normal-forms` | Mathlib |  |
+| `ModN.natCard_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/FreeModule/ModN.lean`, line 115 | `ex:computation-of-smith-normal-forms` | Mathlib |  |
 | `ModularGroup.eq_smul_self_of_mem_fdo_mem_fdo` | Mathlib | theorem | `Mathlib/NumberTheory/Modular.lean`, line 776 | `ex:modular-group-domain` | Mathlib |  |
 | `ModularGroup.exists_smul_mem_fd` | Mathlib | theorem | `Mathlib/NumberTheory/Modular.lean`, line 408 | `ex:modular-group-domain` | Mathlib |  |
 | `ModularGroup.fd` | Mathlib | def | `Mathlib/NumberTheory/Modular.lean`, line 349 | `ex:modular-group-domain` | Mathlib |  |
 | `Module` | Mathlib | class | `Mathlib/Algebra/Module/Defs.lean`, line 54 | `def:semimodule` | Mathlib |  |
+| `Module.AEval'` | Mathlib | abbrev | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 195 | `thm:rational-canonical-form` | Mathlib |  |
+| `Module.AEval.instFinitePolynomial` | Mathlib | instance | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 91 | `thm:rational-canonical-form` | Mathlib |  |
+| `Module.AEval.isTorsion_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Module/FiniteDimensional.lean`, line 46 | `thm:rational-canonical-form` | Mathlib |  |
 | `Module.Basis` | Mathlib | structure | `Mathlib/LinearAlgebra/Basis/Defs.lean`, line 88 | `def:vector-space-basis` | Mathlib |  |
 | `Module.Basis.ExteriorAlgebra` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorAlgebra/Basis.lean`, line 35 | `thm:exterior-power-basis` | Mathlib |  |
+| `Module.Basis.SmithNormalForm` | Mathlib | structure | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 382 | `thm:smith-normal-form` | Mathlib |  |
 | `Module.Basis.addHaar` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean`, line 254 | `prop:haar-measures-on-vector-spaces` | Mathlib |  |
 | `Module.Basis.addHaar_eq_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean`, line 268 | `prop:haar-measures-on-vector-spaces` | Mathlib |  |
 | `Module.Basis.baseChange` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basis.lean`, line 66 | `prop:extension-of-scalars` | Mathlib |  |
@@ -8803,9 +8869,11 @@ group.
 | `Module.Basis.extendOfIsFullLattice` | Mathlib | def | `Mathlib/Algebra/Module/Lattice/Full.lean`, line 51 | `def:discriminant-number-field` | Mathlib |  |
 | `Module.Basis.exteriorPower` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorPower/Basis.lean`, line 95 | `thm:exterior-power-basis` | Mathlib |  |
 | `Module.Basis.is_basis_iff_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Determinant.lean`, line 626 | `prop:bases-of-free-modules`, `thm:determinant-top-exterior-power` | Mathlib |  |
+| `Module.Basis.le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 138 | `thm:cardinality-of-bases` | Mathlib |  |
 | `Module.Basis.maximal` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/Basic.lean`, line 219 | `prop:basis-characterisations` | Mathlib |  |
+| `Module.Basis.mk_eq_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 356 | `prop:rank-of-free-modules` | Mathlib |  |
 | `Module.Basis.ofVectorSpace` | Mathlib | def | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 152 | `thm:existence-of-bases` | Mathlib |  |
-| `Module.Basis.smulTower` | Mathlib | def | `Mathlib/RingTheory/AlgebraTower.lean`, line 125 | `thm:tower-law` | Mathlib |  |
+| `Module.Basis.smulTower` | Mathlib | def | `Mathlib/RingTheory/AlgebraTower.lean`, line 125 | `prop:rank-of-free-modules`, `thm:tower-law` | Mathlib |  |
 | `Module.Basis.subset_extendLe` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 114 | `thm:existence-of-bases` | Mathlib |  |
 | `Module.Basis.sum_dual_apply_smul_coord` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Basis.lean`, line 112 | `prop:dual-basis` | Mathlib |  |
 | `Module.Basis.symmetricAlgebra` | Mathlib | def | `Mathlib/LinearAlgebra/SymmetricAlgebra/Basis.lean`, line 74 | `thm:symmetric-algebra-of-free-module` | Mathlib |  |
@@ -8818,6 +8886,15 @@ group.
 | `Module.Basis.traceDual` | Mathlib | def | `Mathlib/RingTheory/Trace/Basic.lean`, line 546 | `prop:trace-dual-basis` | Mathlib |  |
 | `Module.Basis.traceDual_powerBasis_eq` | Mathlib | lemma | `Mathlib/RingTheory/Trace/Basic.lean`, line 603 | `prop:trace-dual-basis` | Mathlib |  |
 | `Module.Basis.trace_traceDual_mul` | Mathlib | theorem | `Mathlib/RingTheory/Trace/Basic.lean`, line 559 | `prop:trace-dual-basis` | Mathlib |  |
+| `Module.DirectLimit` | Mathlib | def | `Mathlib/Algebra/Colimit/Module.lean`, line 60 | `def:direct-limit-of-modules` | Mathlib |  |
+| `Module.DirectLimit.exists_of` | Mathlib | theorem | `Mathlib/Algebra/Colimit/Module.lean`, line 99 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.hom_ext` | Mathlib | theorem | `Mathlib/Algebra/Colimit/Module.lean`, line 141 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.lift` | Mathlib | def | `Mathlib/Algebra/Colimit/Module.lean`, line 129 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.lift_injective` | Mathlib | lemma | `Mathlib/Algebra/Colimit/Module.lean`, line 156 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.lift_of` | Mathlib | theorem | `Mathlib/Algebra/Colimit/Module.lean`, line 137 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.of` | Mathlib | def | `Mathlib/Algebra/Colimit/Module.lean`, line 86 | `def:direct-limit-of-modules` | Mathlib |  |
+| `Module.DirectLimit.of.zero_exact` | Mathlib | theorem | `Mathlib/Algebra/Colimit/Module.lean`, line 271 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.DirectLimit.of_f` | Mathlib | theorem | `Mathlib/Algebra/Colimit/Module.lean`, line 94 | `def:direct-limit-of-modules` | Mathlib |  |
 | `Module.Dual` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 60 | `def:dual-module` | Mathlib |  |
 | `Module.Dual.eq_of_preReflection_mapsTo` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 339 | `lem:unique-reflection` | Mathlib |  |
 | `Module.Dual.eval` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 69 | `def:dual-module` | Mathlib |  |
@@ -8887,19 +8964,29 @@ group.
 | `Module.Finite.right` | Mathlib | theorem | `Mathlib/FieldTheory/Tower.lean`, line 54 | `thm:tower-law` | Mathlib |  |
 | `Module.Finite.toModuleEnd_moduleEnd_surjective` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 579 | `cor:density-finite`, `thm:primitive-structure` | Mathlib |  |
 | `Module.Finite.trans` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Basic.lean`, line 365 | `thm:tower-law` | Mathlib |  |
+| `Module.FinitePresentation` | Mathlib | class | `Mathlib/Algebra/Module/FinitePresentation.lean`, line 69 | `def:finitely-presented-module` | Mathlib |  |
+| `Module.FinitePresentation.exists_fin'` | Mathlib | theorem | `Mathlib/Algebra/Module/FinitePresentation.lean`, line 97 | `def:finitely-presented-module` | Mathlib |  |
 | `Module.Flat` | Mathlib | class | `Mathlib/RingTheory/Flat/Basic.lean`, line 114 | `def:flat-module` | Mathlib |  |
 | `Module.Flat.baseChange` | Mathlib | instance | `Mathlib/RingTheory/Flat/Stability.lean`, line 96 | `prop:extension-of-scalars` | Mathlib |  |
 | `Module.Flat.directSum_iff` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 208 | `prop:flat-modules` | Mathlib |  |
+| `Module.Flat.flat_iff_torsion_eq_bot_of_isBezout` | Mathlib | theorem | `Mathlib/RingTheory/Flat/TorsionFree.lean`, line 96 | `cor:torsion-free-and-projective-modules-over-pid` | Mathlib |  |
 | `Module.Flat.iff_forall_isTrivialRelation` | Mathlib | theorem | `Mathlib/RingTheory/Flat/EquationalCriterion.lean`, line 168 | `thm:equational-criterion-for-flatness` | Mathlib |  |
+| `Module.Flat.iff_lift_lsmul_comp_subtype_injective` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Tensor.lean`, line 95 | `prop:trivial-vanishing-and-injectivity` | Mathlib |  |
 | `Module.Flat.iff_rTensor_exact` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 401 | `prop:flat-modules` | Mathlib |  |
+| `Module.Flat.iff_rTensor_injective` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Tensor.lean`, line 80 | `prop:trivial-vanishing-and-injectivity` | Mathlib |  |
 | `Module.Flat.iff_rTensor_preserves_injective_linearMap` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 308 | `def:flat-module` | Mathlib |  |
 | `Module.Flat.isSMulRegular_of_isRegular` | Mathlib | lemma | `Mathlib/RingTheory/Flat/TorsionFree.lean`, line 54 | `prop:flat-modules` | Mathlib |  |
-| `Module.Flat.isTorsionFree` | Mathlib | instance | `Mathlib/RingTheory/Flat/TorsionFree.lean`, line 69 | `ex:non-flat-modules` | Mathlib |  |
+| `Module.Flat.isTorsionFree` | Mathlib | instance | `Mathlib/RingTheory/Flat/TorsionFree.lean`, line 69 | `ex:non-flat-modules`, `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Module.Flat.of_free` | Mathlib | instance | `Mathlib/RingTheory/Flat/Basic.lean`, line 232 | `prop:flat-modules` | Mathlib |  |
 | `Module.Flat.of_retract` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 173 | `prop:flat-modules` | Mathlib |  |
 | `Module.Flat.tensorProduct_mapIncl_injective_of_right` | Mathlib | theorem | `Mathlib/RingTheory/Flat/Basic.lean`, line 555 | `cor:tensor-product-vector-spaces` | Mathlib |  |
+| `Module.Flat.tfae_equational_criterion` | Mathlib | theorem | `Mathlib/RingTheory/Flat/EquationalCriterion.lean`, line 116 | `prop:trivial-vanishing-and-injectivity` | Mathlib |  |
 | `Module.IsReflexive` | Mathlib | class | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 202 | `def:dual-module` | Mathlib |  |
 | `Module.IsReflexive.of_isPerfPair` | Mathlib | lemma | `Mathlib/LinearAlgebra/PerfectPairing/Basic.lean`, line 81 | `prop:perfect-pairings` | Mathlib |  |
+| `Module.IsTorsion` | Mathlib | abbrev | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 226 | `def:torsion-submodule` | Mathlib |  |
+| `Module.IsTorsionFree` | Mathlib | class | `Mathlib/Algebra/Module/Torsion/Free.lean`, line 48 | `def:torsion-submodule` | Mathlib |  |
+| `Module.IsTorsionFree.erank_mul_erank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 165 | `thm:tower-law-for-ranks` | Mathlib |  |
+| `Module.IsTorsionFree.finrank_mul_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 195 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Module.IsTrivialRelation` | Mathlib | abbrev | `Mathlib/RingTheory/Flat/EquationalCriterion.lean`, line 74 | `thm:equational-criterion-for-flatness` | Mathlib |  |
 | `Module.Projective` | Mathlib | class | `Mathlib/Algebra/Module/Projective.lean`, line 66 | `def:projective-module` | Mathlib |  |
 | `Module.Projective.directSum_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Projective.lean`, line 279 | `prop:projective-modules-are-direct-summands` | Mathlib |  |
@@ -8909,22 +8996,38 @@ group.
 | `Module.annihilator` | Mathlib | def | `Mathlib/RingTheory/Ideal/Maps.lean`, line 868 | `def:jacobson-radical` | Mathlib |  |
 | `Module.associatedPrimes.minimalPrimes_annihilator_subset_associatedPrimes` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/AssociatedPrime/Localization.lean`, line 129 | `prop:minimal-primes-are-associated` | Mathlib |  |
 | `Module.dualProdDualEquivDual` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 90 | `prop:transpose-of-linear-maps` | Mathlib |  |
+| `Module.equiv_directSum_of_isTorsion` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 233 | `thm:structure-of-modules-over-pid` | Mathlib |  |
+| `Module.equiv_free_prod_directSum` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 258 | `thm:structure-of-modules-over-pid` | Mathlib |  |
 | `Module.exists_dual_forall_apply_ne_zero` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Union.lean`, line 114 | `thm:root-system-bases-exist` | Mathlib |  |
+| `Module.exists_ker_toSpanSingleton_eq_annihilator` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 272 | `cor:annihilator-and-number-of-generators` | Mathlib |  |
+| `Module.fgSystem.equiv` | Mathlib | def | `Mathlib/Algebra/Colimit/Finiteness.lean`, line 51 | `prop:direct-limits-of-modules` | Mathlib |  |
+| `Module.finitePresentation_of_free_of_surjective` | Mathlib | lemma | `Mathlib/Algebra/Module/FinitePresentation.lean`, line 131 | `def:finitely-presented-module` | Mathlib |  |
 | `Module.finrank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/Finrank.lean`, line 61 | `def:dimension`, `def:field-extension` | Mathlib |  |
-| `Module.finrank_fin_fun` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 325 | `ex:vector-space-examples` | Mathlib |  |
+| `Module.finrank_eq_card_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 438 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
+| `Module.finrank_eq_zero_iff_isTorsion` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Torsion/Finite.lean`, line 40 | `prop:rank-zero-and-torsion` | Mathlib |  |
+| `Module.finrank_fin_fun` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 325 | `ex:vector-space-examples`, `prop:rank-of-free-modules` | Mathlib |  |
 | `Module.finrank_mul_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 77 | `thm:tower-law` | Mathlib |  |
+| `Module.finrank_mul_finrank_of_field_isLocalization` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 152 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Module.finrank_of_isPerfPair` | Mathlib | lemma | `Mathlib/LinearAlgebra/PerfectPairing/Basic.lean`, line 88 | `prop:perfect-pairings` | Mathlib |  |
 | `Module.forall_dual_apply_eq_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 202 | `prop:extension-of-linear-functionals` | Mathlib |  |
+| `Module.free_iff_isTorsionFree` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 372 | `cor:torsion-free-and-projective-modules-over-pid` | Mathlib |  |
 | `Module.free_of_finite_type_torsion_free'` | Mathlib | instance | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 360 | `thm:projective-modules-over-principal-ideal-domains` | Mathlib |  |
 | `Module.free_of_flat_of_isLocalRing` | Mathlib | theorem | `Mathlib/RingTheory/LocalRing/Module.lean`, line 300 | `thm:projective-modules-over-local-rings` | Mathlib |  |
 | `Module.injective_of_isSemisimpleRing` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/InjectiveProjective.lean`, line 27 | `thm:semisimple-ring` | Mathlib |  |
 | `Module.involutive_reflection` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 108 | `prop:linear-reflections` | Mathlib |  |
-| `Module.nonempty_linearEquiv_iff_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 240 | `thm:classification-by-dimension` | Mathlib |  |
+| `Module.isTorsionFree_iff_smul_eq_zero` | Mathlib | lemma | `Mathlib/Algebra/Module/Torsion/Free.lean`, line 196 | `def:torsion-submodule` | Mathlib |  |
+| `Module.lift_rank_mul_lift_rank_of_field_isLocalization` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 130 | `thm:tower-law-for-ranks` | Mathlib |  |
+| `Module.nonempty_linearEquiv_iff_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 240 | `prop:rank-of-free-modules`, `thm:classification-by-dimension` | Mathlib |  |
 | `Module.preReflection` | Mathlib | def | `Mathlib/LinearAlgebra/Reflection.lean`, line 66 | `def:linear-reflection` | Mathlib |  |
 | `Module.projective_lifting_property` | Mathlib | theorem | `Mathlib/Algebra/Module/Projective.lean`, line 86 | `def:projective-module` | Mathlib |  |
 | `Module.projective_of_isSemisimpleRing` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/InjectiveProjective.lean`, line 32 | `thm:semisimple-ring` | Mathlib |  |
-| `Module.rank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 68 | `def:dimension`, `def:field-extension` | Mathlib |  |
-| `Module.rank_baseChange` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 366 | `ex:extension-of-scalars` | Mathlib |  |
+| `Module.rank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 68 | `def:dimension`, `def:field-extension`, `def:rank-of-a-module` | Mathlib |  |
+| `Module.rank_baseChange` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 366 | `ex:extension-of-scalars`, `prop:rank-of-free-modules` | Mathlib |  |
+| `Module.rank_eq_zero_iff_isTorsion` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Torsion/Finite.lean`, line 33 | `prop:rank-zero-and-torsion` | Mathlib |  |
+| `Module.rank_linearMap` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean`, line 57 | `prop:rank-of-free-modules` | Mathlib |  |
+| `Module.rank_lt_aleph0` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 494 | `prop:independent-and-spanning-families` | Mathlib |  |
+| `Module.rank_mul_rank_of_field_isLocalization` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 141 | `thm:tower-law-for-ranks` | Mathlib |  |
+| `Module.rank_mul_rank_of_isFractionRing_isLocalization` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Domain.lean`, line 98 | `thm:tower-law-for-ranks` | Mathlib |  |
 | `Module.reflection` | Mathlib | def | `Mathlib/LinearAlgebra/Reflection.lean`, line 96 | `def:linear-reflection` | Mathlib |  |
 | `Module.reflection_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 99 | `def:linear-reflection` | Mathlib |  |
 | `Module.reflection_apply_self` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 104 | `prop:linear-reflections` | Mathlib |  |
@@ -9060,6 +9163,8 @@ group.
 | `MulEquiv.mulDissociated_preimage` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 83 | `prop:dissociated-set` | Mathlib |  |
 | `MulEquivClass.isMulFreimanIso` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 315 | `prop:freiman-homomorphism` | Mathlib |  |
 | `MulHomClass.isMulFreimanHom` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 307 | `prop:freiman-homomorphism` | Mathlib |  |
+| `MulOpposite.invariantBasisNumber_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean`, line 70 | `prop:classes-of-free-modules`, `prop:relations-between-the-rank-conditions` | Mathlib |  |
+| `MulOpposite.rankCondition_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean`, line 58 | `prop:relations-between-the-rank-conditions` | Mathlib |  |
 | `MultilinearMap` | Mathlib | structure | `Mathlib/LinearAlgebra/Multilinear/Basic.lean`, line 91 | `def:alternating-multilinear-map` | Mathlib |  |
 | `MultilinearMap.continuous_of_bound` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 280 | `prop:bounded-multilinear-maps` | Mathlib |  |
 | `MultilinearMap.exists_bound_of_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 182 | `prop:bounded-multilinear-maps` | Mathlib |  |
@@ -9091,6 +9196,7 @@ group.
 | `MvPolynomial.zeroLocus` | Mathlib | def | `Mathlib/RingTheory/Nullstellensatz.lean`, line 40 | `def:algebraic-set` | Mathlib |  |
 | `MvPolynomial.zeroLocus_span` | Mathlib | theorem | `Mathlib/RingTheory/Nullstellensatz.lean`, line 96 | `def:algebraic-set` | Mathlib |  |
 | `MvPolynomial.zeroLocus_vanishingIdeal_galoisConnection` | Mathlib | theorem | `Mathlib/RingTheory/Nullstellensatz.lean`, line 86 | `cor:nullstellensatz-correspondence` | Mathlib |  |
+| `MvRatFunc.rank_eq_max_lift` | Mathlib | theorem | `Mathlib/FieldTheory/MvRatFunc/Rank.lean`, line 27 | `ex:ranks-in-infinite-extensions` | Mathlib |  |
 | `NFA` | Mathlib | structure | `Mathlib/Computability/NFA.lean`, line 55 | `def:nondeterministic-automaton` | Mathlib |  |
 | `NFA.Path` | Mathlib | inductive | `Mathlib/Computability/NFA.lean`, line 268 | `def:nondeterministic-automaton` | Mathlib |  |
 | `NFA.accepts` | Mathlib | def | `Mathlib/Computability/NFA.lean`, line 252 | `def:nondeterministic-automaton` | Mathlib |  |
@@ -10069,7 +10175,9 @@ group.
 | `OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 974 | `prop:orthonormal-change-of-basis` | Mathlib |  |
 | `OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 947 | `prop:orthonormal-change-of-basis` | Mathlib |  |
 | `OrthonormalBasis.volume_parallelepiped` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean`, line 85 | `prop:volume-in-euclidean-vector-spaces` | Mathlib |  |
-| `OrzechProperty.bijective_of_surjective_endomorphism` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 102 | `prop:determinant-endomorphism` | Mathlib |  |
+| `OrzechProperty` | Mathlib | class | `Mathlib/RingTheory/OrzechProperty.lean`, line 60 | `def:orzech-property` | Mathlib |  |
+| `OrzechProperty.bijective_of_surjective_endomorphism` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 102 | `prop:consequences-of-the-orzech-property`, `prop:determinant-endomorphism` | Mathlib |  |
+| `OrzechProperty.bijective_of_surjective_of_injective` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 88 | `prop:consequences-of-the-orzech-property` | Mathlib |  |
 | `PFun.fix` | Mathlib | def | `Mathlib/Data/PFun.lean`, line 257 | `prop:partial-recursive-closure` | Mathlib |  |
 | `PMF` | Mathlib | def | `Mathlib/Probability/ProbabilityMassFunction/Basic.lean`, line 48 | `def:probability-mass-function` | Mathlib |  |
 | `PMF.integral_eq_tsum` | Mathlib | theorem | `Mathlib/Probability/ProbabilityMassFunction/Integrals.lean`, line 33 | `prop:probability-mass-functions` | Mathlib |  |
@@ -10265,6 +10373,7 @@ group.
 | `Pi.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Order/Bornology.lean`, line 97 | `prop:order-bornology` | Mathlib |  |
 | `Pi.instIsTopologicalRing` | Mathlib | instance | `Mathlib/Topology/Algebra/Ring/Basic.lean`, line 289 | `prop:ring-ideals` | Mathlib |  |
 | `Pi.instIsUltrametricDist` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Pi.lean`, line 26 | `prop:ultrametric-products` | Mathlib |  |
+| `Pi.instModuleIsTorsionFree` | Mathlib | instance | `Mathlib/Algebra/Module/Torsion/Pi.lean`, line 28 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Pi.instT0Space` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 236 | `prop:t0-t1-permanence` | Mathlib |  |
 | `Pi.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 121 | `prop:tietze-extension-property` | Mathlib |  |
 | `Pi.isCompact_iff_of_isClosed` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1183 | `prop:compact-sets-in-products` | Mathlib |  |
@@ -11242,6 +11351,7 @@ group.
 | `RKHS.posSemidef_tfae` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Reproducing.lean`, line 339 | `prop:positive-semidefinite-kernel-forms` | Mathlib |  |
 | `RKHS.tendstoUniformlyOn_of_norm_kerFun_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Reproducing.lean`, line 248 | `prop:rkhs-uniform-convergence` | Mathlib |  |
 | `RKHS.tendstoUniformly_of_norm_kerFun_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Reproducing.lean`, line 263 | `prop:rkhs-uniform-convergence` | Mathlib |  |
+| `RankCondition` | Mathlib | class | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 163 | `def:rank-conditions` | Mathlib |  |
 | `Rat.AbsoluteValue.equiv_real_or_padic` | Mathlib | theorem | `Mathlib/NumberTheory/Ostrowski.lean`, line 437 | `thm:ostrowski-rational-numbers` | Mathlib |  |
 | `Rat.AbsoluteValue.not_real_isEquiv_padic` | Mathlib | lemma | `Mathlib/NumberTheory/Ostrowski.lean`, line 444 | `prop:simultaneous-approximation-rational-numbers`, `thm:ostrowski-rational-numbers` | Mathlib |  |
 | `Rat.HeightOneSpectrum.valuation_equiv_padicValuation` | Mathlib | theorem | `Mathlib/NumberTheory/Padics/HeightOneSpectrum.lean`, line 129 | `cor:valuations-of-rational-numbers-and-functions` | Mathlib |  |
@@ -12330,14 +12440,34 @@ group.
 | `StrongDual` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean`, line 98 | `def:topological-dual` | Mathlib |  |
 | `StrongDual.exists_extension` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 91 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `StrongDual.polar` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Polar.lean`, line 194 | `def:polar` | Mathlib |  |
+| `StrongRankCondition` | Mathlib | class | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 118 | `def:rank-conditions` | Mathlib |  |
 | `StronglyLocallyContractibleSpace` | Mathlib | class | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 96 | `def:locally-contractible-space` | Mathlib |  |
 | `StronglyLocallyContractibleSpace.locallyContractible` | Mathlib | theorem | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 171 | `prop:locally-contractible-spaces` | Mathlib |  |
+| `Subalgebra.LinearDisjoint` | Mathlib | abbrev | `Mathlib/RingTheory/LinearDisjoint.lean`, line 154 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.basisOfBasisLeft` | Mathlib | def | `Mathlib/RingTheory/LinearDisjoint.lean`, line 299 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.basisOfBasisRight` | Mathlib | def | `Mathlib/RingTheory/LinearDisjoint.lean`, line 269 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.eq_bot_of_commute_of_self` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 842 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.finrank_sup_of_free` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 709 | `thm:products-of-independent-families` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.include_range` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 200 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.inf_eq_bot_of_commute` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 838 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.linearIndependent_left_op_of_flat` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 372 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.linearIndependent_right_of_flat` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 401 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.mulMap` | Mathlib | def | `Mathlib/RingTheory/LinearDisjoint.lean`, line 242 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.of_basis_left_op` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 380 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.of_basis_right` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 408 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.of_finrank_sup_of_free` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 716 | `thm:products-of-independent-families` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.rank_eq_one_of_commute_of_flat_of_self_of_inj` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 519 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.rank_inf_eq_one_of_commute_of_flat_of_inj` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 493 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.rank_sup_of_free` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 701 | `thm:products-of-independent-families` | Mathlib |  |
+| `Subalgebra.LinearDisjoint.sup_free_of_free` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 316 | `thm:products-of-independent-families` | Mathlib |  |
 | `Subalgebra.SeparatesPoints` | Mathlib | abbrev | `Mathlib/Topology/ContinuousMap/Algebra.lean`, line 727 | `def:separating-functions` | Mathlib |  |
 | `Subalgebra.centralizer_coe_range_includeLeft_eq_center_tensorProduct` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Subalgebra/Centralizer.lean`, line 157 | `thm:tensor-division` | Mathlib |  |
 | `Subalgebra.frontier_spectrum_subset_frontier` | Mathlib | lemma | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 628 | `thm:spectrum-closed-subalgebra` | Mathlib |  |
 | `Subalgebra.isBounded_connectedComponentIn_spectrum_compl` | Mathlib | lemma | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 666 | `thm:spectrum-closed-subalgebra`, `thm:spectrum-generated-subalgebra` | Mathlib |  |
 | `Subalgebra.isField_of_algebraic` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/Basic.lean`, line 677 | `prop:algebraic-subrings` | Mathlib |  |
 | `Subalgebra.isUnit_of_isUnit_val_of_eventually` | Mathlib | lemma | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 585 | `lem:inverse-in-closed-subalgebra` | Mathlib |  |
+| `Subalgebra.linearDisjoint_iff_injective` | Mathlib | theorem | `Mathlib/RingTheory/LinearDisjoint.lean`, line 231 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Subalgebra.mulMap_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Subalgebra.lean`, line 229 | `thm:linearly-disjoint-subalgebras` | Mathlib |  |
 | `Subalgebra.spectrum_eq_of_isPreconnected_compl` | Mathlib | lemma | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 686 | `cor:spectral-permanence-complement` | Mathlib |  |
 | `Subalgebra.spectrum_eq_union_sUnion_connectedComponentIn` | Mathlib | lemma | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 642 | `thm:spectrum-closed-subalgebra`, `thm:spectrum-generated-subalgebra` | Mathlib |  |
 | `Subfield.cardinalMk_closure` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Subfield.lean`, line 89 | `prop:free-constructions-cardinality` | Mathlib |  |
@@ -12435,7 +12565,9 @@ group.
 | `Submodule.ClosedComplemented` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 86 | `def:complemented-subspace` | Mathlib |  |
 | `Submodule.ClosedComplemented.of_finiteDimensional` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 121 | `ex:complemented-subspaces`, `prop:finite-complemented` | Mathlib |  |
 | `Submodule.ClosedComplemented.of_finiteDimensional_quotient` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 795 | `ex:complemented-subspaces`, `prop:finite-complemented` | Mathlib |  |
+| `Submodule.FG.directLimit` | Mathlib | def | `Mathlib/RingTheory/TensorProduct/DirectLimitFG.lean`, line 67 | `prop:direct-limits-of-modules` | Mathlib |  |
 | `Submodule.FG.eq_bot_of_le_jacobson_smul` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 205 | `thm:nakayama` | Mathlib |  |
+| `Submodule.FG.exists_rTensor_fg_inclusion_eq` | Mathlib | theorem | `Mathlib/Algebra/Colimit/TensorProduct.lean`, line 32 | `prop:finitely-generated-submodules-and-tensors` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection` | Mathlib | class | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 50 | `def:orthogonal-projection` | Mathlib |  |
 | `Submodule.HasOrthogonalProjection.ofCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 55 | `def:orthogonal-projection` | Mathlib |  |
 | `Submodule.IsCoideal` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Quotient.lean`, line 38 | `def:coalgebra-coideal` | Mathlib |  |
@@ -12448,13 +12580,48 @@ group.
 | `Submodule.IsOrtho` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 259 | `def:orthonormal-basis` | Mathlib |  |
 | `Submodule.IsPrimary.radical_colon_singleton_of_notMem` | Mathlib | theorem | `Mathlib/RingTheory/IsPrimary.lean`, line 98 | `prop:primary-ideals` | Mathlib |  |
 | `Submodule.IsTopCompl` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 81 | `def:complemented-subspace` | Mathlib |  |
+| `Submodule.LinearDisjoint` | Mathlib | structure | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 150 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.bot_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 246 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.LinearDisjoint.bot_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 250 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.LinearDisjoint.linearIndependent_left_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 330 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `Submodule.LinearDisjoint.linearIndependent_mul_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 412 | `thm:products-of-independent-families` | Mathlib |  |
+| `Submodule.LinearDisjoint.linearIndependent_mul_of_flat_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 368 | `thm:products-of-independent-families` | Mathlib |  |
+| `Submodule.LinearDisjoint.linearIndependent_mul_of_flat_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 390 | `thm:products-of-independent-families` | Mathlib |  |
+| `Submodule.LinearDisjoint.linearIndependent_right_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 349 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `Submodule.LinearDisjoint.map` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 197 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.LinearDisjoint.mulMap` | Mathlib | def | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 157 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.not_linearIndependent_pair_of_commute_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 521 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.not_linearIndependent_pair_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 610 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_basis_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 340 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_basis_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 424 | `thm:products-of-independent-families` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_basis_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 359 | `thm:linear-disjointness-and-independence` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_le_left_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 432 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_le_of_flat_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 461 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_le_of_flat_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 454 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_le_right_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 443 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_left_le_one_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 467 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_linearDisjoint_fg` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 291 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_linearDisjoint_fg_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 265 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_linearDisjoint_fg_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 278 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.of_right_le_one_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 472 | `prop:submodules-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.one_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 254 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.LinearDisjoint.one_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 259 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.LinearDisjoint.rank_inf_le_one_of_commute_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 531 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.rank_inf_le_one_of_flat` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 618 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.rank_le_one_of_commute_of_flat_of_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 565 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.rank_le_one_of_flat_of_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 636 | `thm:intersection-of-linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.LinearDisjoint.symm_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 184 | `prop:properties-of-linear-disjointness` | Mathlib |  |
 | `Submodule.Quotient.completeSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/Quotient.lean`, line 436 | `prop:orthogonal-decomposition`, `prop:quotient-space` | Mathlib |  |
 | `Submodule.Quotient.inner_mk_mk` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 192 | `prop:orthogonal-decomposition` | Mathlib |  |
 | `Submodule.Quotient.normedAddCommGroup` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/Quotient.lean`, line 432 | `prop:quotient-space` | Mathlib |  |
 | `Submodule.Quotient.normedSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/Quotient.lean`, line 465 | `prop:quotient-space` | Mathlib |  |
+| `Submodule.QuotientTorsion.instIsTorsionFree` | Mathlib | instance | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 857 | `prop:properties-of-torsion-submodules` | Mathlib |  |
+| `Submodule.QuotientTorsion.torsion_eq_bot` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 849 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Submodule.adjoint` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 265 | `thm:unbounded-adjoint-closed` | Mathlib |  |
+| `Submodule.annihilator_top_inter_nonZeroDivisors` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 803 | `prop:finitely-generated-torsion-free-modules` | Mathlib |  |
 | `Submodule.baseChange_span` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 882 | `prop:extension-of-scalars` | Mathlib |  |
 | `Submodule.baseChange_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 859 | `prop:extension-of-scalars` | Mathlib |  |
+| `Submodule.basisOfPid` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 297 | `thm:submodules-of-free-modules-over-pid` | Mathlib |  |
 | `Submodule.card_eq_card_quotient_mul_card` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Card.lean`, line 24 | `prop:submodules-of-quotient-modules` | Mathlib |  |
 | `Submodule.card_quotient_mul_card_quotient` | Mathlib | theorem | `Mathlib/LinearAlgebra/Isomorphisms.lean`, line 219 | `prop:submodules-of-quotient-modules` | Mathlib |  |
 | `Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Complemented.lean`, line 142 | `prop:complemented-projections` | Mathlib |  |
@@ -12462,6 +12629,7 @@ group.
 | `Submodule.colon_eq_top_iff_subset` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/Colon.lean`, line 83 | `prop:primary-ideals` | Mathlib |  |
 | `Submodule.comapMkQRelIso` | Mathlib | def | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 285 | `prop:submodules-of-quotient-modules` | Mathlib |  |
 | `Submodule.continuousSMul_quotient` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Basic.lean`, line 350 | `prop:module-constructions` | Mathlib |  |
+| `Submodule.disjoint_ker_of_finrank_le` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 270 | `prop:rank-zero-and-torsion` | Mathlib |  |
 | `Submodule.dualAnnihilator` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 326 | `def:dual-annihilator` | Mathlib |  |
 | `Submodule.dualAnnihilator_dualCoannihilator_dualAnnihilator` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 408 | `prop:dual-annihilator-rules` | Mathlib |  |
 | `Submodule.dualAnnihilator_gc` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 364 | `prop:dual-annihilator-rules` | Mathlib |  |
@@ -12479,9 +12647,14 @@ group.
 | `Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 280 | `cor:linear-complements` | Mathlib |  |
 | `Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Nakayama.lean`, line 85 | `thm:krull-intersection` | Mathlib |  |
 | `Submodule.exists_norm_eq_iInf_of_complete_subspace` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 237 | `thm:closed-convex-projection` | Mathlib |  |
+| `Submodule.exists_smith_normal_form_of_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 461 | `thm:smith-normal-form` | Mathlib |  |
+| `Submodule.exists_smith_normal_form_of_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 550 | `thm:smith-normal-form` | Mathlib |  |
+| `Submodule.exists_smul_notMem_of_rank_lt` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 201 | `prop:rank-zero-and-torsion` | Mathlib |  |
 | `Submodule.finiteQuotientOfFreeOfRankEq` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 95 | `thm:integral-bases` | Mathlib |  |
-| `Submodule.finiteQuotient_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 104 | `lem:subgroups-free-abelian-group` | Mathlib |  |
+| `Submodule.finiteQuotient_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 104 | `lem:subgroups-free-abelian-group`, `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
 | `Submodule.finrank_add_finrank_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean`, line 110 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `Submodule.finrank_quotient_add_finrank` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 258 | `thm:additivity-of-rank` | Mathlib |  |
+| `Submodule.finrank_quotient_eq_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 125 | `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
 | `Submodule.goursat` | Mathlib | lemma | `Mathlib/LinearAlgebra/Goursat.lean`, line 102 | `thm:goursat-lemma-for-modules` | Mathlib |  |
 | `Submodule.goursat_surjective` | Mathlib | lemma | `Mathlib/LinearAlgebra/Goursat.lean`, line 74 | `thm:goursat-lemma-for-modules` | Mathlib |  |
 | `Submodule.hasQuotient` | Mathlib | instance | `Mathlib/LinearAlgebra/Quotient/Defs.lean`, line 54 | `def:quotient-module` | Mathlib |  |
@@ -12499,11 +12672,13 @@ group.
 | `Submodule.isCompl_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 98 | `prop:orthogonal-complement` | Mathlib |  |
 | `Submodule.isIdempotentElem_projection` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 234 | `thm:projections-and-idempotents` | Mathlib |  |
 | `Submodule.isIdempotentElem_starProjection` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 309 | `prop:orthogonal-projection` | Mathlib |  |
+| `Submodule.isInternal_prime_power_torsion_of_pid` | Mathlib | theorem | `Mathlib/Algebra/Module/PID.lean`, line 78 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
 | `Submodule.isLasker` | Mathlib | lemma | `Mathlib/RingTheory/Lasker.lean`, line 274 | `thm:lasker-noether` | Mathlib |  |
 | `Submodule.isOrtho_span` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 366 | `prop:orthogonality` | Mathlib |  |
 | `Submodule.isSymmetric_projection_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Symmetric.lean`, line 290 | `prop:projections` | Mathlib |  |
 | `Submodule.isTopCompl_iff_isCompl_isClosed` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Complemented.lean`, line 93 | `prop:complemented-projections` | Mathlib |  |
 | `Submodule.isTopCompl_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 110 | `ex:complemented-subspaces` | Mathlib |  |
+| `Submodule.isTorsionFree_iff_torsion_eq_bot` | Mathlib | lemma | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 836 | `def:torsion-submodule` | Mathlib |  |
 | `Submodule.ker_liftQ` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 223 | `prop:maps-out-of-quotient-modules` | Mathlib |  |
 | `Submodule.ker_mkQ` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 150 | `def:quotient-module` | Mathlib |  |
 | `Submodule.ker_projection` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 216 | `thm:projections-and-idempotents` | Mathlib |  |
@@ -12513,14 +12688,20 @@ group.
 | `Submodule.le_orthogonal_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 182 | `prop:orthogonality` | Mathlib |  |
 | `Submodule.liftQ` | Mathlib | def | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 116 | `prop:maps-out-of-quotient-modules` | Mathlib |  |
 | `Submodule.liftQ_mkQ` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 125 | `prop:maps-out-of-quotient-modules` | Mathlib |  |
+| `Submodule.linearDisjoint_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 312 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.linearDisjoint_comm_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 190 | `prop:properties-of-linear-disjointness` | Mathlib |  |
+| `Submodule.linearDisjoint_op` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearDisjoint.lean`, line 175 | `prop:properties-of-linear-disjointness` | Mathlib |  |
 | `Submodule.linearMap_qext` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Defs.lean`, line 247 | `prop:maps-out-of-quotient-modules` | Mathlib |  |
 | `Submodule.lipschitzWith_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 433 | `thm:closed-convex-projection` | Mathlib |  |
 | `Submodule.map₂_span_span` | Mathlib | theorem | `Mathlib/Algebra/Module/Submodule/Bilinear.lean`, line 64 | `thm:tensor-product-universal-property` | Mathlib |  |
 | `Submodule.mem_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 271 | `thm:unbounded-adjoint-closed` | Mathlib |  |
+| `Submodule.mem_torsion_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 748 | `def:torsion-submodule` | Mathlib |  |
 | `Submodule.mkQ` | Mathlib | def | `Mathlib/LinearAlgebra/Quotient/Defs.lean`, line 226 | `def:quotient-module` | Mathlib |  |
 | `Submodule.mkQL` | Mathlib | def | `Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean`, line 48 | `prop:quotient-space` | Mathlib |  |
-| `Submodule.natAbs_det_basis_change` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 85 | `lem:subgroups-free-abelian-group` | Mathlib |  |
-| `Submodule.nonempty_basis_of_pid` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 277 | `lem:subgroups-free-abelian-group`, `thm:projective-modules-over-principal-ideal-domains` | Mathlib |  |
+| `Submodule.mulMap` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Submodule.lean`, line 61 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.mulMap_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Submodule.lean`, line 115 | `def:linearly-disjoint-submodules` | Mathlib |  |
+| `Submodule.natAbs_det_basis_change` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 85 | `lem:subgroups-free-abelian-group`, `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
+| `Submodule.nonempty_basis_of_pid` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 277 | `lem:subgroups-free-abelian-group`, `prop:trace-and-image-in-a-submodule`, `thm:projective-modules-over-principal-ideal-domains`, `thm:submodules-of-free-modules-over-pid` | Mathlib |  |
 | `Submodule.norm_eq_iInf_iff_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 292 | `prop:orthogonal-projection`, `thm:closed-convex-projection` | Mathlib |  |
 | `Submodule.norm_sq_eq_add_norm_sq_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 619 | `prop:orthogonal-complement`, `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.norm_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 448 | `prop:orthogonal-projection` | Mathlib |  |
@@ -12541,13 +12722,15 @@ group.
 | `Submodule.quotientEquivOfIsCompl_apply_mk` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 308 | `prop:complements-and-quotients` | Mathlib |  |
 | `Submodule.quotientEquivOfIsTopCompl` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 475 | `prop:complemented-projections` | Mathlib |  |
 | `Submodule.quotientEquivOrthogonal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 143 | `prop:orthogonal-decomposition`, `thm:rkhs-sum` | Mathlib |  |
+| `Submodule.quotientEquivPiSpan` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 36 | `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
 | `Submodule.quotientQuotientEquivQuotient` | Mathlib | def | `Mathlib/LinearAlgebra/Isomorphisms.lean`, line 202 | `thm:isomorphism-theorems-for-modules` | Mathlib |  |
 | `Submodule.range_liftQ` | Mathlib | theorem | `Mathlib/LinearAlgebra/Quotient/Basic.lean`, line 229 | `prop:maps-out-of-quotient-modules` | Mathlib |  |
 | `Submodule.range_projection` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 178 | `thm:projections-and-idempotents` | Mathlib |  |
 | `Submodule.range_starProjection` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 313 | `prop:orthogonal-projection`, `prop:projections` | Mathlib |  |
 | `Submodule.rank_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Basic.lean`, line 455 | `prop:dimension-of-subspaces` | Mathlib |  |
 | `Submodule.rank_quotient_add_rank` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 56 | `cor:dimension-formulas` | Mathlib |  |
-| `Submodule.rank_sup_add_rank_inf_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 214 | `cor:dimension-formulas` | Mathlib |  |
+| `Submodule.rank_span_eq_rank_of_linearIndepOn` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/DivisionRing.lean`, line 140 | `cor:rank-and-extension-of-scalars` | Mathlib |  |
+| `Submodule.rank_sup_add_rank_inf_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 214 | `cor:dimension-formulas`, `thm:additivity-of-rank` | Mathlib |  |
 | `Submodule.re_inner_starProjection_eq_normSq` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 710 | `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.reflection` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 53 | `prop:reflection` | Mathlib |  |
 | `Submodule.reflection_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 68 | `prop:reflection` | Mathlib |  |
@@ -12556,7 +12739,7 @@ group.
 | `Submodule.reflection_orthogonal_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 102 | `prop:reflection` | Mathlib |  |
 | `Submodule.reflection_reflection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 85 | `prop:reflection` | Mathlib |  |
 | `Submodule.reflection_sub` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean`, line 157 | `prop:reflection` | Mathlib |  |
-| `Submodule.smithNormalForm` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 507 | `lem:subgroups-free-abelian-group` | Mathlib |  |
+| `Submodule.smithNormalForm` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 507 | `lem:subgroups-free-abelian-group`, `thm:smith-normal-form` | Mathlib |  |
 | `Submodule.span` | Mathlib | def | `Mathlib/LinearAlgebra/Span/Defs.lean`, line 48 | `def:vector-space-basis` | Mathlib |  |
 | `Submodule.starProjection` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 133 | `def:orthogonal-projection`, `prop:orthogonal-projection`, `thm:closed-convex-projection` | Mathlib |  |
 | `Submodule.starProjection_comp_starProjection_eq_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 530 | `prop:orthogonal-projection` | Mathlib |  |
@@ -12579,6 +12762,9 @@ group.
 | `Submodule.top_orthogonal_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 200 | `prop:orthogonality` | Mathlib |  |
 | `Submodule.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Basic.lean`, line 171 | `prop:operator-closure` | Mathlib |  |
 | `Submodule.topologicalClosure_eq_top_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 182 | `prop:orthogonal-complement` | Mathlib |  |
+| `Submodule.torsion` | Mathlib | abbrev | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 203 | `def:torsion-submodule` | Mathlib |  |
+| `Submodule.torsionBy_isInternal` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 535 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Submodule.torsion_isTorsion` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 786 | `prop:properties-of-torsion-submodules` | Mathlib |  |
 | `Submodule.triorthogonal_eq_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 178 | `prop:orthogonality` | Mathlib |  |
 | `Submonoid` | Mathlib | structure | `Mathlib/Algebra/Group/Submonoid/Defs.lean`, line 91 | `def:multiplicative-set` | Mathlib |  |
 | `Submonoid.isOpen_units` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Units.lean`, line 33 | `prop:units-products` | Mathlib |  |
@@ -12765,6 +12951,7 @@ group.
 | `TensorProduct.AlgebraTensorModule.cancelBaseChange_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 443 | `prop:extension-of-scalars` | Mathlib |  |
 | `TensorProduct.AlgebraTensorModule.distribBaseChange` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 437 | `prop:extension-of-scalars` | Mathlib |  |
 | `TensorProduct.AlgebraTensorModule.distribBaseChange_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Tower.lean`, line 458 | `prop:extension-of-scalars` | Mathlib |  |
+| `TensorProduct.VanishesTrivially` | Mathlib | abbrev | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 81 | `def:trivially-vanishing-tensor` | Mathlib |  |
 | `TensorProduct.adjoint_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 726 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.adjoint_mapL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 708 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.antipode_def` | Mathlib | theorem | `Mathlib/RingTheory/HopfAlgebra/TensorProduct.lean`, line 56 | `prop:tensor-product-hopf-algebra` | Mathlib |  |
@@ -12780,18 +12967,27 @@ group.
 | `TensorProduct.congrL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 741 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.continuous_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 216 | `prop:elementary-tensors` | Mathlib |  |
 | `TensorProduct.counit_tmul` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/TensorProduct.lean`, line 70 | `prop:tensor-product-coalgebra` | Mathlib |  |
+| `TensorProduct.directLimitLeft` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean`, line 80 | `thm:tensor-products-and-direct-limits` | Mathlib |  |
+| `TensorProduct.directLimitLeft_symm_of_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean`, line 88 | `thm:tensor-products-and-direct-limits` | Mathlib |  |
+| `TensorProduct.directLimitLeft_tmul_of` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean`, line 84 | `thm:tensor-products-and-direct-limits` | Mathlib |  |
+| `TensorProduct.directLimitRight` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean`, line 99 | `thm:tensor-products-and-direct-limits` | Mathlib |  |
+| `TensorProduct.directLimitRight_tmul_of` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean`, line 105 | `thm:tensor-products-and-direct-limits` | Mathlib |  |
 | `TensorProduct.directSumLeft` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 71 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumLeft_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 120 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumRight` | Mathlib | def | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 77 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.directSumRight_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean`, line 166 | `prop:tensor-product-direct-sums` | Mathlib |  |
 | `TensorProduct.dualDistribEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/Contraction.lean`, line 415 | `prop:dual-of-tensor-product` | Mathlib |  |
 | `TensorProduct.dualDistribEquiv_tmul_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/Contraction.lean`, line 421 | `prop:dual-of-tensor-product` | Mathlib |  |
+| `TensorProduct.eq_zero_of_fg_of_subtype_eq_zero` | Mathlib | theorem | `Mathlib/RingTheory/TensorProduct/DirectLimitFG.lean`, line 218 | `prop:finitely-generated-submodules-and-tensors` | Mathlib |  |
 | `TensorProduct.equivFinsuppOfBasisLeft` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Basis.lean`, line 132 | `ex:extension-of-scalars`, `thm:tensor-product-free-modules` | Mathlib |  |
 | `TensorProduct.equivFinsuppOfBasisLeft_symm_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Basis.lean`, line 165 | `ex:extension-of-scalars`, `thm:tensor-product-free-modules` | Mathlib |  |
+| `TensorProduct.exists_finite_submodule_of_setFinite` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Finiteness.lean`, line 102 | `prop:finitely-generated-submodules-and-tensors` | Mathlib |  |
 | `TensorProduct.exists_finset` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Finiteness.lean`, line 89 | `thm:tensor-product-universal-property` | Mathlib |  |
 | `TensorProduct.ext'` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Basic.lean`, line 133 | `prop:tensor-product-of-maps`, `thm:tensor-product-universal-property` | Mathlib |  |
 | `TensorProduct.ext_iff_inner_left` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 186 | `prop:elementary-tensors` | Mathlib |  |
 | `TensorProduct.ext_iff_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 181 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.forall_vanishesTrivially_iff_forall_fg_rTensor_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 262 | `prop:trivial-vanishing-and-injectivity` | Mathlib |  |
+| `TensorProduct.forall_vanishesTrivially_iff_forall_rTensor_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 249 | `prop:trivial-vanishing-and-injectivity` | Mathlib |  |
 | `TensorProduct.inner_map_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 72 | `prop:tensor-operator-classes` | Mathlib |  |
 | `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
 | `TensorProduct.instBialgebra` | Mathlib | instance | `Mathlib/RingTheory/Bialgebra/TensorProduct.lean`, line 49 | `prop:tensor-product-bialgebra` | Mathlib |  |
@@ -12831,14 +13027,22 @@ group.
 | `TensorProduct.mkL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 209 | `prop:elementary-tensors` | Mathlib |  |
 | `TensorProduct.norm_mapL_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 628 | `thm:tensor-product-operators` | Mathlib |  |
 | `TensorProduct.norm_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 146 | `prop:elementary-tensors`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.piRight` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Pi.lean`, line 92 | `thm:tensor-products-and-products` | Mathlib |  |
+| `TensorProduct.piRightHom` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Pi.lean`, line 57 | `thm:tensor-products-and-products` | Mathlib |  |
+| `TensorProduct.piRightHom_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Pi.lean`, line 61 | `thm:tensor-products-and-products` | Mathlib |  |
+| `TensorProduct.piScalarRightHom` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Pi.lean`, line 137 | `thm:tensor-products-and-products` | Mathlib |  |
 | `TensorProduct.quotTensorEquivQuotSMul` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Quotient.lean`, line 152 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring` | Mathlib |  |
 | `TensorProduct.quotTensorEquivQuotSMul_mk_tmul` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Quotient.lean`, line 168 | `prop:tensor-product-with-quotient-ring` | Mathlib |  |
+| `TensorProduct.rTensor_injective_of_forall_fg_rTensor_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 275 | `prop:finitely-generated-submodules-and-tensors` | Mathlib |  |
 | `TensorProduct.ridIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 413 | `prop:tensor-canonical-unitaries` | Mathlib |  |
 | `TensorProduct.span_tmul_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 418 | `thm:tensor-product-universal-property` | Mathlib |  |
 | `TensorProduct.sum_tmul_basis_right_eq_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Basis.lean`, line 123 | `cor:tensor-product-vector-spaces` | Mathlib |  |
+| `TensorProduct.sum_tmul_eq_zero_of_vanishesTrivially` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 107 | `thm:equational-criterion-for-vanishing` | Mathlib |  |
 | `TensorProduct.symm_congrL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 756 | `prop:tensor-operator-rules` | Mathlib |  |
 | `TensorProduct.tmul` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 98 | `def:tensor-product-of-modules` | Mathlib |  |
 | `TensorProduct.toMatrix_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Matrix.lean`, line 42 | `cor:kronecker-product`, `prop:kronecker-product` | Mathlib |  |
+| `TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 180 | `thm:equational-criterion-for-vanishing` | Mathlib |  |
+| `TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero_of_rTensor_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean`, line 217 | `thm:equational-criterion-for-vanishing` | Mathlib |  |
 | `TestFunction` | Mathlib | structure | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 67 | `def:test-function-space` | Mathlib |  |
 | `TestFunction.bilinLeftCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 771 | `prop:operations-test-functions` | Mathlib |  |
 | `TestFunction.continuous_iff_continuous_comp` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TestFunction.lean`, line 342 | `thm:continuity-test-functions` | Mathlib |  |
@@ -13412,6 +13616,7 @@ group.
 | `TotallySeparatedSpace` | Mathlib | class | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 220 | `def:totally-separated` | Mathlib |  |
 | `TotallySeparatedSpace.t2Space` | Mathlib | instance | `Mathlib/Topology/Connected/Separation.lean`, line 31 | `prop:totally-separated-spaces` | Mathlib |  |
 | `Transcendental` | Mathlib | def | `Mathlib/RingTheory/Algebraic/Defs.lean`, line 52 | `def:algebraic-element` | Mathlib |  |
+| `Transcendental.linearIndependent_sub_inv` | Mathlib | theorem | `Mathlib/RingTheory/Algebraic/LinearIndependent.lean`, line 31 | `ex:ranks-in-infinite-extensions` | Mathlib |  |
 | `Turing.FinTM2` | Mathlib | structure | `Mathlib/Computability/TuringMachine/Computable.lean`, line 46 | `def:polynomial-time-computable` | Mathlib |  |
 | `Turing.PartrecToTM2.codeSupp` | Mathlib | def | `Mathlib/Computability/TuringMachine/ToPartrec.lean`, line 1041 | `thm:sequence-functions-stack-machines` | Mathlib |  |
 | `Turing.PartrecToTM2.halt` | Mathlib | def | `Mathlib/Computability/TuringMachine/ToPartrec.lean`, line 536 | `thm:sequence-functions-stack-machines` | Mathlib |  |
@@ -14420,6 +14625,7 @@ group.
 | `associatedPrimes.nonempty` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 227 | `prop:associated-primes` | Mathlib |  |
 | `associatedPrimes.subset_of_injective` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 169 | `prop:associated-primes` | Mathlib |  |
 | `associatedPrimes.subset_union_of_exact` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 175 | `prop:associated-primes` | Mathlib |  |
+| `associated_norm_prod_smith` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Norm.lean`, line 28 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
 | `ax_grothendieck_of_definable` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 199 | `thm:ax-grothendieck` | Mathlib |  |
 | `ax_grothendieck_of_locally_finite` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 45 | `lem:polynomial-maps-locally-finite` | Mathlib |  |
 | `ax_grothendieck_univ` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 239 | `thm:ax-grothendieck` | Mathlib |  |
@@ -14438,7 +14644,8 @@ group.
 | `banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean`, line 40 | `thm:uniform-boundedness` | Mathlib |  |
 | `basisOfLinearIndependentOfCardEqFinrank` | Mathlib | def | `Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean`, line 292 | `prop:dimension-of-subspaces` | Mathlib |  |
 | `basisOfOrthonormalOfCardEqFinrank` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 281 | `prop:finite-orthonormal-bases` | Mathlib |  |
-| `basisOfTopLeSpanOfCardEqFinrank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean`, line 56 | `prop:bases-of-free-modules`, `prop:dimension-of-subspaces` | Mathlib |  |
+| `basisOfTopLeSpanOfCardEqFinrank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean`, line 56 | `prop:bases-of-free-modules`, `prop:dimension-of-subspaces`, `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
+| `basis_finite_of_finite_spans` | Mathlib | lemma | `Mathlib/LinearAlgebra/Basis/Cardinality.lean`, line 58 | `thm:cardinality-of-bases` | Mathlib |  |
 | `basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Basis.lean`, line 205 | `prop:change-of-basis` | Mathlib |  |
 | `bergelson` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/Intersectivity.lean`, line 127 | `prop:intersectivity` | Mathlib |  |
 | `bergelson'` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/Intersectivity.lean`, line 46 | `prop:intersectivity` | Mathlib |  |
@@ -14588,6 +14795,7 @@ group.
 | `coinduced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 515 | `prop:final-topologies` | Mathlib |  |
 | `coinduced_le_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 441 | `prop:final-topologies` | Mathlib |  |
 | `commProb_def'` | Mathlib | theorem | `Mathlib/GroupTheory/CommutingProbability.lean`, line 105 | `thm:commuting-pairs` | Mathlib |  |
+| `commRing_strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean`, line 39 | `thm:commutative-rings-orzech-property` | Mathlib |  |
 | `commutator_alternatingGroup_eq_top` | Mathlib | theorem | `Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean`, line 279 | `cor:symmetric-group-solvable`, `prop:alternating-generators` | Mathlib |  |
 | `commute_iff_mul_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 443 | `prop:product-positive` | Mathlib |  |
 | `compactCovering` | Mathlib | def | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 204 | `prop:sigma-compact-products` | Mathlib |  |
@@ -14977,6 +15185,8 @@ group.
 | `exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 203 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_le_const_mul_norm_intervalIntegral_of_nonneg_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/MeanValue.lean`, line 235 | `thm:second-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_le_isAssociatedPrime_of_isNoetherianRing` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 143 | `prop:associated-primes` | Mathlib |  |
+| `exists_linearIndepOn_of_lt_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 148 | `thm:rank-and-localisation` | Mathlib |  |
+| `exists_linearIndepOn_smul_mem_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean`, line 541 | `prop:finitely-generated-torsion-free-modules` | Mathlib |  |
 | `exists_lt_ack_of_nat_primrec` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 268 | `thm:ackermann-domination` | Mathlib |  |
 | `exists_max_ideal_of_mem_nonunits` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Nonunits.lean`, line 59 | `cor:maximal-ideals-exist` | Mathlib |  |
 | `exists_maximal_orthonormal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 268 | `thm:orthonormal-basis-existence` | Mathlib |  |
@@ -15005,6 +15215,7 @@ group.
 | `exists_retractionCantorSet` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 74 | `thm:hausdorff-alexandroff` | Mathlib |  |
 | `exists_seq_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 64 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_seq_forall_proj_of_forall_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 108 | `cor:koenig-inverse-sequences` | Mathlib |  |
+| `exists_set_linearIndependent_of_isDomain` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 154 | `thm:rank-and-localisation` | Mathlib |  |
 | `exists_subset_iUnion_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 235 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 217 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset_t2space` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 340 | `thm:shrinking-locally-compact` | Mathlib |  |
@@ -15048,6 +15259,8 @@ group.
 | `finite_of_compact_of_discrete` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 911 | `prop:compact-sets` | Mathlib |  |
 | `finite_of_finite_type_of_isJacobsonRing` | Mathlib | lemma | `Mathlib/RingTheory/Jacobson/Ring.lean`, line 696 | `cor:zariski-lemma`, `thm:nullstellensatz-jacobson-rings` | Mathlib |  |
 | `finrank_euclideanSpace_fin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 228 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `finrank_le_of_span_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 504 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
+| `finrank_quotient_span_eq_natDegree_norm` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Norm.lean`, line 60 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
 | `fixedPoints.completeLattice` | Mathlib | instance | `Mathlib/Order/FixedPoints.lean`, line 256 | `thm:knaster-tarski` | Mathlib |  |
 | `fixedPoints.gfp_eq_sInf_iterate` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 285 | `cor:greatest-fixed-point-iterates` | Mathlib |  |
 | `fixedPoints.lfp_eq_sSup_iterate` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 275 | `thm:kleene-fixed-point` | Mathlib |  |
@@ -15219,6 +15432,7 @@ group.
 | `homotopyGroupEquivZerothHomotopyOfIsEmpty` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 474 | `prop:homotopy-classes-loop-spaces` | Mathlib |  |
 | `iInf_valuationSubring_superset` | Mathlib | lemma | `Mathlib/RingTheory/Valuation/LocalSubring.lean`, line 214 | `thm:integral-closure-valuation-rings` | Mathlib |  |
 | `iSup` | Mathlib | def | `Mathlib/Order/SetNotation.lean`, line 42 | `def:supremum-ordinals` | Mathlib |  |
+| `iSupIndep.subtype_ne_bot_le_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Finite.lean`, line 258 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
 | `iSup_eq_essSup` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/EssSup.lean`, line 332 | `prop:essential-supremum-rules` | Mathlib |  |
 | `image_closure_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 638 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `image_norm_le_of_norm_deriv_right_le_deriv_boundary'` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 280 | `thm:mean-value-inequality` | Mathlib |  |
@@ -15235,6 +15449,7 @@ group.
 | `inf_himp_self` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 229 | `prop:implication-rules` | Mathlib |  |
 | `inf_mul_sup` | Mathlib | lemma | `Mathlib/Algebra/Order/Group/Lattice.lean`, line 111 | `prop:vector-lattice-rules` | Mathlib |  |
 | `inf_sSup_eq` | Mathlib | theorem | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 88 | `thm:frame-heyting` | Mathlib |  |
+| `infinite_basis_le_maximal_linearIndependent'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/Cardinality.lean`, line 118 | `prop:independent-and-spanning-families`, `thm:cardinality-of-bases` | Mathlib |  |
 | `inhomogeneousCochains.d` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean`, line 85 | `def:group-homology` | Mathlib |  |
 | `injective_mvfderiv_subtypeVal_sphere` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 528 | `ex:immersions-embeddings`, `prop:tangent-bundle-sphere` | Mathlib |  |
 | `injective_stoneCechUnit_of_t35Space` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 284 | `thm:stone-cech-embedding` | Mathlib |  |
@@ -15333,6 +15548,9 @@ group.
 | `intervalIntegral.norm_integral_le_abs_integral_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 767 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.norm_integral_le_of_norm_le_const_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean`, line 786 | `prop:rules-for-integrals-between-two-points` | Mathlib |  |
 | `intervalIntegral.sub_le_integral_of_hasDeriv_right_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 1070 | `lem:increments-bounded-by-integrals` | Mathlib |  |
+| `invariantBasisNumber_iff_matrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean`, line 50 | `prop:reformulations-of-the-rank-conditions` | Mathlib |  |
+| `invariantBasisNumber_of_nontrivial_of_commRing` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 313 | `prop:classes-of-free-modules` | Mathlib |  |
+| `invariantBasisNumber_of_rankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 205 | `prop:relations-between-the-rank-conditions` | Mathlib |  |
 | `irreducibleComponents` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 103 | `def:irreducible-component` | Mathlib |  |
 | `irreducibleComponentsEquivOfIsPreirreducibleFiber` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 500 | `prop:irreducible-components-maps` | Mathlib |  |
 | `irreducibleComponents_eq_maximals_closed` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 112 | `thm:irreducible-components` | Mathlib |  |
@@ -15620,6 +15838,7 @@ group.
 | `isSimplyConnected_smul_set_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 191 | `prop:simply-connected-sets` | Mathlib |  |
 | `isSimplyConnected_smul_set₀_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 197 | `prop:simply-connected-sets` | Mathlib |  |
 | `isSpectralMap_id` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 54 | `prop:spectral-maps` | Mathlib |  |
+| `isStablyFiniteRing_iff_injective_of_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ToLin.lean`, line 1289 | `prop:relations-between-the-rank-conditions` | Mathlib |  |
 | `isStarNormal_iff_forall_exp_mul_exp_mem_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 106 | `prop:normality-exponentials` | Mathlib |  |
 | `isStarProjection_iff_eq_starProjection_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 512 | `prop:projections` | Mathlib |  |
 | `isStarProjection_iff_isIdempotentElem_and_isStarNormal` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Projection.lean`, line 50 | `prop:projection-criteria` | Mathlib |  |
@@ -15703,13 +15922,16 @@ group.
 | `lie_jacobi` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 230 | `prop:lie-bracket-identities` | Mathlib |  |
 | `lie_skew` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 180 | `prop:lie-bracket-identities` | Mathlib |  |
 | `lift_rank_lt_rank_dual` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 129 | `cor:infinite-dimensional-dual` | Mathlib |  |
-| `lift_rank_mul_lift_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 48 | `thm:tower-law` | Mathlib |  |
+| `lift_rank_mul_lift_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 48 | `prop:rank-of-free-modules`, `thm:tower-law` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `lineDeriv` | Mathlib | def | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 109 | `def:gateaux-derivative` | Mathlib |  |
 | `linearIndepOn_isGroupLikeElem` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 106 | `thm:group-like-linear-independence` | Mathlib |  |
 | `linearIndep_groupLikeVal` | Mathlib | lemma | `Mathlib/RingTheory/Coalgebra/GroupLike.lean`, line 160 | `thm:group-like-linear-independence` | Mathlib |  |
+| `linearIndependent_iff_card_eq_finrank_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean`, line 41 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
 | `linearIndependent_le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 222 | `lem:steinitz-exchange` | Mathlib |  |
+| `linearIndependent_le_span''` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 282 | `prop:independent-and-spanning-families` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
+| `linearIndependent_of_top_le_span_of_card_eq_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean`, line 34 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
 | `lintegral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 159 | `ex:polar-coordinates` | Mathlib |  |
 | `lipschitzOnWith_cfc_fun` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 161 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `lipschitzOnWith_closure_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 685 | `prop:extended-distance` | Mathlib |  |
@@ -15799,6 +16021,7 @@ group.
 | `matrixEquivTensor_apply_symm` | Mathlib | theorem | `Mathlib/RingTheory/MatrixAlgebra.lean`, line 222 | `prop:tensor-products-of-standard-algebras` | Mathlib |  |
 | `maxFoelner` | Mathlib | def | `Mathlib/MeasureTheory/Group/FoelnerFilter.lean`, line 216 | `thm:amenable-folner` | Mathlib |  |
 | `max_aleph0_card_le_rank_fun_nat` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 36 | `lem:dimension-of-sequence-space` | Mathlib |  |
+| `maximal_linearIndependent_eq_infinite_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 307 | `prop:independent-and-spanning-families` | Mathlib |  |
 | `maximal_orthonormal_iff_orthogonalComplement_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean`, line 343 | `thm:orthonormal-basis-characterisation` | Mathlib |  |
 | `measurableAtom` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 322 | `def:measurable-atom` | Mathlib |  |
 | `measurableSet_eq_fun` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 1198 | `thm:measurable-diagonal` | Mathlib |  |
@@ -15886,7 +16109,7 @@ group.
 | `minpoly.min` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/Basic.lean`, line 135 | `def:minimal-polynomial-endomorphism` | Mathlib |  |
 | `minpoly.natDegree_eq_one_iff` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/Basic.lean`, line 222 | `prop:minimal-polynomial` | Mathlib |  |
 | `minpoly.unique` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/Field.lean`, line 53 | `def:minimal-polynomial-endomorphism` | Mathlib |  |
-| `mk_eq_mk_of_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 64 | `prop:bases-of-free-modules`, `thm:invariance-of-dimension` | Mathlib |  |
+| `mk_eq_mk_of_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 64 | `prop:bases-of-free-modules`, `thm:cardinality-of-bases`, `thm:invariance-of-dimension` | Mathlib |  |
 | `monoidHomOfForallMemZpowers` | Mathlib | def | `Mathlib/GroupTheory/SpecificGroups/Cyclic.lean`, line 793 | `prop:finite-abelian-characters` | Mathlib |  |
 | `monoidHomOfForallMemZpowers_apply_gen` | Mathlib | lemma | `Mathlib/GroupTheory/SpecificGroups/Cyclic.lean`, line 805 | `prop:finite-abelian-characters` | Mathlib |  |
 | `monotoneOn_of_deriv_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 412 | `thm:derivative-monotone` | Mathlib |  |
@@ -16091,10 +16314,22 @@ group.
 | `range_comap_of_surjective` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/RingHom.lean`, line 235 | `thm:spectra-of-quotients-and-rings-of-fractions` | Mathlib |  |
 | `range_mvfderiv_subtypeVal` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 487 | `prop:tangent-bundle-sphere` | Mathlib |  |
 | `range_stereographic_symm` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 299 | `thm:one-point-sphere` | Mathlib |  |
+| `rankCondition_iff_matrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean`, line 44 | `prop:reformulations-of-the-rank-conditions` | Mathlib |  |
+| `rankCondition_of_strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 193 | `prop:relations-between-the-rank-conditions` | Mathlib |  |
+| `rank_add_rank_le_rank_prod` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 128 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
+| `rank_directSum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 192 | `prop:rank-of-free-modules`, `thm:additivity-of-rank` | Mathlib |  |
 | `rank_dual_eq_card_dual_of_aleph0_le_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 111 | `thm:erdos-kaplansky` | Mathlib |  |
 | `rank_finsupp_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 184 | `ex:vector-space-examples` | Mathlib |  |
 | `rank_fun_infinite` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`, line 85 | `thm:erdos-kaplansky` | Mathlib |  |
-| `rank_tensorProduct` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 354 | `cor:tensor-product-vector-spaces` | Mathlib |  |
+| `rank_le_iff_exists_linearMap` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 192 | `prop:rank-of-free-modules` | Mathlib |  |
+| `rank_matrix''` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 235 | `prop:rank-of-free-modules` | Mathlib |  |
+| `rank_mul_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 65 | `prop:rank-of-free-modules` | Mathlib |  |
+| `rank_prod'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 156 | `prop:rank-of-free-modules` | Mathlib |  |
+| `rank_quotient_add_rank_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 88 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
+| `rank_quotient_add_rank_of_isDomain` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 167 | `thm:additivity-of-rank` | Mathlib |  |
+| `rank_quotient_eq_of_le_torsion` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Torsion/Basic.lean`, line 26 | `prop:rank-zero-and-torsion` | Mathlib |  |
+| `rank_span_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 422 | `prop:independent-and-spanning-families` | Mathlib |  |
+| `rank_tensorProduct` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 354 | `cor:rank-and-extension-of-scalars`, `cor:tensor-product-vector-spaces`, `prop:rank-of-free-modules` | Mathlib |  |
 | `rationalCauSeqPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 69 | `ex:completion-rationals` | Mathlib |  |
 | `re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 541 | `prop:polarization` | Mathlib |  |
 | `real_inner_eq_norm_mul_self_add_norm_mul_self_sub_norm_sub_mul_self_div_two` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 568 | `prop:euclidean-distance` | Mathlib |  |
@@ -16272,6 +16507,10 @@ group.
 | `strictConvexOn_of_deriv2_pos` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 267 | `thm:convex-derivative` | Mathlib |  |
 | `strictConvexOn_rpow` | Mathlib | theorem | `Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean`, line 178 | `prop:convex-elementary-functions` | Mathlib |  |
 | `strictMonoOn_of_deriv_pos` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 377 | `thm:darboux`, `thm:derivative-monotone` | Mathlib |  |
+| `strongRankCondition_iff_forall_not_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 211 | `prop:reformulations-of-the-rank-conditions` | Mathlib |  |
+| `strongRankCondition_iff_forall_rank_lt_aleph0` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 583 | `prop:independent-and-spanning-families` | Mathlib |  |
+| `strongRankCondition_iff_succ` | Mathlib | theorem | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 128 | `prop:reformulations-of-the-rank-conditions` | Mathlib |  |
+| `strongRankCondition_of_orzechProperty` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 139 | `prop:consequences-of-the-orzech-property` | Mathlib |  |
 | `stronglyMeasurable_iff_measurable_separable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 718 | `thm:strongly-measurable-separable-range` | Mathlib |  |
 | `stronglyMeasurable_of_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 806 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `sub_isBigO_norm_rpow_add_one_of_fderiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean`, line 176 | `cor:displacement-and-speed` | Mathlib |  |
@@ -16522,6 +16761,7 @@ group.
 | `AbsoluteValue.rpow_add_le_of_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Rpow.lean`, line 83 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
 | `AbsoluteValue.toValuation` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/AbsoluteValue.lean`, line 90 | `prop:absolute-values-and-valuations`, `thm:absolute-values-rational-functions` | Tau Ceti |  |
 | `AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/UniformApproximation.lean`, line 54 | `prop:path-integral-properties` | Tau Ceti |  |
+| `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
 | `AddValuation.eq_ofNorm_of_norm_eq_rpow` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 354 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.norm_eq_rpow_neg_ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 346 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 195 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
@@ -17174,6 +17414,7 @@ group.
 | `Ideal.isMaximal_under_of_finiteType` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/FiniteType.lean`, line 31 | `cor:maximal-ideals-polynomial-rings`, `thm:nullstellensatz-jacobson-rings` | Tau Ceti |  |
 | `Ideal.isTopologicalRingQuotient` | Tau Ceti | instance | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`, line 62 | `prop:ring-ideals` | Tau Ceti |  |
 | `Ideal.isTwoSided_closure` | Tau Ceti | instance | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean`, line 71 | `prop:closed-maximal-ideals`, `prop:ring-ideals` | Tau Ceti |  |
+| `Ideal.mem_primaryComponent_span_singleton_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/PrimaryComponent.lean`, line 324 | `thm:primary-decomposition-of-torsion-modules` | Tau Ceti |  |
 | `Ideal.nonempty_linearEquiv_of_quotient_smul_top` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Projective/Reduction/Basic.lean`, line 74 | `lem:lifting-projectives` | Tau Ceti |  |
 | `Ideal.star_mem_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Ideal.lean`, line 355 | `lem:ideals-selfadjoint` | Tau Ceti |  |
 | `Ideal.toRingCon_subtractiveClosure` | Tau Ceti | theorem | `TauCeti/RingTheory/Congruence/Subtractive.lean`, line 62 | `prop:subtractive-kernels` | Tau Ceti |  |
@@ -17297,6 +17538,8 @@ group.
 | `LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean`, line 124 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
 | `LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean`, line 133 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
 | `LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/CoprimeFactor.lean`, line 119 | `prop:minimal-polynomial-endomorphism`, `thm:triangularisable-endomorphisms` | Tau Ceti |  |
+| `LinearMap.baseChange_bijective_iff_isTorsion` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Localization.lean`, line 256 | `prop:rank-zero-and-torsion` | Tau Ceti |  |
+| `LinearMap.card_quotient_range_eq_card_quotient_span_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/CardQuotient.lean`, line 53 | `prop:ideals-of-finite-free-algebras`, `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
 | `LinearMap.cbNorm` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 82 | `def:completely-bounded` | Tau Ceti |  |
 | `LinearMap.cbNorm_add_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 185 | `prop:cb-norm` | Tau Ceti |  |
 | `LinearMap.cbNorm_comp_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 274 | `prop:cb-norm` | Tau Ceti |  |
@@ -17305,6 +17548,7 @@ group.
 | `LinearMap.cbNorm_smul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 209 | `prop:cb-norm` | Tau Ceti |  |
 | `LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Quotient.lean`, line 111 | `prop:characteristic-polynomial` | Tau Ceti |  |
 | `LinearMap.charpoly_eq_prod_of_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean`, line 332 | `cor:trace-determinant-eigenvalues`, `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
+| `LinearMap.comap_torsion_of_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 405 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
 | `LinearMap.completelyBounded.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Maps.lean`, line 108 | `prop:cb-norm` | Tau Ceti |  |
 | `LinearMap.completelyBounded.toSpanSingletonLIE` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Isometry.lean`, line 210 | `ex:maps-from-scalars` | Tau Ceti |  |
 | `LinearMap.continuous_of_derivation_of_jacobson_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/SeparatingIdeal/Derivation.lean`, line 103 | `thm:sakai-bounded` | Tau Ceti |  |
@@ -17317,9 +17561,13 @@ group.
 | `LinearMap.exists_bound_ofSupportedIn_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Frechet.lean`, line 272 | `lem:separately-continuous-test-functions` | Tau Ceti |  |
 | `LinearMap.exists_comp_comp_eq_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearMap/PseudoInverse.lean`, line 33 | `prop:regular-j-semisimple` | Tau Ceti |  |
 | `LinearMap.exists_kernelOperator_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 709 | `thm:schwartz-kernel` | Tau Ceti |  |
+| `LinearMap.exists_smul_mem_range_of_rank_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/LinearMap.lean`, line 42 | `prop:rank-zero-and-torsion`, `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
+| `LinearMap.index_range_eq_natAbs_det_toMatrix` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/Int.lean`, line 114 | `prop:ideals-of-finite-free-algebras` | Tau Ceti |  |
 | `LinearMap.isBaseChange_complex_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/RealForm.lean`, line 113 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `LinearMap.isCompletelyBounded_iff_exists_bound_level` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean`, line 137 | `thm:smith-completely-bounded` | Tau Ceti |  |
 | `LinearMap.kyFanSum_le_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/KyFan.lean`, line 402 | `thm:ky-fan-maximum-principle` | Tau Ceti |  |
+| `LinearMap.le_comap_torsion` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 310 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
+| `LinearMap.minorsIdeal_range_finrank_eq_span_det` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Determinant.lean`, line 140 | `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
 | `LinearMap.norm_map_le_of_forall_norm_map_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean`, line 99 | `thm:smith-completely-bounded` | Tau Ceti |  |
 | `LinearMap.trace_eq_of_charpoly_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Trace.lean`, line 69 | `cor:trace-determinant-eigenvalues` | Tau Ceti |  |
 | `LinearPMap.IsClosed.mem_resolventSet_iff_bijective` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Characterization.lean`, line 73 | `prop:partially-defined-resolvent` | Tau Ceti |  |
@@ -17370,11 +17618,18 @@ group.
 | `Matrix.UnitaryGroup.exists_expUnitary_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean`, line 96 | `ex:unitary-components` | Tau Ceti |  |
 | `Matrix.UnitaryGroup.instPathConnectedSpace` | Tau Ceti | instance | `TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean`, line 106 | `ex:unitary-components` | Tau Ceti |  |
 | `Matrix.abs_sum_sum_mul_inner_le_eight_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Grothendieck.lean`, line 174 | `thm:grothendieck-inequality` | Tau Ceti |  |
+| `Matrix.associated_invariant_factor_zero_gcd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 814 | `ex:computation-of-smith-normal-forms` | Tau Ceti |  |
 | `Matrix.compound_mul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Compound.lean`, line 169 | `prop:minors-exterior-power` | Tau Ceti |  |
 | `Matrix.det_submatrix_mul_eq_sum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Plucker.lean`, line 257 | `prop:minors-exterior-power` | Tau Ceti |  |
 | `Matrix.diag_eq_zero_of_transpose_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean`, line 92 | `prop:gram-matrix` | Tau Ceti |  |
+| `Matrix.dvd_prod_of_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 130 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.eq_of_mul_mul_eq_diagonal_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 199 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.exists_gl_mul_eq_mul_of_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Conjugacy/Descent.lean`, line 51 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean`, line 60 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
+| `Matrix.exists_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Diagonal.lean`, line 44 | `thm:smith-normal-form` | Tau Ceti |  |
 | `Matrix.exists_ne_zero_int_abs_sum_mul_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean`, line 50 | `thm:minkowski-linear-forms` | Tau Ceti |  |
+| `Matrix.exists_smith_normal_form_of_det_ne_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 685 | `thm:smith-normal-form` | Tau Ceti |  |
+| `Matrix.exists_smith_normal_form_of_preValuationRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Basic.lean`, line 124 | `thm:smith-normal-form` | Tau Ceti |  |
 | `Matrix.isAlt_toBilin'_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BilinearForm.lean`, line 275 | `prop:gram-matrix` | Tau Ceti |  |
 | `Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 283 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.isMurrayVonNeumannEquivalent_iff_exists_isPartialIsometry` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 330 | `def:mvn-equivalence` | Tau Ceti |  |
@@ -17388,7 +17643,11 @@ group.
 | `Matrix.krausTraceDual_trace_preserving_iff_unital` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 206 | `prop:kraus-maps` | Tau Ceti |  |
 | `Matrix.lie_single_lie_single_of_ne` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 81 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `Matrix.lie_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 43 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `Matrix.minorsIdeal_range_eq_span_det_submatrix` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Matrix.lean`, line 62 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.natCard_quotient_range_mulVecLin_eq_natAbs_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/Int.lean`, line 153 | `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
 | `Matrix.norm_sum_sum_mul_inner_le_sixteen_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Grothendieck.lean`, line 212 | `thm:grothendieck-inequality` | Tau Ceti |  |
+| `Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 116 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.smith_normal_form_unique` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 735 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
 | `Matrix.toEuclideanLinearIsometry` | Tau Ceti | def | `TauCeti/Analysis/Matrix/EuclideanLin.lean`, line 372 | `prop:matrices-of-isometries` | Tau Ceti |  |
 | `Matrix.trace_krausTraceDual_mul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 172 | `prop:kraus-maps` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
@@ -17433,6 +17692,7 @@ group.
 | `MeasureTheory.covolume_eq_index_mul_covolume` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain.lean`, line 472 | `prop:covolume-of-subgroup-action`, `thm:kleinian-covolume-index` | Tau Ceti |  |
 | `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
 | `MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine` | Tau Ceti | theorem | `TauCeti/Analysis/MellinTransform/Uniqueness.lean`, line 35 | `thm:laplace-uniqueness` | Tau Ceti |  |
+| `Module.AEval'.nonempty_linearEquiv_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/Module/AEval.lean`, line 88 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean`, line 56 | `thm:discriminant-modulo-four` | Tau Ceti |  |
 | `Module.Basis.exteriorPowerTopEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/ExteriorPower/Basis.lean`, line 189 | `thm:determinant-top-exterior-power` | Tau Ceti |  |
 | `Module.Basis.exteriorPower_ιMulti_eq_det_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Basis.lean`, line 140 | `thm:determinant-top-exterior-power` | Tau Ceti |  |
@@ -17446,11 +17706,24 @@ group.
 | `Module.Basis.span_image_pbwBasis_eq_pbwFiltration` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean`, line 131 | `thm:poincare-birkhoff-witt` | Tau Ceti |  |
 | `Module.Basis.symmetricAlgebraHomogeneous` | Tau Ceti | def | `TauCeti/LinearAlgebra/SymmetricAlgebra/BasisComparison.lean`, line 195 | `thm:symmetric-algebra-of-free-module` | Tau Ceti |  |
 | `Module.Basis.toMatrix_exteriorPower_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Basis.lean`, line 378 | `prop:minors-exterior-power` | Tau Ceti |  |
+| `Module.DirectLimit.exists_lTensor_eq_of_lTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 185 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
+| `Module.DirectLimit.exists_lTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 162 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
+| `Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 194 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
+| `Module.End.JordanChainBasis.exists_equiv_len_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 279 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.exists_basis_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 111 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
+| `Module.End.exists_jordanChainBasis` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 454 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `Module.End.exists_linearEquiv_conj_eq_iff_jordanPartition_parts_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Partition.lean`, line 163 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 79 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.isCompl_ker_aeval_of_isCoprime` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Aeval.lean`, line 159 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
 | `Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Minpoly.lean`, line 40 | `thm:triangularisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.range_aeval_mul_eq_ker_aeval` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Aeval.lean`, line 148 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
+| `Module.Finite.exists_injective_linearMap_pi_of_isTorsionFree` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Localization.lean`, line 181 | `prop:finitely-generated-torsion-free-modules` | Tau Ceti |  |
+| `Module.Flat.of_isColimit` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/Colimit.lean`, line 60 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
+| `Module.Free.of_injective_of_projective_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 139 | `cor:torsion-free-and-projective-modules-over-pid` | Tau Ceti |  |
+| `Module.IsTorsion.of_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 458 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
+| `Module.IsTorsion.of_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 464 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
+| `Module.IsTorsion.pi` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 478 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
+| `Module.IsTorsion.prod` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 471 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
 | `Module.bilinForm_apply_reflection_right` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Reflection.lean`, line 335 | `prop:linear-reflections` | Tau Ceti |  |
 | `Module.orderOf_reflection_mul_reflection_eq_four` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Reflection.lean`, line 269 | `thm:two-roots` | Tau Ceti |  |
 | `Module.orderOf_reflection_mul_reflection_eq_six` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Reflection.lean`, line 283 | `thm:two-roots` | Tau Ceti |  |
@@ -17577,12 +17850,17 @@ group.
 | `PointDerivation.congr_of_eventuallyEq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/DerivationBundle.lean`, line 215 | `prop:smooth-bump-functions`, `thm:tangent-vectors-derivations` | Tau Ceti |  |
 | `PointwiseConvergenceCLM.exists_finset_sum_eq` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 46 | `prop:wot-sot-functionals` | Tau Ceti |  |
 | `Polynomial.addGaussValuation` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 54 | `thm:gauss-extension` | Tau Ceti |  |
+| `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `Polynomial.companion` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 102 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `Polynomial.companion_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 109 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.existsUnique_isRoot_addVal_lt` | Tau Ceti | theorem | `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, line 194 | `thm:hensel-lemma`, `thm:henselian-valued-fields` | Tau Ceti |  |
 | `Polynomial.existsUnique_isRoot_sub_mem` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Basic.lean`, line 230 | `prop:henselian-local-rings`, `thm:adically-complete-hensel` | Tau Ceti |  |
 | `Polynomial.exists_isRoot_addVal_eval_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, line 133 | `thm:hensel-lemma`, `thm:henselian-valued-fields` | Tau Ceti |  |
 | `Polynomial.hensels_lemma_with_dist` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Hensel.lean`, line 51 | `thm:hensel-lemma` | Tau Ceti |  |
 | `Polynomial.le_addGaussValuation_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 73 | `thm:gauss-extension` | Tau Ceti |  |
+| `Polynomial.leftMulMatrix_root_eq_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 170 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible.lean`, line 56 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
+| `Polynomial.minpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 202 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.natCard_gal_dvd_factorial_natDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/GaloisGroups/Degree.lean`, line 80 | `prop:galois-group-roots` | Tau Ceti |  |
 | `Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 115 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.norm_coeff_mul_pow_le_norm_coeff_zero_of_irreducible` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Irreducible.lean`, line 80 | `prop:extensions-of-henselian-fields` | Tau Ceti |  |
@@ -17626,6 +17904,7 @@ group.
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 66 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
+| `RankCondition.of_ringHom` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/InvariantBasisNumber.lean`, line 41 | `prop:relations-between-the-rank-conditions` | Tau Ceti |  |
 | `Rat.AbsoluteValue.IsStandard.eq_of_isEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Equivalence.lean`, line 104 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
 | `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
 | `Rep.InfiniteCyclicGroup.groupCohomologyIso₁` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupCohomology/InfiniteCyclic.lean`, line 92 | `ex:homology-cyclic-groups` | Tau Ceti |  |
@@ -17919,6 +18198,8 @@ group.
 | `Submodule.discr_eq_cardQuot_sq_mul_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/OfIntegralBasis.lean`, line 178 | `prop:discriminant-index` | Tau Ceti |  |
 | `Submodule.exists_dual_eq_infDist` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 89 | `cor:distance-functional` | Tau Ceti |  |
 | `Submodule.exists_infDist_eq_dist_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean`, line 40 | `lem:riesz-lemma` | Tau Ceti |  |
+| `Submodule.free_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 56 | `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
+| `Submodule.free_of_projective_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 124 | `cor:torsion-free-and-projective-modules-over-pid` | Tau Ceti |  |
 | `Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 284 | `thm:krein-smulian` | Tau Ceti |  |
 | `Submodule.isClosed_map_orthogonalBilin_topDualPairing_flip` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean`, line 83 | `prop:weak-star-closed-subspaces` | Tau Ceti |  |
 | `Submodule.isClosed_orthogonalBilin_topDualPairing` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 56 | `prop:annihilators` | Tau Ceti |  |
@@ -17926,6 +18207,11 @@ group.
 | `Submodule.isSubtractive_subtractiveClosure` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 68 | `prop:subtractive-kernels` | Tau Ceti |  |
 | `Submodule.le_jacobson_iff_forall_isIdempotentElem_eq_zero_of_isAlgebraic` | Tau Ceti | theorem | `TauCeti/RingTheory/Idempotents/Algebraic.lean`, line 126 | `prop:algebraic-radical` | Tau Ceti |  |
 | `Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean`, line 103 | `prop:annihilators`, `prop:weak-star-closed-subspaces` | Tau Ceti |  |
+| `Submodule.minorsIdeal` | Tau Ceti | def | `TauCeti/RingTheory/FittingIdeal/Basic.lean`, line 86 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Submodule.minorsIdeal_eq_span_smithNormalForm_products` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/SmithNormalForm.lean`, line 98 | `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
+| `Submodule.minorsIdeal_map_equiv` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Basic.lean`, line 148 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Submodule.minorsIdeal_map_le` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Basic.lean`, line 129 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Submodule.minorsIdeal_mono` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Basic.lean`, line 125 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
 | `Submodule.norm_mkQL` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Quotient.lean`, line 146 | `prop:quotient-space` | Tau Ceti |  |
 | `Submodule.norm_mkQL_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Quotient.lean`, line 105 | `prop:quotient-space` | Tau Ceti |  |
 | `Submodule.nuclearENorm_starProjection` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/TraceClass/Examples.lean`, line 87 | `prop:trace-norm` | Tau Ceti |  |
@@ -17950,6 +18236,10 @@ group.
 | `SymmetricPower.ext` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SymmetricPower/Basic.lean`, line 83 | `thm:symmetric-algebra-universal-property` | Tau Ceti |  |
 | `SymmetricPower.lift` | Tau Ceti | def | `TauCeti/LinearAlgebra/SymmetricPower/Lift.lean`, line 73 | `thm:symmetric-algebra-universal-property` | Tau Ceti |  |
 | `SymmetricPower.lift_tprod` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SymmetricPower/Lift.lean`, line 86 | `thm:symmetric-algebra-universal-property` | Tau Ceti |  |
+| `TauCeti.AddCommGroup.existsUnique_invariantFactors` | Tau Ceti | theorem | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 260 | `def:invariant-factors`, `thm:structure-of-modules-over-pid` | Tau Ceti |  |
+| `TauCeti.AddCommGroup.getLast_invariantFactors` | Tau Ceti | theorem | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 339 | `cor:annihilator-and-number-of-generators` | Tau Ceti |  |
+| `TauCeti.AddCommGroup.invariantFactors` | Tau Ceti | def | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 273 | `def:invariant-factors` | Tau Ceti |  |
+| `TauCeti.AddCommGroup.nonempty_addEquiv_iff_invariantFactors_eq` | Tau Ceti | theorem | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 308 | `thm:structure-of-modules-over-pid` | Tau Ceti |  |
 | `TauCeti.AdjointableMap` | Tau Ceti | structure | `TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean`, line 108 | `def:adjointable-operator` | Tau Ceti |  |
 | `TauCeti.AdjointableMap.adjoint_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean`, line 201 | `thm:adjointable-operators` | Tau Ceti |  |
 | `TauCeti.AdjointableMap.coe_multiplierStarAlgEquiv_fst_apply` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Module/Adjointable/Multiplier.lean`, line 233 | `thm:multipliers-module-operators` | Tau Ceti |  |
@@ -18795,6 +19085,8 @@ group.
 | `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 99 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 94 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.IsDiscreteValuationRing.exists_equiv_of_linearEquiv_pi_quotient_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean`, line 262 | `thm:structure-of-modules-over-pid` | Tau Ceti |  |
+| `TauCeti.IsDiscreteValuationRing.finrank_pow_maximalIdeal_smul_top_quotient_smul_top` | Tau Ceti | theorem | `TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean`, line 148 | `thm:structure-of-modules-over-pid` | Tau Ceti |  |
 | `TauCeti.IsEndHomogeneousOn` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 89 | `def:end-homogeneous-set` | Tau Ceti |  |
 | `TauCeti.IsEndHomogeneousOn.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 103 | `prop:end-homogeneous-basic` | Tau Ceti |  |
 | `TauCeti.IsEssential` | Tau Ceti | def | `TauCeti/Order/Essential.lean`, line 38 | `def:goldie-conditions` | Tau Ceti |  |
@@ -18915,6 +19207,7 @@ group.
 | `TauCeti.LieModule.bijective_of_ne_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 96 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.LieModule.finrank_lieModuleHom_self` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 210 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.LinearPMap.mem_resolventSet_of_norm_mul_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean`, line 69 | `prop:partially-defined-resolvent` | Tau Ceti |  |
+| `TauCeti.LocallyFree.not_free_of_not_isPrincipal` | Tau Ceti | theorem | `TauCeti/RingTheory/DedekindDomain/LocallyFree/Basic.lean`, line 301 | `ex:limits-of-the-structure-theory`, `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Regularity.lean`, line 1466 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Resolvent.lean`, line 149 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Harmonic.lean`, line 60 | `lem:poisson-equation-manifold` | Tau Ceti |  |
@@ -18993,6 +19286,8 @@ group.
 | `TauCeti.ModularGroup.modularEquiv` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean`, line 364 | `ex:modular-group-presentation` | Tau Ceti |  |
 | `TauCeti.ModularGroup.psl2zEquivCoprod` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/FreeProduct.lean`, line 69 | `ex:modular-group-presentation` | Tau Ceti |  |
 | `TauCeti.ModularGroup.triangleGroup_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean`, line 246 | `ex:modular-group-presentation` | Tau Ceti |  |
+| `TauCeti.Module.equiv_pi_prod_pi_quotient_span_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Module/DiscreteValuationRing/Basic.lean`, line 39 | `thm:structure-of-modules-over-pid` | Tau Ceti |  |
+| `TauCeti.Module.isTorsion_iff_subsingleton_tensorProduct` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Localization.lean`, line 122 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
 | `TauCeti.MonoidAlgebra.subsingleton_of_infinite_group` | Tau Ceti | theorem | `TauCeti/Algebra/MonoidAlgebra/CosetBasis.lean`, line 217 | `prop:infinite-group-ring` | Tau Ceti |  |
 | `TauCeti.MostowRigidity` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean`, line 72 | `thm:hyperbolic-homotopy-equivalences` | Tau Ceti |  |
 | `TauCeti.Multiquadratic.card_aut_adjoin_sqrt_two_three` | Tau Ceti | theorem | `TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean`, line 91 | `ex:galois-groups` | Tau Ceti |  |
@@ -19020,7 +19315,7 @@ group.
 | `TauCeti.NumberField.SqrtNegFive.classNumber_eq_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 91 | `ex:class-numbers` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.isDedekindDomain` | Tau Ceti | instance | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 84 | `ex:dedekind-domains` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.natCard_classGroup_eq_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 96 | `ex:dedekind-domains` | Tau Ceti |  |
-| `TauCeti.NumberField.SqrtNegFive.not_isPrincipal_span_two_omega_sub_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 107 | `ex:dedekind-domains` | Tau Ceti |  |
+| `TauCeti.NumberField.SqrtNegFive.not_isPrincipal_span_two_omega_sub_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 107 | `ex:dedekind-domains`, `ex:limits-of-the-structure-theory` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.not_uniqueFactorizationMonoid` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 235 | `ex:dedekind-domains` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.two_mul_three_eq` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 197 | `ex:dedekind-domains` | Tau Ceti |  |
 | `TauCeti.NumberField.Units.card_units_of_isTotallyComplex_of_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Quadratic/Units.lean`, line 175 | `thm:units-quadratic-fields` | Tau Ceti |  |
@@ -20136,6 +20431,7 @@ group.
 | `TauCeti.complexDixmierTrace_comp_comm` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 469 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_eq_zero_of_mem_traceClass` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 301 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_of_isPositive` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 220 | `thm:dixmier-trace` | Tau Ceti |  |
+| `TauCeti.constantCompositum` | Tau Ceti | def | `TauCeti/FieldTheory/FunctionField/GeometricDegree.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.contDiffOn_one_of_hasDerivAt_single` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 279 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.contDiff_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 94 | `thm:newtonian-potential` | Tau Ceti |  |
 | `TauCeti.contDiff_newtonianKernel_convolution_of_holderWith` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean`, line 349 | `prop:newtonian-potential-holder` | Tau Ceti |  |
@@ -20185,6 +20481,7 @@ group.
 | `TauCeti.doubleGlueData` | Tau Ceti | def | `TauCeti/Topology/Category/TopCat/GlueData/Double.lean`, line 61 | `ex:smooth-manifolds` | Tau Ceti |  |
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
+| `TauCeti.element_annihilator_flat_baseChange` | Tau Ceti | theorem | `TauCeti/RingTheory/Flat/Annihilator.lean`, line 79 | `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
 | `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
 | `TauCeti.enorm_sub_setAverage_le_of_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 252 | `lem:potential-mean-value` | Tau Ceti |  |
 | `TauCeti.enorm_sub_setAverage_le_of_starConvex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 228 | `lem:potential-mean-value` | Tau Ceti |  |
@@ -20222,6 +20519,7 @@ group.
 | `TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Degree/HairyBall.lean`, line 158 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.exists_convexOn_forall_not_differentiableAt_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 374 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 287 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
+| `TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean`, line 130 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_finset_dirichletDomain_inter_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 141 | `thm:dirichlet-domain-half-planes` | Tau Ceti |  |
 | `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
@@ -20255,6 +20553,7 @@ group.
 | `TauCeti.exists_isStarProjection_norm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Approximate.lean`, line 70 | `lem:almost-projections` | Tau Ceti |  |
 | `TauCeti.exists_jointEigenvector_of_pairwise_commute` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean`, line 100 | `thm:commuting-endomorphisms` | Tau Ceti |  |
 | `TauCeti.exists_le_mul_div_rpow_mul_add_mul_rpow_of_le_mul_add` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/DecayIteration.lean`, line 119 | `lem:decay-iteration` | Tau Ceti |  |
+| `TauCeti.exists_linearIndependent_smul_mem_span` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Localization.lean`, line 207 | `prop:finitely-generated-torsion-free-modules` | Tau Ceti |  |
 | `TauCeti.exists_linearIsometryEquiv_of_inner_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean`, line 165 | `thm:congruent-families` | Tau Ceti |  |
 | `TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 104 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
@@ -20297,7 +20596,10 @@ group.
 | `TauCeti.finite_setOf_dirichletFace_inter_nonempty` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 84 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.finitelyRepresentable_doubleDual` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/LocalReflexivity.lean`, line 396 | `prop:finitely-representable` | Tau Ceti |  |
 | `TauCeti.finitelyRepresentable_iff_banachMazurDist_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FinitelyRepresentable.lean`, line 296 | `def:finitely-representable` | Tau Ceti |  |
+| `TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/DirectSum.lean`, line 84 | `prop:rank-of-submodules-and-quotients` | Tau Ceti |  |
+| `TauCeti.finrank_constantCompositum_eq_finrank_of_linearDisjoint` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/GeometricDegree.lean`, line 464 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.finrank_eq_sum_sq_finrank` | Tau Ceti | theorem | `TauCeti/Algebra/Matrix/Pi.lean`, line 211 | `thm:group-algebra-structure` | Tau Ceti |  |
+| `TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/DirectSum.lean`, line 72 | `prop:rank-of-submodules-and-quotients` | Tau Ceti |  |
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
@@ -20567,6 +20869,8 @@ group.
 | `TauCeti.jacobiChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 50 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_intCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 72 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 117 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.jordanBlock` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 36 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `TauCeti.jordanBlock_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 42 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.kZero_of_isLocalRing` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 298 | `thm:projective-modules-over-local-rings` | Tau Ceti |  |
 | `TauCeti.ker_bianchiMap` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 67 | `def:bianchi-group` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
@@ -20596,7 +20900,9 @@ group.
 | `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_zero_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 320 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_soThreeEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 175 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/ConstantExtension/Basis.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.linearDixmierTrace` | Tau Ceti | def | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 451 | `thm:dixmier-trace` | Tau Ceti |  |
+| `TauCeti.linearIndependent_algebraMap_comp_iff_of_flat` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearIndependent/BaseChange.lean`, line 69 | `thm:rank-and-localisation` | Tau Ceti |  |
 | `TauCeti.locallyFinite_smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 275 | `thm:dirichlet-fundamental-domain`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_newtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean`, line 132 | `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_planarNewtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean`, line 97 | `lem:newtonian-kernel` | Tau Ceti |  |
@@ -20631,6 +20937,7 @@ group.
 | `TauCeti.mem_span_subgroupCharSum_one_iff` | Tau Ceti | theorem | `TauCeti/Algebra/MonoidAlgebra/SubgroupCharSum.lean`, line 161 | `lem:maschke-annihilator` | Tau Ceti |  |
 | `TauCeti.mem_stateSpace_iff_exists_positiveLinearMap` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 198 | `def:state` | Tau Ceti |  |
 | `TauCeti.mem_stateSpace_iff_map_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 413 | `def:state` | Tau Ceti |  |
+| `TauCeti.mem_torsion_int_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Int.lean`, line 125 | `ex:torsion-submodules` | Tau Ceti |  |
 | `TauCeti.mem_unitDiscAut_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean`, line 134 | `thm:disc-automorphisms` | Tau Ceti |  |
 | `TauCeti.mem_unitDiscRotation_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean`, line 226 | `thm:disc-automorphisms` | Tau Ceti |  |
 | `TauCeti.mem_unitsPrincipal_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/PrincipalUnits.lean`, line 124 | `prop:p-adic-unit-groups` | Tau Ceti |  |
@@ -20752,6 +21059,7 @@ group.
 | `TauCeti.powerMean_def` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 85 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_eq_powerMean_iff` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 341 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_le_powerMean` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 331 | `thm:power-means` | Tau Ceti |  |
+| `TauCeti.productMap_bijective_of_constantCompositum_eq_top` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean`, line 71 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicCenter` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 176 | `thm:poincare-disc-discs` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 56 | `def:pseudo-hyperbolic-distance` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr_comm` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 83 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
@@ -20984,9 +21292,10 @@ group.
 | `TensorProduct.mapLCompletion_smul_right` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion.lean`, line 237 | `prop:tensor-operator-rules` | Tau Ceti |  |
 | `TensorProduct.mapLCompletion_tmul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion.lean`, line 209 | `thm:tensor-product-operators` | Tau Ceti |  |
 | `TensorProduct.norm_mapLCompletion` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion.lean`, line 278 | `thm:tensor-product-operators` | Tau Ceti |  |
+| `TensorProduct.piRightHom_bijective_of_finitePresentation` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/TensorProduct/Pi/Basic.lean`, line 264 | `thm:tensor-products-and-products` | Tau Ceti |  |
 | `TensorProduct.projectiveSeminorm_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/TensorProduct/InjectiveSeminorm.lean`, line 309 | `thm:projective-norm` | Tau Ceti |  |
-| `TensorProduct.quotTensorQuotEquivQuotSup` | Tau Ceti | def | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 158 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring` | Tau Ceti |  |
-| `TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 170 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring` | Tau Ceti |  |
+| `TensorProduct.quotTensorQuotEquivQuotSup` | Tau Ceti | def | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 158 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring`, `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
+| `TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`, line 170 | `ex:tensor-products-of-cyclic-groups`, `prop:tensor-product-with-quotient-ring`, `prop:vanishing-of-pure-tensors` | Tau Ceti |  |
 | `TensorProduct.ridIsometryCompletion` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion/Equiv.lean`, line 241 | `prop:tensor-canonical-unitaries` | Tau Ceti |  |
 | `TensorProduct.ridIsometryCompletion_tmul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion/Equiv.lean`, line 246 | `prop:tensor-canonical-unitaries` | Tau Ceti |  |
 | `TestFunction.cutoffCLM` | Tau Ceti | def | `TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean`, line 69 | `thm:decomposition-test-functions` | Tau Ceti |  |
@@ -21350,6 +21659,7 @@ group.
 | `ZFSet.realize_isOrdinalFormula` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 100 | `ex:delta-zero-formulas` | Tau Ceti |  |
 | `ZFSet.realize_isTransitiveFormula` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 91 | `ex:delta-zero-formulas` | Tau Ceti |  |
 | `ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/Data/ZMod/Thue.lean`, line 39 | `lem:thue` | Tau Ceti |  |
+| `ZMod.nonempty_ringEquiv_gcd_lcm` | Tau Ceti | theorem | `TauCeti/Data/ZMod/ChineseRemainder.lean`, line 33 | `ex:computation-of-smith-normal-forms` | Tau Ceti |  |
 | `ZMod.sum_norm_sq_dft` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod.lean`, line 290 | `prop:gauss-sum-rules` | Tau Ceti |  |
 | `ZeroAtInftyContinuousMap.dense_setOf_finite_support` | Tau Ceti | theorem | `TauCeti/Topology/ContinuousMap/ZeroAtInfty/Discrete.lean`, line 485 | `ex:continuous-function-spaces` | Tau Ceti |  |
 | `ZeroAtInftyContinuousMap.dualEquiv` | Tau Ceti | def | `TauCeti/Topology/ContinuousMap/ZeroAtInfty/Dual.lean`, line 264 | `thm:sequence-space-duals` | Tau Ceti |  |

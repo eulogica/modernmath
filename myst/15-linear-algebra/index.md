@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, and tensor, symmetric, exterior, and Clifford algebras."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, and tensor, symmetric, exterior, and Clifford algebras."
 ---
 
 (sec-about-linear-algebra)=
@@ -23,7 +23,9 @@ polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and 
 Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
 and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
 this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
-products of algebras](#sec-tensor-products-of-algebras); [tensor algebras and symmetric
+products of algebras](#sec-tensor-products-of-algebras); [direct limits and products of tensor products and
+the vanishing of tensors](#sec-vanishing-of-tensors); [linearly disjoint submodules and
+fields](#sec-linearly-disjoint-submodules); [tensor algebras and symmetric
 algebras](#sec-tensor-and-symmetric-algebras); [the exterior algebra and its relation with
 determinants](#sec-exterior-algebra); and [the Clifford algebras of quadratic
 forms](#sec-clifford-algebras).

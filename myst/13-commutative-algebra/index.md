@@ -1,5 +1,5 @@
 ---
-description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, Noetherian rings, Dedekind domains, and Hilbert's Nullstellensatz."
+description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, torsion and rank of modules, Noetherian rings, Dedekind domains, modules over principal ideal domains, and Hilbert's Nullstellensatz."
 ---
 
 (sec-about-commutative-algebra)=
@@ -18,11 +18,13 @@ the Chinese remainder theorem, local rings, and localisation](#sec-prime-ideals-
 and [associated prime ideals and primary decomposition](#sec-primary-decomposition). *13Bxx
 Commutative ring extensions* treats [integral elements, integrally closed domains, and the prime
 ideals of integral extensions](#sec-integral-extensions), and [adic completion of rings and modules](#sec-adic-completion). *13Cxx Theory of modules and ideals in commutative rings* treats [Krull dimension and
-the height of prime ideals](#sec-krull-dimension-of-rings), and [faithfully flat
-modules](#sec-faithfully-flat-modules). *13Exx Chain conditions* treats [Noetherian
+the height of prime ideals](#sec-krull-dimension-of-rings), [faithfully flat
+modules](#sec-faithfully-flat-modules), and [torsion and the rank of modules over integral
+domains](#sec-torsion-and-rank-of-modules). *13Exx Chain conditions* treats [Noetherian
 rings, their minimal prime ideals, commutative Artinian rings, and Krull's intersection
 theorem](#sec-commutative-noetherian-rings). *13Fxx Arithmetic rings and polynomial rings* treats
-[discrete valuation rings and Dedekind domains](#sec-dedekind-domains), and [Noether's normalisation
+[discrete valuation rings and Dedekind domains](#sec-dedekind-domains), [modules over principal ideal
+domains, with the Smith normal form](#sec-modules-over-principal-ideal-domains), and [Noether's normalisation
 theorem, Hilbert's Nullstellensatz, and Jacobson rings](#sec-nullstellensatz).
 *13Nxx Differential algebra* treats [derivations and Kähler differentials](#sec-kaehler-differentials).
 
