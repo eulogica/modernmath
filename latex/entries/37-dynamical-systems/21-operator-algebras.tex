@@ -401,6 +401,7 @@ transport cost.
 \end{lemma}
 
 \begin{proof}
+\uses{thm:birkhoff-von-neumann}
 For a bounded $L$-Lipschitz function $f$, a coupling gives 
 \begin{equation*}
 \left|\int f(xu)\,d\mu(x)-\int f(x)\,d\mu(x)\right| \leq L\mathsf{W}_1^d(\mu,(R_u)_*\mu).
@@ -418,8 +419,8 @@ replacement tends to zero. Right translations are isometries, so replacing a
 law within transport distance $\tau$ increases each invariance error by at
 most $2\tau$. Rational weights give equal weights after repetition. The
 coupling polytope for two equal-weight labelled laws is the polytope of
-doubly stochastic matrices. Its extreme points are permutation matrices,
-which proves the last assertion.
+doubly stochastic matrices. Its extreme points are permutation matrices
+(Theorem~\ref{thm:birkhoff-von-neumann}), which proves the last assertion.
 \end{proof}
 
 Amenability is in fact equivalent to finite matching criteria of this kind. The elementary
@@ -805,7 +806,7 @@ of $D$, with the identity on its complement.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:cu-transport, prop:cu-haar-law}
+\uses{lem:cu-transport, prop:cu-haar-law, thm:birkhoff-von-neumann}
 \source{\cite[Theorem 1.13]{KirchbergPhillips2000}}
 We transfer Proposition~\ref{prop:cu-haar-law} twice. First fix a finite
 unitary tuple in a corner $fDf\cong\mathcal{O}_2$. Choose a unital embedding 
@@ -833,7 +834,7 @@ Finally apply Lemma~\ref{lem:cu-transport}: compactly supported laws can be
 approximated in norm transport by equal-weight finite laws. Right
 translations are isometries, so an approximation within $t$ adds at most $2t$
 to every cost. For equal-weight atomic laws, a minimum-cost coupling is a
-permutation coupling by the doubly stochastic matrix theorem. All sampled
+permutation coupling by Theorem~\ref{thm:birkhoff-von-neumann}. All sampled
 unitaries lie in the same finite corner used in the construction. This is
 exactly the assertion of Theorem~\ref{thm:cu-finite-main}.
 \end{proof}
