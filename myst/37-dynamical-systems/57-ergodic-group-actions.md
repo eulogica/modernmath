@@ -22,12 +22,14 @@ countable dense subgroup ({prf:ref}`thm-countable-dense-subgroups-act-ergodicall
 by an element is ergodic if and only if the powers of the element are dense ({prf:ref}`thm-ergodic-translations-of-compact-groups`).
 
 It also contains the definition of ergodic actions of semigroups ({prf:ref}`def-ergodic-action`); criteria for ergodicity
-({prf:ref}`prop-criteria-for-ergodic-actions`); the comparison with ergodic maps ({prf:ref}`thm-ergodic-maps-as-actions`); the ergodicity of
-actions with an ergodic element ({prf:ref}`thm-one-ergodic-element`); the theorem that the invariant functions of an ergodic action are
-constant almost everywhere ({prf:ref}`thm-invariant-functions-of-ergodic-actions`); the comparison of a finite invariant measure with a
-finite ergodic one ({prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` and
-{prf:ref}`cor-ergodic-measures-of-actions-are-singular`); images of ergodic measures ({prf:ref}`prop-factors-of-ergodic-actions` and
-{prf:ref}`prop-ergodicity-and-equivariant-embeddings`); the continuity of the preimages of a set in measure
+({prf:ref}`prop-criteria-for-ergodic-actions`) and the adjunction of an identity element
+({prf:ref}`prop-adjoining-an-identity-to-an-action`); the comparison with ergodic maps ({prf:ref}`thm-ergodic-maps-as-actions`); the
+ergodicity of actions with an ergodic element ({prf:ref}`thm-one-ergodic-element`); the theorem that the invariant functions of an ergodic
+action are constant almost everywhere ({prf:ref}`thm-invariant-functions-of-ergodic-actions`); the comparison of a finite invariant measure
+with a finite ergodic one ({prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` and
+{prf:ref}`cor-ergodic-measures-of-actions-are-singular`); the theorem that the finite ergodic measures are the extreme points of the sets of
+the invariant measures with a given finite total mass ({prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points`); images of ergodic
+measures ({prf:ref}`prop-factors-of-ergodic-actions`); the continuity of the preimages of a set in measure
 ({prf:ref}`lem-continuity-of-preimages-in-measure`) and the sets that are invariant under a dense set of elements
 ({prf:ref}`thm-sets-invariant-under-a-dense-set`); monoids that act minimally on another monoid
 ({prf:ref}`thm-ergodicity-through-a-minimal-action`); elements whose powers are dense ({prf:ref}`thm-elements-with-dense-powers`); the
@@ -86,9 +88,6 @@ that generates $S$ as a semigroup or, if $S$ is a group, as a group.
    is almost invariant under $S$.
 1. Let the action be nonsingular for $\mu$. It is quasi-ergodic if and only if $\mu(A)=0$ or $\mu(X\setminus A)=0$ for every almost
    invariant set $A\in\mathcal{A}$.
-1. Let $S^1=S\cup\{1\}$ be the monoid that arises from $S$ by adjoining an identity element, and let $1$ act on $X$ as the identity map. The
-   action of $S^1$ preserves $\mu$ if and only if the action of $S$ does. The action of $S^1$ is quasi-ergodic, or ergodic, if and only if
-   the action of $S$ is.
 :::
 
 :::{prf:proof}
@@ -104,13 +103,27 @@ $S'$ is a subsemigroup, or a subgroup, that contains $E$, and $S'=S$.
 (3) The condition is necessary. Conversely let $A\in\mathcal{A}_\mu$ be almost invariant. There is $A'\in\mathcal{A}$ that is equal to $A$
 almost everywhere ({prf:ref}`prop-negligible-sets`(5)). For $s\in S$ we have $s^{-1}(A')=s^{-1}(A)=A=A'$ almost everywhere. So $A'$ is
 almost invariant, and if $A'$ is null or conull, then so is $A$.
-
-(4) The identity map preserves $\mu$, and the preimage of a set under it is the set itself. So the element $1$ adds no condition to the ones
-in {prf:ref}`def-ergodic-action`.
 :::
 
-By (4), a statement on monoids can be applied to semigroups, and by (3) and {prf:ref}`prop-almost-stabiliser` an invariant measure of a
-group $G$ is ergodic if and only if every set in $\mathcal{A}$ whose almost stabiliser is $G$ is null or conull.
+By (3) and {prf:ref}`prop-almost-stabiliser` an invariant measure of a group $G$ is ergodic if and only if every set in $\mathcal{A}$ whose
+almost stabiliser is $G$ is null or conull.
+
+A semigroup without an identity element can be replaced by a monoid.
+
+:::{prf:proposition} Adjoining an identity element
+:label: prop-adjoining-an-identity-to-an-action
+
+Let a semigroup $S$ act on a measure space $(X,\mathcal{A},\mu)$ by measurable maps. Let $S^1=S\cup\{1\}$ be the monoid that arises from $S$
+by adjoining an identity element, and let $1$ act on $X$ as the identity map. The action of $S^1$ preserves $\mu$ if and only if the action
+of $S$ does, and it is ergodic for $\mu$ if and only if the action of $S$ is.
+:::
+
+:::{prf:proof}
+The identity map preserves $\mu$ ({prf:ref}`prop-rules-for-measure-preserving-maps`(1)), and the preimage of a set under it is the set
+itself. So the element $1$ adds no condition to the ones in {prf:ref}`def-ergodic-action`.
+:::
+
+By the same argument the action of $S^1$ is quasi-ergodic if and only if the action of $S$ is.
 
 :::{prf:theorem} Ergodic maps as actions of the natural numbers
 :label: thm-ergodic-maps-as-actions
@@ -233,6 +246,37 @@ because $\nu_a(A)\leq\nu(A)$ for every measurable set $A$ ({prf:ref}`prop-absolu
 {prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` there are $a,b\in[0,\infty)$ with $\nu_a=a\mu$ and $\nu_a=b\nu$. Since
 $\nu_a\neq0$, both numbers are positive, and $\nu=\frac ab\mu$. If $\mu(X)=\nu(X)=1$, then $\frac ab=1$.
 :::
+
+The ergodic measures can also be found from the set of all invariant measures alone.
+
+:::{prf:theorem} Ergodic measures of an action are the extreme points
+:label: thm-ergodic-measures-of-actions-are-extreme-points
+
+Let a semigroup $S$ act on a measurable space $X$ by measurable maps, and let $\mu$ be a finite measure on $X$ that is invariant under $S$.
+The measures $\nu$ on $X$ that are invariant under $S$ and satisfy $\nu(X)=\mu(X)$ form a convex set $K$, and $\mu$ is ergodic for $S$ if
+and only if $\mu$ is an extreme point of $K$.
+:::
+
+:::{prf:proof}
+The set $K$ is convex by {prf:ref}`prop-rules-for-measure-preserving-maps`(6). Let $\mu$ be ergodic, and let $\mu=t\nu_1+(1-t)\nu_2$ with
+$\nu_1,\nu_2\in K$ and $0<t<1$. A null set of $\mu$ is a null set of $\nu_1$ and of $\nu_2$. So $\nu_1=\mu$ and $\nu_2=\mu$ by
+{prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions`, and $\mu$ is an extreme point.
+
+Let $\mu$ not be ergodic. By {prf:ref}`prop-criteria-for-ergodic-actions`(3) there is an almost invariant measurable set $A$ with $\mu(A)>0$
+and $\mu(X\setminus A)>0$. For $s\in S$ and a measurable set $B\subseteq X$ we have
+
+$$
+\mu(A\cap s^{-1}(B))=\mu(s^{-1}(A)\cap s^{-1}(B))=\mu(s^{-1}(A\cap B))=\mu(A\cap B) .
+$$
+
+So the measure $\nu_1$ with $\nu_1(B)=\frac{\mu(X)}{\mu(A)}\,\mu(A\cap B)$ belongs to $K$. The set $X\setminus A$ is almost invariant as
+well, and so the measure $\nu_2$ with $\nu_2(B)=\frac{\mu(X)}{\mu(X\setminus A)}\,\mu(B\setminus A)$ belongs to $K$. We have
+$\mu=\frac{\mu(A)}{\mu(X)}\nu_1+\frac{\mu(X\setminus A)}{\mu(X)}\nu_2$, and $\nu_1\neq\nu_2$, because $\nu_1(X\setminus A)=0$ and
+$\nu_2(X\setminus A)=\mu(X)>0$. So $\mu$ is not an extreme point.
+:::
+
+In particular an invariant probability measure is ergodic if and only if it is an extreme point of the set of all invariant probability
+measures.
 
 (sec-ega-almost-invariant)=
 ## Invariant versions of almost invariant functions
@@ -370,53 +414,46 @@ In (1) we have $Sa=\{a\}$ and $Sb=\{b\}$, and these sets are disjoint.
 (sec-ega-images)=
 ## Images of ergodic measures
 
-Ergodicity passes to images under maps that commute with the actions, even if they do so only up to null sets.
+Ergodicity passes to images under maps that commute with the actions, even if they do so only up to null sets. For an embedding the converse
+holds, so that an invariant measure can be studied on whichever of the two spaces is more convenient.
 
 :::{prf:proposition} Images of ergodic measures of actions
 :label: prop-factors-of-ergodic-actions
 
-Let a semigroup $S$ act on two measurable spaces $X$ and $Y$ by measurable maps, let $\mu$ be a measure on $X$, and let
-$\varphi\colon X\to Y$ be a measurable map such that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$. If $\mu$ is
-invariant under $S$, then so is $\varphi_{*}\mu$. If $\mu$ is ergodic for $S$, then so is $\varphi_{*}\mu$.
+Let a semigroup $S$ act on two measurable spaces $(X,\mathcal{A})$ and $(Y,\mathcal{B})$ by measurable maps, let $\mu$ be a measure on
+$\mathcal{A}$, and let $\varphi\colon X\to Y$ be a measurable map.
+
+1. Suppose that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$. If $\mu$ is invariant under $S$, then so is
+   $\varphi_{*}\mu$. If $\mu$ is ergodic for $S$, then so is $\varphi_{*}\mu$.
+1. Suppose that $\varphi(sx)=s\varphi(x)$ for all $s\in S$ and $x\in X$, that $\varphi$ is injective, and that $\varphi(A)\in\mathcal{B}$
+   for every $A\in\mathcal{A}$. Then $\varphi_{*}\mu$ is invariant under $S$ if and only if $\mu$ is, and $\varphi_{*}\mu$ is ergodic for
+   $S$ if and only if $\mu$ is.
 :::
 
 :::{prf:proof}
-The first statement is {prf:ref}`prop-images-of-invariant-measures` for the maps $x\mapsto sx$ and $y\mapsto sy$. Let $\mu$ be ergodic, and
-let $B\subseteq Y$ be a measurable set that is almost invariant for $\varphi_{*}\mu$. For $s\in S$ the set $s^{-1}(\varphi^{-1}(B))$
-consists of the points $x$ with $\varphi(sx)\in B$, and so it is equal almost everywhere to $\varphi^{-1}(s^{-1}(B))$. This set is equal
-almost everywhere to $\varphi^{-1}(B)$ by {prf:ref}`prop-measures-of-preimages`(3). So $\varphi^{-1}(B)$ is almost invariant, and
-$\varphi^{-1}(B)$ or $\varphi^{-1}(Y\setminus B)$ is a null set of $\mu$. Hence $B$ or $Y\setminus B$ is a null set of $\varphi_{*}\mu$, and
-the claim follows from {prf:ref}`prop-criteria-for-ergodic-actions`(3).
-:::
+(1) The first statement is {prf:ref}`prop-images-of-invariant-measures` for the maps $x\mapsto sx$ and $y\mapsto sy$. Let $\mu$ be ergodic,
+and let $B\in\mathcal{B}$ be a set that is almost invariant for $\varphi_{*}\mu$. For $s\in S$ the set $s^{-1}(\varphi^{-1}(B))$ consists of
+the points $x$ with $\varphi(sx)\in B$, and so it is equal almost everywhere to $\varphi^{-1}(s^{-1}(B))$. This set is equal almost
+everywhere to $\varphi^{-1}(B)$ by {prf:ref}`prop-measures-of-preimages`(3). So $\varphi^{-1}(B)$ is almost invariant, and $\varphi^{-1}(B)$
+or $\varphi^{-1}(Y\setminus B)$ is a null set of $\mu$. Hence $B$ or $Y\setminus B$ is a null set of $\varphi_{*}\mu$, and the claim follows
+from {prf:ref}`prop-criteria-for-ergodic-actions`(3).
 
-For an embedding the converse holds, so that an invariant measure can be studied on whichever of the two spaces is more convenient.
+(2) By (1) the conditions on $\mu$ are sufficient. Let $A\in\mathcal{A}$ and $s\in S$. Since $\varphi$ is injective,
+$A=\varphi^{-1}(\varphi(A))$, and $s^{-1}(A)=\varphi^{-1}(s^{-1}(\varphi(A)))$, because $sx\in A$ if and only if
+$s\varphi(x)=\varphi(sx)\in\varphi(A)$. If $\varphi_{*}\mu$ is invariant, then
+$\mu(s^{-1}(A))=\varphi_{*}\mu(s^{-1}(\varphi(A)))=\varphi_{*}\mu(\varphi(A))=\mu(A)$, and so $\mu$ is invariant.
 
-:::{prf:proposition} Ergodicity and equivariant embeddings
-:label: prop-ergodicity-and-equivariant-embeddings
-
-Let a semigroup $S$ act on two measurable spaces $(X,\mathcal{A})$ and $(Y,\mathcal{B})$ by measurable maps. Let $\varphi\colon X\to Y$ be
-an injective measurable map such that $\varphi(A)\in\mathcal{B}$ for every $A\in\mathcal{A}$ and $\varphi(sx)=s\varphi(x)$ for all $s\in S$
-and $x\in X$, and let $\mu$ be a measure on $\mathcal{A}$.
-
-1. The measure $\varphi_{*}\mu$ is invariant under $S$ if and only if $\mu$ is.
-1. The measure $\varphi_{*}\mu$ is ergodic for $S$ if and only if $\mu$ is.
-:::
-
-:::{prf:proof}
-By {prf:ref}`prop-factors-of-ergodic-actions` the conditions on $\mu$ are sufficient. Let $A\in\mathcal{A}$ and $s\in S$. Since $\varphi$ is
-injective, $A=\varphi^{-1}(\varphi(A))$, and $s^{-1}(A)=\varphi^{-1}(s^{-1}(\varphi(A)))$, because $sx\in A$ means that
-$s\varphi(x)=\varphi(sx)\in\varphi(A)$.
-
-(1) If $\varphi_{*}\mu$ is invariant, then $\mu(s^{-1}(A))=\varphi_{*}\mu(s^{-1}(\varphi(A)))=\varphi_{*}\mu(\varphi(A))=\mu(A)$.
-
-(2) Let $\varphi_{*}\mu$ be ergodic, and let $A\in\mathcal{A}$ be almost invariant. The preimage under $\varphi$ of the set
+Let $\varphi_{*}\mu$ be ergodic, and let $A\in\mathcal{A}$ be almost invariant. The preimage under $\varphi$ of the set
 $s^{-1}(\varphi(A))\mathbin{\triangle}\varphi(A)$ is $s^{-1}(A)\mathbin{\triangle}A$, a null set of $\mu$. So $\varphi(A)$ is almost
 invariant for $\varphi_{*}\mu$. Hence $\mu(A)=\varphi_{*}\mu(\varphi(A))=0$ or $\mu(X\setminus A)=\varphi_{*}\mu(Y\setminus\varphi(A))=0$,
 and $\mu$ is ergodic by {prf:ref}`prop-criteria-for-ergodic-actions`(3).
 :::
 
-By the Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin`), an injective measurable map between standard Borel spaces has the property that
-is required here.
+In (2) it is enough that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$. The equation for $s^{-1}(A)$ in the proof
+then holds almost everywhere.
+
+By the Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin`), an injective measurable map between standard Borel spaces takes measurable sets
+to measurable sets, as (2) requires.
 
 (sec-ega-transitive)=
 ## Transitive actions
@@ -465,7 +502,7 @@ measurable. So the claim is {prf:ref}`thm-transitive-actions-are-ergodic` with $
 (2) The inverse measure $\check\mu(A)=\mu(A^{-1})$ is the image of $\mu$ under the measurable map $\iota(x)=x^{-1}$, and $\mu$ is the image
 of $\check\mu$. So $\check\mu$ is s-finite ({prf:ref}`prop-s-finite-measures`(2)), and it is left invariant by
 {prf:ref}`prop-rules-for-measurable-groups`(2), applied to $\check\mu$. By (1) the left translations are ergodic for $\check\mu$. Since
-$\iota(gx)=x^{-1}g^{-1}=\iota(x)g^{-1}$, the claim follows from {prf:ref}`prop-factors-of-ergodic-actions`.
+$\iota(gx)=x^{-1}g^{-1}=\iota(x)g^{-1}$, the claim follows from {prf:ref}`prop-factors-of-ergodic-actions`(1).
 :::
 
 (sec-ega-dense)=
@@ -800,8 +837,9 @@ set up to a null set follow `OfMinimal.lean`, and the proof of {prf:ref}`lem-con
 `ContinuousPreimage.lean`. In Tau Ceti the files are `DenseSubgroup.lean`, `Factor.lean`, `Map.lean`, `TimeMap.lean`, and `WithOne.lean` of
 the directory `TauCeti/Dynamics/Ergodic/Action`, the file `TauCeti/Dynamics/Ergodic/AddCircleAdd.lean` for the translations of the circle,
 and `AEStabilizer.lean`, `CountableAction.lean`, and `ErgodicExtreme.lean` of the directory `TauCeti/MeasureTheory/Group` (all by the Tau
-Ceti contributors). The proof of {prf:ref}`thm-translations-of-locally-compact-groups`, by the uniqueness of Haar measure, follows
-`DenseSubgroup.lean`. Mathlib defines ergodicity for a set that acts on the space, without a multiplication, and Tau Ceti uses this
-definition. In both libraries the theorems on continuous actions do not need the Hausdorff property. Of the theorems on almost invariant
-functions, Tau Ceti has the case of measurable sets and countable groups, and of the theorem on transitive actions, Mathlib has the case of
-the translations of a group. That two ergodic measures of an action are proportional or mutually singular is not in these files.
+Ceti contributors). The proof of {prf:ref}`thm-translations-of-locally-compact-groups` applies the uniqueness of Haar measure to the
+restriction of the measure to an almost invariant set, as `DenseSubgroup.lean` does. Mathlib defines ergodicity for a set that acts on the
+space, without a multiplication, and Tau Ceti uses this definition. In both libraries the theorems on continuous actions do not need the
+Hausdorff property. Of the theorems on almost invariant functions, Tau Ceti has the case of measurable sets and countable groups, and of the
+theorem on transitive actions, Mathlib has the case of the translations of a group. That two ergodic measures of an action are proportional
+or mutually singular is not in these files.

@@ -18,9 +18,10 @@ It also contains the $\sigma$-algebra of the almost invariant sets ({prf:ref}`de
 ({prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`), the comparison with the invariant sets
 ({prf:ref}`prop-almost-invariant-and-invariant-sigma-algebras`), and the functions that are measurable for it
 ({prf:ref}`thm-functions-measurable-for-almost-invariant-sets`); preimages and products of almost invariant sets
-({prf:ref}`prop-preimages-of-almost-invariant-sets` and {prf:ref}`prop-almost-invariant-sets-in-products`); the component measures
-({prf:ref}`def-component-measures`), their laws ({prf:ref}`thm-laws-of-the-component-measures`), and the component measures of an ergodic
-measure ({prf:ref}`thm-component-measures-of-an-ergodic-measure`); the invariant sets of random products
+({prf:ref}`prop-preimages-of-almost-invariant-sets`); the component measures ({prf:ref}`def-component-measures`), their laws
+({prf:ref}`thm-laws-of-the-component-measures`), and the component measures of an ergodic measure
+({prf:ref}`thm-component-measures-of-an-ergodic-measure`); the theorem that an ergodic probability measure is not a mixture of other
+invariant ones ({prf:ref}`thm-ergodic-measures-are-not-mixtures`); the invariant sets of random products
 ({prf:ref}`thm-invariant-sets-of-random-products`); and examples, among them an action of a group for which there is no such decomposition
 ({prf:ref}`ex-ergodic-components`).
 
@@ -134,33 +135,28 @@ is measurable for $\mathcal{I}_S(\mu)$, and it is strongly measurable for $\math
 {prf:ref}`thm-strongly-measurable-separable-range`(1), because $g(X)$ is separable.
 :::
 
-:::{prf:proposition} Preimages of almost invariant sets
+:::{prf:proposition} Preimages and products of almost invariant sets
 :label: prop-preimages-of-almost-invariant-sets
 
 Let a semigroup $S$ act on two measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ by measurable maps, and let
-$\varphi\colon X\to Y$ be a quasi-measure-preserving map such that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$.
-Then $\varphi^{-1}(B)\in\mathcal{I}_S(\mu)$ for every $B\in\mathcal{I}_S(\nu)$.
+$A\in\mathcal{I}_S(\mu)$ and $B\in\mathcal{I}_S(\nu)$.
+
+1. Let $\varphi\colon X\to Y$ be a quasi-measure-preserving map such that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every
+   $x\in X$. Then $\varphi^{-1}(B)\in\mathcal{I}_S(\mu)$.
+1. Let $\nu$ be s-finite, and let $S$ act on $X\times Y$ by $s(x,y)=(sx,sy)$. Then the sets $A\times Y$, $X\times B$, and $A\times B$ are in
+   $\mathcal{I}_S(\mu\otimes\nu)$.
 :::
 
 :::{prf:proof}
-Let $s\in S$. The set $s^{-1}(\varphi^{-1}(B))$ consists of the points $x$ with $\varphi(sx)\in B$, and so it is equal almost everywhere to
-$\varphi^{-1}(s^{-1}(B))$. The set $s^{-1}(B)\mathbin{\triangle}B$ is a null set of $\nu$, and its preimage
+(1) Let $s\in S$. The set $s^{-1}(\varphi^{-1}(B))$ consists of the points $x$ with $\varphi(sx)\in B$, and so it is equal almost everywhere
+to $\varphi^{-1}(s^{-1}(B))$. The set $s^{-1}(B)\mathbin{\triangle}B$ is a null set of $\nu$, and its preimage
 $\varphi^{-1}(s^{-1}(B))\mathbin{\triangle}\varphi^{-1}(B)$ is a null set of $\mu$. So $s^{-1}(\varphi^{-1}(B))=\varphi^{-1}(B)$ almost
 everywhere.
-:::
 
-:::{prf:proposition} Almost invariant sets in products
-:label: prop-almost-invariant-sets-in-products
-
-Let a semigroup $S$ act on two measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ by measurable maps, let $\nu$ be s-finite, and
-let $S$ act on $X\times Y$ by $s(x,y)=(sx,sy)$. If $A\in\mathcal{I}_S(\mu)$ and $B\in\mathcal{I}_S(\nu)$, then the sets $A\times Y$,
-$X\times B$, and $A\times B$ are in $\mathcal{I}_S(\mu\otimes\nu)$.
-:::
-
-:::{prf:proof}
-If $\mu(N)=0$, then $(\mu\otimes\nu)(N\times Y)=\int_N\nu(Y)\,d\mu=0$, and if $\nu(N)=0$, then
+(2) If $\mu(N)=0$, then $(\mu\otimes\nu)(N\times Y)=\int_N\nu(Y)\,d\mu=0$, and if $\nu(N)=0$, then
 $(\mu\otimes\nu)(X\times N)=\int\nu(N)\,d\mu=0$. So the two projections are quasi-measure-preserving. They commute with the action, and so
-$A\times Y$ and $X\times B$ are almost invariant by {prf:ref}`prop-preimages-of-almost-invariant-sets`. Their intersection is $A\times B$.
+$A\times Y$ and $X\times B$ are almost invariant by (1). Their intersection is $A\times B$, and $\mathcal{I}_S(\mu\otimes\nu)$ is a
+$\sigma$-algebra ({prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`(1)).
 :::
 
 A product can have many more almost invariant sets. Let the group with two elements act on $\{0,1\}$, with the uniform measure, by
@@ -261,6 +257,32 @@ expectation of $1_B$ given $\mathcal{I}_S(\mu)$. The claim follows from {prf:ref
 Conversely, an invariant probability measure $\mu$ with $\mu_x=\mu$ for almost every $x$ is ergodic, because then $\mu(A)=\mu_x(A)=1_A(x)$
 for every $A\in\mathcal{I}_S(\mu)$ and almost every $x$. In these statements $S$ need not be countable.
 
+An ergodic probability measure is an extreme point of the set of the invariant ones
+({prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points`), and so it is not a proper convex combination of two others. It is not a
+mixture of infinitely many others either.
+
+:::{prf:theorem} Ergodic measures are not mixtures of other invariant measures
+:label: thm-ergodic-measures-are-not-mixtures
+
+Let a semigroup $S$ act on a countably generated measurable space $X$ by measurable maps, and let $\mu$ be a probability measure on $X$ that
+is ergodic for $S$. Let $(Z,\pi)$ be a probability space, and let $\kappa\colon Z\to\mathcal{P}(X)$ be a measurable map such that
+$\mu=\int\kappa(z)\,d\pi(z)$ and such that $\kappa(z)$ is invariant under $S$ for almost every $z\in Z$. Then $\kappa(z)=\mu$ for almost
+every $z\in Z$.
+:::
+
+:::{prf:proof}
+Let $D\subseteq Z$ be measurable, and let $\nu_D(A)=\int_D\kappa(z)(A)\,d\pi(z)$ for every measurable set $A\subseteq X$. By
+{prf:ref}`thm-integrals-of-families-of-measures`(1), for the restriction of $\pi$ to $D$, this defines a measure $\nu_D$ on $X$. We have
+$\nu_D(A)\leq\mu(A)$ and $\nu_D(X)=\pi(D)$. For $s\in S$ we have $\kappa(z)(s^{-1}(A))=\kappa(z)(A)$ for almost every $z$, and so $\nu_D$ is
+invariant under $S$. By {prf:ref}`thm-absolutely-continuous-invariant-measures-of-actions` it is a multiple of $\mu$, and hence
+$\nu_D=\pi(D)\mu$. So $\int_D\kappa(z)(A)\,d\pi(z)=\int_D\mu(A)\,d\pi(z)$ for every measurable set $D\subseteq Z$, and $\kappa(z)(A)=\mu(A)$
+for almost every $z$ ({prf:ref}`prop-rules-for-integrable-functions`(5)).
+
+The $\sigma$-algebra of $X$ is generated by countably many sets. Their finite intersections, together with $X$, form a countable
+$\pi$-system $\mathcal{C}$ that generates it. For almost every $z$ we have $\kappa(z)(A)=\mu(A)$ for every $A\in\mathcal{C}$, and then
+$\kappa(z)=\mu$ by {prf:ref}`thm-uniqueness-of-measures`.
+:::
+
 (sec-eca-random-products)=
 ## Random products
 
@@ -287,36 +309,23 @@ $$
 :::
 
 :::{prf:proof}
-Let $n\geq0$. For a word $w=(w_0,\dots,w_{n-1})\in S^n$ let $p(w)=\prod_{k<n}p(\{w_k\})$, let $wx=w_{n-1}\cdots w_1w_0x$ for $x\in X$, with
-$wx=x$ if $n=0$, and let $\Omega_w=\{\omega\in\Omega:\omega_k=w_k\text{ for }k<n\}$. The map $T$ is measurable, because on each of the
-countably many measurable sets $\Omega_{(s)}\times X$ with $s\in S$ its components are the measurable maps
-$(\omega,x)\mapsto(\omega_1,\omega_2,\dots)$ and $(\omega,x)\mapsto sx$ ({prf:ref}`prop-maps-into-products`). If we identify $\Omega$ with
+(1) The map $\omega\mapsto(\omega_1,\omega_2,\dots)$ takes $P$ to $P$ by {prf:ref}`prop-rules-for-infinite-products`(2). The map
+$(\omega,x)\mapsto\omega_0x$ is measurable, because $S$ is countable ({prf:ref}`prop-maps-into-products`(4)), and for every
+$\omega\in\Omega$ the map $x\mapsto\omega_0x$ preserves $\mu$. So $T$ preserves $P\otimes\mu$ by {prf:ref}`prop-skew-products`.
+
+(2) *Notation.* Let $n\geq0$. For a word $w=(w_0,\dots,w_{n-1})\in S^n$ let $p(w)=\prod_{k<n}p(\{w_k\})$, let $wx=w_{n-1}\cdots w_1w_0x$ for
+$x\in X$, with $wx=x$ if $n=0$, and let $\Omega_w=\{\omega\in\Omega:\omega_k=w_k\text{ for }k<n\}$. If we identify $\Omega$ with
 $S^n\times\Omega$ by $\omega\mapsto\big((\omega_0,\dots,\omega_{n-1}),(\omega_n,\omega_{n+1},\dots)\big)$, then $P$ becomes a product
 measure, by {prf:ref}`prop-rules-for-infinite-products`(4), whose value on $\{w\}\times C$ is $p(w)P(C)$. On $\Omega_w\times X$ we have
-$T^n(\omega,x)=\big((\omega_n,\omega_{n+1},\dots),wx\big)$. So Tonelli's theorem ({prf:ref}`thm-tonelli`) gives the formula
+$T^n(\omega,x)=\big((\omega_n,\omega_{n+1},\dots),wx\big)$.
 
-$$
-\int_{\Omega_w\times B}F\circ T^n\,d(P\otimes\mu)=p(w)\int_B\int F(\omega,wx)\,dP(\omega)\,d\mu(x)
-$$
+*The condition is sufficient.* Let $A\in\mathcal{I}_S(\mu)$. The set $T^{-1}(\Omega\times A)$ is the union of the sets
+$\Omega_{(s)}\times s^{-1}(A)$ with $s\in S$, and so it is equal to $\Omega\times A$ almost everywhere. If $D=\Omega\times A$ almost
+everywhere, then $T^{-1}(D)=T^{-1}(\Omega\times A)=\Omega\times A=D$ almost everywhere ({prf:ref}`prop-nonsingular-maps`(2)).
 
-for every $B\in\mathcal{A}$ and every measurable function $F\colon\Omega\times X\to[0,\infty]$. We call it the formula for the word $w$.
-
-(1) We take $B=X$ in the formulas for the words $w=(s)$ of length $1$ and form the sum over all $s\in S$. Since $x\mapsto sx$ preserves
-$\mu$, this gives
-
-$$
-\int F\circ T\,d(P\otimes\mu)=\sum_{s\in S}p(\{s\})\int\int F(\omega,sx)\,d\mu(x)\,dP(\omega)=\int F\,d(P\otimes\mu) .
-$$
-
-So $T$ preserves $P\otimes\mu$ ({prf:ref}`prop-invariant-measures-and-integrals`(1)).
-
-(2) Let $A\in\mathcal{I}_S(\mu)$. The set $T^{-1}(\Omega\times A)$ is the union of the sets $\Omega_{(s)}\times s^{-1}(A)$ with $s\in S$,
-and so it is equal to $\Omega\times A$ almost everywhere. If $D=\Omega\times A$ almost everywhere, then
-$T^{-1}(D)=T^{-1}(\Omega\times A)=\Omega\times A=D$ almost everywhere ({prf:ref}`prop-nonsingular-maps`(2)).
-
-Conversely, let $T^{-1}(D)=D$ almost everywhere. By {prf:ref}`thm-almost-invariant-sets` we may assume that $T^{-1}(D)=D$. Then
-$1_D\circ T^n=1_D$ for every $n$. The function $h(x)=P(\{\omega\in\Omega:(\omega,x)\in D\})$ is measurable
-({prf:ref}`lem-measures-of-sections`), and $0\leq h\leq1$. The formula for the word $w$ with $F=1_D$ gives
+*The condition is necessary.* Let $T^{-1}(D)=D$ almost everywhere. By {prf:ref}`thm-almost-invariant-sets` we may assume that $T^{-1}(D)=D$.
+Then $1_D\circ T^n=1_D$ for every $n$. The function $h(x)=P(\{\omega\in\Omega:(\omega,x)\in D\})$ is measurable
+({prf:ref}`lem-measures-of-sections`), and $0\leq h\leq1$. Since $1_D=1_D\circ T^n$, Tonelli's theorem ({prf:ref}`thm-tonelli`) gives
 
 $$
 (P\otimes\mu)\big(D\cap(\Omega_w\times B)\big)=p(w)\int_Bh(wx)\,d\mu(x)
@@ -409,7 +418,7 @@ $S$ and ergodic for $S$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-criteria-for-ergodic-actions`(4) and {prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`(4) we may adjoin an
+By {prf:ref}`prop-adjoining-an-identity-to-an-action` and {prf:ref}`prop-rules-for-the-almost-invariant-sigma-algebra`(4) we may adjoin an
 identity element to $S$. So $S$ is not empty, and there is a probability measure $p$ on $S$ with $p(\{s\})>0$ for every $s\in S$. Let
 $\Omega$ and $P$ be as in {prf:ref}`thm-random-ergodic-theorem`. The $\sigma$-algebra of $X$ is generated by countably many sets
 ({prf:ref}`prop-countably-generated`(3)). Their finite intersections, together with $X$, form a countable $\pi$-system $\mathcal{C}$ that
@@ -651,10 +660,10 @@ Theorem 3, p. 258 of {cite}`Kakutani1951`).
 
 In 1954 Ryll-Nardzewski gave a short proof for maps that need not be bijective. The paper shows that a measurable function on the product
 space that is almost invariant under the map of this space depends only on the point of the original space, up to a null set, and is almost
-invariant under almost every map of the family. Hence the limit of the averages of an integrable function does not depend on the parameters
-(pp. 298–301 of {cite}`RyllNardzewski1954`). This is the general form of {prf:ref}`thm-invariant-sets-of-random-products`.
-{prf:ref}`thm-random-ergodic-theorem` treats countably many maps, writes the limit as a conditional expectation, and admits functions with
-values in a Banach space.
+invariant under almost every map of the family. Hence the limit of the averages of an integrable function does not depend on the parameters,
+and the family is ergodic if and only if the map of the product space is (pp. 298–301 of {cite}`RyllNardzewski1954`). For countably many
+maps these are the main parts of {prf:ref}`thm-invariant-sets-of-random-products`. {prf:ref}`thm-random-ergodic-theorem` treats countably
+many maps, writes the limit as a conditional expectation, and admits functions with values in a Banach space.
 
 For groups that are not locally compact the invariant sets can be too few. Bufetov reports an example of Kolmogorov, with a reference to a
 paper of Fomin of 1950: the group of all permutations of the integers acts on the sequences of zeros and ones that are indexed by the
@@ -673,7 +682,6 @@ the component measures are defined for finite measures. They are the values of t
 `TauCeti/Probability/Kernel/ConditionalExpectation.lean`. That an almost invariant set is equal almost everywhere to an invariant one is
 proved for countable groups in `TauCeti/MeasureTheory/Group/CountableAction.lean`. The invariant sets of random products, the random ergodic
 theorem, the ergodicity of the component measures of an action, the uniqueness of the decomposition, and the theorem on Polish groups are
-not in these files. Two cases are formalised: for a single map the ergodicity of the components is proved in
-`TauCeti/Probability/Ergodic/Decomposition.lean`, and that an ergodic measure is not a mixture of other invariant measures is proved in
-`TauCeti/MeasureTheory/Group/ErgodicExtreme.lean`. A theorem of `TauCeti/Probability/Ergodic/Bernoulli/Action.lean` contains the ergodicity
-of the product measures in {prf:ref}`ex-ergodic-components`(4).
+not in these files; for a single map the ergodicity of the components is proved in `TauCeti/Probability/Ergodic/Decomposition.lean`. That an
+ergodic measure is not a mixture of other invariant measures is proved in `TauCeti/MeasureTheory/Group/ErgodicExtreme.lean`. A theorem of
+`TauCeti/Probability/Ergodic/Bernoulli/Action.lean` contains the ergodicity of the product measures in {prf:ref}`ex-ergodic-components`(4).
