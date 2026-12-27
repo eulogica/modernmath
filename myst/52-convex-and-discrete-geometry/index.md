@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, and Jensen's inequality."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -9,16 +9,45 @@ This area of [ModernMath](#sec-modernmath) is the area 52-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with W.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area with
+its sub-areas and subjects.
+
+*52Axx General convexity* treats [convex sets, convex hulls, and convex combinations](#sec-convex-sets), [Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly), and [convex functions with Jensen's inequality](#sec-convex-functions). The extreme points of compact convex sets in topological
+vector spaces are on [](#sec-extreme-points).
+
+**Conventions.** Semirings and semimodules are those of {prf:ref}`def-semiring`
+and {prf:ref}`def-semimodule`, and a semimodule is a left semimodule. The product of a scalar $a$ and
+an element $x$ of a semimodule is written $a\cdot x$. The semimodules over a field are its vector
+spaces, because $(-1)\cdot x$ is an additive inverse of $x$. A semiring with a partial order is a
+semiring together with any partial order on it, which need not be compatible with the operations.
+An ordered field is that of {prf:ref}`def-ordered-field`, and its order is total.
+Ordered vector spaces over an ordered field are those of {prf:ref}`def-ordered-vector-space`,
+and their order need not be total. The dimension of a vector
+space is that of {prf:ref}`def-dimension`. The convex hull of a set $s$ is written
+$\operatorname{conv}_K(s)$.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% history
+
+Minkowski studied convex bodies in his book on the geometry of numbers of 1896
+(Section 52, pp. 200–201 of {cite}`Minkowski1896`), and Jensen introduced convex functions in 1905
+(Preface of {cite}`Krantz2015`). In 1907 Carathéodory determined the smallest convex body that contains a certain
+curve, with a bound for the number of points in the convex combinations (pp. 109–110 of {cite}`Caratheodory1907b`).
+In 1921 Radon published the first proof of a theorem on common points of convex sets that Helly had found
+before the First World War {cite:p}`Radon1921`, and Helly published his own proof in 1923 {cite:p}`Helly1923`.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**52Axx**](https://modernmath.com/msc/52Axx/) General convexity: [`Mathlib/Analysis/Convex`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Convex)
   * [**52A01**](https://modernmath.com/msc/52A01/) Axiomatic and generalized convexity: [`Mathlib/Geometry/Convex`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Geometry/Convex)
@@ -34,10 +63,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
   * [**52C07**](https://modernmath.com/msc/52C07/) Lattices and convex bodies in $n$ dimensions (aspects of discrete geometry): [`Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean)
   * [**52C22**](https://modernmath.com/msc/52C22/) Tilings in $n$ dimensions (aspects of discrete geometry): [`Mathlib/Combinatorics/Tiling`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Combinatorics/Tiling)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

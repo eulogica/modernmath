@@ -1,24 +1,70 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, functions of bounded variation, derivatives almost everywhere, integrals over intervals, improper integrals, the inverse and implicit function theorems, the change of variables in integrals, the divergence theorem on boxes, and integrals along curves."
 ---
 
 (sec-about-real-functions)=
 # Real functions
 
 This area of [ModernMath](#sec-modernmath) is the area 26-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Functions of one variable,
+[the topology of the real line](#sec-topology-of-the-line), with the rational and the irrational numbers, the subgroups of the
+line, and the closed subfields of the complex numbers; [the extended real numbers](#sec-extended-real-numbers), with the
+continuity of their operations and the rules for limits superior; [derivatives and the mean value theorem](#sec-derivatives-one-variable);
+[Taylor's theorem](#sec-taylor-theorem); [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
+inequality; [functions of bounded variation](#sec-functions-of-bounded-variation), with the signed measures that they define, and
+absolutely continuous functions, with their description as indefinite integrals;
+[the derivatives almost everywhere of monotone functions and of indefinite integrals](#sec-derivatives-almost-everywhere);
+[integrals over intervals](#sec-integrals-over-intervals), with the fundamental theorem of calculus, integration by parts, and the
+substitution rule; and [improper integrals](#sec-improper-integrals). In the
+sub-area 26Bxx Functions of several variables they treat
+[the derivative of maps between normed spaces](#sec-frechet-derivative),
+[the inverse and implicit function theorems](#sec-inverse-implicit-functions),
+[the change of variables in integrals](#sec-change-of-variables),
+[the divergence theorem on boxes](#sec-divergence-theorem-on-boxes), and
+[integrals along curves](#sec-curve-integrals), with the Poincaré lemma for differential forms of degree one. Permanent tags assigned in this area begin
 with R.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area with
+its sub-areas and subjects. [The connected sets of real numbers](#sec-connected-spaces),
+[monotone functions](#sec-monotone-maps), and [semicontinuous functions](#sec-semicontinuous-functions) are treated in the area
+of general topology, and [the group of real numbers modulo a period](#sec-circle-group) in the area of topological
+groups.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% history
+
+Cauchy's textbook of 1821 calls a function of a real variable continuous between two limits if there an infinitely small
+increment of the variable always produces an infinitely small increment of the function (Chapter II, §2 of
+{cite}`Cauchy1821`). The intermediate value theorem is deduced from the picture of a curve that meets a line (Chapter II, §2,
+Theorem 4 of {cite}`Cauchy1821`), and a note at the end of the book proves it by repeated subdivision of the interval (Note III,
+Theorem 1 of {cite}`Cauchy1821`). The book also determines the continuous additive functions (Chapter V, §1, Problem 1 of
+{cite}`Cauchy1821`), and it states a criterion for the convergence of series with the largest limit of a sequence, which is now
+called its limit superior (Chapter VI, §2, Theorem 1 of {cite}`Cauchy1821`).
+
+Functions with many discontinuities appeared as examples in the theory of the integral. Thomae's book of 1875 contains an
+integrable function that is discontinuous at every rational number (§20 of {cite}`Thomae1875`). Kronecker studied in 1884 how
+well linear equations can be solved approximately in integers, and his first case shows when the integral combinations of two
+real numbers are dense (§1 of {cite}`Kronecker1884`). More is said on [](#sec-topology-of-the-line).
+
+Cauchy's lectures of 1823 on the infinitesimal calculus define the derivative by a limit and deduce the mean value theorem for functions with
+continuous derivative (Third and Seventh lessons of {cite}`Cauchy1823`). Darboux showed in 1875 that every derivative takes all intermediate values
+(pp. 109–110 of {cite}`Darboux1875`). Jensen introduced convex functions in 1906 and derived from them the usual inequalities between means
+{cite:p}`Jensen1906`. For functions of several variables, Young gave a central place to the definition of the differential in his tract of 1910
+(Article 17 of {cite}`Young1910`), and Fréchet extended it in 1925 to maps between normed spaces (p. 308 of {cite}`Frechet1925`). The pages on these
+subjects say more.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**26-XX**](https://modernmath.com/msc/26-XX/) Real functions: [`Mathlib/Analysis/Calculus`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Calculus)
 * [**26Axx**](https://modernmath.com/msc/26Axx/) Functions of one variable
@@ -56,10 +102,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
   * [**26E35**](https://modernmath.com/msc/26E35/) Nonstandard analysis: [`Mathlib/Analysis/Real/Hyperreal.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Real/Hyperreal.lean)
   * [**26E60**](https://modernmath.com/msc/26E60/) Means: [`Mathlib/Analysis/SpecialFunctions/ArithmeticGeometricMean.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/SpecialFunctions/ArithmeticGeometricMean.lean)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

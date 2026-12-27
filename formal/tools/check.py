@@ -2,20 +2,87 @@
 an allowed match and a check date, and every linked declaration was located at the
 pinned commit (formal/data/), or, for ModernMath's own code, exists in formal/lean; and
 every record of formal/upstream.yaml names a file or declaration of formal/lean, a stage,
-and a link where the stage needs one. Run by the build workflow.
+and a link where the stage needs one; and ModernMath holds no copy of another library's
+code (copy_problems); and no note shows raw TeX to readers (raw_tex); and the files of
+formal/lean/ModernMath keep the rules of lean_guards.py on options, metaprogramming and
+imports, and its Lake project has the pins of formal/sources.yaml (pin_problems); and the
+data of the Lean extraction are in the form that lean_data.py writes, with the short lists
+of dependencies (lean_data.problems). Run by the build workflow.
 
     python3 formal/tools/check.py
 """
+import json
 import re
 import sys
+import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
+import lean_data  # noqa: E402
+import lean_guards  # noqa: E402
 import ledger  # noqa: E402
 
 sys.path.insert(0, str(formal.ROOT / "latex" / "tools"))
 import layout  # noqa: E402
+
+
+# What formal/data/ may say of a declaration of another library: where it is, for the
+# links to it, and what Lean says of it. Its code, docstring, signature and file notice
+# stay in the library, which the sites link to (formal/README.md).
+COPIED = {"code", "statement", "doc", "signature", "copyright", "authors"}
+
+
+def copy_problems(data):
+    """Copies of the code of Mathlib, Tau Ceti or another library in formal/."""
+    out = []
+    for src, d in data.items():
+        found = sorted({k for info in d["declarations"].values() for k in info} & COPIED)
+        if found:
+            out.append(f"formal/data has the {', '.join(found)} of {src} declarations: ModernMath "
+                       "links to their source instead of copying it (formal/README.md)")
+    if (formal.FORMAL / "vendor" / "mathlib").exists():
+        out.append("formal/vendor/mathlib holds files copied from Mathlib: link to them at the "
+                   "pinned commit instead (formal/README.md)")
+    return out
+
+
+def pin_problems(sources, lean=ledger.LEAN):
+    """Where the Lake project formal/lean pins other commits of Mathlib and Tau Ceti, or
+    another Lean, than sources.yaml. The workflows build what lake-manifest.json says, and
+    Lake only warns when it disagrees with lakefile.toml."""
+    out = []
+    required = tomllib.loads((lean / "lakefile.toml").read_text(encoding="utf-8"))["require"]
+    locked = json.loads((lean / "lake-manifest.json").read_text(encoding="utf-8"))["packages"]
+    for source, package in (("mathlib", "mathlib"), ("tauceti", "TauCeti")):
+        pin = sources[source]["commit"]
+        for name, packages in (("lakefile.toml", required), ("lake-manifest.json", locked)):
+            rev = next((p.get("rev") for p in packages if p["name"] == package), None)
+            if rev != pin:
+                out.append(f"formal/lean/{name} has {package} at {rev}, sources.yaml pins {pin}: "
+                           "change the pins together, then run lake update in formal/lean")
+    toolchain = (lean / "lean-toolchain").read_text(encoding="utf-8").strip()
+    if toolchain != sources["mathlib"]["lean"]:
+        out.append(f"formal/lean/lean-toolchain is {toolchain}, sources.yaml has "
+                   f"{sources['mathlib']['lean']}")
+    return out
+
+
+# What latex/tools/check_site.py takes for raw TeX on a page of the built site. A copy, so
+# that this check needs no more than PyYAML; latex/tools/tests/test_link_notes.py keeps the
+# two the same.
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{|"
+                 r"\\['`\"^~=.]\{?\\?[A-Za-z]|\\[uvHtcdbkr]\s?(?:\{|\\[ij](?![A-Za-z]))|\\[oOlLij](?![A-Za-z])")
+# What the sites make into a link in a note (formal.note_html, formal.note_markdown).
+NOTE_REF = re.compile(r"\w+~\\ref\{[^}]+\}")
+PLAIN = "readers see notes as plain text, so write formulas in Unicode, such as 2⁻ᴺ or xₙ₋₁"
+
+
+def raw_tex(note):
+    """The raw TeX in a text that the sites show as it is, with the words around it, or None.
+    The site check at the end of the build refuses it too, but only half an hour later."""
+    m = TEX.search(note)
+    return note[max(0, m.start() - 40):m.end() + 30].strip() if m else None
 
 
 def upstream_problems(native):
@@ -46,6 +113,8 @@ def upstream_problems(native):
             out.append(f"{where}: target must be one of {', '.join(formal.TARGETS)}")
         if r.get("date") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r["date"])):
             out.append(f"{where}: give the date as YYYY-MM-DD")
+        if raw_tex(str(r.get("note") or "")):
+            out.append(f"{where}: the note has raw TeX, in \"{raw_tex(str(r['note']))}\"; {PLAIN}")
     return out
 
 
@@ -57,7 +126,7 @@ def main():
     parts = {slug for slug, _, _ in layout.PARTS}
     sources = formal.sources()
     data = formal.data()
-    problems = []
+    problems = copy_problems(data)
     for src, d in data.items():
         if src in sources and d["commit"] != sources[src].get("commit"):
             problems.append(f"formal/data has {src} at {d['commit']}, sources.yaml pins "
@@ -84,6 +153,9 @@ def main():
             for ref in re.findall(r"\\ref\{([^}]+)\}", l["note"]):
                 if ref not in labels:
                     problems.append(f"{where}: the note refers to {ref}, which is not a label")
+            tex = raw_tex(NOTE_REF.sub(" ", l["note"]))
+            if tex:
+                problems.append(f"{where}: the note has raw TeX, in \"{tex}\"; {PLAIN}")
             if sources[l["source"]].get("kind") == "lean":
                 for d in l["decls"]:
                     info = data.get(l["source"], {}).get("declarations", {}).get(d)
@@ -97,6 +169,9 @@ def main():
                     if d not in native_decls:
                         problems.append(f"{where}: {d} is not a declaration of formal/lean/ModernMath")
     problems += upstream_problems(native)
+    problems += lean_guards.problems()
+    problems += pin_problems(sources)
+    problems += lean_data.problems()
     for p in problems:
         print(p)
     if problems:
@@ -105,4 +180,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(errors="backslashreplace")  # for a console that is not UTF-8
     main()

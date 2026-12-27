@@ -1,35 +1,90 @@
 \section{About this area}\label{sec:about-field-theory}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 12-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat fields with an order or a
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 12-XX of MSC2020, the
+Mathematics Subject Classification. Its pages treat the extensions of a field
+and their Galois groups, in the sub-area 12Fxx Field extensions; finite fields,
+in the sub-area 12Exx General field theory; and fields with an order or a
 topology: real closed fields, in the sub-area 12Dxx Real and complex fields,
-and ordered fields and topological fields, in the sub-area 12Jxx Topological
+and ordered fields, topological fields, and fields with a valuation, in the sub-area 12Jxx Topological
 fields. Permanent tags assigned in this area begin with B; items that already
 had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/12-XX/}{tree of ModernMath} shows the area
 with its sub-areas and subjects. \emph{12Dxx Real and complex fields} treats
-real closed fields (Section~\ref{sec:real-closed}). \emph{12Jxx Topological fields} treats
-ordered fields (Section~\ref{sec:ordered-fields}), and
-topological division rings and fields with absolute values (Section~\ref{sec:topological-fields}).
+real closed fields (Page~\ref{sec:real-closed}). \emph{12Exx General field theory} treats
+finite fields (Page~\ref{sec:finite-fields}). \emph{12Fxx Field extensions} treats
+algebraic extensions and minimal polynomials (Page~\ref{sec:algebraic-extensions}),
+splitting fields, algebraic closures, and normal extensions (Page~\ref{sec:normal-extensions}),
+separable extensions (Page~\ref{sec:separable-extensions}), and
+the Galois correspondence (Page~\ref{sec:galois-correspondence}). \emph{12Jxx Topological fields} treats
+ordered fields (Page~\ref{sec:ordered-fields}),
+topological division rings and fields with absolute values (Page~\ref{sec:topological-fields}),
+valuations and valuation rings (Page~\ref{sec:valuation-rings}),
+the extensions of valuations to larger fields (Page~\ref{sec:extensions-of-valuations}),
+non-Archimedean absolute values (Page~\ref{sec:non-archimedean-absolute-values}),
+the $p$-adic numbers (Page~\ref{sec:p-adic-numbers}), and
+Hensel's lemma and Henselian rings (Page~\ref{sec:henselian-rings}).
 
-Sections~\ref{sec:real-closed} and~\ref{sec:ordered-fields} continue the
-ordered rings (Section~\ref{sec:ordered-rings}) of the area
-Order, lattices, ordered algebraic structures (Section~\ref{sec:about-order}).
-Section~\ref{sec:topological-fields} rests on the
-topological rings (Section~\ref{sec:topological-rings}) of the area
-Associative rings and algebras (Section~\ref{sec:about-associative-rings}) and on the
+The pages on field extensions build on each other in the order in which they are listed. The page on
+finite fields uses them. Conversely, its theorem on finite groups of nonzero elements of a field is used on
+Page~\ref{sec:separable-extensions}. Galois groups of infinite extensions are treated
+in the area Group theory and generalizations (Page~\ref{sec:profinite}).
+
+Pages~\ref{sec:real-closed} and~\ref{sec:ordered-fields} continue the
+ordered rings (Page~\ref{sec:ordered-rings}) of the area
+Order, lattices, ordered algebraic structures (Page~\ref{sec:about-order}).
+Page~\ref{sec:topological-fields} rests on the
+topological rings (Page~\ref{sec:topological-rings}) of the area
+Associative rings and algebras (Page~\ref{sec:about-associative-rings}) and on the
 topological groups of the area
-Topological groups, Lie groups (Section~\ref{sec:about-topological-groups}).
+Topological groups, Lie groups (Page~\ref{sec:about-topological-groups}).
 
-\paragraph{Conventions.} Fields are commutative; Fuchs uses \emph{field} for a division
-ring, which we call a division ring \cite{Fuchs1963}. In
-Sections~\ref{sec:real-closed} and~\ref{sec:ordered-fields}, rings are not assumed to be
-commutative or to have an identity; Fuchs does not assume them to be
-associative either (Chapter VI, Section 1 of \cite{Fuchs1963}), and the
-statements quoted from him hold in that generality. In
-Section~\ref{sec:topological-fields}, rings are associative and need not be
+The pages on valuations, from Page~\ref{sec:valuation-rings} to Page~\ref{sec:henselian-rings}, build on
+each other in the order in which they are listed. They use the
+integral extensions (Page~\ref{sec:integral-extensions}) of the area
+Commutative algebra (Page~\ref{sec:about-commutative-algebra}), where discrete valuation rings are treated
+together with Dedekind domains (Page~\ref{sec:dedekind-domains}). The absolute values and the completions that they use
+are on Page~\ref{sec:topological-fields}.
+
+\paragraph{Conventions.} Fields are commutative; elsewhere \emph{field} is also used for what is called a division
+ring here. On
+Pages~\ref{sec:real-closed} and~\ref{sec:ordered-fields}, rings are not assumed to be
+commutative or to have an identity. On
+Page~\ref{sec:topological-fields}, rings are associative and need not be
 commutative, topological rings need not be Hausdorff, and a topological field
-is a commutative topological division ring.
+is a commutative topological division ring. Valuations are written additively: they have values in an ordered
+abelian group with an additional element $\infty$, and the elements of the valuation ring are those with a
+value of at least $0$. Page~\ref{sec:valuation-rings} gives the translation to the multiplicative notation.
+
+\history
+
+An algebraic theory of the real numbers goes back to Artin and Schreier. In 1927 they called a field
+real when $-1$ is not a sum of squares in it, and real closed when no proper algebraic extension of
+it is real; they showed that a real closed field has exactly one order, that it becomes
+algebraically closed when a square root of $-1$ is adjoined, and that the theorems of real algebra,
+such as those of Rolle and Sturm, hold in it \cite{ArtinSchreier1927}. In the next paper of the same
+volume Artin applied this to the seventeenth problem of Hilbert's address of 1900: whether a rational
+function that is nowhere negative is a sum of squares of rational functions \cite{Artin1927}.
+Pages~\ref{sec:real-closed} and~\ref{sec:ordered-fields} tell the theory as the book of
+Bochnak, Coste, and Roy does \cite{BochnakCosteRoy1998}, with results on ordered division rings from the
+book of Fuchs \cite{Fuchs1963}. Fuchs says ``field'' for a division ring, and does not assume the
+rings to be associative \cite[Chapter~VI, Section~1]{Fuchs1963}.
+
+The general theory of fields and their extensions goes back to Steinitz. In 1910 he studied the extensions of an arbitrary field, and he
+introduced the algebraic closure and the perfect fields \cite{Steinitz1910}. Two parts of the theory are older: Galois studied the
+finite fields in the form of congruences, and he used a group of permutations of the roots to study an equation \cite[pp.~15--17 and~38--42]{Galois1897}. A systematic theory of finite fields opens the book of Dickson of 1901 \cite{Dickson1901}. The pages on
+field extensions and on finite fields follow the book of Lang \cite{Lang2002} and the Stacks Project \cite{StacksProject}.
+
+Absolute values on a field were introduced in general by K\"ursch\'ak in 1913, with the $p$-adic
+absolute values of the rational numbers among the examples \cite{Kuerschak1913}. A few years later
+Ostrowski determined all the absolute values of the rational numbers, and showed that a field with an
+Archimedean absolute value embeds into the complex numbers, with a power of the usual absolute value
+\cite{Ostrowski1916}. Pontryagin found the connected locally compact division rings in 1932: they
+are the real numbers, the complex numbers, and the quaternions \cite{Pontrjagin1932}. Jacobson treated
+the totally disconnected ones in 1936 \cite{Jacobson1936}. Page~\ref{sec:topological-fields}
+follows Bourbaki \cite{Bourbaki1989} and, for absolute values, the book of Engler and Prestel
+\cite{EnglerPrestel2005}. The pages on valuations follow the same book, and the books of Neukirch \cite{Neukirch1999}
+and, for the $p$-adic numbers, of Robert \cite{Robert2000}. Roquette tells the history of valuation theory up to about 1940
+\cite{Roquette2002}.

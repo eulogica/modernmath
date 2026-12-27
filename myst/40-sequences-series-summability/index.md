@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, summability, the area 40-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: summable families, geometric series, Cauchy's condensation test, and the p-series."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -9,16 +9,39 @@ This area of [ModernMath](#sec-modernmath) is the area 40-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with U.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area with
+its sub-areas and subjects.
+
+*40Axx Convergence and divergence of infinite limiting processes* treats [summable families in commutative monoids with a topology, and the comparison of families of nonnegative numbers](#sec-summable-families), [geometric series, the comparison with them, and the tests of Leibniz and Dirichlet](#sec-geometric-series), and [the series of the powers $n^{-p}$ with Cauchy's condensation test](#sec-p-series). Unconditional convergence in Banach spaces is on [](#sec-unconditional-bases).
+
+**Conventions.** The set $\mathbb{N}$ of natural numbers contains $0$. The sum of a family is the limit of its
+sums over finite sets of indices, which are ordered by inclusion ({prf:ref}`def-has-sum`). The sum of a series is the
+limit of its partial sums, which are the sums of its first $n$ terms. If the family of the terms of a series is summable,
+the series converges to the sum of the family ({prf:ref}`prop-summable-series`), but a series can converge
+without this. For series of nonnegative numbers
+the two notions agree ({prf:ref}`lem-nonnegative-families`).
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% history
+
+Cauchy's textbook of 1821 has a chapter on series, with the definition of convergence by partial sums, Cauchy's
+criterion, and all the tests on the pages of this area except Dirichlet's (Chapter VI of {cite}`Cauchy1821`). Bourbaki remarks that the
+principles of the theory are given there correctly for the first time (Historical Note to Chapter IV,
+p. 413 of {cite}`Bourbaki1989`), and defines the sum of a family in a Hausdorff commutative topological group as a limit over the finite sets
+of indices (Chapter III, §5 of {cite}`Bourbaki1989`). The histories of the pages give the details.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**40Axx**](https://modernmath.com/msc/40Axx/) Convergence and divergence of infinite limiting processes: [`Mathlib/Topology/Algebra/InfiniteSum`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Topology/Algebra/InfiniteSum)
   * [**40A05**](https://modernmath.com/msc/40A05/) Convergence and divergence of series and sequences: [`Mathlib/Analysis/SpecificLimits`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/SpecificLimits), [`Mathlib/Analysis/PSeries.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/PSeries.lean), [`Mathlib/Analysis/PSeriesComplex.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/PSeriesComplex.lean), [`Mathlib/Analysis/Subadditive.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Subadditive.lean), [`Mathlib/Topology/Order/MonotoneConvergence.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Topology/Order/MonotoneConvergence.lean), [`Mathlib/Analysis/Normed/Group/InfiniteSum.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Normed/Group/InfiniteSum.lean), [`Mathlib/Analysis/Normed/Ring/InfiniteSum.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/Normed/Ring/InfiniteSum.lean)
@@ -33,10 +56,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
 * [**40Jxx**](https://modernmath.com/msc/40Jxx/) Summability in abstract structures
   * [**40J05**](https://modernmath.com/msc/40J05/) Summability in abstract structures: [`Mathlib/Topology/Algebra/InfiniteSum/SummationFilter.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Topology/Algebra/InfiniteSum/SummationFilter.lean)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

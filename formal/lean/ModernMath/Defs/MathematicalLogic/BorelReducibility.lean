@@ -20,20 +20,16 @@ the statements they compare use the same definition.
 
 ## Main definitions
 
-* `ModernMath.IsGenericallyErgodic`: every invariant Borel set is meagre or comeagre
-  (`def:generically-ergodic`).
+* `ModernMath.IsGenericallyErgodic`: every invariant measurable set is meagre or comeagre.
 
 ## Implementation notes
 
-The entry's smooth equivalence relations (`def:smooth`), those Borel reducible to equality
-on `2^ℕ`, are Tau Ceti's `Setoid.IsSmooth`, which asks for a reduction to equality on
-`ℕ → Bool`.
+The topology determines meagreness and comeagreness. The measurable structure determines
+which invariant sets we test and which maps to Cantor space count as measurable reductions
+in Tau Ceti's `Setoid.IsSmooth`. These structures need not be compatible. On a Polish space
+with its Borel σ-algebra this gives the entry's generic ergodicity and smoothness.
 
-The Borel sets of `X` are the measurable sets of a measurable structure on `X`: the
-statements that use this definition assume `[BorelSpace X]`, so that the measurable sets
-are exactly the Borel sets.
-
-Written with the assistance of an AI model (Claude, by Anthropic).
+Written with the assistance of Claude (Anthropic) and ChatGPT (OpenAI).
 -/
 
 @[expose] public section
@@ -44,10 +40,10 @@ namespace ModernMath
 
 variable {X : Type*} [TopologicalSpace X] [MeasurableSpace X]
 
-/-- An equivalence relation `E` on a topological space is *generically ergodic* if every
-`E`-invariant Borel set is meagre or comeagre (ModernMath, `def:generically-ergodic`). A set
-`s` is `E`-invariant if it contains, with each of its points, every point `E`-equivalent to
-it. -/
+/-- An equivalence relation `E` is *generically ergodic* for the given measurable structure
+if every `E`-invariant measurable set is meagre or comeagre. A set is invariant if it is a
+union of classes. On a Polish space with its Borel σ-algebra this is the definition in
+ModernMath, `def:generically-ergodic`. -/
 def IsGenericallyErgodic (E : Setoid X) : Prop :=
   ∀ s : Set X, MeasurableSet s → (∀ x y, E x y → x ∈ s → y ∈ s) →
     IsMeagre s ∨ s ∈ residual X

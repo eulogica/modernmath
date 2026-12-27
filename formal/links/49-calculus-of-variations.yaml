@@ -1,0 +1,202 @@
+# Formalisations of statements of the area Calculus of variations and optimal control; optimization (49-XX)
+# (see formal/README.md).
+
+def:coercive-functional:
+  - decl: [TauCeti.HasBoundedSublevelsOn]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti says that a functional has bounded sublevels on S. The values
+      lie in any ordered set β, and the condition is asked for all b in β. For
+      real functionals this is the definition of this page. For a functional
+      with values in (-∞, ∞] the bound b = ∞ is excluded here, so one applies
+      Tau Ceti's notion to the set where the functional is finite.
+    checked: 2026-12-24
+
+prop:coercive-criteria:
+  - decl: [TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm, TauCeti.hasBoundedSublevelsOn_iff_tendsto, TauCeti.hasBoundedSublevelsOn_iff_seq]
+    source: tauceti
+    match: partial
+    note: >-
+      In order, the equivalence of (a) with (b), with (c), and with (d), for
+      functionals with values in an ordered set without a greatest element,
+      such as ℝ. Condition (c) is stated for the filter of the complements of
+      bounded sets instead of sequences.
+    checked: 2026-12-24
+
+prop:coercive-permanence:
+  - decl: [TauCeti.HasBoundedSublevelsOn.mono, TauCeti.HasBoundedSublevelsOn.of_le, TauCeti.HasBoundedSublevelsOn.const_mul, TauCeti.HasBoundedSublevelsOn.add_right_of_bddBelow, TauCeti.HasBoundedSublevelsOn.isBounded_minimizers, TauCeti.HasBoundedSublevelsOn.isBounded_range_of_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), the next two are item (2), and the last two
+      are item (3), where a minimising sequence is replaced by a sequence
+      whose values converge. The functionals in item (2) have values in an
+      ordered field, such as ℝ.
+    checked: 2026-12-24
+
+ex:coercive:
+  - decl: [TauCeti.hasBoundedSublevelsOn_norm_pow, Bornology.IsBounded.hasBoundedSublevelsOn, TauCeti.VariationalChecks.not_hasBoundedSublevelsOn_sq_sub_pow_four]
+    source: tauceti
+    match: partial
+    note: >-
+      The powers of the norm with a positive integer as exponent, functionals
+      on bounded sets, and the function x² - x⁴.
+    checked: 2026-12-24
+
+def:weakly-lower-semicontinuous:
+  - decl: [LowerSemicontinuousOn, WeakSpace]
+    match: definition
+    note: >-
+      Weak lower semicontinuity is lower semicontinuity of the functional on
+      the space WeakSpace, which is the vector space with its weak topology.
+    checked: 2026-12-24
+  - decl: [TauCeti.SeqLowerSemicontinuousOn]
+    source: tauceti
+    match: definition
+    note: >-
+      Sequential lower semicontinuity of a function on a set in any
+      topological space, stated for all values y below f x instead of with the
+      lower limit. On WeakSpace it is the sequential notion of this page.
+    checked: 2026-12-24
+
+def:convex-functional:
+  - decl: [ConvexOn, StrictConvexOn, QuasiconvexOn]
+    match: definition
+    note: >-
+      In Mathlib the values of a convex function lie in an ordered module,
+      such as ℝ, and the set is part of the definition. QuasiconvexOn asks
+      that the sublevel sets are convex, for values in any ordered set, so it
+      covers values in (-∞, ∞].
+    checked: 2026-12-24
+
+thm:convex-weakly-lsc:
+  - decl: [QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm, QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm, QuasiconvexOn.le_liminf_of_tendsto_weak]
+    source: tauceti
+    match: general
+    note: >-
+      For a quasiconvex function on a subset of a locally convex space over ℝ
+      or ℂ, with values in a linearly ordered set. A convex functional with
+      values in (-∞, ∞] is quasiconvex. The last declaration is the inequality
+      with the lower limit.
+    checked: 2026-12-24
+
+cor:norm-weakly-lsc:
+  - decl: [ContinuousLinearMap.lowerSemicontinuous_comp_norm_comp_toWeakSpace_symm, ContinuousLinearMap.lowerSemicontinuous_norm_sq_comp_toWeakSpace_symm, TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm]
+    source: tauceti
+    match: partial
+    note: >-
+      The case y = 0, for a lower semicontinuous function g on ℝ that is
+      increasing on [0, ∞), and the two examples.
+    checked: 2026-12-24
+
+ex:negative-norm:
+  - decl: [TauCeti.VariationalChecks.continuous_neg_norm, TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm, TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_sq_comp_toWeakSpace_symm]
+    source: tauceti
+    match: same
+    note: >-
+      On the real space ℓ², with the unit vectors as in the example.
+    checked: 2026-12-24
+
+thm:direct-method:
+  - decl: [TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel, TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded, TauCeti.exists_isMinOn_of_weak_closed]
+    source: tauceti
+    match: general
+    note: >-
+      For a normed space over ℝ or ℂ, or another locally compact field, whose
+      canonical map to the bidual is surjective, and for values in a linearly
+      ordered set. The first is item (1). The second is item (2), because the
+      minimisers lie in the bounded set of the hypothesis. The third is the
+      version for a functional with bounded sublevels on a nonempty set.
+    checked: 2026-12-24
+
+cor:convex-minimum:
+  - decl: [QuasiconvexOn.exists_isMinOn_of_isClosed, TauCeti.HasBoundedSublevelsOn.isBounded_minimizers]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of a minimiser, for a quasiconvex functional with bounded
+      sublevels on a nonempty closed convex set, and the boundedness of the
+      set of the minimisers.
+    checked: 2026-12-24
+  - decl: [StrictConvexOn.eq_of_isMinOn]
+    match: partial
+    note: >-
+      Two minimisers of a strictly convex function on a set are equal, for
+      functions with values in an ordered module, such as ℝ.
+    checked: 2026-12-24
+
+thm:minimising-sequences:
+  - decl: [TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn, TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel, TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn]
+    source: tauceti
+    match: general
+    note: >-
+      For a reflexive normed space over ℝ or ℂ and values in a conditionally
+      complete linear order with a suitable topology, such as [-∞, ∞]. The
+      first is item (1), the second is the existence of a minimiser when one
+      nonempty sublevel is bounded, and the third is item (2).
+    checked: 2026-12-24
+
+thm:first-variation:
+  - decl: [IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub, IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg, IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction]
+    source: tauceti
+    match: partial
+    note: >-
+      The first gives item (2), and item (1) for the directions v = w - u with
+      w in S, when S is star-shaped with respect to u: it uses only the
+      one-sided derivative along the segment. The third is item (3) for a
+      minimiser on an affine subspace, with a Fréchet derivative within the
+      subspace instead of a Gâteaux derivative.
+    checked: 2026-12-24
+
+prop:convex-variational-inequality:
+  - decl: [ConvexOn.isMinOn_iff_forall_apply_sub_nonneg, ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (a) and (c), for a function with a Fréchet derivative
+      within the convex set at u instead of a Gâteaux derivative.
+    checked: 2026-12-24
+
+def:quadratic-functional:
+  - decl: [ContinuousLinearMap.quadraticEnergy]
+    source: tauceti
+    match: definition
+    note: >-
+      For a bounded sesquilinear form a over ℝ or ℂ Tau Ceti defines
+      quadraticEnergy as Re a(u,u) - 2 Re ℓ(u). Over ℝ this is twice the
+      functional J of this page, so it has the same minimisers. Coercivity is
+      written as an inequality c ‖v‖² ≤ Re a(v,v) in the theorems.
+    checked: 2026-12-24
+
+prop:quadratic-functional:
+  - decl: [ContinuousLinearMap.continuous_quadraticEnergy, ContinuousLinearMap.hasFDerivAt_quadraticEnergy, ContinuousLinearMap.quadraticEnergy_add, ContinuousLinearMap.quadraticEnergy_combo_add_mul_sub, ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg, ContinuousLinearMap.lowerSemicontinuousOn_quadraticEnergy_comp_toWeakSpace_symm, ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_of_sub_coercive, ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_vadd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1), with the formulas for the derivative and
+      for J(u+v) when the form is symmetric. The next three are item (2)
+      without strict convexity, and the last two are item (3). The functional
+      is twice the one of this page.
+    checked: 2026-12-24
+
+thm:quadratic-minimum:
+  - decl: [ContinuousLinearMap.existsUnique_isMinOn_quadraticEnergy_of_isClosed_convex, ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex, ContinuousLinearMap.mul_norm_sub_sq_le_quadraticEnergy_sub_of_isLocalMinOn_convex, ContinuousLinearMap.tendsto_of_tendsto_quadraticEnergy_convex]
+    source: tauceti
+    match: general
+    note: >-
+      For a reflexive normed space over ℝ or ℂ. The first two are item (1);
+      symmetry of the form is used only for the variational inequality. The
+      last two are item (2). The functional is twice the one of this page,
+      which accounts for the factor 1/2 in the inequality.
+    checked: 2026-12-24
+
+cor:weak-equation-affine:
+  - decl: [ContinuousLinearMap.existsUnique_vadd_forall_apply_eq_of_isClosed_of_coercive, ContinuousLinearMap.isMinOn_quadraticEnergy_vadd_iff, ContinuousLinearMap.norm_sub_sq_le_quadraticEnergy_sub_div_of_isLocalMinOn_vadd, ContinuousLinearMap.tendsto_of_tendsto_quadraticEnergy_vadd]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the estimate, for a symmetric form, in a reflexive
+      normed space over ℝ or ℂ, and item (2). The functional ℓ is defined on
+      the whole space.
+    checked: 2026-12-24

@@ -1,0 +1,3725 @@
+# Formalisations of statements of the area Linear and multilinear algebra; matrix theory (15-XX)
+# (see formal/README.md).
+
+# 01-bases-and-dimension
+
+def:vector-space-basis:
+  - decl: [LinearIndependent, LinearIndepOn, Submodule.span, Module.Basis]
+    match: definition
+    note: >-
+      Linear independence and bases are defined for families of vectors in modules
+      over a semiring. A Basis is given by its coordinates, a linear isomorphism onto
+      the finitely supported functions. The subsets of the page are the families of
+      their elements.
+    checked: 2026-12-24
+
+lem:adding-a-vector:
+  - decl: LinearIndepOn.id_insert
+    match: same
+    note: >-
+      For vector spaces over a division ring.
+    checked: 2026-12-24
+
+prop:basis-characterisations:
+  - decl: Module.Basis.maximal
+    match: partial
+    note: >-
+      A basis is maximal among the linearly independent families, which is the
+      implication from (1) to (3). The equivalence of (1) and (2) is the definition of
+      a basis in Mathlib.
+    checked: 2026-12-24
+
+thm:existence-of-bases:
+  - decl: [Module.Basis.extendLe, Module.Basis.subset_extendLe,
+      Module.Basis.extendLe_subset, Module.Basis.ofVectorSpace]
+    match: same
+    note: >-
+      The basis between an independent and a spanning set, with the two inclusions,
+      and a basis of the whole space, for vector spaces over a division ring.
+    checked: 2026-12-24
+
+prop:linear-maps-on-a-basis:
+  - decl: [Module.Basis.constr, Module.Basis.constr_basis, Module.Basis.ext,
+      Module.Basis.constr_range]
+    match: partial
+    note: >-
+      The linear map with given values on a basis, its uniqueness, and its image,
+      which gives the criterion for surjectivity. The criterion for injectivity is not
+      one of these declarations.
+    checked: 2026-12-24
+
+cor:linear-complements:
+  - decl: [Submodule.exists_isCompl, LinearMap.exists_leftInverse_of_injective,
+      LinearMap.exists_rightInverse_of_surjective]
+    match: same
+    note: >-
+      The last declaration holds for a linear map onto any projective module.
+    checked: 2026-12-24
+
+lem:steinitz-exchange:
+  - decl: [exists_of_linearIndepOn_of_finite_span, linearIndependent_le_span]
+    match: partial
+    note: >-
+      The first declaration gives, for an independent set s in the span of a finite
+      set t, a finite set with as many elements as t that contains s and is contained
+      in s ∪ t; it does not state that this set has the same span. The second is the
+      inequality, for families in modules over a ring with the strong rank condition.
+    checked: 2026-12-24
+
+thm:invariance-of-dimension:
+  - decl: mk_eq_mk_of_basis
+    match: general
+    note: >-
+      For modules over any ring with the invariant basis number property, which
+      division rings have.
+    checked: 2026-12-24
+
+def:dimension:
+  - decl: [Module.rank, Module.finrank]
+    match: definition
+    note: >-
+      Module.rank is the supremum of the cardinalities of the linearly independent
+      sets, which for a vector space is the dimension. Module.finrank is the natural
+      number equal to the dimension if this is finite, and 0 otherwise.
+    checked: 2026-12-24
+
+ex:vector-space-examples:
+  - decl: [rank_finsupp_self, Module.finrank_fin_fun]
+    match: partial
+    note: >-
+      The dimensions of K^(X) and of K^n. The basis of the space of polynomials is not
+      one of these declarations.
+    checked: 2026-12-24
+
+thm:classification-by-dimension:
+  - decl: Module.nonempty_linearEquiv_iff_rank_eq
+    match: general
+    note: >-
+      For free modules over any ring with the strong rank condition.
+    checked: 2026-12-24
+
+prop:dimension-of-subspaces:
+  - decl: [LinearIndependent.cardinal_le_rank', basisOfLinearIndependentOfCardEqFinrank,
+      basisOfTopLeSpanOfCardEqFinrank, Submodule.rank_le,
+      Submodule.eq_top_of_finrank_eq]
+    match: partial
+    note: >-
+      The first declaration is the inequality for independent sets in (1). The next
+      two are (2), and the last two are (3). The inequality for spanning sets is not
+      one of these declarations.
+    checked: 2026-12-24
+
+thm:rank-nullity:
+  - decl: [LinearMap.rank_range_add_rank_ker, LinearMap.lift_rank_range_add_rank_ker]
+    match: general
+    note: >-
+      For modules over any ring with the property HasRankNullity, which division rings
+      have. In the first declaration the two spaces are in the same universe, and in the
+      second one they need not be.
+    checked: 2026-12-27
+
+cor:dimension-formulas:
+  - decl: [Submodule.rank_quotient_add_rank, Submodule.rank_sup_add_rank_inf_eq]
+    match: general
+    note: >-
+      For modules over any ring with the property HasRankNullity, which division rings
+      have.
+    checked: 2026-12-24
+
+cor:injective-surjective:
+  - decl: LinearMap.injective_iff_surjective_of_finrank_eq_finrank
+    match: same
+    note: >-
+      For vector spaces over a division ring.
+    checked: 2026-12-24
+
+ex:reals-over-the-rationals:
+  - decl: Real.rank_rat_real
+    match: partial
+    note: >-
+      The dimension of ℝ over ℚ is the cardinality of the continuum. The discontinuous
+      additive functions are not covered.
+    checked: 2026-12-24
+
+# 02-determinants
+
+def:alternating-multilinear-map:
+  - decl: [MultilinearMap, AlternatingMap]
+    match: definition
+    note: >-
+      The arguments are families with an arbitrary index set, and the maps are
+      defined for modules over a semiring; a multilinear map may also be
+      semilinear and have a different module for each argument.
+    checked: 2026-12-25
+
+prop:alternating-maps:
+  - decl: [AlternatingMap.map_update_add, AlternatingMap.map_update_smul,
+      AlternatingMap.map_update_self, AlternatingMap.map_perm,
+      AlternatingMap.map_swap, AlternatingMap.map_update_sum,
+      AlternatingMap.map_linearDependent]
+    match: same
+    note: >-
+      The first two declarations are the linearity in the i-th argument, and the
+      third one says that f is 0 if the i-th argument is replaced by the j-th.
+      So f(…, vᵢ + cvⱼ, …) = f(v) + c · 0, which is (1). The next two
+      declarations are (2). For (3), if vᵢ is the sum of the cⱼvⱼ with j ≠ i,
+      then by AlternatingMap.map_update_sum f(v) is the sum of the cⱼf(…, vⱼ, …)
+      = cⱼ · 0. The last declaration is the statement on dependent families,
+      over a domain, if the module of the values is torsion-free.
+    checked: 2026-12-25
+
+def:determinant:
+  - decl: [Matrix.det, Matrix.det_apply]
+    match: definition
+    note: >-
+      For matrices whose rows and columns are indexed by a finite type.
+      Matrix.det_apply is the Leibniz formula, with the same choice of rows and
+      columns as on the page.
+    checked: 2026-12-25
+
+prop:determinant-transpose:
+  - decl: Matrix.det_transpose
+    match: same
+    note: >-
+      For matrices indexed by a finite type.
+    checked: 2026-12-25
+
+thm:determinant-alternating-form:
+  - decl: [Matrix.detRowAlternating, Matrix.det_one, Module.Basis.det,
+      Module.Basis.det_self, AlternatingMap.eq_smul_basis_det,
+      Module.Basis.ext_alternating, AlternatingMap.smulRight]
+    match: partial
+    note: >-
+      Matrix.detRowAlternating is the determinant as an alternating form of the
+      rows. Module.Basis.det is the form det_b, and the next two declarations
+      are (3) for forms with values in R. The last two are the uniqueness for
+      maps with values in any module and, applied to det_b and y, the map v ↦
+      det_b(v)y. Part (2) is not among these declarations.
+    checked: 2026-12-25
+  - decl: AlternatingMap.map_sum_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2), for modules over a commutative ring and any finite index
+      set. The declaration takes the coefficients of the new arguments from the
+      rows of the matrix, and the page takes them from the columns; the two
+      forms are equivalent because a matrix and its transpose have the same
+      determinant. Together with the declarations of Mathlib this is the whole
+      theorem.
+    checked: 2026-12-25
+
+thm:determinant-product:
+  - decl: [Matrix.det_mul, Matrix.det_mul_comm, Matrix.det_conj]
+    match: same
+    note: >-
+      The three parts of the theorem, in this order.
+    checked: 2026-12-25
+
+prop:determinant-rules:
+  - decl: [Matrix.det_updateCol_add_smul_self, Matrix.det_updateRow_add_smul_self,
+      Matrix.det_updateCol_smul, Matrix.det_updateRow_smul, Matrix.det_permute,
+      Matrix.det_permute', Matrix.det_smul, RingHom.map_det,
+      Matrix.det_fromBlocks_zero₂₁, Matrix.det_fromBlocks_zero₁₂,
+      Matrix.det_of_isUpperTriangular, Matrix.det_of_isLowerTriangular]
+    match: same
+    note: >-
+      The first seven declarations are (1), the next one is (2), and the last
+      four are (3) and (4).
+    checked: 2026-12-25
+
+def:adjugate:
+  - decl: [Matrix.adjugate, Matrix.adjugate_fin_succ_eq_det_submatrix]
+    match: definition
+    note: >-
+      The adjugate is defined by the determinants that occur in Cramer's rule.
+      The second declaration is the formula with cofactors that defines it on
+      the page. The linked declarations write minors as determinants of
+      submatrices and give them no name.
+    checked: 2026-12-25
+
+thm:laplace-expansion:
+  - decl: [Matrix.det_succ_row, Matrix.det_succ_column]
+    match: same
+    note: >-
+      The expansions along a row and along a column, with indices that start at
+      0.
+    checked: 2026-12-25
+
+thm:adjugate-inverse:
+  - decl: [Matrix.mul_adjugate, Matrix.adjugate_mul]
+    match: same
+    note: >-
+      For matrices indexed by a finite type.
+    checked: 2026-12-25
+
+cor:invertible-matrices:
+  - decl: [Matrix.isUnit_iff_isUnit_det, Matrix.isUnit_det_of_left_inverse,
+      Matrix.isUnit_det_of_right_inverse, Matrix.mulVec_surjective_iff_isUnit,
+      Matrix.inv_def, Matrix.exists_mulVec_eq_zero_iff]
+    match: same
+    note: >-
+      The first five declarations are (1). The inverse in Mathlib is defined for
+      all square matrices, by the formula in the corollary, with the value 0 if
+      the determinant is not a unit. The last declaration is (2), for a domain.
+    checked: 2026-12-25
+
+thm:cramers-rule:
+  - decl: [Matrix.cramer, Matrix.cramer_apply, Matrix.cramer_eq_adjugate_mulVec,
+      Matrix.mulVec_cramer, Matrix.adjugate_mul,
+      Matrix.det_smul_inv_mulVec_eq_cramer]
+    match: same
+    note: >-
+      Matrix.cramer is the vector of the determinants det A_i(b). The third and
+      fourth declarations are (2). The fifth one, adj(A)A = det(A)1, applied to
+      Ax = b, gives det(A)x = adj(A)b, which is (1) and the uniqueness in (3).
+      The last one is the formula in (3), with the solution written as A⁻¹b and
+      the determinant on the other side.
+    checked: 2026-12-25
+
+prop:vandermonde-determinant:
+  - decl: [Matrix.vandermonde, Matrix.det_vandermonde,
+      Matrix.det_vandermonde_ne_zero_iff]
+    match: same
+    note: >-
+      The indices start at 0, so the entries are v i ^ j.
+    checked: 2026-12-25
+
+prop:bases-of-free-modules:
+  - decl: [mk_eq_mk_of_basis, Module.Basis.is_basis_iff_det,
+      basisOfTopLeSpanOfCardEqFinrank]
+    match: same
+    note: >-
+      The first declaration is (1), for rings with the invariant basis number
+      property, which every commutative ring that is not zero has. The second
+      one is the criterion with the determinant. The last one says that n
+      generators of a module with a basis of n elements form a basis, for rings
+      with the Orzech property, which every commutative ring has.
+    checked: 2026-12-25
+
+def:determinant-endomorphism:
+  - decl: [LinearMap.det, LinearMap.det_toMatrix]
+    match: definition
+    note: >-
+      LinearMap.det is defined for every module, with the value 1 if there is no
+      finite basis. The second declaration says that it is the determinant of
+      the matrix with respect to any finite basis.
+    checked: 2026-12-25
+
+prop:determinant-endomorphism:
+  - decl: [LinearMap.det_id, LinearMap.det_comp, LinearMap.det_smul,
+      LinearMap.det_conj, Module.Basis.det_comp, LinearMap.isUnit_iff_isUnit_det,
+      Module.End.isUnit_iff, OrzechProperty.bijective_of_surjective_endomorphism,
+      LinearMap.det_eq_zero_iff_ker_ne_bot, LinearMap.det_eq_det_mul_det]
+    match: partial
+    note: >-
+      The first four declarations are (1). Module.Basis.det_comp is (2) for the
+      alternating form det_b, not for all alternating maps. The next four are
+      (3); every commutative ring has the Orzech property. The last one is (4),
+      for a stable submodule and its quotient that are free, or for any stable
+      subspace over a field.
+    checked: 2026-12-25
+  - decl: AlternatingMap.compLinearMap_eq_det_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2) for every alternating map, with values in any module:
+      α(f(v₁), …, f(vₙ)) = det(f) α(v₁, …, vₙ). Together with the declarations
+      of Mathlib this is the whole proposition.
+    checked: 2026-12-25
+
+# 03-eigenvalues
+
+def:matrix-trace:
+  - decl: Matrix.trace
+    match: definition
+    note: >-
+      For matrices indexed by a finite type, with entries in any additive
+      commutative monoid.
+    checked: 2026-12-25
+
+prop:trace-of-a-product:
+  - decl: [Matrix.trace_mul_comm, Matrix.trace_units_conj']
+    match: same
+    note: >-
+      The first declaration needs only a commutative multiplication on the
+      entries. The second one is the statement on P⁻¹AP.
+    checked: 2026-12-25
+
+def:characteristic-polynomial-endomorphism:
+  - decl: [Matrix.charpoly, LinearMap.charpoly, LinearMap.charpoly_toMatrix,
+      LinearMap.trace, LinearMap.trace_eq_matrix_trace]
+    match: definition
+    note: >-
+      LinearMap.charpoly is defined for finitely generated free modules.
+      LinearMap.trace is defined for every module, with the value 0 if there is
+      no finite basis. The other two declarations say that both are given by the
+      matrix with respect to any basis.
+    checked: 2026-12-25
+
+prop:characteristic-polynomial:
+  - decl: [Matrix.charpoly_coeff_eq_sum_minors, Matrix.charpoly_monic,
+      Matrix.charpoly_natDegree_eq_dim, Matrix.det_eq_sign_charpoly_coeff,
+      Matrix.trace_eq_neg_charpoly_coeff, Matrix.charpoly_transpose,
+      Matrix.charpoly_map, Matrix.charpoly_fromBlocks_zero₂₁,
+      Matrix.charpoly_fromBlocks_zero₁₂, Matrix.charpoly_of_isUpperTriangular]
+    match: partial
+    note: >-
+      The first five declarations are (1), the next two are (2), and the last
+      three are (3). Part (4), on a stable subspace, is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (4), over any commutative ring: V is free of finite rank, and
+      so are the stable submodule W and the quotient V/W. Over a field these
+      conditions hold for every stable subspace of a finite-dimensional space.
+      Together with the declarations of Mathlib this is the whole proposition.
+    checked: 2026-12-25
+
+thm:cayley-hamilton:
+  - decl: [Matrix.aeval_self_charpoly, LinearMap.aeval_self_charpoly]
+    match: same
+    note: >-
+      The two statements, for matrices and for endomorphisms of finitely
+      generated free modules.
+    checked: 2026-12-25
+
+prop:characteristic-polynomials-of-products:
+  - decl: [Matrix.charpoly_mul_comm', Matrix.det_one_add_mul_comm,
+      Matrix.charpoly_mul_comm]
+    match: same
+    note: >-
+      The two identities and the case of square matrices, in this order.
+    checked: 2026-12-25
+
+def:eigenvalue:
+  - decl: [Module.End.eigenspace, Module.End.HasEigenvalue,
+      Module.End.HasEigenvector]
+    match: definition
+    note: >-
+      For modules over a commutative ring, where an eigenvalue is again a scalar
+      whose eigenspace is not zero.
+    checked: 2026-12-25
+
+thm:independence-of-eigenvectors:
+  - decl: [Module.End.eigenspaces_iSupIndep,
+      Module.End.eigenvectors_linearIndependent',
+      LinearIndependent.fintype_card_le_finrank]
+    match: general
+    note: >-
+      The first two declarations hold for torsion-free modules over a domain.
+      The first one is the independence of the eigenspaces, the second one the
+      linear independence of eigenvectors for distinct eigenvalues, and the last
+      one then gives the bound for the number of the eigenvalues.
+    checked: 2026-12-25
+
+def:minimal-polynomial-endomorphism:
+  - decl: [minpoly, minpoly.min, minpoly.unique, Module.End.isIntegral]
+    match: definition
+    note: >-
+      The minimal polynomial is defined for elements of any algebra, with the
+      value 0 if the element is not a zero of a monic polynomial. The next two
+      declarations say that it has the smallest degree and, over a field, that
+      it is unique. The last one gives its existence for endomorphisms of
+      finitely generated modules over a commutative ring.
+    checked: 2026-12-25
+
+prop:minimal-polynomial-endomorphism:
+  - decl: [minpoly.dvd_iff, LinearMap.minpoly_dvd_charpoly]
+    match: partial
+    note: >-
+      The first declaration is (1), for elements of any algebra over a field,
+      and the second one is the first statement of (2). That the characteristic
+      polynomial divides a power of the minimal polynomial is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Every zero of the characteristic polynomial, in any extension field of K,
+      is a zero of the minimal polynomial. So the two polynomials have the same
+      irreducible factors, as stated in part (2). That the characteristic
+      polynomial divides the n-th power of the minimal polynomial was not found
+      in the two libraries. It follows, because the multiplicity of an
+      irreducible factor in the characteristic polynomial is at most n.
+    checked: 2026-12-25
+
+thm:eigenvalues-as-zeros:
+  - decl: [Module.End.hasEigenvalue_iff_mem_spectrum,
+      Module.End.hasEigenvalue_iff_isRoot_charpoly,
+      Module.End.hasEigenvalue_iff_isRoot, Module.End.exists_eigenvalue]
+    match: same
+    note: >-
+      The first three declarations are the equivalences in (1); a scalar is in
+      the spectrum if f − λ is not invertible. The second and the third also
+      hold for modules over a domain, free or torsion-free. The last one is (2).
+    checked: 2026-12-25
+
+cor:trace-determinant-eigenvalues:
+  - decl: [Matrix.trace_eq_sum_roots_charpoly_of_splits,
+      Matrix.det_eq_prod_roots_charpoly_of_splits,
+      Module.End.trace_eq_sum_roots_charpoly_of_splits,
+      Module.End.det_eq_prod_roots_charpoly_of_splits,
+      Matrix.trace_eq_sum_roots_charpoly, Matrix.det_eq_prod_roots_charpoly,
+      Module.End.hasEigenvalue_iff_isRoot_charpoly]
+    match: partial
+    note: >-
+      The first two declarations are for matrices over a domain whose
+      characteristic polynomial splits, the next two for endomorphisms of
+      finite-dimensional vector spaces, and the next two for matrices over an
+      algebraically closed field. The last one says that the zeros of the
+      characteristic polynomial are the eigenvalues. The page allows any
+      commutative ring if a factorisation of the characteristic polynomial is
+      given.
+    checked: 2026-12-25
+  - decl: [LinearMap.trace_eq_of_charpoly_eq, LinearMap.det_eq_of_charpoly_eq,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Over any commutative ring, two endomorphisms of free modules of finite
+      rank with the same characteristic polynomial have the same trace and the
+      same determinant; the two modules may be different. By the last
+      declaration, the endomorphism of Rⁿ given by the diagonal matrix with the
+      entries λ₁, …, λₙ has the characteristic polynomial (t − λ₁)⋯(t − λₙ). Its
+      trace is the sum of the λᵢ and its determinant is their product, so this
+      gives the corollary over any commutative ring. The case of an
+      algebraically closed field is in the declarations of Mathlib, so the two
+      libraries together give the whole corollary.
+    checked: 2026-12-25
+
+prop:nilpotent-endomorphisms:
+  - decl: [LinearMap.charpoly_nilpotent_tfae, Module.End.ker_pow_le_ker_pow_finrank,
+      LinearMap.isNilpotent_trace_of_isNilpotent,
+      Module.End.HasEigenvalue.isNilpotent_of_isNilpotent,
+      LinearMap.hasEigenvalue_zero_tfae]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (1), (3), and (4), also for
+      Noetherian free modules of finite rank over a domain. The second one gives
+      (2): the kernel of every power of f is in the kernel of fⁿ. The trace and
+      the eigenvalues of a nilpotent endomorphism are nilpotent, so they are 0
+      over a field. By the last declaration, 0 is an eigenvalue if the constant
+      coefficient of the characteristic polynomial is 0, as for tⁿ with n ≥ 1.
+    checked: 2026-12-25
+
+ex:eigenvalue-examples:
+  - decl: TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The matrix with the rows (0, −1) and (1, 0) has no eigenvector in ℝ²,
+      which is one claim of the first paragraph. Its complex eigenvalues and the
+      examples in infinite dimension are not covered.
+    checked: 2026-12-25
+
+# 04-diagonalisation
+
+prop:kernels-of-coprime-polynomials:
+  - decl: [Polynomial.disjoint_ker_aeval_of_isCoprime,
+      Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime,
+      Submodule.iSup_torsionBy_eq_torsionBy_prod, Submodule.supIndep_torsionBy]
+    match: partial
+    note: >-
+      The first two declarations are the case of two coprime polynomials over a
+      commutative ring: the kernels are disjoint, and their sum is the kernel of
+      the product. The last two are the case of any finite number of factors,
+      for the elements of a module that are killed by an element of the ring;
+      here the ring is K[t], and t acts on V as f. The stability under commuting
+      endomorphisms and the polynomials that give the projections are not among
+      these declarations.
+    checked: 2026-12-25
+  - decl: [Module.End.isCompl_ker_aeval_of_isCoprime,
+      Module.End.range_aeval_mul_eq_ker_aeval]
+    source: tauceti
+    match: partial
+    note: >-
+      Two coprime polynomials A and B with (AB)(f) = 0, over a commutative ring:
+      the kernels of A(f) and B(f) are complements of each other, and if uA + vB
+      = 1, then the image of (vB)(f) is the kernel of A(f). So (vB)(f) is the
+      projection onto the kernel of A(f), and vB is the polynomial e₁ of the
+      page for k = 2. The projections for more factors, and the stability of the
+      kernels under every endomorphism that commutes with f, are not among these
+      declarations.
+    checked: 2026-12-25
+
+def:generalised-eigenspace:
+  - decl: [Module.End.maxGenEigenspace, Module.End.mem_maxGenEigenspace]
+    match: definition
+    note: >-
+      Module.End.genEigenspace is the kernel of (f − λ)ᵏ for a natural number k,
+      and the union of these kernels for k = ∞, which is
+      Module.End.maxGenEigenspace.
+    checked: 2026-12-25
+
+prop:generalised-eigenspaces:
+  - decl: [Module.End.eigenspace_le_maxGenEigenspace,
+      Module.End.HasUnifEigenvalue.lt, Module.End.mapsTo_genEigenspace_of_comm,
+      Module.End.independent_maxGenEigenspace,
+      Module.End.maxGenEigenspace_eq_genEigenspace_finrank,
+      LinearMap.finrank_maxGenEigenspace_eq]
+    match: same
+    note: >-
+      The first three declarations are (1); the second and the third are for
+      Module.End.genEigenspace, whose cases k = 1 and k = ∞ are the eigenspace
+      and the generalised eigenspace. The fourth one is (2), for torsion-free
+      modules over a domain, and the last two are (3).
+    checked: 2026-12-25
+
+thm:triangularisable-endomorphisms:
+  - decl: [Module.End.iSup_maxGenEigenspace_eq_top,
+      Module.End.independent_maxGenEigenspace,
+      Module.End.genEigenspace_restrict_eq_top]
+    match: partial
+    note: >-
+      Mathlib expresses the notion by condition (4). A definition for a single
+      endomorphism was not found in Mathlib; the class
+      LieModule.IsTriangularizable is condition (4) for every element of a Lie
+      algebra that acts on the space. The declarations say that (4) holds over
+      an algebraically closed field, that the sum is direct, and that (4) passes
+      to stable subspaces. The equivalences and the statement on V/U are not
+      among them.
+    checked: 2026-12-25
+  - decl: [LinearMap.exists_basis_toMatrix_isUpperTriangular,
+      Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag,
+      LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero,
+      Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (1) and (2): if the
+      characteristic polynomial splits, then there is a basis with an upper
+      triangular matrix, and conversely an upper triangular matrix gives the
+      factorisation, over any commutative ring. By the third one, every zero of
+      the characteristic polynomial is a zero of the minimal polynomial, so (3)
+      implies (2). The last one says that under (4) the minimal polynomial
+      divides a power of the product of the t − μ for the eigenvalues μ, which
+      gives (3). That (2) or (3) implies (4), and that V/U inherits the
+      property, are not among these declarations. The second fact follows from
+      (2) and the product formula
+      LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ.
+    checked: 2026-12-25
+
+thm:diagonalisable-endomorphisms:
+  - decl: [Matrix.iSup_eigenspace_toLin_diagonal_eq_top,
+      Module.End.eigenspaces_iSupIndep, Module.End.genEigenspace_restrict_eq_top]
+    match: partial
+    note: >-
+      The first declaration says that the eigenspaces of an endomorphism with a
+      diagonal matrix span the module, which is the step from (1) to (2). The
+      second one says that the sum of the eigenspaces is direct. The third one,
+      for k = 1, says that condition (2) passes to the restriction to a stable
+      subspace. The basis in (1), the conditions (3) and (4), and the statement
+      on n distinct eigenvalues are not among these declarations. A definition
+      of a diagonalisable endomorphism was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [Module.End.exists_basis_apply_eq_smul,
+      Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero,
+      TauCeti.isSemisimple_of_iSup_eigenspace_eq_top,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul,
+      Module.Basis.finrank_eigenspace_eq_card,
+      Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis of eigenvectors if the eigenspaces
+      span the space, so (2) implies (1). By the second one, the eigenspaces
+      span the space if p(f) = 0 for a separable polynomial p that splits, so
+      (3) implies (2). By the third one, f is semisimple if the eigenspaces span
+      the space; then its minimal polynomial is squarefree by Mathlib's
+      Module.End.IsSemisimple.minpoly_squarefree, which is a part of (3). For a
+      basis of eigenvectors the next two declarations give the characteristic
+      polynomial and the dimensions of the eigenspaces, so (1) implies (4). The
+      last one is the statement on n distinct eigenvalues, for matrices: M is
+      similar to a diagonal matrix. That (4) implies (2) is not among these
+      declarations.
+    checked: 2026-12-25
+
+thm:commuting-endomorphisms:
+  - decl:
+      [Module.End.iSup_iInf_maxGenEigenspace_eq_top_of_iSup_maxGenEigenspace_eq_top_of_commute,
+      Matrix.maxGenEigenspace_toLin_diagonal_eq_eigenspace,
+      LieModule.exists_nontrivial_weightSpace_of_isNilpotent]
+    match: partial
+    note: >-
+      If the space is the sum of the generalised eigenspaces of each member of a
+      commuting family, then it is the sum of the common generalised eigenspaces
+      of the family. By the second declaration, the generalised eigenspaces of
+      an endomorphism with a diagonal matrix are its eigenspaces. The last one
+      gives a common eigenvector for a nilpotent Lie algebra with linear weights
+      whose elements all act triangularisably. The linear span of a commuting
+      family over an algebraically closed field is such a Lie algebra, since
+      abelian Lie algebras have linear weights. The bases in (1) and (2) are not
+      among these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top,
+      TauCeti.iSupIndep_iInf_eigenspace,
+      TauCeti.exists_jointEigenvector_of_pairwise_commute]
+    source: tauceti
+    match: partial
+    note: >-
+      Let the members of a family commute with each other. If the eigenspaces of
+      each member span the space, then the common eigenspaces of the family span
+      it, and by the second declaration they are independent. This is part (1),
+      since bases of the common eigenspaces form a basis of the space. The last
+      declaration is the common eigenvector in part (2), for a nonzero space
+      that is the sum of the generalised eigenspaces of each member. The basis
+      in part (2), with upper triangular matrices for the whole family, is not
+      among these declarations.
+    checked: 2026-12-25
+
+def:semisimple-endomorphism:
+  - decl: [Module.End.IsSemisimple, Module.End.isSemisimple_iff]
+    match: definition
+    note: >-
+      The definition is by the semisimple module over the polynomial ring, and
+      the second declaration is the condition with stable complements, for
+      modules over a commutative ring.
+    checked: 2026-12-25
+
+thm:semisimple-endomorphisms:
+  - decl: [Module.End.IsSemisimple.minpoly_squarefree,
+      Module.End.isSemisimple_of_squarefree_aeval_eq_zero,
+      Module.End.IsSemisimple.restrict,
+      Module.End.IsSemisimple.iSup_maxGenEigenspace_eq_top_iff,
+      Module.End.IsSemisimple.iSup_eigenspace_eq_top,
+      Module.End.eq_zero_of_isNilpotent_isSemisimple]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2) for a stable
+      subspace. The next two are the direction from semisimple to diagonalisable
+      in (3), in terms of eigenspaces, and the last one is (4). The quotient in
+      (2) and the other direction of (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: TauCeti.isSemisimple_of_iSup_eigenspace_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      This is the other direction of the first statement of part (3): an
+      endomorphism whose eigenspaces span the module is semisimple, for a
+      semisimple module over a commutative ring, for example any vector space.
+      The declarations of the two libraries together give the theorem except for
+      the statement on V/U in part (2).
+    checked: 2026-12-25
+
+prop:commuting-semisimple-endomorphisms:
+  - decl: [Module.End.IsSemisimple.add_of_commute,
+      Module.End.IsSemisimple.sub_of_commute,
+      Module.End.IsSemisimple.mul_of_commute,
+      Module.End.IsSemisimple.of_mem_adjoin_pair]
+    match: same
+    note: >-
+      The last declaration is the statement on all polynomials in f and g.
+    checked: 2026-12-25
+
+thm:jordan-chevalley-decomposition:
+  - decl: [Module.End.exists_isNilpotent_isSemisimple,
+      Module.End.isNilpotent_isSemisimple_unique]
+    match: same
+    note: >-
+      The first declaration gives the two endomorphisms in the subalgebra
+      generated by f, that is, as polynomials in f; so they commute with each
+      other and with every endomorphism that commutes with f. The second one is
+      the uniqueness.
+    checked: 2026-12-25
+
+prop:decomposition-triangularisable:
+  - decl: [Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow,
+      Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil]
+    match: partial
+    note: >-
+      Over any field, if the minimal polynomial divides a power of a separable
+      polynomial, here of the product of the t − λ for the eigenvalues λ, then f
+      is the sum of a semisimple and a nilpotent polynomial in f. By the second
+      declaration, a semisimple g that commutes with f and for which f − g is
+      nilpotent is the multiplication by λ on the generalised eigenspace for λ;
+      so g = d. That a diagonalisable endomorphism is semisimple, and that the
+      characteristic polynomials of f and d are equal, is not among these
+      declarations.
+    checked: 2026-12-25
+
+# 05-bilinear-forms
+
+def:bilinear-form:
+  - decl: [LinearMap.BilinForm, LinearMap.BilinForm.IsSymm,
+      LinearMap.BilinForm.IsAlt, LinearMap.BilinForm.toMatrix]
+    match: definition
+    note: >-
+      For modules over a commutative semiring. The last declaration is the
+      matrix with respect to a basis. A name for skew-symmetric forms was not
+      found in Mathlib, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: LinearMap.BilinForm.skewSubmodule
+    source: tauceti
+    match: partial
+    note: >-
+      This is the name for skew-symmetric forms: the submodule of the bilinear
+      forms B with B(y, x) = −B(x, y) for all x and y, over a commutative ring.
+      Together with the declarations of Mathlib this gives all notions of the
+      definition.
+    checked: 2026-12-25
+
+prop:gram-matrix:
+  - decl: [LinearMap.BilinForm.toMatrix,
+      LinearMap.BilinForm.apply_eq_dotProduct_toMatrix_mulVec,
+      LinearMap.BilinForm.toMatrix_mul_basis_toMatrix,
+      LinearMap.BilinForm.isSymm_toMatrix_iff_isSymm,
+      LinearMap.BilinForm.IsAlt.neg_eq, LinearMap.isAlt_iff_eq_neg_flip]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third one is (2), the fourth one
+      is the first statement of (3), the fifth one is the first statement of
+      (4), and the last one is the second statement of (4) for rings of
+      characteristic 0 without zero divisors. The matrices of skew-symmetric and
+      alternating forms are not among these declarations.
+    checked: 2026-12-25
+  - decl: [Matrix.isAlt_toBilin'_iff, Matrix.diag_eq_zero_of_transpose_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the criterion for alternating forms in part (3),
+      over any commutative ring, for the form on Rⁿ with the given matrix. By
+      the second one, a matrix with Gᵀ = −G has zeros on the diagonal if x + x =
+      0 implies x = 0 in R. With the first declaration this gives the second
+      statement of part (4) in the generality of the page. The criterion for
+      skew-symmetric forms in part (3) is not among these declarations.
+    checked: 2026-12-25
+
+def:nondegenerate-bilinear-form:
+  - decl: LinearMap.BilinForm.Nondegenerate
+    match: definition
+    note: >-
+      The definition has the same two conditions, for modules over a commutative
+      semiring. The radical is the kernel of the map from the module to its
+      dual.
+    checked: 2026-12-25
+
+thm:nondegenerate-bilinear-forms:
+  - decl: [LinearMap.BilinForm.Nondegenerate.ofSeparatingLeft,
+      LinearMap.BilinForm.Nondegenerate.ofSeparatingRight,
+      LinearMap.BilinForm.nondegenerate_iff_det_ne_zero, LinearMap.BilinForm.toDual,
+      LinearMap.BilinForm.dualBasis, LinearMap.BilinForm.dualBasis_eq_iff,
+      LinearMap.BilinForm.dualBasis_repr_apply]
+    match: same
+    note: >-
+      The first four declarations are the equivalences; that (5) implies (2) is
+      immediate. The last three are the dual basis, its uniqueness, and the
+      coordinates with respect to it.
+    checked: 2026-12-25
+
+def:bilinear-orthogonal-complement:
+  - decl: [LinearMap.BilinForm.orthogonal, LinearMap.BilinForm.iIsOrtho]
+    match: definition
+    note: >-
+      For every bilinear form on a module, with the same order of the arguments.
+      The second declaration is the orthogonality of a family of vectors, here
+      of a basis.
+    checked: 2026-12-25
+
+thm:bilinear-orthogonal-complement:
+  - decl: [LinearMap.BilinForm.finrank_add_finrank_orthogonal,
+      LinearMap.BilinForm.restrict_nondegenerate_iff_isCompl_orthogonal,
+      LinearMap.BilinForm.isCompl_orthogonal_iff_disjoint,
+      LinearMap.BilinForm.finrank_orthogonal,
+      LinearMap.BilinForm.orthogonal_orthogonal]
+    match: same
+    note: >-
+      For reflexive forms, which are the forms for which B(x, y) = 0 implies
+      B(y, x) = 0; over a field these are the symmetric and the alternating
+      forms. The first declaration is (1), the next two are (2), and the last
+      two are the formulas in (3); the formula for the dimension holds for every
+      nondegenerate form. The last statement of (3) is (2) for W and for its
+      complement.
+    checked: 2026-12-25
+
+thm:orthogonal-bases:
+  - decl: [LinearMap.BilinForm.exists_orthogonal_basis,
+      Matrix.isSymm_toBilin'_iff_isSymm,
+      LinearMap.BilinForm.toMatrix_mul_basis_toMatrix,
+      LinearMap.BilinForm.iIsOrtho.nondegenerate_iff_not_isOrtho_basis_self]
+    match: partial
+    note: >-
+      The first declaration is the existence of the basis, over a field in which
+      2 is invertible. The next two give the statement on matrices: the form
+      with the symmetric matrix G is symmetric, and its matrix with respect to
+      an orthogonal basis is PᵀGP, where the columns of P are the vectors of
+      that basis. The last one is the criterion for nondegenerate forms, for
+      modules over a domain. The basis of the radical is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: [LinearMap.BilinForm.iIsOrtho.apply_basis_left,
+      Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      For an orthogonal basis b, over any commutative semiring, B(bᵢ, x) is the
+      i-th coordinate of x multiplied by B(bᵢ, bᵢ). So over a field x is in the
+      radical if and only if its i-th coordinate is 0 for all i with B(bᵢ, bᵢ) ≠
+      0, which gives the statement on the basis of the radical, in any
+      characteristic. The second declaration is the statement on symmetric
+      matrices, if 2 is invertible. Together with the declarations of Mathlib
+      this is the whole theorem.
+    checked: 2026-12-25
+
+thm:alternating-bilinear-forms:
+  - decl: [LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks,
+      LinearMap.BilinForm.IsAlt.finrank_ker_mod_two,
+      LinearMap.BilinForm.IsAlt.even_finrank,
+      Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis e₁, …, e_g, f₁, …, f_g, g₁, …, g_r of
+      a free module of finite rank over a principal ideal domain, for every
+      alternating form B, with B(eᵢ, fᵢ) = dᵢ = −B(fᵢ, eᵢ), dᵢ ≠ 0, and the
+      value 0 at all other pairs. Over a field the vectors dᵢ⁻¹eᵢ instead of the
+      eᵢ give the basis of the page, and one reads off that the last r vectors
+      form a basis of the radical; this last fact is not a statement of its own
+      there. The next two declarations are the statements on dimensions: the
+      dimensions of the radical and of the space have the same parity, and the
+      dimension is even if the form is nondegenerate. The last one says that a
+      skew-symmetric matrix over a field with zeros on the diagonal has a
+      determinant that is a square.
+    checked: 2026-12-25
+
+ex:bilinear-forms:
+  - decl: [TauCeti.traceBilinForm_isSymm, TauCeti.traceBilinForm_nondegenerate,
+      TauCeti.traceBilinForm_single_single,
+      LinearMap.BilinForm.isUnit_two_of_iIsOrtho_toBilin'_hyperbolic]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are part (1), over any commutative semiring:
+      the form tr(XY) on the square matrices is symmetric and nondegenerate, and
+      its values at the matrices with one entry show that the matrices E_ji are
+      the dual basis of the E_ij. The last one belongs to part (2): if the form
+      with the rows (0, 1) and (1, 0) has an orthogonal basis, then 2 is
+      invertible, so there is no such basis in characteristic 2. The rest of
+      part (2) and part (3), on infinite dimension, are not among these
+      declarations.
+    checked: 2026-12-25
+
+# 06-quadratic-forms
+
+def:quadratic-form:
+  - decl: [QuadraticMap, QuadraticForm, QuadraticMap.polar,
+      QuadraticMap.IsometryEquiv, QuadraticMap.Equivalent]
+    match: definition
+    note: >-
+      A quadratic form is a quadratic map with values in the ring; quadratic
+      maps may have values in any module. The definition asks for some bilinear
+      map B with Q(x + y) = Q(x) + Q(y) + B(x, y), which is then the polar form.
+    checked: 2026-12-25
+
+prop:quadratic-and-bilinear-forms:
+  - decl: [LinearMap.BilinMap.toQuadraticMap,
+      LinearMap.BilinMap.polar_toQuadraticMap,
+      QuadraticMap.sum_repr_sq_add_sum_repr_mul_polar,
+      LinearMap.BilinMap.toQuadraticMap_surjective,
+      QuadraticMap.associated_left_inverse, QuadraticMap.associated_rightInverse]
+    match: general
+    note: >-
+      For quadratic maps with values in a module. The first two declarations are
+      (1), the next two are (2), for modules with any basis, and the last two
+      are (3), where the associated bilinear map is one half of the polar form.
+    checked: 2026-12-25
+
+def:quadratic-radical:
+  - decl: [QuadraticMap.radical, QuadraticMap.mem_radical_iff',
+      QuadraticMap.radical_eq_ker_associated, QuadraticMap.Nondegenerate,
+      QuadraticMap.nondegenerate_iff_radical_eq_bot]
+    match: definition
+    note: >-
+      The radical is defined over any commutative ring by the conditions that
+      Q(v) = 0 and that v is in the kernel of the polar form. A nondegenerate
+      form is allowed a kernel of the polar form of rank 1, which plays a role
+      only if 2 is not invertible. The other declarations give the descriptions
+      on the page if 2 is invertible. A name for the rank was not found in
+      Mathlib.
+    checked: 2026-12-25
+
+thm:diagonalisation-of-quadratic-forms:
+  - decl: [LinearMap.BilinForm.exists_orthogonal_basis,
+      QuadraticForm.isometryEquivWeightedSumSquares,
+      QuadraticForm.finrank_radical_of_equiv_weightedSumSquares,
+      QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares]
+    match: same
+    note: >-
+      The first declaration is the existence of an orthogonal basis. The second
+      one is the isometry that such a basis b gives, with the weighted sum of
+      squares whose weights are the Q(bᵢ). The third one says that the dimension
+      of the radical is the number of the weights that are 0, and the last one
+      is the multiplication of the weights by squares.
+    checked: 2026-12-25
+
+def:quadratic-signature:
+  - decl: [QuadraticMap.PosDef, sigPos, sigNeg, sigPos_isGreatest,
+      sigNeg_isGreatest]
+    match: definition
+    note: >-
+      A form is negative definite if −Q is positive definite. sigPos and sigNeg
+      are the numbers p(Q) and q(Q), and the last two declarations say that the
+      largest dimensions are attained in finite dimension. If the dimension is
+      infinite, both numbers are 0 in Mathlib; the page does not define them.
+    checked: 2026-12-25
+
+thm:sylvester-law-of-inertia:
+  - decl: [QuadraticForm.isometryEquivWeightedSumSquares,
+      QuadraticForm.sigPos_of_equiv_weightedSumSquares,
+      QuadraticForm.sigNeg_of_equiv_weightedSumSquares,
+      QuadraticForm.sigPos_add_sigNeg_add_radical]
+    match: same
+    note: >-
+      By the first declaration an orthogonal basis b for Q gives an isometry of
+      Q with the weighted sum of squares whose weights are the Q(bᵢ). The next
+      two say that the numbers of the positive and of the negative weights are
+      sigPos Q and sigNeg Q, for every linearly ordered field. The last one is
+      the formula for the dimension.
+    checked: 2026-12-25
+
+thm:classification-of-quadratic-forms:
+  - decl: [QuadraticForm.isometryEquivSumSquares,
+      QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed,
+      QuadraticForm.equivalent_of_isAlgClosed,
+      QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared,
+      QuadraticMap.Equivalent.sigPos_eq, QuadraticMap.Equivalent.sigNeg_eq]
+    match: partial
+    note: >-
+      Over an algebraically closed field a weighted sum of squares is isometric
+      to one with weights 0 and 1. If the characteristic is not 2, a
+      nondegenerate form is isometric to the sum of n squares, and two
+      nondegenerate forms on the same space are isometric. Over ℝ every form is
+      isometric to a weighted sum of squares with weights 1, 0, and −1. The
+      signature is the same for isometric forms over an ordered field. The
+      normal form over other ordered fields, the classification of all forms by
+      these numbers, and (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: [QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq,
+      QuadraticMap.IsometryEquiv.prodRadicalLift,
+      QuadraticMap.nondegenerate_lift_radical,
+      QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed,
+      LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace,
+      LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the second statement of part (2) for K = ℝ: two
+      real forms, degenerate or not, are isometric if and only if the spaces
+      have the same dimension and the forms have the same signature. The next
+      two give part (1): every form over a field is the orthogonal sum of the
+      zero form on its radical and the form on the quotient by the radical,
+      which is nondegenerate if the characteristic is not 2. The fourth one says
+      that two nondegenerate forms over a separably closed field of
+      characteristic different from 2 are isometric if and only if the
+      dimensions are equal. The last two are part (3) for a symmetric
+      endomorphism T of a Euclidean space: the positive index of the form ⟨Tx,
+      x⟩ is the dimension of the sum of the eigenspaces for the positive
+      eigenvalues, and in the same way for the negative ones. The page is the
+      case of ℝⁿ and T = G. Other ordered fields in part (2) are not covered.
+    checked: 2026-12-25
+
+ex:quadratic-forms:
+  - decl: [QuadraticForm.sigNeg_eq_one_of_discrim_pos,
+      QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos,
+      QuadraticForm.sigNeg_eq_two_of_discrim_neg, TauCeti.equivalent_binary_iff,
+      TauCeti.polar_binaryQuadraticForm_of_charTwo,
+      TauCeti.QuadraticForm.polarBilin_weightedSumSquares]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations belong to part (1), over any ordered field,
+      with the discriminant b² − 4ac: the number q of the signature (p, q) is 1
+      if the discriminant is positive, it is 0 if a > 0 and the discriminant is
+      not positive, and it is 2 if a < 0 and the discriminant is negative. The
+      number p is not in them. By the fourth declaration two isometric forms ax²
+      + by² and cx² + dy² with units as coefficients satisfy that abcd is a
+      square, so x² + y² and x² + 2y² are not isometric over ℚ, as in part (2).
+      The last two belong to part (3): in characteristic 2 the polar form of xy
+      is xy′ + x′y, and the polar form of a sum ∑ aᵢxᵢ² is twice a bilinear
+      form, so it is 0.
+    checked: 2026-12-25
+
+def:tensor-product-of-modules:
+  - decl: [TensorProduct, TensorProduct.tmul, TensorProduct.mk]
+    match: definition
+    note: >-
+      The tensor product of two modules over a commutative semiring is a
+      quotient of the free monoid on the set M × N by the congruence that the
+      relations of the page and commutativity generate. A bilinear map M × N →
+      P is given as a linear map from M to the module of the linear maps N →
+      P.
+    checked: 2026-12-25
+
+thm:tensor-product-universal-property:
+  - decl: [TensorProduct.mk, TensorProduct.span_tmul_eq_top,
+      Submodule.map₂_span_span, TensorProduct.map₂_mk_top_top_eq_top,
+      TensorProduct.exists_finset, TensorProduct.lift, TensorProduct.lift.tmul,
+      TensorProduct.lift.unique, TensorProduct.ext']
+    match: partial
+    note: >-
+      These declarations give (1) and (2), over commutative semirings. In (1)
+      the statement on generators s ⊗ t follows from the third and the fourth
+      one. Part (3), that the universal property determines the tensor
+      product, was not found.
+    checked: 2026-12-25
+
+ex:tensor-products-of-cyclic-groups:
+  - decl: [TensorProduct.quotTensorEquivQuotSMul]
+    match: related
+    note: >-
+      The isomorphism (R/I) ⊗ M ≅ M/IM, which gives ℤ/m ⊗ G ≅ G/mG.
+    checked: 2026-12-25
+  - decl: [TensorProduct.quotTensorQuotEquivQuotSup,
+      TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk,
+      TauCeti.subsingleton_zmod_tensorProduct_iff,
+      TauCeti.subsingleton_tensorProduct_zmod_iff,
+      TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the isomorphism (R/I) ⊗ (R/J) ≅ R/(I + J) with its
+      values; for R = ℤ, I = mℤ, and J = nℤ this is (1). By the next two ℤ/n ⊗
+      G is zero if and only if nG = G, which contains the case T = ℤ/n of (2).
+      By the last one ℚ ⊗ T is zero if and only if T is a torsion group, which
+      contains the case E = ℚ of (2). The general case of (2) and part (3) are
+      not among these declarations.
+    checked: 2026-12-26
+
+prop:tensor-product-of-maps:
+  - decl: [TensorProduct.map, TensorProduct.map_tmul, TensorProduct.ext',
+      TensorProduct.mapBilinear, TensorProduct.map_id, TensorProduct.map_comp,
+      TensorProduct.map_surjective, TensorProduct.congr]
+    match: general
+    note: >-
+      The statement over commutative semirings. That f ⊗ g has a left inverse
+      if f and g have one follows from the rules for the identity and for
+      compositions.
+    checked: 2026-12-25
+
+prop:tensor-product-isomorphisms:
+  - decl: [TensorProduct.lid, TensorProduct.lid_tmul, TensorProduct.comm,
+      TensorProduct.comm_tmul, TensorProduct.assoc, TensorProduct.assoc_tmul,
+      TensorProduct.map_map_assoc, PiTensorProduct.tprod, PiTensorProduct.lift,
+      PiTensorProduct.lift.tprod, PiTensorProduct.lift.unique]
+    match: partial
+    note: >-
+      The first declarations give (1), over commutative semirings. The
+      declarations on PiTensorProduct are the universal property in (2) for
+      the tensor product of a family of modules, which Mathlib constructs
+      directly, and not as an iterated tensor product of two factors.
+    checked: 2026-12-26
+  - decl: [PiTensorProduct.finSnocEquiv, PiTensorProduct.finSnocEquiv_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of (M₁ ⊗ … ⊗ Mₙ₋₁) ⊗ Mₙ with M₁ ⊗ … ⊗ Mₙ for the tensor
+      product of a family of modules, with its values. By induction the
+      iterated tensor product of (2) is the one of Mathlib.
+    checked: 2026-12-26
+
+prop:tensor-product-direct-sums:
+  - decl: [TensorProduct.directSumLeft, TensorProduct.directSumLeft_tmul,
+      TensorProduct.directSumRight, TensorProduct.directSumRight_tmul]
+    match: general
+    note: >-
+      The statement over commutative semirings.
+    checked: 2026-12-25
+
+thm:tensor-product-free-modules:
+  - decl: [TensorProduct.equivFinsuppOfBasisLeft,
+      TensorProduct.equivFinsuppOfBasisLeft_symm_apply,
+      Module.Basis.tensorProduct, Module.Basis.tensorProduct_apply]
+    match: general
+    note: >-
+      Over commutative semirings. The first two give (1) as a linear
+      isomorphism of M ⊗ N with the functions I → N that vanish outside a
+      finite set, and the last two give (2).
+    checked: 2026-12-25
+
+cor:tensor-product-vector-spaces:
+  - decl: [rank_tensorProduct, TensorProduct.sum_tmul_basis_right_eq_zero,
+      LinearIndependent.tmul_of_flat_left,
+      Module.Flat.tensorProduct_mapIncl_injective_of_right]
+    match: partial
+    note: >-
+      The first declaration is (1), for free modules over rings with the
+      strong rank condition, which every field has. The second one is (2) if
+      the vectors w₁, …, wₙ belong to a given basis, and the third one
+      contains v ⊗ w ≠ 0 for nonzero v and w. The last one is (3). Part (2)
+      for a linearly independent family was not found in this form; it follows
+      by completing the family to a basis.
+    checked: 2026-12-26
+
+prop:hom-tensor-adjunction:
+  - decl: [TensorProduct.lift.equiv, TensorProduct.lift.equiv_apply,
+      TensorProduct.lcurry, ModuleCat.monoidalClosedHomEquiv]
+    match: general
+    note: >-
+      The first three give the isomorphisms of modules, over commutative
+      semirings; the module of the bilinear maps is by definition the last
+      module of the page. The last declaration is the bijection of the
+      adjunction of N ⊗ − and Hom(N, −) in the category of modules. The
+      adjunction is an instance without a name in the same file, for modules
+      in the universe of R.
+    checked: 2026-12-26
+
+thm:tensor-product-right-exact:
+  - decl: [rTensor_exact, lTensor_exact, LinearMap.rTensor_surjective,
+      LinearMap.lTensor_surjective, TensorProduct.map_ker]
+    match: same
+    note: >-
+      The first four give (1), and the last one gives (2).
+    checked: 2026-12-25
+
+prop:tensor-product-with-quotient-ring:
+  - decl: [TensorProduct.quotTensorEquivQuotSMul,
+      TensorProduct.quotTensorEquivQuotSMul_mk_tmul]
+    match: partial
+    note: >-
+      The isomorphism (R/I) ⊗ M ≅ M/IM. The case of two ideals was not found
+      in this form.
+    checked: 2026-12-25
+  - decl: [TensorProduct.quotTensorQuotEquivQuotSup,
+      TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism (R/I) ⊗ (R/J) ≅ R/(I + J), with its values on pure
+      tensors. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-26
+
+def:flat-module:
+  - decl: [Module.Flat, Module.Flat.iff_rTensor_preserves_injective_linearMap]
+    match: definition
+    note: >-
+      Mathlib defines flatness by the inclusions of the finitely generated
+      submodules of the finitely generated modules, over a commutative
+      semiring. The second declaration is the definition of the page.
+    checked: 2026-12-25
+
+prop:flat-modules:
+  - decl: [Module.Flat.iff_rTensor_exact, Module.Flat.directSum_iff,
+      Module.Flat.of_retract, Module.Flat.of_free,
+      Module.Flat.isSMulRegular_of_isRegular]
+    match: general
+    note: >-
+      In this order (1), (2), (3) by two declarations, and (5). Part (4) is an
+      instance without a name in the same file, for modules over an algebra
+      too.
+    checked: 2026-12-25
+
+prop:localisation-flat:
+  - decl: [IsLocalization.tensorProduct_isLocalizedModule,
+      IsLocalizedModule.mk'_surjective, IsLocalizedModule.eq_zero_iff,
+      IsLocalization.flat]
+    match: general
+    note: >-
+      The first three give (1): x ↦ 1 ⊗ x is a localisation of the module M,
+      so every element is a fraction x/s, and the image of x is zero if and
+      only if tx = 0 for some t in S. The last one is (2). They hold for
+      commutative semirings.
+    checked: 2026-12-25
+
+ex:non-flat-modules:
+  - decl: [Module.Flat.isTorsionFree, IsLocalization.flat]
+    match: partial
+    note: >-
+      By the first declaration a flat module over a domain is torsion-free,
+      which contains the first sentence of (1); by the second one ℚ is flat
+      over ℤ. The map in the second sentence of (1) is not in these
+      declarations, and that ℚ is not free was not found.
+    checked: 2026-12-26
+
+prop:linear-maps-as-tensors:
+  - decl: [dualTensorHom, dualTensorHom_apply, dualTensorHomEquivOfBasis,
+      contractLeft, LinearMap.trace_eq_contract_of_basis']
+    match: general
+    note: >-
+      Over commutative rings, with the formula for the inverse in the
+      definition of the third declaration.
+    checked: 2026-12-25
+
+prop:dual-of-tensor-product:
+  - decl: [TensorProduct.dualDistribEquiv,
+      TensorProduct.dualDistribEquiv_tmul_tmul,
+      Module.Basis.tensorProduct_apply, Module.Basis.dualBasis_apply_self]
+    match: general
+    note: >-
+      The first two are the isomorphism with its values, for finitely
+      generated projective modules over commutative semirings. The statement
+      on the dual basis is the case of these values on the elements of the
+      bases, which the last two describe.
+    checked: 2026-12-26
+
+prop:kronecker-product:
+  - decl: [TensorProduct.toMatrix_map, Matrix.kroneckerMap_apply,
+      LinearMap.trace_tensorProduct', Matrix.trace_kronecker]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others give (2).
+    checked: 2026-12-26
+
+def:extension-of-scalars:
+  - decl: [TensorProduct.leftModule, LinearMap.baseChange]
+    match: definition
+    note: >-
+      The module structure on L ⊗ M through the left factor, also for a
+      semiring S that is not commutative, and the S-linear map id ⊗ f.
+    checked: 2026-12-25
+
+thm:extension-of-scalars-universal-property:
+  - decl: [LinearMap.liftBaseChangeEquiv, LinearMap.liftBaseChange_tmul,
+      ModuleCat.extendRestrictScalarsAdj]
+    match: general
+    note: >-
+      The first two give the isomorphism and its values, over commutative
+      semirings; the last one is the adjunction, for commutative rings and for
+      modules in one universe that contains those of the two rings.
+    checked: 2026-12-26
+
+prop:extension-of-scalars:
+  - decl: [Module.Basis.baseChange, Module.Basis.baseChange_apply,
+      Submodule.baseChange_span, Submodule.baseChange_top,
+      TensorProduct.AlgebraTensorModule.cancelBaseChange,
+      TensorProduct.AlgebraTensorModule.cancelBaseChange_tmul,
+      TensorProduct.AlgebraTensorModule.distribBaseChange,
+      TensorProduct.AlgebraTensorModule.distribBaseChange_tmul,
+      Module.Flat.baseChange]
+    match: general
+    note: >-
+      In this order (1) by four declarations, (2) by two, (3) by two, and (4),
+      over commutative semirings. That the isomorphism of (2) is natural
+      follows from its values.
+    checked: 2026-12-26
+
+ex:extension-of-scalars:
+  - decl: [Module.rank_baseChange, TensorProduct.equivFinsuppOfBasisLeft,
+      TensorProduct.equivFinsuppOfBasisLeft_symm_apply, Complex.basisOneI,
+      IsLocalization.tensorProduct_isLocalizedModule,
+      IsLocalizedModule.eq_zero_iff]
+    match: general
+    note: >-
+      The first declaration is (1). The next two say that every element of M ⊗
+      N is a sum of eᵢ ⊗ yᵢ with unique yᵢ if (eᵢ) is a basis of M; for M = ℂ
+      and the basis (1, i), which is the fourth declaration, this is (2). The
+      last two give (3), since ℚ ⊗ M is the localisation of M at the nonzero
+      integers.
+    checked: 2026-12-26
+  - decl: [LinearMap.isBaseChange_complex_iff,
+      TauCeti.exists_one_tmul_add_I_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      By the first declaration a real linear map f from W to a complex vector
+      space V makes V the complexification of W if and only if every element
+      of V is f(x) + if(y) for exactly one pair (x, y). For the map x ↦ 1 ⊗ x
+      this is (2). The second one is the existence of x and y in ℂ ⊗ W.
+    checked: 2026-12-25
+
+def:tensor-product-of-algebras:
+  - decl: [Algebra.TensorProduct.instRing, Algebra.TensorProduct.instAlgebra,
+      Algebra.TensorProduct.tmul_mul_tmul]
+    match: definition
+    note: >-
+      The algebra structure on A ⊗ B, for semirings too.
+    checked: 2026-12-25
+
+thm:tensor-product-of-algebras-universal-property:
+  - decl: [Algebra.TensorProduct.includeLeft,
+      Algebra.TensorProduct.includeRight, Algebra.TensorProduct.lift,
+      Algebra.TensorProduct.lift_tmul, Algebra.TensorProduct.ext,
+      Algebra.TensorProduct.instCommRing, CommAlgCat.binaryCofanIsColimit]
+    match: general
+    note: >-
+      The first two give (1), the next three (2), and the last two (3). The
+      homomorphisms may be linear over a larger algebra S, and the rings may
+      be semirings, except in the statement on the coproduct, which is for
+      commutative rings and for algebras in one universe.
+    checked: 2026-12-26
+
+prop:tensor-product-of-algebras-isomorphisms:
+  - decl: [Algebra.TensorProduct.lid, Algebra.TensorProduct.comm,
+      Algebra.TensorProduct.assoc, AlgHom.liftEquiv, AlgHom.liftEquiv_tmul]
+    match: general
+    note: >-
+      The first three give (1), and the last two give (2).
+    checked: 2026-12-26
+
+prop:tensor-products-of-standard-algebras:
+  - decl: [MvPolynomial.algebraTensorAlgEquiv,
+      MvPolynomial.algebraTensorAlgEquiv_tmul, polyEquivTensor,
+      matrixEquivTensor, matrixEquivTensor_apply_symm, Matrix.kroneckerAlgEquiv,
+      Algebra.TensorProduct.map_surjective, Algebra.TensorProduct.map_ker]
+    match: partial
+    note: >-
+      Part (1) is given for commutative A and any set of variables, and for
+      every algebra A in one variable. The other declarations give (2) and
+      (3).
+    checked: 2026-12-25
+
+ex:tensor-products-of-fields:
+  - decl: [TauCeti.DeligneTorus.tautologicalSplitting,
+      TauCeti.DeligneTorus.tautologicalSplitting_tmul,
+      TauCeti.tmul_one_add_smul_one_tmul_ne_zero,
+      TauCeti.not_isReduced_tensorProduct_of_pow_char_mem_range,
+      TauCeti.Quaternion.complexTensorAlgEquivMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1), with the values of the page. By the third one,
+      for c = −1, the element u of (2) is not zero, and the fourth one says
+      that L ⊗ L has a nonzero nilpotent element; its proof shows that u is
+      one, but the equation uᵖ = 0 is not stated. The last one is an
+      isomorphism as in (3), without its values.
+    checked: 2026-12-26
+
+def:graded-algebra:
+  - decl: [GradedAlgebra, GradedAlgHom]
+    match: definition
+    note: >-
+      The degrees belong to an additive monoid, which need not be commutative,
+      and the rings may be semirings.
+    checked: 2026-12-25
+
+prop:homogeneous-ideals:
+  - decl: [Ideal.homogeneous_span]
+    match: partial
+    note: >-
+      A left ideal generated by homogeneous elements is homogeneous, that is,
+      it contains the homogeneous components of its elements. For a
+      commutative algebra this is the first statement. The quotient was not
+      found.
+    checked: 2026-12-26
+  - decl: [TwoSidedIdeal.homogeneous_span,
+      TauCeti.GradedAlgebra.isInternal_quotientPiece,
+      TauCeti.GradedAlgebra.gradedAlgebraQuotientPiece]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the first statement, and the other two give the
+      grading of the quotient, in which the elements of degree g are the
+      classes of the elements of A_g. The isomorphism with A_g/(J ∩ A_g) is
+      not among these declarations.
+    checked: 2026-12-25
+
+def:tensor-algebra:
+  - decl: [TensorPower, TensorPower.mulEquiv, TensorAlgebra,
+      TensorAlgebra.equivDirectSum, TensorAlgebra.gradedAlgebra]
+    match: definition
+    note: >-
+      Mathlib defines the tensor algebra as a quotient of the free algebra on
+      the set M. The fourth declaration is the isomorphism with the direct sum
+      of the tensor powers, which is the definition of the page.
+    checked: 2026-12-25
+  - decl: [TensorPower.gsemiring, TensorPower.galgebra, TensorPower.tprod_mul_tprod]
+    match: definition
+    note: >-
+      The multiplication of the tensor powers, as a graded semiring and a graded
+      algebra over commutative semirings; it makes their direct sum an algebra. The
+      last declaration is the product of two pure tensors, whose factors are written
+      one after the other.
+    checked: 2026-12-27
+
+thm:tensor-algebra-universal-property:
+  - decl: [TensorAlgebra.lift, TensorAlgebra.lift_ι_apply,
+      TensorAlgebra.hom_ext, TensorAlgebra.tprod_apply, AlgCat.tensorAlgebra,
+      TensorAlgebra.range_lift, TensorAlgebra.adjoin_range_ι]
+    match: partial
+    note: >-
+      The first four give (1), over commutative semirings. The fifth one is
+      the functor M ↦ T(M), over commutative rings; it contains T(f) and the
+      rules for the identity and for compositions. By the last two T(f) is
+      surjective if f is. That T(f) respects the degrees was not found; it
+      follows from the values in (1).
+    checked: 2026-12-26
+
+thm:tensor-algebra-of-free-module:
+  - decl: [Module.Basis.tensorAlgebra, TensorAlgebra.equivFreeAlgebra,
+      TensorAlgebra.equivFreeAlgebra_ι_apply, FreeAlgebra.lift,
+      Basis.piTensorProduct, Basis.piTensorProduct_apply]
+    match: general
+    note: >-
+      Over commutative semirings. The first declaration is the basis of T(M),
+      indexed by the elements of the free monoid on I; by its definition the
+      basis elements are the products of the page. The last two give the basis
+      of Tⁿ(M), indexed by the maps from n elements to I, and the others give
+      (2).
+    checked: 2026-12-26
+  - decl: [FreeAlgebra.basisFreeMonoid, FreeAlgebra.equivMonoidAlgebraFreeMonoid,
+      FreeAlgebra.lift_unique, FreeAlgebra.rank_eq]
+    match: partial
+    note: >-
+      The free algebra on a set by itself, over commutative semirings: the basis of
+      the words, the isomorphism with the monoid algebra of the free monoid, and the
+      uniqueness in (2). The last declaration gives the rank, over a nonzero
+      commutative ring, as the cardinality of the set of the finite lists of elements
+      of I.
+    checked: 2026-12-27
+
+def:symmetric-algebra:
+  - decl: [SymmetricAlgebra, SymmetricPower]
+    match: definition
+    note: >-
+      The symmetric algebra is the quotient of the page. The symmetric powers
+      are defined as quotients of the tensor powers, without a connection with
+      the algebra.
+    checked: 2026-12-25
+  - decl: [TauCeti.SymmetricAlgebra.homogeneousSubmodule,
+      TauCeti.SymmetricAlgebra.gradedAlgebra, SymmetricPower.equivHomogeneous]
+    source: tauceti
+    match: definition
+    note: >-
+      The grading of the symmetric algebra, and the isomorphism of its part of
+      degree n with the symmetric power of Mathlib.
+    checked: 2026-12-25
+
+thm:symmetric-algebra-universal-property:
+  - decl: [SymmetricAlgebra.lift, SymmetricAlgebra.lift_ι_apply,
+      SymmetricAlgebra.algHom_ext]
+    match: partial
+    note: >-
+      Part (1), over commutative semirings; that S(M) is commutative is an
+      instance without a name.
+    checked: 2026-12-25
+  - decl: [SymmetricAlgebra.map, SymmetricAlgebra.map_unique,
+      SymmetricAlgebra.map_id, SymmetricAlgebra.map_comp_map,
+      TauCeti.SymmetricAlgebra.map_mem_homogeneousSubmodule,
+      SymmetricPower.lift, SymmetricPower.lift_tprod, SymmetricPower.ext]
+    source: tauceti
+    match: partial
+    note: >-
+      The first five give (2), and the last three give (3). Together with the
+      declarations of Mathlib this is the whole theorem.
+    checked: 2026-12-26
+
+thm:symmetric-algebra-of-free-module:
+  - decl: [SymmetricAlgebra.equivMvPolynomial,
+      SymmetricAlgebra.equivMvPolynomial_ι_apply, Module.Basis.symmetricAlgebra]
+    match: partial
+    note: >-
+      The isomorphism with the polynomial ring, over commutative semirings.
+      The statements on the degree n were not found.
+    checked: 2026-12-25
+  - decl: [TauCeti.SymmetricAlgebra.map_homogeneousSubmodule_equivMvPolynomial,
+      Module.Basis.symmetricAlgebraHomogeneous,
+      TauCeti.SymmetricAlgebra.finrank_homogeneousSubmodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The statements on the degree n: the image of Sⁿ(M) is the module of the
+      homogeneous polynomials of degree n, Sⁿ(M) has the basis of the page,
+      and its rank is the number of the multisets with n elements from a set
+      with r elements. Together with the declarations of Mathlib this is the
+      whole theorem.
+    checked: 2026-12-26
+
+prop:symmetric-algebra-direct-sum:
+  - decl: [SymmetricAlgebra.prodEquiv, SymmetricAlgebra.prodEquiv_ι]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of algebras with its values, over commutative semirings.
+      The statement on Sⁿ(M ⊕ N) is not among these declarations.
+    checked: 2026-12-25
+
+prop:tensor-algebra-extension-of-scalars:
+  - decl: [SymmetricAlgebra.scalarTensorBialgEquiv,
+      SymmetricAlgebra.scalarTensorBialgEquiv_tmul_ι,
+      TauCeti.SymmetricAlgebra.map_scalarTensorBialgEquiv_baseChange_homogeneousSubmodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement for the symmetric algebra, over commutative semirings,
+      with the degrees. The statement for the tensor algebra was not found.
+    checked: 2026-12-25
+
+def:exterior-algebra:
+  - decl: [ExteriorAlgebra, ExteriorAlgebra.exteriorPower,
+      ExteriorAlgebra.gradedAlgebra, exteriorPower.ιMulti_span]
+    match: definition
+    note: >-
+      Mathlib defines the exterior algebra as the Clifford algebra of the
+      quadratic form 0, which is the quotient of the page, and the exterior
+      powers as submodules of it.
+    checked: 2026-12-25
+
+prop:exterior-product-rules:
+  - decl: [exteriorPower.ιMulti, ExteriorAlgebra.ι_add_mul_swap,
+      AlternatingMap.map_perm]
+    match: partial
+    note: >-
+      Part (1); the first declaration contains that the map is alternating.
+      The rules of (2) were not found.
+    checked: 2026-12-25
+  - decl: [TauCeti.ExteriorAlgebra.mul_eq_neg_one_pow_smul_mul_of_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first rule of (2). That a ∧ a = 0 for elements of odd degree, which
+      does not follow from it if 2 has zero divisors, is not among these
+      declarations.
+    checked: 2026-12-25
+
+thm:exterior-algebra-universal-property:
+  - decl: [ExteriorAlgebra.lift, ExteriorAlgebra.lift_ι_apply,
+      ExteriorAlgebra.hom_ext, ExteriorAlgebra.map, ExteriorAlgebra.map_apply_ι,
+      ExteriorAlgebra.map_id, ExteriorAlgebra.map_comp_map,
+      ExteriorAlgebra.map_surjective_iff, exteriorPower.map,
+      exteriorPower.map_apply_ιMulti, exteriorPower.coe_map,
+      exteriorPower.alternatingMapLinearEquiv,
+      exteriorPower.alternatingMapLinearEquiv_apply_ιMulti]
+    match: same
+    note: >-
+      The first three give (1), the next eight (2), and the last two (3), for
+      n = 0 too.
+    checked: 2026-12-26
+
+prop:contraction-exterior-algebra:
+  - decl: [CliffordAlgebra.contractLeft, CliffordAlgebra.contractLeft_one,
+      CliffordAlgebra.contractLeft_ι_mul,
+      CliffordAlgebra.contractLeft_contractLeft,
+      CliffordAlgebra.contractLeft_comm]
+    match: partial
+    note: >-
+      The contraction on the Clifford algebra of any quadratic form, linear in
+      φ; the page is the case of the form 0. The formula for the product of n
+      vectors was not found.
+    checked: 2026-12-25
+  - decl: [TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower,
+      TauCeti.ExteriorAlgebra.contractLeft_ιMulti]
+    source: tauceti
+    match: partial
+    note: >-
+      That the contraction maps Λⁿ⁺¹(M) to Λⁿ(M), and the formula for the
+      contraction of x₁ ∧ … ∧ xₙ. With the declarations of Mathlib this is the
+      whole statement except the uniqueness, which follows by induction.
+    checked: 2026-12-26
+
+thm:exterior-power-basis:
+  - decl: [Module.Basis.ExteriorAlgebra, ExteriorAlgebra.basis_apply,
+      Module.Basis.exteriorPower, exteriorPower.basis_apply,
+      exteriorPower.finrank_eq,
+      exteriorPower.subsingleton_of_span_eq_top_of_card_lt]
+    match: same
+    note: >-
+      The basis of Λ(M) is indexed by the finite subsets of I, which gives the
+      rank 2ʳ, and the basis of Λⁿ(M) by those with n elements.
+    checked: 2026-12-25
+
+thm:determinant-top-exterior-power:
+  - decl: [Module.Basis.is_basis_iff_det]
+    match: related
+    note: >-
+      Vectors x₁, …, xₙ form a basis if and only if the determinant of their
+      coordinates is a unit. The statements on the exterior power were not
+      found.
+    checked: 2026-12-25
+  - decl: [Module.Basis.exteriorPowerTopEquiv,
+      Module.Basis.exteriorPower_ιMulti_eq_det_smul,
+      Module.Basis.map_exteriorPower_top_eq_det_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the isomorphism of Λⁿ(M) with R that takes the
+      exterior product of n vectors to their determinant. The second one is
+      the formula of (1), and the third one is (2). Together with the
+      declaration of Mathlib this gives the whole theorem: the criterion for
+      bases in (1) follows from the formula in one step, but it is not stated.
+    checked: 2026-12-26
+
+prop:minors-exterior-power:
+  - decl: [Module.Basis.toMatrix_exteriorPower_map,
+      Matrix.det_submatrix_mul_eq_sum, Matrix.compound_mul]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is (1), for modules with bases that are indexed by
+      finite linearly ordered sets; it writes the determinant of the
+      transposed minor, which has the same value. The second one is the
+      Cauchy–Binet formula for any k rows and k columns, and the third one
+      states it for the matrices of all minors of order k.
+    checked: 2026-12-26
+
+thm:exterior-product-linear-independence:
+  - decl: [exteriorPower.ιMulti_family_linearIndependent_field,
+      AlternatingMap.map_linearDependent]
+    match: partial
+    note: >-
+      Part (1). By the first declaration the exterior products of k members of
+      a linearly independent family are linearly independent, so they are not
+      zero; by the second one an alternating map is zero on linearly dependent
+      vectors. Parts (2) and (3) were not found.
+    checked: 2026-12-26
+  - decl: [exteriorPower.ιMulti_ne_zero_iff,
+      TauCeti.exteriorPower.mem_span_range_iff_ι_mul_ιMulti_eq_zero,
+      ExteriorAlgebra.ιMulti_mem_span_of_mem_span]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1) and (2). By the last one w₁ ∧ … ∧ wₖ is a multiple
+      of v₁ ∧ … ∧ vₖ if all wᵢ lie in the span of the vectors vᵢ, which with
+      (1) is one direction of (3). The other direction follows from (2), but
+      it is not stated.
+    checked: 2026-12-26
+
+ex:decomposable-vectors:
+  - decl: [exteriorPower.mem_range_ιMulti_iff_forall_ι_contract_mul_eq_zero]
+    source: tauceti
+    match: related
+    note: >-
+      A criterion for the decomposable elements of an exterior power of a
+      finite-dimensional vector space, by which both parts can be checked.
+    checked: 2026-12-25
+
+prop:exterior-power-duality:
+  - decl: [exteriorPower.pairingDual, exteriorPower.pairingDual_ιMulti_ιMulti,
+      exteriorPower.pairingDual_apply_dualBasis_exteriorPower,
+      exteriorPower.bijective_pairingDual]
+    match: same
+    note: >-
+      Mathlib writes the determinant of the transposed matrix, which has the
+      same value.
+    checked: 2026-12-25
+
+ex:exterior-powers-injective-maps:
+  - decl: [exteriorPower.map_injective, exteriorPower.map_injective_field]
+    match: partial
+    note: >-
+      Part (1). The example of (2) was not found.
+    checked: 2026-12-25
+
+def:graded-tensor-product:
+  - decl: [GradedTensorProduct, GradedTensorProduct.tmul_coe_mul_coe_tmul,
+      GradedTensorProduct.instRing]
+    match: definition
+    note: >-
+      The degrees belong to a commutative semiring ι for which powers of −1
+      with exponents in ι are defined, for example ℕ or ℤ/2. The degrees of
+      the graded tensor product itself are not among these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.gradedTensorGrading, TauCeti.tmul_mem_gradedTensorGrading,
+      TauCeti.instGradedAlgebraGradedTensorGrading]
+    source: tauceti
+    match: definition
+    note: >-
+      The degrees of the graded tensor product: its elements of degree n are
+      the sums of elements a ⊗ b of degrees p and q with p + q = n, and it is
+      a graded algebra.
+    checked: 2026-12-26
+
+prop:exterior-algebra-direct-sum:
+  - decl: [ExteriorAlgebra.prodEquivTensor,
+      ExteriorAlgebra.prodEquivTensorForward_ι_apply,
+      ExteriorAlgebra.baseChangeEquiv, ExteriorAlgebra.baseChangeEquiv_apply,
+      exteriorPower.baseChangeEquiv]
+    match: partial
+    note: >-
+      The first two give the isomorphism of algebras in (1), without the
+      statement on the degrees, and the last three give (2).
+    checked: 2026-12-25
+  - decl: [TauCeti.exteriorPower.prodEquivTensor,
+      TauCeti.exteriorPower.coe_prodEquivTensor_symm_lof_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of Λⁿ(M ⊕ N) with the direct sum of the modules Λᵖ(M) ⊗
+      Λ^q(N) for p + q = n, as the part of degree n of the isomorphism of
+      Mathlib. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-26
+
+def:clifford-algebra:
+  - decl: [CliffordAlgebra, CliffordAlgebra.ι, CliffordAlgebra.ι_sq_scalar,
+      CliffordAlgebra.adjoin_range_ι]
+    match: definition
+    note: >-
+      The quotient of the page, over commutative rings.
+    checked: 2026-12-25
+
+thm:clifford-algebra-universal-property:
+  - decl: [CliffordAlgebra.lift, CliffordAlgebra.lift_ι_apply,
+      CliffordAlgebra.hom_ext, CliffordAlgebra.map, CliffordAlgebra.map_apply_ι,
+      CliffordAlgebra.map_id, CliffordAlgebra.map_comp_map,
+      CliffordAlgebra.equivOfIsometry]
+    match: same
+    note: >-
+      The first three give (1), and the others give (2).
+    checked: 2026-12-25
+
+prop:clifford-algebra-relations:
+  - decl: [CliffordAlgebra.ι_mul_ι_add_swap, CliffordAlgebra.isUnit_ι_of_isUnit,
+      CliffordAlgebra.invOf_ι, CliffordAlgebra.evenOdd,
+      CliffordAlgebra.gradedAlgebra, CliffordAlgebra.evenOdd_isCompl,
+      CliffordAlgebra.reverse, CliffordAlgebra.reverse_ι,
+      CliffordAlgebra.reverse.map_one, CliffordAlgebra.reverse.map_mul,
+      CliffordAlgebra.reverse_reverse, CliffordAlgebra.hom_ext]
+    match: same
+    note: >-
+      The first three give (1), the next three (2), and the others (3). The
+      uniqueness in (3) is the last declaration for homomorphisms to the
+      opposite algebra.
+    checked: 2026-12-26
+
+thm:clifford-algebra-basis:
+  - decl: [CliffordAlgebra.changeFormEquiv,
+      LinearMap.BilinMap.toQuadraticMap_surjective,
+      CliffordAlgebra.equivExterior]
+    match: partial
+    note: >-
+      By the first declaration Cl(Q) and Cl(Q′) are isomorphic modules if Q′ −
+      Q comes from a bilinear form, and by the second one this is so for all
+      quadratic forms on a free module. So Cl(Q) is isomorphic to the module
+      Λ(M). The third one is this isomorphism for every module M if 2 is a
+      unit. That the elements e_H form a basis was not found.
+    checked: 2026-12-26
+  - decl: [CliffordAlgebra.span_prod_map_ι_sublist_eq_top,
+      CliffordAlgebra.instFree, CliffordAlgebra.finrank_eq_two_pow,
+      CliffordAlgebra.finrank_evenOdd, CliffordAlgebra.basis_eq_prod_map_sort]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that the elements e_H generate the module,
+      and by the next two Cl(Q) is free of rank 2ⁿ, over every nontrivial
+      commutative ring and for every quadratic form. Together they give the
+      basis, since 2ⁿ generators of a free module of rank 2ⁿ form a basis. The
+      fourth one is the rank 2ⁿ⁻¹ of the two parts of the grading, over a
+      field. The last one gives the basis itself if 2 is a unit and the basis
+      of M is orthogonal.
+    checked: 2026-12-26
+
+prop:clifford-exterior-isomorphism:
+  - decl: [LinearMap.BilinMap.toQuadraticMap_surjective,
+      CliffordAlgebra.changeFormEquiv, CliffordAlgebra.changeForm_one,
+      CliffordAlgebra.changeForm_ι_mul]
+    match: partial
+    note: >-
+      The first declaration is (1). The others give (2) without the
+      uniqueness, which follows by induction: for Q′ = 0 and the bilinear form
+      −B the isomorphism has the values of the page. They hold for every
+      module with a bilinear form B with B(x, x) = Q(x). That the elements e_H
+      form a basis was not found.
+    checked: 2026-12-26
+  - decl: [CliffordAlgebra.instFree, CliffordAlgebra.ι_injective_of_free,
+      CliffordAlgebra.span_prod_map_ι_sublist_eq_top,
+      CliffordAlgebra.finrank_eq_two_pow,
+      CliffordAlgebra.basis_eq_prod_map_sort]
+    source: tauceti
+    match: partial
+    note: >-
+      For every free module M the module Cl(Q) is free and ι is injective. If
+      the basis of M has n elements, then the elements e_H generate Cl(Q),
+      which is free of rank 2ⁿ over a nontrivial ring, so they form a basis.
+      For an infinite basis the last declaration gives (3) if 2 is a unit and
+      the basis of M is orthogonal.
+    checked: 2026-12-26
+
+ex:clifford-algebras-rank-one:
+  - decl: [CliffordAlgebraComplex.equiv, CliffordAlgebraComplex.toComplex_ι,
+      CliffordAlgebraDualNumber.equiv]
+    match: partial
+    note: >-
+      The first two give (1), and the last one is the isomorphism with
+      R[X]/(X² − a) for a = 0. This isomorphism for general a and part (2)
+      were not found.
+    checked: 2026-12-26
+  - decl: [TauCeti.realCliffordZeroOneEquivComplex,
+      TauCeti.realCliffordOneZeroEquivProd,
+      TauCeti.realCliffordOneZeroEquivProd_ι]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2). The isomorphism with R[X]/(X² − a) for general a is
+      not among these declarations.
+    checked: 2026-12-25
+
+ex:clifford-algebras-rank-two:
+  - decl: [CliffordAlgebraQuaternion.equiv,
+      CliffordAlgebraQuaternion.toQuaternion_ι,
+      CliffordAlgebraQuaternion.ofQuaternion_mk]
+    match: partial
+    note: >-
+      The isomorphism of the Clifford algebra of ax² + by² over any
+      commutative ring with the quaternion algebra that has the basis 1, i, j,
+      k and the products of the page. For a = b = −1 over ℝ this is (1). Part
+      (2) was not found.
+    checked: 2026-12-25
+  - decl: [TauCeti.realCliffordZeroTwoEquivQuaternion,
+      TauCeti.realCliffordTwoZeroEquivPauli,
+      TauCeti.realCliffordOneOneEquivMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the other two give (2). Together with
+      the declarations of Mathlib this is the whole example.
+    checked: 2026-12-26
+
+thm:clifford-algebra-orthogonal-sum:
+  - decl: [CliffordAlgebra.prodEquiv, CliffordAlgebra.ofProd_ι_mk]
+    match: partial
+    note: >-
+      The isomorphism of algebras with its values on the vectors, over
+      commutative rings. That it respects the degrees was not found. It
+      follows from the values, since both sides are generated by the vectors,
+      which have degree 1.
+    checked: 2026-12-26
+  - decl: [TauCeti.gradedTensorGrading, TauCeti.tmul_mem_gradedTensorGrading,
+      TauCeti.instGradedAlgebraGradedTensorGrading]
+    source: tauceti
+    match: related
+    note: >-
+      The degrees of the graded tensor product of two graded algebras, which
+      make it a graded algebra. The isomorphism of the page is not among these
+      declarations.
+    checked: 2026-12-26
+
+prop:even-clifford-algebra:
+  - decl: [CliffordAlgebra.equivEven, CliffordAlgebraQuaternion.equiv]
+    match: partial
+    note: >-
+      The case a = −1, for modules over commutative rings. The second
+      declaration identifies the Clifford algebra of −x² − y² with the
+      quaternions, so the two give the statement on ℝ³. The value of the first
+      one at x is the value of the page at −x. The case of a general a was not
+      found.
+    checked: 2026-12-26
+  - decl: [TauCeti.CliffordAlgebra.evenProdSMulSqEquiv,
+      TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι,
+      TauCeti.realCliffordZeroTwoEquivQuaternion]
+    source: tauceti
+    match: general
+    note: >-
+      For a module over a commutative ring and a unit a the even Clifford
+      algebra of Q(x) + at² is isomorphic to Cl(−a⁻¹Q), and the vector x of
+      the latter belongs to −a⁻¹(0, 1)(x, 0). The form −aQ of the page is
+      isometric to −a⁻¹Q by x ↦ ax, and this gives the values of the page. The
+      statement on ℝ³ is the case a = −1 and Q = −x² − y², with the last
+      declaration.
+    checked: 2026-12-26
+
+thm:clifford-algebra-hyperbolic:
+  - decl: [TauCeti.SpinPolarizationData.hyperbolic,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd_apply,
+      TauCeti.spinAction_ι_wedge, TauCeti.spinAction_ι_contract,
+      TauCeti.SpinPolarizationData.cliffordEquivMatrix]
+    source: tauceti
+    match: general
+    note: >-
+      The second declaration is the isomorphism of Cl(Q) with the
+      endomorphisms of Λ(W) for every quadratic form Q on a space of dimension
+      2r that is the direct sum of two subspaces W and W′ on which Q is zero,
+      where the polar form identifies W′ with the dual of W. By the first one
+      the form of the page, on W* ⊕ W in this order, is such a form. By the
+      next three the vectors of W act by the exterior product, and those of W′
+      by contraction. The last declaration is the isomorphism with the
+      matrices.
+    checked: 2026-12-26
+
+cor:clifford-algebra-hyperbolic-ring:
+  - decl: [TauCeti.SpinPolarizationData.hyperbolic, TauCeti.spinAction,
+      TauCeti.spinAction_ι_wedge, TauCeti.spinAction_ι_contract,
+      TauCeti.spinAction_surjective,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd_apply,
+      TauCeti.SpinPolarizationData.cliffordEquivMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The first five declarations give the homomorphism with the values of the
+      page over every commutative ring, and that it is surjective. The last
+      three say that it is an isomorphism, and give the matrices, if R is a
+      field. In general this follows, since both sides are free modules of the
+      same finite rank.
+    checked: 2026-12-26
+
+# 12-algebraic-dual-spaces
+
+def:dual-module:
+  - decl: [Module.Dual, LinearMap.dualMap, Module.Dual.eval,
+      Module.IsReflexive]
+    match: definition
+    note: >-
+      The four notions in the order of the page, for modules over a commutative
+      semiring.
+    checked: 2026-12-27
+
+prop:transpose-of-linear-maps:
+  - decl: [Module.Dual.transpose, LinearMap.dualMap_id,
+      LinearMap.dualMap_comp_dualMap, LinearEquiv.dualMap,
+      LinearMap.dualMap_injective_of_surjective, Module.Dual.eval_naturality,
+      Module.dualProdDualEquivDual]
+    match: same
+    note: >-
+      The first is the linear map of (1), the next three are (2), and the last
+      three are (3), (4), and (5).
+    checked: 2026-12-27
+
+prop:dual-basis:
+  - decl: [Module.Basis.constr, Module.Basis.eval_injective,
+      Module.Basis.dualBasis, Module.Basis.coe_dualBasis,
+      Module.Basis.sum_dual_apply_smul_coord, Module.Basis.eval_range]
+    match: partial
+    note: >-
+      The first is (1), for linear maps to any module. The second is the last
+      claim of (2), and the others are (3). The linear independence of the
+      coordinates of an infinite basis and (4) are not among the declarations.
+    checked: 2026-12-27
+
+prop:extension-of-linear-functionals:
+  - decl: [Subspace.dualRestrict_surjective,
+      Submodule.exists_dual_map_eq_bot_of_notMem,
+      Module.Projective.exists_dual_eq_one,
+      Module.forall_dual_apply_eq_zero_iff]
+    match: same
+    note: >-
+      The extension of a linear functional on a subspace, a functional that is 0
+      on a subspace but not at a vector outside of it, a functional with the
+      value 1 at a nonzero vector, and the vector on which all functionals are
+      0. The second one is stated for submodules with projective quotients, and
+      it gives a value that is not 0, which can be scaled to 1 over a field.
+    checked: 2026-12-27
+
+def:dual-annihilator:
+  - decl: [Submodule.dualAnnihilator, Submodule.dualCoannihilator]
+    match: definition
+    note: >-
+      The annihilator in the dual module and the common kernel of a submodule of
+      the dual module.
+    checked: 2026-12-27
+
+prop:dual-annihilator-rules:
+  - decl: [Submodule.dualAnnihilator_gc,
+      Submodule.le_dualAnnihilator_dualCoannihilator,
+      Submodule.le_dualCoannihilator_dualAnnihilator,
+      Submodule.dualAnnihilator_dualCoannihilator_dualAnnihilator,
+      Submodule.dualCoannihilator_dualAnnihilator_dualCoannihilator,
+      Submodule.dualAnnihilator_sup_eq, Submodule.dualCoannihilator_sup_eq,
+      Subspace.dualAnnihilator_dualCoannihilator_eq,
+      Subspace.dualAnnihilator_inf_eq,
+      Subspace.dualAnnihilator_le_dualAnnihilator_iff]
+    match: same
+    note: >-
+      The first is (1), as a Galois connection, the next four are (2), the next
+      two are (3), and the last three are (4).
+    checked: 2026-12-27
+
+thm:duality-subspaces-quotients:
+  - decl: [Submodule.dualQuotEquivDualAnnihilator,
+      Subspace.quotAnnihilatorEquiv,
+      Subspace.finrank_add_finrank_dualAnnihilator_eq]
+    match: partial
+    note: >-
+      The first is (1), the second is (2), and the third is the last claim of
+      (3). The dimension of the annihilator of a subspace of finite codimension
+      follows from the first and from the dimension of a dual space.
+    checked: 2026-12-27
+
+thm:kernel-image-transpose:
+  - decl: [LinearMap.ker_dualMap_eq_dualAnnihilator_range,
+      LinearMap.range_dualMap_eq_dualAnnihilator_ker,
+      LinearMap.dualMap_injective_iff, LinearMap.dualMap_surjective_iff,
+      LinearMap.finrank_range_dualMap_eq_finrank_range]
+    match: partial
+    note: >-
+      The first two are (1), the next two are (2), and the last one is the claim
+      on dimensions in (3). There finrank is 0 for spaces of infinite dimension.
+      The isomorphism of (3) is not among the declarations.
+    checked: 2026-12-27
+
+thm:finite-codimension-duality:
+  - decl: [Subspace.finiteDimensional_quot_dualCoannihilator_iff,
+      Subspace.quotDualCoannihilatorToDual_bijective,
+      Subspace.dualCoannihilator_dualAnnihilator_eq,
+      Subspace.orderIsoFiniteCodimDim, Subspace.orderIsoFiniteDimensional]
+    match: same
+    note: >-
+      The first three are (1). The second one says that the map from the
+      quotient to the dual space of the given subspace, which has finite
+      dimension, is bijective, so the two dimensions are equal. The last two are
+      (2), as isomorphisms of ordered sets onto the opposite order.
+    checked: 2026-12-27
+
+lem:dimension-of-sequence-space:
+  - decl: max_aleph0_card_le_rank_fun_nat
+    match: general
+    note: >-
+      For the functions from the natural numbers to a division ring.
+    checked: 2026-12-27
+
+thm:erdos-kaplansky:
+  - decl: [rank_fun_infinite, rank_dual_eq_card_dual_of_aleph0_le_rank]
+    match: same
+    note: >-
+      The two claims. The cardinal of the space is written as the cardinal of
+      the set of functions, and of the dual space.
+    checked: 2026-12-27
+
+cor:infinite-dimensional-dual:
+  - decl: [lift_rank_lt_rank_dual,
+      Basis.linearEquiv_dual_iff_finiteDimensional]
+    match: partial
+    note: >-
+      The inequality, and the equivalence of (1) and (2). That a reflexive space
+      has finite dimension is not among the declarations.
+    checked: 2026-12-27
+
+def:perfect-pairing:
+  - decl: LinearMap.IsPerfPair
+    match: definition
+    note: >-
+      A pairing is a linear map from the first module to the dual of the second.
+    checked: 2026-12-27
+
+prop:perfect-pairings:
+  - decl: [Module.IsReflexive.of_isPerfPair,
+      LinearMap.IsPerfPair.of_bijective, LinearMap.IsPerfPair.of_injective,
+      LinearMap.IsPerfPair.of_injective', Module.finrank_of_isPerfPair]
+    match: partial
+    note: >-
+      The first two are (2), and the others are (3). Item (1) follows from the
+      definitions.
+    checked: 2026-12-27
+
+# 13-matrices-of-linear-maps
+
+def:matrix-of-a-linear-map:
+  - decl: [LinearMap.toMatrix, LinearMap.toMatrix_apply]
+    match: definition
+    note: >-
+      The matrix is given by a linear isomorphism from the linear maps to the
+      matrices. The second declaration says that its entries are the coordinates
+      of the images of the elements of the basis.
+    checked: 2026-12-27
+
+thm:matrices-and-linear-maps:
+  - decl: [LinearMap.toMatrix, LinearMap.toMatrix_mulVec_repr,
+      LinearMap.toMatrix_comp, LinearMap.toMatrixAlgEquiv]
+    match: partial
+    note: >-
+      Items (1), (2), and (3), and the first claim of (4), in this order. The
+      matrix of the inverse of an isomorphism is not among the declarations.
+    checked: 2026-12-27
+
+prop:change-of-basis:
+  - decl: [Module.Basis.toMatrix_mul_toMatrix_flip,
+      Module.Basis.toMatrix_mulVec_repr,
+      basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix]
+    match: partial
+    note: >-
+      The first two are (1), and the third is (2). Item (3) is not among the
+      declarations.
+    checked: 2026-12-27
+
+prop:matrix-of-the-transpose:
+  - decl: [LinearMap.toMatrix_transpose, Matrix.toLin_transpose]
+    match: same
+    note: >-
+      The second one is the statement for the linear map of a matrix.
+    checked: 2026-12-27
+
+def:rank-of-a-matrix:
+  - decl: [Matrix.rank, Matrix.finrank_span_range_col,
+      Matrix.rank_eq_finrank_range_toLin]
+    match: definition
+    note: >-
+      Over any semiring, the rank is the rank of the module that is spanned by
+      the columns. The third declaration says that it is the rank of the image
+      of a linear map with this matrix.
+    checked: 2026-12-27
+
+thm:row-rank-column-rank:
+  - decl: [Matrix.rank_transpose, Matrix.rank_eq_finrank_span_row]
+    match: same
+    note: >-
+      The two claims, for matrices over a field.
+    checked: 2026-12-27
+
+prop:rank-inequalities:
+  - decl: [Matrix.rank_le_card_height, Matrix.rank_le_card_width,
+      Matrix.rank_submatrix_le, Matrix.rank_mul_le,
+      Matrix.rank_mul_eq_left_of_isUnit_det,
+      Matrix.rank_mul_eq_right_of_isUnit_det]
+    match: partial
+    note: >-
+      The first three are (1), the fourth is (2), and the last two are (3), over
+      commutative rings with the strong rank condition or over all commutative
+      rings. The rank of a sum of matrices is not among the declarations.
+    checked: 2026-12-27
+
+thm:sylvester-rank-inequality:
+  - decl: [Matrix.rank_mul_ge, Matrix.rank_add_rank_le_card_of_mul_eq_zero]
+    match: general
+    note: >-
+      The inequality holds for matrices over an integral domain. The second
+      declaration is the special case, over a field.
+    checked: 2026-12-27
+
+thm:rank-normal-form:
+  - decl: Matrix.exists_rank_normal_form
+    match: partial
+    note: >-
+      The normal form for square matrices.
+    checked: 2026-12-27
+
+prop:rank-and-surjectivity:
+  - decl: [Matrix.mulVec_injective_iff,
+      Matrix.mulVec_surjective_iff_rank_eq_card,
+      Matrix.mulVec_surjective_iff_exists_right_inverse,
+      Matrix.rank_of_isUnit, Matrix.linearIndependent_col_iff_isUnit,
+      Matrix.mulVec_surjective_iff_isUnit]
+    match: partial
+    note: >-
+      The first is a part of (1): the map is injective if and only if the
+      columns are linearly independent. The next two are parts of (2), on the
+      rank and on right inverses of a matrix whose map is surjective. The others
+      treat square matrices.
+    checked: 2026-12-27
+
+prop:rank-of-gram-matrices:
+  - decl: [Matrix.ker_mulVecLin_transpose_mul_self,
+      Matrix.rank_transpose_mul_self, Matrix.rank_self_mul_transpose,
+      Matrix.ker_mulVecLin_conjTranspose_mul_self,
+      Matrix.rank_conjTranspose_mul_self, Matrix.rank_self_mul_conjTranspose,
+      Matrix.rank_conjTranspose]
+    match: general
+    note: >-
+      The first three are (1), over any ordered field, and the others are (2),
+      over fields with an involution and a compatible order.
+    checked: 2026-12-27
+
+# 14-gaussian-elimination
+
+def:elementary-matrices:
+  - decl: [Matrix.transvection, Matrix.rowScale, Matrix.swap]
+    match: definition
+    note: >-
+      The three kinds of matrices in the order of the page. The factor of a row
+      can be any element of the ring there.
+    checked: 2026-12-27
+
+prop:elementary-row-operations:
+  - decl: [Matrix.transvection_mul_apply_same,
+      Matrix.transvection_mul_apply_of_ne, Matrix.mul_transvection_apply_same,
+      Matrix.rowScale_mul, Matrix.swap_mul_apply_left,
+      Matrix.swap_mul_apply_right, Matrix.swap_mul_of_ne,
+      Matrix.transvection_mul_transvection_same, Matrix.rowScale_mul_rowScale,
+      Matrix.det_transvection_of_ne]
+    match: partial
+    note: >-
+      The first seven are (1), the next two are the products that give the
+      inverses of transvections and of diagonal matrices in (2), and the last
+      one is the first claim of (3). The other two determinants are not among
+      the declarations.
+    checked: 2026-12-27
+
+def:row-echelon-form:
+  - decl: [Matrix.IsRowEchelon, Matrix.IsReducedRowEchelon,
+      Matrix.IsLeadingEntry, Matrix.IsPivotedBy, Matrix.RowEquivalent]
+    match: definition
+    note: >-
+      The echelon form is defined by the criterion that is stated after the
+      definition of the page. A pivot is called a leading entry. IsPivotedBy
+      adds a function that gives the column of the pivot of every row.
+    checked: 2026-12-27
+
+prop:pivots-and-rank:
+  - decl: [Matrix.IsPivotedBy.rank_eq, Echelon.Decomposition.rank_eq]
+    match: partial
+    note: >-
+      The rank is the number of the rows with a pivot, for matrices in echelon
+      form over an integral domain and for matrices that are brought to this
+      form by a lower triangular matrix and a permutation of the rows. The bases
+      of the row space and of the column space are not among the declarations.
+    checked: 2026-12-27
+
+prop:row-equivalence:
+  - decl: [Matrix.rowEquivalent_swap, Matrix.rowEquivalent_rowScale,
+      Matrix.rowEquivalent_transvection]
+    match: partial
+    note: >-
+      A matrix is row equivalent to the matrices that arise from it by an
+      elementary row operation. So (2) implies (1). The other implications are
+      not among the declarations.
+    checked: 2026-12-27
+
+thm:reduction-by-transvections:
+  - decl: Matrix.Pivot.exists_list_transvec_mul_diagonal_mul_list_transvec
+    match: same
+    note: >-
+      The products are given by lists of transvections.
+    checked: 2026-12-27
+
+thm:special-linear-group-transvections:
+  - decl: Matrix.SpecialLinearGroup.exists_list_transvec_mul_diagonal_mul_list_transvec
+    match: partial
+    note: >-
+      A matrix with the determinant 1 is the product of transvections, of a
+      diagonal matrix with the determinant 1, and of transvections. The proof of
+      the page shows that the diagonal matrix is also a product of
+      transvections. Item (2) is not among the declarations.
+    checked: 2026-12-27
+
+prop:commuting-with-transvections:
+  - decl: [Matrix.mem_range_scalar_iff_commute_transvectionStruct,
+      Matrix.center_eq_range,
+      Matrix.GeneralLinearGroup.center_eq_range_scalar,
+      Matrix.SpecialLinearGroup.mem_center_iff]
+    match: same
+    note: >-
+      The equivalence, and the centres of the ring of matrices, of the general
+      linear group, and of the special linear group.
+    checked: 2026-12-27
+
+# 15-schur-complements
+
+thm:block-factorisation:
+  - decl: [Matrix.fromBlocks_eq_of_invertible₁₁,
+      Matrix.fromBlocks_eq_of_invertible₂₂]
+    match: same
+    note: >-
+      The two factorisations. The Schur complement has no name of its own there.
+    checked: 2026-12-27
+
+thm:schur-determinant-formula:
+  - decl: [Matrix.det_fromBlocks₁₁, Matrix.det_fromBlocks₂₂]
+    match: same
+    note: >-
+      The two formulas.
+    checked: 2026-12-27
+
+thm:inverse-of-a-block-matrix:
+  - decl: [Matrix.isUnit_fromBlocks_iff_of_invertible₁₁,
+      Matrix.invOf_fromBlocks₁₁_eq,
+      Matrix.isUnit_fromBlocks_iff_of_invertible₂₂,
+      Matrix.invOf_fromBlocks₂₂_eq]
+    match: same
+    note: >-
+      The criterion and the formula for the block in the upper left corner, and
+      those for the block in the lower right corner.
+    checked: 2026-12-27
+
+thm:matrix-determinant-lemma:
+  - decl: [Matrix.det_add_mul, Matrix.det_add_replicateCol_mul_replicateRow]
+    match: same
+    note: >-
+      The two formulas. The matrix A is supposed to have a determinant that is a
+      unit.
+    checked: 2026-12-27
+
+thm:woodbury-identity:
+  - decl: [Matrix.add_mul_mul_inv_eq_sub, Matrix.invOf_add_mul_mul]
+    match: partial
+    note: >-
+      The formula, in two versions, if the matrix with the inverse on the right
+      side is invertible. That this is also necessary follows from the criterion
+      for the inverse of a block matrix.
+    checked: 2026-12-27
+
+def:block-triangular-matrix:
+  - decl: [Matrix.BlockTriangular, Matrix.IsUpperTriangular]
+    match: definition
+    note: >-
+      The blocks are given by a function from the set of indices to an ordered
+      set, so that the indices of a block need not be consecutive.
+    checked: 2026-12-27
+
+prop:block-triangular-matrices:
+  - decl: [Matrix.BlockTriangular.add, Matrix.BlockTriangular.mul,
+      Matrix.BlockTriangular.det_fintype,
+      Matrix.blockTriangular_inv_of_blockTriangular]
+    match: same
+    note: >-
+      The first two are (1), and the others are (2) and (3).
+    checked: 2026-12-27
+
+def:direct-limit-of-modules:
+  - decl: [Module.DirectLimit, Module.DirectLimit.of, Module.DirectLimit.of_f]
+    match: definition
+    note: >-
+      The same quotient of the direct sum, for modules over a semiring and for
+      any index set with a preorder. It is formed with the congruence relation
+      that is generated by ι_i(x) ~ ι_j(f_ij(x)). The conditions on the maps
+      f_ij (DirectedSystem) and the directed order (IsDirectedOrder, Nonempty)
+      are not part of the definition; they are assumed where they are needed.
+      The last declaration is the equation f_j f_ij = f_i.
+    checked: 2026-12-27
+
+prop:direct-limits-of-modules:
+  - decl: [Module.DirectLimit.lift, Module.DirectLimit.lift_of,
+      Module.DirectLimit.hom_ext, Module.DirectLimit.exists_of,
+      Module.DirectLimit.of.zero_exact, Module.DirectLimit.lift_injective,
+      Module.fgSystem.equiv, Submodule.FG.directLimit]
+    match: partial
+    note: >-
+      The first three are (1), the next two are (2), and the last two, which
+      are two versions of the same isomorphism, are (4). Of (3) only a special
+      case is there: lift_injective says that the map on the direct limit is
+      injective if all maps h_i are injective.
+    checked: 2026-12-27
+
+thm:tensor-products-and-direct-limits:
+  - decl: [TensorProduct.directLimitLeft, TensorProduct.directLimitLeft_tmul_of,
+      TensorProduct.directLimitLeft_symm_of_tmul,
+      TensorProduct.directLimitRight, TensorProduct.directLimitRight_tmul_of]
+    match: partial
+    note: >-
+      Item (1), for a direct limit in the first and in the second factor, over
+      a commutative semiring and without the assumption that the index set is
+      directed. The isomorphism is written in the direction from
+      (lim M_i) ⊗ N to lim (M_i ⊗ N). Item (2) follows with
+      Module.DirectLimit.exists_of and Module.DirectLimit.of.zero_exact, but it
+      is not stated in Mathlib. No declaration was found in Mathlib for (3).
+    checked: 2026-12-27
+  - decl: [Module.DirectLimit.exists_lTensor_of_eq,
+      Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq,
+      Module.DirectLimit.exists_lTensor_eq_of_lTensor_of_eq, Module.Flat.of_isColimit]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (2), over a commutative semiring. The first says that every
+      element of N ⊗ M comes from some N ⊗ M_i; here the direct limit is the second factor.
+      The next two say that two elements of M_i ⊗ N or of N ⊗ M_i with the same image in
+      the limit have the same image for some j ≥ i, and the criterion for 0 is the case in
+      which one of them is 0. The last one is (3) in the language of categories: a colimit
+      of flat modules over a small filtered category is flat, for a commutative ring, an
+      index category, and modules in one universe. A directed set is such a category, and
+      the direct limit is the colimit. With Mathlib this is the whole theorem, up to the
+      universes in (3).
+    checked: 2026-12-27
+
+prop:finitely-generated-submodules-and-tensors:
+  - decl: [TensorProduct.exists_finite_submodule_of_setFinite,
+      TensorProduct.eq_zero_of_fg_of_subtype_eq_zero,
+      Submodule.FG.exists_rTensor_fg_inclusion_eq,
+      TensorProduct.rTensor_injective_of_forall_fg_rTensor_injective]
+    match: partial
+    note: >-
+      The first is (1). The second and the third are (2) for one tensor, or for
+      two tensors with the same image, and only the first factor is replaced by
+      a finitely generated submodule. The last one is close to (4): it assumes
+      that M' ⊗ N → M ⊗ N is injective for all finitely generated submodules M'
+      of M, and concludes this for all submodules. No declaration was found for
+      (3).
+    checked: 2026-12-27
+
+def:finitely-presented-module:
+  - decl: [Module.FinitePresentation, Module.FinitePresentation.exists_fin',
+      Module.finitePresentation_of_free_of_surjective]
+    match: definition
+    note: >-
+      Mathlib asks for a finite set s that generates M such that the kernel of
+      the map from the free module on s to M is finitely generated. The second
+      declaration gives the exact sequence of the page, and the third one the
+      converse. The definition is for modules over a semiring, and the other
+      two are for left modules over a ring.
+    checked: 2026-12-27
+
+thm:tensor-products-and-products:
+  - decl: [TensorProduct.piRightHom, TensorProduct.piRightHom_tmul,
+      TensorProduct.piScalarRightHom, TensorProduct.piRight]
+    match: related
+    note: >-
+      The first two are the map τ_M for any family, and the third one is the
+      map M ⊗ R^A → M^A. The last one is the isomorphism for a finite index set
+      and any module M. The equivalences of the theorem were not found in
+      Mathlib.
+    checked: 2026-12-27
+  - decl: TensorProduct.piRightHom_bijective_of_finitePresentation
+    source: tauceti
+    match: partial
+    note: >-
+      One implication of (2): if M is finitely presented, then τ_M is bijective for every
+      family of modules, finite or not. This is the step from (a) to (b), and (c) is the
+      case Q_a = R. The converses in (2), and all of (1), were found in neither library.
+    checked: 2026-12-27
+
+def:trivially-vanishing-tensor:
+  - decl: TensorProduct.VanishesTrivially
+    match: definition
+    note: >-
+      The same condition with the same roles of the two modules: the new
+      elements belong to the second module N, and the relations are between
+      the given elements of the first module M. The families are indexed by any
+      finite type.
+    checked: 2026-12-27
+
+thm:equational-criterion-for-vanishing:
+  - decl: [TensorProduct.sum_tmul_eq_zero_of_vanishesTrivially,
+      TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero,
+      TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero_of_rTensor_injective]
+    match: partial
+    note: >-
+      The first is one direction of (1), in M ⊗ N. The second is the
+      equivalence in (1) if the elements x_i generate M, and it gives (1) if it
+      is applied to M'. The third is (2). The choice of the elements z_j in a
+      given generating set and item (3) are not part of the declarations.
+    checked: 2026-12-27
+
+prop:trivial-vanishing-and-injectivity:
+  - decl: [TensorProduct.forall_vanishesTrivially_iff_forall_rTensor_injective,
+      TensorProduct.forall_vanishesTrivially_iff_forall_fg_rTensor_injective,
+      Module.Flat.iff_rTensor_injectiveₛ, Module.Flat.rTensor_preserves_injective_linearMap,
+      Module.Flat.tfae_equational_criterion, Module.Flat.iff_rTensor_injective,
+      Module.Flat.iff_lift_lsmul_comp_subtype_injective]
+    match: same
+    note: >-
+      The first two are (1): the equivalence of (a) and (b) and that of (a) and
+      (c). The third one is the equivalence of (a) and (b) in (2), with the
+      condition (1)(b) for all submodules of all modules M; there M is in the
+      universe of R, and by the fourth one the maps are injective for a flat N
+      and modules M in every universe. The fifth one contains the equivalence of
+      (a) and (c) in (2), with the conditions (1)(a) and (1)(b) for M = R, and
+      the sixth one has the condition (1)(c) for M = R. The last one is the
+      equivalence of (a) and (d) in (2).
+    checked: 2026-12-27
+
+prop:vanishing-of-pure-tensors:
+  - decl: LinearIndependent.tmul_of_isDomain
+    match: partial
+    note: >-
+      Item (4) is the case of families with one element: over an integral
+      domain the products of the elements of two linearly independent families
+      are linearly independent, and a family with one element x is linearly
+      independent if and only if Ann(x) = 0.
+    checked: 2026-12-27
+  - decl: LinearMap.ker_tensorProductMk
+    match: partial
+    note: >-
+      Item (1), with the module R/I in place of Rx, for any ideal I of R: the kernel of the
+      map N → R/I ⊗ N with y ↦ 1 ⊗ y is IN. The module Rx is isomorphic to R/I for
+      I = Ann(x), and x corresponds to the class of 1.
+    checked: 2026-12-27
+  - decl: [TensorProduct.quotTensorQuotEquivQuotSup,
+      TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk,
+      TauCeti.element_annihilator_flat_baseChange]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two give (2), with R/I and R/J in place of Rx and Ry: the isomorphism of
+      R/I ⊗ R/J with R/(I + J) takes the product of the classes of 1 to the class of 1,
+      which is 0 if and only if I + J = R. The last one is (3) for a commutative R-algebra
+      N that is flat: the annihilator of 1 ⊗ x in N is the ideal Ann(x)N. Item (3) for an
+      arbitrary flat module N was found in neither library.
+    checked: 2026-12-27
+
+def:linearly-disjoint-submodules:
+  - decl: [Submodule.LinearDisjoint, Submodule.mulMap, Submodule.mulMap_range,
+      Submodule.LinearDisjoint.mulMap, Subalgebra.LinearDisjoint,
+      Subalgebra.linearDisjoint_iff_injective, IntermediateField.LinearDisjoint,
+      IntermediateField.linearDisjoint_iff']
+    match: definition
+    note: >-
+      The first four are the notion for submodules, for semirings R and S with R
+      commutative, the map from M ⊗ N to S, its image M * N, and the isomorphism
+      of M ⊗ N with M * N. The others are the notions for subalgebras and for
+      fields. IntermediateField.LinearDisjoint compares an intermediate field
+      with any field that has compatible homomorphisms from the ground field and
+      to the large field, and linearDisjoint_iff' is the case of two
+      intermediate fields. Right linear independence of a family m over N has no
+      name there; it is written as ker (Submodule.mulLeftMap N m) = ⊥, and left
+      linear independence of n over M as ker (Submodule.mulRightMap M n) = ⊥.
+    checked: 2026-12-27
+
+prop:properties-of-linear-disjointness:
+  - decl: [Submodule.linearDisjoint_op, Submodule.linearDisjoint_comm_of_commute,
+      Submodule.LinearDisjoint.symm_of_commute, Submodule.linearDisjoint_comm,
+      Submodule.LinearDisjoint.map, Submodule.LinearDisjoint.bot_left,
+      Submodule.LinearDisjoint.bot_right, Submodule.LinearDisjoint.one_left,
+      Submodule.LinearDisjoint.one_right,
+      Subalgebra.LinearDisjoint.include_range]
+    match: partial
+    note: >-
+      The first is (1), the next three are (2), map is (3), the next four are
+      (4), where 1 is the submodule R1, and the last one is (5). In (3) only the
+      implication from S to T is there. All are proved for semirings.
+    checked: 2026-12-27
+
+thm:linear-disjointness-and-independence:
+  - decl: [Submodule.LinearDisjoint.linearIndependent_left_of_flat,
+      Submodule.LinearDisjoint.linearIndependent_right_of_flat,
+      Submodule.LinearDisjoint.of_basis_left,
+      Submodule.LinearDisjoint.of_basis_right,
+      IntermediateField.LinearDisjoint.linearIndependent_left,
+      IntermediateField.LinearDisjoint.linearIndependent_right,
+      IntermediateField.LinearDisjoint.of_basis_left,
+      IntermediateField.LinearDisjoint.of_basis_right]
+    match: partial
+    note: >-
+      The first two are (1), and the next two are one implication of (2); the
+      last four are the forms for fields. Left and right in the names say
+      whether the family is in M or in N. The other implication of (2) is there only if the
+      other module is flat, by (1). The equivalence (3) is not stated; it
+      follows from these declarations, since modules over a field are free.
+    checked: 2026-12-27
+
+thm:products-of-independent-families:
+  - decl: [Submodule.LinearDisjoint.linearIndependent_mul_of_flat,
+      Submodule.LinearDisjoint.linearIndependent_mul_of_flat_left,
+      Submodule.LinearDisjoint.linearIndependent_mul_of_flat_right,
+      Submodule.LinearDisjoint.of_basis_mul,
+      Subalgebra.LinearDisjoint.sup_free_of_free,
+      Subalgebra.LinearDisjoint.rank_sup_of_free,
+      Subalgebra.LinearDisjoint.finrank_sup_of_free,
+      Subalgebra.LinearDisjoint.of_finrank_sup_of_free]
+    match: partial
+    note: >-
+      The first three are (1), and of_basis_mul is one implication of (2), whose
+      converse is a case of (1). The formula for the rank in (2) and the
+      criterion (3) are there only for two subalgebras A and B of a commutative
+      algebra, whose product is A ⊔ B; the ranks are cardinals in
+      rank_sup_of_free and natural numbers in the last two. The equivalence (4)
+      is not stated.
+    checked: 2026-12-27
+
+prop:submodules-of-linearly-disjoint-submodules:
+  - decl: [Submodule.LinearDisjoint.of_le_left_of_flat,
+      Submodule.LinearDisjoint.of_le_right_of_flat,
+      Submodule.LinearDisjoint.of_le_of_flat_right,
+      Submodule.LinearDisjoint.of_le_of_flat_left,
+      Submodule.LinearDisjoint.of_linearDisjoint_fg,
+      Submodule.LinearDisjoint.of_linearDisjoint_fg_left,
+      Submodule.LinearDisjoint.of_linearDisjoint_fg_right,
+      Submodule.LinearDisjoint.of_left_le_one_of_flat,
+      Submodule.LinearDisjoint.of_right_le_one_of_flat]
+    match: same
+    note: >-
+      The first two are (1), the next two are (2), of_linearDisjoint_fg is (3),
+      and the last two are (4). In of_linearDisjoint_fg_left and
+      of_linearDisjoint_fg_right only one of the two modules is replaced by its
+      finitely generated submodules.
+    checked: 2026-12-27
+
+thm:intersection-of-linearly-disjoint-submodules:
+  - decl: [Submodule.LinearDisjoint.not_linearIndependent_pair_of_commute_of_flat,
+      Submodule.LinearDisjoint.rank_inf_le_one_of_commute_of_flat,
+      Submodule.LinearDisjoint.rank_le_one_of_commute_of_flat_of_self,
+      Submodule.LinearDisjoint.not_linearIndependent_pair_of_flat,
+      Submodule.LinearDisjoint.rank_inf_le_one_of_flat,
+      Submodule.LinearDisjoint.rank_le_one_of_flat_of_self]
+    match: same
+    note: >-
+      The first three are (1), (2), and (3), and the last three are the same for
+      a commutative algebra S.
+    checked: 2026-12-27
+
+thm:linearly-disjoint-subalgebras:
+  - decl: [Subalgebra.LinearDisjoint.mulMap, Subalgebra.mulMap_range,
+      Subalgebra.LinearDisjoint.basisOfBasisLeft,
+      Subalgebra.LinearDisjoint.basisOfBasisRight,
+      Subalgebra.LinearDisjoint.linearIndependent_left_op_of_flat,
+      Subalgebra.LinearDisjoint.of_basis_left_op,
+      Subalgebra.LinearDisjoint.linearIndependent_right_of_flat,
+      Subalgebra.LinearDisjoint.of_basis_right,
+      Subalgebra.LinearDisjoint.rank_inf_eq_one_of_commute_of_flat_of_inj,
+      Subalgebra.LinearDisjoint.rank_eq_one_of_commute_of_flat_of_self_of_inj,
+      Subalgebra.LinearDisjoint.inf_eq_bot_of_commute,
+      Subalgebra.LinearDisjoint.eq_bot_of_commute_of_self]
+    match: partial
+    note: >-
+      The first two are (1) if S is commutative; AB is written A ⊔ B. The bases
+      in (2) are there if S is commutative and A ⊔ B = S. The next four treat
+      any S and give the linear independence in (2), one implication with a
+      hypothesis of flatness; the right B-module S is a module over the opposite
+      ring of B. The last four are (3) and its case A = B, first for a
+      commutative ring R and then for a field. Item (1) for algebras S that are
+      not commutative is not there.
+    checked: 2026-12-27
+
+thm:linearly-disjoint-fields:
+  - decl: [IntermediateField.LinearDisjoint.inf_eq_bot,
+      IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_left_of_isAlgebraic,
+      IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_right_of_isAlgebraic,
+      IntermediateField.LinearDisjoint.rank_sup,
+      IntermediateField.LinearDisjoint.finrank_sup,
+      IntermediateField.LinearDisjoint.of_finrank_sup,
+      IntermediateField.LinearDisjoint.of_finrank_coprime,
+      IntermediateField.LinearDisjoint.of_inf_eq_bot,
+      IntermediateField.LinearDisjoint.iff_inf_eq_bot,
+      IntermediateField.sup_toSubalgebra_of_isAlgebraic]
+    match: partial
+    note: >-
+      The first is (1). The next three are the formulas for the degrees in (2),
+      as cardinals, and rank_sup needs no algebraic extension; finrank_sup is the
+      same formula for finrank. The last one says that LF is the subalgebra
+      generated by L and F if one of them is algebraic, which is the first sentence
+      of (2). The isomorphism in (2) is not stated for LF; it follows from this
+      and Subalgebra.LinearDisjoint.mulMap. The converse in (3), from the degrees
+      to linear disjointness, is in Mathlib only for two finite extensions, by
+      of_finrank_sup. of_finrank_coprime is (4). of_inf_eq_bot and
+      iff_inf_eq_bot are (5) if F is finite over K too.
+    checked: 2026-12-27
+  - decl: [TauCeti.constantCompositum,
+      TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq,
+      TauCeti.finrank_constantCompositum_eq_finrank_of_linearDisjoint,
+      TauCeti.productMap_bijective_of_constantCompositum_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The second and the third are the first criterion in (3): if L/K is finite, then L and
+      F are linearly disjoint over K if and only if [LF : F] = [L : K], for every F. The
+      field LF is constantCompositum there, the intermediate field of E/F that is generated
+      by the image of L; L and F are fields with compatible homomorphisms from K and to E.
+      The last one is the isomorphism in (2), with E = LF and L/K algebraic: the map from
+      F ⊗ L to LF is bijective if F ⊗ L is an integral domain, which holds if L and F are
+      linearly disjoint. Item (5) for an extension F/K that is not finite was found in
+      neither library.
+    checked: 2026-12-27
+
+thm:tensor-products-of-two-extensions:
+  - decl: [IntermediateField.LinearDisjoint.isDomain',
+      IntermediateField.LinearDisjoint.exists_field_of_isDomain,
+      IntermediateField.LinearDisjoint.of_isField',
+      IntermediateField.LinearDisjoint.isField_of_forall,
+      Algebra.TensorProduct.isField_of_isAlgebraic,
+      IntermediateField.LinearDisjoint.isField_of_isAlgebraic',
+      IntermediateField.LinearDisjoint.algEquiv_of_isAlgebraic,
+      Algebra.TensorProduct.isAlgebraic_of_isField]
+    match: same
+    note: >-
+      The first two are the implications of (1), the next two those of (2), the
+      next three are (3), and the last one is (4), for flat algebras over a
+      commutative ring. In isField_of_forall it is enough to consider fields E
+      in one universe that contains those of L and F.
+    checked: 2026-12-27
+
+def:multilinear-map-on-a-family:
+  - decl: [MultilinearMap, MultilinearMap.constLinearEquivOfIsEmpty,
+      MultilinearMap.ofSubsingletonₗ]
+    match: definition
+    note: >-
+      Mathlib's multilinear maps are defined for a family of modules over a
+      semiring with any type of indices, and they are linear with respect to a
+      homomorphism of the rings of scalars. The last two declarations are the
+      cases of the empty family and of a family with one member after the
+      definition. The structure of a module on the multilinear maps is an instance
+      in the same file.
+    checked: 2026-12-27
+
+prop:expansion-of-multilinear-maps:
+  - decl: [MultilinearMap.map_smul_univ, MultilinearMap.map_coord_zero,
+      MultilinearMap.map_sum, MultilinearMap.map_sum_finset,
+      MultilinearMap.map_add_univ]
+    match: general
+    note: >-
+      Over semirings, where the first declaration assumes that the scalars of the
+      module of values commute. The first two are (1), and the second one does not
+      assume that the set of indices is finite. The next two are (2), for finite types and
+      for finite subsets of any types, and the last one is (3).
+      MultilinearMap.map_piecewise_add and MultilinearMap.map_piecewise_smul are the
+      forms for a subset of the variables.
+    checked: 2026-12-27
+
+prop:currying-on-a-family:
+  - decl: [MultilinearMap.currySumEquiv, MultilinearMap.domDomCongrLinearEquiv']
+    match: general
+    note: >-
+      Over commutative semirings, for any types of indices. The first is (1), for a
+      family over a disjoint sum of two types, and the second one is (2), for the
+      inverse of the bijection of the page.
+    checked: 2026-12-27
+  - decl: [multilinearCurryLeftEquiv, multilinearCurryRightEquiv,
+      MultilinearMap.curryMidLinearEquiv, MultilinearMap.curryFinFinset]
+    match: partial
+    note: >-
+      The case of one variable in (1) for families over {0, …, n}, where the
+      variable is the first one, the last one, or any one, and the case of a subset
+      of {0, …, n−1} and its complement for equal modules.
+    checked: 2026-12-27
+
+prop:multilinear-maps-on-bases:
+  - decl: [MultilinearMap.ext_of_span_eq_top, Module.Basis.ext_multilinear,
+      Basis.multilinearMap, Basis.multilinearMap_apply_apply]
+    match: partial
+    note: >-
+      The first is (1), and the second one is (1) for bases. The last two are the
+      basis in (3) with its values, and MultilinearMap.freeFinsuppEquiv is the form
+      for modules of functions with finite support. The formula in (2) is not in
+      Mathlib; for finite bases it is in Tau Ceti. For bases that may be infinite,
+      the formula and the isomorphism in (2) were found neither in Mathlib nor in Tau
+      Ceti; they follow from MultilinearMap.fromDFinsuppEquiv and
+      MultilinearMap.piRingEquiv. The rank in (3) was found in neither library. That
+      the module is free and finitely generated for modules that are so is in the
+      instances Module.Free.multilinearMap and Module.Finite.multilinearMap.
+    checked: 2026-12-27
+  - decl: MultilinearMap.apply_eq_sum_prod_repr_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (2) for finite bases, over commutative semirings: the value of
+      a multilinear map is the sum, over all choices of one basis vector for each
+      variable, of the product of the coordinates times the value on these basis
+      vectors. The existence of a map with given values is not part of it.
+    checked: 2026-12-27
+
+def:tensor-product-of-a-family:
+  - decl: [PiTensorProduct, PiTensorProduct.tprod, PiTensorProduct.isEmptyEquiv,
+      PiTensorProduct.isEmptyEquiv_apply_tprod]
+    match: definition
+    note: >-
+      Over commutative semirings, for any type of indices. Mathlib takes a quotient
+      of the free additive monoid on the pairs of a scalar and an element of the
+      product of the modules, and not of the free module on the product. By the
+      universal property the result is the same. The last two declarations are the
+      case of the empty family.
+    checked: 2026-12-27
+
+thm:universal-property-tensor-product-of-a-family:
+  - decl: [PiTensorProduct.tprod, PiTensorProduct.span_tprod_eq_top,
+      PiTensorProduct.lift, PiTensorProduct.lift.tprod,
+      PiTensorProduct.lift.unique, PiTensorProduct.lift_symm,
+      PiTensorProduct.submodule_span_eq_top, PiTensorProduct.finite]
+    match: partial
+    note: >-
+      Over commutative semirings. The first is the map τ of (1), which is a
+      multilinear map by its type, and the second one is the statement on generators
+      in (1). The next four are (2), and the last two are (5). Of the last sentence
+      in (1) only a form with scalars was found: by PiTensorProduct.nonempty_lifts
+      and PiTensorProduct.mem_lifts_iff every element is a finite sum of multiples of
+      pure tensors, for any set of indices. The uniqueness (3) was found neither in
+      Mathlib nor in Tau Ceti. The comparison (4) with the iterated tensor product is
+      not in Mathlib; its induction step is in Tau Ceti.
+    checked: 2026-12-27
+  - decl: [PiTensorProduct.finSnocEquiv, PiTensorProduct.finSnocEquiv_tmul,
+      PiTensorProduct.finConsEquiv, PiTensorProduct.finConsEquiv_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The step from n to n + 1 factors in (4), over commutative semirings. The first
+      two are the isomorphism from the tensor product of the first n modules,
+      tensored with the last one, to the tensor product of all n + 1 modules, with
+      its values on pure tensors. The last two split off the first module instead.
+      By induction each of them gives (4) for one way of placing the brackets. The
+      statement (4) for n factors was not found: Tau Ceti defines the tensor product
+      of a list of objects of a monoidal category (TauCeti.listTensor), but does not
+      compare it with the tensor product of a family.
+    checked: 2026-12-27
+
+prop:tensor-product-of-a-family-of-maps:
+  - decl: [PiTensorProduct.map, PiTensorProduct.map_tprod,
+      PiTensorProduct.mapMultilinear, PiTensorProduct.map_id,
+      PiTensorProduct.map_comp, PiTensorProduct.congr]
+    match: partial
+    note: >-
+      Over commutative semirings, for any type of indices. The first three are (1),
+      the next two are (2), and the last one is the case of isomorphisms in (3). The
+      case of left inverses is in Tau Ceti. That the tensor product of surjective
+      maps is surjective was found in neither library as a statement; it follows from
+      PiTensorProduct.map_range_eq_span_tprod, which describes the image.
+    checked: 2026-12-27
+  - decl: TauCeti.PiTensorProduct.map_map_of_leftInverse
+    source: tauceti
+    match: partial
+    note: >-
+      The case of left inverses in (3), over commutative semirings and for any type
+      of indices: if every map in one family is a left inverse of the map with the
+      same index in another family, then the same holds for the tensor products of
+      the two families.
+    checked: 2026-12-27
+
+prop:regrouping-tensor-products-of-families:
+  - decl: [PiTensorProduct.subsingletonEquiv,
+      PiTensorProduct.subsingletonEquiv_apply_tprod, PiTensorProduct.reindex,
+      PiTensorProduct.reindex_tprod, PiTensorProduct.map_comp_reindex_eq,
+      PiTensorProduct.tmulEquivDep, PiTensorProduct.tmulEquivDep_apply,
+      MultilinearMap.domCoprodDep]
+    match: partial
+    note: >-
+      Over commutative semirings. The first two are (1), the next three are (2) with
+      its naturality, where the bijection is the inverse of the one on the page, the
+      next two are (4), for a family over a disjoint sum of two types, and the last
+      one is the multilinear map in (5). The regrouping (3) and the naturality of (4)
+      are not in Mathlib, but they are in Tau Ceti. The formula for the linear map in
+      (5) was found in neither library.
+      PiTensorProduct.equivPiTensorComplSingletonTensor splits off one factor, and
+      PiTensorProduct.tmulEquiv is (4) for equal modules.
+    checked: 2026-12-27
+  - decl: [PiTensorProduct.sigmaEquiv, PiTensorProduct.sigmaEquiv_tprod,
+      PiTensorProduct.ext_sigma_tprod, PiTensorProduct.sigmaEquiv_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The regrouping (3), over commutative semirings, for a family over a disjoint
+      sum of types with a finite type of blocks; the blocks may be infinite, as on
+      the page. In this order: the isomorphism, its values, the uniqueness, and the
+      naturality.
+    checked: 2026-12-27
+  - decl: [TauCeti.PiTensorProduct.ext_tprod_tmul_tprod,
+      TauCeti.PiTensorProduct.map_tmulEquivDep, TensorPower.oneEquiv_map]
+    source: tauceti
+    match: partial
+    note: >-
+      Over commutative semirings. The first two are the uniqueness and the naturality
+      in (4), for a family over a disjoint sum of any two types. The last one is the
+      naturality of (1) for the set of indices {0}, also for semilinear maps.
+    checked: 2026-12-27
+
+prop:tensor-product-of-a-family-of-direct-sums:
+  - decl: [PiTensorProduct.ofDirectSumEquiv,
+      PiTensorProduct.ofDirectSumEquiv_tprod_apply,
+      PiTensorProduct.ofDirectSumEquiv_symm_lof_tprod,
+      MultilinearMap.fromDirectSumEquiv, MultilinearMap.fromDirectSumEquiv_lof]
+    match: general
+    note: >-
+      Over commutative semirings. The first three are (1), and the last two are (2),
+      where the isomorphism has the opposite direction. PiTensorProduct.ofDFinsuppEquiv
+      and MultilinearMap.fromDFinsuppEquiv are the forms for families with finite
+      support.
+    checked: 2026-12-27
+
+thm:basis-of-a-tensor-product-of-a-family:
+  - decl: [Basis.piTensorProduct, Basis.piTensorProduct_apply,
+      Basis.piTensorProduct_repr_tprod_apply]
+    match: partial
+    note: >-
+      Over commutative semirings. The declarations are (1), and the last one is the
+      formula for the coordinates. The rank (2) is not in Mathlib; for finite ranks
+      it is in Tau Ceti.
+    checked: 2026-12-27
+  - decl: Module.finrank_piTensorProduct
+    source: tauceti
+    match: partial
+    note: >-
+      The rank (2) as a natural number, for finitely generated free modules over a
+      commutative semiring with the strong rank condition, which every nonzero
+      commutative ring has. For modules of infinite rank the product of cardinals in
+      (2) was found neither in Tau Ceti nor in Mathlib.
+    checked: 2026-12-27
+
+prop:dual-of-a-tensor-product-of-a-family:
+  - decl: [PiTensorProduct.dualDistrib, PiTensorProduct.dualDistrib_apply,
+      PiTensorProduct.dualDistribEquivOfBasis, PiTensorProduct.dualDistribEquiv,
+      PiTensorProduct.dualDistribInvOfBasis_apply]
+    match: partial
+    note: >-
+      The first two are the map θ in (1), over commutative semirings, and the next two
+      are (2) for θ and for modules with finite bases, over commutative rings. The
+      last one is a formula for the inverse of θ in terms of bases: it takes a linear
+      form f to the sum, over all choices of one basis vector for each factor, of the
+      value of f at their tensor product times the tensor product of the
+      corresponding vectors of the dual bases. This contains (3). For two finitely
+      generated projective modules θ is TensorProduct.dualDistribEquiv, which is
+      linked to the proposition on the dual of a tensor product of two modules. For
+      more than two of them the isomorphism follows from a declaration of Tau Ceti.
+    checked: 2026-12-27
+  - decl: [dualTensorHomEquiv, dualTensorHomEquiv_tmul]
+    match: partial
+    note: >-
+      The isomorphism θ_N in (2) for a family with one member, a finitely generated
+      projective module over a commutative semiring, and for any module N, with its
+      values. The maps θ_N for more than one module were found neither in Mathlib nor
+      in Tau Ceti.
+    checked: 2026-12-27
+  - decl: [PiTensorProduct.piTensorHomMap_bijective, PiTensorProduct.piTensorHomEquiv,
+      PiTensorProduct.piTensorHomEquiv_tprod]
+    source: tauceti
+    match: partial
+    note: >-
+      For a finite family of finitely generated projective modules Mᵢ over a
+      commutative semiring and any modules Nᵢ, the canonical map from the tensor
+      product of the modules Hom(Mᵢ, Nᵢ) to Hom(⨂ Mᵢ, ⨂ Nᵢ) is an isomorphism.
+      If all Nᵢ are R, its composite with the isomorphism ⨂ R ≅ R is Mathlib's map
+      θ by definition, so this gives (2) for θ. The isomorphism for θ is not stated
+      as such.
+    checked: 2026-12-27
+
+def:symmetric-power:
+  - decl: [SymmetricPower, SymmetricPower.mk, SymmetricPower.tprod]
+    match: definition
+    note: >-
+      Over commutative semirings, for any type of indices and all its
+      permutations. The module is the quotient of the tensor power by the
+      additive congruence relation that is generated by the pairs of a pure
+      tensor and a permuted one; over a ring this is the quotient by the submodule C
+      of the page. SymmetricPower.mk is the quotient map, and SymmetricPower.tprod
+      is the product of a family. Mathlib has no name for symmetric multilinear
+      maps: they are the multilinear maps f with f.domDomCongr e = f for all
+      permutations e.
+    checked: 2026-12-27
+
+thm:universal-property-of-symmetric-powers:
+  - decl: [SymmetricPower.tprod_equiv, SymmetricPower.domDomCongr_tprod,
+      SymmetricPower.span_tprod_eq_top]
+    match: partial
+    note: >-
+      The first sentence of (1), over commutative semirings: the product is
+      symmetric, in two forms, and the products generate the module. That it is
+      multilinear is part of the definition of SymmetricPower.tprod.
+    checked: 2026-12-27
+  - decl: [SymmetricPower.span_tprod_comp_eq_top_of_span_eq_top,
+      SymmetricPower.finite, SymmetricPower.lift, SymmetricPower.lift_tprod,
+      SymmetricPower.ext, SymmetricPower.equivHomogeneous,
+      SymmetricPower.equivHomogeneous_tprod]
+    source: tauceti
+    match: partial
+    note: >-
+      Over commutative semirings. The first two are the rest of (1). The next
+      three give the existence and the uniqueness in (2), for any type of
+      indices; the isomorphism of modules in (2) was found as one declaration
+      neither in Tau Ceti nor in Mathlib. The last two are (3) for the set of indices
+      {0, …, n-1} and the identity in place of β.
+    checked: 2026-12-27
+
+prop:symmetric-powers-of-quotients-and-free-modules:
+  - decl: [SymmetricPower.map, SymmetricPower.map_tprod, SymmetricPower.map_id,
+      SymmetricPower.map_comp, SymmetricAlgebra.map_surjective,
+      SymmetricAlgebra.ker_map_of_surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are the maps Sⁿ(g) with their composition, over commutative
+      semirings and for any type of indices. They give the first sentence of (2).
+      The last two are (1) for the whole symmetric algebra: a surjective g induces
+      a surjective homomorphism, and over a commutative ring its kernel is the
+      ideal that is generated by the kernel of g. The part of degree n of this ideal
+      is the kernel in (1). The statement for one degree, item (3), and the statement
+      on projective modules were found neither in Tau Ceti nor in Mathlib.
+    checked: 2026-12-27
+  - decl: [Module.Basis.symmetricPower, Module.Basis.symmetricPower_apply,
+      SymmetricPower.free, SymmetricPower.finrank_eq,
+      SymmetricPower.finrank_eq_choose]
+    source: tauceti
+    match: partial
+    note: >-
+      The basis in (4), over commutative semirings and for a basis with any type
+      of indices; the monomials are indexed by the multisets with n elements. The
+      third says that the symmetric powers of a free module are free. The last
+      two are the rank in (5) as a natural number, over commutative semirings with
+      the strong rank condition. For a module of infinite rank they say only that
+      this number is 0 for n ≥ 1; the cardinal of the page is in neither library.
+    checked: 2026-12-27
+
+def:symmetric-tensors:
+  - decl: [TensorPower.symmetricTensors, TensorPower.mem_symmetricTensors,
+      PiTensorProduct.reindexRepresentation]
+    source: tauceti
+    match: definition
+    note: >-
+      Over commutative semirings. The first is the submodule of the symmetric tensors
+      in the tensor power of a module with n factors, for the set of indices
+      {0, …, n-1}, and the second one says that a tensor belongs to it if and only if
+      all permutations of the factors fix it. The third is the action of the
+      permutations of any type ι of indices on the tensor power; the submodule of the
+      page for a finite set I is the module of its invariants
+      (Representation.invariants). In this action σ acts as the map of the page that
+      belongs to the inverse of σ, which gives the same submodule.
+      TensorPower.tprod_const_mem_symmetricTensors says that tensors with equal
+      factors are symmetric.
+    checked: 2026-12-27
+
+thm:symmetrisation-and-symmetric-tensors:
+  - decl: [SymmetricPower.toTensorPower, SymmetricPower.toTensorPower_tprod,
+      SymmetricPower.mk_comp_toTensorPower, SymmetricPower.toTensorPower_mk,
+      SymmetricPower.toTensorPower_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      Over commutative semirings. The map s of (1) with values in the tensor power,
+      not in the submodule of the symmetric tensors; the equation π ∘ s = n!; the
+      formula that the value of s at the class of any tensor t is the sum of the
+      permuted tensors of t, which gives s ∘ π = n! for symmetric tensors; and that s
+      is injective if the multiplication by n! is injective on the symmetric power,
+      which gives one implication in (4) for s. The other statements in (4) and item
+      (5) were found neither in Tau Ceti nor in Mathlib.
+    checked: 2026-12-27
+  - decl: [SymmetricPower.toInvariantsEquiv,
+      SymmetricPower.coe_toInvariantsEquiv_apply,
+      SymmetricPower.toInvariantsEquiv_symm_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement in (2), over commutative rings in which n! is invertible,
+      for a finite type of indices in the universe of the ring: s is an isomorphism
+      from the symmetric power to the invariants of the action of the permutations
+      on the tensor power, which are the symmetric tensors, and its inverse is π
+      divided by n!. The direct sum in (2) was found only for n = 2, in
+      TauCeti.isCompl_symmetricTensors_antisymmetricTensors, where the complement of
+      the symmetric tensors is described as the module of the antisymmetric tensors.
+    checked: 2026-12-27
+  - decl: [TensorPower.mem_symmetricTensors_iff_repr,
+      DividedPowerAlgebra.symmetricTensorEquiv,
+      DividedPowerAlgebra.toTensorPower_prod_dp_eq_sum_tprod]
+    source: tauceti
+    match: partial
+    note: >-
+      Steps to the basis m_α of the symmetric tensors in (3), over commutative
+      semirings and for the indices {0, …, n-1}. The first says that a tensor is
+      symmetric if and only if its coordinates with respect to the product basis do
+      not change if the letters of a word are permuted. The second is an isomorphism,
+      for a free module M, from the part of degree n of the algebra of divided powers
+      to the symmetric tensors. By the third one, the map behind it takes the product
+      of the divided powers of the basis elements to m_α. That the m_α form a basis
+      and the formulas for π(m_α) and s(e^α) are not stated. The basis e^α is
+      Module.Basis.symmetricPower.
+    checked: 2026-12-27
+
+prop:polarisation-over-commutative-rings:
+  - decl: [MultilinearMap.sum_neg_one_pow_card_smul_apply_sum_compl,
+      MultilinearMap.eq_zero_of_apply_const_eq_zero,
+      PiTensorProduct.sum_neg_one_pow_card_smul_tprod_sum_compl,
+      TauCeti.SymmetricAlgebra.span_range_ι_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula in (1) for y = 0, over any ring; there the sum runs
+      over the complement S of A, so that the sign is that of |S|. Together with the
+      symmetry of f it gives (2). The second one says that a symmetric multilinear
+      map that is zero on the diagonal is zero if no nonzero element of N has finite
+      additive order; this gives (2) under this stronger hypothesis. The third is the
+      identity in the tensor power whose image in the symmetric power is the formula
+      in (3). The last one is the second statement in (3) for the part of degree n of
+      the symmetric algebra: if n! is invertible in the commutative ring R, the powers
+      xⁿ generate it. The case y ≠ 0 in (1), the formula in (3) for the symmetric
+      power, and item (4) were found neither in Tau Ceti nor in Mathlib.
+    checked: 2026-12-27
+
+prop:symmetric-powers-of-the-dual-module:
+  - decl: [MvPolynomial.funext, MvPolynomial.IsHomogeneous.funext_of_le_card,
+      MvPolynomial.IsHomogeneous.eq_zero_of_forall_eval_eq_zero_of_le_card]
+    match: partial
+    note: >-
+      Item (2) in terms of polynomials, for any set of variables: the first
+      declaration is the case of an infinite integral domain, and the other two are
+      the case of homogeneous polynomials of degree n over an integral domain with at
+      least n elements. The negative statements in (3) and item (4) were found neither
+      in Mathlib nor in Tau Ceti.
+    checked: 2026-12-27
+  - decl: [SymmetricAlgebra.equivMvPolynomial,
+      SymmetricAlgebra.equivMvPolynomial_ι_apply]
+    match: partial
+    note: >-
+      The isomorphism in (1), if it is applied to the dual module and the dual
+      basis. The map ε into the algebra of functions was found neither in Mathlib nor
+      in Tau Ceti. Its value at a point m is
+      SymmetricAlgebra.lift (Module.Dual.eval R M m), and Tau Ceti has the formula
+      for this value in coordinates.
+    checked: 2026-12-27
+  - decl: [TauCeti.SymmetricAlgebra.map_homogeneousSubmodule_equivMvPolynomial,
+      TauCeti.SymmetricAlgebra.homogeneousSubmoduleEquivMvPolynomial]
+    source: tauceti
+    match: partial
+    note: >-
+      The third sentence of (1), over commutative semirings, for a module with a
+      basis with any type of indices: the isomorphism with the polynomial ring maps
+      the part of degree n onto the homogeneous polynomials of degree n. The second
+      is the isomorphism between these two modules. On the page the module is the
+      dual module with the dual basis.
+    checked: 2026-12-27
+  - decl: [Module.Basis.lift_eval_apply_eq_eval_equivMvPolynomial_dualBasis,
+      TauCeti.SymmetricAlgebra.eq_of_forall_lift_apply_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula at the end of (1), over commutative semirings: for an
+      element P of the symmetric algebra of the dual module, the value at a point is
+      the value of the polynomial F at the coordinates of the point, where the value
+      at a point m is written as the extension of the evaluation at m to the
+      symmetric algebra. The second one says that two elements of the symmetric
+      algebra of a free module over an infinite integral domain are equal if they
+      have the same value at every linear form. For the dual module of M, whose
+      linear forms are the evaluations at the points of M, this is the first
+      statement in (2).
+    checked: 2026-12-27
+
+def:alternatisation-of-a-multilinear-map:
+  - decl: [AlternatingMap, MultilinearMap.alternatization,
+      MultilinearMap.alternatization_apply,
+      AlternatingMap.constLinearEquivOfIsEmpty]
+    match: definition
+    note: >-
+      For any types of indices in the definition of an alternating map, and for
+      finite ones in the alternatisation, which is an additive map to the
+      alternating maps. Mathlib works over semirings; for the alternatisation the
+      values are in an additive group. The last declaration is the case of the empty
+      set of indices after the definition.
+    checked: 2026-12-27
+
+prop:alternatisation-of-multilinear-maps:
+  - decl: [MultilinearMap.alternatization, AlternatingMap.coe_alternatization,
+      MultilinearMap.alternatization_compLinearMap,
+      LinearMap.compMultilinearMap_alternatization]
+    match: partial
+    note: >-
+      The first is (1): the map is additive, and its values are alternating maps by its
+      type. The second one is (2). The last two are (4), for the linear map of the
+      variables and for the linear map of the values. Over a commutative semiring the
+      last one, for the linear map z ↦ rz of the values, says that A(rf) = r A f, which
+      completes (1). For (3) see the link to Tau Ceti.
+    checked: 2026-12-27
+  - decl: MultilinearMap.alternatization_domDomCongr
+    source: tauceti
+    match: partial
+    note: >-
+      The alternatisation commutes with a bijection between two finite types of
+      indices, over semirings, for values in an additive group. For a permutation π of
+      I, together with AlternatingMap.domDomCongr_perm of Mathlib, this is the formula
+      for A(f^π) in (3). For f^π = f and an odd π it gives A f = −A f. That A f = 0
+      then holds also if 2 is not invertible was not found.
+    checked: 2026-12-27
+
+def:product-of-alternating-maps:
+  - decl: [AlternatingMap.domCoprod, AlternatingMap.domCoprod.summand,
+      AlternatingMap.domCoprod_coe, Equiv.Perm.ModSumCongr,
+      MultilinearMap.domCoprod]
+    match: definition
+    note: >-
+      For two finite types of indices, with their disjoint sum as the type of indices
+      of the product, over commutative semirings, for values in additive groups. The
+      sum runs over the cosets of the pairs of permutations of the two types in the
+      group of permutations of the disjoint sum. The coset of σ corresponds to the set
+      S = σ(J) of the page, and the summand is well defined on the quotient. The last
+      declaration is the map f ⊗ g. In Mathlib the product on {1, …, p+q} and the sum
+      over shuffles were not found.
+    checked: 2026-12-27
+  - decl: [ContinuousAlternatingMap.pairedWedge,
+      ContinuousAlternatingMap.pairedWedge_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The product on {1, …, k+l} over ℝ, for continuous alternating maps on a module
+      with a topology, with values combined by a jointly continuous bilinear map in
+      place of the tensor product. It is defined by the alternatisation divided by
+      k! l!. By Theorem~\ref{thm:product-of-alternating-maps}(2) this is the product of
+      the page. The sum over shuffles was not found.
+    checked: 2026-12-27
+
+thm:product-of-alternating-maps:
+  - decl: [AlternatingMap.domCoprod, AlternatingMap.domCoprod',
+      AlternatingMap.domCoprod'_apply,
+      AlternatingMap.domCoprod.summand_add_swap_smul_eq_zero,
+      AlternatingMap.domCoprod.summand_eq_zero_of_smul_invariant,
+      MultilinearMap.domCoprod_alternatization,
+      MultilinearMap.domCoprod_alternatization_eq]
+    match: partial
+    note: >-
+      The first five are (1): the product is an alternating map by its type, the
+      linear map on the tensor product expresses the bilinearity, and the two lemmas
+      on summands are the two cases of the proof. The last two are the two formulas in
+      (2). In Mathlib the compatibility with linear maps (3) and the case (4) of an
+      empty set of indices were not found.
+    checked: 2026-12-27
+  - decl: [ContinuousAlternatingMap.pairedWedge_add_left,
+      ContinuousAlternatingMap.pairedWedge_add_right,
+      ContinuousAlternatingMap.pairedWedge_smul_left,
+      ContinuousAlternatingMap.pairedWedge_smul_right,
+      ContinuousAlternatingMap.pairedWedge_toAlternatingMap_of_eq_alternatization,
+      ContinuousAlternatingMap.pairedWedge_compContinuousLinearMap,
+      ContinuousAlternatingMap.compContinuousAlternatingMap_pairedWedge,
+      ContinuousAlternatingMap.pairedWedge_apply_zero_left,
+      ContinuousAlternatingMap.pairedWedge_apply_zero_right]
+    source: tauceti
+    match: partial
+    note: >-
+      Over ℝ, for continuous maps on {1, …, k+l}, where the product is defined by the
+      alternatisation divided by k! l! and the values are combined by a jointly
+      continuous bilinear map. The first four are the bilinearity in (1), the fifth one
+      is the first formula in (2) for multilinear maps with continuous
+      alternatisations, the next two are (3) for the linear map of the variables and
+      for the linear maps of the values, and the last two are (4).
+    checked: 2026-12-27
+
+prop:exchange-and-associativity-of-products-of-alternating-maps:
+  - decl: [ContinuousAlternatingMap.pairedWedge_flip,
+      ContinuousAlternatingMap.pairedWedge_comm,
+      ContinuousAlternatingMap.pairedWedge_self_eq_zero_of_odd,
+      ContinuousAlternatingMap.pairedWedge_assoc,
+      ContinuousAlternatingMap.pairedWedge_mul_assoc]
+    source: tauceti
+    match: partial
+    note: >-
+      Over ℝ, for continuous maps, where the product is defined by the alternatisation
+      divided by k! l! and the values are combined by a jointly continuous bilinear
+      map μ. The first is (2) for any μ, with the exchanged map in the second product,
+      and the second one is the case of a symmetric μ. The third one is (3) for a
+      symmetric μ; its proof divides by 2. The fourth one is (4) if the bilinear maps
+      satisfy the associative law, and the last one is the case of the multiplication
+      of a real algebra with a seminorm. Item (1), on the union of two sets of indices,
+      and the statements over other rings were not found, and nothing of this
+      proposition was found in Mathlib.
+    checked: 2026-12-27
+
+prop:products-of-linear-maps-and-determinants:
+  - decl: [Matrix.detRowAlternating, Matrix.det_apply,
+      Module.Basis.ext_alternating]
+    match: partial
+    note: >-
+      Mathlib defines the determinant as the alternatisation of the product of the
+      coordinates; with the invariance under transposition this is (1) for n
+      coordinate forms on Rⁿ together with (2). The last declaration is the uniqueness
+      in (3), for any basis and with values at all families of different basis vectors.
+      The formula in (3) is in Mathlib on the exterior power:
+      exteriorPower.ιMultiDual_apply_ιMulti gives the coordinates of x₁ ∧ … ∧ xₙ with
+      respect to the basis Module.Basis.exteriorPower as determinants, and
+      exteriorPower.alternatingMapLinearEquiv takes linear maps on Λⁿ(M) to alternating
+      maps. In Mathlib, products of more than two linear maps in the sense of
+      Definition~\ref{def:product-of-alternating-maps} were not found. Tau Ceti has the
+      iterated product of continuous real forms of one degree
+      (ContinuousAlternatingMap.wedgeProd), and for one-forms on a manifold the
+      determinant in (2) as the definition of the product
+      (TauCeti.RoughForm.wedgeFamily_apply).
+    checked: 2026-12-27
+  - decl: AlternatingMap.map_col_eq_sum_det_submatrix
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (3) for M = Rᴵ with a finite ordered set I and its standard basis,
+      over commutative rings, for values in any module. The value of e_H^* at the
+      columns of a matrix is written as the minor with the rows in H, as in (2). That
+      the formula defines an alternating map for any given values is not stated.
+    checked: 2026-12-27
+
+prop:contraction-of-alternating-maps:
+  - decl: [AlternatingMap.curryLeft, AlternatingMap.curryLeft_apply_apply,
+      AlternatingMap.curryLeftLinearMap, AlternatingMap.curryLeft_same]
+    match: partial
+    note: >-
+      The definition for n ≥ 1, its linearity in x and in f, and ι_x ι_x f = 0 in (1),
+      over semirings. For the rule ι_x ι_y f = −ι_y ι_x f and the product rule (2) see
+      the link to Tau Ceti. The formula (3) was not found for alternating maps; for the
+      exterior algebra see Proposition~\ref{prop:contraction-exterior-algebra}.
+    checked: 2026-12-27
+  - decl: [AlternatingMap.curryLeft_curryLeft_eq_neg,
+      ContinuousAlternatingMap.curryLeftTopological_pairedWedge]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is ι_x ι_y f = −ι_y ι_x f in (1), over commutative semirings, for values
+      in an additive group. The second one is the product rule (2) for p, q ≥ 1, over
+      ℝ, for continuous maps, where the product is defined by the alternatisation
+      divided by p! q! and the values are combined by a jointly continuous bilinear
+      map. The cases p = 0 and q = 0 are not among these declarations.
+    checked: 2026-12-27
+
+prop:alternating-sums-of-alternating-maps:
+  - decl: [AlternatingMap.alternatizeUncurryFin,
+      AlternatingMap.alternatizeUncurryFin_apply,
+      AlternatingMap.alternatizeUncurryFinLM,
+      AlternatingMap.alternatizeUncurryFin_curryLeft,
+      AlternatingMap.alternatizeUncurryFin_alternatizeUncurryFinLM_comp_apply,
+      AlternatingMap.alternatizeUncurryFin_alternatizeUncurryFinLM_comp_of_symmetric]
+    match: partial
+    note: >-
+      Over commutative rings. The first three are the definition and (1), the fourth
+      one is the first formula in (2), and the last two are (3). In the formula of
+      Mathlib for (3) the pair (i, j) with i ≤ j stands for the pair (i, j+1) of the
+      page, so that the sign is the opposite one and the two values are subtracted in
+      the other order. In Mathlib the second formula in (2) was not found.
+    checked: 2026-12-27
+  - decl: ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula in (2) for bounded maps on normed spaces over ℝ, where φ has
+      its values in a real algebra with a seminorm that acts on the values of g, and
+      the action takes the place of the tensor product.
+    checked: 2026-12-27
+
+thm:exterior-algebra-of-the-dual-and-alternating-forms:
+  - decl: [exteriorPower.pairingDual, exteriorPower.pairingDual_ιMulti_ιMulti,
+      exteriorPower.bijective_pairingDual,
+      exteriorPower.alternatingMapLinearEquiv]
+    match: partial
+    note: >-
+      The composition of the first map Λⁿ(M*) → Λⁿ(M)* with the inverse of the last
+      isomorphism, from the alternating maps to the linear maps on Λⁿ(M), is the map μ
+      in degree n. The second declaration is the determinant in (2), for the transposed
+      matrix, whose entry in row i and column j is φ_j(x_i). The third one gives the
+      bijectivity in (3) for finitely generated free modules, in each degree. The
+      algebra (1), that μ is a homomorphism of algebras, and (4) were not found. For
+      products of real forms see the links to Tau Ceti at
+      Proposition~\ref{prop:exchange-and-associativity-of-products-of-alternating-maps}.
+    checked: 2026-12-27
+  - decl: exteriorPower.bijective_pairingDual_of_projective
+    source: tauceti
+    match: partial
+    note: >-
+      The bijectivity in (3) in each degree, for finitely generated projective modules in
+      place of the modules with a finite basis.
+    checked: 2026-12-27
+
+def:ray:
+  - decl: [SameRay, RayVector.Setoid, Module.Ray, rayOfNeZero, Module.Ray.map]
+    match: definition
+    note: >-
+      For modules over commutative semirings with a strict partial order. A ray is a
+      class of nonzero vectors, as here. The opposite ray and the action of the units
+      are instances: neg_rayOfNeZero and smul_rayOfNeZero are the formulas for them.
+      That vectors have the same ray if and only if they are on the same ray is
+      ray_eq_iff.
+    checked: 2026-12-27
+
+prop:vectors-on-the-same-ray:
+  - decl: [SameRay.trans, SameRay.nonneg_smul_left, SameRay.nonneg_smul_right,
+      SameRay.sum_left, sameRay_sum_right_of_pairwise, SameRay.map,
+      Function.Injective.sameRay_map_iff, sameRay_neg_iff]
+    match: general
+    note: >-
+      In this order: (1); (2) by two declarations; (3) by two, for finite sums over any
+      index set; and (4) by three. They hold for modules over commutative semirings with
+      a strict partial order, except the last one, which is for rings.
+    checked: 2026-12-27
+
+prop:rays-over-an-ordered-field:
+  - decl: [exists_nonneg_left_iff_sameRay, exists_pos_left_iff_sameRay_and_ne_zero,
+      SameRay.exists_eq_smul, SameRay.exists_eq_smul_add, sameRay_smul_smul_of_mul_nonneg]
+    match: same
+    note: >-
+      The first two declarations are (1). The third one gives a vector v as in (2) and the
+      fourth one shows that x + y is such a vector, both with a + b = 1. The last one is
+      the converse in (2), under the weaker hypothesis that ab is nonnegative; it holds
+      for linearly ordered commutative rings.
+    checked: 2026-12-27
+
+prop:opposite-rays:
+  - decl: [Module.Ray.ne_neg_self, sameRay_smul_right_iff_of_ne,
+      sameRay_neg_smul_right_iff_of_ne, units_smul_eq_self_iff, units_smul_eq_neg_iff,
+      sameRay_or_sameRay_neg_iff_not_linearIndependent]
+    match: partial
+    note: >-
+      The first declaration is (1), also for partial orders; the next four are (2), as
+      equivalences; and the last one is (3). Item (4), on modules with exactly two rays,
+      was found neither in Mathlib nor in Tau Ceti.
+    checked: 2026-12-27
+
+def:orientation-of-a-module:
+  - decl: [Orientation, Module.Oriented, Module.Basis.orientation, Orientation.map]
+    match: definition
+    note: >-
+      Orientation R M ι is the type of the rays of alternating forms in variables indexed
+      by any type ι, for any module; here M has a basis with n elements and ι is Fin n.
+      Oriented modules are a type class. The orientation of a basis is the ray of its
+      determinant form.
+    checked: 2026-12-27
+
+thm:two-orientations:
+  - decl: [Module.Basis.orientation_eq_or_eq_neg, Module.Basis.orientation_ne_iff_eq_neg,
+      Orientation.eq_or_eq_neg, AlternatingMap.map_basis_ne_zero_iff, Module.Basis.isUnit_det,
+      Module.Basis.orientation_eq_iff_det_pos, Module.Basis.orientation_neg_single,
+      Module.Basis.adjustToOrientation, Module.Basis.orientation_adjustToOrientation,
+      Module.Basis.adjustToOrientation_apply_eq_or_eq_neg, Orientation.someBasis,
+      Orientation.eq_or_eq_neg_of_isEmpty, Module.Basis.orientation_isEmpty]
+    match: partial
+    note: >-
+      The first three declarations are (1). The fourth one is the first statement of (2);
+      the criterion by the sign of the value was found neither in Mathlib nor, as one
+      statement, in Tau Ceti. The next two are (3), for a positive determinant. For (4)
+      with n ≥ 1, orientation_neg_single says that a change of the sign of any one vector
+      of a basis gives the opposite orientation; adjustToOrientation is a basis with a
+      given orientation that arises from a given basis by such a change of an arbitrary
+      vector, or is the given basis; and someBasis is a basis with a given orientation,
+      over fields. The last two declarations are the case n = 0.
+    checked: 2026-12-27
+  - decl: [Module.Ray.evalSign, Module.Ray.evalSign_rayOfNeZero, Module.Ray.evalSign_neg,
+      AlternatingMap.apply_pos_of_orientation_eq,
+      Module.Basis.orientation_eq_neg_iff_det_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Steps to the criterion in (2), and the second case of (3). The first three are for linearly ordered fields and
+      any vector space: the sign of the value of a ray of alternating forms at a tuple of
+      vectors is the sign of the value of any form on the ray, and it changes if the ray
+      is replaced by its opposite. The orientation of a basis c is the ray of a form with
+      the value 1 at c, so with (1) they give the criterion over ordered fields. The last
+      two are for linearly ordered commutative rings. A form that is positive on a basis is
+      positive on every basis with the same orientation. Two bases have opposite
+      orientations if and only if the determinant of the one with respect to the other is
+      negative, which is the second case of (3).
+    checked: 2026-12-27
+
+prop:orientations-and-isomorphisms:
+  - decl: [Module.Basis.orientation_map, Orientation.map_neg,
+      Module.Basis.map_orientation_eq_det_inv_smul,
+      Module.Basis.orientation_comp_linearEquiv_eq_iff_det_pos,
+      Module.Basis.orientation_comp_linearEquiv_eq_neg_iff_det_neg,
+      Orientation.map_eq_iff_det_pos, Orientation.map_eq_neg_iff_det_neg,
+      Module.Basis.orientation_unitsSMul, Module.Basis.orientation_reindex]
+    match: partial
+    note: >-
+      The first two declarations are (1) without the composition of isomorphisms, which is
+      in Tau Ceti. The next five are the first statement of (2): a formula for any
+      orientation, the two signs of the determinant for the orientation of a basis, and
+      the two signs for any orientation, over fields. The subgroup in (2) and its index
+      were found neither in Mathlib nor in Tau Ceti; Matrix.GLPos is the subgroup for
+      matrices. The last two declarations are (3) for multiples and for permutations
+      separately; the sign of the permutation is in Tau Ceti.
+    checked: 2026-12-27
+  - decl: [Orientation.map_trans, Orientation.reindex_perm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the composition of isomorphisms in (1), for any modules over a
+      commutative semiring with a strict partial order and for any type of indices. The
+      second one says that a permutation σ of the variables multiplies an orientation by
+      the sign of σ, over commutative rings with such an order. With Mathlib's
+      Module.Basis.orientation_reindex and Module.Basis.orientation_unitsSMul this gives
+      (3), which is not stated in this form.
+    checked: 2026-12-27
+
+prop:orientations-and-the-highest-exterior-power:
+  - decl: [exteriorPower.volOrientation, exteriorPower.exists_volOrientation_eq,
+      exteriorPower.volOrientation_trans_neg]
+    match: partial
+    note: >-
+      Item (3): the orientation of an isomorphism from the highest exterior power to the
+      ring, that every orientation arises in this way, and the case u = -1 of the last
+      statement. The bijection with the rays of the exterior power in (1) and (2), and
+      the case of any unit u, were found neither in Mathlib nor in Tau Ceti.
+    checked: 2026-12-27
+
+thm:deformation-of-oriented-bases:
+  - decl: [Matrix.GeneralLinearGroup.natCard_connectedComponents_real,
+      Matrix.GeneralLinearGroup.mem_connectedComponent_iff_det_mul_pos,
+      Matrix.GeneralLinearGroup.isPathConnected_GLPos]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) in terms of connected components: for n ≥ 1 the group of the invertible
+      real n × n matrices has exactly two of them, and two matrices lie in the same one if
+      and only if the product of their determinants is positive. The last declaration says
+      that the set of the matrices with positive determinant is path-connected. The path
+      components are the connected components, because the group is locally path-connected
+      (Matrix.GeneralLinearGroup.instLocallyPathConnectedSpace); this is not part of the
+      statements. The topology is that of the group of units of the ring of matrices, which
+      is the topology of the page because the inverse of a matrix depends continuously on it.
+    checked: 2026-12-27
+  - decl: Matrix.exists_contDiff_det_pos
+    source: tauceti
+    match: partial
+    note: >-
+      The main step of (2) in terms of matrices: a real n × n matrix A with positive
+      determinant is joined to the identity matrix by a smooth path of matrices with positive
+      determinants. If A is the matrix of the basis c with respect to the basis b, the
+      columns of the matrices on this path give the maps in (2). The statement (2) on bases,
+      with its other direction, and item (1) on elementary changes were found neither in Tau
+      Ceti nor in Mathlib.
+    checked: 2026-12-27
+
+prop:bilinear-form-on-exterior-powers:
+  - decl: [LinearMap.BilinForm.exteriorPower, LinearMap.BilinForm.bilinForm_ιMulti_ιMulti,
+      LinearMap.BilinForm.bijective_exteriorPower, exteriorPower.inner_ιMulti_ιMulti,
+      OrthonormalBasis.exteriorPower]
+    match: partial
+    note: >-
+      The first two declarations are the existence in (1), for any module over a
+      commutative ring; the determinant there is that of the transposed matrix. The third
+      one says that the induced form is nondegenerate if B is, as in (4), for finite free
+      modules. The last two are for real inner product spaces of finite dimension: the
+      induced forms are inner products, which is (5) over ℝ, and an orthonormal basis
+      induces an orthonormal basis, a case of (3). The other parts of (2), (3), and (4)
+      are not among them.
+    checked: 2026-12-27
+  - decl: [LinearMap.eq_sesqExteriorPower_iff, LinearMap.IsSymm.sesqExteriorPower,
+      LinearMap.sesqExteriorPower_map_map, LinearMap.IsOrthoᵢ.sesqExteriorPower_exteriorPower,
+      LinearMap.BilinForm.sesqExteriorPower_eq_exteriorPower,
+      exteriorPower.sesqExteriorPower_innerₛₗ_self_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      For forms that are linear in the second variable and σ-semilinear in the first one;
+      for bilinear forms σ is the identity, and the fifth declaration says that the
+      induced form is that of Mathlib. In this order: the uniqueness in (1); the symmetric
+      case and the statement on linear maps in (2); the last statement of (3), for a basis
+      indexed by any totally ordered set; and (5) for real or complex inner product
+      spaces of any dimension. The rule for skew-symmetric forms in (2), the converse in
+      (4), and (5) over other ordered fields were not found.
+    checked: 2026-12-27
+
+def:volume-form:
+  - decl: exteriorPower.volOfOrientation
+    match: related
+    note: >-
+      A volume form ν is in Mathlib an element of the type of linear equivalences from the
+      highest exterior power, of degree finrank R M, to R, without a name of its own. This
+      declaration is a volume form that gives the chosen orientation of an oriented finite
+      free module over a linearly ordered commutative ring. It is an arbitrary choice, so
+      it is determined only up to a positive unit.
+    checked: 2026-12-27
+  - decl: LinearMap.sesqVolume
+    source: tauceti
+    match: partial
+    note: >-
+      This is the discriminant Δ_ν(B), if σ is the identity: the value of the induced form
+      at (ν⁻¹(1), ν⁻¹(1)). It is defined for an isomorphism from any exterior power to the
+      ring and for forms that are σ-semilinear in the first variable, and it is called the
+      volume of the form.
+    checked: 2026-12-27
+
+prop:volume-forms-and-gram-determinants:
+  - decl: [Module.Basis.topVector, exteriorPower.isUnit_apply_topVector]
+    match: partial
+    note: >-
+      The first declaration is the exterior product of all elements of a basis, over a
+      nonzero ring. The second one is one implication in the first statement of (1): a
+      volume form has a unit as its value at this product.
+    checked: 2026-12-27
+  - decl: [Module.Basis.isUnit_apply_ιMulti, Module.Basis.map_exteriorPower_top_eq_det_smul,
+      LinearMap.sesqExteriorPower_apply_eq_mul_sesqVolume, LinearMap.mul_sesqVolume_eq_det,
+      LinearMap.mul_sesqVolume_eq_det_toMatrix₂, LinearMap.isUnit_sesqVolume_iff,
+      LinearMap.mul_sesqVolume_of_apply_eq_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the same implication in (1), also for the zero ring. The
+      second one is (2): Λⁿ(f) is the multiplication by det f. The next three are the
+      formulas in (3), and the sixth one is the criterion in (3), stated for the matrix of
+      the form. The last one is the second formula in (4). For the page σ is the identity.
+      The rest of (1), on the alternating form of a volume form and on the units u, was
+      not found.
+    checked: 2026-12-27
+
+prop:normalised-volume-forms:
+  - decl: [Orientation.volumeForm, Orientation.volumeForm_robust,
+      Orientation.volumeForm_robust_neg, Orientation.volumeForm_neg_orientation,
+      Orientation.abs_volumeForm_apply_of_orthonormal]
+    match: partial
+    note: >-
+      The form ω_ν of (3), for an oriented real inner product space of dimension n, and
+      its value 1 at the orthonormal bases with the given orientation. The other bases
+      give -1, and the opposite orientation gives the opposite form. For n = 0 it is 1 or
+      -1, as here. It is defined as an alternating form, without the exterior power.
+    checked: 2026-12-27
+  - decl: [Orientation.volumeEquiv, Orientation.volumeEquiv_topVector,
+      Orientation.inner_eq_volumeEquiv_mul_volumeEquiv,
+      Orientation.eq_volumeFormL_of_apply_orthonormal]
+    source: tauceti
+    match: partial
+    note: >-
+      The volume form ν of (3) as an isomorphism from the highest exterior power to ℝ, and
+      its value 1 at an orthonormal basis. The third declaration gives Δ_ν(B) = 1, as
+      ⟨a, b⟩ = ν(a)ν(b) on the highest exterior power. The last one says that an
+      alternating form with the value 1 at one such basis is ω_ν. Item (1), item (2) for
+      other rings and other forms, and item (4) were not found.
+    checked: 2026-12-27
+
+thm:pairing-of-complementary-exterior-powers:
+  - decl: [exteriorPower.wedge, exteriorPower.wedge_apply_of_disjoint,
+      exteriorPower.wedge_apply_of_not_disjoint, exteriorPower.wedgePairing,
+      exteriorPower.instIsPerfPairWedgePairing, ExteriorAlgebra.ιMulti_mul_ιMulti_anticomm]
+    match: partial
+    note: >-
+      The first declaration is the exterior product as a bilinear map on Λᵏ(M) × Λˡ(M) with
+      values in Λᵏ⁺ˡ(M). The next two are its values on a basis in (1), with the sign of
+      the permutation that lists the indices of H before the others. The next two are the
+      pairing in (2) and that it is perfect. The last one is the exchange of the
+      factors in (2), for two products of vectors. That the sign is ε(H), and the product
+      ε(H)ε(Hᶜ), are not among them.
+    checked: 2026-12-27
+  - decl: [Set.powersetCard.sign_fin, Set.powersetCard.sign_mul_sign_compl,
+      exteriorPower.wedgePairing_exteriorPower_apply,
+      TauCeti.ExteriorAlgebra.mul_eq_neg_one_pow_smul_mul_of_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that the sign in the declarations of Mathlib is ε(H); the
+      indices are counted from 0 there, and the exponent is the sum of the elements of H
+      minus k(k-1)/2. The second one is ε(H)ε(Hᶜ) = (-1)ᵏˡ. The third one is the value
+      of the pairing at two elements of a basis. The last one is the exchange of the factors
+      in (2), for all elements of Λᵏ(M) and Λˡ(M). Together with the declarations of Mathlib
+      this is the whole theorem.
+    checked: 2026-12-27
+
+def:hodge-star:
+  - decl: exteriorPower.hodgeStar
+    match: definition
+    note: >-
+      The same definition, for a finite free module over any commutative ring, a bilinear
+      form for which x ↦ B(x, ·) is bijective, which need not be symmetric, and an
+      isomorphism ν from the highest exterior power to the ring. Two more declarations
+      stand in the same file, but they are private to it and have no link: the condition
+      B_l(⋆a, c) = ν(a ∧ c), and the case of an oriented module, with an arbitrary volume
+      form of the given orientation, so that the star is determined only up to a positive
+      unit.
+    checked: 2026-12-27
+
+prop:hodge-star-on-bases:
+  - decl: [LinearMap.IsOrthoᵢ.smul_exteriorStar_exteriorPower,
+      LinearMap.BilinForm.exteriorStar_eq_hodgeStar_symm,
+      Orientation.hodgeStar_orthonormalBasis, Orientation.hodgeStar_basis]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations give (3) over a nonzero commutative ring: the first one
+      has the values of the inverse of the star on an orthogonal basis, multiplied by
+      ω_ν(b₁, …, bₙ), and the second one says that it is the inverse of the star of
+      Mathlib. The last two are (3) for orthonormal bases of oriented real inner product
+      spaces with the normalised volume form. Items (1), (2), and (4) are not among them.
+    checked: 2026-12-27
+
+thm:identities-of-the-hodge-star:
+  - decl: [Orientation.wedgePairing_hodgeStar, Orientation.inner_hodgeStar_hodgeStar,
+      Orientation.hodgeStar_hodgeStar]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2), and (4), in this order, for the inner product of an oriented real
+      vector space of finite dimension and the normalised volume form, so that Δ = 1.
+      Other rings, other forms, and the constant Δ were not found, and neither was (3).
+      The file of Mathlib that defines the star names (2) and the formula
+      Δ⋆⋆a = (-1)ᵏˡa as open tasks; the second one needs the symmetry of B.
+    checked: 2026-12-27
+
+prop:hodge-star-and-change-of-data:
+  - decl: [LinearMap.smul_exteriorStar_of_apply_eq_mul,
+      LinearMap.BilinForm.exteriorStar_eq_hodgeStar_symm,
+      Orientation.hodgeStar_neg_orientation, Orientation.hodgeStar_map,
+      Orientation.complexHodgeStar_tmul, Orientation.complexWedgePairing_complexHodgeStar]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1) for the inverse of the star, which is divided by u if ν
+      is multiplied by u; by the second one this gives (1). The third one is the change of
+      the orientation of a real inner product space. The fourth one is the first statement of
+      (3) for an isometry of real inner product spaces, with the orientation that it
+      transports. The last two are (5) for the extension from ℝ to ℂ and the inner
+      product: the star is extended by linearity, and it satisfies the formula in
+      Theorem~\ref{thm:identities-of-the-hodge-star}(1) for the extended form. Items (2)
+      and (4), and (5) for other extensions, were not found.
+    checked: 2026-12-27
+
+prop:hodge-star-in-dimensions-two-and-three:
+  - decl: [Orientation.areaForm, Orientation.areaForm_to_volumeForm,
+      Orientation.rightAngleRotation, Orientation.inner_rightAngleRotation_left,
+      Orientation.inner_rightAngleRotation_self, Orientation.inner_comp_rightAngleRotation,
+      Orientation.inner_sq_add_areaForm_sq, Orientation.rightAngleRotation_rightAngleRotation,
+      triple_product_eq_det, cross_dot_cross]
+    match: partial
+    note: >-
+      All but the last two are (1) for an oriented real inner product space of dimension
+      two, where Δ = 1: the form ω_ν, the map J, which is defined by B(Jx, y) = ω_ν(x, y)
+      and not as a Hodge star, and the formulas in (1), the last one of the display for
+      two vectors. The last two are the two formulas for the vector product in (3), over
+      any commutative ring.
+    checked: 2026-12-27
+  - decl: [Orientation.rightAngleRotation_basis_zero, Orientation.rightAngleRotation_basis_one,
+      Orientation.inner_hodgeStar_wedgeLeft_ιMulti,
+      EuclideanSpace.volumeForm_basisFun_orientation_three,
+      Matrix.mulVec_cross_mulVec_of_mem_orthogonalGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (2) for J in an oriented real inner product space. The
+      third one says that ⋆(x ∧ y) has the inner product ω_ν(x, y, z) with z, in dimension
+      three, and by the fourth one this is x · (y × z) for the standard orientation of ℝ³.
+      This gives ⋆(x ∧ y) = x × y there. The last one is the last statement of (3), for
+      orthogonal matrices over any commutative ring. That J is the Hodge star in degree 1,
+      and the first part of (3) over other rings, were not found.
+    checked: 2026-12-27
+
+ex:hodge-star-of-minkowski-space:
+  - decl: [Orientation.hodgeStar_ιMulti_zero_one, Orientation.hodgeStar_ιMulti_zero_two,
+      Orientation.hodgeStar_ιMulti_zero_three, Orientation.hodgeStar_ιMulti_two_three,
+      Orientation.hodgeStar_ιMulti_one_three, Orientation.hodgeStar_ιMulti_one_two,
+      Orientation.hodgeStar_hodgeStar_of_even, Orientation.eq_inner_smul_add_of_hodgeStar_eq_self,
+      Orientation.finrank_eigenspace_hodgeStar_one_of_finrank_eq_four,
+      Orientation.finrank_eigenspace_hodgeStar_neg_one_of_finrank_eq_four]
+    source: tauceti
+    match: partial
+    note: >-
+      Only item (5), for an oriented real inner product space of dimension four: the
+      values of the star on the six products of two vectors of an orthonormal basis, its
+      square, the expansion of an element a with ⋆a = a in the first list, and the
+      dimension 3 of both spaces. Items (1) to (4), on Minkowski space, were not found.
+    checked: 2026-12-27

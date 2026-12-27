@@ -40,8 +40,10 @@ jobs:
   # Not "build": main requires the check of that name, the job of build.yml, and GitHub
   # cannot tell two checks with one name apart.
   lean-library:
-    # Compiles the whole library, so that errors in the Lean files show in the pull
-    # request. The certificates come from the separate job below, which starts clean.
+    # Compiles the whole library, with warnings as errors, and runs the linters and the
+    # audits (formal/README.md, "The checks of the Lean code"), so that errors in the Lean
+    # files show in the pull request, and no certificate is issued for a library that fails
+    # them. The certificates come from the separate job below, which starts clean.
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -53,15 +55,18 @@ jobs:
             | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
-      - name: Get Mathlib at the pinned commit, with its compiled files
+      - name: Get Mathlib and Tau Ceti at the pinned commits, with their compiled files
+        # The commits are those of formal/lean/lake-manifest.json. Of Tau Ceti's compiled
+        # files only the index is fetched here: the build downloads those it needs, and
+        # compiles what is missing, so their absence is no failure.
         working-directory: formal/lean
         run: |
-          lake update
           lake exe cache get
+          lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only \
+            || echo "::warning::No compiled files of Tau Ceti: compiling the modules that are imported."
 
-      - name: Build the library
-        working-directory: formal/lean
-        run: lake build ModernMath
+      - name: Build the library and check it to the standards of Mathlib and Tau Ceti
+        run: bash formal/lean/scripts/check.sh
 
   certify:
     needs: lean-library
@@ -88,10 +93,9 @@ jobs:
           bwrap --version
 
       - name: Get Mathlib at the pinned commit, with its compiled files
+        # Not Tau Ceti's: a certificate rests on no compiled files but Mathlib's.
         working-directory: formal/lean
-        run: |
-          lake update
-          lake exe cache get
+        run: lake exe cache get
 
       - name: Compare each entry's proofs with its statements
         working-directory: formal/lean

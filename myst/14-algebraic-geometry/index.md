@@ -1,24 +1,64 @@
 ---
-description: "Algebraic geometry, the area 14-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Algebraic geometry: the prime spectrum of a commutative ring, the Zariski topology, maps of spectra, and the structure sheaf; elliptic curves given by Weierstrass equations and their group law."
 ---
 
 (sec-about-algebraic-geometry)=
 # Algebraic geometry
 
-This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with O.
+This area of [ModernMath](#sec-modernmath) is the area 14-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat the spaces that are attached to commutative rings, and elliptic curves. Permanent tags
+assigned in this area begin with O.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/14-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
+[tree of ModernMath](https://modernmath.com/msc/14-XX/) shows the area with its
+sub-areas and subjects.
+*14Axx Foundations of algebraic geometry* treats [the prime spectrum of a commutative ring with
+the Zariski topology, the maps between spectra, and the structure sheaf](#sec-prime-spectrum).
+*14Hxx Curves in algebraic geometry* treats elliptic curves over an arbitrary field, which are given by
+Weierstrass equations. Its pages treat the [discriminant, the changes of variables, and the normal
+forms in every characteristic](#sec-weierstrass-equations), the classification by the
+[$j$-invariant and the automorphisms](#sec-j-invariant-elliptic-curve), the
+[group law](#sec-group-law-elliptic-curve), the
+[division polynomials](#sec-division-polynomials-elliptic-curve), and the
+[points of finite order](#sec-torsion-points-elliptic-curve).
+
+The area rests on the area [Commutative algebra](#sec-about-commutative-algebra), and in
+particular on the page on [prime ideals and rings of
+fractions](#sec-prime-ideals-and-localisation). The topological properties of spectra are studied
+in general on the page on [spectral spaces](#sec-spectral-spaces), and sheaves on the page on
+[presheaves and sheaves on a space](#sec-sheaves-on-spaces). Algebraic sets, the zero sets of
+polynomials, and Hilbert's Nullstellensatz are on [a page of the area Commutative
+algebra](#sec-nullstellensatz). The pages on elliptic curves do not use the prime spectrum. They need the
+page on [separable extensions of fields](#sec-separable-extensions), and the proof of the group law uses
+the [invertible fractional ideals](#sec-dedekind-domains) of an integral domain.
+
+**Conventions.** Rings are commutative and have an identity element $1$, and homomorphisms of
+rings preserve $1$. The zero ring is allowed, and its spectrum is empty. A quasi-compact space is
+called compact, whether it is a Hausdorff space or not.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% history
+
+The first chapter of the *Éléments de géométrie algébrique*, published in 1960, begins with the
+spectrum of an arbitrary commutative ring (Chapitre I, 1.1 of {cite}`EGAI`). The formulas for the
+general Weierstrass equation, which hold in every characteristic, are in the survey of the arithmetic of
+elliptic curves that Tate published in 1974 (Section 2 of {cite}`Tate1974`). The histories of the pages
+give the details.
+
+The page on the prime spectrum follows the book of Görtz and Wedhorn {cite:p}`GortzWedhorn2020`. The
+proof of the group law is that of Angdinata and Xu {cite:p}`AngdinataXu2023`.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**14-XX**](https://modernmath.com/msc/14-XX/) Algebraic geometry: [`Mathlib/AlgebraicGeometry`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry)
 * [**14Axx**](https://modernmath.com/msc/14Axx/) Foundations of algebraic geometry
@@ -47,10 +87,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
 * [**14Mxx**](https://modernmath.com/msc/14Mxx/) Special varieties
   * [**14M15**](https://modernmath.com/msc/14M15/) Grassmannians, Schubert varieties, flag manifolds: [`Mathlib/RingTheory/Grassmannian.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Grassmannian.lean)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

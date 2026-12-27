@@ -1,31 +1,28 @@
 ---
-description: "Information and communication theory, circuits, the area 94-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, and the Hamming distance."
 ---
 
 (sec-about-information-and-communication-theory)=
 # Information and communication theory, circuits
 
 This area of [ModernMath](#sec-modernmath) is the area 94-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZI.
+Mathematics Subject Classification. Its pages treat codes, which are sets of finite
+words on a finite alphabet, and the Hamming distance on a finite product of sets.
+Permanent tags assigned in this area begin with ZI.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area with
+its sub-areas and subjects. *94Axx Communication, information* treats
+[prefix-free codes, unique decodability, Kraft's inequality, and the Kraft–McMillan
+inequality](#sec-prefix-free-codes). *94Bxx Theory of
+error-correcting codes and error-detecting codes* treats [the Hamming distance and
+the Hamming weight on a finite product of sets](#sec-hamming-distance).
 
-% begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
-
-* [**94-XX**](https://modernmath.com/msc/94-XX/) Information and communication theory, circuits: [`Mathlib/InformationTheory`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory)
-* [**94Axx**](https://modernmath.com/msc/94Axx/) Communication, information
-  * [**94A17**](https://modernmath.com/msc/94A17/) Measures of information, entropy: [`Mathlib/InformationTheory/KullbackLeibler`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/KullbackLeibler), [`Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean)
-  * [**94A45**](https://modernmath.com/msc/94A45/) Prefix, length-variable, comma-free codes: [`Mathlib/InformationTheory/Coding`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/Coding)
-* [**94Bxx**](https://modernmath.com/msc/94Bxx/) Theory of error-correcting codes and error-detecting codes: [`Mathlib/InformationTheory/Hamming.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/Hamming.lean)
-% end mathlib
+**Conventions.** An alphabet is a finite set. A word is a finite sequence of
+elements of an alphabet, the empty word is allowed, and a code is a set of words.
+The Hamming distance is defined for an arbitrary finite product of sets: the index
+set is finite, and the value at each index lies in a set of its own. When the
+distance is compared with a weight, each of those sets is an additive group.
 
 ```{toctree}
 :maxdepth: 1
@@ -33,3 +30,28 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
 
 [0-9]*
 ```
+
+% history
+
+In his thesis of 1949 Kraft derived the inequality on the lengths of the words of a finite binary code in which no word begins
+with a shorter one (pp. 20–22 and 26 of {cite}`Kraft1949`). McMillan extended it in 1956 to the uniquely decodable codes
+{cite:p}`McMillan1956`, as MacKay reports (Section 5.2, p. 95 of {cite}`MacKay2003`). The page on [prefix-free and uniquely decodable codes](#sec-prefix-free-codes) proves it for
+every prefix-free code, finite or infinite, and for every finite uniquely decodable code.
+
+Hamming defined in 1950 the distance of two binary sequences, as the number of the places in which they differ, in order
+to study codes that detect or correct errors (Section 5, p. 155 of {cite}`Hamming1950`). The page on the [Hamming distance](#sec-hamming-distance)
+defines it for a finite product of arbitrary sets, where it is a metric; when each of the sets is an additive group, the
+distance is the weight of a difference.
+
+% formalisation-note
+
+% begin mathlib (msc/tools/mathlib.py)
+
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+
+* [**94-XX**](https://modernmath.com/msc/94-XX/) Information and communication theory, circuits: [`Mathlib/InformationTheory`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory)
+* [**94Axx**](https://modernmath.com/msc/94Axx/) Communication, information
+  * [**94A17**](https://modernmath.com/msc/94A17/) Measures of information, entropy: [`Mathlib/InformationTheory/KullbackLeibler`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/KullbackLeibler), [`Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean)
+  * [**94A45**](https://modernmath.com/msc/94A45/) Prefix, length-variable, comma-free codes: [`Mathlib/InformationTheory/Coding`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/Coding)
+* [**94Bxx**](https://modernmath.com/msc/94Bxx/) Theory of error-correcting codes and error-detecting codes: [`Mathlib/InformationTheory/Hamming.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/InformationTheory/Hamming.lean)
+% end mathlib

@@ -1,0 +1,24 @@
+# Formalisations of statements of the area General algebraic systems (08-XX)
+# (see formal/README.md).
+
+# 01-varieties-of-algebras
+
+def:algebra:
+  - decl: [FirstOrder.Language.Structure, FirstOrder.Language.Hom,
+      FirstOrder.Language.Substructure, FirstOrder.Language.Prestructure]
+    match: definition
+    note: >-
+      These declarations are for structures of any first-order language; an algebra is
+      a structure of a language without relation symbols. A Prestructure is an
+      equivalence relation, given as a setoid, that is compatible with the function
+      symbols, together with relations on the quotient, so for an algebraic language
+      it is a congruence. The lattice of the congruences is not in Mathlib.
+    checked: 2026-12-25
+
+def:term-algebra:
+  - decl: FirstOrder.Language.Term
+    match: definition
+    note: >-
+      The type of the terms with variables in a given type. Mathlib does not make it a
+      structure of the language.
+    checked: 2026-12-25

@@ -1,0 +1,1240 @@
+# Formalisations of statements of the area Partial differential equations (35-XX)
+# (see formal/README.md).
+
+def:uniformly-elliptic:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn]
+    source: tauceti
+    match: definition
+    note: >-
+      The conditions on the matrices A(x), with the second in the equivalent
+      form |η · A(x)ξ| ≤ Λ |η| |ξ|. Tau Ceti asks them for all x in Ω instead
+      of almost all x, and assumes the measurability of the coefficients and
+      the bounds for b and c in the theorems.
+    checked: 2026-12-24
+
+def:elliptic-form:
+  - decl: [TauCeti.PDE.energyFormH1]
+    source: tauceti
+    match: definition
+    note: >-
+      energyFormH1 a b c u v is this integral, for functions u and v in H¹(Ω)
+      and any coefficients. The assumptions on the coefficients are part of
+      the theorems.
+    checked: 2026-12-24
+
+prop:elliptic-form-estimates:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.norm_energyFormH1_le, TauCeti.PDE.UniformlyEllipticOn.garding_energyFormH1_self_of_mass_lower_bound, TauCeti.PDE.UniformlyEllipticOn.mul_norm_sq_le_energyFormH1_self_of_subset_slab, TauCeti.PDE.UniformlyEllipticOn.isCoercive_energyFormH1L0_of_mass_lower_bound]
+    source: tauceti
+    match: partial
+    note: >-
+      In order, items (1) to (4). The second is stated for a lower bound δ of
+      c; δ = -γ gives item (2). The third is for hyperplanes orthogonal to a
+      coordinate axis, with the constant (λ² - β²d²)/(2λ(1 + d²)), which is at
+      most the constant of this page. The fourth is stated on H₀¹(Ω).
+    checked: 2026-12-24
+
+ex:dirichlet-form-whole-space:
+  - decl: [TauCeti.PDE.not_isCoercive_energyFormH1L0_top]
+    source: tauceti
+    match: partial
+    note: >-
+      On the whole space the form with b = 0 and c = 0 is not coercive, for
+      all bounded coefficients A. The coercivity for -Δ + δ is a case of item
+      (4) of Proposition~\ref{prop:elliptic-form-estimates}.
+    checked: 2026-12-24
+
+def:weak-solution-dirichlet:
+  - decl: [TauCeti.PDE.IsWeakSolutionDirichlet]
+    source: tauceti
+    match: definition
+    note: >-
+      The case g = 0 and ℓ(v) = ∫ fv dx with f in L²(Ω). For other boundary
+      values and functionals Tau Ceti writes the two conditions u - g ∈ H₀¹(Ω)
+      and a(u,v) = ℓ(v) for all v in H₀¹(Ω) in the theorems.
+    checked: 2026-12-24
+
+prop:weak-classical-solutions:
+  - decl: [TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction, TauCeti.PDE.isWeakSolutionDirichlet_one_zero_zero_iff_forall_neg_setIntegral_laplacian_mul_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1) for g = 0 and f in L²(Ω). The second says for the
+      operator -Δ that the weak solutions in H₀¹(Ω) are the solutions in the
+      sense of distributions, which is a step of item (2).
+    checked: 2026-12-24
+
+prop:classical-solutions-zero:
+  - decl: [TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn]
+    source: tauceti
+    match: same
+    note: >-
+      There is an element of H₀¹(Ω) that is equal to w almost everywhere and
+      is a weak solution for the right-hand side -Δw. The matrix with value 1
+      and the coefficients 0 and 0 describe the operator -Δ.
+    checked: 2026-12-24
+
+thm:dirichlet-problem:
+  - decl: [TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq, TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq, TauCeti.PDE.UniformlyEllipticOn.norm_energyFormH1_le, TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the existence and uniqueness, for coefficients that are
+      only assumed to be measurable and essentially bounded. The second is the
+      estimate with the norm of the bilinear form in place of Λ + β + γ, which
+      is an upper bound for it by the third. The last is the example, for g =
+      0, f in L²(Ω), and hyperplanes orthogonal to a coordinate axis.
+    checked: 2026-12-24
+
+thm:dirichlet-principle:
+  - decl: [TauCeti.PDE.energyFormH1_self_div_two_le_of_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The weak solution minimises the functional on u + H₀¹(Ω), when the form
+      is symmetric and nonnegative there. The uniqueness of the minimiser and
+      the convergence of the minimising sequences are formalised for quadratic
+      functionals on normed spaces (Corollary~\ref{cor:weak-equation-affine}).
+    checked: 2026-12-24
+
+cor:poisson-equation:
+  - decl: [TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball, TauCeti.PDE.isCompactOperator_dirichletSolutionOperator]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness for a subset of a ball, and the compactness of
+      the solution operator on L²(Ω) for a bounded set Ω and any coercive
+      form. The two estimates are not included.
+    checked: 2026-12-24
+
+def:weak-solution-equation:
+  - decl: [TauCeti.PDE.energyFormH1]
+    source: tauceti
+    match: definition
+    note: >-
+      The bilinear form of the equation. The condition that energyFormH1 a b c
+      u v is the integral of fv for all v in H¹₀(Ω) is written out in the
+      theorems.
+    checked: 2026-12-25
+
+prop:caccioppoli-inequality:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_sq_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For smooth functions ζ with compact support, which is contained in Ω or
+      arbitrary if u belongs to H¹₀(Ω). The constants are 8Λ²/λ², 4β²/λ² +
+      4γ/λ, and 4/λ, and the last integral is that of ζ²fu without the
+      absolute value.
+    checked: 2026-12-25
+
+cor:interior-gradient-estimate:
+  - decl: [TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening]
+    source: tauceti
+    match: general
+    note: >-
+      The estimate is C(δ‖f‖/λ + ‖u‖/δ), with the norms on the set of the
+      points at distance less than δ from ω. The constant depends only on n
+      and on a number M with Λ ≤ Mλ, δβ ≤ Mλ, and δ²γ ≤ Mλ.
+    checked: 2026-12-25
+
+lem:elliptic-difference-quotients:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.norm_gradient_differenceQuotient_le_of_lipschitzOnWith_of_mapsTo]
+    source: tauceti
+    match: partial
+    note: >-
+      On an open set that is mapped into itself by the translations, for u in
+      H¹₀(Ω) and Lipschitz coefficients, without the function ζ.
+    checked: 2026-12-25
+
+thm:interior-h2-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_and_norm_le_of_thickening, TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_locallyLipschitzOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the estimate for coefficients that are Lipschitz on the
+      set of the points at distance less than δ from ω, with a constant that
+      depends on δ as on the page. The second one is the existence of the
+      second derivatives for coefficients that are locally Lipschitz on Ω. The
+      equation almost everywhere is not part of these statements.
+    checked: 2026-12-25
+
+thm:interior-higher-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_and_seminorm_le_of_thickening, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_wkp_top, TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_of_value_eq_value_restrictL_of_wkp_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the theorem for coefficients a that are moreover
+      Lipschitz on Ω, with an estimate for the derivatives of each order. The
+      other two are for open sets ω with compact closure in Ω, without this
+      condition: the second one is the existence of the derivatives, and the
+      last one is the estimate, with a constant that depends on ω, Ω, and the
+      coefficients.
+    checked: 2026-12-25
+
+cor:smooth-weak-solutions:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_contDiffOn]
+    source: tauceti
+    match: general
+    note: >-
+      The right-hand side f need only agree near each point of Ω with
+      functions that have weak derivatives of all orders in L².
+    checked: 2026-12-25
+
+ex:transmission-no-second-derivatives:
+  - decl: [TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two, TauCeti.PDE.energyFormH1_jumpCoefficient_eq_zero, TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution]
+    source: tauceti
+    match: same
+    note: >-
+      In every dimension, for bounded open sets, and with derivatives in Lᵖ
+      for all 1 ≤ p < ∞ in the place of L².
+    checked: 2026-12-25
+
+def:boundary-class-ck:
+  - decl: [Set.HasC1GraphBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 1, with a function γ on the whole hyperplane that has a
+      bounded derivative, and with a ball in the place of the cylinder. For
+      higher k the condition is written out in the theorems, there also with a
+      function on the whole hyperplane.
+    checked: 2026-12-25
+
+lem:smooth-boundary-flattening:
+  - decl: [TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a function γ on the whole hyperplane that is k times continuously
+      differentiable, with a convex open neighbourhood of 0 in the place of
+      the ball.
+    checked: 2026-12-25
+
+lem:elliptic-change-of-variables:
+  - decl: [TauCeti.PDE.energyFormH1_compL_eq_setIntegral, TauCeti.PDE.UniformlyEllipticOn.pullbackPrincipal, TauCeti.PDE.pullbackPrincipal, TauCeti.PDE.pullbackDrift, TauCeti.PDE.pullbackDensity]
+    source: tauceti
+    match: general
+    note: >-
+      The first one is the equation in the new coordinates, for maps that are
+      differentiable with bounded derivatives and Jacobian determinants
+      bounded below, and the second one is the ellipticity with explicit
+      constants. The last three are the new coefficients.
+    checked: 2026-12-25
+
+lem:tangential-difference-quotients:
+  - decl: [TauCeti.W1p.differenceQuotient_mem_w1p0Submodule, TauCeti.W1p.mem_w1p0Submodule_of_hasWeakLineDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The counterparts of items (3) and (4) for functions in W₀¹ᵖ(Ω), on open
+      sets that are mapped into themselves by the translations, such as a
+      half-space, and without the function η. In the second one the set is
+      convex.
+    checked: 2026-12-25
+
+thm:flat-boundary-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_halfSpace, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_halfSpace, TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      For an open set that agrees with a half-space on an open set U, and the
+      part of it in an open set with compact closure in U. The first one is
+      the case k = 0 without the estimate. The other two are without terms of
+      lower order: the second one for all k, with coefficients that are k + 1
+      times continuously differentiable and without the estimate, and the last
+      one is the estimate for k = 0, with the norm of u in H¹.
+    checked: 2026-12-25
+
+thm:global-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_and_norm_le_of_locallyLipschitz_fderiv_graph, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_of_contDiff_graph, TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_norm_value_of_value_eq_value_of_contDiff_graph]
+    source: tauceti
+    match: partial
+    note: >-
+      For boundary values zero. The first one is the case k = 0, also for
+      boundaries that are graphs of functions with Lipschitz derivatives, with
+      the norm of u in H¹ in the estimate; the same file has the estimate with
+      the norm in L². The other two are the theorem for all k with the
+      estimate, for coefficients a that are k + 1 times, and b and c that are
+      k times continuously differentiable on a neighbourhood of the closure of
+      Ω. The constant depends on the coefficients.
+    checked: 2026-12-25
+
+cor:poisson-regularity:
+  - decl: [TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary, TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 0, on sets whose boundary is given by graphs of functions
+      with Lipschitz derivatives, and for derivatives in Lᵖ with 1 < p < ∞.
+      The first one is that the map is surjective, and the second one that it
+      is injective.
+    checked: 2026-12-25
+
+cor:smooth-up-to-boundary:
+  - decl: [TauCeti.Wkp.exists_contDiffOn_closure_ae_eq_of_forall_wkp_of_contDiff_graph]
+    source: tauceti
+    match: related
+    note: >-
+      The last step of the proof near a boundary point: a function with weak
+      derivatives of all orders in L² on one side of a smooth graph agrees
+      almost everywhere with a function that is smooth up to the graph.
+    checked: 2026-12-25
+
+ex:reentrant-corner:
+  - decl: [TauCeti.PDE.slitSolution, TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc, TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The function s for the angle ω = 2π, on the unit disc without a radius.
+      It is harmonic and belongs to W¹ᵖ exactly for p < 4.
+    checked: 2026-12-25
+
+lem:second-derivatives-maximum:
+  - decl: [TauCeti.PDE.sum_mul_fderiv_fderiv_nonpos_of_isLocalMax]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim. For the matrix ξξᵀ it gives the claim on the quadratic
+      form.
+    checked: 2026-12-25
+  - decl: [IsLocalMax.fderiv_eq_zero]
+    match: partial
+    note: >-
+      The claim for the gradient, on any normed space.
+    checked: 2026-12-25
+
+lem:exponential-barrier:
+  - decl: [TauCeti.PDE.mul_exp_le_sum_mul_fderiv_fderiv_add_fderiv_exp_inner]
+    source: tauceti
+    match: general
+    note: >-
+      The inequality at one point, with the vector −b in the place of b. The
+      bound is stronger, with the factor (β + 1)λ in the place of λ. The
+      function there is the one for s = 0, and h is a constant multiple of it.
+    checked: 2026-12-25
+
+thm:weak-maximum-principle:
+  - decl: [TauCeti.PDE.le_of_sum_mul_fderiv_fderiv_add_fderiv_nonneg_le_frontier, TauCeti.PDE.le_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_le_frontier_of_norm_le_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2), for the interior of a compact set K, with the maximum
+      on the topological boundary of K. This covers the sets Ω that are the
+      interior of their closure.
+    checked: 2026-12-25
+
+cor:classical-comparison:
+  - decl: [TauCeti.PDE.le_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_frontier_of_norm_le_mul, TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_eq_of_eqOn_frontier_of_norm_le_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2), for the interior of a compact set and its topological
+      boundary, as for Theorem~\ref{thm:weak-maximum-principle}.
+    checked: 2026-12-25
+
+thm:classical-supremum-bound:
+  - decl: [TauCeti.PDE.le_add_of_mul_sub_mul_le_sum_mul_fderiv_fderiv_add_fderiv_le_frontier, TauCeti.PDE.abs_le_add_of_abs_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_mul_abs_le_frontier]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2), for the interior of a compact set. The diameter of
+      this set stands in the place of the distance of the two hyperplanes.
+    checked: 2026-12-25
+
+thm:hopf-lemma:
+  - decl: [TauCeti.PDE.exists_pos_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv, TauCeti.PDE.pos_of_hasDerivWithinAt_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv, TauCeti.PDE.fderiv_pos_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv, TauCeti.PDE.exists_pos_forall_mul_sub_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Under the same three conditions on c and m, with a constant ellipticity
+      function and constant bounds for the coefficients. The first one is item
+      (2) for the normal direction, and the next two are the claim on the
+      derivative in this direction. The last one gives a constant that depends
+      only on the bounds and the radius. Item (1) and directions ν that are
+      not normal are not there.
+    checked: 2026-12-25
+
+thm:strong-maximum-principle:
+  - decl: [TauCeti.PDE.eqOn_const_of_sum_mul_fderiv_fderiv_add_fderiv_nonneg_of_isMaxOn, TauCeti.PDE.eqOn_const_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_of_isMaxOn, TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_of_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The three cases c = 0, c ≥ 0 with m ≥ 0, and m = 0, the last one with
+      the function 0 as v. The operator is uniformly elliptic with bounded
+      coefficients near every point, so the ellipticity function is bounded
+      below there by a positive constant.
+    checked: 2026-12-25
+
+cor:strong-comparison:
+  - decl: [TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_of_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For operators that are uniformly elliptic with bounded coefficients near
+      every point, so the ellipticity function is bounded below there by a
+      positive constant. If u and v agree at one point, they agree everywhere.
+    checked: 2026-12-25
+
+thm:weak-maximum-principle-divergence:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_measure_ne_top]
+    source: tauceti
+    match: same
+    note: >-
+      The subsolution is tested with all nonnegative functions in H¹₀(Ω), and
+      the inequality on the boundary is (u − k)⁺ ∈ H¹₀(Ω), as on the page.
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_forall_integral_nonneg_of_measure_ne_top, TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_memLp_drift_of_measure_ne_top]
+    source: tauceti
+    match: related
+    note: >-
+      The same conclusion for more general operators: with a term −div(eu) and
+      a weak condition on the sign of c − div e, and with a coefficient b that
+      is the sum of a bounded map and of one in Lᵖ(Ω; ℝⁿ).
+    checked: 2026-12-25
+
+cor:weak-comparison:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.value_le_of_measure_ne_top, TauCeti.PDE.UniformlyEllipticOn.eq_of_isWeakSolutionDirichlet_of_mass_nonneg_of_measure_ne_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), with the inequality between the values of the
+      form at u and at v in the place of the functional ℓ. The second one is
+      item (2) for g = 0 and right-hand sides in L²(Ω). Item (3) is not there.
+    checked: 2026-12-25
+
+thm:dirichlet-problem-nonnegative:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_mass_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness for g = 0 and right-hand sides in L²(Ω). The
+      estimate is not part of it.
+    checked: 2026-12-25
+
+lem:stampacchia-iteration:
+  - decl: [TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow]
+    source: tauceti
+    match: same
+    note: >-
+      The constant C is written there as Mᵅ, so that the number d is M
+      φ(k₀)^((β − 1)/α) 2^(β/(β − 1)), where β is the exponent σ of the page.
+    checked: 2026-12-25
+
+prop:truncation-supremum-bound:
+  - decl: [TauCeti.PDE.exists_ae_value_le_add_of_forall_mul_norm_gradient_posPartAbove_sq_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For k₀ ≥ 0. The integral of G₂|∇w| is written there as the integral of
+      −F · ∇w for a map F, which contains it: take F = −G₂∇u/|∇u|.
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.ae_value_le_add_of_toReal_eLpNorm_posPartAbove_le]
+    source: tauceti
+    match: related
+    note: >-
+      The last step of the proof, from an inequality for the norms of the
+      truncations to the bound.
+    checked: 2026-12-25
+
+thm:weak-supremum-bound:
+  - decl: [TauCeti.PDE.exists_ae_value_le_add_of_drift, TauCeti.PDE.exists_ae_abs_value_le_add_of_sub_mem_w1p0Submodule]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). The constant there depends on n, q, and a bound B for
+      β|Ω|^(1/n)/λ, and one can take this number itself for B.
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.exists_ae_value_le_add_of_memLp_drift]
+    source: tauceti
+    match: related
+    note: >-
+      Item (1) for a coefficient b in L^q(Ω; ℝⁿ).
+    checked: 2026-12-25
+
+ex:hopf-lemma-divergence-form:
+  - decl: [TauCeti.PDE.meyersCoefficient, TauCeti.PDE.meyersSolution, TauCeti.PDE.tendsto_meyersSolution_smul_single_zero_div, TauCeti.PDE.exists_uniformlyEllipticOn_energyFormH1_eq_zero_tendsto_div]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the matrix and the function, and the third one is the
+      limit. The last one is the conclusion, with s = √Λ, for every bounded
+      open set Ω of the half-plane. That A is infinitely differentiable
+      outside 0 and the formula in polar coordinates are not part of these
+      statements.
+    checked: 2026-12-25
+
+def:upper-contact-set:
+  - decl: [TauCeti.PDE.upperContactSet]
+    source: tauceti
+    match: definition
+    note: >-
+      For real-valued functions on an inner product space.
+    checked: 2026-12-25
+
+prop:upper-contact-set:
+  - decl: [TauCeti.PDE.measurableSet_upperContactSet, TauCeti.PDE.mem_upperContactSet_iff_gradient, TauCeti.PDE.fderiv_fderiv_self_nonpos_of_mem_upperContactSet]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is that the set is measurable, for functions of class C¹,
+      where item (1) says that it is closed in Ω. The second one is that the
+      gradient is an upper slope, if u is differentiable in Ω. That it is the
+      only one is not part of it. The third one is item (3).
+    checked: 2026-12-25
+
+lem:contact-set-slopes:
+  - decl: [TauCeti.PDE.ball_subset_image_gradient_upperContactSet]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions that are differentiable in Ω, where the upper slopes are
+      gradients. That u(y) > m is not part of it.
+    checked: 2026-12-25
+
+lem:measure-differentiable-image:
+  - decl: [MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv]
+    match: partial
+    note: >-
+      The last claim, which is the case h = 1, for a map that is
+      differentiable on a measurable set.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul]
+    match: related
+    note: >-
+      The equality for all h, if the map is injective.
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.addHaar_image_gradient_le_lintegral_abs_det_hessianOperator]
+    source: tauceti
+    match: related
+    note: >-
+      The last claim for the gradient of a function of class C².
+    checked: 2026-12-25
+
+lem:determinant-trace:
+  - decl: [TauCeti.PDE.abs_det_le_negPart_div_card_pow_div_det, TauCeti.PDE.abs_det_le_negPart_div_finrank_pow_div_det_symmPart]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for a positive definite matrix S, with a bound for the
+      trace in the place of the trace. In the second one S need not be
+      symmetric, and its symmetric part is used.
+    checked: 2026-12-25
+
+thm:aleksandrov-estimate:
+  - decl: [TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_hessianOperator]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality between the measure of the ball with radius (u(x) − m)/d
+      and the integral, from which the theorem follows. The integral there is
+      over the whole contact set, not only over the points with u(y) > m.
+    checked: 2026-12-25
+
+thm:contact-set-estimate-sobolev:
+  - decl: [TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_iteratedGradient, TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_iteratedGradient_of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For h = 1 and functions in W²ⁿ(Ω). The integral there is over all points
+      of the contact set with D²u ≤ 0, not only over those with u(y) > m. In
+      the second one it is over the points with an upper slope of bounded
+      length.
+    checked: 2026-12-25
+
+thm:abp-estimate:
+  - decl: [TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow_of_wkpLoc, TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow_of_wkp, TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow, TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc]
+    source: tauceti
+    match: partial
+    note: >-
+      For c = 0, with the integral over the whole contact set, not only over
+      the points with u(y) > m. The inequality for u is needed there only at
+      the points of the contact set. The third one is for functions of class
+      C², and the last one is the inequality of the proof before one takes the
+      root.
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.le_add_mul_eLpNorm_negPart_of_le_traceCLM_comp_iteratedGradient_add_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      For c ≥ 0 and functions in W²ⁿ(Ω), if A has a positive lower bound λ.
+      The integral is over Ω, and λⁿ stands in the place of the determinant.
+    checked: 2026-12-25
+
+cor:strong-solutions-comparison:
+  - decl: [TauCeti.PDE.le_of_traceCLM_comp_iteratedGradient_add_inner_add_mul_nonneg_le_frontier_of_wkpLoc]
+    source: tauceti
+    match: partial
+    note: >-
+      The maximum principle for functions that are moreover of class C¹ in Ω.
+      For the difference u − v it is item (1).
+    checked: 2026-12-25
+  - decl: [TauCeti.PDE.le_of_traceCLM_comp_iteratedGradient_add_mul_nonneg_le_frontier_of_wkpLoc]
+    source: tauceti
+    match: partial
+    note: >-
+      The same for b = 0, without the assumption that the function is of class
+      C¹.
+    checked: 2026-12-25
+
+ex:abp-ball:
+  - decl: [TauCeti.PDE.ballTorsionFunction, TauCeti.PDE.upperContactSet_ballTorsionFunction, TauCeti.PDE.image_gradient_ballTorsionFunction_ball, TauCeti.PDE.addHaar_image_gradient_upperContactSet_ballTorsionFunction_ball, TauCeti.PDE.ballTorsionFunction_le_two_div_card]
+    source: tauceti
+    match: partial
+    note: >-
+      The claims for R = 1, in the order of the page: the function, its
+      contact set, the image of the gradient, the equality of the measures,
+      and the bound 2/n.
+    checked: 2026-12-25
+
+def:mixed-problem:
+  - decl: [TauCeti.PDE.mixedForcingL]
+    source: tauceti
+    match: related
+    note: >-
+      The functional v ↦ ∫ f v dx + ∫ h Tv dσ on H¹_Γ(Ω) that is given by f
+      and h.
+    checked: 2026-12-25
+
+thm:neumann-problem:
+  - decl: [TauCeti.PDE.exists_forall_energyFormH1_eq_iff, TauCeti.PDE.exists_forall_energyFormH1_eq_setIntegral_add_frontierTrace_iff, TauCeti.PDE.existsUnique_setIntegral_eq_zero_forall_energyFormH1_eq, TauCeti.PDE.exists_eq_add_const_of_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), for functionals and for data f and h. The
+      others are item (2) without the estimate. Except in the second one, Ω is
+      a connected set of finite measure for which the inclusion of H¹(Ω) in
+      L²(Ω) is compact.
+    checked: 2026-12-25
+
+prop:neumann-kernel:
+  - decl: [TauCeti.PDE.forall_energyFormH1_one_zero_zero_eq_zero_iff_exists_isLocallyConstant, TauCeti.PDE.finrank_ker_mixedOperator_laplacian_empty]
+    source: tauceti
+    match: partial
+    note: >-
+      For the Laplace operator. The first one is item (1). The second one is
+      the dimension in item (2), for sets of finite measure with finitely many
+      components for which the test functions on ℝⁿ are dense in H¹(Ω). The
+      condition for solvability is not there.
+    checked: 2026-12-25
+
+prop:neumann-problem-positive:
+  - decl: [TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_mass_lower_bound, TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0. The first one says that the form is coercive on H¹_Γ(Ω), and
+      the second one solves the mixed problem for coercive forms. For Γ = ∅
+      and g = 0 this is the Neumann problem if the test functions on ℝⁿ are
+      dense in H¹(Ω).
+    checked: 2026-12-25
+
+ex:neumann-interval:
+  - decl: [TauCeti.PDE.exists_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo, TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo, TauCeti.PDE.not_exists_forall_setIntegral_gradient_mul_gradient_eq_Ioo_zero_one, TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_sub_iff_Ioo_zero_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), and the others are the two claims of item
+      (2). Item (3) is not there.
+    checked: 2026-12-25
+
+thm:neumann-second-eigenvalue:
+  - decl: [TauCeti.PDE.exists_isLeast_neumannEigenvalue_pos_rayleigh_meanZero_of_isLipschitzDomain, TauCeti.PDE.forall_inner_gradient_eq_iff_of_isLeast_neumannEigenvalue_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2): the least positive eigenvalue is the least value of
+      the quotient, and its eigenfunctions are described as on the page. Item
+      (3) is not there.
+    checked: 2026-12-25
+
+ex:neumann-eigenvalues-interval:
+  - decl: [TauCeti.PDE.exists_ne_zero_forall_energyFormH1_eq_iff_intervalDomain, TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq, TauCeti.PDE.isLeast_neumannEigenvalue_pos_intervalDomain, TauCeti.PDE.isLeast_rayleigh_meanZero_intervalDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The eigenvalues, the functions cos(kπ(x − a)/(b − a)), the least
+      positive eigenvalue, and the least value of the quotient. The case of
+      equality in the inequality is not there.
+    checked: 2026-12-25
+
+thm:mixed-problem:
+  - decl: [TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq, TauCeti.PDE.norm_mixedSolutionL_sub_le, TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_isLipschitzDomain, TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), where the norm of the form stands in the
+      place of Λ + β + γ. The third one is item (2) for b = 0, without an
+      explicit constant. The last one says for b = 0 and data f and h that
+      there is exactly one solution whose trace on Γ is that of g. It has a
+      condition on Γ under which this is the same as u − g ∈ H¹_Γ(Ω).
+    checked: 2026-12-25
+
+thm:mixed-dirichlet-principle:
+  - decl: [TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq, TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the claim on minimising sequences. Item (2) is not
+      there.
+    checked: 2026-12-25
+
+ex:mixed-interval:
+  - decl: [TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo, TauCeti.PDE.existsUnique_mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_Ioo, TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_iff_Ioo_zero_one]
+    source: tauceti
+    match: same
+    note: >-
+      The formula for the solution, its uniqueness, and the example on (0,1).
+    checked: 2026-12-25
+
+thm:form-fredholm-alternative:
+  - decl: [IsCompactOperator.finiteDimensional_ker_of_garding, IsCompactOperator.finrank_ker_flip_eq_finrank_ker_of_garding, IsCompactOperator.exists_forall_apply_eq_iff_of_garding, IsCompactOperator.existsUnique_forall_apply_eq_of_garding]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), the third one is the condition in item (2),
+      and the last one is item (3) without the estimate. Item (4) is not
+      there.
+    checked: 2026-12-25
+  - decl: [IsCoercive.fredholmAlternative_formPerturbation]
+    source: tauceti
+    match: related
+    note: >-
+      For the forms a(u,v) − κ⟨Ju,Jv⟩ with a coercive form a: either there is
+      a solution u ≠ 0 of the homogeneous problem, or every right-hand side
+      has exactly one solution.
+    checked: 2026-12-25
+
+thm:elliptic-fredholm-alternative:
+  - decl: [TauCeti.PDE.IsUniformlyEllipticAE.finiteDimensional_ker_energyFormH1LVanishingOn, TauCeti.PDE.finrank_ker_flip_energyFormH1LVanishingOn_eq_of_garding, TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff, TauCeti.PDE.setOf_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_eq_vadd, TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For the spaces V = H¹_Γ(Ω) whose inclusion in L²(Ω) is compact. The
+      first two are item (1), the next two are item (2), and the last one is
+      item (3) without the estimate. Item (4) is not there.
+    checked: 2026-12-25
+
+cor:dirichlet-fredholm-alternative:
+  - decl: [TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding, TauCeti.PDE.finrank_ker_flip_energyFormH1L0_eq_of_garding, TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1p0Submodule_forall_energyFormH1_eq_iff, TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq, TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_of_garding]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2), and (3) for V = H¹₀(Ω), without the estimate, and the
+      condition for right-hand sides in L²(Ω). Item (4) is not there.
+    checked: 2026-12-25
+
+cor:neumann-fredholm-alternative:
+  - decl: [TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff_of_isLipschitzDomainWith, TauCeti.PDE.UniformlyEllipticOn.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_of_isLipschitzDomainWith]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for functionals ℓ on H¹_Γ(Ω), without the estimate.
+      The condition for data f and h is not written out.
+    checked: 2026-12-25
+
+ex:resonance-interval:
+  - decl: [TauCeti.PDE.forall_energyFormH1_eq_zero_iff_exists_value_ae_eq_intervalDomain, TauCeti.PDE.forall_existsUnique_forall_energyFormH1_eq_iff_intervalDomain, TauCeti.PDE.not_isCoercive_energyFormH1L0_intervalDomain_of_le, TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_setIntegral_mul_sin_eq_zero_intervalDomain, TauCeti.PDE.isWeakSolutionDirichlet_iff_exists_value_ae_eq_intervalDomain_of_ae_eq_sin, TauCeti.PDE.not_exists_isWeakSolutionDirichlet_neg_one_intervalDomain_zero_pi_of_ae_eq_one, TauCeti.PDE.isWeakSolutionDirichlet_neg_one_iff_intervalDomain_zero_pi_of_ae_eq_sin_two_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The claims in the order of the page.
+    checked: 2026-12-25
+
+prop:constant-drift:
+  - decl: [TauCeti.PDE.energyFormH1_toEuclideanLin_add_transpose_eq_of_ae_eq_exp_inner, TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_eq_zero_iff, TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_flip_eq_zero_iff, TauCeti.PDE.exists_isWeakSolutionDirichlet_toEuclideanLin_add_transpose_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is item (1), the next two are item (2), and the last one
+      is item (3). The vector q is given there, and b is (A + Aᵀ)q.
+    checked: 2026-12-25
+
+ex:adjoint-kernel-interval:
+  - decl: [TauCeti.PDE.forall_energyFormH1_drift_eq_zero_iff_exists_value_ae_eq_intervalDomain, TauCeti.PDE.forall_energyFormH1_drift_flip_eq_zero_iff_exists_value_ae_eq_intervalDomain, TauCeti.PDE.exists_isWeakSolutionDirichlet_drift_iff_setIntegral_eq_zero_intervalDomain, TauCeti.PDE.exists_isWeakSolutionDirichlet_and_exists_inner_ne_zero_intervalDomain_zero_pi, TauCeti.PDE.exists_forall_inner_eq_zero_and_not_exists_isWeakSolutionDirichlet_intervalDomain_zero_pi]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the solutions of the two homogeneous problems and
+      the condition for solvability, on an interval (a,b) and with the k-th
+      eigenvalue. The last two say that there are functions with the
+      properties of f₊ and f₋, without giving them.
+    checked: 2026-12-25
+
+thm:poisson-whole-space-solvability:
+  - decl: [TauCeti.PDE.eq_zero_of_forall_energyFormH1_one_zero_zero_eq_zero, TauCeti.PDE.not_isWeakSolutionDirichlet_one_zero_zero_of_integral_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1). The second one is item (2) for n ≤ 2 and
+      solutions in H¹(ℝⁿ). Item (3) is not there.
+    checked: 2026-12-25
+
+def:de-giorgi-class:
+  - decl: [TauCeti.PDE.CaccioppoliAbove]
+    source: tauceti
+    match: partial
+    note: >-
+      Caccioppoli's inequality above the level k, with ((u − l)⁺)² in the
+      place of (u − l)⁺(u − k)⁺ in the last term. So it implies the inequality
+      of the page. If it is required above all levels k, as in the De Giorgi
+      class, the two conditions are the same. The class itself has no name
+      there.
+    checked: 2026-12-25
+
+prop:weak-subsolutions-de-giorgi:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove, TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for subsolutions and b = 0, with the constants
+      4Λ²/λ² and 0. The second one is item (2), with the constant 4β²/λ² in
+      the place of 2β²/λ².
+    checked: 2026-12-25
+
+thm:de-giorgi-local-boundedness:
+  - decl: [TauCeti.PDE.exists_ae_value_le_add_mul_pow_mul_rpow_mul_sqrt_setIntegral_of_caccioppoli]
+    source: tauceti
+    match: partial
+    note: >-
+      With the exponent n in the place of n/2, and for the form of
+      Caccioppoli's inequality that is described at the definition.
+    checked: 2026-12-25
+
+thm:weak-subsolution-local-bound:
+  - decl: [TauCeti.PDE.exists_ae_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder, TauCeti.PDE.exists_ae_abs_value_le_mul_add_lowerOrder_of_memLp_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for f = 0, F = 0, and p ≤ 2. The second one is
+      item (2) for p = 2 and c ≥ 0, without a condition on γ.
+    checked: 2026-12-25
+
+lem:de-giorgi-isoperimetric:
+  - decl: [TauCeti.W1p.sub_mul_measureReal_mul_measureReal_le_of_eq_ball]
+    source: tauceti
+    match: same
+    note: >-
+      For functions in W¹ᵖ of the ball, 1 ≤ p. The constant is written as
+      ω_n(2R)ⁿ⁺¹, which is 2ⁿ⁺¹R times the volume of the ball.
+    checked: 2026-12-25
+
+prop:reduction-of-supremum:
+  - decl: [TauCeti.PDE.exists_ae_value_le_sub_mul_sub_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For weak subsolutions with c ≥ 0 and levels k ≥ 0, in the place of all
+      functions with Caccioppoli's inequality.
+    checked: 2026-12-25
+
+thm:oscillation-decay:
+  - decl: [TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_sub_drift, TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_rpow_mul_sqrt_setIntegral_drift]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for weak solutions of Lu = 0 with c = 0, in the place
+      of all functions of the De Giorgi class. In item (1) there is a constant
+      C in the place of 2, and the exponent is at most 1.
+    checked: 2026-12-25
+
+thm:de-giorgi:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_drift, TauCeti.PDE.continuousOn_preciseRepresentative_drift, TauCeti.PDE.exists_holderOnWith_preciseRepresentative_of_isCompact_drift]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) without the bound for |u(x)|: the Hölder estimate on a set K,
+      the continuity on Ω, and the Hölder continuity on compact subsets. The
+      distance of K from the complement of Ω is greater than R there.
+    checked: 2026-12-25
+
+thm:holder-right-hand-side:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_lowerOrder_of_memLp_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For c ≥ 0: the Hölder estimate on a set K whose points have a distance
+      greater than R from the complement of Ω. The exponents of f and F are
+      independent, and γR²/λ enters the constant in the place of the condition
+      on γ.
+    checked: 2026-12-25
+
+ex:holder-scaling:
+  - decl: [TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_closedBall, TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_of_isCompact]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the claim for the class of all equations with the
+      constants λ and Λ, not for harmonic functions alone. The second one is
+      the last sentence: there is no constant that serves for all compact
+      sets.
+    checked: 2026-12-25
+
+prop:holder-exponent-bound:
+  - decl: [TauCeti.PDE.mul_add_le_mul_div_of_forall_exists_holderOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality, where the hypothesis is made for all uniformly elliptic
+      A, symmetric or not, and with one neighbourhood of 0 for all solutions.
+      The set is any bounded open set that contains 0.
+    checked: 2026-12-25
+
+ex:holder-one-variable:
+  - decl: [TauCeti.PDE.exists_norm_intervalRepresentativeL_le_and_holderWith, TauCeti.PDE.ae_abs_gradient_le_of_forall_integral_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The Hölder continuity up to the ends with the exponent 1 − 1/q, and a
+      bound for |u′|, both for equations that have a right-hand side f + F′.
+      The claim that the exponent cannot be raised is not there.
+    checked: 2026-12-25
+
+lem:caccioppoli-powers:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_div_value_sq_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The case τ = 0, the estimate for the gradient of log u.
+    checked: 2026-12-25
+
+lem:exponential-integrability:
+  - decl: [TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le, TauCeti.W1p.exists_setLIntegral_exp_mul_abs_value_sub_setAverage_ball_le]
+    source: tauceti
+    match: related
+    note: >-
+      The inequality of John and Nirenberg for functions of bounded mean
+      oscillation, and its consequence for functions in W¹ⁿ. Both are for a
+      ball with a smaller radius, with constants that are not given.
+    checked: 2026-12-25
+
+prop:harnack-crossover:
+  - decl: [TauCeti.PDE.exists_setAverage_rpow_mul_setAverage_rpow_neg_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The means of uᵖ and u⁻ᵖ over a ball of radius r have a bounded product
+      if |p| is small. The ball of radius 4√n r must be contained in Ω, in the
+      place of the ball with 4/3 of the radius.
+    checked: 2026-12-25
+
+prop:reciprocal-supersolution:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.energyFormH1_contDiffComp_nonpos, TauCeti.PDE.exists_ae_inv_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one says for b = 0 and c = 0 that a convex nonincreasing
+      function of a supersolution is a subsolution. The second one is the last
+      inequality.
+    checked: 2026-12-25
+
+prop:positive-powers-supersolution:
+  - decl: [TauCeti.PDE.exists_setAverage_rpow_rpow_inv_le_mul_setAverage_rpow_rpow_inv_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For p ≤ 2 and balls of the radii R/2 and R in the place of 2R and 3R.
+      The dependence on β and γ is explicit.
+    checked: 2026-12-25
+
+thm:weak-harnack-inequality:
+  - decl: [TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_add_lowerOrder_of_memLp_add_divergence, TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is for c ≥ 0, with independent exponents of f and F, and
+      the second one is for f = 0 and F = 0. The mean is over the ball of
+      radius R, and the ball of radius 8√n R must be contained in Ω.
+    checked: 2026-12-25
+
+thm:harnack-divergence-form:
+  - decl: [TauCeti.PDE.exists_ae_ae_value_le_mul_value_add_lowerOrder_of_memLp_add_divergence, TauCeti.PDE.exists_ae_ae_value_le_mul_value_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is for c ≥ 0, with independent exponents of f and F, and
+      the second one is for f = 0 and F = 0. The ball of radius 16√n R must be
+      contained in Ω.
+    checked: 2026-12-25
+
+thm:strong-maximum-principle-weak:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_of_isCompact_lowerOrder, TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_lowerOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The hypothesis on c is cM ≥ 0 almost everywhere, and the supremum is
+      taken on a compact subset of Ω or on all balls about a point.
+    checked: 2026-12-25
+
+prop:exterior-density-examples:
+  - decl: [Set.IsLipschitzDomain.exists_pos_mul_measureReal_ball_le_measureReal_ball_diff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), also for balls whose centre is any point outside Ω. The other
+      items are not there.
+    checked: 2026-12-25
+
+lem:boundary-oscillation:
+  - decl: [TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff, TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0 and boundary values that are at most 0: the first one with a
+      right-hand side f, the second one with div F.
+    checked: 2026-12-25
+
+thm:boundary-continuity:
+  - decl: [TauCeti.PDE.exists_ae_abs_value_le_mul_rpow_mul_add_of_mul_measureReal_le_measureReal_ball_diff]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0, c = 0, F = 0, and boundary values 0, with a rate: |u| is at
+      most a constant times a power of the distance from z.
+    checked: 2026-12-25
+
+thm:global-holder-dirichlet:
+  - decl: [TauCeti.PDE.exists_ae_eq_and_holderOnWith_of_measureReal_ball_diff_add_divergence, Set.IsLipschitzDomain.exists_ae_eq_and_holderOnWith_closure_and_eqOn_frontier_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0, c = 0, and Lipschitz continuous g. The first one is the
+      estimate on a bounded open set with the density condition at all points
+      outside Ω. The second one is the theorem on bounded Lipschitz domains,
+      with the extension to the closure and its boundary values.
+    checked: 2026-12-25
+
+ex:sector-exponent:
+  - decl: [TauCeti.PDE.slitSolution, TauCeti.PDE.slitSolution_polar, TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc, TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution, TauCeti.PDE.holderWith_slitSolution, TauCeti.PDE.not_holderOnWith_slitSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      The slit disc, that is ω = 2π: the function √r sin(ϑ/2), which is
+      harmonic, belongs to H¹, and is Hölder continuous with the exponent 1/2
+      and with no larger exponent near the origin.
+    checked: 2026-12-25
+
+lem:constant-coefficient-decay:
+  - decl: [TauCeti.PDE.setIntegral_ball_norm_gradient_sq_le_of_forall_energyFormH1_eq_zero, TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_of_forall_energyFormH1_eq_zero, TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sq_le, TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sub_inner_setAverage_div_smul_sq_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the inequalities in a ball, with explicit constants,
+      and the last two are those in a half-ball. The minimum over ξ is written
+      with the mean value of the gradient, or of its normal component, for
+      which it is attained.
+    checked: 2026-12-25
+
+lem:frozen-coefficients:
+  - decl: [TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_add_of_forall_energyFormH1_eq, TauCeti.PDE.setIntegral_norm_gradient_sq_le_add_of_frozen, TauCeti.PDE.setIntegral_norm_gradient_sub_setAverage_sq_le_add_of_frozen]
+    source: tauceti
+    match: partial
+    note: >-
+      In a ball and for b = 0 and c = 0, with the oscillation of the
+      coefficients in the place of rᵅ.
+    checked: 2026-12-25
+
+prop:gradient-decay:
+  - decl: [TauCeti.PDE.exists_setIntegral_norm_gradient_sub_setAverage_sq_le_of_holderOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for ψ, in a ball and for b = 0 and c = 0.
+    checked: 2026-12-25
+
+thm:interior-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_ball_and_mul_norm_le, TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_of_holderOnWith_matrixBilinearForm_of_memLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate for b = 0 and c = 0. The first one is for balls with the
+      radii r and 2r, and the second one is for a set whose points have
+      distance at least R from the complement of Ω. Both have any exponent β ≤
+      α with β ≤ 1 − n/q, and the constants depend on the radius by explicit
+      powers.
+    checked: 2026-12-25
+
+thm:flat-boundary-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_restrict_gradient_of_holderOnWith_of_memLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate for b = 0 and c = 0, for any half-space, with the norm of
+      the gradient in L² in the place of the supremum of |u|. The function
+      vanishes on the flat boundary in the sense that it is defined on both
+      sides and is 0 on one of them.
+    checked: 2026-12-25
+
+def:boundary-class-ck-alpha:
+  - decl: [Set.HasC2HolderBoundary, Set.hasC2HolderBoundary_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2. For k = 1 the graphs are written out in the hypotheses
+      of the theorems.
+    checked: 2026-12-25
+
+lem:holder-boundary-flattening:
+  - decl: [Set.HasC2HolderBoundary.exists_isChangeOfVariables_halfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2.
+    checked: 2026-12-25
+
+thm:global-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_gradient_closure_of_sub_mem_w1p0Submodule_of_mass, TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq_and_holderOnWith_gradient_closure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for b = 0, and the second one is item (2) for
+      b = 0 and c = 0, with the norm of u − g in H¹(Ω) in the inequality.
+    checked: 2026-12-25
+
+ex:gradient-exponent:
+  - decl: [TauCeti.PDE.cuspCoefficient, TauCeti.PDE.exists_energyFormH1_cuspCoefficient_eq_zero_and_holderWith_and_not_holderOnWith_gradient]
+    source: tauceti
+    match: general
+    note: >-
+      The first one is the matrix, for any coordinate in the place of the
+      first one. The second one is the claim, for every bounded open set Ω
+      that contains 0, and also for α = 1.
+    checked: 2026-12-25
+
+prop:second-derivative-holder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      In the interior. The first one is that the second derivatives are Hölder
+      near every point, and the second one is the estimate on small balls. The
+      operator is written with the sign + there.
+    checked: 2026-12-25
+
+cor:laplacian-hessian-holder:
+  - decl: [TauCeti.PDE.exists_holderWith_iteratedFDeriv_two_of_holderWith_laplacian]
+    source: tauceti
+    match: partial
+    note: >-
+      For bounded functions u whose second derivatives are Hölder with some
+      constant.
+    checked: 2026-12-25
+
+thm:interior-schauder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is that the second derivatives are Hölder near every
+      point. The second one is the estimate for the second derivatives on
+      concentric balls with the radii r and 2r, with explicit powers of r. The
+      operator is written with the sign + of the terms of second order and of
+      c.
+    checked: 2026-12-25
+
+thm:flat-boundary-schauder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_inter_of_laplacian_of_continuousOn, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_inter_of_sum_smul_fderiv_fderiv_of_graph]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the regularity for the Laplace operator at a flat
+      boundary. The second one is the estimate for operators without terms of
+      lower order, for the part of a small ball above a graph and for
+      functions whose second derivatives are Hölder with some constant.
+    checked: 2026-12-25
+
+thm:global-schauder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closure_and_norm_le_of_eqOn_frontier, TauCeti.PDE.exists_abs_le_and_holderOnWith_iteratedFDeriv_two_closure_of_eqOn_frontier_of_nonpos]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate, and the one without the supremum of |u|, for functions u
+      and g of class C² on a neighbourhood of the closure of Ω whose second
+      derivatives are Hölder on Ω with some constant. The operator is written
+      with the sign + of the terms of second order and of c, so the condition
+      on c is c ≤ 0.
+    checked: 2026-12-25
+
+thm:schauder-higher-regularity:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 0.
+    checked: 2026-12-25
+
+ex:schauder-exponents:
+  - decl: [TauCeti.PDE.exists_contDiff_neg_laplacian_eq_and_holderWith_and_not_holderOnWith, TauCeti.PDE.not_exists_contDiffOn_laplacian_eq_laplacianQuadraticSqrtNegLog]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), also for α = 1. The second one is the claim
+      of item (2) that Δv = f has no solution of class C² near 0.
+    checked: 2026-12-25
+
+prop:weak-solution-c2-alpha:
+  - decl: [TauCeti.PDE.exists_sub_mem_vanishingOnFrontierSubmodule_value_ae_eq_extend_of_contDiffOn]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0 and c = 0, without the hypothesis that u is bounded, and with
+      a right-hand side f − div G, where div G is a Hölder function.
+    checked: 2026-12-25
+
+thm:kellogg:
+  - decl: [TauCeti.CkHolderSpaceOn.surjective_laplacianL_comp_subtypeL, TauCeti.PDE.exists_contDiffOn_laplacian_eq_and_holderOnWith_iteratedFDeriv_two]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence for g = 0, for the equation Δu = f. The first one is for the
+      space C²ᵅ(Ω), and the second one is for functions.
+    checked: 2026-12-25
+
+thm:method-of-continuity:
+  - decl: [IsPreconnected.surjective_iff_of_forall_norm_le, IsPreconnected.isInvertible_of_forall_norm_le, ContinuousLinearMap.surjective_iff_of_forall_norm_le_lineMap]
+    source: tauceti
+    match: general
+    note: >-
+      The parameter t runs through a preconnected set of any topological space
+      in the first two. The third one is the case of the segment between two
+      operators.
+    checked: 2026-12-25
+
+thm:dirichlet-problem-holder:
+  - decl: [TauCeti.CkHolderSpaceOn.existsUnique_sub_mem_vanishingOnFrontierSubmodule_and_nonDivergenceOperatorL_eq, TauCeti.CkHolderSpaceOn.exists_norm_le_mul_norm_nonDivergenceOperatorL_add_norm]
+    source: tauceti
+    match: same
+    note: >-
+      Existence with uniqueness, and the estimate. The operator is written
+      with the sign + of the terms of second order and of c, so the condition
+      on c is c ≤ 0.
+    checked: 2026-12-25
+
+cor:classical-solution-boundary-regularity:
+  - decl: [TauCeti.CkHolderSpaceOn.exists_apply_eq_of_sum_mul_fderiv_fderiv_add_sum_mul_fderiv_add_mul_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The boundary values are taken in the sense that u − g tends to 0 at
+      every point of the boundary. The signs are those of the link at
+      Theorem~\ref{thm:dirichlet-problem-holder}.
+    checked: 2026-12-25
+
+prop:newtonian-potential-holder:
+  - decl: [TauCeti.contDiff_newtonianKernel_convolution_of_holderWith, TauCeti.laplacian_newtonianKernel_convolution_of_holderWith, TauCeti.exists_holderWith_iteratedFDeriv_two_newtonianKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≥ 3 and Hölder functions f on ℝⁿ with compact support, with an
+      estimate for the second derivatives on the whole space. For bounded sets
+      Ω and all n ≥ 1 there is a solution of the equation, but it is not the
+      Newtonian potential.
+    checked: 2026-12-25
+
+cor:poisson-dirichlet-holder:
+  - decl: [TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier, TauCeti.eqOn_closure_of_laplacian_eq_of_eqOn_frontier]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is existence with the regularity, for the equation Δu = f,
+      and the second one is uniqueness.
+    checked: 2026-12-25

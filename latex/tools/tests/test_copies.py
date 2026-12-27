@@ -1,4 +1,4 @@
-"""Tests of the copies for programs (copies.py), of the dates of the entries (dates.py) and of
+"""Tests of the copies for programs (copies.py), of the dates of the pages (dates.py) and of
 the MyST files they are made from.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
@@ -64,14 +64,22 @@ Clear.
 ```{image} a.jpg
 :alt: A picture
 ```
+
+% history
+
+Duals are due to someone {cite:p}`Brezis2011`.
+
+% formalisation-note
+
+It is formalised.
 """
 
 
 def a_copy(source=SOURCE):
     """The Copies of a small encyclopaedia, and SOURCE as Markdown."""
-    statement = dict(label="thm:a", kind="theorem", num="9.1", title="Duals", cites=["Brezis2011"],
+    statement = dict(label="thm:a", kind="theorem", num="46B10.1.1", title="Duals", cites=["Brezis2011"],
                      text="", section=9, file=STEM)
-    src = dict(entries=[dict(file=STEM, n=9, title="Dual spaces", label="sec:duality")],
+    src = dict(entries=[dict(file=STEM, n=9, page="46B10.1", title="Dual spaces", label="sec:duality")],
                statements=[statement], deps={"thm:a": dict(statement=[], proof=["def:b"])},
                figures=[], subsections=[], proofs=[])
     made = copies.Copies(src, {"thm:a": "published"}, {"thm:a": "H00A"},
@@ -89,7 +97,7 @@ class MarkdownCopy(unittest.TestCase):
         cls.made, cls.text = a_copy()
 
     def test_opens_with_its_title_address_and_date(self):
-        self.assertTrue(self.text.startswith(f"# Dual spaces\n\n- Page: <{PAGE}>\n"))
+        self.assertTrue(self.text.startswith(f"# Dual spaces\n\n- Page 46B10.1: <{PAGE}>\n"))
         self.assertIn("- Last changed: 2026-12-07\n", self.text)
         self.assertNotIn("For search engines", self.text)
 
@@ -107,16 +115,20 @@ class MarkdownCopy(unittest.TestCase):
             self.assertIn(copies.layout.LICENCE_URL, (root / path).read_text(encoding="utf-8"), path)
 
     def test_statement_opens_with_number_name_tag_and_flag(self):
-        self.assertIn("**Theorem 9.1** (Duals of [Brezis2011]). *[tag H00A]"
+        self.assertIn("**Theorem 46B10.1.1** (Duals of [Brezis2011]). *[tag H00A]"
                       "(https://modernmath.com/latex/tag/H00A.html), published*\n", self.text)
 
     def test_references_are_links_with_a_text(self):
-        for link in (f"[the theorem]({PAGE}#thm-a)", f"[Theorem 9.1]({PAGE}#thm-a)",
+        for link in (f"[the theorem]({PAGE}#thm-a)", f"[Theorem 46B10.1.1]({PAGE}#thm-a)",
                      f"[this]({PAGE}#thm-a) on $[0,1)$, [A part]({PAGE}#sec-part)",
                      "[Functional analysis](https://modernmath.com/functional-analysis/)",
                      "[the guide](https://modernmath.com/guide/#sec-guide)"):
             self.assertIn(link, self.text)
         self.assertEqual(self.made.unknown, [])
+
+    def test_the_history_and_the_note_have_headings(self):
+        self.assertIn("\n\n## History\n\nDuals are due to someone [Brezis2011].\n\n## Formalisation\n\n"
+                      "It is formalised.\n\n## Works cited\n", self.text)
 
     def test_equations_and_citations(self):
         self.assertIn("By (4) and [Brezis2011, Davidson2025]", self.text)
@@ -124,6 +136,20 @@ class MarkdownCopy(unittest.TestCase):
         works = self.text.split("## Works cited")[1]
         self.assertIn("[Brezis2011] Haim Brezis, *Functional analysis", works)
         self.assertIn("https://doi.org/10.1007/978-0-387-70914-7", works)
+
+    def test_equation_in_another_entry_links_to_its_owner(self):
+        made, _ = a_copy()
+        other = "46-functional-analysis/73-relative-lengths-cartan-pairs"
+        made.equations[other] = {"eq-moved": "17"}
+        self.assertEqual(made.inline("{eq}`eq-moved`", STEM, {}),
+                         "[(17)](https://modernmath.com/functional-analysis/relative-lengths-cartan-pairs/#eq-moved)")
+
+    def test_unknown_or_ambiguous_equation_does_not_guess(self):
+        made, _ = a_copy()
+        made.equations["one"] = {"eq-moved": "17"}
+        made.equations["two"] = {"eq-moved": "18"}
+        self.assertEqual(made.inline("{eq}`eq-moved`", STEM, {}), "(eq-moved)")
+        self.assertEqual(made.inline("{eq}`eq-missing`", STEM, {}), "(eq-missing)")
 
     def test_nothing_that_only_a_builder_understands_is_left(self):
         self.assertNotRegex(self.text, r"(?m):::|```|\{[\w:]+\}`|^\(sec|^:\w+:|^%|A picture")
@@ -133,6 +159,15 @@ class MarkdownCopy(unittest.TestCase):
         self.assertIn("By (4) and [Brezis2011, Davidson2025]", text)
         self.assertIn("After the table.", text)
         self.assertNotIn("Clear", text)
+
+    def test_the_data_number_a_page_by_its_label(self):
+        with mock.patch.object(copies.search, "main_results", return_value=set()):
+            data = self.made.data()
+        self.assertEqual(data["format"], 2)
+        self.assertEqual([e["number"] for e in data["entries"]], ["46B10.1"])
+        self.assertEqual([s["number"] for s in data["statements"]], ["46B10.1.1"])
+        guide = (copies.layout.MYST / "guide.md").read_text(encoding="utf-8")
+        self.assertIn(f"`format` is the number of its form, now {data['format']},", guide)
 
     def test_a_reference_to_nothing_is_noticed(self):
         made, _ = a_copy(SOURCE + "\n{prf:ref}`thm-none`\n")

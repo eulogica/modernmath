@@ -2,20 +2,19 @@
 # Primitive recursive functions
 
 The primitive recursive functions are the functions of natural numbers obtained from
-zero, the successor function and the projections by composition and by recursion on
+zero, the successor function, and the projections by composition and by recursion on
 one variable. They are total, they contain the usual functions of elementary
 arithmetic, and they are the functions computed by programs whose loops are repeated
-a number of times that is known before the loop starts
-(Section 2.5 of {cite}`SchwichtenbergWainer2012`). This entry defines them
+a number of times that is known before the loop starts. This page defines them
 ({prf:ref}`def-primitive-recursive`) and proves their closure properties: the
-arithmetical functions, definition by cases, bounded quantifiers and bounded search
+arithmetical functions, definition by cases, bounded quantifiers, and bounded search
 ({prf:ref}`prop-primitive-recursive-closure`). A pairing function
 ({prf:ref}`def-pairing-function` and
 {prf:ref}`prop-pairing-function-basic`) reduces functions of several variables
 to functions of one variable ({prf:ref}`prop-primitive-recursive-unary`). The
 theory extends to countable sets whose elements are coded by natural numbers
 ({prf:ref}`prop-primitive-recursive-encoded`), in particular to products,
-disjoint unions and finite sequences ({prf:ref}`def-standard-codings` and
+disjoint unions, and finite sequences ({prf:ref}`def-standard-codings` and
 {prf:ref}`prop-standard-codings-products`
 and {prf:ref}`prop-finite-sequences-primitive-recursive`). With finite sequences one
 obtains stronger forms of recursion, in which a value may depend on all earlier values
@@ -25,11 +24,11 @@ and {prf:ref}`prop-recursion-along-measure`). The Ackermann function
 {prf:ref}`prop-ackermann-function-basic`) grows faster than every primitive
 recursive function ({prf:ref}`thm-ackermann-domination`), so it is not primitive
 recursive ({prf:ref}`thm-ackermann-not-primitive-recursive`). Finally, the function
-$\beta$ of Gödel codes finite sequences with addition, multiplication and division
+$\beta$ of Gödel codes finite sequences with addition, multiplication, and division
 with remainder only ({prf:ref}`def-goedel-beta-function` and
 {prf:ref}`thm-goedel-beta`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, and $\bar x$ stands for a tuple
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, and $\bar x$ stands for a tuple
 $(x_1,\dots,x_n)$, with $n\geq0$. For $n\in\mathbb{N}$ a function
 $f\colon\mathbb{N}^n\to\mathbb{N}$ is a function of $n$ variables; a function of $0$
 variables is a constant. A relation of $n$ variables on $\mathbb{N}$ is a subset
@@ -41,6 +40,9 @@ For a set $X$, $X^{<\mathbb{N}}$ is the set of finite sequences
 $s=(s(0),\dots,s(k-1))$ of elements of $X$; the *length* of $s$ is $|s|=k\geq0$,
 the empty sequence is $()$, and $s^\frown t$ is $s$ followed by $t$. A set is
 *countable* if it is finite or countably infinite.
+
+(sec-primitive-recursive-closure)=
+## Pairing, definition, and closure properties
 
 :::{prf:definition} Pairing function
 :label: def-pairing-function
@@ -69,10 +71,9 @@ x_1,\dots,x_n\rangle=\langle x_1,\langle x_2,\dots,x_n\rangle\rangle$ for $n\geq
 The code of the empty tuple is $\langle\rangle=0$.
 :::
 
-The pairing function lists the pairs $(m,n)$ by increasing values of $\max(m,n)$. The
-pairing function of Cantor, which lists them by increasing values of $m+n$, is another
-common choice (Section I.1, p. 27 of {cite}`Odifreddi1989`); the choice does not matter for
-the theory.
+The pairing function lists the pairs $(m,n)$ by increasing values of $\max(m,n)$. The Cantor
+pairing function, which lists them by increasing values of $m+n$, is another common choice; the
+choice does not matter for the theory.
 
 :::{prf:proposition}
 :label: prop-pairing-function-basic
@@ -81,7 +82,7 @@ Let $\langle\cdot,\cdot\rangle$ be the pairing function and let $(z)_0,(z)_1$ be
 components of $z\in\mathbb{N}$.
 
 1. For all $m,n,z\in\mathbb{N}$, $(\langle m,n\rangle)_0=m$,
-   $(\langle m,n\rangle)_1=n$ and $\langle(z)_0,(z)_1\rangle=z$. Hence the pairing
+   $(\langle m,n\rangle)_1=n$, and $\langle(z)_0,(z)_1\rangle=z$. Hence the pairing
    function is a bijection from $\mathbb{N}^2$ to $\mathbb{N}$.
 1. The pairing function is strictly increasing in each of its two arguments.
 1. For all $m,n\in\mathbb{N}$, with $s=\max(m,n)$,
@@ -131,10 +132,10 @@ unless $m=n=0$, that is, unless $z=0$. Finally $\langle0,0\rangle=0$.
 
 The class of *primitive recursive functions* is the smallest class $\mathcal{C}$
 of functions $\mathbb{N}^n\to\mathbb{N}$, $n\in\mathbb{N}$, with the following
-properties (Definition I.1.6 of {cite}`Odifreddi1989`).
+properties.
 
 1. $\mathcal{C}$ contains the function of $0$ variables with value $0$, the
-   successor function $x\mapsto x+1$ and the projections $(x_1,\dots,x_n)\mapsto x_i$,
+   successor function $x\mapsto x+1$, and the projections $(x_1,\dots,x_n)\mapsto x_i$,
    for $1\leq i\leq n$.
 1. *Composition*: if $g\colon\mathbb{N}^m\to\mathbb{N}$ and
    $h_1,\dots,h_m\colon\mathbb{N}^n\to\mathbb{N}$ are in $\mathcal{C}$, $m,n\geq0$,
@@ -171,7 +172,7 @@ are $\mathbb{N}$ with the coding $\ulcorner n\urcorner=n$, these notions are the
 defined first.
 :::
 
-An encoded set is countable. In Odifreddi's definition the functions have at least one
+An encoded set is countable. Elsewhere the functions have at least one
 variable and the recursion is on the last variable; by
 {prf:ref}`prop-primitive-recursive-closure`(1) this gives the same functions of
 one or more variables.
@@ -189,10 +190,10 @@ In the following statements $\bar x$ ranges over $\mathbb{N}^n$, with $n\geq0$.
    primitive recursive, then so is the function $f$ with $f(\bar x,0)=g(\bar x)$ and
    $f(\bar x,y+1)=h(\bar x,y,f(\bar x,y))$.
 1. The functions $x+y$, $xy$, $x^y$ (with $x^0=1$), $x\mathbin{\dot-}1$,
-   $x\mathbin{\dot-}y$, $\min(x,y)$ and $\max(x,y)$ are primitive recursive.
-1. The relations $x=y$, $x<y$ and $x\leq y$ are primitive recursive. If
+   $x\mathbin{\dot-}y$, $\min(x,y)$, and $\max(x,y)$ are primitive recursive.
+1. The relations $x=y$, $x<y$, and $x\leq y$ are primitive recursive. If
    $R,S\subseteq\mathbb{N}^n$ are primitive recursive, so are
-   $\mathbb{N}^n\setminus R$, $R\cap S$ and $R\cup S$. If $R\subseteq\mathbb{N}^m$ and
+   $\mathbb{N}^n\setminus R$, $R\cap S$, and $R\cup S$. If $R\subseteq\mathbb{N}^m$ and
    $h_1,\dots,h_m\colon\mathbb{N}^n\to\mathbb{N}$ are primitive recursive, so is
    $\{\bar x:(h_1(\bar x),\dots,h_m(\bar x))\in R\}$. Every finite subset of
    $\mathbb{N}^n$ is primitive recursive.
@@ -214,7 +215,7 @@ In the following statements $\bar x$ ranges over $\mathbb{N}^n$, with $n\geq0$.
    $g$, then $f$ is primitive recursive.
 1. The functions $\lfloor x/y\rfloor$ (with value $0$ if $y=0$),
    $x\mathbin{\dot-}y\lfloor x/y\rfloor$ (the remainder of $x$ divided by $y$ if
-   $y\geq1$), $\lfloor\sqrt x\rfloor$, $\langle x,y\rangle$, $(x)_0$ and $(x)_1$ are
+   $y\geq1$), $\lfloor\sqrt x\rfloor$, $\langle x,y\rangle$, $(x)_0$, and $(x)_1$ are
    primitive recursive.
 :::
 
@@ -225,7 +226,7 @@ value $c$. The constant function of $n$ variables with value $c$ is the composit
 this function with the empty list of functions of $n$ variables. Every function
 described in the second sentence has the form
 $\bar x\mapsto f(h_1(\bar x),\dots,h_m(\bar x))$, where each $h_j$ is a projection, a
-constant function or another primitive recursive function. For the last sentence, let
+constant function, or another primitive recursive function. For the last sentence, let
 $f'(0,\bar x)=g(\bar x)$ and $f'(y+1,\bar x)=h'(y,f'(y,\bar x),\bar x)$, where
 $h'(y,z,\bar x)=h(\bar x,y,z)$. The function $f'$ is primitive recursive, and
 $f(\bar x,y)=f'(y,\bar x)$.
@@ -282,7 +283,7 @@ applies.
 
 (9) If $y\geq1$, then $\lfloor x/y\rfloor$ is the greatest $q$ with $yq\leq x$, and
 every such $q$ satisfies $q\leq x$. So $\lfloor x/y\rfloor$ is primitive recursive by
-(3), (4) and (7), and the second function by (1) and (2). Likewise
+(3), (4), and (7), and the second function by (1) and (2). Likewise
 $\lfloor\sqrt x\rfloor$ is the greatest $s\leq x$ with $s^2\leq x$. The pairing
 function and the components are defined by cases from functions and relations that are
 primitive recursive by the preceding items, so (4) applies.
@@ -292,7 +293,7 @@ primitive recursive by the preceding items, so (4) applies.
 :label: prop-primitive-recursive-unary
 
 Let $\mathcal{U}$ be the smallest class of functions $\mathbb{N}\to\mathbb{N}$ that
-contains the constant function $0$, the successor function and the functions
+contains the constant function $0$, the successor function, and the functions
 $z\mapsto(z)_0$ and $z\mapsto(z)_1$, and that contains, with two functions $f$ and
 $g$, the functions $k$ defined by each of the following formulas, for all
 $z,x,y\in\mathbb{N}$:
@@ -321,7 +322,7 @@ $(x_1,\dots,x_n)\mapsto\langle x_1,\dots,x_n\rangle$ is a bijection
 $\mathbb{N}^n\to\mathbb{N}$, so the function $u$ in (2) exists and is unique.
 
 Every function in $\mathcal{U}$ is primitive recursive. Indeed, the functions $0$,
-$z+1$, $(z)_0$ and $(z)_1$ are primitive recursive, and so are $f(g(z))$ and
+$z+1$, $(z)_0$, and $(z)_1$ are primitive recursive, and so are $f(g(z))$ and
 $\langle f(z),g(z)\rangle$ if $f$ and $g$ are, by
 {prf:ref}`prop-primitive-recursive-closure`(1),(9). If $k$ is defined from $f$
 and $g$ by the last formula, let $k'(0,x)=f(x)$ and
@@ -371,8 +372,11 @@ $\langle x_1,\dots,x_n\rangle$ is a primitive recursive function of $\bar x$ by
 
 The class $\mathcal{U}$ is the form in which the definitions of primitive recursive
 functions are easiest to code by numbers: compare
-{prf:ref}`def-recursive-index`. A related description, with iteration in place
-of primitive recursion, is Proposition I.5.10 of {cite}`Odifreddi1989`.
+{prf:ref}`def-recursive-index`. There is a related description, with iteration in place
+of primitive recursion.
+
+(sec-encoded-sets)=
+## Encoded sets and standard codings
 
 :::{prf:proposition} Encoded sets
 :label: prop-primitive-recursive-encoded
@@ -390,7 +394,7 @@ Let $X,Y,Z$ be encoded sets.
    and only if the function $\mathbb{N}\to\mathbb{N}$ that maps $\ulcorner x\urcorner$
    to $\ulcorner f(x)\urcorner+1$, for $x\in X$, and all other numbers to $0$ is.
 1. If $R,S\subseteq X$ and $h\colon Z\to X$ are primitive recursive, so are
-   $X\setminus R$, $R\cap S$, $R\cup S$ and $\{z\in Z:h(z)\in R\}$. The relation
+   $X\setminus R$, $R\cap S$, $R\cup S$, and $\{z\in Z:h(z)\in R\}$. The relation
    $\{(x,x')\in X\times X:x=x'\}$ is primitive recursive. If $g,h\colon X\to Y$ and
    $R\subseteq X$ are primitive recursive, so is the function with value $g(x)$ if
    $x\in R$ and $h(x)$ if $x\notin R$.
@@ -411,7 +415,7 @@ Let $X,Y,Z$ be encoded sets.
 For a primitive recursive function $f$ between encoded sets, $F$ denotes a primitive
 recursive function on numbers with $F(\ulcorner x\urcorner)=\ulcorner f(x)\urcorner$
 for all $x$ in the domain of $f$ (with several arguments if $f$ has several
-variables), and $G$, $H$ and $H_j$ correspond in the same way to $g$, $h$ and $h_j$.
+variables), and $G$, $H$, and $H_j$ correspond in the same way to $g$, $h$, and $h_j$.
 For a primitive recursive relation $R$, $R'$ denotes a primitive recursive relation on
 numbers with $x\in R$ if and only if $\ulcorner x\urcorner\in R'$.
 
@@ -482,7 +486,7 @@ Let $X$ and $Y$ be encoded sets. The following sets carry the codings indicated.
 These functions are injective, since the pairing function is injective.
 :::
 
-:::{prf:proposition} Products, unions and subsets
+:::{prf:proposition} Products, unions, and subsets
 :label: prop-standard-codings-products
 
 Let $X,Y,Z,W$ be encoded sets.
@@ -616,7 +620,7 @@ $s\in\mathbb{N}^{<\mathbb{N}}$, then $T(c,i)$ is the code of the sequence obtain
 from $s$ by removing the first $\min(i,|s|)$ terms. So $|s|$ is the least $i$ with
 $T(c,i)=0$, and $|s|\leq c$, as $T(c,i+1)<T(c,i)$ for $i<|s|$. Let $\ell(c)$ be the
 least $i<c+1$ with $T(c,i)=0$, and let $c[i]=(T(c,i)\mathbin{\dot-}1)_0$. The
-functions $T$, $\ell$ and $(c,i)\mapsto c[i]$ are primitive recursive
+functions $T$, $\ell$, and $(c,i)\mapsto c[i]$ are primitive recursive
 ({prf:ref}`prop-primitive-recursive-closure`), and for
 $c=\ulcorner s\urcorner$, $\ell(c)=|s|$ and $c[i]=s(i)$ for $i<|s|$.
 
@@ -656,7 +660,7 @@ concatenation with $x\mapsto(x)=(x)^\frown()$. The reversal maps $()$ to $()$ an
 $(x)^\frown s$ to the reversal of $s$ followed by $(x)$, so (3) applies. The sequence
 obtained from $s$ by removing the first $\min(i,|s|)$ terms is given by $T(c,i)$. The
 sequence of the first $\min(i,|s|)$ terms is obtained by reversing $s$, removing the
-first $|s|\mathbin{\dot-}i$ terms and reversing again. The last function maps $()$ to
+first $|s|\mathbin{\dot-}i$ terms, and reversing again. The last function maps $()$ to
 $()$ and $(s_0)^\frown u$, for $u\in(X^{<\mathbb{N}})^{<\mathbb{N}}$, to $s_0$
 followed by the value at $u$, so (3) applies.
 
@@ -676,6 +680,9 @@ maps $()$ to $0$ and $(x)^\frown s$ to $x$ plus the value at $s$, so (3) applies
 $v(n+1,z)=v(n,z)^\frown(f(n,z))$, so
 {prf:ref}`prop-primitive-recursive-encoded`(4) applies.
 :::
+
+(sec-forms-of-recursion)=
+## Forms of recursion
 
 :::{prf:proposition} Course-of-values recursion
 :label: prop-course-of-values-recursion
@@ -698,15 +705,13 @@ and {prf:ref}`prop-primitive-recursive-encoded`(4), and so is $f(n,x)=h(x,v(n,x)
 :::
 
 The number $n$ itself is available to $h$, as the length of the sequence
-$(f(0,x),\dots,f(n-1,x))$. Odifreddi attributes the closure of the primitive recursive
-functions under this kind of recursion to Skolem and Péter
-(Proposition I.7.1 of {cite}`Odifreddi1989`); see also Section 8.4 of {cite}`Avigad2023`.
+$(f(0,x),\dots,f(n-1,x))$.
 
 :::{prf:proposition} Recursion along a measure
 :label: prop-recursion-along-measure
 
 Let $X$ and $Y$ be encoded sets, and let $\mu\colon X\to\mathbb{N}$,
-$r\colon X\to X^{<\mathbb{N}}$ and $h\colon X\times Y^{<\mathbb{N}}\to Y$ be primitive
+$r\colon X\to X^{<\mathbb{N}}$, and $h\colon X\times Y^{<\mathbb{N}}\to Y$ be primitive
 recursive functions. Suppose that $\mu(x')<\mu(x)$ for every $x\in X$ and every term
 $x'$ of the sequence $r(x)$. The function $f\colon X\to Y$ with
 $$
@@ -729,10 +734,10 @@ Y^{<\mathbb{N}}\to Y^{<\mathbb{N}}$ with $D(s,f^*(\rho(s)))=f^*(s)$ for all
 $s\in X^{<\mathbb{N}}$.
 
 For $j<|s|$, the sequence $\rho(s)$ is the concatenation of $\rho(s(0),\dots,s(j-1))$,
-$r(s(j))$ and $\rho(s(j+1),\dots,s(|s|-1))$. So $f^*(r(s(j)))$ is obtained from
+$r(s(j))$, and $\rho(s(j+1),\dots,s(|s|-1))$. So $f^*(r(s(j)))$ is obtained from
 $f^*(\rho(s))$ by removing the first $p$ terms and taking the first $q$ terms of the
 rest, where $p=|\rho(s(0),\dots,s(j-1))|$ and $q=|r(s(j))|$. For
-$s\in X^{<\mathbb{N}}$, $v\in Y^{<\mathbb{N}}$ and $j<|s|$ let $d(j,s,v)=h(s(j),v')$,
+$s\in X^{<\mathbb{N}}$, $v\in Y^{<\mathbb{N}}$, and $j<|s|$ let $d(j,s,v)=h(s(j),v')$,
 where $v'$ consists of the first $q$ terms, or of all terms if there are fewer, of the
 sequence obtained from $v$ by removing its first $\min(p,|v|)$ terms. For $j\geq|s|$
 use $s$ in place of $(s(0),\dots,s(j-1))$ and $a$ in place of $s(j)$. The function $d$
@@ -760,7 +765,10 @@ $f$ is primitive recursive by
 {prf:ref}`prop-finite-sequences-primitive-recursive`(2).
 :::
 
-A version with finite sets in place of sequences is Theorem 8.4.2 of {cite}`Avigad2023`.
+There is also a version with finite sets in place of sequences.
+
+(sec-ackermann-function)=
+## The Ackermann function
 
 :::{prf:definition} Ackermann function
 :label: def-ackermann-function
@@ -774,19 +782,14 @@ given $m$, by recursion on $n$: the value $A(m+1,n)$ is obtained by applying $n+
 times the function $A(m,\cdot)$ to the number $1$.
 :::
 
-Several functions of this kind go under this name. Avigad describes them as variations
-of a function defined by Ackermann in 1928 as an early example of a computable
-function that is not primitive recursive, and ascribes to Péter the sequence of
-functions $A(m,\cdot)$ (Section 8.6 and Exercise 8.6.4 of {cite}`Avigad2023`). Soare gives
-the equations of {prf:ref}`def-ackermann-function` as a simplification due to
-Hermes (Section 17.2.3 of {cite}`Soare2016`).
+Several functions of this kind go under this name.
 
 :::{prf:proposition}
 :label: prop-ackermann-function-basic
 
 Let $A$ be the Ackermann function. The following hold for all $m,n,k\in\mathbb{N}$.
 
-1. $A(1,n)=n+2$, $A(2,n)=2n+3$ and $A(3,n)=2^{n+3}-3$.
+1. $A(1,n)=n+2$, $A(2,n)=2n+3$, and $A(3,n)=2^{n+3}-3$.
 1. $m+n<A(m,n)$.
 1. $A(m,n)<A(m,n+1)$ and $A(m,n)<A(m+1,n)$: the Ackermann function is strictly
    increasing in each of its two arguments.
@@ -839,16 +842,16 @@ $$
 :::{prf:theorem} Domination by the Ackermann function
 :label: thm-ackermann-domination
 
-Let $A$ be the Ackermann function, let $n\in\mathbb{N}$ and let
+Let $A$ be the Ackermann function, let $n\in\mathbb{N}$, and let
 $f\colon\mathbb{N}^n\to\mathbb{N}$ be primitive recursive. There is a $c\in\mathbb{N}$
 such that
+
 $$
 f(x_1,\dots,x_n)<A(c,\max(x_1,\dots,x_n))
 \quad\text{for all } x_1,\dots,x_n\in\mathbb{N},
 $$
-where the maximum is $0$ if $n=0$. With the sum of the variables in place of their
-maximum, which is the same for $n\leq1$, this is reported by Soare as a theorem of Hermes
-(Section 17.2.3 of {cite}`Soare2016`).
+
+where the maximum is $0$ if $n=0$.
 :::
 
 :::{prf:proof}
@@ -862,7 +865,7 @@ For the constant $0$ we have $0<A(0,0)$. For the successor function, $x+1<x+2=A(
 For a projection, $x_i\leq\max(\bar x)<A(0,\max(\bar x))$.
 
 *Composition.* Let $f(\bar x)=g(h_1(\bar x),\dots,h_m(\bar x))$, let $a$ be a
-number for $g$ and let $b$ be the largest of numbers for $h_1,\dots,h_m$, with $b=0$
+number for $g$, and let $b$ be the largest of numbers for $h_1,\dots,h_m$, with $b=0$
 if $m=0$. Let $M=\max(\bar x)$. Then $h_j(\bar x)<A(b,M)$ for all $j$, so
 $$
 f(\bar x)<A(a,\max(h_1(\bar x),\dots,h_m(\bar x)))\leq A(a,A(b,M))<A(\max(a,b)+2,M)
@@ -890,13 +893,15 @@ $$
 by {prf:ref}`prop-ackermann-function-basic`(1),(5).
 :::
 
+The Ackermann function is increasing in its second argument. So the theorem also holds
+with the sum of the variables in place of their maximum, which is the same for $n\leq1$.
+
 :::{prf:theorem} Growth of the Ackermann function
 :label: thm-ackermann-not-primitive-recursive
 
 Let $A$ be the Ackermann function. The function $n\mapsto A(n,n)$ from $\mathbb{N}$ to
 $\mathbb{N}$ is not primitive recursive, and the function
-$A\colon\mathbb{N}^2\to\mathbb{N}$ is not primitive recursive
-(Section 17.2.3 of {cite}`Soare2016`).
+$A\colon\mathbb{N}^2\to\mathbb{N}$ is not primitive recursive.
 :::
 
 :::{prf:proof}
@@ -909,6 +914,9 @@ is impossible. If $A$ were primitive recursive, so would be $n\mapsto A(n,n)$, b
 The Ackermann function is nevertheless computable: compare
 {prf:ref}`prop-ackermann-computable`.
 
+(sec-goedel-beta)=
+## Gödel's function $\beta$
+
 :::{prf:definition} Gödel's function $\beta$
 :label: def-goedel-beta-function
 
@@ -919,13 +927,13 @@ function.
 
 The function $\beta$ is primitive recursive, by
 {prf:ref}`prop-primitive-recursive-closure`. Its interest is that it is defined
-from addition, multiplication and the order by a formula with bounded quantifiers.
+from addition, multiplication, and the order by a formula with bounded quantifiers.
 
 :::{prf:theorem} Gödel's lemma on the function $\beta$
 :label: thm-goedel-beta
 
 Let $k\in\mathbb{N}$ and $a_0,\dots,a_{k-1}\in\mathbb{N}$. There is a $z\in\mathbb{N}$
-such that $\beta(z,i)=a_i$ for all $i<k$ (Theorem I.1.8, proof of {cite}`Odifreddi1989`).
+such that $\beta(z,i)=a_i$ for all $i<k$.
 :::
 
 :::{prf:proof}
@@ -951,21 +959,70 @@ $(z)_0=c$ and $(z)_1=d$. So $\beta(z,i)$ is the remainder of $c$ divided by $m_i
 which is $a_i$.
 :::
 
-Odifreddi uses this function, with another pairing function, to show that the
-recursive functions are obtained without primitive recursion from addition,
-multiplication, the projections and the characteristic function of equality, by
-composition and search for a least number, a theorem that he attributes to Gödel and
-Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). With $\beta$, statements about finite
-sequences of numbers can be expressed by formulas of the arithmetic of addition and
-multiplication.
+This function can be used, also with another pairing function, to show that the recursive
+functions are obtained without primitive recursion from addition, multiplication, the
+projections, and the characteristic function of equality, by composition and search for a least
+number. With $\beta$, statements about finite sequences of numbers can be expressed by formulas
+of the arithmetic of addition and multiplication.
+
+% history
+
+Dedekind based the definition of functions by recursion on a proof in 1888, in a work on the
+axioms of the natural numbers ({cite}`Dedekind1888`; Section I.1, pp. 22–23 of
+{cite}`Odifreddi1989`). Recursive definitions of the sum and the product were used before
+Dedekind by Grassmann and by Peirce (Section 1.1 of {cite}`DeanNaibo2025`). Skolem developed
+elementary arithmetic from recursive definitions in 1923 {cite:p}`Skolem1923Arithmetik`. That
+paper contains the closure of the primitive recursive relations under logical operations and
+bounded quantifiers, which is part of {prf:ref}`prop-primitive-recursive-closure` (pp. 227–229
+of {cite}`Kleene1952`). Gödel defined the class of functions nearly in the present form in 1931,
+and called them recursive {cite:p}`Goedel1931`. The name primitive recursive was introduced by
+Péter (Section 1.4 of {cite}`DeanNaibo2025`).
+
+Course-of-values recursion is attributed to Skolem and to Péter ({cite}`Peter1934`; Proposition
+I.7.1 of {cite}`Odifreddi1989`). The description of the class by iteration, with functions that
+code pairs, is attributed to R. M. Robinson and to Bernays ({cite}`Robinson1947`; Proposition
+I.5.10 of {cite}`Odifreddi1989`). Meyer and Ritchie proved in 1967 that the primitive recursive
+functions are the functions computed by programs in which the number of repetitions of a loop is
+known before the loop starts ({cite}`MeyerRitchie1967`; Proposition I.5.8 of
+{cite}`Odifreddi1989`; Section 2.5 of {cite}`SchwichtenbergWainer2012`).
+
+The question whether every function defined by recursion is primitive recursive arose from a
+lecture of Hilbert on the continuum problem, printed in 1926 ({cite}`Hilbert1926`; p. 271 of
+{cite}`Kleene1952`). Ackermann answered it in the negative in 1928. The function of Ackermann's
+paper has three variables, is defined by recursion on two of them at once, and grows faster than
+every primitive recursive function {cite:p}`Ackermann1928`. Examples of this kind are also
+credited to a paper of Sudan of 1927 ({cite}`Sudan1927`; Exercise II.2.2 of
+{cite}`Odifreddi1989`). Péter simplified the proof in 1935 with a function of two variables that
+satisfies the last two equations of {prf:ref}`def-ackermann-function` and has the value $2n+1$
+at $(0,n)$ {cite:p}`Peter1935`. The value $n+1$ is in a paper of R. M. Robinson of 1948
+{cite:p}`Robinson1948`. Hermes used the same function, and proved
+{prf:ref}`thm-ackermann-domination` with the sum of the variables in place of their maximum (§
+13, Lemma, p. 84 of {cite}`Hermes1969`; Section 17.2.3 of {cite}`Soare2016`). The sequence of
+functions $A(m,\cdot)$ is ascribed to Péter in Section 8.6 and Exercise 8.6.4 of
+{cite}`Avigad2023`.
+
+{prf:ref}`thm-goedel-beta` is a lemma in the paper of Gödel of 1931. Gödel used it to prove that
+every primitive recursive relation can be defined from addition and multiplication (Satz VII of
+{cite}`Goedel1931`). The function $\beta$ is in Gödel's lectures of 1934 at Princeton, with
+three variables, since the numbers $(z)_0$ and $(z)_1$ are given separately (§ 48 of
+{cite}`Kleene1952`). The theorem that the recursive functions can be obtained without primitive
+recursion is attributed to Gödel and Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). Kaye
+proves a version of {prf:ref}`thm-goedel-beta` within Peano arithmetic, with a third pairing
+function (Section 5.2, pp. 58–63 of {cite}`Kaye1991`).
+
+The text follows Odifreddi for the definition of the class and for $\beta$. In that book the
+functions have at least one variable, the recursion is on the last variable, and pairs are
+listed by increasing values of $m+n$, an order that is ascribed there to Cantor (Section I.1, p.
+27 of {cite}`Odifreddi1989`). Stronger forms of recursion, among them course-of-values recursion
+and a version of {prf:ref}`prop-recursion-along-measure` for finite sets, are treated by Avigad
+(Section 8.4 of {cite}`Avigad2023`; Theorem 8.4.2 of {cite}`Avigad2023`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Primrec/Basic.lean` and
-`Mathlib/Computability/Primrec/List.lean` (by Mario Carneiro),
-`Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
-`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for
-Mathlib by Hunter Monroe), with the pairing function in
-`Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and Mario Carneiro).
-Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable.
+The statements on this page are formalised in Mathlib, in the files
+`Mathlib/Computability/Primrec/Basic.lean` and `Mathlib/Computability/Primrec/List.lean` (by
+Mario Carneiro), `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios), and
+`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for Mathlib by Hunter
+Monroe), with the pairing function in `Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and
+Mario Carneiro). Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one
+variable. Carneiro describes the design of this development in {cite}`Carneiro2019`.

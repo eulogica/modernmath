@@ -1,0 +1,219 @@
+\section{Trees and forests}\label{sec:trees-and-forests}
+
+A tree is a connected graph without cycles, and a forest is a graph without cycles, so that its components are
+trees. Trees are the most economical connected graphs: every edge is needed, and any two vertices are joined by
+exactly one path. Every connected graph contains a tree with the same vertices. This page proves these facts,
+and it shows that a finite tree has one vertex more than it has edges.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:graph-tree}: forests, trees, leaves, and spanning trees.
+\item Proposition~\ref{prop:forest-characterisations}: characterisations of forests.
+\item Theorem~\ref{thm:tree-characterisations}: characterisations of trees.
+\item Theorem~\ref{thm:spanning-trees}: spanning trees and maximal forests.
+\item Corollary~\ref{cor:forest-bipartite}: forests are bipartite.
+\item Proposition~\ref{prop:tree-leaves}: a finite tree has leaves.
+\item Theorem~\ref{thm:forest-number-of-edges}: the number of edges of a forest.
+\item Corollary~\ref{cor:tree-number-of-edges}: trees and the number of edges.
+\end{itemize}
+
+Cycles are defined in Definition~\ref{def:graph-cycle}, and connected graphs and components in
+Definition~\ref{def:connected-graph}. Graphs may be infinite unless we say that they are finite. The trees of
+finite sequences in Definition~\ref{def:tree} are a different notion. But every nonempty set of this kind
+becomes a tree in the sense of this page if every nonempty sequence in it is joined to the sequence without the
+last term.
+
+\begin{definition}[Forest, tree, leaf, spanning tree]\label{def:graph-tree}
+\uses{def:graph-cycle, def:connected-graph, def:subgraph, def:vertex-degree}
+\origin{\cite[Section~1.5]{Diestel2025}}
+A \emph{forest}, or \emph{acyclic graph}, is a graph that has no cycle. A \emph{tree} is a connected forest. A
+\emph{leaf} of a tree is a vertex of degree $1$. A \emph{spanning tree} of a graph $G$ is a spanning subgraph of
+$G$ that is a tree.
+\end{definition}
+
+A graph is a forest if and only if its components are trees, because all the vertices of a cycle belong to the
+same component. Every subgraph of a forest is a forest. The graph with one vertex is a tree. The trees of
+Definition~\ref{def:serre-graph} are the same as the trees of this page, except that every edge appears there
+with both orientations: loops and multiple edges are circuits, so these trees have none.
+
+\begin{proposition}[Characterisations of forests]\label{prop:forest-characterisations}
+\uses{def:graph-tree, def:bridge}
+For a graph $G$ the following are equivalent.
+\begin{enumerate}
+\item $G$ is a forest.
+\item Every edge of $G$ is a bridge.
+\item For any two vertices $v$ and $w$ there is at most one path from $v$ to $w$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:bridge, prop:finding-cycles}
+By Proposition~\ref{prop:bridge} an edge is a bridge if and only if it does not lie on a cycle, so (1) and (2)
+are equivalent. If there are two different paths from $v$ to $w$, there is a cycle by
+Proposition~\ref{prop:finding-cycles}, so (1) implies (3). If $(v_0,\dots,v_n)$ is a cycle, then $(v_0,v_1)$ and
+$(v_n,v_{n-1},\dots,v_1)$ are paths from $v_0=v_n$ to $v_1$. They are different because the second one has
+length $n-1\geq2$. So (3) implies (1).
+\end{proof}
+
+\begin{theorem}[Characterisations of trees]\label{thm:tree-characterisations}
+\uses{def:graph-tree}
+\origin{\cite[Theorem~1.5.1]{Diestel2025}}
+For a graph $T$ with at least one vertex the following are equivalent.
+\begin{enumerate}
+\item $T$ is a tree.
+\item For any two vertices $v$ and $w$ there is exactly one path from $v$ to $w$.
+\item $T$ is connected, and $T-e$ is not connected for any edge $e$ of $T$.
+\item $T$ has no cycle, and $T+vw$ has a cycle for any two different vertices $v$ and $w$ that are not adjacent.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:forest-characterisations, prop:walk-contains-path, prop:bridge}
+Since $T$ has a vertex, it is connected if and only if there is at least one path between any two vertices, by
+Proposition~\ref{prop:walk-contains-path}. So (1) and (2) are equivalent by
+Proposition~\ref{prop:forest-characterisations}. If $T$ is connected, $T-e$ is not connected if and only if $e$
+is a bridge, by Proposition~\ref{prop:bridge}. So (1) and (3) are equivalent, again by
+Proposition~\ref{prop:forest-characterisations}.
+
+Suppose that $T$ is a tree and that $v$ and $w$ are different and not adjacent. Let $(v_0,\dots,v_n)$ be the
+path from $v$ to $w$. Then $n\geq2$, and $(v_0,\dots,v_n,v_0)$ is a cycle in $T+vw$. So (1) implies (4). Suppose
+that (4) holds, and let $v$ and $w$ be different vertices that are not adjacent. The graph $T+vw$ has a cycle,
+and $vw$ is an edge of this cycle, because $T$ has no cycle. By Proposition~\ref{prop:bridge} the edge $vw$ is
+not a bridge of $T+vw$, so $v$ and $w$ are joined in $T$. Hence $T$ is connected, and (4) implies (1).
+\end{proof}
+
+So trees are the minimal connected graphs and the maximal graphs without cycles on a given nonempty set of
+vertices.
+
+\begin{theorem}[Spanning trees]\label{thm:spanning-trees}
+\uses{def:graph-tree}
+\origin{\cite[Section~1.5]{Diestel2025} for the existence of spanning trees}
+Let $G$ be a graph and let $H$ be a spanning subgraph of $G$ that is a forest.
+\begin{enumerate}
+\item The forest $H$ is maximal among the spanning subgraphs of $G$ that are forests if and only if the
+  components of $H$ have the same vertex sets as the components of $G$.
+\item There is a forest $F$ with $E(H)\subseteq E(F)\subseteq E(G)$ and $V(F)=V(G)$ whose components have the
+  same vertex sets as the components of $G$.
+\end{enumerate}
+In particular, if $G$ is connected, every spanning subgraph of $G$ without cycles is contained in a spanning
+tree of $G$, and $G$ has a spanning tree.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:bridge, prop:walk-contains-path, prop:graph-components, thm:zorn-lemma}
+(1) Suppose that the components of $H$ and $G$ have the same vertex sets, and let $F$ be a spanning subgraph of
+$G$ with $E(H)\subsetneq E(F)$. Let $vw$ be an edge of $F$ that is not an edge of $H$. The vertices $v$ and $w$
+belong to the same component of $G$, so there is a path $(v_0,\dots,v_n)$ from $v$ to $w$ in $H$ by
+Proposition~\ref{prop:walk-contains-path}. We have $n\geq2$ because $vw$ is not an edge of $H$. So
+$(v_0,\dots,v_n,v_0)$ is a cycle in $F$, and $F$ is not a forest. Hence $H$ is maximal.
+
+Conversely, suppose that $H$ is maximal, and let $vw$ be an edge of $G$ that is not an edge of $H$. Then $H+vw$
+has a cycle, and $vw$ is one of its edges because $H$ is a forest. By Proposition~\ref{prop:bridge} the edge
+$vw$ is not a bridge of $H+vw$, so $v$ and $w$ are joined in $H$. So the ends of every edge of $G$ are joined in
+$H$, and the same holds for the ends of every walk in $G$. So the same vertices are joined in $G$ and in $H$.
+
+(2) Let $\mathcal{F}$ be the set of the spanning subgraphs $F$ of $G$ that are forests with
+$E(H)\subseteq E(F)$, ordered by the inclusion of the sets of edges. Let $\mathcal{C}$ be a nonempty chain in
+$\mathcal{F}$, and let $F$ be the spanning subgraph whose set of edges is the union of the sets of edges of the
+members of $\mathcal{C}$. A cycle in $F$ has finitely many edges, so they would all be edges of one member of
+$\mathcal{C}$, which is impossible. So $F\in\mathcal{F}$. By Zorn's lemma (Theorem~\ref{thm:zorn-lemma})
+$\mathcal{F}$ has a maximal element. It is maximal among all the spanning subgraphs of $G$ that are forests, and
+the assertion follows from (1).
+
+If $G$ is connected, the forest $F$ in (2) has exactly one component by Proposition~\ref{prop:graph-components},
+so it is a tree. The spanning subgraph without edges is a forest, so there is a spanning tree.
+\end{proof}
+
+\begin{corollary}[Forests are bipartite]\label{cor:forest-bipartite}
+\uses{def:graph-tree, def:bipartite-graph}
+Every forest is a bipartite graph.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:bipartite-odd-cycles}
+A forest has no cycle, so it has no cycle of odd length, and it is bipartite by
+Theorem~\ref{thm:bipartite-odd-cycles}.
+\end{proof}
+
+\begin{proposition}[Leaves of a finite tree]\label{prop:tree-leaves}
+\uses{def:graph-tree}
+\origin{\cite[Section~1.5]{Diestel2025}}
+Let $T$ be a finite tree with at least two vertices.
+\begin{enumerate}
+\item $T$ has at least two leaves.
+\item If $v$ is a leaf of $T$, then $T-v$ is a tree.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:walk-contains-path}
+(1) Let $(v_0,\dots,v_n)$ be a path in $T$ of the greatest possible length, which exists by (3) of
+Proposition~\ref{prop:walk-contains-path}. We have $n\geq1$, because $T$ is connected and has two different
+vertices. Suppose that $v_0$ has a neighbour $u\neq v_1$. If $u$ is not a vertex of the path, then
+$(u,v_0,\dots,v_n)$ is a longer path. If $u=v_j$ with $j\geq2$, then $(v_0,\dots,v_j,v_0)$ is a cycle. Both are
+impossible, so $v_0$ is a leaf. In the same way $v_n$ is a leaf, and $v_0\neq v_n$.
+
+(2) The graph $T-v$ has at least one vertex and no cycle. Let $u$ and $w$ be vertices of $T-v$. The path from
+$u$ to $w$ in $T$ does not contain $v$, because a vertex of a path that is not one of its ends has at least two
+neighbours. So $u$ and $w$ are joined in $T-v$.
+\end{proof}
+
+By the proposition, statements on finite trees can be proved by induction on the number of vertices. An infinite
+tree need not have leaves: in the graph with vertex set $\mathbb{Z}$ in which $n$ is adjacent to $n+1$ for every
+$n\in\mathbb{Z}$, every vertex has degree $2$.
+
+\begin{theorem}[Number of edges of a forest]\label{thm:forest-number-of-edges}
+\uses{def:graph-tree}
+\origin{\cite[Chapter~1, Proposition~1.5]{HandbookCombinatorics1995}}
+A finite forest with $n$ vertices and $c$ components has $n-c$ edges.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:forest-characterisations, prop:bridge}
+We use induction on the number $m$ of edges. If $m=0$, every vertex is a component, so $c=n$. Let $m\geq1$ and
+let $e$ be an edge of the forest $F$. It is a bridge by Proposition~\ref{prop:forest-characterisations}, so the
+forest $F-e$ has $c+1$ components by Proposition~\ref{prop:bridge}. By induction $m-1=n-(c+1)$, so $m=n-c$.
+\end{proof}
+
+\begin{corollary}[Trees and the number of edges]\label{cor:tree-number-of-edges}
+\uses{def:graph-tree}
+\origin{\cite[Corollary~1.5.2]{Diestel2025}; \cite[Chapter~1, Corollary~1.6]{HandbookCombinatorics1995} for (2)}
+Let $G$ be a finite graph with $n\geq1$ vertices.
+\begin{enumerate}
+\item Any two of the following conditions imply the third one: $G$ is connected; $G$ is a forest; $G$ has
+  exactly $n-1$ edges. So a tree with $n$ vertices has $n-1$ edges.
+\item If $G$ has at least $n$ edges, then $G$ has a cycle.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:forest-number-of-edges, cor:connected-number-of-edges, prop:bridge, prop:graph-components}
+Let $c$ be the number of components of $G$, so that $c\geq1$. If $G$ is a forest, it has $n-c\leq n-1$ edges by
+Theorem~\ref{thm:forest-number-of-edges}. This shows (2). It also shows that a forest has exactly $n-1$ edges if
+and only if $c=1$, that is, if and only if it is connected (Proposition~\ref{prop:graph-components}). Finally,
+let $G$ be connected with exactly $n-1$ edges, and suppose that it has a cycle. If $e$ is an edge of the cycle,
+$G-e$ is connected by Proposition~\ref{prop:bridge}, and it has $n-2$ edges. This contradicts
+Corollary~\ref{cor:connected-number-of-edges}.
+\end{proof}
+
+\history
+
+The word \emph{tree} was first used in print by Cayley in 1857. The notion had been used without a name ten
+years earlier by von Staudt and by Kirchhoff \cite[Chapter~44, Section~5]{HandbookCombinatorics1995}. Cayley's
+trees have a root. They describe the terms that arise when several differential operators are applied one after
+the other, and he counts the trees with a given number of branches \cite{Cayley1857}. Jordan studied trees in
+1869, as the systems of points and edges that fall apart as soon as one edge is cut, and he showed that each of
+them has a centre, which is a vertex or an edge and is preserved by all its symmetries
+\cite[nos.~3--5]{Jordan1869}.
+
+According to the \emph{Handbook of combinatorics}, the formula for the number of edges of a forest was first
+noted by Listing in 1862 \cite[Chapter~1, Section~1.4]{HandbookCombinatorics1995}. The theorem on the
+characterisations of trees and the proof that a connected graph with $n$ vertices is a tree if and only if it
+has $n-1$ edges are in Diestel's book \cite[Section~1.5]{Diestel2025}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib in the file
+\texttt{Mathlib/Combinatorics/SimpleGraph/Acyclic.lean} by Kyle Miller and Snir Broshi. The minimal connected
+graphs and the maximal graphs without cycles are taken there with respect to the order in which $G\leq H$ if
+every edge of $G$ is an edge of $H$.

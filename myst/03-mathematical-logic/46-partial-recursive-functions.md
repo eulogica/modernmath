@@ -2,7 +2,7 @@
 # Partial recursive functions
 
 The partial recursive functions are obtained from the initial functions by
-composition, primitive recursion and unbounded search for a least number. An unbounded
+composition, primitive recursion, and unbounded search for a least number. An unbounded
 search may fail, so the functions are partial, that is, they need not be defined
 everywhere; those that are defined everywhere are the computable functions
 ({prf:ref}`def-partial-recursive` and {prf:ref}`def-computable-function`,
@@ -12,8 +12,8 @@ point of the theory is that their definitions can be coded by numbers. Each numb
 is the index of a partial recursive function $\varphi_e$
 ({prf:ref}`def-recursive-index`), every partial recursive function has an index
 ({prf:ref}`thm-index-existence`), and the evaluation of $\varphi_e(x)$ with a bound
-$s$ on the computation is a primitive recursive function of $e$, $s$ and $x$
-({prf:ref}`def-stage-evaluation`, {prf:ref}`prop-stage-evaluation-basic`
+$s$ on the computation is a primitive recursive function of $e$, $s$, and $x$
+({prf:ref}`def-stage-evaluation`, {prf:ref}`prop-stage-evaluation-basic`,
 and {prf:ref}`thm-stage-evaluation-primitive-recursive`). It follows that
 $\varphi_e(x)$ is a partial recursive function of $e$ and $x$, the universal function
 ({prf:ref}`thm-universal-function`), and that every partial recursive function has
@@ -27,13 +27,13 @@ theorem computes an index of a function from its parameters ({prf:ref}`thm-smn` 
 use their own index ({prf:ref}`thm-recursion-theorem`). As an example, the
 Ackermann function is computable ({prf:ref}`prop-ackermann-computable`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $\bar x$ stands for a tuple
-$(x_1,\dots,x_n)$ with $n\geq0$, and $\langle\cdot,\cdot\rangle$, $(z)_0$, $(z)_1$ and
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, $\bar x$ stands for a tuple
+$(x_1,\dots,x_n)$ with $n\geq0$, and $\langle\cdot,\cdot\rangle$, $(z)_0$, $(z)_1$, and
 $\langle x_1,\dots,x_n\rangle$ are the pairing function, its components and the codes
 of tuples of {prf:ref}`def-pairing-function`. Encoded sets, their codings
-$x\mapsto\ulcorner x\urcorner$ and primitive recursive functions between them are
+$x\mapsto\ulcorner x\urcorner$, and primitive recursive functions between them are
 those of {prf:ref}`def-primitive-recursive`; products, disjoint unions
-$X\sqcup Y$, the sets $X_\uparrow=X\cup\{\uparrow\}$ and the sets $X^{<\mathbb{N}}$ of
+$X\sqcup Y$, the sets $X_\uparrow=X\cup\{\uparrow\}$, and the sets $X^{<\mathbb{N}}$ of
 finite sequences have the codings of {prf:ref}`def-standard-codings`. A
 *partial function* $f\colon\subseteq X\to Y$ is a function from a subset of $X$,
 its *domain* $\operatorname{dom}(f)$, to $Y$. For $x\in X$, $f(x)\downarrow$
@@ -47,15 +47,18 @@ function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$, $\mu y\,(g(y)=0)$ is the lea
 such that $g(y)=0$ and $g(i)\downarrow$ for all $i<y$; it is undefined if there is no
 such $y$.
 
+(sec-partial-recursive-closure)=
+## Definition and closure properties
+
 :::{prf:definition} Partial recursive function
 :label: def-partial-recursive
 
 The class of *partial recursive functions* is the smallest class $\mathcal{P}$ of
 partial functions $f\colon\subseteq\mathbb{N}^n\to\mathbb{N}$, $n\in\mathbb{N}$, with
-the following properties (Definition II.1.1 of {cite}`Odifreddi1989`).
+the following properties.
 
 1. $\mathcal{P}$ contains the function of $0$ variables with value $0$, the
-   successor function $x\mapsto x+1$ and the projections $(x_1,\dots,x_n)\mapsto x_i$,
+   successor function $x\mapsto x+1$, and the projections $(x_1,\dots,x_n)\mapsto x_i$,
    for $1\leq i\leq n$.
 1. *Composition*: if $g\colon\subseteq\mathbb{N}^m\to\mathbb{N}$ and
    $h_1,\dots,h_m\colon\subseteq\mathbb{N}^n\to\mathbb{N}$ are in $\mathcal{P}$,
@@ -95,10 +98,9 @@ recursive*, if it is partial recursive as a partial function with domain
 $X_1\times\dots\times X_n$.
 :::
 
-Some authors define the recursive functions without partial functions, with
+The computable functions on $\mathbb{N}$ can also be defined without partial functions, with
 $\mu$-recursion restricted to functions $g$ such that for every $\bar x$ there is a
-$y$ with $g(y,\bar x)=0$. This gives the same class
-(Corollary II.1.3 of {cite}`Odifreddi1989`).
+$y$ with $g(y,\bar x)=0$. This gives the same class.
 
 :::{prf:proposition} Closure properties
 :label: prop-partial-recursive-closure
@@ -142,8 +144,8 @@ Let $X,Y,Z$ be encoded sets.
 For a partial recursive function $f$ between encoded sets, $F$ denotes a partial
 recursive function on numbers with
 $F(\ulcorner x\urcorner)\simeq\ulcorner f(x)\urcorner$ for all elements $x$ (with
-several arguments if $f$ has several variables), and $G$, $H$, $H_j$ and $C$
-correspond in the same way to $g$, $h$, $h_j$ and $c$.
+several arguments if $f$ has several variables), and $G$, $H$, $H_j$, and $C$
+correspond in the same way to $g$, $h$, $h_j$, and $c$.
 
 (1) The class of total functions in $\mathcal{P}$ contains the initial functions, and
 it is closed under composition and primitive recursion, as these operations mean the
@@ -176,7 +178,7 @@ and to $v$ if $n\geq1$ is primitive recursive
 ({prf:ref}`prop-primitive-recursive-encoded`(3)), and (2) applies.
 
 (5) Let $v(n,x)=(f(0,x),\dots,f(n-1,x))$. Then $v(0,x)=()$ and
-$v(n+1,x)=v(n,x)^\frown(h(x,v(n,x)))$, so $v$ is computable by (2), (3) and
+$v(n+1,x)=v(n,x)^\frown(h(x,v(n,x)))$, so $v$ is computable by (2), (3), and
 {prf:ref}`prop-finite-sequences-primitive-recursive`(4). So is
 $f(n,x)=h(x,v(n,x))$.
 
@@ -189,7 +191,7 @@ $m\mapsto H(N(m),m)\mathbin{\dot-}1$.
 
 (8) The codes of the elements of $Y$ in $Y\sqcup X$ are even and those of the elements
 of $X$ are odd. Let $S(0,m)=2m+1$ and $S(k+1,m)\simeq F(\lfloor S(k,m)/2\rfloor)$, let
-$r(n)=n\mathbin{\dot-}2\lfloor n/2\rfloor$ and let $N(m)\simeq\mu k\,(r(S(k,m))=0)$.
+$r(n)=n\mathbin{\dot-}2\lfloor n/2\rfloor$, and let $N(m)\simeq\mu k\,(r(S(k,m))=0)$.
 Let $x\in X$ and $m=\ulcorner x\urcorner$, and let $x_0=x$, $x_{i+1}=f(x_i)$ as long
 as these are defined and belong to $X$. If $x_i$ is defined, then $S(i,m)$ is the code
 of $x_i\in X$ in $Y\sqcup X$, an odd number. If $f(x_k)=y\in Y$, then
@@ -200,6 +202,9 @@ defined, then all $S(i,m)$ are odd and $N(m)\uparrow$. So $f^\infty$ is given by
 $m\mapsto\lfloor S(N(m),m)/2\rfloor$.
 :::
 
+(sec-recursive-indices)=
+## Indices
+
 :::{prf:definition} Index
 :label: def-recursive-index
 
@@ -207,7 +212,7 @@ For $e\in\mathbb{N}$ the partial function
 $\varphi_e\colon\subseteq\mathbb{N}\to\mathbb{N}$ is defined by recursion on $e$ as
 follows, for all $a,b,x,y,z,m\in\mathbb{N}$.
 
-1. $\varphi_0(z)=0$, $\varphi_1(z)=z+1$, $\varphi_2(z)=(z)_0$ and
+1. $\varphi_0(z)=0$, $\varphi_1(z)=z+1$, $\varphi_2(z)=(z)_0$, and
    $\varphi_3(z)=(z)_1$.
 1. If $e=4\langle a,b\rangle+4$, then
    $\varphi_e(z)\simeq\langle\varphi_a(z),\varphi_b(z)\rangle$.
@@ -229,18 +234,16 @@ $$
 $$
 :::
 
-An index is a program written as a number. Other systems of indices, coming from
-other models of computation, are used in the literature, for instance in
-Definition II.1.4 of {cite}`Odifreddi1989` and, with Turing programs,
-(Definition 1.5.1 of {cite}`Soare2016`); they lead to the same theorems. The next statement
-says that functions defined by recursion on indices are as simple as the operations
+An index is a program written as a number. Other systems of indices come from other models of
+computation, for instance from Turing machines; they lead to the same theorems. The next
+statement says that functions defined by recursion on indices are as simple as the operations
 that define them.
 
 :::{prf:proposition} Recursion on indices
 :label: prop-recursion-on-indices
 
 Let $X$ and $Y$ be encoded sets, and let $g_i\colon X\to Y$ for $i<4$, $p_j\colon
-X\times\mathbb{N}\times\mathbb{N}\times Y\times Y\to Y$ for $j<3$ and
+X\times\mathbb{N}\times\mathbb{N}\times Y\times Y\to Y$ for $j<3$, and
 $q\colon X\times\mathbb{N}\times Y\to Y$ be functions. Let
 $f\colon\mathbb{N}\times X\to Y$ be the function such that for all $x\in X$ and
 $a,b\in\mathbb{N}$
@@ -251,13 +254,13 @@ f(4\langle a,b\rangle+4+j,x)&=p_j(x,a,b,f(a,x),f(b,x)) && \text{for } j<3,\\
 f(4a+7,x)&=q(x,a,f(a,x)).
 \end{aligned}
 $$
-If all functions $g_i$, $p_j$ and $q$ are primitive recursive, then so is $f$. If they
+If all functions $g_i$, $p_j$, and $q$ are primitive recursive, then so is $f$. If they
 are computable, then so is $f$.
 :::
 
 :::{prf:proof}
 For $e\geq4$ let $c(e)=\lfloor(e-4)/4\rfloor$. By
-{prf:ref}`prop-pairing-function-basic`(4), $(c(e))_0$, $(c(e))_1$ and $c(e)$
+{prf:ref}`prop-pairing-function-basic`(4), $(c(e))_0$, $(c(e))_1$, and $c(e)$
 are smaller than $e$. So the equations define $f(e,x)$ by strong induction on $e$. Let
 $y_0$ be a fixed element of $Y$; if $Y$ is empty, then so is $X$ and there is nothing
 to prove. For $t\in Y^{<\mathbb{N}}$ and $x\in X$ define $h(x,t)$ as follows, where
@@ -292,7 +295,7 @@ and {prf:ref}`prop-primitive-recursive-encoded`(1),(3), and so is $f$, by
 :::{prf:proof}
 (1) By strong induction on $e$. For $e<4$ the function $\varphi_e$ is primitive
 recursive, and $4\langle a,b\rangle+4$ and $4\langle a,b\rangle+6$ are indices of
-composites of $\varphi_a$, $\varphi_b$ and the pairing function. If
+composites of $\varphi_a$, $\varphi_b$, and the pairing function. If
 $e=4\langle a,b\rangle+5$, let $k(0,x)\simeq\varphi_a(x)$ and
 $k(y+1,x)\simeq\varphi_b(\langle x,\langle y,k(y,x)\rangle\rangle)$. Then $k$ is
 partial recursive and $\varphi_e(z)\simeq k((z)_1,(z)_0)$. If $e=4a+7$, then
@@ -303,7 +306,7 @@ which is partial recursive.
 
 (2) Let $\mathcal{V}=\{\varphi_e:e\in\mathbb{N}\}$. By
 {prf:ref}`def-recursive-index`, $\mathcal{V}$ contains the functions $0$, $z+1$,
-$(z)_0$ and $(z)_1$, and it contains, with $f$ and $g$, the partial functions $k$
+$(z)_0$, and $(z)_1$, and it contains, with $f$ and $g$, the partial functions $k$
 given by each of the following formulas:
 
 1. $k(z)\simeq\langle f(z),g(z)\rangle$;
@@ -362,6 +365,9 @@ By {prf:ref}`thm-index-existence` there are only countably many partial recursiv
 functions, so there are uncountably many functions $\mathbb{N}\to\mathbb{N}$ that are
 not computable.
 
+(sec-kleene-normal-form)=
+## Stages, universal functions, and the normal form
+
 :::{prf:definition} Evaluation at a stage
 :label: def-stage-evaluation
 
@@ -372,7 +378,7 @@ then $\varphi_{e,s}(x)={\uparrow}$; in particular $\varphi_{e,0}(x)={\uparrow}$.
 $x<s$, let $s=t+1$ and let $\varphi_{e,s}(x)$ be given by the following formulas, in
 which an expression with an undefined part has the value $\uparrow$.
 
-1. $\varphi_{0,s}(x)=0$, $\varphi_{1,s}(x)=x+1$, $\varphi_{2,s}(x)=(x)_0$ and
+1. $\varphi_{0,s}(x)=0$, $\varphi_{1,s}(x)=x+1$, $\varphi_{2,s}(x)=(x)_0$, and
    $\varphi_{3,s}(x)=(x)_1$.
 1. If $e=4\langle a,b\rangle+4$, then
    $\varphi_{e,s}(x)=\langle\varphi_{a,s}(x),\varphi_{b,s}(x)\rangle$.
@@ -390,8 +396,8 @@ We write $\varphi_{e,s}(x)\downarrow$ if $\varphi_{e,s}(x)\neq{\uparrow}$.
 :::
 
 The stage bounds the arguments and the number of nested steps of recursion and search.
-Soare uses the number of steps of a Turing machine, and bounds the index, the argument
-and the value by the stage (Definition 1.6.17 of {cite}`Soare2016`); the properties in the
+One can also take the number of steps of a Turing machine, and bound the index, the argument,
+and the value by the stage; the properties in the
 next proposition are the same.
 
 :::{prf:proposition}
@@ -426,7 +432,7 @@ the same value $y$.
 $s$ and, for given $s$, by strong induction on $e$. The formulas (1) to (4) of
 {prf:ref}`def-stage-evaluation` correspond to the formulas of
 {prf:ref}`def-recursive-index`, so the claim for the values used gives the claim
-for $\varphi_{e,s}(x)$. Let $e=4a+7$, $x=\langle v,m\rangle$ and $s=t+1$. If
+for $\varphi_{e,s}(x)$. Let $e=4a+7$, $x=\langle v,m\rangle$, and $s=t+1$. If
 $\varphi_{a,s}(\langle v,m\rangle)=0$ and $y=m$, then
 $\varphi_a(\langle v,m\rangle)=0$, so $\varphi_e(x)=m$. Otherwise
 $\varphi_{a,s}(\langle v,m\rangle)\geq1$ and $y=\varphi_{e,t}(\langle v,m+1\rangle)$,
@@ -478,17 +484,17 @@ elements of $\mathbb{N}_\uparrow$. Let $W=(\mathbb{N}_\uparrow)^{<\mathbb{N}}$, 
 for $p=\langle s,e\rangle$ let $V(p)\in W$ be this sequence. We show that $V$ is
 defined by a course-of-values recursion.
 
-For $t\in W^{<\mathbb{N}}$, $s',a\in\mathbb{N}$ and $y\in\mathbb{N}_\uparrow$ let
+For $t\in W^{<\mathbb{N}}$, $s',a\in\mathbb{N}$, and $y\in\mathbb{N}_\uparrow$ let
 $E(t,s',a,y)\in\mathbb{N}_\uparrow$ be the term with index $y$ of the sequence
-$t(\langle s',a\rangle)$ if $\langle s',a\rangle<|t|$, $y\in\mathbb{N}$ and
+$t(\langle s',a\rangle)$ if $\langle s',a\rangle<|t|$, $y\in\mathbb{N}$, and
 $y<|t(\langle s',a\rangle)|$, and let $E(t,s',a,y)={\uparrow}$ otherwise. The function
 $E$ is primitive recursive, by
 {prf:ref}`prop-finite-sequences-primitive-recursive`(2)
 and {prf:ref}`prop-standard-codings-products`(3). For $t\in W^{<\mathbb{N}}$ and
 $x\in\mathbb{N}$ define $d(t,x)\in\mathbb{N}_\uparrow$ as follows. Let $p=|t|$,
-$s=(p)_0$ and $e=(p)_1$. If $x\geq s$, let $d(t,x)={\uparrow}$. Let $x<s$. If $e<4$,
-let $d(t,x)$ be $0$, $x+1$, $(x)_0$ or $(x)_1$ for $e=0,1,2,3$. If $e\geq4$, let
-$c=\lfloor(e-4)/4\rfloor$, $a=(c)_0$, $b=(c)_1$, $v=(x)_0$ and $m=(x)_1$, let
+$s=(p)_0$, and $e=(p)_1$. If $x\geq s$, let $d(t,x)={\uparrow}$. Let $x<s$. If $e<4$,
+let $d(t,x)$ be $0$, $x+1$, $(x)_0$, or $(x)_1$ for $e=0,1,2,3$. If $e\geq4$, let
+$c=\lfloor(e-4)/4\rfloor$, $a=(c)_0$, $b=(c)_1$, $v=(x)_0$, and $m=(x)_1$, let
 $E_i(y)=E(t,s,i,y)$ for $i\in\mathbb{N}$ and $E^-(y)=E(t,s-1,e,y)$, and let
 $$
 d(t,x)=
@@ -516,7 +522,7 @@ $\langle s,a\rangle<p$, as the pairing function is strictly increasing in each
 argument ({prf:ref}`prop-pairing-function-basic`(2)). So
 $E(t,s,a,y)=\varphi_{a,s}(y)$ for all $y\in\mathbb{N}$, the two sides being $\uparrow$
 for $y\geq s$. If $s\geq1$, then $\langle s-1,e\rangle<p$ and
-$E(t,s-1,e,y)=\varphi_{e,s-1}(y)$ for all $y\in\mathbb{N}$. The numbers $a$, $b$ and
+$E(t,s-1,e,y)=\varphi_{e,s-1}(y)$ for all $y\in\mathbb{N}$. The numbers $a$, $b$, and
 $c$ in the definition of $d$ are smaller than $e$ where they are used. So the
 definition of $d(t,x)$ is that of $\varphi_{e,s}(x)$, and $h(t)=V(p)$. By
 {prf:ref}`prop-course-of-values-recursion`, applied without parameters (that
@@ -538,12 +544,12 @@ functions ({prf:ref}`prop-primitive-recursive-encoded`(3)).
    otherwise $\varphi_e(x)\uparrow$.
 1. For every $n\geq1$ the partial function
    $(e,x_1,\dots,x_n)\mapsto\varphi_e(x_1,\dots,x_n)$ from $\mathbb{N}^{n+1}$ to
-   $\mathbb{N}$ is partial recursive (Theorem II.1.5 of {cite}`Odifreddi1989`).
+   $\mathbb{N}$ is partial recursive.
 1. The partial recursive function $(e,x)\mapsto\varphi_e(x)$ is universal: for
    every $n\geq1$ and every partial recursive function
    $f\colon\subseteq\mathbb{N}^n\to\mathbb{N}$ there is an $e\in\mathbb{N}$ with
    $f(x_1,\dots,x_n)\simeq\varphi_e(\langle x_1,\dots,x_n\rangle)$ for all
-   $x_1,\dots,x_n\in\mathbb{N}$ (Theorem II.1.8 of {cite}`Odifreddi1989`).
+   $x_1,\dots,x_n\in\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -561,9 +567,6 @@ with a primitive recursive function
 (3) is {prf:ref}`thm-index-existence`(2).
 :::
 
-Odifreddi attributes the enumeration theorem and the universal function to Post,
-Turing and Kleene.
-
 :::{prf:theorem} Kleene's normal form
 :label: thm-kleene-normal-form
 
@@ -574,7 +577,7 @@ $$
 \varphi_e(x)\simeq U(\mu w\,T(e,x,w)),
 $$
 where $\mu w\,T(e,x,w)$ is the least $w$ with $T(e,x,w)$, and is undefined if there is
-none (Theorem II.1.2 of {cite}`Odifreddi1989`; Theorem 17.2.5 of {cite}`Soare2016`).
+none.
 :::
 
 :::{prf:proof}
@@ -588,7 +591,7 @@ $\varphi_e(x)\downarrow$, and then every such $w$, in particular the least one, 
 $U(w)=\varphi_e(x)$.
 :::
 
-Odifreddi attributes the normal form to Kleene. It shows that unbounded search is
+{prf:ref}`thm-kleene-normal-form` shows that unbounded search is
 needed only once, and only for total functions:
 
 :::{prf:proposition} Search on total functions
@@ -620,7 +623,7 @@ of $0$ variables.
 :::{prf:proposition} Definition by cases
 :label: prop-partial-recursive-cases
 
-Let $X$ and $Y$ be encoded sets, let $c\colon X\to\mathbb{N}$ be computable and let
+Let $X$ and $Y$ be encoded sets, let $c\colon X\to\mathbb{N}$ be computable, and let
 $g,h\colon\subseteq X\to Y$ be partial recursive. The partial function
 $f\colon\subseteq X\to Y$ with $f(x)\simeq g(x)$ if $c(x)=0$ and $f(x)\simeq h(x)$ if
 $c(x)\geq1$ is partial recursive.
@@ -644,16 +647,18 @@ The point of {prf:ref}`prop-partial-recursive-cases` is that $f(x)$ may be
 defined although the function of the other case is undefined at $x$. Composition alone
 does not give this, as a composite is defined only where all its parts are.
 
+(sec-recursion-theorem)=
+## The $s$-$m$-$n$ theorem and the recursion theorem
+
 :::{prf:theorem} The $s$-$m$-$n$ theorem
 :label: thm-smn
 
 There is an injective primitive recursive function $S\colon\mathbb{N}^2\to\mathbb{N}$
-such that for all $e,x\in\mathbb{N}$, all $n\geq1$ and all
+such that for all $e,x\in\mathbb{N}$, all $n\geq1$, and all
 $y_1,\dots,y_n\in\mathbb{N}$
 $$
-\varphi_{S(e,x)}(y_1,\dots,y_n)\simeq\varphi_e(x,y_1,\dots,y_n)
+\varphi_{S(e,x)}(y_1,\dots,y_n)\simeq\varphi_e(x,y_1,\dots,y_n).
 $$
-(Proposition II.1.7 of {cite}`Odifreddi1989`; Theorem 1.5.5 of {cite}`Soare2016`).
 :::
 
 :::{prf:proof}
@@ -681,7 +686,7 @@ y_1,\dots,y_n\rangle\rangle=\langle x,y_1,\dots,y_n\rangle$.
 :::{prf:corollary} Functions with parameters
 :label: cor-smn-parameters
 
-1. Let $X$ be an encoded set, let $n\geq1$ and let
+1. Let $X$ be an encoded set, let $n\geq1$, and let
    $f\colon\subseteq X\times\mathbb{N}^n\to\mathbb{N}$ be partial recursive. There is
    an injective primitive recursive function $\sigma\colon X\to\mathbb{N}$ with
    $\varphi_{\sigma(x)}(\bar y)\simeq f(x,\bar y)$ for all $x\in X$ and
@@ -689,8 +694,7 @@ y_1,\dots,y_n\rangle\rangle=\langle x,y_1,\dots,y_n\rangle$.
 1. For all $m,n\geq1$ there is an injective primitive recursive function
    $S^m_n\colon\mathbb{N}^{m+1}\to\mathbb{N}$ with $\varphi_{S^m_n(e,\bar x)}(\bar
   y)\simeq\varphi_e(x_1,\dots,x_m,y_1,\dots,y_n)$ for all $e\in\mathbb{N}$,
-   $\bar x\in\mathbb{N}^m$ and $\bar y\in\mathbb{N}^n$
-   (Proposition II.1.7 of {cite}`Odifreddi1989`).
+   $\bar x\in\mathbb{N}^m$, and $\bar y\in\mathbb{N}^n$.
 :::
 
 :::{prf:proof}
@@ -713,11 +717,10 @@ y)\simeq\varphi_e(x_1,\dots,x_m,y_1,\dots,y_n)$. This function is partial recurs
 :label: thm-recursion-theorem
 
 1. For every computable function $f\colon\mathbb{N}\to\mathbb{N}$ there is an
-   $e\in\mathbb{N}$ with $\varphi_e=\varphi_{f(e)}$
-   (Theorem II.2.10 of {cite}`Odifreddi1989`; Theorem 2.2.1 of {cite}`Soare2016`).
+   $e\in\mathbb{N}$ with $\varphi_e=\varphi_{f(e)}$.
 1. For every partial recursive function $g\colon\subseteq\mathbb{N}^2\to\mathbb{N}$
    there is an $e\in\mathbb{N}$ with $\varphi_e(x)\simeq g(e,x)$ for all
-   $x\in\mathbb{N}$ (Theorem II.2.13 of {cite}`Odifreddi1989`).
+   $x\in\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -741,9 +744,8 @@ $x,y\in\mathbb{N}$. By (1) there is an $e$ with $\varphi_e=\varphi_{f(e)}$, and
 $\varphi_{f(e)}(x)\simeq g(e,x)$ for all $x$.
 :::
 
-Both parts of {prf:ref}`thm-recursion-theorem` are attributed to Kleene by
-Odifreddi. Part (2) says that in the definition of a partial recursive function one
-may use an index of the function that is being defined.
+Part (2) of {prf:ref}`thm-recursion-theorem` says that in the definition of a partial recursive
+function one may use an index of the function that is being defined.
 
 :::{prf:proposition}
 :label: prop-ackermann-computable
@@ -786,14 +788,49 @@ Thus $A(m,n)=\varphi_{c(m)}(n)$, and $A$ is partial recursive by
 By {prf:ref}`thm-ackermann-not-primitive-recursive` the Ackermann function is thus
 a computable function that is not primitive recursive.
 
+% history
+
+Until the 1930s the functions called recursive were those that are now called primitive
+recursive. Ackermann showed in 1928 that recursions of a more general kind lead beyond them:
+Ackermann's function grows faster than all of them {cite:p}`Ackermann1928`. In lectures at
+Princeton in 1934 Gödel, refining a suggestion of Herbrand, defined the general recursive
+functions by systems of equations from which their values can be derived (Section 17.2.4 of
+{cite}`Soare2016`). Kleene studied this notion in 1936 by numbering the formulas. Kleene proved
+that a total function is general recursive exactly when it is obtained from two primitive
+recursive functions by one search for a least number, as in {prf:ref}`thm-kleene-normal-form`
+{cite:p}`Kleene1936`. In the same year Church proposed to identify the effectively calculable
+functions with the recursive ones, and gave a function of number theory that is not among them
+{cite:p}`Church1936`.
+
+These functions were total. Kleene was the first to consider partial recursive functions
+(Section 17.2.4 of {cite}`Soare2016`), in a paper of 1938 on notations for ordinal numbers
+{cite:p}`Kleene1938`. Odifreddi traces to this paper {prf:ref}`def-partial-recursive`, the
+normal form of partial functions, the $s$-$m$-$n$ theorem, and both parts of
+{prf:ref}`thm-recursion-theorem` (Sections II.1 and II.2 of {cite}`Odifreddi1989`). The
+enumeration theorem and the universal function ({prf:ref}`thm-universal-function`) are
+attributed there also to Post, for work of 1922 that was printed only in 1965, and to Turing
+(Theorems II.1.5 and II.1.8 of {cite}`Odifreddi1989`), who constructed in 1936 a machine that
+imitates all the others {cite:p}`Turing1936`.
+
+The definition of the indices by pairing, composition, recursion, and search on functions of one
+variable, the evaluation at a stage of {prf:ref}`def-stage-evaluation`, and the proof that it is
+primitive recursive are those of Carneiro's formalisation of the theory {cite:p}`Carneiro2019`.
+For the statements the text follows the books of Odifreddi {cite:p}`Odifreddi1989` and Soare
+{cite:p}`Soare2016`. There the indices are different: Odifreddi numbers the definitions of
+functions of several variables (Definition II.1.4 of {cite}`Odifreddi1989`), and Soare numbers
+Turing programs (Definition 1.5.1 of {cite}`Soare2016`) and evaluates them for a bounded number
+of steps (Definition 1.6.17 of {cite}`Soare2016`). Rogers studied in 1958 the numberings that
+can be translated effectively into the standard one and back {cite:p}`Rogers1958`; they are
+those for which the enumeration theorem and the $s$-$m$-$n$ theorem hold (Proposition II.5.3 of
+{cite}`Odifreddi1989`). That the total functions among the partial recursive ones are those
+obtained by search on total functions alone is Corollary II.1.3 of {cite}`Odifreddi1989`.
+
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Partrec.lean`,
-`Mathlib/Computability/PartrecBasis.lean`,
-`Mathlib/Computability/PartrecCode.lean` and
-`Mathlib/Computability/RE.lean` (by Mario Carneiro) and, for the Ackermann
-function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
-Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version
-with several parameters of the $s$-$m$-$n$ theorem,
-{prf:ref}`cor-smn-parameters`, are not stated there.
+The statements on this page are formalised in Mathlib, in the files
+`Mathlib/Computability/Partrec.lean`, `Mathlib/Computability/PartrecBasis.lean`,
+`Mathlib/Computability/PartrecCode.lean`, and `Mathlib/Computability/RE.lean` (by Mario Carneiro)
+and, for the Ackermann function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
+Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version with several
+parameters of the $s$-$m$-$n$ theorem, {prf:ref}`cor-smn-parameters`, are not stated there.
+Carneiro describes the design of this development in {cite}`Carneiro2019`.

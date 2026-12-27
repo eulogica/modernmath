@@ -20,22 +20,22 @@ with mock.patch.object(sys, "argv", ["postprocess.py", "unused"]):
 class Breakable(unittest.TestCase):
     def test_a_break_after_each_part(self):
         self.assertEqual(postprocess.breakable("ModernMath.open_mapping", "."),
-                         "ModernMath.<wbr>open_mapping")
+                         "ModernMath.<wbr/>open_mapping")
         self.assertEqual(postprocess.breakable("Proofs/FunctionalAnalysis/BairePrinciples.lean", "/"),
-                         "Proofs/<wbr>FunctionalAnalysis/<wbr>BairePrinciples.lean")
+                         "Proofs/<wbr/>FunctionalAnalysis/<wbr/>BairePrinciples.lean")
 
     def test_a_break_after_dots_and_underscores(self):
         self.assertEqual(postprocess.breakable("IsCompact.locallyCompactSpace_of_group", "._"),
-                         "IsCompact.<wbr>locallyCompactSpace_<wbr>of_<wbr>group")
+                         "IsCompact.<wbr/>locallyCompactSpace_<wbr/>of_<wbr/>group")
         # Only the characters asked for: no break at an underscore unless "_" is given.
-        self.assertEqual(postprocess.breakable("a_b.c", "."), "a_b.<wbr>c")
+        self.assertEqual(postprocess.breakable("a_b.c", "."), "a_b.<wbr/>c")
 
     def test_no_break_in_a_name_of_one_part(self):
         self.assertEqual(postprocess.breakable("PolishSpace", "."), "PolishSpace")
 
     def test_escapes_the_parts(self):
-        self.assertEqual(postprocess.breakable("a<b.c&d", "."), "a&lt;b.<wbr>c&amp;d")
-        self.assertEqual(postprocess.breakable("x'_y", "._"), "x&#x27;_<wbr>y")
+        self.assertEqual(postprocess.breakable("a<b.c&d", "."), "a&lt;b.<wbr/>c&amp;d")
+        self.assertEqual(postprocess.breakable("x'_y", "._"), "x&#x27;_<wbr/>y")
 
     def test_the_text_is_unchanged(self):
         # A reader who copies the name gets it whole: <wbr> adds no character.

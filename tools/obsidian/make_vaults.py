@@ -2,12 +2,12 @@
 """Obsidian vaults of ModernMath: a "second brain" arranged in the tree of MSC2020.
 
 Writes one vault for the whole encyclopaedia and, with --split area, one vault for each
-area of MSC2020 that holds entries. Everything is read from the repository, through the
+area of MSC2020 that holds pages. Everything is read from the repository, through the
 same tools that build the two sites, so the vaults can be rebuilt whenever ModernMath
 changes:
 
   * the tree: msc/MSC_2020.csv, msc/encoding-fixes.tsv and msc/entries.tsv (msc/tools/msc.py);
-  * the entries: the MyST sources in myst/<area>/, with the numbers, the \\uses lists, the
+  * the pages ("entries" in the code): the MyST sources in myst/<area>/, with the numbers, the \\uses lists, the
     proofs and the figures of their LaTeX twins (latex/tools/site_map.py);
   * the flags of the results (latex/tools/status.py) and the formal links (formal/);
   * the bibliography: references/*.bib.
@@ -22,13 +22,13 @@ A vault is a folder of Markdown files with an .obsidian/ folder of settings:
       46Bxx Normed linear spaces ….md
       46B20/                            a subject (rank 3)
         46B20 Geometry and structure ….md
-        Uniform convexity and uniform smoothness.md      an entry (rank 4)
+        Uniform convexity and uniform smoothness.md      a page (rank 4)
   References/<key>.md                   one note per work cited
   Figures/<name>.svg
-  Elsewhere in ModernMath/              (area vaults) stubs of entries of other areas
-  ModernMath entries.base, References.base               Obsidian Bases (tables)
+  Elsewhere in ModernMath/              (area vaults) stubs of pages of other areas
+  ModernMath pages.base, References.base                 Obsidian Bases (tables)
 
-Each entry lies in the folder of the subject of its primary code. Its statements are
+Each page lies in the folder of the subject of its primary code. Its statements are
 callouts with their LaTeX numbers, block ids (their MyST labels) and flags; references to
 statements are links to their blocks, citations are links to the notes of the works, and
 each statement ends with what it uses and what uses it. Primary and secondary codes are
@@ -858,7 +858,9 @@ class Vault:
             items = []
             for l in links:
                 src = mm.formal.sources[l["source"]]
-                decls = ", ".join(f"[`{x}`]({formal.docs_url(src, x)})" for x in l["decls"])
+                # decl_url: the documentation, or the source of a library without
+                # documentation pages, such as ModernMath's own code.
+                decls = ", ".join(f"[`{x}`]({mm.formal.decl_url(l['source'], x)})" for x in l["decls"])
                 items.append(f"{src['name']} {decls} ({l['match']})")
             parts.append("**Formalised** " + "; ".join(items))
         flag = mm.flags.get(label)
@@ -954,19 +956,20 @@ class Vault:
         aliases = [stem.split("/", 1)[1]]
         if safe_name(title) != title:
             aliases.insert(0, title)
-        tags = ["modernmath/entry", "msc/" + tag_path(c["primary"])]
+        tags = ["modernmath/page", "msc/" + tag_path(c["primary"])]
         tags += ["msc-secondary/" + tag_path(x) for x in c["secondary"]]
         fm = OrderedDict(
-            type="entry", title=title, aliases=aliases,
+            type="page", title=title, aliases=aliases,
             area=self.area_folder(area_code(layout.part_of(stem))),
             msc_primary=c["primary"], msc_secondary=c["secondary"],
-            section=e["n"], statements=len(sts),
+            page=e["page"], statements=len(sts),
             results_certified=flags.count("certified"), results_published=flags.count("published"),
             results_preprint=flags.count("preprint"),
             url=mm.url(stem), latex_url=mm.latex_url(stem), source=mm.source_url(stem),
-            tags=tags, cssclasses=["modernmath-entry"])
+            tags=tags, cssclasses=["modernmath-page"])
         ctx = dict(stem=stem, key=key, where=None)
-        lines = [frontmatter(fm), "", "# " + self.inline(mm.h1(stem), ctx), "", self.place_line(stem),
+        lines = [frontmatter(fm), "", "# " + self.inline(mm.h1(stem), ctx), "",
+                 f"**Page {e['page']}** · " + self.place_line(stem),
                  f"**On modernmath.com** [MyST version]({mm.url(stem)}) · [LaTeX version]({mm.latex_url(stem)})"
                  f" · [source]({mm.source_url(stem)}) · [atlas]({SITE}/atlas/#entry={stem})"]
         if c["note"]:
@@ -993,14 +996,14 @@ class Vault:
         c = mm.codes[stem]
         ctx = dict(stem=stem, key=key, where=None)
         area = area_code(layout.part_of(stem))
-        fm = OrderedDict(type="external-entry", title=mm.title(stem), area=self.area_folder(area),
+        fm = OrderedDict(type="external-page", title=mm.title(stem), page=mm.entry[stem]["page"], area=self.area_folder(area),
                          msc_primary=c["primary"], msc_secondary=c["secondary"], url=mm.url(stem),
                          tags=["modernmath/external"])
         lines = [frontmatter(fm), "", "# " + self.inline(mm.h1(stem), ctx), "",
                  f"> [!info] Elsewhere in ModernMath",
-                 f"> This entry belongs to the area {area} {mm.class_markdown(area)}, which has a vault of its own. "
+                 f"> This page belongs to the area {area} {mm.class_markdown(area)}, which has a vault of its own. "
                  f"Read it on [modernmath.com]({mm.url(stem)}) or in the vault *ModernMath {area}*. "
-                 f"Below are the statements of it that this vault refers to.", "",
+                 f"Below are the statements on it that this vault refers to.", "",
                  self.place_line(stem), ""]
         wanted = self.stubs.get(stem, set())
 
@@ -1024,7 +1027,7 @@ class Vault:
         fm = OrderedDict(type="msc-class", msc=code, kind=kind, title=f"{code} {mm.class_plain(code)}",
                          parent=n["parent"] if n["parent"] != msc.ROOT else None,
                          aliases=[code, f"{code} {mm.class_plain(code)}"],
-                         entries_below=len(below), url=f"{SITE}/msc/{code}/",
+                         pages_below=len(below), url=f"{SITE}/msc/{code}/",
                          tags=["modernmath/msc-class", "msc/" + tag_path(code)],
                          licence="MSC2020 © Mathematical Reviews and zbMATH, CC BY-NC-SA 4.0")
         ctx = dict(stem=None, key=key, where=None)
@@ -1044,13 +1047,13 @@ class Vault:
                 ictx = dict(stem=stem, key=key, where=None)
                 lines += ["## About this area", ""] + self.render(mm.docs[stem], ictx, shift=1) + [""]
             elif stem and stem in mm.docs:
-                lines += [f"This area has entries of its own: see the vault *ModernMath {code}* or "
+                lines += [f"This area has pages of its own: see the vault *ModernMath {code}* or "
                           f"[modernmath.com]({mm.url(stem)}).", ""]
         if primary:
-            lines += ["## Entries placed here", ""]
+            lines += ["## Pages placed here", ""]
             lines += [f"- {self.wikilink(('entry', s))}" for s in primary] + [""]
         if secondary:
-            lines += [f"## Entries with {code} as a secondary code", ""]
+            lines += [f"## Pages with {code} as a secondary code", ""]
             lines += [f"- {self.wikilink(('entry', s))} (placed under {self.class_link(mm.codes[s]['primary'], mm.codes[s]['primary'])})"
                       for s in secondary] + [""]
         kids = mm.children.get(code, [])
@@ -1063,13 +1066,13 @@ class Vault:
                 sec = sum(1 for s in self.own if any(k in mm.ancestors(x) for x in mm.codes[s]["secondary"]))
                 info = []
                 if cnt:
-                    info.append(f"{cnt} entr{'y' if cnt == 1 else 'ies'}")
+                    info.append(f"{cnt} page{'' if cnt == 1 else 's'}")
                 if sec:
                     info.append(f"secondary code of {sec}")
                 lines.append(f"- {self.class_link(k)}" + (f" — {', '.join(info)}" if info else ""))
             rest = [k for k in kids if k not in held]
             if rest:
-                lines += ["", f"> [!msc]- Other {label.lower()} of {code} in MSC2020 ({len(rest)}), with no entries yet"]
+                lines += ["", f"> [!msc]- Other {label.lower()} of {code} in MSC2020 ({len(rest)}), with no pages yet"]
                 lines += [f"> - [{k}]({SITE}/msc/{k}/) {mm.class_markdown(k)}" for k in rest]
             lines.append("")
         out_x = [x for x in mm.crossref if x["source"] == code]
@@ -1148,12 +1151,10 @@ class Vault:
             for b in mm.docs[layout.FRONT]:
                 if b["t"] == "line" and b["text"].strip() == "% areas-of-modernmath":
                     body.append(dict(t="raw", lines=self.area_list()))
-                elif b["t"] == "line" and b["text"].strip() == "% map-of-the-encyclopaedia":
-                    body.append(dict(t="raw", lines=["", "## Map of ModernMath", ""] + self.tree_map()))
                 else:
                     body.append(b)
             lines += ["# ModernMath", ""]
-            lines += ["> [!tip] This vault\n> Every entry of ModernMath, in the tree of MSC2020. "
+            lines += ["> [!tip] This vault\n> Every page of ModernMath, in the tree of MSC2020. "
                       "Read [[How to use this vault]] first.", ""]
             run = []
             for b in body + [dict(t="raw", lines=[])]:
@@ -1162,8 +1163,7 @@ class Vault:
                     run = []
                 else:
                     run.append(b)
-        if self.area:
-            lines += ["## Map of the area", ""] + self.tree_map()
+        lines += ["", f"## Map of {'the area' if self.area else 'ModernMath'}", ""] + self.tree_map()
         return "\n".join(lines).rstrip() + "\n"
 
     def area_list(self):
@@ -1174,7 +1174,7 @@ class Vault:
         return out + [""]
 
     def tree_map(self):
-        """The tree, from the areas down to the entries: the text version of the map."""
+        """The tree, from the areas down to the pages: the text version of the map."""
         mm, out = self.mm, []
         areas = [area_code(s) for s, _, _ in layout.PARTS]
         if self.area:
@@ -1203,55 +1203,57 @@ class Vault:
         scope = f"the area {self.area}" if self.area else "the whole of ModernMath"
         lines = [frontmatter(OrderedDict(type="guide", tags=["modernmath/guide"])), "",
                  "# How to use this vault", "",
-                 f"This vault holds {scope}: {n_entries} entries, {n_classes} classes of MSC2020 and "
+                 f"This vault holds {scope}: {n_entries} pages, {n_classes} classes of MSC2020, and "
                  f"{len(self.cited)} works cited. It was generated from the repository "
                  f"[eulogica/modernmath]({REPO}) by `tools/obsidian/make_vaults.py`; regenerate it rather "
                  "than editing the generated notes, or keep your own notes in a folder of your own.", "",
                  "## The tree", "",
                  "The folders follow the tree of [[ModernMath]]: areas of MSC2020 (`46-XX`), sub-areas "
-                 "(`46Bxx`) and subjects (`46B20`), each with a note of its own (its title, the notes and "
-                 "cross-references of MSC2020, its children and its entries). Each entry lies in the folder "
+                 "(`46Bxx`), and subjects (`46B20`), each with a note of its own (its title, the notes and "
+                 "cross-references of MSC2020, its children, and its pages). Each page lies in the folder "
                  "of the subject of its primary code; its secondary codes link to the notes of their "
-                 "classes, which list it under *Entries with … as a secondary code*.", "",
+                 "classes, which list it under *Pages with … as a secondary code*.", "",
                  "The tag pane shows the same tree with counts: `#msc/46-XX/46Bxx/46B20` marks the primary "
-                 "code of an entry, `#msc-secondary/…` its secondary codes, and every class note carries "
+                 "code of a page, `#msc-secondary/…` its secondary codes, and every class note carries "
                  "the tag of its own class.", "",
-                 "## Entries", "",
-                 "Each entry note reproduces the entry: its statements are callouts, numbered as in the "
-                 "LaTeX version, with the block id of their label (`[[Entry#^thm-milman-pettis]]`). Each "
+                 "## Pages", "",
+                 "Each page of ModernMath has a note, which opens with its label (such as *Page "
+                 "18A05.1*: the primary code and the number of the page under it) and reproduces it: its "
+                 "statements are callouts, numbered as in the "
+                 "LaTeX version, with the block id of their label (`[[Title#^thm-milman-pettis]]`). Each "
                  "statement ends with a line ↳ giving its flag, what it uses, what uses it, where its proof "
-                 "is and its formalisations. The flags of the results:", "",
+                 "is, and its formalisations. The flags of the results:", "",
                  "- **certified**: a proof assistant certifies it (a declaration of a formal library such "
                  "as Mathlib proves it, as stated or in greater generality);",
                  "- **published**: it has appeared in a journal or a book, but is not certified;",
                  "- **only in preprints**: it has so far appeared only in preprints or manuscripts.", "",
-                 "The callout of a result is edged in full green, light green or orange by the snippet "
+                 "The callout of a result is edged in full green, light green, or orange by the snippet "
                  "`modernmath.css` (Settings → Appearance → CSS snippets). References to statements, "
-                 "sections, figures and equations are links to their blocks; citations link to the notes "
+                 "sections, figures, and equations are links to their blocks; citations link to the notes "
                  "in `References/`, which list where each work is cited. Under *Connections in ModernMath*, "
-                 "at the end of each entry, are the entries it rests on and those that use it (from the "
+                 "at the end of each page, are the pages it rests on and those that use it (from the "
                  "\\uses lists of the LaTeX version), where the proofs of its results are, and what it cites.", ""]
         if self.area:
-            lines += ["Entries of other areas that this vault refers to are short notes in "
+            lines += ["Pages of other areas that this vault refers to are short notes in "
                       "`Elsewhere in ModernMath/`, holding the statements referred to and a link to the "
-                      "entry on modernmath.com; each area has a vault of its own.", ""]
+                      "page on modernmath.com; each area has a vault of its own.", ""]
         lines += ["## Graph view", "",
-                  "In the graph view, entries are coloured by area, the notes of classes of MSC2020 are dark, "
-                  "references grey" + (" and entries of other areas pale" if self.area else "") +
-                  " (Graph view → Groups). Useful filters: `tag:#modernmath/entry` for the graph of entries "
+                  "In the graph view, pages are coloured by area, the notes of classes of MSC2020 are dark, "
+                  "references grey" + (", and pages of other areas pale" if self.area else "") +
+                  " (Graph view → Groups). Useful filters: `tag:#modernmath/page` for the graph of pages "
                   "alone, `-path:References` to hide the bibliography, `tag:#msc/46-XX` for one area. "
                   "The local graph of a note shows its neighbourhood.", "",
-                  f"Each entry note, and each note of a class with entries, also links to its place in the "
+                  f"The note of each page, and that of each class with pages, also links to its place in the "
                   f"[atlas of ModernMath]({SITE}/atlas/), which draws every statement on one map, farther "
                   "from the centre the more of what it rests on remains to be formalised.", "",
                   "## Tables", "",
-                  "`ModernMath entries.base` lists the entries with their codes and the counts of their "
+                  "`ModernMath pages.base` lists the pages with their codes and the counts of their "
                   "results by flag, grouped by area or by primary code; `References.base` lists the works "
                   "cited (Obsidian 1.9 or later, with the Bases core plugin on).", "",
                   "## Sources and licences", "",
-                  f"The entries are those of [ModernMath]({SITE}/) (editor: LogicArtificialis); each entry "
-                  "note links to its pages on both sites and to its source file. Their text and figures are "
-                  f"under [{layout.LICENCE}]({layout.LICENCE_URL}). The classes, titles and "
+                  f"The pages are those of [ModernMath]({SITE}/) (editor: LogicArtificialis); each note "
+                  "links to its page on both sites and to its source file. Their text and figures are "
+                  f"under [{layout.LICENCE}]({layout.LICENCE_URL}). The classes, titles, and "
                   "notes of MSC2020 are © 2020 Mathematical Reviews and zbMATH, published under "
                   "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).", ""]
         return "\n".join(lines).rstrip() + "\n"
@@ -1260,7 +1262,7 @@ class Vault:
     def build(self):
         mm = self.mm
         self.basename_ok()
-        # Entries and class notes first: they decide which stubs and works are needed.
+        # The pages and the class notes first: they decide which stubs and works are needed.
         for key, note in self.notes.items():
             if isinstance(key, tuple) and key[0] == "entry":
                 note.text = self.entry_note(key[1])
@@ -1301,15 +1303,16 @@ class Vault:
     def write_bases(self):
         entries = """filters:
   and:
-    - file.hasTag("modernmath/entry")
+    - file.hasTag("modernmath/page")
 views:
   - type: table
-    name: Entries by area
+    name: Pages by area
     groupBy:
       property: note.area
       direction: ASC
     order:
       - file.name
+      - note.page
       - note.msc_primary
       - note.msc_secondary
       - note.statements
@@ -1317,12 +1320,13 @@ views:
       - note.results_published
       - note.results_preprint
   - type: table
-    name: Entries by primary code
+    name: Pages by primary code
     groupBy:
       property: note.msc_primary
       direction: ASC
     order:
       - file.name
+      - note.page
       - note.msc_secondary
       - note.statements
       - note.results_preprint
@@ -1358,7 +1362,7 @@ views:
       - note.year
       - note.title
 """
-        (self.dir / "ModernMath entries.base").write_text(entries, encoding="utf-8", newline="\n")
+        (self.dir / "ModernMath pages.base").write_text(entries, encoding="utf-8", newline="\n")
         (self.dir / "References.base").write_text(refs, encoding="utf-8", newline="\n")
 
     def write_settings(self):
@@ -1388,7 +1392,7 @@ views:
         appearance = {"enabledCssSnippets": ["modernmath"]}
         bookmarks = {"items": [{"type": "file", "path": "ModernMath.md", "title": "ModernMath"},
                                {"type": "file", "path": "How to use this vault.md", "title": "How to use this vault"},
-                               {"type": "file", "path": "ModernMath entries.base", "title": "Entries (table)"}]}
+                               {"type": "file", "path": "ModernMath pages.base", "title": "Pages (table)"}]}
         for name, data in (("graph.json", graph), ("app.json", app), ("appearance.json", appearance),
                            ("bookmarks.json", bookmarks)):
             (ob / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
@@ -1517,7 +1521,7 @@ def main(argv=None):
         for k in v.notes:
             counts[k[0] if isinstance(k, tuple) else k] += 1
         bad = check(v)
-        print(f"{v.name}: {counts['entry']} entries, {counts['msc']} classes, {counts['ref']} references,"
+        print(f"{v.name}: {counts['entry']} pages, {counts['msc']} classes, {counts['ref']} references,"
               f" {counts.get('ext', 0)} stubs, {len(v.figures)} figures; {len(bad)} unresolved links")
         for b in bad[:15]:
             print("   ", *b)

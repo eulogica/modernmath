@@ -1,0 +1,171 @@
+\section{Currying of multilinear maps}\label{sec:multilinear-currying}
+
+A map of several variables can be regarded as a map of some of the variables whose values are maps of the remaining ones. For bounded
+multilinear maps between normed spaces this passage, which is called \emph{currying}, preserves the norm. It identifies bounded bilinear
+maps with operators whose values are operators, and bounded bilinear forms with operators into a dual space. This page also treats
+permutations of the variables, symmetric multilinear maps, and the composition of operators as a bilinear map.
+
+This page contains the following statements.
+\begin{itemize}
+\item Theorem~\ref{thm:multilinear-currying}: currying is an isometric isomorphism.
+\item Corollary~\ref{cor:multilinear-currying-variable}: currying with respect to one variable.
+\item Proposition~\ref{prop:multilinear-permutation}: permutations of the variables, and symmetric maps.
+\item Proposition~\ref{prop:bilinear-maps-operators}: bilinear maps and operators.
+\item Corollary~\ref{cor:bilinear-forms-duals}: bilinear forms and operators into dual spaces.
+\item Proposition~\ref{prop:composition-bilinear}: composition of operators.
+\end{itemize}
+
+The conventions are those of the page on bounded multilinear maps: $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, all spaces are normed
+spaces over $\mathbb{F}$, and $L(E_1,\dots,E_n;F)$ is the space of bounded multilinear maps with its norm
+(Definition~\ref{def:bounded-multilinear-map}). For a set $I=\{i_1<\dots<i_k\}\subseteq\{1,\dots,n\}$ we write $L((E_i)_{i\in I};F)$ for
+$L(E_{i_1},\dots,E_{i_k};F)$.
+
+\begin{theorem}[Currying]\label{thm:multilinear-currying}
+\uses{def:bounded-multilinear-map, prop:multilinear-map-space, def:equivalent-norms}
+\source{\cite[Proposition~23.2.3]{VelazquezSandovalDiaz2026} for one variable; \cite[Lemma~A.2.5]{Walter2013} for equal spaces}
+Let $n\geq2$, let $E_1,\dots,E_n$ and $F$ be normed spaces, and let $\{1,\dots,n\}=I\cup J$ with nonempty disjoint sets $I$ and $J$. For
+$f\in L(E_1,\dots,E_n;F)$ and $x'=(x_i)_{i\in I}$ let $f_I(x')$ be the map
+\[
+(x_j)_{j\in J}\mapsto f(x_1,\dots,x_n)
+\]
+from $\prod_{j\in J}E_j$ to $F$. Then $f\mapsto f_I$ is an isometric isomorphism of $L(E_1,\dots,E_n;F)$ onto
+$L\bigl((E_i)_{i\in I};L((E_j)_{j\in J};F)\bigr)$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:bounded-multilinear-maps}
+\source{\cite[proof of Lemma~A.2.5]{Walter2013}}
+Write $x=(x',x'')$ with $x'=(x_i)_{i\in I}$ and $x''=(x_j)_{j\in J}$. Let $f\in L(E_1,\dots,E_n;F)$. For fixed $x'$ the map $f_I(x')$ is
+multilinear, and it is bounded, since $\|f(x',x'')\|\leq\|f\|\prod_{i\in I}\|x_i\|\prod_{j\in J}\|x_j\|$. The map $x'\mapsto f_I(x')$ is
+multilinear, because $f$ is linear in each of the variables $x_i$ with $i\in I$. Conversely, let $g$ be a multilinear map from
+$\prod_{i\in I}E_i$ to $L((E_j)_{j\in J};F)$. Then $f(x',x'')=g(x')(x'')$ defines a multilinear map $f$ from $E_1\times\dots\times E_n$ to
+$F$. In both cases
+\[
+\sup_{x'}\|f_I(x')\|=\sup_{x'}\sup_{x''}\|f(x',x'')\|=\|f\|\in[0,\infty],
+\]
+where the suprema are over all $x'$ and $x''$ whose coordinates have norm at most $1$. So $f$ is bounded if and only if $f_I$ is bounded,
+and then their norms are equal. The map $f\mapsto f_I$ is linear, and it is surjective because $g=f_I$ for the map $f$ defined by $g$.
+\end{proof}
+
+\begin{corollary}[Currying with respect to one variable]\label{cor:multilinear-currying-variable}
+\uses{def:bounded-multilinear-map, def:operator-norm, def:equivalent-norms}
+\source{\cite[Proposition~23.2.3]{VelazquezSandovalDiaz2026} for the first isomorphism in (1)}
+Let $E_1,\dots,E_n$, $F$, and $G$ be normed spaces.
+\begin{enumerate}
+\item If $n\geq2$ and $1\leq p\leq n$, there are canonical isometric isomorphisms
+\[
+L(E_1,\dots,E_n;F)\cong B\bigl(E_p,L((E_j)_{j\neq p};F)\bigr)\cong L\bigl((E_j)_{j\neq p};B(E_p,F)\bigr).
+\]
+\item For $T\in B(G,L(E_1,\dots,E_n;F))$ let $T'(x)(z)=T(z)(x)$ for $x\in E_1\times\dots\times E_n$ and $z\in G$. Then $T\mapsto T'$ is an
+  isometric isomorphism of $B(G,L(E_1,\dots,E_n;F))$ onto $L(E_1,\dots,E_n;B(G,F))$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:multilinear-currying}
+(1) These are the cases $I=\{p\}$ and $J=\{p\}$ of Theorem~\ref{thm:multilinear-currying}. (2) By (1), applied to the $n+1$ spaces
+$G,E_1,\dots,E_n$ and the variable in $G$, both spaces are isometrically isomorphic to $L(G,E_1,\dots,E_n;F)$. The composite isomorphism
+is $T\mapsto T'$.
+\end{proof}
+
+\begin{proposition}[Permutations of the variables]\label{prop:multilinear-permutation}
+\uses{def:bounded-multilinear-map, def:equivalent-norms}
+\source{\cite[Proposition~23.2.3]{VelazquezSandovalDiaz2026} for (3)}
+Let $E_1,\dots,E_n$, $E$, and $F$ be normed spaces, and let $\sigma$ be a permutation of $\{1,\dots,n\}$.
+\begin{enumerate}
+\item For $f\in L(E_1,\dots,E_n;F)$ let $f'(x_{\sigma(1)},\dots,x_{\sigma(n)})=f(x_1,\dots,x_n)$ for $x_i\in E_i$. Then $f\mapsto f'$ is
+  an isometric isomorphism of $L(E_1,\dots,E_n;F)$ onto $L(E_{\sigma(1)},\dots,E_{\sigma(n)};F)$.
+\item For $f\in L^n(E;F)$ let $(\sigma f)(x_1,\dots,x_n)=f(x_{\sigma(1)},\dots,x_{\sigma(n)})$. This defines an action of the group of all
+  permutations of $\{1,\dots,n\}$ on $L^n(E;F)$ by isometric isomorphisms.
+\item The map $f\in L^n(E;F)$ is \emph{symmetric} if $\sigma f=f$ for all $\sigma$. The symmetric maps form a closed linear subspace of
+  $L^n(E;F)$. It is a Banach space if $F$ is a Banach space.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:multilinear-map-space}
+(1) The map $f'$ is multilinear, and $\|f'\|=\|f\|$, because both are suprema of the same set of numbers. The inverse is given by
+$\sigma^{-1}$. (2) Regard a point of $E^n$ as a function $x\colon\{1,\dots,n\}\to E$. Then $(\sigma f)(x)=f(x\circ\sigma)$, and so
+$(\tau(\sigma f))(x)=(\sigma f)(x\circ\tau)=f(x\circ\tau\circ\sigma)=((\tau\sigma)f)(x)$. By (1) the map $f\mapsto\sigma f$ is an
+isometric isomorphism. (3) The set of symmetric maps is the intersection of the kernels of the operators $f\mapsto\sigma f-f$, and closed
+subspaces of Banach spaces are Banach spaces. The space $L^n(E;F)$ is a Banach space if $F$ is one, by
+Proposition~\ref{prop:multilinear-map-space}.
+\end{proof}
+
+\begin{proposition}[Bilinear maps and operators]\label{prop:bilinear-maps-operators}
+\uses{def:bounded-multilinear-map, def:operator-norm, def:equivalent-norms}
+\source{\cite[Chapter~1, Theorem~6.1]{LoomisSternberg1990} for the linear bijections, without the norms}
+Let $E$, $G$, and $F$ be normed spaces.
+\begin{enumerate}
+\item For $b\in L(E,G;F)$ let $b_1(x)(y)=b(x,y)$ and $b_2(y)(x)=b(x,y)$ for $x\in E$ and $y\in G$. The maps $b\mapsto b_1$ and
+  $b\mapsto b_2$ are isometric isomorphisms of $L(E,G;F)$ onto $B(E,B(G,F))$ and onto $B(G,B(E,F))$.
+\item The \emph{flip} of $S\in B(E,B(G,F))$ is the operator $S'\in B(G,B(E,F))$ with $S'(y)(x)=S(x)(y)$ for $x\in E$ and $y\in G$. Then
+  $\|S'\|=\|S\|$ and $S''=S$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{cor:multilinear-currying-variable}
+(1) This is Corollary~\ref{cor:multilinear-currying-variable}(1) for $n=2$ and $p=1,2$. (2) If $S=b_1$, then $S'=b_2$. So the claims
+follow from (1).
+\end{proof}
+
+\begin{corollary}[Bilinear forms and dual spaces]\label{cor:bilinear-forms-duals}
+\uses{def:bounded-multilinear-map, def:adjoint, def:bidual}
+\source{\cite[Section~A.1, p.~439]{Pisier2020} for the isomorphisms}
+Let $E$ and $G$ be normed spaces. Then there are canonical isometric isomorphisms
+\[
+L(E,G;\mathbb{F})\cong B(E,G^*)\cong B(G,E^*).
+\]
+The flip of an operator $S\in B(E,G^*)$ is $S^*J\in B(G,E^*)$, where $J\colon G\to G^{**}$ is the canonical embedding and
+$S^*\colon G^{**}\to E^*$ is the adjoint of $S$. In particular, the bilinear form $(\varphi,x)\mapsto\varphi(x)$ on $E^*\times E$
+corresponds to the identity of $E^*$ and to the canonical embedding of $E$ in $E^{**}$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:bilinear-maps-operators}
+The first claim is Proposition~\ref{prop:bilinear-maps-operators} with $F=\mathbb{F}$. For $x\in E$ and $y\in G$ we have
+$(S^*Jy)(x)=(Jy)(Sx)=(Sx)(y)$. So $S^*J$ is the flip of $S$. If $S$ is the identity of $E^*$, its flip is
+$x\mapsto(\varphi\mapsto\varphi(x))$, which is the canonical embedding of $E$ in $E^{**}$.
+\end{proof}
+
+\begin{proposition}[Composition of operators]\label{prop:composition-bilinear}
+\uses{def:bounded-multilinear-map, def:operator-norm}
+\source{\cite[Corollary~3.3.6]{Walter2013} for the continuity in (1)}
+Let $D$, $E$, $F$, and $G$ be normed spaces.
+\begin{enumerate}
+\item The composition $(S,T)\mapsto ST$ is a bounded bilinear map from $B(E,F)\times B(D,E)$ to $B(D,F)$. Its norm is at most $1$, and it
+  is equal to $1$ if $D$, $E$, and $F$ are not $0$. So if $S_k\to S$ in $B(E,F)$ and $T_k\to T$ in $B(D,E)$, then $S_kT_k\to ST$ in
+  $B(D,F)$.
+\item Let $b\in L(E,G;F)$. For $T\in B(D,E)$ and $y\in G$ let $b_{T,y}(x)=b(Tx,y)$. The map $(T,y)\mapsto b_{T,y}$ is a bounded bilinear
+  map from $B(D,E)\times G$ to $B(D,F)$ of norm at most $\|b\|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:bounded-multilinear-maps, prop:multilinear-composition, cor:norming-functionals}
+(1) The map is bilinear, and $\|STx\|\leq\|S\|\,\|T\|\,\|x\|$. So its norm is at most $1$, and it is continuous by
+Proposition~\ref{prop:bounded-multilinear-maps}. If the spaces are not $0$, choose vectors $e\in E$ and $z\in F$ of norm $1$, a functional
+$\varphi\in D^*$ of norm $1$, and a functional $\psi\in E^*$ of norm $1$ with $\psi(e)=1$. They exist by
+Corollary~\ref{cor:norming-functionals}. For $Tx=\varphi(x)e$ and $Sv=\psi(v)z$ we have $\|T\|=\|S\|=1$ and $STx=\varphi(x)z$, so that
+$\|ST\|=1$. (2) The map is bilinear, and $\|b(Tx,y)\|\leq\|b\|\,\|T\|\,\|x\|\,\|y\|$.
+\end{proof}
+
+For $D=E=F$ part (1) says that the multiplication of $B(E)$ is jointly continuous for the norm, as in every normed algebra
+(Proposition~\ref{prop:multilinear-examples}).
+
+\history
+
+In the book of Loomis and Sternberg the passage from a bilinear map $U\times V\to W$ to linear maps from $U$ to $\operatorname{Hom}(V,W)$
+and from $V$ to $\operatorname{Hom}(U,W)$ is called duality \cite[Chapter~1, Theorem~6.1]{LoomisSternberg1990}. For normed spaces the
+isometric isomorphism for one variable is in \cite[Proposition~23.2.3]{VelazquezSandovalDiaz2026}, and the one for two blocks of variables
+is in \cite[Lemma~A.2.5]{Walter2013}. In both places it is used to regard higher derivatives as multilinear maps. That the composition of
+operators between normed spaces is a continuous bilinear map is \cite[Corollary~3.3.6]{Walter2013}. In the theory of tensor products of
+Banach spaces the isometric identification of bounded bilinear forms with operators into a dual space describes the dual of the projective
+tensor product \cite[Section~A.1, p.~439]{Pisier2020}.
+
+% formalisation-note
+
+In Mathlib, currying of bounded multilinear maps is in \texttt{Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean} by Sébastien
+Gouëzel. Bilinear maps as operators with values in operators, their flips, and the composition of operators are in
+\texttt{Mathlib/Analysis/Normed/Operator/Bilinear.lean} by Jan-David Salchow, Sébastien Gouëzel, and Jean Lo.

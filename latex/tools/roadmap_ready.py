@@ -22,7 +22,7 @@ left to the reader.
   * context: a definition or result that leans on text outside it ("Then", "as above",
     "Under these hypotheses", "With the notation" not followed by a reference, ...), so
     that it is not unambiguous on its own. A statement may adopt the notation of a
-    place it names ("With the notation of Section~\\ref{...}").
+    place it names ("With the notation of Page~\\ref{...}").
   * gap: a result (theorem, proposition, lemma, corollary) with no proof, no citation
     in its header or statement, and no link to a formal library.
   * sourced: a result with no proof that cites the literature or is linked to a formal
@@ -31,7 +31,8 @@ left to the reader.
   * theory: a definition that no result or example uses, directly: a definition
     without its basic theory.
   * scope words: "optional", "deferred", "for later", "to be added", "upstream",
-    "TODO" and the like, which a roadmap never uses.
+    "TODO" and the like, which a roadmap never uses. Optional stopping, optional
+    sampling, and optional times are terms of probability theory, and not meant.
   * cycles: a statement that depends on itself, through the \\uses of statements and
     proofs. A roadmap is built in layers, each resting on the ones before, so its
     dependencies have no cycles. A proof never lists its own statement; where two
@@ -69,7 +70,8 @@ CONTEXT_START = re.compile(r"^\s*(Then|Moreover|Furthermore|In addition|Converse
 CONTEXT_ANY = re.compile(r"\b(as above|the above|above notation|the same hypotheses|"
                          r"the previous (result|theorem|lemma|proposition)|the preceding (result|theorem|"
                          r"lemma|proposition))\b", re.I)
-SCOPE = re.compile(r"\b(optional(ly)?|deferred|for later(?! (use|reference))|to be added|will be added|"
+SCOPE = re.compile(r"\b(optionally|optional(?!\s+(stopping|sampling|times?)\b)|deferred|"
+                   r"for later(?! (use|reference))|to be added|will be added|"
                    r"upstream(ed|ing)?|future work|TODO|blocked)\b", re.I)
 KINDS_RE = "|".join(site_map.KINDS)
 ENV = re.compile(r"\\begin\{(%s|proof)\}" % KINDS_RE)
@@ -109,7 +111,8 @@ def items(latex_dir):
             label = labels[-1] if labels else None
             last = label or last
             out.append(dict(file=stem, kind=env, label=label, title=title, uses=uses, refs=refs,
-                            body=body, text=re.sub(r"\\(label|uses)\{[^}]*\}", "", body)))
+                            body=body,
+                            text=re.sub(r"\\(label|uses)\{[^}]*\}", "", site_map.without_literature(body))))
     return out
 
 
@@ -172,6 +175,7 @@ def check(latex_dir):
         if layout.is_intro(stem):
             continue
         text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))
+        text = site_map.without_literature(text)
         text = re.sub(r"\\(cite|ref|label|uses|eqref)[a-z]*\*?(\[[^\]]*\])*\{[^}]*\}", "", text)
         for m in SCOPE.finditer(text):
             line = text.count("\n", 0, m.start()) + 1
@@ -248,16 +252,16 @@ def main():
     n_st = {}
     for s in src["statements"]:
         n_st[s["file"]] = n_st.get(s["file"], 0) + 1
-    print("Readiness of the entries for Tau Ceti roadmaps (AGENTS.md rule 7). Columns: findings by check;")
+    print("Readiness of the pages for Tau Ceti roadmaps (AGENTS.md rule 7). Columns: findings by check;")
     print("'sourced' results are not faults: in a roadmap they become targets or come from suppliers.\n")
-    head = f'{"entry":52} {"stmts":>5} ' + " ".join(f"{c:>11}" for c in CHECKS)
+    head = f'{"page":52} {"stmts":>5} ' + " ".join(f"{c:>11}" for c in CHECKS)
     totals = {c: 0 for c in CHECKS}
     area = None
     for stem in stems:
         a_name = stem.split("/")[0]
         if a_name != area:
             area = a_name
-            print("\n" + head.replace("entry", a_name, 1))
+            print("\n" + head.replace("page", a_name, 1))
         c = counts.get(stem, {k: 0 for k in CHECKS})
         for k in CHECKS:
             totals[k] += c[k]
@@ -265,10 +269,10 @@ def main():
         if a.details:
             for f in found.get(stem, []):
                 print(f'    {f["check"]:12} {f["label"] or "":45} {f["detail"]}')
-    print("\n" + f'{"all entries":52} {sum(n_st.get(s, 0) for s in stems):5} '
+    print("\n" + f'{"all pages":52} {sum(n_st.get(s, 0) for s in stems):5} '
           + " ".join(f"{totals[k]:11}" for k in CHECKS))
     clean = [s for s in stems if not any(counts.get(s, {}).get(k) for k in CHECKS if k != "sourced")]
-    print(f"\n{len(clean)} of {len(stems)} entries have no finding other than sourced results.")
+    print(f"\n{len(clean)} of {len(stems)} pages have no finding other than sourced results.")
 
 
 if __name__ == "__main__":

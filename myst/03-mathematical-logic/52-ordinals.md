@@ -6,14 +6,14 @@ least element. Of two well-ordered sets one is always isomorphic to an initial
 segment of the other, and in one way only. The ordinals are chosen representatives of
 the well-ordered sets: an ordinal is the set of all smaller ordinals, every
 well-ordered set is isomorphic to exactly one ordinal, and definitions and proofs run
-along the ordinals by transfinite recursion and induction. This entry sets out
+along the ordinals by transfinite recursion and induction. This page sets out
 well-ordered sets and their comparison ({prf:ref}`def-well-order`,
-{prf:ref}`prop-well-order-rigidity`, {prf:ref}`thm-comparison-well-orders`
-and {prf:ref}`cor-embedded-well-orders`); ordinals, order types and suprema
+{prf:ref}`prop-well-order-rigidity`, {prf:ref}`thm-comparison-well-orders`,
+and {prf:ref}`cor-embedded-well-orders`); ordinals, order types, and suprema
 ({prf:ref}`def-ordinal`, {prf:ref}`prop-ordinals-as-sets`,
 {prf:ref}`thm-order-type`, {prf:ref}`prop-successor-ordinals`
 and {prf:ref}`prop-order-type-comparison`, {prf:ref}`thm-burali-forti`,
-{prf:ref}`def-supremum-ordinals` and
+{prf:ref}`def-supremum-ordinals`, and
 {prf:ref}`prop-supremum-ordinals`), with the first infinite ordinal $\omega$
 ({prf:ref}`prop-finite-ordinals`); transfinite induction and recursion
 ({prf:ref}`thm-transfinite-induction`); the arithmetic of ordinals and the normal
@@ -21,20 +21,20 @@ functions, which commute with suprema ({prf:ref}`def-ordinal-arithmetic`
 and {prf:ref}`def-normal-function`, {prf:ref}`rem-ordinal-power-zero`,
 {prf:ref}`prop-normal-function-basic`
 and {prf:ref}`prop-ordinal-arithmetic-laws`, {prf:ref}`thm-ordinal-division`,
-{prf:ref}`prop-ordinal-division-rules`, {prf:ref}`prop-omega-arithmetic`
-and {prf:ref}`prop-limit-ordinal-arithmetic` and
+{prf:ref}`prop-ordinal-division-rules`, {prf:ref}`prop-omega-arithmetic`,
+and {prf:ref}`prop-limit-ordinal-arithmetic`, and
 {prf:ref}`ex-ordinal-arithmetic-failures`); the order types of sums and products
 of well-ordered sets ({prf:ref}`def-sum-product-orders` and
 {prf:ref}`prop-order-type-sum-product`) and the pairs of ordinals that commute
 under addition ({prf:ref}`prop-commuting-ordinals`); the enumeration of an
 unbounded class of ordinals ({prf:ref}`def-enumerating-function` and
 {prf:ref}`prop-enumerating-function`); and the consequences of the axiom of
-choice: the well-ordering theorem, Zorn's lemma and the existence of maximal chains
+choice: the well-ordering theorem, Zorn's lemma, and the existence of maximal chains
 ({prf:ref}`thm-well-ordering`, {prf:ref}`def-chain-partial-order`,
-{prf:ref}`thm-zorn-lemma`, {prf:ref}`cor-maximal-chain` and
+{prf:ref}`thm-zorn-lemma`, {prf:ref}`cor-maximal-chain`, and
 {prf:ref}`rem-ordinals-history`).
 
-The entry is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
+The page is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
 axiom of choice is used only from {prf:ref}`thm-well-ordering` on. A
 *class* is a collection $\{x:\varphi(x)\}$ of sets defined by a formula of set
 theory with parameters; a class contained in a set is a set, and the image of a set
@@ -42,9 +42,12 @@ under a class function is a set (the axioms of separation and replacement). Gree
 letters $\alpha,\beta,\gamma,\dots$ denote ordinals, and $\mathrm{Ord}$ is the class
 of all ordinals. In a product $\alpha\beta$ the factor $\beta$ is the number of times
 that $\alpha$ is repeated, so that $\omega2=\omega+\omega$ and $2\omega=\omega$. The
-ordinal $0$ is neither a successor nor a limit; in {cite}`Jech2003` it is counted as a
+ordinal $0$ is neither a successor nor a limit; elsewhere it is sometimes counted as a
 limit ordinal. The natural number $n$ is identified with the ordinal
 $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
+
+(sec-well-ordered-sets)=
+## Well-ordered sets
 
 :::{prf:definition} Well-ordered set, initial segment
 :label: def-well-order
@@ -53,7 +56,7 @@ A *linear order* on a set $W$ is a binary relation $<$ on $W$ such that $x<x$
 for no $x$, such that $x<y$ and $y<z$ imply $x<z$, and such that $x<y$ or $x=y$ or
 $y<x$ for all $x,y\in W$; $x\leq y$ means $x<y$ or $x=y$. It is a
 *well-order*, and $W$, or $(W,<)$, is a *well-ordered set*, if every
-nonempty subset of $W$ has a least element (Definition 2.3 of {cite}`Jech2003`). A subset
+nonempty subset of $W$ has a least element. A subset
 of a linearly ordered set carries the restricted order; a subset of a well-ordered set
 is well-ordered.
 
@@ -72,18 +75,17 @@ segment of $W$.
 Let $W$ and $V$ be well-ordered sets.
 
 1. If $f\colon W\to W$ is strictly increasing, then $x\leq f(x)$ for every
-   $x\in W$ (Lemma 2.4 of {cite}`Jech2003`).
+   $x\in W$.
 1. Every proper initial segment of $W$ is equal to $W_{<x}$ for exactly one
    $x\in W$.
 1. If $f$ and $g$ are isomorphisms from $W$ onto initial segments of $V$, then
    $f=g$.
-1. $W$ is not isomorphic to $W_{<x}$ for any $x\in W$
-   (Lemma 2.7 of {cite}`Jech2003`).
+1. $W$ is not isomorphic to $W_{<x}$ for any $x\in W$.
 1. If $x,y\in W$ and $W_{<x}\cong W_{<y}$, then $x=y$.
 :::
 
 :::{prf:proof}
-(1) Suppose that $f(x)<x$ for some $x$, let $z$ be the least such $x$ and put
+(1) Suppose that $f(x)<x$ for some $x$, let $z$ be the least such $x$, and put
 $w=f(z)$. Then $w<z$, so $f(w)<f(z)=w$, and $w$ contradicts the choice of $z$.
 (2) Let $I$ be a proper initial segment and let $x$ be the least element of
 $W\setminus I$. If $y<x$, then $y\in I$. If $y\in I$, then $y\neq x$, and $x<y$ would
@@ -104,7 +106,7 @@ $W_{<x}$ would be isomorphic to its proper initial segment $(W_{<x})_{<y}$, agai
 :label: thm-comparison-well-orders
 
 Let $W$ and $V$ be well-ordered sets. Exactly one of the following three statements
-holds (Theorem 2.8 of {cite}`Jech2003`): $W\cong V$; $W\cong V_{<y}$ for some $y\in V$;
+holds: $W\cong V$; $W\cong V_{<y}$ for some $y\in V$;
 $V\cong W_{<x}$ for some $x\in W$. The isomorphism and the element $x$ or $y$ in the
 statement that holds are unique.
 :::
@@ -114,7 +116,7 @@ Let $f$ be the set of the pairs $(x,y)\in W\times V$ with $W_{<x}\cong V_{<y}$. 
 {prf:ref}`prop-well-order-rigidity`(5), applied to $V$ and to $W$, for each $x$
 there is at most one $y$ with $(x,y)\in f$, and for each $y$ at most one $x$; so $f$
 is an injective function from a subset $D$ of $W$ onto a subset $R$ of $V$. Let
-$(x,y)\in f$, let $h\colon W_{<x}\to V_{<y}$ be an isomorphism and let $x'<x$. The map
+$(x,y)\in f$, let $h\colon W_{<x}\to V_{<y}$ be an isomorphism, and let $x'<x$. The map
 $h$ sends $W_{<x'}$ onto $V_{<h(x')}$, so $(x',h(x'))\in f$, and $h(x')<y$. This
 shows that $D$ is an initial segment of $W$ and that $f$ is strictly increasing. The
 same argument with $h^{-1}$ shows that $R$ is an initial segment of $V$. So $f$ is an
@@ -135,7 +137,7 @@ by {prf:ref}`prop-well-order-rigidity`(5).
 :::{prf:corollary}
 :label: cor-embedded-well-orders
 
-Let $W$ be a well-ordered set, let $V$ be a linearly ordered set and let
+Let $W$ be a well-ordered set, let $V$ be a linearly ordered set, and let
 $f\colon V\to W$ be strictly increasing. The set $V$ is well-ordered and is
 isomorphic to exactly one initial segment of $W$. In particular every subset of $W$ is
 isomorphic to an initial segment of $W$.
@@ -156,12 +158,14 @@ $y$ with $V\cong W_{<y}$; every proper initial segment has this form by
 inclusion map of a subset.
 :::
 
+(sec-order-types-transfinite-induction)=
+## Order types and transfinite induction
+
 :::{prf:definition} Ordinal, order type, successor, limit
 :label: def-ordinal
 
 A set $x$ is *transitive* if every element of $x$ is a subset of $x$. An
-*ordinal* is a transitive set that is well-ordered by the relation $\in$
-(Definitions 2.9 and 2.10 of {cite}`Jech2003`). The class of all ordinals is denoted by
+*ordinal* is a transitive set that is well-ordered by the relation $\in$. The class of all ordinals is denoted by
 $\mathrm{Ord}$. For ordinals $\alpha$ and $\beta$, $\alpha<\beta$ means
 $\alpha\in\beta$, and $\alpha\leq\beta$ means $\alpha<\beta$ or $\alpha=\beta$.
 
@@ -179,7 +183,7 @@ see also {prf:ref}`prop-finite-ordinals`.
 :::{prf:proposition}
 :label: prop-ordinals-as-sets
 
-Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
+Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 
 1. $\alpha\notin\alpha$. Every element $\xi$ of $\alpha$ is an ordinal, and
    $\xi=\{\eta\in\alpha:\eta<\xi\}$. Hence $\alpha=\{\xi\in\mathrm{Ord}:\xi<\alpha\}$.
@@ -211,7 +215,7 @@ The set $\delta=\alpha\cap\beta$ is transitive and, as a subset of $\alpha$,
 well-ordered by $\in$; it is an ordinal. If it were different from $\alpha$ and from
 $\beta$, then $\delta\in\alpha$ and $\delta\in\beta$ by the first step, hence
 $\delta\in\delta$, against (1). So $\alpha\subseteq\beta$ or $\beta\subseteq\alpha$,
-and the first step gives $\alpha\in\beta$, $\alpha=\beta$ or $\beta\in\alpha$.
+and the first step gives $\alpha\in\beta$, $\alpha=\beta$, or $\beta\in\alpha$.
 
 (3) If $\alpha\in\beta$, then $\alpha\subseteq\beta$ because $\beta$ is transitive.
 If $\alpha\subseteq\beta$, then $\alpha=\beta$ or $\alpha\in\beta$ by the first step of
@@ -229,7 +233,7 @@ $\alpha=\beta_{<\alpha}$, which is not isomorphic to $\beta$ by
    ordinals is well-ordered by $<$.
 1. Every well-ordered set $W$ is isomorphic to exactly one ordinal
    $\operatorname{otp}(W)$, and by exactly one isomorphism, which is
-   $x\mapsto\operatorname{otp}(W_{<x})$ (Theorem 2.12 of {cite}`Jech2003`).
+   $x\mapsto\operatorname{otp}(W_{<x})$.
 :::
 
 :::{prf:proof}
@@ -244,7 +248,7 @@ nonempty subsets have least elements.
 
 (2) Let $G$ be the set of those $x\in W$ for which $W_{<x}$ is isomorphic to an
 ordinal. This ordinal is unique by {prf:ref}`prop-ordinals-as-sets`(4); denote
-it by $F(x)$. Let $x\in G$, let $h\colon W_{<x}\to F(x)$ be an isomorphism and let
+it by $F(x)$. Let $x\in G$, let $h\colon W_{<x}\to F(x)$ be an isomorphism, and let
 $y<x$. The restriction of $h$ is an isomorphism from $W_{<y}$ onto
 $F(x)_{<h(y)}=h(y)$. So $y\in G$ and $F(y)=h(y)<F(x)$. This shows that $G$ is an
 initial segment of $W$, that $F$ is strictly increasing on $G$, and, since every
@@ -328,7 +332,7 @@ inclusions $A\subseteq W$ and $A\subseteq\alpha$.
 :::{prf:theorem} The ordinals do not form a set
 :label: thm-burali-forti
 
-The class $\mathrm{Ord}$ is not a set (Chapter 2 of {cite}`Jech2003`). Consequently, if $X$
+The class $\mathrm{Ord}$ is not a set. Consequently, if $X$
 is a set, then no function defined on $X$ has every ordinal among its values, and no
 injective class function on $\mathrm{Ord}$ takes all its values in $X$.
 :::
@@ -449,12 +453,10 @@ infinite.
    ordinal.
 1. Let $C$ be a class of ordinals such that $0\in C$, such that $\alpha\in C$
    implies $\alpha+1\in C$, and such that a limit ordinal $\lambda$ belongs to $C$
-   whenever $\xi\in C$ for every $\xi<\lambda$. The class $C$ contains every ordinal
-   (Theorem 2.14 of {cite}`Jech2003`).
+   whenever $\xi\in C$ for every $\xi<\lambda$. The class $C$ contains every ordinal.
 1. Let $G$ be a class function defined on the class of all sets. There is exactly
    one class function $F$ on $\mathrm{Ord}$ with $F(\alpha)=G(F|\alpha)$ for every
-   ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$
-   (Theorem 2.15 of {cite}`Jech2003`).
+   ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$.
 1. Let $a$ be a set and let $S$ and $L$ be class functions of two variables. There
    is exactly one class function $F$ on $\mathrm{Ord}$ with $F(0)=a$,
    $F(\alpha+1)=S(\alpha,F(\alpha))$ for every ordinal $\alpha$, and
@@ -465,12 +467,12 @@ infinite.
 (1) If some ordinal is not in $C$, let $\alpha$ be the least one, which exists by
 {prf:ref}`thm-order-type`(1). Every $\xi<\alpha$ is in $C$, hence $\alpha\in C$, a
 contradiction.
-(2) The hypothesis of (1) is satisfied, since every ordinal is $0$, a successor or a
+(2) The hypothesis of (1) is satisfied, since every ordinal is $0$, a successor, or a
 limit, and $\alpha<\alpha+1$.
 
 (3) For an ordinal $\delta$, a *$\delta$-approximation* is a function $t$ with
 domain $\delta$ and $t(\alpha)=G(t|\alpha)$ for every $\alpha<\delta$. If $t$ is a
-$\delta$-approximation, $t'$ is a $\delta'$-approximation and $\delta\leq\delta'$, then
+$\delta$-approximation, $t'$ is a $\delta'$-approximation, and $\delta\leq\delta'$, then
 $t=t'|\delta$. Otherwise let $\alpha<\delta$ be least with $t(\alpha)\neq t'(\alpha)$;
 then $t|\alpha=t'|\alpha$, hence $t(\alpha)=G(t|\alpha)=G(t'|\alpha)=t'(\alpha)$, a
 contradiction. In particular there is at most one $\delta$-approximation. That there is
@@ -496,11 +498,14 @@ if and only if it satisfies $F(\alpha)=G(F|\alpha)$ for every $\alpha$, so the
 statement follows from (3).
 :::
 
+(sec-ordinal-arithmetic)=
+## Ordinal arithmetic
+
 :::{prf:definition} Ordinal arithmetic
 :label: def-ordinal-arithmetic
 
 For an ordinal $\alpha$ the *sum* $\alpha+\beta$, the *product*
-$\alpha\beta=\alpha\cdot\beta$ and the *power* $\alpha^\beta$ are defined by
+$\alpha\beta=\alpha\cdot\beta$, and the *power* $\alpha^\beta$ are defined by
 recursion on $\beta$ ({prf:ref}`thm-transfinite-induction`(4)). For every ordinal
 $\beta$ and every limit ordinal $\lambda$,
 $$
@@ -522,9 +527,8 @@ ordinal $\gamma$.
 :::{prf:remark} The base zero
 :label: rem-ordinal-power-zero
 
-The definitions of the sum and of the product are
-(Definitions 2.18 and 2.19 of {cite}`Jech2003`). In Definition 2.20 of {cite}`Jech2003` the
-value $\alpha^\lambda$ at a limit ordinal is the limit of $\alpha^\xi$ for
+Often the
+value $\alpha^\lambda$ at a limit ordinal is defined as the limit of $\alpha^\xi$ for
 $\xi\to\lambda$, the supremum over all $\xi<\lambda$. For $\alpha\geq1$ this is the
 same, because $\alpha^0=1$ is at most $\alpha^1=\alpha$. For $\alpha=0$ the supremum
 over all $\xi<\lambda$ would be $1$. With the supremum over $0<\xi<\lambda$ one has
@@ -539,8 +543,7 @@ $\alpha^{\beta\gamma}=(\alpha^\beta)^\gamma$ hold for all bases.
 A class function $F\colon\mathrm{Ord}\to\mathrm{Ord}$ is *strictly increasing* if
 $\alpha<\beta$ implies $F(\alpha)<F(\beta)$, and *continuous* if
 $F(\lambda)=\sup_{\xi<\lambda}F(\xi)$ for every limit ordinal $\lambda$. It is
-*normal* if it is strictly increasing and continuous
-(Definition 2.17 of {cite}`Jech2003`). The same words are used for a function
+*normal* if it is strictly increasing and continuous. The same words are used for a function
 $F\colon\delta\to\mathrm{Ord}$ on an ordinal $\delta$, with the conditions required for
 all $\alpha<\beta<\delta$ and all limit ordinals $\lambda<\delta$.
 :::
@@ -627,7 +630,7 @@ $\alpha^\beta=\alpha^\beta\cdot1<\alpha^\beta\cdot\alpha=\alpha^{\beta+1}$.
 :::{prf:proposition} Laws of ordinal arithmetic
 :label: prop-ordinal-arithmetic-laws
 
-Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
+Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 
 1. $0+\alpha=\alpha+0=\alpha$ and $(\alpha+\beta)+\gamma=\alpha+(\beta+\gamma)$.
 1. $\beta<\gamma$ if and only if $\alpha+\beta<\alpha+\gamma$. Hence
@@ -652,15 +655,12 @@ Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
    $\beta\leq\gamma$, then $\alpha^\beta\leq\alpha^\gamma$. If $\alpha\leq\beta$, then
    $\alpha^\gamma\leq\beta^\gamma$.
 
-In {cite}`Jech2003` the associative laws are Lemma 2.21, the strict inequalities
-are in Lemma 2.25, and the other laws of (4) and (7) and the weak inequalities are
-Exercises 2.8 and 2.10.
 :::
 
 :::{prf:proof}
 All inductions are on the last variable, by
 {prf:ref}`thm-transfinite-induction`(2), and $\lambda$ denotes a limit ordinal. The
-functions $\xi\mapsto\alpha+\xi$, $\xi\mapsto\alpha\xi$ for $\alpha\geq1$ and
+functions $\xi\mapsto\alpha+\xi$, $\xi\mapsto\alpha\xi$ for $\alpha\geq1$, and
 $\xi\mapsto\alpha^\xi$ for $\alpha\geq2$ are normal and therefore commute with suprema
 of nonempty sets ({prf:ref}`prop-normal-function-basic`(4) and (7)).
 
@@ -737,7 +737,7 @@ $$
 \alpha^\beta\alpha^\lambda,
 $$
 where $\alpha^\beta\geq1$ by (6).
-Second law. If $\beta=0$, $\gamma=0$ or $\alpha=1$, both sides are $1$. If $\alpha=0$
+Second law. If $\beta=0$, $\gamma=0$, or $\alpha=1$, both sides are $1$. If $\alpha=0$
 and $\beta,\gamma\geq1$, then $\beta\gamma\geq1$ and both sides are $0$. Let
 $\alpha\geq2$ and $\beta\geq1$, so that $\alpha^\beta\geq\alpha\geq2$. The case
 $\gamma=0$ holds, the successor step is
@@ -758,21 +758,19 @@ inequality being an equality if $\beta^\gamma=0$; and at a limit ordinal one com
 the suprema over $0<\xi<\lambda$ term by term.
 :::
 
-:::{prf:theorem} Subtraction, division and logarithm
+:::{prf:theorem} Subtraction, division, and logarithm
 :label: thm-ordinal-division
 
 Let $\alpha$ and $\beta$ be ordinals.
 
 1. If $\alpha\leq\beta$, there is exactly one ordinal $\gamma$ with
-   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$
-   (Lemma 2.25 of {cite}`Jech2003`).
+   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$.
 1. If $\beta\geq1$, there is exactly one pair $(\gamma,\rho)$ of ordinals with
    $\alpha=\beta\gamma+\rho$ and $\rho<\beta$. The ordinal $\gamma$ is the
-   *quotient* and $\rho$ the *remainder* of $\alpha$ on division by $\beta$
-   (Lemma 2.25 of {cite}`Jech2003`).
+   *quotient* and $\rho$ the *remainder* of $\alpha$ on division by $\beta$.
 1. If $\beta\geq2$ and $\alpha\geq1$, there is exactly one triple
    $(\gamma,\delta,\rho)$ of ordinals with $\alpha=\beta^\gamma\delta+\rho$,
-   $1\leq\delta<\beta$ and $\rho<\beta^\gamma$. The ordinal $\gamma$ is the greatest
+   $1\leq\delta<\beta$, and $\rho<\beta^\gamma$. The ordinal $\gamma$ is the greatest
    ordinal with $\beta^\gamma\leq\alpha$. It is the *logarithm*
    $\log_\beta\alpha$ of $\alpha$ to the base $\beta$.
 :::
@@ -810,7 +808,7 @@ ordinals $\delta$ and $\rho$ are then determined by (2).
 :::{prf:proposition} Rules for division and logarithm
 :label: prop-ordinal-division-rules
 
-Let $\alpha$, $\beta$, $\gamma$, $\delta$ and $\rho$ be ordinals.
+Let $\alpha$, $\beta$, $\gamma$, $\delta$, and $\rho$ be ordinals.
 
 1. If $\alpha\leq\beta$, then $\alpha+\gamma\leq\beta$ if and only if
    $\gamma\leq\beta-\alpha$, and $\alpha+\gamma<\beta$ if and only if
@@ -880,14 +878,14 @@ $\beta^\gamma\delta+\rho<\beta^\gamma\delta+\beta^\gamma=\beta^\gamma(\delta+1)\
 :::{prf:proposition} Arithmetic with finite ordinals and $\omega$
 :label: prop-omega-arithmetic
 
-1. For natural numbers $m$ and $n$ the ordinals $m+n$, $mn$ and $m^n$ are the usual
-   sum, product and power.
+1. For natural numbers $m$ and $n$ the ordinals $m+n$, $mn$, and $m^n$ are the usual
+   sum, product, and power.
 1. If $n\in\mathbb{N}$, then $n+\omega=\omega$; if $n\geq1$, then
    $n\omega=\omega$; and if $n\geq2$, then $n^\omega=\omega$.
 1. For an ordinal $\alpha$, $1+\alpha=\alpha$ if and only if $\alpha\geq\omega$, and
    in this case $n+\alpha=\alpha$ for every $n\in\mathbb{N}$.
 1. For every ordinal $\alpha$ there is exactly one pair $(\beta,n)$ with
-   $\beta\in\mathrm{Ord}$, $n\in\mathbb{N}$ and $\alpha=\omega\beta+n$. The ordinal
+   $\beta\in\mathrm{Ord}$, $n\in\mathbb{N}$, and $\alpha=\omega\beta+n$. The ordinal
    $\alpha$ is $0$ or a limit ordinal if and only if $n=0$, that is, if and only if
    $\omega$ divides $\alpha$.
 1. Let $\beta\geq1$. For an ordinal $\alpha$, $\alpha<\omega^\beta$ if and only if
@@ -937,7 +935,7 @@ $\alpha<\omega^\gamma=\omega^\gamma1$ for some $\gamma<\beta$.
 
 By {prf:ref}`prop-omega-arithmetic`(2), $1+\omega=\omega<\omega+1$ and
 $2\omega=\omega<\omega+\omega=\omega2$, so neither the sum nor the product is
-commutative (Chapter 2 of {cite}`Jech2003`). The product is not distributive over sums on
+commutative. The product is not distributive over sums on
 the left: $(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product
 is not the product of the powers:
 $(\omega2)^2=\omega(2\omega)2=\omega\omega2=\omega^22<\omega^24=\omega^22^2$. The weak
@@ -949,7 +947,7 @@ $2^\omega=3^\omega=\omega$.
 :::{prf:proposition} Limit ordinals and arithmetic
 :label: prop-limit-ordinal-arithmetic
 
-Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
+Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 
 1. $\alpha+\beta$ is a limit ordinal if and only if $\beta$ is a limit ordinal, or
    $\beta=0$ and $\alpha$ is a limit ordinal.
@@ -965,7 +963,7 @@ Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
 :::{prf:proof}
 Normal functions map limit ordinals to limit ordinals
 ({prf:ref}`prop-normal-function-basic`(3) and (7)). If $\beta$ is a limit ordinal,
-this gives (1), (2) and the first statement of (3).
+this gives (1), (2), and the first statement of (3).
 (1) If $\beta=0$, the sum is $\alpha$. If $\beta=\delta+1$, the sum is the successor of
 $\alpha+\delta$.
 (2) If $\alpha$ is a limit ordinal and $\beta=\delta+1$, then
@@ -998,8 +996,7 @@ Let $V$ and $W$ be linearly ordered sets. The *sum* $V\oplus W$ is the disjoint
 union of $V$ and $W$, in which the elements of $V$ and those of $W$ are ordered as
 before and every element of $V$ is smaller than every element of $W$. The
 *product* $V\otimes W$ is the set $V\times W$ ordered by the last difference:
-$(v,w)<(v',w')$ if and only if $w<w'$, or $w=w'$ and $v<v'$
-(Definitions 2.22 and 2.23 of {cite}`Jech2003`).
+$(v,w)<(v',w')$ if and only if $w<w'$, or $w=w'$ and $v<v'$.
 :::
 
 :::{prf:proposition} Order types of sums and products
@@ -1009,9 +1006,8 @@ Let $V$ and $W$ be well-ordered sets. The linearly ordered sets $V\oplus W$ and
 $V\otimes W$ are well-ordered, and
 $$
 \operatorname{otp}(V\oplus W)=\operatorname{otp}(V)+\operatorname{otp}(W),\qquad
-\operatorname{otp}(V\otimes W)=\operatorname{otp}(V)\cdot\operatorname{otp}(W)
+\operatorname{otp}(V\otimes W)=\operatorname{otp}(V)\cdot\operatorname{otp}(W).
 $$
-(Lemma 2.24 of {cite}`Jech2003`).
 :::
 
 :::{prf:proof}
@@ -1050,7 +1046,7 @@ $\alpha+\beta=\gamma(m+n)=\gamma(n+m)=\beta+\alpha$ by
 {prf:ref}`prop-ordinal-arithmetic-laws`(4) and
 {prf:ref}`prop-omega-arithmetic`(1). The converse is proved by induction on the
 greater of the two ordinals; by symmetry let $\alpha\leq\beta$ and
-$\alpha+\beta=\beta+\alpha$. If $\alpha=0$, take $\gamma=\beta$, $m=0$ and $n=1$. If
+$\alpha+\beta=\beta+\alpha$. If $\alpha=0$, take $\gamma=\beta$, $m=0$, and $n=1$. If
 $\alpha=\beta$, take $\gamma=\alpha$ and $m=n=1$. Let $0<\alpha<\beta$ and
 $\beta=\alpha+\delta$. Then
 $$
@@ -1060,8 +1056,11 @@ so $\alpha+\delta=\delta+\alpha$ by {prf:ref}`prop-ordinal-arithmetic-laws`(2).
 Moreover $\delta\leq\beta$, and $\delta=\beta$ is impossible, since it would give
 $\beta=\alpha+\delta=\delta+\alpha=\beta+\alpha>\beta$. So both $\alpha$ and $\delta$
 are smaller than $\beta$, and by the induction hypothesis $\alpha=\gamma m$ and
-$\delta=\gamma k$ for some $\gamma$, $m$ and $k$. Hence $\beta=\gamma(m+k)$.
+$\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 :::
+
+(sec-enumerating-functions)=
+## Enumerating functions
 
 :::{prf:definition} Enumerating function
 :label: def-enumerating-function
@@ -1116,14 +1115,14 @@ $\sup X$ and so is a nonempty set. By {prf:ref}`prop-normal-function-basic`(4),
 $\sup X=F_C(\sup Y)\in C$.
 :::
 
-For the subsets of a regular uncountable cardinal in place of $\mathrm{Ord}$ the third
-part is stated in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2.
+(sec-well-ordering-zorn)=
+## The well-ordering theorem and Zorn's lemma
 
 :::{prf:theorem} Well-ordering theorem
 :label: thm-well-ordering
 
 For every set $X$ there is a relation $<$ on $X$ such that $(X,<)$ is a well-ordered
-set (Theorem 5.1 of {cite}`Jech2003`). Consequently every set is the image of an ordinal
+set. Consequently every set is the image of an ordinal
 under a bijection.
 :::
 
@@ -1148,7 +1147,7 @@ $F^{-1}(x)<F^{-1}(y)$, where $F^{-1}\colon X\to\theta$, is a well-order of $X$.
 :label: def-chain-partial-order
 
 A *partial order* on a set $P$ is a relation $\leq$ on $P$ that is reflexive,
-transitive and antisymmetric, that is, $x\leq y$ and $y\leq x$ imply $x=y$; $x<y$ means
+transitive, and antisymmetric, that is, $x\leq y$ and $y\leq x$ imply $x=y$; $x<y$ means
 $x\leq y$ and $x\neq y$. A *chain* of the partially ordered set $P$ is a subset
 $C$ of $P$ such that $x\leq y$ or $y\leq x$ for all $x,y\in C$; the empty set is a
 chain. An *upper bound* of a subset $A$ of $P$ is an element $u\in P$ with
@@ -1170,7 +1169,6 @@ partially ordered by inclusion.
    for every nonempty chain $\mathcal{C}$ of $\mathcal{F}$ with respect to inclusion.
    Every element of $\mathcal{F}$ contains a minimal element of $\mathcal{F}$.
 
-The existence of a maximal element in the first part is Theorem 5.4 of {cite}`Jech2003`.
 :::
 
 :::{prf:proof}
@@ -1214,34 +1212,66 @@ maximal element $M$ of $\mathcal{F}$. A chain of $P$ that contains $M$ contains 
 it belongs to $\mathcal{F}$ and is equal to $M$.
 :::
 
-:::{prf:remark} History and the axiom of choice
+:::{prf:remark} Equivalents of the axiom of choice
 :label: rem-ordinals-history
 
-According to the historical notes of Chapters 2 and 5 of {cite}`Jech2003`, the theory of
-well-ordered sets was developed by Cantor, who also introduced transfinite induction,
-and the idea of identifying an ordinal with the set of the smaller ordinals is due to
-Zermelo and von Neumann. Zermelo formulated the axiom of choice and proved the
-well-ordering theorem with it in 1904. Zorn's lemma is the principle of Zorn's paper of
-1935, and Kuratowski had stated a related principle in 1922. Hausdorff proved in his
-book of 1914 that every partially ordered set has a maximal chain. On the basis of the
+On the basis of the
 other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering` and
-{prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice
-(remark after Theorem 5.1 and Exercise 5.5 of {cite}`Jech2003`).
+{prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice.
 :::
+
+% history
+
+Cantor introduced the transfinite ordinals in 1883 as new numbers, generated by two principles:
+every number has a successor, and every sequence of numbers without a last element is followed
+by a next number {cite:p}`Cantor1883`. Each of them expresses the type of order of the
+well-ordered set of its predecessors. The theory of well-ordered sets, which includes
+transfinite induction, is due to Cantor (p. 26 of {cite}`Jech2003`). It was presented in full in
+1897: Cantor defined the ordinals as the order types of well-ordered sets, compared two
+well-ordered sets by means of their initial segments, and treated sums and products of ordinals
+and the powers of $\omega$ {cite:p}`Cantor1897`. In the same year Burali-Forti derived a
+contradiction from the comparability of the order types of the “perfectly ordered” classes, a
+wider notion than that of a well-ordered set {cite:p}`BuraliForti1897`. The argument that the
+ordinals do not form a set ({prf:ref}`thm-burali-forti`) is named after Burali-Forti; Cantor
+described it in a letter to Dedekind in 1899.
+
+Jacobsthal determined in 1907 the ordinals that commute with a given one under addition,
+multiplication, or exponentiation {cite:p}`Jacobsthal1907`, and in 1909 founded the arithmetic of
+ordinals on transfinite recursion alone, without reference to ordered sets
+{cite:p}`Jacobsthal1909`. Veblen studied the continuous increasing functions of ordinals, which
+are now called normal functions {cite:p}`Veblen1908`. The identification of an ordinal with the
+set of the smaller ordinals is due to Zermelo and von Neumann (p. 26 of {cite}`Jech2003`). It
+was published by von Neumann in 1923, in order to avoid the notion of an order type, which von
+Neumann found vague, with the proof that every well-ordered set is isomorphic to exactly one
+ordinal (p. 199 and no. 17, p. 207 of {cite}`vonNeumann1923`).
+
+Cantor regarded it as a law of thought that every set can be well-ordered. Zermelo proved it in
+1904 from the axiom of choice, which was formulated there for this purpose
+{cite:p}`Zermelo1904`. Principles that yield maximal elements directly came later. Hausdorff
+proved in the book of 1914 that every partially ordered set has a maximal chain (pp. 140–141 of
+{cite}`Hausdorff1914`), and Kuratowski stated a related principle in 1922
+{cite:p}`Kuratowski1922`. Zorn's paper of 1935 applied such a principle, for sets of sets that
+are closed under unions of chains, to prove theorems of algebra {cite:p}`Zorn1935`.
+
+The text follows Chapters 2 and 5 of Jech's book {cite:p}`Jech2003`, in which $0$ counts as a
+limit ordinal and the power $0^\lambda$ is defined as described in
+{prf:ref}`rem-ordinal-power-zero`. For subsets of a regular uncountable cardinal in place of
+$\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated in Chapter 8 of
+{cite}`Jech2003`, after Lemma 8.2.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the following files of the
+The statements on this page are formalised in Mathlib, in the following files of the
 directory `Mathlib/SetTheory/Ordinal`: `Basic.lean` and
 `Univ.lean` (by Mario Carneiro and Floris van Doorn), `Arithmetic.lean`,
-`Exponential.lean` and `Family.lean` (by Mario Carneiro, Floris van
-Doorn and Violeta Hernández Palacios), `Enum.lean` (by Violeta Hernández
-Palacios) and `Commute.lean` (by Snir Broshi). Initial segments are in
+`Exponential.lean`, and `Family.lean` (by Mario Carneiro, Floris van
+Doorn, and Violeta Hernández Palacios), `Enum.lean` (by Violeta Hernández
+Palacios), and `Commute.lean` (by Snir Broshi). Initial segments are in
 `Mathlib/Order/InitialSeg.lean` (by the authors of `Arithmetic.lean`),
 normal functions in `Mathlib/Order/IsNormal.lean` (by Violeta Hernández
-Palacios), Zorn's lemma is in `Mathlib/Order/Zorn.lean` (by Johannes Hölzl) and
+Palacios), Zorn's lemma is in `Mathlib/Order/Zorn.lean` (by Johannes Hölzl), and
 the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
-Johannes Hölzl, Mario Carneiro and Floris van Doorn). In Mathlib an ordinal is an
+Johannes Hölzl, Mario Carneiro, and Floris van Doorn). In Mathlib an ordinal is an
 isomorphism class of well-ordered types of a fixed universe; such a class corresponds
-to the ordinal, in the sense of this entry, to which its members are isomorphic, and
+to the ordinal, in the sense of this page, to which its members are isomorphic, and
 the subsets of the type of ordinals play the part of the classes of ordinals.

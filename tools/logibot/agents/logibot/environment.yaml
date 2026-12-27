@@ -1,0 +1,4 @@
+# LogiBot has only its two lookups, which run in the server (tools/logibot/server.py): it
+# has no shell, no files and no web, and this environment opens no host to it.
+name: logibot
+config: {type: cloud, networking: {type: limited}}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ModernMath.Statements.MathematicalLogic.OrdinalNotations",
+  "solution_module": "ModernMath.Proofs.MathematicalLogic.OrdinalNotations",
+  "theorem_names": [
+    "ModernMath.ONote.fastGrowing_lt_fastGrowing",
+    "ModernMath.ONote.fastGrowing_lt_fastGrowingε₀",
+    "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing",
+    "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀",
+    "ModernMath.ONote.fastGrowing_four_lt"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

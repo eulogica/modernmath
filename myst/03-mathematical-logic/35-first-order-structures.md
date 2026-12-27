@@ -3,11 +3,11 @@
 
 A first-order language is a list of symbols for functions and relations, and a
 structure for the language is a set on which these symbols are interpreted. Groups,
-rings, ordered sets and graphs are structures for suitable languages, and the notions
-of homomorphism, substructure, generated substructure and quotient can be set up once
-for all of them. This entry defines languages and structures
+rings, ordered sets, and graphs are structures for suitable languages, and the notions
+of homomorphism, substructure, generated substructure, and quotient can be set up once
+for all of them. This page defines languages and structures
 ({prf:ref}`def-first-order-language` and {prf:ref}`def-first-order-structure` and
-{prf:ref}`ex-first-order-structures`), homomorphisms, embeddings and isomorphisms
+{prf:ref}`ex-first-order-structures`), homomorphisms, embeddings, and isomorphisms
 ({prf:ref}`def-structure-homomorphism`,
 {prf:ref}`prop-structure-homomorphisms-basic`
 and {prf:ref}`prop-transport-of-structure`), also for the empty language
@@ -26,14 +26,15 @@ language, in particular the addition of constants for the elements of a structur
 ({prf:ref}`def-structure-congruence` and
 {prf:ref}`prop-quotient-structure`).
 
-For a set $M$ and $n\in\mathbb{N}$, $M^n$ is the set of $n$-tuples
-$\bar a=(a_1,\dots,a_n)$ of elements of $M$; the set $M^0$ has one element, the empty
-tuple, also when $M$ is empty. For a map $h\colon M\to N$ and $\bar a\in M^n$,
-$h(\bar a)=(h(a_1),\dots,h(a_n))\in N^n$. Structures may be empty, as in the book of
-Hodges {cite}`Hodges1993`; Marker {cite}`Marker2002` and Tent and Ziegler
-{cite}`TentZiegler2012` require them to be nonempty. Relation symbols of arity $0$ are
-allowed, which these books exclude. A structure and its underlying set are denoted by
-the same letter.
+For a set $M$ and $n\in\mathbb{N}$, $M^n$ is the set of $n$-tuples $\bar a=(a_1,\dots,a_n)$ of
+elements of $M$; the set $M^0$ has one element, the empty tuple, also when $M$ is empty. For a
+map $h\colon M\to N$ and $\bar a\in M^n$, $h(\bar a)=(h(a_1),\dots,h(a_n))\in N^n$. Structures
+may be empty; elsewhere they are often required to be nonempty. Relation symbols of arity $0$
+are allowed; elsewhere they are often excluded. A structure and its underlying set are denoted
+by the same letter.
+
+(sec-structures-definitions)=
+## Definitions and examples
 
 :::{prf:definition} First-order language
 :label: def-first-order-language
@@ -47,10 +48,9 @@ in particular it has no constants. A language without relation symbols is
 *algebraic*. The language without symbols is the *empty language*. The
 cardinality $|L|$ of $L$ is the cardinality of the set of all symbols of $L$.
 
-In Section 1.1 of {cite}`Hodges1993` a language in this sense is called a signature and the
-constants are listed separately, and in Section 1.2 of {cite}`Hodges1993` $|L|$ is the
-maximum of $\aleph_0$ and the number of symbols. See also
-Definition 1.1.1 of {cite}`TentZiegler2012`.
+Elsewhere a language in this sense is also called a signature, the
+constants are listed separately from the function symbols, or $|L|$ denotes the
+maximum of $\aleph_0$ and the number of symbols.
 :::
 
 :::{prf:definition} Structure
@@ -64,7 +64,7 @@ relation symbol $R$ of $L$ of arity $n$. The maps $f^M$ and the sets $R^M$ are t
 $R^M$ holds of $\bar a$, if $\bar a\in R^M$. The interpretation of a constant $c$ is
 identified with its value at the empty tuple, an element $c^M\in M$. The underlying set
 may be empty; it is nonempty as soon as $L$ has a constant. The cardinality $|M|$ of $M$
-is the cardinality of the underlying set (Section 1.1 of {cite}`Hodges1993`).
+is the cardinality of the underlying set.
 :::
 
 :::{prf:example} Sets, graphs, ordered sets, groups
@@ -75,13 +75,16 @@ relation symbol $E$. A graph, given by a set $V$ of vertices and a symmetric irr
 adjacency relation on $V$, is an $L$-structure, with $E$ interpreted by adjacency. A
 partially ordered set is an $L$-structure, with $E$ interpreted by the order; one then
 writes $\leq$ for $E$. Groups are structures for the language with a binary function
-symbol for the product, a unary function symbol for the inverse and a constant for the
+symbol for the product, a unary function symbol for the inverse, and a constant for the
 identity; not every structure for this language is a group.
 
 Every nonempty set $M$ carries an $L$-structure for every language $L$: fix $m\in M$, let
 every function symbol be interpreted by the constant map with value $m$, and every
 relation symbol of arity $n$ by the whole set $M^n$.
 :::
+
+(sec-structure-homomorphisms)=
+## Homomorphisms, embeddings, and isomorphisms
 
 :::{prf:definition} Homomorphism, embedding, isomorphism
 :label: def-structure-homomorphism
@@ -90,7 +93,7 @@ Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a map between the underlying sets.
 
 1. The map $h$ is a *homomorphism* if, for every $n\in\mathbb{N}$, every
-   $n$-ary function symbol $f$, every $n$-ary relation symbol $R$ and every
+   $n$-ary function symbol $f$, every $n$-ary relation symbol $R$, and every
    $\bar a\in M^n$,
    $$
    h\bigl(f^M(\bar a)\bigr)=f^N\bigl(h(\bar a)\bigr)
@@ -104,15 +107,12 @@ $h\colon M\to N$ be a map between the underlying sets.
 1. The map $h$ is an *isomorphism* if it is a surjective embedding. If there is
    an isomorphism $M\to N$, the structures $M$ and $N$ are *isomorphic*, written
    $M\cong N$. An *automorphism* of $M$ is an isomorphism $M\to M$.
-
-See Section 1.2 of {cite}`Hodges1993` and Definitions 1.1.3
-and 1.1.4 of {cite}`TentZiegler2012`.
 :::
 
 :::{prf:proposition} Basic properties of homomorphisms
 :label: prop-structure-homomorphisms-basic
 
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 1. The identity map of $M$ is an automorphism of $M$. If $g\colon M\to N$ and
    $h\colon N\to P$ are homomorphisms, so is $h\circ g$; if both are embeddings, so is
@@ -123,7 +123,6 @@ Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
 1. If $L$ has no relation symbols, every injective homomorphism $M\to N$ is an
    embedding and every bijective homomorphism $M\to N$ is an isomorphism.
 
-For (1) and (2) see Theorem 1.2.1 of {cite}`Hodges1993`.
 :::
 
 :::{prf:proof}
@@ -152,7 +151,7 @@ embedding is empty.
 :::{prf:proposition} Transport of structure
 :label: prop-transport-of-structure
 
-Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set and $e\colon M\to X$ a
+Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set, and $e\colon M\to X$ a
 bijection. The interpretations
 $$
 f^X(\bar x)=e\bigl(f^M(e^{-1}(\bar x))\bigr)
@@ -181,16 +180,19 @@ Let $L$ be the empty language and let $M$ and $N$ be sets, regarded as $L$-struc
 
 :::{prf:proof}
 Since $L$ has no symbols, every map $M\to N$ is a homomorphism, the embeddings are the
-injective maps and the isomorphisms are the bijections. An injection $M\to N$ exists if
+injective maps, and the isomorphisms are the bijections. An injection $M\to N$ exists if
 and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 :::
+
+(sec-substructures)=
+## Substructures
 
 :::{prf:definition} Substructure
 :label: def-substructure
 
 Let $L$ be a first-order language and $M$ an $L$-structure. A subset $S\subseteq M$ is
 *closed* under the functions of $M$ if $f^M(\bar a)\in S$ for every
-$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$ and every $\bar a\in S^n$; in
+$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$, and every $\bar a\in S^n$; in
 particular $S$ contains $c^M$ for every constant $c$. A *substructure* of $M$ is a
 subset $S$ of $M$ that is closed under the functions of $M$, with the $L$-structure given
 by
@@ -198,8 +200,7 @@ $$
 f^S(\bar a)=f^M(\bar a)\qquad\text{and}\qquad R^S=R^M\cap S^n .
 $$
 This is the only $L$-structure on $S$ for which the inclusion map $S\to M$ is an
-embedding, and a subset of $M$ that is not closed carries no such structure
-(Lemma 1.2.2 of {cite}`Hodges1993`). If $S$ is a substructure of $M$, one writes $S\leq M$,
+embedding, and a subset of $M$ that is not closed carries no such structure. If $S$ is a substructure of $M$, one writes $S\leq M$,
 and $M$ is called an *extension* of $S$. The empty set is a substructure of $M$ if
 and only if $L$ has no constants.
 :::
@@ -252,7 +253,7 @@ only if it contains every $\langle A_i\rangle$. So
 $\langle\bigcup_iA_i\rangle$ is the least upper bound of the $\langle A_i\rangle$. For
 $A_i=S_i$ this is the second statement, since $\langle S_i\rangle=S_i$.
 
-(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol and
+(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol, and
 $\bar a=(a_1,\dots,a_n)\in S^n$. Choose $i_1,\dots,i_n\in I$ with $a_j\in S_{i_j}$. Since
 $I$ is nonempty and the family is directed, induction on $n$ gives $k\in I$ with
 $S_{i_1}\cup\dots\cup S_{i_n}\subseteq S_k$; for $n=0$ any $k\in I$ will do. So
@@ -273,12 +274,12 @@ $\langle A\rangle$, that is, $h(\langle A\rangle)\subseteq\langle h(A)\rangle$.
 :::{prf:proposition} Homomorphisms and substructures
 :label: prop-substructures-and-homomorphisms
 
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a homomorphism.
 
 1. If $g\colon M\to N$ is a homomorphism, then $\{x\in M:g(x)=h(x)\}$ is a
    substructure of $M$. Hence two homomorphisms $M\to N$ that agree on a set $A\subseteq M$
-   agree on $\langle A\rangle$ (Lemma 1.1.7 of {cite}`TentZiegler2012`).
+   agree on $\langle A\rangle$.
 1. If $S\leq M$, the restriction of $h$ to $S$ is a homomorphism $S\to N$. If
    $T\leq N$ and $h(M)\subseteq T$, then $h$ is a homomorphism $M\to T$. If $h$ is an
    embedding, so are these maps.
@@ -289,7 +290,7 @@ $h\colon M\to N$ be a homomorphism.
 :::
 
 :::{prf:proof}
-(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol and
+(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol, and
 $\bar a\in E^n$. Since $g(\bar a)=h(\bar a)$,
 $g(f^M(\bar a))=f^N(g(\bar a))=f^N(h(\bar a))=h(f^M(\bar a))$, so $f^M(\bar a)\in E$. If
 $A\subseteq E$, then $\langle A\rangle\subseteq E$ by
@@ -311,14 +312,13 @@ By (2), applied twice, $h$ restricts to an embedding $S\to h(S)$, which is surje
 :::{prf:theorem} Generated substructures
 :label: thm-generated-substructure-cardinality
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $A\subseteq M$. Let $F$ be
+Let $L$ be a first-order language, $M$ an $L$-structure, and $A\subseteq M$. Let $F$ be
 the set of function symbols of $L$. The substructure generated by $A$ satisfies
 $$
 |\langle A\rangle|\leq\max(|A|,|F|,\aleph_0)\leq\max(|A|,|L|,\aleph_0).
 $$
 In particular $\langle A\rangle$ is countable if $A$ is countable and $L$ has only
-countably many function symbols. See Theorem 1.2.3 of {cite}`Hodges1993` and
-Corollary 1.2.7 of {cite}`TentZiegler2012`.
+countably many function symbols.
 :::
 
 :::{prf:proof}
@@ -356,7 +356,7 @@ of itself. A substructure $S$ of $M$ is finitely generated as a substructure of 
 only if it is finitely generated as a structure: the sets $A$ in question are subsets of
 $S$, and the substructures of $S$ are the substructures of $M$ contained in $S$, so $A$
 generates the same substructure in $S$ and in $M$. The same holds for countably
-generated substructures. See Section 1.2 of {cite}`Hodges1993`.
+generated substructures.
 :::
 
 :::{prf:proposition} Finite generation
@@ -419,6 +419,9 @@ the set of finite sequences is a countable union of the countable sets $M^n$
 ({prf:ref}`prop-countable-sets`).
 :::
 
+(sec-structure-expansions-quotients)=
+## Expansions and quotients
+
 :::{prf:definition} Language maps, reducts, expansions, parameters
 :label: def-language-expansion
 
@@ -434,9 +437,17 @@ Let $\varphi\colon L\to L'$ be a language map and $M'$ an $L'$-structure. The
 set and with $f^M=\varphi(f)^{M'}$ and $R^M=\varphi(R)^{M'}$ for all symbols $f$ and $R$
 of $L$. If $L\subseteq L'$, it is written $M'|L$. An *expansion* of an $L$-structure
 $M$ along $\varphi$ is an $L'$-structure whose reduct along $\varphi$ is $M$. A map that
-is a homomorphism, an embedding or an isomorphism of $L'$-structures is one of their
+is a homomorphism, an embedding, or an isomorphism of $L'$-structures is one of their
 reducts, since every symbol of $L$ is interpreted in the reduct by the interpretation of
 a symbol of $L'$.
+
+If $\psi\colon L'\to L''$ is a second language map, the *composite*
+$\psi\circ\varphi\colon L\to L''$, which sends every symbol $s$ of $L$ to
+$\psi(\varphi(s))$, is a language map. The reduct of an $L''$-structure along
+$\psi\circ\varphi$ is the reduct along $\varphi$ of its reduct along $\psi$. An
+*equivalence* of $L$ and $L'$ is a language map $L\to L'$ that is bijective on the
+function symbols and on the relation symbols. Its inverse is then a language map
+$L'\to L$.
 
 The *sum* $L\sqcup L'$ is the language whose symbols are those of the disjoint union
 of the two languages, with their arities. The two inclusions are injective language maps.
@@ -450,16 +461,14 @@ map $g\colon A\to M$ determines the expansion $(M,g)$ of $M$ to an $L(A)$-struct
 which the constant $a$ is interpreted by $g(a)$, and every expansion of $M$ to $L(A)$ is
 of this form. If $A\subseteq M$ and $g$ is the inclusion, this expansion is written $M_A$:
 in $M_A$ every constant $a\in A$ denotes the element $a$. The elements of $A$ are then
-called *parameters*.
-
-See Sections 1.2 and 1.4 of {cite}`Hodges1993` and, for sublanguages and parameters,
-(Section 1.1 of {cite}`TentZiegler2012`).
+called *parameters*. A language map $\varphi\colon L\to L'$ extends to the language
+map $L(A)\to L'(A)$ that sends every constant $a\in A$ to itself.
 :::
 
 :::{prf:proposition} Expansions and parameters
 :label: prop-language-expansion-basic
 
-Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map and $M$
+Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map, and $M$
 an $L$-structure.
 
 1. If $\varphi$ is injective and $M$ is nonempty, then $M$ has an expansion along
@@ -470,7 +479,7 @@ an $L$-structure.
 1. Let $A\subseteq M$. The substructures of $M_A$ are the substructures of $M$ that
    contain $A$. For every $B\subseteq M$, the substructure of $M_A$ generated by $B$ is the
    substructure $\langle A\cup B\rangle$ of $M$ generated by $A\cup B$.
-1. Let $A\subseteq M$, let $N$ be an $L$-structure and $h\colon M\to N$ an embedding of
+1. Let $A\subseteq M$, let $N$ be an $L$-structure, and $h\colon M\to N$ an embedding of
    $L$-structures. The map $h$ is an embedding of $L(A)$-structures from $M_A$ to
    $(N,h|_A)$.
 :::
@@ -503,10 +512,10 @@ new relation symbols.
 :::{prf:definition} Congruence, quotient structure
 :label: def-structure-congruence
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ an equivalence relation
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ an equivalence relation
 on $M$. For $\bar a,\bar b\in M^n$ write $\bar a\sim\bar b$ if $a_i\sim b_i$ for
 $1\leq i\leq n$. The relation $\sim$ is a *congruence* of $M$ if for every
-$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$ and all $\bar a,\bar b\in M^n$
+$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$, and all $\bar a,\bar b\in M^n$
 with $\bar a\sim\bar b$,
 $$
 f^M(\bar a)\sim f^M(\bar b)\qquad\text{and}\qquad
@@ -526,7 +535,7 @@ which do not depend on the choice of the representatives
 :::{prf:proposition} Quotient structures
 :label: prop-quotient-structure
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ a congruence of $M$.
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ a congruence of $M$.
 The interpretations of the symbols of $L$ in the quotient structure $M/{\sim}$ are well
 defined. The quotient map $\pi\colon M\to M/{\sim}$, $\pi(a)=[a]$, is a surjective
 homomorphism, and $R^{M/{\sim}}(\pi(\bar a))$ holds if and only if $R^M(\bar a)$ holds,
@@ -543,12 +552,42 @@ is equivalent to $R^M(\bar a)$. The map $\pi$ is surjective by the definition of
 quotient set.
 :::
 
+% history
+
+Hodges, on whose historical notes this account rests, dates the study of structures from
+Schröder, after a long prehistory (p. 21 of {cite}`Hodges1993`). The third volume of Schröder's
+lectures on the algebra of logic, of 1895, is devoted to relations on a domain of elements
+{cite:p}`Schroeder1895`. For sets with operations Birkhoff gave a general definition in 1935
+{cite:p}`Birkhoff1935`. An abstract algebra is there a set with a class of operations, which may
+take infinitely many arguments and need not be defined everywhere. The paper shows that the
+subalgebras of an algebra form a lattice, and that, when the operations have finitely many
+arguments, the congruences form a sublattice of the lattice of all equivalence relations on the
+algebra (Theorems 2 and 24 of {cite}`Birkhoff1935`). {prf:ref}`def-structure-congruence` extends
+these congruences to languages with relation symbols.
+
+Languages with an arbitrary set of symbols occur in a paper of Mal'cev of 1936, which treats
+systems of first-order sentences of any cardinality {cite:p}`Malcev1936`. Constants that name
+the elements of a structure became a standard tool through the work of Robinson on the
+metamathematics of algebra, which began with a thesis of 1949, published in 1951
+{cite:p}`RobinsonA1951`; for this use of constants see p. 22 of {cite}`Hodges1993`. In 1957
+Tarski and Vaught worked with relational systems, which consist of a nonempty set and a sequence
+of relations of finite rank on it. Operations and distinguished elements are treated as
+relations, and the subsystems are the substructures (Section 1 of {cite}`TarskiVaught1957`).
+
+The text follows the first chapter of the book of Hodges {cite:p}`Hodges1993`, where structures
+may be empty, as here. There a language is called a signature, the constants are listed
+separately, and $|L|$ is the maximum of $\aleph_0$ and the number of symbols. Marker
+{cite:p}`Marker2002` and Tent and Ziegler {cite:p}`TentZiegler2012` require structures to be
+nonempty, and none of the three books admits relation symbols of arity $0$. The behaviour of
+substructures under homomorphisms and the bound for generated substructures are also in the
+first chapter of Tent and Ziegler (Lemma 1.1.7 and Corollary 1.2.7 of {cite}`TentZiegler2012`).
+
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Basic.lean` and
-`Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson, Jesse Michael Han
-and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
+The statements on this page are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Basic.lean` and `Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson,
+Jesse Michael Han, and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
 Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
-`Mathlib/ModelTheory/FinitelyGenerated.lean` and
-`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson).
+`Mathlib/ModelTheory/FinitelyGenerated.lean`, and `Mathlib/ModelTheory/Quotients.lean` (by Aaron
+Anderson). As the reference for `Basic.lean` Mathlib names the work of Han and van Doorn, who
+set up languages and structures in this way (Section 2 of {cite}`HanVanDoorn2019`).

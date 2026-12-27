@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="280" viewBox="0 0 680 280" role="img" aria-label="A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10 and 100">
-<title>A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10 and 100</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="280" viewBox="0 0 680 280" role="img" aria-label="A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10, and 100">
+<title>A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10, and 100</title>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker></defs>
 <g font-family="'STIX Two Text','Times New Roman',Times,serif" font-size="17" fill="#25303b">
 <path d="M50,138 A90,90 0 0 0 230,138 A90,25.200000000000003 0 0 1 50,138 z" fill="#dbe6f7" stroke="#2f63b8" stroke-width="0"/>

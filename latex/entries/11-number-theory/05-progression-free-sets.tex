@@ -1,0 +1,147 @@
+\section{Sets without three-term arithmetic progressions}\label{sec:progression-free-sets}
+
+A set of integers is progression-free if it contains no three numbers $a$, $a+d$, $a+2d$ with $d\neq0$. The largest size of a
+progression-free subset of $\{0,1,\dots,n-1\}$ is denoted by $r_3(n)$. This page gives the elementary properties of these sets and of
+these numbers, for commutative monoids in place of the integers. They are used to pass between integers, residue classes, and lattice points. The
+growth of $r_3(n)$ is treated on Pages~\ref{sec:corners-and-roth-theorem} and~\ref{sec:behrend-construction}.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:progression-free}: progression-free sets.
+\item Proposition~\ref{prop:progression-free}: subsets, products, and translates.
+\item Proposition~\ref{prop:progression-free-freiman}: progression-free sets and Freiman homomorphisms.
+\item Definition~\ref{def:roth-number}: Roth numbers.
+\item Proposition~\ref{prop:roth-number}: their basic properties.
+\item Proposition~\ref{prop:roth-number-integers}: the Roth numbers of intervals of integers.
+\item Proposition~\ref{prop:roth-number-residue-classes}: intervals of residue classes.
+\end{itemize}
+
+All monoids on this page are commutative and written additively. Freiman homomorphisms are defined in
+Definition~\ref{def:freiman-homomorphism}. The number of elements of a finite set $A$ is denoted by $|A|$.
+
+\begin{definition}[Progression-free set]\label{def:progression-free}
+\origin{\cite[Section~2.4]{Zhao2023} and \cite[first paragraph]{SalemSpencer1942} for sets of integers}
+A subset $A$ of a commutative monoid is \emph{progression-free} if $a=b=c$ for all $a,b,c\in A$ with $a+c=2b$.
+\end{definition}
+
+In an abelian group, $a+c=2b$ means that $b=a+d$ and $c=a+2d$ for $d=b-a$. So a set of integers is progression-free if and only if it
+contains no arithmetic progression $a,a+d,a+2d$ with $d\neq0$. The elements $a$ and $c$ may be equal in the definition. This plays a role only if the
+group has elements of order $2$. For example, in the group $(\mathbb{Z}/2\mathbb{Z})^n$ we have $a+a=2b$ for all $a$ and $b$, so a
+progression-free set has at most one element.
+
+\begin{proposition}[Subsets, products, and translates]\label{prop:progression-free}
+\uses{def:progression-free}
+\begin{enumerate}
+\item Every subset of a progression-free set is progression-free. Sets with at most one element are progression-free.
+\item Let $A_i$ be a progression-free subset of a commutative monoid $M_i$ for every element $i$ of a set $I$. Then
+  $\prod_{i\in I}A_i$ is a progression-free subset of $\prod_{i\in I}M_i$.
+\item Let $c$ be an element of a cancellative commutative monoid $M$. A subset $A$ of $M$ is progression-free if and only if $A+c$ is
+  progression-free.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) This holds by definition. (2) An equation $a+c=2b$ in the product holds in every coordinate. (3) The equations
+$(a+c)+(a'+c)=2(b+c)$ and $a+a'=2b$ are equivalent, because $M$ is cancellative, and so are the equations $a+c=b+c$ and $a=b$.
+\end{proof}
+
+\begin{proposition}[Progression-free sets and Freiman homomorphisms]\label{prop:progression-free-freiman}
+\uses{def:progression-free, def:freiman-homomorphism}
+Let $A$ and $B$ be subsets of commutative monoids.
+\begin{enumerate}
+\item If there is an injective Freiman homomorphism $A\to B$ of order $2$ and $B$ is progression-free, then $A$ is progression-free.
+\item If there is a Freiman isomorphism $A\to B$ of order $2$, then $A$ is progression-free if and only if $B$ is progression-free.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:freiman-homomorphism}
+(1) Let $f$ be the homomorphism and let $a,b,c\in A$ with $a+c=b+b$. Then $f(a)+f(c)=f(b)+f(b)$. So
+$f(a)=f(b)=f(c)$, because $B$ is progression-free, and $a=b=c$. (2) We apply (1) to the isomorphism and to its inverse, which is a Freiman
+isomorphism by Proposition~\ref{prop:freiman-homomorphism}(1).
+\end{proof}
+
+\begin{definition}[Roth number]\label{def:roth-number}
+\uses{def:progression-free}
+\origin{\cite[Proposition~2.4.4]{Zhao2023} and \cite[p.~261]{ErdosTuran1936} for sets of integers}
+Let $A$ be a finite subset of a commutative monoid. The \emph{Roth number} $r_3(A)$ of $A$ is the largest number of elements of a
+progression-free subset of $A$. For a natural number $n$, the Roth number of the set $\{0,1,\dots,n-1\}$ of natural numbers is denoted by
+$r_3(n)$.
+\end{definition}
+
+\begin{proposition}[Properties of Roth numbers]\label{prop:roth-number}
+\uses{def:roth-number, def:progression-free, def:freiman-homomorphism}
+Let $A$ and $B$ be finite subsets of commutative monoids.
+\begin{enumerate}
+\item We have $r_3(A)\leq|A|$, and equality holds if and only if $A$ is progression-free.
+\item If $A$ and $B$ are subsets of the same monoid, then $r_3(A\cup B)\leq r_3(A)+r_3(B)$, and $r_3(A)\leq r_3(B)$ if $A\subseteq B$.
+\item We have $r_3(A)\,r_3(B)\leq r_3(A\times B)$.
+\item If there is a bijective Freiman homomorphism $A\to B$ of order $2$, then $r_3(B)\leq r_3(A)$. If there is a Freiman isomorphism $A\to B$ of
+  order $2$, then $r_3(A)=r_3(B)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:progression-free, prop:progression-free-freiman, prop:freiman-homomorphism}
+(1) and the second assertion of (2) hold by definition.
+
+(2) Let $C$ be a progression-free subset of $A\cup B$ with $r_3(A\cup B)$ elements. The sets $C\cap A$ and $C\cap B$ are progression-free by
+Proposition~\ref{prop:progression-free}(1). So $|C|\leq|C\cap A|+|C\cap B|\leq r_3(A)+r_3(B)$.
+
+(3) If $C\subseteq A$ and $D\subseteq B$ are progression-free, then $C\times D$ is progression-free by
+Proposition~\ref{prop:progression-free}(2).
+
+(4) Let $f$ be the homomorphism, let $D$ be a progression-free subset of $B$ with $r_3(B)$ elements, and let $C=f^{-1}(D)$. The restriction
+$C\to D$ of $f$ is a bijective Freiman homomorphism of order $2$. So $C$ is progression-free by
+Proposition~\ref{prop:progression-free-freiman}(1), and $r_3(A)\geq|C|=|D|$. If $f$ is an isomorphism, we can apply this to its inverse too.
+\end{proof}
+
+\begin{proposition}[Roth numbers of intervals]\label{prop:roth-number-integers}
+\uses{def:roth-number}
+\origin{\cite[p.~261]{ErdosTuran1936} for the third assertion}
+Let $m$ and $n$ be natural numbers.
+\begin{enumerate}
+\item We have $r_3(n)\leq n$, and $r_3(m)\leq r_3(n)$ if $m\leq n$.
+\item Every set of $n$ consecutive natural numbers has the Roth number $r_3(n)$.
+\item We have $r_3(m+n)\leq r_3(m)+r_3(n)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:roth-number, prop:progression-free}
+(1) This follows from Proposition~\ref{prop:roth-number}. (2) The set is a translate of $\{0,1,\dots,n-1\}$ in the monoid of the natural numbers. By
+Proposition~\ref{prop:progression-free}(3) the progression-free subsets of the two sets correspond to each other. (3) The set
+$\{0,1,\dots,m+n-1\}$ is the union of $\{0,1,\dots,m-1\}$ and of a set of $n$ consecutive natural numbers. So this follows from (2) and from
+Proposition~\ref{prop:roth-number}(2).
+\end{proof}
+
+\begin{proposition}[Intervals of residue classes]\label{prop:roth-number-residue-classes}
+\uses{def:roth-number}
+Let $k<n$ be natural numbers, and let $\bar A$ be the set of the residue classes of $0,1,\dots,k-1$ modulo $n$. Then
+$r_3(\bar A)\leq r_3(k)$. If $2k<n$, then $r_3(\bar A)=r_3(k)$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:roth-number, def:freiman-homomorphism, prop:freiman-homomorphism, prop:freiman-no-wraparound}
+The map that sends an integer to its residue class gives a bijection from $\{0,1,\dots,k-1\}$ to $\bar A$, because $k<n$. It is a Freiman
+homomorphism of every order by Proposition~\ref{prop:freiman-homomorphism}(4). If $2k<n$, it is a Freiman isomorphism of order $2$ by
+Proposition~\ref{prop:freiman-no-wraparound}. So both assertions follow from Proposition~\ref{prop:roth-number}(4).
+\end{proof}
+
+\history
+
+Erdős and Turán asked in 1936 how large a set of integers without three terms in arithmetic progression can be. For the largest number $r(n)$ of elements
+of such a subset of $\{1,\dots,n\}$ they noted the inequality of Proposition~\ref{prop:roth-number-integers}(3) and proved that
+$r(2n)\leq n$ for $n\geq8$. They considered it probable that $r(n)=o(n)$, and they report a conjecture of Szekeres, which says that
+$r\bigl(\frac{3^k+1}{2}\bigr)=2^k$ \cite{ErdosTuran1936}. The conjecture of Szekeres is false. This follows from a theorem of Salem and Spencer of 1942, by which $r(n)$ grows faster than
+$n^\alpha$ for every $\alpha<1$. They called these sets progression-free \cite{SalemSpencer1942}. That $r(n)=o(n)$ is Roth's theorem of 1953, which is treated on Page~\ref{sec:corners-and-roth-theorem} and
+gave its name to the Roth numbers in Mathlib.
+
+The definition for commutative monoids, with the condition $a+c=2b$, is the one of Mathlib. For sets of integers it is the usual one
+\cite[Section~2.4]{Zhao2023}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib by Yaël Dillies and Bhavik Mehta, in the file
+\texttt{Mathlib/Combinatorics/Additive/AP/Three/Defs.lean}, for multiplicative and additive notation. The multiplicative sets are called sets without geometric
+progressions of length three there.

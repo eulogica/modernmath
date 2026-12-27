@@ -2,13 +2,13 @@
 
 The addition and the multiplication of infinite cardinals are simple: an infinite set
 $X$ is equinumerous with $X\times X$, and so the sum and the product of two cardinals,
-one of which is infinite, are the greater of the two. This entry enumerates the
+one of which is infinite, are the greater of the two. This page enumerates the
 infinite cardinals by the ordinals, as $\aleph_0<\aleph_1<\aleph_2<\cdots$
 (Definition~\ref{def:aleph-numbers} and Proposition~\ref{prop:aleph-numbers}), proves
-the theorem on $X\times X$ (Theorem~\ref{thm:infinite-cardinal-square}) and deduces the
-rules for sums, products and unions (Theorem~\ref{thm:cardinal-absorption}), for
+the theorem on $X\times X$ (Theorem~\ref{thm:infinite-cardinal-square}), and deduces the
+rules for sums, products, and unions (Theorem~\ref{thm:cardinal-absorption}), for
 cancellation (Proposition~\ref{prop:cardinal-cancellation}), for the complements of
-small sets (Proposition~\ref{prop:small-subsets}) and for divisibility
+small sets (Proposition~\ref{prop:small-subsets}), and for divisibility
 (Proposition~\ref{prop:cardinal-divisibility}). It then computes the number of finite
 sequences and finite subsets of a set (Theorem~\ref{thm:finite-sequences-cardinality})
 and the cardinalities of free algebraic structures
@@ -21,27 +21,30 @@ Remark~\ref{rem:continuum-hypothesis}). Iterated powers of two give the beth num
 (Definition~\ref{def:beth-numbers} and Proposition~\ref{prop:beth-numbers}). The last
 three results bound the cardinality of a set with a countable cover
 (Proposition~\ref{prop:countable-cover-cardinality}), of a direct limit
-(Proposition~\ref{prop:direct-limit-cardinality}) and of the ordinals given by the
+(Proposition~\ref{prop:direct-limit-cardinality}), and of the ordinals given by the
 operations of ordinal arithmetic
 (Proposition~\ref{prop:ordinal-operations-cardinality}).
 
 A cardinal is an ordinal that is not equinumerous with a smaller one, and $|X|$ is the
 cardinality of the set $X$ (Definition~\ref{def:cardinality}). The letters
-$\kappa,\lambda,\mu,\nu$ stand for cardinals. Sums, products and powers of cardinals
+$\kappa,\lambda,\mu,\nu$ stand for cardinals. Sums, products, and powers of cardinals
 are those of Definition~\ref{def:cardinal-operations}; only
 Proposition~\ref{prop:ordinal-operations-cardinality} speaks of the operations of
 ordinal arithmetic. For sets $X$ and $Y$, $\mathcal{P}(X)$ is the set of all subsets
 of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$. The proofs use
 freely the laws and the monotonicity of the operations
 (Proposition~\ref{prop:cardinal-operations-laws}) and the computation of the
-cardinalities of unions, products and sets of functions
+cardinalities of unions, products, and sets of functions
 (Proposition~\ref{prop:cardinality-set-operations}), and that $|X|\leq|Y|$ if there is
 an injective function $X\to Y$ or a surjective function $Y\to X$
 (Proposition~\ref{prop:cardinality-basic}).
 
+\subsection{Aleph numbers, sums, and products}\label{sec:aleph-numbers}
+
 \begin{definition}[Aleph numbers]\label{def:aleph-numbers}
 \uses{def:cardinality, def:successor-cardinal, thm:cardinal-comparability,
   thm:transfinite-induction}
+\source{\cite[p.~30]{Jech2003}}
 For every ordinal $\alpha$ the infinite cardinal $\aleph_\alpha$ is defined by
 recursion:
 \[
@@ -51,7 +54,7 @@ recursion:
 where $\kappa^{+}$ is the least cardinal greater than $\kappa$; the supremum of a set
 of cardinals is a cardinal by Theorem~\ref{thm:cardinal-comparability}(3). The ordinal
 $\aleph_\alpha$ is also written $\omega_\alpha$, in particular where it is used as an
-ordinal \cite[p.~30]{Jech2003}.
+ordinal.
 \end{definition}
 
 \begin{proposition}\label{prop:aleph-numbers}
@@ -106,8 +109,8 @@ if and only if $|X|<\aleph_1$. For an ordinal $\beta$ use (4).
 
 \begin{theorem}\label{thm:infinite-cardinal-square}
 \uses{def:cardinal-operations}
-$\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$
-\cite[Theorem~3.5]{Jech2003}. In other words, every infinite set $X$ is equinumerous
+\source{\cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}; \cite[Theorem~3.5]{Jech2003}}
+$\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$. In other words, every infinite set $X$ is equinumerous
 with $X\times X$.
 \end{theorem}
 
@@ -149,6 +152,7 @@ The second assertion follows, since $|X\times X|=|X|\cdot|X|$.
 
 \begin{theorem}\label{thm:cardinal-absorption}
 \uses{def:cardinal-operations}
+\source{\cite[(3.14)]{Jech2003}; \cite[Lemma~5.8]{Jech2003}}
 Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
 \begin{enumerate}
 \item If $\kappa$ or $\lambda$ is infinite, then $\kappa+\lambda=\max(\kappa,\lambda)$,
@@ -163,7 +167,6 @@ Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
   $|I|\leq\sup_{i\in I}\kappa_i$, then
   $\sum_{i\in I}\kappa_i=\sup_{i\in I}\kappa_i$.
 \end{enumerate}
-Part (1) is \cite[(3.14)]{Jech2003}, and (4) is noted after \cite[Lemma~5.8]{Jech2003}.
 \end{theorem}
 
 \begin{proof}
@@ -203,7 +206,7 @@ Let $\kappa,\lambda,\mu,\nu$ be cardinals and $n\in\mathbb{N}$.
   $n\cdot\kappa\leq n\cdot\lambda$ if and only if $\kappa\leq\lambda$, so
   $n\cdot\kappa=n\cdot\lambda$ if and only if $\kappa=\lambda$.
 \item If $\kappa<\lambda$ and $\mu<\nu$, then $\kappa+\mu<\lambda+\nu$.
-\item If $\kappa+\lambda=\mu$, $\mu$ is infinite and $\kappa<\mu$, then $\lambda=\mu$.
+\item If $\kappa+\lambda=\mu$, $\mu$ is infinite, and $\kappa<\mu$, then $\lambda=\mu$.
 \item Let $(\kappa_i)_{i\in I}$ and $(\lambda_j)_{j\in J}$ be nonempty families of
   cardinals. Then
   \[
@@ -223,7 +226,7 @@ from Theorem~\ref{thm:cardinal-absorption}.
 
 (1) If $\kappa$ is infinite and $\lambda\leq\kappa$, then $\kappa+\lambda=\kappa$, and
 $\kappa\cdot\lambda=\kappa$ if also $\lambda\neq0$; the other cases of sufficiency are
-the laws $\kappa+0=\kappa$, $\kappa\cdot1=\kappa$ and $0\cdot\lambda=0$. Conversely, let
+the laws $\kappa+0=\kappa$, $\kappa\cdot1=\kappa$, and $0\cdot\lambda=0$. Conversely, let
 $\kappa+\lambda=\kappa$. Then $\lambda\leq\kappa$; and if $\kappa$ is finite, so is
 $\lambda$, and $\lambda=0$. Let $\kappa\cdot\lambda=\kappa\neq0$. Then $\lambda\neq0$ and
 $\lambda\leq\kappa\cdot\lambda=\kappa$; and if $\kappa$ is finite, so is $\lambda$, and
@@ -243,7 +246,7 @@ greater than $\kappa+\mu$.
 (4) We have $\lambda\leq\mu$, and $\lambda<\mu$ would give $\kappa+\lambda<\mu$.
 
 (5) Let $\sigma$ and $\tau$ be the suprema of the two families, $\rho$ the supremum of the
-sums and $\pi$ that of the products. By monotonicity $\rho\leq\sigma+\tau$ and
+sums, and $\pi$ that of the products. By monotonicity $\rho\leq\sigma+\tau$ and
 $\pi\leq\sigma\cdot\tau$. If $\sigma=\kappa_i$ and $\tau=\lambda_j$ for some $i$ and $j$,
 then $\sigma+\tau\leq\rho$ and $\sigma\cdot\tau\leq\pi$. Otherwise $\sigma$ or $\tau$ is
 not a member of its family; that one is infinite, since a nonempty set of natural numbers
@@ -262,9 +265,9 @@ $\lambda_j\leq\kappa_k\cdot\lambda_j\leq\pi$, so $\max(\sigma,\tau)\leq\pi$.
 Let $X$ and $Y$ be sets.
 \begin{enumerate}
 \item If $X$ is infinite and $|X\cap Y|<|X|$, then $|X\setminus Y|=|X|$. In particular
-  $|X\setminus A|=|X|$ if $X$ is infinite, $A\subseteq X$ and $|A|<|X|$, for example if
+  $|X\setminus A|=|X|$ if $X$ is infinite, $A\subseteq X$, and $|A|<|X|$, for example if
   $A$ is a finite subset of $X$.
-\item Let $X$ and $Y$ be equinumerous, $A\subseteq X$ and let $f\colon A\to Y$ be an
+\item Let $X$ and $Y$ be equinumerous, $A\subseteq X$, and let $f\colon A\to Y$ be an
   injective function. If $X$ is finite or $|A|<|X|$, then $f$ extends to a bijection
   $X\to Y$.
 \item Let $X$ be infinite, with a well-order isomorphic to the ordinal $|X|$. Then
@@ -346,16 +349,17 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 (4) $\kappa=\kappa\cdot\kappa$.
 \end{proof}
 
+\subsection{Finite sequences and free constructions}\label{sec:cardinality-free-constructions}
+
 \begin{theorem}\label{thm:finite-sequences-cardinality}
 \uses{def:cardinality}
+\source{\cite[Corollary~A.3.4]{TentZiegler2012}; \cite[Exercise~5.2]{Jech2003}}
 Let $X$ be a nonempty set.
 \begin{enumerate}
 \item The set $X^{<\omega}=\bigcup_{n\in\mathbb{N}}{}^{n}X$ of the finite sequences of
-  elements of $X$ has cardinality $\max(|X|,\aleph_0)$
-  \cite[Corollary~A.3.4]{TentZiegler2012}. So $|X^{<\omega}|=|X|$ if $X$ is infinite, and
+  elements of $X$ has cardinality $\max(|X|,\aleph_0)$. So $|X^{<\omega}|=|X|$ if $X$ is infinite, and
   $X^{<\omega}$ is countable if $X$ is countable.
-\item If $X$ is infinite, the set of the finite subsets of $X$ has cardinality $|X|$
-  \cite[Exercise~5.2]{Jech2003}.
+\item If $X$ is infinite, the set of the finite subsets of $X$ has cardinality $|X|$.
 \item Let $Y$ be a set with at least two elements, one of them denoted by $0$, and let
   $Y^{(X)}$ be the set of the functions $f\colon X\to Y$ such that
   $\{x\in X:f(x)\neq0\}$ is finite. If $X$ or $Y$ is infinite, then
@@ -392,7 +396,7 @@ element.
 \uses{def:cardinality}
 Let $X$ be a set. Rings have an identity element.
 \begin{enumerate}
-\item If $X\neq\emptyset$, the free monoid, the free group and the free abelian group on
+\item If $X\neq\emptyset$, the free monoid, the free group, and the free abelian group on
   $X$ have cardinality $\max(|X|,\aleph_0)$.
 \item The free ring on $X$ and the free commutative ring on $X$, that is, the polynomial
   ring $\mathbb{Z}[X]$, have cardinality $\max(|X|,\aleph_0)$.
@@ -432,7 +436,7 @@ S_{n+1}=S_n\cup\{a-b:a,b\in S_n\}\cup\{a\cdot b:a,b\in S_n\}\cup
 \{a^{-1}:a\in S_n,\ a\neq0\}.
 \]
 The union of the increasing sequence of the sets $S_n$ is closed under differences,
-products and inverses of nonzero elements and contains $S$, $0$ and $1$, so it contains
+products, and inverses of nonzero elements and contains $S$, $0$, and $1$, so it contains
 $K$; and $S_n\subseteq K$ for every $n$ by induction. So $K=\bigcup_nS_n$. By induction
 on $n$, $|S_n|\leq\mu$: this holds for $S_0$, and $S_{n+1}$ is a union of four images of
 $S_n$ or of $S_n\times S_n$. Hence $|K|\leq\mu$ by
@@ -440,13 +444,15 @@ Theorem~\ref{thm:cardinal-absorption}(3). If $S$ is infinite, then
 $|S|\leq|K|\leq\mu=|S|$.
 \end{proof}
 
+\subsection{Powers, the continuum, and beth numbers}\label{sec:cardinal-powers-continuum}
+
 \begin{proposition}[Powers with infinite base or exponent]\label{prop:infinite-cardinal-powers}
 \uses{def:cardinal-operations, def:weak-cardinal-power}
+\source{\cite[Lemma~5.6]{Jech2003}}
 Let $\kappa$ be an infinite cardinal and $\lambda$ a cardinal.
 \begin{enumerate}
 \item $\kappa^{n}=\kappa$ for every integer $n\geq1$, and $\kappa^{<\aleph_0}=\kappa$.
-\item If $2\leq\lambda\leq\kappa$, then $\lambda^{\kappa}=2^{\kappa}$
-  \cite[Lemma~5.6]{Jech2003}. In particular $\kappa^{\kappa}=2^{\kappa}$.
+\item If $2\leq\lambda\leq\kappa$, then $\lambda^{\kappa}=2^{\kappa}$. In particular $\kappa^{\kappa}=2^{\kappa}$.
 \item If $I$ is an infinite set and $(\kappa_i)_{i\in I}$ is a family of cardinals with
   $2\leq\kappa_i\leq|I|$ for every $i\in I$, then $\prod_{i\in I}\kappa_i=2^{|I|}$.
 \item For every set $X$ the set of the subsets $A\subseteq X$ with $|A|\leq\lambda$ has
@@ -514,13 +520,14 @@ $h(1,x)=f(x)$.
 
 \begin{theorem}[Cardinality of the continuum]\label{thm:continuum-cardinality}
 \uses{def:cardinal-operations, def:aleph-numbers}
+\source{\cite[(4.1), p.~37]{Jech2003}; \cite[Theorem~4.1]{Jech2003}}
 Put $\mathfrak{c}=2^{\aleph_0}$.
 \begin{enumerate}
-\item The sets $\mathbb{R}$, $\mathbb{C}$ and $\mathcal{P}(\mathbb{N})$, and every
+\item The sets $\mathbb{R}$, $\mathbb{C}$, and $\mathcal{P}(\mathbb{N})$, and every
   interval of $\mathbb{R}$ with more than one point, bounded or not, have cardinality
-  $\mathfrak{c}$ \cite[(4.1), p.~37]{Jech2003}.
+  $\mathfrak{c}$.
 \item $\aleph_0<\mathfrak{c}$, so $\aleph_1\leq\mathfrak{c}$. In particular $\mathbb{R}$
-  is uncountable \cite[Theorem~4.1]{Jech2003}.
+  is uncountable.
 \item $\mathfrak{c}+\mathfrak{c}=\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}$, and
   $\lambda^{\aleph_0}=\mathfrak{c}$ for every cardinal $\lambda$ with
   $2\leq\lambda\leq\mathfrak{c}$. In particular
@@ -567,12 +574,12 @@ most $|\mathbb{R}|=\mathfrak{c}$.
 
 \begin{definition}[Beth numbers]\label{def:beth-numbers}
 \uses{def:cardinal-operations, thm:cardinal-comparability, thm:transfinite-induction}
+\source{\cite[p.~55]{Jech2003}}
 For every ordinal $\alpha$ the infinite cardinal $\beth_\alpha$ is defined by recursion:
 \[
 \beth_0=\aleph_0,\qquad \beth_{\alpha+1}=2^{\beth_\alpha},\qquad
-\beth_\lambda=\sup\{\beth_\alpha:\alpha<\lambda\}\ \text{ for a limit ordinal }\lambda
+\beth_\lambda=\sup\{\beth_\alpha:\alpha<\lambda\}\ \text{ for a limit ordinal }\lambda.
 \]
-\cite[p.~55]{Jech2003}.
 \end{definition}
 
 \begin{proposition}\label{prop:beth-numbers}
@@ -621,23 +628,24 @@ $\kappa\leq\beth_\kappa<\beth_\alpha$.
 
 \begin{remark}\label{rem:continuum-hypothesis}
 \uses{thm:continuum-cardinality, prop:beth-numbers, def:aleph-numbers, def:beth-numbers}
+\source{\cite[p.~37]{Jech2003}; \cite[p.~55]{Jech2003}}
 By Theorem~\ref{thm:continuum-cardinality} and Proposition~\ref{prop:aleph-numbers}(2) the
 cardinality of $\mathbb{R}$ is $\aleph_\alpha$ for some $\alpha\geq1$. The
-\emph{continuum hypothesis} is the statement $2^{\aleph_0}=\aleph_1$
-\cite[p.~37]{Jech2003}, and the \emph{generalised continuum hypothesis} is the statement
+\emph{continuum hypothesis} is the statement $2^{\aleph_0}=\aleph_1$, and the \emph{generalised continuum hypothesis} is the statement
 that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$; it is independent of
-the axioms of set theory ZFC \cite[p.~55]{Jech2003}. The generalised continuum hypothesis
-holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$, as is noted in
-\cite[p.~55]{Jech2003}. Indeed, if it holds,
+the axioms of set theory ZFC. The generalised continuum hypothesis
+holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$. Indeed, if it holds,
 the two functions satisfy the same recursion; and if $\beth_\alpha=\aleph_\alpha$ for every
 $\alpha$, then $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
 \end{remark}
+
+\subsection{Covers, direct limits, and ordinal operations}\label{sec:cardinality-covers-limits}
 
 \begin{proposition}\label{prop:countable-cover-cardinality}
 \uses{def:cardinality}
 Let $I$ be a countable set and $\mathcal{F}$ a nonempty set of nonempty subsets of $I$
 such that for all $B,C\in\mathcal{F}$ there is $D\in\mathcal{F}$ with
-$D\subseteq B\cap C$. Let $X$ be a set, $(A_i)_{i\in I}$ a family of sets and $\kappa$ a
+$D\subseteq B\cap C$. Let $X$ be a set, $(A_i)_{i\in I}$ a family of sets, and $\kappa$ a
 cardinal. Suppose that $|A_i|\leq\kappa$ for every $i\in I$, and that for every $x\in X$
 there is $B\in\mathcal{F}$ with $x\in A_i$ for all $i\in B$. Then $|X|\leq\kappa$. If
 moreover $A_i\subseteq X$ and $|A_i|=\kappa$ for every $i\in I$, then $|X|=\kappa$.
@@ -677,7 +685,7 @@ the function that sends $x$ to the class of $(i,x)$.
   $|X_i|\leq\mu$ for every $i\in I$, then $|X|\leq\mu$.
 \item If every $f_i$ is injective and $|I|\leq\sup_{i\in I}|X_i|$, then
   $|X|=\sup_{i\in I}|X_i|$. In particular, if $I\neq\emptyset$, every $f_i$ is injective,
-  $|X_i|=\kappa$ for every $i\in I$ and $|I|\leq\kappa$, then $|X|=\kappa$.
+  $|X_i|=\kappa$ for every $i\in I$, and $|I|\leq\kappa$, then $|X|=\kappa$.
 \end{enumerate}
 \end{proposition}
 
@@ -698,7 +706,7 @@ $|X|\leq|X_m|\leq\sigma$.
 \begin{proposition}\label{prop:ordinal-operations-cardinality}
 \uses{def:ordinal-arithmetic, def:cardinal-operations}
 Let $\alpha$ and $\beta$ be ordinals and let $\kappa$ be a cardinal. In this statement
-$\alpha+\beta$, $\alpha\cdot\beta$ and $\alpha^{\beta}$ are the sum, the product and the
+$\alpha+\beta$, $\alpha\cdot\beta$, and $\alpha^{\beta}$ are the sum, the product, and the
 power of ordinals, and $|\alpha|+|\beta|$ and $|\alpha|\cdot|\beta|$ are sums and products
 of cardinals.
 \begin{enumerate}
@@ -709,7 +717,7 @@ of cardinals.
   $\beta\geq1$, or $\alpha\geq2$ and $\beta\geq\omega$, then
   $|\alpha^{\beta}|=\max(|\alpha|,|\beta|)$.
 \item If $\kappa$ is infinite and $\alpha,\beta<\kappa$, then $\alpha+\beta<\kappa$,
-  $\alpha\cdot\beta<\kappa$ and $\alpha^{\beta}<\kappa$.
+  $\alpha\cdot\beta<\kappa$, and $\alpha^{\beta}<\kappa$.
 \item Let $\kappa$ be infinite and let $(f_i)_{i\in I}$ be a family of functions from
   ordinals to ordinals with $|I|\leq\kappa$ and
   $|f_i(\xi)|\leq\max(\kappa,|\xi|)$ for all $i\in I$ and all ordinals $\xi$. Then the
@@ -746,9 +754,9 @@ $\max(|\alpha|,|\beta|)\leq|\alpha^{\beta}|\leq\mu$.
 
 (4) For $\kappa=\aleph_0$ this says that the natural numbers are closed under the three
 operations, which is the case by Proposition~\ref{prop:omega-arithmetic}(1). Let
-$\kappa>\aleph_0$. Then $|\alpha|,|\beta|<\kappa$, so by (1), (3) and
+$\kappa>\aleph_0$. Then $|\alpha|,|\beta|<\kappa$, so by (1), (3), and
 Theorem~\ref{thm:cardinal-absorption}(2) the cardinalities of $\alpha+\beta$,
-$\alpha\cdot\beta$ and $\alpha^{\beta}$ are less than $\kappa$, and the ordinals are less
+$\alpha\cdot\beta$, and $\alpha^{\beta}$ are less than $\kappa$, and the ordinals are less
 than $\kappa$ by Proposition~\ref{prop:cardinality-basic}(5).
 
 (5) Put $\mu=\max(\kappa,|\alpha|)$. By induction on $n$ all the ordinals
@@ -758,17 +766,48 @@ $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 Theorem~\ref{thm:finite-sequences-cardinality}(1) if $I\neq\emptyset$. So (2) applies.
 \end{proof}
 
+\history
+
+The sequence of the infinite cardinals comes from Cantor's theory of the transfinite ordinals. In
+1883 Cantor collected the ordinals with countably many predecessors in the second number class, and
+showed that its cardinality is the next one after that of the natural numbers; the third class gives
+the following one, and so on \cite{Cantor1883}. The notation with alephs was introduced in the first
+of two articles of 1895 and 1897, which present the arithmetic of the cardinals and of the ordinals
+\cite{Cantor1895}, \cite{Cantor1897}. That $\kappa\cdot\kappa=\kappa$ holds for the cardinality of
+the real numbers is contained in Cantor's result of 1878 on the points of the line and of the plane
+\cite{Cantor1878}. The first published proof of Theorem~\ref{thm:infinite-cardinal-square} for all alephs is
+in Hessenberg's book of 1906 \cite[\S77, Theorem~LXVII, p.~108]{Hessenberg1906}; see \cite[p.~35]{Jech2003}.
+Hessenberg adds that, as Bernstein had told him, Cantor was the first to prove the theorem but had not
+published his proof \cite[p.~109]{Hessenberg1906}. Tarski proved in
+1924 that the statement for all infinite cardinals is equivalent to the axiom of choice, if a
+cardinal is not supposed to be the cardinality of a well-ordered set, and that the same is true of
+the rule $\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation
+\cite{Tarski1924}.
+
+The powers with an infinite exponent were studied in connection with the continuum problem.
+Bernstein's dissertation of 1901 contains the formula
+$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ \cite{Bernstein1905}. The continuum
+hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real numbers is either
+countable or equinumerous with the set of all real numbers. The generalised hypothesis was
+introduced by Hausdorff in 1908 \cite{Hausdorff1908}. G\"odel proved in 1938 that it is consistent
+with the other axioms of set theory \cite{Godel1938}, and Cohen proved in 1963, by the method of
+forcing, that the continuum hypothesis cannot be derived from them \cite{Cohen1963}.
+
+The text follows Chapters~3 to~5 of Jech's book \cite{Jech2003} for the alephs, the powers, and the
+beth numbers. For Theorem~\ref{thm:finite-sequences-cardinality} see also
+\cite[Corollary~A.3.4]{TentZiegler2012}.
+
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in files of the directory
+The statements on this page are formalised in Mathlib, in files of the directory
 \texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Aleph.lean} (by Johannes Hölzl,
-Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
-\texttt{Arithmetic.lean} (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),
+Mario Carneiro, Floris van Doorn, and Violeta Hernández Palacios),
+\texttt{Arithmetic.lean} (by Johannes Hölzl, Mario Carneiro, and Floris van Doorn),
 \texttt{Ordinal.lean} (by Violeta Hernández Palacios), \texttt{Continuum.lean} (by Yury
 Kudryashov), \texttt{CountableCover.lean} (by Sébastien Gouëzel),
 \texttt{DirectLimit.lean} (by Zikang Yu), \texttt{Divisibility.lean} (by Eric
 Rodriguez), \texttt{Finsupp.lean} (by Violeta Hernández Palacios and Junyan Xu),
-\texttt{Free.lean} (by Eric Wieser and Daniel Weber) and \texttt{Subfield.lean} (by
+\texttt{Free.lean} (by Eric Wieser and Daniel Weber), and \texttt{Subfield.lean} (by
 Junyan Xu). The cardinality of the real and of the complex numbers is in
 \texttt{Mathlib/Analysis/Real/Cardinality.lean} (by Floris van Doorn) and
 \texttt{Mathlib/Analysis/Complex/Cardinality.lean} (by Violeta Hernández Palacios).

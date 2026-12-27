@@ -166,11 +166,11 @@ def generated():
             "title": entry_title(stem),
             "contributors": [{"name": "LogicArtificialis", "role": "editor"}],
             "id": f"{layout.SITE}/{layout.myst_slug(stem)}",
-            "type": "encyclopaedia entry",
+            "type": "encyclopaedia page",
             "location": ", ".join(dict.fromkeys(tagged(stmts[d][0]) for d in stmts)),
             "relationship": "formalizes",
-            "note": ("An entry of ModernMath, whose own Lean library this is; each statement "
-                     "of the entry cites the works it comes from."),
+            "note": ("A page of ModernMath, whose own Lean library this is; each statement "
+                     "on the page cites the works it comes from."),
             "license": layout.LICENCE,
             "author_endorsement": "n/a",
         })
@@ -215,7 +215,7 @@ def generated():
     in_proofs = sum(sorries(f.read_text(encoding="utf-8")) for f in proof_files)
     n_proved = len(main_results)
     status = {
-        "scope": (f"ModernMath's own Lean code for {len(sources)} entries of ModernMath, with "
+        "scope": (f"ModernMath's own Lean code for {len(sources)} pages of ModernMath, with "
                   f"{n_defs} definitions and {n_stmts} statements in statement files, of "
                   f"which {n_proved} are proved in proof files and checked by lake comparator "
                   f"and {n_stmts - n_proved} are stated with sorry. Other statements of "

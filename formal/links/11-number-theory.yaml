@@ -1,0 +1,2408 @@
+# Formalisations of statements of the area Number theory (11-XX)
+# (see formal/README.md).
+
+# Batch 6 of the import of combinatorics from Mathlib (issue 313).
+
+# 01 The Cauchy-Davenport theorem
+
+def:sumset:
+  - decl: [Set.mul, Finset.mul]
+    match: definition
+    note: >-
+      The product set is the multiplication of the type of the sets, or of the finite sets, with elements
+      in a type with a multiplication. It is an instance that is used after opening the scope Pointwise.
+      The additive versions are Set.add and Finset.add.
+    checked: 2026-12-23
+
+prop:sumset-size:
+  - decl: [Finset.card_mul_le, Finset.card_le_card_mul_left, Finset.card_le_card_mul_right]
+    match: general
+    note: >-
+      The operation need not be associative. The second declaration needs only the cancellation on the
+      left, and the third one only the cancellation on the right.
+    checked: 2026-12-23
+
+def:minimal-order:
+  - decl: Monoid.minOrder
+    match: definition
+    note: >-
+      The minimal order is defined for every monoid, as an element of ℕ∞.
+    checked: 2026-12-23
+
+prop:minimal-order:
+  - decl: [Monoid.le_minOrder_iff_forall_subgroup, Monoid.minOrder_le_natCard, Monoid.minOrder_eq_top, Monoid.minOrder_eq_top_iff, ZMod.minOrder, ZMod.minOrder_of_prime]
+    match: partial
+    note: >-
+      The first declaration says that the minimal order is the greatest lower bound for the numbers of
+      elements of the nontrivial finite subgroups, which is (1). For (2), the class IsMulTorsionFree says
+      that the map x ↦ xⁿ is injective for every n ≠ 0. This is equivalent to being torsion-free for
+      commutative groups, and stronger for other groups. The last two declarations are (3), for the
+      additive group ℤ/nℤ.
+    checked: 2026-12-23
+
+lem:sumset-transform:
+  - decl: [Finset.mulETransformLeft, Finset.mulETransformRight, Finset.mulETransformLeft.fst_mul_snd_subset, Finset.mulETransformRight.fst_mul_snd_subset, Finset.mulETransformLeft.card, Finset.mulETransformRight.card]
+    match: same
+    note: >-
+      The two pairs of sets are the values of mulETransformLeft e and mulETransformRight e for e = g.
+    checked: 2026-12-23
+
+thm:cauchy-davenport-groups:
+  - decl: cauchy_davenport_minOrder_mul
+    match: same
+    note: >-
+      The inequality holds in ℕ∞, in which the minimal order may be ∞.
+    checked: 2026-12-23
+
+thm:cauchy-davenport:
+  - decl: ZMod.cauchy_davenport
+    match: same
+    note: >-
+      The subtraction is the one of natural numbers. This makes no difference, because the sets are
+      nonempty.
+    checked: 2026-12-23
+
+cor:cauchy-davenport-torsion-free:
+  - decl: [cauchy_davenport_of_isMulTorsionFree, cauchy_davenport_minOrder_mul]
+    match: same
+    note: >-
+      The class IsMulTorsionFree of the first declaration says that the map x ↦ xⁿ is injective for every
+      n ≠ 0, which is stronger than being torsion-free if the group is not commutative. The second
+      declaration covers all torsion-free groups, because their minimal order is ∞ by definition.
+    checked: 2026-12-23
+
+prop:cauchy-davenport-ordered:
+  - decl: cauchy_davenport_mul_of_linearOrder_isCancelMul
+    match: general
+    note: >-
+      The operation need not be associative.
+    checked: 2026-12-23
+
+# 02 The Erdős-Ginzburg-Ziv theorem
+
+lem:erdos-ginzburg-ziv-prime:
+  - decl: [ZMod.erdos_ginzburg_ziv, ZMod.erdos_ginzburg_ziv_multiset]
+    match: general
+    note: >-
+      The theorem is stated for every natural number n in place of a prime number, and for at least 2n - 1
+      elements. The first declaration is for families that are indexed by a finite set, and the second one
+      is for multisets.
+    checked: 2026-12-23
+
+thm:erdos-ginzburg-ziv:
+  - decl: [Int.erdos_ginzburg_ziv, Int.erdos_ginzburg_ziv_multiset, ZMod.erdos_ginzburg_ziv]
+    match: same
+    note: >-
+      The theorem is stated for at least 2n - 1 integers. The first declaration is for families that are
+      indexed by a finite set, and the second one is for multisets. The last one is the version for
+      residue classes.
+    checked: 2026-12-23
+
+# 03 Schnirelmann density
+
+def:schnirelmann-density:
+  - decl: schnirelmannDensity
+    match: definition
+    note: >-
+      The infimum is taken over the subtype of the positive integers. The set needs an instance of
+      decidability.
+    checked: 2026-12-23
+
+prop:schnirelmann-density:
+  - decl: [schnirelmannDensity_nonneg, schnirelmannDensity_le_one, schnirelmannDensity_mul_le_card_filter, schnirelmannDensity_le_of_subset, schnirelmannDensity_congr', schnirelmannDensity_le_of_notMem, schnirelmannDensity_eq_zero_of_one_notMem, schnirelmannDensity_eq_one_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), the next two are (3), and the last one
+      is (4). The bound in (3) is stated for every natural number k, with k⁻¹ = 0 for k = 0.
+    checked: 2026-12-23
+
+prop:schnirelmann-density-examples:
+  - decl: [schnirelmannDensity_finite, schnirelmannDensity_setOfPred_even, schnirelmannDensity_setOfPred_prime, schnirelmannDensity_setOfPred_modeq_one, schnirelmannDensity_setOfPred_Odd]
+    match: same
+    note: >-
+      The fourth declaration also holds for m = 0, when the set is {1} and m⁻¹ = 0.
+    checked: 2026-12-23
+
+thm:schnirelmann-density-sum-one:
+  - decl: add_eq_univ_of_one_le_schirelmannDensity_add_schnirelmannDensity
+    match: same
+    note: >-
+      The sumset is the addition of the type Set ℕ.
+    checked: 2026-12-23
+
+# 04 Freiman homomorphisms
+
+def:freiman-homomorphism:
+  - decl: [IsAddFreimanHom, IsAddFreimanIso]
+    match: definition
+    note: >-
+      The maps are defined on the whole monoid, and the conditions are for the elements of A. The sums are
+      the sums of multisets with n elements. The multiplicative versions are IsMulFreimanHom and
+      IsMulFreimanIso, from which the additive theorems are derived.
+    checked: 2026-12-23
+
+prop:freiman-homomorphism:
+  - decl: [IsMulFreimanHom.comp, IsMulFreimanIso.comp, IsMulFreimanIso.symm, IsMulFreimanHom.subset, IsMulFreimanIso.subset, isMulFreimanHom_const, IsMulFreimanHom.mul, IsMulFreimanHom.inv, IsMulFreimanHom.div, MulHomClass.isMulFreimanHom, MulEquivClass.isMulFreimanIso, IsMulFreimanHom.prodMap, IsMulFreimanIso.prodMap]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next two are (2), the next four are (3), the next
+      two are (4), and the last two are (5).
+    checked: 2026-12-23
+
+prop:freiman-order:
+  - decl: [IsMulFreimanHom.mono, IsMulFreimanIso.mono]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+prop:freiman-no-wraparound:
+  - decl: [Fin.isAddFreimanIso_Iic, Fin.isAddFreimanIso_Iio]
+    match: partial
+    note: >-
+      The declarations are for the sets {0, ..., k} and {0, ..., k - 1} of natural numbers. The
+      isomorphism goes from the residue classes modulo n + 1, which are the elements of Fin (n + 1), to
+      the natural numbers. The condition for {0, ..., k} is m * k ≤ n, with m for the order.
+    checked: 2026-12-23
+
+# 05 Progression-free sets
+
+def:progression-free:
+  - decl: ThreeGPFree
+    match: definition
+    note: >-
+      The condition is that a + c = b + b implies a = b. In a commutative monoid it also gives c = b,
+      because a and c can be exchanged. The definition is stated for all monoids, in multiplicative
+      notation, and the attribute to_additive derives the additive version ThreeAPFree from it.
+    checked: 2026-12-23
+
+prop:progression-free:
+  - decl: [ThreeGPFree.mono, threeGPFree_empty, threeGPFree_singleton, ThreeGPFree.prod, threeGPFree_pi, threeGPFree_smul_set]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-23
+
+prop:progression-free-freiman:
+  - decl: [IsMulFreimanHom.threeGPFree, IsMulFreimanIso.threeGPFree_congr]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+def:roth-number:
+  - decl: [mulRothNumber, rothNumberNat]
+    match: definition
+    note: >-
+      The Roth number is defined for finite subsets of all monoids. It is a monotone map from the finite
+      sets to the natural numbers. The attribute to_additive derives the additive version addRothNumber
+      from it.
+    checked: 2026-12-23
+
+prop:roth-number:
+  - decl: [mulRothNumber_le, mulRothNumber_spec, ThreeGPFree.mulRothNumber_eq, mulRothNumber_union_le, le_mulRothNumber_product, IsMulFreimanHom.mulRothNumber_mono, IsMulFreimanIso.mulRothNumber_congr]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next one is the first part of (2), and then come
+      (3) and (4). The second part of (2) is contained in the type of mulRothNumber, which is a monotone
+      map.
+    checked: 2026-12-23
+
+prop:roth-number-integers:
+  - decl: [rothNumberNat, rothNumberNat_le, addRothNumber_Ico, rothNumberNat_add_le]
+    match: same
+    note: >-
+      The first declaration is a monotone map, which is the second part of (1). The third one is (2), and
+      the last one is (3).
+    checked: 2026-12-23
+
+prop:roth-number-residue-classes:
+  - decl: [Fin.addRothNumber_le_rothNumberNat, Fin.addRothNumber_eq_rothNumberNat]
+    match: same
+    note: >-
+      The residue classes modulo n + 1 are the elements of Fin (n + 1). The condition for the equality is
+      2 * k ≤ n.
+    checked: 2026-12-23
+
+# 06 Corners and Roth's theorem
+
+def:corner:
+  - decl: [IsCorner, IsCornerFree]
+    match: definition
+    note: >-
+      IsCorner A x₁ y₁ x₂ y₂ says that (x₁, y₁), (x₁, y₂), and (x₂, y₁) are the points of a corner in A.
+    checked: 2026-12-23
+
+prop:corner-free-freiman:
+  - decl: [IsCornerFree.of_image, isCornerFree_image]
+    match: same
+    note: >-
+      The map is defined on the whole monoid, and A is contained in s × s for the domain s of the Freiman
+      homomorphism.
+    checked: 2026-12-23
+
+def:triangle-index-graph:
+  - decl: SimpleGraph.TripartiteFromTriangles.graph
+    match: definition
+    note: >-
+      The set of vertices is the sum of three types.
+    checked: 2026-12-23
+
+prop:triangle-index-graph:
+  - decl: [SimpleGraph.TripartiteFromTriangles.farFromTriangleFree, SimpleGraph.TripartiteFromTriangles.is3Clique_iff, SimpleGraph.TripartiteFromTriangles.card_triangles, SimpleGraph.TripartiteFromTriangles.locallyLinear, SimpleGraph.TripartiteFromTriangles.ExplicitDisjoint, SimpleGraph.TripartiteFromTriangles.NoAccidental]
+    match: same
+    note: >-
+      The class ExplicitDisjoint says that any two elements of the set of triples that agree in two
+      coordinates are equal, and the class NoAccidental is the assumption of (2). The first declaration is
+      (1), and the next three are (2).
+    checked: 2026-12-23
+
+thm:corners-groups:
+  - decl: [corners_theorem, cornersTheoremBound]
+    match: same
+    note: >-
+      The number cornersTheoremBound ε is the integer n₀, which is given explicitly in terms of the bound
+      of the triangle removal lemma.
+    checked: 2026-12-23
+
+thm:corners:
+  - decl: corners_theorem_nat
+    match: same
+    note: >-
+      The integer n₀ is cornersTheoremBound (ε / 9).
+    checked: 2026-12-23
+
+thm:roth-groups:
+  - decl: roth_3ap_theorem
+    match: same
+    note: >-
+      The integer n₀ is cornersTheoremBound ε.
+    checked: 2026-12-23
+
+thm:roth:
+  - decl: roth_3ap_theorem_nat
+    match: same
+    note: >-
+      The conclusion is that A is not progression-free, which is the same for a set of natural numbers.
+      The integer n₀ is cornersTheoremBound (ε / 3).
+    checked: 2026-12-23
+
+cor:roth-number-density:
+  - decl: rothNumberNat_isLittleO_id
+    match: same
+    note: >-
+      The assertion is stated with the notation for asymptotic comparison, as r₃(n) = o(n).
+    checked: 2026-12-23
+
+# 07 Behrend's construction
+
+lem:sphere-progression-free:
+  - decl: [threeAPFree_sphere, threeAPFree_frontier]
+    match: general
+    note: >-
+      The first declaration is for all strictly convex normed spaces over ℝ, and every space with an inner
+      product is strictly convex. The second one is for the frontier of a closed strictly convex set.
+    checked: 2026-12-23
+
+prop:lattice-points-on-spheres:
+  - decl: [Behrend.sphere, Behrend.card_sphere_le_rothNumberNat, Behrend.bound_aux]
+    match: same
+    note: >-
+      The set S is the finite set Behrend.sphere n d k, where n is the number of coordinates. The last two
+      declarations are (1) and (2).
+    checked: 2026-12-23
+
+thm:behrend:
+  - decl: Behrend.roth_lower_bound
+    match: same
+    note: >-
+      The declaration is the inequality for r₃(n). It also holds for n = 0, when both sides are 0.
+    checked: 2026-12-23
+
+# 08 The Plünnecke-Ruzsa inequality
+
+def:doubling-constant:
+  - decl: [Finset.mulConst, Finset.divConst]
+    match: definition
+    note: >-
+      The constants are nonnegative rational numbers, and they are 0 if A is empty. The declarations are
+      for multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+prop:doubling-constant:
+  - decl: [Finset.one_le_mulConst, Finset.one_le_divConst, Finset.mulConst_le_card, Finset.divConst_le_card, Finset.mulConst_inv_right, Finset.mulConst_inv_left, Finset.mulConst_le_inv_dens, Finset.divConst_le_inv_dens]
+    match: same
+    note: >-
+      The first four declarations are (1), the next two are (2), and the last two are (3). The number
+      |A|/|G| is the density Finset.dens of A. The declarations are for multiplicative notation, and the
+      attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+thm:ruzsa-triangle-inequality:
+  - decl: [Finset.ruzsa_triangle_inequality_mulInv_mulInv_mulInv, Finset.ruzsa_triangle_inequality_invMul_invMul_invMul, Finset.ruzsa_triangle_inequality_mulInv_mul_mul, Finset.ruzsa_triangle_inequality_invMul_mul_mul, Finset.ruzsa_triangle_inequality_div_div_div]
+    match: same
+    note: >-
+      The first two declarations are (1), and the next two are (2). The last one is the first inequality
+      of (1) for the notation with quotients, from which the others are derived. The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+lem:plunnecke-petridis:
+  - decl: Finset.pluennecke_petridis_inequality_mul
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+thm:ruzsa-triangle-inequality-sums:
+  - decl: [Finset.ruzsa_triangle_inequality_mul_mul_mul, Finset.ruzsa_triangle_inequality_mul_div_div, Finset.ruzsa_triangle_inequality_div_mul_div, Finset.card_div_mul_le_card_div_mul_card_mul]
+    match: same
+    note: >-
+      The first declaration is the theorem. The others are the versions in which some of the sets are
+      replaced by the sets of their inverses. The group is commutative. The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+thm:plunnecke-ruzsa:
+  - decl: [Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul, Finset.pluennecke_ruzsa_inequality_pow_div_pow_div, Finset.pluennecke_ruzsa_inequality_pow_mul, Finset.pluennecke_ruzsa_inequality_pow_div]
+    match: same
+    note: >-
+      The first two declarations are the two inequalities, and the last two are the cases with n = 0. The
+      group is commutative. The declarations are for multiplicative notation, and the attribute
+      to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+cor:doubling-and-difference:
+  - decl: [Finset.divConst_le_mulConst_sq, Finset.mulConst_le_divConst_sq, Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul]
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). The last one is stated for two sets A and B, and (3)
+      is the case A = B. The declarations are for multiplicative notation, and the attribute to_additive
+      derives the additive versions from them.
+    checked: 2026-12-23
+
+# 09 Small tripling and approximate groups
+
+thm:small-tripling:
+  - decl: [Finset.small_alternating_pow_of_small_tripling, Finset.small_pow_of_small_tripling]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The signs are given by a function from the numbers below m to
+      the integers with the absolute value 1. The declarations are for multiplicative notation, and the
+      attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+lem:ruzsa-covering:
+  - decl: [Finset.ruzsa_covering_mul, Set.ruzsa_covering_mul]
+    match: same
+    note: >-
+      The first declaration is for the type of finite sets, and the second one is for sets that are
+      finite. The declarations are for multiplicative notation, and the attribute to_additive derives the
+      additive versions from them.
+    checked: 2026-12-23
+
+def:covered-by-translates:
+  - decl: CovBySMul
+    match: definition
+    note: >-
+      The definition is for subsets of a set on which a monoid acts. Here the group acts on itself by
+      multiplication from the left.
+    checked: 2026-12-23
+
+prop:covered-by-translates:
+  - decl: [CovBySMul.of_subset, covBySMul_zero, CovBySMul.mono, CovBySMul.subset, CovBySMul.trans]
+    match: general
+    note: >-
+      The declarations are for subsets of a set on which a monoid acts. The first two are (1), the next
+      two are (2), and the last one is (3).
+    checked: 2026-12-23
+
+def:approximate-subgroup:
+  - decl: IsApproximateSubgroup
+    match: definition
+    note: >-
+      The three fields of the structure are the three conditions. The additive version is
+      IsApproximateAddSubgroup.
+    checked: 2026-12-23
+
+prop:approximate-subgroup:
+  - decl: [IsApproximateSubgroup.one_le, IsApproximateSubgroup.mono, IsApproximateSubgroup.card_pow_le, IsApproximateSubgroup.image, IsApproximateSubgroup.subgroup, isApproximateSubgroup_one]
+    match: same
+    note: >-
+      The first two declarations are (1), the next one is (2), the next one is (3), and the last two are
+      (4). The bound in (2) also holds for n = 0 with the exponent 0. The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+thm:small-tripling-approximate:
+  - decl: IsApproximateSubgroup.of_small_tripling
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+thm:approximate-subgroup-intersection:
+  - decl: [IsApproximateSubgroup.pow_inter_pow_covBySMul_sq_inter_sq, IsApproximateSubgroup.pow_inter_pow]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The declarations are for multiplicative notation, and the
+      attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+# 10 Additive energy
+
+def:representation-function:
+  - decl: Finset.convolution
+    match: definition
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+prop:representation-function:
+  - decl: [Finset.convolution_pos, Finset.convolution_le_card_left, Finset.convolution_le_card_right, Finset.card_smul_inter_smul, Finset.card_inter_smul, Finset.convolution_inv, Finset.op_smul_convolution_eq_convolution_smul, Finset.smul_convolution_eq_convolution_inv_mul, Finset.convolution_op_smul_eq_convolution_mul_inv, Finset.univ_convolution, Finset.convolution_univ]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), the next one is (3), the next three are
+      (4), and the last two are (5). The declarations are for multiplicative notation, and the attribute
+      to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+def:additive-energy:
+  - decl: Finset.mulEnergy
+    match: definition
+    note: >-
+      The energy is defined for finite subsets of a type with a multiplication. The attribute to_additive
+      derives the additive energy Finset.addEnergy from it.
+    checked: 2026-12-23
+
+prop:additive-energy:
+  - decl: [Finset.mulEnergy_eq_sum_sq', Finset.mulEnergy_mono, Finset.le_mulEnergy, Finset.mulEnergy_eq_zero_iff, Finset.mulEnergy_comm, Finset.mulEnergy_univ_left, Finset.mulEnergy_univ_right]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), the next two are (3), the next one is (4), and the last
+      two are (5). For (1) to (3) the operation need not be the one of a group. The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+thm:energy-product-set:
+  - decl: [Finset.card_sq_le_card_mul_mulEnergy, Finset.le_card_mul_mul_mulEnergy]
+    match: general
+    note: >-
+      The two declarations are (1) and (2). The operation need not be the one of a group. The declarations
+      are for multiplicative notation, and the attribute to_additive derives the additive versions from
+      them.
+    checked: 2026-12-23
+
+cor:small-doubling-large-energy:
+  - decl: Finset.le_card_mul_mul_mulEnergy
+    match: partial
+    note: >-
+      The declaration is the inequality of the theorem on the energy and the size of the product set, for
+      two sets. The corollary is the case of two equal sets with a bound for the doubling.
+    checked: 2026-12-23
+
+# 11 Subset sums and dissociated sets
+
+def:subset-sum:
+  - decl: Finset.subsetSum
+    match: definition
+    note: >-
+      The definition is for finite subsets of a commutative monoid.
+    checked: 2026-12-23
+
+prop:subset-sum:
+  - decl: [Finset.zero_mem_subsetSum, Finset.subset_subsetSum, Finset.subsetSum_mono, Finset.subsetSum_erase_zero, Finset.vadd_finset_subsetSum_subset_subsetSum_insert]
+    match: general
+    note: >-
+      The declarations are for finite subsets of a commutative monoid. The first two are (1), and the
+      others are (2), (3), and (4).
+    checked: 2026-12-23
+
+thm:subset-sums-positive:
+  - decl: [Finset.card_succ_choose_two_lt_card_subsetSum_of_pos, Finset.card_choose_two_lt_card_subsetSum_of_nonneg]
+    match: general
+    note: >-
+      The two declarations are (1) and (2), with a strict inequality in place of the summand 1. They are
+      for finite subsets of a linearly ordered cancellative commutative monoid.
+    checked: 2026-12-23
+
+def:dissociated-set:
+  - decl: MulDissociated
+    match: definition
+    note: >-
+      The definition says that the map that sends a finite subset to its product is injective. The
+      attribute to_additive derives the additive version AddDissociated from it.
+    checked: 2026-12-23
+
+prop:dissociated-set:
+  - decl: [mulDissociated_empty, MulDissociated.subset, mulDissociated_singleton, not_mulDissociated_iff_exists_disjoint, MulEquiv.mulDissociated_preimage, mulDissociated_inv]
+    match: partial
+    note: >-
+      The first three declarations are (1), the next one is (2), and the last two are (4). The condition
+      with signs in (3) is not stated there; it says the same as (2). The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+def:one-span:
+  - decl: Finset.mulSpan
+    match: definition
+    note: >-
+      In Mathlib the group is assumed to be finite. The attribute to_additive derives the additive version
+      Finset.addSpan from this definition.
+    checked: 2026-12-23
+
+thm:maximal-dissociated-set:
+  - decl: Finset.exists_subset_mulSpan_card_le_of_forall_mulDissociated
+    match: partial
+    note: >-
+      The declaration is (2) for finite groups. Its proof takes a maximal dissociated subset and shows (1)
+      for it. The declarations are for multiplicative notation, and the attribute to_additive derives the
+      additive versions from them.
+    checked: 2026-12-23
+
+lem:dissociated-randomisation:
+  - decl: AddDissociated.randomisation
+    match: same
+    note: >-
+      The characters are the additive characters AddChar G ℂ, whose values have absolute value 1 because G
+      is finite. The average over G is written with the symbol 𝔼.
+    checked: 2026-12-23
+
+# 12 Sets of very small doubling
+
+prop:no-doubling:
+  - decl: [Finset.smul_stabilizer_of_no_doubling, Finset.op_smul_stabilizer_of_no_doubling]
+    match: partial
+    note: >-
+      The declarations say that |AA| ≤ |A| implies aH = A and Ha = A for the stabiliser H of A under the
+      multiplication from the left. The converse is not stated there. The declarations are for
+      multiplicative notation, and the attribute to_additive derives the additive versions from them.
+    checked: 2026-12-23
+
+lem:very-small-doubling:
+  - decl: Finset.mul_inv_eq_inv_mul_of_doubling_lt_two
+    match: partial
+    note: >-
+      The declaration is (2). The bound in (1) is an auxiliary statement in the proofs of the same file,
+      which cannot be used from outside.
+    checked: 2026-12-23
+
+thm:doubling-three-halves:
+  - decl: [Finset.invMulSubgroup, Finset.invMulSubgroup_eq_inv_mul, Finset.invMulSubgroup_eq_mul_inv, Finset.doubling_lt_three_halves, Finset.smul_inv_mul_eq_inv_mul_opSMul, Finset.smul_inv_mul_opSMul_eq_mul_of_doubling_lt_three_halves, Finset.card_inv_mul_of_doubling_lt_three_halves]
+    match: same
+    note: >-
+      The first three declarations give the subgroup H and its two descriptions. The next one says that
+      every coset aH with a in A contains A and is equal to Ha, and the last ones say that aH = Ha, that
+      aHa = AA, and that |H| = |AA|.
+    checked: 2026-12-23
+
+thm:doubling-golden-ratio:
+  - decl: Finset.doubling_lt_golden_ratio
+    match: same
+    note: >-
+      The numbers φ and ψ are Real.goldenRatio and Real.goldenConj.
+    checked: 2026-12-23
+
+thm:doubling-less-than-two:
+  - decl: [Finset.card_mul_finset_lt_two, Finset.doubling_lt_two]
+    match: same
+    note: >-
+      The second declaration is the case S = A.
+    checked: 2026-12-23
+
+# Elementary number theory: the pages 13 to 17, in the sub-areas 11Axx and 11Exx.
+
+# 13 Prime numbers
+
+def:greatest-common-divisor:
+  - decl: [IsCoprime, Int.isCoprime_iff_gcd_eq_one, Nat.isCoprime_iff_coprime]
+    match: definition
+    note: >-
+      The greatest common divisor and the least common multiple are Nat.gcd, Int.gcd, and Nat.lcm in
+      Lean's own library, with gcd(0,0) = 0. IsCoprime a b says that ua + vb = 1 for some u and v.
+      For integers this is the condition gcd(a,b) = 1, by the second declaration. The third one is
+      about natural numbers m and n that are regarded as integers. In the semiring of the natural
+      numbers IsCoprime is a different condition.
+    checked: 2026-12-25
+
+thm:bezout-identity:
+  - decl: [Int.gcd_eq_gcd_ab, dvd_gcd_iff]
+    match: same
+    note: >-
+      The first declaration gives the coefficients as Int.gcdA and Int.gcdB. The second one is the
+      claim on the common divisors, in every commutative monoid with zero that has greatest common
+      divisors (GCDMonoid), such as ℤ.
+    checked: 2026-12-25
+
+prop:coprime-divisibility:
+  - decl: [Int.isCoprime_iff_gcd_eq_one, IsCoprime.dvd_of_dvd_mul_left, IsCoprime.mul_dvd, IsCoprime.mul_left, isCoprime_div_gcd_div_gcd_of_gcd_ne_zero]
+    match: general
+    note: >-
+      The declarations are (1) to (5) in this order. The next three after the first hold in every
+      commutative semiring, and the last one in every Euclidean domain.
+    checked: 2026-12-25
+
+def:prime-number:
+  - decl: [Nat.Prime, Nat.prime_def]
+    match: definition
+    note: >-
+      Nat.Prime p says that p is an irreducible element of the natural numbers. The second declaration
+      is the definition of this page.
+    checked: 2026-12-25
+
+prop:least-prime-divisor:
+  - decl: [Nat.minFac_prime, Nat.minFac_dvd, Nat.minFac_le_of_dvd, Nat.minFac_sq_le_self, Nat.prime_def_le_sqrt]
+    match: same
+    note: >-
+      The smallest divisor of n that is greater than 1 is Nat.minFac n. In the last declaration no
+      divisor m with 2 ≤ m ≤ √n is allowed, whether it is a prime number or not. The form of the
+      page, with prime divisors only, follows from the first, the second, and the fourth
+      declaration.
+    checked: 2026-12-25
+
+thm:euclid-lemma:
+  - decl: [Nat.prime_iff, Nat.prime_iff_prime_int, Nat.Prime.dvd_mul, Prime.dvd_prod_iff]
+    match: same
+    note: >-
+      Prime p is the property in (2), for an element p of a commutative monoid with zero. The first
+      two declarations say that it is equivalent to Nat.Prime p, in the natural numbers and in the
+      integers. The last declaration is (1) for the product of a list, and it applies in both.
+    checked: 2026-12-25
+
+thm:infinitely-many-primes:
+  - decl: [Nat.exists_infinite_primes, Nat.infinite_setOfPred_prime]
+    match: same
+    note: >-
+      The first declaration gives a prime number p ≥ n, so it is applied to n + 1.
+    checked: 2026-12-25
+
+thm:fundamental-theorem-arithmetic:
+  - decl: [Nat.prime_of_mem_primeFactorsList, Nat.prod_primeFactorsList, Nat.primeFactorsList_unique]
+    match: same
+    note: >-
+      The list Nat.primeFactorsList n contains the prime factors in increasing order. The first two
+      declarations give the existence of the factorisation, and the third one says that every other
+      list of prime numbers with the product n is a permutation of this list.
+    checked: 2026-12-25
+
+def:p-adic-valuation:
+  - decl: [Nat.factorization, Nat.factorization_def, padicValNat]
+    match: definition
+    note: >-
+      Nat.factorization n is the function p ↦ v_p(n), with the value 0 if p is not a prime number
+      and for n = 0. The second declaration says that the value is the multiplicity of p in n if p
+      is a prime number. For a prime number p, padicValNat p n is the same number. It is defined for
+      every p, and it need not be 0 if p > 1 is not a prime number.
+    checked: 2026-12-25
+
+prop:valuation-rules:
+  - decl: [Nat.factorization_mul, Nat.factorization_le_iff_dvd, Nat.Prime.pow_dvd_iff_le_factorization, Nat.factorization_gcd, Nat.factorization_lcm, Nat.Prime.not_coprime_iff_dvd, Nat.isSquare_iff_even_factorization]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last one is (4). The others belong
+      to (3). The formula gcd(m,n) lcm(m,n) = mn is Nat.gcd_mul_lcm in Lean's own library.
+    checked: 2026-12-25
+
+thm:legendre-formula:
+  - decl: [Nat.factorization_factorial, Nat.sub_one_mul_factorization_factorial]
+    match: same
+    note: >-
+      The sum is over 1 ≤ i < b for any b that is greater than the logarithm of n in base p, rounded
+      down. The second equation is multiplied by p − 1.
+    checked: 2026-12-25
+
+thm:kummer-binomial:
+  - decl: Nat.factorization_choose
+    match: same
+    note: >-
+      The integers i are counted in the interval 1 ≤ i < b for any b that is greater than the
+      logarithm of n in base p, rounded down. The carries are not a separate notion.
+    checked: 2026-12-25
+
+lem:prime-factors-binomial:
+  - decl: [Nat.pow_factorization_choose_le, Nat.factorization_choose_le_one, Nat.factorization_centralBinom_of_two_mul_self_lt_three_mul]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third one is (2). In (2) the binomial coefficient
+      is Nat.centralBinom n, and the conclusion is that the exponent of p in it is 0.
+    checked: 2026-12-25
+
+lem:primorial-bound:
+  - decl: primorial_le_four_pow
+    match: same
+    note: >-
+      The product of the prime numbers p ≤ n is primorial n.
+    checked: 2026-12-25
+
+thm:bertrand-postulate:
+  - decl: Nat.exists_prime_lt_and_le_two_mul
+    match: same
+    note: >-
+      The hypothesis is n ≠ 0. No separate statement of the last sentence of the theorem was found.
+    checked: 2026-12-25
+
+# 14 Congruences and primitive roots
+
+def:integers-modulo-n:
+  - decl: [Int.ModEq, Int.modEq_iff_dvd, ZMod, ZMod.intCast_eq_intCast_iff]
+    match: definition
+    note: >-
+      Int.ModEq n a b says that a and b have the same remainder modulo n. By the second declaration
+      this is the definition of the page, with n ∣ b − a. The ring ℤ/nℤ is ZMod n, which is ℤ for n
+      = 0 and the type of the natural numbers smaller than n for n ≥ 1. The last declaration says
+      that two integers have the same class if and only if they are congruent.
+    checked: 2026-12-25
+
+prop:units-modulo-n:
+  - decl: [ZMod.isUnit_intCast_iff_isCoprime, Int.ModEq.cancel_left_div_gcd, CharP.char_prime_of_ne_zero, ZMod.charP]
+    match: same
+    note: >-
+      The first two declarations are (1). The second one is more general and cancels a common factor
+      c modulo n/gcd(n,c). For (2), Mathlib has the field structure of ZMod p for a prime number p
+      as an instance without a name in Mathlib/Algebra/Field/ZMod.lean. The converse joins the last
+      two declarations: the characteristic of a nontrivial ring without zero divisors is a prime
+      number if it is not 0, and the characteristic of ZMod n is n.
+    checked: 2026-12-25
+
+thm:chinese-remainder-integers:
+  - decl: [ZMod.prodEquivPi, ZMod.prodEquivPi_apply, ZMod.chineseRemainder]
+    match: same
+    note: >-
+      The first declaration is an isomorphism of rings for a finite family. The second one says that
+      it is the map of the page: its components are the canonical homomorphisms from ZMod N to ZMod
+      n_i. The last one is the case of two moduli.
+    checked: 2026-12-25
+
+def:euler-totient:
+  - decl: Nat.totient
+    match: definition
+    note: >-
+      The numbers a are counted with 0 ≤ a < n instead of 1 ≤ a ≤ n, which gives the same number. The
+      value at 0 is 0.
+    checked: 2026-12-25
+
+prop:totient-values:
+  - decl: [ZMod.card_units_eq_totient, Nat.totient_mul, Nat.totient_prime_pow, Nat.sum_totient]
+    match: same
+    note: >-
+      The declarations are (1) to (4) in this order.
+    checked: 2026-12-25
+
+thm:euler-theorem:
+  - decl: [Nat.ModEq.pow_totient, ZMod.pow_totient, Int.ModEq.pow_card_sub_one_eq_one, ZMod.pow_card]
+    match: same
+    note: >-
+      The first two declarations are (1), for a natural number a and for an element of the group of
+      units of ZMod n. The other two are (2).
+    checked: 2026-12-25
+
+thm:wilson:
+  - decl: [ZMod.wilsons_lemma, Nat.prime_iff_fac_equiv_neg_one]
+    match: same
+    note: >-
+      The second declaration is the equivalence, for every natural number n ≠ 1.
+    checked: 2026-12-25
+
+prop:polynomial-congruences:
+  - decl: Polynomial.card_roots'
+    match: general
+    note: >-
+      The coefficients lie in any commutative ring without zero divisors, and the roots are counted
+      with multiplicity. The proposition is the case of the field ZMod p.
+    checked: 2026-12-25
+
+def:multiplicative-order:
+  - decl: orderOf
+    match: definition
+    note: >-
+      The order is defined for the elements of every monoid, and it is 0 if no positive power of the
+      element is 1. It is applied to the elements of ZMod n or of its group of units. In Mathlib a
+      primitive root in the sense of this page is a generator of the group of units. IsPrimitiveRoot
+      x k says that x has the order k, so a is a primitive root modulo n ≥ 1 if and only if this
+      holds for the class of a and k = φ(n).
+    checked: 2026-12-25
+
+prop:order-properties:
+  - decl: [pow_eq_pow_iff_modEq, orderOf_dvd_iff_pow_eq_one, orderOf_dvd_card, Nat.card_zpowers, Subgroup.card_eq_iff_eq_top, orderOf_pow, Commute.orderOf_mul_eq_mul_orderOf_of_coprime]
+    match: same
+    note: >-
+      The declarations are applied to the group of units of ZMod n, which has φ(n) elements by
+      ZMod.card_units_eq_totient. The first three are the claims on powers in (1). The
+      characterisation of the primitive roots joins the next two: the order of a is the number of
+      elements of the subgroup that a generates, and this subgroup is the whole group if and only if
+      it has as many elements. The last two are (2) and (3). The second and the last declaration
+      hold in every monoid, the last one for commuting elements. The others need a group, or a
+      monoid with cancellation.
+    checked: 2026-12-25
+
+thm:primitive-roots-prime:
+  - decl: [ZMod.isCyclic_units_prime, IsCyclic.card_orderOf_eq_totient]
+    match: same
+    note: >-
+      The first declaration says that the group of units of ZMod p is cyclic. By the second one a
+      finite cyclic group has φ(d) elements of order d for every divisor d of its order.
+    checked: 2026-12-25
+
+lem:orders-prime-powers:
+  - decl: [ZMod.orderOf_one_add_mul_prime_pow, ZMod.orderOf_one_add_prime, ZMod.orderOf_five]
+    match: same
+    note: >-
+      The condition on j is written as j + 2 ≤ pj, which says that j ≥ 1, and j ≥ 2 if p = 2. The
+      modulus is written as p^(n+j).
+    checked: 2026-12-25
+
+thm:units-power-of-two:
+  - decl: [ZMod.isComplement'_zpowers_unitFive_neg_one, ZMod.orderOf_unitFive, Units.orderOf_neg_one, ArithmeticFunction.pow_carmichael, ArithmeticFunction.carmichael_two_pow_of_ne_two, ZMod.isCyclic_units_two_pow_iff]
+    match: same
+    note: >-
+      The first declaration says that every unit of ZMod (2^n) is a product of a power of 5 and a
+      power of −1 in exactly one way, as elements of the two subgroups. The next two give the orders
+      2^(n−2) of 5 and 2 of −1 for n ≥ 2, and so the ranges of the exponents. The congruence for the
+      exponent 2^(k−2) joins the next two, where carmichael n is the exponent of the group of units
+      of ZMod n for n ≥ 1. The last one says that there are no primitive roots for n ≥ 3.
+    checked: 2026-12-25
+
+thm:primitive-roots-moduli:
+  - decl: ZMod.isCyclic_units_iff
+    match: same
+    note: >-
+      There is a primitive root modulo n if and only if the group of units of ZMod n is cyclic. The
+      declaration also contains the case n = 0, where the group of units of ℤ is cyclic.
+    checked: 2026-12-25
+
+# 15 Quadratic reciprocity
+
+def:legendre-symbol:
+  - decl: [legendreSym, quadraticChar]
+    match: definition
+    note: >-
+      The Legendre symbol is the quadratic character of the field ZMod p at the class of a. It is also
+      defined for p = 2.
+    checked: 2026-12-25
+
+thm:euler-criterion:
+  - decl: [legendreSym.eq_pow, ZMod.euler_criterion]
+    match: same
+    note: >-
+      The first declaration is the congruence, as an equation in ZMod p with the exponent p / 2,
+      rounded down. It also holds for p = 2.
+    checked: 2026-12-25
+
+prop:legendre-symbol-properties:
+  - decl: [legendreSym.mod, legendreSym.mul, legendreSym.card_sqrts, IsCyclic.card_powMonoidHom_range, ZMod.isCyclic_units_prime, quadraticChar_sum_zero, legendreSym.at_neg_one, ZMod.χ₄_eq_neg_one_pow, ZMod.exists_sq_eq_neg_one_iff]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). The next three are for (3). The
+      number of quadratic residues was not found as a statement of its own. It is a case of the
+      fourth declaration, on the number of d-th powers in a finite cyclic group, for d = 2 and the
+      group of units of ZMod p. The sixth one says that the sum is 0 in every finite field of odd
+      characteristic. The last three are (4), where the power of −1 is the value of the character
+      ZMod.χ₄ of ZMod 4.
+    checked: 2026-12-25
+  - decl: TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two
+    source: tauceti
+    match: partial
+    note: >-
+      This is the number of quadratic residues in (3): in a finite field of odd characteristic with
+      q elements, twice the number of the squares of units is q − 1. The quadratic nonresidues are
+      the other units, so there are as many. Together with the declarations of Mathlib this gives
+      the whole proposition.
+    checked: 2026-12-25
+
+lem:gauss-lemma-residues:
+  - decl: [ZMod.Ico_map_valMinAbs_natAbs_eq_Ico_map_id, ZMod.gauss_lemma]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In (1) the number s_j is the absolute value of the
+      representative of ja between −p/2 and p/2. In (2) the integers j are counted for which the
+      representative of ja in ZMod p is greater than p / 2, rounded down.
+    checked: 2026-12-25
+
+prop:legendre-symbol-two:
+  - decl: [legendreSym.at_two, ZMod.χ₈_nat_eq_if_mod_eight, ZMod.exists_sq_eq_two_iff, ZMod.exists_sq_eq_neg_two_iff]
+    match: same
+    note: >-
+      In the first declaration the power of −1 is the value of the character ZMod.χ₈ of ZMod 8. The
+      second one gives the values of this character. They are (−1)^((p²−1)/8), a form that is not
+      stated in Mathlib.
+    checked: 2026-12-25
+
+lem:eisenstein-lemma:
+  - decl: ZMod.eisenstein_lemma
+    match: same
+    note: >-
+      The quotients are divisions of natural numbers, rounded down.
+    checked: 2026-12-25
+
+thm:quadratic-reciprocity:
+  - decl: [legendreSym.quadratic_reciprocity, legendreSym.quadratic_reciprocity_one_mod_four, legendreSym.quadratic_reciprocity_three_mod_four]
+    match: same
+    note: >-
+      The exponents (p − 1)/2 and (q − 1)/2 are p / 2 and q / 2, rounded down. The proof in Mathlib
+      uses Gauss sums.
+    checked: 2026-12-25
+
+ex:reciprocity-three-five:
+  - decl: [TauCeti.legendreSym_five_eq_one_iff, TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the last claim of (2), on the quadratic character of 5. The second
+      one says that (p*/q) = (q/p) for odd prime numbers p and q, where p* is p if p ≡ 1 modulo 4
+      and −p otherwise. For p = 3 it is the equation (−3/q) = (q/3) in (1). The criteria for 3 and
+      −3 by congruences were not found. The declaration ZMod.exists_sq_add_add_one_eq_zero_iff of
+      Tau Ceti says that t² + t + 1 has a root modulo a prime number q if and only if q is not
+      congruent to 2 modulo 3. For q > 3 the criterion for −3 follows from it by completing the
+      square, which is the step that is left.
+    checked: 2026-12-25
+
+def:jacobi-symbol:
+  - decl: [jacobiSym, jacobiSym.legendreSym.to_jacobiSym]
+    match: definition
+    note: >-
+      The symbol J(a | b) is defined for every natural number b as a product over the list of the
+      prime factors of b, with the value 1 for b = 0. The second declaration says that it is the
+      Legendre symbol if b is a prime number.
+    checked: 2026-12-25
+
+thm:jacobi-symbol:
+  - decl: [jacobiSym.eq_zero_iff_not_coprime, jacobiSym.eq_one_or_neg_one, jacobiSym.mod_left', jacobiSym.mul_left, jacobiSym.mul_right, jacobiSym.at_neg_one, ZMod.χ₄_eq_neg_one_pow, jacobiSym.at_two, ZMod.χ₈_nat_eq_if_mod_eight, jacobiSym.quadratic_reciprocity, jacobiSym.sq_one']
+    match: same
+    note: >-
+      The first three declarations are (1), and the next two are (2). Then come four for (3), where
+      the powers of −1 are the values of the characters ZMod.χ₄ and ZMod.χ₈. For χ₄ this is stated,
+      and for χ₈ it follows from the list of its values. The next one is (4). The last one says that
+      J(a² | b) = 1 for coprime a and b. For a number that is congruent to a square, (5) also uses
+      the third declaration.
+    checked: 2026-12-25
+
+# 16 Arithmetic functions
+
+def:arithmetic-function:
+  - decl: [ArithmeticFunction, ArithmeticFunction.mul_apply, ArithmeticFunction.one_apply, ArithmeticFunction.zeta, ArithmeticFunction.pow]
+    match: definition
+    note: >-
+      An arithmetic function is a function on the natural numbers with f(0) = 0. The second
+      declaration is the formula for the convolution, which is written as a multiplication, and the
+      function ε is 1. The function with the constant value 1 is zeta, and the function ι_k is pow
+      k. Both have values in the natural numbers and are cast to R.
+    checked: 2026-12-25
+
+prop:dirichlet-convolution-ring:
+  - decl: [ArithmeticFunction.isUnit_iff_isUnit_apply_one, ArithmeticFunction.dirichletInverse, ArithmeticFunction.self_mul_dirichletInverse]
+    match: same
+    note: >-
+      The structure of a commutative ring in (1) is an instance without a name in the same file. The
+      first declaration is (2), and the second one is the inverse with the recursive definition of the
+      proof.
+    checked: 2026-12-25
+
+def:multiplicative-function:
+  - decl: ArithmeticFunction.IsMultiplicative
+    match: definition
+    note: >-
+      The values may lie in any monoid with zero.
+    checked: 2026-12-25
+
+prop:multiplicative-functions:
+  - decl: [ArithmeticFunction.IsMultiplicative.multiplicative_factorization, ArithmeticFunction.IsMultiplicative.eq_iff_eq_on_prime_powers, ArithmeticFunction.IsMultiplicative.mul, ArithmeticFunction.isUnit_iff_isUnit_apply_one]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). The last one gives the inverse
+      in (3), because f(1) = 1. That the inverse is multiplicative was not found in Mathlib, but it
+      is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: ArithmeticFunction.IsMultiplicative.of_mul_eq_one
+    source: tauceti
+    match: partial
+    note: >-
+      This is the second claim of (3): if f is multiplicative and f * g = 1, then g is
+      multiplicative. The values are in any commutative semiring. Together with the declarations of
+      Mathlib this gives the whole proposition.
+    checked: 2026-12-25
+
+def:number-theoretic-moebius:
+  - decl: ArithmeticFunction.moebius
+    match: definition
+    note: >-
+      The value at a squarefree number n is (−1)^r, where r is the number of prime factors of n
+      counted with multiplicity, and all other values are 0. The values are integers.
+    checked: 2026-12-25
+
+thm:moebius-convolution:
+  - decl: [ArithmeticFunction.isMultiplicative_moebius, ArithmeticFunction.coe_moebius_mul_coe_zeta, ArithmeticFunction.IsMultiplicative.prodPrimeFactors_one_sub]
+    match: same
+    note: >-
+      The first two declarations are (1), where the second one is an equation of arithmetic functions
+      with values in any ring. The third one is (2).
+    checked: 2026-12-25
+
+def:divisor-functions:
+  - decl: ArithmeticFunction.sigma
+    match: definition
+    note: >-
+      The function σ_k has values in the natural numbers.
+    checked: 2026-12-25
+
+prop:divisor-functions:
+  - decl: [ArithmeticFunction.zeta_mul_pow_eq_sigma, ArithmeticFunction.isMultiplicative_sigma, ArithmeticFunction.sigma_apply_prime_pow, Nat.card_divisors, Nat.sum_divisors, Nat.sum_totient]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the next two are (2), where the factors for σ are
+      written as sums of powers of p. The last one is the first equation of (3). The other two
+      equations of (3) were not found in Mathlib, where the totient function is not an arithmetic
+      function in the sense of this page. The second one is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [ArithmeticFunction.jordanTotient_def, ArithmeticFunction.jordanTotient_apply, ArithmeticFunction.jordanTotient_one_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the second equation of (3), φ = μ * ι₁, with the formula for φ(n) as a sum over the
+      divisors of n. The function jordanTotient k is μ * ι_k, with values in ℤ, and jordanTotient 1
+      is φ. The equation φ * τ = σ was not found in either library.
+    checked: 2026-12-25
+
+def:von-mangoldt-function:
+  - decl: ArithmeticFunction.vonMangoldt
+    match: definition
+    note: >-
+      The value at a prime power n is the logarithm of the smallest prime factor of n.
+    checked: 2026-12-25
+
+prop:von-mangoldt-sum:
+  - decl: [ArithmeticFunction.vonMangoldt_sum, ArithmeticFunction.moebius_mul_log_eq_vonMangoldt, ArithmeticFunction.sum_moebius_mul_log_eq]
+    match: same
+    note: >-
+      The three declarations are the three equations. The second one is an equation of arithmetic
+      functions, with the convolution as multiplication.
+    checked: 2026-12-25
+
+def:perfect-number:
+  - decl: [Nat.Perfect, Nat.perfect_iff_sum_divisors_eq_two_mul]
+    match: definition
+    note: >-
+      The definition uses the divisors that are smaller than n. The second declaration is the
+      condition σ(n) = 2n.
+    checked: 2026-12-25
+
+thm:euclid-euler:
+  - decl: Nat.prime_of_pow_sub_one_prime
+    match: partial
+    note: >-
+      The declaration is (1), for every natural number a and every exponent that is not 1. The
+      characterisation of the even perfect numbers in (2) was not found in the library itself. It is
+      Theorems100.Nat.even_and_perfect_iff in the file
+      Archive/Wiedijk100Theorems/PerfectNumbers.lean of the repository of Mathlib.
+    checked: 2026-12-25
+
+# 17 Sums of two and four squares
+
+lem:square-sum-identities:
+  - decl: [sq_add_sq_mul_sq_add_sq, euler_four_squares]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The second one has other signs, and (2) follows from it if
+      the last three variables of the first sum are replaced by their negatives.
+    checked: 2026-12-25
+
+lem:thue:
+  - decl: ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero
+    source: tauceti
+    match: same
+    note: >-
+      The congruence is written as x + ty = 0 in ZMod n, so t is the class of −b. The bounds are |x|
+      ≤ √n and |y| ≤ √n with the square root rounded down, which says the same as x² ≤ n and y² ≤ n.
+    checked: 2026-12-25
+
+prop:primitive-two-squares:
+  - decl: [ZMod.isSquare_neg_one_of_eq_sq_add_sq_of_isCoprime, Nat.eq_sq_add_sq_of_isSquare_mod_neg_one]
+    match: partial
+    note: >-
+      The first declaration is one implication. In the converse, which is the second one, it is not
+      stated that the two integers can be chosen coprime.
+    checked: 2026-12-25
+
+thm:fermat-two-squares:
+  - decl: [Nat.Prime.sq_add_sq, Nat.eq_sq_add_sq_iff]
+    match: partial
+    note: >-
+      The first declaration says that a prime number that is not congruent to 3 modulo 4 is a sum of
+      two squares. The other implication is a case of the second one. The uniqueness was not found
+      in Mathlib.
+    checked: 2026-12-25
+
+thm:sums-two-squares:
+  - decl: Nat.eq_sq_add_sq_iff
+    match: same
+    note: >-
+      The declaration also contains the case n = 0. The condition is stated for the prime divisors of
+      n.
+    checked: 2026-12-25
+
+lem:two-squares-modulo-prime:
+  - decl: Nat.sq_add_sq_zmodEq
+    match: same
+    note: >-
+      The bound p/2 is rounded down.
+    checked: 2026-12-25
+
+thm:lagrange-four-squares:
+  - decl: Nat.sum_four_squares
+    match: same
+    note: >-
+      The squares are squares of natural numbers.
+    checked: 2026-12-25
+
+def:bianchi-group:
+  - decl: [TauCeti.bianchi, TauCeti.bianchiMap, TauCeti.mem_bianchi_iff, TauCeti.ker_bianchiMap]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every number field F with an embedding into ℂ.
+      bianchiMap is the homomorphism from SL(2, 𝓞 F) to PSL(2, ℂ), and bianchi is
+      its image. The last theorem says that the kernel is the centre of SL(2, 𝓞 F).
+    checked: 2026-12-25
+
+thm:bianchi-discrete:
+  - decl: [TauCeti.discreteTopology_bianchi_of_isTotallyComplex, TauCeti.discreteTopology_bianchi]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the statement of the page. The second one is for all
+      number fields with a single infinite place.
+    checked: 2026-12-25
+
+def:bianchi-congruence-subgroup:
+  - decl: [TauCeti.bianchiGamma, TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem, TauCeti.bianchiMap_mem_bianchiGamma_iff, TauCeti.bianchiGamma_normal_subgroupOf_bianchi, TauCeti.bianchiGamma_mono, TauCeti.bianchiGamma_bot, TauCeti.bianchiGamma_top]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every number field with an embedding into ℂ. The
+      theorems are the remarks after the definition: the congruences, the normality,
+      the monotonicity, and the cases I = 0 and I = 𝓞.
+    checked: 2026-12-25
+
+thm:bianchi-congruence-torsion:
+  - decl: [TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm, TauCeti.isMulTorsionFree_bianchiGamma_of_finrank_le_two]
+    source: tauceti
+    match: general
+    note: >-
+      The first theorem is for every number field K, with the lower bound 2^[K : ℚ]
+      for the norm, which is 4 on the page. It includes the zero ideal, whose norm
+      is 0 by convention. The second theorem is the last sentence of the statement.
+    checked: 2026-12-25
+
+cor:bianchi-congruence-kleinian:
+  - decl: TauCeti.isTorsionFreeKleinian_bianchiGamma
+    source: tauceti
+    match: same
+    note: >-
+      IsTorsionFreeKleinian says that the group acts properly discontinuously and
+      freely.
+    checked: 2026-12-25
+
+def:field-trace-norm:
+  - decl: [Algebra.trace, Algebra.norm, Algebra.trace_apply, Algebra.norm_apply]
+    match: definition
+    note: >-
+      Defined for every algebra S over a commutative ring R. If S has no
+      finite basis over R, then the trace is 0 and the norm is 1 by
+      convention.
+    checked: 2026-12-25
+
+prop:trace-norm-rules:
+  - decl: [Algebra.trace, Algebra.norm, Algebra.trace_algebraMap, Algebra.norm_algebraMap, Algebra.norm_eq_zero_iff, Algebra.trace_eq_of_algEquiv, Algebra.norm_eq_of_algEquiv]
+    match: general
+    note: >-
+      For algebras S that are free over a commutative ring R (for the third
+      part also finite, with R and S domains). The trace is a linear map and
+      the norm is a homomorphism of monoids by definition, which is part (1).
+      The formula for N(ax) in part (2) follows from the multiplicativity and
+      norm_algebraMap.
+    checked: 2026-12-25
+
+thm:trace-norm-minimal-polynomial:
+  - decl: [trace_eq_finrank_mul_minpoly_nextCoeff, trace_eq_sum_roots, Algebra.norm_eq_norm_adjoin, Algebra.PowerBasis.norm_gen_eq_coeff_zero_minpoly, Algebra.norm_eq_prod_roots, charpoly_leftMulMatrix]
+    match: partial
+    note: >-
+      The formulas for the trace and the norm. For the characteristic
+      polynomial, charpoly_leftMulMatrix is the case L = K(x); the formula χ =
+      g^d for d > 1 was not found in Mathlib at this commit, but it is in Tau
+      Ceti.
+    checked: 2026-12-25
+  - decl: TauCeti.charpoly_lsmul_eq_minpoly_pow
+    source: tauceti
+    match: partial
+    note: >-
+      The formula χ = g^d, in the form for a vector space V over a field F =
+      K(x); the case V = L is that of the page. Together with the declarations
+      of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+thm:trace-norm-tower:
+  - decl: [Algebra.trace_trace, Algebra.norm_norm]
+    match: general
+    note: >-
+      For towers of free algebras over commutative rings, which are finite in
+      the case of the trace.
+    checked: 2026-12-25
+
+thm:trace-norm-embeddings:
+  - decl: [trace_eq_sum_embeddings, Algebra.norm_eq_prod_embeddings, Algebra.trace_eq_zero_of_not_isSeparable, trace_eq_sum_automorphisms, Algebra.norm_eq_prod_automorphisms, AlgHom.card]
+    match: partial
+    note: >-
+      Parts (2) to (4). The characteristic polynomial, and the formula for the
+      norm in an inseparable extension, with the exponent q, were not found in
+      Mathlib at this commit. That the characteristic polynomial is a power of
+      the minimal polynomial is in Tau Ceti, see the link of the theorem on
+      the trace and the norm from the minimal polynomial.
+    checked: 2026-12-25
+
+prop:trace-norm-integral:
+  - decl: [Algebra.isIntegral_trace, Algebra.isIntegral_norm, Algebra.intNorm, Algebra.algebraMap_intNorm, Algebra.dvd_algebraMap_intNorm_self]
+    match: partial
+    note: >-
+      The statements on the trace and the norm in part (1), and part (2) in
+      the case that B is a finite A-module, with the norm as a map from B to A
+      (intNorm). In this case part (3) follows, because intNorm is
+      multiplicative. The characteristic polynomial, and parts (2) and (3)
+      without the assumption that B is finite over A, were not found in
+      Mathlib at this commit. For rings of integers of number fields part (3)
+      is NumberField.isUnit_iff_norm.
+    checked: 2026-12-25
+
+def:trace-form-discriminant:
+  - decl: [Algebra.traceForm, Algebra.traceMatrix, Algebra.discr]
+    match: definition
+    note: >-
+      Defined for every algebra over a commutative ring and for families with
+      any finite index set.
+    checked: 2026-12-25
+
+prop:discriminant-rules:
+  - decl: [Algebra.discr_of_matrix_vecMul, Algebra.discr_reindex, Algebra.discr_zero_of_not_linearIndependent, Algebra.discr_eq_discr_of_algEquiv, Algebra.discr_isIntegral]
+    match: general
+    note: >-
+      Parts (1) to (3) are for algebras over a commutative ring (a domain in
+      part (2)). The rule for a different order of the elements is stated for
+      bases in discr_reindex; for other families it is the case of a
+      permutation matrix in the first theorem. Part (4) says that the
+      discriminant is integral over A, so it is in A if A is integrally
+      closed.
+    checked: 2026-12-25
+
+thm:discriminant-embeddings:
+  - decl: [Algebra.discr_eq_det_embeddingsMatrixReindex_pow_two, Algebra.discr_powerBasis_eq_prod, Algebra.discr_powerBasis_eq_norm, Algebra.discr_not_zero_of_basis, PowerBasis.liftEquiv']
+    match: same
+    note: >-
+      In part (2) the field L is given with a power basis. The last
+      declaration is the bijection of the homomorphisms and the roots of the
+      minimal polynomial.
+    checked: 2026-12-25
+
+thm:trace-form-separable:
+  - decl: [traceForm_nondegenerate_tfae, Algebra.trace_surjective, LinearMap.BilinForm.nondegenerate_iff_det_ne_zero, Algebra.traceMatrix_of_basis, Algebra.discr_zero_of_not_linearIndependent]
+    match: same
+    note: >-
+      The first theorem is the equivalence of (1), (2), and (4), and the
+      second one says that (1) implies (3). By the next two theorems the trace
+      form is nondegenerate if and only if the discriminant of a given basis
+      is not 0, which is the equivalence of (4) and (5). By the last one the n
+      elements in (6) are linearly independent, so they are a basis.
+    checked: 2026-12-25
+
+prop:trace-dual-basis:
+  - decl: [Module.Basis.traceDual, Module.Basis.trace_traceDual_mul, Module.Basis.traceDual_powerBasis_eq]
+    match: same
+    note: >-
+      The coefficients bⱼ are those of minpolyDiv, the quotient of the minimal
+      polynomial by X - θ. The last sentence of the statement is the case j =
+      n - 1, since bₙ₋₁ = 1.
+    checked: 2026-12-25
+
+prop:discriminant-integral-closure:
+  - decl: [Algebra.discr_mul_isIntegral_mem_adjoin, Algebra.discr_isIntegral, Algebra.discr_not_zero_of_basis, traceForm_dualSubmodule_adjoin]
+    match: partial
+    note: >-
+      Part (1) for the basis of the powers of an integral generator; by the
+      second and the third theorem its discriminant D is integral over A and
+      not 0. The last theorem says that the dual module of A[θ] for the trace
+      form is A[θ] divided by f'(θ); part (2) follows, because the dual module
+      contains B. Part (1) for other bases was not found in Mathlib at this
+      commit.
+    checked: 2026-12-25
+
+ex:trace-norm-discriminant:
+  - decl: [Algebra.trace_quadraticAlgebra_apply, Algebra.norm_quadraticAlgebra_apply, Algebra.discr_quadraticAlgebra]
+    match: partial
+    note: >-
+      The formulas for the trace, the norm, and the discriminant in (1), for
+      the algebra R[ω] with ω² = a + bω over a commutative ring R; the case a
+      = d and b = 0 is that of the page. The link does not cover (2) and (3).
+    checked: 2026-12-25
+
+def:number-field:
+  - decl: [NumberField, NumberField.RingOfIntegers]
+    match: definition
+    note: >-
+      A number field is a field of characteristic 0 that has finite dimension
+      over ℚ. Quadratic fields have no name of their own.
+    checked: 2026-12-25
+
+prop:ring-of-integers:
+  - decl: [NumberField.RingOfIntegers, IsIntegrallyClosed.isIntegral_iff, Algebra.IsAlgebraic.exists_integral_multiples, FiniteDimensional.exists_is_basis_integral, IsIntegralClosure.isFractionRing_of_finite_extension, minpoly.isIntegrallyClosed_eq_field_fractions', IsIntegralClosure.isDedekindDomain]
+    match: general
+    note: >-
+      The theorems are for the integral closure of an integrally closed domain
+      or, in part (4), of a Dedekind domain in a finite separable extension.
+      The basis in part (2) is that of exists_is_basis_integral. In part (3)
+      the theorem is the implication from integral elements to integral
+      coefficients, and the other one holds by definition.
+    checked: 2026-12-25
+
+lem:subgroups-free-abelian-group:
+  - decl: [Submodule.nonempty_basis_of_pid, Submodule.smithNormalForm, Submodule.finiteQuotient_iff, Submodule.natAbs_det_basis_change, AddSubgroup.index_eq_natAbs_det, Matrix.linearIndependent_cols_of_det_ne_zero]
+    match: partial
+    note: >-
+      Parts (1) and (2), and the formula for the index in part (3) if x₁, …,
+      xₙ is a basis of the subgroup. The bound for the number of elements of a
+      basis is contained in the Smith normal form. If det A ≠ 0, then the
+      columns of A are linearly independent by the last theorem, so x₁, …, xₙ
+      is a basis. The case det A = 0 was not found as a statement in Mathlib
+      at this commit; it follows from finiteQuotient_iff, because the subgroup
+      then has a smaller rank.
+    checked: 2026-12-25
+
+thm:integral-bases:
+  - decl: [NumberField.RingOfIntegers.basis, NumberField.integralBasis, NumberField.RingOfIntegers.rank, NumberField.basisOfFractionalIdeal, NumberField.mem_span_basisOfFractionalIdeal, NumberField.fractionalIdeal_rank, Ideal.finiteQuotientOfFreeOfNeBot, Submodule.finiteQuotientOfFreeOfRankEq]
+    match: partial
+    note: >-
+      Part (1), and part (2) for the quotient of the ring of integers by a
+      nonzero ideal. For two fractional ideals part (2) was not found as a
+      statement in Mathlib at this commit; it follows from
+      fractionalIdeal_rank and the last theorem, which is for subgroups of the
+      same rank.
+    checked: 2026-12-25
+
+def:discriminant-number-field:
+  - decl: [NumberField.discr, NumberField.discr_eq_discr, Submodule.IsFullLattice, Submodule.IsFullLattice.span_range_basis, Module.Basis.extendOfIsFullLattice]
+    match: definition
+    note: >-
+      The discriminant of K, which does not depend on the integral basis. A
+      full module is a ℤ-submodule M of K with IsFullLattice ℚ M; the last two
+      declarations relate these submodules to the bases of K over ℚ. The
+      discriminant of a full module has no name in Mathlib; Algebra.discr is
+      defined for families of elements.
+    checked: 2026-12-25
+
+prop:discriminant-index:
+  - decl: [NumberField.discr_ne_zero, NumberField.discr_eq_discr_of_ringEquiv, AddSubgroup.relIndex_eq_abs_det, Algebra.discr_of_matrix_vecMul]
+    match: partial
+    note: >-
+      The first sentence of part (2), and part (4). The last two theorems give
+      part (1): the index is the absolute value of the determinant of the
+      change of bases, and the discriminant is multiplied by the square of
+      this determinant. The formula itself was not found as a statement in
+      Mathlib at this commit.
+    checked: 2026-12-25
+  - decl: [Submodule.discr_eq_cardQuot_sq_mul_discr, TauCeti.NumberField.IntegralPrimitiveElement.discr_minpoly_eq_index_sq_mul_discr, TauCeti.NumberField.IntegralPrimitiveElement.index_eq_one_of_squarefree_discr]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in part (2), and part (3). The formula in part (1) for two
+      full modules was not found as a statement in Tau Ceti at this commit; it
+      follows from the declarations of Mathlib in the other link.
+    checked: 2026-12-25
+
+thm:discriminant-modulo-four:
+  - decl: [Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral, TauCeti.NumberField.discr_emod_four_eq_zero_or_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem is for bases of K that consist of algebraic integers
+      and writes the discriminant as s² - 4p. For linearly dependent elements,
+      which it does not treat, the discriminant is 0. The second theorem is
+      the statement on the discriminant of K.
+    checked: 2026-12-25
+
+thm:quadratic-fields:
+  - decl: [QuadraticAlgebra.Rat.exists_squarefree_algEquiv, QuadraticAlgebra.Rat.nonempty_algEquiv_iff, QuadraticAlgebra.Int.isIntegralClosure_iff, Int.IsFundamentalDiscr, Algebra.discr_quadraticAlgebra]
+    match: partial
+    note: >-
+      Quadratic fields are treated as the algebras ℚ[ω] with ω² = a + bω. The
+      first two theorems are the classification in part (1). The third one
+      says that ℤ[ω] is the ring of integers if and only if b² + 4a is a
+      fundamental discriminant. This is the condition in part (4), except that
+      1 is also a fundamental discriminant in Mathlib. By the last theorem b²
+      + 4a is the discriminant of the basis 1, ω. A theorem on
+      NumberField.discr of these fields was not found in Mathlib at this
+      commit.
+    checked: 2026-12-25
+  - decl: [NumberField.existsUnique_squarefree_algEquiv, NumberField.isTotallyComplex_iff_neg_of_minpoly_eq_X_sq_sub_C, NumberField.adjoin_halfGen_eq_top_of_mod_four_eq_one, NumberField.adjoin_gen_eq_top_of_mod_four_ne_one, NumberField.discr_eq_of_squarefree_of_mod_four_eq_one, NumberField.discr_eq_four_mul_of_mod_four_ne_one, TauCeti.Multiquadratic.nonempty_algEquiv_quadraticAlgebra_discr, TauCeti.QuadraticOrder.basis, TauCeti.QuadraticOrder.toSubalgebra_eq_integralClosure_iff, TauCeti.Multiquadratic.isFundamentalDiscr_discr, QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr, Int.IsFundamentalDiscr.not_isSquare_rat]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), for a number field K that is generated by an element
+      θ with the minimal polynomial X² - m. For part (3) the declarations say
+      that K is isomorphic to ℚ(√d) for its discriminant d, and that 1, (d +
+      √d)/2 is a basis of the ring of integers of ℚ(√d), because d is a
+      fundamental discriminant; the basis of K itself is not stated. The last
+      three theorems give part (4), with the notion of a fundamental
+      discriminant, where 1 is allowed.
+    checked: 2026-12-25
+
+ex:rings-of-integers:
+  - decl: [TauCeti.NumberField.Cubic23.discr_eq_neg_twenty_three, TauCeti.NumberField.Cubic23.adjoin_eq_top, TauCeti.NumberField.dedekindCubic_discr_eq_neg_five_hundred_three, TauCeti.NumberField.dedekindIntegralBasis, TauCeti.NumberField.dedekindCubic_not_isMonogenic]
+    source: tauceti
+    match: partial
+    note: >-
+      The fields in (1) and (3). The first one is generated there by a root of
+      X³ - X² + 1; if θ³ = θ + 1, then -1/θ is such a root. The field of
+      degree 5 was not found in Tau Ceti at this commit.
+    checked: 2026-12-25
+
+def:embeddings-number-field:
+  - decl: [NumberField.ComplexEmbedding.IsReal, NumberField.ComplexEmbedding.conjugate, NumberField.ComplexEmbedding.isReal_iff, NumberField.InfinitePlace.card_real_embeddings, NumberField.InfinitePlace.card_complex_embeddings, NumberField.IsTotallyReal, NumberField.IsTotallyComplex]
+    match: definition
+    note: >-
+      The numbers r₁ and r₂ are defined in Mathlib as the numbers of the real
+      and the complex places, and the two theorems on cardinalities relate
+      them to the embeddings.
+    checked: 2026-12-25
+
+prop:embeddings-number-field:
+  - decl: [NumberField.Embeddings.card, NumberField.InfinitePlace.card_add_two_mul_card_eq_rank, NumberField.InfinitePlace.nrRealPlaces_pos_of_odd_finrank, NumberField.Embeddings.range_eval_eq_rootSet_minpoly]
+    match: partial
+    note: >-
+      Part (1), and that the values σ(θ) are the roots of the minimal
+      polynomial. The number of the real roots in part (2), and part (3), were
+      not found in Mathlib at this commit.
+    checked: 2026-12-25
+
+prop:equal-infinite-places:
+  - decl: [NumberField.InfinitePlace.eq_one_of_rpow_eq, NumberField.InfinitePlace.mk_eq_iff]
+    match: general
+    note: >-
+      For every field K. The first theorem is for every real exponent.
+    checked: 2026-12-25
+
+def:infinite-places:
+  - decl: [NumberField.InfinitePlace, NumberField.InfinitePlace.IsReal, NumberField.InfinitePlace.IsComplex, NumberField.InfinitePlace.mult, NumberField.InfinitePlace.sum_mult_eq, NumberField.InfinitePlace.card_eq_nrRealPlaces_add_nrComplexPlaces]
+    match: definition
+    note: >-
+      An infinite place is an absolute value of the form |σ(x)|. The number
+      n_v is called mult. The definition is for every field K.
+    checked: 2026-12-25
+
+prop:infinite-places-norm:
+  - decl: [NumberField.InfinitePlace.prod_eq_abs_norm, Algebra.coe_norm_int, Algebra.norm_ne_zero_iff]
+    match: partial
+    note: >-
+      The formula for the norm in part (1). Part (2) follows from the other
+      two theorems: the norm of an algebraic integer is an integer, and it is
+      not 0 if x ≠ 0. The formula for the trace and the sign of the norm in
+      part (3) were not found in Mathlib at this commit.
+    checked: 2026-12-25
+  - decl: [TauCeti.NumberField.InfinitePlace.sum_mult_mul_re_embedding_eq_trace, TauCeti.NumberField.InfinitePlace.prod_embedding_of_isReal_eq_norm, NumberField.norm_pos_of_isTotallyPositive]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the trace in part (1). The second theorem is the formula
+      for the norm with its sign if K is totally real. The third one contains
+      the last sentence of part (3), because every element of a totally
+      complex field is totally positive. The sign (-1)^m for all fields was
+      not found in Tau Ceti at this commit.
+    checked: 2026-12-25
+
+thm:integers-bounded-conjugates:
+  - decl: [NumberField.Embeddings.finite_of_norm_le, NumberField.Embeddings.pow_eq_one_of_norm_le_one, NumberField.Units.torsion, NumberField.Units.mem_torsion, NumberField.Units.torsionOrder_eq_two_of_odd_finrank]
+    match: partial
+    note: >-
+      Parts (1) and (2), with all embeddings instead of the infinite places,
+      and the description of the roots of unity in part (3). That their group
+      is finite and cyclic are instances for torsion K. The last sentence of
+      part (3) is proved in Mathlib for fields of odd degree.
+    checked: 2026-12-25
+  - decl: [TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal, TauCeti.NumberField.Units.torsion_eq_one_or_neg_one_of_torsionOrder_eq_two]
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence of part (3), for all fields with a real place.
+      Together with the declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+lem:one-large-place:
+  - decl: NumberField.is_primitive_element_of_infinitePlace_lt
+    match: partial
+    note: >-
+      For a complex place v Mathlib assumes that |Re σ_v(x)| < 1. This implies
+      that σ_v(x) is not real, because |x|_v ≥ 1. So the page has the weaker
+      assumption.
+    checked: 2026-12-25
+
+def:canonical-embedding:
+  - decl: [NumberField.mixedEmbedding.mixedSpace, NumberField.mixedEmbedding, NumberField.mixedEmbedding_injective, IsZLattice, ZLattice.covolume]
+    match: definition
+    note: >-
+      In Mathlib K_ℝ is the product of r₁ copies of ℝ and r₂ copies of ℂ. The
+      name canonicalEmbedding is used for the map into the product of one copy
+      of ℂ for every embedding. The covolume is defined as the measure of a
+      fundamental domain.
+    checked: 2026-12-25
+
+thm:canonical-embedding-covolume:
+  - decl: [NumberField.mixedEmbedding.covolume_integerLattice, NumberField.mixedEmbedding.covolume_idealLattice, NumberField.sign_discr]
+    match: partial
+    note: >-
+      Part (2) for fractional ideals, and part (3). The formula in part (1),
+      and part (2) for other full modules, were not found as statements in
+      Mathlib at this commit. Part (2) can be derived from
+      ZLattice.covolume_eq_det_mul_measureReal, which compares a lattice with
+      the basis latticeBasis, and from Algebra.discr_of_matrix_vecMul.
+    checked: 2026-12-25
+
+cor:canonical-embedding-density:
+  - decl: [NumberField.InfinitePlace.denseRange_algebraMap_pi, NumberField.InfiniteAdeleRing.denseRange_algebraMap, NumberField.InfiniteAdeleRing.mixedEmbedding_eq_algebraMap_comp]
+    match: partial
+    note: >-
+      Part (1) for the product of the completions of K at the infinite places.
+      The last theorem says that j is the map into this product, followed by
+      its ring isomorphism with K_ℝ. That this isomorphism is a homeomorphism
+      is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [NumberField.InfiniteAdeleRing.homeomorphMixedSpace, NumberField.InfiniteAdeleRing.coe_homeomorphMixedSpace, NumberField.fieldUnitSignature_surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations complete part (1). The last one is part (2)
+      with x in K instead of the ring of integers. This is enough, because x
+      can be multiplied by the square of an integer. Together with the
+      declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+ex:infinite-places:
+  - decl: [NumberField.isTotallyReal_of_minpoly_eq_X_sq_sub_C_of_nonneg, NumberField.isTotallyComplex_of_minpoly_eq_X_sq_sub_C_of_neg, NumberField.InfinitePlace.nrComplexPlaces_eq_zero_of_zero_lt_discr, NumberField.InfinitePlace.nrComplexPlaces_eq_one_of_discr_lt_zero, TauCeti.NumberField.Cubic23.nrRealPlaces_eq_one, TauCeti.NumberField.Cubic23.nrComplexPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrRealPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrComplexPlaces_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The signatures of the quadratic fields in (1), and (3), where the sign
+      of the discriminant decides the signature of a cubic field. The examples
+      (2) and (4) were not found in Tau Ceti at this commit.
+    checked: 2026-12-25
+
+def:ideal-norm:
+  - decl: [Ideal.absNorm, Ideal.absNorm_eq_natCard, Ideal.absNorm_eq_one_iff]
+    match: definition
+    note: >-
+      Defined for every Dedekind domain S as the number of elements of S/I if
+      I ≠ 0, with the value 0 if this number is infinite, and as 0 for the
+      zero ideal. The second theorem is for infinite S, which includes the
+      rings of integers of number fields.
+    checked: 2026-12-25
+
+thm:ideal-norm-multiplicative:
+  - decl: [cardQuot_mul, Ideal.absNorm, FractionalIdeal.absNorm, FractionalIdeal.coeIdeal_absNorm]
+    match: partial
+    note: >-
+      The multiplicativity, also for the zero ideal, and the extension to
+      fractional ideals as a homomorphism. That there is only one extension
+      was not found as a statement in Mathlib at this commit.
+    checked: 2026-12-25
+
+prop:ideal-norm-rules:
+  - decl: [FractionalIdeal.absNorm_span_singleton, NumberField.mixedEmbedding.covolume_idealLattice, Ideal.absNorm_mem, FractionalIdeal.abs_det_basis_change, Algebra.discr_of_matrix_vecMul]
+    match: partial
+    note: >-
+      Parts (1) and (4), and the covolume in part (3). The discriminant in
+      part (3) follows from the last two theorems, on the norm as the
+      determinant of a change of bases and on the discriminant after a change
+      of bases. It was not found as a statement in Mathlib at this commit.
+      Part (2) is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: NumberField.relIndex_fractionalIdeal_eq_absNorm_div_absNorm
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-25
+
+prop:prime-ideal-norms:
+  - decl: [Ideal.exists_prime_and_absNorm_eq_pow, Ideal.pow_inertiaDeg, Ideal.map_algebraMap_eq_finsetProd_pow, Ideal.sum_ramification_inertia_eq_finrank, Ring.HasFiniteQuotients.finite_absNorm_le, Ideal.isPrime_of_irreducible_absNorm]
+    match: partial
+    note: >-
+      The numbers eᵢ and fᵢ are the ramification indices and the inertia
+      degrees over ℤ. The declarations contain the norm of a prime ideal in
+      part (1), the factorisation and the sum in part (2), and parts (3) and
+      (4). That there is only one prime number p in part (1), and the bound f
+      ≤ n, which follows from the sum, are not stated there.
+    checked: 2026-12-25
+
+lem:volume-trace-body:
+  - decl: [NumberField.mixedEmbedding.convexBodySum, NumberField.mixedEmbedding.convexBodySum_convex, NumberField.mixedEmbedding.convexBodySum_neg_mem, NumberField.mixedEmbedding.convexBodySum_compact, NumberField.mixedEmbedding.convexBodySumFactor, NumberField.mixedEmbedding.convexBodySum_volume]
+    match: same
+    note: >-
+      The factor convexBodySumFactor is the product of the r₁-th power of 2
+      and the r₂-th power of π/2, divided by n!.
+    checked: 2026-12-25
+
+thm:minkowski-bound:
+  - decl: [NumberField.minkowskiNormBound, NumberField.exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr, NumberField.exists_ideal_in_class_of_norm_le]
+    match: same
+    note: >-
+      In the last theorem the ideal in the class is a nonzero ideal of the
+      ring of integers.
+    checked: 2026-12-25
+
+thm:class-number-finite:
+  - decl: [NumberField.RingOfIntegers.instFintypeClassGroup, NumberField.classNumber, NumberField.classNumber_eq_one_iff, NumberField.RingOfIntegers.isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime]
+    match: partial
+    note: >-
+      Parts (1) and (3). Mathlib proves the finiteness by the method of
+      admissible absolute values, which does not use volumes. Part (2) was not
+      found in Mathlib at this commit.
+    checked: 2026-12-25
+  - decl: TauCeti.NumberField.closure_classGroupMk_image_absNorm_le_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2). Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-25
+
+thm:discriminant-lower-bound:
+  - decl: [NumberField.abs_discr_ge', NumberField.abs_discr_ge, NumberField.abs_discr_gt_two]
+    match: partial
+    note: >-
+      Parts (1) and (3). Instead of part (2) Mathlib has the bound
+      (4/9)(3π/4)^n, which is equal to π²/4 for n = 2 and smaller than π^n/4
+      for n ≥ 3.
+    checked: 2026-12-25
+  - decl: [TauCeti.NumberField.minkowskiDiscrBound, TauCeti.NumberField.minkowskiDiscrBound_le_abs_discr]
+    source: tauceti
+    match: partial
+    note: >-
+      The bound (π/4)^n (n^n/n!)² ≤ |d_K|. It implies part (2), because n^n/n!
+      ≥ 2^(n-1); part (2) itself was not found in Tau Ceti at this commit.
+    checked: 2026-12-25
+
+thm:finitely-many-fields:
+  - decl: NumberField.finite_of_discr_bdd
+    match: general
+    note: >-
+      For the subfields of any field of characteristic 0 instead of ℂ, and
+      with a natural number as the bound.
+    checked: 2026-12-25
+
+ex:class-numbers:
+  - decl: [TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_natAbs_discr_le_nine, TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_nrComplexPlaces_eq_zero_of_natAbs_discr_le_fifteen, TauCeti.NumberField.classNumber_eq_one_of_mem_heegnerDiscriminants, TauCeti.NumberField.SqrtNegFive.classNumber_eq_two]
+    source: tauceti
+    match: partial
+    note: >-
+      The quadratic fields with |d_K| ≤ 9, with 0 < d_K ≤ 15, and with d_K =
+      -11 in (1), and ℚ(√-5) in (2). The class numbers for d_K = 17, for d_K =
+      -23, and for the field of degree 5 were not found as statements in Tau
+      Ceti at this commit. It has a theorem that the class number of an
+      imaginary quadratic field is the number of the primitive reduced forms
+      of its discriminant.
+    checked: 2026-12-25
+
+prop:units-norm:
+  - decl: NumberField.isUnit_iff_norm
+    match: partial
+    note: >-
+      Part (1). Part (2) was not found as a statement in Mathlib at this
+      commit; it follows from Ring.HasFiniteQuotients.finite_absNorm_le.
+    checked: 2026-12-25
+
+def:logarithmic-embedding:
+  - decl: [NumberField.Units.logEmbedding, NumberField.Units.unitLattice, NumberField.Units.sum_mult_mul_log]
+    match: definition
+    note: >-
+      Mathlib defines the map for units and leaves out the coordinate of one
+      infinite place. The projection of H to the other coordinates is an
+      isomorphism, so the space logSpace K corresponds to H.
+    checked: 2026-12-25
+
+prop:logarithmic-embedding:
+  - decl: [NumberField.Units.sum_mult_mul_log, NumberField.Units.dirichletUnitTheorem.logEmbedding_eq_zero_iff, NumberField.Units.dirichletUnitTheorem.unitLattice_inter_ball_finite]
+    match: partial
+    note: >-
+      Part (1), and that a ball contains only finitely many elements of the
+      unit lattice. Part (2) for the units themselves follows, because the
+      kernel torsion K is finite.
+    checked: 2026-12-25
+
+lem:unit-large-at-one-place:
+  - decl: NumberField.Units.dirichletUnitTheorem.exists_unit
+    match: same
+    note: >-
+      The condition |u|_w < 1 is written as log |u|_w < 0.
+    checked: 2026-12-25
+
+thm:dirichlet-unit-theorem:
+  - decl: [NumberField.Units.rank, NumberField.Units.dirichletUnitTheorem.unitLattice_span_eq_top, NumberField.Units.unitLattice_rank, NumberField.Units.basisUnitLattice, NumberField.Units.fundSystem, NumberField.Units.exist_unique_eq_mul_prod]
+    match: same
+    note: >-
+      The rank is the number of the infinite places minus 1. The unit lattice
+      is that of the space without the coordinate of one infinite place, see
+      Definition~\ref{def:logarithmic-embedding}.
+    checked: 2026-12-25
+
+cor:unit-rank:
+  - decl: [NumberField.Units.rank_add_one_eq_nrRealPlaces_add_nrComplexPlaces, NumberField.Units.rank_add_nrComplexPlaces_add_one, NumberField.Units.rank_eq_zero_iff_card_infinitePlace_eq_one, NumberField.Units.rank_eq_zero_of_finrank_eq_one, NumberField.Units.rank_eq_zero_of_isTotallyComplex_of_finrank_eq_two, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two theorems say that the rank is r₁ + r₂ - 1 and n - r₂ - 1.
+      Both parts follow by listing the signatures with the rank 0 and the rank
+      1. The other theorems are the cases of ℚ and of quadratic fields. The
+      two equivalences were not found as statements in Tau Ceti at this
+      commit.
+    checked: 2026-12-25
+
+def:regulator:
+  - decl: [NumberField.Units.regOfFamily, NumberField.Units.regOfFamily_eq_det, NumberField.Units.abs_det_eq_abs_det, NumberField.Units.regulator, NumberField.Units.regulator_eq_regOfFamily_fundSystem, NumberField.Units.regulator_eq_det]
+    match: definition
+    note: >-
+      Mathlib defines the regulator of K as the covolume of the unit lattice,
+      and proves that it is the absolute value of the determinant.
+    checked: 2026-12-25
+
+prop:regulator-index:
+  - decl: [NumberField.Units.regulator_pos, NumberField.Units.regOfFamily_div_regulator, NumberField.Units.regOfFamily_ne_zero_iff, NumberField.Units.isMaxRank_iff_closure_finiteIndex, NumberField.Units.finiteIndex_iff_sup_torsion_finiteIndex]
+    match: same
+    note: >-
+      The index of a subgroup of infinite index is 0 in Mathlib. The last
+      sentence of the statement is the case of the index 1.
+    checked: 2026-12-25
+
+thm:units-quadratic-fields:
+  - decl: [TauCeti.NumberField.Units.card_units_of_isTotallyComplex_of_discr, TauCeti.NumberField.Units.torsion_eq_top_of_isTotallyComplex, TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal, NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one, TauCeti.NumberField.Units.generates_mod_torsion_iff_no_unit_between_real, TauCeti.NumberField.Units.regulator_eq_mult_log_of_rank_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2). In part (2) a unit ε > 1 generates the group together
+      with the roots of unity 1, -1 if and only if there is no unit between 1
+      and ε, and then the regulator is log ε. The description of the units by
+      the equation a² - db² = ±4, and part (3), were not found in Tau Ceti at
+      this commit.
+    checked: 2026-12-25
+
+cor:pell-equation:
+  - decl: [Pell.exists_of_not_isSquare, Pell.IsFundamental, Pell.IsFundamental.exists_of_not_isSquare, Pell.IsFundamental.eq_zpow_or_neg_zpow, Pell.IsFundamental.zpow_eq_one_iff, Pell.IsFundamental.y_le_y]
+    match: same
+    note: >-
+      Mathlib calls the solution with the smallest x > 1 and with y > 0
+      fundamental. By the last theorem it is also the one with the smallest y
+      > 0. That there are infinitely many solutions follows from
+      zpow_eq_one_iff.
+    checked: 2026-12-25
+
+ex:fundamental-units:
+  - decl: [TauCeti.NumberField.Sqrt5.closure_sup_torsion_eq_top, TauCeti.NumberField.Sqrt2.closure_sup_torsion_eq_top, TauCeti.NumberField.Cubic23.cubicUnitEliminationCertificate_sound]
+    source: tauceti
+    match: partial
+    note: >-
+      The fields ℚ(√5) and ℚ(√2) in (1), and the cubic field in (3), for which
+      the theorem says more: a unit η with η³ = η + 1 and the roots of unity
+      generate the group of units. The other examples were not found in Tau
+      Ceti at this commit.
+    checked: 2026-12-25
+
+def:finite-abelian-character:
+  - decl: [AddChar, AddChar.card_eq]
+    match: definition
+    note: >-
+      Mathlib writes G →* ℂˣ for the characters of a multiplicative group,
+      without a name of their own. AddChar A ℂ is the type of the characters of
+      an additive group A.
+    checked: 2026-12-25
+
+prop:finite-abelian-characters:
+  - decl: [MonoidHom.domRestrict_surjective, CommGroup.card_domRestrictHom_ker, CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity, monoidHomOfForallMemZpowers, monoidHomOfForallMemZpowers_apply_gen, CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity, CommGroup.monoidHomMonoidHomEquiv, CommGroup.apply_monoidHomMonoidHomEquiv]
+    match: same
+    note: >-
+      For characters with values in the units of any commutative monoid with
+      enough roots of unity, such as ℂ. The first two declarations give (1):
+      restriction is surjective, and its kernel has [G : H] elements. For (3)
+      the fourth and fifth declarations give a character of the group generated
+      by g with the value exp(2πi/n) at g, and by the first one it extends to G.
+    checked: 2026-12-26
+
+thm:character-orthogonality:
+  - decl: [sum_hom_units, AddChar.sum_eq_ite, AddChar.sum_apply_eq_ite]
+    match: same
+    note: >-
+      The first declaration is (1) for a multiplicative group. The other two are
+      (1) and (2) for additive groups.
+    checked: 2026-12-25
+
+def:dirichlet-character:
+  - decl: [DirichletCharacter, MulChar.map_nonunit, MulChar.one_apply, MulChar.IsQuadratic, DirichletCharacter.Even, DirichletCharacter.Odd]
+    match: definition
+    note: >-
+      In Mathlib a Dirichlet character is a function on ℤ/N, with values in any
+      commutative monoid with zero. Its values at integers are those of the
+      function of this page. The principal character is the unit element 1 of
+      the group of the Dirichlet characters. For the real characters Mathlib has
+      the predicate IsQuadratic, which says that the only values are 0, 1, and
+      -1.
+    checked: 2026-12-26
+
+prop:dirichlet-characters:
+  - decl: [MulChar.mulEquivToUnitHom, DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity, MulChar.star_eq_inv, MulChar.apply_mem_rootsOfUnity, DirichletCharacter.unit_norm_eq_one, MulChar.isQuadratic_iff_sq_eq_one]
+    match: partial
+    note: >-
+      Parts (1) to (3). A character is called quadratic if it takes only the
+      values 0, 1, and -1, which for complex values is the same as being real,
+      because the values at units have the absolute value 1.
+    checked: 2026-12-25
+  - decl: [DirichletCharacter.coprimeLevelEquiv, DirichletCharacter.coprimeLevelEquiv_apply, DirichletCharacter.isQuadratic_of_forall_im_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4), as an isomorphism of groups, and that a character with real
+      values is quadratic. Together with the declarations of Mathlib this is the
+      whole statement.
+    checked: 2026-12-25
+
+thm:dirichlet-character-orthogonality:
+  - decl: [MulChar.sum_eq_zero_of_ne_one, MulChar.sum_one_eq_card_units, DirichletCharacter.sum_char_inv_mul_char_eq]
+    match: partial
+    note: >-
+      Parts (1) and (2). The sum over the principal character is the number of
+      the units of ℤ/N, which is φ(N) by ZMod.card_units_eq_totient. In (2)
+      Mathlib has the value of χ at the inverse of b instead of the complex
+      conjugate of χ(b).
+    checked: 2026-12-26
+  - decl: [DirichletCharacter.intervalSum, DirichletCharacter.norm_intervalSum_le_level]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) with the bound N instead of φ(N)/2.
+    checked: 2026-12-26
+
+def:dirichlet-conductor:
+  - decl: [DirichletCharacter.changeLevel, DirichletCharacter.changeLevel_eq_cast_of_dvd', DirichletCharacter.FactorsThrough, DirichletCharacter.conductor, DirichletCharacter.IsPrimitive]
+    match: definition
+    note: >-
+      The character changeLevel h ψ is the character modulo N that ψ induces,
+      and FactorsThrough χ d says that d is an induced modulus of χ. The
+      conductor is the smallest element of the set of these numbers d.
+    checked: 2026-12-25
+
+prop:induced-modulus:
+  - decl: [ZMod.unitsMap_surjective, DirichletCharacter.FactorsThrough.existsUnique, DirichletCharacter.factorsThrough_iff_ker_unitsMap, DirichletCharacter.mem_conductorSet_iff_conductor_dvd]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third one is (2). Part (3)
+      follows from the last one: d is an induced modulus if and only if it is a
+      multiple of the conductor.
+    checked: 2026-12-25
+
+thm:primitive-character:
+  - decl: [DirichletCharacter.mem_conductorSet_iff_conductor_dvd, DirichletCharacter.primitiveCharacter, DirichletCharacter.changeLevel_primitiveCharacter, DirichletCharacter.primitiveCharacter_isPrimitive, DirichletCharacter.FactorsThrough.existsUnique, DirichletCharacter.conductor_changeLevel, DirichletCharacter.eq_one_iff_conductor_eq_one, DirichletCharacter.conductor_inv]
+    match: same
+    note: >-
+      For (3) let ψ modulo d induce χ. By conductor_changeLevel the conductor of
+      χ is that of ψ, so it is d if ψ is primitive, and then ψ = χ* by the
+      uniqueness in (2). In (4) the inverse of χ is its complex conjugate.
+    checked: 2026-12-25
+
+ex:dirichlet-characters-small:
+  - decl: [ZMod.χ₄, ZMod.χ₄_int_eq_if_mod_four, ZMod.χ₈, ZMod.χ₈_int_eq_if_mod_eight, ZMod.χ₈', ZMod.χ₈'_int_eq_if_mod_eight, ZMod.χ₈'_eq_χ₄_mul_χ₈, quadraticChar]
+    match: partial
+    note: >-
+      The character modulo 4 that is not principal, the two primitive characters
+      modulo 8, and the Legendre symbol as a character, for N = 3 and N = 5. The
+      values of these characters are in ℤ.
+    checked: 2026-12-26
+  - decl: [DirichletCharacter.subsingleton_of_le_two, DirichletCharacter.ext_of_level_four, DirichletCharacter.conductor_eq_four_of_apply_one_ne_apply_three, DirichletCharacter.ext_of_level_eight, DirichletCharacter.sq_eq_one_of_level_eight, DirichletCharacter.conductor_eq_eight_of_apply_one_ne_apply_five, DirichletCharacter.isPrimitive_of_ne_one_of_prime, DirichletCharacter.even_quadraticChar_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the statements on the characters modulo 4 and 8, without the
+      conductor 4 of a character modulo 8. By the last two declarations the
+      characters modulo 3 and 5 that are not principal are primitive, and the
+      Legendre symbol modulo p is even if and only if p ≡ 1 (mod 4). The
+      description of all characters modulo 5 and 6 was not found in Mathlib or
+      in Tau Ceti at these commits.
+    checked: 2026-12-26
+
+prop:jacobi-dirichlet-character:
+  - decl: [jacobiSym.mul_left, jacobiSym.mod_left, jacobiSym.eq_zero_iff_not_coprime, quadraticChar, quadraticChar_isQuadratic, quadraticChar_ne_one]
+    match: partial
+    note: >-
+      The properties of the Jacobi symbol in (1), and in (2) that the Legendre
+      symbol is a real character that is not principal. The character modulo n
+      of (1) is not defined there.
+    checked: 2026-12-26
+  - decl: [TauCeti.jacobiChar, TauCeti.jacobiChar_intCast, TauCeti.jacobiChar_isQuadratic, DirichletCharacter.isQuadratic_iff_eq_one_or_eq_quadraticChar, DirichletCharacter.isQuadratic_of_forall_im_eq_zero, DirichletCharacter.isPrimitive_quadraticChar, TauCeti.kroneckerChar, TauCeti.kroneckerChar_natCast, TauCeti.kroneckerSym_mul_sq, TauCeti.kroneckerSym_eq_jacobiSym, TauCeti.kroneckerChar_isQuadratic, TauCeti.kroneckerChar_eq_one_iff_isSquare, DirichletCharacter.eq_iff_eventually_apply_prime_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), and the next three are (2). The
+      character of (3) is the Kronecker character of 4D, whose modulus is 4|D|.
+      Its value at n is the Kronecker symbol (4D/n), which is the Jacobi symbol
+      (D/n) if n is odd and positive. By the last declaration two characters are
+      equal if they agree at all but finitely many prime numbers, which gives
+      the uniqueness in (3).
+    checked: 2026-12-26
+
+def:gauss-sum:
+  - decl: [gaussSum, ZMod.stdAddChar, ZMod.stdAddChar_coe]
+    match: definition
+    note: >-
+      Mathlib defines the Gauss sum of a multiplicative and an additive
+      character of a finite ring. The number τ(χ, n) is the case of the additive
+      character a ↦ exp(2πian/N) of ℤ/N, which is stdAddChar.mulShift n.
+    checked: 2026-12-25
+
+prop:gauss-sum-rules:
+  - decl: [gaussSum_mulShift_eq, MulChar.star_eq_inv, gaussSum_inv_eq_conj]
+    match: partial
+    note: >-
+      Parts (1) and (2), for finite commutative rings instead of ℤ/N. The
+      inverse of χ is its complex conjugate by the second declaration.
+    checked: 2026-12-25
+  - decl: [DirichletCharacter.gaussSum_mul_of_coprime, ZMod.sum_norm_sq_dft]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (3). The second one is the formula of Parseval
+      for the discrete Fourier transform on ℤ/N. The value of the transform of χ
+      at -n is τ(χ, n), so (4) is the case of the function χ. Together with the
+      declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+thm:gauss-sum-primitive:
+  - decl: [gaussSum_mulShift_of_isPrimitive, DirichletCharacter.norm_gaussSum_stdAddChar, gaussSum_inv_eq_conj, DirichletCharacter.IsPrimitive.inv]
+    match: same
+    note: >-
+      The first declaration is (1), and the second one is the absolute value in
+      (2). With the third one it gives the product in (2). Part (3) is (1) for
+      the inverse of χ, which is primitive by the last declaration and whose
+      Gauss sum is not 0.
+    checked: 2026-12-25
+
+prop:gauss-sum-imprimitive:
+  - decl: [DirichletCharacter.gaussSum_eq_moebius_mul, DirichletCharacter.gaussSum_one]
+    source: tauceti
+    match: same
+    note: >-
+      The character χ.primitiveCharacter there is χ*. The second declaration is
+      the case of the principal character.
+    checked: 2026-12-26
+
+thm:quadratic-gauss-sum:
+  - decl: gaussSum_sq
+    match: partial
+    note: >-
+      The square of the Gauss sum, for the quadratic characters of all finite
+      fields of odd characteristic. The sign of the Gauss sum was not found in
+      Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [TauCeti.gauss_quadraticChar_zmod, MulChar.gauss_zmod, TauCeti.quadraticExpSum_one_eq_gaussSum]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations give the value of the Gauss sum, and the third
+      one is its equality with the sum of the numbers exp(2πix²/p).
+    checked: 2026-12-25
+
+def:jacobi-sum:
+  - decl: jacobiSum
+    match: definition
+    note: >-
+      For multiplicative characters of any finite commutative ring.
+    checked: 2026-12-25
+
+prop:jacobi-sums:
+  - decl: [jacobiSum_mul_nontrivial, jacobiSum_nontrivial_inv, MulChar.exists_mulChar_orderOf, jacobiSum_mem_algebraAdjoin_of_pow_eq_one]
+    match: partial
+    note: >-
+      For all finite fields. The product formula in (1), part (2), and in (3)
+      the existence of a character of order 4 and that J(χ, χ) is in ℤ[i].
+    checked: 2026-12-25
+  - decl: TauCeti.norm_jacobiSum_of_mul_ne_one
+    source: tauceti
+    match: partial
+    note: >-
+      The absolute value of J(χ, ψ) in (1), for all finite fields. Its square is
+      the sum x² + y² in (3). Together with the declarations of Mathlib this is
+      the whole statement.
+    checked: 2026-12-25
+
+thm:polya-vinogradov:
+  - decl: [DirichletCharacter.norm_sum_Ico_le, DirichletCharacter.norm_sum_Icc_le_of_ne_one, DirichletCharacter.norm_intervalSum_le_maxIntervalSum, DirichletCharacter.maxIntervalSum_le_pow_mul_maxIntervalSum_primitiveCharacter]
+    source: tauceti
+    match: partial
+    note: >-
+      With the weaker bounds √N·(1 + log N) in (1) and 2√N·(1 + log N) in (2).
+      The second declaration is (2) for sums that begin with n = 1. The last two
+      declarations reduce the other sums to those of the primitive character χ*.
+    checked: 2026-12-26
+
+def:dirichlet-series:
+  - decl: [LSeries, LSeriesSummable, LSeries.abscissaOfAbsConv]
+    match: definition
+    note: >-
+      Mathlib takes functions f on ℕ with 0, where f(0) does not matter, and
+      defines the sum of the series only where it converges absolutely.
+      Elsewhere it is 0 there.
+    checked: 2026-12-25
+
+prop:dirichlet-series-convergence:
+  - decl: [LSeriesSummable_of_abscissaOfAbsConv_lt_re, LSeriesSummable.abscissaOfAbsConv_le, LSeries.abscissaOfAbsConv_le_of_le_const_mul_rpow]
+    match: partial
+    note: >-
+      Parts (1) and (2).
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeriesConverges, TauCeti.LSeriesConverges.abscissaOfConv_le, TauCeti.LSeries.abscissaOfAbsConv_le_abscissaOfConv_add_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for the abscissa in (3). The bound for the coefficients in
+      (3) is not among these declarations. For series that converge absolutely
+      it is LSeriesSummable.le_const_mul_rpow in Mathlib.
+    checked: 2026-12-26
+
+thm:dirichlet-series-holomorphic:
+  - decl: [LSeries_analyticOnNhd, LSeries.abscissaOfAbsConv_logPowMul, LSeries_iteratedDeriv]
+    match: same
+    checked: 2026-12-25
+
+thm:dirichlet-series-convolution:
+  - decl: [LSeries_add, LSeriesSummable.add, LSeries_smul, LSeriesSummable.smul, LSeries_convolution', LSeriesSummable.convolution, LSeries_delta]
+    match: same
+    note: >-
+      Part (3) follows from (2), because the Dirichlet series of ε is 1 by the
+      last declaration.
+    checked: 2026-12-25
+
+thm:dirichlet-series-uniqueness:
+  - decl: LSeries.eq_of_LSeries_eventually_eq
+    match: partial
+    note: >-
+      Under the stronger assumption that the two series agree for all
+      sufficiently large real numbers s.
+    checked: 2026-12-25
+
+thm:dirichlet-series-partial-sums:
+  - decl: [LSeries_eq_mul_integral, tendsto_sum_mul_atTop_nhds_one_sub_integral₀]
+    match: partial
+    note: >-
+      The integral formula. The first declaration is for a series that converges
+      absolutely. The second one is Abel summation. For the function x^(-s) with
+      Re s > r it says that the partial sums of the series tend to the integral,
+      also without absolute convergence.
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeriesConverges_of_sum_isBigO, TauCeti.LSeries.differentiableOn_mul_integral_of_isBigO, TauCeti.LSeries.norm_mul_integral_le_of_bound]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of the series, that the integral is a holomorphic
+      function, and its bound in the case r = 0. The bound for r > 0 is not
+      among these declarations.
+    checked: 2026-12-26
+
+thm:landau-dirichlet-series:
+  - decl: [TauCeti.LSeries.landau, TauCeti.LSeries.abscissaOfAbsConv_le_of_differentiableOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and it excludes even a holomorphic extension
+      to a disc around the abscissa. The second one is (2) under the assumption
+      that G(s) = L(f, s) for all complex s with Re s > c to the right of the
+      abscissa of absolute convergence, where this page assumes it only for real
+      numbers s.
+    checked: 2026-12-26
+
+def:completely-multiplicative-function:
+  - decl: MonoidWithZeroHom
+    match: related
+    note: >-
+      Mathlib uses the homomorphisms ℕ →*₀ ℂ, which are the completely
+      multiplicative functions with the value 0 at 0. A predicate for arithmetic
+      functions was not found in Mathlib at this commit, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [ArithmeticFunction.IsCompletelyMultiplicative, ArithmeticFunction.isCompletelyMultiplicative_iff]
+    source: tauceti
+    match: definition
+    checked: 2026-12-25
+
+thm:euler-product:
+  - decl: [EulerProduct.eulerProduct_hasProd, EulerProduct.eulerProduct, EulerProduct.eulerProduct_completely_multiplicative_hasProd, Summable.norm_lt_one]
+    match: general
+    note: >-
+      For functions with values in a complete normed commutative ring in (1) and
+      in a complete normed field in (2), and for sums without the factor n^(-s).
+      The theorem on this page is the case of the function f(n)·n^(-s).
+    checked: 2026-12-26
+
+prop:dirichlet-series-completely-multiplicative:
+  - decl: [ArithmeticFunction.IsCompletelyMultiplicative.LSeries_ne_zero, ArithmeticFunction.IsCompletelyMultiplicative.mul_moebius_pmul, ArithmeticFunction.LSeriesSummable_mul_vonMangoldt, ArithmeticFunction.IsCompletelyMultiplicative.LSeries_mul_vonMangoldt_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), and in (1) that L(f, s) ≠ 0. The second declaration says that f
+      and μf are inverse to each other for the Dirichlet convolution. With
+      Theorem~\ref{thm:dirichlet-series-convolution}(3) it gives the formula in
+      (1). The absolute convergence of the series of μf is not among these
+      declarations; it follows from |μ(n)| ≤ 1.
+    checked: 2026-12-26
+
+prop:dirichlet-series-examples:
+  - decl: [riemannZeta_ne_zero_of_one_lt_re, riemannZeta_eulerProduct_hasProd, ArithmeticFunction.LSeriesSummable_moebius_iff, ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius, ArithmeticFunction.LSeries_zeta_eq_riemannZeta, ArithmeticFunction.LSeriesSummable_vonMangoldt, ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-26
+  - decl: [TauCeti.LSeries.LSeriesSummable_sigmaC_iff, TauCeti.LSeries.LSeries_sigmaC, TauCeti.ArithmeticFunction.sigmaC_natCast, TauCeti.LSeriesHasSum_totient]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for sums of complex powers of the divisors, and part (3).
+      Together with the declarations of Mathlib this is the whole statement.
+    checked: 2026-12-26
+
+def:dirichlet-l-function:
+  - decl: [DirichletCharacter.LFunction, DirichletCharacter.LFunction_eq_LSeries, riemannZeta, zeta_eq_tsum_one_div_nat_cpow, DirichletCharacter.LFunction_modOne_eq]
+    match: definition
+    note: >-
+      Mathlib defines these functions on the whole plane, by the Hurwitz zeta
+      function. At a pole they have a value without meaning.
+    checked: 2026-12-25
+
+prop:dirichlet-l-function-half-plane:
+  - decl: [DirichletCharacter.LSeriesSummable_iff, DirichletCharacter.abscissaOfAbsConv_eq_one, LSeries_analyticOnNhd, DirichletCharacter.LSeries_ne_zero_of_one_lt_re, DirichletCharacter.LSeries_eulerProduct_hasProd, DirichletCharacter.LSeries.mul_mu_eq_one, DirichletCharacter.LSeries_twist_vonMangoldt_eq, DirichletCharacter.LSeries_changeLevel, DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta]
+    match: same
+    checked: 2026-12-25
+
+thm:dirichlet-l-function-continuation:
+  - decl: [differentiableAt_riemannZeta, riemannZeta_residue_one, DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta, DirichletCharacter.LFunctionTrivChar_residue_one, Nat.totient_eq_mul_prod_factors, DirichletCharacter.differentiable_LFunction, DirichletCharacter.LFunction_changeLevel, tendsto_sum_mul_atTop_nhds_one_sub_integral₀]
+    match: partial
+    note: >-
+      The extensions, the poles, and the residues in (1) and (2), that L(s, χ)
+      is holomorphic in (3), and part (4). The residue in (2) is given as the
+      product of the numbers 1 - 1/p, which is φ(N)/N by the fifth declaration.
+      The last declaration is Abel summation. With the integral formula of Tau
+      Ceti it shows that the sum of the series in (3) is L(s, χ).
+    checked: 2026-12-26
+  - decl: [TauCeti.riemannZeta_eq_one_add_inv_sub_integral_fract, TauCeti.LSeriesConverges_of_sum_isBigO, DirichletCharacter.LFunction_eq_mul_integral, DirichletCharacter.tendsto_sum_Icc_div_LFunction_one, DirichletCharacter.norm_LFunction_le_level_mul_norm_div_re]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral in (1), the convergence of the series in (3), the integral
+      formula for L(s, χ), that the sum of the series is L(s, χ) at s = 1, and
+      the bound in (3) with N instead of φ(N)/2.
+    checked: 2026-12-26
+
+lem:theta-poisson:
+  - decl: [HurwitzZeta.hasSum_int_evenKernel, HurwitzZeta.hasSum_int_cosKernel, HurwitzZeta.evenKernel_functional_equation, HurwitzZeta.hasSum_int_oddKernel, HurwitzZeta.hasSum_int_sinKernel, HurwitzZeta.oddKernel_functional_equation]
+    match: same
+    note: >-
+      The two sides of (1) are the functions evenKernel and cosKernel, and the
+      two sides of (2) are oddKernel and sinKernel.
+    checked: 2026-12-25
+
+lem:theta-dirichlet-character:
+  - decl: [DirichletCharacter.rootNumber, DirichletCharacter.norm_rootNumber, DirichletCharacter.rootNumber_mul_rootNumber_inv, Real.tsum_exp_neg_mul_int_sq]
+    match: partial
+    note: >-
+      The number W(χ), its absolute value, and the product W(χ)W(χ̄). The last
+      declaration is the formula for θ_χ in the case N = 1, the only one in
+      which a primitive character is principal.
+    checked: 2026-12-26
+  - decl: DirichletCharacter.IsPrimitive.gaussianThetaSeries_one_div
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for θ_χ if χ is not principal. There the sum is taken over n ≥
+      1, and the function has another variable u, with t = Nu². Its value at u
+      is u^(κ + 1/2)·θ_χ(t)/2, which is (t/N)^(κ/2 + 1/4)·θ_χ(t)/2. Together
+      with the declarations of Mathlib this is the whole statement.
+    checked: 2026-12-26
+
+thm:l-function-functional-equation:
+  - decl: [DirichletCharacter.completedLFunction, DirichletCharacter.LFunction_eq_completed_div_gammaFactor, DirichletCharacter.differentiable_completedLFunction, DirichletCharacter.differentiable_LFunction, DirichletCharacter.IsPrimitive.completedLFunction_one_sub, completedRiemannZeta_eq, differentiable_completedZeta₀, differentiableAt_riemannZeta, completedRiemannZeta_one_sub]
+    match: same
+    note: >-
+      The function Λ(s, χ) of this page is N^((s+κ)/2) times completedLFunction
+      χ s. With this factor the functional equation of Mathlib, in which N^(s -
+      1/2) occurs, becomes the one of this page.
+    checked: 2026-12-25
+
+cor:zeta-functional-equation:
+  - decl: [completedRiemannZeta_one_sub, riemannZeta_def_of_ne_zero, riemannZeta_one_sub, riemannZeta_zero]
+    match: same
+    checked: 2026-12-25
+
+cor:trivial-zeros:
+  - decl: [riemannZeta_eq_zero_iff_of_re_nonpos, riemannZeta_ne_zero_of_one_lt_re, DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos, DirichletCharacter.gammaFactor_eq_zero_iff_of_even, DirichletCharacter.gammaFactor_eq_zero_iff_of_odd, DirichletCharacter.LFunction_ne_zero_of_one_le_re]
+    match: partial
+    note: >-
+      The zeros, without the statement that they are simple.
+    checked: 2026-12-25
+  - decl: DirichletCharacter.meromorphicOrderAt_LFunction_of_re_neg
+    source: tauceti
+    match: partial
+    note: >-
+      The zeros with Re s < 0 are simple. For N = 1 this is the statement on the
+      zeta function. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-25
+
+ex:zeta-at-two:
+  - decl: [riemannZeta_two, hasSum_zeta_two]
+    match: same
+    checked: 2026-12-25
+
+lem:real-character-divisor-sums:
+  - decl: [DirichletCharacter.zetaMul, DirichletCharacter.isMultiplicative_zetaMul, DirichletCharacter.zetaMul_nonneg]
+    match: partial
+    note: >-
+      The inequality r(n) ≥ 0. The inequality r(m²) ≥ 1 was not found in Mathlib
+      or in Tau Ceti at these commits.
+    checked: 2026-12-25
+
+lem:three-four-one:
+  - decl: DirichletCharacter.norm_LSeries_product_ge_one
+    match: same
+    note: >-
+      With σ = 1 + x.
+    checked: 2026-12-25
+
+thm:l-function-at-one:
+  - decl: DirichletCharacter.LFunction_apply_one_ne_zero
+    match: same
+    checked: 2026-12-25
+
+thm:l-function-line-one:
+  - decl: [DirichletCharacter.LFunction_ne_zero_of_one_le_re, riemannZeta_ne_zero_of_one_le_re]
+    match: same
+    checked: 2026-12-25
+
+cor:critical-strip:
+  - decl: [riemannZeta_eq_zero_iff_of_re_nonpos, riemannZeta_ne_zero_of_one_le_re, DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos, DirichletCharacter.gammaFactor_eq_zero_iff_of_even, DirichletCharacter.gammaFactor_eq_zero_iff_of_odd, DirichletCharacter.LFunction_ne_zero_of_one_le_re]
+    match: same
+    checked: 2026-12-25
+
+prop:von-mangoldt-progression:
+  - decl: [ArithmeticFunction.vonMangoldt.residueClass, ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq, ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux]
+    match: partial
+    note: >-
+      Part (1), and part (2) with a function that is continuous for Re s ≥ 1.
+    checked: 2026-12-25
+  - decl: [ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The function of (2) is holomorphic near 1 and near every point s at which
+      no L(s, χ) is 0, so near every point with Re s ≥ 1. Together with the
+      declarations of Mathlib this is the whole statement.
+    checked: 2026-12-25
+
+thm:dirichlet-primes:
+  - decl: [Nat.infinite_setOfPred_prime_and_eq_mod, Nat.forall_exists_prime_gt_and_zmodEq, ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div, ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux, ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div]
+    match: partial
+    note: >-
+      Part (1), and the first estimate in (3). For this estimate Mathlib shows
+      that the sum of Λ(n)/n^s over the residue class, minus 1/(φ(N)(s - 1)),
+      extends to a continuous function for Re s ≥ 1, and that the powers of
+      prime numbers with exponent at least 2 contribute a bounded sum. In place
+      of (2) Mathlib has the weaker statement that the sum of the numbers (log
+      p)/p is infinite.
+    checked: 2026-12-26
+  - decl: [NumberField.Chebotarev.hasDirichletDensity_primesCongruent, NumberField.Set.hasDirichletDensity_zero_of_summable, NumberField.Set.HasDirichletDensity.unique]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for the prime ideals of the ring of integers of ℚ. If the sum of
+      the numbers 1/p were finite, the density of these prime numbers would be 0
+      by the second declaration, but it is 1/φ(N) by the first one, and by the
+      third one the density is unique. The second estimate in (3) was not found
+      in Mathlib or in Tau Ceti at these commits.
+    checked: 2026-12-26
+
+def:dirichlet-density:
+  - decl: NumberField.Set.HasDirichletDensity
+    match: definition
+    note: >-
+      For sets of prime ideals of the ring of integers of a number field K, of
+      which K = ℚ is the case of this page. The denominator is the sum over all
+      prime ideals instead of the logarithm.
+    checked: 2026-12-25
+  - decl: NumberField.Set.hasDirichletDensity_iff_tendsto_div_log_one_div_sub_one
+    source: tauceti
+    match: related
+    note: >-
+      The definition with the logarithm in the denominator is equivalent to that
+      of Mathlib.
+    checked: 2026-12-25
+
+thm:density-primes-progression:
+  - decl: NumberField.Chebotarev.hasDirichletDensity_primesCongruent
+    source: tauceti
+    match: same
+    note: >-
+      For the prime ideals of the ring of integers of ℚ, whose norms are the
+      prime numbers.
+    checked: 2026-12-25
+
+cor:density-quadratic-residue:
+  - decl: [TauCeti.Multiquadratic.hasDirichletDensity_setOf_jacobiSym_eq, TauCeti.Multiquadratic.infinite_setOf_jacobiSym_eq]
+    source: tauceti
+    match: same
+    note: >-
+      For a family of one integer D, and for the prime ideals of the ring of
+      integers of ℚ. The prime number 2 is not left out there, but a finite set
+      does not change the density. By the second declaration infinitely many p
+      satisfy (D/p) = -1 if D is not a square, which gives (2).
+    checked: 2026-12-25
+
+# 29-lattice-points-in-convex-sets
+
+thm:blichfeldt:
+  - decl: MeasureTheory.exists_pair_mem_lattice_not_disjoint_vadd
+    match: partial
+    note: >-
+      The case m = 1 without the compact case. It is stated for a countable
+      group that acts on a measure space, preserves the measure, and has a
+      fundamental domain. The conclusion is that two translates of the set by
+      different elements of the group are not disjoint.
+    checked: 2026-12-26
+
+thm:minkowski-convex-body:
+  - decl: [MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure,
+      MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_le_measure]
+    match: partial
+    note: >-
+      The case m = 1. The lattice is a countable subgroup with a fundamental
+      domain, and it is discrete in the second one, which is the compact case.
+    checked: 2026-12-26
+
+thm:minkowski-linear-forms:
+  - decl: [Matrix.exists_ne_zero_int_abs_sum_mul_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For the lattice ℤⁿ and a matrix whose determinant is not 0, with ≤ in
+      every inequality.
+    checked: 2026-12-26
+
+cor:simultaneous-approximation:
+  - decl: [TauCeti.simultaneous_dirichlet]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality |p_i − α_i q| ≤ 1/t is not strict there.
+    checked: 2026-12-26

@@ -1,0 +1,159 @@
+# Formalisations of statements of the area Abstract harmonic analysis (43-XX)
+# (see formal/README.md).
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:mean:
+  - decl: [TauCeti.Mean, TauCeti.Mean.boundedContinuousFunctionEquiv]
+    source: tauceti
+    match: general
+    note: >-
+      A mean is defined for a topological group, on the bounded uniformly continuous functions. The
+      second declaration identifies means on a discrete group with means on all bounded functions,
+      which is the definition here for a group. Means on a set without a group are not defined.
+    checked: 2026-12-25
+
+prop:means:
+  - decl: [TauCeti.Mean.ciInf_le_apply, TauCeti.Mean.apply_le_ciSup, TauCeti.Mean.abs_apply_le_norm, TauCeti.Mean.contentEquiv, TauCeti.Mean.isCompact_range_toWeakDual]
+    source: tauceti
+    match: partial
+    note: >-
+      For means on groups. The inequalities of part (1) without the converse, the bijection of part
+      (2) for discrete groups, and the compactness in part (3).
+    checked: 2026-12-25
+
+def:amenable-discrete-group:
+  - decl: [TauCeti.Amenable, TauCeti.Mean.IsLeftInvariant, TauCeti.amenable_iff_exists_boundedContinuousFunction_mean]
+    source: tauceti
+    match: general
+    note: >-
+      The definition for topological groups. The third declaration is the definition of this page,
+      for a group with the discrete topology. Invariant means on other sets are not defined.
+    checked: 2026-12-25
+
+thm:amenable-folner:
+  - decl: [TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt, TauCeti.amenable_iff_exists_finset, TauCeti.amenable_iff_hasFoelnerSets]
+    source: tauceti
+    match: same
+    note: >-
+      For groups with the discrete topology. The first declaration is the equivalence of (a) and
+      (b), where the sum over the finite set is small, and the second is the equivalence of (a) and
+      (c).
+    checked: 2026-12-25
+  - decl: [IsFoelner, maxFoelner]
+    match: related
+    note: >-
+      Mathlib defines Følner filters for the action of a group on a measure space. It does not
+      define amenable groups.
+    checked: 2026-12-25
+
+thm:amenable-permanence:
+  - decl: [TauCeti.Mean.isLeftInvariant_uniform, TauCeti.Amenable.of_commGroup, TauCeti.Amenable.of_injective, TauCeti.Amenable.of_surjective, TauCeti.amenable_iff_subgroup_quotient, TauCeti.Amenable.of_directed_of_iSup_eq_top, TauCeti.Amenable.of_forall_fg]
+    source: tauceti
+    match: general
+    note: >-
+      The four parts in order. Several of the statements hold for topological groups, and the
+      statement on extensions is an equivalence. For finite groups the declaration gives the
+      invariant mean.
+    checked: 2026-12-25
+
+cor:amenable-solvable-free:
+  - decl: [TauCeti.Amenable.of_finiteIndex, TauCeti.not_amenable_freeGroup, TauCeti.not_amenable_of_injective_freeGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The passage from a subgroup of finite index to the group in part (1), and part (2). That
+      solvable groups are amenable is not linked.
+    checked: 2026-12-25
+
+def:folner-sequence-invariant-measure:
+  - decl: IsFoelner
+    match: general
+    note: >-
+      The sets are indexed by a set with a filter, and they satisfy the
+      conditions only eventually. The measure is not assumed to be invariant.
+    checked: 2026-12-26
+
+prop:folner-sequences-invariant-means:
+  - decl: [IsFoelner.mean, IsFoelner.mean_univ_eq_one,
+      IsFoelner.mean_union_eq_add_of_disjoint, IsFoelner.mean_smul_eq_mean,
+      IsFoelner.amenable, IsFoelner.univ_of_isFiniteMeasure]
+    match: partial
+    note: >-
+      The first four are (1), where the limit is defined for every set and not
+      only for measurable sets, and the fifth is the existence of an invariant
+      finitely additive measure. The last is (2). Item (3) follows from the link
+      at the theorem on almost invariant sets.
+    checked: 2026-12-26
+
+# 02-convolution-of-measures
+
+def:convolution-of-measures:
+  - decl: MeasureTheory.Measure.mconv
+    match: definition
+    note: >-
+      The declaration is for a monoid that is written multiplicatively. The
+      attribute to_additive derives the version for sums from it, with the name
+      MeasureTheory.Measure.conv.
+    checked: 2026-12-26
+
+prop:integrals-for-convolutions:
+  - decl: [MeasureTheory.Measure.lintegral_mconv,
+      MeasureTheory.integrable_mconv_iff, MeasureTheory.integral_mconv]
+    match: same
+    note: >-
+      The first is (1), with one order of the integrals, and the others are (2).
+    checked: 2026-12-26
+
+thm:rules-for-convolution-of-measures:
+  - decl: [MeasureTheory.Measure.sfinite_mconv_of_sfinite,
+      MeasureTheory.Measure.probabilitymeasure_of_probabilitymeasures_mconv,
+      MeasureTheory.Measure.mconv_assoc, MeasureTheory.Measure.mconv_comm,
+      MeasureTheory.Measure.dirac_mconv, MeasureTheory.Measure.mconv_dirac,
+      MeasureTheory.Measure.dirac_one_mconv,
+      MeasureTheory.Measure.mconv_dirac_one,
+      MeasureTheory.Measure.dirac_mconv_dirac,
+      MeasureTheory.Measure.add_mconv, MeasureTheory.Measure.mconv_add,
+      MeasureTheory.Measure.mconv_smul_left,
+      MeasureTheory.Measure.mconv_smul_right,
+      MeasureTheory.Measure.map_mconv_monoidHom]
+    match: partial
+    note: >-
+      The first two are (1), without the formula for the total mass. Then come
+      (2), (3), the five declarations of (4), the four declarations of (5), and
+      (6) for a homomorphism of monoids.
+    checked: 2026-12-26
+
+cor:product-of-independent-variables:
+  - decl: ProbabilityTheory.IndepFun.map_mul_eq_map_mconv_map
+    match: general
+    note: >-
+      The measure on the domain is finite and need not be a probability measure.
+    checked: 2026-12-26
+
+prop:convolution-absolutely-continuous:
+  - decl: MeasureTheory.Measure.mconv_absolutelyContinuous
+    match: partial
+    note: >-
+      The case of an absolutely continuous second factor.
+    checked: 2026-12-26
+
+thm:convolution-of-densities:
+  - decl: [MeasureTheory.mlconvolution,
+      MeasureTheory.measurable_mlconvolution,
+      MeasureTheory.mconv_withDensity_eq_mlconvolution,
+      MeasureTheory.mlconvolution_assoc, MeasureTheory.mlconvolution_comm]
+    match: same
+    note: >-
+      They are the definition and the claims of the theorem, in the order of the
+      page.
+    checked: 2026-12-26
+
+ex:convolutions-of-measures:
+  - decl: [MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the equation μ * λ = λ in (2). The left invariant measure λ need
+      not be finite there.
+    checked: 2026-12-26

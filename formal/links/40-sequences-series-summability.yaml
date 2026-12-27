@@ -1,0 +1,193 @@
+# Formalisations of statements of the area Sequences, series, summability (40-XX)
+# (see formal/README.md).
+
+# 01-summable-families
+
+def:has-sum:
+  - decl: HasProd
+    match: definition
+    note: >-
+      Mathlib writes HasProd for products in a commutative monoid with a
+      topology, and the attribute to_additive derives HasSum, the notion of the
+      page, from it. The finite products converge along a filter on the finite
+      sets of indices. By default it is the filter of sections for the
+      inclusion, as on the page. The multiplication is not assumed to be
+      continuous.
+    checked: 2026-12-25
+
+def:summable:
+  - decl: Multipliable
+    match: definition
+    note: >-
+      Multipliable says that the family has some product, and the attribute
+      to_additive derives Summable from it.
+    checked: 2026-12-25
+
+def:tsum:
+  - decl: [tprod, HasProd.unique, HasProd.tprod_eq]
+    match: definition
+    note: >-
+      The attribute to_additive derives tsum, HasSum.unique, and
+      HasSum.tsum_eq from them. HasProd.unique is the uniqueness of the product
+      in a Hausdorff space, and by HasProd.tprod_eq the product tprod is then
+      the one of the page. In Mathlib tprod is defined without the
+      assumptions of the page: tsum is 0 for a family that is not summable, and
+      it is one of the sums if the space is not a Hausdorff space.
+    checked: 2026-12-25
+
+prop:finite-family-summable:
+  - decl: [hasProd_prod_of_ne_finset_one, hasProd_fintype]
+    match: same
+    note: >-
+      Stated for products. The attribute to_additive derives the versions for
+      sums. The second declaration is the case of a finite index set.
+    checked: 2026-12-25
+
+prop:sum-of-summable:
+  - decl: [HasProd.mul, Multipliable.mul, Multipliable.tprod_mul]
+    match: same
+    note: >-
+      Stated for products. The attribute to_additive derives HasSum.add,
+      Summable.add, and Summable.tsum_add. The last one assumes a Hausdorff
+      space, as on the page.
+    checked: 2026-12-25
+
+prop:summable-series:
+  - decl: HasProd.tendsto_prod_nat
+    match: same
+    note: >-
+      Stated for products. The attribute to_additive derives
+      HasSum.tendsto_sum_nat, the statement of the page.
+    checked: 2026-12-25
+
+lem:nonnegative-families:
+  - decl: [summable_of_sum_le, isLUB_hasProd, Summable.of_nonneg_of_le,
+      Multipliable.tprod_le_tprod, hasSum_iff_tendsto_nat_of_nonneg,
+      not_summable_iff_tendsto_nat_atTop_of_nonneg]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last two
+      are (3). The declarations isLUB_hasProd and Multipliable.tprod_le_tprod
+      are stated for products in an ordered commutative monoid, and the
+      attribute to_additive derives isLUB_hasSum and Summable.tsum_le_tsum from
+      them. By isLUB_hasSum the sum of a summable family is the supremum of its
+      finite sums, so these have an upper bound.
+    checked: 2026-12-25
+
+thm:cauchy-criterion-sum:
+  - decl: [multipliable_iff_cauchySeq_finset,
+      cauchySeq_finset_iff_prod_vanishing, multipliable_iff_vanishing,
+      Multipliable.vanishing]
+    match: same
+    note: >-
+      Stated for products. The attribute to_additive derives the versions for
+      sums. The first three declarations are the equivalences of (1) and (2), of
+      (2) and (3), and of (1) and (3). The first and the third one assume
+      completeness, and the second one does not. The last declaration is the
+      implication from (1) to (3) in every commutative topological group. With
+      the second one it gives the implication from (1) to (2) without
+      completeness, as on the page. The first declaration is stated for a
+      commutative monoid with a complete uniform structure. The group carries a uniform structure for
+      which the operations are uniformly continuous, and for a commutative
+      topological group there is exactly one that gives its topology.
+    checked: 2026-12-25
+
+prop:summable-tendsto-zero:
+  - decl: Multipliable.tendsto_cofinite_one
+    match: same
+    note: >-
+      Stated for products. The attribute to_additive derives
+      Summable.tendsto_cofinite_zero, by which the members of a summable family
+      tend to 0 along the filter of the sets with finite complement. This is the
+      statement of the page.
+    checked: 2026-12-25
+
+# 02-geometric-series
+
+thm:geometric-series:
+  - decl: [hasSum_geometric_of_abs_lt_one, tsum_geometric_of_abs_lt_one]
+    match: same
+    checked: 2026-12-25
+  - decl: NNReal.hasSum_geometric
+    match: related
+    note: >-
+      The same sum for the powers of a number r with 0 ≤ r < 1 in the monoid of
+      the nonnegative real numbers.
+    checked: 2026-12-25
+
+prop:geometric-comparison:
+  - decl: summable_one_div_pow_of_le
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-25
+  - decl: cauchySeq_finset_of_geometric_bound
+    match: partial
+    note: >-
+      The first claim of (2), for a real number r < 1 and any real number C.
+      The second claim follows from it by the definition of completeness.
+    checked: 2026-12-25
+
+thm:geometric-series-normed-ring:
+  - decl: hasSum_geometric_of_norm_lt_one
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-25
+  - decl: HasSummableGeomSeries
+    match: related
+    note: >-
+      The class of the normed rings, possibly without a unit, for which the
+      conclusion of (2) holds. Mathlib proves (2) as an instance of this class
+      without a name.
+    checked: 2026-12-25
+
+thm:alternating-series:
+  - decl: Antitone.tendsto_alternating_series_of_tendsto_zero
+    match: same
+    checked: 2026-12-25
+
+prop:dirichlet-test:
+  - decl: Antitone.cauchySeq_series_mul_of_tendsto_zero_of_bounded
+    match: partial
+    note: >-
+      The partial sums form a Cauchy sequence. Their convergence in a Banach
+      space follows by the definition of completeness.
+    checked: 2026-12-25
+
+# 03-p-series
+
+lem:cauchy-condensation:
+  - decl: summable_condensed_iff_of_nonneg
+    match: same
+    checked: 2026-12-25
+
+thm:p-series:
+  - decl: [Real.summable_one_div_nat_rpow, Real.summable_nat_rpow_inv]
+    match: same
+    note: >-
+      The families are indexed by all natural numbers. The member of index 0,
+      which has no counterpart on the page, does not change summability. Mathlib
+      defines the real powers of a positive number with the exponential function
+      and the logarithm. The page defines them as suprema of rational powers and
+      shows that the two definitions agree.
+    checked: 2026-12-25
+
+cor:p-series-integer:
+  - decl: [Real.summable_one_div_nat_pow, Real.summable_nat_pow_inv]
+    match: same
+    note: >-
+      The declarations say that the family of the terms is summable, which is
+      equivalent to the convergence of the series because the terms are
+      nonnegative. The families are indexed by all natural numbers, and the
+      member of index 0 does not change summability.
+    checked: 2026-12-25
+
+thm:harmonic-series:
+  - decl: [Real.tendsto_sum_range_one_div_nat_succ_atTop,
+      Real.not_summable_one_div_natCast]
+    match: partial
+    note: >-
+      The partial sums tend to infinity, and the family is not summable. The
+      lower bound for the partial sums is not a part of the declarations.
+    checked: 2026-12-25

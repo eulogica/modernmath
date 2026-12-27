@@ -1,0 +1,3448 @@
+# Formalisations of statements of the area Combinatorics (05-XX)
+# (see formal/README.md).
+
+# 01 Kőnig's infinity lemma
+
+def:locally-finite-graph:
+  - decl: SimpleGraph.LocallyFinite
+    match: definition
+    note: >-
+      LocallyFinite is given by an instance of finiteness for the set of neighbours of every vertex. Rays
+      have no name in Mathlib.
+    checked: 2026-12-23
+
+thm:koenig-ordered-sets:
+  - decl: [exists_seq_covby_of_forall_covby_finite, exists_orderEmbedding_covby_of_forall_covby_finite, exists_orderEmbedding_covby_of_forall_covby_finite_of_bot, IsStronglyAtomic, CovBy]
+    match: same
+    note: >-
+      CovBy a c, written a ⋖ c, says that c covers a, and the class IsStronglyAtomic is condition (1). The
+      second declaration gives the sequence as an order embedding of ℕ, and the third one is the case
+      of an infinite order with a least element, at which the sequence starts.
+    checked: 2026-12-22
+
+thm:koenig-infinity-lemma:
+  - decl: SimpleGraph.nonempty_ends_of_infinite
+    match: related
+    note: >-
+      An infinite, connected, and locally finite graph has an end, where an end is a compatible choice of a
+      connected component of the complement of every finite set of vertices. The statement on rays is not
+      in Mathlib, where Mathlib/Order/KonigLemma.lean lists it as still to be done.
+    checked: 2026-12-22
+
+cor:koenig-inverse-sequences:
+  - decl: exists_seq_forall_proj_of_forall_finite
+    match: same
+    note: >-
+      Stated for a family of maps π from α j to α i for all i ≤ j that is compatible with composition; it is
+      determined by the maps from α (i + 1) to α i, which are the maps p_i of the page.
+    checked: 2026-12-22
+
+prop:countable-graph-colouring:
+  - decl: SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom
+    match: general
+    note: >-
+      Stated for a graph with any set of vertices and for homomorphisms to a graph F with finitely many
+      vertices, with a hypothesis on all finite subgraphs. The colourings with k colours are
+      the homomorphisms to the complete graph with k vertices, and the restriction of a colouring to a subgraph
+      is a colouring.
+    checked: 2026-12-22
+
+# Batch 1 of the import of combinatorics from Mathlib (issue 313).
+
+# 02 Hindman's theorem
+
+def:finite-products:
+  - decl: [Hindman.FP, Hindman.FS]
+    match: definition
+    note: >-
+      FP a m says that m is a finite product of the sequence a. It is defined by induction, by the recursion of
+      Proposition~\ref{prop:finite-products}: the first term is a finite product, and if m is a finite
+      product of the sequence without its first term a₀, then so are m and a₀m for a. FS is the version for
+      additive semigroups.
+    checked: 2026-12-23
+
+prop:finite-products:
+  - decl: [Hindman.FP_drop_subset_FP, Hindman.FP.mul, Hindman.FP.singleton, Hindman.FP.mul_two, Hindman.FP.finsetProd]
+    match: partial
+    note: >-
+      FP_drop_subset_FP is the inclusion in the second assertion, and FP.mul is the fourth assertion. The third one
+      is the definition in Mathlib. FP.singleton, FP.mul_two, and FP.finsetProd say that single terms,
+      products of two terms in their order, and, in a commutative monoid, products over nonempty finite
+      sets of indices are finite products. The products a_F for sets F are not defined for semigroups
+      that are not commutative.
+    checked: 2026-12-23
+
+lem:idempotent-finite-products:
+  - decl: Hindman.exists_idempotent_ultrafilter_le_FP
+    match: same
+    note: >-
+      The ultrafilter U satisfies U * U = U, and U-almost all elements are finite products of a. Mathlib
+      generates the version for additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+thm:idempotent-finite-products:
+  - decl: [Hindman.exists_FP_of_large, Hindman.exists_idempotent_ultrafilter_le_FP]
+    match: same
+    note: >-
+      The two declarations are the two directions: a set that belongs to an idempotent ultrafilter contains all
+      finite products of a sequence, and the finite products of a sequence belong to an idempotent
+      ultrafilter, which then contains every larger set.
+    checked: 2026-12-23
+
+thm:hindman-partition-regular:
+  - decl: Hindman.FP_partition_regular
+    match: same
+    note: >-
+      For a finite set s of subsets whose union contains the finite products of a, one of its elements contains
+      the finite products of a sequence b. That these are also finite products of a follows when the
+      declaration is applied to the intersections of the elements of s with the set of the finite products of
+      a. Mathlib generates the version for additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+thm:hindman-semigroups:
+  - decl: Hindman.exists_FP_of_finite_cover
+    match: same
+    note: >-
+      The finitely many sets are the elements of a finite set of subsets whose union is the semigroup. Mathlib
+      generates the version for additive semigroups, Hindman.exists_FS_of_finite_cover, from it
+      (to_additive).
+    checked: 2026-12-23
+
+cor:hindman-integers:
+  - decl: Hindman.exists_FP_of_finite_cover
+    match: general
+    note: >-
+      Mathlib generates the version for additive semigroups, Hindman.exists_FS_of_finite_cover, from this
+      declaration (to_additive), and the corollary is its case for the positive integers. For the semigroup of the
+      natural numbers with zero it would say nothing, because 0 + 0 = 0.
+    checked: 2026-12-23
+
+# 03 The Hales-Jewett theorem
+
+def:combinatorial-line:
+  - decl: [Combinatorics.Subspace, Combinatorics.Subspace.toFun, Combinatorics.Subspace.IsMono, Combinatorics.Line, Combinatorics.Line.toFun, Combinatorics.Line.IsMono]
+    match: definition
+    note: >-
+      A term of Subspace η α ι is a map idxFun from ι to the sum of α and η that takes every value in η, so it
+      is a variable word with places ι and variables η, and not the set of its values. A term of
+      Line α ι is a map from ι to Option α that takes the value none, which plays the part of the
+      variable. IsMono says that the subspace or line is monochromatic.
+    checked: 2026-12-23
+
+prop:combinatorial-lines:
+  - decl: [Combinatorics.Subspace.coe_injective, Combinatorics.Line.coe_injective, Combinatorics.Line.horizontal, Combinatorics.Line.vertical, Combinatorics.Line.prod, Combinatorics.Line.toSubspace]
+    match: partial
+    note: >-
+      The first two declarations are the first part of the second assertion: if α has two elements, a variable
+      word is determined by the map that it defines. Line.horizontal, Line.vertical, and Line.prod are the
+      cases of the third assertion that the proof of the theorem uses, for lines, and Line.toSubspace is
+      the construction in the fourth assertion.
+    checked: 2026-12-23
+
+thm:hales-jewett:
+  - decl: Combinatorics.Line.exists_mono_in_high_dimension
+    match: partial
+    note: >-
+      For finite types α and κ there is a finite type ι such that every colouring of the maps from ι to α with
+      colours κ has a monochromatic line. This is the assertion for one dimension n, the number of elements
+      of ι. That it holds in all larger dimensions follows by fixing the additional coordinates, and is
+      not part of the declaration.
+    checked: 2026-12-23
+
+thm:hales-jewett-multidimensional:
+  - decl: [Combinatorics.Subspace.exists_mono_in_high_dimension, Combinatorics.Subspace.exists_mono_in_high_dimension_fin]
+    match: partial
+    note: >-
+      The variables form an arbitrary finite type η. The second declaration has words of length n, and like the
+      first one it is the assertion for one n. That it holds for all larger n follows by fixing the additional
+      coordinates.
+    checked: 2026-12-23
+
+cor:homothetic-copies:
+  - decl: Combinatorics.exists_mono_homothetic_copy
+    match: partial
+    note: >-
+      The declaration is for commutative monoids: there are a > 0, an element b, and a colour c such that a • s + b
+      has the colour c for every s in S. For semigroups without a neutral element one adds a fixed element of S to
+      all sums, as in the proof given here.
+    checked: 2026-12-23
+
+thm:van-der-waerden:
+  - decl: Combinatorics.exists_mono_homothetic_copy
+    match: partial
+    note: >-
+      For the monoid of the natural numbers and S = {1, …, k} the declaration gives a monochromatic
+      progression of length k, and with it the second part. The first part, on finite intervals, is listed in the
+      file as still to be done.
+    checked: 2026-12-23
+
+# 04 Hall's marriage theorem and Rado's selection principle
+
+thm:rado-selection:
+  - decl: [Finset.rado_selection_subtype, Finset.rado_selection, Set.Finite.rado_selection_subtype, Set.Finite.rado_selection]
+    match: same
+    note: >-
+      The first declaration has functions on the finite sets, as here. In the second one the functions are
+      defined everywhere, and their values outside the finite set do not matter. The last two are the same
+      for finite sets given as sets with a proof of finiteness.
+    checked: 2026-12-23
+
+thm:de-bruijn-erdos:
+  - decl: SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom
+    match: general
+    note: >-
+      If every finite subgraph of a graph G has a homomorphism to a fixed finite graph F, then G has one. For the
+      complete graph F with k vertices the homomorphisms are the colourings with k colours. The finite
+      subgraphs may have fewer edges than those in the theorem, so the hypothesis follows from the one given here.
+    checked: 2026-12-23
+
+def:distinct-representatives:
+  - decl: hallMatchingsOn
+    match: definition
+    note: >-
+      For a family t of finite sets and a finite set ι' of indices, hallMatchingsOn t ι' is the set of the
+      systems of distinct representatives of the members of the family with indices in ι'. Hall's condition has no
+      name in Mathlib; it is written out in the theorems.
+    checked: 2026-12-23
+
+lem:hall-finite:
+  - decl: Finset.all_card_le_biUnion_card_iff_existsInjective'
+    match: same
+    note: >-
+      The declaration is an equivalence, and one direction is the lemma.
+    checked: 2026-12-23
+
+thm:hall-selection:
+  - decl: Finset.all_card_le_biUnion_card_iff_exists_injective
+    match: same
+    note: >-
+      The index set is an arbitrary type, and the sets are finite sets (Finset) of elements of a type α.
+    checked: 2026-12-23
+
+cor:hall-relations:
+  - decl: [Fintype.all_card_le_rel_image_card_iff_exists_injective, Fintype.all_card_le_filter_rel_iff_exists_injective]
+    match: partial
+    note: >-
+      The first declaration is the first assertion. The second declaration is the case in which Y is finite. The
+      assertion on bijections is not stated for relations; for graphs see
+      Corollary~\ref{cor:hall-matchings}.
+    checked: 2026-12-23
+
+cor:hall-matchings:
+  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le, SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le]
+    match: partial
+    note: >-
+      The declarations say that the conditions are sufficient. They compare the numbers of elements of
+      arbitrary sets of vertices through Set.ncard, which is 0 for infinite sets, so only finite sets
+      matter in the hypothesis. That the conditions are necessary is not stated.
+    checked: 2026-12-23
+
+# 05 The pigeonhole principle
+
+thm:pigeonhole:
+  - decl: [Fintype.exists_lt_card_fiber_of_mul_lt_card, Fintype.exists_card_fiber_lt_of_card_lt_mul, Fintype.exists_le_card_fiber_of_mul_le_card, Fintype.exists_card_fiber_le_of_card_le_mul, Fintype.exists_ne_map_eq_of_card_lt]
+    match: same
+    note: >-
+      The first two declarations are the first assertion of (1) and (2), the next two are (3), and the last one is
+      the second assertion of (1). The sets X and Y are finite types. Mathlib has the same statements for a map
+      between finite sets of elements of arbitrary types.
+    checked: 2026-12-23
+
+prop:weighted-pigeonhole:
+  - decl: [Fintype.exists_lt_sum_fiber_of_nsmul_lt_sum, Fintype.exists_sum_fiber_lt_of_sum_lt_nsmul, Fintype.exists_le_sum_fiber_of_nsmul_le_sum, Fintype.exists_sum_fiber_le_of_sum_le_nsmul]
+    match: general
+    note: >-
+      The weights belong to a linearly ordered commutative monoid in which addition is cancellative and compatible
+      with the order, for example to the real numbers. The product |Y| b is the multiple of b by a natural number.
+    checked: 2026-12-23
+
+cor:pigeonhole-congruence:
+  - decl: Nat.exists_lt_modEq_of_infinite
+    match: partial
+    note: >-
+      The declaration is (2). The assertion (1) on finite sets of integers is not stated.
+    checked: 2026-12-23
+
+# 06 Sperner's theorem and the Ahlswede--Zhang identity
+
+def:set-family:
+  - decl: [Set.Sized, Finset.slice, IsAntichain, IsUpperSet]
+    match: definition
+    note: >-
+      A family is a finite set of finite sets, of type Finset (Finset α). For a family 𝒜 the family of its members
+      with r elements is Finset.slice 𝒜 r. The notions of antichain, up-set, and down-set are defined for arbitrary
+      relations and ordered sets, and they are used here for the inclusion of sets. The dual notion, IsLowerSet, is
+      generated by Mathlib from IsUpperSet.
+    checked: 2026-12-23
+
+def:shadow:
+  - decl: [Finset.shadow, Finset.upShadow]
+    match: definition
+    note: >-
+      The iterated shadows are the iterates of these functions.
+    checked: 2026-12-23
+
+prop:shadow-properties:
+  - decl: [Finset.shadow_mono, Finset.upShadow_monotone, Finset.mem_shadow_iterate_iff_exists_sdiff, Finset.mem_upShadow_iterate_iff_exists_sdiff, Set.Sized.shadow_iterate, Set.Sized.upShadow, Finset.shadow_compls, Finset.upShadow_compls]
+    match: partial
+    note: >-
+      The declarations are, in this order, (1), (2), (3), and (4). In (3) the assertion on the upper shadow is stated
+      for one step only, and that the iterated shadow is empty for k > r is not stated separately.
+    checked: 2026-12-23
+
+lem:local-lym:
+  - decl: [Finset.local_lubell_yamamoto_meshalkin_inequality_mul, Finset.local_lubell_yamamoto_meshalkin_inequality_div]
+    match: same
+    note: >-
+      The two declarations are the two forms of the inequality. The first one uses the subtraction of natural numbers,
+      n - r + 1, which is harmless for r ≤ n. The quotients in the second one belong to an arbitrary linearly ordered
+      semifield, for example to the rational numbers.
+    checked: 2026-12-23
+
+lem:sets-below-antichain:
+  - decl: [Finset.falling, Finset.le_card_falling_div_choose]
+    match: same
+    note: >-
+      The family of the sets with k elements that are contained in a member of 𝒜 is Finset.falling k 𝒜. The second
+      declaration is the inequality, in which n - k and n - r stand for k and r.
+    checked: 2026-12-23
+
+thm:lym:
+  - decl: [Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose, Finset.lubell_yamamoto_meshalkin_inequality_sum_inv_choose]
+    match: same
+    note: >-
+      The first declaration is the inequality for the sum over the sizes r, and the second one is the inequality for the
+      sum over the members of the antichain.
+    checked: 2026-12-23
+
+thm:sperner:
+  - decl: IsAntichain.sperner
+    match: partial
+    note: >-
+      The declaration is the inequality. That equality holds for the sets with ⌊n/2⌋ elements is not stated.
+    checked: 2026-12-23
+
+def:numbering:
+  - decl: [Numbering, Numbering.IsPrefix]
+    match: definition
+    note: >-
+      A numbering of a finite type X is a bijection from X to the type of the natural numbers less than the number of
+      elements of X, so the first element has the number 0.
+    checked: 2026-12-23
+
+prop:numbering-prefixes:
+  - decl: [Fintype.card_numbering, Numbering.card_prefixed, Numbering.dens_prefixed, Numbering.IsPrefix.subset_of_card_le_card, Numbering.disjoint_prefixed_prefixed]
+    match: same
+    note: >-
+      The first declaration is (1). The next two are (2), where the second one gives the proportion of the numberings
+      with the prefix A among all numberings. The last two are (3).
+    checked: 2026-12-23
+
+def:truncated-infimum:
+  - decl: [Finset.truncatedInf, Finset.truncatedSup]
+    match: definition
+    note: >-
+      Mathlib defines the truncated infimum for a finite subset of a meet-semilattice with a least and a greatest element,
+      and the truncated supremum for a finite subset of a join-semilattice with a greatest element. The definition here is
+      the case of the ordered set of all subsets of X.
+    checked: 2026-12-23
+
+prop:truncated-infimum:
+  - decl: [Finset.truncatedInf_le, Finset.le_truncatedSup, Finset.truncatedInf_of_isAntichain, Finset.truncatedSup_of_isAntichain, Finset.compl_truncatedSup, Finset.card_truncatedInf_union_add_card_truncatedInf_sups, Finset.card_truncatedSup_union_add_card_truncatedSup_infs]
+    match: same
+    note: >-
+      The first four declarations are (1), in greater generality, the next one is (2), for Boolean algebras, and the last
+      two are (3).
+    checked: 2026-12-23
+
+thm:ahlswede-zhang:
+  - decl: [AhlswedeZhang.infSum, AhlswedeZhang.infSum_eq_one]
+    match: same
+    note: >-
+      The first declaration is the sum on the left-hand side, taken over all subsets of X. The summand of the empty set is
+      0, because Lean defines the quotient 0/0 as 0.
+    checked: 2026-12-23
+
+cor:ahlswede-zhang-dual:
+  - decl: [AhlswedeZhang.supSum, AhlswedeZhang.supSum_of_univ_notMem, AhlswedeZhang.infSum_compls_add_supSum]
+    match: same
+    note: >-
+      The second declaration is the identity, and the third one is the relation to the sum for truncated infima from
+      which it follows. The sums run over all subsets of X and over all k < n; the summands of X and of k = 0 are 0 by
+      the convention for division by 0.
+    checked: 2026-12-23
+
+cor:lym-deficiency:
+  - decl: AhlswedeZhang.IsAntichain.le_infSum
+    match: partial
+    note: >-
+      The declaration says that the sum of the numbers 1/C(n,|A|) over the members of the antichain is at most the sum in
+      the Ahlswede--Zhang identity. The equality with the remaining summands is not stated.
+    checked: 2026-12-23
+
+# 07 The Kruskal--Katona theorem
+
+def:colex:
+  - decl: [Finset.Colex.instLE, "Finset.Colex.toColex_lt_toColex_iff_max'_mem"]
+    match: definition
+    note: >-
+      Mathlib defines A ≤ B for finite subsets of a partially ordered set: for every a in A \ B there is b in B \ A with
+      a ≤ b. The second declaration says that for linearly ordered sets this gives the order defined here. The finite
+      sets with this order form the type Colex (Finset α).
+    checked: 2026-12-23
+
+prop:colex-order:
+  - decl: [Finset.Colex.toColex_lt_toColex_iff_exists_forall_lt, Finset.Colex.instLinearOrder, Finset.Colex.toColex_le_toColex_of_subset, "Finset.Colex.toColex_sdiff_lt_toColex_sdiff'", Finset.Colex.insert_lt_insert, Finset.Colex.forall_lt_mono, Finset.Colex.toColex_image_lt_toColex_image]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), the next two are (3), and the last two are (4) and (5).
+    checked: 2026-12-23
+
+prop:colex-binary:
+  - decl: [Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex, Finset.orderIsoColex]
+    match: same
+    note: >-
+      The second declaration is the isomorphism of ordered sets from ℕ to the finite subsets of ℕ, which is the inverse
+      of the map in the proposition.
+    checked: 2026-12-23
+
+def:initial-segment:
+  - decl: [Finset.Colex.IsInitSeg, Finset.Colex.initSeg]
+    match: definition
+    note: >-
+      The number r is part of the first notion. The second one takes r to be the number of elements of S.
+    checked: 2026-12-23
+
+prop:initial-segments:
+  - decl: [Finset.Colex.IsInitSeg.total, Finset.Colex.isInitSeg_iff_exists_initSeg]
+    match: same
+    note: >-
+      The declarations are (1) and (2).
+    checked: 2026-12-23
+
+prop:shadow-initial-segment:
+  - decl: [Finset.Colex.shadow_initSeg, Finset.Colex.IsInitSeg.shadow]
+    match: same
+    note: >-
+      The declarations are the first and the last assertion.
+    checked: 2026-12-23
+
+def:compression:
+  - decl: [UV.compress, UV.compression, UV.IsCompressed]
+    match: general
+    note: >-
+      Mathlib defines compressions in a generalised Boolean algebra. The definition here is the case of the subsets of X.
+    checked: 2026-12-23
+
+prop:compression-properties:
+  - decl: [UV.compress_injOn, UV.compress_idem, UV.card_compression, UV.compression_idem, UV.compress_mem_compression_of_mem_compression, UV.card_compress, Set.Sized.uvCompression]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next three are the assertions of (2), and the last two are (3). In the first
+      one the map is injective on the members A of 𝒜 for which its value does not belong to 𝒜. That a family is
+      compressed if it contains the image of each of its members is not stated separately.
+    checked: 2026-12-23
+
+lem:shadow-compression:
+  - decl: [UV.shadow_compression_subset_compression_shadow, UV.card_shadow_compression_le]
+    match: same
+    note: >-
+      The declarations are the two assertions. Mathlib does not assume that U and V are disjoint.
+    checked: 2026-12-23
+
+thm:kruskal-katona:
+  - decl: Finset.kruskal_katona
+    match: same
+    note: >-
+      The set X is the set of the natural numbers less than n, and every finite linearly ordered set is isomorphic to such
+      a set.
+    checked: 2026-12-23
+
+cor:kruskal-katona-iterated:
+  - decl: Finset.iterated_kk
+    match: same
+    note: >-
+      As in the theorem, X is the set of the natural numbers less than n.
+    checked: 2026-12-23
+
+cor:kruskal-katona-lovasz:
+  - decl: Finset.kruskal_katona_lovasz_form
+    match: same
+    note: >-
+      As in the theorem, X is the set of the natural numbers less than n.
+    checked: 2026-12-23
+
+# 08 Intersecting families and correlation inequalities
+
+def:intersecting-family:
+  - decl: Set.Intersecting
+    match: general
+    note: >-
+      Mathlib defines intersecting subsets of a meet-semilattice with a least element: no two of their elements are
+      disjoint. The definition here is the case of the subsets of X.
+    checked: 2026-12-23
+
+prop:intersecting-bound:
+  - decl: [Set.Intersecting.card_le, Set.Intersecting.exists_card_eq, Set.Intersecting.is_max_iff_card_eq, "Set.Intersecting.isUpperSet'", Set.Intersecting.compl_notMem]
+    match: partial
+    note: >-
+      The first declaration is (1), the next two are (2), and the last two belong to (3), all for finite Boolean algebras
+      or more general ordered sets. The bound has the form 2|𝒜| ≤ 2^n. That one of the sets A and X \ A belongs to a
+      maximal family is not stated.
+    checked: 2026-12-23
+
+thm:erdos-ko-rado:
+  - decl: Finset.erdos_ko_rado
+    match: partial
+    note: >-
+      The declaration is the inequality, for the set X of the natural numbers less than n. The case r = 0 is included. The
+      case of equality is not stated.
+    checked: 2026-12-23
+
+thm:four-functions:
+  - decl: four_functions_theorem
+    match: same
+    note: >-
+      The functions have values in a linearly ordered commutative semiring, for example in the real numbers, and are assumed
+      to be nonnegative.
+    checked: 2026-12-23
+
+cor:meets-and-joins:
+  - decl: Finset.le_card_infs_mul_card_sups
+    match: same
+    note: >-
+      The notations s ⊼ t and s ⊻ t stand for the sets of the meets and of the joins.
+    checked: 2026-12-23
+
+cor:marica-schonheim:
+  - decl: [Finset.le_card_diffs_mul_card_diffs, Finset.card_le_card_diffs]
+    match: general
+    note: >-
+      The declarations hold for finite subsets of a generalised Boolean algebra.
+    checked: 2026-12-23
+
+thm:kleitman-correlation:
+  - decl: [IsUpperSet.le_card_inter_finset, IsLowerSet.le_card_inter_finset, IsUpperSet.card_inter_le_finset, IsLowerSet.card_inter_le_finset]
+    match: same
+    note: >-
+      The first two declarations are (1), for up-sets and for down-sets, and the last two are (2), one for each order of
+      the families.
+    checked: 2026-12-23
+
+thm:union-intersecting-families:
+  - decl: Finset.card_biUnion_le_of_intersecting
+    match: partial
+    note: >-
+      The declaration is the inequality. For s > n it has no content, because of the subtraction of natural numbers in the
+      exponent. The case of equality is not stated.
+    checked: 2026-12-23
+
+thm:holley:
+  - decl: holley
+    match: same
+    note: >-
+      The function h is called μ in Mathlib.
+    checked: 2026-12-23
+
+thm:fkg:
+  - decl: fkg
+    match: partial
+    note: >-
+      Mathlib assumes that the functions f and g are nonnegative. The general case follows by adding a constant.
+    checked: 2026-12-23
+
+# 09 Shattered sets and the Vapnik--Chervonenkis dimension
+
+def:down-compression:
+  - decl: [Finset.memberSubfamily, Finset.nonMemberSubfamily, Down.compression]
+    match: definition
+    note: >-
+      The first two declarations are the families 𝒜(x) and 𝒜(x̄), and the last one is the down-compression.
+    checked: 2026-12-23
+
+prop:down-compression:
+  - decl: [Down.card_compression, Finset.card_memberSubfamily_add_card_nonMemberSubfamily, Down.compression_idem]
+    match: partial
+    note: >-
+      The declarations are the assertions of (2). The assertions (1) and (3) are not stated in Mathlib, which uses an
+      induction on families instead.
+    checked: 2026-12-23
+
+def:shattering:
+  - decl: [Finset.Shatters, Finset.shatterer]
+    match: definition
+    note: >-
+      The second declaration is the family Sh(𝒜).
+    checked: 2026-12-23
+
+prop:shattering:
+  - decl: [Finset.shatterer_mono, Finset.isLowerSet_shatterer, Finset.shatters_empty, Finset.shatters_univ, Finset.shatterer_eq, Finset.shatterer_idem, Finset.shatterer_compress_subset_shatterer]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), the next two are (3), and the last one is (4).
+    checked: 2026-12-23
+
+thm:number-shattered-sets:
+  - decl: Finset.card_le_card_shatterer
+    match: same
+    note: >-
+      Mathlib's proof is by induction on families and does not use down-compressions.
+    checked: 2026-12-23
+
+def:vc-dimension:
+  - decl: Finset.vcDim
+    match: definition
+    note: >-
+      The dimension is the supremum of the numbers of elements of the shattered sets, which is 0 for the empty family.
+    checked: 2026-12-23
+
+prop:vc-dimension:
+  - decl: [Finset.vcDim_mono, Finset.vcDim_compress_le]
+    match: partial
+    note: >-
+      The declarations are (1) and (2). The assertion (3) is not stated.
+    checked: 2026-12-23
+
+thm:sauer-shelah:
+  - decl: [Finset.card_shatterer_le_sum_vcDim, Finset.card_le_card_shatterer]
+    match: partial
+    note: >-
+      The first declaration bounds the number of shattered sets by the sum, and together with the second one it gives the
+      inequality of the theorem. The case of equality is not stated.
+    checked: 2026-12-23
+
+def:dual-family:
+  - decl: Finset.dualFamily
+    match: definition
+    note: >-
+      The finite set X is an argument, and the members of 𝒜 need not be subsets of X.
+    checked: 2026-12-23
+
+thm:dual-vc-dimension:
+  - decl: [Finset.exists_shatters_of_dualFamily_shatters, Finset.vcDim_dualFamily_le]
+    match: same
+    note: >-
+      The declarations are (1) and (2). In the second one the dimension of 𝒜 is replaced by an upper bound d of it.
+    checked: 2026-12-23
+
+# Batch 3 of the import of combinatorics from Mathlib (issue 313).
+
+# 10 Graphs and degrees
+
+def:graph:
+  - decl: [SimpleGraph, SimpleGraph.edgeSet, SimpleGraph.neighborSet, SimpleGraph.completeGraph, SimpleGraph.emptyGraph, SimpleGraph.compl_adj]
+    match: definition
+    note: >-
+      SimpleGraph V is given by a symmetric and irreflexive relation of adjacency on a type V, all of
+      whose elements are vertices. This is the same as a set of two-element subsets of V, which is
+      edgeSet. The last declaration describes the complement.
+    checked: 2026-12-23
+
+def:subgraph:
+  - decl: [SimpleGraph.Subgraph, SimpleGraph.Subgraph.IsSpanning, SimpleGraph.induce, SimpleGraph.deleteEdges, SimpleGraph.edge]
+    match: definition
+    note: >-
+      A Subgraph has a set of vertices and a relation of adjacency. A spanning subgraph is also given as a
+      graph H on the same type of vertices with H ≤ G. The graph induce s G is G[s], on the type of the
+      elements of s, and deleteEdges removes a set of edges. G + vw is the supremum of G and the graph
+      edge v w.
+    checked: 2026-12-23
+
+def:graph-homomorphism:
+  - decl: [SimpleGraph.Hom, SimpleGraph.Embedding, SimpleGraph.Iso]
+    match: definition
+    note: >-
+      The three notions are those of maps between types with a relation, applied to the relations of
+      adjacency.
+    checked: 2026-12-23
+
+prop:graph-homomorphism-image:
+  - decl: [SimpleGraph.Copy.isoToSubgraph, SimpleGraph.Embedding.isoInduceRange, SimpleGraph.isContained_iff_exists_iso_subgraph]
+    match: same
+    note: >-
+      The first two declarations are the isomorphisms from G to its image, for an injective homomorphism,
+      which is called a copy, and for an embedding. The third one is the remark after the proposition.
+    checked: 2026-12-23
+
+def:vertex-degree:
+  - decl: [SimpleGraph.degree, SimpleGraph.IsRegularOfDegree, SimpleGraph.IsIsolated, SimpleGraph.minDegree, SimpleGraph.maxDegree]
+    match: definition
+    note: >-
+      The degree is defined for a vertex with a finite set of neighbours. For the graph without vertices
+      the minimum and the maximum degree are 0 in Mathlib.
+    checked: 2026-12-23
+
+prop:vertex-degree:
+  - decl: [SimpleGraph.degree_lt_card_verts, SimpleGraph.degree_compl, SimpleGraph.degree_le_of_le, SimpleGraph.Iso.degree_eq, SimpleGraph.Iso.card_edgeFinset_eq, SimpleGraph.Iso.minDegree_eq, SimpleGraph.Iso.maxDegree_eq]
+    match: partial
+    note: >-
+      The case of equality in (1) is not included, and (3) is stated for a graph H on the same vertices
+      with H ≤ G.
+    checked: 2026-12-23
+
+prop:maximal-number-of-edges:
+  - decl: [SimpleGraph.card_edgeFinset_le_card_choose_two, SimpleGraph.card_edgeFinset_top_eq_card_choose_two]
+    match: partial
+    note: >-
+      The declarations are the inequality and the number of edges of a complete graph. That no other graph
+      has so many edges is not stated.
+    checked: 2026-12-23
+
+thm:degree-sum:
+  - decl: SimpleGraph.sum_degrees_eq_twice_card_edges
+    match: same
+    note: >-
+      The sum is taken over all the vertices of a graph with finitely many vertices.
+    checked: 2026-12-23
+
+cor:odd-degree-vertices:
+  - decl: [SimpleGraph.even_card_odd_degree_vertices, SimpleGraph.exists_ne_odd_degree_of_exists_odd_degree]
+    match: same
+    note: >-
+      The two declarations are the two assertions.
+    checked: 2026-12-23
+
+def:bipartite-graph:
+  - decl: [SimpleGraph.IsBipartite, SimpleGraph.IsBipartiteWith, SimpleGraph.isBipartite_iff_exists_isBipartiteWith, completeBipartiteGraph]
+    match: definition
+    note: >-
+      IsBipartite says that there is a colouring of the vertices with two colours. IsBipartiteWith s t
+      says that s and t are disjoint and that every edge has one end in each of them. The union of s and t
+      need not contain the vertices without neighbours. The third declaration says that the two notions
+      agree.
+    checked: 2026-12-23
+
+prop:bipartite-degree-sum:
+  - decl: [SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges, SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges']
+    match: general
+    note: >-
+      The declarations are the two equalities. Vertices without neighbours may be left out of the two
+      sets.
+    checked: 2026-12-23
+
+cor:bipartite-number-of-edges:
+  - decl: [SimpleGraph.IsBipartiteWith.encard_edgeSet_le, SimpleGraph.IsBipartite.four_mul_encard_edgeSet_le, SimpleGraph.IsBipartite.subgraph]
+    match: general
+    note: >-
+      The graph may be infinite, with numbers of elements in ℕ∞. The second declaration has the inequality
+      in the form 4|E(G)| ≤ n².
+    checked: 2026-12-23
+
+# 11 Walks, paths, and cycles
+
+def:graph-walk:
+  - decl: [SimpleGraph.Walk, SimpleGraph.Walk.length, SimpleGraph.Walk.edges, SimpleGraph.Walk.IsTrail, SimpleGraph.Walk.IsPath, SimpleGraph.Walk.reverse, SimpleGraph.Walk.append]
+    match: definition
+    note: >-
+      Walk v w is the type of the walks from v to w. A walk is given by its steps, one after the other.
+      The last two declarations are the reverse and the concatenation.
+    checked: 2026-12-23
+
+prop:walk-contains-path:
+  - decl: [SimpleGraph.Walk.bypass_isPath, SimpleGraph.Walk.edges_bypass_subset_edges, SimpleGraph.Walk.length_bypass_le_length, SimpleGraph.Walk.isPath_of_length_eq_dist, SimpleGraph.Walk.IsPath.length_lt]
+    match: same
+    note: >-
+      The path obtained from a walk p is called p.bypass, and the first three declarations are (1). In (2)
+      the least length is given as the distance of the two vertices.
+    checked: 2026-12-23
+
+prop:walk-homomorphism:
+  - decl: [SimpleGraph.Walk.map, SimpleGraph.Walk.length_map, SimpleGraph.Walk.isTrail_map_iff_of_injective, SimpleGraph.Walk.isPath_map_iff_of_injective]
+    match: general
+    note: >-
+      For an injective homomorphism the image of a walk is a trail or a path if and only if the walk is
+      one.
+    checked: 2026-12-23
+
+def:graph-cycle:
+  - decl: [SimpleGraph.Walk.IsCycle, SimpleGraph.egirth, SimpleGraph.girth]
+    match: definition
+    note: >-
+      A cycle is defined as a closed trail of positive length whose vertices, without the first one, are
+      pairwise different. This is equivalent, as explained after the definition. egirth has values in ℕ∞,
+      as on the page, and girth is 0 for a graph without cycles.
+    checked: 2026-12-23
+
+prop:finding-cycles:
+  - decl: [SimpleGraph.Walk.IsCircuit.isCycle_cycleBypass, SimpleGraph.Walk.length_cycleBypass_le_length, SimpleGraph.Walk.IsPath.exists_isCycle_of_ne]
+    match: same
+    note: >-
+      A circuit is a closed trail of positive length. The first two declarations are (1), for a cycle
+      constructed from the circuit. The third one is (2), where the cycle consists of a part of one path
+      and of the reverse of a part of the other one.
+    checked: 2026-12-23
+
+thm:bipartite-odd-cycles:
+  - decl: SimpleGraph.isBipartite_iff_forall_walk_even_length
+    match: partial
+    note: >-
+      The declaration is the equivalence of (1) and (2). Cycles are not mentioned.
+    checked: 2026-12-23
+
+def:adjacency-matrix:
+  - decl: SimpleGraph.adjMatrix
+    match: definition
+    note: >-
+      The entries may belong to any type with 0 and 1.
+    checked: 2026-12-23
+
+thm:adjacency-matrix-powers:
+  - decl: [SimpleGraph.adjMatrix_pow_apply_eq_card_walk, SimpleGraph.adjMatrix_mul_self_apply_self]
+    match: general
+    note: >-
+      The entries may belong to any semiring.
+    checked: 2026-12-23
+
+# 12 Connected graphs
+
+def:connected-graph:
+  - decl: [SimpleGraph.Reachable, SimpleGraph.Preconnected, SimpleGraph.Connected, SimpleGraph.ConnectedComponent, SimpleGraph.ConnectedComponent.supp, SimpleGraph.reachable_is_equivalence]
+    match: definition
+    note: >-
+      Reachable v w says that there is a walk from v to w. A graph is preconnected if any two vertices are
+      joined, and connected if it also has a vertex. A ConnectedComponent is an equivalence class of this
+      relation, and supp is its set of vertices.
+    checked: 2026-12-23
+
+prop:graph-components:
+  - decl: [SimpleGraph.iUnion_connectedComponentSupp, SimpleGraph.pairwise_disjoint_supp_connectedComponent, SimpleGraph.ConnectedComponent.mem_supp_of_adj_mem_supp, SimpleGraph.ConnectedComponent.connected_toSimpleGraph, SimpleGraph.ConnectedComponent.maximal_connected_induce_iff, SimpleGraph.card_connectedComponent_eq_one_iff, SimpleGraph.Connected.map, SimpleGraph.Connected.mono]
+    match: same
+    note: >-
+      The first three declarations are (1), the next three are (2), and the last two are (3).
+    checked: 2026-12-23
+
+prop:connected-boundary:
+  - decl: SimpleGraph.Walk.exists_boundary_dart
+    match: partial
+    note: >-
+      The declaration says that a walk from a vertex in S to a vertex outside S has an edge that leaves S.
+      This is the argument for one direction. The converse is not stated.
+    checked: 2026-12-23
+
+prop:connected-union:
+  - decl: SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint
+    match: same
+    note: >-
+      Stated for a set S of sets of vertices and its union.
+    checked: 2026-12-23
+
+prop:connected-or-complement:
+  - decl: SimpleGraph.connected_or_connected_compl
+    match: partial
+    note: >-
+      The bound for the length of the walks is not included.
+    checked: 2026-12-23
+
+prop:connected-enumeration:
+  - decl: SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial
+    match: partial
+    note: >-
+      The declaration is the consequence that G - v is connected for some vertex v. The enumeration is not
+      in Mathlib.
+    checked: 2026-12-23
+
+cor:connected-number-of-edges:
+  - decl: SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one
+    match: same
+    note: >-
+      The numbers of elements are given by Nat.card, which is 0 for infinite sets, so for infinite graphs
+      the inequality says nothing.
+    checked: 2026-12-23
+
+def:bridge:
+  - decl: [SimpleGraph.IsBridge, SimpleGraph.isBridge_iff]
+    match: definition
+    note: >-
+      IsBridge is defined for every pair of vertices. A pair that is not an edge is a bridge in this sense
+      if its two vertices are not joined.
+    checked: 2026-12-23
+
+prop:bridge:
+  - decl: [SimpleGraph.isBridge_iff_forall_walk_mem_edges, SimpleGraph.isBridge_iff_forall_cycle_notMem, SimpleGraph.Reachable.reachable_deleteEdges_of_not_isBridge, SimpleGraph.Preconnected.connected_deleteEdges_of_not_isBridge]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third one is (2), and the fourth one is the last assertion.
+      The description of the components in (3) is not included.
+    checked: 2026-12-23
+
+def:edge-connectivity:
+  - decl: [SimpleGraph.IsEdgeReachable, SimpleGraph.IsEdgeConnected, SimpleGraph.isEdgeConnected_iff]
+    match: definition
+    note: >-
+      The number k belongs to ℕ∞. The graph without vertices is k-edge-connected in Mathlib. The sets that
+      are removed may contain pairs that are not edges, which makes no difference.
+    checked: 2026-12-23
+
+prop:edge-connectivity:
+  - decl: [SimpleGraph.IsEdgeReachable.trans, SimpleGraph.IsEdgeReachable.anti, SimpleGraph.IsEdgeReachable.le_degree, SimpleGraph.IsEdgeConnected.le_degree, SimpleGraph.isEdgeConnected_add_one, SimpleGraph.isEdgeConnected_one, SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge, SimpleGraph.isBridge_iff_not_isEdgeReachable_two]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), the fifth one is (3), and the others are
+      (4). In (3) the quantifier ranges over all pairs e, also those that are not edges, and so it
+      includes G itself.
+    checked: 2026-12-23
+
+# 13 Eulerian trails
+
+def:eulerian-trail:
+  - decl: SimpleGraph.Walk.IsEulerian
+    match: definition
+    note: >-
+      The declaration says that every edge of the graph occurs exactly once among the edges of the walk.
+    checked: 2026-12-23
+
+prop:eulerian-trail-degrees:
+  - decl: [SimpleGraph.Walk.IsEulerian.even_degree_iff, SimpleGraph.Walk.IsEulerian.card_odd_degree]
+    match: partial
+    note: >-
+      Stated for graphs with finitely many vertices. The first declaration says that the degree of w is
+      even if and only if the trail is closed or w is different from both of its ends.
+    checked: 2026-12-23
+
+thm:euler-tours:
+  - decl: [SimpleGraph.Walk.IsEulerian.even_degree_iff, SimpleGraph.Walk.IsEulerian.card_odd_degree]
+    match: partial
+    note: >-
+      The declarations say that the conditions are necessary. That they are sufficient is not in Mathlib,
+      where Mathlib/Combinatorics/SimpleGraph/Trails.lean lists it as still to be done.
+    checked: 2026-12-23
+
+# 14 Trees and forests
+
+def:graph-tree:
+  - decl: [SimpleGraph.IsAcyclic, SimpleGraph.IsTree]
+    match: definition
+    note: >-
+      Leaves and spanning trees have no names in Mathlib.
+    checked: 2026-12-23
+
+prop:forest-characterisations:
+  - decl: [SimpleGraph.isAcyclic_iff_forall_isBridge, SimpleGraph.isAcyclic_iff_path_unique]
+    match: same
+    note: >-
+      The declarations are the equivalences of (1) with (2) and with (3).
+    checked: 2026-12-23
+
+thm:tree-characterisations:
+  - decl: [SimpleGraph.isTree_iff_existsUnique_path, SimpleGraph.isTree_iff_minimal_connected, SimpleGraph.isTree_iff_maximal_isAcyclic]
+    match: same
+    note: >-
+      The declarations are the equivalences of (1) with (2), (3), and (4). In the last two the graph is
+      minimal among the connected graphs, and maximal among the graphs without cycles, with the same
+      vertices.
+    checked: 2026-12-23
+
+thm:spanning-trees:
+  - decl: [SimpleGraph.maximal_isAcyclic_iff_reachable_eq, SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic, SimpleGraph.Connected.exists_isTree_le_of_le_of_isAcyclic, SimpleGraph.Connected.exists_isTree_le]
+    match: same
+    note: >-
+      That two graphs have components with the same vertex sets is expressed by the equality of the
+      relations of being joined.
+    checked: 2026-12-23
+
+cor:forest-bipartite:
+  - decl: SimpleGraph.IsAcyclic.isBipartite
+    match: same
+    note: >-
+      The graph may be infinite, as on the page.
+    checked: 2026-12-23
+
+prop:tree-leaves:
+  - decl: [SimpleGraph.IsTree.exists_ne_and_degree_eq_one, SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one, SimpleGraph.IsAcyclic.induce]
+    match: same
+    note: >-
+      The first declaration is (1), for a tree with finitely many edges. The other two together give (2),
+      and they hold for infinite graphs as well.
+    checked: 2026-12-23
+
+thm:forest-number-of-edges:
+  - decl: SimpleGraph.IsAcyclic.ncard_edgeSet_add_card_connectedComponent
+    match: same
+    note: >-
+      Stated as |E(G)| + c = n.
+    checked: 2026-12-23
+
+cor:tree-number-of-edges:
+  - decl: [SimpleGraph.isTree_iff_connected_and_card, SimpleGraph.isTree_iff_isAcyclic_and_ncard_edgeSet_add_one_eq_card, SimpleGraph.exists_isCycle_of_card_le]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third one is (2). The number of edges is given by the
+      equality |E(G)| + 1 = n.
+    checked: 2026-12-23
+
+# 15 Distance in graphs
+
+def:graph-distance:
+  - decl: [SimpleGraph.edist, SimpleGraph.dist]
+    match: definition
+    note: >-
+      edist has values in ℕ∞, as on the page. dist has values in ℕ, and it is 0 for vertices that are not
+      joined.
+    checked: 2026-12-23
+
+prop:graph-distance:
+  - decl: [SimpleGraph.edist_eq_zero_iff, SimpleGraph.edist_comm, SimpleGraph.edist_triangle, SimpleGraph.edist_eq_one_iff_adj, SimpleGraph.Walk.isPath_of_length_eq_dist, SimpleGraph.length_eq_dist_of_subwalk, SimpleGraph.Adj.diff_dist_adj]
+    match: same
+    note: >-
+      The first three declarations are (1), the fourth one is (2), the next two are (3), and the last one
+      is (4).
+    checked: 2026-12-23
+
+prop:graph-distance-homomorphism:
+  - decl: [SimpleGraph.Hom.edist_le, SimpleGraph.Iso.edist_eq, SimpleGraph.edist_anti]
+    match: same
+    note: >-
+      The third declaration is for two graphs G ≤ G' with the same vertices. The case of a subgraph with
+      fewer vertices is contained in the first one.
+    checked: 2026-12-23
+
+def:graph-diameter:
+  - decl: [SimpleGraph.eccent, SimpleGraph.ediam, SimpleGraph.radius, SimpleGraph.center]
+    match: definition
+    note: >-
+      The values belong to ℕ∞. The graph without vertices is allowed.
+    checked: 2026-12-23
+
+prop:radius-diameter:
+  - decl: [SimpleGraph.radius_le_ediam, SimpleGraph.ediam_le_two_mul_radius, SimpleGraph.radius_ne_top_iff, SimpleGraph.connected_iff_ediam_ne_top, SimpleGraph.connected_of_ediam_ne_top, SimpleGraph.ediam_eq_one]
+    match: same
+    note: >-
+      The first two declarations are (1). The next two are (2) for finite graphs, and the fifth one is (2) for all graphs. The last one is (3) for
+      graphs with at least two vertices.
+    checked: 2026-12-23
+
+prop:girth-diameter:
+  - decl: [SimpleGraph.three_le_egirth, SimpleGraph.egirth_eq_top, SimpleGraph.egirth_anti, SimpleGraph.egirth_le_two_mul_ediam_add_one]
+    match: same
+    note: >-
+      The first three declarations are (1), and the last one is (2). The third one is for two graphs with
+      the same vertices.
+    checked: 2026-12-23
+
+# Batch 4 of the import of combinatorics from Mathlib (issue 313).
+
+# 16 Cliques, independent sets, and vertex covers
+
+def:graph-clique:
+  - decl: [SimpleGraph.IsClique, SimpleGraph.IsNClique, SimpleGraph.IsIndepSet, SimpleGraph.IsNIndepSet, SimpleGraph.cliqueNum, SimpleGraph.indepNum]
+    match: definition
+    note: >-
+      IsNClique n s and IsNIndepSet n s say that the finite set s has n elements and is a clique or an
+      independent set. The numbers are defined for every graph as suprema of sets of natural numbers. If
+      the set is not bounded, this supremum is 0 in Mathlib.
+    checked: 2026-12-23
+
+prop:clique-complement:
+  - decl: [SimpleGraph.isClique_compl, SimpleGraph.isIndepSet_compl, SimpleGraph.cliqueNum_compl, SimpleGraph.indepNum_compl]
+    match: same
+    note: >-
+      The last two declarations need no finiteness.
+    checked: 2026-12-23
+
+prop:clique-complete-subgraph:
+  - decl: [SimpleGraph.induce_eq_top, SimpleGraph.not_cliqueFree_iff_top_isContained, SimpleGraph.IsClique.finsetMap, SimpleGraph.CliqueFree.anti_isContained, SimpleGraph.is3Clique_iff_exists_cycle_length_three]
+    match: partial
+    note: >-
+      The declarations are (1), (2), (3), and (4) in this order, with two of them for (3). CliqueFree n
+      says that there is no clique with n elements, and G ⊑ H says that there is an injective homomorphism
+      from G to H. The inequality of the clique numbers in (3) is not stated.
+    checked: 2026-12-23
+
+prop:clique-number:
+  - decl: [SimpleGraph.cliqueNum_ne_zero_of_finite, SimpleGraph.cliqueNum_le_natCard, SimpleGraph.cliqueNum_eq_natCard, SimpleGraph.cliqueNum_bot, SimpleGraph.cliqueFree_two]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). The fourth one says that an edgeless
+      graph has the clique number 1. The converse is only stated for cliques with two elements, in the
+      last declaration.
+    checked: 2026-12-23
+
+prop:triangle-free-neighbourhoods:
+  - decl: SimpleGraph.isIndepSet_neighborSet_of_triangleFree
+    match: same
+    note: >-
+      A graph without triangles is a graph with CliqueFree 3.
+    checked: 2026-12-23
+
+def:vertex-cover:
+  - decl: [SimpleGraph.IsVertexCover, SimpleGraph.vertexCoverNum]
+    match: definition
+    note: >-
+      The vertex cover number is defined for every graph, as an element of ℕ∞. It is the infimum of the
+      numbers of elements of the vertex covers.
+    checked: 2026-12-23
+
+prop:vertex-cover-complement:
+  - decl: [SimpleGraph.isIndepSet_compl_iff_isVertexCover, SimpleGraph.isVertexCover_compl]
+    match: partial
+    note: >-
+      The declarations are the first assertion, for a set and for its complement. The equality of the
+      numbers is not stated.
+    checked: 2026-12-23
+
+prop:vertex-cover-number:
+  - decl: [SimpleGraph.vertexCoverNum_eq_zero, SimpleGraph.vertexCoverNum_le_card_sub_one, SimpleGraph.vertexCoverNum_top, SimpleGraph.vertexCoverNum_le_encard_edgeSet, SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum]
+    match: general
+    note: >-
+      The declarations hold for infinite graphs too, with values in ℕ∞. The second and the third one are
+      (2).
+    checked: 2026-12-23
+
+# 17 Colourings of graphs
+
+def:graph-colouring:
+  - decl: [SimpleGraph.Coloring, SimpleGraph.Coloring.colorClass, SimpleGraph.Colorable, SimpleGraph.chromaticNumber]
+    match: definition
+    note: >-
+      A colouring is defined as a homomorphism to a complete graph. The colours of the n-colourings are
+      the elements of Fin n, which are 0, …, n - 1. The chromatic number is an element of ℕ∞.
+    checked: 2026-12-23
+
+prop:colouring-homomorphism:
+  - decl: [SimpleGraph.Coloring, SimpleGraph.Coloring.colorable, SimpleGraph.Colorable.mono, SimpleGraph.chromaticNumber_le_iff_colorable, SimpleGraph.Colorable.of_hom, SimpleGraph.chromaticNumber_mono_of_hom, SimpleGraph.chromaticNumber_mono, SimpleGraph.chromaticNumber_congr]
+    match: same
+    note: >-
+      The first assertion is the definition of Coloring. The next three declarations are (2), and the last
+      four are (3) and its consequences for subgraphs with the same vertices and for isomorphic graphs.
+    checked: 2026-12-23
+
+prop:colour-classes:
+  - decl: [SimpleGraph.Coloring.isIndepSet_colorClass, SimpleGraph.Coloring.colorClasses_isPartition, SimpleGraph.partitionable_iff_colorable]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2). Partitionable n says that there is a
+      partition of the vertices into at most n independent sets.
+    checked: 2026-12-23
+
+prop:chromatic-number-bounds:
+  - decl: [SimpleGraph.IsClique.card_le_chromaticNumber, SimpleGraph.cliqueNum_le_chromaticNumber, SimpleGraph.chromaticNumber_le_card, SimpleGraph.chromaticNumber_eq_card_iff, SimpleGraph.chromaticNumber_top_eq_top_of_infinite]
+    match: partial
+    note: >-
+      The declarations are (1), the first two inequalities in (2), (3), and (4) in this order. The
+      inequality with the independence number in (2) is not stated.
+    checked: 2026-12-23
+
+prop:small-chromatic-number:
+  - decl: [SimpleGraph.chromaticNumber_eq_zero_iff, SimpleGraph.chromaticNumber_eq_one_iff, SimpleGraph.chromaticNumber_le_two_iff_isBipartite, SimpleGraph.isBipartite_iff_exists_isBipartiteWith, SimpleGraph.isBipartite_iff_forall_walk_even_length]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2). In Mathlib a bipartite graph is defined as a
+      2-colourable graph, and the fourth declaration says that this holds if and only if there is a
+      bipartition. The last one is about closed walks.
+    checked: 2026-12-23
+
+prop:chromatic-number-components:
+  - decl: SimpleGraph.colorable_iff_forall_connectedComponent
+    match: partial
+    note: >-
+      The declaration is the first assertion. The second one is not stated.
+    checked: 2026-12-23
+
+prop:surjective-colourings:
+  - decl: [SimpleGraph.le_chromaticNumber_iff_forall_surjective, SimpleGraph.chromaticNumber_eq_iff_forall_surjective]
+    match: same
+    note: >-
+      The two declarations are the two assertions.
+    checked: 2026-12-23
+
+prop:chromatic-number-cycles:
+  - decl: [SimpleGraph.chromaticNumber_pathGraph, SimpleGraph.chromaticNumber_cycleGraph_of_even, SimpleGraph.chromaticNumber_cycleGraph_of_odd]
+    match: same
+    note: >-
+      The graphs pathGraph n and cycleGraph n have the vertices 0, …, n - 1. The declaration for even n
+      includes n = 2, for which cycleGraph n has two vertices and one edge.
+    checked: 2026-12-23
+
+def:complete-multipartite-graph:
+  - decl: SimpleGraph.completeMultipartiteGraph
+    match: definition
+    note: >-
+      The vertices are the pairs of an index i and an element of the type V i, so the parts are pairwise
+      disjoint by construction.
+    checked: 2026-12-23
+
+prop:complete-multipartite-graph:
+  - decl: [SimpleGraph.completeMultipartiteGraph.chromaticNumber, SimpleGraph.cliqueFree_completeMultipartiteGraph, SimpleGraph.completeMultipartiteGraph.not_cliqueFree_of_le_card]
+    match: same
+    note: >-
+      That the parts are nonempty is given by a choice f of an element of every part. The second
+      declaration needs no nonempty parts.
+    checked: 2026-12-23
+
+# 18 Matchings and Tutte's theorem
+
+def:graph-matching:
+  - decl: [SimpleGraph.Subgraph.IsMatching, SimpleGraph.Subgraph.IsPerfectMatching]
+    match: definition
+    note: >-
+      A matching is defined as a subgraph in which every vertex has exactly one neighbour. The vertices of
+      this subgraph are the vertices that the matching covers. A perfect matching is a matching that is a
+      spanning subgraph.
+    checked: 2026-12-23
+
+prop:matching-vertices:
+  - decl: [SimpleGraph.Subgraph.IsMatching.even_card, SimpleGraph.Subgraph.IsPerfectMatching.even_card, SimpleGraph.Subgraph.IsPerfectMatching.induce_connectedComponent_isMatching, SimpleGraph.ConnectedComponent.even_card_of_isPerfectMatching]
+    match: partial
+    note: >-
+      The first two declarations say that the numbers in (1) are even. The formula 2|M| is not stated. The
+      last two declarations are (2), and the last one is for finite graphs.
+    checked: 2026-12-23
+
+prop:clique-matching:
+  - decl: SimpleGraph.IsClique.even_iff_exists_isMatching
+    match: same
+    note: >-
+      The assertion on complete graphs is the case in which the clique is the set of all vertices.
+    checked: 2026-12-23
+
+prop:two-perfect-matchings:
+  - decl: [SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_isCycles, SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_left, SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_right, SimpleGraph.IsCycles.exists_cycle_toSubgraph_verts_eq_connectedComponentSupp]
+    match: partial
+    note: >-
+      The matchings may belong to two different graphs with the same vertices. The first three
+      declarations are (1). IsCycles says that every vertex with a neighbour has exactly two neighbours,
+      and the last declaration gives a cycle with the vertices of a component of such a finite graph. That
+      its length is even is not stated.
+    checked: 2026-12-23
+
+prop:matching-exchange:
+  - decl: SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_of_isAlternating
+    match: general
+    note: >-
+      The cycle is replaced by a graph with the same vertices in which every vertex with a neighbour has
+      exactly two neighbours, one of which is its partner in the matching.
+    checked: 2026-12-23
+
+lem:universal-vertices-matching:
+  - decl: SimpleGraph.Subgraph.IsPerfectMatching.exists_of_isClique_supp
+    match: same
+    note: >-
+      The set S is G.universalVerts, and the inequality is the negation of IsTutteViolator.
+    checked: 2026-12-23
+
+thm:tutte:
+  - decl: [SimpleGraph.tutte, SimpleGraph.IsTutteViolator]
+    match: same
+    note: >-
+      A Tutte violator is a set u of vertices such that the number of odd components of the graph without
+      u is larger than the number of elements of u. The theorem says that there is a perfect matching if
+      and only if there is no Tutte violator.
+    checked: 2026-12-23
+
+# Batch 5 of the import of combinatorics from Mathlib (issue 313).
+
+# 19 Turán's theorem
+
+def:extremal-number:
+  - decl: [SimpleGraph.Free, SimpleGraph.IsExtremal, SimpleGraph.extremalNumber]
+    match: definition
+    note: >-
+      IsExtremal is defined for every property of graphs, and the extremal graphs for H are those for the
+      property H.Free. The extremal number is a supremum of a finite set of natural numbers, so it is 0 if
+      there is no H-free graph.
+    checked: 2026-12-23
+
+prop:extremal-number:
+  - decl: [SimpleGraph.exists_isExtremal_iff_exists, SimpleGraph.card_edgeFinset_le_extremalNumber, SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset, SimpleGraph.IsContained.extremalNumber_le, SimpleGraph.extremalNumber_congr_right, SimpleGraph.extremalNumber_le_choose_two, SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber]
+    match: same
+    note: >-
+      The first declaration says that there is an extremal graph for a property if and only if some graph
+      has the property. The next two declarations are (2), the following two are (3), and then come (4)
+      and (5). In the last one the edges at v are deleted, but v is kept.
+    checked: 2026-12-23
+
+def:turan-graph:
+  - decl: [SimpleGraph.turanGraph, SimpleGraph.turanNumber]
+    match: definition
+    note: >-
+      The parameters are in the order n, r. For r = 0 the graph is the complete graph.
+    checked: 2026-12-23
+
+prop:turan-graph:
+  - decl: [SimpleGraph.turanGraph_eq_top, SimpleGraph.turanGraph_cliqueFree]
+    match: partial
+    note: >-
+      The declarations are (4) and the second assertion of (3). The sizes of the parts and the uniqueness
+      are not stated separately. They are contained in the proof of Turán's theorem.
+    checked: 2026-12-23
+
+prop:turan-number:
+  - decl: [SimpleGraph.turanNumber_eq, SimpleGraph.mul_turanNumber_le, SimpleGraph.turanNumber_two, SimpleGraph.turanNumber_three]
+    match: partial
+    note: >-
+      The declarations are (1), (2), and (3), with integer division in (1) and (3). When equality holds in
+      (2) is not stated.
+    checked: 2026-12-23
+
+lem:vertex-duplication:
+  - decl: [SimpleGraph.replaceVertex, SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj, SimpleGraph.CliqueFree.replaceVertex]
+    match: same
+    note: >-
+      G.replaceVertex s t is the graph in which the vertex t is replaced by a copy of s. The last
+      declaration needs no assumption on s and t.
+    checked: 2026-12-23
+
+prop:extremal-graphs-multipartite:
+  - decl: [SimpleGraph.IsTuranMaximal, SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj, SimpleGraph.IsTuranMaximal.not_adj_trans, SimpleGraph.IsTuranMaximal.equivalence_not_adj, SimpleGraph.IsTuranMaximal.isEquipartition, SimpleGraph.IsTuranMaximal.card_parts]
+    match: same
+    note: >-
+      IsTuranMaximal r says that the graph has the largest number of edges among the graphs with the same
+      vertices and without a clique with r + 1 elements. The last three declarations are (3). The number
+      of nonempty parts is the minimum of r and the number of vertices.
+    checked: 2026-12-23
+
+thm:turan:
+  - decl: [SimpleGraph.extremalNumber_top, SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph, SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph]
+    match: same
+    note: >-
+      The complete graph ⊤ has a finite set α of vertices, so its number of elements is r + 1. The last
+      declaration is the theorem in terms of IsTuranMaximal.
+    checked: 2026-12-23
+
+cor:turan-bound:
+  - decl: [SimpleGraph.CliqueFree.card_edgeFinset_le, SimpleGraph.mul_turanNumber_le]
+    match: partial
+    note: >-
+      The two declarations together give the bound. When equality holds is not stated.
+    checked: 2026-12-23
+
+cor:mantel:
+  - decl: [SimpleGraph.CliqueFree.card_edgeFinset_le, SimpleGraph.turanNumber_two, SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph]
+    match: partial
+    note: >-
+      The case r = 2 of Turán's theorem is not stated separately. The first two declarations give the
+      bound, and the last one gives the graphs for which equality holds.
+    checked: 2026-12-23
+
+# 20 The Andrásfai-Erdős-Sós theorem
+
+def:maximal-clique-free-graph:
+  - decl: SimpleGraph.CliqueFree
+    match: partial
+    note: >-
+      There is no name for these graphs, and the declaration only says that a graph has no clique with n
+      elements. The graphs are those with Maximal (fun H ↦ H.CliqueFree m) G, which means that no graph
+      with the same vertices and with more edges is without a clique with m elements.
+    checked: 2026-12-23
+
+def:five-wheel-like:
+  - decl: SimpleGraph.IsFiveWheelLike
+    match: definition
+    note: >-
+      The cliques s and t have r elements there, so the number r of Mathlib is r - 1 here. The sets s and
+      t are the sets Q₁ and Q₂.
+    checked: 2026-12-23
+
+prop:five-wheel-like-existence:
+  - decl: [SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite, SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree]
+    match: same
+    note: >-
+      The number r of Mathlib is r - 1 here. A graph is called complete multipartite if non-adjacency is
+      transitive. The second declaration gives k ≤ r - 2.
+    checked: 2026-12-23
+
+prop:five-wheel-like-colouring:
+  - decl: [SimpleGraph.IsFiveWheelLike.not_colorable_succ, SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree]
+    match: same
+    note: >-
+      In the first declaration the number r of Mathlib is r - 1 here.
+    checked: 2026-12-23
+
+prop:five-wheel-like-degree:
+  - decl: SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ
+    match: same
+    note: >-
+      The number r of Mathlib is r - 1 here. The bound is stated with integer division, which is
+      equivalent because the minimum degree is an integer.
+    checked: 2026-12-23
+
+thm:andrasfai-erdos-sos:
+  - decl: SimpleGraph.colorable_of_cliqueFree_lt_minDegree
+    match: same
+    note: >-
+      The hypothesis is stated with integer division, which is equivalent because the minimum degree is an
+      integer. The theorem also holds for r ≤ 1, where 3 * r - 4 is 0.
+    checked: 2026-12-23
+
+# 21 The Erdős-Stone theorem
+
+prop:extremal-number-monotone:
+  - decl: SimpleGraph.antitoneOn_extremalNumber_div_choose_two
+    match: same
+    note: >-
+      The declaration says that the function is antitone on the set of the integers n ≥ 2.
+    checked: 2026-12-23
+
+def:turan-density:
+  - decl: [SimpleGraph.turanDensity, SimpleGraph.tendsto_turanDensity]
+    match: definition
+    note: >-
+      The second declaration says that the limit exists.
+    checked: 2026-12-23
+
+prop:turan-density:
+  - decl: [SimpleGraph.isGLB_turanDensity, SimpleGraph.turanDensity_le_extremalNumber_div_choose_two, SimpleGraph.turanDensity_nonneg, SimpleGraph.turanDensity_le_one, SimpleGraph.eventually_isContained_of_card_edgeFinset, SimpleGraph.isEquivalent_extremalNumber]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last two are (4) and (5). The
+      assertion (3) is not stated.
+    checked: 2026-12-23
+
+def:complete-equipartite-graph:
+  - decl: [SimpleGraph.completeEquipartiteGraph, SimpleGraph.CompleteEquipartiteSubgraph, SimpleGraph.completeEquipartiteGraph_isContained_iff]
+    match: definition
+    note: >-
+      The vertices are the pairs in Fin r × Fin t. The last two declarations describe the copies of this
+      graph in a graph G by r pairwise disjoint sets of t vertices.
+    checked: 2026-12-23
+
+prop:complete-equipartite-graph:
+  - decl: [SimpleGraph.completeEquipartiteGraph.turanGraph, SimpleGraph.degree_completeEquipartiteGraph, SimpleGraph.card_edgeFinset_completeEquipartiteGraph, SimpleGraph.completeEquipartiteGraph_colorable, SimpleGraph.Colorable.of_hom, SimpleGraph.isContained_completeEquipartiteGraph_of_colorable]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2). The fourth and the fifth one together
+      say that the graphs isomorphic to a subgraph of K_r(t) are r-colourable. The last one is the other
+      direction, under the weaker assumption that no colour class has more than t elements.
+    checked: 2026-12-23
+
+thm:erdos-stone-minimum-degree:
+  - decl: SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree
+    match: same
+    note: >-
+      The vertices of G are the elements of Fin n. The numbers r and t may be 0.
+    checked: 2026-12-23
+
+# 22 The Zarankiewicz problem
+
+def:zarankiewicz-number:
+  - decl: SimpleGraph.zarankiewicz
+    match: definition
+    note: >-
+      The parts of the bipartite graphs are Fin m and Fin n. Both positions of the complete bipartite
+      graph are forbidden.
+    checked: 2026-12-23
+
+prop:zarankiewicz-number:
+  - decl: [SimpleGraph.zarankiewicz_le_extremalNumber, SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm]
+    match: same
+    note: >-
+      The first declaration is (1) and the second inequality of (2).
+    checked: 2026-12-23
+
+# 23 Szemerédi's regularity lemma
+
+def:edge-density:
+  - decl: [SimpleGraph.interedges, SimpleGraph.edgeDensity]
+    match: definition
+    note: >-
+      The edge density is a rational number. Both notions are defined more generally for relations in the
+      same file.
+    checked: 2026-12-23
+
+prop:edge-density:
+  - decl: [SimpleGraph.edgeDensity_comm, SimpleGraph.edgeDensity_nonneg, SimpleGraph.edgeDensity_le_one, Rel.card_interedges_finpartition, Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul]
+    match: same
+    note: >-
+      The first three declarations are (1). The fourth one is the first equality of (2), from which the
+      formula for the density follows by division. The last one is (3), for every δ ≥ 0. The last two are
+      stated for relations.
+    checked: 2026-12-23
+
+def:uniform-pair:
+  - decl: SimpleGraph.IsUniform
+    match: definition
+    note: >-
+      The definition makes sense for every ε, but there are uniform pairs only for ε > 0.
+    checked: 2026-12-23
+
+prop:uniform-pair:
+  - decl: [SimpleGraph.IsUniform.symm, SimpleGraph.IsUniform.mono, SimpleGraph.isUniform_one, SimpleGraph.isUniform_singleton]
+    match: same
+    note: >-
+      The declarations are the four assertions. For (3) one also needs the second declaration.
+    checked: 2026-12-23
+
+def:uniform-partition:
+  - decl: [Finpartition.IsEquipartition, Finpartition.IsUniform]
+    match: definition
+    note: >-
+      Partitions of finite sets are given by the type Finpartition. The second definition is for a
+      partition of a finite set of vertices of a graph.
+    checked: 2026-12-23
+
+prop:uniform-partition:
+  - decl: [Finpartition.IsEquipartition.card_parts_eq_average, Finpartition.IsEquipartition.card_large_parts_eq_mod, Finpartition.exists_equipartition_card_eq, Finpartition.IsUniform.mono, Finpartition.isUniform_one, Finpartition.bot_isUniform, Finpartition.bot_isEquipartition]
+    match: same
+    note: >-
+      The first three declarations are (1). The second one says that the number of parts with more than ⌊n
+      / k⌋ elements is the remainder of the division of n by k. The next one is (2), which one also needs
+      for (3), and the last two are (4). The partition into sets with one element is ⊥.
+    checked: 2026-12-23
+
+lem:equitable-refinement:
+  - decl: [Finpartition.equitabilise, Finpartition.card_eq_of_mem_parts_equitabilise, Finpartition.card_filter_equitabilise_small, Finpartition.card_filter_equitabilise_big, Finpartition.card_parts_equitabilise_subset_le]
+    match: same
+    note: >-
+      The first declaration is the partition Q, and the others give its properties.
+    checked: 2026-12-23
+
+def:partition-energy:
+  - decl: Finpartition.energy
+    match: definition
+    note: >-
+      The energy is a rational number. The sum is over the ordered pairs of different parts.
+    checked: 2026-12-23
+
+prop:partition-energy:
+  - decl: [Finpartition.energy_nonneg, Finpartition.energy_le_one]
+    match: same
+    note: >-
+      The two declarations are the two inequalities.
+    checked: 2026-12-23
+
+lem:mean-of-squares:
+  - decl: SzemerediRegularity.add_div_le_sum_sq_div_card
+    match: general
+    note: >-
+      The square of the mean may be replaced by a smaller number d, and the difference of the means by a
+      smaller number x ≥ 0.
+    checked: 2026-12-23
+
+prop:energy-increment:
+  - decl: [SzemerediRegularity.increment, SzemerediRegularity.card_increment, SzemerediRegularity.increment_isEquipartition, SzemerediRegularity.energy_increment, SzemerediRegularity.stepBound]
+    match: same
+    note: >-
+      The first declaration is the partition Q. The next three say that it has k * 4 ^ k parts, that it is
+      an equipartition, and that its energy is as large as asserted. The number k * 4 ^ k is stepBound k.
+    checked: 2026-12-23
+
+thm:szemeredi-regularity:
+  - decl: [szemeredi_regularity, SzemerediRegularity.bound, SzemerediRegularity.initialBound, SzemerediRegularity.stepBound]
+    match: same
+    note: >-
+      The number M of the theorem is bound ε l, the number k₀ is initialBound ε l, and the map k ↦ k * 4 ^
+      k is stepBound.
+    checked: 2026-12-23
+
+# 24 The triangle removal lemma
+
+thm:triangle-counting:
+  - decl: [SimpleGraph.triangle_counting', SimpleGraph.triangle_counting]
+    match: same
+    note: >-
+      The first declaration counts the triples. The second one counts the triangles if the three sets are
+      pairwise disjoint.
+    checked: 2026-12-23
+
+def:locally-linear-graph:
+  - decl: [SimpleGraph.EdgeDisjointTriangles, SimpleGraph.LocallyLinear]
+    match: definition
+    note: >-
+      The definitions are the same as here.
+    checked: 2026-12-23
+
+prop:locally-linear-graph:
+  - decl: [SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le, SimpleGraph.LocallyLinear.card_edgeFinset]
+    match: same
+    note: >-
+      The two declarations are the two assertions.
+    checked: 2026-12-23
+
+def:far-from-triangle-free:
+  - decl: SimpleGraph.FarFromTriangleFree
+    match: definition
+    note: >-
+      The definition uses the notion DeleteFar for the property of having no clique with three elements.
+    checked: 2026-12-23
+
+prop:far-from-triangle-free:
+  - decl: [SimpleGraph.FarFromTriangleFree.mono, SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty, SimpleGraph.FarFromTriangleFree.lt_half, SimpleGraph.farFromTriangleFree_of_disjoint_triangles]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+lem:reduced-graph:
+  - decl: [SimpleGraph.regularityReduced, SimpleGraph.regularityReduced_edges_card_aux]
+    match: same
+    note: >-
+      The reduced graph is regularityReduced P (ε / 8) (ε / 4). In the second declaration both sides of
+      the inequality are multiplied by 2.
+    checked: 2026-12-23
+
+thm:triangle-removal:
+  - decl: [SimpleGraph.triangle_removal, SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset, SimpleGraph.triangleRemovalBound, SimpleGraph.triangleRemovalBound_pos]
+    match: same
+    note: >-
+      The first two declarations are the two formulations. The number δ is triangleRemovalBound ε, and the
+      last declaration says that it is positive.
+    checked: 2026-12-23
+
+# 25 Double counting
+
+def:elements-above-below:
+  - decl: [Finset.bipartiteAbove, Finset.bipartiteBelow]
+    match: definition
+    note: >-
+      The set t.bipartiteAbove r a consists of the elements of t above a, and the set s.bipartiteBelow r b
+      consists of the elements of s below b.
+    checked: 2026-12-23
+
+thm:double-counting:
+  - decl: [Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow, Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow]
+    match: same
+    note: >-
+      The first declaration is (1), without the number |R| in the middle. The second one is (2) for
+      multiplicative notation, and the attribute to_additive derives the version with sums from it.
+    checked: 2026-12-23
+
+cor:double-counting-inequality:
+  - decl: [Finset.card_nsmul_le_card_nsmul, Finset.card_nsmul_le_card_nsmul', Finset.card_nsmul_lt_card_nsmul_of_lt_of_le, Finset.card_nsmul_lt_card_nsmul_of_lt_of_le', Finset.card_nsmul_lt_card_nsmul_of_le_of_lt, Finset.card_nsmul_lt_card_nsmul_of_le_of_lt', Finset.card_mul_le_card_mul, Finset.card_mul_le_card_mul']
+    match: general
+    note: >-
+      The numbers m and n are elements of an ordered semiring, which is strictly ordered for the strict
+      inequalities. The declarations with a prime have the roles of the two sets exchanged, and the last
+      two are for natural numbers.
+    checked: 2026-12-23
+
+cor:double-counting-equality:
+  - decl: Finset.card_mul_eq_card_mul
+    match: same
+    note: >-
+      The products are written with the numbers of elements on the left.
+    checked: 2026-12-23
+
+cor:double-counting-unique:
+  - decl: [Finset.card_le_card_of_forall_subsingleton, Finset.card_le_card_of_forall_subsingleton', Fintype.card_le_card_of_leftTotal_unique, Fintype.card_le_card_of_rightTotal_unique]
+    match: same
+    note: >-
+      The second declaration has the roles of the two sets exchanged. The last two are for relations
+      between finite types.
+    checked: 2026-12-23
+
+cor:double-counting-family:
+  - decl: Finset.sum_card_eq_sum_biUnion_card
+    match: same
+    note: >-
+      The family is indexed by a finite subset s of a finite type.
+    checked: 2026-12-23
+
+# 26 The inclusion-exclusion principle
+
+lem:inclusion-exclusion-indicator:
+  - decl: Finset.indicator_biUnion_eq_sum_powerset
+    match: same
+    note: >-
+      The function that agrees with f on A and is 0 elsewhere is Set.indicator A f. The declaration is the
+      equation at a point a.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-union:
+  - decl: [Finset.inclusion_exclusion_sum_biUnion, Finset.inclusion_exclusion_card_biUnion]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The intersection of the sets with indices in a nonempty set t
+      is t.inf' S.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-complement:
+  - decl: [Finset.inclusion_exclusion_sum_inf_compl, Finset.inclusion_exclusion_card_inf_compl]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The complement of the union is written as the intersection of
+      the complements.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-integral:
+  - decl: [MeasureTheory.integral_biUnion_eq_sum_powerset, MeasureTheory.measureReal_biUnion_eq_sum_powerset]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The integral is the Bochner integral, and measureReal is the
+      measure as a real number.
+    checked: 2026-12-23
+
+ex:coprime-integers:
+  - decl: Nat.totient_eq_mul_prod_factors
+    match: same
+    note: >-
+      The number is Nat.totient n, which counts the integers x with 0 ≤ x < n. The equation is an
+      equation of rational numbers, and it also holds for n = 0.
+    checked: 2026-12-25
+
+# 27 Derangements
+
+def:derangement:
+  - decl: [derangements, numDerangements, card_derangements_eq_numDerangements]
+    match: definition
+    note: >-
+      The number numDerangements n is defined by the recurrence of the theorem on recurrences, part (1),
+      and the last declaration says that it is the number of derangements of a finite type with n
+      elements.
+    checked: 2026-12-23
+
+prop:derangements-fixed-points:
+  - decl: [Equiv.derangementsCongr, card_derangements_invariant, derangements.subtypeEquiv]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2). In (2) the set Y is given by a
+      predicate on X.
+    checked: 2026-12-23
+
+thm:derangements-one-more-element:
+  - decl: [derangements.derangementsOptionEquivSigmaAtMostOneFixedPoint, derangements.atMostOneFixedPointEquivSum_derangements, derangements.derangementsRecursionEquiv]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), and the last one joins them. The set X with one more
+      element is the type Option X.
+    checked: 2026-12-23
+
+thm:derangement-recurrence:
+  - decl: [numDerangements_add_two, card_derangements_fin_add_two, numDerangements_succ]
+    match: same
+    note: >-
+      The first declaration is (1) for the numbers, the second one is (1) for the sets of derangements,
+      and the last one is (2) as an equation of integers.
+    checked: 2026-12-23
+
+thm:derangement-formula:
+  - decl: numDerangements_sum
+    match: same
+    note: >-
+      The quotient n!/k! is written as the ascending factorial (k + 1)(k + 2)...n.
+    checked: 2026-12-23
+
+thm:derangement-limit:
+  - decl: numDerangements_tendsto_inv_e
+    match: partial
+    note: >-
+      The declaration is (1). Mathlib does not contain (2).
+    checked: 2026-12-23
+
+# 28 Stirling numbers
+
+def:stirling-first:
+  - decl: Nat.stirlingFirst
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+def:stirling-second:
+  - decl: Nat.stirlingSecond
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+def:set-partition:
+  - decl: Finpartition
+    match: related
+    note: >-
+      The structure is for partitions of an element of a lattice with a least element into finitely many
+      parts. For the lattice of the finite subsets of a set these are the partitions of finite sets.
+    checked: 2026-12-23
+
+prop:stirling-first-values:
+  - decl: [Nat.stirlingFirst_eq_zero_of_lt, Nat.stirlingFirst_self, Nat.stirlingFirst_succ_self_left, Nat.stirlingFirst_one_right]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+prop:stirling-second-values:
+  - decl: [Nat.stirlingSecond_eq_zero_of_lt, Nat.stirlingSecond_self, Nat.stirlingSecond_succ_self_left, Nat.stirlingSecond_one_right]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+thm:powers-falling-factorials:
+  - decl: Nat.pow_eq_sum_stirlingSecond_mul_descFactorial
+    match: same
+    note: >-
+      The falling factorial is Nat.descFactorial.
+    checked: 2026-12-23
+
+# 29 Bell numbers
+
+def:bell-number:
+  - decl: [Nat.bell, Nat.bell_succ, Nat.bell_succ']
+    match: definition
+    note: >-
+      The definition is by the same recurrence. The last declaration writes the sum over the pairs with
+      the sum n.
+    checked: 2026-12-23
+
+def:partition-type-number:
+  - decl: [Multiset.bell, Multiset.bell_mul_eq, Multiset.bell_eq]
+    match: definition
+    note: >-
+      The number is defined as a product of a multinomial coefficient and binomial coefficients, and the
+      last two declarations are the formula with factorials. The multiset may contain the number 0, which
+      does not change the value.
+    checked: 2026-12-23
+
+prop:partition-type-recurrence:
+  - decl: Nat.bell_eq_sum_erase
+    match: same
+    note: >-
+      The multisets of positive integers with the sum n + 1 are given by the type Nat.Partition (n + 1).
+    checked: 2026-12-23
+
+thm:bell-number-sum-types:
+  - decl: Nat.bell_eq_sum_partition
+    match: same
+    note: >-
+      The multisets of positive integers with the sum n are given by the type Nat.Partition n.
+    checked: 2026-12-23
+
+prop:uniform-bell-number:
+  - decl: [Nat.uniformBell, Nat.uniformBell_eq, Nat.uniformBell_mul_eq, Nat.uniformBell_eq_div, Nat.uniformBell_succ_left]
+    match: same
+    note: >-
+      The number is Nat.uniformBell r k. The second declaration is the product, and the next two are the
+      first formula.
+    checked: 2026-12-23
+
+# 30 Catalan numbers
+
+def:catalan-number:
+  - decl: [catalan, catalan_succ, catalan_succ']
+    match: definition
+    note: >-
+      The definition is by the same recurrence. The last declaration writes the sum over the pairs with
+      the sum n.
+    checked: 2026-12-23
+
+thm:catalan-binomial:
+  - decl: [succ_mul_catalan_eq_centralBinom, catalan_eq_centralBinom_div]
+    match: same
+    note: >-
+      The binomial coefficient is Nat.centralBinom n.
+    checked: 2026-12-23
+
+thm:catalan-generating-function:
+  - decl: [PowerSeries.catalanSeries, PowerSeries.catalanSeries_sq_mul_X_add_one]
+    match: partial
+    note: >-
+      The declarations are the power series and (1). Mathlib does not contain (2).
+    checked: 2026-12-23
+
+def:binary-tree:
+  - decl: [BinaryTree, BinaryTree.numNodes]
+    match: definition
+    note: >-
+      In Mathlib the nodes of a binary tree have labels in a type. The binary trees of this page are the
+      elements of BinaryTree Unit, with the only possible label at each node.
+    checked: 2026-12-23
+
+thm:catalan-binary-trees:
+  - decl: [BinaryTree.treesOfNumNodesEq, BinaryTree.mem_treesOfNumNodesEq, BinaryTree.treesOfNumNodesEq_card_eq_catalan]
+    match: same
+    note: >-
+      The first declaration is the finite set of the trees with n nodes.
+    checked: 2026-12-23
+
+def:dyck-word:
+  - decl: [DyckWord, DyckWord.semilength, DyckWord.two_mul_semilength_eq_length]
+    match: definition
+    note: >-
+      A Dyck word is a list of the letters U and D with the two properties.
+    checked: 2026-12-23
+
+prop:dyck-word-operations:
+  - decl: [DyckWord.nest, DyckWord.semilength_add, DyckWord.semilength_nest, DyckWord.head_eq_U, DyckWord.getLast_eq_D]
+    match: same
+    note: >-
+      Joining is written as addition, for which the Dyck words form a monoid with the empty word as 0. The
+      first declaration contains the proof that U w D is a Dyck word, and the last two are (3).
+    checked: 2026-12-23
+
+thm:dyck-word-decomposition:
+  - decl: [DyckWord.firstReturn, DyckWord.insidePart, DyckWord.outsidePart, DyckWord.nest_insidePart_add_outsidePart, DyckWord.insidePart_add, DyckWord.insidePart_nest, DyckWord.outsidePart_add, DyckWord.outsidePart_nest]
+    match: same
+    note: >-
+      The words x and y are insidePart and outsidePart. The fourth declaration is the existence, and the
+      last four together give the uniqueness.
+    checked: 2026-12-23
+
+thm:dyck-words-binary-trees:
+  - decl: [DyckWord.ofTree, DyckWord.toTree, DyckWord.equivTree, DyckWord.numNodes_toTree]
+    match: same
+    note: >-
+      The map of the theorem is ofTree. The declaration equivTree is the bijection in the other direction.
+    checked: 2026-12-23
+
+cor:catalan-dyck-words:
+  - decl: [DyckWord.card_dyckWord_semilength_eq_catalan, DyckWord.equivTreesOfNumNodesEq]
+    match: same
+    note: >-
+      The second declaration is the bijection for a fixed semilength.
+    checked: 2026-12-23
+
+# 31 Schröder numbers
+
+def:large-schroeder-number:
+  - decl: [Nat.largeSchroder, Nat.largeSchroder_succ]
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+prop:large-schroeder-even:
+  - decl: Nat.even_largeSchroder
+    match: same
+    note: >-
+      The condition is that n is not 0.
+    checked: 2026-12-23
+
+def:small-schroeder-number:
+  - decl: [Nat.smallSchroder, Nat.two_mul_smallSchroder_succ, Nat.smallSchroder_succ_eq_largeSchroder_div_two]
+    match: definition
+    note: >-
+      In Mathlib there is also a number with the index 0, and its value is 1.
+    checked: 2026-12-23
+
+prop:small-schroeder-recurrence:
+  - decl: Nat.smallSchroder_succ
+    match: same
+    note: >-
+      The condition is 1 < n.
+    checked: 2026-12-23
+
+thm:schroeder-functional-equation:
+  - decl: [PowerSeries.largeSchroderSeries, PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq]
+    match: same
+    note: >-
+      The first declaration is the power series, and the second one is the equation.
+    checked: 2026-12-23
+
+# 32 Compositions of integers
+
+def:integer-composition:
+  - decl: [Composition, Composition.length, Composition.sizeUpTo]
+    match: definition
+    note: >-
+      A composition is a list of positive natural numbers with the sum n. The other two declarations are
+      the number of parts and the partial sums.
+    checked: 2026-12-23
+
+prop:composition-blocks:
+  - decl: [Composition.sizeUpTo_zero, Composition.sizeUpTo_length, Composition.sizeUpTo_strict_mono, Composition.length_le, Composition.embedding, Composition.disjoint_range, Composition.mem_range_embedding]
+    match: same
+    note: >-
+      The first four declarations are (1). The set B_i is the range of the embedding of a set with a_i
+      elements into the set of the first n natural numbers, which begins with 0, and the last two
+      declarations are (2).
+    checked: 2026-12-23
+
+thm:compositions-subsets:
+  - decl: [CompositionAsSet, compositionEquiv, compositionAsSetEquiv, Composition.toCompositionAsSet_boundaries, Composition.card_boundaries_eq_succ_length]
+    match: same
+    note: >-
+      The bijection is the composition of the second and the third declaration. A composition as a set is
+      the set of its partial sums, which contains 0 and n. The last declaration says that this set has one
+      element more than the composition has parts.
+    checked: 2026-12-23
+
+thm:number-of-compositions:
+  - decl: composition_card
+    match: same
+    note: >-
+      The subtraction n - 1 is that of natural numbers. So the formula is also true for n = 0.
+    checked: 2026-12-23
+
+prop:composition-extreme:
+  - decl: [Composition.ones, Composition.eq_ones_iff_length, Composition.single, Composition.eq_single_iff_length]
+    match: same
+    note: >-
+      The composition with the parts 1 is Composition.ones n, and the composition with one part is
+      Composition.single n.
+    checked: 2026-12-23
+
+prop:composition-join-reverse:
+  - decl: [Composition.append, Composition.reverse, Composition.reverse_involutive, Composition.reverse_append]
+    match: same
+    note: >-
+      The first two declarations contain the proofs that the sequences are compositions. In the last one
+      both sides are compositions of numbers that are equal but not equal by definition, and the
+      declaration Composition.cast takes account of this.
+    checked: 2026-12-23
+
+prop:splitting-words:
+  - decl: [List.splitWrtComposition, List.flatten_splitWrtComposition, List.map_length_splitWrtComposition, List.splitWrtComposition_flatten]
+    match: same
+    note: >-
+      A word is a list. The second and the third declaration are the existence in (1). The last one is the
+      uniqueness in (1) and the second part of (2).
+    checked: 2026-12-23
+
+# 33 Partitions of integers
+
+def:integer-partition:
+  - decl: Nat.Partition
+    match: definition
+    note: >-
+      A partition is a multiset of positive natural numbers with the sum n.
+    checked: 2026-12-23
+
+prop:partitions-compositions:
+  - decl: [Nat.Partition.ofComposition, Nat.Partition.ofComposition_surj]
+    match: same
+    note: >-
+      Mathlib derives from this that the type Nat.Partition n is finite.
+    checked: 2026-12-23
+
+prop:partition-remove-part:
+  - decl: Nat.Partition.partitionWithPartEquiv
+    match: same
+    note: >-
+      The declaration is the bijection.
+    checked: 2026-12-23
+
+thm:partition-weights:
+  - decl: [Nat.Partition.genFun, Nat.Partition.coeff_genFun, Nat.Partition.hasProd_genFun, Nat.Partition.genFun_eq_tprod]
+    match: general
+    note: >-
+      The coefficients are in a commutative semiring with a topology. The infinite product is taken in the
+      topology of the convergence of all coefficients. With the discrete topology this is the product of
+      the page.
+    checked: 2026-12-23
+
+thm:restricted-partitions:
+  - decl: [Nat.Partition.restricted, Nat.Partition.hasProd_powerSeriesMk_card_restricted, Nat.Partition.countRestricted, Nat.Partition.hasProd_powerSeriesMk_card_countRestricted]
+    match: same
+    note: >-
+      The first two declarations are (1), where the factors are written as the series 1 + x^i + x^(2i) +
+      ..., and the last two are (2).
+    checked: 2026-12-23
+
+cor:partition-generating-function:
+  - decl: Nat.Partition.hasProd_powerSeriesMk_card_restricted
+    match: general
+    note: >-
+      The corollary is the case in which every part is allowed.
+    checked: 2026-12-23
+
+thm:glaisher:
+  - decl: Nat.Partition.card_restricted_eq_card_countRestricted
+    match: same
+    note: >-
+      The proof in Mathlib compares the generating functions.
+    checked: 2026-12-23
+
+cor:euler-odd-distinct:
+  - decl: [Nat.Partition.odds, Nat.Partition.distincts, Nat.Partition.card_odds_eq_card_distincts]
+    match: same
+    note: >-
+      The first two declarations are the sets of the partitions into odd parts and into distinct parts.
+    checked: 2026-12-23
+
+# 34 Euler's pentagonal number theorem
+
+def:pentagonal-number:
+  - decl: [pentagonal, two_mul_natCast_pentagonal]
+    match: definition
+    note: >-
+      The numbers are defined for all integers k, as natural numbers. The second declaration is the
+      formula without a quotient.
+    checked: 2026-12-23
+
+prop:pentagonal-numbers:
+  - decl: [pentagonal_lt_pentagonal_neg, pentagonal_neg_lt_pentagonal_add_one, pentagonal_injective]
+    match: same
+    note: >-
+      The first two declarations are the inequalities.
+    checked: 2026-12-23
+
+thm:pentagonal-number-theorem:
+  - decl: [PowerSeries.pentagonalSeries, PowerSeries.WithPiTopology.hasSum_pentagonalSeries, PowerSeries.coeff_prod_one_sub_X_pow_eventually_eq, PowerSeries.WithPiTopology.hasProd_one_sub_X_pow]
+    match: same
+    note: >-
+      The first declaration is the power series on the right-hand side, and the second one writes it as a
+      sum over the integers. The third one says that each coefficient of the finite products is constant
+      from some point on, and the last one is the theorem for the topology of the convergence of all
+      coefficients.
+    checked: 2026-12-23
+
+thm:pentagonal-number-theorem-analytic:
+  - decl: [eulerFunction, hasSum_eulerFunction_pentagonal, hasProd_eulerFunction, eulerFunction_eq_tprod]
+    match: general
+    note: >-
+      The element x is in a complete normed commutative ring and has a norm less than 1. The sum and the
+      product converge there for every order of the terms.
+    checked: 2026-12-23
+
+# 35 Matroids
+
+def:matroid:
+  - decl: [Matroid, Matroid.Dep, Matroid.ExchangeProperty, Matroid.ExistsMaximalSubsetProperty, Matroid.indep_iff]
+    match: definition
+    note: >-
+      The ground set is a subset E of a type, and the bases are subsets of E. The independent sets are the
+      field Indep of the structure, and the last declaration says that they are the subsets of the bases.
+    checked: 2026-12-24
+
+lem:matroid-base-differences:
+  - decl: [Matroid.ExchangeProperty.antichain, Matroid.ExchangeProperty.encard_sdiff_eq, Matroid.ExchangeProperty.encard_isBase_eq]
+    match: same
+    note: >-
+      The declarations are the three parts. The size of a set is a natural number or infinity.
+    checked: 2026-12-24
+
+prop:matroid-independent-sets:
+  - decl: [Matroid.empty_indep, Matroid.Indep.subset, Matroid.indep_iff, Matroid.isBase_iff_maximal_indep, Matroid.Indep.exists_insert_of_not_isBase, Matroid.Indep.exists_isBase_subset_union_isBase, Matroid.IsBase.exchange_isBase_of_indep']
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the other ones are (3), (4), and (5).
+    checked: 2026-12-24
+
+thm:matroid-independence-axioms:
+  - decl: [IndepMatroid, IndepMatroid.matroid, IndepMatroid.matroid_indep_iff, Matroid.Indep.exists_insert_of_not_maximal, Matroid.existsMaximalSubsetProperty_indep, Matroid.isBase_iff_maximal_indep, Matroid.ext_indep]
+    match: same
+    note: >-
+      A set of subsets with the four conditions is an IndepMatroid, and the second declaration is its
+      matroid. The two declarations after the third one say that the independent sets of a matroid have
+      the properties (3) and (4). The last declaration is the uniqueness.
+    checked: 2026-12-24
+
+def:matroid-finite-rank:
+  - decl: [Matroid.Finite, Matroid.RankFinite, Matroid.Finitary]
+    match: definition
+    note: >-
+      The class RankFinite demands that there is a finite base. The rank itself is Matroid.eRank.
+    checked: 2026-12-24
+
+prop:matroid-finite-rank-finitary:
+  - decl: [Matroid.rankFinite_of_finite, Matroid.Indep.encard_le_eRank, Matroid.finitary_of_rankFinite]
+    match: same
+    note: >-
+      The declarations are the three statements in the same order.
+    checked: 2026-12-24
+
+def:matroid-basis-of-set:
+  - decl: Matroid.IsBasis
+    match: definition
+    note: >-
+      The definition contains the condition that X is a subset of the ground set.
+    checked: 2026-12-24
+
+prop:matroid-basis-of-set:
+  - decl: [Matroid.Indep.subset_isBasis_of_subset, Matroid.exists_isBasis, Matroid.IsBasis.exists_isBasis_inter_eq_of_superset, Matroid.IsBasis.exists_isBase]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the other ones are (2). Mathlib does not contain (3) in this
+      form.
+    checked: 2026-12-24
+
+thm:matroid-restriction:
+  - decl: [Matroid.restrict, Matroid.restrict_indep_iff, Matroid.isBase_restrict_iff, Matroid.restrict_finitary, Matroid.restrict_rankFinite]
+    match: same
+    note: >-
+      The restriction is also defined for sets X that are not contained in the ground set.
+    checked: 2026-12-24
+
+def:matroid-restriction:
+  - decl: Matroid.restrict
+    match: definition
+    note: >-
+      Mathlib writes the restriction with an arrow in the place of the vertical line.
+    checked: 2026-12-24
+
+cor:matroid-augmentation:
+  - decl: [Matroid.IsBasis.encard_eq_encard, Matroid.IsBase.encard_sdiff_comm, Matroid.isBase_restrict_iff, Matroid.Indep.augment]
+    match: same
+    note: >-
+      The first declaration is the equality of the sizes in (1). The equality of the sizes of the
+      differences is the second declaration for the restriction of M to X, whose bases are the bases of X.
+      The last declaration is (2).
+    checked: 2026-12-24
+
+thm:matroid-finitary-axioms:
+  - decl: [IndepMatroid.ofFinitaryCardAugment, IndepMatroid.ofFinitaryCardAugment_indep, IndepMatroid.ofFinitaryCardAugment_finitary, Matroid.Finitary, Matroid.Indep.augment]
+    match: same
+    note: >-
+      The first three declarations say that the conditions are sufficient. The last two contain the
+      conditions (3) and (4) for the independent sets of a finitary matroid.
+    checked: 2026-12-24
+
+cor:matroid-finite-axioms:
+  - decl: [IndepMatroid.ofFinite, IndepMatroid.ofFinite_indep, Matroid.ofExistsFiniteIsBase, Matroid.ofExistsFiniteIsBase_isBase, Matroid.ofExistsFiniteIsBase_rankFinite, Matroid.ofIsBaseOfFinite, Matroid.ofIsBaseOfFinite_isBase]
+    match: same
+    note: >-
+      The first two declarations are the construction of the matroid in (1). The other ones are (2). That
+      the conditions are necessary is part of the definition of a matroid and of Matroid.Indep.augment.
+    checked: 2026-12-24
+
+prop:matroid-one-base:
+  - decl: [Matroid.uniqueBaseOn, Matroid.uniqueBaseOn_isBase_iff, Matroid.uniqueBaseOn_indep_iff]
+    match: same
+    note: >-
+      The cases in which the base is the ground set or the empty set are Matroid.freeOn and
+      Matroid.loopyOn.
+    checked: 2026-12-24
+
+# 36 Duality and minors of matroids
+
+thm:matroid-dual:
+  - decl: [Matroid.dual, Matroid.dual_isBase_iff]
+    match: same
+    note: >-
+      The first declaration is the matroid, and the second one describes its bases.
+    checked: 2026-12-24
+
+def:matroid-dual:
+  - decl: [Matroid.dual, Matroid.dual_isBase_iff, Matroid.Coindep]
+    match: definition
+    note: >-
+      The definition of the dual matroid is by its independent sets. The second declaration describes its
+      bases.
+    checked: 2026-12-24
+
+prop:matroid-dual:
+  - decl: [Matroid.dual_dual, Matroid.coindep_iff_exists, Matroid.coindep_iff_subset_compl_isBase, Matroid.IsBase.inter_isBasis_iff_compl_inter_isBasis_dual]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-24
+
+def:matroid-deletion-contraction:
+  - decl: [Matroid.delete, Matroid.contract]
+    match: definition
+    note: >-
+      The definitions are the same as here. The sets that are deleted or contracted need not be contained
+      in the ground set.
+    checked: 2026-12-24
+
+thm:matroid-contraction:
+  - decl: [Matroid.IsBasis.contract_indep_iff, Matroid.Indep.contract_isBase_iff, Matroid.IsBasis.contract_eq_contract_delete, Matroid.Indep.union_isBasis_union_of_contract_isBasis, Matroid.IsBasis.contract_isBasis_union_union, Matroid.Indep.contract_indep_iff]
+    match: partial
+    note: >-
+      The first declaration is (2). Mathlib contains (1) and (3) for the contraction of an independent
+      set, in the second, the fourth, and the fifth declaration. The third declaration reduces the
+      contraction of C to the contraction of a basis of C. The last declaration is the special case at the
+      end.
+    checked: 2026-12-24
+
+prop:matroid-deletion-contraction:
+  - decl: [Matroid.dual_delete, Matroid.dual_contract, Matroid.delete_delete, Matroid.contract_contract, Matroid.contract_delete_comm]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-24
+
+def:matroid-minor:
+  - decl: [Matroid.IsMinor, Matroid.IsMinor.exists_eq_contract_delete_disjoint]
+    match: definition
+    note: >-
+      The definition does not contain the condition that C and D are disjoint subsets of the ground set.
+      The second declaration says that they can always be chosen in this way.
+    checked: 2026-12-24
+
+prop:matroid-minor-order:
+  - decl: [Matroid.IsMinor.refl, Matroid.IsMinor.trans, Matroid.IsMinor.antisymm, Matroid.dual_contract_delete, Matroid.contract_delete_comm]
+    match: same
+    note: >-
+      The first three declarations are (1). The last two give the equation in (2), and the second sentence
+      of (2) follows from it.
+    checked: 2026-12-24
+
+prop:matroid-minors-finitary:
+  - decl: [Matroid.contract_finitary, Matroid.delete_finitary, Matroid.contract_rankFinite, Matroid.delete_rankFinite]
+    match: same
+    note: >-
+      The declarations are for the contraction and for the deletion separately.
+    checked: 2026-12-24
+
+# 37 The closure operator of a matroid
+
+def:matroid-closure:
+  - decl: [Matroid.closure, Matroid.Indep.mem_closure_iff, Matroid.IsBasis.closure_eq_closure]
+    match: definition
+    note: >-
+      Mathlib defines the closure as the intersection of the flats that contain X. The other two
+      declarations describe it by a basis of X as on this page.
+    checked: 2026-12-24
+
+prop:matroid-closure-basis:
+  - decl: [Matroid.Indep.mem_closure_iff, Matroid.IsBasis.closure_eq_closure, Matroid.IsBasis.isBasis_closure_right, Matroid.isBasis_iff_indep_subset_closure]
+    match: same
+    note: >-
+      The first three declarations are (1), and the last one is (2).
+    checked: 2026-12-24
+
+thm:matroid-closure-properties:
+  - decl: [Matroid.subset_closure, Matroid.closure_subset_closure, Matroid.closure_closure, Matroid.closure_exchange]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order.
+    checked: 2026-12-24
+
+prop:matroid-independent-closure:
+  - decl: [Matroid.indep_iff_forall_notMem_closure_sdiff, Matroid.ext_closure]
+    match: same
+    note: >-
+      The second declaration says that two matroids with the same closure operator are equal.
+    checked: 2026-12-24
+
+def:matroid-flat:
+  - decl: [Matroid.IsFlat, Matroid.isFlat_iff_closure_eq]
+    match: definition
+    note: >-
+      Mathlib defines flats by bases: a set F is a flat if every set X that has a common basis with F is
+      contained in F. The second declaration is the definition of this page.
+    checked: 2026-12-24
+
+prop:matroid-flats:
+  - decl: [Matroid.ground_isFlat, Matroid.IsFlat.iInter, Matroid.isFlat_closure, Matroid.closure_def']
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+def:matroid-spanning-set:
+  - decl: [Matroid.Spanning, Matroid.spanning_iff_closure_eq]
+    match: definition
+    note: >-
+      The second declaration is the condition of this page for a subset of the ground set.
+    checked: 2026-12-24
+
+prop:matroid-spanning-sets:
+  - decl: [Matroid.spanning_iff_exists_isBase_subset, Matroid.spanning_iff_compl_coindep, Matroid.isBase_iff_indep_closure_eq, Matroid.isBase_iff_minimal_spanning]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+prop:matroid-closure-intersection:
+  - decl: Matroid.Indep.closure_iInter_eq_biInter_closure_of_forall_subset
+    match: same
+    note: >-
+      The declaration is for a nonempty family of subsets of an independent set.
+    checked: 2026-12-24
+
+prop:matroid-closure-minors:
+  - decl: [Matroid.delete_closure_eq_of_disjoint, Matroid.contract_closure_eq]
+    match: same
+    note: >-
+      The second declaration is also true for sets X that are not disjoint from C.
+    checked: 2026-12-24
+
+# 38 Circuits and cocircuits of a matroid
+
+def:matroid-circuit:
+  - decl: [Matroid.IsCircuit, Matroid.isCircuit_iff_forall_ssubset]
+    match: definition
+    note: >-
+      A circuit is a minimal dependent set. The second declaration is the same condition with proper
+      subsets.
+    checked: 2026-12-24
+
+prop:fundamental-circuit:
+  - decl: [Matroid.fundCircuit, Matroid.Indep.fundCircuit_isCircuit, Matroid.IsCircuit.eq_fundCircuit_of_subset, Matroid.Indep.mem_fundCircuit_iff]
+    match: same
+    note: >-
+      The condition that I together with e is dependent is written there with the closure of I. The third
+      declaration is the uniqueness.
+    checked: 2026-12-24
+
+cor:matroid-dependent-circuit:
+  - decl: [Matroid.Dep.exists_isCircuit_subset, Matroid.indep_iff_forall_subset_not_isCircuit, Matroid.ext_isCircuit]
+    match: same
+    note: >-
+      The declarations are the three statements in the same order.
+    checked: 2026-12-24
+
+prop:matroid-closure-circuits:
+  - decl: [Matroid.mem_closure_iff_exists_isCircuit, Matroid.IsCircuit.mem_closure_sdiff_singleton_of_mem]
+    match: same
+    note: >-
+      The declarations are the two statements in the same order.
+    checked: 2026-12-24
+
+thm:matroid-circuit-elimination:
+  - decl: [Matroid.IsCircuit.strong_multi_elimination, Matroid.IsCircuit.strong_multi_elimination_set]
+    match: same
+    note: >-
+      The first declaration is for a family of elements and circuits, and the second one is for a set of
+      elements and a set of circuits.
+    checked: 2026-12-24
+
+cor:matroid-circuit-elimination:
+  - decl: [Matroid.IsCircuit.strong_elimination, Matroid.IsCircuit.elimination]
+    match: same
+    note: >-
+      The declarations are the two parts. The second one does not need that e is in both circuits.
+    checked: 2026-12-24
+
+prop:matroid-finitary-circuits:
+  - decl: [Matroid.finitary_iff_forall_isCircuit_finite, Matroid.exists_mem_finite_closure_of_mem_closure]
+    match: same
+    note: >-
+      The finite set of the second declaration is also independent.
+    checked: 2026-12-24
+
+def:matroid-cocircuit:
+  - decl: Matroid.IsCocircuit
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:matroid-cocircuits:
+  - decl: [Matroid.isCocircuit_iff_minimal, Matroid.isCocircuit_iff_minimal_compl_nonspanning]
+    match: same
+    note: >-
+      In the second declaration the set K is minimal among the sets whose complements are not spanning.
+    checked: 2026-12-24
+
+prop:circuit-cocircuit:
+  - decl: Matroid.IsCircuit.inter_isCocircuit_ne_singleton
+    match: same
+    note: >-
+      The declaration is the same statement.
+    checked: 2026-12-24
+
+prop:fundamental-cocircuit:
+  - decl: [Matroid.fundCocircuit, Matroid.fundCocircuit_isCocircuit, Matroid.fundCocircuit_inter_eq, Matroid.IsCircuit.eq_fundCircuit_of_subset, Matroid.IsBase.mem_fundCocircuit_iff_mem_fundCircuit, Matroid.Indep.mem_fundCircuit_iff, Matroid.IsBase.exchange_isBase_of_indep']
+    match: same
+    note: >-
+      The fundamental cocircuit is defined as a fundamental circuit of the dual matroid. So the uniqueness
+      is the fourth declaration for the dual matroid. The fifth declaration is the equivalence of (1) and
+      (2), and the last two give the equivalence of (2) and (3).
+    checked: 2026-12-24
+
+prop:matroid-circuits-minors:
+  - decl: [Matroid.delete_isCircuit_iff, Matroid.IsCircuit.contract_dep_of_not_subset, Matroid.IsCircuit.exists_subset_isCircuit_of_contract]
+    match: same
+    note: >-
+      The declarations are the three parts in the same order. The last statement follows from (2) and (3).
+    checked: 2026-12-24
+
+# 39 The rank function of a matroid
+
+def:matroid-rank:
+  - decl: [Matroid.eRk, Matroid.eRank, Matroid.IsBasis.encard_eq_eRk, Matroid.IsBase.encard_eq_eRank]
+    match: definition
+    note: >-
+      The values are natural numbers or infinity. The rank of M is defined by the sizes of the bases.
+    checked: 2026-12-24
+
+prop:matroid-rank-basic:
+  - decl: [Matroid.Indep.encard_le_eRk_of_subset, Matroid.eRk_le_encard, Matroid.eRk_mono, Matroid.eRk_closure_eq, Matroid.closure_insert_eq_of_mem_closure, Matroid.eRk_insert_eq_add_one]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the fourth one is (3). By the fifth
+      declaration and (3) the rank does not change if an element of the closure is added, and the last
+      declaration is the second case of (4).
+    checked: 2026-12-24
+
+thm:matroid-rank-submodular:
+  - decl: Matroid.eRk_inter_add_eRk_union_le
+    match: same
+    note: >-
+      The declaration is the same inequality.
+    checked: 2026-12-24
+
+prop:matroid-rank-independence:
+  - decl: [Matroid.indep_iff_eRk_eq_encard_of_finite, Matroid.IsRkFinite.closure_eq_closure_of_subset_of_eRk_ge_eRk, Matroid.spanning_iff_eRk_le, Matroid.IsRkFinite.union]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order. The condition that the rank of X is finite is
+      Matroid.IsRkFinite.
+    checked: 2026-12-24
+
+thm:matroid-dual-rank:
+  - decl: [Matroid.eRk_dual_add_eRank, Matroid.eRank_add_eRank_dual]
+    match: same
+    note: >-
+      The second declaration is the case in which X is the ground set.
+    checked: 2026-12-24
+
+thm:matroid-cardinal-rank:
+  - decl: [Matroid.InvariantCardinalRank, Matroid.invariantCardinalRank_of_finitary, Matroid.IsBasis.cardinalMk_eq, Matroid.cRk, Matroid.IsBasis.cardinalMk_eq_cRk, Matroid.cRk_inter_add_cRk_union_le]
+    match: same
+    note: >-
+      The class in the first declaration contains the matroids in which the first part of the theorem is
+      true, and the second declaration says that finitary matroids belong to it. The rank cRk is defined
+      for all matroids as the supremum of the cardinalities of the bases of a set.
+    checked: 2026-12-24
+
+# 40 Loops, preimages, and direct sums of matroids
+
+def:matroid-loop:
+  - decl: [Matroid.IsLoop, Matroid.IsColoop, Matroid.IsNonloop]
+    match: definition
+    note: >-
+      Mathlib has no name for parallel elements.
+    checked: 2026-12-24
+
+prop:matroid-loops:
+  - decl: [Matroid.isLoop_tfae, Matroid.loops, Matroid.IsFlat.loops_subset]
+    match: same
+    note: >-
+      The first declaration is the equivalence of the conditions. The set of the loops is defined as the
+      closure of the empty set.
+    checked: 2026-12-24
+
+prop:matroid-coloops:
+  - decl: Matroid.isColoop_tfae
+    match: same
+    note: >-
+      The declaration contains all six conditions.
+    checked: 2026-12-24
+
+prop:matroid-parallel:
+  - decl: [Matroid.IsNonloop.closure_eq_closure_iff_isCircuit_of_ne, Matroid.IsNonloop.closure_eq_closure_iff_eq_or_dep]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (2) and (3). The second one is the equivalence of (2)
+      and the definition of parallel elements, where e and f may be equal.
+    checked: 2026-12-24
+
+prop:matroid-loops-independence:
+  - decl: [Matroid.Indep.disjoint_loops, Matroid.sdiff_indep_iff_indep_of_subset_coloops]
+    match: same
+    note: >-
+      The first declaration says that an independent set contains no loop. The second one says that
+      coloops can be removed from a set without a change of its independence or dependence.
+    checked: 2026-12-24
+
+prop:matroid-loops-contraction:
+  - decl: [Matroid.contract_eq_delete_of_subset_loops, Matroid.contract_eq_delete_of_subset_coloops]
+    match: same
+    note: >-
+      The declarations are the two cases.
+    checked: 2026-12-24
+
+thm:matroid-preimage:
+  - decl: [Matroid.comap, Matroid.comap_indep_iff, Matroid.comap_isBasis_iff, Matroid.comap_finitary]
+    match: general
+    note: >-
+      The map is defined on a type, and the ground set of the preimage is the preimage of the ground set
+      of N. The uniqueness is Matroid.ext_indep.
+    checked: 2026-12-24
+
+thm:matroid-direct-sum:
+  - decl: [Matroid.disjointSigma, Matroid.disjointSigma_indep_iff, Matroid.disjointSigma_isBase_iff, Matroid.disjointSigma_isBasis_iff, Matroid.sigma, Matroid.Finitary.sigma]
+    match: same
+    note: >-
+      The first four declarations are for matroids on pairwise disjoint sets. The last two are the direct
+      sum on the disjoint union of arbitrary sets and the statement on finitary matroids for it.
+    checked: 2026-12-24
+
+# 41 Quivers and directed graphs
+
+def:quiver:
+  - decl: [Quiver, Quiver.opposite, Quiver.IsThin]
+    match: definition
+    note: >-
+      A quiver is given by a type of vertices and by the type of the arrows from v to w for all vertices v
+      and w. The set of all arrows is Quiver.Total.
+    checked: 2026-12-24
+
+ex:quivers:
+  - decl: Quiver.SingleObj
+    match: related
+    note: >-
+      The declaration is the quiver with one vertex whose arrows are the elements of a type. The
+      underlying quiver of a category is part of the definition of a category in Mathlib.
+    checked: 2026-12-24
+
+def:quiver-morphism:
+  - decl: [Prefunctor, Prefunctor.id, Prefunctor.comp, Prefunctor.comp_assoc, Prefunctor.comp_id, Prefunctor.id_comp]
+    match: definition
+    note: >-
+      A morphism of quivers is called a prefunctor. The last three declarations say that the composition
+      is associative and has the identity morphisms as neutral elements.
+    checked: 2026-12-24
+
+def:wide-subquiver:
+  - decl: [WideSubquiver, Quiver.Total, Quiver.wideSubquiverEquivSetTotal]
+    match: definition
+    note: >-
+      A wide subquiver is given by a set of arrows from v to w for all vertices v and w. The last
+      declaration is the bijection with the subsets of the set of all arrows.
+    checked: 2026-12-24
+
+prop:quiver-push:
+  - decl: [Quiver.Push, Quiver.Push.of, Quiver.Push.lift, Quiver.Push.lift_obj, Quiver.Push.lift_comp, Quiver.Push.lift_unique]
+    match: same
+    note: >-
+      The arrows of the quiver Push are given by an inductive type with one arrow for every arrow of the
+      original quiver. The last three declarations are the existence and the uniqueness of the morphism.
+    checked: 2026-12-24
+
+def:symmetrification:
+  - decl: [Quiver.HasInvolutiveReverse, Quiver.Symmetrify, Quiver.Symmetrify.of, Prefunctor.MapReverse]
+    match: definition
+    note: >-
+      The class HasReverse demands only that every arrow has a reverse arrow, and HasInvolutiveReverse
+      also that the reversal is its own inverse. The arrows of the symmetrification from v to w are the
+      disjoint union of the arrows from v to w and the arrows from w to v.
+    checked: 2026-12-24
+
+prop:symmetrification:
+  - decl: [Quiver.Symmetrify.lift, Quiver.Symmetrify.lift_spec, Quiver.Symmetrify.lift_reverse, Quiver.Symmetrify.lift_unique, Prefunctor.symmetrify]
+    match: same
+    note: >-
+      The first four declarations are the existence and the uniqueness of the morphism, and the last one
+      is the morphism between the symmetrifications.
+    checked: 2026-12-24
+
+def:digraph:
+  - decl: [Digraph, Digraph.IsSubgraph, Digraph.completeDigraph, Digraph.emptyDigraph]
+    match: definition
+    note: >-
+      A digraph is a relation on a type, and loops are allowed.
+    checked: 2026-12-24
+
+prop:digraph-boolean-algebra:
+  - decl: [Digraph.completeAtomicBooleanAlgebra, Digraph.iSup_adj, Digraph.iInf_adj, Digraph.compl_adj, Digraph.completeDigraph_eq_top, Digraph.emptyDigraph_eq_bot]
+    match: same
+    note: >-
+      The first declaration is the structure of a complete atomic Boolean algebra, and the other ones
+      describe the suprema, the infima, the complements, the largest element, and the smallest element.
+      The description of the atoms is clear from the order.
+    checked: 2026-12-24
+
+def:underlying-graphs:
+  - decl: [Digraph.toSimpleGraphInclusive, Digraph.toSimpleGraphStrict]
+    match: definition
+    note: >-
+      The underlying graph is the first declaration, and the strict underlying graph is the second one.
+    checked: 2026-12-24
+
+prop:underlying-graphs:
+  - decl: [Digraph.toSimpleGraphStrict_subgraph_toSimpleGraphInclusive, Digraph.toSimpleGraphInclusive_mono, Digraph.toSimpleGraphStrict_mono, Digraph.toSimpleGraphInclusive_top, Digraph.toSimpleGraphStrict_top, Digraph.toSimpleGraphInclusive_bot, Digraph.toSimpleGraphStrict_bot]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the other ones are (3).
+    checked: 2026-12-24
+
+# 42 Paths in quivers and free categories
+
+def:quiver-path:
+  - decl: [Quiver.Path, Quiver.Path.length, Quiver.Path.vertices, Quiver.Path.comp]
+    match: definition
+    note: >-
+      A path is built from the trivial path by adding arrows at the end. The vertices of a path are given
+      as a list.
+    checked: 2026-12-24
+
+prop:quiver-path-composition:
+  - decl: [Quiver.Path.comp_assoc, Quiver.Path.nil_comp, Quiver.Path.comp_nil, Quiver.Path.length_comp, Quiver.Path.comp_inj, Quiver.Path.comp_inj', Quiver.Path.comp_inj_left, Quiver.Path.comp_inj_right, Quiver.Path.comp_eq_nil_iff]
+    match: same
+    note: >-
+      The first four declarations are (1), the next four are (2), and the last one is (3).
+    checked: 2026-12-24
+
+prop:quiver-path-splitting:
+  - decl: [Quiver.Path.exists_eq_comp_and_length_eq_of_lt_length, Quiver.Path.comp_inj', Quiver.Path.exists_eq_comp_and_notMem_tail_of_mem_vertices]
+    match: same
+    note: >-
+      The first declaration is the existence in (1), and the second one gives the uniqueness. The last one
+      is (2).
+    checked: 2026-12-24
+
+prop:quiver-path-boundary:
+  - decl: [Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem, Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem]
+    match: same
+    note: >-
+      The two declarations are the two cases.
+    checked: 2026-12-24
+
+prop:quiver-path-image:
+  - decl: [Prefunctor.mapPath, Prefunctor.mapPath_nil, Prefunctor.mapPath_cons, Prefunctor.mapPath_comp, Prefunctor.mapPath_comp_apply]
+    match: same
+    note: >-
+      The first three declarations define the image of a path arrow by arrow, so it has the same length as
+      the path. The other two are the compatibility with the composition of paths and of morphisms.
+    checked: 2026-12-24
+
+def:free-category:
+  - decl: [CategoryTheory.Paths, CategoryTheory.Paths.categoryPaths, CategoryTheory.Paths.of]
+    match: definition
+    note: >-
+      The second declaration is the structure of a category, and the last one is the morphism from the
+      quiver to the underlying quiver of its free category.
+    checked: 2026-12-24
+
+thm:free-category:
+  - decl: [CategoryTheory.Paths.lift, CategoryTheory.Paths.lift_spec, CategoryTheory.Paths.lift_unique, CategoryTheory.Paths.lift_nil, CategoryTheory.Paths.lift_cons]
+    match: same
+    note: >-
+      The first three declarations are the existence and the uniqueness of the functor. The last two give
+      the formula.
+    checked: 2026-12-24
+
+ex:words-free-category:
+  - decl: Quiver.SingleObj.pathEquivList
+    match: related
+    note: >-
+      The declaration is the bijection between the paths and the lists of elements of X. The list contains
+      the arrows in the reversed order.
+    checked: 2026-12-24
+
+prop:category-quotient-free:
+  - decl: [CategoryTheory.pathComposition, CategoryTheory.pathsHomRel, CategoryTheory.quotientPathsTo, CategoryTheory.toQuotientPaths, CategoryTheory.quotientPathsEquiv]
+    match: same
+    note: >-
+      The first declaration is the functor E, and the second one is the relation. The last declaration
+      says that the functor from the quotient to C is an equivalence of categories with the inverse
+      toQuotientPaths. Both functors are the identity on the objects, so this is an isomorphism.
+    checked: 2026-12-24
+
+def:quiver-path-weight:
+  - decl: [Quiver.Path.weight, Quiver.Path.addWeight]
+    match: definition
+    note: >-
+      The second declaration is the version for a monoid that is written additively.
+    checked: 2026-12-24
+
+prop:quiver-path-weight:
+  - decl: [Quiver.Path.weight_comp, Quiver.Path.weight_pos, Quiver.Path.weight_nonneg]
+    match: general
+    note: >-
+      The first declaration is (1). The other two are (2) for ordered semirings with suitable properties
+      in the place of the real numbers.
+    checked: 2026-12-24
+
+# 43 Connected and strongly connected quivers
+
+def:quiver-reachable:
+  - decl: [Quiver.Reachable, Quiver.Reachable.refl, Quiver.Reachable.trans]
+    match: definition
+    note: >-
+      The last two declarations say that the relation is reflexive and transitive.
+    checked: 2026-12-24
+
+def:weakly-connected:
+  - decl: [Quiver.WeaklyConnectedComponent, Quiver.WeaklyConnectedComponent.eq]
+    match: definition
+    note: >-
+      The second declaration says that two vertices belong to the same weak component if and only if there
+      is a path between them in the symmetrification.
+    checked: 2026-12-24
+
+def:strongly-connected:
+  - decl: [Quiver.IsStronglyConnected, Quiver.StronglyConnectedComponent, Quiver.StronglyConnectedComponent.eq]
+    match: definition
+    note: >-
+      A quiver without vertices is also strongly connected in Mathlib. The last declaration describes the
+      strong components.
+    checked: 2026-12-24
+
+prop:strong-components:
+  - decl: [Quiver.IsStronglyConnected.isStronglyConnected_symmetrify, Quiver.stronglyConnectedComponent_singleton_iff]
+    match: same
+    note: >-
+      The first declaration is (1), where a quiver is weakly connected if its symmetrification is strongly
+      connected. The second one is (2).
+    checked: 2026-12-24
+
+prop:reachable-boundary:
+  - decl: Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem
+    match: partial
+    note: >-
+      The declaration says that a path from a vertex in S to a vertex outside S contains an arrow that
+      leaves S. This is one direction of (1). Mathlib does not contain the other direction.
+    checked: 2026-12-24
+
+prop:strong-positive-length:
+  - decl: [Quiver.IsSStronglyConnected, Quiver.IsStronglyConnected.isSStronglyConnected_of_hom, Quiver.IsSStronglyConnected.isStronglyConnected, Quiver.IsSStronglyConnected.exists_pos_cycle]
+    match: same
+    note: >-
+      The condition (2) is the first declaration. The second one is the implication from (1) to (2), and
+      the last two give the other implication.
+    checked: 2026-12-24
+
+# 44 Arborescences
+
+def:arborescence:
+  - decl: [Quiver.Arborescence, Quiver.root]
+    match: definition
+    note: >-
+      The root is part of the data of an arborescence.
+    checked: 2026-12-24
+
+prop:arborescence-height:
+  - decl: Quiver.arborescenceMk
+    match: same
+    note: >-
+      The declaration constructs the arborescence from the root, the map h, and the three conditions.
+    checked: 2026-12-24
+
+thm:geodesic-arborescence:
+  - decl: [Quiver.RootedConnected, Quiver.shortestPath, Quiver.shortest_path_spec, Quiver.geodesicSubtree, Quiver.geodesicArborescence]
+    match: same
+    note: >-
+      The first declaration is the condition that all vertices are reachable from r. The paths p_v are
+      chosen by the second declaration. The last two are the wide subquiver T and the structure of an
+      arborescence on it with the root r.
+    checked: 2026-12-24
+
+cor:arborescence-reachable:
+  - decl: Quiver.geodesicArborescence
+    match: partial
+    note: >-
+      The declaration is the direction that is not clear from the definition.
+    checked: 2026-12-24
+
+# 45 Coverings of quivers and Schreier graphs
+
+def:quiver-covering:
+  - decl: [Quiver.Star, Quiver.Costar, Prefunctor.star, Prefunctor.costar, Prefunctor.IsCovering]
+    match: definition
+    note: >-
+      The elements of the star of v are pairs of a vertex w and an arrow from v to w.
+    checked: 2026-12-24
+
+prop:covering-composition:
+  - decl: [Prefunctor.IsCovering.map_injective, Prefunctor.IsCovering.comp, Prefunctor.IsCovering.of_comp_right, Prefunctor.IsCovering.of_comp_left]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order.
+    checked: 2026-12-24
+
+thm:covering-path-lifting:
+  - decl: [Prefunctor.pathStar, Prefunctor.pathStar_injective, Prefunctor.pathStar_surjective, Prefunctor.IsCovering.pathStar_bijective]
+    match: same
+    note: >-
+      The first declaration is the map F_v on the paths that begin at v. The other ones are (1), (2), and
+      the last statement.
+    checked: 2026-12-24
+
+prop:covering-reversal:
+  - decl: [Prefunctor.isCovering_of_bijective_star, Prefunctor.isCovering_of_bijective_costar, Prefunctor.IsCovering.symmetrify]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2).
+    checked: 2026-12-24
+
+def:schreier-graph:
+  - decl: [Quiver.SchreierGraph, Quiver.SchreierGraph.labelling]
+    match: definition
+    note: >-
+      The arrows from x to y are the elements s of S such that the image of s in the group maps x to y.
+      The second declaration is the morphism that gives the labels of the arrows.
+    checked: 2026-12-24
+
+prop:schreier-covering:
+  - decl: Quiver.SchreierGraph.labelling_isCovering
+    match: same
+    note: >-
+      The quiver with one vertex is Quiver.SingleObj S.
+    checked: 2026-12-24
+
+prop:schreier-orbits:
+  - decl: Quiver.SchreierGraph.reachable_iff
+    match: same
+    note: >-
+      The declaration is the first statement, for the reachability in the symmetrification. The second
+      statement is the special case in which the subgroup is the whole group.
+    checked: 2026-12-24
+
+prop:schreier-equivariant:
+  - decl: Quiver.SchreierGraph.map_smul_of_comp_labelling_eq
+    match: partial
+    note: >-
+      The declaration is one direction of (1): a morphism that respects the labels commutes with the
+      action of the elements that belong to S.
+    checked: 2026-12-24
+
+# 46 The digraph of a nonnegative matrix
+
+def:matrix-digraph:
+  - decl: Matrix.toQuiver
+    match: definition
+    note: >-
+      The arrows from i to j are the proofs that the entry in the row i and the column j is positive, so
+      there is at most one.
+    checked: 2026-12-24
+
+thm:matrix-powers-paths:
+  - decl: Matrix.pow_apply_pos_iff_nonempty_path
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+def:irreducible-matrix:
+  - decl: Matrix.IsIrreducible
+    match: definition
+    note: >-
+      The structure contains the condition that the entries are not negative. The set of the indices can
+      be empty.
+    checked: 2026-12-24
+
+thm:irreducible-matrix-powers:
+  - decl: Matrix.isIrreducible_iff_exists_pow_pos
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+prop:irreducible-matrix-transpose:
+  - decl: [Matrix.isIrreducible_transpose_iff, Matrix.IsIrreducible.transpose, Matrix.IsIrreducible.exists_pos]
+    match: same
+    note: >-
+      The first two declarations are (1). The last one is (2) for the rows, and the case of the columns
+      follows with (1).
+    checked: 2026-12-24
+
+def:primitive-matrix:
+  - decl: Matrix.IsPrimitive
+    match: definition
+    note: >-
+      The structure contains the condition that the entries are not negative.
+    checked: 2026-12-24
+
+prop:primitive-irreducible:
+  - decl: Matrix.IsPrimitive.isIrreducible
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+# 47 Multigraphs
+
+def:multigraph:
+  - decl: [Graph, Graph.Inc, Graph.IsLoopAt, Graph.Adj]
+    match: definition
+    note: >-
+      The vertices and the edges are subsets of two types. The ends of the edges are given by the relation
+      IsLink, which says that an edge joins two vertices.
+    checked: 2026-12-24
+
+prop:multigraph-incidence:
+  - decl: Graph.ext_inc
+    match: same
+    note: >-
+      It is not necessary to assume that the sets of edges are equal, because every edge is incident with
+      a vertex.
+    checked: 2026-12-24
+
+ex:multigraphs:
+  - decl: [Graph.noEdge, Graph.banana, Graph.bouquet, Graph.eq_bouquet_iff]
+    match: related
+    note: >-
+      The first three declarations are the multigraphs in (1) and (2). The last one says that a multigraph
+      with exactly one vertex is a bouquet.
+    checked: 2026-12-24
+
+def:submultigraph:
+  - decl: [Graph.IsSubgraph, Graph.IsSpanningSubgraph, Graph.IsInducedSubgraph, Graph.IsClosedSubgraph]
+    match: definition
+    note: >-
+      A closed subgraph is defined as an induced subgraph with the condition of this page.
+    checked: 2026-12-24
+
+prop:submultigraph-compatible:
+  - decl: [Graph.Compatible, Graph.le_iff_compatible_subset_subset, Graph.Compatible.of_le_le, Graph.Compatible.le_iff]
+    match: same
+    note: >-
+      The first declaration is the definition of compatible multigraphs, the second one is (1), and the
+      last two are (2).
+    checked: 2026-12-24
+
+def:multigraph-deletion:
+  - decl: [Graph.restrict, Graph.deleteEdges, Graph.induce, Graph.deleteVerts]
+    match: definition
+    note: >-
+      The declarations are the restriction, the deletion of edges, the induced subgraph, and the deletion
+      of vertices.
+    checked: 2026-12-24
+
+prop:multigraph-deletion:
+  - decl: [Graph.restrict_eq_deleteEdges, Graph.restrict_edgeSet_sdiff_eq_deleteEdges, Graph.restrict_restrict, Graph.deleteEdges_deleteEdges, Graph.restrict_eq_self_iff, Graph.restrict_mono_left, Graph.deleteEdges_mono_left, Graph.restrict_mono_right, Graph.induce_vertexSet, Graph.deleteEdges_empty]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), the fifth one is (3), the next three are
+      (4), and the last two are (5).
+    checked: 2026-12-24
+
+prop:closed-subgraph:
+  - decl: [Graph.IsClosedSubgraph.mem_tfae_of_isLink, Graph.IsInducedSubgraph.not_isClosedSubgraph_iff_exists_adj]
+    match: same
+    note: >-
+      The first declaration is (1), and the second one is (2) for the negations.
+    checked: 2026-12-24
+
+prop:multigraph-meet:
+  - decl: [Graph.vertexSet_inf, Graph.edgeSet_inf, Graph.inf_isLink, Graph.Compatible.edgeSet_inf]
+    match: same
+    note: >-
+      Mathlib makes the multigraphs a semilattice with infima. This is the statement on the subgraphs of
+      both multigraphs. The declarations describe the infimum.
+    checked: 2026-12-24
+
+def:multigraph-image:
+  - decl: Graph.map
+    match: definition
+    note: >-
+      The map is defined on the whole type that contains the vertices.
+    checked: 2026-12-24
+
+prop:multigraph-image:
+  - decl: [Graph.map_map, Graph.map_id, Graph.map_inc, Graph.map_adj, Graph.IsSubgraph.map, Graph.IsSpanningSubgraph.map]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last two are (3).
+    checked: 2026-12-24
+
+def:simple-multigraph:
+  - decl: [Graph.Simple, Graph.toSimpleGraph]
+    match: definition
+    note: >-
+      The class Simple extends the class Loopless of the multigraphs without loops.
+    checked: 2026-12-24
+
+prop:simple-multigraph:
+  - decl: [Graph.Loopless.anti, Graph.Simple.anti, Graph.ofSimpleGraph, Graph.toSimpleGraphOfSimpleGraphIso, Graph.IsLink.eq, Graph.toSimpleGraph_mono]
+    match: same
+    note: >-
+      The first two declarations are (1), the next three are (2), and the last one is (3). The fifth
+      declaration says that an edge of a simple multigraph is determined by its ends.
+    checked: 2026-12-24
+
+# 48 Edge cuts and bonds
+
+def:edge-cut:
+  - decl: [Graph.edgeCut, Graph.IsEdgeCut, Graph.IsBridge, Graph.IsBond]
+    match: definition
+    note: >-
+      The set S is not assumed to consist of vertices, but it can always be chosen in this way.
+    checked: 2026-12-24
+
+prop:edge-cut-rules:
+  - decl: [Graph.edgeCut_vertexSet_diff, Graph.edgeCut_symmDiff, Graph.edgeCut_eq_empty_iff]
+    match: same
+    note: >-
+      The declarations are the three parts in the same order.
+    checked: 2026-12-24
+
+prop:edge-cuts-symmetric-difference:
+  - decl: [Graph.IsEdgeCut.symmDiff, Graph.IsEdgeCut.right_of_symmDiff]
+    match: same
+    note: >-
+      The two declarations are (1) and (2).
+    checked: 2026-12-24
+
+prop:edge-cuts-subgraphs:
+  - decl: [Graph.IsSubgraph.edgeCut_eq_inter, Graph.IsEdgeCut.inter_edgeSet_of_le, Graph.IsBridge.anti_of_mem, Graph.IsEdgeCut.of_isClosedSubgraph, Graph.IsBond.of_isClosedSubgraph, Graph.IsClosedSubgraph.isBridge_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), and the other ones are (2).
+    checked: 2026-12-24
+
+prop:bond-bridge:
+  - decl: [Graph.isBond_singleton_iff_isBridge, Graph.IsBond.isBridge_deleteEdges]
+    match: same
+    note: >-
+      The two declarations are (1) and (2).
+    checked: 2026-12-24
+
+# 49 Hypergraphs
+
+def:hypergraph:
+  - decl: [Hypergraph, Hypergraph.Adj, Hypergraph.EAdj, Hypergraph.IsLoop, Hypergraph.IsIsolated]
+    match: definition
+    note: >-
+      The vertices are a subset of a type, and the edges are a set of subsets of it.
+    checked: 2026-12-24
+
+prop:hypergraph-isolated:
+  - decl: [Hypergraph.sUnion_edgeSet_subset_vertexSet, Hypergraph.sUnion_edgeSet_eq_vertexSet_iff_all_vertex_not_isolated]
+    match: same
+    note: >-
+      The two declarations are the two statements.
+    checked: 2026-12-24
+
+def:hypergraph-image:
+  - decl: Hypergraph.image
+    match: definition
+    note: >-
+      The map is defined on the whole type that contains the vertices.
+    checked: 2026-12-24
+
+prop:hypergraph-image:
+  - decl: Hypergraph.image_image
+    match: same
+    note: >-
+      The declaration is the equality of the two hypergraphs.
+    checked: 2026-12-24
+
+def:hypergraph-trivial-complete:
+  - decl: [Hypergraph.IsTrivial, Hypergraph.IsComplete]
+    match: definition
+    note: >-
+      The empty hypergraph is the least element of the type of hypergraphs.
+    checked: 2026-12-24
+
+prop:hypergraph-trivial-complete:
+  - decl: [Hypergraph.trivialOn, Hypergraph.IsTrivial.trivialOn, Hypergraph.completeOn, Hypergraph.IsComplete.completeOn, Hypergraph.IsComplete.isNonempty, Hypergraph.IsComplete.not_isTrivial]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+def:linear-hypergraph:
+  - decl: Hypergraph.IsLinear
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:linear-hypergraph:
+  - decl: Hypergraph.IsTrivial.isLinear
+    match: same
+    note: >-
+      The statement is the same as here.
+    checked: 2026-12-24
+
+# 50 Incidence systems and block designs
+
+def:incidence-system:
+  - decl: [IncidenceSystem, IncidenceSystem.IsSimple, IncidenceSystem.IsUniform]
+    match: definition
+    note: >-
+      The set X is a set of elements of a type, and the family of the blocks is indexed by a type. The
+      last declaration says that every block has k elements, where an infinite set counts as a set with 0
+      elements. So infinite blocks are allowed there for k = 0.
+    checked: 2026-12-24
+
+def:incidence-system-hypergraph:
+  - decl: [IncidenceSystem.toHypergraph, IncidenceSystem.ofHypergraph]
+    match: definition
+    note: >-
+      The index type of the incidence system of a hypergraph is the type of all sets of vertices, and the
+      set of the indices is the set of the edges.
+    checked: 2026-12-24
+
+prop:incidence-system-basic:
+  - decl: [IncidenceSystem.biUnion_block_subset, IncidenceSystem.IsUniform.finite_block, IncidenceSystem.IsUniform.nonempty_block, IncidenceSystem.IsSimple.ofHypergraph, IncidenceSystem.toHypergraph_ofHypergraph]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last two are (3).
+    checked: 2026-12-24
+
+ex:incidence-systems:
+  - decl: [IncidenceSystem.discrete, IncidenceSystem.indiscrete, IncidenceSystem.IsSimple.discrete, IncidenceSystem.IsSimple.indiscrete, IncidenceSystem.IsUniform.discrete, IncidenceSystem.IsUniform.indiscrete]
+    match: same
+    note: >-
+      The first two declarations are the two incidence systems, and the other ones are their properties.
+    checked: 2026-12-24
+
+prop:incidence-count:
+  - decl: [Configuration.lineCount, Configuration.pointCount, Configuration.sum_lineCount_eq_sum_pointCount]
+    match: same
+    note: >-
+      The statement is formulated in Mathlib for a relation between a finite type of points and a finite
+      type of lines. The lines are the indices of the blocks here.
+    checked: 2026-12-24
+
+# 51 Projective planes
+
+def:configuration:
+  - decl: [Configuration.Nondegenerate, Configuration.HasLines, Configuration.HasPoints, Configuration.lineCount, Configuration.pointCount, Configuration.Dual]
+    match: definition
+    note: >-
+      The lines are elements of a type, and the relation is a membership relation between the points and
+      the lines. The declarations HasLines and HasPoints contain a chosen line through any two points and
+      a chosen point on any two lines, and they contain the condition that the configuration is
+      nondegenerate.
+    checked: 2026-12-24
+
+prop:configuration-dual:
+  - decl: [Configuration.Dual.Nondegenerate, Configuration.Dual.hasLines, Configuration.Dual.hasPoints, Configuration.HasLines.existsUnique_line, Configuration.HasPoints.existsUnique_point]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2) for nondegenerate configurations, and the last
+      two are (3).
+    checked: 2026-12-24
+
+lem:configuration-injection:
+  - decl: Configuration.Nondegenerate.exists_injective_of_card_le
+    match: same
+    note: >-
+      The statement is the same as here.
+    checked: 2026-12-24
+
+lem:configuration-count:
+  - decl: [Configuration.HasLines.pointCount_le_lineCount, Configuration.HasPoints.lineCount_le_pointCount]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In Mathlib the number of the elements of an infinite set is 0.
+      So the declarations do not say that the other number is finite, but this is a part of the proofs.
+    checked: 2026-12-24
+
+thm:de-bruijn-erdos-lines:
+  - decl: [Configuration.HasLines.card_le, Configuration.HasPoints.card_le, Configuration.HasLines.exists_bijective_of_card_eq, Configuration.HasLines.lineCount_eq_pointCount, Configuration.HasLines.hasPoints, Configuration.HasPoints.lineCount_eq_pointCount, Configuration.HasPoints.hasLines]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), the next three are (3), and the last two are (4).
+    checked: 2026-12-24
+
+def:projective-plane:
+  - decl: Configuration.ProjectivePlane
+    match: definition
+    note: >-
+      The declaration contains the second condition of the proposition on equivalent conditions, in place
+      of the condition that there are four points such that no line passes through three of them.
+    checked: 2026-12-24
+
+cor:projective-plane-dual:
+  - decl: Configuration.ProjectivePlane.Dual.order
+    match: same
+    note: >-
+      The declaration says that the dual of a finite projective plane has the same order. The dual of any
+      projective plane is a projective plane by an instance without a name in the same file, which follows
+      the definition of a projective plane and is used in this declaration.
+    checked: 2026-12-24
+
+prop:projective-plane-regular:
+  - decl: [Configuration.ProjectivePlane.card_points_eq_card_lines, Configuration.ProjectivePlane.lineCount_eq_lineCount, Configuration.ProjectivePlane.pointCount_eq_pointCount, Configuration.ProjectivePlane.lineCount_eq_pointCount]
+    match: same
+    note: >-
+      The first declaration is the equality of the numbers of points and lines. The other ones say that
+      all the numbers of lines through a point and of points on a line are equal.
+    checked: 2026-12-24
+
+def:projective-plane-order:
+  - decl: [Configuration.ProjectivePlane.order, Configuration.ProjectivePlane.lineCount_eq, Configuration.ProjectivePlane.pointCount_eq]
+    match: definition
+    note: >-
+      The order is defined as the number of the lines through a chosen point minus 1. The other two
+      declarations say that it has the property that defines it here.
+    checked: 2026-12-24
+
+thm:projective-plane-order:
+  - decl: [Configuration.ProjectivePlane.one_lt_order, Configuration.ProjectivePlane.card_points, Configuration.ProjectivePlane.card_lines, Configuration.ProjectivePlane.Dual.order]
+    match: same
+    note: >-
+      The declarations are the statements of the theorem in the same order.
+    checked: 2026-12-24
+
+thm:projective-plane-field:
+  - decl: [Configuration.ofField.mem_iff, Configuration.ofField.eq_or_eq_of_orthogonal, Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero]
+    match: partial
+    note: >-
+      The first declaration is the relation between the points and the lines, and the second one says that
+      two points on two lines are equal or the lines are equal. The projective plane is an instance
+      without a name in the same file, which follows these declarations. The order of the plane over a
+      finite field is not in this file.
+    checked: 2026-12-24
+
+# 52 Tiles and tilings
+
+def:prototile:
+  - decl: [DiscreteTiling.Prototile, DiscreteTiling.Protoset]
+    match: definition
+    note: >-
+      The symmetries are given as a subgroup of the stabiliser. The indices of a protoset are the elements
+      of a type.
+    checked: 2026-12-24
+
+def:placed-tile:
+  - decl: [DiscreteTiling.PlacedTile, DiscreteTiling.PlacedTile.coeSet]
+    match: definition
+    note: >-
+      The second element of a placed tile is an element of the quotient of the group by the image of the
+      group of symmetries. The second declaration is the set of points.
+    checked: 2026-12-24
+
+prop:placed-tile-equality:
+  - decl: [DiscreteTiling.PlacedTile.ext_iff_of_exists, DiscreteTiling.PlacedTile.ext_iff_of_preimage, DiscreteTiling.PlacedTile.coe_nonempty_iff, DiscreteTiling.PlacedTile.coe_finite_iff]
+    match: same
+    note: >-
+      The first two declarations are forms of (1), and the last two are (2).
+    checked: 2026-12-24
+
+prop:placed-tile-action:
+  - decl: [DiscreteTiling.PlacedTile.smul_mk_mk, DiscreteTiling.PlacedTile.smul_index, DiscreteTiling.PlacedTile.coe_smul, DiscreteTiling.PlacedTile.smul_mem_smul_iff, DiscreteTiling.PlacedTile.mem_smul_iff_smul_inv_mem, DiscreteTiling.PlacedTile.mem_inv_smul_iff_smul_mem]
+    match: same
+    note: >-
+      The first two declarations describe the action, which is given by instances without names in the
+      same file. The third one is (1), the fourth one is (2), and the last two are (3).
+    checked: 2026-12-24
+
+# 53 Young diagrams
+
+def:young-diagram:
+  - decl: [YoungDiagram, YoungDiagram.card, YoungDiagram.cells_subset_iff]
+    match: definition
+    note: >-
+      A Young diagram is a finite set of cells that is a lower set in the product order. The last
+      declaration says that the order is the inclusion.
+    checked: 2026-12-24
+
+prop:young-lattice:
+  - decl: [YoungDiagram.cells_sup, YoungDiagram.cells_inf, YoungDiagram.cells_bot]
+    match: partial
+    note: >-
+      The declarations say that the join is the union, that the meet is the intersection, and that the
+      least element is the empty diagram. The structure of a distributive lattice is an instance without a
+      name in the same file. Mathlib does not contain the statement that there is no greatest element.
+    checked: 2026-12-24
+
+def:young-transpose:
+  - decl: YoungDiagram.transpose
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:young-transpose:
+  - decl: [YoungDiagram.transpose_transpose, YoungDiagram.card_transpose, YoungDiagram.transpose_le_iff, YoungDiagram.transposeOrderIso]
+    match: same
+    note: >-
+      The first two declarations are (1), the third one is (2), and the last one is the automorphism of
+      the ordered set.
+    checked: 2026-12-24
+
+def:row-lengths:
+  - decl: [YoungDiagram.rowLen, YoungDiagram.colLen, YoungDiagram.rowLen_eq_card, YoungDiagram.colLen_eq_card]
+    match: definition
+    note: >-
+      The length of the row i is defined as the smallest j such that (i, j) is not a cell. The last two
+      declarations say that it is the number of the cells.
+    checked: 2026-12-24
+
+prop:row-lengths:
+  - decl: [YoungDiagram.mem_iff_lt_rowLen, YoungDiagram.rowLen_transpose, YoungDiagram.colLen_transpose, YoungDiagram.mem_iff_lt_colLen, YoungDiagram.rowLen_anti, YoungDiagram.colLen_anti, YoungDiagram.sum_rowLens_eq_card]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), and the next two are (3). The last one is (4)
+      for the rows, and the statement for the columns follows with the transpose.
+    checked: 2026-12-24
+
+thm:young-diagrams-sequences:
+  - decl: [YoungDiagram.rowLens, YoungDiagram.equivListRowLens, YoungDiagram.ofRowLens, YoungDiagram.rowLen_ofRowLens, YoungDiagram.length_rowLens, YoungDiagram.sum_rowLens_eq_card]
+    match: same
+    note: >-
+      The first declaration is the sequence, and the second one is the bijection. Its inverse is described
+      by the next two. The last two are the number and the sum of the terms.
+    checked: 2026-12-24
+
+cor:young-diagrams-partitions:
+  - decl: [YoungDiagram.equivPartition, YoungDiagram.toPartition, YoungDiagram.ofPartition]
+    match: same
+    note: >-
+      The first declaration is the bijection, and the other two are the two maps.
+    checked: 2026-12-24
+
+def:conjugate-partition:
+  - decl: Nat.Partition.conjugate
+    match: definition
+    note: >-
+      The definition is the same as here. Self-conjugate partitions have no name in Mathlib.
+    checked: 2026-12-24
+
+prop:conjugate-partition:
+  - decl: Nat.Partition.conjugate_conjugate
+    match: partial
+    note: >-
+      The declaration is the first statement. Mathlib does not contain the description of the parts.
+    checked: 2026-12-24
+
+# 54 Semistandard Young tableaux
+
+def:semistandard-tableau:
+  - decl: [SemistandardYoungTableau, SemistandardYoungTableau.row_weak, SemistandardYoungTableau.col_strict, SemistandardYoungTableau.zeros]
+    match: definition
+    note: >-
+      A tableau is a function on all pairs of natural numbers, which is 0 outside the diagram. The entries
+      are natural numbers, and 0 is allowed.
+    checked: 2026-12-24
+
+prop:semistandard-monotone:
+  - decl: [SemistandardYoungTableau.row_weak_of_le, SemistandardYoungTableau.col_weak, SemistandardYoungTableau.col_strict]
+    match: same
+    note: >-
+      The first two declarations together are the first statement, and the last one gives the second
+      statement.
+    checked: 2026-12-24
+
+prop:highest-weight-tableau:
+  - decl: [SemistandardYoungTableau.highestWeight, SemistandardYoungTableau.highestWeight_apply]
+    match: partial
+    note: >-
+      The declarations are the first statement. Mathlib does not contain the comparison with the other
+      tableaux.
+    checked: 2026-12-24
+
+# 55 The combinatorial Nullstellensatz
+
+lem:polynomial-vanishing-grid:
+  - decl: MvPolynomial.eq_zero_of_eval_zero_at_prod_finset
+    match: same
+    note: >-
+      The variables are indexed by a finite type.
+    checked: 2026-12-24
+
+thm:combinatorial-nullstellensatz-ideal:
+  - decl: MvPolynomial.combinatorial_nullstellensatz_exists_linearCombination
+    match: same
+    note: >-
+      The variables are indexed by a finite type. The bound is stated for the degree of the product of g_i
+      and h_i, which is the sum of the two degrees if h_i is not 0.
+    checked: 2026-12-24
+
+thm:combinatorial-nullstellensatz:
+  - decl: MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero
+    match: same
+    note: >-
+      The variables are indexed by a finite type.
+    checked: 2026-12-24
+
+# 56 Ends of graphs (batch C1 of the import of topology and geometric group theory, issue 247)
+
+def:graph-end:
+  - decl: [SimpleGraph.ComponentCompl, SimpleGraph.ComponentCompl.hom, SimpleGraph.componentComplFunctor, "SimpleGraph.«end»"]
+    match: definition
+    note: >-
+      In Mathlib the components outside a finite set of vertices form a functor on the opposite of the
+      ordered set of the finite sets of vertices, and an end is a section of this functor.
+    checked: 2026-12-24
+
+prop:components-outside-finite-set:
+  - decl: SimpleGraph.componentCompl_nonempty_of_infinite
+    match: same
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: SimpleGraph.ComponentCompl.exists_adj_boundary_pair
+    match: general
+    note: >-
+      Part (3). In Mathlib the set K need not be finite.
+    checked: 2026-12-24
+  - decl: SimpleGraph.componentCompl_finite
+    match: same
+    note: >-
+      Part (4).
+    checked: 2026-12-24
+
+cor:end-components-infinite:
+  - decl: SimpleGraph.end_componentCompl_infinite
+    match: same
+    note: >-
+      In Mathlib the vertices form a type in the lowest universe. That a finite graph has no ends is an
+      instance without a name in the same file.
+    checked: 2026-12-24
+
+thm:existence-of-ends:
+  - decl: SimpleGraph.nonempty_ends_of_infinite
+    match: partial
+    note: >-
+      The last sentence: an infinite, connected, and locally finite graph has an end. In Mathlib the
+      vertices form a type in the lowest universe.
+    checked: 2026-12-24

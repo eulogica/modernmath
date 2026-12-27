@@ -53,6 +53,10 @@ class ReviewedMathlibClassificationsTest(unittest.TestCase):
                 self.assertIn(path, self.mapping[code])
                 self.assertNotIn(path, foundational)
 
+    def test_markov_categories_have_the_measure_and_the_axiomatic_routes(self):
+        self.assertEqual(self.codes_for("Mathlib/Probability/Kernel/Category"),
+                         {"60A05", "60A10"})
+
     def test_cw_complexes_keep_the_general_overview_and_graph_route(self):
         folder = "Mathlib/Topology/CWComplex"
         self.assertIn(folder, self.mapping["57-XX"])

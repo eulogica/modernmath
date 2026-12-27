@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Data for the map of the encyclopaedia, read from the LaTeX sources.
 
-Both versions show the same map on their front page, drawn by the widget
-myst/widgets/encyclopaedia-map.mjs: the MyST version through myst/tools/site_map.py,
-which runs before `myst build`, and the LaTeX version through postprocess.py. This
+The LaTeX version shows the map on its front page, drawn by the widget
+myst/widgets/encyclopaedia-map.mjs, through postprocess.py. This
 module reads latex/modernmath.tex and the entries of every part (standard library only, so it
 runs before anything is built) and returns:
 
-  * the entries, grouped into the strands below, with their section numbers;
-  * every statement with its LaTeX number (one counter for all statements of a
-    section), title, kind, source text and the section where its proof is;
+  * the pages ("entries", one \\section each), grouped into the strands below, with their
+    labels ("page": 18A05.1, see layout.page_labels()) and their places in the document
+    ("n", from 1), which order the pages and tell them apart in the code;
+  * every statement with its number (the label of its page, then one counter for all
+    statements of the page: 18A05.1.3), title, kind, source text and the page where its
+    proof is ("section" and "proved_in" give the place in the document of a page);
   * what each statement and each proof declares with \\uses;
   * the proofs in document order, with the statement each one proves, whether the
     proof comes straight after it, and their source text;
@@ -17,7 +19,7 @@ runs before anything is built) and returns:
     proofs each one illustrates (\\illustrates);
   * the subsections, and the subsection of each statement and each proof.
 
-map_data() turns these into the widget's data, with links for either version.
+map_data() turns these into the widget's data.
 relocated() tells both sites where to show each proof: every proof is shown, folded,
 under its statement, and cites the statements it uses by link.
 myst/tools/site_map.py also gives the statements of the MyST version these
@@ -43,6 +45,7 @@ USES = re.compile(r"\\uses\{([^}]*)\}")
 PROVES = re.compile(r"\\proves\{([^}]*)\}")
 FIGURE = re.compile(r"\\begin\{figure\}(.*?)\\end\{figure\}", re.S)
 ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
+LITERATURE = re.compile(r"\\(?:origin|source)(?=\{)")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
 NESTED = re.compile(r"\\begin\{")
@@ -52,6 +55,33 @@ CITE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 def cite_keys(text):
     """The keys that text cites, in order."""
     return list(dict.fromkeys(k.strip() for c in CITE.findall(text) for k in c.split(",") if k.strip()))
+
+
+def without_literature(text):
+    """text without its \\origin{...} and \\source{...}, which print nothing."""
+    out, at = [], 0
+    for m in LITERATURE.finditer(text):
+        if m.start() >= at:
+            out.append(text[at:m.start()])
+            at = balanced(text, m.end())[1]
+    return "".join(out) + text[at:]
+
+
+def literature(text):
+    """The works that text gives in \\origin{...} and \\source{...}, each with its locator as
+    plain text ("" for none), in order: [(key, "Theorem 2.1")]."""
+    out = []
+    for m in LITERATURE.finditer(text):
+        inner = balanced(text, m.end())[0]
+        for c in re.finditer(r"\\cite(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\{([^}]*)\}", inner):
+            out += [(k.strip(), locator(c.group(1))) for k in c.group(2).split(",") if k.strip()]
+    return list(dict.fromkeys(out))
+
+
+def locator(tex):
+    """The locator of a citation, the [...] of \\cite[...]{...}, as plain text:
+    "Chapter I, §2, pp. 5–7"."""
+    return plain(re.sub(r"\\S(?![A-Za-z])\s*", "§", " ".join((tex or "").split())))
 
 
 def balanced(text, i):
@@ -95,12 +125,14 @@ def optional_arg(text, i):
 
 
 SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
-           "varepsilon": "ε", "epsilon": "ε", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
+           "varepsilon": "ε", "epsilon": "ε", "zeta": "ζ", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
            "sigma": "σ", "tau": "τ", "varphi": "φ", "phi": "φ", "Phi": "Φ", "ast": "*",
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
            "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
-           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…"}
+           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…", "cdot": "·", "neq": "≠",
+           "Delta": "Δ", "Pi": "Π", "Sigma": "Σ", "kappa": "κ", "aleph": "ℵ", "wp": "℘", "partial": "∂",
+           "nabla": "∇"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \
@@ -110,6 +142,9 @@ SUP_FROM, SUP_TO = "0123456789+-=()ni*", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼�
 ACCENTS = {"'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303",
            "=": "\u0304", ".": "\u0307", "v": "\u030c", "u": "\u0306", "H": "\u030b",
            "c": "\u0327", "r": "\u030a"}
+# Letters that TeX writes as commands; TeX drops the spaces after such a command.
+LETTERS = {"o": "ø", "O": "Ø", "l": "ł", "L": "Ł", "ss": "ß", "ae": "æ", "AE": "Æ", "oe": "œ", "OE": "Œ",
+           "aa": "å", "AA": "Å"}
 
 
 def _subscript(t):
@@ -128,9 +163,11 @@ def _superscript(t, unicode=True):
 
 def _math(t, superscripts=True):
     t = re.sub(r"(\\[A-Za-z]+)(?=\\)", r"\1 ", t)   # \rtimes\mathrm{Sym}: \rtimes ends there
-    t = re.sub(r"\\mathbb\{(\w)\}", lambda k: BLACKBOARD.get(k.group(1), k.group(1)), t)
+    t = re.sub(r"\\mathbb(?:\{(\w)\}|\s+(\w))",   # \mathbb{N} or \mathbb N
+               lambda k: BLACKBOARD.get(k.group(1) or k.group(2), k.group(1) or k.group(2)), t)
     t = re.sub(r"\\mathcal\{(\w)\}", lambda k: SCRIPT.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", t)
+    t = re.sub(r"\\(?:%s)(?![A-Za-z])" % WRAPPERS, "", t)   # \mathbf H, \boldsymbol\Pi
     t = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), t)
     t = re.sub(r"_(\d)", lambda k: _subscript(k.group(1)), t)   # first, for L_{\omega_1\omega}
     t = re.sub(r"_\{([^{}]*)\}|_(\S)", lambda k: _subscript(k.group(1) or k.group(2)), t)
@@ -148,12 +185,20 @@ def untex(text, superscripts=True):
                   lambda m: _math(m.group(1) or m.group(2), superscripts), text)
 
 
+# \texorpdfstring{as the page shows it}{for the bookmarks of the PDF}, with braces in either.
+ARGUMENT = r"\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}"
+TEXORPDF = re.compile(r"\\texorpdfstring\s*" + ARGUMENT + r"\s*" + ARGUMENT)
+
+
 def plain(tex):
-    """A title as plain text: citations dropped, TeX reduced to letters and symbols."""
-    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", tex or "")
+    """A title as plain text: citations dropped, TeX reduced to letters and symbols. Of
+    \\texorpdfstring{$\\ell^1$}{l1} it keeps the first, as the page shows it: ℓ¹."""
+    s = TEXORPDF.sub(r"\1", tex or "")
+    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", s)
     s = re.sub(r"\\protect\b\s*", "", s)
     s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), s)
+    s = re.sub(r"\\(%s)(?![A-Za-z])\s*" % "|".join(LETTERS), lambda m: LETTERS[m.group(1)], s)
     s = s.replace("---", "—").replace("--", "–").replace("~", " ")
     s = re.sub(r"\$([^$]*)\$|\\\((.*?)\\\)", lambda m: _math(m.group(1) or m.group(2) or ""), s)
     s = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", s)
@@ -168,6 +213,7 @@ def read(latex_dir):
     """Entries, statements, dependencies and proof locations, from the LaTeX sources."""
     latex_dir = Path(latex_dir)
     files = layout.stems(latex_dir)
+    page = layout.page_labels(latex_dir)
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
     figures, subsections = [], []
     raw = []  # (label, where, uses) before aliases are resolved
@@ -175,18 +221,18 @@ def read(latex_dir):
     for stem in files:
         text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
-        # Figures are numbered within their section, as \\numberwithin{figure}{section}.
+        # Figures are numbered within their page, as latex/modernmath.tex sets \\thefigure.
         for k, fm in enumerate(FIGURE.finditer(text), 1):
             body = fm.group(1)
             cap = body.find("\\caption{")
             caption = balanced(body, cap + len("\\caption"))[0] if cap >= 0 else ""
             lab, img, ill = LABEL.search(body), IMAGE.search(body), ILLUSTRATES.search(body)
-            figures.append(dict(label=lab.group(1) if lab else "", num=f"{section + 1}.{k}",
+            figures.append(dict(label=lab.group(1) if lab else "", num=f"{page[stem]}.{k}",
                                 file=stem, section=section + 1, caption=caption,
                                 image=img.group(1) if img else "",
                                 illustrates=[x.strip() for x in ill.group(1).split(",")
                                              if x.strip()] if ill else []))
-        # The subsections of the file, numbered within their section; the file's
+        # The subsections of the file, numbered within their page; the file's
         # section starts at its \\section, whose number is the one after the current.
         subs = []
         for k, sm in enumerate(SUBSECTION.finditer(text), 1):
@@ -195,7 +241,7 @@ def read(latex_dir):
             subs.append(sm.start())
             label = lab.group(1) if lab else ""
             subsections.append(dict(label=label, title=title.strip(),
-                                    num=f"{section + 1}.{k}", file=stem, section=section + 1))
+                                    num=f"{page[stem]}.{k}", file=stem, section=section + 1))
         first_sub = len(subsections) - len(subs)
 
         def subsection_at(pos):
@@ -211,7 +257,7 @@ def read(latex_dir):
                 counter = 0
                 prev_label = None
                 lab = LABEL.match(text, after)
-                entries.append(dict(file=stem, n=section, title=plain(title),
+                entries.append(dict(file=stem, n=section, page=page[stem], title=plain(title),
                                     label=lab.group(1) if lab else ""))
                 continue
             env = m.group(1)
@@ -244,8 +290,8 @@ def read(latex_dir):
             for other in labels[:-1]:
                 aliases[other] = label
             raw.append((label, "statement", USES.findall(own), section))
-            statements.append(dict(label=label, kind=env, num=f"{section}.{counter}",
-                                   title=plain(title), cited="\\cite" in title,
+            statements.append(dict(label=label, kind=env, num=f"{page[stem]}.{counter}",
+                                   title=plain(title), cited="\\origin{" in own,
                                    cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
                                    subsection=subsection_at(m.start())))
@@ -327,34 +373,34 @@ KIND_NAME = {"theorem": "Theorem", "proposition": "Proposition", "corollary": "C
 def reduce_edges(edges):
     """The edges whose ends no other path joins, removed one at a time, so that what
     reaches what is kept even where the edges form cycles."""
-    kept = set(edges)
+    after = {}  # the kept edges: each start with its ends
+    for u, v in edges:
+        after.setdefault(u, set()).add(v)
 
     def reaches(a, b):
         seen, stack = {a}, [a]
         while stack:
-            x = stack.pop()
-            for u, v in kept:
-                if u == x and v not in seen:
+            for v in after.get(stack.pop(), ()):
+                if v not in seen:
                     if v == b:
                         return True
                     seen.add(v)
                     stack.append(v)
         return False
 
-    for e in sorted(edges):
-        kept.discard(e)
-        if not reaches(*e):
-            kept.add(e)
-    return kept
+    for u, v in sorted(edges):
+        after[u].discard(v)
+        if not reaches(u, v):
+            after[u].add(v)
+    return {(u, v) for u, ends in after.items() for v in ends}
 
 
 def myst_slug(stem):
     return layout.myst_slug(stem)
 
 
-def map_data(src, version):
-    """The widget's data. version is "myst" (links relative to the MyST front page) or
-    "latex" (links relative to the LaTeX front page)."""
+def map_data(src):
+    """The widget's data, with links relative to the front page of the LaTeX version."""
     starts = dict(layout.strands())
     strands, strand_of = [], {}
     current = False  # whether the entry is in a strand: not after a part's introduction
@@ -372,8 +418,6 @@ def map_data(src, version):
     st = {s["label"]: s for s in src["statements"]}
 
     def href(e, label=None):
-        if version == "myst":
-            return myst_slug(e["file"]) + (f"#{layout.myst_id(label)}" if label else "")
         page = e["label"].replace(":", "-") + ".html"
         return page + (f"#{label}" if label else "")
 
@@ -408,7 +452,7 @@ def map_data(src, version):
             a, b = st[u]["section"], st[v]["section"]
             if a != b and a in strand_of and b in strand_of:
                 eedges.add((a, b))
-    entries = [dict(n=e["n"], title=e["title"], href=href(e), strand=strand_of[e["n"]],
+    entries = [dict(n=e["n"], page=e["page"], title=e["title"], href=href(e), strand=strand_of[e["n"]],
                     mains=sum(1 for l in main if st[l]["section"] == e["n"]),
                     statements=sum(1 for s in src["statements"] if s["section"] == e["n"]))
                for e in src["entries"] if e["n"] in strand_of]
@@ -427,12 +471,11 @@ def map_data(src, version):
     return dict(parts=parts, partEdges=[list(e) for e in pedges],
                 strands=strands, entries=entries, entryEdges=sorted(reduce_edges(eedges)),
                 nodes=nodes, edges=induced(results, pred), edgesWithDefs=induced(with_defs, pred),
-                proofTree="proof-tree/" if version == "myst" else "../proof-tree/",
-                version=version)
+                proofTree="../proof-tree/")
 
 
 def links_summary(lean):
     """The title of the folded box after each statement, on both sites
     (myst/tools/site_map.py and postprocess.py): what the statement and its proof use,
     what uses it, its formalisations (lean) and the links to its other views."""
-    return "Dependencies, links and Lean" if lean else "Dependencies and links"
+    return "Dependencies, links, and Lean" if lean else "Dependencies and links"

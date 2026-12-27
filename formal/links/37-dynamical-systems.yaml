@@ -5,7 +5,7 @@ def:dynamical-entourage:
   - decl: Dynamics.dynEntourage
     match: definition
     note: >-
-      For a map T, a relation U (a SetRel X X, that is, a set of pairs) and
+      For a map T, a relation U (a SetRel X X, that is, a set of pairs), and
       n : ℕ, dynEntourage T U n is the intersection over k < n of the preimages
       of U under the k-th iterate of T × T: the pairs (x, y) with
       (T^k x, T^k y) ∈ U for all k < n (Dynamics.mem_dynEntourage).
@@ -17,7 +17,7 @@ prop:dynamical-entourage:
     note: >-
       Items (1) to (5) in order; (3) is stated as the instances that make
       dynEntourage T U n reflexive or symmetric when U is. Mathlib's composition
-      U ○ V of relations is the relation U ∘ V of this entry, and
+      U ○ V of relations is the relation U ∘ V of this page, and
       Function.Semiconj φ S R says that φ ∘ S = R ∘ φ.
     checked: 2026-12-10
 
@@ -28,7 +28,7 @@ def:dynamical-cover:
       IsDynCoverOf T F U n s says that every x ∈ F has some y ∈ s with
       (x, y) ∈ dynEntourage T U n; IsDynNetIn T F U n s says that s ⊆ F and that
       the sets (dynEntourage T U n).inv.ball x, which are the sets U^T_n(x) of
-      the entry, are pairwise disjoint for x ∈ s. coverMincard is the infimum
+      the page, are pairwise disjoint for x ∈ s. coverMincard is the infimum
       in ℕ∞ of the cardinalities of the finite dynamical covers (⊤ when there is
       none), and netMaxcard the supremum in ℕ∞ of those of the finite dynamical
       nets.
@@ -38,7 +38,7 @@ prop:cover-numbers:
   - decl: [Dynamics.coverMincard_monotone_time, Dynamics.coverMincard_antitone, Dynamics.coverMincard_monotone_subset, Dynamics.netMaxcard_monotone_time, Dynamics.netMaxcard_antitone, Dynamics.netMaxcard_monotone_subset, Dynamics.coverMincard_eq_zero_iff, Dynamics.netMaxcard_eq_zero_iff, Dynamics.coverMincard_zero, Dynamics.coverMincard_univ, Dynamics.netMaxcard_zero, Dynamics.netMaxcard_univ, Dynamics.coverMincard_union_le]
     match: same
     note: >-
-      Mathlib states the monotonicity in the time, in the relation and in the
+      Mathlib states the monotonicity in the time, in the relation, and in the
       subset separately, which together give (1); the remaining declarations
       are (2) and (3).
     checked: 2026-12-10
@@ -97,7 +97,7 @@ prop:entropy-compact:
   - decl: [Dynamics.coverMincard_finite_of_isCompact_uniformContinuous, Dynamics.coverMincard_finite_of_isCompact_invariant, Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant]
     match: same
     note: >-
-      Mathlib's IsCompact assumes no separation axiom, as this entry does;
+      Mathlib's IsCompact assumes no separation axiom, as this page does;
       finiteness is stated as being less than ⊤.
     checked: 2026-12-10
 

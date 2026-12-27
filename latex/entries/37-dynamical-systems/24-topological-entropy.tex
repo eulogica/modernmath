@@ -2,22 +2,17 @@
 
 The topological entropy of a map $T\colon X\to X$ measures the exponential rate
 at which the number of orbit segments of length $n$ that can be told apart at a
-fixed resolution grows with $n$. Adler, Konheim and McAndrew introduced it as an
-invariant of continuous maps of compact spaces, defined through the numbers of
-sets in minimal subcovers of open covers
-\cite[Introduction and Section~1]{AdlerKonheimMcAndrew1965}. For a homeomorphism
-$T$ of a compact metric space $(E,\rho)$, Dinaburg expressed it through the
+fixed resolution grows with $n$. For continuous maps of compact spaces it can be
+defined through the numbers of
+sets in minimal subcovers of open covers. For a homeomorphism
+$T$ of a compact metric space $(E,\rho)$, it can be expressed through the
 metrics $\rho_n(x,y)=\max_{0\leq i<n}\rho(T^ix,T^iy)$: it is
 $\lim_{\varepsilon\to0}\lim_{n\to\infty}H_n(\varepsilon)/n$, where
-$H_n(\varepsilon)$ is the $\varepsilon$-entropy of $(E,\rho_n)$, an idea that he
-credits to Kolmogorov \cite[Theorem~1]{Dinaburg1970}. Bowen defined it for
-uniformly continuous maps of metric spaces, by counting spanning sets and
-separated sets \cite[Section~1]{Bowen1971}, and notes that on compact metric
-spaces it is the topological entropy of Adler, Konheim and McAndrew
-\cite[pp.~401 and 403]{Bowen1971}. Hood showed that Bowen's approach carries
-over to uniformly continuous maps of uniform spaces, with uniform neighbourhoods
-in place of balls \cite[Section~2 and Definition~2]{Hood1974}. This entry works
-in uniform spaces, with entourages in place of distances, as Mathlib does. It
+$H_n(\varepsilon)$ is the $\varepsilon$-entropy of $(E,\rho_n)$. For
+uniformly continuous maps of metric spaces, it is defined by counting spanning sets and
+separated sets, and the same can be done in uniform spaces, with uniform neighbourhoods
+in place of balls. This page works
+in uniform spaces, with entourages in place of distances. It
 defines the entropy $h(T,F)$ of a map on an arbitrary subset $F$ of the space,
 with values in $[-\infty,+\infty]$, so that the empty set has entropy $-\infty$;
 the entropy of the restriction of $T$ to an invariant subset $F$ is then
@@ -27,26 +22,28 @@ with an upper and a lower limit agree on invariant subsets
 (Theorem~\ref{thm:entropy-inf-sup}), the entropy of a subset is that of its
 closure (Theorem~\ref{thm:entropy-closure}), it does not increase under
 uniformly continuous semiconjugacies (Corollary~\ref{cor:entropy-semiconjugacy}),
-and on metric spaces it is Bowen's entropy (Proposition~\ref{prop:entropy-metric}).
+and on metric spaces it is the Bowen entropy (Proposition~\ref{prop:entropy-metric}).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $T^0$ is the identity and $T^{k+1}=T\circ T^k$.
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, $T^0$ is the identity, and $T^{k+1}=T\circ T^k$.
 A \emph{relation} on a set $X$ is a subset of $X\times X$. For relations $U$ and
 $V$ on $X$, $U^{-1}=\{(y,x):(x,y)\in U\}$,
-$U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\in X\}$
+$U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\in X\}$,
 and $U(x)=\{y:(x,y)\in U\}$ for $x\in X$; $U$ is \emph{reflexive} if it contains
 the diagonal and \emph{symmetric} if $U^{-1}=U$. Uniform spaces are as in
 Definition~\ref{def:uniform-structure}; they are not assumed to be Hausdorff.
 A subset $K$ of a topological space is \emph{compact} if every cover of $K$ by
-open sets has a finite subcover: unlike the other entries of this area
-(Section~\ref{sec:about-dynamical-systems}), this entry assumes no separation
+open sets has a finite subcover: unlike the other pages of this area
+(Page~\ref{sec:about-dynamical-systems}), this page assumes no separation
 axiom for compact sets. Cardinalities are taken in $\mathbb{N}\cup\{\infty\}$,
 with $\min\emptyset=\infty$; logarithms are taken in $[-\infty,+\infty]$, with
 $\log 0=-\infty$ and $\log\infty=+\infty$, and $\frac1n(\pm\infty)=\pm\infty$ for
 $n\geq1$.
 
+\subsection{Dynamical entourages, covers, and nets}\label{sec:dynamical-covers-nets}
+
 \begin{definition}[Dynamical entourage]\label{def:dynamical-entourage}
-Let $X$ be a set, $T\colon X\to X$ a map, $U$ a relation on $X$ and
-$n\in\mathbb{N}$. The \emph{dynamical entourage} of $T$, $U$ and $n$ is the relation
+Let $X$ be a set, $T\colon X\to X$ a map, $U$ a relation on $X$, and
+$n\in\mathbb{N}$. The \emph{dynamical entourage} of $T$, $U$, and $n$ is the relation
 \[
 U^T_n=\{(x,y)\in X\times X:(T^kx,T^ky)\in U\text{ for }0\leq k<n\}
 =\bigcap_{k<n}(T^k\times T^k)^{-1}(U).
@@ -57,13 +54,13 @@ orbits stay $U$-close up to time $n$.
 
 \begin{proposition}\label{prop:dynamical-entourage}
 \uses{def:dynamical-entourage, def:uniform-structure}
-Let $X$ be a set, $T\colon X\to X$ a map, $U$ and $V$ relations on $X$ and
+Let $X$ be a set, $T\colon X\to X$ a map, $U$ and $V$ relations on $X$, and
 $m,n\in\mathbb{N}$.
 \begin{enumerate}
 \item If $U\subseteq V$ and $m\leq n$, then $U^T_n\subseteq V^T_m$.
 \item $U^T_n\circ V^T_n\subseteq(U\circ V)^T_n$.
 \item If $U$ is reflexive, so is $U^T_n$; if $U$ is symmetric, so is $U^T_n$.
-\item If $X$ is a uniform space, $T$ is uniformly continuous and $U$ is an
+\item If $X$ is a uniform space, $T$ is uniformly continuous, and $U$ is an
   entourage, then $U^T_n$ is an entourage.
 \item Let $Y$ be a set, $S\colon X\to X$ and $R\colon Y\to Y$ maps, and
   $\varphi\colon X\to Y$ a map with $\varphi\circ S=R\circ\varphi$. For every
@@ -94,7 +91,7 @@ $k<n$.
 
 \begin{definition}[Dynamical covers and nets]\label{def:dynamical-cover}
 \uses{def:dynamical-entourage}
-Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$, $U$ a relation on $X$
+Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$, $U$ a relation on $X$,
 and $n\in\mathbb{N}$.
 \begin{enumerate}
 \item A set $s\subseteq X$ is a \emph{$(U,n)$-dynamical cover} of $F$ if for every
@@ -116,10 +113,10 @@ and $n\in\mathbb{N}$.
 
 \begin{proposition}\label{prop:cover-numbers}
 \uses{def:dynamical-cover, prop:dynamical-entourage}
-Let $X$ be a set, $T\colon X\to X$ a map, $F,G\subseteq X$, $U,V$ relations on $X$
+Let $X$ be a set, $T\colon X\to X$ a map, $F,G\subseteq X$, $U,V$ relations on $X$,
 and $m,n\in\mathbb{N}$.
 \begin{enumerate}
-\item If $m\leq n$, $F\subseteq G$ and $U\subseteq V$, then
+\item If $m\leq n$, $F\subseteq G$, and $U\subseteq V$, then
   $\mathrm{cov}_m(T,F,V)\leq\mathrm{cov}_n(T,G,U)$ and
   $\mathrm{net}_m(T,F,V)\leq\mathrm{net}_n(T,G,U)$.
 \item $\mathrm{cov}_n(T,F,U)=0$ if and only if $F=\emptyset$, and likewise for
@@ -150,9 +147,11 @@ dynamical net has at most one element, and $\mathrm{net}_n(T,F,U)=1$.
 dynamical cover of $F\cup G$.
 \end{proof}
 
+\subsection{Definition by covers and by nets}\label{sec:entropy-definition}
+
 \begin{definition}[Topological entropy]\label{def:topological-entropy}
 \uses{def:dynamical-cover, def:uniform-structure}
-Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$ and $U$ a relation on
+Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$, and $U$ a relation on
 $X$. The \emph{cover entropy} of $U$ is
 \[
 h_{\mathrm{cov}}(T,F,U)=\limsup_{n\to\infty}\frac1n\log\mathrm{cov}_n(T,F,U),
@@ -171,7 +170,7 @@ entourages $U$. The \emph{topological entropy} of $T$ is $h(T,X)$.
 
 \begin{proposition}\label{prop:covers-nets}
 \uses{def:dynamical-cover, prop:dynamical-entourage}
-Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$, $U$ a relation on $X$
+Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$, $U$ a relation on $X$,
 and $n\in\mathbb{N}$.
 \begin{enumerate}
 \item If $s$ is a finite $(U,n)$-dynamical net in $F$ and $t$ a finite
@@ -206,14 +205,13 @@ Proposition~\ref{prop:dynamical-entourage}~(2).
 
 \begin{theorem}[Topological entropy by nets]\label{thm:entropy-nets}
 \uses{def:topological-entropy, prop:covers-nets, prop:cover-numbers, def:uniform-structure}
-Let $X$ be a uniform space, $T\colon X\to X$ a map and $F\subseteq X$. Then
+\source{see also \cite[Lemma~1]{Bowen1971}; see also \cite[Lemma~1]{Hood1974}}
+Let $X$ be a uniform space, $T\colon X\to X$ a map, and $F\subseteq X$. Then
 \[
 h(T,F)=\sup_U h_{\mathrm{net}}(T,F,U)\quad\text{and}\quad
 h^-(T,F)=\sup_U h^-_{\mathrm{net}}(T,F,U),
 \]
-where $U$ ranges over the entourages of $X$. Compare \cite[Lemma~1]{Bowen1971},
-which relates spanning and separated sets in metric spaces; compare also
-\cite[Lemma~1]{Hood1974}, which does so in uniform spaces.
+where $U$ ranges over the entourages of $X$.
 \end{theorem}
 
 \begin{proof}
@@ -234,10 +232,12 @@ most the supremum on the right. The same argument with lower limits proves the
 second equality.
 \end{proof}
 
+\subsection{Invariant and compact sets}\label{sec:entropy-invariant-compact}
+
 \begin{lemma}\label{lem:cover-multiple}
 \uses{def:dynamical-cover, prop:dynamical-entourage}
 Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$ with $T(F)\subseteq F$,
-$U$ a symmetric relation on $X$ and $m,n\in\mathbb{N}$. If $s$ is a finite
+$U$ a symmetric relation on $X$, and $m,n\in\mathbb{N}$. If $s$ is a finite
 $(U,m)$-dynamical cover of $F$, then $F$ has a $(U\circ U,mn)$-dynamical cover $t$
 with $|t|\leq|s|^n$. Hence
 $\mathrm{cov}_{mn}(T,F,U\circ U)\leq\mathrm{cov}_m(T,F,U)^n$.
@@ -263,7 +263,7 @@ dynamical cover $s$ with $|s|=\mathrm{cov}_m(T,F,U)$.
 \begin{proposition}\label{prop:entropy-upper-bound}
 \uses{lem:cover-multiple, prop:cover-numbers, def:topological-entropy}
 Let $X$ be a set, $T\colon X\to X$ a map, $F\subseteq X$ with $T(F)\subseteq F$,
-$U$ a symmetric relation on $X$ and $n\geq1$. Then
+$U$ a symmetric relation on $X$, and $n\geq1$. Then
 \[
 h_{\mathrm{cov}}(T,F,U\circ U)\leq\frac1n\log\mathrm{cov}_n(T,F,U).
 \]
@@ -288,7 +288,7 @@ over $n$ gives the last statement.
 
 \begin{theorem}[Lower and upper entropy of invariant sets]\label{thm:entropy-inf-sup}
 \uses{prop:entropy-upper-bound, prop:cover-numbers, def:topological-entropy, def:uniform-structure}
-Let $X$ be a uniform space, $T\colon X\to X$ a map and $F\subseteq X$ with
+Let $X$ be a uniform space, $T\colon X\to X$ a map, and $F\subseteq X$ with
 $T(F)\subseteq F$. Then $h^-(T,F)=h(T,F)$.
 \end{theorem}
 
@@ -310,7 +310,7 @@ Taking the supremum over $U$ gives $h(T,F)\leq h^-(T,F)$.
 \begin{proposition}\label{prop:entropy-compact}
 \uses{lem:cover-multiple, prop:entropy-upper-bound, prop:dynamical-entourage, prop:cover-numbers, def:uniform-structure}
 Let $X$ be a uniform space, $T\colon X\to X$ a map, $F\subseteq X$ compact, $U$
-an entourage of $X$ and $n\in\mathbb{N}$.
+an entourage of $X$, and $n\in\mathbb{N}$.
 \begin{enumerate}
 \item If $T$ is uniformly continuous, then $\mathrm{cov}_n(T,F,U)<\infty$.
 \item If $T(F)\subseteq F$, then $\mathrm{cov}_n(T,F,U)<\infty$ and
@@ -347,7 +347,8 @@ $h_{\mathrm{cov}}(T,F,U)\leq h_{\mathrm{cov}}(T,F,V\circ V)\leq\log|s|<\infty$.
 
 \begin{proposition}\label{prop:entropy-basic}
 \uses{def:topological-entropy, prop:cover-numbers, def:uniform-structure}
-Let $X$ be a uniform space, $T\colon X\to X$ a map and $F,G\subseteq X$.
+\source{see also \cite[Theorem~4]{AdlerKonheimMcAndrew1965}}
+Let $X$ be a uniform space, $T\colon X\to X$ a map, and $F,G\subseteq X$.
 \begin{enumerate}
 \item $h(T,\emptyset)=h^-(T,\emptyset)=-\infty$, and
   $h(T,F)\geq h^-(T,F)\geq0$ if $F\neq\emptyset$.
@@ -364,8 +365,6 @@ Let $X$ be a uniform space, $T\colon X\to X$ a map and $F,G\subseteq X$.
   topological entropy of $T$ on $F$ for $\mathcal{U}'$ is at most that for
   $\mathcal{U}$, and likewise for $h^-$.
 \end{enumerate}
-Compare (3) with \cite[Theorem~4]{AdlerKonheimMcAndrew1965}, for a compact space
-that is the union of two closed sets mapped into themselves.
 \end{proposition}
 
 \begin{proof}
@@ -403,7 +402,7 @@ the entourages over which that for $\mathcal{U}$ is taken.
 
 \begin{theorem}[Entropy of the closure]\label{thm:entropy-closure}
 \uses{prop:entropy-basic, prop:dynamical-entourage, def:dynamical-cover, def:topological-entropy, def:uniform-structure}
-Let $X$ be a uniform space, $T\colon X\to X$ a continuous map and $F\subseteq X$.
+Let $X$ be a uniform space, $T\colon X\to X$ a continuous map, and $F\subseteq X$.
 Then $h(T,\overline F)=h(T,F)$ and $h^-(T,\overline F)=h^-(T,F)$.
 \end{theorem}
 
@@ -426,6 +425,8 @@ $h_{\mathrm{cov}}(T,\overline F,U)\leq h_{\mathrm{cov}}(T,F,V)\leq h(T,F)$; like
 $h^-_{\mathrm{cov}}(T,\overline F,U)\leq h^-(T,F)$. Taking the supremum over $U$
 completes the proof.
 \end{proof}
+
+\subsection{Semiconjugacies and metric spaces}\label{sec:entropy-semiconjugacy}
 
 \begin{theorem}[Entropy and semiconjugacies]\label{thm:entropy-semiconjugacy}
 \uses{prop:dynamical-entourage, prop:cover-numbers, def:dynamical-cover, def:topological-entropy, def:uniform-structure}
@@ -482,6 +483,8 @@ equality for $h^-$.
 
 \begin{corollary}\label{cor:entropy-semiconjugacy}
 \uses{thm:entropy-semiconjugacy, prop:entropy-basic}
+\source{see also \cite[Theorem~5]{AdlerKonheimMcAndrew1965};
+  see also \cite[Theorem~5]{Hood1974}}
 \begin{enumerate}
 \item Let $X$ and $Y$ be uniform spaces, $S\colon X\to X$ and $R\colon Y\to Y$
   maps, and $\varphi\colon X\to Y$ a uniformly continuous map with
@@ -494,9 +497,6 @@ equality for $h^-$.
   $h^-(T|_G,F)=h^-(T,F)$. In particular, if $T(F)\subseteq F$, then the topological
   entropy of $T|_F$ is $h(T,F)$.
 \end{enumerate}
-Compare (1) with \cite[Theorem~5]{AdlerKonheimMcAndrew1965}, for a quotient of a
-compact space; compare it also with \cite[Theorem~5]{Hood1974}, for a quotient of
-a uniform space whose quotient map is compact-covering.
 \end{corollary}
 
 \begin{proof}
@@ -517,25 +517,27 @@ last statement is the case $G=F$, since the topological entropy of $T|_F$ is
 $h(T|_F,F)$.
 \end{proof}
 
-\begin{proposition}[Bowen's entropy]\label{prop:entropy-metric}
+\begin{proposition}[The Bowen entropy]\label{prop:entropy-metric}
 \uses{prop:entropy-basic, def:topological-entropy, def:dynamical-cover, prop:cover-numbers}
+\source{\cite[Section~1]{Bowen1971}; \cite[Lemma~1 and Definition~2]{Bowen1971};
+  \cite[Definition~2]{Bowen1971}}
 Let $(X,d)$ be a metric space, with the uniformity whose entourages are the sets
 that contain $U_\varepsilon=\{(x,y):d(x,y)<\varepsilon\}$ for some $\varepsilon>0$
 (a uniformity, as $U_{\varepsilon/2}\circ U_{\varepsilon/2}\subseteq U_\varepsilon$ by the
 triangle inequality);
 let $T\colon X\to X$ be uniformly continuous and $K\subseteq X$ compact and
-nonempty. Following \cite[Section~1]{Bowen1971}, a set $E\subseteq X$
+nonempty. A set $E\subseteq X$
 \emph{$(n,\varepsilon)$-spans} $K$ if for every $x\in K$ there is $y\in E$ with
 $d(T^jx,T^jy)\leq\varepsilon$ for $0\leq j<n$; $r_n(\varepsilon,K)$ is the smallest
 cardinality of a set that $(n,\varepsilon)$-spans $K$,
 $\bar r(\varepsilon,K)=\limsup_{n\to\infty}\frac1n\log r_n(\varepsilon,K)$, and
-$h_d(T,K)=\lim_{\varepsilon\to0}\bar r(\varepsilon,K)$
-\cite[Lemma~1 and Definition~2]{Bowen1971}. Then $h(T,K)=h_d(T,K)$. If $X$ is
-compact, $h(T,X)$ is the entropy $h_d(T)$ of $T$ defined by Bowen
-\cite[Definition~2]{Bowen1971}.
+$h_d(T,K)=\lim_{\varepsilon\to0}\bar r(\varepsilon,K)$. Then $h(T,K)=h_d(T,K)$. The \emph{Bowen entropy}
+$h_d(T)$ of $T$ is the supremum of $h_d(T,K)$ over the compact sets $K\subseteq X$. If $X$ is
+compact, it is $h(T,X)$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[remark after Definition~2]{Bowen1971}}
 Let $\varepsilon>0$ and $n\in\mathbb{N}$. A finite $(U_\varepsilon,n)$-dynamical
 cover of $K$ $(n,\varepsilon)$-spans $K$, so
 $r_n(\varepsilon,K)\leq\mathrm{cov}_n(T,K,U_\varepsilon)$ (if $K$ has no finite
@@ -544,7 +546,7 @@ $(n,\varepsilon/2)$-spans $K$ is a $(U_\varepsilon,n)$-dynamical cover of $K$,
 since $\varepsilon/2<\varepsilon$; so
 $\mathrm{cov}_n(T,K,U_\varepsilon)\leq r_n(\varepsilon/2,K)$ (if $r_n(\varepsilon/2,K)$
 is infinite, there is nothing to prove). All these numbers are at least $1$, as
-$K\neq\emptyset$. Taking logarithms, dividing by $n$ and passing to the upper
+$K\neq\emptyset$. Taking logarithms, dividing by $n$, and passing to the upper
 limit,
 \[
 \bar r(\varepsilon,K)\leq h_{\mathrm{cov}}(T,K,U_\varepsilon)\leq\bar r(\varepsilon/2,K).
@@ -556,6 +558,33 @@ Proposition~\ref{prop:entropy-basic}~(4),
 $h(T,K)=\sup_{\varepsilon>0}h_{\mathrm{cov}}(T,K,U_\varepsilon)=
 \lim_{\varepsilon\to0}h_{\mathrm{cov}}(T,K,U_\varepsilon)$. Letting
 $\varepsilon\to0$ in the inequalities above gives $h_d(T,K)\leq h(T,K)\leq h_d(T,K)$.
-If $X$ is compact, Bowen's entropy of $T$ is $h_d(T)=h_d(T,X)$
-\cite[remark after Definition~2]{Bowen1971}, which is $h(T,X)$.
+If $X$ is compact, the Bowen entropy of $T$ is $h_d(T)=h_d(T,X)$, which is $h(T,X)$.
 \end{proof}
+
+\history
+
+Topological entropy was introduced in 1965 by Adler, Konheim, and McAndrew, as an invariant of continuous
+maps of compact spaces, defined through minimal subcovers of open covers
+\cite[Introduction and Section~1]{AdlerKonheimMcAndrew1965}. The model was the entropy of
+measure-preserving transformations, which goes back to a note of Kolmogorov of 1958 \cite{Kolmogorov1958}.
+Dinaburg gave in 1970 the expression through the metrics $\rho_n$, for homeomorphisms of compact metric
+spaces, and credits to Kolmogorov, who had not published it, the idea of relating topological entropy to the growth of
+$H_n(\varepsilon)$ \cite[Theorem~1]{Dinaburg1970}.
+
+The definition by spanning sets and separated sets was given by Bowen in 1971, for uniformly continuous
+maps of metric spaces that need not be compact \cite[Section~1]{Bowen1971}. Bowen notes that on compact metric spaces
+it agrees with the entropy of Adler, Konheim, and McAndrew \cite[pp.~401 and 403]{Bowen1971}. Hood observed in 1974 that this
+approach carries over to uniform spaces, with uniform neighbourhoods in place of balls
+\cite[Section~2 and Definition~2]{Hood1974}.
+
+Several statements of the section have their models in these papers. Theorem~\ref{thm:entropy-nets}
+corresponds to the comparison of spanning and separated sets in metric spaces \cite[Lemma~1]{Bowen1971} and
+in uniform spaces \cite[Lemma~1]{Hood1974}. Part~(3) of Proposition~\ref{prop:entropy-basic} corresponds
+to \cite[Theorem~4]{AdlerKonheimMcAndrew1965}, for a compact space that is the union of two closed sets
+mapped into themselves. The first part of Corollary~\ref{cor:entropy-semiconjugacy} corresponds to
+\cite[Theorem~5]{AdlerKonheimMcAndrew1965}, for a quotient of a compact space, and to
+\cite[Theorem~5]{Hood1974}, for a quotient of a uniform space whose quotient map is compact-covering.
+
+% formalisation-note
+
+Mathlib also treats topological entropy in uniform spaces, with entourages in place of distances.

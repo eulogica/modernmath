@@ -3,9 +3,10 @@
 ModernMath points to formal proofs of its statements in public libraries of
 formalised mathematics, above all [Mathlib](https://github.com/leanprover-community/mathlib4)
 for the Lean proof assistant. It does not copy their code onto the pages: it links
-to it, at the commit pinned in `sources.yaml`. This folder holds the links and the
-data read from the libraries (locations, statements, axioms, dependencies), which the
-tools use to point to the code and to draw the proof trees. The site shows them:
+to it, at the commit pinned in `sources.yaml`, and keeps no copy of it, nor of any of
+their files. This folder holds the links and what is read from the libraries for them
+(where each declaration is, the axioms it rests on, its dependencies), which the tools
+use to point to the code and to draw the proof trees. The site shows them:
 
 * below each linked statement, in the folded box of its links, a line **Lean** names
   the declarations, says how they relate to the statement, and links to their
@@ -27,12 +28,11 @@ tools use to point to the code and to draw the proof trees. The site shows them:
 | Path | What it is |
 |---|---|
 | `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
-| `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
-| `data/mathlib.json` | the code of the linked declarations as written in Mathlib's source at the pinned commit, with their files, lines, docstrings, copyright notices and authors (`tools/locate.py`) |
-| `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
-| `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
+| `links/<area>.yaml` | for statements of the pages of an area, the declarations that formalise them, checked by hand |
+| `data/<source>.json` | where the linked declarations of Mathlib (`mathlib.json`) and Tau Ceti (`tauceti.json`) are at the pinned commit: file, module and lines, for the links to their source; their kind; Mathlib's `@[wikidata]` and `@[stacks]` tags; and the pages of Mathlib's lists of theorems that name them (`tools/locate.py`). No code, docstring or file notice: those stay in the library |
+| `data/<source>-lean.json` | what Lean itself says about them (`mathlib-lean.json`, `tauceti-lean.json`): kind, axioms, dependencies (`lean/Extract.lean`; "What Lean says of the declarations" below) |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
-| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the entries as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
+| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the pages as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
 | `roadmap-audit/` | the audit of `tools/roadmap.py` of 21 December 2026: its report, the reconciliation of its figures, the obligations it leaves to the maintainers, and the findings of the agent that reviewed its repair |
 | `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`), and its self-report, `lean/formalization.yaml` ("The self-report") |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
@@ -73,29 +73,65 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
   A matching name or a list entry is a lead, not a reason.
 * **Say how they differ.** The note says what a reader must know to compare the
   two: generality, a missing half, a different but equivalent definition, universe
-  restrictions. In a note, `Theorem~\ref{label}` becomes a link.
-* **No new mathematics or attributions.** Links never change the entries; they only
+  restrictions. In a note, `Theorem~\ref{label}` becomes a link; the rest is shown as
+  plain text, so write formulas in Unicode (`2⁻ᴺ`, not `2^{-N}`).
+* **No new mathematics or attributions.** Links never change the pages; they only
   point from them.
 
 ## Adding links
 
 1. Find candidates. `python3 tools/suggest.py <mathlib checkout>` lists statements
-   without links whose names match entries of Mathlib's lists of theorems.
+   without links whose names match pages of Mathlib's lists of theorems.
    Mathlib's own `@[wikidata ...]` and `@[stacks ...]` attributes are further
    leads, as are its documentation search and the
    [1000+ theorems](https://1000-plus.github.io) list.
 2. Read the declaration against the statement, and write the link in
-   `links/<area>.yaml`, the file of the area of the statement's entry.
+   `links/<area>.yaml`, the file of the area of the statement's page.
 3. Run `python3 tools/locate.py <mathlib checkout>` (the checkout at the commit in
    `sources.yaml`; the comment at the top of `locate.py` says how to get it) and
    `python3 tools/check.py`. Commit `links/` and `data/`.
 4. A push that changes `links/` runs the workflow *Read Mathlib with Lean*
-   (`.github/workflows/formal.yml`). Download its artifact and commit
-   `data/mathlib-lean.json`.
+   (`.github/workflows/formal.yml`), which reads the linked Tau Ceti declarations as well.
+   Download its artifact `mathlib-lean` and commit `data/mathlib-lean.json`; for links to
+   Tau Ceti, download `tauceti-lean` and commit `data/tauceti-lean.json`. When `main` or
+   another branch has changed these files too, join them as the next section says.
+
+## What Lean says of the declarations
+
+`data/mathlib-lean.json` and `data/tauceti-lean.json` have a record of three lines for each
+linked declaration, in the order of their names: its kind and the axioms it rests on;
+`uses_linked`, the other linked declarations that it depends on; and `uses`, the first 80
+named declarations that it refers to directly. `tools/lean_data.py` writes them, and
+`tools/check.py` fails when they are in another form.
+
+`uses_linked` keeps only the last steps: if *a* depends on *b* and *b* on *c*, the record of
+*a* names *b* and not *c*. The whole list of *a* is what is reached by following the steps
+(`reached` in `tools/formal.py`), and the sites show the whole lists. Until December 2026 the
+file had the whole lists themselves, which grow with the square of the number of links: for
+12,223 declarations, 155 names in a list on average, where the last steps are about 5.
+
+**Joining and cutting.** Do not edit these files by hand, and do not trust git to join them
+line by line: when each side has links that the other has not, the declarations of one side
+lack their dependencies on those of the other. During a merge, settle `links/` first, and then
+write the files from both sides, without Lean:
+
+    python3 formal/tools/lean_data.py join mathlib HEAD MERGE_HEAD
+    python3 formal/tools/lean_data.py join tauceti HEAD MERGE_HEAD
+
+Each argument is a revision of git or a file, such as an artifact of the workflow, in the
+present form or the older one. The result has the declarations linked in this checkout and no
+others, so for branches stacked on each other one run of Lean on the last branch is enough:
+`join mathlib <its artifact>`, in each branch below, cuts the data to the links of that branch,
+as Lean would read them there. When no copy has all the linked declarations, `join` says that
+its result is not yet exact: it has what follows from the steps of both sides, but not a
+dependency between declarations of two sides that passes through no linked declaration. The
+workflow, which the push of the merge starts, then gives the exact data.
+`python3 formal/tools/lean_data.py compare mathlib <old> [<new>]` lists the differences between
+two copies, whatever their forms, and compares the whole lists.
 
 ## The ledger
 
-`LEDGER.md` lists every declaration of Lean code that ModernMath contains or shows, in
+`LEDGER.md` lists every declaration of Lean code that ModernMath contains or links to, in
 two groups: (1) native to ModernMath and not reviewed by a person; (2) native to
 ModernMath and reviewed by a person, or imported from Mathlib, whose maintainers review
 its code before it is merged, or from Tau Ceti, whose code ModernMath accepts without
@@ -171,10 +207,10 @@ it, it checks the certificate of tag 9300.
 `lean/formalization.yaml` reports on ModernMath's Lean library in the format
 [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) (version
 v0.4) of the Mathlib Initiative: what it formalises, how its code was produced, how
-faithfully it follows the entries and how it has been reviewed. The fields above its marker
+faithfully it follows the pages and how it has been reviewed. The fields above its marker
 line are written by hand: the project, its automation, its fidelity, its review and its
 acknowledgements. Everything below the marker is written by `tools/formalization_yaml.py`
-from the repository: the entries formalised, one for each configuration in
+from the repository: the pages formalised, one for each configuration in
 `lean/comparator/`, with their MSC2020 codes and the arXiv categories of their areas; the
 sorries of the proof and definition files, the axioms that `lake comparator` permits and the
 main results, the theorems it checks; every definition and statement of ModernMath that the
@@ -186,13 +222,61 @@ field that the format requires, or when it says that the code is unchecked altho
 `reviews.yaml` records a review of ModernMath's own code. An area that gains Lean code needs
 its arXiv category in `ARXIV` in the script.
 
+## The checks of the Lean code
+
+ModernMath's own Lean code is held to the standards that Mathlib and Tau Ceti enforce on
+theirs, so that it can be proposed to either. The job `lean-library` of
+`.github/workflows/certify.yml` runs the checks at every change to `lean/`, and no
+certificate is issued for a library that fails them. To run them on your own machine, in a
+checkout of ModernMath with [Lean](https://lean-lang.org/install/) installed:
+
+    cd formal/lean && lake exe cache get
+    lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only
+    bash scripts/check.sh
+
+The first command downloads Mathlib's compiled files, and the second the index of Tau
+Ceti's, from which Lake then takes those that it needs. `lean/scripts/check.sh` makes these
+checks, and reports all that fail:
+
+1. **The build**, with Mathlib's standard set of linters and every warning an error, as in
+   Tau Ceti (`lean/lakefile.toml`). A proof with `sorry` does not build. The statement files
+   are a library of their own, `ModernMathStatements`, where `sorry` gives no warning. A file
+   has at most 1250 lines, Tau Ceti's limit for a new file.
+2. **The audit**, `lean/scripts/Audit.lean`, reads the compiled library: every file has
+   Mathlib's copyright header and opts into the module system; the definition and proof files
+   can be imported together, declare no name twice, and rest on no axiom beyond `propext`,
+   `Classical.choice` and `Quot.sound`; in the statement files only a theorem may rest on
+   `sorry`, never a definition.
+3. **Mathlib's environment linters** (`runLinter`, from Batteries), on every file: missing
+   docstrings of definitions, simp lemmas that cannot apply, unused arguments, and the rest
+   of the default set.
+4. **Mathlib's text linters** (`lint-style`): Windows line endings, Unicode characters outside
+   Mathlib's list, a space before a semicolon, and the names of the files.
+
+`tools/check.py` adds the rules that can be read from the source (`tools/lean_guards.py`), and
+so also runs in the build of the site: no `set_option`, no `nolint`, no metaprogramming except
+a `local macro`, no import of a whole library, and no import of a proof file by a statement
+file or the reverse. These too are Tau Ceti's rules, but for the last two, which are those of
+LEAN-PLAN.md. An exception is a change of these files, in a pull request that the editor
+approves, not a line in a Lean file. For the environment linters it is a line of
+`lean/scripts/nolints.json`, as in Mathlib. The list is empty.
+
+For tag 9300, `IsGenericallyErgodic.not_isSmooth` works on a nonempty Baire space with
+any measurable structure. The comparator checks `not_isSmooth_of_isGenericallyErgodic`,
+the specialisation to a nonempty Polish space. Both predicates use `borel X` explicitly,
+so the statement tests invariant Borel sets and excludes Borel reductions.
+
+Tau Ceti has further checks that need its own repository or its reviewers: the limits on the
+size of a pull request, and the review by AI models of what a statement says. Whether a Lean
+statement says what its page says is for a person to judge ("The ledger").
+
 ## The way upstream
 
 ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
 Tau Ceti (LEAN-PLAN.md, "Licence and the way to Mathlib" and "Exporting to Tau Ceti as
 roadmaps"). Where a declaration is meant to go follows from its folder: the files of
 `lean/ModernMath/ForMathlib/` go to Mathlib, and the `Defs`, `Statements` and `Proofs`
-files of the entries go to Tau Ceti, as the Lean code of a roadmap. Every declaration
+files of the pages go to Tau Ceti, as the Lean code of a roadmap. Every declaration
 starts as a *candidate*; `upstream.yaml` records the later stages, for a declaration or
 for a whole file:
 
@@ -213,7 +297,9 @@ checks the records, and `LEDGER.md` shows the stage of every declaration.
 ## Moving to a newer Mathlib
 
 Change the commit (and the Lean version, from Mathlib's `lean-toolchain`) in
-`sources.yaml` and in `lean/lakefile.toml` and `lean/lean-toolchain`. Run
+`sources.yaml` and in `lean/lakefile.toml` and `lean/lean-toolchain`, then run
+`lake update` in `lean/` and commit the new `lean/lake-manifest.json`: the workflows build
+the commits that it names, and `tools/check.py` fails when these files disagree. Run
 `tools/locate.py` and the workflow again. Then read again every link whose
 declaration has changed or moved, and update its `checked` date.
 
@@ -228,18 +314,38 @@ that was taken from Tau Ceti, the link and the imports move to Mathlib, as Tau C
 itself defers to Mathlib. A link to Tau Ceti is written and checked like a link to
 Mathlib, with `source: tauceti`, and counts like one: ModernMath accepts Tau Ceti's code
 and its checks without review, as it accepts Mathlib's, so a link to Tau Ceti with match
-`same` or `general` certifies its result (LEAN-PLAN.md, "Decided"). Its code is read from
+`same` or `general` certifies its result (LEAN-PLAN.md, "Decided"). Its place is read from
 a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
 
     git clone --filter=blob:none https://github.com/TauCetiProject/TauCeti t
     git -C t checkout <commit in formal/sources.yaml>
     python3 formal/tools/locate.py t tauceti
 
-Both sites then show its code, folded under the statement, with Tau Ceti's notice.
+Both sites then link to its documentation and to its source at that commit, as for
+Mathlib.
+What Lean says about the linked declarations (kind, axioms, dependencies:
+`data/tauceti-lean.json`) is read as for Mathlib, by `lean/Extract.lean`, in a job of its own
+of the same workflow (`extract-tauceti` in `.github/workflows/formal.yml`). Tau Ceti's root
+module imports nothing, so the job builds and imports the modules that `data/tauceti.json`
+gives for the linked declarations: run `tools/locate.py` first, or it stops. It downloads
+their compiled files, which Tau Ceti publishes for its dated snapshots, such as the commit
+pinned here; for another commit, Lake compiles them. To do the same on your own machine,
+in the Lake project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
+
+    python3 formal/tools/lean_data.py input tauceti   # lean/decls.txt, lean/ExtractTauCeti.lean
+    cd formal/lean && lake exe cache get
+    lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only
+    lake build $(sed -n 's/^import \(TauCeti\..*\)/\1/p' ExtractTauCeti.lean)
+    lake env lean ExtractTauCeti.lean                 # lean/out.json
+    cd ../.. && python3 formal/tools/lean_data.py output tauceti
+
+Commit the new file whenever the links to Tau Ceti or its pin change: the roadmap exporter
+accepts a declaration of Tau Ceti, like one of Mathlib, as a supplier only when its axioms
+are recorded and are among `propext`, `Classical.choice` and `Quot.sound`.
 The Lean library imports Tau Ceti at that commit, with Mathlib at the commit of Tau
 Ceti's `lake-manifest.json`, so that both are compiled against the same Mathlib
 (`lean/lakefile.toml`; LEAN-PLAN.md, "Importing Mathlib and Tau Ceti"). LEAN-PLAN.md also
-says how ModernMath's entries are written so that they can be proposed to Tau Ceti as
+says how ModernMath's pages are written so that they can be proposed to Tau Ceti as
 roadmaps.
 
 ## Other libraries
@@ -247,17 +353,20 @@ roadmaps.
 Another Lean library, for instance the formalisation project behind a blueprint,
 is added to `sources.yaml` with `kind: lean`, its repository, commit, licence and
 the patterns of its documentation and source links. Its links name it in
-`source:`, and `tools/locate.py <checkout> <source>` reads its declarations. The
-Lean extraction reads Mathlib only, for now. Before reproducing anything from a
-library, check its licence and say it in `sources.yaml`.
+`source:`, and `tools/locate.py <checkout> <source>` reads where its declarations are.
+The Lean extraction reads Mathlib and Tau Ceti only, for now. As for these, nothing of the
+library is copied into ModernMath; say its licence in `sources.yaml` all the same.
 
 ## Credits and licences
 
-Mathlib is distributed under the Apache License 2.0 (`vendor/mathlib/LICENSE`).
-Each declaration reproduced here is shown on the site unmodified, with its file's
-copyright notice and authors, its lines, and the commit it was read from. The files in
-`vendor/mathlib/` are unmodified copies; `data/` holds excerpts and data derived
-from Mathlib's sources. The 1000+ theorems data are in the public domain
+ModernMath copies no code of Mathlib, Tau Ceti or any other Lean library, nor any of
+their files (Mathlib's lists of theorems included): the sites link to each declaration's
+documentation and to its source file at the pinned commit, where its copyright notice and
+authors are, and `data/` holds only where the declarations are and what Lean says of them
+(their axioms and dependencies). `tools/check.py`, run by the build, fails if code, a
+docstring, a signature or a file notice of another library comes back into `data/`, or if
+`vendor/mathlib/` does. Mathlib and Tau Ceti are distributed under the Apache License 2.0
+(`sources.yaml`). The 1000+ theorems data are in the public domain
 (`vendor/1000-plus/LICENSE`).
 
 ModernMath's own Lean code, in `lean/`, is released under the same licence, the
@@ -272,7 +381,7 @@ guidelines. LEAN-PLAN.md describes the library and the way to Mathlib.
 
 `python3 formal/tools/roadmap.py --list` lists the sub-areas available for export.
 The default mode supports partial exports and reports dependencies outside their scope.
-Use `--strict --with-dependencies` to export the transitive entry closure across sub-areas
+Use `--strict --with-dependencies` to export the transitive page closure across sub-areas
 and validate it globally. Use `--strict` alone to keep an explicitly selected subset and
 fail on requirements that the subset does not supply. Full usage, supplier trust rules
 and exit statuses are in [LEAN-PLAN.md](../LEAN-PLAN.md#exporting-to-tau-ceti-as-roadmaps).
@@ -281,7 +390,8 @@ Strict mode checks the raw source graph as well as a single graph over the writt
 roadmap directories, and detects cross-area cycles. In both modes the written `*Needs:*`
 paragraphs are compared with the source graph, so that a dependency that rendering
 would omit, including one reached through a remark, is a problem. It accepts a library
-supplier only when its covering link agrees with the pinned declaration inventories; an
+supplier only when its covering link agrees with the pinned declaration inventories, which
+must record the axioms of each declaration (Mathlib's and Tau Ceti's alike); an
 external roadmap reference remains a required target, not a proved supplier. This is
 metadata and dependency validation, not a Lean build.
 
@@ -294,4 +404,5 @@ written drafts remain available when validation returns 1. Regression tests are 
 The exporter was audited on 21 December 2026 ([roadmap-audit/](roadmap-audit/README.md)).
 The decisions that the audit leaves to the maintainers are in
 [roadmap-audit/OBLIGATIONS.md](roadmap-audit/OBLIGATIONS.md). They include the names that
-clash with each other or with Tau Ceti's, and the seven entries with no section.
+Tau Ceti already uses. A page with nothing left to formalise is left out of the export,
+and the report lists it under `left_out`.

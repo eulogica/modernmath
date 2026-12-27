@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Copies of ModernMath for programs: each entry as Markdown, and the data of all statements.
+"""Copies of ModernMath for programs: each page as Markdown, and the data of all statements.
 
 Writes into SITE:
 
-  * <area>/<entry>.md, beside the page <area>/<entry>/ of the MyST site: the entry as plain
+  * <area>/<page>.md, beside the page <area>/<page>/ of the MyST site: the page as plain
     Markdown with its maths in TeX; also <area>.md, the introduction of an area, and
     guide.md. They are made from the MyST files. What only a MyST builder understands is
     written out: each statement opens with its number, name, tag and flag, references are
@@ -29,15 +29,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dates  # noqa: E402
 import layout  # noqa: E402
+import page_tags  # noqa: E402
 import search  # noqa: E402
 import site_map  # noqa: E402
 import status  # noqa: E402
 
-FORMAT = 1
+FORMAT = 2  # 1 until 23 December 2026: the numbers of pages were integers
 GUIDE = "guide"
 DATA = "data/statements.json"
 FLAG = {"certified": "certified by a proof assistant", "published": "published",
         "preprint": "only in preprints"}
+# The lines before what ends an entry, on the site in dropdowns at the foot of the page.
+ENDS = {"% history": "History", "% formalisation-note": "Formalisation"}
 CITED = ("author", "editor", "title", "journal", "booktitle", "publisher", "volume", "number",
          "year", "pages", "doi", "eprint", "url")
 
@@ -80,8 +83,8 @@ def works():
 
 def names(people):
     """"Becker, Howard and Kechris, Alexander S." as "Howard Becker and Alexander S. Kechris"."""
-    out = [" ".join(reversed([x.strip() for x in p.split(",", 1)])) for p in people.split(" and ")]
-    return out[0] if len(out) == 1 else ", ".join(out[:-1]) + " and " + out[-1]
+    return layout.series(" ".join(reversed([x.strip() for x in p.split(",", 1)]))
+                         for p in people.split(" and "))
 
 
 def work(fields):
@@ -117,6 +120,7 @@ class Copies:
                 self.place[layout.myst_id(label)] = (f"Table {n}", address(stem, label))
         self.figure = {layout.myst_id(f["label"]): f for f in src["figures"] if f["label"]}
         self.texts = {}   # label of a statement -> its text
+        self.tag_of_page = {stem: tag for stem, (_, tag) in page_tags.by_stem().items()}
         self.unknown = []
 
     # -------------------------------------------------------------- inline text
@@ -143,7 +147,19 @@ class Copies:
                 cited.update(dict.fromkeys(keys))
                 return "[" + ", ".join(keys) + "]"
             if kind == "eq":
-                return f"({self.equations.get(stem, {}).get(layout.myst_id(arg), arg)})"
+                key = layout.myst_id(arg)
+                local = self.equations.get(stem, {})
+                if key in local:
+                    return f"({local[key]})"
+                # An entry split can turn a local equation reference into a
+                # cross-entry one. Equation numbers are page-local: link the
+                # number to its owning entry, rather than emitting a raw label.
+                matches = [(owner, numbers[key]) for owner, numbers in self.equations.items()
+                           if key in numbers]
+                if len(matches) == 1:
+                    owner, number = matches[0]
+                    return f"[({number})]({address(owner, key)})"
+                return f"({arg})"
             named = re.fullmatch(r"(.*?)\s*<([^<>]+)>", arg, re.S)
             name, to = self.target(named.group(2) if named else arg, stem)
             return f"[{named.group(1) if named else name}]({to})"
@@ -218,6 +234,8 @@ class Copies:
                 written = self.block(name, self.inline(title, stem, cited), options, body, stem, cited)
                 if written:
                     out += ["", written, ""]
+            elif line in ENDS:
+                out += ["", f"## {ENDS[line]}", ""]
             elif not TARGET.fullmatch(line) and not line.startswith("%"):
                 out.append(line)
         text = "\n".join(out)
@@ -236,7 +254,11 @@ class Copies:
         text = self.blocks(text.split("\n"), stem, cited)
         title, _, text = text.strip().partition("\n")
         slug = layout.myst_slug(stem) if stem != GUIDE else GUIDE + "/"
-        about = [f"Page: <{layout.SITE}/{slug}>"]
+        label = next((e["page"] for e in self.src["entries"] if e["file"] == stem), None)
+        about = [f"Page{f' {label}' if label else ''}: <{layout.SITE}/{slug}>"]
+        tag = self.tag_of_page.get(stem)
+        if tag:
+            about.append(f"Tag, to cite it by: [{tag}]({layout.SITE}{page_tags.address(tag)})")
         area = layout.PART_TITLE.get(layout.part_of(stem) or "")
         if area and not layout.is_intro(stem):
             about.append(f"Area: [{area}]({address(layout.part_of(stem) + '/00-about')})")
@@ -256,7 +278,10 @@ class Copies:
     def data(self):
         """The content of data/statements.json; entry() must have seen every entry."""
         mains = search.main_results(self.src)
-        entries = [dict(id=e["file"], number=e["n"], title=site_map.plain(e["title"]),
+        page_tag = self.tag_of_page
+        entries = [dict(id=e["file"], number=e["page"], tag=page_tag[e["file"]],
+                        tag_url=layout.SITE + page_tags.address(page_tag[e["file"]]),
+                        title=site_map.plain(e["title"]),
                         area=layout.part_of(e["file"])[:2] + "-XX", url=address(e["file"]),
                         markdown=f"{layout.SITE}/{layout.markdown_rel(e['file'])}",
                         modified=self.changed.get(layout.myst_rel(e["file"])))

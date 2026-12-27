@@ -1,25 +1,71 @@
 \section{About this area}\label{sec:about-probability}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 60-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Y.
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 60-XX of MSC2020, the Mathematics
+Subject Classification. Its pages treat probability spaces, random variables, independence, conditional
+expectations and distributions, transition kernels, the usual distributions, moments, characteristic functions, Gaussian measures,
+convergence in distribution, the law of large numbers, the central limit theorem, martingales, Gaussian
+processes, and Brownian motion. Permanent tags assigned in this area begin with Y.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
-the \href{https://modernmath.com/msc/60-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+front page (Page~\ref{sec:modernmath}) shows these groups, and the
+\href{https://modernmath.com/msc/60-XX/}{tree of ModernMath} shows the area with its sub-areas and
+subjects. \emph{60Axx Foundations of probability theory} treats probability spaces, distributions,
+conditional probability, independence, the Borel--Cantelli lemma, and Kolmogorov's zero-one law
+(Page~\ref{sec:probability-spaces-and-independence}); the conditional expectation given a
+$\sigma$-algebra, with Jensen's inequality (Page~\ref{sec:conditional-expectation}); infinite products of probability spaces, with
+the existence of independent random variables (Page~\ref{sec:independent-variables-infinite-products}); transition kernels, which
+describe the steps of Markov chains (Page~\ref{sec:transition-kernels}); the Ionescu Tulcea theorem on random sequences, with the
+existence of Markov chains (Page~\ref{sec:ionescu-tulcea-theorem}); regular conditional distributions
+(Page~\ref{sec:regular-conditional-distributions}); and conditional independence (Page~\ref{sec:conditional-independence}). \emph{60Bxx Probability
+theory on algebraic and topological structures} treats the convergence of random variables in distribution
+(Page~\ref{sec:convergence-in-distribution}) and Gaussian measures (Page~\ref{sec:gaussian-measures}). \emph{60Exx Distribution theory}
+treats the variance and the covariance, with Chebyshev's inequality (Page~\ref{sec:variance-and-covariance}); the usual distributions
+(Page~\ref{sec:usual-distributions}); characteristic functions, with Lévy's continuity theorem
+(Page~\ref{sec:characteristic-functions}); and moment generating functions, with exponential inequalities
+(Page~\ref{sec:moment-generating-functions}). \emph{60Fxx Limit theorems in probability theory} treats the strong law of large numbers
+(Page~\ref{sec:strong-law-of-large-numbers}) and the central limit theorem (Page~\ref{sec:central-limit-theorem}).
+\emph{60Gxx Stochastic processes} treats filtrations and stopping times (Page~\ref{sec:filtrations-and-stopping-times});
+martingales, with optional stopping and Doob's inequalities (Page~\ref{sec:martingales}), and their convergence
+(Page~\ref{sec:martingale-convergence}); Gaussian processes and processes with independent increments
+(Page~\ref{sec:gaussian-processes}); and Kolmogorov's theorem on the continuity of the paths
+(Page~\ref{sec:kolmogorov-continuity-theorem}). \emph{60Jxx Markov processes} treats Brownian motion (Page~\ref{sec:brownian-motion}).
+
+The area rests on the area Measure and integration (Page~\ref{sec:about-measure-and-integration}),
+and in particular on the pages on measures and their extension
+(Page~\ref{sec:measures-and-extension}), on the Radon--Nikodym theorem
+(Page~\ref{sec:radon-nikodym-theorem}), on the disintegration of measures
+(Page~\ref{sec:disintegration-of-measures}), and on the weak convergence of measures
+(Page~\ref{sec:weak-convergence-of-measures}). Probability measures with only the values zero and one
+are treated on the page on standard Borel spaces (Page~\ref{sec:standard-borel}). Posterior distributions and statistical decisions are treated in the area Statistics
+(Page~\ref{sec:statistical-decisions}).
+
+\paragraph{Conventions.} A probability space is written $(\Omega,\mathcal{F},P)$. Random variables
+are measurable maps, with values in $\mathbb{R}$ if nothing else is said, and a family of events
+or random variables is independent if all its finite subfamilies satisfy the product formula, not
+only the pairs.
+
+\history
+
+The foundations of the theory in terms of measures are those of Kolmogorov's book of 1933
+\cite{Kolmogorov1950}, and Shafer and Vovk describe the works from which they came
+\cite{ShaferVovk2006}. Among the older results treated in the area are the theorem of Bayes's
+essay of 1763 \cite{Bayes1763} and that of Borel, of 1909, on infinite sequences of independent
+trials \cite{Borel1909}. The histories of the pages give the details.
+
+The pages follow the books of Billingsley \cite{Billingsley1995}, Williams \cite{Williams1991},
+and Kallenberg \cite{Kallenberg2021}.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}
 \item \href{https://modernmath.com/msc/60-XX/}{\textbf{60-XX}} Probability theory and stochastic processes: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability}{\nolinkurl{Mathlib/Probability}}
 \item \href{https://modernmath.com/msc/60Axx/}{\textbf{60Axx}} Foundations of probability theory: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Independence}{\nolinkurl{Mathlib/Probability/Independence}}
   \begin{itemize}
+  \item \href{https://modernmath.com/msc/60A05/}{\textbf{60A05}} Axioms; other general questions in probability: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Category}{\nolinkurl{Mathlib/Probability/Kernel/Category}}
   \item \href{https://modernmath.com/msc/60A10/}{\textbf{60A10}} Probabilistic measure theory: \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/ConditionalProbability.lean}{\nolinkurl{Mathlib/Probability/ConditionalProbability.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/ConditionalExpectation.lean}{\nolinkurl{Mathlib/Probability/ConditionalExpectation.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/CondVar.lean}{\nolinkurl{Mathlib/Probability/CondVar.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/HasCondDistrib.lean}{\nolinkurl{Mathlib/Probability/HasCondDistrib.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/HasLawExists.lean}{\nolinkurl{Mathlib/Probability/HasLawExists.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/ProductMeasure.lean}{\nolinkurl{Mathlib/Probability/ProductMeasure.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Basic.lean}{\nolinkurl{Mathlib/Probability/Kernel/Basic.lean}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Category}{\nolinkurl{Mathlib/Probability/Kernel/Category}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/CompProdEqIff.lean}{\nolinkurl{Mathlib/Probability/Kernel/CompProdEqIff.lean}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Composition}{\nolinkurl{Mathlib/Probability/Kernel/Composition}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/CondDistrib.lean}{\nolinkurl{Mathlib/Probability/Kernel/CondDistrib.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Condexp.lean}{\nolinkurl{Mathlib/Probability/Kernel/Condexp.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Defs.lean}{\nolinkurl{Mathlib/Probability/Kernel/Defs.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Deterministic.lean}{\nolinkurl{Mathlib/Probability/Kernel/Deterministic.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Integral.lean}{\nolinkurl{Mathlib/Probability/Kernel/Integral.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/MeasurableIntegral.lean}{\nolinkurl{Mathlib/Probability/Kernel/MeasurableIntegral.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/MeasurableLIntegral.lean}{\nolinkurl{Mathlib/Probability/Kernel/MeasurableLIntegral.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Proper.lean}{\nolinkurl{Mathlib/Probability/Kernel/Proper.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/RadonNikodym.lean}{\nolinkurl{Mathlib/Probability/Kernel/RadonNikodym.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/Representation.lean}{\nolinkurl{Mathlib/Probability/Kernel/Representation.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/SetIntegral.lean}{\nolinkurl{Mathlib/Probability/Kernel/SetIntegral.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Probability/Kernel/WithDensity.lean}{\nolinkurl{Mathlib/Probability/Kernel/WithDensity.lean}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Function/ConditionalExpectation}{\nolinkurl{Mathlib/MeasureTheory/Function/ConditionalExpectation}}
   \end{itemize}
 \item \href{https://modernmath.com/msc/60Bxx/}{\textbf{60Bxx}} Probability theory on algebraic and topological structures

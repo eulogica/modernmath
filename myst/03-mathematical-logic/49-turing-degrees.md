@@ -5,17 +5,17 @@ A function $f$ is recursive in a function $g$ if the values of $f$ can be comput
 an algorithm that may, at any moment, ask for a value of $g$. The function $g$ is
 called an oracle, because no method for finding its values is required. This compares
 the difficulty of functions that are not computable: two functions have the same
-Turing degree if each can be computed from the other. The entry defines the partial
+Turing degree if each can be computed from the other. The page defines the partial
 functions that are recursive in a set of oracles, as the least class that contains the
 oracles and some simple functions and is closed under the operations of the theory of
 partial recursive functions ({prf:ref}`def-recursive-in`). It proves the basic
 properties of this notion ({prf:ref}`prop-recursive-in-basic`), definition by
-cases for partial functions ({prf:ref}`prop-relative-cases`) and the fact that
+cases for partial functions ({prf:ref}`prop-relative-cases`), and the fact that
 only countably many functions are recursive in countably many oracles
 ({prf:ref}`prop-oracles-finite-countable`). Turing reducibility and Turing
 equivalence are introduced in {prf:ref}`def-turing-reducibility` and are shown to
 be a preorder and an equivalence relation ({prf:ref}`thm-turing-preorder`);
-{prf:ref}`prop-turing-sets-functions` compares functions, their graphs, sets and
+{prf:ref}`prop-turing-sets-functions` compares functions, their graphs, sets, and
 many-one reducibility, and {prf:ref}`rem-turing-total-functions` compares the
 equivalence with that of [](#sec-computability-relations). The Turing degrees
 ({prf:ref}`def-turing-degree`) form a partially ordered set with a least element
@@ -23,8 +23,8 @@ equivalence with that of [](#sec-computability-relations). The Turing degrees
 bound ({prf:ref}`thm-turing-join`). Every degree has only countably many degrees
 below it, there are uncountably many degrees, and none of them is maximal
 ({prf:ref}`cor-turing-degrees-size`). {prf:ref}`ex-halting-degree` gives a
-degree above the least one, and {prf:ref}`rem-turing-degrees-history` collects some
-history.
+degree above the least one, and {prf:ref}`rem-turing-degrees-history` describes the
+jump, which gives a larger degree explicitly.
 
 The pairing function $\mathbb{N}\times\mathbb{N}\to\mathbb{N}$,
 $(m,n)\mapsto\langle m,n\rangle$, is the bijection of
@@ -44,7 +44,7 @@ Let $\mathcal{O}$ be a set of partial functions $\subseteq\mathbb{N}\to\mathbb{N
 *oracles*. The class of the partial functions $\subseteq\mathbb{N}\to\mathbb{N}$ that
 are *recursive in* $\mathcal{O}$ is the least class of partial functions
 $\subseteq\mathbb{N}\to\mathbb{N}$ that contains the elements of $\mathcal{O}$, the
-function with the constant value $0$, the successor function $n\mapsto n+1$ and the two
+function with the constant value $0$, the successor function $n\mapsto n+1$, and the two
 projections $\langle m,n\rangle\mapsto m$ and $\langle m,n\rangle\mapsto n$, and that
 contains, with $f$ and $h$, the following partial functions.
 
@@ -69,9 +69,8 @@ $\{g\}$, and for a set $A\subseteq\mathbb{N}$, *recursive in $A$* means recursiv
 $\chi_A$. A set is recursive in $\mathcal{O}$ if its characteristic function is.
 :::
 
-For $\mathcal{O}=\{g\}$ this is Definition II.3.5 of {cite}`Odifreddi1989`. Another definition
-uses Turing machines with an oracle tape, on which the characteristic function of the
-oracle is written (Definitions 3.2.1 and 3.2.2 of {cite}`Soare2016`).
+Another definition uses Turing machines with an oracle tape, on which the characteristic
+function of the oracle is written.
 
 :::{prf:proposition} Basic properties
 :label: prop-recursive-in-basic
@@ -108,7 +107,7 @@ $\mathbb{N}\to\mathbb{N}$. By {prf:ref}`thm-index-existence`(2), every partial r
 function $\subseteq\mathbb{N}\to\mathbb{N}$ is one of the partial functions $\varphi_e$ of
 {prf:ref}`def-recursive-index`. We show $\varphi_e\in C$ by induction on $e$. In the cases
 (1) to (4) of that definition, $\varphi_e$ is an initial function, or it arises from some
-$\varphi_a$ and $\varphi_b$ with $a,b<e$ by pairing, primitive recursion or composition. In case
+$\varphi_a$ and $\varphi_b$ with $a,b<e$ by pairing, primitive recursion, or composition. In case
 (5) there is $a<e$ such that $\varphi_e(z)\simeq(z)_1+m(z)$, where $m(z)$ is the least $n$ with
 $\varphi_a(\langle(z)_0,(z)_1+n\rangle)=0$ such that
 $\varphi_a(\langle(z)_0,(z)_1+i\rangle)\downarrow$ for every $i<n$. The partial function $m$ arises
@@ -147,7 +146,7 @@ apply may be undefined.
 :label: prop-relative-cases
 
 Let $\mathcal{O}$ be a set of partial functions $\subseteq\mathbb{N}\to\mathbb{N}$, let
-$f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be recursive in $\mathcal{O}$ and let
+$f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be recursive in $\mathcal{O}$, and let
 $p\colon\mathbb{N}\to\mathbb{N}$ be a total function that is computable in $\mathcal{O}$.
 The partial function $c$ with
 $$
@@ -219,8 +218,7 @@ $\mathcal{O}$.
 :label: def-turing-reducibility
 
 Let $f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be partial functions. The partial function
-$f$ is *Turing reducible* to $g$, in symbols $f\leq_Tg$, if $f$ is recursive in $g$
-(Definitions II.3.2 and II.3.5 of {cite}`Odifreddi1989`). The partial functions $f$ and $g$ are
+$f$ is *Turing reducible* to $g$, in symbols $f\leq_Tg$, if $f$ is recursive in $g$. The partial functions $f$ and $g$ are
 *Turing equivalent*, in symbols $f\equiv_Tg$, if $f\leq_Tg$ and $g\leq_Tf$. For sets
 $A,B\subseteq\mathbb{N}$, $A\leq_TB$ means $\chi_A\leq_T\chi_B$, and $A\equiv_TB$ means
 $\chi_A\equiv_T\chi_B$; mixed expressions such as $f\leq_TB$ are understood in the same way.
@@ -251,17 +249,16 @@ definition.
 (3) and (4) are parts (3) and (5) of {prf:ref}`prop-recursive-in-basic`.
 :::
 
-:::{prf:proposition} Functions, graphs and sets
+:::{prf:proposition} Functions, graphs, and sets
 :label: prop-turing-sets-functions
 
 Let $A,B\subseteq\mathbb{N}$.
 
 1. Every total function $f\colon\mathbb{N}\to\mathbb{N}$ is Turing equivalent to the set
-   $G_f=\{\langle x,y\rangle:f(x)=y\}$ (Exercises II.3.4 of {cite}`Odifreddi1989`).
-1. If $A$ is many-one reducible to $B$, then $A\leq_TB$ (Section 11.8 of {cite}`Avigad2023`).
-1. $A\equiv_T\mathbb{N}\setminus A$ (Section 11.8 of {cite}`Avigad2023`).
-1. If $B$ is computable and $A\leq_TB$, then $A$ is computable
-   (Proposition 11.8.3 of {cite}`Avigad2023`). If $A$ is computable, then
+   $G_f=\{\langle x,y\rangle:f(x)=y\}$.
+1. If $A$ is many-one reducible to $B$, then $A\leq_TB$.
+1. $A\equiv_T\mathbb{N}\setminus A$.
+1. If $B$ is computable and $A\leq_TB$, then $A$ is computable. If $A$ is computable, then
    $A\leq_Tg$ for every partial function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$.
 :::
 
@@ -289,7 +286,7 @@ The second claim is {prf:ref}`thm-turing-preorder`(3) for $f=\chi_A$.
 :::
 
 By {prf:ref}`prop-turing-sets-functions`(1), questions about Turing reducibility of
-total functions can be reduced to sets (Definition 3.2.2(vi) of {cite}`Soare2016`).
+total functions can be reduced to sets.
 
 :::{prf:remark} Total and partial functions
 :label: rem-turing-total-functions
@@ -298,14 +295,14 @@ Points of $2^{\mathbb{N}}$ are total functions from $\mathbb{N}$ to $\{0,1\}$, a
 the relation $\leq_T$ of {prf:ref}`def-turing-reducibility` is the relation “$x$ is
 recursive in $y$” of {prf:ref}`def-turing-equivalence`. So the equivalence relation
 $\equiv_T$ on $2^{\mathbb{N}}$ studied in [](#sec-computability-relations) is the
-restriction of the Turing equivalence of this entry to $2^{\mathbb{N}}$: the class of
+restriction of the Turing equivalence of this page to $2^{\mathbb{N}}$: the class of
 $x\in2^{\mathbb{N}}$ is the set of the elements of $2^{\mathbb{N}}$ that are Turing equivalent
-to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. In this
-entry, as in Mathlib, the oracles and the functions compared may be partial. If the value
+to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. On this
+page the oracles and the functions compared may be partial. If the value
 $g(n)$ of a partial oracle is asked for and $g(n)\uparrow$, then the computation has no
 result, and nothing is learned from it; this is the effect of the convention that a composite
 expression is defined only if all its parts are. The classical theory of the Turing degrees
-is about total functions (Definition II.3.3 of {cite}`Odifreddi1989`).
+is about total functions.
 :::
 
 :::{prf:definition} Turing degree
@@ -351,8 +348,6 @@ $n\in\mathbb{N}$.
    $\mathcal{D}$. So any two Turing degrees have a least upper bound.
 1. Every countable set of Turing degrees has an upper bound in $\mathcal{D}$.
 
-For the degrees of sets, (1) is Proposition V.1.2 of {cite}`Odifreddi1989` and
-Definition 3.4.1(v) and Exercise 3.4.6 of {cite}`Soare2016`.
 :::
 
 :::{prf:proof}
@@ -387,9 +382,6 @@ therefore again the degree of a set.
    $\deg(A)\not\leq d$, and there is a Turing degree $e$ with $d<e$. So $\mathcal{D}$ has no
    maximal element.
 
-For the degrees of total functions this is contained in
-Proposition V.1.12 of {cite}`Odifreddi1989` and its proof, where the proposition is attributed
-to Kleene and Post.
 :::
 
 :::{prf:proof}
@@ -421,28 +413,60 @@ complement were enumerable, $K$ would be computable by
 enumerable and sets that are not.
 :::
 
-:::{prf:remark} History
+:::{prf:remark} The jump
 :label: rem-turing-degrees-history
 
-Odifreddi attributes the definition of the functions recursive in a function to Turing
-(1939), who also introduced the word oracle, and the notion of degree to Post (1948)
-(Definitions II.3.1 and II.3.3 of {cite}`Odifreddi1989`). The classical form of the results on
-the order is a proposition of Kleene and Post (1954): the degrees of total functions are an
+With total functions in place of partial ones, the degrees are an
 upper semilattice of the cardinality of the continuum with a least and no maximal element, and
-every degree has at most countably many predecessors
-(Proposition V.1.12 of {cite}`Odifreddi1989`). The proof given there that no degree is maximal uses
+every degree has at most countably many predecessors. That no degree is maximal can also be proved with
 the *jump* of a set $A$, the halting problem for computations with the oracle $A$, whose
 degree is larger than that of $A$; it gives an explicit larger degree, where
-{prf:ref}`cor-turing-degrees-size` uses a counting argument. The jump is not formalised
-in Mathlib. In the order of the degrees of total functions, two degrees need not have a greatest
-lower bound (p. 449 of {cite}`Odifreddi1989`).
+{prf:ref}`cor-turing-degrees-size` uses a counting argument. In the order of the degrees of total functions, two degrees need not have a greatest
+lower bound.
 :::
+
+% history
+
+Computation with an oracle first appears in Turing's dissertation, printed in 1939. A machine is
+supplied there with an unspecified means of answering certain questions on natural numbers,
+which Turing called an oracle (Section 4 of {cite}`Turing1939`). The device served to find a
+problem of a more complicated form than those which the rest of the paper treats, and Turing
+showed that the halting problem for machines with an oracle cannot be solved with that oracle
+(Section 17.4 of {cite}`Soare2016`). Odifreddi attributes to this paper the definition of the
+functions recursive in a given function (Definition II.3.1 of {cite}`Odifreddi1989`).
+
+Post took the idea up in 1944, and proposed to say that two unsolvable problems have the same
+degree of unsolvability when each can be reduced to the other, and asked whether there are
+different degrees among the enumerable sets that are not computable {cite:p}`Post1944`. The
+Turing degrees as classes of an equivalence relation are attributed to a note of Post of 1948
+(Definition II.3.3 of {cite}`Odifreddi1989`). Post, who died in 1954, had handed the notes to
+Kleene, and the joint paper of that year is the first systematic study of the order of the
+degrees {cite:p}`KleenePost1954`. It contains the results on the order for total functions that
+{prf:ref}`rem-turing-degrees-history` lists (Proposition V.1.12 of {cite}`Odifreddi1989`) and
+develops the properties of the jump (Section 17.5.4 of {cite}`Soare2016`). Post's question was
+answered by Muchnik in 1956 {cite:p}`Muchnik1956` and by Friedberg in 1957
+{cite:p}`Friedberg1957`, independently: there are enumerable sets neither of which is recursive
+in the other. That two degrees need not have a greatest lower bound is a theorem of Kleene, Post,
+and Spector (Theorem V.4.7 of {cite}`Odifreddi1989`).
+
+The definition of Turing reducibility for partial functions follows Odifreddi, who first treats
+total functions (Definition II.3.2 of {cite}`Odifreddi1989`) and then partial oracles
+(Definition II.3.5 of {cite}`Odifreddi1989`). The classical theory is about total functions, and
+Soare defines reducibility for sets, by Turing machines with an oracle tape (Definitions 3.2.1
+and 3.2.2 of {cite}`Soare2016`); the case of a total function is reduced to that of its graph
+(Definition 3.2.2(vi) of {cite}`Soare2016`). For the degrees of sets, the join of
+{prf:ref}`thm-turing-join` is in Definition V.1.1 and Proposition V.1.2, p. 449 of
+{cite}`Odifreddi1989` and in Definition 3.4.1(v) and Exercise 3.4.6 of {cite}`Soare2016`, and
+{prf:ref}`cor-turing-degrees-size` is contained in Proposition V.1.12 of {cite}`Odifreddi1989`
+and its proof. For {prf:ref}`prop-turing-sets-functions` see also Section 11.8 of Avigad's book
+{cite:p}`Avigad2023`.
 
 % formalisation-note
 
-The definitions and the statements on reducibility of this entry are formalised in
-Mathlib, in the files `Mathlib/Computability/RecursiveIn.lean` and
-`Mathlib/Computability/TuringDegree.lean` (by Tanner Duve and Elan Roth).
-{prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable`
-and {prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join` and
-{prf:ref}`cor-turing-degrees-size` are not in Mathlib.
+The definitions and the statements on reducibility of this page are formalised in Mathlib, in
+the files `Mathlib/Computability/RecursiveIn.lean` and `Mathlib/Computability/TuringDegree.lean`
+(by Tanner Duve and Elan Roth). There, as on this page, the oracles and the functions compared
+may be partial. {prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable`, and
+{prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join`, and
+{prf:ref}`cor-turing-degrees-size` are not in Mathlib, and neither is the jump of
+{prf:ref}`rem-turing-degrees-history`.

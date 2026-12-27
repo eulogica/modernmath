@@ -11,8 +11,13 @@ not need to maintain it. Running the script twice does nothing the second time.
 The footer is folded, in a dropdown that stays in the page for programs and that readers open
 when they want it. When an entry ends with a note on its formalisation, after the line
 `% formalisation-note` (where it was moved from the opening on 18 December 2026), the note goes
-into the same dropdown, first. The references, which the theme writes after the page, are
-hidden while the dropdown is closed (myst/encyclopaedia.css), so that they open with it.
+into the same dropdown, first. The dropdown is called "References" on every page. The list of the
+works cited, the Bibliography, which the theme writes after the page, is hidden while the dropdown
+is closed (myst/encyclopaedia.css), so that it opens with it; head_tags.py gives it its name.
+
+The History of an entry, which follows the line `% history` before that note, goes into a
+dropdown of its own just before this one. It is the only text of an entry, with the note, that
+credits people and cites their works (AGENTS.md).
 
 Usage: python3 tools/source_links.py        (from the myst/ folder or anywhere)
 """
@@ -34,7 +39,9 @@ BRANCH = "main"
 # A MyST comment: mystmd prints an HTML comment as text.
 MARK = "% source-links"
 NOTE = "% formalisation-note"
+HISTORY = "% history"
 FOOT = "mm-page-foot"
+TITLE = "References"   # of the dropdown, as in page_foot() of latex/tools/postprocess.py
 
 
 def links(path):
@@ -62,6 +69,10 @@ def main():
         if NOTE in text.split("\n"):
             text, _, note = text.partition(f"\n{NOTE}\n")
             note = note.strip("\n")
+        past = ""
+        if HISTORY in text.split("\n"):
+            text, _, past = text.partition(f"\n{HISTORY}\n")
+            past = f"::::{{dropdown}} History\n\n{past.strip(chr(10))}\n::::\n\n"
         footer = (f"*Source of this page:* {sources}. To propose a change, see "
                   f"[how to contribute]({REPO}/blob/{BRANCH}/CONTRIBUTING.md).\n")
         # The front page shows every entry, so the date of its own text would mislead.
@@ -73,12 +84,10 @@ def main():
                        f"[the data of all statements](#sec-copies-for-programs).\n")
         footer += (f"\n*Licence of the text and the figures:* [{layout.LICENCE}]({layout.LICENCE_URL}). "
                    f"[How to reuse them](#sec-licence).\n")
-        title = ("Formalisation, source, licence and references" if note
-                 else "Source, licence and references")
         body = (f"{note}\n\n" if note else "") + footer
-        # The div marks the dropdown for encyclopaedia.css, which also hides the references
+        # The div marks the dropdown for encyclopaedia.css, which also hides the Bibliography
         # (written by the theme after the page) while the dropdown is closed.
-        footer = (f"\n\n{MARK}\n\n---\n\n::::{{dropdown}} {title}\n\n:::{{div}}\n:class: {FOOT}\n\n"
+        footer = (f"\n\n{MARK}\n\n---\n\n{past}::::{{dropdown}} {TITLE}\n\n:::{{div}}\n:class: {FOOT}\n\n"
                   f"{body.rstrip()}\n:::\n::::\n")
         page.write_text(text.rstrip("\n") + footer, encoding="utf-8", newline="\n")
     print(f"Added source links to {added} of {len(pages)} pages")

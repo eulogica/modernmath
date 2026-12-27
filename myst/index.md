@@ -1,7 +1,8 @@
 ---
-description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs and a subject index based on the Mathematics Subject Classification.
+subtitle: Mathematics Encyclopaedia
+description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs, and a subject index based on the Mathematics Subject Classification.
 thumbnail: ../images/modernmath/art/social-card.jpg
-# The map of the areas runs into the right margin (tools/site_map.py).
+# The front page has no list of its sections beside it.
 site:
   hide_outline: true
 ---
@@ -19,28 +20,27 @@ site:
 :class: mm-hero mm-hero-dark
 ```
 
-*A living, hypertextual encyclopaedia of modern mathematics. Editor:
-[LogicArtificialis](https://logicartificialis.org).*
+*Editor: [LogicArtificialis](https://logicartificialis.org).*
 
 % search-of-modernmath
 
-## Browse by subject
+## Browse by area
 
 % areas-of-modernmath
 
 ## Where to start
 
-Some entries and subjects to begin with:
+Some pages and subjects to begin with:
 
 - groups and symmetry: [automorphism groups of countable structures](#sec-automorphism-groups),
-  [topological groups](#sec-topological-groups) and [profinite groups](#sec-profinite);
+  [topological groups](#sec-topological-groups), and [profinite groups](#sec-profinite);
 - representations: [unitary groups and their representations](#sec-unitary-duals) and
   [group rings and Maschke's theorem](#sec-maschke);
 - operator algebras: [C\*-algebras](#sec-cstar-algebras),
-  [von Neumann algebras](#sec-von-neumann) and
+  [von Neumann algebras](#sec-von-neumann), and
   [a guide to operator algebras](https://modernmath.com/msc/46Lxx/);
 - descriptive set theory: [standard Borel spaces](#sec-standard-borel),
-  [Borel reducibility](#sec-borel-reducibility) and
+  [Borel reducibility](#sec-borel-reducibility), and
   [a guide to descriptive set theory](https://modernmath.com/msc/03E15/).
 
 ## Views of ModernMath
@@ -49,31 +49,29 @@ Some entries and subjects to begin with:
 
 ## About ModernMath
 
-ModernMath is a reference work on modern mathematics, made of linked entries.
+ModernMath is a reference work on modern mathematics, made of linked pages.
 They are arranged in the tree of the Mathematics Subject Classification: each
-area covers one field, and each entry one topic within it: its
-definitions and results, with the works they come from and, where the entry
+area covers one field, and each page one topic within it: its
+definitions and results, with the works they come from and, where the page
 gives them, their proofs. Every statement records the statements it depends
-on, so that a result can be traced back through the entries to the
-definitions it rests on. ModernMath is meant to grow: entries are added and
-revised over time, and entries in further areas are in preparation.
+on, so that a result can be traced back through the pages to the
+definitions it rests on. ModernMath is meant to grow: pages are added and
+revised over time, and pages in further areas are in preparation.
 
-The [guide to ModernMath](guide.md) explains how to read the entries, their
-flags and the graphs, and describes each area.
-
-% map-of-the-encyclopaedia
+The [guide to ModernMath](guide.md) explains how to read the pages, their
+flags, and the graphs, and describes each area.
 
 ## The tree of ModernMath
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
-children of an area are its sub-areas, and theirs are its subjects. Twelve areas
-hold entries so far; they are listed above, under "Browse by subject", and
+children of an area are its sub-areas, and theirs are its subjects. Not all areas
+hold pages yet; those that do are listed above, under "Browse by area", and
 the [guide](guide.md) describes them.
-Each entry of ModernMath is placed under the subject of its primary MSC2020
-code; its other codes are cross-references. Every node of the tree has its own page:
-the page of an area, a sub-area or a subject lists all its children, and the page
-of an entry shows, under its title, the path to it from the root.
+Each page of ModernMath is placed under the subject of its primary MSC2020
+code, which begins its label, as in Page 18A05.1; its other codes are cross-references.
+Every area, sub-area, and subject can be opened too, and lists all its children, and each
+page shows, under its title, the path to it from the root.
 MSC2020 also points from one class to others ("see also", "see mainly", "for
 …, see"): added to the tree as edges, these cross-references make the
 cross-reference graph. The [tree and the cross-reference graph](https://modernmath.com/msc/)
@@ -83,7 +81,7 @@ are drawn together, and each class can be opened there.
 
 The sources of ModernMath are in the public repository
 <https://github.com/eulogica/modernmath>. On both sites, every page links to
-its source files there, with their history. Corrections and new entries are
+its source files there, with their history. Corrections and new pages are
 proposed by pull request and reviewed by the editor, as explained in
 [CONTRIBUTING.md](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md).
 

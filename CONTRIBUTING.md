@@ -3,7 +3,7 @@
 ModernMath, at <https://modernmath.com>, is built from this
 repository. Every change goes through a pull request. The editor,
 LogicArtificialis, reviews it, and the site is rebuilt automatically when the change is
-merged into `main`. Comments, corrections and new entries are welcome from
+merged into `main`. Comments, corrections and new pages are welcome from
 invited collaborators and from anyone with a GitHub account.
 
 Before writing, read [AGENTS.md](AGENTS.md). It is the shared brief for human
@@ -22,23 +22,89 @@ Every page links to its sources:
 * **MyST version** (the site root). The pencil icon next to the title opens the
   page's Markdown file in the GitHub editor. The footer of each page links to
   the MyST file, to its LaTeX twin, and to their histories.
-* **LaTeX version** (`/latex/`). Each section page shows its `.tex` and `.md`
+* **LaTeX version** (`/latex/`). Each page shows its `.tex` and `.md`
   files under the title, with links to their histories and to the GitHub
   editor. Each tag page links to the exact line where the statement is
   written.
 
-The two versions of an entry share a file name, in the folder of its area of
+The two versions of a page share a file name, in the folder of its area of
 MSC2020, the area of its primary MSC2020 code (`msc/entries.tsv`):
 `latex/entries/54-general-topology/06-automatic-continuity.tex` and
 `myst/54-general-topology/06-automatic-continuity.md`. The introduction of an area
 is `latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`; the front page
 is `latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for
 both is in `references/`: one file for each of the nine parts that the areas
-replaced, and `shared.bib` for works cited in several of them. A new entry also
-needs its MSC2020 codes; [AGENTS.md](AGENTS.md) says where it goes. All entries are
-of one kind and follow the same rules: an entry treats one topic, and the theorems
-of a preprint go into the entries of their topics, with adapted proofs (AGENTS.md,
+replaced, and `shared.bib` for works cited in several of them. A new page also
+needs its MSC2020 codes; [AGENTS.md](AGENTS.md) says where it goes. All pages are
+of one kind and follow the same rules: a page treats one topic, and the theorems
+of a preprint go into the pages of their topics, with adapted proofs (AGENTS.md,
 "Results from preprints").
+
+### People, works and links
+
+The text of a page is mathematics. It names people only in the names of mathematical
+objects (Glimm's theorem, a Borel set), cites no work, and links only to other pages of
+modernmath.com. Credits and the literature have a place of their own:
+
+* the **History** of the page, a dropdown at the foot of the page, tells where its notions
+  and results come from: who introduced and proved them, when, and in which works. In the
+  sources it is the text after the line `\history` (LaTeX) or `% history` (MyST) at the end of
+  the page;
+* the dropdown after it, **References**, ends the page. It holds the note on the formalisation
+  of the page, if there is one, with the links to Mathlib and other libraries; the links to the
+  source files, the date of the last change, and the licence; and the **Bibliography**, the list
+  of the works that the page cites, with links to them. Every page uses these two names. The
+  build writes them, so do not write either heading in the source of a page;
+* in the LaTeX file, the lines `\origin{...}` and `\source{...}` of a statement or a proof
+  record the exact places in the literature. They print nothing: the flags of the results and
+  the proof trees are read off them.
+
+[AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check a page:
+
+```sh
+python3 latex/tools/house_style.py 54-general-topology/19-t0-t1-spaces
+```
+
+### The dropdown under the title of a page
+
+Right under the title of every page, on both sites, the build puts a folded dropdown,
+**Subjects, graph, tag**. On the MyST site it opens with the label of the page, which is its
+primary MSC2020 code and its number among the pages with that code, as in
+"Page 18A05.1 · subjects, graph, tag"; on the LaTeX site the label is above the title. On the page of
+[partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
+it opens on:
+
+> [03D20 Recursive functions and relations, subrecursive hierarchies](https://modernmath.com/msc/03D20/)\
+> [03D10 Turing machines and related notions](https://modernmath.com/msc/03D10/)
+>
+> *(the dependency graph of the page)*
+>
+> Show this page in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
+> or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
+>
+> To cite this page, use its permanent tag, [03D20+partial-recursive-functions](https://modernmath.com/latex/tag/03D20+partial-recursive-functions.html).
+
+* **The subjects** are the codes of the page, one to a line, the primary code first, then the secondary codes, each
+  with the title of its class in MSC2020 and a link to the page of the class. No word says
+  which is primary and nothing separates them.
+* **The graph** is the dependency graph of the page's area, opened at the page, with no
+  caption. It shows the results of the page and what they rest on: the other pages of the
+  area share one box, which opens into them, and each other area has a box.
+  The line under it links to the page in the full graph of its area and in the atlas.
+  There is no link to the tree of ModernMath.
+* **The tag** is the name by which to cite the page: it leads there for ever, even if the page
+  gets another code.
+
+The introduction of an area, such as
+[functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
+once the area holds pages: the code of the area, the graph of the area, links to the
+full graph and to the area in the atlas, and the tag of the introduction.
+
+The build writes all of it, so do not write it in the sources. The codes come from the
+page's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
+To change the codes of a page, change that line. A new page needs its line before the
+build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
+specification and the programs that write the dropdown.
 
 ## Proposing a change
 
@@ -48,7 +114,7 @@ of a preprint go into the entries of their topics, with adapted proofs (AGENTS.m
 2. Make the change on GitHub. Make the same change in the twin file of the
    other version.
 3. Choose **Propose changes**, then **Create pull request**. Describe what you
-   changed and why, with references for any new mathematical claim.
+   changed and why, with references for any new mathematical or historical claim.
 
 If you are not a collaborator, GitHub first makes a copy (a fork) of the
 repository under your account, and the pull request comes from there.
@@ -60,6 +126,8 @@ git clone https://github.com/eulogica/modernmath.git
 cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<area>/, myst/<area>/ and references/*.bib
+# (and, for a new entry, add its line to msc/entries.tsv)
+python3 latex/tools/check_myst.py   # LaTeX outside formulas, text drawn into a list, and [ or * after \\ in formulas
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"
@@ -69,7 +137,11 @@ git push -u origin my-change     # collaborators; others push to their fork
 Then open a pull request on GitHub. The requirements for the builds are in the
 [README](README.md). New statements get permanent tags when `latex/build.sh`
 runs. Commit the updated `latex/tags` file with your change, and never edit or
-delete its existing lines.
+delete its existing lines. The tag of a page, such as `05C35+triangle-removal-lemma`, is
+made from its primary MSC2020 code and its label (or the keyword that
+`latex/page-keywords.tsv` gives to the label), so never rename the label of a page. If
+you change its primary code, or merge it into another page, record the tag it had in
+`legacy/page-tags.tsv` (`python3 latex/tools/tags.py check --base origin/main` says how).
 
 ### What happens next
 
@@ -80,42 +152,45 @@ delete its existing lines.
 * Once merged, the change is live on the website when the site has been rebuilt, usually
   within two hours.
 
-To suggest a new entry or report an error without writing it yourself, open an
+To suggest a new page or report an error without writing it yourself, open an
 issue.
 
-## Writing entries that readers find
+## Writing pages that readers find
 
 Most readers arrive from a search engine, more and more of them through an AI assistant,
-and often in the middle of ModernMath. These rules, for new entries and for changes to
+and often in the middle of ModernMath. These rules, for new pages and for changes to
 old ones, help them find the right page and understand it.
 
-* **Keep every entry under 2 MB.** Google reads only the first 2 MB of a page: what comes
-  after cannot be found by a search. The page of a long entry is about six times as large
+* **Keep every page under 2 MB.** Google reads only the first 2 MB of a page: what comes
+  after cannot be found by a search. A long page is about six times as large on the web
   as its MyST file, because of the formulas and the links under each statement. Keep the MyST file
-  under 250 KB, and split the entry by topic before it reaches 330 KB. The build warns, with
-  the size, when the page of an entry passes 2 MB.
-* **Give the entry the title a reader would search for**: the usual name of its topic, in
-  words rather than symbols, and different from the titles of other entries.
+  under 250 KB, and split the page by topic before it reaches 330 KB. The build warns, with
+  the size, when a page passes 2 MB.
+* **Give the page the title a reader would search for**: the usual name of its topic, in
+  words rather than symbols, and different from the titles of other pages.
 * **Open with what the topic is.** The first paragraph says it in plain words, with a brief
   definition, so that it makes sense to someone who has read nothing else; an example and
-  the list of what the entry contains follow. Put the most important results early.
+  the list of what the page contains follow. Put the most important results early.
 * **Make the first sentence one that can stand alone.** Search engines show it under the
   title, up to about 300 characters. If it needs formulas that plain text cannot write, or
   refers to a numbered statement, add a `description` to the front matter of the MyST file.
 * **Name the results that have a name** ("Hopkins–Levitzki theorem"), in the usual
-  spelling, on one line. The search of the site puts names first, and only the tag pages of
+  spelling, on one line; the title of any other says what the result is about, not whose it
+  is. The search of the site puts names first, and only the tag pages of
   named statements are shown to search engines.
 * **Link with words that say where the link goes**: "[compact operators](...)", not "here".
-  Link to the entry of a notion where the notion first appears.
+  Link to the page of a notion where the notion first appears.
 * **Describe every figure** in its alternative text: what it shows, not that it is a figure.
 * **Keep addresses and labels.** Other sites link to them. If a file has to be moved or
-  renamed, add its old address to `legacy/moved-pages.tsv`. To split an entry, keep its
+  renamed, add its old address to `legacy/moved-pages.tsv`. To split a page, keep its
   file, title and labels for one part, give the other part a new file, and add the two
-  pages to `legacy/split-pages.tsv`, which sends links to the statements that moved on
-  to their new page.
+  pages and each verified moved fragment to `legacy/split-pages.tsv` (old page,
+  destination page, exact fragment). Compare the published HTML from both versions;
+  unknown fragments stay on the original page. Test actual navigation before merging.
 
-The rest is written by the build, so do not add it by hand: descriptions taken from the
-opening, dates of the last change, the sitemap, the Markdown copies, the data of the
+The rest is written by the build, so do not add it by hand: the dropdown "Subjects, graph,
+tag" under the title, descriptions taken from the opening, dates of the
+last change, the sitemap, the Markdown copies, the data of the
 statements, and the licence.
 
 ## Comparing revisions
@@ -129,7 +204,7 @@ statements, and the licence.
   <https://github.com/eulogica/modernmath/compare/OLD...NEW>, where
   `OLD` and `NEW` are commits, branches or tags.
 * **Locally**, `git log -p -- myst/topological-dynamics/04-universal-minimal-flow.md` shows
-  the history of one entry. `git diff --word-diff OLD NEW -- latex/entries/`
+  the history of one page. `git diff --word-diff OLD NEW -- latex/entries/`
   compares two revisions word by word, which suits prose better than
   line-by-line diffs.
 

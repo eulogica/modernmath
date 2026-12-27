@@ -1,1 +1,4 @@
 msc/MSC_2020.csv -text
+# Mathlib's text linters refuse Windows line endings, and bash does not run a script with them.
+formal/lean/**/*.lean text eol=lf
+formal/lean/scripts/*.sh text eol=lf

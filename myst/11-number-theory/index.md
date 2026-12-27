@@ -1,24 +1,112 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Minkowski's theorem on lattice points in convex sets, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
 ---
 
 (sec-about-number-theory)=
 # Number theory
 
 This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with M.
+Mathematics Subject Classification. Its pages treat, in the sub-area 11Axx Elementary number theory,
+[prime numbers](#sec-prime-numbers) with the factorisation of integers and Bertrand's postulate,
+[congruences and primitive roots](#sec-congruences-primitive-roots), quadratic residues with the law of
+[quadratic reciprocity](#sec-quadratic-reciprocity), [arithmetic functions](#sec-arithmetic-functions), and
+[Dirichlet characters](#sec-dirichlet-characters) with their conductors.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+In the sub-area 11Bxx Sequences and sets the pages treat sums of sets with
+the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
+[Erdős–Ginzburg–Ziv theorem](#sec-erdos-ginzburg-ziv-theorem), the [Schnirelmann density](#sec-schnirelmann-density) and
+additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
+[sets without arithmetic progressions](#sec-progression-free-sets) with three terms, with
+[Roth's theorem and the corners theorem](#sec-corners-and-roth-theorem) and with
+[Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
+[Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
+the [additive energy](#sec-additive-energy), and [sets of very small doubling](#sec-very-small-doubling). Another page treats
+[subset sums and dissociated sets](#sec-subset-sums), the sets whose subset sums are all different. In the sub-area 11Exx Forms and linear algebraic groups the pages treat
+[sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
+treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
+quadratic field. In the sub-area 11Hxx Geometry of numbers they treat the [points of a lattice in a set of large volume](#sec-lattice-points-convex-sets), with
+Blichfeldt's theorem and Minkowski's theorem.
+
+In the sub-area 11Lxx Exponential sums and character sums the pages treat [Gauss sums and Jacobi sums](#sec-gauss-sums), with the
+Pólya–Vinogradov inequality. In the sub-area 11Mxx Zeta and $L$-functions: analytic theory they treat
+[Dirichlet series](#sec-dirichlet-series), with Euler products for multiplicative coefficients, and the
+[Riemann zeta function and the Dirichlet $L$-functions](#sec-riemann-zeta-dirichlet-l-functions) with their functional equations. In the
+sub-area 11Nxx Multiplicative number theory they treat Dirichlet's theorem on
+[prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).
+
+In the sub-area 11Rxx Algebraic number theory: global fields the pages treat number fields, that is, the finite extensions of the
+field of rational numbers. They begin with the
+[trace, the norm, and the discriminant](#sec-trace-norm-discriminant-field-extension) of a finite extension of fields. Then they treat the
+[ring of integers](#sec-ring-of-integers-number-field) of a number field with its integral bases, the
+[infinite places](#sec-infinite-places-number-field), the norm of an ideal and the finiteness of the
+[class number](#sec-class-number-of-number-fields), and [Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Quadratic fields are the
+main examples. Permanent tags assigned in this area begin with M.
+
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area with
+its sub-areas and subjects. Two theorems on sums and progressions in the colour classes
+of the natural
+numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
+area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem. The Möbius inversion formula is a case
+of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the units of
+[quadratic fields](#sec-dirichlet-unit-theorem), and a special case of them with the
+[Diophantine sets](#sec-diophantine-sets) in the area of mathematical logic.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% history
+
+The Elements of Euclid treat the greatest common divisor in Book VII, and Book IX contains the proof that there are more prime
+numbers than any given multitude of them (Book VII, Proposition 2, p. 298, and Book IX, Proposition 20, p. 412 of
+{cite}`EuclidHeath1908`). Gauss's book of 1801 contains the uniqueness of the factorisation of an integer into prime
+numbers, the theory of primitive roots, and the first complete proof of the law of quadratic reciprocity (Arts. 16, 52–55, 82–92,
+and 135–144 of {cite}`Gauss1801`; Art. 18, pp. 59–60 of {cite}`Smith1894`). In 1772 Lagrange published the first proof that every positive integer is a sum of four squares
+({cite}`Lagrange1772Quatre`; Preface, p. x of {cite}`Dickson1920`). More is said on the pages about [prime numbers](#sec-prime-numbers),
+[congruences](#sec-congruences-primitive-roots), [quadratic reciprocity](#sec-quadratic-reciprocity),
+[arithmetic functions](#sec-arithmetic-functions), and [sums of squares](#sec-sums-of-squares).
+
+The theorem on sums of residue classes modulo a prime number is due to Cauchy, who proved it in 1813, on the way to a simple
+proof of a theorem of Lagrange {cite:p}`Cauchy1813`. It is told on the page about the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem) how it was
+found again. Schnirelmann introduced his density of a set of natural numbers in 1930 {cite:p}`Youschkevitch2008`. His paper on
+additive properties of numbers appeared in Russian in that year and in German in 1933 {cite:p}`Schnirelmann1933`.
+
+Erdős and Turán asked in 1936 how many of the numbers $1,\dots,n$ can be chosen without three terms of an arithmetic progression
+{cite:p}`ErdosTuran1936`. Salem and Spencer in 1942 {cite:p}`SalemSpencer1942` and Behrend in 1946 {cite:p}`Behrend1946` found large sets of
+this kind, and Roth proved, in a note of 1952 and a paper of 1953, that such a set has a small proportion of the numbers (Section 1 of
+{cite}`Roth1953`). More is said on
+the pages about [these sets](#sec-progression-free-sets), [Roth's theorem](#sec-corners-and-roth-theorem), and
+[Behrend's construction](#sec-behrend-construction). Erdős, Ginzburg, and Ziv proved their theorem in 1961
+{cite:p}`ErdosGinzburgZiv1961`.
+
+Plünnecke bounded the sizes of sums of several copies of a set in 1970, and Ruzsa extended the bounds to differences in 1989. Petridis found
+a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of these results over to groups that are not abelian and introduced approximate
+groups in 2008 {cite:p}`Tao2008`.
+
+Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
+
+In 1837 Dirichlet presented his proof that there are infinitely many prime numbers in every arithmetic progression whose first term and difference
+are coprime {cite:p}`Dirichlet1837`; for a difference that is not prime, it was complete only with his class number formula, which he proved in a
+paper of 1839 and 1840 (Chapter 1, p. 1 of {cite}`Davenport1980`). In 1859 Riemann studied the zeta function as a function of a complex variable and proved its functional equation
+{cite:p}`Riemann1859`. Hadamard and de la Vallée Poussin proved in 1896 that it has no zeros on the line $\operatorname{Re}s=1$, which was a vital step in
+their proofs of the prime number theorem (Chapter 13, p. 84 of {cite}`Davenport1980`). More is said on the pages about the
+[Riemann zeta function](#sec-riemann-zeta-dirichlet-l-functions) and about
+[prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).
+
+Dirichlet stated his theorem on units in 1846 (pp. 641–642 of the reprint of {cite}`Dirichlet1846`). In 1891 Minkowski proved that the discriminant
+of a number field of degree at least $2$ is never $1$ or $-1$ (p. 259 of the reprint of {cite}`Minkowski1891a`; p. 262 of the reprint of {cite}`Minkowski1891`). His *Geometrie der Zahlen* of 1896
+contains this theorem and a new proof of the unit theorem, both derived from his theorem on convex bodies
+(Sections 41 and 44, pp. 130–133 and 137–147 of {cite}`Minkowski1896`).
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**11-XX**](https://modernmath.com/msc/11-XX/) Number theory: [`Mathlib/NumberTheory`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/NumberTheory)
 * [**11Axx**](https://modernmath.com/msc/11Axx/) Elementary number theory: [`Mathlib/NumberTheory/Multiplicity.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/NumberTheory/Multiplicity.lean)
@@ -110,10 +198,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
 * [**11Uxx**](https://modernmath.com/msc/11Uxx/) Connections of number theory and logic
   * [**11U05**](https://modernmath.com/msc/11U05/) Decidability (number-theoretic aspects): [`Mathlib/NumberTheory/Dioph.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/NumberTheory/Dioph.lean), [`Mathlib/NumberTheory/PellMatiyasevic.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/NumberTheory/PellMatiyasevic.lean)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

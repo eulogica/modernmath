@@ -1,19 +1,92 @@
 \section{About this area}\label{sec:about-linear-algebra}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 15-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with P.
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 15-XX of MSC2020, the Mathematics
+Subject Classification. Its pages treat vector spaces over a field, the linear maps between them,
+matrices, bilinear and quadratic forms, and tensor products of modules, with the algebras that are
+constructed from them. Permanent tags assigned in this area begin with P.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
-the \href{https://modernmath.com/msc/15-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+front page (Page~\ref{sec:modernmath}) shows these groups, and the
+\href{https://modernmath.com/msc/15-XX/}{tree of ModernMath} shows the area with its sub-areas and
+subjects. \emph{15Axx Basic linear algebra} treats linear independence, bases, the dimension of a
+vector space, and the rank--nullity theorem (Page~\ref{sec:bases-and-dimension}); determinants over
+commutative rings (Page~\ref{sec:determinants}); dual spaces and transposes
+(Page~\ref{sec:algebraic-dual-spaces}); matrices of linear maps and the rank
+(Page~\ref{sec:matrices-of-linear-maps}); Gaussian elimination and systems of linear equations
+(Page~\ref{sec:gaussian-elimination}); block matrices and Schur complements
+(Page~\ref{sec:schur-complements}); eigenvalues, the characteristic polynomial, and the
+minimal polynomial (Page~\ref{sec:eigenvalues}); diagonalisable and semisimple endomorphisms and the
+Jordan--Chevalley decomposition (Page~\ref{sec:diagonalisation}); bilinear forms
+(Page~\ref{sec:bilinear-forms}); and quadratic forms, with Sylvester's law of inertia
+(Page~\ref{sec:quadratic-forms}). Further pages of this sub-area treat
+tensor products of modules over commutative rings
+(Page~\ref{sec:tensor-products-of-modules}); extension of scalars and tensor products of algebras
+(Page~\ref{sec:tensor-products-of-algebras}); direct limits and products of tensor products and the vanishing of
+tensors (Page~\ref{sec:vanishing-of-tensors}); linearly disjoint submodules and fields
+(Page~\ref{sec:linearly-disjoint-submodules}); tensor products of finite families of modules, with
+multilinear maps (Page~\ref{sec:tensor-products-of-families}); tensor algebras and symmetric algebras
+(Page~\ref{sec:tensor-and-symmetric-algebras}); symmetric powers, symmetric tensors, and polarisation
+(Page~\ref{sec:symmetric-powers-of-modules}); the exterior algebra and its relation with
+determinants (Page~\ref{sec:exterior-algebra}); products of alternating maps
+(Page~\ref{sec:products-of-alternating-maps}); rays and orientations
+(Page~\ref{sec:rays-and-orientations}); volume forms and the Hodge star
+(Page~\ref{sec:volume-forms-and-the-hodge-star}); and the Clifford algebras of quadratic forms
+(Page~\ref{sec:clifford-algebras}).
+
+Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on ordinals
+(Page~\ref{sec:ordinals}), and the arithmetic of infinite cardinals
+(Page~\ref{sec:cardinal-arithmetic}). The linearly independent subsets of a set of vectors are the
+independent sets of a matroid (Page~\ref{sec:matroids}). Vector spaces with a norm, and bases with
+infinite sums, are in the area Functional analysis (Page~\ref{sec:about-functional-analysis}),
+with normed spaces (Page~\ref{sec:normed-spaces}) and Schauder bases
+(Page~\ref{sec:schauder-bases}). That area also contains tensor products of Banach spaces
+(Page~\ref{sec:projective-tensor-norm}). These, the tensor products of Hilbert spaces
+(Page~\ref{sec:tensor-products-operators}), and those of C*-algebras
+(Page~\ref{sec:tensor-products}) are completions of the tensor products of this area. The
+spectral theorem for symmetric operators on a finite-dimensional
+inner product space is in the area Operator theory (Page~\ref{sec:hilbert-space-operators}).
+
+\paragraph{Conventions.} Vector spaces are over an arbitrary field, usually written $K$, which is
+commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a
+cardinal. On the pages that use matrices, a finite basis is a sequence $b_1,\dots,b_n$. Determinants,
+characteristic polynomials, and bilinear and quadratic forms are defined over a commutative ring $R$
+with unit element; the pages say where a field is needed. An endomorphism is a linear map from a space
+or a module to itself, and the columns of the matrix of a linear map consist of the coordinates of the
+images of the basis elements. On the pages on tensor products and on the algebras constructed from
+them, modules are over a commutative ring $R$, a basis is a family of elements of a module, and
+algebras have a unit element.
+
+\history
+
+Dorier's account of the origins of linear algebra finds much of the theory of linear dependence
+and dimension in Grassmann's \emph{Ausdehnungslehre} of 1844 and 1862, and the first axiomatic
+definition of a vector space in Peano's book of 1888 \cite[pp.~244--248]{Dorier1995}. Hamel used
+in 1905 a basis of the real numbers over the rational numbers \cite{Hamel1905}, and Löwig proved
+in 1934 that all bases of a vector space have the same cardinality when they are infinite
+\cite{Loewig1934Dimension}.
+
+Determinants are older than matrices. Leibniz, Cramer, Vandermonde, and Laplace used them for systems
+of linear equations \cite[pp.~6--33]{Muir1906}. The theorem on products was found by Binet and by
+Cauchy in 1812, and Cauchy, in Muir's judgement, gave a satisfactory proof \cite[p.~109]{Muir1906}. The word \emph{matrix}
+was introduced into this theory by Sylvester in 1850 \cite[pp.~51--52]{Muir1911}, and Cayley gave a
+theory of matrices in 1858 \cite{Cayley1858}. The law of inertia for quadratic forms was published by
+Sylvester in 1852 and 1853 \cite[Section~1.2]{GhysRanicki2016}. The histories of the pages give the
+details.
+
+The exterior product of vectors is also in Grassmann's book of 1844
+\cite[\S\S~32 to~37]{Grassmann1844}. Clifford introduced the algebras that are named after him in
+1878 \cite[p.~350]{Clifford1878}. The tensor product of modules is more recent. According to Weibel it was
+found by Whitney in 1938 \cite[p.~803]{Weibel1999}.
+
+The pages follow the books of Lang \cite{Lang2002} and Axler \cite{Axler2015,Axler2024}, and for
+bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
+\cite{ElmanKarpenkoMerkurjev2008}. The pages on tensor products and on the exterior algebra also
+follow the books of Atiyah and Macdonald \cite{AtiyahMacdonald1969} and Jacobson \cite{Jacobson1989}.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}

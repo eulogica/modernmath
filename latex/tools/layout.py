@@ -3,13 +3,18 @@
 
 Every tool reads the structure of the encyclopaedia from here (standard library only).
 
-An entry is named by its *stem*, its path under latex/entries/ without ".tex":
+ModernMath is made of *pages*. The code calls the source of a page an *entry*, and names
+it by its *stem*, its path under latex/entries/ without ".tex":
 
   * ``00-modernmath``                          the front matter, twin of myst/index.md;
   * ``22-topological-groups/00-about``         the introduction of an area, twin of
                                                myst/22-topological-groups/index.md;
-  * ``22-topological-groups/07-polish-groups`` an entry, twin of
+  * ``22-topological-groups/07-polish-groups`` a page of the encyclopaedia, twin of
                                                myst/22-topological-groups/07-polish-groups.md.
+
+Readers know a page by its *label* and its title: "Page 18A05.1, Categories, objects and
+morphisms". The label is the primary MSC2020 code of the page (msc/entries.tsv) and its
+place, from 1, among the pages with the same code (page_labels()).
 
 ModernMath is a tree whose root is the front matter: below it come the areas of
 MSC2020 (msc/), and each area holds the entries whose primary MSC2020 code lies in it
@@ -30,7 +35,10 @@ LATEX = ROOT / "latex"
 MYST = ROOT / "myst"
 
 TITLE = "ModernMath"
-SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics"
+SUBTITLE = "Mathematics Encyclopaedia"
+# What ModernMath is, in one line: the description, in link previews, of a page without
+# one of its own (myst/tools/head_tags.py).
+DESCRIPTION = "A living, hypertextual encyclopaedia of modern mathematics"
 SITE = "https://modernmath.com"
 # The licence of the text, the figures and the data (LICENSE; README.md, "Licence").
 LICENCE = "CC BY 4.0"
@@ -42,6 +50,7 @@ BRANCH = "main"
 MAIN = "modernmath.tex"
 PDF = "modernmath.pdf"
 FRONT = "00-modernmath"
+CODES = "msc/entries.tsv"  # the MSC2020 codes of each page, by its stem
 
 # The areas of MSC2020 that hold entries, in the order of MSC2020: (folder and path,
 # title as in MSC2020, tag block). The folder is the area's two-digit code and a short
@@ -52,13 +61,15 @@ FRONT = "00-modernmath"
 # 1,296 tags each); an area whose block fills up is given a second one, as a tuple
 # ("Z3", "ZJ"), and tags.py takes the first block of the tuple that has room. The
 # blocks 0-8 belonged to the nine parts that the areas replaced (2 December 2026); the
-# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZI are already
-# assigned; new areas use an unassigned block under Z (currently ZJ-ZZ). Check
-# PARTS before allocation, and never reuse an assigned or legacy prefix.
+# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZK are assigned. The
+# 15 blocks ZL-ZZ are for the 13 areas of MSC2020 still without one, each taking the
+# first free block when it is added, and then for second blocks; the areas 00, 01 and
+# 97 get none (AGENTS.md, "Permanent tags"). Never reuse an assigned or legacy prefix.
 PARTS = [
     ("03-mathematical-logic", "Mathematical logic and foundations", "9"),  # 03-XX, tags 9...
     ("05-combinatorics", "Combinatorics", "L"),  # 05-XX, tags L...
     ("06-order", "Order, lattices, ordered algebraic structures", "A"),  # 06-XX, tags A...
+    ("08-general-algebraic-systems", "General algebraic systems", "ZJ"),  # 08-XX, tags ZJ...
     ("11-number-theory", "Number theory", "M"),  # 11-XX, tags M...
     ("12-field-theory", "Field theory and polynomials", "B"),  # 12-XX, tags B...
     ("13-commutative-algebra", "Commutative algebra", "N"),  # 13-XX, tags N...
@@ -67,6 +78,7 @@ PARTS = [
     ("16-associative-rings", "Associative rings and algebras", "C"),  # 16-XX, tags C...
     ("17-nonassociative-rings", "Nonassociative rings and algebras", "Q"),  # 17-XX, tags Q...
     ("18-category-theory", "Category theory; homological algebra", "D"),  # 18-XX, tags D...
+    ("19-k-theory", "K-theory", "ZK"),  # 19-XX, tags ZK...
     ("20-group-theory", "Group theory and generalizations", "E"),  # 20-XX, tags E...
     ("22-topological-groups", "Topological groups, Lie groups", "F"),  # 22-XX, tags F...
     ("26-real-functions", "Real functions", "R"),  # 26-XX, tags R...
@@ -109,10 +121,56 @@ INPUT = re.compile(r"^\s*\\input\{entries/([^}]+)\}", re.M)
 STRAND = re.compile(r"^%\s*strand:\s*(\S+)\s+(.+?)\s*$", re.M)
 
 
+def series(items):
+    """The items in words, with the serial comma (AGENTS.md, "Rules for content", 4):
+    "A", "A and B", "A, B, and C"."""
+    items = list(items)
+    if len(items) < 3:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + ", and " + items[-1]
+
+
 def part_files(latex_dir=LATEX):
     """The part.tex files, as stems ("polish-groups/part"), in document order."""
     main = (Path(latex_dir) / MAIN).read_text(encoding="utf-8")
     return [name for name in INPUT.findall(main) if name.endswith("/part")]
+
+
+def toc_areas(myst_dir=MYST):
+    """The areas in the table of contents of myst.yml (the lines of their index.md), in
+    order."""
+    text = (Path(myst_dir) / "myst.yml").read_text(encoding="utf-8")
+    start, end = text.find("  toc:\n"), text.find("  exclude:\n")
+    toc = text[start:end] if 0 <= start < end else ""
+    return re.findall(r"^    - file: ([^/\n]+)/index\.md$", toc, re.M)
+
+
+def registration_errors(latex_dir=LATEX, myst_dir=MYST):
+    """What is wrong with the registration of the areas: each area of PARTS has its
+    part.tex input once in latex/modernmath.tex and its index.md once at the top of the
+    table of contents of myst/myst.yml, both in the order of PARTS (that of MSC2020).
+    The build rewrites that table of contents from the part.tex files
+    (myst/tools/site_map.py), so a stale one shows only in a local build of the MyST
+    site; tags.py check finds it."""
+    areas = list(dict.fromkeys(slug for slug, _, _ in PARTS))
+    errors = []
+    for where, found in ((f"latex/{MAIN}", [name.split("/")[0] for name in part_files(latex_dir)]),
+                         ("the toc of myst/myst.yml", toc_areas(myst_dir))):
+        twice = sorted({area for area in found if found.count(area) > 1})
+        missing = [area for area in areas if area not in found]
+        unknown = [area for area in dict.fromkeys(found) if area not in areas]
+        if twice:
+            errors.append(f"{where}: {', '.join(twice)} listed more than once")
+        if missing:
+            errors.append(f"{where}: no line for {', '.join(missing)}")
+        if unknown:
+            errors.append(f"{where}: {', '.join(unknown)} is not an area of "
+                          "latex/tools/layout.py (PARTS)")
+        if not (twice or missing or unknown) and found != areas:
+            k = next(i for i, (a, b) in enumerate(zip(found, areas)) if a != b)
+            errors.append(f"{where}: the areas are not in the order of PARTS (that of "
+                          f"MSC2020): {found[k]} comes where {areas[k]} should")
+    return errors
 
 
 def stems(latex_dir=LATEX):
@@ -136,6 +194,50 @@ def strands(latex_dir=LATEX):
         text = (latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8")
         out += [(f"{part}/{stem}", title) for stem, title in STRAND.findall(text)]
     return out
+
+
+def primary_codes(latex_dir=LATEX):
+    """The primary MSC2020 code of each page, by its stem (msc/entries.tsv, beside the folder
+    of the LaTeX sources). msc/tools/msc.py check says what is wrong with the file."""
+    return read_codes((Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8"))
+
+
+def read_codes(text):
+    """The same, from the text of msc/entries.tsv."""
+    lines = text.splitlines()
+    if not lines:
+        return {}
+    rows = [line.split("\t") for line in lines if line.strip() and not line.startswith("#")]
+    stem, primary = rows[0].index("stem"), rows[0].index("primary")
+    return {row[stem].strip(): row[primary].strip() for row in rows[1:]}
+
+
+def page_labels(latex_dir=LATEX):
+    """The label of each page, by its stem, in document order: "18A05.1" is the first page,
+    in document order, whose primary MSC2020 code is 18A05. That order is also the order of
+    the pages under a subject in the menu. An introduction has the class of its area, as
+    "18-XX", and the front matter, the root of the tree, has "0".
+
+    The labels are not stored: a new page, or a page whose code changes, can change those of
+    the pages after it under its code. The permanent name of a page is its tag
+    (page_tags.py), as 05C35+triangle-removal-lemma."""
+    codes, count, out = primary_codes(latex_dir), {}, {}
+    for stem in stems(latex_dir):
+        if stem == FRONT:
+            out[stem] = "0"
+        elif is_intro(stem):
+            out[stem] = f"{part_of(stem)[:2]}-XX"
+        else:
+            code = codes.get(stem)
+            if not code:
+                raise SystemExit(f"{stem} has no line in {CODES}: its page has no label. Add the "
+                                 "line, with its primary MSC2020 code")
+            count[code] = count.get(code, 0) + 1
+            out[stem] = f"{code}.{count[code]}"
+    return out
+
+
+PAGE_LABEL = r"(?:0|\d\d-XX|\d\d[A-Z]\d\d\.\d+)"  # what page_labels() gives, as a pattern
 
 
 def part_of(stem):

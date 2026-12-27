@@ -80,28 +80,45 @@ def bibliography(pages):
     return out
 
 
+def by_id(soup):
+    """id -> the first element of a page that has it. (soup.find(id=...) reads the page from its
+    beginning, and the pages have thousands of labels.)"""
+    found = {}
+    for el in soup.find_all(id=True):
+        found.setdefault(el["id"], el)
+    return found
+
+
+def main_results(items, uses_stmt, uses_proof):
+    """The labels of the main results: the theorems that no result and no definition uses."""
+    used = {u for v, it in items.items()
+            if it["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
+            for u in [*uses_stmt.get(v, ()), *uses_proof.get(v, ())] if u != v}
+    return [label for label, it in items.items() if it["kind"] == "Theorem" and label not in used]
+
+
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None, formal_of=None, status_of=None, too_large=None):
+          trees=None, legend="", labels=None, formal_of=None, status_of=None, too_large=None, quoted=()):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
-    sections maps a page to its section's (number, title). formal_of(label) is None or
+    labels maps the file of a page to its label and title ("18A05.1", "Categories, ..."). formal_of(label) is None or
     (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
     words, and links to the declarations. status_of(label) is the flag of a result
     (status.py): "certified", "published", "preprint" or None. too_large(label) says
-    whether trees(label) leaves the tree undrawn because it rests on too many statements."""
+    whether trees(label) leaves the tree undrawn because it rests on too many statements.
+    quoted has the labels of the statements that say where they are from (\\origin)."""
     slugs = myst_slugs(myst_dir)
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
     order = sorted(keep, key=lambda l: (locs.get(l, ("~", 0)), l))
     ids = set(keep)
-    edges, users = [], {}
+    edges = []
     for v in keep:
         for via, src in (("statement", uses_stmt), ("proof", uses_proof)):
             for u in src.get(v, []):
                 if u in ids and u != v:
                     edges.append(dict(s=u, t=v, via=via, basis="declared", ev="", decl=True))
-                    users.setdefault(u, set()).add(v)
     ext = {}
     for v in keep:
         for key, loc in cites.get(v, []):
@@ -120,22 +137,23 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
                                      f"{html.escape(bib_text.get(key, key))}</p>", proof="")
             edges.append(dict(s=nid, t=v, via="proof", basis="cite", ev="", decl=False))
     nodes = []
+    elements = {name: by_id(soup) for name, soup in pages.items()}
     for i, label in enumerate(order):
         it = items[label]
-        page = pages[it["page"]]
-        el = page.find(id=label)
+        on_page = elements[it["page"]]
+        el = on_page.get(label)
         content = el.find("div", class_=lambda c: c and c.endswith("_thmcontent")) if el else None
         proof_html, proved = "", False
         for a in (el.select(".thm_header_hidden_extras a[href]") if el else []):
             if a.find("svg") is None and "icon-cogs" not in str(a):
                 continue
             pid = a["href"].split("#", 1)[-1]
-            p = pages.get(a["href"].split("#")[0], page).find(id=pid)
+            p = elements.get(a["href"].split("#")[0], on_page).get(pid)
             body = p.find("div", class_="proof_content") if p else None
             if body:
                 proof_html, proved = clean(body, ids)[:20000], True
         fam = FAMILY[it["kind"]]
-        cited = bool(el and el.select_one('[class$="_thmtitle"] .cite'))
+        cited = label in quoted
         mlabel = label.replace(":", "-", 1)
         links = []
         if mlabel in slugs:
@@ -153,27 +171,27 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html,
             **({"lean": dict(s=lean[0], p=lean[1])} if lean else {}),
             **({"st": status_of(label)} if status_of and status_of(label) else {})))
-    # Main results: theorems that nothing else uses.
+    mains = set(main_results(items, uses_stmt, uses_proof))
     for n in nodes:
-        if n["kind"] == "theorem" and not any(items[u]["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
-                                             for u in users.get(n["id"], ())):
-            n["main"] = True
+        n["main"] = n["id"] in mains
     nodes += list(ext.values())
     data = dict(title="Proof tree of the encyclopaedia", nodes=nodes, edges=edges)
-    page = VIEWER.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page, encoding="utf-8", newline="\n")
+    out_file.with_name("graph.json").write_text(
+        json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8",
+    )
+    out_file.write_text(VIEWER, encoding="utf-8", newline="\n")
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
-                           cites, bib_links, trees, legend, sections or {}, too_large)
+                           cites, bib_links, trees, legend, labels or {}, too_large)
         print("proof trees of the main results: %d of %d drawn, in %s"
               % (drawn, sum(n["main"] for n in nodes), main_file))
     return len(nodes), len(edges), sum(n["main"] for n in nodes)
 
 
-TREE_KINDS_LEFT_OUT = {"Section", "Remark", "Example"}
+TREE_KINDS_LEFT_OUT = {"Page", "Section", "Remark", "Example"}
 
 
 def plural(n, one, many):
@@ -206,7 +224,7 @@ def one_level_down(fragment, items):
     return str(soup)
 
 
-def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, sections,
+def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, labels,
                too_large=None):
     """The page of the proof trees of the main results. Returns how many trees it draws.
     A result without a tree rests on nothing, on too many statements (too_large), or has
@@ -215,16 +233,16 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
     for n in sorted(mains, key=lambda n: n["order"]):
         label, it = n["id"], items[n["id"]]
         title = f" ({html.escape(it['title'])})" if it["title"] else ""
-        sec = sections.get(it["page"])
-        sec_html = (f'Section {html.escape(str(sec[0]))}, <a href="../../latex/{html.escape(it["page"])}">'
-                    f'{html.escape(sec[1])}</a>') if sec else ""
+        on = labels.get(it["page"])
+        on_html = (f'Page {html.escape(on[0])}, <a href="../../latex/{html.escape(it["page"])}">'
+                   f'{html.escape(on[1])}</a>') if on else ""
         res, defs, cited = rests_on(label, items, uses_stmt, uses_proof, cites, bib_links)
         size = (f"{plural(res, 'result', 'results')}, {plural(defs, 'definition', 'definitions')} and "
                 f"{plural(cited, 'result', 'results')} of other works")
         svg = trees(label)
         anchor = html.escape(label)
         rows.append(f'<tr><td><a href="#{anchor}">{html.escape(n["name"])}</a>{title}</td>'
-                    f'<td>{sec_html}</td><td class="num">{res}</td><td class="num">{defs}</td>'
+                    f'<td>{on_html}</td><td class="num">{res}</td><td class="num">{defs}</td>'
                     f'<td class="num">{cited}</td></tr>')
         links = "".join(f'<a href="{html.escape("../" + h if h.startswith("../") else h)}">{html.escape(t)}</a>'
                         for t, h in n["links"])
@@ -242,7 +260,7 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
         else:
             tree = '<p class="size">Rests on no other statement of the encyclopaedia.</p>'
         blocks.append(f'<section class="result" id="{anchor}"><h2>{html.escape(n["name"])}{title}</h2>'
-                      f'<p class="meta">{sec_html}{" · " if sec_html else ""}Tag {html.escape(it["tag"])}</p>'
+                      f'<p class="meta">{on_html}{" · " if on_html else ""}Tag {html.escape(it["tag"])}</p>'
                       f'<p class="links">{links}</p><div class="stmt">{one_level_down(n["html"], items)}</div>'
                       f'{tree}</section>')
     page = (MAIN.replace("__COUNT__", str(len(mains))).replace("__LEGEND__", legend)
@@ -317,9 +335,9 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 @media(max-width:900px){main{grid-template-columns:1fr}.map{border-right:0;border-bottom:1px solid var(--rule);min-height:62vh}aside{position:static;max-height:none}.legend{max-width:calc(100% - 120px)}}
 @media(prefers-reduced-motion:no-preference){.n rect,.e{transition:opacity .15s,stroke .15s,fill .15s}}
 </style></head><body>
-<nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
-<header><div><h1 id="ttl"></h1><p class="sub" id="sub"></p></div><div class="counts" id="counts"></div></header>
-<div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
+<nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph of the areas</a></nav>
+<header><div><h1>Proof tree of the encyclopaedia</h1><p class="sub">The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.</p></div><div class="counts" id="counts"></div></header>
+<div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
 <span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Show all</button></span></div>
@@ -329,21 +347,27 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 <marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
 <div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
 <div class="zoom"><button class="btn" id="zi" type="button" aria-label="Zoom in">+</button><button class="btn" id="zo" type="button" aria-label="Zoom out">−</button><button class="btn" id="zf" type="button">Fit</button></div></div>
-<aside id="panel" aria-live="polite"></aside></main>
+<aside id="panel" aria-live="polite"><p class="empty">Loading the proof tree…</p></aside></main>
 <section class="below" id="below"></section>
 <script>
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEnvironments:true},svg:{fontCache:'global'},startup:{typeset:false,pageReady(){return MathJax.startup.defaultPageReady().then(()=>{const el=document.getElementById('panel');if(el)return MathJax.typesetPromise([el])})}},options:{enableMenu:false}};
 </script>
-<script id="pt-data" type="application/json">__DATA__</script>
 <script src="../search/search.js"></script>
-<script>{
-const D=JSON.parse(document.getElementById('pt-data').textContent);
+<script type="module">
+const panelElement = document.getElementById('panel');
+let D;
+try {
+  const response = await fetch('./graph.json');
+  if (!response.ok) throw new Error(`Proof tree data returned ${response.status}`);
+  D = await response.json();
+} catch (error) {
+  panelElement.textContent = 'The interactive proof tree could not load. Try reloading the page, or browse the proof trees of the main results.';
+  throw error;
+}
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const N=new Map(D.nodes.map(n=>[n.id,n]));
 const S={def:false,aside:false,ext:true,all:false,focus:null,sel:null,k:1,x:0,y:0};
 const nRes=D.nodes.filter(n=>n.fam==='result').length,nDef=D.nodes.filter(n=>n.fam==='definition').length,nExt=D.nodes.filter(n=>n.fam==='external').length;
-$('#ttl').textContent=D.title;
-$('#sub').textContent='The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.';
 const mains=D.nodes.filter(n=>n.main);
 $('#counts').innerHTML=[[mains.length,'main results'],[nRes,'results'],[nDef,'definitions'],[nExt,'cited results'],[D.edges.length,'dependencies']].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('');
 const users={},deps={};for(const e of D.edges){(users[e.s]??=[]).push(e);(deps[e.t]??=[]).push(e)}
@@ -479,12 +503,12 @@ else{q.oninput=()=>light(hits().map(n=>n.id));q.onkeydown=ev=>{if(ev.key==='Ente
 function below(){
   const ext=D.nodes.filter(n=>n.fam==='external');
   $('#below').innerHTML=`<div><h3>Results of other works that the proofs rely on (${ext.length})</h3><div class="chips">${ext.map(n=>chip(n.id,'')).join('')||'<span class="none">none</span>'}</div></div>`+
-   `<div><h3>How this page is made</h3><p>Each statement lists what it uses with <code>\\uses</code> in the LaTeX sources, in its statement or in its proof. The build reads these lists, and the citations with a precise locator, at every update of the encyclopaedia. The same data give the proof tree on each <a href="../latex/">tag page</a>, the <a href="../depgraph/">dependency graph of each area</a> and the <a href="../latex/graph.html">dependency graph</a> of the LaTeX version.</p></div>`;
+   `<div><h3>How this page is made</h3><p>Each statement lists what it uses with <code>\\uses</code> in the LaTeX sources, in its statement or in its proof. The build reads these lists, and the citations with a precise locator, at every update of the encyclopaedia. The same data give the proof tree on each <a href="../latex/">tag page</a>, the <a href="../depgraph/">dependency graph of each area</a>, and the <a href="../latex/graph.html">dependency graph of the areas</a>.</p></div>`;
 }
 let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().width;if(LY&&Math.abs(w-lastW)>40){lastW=w;fit(true)}}).observe($('#map'));
 const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
 window.addEventListener('hashchange',fromHash);
-}</script>
+</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
 </body></html>'''
 
@@ -523,12 +547,12 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 .graph-wrap svg a{text-decoration:none}
 </style><script src="../../search/search.js" defer></script>
 </head><body>
-<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
+<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
 <p class="legend">__LEGEND__</p>
-<div class="toc"><table><thead><tr><th>Main result</th><th>Section</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
+<div class="toc"><table><thead><tr><th>Main result</th><th>Page</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 __BLOCKS__
 </div>
 <script>

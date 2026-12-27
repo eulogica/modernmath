@@ -1,0 +1,32 @@
+# Brings LogiBot's copy of the pages of ModernMath up to date, and starts LogiBot again with it.
+# It runs programs of the public repository, so it has a user of its own and no key.
+[Unit]
+Description=The pages of ModernMath that LogiBot reads
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=logibot-pages
+ExecStart=/bin/bash /opt/logibot/app/online/pages.sh
+ExecStartPost=+/usr/bin/systemctl try-restart logibot.service
+Environment=PYTHONDONTWRITEBYTECODE=1 HOME=/var/lib/logibot-pages
+StateDirectory=logibot-pages
+TimeoutStartSec=15min
+MemoryMax=600M
+Nice=10
+
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectProc=invisible
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes

@@ -32,6 +32,10 @@ Each entry is turned into a roadmap as follows (the table in LEAN-PLAN.md):
     ## Exact supplier contracts; an external roadmap requirement is explicitly marked
     unresolved until that roadmap is included or a covering declaration contract is
     verified;
+  * an entry without a section (its definitions and results are all supplied, or it has
+    none) asks for no Lean code, and is left out: no roadmap is written for it, the
+    report lists it under left_out, and the text of the others links to the entry
+    instead (Library.nothing_to_formalise);
   * ## Scope and ownership, ## Provenance (the entry and each section's statement in
     ModernMath, kept secondary) and ## References (the works the roadmap cites);
   * Suggested.lean is the entry's statement file (formal/lean/ModernMath/Statements), with
@@ -91,29 +95,82 @@ LEAN = ROOT / "formal" / "lean"
 # an arXiv topic"). A new strand needs a line here; the tool stops without one.
 TOPIC = {
     "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
-    "06Fxx": "math.RA",
-    "12Dxx": "math.AC", "12Jxx": "math.AC",
+    "03Gxx": "math.LO", "03Hxx": "math.LO",
+    "05Axx": "math.CO", "05Bxx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
+    "05Exx": "math.CO",
+    "06Axx": "math.CO", "06Fxx": "math.RA",
+    "06Bxx": "math.RA",
+    "08Bxx": "math.RA",
+    "11Axx": "math.NT", "11Bxx": "math.NT", "11Exx": "math.NT", "11Fxx": "math.NT", "11Hxx": "math.NT",
+    "11Lxx": "math.NT", "11Mxx": "math.NT", "11Nxx": "math.NT", "11Rxx": "math.NT",
+    "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
+    "13Axx": "math.AC", "13Bxx": "math.AC", "13Cxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC", "13Nxx": "math.AC",
+    "14Axx": "math.AG", "14Hxx": "math.AG",
+    "15Axx": "math.RA",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
-    "16Pxx": "math.RA", "16Sxx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
+    "16Pxx": "math.RA", "16Sxx": "math.RA", "16Txx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
     "16Yxx": "math.RA",
+    "17Bxx": "math.RA",
     "18Axx": "math.CT", "18Cxx": "math.CT", "18Exx": "math.CT", "18Fxx": "math.CT",
-    "20Bxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR", "20Kxx": "math.GR",
+    "18Gxx": "math.CT", "18Mxx": "math.CT",
+    "19Axx": "math.KT",
+    "20Bxx": "math.GR", "20Cxx": "math.RT", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
+    "20Jxx": "math.GR", "20Kxx": "math.GR",
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
+    "26Axx": "math.CA", "26Bxx": "math.CA",
+    "28Axx": "math.FA",
+    "28Bxx": "math.FA", "28Cxx": "math.FA", "28Dxx": "math.DS",
+    "30Axx": "math.CV", "30Cxx": "math.CV", "30Dxx": "math.CV", "30Exx": "math.CV",
+    "32Axx": "math.CV",
     "30Fxx": "math.CV",
+    "31Bxx": "math.AP",
+    "33Bxx": "math.CA",
+    "34Axx": "math.CA",
+    "35Bxx": "math.AP", "35Jxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
-    "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Gxx": "math.FA",
-    "46Hxx": "math.FA", "46Lxx": "math.OA",
-    "47Axx": "math.FA", "47Bxx": "math.FA",
+    "40Axx": "math.CA",
+    "41Axx": "math.CA",
+    "39Axx": "math.CA",
+    "42Axx": "math.CA",
+    "43Axx": "math.FA",
+    "44Axx": "math.CA",
+    "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
+    "46Fxx": "math.FA", "46Gxx": "math.FA",
+    "46Hxx": "math.FA", "46Lxx": "math.OA", "46Mxx": "math.FA",
+    "47Axx": "math.FA", "47Bxx": "math.FA", "47Dxx": "math.FA",
+    "49Jxx": "math.OC",
+    "51Mxx": "math.MG",
+    "52Axx": "math.MG",
+    "53Bxx": "math.DG", "53Cxx": "math.DG",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
-    "54Exx": "math.GN", "54Hxx": "math.GN",
+    "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
+    "55Mxx": "math.AT", "55Nxx": "math.AT", "55Pxx": "math.AT", "55Qxx": "math.AT", "55Rxx": "math.AT", "55Uxx": "math.AT",
+    "57Kxx": "math.GT", "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
+    "58Axx": "math.DG",
+    "60Axx": "math.PR", "60Bxx": "math.PR", "60Exx": "math.PR",
+    "60Fxx": "math.PR", "60Gxx": "math.PR", "60Jxx": "math.PR",
+    "62Cxx": "math.ST",
+    "94Axx": "math.IT",
+    "94Bxx": "math.IT",
 }
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
 # ...), so every roadmap says core = true.
 
+# The name of a sub-area's roadmap where its MSC2020 title would give it the name of an
+# entry's roadmap. Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), so
+# the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
+# it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
+# topological quantum field theory.
+NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
+        "16Txx": "HopfAlgebrasAndQuantumGroups",
+        "30Fxx": "RiemannSurfaceTheory",
+        "46Fxx": "DistributionsAndGeneralizedFunctions"}
+
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
 # The axioms a declaration of Mathlib or Tau Ceti may rest on (#print axioms); any other,
-# sorryAx included, means it is no proof in Lean's standard foundations.
+# sorryAx included, means it is no proof in Lean's standard foundations. A declaration whose
+# inventory records no axioms is not accepted either (supplier_problems).
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 TARGETS = ("definition", "theorem", "proposition", "lemma", "corollary")
 KIND_NAME = {"definition": "Definition", "theorem": "Theorem", "proposition": "Proposition",
@@ -158,6 +215,12 @@ def default_name(title):
     return camel(re.split(r"[,;(]", title)[0])
 
 
+def subarea_name(code, title):
+    """The name of the roadmap of the sub-area code, whose MSC2020 title is title: its
+    name in NAME, or else default_name(title)."""
+    return NAME.get(code) or default_name(title)
+
+
 def heading(it, prefix=None):
     """The heading of a section: the part of the statement's title that describes it.
     A title that only attributes the statement (Becker–Kechris; Lemma 5.1 of a paper)
@@ -198,7 +261,7 @@ def read_myst(stem):
     subsections ("section", label, title) and the blocks ("block", kind, label, title,
     body), where the prose between statements is a block of kind "text", which starts at
     a deeper heading (### Title, and its label) if there is one. Proofs and figures are
-    left out; the formalisation note that ends an entry is cut off."""
+    left out; the History and the formalisation note that end an entry are cut off."""
     text = (ROOT / layout.myst_rel(stem)).read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)  # the front matter
     lines = text.split("\n")
@@ -217,7 +280,7 @@ def read_myst(stem):
     i = 0
     while i < len(lines):
         line = lines[i]
-        if line.startswith("% formalisation-note"):
+        if line.startswith(("% history", "% formalisation-note")):
             break
         if line.startswith("%"):
             i += 1
@@ -456,6 +519,19 @@ class Library:
         if stem not in self._plans:
             self._plans[stem] = Plan(self, stem)
         return self._plans[stem]
+
+    def nothing_to_formalise(self, stem):
+        """Whether an entry would be a roadmap without a section: Mathlib or Tau Ceti supplies
+        all its definitions and results, or it has none. Nothing can be needed from it: a
+        need of the entry, or of a part of it, is a need of those declarations and of what
+        its prose rests on (held, Library.terminals). A target that only the LaTeX version
+        has is still to be formalised, so that the entry is kept and the checks report it."""
+        cache = self.__dict__.setdefault("_nothing", {})
+        if stem not in cache:
+            cache[stem] = not self.plan(stem).built and not any(
+                st["file"] == stem and self.role(label) == "target"
+                for label, st in self.statements.items())
+        return cache[stem]
 
 
 # --------------------------------------------------------------------------- planning
@@ -819,6 +895,12 @@ class Writer:
             return f"{self.text(st['title'])} ({name})" if st.get("title") else name
         if loc[0] == "own":
             return loc[1]
+        if self.lib.nothing_to_formalise(loc[1]):
+            # No roadmap is written for it, so its name would point nowhere.
+            url, label = f"{layout.SITE}/{layout.myst_slug(loc[1])}", self.lib.canon(label)
+            if label != self.lib.entry_label.get(loc[1]):
+                url += f"#{layout.myst_id(label)}"
+            return f"the ModernMath page [{self.text(self.lib.plan(loc[1]).title)}]({url})"
         name = self.lib.name[loc[1]]
         return f"{name} {loc[2]}" if loc[2] else name
 
@@ -932,10 +1014,10 @@ class Writer:
         md = re.sub(r"\{prf:ref\}`([^`<]*?)`", statement, md)
         md = re.sub(r"\{prf:ref\}`[^`<]*<([^>]+)>`", statement, md)
         md = re.sub(r"\[([^\]]*)\]\(#((?:sec|tab)-[^)]+)\)", section, md)
-        md = re.sub(r"\[([^\]]*)\]\(#fig-[^)]+\)", r"\1 (a figure of the ModernMath entry)", md)
+        md = re.sub(r"\[([^\]]*)\]\(#fig-[^)]+\)", r"\1 (a figure of the ModernMath page)", md)
         md = re.sub(r"\{cite(:[a-z]+)?\}`([^`]+)`", cite, md)
         md = re.sub(r"\{eq\}`([^`]+)`", eq, md)
-        md = re.sub(r"\{numref\}`[^`]+`", "the figure of the ModernMath entry", md)
+        md = re.sub(r"\{numref\}`[^`]+`", "the figure of the ModernMath page", md)
         md = re.sub(r"\$\$\s*\((eq-[^)]+)\)", "$$", md)
         return md
 
@@ -1080,7 +1162,7 @@ class Writer:
         lib, plan = self.lib, self.plan
         url = f"{layout.SITE}/{layout.myst_slug(plan.stem)}"
         out = ["## Provenance", "",
-               f"This roadmap is written from the ModernMath entry [{self.text(plan.title)}]({url}) "
+               f"This roadmap is written from the ModernMath page [{self.text(plan.title)}]({url}) "
                f"(`latex/entries/{plan.stem}.tex` in <{layout.REPO}>), which proves its statements; "
                f"its text is under {layout.LICENCE} and its Lean code under the Apache License 2.0. "
                "The proofs there are a guide, not part of the specification.", "",
@@ -1091,8 +1173,12 @@ class Writer:
                     st = lib.statements.get(it["label"], {})
                     tag = lib.tags.get(it["label"], "")
                     anchor = f"{url}#{layout.myst_id(it['label'])}"
+                    works = site_map.literature(st.get("text", ""))
+                    self.cited += [k for k in dict.fromkeys(k for k, _ in works) if k not in self.cited]
                     out.append(f"| §{it['id']} | [{KIND_NAME[it['kind']]} {st.get('num', '')}]({anchor})"
-                               + (f", tag {tag}" if tag else "") + " |")
+                               + (f", tag {tag}" if tag else "")
+                               + ("; from " + "; ".join(f"{loc} of [{k}]" if loc else f"[{k}]" for k, loc in works)
+                                  if works else "") + " |")
         return "\n".join(out)
 
     def references(self):
@@ -1117,6 +1203,11 @@ def held(lib, plan, label):
         return sorted(plan.built, key=section_key), [it for g in plan.layers for it in g["items"]]
     return (list(getattr(plan, "layer_refs", {}).get(label, [])),
             [it for g in plan.layers for it in g["items"] if it.get("group") == label])
+
+
+def supplied_by(lib, stem):
+    """The labels of the statements of an entry that Mathlib or Tau Ceti supplies."""
+    return [it["label"] for g in lib.plan(stem).layers for it in g["items"] if it["role"] == "supplied"]
 
 
 def reference(b, key):
@@ -1198,7 +1289,7 @@ def suggested(lib, plan, root):
         doc += ["", f"The statements are those of `{path.relative_to(ROOT).as_posix()}` in ModernMath",
                 f"(<{layout.REPO}>), with the ModernMath definitions they use written in place."]
     else:
-        doc += ["", "The ModernMath entry has no Lean statements yet, so no signatures are suggested."]
+        doc += ["", "The ModernMath page has no Lean statements yet, so no signatures are suggested."]
     doc += ["-/"]
     return "\n".join(head + [f"import {m}" for m in imports] + [""] + doc
                      + ([""] + [text] if text else [])).rstrip() + "\n"
@@ -1266,11 +1357,14 @@ def supplier_problems(lib, link):
               or not all(isinstance(a, str) for a in info.get("axioms", []))
               or "exported" in info and not isinstance(info["exported"], bool)):
             problems.append(f"{decl} has malformed axiom or visibility evidence")
-        elif not ((isinstance(info.get("file"), str) and info["file"]
-                   and type(info.get("line")) is int and info["line"] > 0)
-                  or (isinstance(info.get("signature"), str) and info["signature"]
-                      and isinstance(info.get("lean_kind"), str) and info["lean_kind"])):
-            problems.append(f"{decl} has neither a source location nor an extracted Lean signature")
+        elif "axioms" not in info:
+            # The same rule for every supplier: without the axioms Lean reports
+            # (#print axioms, formal/lean/Extract.lean) nothing shows that the declaration
+            # rests only on the standard ones.
+            problems.append(f"{decl} has no axiom audit (#print axioms) in the pinned inventory")
+        elif not (isinstance(info.get("file"), str) and info["file"]
+                  and type(info.get("line")) is int and info["line"] > 0):
+            problems.append(f"{decl} has no source location in the pinned inventory")
         elif info.get("exported") is False:
             problems.append(f"{decl} is private to its file")
         elif "sorryAx" in info.get("axioms", []) or info.get("lean_kind", info.get("kind")) == "axiom":
@@ -1843,12 +1937,19 @@ def run(a, ap):
     analysis = analyse_dependencies(lib, stems) if a.strict else None
     if a.with_dependencies:
         stems = analysis["stems"] if a.strict else closure(lib, stems, a.subarea)
+    # An entry with nothing to formalise is no roadmap: it is reported, not written.
+    left_out = [s for s in stems if lib.nothing_to_formalise(s)]
+    stems = [s for s in stems if s not in left_out]
+    required = [s for s in analysis["stems"] if not lib.nothing_to_formalise(s)] if analysis else None
     exported = set(stems)
     groups = {code: [s for s in entries if s in exported]
               for code, (_, entries) in lib.strands.items()
               if any(s in exported for s in entries)}
-    names = {code: a.name if code == a.subarea and a.name else default_name(lib.strands[code][0])
-             for code in groups}
+    names = {code: a.name if code == a.subarea and a.name
+             else subarea_name(code, lib.strands[code][0]) for code in groups}
+    # The directory of the requested sub-area is an export's even if this run writes none.
+    own = a.name or subarea_name(a.subarea, lib.strands[a.subarea][0])
+    directories = {*names.values(), own}
     for code, name in names.items():
         if code not in TOPIC:
             ap.error(f"{code} has no arXiv topic in TOPIC; add one")
@@ -1870,7 +1971,7 @@ def run(a, ap):
             ap.error(f"{flag} {path}: {why}; name it as it is to be written")
     if a.out.exists() and not a.out.is_dir():
         ap.error("--out must be a directory")
-    if a.report and report_conflict(a.report, a.out, names.values()):
+    if a.report and report_conflict(a.report, a.out, directories):
         # Everything that could make the report unwritable, or make it overwrite or remove
         # an export, is refused here, before any export directory is touched.
         ap.error("--report must be a file outside the exported roadmap directories, "
@@ -1892,14 +1993,22 @@ def run(a, ap):
         count = sum(1 for p, _ in ws for g in p.layers for it in g["items"] if it["role"] == "target")
         print(f"Wrote {roots[-1]}: {len(ws)} roadmaps, {count} sections, "
               f"{sum(len(w.supplier) for _, w in ws)} supplied statements.")
+    for stem in left_out:
+        print(f"  left out: {lib.name[stem]} ({stem}): nothing to formalise, "
+              f"{len(supplied_by(lib, stem))} supplied statements")
+    if not roots:
+        print("Nothing to export: no selected entry has a definition or a result to formalise.")
+        if (a.out / own).exists():
+            print(f"  note: {a.out / own} is of an earlier export; it is left as it is")
     suppliers = {label: links for _, w in written for label, links in w.supplier.items()}
+    suppliers.update((label, lib.supplied(label)) for s in left_out for label in supplied_by(lib, s))
     if analysis:
         suppliers.update(analysis["suppliers"])
     declarations = {(link["source"], decl) for links in suppliers.values()
                     for link in links for decl in link["decls"]}
     parsed = {}
     problems = check(roots[0], strict=a.strict, other_roots=roots[1:],
-                     supplier_declarations=declarations, parsed=parsed)
+                     supplier_declarations=declarations, parsed=parsed) if roots else []
     # The Needs paragraphs as written, against the source graph (both modes).
     problems += coverage_problems(lib, [p for p, _ in written], parsed)
     if tauceti is not None:
@@ -1913,7 +2022,7 @@ def run(a, ap):
                 f"{SUPPLIERS[k]} {v} (the contracts here are verified against "
                 f"{lib.sources.get(k, {}).get('commit')})" for k, v in sorted(pins.items()))
                 + ": recheck the supplier declarations and the imports of Suggested.lean there")
-    required_missing = sorted(set(analysis["stems"]) - exported) if analysis else sorted(missing)
+    required_missing = sorted(set(required) - exported) if analysis else sorted(missing)
     if analysis:
         problems += analysis["problems"]
         problems += [f"unresolved dependency: {lib.name[s]} ({s}) is required by the global "
@@ -1930,12 +2039,12 @@ def run(a, ap):
         print("  Use --strict --with-dependencies to export the global entry closure, or add "
               "reviewed covering links backed by the pinned Mathlib/Tau Ceti inventories.")
     n = sum(1 for p, _ in written for g in p.layers for it in g["items"] if it["role"] == "target")
-    counts = dict(roadmaps=len(written), subareas=len(groups), sections=n,
+    counts = dict(roadmaps=len(written), left_out=len(left_out), subareas=len(groups), sections=n,
                   supplied_occurrences=sum(len(w.supplier) for _, w in written),
                   verified_supplier_labels=len(suppliers), unresolved_entries=len(required_missing),
                   problems=len(problems))
     if analysis:
-        counts.update(required_roadmaps=len(analysis["stems"]), source_nodes=len(analysis["graph"]),
+        counts.update(required_roadmaps=len(required), source_nodes=len(analysis["graph"]),
                       source_edges=sum(len(v) for v in analysis["graph"].values()))
         print(f"Strict global validation: {len(written)} exported roadmaps; "
               f"{counts['required_roadmaps']} required roadmaps; {len(suppliers)} verified supplier "
@@ -1947,10 +2056,12 @@ def run(a, ap):
         def evidence(source, decl):
             info = lib.data.get(source, {}).get("declarations", {}).get(decl, {})
             return dict(file=info.get("file"), line=info.get("line"),
-                        axioms=info.get("axioms"))  # None: the inventory records no axiom audit
+                        axioms=info.get("axioms"))  # a supplier always has its axioms recorded
         report = dict(format=1, mode="strict-global" if a.strict else "partial",
                       valid=not problems, counts=counts, exported=stems,
-                      required=analysis["stems"] if analysis else None,
+                      left_out=[dict(entry=s, name=lib.name[s], supplied=supplied_by(lib, s))
+                                for s in left_out],
+                      required=required,
                       unresolved=required_missing, problems=problems, notes=list(dict.fromkeys(notes)),
                       advisories=[x for p, _ in written for x in p.advisories],
                       suppliers={label: [dict(source=l["source"], match=l["match"], decls=l["decls"],
@@ -1959,7 +2070,7 @@ def run(a, ap):
                                          for l in links] for label, links in sorted(suppliers.items())})
         if tauceti is not None:
             report["tauceti_roadmap"] = dict(head=tauceti["head"], pins=tauceti["pins"])
-        if report_conflict(a.report, a.out, names.values()):
+        if report_conflict(a.report, a.out, directories):
             # The export's directories exist now, so a name that only comes to stand for one
             # of them once it exists (a short name such as SETTHE~1, a link) resolves to it.
             ap.error("--report resolves into the export now that it is written: the export "

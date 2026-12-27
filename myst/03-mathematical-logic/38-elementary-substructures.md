@@ -2,34 +2,30 @@
 # Elementary substructures and the Löwenheim–Skolem theorems
 
 A map between structures is elementary if it preserves and reflects the truth of every
-first-order formula, and a substructure is elementary if its inclusion map is. The
-elements of an elementary substructure therefore have the same first-order properties
-in the substructure as in the large structure. The Löwenheim–Skolem theorems say that
-an infinite structure has elementary substructures and elementary extensions of every
-infinite cardinality that the size of the language allows, so that a first-order theory
-cannot control the cardinality of its infinite models. This entry defines elementary
-embeddings ({prf:ref}`def-elementary-map` and
+first-order formula, and a substructure is elementary if its inclusion map is. The elements of
+an elementary substructure therefore have the same first-order properties in the substructure as
+in the large structure. The Löwenheim–Skolem theorems say that an infinite structure has
+elementary substructures and elementary extensions of every infinite cardinality that the size
+of the language allows, so that a first-order theory cannot control the cardinality of its
+infinite models. This page defines elementary embeddings ({prf:ref}`def-elementary-map` and
 {prf:ref}`prop-elementary-embeddings-basic`) and elementary substructures
-({prf:ref}`def-elementary-substructure`,
-{prf:ref}`prop-elementary-substructures-basic`
-and {prf:ref}`prop-elementary-extensions` and {prf:ref}`ex-elementary-substructures`).
-The test of Tarski and Vaught recognises them by looking only at the large structure
-({prf:ref}`thm-tarski-vaught`). Unions of directed families of elementary
-substructures are treated in {prf:ref}`thm-elementary-directed-unions`. The
-elementary diagram of a structure is a theory whose models are the targets of
-elementary embeddings ({prf:ref}`def-elementary-diagram` and
-{prf:ref}`lem-elementary-diagram`). Skolem functions
-({prf:ref}`def-skolem-functions`, {prf:ref}`prop-skolem-expansion` and
-{prf:ref}`rem-skolemisation`) lead to the downward Löwenheim–Skolem theorem
-({prf:ref}`thm-downward-lowenheim-skolem` and
-{prf:ref}`cor-small-elementary-substructure`), and the compactness theorem leads
-to the upward theorem ({prf:ref}`thm-upward-lowenheim-skolem`). Together they give
-{prf:ref}`cor-lowenheim-skolem-any-cardinal`
-and {prf:ref}`cor-lowenheim-skolem-theories` on the possible cardinalities of models, with
-consequences in {prf:ref}`rem-lowenheim-skolem-consequences`.
-{prf:ref}`rem-lowenheim-skolem-history` is about the history.
+({prf:ref}`def-elementary-substructure`, {prf:ref}`prop-elementary-substructures-basic` and
+{prf:ref}`prop-elementary-extensions`, and {prf:ref}`ex-elementary-substructures`). The
+Tarski–Vaught test recognises them by looking only at the large structure
+({prf:ref}`thm-tarski-vaught`). Unions of directed families of elementary substructures are
+treated in {prf:ref}`thm-elementary-directed-unions`. The elementary diagram of a structure is a
+theory whose models are the targets of elementary embeddings ({prf:ref}`def-elementary-diagram`
+and {prf:ref}`lem-elementary-diagram`). Skolem functions ({prf:ref}`def-skolem-functions`,
+{prf:ref}`prop-skolem-expansion`, and {prf:ref}`rem-skolemisation`) lead to the downward
+Löwenheim–Skolem theorem ({prf:ref}`thm-downward-lowenheim-skolem` and
+{prf:ref}`cor-small-elementary-substructure`), and the compactness theorem leads to the upward
+theorem ({prf:ref}`thm-upward-lowenheim-skolem`). Together they give
+{prf:ref}`cor-lowenheim-skolem-any-cardinal` and {prf:ref}`cor-lowenheim-skolem-theories` on the
+possible cardinalities of models, with consequences in
+{prf:ref}`rem-lowenheim-skolem-consequences` and special cases in
+{prf:ref}`rem-lowenheim-skolem-history`.
 
-Languages, structures, formulas and satisfaction are those of
+Languages, structures, formulas, and satisfaction are those of
 [](#sec-first-order-structures) and [](#sec-first-order-formulas).
 Structures may be empty, and constants are function symbols of arity $0$. The
 cardinality $|L|$ of a language is the number of its symbols and may be finite. For a
@@ -37,26 +33,28 @@ map $h\colon M\to N$ and a tuple $\bar a=(a_1,\dots,a_n)$ of elements of $M$,
 $h(\bar a)=(h(a_1),\dots,h(a_n))$. If $\bar a\in M^n$ and $b\in M$, then
 $(\bar a,b)\in M^{n+1}$ is the tuple $\bar a$ followed by $b$.
 
+(sec-elementary-embeddings)=
+## Elementary embeddings and the Tarski–Vaught test
+
 :::{prf:definition} Elementary embedding
 :label: def-elementary-map
 
 Let $L$ be a first-order language and let $M$ and $N$ be $L$-structures. A map
 $h\colon M\to N$ is an *elementary embedding*, or an *elementary map*, if,
-for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$ and every
+for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$, and every
 $\bar a\in M^n$,
 $$
 M\models\varphi[\bar a]\quad\Longleftrightarrow\quad N\models\varphi[h(\bar a)].
 $$
 It suffices that the implication from left to right holds for all formulas, because
 $M\not\models\varphi[\bar a]$ means $M\models\neg\varphi[\bar a]$
-({prf:ref}`prop-satisfaction-basic`(2)). See p. 54 of {cite}`Hodges1993` and
-Definition 2.3.1 of {cite}`Marker2002`.
+({prf:ref}`prop-satisfaction-basic`(2)).
 :::
 
 :::{prf:proposition} Properties of elementary embeddings
 :label: prop-elementary-embeddings-basic
 
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 1. Every elementary embedding $M\to N$ is an embedding; in particular it is
    injective.
@@ -95,15 +93,15 @@ elementary.
 :::{prf:definition} Elementary substructure
 :label: def-elementary-substructure
 
-Let $L$ be a first-order language, $N$ an $L$-structure and $M$ a substructure of $N$.
+Let $L$ be a first-order language, $N$ an $L$-structure, and $M$ a substructure of $N$.
 If the inclusion map $M\to N$ is an elementary embedding, then $M$ is an
 *elementary substructure* of $N$, and $N$ is an *elementary extension* of
 $M$; this is written $M\preceq N$. Explicitly, $M\preceq N$ if and only if
 $$
 M\models\varphi[\bar a]\quad\Longleftrightarrow\quad N\models\varphi[\bar a]
 $$
-for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$ and every
-$\bar a\in M^n$. See p. 54 of {cite}`Hodges1993` and Definition 2.3.1 of {cite}`Marker2002`.
+for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$, and every
+$\bar a\in M^n$.
 :::
 
 :::{prf:proposition} Elementary substructures
@@ -126,11 +124,10 @@ The last statement is {prf:ref}`ex-cardinality-sentences`(2).
 :::{prf:proposition} Elementary embeddings and extensions
 :label: prop-elementary-extensions
 
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 1. If $M\preceq N$ and $N\preceq P$, then $M\preceq P$.
-1. If $M\preceq P$, $N\preceq P$ and $M\subseteq N$, then $M\preceq N$
-   (Exercise 2.5.9 of {cite}`Marker2002`).
+1. If $M\preceq P$, $N\preceq P$, and $M\subseteq N$, then $M\preceq N$.
 1. A map $h\colon M\to N$ is an elementary embedding if and only if its image $h(M)$
    is an elementary substructure of $N$ and $h$ is an isomorphism from $M$ to $h(M)$.
 1. If $h\colon M\to N$ is an elementary embedding, there are an elementary extension
@@ -176,19 +173,17 @@ Let $L$ be a first-order language.
 
 1. Let $M$ and $N$ be $L$-structures. An embedding $h\colon M\to N$ is an elementary
    embedding if and only if the following condition is satisfied: for every
-   $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every $\bar a\in M^n$
+   $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every $\bar a\in M^n$,
    and every $c\in N$ with $N\models\varphi[h(\bar a),c]$ there is $b\in M$ with
    $N\models\varphi[h(\bar a),h(b)]$.
 1. Let $S$ be a substructure of an $L$-structure $N$. Then $S\preceq N$ if and only
    if, for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every
-   $\bar a\in S^n$ and every $c\in N$ with $N\models\varphi[\bar a,c]$, there is $b\in S$
+   $\bar a\in S^n$, and every $c\in N$ with $N\models\varphi[\bar a,c]$, there is $b\in S$
    with $N\models\varphi[\bar a,b]$.
 1. Let $N$ be an $L$-structure and $A$ a subset of $N$. The set $A$ is the
    underlying set of an elementary substructure of $N$ if and only if
    $A\cap D\neq\emptyset$ for every nonempty $A$-definable subset $D$ of $N$.
 
-See Theorem 2.5.1 of {cite}`Hodges1993` for (2), and Theorem 2.1.2 of {cite}`TentZiegler2012`
-for (3).
 :::
 
 :::{prf:proof}
@@ -238,7 +233,7 @@ Conversely, let $A$ meet every nonempty $A$-definable subset of $N$. If $f$ is a
 $n$-ary function symbol and $\bar a\in A^n$, then $\{f^N(\bar a)\}$ is defined by the
 formula $y=f(\bar a)$, so it meets $A$, that is, $f^N(\bar a)\in A$. Hence $A$ is a
 substructure of $N$. If $\varphi(x_1,\dots,x_n,y)$ is an $L$-formula, $\bar a\in A^n$,
-$c\in N$ and $N\models\varphi[\bar a,c]$, then $D=\{b\in N:N\models\varphi[\bar a,b]\}$
+$c\in N$, and $N\models\varphi[\bar a,c]$, then $D=\{b\in N:N\models\varphi[\bar a,b]\}$
 is nonempty and $A$-definable, so there is $b\in A\cap D$. By (2), $A\preceq N$.
 :::
 
@@ -249,12 +244,11 @@ is nonempty and $A$-definable, so there is $b\in A\cap D$. By (2), $A\preceq N$.
 with its usual strict order. The set $M=\{1,2,3,\dots\}$ is a substructure of $N$, and
 $n\mapsto n+1$ is an isomorphism $N\to M$, so $M\equiv N$. But $M$ is not an elementary
 substructure of $N$: the formula $\exists y\,(y<x)$ is satisfied by $1$ in $N$ and not
-in $M$ (Exercise 2.5.2 of {cite}`Hodges1993`).
+in $M$.
 
 (2) Let $S$ be a substructure of an $L$-structure $N$ with the following property: for
-all $n\in\mathbb{N}$, $\bar a\in S^n$ and $c\in N$ there is an automorphism $\alpha$ of
-$N$ with $\alpha(\bar a)=\bar a$ and $\alpha(c)\in S$. Then $S\preceq N$
-(Exercise 2.5.3 of {cite}`Hodges1993`). Indeed, if $N\models\varphi[\bar a,c]$, then
+all $n\in\mathbb{N}$, $\bar a\in S^n$, and $c\in N$ there is an automorphism $\alpha$ of
+$N$ with $\alpha(\bar a)=\bar a$ and $\alpha(c)\in S$. Then $S\preceq N$. Indeed, if $N\models\varphi[\bar a,c]$, then
 $N\models\varphi[\bar a,\alpha(c)]$ by
 {prf:ref}`prop-satisfaction-isomorphism`(1), and
 {prf:ref}`thm-tarski-vaught`(2) applies.
@@ -265,6 +259,9 @@ choose $d\in S$ different from $a_1,\dots,a_n$ and let $\alpha$ interchange $c$ 
 and fix all other elements. By (2), $S\preceq N$.
 :::
 
+(sec-elementary-unions-diagrams)=
+## Unions and diagrams
+
 :::{prf:theorem} Unions of elementary families
 :label: thm-elementary-directed-unions
 
@@ -273,8 +270,7 @@ directed, that is, for all $i,j\in I$ there is $k\in I$ with $i\leq k$ and $j\le
 Let $(M_i)_{i\in I}$ be a family of $L$-structures such that $M_i\preceq M_j$ whenever
 $i\leq j$. The union $M=\bigcup_{i\in I}M_i$ of the underlying sets has exactly one
 $L$-structure for which every $M_i$ is a substructure of $M$, and for this structure
-$M_i\preceq M$ for every $i\in I$. See Theorem 2.1.4 of {cite}`TentZiegler2012` and, for
-chains, (Theorem 2.5.2 of {cite}`Hodges1993`).
+$M_i\preceq M$ for every $i\in I$.
 :::
 
 :::{prf:proof}
@@ -282,7 +278,7 @@ Let $f$ and $R$ be $n$-ary symbols and $\bar a\in M^n$. Since $I$ is nonempty an
 directed, there is $i\in I$ with $\bar a\in M_i^n$. If also $\bar a\in M_j^n$, choose
 $k\in I$ with $i,j\leq k$. As $M_i$ and $M_j$ are substructures of $M_k$,
 $f^{M_i}(\bar a)=f^{M_k}(\bar a)=f^{M_j}(\bar a)$, and $R^{M_i}(\bar a)$,
-$R^{M_k}(\bar a)$ and $R^{M_j}(\bar a)$ are equivalent. So
+$R^{M_k}(\bar a)$, and $R^{M_j}(\bar a)$ are equivalent. So
 $f^M(\bar a)=f^{M_i}(\bar a)$, and $R^M(\bar a)$ if and only if $R^{M_i}(\bar a)$,
 defines an $L$-structure on $M$. Every $M_i$ is a substructure of it, and it is the
 only structure with this property.
@@ -310,21 +306,19 @@ Let $L$ be a first-order language and $M$ an $L$-structure. Let $L(M)$ be the la
 obtained from $L$ by adding a constant for every element of $M$, and let $M_M$ be the
 $L(M)$-structure that expands $M$ and in which every constant $a\in M$ is interpreted
 by the element $a$. The *elementary diagram* of $M$ is the $L(M)$-theory
-$\mathrm{Th}(M_M)$ of all $L(M)$-sentences that hold in $M_M$
-(Definition 2.3.2 of {cite}`Marker2002`). In p. 56 of {cite}`Hodges1993` only the elements of a
+$\mathrm{Th}(M_M)$ of all $L(M)$-sentences that hold in $M_M$. Elsewhere only the elements of a
 set that generates $M$ are named.
 :::
 
 :::{prf:lemma} Elementary diagram lemma
 :label: lem-elementary-diagram
 
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a map. The $L(M)$-structure $(N,h)$, which expands $N$ and in which
 every constant $a\in M$ is interpreted by $h(a)$, is a model of the elementary diagram
 $\mathrm{Th}(M_M)$ if and only if $h$ is an elementary embedding. In particular, if
 $N'$ is a model of the elementary diagram of $M$, then $a\mapsto a^{N'}$ is an
-elementary embedding from $M$ to the reduct $N'|L$. See Lemma 2.5.3 of {cite}`Hodges1993`
-and Lemma 2.1.1 of {cite}`TentZiegler2012`.
+elementary embedding from $M$ to the reduct $N'|L$.
 :::
 
 :::{prf:proof}
@@ -345,6 +339,9 @@ An $L(M)$-structure $N'$ is $(N,h)$ for its reduct $N$ to $L$ and the map $h$ wi
 $h(a)=a^{N'}$, so the last statement is a special case.
 :::
 
+(sec-skolem-functions)=
+## Skolem functions
+
 :::{prf:definition} Skolem functions
 :label: def-skolem-functions
 
@@ -363,8 +360,7 @@ among $v_0,\dots,v_n$, a new $n$-ary function symbol $s_{n,\varphi}$. A *Skolem
 expansion* of $M$ is an expansion $M'$ of $M$ to $L^{\mathrm{Sk}}$ in which every
 symbol $s_{n,\varphi}$ is interpreted by a Skolem function in $M$ for the formula
 $\varphi(v_0,\dots,v_{n-1},v_n)$, with $v_n$ in the place of $y$. For $n=0$ this is an
-element of $M$ that satisfies $\varphi(v_0)$ if there is one. See
-p. 88 of {cite}`Hodges1993`.
+element of $M$ that satisfies $\varphi(v_0)$ if there is one.
 :::
 
 :::{prf:proposition} Skolem expansions
@@ -372,11 +368,10 @@ p. 88 of {cite}`Hodges1993`.
 
 Let $L$ be a first-order language and $M$ a nonempty $L$-structure.
 
-1. The structure $M$ has a Skolem expansion. For the symbols of positive arity this is
-   shown in the proof of Theorem 3.1.2 of {cite}`Hodges1993`.
+1. The structure $M$ has a Skolem expansion.
 1. The language $L^{\mathrm{Sk}}$ has at most $\max(|L|,\aleph_0)$ function symbols.
 1. If $M'$ is a Skolem expansion of $M$, then every substructure of $M'$ is the
-   underlying set of an elementary substructure of $M$ (p. 88 of {cite}`Hodges1993`).
+   underlying set of an elementary substructure of $M$.
 :::
 
 :::{prf:proof}
@@ -393,7 +388,7 @@ all function symbols of $L^{\mathrm{Sk}}$ has at most $\kappa$ elements.
 
 (3) Let $S$ be a substructure of $M'$. By
 {prf:ref}`prop-language-expansion-basic`(2) it is a substructure of $M$. Let
-$\varphi(x_1,\dots,x_n,y)$ be an $L$-formula, $\bar a\in S^n$ and $c\in M$ with
+$\varphi(x_1,\dots,x_n,y)$ be an $L$-formula, $\bar a\in S^n$, and $c\in M$ with
 $M\models\varphi[\bar a,c]$. Let $\varphi(v_0,\dots,v_n)$ be obtained from $\varphi$ by
 substituting $v_0,\dots,v_{n-1}$ for $x_1,\dots,x_n$ and $v_n$ for $y$, after renaming
 bound variables if necessary, and let $\psi$ be obtained from $\varphi(v_0,\dots,v_n)$
@@ -413,20 +408,22 @@ $M'$. By {prf:ref}`thm-tarski-vaught`(2), $S\preceq M$.
 The symbols of $L^{\mathrm{Sk}}$ take care of the $L$-formulas only. The construction
 can be repeated with $L^{\mathrm{Sk}}$ in the place of $L$, and after countably many
 steps one obtains a language in which every formula has a Skolem function that is given
-by a symbol or a term of the language itself (Theorem 3.1.2 of {cite}`Hodges1993`; Lemma 2.3.6 of {cite}`Marker2002`). For the proof of the downward Löwenheim–Skolem theorem
+by a symbol or a term of the language itself. For the proof of the downward Löwenheim–Skolem theorem
 one step is enough.
 :::
+
+(sec-lowenheim-skolem)=
+## The Löwenheim–Skolem theorems
 
 :::{prf:theorem} Downward Löwenheim–Skolem theorem
 :label: thm-downward-lowenheim-skolem
 
-Let $L$ be a first-order language, $M$ an $L$-structure, $A$ a subset of $M$ and
+Let $L$ be a first-order language, $M$ an $L$-structure, $A$ a subset of $M$, and
 $\kappa$ an infinite cardinal with
 $$
 |A|\leq\kappa,\qquad |L|\leq\kappa\qquad\text{and}\qquad \kappa\leq|M|.
 $$
 There is an elementary substructure $S$ of $M$ with $A\subseteq S$ and $|S|=\kappa$.
-See Corollary 3.1.5 of {cite}`Hodges1993` and Theorem 2.3.1 of {cite}`TentZiegler2012`.
 :::
 
 :::{prf:proof}
@@ -438,7 +435,7 @@ substructure of $M'$ generated by $A'$
 ({prf:ref}`prop-substructure-lattice`(2)). By
 {prf:ref}`prop-skolem-expansion`(3), $S$ is an elementary substructure of $M$,
 and it contains $A$. By {prf:ref}`thm-generated-substructure-cardinality`, $|S|$ is
-at most the maximum of $|A'|$, $\aleph_0$ and the number of function symbols of
+at most the maximum of $|A'|$, $\aleph_0$, and the number of function symbols of
 $L^{\mathrm{Sk}}$, and this maximum is at most $\kappa$ by
 {prf:ref}`prop-skolem-expansion`(2). Finally $\kappa=|B|\leq|S|$ because
 $B\subseteq S$. So $|S|=\kappa$ by {prf:ref}`thm-schroeder-bernstein`.
@@ -455,8 +452,6 @@ Let $L$ be a first-order language.
    $\max(|L|,\aleph_0)$. In particular, if $L$ is countable, every satisfiable $L$-theory
    has a nonempty countable model.
 
-For (1) see Corollary 2.1.3 of {cite}`TentZiegler2012` and
-Theorem 2.3.7 of {cite}`Marker2002`.
 :::
 
 :::{prf:proof}
@@ -474,11 +469,10 @@ the theory.
 :::{prf:theorem} Upward Löwenheim–Skolem theorem
 :label: thm-upward-lowenheim-skolem
 
-Let $L$ be a first-order language, $M$ an infinite $L$-structure and $\kappa$ a
+Let $L$ be a first-order language, $M$ an infinite $L$-structure, and $\kappa$ a
 cardinal with $\kappa\geq|M|$ and $\kappa\geq|L|$. There are an $L$-structure $N$ of
 cardinality $\kappa$ and an elementary embedding $M\to N$. In other words, $M$ has an
-elementary extension of cardinality $\kappa$. See Corollary 6.1.4 of {cite}`Hodges1993`
-and Theorem 2.3.4 of {cite}`Marker2002`.
+elementary extension of cardinality $\kappa$.
 :::
 
 :::{prf:proof}
@@ -500,7 +494,7 @@ $|N|=|N'|=\kappa$. The reformulation follows from
 :::{prf:corollary} Structures of given cardinality
 :label: cor-lowenheim-skolem-any-cardinal
 
-Let $L$ be a first-order language, $M$ an infinite $L$-structure and $\kappa$ a
+Let $L$ be a first-order language, $M$ an infinite $L$-structure, and $\kappa$ a
 cardinal with $\kappa\geq\max(|L|,\aleph_0)$. There is an $L$-structure $N$ of
 cardinality $\kappa$ such that there is an elementary embedding $N\to M$ or an
 elementary embedding $M\to N$. In both cases $N\equiv M$.
@@ -520,7 +514,6 @@ applies. In both cases $N\equiv M$ by
 
 Let $L$ be a first-order language and $T$ an $L$-theory that has an infinite model. For
 every cardinal $\kappa\geq\max(|L|,\aleph_0)$, $T$ has a model of cardinality $\kappa$.
-See Corollary 2.3.2 of {cite}`TentZiegler2012`.
 :::
 
 :::{prf:proof}
@@ -544,33 +537,77 @@ theory have a model, they have a countable model $M$, by
 set of the real numbers is uncountable follows from the axioms, so it holds in $M$,
 although the element of $M$ that satisfies the definition of this set has only
 countably many elements in $M$. This is not a contradiction: the sentence says that
-there is no enumeration of the set among the elements of $M$. Skolem drew attention to
-this situation (p. 87 of {cite}`Hodges1993`), which is called Skolem's paradox
-(Exercise 2.5.6 of {cite}`Marker2002`).
+there is no enumeration of the set among the elements of $M$. This situation is called Skolem's paradox.
 :::
 
-:::{prf:remark} History
+:::{prf:remark} Special cases
 :label: rem-lowenheim-skolem-history
 
-The following attributions are those of Hodges. Löwenheim proved in 1915 that a single
-sentence that has a model has a countable one. Skolem proved this in 1920 for theories
-in a countable language, by means of the functions that bear his name, which he
-introduced in the same work (p. 128 of {cite}`Hodges1993`). Elementary embeddings, the
-criterion of {prf:ref}`thm-tarski-vaught`(2) and the theorem on unions of elementary
-chains are due to Tarski and Vaught, in 1957 (p. 84 of {cite}`Hodges1993`). Their paper also
-contains the first statement of the downward theorem in the form of
-{prf:ref}`thm-downward-lowenheim-skolem` (p. 128 of {cite}`Hodges1993`), and the upward
-theorem in the form of {prf:ref}`thm-upward-lowenheim-skolem`
-(p. 318 of {cite}`Hodges1993`).
+The following special cases are contained in
+{prf:ref}`cor-small-elementary-substructure`(2). A single
+sentence that has a nonempty model has a nonempty countable one, and so has every satisfiable theory
+in a countable language.
+{prf:ref}`thm-downward-lowenheim-skolem` and {prf:ref}`thm-upward-lowenheim-skolem` say more: the
+new structure is an elementary substructure or an elementary extension of the given one. For a
+substructure this is seen with the
+criterion of {prf:ref}`thm-tarski-vaught`(2). Chains of
+elementary extensions can be continued through their unions, by
+{prf:ref}`thm-elementary-directed-unions`.
 :::
+
+% history
+
+Löwenheim proved in 1915, in the language of the calculus of relatives, that a sentence which
+has a model has a countable one {cite:p}`Loewenheim1915`. In 1920 Skolem gave a simpler proof
+and extended the result to countable sets of sentences (Theorem 2, pp. 6–7, and Theorem 3, p. 11
+of {cite}`Skolem1920`). The functions that
+bear Skolem's name come from this paper (p. 128 of {cite}`Hodges1993`). Two years later, in a
+lecture on the foundations of set theory, Skolem gave a proof without the axiom of choice, and
+pointed out that an axiom system for set theory has countable models if it has any; this is the
+paradox of {prf:ref}`rem-lowenheim-skolem-consequences` ({cite}`Skolem1923`; p. 128 of
+{cite}`Hodges1993`). Mal'cev admitted sets of sentences of any cardinality in 1936. For an
+infinite set of sentences, every model contains a model whose cardinality is at most that of the
+set, and every infinite model has a proper extension that is again a model {cite:p}`Malcev1936`.
+
+Tarski knew in 1928 that a theory with an infinite model has an uncountable one (p. 318 of
+{cite}`Hodges1993`). The proof was long and stayed unpublished (p. 94 of
+{cite}`TarskiVaught1957`). Later Henkin and Robinson proved independently that an infinite
+structure has elementarily equivalent extensions of larger cardinality ({cite}`RobinsonA1951`;
+p. 94 of {cite}`TarskiVaught1957`).
+
+Elementary substructures and extensions were defined by Tarski and Vaught in 1957, under the
+name of arithmetical extensions; Robinson had given examples before (p. 84 of
+{cite}`Hodges1993`). The notion and most of the general results are Tarski's, and had been
+discussed in a seminar at Berkeley in 1952–53 (p. 82 of {cite}`TarskiVaught1957`). Their paper
+has the criterion of {prf:ref}`thm-tarski-vaught`(2), the theorem on directed unions, the
+comparison of structures with constants for all elements, which is the content of
+{prf:ref}`lem-elementary-diagram`, and both Löwenheim–Skolem theorems in the form for elementary
+substructures and extensions that is given here (Theorems 1.9, 1.10, 1.11, 2.1, and 2.2 of
+{cite}`TarskiVaught1957`). It proves the downward theorem by closing a set under witnesses for
+formulas, without Skolem functions. The results are written out for structures with one ternary
+relation (p. 84 of {cite}`TarskiVaught1957`), and the theorem on unions is stated for nonempty
+families in which any two structures have a common elementary extension that belongs to the
+family (Theorem 1.9, p. 86 of {cite}`TarskiVaught1957`). Both Löwenheim–Skolem theorems extend
+with the same proofs to structures with at most countably many relations. The authors add that
+the downward theorem holds for larger languages of cardinality at most $\kappa$, and that they
+do not know this for the upward theorem in every case (p. 95 of {cite}`TarskiVaught1957`). The
+first two parts of {prf:ref}`ex-elementary-substructures` are also there; the criterion by
+automorphisms is due to Vaught (p. 91 and Theorem 3.1 of {cite}`TarskiVaught1957`).
+
+The text follows Hodges {cite:p}`Hodges1993`, in particular in the use of Skolem functions, and
+the second chapter of Tent and Ziegler {cite:p}`TentZiegler2012`; Marker's book treats the same
+theorems (Section 2.3 of {cite}`Marker2002`). The elementary diagram of Hodges names only the
+elements of a generating set (p. 56 of {cite}`Hodges1993`). Robinson's complete diagram consists
+only of the atomic sentences that hold in $M$ and the negations of those that do not (6.6.4, p.
+74 of {cite}`RobinsonA1951`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/ElementaryMaps.lean`,
 `Mathlib/ModelTheory/ElementarySubstructures.lean`,
-`Mathlib/ModelTheory/Skolem.lean` and
+`Mathlib/ModelTheory/Skolem.lean`, and
 `Mathlib/ModelTheory/Satisfiability.lean` (by Aaron Anderson).
 {prf:ref}`prop-elementary-extensions`,
-{prf:ref}`ex-elementary-substructures`, {prf:ref}`thm-elementary-directed-unions`
+{prf:ref}`ex-elementary-substructures`, {prf:ref}`thm-elementary-directed-unions`,
 and the remarks are not in Mathlib.

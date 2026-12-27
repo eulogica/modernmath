@@ -1,19 +1,37 @@
 \section{About this area}\label{sec:about-integral-transforms}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 44-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z8.
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 44-XX of MSC2020, the Mathematics
+Subject Classification. Its pages treat transforms that are given by integrals, such as the
+Laplace transform. Permanent tags assigned in this area begin with Z8.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
-the \href{https://modernmath.com/msc/44-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+front page (Page~\ref{sec:modernmath}) shows these groups, and the
+\href{https://modernmath.com/msc/44-XX/}{tree of ModernMath} shows the area with its sub-areas and
+subjects. \emph{44Axx Integral transforms, operational calculus} treats the Laplace transform of
+functions and of measures (Page~\ref{sec:laplace-transform}).
+
+The Fourier transform (Page~\ref{sec:fourier-tempered-distributions}) is on a page of the area
+Functional analysis (Page~\ref{sec:about-functional-analysis}), and the transforms of
+time-frequency analysis are in the area Harmonic analysis on Euclidean spaces
+(Page~\ref{sec:about-harmonic-analysis}). The transforms of powers are values of the gamma
+function (Page~\ref{sec:gamma-function}).
+
+\paragraph{Conventions.} Integrals are Lebesgue integrals, so they converge absolutely. Functions
+are complex-valued and measurable.
+
+\history
+
+The theorem that the completely monotone functions are the Laplace transforms of measures has its
+origin in a paper that Bernstein published in 1929 \cite[p.~606]{LukesMalyNetukaSpurny2010},
+\cite{Bernstein1929}. The history of the page gives the details.
+
+The page follows the books of Priestley \cite{Priestley2003} and Billingsley
+\cite{Billingsley1995}.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}

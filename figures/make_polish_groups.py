@@ -101,7 +101,7 @@ def polish_classes():
                      anchor="start", color=SOFT))
     return svg(760, 370, "\n".join(body),
                "Inclusions among classes of Polish groups: abelian and compact groups are TSI; "
-               "TSI, locally compact and solvable groups are CLI. The group SL(2,R) is locally "
+               "TSI, locally compact, and solvable groups are CLI. The group SL(2,R) is locally "
                "compact but not TSI, and the symmetric group S-infinity is not CLI")
 
 

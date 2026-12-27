@@ -1,53 +1,38 @@
 (sec-ideals-natural-numbers)=
 # Ideals on the natural numbers
 
-An ideal on a countably infinite set is a family of subsets that contains the finite sets
-and is closed under subsets and finite unions. Identified with the set of characteristic functions
-of its members, it is a subset of a Cantor space, and so it has a place in the Borel
-hierarchy. The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and
-$\mathrm{Fin}\otimes\mathrm{Fin}$ are complete for the classes
-$\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and $\boldsymbol{\Sigma}^0_4$
-({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`). Lower
-semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
+An ideal on a countably infinite set is a family of subsets that contains the finite sets and is
+closed under subsets and finite unions. Identified with the set of characteristic functions of
+its members, it is a subset of a Cantor space, and so it has a place in the Borel hierarchy. The
+ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ are
+complete for the classes $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and
+$\boldsymbol{\Sigma}^0_4$ ({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`).
+Lower semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
-({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the
-ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
+({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the ideals
+$\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
 $(\mathcal{P}(\mathbb{N}),\triangle)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
-({prf:ref}`cor-analytic-p-ideal-complexity`). Nonpathological submeasures, the suprema of
-the measures they dominate, define nonpathological ideals in two senses
-({prf:ref}`def-nonpathological-submeasure` and {prf:ref}`def-nonpathological-ideal`); summable
-ideals and Farah ideals are examples ({prf:ref}`def-summable-farah-ideals`), and by a theorem
-of Filipów and Tryba a proper ideal that is nonpathological in the first sense is an intersection
-of summable ideals ({prf:ref}`lem-nonpathological-summable-extension`). No proper ideal is
-$\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that
-is the intersection of a
+({prf:ref}`cor-analytic-p-ideal-complexity`). No proper ideal is $\boldsymbol{\Pi}^0_2$
+({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that is the intersection of a
 $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set is already
-$\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal is
-homeomorphic to $\mathbb{Q}\times\mathcal{N}$
-({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal fails to be a
-P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise disjoint
-finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the theorem of
-Jalali-Naini and Talagrand on meagre hereditary families
-({prf:ref}`thm-hereditary-nonmeagre`). The results headed Lupini are from the preprint
-{cite}`LupiniCriticalIdeals2026` of Lupini, posted on Zenodo, which has not been refereed.
-{prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and
-{prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells` are cited from the
-preprint, which recalls them from earlier work or proves them in passing.
+$\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal is homeomorphic
+to $\mathbb{Q}\times\mathcal{N}$ ({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal
+fails to be a P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise
+disjoint finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the
+Jalali-Naini–Talagrand theorem on meagre hereditary families
+({prf:ref}`thm-hereditary-nonmeagre`).
 
-This entry contains:
+This page contains:
 
-- [](#sec-ideals-borel-classes): ideals, P-ideals and tall ideals, the ideals
-  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
+- [](#sec-ideals-borel-classes): ideals, P-ideals, and tall ideals, the ideals
+  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
   Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
-- [](#sec-ideals-submeasures): lower semicontinuous submeasures, the theorems of
-  Mazur and Solecki, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
-  nonpathological submeasures and ideals, summable and Farah ideals and the theorem of Filipów and
-  Tryba on summable extensions; isomorphisms and direct sums of ideals;
-- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the theorem of
-  Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
-  families.
+- [](#sec-ideals-submeasures): lower semicontinuous submeasures, Mazur's theorem and
+  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
+- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the
+  Jalali-Naini–Talagrand theorem, and partitions into finite cells of meagre hereditary families.
 
 (sec-ideals-borel-classes)=
 ## Ideals and their Borel classes
@@ -65,27 +50,24 @@ $\mathcal{I}\upharpoonright A=\mathcal{I}\cap\mathcal{P}(A)$. Write $A\subseteq^
 $A\setminus B$ is finite. A *pseudointersection* of a family of subsets of $M$ is a set
 $B\subseteq M$ with $B\subseteq^*A$ for every member $A$ of the family. An ideal
 $\mathcal{I}$ is a *P-ideal* if for every sequence $(A_n)$ in $\mathcal{I}$ there is
-$A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$
-(Section 1.2 of {cite}`LupiniCriticalIdeals2026`; p. 340 of {cite}`Solecki1996`). It is *tall*
-if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$
-(Section 1.2 of {cite}`LupiniCriticalIdeals2026`).
+$A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$. It is *tall*
+if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$.
 
 Identifying each subset of $M$ with its characteristic function identifies $\mathcal{P}(M)$
-with the space $2^M$, the product of the discrete topologies, which is compact, metrizable
+with the space $2^M$, the product of the discrete topologies, which is compact, metrizable,
 and zero-dimensional. With this topology a family of subsets of $M$ is open, closed,
-$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ or analytic if it is so as a subset of
-$2^M$ (Section 1.2 of {cite}`LupiniCriticalIdeals2026`). A map from $\mathcal{P}(M)$ to
+$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$, or analytic if it is so as a subset of
+$2^M$. A map from $\mathcal{P}(M)$ to
 $\mathcal{P}(M')$, for a countable set $M'$, is continuous if and only if for each $m\in M'$
 the set of $A$ whose image contains $m$ is clopen.
 :::
 
-:::{prf:definition} The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$
+:::{prf:definition} The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$
 :label: def-fin-ideals
 
 The ideal of finite subsets of $\mathbb{N}$ is denoted by $\mathrm{Fin}$. For
 $a\subseteq\mathbb{N}\times\mathbb{N}$ and $i\in\mathbb{N}$, the *$i$th row* of $a$ is
-$a_i=\{j\in\mathbb{N}:(i,j)\in a\}$. Following Section 1.2 of {cite}`LupiniCriticalIdeals2026`
-(and, for $\mathrm{Fin}^{\omega}$, p. 340 of {cite}`Solecki1996`), the ideals
+$a_i=\{j\in\mathbb{N}:(i,j)\in a\}$. The ideals
 $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ on $\mathbb{N}\times\mathbb{N}$
 are
 
@@ -107,8 +89,7 @@ and the second is $\boldsymbol{\Pi}^0_3$-complete.
 :label: prop-fin-fin-complete
 
 The ideal $\mathrm{Fin}\otimes\mathrm{Fin}\subseteq\mathcal{P}(\mathbb{N}\times\mathbb{N})$
-is $\boldsymbol{\Sigma}^0_4$-complete and not $\boldsymbol{\Pi}^0_4$
-(Section 1.2 of {cite}`LupiniCriticalIdeals2026`).
+is $\boldsymbol{\Sigma}^0_4$-complete and not $\boldsymbol{\Pi}^0_4$.
 :::
 
 :::{prf:proof}
@@ -174,8 +155,7 @@ $2^{\mathbb{N}\times\mathbb{N}}$ is a zero-dimensional Polish space.
 
 Let $\mathcal{I}$ be a proper ideal on a countably infinite set $M$. Then $\mathcal{I}$ is not
 $\boldsymbol{\Pi}^0_2$ in $\mathcal{P}(M)$. In particular, if $\mathcal{I}$ is
-$\boldsymbol{\Sigma}^0_2$, then it is $\boldsymbol{\Sigma}^0_2$-complete
-(discussion after Theorem 2.6 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_2$, then it is $\boldsymbol{\Sigma}^0_2$-complete.
 :::
 
 :::{prf:proof}
@@ -204,14 +184,14 @@ the differences of two $\boldsymbol{\Pi}^0_2$ sets. The next theorem shows that 
 closed under subsets and finite unions that is such an intersection is already
 $\boldsymbol{\Sigma}^0_2$.
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Intersections of $F_\sigma$ and $G_\delta$ sets
 :label: thm-ideal-fsigma-gdelta
 
 Let $\mathcal{I}\subseteq\mathcal{P}(\mathbb{N})$ be a nonempty family that is closed under
 subsets and finite unions. If $\mathcal{I}=F\cap G$ with $F$ a
 $\boldsymbol{\Sigma}^0_2$ set and $G$ a $\boldsymbol{\Pi}^0_2$ set in
 $\mathcal{P}(\mathbb{N})=2^{\mathbb{N}}$, then $\mathcal{I}$ is
-$\boldsymbol{\Sigma}^0_2$ (Theorem 5.22 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_2$.
 :::
 
 :::{prf:proof}
@@ -272,13 +252,12 @@ $\mathcal{I}=\iota(\mathcal{J})$ is the union of their images, which are compact
 closed. So $\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Ideals and $\mathbb{Q}\times\mathcal{N}$
 :label: cor-ideal-not-rationals-baire
 
 No family $\mathcal{I}\subseteq\mathcal{P}(\mathbb{N})$ that is closed under subsets and
 finite unions is homeomorphic to $\mathbb{Q}\times\mathcal{N}$, where $\mathbb{Q}$ carries
-its usual topology and $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ is the Baire space
-(Corollary 5.23 of {cite}`LupiniCriticalIdeals2026`).
+its usual topology and $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ is the Baire space.
 :::
 
 :::{prf:proof}
@@ -333,16 +312,15 @@ $$
 \mathrm{Exh}(\varphi)=\Bigl\{A\subseteq\mathbb{N}:\lim_n\varphi(A\setminus\{0,\dots,n-1\})=0\Bigr\},
 $$
 
-and $\mathrm{Exh}(\varphi)\subseteq\mathrm{Fin}(\varphi)$
-(pp. 339–340 of {cite}`Solecki1996`; Section 1.2 of {cite}`LupiniCriticalIdeals2026`).
+and $\mathrm{Exh}(\varphi)\subseteq\mathrm{Fin}(\varphi)$.
 :::
 
-:::{prf:theorem} Mazur
+:::{prf:theorem} Mazur's theorem
 :label: thm-mazur-fsigma
 
 An ideal $\mathcal{I}$ on $\mathbb{N}$ is $\boldsymbol{\Sigma}^0_2$ if and only if
 $\mathcal{I}=\mathrm{Fin}(\varphi)$ for some lower semicontinuous submeasure $\varphi$ on
-$\mathbb{N}$ (Lemma 1.2 of {cite}`Mazur1991`).
+$\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -351,7 +329,7 @@ of the sets $\{A:\varphi(A)\leq k\}=\bigcap_n\{A:\varphi(A\cap\{0,\dots,n-1\})\l
 which are closed, as intersections of clopen sets; so $\mathcal{I}$ is
 $\boldsymbol{\Sigma}^0_2$. Conversely, let $\mathcal{I}$ be $\boldsymbol{\Sigma}^0_2$. If
 $\mathcal{I}=\mathcal{P}(\mathbb{N})$, take $\varphi=0$. Otherwise $\mathcal{I}$ is proper,
-and by condition (iii) of Mazur's lemma (Lemma 1.2 of {cite}`Mazur1991`) there is a map $f$ from the finite subsets
+and we use without proof that there is a map $f$ from the finite subsets
 of $\mathbb{N}$ to $[0,\infty)$ such that $f(a)\leq f(b)$ for $a\subseteq b$,
 $f(a\cup b)\leq f(a)+f(b)$, and
 $\mathcal{I}=\{A:\lim_nf(A\cap\{0,\dots,n-1\})<\infty\}$. Let $f'(\emptyset)=0$ and $f'(a)=f(a)$
@@ -367,16 +345,15 @@ and differs from $f(A\cap\{0,\dots,n-1\})$ only while $A\cap\{0,\dots,n-1\}$ is 
 Let $\mathcal{I}$ be an ideal on $\mathbb{N}$ and $\mathcal{J}$ an ideal on a countably
 infinite set $M$. Then $\mathcal{J}\leq_f\mathcal{I}$ if there is a finite-to-one map
 $h\colon\mathbb{N}\to M$ such that $A\in\mathcal{J}$ if and only if
-$h^{-1}(A)\in\mathcal{I}$, for every $A\subseteq M$ (p. 340 of {cite}`Solecki1996`). The map
+$h^{-1}(A)\in\mathcal{I}$, for every $A\subseteq M$. The map
 $A\mapsto h^{-1}(A)$ from $\mathcal{P}(M)$ to $\mathcal{P}(\mathbb{N})$ is then a continuous
 reduction of $\mathcal{J}$ to $\mathcal{I}$.
 :::
 
-:::{prf:theorem} Solecki
+:::{prf:theorem} Solecki's theorem
 :label: thm-solecki-analytic-p-ideals
 
-For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent
-(Theorem 3.1 of {cite}`Solecki1996`):
+For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent:
 
 1. $\mathcal{I}$ is a Polish subgroup of the compact group $(\mathcal{P}(\mathbb{N}),\triangle)$,
    where $\triangle$ is symmetric difference;
@@ -385,7 +362,7 @@ For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent
    $\varphi$ on $\mathbb{N}$.
 :::
 
-In p. 340 of {cite}`Solecki1996` the first condition reads: $\mathcal{I}$ is
+The first condition can be stated in another way: $\mathcal{I}$ is
 *Polishable*, that is, some Polish group topology on $\mathcal{I}$ has as its Borel sets
 the Borel subsets of $\mathcal{I}$ for the topology inherited from $\mathcal{P}(\mathbb{N})$.
 This is the same as being a Polish subgroup ({prf:ref}`rem-cc-terminology`). A Polish group
@@ -396,23 +373,22 @@ inclusion of $(\mathcal{I},\tau)$ in $\mathcal{P}(\mathbb{N})$ is an injective B
 $\mathcal{I}$ is Borel by {prf:ref}`thm-lusin-souslin`, and the open sets of $\tau$ are
 Borel in $\mathcal{P}(\mathbb{N})$.
 
-:::{prf:theorem} Solecki
+:::{prf:theorem} Dichotomy for analytic P-ideals
 :label: thm-solecki-dichotomy
 
 Let $\mathcal{I}$ be an analytic P-ideal on $\mathbb{N}$. Then exactly one of the following
-holds (Theorem 3.3 of {cite}`Solecki1996`):
+holds:
 
 1. $\mathrm{Fin}^{\omega}\leq_f\mathcal{I}$;
 2. there is a lower semicontinuous submeasure $\psi$ on $\mathbb{N}$ with
    $\mathcal{I}=\mathrm{Fin}(\psi)=\mathrm{Exh}(\psi)$.
 :::
 
-:::{prf:corollary} Solecki
+:::{prf:corollary} Borel complexity of analytic P-ideals
 :label: cor-analytic-p-ideal-complexity
 
 Every analytic P-ideal on $\mathbb{N}$ is $\boldsymbol{\Pi}^0_3$. Moreover, it is either
-$\boldsymbol{\Pi}^0_3$-complete or $\boldsymbol{\Sigma}^0_2$
-(Corollary 3.4 of {cite}`Solecki1996`).
+$\boldsymbol{\Pi}^0_3$-complete or $\boldsymbol{\Sigma}^0_2$.
 :::
 
 :::{prf:proof}
@@ -435,12 +411,12 @@ $\mathcal{I}=\mathrm{Fin}(\psi)$ for a lower semicontinuous submeasure $\psi$, a
 $\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$ by {prf:ref}`thm-mazur-fsigma`.
 :::
 
-:::{prf:corollary} Solecki
+:::{prf:corollary} $\boldsymbol{\Sigma}^0_2$ P-ideals
 :label: cor-fsigma-p-ideals
 
 An ideal $\mathcal{I}$ on $\mathbb{N}$ is a $\boldsymbol{\Sigma}^0_2$ P-ideal if and only if
 $\mathcal{I}=\mathrm{Fin}(\psi)=\mathrm{Exh}(\psi)$ for some lower semicontinuous
-submeasure $\psi$ on $\mathbb{N}$ (Theorem 3.1 and p. 343 of {cite}`Solecki1996`).
+submeasure $\psi$ on $\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -470,134 +446,23 @@ $$
 \mathcal{Z}=\Bigl\{A\subseteq\mathbb{N}:\lim_{n\to\infty}\frac{|A\cap\{0,1,\dots,n\}|}{n+1}=0\Bigr\},
 $$
 
-the ideal of sets of asymptotic density zero (Example 1.3 of {cite}`KwelaSwaczyna2025`).
+the ideal of sets of asymptotic density zero.
 :::
 
 :::{prf:proposition}
 :label: prop-density-zero-ideal
 
 The density-zero ideal $\mathcal{Z}$ is a tall P-ideal; it is $\boldsymbol{\Pi}^0_3$ and not
-$\boldsymbol{\Sigma}^0_2$ (Example 1.3 of {cite}`KwelaSwaczyna2025`). Hence it is
+$\boldsymbol{\Sigma}^0_2$. Hence it is
 $\boldsymbol{\Pi}^0_3$-complete.
 :::
 
 :::{prf:proof}
-The first sentence is Example 1.3 of {cite}`KwelaSwaczyna2025`. Being $\boldsymbol{\Pi}^0_3$,
+The first sentence is used here without proof. Being $\boldsymbol{\Pi}^0_3$,
 $\mathcal{Z}$ is Borel ({prf:ref}`def-borel-hierarchy`), hence analytic
 ({prf:ref}`prop-analytic-closure`), so it is an analytic P-ideal that is not
 $\boldsymbol{\Sigma}^0_2$, and {prf:ref}`cor-analytic-p-ideal-complexity` shows that it
 is $\boldsymbol{\Pi}^0_3$-complete.
-:::
-
-:::{prf:definition} Nonpathological submeasures
-:label: def-nonpathological-submeasure
-
-Let $M$ be $\mathbb{N}$ or a nonempty finite set. Submeasures on $\mathbb{N}$ are as in
-{prf:ref}`def-lsc-submeasure`; for finite $M$, a *submeasure* on $M$ is a map
-$\varphi\colon\mathcal{P}(M)\to[0,\infty)$ with $\varphi(\emptyset)=0$ that is monotone and
-subadditive. For $w\colon M\to[0,\infty)$ the *measure* $\mu_w$ on $M$ is
-$\mu_w(A)=\sum_{n\in A}w(n)$. For maps $\psi,\varphi\colon\mathcal{P}(M)\to[0,\infty]$ write
-$\psi\leq\varphi$ if $\psi(A)\leq\varphi(A)$ for every $A\subseteq M$. A submeasure $\varphi$ on $M$
-is *nonpathological* if
-
-$$
-\varphi(A)=\sup\{\mu_w(A):\mu_w\leq\varphi\}\qquad(A\subseteq M),
-$$
-
-and *pathological* otherwise. If $W$ is a set of maps $w\colon\mathbb{N}\to[0,\infty)$ with
-$\sup_{w\in W}w(n)<\infty$ for every $n$, then $\varphi(A)=\sup_{w\in W}\mu_w(A)$ is a
-nonpathological lower semicontinuous submeasure on $\mathbb{N}$: it vanishes at $\emptyset$, it is
-monotone and subadditive because every $\mu_w$ is, it is finite on singletons by assumption, it is
-lower semicontinuous because
-$\varphi(A)=\sup_{w\in W}\sup_n\mu_w(A\cap\{0,\dots,n-1\})=\sup_n\varphi(A\cap\{0,\dots,n-1\})$,
-and $\mu_w\leq\varphi$ for every $w\in W$. In particular a nonpathological submeasure on
-$\mathbb{N}$ is lower semicontinuous, taking for $W$ the set of $w$ with $\mu_w\leq\varphi$, and
-every measure $\mu_w$ is a nonpathological submeasure. For lower semicontinuous submeasures this
-is the notion of Section 3 of {cite}`MartinezMezaUzcategui2024`,
-Section 4 of {cite}`BorodulinNadziejaFarkas2020` and Section 1.2 of {cite}`LupiniCriticalIdeals2026`. In
-Definition 3.1 of {cite}`FilipowTryba2024` the supremum is taken over finitely additive measures; for
-lower semicontinuous submeasures the two notions agree
-(Proposition 4.1(7)(a) of {cite}`FilipowTryba2024`).
-:::
-
-:::{prf:definition} Nonpathological ideals
-:label: def-nonpathological-ideal
-
-An ideal $\mathcal{I}$ on $\mathbb{N}$ is *nonpathological in the $\mathrm{Fin}$ sense* if
-$\mathcal{I}=\mathrm{Fin}(\varphi)$ for a nonpathological submeasure $\varphi$ on $\mathbb{N}$, and
-*nonpathological in the $\mathrm{Exh}$ sense* if $\mathcal{I}=\mathrm{Exh}(\varphi)$ for a
-nonpathological submeasure $\varphi$ on $\mathbb{N}$. The first notion is used for
-$\boldsymbol{\Sigma}^0_2$ ideals in Definition 3.1 of {cite}`MartinezMezaUzcategui2024`, the second
-for analytic P-ideals in Section 4 of {cite}`BorodulinNadziejaFarkas2020`, and both in
-Definition 8.3 of {cite}`FilipowTryba2024` and Section 1.2 of {cite}`LupiniCriticalIdeals2026`.
-:::
-
-:::{prf:definition} Summable and Farah ideals
-:label: def-summable-farah-ideals
-
-For $h\colon\mathbb{N}\to[0,\infty)$ the *summable ideal* of $h$ is
-
-$$
-\mathcal{I}_h=\Bigl\{A\subseteq\mathbb{N}:\sum_{n\in A}h(n)<\infty\Bigr\}
-=\mathrm{Fin}(\mu_h)=\mathrm{Exh}(\mu_h),
-$$
-
-the last equality because the tails of a convergent series tend to $0$. Let $(P_k)_{k\in\mathbb{N}}$
-be a partition of $\mathbb{N}$ into finite nonempty sets and, for each $k$, let $\vartheta_k$ be a
-submeasure on $P_k$ ({prf:ref}`def-nonpathological-submeasure`). The *Farah ideal* of
-$(\vartheta_k)$ is
-
-$$
-\mathcal{J}=\Bigl\{A\subseteq\mathbb{N}:\sum_k\vartheta_k(A\cap P_k)<\infty\Bigr\}.
-$$
-
-The map $\varphi(A)=\sum_k\vartheta_k(A\cap P_k)$ is a lower semicontinuous submeasure, as every
-$P_k$ is finite, and $\mathcal{J}=\mathrm{Fin}(\varphi)=\mathrm{Exh}(\varphi)$: if
-$\varphi(A)<\infty$, then $\varphi(A\setminus\{0,\dots,n-1\})$ is at most the sum of
-$\vartheta_k(A\cap P_k)$ over the $k$ with $P_k\not\subseteq\{0,\dots,n-1\}$, which tends to $0$ as
-$n\to\infty$. Partitioning $\mathbb{N}$ into singletons shows that summable ideals are Farah ideals
-(Example 2.2 of {cite}`BorodulinNadziejaFarkas2020`).
-:::
-
-:::{prf:lemma} Filipów–Tryba
-:label: lem-nonpathological-summable-extension
-
-Let $\psi$ be a nonpathological submeasure on $\mathbb{N}$, and let $X\subseteq\mathbb{N}$ with
-$X\notin\mathrm{Fin}(\psi)$. There is $h\colon\mathbb{N}\to[0,\infty)$ with
-$\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$ and $X\notin\mathcal{I}_h$. In particular a proper ideal
-that is nonpathological in the $\mathrm{Fin}$ sense is contained in a proper summable ideal, and it is
-the intersection of the summable ideals that contain it (Theorem 11.2 and
-Corollary 11.3 of {cite}`FilipowTryba2024`; Lemma 7.9 of {cite}`LupiniCriticalIdeals2026`).
-:::
-
-:::{prf:proof}
-As $\psi(X)=\infty$ and $\psi$ is lower semicontinuous, for every $l\geq1$ there is a finite
-$F_l\subseteq X$ with $\psi(F_l)>2^l$, and as $\psi$ is nonpathological there is $w_l$ with
-$\mu_{w_l}\leq\psi$ and $\mu_{w_l}(F_l)\geq2^l$. Let $h(n)=\sum_{l\geq1}2^{-l}w_l(n)$; then
-$h(n)\leq\sum_l2^{-l}\psi(\{n\})=\psi(\{n\})<\infty$. For $A\subseteq\mathbb{N}$,
-$\sum_{n\in A}h(n)=\sum_l2^{-l}\mu_{w_l}(A)\leq\psi(A)$, so $\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$;
-and $\sum_{n\in X}h(n)\geq\sum_l2^{-l}\mu_{w_l}(F_l)\geq\sum_l1=\infty$. If
-$\mathcal{I}=\mathrm{Fin}(\psi)$ is proper, taking $X=\mathbb{N}$ gives a proper summable ideal
-containing $\mathcal{I}$, and taking every $X\notin\mathcal{I}$ shows that $\mathcal{I}$ is the
-intersection of the summable ideals containing it.
-:::
-
-:::{prf:definition} Isomorphic ideals and direct sums
-:label: def-ideal-isomorphism
-
-Ideals $\mathcal{I}$ on a countably infinite set $M$ and $\mathcal{J}$ on a countably infinite set
-$N$ are *isomorphic* if there is a bijection $f\colon N\to M$ such that, for every
-$A\subseteq M$, $f^{-1}[A]\in\mathcal{J}$ if and only if $A\in\mathcal{I}$. The *direct sum* of
-$\mathcal{I}$ and $\mathcal{J}$ is the ideal
-
-$$
-\mathcal{I}\oplus\mathcal{J}=\bigl\{A\subseteq(\{0\}\times M)\cup(\{1\}\times N):A(0)\in\mathcal{I},\
-A(1)\in\mathcal{J}\bigr\}
-$$
-
-on $(\{0\}\times M)\cup(\{1\}\times N)$, where $A(0)=\{m:(0,m)\in A\}$ and $A(1)=\{n:(1,n)\in A\}$.
-Isomorphism is as in Section 1.2 of {cite}`LupiniCriticalIdeals2026`, where $f$ is required to be a
-bijection, and direct sums are as in Section 1.1 of {cite}`KwelaSwaczyna2025`.
 :::
 
 (sec-ideals-finite-cells)=
@@ -608,15 +473,13 @@ bijection, and direct sums are as in Section 1.1 of {cite}`KwelaSwaczyna2025`.
 
 An ideal $\mathcal{I}$ on a countably infinite set $M$ is a *P$^+$-ideal* if every
 decreasing sequence $(X_n)$ of $\mathcal{I}$-positive sets has an $\mathcal{I}$-positive
-pseudointersection: a set $X\notin\mathcal{I}$ with $X\setminus X_n$ finite for every $n$
-(Definition 5.10 of {cite}`LupiniCriticalIdeals2026`).
+pseudointersection: a set $X\notin\mathcal{I}$ with $X\setminus X_n$ finite for every $n$.
 :::
 
 :::{prf:lemma}
 :label: lem-fsigma-p-plus
 
-Every $\boldsymbol{\Sigma}^0_2$ ideal on $\mathbb{N}$ is a P$^+$-ideal
-(Section 1.2 and proof of Theorem 5.12 of {cite}`LupiniCriticalIdeals2026`).
+Every $\boldsymbol{\Sigma}^0_2$ ideal on $\mathbb{N}$ is a P$^+$-ideal.
 :::
 
 :::{prf:proof}
@@ -640,12 +503,11 @@ $a\subseteq\mathbb{N}\times\mathbb{N}$, the *cell union* of $a$ is
 $\bigcup_{(i,j)\in a}F_{i,j}$. A *finite-cell $\mathcal{K}$-scheme* for $\mathcal{I}$
 is a family $(F_{i,j})_{i,j\in\mathbb{N}}$ of pairwise disjoint nonempty finite subsets of
 $M$ such that, for every $a\subseteq\mathbb{N}\times\mathbb{N}$, the cell union of $a$
-belongs to $\mathcal{I}$ if and only if $a\in\mathcal{K}$
-(Section 5.3 of {cite}`LupiniCriticalIdeals2026`). The map sending $a$ to its cell union is then
+belongs to $\mathcal{I}$ if and only if $a\in\mathcal{K}$. The map sending $a$ to its cell union is then
 a continuous reduction of $\mathcal{K}$ to $\mathcal{I}$.
 :::
 
-:::{prf:theorem} Jalali-Naini, Talagrand
+:::{prf:theorem} Jalali-Naini–Talagrand theorem
 :label: thm-hereditary-nonmeagre
 
 Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every subset of each of its members.
@@ -653,11 +515,8 @@ Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every sub
 1. The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
    $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
    $\bigcup_{i\in a}s_i\in\mathcal{J}$.
-2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
-   $\mathbb{N}$, then $\mathcal{J}$ has the Baire property if and only if it is meagre
-
-Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`. Farah attributes the second statement to
-Jalali-Naini and Talagrand, whose proofs he follows for the first.
+2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions, and does not contain
+   $\mathbb{N}$, then $\mathcal{J}$ is meagre if and only if it has the Baire property.
 :::
 
 :::{prf:lemma}
@@ -666,8 +525,7 @@ Jalali-Naini and Talagrand, whose proofs he follows for the first.
 Let $A$ be a countably infinite set and $\mathcal{H}\subseteq\mathcal{P}(A)$ a family that
 is closed under subsets and meagre in $\mathcal{P}(A)$. There is a partition
 $(F_j)_{j\in\mathbb{N}}$ of $A$ into nonempty finite sets such that the union of any infinitely
-many of the sets $F_j$ does not belong to $\mathcal{H}$
-(Lemma 5.14 of {cite}`LupiniCriticalIdeals2026`).
+many of the sets $F_j$ does not belong to $\mathcal{H}$.
 :::
 
 :::{prf:proof}
@@ -683,18 +541,18 @@ are empty, since the union of infinitely many empty ones is $\emptyset\in\mathca
 $t_0,t_1,\dots$ be the nonempty sets $s_i$, in their order, and let $r_0,r_1,\dots$ be the
 elements of $\mathbb{N}$ outside $\bigcup_it_i$, finitely or infinitely many. Put
 $F_j=\{a_k:k\in t_j\}\cup\{a_{r_j}\}$ if $r_j$ is defined, and
-$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite and
+$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite, and
 pairwise disjoint, and they cover $A$. A union of infinitely many of them contains the set
 $\{a_k:k\in t_j\text{ for some }j\in J\}$ for an infinite set $J$, which does not belong to
 $\mathcal{H}$; since $\mathcal{H}$ is closed under subsets, neither does the union.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Finite cells and P$^+$-ideals
 :label: lem-finite-cells-p-plus
 
 Let $\mathcal{I}$ be an analytic ideal on a countably infinite set $M$. Then $\mathcal{I}$ is
 not a P$^+$-ideal if and only if $\mathcal{I}$ has a finite-cell
-$\mathrm{Fin}^{\omega}$-scheme (Lemma 5.11 of {cite}`LupiniCriticalIdeals2026`).
+$\mathrm{Fin}^{\omega}$-scheme.
 :::
 
 :::{prf:proof}
@@ -767,3 +625,41 @@ union $U$ of $a$ meets each $H_i$ in a finite set; since each $D_n$ meets at mos
 $U\cap D_n$ is finite for every $n$, and $U\in\mathcal{I}$ by {eq}`eq-pplus-row-finite-small`.
 So $(F_{i,j})$ is a finite-cell $\mathrm{Fin}^{\omega}$-scheme for $\mathcal{I}$.
 :::
+
+% history
+
+The first theorems on ideals that are Borel or analytic sets concern Baire category. Mathias
+showed in 1975 that every analytic ideal has partitions into finite cells like those of
+{prf:ref}`lem-meagre-hereditary-cells` {cite:p}`Mathias1975`. Jalali-Naini, in an Oxford thesis
+of 1976, and Talagrand, in 1980 {cite:p}`Talagrand1980`, independently characterised all ideals
+with this property: they are the meagre ones, and also those with the Baire property (Corollary
+3.10.2 of {cite}`Farah2000`). The form for families closed under subsets is Farah's, who follows
+their proofs (Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`).
+
+Submeasures entered with Mazur's paper of 1991 on gaps in quotients of
+$\mathcal{P}(\mathbb{N})$, where {prf:ref}`thm-mazur-fsigma` is implicit (Lemma 1.2 of
+{cite}`Mazur1991`; p. 340 of {cite}`Solecki1996`); the proof above uses condition (iii) of the
+lemma. Kechris and Louveau were the first to study the ideals that carry a Polish group topology
+{cite:p}`KechrisLouveau1997`. Solecki proved that they are the analytic P-ideals, and that both
+classes come from submeasures ({prf:ref}`thm-solecki-analytic-p-ideals`). Solecki's paper of
+1996 announces this, together with the dichotomy and the bound on the Borel class (Theorems 3.1
+and 3.3, and Corollary 3.4 of {cite}`Solecki1996`); the proofs followed in 1999
+{cite:p}`SoleckiAnalyticIdeals1999`. The submeasures, the ideal $\mathrm{Fin}^{\omega}$, and the
+relation $\leq_f$ are defined as in the paper of 1996 (pp. 339–340 of {cite}`Solecki1996`),
+where the ideals in the first condition are called Polishable. That $\boldsymbol{\Sigma}^0_2$
+ideals are P$^+$-ideals is attributed to Just and Krawczyk {cite:p}`JustKrawczyk1984` by Hrušák,
+Meza-Alcántara, Thümmel, and Uzcátegui (Lemma 3.3 of {cite}`HrusakMezaThummelUzcategui2017`). The
+properties of the density-zero ideal are recalled by Kwela and Swaczyna (Example 1.3 of
+{cite}`KwelaSwaczyna2025`).
+
+Van Engelen described in 1994 the homogeneous Borel spaces of first category that are
+homeomorphic to an ideal {cite:p}`VanEngelen1994`. The list contains
+$\mathbb{Q}\times\mathcal{N}$, which {prf:ref}`cor-ideal-not-rationals-baire` excludes; Lupini
+locates the gap in the argument (Remark 5.24 of {cite}`LupiniCriticalIdeals2026`). That
+corollary, {prf:ref}`thm-ideal-fsigma-gdelta`, and {prf:ref}`lem-finite-cells-p-plus` are due to
+Lupini (Theorem 5.22, Corollary 5.23, and Lemma 5.11 of {cite}`LupiniCriticalIdeals2026`). They
+come from a preprint of 2026, posted on Zenodo, which has not been refereed. The text follows
+this preprint for the terminology (Section 1.2 of {cite}`LupiniCriticalIdeals2026`) and for
+{prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and
+{prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells`, which are recalled
+there from earlier work or proved in passing.

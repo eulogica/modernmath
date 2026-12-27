@@ -3,39 +3,39 @@
 
 The critical ideal of an ideal Schauder basis with continuous coordinates is a
 $\boldsymbol{\Sigma}^0_4$ ideal on $\mathbb{N}$, and it is either
-$\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete or
+$\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
 $\boldsymbol{\Sigma}^0_4$-complete ({prf:ref}`thm-critical-complexity-trichotomy`). For a
-Schauder basis the critical ideal is $\mathrm{Fin}$, which is $\boldsymbol{\Sigma}^0_2$-complete;
-for a basis of Kwela and Swaczyna whose critical ideal is a copy of the density-zero ideal it is
-$\boldsymbol{\Pi}^0_3$-complete ({prf:ref}`cor-polishable-critical-spectrum`). The class is
-decided by the sets whose finite subsets can be covered by the error set of a single vector of
-small norm. The critical ideal is $\boldsymbol{\Sigma}^0_2$ exactly when it contains all such sets
-for some bound on the norm ({prf:ref}`prop-fsigma-criterion`). Otherwise a choice of signs
-produces a vector of the bidual whose error sets lie outside the critical ideal at every threshold
+Schauder basis the critical ideal is $\mathrm{Fin}$, which is
+$\boldsymbol{\Sigma}^0_2$-complete; some ideal Schauder basis has as its critical ideal a copy
+of the density-zero ideal, which is $\boldsymbol{\Pi}^0_3$-complete
+({prf:ref}`cor-polishable-critical-spectrum`). The class is decided by the sets whose finite
+subsets can be covered by the error set of a single vector of small norm. The critical ideal is
+$\boldsymbol{\Sigma}^0_2$ exactly when it contains all such sets for some bound on the norm
+({prf:ref}`prop-fsigma-criterion`). Otherwise a choice of signs produces a vector of the bidual
+whose error sets lie outside the critical ideal at every threshold
 ({prf:ref}`lem-singular-vectors`), and windows of this vector carry a copy of
 $\mathrm{Fin}^{\omega}$ on finite cells ({prf:ref}`thm-bidual-dichotomy`): the critical ideal is
 $\boldsymbol{\Sigma}^0_2$ exactly when it is a P$^+$-ideal, and a $\boldsymbol{\Sigma}^0_3$
-critical ideal is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-general-finite-cell-dichotomy`
-and {prf:ref}`thm-sigma-three-collapse`). Covering widths on such sets then separate
+critical ideal is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-general-finite-cell-dichotomy` and
+{prf:ref}`thm-sigma-three-collapse`). Covering widths on such sets then separate
 $\boldsymbol{\Pi}^0_3$ from $\boldsymbol{\Sigma}^0_4$, through a copy of
-$\mathrm{Fin}\otimes\mathrm{Fin}$ on finite cells ({prf:ref}`thm-bidual-width-sigma-four`).
-The same methods give compatible $\boldsymbol{\Sigma}^0_2$ ideals for non-tall critical ideals and
-reduce Question 11.5 of Kwela and Swaczyna to the continuity of the coordinates
-({prf:ref}`cor-question-11-5`), and they describe the restrictions of critical ideals to
-positive sets ({prf:ref}`prop-hereditary-gap`), the critical ideals that are Polish
-subgroups, and the coefficient subgroups of bases ({prf:ref}`prop-coefficient-spectrum`).
-The results headed Lupini are from the preprint {cite}`LupiniCriticalIdeals2026` of Lupini, posted
-on Zenodo, which has not been refereed.
+$\mathrm{Fin}\otimes\mathrm{Fin}$ on finite cells ({prf:ref}`thm-bidual-width-sigma-four`). The
+same methods give compatible $\boldsymbol{\Sigma}^0_2$ ideals for non-tall critical ideals and
+reduce the question whether one Borel class contains a compatible ideal for every ideal Schauder
+basis to the continuity of the coordinates ({prf:ref}`cor-question-11-5`), and they describe the
+restrictions of critical ideals to positive sets ({prf:ref}`prop-hereditary-gap`), the critical
+ideals that are Polish subgroups, and the coefficient subgroups of bases
+({prf:ref}`prop-coefficient-spectrum`).
 
-In this entry $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
+On this page $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
 [](#sec-ideal-schauder-bases) are used: $[1,N]=\{1,\dots,N\}$; Banach spaces are real or
 complex, with scalar field $\mathbb{F}$; operators are bounded linear maps; for a biorthogonal system
-$\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$ and $D(x,\varepsilon)$ are its partial
-sums, remainders and error sets ({prf:ref}`def-biorthogonal-system`),
-$\mathcal{CR}(X,\widehat{a})$ is its critical ideal ({prf:ref}`def-ideal-schauder-basis`)
+$\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$, and $D(x,\varepsilon)$ are its partial
+sums, remainders, and error sets ({prf:ref}`def-biorthogonal-system`),
+$\mathcal{CR}(X,\widehat{a})$ is its critical ideal ({prf:ref}`def-ideal-schauder-basis`),
 and $\mathcal{G}_m(\widehat{a})$ are its global covering width levels
 ({prf:ref}`def-error-ideal`). Ideals, P-ideals, tall ideals, restrictions
-$\mathcal{I}\upharpoonright A$ and the topology of power sets are as in
+$\mathcal{I}\upharpoonright A$, and the topology of power sets are as in
 {prf:ref}`def-ideal-countable-set`, the ideals $\mathrm{Fin}^{\omega}$ and
 $\mathrm{Fin}\otimes\mathrm{Fin}$ are taken on $\mathbb{N}\times\mathbb{N}$, with the rows $a_i$ of
 $a\subseteq\mathbb{N}\times\mathbb{N}$, as in {prf:ref}`def-fin-ideals`, and complexity
@@ -47,24 +47,24 @@ conventions of the area of mathematical logic. A bijection between countably inf
 $\mathcal{P}(M)$ onto $\mathcal{P}(M')$ that is an isomorphism of the groups
 $(\mathcal{P}(M),\triangle)$ and $(\mathcal{P}(M'),\triangle)$, where $\triangle$ is symmetric
 difference, and that preserves inclusion and finiteness; so it carries ideals, proper ideals,
-P-ideals, P$^+$-ideals, finite-cell schemes, Polish subgroups, analytic sets and the Borel classes
+P-ideals, P$^+$-ideals, finite-cell schemes, Polish subgroups, analytic sets, and the Borel classes
 of each space to those of the other, and lower semicontinuous submeasures to lower semicontinuous
 submeasures. Through the bijection $n\mapsto n-1$, and through bijections onto other countably
 infinite sets, those results are applied here without further comment.
 
-This entry contains:
+This page contains:
 
 - [](#sec-bcc-finite-windows): the finite-window description of the width levels of a
   finite-dimensional decomposition, and the $\boldsymbol{\Sigma}^0_2$ criterion by the compact
   families $\mathcal{K}_\varepsilon$ and the ideals $\mathcal{J}_\varepsilon$;
-- [](#sec-bcc-compatible-ideals): compatible $\boldsymbol{\Sigma}^0_2$ ideals and
-  Question 11.5 of Kwela and Swaczyna;
+- [](#sec-bcc-compatible-ideals): compatible $\boldsymbol{\Sigma}^0_2$ ideals, and
+  compatible ideals in one Borel class;
 - [](#sec-bcc-bidual-dichotomy): bidual error sets of nested finite-rank projections,
   singular vectors, and the finite-cell dichotomy: a critical ideal with continuous coordinates is
   $\boldsymbol{\Sigma}^0_2$ exactly when it is a P$^+$-ideal, and otherwise it carries a copy of
   $\mathrm{Fin}^{\omega}$ on finite cells and is not $\boldsymbol{\Sigma}^0_3$;
 - [](#sec-bcc-trichotomy): localised width growth, the trichotomy
-  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete or
+  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
   $\boldsymbol{\Sigma}^0_4$-complete, the exclusion of the class $D(\boldsymbol{\Pi}^0_2)$, and
   critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$ ideal;
 - [](#sec-bcc-positive-restrictions): restrictions of critical ideals to positive sets;
@@ -78,7 +78,7 @@ For a finite-dimensional decomposition, covering a set by the error sets of fini
 can be tested on finite windows of blocks, where only finite-dimensional spaces are involved. This
 gives an explicit $\boldsymbol{\Sigma}^0_4$ description of the critical ideal.
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Finite windows and width levels
 :label: prop-fdd-finite-window
 
 Let $(X_k)$ be an FDD of a Banach space $X$ with nonzero spaces and maps $P_k$, let
@@ -86,7 +86,7 @@ $\widehat{a}$ be the concatenation of ordered bases $(e_{k,1},\dots,e_{k,d_k})$ 
 as in {prf:ref}`def-finite-dimensional-decomposition`, with critical ideal $\mathcal{C}$, and
 identify $n=D_{k-1}+r$, for $1\leq r\leq d_k$, with the pair $(k,r)$. For $1\leq r\leq d_k$ let
 $R_{k,r}=\mathrm{id}_{X_k}-\sum_{s\leq r}e_{k,s}^*(\cdot)e_{k,s}$ be the local remainders on
-$X_k$. For $A\subseteq\mathbb{N}$, $m\geq1$ and integers $1\leq p\leq q$ put
+$X_k$. For $A\subseteq\mathbb{N}$, $m\geq1$, and integers $1\leq p\leq q$ put
 
 $$
 \begin{aligned}
@@ -105,9 +105,6 @@ $\max_{i\leq m}\|R_{k,r}P_kx_i\|\geq1$ for every $(k,r)\in A$ with $k\geq K$.
    $\mathcal{C}=\bigcup_{m\geq1}\mathcal{W}_m$.
 3. Every $\mathcal{W}_m$ is $\boldsymbol{\Pi}^0_3$, and $\mathcal{C}$ is
    $\boldsymbol{\Sigma}^0_4$.
-
-See Proposition 5.1 of {cite}`LupiniCriticalIdeals2026`,
-proof of Proposition 5.1 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -146,7 +143,7 @@ Schauder basis, so $\mathcal{C}$ is the error ideal of its remainders
 ({prf:ref}`lem-continuous-coordinates`(1)), and $\mathcal{C}=\bigcup_m\mathcal{G}_m(\widehat{a})$
 by {prf:ref}`lem-global-width-levels`(3).
 
-(3) For fixed $m$, $p$ and $q$, $\gamma_m(A;[p,q])$ depends only on the intersection of $A$ with
+(3) For fixed $m$, $p$, and $q$, $\gamma_m(A;[p,q])$ depends only on the intersection of $A$ with
 the finite set of pairs $(k,r)$ with $p\leq k\leq q$, so $\{A:\gamma_m(A;[p,q])\leq t\}$ is clopen.
 By (1),
 
@@ -158,15 +155,14 @@ which is $\boldsymbol{\Pi}^0_3$, and $\mathcal{C}=\bigcup_m\mathcal{W}_m$ is
 $\boldsymbol{\Sigma}^0_4$ ({prf:ref}`prop-hierarchy-closure`).
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Critical ideals that are not tall
 :label: cor-nontall-sigma-four
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space whose
 critical ideal $\mathcal{C}$ is not tall. Then $\widehat{a}$ is the concatenation of ordered bases
 of the spaces of an FDD given by {prf:ref}`prop-nontall-fdd`; consequently its global covering
 width levels are the families $\mathcal{W}_m$ of {prf:ref}`prop-fdd-finite-window` for this
-FDD, and $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_4$ (Corollary 5.2 of {cite}`LupiniCriticalIdeals2026`;
-proof of Corollary 5.2 of {cite}`LupiniCriticalIdeals2026`).
+FDD, and $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_4$.
 Compare {prf:ref}`cor-critical-ideal-sigma-four`, which gives the bound
 $\boldsymbol{\Sigma}^0_4$ for all ideal Schauder bases with continuous coordinates.
 :::
@@ -175,7 +171,7 @@ $\boldsymbol{\Sigma}^0_4$ for all ideal Schauder bases with continuous coordinat
 Let $n_1<n_2<\cdots$ and $X_k=\operatorname{span}\{a_n:n_{k-1}<n\leq n_k\}$, with $n_0=0$, be as in
 {prf:ref}`prop-nontall-fdd`. By biorthogonality the vectors $a_n$, $n_{k-1}<n\leq n_k$, form
 an ordered basis $(e_{k,1},\dots,e_{k,d_k})$ of the nonzero space $X_k$, with
-$e_{k,r}=a_{n_{k-1}+r}$, $d_k=n_k-n_{k-1}$ and dual functionals the restrictions of the
+$e_{k,r}=a_{n_{k-1}+r}$, $d_k=n_k-n_{k-1}$, and dual functionals the restrictions of the
 $a_{n_{k-1}+r}^*$ to $X_k$. Since $x=\sum_k(S_{n_k}-S_{n_{k-1}})x$ with
 $(S_{n_k}-S_{n_{k-1}})x\in X_k$, uniqueness of the expansions gives $P_k=S_{n_k}-S_{n_{k-1}}$, and
 then $e_{k,r}^*(P_kx)=a_{n_{k-1}+r}^*(x)$. So the concatenation of these ordered bases is
@@ -186,7 +182,7 @@ The next criterion characterises the critical ideals that are $\boldsymbol{\Sigm
 for error ideals of operators eventually null on a dense subspace, in the generality of
 [](#sec-isb-borel-bounds).
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} $\boldsymbol{\Sigma}^0_2$ criterion by compact families
 :label: prop-fsigma-criterion
 
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ ($n\geq1$) operators eventually null on a
@@ -220,9 +216,7 @@ some $\varepsilon>0$; thus $\bigcap_{\varepsilon>0}\mathcal{J}_\varepsilon$ is t
 all $\boldsymbol{\Sigma}^0_2$ ideals containing $\mathcal{E}$. The remainders of an ideal Schauder
 basis with continuous coordinates are operators eventually null on a dense subspace, whose error
 ideal is the critical ideal ({prf:ref}`lem-continuous-coordinates`), so all this applies to
-critical ideals (Proposition 5.3 of {cite}`LupiniCriticalIdeals2026`). For operators see
-the paragraph after the proof of Proposition 5.3 of {cite}`LupiniCriticalIdeals2026` and
-the proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`.
+critical ideals.
 :::
 
 :::{prf:proof}
@@ -233,7 +227,7 @@ $(B_1,\dots,B_r)\mapsto B_1\cup\dots\cup B_r$ is continuous, so $\mathcal{K}_\va
 the image of the compact set $\mathcal{K}_\varepsilon^r$, is compact, hence closed; it is closed
 under subsets, as $\mathcal{K}_\varepsilon$ is. Since $c_1(\varnothing)=0$, the empty set belongs
 to $\mathcal{K}_\varepsilon$, and the members of $\mathcal{J}_\varepsilon$ are the sets contained in
-$F\cup B_1\cup\dots\cup B_r$ for a finite set $F$, some $r\geq1$ and $B_i\in\mathcal{K}_\varepsilon$.
+$F\cup B_1\cup\dots\cup B_r$ for a finite set $F$, some $r\geq1$, and $B_i\in\mathcal{K}_\varepsilon$.
 If $F\subseteq[1,t]$, such a set $A$ has $A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}$;
 conversely, a set $A$ with $A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}$ is contained in
 $[1,t]$ and $r$ members of $\mathcal{K}_\varepsilon$. This is the displayed formula, and each
@@ -264,7 +258,7 @@ U_M=\{x\in X:\varphi(\{n:\|R_nx\|>1/2\})>M\}.
 $$
 
 If $x\in U_M$, lower semicontinuity gives $N$ such that $E=\{n\leq N:\|R_nx\|>1/2\}$ has
-$\varphi(E)>M$; the set of $x'$ with $\|R_nx'\|>1/2$ for every $n\in E$ is open, contains $x$ and
+$\varphi(E)>M$; the set of $x'$ with $\|R_nx'\|>1/2$ for every $n\in E$ is open, contains $x$, and
 lies in $U_M$, by monotonicity. So $U_M$ is open. It is dense: let $y\in X$ and $\delta>0$. Choose
 $\varepsilon<\delta$ and $A\in\mathcal{K}_\varepsilon$ with $\varphi(A)>2M$, then, by lower
 semicontinuity, a finite $E\subseteq A$ with $\varphi(E)>2M$, and, as $c_1(E)\leq\varepsilon<\delta$,
@@ -280,7 +274,7 @@ $\mathcal{J}_\varepsilon\subseteq\mathcal{J}$. Every $\mathcal{J}_\varepsilon$ i
 $\boldsymbol{\Sigma}^0_2$ ideal containing $\mathcal{E}$, which gives the last assertion.
 :::
 
-The criterion uses only the completeness of $X$, the continuity of the $R_n$ and the dense subspace
+The criterion uses only the completeness of $X$, the continuity of the $R_n$, and the dense subspace
 on which they eventually vanish. For critical ideals with continuous coordinates,
 {prf:ref}`thm-sigma-three-collapse` below shows that already a $\boldsymbol{\Sigma}^0_3$ critical
 ideal contains some $\mathcal{K}_\varepsilon$.
@@ -288,7 +282,7 @@ ideal contains some $\mathcal{K}_\varepsilon$.
 (sec-bcc-compatible-ideals)=
 ## Compatible ideals
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Compatible $\boldsymbol{\Sigma}^0_2$ ideals
 :label: prop-compatible-fsigma
 
 Let $\widehat{a}$ be an ideal Schauder basis of a Banach space $X$, with critical ideal
@@ -298,7 +292,7 @@ with $\widehat{a}$. If $\widehat{a}$ has continuous coordinates and $\mathcal{C}
 there is $\varepsilon_0>0$ such that for $0<\varepsilon\leq\varepsilon_0$ the ideal
 $\mathcal{J}_\varepsilon$ of {prf:ref}`prop-fsigma-criterion`, for the remainders of
 $\widehat{a}$, is a proper $\boldsymbol{\Sigma}^0_2$ ideal containing $\mathcal{C}$, and hence is
-compatible with $\widehat{a}$ (Proposition 5.4, opening sentence and part (1) of {cite}`LupiniCriticalIdeals2026`).
+compatible with $\widehat{a}$.
 :::
 
 :::{prf:proof}
@@ -318,18 +312,17 @@ $\boldsymbol{\Sigma}^0_2$ and contains $\mathcal{C}$ by {prf:ref}`prop-fsigma-cr
 it is compatible with $\widehat{a}$ by the first part.
 :::
 
-For a basis with continuous coordinates, a proper ideal is thus compatible exactly when it contains
-the critical ideal. For real scalars, the filter $\{\mathbb{N}\setminus A:A\in\mathcal{C}\}$ dual to
-the critical ideal of an ideal Schauder basis is the smallest compatible filter, which is generated
-by the complements of the error sets; compare Lemma 3.1 of {cite}`AvilesRosendalTaylorTradacete2026`.
-Since $A\mapsto\mathbb{N}\setminus A$ is a homeomorphism of $\mathcal{P}(\mathbb{N})$, a filter and
-its dual ideal lie in the same Borel classes. {prf:ref}`prop-compatible-fsigma` and the next
-corollary therefore bear on Question 11.5 of {cite}`KwelaSwaczyna2025`, which asks whether there is a
-Borel class containing, for every ideal Schauder basis, an ideal compatible with it, and on the
-second part of Question 2 of {cite}`DeRancourtKaniaSwaczyna2023`, which asks for the least complexity
-of a Borel filter compatible with a filter basis with continuous coordinates.
+For a basis with continuous coordinates, a proper ideal is thus compatible exactly when it
+contains the critical ideal. For real scalars, the filter
+$\{\mathbb{N}\setminus A:A\in\mathcal{C}\}$ dual to the critical ideal of an ideal Schauder
+basis is the smallest compatible filter, which is generated by the complements of the error
+sets. Since $A\mapsto\mathbb{N}\setminus A$ is a homeomorphism of $\mathcal{P}(\mathbb{N})$, a
+filter and its dual ideal lie in the same Borel classes. {prf:ref}`prop-compatible-fsigma` and
+the next corollary therefore bear on two questions: whether there is a Borel class containing,
+for every ideal Schauder basis, an ideal compatible with it, and what is the least complexity of
+a Borel filter compatible with a filter basis with continuous coordinates.
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Compatible ideals in one Borel class
 :label: cor-question-11-5
 
 The following are equivalent:
@@ -342,8 +335,7 @@ The following are equivalent:
    $\boldsymbol{\Sigma}^0_4$ ideal.
 
 Every ideal Schauder basis with continuous coordinates whose critical ideal is not tall is
-compatible with some $\boldsymbol{\Sigma}^0_2$ ideal
-(Corollary 5.5, equivalence of the three conditions and last assertion of {cite}`LupiniCriticalIdeals2026`).
+compatible with some $\boldsymbol{\Sigma}^0_2$ ideal.
 :::
 
 :::{prf:proof}
@@ -358,18 +350,15 @@ $\Gamma=\boldsymbol{\Sigma}^0_4$. The last assertion is part of
 {prf:ref}`prop-compatible-fsigma`.
 :::
 
-Thus (Question 11.5 of {cite}`KwelaSwaczyna2025`) has a positive answer if and only if the continuity
-problem (Question 11.6 of {cite}`KwelaSwaczyna2025`) has a positive answer, that is, if and only if
-(Question 1 of {cite}`DeRancourtKaniaSwaczyna2023`), which asks for a filter basis with a discontinuous
-coordinate functional, has a negative answer; in that case the class $\boldsymbol{\Sigma}^0_4$ works.
-Here both questions are read for ideal Schauder bases in the sense of
-{prf:ref}`def-ideal-schauder-basis`, with unique coefficients, as in
-{cite}`DeRancourtKaniaSwaczyna2023`; in {cite}`KwelaSwaczyna2025` an $\mathcal{I}$-Schauder basis is
-defined by the convergence of the partial sums alone. For bases with continuous coordinates and
-non-tall critical ideals the least class is $\boldsymbol{\Sigma}^0_2$, since compatible ideals are
-proper and no proper ideal is $\boldsymbol{\Pi}^0_2$
-({prf:ref}`prop-proper-ideal-not-gdelta`). For bases with continuous coordinates the
-filter dual to the critical ideal is $\boldsymbol{\Sigma}^0_4$, by
+Thus one Borel class contains, for every ideal Schauder basis, an ideal compatible with it if
+and only if no ideal Schauder basis has a discontinuous coordinate functional; in that case the
+class $\boldsymbol{\Sigma}^0_4$ works. Here ideal Schauder bases are understood in the sense of
+{prf:ref}`def-ideal-schauder-basis`, with unique coefficients; elsewhere an
+$\mathcal{I}$-Schauder basis is also defined by the convergence of the partial sums alone. For
+bases with continuous coordinates and non-tall critical ideals the least class is
+$\boldsymbol{\Sigma}^0_2$, since compatible ideals are proper and no proper ideal is
+$\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`). For bases with continuous
+coordinates the filter dual to the critical ideal is $\boldsymbol{\Sigma}^0_4$, by
 {prf:ref}`cor-critical-ideal-sigma-four`.
 
 (sec-bcc-bidual-dichotomy)=
@@ -397,8 +386,7 @@ D^{**}(w,\delta)=\{n\in\mathbb{N}:\|R_n^{**}w\|\geq\delta\}\qquad(w\in X^{**},\ 
 $$
 
 For a biorthogonal system with continuous coordinates and $P_n=S_n$ we write
-$S_n^{**}$, $R_n^{**}$ and $D^{**}(w,\delta)$ accordingly
-(Section 5.3 and proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`).
+$S_n^{**}$, $R_n^{**}$, and $D^{**}(w,\delta)$ accordingly.
 :::
 
 :::{prf:lemma}
@@ -454,7 +442,7 @@ If $\widehat{a}$ is an ideal Schauder basis, $\operatorname{span}\{a_j\}$ is den
 ideal is the error ideal of the remainders, by {prf:ref}`lem-continuous-coordinates`(2) and (1).
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Bidual witnesses
 :label: prop-bidual-witnesses
 
 Let $(P_n)$ be a nested sequence of finite-rank projections on a Banach space $X$ that is
@@ -464,15 +452,13 @@ $R_n$.
 
 1. If $0<\varepsilon<1/2$ and $A\in\mathcal{K}_\varepsilon$ is infinite, then
    $A\subseteq D^{**}(w,1-2\varepsilon)$ for some $w\in X^{**}$ with $\|w\|\leq\varepsilon$.
-2. If $\varepsilon>0$, $w\in X^{**}$, $\|w\|\leq\varepsilon$ and $0<\delta<1$, then
+2. If $\varepsilon>0$, $w\in X^{**}$, $\|w\|\leq\varepsilon$, and $0<\delta<1$, then
    $D^{**}(w,1)\in\mathcal{K}_{\varepsilon/\delta}$.
 3. $\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$ if and only if there is $\varepsilon_0>0$ such that
    $D^{**}(w,1)\in\mathcal{E}$ for every $w\in X^{**}$ with $\|w\|\leq\varepsilon_0$.
 
 By {prf:ref}`lem-nested-projections` this applies to the partial sums of an ideal Schauder basis
-with continuous coordinates, with $\mathcal{E}$ its critical ideal
-(Proposition 5.6 of {cite}`LupiniCriticalIdeals2026`); for nested sequences of finite-rank projections
-see proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`.
+with continuous coordinates, with $\mathcal{E}$ its critical ideal.
 :::
 
 :::{prf:proof}
@@ -520,11 +506,11 @@ eventually the identity on a dense subspace, with error ideal $\mathcal{E}$ and 
 $D^{**}(w,\delta)$. A vector $w\in X^{**}$ is *$\mathcal{E}$-singular* if
 $D^{**}(w,\lambda)\notin\mathcal{E}$ for every $\lambda>0$. For an ideal Schauder basis with
 continuous coordinates and critical ideal $\mathcal{C}$, a *$\mathcal{C}$-singular* vector is
-one for $P_n=S_n$ (Section 5.3 of {cite}`LupiniCriticalIdeals2026`).
+one for $P_n=S_n$.
 :::
 
-Singular vectors are found by a choice of signs. The next lemma is the Baire category form of the
-probabilistic argument used for this purpose in {cite}`LupiniCriticalIdeals2026`.
+Singular vectors are found by a choice of signs. The next lemma gives such a choice by a Baire
+category argument.
 
 :::{prf:lemma} Sign changes
 :label: lem-sign-changes
@@ -555,16 +541,13 @@ whose complement is the set of $\sigma$ that belong to $G_i$ for infinitely many
 is comeagre, hence nonempty, since $\Omega$ is not meagre.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Existence of singular vectors
 :label: lem-singular-vectors
 
 Let $(P_n)$ be a nested sequence of finite-rank projections on a Banach space $X$ that is
 eventually the identity on a dense subspace, with error ideal $\mathcal{E}$. Then
 $\mathcal{E}$ is not $\boldsymbol{\Sigma}^0_2$ if and only if some $w\in X^{**}$ is
-$\mathcal{E}$-singular. For critical ideals of ideal Schauder bases with continuous coordinates this
-is Section 5.3 and Lemma 5.7 of {cite}`LupiniCriticalIdeals2026`, where the vector is obtained by
-random signs; for nested sequences of finite-rank projections see
-proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`.
+$\mathcal{E}$-singular.
 :::
 
 :::{prf:proof}
@@ -606,18 +589,16 @@ $\mathcal{E}$-singular.
 The next lemma glues the finitely supported windows $(P_q-P_p)^{**}w$ of a bidual vector $w$ into a
 vector of $X$; its error sets then contain prescribed finite cells.
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Gluing of windows
 :label: lem-window-gluing
 
 Let $(P_n)$ be a nested sequence of finite-rank projections on a Banach space $X$ that is
 eventually the identity on a dense subspace, with remainders $R_n$ and error ideal $\mathcal{E}$.
-Let $w\in X^{**}$, $M\geq0$ and $Q=\{n:\|R_n^{**}w\|\leq M\}$, and for $i,j\in\mathbb{N}$ let
+Let $w\in X^{**}$, $M\geq0$, and $Q=\{n:\|R_n^{**}w\|\leq M\}$, and for $i,j\in\mathbb{N}$ let
 $F_{i,j}\subseteq\mathbb{N}$ be nonempty finite sets and $p_{i,j},q_{i,j}\in Q$ numbers with
 $p_{i,j}<n<q_{i,j}$ for every $n\in F_{i,j}$ and $F_{i,j}\subseteq D^{**}(w,2^i(2M+2))$. If
 $a\subseteq\mathbb{N}\times\mathbb{N}$ has finite rows, then there is $y\in X$ with
-$\bigcup_{(i,j)\in a}F_{i,j}\subseteq D_R(y,2)$; in particular this union belongs to $\mathcal{E}$
-(proofs of Theorems 5.8 and 5.15 of {cite}`LupiniCriticalIdeals2026`); for nested sequences of
-finite-rank projections see proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`.
+$\bigcup_{(i,j)\in a}F_{i,j}\subseteq D_R(y,2)$; in particular this union belongs to $\mathcal{E}$.
 :::
 
 :::{prf:proof}
@@ -629,7 +610,7 @@ $$
 z_i=P_{q_i}^{**}w-P_{p_i}^{**}w=R_{p_i}^{**}w-R_{q_i}^{**}w.
 $$
 
-By {prf:ref}`lem-nested-projections`, $z_i\in X$, $\|z_i\|\leq2M$ and
+By {prf:ref}`lem-nested-projections`, $z_i\in X$, $\|z_i\|\leq2M$, and
 $P_nz_i=P_{\min(n,q_i)}^{**}w-P_{\min(n,p_i)}^{**}w$. Hence $R_nz_i=z_i$ for $n<p_i$,
 $R_nz_i=R_n^{**}w-R_{q_i}^{**}w$ for $p_i\leq n<q_i$, and $R_nz_i=0$ for $n\geq q_i$. The series
 $y=\sum_{i\in I}2^{-i}z_i$ converges in $X$, and since $R_n$ is bounded,
@@ -641,13 +622,13 @@ e_n=\sum_{i\in I,\ n<p_i}2^{-i}z_i-\sum_{i\in I,\ p_i\leq n<q_i}2^{-i}R_{q_i}^{*
 \end{aligned}
 $$
 
-The two index sets in $e_n$ are disjoint, $\|z_i\|\leq2M$ and $\|R_{q_i}^{**}w\|\leq M$, so
+The two index sets in $e_n$ are disjoint, $\|z_i\|\leq2M$, and $\|R_{q_i}^{**}w\|\leq M$, so
 $\|e_n\|\leq2M\sum_i2^{-i}\leq2M$. If $n\in F_{i,j}$ with $j\in a_i$, then
 $p_i\leq p_{i,j}<n<q_{i,j}\leq q_i$, so $s_n\geq2^{-i}$, and $\|R_n^{**}w\|\geq2^i(2M+2)$. Therefore
 $\|R_ny\|\geq2(M+1)-2M=2$. Error sets belong to $\mathcal{E}$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Finite-cell schemes from singular vectors
 :label: thm-bidual-dichotomy
 
 Let $(P_n)$ be a nested sequence of finite-rank projections on a Banach space $X$ that is
@@ -657,9 +638,7 @@ $\mathrm{Fin}^{\omega}$-scheme: there are pairwise disjoint nonempty finite sets
 $F_{i,j}\subseteq\mathbb{N}$ ($i,j\in\mathbb{N}$) such that for every
 $a\subseteq\mathbb{N}\times\mathbb{N}$ the union $\bigcup_{(i,j)\in a}F_{i,j}$ belongs to
 $\mathcal{E}$ if and only if every row of $a$ is finite. In particular $\mathcal{E}$ is
-$\boldsymbol{\Pi}^0_3$-hard. For critical ideals of ideal Schauder bases with continuous coordinates
-this is Theorem 5.8 of {cite}`LupiniCriticalIdeals2026`; for nested sequences of finite-rank projections
-see proof of Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`.
+$\boldsymbol{\Pi}^0_3$-hard.
 :::
 
 :::{prf:proof}
@@ -697,7 +676,7 @@ $\boldsymbol{\Pi}^0_3$-complete ideal $\mathrm{Fin}^{\omega}$ ({prf:ref}`def-fin
 $\mathcal{E}$, which is therefore $\boldsymbol{\Pi}^0_3$-hard ({prf:ref}`def-complete-set`).
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Critical ideals contained in a proper $\boldsymbol{\Sigma}^0_2$ ideal
 :label: cor-fsigma-extendable-dichotomy
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -709,8 +688,6 @@ critical ideal $\mathcal{C}$.
 2. This holds if $\mathcal{C}$ is not tall, in particular for the concatenation of ordered bases
    of the spaces of an FDD with nonzero spaces; such a critical ideal is $\boldsymbol{\Sigma}^0_2$, or
    $\boldsymbol{\Pi}^0_3$-hard and $\boldsymbol{\Sigma}^0_4$.
-
-See Corollary 5.9 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -727,7 +704,7 @@ with nonzero spaces is an ideal Schauder basis with continuous coordinates whose
 not tall ({prf:ref}`prop-nontall-fdd`).
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Finite-cell dichotomy
 :label: thm-general-finite-cell-dichotomy
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -736,8 +713,6 @@ critical ideal $\mathcal{C}$. The following are equivalent:
 1. $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_2$;
 2. $\mathcal{C}$ is a P$^+$-ideal;
 3. $\mathcal{C}$ has no finite-cell $\mathrm{Fin}^{\omega}$-scheme.
-
-See Theorem 5.12 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -754,13 +729,13 @@ In particular the hypothesis of {prf:ref}`cor-fsigma-extendable-dichotomy`(1) is
 every critical ideal with continuous coordinates that is not $\boldsymbol{\Sigma}^0_2$ has a
 finite-cell $\mathrm{Fin}^{\omega}$-scheme.
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} $\boldsymbol{\Sigma}^0_3$ critical ideals are $\boldsymbol{\Sigma}^0_2$
 :label: thm-sigma-three-collapse
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
 critical ideal $\mathcal{C}$. Then $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_3$ if and only if it is
 $\boldsymbol{\Sigma}^0_2$; and $\mathcal{C}$ is either $\boldsymbol{\Sigma}^0_2$ or
-$\boldsymbol{\Pi}^0_3$-hard (Theorem 5.13 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Pi}^0_3$-hard.
 :::
 
 :::{prf:proof}
@@ -781,7 +756,7 @@ $\mathrm{Fin}^{\omega}=\Psi^{-1}(\mathcal{C})$, $\mathcal{C}$ is not $\boldsymbo
 Width growth located in the bidual error sets of a single vector raises the complexity to
 $\boldsymbol{\Sigma}^0_4$.
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Width growth in the error sets of a bidual vector
 :label: thm-bidual-width-sigma-four
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$,
@@ -791,7 +766,7 @@ its partial sums ({prf:ref}`def-bidual-error-sets` and {prf:ref}`lem-nested-proj
 Suppose that $w\in X^{**}$ has the property that for every $\lambda>0$ and $m\geq1$ there is
 $A\in\mathcal{C}\setminus\mathcal{G}_m$ with $A\subseteq D^{**}(w,\lambda)$. Then $\mathcal{C}$ has a
 finite-cell $\mathrm{Fin}\otimes\mathrm{Fin}$-scheme, and $\mathcal{C}$ is
-$\boldsymbol{\Sigma}^0_4$-complete (Theorem 5.15 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_4$-complete.
 :::
 
 :::{prf:proof}
@@ -837,7 +812,7 @@ $\boldsymbol{\Sigma}^0_4$-hard ({prf:ref}`def-complete-set`); it is $\boldsymbol
 by {prf:ref}`cor-critical-ideal-sigma-four`.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Bounded widths on compact families
 :label: lem-uniform-compact-local-width
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -847,8 +822,7 @@ $\mathcal{K}_\varepsilon^{\vee r}$ be as in {prf:ref}`prop-fsigma-criterion` for
 remainders of $\widehat{a}$. Suppose that $\mathcal{C}\cap\mathcal{K}_\varepsilon\subseteq\mathcal{G}_m$
 for some $\varepsilon>0$ and $m\geq1$. Then every $A\in\mathcal{C}$ with
 $A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}$, for some $r\geq1$ and $t\geq0$, belongs to
-$\mathcal{G}_{rm}$, and $\mathcal{C}$ is $\boldsymbol{\Pi}^0_3$
-(Lemma 5.16 of {cite}`LupiniCriticalIdeals2026`; proof of Lemma 5.16 of {cite}`LupiniCriticalIdeals2026`).
+$\mathcal{G}_{rm}$, and $\mathcal{C}$ is $\boldsymbol{\Pi}^0_3$.
 :::
 
 :::{prf:proof}
@@ -892,7 +866,7 @@ $\mathcal{J}_\varepsilon\setminus\mathcal{C}$; so it is $\boldsymbol{\Pi}^0_3$
 ({prf:ref}`prop-hierarchy-closure`).
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} A bidual vector with unbounded widths
 :label: lem-random-sign-local-width
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$,
@@ -903,8 +877,7 @@ error sets of its partial sums ({prf:ref}`def-bidual-error-sets` and
 {prf:ref}`lem-nested-projections`). Suppose that for every $\varepsilon>0$ and $m\geq1$ some
 $A\in\mathcal{C}\cap\mathcal{K}_\varepsilon$ is not in $\mathcal{G}_m$. Then there is $w\in X^{**}$
 such that for every $\lambda>0$ and $m\geq1$ some $A\in\mathcal{C}\setminus\mathcal{G}_m$ satisfies
-$A\subseteq D^{**}(w,\lambda)$. See Lemma 5.17 of {cite}`LupiniCriticalIdeals2026`, where $w$ is
-obtained by random signs.
+$A\subseteq D^{**}(w,\lambda)$.
 :::
 
 :::{prf:proof}
@@ -935,7 +908,7 @@ $T_i(\sigma)\in\mathcal{C}\setminus\mathcal{G}_i\subseteq\mathcal{C}\setminus\ma
 $T_i(\sigma)\subseteq D^{**}(w,i)\subseteq D^{**}(w,\lambda)$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Trichotomy for critical ideals
 :label: thm-critical-complexity-trichotomy
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -951,9 +924,7 @@ $\mathcal{G}_m=\mathcal{G}_m(\widehat{a})$, and let $\mathcal{K}_\varepsilon$ be
 
 Moreover $\mathcal{C}$ is $\boldsymbol{\Pi}^0_3$ if and only if
 $\mathcal{C}\cap\mathcal{K}_\varepsilon\subseteq\mathcal{G}_m$ for some $\varepsilon>0$ and $m\geq1$,
-and $\mathcal{C}$ does not have complexity class $D(\boldsymbol{\Pi}^0_3)$
-(Theorem 5.18 of {cite}`LupiniCriticalIdeals2026`;
-proof of Theorem 5.18 of {cite}`LupiniCriticalIdeals2026`).
+and $\mathcal{C}$ does not have complexity class $D(\boldsymbol{\Pi}^0_3)$.
 :::
 
 :::{prf:proof}
@@ -985,19 +956,18 @@ $\mathcal{C}$ complexity class $D(\boldsymbol{\Pi}^0_3)$.
 :::
 
 The proof uses neither non-tallness nor a proper $\boldsymbol{\Sigma}^0_2$ ideal containing the
-critical ideal. Properness, completeness and the dense subspace on which the remainders eventually
+critical ideal. Properness, completeness, and the dense subspace on which the remainders eventually
 vanish give the infinite set on which the bidual remainders of a vector are bounded
 ({prf:ref}`lem-proper-bidual-bounded`), and the nesting of the partial sums glues the finite-cell
-reductions ({prf:ref}`lem-window-gluing`) (Remark 5.19 of {cite}`LupiniCriticalIdeals2026`).
+reductions ({prf:ref}`lem-window-gluing`).
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Exclusion of the class $D(\boldsymbol{\Pi}^0_2)$
 :label: cor-critical-not-difference-class
 
 Let $\widehat{a}$ be a biorthogonal system in a Banach space $X$. If the critical ideal
 $\mathcal{CR}(X,\widehat{a})$ is the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
 $\boldsymbol{\Pi}^0_2$ set in $\mathcal{P}(\mathbb{N})$, then it is $\boldsymbol{\Sigma}^0_2$; in
-particular $\mathcal{CR}(X,\widehat{a})$ does not have complexity class $D(\boldsymbol{\Pi}^0_2)$
-(Theorem 5.22 of {cite}`LupiniCriticalIdeals2026`).
+particular $\mathcal{CR}(X,\widehat{a})$ does not have complexity class $D(\boldsymbol{\Pi}^0_2)$.
 :::
 
 :::{prf:proof}
@@ -1017,13 +987,12 @@ $\boldsymbol{\Sigma}^0_3$ critical ideal is $\boldsymbol{\Sigma}^0_2$
 ({prf:ref}`thm-sigma-three-collapse`), hence $\boldsymbol{\Pi}^0_3$, whereas a
 $\boldsymbol{\Sigma}^0_3$-complete set is not $\boldsymbol{\Pi}^0_3$
 ({prf:ref}`thm-wadge-complete`). The exclusion of the class $D(\boldsymbol{\Pi}^0_2)$, on the other
-hand, holds for all ideals ({prf:ref}`thm-ideal-fsigma-gdelta`)
-(Remark 5.21 of {cite}`LupiniCriticalIdeals2026`).
+hand, holds for all ideals ({prf:ref}`thm-ideal-fsigma-gdelta`).
 
 When no proper $\boldsymbol{\Sigma}^0_2$ ideal contains the critical ideal, the families
 $\mathcal{K}_\varepsilon$ also decide the P-property.
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$ ideal
 :label: prop-no-extension-compact-width
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -1038,8 +1007,7 @@ $\boldsymbol{\Sigma}^0_2$ ideal contains $\mathcal{C}$. The following are equiva
 3. $\mathcal{C}$ is $\boldsymbol{\Pi}^0_3$.
 
 Consequently $\mathcal{C}$ is either a $\boldsymbol{\Pi}^0_3$-complete P-ideal or a
-$\boldsymbol{\Sigma}^0_4$-complete ideal that is not a P-ideal
-(Proposition 5.20 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_4$-complete ideal that is not a P-ideal.
 :::
 
 :::{prf:proof}
@@ -1066,7 +1034,7 @@ $\boldsymbol{\Sigma}^0_4$-complete.
 The finite-cell dichotomy passes to the restriction of a critical ideal to a positive set, which is
 the error ideal of the partial sums taken along that set.
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Restrictions to positive sets
 :label: prop-hereditary-gap
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$, with
@@ -1074,7 +1042,7 @@ critical ideal $\mathcal{C}$, and let $H\subseteq\mathbb{N}$ with $H\notin\mathc
 $\mathcal{C}\upharpoonright H$ on $H$ is $\boldsymbol{\Sigma}^0_2$ in $\mathcal{P}(H)$ if and only if
 it is a P$^+$-ideal; otherwise it has a finite-cell $\mathrm{Fin}^{\omega}$-scheme, whose cells are
 subsets of $H$. In particular $\mathcal{C}\upharpoonright H$ is $\boldsymbol{\Sigma}^0_3$ if and only
-if it is $\boldsymbol{\Sigma}^0_2$ (Proposition 5.26 of {cite}`LupiniCriticalIdeals2026`).
+if it is $\boldsymbol{\Sigma}^0_2$.
 :::
 
 :::{prf:proof}
@@ -1085,7 +1053,7 @@ $\mathcal{P}(\mathbb{N})$ onto $\mathcal{P}(H)$. Put $P_j=S_{h_j}$ and $T_j=I-P_
 it is eventually the identity on the dense subspace $\operatorname{span}\{a_n\}$. Its error sets
 are $D_T(x,\varepsilon)=\theta^{-1}(D(x,\varepsilon)\cap H)$. A set $B\subseteq H$ belongs to
 $\mathcal{C}$ if and only if $B\subseteq F\cup D(x_1,\varepsilon_1)\cup\dots\cup D(x_k,\varepsilon_k)$
-for a finite set $F$, vectors $x_i$ and numbers $\varepsilon_i>0$, and then
+for a finite set $F$, vectors $x_i$, and numbers $\varepsilon_i>0$, and then
 $B\subseteq(F\cap H)\cup\bigcup_i(D(x_i,\varepsilon_i)\cap H)$; so
 $\mathcal{E}(T)=\Theta^{-1}(\mathcal{C}\upharpoonright H)$, which is proper since $H\notin\mathcal{C}$.
 
@@ -1114,7 +1082,7 @@ coefficient sequences of the vectors of a Banach space with an ideal Schauder ba
 of $\mathbb{F}^{\mathbb{N}}$. Both can be Polish subgroups ({prf:ref}`def-cc-polish-subgroup`);
 their complexities are taken in the ambient groups.
 
-:::{prf:corollary} Lupini; Kwela–Swaczyna
+:::{prf:corollary} Critical ideals that are Polish subgroups
 :label: cor-polishable-critical-spectrum
 
 Let $\widehat{a}$ be an ideal Schauder basis of a Banach space whose critical ideal $\mathcal{C}$ is a
@@ -1132,8 +1100,7 @@ $$
 
 where $\mathcal{Z}$ is the density-zero ideal on $\{0,1,2,\dots\}$
 ({prf:ref}`def-density-zero-ideal`), a Polish subgroup with complexity class
-$\boldsymbol{\Pi}^0_3$ (Corollary 5.27 of {cite}`LupiniCriticalIdeals2026`;
-Corollary 7.2 and proof of Theorem 7.1 of {cite}`KwelaSwaczyna2025`).
+$\boldsymbol{\Pi}^0_3$.
 :::
 
 :::{prf:proof}
@@ -1160,15 +1127,15 @@ $\varnothing$, and it is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`def-fin-ideals`), 
 ({prf:ref}`prop-analytic-closure`);
 so it is a Polish subgroup by {prf:ref}`thm-solecki-analytic-p-ideals`.
 
-By Corollary 7.2 of {cite}`KwelaSwaczyna2025` there are a real Banach space $X$, vectors $b_k\in X$ and
+The second example rests on a construction that is not carried out here. It gives a real Banach space $X$, vectors $b_k\in X$, and
 continuous linear functionals $b_k^*$ on $X$, for $k\in\{0,1,2,\dots\}$, with $b_k^*(b_l)=\delta_{kl}$,
-such that the ideal $\mathcal{CR}(X,\widehat{b})$ of Section 2.2 of {cite}`KwelaSwaczyna2025` equals
-$\mathcal{Z}$. In proof of Theorem 7.1 of {cite}`KwelaSwaczyna2025` the unit vectors $e_k$ form a
+such that the critical ideal $\mathcal{CR}(X,\widehat{b})$ on $\{0,1,2,\dots\}$ equals
+$\mathcal{Z}$. In this construction the unit vectors $e_k$ form a
 Schauder basis of $X$, and $b_k^*=e_k^*/p_k-e_{k+1}^*/p_{k+1}$ for nonzero numbers $p_k$; so the
 functionals $b_k^*$ are continuous, as the coordinate functionals $e_k^*$ of a Schauder basis are
 ({prf:ref}`def-schauder-basis`), and they are biorthogonal to the $b_k$ by the same
-construction. By Section 2.2 of {cite}`KwelaSwaczyna2025`, an ideal on
-$\{0,1,2,\dots\}$, which there contains the finite sets and may be the whole power set, contains
+construction. The ideal $\mathcal{CR}(X,\widehat{b})$ is determined as follows: an ideal on
+$\{0,1,2,\dots\}$, which here contains the finite sets and may be the whole power set, contains
 $\mathcal{CR}(X,\widehat{b})$ if and only if every set
 $\{k:\|x-\sum_{l\leq k}b_l^*(x)b_l\|\geq\varepsilon\}$ belongs to it; applied to
 $\mathcal{CR}(X,\widehat{b})$ itself and to the ideal generated by the finite sets and these sets,
@@ -1187,23 +1154,22 @@ paragraph.
 Membership in a coefficient subgroup is convergence of the partial sums of a formal expansion along an
 ideal, and a $\boldsymbol{\Sigma}^0_2$ ideal makes such convergence a $\boldsymbol{\Pi}^0_3$ condition.
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Convergence along a $\boldsymbol{\Sigma}^0_2$ ideal
 :label: lem-fsigma-convergence-test
 
 Let $\mathcal{J}$ be a proper $\boldsymbol{\Sigma}^0_2$ ideal on $\mathbb{N}$ and $(Y,d)$ a complete
 separable metric space. The set of sequences in $Y$ that $\mathcal{J}$-converge to some point of $Y$
-is $\boldsymbol{\Pi}^0_3$ in $Y^{\mathbb{N}}$, with the product topology
-(Lemma 5.28 of {cite}`LupiniCriticalIdeals2026`).
+is $\boldsymbol{\Pi}^0_3$ in $Y^{\mathbb{N}}$, with the product topology.
 :::
 
 :::{prf:proof}
 Write $\mathcal{J}=\bigcup_lF_l$ with closed sets $F_l\subseteq\mathcal{P}(\mathbb{N})$, and let $K_l$
 be the family of subsets of members of $F_l$; then $K_l\subseteq\mathcal{J}$, $K_l$ is closed under
-subsets and $\mathcal{J}=\bigcup_lK_l$. Each $K_l$ is closed: if $A_k\to A$ with $A_k\subseteq B_k\in F_l$,
+subsets, and $\mathcal{J}=\bigcup_lK_l$. Each $K_l$ is closed: if $A_k\to A$ with $A_k\subseteq B_k\in F_l$,
 by compactness of $\mathcal{P}(\mathbb{N})$ some subsequence of $(B_k)$ converges to some $B\in F_l$,
 and every $n\in A$ lies in $A_k$, hence in $B_k$, for all large $k$, so $n\in B$ and $A\subseteq B$.
 
-For $j\in\mathbb{N}$, $\varepsilon>0$ and $l$, the set $V=\{z\in Y^{\mathbb{N}}:\{n:d(z_n,z_j)>\varepsilon\}\in K_l\}$
+For $j\in\mathbb{N}$, $\varepsilon>0$, and $l$, the set $V=\{z\in Y^{\mathbb{N}}:\{n:d(z_n,z_j)>\varepsilon\}\in K_l\}$
 is closed. Indeed, let $z\notin V$. The set $B=\{n:d(z_n,z_j)>\varepsilon\}$ is the limit of the sets
 $B\cap[1,N]$, and the complement of $K_l$ is open, so some finite $E\subseteq B$ is not in $K_l$. The
 set of $z'$ with $d(z'_n,z'_j)>\varepsilon$ for every $n\in E$ is open, contains $z$, and is disjoint
@@ -1226,7 +1192,7 @@ $\bigcap_k\bigcup_jW_{j,2^{-k}}$, which is $\boldsymbol{\Pi}^0_3$
 ({prf:ref}`prop-hierarchy-closure` and {prf:ref}`prop-hierarchy-inclusions`).
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Complexity of coefficient subgroups
 :label: prop-coefficient-spectrum
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a real Banach space $X$, with
@@ -1239,15 +1205,12 @@ H=\{(a_n^*(x))_{n\geq1}:x\in X\}
 $$
 
 is a Polish subgroup of the additive group $\mathbb{R}^{\mathbb{N}}$, with the product topology, and
-its complexity class is one of $\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$ and
+its complexity class is one of $\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$, and
 $\boldsymbol{\Pi}^0_3$. All three occur for Schauder bases: for the unit vector bases of $\ell^1$, of
 the space $bv_0$ of sequences $t\in\mathbb{R}^{\mathbb{N}}$ with $t_n\to0$ and
 $\|t\|_{\mathrm{var}}=\sum_n|t_n-t_{n+1}|<\infty$, normed by $\|\cdot\|_{\mathrm{var}}$, and of $c_0$,
-the coefficient subgroups are $\ell^1$, $bv_0$ and $c_0$, with complexity classes
-$\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$ and $\boldsymbol{\Pi}^0_3$
-(Proposition 5.29 of {cite}`LupiniCriticalIdeals2026`). Compare
-Amended Theorem 1.1 of {cite}`LupiniCorrigendum2026`, which lists the complexity classes of the nonopen
-Polish subgroups of Polish groups, and, for $bv_0$, Example 3 of {cite}`LupiniCorrigendum2026`.
+the coefficient subgroups are $\ell^1$, $bv_0$, and $c_0$, with complexity classes
+$\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$, and $\boldsymbol{\Pi}^0_3$.
 :::
 
 :::{prf:proof}
@@ -1300,7 +1263,7 @@ $\boldsymbol{\Sigma}^0_3$ ({prf:ref}`thm-wadge-complete`), so $c_0$ is not $\bol
 ({prf:ref}`prop-hierarchy-closure`), and its complexity class is $\boldsymbol{\Pi}^0_3$.
 
 For $bv_0$, the map sending $s\in\ell^1$ to $t$ with $t_n=\sum_{k\geq n}s_k$ is linear, has
-$t_n-t_{n+1}=s_n$, $t_n\to0$ and $\|t\|_{\mathrm{var}}=\|s\|_1$, and is onto $bv_0$, since for
+$t_n-t_{n+1}=s_n$, $t_n\to0$, and $\|t\|_{\mathrm{var}}=\|s\|_1$, and is onto $bv_0$, since for
 $t\in bv_0$ the sequence $s_n=t_n-t_{n+1}$ is in $\ell^1$ and $t_n=\sum_{k\geq n}s_k$ by telescoping, as
 $t_n\to0$. So $bv_0$, with $\|\cdot\|_{\mathrm{var}}$, is a Banach space isometric to $\ell^1$. The
 functionals $e_n^*(t)=t_n$ satisfy $|t_n|\leq\sum_{k\geq n}|t_k-t_{k+1}|\leq\|t\|_{\mathrm{var}}$, and
@@ -1326,3 +1289,57 @@ tends to $c\neq0$. So the complexity class of $bv_0$ is $D(\boldsymbol{\Pi}^0_2)
 In these three examples the critical ideal is $\mathrm{Fin}$. So a coefficient subgroup can have
 complexity class $D(\boldsymbol{\Pi}^0_2)$, which no critical ideal has
 ({prf:ref}`cor-critical-not-difference-class`).
+
+% history
+
+Bases with respect to a filter grew out of statistical convergence, the convergence along the
+sets of density one. In 2000 Connor, Ganichev, and Kadets described a sequence in $\ell^2$ whose
+expansions converge statistically although it is not a Schauder basis (Example 1 of
+{cite}`ConnorGanichevKadets2000`), and in 2001 Ganichev and Kadets defined bases with respect to
+an arbitrary filter {cite:p}`GanichevKadets2001`. Kadets asked whether the coordinate
+functionals of such a basis are always continuous. Kania and Swaczyna proved in 2021 that they
+are when the filter is projective, assuming that there is a supercompact cardinal
+{cite:p}`KaniaSwaczyna2021`. Two years later de Rancourt, Kania, and Swaczyna removed this
+assumption for analytic filters (Theorem A of {cite}`DeRancourtKaniaSwaczyna2023`). They also
+showed that a basis with continuous coordinates with respect to any filter is a basis with
+respect to an analytic one (Theorem B of {cite}`DeRancourtKaniaSwaczyna2023`), and asked whether
+that filter can be Borel, and of what least complexity (Question 2 of
+{cite}`DeRancourtKaniaSwaczyna2023`). The existence of a filter basis with a discontinuous
+coordinate is their Question 1.
+
+Kwela and Swaczyna isolated the critical ideal from the proof of that theorem (Section 2.2 of
+{cite}`KwelaSwaczyna2025`). Their paper of 2025 gives many examples in classical spaces, among
+them a critical ideal that is not $\boldsymbol{\Sigma}^0_2$ (Proposition 6.1 of
+{cite}`KwelaSwaczyna2025`), and realises every non-pathological analytic P-ideal as a critical
+ideal (Theorem 7.1 of {cite}`KwelaSwaczyna2025`). The case of the density-zero ideal is
+Corollary 7.2 of {cite}`KwelaSwaczyna2025`, which is used in
+{prf:ref}`cor-polishable-critical-spectrum`. Avilés, Rosendal, Taylor, and Tradacete treated
+filter bases of real spaces: the smallest compatible filter is described in Lemma 3.1 of
+{cite}`AvilesRosendalTaylorTradacete2026`.
+
+The results on Borel complexity on this page are due to Lupini and come from a preprint of
+2026, posted on Zenodo, which has not been refereed {cite:p}`LupiniCriticalIdeals2026`. The
+preprint proves the dichotomies and the trichotomy for critical ideals, with remarks on what the
+arguments use Remarks 5.19 and 5.21 of {cite}`LupiniCriticalIdeals2026`; the form for nested
+sequences of finite-rank projections is that of the proof of Proposition 5.26 of
+{cite}`LupiniCriticalIdeals2026`. It obtains the bidual vectors of
+{prf:ref}`lem-singular-vectors` and {prf:ref}`lem-random-sign-local-width` by random signs
+(Lemmas 5.7 and 5.17 of {cite}`LupiniCriticalIdeals2026`), where the text uses Baire category
+({prf:ref}`lem-sign-changes`). {prf:ref}`cor-question-11-5` concerns a question of Kwela and
+Swaczyna, whether one Borel class contains a compatible ideal for every ideal Schauder basis
+(Question 11.5 of {cite}`KwelaSwaczyna2025`): the answer is positive if and only if coordinates
+are always continuous (Question 11.6 of {cite}`KwelaSwaczyna2025`), that is, if and only if
+(Question 1 of {cite}`DeRancourtKaniaSwaczyna2023`) has a negative answer.
+
+Two theorems on ideals are used throughout. Mazur represented the $\boldsymbol{\Sigma}^0_2$
+ideals by lower semicontinuous submeasures in 1991 (Lemma 1.2 of {cite}`Mazur1991`), and Solecki
+characterised the analytic P-ideals, which are the ideals that are Polish subgroups, in 1996
+(Theorem 3.1 of {cite}`Solecki1996`). For {prf:ref}`prop-coefficient-spectrum` compare Lupini's
+list of the complexity classes of the nonopen Polish subgroups of Polish groups (Amended Theorem
+1.1 of {cite}`LupiniCorrigendum2026`), where $bv_0$ is also an example (Example 3 of
+{cite}`LupiniCorrigendum2026`).
+
+The definition of an ideal Schauder basis, with unique coefficients, is that of de Rancourt,
+Kania, and Swaczyna, who speak of filters. In the paper of Kwela and Swaczyna the functionals are
+part of the data and the basis is defined by the convergence of the partial sums alone; ideals
+there live on $\{0,1,2,\dots\}$ and may be the whole power set.

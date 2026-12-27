@@ -1,0 +1,237 @@
+\section{Young diagrams}\label{sec:young-diagrams}
+
+A Young diagram is an arrangement of finitely many cells in rows, in which all rows start in the same column and no row is longer than the
+row above it. The lengths of the rows form a partition of the number of the cells, and every partition is obtained in this way from
+exactly one diagram. So statements on partitions can be proved by operations on diagrams. The main example is the reflection of a diagram,
+which exchanges rows and columns.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:young-diagram}: Young diagrams.
+\item Proposition~\ref{prop:young-lattice}: the lattice of the Young diagrams.
+\item Definition~\ref{def:young-transpose}: the transpose of a Young diagram.
+\item Proposition~\ref{prop:young-transpose}: transposition is an automorphism of the lattice.
+\item Definition~\ref{def:row-lengths}: the lengths of the rows and columns.
+\item Proposition~\ref{prop:row-lengths}: their basic properties.
+\item Theorem~\ref{thm:young-diagrams-sequences}: Young diagrams and weakly decreasing sequences.
+\item Corollary~\ref{cor:young-diagrams-partitions}: Young diagrams and partitions of integers.
+\item Definition~\ref{def:conjugate-partition}: the conjugate of a partition.
+\item Proposition~\ref{prop:conjugate-partition}: the parts of the conjugate partition.
+\item Corollary~\ref{cor:partitions-at-most-k-parts}: partitions into at most $k$ parts.
+\item Theorem~\ref{thm:self-conjugate-partitions}: self-conjugate partitions and distinct odd parts.
+\item Example~\ref{ex:young-diagrams}: some diagrams.
+\end{itemize}
+
+The set $\mathbb{N}$ contains $0$. We draw the pair $(i,j)\in\mathbb{N}\times\mathbb{N}$ as a cell in row $i$ and column $j$. The rows are
+numbered from top to bottom and the columns from left to right, and both numbers start with $0$.
+
+\begin{definition}[Young diagram]\label{def:young-diagram}
+\origin{\cite[Section~1.7]{Stanley2012}; \cite[Section~I.1]{Macdonald1995}}
+A \emph{Young diagram} is a finite subset $\mu$ of $\mathbb{N}\times\mathbb{N}$ with the following property: if $(i,j)\in\mu$, $i'\leq i$,
+and $j'\leq j$, then $(i',j')\in\mu$. The elements of $\mu$ are its \emph{cells}, and their number $|\mu|$ is the \emph{size} of $\mu$.
+The Young diagrams are ordered by inclusion.
+\end{definition}
+
+So with every cell a Young diagram contains all cells above it and to the left of it. A Young diagram is also called a \emph{Ferrers
+diagram}, in particular if dots are drawn instead of cells.
+
+\begin{proposition}[Lattice of Young diagrams]\label{prop:young-lattice}
+\uses{def:young-diagram, def:lattice}
+\origin{\cite[Example~3.4.4]{Stanley2012}}
+If $\mu$ and $\nu$ are Young diagrams, then $\mu\cup\nu$ and $\mu\cap\nu$ are Young diagrams. The set of all Young diagrams is a
+distributive lattice with the join $\mu\cup\nu$ and the meet $\mu\cap\nu$. Its least element is the empty diagram, and it has no greatest
+element.
+\end{proposition}
+
+\begin{proof}
+Let $(i,j)$ be a cell of $\mu\cup\nu$. It belongs to one of the two diagrams, and then this diagram contains all cells $(i',j')$ with
+$i'\leq i$ and $j'\leq j$. The same argument with both diagrams applies to $\mu\cap\nu$. Since the order is the inclusion, the union is
+the least upper bound and the intersection is the greatest lower bound. The distributive law holds for unions and intersections of sets.
+The empty set is a Young diagram. For every Young diagram $\mu$ there is a larger one, for example the union of $\mu$ and the set of the
+cells $(0,j)$ with $j\leq|\mu|$, which has $|\mu|+1$ elements.
+\end{proof}
+
+This lattice is called \emph{Young's lattice}.
+
+\begin{definition}[Transpose]\label{def:young-transpose}
+\uses{def:young-diagram}
+\origin{\cite[Section~1.8]{Stanley2012}; \cite[Section~I.1]{Macdonald1995}}
+The \emph{transpose} of a Young diagram $\mu$ is the Young diagram $\mu'=\{(j,i):(i,j)\in\mu\}$.
+\end{definition}
+
+The diagram $\mu'$ is the reflection of $\mu$ in the main diagonal, which consists of the cells $(i,i)$.
+
+\begin{proposition}[Transposition]\label{prop:young-transpose}
+\uses{def:young-transpose, prop:young-lattice}
+Let $\mu$ and $\nu$ be Young diagrams.
+\begin{enumerate}
+\item We have $(\mu')'=\mu$ and $|\mu'|=|\mu|$.
+\item We have $\mu\subseteq\nu$ if and only if $\mu'\subseteq\nu'$.
+\end{enumerate}
+So the map $\mu\mapsto\mu'$ is an automorphism of the lattice of the Young diagrams, and it is its own inverse.
+\end{proposition}
+
+\begin{proof}
+The map $(i,j)\mapsto(j,i)$ is a bijection from $\mathbb{N}\times\mathbb{N}$ to itself, and it is its own inverse. It maps $\mu$ to
+$\mu'$. This gives (1) and (2). A bijection between two lattices is an isomorphism if it preserves the order in both directions.
+\end{proof}
+
+\begin{definition}[Lengths of rows and columns]\label{def:row-lengths}
+\uses{def:young-diagram}
+Let $\mu$ be a Young diagram. For $i\in\mathbb{N}$ let $\mu_i$ be the number of the cells of $\mu$ in row $i$. It is the \emph{length} of
+the row $i$. The length of the column $j$ is the number of the cells of $\mu$ in column $j$.
+\end{definition}
+
+\begin{proposition}[Properties of the lengths]\label{prop:row-lengths}
+\uses{def:row-lengths, def:young-transpose}
+Let $\mu$ be a Young diagram, and let $i,j\in\mathbb{N}$.
+\begin{enumerate}
+\item We have $(i,j)\in\mu$ if and only if $j<\mu_i$. So the cells in row $i$ are $(i,0),(i,1),\dots,(i,\mu_i-1)$.
+\item The length of the column $j$ of $\mu$ is the length $\mu'_j$ of the row $j$ of the transpose, and $(i,j)\in\mu$ if and only if
+  $i<\mu'_j$.
+\item We have $\mu_0\geq\mu_1\geq\mu_2\geq\cdots$ and $\mu'_0\geq\mu'_1\geq\mu'_2\geq\cdots$.
+\item We have $|\mu|=\sum_{i}\mu_i=\sum_j\mu'_j$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) If $(i,j)\in\mu$, then $(i,j')\in\mu$ for all $j'\leq j$. So the set $\{j:(i,j)\in\mu\}$ is finite and contains with every element all
+smaller elements. Since it has $\mu_i$ elements, it is $\{0,\dots,\mu_i-1\}$.
+
+(2) The cells of $\mu$ in column $j$ correspond to the cells of $\mu'$ in row $j$. The second part is (1) for the transpose.
+
+(3) Let $i\leq i'$. If $j<\mu_{i'}$, then $(i',j)\in\mu$ by (1). Hence $(i,j)\in\mu$, and $j<\mu_i$. So $\mu_{i'}\leq\mu_i$. The second
+part is the first part for the transpose.
+
+(4) Every cell belongs to exactly one row and to exactly one column.
+\end{proof}
+
+By (3) and (4), only finitely many of the numbers $\mu_i$ are positive, and they are the numbers $\mu_i$ with $i<\mu'_0$.
+
+\begin{theorem}[Diagrams and sequences]\label{thm:young-diagrams-sequences}
+\uses{def:row-lengths}
+The map that sends a Young diagram $\mu$ to the sequence $(\mu_0,\mu_1,\dots,\mu_{\ell-1})$ of its positive row lengths is a bijection
+from the set of the Young diagrams to the set of the finite weakly decreasing sequences of positive integers. The number $\ell$ of the
+terms is the length $\mu'_0$ of the column $0$, and the sum of the terms is $|\mu|$. If the sequence $w=(w_0,\dots,w_{\ell-1})$ is given,
+then
+\[
+\mu=\{(i,j):0\leq i<\ell,\ 0\leq j<w_i\}
+\]
+is the only Young diagram that is mapped to $w$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:row-lengths}
+By Proposition~\ref{prop:row-lengths} the sequence of the row lengths is weakly decreasing with the sum $|\mu|$, and $\mu_i>0$ holds if
+and only if $(i,0)\in\mu$, which means that $i<\mu'_0$. The same proposition shows that $\mu$ is determined by its row lengths.
+Conversely, let $w$ be a weakly decreasing sequence of positive integers, and let $\mu$ be the set in the theorem. It is finite. If
+$(i,j)\in\mu$, $i'\leq i$, and $j'\leq j$, then $j'\leq j<w_i\leq w_{i'}$, and so $(i',j')\in\mu$. Hence $\mu$ is a Young diagram, and its
+row lengths are $w_0,\dots,w_{\ell-1}$, followed by zeros.
+\end{proof}
+
+\begin{corollary}[Diagrams and partitions]\label{cor:young-diagrams-partitions}
+\uses{def:row-lengths, def:integer-partition}
+\origin{\cite[Section~1.7]{Stanley2012}}
+Let $n\geq0$. The map that sends a Young diagram to the multiset of its positive row lengths is a bijection from the set of the Young
+diagrams of size $n$ to the set of the partitions of $n$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:young-diagrams-sequences}
+A finite multiset of positive integers can be written in exactly one way as a weakly decreasing sequence. So this follows from
+Theorem~\ref{thm:young-diagrams-sequences}.
+\end{proof}
+
+The diagram that corresponds to a partition $\lambda$ is called the Young diagram of $\lambda$. The parts of $\lambda$ in decreasing order
+are the lengths of its rows, and they are denoted by $\lambda_0\geq\lambda_1\geq\cdots$. We set $\lambda_i=0$ if $i$ is at least the
+number of the parts.
+
+\begin{definition}[Conjugate partition]\label{def:conjugate-partition}
+\uses{cor:young-diagrams-partitions, def:young-transpose}
+\origin{\cite[Section~1.8]{Stanley2012}; \cite[Section~I.1]{Macdonald1995}}
+The \emph{conjugate} of a partition $\lambda$ of $n$ is the partition $\lambda'$ of $n$ whose Young diagram is the transpose of the Young
+diagram of $\lambda$. The partition $\lambda$ is \emph{self-conjugate} if $\lambda'=\lambda$.
+\end{definition}
+
+\begin{proposition}[Parts of the conjugate]\label{prop:conjugate-partition}
+\uses{def:conjugate-partition}
+\origin{\cite[Section~I.1, Equation~(1.3)]{Macdonald1995}}
+Let $\lambda$ be a partition. Then $(\lambda')'=\lambda$. For every $j\geq0$ the number $\lambda'_j$ is the number of the parts of
+$\lambda$ that are greater than $j$. In particular, the number of the parts of $\lambda$ is the largest part of $\lambda'$ if $\lambda$ is
+not empty.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:young-transpose, prop:row-lengths}
+The first statement is Proposition~\ref{prop:young-transpose}. By Proposition~\ref{prop:row-lengths} the number $\lambda'_j$ is the number
+of the cells in the column $j$ of the diagram of $\lambda$. There is a cell $(i,j)$ in this column if and only if $j<\lambda_i$. For $j=0$
+we get the number of all parts of $\lambda$, and $\lambda'_0$ is the largest part of $\lambda'$.
+\end{proof}
+
+\begin{corollary}[Partitions into at most $k$ parts]\label{cor:partitions-at-most-k-parts}
+\uses{def:integer-partition}
+\origin{\cite[Section~1.8]{Stanley2012}}
+Let $n$ and $k$ be nonnegative integers. There are as many partitions of $n$ into at most $k$ parts as partitions of $n$ in which every
+part is at most $k$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:conjugate-partition}
+By Proposition~\ref{prop:conjugate-partition} the map $\lambda\mapsto\lambda'$ is a bijection from the first set to the second set. Its
+inverse is $\lambda\mapsto\lambda'$ too.
+\end{proof}
+
+\begin{theorem}[Self-conjugate partitions]\label{thm:self-conjugate-partitions}
+\uses{def:conjugate-partition}
+\origin{\cite[Proposition~1.8.4]{Stanley2012}}
+Let $n\geq0$. There are as many self-conjugate partitions of $n$ as partitions of $n$ into different odd parts.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:young-diagrams-partitions, prop:row-lengths}
+By Corollary~\ref{cor:young-diagrams-partitions} we can count the Young diagrams $\mu$ of size $n$ with $\mu'=\mu$. Let $\mu$ be such a
+diagram, and let $d$ be the number of its cells on the main diagonal. These are the cells $(i,i)$ with $i<d$. For $i<d$ let $H_i$ be the
+set of the cells $(a,b)\in\mu$ with $\min(a,b)=i$. If $(a,b)\in\mu$, then $(m,m)\in\mu$ for $m=\min(a,b)$. So $\mu$ is the disjoint union
+of the sets $H_0,\dots,H_{d-1}$. Let $h_i=\mu_i-i$. The set $H_i$ consists of the $h_i$ cells $(i,b)$ with $i\leq b<\mu_i$ and of their
+reflections $(b,i)$, and the cell $(i,i)$ is its own reflection. So $|H_i|=2h_i-1$. We have $h_i\geq1$ since $(i,i)\in\mu$, and
+$h_{i+1}<h_i$ since $\mu_{i+1}\leq\mu_i$. Hence the numbers $2h_i-1$ are the parts of a partition of $n$ into different odd parts. It
+determines $d$ and the numbers $h_i$, and hence $\mu$.
+
+Conversely, let a partition of $n$ into different odd parts be given. We write its parts as $2h_0-1>2h_1-1>\dots>2h_{d-1}-1$ with integers
+$h_0>h_1>\dots>h_{d-1}\geq1$. Let $U$ be the set of the pairs $(i,b)$ with $0\leq i<d$ and $i\leq b<i+h_i$, let $U'=\{(b,i):(i,b)\in U\}$,
+and let $\mu=U\cup U'$. We have to show that $\mu$ is a Young diagram. Since $h_i\geq h_{i+1}+1$, the numbers $i+h_i$ are weakly
+decreasing. Let $(i,b)\in U$, $i'\leq i$, and $b'\leq b$. If $i'\leq b'$, then $b'\leq b<i+h_i\leq i'+h_{i'}$, and so $(i',b')\in U$. If
+$b'<i'$, then $b'<i'\leq i\leq b<i+h_i\leq b'+h_{b'}$, and so $(b',i')\in U$ and $(i',b')\in U'$. By reflection the same holds for the
+elements of $U'$. So $\mu$ is a Young diagram with $\mu'=\mu$. Its row $i$ with $i<d$ contains $(i,b)$ with $b\geq i$ if and only if
+$b<i+h_i$, and so $\mu_i-i=h_i$. Its diagonal has the $d$ cells $(i,i)$ with $i<d$. Hence $\mu$ is mapped to the given partition by the
+first construction.
+\end{proof}
+
+\begin{example}[Some diagrams]\label{ex:young-diagrams}
+\uses{def:young-diagram, def:conjugate-partition, thm:self-conjugate-partitions}
+\begin{enumerate}
+\item The Young diagrams of the partition $4+3+1$ of $8$ and of its conjugate $3+2+2+1$ are
+  \[
+  \begin{array}{cccc}\square&\square&\square&\square\\\square&\square&\square&\\\square&&&\end{array}
+  \qquad\text{and}\qquad
+  \begin{array}{ccc}\square&\square&\square\\\square&\square&\\\square&\square&\\\square&&\end{array}.
+  \]
+\item The self-conjugate partitions of $8$ are $4+2+1+1$ and $3+3+2$. By the proof of Theorem~\ref{thm:self-conjugate-partitions} they
+  correspond to the partitions $7+1$ and $5+3$ into different odd parts.
+\item There are three Young diagrams of size $3$. They belong to the partitions $3$, $2+1$, and $1+1+1$. The union of the first and the
+  last one is the diagram of $3+1+1$, and their intersection is the diagram with one cell.
+\end{enumerate}
+\end{example}
+
+\history
+
+The idea to represent a partition by its diagram goes back to Ferrers and Sylvester \cite[Section~I.1, Notes and
+references]{Macdonald1995}. The diagrams are named after Alfred Young, who introduced tableaux, which are fillings of diagrams with
+numbers. Some authors draw the first row at the bottom, as in coordinate geometry. The proof of
+Theorem~\ref{thm:self-conjugate-partitions} with the hooks $H_i$ is in the book of Stanley \cite[Proposition~1.8.4]{Stanley2012}.
+
+% formalisation-note
+
+Young diagrams, their lattice, transposition, the lengths of the rows and columns, and Theorem~\ref{thm:young-diagrams-sequences} are
+formalised in Mathlib by Jake Levinson in the file \texttt{Mathlib/Combinatorics/Young/YoungDiagram.lean}. The relation to partitions and
+the conjugate of a partition are due to Kevin Gomez, in the file \texttt{Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean}.

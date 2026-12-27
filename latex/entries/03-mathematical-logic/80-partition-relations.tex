@@ -1,0 +1,436 @@
+\section{Partition relations and the Erdős--Rado theorem}\label{sec:partition-relations}
+
+A partition relation says that however the $n$-element subsets of a large set are coloured with few
+colours, there is a large subset all of whose $n$-element subsets have the same colour. Such a subset
+is called homogeneous. The relation $\kappa\to(\lambda)^n_\mu$ expresses this for a set of
+cardinality $\kappa$, a homogeneous subset of cardinality $\lambda$, and at most $\mu$ colours.
+
+For $n=1$ partition relations are forms of the pigeonhole principle
+(Proposition~\ref{prop:partition-relation-pigeonhole}). Ramsey's theorem
+(Theorem~\ref{thm:ramsey-infinite}) says that $\aleph_0\to(\aleph_0)^n_k$ for all positive integers
+$n$ and $k$. For an uncountable cardinal in place of $\aleph_0$ the analogous relation can fail: no
+relation $2^\kappa\to(\kappa^+)^2_2$ holds for an infinite cardinal $\kappa$
+(Proposition~\ref{prop:partition-relation-power-fails}). The Erdős--Rado theorem
+(Theorem~\ref{thm:erdos-rado}) says that one cardinal more is enough: $(2^\kappa)^+\to(\kappa^+)^2_\kappa$.
+It gives similar relations for all $n$, with iterated powers of two.
+
+This page contains:
+\begin{itemize}
+\item Section~\ref{sec:homogeneous-sets}: homogeneous sets, partition relations, and their simplest properties;
+\item Section~\ref{sec:ramsey-infinite}: Ramsey's theorem for infinite sets;
+\item Section~\ref{sec:end-homogeneous-sets}: sets on which the colour does not depend on the greatest element;
+\item Section~\ref{sec:erdos-rado}: the Erdős--Rado theorem, also for beth numbers;
+\item Section~\ref{sec:partition-relations-fail}: colourings without large homogeneous sets.
+\end{itemize}
+
+\subsection{Homogeneous sets}\label{sec:homogeneous-sets}
+
+For a set $X$ and $n\in\mathbb{N}$ let $[X]^n$ be the set of the subsets of $X$ with exactly $n$
+elements. A \emph{colouring} of $[X]^n$ is a function $c\colon[X]^n\to C$, where $C$ is a set, whose
+elements are called \emph{colours}.
+
+\begin{definition}[Homogeneous set]\label{def:homogeneous-set}
+\source{\cite[Definition~III.8.9]{Kunen2011}}
+Let $X$ and $C$ be sets, $n\in\mathbb{N}$, and $c\colon[X]^n\to C$. A set $H\subseteq X$ is
+\emph{homogeneous} for $c$ if $c(s)=c(t)$ for all $s,t\in[H]^n$.
+\end{definition}
+
+\begin{definition}[Partition relation]\label{def:partition-relation}
+\uses{def:homogeneous-set, def:cardinality}
+\source{\cite[Definition~III.8.9]{Kunen2011}}
+Let $\kappa$, $\lambda$, and $\mu$ be cardinals and $n\in\mathbb{N}$. The \emph{partition relation}
+\[
+\kappa\to(\lambda)^n_\mu
+\]
+holds if for every set $X$ with $|X|=\kappa$, every set $C$ with $|C|\leq\mu$, and every
+$c\colon[X]^n\to C$ there is a set $H\subseteq X$ with $|H|=\lambda$ that is homogeneous for $c$. If it
+does not hold, one writes $\kappa\not\to(\lambda)^n_\mu$.
+\end{definition}
+
+\begin{proposition}[Properties of partition relations]\label{prop:partition-relation-basic}
+\uses{def:homogeneous-set, def:partition-relation}
+Let $\kappa$, $\lambda$, and $\mu$ be cardinals and $n\in\mathbb{N}$.
+\begin{enumerate}
+\item Let $c$ be a colouring of $[X]^n$. Every subset of a homogeneous set for $c$ is homogeneous for
+  $c$. If $n=0$, every subset of $X$ is homogeneous for $c$.
+\item If $\kappa\to(\lambda)^n_\mu$ and $\kappa\leq\kappa'$, $\lambda'\leq\lambda$, and
+  $\mu'\leq\mu$, then $\kappa'\to(\lambda')^n_{\mu'}$.
+\item If the condition of Definition~\ref{def:partition-relation} holds for one set $X$ with
+  $|X|=\kappa$, then it holds for all of them, so $\kappa\to(\lambda)^n_\mu$.
+\item Suppose that $\kappa\to(\lambda)^n_\mu$. Let $c\colon[X]^n\to C$ with $|C|\leq\mu$, and let
+  $Y\subseteq X$ with $|Y|\geq\kappa$. There is $H\subseteq Y$ with $|H|=\lambda$ that is homogeneous
+  for $c$.
+\item If $\lambda\leq\kappa$, then $\kappa\to(\lambda)^0_\mu$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:cardinality-basic}
+(1) If $H$ is homogeneous for $c$ and $G\subseteq H$, then $[G]^n\subseteq[H]^n$. The set $[X]^0$ has
+exactly one element, the empty set.
+
+(3) Let $X_0$ be a set with $|X_0|=\kappa$ for which the condition holds, let $|X|=\kappa$, and let
+$c\colon[X]^n\to C$ with $|C|\leq\mu$. There is a bijection $g\colon X_0\to X$
+(Proposition~\ref{prop:cardinality-basic}(1)). There is $H_0\subseteq X_0$ with $|H_0|=\lambda$ that is
+homogeneous for the colouring $s\mapsto c(g(s))$ of $[X_0]^n$. The set $g(H_0)$ is homogeneous for $c$
+and has cardinality $\lambda$.
+
+(4) There is $Z\subseteq Y$ with $|Z|=\kappa$ (Proposition~\ref{prop:cardinality-basic}(4)). Apply the
+relation to the restriction of $c$ to $[Z]^n$.
+
+(2) Let $|X|=\kappa'$ and $c\colon[X]^n\to C$ with $|C|\leq\mu'$. By (4) with $Y=X$ there is a
+homogeneous set $H\subseteq X$ for $c$ with $|H|=\lambda$. It has a subset of cardinality $\lambda'$, and
+this is homogeneous by (1).
+
+(5) A set of cardinality $\kappa$ has a subset of cardinality $\lambda$, and this is homogeneous by (1).
+\end{proof}
+
+\begin{proposition}[Pigeonhole principles as partition relations]\label{prop:partition-relation-pigeonhole}
+\uses{def:partition-relation, def:cofinality, def:regular-cardinal, def:successor-cardinal}
+\source{\cite[pp.~237 and~238]{Kunen2011}}
+Let $\kappa$, $\lambda$, and $\mu$ be cardinals.
+\begin{enumerate}
+\item $\kappa\to(\lambda)^1_\mu$ if and only if for all sets $X$ and $C$ with $|X|=\kappa$ and
+  $|C|\leq\mu$ every function $f\colon X\to C$ is constant on a set $H\subseteq X$ with $|H|=\lambda$.
+\item If $\kappa$ is infinite and $\mu<\operatorname{cf}(\kappa)$, then $\kappa\to(\kappa)^1_\mu$.
+\item If $\kappa$ is regular and $\mu<\kappa$, then $\kappa\to(\kappa)^1_\mu$. In particular
+  $\kappa^+\to(\kappa^+)^1_\kappa$ for every infinite cardinal $\kappa$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:infinite-pigeonhole, thm:successor-cardinal-regular}
+(1) The functions $c\colon[X]^1\to C$ correspond to the functions $f\colon X\to C$ by
+$f(x)=c(\{x\})$, and $H\subseteq X$ is homogeneous for $c$ if and only if $f$ is constant on $H$.
+
+(2) Let $|X|=\kappa$ and $|C|\leq\mu$, and let $f\colon X\to C$. By
+Theorem~\ref{thm:infinite-pigeonhole}(1) there is $y\in C$ with $|f^{-1}(\{y\})|=\kappa$, and $f$ is
+constant on $f^{-1}(\{y\})$. Now use (1).
+
+(3) If $\kappa$ is regular, then $\operatorname{cf}(\kappa)=\kappa$, so the first assertion is a case of
+(2). The cardinal $\kappa^+$ is regular if $\kappa$ is infinite
+(Theorem~\ref{thm:successor-cardinal-regular}(1)).
+\end{proof}
+
+\subsection{Ramsey's theorem}\label{sec:ramsey-infinite}
+
+\begin{theorem}[Ramsey's theorem for infinite sets]\label{thm:ramsey-infinite}
+\uses{def:partition-relation}
+\origin{\cite[Theorem~A]{Ramsey1930}}
+\source{\cite[Theorem~9.1]{Jech2003}}
+$\aleph_0\to(\aleph_0)^n_k$ for all positive integers $n$ and $k$: if $X$ is an infinite set and the
+subsets of $X$ with $n$ elements are coloured with $k$ colours, then $X$ has an infinite subset all of
+whose subsets with $n$ elements have the same colour.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:partition-relation-basic, prop:finite-cardinals}
+We show by induction on $n\in\mathbb{N}$ that for every infinite set $X$, every finite set $C$, and every
+$c\colon[X]^n\to C$ there is an infinite set $H\subseteq X$ that is homogeneous for $c$. This gives the
+partition relation, since an infinite subset of a set of cardinality $\aleph_0$ has cardinality
+$\aleph_0$. For $n=0$ the set $X$ itself is homogeneous
+(Proposition~\ref{prop:partition-relation-basic}(1)).
+
+Suppose that the assertion holds for $n$, and let $c\colon[X]^{n+1}\to C$. We choose recursively infinite
+sets $X=X_0\supseteq X_1\supseteq\cdots$, points $x_i\in X_i\setminus X_{i+1}$, and colours $d_i\in C$
+such that
+\[
+c(\{x_i\}\cup s)=d_i\qquad\text{for every }s\in[X_{i+1}]^n.
+\]
+Let $X_i$ be given, and let $x_i\in X_i$. By the induction hypothesis, applied to the colouring
+$s\mapsto c(\{x_i\}\cup s)$ of $[X_i\setminus\{x_i\}]^n$, there is an infinite set
+$X_{i+1}\subseteq X_i\setminus\{x_i\}$ that is homogeneous for this colouring. Let $d_i$ be the colour of
+its subsets with $n$ elements.
+
+The points $x_i$ are pairwise distinct. Since $C$ is finite, there is $d\in C$ such that
+$I=\{i\in\mathbb{N}:d_i=d\}$ is infinite. Let $H=\{x_i:i\in I\}$, and let $t\in[H]^{n+1}$. If $i$ is the
+least index with $x_i\in t$, then $t\setminus\{x_i\}\subseteq X_{i+1}$, and so $c(t)=d_i=d$. Hence $H$ is
+homogeneous for $c$.
+\end{proof}
+
+\subsection{End-homogeneous sets}\label{sec:end-homogeneous-sets}
+
+In the proof of Ramsey's theorem the colour of a set does not depend on its elements other than the least
+one. For uncountable sets one works in the opposite direction, and first looks for a set on which the
+colour does not depend on the greatest element.
+
+\begin{definition}[End-homogeneous set]\label{def:end-homogeneous-set}
+\uses{def:homogeneous-set}
+Let $X$ be a linearly ordered set, $n\geq1$ an integer, and $c\colon[X]^{n+1}\to C$. A set $H\subseteq X$
+is \emph{end-homogeneous} for $c$ if
+\[
+c(s\cup\{x\})=c(s\cup\{y\})
+\]
+for all $s\in[H]^n$ and all $x,y\in H$ that are greater than every element of $s$.
+\end{definition}
+
+\begin{proposition}[Properties of end-homogeneous sets]\label{prop:end-homogeneous-basic}
+\uses{def:end-homogeneous-set, def:homogeneous-set}
+Let $X$ be a linearly ordered set, $n\geq1$ an integer, and $c\colon[X]^{n+1}\to C$.
+\begin{enumerate}
+\item Every subset of an end-homogeneous set for $c$ is end-homogeneous for $c$.
+\item Every homogeneous set for $c$ is end-homogeneous for $c$.
+\item Every subset of $X$ with at most $n+1$ elements is end-homogeneous for $c$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:end-homogeneous-set, def:homogeneous-set}
+(1) and (2) are clear from the definitions. (3) Let $H\subseteq X$ have at most $n+1$ elements, let
+$s\in[H]^n$, and let $x,y\in H$ be greater than every element of $s$. Since $H\setminus s$ has at most one
+element, $x=y$.
+\end{proof}
+
+\begin{lemma}[From end-homogeneous to homogeneous sets]\label{lem:end-homogeneous-to-homogeneous}
+\uses{def:end-homogeneous-set, def:homogeneous-set}
+Let $X$ be a linearly ordered set, $n\geq1$ an integer, $c\colon[X]^{n+1}\to C$, and $H\subseteq X$ an
+end-homogeneous set for $c$. Let $H'$ be the set of the elements of $H$ that are not the greatest element
+of $H$. There is a colouring $d\colon[H']^n\to C$ with
+\[
+c(s\cup\{x\})=d(s)
+\]
+for every $s\in[H']^n$ and every $x\in H$ that is greater than every element of $s$. Every subset of
+$H'$ that is homogeneous for $d$ is homogeneous for $c$.
+\end{lemma}
+
+\begin{proof}
+\uses{def:end-homogeneous-set, def:homogeneous-set}
+Let $s\in[H']^n$. The greatest element of $s$ is not the greatest element of $H$, so there is $x\in H$
+greater than every element of $s$. Since $H$ is end-homogeneous, the colour $c(s\cup\{x\})$ is the same for
+all such $x$, and we let $d(s)$ be this colour.
+
+Let $G\subseteq H'$ be homogeneous for $d$, and let $t,t'\in[G]^{n+1}$ have greatest elements $x$ and
+$x'$. Then $c(t)=d(t\setminus\{x\})=d(t'\setminus\{x'\})=c(t')$.
+\end{proof}
+
+\begin{theorem}[Existence of end-homogeneous sets]\label{thm:end-homogeneous-sets}
+\uses{def:end-homogeneous-set, def:well-order, def:successor-cardinal, def:cardinal-operations}
+\source{\cite[Proof of Theorem~39]{ErdosRado1956}}
+Let $\lambda$ be an infinite cardinal, $X$ a well-ordered set with $|X|>2^\lambda$, $C$ a set with
+$|C|\leq\lambda$, $n\geq1$ an integer, and $c\colon[X]^{n+1}\to C$. There is a set $H\subseteq X$ with
+$|H|=\lambda^+$ that is end-homogeneous for $c$. For $n=1$ this says that the colour of $\{x,y\}$, for
+$x<y$ in $H$, depends only on $x$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:transfinite-induction, thm:order-type, prop:end-homogeneous-basic, prop:cardinality-basic,
+  thm:finite-sequences-cardinality, prop:cardinality-set-operations, prop:cardinal-operations-laws,
+  prop:infinite-cardinal-powers, thm:cantor-cardinality, thm:cardinal-absorption}
+For $Y\subseteq X$ and $x\in X$ let $Y_{<x}=\{y\in Y:y<x\}$. For $x\in X$ we define a set
+$P(x)\subseteq X_{<x}$ by recursion: a point $y<x$ belongs to $P(x)$ if and only if
+\[
+c(s\cup\{y\})=c(s\cup\{x\})\qquad\text{for every }s\in[P(x)_{<y}]^n.
+\]
+
+\emph{Claim 1.} If $y\in P(x)$, then $P(y)=P(x)_{<y}$. We show by induction on $z<y$ that $z\in P(y)$ if
+and only if $z\in P(x)$. Suppose that this holds for all elements less than $z$, and let
+$Q=P(y)_{<z}=P(x)_{<z}$. If $s\in[Q]^n$, then $s\in[P(x)_{<y}]^n$, so $c(s\cup\{y\})=c(s\cup\{x\})$ because
+$y\in P(x)$. Hence $c(s\cup\{z\})=c(s\cup\{y\})$ for every $s\in[Q]^n$ if and only if
+$c(s\cup\{z\})=c(s\cup\{x\})$ for every $s\in[Q]^n$.
+
+\emph{Claim 2.} The set $P(x)$ is end-homogeneous for $c$. Indeed, let $s\in[P(x)]^n$, and let $y\in P(x)$
+be greater than every element of $s$. Then $s\in[P(x)_{<y}]^n$, so $c(s\cup\{y\})=c(s\cup\{x\})$, which does
+not depend on $y$.
+
+\emph{Claim 3.} If $P(x)=P(y)$ and $c(s\cup\{x\})=c(s\cup\{y\})$ for every $s\in[P(x)]^n$, then $x=y$.
+Otherwise let $x<y$, say. Then $c(s\cup\{x\})=c(s\cup\{y\})$ for every $s\in[P(y)_{<x}]^n$, so
+$x\in P(y)=P(x)$. This is absurd, since all elements of $P(x)$ are less than $x$.
+
+It is enough to find $x\in X$ with $|P(x)|>\lambda$. Then $P(x)$ has a subset of cardinality $\lambda^+$,
+and this is end-homogeneous for $c$ by Claim~2 and Proposition~\ref{prop:end-homogeneous-basic}(1). Suppose,
+on the contrary, that $|P(x)|\leq\lambda$ for every $x\in X$. Let $\alpha(x)<\lambda^+$ be the order type
+of $P(x)$. The order type of $P(x)\cup\{x\}$ is $\alpha(x)+1$. Let
+$e_x\colon\alpha(x)+1\to P(x)\cup\{x\}$ be the isomorphism of well-ordered sets, so $e_x(\alpha(x))=x$, and
+let
+\[
+g_x\colon[\alpha(x)+1]^{n+1}\to C,\qquad g_x(t)=c(e_x(t)).
+\]
+
+\emph{Claim 4.} If $\alpha(x)=\alpha(y)$ and $g_x=g_y$, then $x=y$. Let $\alpha=\alpha(x)$. We show by
+induction on $\xi\leq\alpha$ that $e_x(\xi)=e_y(\xi)$; for $\xi=\alpha$ this is the claim. Suppose that
+$e_x(\eta)=e_y(\eta)$ for every $\eta<\xi$, and let $u=e_x(\xi)$ and $v=e_y(\xi)$. By Claim~1, or trivially if
+$\xi=\alpha$, we have $P(u)=P(x)_{<u}=\{e_x(\eta):\eta<\xi\}$, and in the same way
+$P(v)=\{e_y(\eta):\eta<\xi\}$. So $P(u)=P(v)$. Every $s\in[P(u)]^n$ is $e_x(t)=e_y(t)$ for some
+$t\in[\xi]^n$, and
+\[
+c(s\cup\{u\})=g_x(t\cup\{\xi\})=g_y(t\cup\{\xi\})=c(s\cup\{v\}).
+\]
+Hence $u=v$ by Claim~3.
+
+By Claim~4 the cardinality of $X$ is at most the number of the pairs $(\alpha,g)$ with $\alpha<\lambda^+$ and
+$g\colon[\alpha+1]^{n+1}\to C$. For $\alpha<\lambda^+$ the set $[\alpha+1]^{n+1}$ has cardinality at most
+$\lambda$ (Theorem~\ref{thm:finite-sequences-cardinality}), so the number of these functions $g$ is at most
+$\lambda^\lambda=2^\lambda$ (Proposition~\ref{prop:infinite-cardinal-powers}(2)). Therefore
+$|X|\leq\lambda^+\cdot2^\lambda=2^\lambda$, since $\lambda^+\leq2^\lambda$ by
+Theorem~\ref{thm:cantor-cardinality}. This contradicts $|X|>2^\lambda$.
+\end{proof}
+
+\subsection{The Erdős--Rado theorem}\label{sec:erdos-rado}
+
+\begin{definition}[Iterated powers of two]\label{def:iterated-powers-of-two}
+\uses{def:cardinal-operations}
+\source{\cite[Exercise~III.8.13]{Kunen2011}}
+For a cardinal $\kappa$ the cardinals $\beth_n(\kappa)$, for $n\in\mathbb{N}$, are defined by recursion:
+\[
+\beth_0(\kappa)=\kappa,\qquad\beth_{n+1}(\kappa)=2^{\beth_n(\kappa)}.
+\]
+\end{definition}
+
+\begin{proposition}[Iterated powers of two and beth numbers]\label{prop:iterated-powers-of-two}
+\uses{def:iterated-powers-of-two, def:beth-numbers}
+Let $n\in\mathbb{N}$.
+\begin{enumerate}
+\item $\kappa\leq\beth_n(\kappa)$ for every cardinal $\kappa$.
+\item $\beth_n(\beth_\alpha)=\beth_{\alpha+n}$ for every ordinal $\alpha$. In particular
+  $\beth_n(\aleph_0)=\beth_n$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:cantor-cardinality, def:beth-numbers}
+Both assertions follow by induction on $n$: the first one from
+$\beth_n(\kappa)<2^{\beth_n(\kappa)}=\beth_{n+1}(\kappa)$ (Theorem~\ref{thm:cantor-cardinality}), and the
+second one from
+$\beth_{n+1}(\beth_\alpha)=2^{\beth_n(\beth_\alpha)}=2^{\beth_{\alpha+n}}=\beth_{\alpha+n+1}$. For the last
+assertion take $\alpha=0$.
+\end{proof}
+
+\begin{theorem}[Erdős--Rado theorem]\label{thm:erdos-rado}
+\uses{def:partition-relation, def:iterated-powers-of-two, def:successor-cardinal}
+\origin{\cite[Theorem~39]{ErdosRado1956}; \cite[Theorem~I]{Erdos1942}}
+\source{\cite[Theorem~9.6]{Jech2003}; \cite[Exercise~III.8.13]{Kunen2011}}
+Let $\kappa$ be an infinite cardinal and $n\in\mathbb{N}$. Then
+\[
+\beth_n(\kappa)^+\to(\kappa^+)^{n+1}_\kappa.
+\]
+In particular $(2^\kappa)^+\to(\kappa^+)^2_\kappa$ and $(2^{\aleph_0})^+\to(\aleph_1)^2_{\aleph_0}$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:partition-relation-pigeonhole, prop:partition-relation-basic, thm:end-homogeneous-sets,
+  lem:end-homogeneous-to-homogeneous, prop:iterated-powers-of-two, thm:cardinal-absorption}
+By induction on $n$. For $n=0$ the relation is $\kappa^+\to(\kappa^+)^1_\kappa$, which holds by
+Proposition~\ref{prop:partition-relation-pigeonhole}(3).
+
+Let $n\geq1$, and suppose that $\lambda^+\to(\kappa^+)^n_\kappa$, where $\lambda=\beth_{n-1}(\kappa)$. Then
+$\lambda\geq\kappa$ by Proposition~\ref{prop:iterated-powers-of-two}(1), and
+$\beth_n(\kappa)^+=(2^\lambda)^+$. By Proposition~\ref{prop:partition-relation-basic}(3) we may take the
+well-ordered set $X=(2^\lambda)^+$. Let $c\colon[X]^{n+1}\to C$ with $|C|\leq\kappa$. Since
+$|C|\leq\lambda$, there is an end-homogeneous set $H\subseteq X$ for $c$ with $|H|=\lambda^+$
+(Theorem~\ref{thm:end-homogeneous-sets}). Let $H'\subseteq H$ and $d\colon[H']^n\to C$ be as in
+Lemma~\ref{lem:end-homogeneous-to-homogeneous}. At most one element of $H$ is not in $H'$, so
+$|H'|=\lambda^+$. By the induction hypothesis there is $G\subseteq H'$ with $|G|=\kappa^+$ that is
+homogeneous for $d$. By the lemma, $G$ is homogeneous for $c$.
+
+The last assertions are the case $n=1$, for an arbitrary $\kappa$ and for $\kappa=\aleph_0$.
+\end{proof}
+
+\begin{corollary}[Erdős--Rado theorem for beth numbers]\label{cor:erdos-rado-beth}
+\uses{def:partition-relation, def:beth-numbers, def:successor-cardinal}
+Let $\alpha$ be an ordinal and $n\in\mathbb{N}$.
+\begin{enumerate}
+\item $(\beth_{\alpha+n})^+\to((\beth_\alpha)^+)^{n+1}_{\beth_\alpha}$.
+\item $\beth_{\alpha+n+1}\to((\beth_\alpha)^+)^{n+1}_{\beth_\alpha}$.
+\item $\beth_{\alpha+n}\to(\beth_\alpha)^n_{\beth_\alpha}$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:erdos-rado, prop:iterated-powers-of-two, prop:partition-relation-basic, prop:beth-numbers}
+(1) is Theorem~\ref{thm:erdos-rado} for $\kappa=\beth_\alpha$, by
+Proposition~\ref{prop:iterated-powers-of-two}(2). Since $\beth_{\alpha+n}<\beth_{\alpha+n+1}$
+(Proposition~\ref{prop:beth-numbers}(1)), we have $(\beth_{\alpha+n})^+\leq\beth_{\alpha+n+1}$, and (2)
+follows from (1) and Proposition~\ref{prop:partition-relation-basic}(2). For $n=0$ the relation (3) holds
+by Proposition~\ref{prop:partition-relation-basic}(5). For $n\geq1$ it follows from (2), with $n-1$ in place
+of $n$, and Proposition~\ref{prop:partition-relation-basic}(2).
+\end{proof}
+
+\subsection{Relations that fail}\label{sec:partition-relations-fail}
+
+\begin{proposition}[Colourings without large homogeneous sets]\label{prop:partition-relation-power-fails}
+\uses{def:partition-relation, def:successor-cardinal, def:cardinal-operations}
+\origin{\cite[p.~364]{Erdos1942}; \cite{Sierpinski1933}}
+\source{\cite[Lemmas~9.3 and~9.4]{Jech2003}}
+Let $\kappa$ be an infinite cardinal.
+\begin{enumerate}
+\item $2^\kappa\not\to(3)^2_\kappa$.
+\item $2^\kappa\not\to(\kappa^+)^2_2$.
+\item $\kappa^+\not\to(\kappa^+)^2_2$. In particular $\aleph_1\not\to(\aleph_1)^2_2$.
+\end{enumerate}
+By (1) and (2) the cardinal $(2^\kappa)^+$ in the relation $(2^\kappa)^+\to(\kappa^+)^2_\kappa$ cannot be
+replaced by $2^\kappa$, even if there are only two colours.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:partition-relation-basic, prop:partition-relation-pigeonhole, thm:well-ordering,
+  thm:order-type, thm:cantor-cardinality, prop:cardinality-basic}
+Let $P$ be the set of the functions $\kappa\to\{0,1\}$, so that $|P|=2^\kappa$. For distinct $f,g\in P$ let
+$\Delta(f,g)$ be the least $\xi<\kappa$ with $f(\xi)\neq g(\xi)$.
+
+(1) Colour $\{f,g\}$ with $\Delta(f,g)$. If $\{f,g,h\}\in[P]^3$ were homogeneous, with colour $\xi$, then
+$f(\xi)$, $g(\xi)$, and $h(\xi)$ would be three distinct elements of $\{0,1\}$.
+
+(2) For distinct $f,g\in P$ let $f<g$ if $f(\xi)<g(\xi)$ for $\xi=\Delta(f,g)$. This is a linear order on
+$P$, the lexicographic order. Let $\prec$ be a well-order on $P$ (Theorem~\ref{thm:well-ordering}). Colour
+$\{f,g\}$ with $0$ if the two orders agree on $f$ and $g$, and with $1$ otherwise. Suppose that there is a
+homogeneous set of cardinality $\kappa^+$. It has a subset $\{f_\xi:\xi<\kappa^+\}$ with $f_\xi\prec f_\eta$ for
+$\xi<\eta$. If the colour is $0$, then $f_\xi<f_\eta$ for all $\xi<\eta$; if it is $1$, then $f_\eta<f_\xi$ for all
+$\xi<\eta$. In the second case we exchange the values $0$ and $1$ of all functions, which reverses the
+lexicographic order. So we may suppose that $f_\xi<f_\eta$ for all $\xi<\eta<\kappa^+$.
+
+For $\gamma\leq\kappa$ let $T_\gamma=\{f_\xi|\gamma:\xi<\kappa^+\}$ be the set of the restrictions to $\gamma$. Let
+$\gamma\leq\kappa$ be least with $|T_\gamma|=\kappa^+$; it exists, since $|T_\kappa|=\kappa^+$. Choosing one index for each
+element of $T_\gamma$ and enumerating the chosen indices in increasing order, we may suppose that the
+restrictions $f_\xi|\gamma$ are pairwise distinct. So $\Delta(f_\xi,f_{\xi+1})<\gamma$ for every $\xi<\kappa^+$. Since
+$|\gamma|\leq\kappa$, by Proposition~\ref{prop:partition-relation-pigeonhole}(3) there are $\delta<\gamma$ and a set $S\subseteq\kappa^+$ with $|S|=\kappa^+$ such that
+$\Delta(f_\xi,f_{\xi+1})=\delta$ for every $\xi\in S$. Then $f_\xi(\delta)=0$ and $f_{\xi+1}(\delta)=1$ for $\xi\in S$,
+because $f_\xi<f_{\xi+1}$.
+
+Let $\xi<\eta$ be in $S$. If $f_\xi|\delta=f_\eta|\delta$, then $f_{\xi+1}|\delta=f_\xi|\delta=f_\eta|\delta$, and
+$f_\eta(\delta)=0<1=f_{\xi+1}(\delta)$, so $f_\eta<f_{\xi+1}$. But $\xi+1\leq\eta$, so $f_{\xi+1}\leq f_\eta$, which is a
+contradiction. Hence the restrictions $f_\xi|\delta$, for $\xi\in S$, are pairwise distinct, and
+$|T_\delta|=\kappa^+$. This contradicts the choice of $\gamma$.
+
+(3) Since $\kappa^+\leq2^\kappa$ (Theorem~\ref{thm:cantor-cardinality}), the relation
+$\kappa^+\to(\kappa^+)^2_2$ would imply $2^\kappa\to(\kappa^+)^2_2$
+(Proposition~\ref{prop:partition-relation-basic}(2)), against (2).
+\end{proof}
+
+\history
+
+Ramsey proved Theorem~\ref{thm:ramsey-infinite} in a paper read in 1928 and published in 1930, for any
+finite number of colours, before a theorem about finite sets that he needed for a decision problem of
+logic \cite[p.~264 and Theorem~A]{Ramsey1930}. In 1933 Sierpiński answered a question of Knaster with a
+symmetric relation on the countable ordinals such that every uncountable set of countable ordinals has two
+distinct elements that are related and two that are not; the relation compares the order of the ordinals with
+the order of real numbers attached to them \cite[pp.~285 and~286]{Sierpinski1933}. This is
+$\aleph_1\not\to(\aleph_1)^2_2$. Jech credits $2^\kappa\not\to(\kappa^+)^2_2$ to that paper
+\cite[Lemma~9.4 and p.~123]{Jech2003}.
+
+Erdős proved the relation $(2^\kappa)^+\to(\kappa^+)^2_\kappa$ in 1942, in the language of complete graphs
+that are split into subgraphs. He remarked that it is the best possible, because the complete graph with
+$2^\kappa$ points is the union of $\kappa$ graphs without triangles
+\cite[Theorem~I and p.~364]{Erdos1942}. Erdős and Rado developed a general theory in 1956, for order types
+as well as for cardinals. They deduced the relation for pairs again from a theorem that raises the exponent
+by one, from which the relations for all exponents follow \cite[Theorems~4 and~39]{ErdosRado1956}. According to
+Jech, the arrow notation was introduced in that paper \cite[p.~122]{Jech2003}. Jech also reports that Erdős and
+Rado proved that the relation $(\beth_n)^+\to(\aleph_1)^{n+1}_{\aleph_0}$ is the best possible for every $n$
+\cite[p.~111]{Jech2003}.
+
+The proof of Theorem~\ref{thm:end-homogeneous-sets} is that of Erdős and Rado in the form given to it in Tau
+Ceti. They attach to every point an increasing sequence of points that ends with it, and show that the point
+is determined by the length of the sequence and the colours along it \cite[p.~469]{ErdosRado1956}. Kunen
+proves $(2^{\aleph_0})^+\to(\aleph_1)^2_{\aleph_0}$ with elementary submodels, and mentions a model-theoretic
+argument of Simpson of 1970 \cite[Lemma~III.8.11 and p.~238]{Kunen2011}. The proof of
+Proposition~\ref{prop:partition-relation-power-fails} is that of Jech \cite[Lemmas~9.3 to~9.5]{Jech2003}.
+
+% formalisation-note
+
+The definitions, the Erdős--Rado theorem, and the results that lead to it are formalised in Tau Ceti by the
+Tau Ceti contributors, in the files \texttt{Basic.lean}, \texttt{Pigeonhole.lean},
+\texttt{EndHomogeneous.lean}, and \texttt{ErdosRado.lean} of the folder
+\texttt{TauCeti/SetTheory/Cardinal/Partition}; the iterated powers of two are in the file \texttt{Beth.lean} of the
+folder \texttt{TauCeti/SetTheory/Cardinal}. There a colouring is a function on the increasing $n$-tuples of a
+linearly ordered set, and the file \texttt{Basic.lean} shows that this is the same as colouring the subsets with
+$n$ elements. Lemma~\ref{lem:end-homogeneous-to-homogeneous}, Ramsey's theorem for infinite sets, and
+Proposition~\ref{prop:partition-relation-power-fails} are not among the public statements of these files.

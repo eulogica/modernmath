@@ -1,0 +1,204 @@
+# Formalisations of statements of the area Integral transforms, operational calculus (44-XX)
+# (see formal/README.md).
+
+# 01-laplace-transform
+def:laplace-transform:
+  - decl: [TauCeti.HasLaplace]
+    source: tauceti
+    match: definition
+    note: >-
+      HasLaplace f s z says that the function exp(−st) f(t) of t is integrable on (0, ∞) and
+      has the integral z, that is, s is in D(f) and the transform has the value z at s. The
+      functions have values in a normed space.
+    checked: 2026-12-26
+
+prop:laplace-half-plane:
+  - decl: [TauCeti.HasLaplace.integrableOn_of_re_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of (1), for functions with values in a complex normed space. The
+      abscissa σ(f) and the bound (2) are not part of the declaration.
+    checked: 2026-12-26
+
+prop:laplace-rules:
+  - decl: [TauCeti.HasLaplace.add, TauCeti.HasLaplace.const_smul, TauCeti.hasLaplace_cexp_mul_smul_iff, TauCeti.hasLaplace_comp_mul_left_iff, TauCeti.HasLaplace.indicator_Ici_comp_sub_right]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions with values in a normed space. The first two declarations are (1), the
+      third is (2), and the fourth is (3). The last one is (4) for s in D(f); that there are
+      no other points in D(h) is not part of it.
+    checked: 2026-12-26
+
+thm:laplace-holomorphic:
+  - decl: [TauCeti.differentiableOn_of_hasLaplace_re_gt, TauCeti.hasLaplace_neg_pow_smul_iteratedDeriv]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a complex normed space. The first declaration is the
+      holomorphy on a half-plane Re s > a on which the transform exists, and the second
+      contains the integrability and the formula for the n-th derivative.
+    checked: 2026-12-26
+
+prop:laplace-powers:
+  - decl: [TauCeti.hasLaplace_pow, TauCeti.hasLaplace_cexp_mul, TauCeti.hasLaplace_cexp_mul_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The third declaration is (2), and the first two are its cases a = 0 and n = 0. The
+      statement (3) is not among these declarations.
+    checked: 2026-12-26
+  - decl: [Complex.integral_cpow_mul_exp_neg_mul_Ioi_of_re_pos, Complex.integrableOn_cpow_mul_exp_neg_mul_Ioi]
+    source: tauceti
+    match: partial
+    note: >-
+      The two declarations are (1): the value of the integral, and that it converges.
+    checked: 2026-12-26
+
+thm:laplace-derivative:
+  - decl: [TauCeti.hasLaplace_deriv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement, for functions with values in a complex Banach space. The derivative
+      need not be continuous. The formula for the derivatives of higher order is not part of
+      the declaration.
+    checked: 2026-12-26
+
+thm:laplace-convolution:
+  - decl: [MeasureTheory.integrable_posConvolution, MeasureTheory.integral_posConvolution]
+    match: partial
+    note: >-
+      For functions that are integrable on (0, ∞), with a continuous bilinear map in place of
+      the product. If they are applied to exp(−st) f(t) and exp(−st) g(t), they say that s is
+      in D(f∗g) and that the transform of f∗g is the product. That the integral that defines
+      f∗g converges for almost every t is not part of them.
+    checked: 2026-12-26
+
+thm:laplace-uniqueness:
+  - decl: [MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine]
+    source: tauceti
+    match: partial
+    note: >-
+      For the Mellin transform: two functions whose transforms are equal on a vertical line
+      are equal almost everywhere. The substitution t = −log x turns this into the uniqueness
+      of f if the Laplace transforms are equal at all points of a vertical line, not only at
+      the points c + nh.
+    checked: 2026-12-26
+
+thm:laplace-inversion:
+  - decl: [mellinInv_mellin_eq]
+    match: partial
+    note: >-
+      The inversion theorem for the Mellin transform, at the points where the function is
+      continuous. The substitution t = −log x turns it into the last statement of the theorem.
+      The formula for almost every t is not part of the declaration.
+    checked: 2026-12-26
+
+thm:post-widder:
+  - decl: [TauCeti.norm_smul_iteratedDeriv_sub_le_of_hasLaplace]
+    source: tauceti
+    match: partial
+    note: >-
+      For Lipschitz functions, with an estimate of the error: if K is a Lipschitz constant,
+      then the expression with the k-th derivative at a differs from f((k + 1)/a) by at most K
+      √(k + 1)/a.
+    checked: 2026-12-26
+
+prop:laplace-decay:
+  - decl: [TauCeti.tendsto_integral_Ici_smul_cexp_neg_mul_cocompact]
+    source: tauceti
+    match: general
+    note: >-
+      The case c = 0, for functions with values in a complex Banach space. The proposition is
+      this declaration for the function exp(−ct) f(t).
+    checked: 2026-12-26
+
+thm:laplace-abelian:
+  - decl: [TauCeti.tendsto_pow_succ_smul_integral_exp_neg_mul_mul_pow_smul_nhdsGT_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (1) in which α = j + 1 is a positive integer, for f(t) = tʲ h(t), where h
+      has a limit at infinity and is integrable near every point of [0, ∞).
+    checked: 2026-12-26
+
+thm:watson-lemma:
+  - decl: [Asymptotics.hasAsymptoticExpansion_laplace_sector]
+    source: tauceti
+    match: partial
+    note: >-
+      For infinitely many exponents, which may be complex numbers with increasing real parts:
+      if f has an asymptotic expansion of every order at 0, then so has the transform in the
+      sector. The theorem of the page is for an expansion of one order.
+    checked: 2026-12-26
+
+thm:landau-laplace:
+  - decl: [TauCeti.integrableOn_cexp_neg_mul_smul_ofReal_of_ae_nonneg, TauCeti.hasLaplace_ofReal_of_ae_nonneg_of_mem_ball]
+    source: tauceti
+    match: general
+    note: >-
+      For a point a and a holomorphic function on the disc with centre a and radius r that is
+      the transform at the points with real part larger than a. By the first declaration the
+      transform then exists for Re s > a − r, so a is not σ(f). By the second one it is the
+      given function on the disc.
+    checked: 2026-12-26
+
+def:laplace-transform-measure:
+  - decl: [TauCeti.laplaceTransform, TauCeti.RepresentsLaplace, TauCeti.RepresentsLaplaceOnIoi]
+    source: tauceti
+    match: definition
+    note: >-
+      For measures on the non-negative real numbers. The integral is a real number, and it is
+      0 if the function is not integrable; on the page it is ∞. The last two declarations say
+      that f(t) is the transform of a finite measure for all t ≥ 0, and that f(t) is the
+      transform of a measure on [0, ∞) for all t > 0, with convergent integrals.
+    checked: 2026-12-26
+
+prop:laplace-measure-convolution:
+  - decl: [TauCeti.laplaceTransform_conv]
+    source: tauceti
+    match: general
+    note: >-
+      For s-finite measures on the non-negative real numbers and all real s. An integral that
+      diverges counts as 0 there.
+    checked: 2026-12-26
+
+thm:laplace-measures-uniqueness:
+  - decl: [TauCeti.Measure.ext_of_forall_laplaceTransform_natCast_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The case h = 1, and with equality also at 0, where the transform is the total mass of
+      the measure.
+    checked: 2026-12-26
+
+def:completely-monotone:
+  - decl: [TauCeti.IsCompletelyMonotoneOnIoi, TauCeti.IsContinuousCompletelyMonotoneOnIoi]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is the definition for functions on (0, ∞). The second one adds
+      that the function is continuous on [0, ∞). Completely monotone sequences are not among
+      these declarations.
+    checked: 2026-12-26
+
+lem:completely-monotone-differences:
+  - decl: [TauCeti.IsCompletelyMonotoneOnIoi.isCompletelyMonotone_comp_add_const, TauCeti.IsCompletelyMonotone.isDifferenceCompletelyMonotone]
+    source: tauceti
+    match: general
+    note: >-
+      For differences with steps that may be different. By the first declaration the function
+      f(s + t) of t is completely monotone on [0, ∞), with one-sided derivatives at 0. The
+      second declaration for this function and equal steps h gives the lemma.
+    checked: 2026-12-26
+
+thm:bernstein-completely-monotone:
+  - decl: [TauCeti.hausdorff_bernstein_widder, TauCeti.hausdorff_bernstein_widder_existsUnique, TauCeti.hausdorff_bernstein_widder_onIoi, TauCeti.hausdorff_bernstein_widder_onIoi_existsUnique]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1) and the uniqueness of the measure there, and the last
+      two are the same for (2).
+    checked: 2026-12-26

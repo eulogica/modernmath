@@ -1,19 +1,57 @@
 \section{About this area}\label{sec:about-algebraic-topology}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 55-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 55-XX of MSC2020, the
+Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
+topology, the Borsuk--Ulam theorem and its version for free actions of finite groups (Page~\ref{sec:borsuk-ulam});
+in the sub-area 55Nxx Homology and cohomology theories in algebraic topology, singular homology and cohomology (Page~\ref{sec:singular-homology}), and
+bounded cohomology and $\ell^1$-homology of spaces (Page~\ref{sec:bounded-cohomology-of-spaces});
+in the sub-area 55Pxx Homotopy theory, equivariant CW complexes (Page~\ref{sec:equivariant-cw-complexes}),
+infinite loop spaces with their maps to finite complexes (Page~\ref{sec:infinite-loop-spaces}), homotopy equivalences
+with contractible and locally contractible spaces (Page~\ref{sec:homotopy-equivalences}), and H-spaces
+(Page~\ref{sec:h-spaces}); in the
+sub-area 55Qxx Homotopy groups, homotopy groups and CW complexes, with the contractibility of the unitary group of
+an infinite-dimensional separable Hilbert space (Page~\ref{sec:homotopy-groups}), the fundamental groupoid of a space (Page~\ref{sec:fundamental-groupoid}),
+the fundamental group with simply connected spaces (Page~\ref{sec:fundamental-group}), loop spaces with the higher
+homotopy groups (Page~\ref{sec:loop-spaces}), and the fundamental group of the circle with winding numbers
+(Page~\ref{sec:fundamental-group-circle}); and, in the sub-area 55Rxx Fiber spaces and bundles in algebraic topology,
+fibre bundles with their local trivialisations and coordinate changes (Page~\ref{sec:fibre-bundles}), their pullbacks, products, and
+construction from coordinate changes (Page~\ref{sec:fibre-bundle-constructions}), vector bundles with their homomorphisms and frames
+(Page~\ref{sec:vector-bundles}), and direct sums, bundles of linear maps, and Riemannian metrics
+(Page~\ref{sec:vector-bundle-constructions}). Permanent tags assigned in this area begin
 with X.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
+\emph{55Uxx Applied homological algebra and category theory in algebraic topology} treats
+the simplex category and simplicial operators (Page~\ref{sec:simplex-category-and-simplicial-operators}),
+and nondegenerate simplices and skeleta (Page~\ref{sec:nondegenerate-simplices-and-skeleta}).
+
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/55-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+with its sub-areas and subjects. The page on homotopy groups contains the notions that the other pages use. The
+results are applied to the actions of topological groups on compact spaces on
+Page~\ref{sec:torsion-fixed-points}, in the area of dynamical systems.
+
+\paragraph{Conventions.} Compact spaces are not assumed to be Hausdorff unless this is stated. Actions are left actions.
+
+\history
+
+The fundamental group was introduced by Poincaré in 1895 \cite{Poincare1895}, and CW complexes by Whitehead in 1949
+\cite{Whitehead1949}. Hurewicz defined the homotopy type of a compact space in 1936 \cite{Hurewicz1936}. Borsuk published the theorem on maps from spheres to Euclidean spaces in 1933 \cite{Borsuk1933}, and
+Dold gave a short proof of a version for all finite groups in 1983 \cite{Dold1983}.
+
+Singular homology in its present form was defined by Eilenberg in 1944 \cite[Section~1.4]{Weibel1999}, and Eilenberg and Steenrod
+based homology theory on axioms in their book of 1952 \cite{EilenbergSteenrod1952}. Gromov introduced the bounded cohomology of spaces in 1982
+\cite{Gromov1982}.
+
+Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic \cite{Bott1959}. Miller proved in
+1984 that maps from the classifying space of a finite group to a finite complex are trivial up to homotopy \cite{Miller1984}, and
+McGibbon deduced a theorem on maps from infinite loop spaces in 1996 \cite{McGibbon1996}. The first general definition of a fibre bundle with a
+structure group was given by Ehresmann and Feldbau in 1941 \cite[p.~611]{Zisman1999}. Each page gives its own history.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}

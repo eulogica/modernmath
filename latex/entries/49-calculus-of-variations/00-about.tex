@@ -1,19 +1,32 @@
 \section{About this area}\label{sec:about-calculus-of-variations}
 
-This area of ModernMath (Section~\ref{sec:modernmath}) is the area 49-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+This area of ModernMath (Page~\ref{sec:modernmath}) is the area 49-XX of MSC2020, the
+Mathematics Subject Classification. Its pages treat, in the
+sub-area 49Jxx Existence theories in calculus of variations and optimal control, the direct method, by which functionals on
+Banach spaces and integrals on Sobolev spaces are shown to have minima (Page~\ref{sec:direct-method}), and variational inequalities, the
+conditions that the minima satisfy (Page~\ref{sec:variational-inequalities}). Permanent tags assigned in this area begin
 with Z9.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/49-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+with its sub-areas and subjects. The functions among which one
+minimises belong to Sobolev spaces (Page~\ref{sec:sobolev-spaces}), in the area of functional analysis, and the results are applied to
+elliptic equations on Page~\ref{sec:dirichlet-problem}, in the area of partial differential equations.
+
+\paragraph{Conventions.} Vector spaces are real, and functionals may take the value $\infty$, but not the value $-\infty$.
+
+\history
+
+The existence of minima was first studied for Dirichlet's principle, which Hilbert proved for potential functions on Riemann surfaces in a memoir of 1901,
+reprinted in 1904 \cite{Hilbert1904}. Tonelli based the calculus of variations for functions of one variable on the semicontinuity of the integrals
+\cite{Tonelli1934}. Stampacchia's theorem on variational inequalities, which he applied to elliptic equations in 1965 \cite{Stampacchia1965}, was the starting point
+of the theory of these inequalities according to Brezis \cite{Brezis2011}. Each page gives its own history.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}

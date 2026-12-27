@@ -46,7 +46,7 @@ function render({ el: host }) {
       <div class="head">Interactive version: click two numbers in the top row to swap them in
         &lt;, or two numbers in the bottom row to swap them in <i>g</i>·&lt; (this changes
         <i>g</i>).</div>
-      <svg viewBox="0 0 ${W} ${H}" role="group" aria-label="An order on 1 to 6, a permutation g and the transported order"></svg>
+      <svg viewBox="0 0 ${W} ${H}" role="group" aria-label="An order on 1 to 6, a permutation g, and the transported order"></svg>
       <div class="row"><button id="reset" type="button">Reset</button></div>
       <div class="out" aria-live="polite"></div>
     </div>`;

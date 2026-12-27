@@ -1,6 +1,6 @@
 ## What this changes
 
-<!-- Which entries or statements, and why. -->
+<!-- Which pages or statements, and why. -->
 
 ## Sources
 
@@ -10,8 +10,10 @@ against the publisher, MathSciNet, zbMATH or arXiv. -->
 
 ## Checklist
 
-- [ ] The LaTeX and MyST versions of each changed entry say the same thing.
+- [ ] The LaTeX and MyST versions of each changed page say the same thing.
 - [ ] Every new statement has a `\label` and a `\uses{...}` line, and the updated `latex/tags` file is committed (existing lines unchanged).
 - [ ] Every attribution was checked against the original paper (see AGENTS.md).
-- [ ] Each changed entry is under 2 MB as a page (its MyST file under 250 KB) and opens with a sentence that says what its topic is (CONTRIBUTING.md, "Writing entries that readers find").
+- [ ] The text of each changed page names people only in the names of mathematical objects and cites no work; its History credits the original authors (`python3 latex/tools/house_style.py`; AGENTS.md, "People, works and links").
+- [ ] No LaTeX stands outside formulas in the MyST pages, no text after a list stands in its last item, and no `[` or `*` comes after `\\` in a formula (`python3 latex/tools/check_myst.py`).
+- [ ] Each changed page is under 2 MB on the web (its MyST file under 250 KB) and opens with a sentence that says what its topic is (CONTRIBUTING.md, "Writing pages that readers find").
 - [ ] The build workflow passes.

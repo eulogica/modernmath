@@ -1,0 +1,1770 @@
+# Formalisations of statements of the area Probability theory and stochastic processes (60-XX)
+# (see formal/README.md).
+
+# 01-probability-spaces-and-independence
+
+def:probability-space:
+  - decl: MeasureTheory.IsProbabilityMeasure
+    match: definition
+    note: >-
+      A probability space is a measurable space with a measure of total mass 1.
+      Mathlib writes random variables as measurable, or almost everywhere measurable,
+      functions, and the distribution of X as the image measure
+      MeasureTheory.Measure.map X P.
+    checked: 2026-12-24
+
+prop:distribution-functions:
+  - decl: [ProbabilityTheory.cdf, ProbabilityTheory.monotone_cdf,
+      ProbabilityTheory.tendsto_cdf_atBot, ProbabilityTheory.tendsto_cdf_atTop,
+      ProbabilityTheory.cdf_eq_real, MeasureTheory.Measure.eq_of_cdf,
+      ProbabilityTheory.cdf_measure_stieltjesFunction]
+    match: same
+    note: >-
+      The statements are for probability measures on ℝ, that is, for the distributions
+      of real random variables. The distribution function is a StieltjesFunction,
+      which includes right continuity. eq_of_cdf is (2), and
+      cdf_measure_stieltjesFunction gives (3), with the identity function on ℝ as the
+      random variable.
+    checked: 2026-12-24
+
+def:conditional-probability:
+  - decl: [ProbabilityTheory.cond, ProbabilityTheory.cond_apply]
+    match: definition
+    note: >-
+      cond defines the conditional measure for any measure and any set, also if the
+      set has measure zero; cond_apply is the formula of the page.
+    checked: 2026-12-24
+
+prop:total-probability-bayes:
+  - decl: [ProbabilityTheory.sum_meas_smul_cond_fiber,
+      ProbabilityTheory.cond_eq_inv_mul_cond_mul]
+    match: partial
+    note: >-
+      sum_meas_smul_cond_fiber is the law of total probability for the partition into
+      the fibres of a random variable with finitely many values, as an equality of
+      measures. cond_eq_inv_mul_cond_mul is Bayes's theorem with P(A) in the
+      denominator. Infinite partitions are not covered.
+    checked: 2026-12-24
+
+def:independence:
+  - decl: [ProbabilityTheory.iIndepSets, ProbabilityTheory.iIndepSet,
+      ProbabilityTheory.iIndep, ProbabilityTheory.iIndepFun]
+    match: definition
+    note: >-
+      Independence of families of sets of events, of events, of σ-algebras, and of
+      random variables. iIndepSet is defined by the generated σ-algebras, and
+      iIndepSet_iff_meas_biInter is the formula of the page. These are special cases
+      of independence for a Markov kernel.
+    checked: 2026-12-24
+
+thm:independent-pi-systems:
+  - decl: ProbabilityTheory.iIndepSets.iIndep
+    match: same
+    note: >-
+      The σ-algebras are given with the equalities m i = generateFrom (π i).
+    checked: 2026-12-24
+
+cor:independence-criteria:
+  - decl: [ProbabilityTheory.iIndepSet_iff_meas_biInter,
+      ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul]
+    match: related
+    note: >-
+      The first declaration says that events are independent in the sense of the page
+      if and only if the σ-algebras they generate are, which is what (1) rests on. The
+      second is the criterion for independent random variables with all measurable
+      sets; the criterion of (2) with distribution functions is not one of these
+      declarations.
+    checked: 2026-12-24
+
+prop:independent-blocks:
+  - decl: [ProbabilityTheory.indep_iSup_of_disjoint, ProbabilityTheory.iIndepFun.comp]
+    match: partial
+    note: >-
+      indep_iSup_of_disjoint is (1) for two blocks. iIndepFun.comp is (2).
+    checked: 2026-12-24
+
+def:tail-sigma-algebra:
+  - decl: [Filter.limsup, Filter.limsup_eq_iInf_iSup_of_nat]
+    match: definition
+    note: >-
+      Mathlib uses one definition of the limit superior for both notions, in the
+      complete lattice of the subsets of Ω and in that of the σ-algebras on Ω. The
+      second declaration is the formula of the page.
+    checked: 2026-12-24
+
+thm:borel-cantelli:
+  - decl: [MeasureTheory.measure_limsup_atTop_eq_zero,
+      ProbabilityTheory.measure_limsup_eq_one]
+    match: general
+    note: >-
+      The first declaration is (1), for any measure. The second is (2).
+    checked: 2026-12-24
+
+thm:kolmogorov-zero-one:
+  - decl: ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop
+    match: general
+    note: >-
+      The sequence may be indexed by any nonempty directed ordered set without maximal
+      elements in which two elements have a supremum, instead of the natural numbers.
+    checked: 2026-12-24
+
+# 02-conditional-expectation
+
+def:conditional-expectation-random-variable:
+  - decl: [MeasureTheory.condExp, MeasureTheory.stronglyMeasurable_condExp,
+      MeasureTheory.integrable_condExp, MeasureTheory.setIntegral_condExp]
+    match: definition
+    note: >-
+      The first is one choice of the function, and the others are its three
+      properties. It is 0 if f is not integrable or if the measure is not
+      σ-finite on the σ-algebra. The conditional probability is the case of the
+      function 1_A.
+    checked: 2026-12-26
+
+thm:existence-of-conditional-expectations:
+  - decl: [MeasureTheory.setIntegral_condExp,
+      MeasureTheory.ae_eq_condExp_of_forall_setIntegral_eq,
+      MeasureTheory.condExp_add, MeasureTheory.condExp_smul, norm_condExp_le,
+      MeasureTheory.integral_norm_condExp_le, MeasureTheory.condExp_nonneg]
+    match: partial
+    note: >-
+      The first is the existence in (1), and the second is (3), which contains
+      the uniqueness in (1). The others are (2). Statement (4) is not among
+      them.
+    checked: 2026-12-26
+
+ex:conditional-expectations:
+  - decl: MeasureTheory.condExp_bot
+    match: partial
+    note: >-
+      This is the case of the σ-algebra {∅,Ω} and a probability measure in (1).
+    checked: 2026-12-26
+
+prop:rules-for-conditional-expectations:
+  - decl: [MeasureTheory.integral_condExp,
+      MeasureTheory.condExp_of_aestronglyMeasurable',
+      MeasureTheory.condExp_const, MeasureTheory.condExp_mono,
+      ContinuousLinearMap.comp_condExp_comm,
+      MeasureTheory.condExp_condExp_of_le]
+    match: same
+    note: >-
+      The first three are (1), the fourth is (2), the fifth is (3), and the last
+      is the first equality in (4); the second equality in (4) is a case of the
+      second declaration.
+    checked: 2026-12-26
+
+prop:locality-of-conditional-expectations:
+  - decl: [MeasureTheory.condExp_ae_eq_restrict_of_measurableSpace_eq_on,
+      MeasureTheory.condExp_ae_eq_restrict_zero,
+      MeasureTheory.condExp_indicator]
+    match: same
+    note: >-
+      The first is the first statement for f = g, and the second, applied to the
+      difference of f and g, gives the general case. The third is the last
+      statement.
+    checked: 2026-12-26
+
+thm:pull-out-property:
+  - decl: [MeasureTheory.condExp_bilin_of_aestronglyMeasurable_left,
+      MeasureTheory.condExp_bilin_of_aestronglyMeasurable_right,
+      MeasureTheory.condExp_smul_of_aestronglyMeasurable_left,
+      MeasureTheory.condExp_mul_of_aestronglyMeasurable_left]
+    match: same
+    note: >-
+      The first two are the formula, with the measurable function on the left
+      and on the right, and the last two are the case of a real function f.
+    checked: 2026-12-26
+
+prop:conditional-expectation-independence:
+  - decl: MeasureTheory.condExp_indep_eq
+    match: partial
+    note: >-
+      This is the first statement. The one on independent random variables is
+      not among them.
+    checked: 2026-12-26
+
+thm:convergence-of-conditional-expectations:
+  - decl: [MeasureTheory.tendsto_condExpL1_of_dominated_convergence,
+      MeasureTheory.condExp_tsum]
+    match: partial
+    note: >-
+      The first is the convergence in L¹ in (1), and the second is the formula
+      in (2). The convergence almost everywhere in (1) is not among them.
+    checked: 2026-12-26
+
+thm:conditional-expectation-nonnegative:
+  - decl: [MeasureTheory.condLExp, MeasureTheory.measurable_condLExp,
+      MeasureTheory.setLIntegral_condLExp, MeasureTheory.ae_eq_condLExp,
+      MeasureTheory.condLExp_lt_top, MeasureTheory.condLExp_mono,
+      MeasureTheory.condLExp_tsum, MeasureTheory.condLExp_smul]
+    match: partial
+    note: >-
+      The first four are the function with its properties and its uniqueness.
+      The fifth is the first statement of (1), and the last three are in (2),
+      where the function h is constant. The rest of (1) and (2), and statements
+      (3) and (4), are not among them.
+    checked: 2026-12-26
+
+prop:densities-of-image-measures:
+  - decl: [MeasureTheory.toReal_rnDeriv_trim,
+      MeasureTheory.toReal_rnDeriv_map, MeasureTheory.rnDeriv_map]
+    match: partial
+    note: >-
+      The first is (1), and the other two are (2), for a finite measure λ.
+    checked: 2026-12-26
+
+thm:conditional-jensen:
+  - decl: [Convex.condExp_mem, ConvexOn.map_condExp_le,
+      ConvexOn.map_condExp_le_univ]
+    match: same
+    note: >-
+      The first is (1), the second is (2), and the third is (2) for functions on
+      the whole space.
+    checked: 2026-12-26
+
+cor:contraction-in-lebesgue-spaces:
+  - decl: [MeasureTheory.MemLp.condExp,
+      MeasureTheory.eLpNorm_condExp_le_eLpNorm,
+      Integrable.norm_condExp_rpow_le]
+    match: partial
+    note: >-
+      The first two are the first statement, and the third is the inequality for
+      finite p. The extension to all functions in the Lebesgue space is not
+      among them.
+    checked: 2026-12-26
+
+prop:uniform-integrability-of-conditional-expectations:
+  - decl: MeasureTheory.Integrable.uniformIntegrable_condExp
+    match: partial
+    note: >-
+      The function f has real values.
+    checked: 2026-12-26
+
+thm:conditional-expectation-projection:
+  - decl: [MeasureTheory.lpMeas,
+      MeasureTheory.mem_lpMeas_iff_aestronglyMeasurable,
+      MeasureTheory.isClosed_aestronglyMeasurable,
+      MeasureTheory.lpMeasToLpTrimLie, MeasureTheory.condExpL2,
+      MeasureTheory.MemLp.condExpL2_ae_eq_condExp]
+    match: partial
+    note: >-
+      The first four are (1): the subspace, its elements, that it is closed, and
+      the isometry. The fifth is the orthogonal projection in (2), and the last
+      is its equality with the conditional expectation, for a finite measure.
+      The inequality in (2) is not among them.
+    checked: 2026-12-26
+
+# 03-characteristic-functions
+
+def:characteristic-function:
+  - decl: [MeasureTheory.charFunDual, MeasureTheory.charFun,
+      MeasureTheory.charFun_eq_charFunDual_toDualMap]
+    match: definition
+    note: >-
+      The first is for a normed space and its dual, and the second for a space
+      with an inner product. The last says that they agree under the
+      identification of a vector with a functional. They are defined for all
+      measures.
+    checked: 2026-12-26
+
+prop:rules-for-characteristic-functions:
+  - decl: [MeasureTheory.continuous_charFun, MeasureTheory.charFun_zero,
+      MeasureTheory.norm_charFun_le, MeasureTheory.charFun_neg,
+      MeasureTheory.charFunDual_map,
+      MeasureTheory.charFun_map_eq_charFunDual_smul,
+      MeasureTheory.charFunDual_map_add_const,
+      MeasureTheory.charFunDual_dirac, MeasureTheory.charFunDual_conv,
+      MeasureTheory.charFunDual_prod, MeasureTheory.charFunDual_pi]
+    match: partial
+    note: >-
+      The first four are (1) for a space with an inner product, where the
+      continuity is stated for a space with a countable base. The next two are
+      (2), the next two are (3), and charFunDual_conv is (4). The last two are
+      (5), for two factors and for a finite family.
+    checked: 2026-12-26
+
+thm:uniqueness-characteristic-functions:
+  - decl: [MeasureTheory.Measure.ext_of_charFunDual,
+      MeasureTheory.Measure.ext_of_charFun,
+      MeasureTheory.ext_of_integral_char_eq]
+    match: same
+    note: >-
+      The first is the theorem for a Banach space with a countable base, and the
+      second for a Hilbert space. The last is a more general statement for a
+      bilinear pairing and a character of the real line.
+    checked: 2026-12-26
+
+cor:independence-characteristic-functions:
+  - decl: [MeasureTheory.charFunDual_eq_prod_iff,
+      MeasureTheory.charFunDual_eq_pi_iff, MeasureTheory.charFun_eq_prod_iff,
+      MeasureTheory.charFun_eq_pi_iff]
+    match: partial
+    note: >-
+      These are (1), for two factors and for a finite family, in Banach spaces
+      and in Hilbert spaces. Statement (2) on random variables is not among
+      them.
+    checked: 2026-12-26
+
+thm:derivatives-characteristic-functions:
+  - decl: [MeasureTheory.contDiff_charFun,
+      MeasureTheory.iteratedFDeriv_charFun,
+      MeasureTheory.iteratedDeriv_charFun,
+      MeasureTheory.iteratedDeriv_charFun_zero,
+      MeasureTheory.taylorWithinEval_charFun_zero,
+      MeasureTheory.taylor_charFun_two]
+    match: partial
+    note: >-
+      The first two are (1), for a space with an inner product and a countable
+      base, the next two are (2), and the fifth is the Taylor polynomial in (3).
+      The last is the formula in (3) for a random variable with mean 0 and
+      second moment 1.
+    checked: 2026-12-26
+
+prop:tail-bound-characteristic-functions:
+  - decl: [MeasureTheory.integral_charFun_Icc,
+      MeasureTheory.measureReal_abs_gt_le_integral_charFun,
+      MeasureTheory.measureReal_abs_dual_gt_le_integral_charFunDual]
+    match: same
+    note: >-
+      The first is the first formula. The second is the bound for the real line,
+      and the third that for a functional on a normed space.
+    checked: 2026-12-26
+
+thm:levy-continuity:
+  - decl: [MeasureTheory.isTightMeasureSet_of_tendsto_charFun,
+      MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_charFun,
+      MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun]
+    match: partial
+    note: >-
+      The space is a finite-dimensional real space with an inner product. The
+      first is the tightness in (2), and the last is (3), of which the second is
+      one implication. The existence of the limit in (2) and the uniform
+      convergence in (1) are not among them.
+    checked: 2026-12-26
+
+cor:cramer-wold:
+  - decl: MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner
+    match: same
+    note: >-
+      The theorem is stated for random variables with values in a
+      finite-dimensional real space with an inner product, where those of the
+      sequence are defined on one probability space.
+    checked: 2026-12-26
+
+# 04-convergence-in-distribution
+
+def:convergence-in-distribution:
+  - decl: MeasureTheory.TendstoInDistribution
+    match: definition
+    note: >-
+      This is (1). The random variables need only be almost everywhere
+      measurable, and the convergence is along a filter. Convergence in
+      probability, which is (2), is convergence in measure (TendstoInMeasure).
+    checked: 2026-12-26
+
+prop:convergence-in-distribution-integrals:
+  - decl: [MeasureTheory.tendstoInDistribution_iff_forall_integral_rclike_tendsto,
+      MeasureTheory.tendstoInDistribution_of_identDistrib,
+      MeasureTheory.TendstoInDistribution.congr,
+      MeasureTheory.tendstoInDistribution_unique]
+    match: partial
+    note: >-
+      The first is (1), for real and for complex functions, the second and the
+      third are cases of (2), and the last is (3), where the hypothesis is the
+      class HasOuterApproxClosed.
+    checked: 2026-12-26
+
+thm:continuous-mapping-theorem:
+  - decl: MeasureTheory.TendstoInDistribution.continuous_comp
+    match: partial
+    note: >-
+      This is (1). The form (2), in which the map may have discontinuities, is
+      not among the linked declarations.
+    checked: 2026-12-26
+
+thm:convergence-probability-distribution:
+  - decl: [MeasureTheory.tendstoInDistribution_of_ae_tendsto,
+      MeasureTheory.TendstoInMeasure.tendstoInDistribution,
+      MeasureTheory.TendstoInMeasure.tendstoInDistribution_of_aemeasurable]
+    match: partial
+    note: >-
+      The first says that almost sure convergence implies convergence in
+      distribution, and the other two are (2). The converse for a constant
+      limit, which is in (3), is not among them.
+    checked: 2026-12-26
+
+thm:converging-together:
+  - decl: MeasureTheory.tendstoInDistribution_of_tendstoInMeasure_sub
+    match: partial
+    note: >-
+      The random variables have values in a normed space with a countable base,
+      all of them are defined on one probability space, and the hypothesis is
+      that the differences converge to 0 in probability.
+    checked: 2026-12-26
+
+thm:slutsky:
+  - decl: [MeasureTheory.TendstoInDistribution.prodMk_of_tendstoInMeasure_const,
+      MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const,
+      MeasureTheory.TendstoInDistribution.add_of_tendstoInMeasure_const]
+    match: partial
+    note: >-
+      The first is (1), the second is (2), and the last is the statement on sums
+      in (3), for random variables on one probability space with values in
+      normed spaces that have a countable base.
+    checked: 2026-12-26
+
+cor:convergence-in-distribution-characteristic-functions:
+  - decl: [MeasureTheory.tendstoInDistribution_iff_tendsto_charFun,
+      MeasureTheory.tendstoInDistribution_iff_tendstoInDistribution_inner]
+    match: same
+    note: >-
+      The first is the equivalence of (a) and (b), and the second that of (a)
+      and (c), for random variables with values in a finite-dimensional real
+      space with an inner product.
+    checked: 2026-12-26
+
+# 05-variance-and-covariance
+
+def:expectation:
+  - decl: [ProbabilityTheory.IdentDistrib, ProbabilityTheory.HasLaw,
+      MeasureTheory.HasPDF, MeasureTheory.pdf]
+    match: definition
+    note: >-
+      The expectation is the integral and has only a notation. IdentDistrib and
+      HasLaw say that two random variables have the same distribution, and that
+      a random variable has a given distribution. HasPDF says that a random
+      variable has a density, and pdf is a choice of this density.
+    checked: 2026-12-26
+
+prop:expectation-from-distribution:
+  - decl: [ProbabilityTheory.HasLaw.integral_comp,
+      ProbabilityTheory.HasLaw.lintegral_comp,
+      ProbabilityTheory.HasLaw.integrable_comp,
+      MeasureTheory.pdf.integral_pdf_smul,
+      MeasureTheory.pdf.lintegral_pdf_mul,
+      MeasureTheory.pdf.integrable_pdf_smul_iff,
+      ProbabilityTheory.IdentDistrib.comp,
+      ProbabilityTheory.IdentDistrib.integrable_iff,
+      ProbabilityTheory.IdentDistrib.integral_eq]
+    match: same
+    note: >-
+      The first three are (1), where the third one is one direction of the
+      equivalence; the next three are (2), for the density pdf; and the last
+      three are (3).
+    checked: 2026-12-26
+
+thm:expectation-of-independent-product:
+  - decl: [ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun,
+      ProbabilityTheory.IndepFun.integrable_mul,
+      ProbabilityTheory.IndepFun.integral_mul_eq_mul_integral,
+      ProbabilityTheory.iIndepFun.integral_prod_eq_prod_integral,
+      ProbabilityTheory.IndepFun.integrable_bilin,
+      ProbabilityTheory.IndepFun.integral_bilin]
+    match: same
+    note: >-
+      In this order: (1), the two claims of (2), the formula of (3), and the two
+      claims of (4). The formulas for real variables hold in Mathlib without the
+      assumption of integrability, since the integral of a function that is not
+      integrable is defined to be 0.
+    checked: 2026-12-26
+
+def:variance-covariance:
+  - decl: [ProbabilityTheory.variance, ProbabilityTheory.evariance,
+      ProbabilityTheory.covariance, ProbabilityTheory.moment,
+      ProbabilityTheory.centralMoment]
+    match: definition
+    note: >-
+      evariance is the variance with values in [0, ∞], and it is infinite if X
+      is not square integrable. The variance as a real number is 0 in this case.
+    checked: 2026-12-26
+
+prop:rules-for-variance:
+  - decl: [ProbabilityTheory.covariance_eq_sub,
+      ProbabilityTheory.variance_eq_sub, ProbabilityTheory.covariance_comm,
+      ProbabilityTheory.covariance_add_left,
+      ProbabilityTheory.covariance_const_mul_left,
+      ProbabilityTheory.covariance_add_const_left,
+      ProbabilityTheory.variance_const_mul,
+      ProbabilityTheory.variance_add_const,
+      ProbabilityTheory.evariance_eq_zero_iff,
+      ProbabilityTheory.IndepFun.covariance_eq_zero]
+    match: partial
+    note: >-
+      The first two are (1); the next six are (2), with separate statements for
+      sums, products with a number, and the addition of a constant; the next is
+      (3) for the variance with values in [0, ∞]; and the last is (6). Items (4)
+      and (5) are not among the declarations. Item (4) for a = 0 is contained in
+      variance_le_expectation_sq as an inequality.
+    checked: 2026-12-26
+
+thm:variance-of-sums:
+  - decl: [ProbabilityTheory.variance_sum',
+      ProbabilityTheory.posSemidef_covariance,
+      ProbabilityTheory.IndepFun.variance_sum]
+    match: partial
+    note: >-
+      The first is the formula of (1) with all numbers t equal to 1, which gives
+      the general one with the rules for the covariance, and the second says
+      that the matrix is positive semidefinite. The last one is (2) for
+      variables that are independent in pairs.
+    checked: 2026-12-26
+
+thm:chebyshev-inequality:
+  - decl: ProbabilityTheory.meas_ge_le_variance_div_sq
+    match: partial
+    note: >-
+      This is the first inequality. The second one is not in Mathlib.
+    checked: 2026-12-26
+
+thm:variance-of-bounded-variables:
+  - decl: [ProbabilityTheory.variance_le_sub_mul_sub,
+      ProbabilityTheory.variance_le_sq_of_bounded]
+    match: partial
+    note: >-
+      The first is the first inequality, and the second is the inequality of the
+      first and the last term. The cases of equality are not in Mathlib.
+    checked: 2026-12-26
+
+# 06-moment-generating-functions
+
+def:moment-generating-function:
+  - decl: [ProbabilityTheory.mgf, ProbabilityTheory.cgf,
+      ProbabilityTheory.integrableExpSet]
+    match: definition
+    note: >-
+      The last one is the set of the numbers t for which exp(tX) is integrable.
+      For other numbers t the functions mgf and cgf have the value 0.
+    checked: 2026-12-26
+
+prop:rules-for-moment-generating-functions:
+  - decl: [ProbabilityTheory.convex_integrableExpSet,
+      ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet,
+      ProbabilityTheory.memLp_of_mem_interior_integrableExpSet,
+      ProbabilityTheory.mgf_const_mul, ProbabilityTheory.mgf_add_const,
+      ProbabilityTheory.IndepFun.integrable_exp_mul_add,
+      ProbabilityTheory.IndepFun.mgf_add, ProbabilityTheory.IndepFun.cgf_add]
+    match: partial
+    note: >-
+      The first is the first claim of (1), the next two are (2), the next two
+      are (3), and the last three are (4). That the cumulant generating function
+      is convex is not among the declarations; the formula for its second
+      derivative gives it in the interior.
+    checked: 2026-12-26
+
+thm:holomorphic-moment-generating-function:
+  - decl: [ProbabilityTheory.integrable_cexp_mul_of_re_mem_integrableExpSet,
+      ProbabilityTheory.complexMGF,
+      ProbabilityTheory.differentiableOn_complexMGF,
+      ProbabilityTheory.iteratedDeriv_complexMGF,
+      ProbabilityTheory.iteratedDeriv_mgf_zero,
+      ProbabilityTheory.hasFPowerSeriesAt_mgf]
+    match: partial
+    note: >-
+      The last one is the power series of the moment generating function near a
+      real point in the interior. It does not say that the series converges in
+      the whole disc.
+    checked: 2026-12-26
+
+thm:uniqueness-moment-generating-functions:
+  - decl: [MeasureTheory.Measure.ext_of_complexMGF_eq,
+      ProbabilityTheory.eqOn_complexMGF_of_mgf']
+    match: partial
+    note: >-
+      The first says that the distribution is determined by the values of
+      E(exp(zX)) for all complex numbers z, and the second that these values are
+      determined on the open strip by the moment generating function. The second
+      one assumes that the two functions are equal on the whole real line.
+    checked: 2026-12-26
+
+prop:chernoff-bound:
+  - decl: [ProbabilityTheory.measure_ge_le_exp_mul_mgf,
+      ProbabilityTheory.measure_le_le_exp_mul_mgf]
+    match: same
+    note: >-
+      The two inequalities, for finite measures.
+    checked: 2026-12-26
+
+def:tilted-measure:
+  - decl: [MeasureTheory.Measure.tilted,
+      MeasureTheory.isProbabilityMeasure_tilted,
+      MeasureTheory.tilted_absolutelyContinuous,
+      MeasureTheory.absolutelyContinuous_tilted]
+    match: definition
+    note: >-
+      Defined for every function f in the place of tX. If exp(f) is not
+      integrable, then the tilted measure is 0. The last two say that the two
+      measures have the same null sets.
+    checked: 2026-12-26
+
+prop:cumulants-and-tilted-measures:
+  - decl: [ProbabilityTheory.memLp_tilted_mul,
+      ProbabilityTheory.integral_tilted_mul_self,
+      ProbabilityTheory.variance_tilted_mul, ProbabilityTheory.deriv_cgf_zero]
+    match: same
+    note: >-
+      The first three are the claims on the tilted measure, and the last is the
+      first derivative at 0. For t = 0 the tilted measure is P, so the second
+      derivative at 0 is a special case.
+    checked: 2026-12-26
+
+lem:hoeffding-lemma:
+  - decl: ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc
+    match: same
+    note: >-
+      The lemma says that X − E(X) is sub-Gaussian with the parameter (b −
+      a)²/4.
+    checked: 2026-12-26
+
+def:sub-gaussian:
+  - decl: ProbabilityTheory.HasSubgaussianMGF
+    match: definition
+    note: >-
+      The parameter is a number c ≥ 0, as on the page. The definition is a
+      special case of one for kernels and conditional expectations.
+    checked: 2026-12-26
+
+prop:rules-for-sub-gaussian-variables:
+  - decl: [ProbabilityTheory.HasSubgaussianMGF.const_mul,
+      ProbabilityTheory.HasSubgaussianMGF.add_of_indepFun,
+      ProbabilityTheory.HasSubgaussianMGF.add,
+      ProbabilityTheory.HasSubgaussianMGF.measure_ge_le]
+    match: partial
+    note: >-
+      In this order: (2), (3), (4), and the first inequality of (5). Item (1) is
+      not in Mathlib.
+    checked: 2026-12-26
+
+thm:hoeffding-inequality:
+  - decl: ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun
+    match: general
+    note: >-
+      The first inequality for independent sub-Gaussian variables. With
+      Hoeffding's lemma it gives the inequality of the page for bounded
+      variables, and the second one follows by symmetry.
+    checked: 2026-12-26
+
+# 07-usual-distributions
+
+def:probability-mass-function:
+  - decl: [PMF, PMF.toMeasure]
+    match: definition
+    note: >-
+      A probability mass function has its values in [0, ∞], with the sum 1.
+    checked: 2026-12-26
+
+prop:probability-mass-functions:
+  - decl: [PMF.support_countable, PMF.toMeasure_apply_singleton,
+      PMF.toMeasure_injective, MeasureTheory.Measure.toPMF,
+      MeasureTheory.Measure.toPMF_toMeasure, PMF.toMeasure_toPMF,
+      PMF.integral_eq_tsum]
+    match: partial
+    note: >-
+      The first two are (1), and the next four are (2). The last one is the
+      formula of (3) for functions that are integrable; the criterion for the
+      integrability is not stated there.
+    checked: 2026-12-26
+
+def:binomial-geometric-poisson:
+  - decl: [ProbabilityTheory.binomial,
+      ProbabilityTheory.binomial_real_singleton,
+      ProbabilityTheory.bernoulliMeasure,
+      ProbabilityTheory.binomial_one_eq_bernoulliMeasure,
+      ProbabilityTheory.geometricMeasure,
+      ProbabilityTheory.geometricMeasure_singleton,
+      ProbabilityTheory.poissonMeasure,
+      ProbabilityTheory.poissonMeasure_singleton]
+    match: definition
+    note: >-
+      Mathlib defines the binomial distribution as the distribution of the
+      number of elements of a random subset, and the second declaration gives
+      its values. The Bernoulli distribution is defined on any two points. The
+      other measures are defined by their values.
+    checked: 2026-12-26
+
+thm:binomial-distribution:
+  - decl: [ProbabilityTheory.binomial,
+      ProbabilityTheory.integral_of_hasLaw_binomial]
+    match: partial
+    note: >-
+      The binomial distribution is defined there as the distribution of the
+      number of successes, and its values are proved. The second declaration is
+      the expectation. The variance is not in Mathlib.
+    checked: 2026-12-26
+
+thm:sums-of-poisson-variables:
+  - decl: [ProbabilityTheory.charFun_map_cast_poissonMeasure,
+      ProbabilityTheory.poissonMeasure_conv_poissonMeasure,
+      ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure]
+    match: partial
+    note: >-
+      The first is the characteristic function in (1), and the last two are (3).
+      The formula for complex numbers and item (2) are not in Mathlib.
+    checked: 2026-12-26
+
+thm:poisson-limit-theorem:
+  - decl: ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop
+    match: partial
+    note: >-
+      This is the limit of the probabilities. The convergence in distribution is
+      not stated.
+    checked: 2026-12-26
+
+def:uniform-distribution:
+  - decl: [MeasureTheory.pdf.IsUniform, MeasureTheory.Measure.uniformOfFinset]
+    match: definition
+    note: >-
+      The first is the definition of the page for a set in a measure space, and
+      the second is the uniform distribution on a finite set.
+    checked: 2026-12-26
+
+ex:uniform-distributions:
+  - decl: MeasureTheory.pdf.IsUniform.integral_eq
+    match: partial
+    note: >-
+      The expectation of a real variable that is uniformly distributed on a set
+      is the mean of x over the set.
+    checked: 2026-12-26
+
+def:gamma-exponential-distributions:
+  - decl: [ProbabilityTheory.gammaPDFReal,
+      ProbabilityTheory.lintegral_gammaPDF_eq_one,
+      ProbabilityTheory.gammaMeasure, ProbabilityTheory.expMeasure]
+    match: definition
+    note: >-
+      The exponential distribution is defined as the gamma distribution with the
+      shape parameter 1.
+    checked: 2026-12-26
+
+thm:exponential-distributions-without-memory:
+  - decl: ProbabilityTheory.cdf_expMeasure_eq
+    match: partial
+    note: >-
+      This is the first formula of (1), in terms of the distribution function.
+      The absence of memory and item (2) are not in Mathlib.
+    checked: 2026-12-26
+
+def:beta-pareto-cauchy-distributions:
+  - decl: [ProbabilityTheory.betaMeasure,
+      ProbabilityTheory.lintegral_betaPDF_eq_one,
+      ProbabilityTheory.paretoMeasure,
+      ProbabilityTheory.lintegral_paretoPDF_eq_one,
+      ProbabilityTheory.cauchyMeasure,
+      ProbabilityTheory.integral_cauchyPDFReal_eq_one]
+    match: definition
+    note: >-
+      Each measure is followed by the proof that the integral of its density is
+      1. The Cauchy distribution with the scale 0 is defined as the point mass
+      at the centre.
+    checked: 2026-12-26
+
+# 08-independent-variables-infinite-products
+
+thm:infinite-product-measures:
+  - decl: [MeasureTheory.Measure.infinitePi,
+      MeasureTheory.Measure.infinitePi_pi, MeasureTheory.Measure.eq_infinitePi]
+    match: same
+    note: >-
+      The measure, its values, and the uniqueness. That it is a probability
+      measure is an instance.
+    checked: 2026-12-26
+
+prop:rules-for-infinite-products:
+  - decl: [MeasureTheory.Measure.infinitePi_pi_of_countable,
+      MeasureTheory.Measure.infinitePi_map_restrict',
+      MeasureTheory.Measure.infinitePi_eq_pi,
+      MeasureTheory.Measure.infinitePi_map_pi,
+      MeasureTheory.Measure.infinitePi_map_piCurry]
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last two are (3) and (4).
+      In (4) the index set is a disjoint sum of sets.
+    checked: 2026-12-26
+
+thm:independent-variables-and-products:
+  - decl: [ProbabilityTheory.iIndepFun_iff_map_fun_eq_infinitePi_map,
+      ProbabilityTheory.iIndepFun_infinitePi,
+      ProbabilityTheory.exists_hasLaw_indepFun, ProbabilityTheory.exists_iid]
+    match: same
+    note: >-
+      The first is (1). The second says that functions of the single coordinates
+      are independent for the product measure, and the third is (2). The last
+      one is (3) for any index set.
+    checked: 2026-12-26
+
+ex:infinite-coin-tossing:
+  - decl: MeasureTheory.Measure.infinitePi_singleton
+    match: partial
+    note: >-
+      The measure of a point is the product of the measures of its coordinates,
+      which gives (1). Item (2) is not in Mathlib.
+    checked: 2026-12-26
+
+def:random-subset:
+  - decl: [ProbabilityTheory.setBernoulli, ProbabilityTheory.IsSetBernoulli,
+      SimpleGraph.binomialRandom]
+    match: definition
+    note: >-
+      The first is the distribution of a random subset of a given set, as a
+      measure on the set of all subsets, and the second says that a random set
+      has this distribution. The last one is the distribution of the binomial
+      random graph.
+    checked: 2026-12-26
+
+prop:random-subsets-and-graphs:
+  - decl: [ProbabilityTheory.setBernoulli_real_singleton,
+      ProbabilityTheory.map_ncard_setBernoulli_real_singleton,
+      SimpleGraph.binomialRandom_singleton]
+    match: partial
+    note: >-
+      The first two are (1), and the last is the first claim of (2). The
+      distribution of the number of edges and the case p = 1/2 are not stated.
+    checked: 2026-12-26
+
+# 09-gaussian-measures
+
+def:normal-distribution:
+  - decl: ProbabilityTheory.gaussianReal
+    match: definition
+    note: >-
+      The parameters are the mean and the variance, which may be 0.
+    checked: 2026-12-26
+
+prop:rules-for-normal-distributions:
+  - decl: [ProbabilityTheory.complexMGF_gaussianReal,
+      ProbabilityTheory.charFun_gaussianReal,
+      ProbabilityTheory.mgf_gaussianReal,
+      ProbabilityTheory.memLp_id_gaussianReal,
+      ProbabilityTheory.integral_id_gaussianReal,
+      ProbabilityTheory.variance_id_gaussianReal,
+      ProbabilityTheory.gaussianReal_const_mul,
+      ProbabilityTheory.gaussianReal_add_const,
+      ProbabilityTheory.gaussianReal_add_gaussianReal_of_indepFun]
+    match: same
+    note: >-
+      The first three are (1), the next three are (2), the next two are (3), and
+      the last is (4).
+    checked: 2026-12-26
+
+def:gaussian-measure:
+  - decl: [ProbabilityTheory.IsGaussian, ProbabilityTheory.HasGaussianLaw]
+    match: definition
+    note: >-
+      Defined for topological vector spaces. The first says that a measure is
+      Gaussian, and the second that a random variable has a Gaussian
+      distribution. Jointly Gaussian variables are expressed by the second for
+      the variable with values in the product.
+    checked: 2026-12-26
+
+prop:rules-for-gaussian-measures:
+  - decl: [ProbabilityTheory.IsGaussian.memLp_dual,
+      ProbabilityTheory.isGaussian_iff_charFunDual_eq,
+      ProbabilityTheory.isGaussian_map, ProbabilityTheory.isGaussian_conv]
+    match: partial
+    note: >-
+      The first two are (1), where the second one uses the value 0 of an
+      integral of a function that is not integrable. The third is the linear
+      part of (2), and the last is the second claim of (3). The cases of
+      translations and of products of measures are instances without names.
+    checked: 2026-12-26
+
+thm:fernique:
+  - decl: [ProbabilityTheory.IsGaussian.exists_integrable_exp_sq,
+      ProbabilityTheory.IsGaussian.memLp_id,
+      ProbabilityTheory.IsGaussian.map_rotation_eq_self,
+      ProbabilityTheory.measure_le_mul_measure_gt_le_of_map_rotation_eq_self,
+      ProbabilityTheory.exists_integrable_exp_sq_of_map_rotation_eq_self]
+    match: same
+    note: >-
+      The first two are the statement. The others are the steps of the proof:
+      the invariance under rotations, the inequality for the tails, and the
+      theorem for every finite measure whose square is invariant under the
+      rotation by 45 degrees.
+    checked: 2026-12-26
+
+thm:mean-and-covariance-gaussian:
+  - decl: [ProbabilityTheory.IsGaussian.integrable_id,
+      ProbabilityTheory.IsGaussian.integral_dual,
+      ProbabilityTheory.covarianceBilinDual,
+      ProbabilityTheory.covarianceBilinDual_apply,
+      ProbabilityTheory.IsGaussian.charFunDual_eq',
+      ProbabilityTheory.gaussian_charFunDual_congr,
+      ProbabilityTheory.isGaussian_iff_gaussian_charFunDual,
+      ProbabilityTheory.IsGaussian.ext_covarianceBilinDual]
+    match: same
+    note: >-
+      The first five are (1), the next two are (2), and the last is (3).
+    checked: 2026-12-26
+
+thm:multivariate-normal-distributions:
+  - decl: [ProbabilityTheory.multivariateGaussian,
+      ProbabilityTheory.charFun_multivariateGaussian,
+      ProbabilityTheory.integral_id_multivariateGaussian,
+      ProbabilityTheory.covariance_eval_multivariateGaussian]
+    match: partial
+    note: >-
+      They are the existence, the characteristic function, the mean, and the
+      covariances in (1). If the matrix is not positive semidefinite, the
+      measure is defined to be a point mass. Items (2) and (3) are not among the
+      declarations.
+    checked: 2026-12-26
+
+thm:independence-of-gaussian-variables:
+  - decl: [ProbabilityTheory.iIndepFun.hasGaussianLaw,
+      ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_strongDual,
+      ProbabilityTheory.HasGaussianLaw.iIndepFun_of_covariance_eq_zero]
+    match: same
+    note: >-
+      The first is (1). The second is the converse direction in (2), and the
+      last is its case of real variables. The other direction is the rule that
+      independent variables are uncorrelated.
+    checked: 2026-12-26
+
+# 10-strong-law-of-large-numbers
+
+thm:strong-law-of-large-numbers:
+  - decl: [ProbabilityTheory.strong_law_ae_real,
+      ProbabilityTheory.strong_law_ae, ProbabilityTheory.strong_law_Lp]
+    match: same
+    note: >-
+      The first is (1) for real variables, the second is (1), and the last is
+      (2).
+    checked: 2026-12-26
+
+cor:relative-frequencies:
+  - decl: ProbabilityTheory.strong_law_ae_real
+    match: general
+    note: >-
+      The corollary is the case of the indicator functions.
+    checked: 2026-12-26
+
+# 11-central-limit-theorem
+
+lem:products-and-exponentials:
+  - decl: Complex.tendsto_pow_exp_of_isLittleO_sub_add_div
+    match: partial
+    note: >-
+      This is (2), where the condition is written with the difference of the
+      number and 1 + c/n. Item (1) is not among the declarations.
+    checked: 2026-12-26
+
+thm:central-limit-theorem:
+  - decl: [ProbabilityTheory.charFun_inv_sqrt_mul_sum,
+      ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub,
+      ProbabilityTheory.tendstoInDistribution_inv_sqrt_smul_sum_sub]
+    match: same
+    note: >-
+      The first is the characteristic function of the normalised sum. The second
+      is the theorem for real variables, and the last one is the theorem for
+      random vectors. The limit is a random variable with the normal
+      distribution. The convergence of the probabilities of intervals is not
+      stated separately.
+    checked: 2026-12-26
+
+# 12-transition-kernels
+
+def:transition-kernel:
+  - decl: [ProbabilityTheory.Kernel, ProbabilityTheory.IsMarkovKernel,
+      ProbabilityTheory.IsFiniteKernel, ProbabilityTheory.IsSFiniteKernel]
+    match: definition
+    note: >-
+      A kernel is a measurable map to the space of measures, with the same
+      σ-algebra as on the page. The others are (1), (2), and (3).
+    checked: 2026-12-27
+
+ex:kernels:
+  - decl: [ProbabilityTheory.Kernel.deterministic,
+      ProbabilityTheory.Kernel.id, ProbabilityTheory.Kernel.const,
+      ProbabilityTheory.Kernel.isSFiniteKernel_const,
+      ProbabilityTheory.Kernel.ofFunOfCountable]
+    match: partial
+    note: >-
+      The first two are (1), the next two are (2), and the last one is the first
+      claim of (3), for a countable space in which all points are measurable.
+      The matrices of (3) are not in Mathlib.
+    checked: 2026-12-27
+
+lem:integrals-against-a-kernel:
+  - decl: [Measurable.lintegral_kernel_prod_right,
+      ProbabilityTheory.Kernel.measurable_kernel_prodMk_left,
+      ProbabilityTheory.measurableSet_kernel_integrable,
+      MeasureTheory.StronglyMeasurable.integral_kernel_prod_right]
+    match: same
+    note: >-
+      The first two are (1), and the last two are (2). In Mathlib the integral
+      of a function that is not integrable is defined to be 0, so the function
+      of (2) needs no separate definition.
+    checked: 2026-12-27
+
+def:composition-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.comp, ProbabilityTheory.Kernel.compProd,
+      ProbabilityTheory.Kernel.compProd_apply, MeasureTheory.Measure.compProd,
+      MeasureTheory.Measure.compProd_apply,
+      ProbabilityTheory.Kernel.prodMkLeft,
+      ProbabilityTheory.Kernel.prodMkRight, ProbabilityTheory.Kernel.prod,
+      ProbabilityTheory.Kernel.prod_apply]
+    match: definition
+    note: >-
+      The first is the composite, the next four are the products of (2) with
+      their values, and the last four are the kernels that do not depend on one
+      variable, and the product measure. The composite of a kernel and a measure
+      is the measure Measure.bind, with a notation of its own. If a kernel is
+      not s-finite, then the product is defined to be 0.
+    checked: 2026-12-27
+
+thm:products-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.IsSFiniteKernel.compProd,
+      ProbabilityTheory.Kernel.IsFiniteKernel.compProd,
+      ProbabilityTheory.Kernel.IsMarkovKernel.compProd,
+      ProbabilityTheory.Kernel.lintegral_compProd,
+      ProbabilityTheory.integrable_compProd_iff,
+      ProbabilityTheory.integral_compProd,
+      ProbabilityTheory.Kernel.compProd_assoc,
+      ProbabilityTheory.Kernel.fst_compProd_apply,
+      ProbabilityTheory.Kernel.fst_compProd,
+      ProbabilityTheory.Kernel.comp_eq_snd_compProd]
+    match: same
+    note: >-
+      In this order: the three claims of (1); (2); the criterion and the formula
+      of (3); (4), where the two sides are compared by the bijection of the two
+      triple products; and three claims of (5). The criterion for integrability
+      is stated with the integrability of the inner integrals.
+    checked: 2026-12-27
+
+prop:composition-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.IsFiniteKernel.comp,
+      ProbabilityTheory.Kernel.IsSFiniteKernel.comp,
+      ProbabilityTheory.Kernel.IsMarkovKernel.comp,
+      ProbabilityTheory.Kernel.comp_assoc, ProbabilityTheory.Kernel.id_comp,
+      ProbabilityTheory.Kernel.comp_id,
+      ProbabilityTheory.Kernel.deterministic_comp_eq_map,
+      ProbabilityTheory.Kernel.comp_deterministic_eq_comap,
+      ProbabilityTheory.Kernel.lintegral_comp,
+      ProbabilityTheory.Kernel.ext_fun]
+    match: same
+    note: >-
+      In this order: the claims of (1), the associative law and the two
+      identities of (2), the two formulas of (3), and two claims of (4). The
+      formula for the composite of a kernel and a measure is
+      Measure.lintegral_bind.
+    checked: 2026-12-27
+
+cor:chapman-kolmogorov:
+  - decl: [ProbabilityTheory.Kernel.pow_add,
+      ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral]
+    match: same
+    note: >-
+      The powers are those of the monoid of the kernels from a space to itself.
+      In the second formula the roles of m and n are exchanged.
+    checked: 2026-12-27
+
+thm:deterministic-kernels:
+  - decl: [ProbabilityTheory.IsDeterministic,
+      ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure,
+      ProbabilityTheory.Kernel.IsDeterministic.exists_eq_deterministic,
+      ProbabilityTheory.Kernel.comp_parallelComp_comp_copy]
+    match: partial
+    note: >-
+      The first is the condition (b), written with the kernel that copies a
+      point. The second is (1), for finite kernels; the third is the existence
+      of the map in (2), for standard Borel spaces; and the last is (3). The
+      more general spaces of (2) are not treated there.
+    checked: 2026-12-27
+
+thm:representation-of-kernels:
+  - decl: ProbabilityTheory.Kernel.exists_measurable_map_eq_unitInterval
+    match: same
+    note: >-
+      The measure on the unit interval is Lebesgue measure.
+    checked: 2026-12-27
+
+prop:kernels-with-density:
+  - decl: [ProbabilityTheory.Kernel.withDensity,
+      ProbabilityTheory.Kernel.withDensity_apply,
+      ProbabilityTheory.Kernel.IsSFiniteKernel.withDensity,
+      ProbabilityTheory.Kernel.isFiniteKernel_withDensity_of_bounded,
+      ProbabilityTheory.Kernel.lintegral_withDensity,
+      MeasureTheory.Measure.withDensity_compProd_withDensity]
+    match: partial
+    note: >-
+      The first two are the definition, the next two are (1), and the last two
+      are (2) and (3). In (1) the density has finite values there, and in (3) it
+      is assumed that the kernel with the density is s-finite.
+    checked: 2026-12-27
+
+def:invariant-measure-of-kernel:
+  - decl: [ProbabilityTheory.Kernel.Invariant,
+      ProbabilityTheory.Kernel.IsReversible]
+    match: definition
+    note: >-
+      The two definitions are the same as on the page.
+    checked: 2026-12-27
+
+prop:invariant-measures-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.Invariant.comp,
+      ProbabilityTheory.Kernel.IsReversible.invariant]
+    match: partial
+    note: >-
+      These are the first claim of (1), and (2). Items (3) and (4) are not among
+      the declarations.
+    checked: 2026-12-27
+
+def:irreducible-kernel:
+  - decl: ProbabilityTheory.Kernel.IsIrreducible
+    match: definition
+    note: >-
+      The integer n may be 0, as on the page.
+    checked: 2026-12-27
+
+prop:irreducible-kernels:
+  - decl: ProbabilityTheory.Kernel.isIrreducible_of_le_measure
+    match: partial
+    note: >-
+      This is (2) for a measure that is at most the given one, and not only
+      absolutely continuous. Items (1) and (3) are not in Mathlib.
+    checked: 2026-12-27
+
+# 13-regular-conditional-distributions
+
+def:regular-conditional-distribution:
+  - decl: [ProbabilityTheory.HasCondDistrib, ProbabilityTheory.condDistrib,
+      ProbabilityTheory.condExpKernel]
+    match: definition
+    note: >-
+      The first says that a kernel is a conditional distribution of one variable
+      given another one, by the distribution of the pair. The second is a choice
+      of a conditional distribution for a variable with values in a standard
+      Borel space, and the last is a choice of a regular conditional probability
+      on a standard Borel space.
+    checked: 2026-12-27
+
+thm:existence-of-conditional-distributions:
+  - decl: [ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd,
+      ProbabilityTheory.compProd_map_condDistrib,
+      ProbabilityTheory.condDistrib_ae_eq_condExp,
+      ProbabilityTheory.condExpKernel_ae_eq_condExp]
+    match: partial
+    note: >-
+      The first gives the uniqueness, and with it (1) for standard Borel spaces.
+      The next two are the existence for a random variable, and the last one is
+      the existence given a σ-algebra, for the identity map of a standard Borel
+      space.
+    checked: 2026-12-27
+
+thm:conditional-expectations-as-integrals:
+  - decl: [ProbabilityTheory.condExp_prod_ae_eq_integral_condDistrib,
+      ProbabilityTheory.condExp_ae_eq_integral_condDistrib,
+      MeasureTheory.Integrable.condDistrib_ae,
+      ProbabilityTheory.condExp_ae_eq_integral_condExpKernel]
+    match: partial
+    note: >-
+      The first is the formula of (1) for functions with values in a Banach
+      space, the second is the last claim, and the third is the integrability in
+      (1). The last one is the formula of (2) for a function on the probability
+      space, which is a standard Borel space there. Functions with values in [0,
+      ∞] are not treated.
+    checked: 2026-12-27
+
+prop:rules-for-conditional-distributions:
+  - decl: [ProbabilityTheory.condDistrib_comp_map,
+      ProbabilityTheory.HasCondDistrib.comp_left,
+      ProbabilityTheory.condDistrib_comp,
+      ProbabilityTheory.condDistrib_comp_self,
+      ProbabilityTheory.condDistrib_apply_of_ne_zero]
+    match: partial
+    note: >-
+      In this order: (1), (2) in two forms, the first claim of (4), and (5).
+      Item (3) and the converse in (4) are not among the declarations.
+    checked: 2026-12-27
+
+prop:conditional-probabilities-on-atoms:
+  - decl: [ProbabilityTheory.condExpKernel,
+      ProbabilityTheory.condExpKernel_ae_eq_condExp,
+      ProbabilityTheory.condExpKernel_comp_trim]
+    match: partial
+    note: >-
+      These are the existence and the formula for P(A). The claim on the atoms
+      is not in Mathlib.
+    checked: 2026-12-27
+
+def:conditional-variance:
+  - decl: ProbabilityTheory.condVar
+    match: definition
+    note: >-
+      The same definition, for a measure that is σ-finite on the smaller
+      σ-algebra. The function is 0 if the square is not integrable.
+    checked: 2026-12-27
+
+thm:law-of-total-variance:
+  - decl: [ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp,
+      ProbabilityTheory.condVar_of_ae_eq_zero_or_one,
+      ProbabilityTheory.integral_condVar_add_variance_condExp]
+    match: partial
+    note: >-
+      The first two are the two parts of (1), and the third one is (2). Item (3),
+      on the regular conditional distribution, is not stated in Mathlib.
+    checked: 2026-12-27
+
+# 14-conditional-independence
+
+def:conditional-independence:
+  - decl: [ProbabilityTheory.iCondIndep, ProbabilityTheory.iCondIndep_iff,
+      ProbabilityTheory.CondIndep, ProbabilityTheory.iCondIndepFun,
+      ProbabilityTheory.iCondIndepFun_iff_condExp_inter_preimage_eq_mul,
+      ProbabilityTheory.CondIndepFun, ProbabilityTheory.iCondIndepSet]
+    match: definition
+    note: >-
+      In Mathlib the probability space is a standard Borel space, because the
+      definition uses a regular conditional probability. The second and the
+      fifth declaration are the definition of the page, with conditional
+      probabilities.
+    checked: 2026-12-27
+
+prop:rules-for-conditional-independence:
+  - decl: [ProbabilityTheory.condIndep_of_condIndep_of_le_left,
+      ProbabilityTheory.condIndep_of_condIndep_of_le_right,
+      ProbabilityTheory.CondIndepFun.comp,
+      ProbabilityTheory.condIndepFun_of_measurable_left]
+    match: partial
+    note: >-
+      The first three are (2) for two σ-algebras and for two random variables,
+      and the last one is (3) for random variables. The other items are not
+      among the declarations. In Mathlib the probability space is a standard
+      Borel space, because the definition uses a regular conditional
+      probability.
+    checked: 2026-12-27
+
+thm:conditional-independence-pi-systems:
+  - decl: [ProbabilityTheory.iCondIndepSets.iCondIndep,
+      ProbabilityTheory.CondIndepSets.condIndep,
+      ProbabilityTheory.condIndep_iSup_of_disjoint]
+    match: partial
+    note: >-
+      The first is (1), and the second is (1) for two σ-algebras. The last one
+      is (2) for two disjoint sets of indices and conditionally independent
+      σ-algebras. In Mathlib the probability space is a standard Borel space,
+      because the definition uses a regular conditional probability.
+    checked: 2026-12-27
+
+thm:conditional-independence-and-distributions:
+  - decl: [ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib,
+      ProbabilityTheory.condIndepFun_iff_condDistrib_prod_ae_eq_prodMkRight]
+    match: partial
+    note: >-
+      The first is the equivalence of (a) and (b), written with the distribution
+      of the three variables, and the second is the equivalence of (a) and (c).
+      In Mathlib the probability space is a standard Borel space, because the
+      definition uses a regular conditional probability.
+    checked: 2026-12-27
+
+# 15-ionescu-tulcea-theorem
+
+def:kernels-of-finite-trajectories:
+  - decl: [ProbabilityTheory.Kernel.partialTraj,
+      ProbabilityTheory.Kernel.partialTraj_self,
+      ProbabilityTheory.Kernel.partialTraj_succ_of_le]
+    match: definition
+    note: >-
+      The kernel is defined for all m and n; if n is less than m, then it
+      restricts the sequence. The last declaration is the recursion of the page,
+      where the new coordinate is added with the product of the identity and the
+      kernel.
+    checked: 2026-12-27
+
+prop:kernels-of-finite-trajectories:
+  - decl: [ProbabilityTheory.Kernel.lmarginalPartialTraj,
+      ProbabilityTheory.Kernel.lmarginalPartialTraj_succ,
+      ProbabilityTheory.Kernel.partialTraj_comp_partialTraj,
+      ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂]
+    match: partial
+    note: >-
+      The first two are the integral of (1) and its value for one step, and the
+      last two are (2) and (3). The formula of (1) for several steps is not
+      written out in Mathlib.
+    checked: 2026-12-27
+
+thm:ionescu-tulcea:
+  - decl: [ProbabilityTheory.Kernel.traj,
+      ProbabilityTheory.Kernel.traj_map_frestrictLe,
+      ProbabilityTheory.Kernel.eq_traj]
+    match: same
+    note: >-
+      The first is the kernel, the second is its property, and the last one says
+      that it is the only kernel with this property. The spaces are not assumed
+      to be nonempty.
+    checked: 2026-12-27
+
+cor:random-sequence-from-kernels:
+  - decl: [ProbabilityTheory.Kernel.trajMeasure,
+      ProbabilityTheory.Kernel.map_frestrictLe_trajMeasure_compProd_eq_map_trajMeasure]
+    match: partial
+    note: >-
+      The first is the measure P, and the second is the recursion for the
+      distributions of its initial parts. The uniqueness and the formula with
+      the integrals are not stated there.
+    checked: 2026-12-27
+
+prop:conditional-expectations-of-trajectories:
+  - decl: [ProbabilityTheory.Kernel.condExp_traj,
+      ProbabilityTheory.Kernel.condDistrib_trajMeasure]
+    match: partial
+    note: >-
+      The first is the formula for the kernels π, that is, for a sequence with a
+      given initial part. The second is the last claim of the page, for standard
+      Borel spaces.
+    checked: 2026-12-27
+
+# 16-filtrations-and-stopping-times
+
+def:filtration:
+  - decl: [MeasureTheory.Filtration, MeasureTheory.Filtration.rightCont,
+      MeasureTheory.Filtration.IsRightContinuous,
+      MeasureTheory.Filtration.IsComplete]
+    match: definition
+    note: >-
+      In Mathlib the times can be the elements of any preordered set. The
+      right-continuous filtration is defined such that it is the given one at
+      the times that are not limits of later times, as for the natural numbers.
+    checked: 2026-12-27
+
+def:adapted-process:
+  - decl: [MeasureTheory.Adapted, MeasureTheory.Filtration.natural,
+      MeasureTheory.IsProgressive, MeasureTheory.Filtration.predictable,
+      MeasureTheory.IsStronglyPredictable]
+    match: definition
+    note: >-
+      In this order: adapted processes, the natural filtration, progressive
+      processes, the predictable σ-algebra, and predictable processes. The
+      natural filtration and predictable processes are defined for strongly
+      measurable functions with values in topological spaces.
+    checked: 2026-12-27
+
+prop:adapted-progressive-predictable:
+  - decl: [MeasureTheory.IsProgressive.adapted,
+      MeasureTheory.StronglyAdapted.isStronglyProgressive_of_discrete,
+      MeasureTheory.IsStronglyPredictable.isStronglyProgressive,
+      MeasureTheory.IsStronglyPredictable.iff_measurable_add_one,
+      MeasureTheory.StronglyAdapted.isStronglyProgressive_of_continuous]
+    match: partial
+    note: >-
+      In this order: the two claims of (1), (2), (3), and (4) for processes with
+      continuous paths. Paths that are continuous from one side only are not
+      treated. From the second declaration on, the processes are strongly
+      measurable.
+    checked: 2026-12-27
+
+def:stopping-time:
+  - decl: [MeasureTheory.IsStoppingTime,
+      MeasureTheory.IsStoppingTime.measurableSpace]
+    match: definition
+    note: >-
+      The two definitions are the same as on the page, for times in any
+      preordered set.
+    checked: 2026-12-27
+
+prop:rules-for-stopping-times:
+  - decl: [MeasureTheory.isStoppingTime_of_measurableSet_eq,
+      MeasureTheory.isStoppingTime_of_measurableSet_lt_of_isRightContinuous,
+      MeasureTheory.isStoppingTime_const,
+      MeasureTheory.IsStoppingTime.measurableSpace_const,
+      MeasureTheory.IsStoppingTime.max, MeasureTheory.IsStoppingTime.min,
+      MeasureTheory.IsStoppingTime.add, MeasureTheory.IsStoppingTime.iInf,
+      MeasureTheory.IsStoppingTime.measurable,
+      MeasureTheory.IsStoppingTime.measurableSet_stopping_time_le_min,
+      MeasureTheory.IsStoppingTime.measurableSet_eq_stopping_time_min,
+      MeasureTheory.IsStoppingTime.measurableSpace_min,
+      MeasureTheory.IsStoppingTime.measurableSpace_mono,
+      MeasureTheory.IsStoppingTime.measurableSet_inter_le]
+    match: partial
+    note: >-
+      The first two are (1), the next six are (2), the next three are (3), and
+      the last three are (4). The sum of two stopping times is treated for
+      countable sets of times only. The supremum of a sequence is not among the
+      declarations.
+    checked: 2026-12-27
+
+thm:hitting-times:
+  - decl: MeasureTheory.Adapted.isStoppingTime_hittingAfter
+    match: partial
+    note: >-
+      This is (1), for the first time after a fixed time. Items (2) and (3), for
+      the times in [0, ∞), are not in Mathlib.
+    checked: 2026-12-27
+
+def:stopped-process:
+  - decl: [MeasureTheory.stoppedProcess, MeasureTheory.stoppedValue]
+    match: definition
+    note: >-
+      The value of the process at the time τ is defined everywhere there: where
+      τ is infinite, it is the value at an arbitrary time.
+    checked: 2026-12-27
+
+prop:measurability-of-stopped-processes:
+  - decl: [MeasureTheory.IsStronglyProgressive.stoppedProcess,
+      MeasureTheory.measurable_stoppedValue]
+    match: partial
+    note: >-
+      The two claims, for processes with values in a metrizable space. Processes
+      with values in a metrizable space are strongly measurable there.
+    checked: 2026-12-27
+
+prop:conditional-expectations-at-stopping-times:
+  - decl: [MeasureTheory.condExp_min_stopping_time_ae_eq_restrict_le,
+      MeasureTheory.condExp_stopping_time_ae_eq_restrict_eq]
+    match: general
+    note: >-
+      These are (1) and (2), for measures that need not be finite and for more
+      general sets of times.
+    checked: 2026-12-27
+
+# 17-martingales
+
+def:martingale:
+  - decl: [MeasureTheory.Martingale, MeasureTheory.Submartingale,
+      MeasureTheory.Supermartingale]
+    match: definition
+    note: >-
+      Supermartingales are defined directly there. The set of times can be any
+      preordered set, and the values of a submartingale can lie in an ordered
+      Banach space.
+    checked: 2026-12-27
+
+prop:rules-for-martingales:
+  - decl: [MeasureTheory.martingale_nat, MeasureTheory.submartingale_nat,
+      MeasureTheory.Submartingale.add,
+      MeasureTheory.Submartingale.smul_nonneg,
+      MeasureTheory.Submartingale.sup,
+      MeasureTheory.Submartingale.setIntegral_le, MeasureTheory.martingale_iff]
+    match: partial
+    note: >-
+      The first two are (1), and the others are (2), where the inequality for
+      the expectations holds on every event of the earlier σ-algebra. Items (3)
+      and (4) are not among the declarations.
+    checked: 2026-12-27
+
+ex:martingales:
+  - decl: MeasureTheory.martingale_condExp
+    match: partial
+    note: >-
+      This is (3).
+    checked: 2026-12-27
+
+thm:doob-decomposition:
+  - decl: [MeasureTheory.predictablePart, MeasureTheory.martingalePart,
+      MeasureTheory.isPredictable_predictablePart,
+      MeasureTheory.martingale_martingalePart,
+      MeasureTheory.martingalePart_add_predictablePart,
+      MeasureTheory.martingalePart_add_ae_eq,
+      MeasureTheory.predictablePart_add_ae_eq,
+      MeasureTheory.Submartingale.monotone_predictablePart]
+    match: partial
+    note: >-
+      The first two define the processes by the formula of the page, the next
+      three are the existence, the next two are the uniqueness, and the last one
+      is one direction of the last sentence. The other direction is not among
+      the declarations.
+    checked: 2026-12-27
+
+prop:martingale-transforms:
+  - decl: MeasureTheory.Submartingale.sum_smul_sub'
+    match: partial
+    note: >-
+      This is the claim for submartingales, with one bound for all the variables
+      of the predictable process. The claim for martingales is not stated there.
+    checked: 2026-12-27
+
+thm:optional-stopping:
+  - decl: [MeasureTheory.Submartingale.stoppedProcess,
+      MeasureTheory.Submartingale.integrable_stoppedValue,
+      MeasureTheory.Submartingale.expected_stoppedValue_mono,
+      MeasureTheory.submartingale_of_expected_stoppedValue_mono]
+    match: partial
+    note: >-
+      The first is (1) for submartingales, the next two are (2) for
+      submartingales, and the last one is (3). Item (4) is not in Mathlib.
+    checked: 2026-12-27
+
+thm:optional-sampling:
+  - decl: MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp
+    match: partial
+    note: >-
+      This is the theorem for martingales, for more general sets of times. The
+      inequality for submartingales is not in Mathlib.
+    checked: 2026-12-27
+
+thm:doob-maximal-inequality:
+  - decl: MeasureTheory.maximal_ineq
+    match: partial
+    note: >-
+      This is the first inequality of (1), for submartingales with nonnegative
+      values. Items (2) and (3) are not among the declarations.
+    checked: 2026-12-27
+
+thm:azuma-hoeffding-inequality:
+  - decl: [ProbabilityTheory.HasSubgaussianMGF.sum_of_hasCondSubgaussianMGF,
+      ProbabilityTheory.measure_sum_ge_le_of_hasCondSubgaussianMGF]
+    match: partial
+    note: >-
+      The first gives the parameter of the sum, and the second the bound for the
+      last partial sum. They are stated for adapted variables that are
+      conditionally sub-Gaussian; by Hoeffding’s lemma this holds for the
+      bounded differences of the page. The maximum of the partial sums is not
+      treated.
+    checked: 2026-12-27
+
+# 18-convergence-of-martingales
+
+def:upcrossings:
+  - decl: [MeasureTheory.upcrossingsBefore, MeasureTheory.upcrossings]
+    match: definition
+    note: >-
+      The numbers are defined there by the successive times at which the
+      sequence passes a and b, and the first one counts the upcrossings that are
+      complete before the time N.
+    checked: 2026-12-27
+
+lem:upcrossings-and-limits:
+  - decl: [MeasureTheory.tendsto_of_upcrossings_lt_top,
+      MeasureTheory.upcrossings_eq_top_of_frequently_lt]
+    match: partial
+    note: >-
+      The first is one direction, for a finite limit, under the additional
+      assumption that the lower limit of the absolute values is finite. The
+      second contains the other direction.
+    checked: 2026-12-27
+
+thm:upcrossing-inequality:
+  - decl: [MeasureTheory.Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part,
+      MeasureTheory.Submartingale.mul_lintegral_upcrossings_le_lintegral_pos_part]
+    match: partial
+    note: >-
+      The first is the inequality without the second term on the right-hand
+      side. The second is the inequality for the number of all upcrossings.
+    checked: 2026-12-27
+
+thm:martingale-convergence:
+  - decl: [MeasureTheory.Submartingale.exists_ae_tendsto_of_bdd,
+      MeasureTheory.Submartingale.ae_tendsto_limitProcess,
+      MeasureTheory.Submartingale.memLp_limitProcess]
+    match: partial
+    note: >-
+      The hypothesis there is that the norms in L¹ are bounded, which is
+      equivalent for submartingales, as the proof on the page shows. The last
+      declaration contains the integrability of the limit. Nonnegative
+      supermartingales are not mentioned.
+    checked: 2026-12-27
+
+thm:uniformly-integrable-martingales:
+  - decl: [MeasureTheory.Submartingale.tendsto_eLpNorm_one_limitProcess,
+      MeasureTheory.Submartingale.ae_tendsto_limitProcess_of_uniformIntegrable,
+      MeasureTheory.Martingale.eq_condExp_of_tendsto_eLpNorm,
+      MeasureTheory.Martingale.ae_eq_condExp_limitProcess,
+      MeasureTheory.Integrable.uniformIntegrable_condExp_filtration]
+    match: partial
+    note: >-
+      In this order: (a) implies (b), for submartingales; the convergence almost
+      everywhere; (b) implies (c); the formula for the members of the
+      martingale; and (c) implies (a). The converse in the last sentence is not
+      among the declarations.
+    checked: 2026-12-27
+
+thm:levy-convergence-theorem:
+  - decl: [MeasureTheory.tendsto_ae_condExp,
+      MeasureTheory.tendsto_eLpNorm_condExp]
+    match: partial
+    note: >-
+      The two claims of (1), for real functions. Item (2), for decreasing
+      sequences, is not in Mathlib.
+    checked: 2026-12-27
+
+cor:levy-zero-one-law:
+  - decl: MeasureTheory.Integrable.tendsto_ae_condExp
+    match: general
+    note: >-
+      This is the convergence for every integrable function that is measurable
+      with respect to the σ-algebra generated by the filtration. The page has
+      the case of an indicator function.
+    checked: 2026-12-27
+
+thm:martingale-convergence-in-lebesgue-spaces:
+  - decl: MeasureTheory.Submartingale.memLp_limitProcess
+    match: partial
+    note: >-
+      This says that the limit belongs to the Lebesgue space. The convergence of
+      the norms is not in Mathlib.
+    checked: 2026-12-27
+
+thm:densities-along-partitions:
+  - decl: [ProbabilityTheory.Kernel.tendsto_m_density,
+      ProbabilityTheory.Kernel.setIntegral_density]
+    match: partial
+    note: >-
+      The first is the convergence almost everywhere in (2), for the partitions
+      that are made from a countable family of generators of the σ-algebra, and
+      for a measure that is at most μ. This measure is the section of a kernel
+      over a measurable set; the second says that the limit is its density.
+    checked: 2026-12-27
+
+thm:martingales-with-bounded-increments:
+  - decl: [MeasureTheory.Submartingale.bddAbove_iff_exists_tendsto,
+      MeasureTheory.Martingale.bddAbove_range_iff_bddBelow_range]
+    match: partial
+    note: >-
+      The first is (1), for submartingales whose increments have bounded
+      absolute values. With the second it gives (2).
+    checked: 2026-12-27
+
+thm:conditional-borel-cantelli:
+  - decl: MeasureTheory.ae_mem_limsup_atTop_iff
+    match: same
+    note: >-
+      The events are numbered from 0 there, and the conditional probabilities
+      are written as conditional expectations of indicator functions.
+    checked: 2026-12-27
+
+# 19-gaussian-processes
+
+def:finite-dimensional-distributions:
+  - decl: ProbabilityTheory.Indistinguishable
+    match: definition
+    note: >-
+      This is the last definition of the page. Modifications have no name there,
+      and the law of a process is written as an image measure.
+    checked: 2026-12-27
+
+prop:comparison-of-processes:
+  - decl: [ProbabilityTheory.map_eq_iff_forall_finset_map_restrict_eq,
+      ProbabilityTheory.Indistinguishable.ae_eq_eval,
+      ProbabilityTheory.map_eq_of_forall_ae_eq]
+    match: partial
+    note: >-
+      The first is (1), and the other two are the claims of (2). Item (3) is not
+      among the declarations.
+    checked: 2026-12-27
+
+def:gaussian-process:
+  - decl: ProbabilityTheory.IsGaussianProcess
+    match: definition
+    note: >-
+      The definition there asks that the restriction to every finite set of
+      indices has a Gaussian distribution. The values can lie in a topological
+      vector space.
+    checked: 2026-12-27
+
+prop:rules-for-gaussian-processes:
+  - decl: [ProbabilityTheory.IsGaussianProcess.congr,
+      ProbabilityTheory.IsGaussianProcess.of_isGaussianProcess,
+      ProbabilityTheory.IsGaussianProcess.comp_right,
+      ProbabilityTheory.IsGaussianProcess.smul]
+    match: partial
+    note: >-
+      The first is the claim of (2) on modifications. The others are (3) without
+      the constants. Items (1) and (4) are not among the declarations.
+    checked: 2026-12-27
+
+thm:independence-in-gaussian-processes:
+  - decl: [ProbabilityTheory.IsGaussianProcess.iIndepFun_of_covariance_eq_zero,
+      ProbabilityTheory.IsGaussianProcess.indepFun_of_covariance_eq_zero]
+    match: partial
+    note: >-
+      These are the sufficiency of the condition, for a family of processes and
+      for two processes. The other direction holds for all square integrable
+      variables.
+    checked: 2026-12-27
+
+ex:covariance-functions:
+  - decl: ProbabilityTheory.BrownianReal.posSemidef_covMatrix
+    match: partial
+    note: >-
+      This is the positive semidefiniteness of the function in (3).
+    checked: 2026-12-27
+
+def:independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements
+    match: definition
+    note: >-
+      The set of times can be any preordered set. Stationary increments are not
+      defined there.
+    checked: 2026-12-27
+
+prop:rules-for-independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements.indepFun_eval_sub
+    match: partial
+    note: >-
+      This is the part of (1) that concerns one earlier value of the process.
+    checked: 2026-12-27
+
+thm:gaussian-processes-with-independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements.isGaussianProcess
+    match: partial
+    note: >-
+      This is (1), also for processes with values in a separable Banach space.
+      Item (2) is proved in Mathlib only for Brownian motion.
+    checked: 2026-12-27
+
+# 20-kolmogorov-continuity-theorem
+
+def:kolmogorov-condition:
+  - decl: [ProbabilityTheory.IsKolmogorovProcess,
+      ProbabilityTheory.IsAEKolmogorovProcess]
+    match: definition
+    note: >-
+      The first asks also that the pairs of values are measurable, which holds
+      for separable spaces. The second is the condition up to modification.
+    checked: 2026-12-27
+
+thm:processes-with-continuous-paths:
+  - decl: [ContinuousMap.borel_eq_iSup_comap_eval,
+      ContinuousMap.measurable_iff_eval]
+    match: partial
+    note: >-
+      The first is (1), for the compact-open topology on the continuous maps
+      between more general spaces, and the second is the first claim of (2). The
+      other claims are not among the declarations.
+    checked: 2026-12-27
+
+# 21-brownian-motion
+
+def:brownian-motion:
+  - decl: [ProbabilityTheory.IsPreBrownianReal,
+      ProbabilityTheory.IsBrownianReal,
+      ProbabilityTheory.IsPreBrownianReal.eval_zero_ae_eq_zero,
+      ProbabilityTheory.IsPreBrownianReal.hasIndepIncrements,
+      ProbabilityTheory.IsPreBrownianReal.hasLaw_sub,
+      ProbabilityTheory.HasIndepIncrements.isPreBrownianReal_of_hasLaw]
+    match: definition
+    note: >-
+      The first declaration describes the processes with the properties (1) and
+      (2) by their finite-dimensional distributions, and the second one adds
+      (3). The others show that the first is equivalent to (1) and (2).
+    checked: 2026-12-27
+
+prop:brownian-motion-as-gaussian-process:
+  - decl: [ProbabilityTheory.IsPreBrownianReal.isGaussianProcess,
+      ProbabilityTheory.IsPreBrownianReal.integral_eval,
+      ProbabilityTheory.IsPreBrownianReal.covariance_eval,
+      ProbabilityTheory.IsGaussianProcess.isPreBrownianReal_of_covariance]
+    match: same
+    note: >-
+      The first three are one direction, and the last one is the other. The last
+      sentence is part of the definition in Mathlib.
+    checked: 2026-12-27
+
+prop:symmetries-of-brownian-motion:
+  - decl: [ProbabilityTheory.IsBrownianReal.neg,
+      ProbabilityTheory.IsBrownianReal.smul,
+      ProbabilityTheory.IsBrownianReal.shift,
+      ProbabilityTheory.IsPreBrownianReal.inv]
+    match: partial
+    note: >-
+      In this order: (1), (2), (3), and (4), where the last one concerns only
+      the finite-dimensional distributions. The two last claims are not among
+      the declarations.
+    checked: 2026-12-27
+
+thm:markov-property-of-brownian-motion:
+  - decl: ProbabilityTheory.IsPreBrownianReal.indepFun_shift
+    match: partial
+    note: >-
+      This is the independence in (1), with the σ-algebra of the values up to
+      the time a. Items (2) and (3) are not in Mathlib.
+    checked: 2026-12-27

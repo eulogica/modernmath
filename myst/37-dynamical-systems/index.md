@@ -1,12 +1,12 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
 # Dynamical systems and ergodic theory
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat the classification of
+Mathematics Subject Classification. Its pages treat the classification of
 measure-preserving actions, in the sub-area 37Axx Ergodic theory, and, in the
 sub-area 37Bxx Topological dynamics, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
@@ -14,10 +14,9 @@ of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, th
 fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area
-with its sub-areas and subjects. *37Axx Ergodic theory* treats the
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area with
+its sub-areas and subjects. *37Axx Ergodic theory* treats the
 [classification of measure-preserving actions](#sec-measure-preserving-classification)
 up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* introduces
 [flows](#sec-flows), [minimal flows](#sec-minimal),
@@ -40,36 +39,43 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 [discrete groups](#sec-discrete). It ends with groups from analysis and
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
 [groups of continuous maps](#sec-maps-transformations),
-[automorphism groups of C\*-algebras](#sec-operator-algebras) and
+[automorphism groups of C\*-algebras](#sec-operator-algebras), and
 [inductive limits of compact Lie groups](#sec-inductive-limits), and closes
 with the Borel complexity of
 [topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
 [the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
 flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
 and of [wreath products](#sec-wreath-umf).
+Three more pages treat the
+[fixed points of elements of finite order](#sec-torsion-fixed-points) in flows, with groups that have no free
+action on a compact space, minimal flows with [meagre orbits](#sec-meagre-orbits) and what they say on the
+universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurrence) of sets of integers.
 *37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
-Many of the groups studied here are Polish groups, the subject of entries of
+Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
 whose uniform structures ({prf:ref}`def-uniform-structure`) are those of the
-entry on topological entropy; the
-area [Group theory and generalizations](#sec-about-group-theory) has an entry
+page on topological entropy; the
+area [Group theory and generalizations](#sec-about-group-theory) has a page
 on [automorphism groups of countable structures](#sec-automorphism-groups).
 The [AF algebras](#sec-af-algebras) and the
 [Cuntz algebras](#sec-cuntz-algebras), whose automorphism groups appear in this
 area, are introduced in the area
-[Functional analysis](#sec-about-functional-analysis). The entries on
+[Functional analysis](#sec-about-functional-analysis). The pages on
 measure-preserving actions and on subshifts measure classification problems by
 the Borel reducibility of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic), with the
 [countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
+The [groups whose topology is determined by a sequence of compact sets](#sec-k-omega-groups) are introduced in the
+area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#sec-borsuk-ulam) in the area
+[Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except in the entries on topological entropy and on fixed points and periodic
+except on the pages about topological entropy and on fixed points and periodic
 points, which say so. Actions
-are left actions. Conventions on left and right uniform structures differ
-across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
+are left actions. Which uniform structure of a group is called left and which right is
+a matter of convention; the names used here are fixed in {prf:ref}`def-ruc`.
 
 ```{toctree}
 :maxdepth: 1
@@ -77,3 +83,36 @@ across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
 
 [0-9]*
 ```
+
+% history
+
+Topological dynamics goes back to Poincaré and to Birkhoff, whose first paper on it is of 1912
+{cite:p}`Birkhoff1912`. Its first systems were given by differential equations; the book of
+Gottschalk and Hedlund of 1955 treats actions of arbitrary topological groups
+{cite:p}`GottschalkHedlund1955`. Ellis introduced the universal minimal flow in 1960, for
+discrete groups {cite:p}`Ellis1960`, and Veech proved in 1977 that every locally compact group
+acts freely on a compact space {cite:p}`Veech1977`.
+
+At the other extreme are the groups whose flows all have fixed points. Herer and Christensen
+found the first of them in 1975 {cite:p}`HererChristensen1975`, and Gromov and Milman in 1983 a
+method, the concentration of measure, which applies to the unitary group of a Hilbert space
+{cite:p}`GromovMilman1983`. Giordano and Pestov applied it to groups from operator algebras and
+ergodic theory {cite:p}`GiordanoPestov2007`. Pestov showed in 1998 how Ramsey's theorem leads to
+further examples {cite:p}`Pestov1998`, Glasner and Weiss described the universal minimal flow of
+$S_\infty$ in 2002 {cite:p}`GlasnerWeiss2002`, and Kechris, Pestov, and Todorcevic explained both
+results in 2005 by a correspondence with structural Ramsey theory {cite:p}`KPT2005`. Ben Yaacov,
+Melleray, and Tsankov proved in 2017 that a metrizable universal minimal flow of a Polish group
+has a comeagre orbit {cite:p}`BYMT2017`.
+
+In ergodic theory Halmos asked in 1956 when two measure-preserving transformations are conjugate
+{cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
+transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
+equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in
+1965 by Adler, Konheim, and McAndrew {cite:p}`AdlerKonheimMcAndrew1965`, and Clemens determined
+the complexity of conjugacy of subshifts over the integers in 2009 {cite:p}`Clemens2009`.
+
+Many results of the last pages, on groups of continuous and of measurable maps, automorphism
+groups of C*-algebras, inductive limits, wreath products, fixed points of elements of finite order,
+meagre orbits, and minimal homeomorphisms of the
+infinite torus, come from manuscripts of 2026 that have not been refereed. The Histories of
+these pages name them and their authors.

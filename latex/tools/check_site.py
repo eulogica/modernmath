@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail if raw TeX shows anywhere on the built site.
+"""Fail if raw TeX or an unresolved reference shows anywhere on the built site.
 
 Readers should never see TeX source. Maths is typeset by KaTeX on the MyST site (its
 longest pages hold MathML, see myst/tools/light_pages.py) and by MathJax on the LaTeX site, and the places that show text as it is (browser-tab
@@ -15,7 +15,19 @@ proof trees, and lists any TeX left where readers see it:
     browser, so that is left out too.
 
 It catches, for instance, maths in a MyST page title, a stray \\label left in a
-MyST file, or a bibliography entry whose maths the citation renderer prints as TeX.
+MyST file, a bibliography entry whose maths the citation renderer prints as TeX, or an
+accent written as a command (\\v{C}ech). check_myst.py finds most of this in the MyST files
+before the build, and also what the site no longer shows as TeX: Markdown drops the
+backslashes of Fr\\'ed\\'eric.
+
+On the pages that use MathJax it also reads the formulas, since a formula that MathJax cannot
+typeset shows only in the browser. It lists each environment that MathJax does not know (an error
+message takes the place of the whole formula), each command that it does not know (its name shows
+in red), and each command inside \\text{...}, which shows as it is written. The names that it knows
+are in mathjax_names.py; postprocess.py mends what plasTeX is known to write.
+
+It also lists each "??" in the text, which plasTeX writes for a \\ref to a label that does
+not exist or whose heading has no number.
 
 Usage: python3 latex/tools/check_site.py SITE    (the folder the workflow publishes)
 """
@@ -23,16 +35,49 @@ import re
 import sys
 from pathlib import Path
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
-# A command (\label, \mathbb), \( \) or \[ \], $...$, or a braced sub- or superscript.
-TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+from mathjax_names import COMMANDS, ENVIRONMENTS
+
+# A command (\label, \mathbb), \( \) or \[ \], $...$, a braced sub- or superscript, an accent
+# (\'e, \v{C}, \u{\i}), or a letter written as a command (\o, \l).
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{|"
+                 r"\\['`\"^~=.]\{?\\?[A-Za-z]|\\[uvHtcdbkr]\s?(?:\{|\\[ij](?![A-Za-z]))|\\[oOlLij](?![A-Za-z])")
+# What plasTeX writes for a reference that it cannot resolve.
+UNRESOLVED = re.compile(r"\?\?")
 # Maths that MathJax typesets on the LaTeX site.
 MATHJAX = re.compile(r"\\\(.*?\\\)|\\\[.*?\\\]|\$\$.*?\$\$|"
                      r"\\begin\{([a-z]+\*?)\}.*?\\end\{\1\}", re.S)
+# The parts of a formula to check: a line break or another command of one character, a command
+# with a name, and the argument of a command that sets text.
+COMMAND = re.compile(r"\\([A-Za-z]+|.)", re.S)
+ENVIRONMENT = re.compile(r"\\begin\s*\{([^{}]*)\}")
+TEXT_ARGUMENT = re.compile(r"\\(?:text(?:rm|it|bf|sf|tt|up|normal)?|[mhf]box)\s*"
+                           r"\{((?:[^{}]|\{[^{}]*\})*)\}")
+MATHS_IN_TEXT = re.compile(r"\$[^$]*\$|\\\(.*?\\\)", re.S)
+NOT_FORMULA = {"script", "style", "code", "pre", "textarea", "math", "mjx-container"}
 NOT_TEXT = "head, script, style, code, pre, textarea, .katex, math, mjx-container, .displaymath"
 ATTRIBUTES = ("title", "aria-label", "alt")
 LONGEST = 40  # problems listed in full; the rest are counted
+
+
+def named(tex):
+    """The commands with a name in a piece of TeX, without their backslash."""
+    return [c for c in COMMAND.findall(tex) if c.isascii() and c.isalpha()]
+
+
+def formula_problems(formula):
+    """What MathJax cannot typeset in a formula, one line for each kind."""
+    found = []
+    environments = {e for e in ENVIRONMENT.findall(formula) if e not in ENVIRONMENTS}
+    commands = {c for c in named(formula) if c not in COMMANDS}
+    in_text = {c for argument in TEXT_ARGUMENT.findall(formula)
+               for c in named(MATHS_IN_TEXT.sub(" ", argument)) if c not in ("ref", "eqref")}
+    found += [f"MathJax does not know the environment {e}" for e in sorted(environments)]
+    found += [f"MathJax does not know \\{c}" for c in sorted(commands)]
+    found += [f"MathJax shows \\{c} inside \\text{{...}} as it is written"
+              for c in sorted(in_text - commands)]
+    return [f"formula: {what}: …{' '.join(formula.split())[:100]}…" for what in found]
 
 
 def problems(path):
@@ -53,14 +98,20 @@ def problems(path):
     for where, value in shown:
         if TEX.search(value):
             found.append(f"{where}: {value.strip()[:100]}")
+    for node in soup.find_all(string=lambda s: "\\" in s) if mathjax else ():
+        if not isinstance(node, Comment) and not any(
+                p.name in NOT_FORMULA or "katex" in (p.get("class") or ()) for p in node.parents):
+            for m in MATHJAX.finditer(node):
+                found += formula_problems(m.group(0))
     for el in soup.select(NOT_TEXT):
         el.decompose()
     for node in soup.find_all(string=True):
         text = MATHJAX.sub(" ", str(node)) if mathjax else str(node)
-        m = TEX.search(text)
-        if m:
-            found.append("text: …" + text[max(0, m.start() - 50):m.end() + 40].strip()
-                         .replace("\n", " ") + "…")
+        for what, pattern in (("text", TEX), ("unresolved reference", UNRESOLVED)):
+            m = pattern.search(text)
+            if m:
+                found.append(f"{what}: …" + text[max(0, m.start() - 50):m.end() + 40].strip()
+                             .replace("\n", " ") + "…")
     return found
 
 
@@ -75,15 +126,21 @@ def main():
         for problem in problems(path):
             report.append(f"{rel}: {problem}")
     if report:
-        print(f"Raw TeX on {len({r.split(':')[0] for r in report})} of {len(pages)} pages:")
+        print("Raw TeX, formulas that MathJax cannot typeset, or unresolved references on "
+              f"{len({r.split(':')[0] for r in report})} of {len(pages)} pages:")
         for line in report[:LONGEST]:
             print("  " + line)
         if len(report) > LONGEST:
             print(f"  … and {len(report) - LONGEST} more")
         print("Write maths in titles and references.bib as TeX; see AGENTS.md for where "
-              "the build turns it into Unicode.")
+              "the build turns it into Unicode. An unresolved reference is a \\ref to a label "
+              "that does not exist or whose heading has no number (--sec-num-depth in "
+              "latex/build.sh). If plasTeX changed a formula that is right in the source, mend it in "
+              "mend_formulas of latex/tools/postprocess.py; otherwise write it with commands that "
+              "MathJax knows.")
         sys.exit(1)
-    print(f"No raw TeX on the {len(pages)} pages of {site}")
+    print("No raw TeX, no formula that MathJax cannot typeset, and no unresolved reference on the "
+          f"{len(pages)} pages of {site}")
 
 
 if __name__ == "__main__":
