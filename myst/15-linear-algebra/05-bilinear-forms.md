@@ -240,7 +240,8 @@ VI of {cite}`Knapp2016a`), which is freely available.
 
 The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`. Bilinear forms are defined in
 `BilinearMap` (by Kenny Lau and Mario Carneiro). Their properties, orthogonal complements, and the dual basis are in
-`BilinearForm` (by Andreas Swerdlow and Kexing Ying), the comparison of alternating and skew-symmetric forms in
+`BilinearForm` (by Andreas Swerdlow and Kexing Ying), perfect pairings in `PerfectPairing/Basic` (by Oliver Nash and
+Yaël Dillies), the comparison of alternating and skew-symmetric forms in
 `SesquilinearForm/Basic` (by Andreas Swerdlow), the matrices in `Matrix/BilinearForm` (by Anne Baanen and Kexing Ying),
 and orthogonal bases in `QuadraticForm/Basic` (by Anne Baanen, Kexing Ying, and Eric Wieser). Mathlib states the results on
 orthogonal complements for reflexive forms, that is, forms for which $B(x,y)=0$ implies $B(y,x)=0$. A classification of alternating forms
