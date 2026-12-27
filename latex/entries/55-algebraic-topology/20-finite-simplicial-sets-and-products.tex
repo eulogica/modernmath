@@ -244,12 +244,12 @@ Gabriel and Zisman define the dimension of a simplicial set by its skeletons, in
 Goerss and Jardine list the simplices $h_0,\dots,h_n$ of the prism and their faces, and they attach them one after the other in order to compare different families of anodyne extensions \cite[proof of Proposition~I.4.2, pp.~17--18]{GoerssJardine2009}. They introduce
 function complexes and prove the exponential law \cite[Section~I.5 and Proposition~I.5.1]{GoerssJardine2009}.
 
-Hovey calls a simplicial set finite if it has finitely many nondegenerate simplices, and he shows that maps out of such a simplicial set commute with the colimits of sequences \cite[Section~3.1 and Lemma~3.1.2]{Hovey1999}. Lurie treats the dimension of a simplicial set
-\cite[Definition~1.1.3.1 and Proposition~1.1.3.6]{Kerodon}. He identifies the nondegenerate simplices of highest dimension in a product of standard simplices with shuffles \cite[Notation~2.5.7.2]{Kerodon}, and he proves that the finite simplicial sets are exactly
+Hovey calls a simplicial set finite if it has finitely many nondegenerate simplices, and shows that maps out of such a simplicial set commute with the colimits of sequences \cite[Section~3.1 and Lemma~3.1.2]{Hovey1999}. Lurie treats the dimension of a simplicial set
+\cite[Definition~1.1.3.1 and Proposition~1.1.3.6]{Kerodon}. The same work identifies the nondegenerate simplices of highest dimension in a product of standard simplices with shuffles \cite[Notation~2.5.7.2]{Kerodon}, and proves that the finite simplicial sets are exactly
 the ones from which the maps commute with all filtered colimits \cite[Proposition~3.6.1.9]{Kerodon}.
 
 % formalisation-note
 
 In the \texttt{AlgebraicTopology/SimplicialSet} folder of Mathlib, Joël Riou treats dimension in \texttt{Dimension.lean}, finite simplicial sets in \texttt{Finite.lean}, \texttt{FiniteProd.lean}, and \texttt{FiniteColimits.lean}, and products of standard simplices in
-\texttt{ProdStdSimplex.lean}. He decomposes the prism in \texttt{ProdStdSimplexOne.lean} and shows in \texttt{Presentable.lean} that finite simplicial sets are finitely presentable. The converse in Theorem~\ref{thm:finite-simplicial-sets-compact} is not stated there.
+\texttt{ProdStdSimplex.lean}. The prism is decomposed in \texttt{ProdStdSimplexOne.lean}, and it is shown in \texttt{Presentable.lean} that finite simplicial sets are finitely presentable. The converse in Theorem~\ref{thm:finite-simplicial-sets-compact} is not stated there.
 Jack McKoen constructs function complexes for all functors with values in sets, in \texttt{CategoryTheory/Monoidal/Closed/FunctorToTypes.lean}. Mathlib counts the dimension from above: \texttt{HasDimensionLT} with bound $d$ means that the dimension is at most $d-1$.

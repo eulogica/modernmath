@@ -267,20 +267,20 @@ of {cite}`GoerssJardine2009`).
 
 Cisinski writes the boundary and the horns as unions of the faces that are spanned by proper
 subsets of the vertices (Section 1.4.5 of {cite}`Cisinski2019`). Lurie proves the description of
-simplicial maps out of boundaries and out of horns, and he lets the simplicial subsets of a
+simplicial maps out of boundaries and out of horns, and lets the simplicial subsets of a
 standard simplex correspond to the downward closed families of nonempty sets of vertices
-(Propositions 1.1.4.13 and 1.2.4.7, and Exercise 1.2.3.9 of {cite}`Kerodon`). He computes limits
-and colimits levelwise (Remark 1.1.0.8 of {cite}`Kerodon`), introduces the category of simplices
-(Construction 1.1.3.9 and Remark 1.1.3.13 of {cite}`Kerodon`), and describes the opposite of a
-simplicial set through its face and degeneracy operators (Construction 1.4.2.2 and Remark 1.4.2.3
-of {cite}`Kerodon`).
+(Propositions 1.1.4.13 and 1.2.4.7, and Exercise 1.2.3.9 of {cite}`Kerodon`). The same work
+computes limits and colimits levelwise (Remark 1.1.0.8 of {cite}`Kerodon`), introduces the
+category of simplices (Construction 1.1.3.9 and Remark 1.1.3.13 of {cite}`Kerodon`), and describes
+the opposite of a simplicial set through its face and degeneracy operators (Construction 1.4.2.2
+and Remark 1.4.2.3 of {cite}`Kerodon`).
 
 % formalisation-note
 
 In the `AlgebraicTopology/SimplicialSet` folder of Mathlib, Johan Commelin, Kim Morrison, Adam Topaz, and Joël Riou
 treat standard simplices, their faces, boundaries, and horns in `StdSimplex.lean`, `Boundary.lean`, and `Horn.lean`. Joël Riou
 proves the colimit property of unions in `SubcomplexColimits.lean` and
-that of the nondegenerate simplices in `NonDegenerateSimplicesColimit.lean`, and he treats opposites in `Op.lean`.
+that of the nondegenerate simplices in `NonDegenerateSimplicesColimit.lean`, and treats opposites in `Op.lean`.
 Joël Riou and Nick Ward prove the description of maps out of horns in `HornColimits.lean`.
 The description of maps out of a boundary in {prf:ref}`thm-boundary-horn-maps`(1) is not stated there, except for the claim that such a
 map is determined by its values on the facets.

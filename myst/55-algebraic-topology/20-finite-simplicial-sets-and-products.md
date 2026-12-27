@@ -249,16 +249,16 @@ attach them one after the other in order to compare different families of anodyn
 complexes and prove the exponential law (Section I.5 and Proposition I.5.1 of
 {cite}`GoerssJardine2009`).
 
-Hovey calls a simplicial set finite if it has finitely many nondegenerate simplices, and he shows
+Hovey calls a simplicial set finite if it has finitely many nondegenerate simplices, and shows
 that maps out of such a simplicial set commute with the colimits of sequences (Section 3.1 and
 Lemma 3.1.2 of {cite}`Hovey1999`). Lurie treats the dimension of a simplicial set (Definition
-1.1.3.1 and Proposition 1.1.3.6 of {cite}`Kerodon`). He identifies the nondegenerate simplices of
-highest dimension in a product of standard simplices with shuffles (Notation 2.5.7.2 of
-{cite}`Kerodon`), and he proves that the finite simplicial sets are exactly the ones from which
+1.1.3.1 and Proposition 1.1.3.6 of {cite}`Kerodon`). The same work identifies the nondegenerate
+simplices of highest dimension in a product of standard simplices with shuffles (Notation 2.5.7.2
+of {cite}`Kerodon`), and proves that the finite simplicial sets are exactly the ones from which
 the maps commute with all filtered colimits (Proposition 3.6.1.9 of {cite}`Kerodon`).
 
 % formalisation-note
 
 In the `AlgebraicTopology/SimplicialSet` folder of Mathlib, Joël Riou treats dimension in `Dimension.lean`, finite simplicial sets in `Finite.lean`, `FiniteProd.lean`, and `FiniteColimits.lean`, and products of standard simplices in
-`ProdStdSimplex.lean`. He decomposes the prism in `ProdStdSimplexOne.lean` and shows in `Presentable.lean` that finite simplicial sets are finitely presentable. The converse in {prf:ref}`thm-finite-simplicial-sets-compact` is not stated there.
+`ProdStdSimplex.lean`. The prism is decomposed in `ProdStdSimplexOne.lean`, and it is shown in `Presentable.lean` that finite simplicial sets are finitely presentable. The converse in {prf:ref}`thm-finite-simplicial-sets-compact` is not stated there.
 Jack McKoen constructs function complexes for all functors with values in sets, in `CategoryTheory/Monoidal/Closed/FunctorToTypes.lean`. Mathlib counts the dimension from above: `HasDimensionLT` with bound $d$ means that the dimension is at most $d-1$.

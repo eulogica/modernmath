@@ -215,15 +215,15 @@ simplicial maps to $N\mathcal C$, and the claim follows from {prf:ref}`prop-cosk
 % history
 
 In a talk of February 1961 Grothendieck associated to a category the functor on finite ordered
-sets that is now called its nerve. He stated that this construction is fully faithful and that its
-values are the functors that turn certain amalgamated sums of ordered sets into fibre products. In
-the same place he used the order in which any two elements are comparable in both directions, in
-order to describe groupoids by functors on finite sets without an order (Section 4, pp. 107–109,
-and Proposition 4.1 of {cite}`Grothendieck1961`).
+sets that is now called its nerve. It is stated there that this construction is fully faithful and
+that its values are the functors that turn certain amalgamated sums of ordered sets into fibre
+products. The same talk uses the order in which any two elements are comparable in both
+directions, in order to describe groupoids by functors on finite sets without an order (Section 4,
+pp. 107–109, and Proposition 4.1 of {cite}`Grothendieck1961`).
 
-Segal gave the nerve its name in 1968. He quoted the characterisation as a remark of Grothendieck,
-noted that the nerve commutes with products, and called the geometric realisation of the nerve the
-classifying space of the category (Section 2, p. 106 of {cite}`Segal1968`).
+Segal gave the nerve its name in 1968. The paper quotes the characterisation as a remark of
+Grothendieck, notes that the nerve commutes with products, and calls the geometric realisation of
+the nerve the classifying space of the category (Section 2, p. 106 of {cite}`Segal1968`).
 
 Gabriel and Zisman construct a left adjoint of the nerve and deduce that the nerve is fully
 faithful. They describe the nerve of an ordered set by its chains, and they note that a simplex of
@@ -231,12 +231,12 @@ it is nondegenerate if and only if it is injective (Corollary II.4.3 and Section
 {cite}`GabrielZisman1967`).
 
 Cisinski states the characterisation by the spines of the standard simplices, as the
-Grothendieck–Segal condition, and he describes the simplicial maps from an arbitrary simplicial
-set to a nerve (Remark 1.4.8, Section 1.4.10, and Proposition 1.4.11 of {cite}`Cisinski2019`).
-Lurie describes the faces and degeneracies of a nerve (Remarks 1.3.1.7–1.3.1.11 of
-{cite}`Kerodon`), proves that the nerve is fully faithful (Proposition 1.3.3.1 of
-{cite}`Kerodon`), and characterises nerves by spines (Corollary 1.5.7.9 of {cite}`Kerodon`). He
-treats coskeletal simplicial sets and gives nerves as examples (Section 3.5.3 of {cite}`Kerodon`).
+Grothendieck–Segal condition, and describes the simplicial maps from an arbitrary simplicial set
+to a nerve (Remark 1.4.8, Section 1.4.10, and Proposition 1.4.11 of {cite}`Cisinski2019`). Lurie
+describes the faces and degeneracies of a nerve (Remarks 1.3.1.7–1.3.1.11 of {cite}`Kerodon`),
+proves that the nerve is fully faithful (Proposition 1.3.3.1 of {cite}`Kerodon`), and
+characterises nerves by spines (Corollary 1.5.7.9 of {cite}`Kerodon`). The same book treats
+coskeletal simplicial sets and gives nerves as examples (Section 3.5.3 of {cite}`Kerodon`).
 
 % formalisation-note
 

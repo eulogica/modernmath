@@ -180,16 +180,16 @@ II.7.3 of {cite}`GabrielZisman1967`).
 
 Lurie constructs the homotopy category of a simplicial set by generators and relations and shows
 that it is left adjoint to the nerve (Proposition 1.3.6.4 and Corollary 1.3.6.5 of
-{cite}`Kerodon`). He derives from the function complexes that it is compatible with finite
-products (Corollary 1.5.3.6 of {cite}`Kerodon`). Cisinski obtains the same functor as the
+{cite}`Kerodon`). The same work derives from the function complexes that it is compatible with
+finite products (Corollary 1.5.3.6 of {cite}`Kerodon`). Cisinski obtains the same functor as the
 extension by colimits of the inclusion of the ordered sets $[n]$ into the category of small
-categories, and he remarks that it depends only on the $2$-skeleton (Section 1.4.1 and Proposition
+categories, and remarks that it depends only on the $2$-skeleton (Section 1.4.1 and Proposition
 1.4.9 of {cite}`Cisinski2019`).
 
 The connected components of a simplicial set are treated in the same work of Lurie, as the
-summands that cannot be divided further. He proves that they are the coequaliser of the two face
+summands that cannot be divided further. It proves that they are the coequaliser of the two face
 maps on edges and that they are compatible with finite products, although not with infinite ones,
-and he compares them with the path components of a space (Section 1.2.1 and Remark 1.2.2.5 of
+and compares them with the path components of a space (Section 1.2.1 and Remark 1.2.2.5 of
 {cite}`Kerodon`).
 
 % formalisation-note
