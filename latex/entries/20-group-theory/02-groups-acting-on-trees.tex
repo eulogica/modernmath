@@ -181,3 +181,11 @@ The text follows Chapter~I of Serre's book, with its notation, and in particular
 every edge comes with its inverse \cite{Serre2003}. The Kurosh subgroup theorem is stated as in the paper of
 Ribes and Steinberg, who prove the theorems of Nielsen--Schreier and Kurosh by wreath products, for discrete and
 for profinite groups at the same time \cite{RibesSteinberg2010}.
+
+% formalisation-note
+
+Mathlib has the amalgamated free product of a family of groups in \nolinkurl{Mathlib/GroupTheory/PushoutI.lean} and
+the HNN extension in \nolinkurl{Mathlib/GroupTheory/HNNExtension.lean} (both by Chris Hughes), and the free product of
+a family of monoids in \nolinkurl{Mathlib/GroupTheory/CoprodI.lean} (by David Wärn and Joachim Breitner). That
+subgroups of free groups are free is in \nolinkurl{Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean} (by David
+Wärn), with a proof by groupoids and spanning trees.

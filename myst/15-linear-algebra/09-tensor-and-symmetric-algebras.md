@@ -270,7 +270,8 @@ quotient of a free algebra. Its grading, the comparison with the tensor powers, 
 `PiTensorProduct/Basis` (by Daniel Morrison and Sophie Morel). The functor $M\mapsto T(M)$ is in
 `Mathlib/Algebra/Category/AlgCat/TensorAlgebra` (by Christian Merten). The symmetric algebra is in the files `Basic` and
 `Basis` of the folder `SymmetricAlgebra` (by Raphael Douglas Giles, Zhixuan Dai, Zhenyan Fu, Yiming Fu, Jingting Wang, and
-Eric Wieser), and the symmetric powers in `TensorPower/Symmetric` (by Kenny Lau).
+Eric Wieser). The multiplication of the tensor powers is in `TensorPower/Basic` (by Eric Wieser), and the
+symmetric powers are in `TensorPower/Symmetric` (by Kenny Lau).
 
 Quotients by homogeneous two-sided ideals, the grading of the symmetric algebra, the universal property of the symmetric powers, their
 ranks, and the symmetric algebra of a direct sum were not found in Mathlib, but they are in Tau Ceti (by the Tau Ceti contributors): the
