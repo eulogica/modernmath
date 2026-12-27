@@ -449,9 +449,32 @@ def other_pages(site):
     print(f"Completed the head of {done} other pages (link previews)")
 
 
+def publish_privacy(site):
+    """Publish the same notice for both editions, including the stand-alone views."""
+    notice = site / "privacy" / "index.html"
+    notice.parent.mkdir(exist_ok=True)
+    shutil.copyfile(REPO / "tools" / "privacy.html", notice)
+    link = '<footer class="mm-privacy"><a href="/privacy/">Privacy</a></footer>'
+    for page in site.rglob("*.html"):
+        if page == notice:
+            continue
+        text = page.read_text(encoding="utf-8")
+        head = text.partition("</head>")[0]
+        # The MyST navigation in myst.yml already links the notice, including after
+        # client-side navigation. Forwarding documents never display a footer.
+        if ('content="mystmd"' in head or link in text
+                or re.search(r'http-equiv="?refresh', head, re.I)):
+            continue
+        before, end, after = text.rpartition("</body>")
+        if end:
+            page.write_text(before + link + end + after, encoding="utf-8", newline="\n")
+
+
 def main():
     if sys.argv[1:2] == ["--rest"]:
-        return other_pages(Path(sys.argv[2]).resolve())
+        site = Path(sys.argv[2]).resolve()
+        publish_privacy(site)
+        return other_pages(site)
     site = Path(sys.argv[1]).resolve()
     front = (site / "index.html").read_text(encoding="utf-8")
     card = re.search(r'<meta property="og:image" content="([^"]+)"', front)
