@@ -14,8 +14,8 @@ keep it.
 
 * [18Axx General theory of categories and functors](https://modernmath.com/msc/18Axx/):
   categories, functors, natural transformations, equivalences, representable functors
-  and the Yoneda lemma, limits and colimits, adjunctions, and the adjoint functor
-  theorems.
+  and the Yoneda lemma, limits and colimits, adjunctions, the adjoint functor theorems,
+  and lifting properties with weak factorisation systems.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): categories of sets,
   relations, and automata, topoi, and ordered sets, groupoids, and groups viewed as
   categories.

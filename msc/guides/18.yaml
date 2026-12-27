@@ -23,7 +23,7 @@
       [sites](18-category-theory/19-sites).
 18Axx:
   title: General theory of categories and functors
-  topics: functors, limits, adjunctions, and the Yoneda lemma
+  topics: functors, limits, adjunctions, the Yoneda lemma, and lifting properties
   description: >-
     The general theory of categories: functors, natural transformations, equivalences, the
     Yoneda lemma, limits, and adjunctions, and where to start.
@@ -42,6 +42,12 @@
       linked by a natural bijection between morphisms.
       [Right adjoints preserve limits](18-category-theory/09-adjoint-functor-theorems), and
       left adjoints preserve colimits.
+    - >-
+      Many classes of morphisms are described by a
+      [lifting property](18-category-theory/45-lifting-properties): every commutative square
+      with a morphism of one class on the left and a morphism of another class on the right has
+      a diagonal. The small object argument factors every morphism into morphisms of two such
+      classes.
   start:
     - heading: The basic notions
       entries:
@@ -71,6 +77,11 @@
         - entry: 18-category-theory/09-adjoint-functor-theorems
           text: Adjoints and limits
           about: The adjoint functor theorems.
+    - heading: Lifting and factorisation
+      entries:
+        - entry: 18-category-theory/45-lifting-properties
+          text: Lifting properties
+          about: Weak factorisation systems and the small object argument.
 18Bxx:
   title: Special categories
   topics: MSC2020 subjects

@@ -1589,3 +1589,223 @@ prop:singular-set-totally-disconnected:
     note: >-
       The isomorphism with the constant functor.
     checked: 2026-12-27
+
+def:kan-fibration:
+  - decl: [SSet.modelCategoryQuillen.J, SSet.modelCategoryQuillen.fibrations_eq, SSet.modelCategoryQuillen.fibration_iff, SSet.modelCategoryQuillen.I]
+    match: definition
+    note: >-
+      J is the family of the horn inclusions, and the fibrations are the morphisms with the right lifting property with respect to J.
+      Mathlib has no name for the trivial fibrations. They are the class rlp(I) for the family I of the boundary inclusions.
+    checked: 2026-12-27
+
+prop:kan-fibration-closure:
+  - decl: [SSet.horn.IsCompatible.exists_lift, SSet.horn.IsCompatible.exists_lift_of_kanComplex, SSet.KanComplex.hornFilling]
+    match: partial
+    note: >-
+      Part (1), in the direction from Kan fibrations to the condition on families of simplices, with the case of Kan complexes. The
+      properties in part (2), except for filtered colimits, are those of any class of morphisms with a right lifting property. The
+      last sentence of part (4) is an instance without a name.
+    checked: 2026-12-27
+
+prop:simplicial-monomorphisms-saturated:
+  - decl: [SSet.relativeCellComplexOfMono, SSet.rlp_monomorphisms]
+    match: partial
+    note: >-
+      The last sentence of part (1), and the first sentence of part (2).
+    checked: 2026-12-27
+
+def:anodyne-extension:
+  - decl: [SSet.anodyneExtensions, SSet.anodyneExtensions_eq_llp_rlp]
+    match: definition
+    note: >-
+      The class of the morphisms with the left lifting property with respect to the fibrations.
+    checked: 2026-12-27
+
+thm:anodyne-factorisation:
+  - decl: [SSet.anodyneExtensions_eq_retracts_transfiniteCompositions, SSet.anodyneExtensions_eq_retracts_transfiniteCompositionsOfShape, SSet.anodyneExtensions.horn_ι]
+    match: partial
+    note: >-
+      Part (2), without the statement on the domains. The second declaration says that transfinite compositions of length ω suffice. The
+      factorisation in part (1) follows from the small object argument, whose hypotheses are instances without a name.
+    checked: 2026-12-27
+
+prop:prism-horn-filtration:
+  - decl: [SSet.prodStdSimplex.anodyneExtensions_unionProd_ι]
+    match: partial
+    note: >-
+      The last sentence, for m = 0, since the horns of the 1-simplex are its two vertices. The factors are in the other order. The
+      proof in Mathlib uses a pairing, as in Proposition "Product of a horn and a boundary".
+    checked: 2026-12-27
+
+thm:anodyne-pushout-product:
+  - decl: [SSet.anodyneExtensions_unionProd_ι, SSet.anodyneExtensions_unionProd_ι', SSet.anodyneExtensions_pushoutObjObjι, SSet.anodyneExtensions_pushoutObjObjι', SSet.anodyneExtensions.whiskerRight, SSet.anodyneExtensions.whiskerLeft]
+    match: same
+    note: >-
+      The first two declarations are the statement, for each of the two factors. The next two are the same result for a pushout-product of
+      morphisms, and the last two are the products with a simplicial set.
+    checked: 2026-12-27
+
+thm:function-complex-fibrations:
+  - decl: [SSet.fibration_pullbackObjObjπ]
+    match: partial
+    note: >-
+      Part (1), for a monomorphism in place of the inclusion of a simplicial subset. Parts (3) and (4), except for the last clause, are
+      instances without a name in the same file.
+    checked: 2026-12-27
+
+def:strong-anodyne-extension:
+  - decl: [SSet.strongAnodyneExtensions, SSet.strongAnodyneExtensions_le_anodyneExtensions]
+    match: definition
+    note: >-
+      Mathlib defines strong anodyne extensions as the monomorphisms with a regular pairing for the image. By Theorem "Strong anodyne
+      extensions and regular pairings" this is an equivalent definition. The second declaration says that they are anodyne extensions.
+    checked: 2026-12-27
+
+def:simplicial-pairing:
+  - decl: [SSet.Subcomplex.Pairing, SSet.Subcomplex.Pairing.IsProper, SSet.S.IsUniquelyCodimOneFace, SSet.Subcomplex.Pairing.AncestralRel, SSet.Subcomplex.Pairing.IsRegular]
+    match: definition
+    note: >-
+      In the order of the statement. The third declaration is the condition that there is exactly one index.
+    checked: 2026-12-27
+
+prop:pairing-rank:
+  - decl: [SSet.Subcomplex.Pairing.isRegular_iff_nonempty_rankFunction, SSet.Subcomplex.Pairing.isRegular_iff_nonempty_weakRankFunction]
+    match: same
+    note: >-
+      The functions in (2) and (3) are the rank functions and the weak rank functions with values in the natural numbers.
+    checked: 2026-12-27
+
+thm:pairing-strong-anodyne:
+  - decl: [SSet.Subcomplex.Pairing.RankFunction.filtration, SSet.Subcomplex.Pairing.RankFunction.isPushout, SSet.Subcomplex.Pairing.RankFunction.relativeCellComplex]
+    match: partial
+    note: >-
+      The second part and one direction of the first part, for rank functions with values in a well-ordered set. The other direction, that
+      every relative cell complex has a regular pairing, is not formalised, since Mathlib takes the pairings as the definition.
+    checked: 2026-12-27
+
+prop:horn-boundary-pairing:
+  - decl: [SSet.prodStdSimplex.pairing, SSet.prodStdSimplex.strongAnodyneExtensions_unionProd_ι]
+    match: same
+    note: >-
+      The last sentence is an instance without a name in the same file.
+    checked: 2026-12-27
+
+def:simplicial-homotopy:
+  - decl: [SSet.Homotopy, SSet.RelativeMorphism, SSet.RelativeMorphism.Homotopy, SSet.RelativeMorphism.HomotopyClass]
+    match: definition
+    note: >-
+      In Mathlib a relative morphism from X to Y sends a simplicial subset A of X to a simplicial subset B of Y by a given map. The case
+      of this page is B = Y.
+    checked: 2026-12-27
+
+def:combinatorial-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Homotopy]
+    match: definition
+    checked: 2026-12-27
+
+prop:combinatorial-homotopy-prism:
+  - decl: [SSet.Homotopy.toSimplicialObjectHomotopy]
+    match: partial
+    note: >-
+      The combinatorial homotopy that belongs to a homotopy. That this is a bijection is not formalised.
+    checked: 2026-12-27
+
+prop:simplicial-homotopy-composition:
+  - decl: [SSet.RelativeMorphism.Homotopy.refl, SSet.RelativeMorphism.Homotopy.postcomp, SSet.RelativeMorphism.Homotopy.precomp, SSet.RelativeMorphism.HomotopyClass.postcomp, SSet.RelativeMorphism.HomotopyClass.precomp]
+    match: partial
+    note: >-
+      Parts (1) and (2), and the first sentence of part (3).
+    checked: 2026-12-27
+  - decl: [CategoryTheory.SimplicialObject.Homotopy.refl, CategoryTheory.SimplicialObject.Homotopy.postcomp, CategoryTheory.SimplicialObject.Homotopy.precomp]
+    match: related
+    note: >-
+      The same operations for combinatorial homotopies in an arbitrary category.
+    checked: 2026-12-27
+
+prop:topological-simplicial-homotopies:
+  - decl: [TopCat.Homotopy.toSSet]
+    match: partial
+    note: >-
+      Part (1), without the statement on subspaces.
+    checked: 2026-12-27
+
+def:simplicial-fundamental-groupoid:
+  - decl: [SSet.FundamentalGroupoid, SSet.FundamentalGroupoid.homMk, SSet.mapFundamentalGroupoid, SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid]
+    match: definition
+    note: >-
+      The last declaration is the isomorphism with the free groupoid on the homotopy category of the truncation in dimension 2, which is the
+      localisation at all morphisms.
+    checked: 2026-12-27
+
+thm:simplicial-fundamental-groupoid-universal:
+  - decl: [SSet.FundamentalGroupoid.desc, SSet.FundamentalGroupoid.desc_map_homMk, SSet.FundamentalGroupoid.functor_ext]
+    match: partial
+    note: >-
+      Part (1). The last declaration gives the uniqueness.
+    checked: 2026-12-27
+
+prop:simplicial-fundamental-groupoid-morphisms:
+  - decl: [SSet.FundamentalGroupoid.hom_rec, SSet.FundamentalGroupoid.natIsoMk]
+    match: partial
+    note: >-
+      Part (1), as an induction principle, and part (2) for isomorphisms of functors.
+    checked: 2026-12-27
+
+thm:simplicial-fundamental-groupoid-homotopy:
+  - decl: [SSet.congrMapFundamentalGroupoid, SSet.congrMapFundamentalGroupoid_hom_app_mk]
+    match: partial
+    note: >-
+      The first two sentences of part (1).
+    checked: 2026-12-27
+
+prop:homotopic-edges:
+  - decl: [SSet.Truncated.homotopicL_iff_homotopicR, SSet.Truncated.HomotopicL.refl, SSet.Truncated.HomotopicL.symm, SSet.Truncated.HomotopicL.trans]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2), and the last sentence, for simplicial sets that are truncated in dimension 2 and satisfy the same three
+      conditions, SSet.Truncated.Quasicategory₂. Condition (3) does not occur.
+    checked: 2026-12-27
+
+thm:homotopy-category-inner-horns:
+  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL]
+    match: partial
+    note: >-
+      Part (1), for simplicial sets that are truncated in dimension 2. Here the category is defined by the classes of homotopic edges.
+    checked: 2026-12-27
+
+thm:kan-fundamental-groupoid:
+  - decl: [SSet.KanComplex.isoCatFundamentalGroupoid, SSet.FundamentalGroupoid.homMk_surjective, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR, SSet.FundamentalGroupoid.homMk_comp_iff]
+    match: same
+    note: >-
+      The first declaration is part (1), for the category whose morphisms are the classes of homotopic edges. The next three are part (2),
+      with the two descriptions of homotopic edges, and the last one is part (3).
+    checked: 2026-12-27
+
+def:simplicial-homotopy-groups:
+  - decl: [SSet.PtSimplex, SSet.PtSimplex.MulStruct]
+    match: definition
+    note: >-
+      The pointed simplices, and the relation that a simplex is an i-product of two others. Mathlib does not define the set of homotopy
+      classes at the commit used here.
+    checked: 2026-12-27
+
+prop:pointed-simplex-tuples:
+  - decl: [SSet.PtSimplex.RelStruct.refl, SSet.PtSimplex.MulStruct.nonempty, SSet.PtSimplex.MulStruct.exists_left_inverse, SSet.PtSimplex.MulStruct.assoc, SSet.PtSimplex.MulStruct.assoc']
+    match: partial
+    note: >-
+      Part (1), two cases of part (2), and two of the four cases of part (4).
+    checked: 2026-12-27
+
+prop:homotopic-pointed-simplices:
+  - decl: [SSet.PtSimplex.RelStruct, SSet.PtSimplex.relStructCastSuccEquivMulStruct, SSet.PtSimplex.relStructSuccEquivMulStruct, SSet.PtSimplex.MulStruct.oneMulEqSymm, SSet.PtSimplex.MulStruct.oneMulEqTrans, SSet.PtSimplex.MulStruct.oneMulEqOfMulOneEq, SSet.PtSimplex.MulStruct.mulOneEqOfOneMulEq]
+    match: partial
+    note: >-
+      The relation in (2), its description by products with the constant simplex, and the steps in the proof that it is an equivalence
+      relation that does not depend on k. The equivalence with (1) is not formalised.
+    checked: 2026-12-27
+
+prop:singular-kan:
+  - decl: TopCat.kanComplex_toSSet_obj
+    source: tauceti
+    match: same
+    checked: 2026-12-27
