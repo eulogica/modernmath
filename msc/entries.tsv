@@ -454,6 +454,7 @@ stem	primary	secondary	note
 37-dynamical-systems/26-conservative-maps	37A40	37A05 37B20	measure-preserving maps (37A05); recurrent points of maps of topological spaces (37B20)
 37-dynamical-systems/27-ergodic-maps	37A25	37A05 37A40 28D05	measure-preserving maps (37A05); nonsingular maps (37A40)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
+37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
 37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
@@ -483,6 +484,7 @@ stem	primary	secondary	note
 37-dynamical-systems/34-fixed-points-of-torsion-elements	37B05	22A05 55M20 22C05	flows without free points (37B05); theorems of Borsuk-Ulam type (55M20)
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
+37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
