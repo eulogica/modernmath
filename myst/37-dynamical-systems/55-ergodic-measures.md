@@ -486,6 +486,6 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. The chara
 finite measures with a given total mass and for probability measures, is in `Mathlib/Dynamics/Ergodic/Extreme.lean` (by Yury Kudryashov).
 The Dirac measure at a fixed point is treated in `TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean`, and the ergodic
 decomposition of a single invariant measure in `TauCeti/Probability/Ergodic/Decomposition.lean` (both by the Tau Ceti contributors). There
-the components are the values of Mathlib's kernel `condExpKernel` for the $\sigma$-algebra of the invariant sets. One decomposition for all
-invariant measures, the representation by a unique measure on the set of the ergodic ones, generic points, and the simplex are not in these
-files.
+the components are the values of Mathlib's kernel `condExpKernel` for the $\sigma$-algebra of the invariant sets. The existence of ergodic
+measures, the measures of periodic orbits with more than one point, generic points, one decomposition for all invariant measures, the
+representation by a unique measure on the set of the ergodic ones, and the simplex are not in these files.

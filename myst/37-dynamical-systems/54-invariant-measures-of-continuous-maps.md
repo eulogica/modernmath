@@ -484,11 +484,16 @@ space is a compact Hausdorff space, and the existence follows from the Markov–
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. The Krylov–Bogolyubov theorem, for compact Hausdorff spaces and for
 compact sets that are mapped into themselves, is in `Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean` (by Jeremy Parker and Lua Viana Reis).
-The set of invariant probability measures, its topology, and the averages of an arbitrary probability measure are in the directory
-`TauCeti/Dynamics/Ergodic` (by the Tau Ceti contributors), in the files `InvariantProbabilities.lean`,
-`InvariantProbabilities/Measurable.lean`, `InvariantProbabilities/Radon.lean`, `EmpiricalMeasure.lean`, and `MeasureOrbitAverage.lean`. The
-regular probability measures on a compact Hausdorff space and their images under continuous maps are in
-`TauCeti/MeasureTheory/Measure/RadonProbability`. Where this page assumes that a space is perfectly normal, the files assume the class
-`HasOuterApproxClosed`, which says that the indicator function of every closed set is the pointwise limit of a sequence of bounded
-continuous functions that are at least as large. {prf:ref}`prop-support-of-invariant-measures` and {prf:ref}`thm-maximal-orbit-averages`,
-{prf:ref}`thm-invariant-measures-of-factors`, and {prf:ref}`thm-invariant-measures-on-polish-spaces` are not in these files.
+In the directory `Mathlib/MeasureTheory`, the images of regular measures under continuous maps are in `Measure/Regular.lean` (by Sébastien
+Gouëzel, Floris van Doorn, and Yury Kudryashov), the uniqueness of a regular measure with given integrals of the continuous functions is in
+`Integral/RieszMarkovKakutani/Real.lean` (by Yoh Tanimoto and Oliver Butterley), and the support of a regular measure is in
+`Measure/Support.lean` (by Jon Bannon and Jireh Loreaux). The set of invariant probability measures, its topology, and the averages of an
+arbitrary probability measure are in the directory `TauCeti/Dynamics/Ergodic` (by the Tau Ceti contributors), in the files
+`InvariantProbabilities.lean`, where the author named is Claude, `InvariantProbabilities/Measurable.lean`,
+`InvariantProbabilities/Radon.lean`, `EmpiricalMeasure.lean`, and `MeasureOrbitAverage.lean`. The compact convex space of the regular
+probability measures on a compact Hausdorff space is in `TauCeti/MeasureTheory/Measure/RadonProbability` (by the Tau Ceti contributors).
+Where this page assumes that a space is perfectly normal, the files assume the class `HasOuterApproxClosed`, which says that the indicator
+function of every closed set is the pointwise limit of a sequence of continuous functions with values in $[0,1]$ that are equal to $1$ on
+the set. This condition is equivalent to perfect normality. {prf:ref}`prop-support-of-invariant-measures`(2) and
+{prf:ref}`thm-maximal-orbit-averages`, {prf:ref}`thm-invariant-measures-of-factors`, and {prf:ref}`thm-invariant-measures-on-polish-spaces`
+are not in these files.

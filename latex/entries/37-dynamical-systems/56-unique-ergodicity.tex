@@ -503,9 +503,13 @@ reports that Jewett had shown this for weakly mixing maps \cite[p.~327]{Krieger1
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Unique ergodicity is defined in
-\nolinkurl{TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean}, and the equivalence with uniform convergence is in
-\nolinkurl{TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean}, with a proof by cluster points of empirical measures. The rotations of compact
-metrizable groups are in \nolinkurl{TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean}, and the equidistribution of the multiples of an
-element of infinite order of the circle is in \nolinkurl{TauCeti/Dynamics/Rotation/Equidistribution.lean} (all by the Tau Ceti
-contributors). Averages of a single function with a constant limit, minimality, visits to sets, and group extensions are not in these files.
+The formalisation links on this page point to Tau Ceti. In the directory \nolinkurl{TauCeti/Dynamics/Ergodic}, unique ergodicity is defined
+in \nolinkurl{InvariantProbabilities.lean}, where the author named is Claude, the ergodicity of the unique invariant measure is in
+\nolinkurl{InvariantProbabilities/Extreme.lean}, and the equivalence with uniform convergence is in \nolinkurl{UniquelyErgodic.lean}, with a
+proof by cluster points of empirical measures. The unique ergodicity of the rotations of compact metrizable groups is in
+\nolinkurl{RotationUniquelyErgodic.lean} of the same directory, and the invariance of the measure under all translations is in
+\nolinkurl{TauCeti/MeasureTheory/Group/TranslationStabilizer.lean}. The equidistribution of the multiples of an element of infinite order of
+the circle is in \nolinkurl{TauCeti/Dynamics/Rotation/Equidistribution.lean}, and two of the examples are in
+\nolinkurl{TauCeti/Examples/Dynamics/Ergodic} (all by the Tau Ceti contributors). For the averages of a single function with a constant
+limit only the implication from (a) to (b) of Theorem~\ref{thm:averages-with-a-constant-limit} is in these files. Minimality, visits to
+sets, and group extensions are not in them.

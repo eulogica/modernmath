@@ -488,9 +488,12 @@ is isomorphic to a uniquely ergodic homeomorphism of the Cantor set. He reports 
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Unique ergodicity is defined in
-`TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, and the equivalence with uniform convergence is in
-`TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean`, with a proof by cluster points of empirical measures. The rotations of compact metrizable
-groups are in `TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean`, and the equidistribution of the multiples of an element of infinite
-order of the circle is in `TauCeti/Dynamics/Rotation/Equidistribution.lean` (all by the Tau Ceti contributors). Averages of a single
-function with a constant limit, minimality, visits to sets, and group extensions are not in these files.
+The formalisation links on this page point to Tau Ceti. In the directory `TauCeti/Dynamics/Ergodic`, unique ergodicity is defined in
+`InvariantProbabilities.lean`, where the author named is Claude, the ergodicity of the unique invariant measure is in
+`InvariantProbabilities/Extreme.lean`, and the equivalence with uniform convergence is in `UniquelyErgodic.lean`, with a proof by cluster
+points of empirical measures. The unique ergodicity of the rotations of compact metrizable groups is in `RotationUniquelyErgodic.lean` of
+the same directory, and the invariance of the measure under all translations is in `TauCeti/MeasureTheory/Group/TranslationStabilizer.lean`.
+The equidistribution of the multiples of an element of infinite order of the circle is in `TauCeti/Dynamics/Rotation/Equidistribution.lean`,
+and two of the examples are in `TauCeti/Examples/Dynamics/Ergodic` (all by the Tau Ceti contributors). For the averages of a single function
+with a constant limit only the implication from (a) to (b) of {prf:ref}`thm-averages-with-a-constant-limit` is in these files. Minimality,
+visits to sets, and group extensions are not in them.
