@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Fail if raw TeX or an unresolved reference shows anywhere on the built site, or if a page
-loads something from another host.
+"""Fail if raw TeX or an unresolved reference shows anywhere on the built site.
 
 Readers should never see TeX source. Maths is typeset by KaTeX on the MyST site (its
 longest pages hold MathML, see myst/tools/light_pages.py) and by MathJax on the LaTeX site, and the places that show text as it is (browser-tab
@@ -29,11 +28,6 @@ are in mathjax_names.py; postprocess.py mends what plasTeX is known to write.
 
 It also lists each "??" in the text, which plasTeX writes for a \\ref to a label that does
 not exist or whose heading has no number.
-
-A page that loads a script, a style sheet, a font, a picture or a frame from another host tells
-that host the network address of its reader, which the privacy notice (privacy.html) says that no
-page does. This check lists the files that the markup and the style sheets of a page load from
-elsewhere; libraries.py says how to serve one from here. It does not run the scripts of a page.
 
 Usage: python3 latex/tools/check_site.py SITE    (the folder the workflow publishes)
 """
@@ -64,13 +58,6 @@ MATHS_IN_TEXT = re.compile(r"\$[^$]*\$|\\\(.*?\\\)", re.S)
 NOT_FORMULA = {"script", "style", "code", "pre", "textarea", "math", "mjx-container"}
 NOT_TEXT = "head, script, style, code, pre, textarea, .katex, math, mjx-container, .displaymath"
 ATTRIBUTES = ("title", "aria-label", "alt")
-# What a page loads by itself: the elements and their attribute. A link loads only with some
-# relations: a canonical address, for instance, is not fetched.
-LOADS = {"script": ("src",), "img": ("src", "srcset"), "source": ("src", "srcset"), "iframe": ("src",), "embed": ("src",),
-         "object": ("data",), "video": ("src", "poster"), "audio": ("src",), "track": ("src",), "link": ("href",), "image": ("href", "xlink:href")}
-LINKS = {"stylesheet", "preload", "modulepreload", "prefetch", "preconnect", "dns-prefetch", "icon", "apple-touch-icon", "manifest"}
-ELSEWHERE = re.compile(r"(?:https?:)?//(?!(?:www\.)?modernmath\.com(?:[/:?#]|$))[^\s,\"')]+", re.I)
-IN_STYLE = re.compile(r"(?:url\(|@import)\s*[\"']?((?:https?:)?//[^\s\"')]+)", re.I)
 LONGEST = 40  # problems listed in full; the rest are counted
 
 
@@ -93,26 +80,11 @@ def formula_problems(formula):
     return [f"formula: {what}: …{' '.join(formula.split())[:100]}…" for what in found]
 
 
-def outside_loads(soup):
-    """The files that a page loads from another host, one line for each."""
-    found = []
-    for el in soup.find_all(list(LOADS)):
-        if el.name == "link" and not LINKS & {r.lower() for r in el.get("rel", [])}:
-            continue
-        for attribute in LOADS[el.name]:
-            value = (el.get(attribute) or "").strip()
-            addresses = [part.split()[0] for part in value.split(",") if part.split()] if attribute == "srcset" else [value]
-            found += [a for a in addresses if ELSEWHERE.match(a)]
-    styles = [el.string or "" for el in soup.find_all("style")] + [el["style"] for el in soup.find_all(style=True)]
-    found += [a for style in styles for a in IN_STYLE.findall(style) if ELSEWHERE.match(a)]
-    return [f"loaded from another host: {a}" for a in dict.fromkeys(found)]
-
-
 def problems(path):
     html = path.read_text(encoding="utf-8", errors="replace")
     mathjax = "mathjax" in html.lower()
     soup = BeautifulSoup(html, "html.parser")
-    found = outside_loads(soup)
+    found = []
     shown = []
     if soup.title and soup.title.string:
         shown.append(("tab title", soup.title.string))
@@ -154,7 +126,7 @@ def main():
         for problem in problems(path):
             report.append(f"{rel}: {problem}")
     if report:
-        print("Raw TeX, formulas that MathJax cannot typeset, unresolved references, or files loaded from another host on "
+        print("Raw TeX, formulas that MathJax cannot typeset, or unresolved references on "
               f"{len({r.split(':')[0] for r in report})} of {len(pages)} pages:")
         for line in report[:LONGEST]:
             print("  " + line)
@@ -165,9 +137,9 @@ def main():
               "that does not exist or whose heading has no number (--sec-num-depth in "
               "latex/build.sh). If plasTeX changed a formula that is right in the source, mend it in "
               "mend_formulas of latex/tools/postprocess.py; otherwise write it with commands that "
-              "MathJax knows. Serve what a page loads from this site: latex/tools/libraries.py.")
+              "MathJax knows.")
         sys.exit(1)
-    print("No raw TeX, no formula that MathJax cannot typeset, no unresolved reference, and nothing loaded from another host on the "
+    print("No raw TeX, no formula that MathJax cannot typeset, and no unresolved reference on the "
           f"{len(pages)} pages of {site}")
 
 

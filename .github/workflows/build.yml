@@ -11,7 +11,6 @@ name: Build and deploy ModernMath
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
 #   /privacy/          the privacy notice (latex/tools/privacy.html)
-#   /vendor/           the libraries that the pages load (latex/tools/libraries.py)
 #   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
 #                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
@@ -166,15 +165,15 @@ jobs:
                   raise SystemExit('robots.txt must point to the public sitemap')
               path.write_text(updated, encoding='utf-8')
           PY
+          # The scripts, style sheets and fonts of other projects, from the site itself: no page
+          # may load anything from another host (see latex/tools/libraries.py).
+          python3 ../latex/tools/libraries.py "$GITHUB_WORKSPACE/_site"
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
           # The entries of more than 2 MB, with each formula once and not four times, so that
           # search engines read them whole (see tools/light_pages.py).
           python3 tools/light_pages.py "$GITHUB_WORKSPACE/_site"
-          # The libraries, from this site and not from another host, which would then know the
-          # network addresses of the readers (see latex/tools/libraries.py).
-          python3 ../latex/tools/libraries.py --theme "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
       # The slowest of GitHub's machines have needed more than 75 minutes, the fastest 40.
@@ -220,8 +219,11 @@ jobs:
       - name: Add canonical subject pages to the sitemap
         run: python3 msc/tools/sitemap.py _site
 
-      - name: Check that no raw TeX shows on the built site, and that no page loads from another host
+      - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
+
+      - name: Check that no page loads anything from another host
+        run: python3 latex/tools/libraries.py --check _site
 
       - name: Check that every internal link and anchor of the built site exists
         run: python3 latex/tools/check_links.py _site

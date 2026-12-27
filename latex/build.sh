@@ -41,9 +41,10 @@ echo "PDF written; plasTeX writes the pages of the website"
 rm -rf "$OUT"
 python3 tools/plastex_site.py --renderer=HTML5 --dir="$OUT" --split-level=1 --sec-num-depth=3 --toc-depth=1 \
   --plugins plastexdepgraph \
-  --mathjax-url="/vendor/mathjax@3.2.2/es5/tex-svg.js" modernmath.tex >/dev/null
+  --mathjax-url="../libraries/mathjax@3.2.2/es5/tex-svg.js" modernmath.tex >/dev/null
 echo "Pages written; postprocess.py completes them"
 python3 tools/postprocess.py "$OUT"
-python3 tools/libraries.py "$OUT/.."   # MathJax, at /vendor/ on the site
 cp modernmath.pdf "$OUT/modernmath.pdf"
+# MathJax, which the pages load from /libraries/, unless the site has it already.
+python3 tools/libraries.py --get "$(dirname "$OUT")"
 echo "Built $OUT"

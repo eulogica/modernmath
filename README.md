@@ -91,9 +91,8 @@ pip install plastex plastexdepgraph beautifulsoup4 \
 (cd myst && ./build.sh)    # -> _site/myst/index.html
 ```
 
-The formulas and the graphs load their libraries from `/vendor/`, on the site itself, so look at
-the LaTeX version through a server: `python3 -m http.server -d _site`, then
-<http://localhost:8000/latex/>.
+The first build of the LaTeX site also needs the network: `latex/tools/libraries.py` gets
+MathJax and the other libraries of the pages from npm, and puts them in `_site/libraries/`.
 
 The MyST files also build with the newer MyST engine, mystmd (Jupyter Book 2),
 which needs Node.js 22 or later:
@@ -137,9 +136,10 @@ Neither licence covers:
 * the classes of MSC2020 and the files made from them, under CC BY-NC-SA 4.0
   ([msc/README.md](msc/README.md), "Licence");
 * passages quoted from other works, which remain their authors';
-* the libraries at `/vendor/` (MathJax, KaTeX, D3, dagre), which the build copies from npm, each
-  with its own licence beside it (`latex/tools/libraries.py`);
-* the logos, emblems, and artwork in `images/`, for which no licence has been chosen yet.
+* the logos, emblems, and artwork in `images/`, for which no licence has been chosen yet;
+* the libraries that the site serves at `/libraries/` (MathJax, KaTeX, d3, dagre, Font Awesome,
+  and a style sheet of jupyter-matplotlib), each under its own licence, which is beside it there.
+  They are not in this repository: `latex/tools/libraries.py` puts them on the site.
 
 ## Contributing
 

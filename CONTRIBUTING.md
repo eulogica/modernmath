@@ -15,6 +15,30 @@ what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, th
 [Apache License 2.0](LICENSE-APACHE) for the programs and the Lean code. Propose only what you may
 publish under it; the [README](README.md) says what each licence covers.
 
+### What becomes public
+
+This repository is public, and so is all that you send to it. Every commit records the name
+and the e-mail address that you have set in Git, and GitHub shows your account beside your
+commits, pull requests, issues, and comments. Anyone can read and copy them. They stay in the
+history of the repository, and in the copies that others have made of it, even if the text is
+changed later or you close your account: treat them as permanent.
+
+To keep your e-mail address out of your commits, before you make the first one:
+
+1. On GitHub, open **Settings**, then **Emails**, and choose **Keep my email addresses
+   private**. GitHub then uses a no-reply address, which ends in `users.noreply.github.com`,
+   for what you change in the browser.
+2. For commits made on your computer, set that address in your copy of the repository:
+
+   ```sh
+   git config user.email "YOUR-NO-REPLY-ADDRESS"
+   ```
+
+3. With **Block command line pushes that expose my email**, on the same page of the settings,
+   GitHub refuses a push that would show your own address.
+
+This does not change the commits that you have already made.
+
 ## Where each page comes from
 
 Every page links to its sources:
@@ -107,12 +131,6 @@ build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
 specification and the programs that write the dropdown.
 
 ## Proposing a change
-
-**What becomes public.** This repository is public. Your GitHub name, the name and the email
-address in your commits, and what you write in issues and pull requests can be read and copied
-by anyone, and stay in the history. To keep your address private, turn on "Keep my email
-addresses private" in the email settings of GitHub before you commit. Do not write here about
-other people's private lives. The [privacy notice](https://modernmath.com/privacy/) says more.
 
 ### Small corrections, in the browser
 

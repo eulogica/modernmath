@@ -74,7 +74,7 @@ SUBJECT_HUBS = {
     "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
 }
 MATHJAX = ('<script>MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"}};</script>\n'
-           '<script src="/vendor/mathjax@3.2.2/es5/tex-svg.js" async></script>')
+           '<script src="/libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>')
 
 
 def esc(s):

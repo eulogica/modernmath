@@ -860,6 +860,15 @@ way upstream").
   formulas, but never add or remove an element of the theme, which takes over the elements
   it finds. The build warns of a page whose content is still over 2 MB ("Pages that
   readers find").
+* **No page loads anything from another host**: no script, style sheet, font, picture, or
+  frame. The libraries that the pages use (MathJax, KaTeX, d3, dagre, and the style sheets that
+  the theme of mystmd asks for) are on the site itself, at `/libraries/<package>@<version>/`.
+  `latex/tools/libraries.py` gets them from npm in the version and with the hash that it lists,
+  and gives their address on the site to the pages and the scripts of mystmd; its first lines
+  say how to add one or change a version. The build fails on a page that loads anything from
+  elsewhere: right after mystmd for the MyST pages, and at the end for the whole site. A new
+  version of the theme can cause this, when it asks for a new version of a style sheet: add
+  that version to the list. Links to other sites are not concerned.
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
@@ -907,7 +916,8 @@ way upstream").
   LaTeX site has a command or an environment that MathJax does not know, or a command
   inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
   names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in
-  `latex/tools/postprocess.py` rewrites the ones that are right in the source).
+  `latex/tools/postprocess.py` rewrites the ones that are right in the source); or if a page
+  loads anything from another host (`latex/tools/libraries.py --check`).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
@@ -963,11 +973,8 @@ way upstream").
 * **Privacy.** The notice at `/privacy/` is `latex/tools/privacy.html`, and every view links to
   it. It must stay true: a change to what the site, its host or LogiBot does with personal data
   changes the notice and its date in the same pull request. In particular:
-  * no page loads a script, a style sheet, a font, a picture or a frame from another host, which
-    would then know the network address of the reader. `latex/tools/libraries.py` copies the
-    libraries (MathJax, KaTeX, D3, dagre) from npm to `/vendor/`, at the versions and with the
-    checksums given there, and points the theme of the MyST site to them; `check_site.py` stops
-    the build at a page that loads from elsewhere;
+  * no page loads anything from another host, which would then know the network address of the
+    reader (`latex/tools/libraries.py`, above);
   * the site sets no cookies and counts no readers, and the words of a search stay in the
     browser: in an address they stand after `#`, as in `/search/#q=...`, never after `?`;
   * pages say of living people only what their published work shows: name, work, date, result.
