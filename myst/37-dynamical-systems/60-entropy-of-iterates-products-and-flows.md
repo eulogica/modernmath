@@ -1,15 +1,17 @@
 (sec-entropy-of-iterates-products-and-flows)=
 # Topological entropy of iterates, products, and flows
 
-The topological entropy of a map is a rate per unit of time. If $k$ steps of a uniformly continuous map are taken as one step, then the
-entropy is multiplied by $k$. If two maps act side by side on a product space, then their entropies are added. A homeomorphism of a compact
-space has the same entropy as its inverse. For a flow of the real line on a compact space these rules extend to all real times: the entropy
-of the time-$t$ map is $|t|$ times the entropy of the time-one map.
+The topological entropy of a map is a growth rate per unit of time, and so it follows simple rules when the map is iterated, inverted, or
+combined with another map. If $k\geq1$ steps of a uniformly continuous map are taken as one step, then the entropy is multiplied by $k$. A
+bijective map, for example a homeomorphism, has the same entropy as its inverse. If two maps act side by side on a product space, then their
+entropies are added. For a flow of the real line on a nonempty compact space the first two rules extend to all real times: the entropy of
+the time-$t$ map is $|t|$ times the entropy of the time-one map.
 
 For example, the maps $\varphi_t(x)=e^tx$ form a flow on the real line. For $t>0$ the map $\varphi_t$ moves two points of the interval
 $[0,1]$ apart by the factor $e^{nt}$ in $n$ steps, and its entropy on this interval is $t$. For $t\leq0$ the maps do not increase distances,
-and the entropy on the interval is $0$ ({prf:ref}`ex-entropy-of-a-linear-flow`). So on a set that is not invariant the entropy of a map and
-of its inverse can be different. On every set $F$ with $T(F)=F$ they are equal ({prf:ref}`thm-entropy-of-the-inverse`).
+and the entropy on the interval is $0$ ({prf:ref}`ex-entropy-of-a-linear-flow`). So on a set that is not mapped onto itself the entropy of a
+bijective map and that of its inverse can be different. On every set $F$ with $T(F)=F$ a bijective map $T$ and its inverse have the same
+entropy ({prf:ref}`thm-entropy-of-the-inverse`).
 
 This page contains, as its main results, the power rule for iterates ({prf:ref}`thm-entropy-of-iterates`); the entropy of the inverse of a
 bijective map ({prf:ref}`thm-entropy-of-the-inverse`); the sum formulas for products of two maps ({prf:ref}`thm-entropy-of-products`) and of
@@ -21,20 +23,21 @@ a flow in continuous time ({prf:ref}`thm-entropy-of-flows-in-continuous-time`).
 It also contains the rules for the dynamical entourages of iterates ({prf:ref}`prop-dynamical-entourages-of-iterates`) and of products
 ({prf:ref}`prop-covers-and-nets-of-products`); the entropy of integer powers ({prf:ref}`cor-entropy-of-integer-powers`); examples that show
 that uniform continuity and invariance are needed in the rules for iterates and for products ({prf:ref}`ex-iterates-of-a-discontinuous-map`
-and {prf:ref}`ex-products-of-sets-that-are-not-invariant`); the nets of a factor ({prf:ref}`prop-nets-of-factors`); factors with finite
-fibres, and maps that do not increase distances in the fibres ({prf:ref}`cor-entropy-of-factors-with-small-fibres`); the uniform
-equicontinuity of the time maps for a compact set of times ({prf:ref}`lem-compact-sets-of-times`); the definition of the entropy of a flow
-({prf:ref}`def-entropy-of-a-flow`) with an example ({prf:ref}`ex-entropy-of-a-linear-flow`); the dynamical entourages of a flow
-({prf:ref}`def-flow-dynamical-entourage` and {prf:ref}`prop-flow-dynamical-entourages`); and the entropy $0$ of the time maps on compact
-pieces of orbits ({prf:ref}`thm-entropy-of-orbit-segments`).
+and {prf:ref}`ex-products-of-sets-that-are-not-invariant`); the nets of a factor ({prf:ref}`prop-nets-of-factors`); the equality of the
+entropies of a continuous map of a compact space and of a factor on a Hausdorff space, if the fibres are finite or if the map does not
+increase distances in the fibres ({prf:ref}`cor-entropy-of-factors-with-small-fibres`); the uniform equicontinuity of the time maps for a
+compact set of times ({prf:ref}`lem-compact-sets-of-times`); the definition of the entropy of a flow ({prf:ref}`def-entropy-of-a-flow`) with
+an example ({prf:ref}`ex-entropy-of-a-linear-flow`); the dynamical entourages of a flow ({prf:ref}`def-flow-dynamical-entourage` and
+{prf:ref}`prop-flow-dynamical-entourages`); and the entropy $0$ of the time maps on compact pieces of orbits
+({prf:ref}`thm-entropy-of-orbit-segments`).
 
-**Conventions.** The notation is that of [](#sec-topological-entropy), as on [](#sec-computing-topological-entropy). In particular
-$U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\}$ for relations $U$ and $V$, the numbers $h(T,F)$ and $h^-(T,F)$
-belong to $[-\infty,+\infty]$, and $h(T,X)$ is the topological entropy of $T\colon X\to X$. In $[-\infty,+\infty]$ we put
-$-\infty+(+\infty)=-\infty$, $0\cdot(\pm\infty)=0$, and $c\cdot(\pm\infty)=\pm\infty$ for real numbers $c>0$; in $\mathbb{N}\cup\{\infty\}$
-we put $0\cdot\infty=0$. Uniform spaces and compact spaces need not be Hausdorff spaces, and maps need not be continuous unless this is
-said. Products of uniform spaces carry the product uniformity ({prf:ref}`def-initial-uniformity`). A flow is a flow in the sense of
-{prf:ref}`def-topological-flow`, and the time maps of a flow $\varphi$ are written $\varphi_t$.
+**Conventions.** The definition of the entropy, its first properties, and the notation are taken from [](#sec-topological-entropy), as on
+[](#sec-computing-topological-entropy). In particular $U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\}$ for relations
+$U$ and $V$, the numbers $h(T,F)$ and $h^-(T,F)$ belong to $[-\infty,+\infty]$, and $h(T,X)$ is the topological entropy of $T\colon X\to X$.
+In $[-\infty,+\infty]$ we put $-\infty+(+\infty)=-\infty$, $0\cdot(\pm\infty)=0$, and $c\cdot(\pm\infty)=\pm\infty$ for real numbers $c>0$;
+in $\mathbb{N}\cup\{\infty\}$ we put $0\cdot\infty=0$. Uniform spaces and compact spaces need not be Hausdorff spaces, and maps need not be
+continuous unless this is said. Products of uniform spaces carry the product uniformity ({prf:ref}`def-initial-uniformity`). A flow is a
+flow in the sense of {prf:ref}`def-topological-flow`, and the time maps of a flow $\varphi$ are written $\varphi_t$.
 
 (sec-entropy-of-iterates-and-inverses)=
 ## Iterates and inverses
@@ -92,7 +95,7 @@ limits.
 :::
 
 By the Heine–Cantor theorem ({prf:ref}`thm-heine-cantor`(1)) the equalities hold for every continuous map $T$ of a compact uniform space.
-Without uniform continuity the entropy of $T$ can be infinite although that of $T^2$ is $0$.
+Without uniform continuity it can happen, even on a compact set, that the entropy of $T$ is infinite and that of $T^2$ is $0$.
 
 :::{prf:example} Iterates of a discontinuous map
 :label: ex-iterates-of-a-discontinuous-map
@@ -263,8 +266,8 @@ $h^-_{\mathrm{cov}}(\sigma,F,E_m)=h^-_{\mathrm{cov}}(\sigma,G,E_m)=0$ for every 
 The example shows also that $h^-(T,F)$ can be less than $h(T,F)$ if $T(F)$ is not contained in $F$.
 
 For numbers $t_i\in[0,+\infty]$ with $i\in I$ let $\sum_{i\in I}t_i$ be the supremum of the sums $\sum_{i\in J}t_i$ over all finite sets
-$J\subseteq I$. The entropy of an infinite product is the sum of the entropies in this sense, because an entourage of the product restricts
-only finitely many coordinates.
+$J\subseteq I$. The entropy of an infinite product is the sum of the entropies in this sense, because every entourage of the product
+contains one that restricts only finitely many coordinates.
 
 :::{prf:theorem} Entropy of infinite products
 :label: thm-entropy-of-infinite-products
@@ -308,13 +311,14 @@ the sums are defined.
 
 So continuous maps of compact metrizable spaces can have infinite entropy. For example, the map $x\mapsto2x$ of the circle
 $\mathbb{R}/\mathbb{Z}$ has positive entropy by {prf:ref}`thm-specification-and-entropy`, because it has strong specification
-({prf:ref}`ex-specification-property`(3)). Hence the product of infinitely many copies of this map has the entropy $+\infty$.
+({prf:ref}`ex-specification-property`(3)). Hence the product of countably infinitely many copies of this map has the entropy $+\infty$.
 
 (sec-entropy-and-fibres)=
 ## Factors and fibres
 
 Let $\varphi\colon X\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. If $\varphi$ is uniformly continuous and surjective, then the
-entropy of $R$ is at most that of $S$, by {prf:ref}`cor-entropy-semiconjugacy`(1). For nets this has a direct form.
+entropy of $R$ is at most that of $S$, by {prf:ref}`cor-entropy-semiconjugacy`(1). For the numbers of nets such an inequality holds at every
+scale and for every time, without uniform continuity.
 
 :::{prf:proposition} Nets of factors
 :label: prop-nets-of-factors
@@ -335,8 +339,9 @@ $(U,n)$-dynamical net.
 The map $g$ is injective. So $\mathrm{net}_n(R,G,U)\leq\mathrm{net}_n(S,\varphi^{-1}(G),(\varphi\times\varphi)^{-1}(U))$ for every
 surjective map $\varphi$ with $\varphi\circ S=R\circ\varphi$.
 
-In the other direction the entropy of $S$ can exceed that of the factor $R$ only by the entropy that $S$ has on the fibres of $\varphi$. In
-general a fibre is not mapped into itself, but it is mapped into another fibre.
+In the other direction, for a continuous map $S$ of a compact space and a factor $R$ on a Hausdorff space, the entropy of $S$ is at most the
+sum of the entropy of $R$ and the supremum of the entropies of $S$ on the fibres of $\varphi$. In general a fibre is not mapped into itself,
+but it is mapped into another fibre.
 
 :::{prf:theorem} Entropy and fibres
 :label: thm-entropy-and-fibres
@@ -587,8 +592,8 @@ $(\varphi_s(x),\varphi_s(y))\in U$.
 :label: thm-entropy-of-flows-in-continuous-time
 
 Let $\varphi$ be a flow of $\mathbb{R}$ on a compact uniform space $X$, and let $F\subseteq X$. For an entourage $U$ and a real number
-$t\geq0$ let $\mathrm{cov}_t(\varphi,F,U)\in\mathbb{N}\cup\{\infty\}$ be the least number of elements of a finite set $s\subseteq X$ such
-that for every $x\in F$ there is $y\in s$ with $(x,y)\in U^\varphi_t$. Then
+$t\geq0$ let $\mathrm{cov}_t(\varphi,F,U)\in\mathbb{N}\cup\{\infty\}$ be the least number of elements of a finite set $G\subseteq X$ such
+that for every $x\in F$ there is $y\in G$ with $(x,y)\in U^\varphi_t$. Then
 
 $$
 \begin{aligned}
@@ -632,7 +637,8 @@ enough to take the entourages $\{(x,y):d(x,y)\leq\varepsilon\}$ and to let $\var
 the least number of points such that every point of $F$ has a distance of at most $\varepsilon$ from one of them for the pseudometric
 $\max_{0\leq s\leq t}d(\varphi_s(x),\varphi_s(y))$.
 
-Points of the same orbit do not separate at an exponential rate. On compact pieces of an orbit the entropy of every time map is $0$.
+Two points of the same orbit run through the same path with a fixed difference in time. So they do not separate at an exponential rate, and
+on a compact piece of an orbit every time map has the entropy $0$.
 
 :::{prf:theorem} Entropy on orbit segments
 :label: thm-entropy-of-orbit-segments
@@ -669,12 +675,12 @@ Goodwyn remarked in 1971 that one half of the proof uses an equation for the num
 in general, and proved the formula for continuous maps of compact Hausdorff spaces (p. 445 and Theorem 2 of {cite}`Goodwyn1971`), and for
 arbitrary families of such maps (Theorem 3, p. 451 of {cite}`Goodwyn1971`).
 
-Bowen proved the power rule for uniformly continuous maps of metric spaces, for the entropy that is the supremum over the compact subsets
-(Proposition 4, p. 403 of {cite}`Bowen1971`). Hood gave a shorter proof of the product formula for compact Hausdorff spaces in 1974, by
-means of uniformities and of the fact that the growth rates are limits there. Hood also reports a remark of Walters: since upper limits are
-not additive, the proof for uniformly continuous maps of metric spaces in Bowen's paper has a gap (p. 635 of {cite}`Hood1974`). Walters's
-book proves the inequality for uniformly continuous maps of metric spaces and the equality if one of the two spaces is compact, with an
-upper limit for one map and a lower limit for the other one as in {prf:ref}`thm-entropy-of-products`. It mentions examples of Hulse,
+Bowen proved the power rule in 1971 for uniformly continuous maps of metric spaces, for the entropy that is the supremum over the compact
+subsets (Proposition 4, p. 403 of {cite}`Bowen1971`). Hood gave a shorter proof of the product formula for compact Hausdorff spaces in 1974,
+by means of uniformities and with limits in place of upper limits. Hood also reports a remark of Walters: since upper limits are not
+additive, the proof of the formula for uniformly continuous maps of metric spaces in Bowen's paper has a gap (p. 635 of {cite}`Hood1974`).
+Walters's book proves the inequality for uniformly continuous maps of metric spaces and the equality if one of the two spaces is compact,
+with an upper limit for one map and a lower limit for the other one as in {prf:ref}`thm-entropy-of-products`. It mentions examples of Hulse,
 translations of the real line with special metrics, for which the inequality is strict, and it notes that for the usual metric of
 $\mathbb{R}$ the maps $x\mapsto2x$ and $x\mapsto\frac x2$ have different entropies (Theorem 7.10, pp. 174–176, and Remark 16, p. 176 of
 {cite}`Walters1982`).
@@ -690,25 +696,29 @@ extensions before {cite:p}`Keynes1970`, (p. 410 of {cite}`Bowen1971`); we have n
 Bowen's, with entourages in place of distances and with covers in place of separated sets.
 
 For flows on compact spaces the equation $h(\varphi_t)=|t|\,h(\varphi_1)$ was another conjecture of Adler, Konheim, and McAndrew, who knew
-it for rational $t$ (Conjecture 4, p. 318 of {cite}`AdlerKonheimMcAndrew1965`). The corresponding formula for the entropy of
-measure-preserving flows is due to Abramov, in 1959, as Ito reports {cite:p}`Abramov1959`, (p. 1 of {cite}`Ito1971`); we have not seen
-Abramov's note. Dinaburg deduced the equation for flows on compact metric spaces of finite dimension from the variational principle, and
-wrote that Stepin had proved it before, without publishing the proof (Corollary 2, p. 21 of {cite}`Dinaburg1970`). In 1971 Dinaburg proved
-it for flows on all compact metric spaces. There it is a corollary of the formula for the entropy by the distances of orbits during time
-intervals (Theorem 1.3 and Corollary 1.4, pp. 345–346 of {cite}`Dinaburg1971`), which is {prf:ref}`thm-entropy-of-flows-in-continuous-time`
-for compact metric spaces and $F=X$. In the same year Bowen published the short proof that is followed here, for $t>0$ and for semiflows of
-maps of a metric space that are uniformly equicontinuous on bounded intervals of time (Proposition 21, p. 413 of {cite}`Bowen1971`). That
-the entropy of the time maps is $0$ on a compact piece of an orbit was used by Bowen in 1972 for flows on compact metric spaces, in the
+it for rational $t$ (Conjecture 4, p. 318 of {cite}`AdlerKonheimMcAndrew1965`). The corresponding formula for the entropy of measurable
+flows that preserve a probability measure, on a Lebesgue space, is due to Abramov, in 1959 {cite:p}`Abramov1959`, as Ito reports in 1971 (p.
+1 of {cite}`Ito1971`). For the topological entropy the equation was proved by Ito in 1969 {cite:p}`Ito1969`, as Ohno reports in a paper on
+flows on compact metric spaces (Section 3, Remark, p. 293 of {cite}`Ohno1980`). We have not seen Abramov's note and Ito's note of 1969.
+Dinaburg deduced the equation in 1970 for compact metric spaces of finite dimension from the variational principle, and wrote that Stepin
+had proved it before, without publishing the proof (Corollary 2, p. 21 of {cite}`Dinaburg1970`). In 1971 Dinaburg proved it for flows on all
+compact metric spaces, as a corollary of the formula for the entropy by the distances of orbits during time intervals (Theorem 1.3 and
+Corollary 1.4, pp. 345–346 of {cite}`Dinaburg1971`). This formula is {prf:ref}`thm-entropy-of-flows-in-continuous-time` for compact metric
+spaces and $F=X$. In the same year Bowen published the short proof that is followed here, for $t>0$ and for semiflows of maps of a metric
+space that are uniformly equicontinuous on bounded intervals of time (Proposition 21, p. 413 of {cite}`Bowen1971`).
+
+That the entropy of the time maps is $0$ on a compact piece of an orbit was used by Bowen in 1972 for flows on compact metric spaces, in the
 proof that the time maps of certain flows are entropy-expansive (Example 1.6, pp. 325–326 of {cite}`Bowen1972EntropyExpansive`). The rules
 for iterates, inverses, products of two maps, and time maps on arbitrary subsets of uniform spaces are stated in the form that they have in
 Tau Ceti.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics` (by the Tau Ceti contributors). It builds on the
-definition of the topological entropy in Mathlib, in the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro
-Monticone), which has the results on factors that are on [](#sec-topological-entropy), but none on iterates, inverses, products, or flows.
-In Tau Ceti iterates are in `TopologicalEntropy/Iterate.lean` and `TopologicalEntropy/DynamicalEntourage.lean`, inverses in
+The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics` (by the Tau Ceti contributors; the author named
+in the headers of `Iterate.lean`, `Inverse.lean`, `Prod.lean`, `Semiconj.lean`, and `Flow.lean` is Claude). It builds on the definition of
+the topological entropy in Mathlib, in the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone), which
+has the results on factors that are on [](#sec-topological-entropy), but none on iterates, inverses, products, or flows. In Tau Ceti
+iterates are in `TopologicalEntropy/Iterate.lean` and `TopologicalEntropy/DynamicalEntourage.lean`, inverses in
 `TopologicalEntropy/Inverse.lean`, products of two maps in `TopologicalEntropy/Prod.lean`, nets of factors in
 `TopologicalEntropy/Semiconj.lean`, flows and their dynamical entourages in `TopologicalEntropy/Flow.lean`, and orbit segments in
 `Entropy/FlowOrbitSegment.lean`. The flows of `TopologicalEntropy/Flow.lean` are flows of $\mathbb{R}$. The entropy of integer powers,
