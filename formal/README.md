@@ -172,35 +172,58 @@ results count through their certificates and reviewed statements (LEAN-PLAN.md).
 `.github/workflows/certify.yml` checks ModernMath's own Lean proofs at every change to
 `lean/` on `main` and publishes a certificate for each result whose Lean statements pass,
 as `certificates/<tag>.json` on the branch `formal-data` (LEAN-PLAN.md, "What a certificate
-is"). The build of the site fetches them into `_certificates/` (not committed), and
-`tools/formal.py` (`read_certificates`) reads them against the repository as it is:
+is"). The build of the site fetches the files named `<tag>.json` into `_certificates/` (not
+committed); `tools/verify_certificates.py` checks the signed provenance of each with the
+strict policy of `recheck.yml` (certify.yml on `main`, GitHub-hosted, at the commit the
+certificate names, over exactly its bytes and under the name `<tag>.json`, issued from a
+commit in the history of the build) and writes `_certificates.verification.json` beside the
+folder; then `tools/formal.py` (`read_certificates`) reads them against the repository as it
+is. Each property below is decided on its own, and none implies another:
 
-* a certificate is **stale** when a Lean file it read has changed since it was issued
-  (the SHA-256 in `sources`), or when `sources.yaml` names another Mathlib commit; a stale
-  certificate is shown on the tag page and counts for nothing;
+* a file is **left out** when it is not a valid certificate for the tag of its name (with
+  an accepted, sandboxed comparison in every step and checker), when its tag and label do
+  not name each other in `latex/tags`, or when another file claims the same label;
+* a certificate is **authenticated** when the verification manifest records its exact
+  bytes as verified; this says who issued it, not that the proof is correct;
+* it is **stale** when a Lean file it read has changed since it was issued (the SHA-256 in
+  `sources`), a local definition file has been added, or the Lean toolchain, the direct pins
+  of Mathlib and Tau Ceti, or the Mathlib commit of `sources.yaml` have changed;
+* it is **consistent** when, not being stale, its tag, label, declarations, statements,
+  coverage and comparator configuration reconcile with the repository
+  (`certificate_checks.reconcile`);
 * it is **reviewed** when every Lean statement it certifies has a current review in
-  `reviews.yaml`, which may be recorded after the certificate was issued;
-* it **counts** when it is not stale, certifies all the Lean statements of its result and
-  is reviewed: the result is then flagged *certified* (`latex/tools/status.py`).
+  `reviews.yaml`, which may be recorded after the certificate was issued; this is never read
+  off the certificate, and no tool writes a review;
+* it is **current** when it is authenticated, not stale and consistent, and it **counts**
+  when it is also full and reviewed: the result is then flagged *certified*
+  (`latex/tools/status.py`).
 
-Under each statement with a certificate that is not stale, both sites add a line
-*Certificate*. The tag page has a section *Certificate* with the certified Lean statements,
-the checks, the commits, and how to check it again, and the page *Formalisation* lists
-every certificate. The atlas counts a certificate that is not stale, reviewed or not, as
-formalising its statement (in full or in part). To see the certificates in a local build,
-put them in `_certificates/`:
+Under each statement with a current certificate, both sites add a line *Certificate*. The
+tag page has a section *Certificate* with the certified Lean statements, the checks, the
+provenance verified at the build (or why it was not), the commits, and how to check it
+again, and the page *Formalisation* lists every certificate with its provenance, coverage,
+review and state. The atlas counts a current certificate, reviewed or not, as formalising
+its statement (in full or in part). To see the certificates in a local build, put them in
+`_certificates/` and authenticate them (with `gh` logged in):
 
     mkdir -p _certificates && git fetch origin formal-data && \
-      git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
+      git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1 \
+        --wildcards 'certificates/[0-9A-Z][0-9A-Z][0-9A-Z][0-9A-Z].json'
+    python3 formal/tools/verify_certificates.py _certificates
+
+Without the second command no certificate is authenticated, so none counts.
 
 `.github/workflows/recheck.yml`, *Check a certificate again*, checks one certificate again
 from scratch, for a reader who runs it from a fork of ModernMath with the tag of the
-statement: it verifies the certificate's signed provenance (`gh attestation verify`, which
-must name `certify.yml` as the signer), checks out the commit named in the certificate,
-checks the SHA-256 of the files it read, the Lean toolchain and the Mathlib commit against
-those it records, and runs `lake comparator --paranoid` in a workspace where nothing else
-has been built. Its summary gives the outcome of each step. On pull requests that change
-it, it checks the certificate of tag 9300.
+statement: it requires the requested tag to agree with the signed certificate, verifies
+main-branch GitHub-hosted provenance at the recorded commit, checks the tag/label,
+declaration texts and hashes, coverage, comparator configuration, source files and
+dependency pins, and reruns the sandboxed paranoid comparator. New certificates record
+the full Lake dependency manifest; legacy ones cannot establish the historical transitive
+resolution. Optional formal-data commit and SHA-256 inputs fix the historical file and its bytes. Its summary
+reports kernel acceptance separately from the certificate's human-review metadata. A
+failed run only uploads diagnostic evidence; no review record is written. Changing the
+issuer changes the trust root. PR tests exercise validation and recheck tag 9300.
 
 ### The self-report
 

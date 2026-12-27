@@ -1,0 +1,126 @@
+# The reading guides of the area 58-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+58-XX:
+  title: Global analysis, analysis on manifolds
+  topics: smooth manifolds, tangent bundles, and vector fields
+  description: >-
+    Global analysis in ModernMath: smooth manifolds, smooth maps, the tangent bundle, smooth
+    partitions of unity, and vector fields.
+  about:
+    - >-
+      A [smooth manifold](58-global-analysis/01-smooth-manifolds) is a space that is covered
+      by charts, in which calculus can be done as in Euclidean space. A
+      [smooth map](58-global-analysis/02-smooth-maps-diffeomorphisms) is infinitely
+      differentiable in charts, and its derivative is a map between the
+      [tangent bundles](58-global-analysis/03-tangent-bundle).
+    - >-
+      [Smooth partitions of unity](58-global-analysis/04-smooth-partitions-of-unity) combine
+      local constructions to global ones. A
+      [vector field](58-global-analysis/05-vector-fields-integral-curves) assigns to every
+      point a tangent vector, and its integral curves have the vectors of the field as their
+      velocities.
+58Axx:
+  title: General theory of differentiable manifolds
+  topics: smooth manifolds, tangent bundles, and vector fields
+  description: >-
+    Smooth manifolds: charts, smooth maps, diffeomorphisms, the tangent bundle, partitions of
+    unity, embeddings, and vector fields.
+  about:
+    - >-
+      A [smooth manifold](58-global-analysis/01-smooth-manifolds) of dimension \(n\) is a
+      Hausdorff space with a countable base that is covered by charts, with smooth changes of
+      charts. A [diffeomorphism](58-global-analysis/02-smooth-maps-diffeomorphisms) is a
+      bijective smooth map with a smooth inverse. The tangent vectors at all points form the
+      [tangent bundle](58-global-analysis/03-tangent-bundle), which is a smooth manifold
+      itself.
+    - >-
+      With [smooth partitions of unity](58-global-analysis/04-smooth-partitions-of-unity)
+      every compact smooth manifold can be embedded in a Euclidean space. Through every point
+      there is an [integral curve](58-global-analysis/05-vector-fields-integral-curves) of a
+      given vector field. The pages build on each other in this order.
+    - >-
+      This sub-area is also for differential forms, de Rham and Hodge theory, exterior
+      differential systems, jets, currents, distributions of subspaces, stratified sets, and
+      supermanifolds.
+58Bxx:
+  title: Infinite-dimensional manifolds
+  topics: MSC2020 subjects
+  description: >-
+    Infinite-dimensional manifolds: the sub-area 58Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for infinite-dimensional manifolds: topology, differentiability, and
+      geometric structures, quantum groups, and noncommutative geometry.
+58Cxx:
+  title: Calculus on manifolds; nonlinear operators
+  topics: MSC2020 subjects
+  description: >-
+    Calculus on manifolds; nonlinear operators: the sub-area 58Cxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for calculus on manifolds: mappings between manifolds, implicit
+      function theorems, fixed-point theorems, integration, spectral theory, and
+      supermanifolds.
+58Dxx:
+  title: Spaces and manifolds of mappings (including nonlinear versions of 46Exx)
+  topics: MSC2020 subjects
+  description: >-
+    Spaces and manifolds of mappings (including nonlinear versions of 46Exx): the sub-area
+    58Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for spaces of mappings: groups of diffeomorphisms, embeddings and
+      immersions, manifolds of metrics, measures on spaces of maps, evolution equations, and
+      moduli problems.
+58Exx:
+  title: Variational problems in infinite-dimensional spaces
+  topics: MSC2020 subjects
+  description: >-
+    Variational problems in infinite-dimensional spaces: the sub-area 58Exx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for variational problems in infinite-dimensional spaces: critical point
+      theory, geodesics, minimal surfaces, Yang–Mills functionals, harmonic maps, and
+      variational inequalities.
+58Hxx:
+  title: Pseudogroups, differentiable groupoids and general structures on manifolds
+  topics: MSC2020 subjects
+  description: >-
+    Pseudogroups, differentiable groupoids and general structures on manifolds: the sub-area
+    58Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for pseudogroups and differentiable groupoids, the cohomology of their
+      classifying spaces, and deformations of structures on manifolds.
+58Jxx:
+  title: Partial differential equations on manifolds; differential operators
+  topics: index theory, heat equations, and spectral geometry
+  description: >-
+    Elliptic operators on manifolds, index theory, and spectral geometry: the sub-area 58Jxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for differential operators on manifolds: elliptic, parabolic, and
+      hyperbolic equations, index theory, eta-invariants, boundary value problems,
+      pseudodifferential operators, spectral geometry, and analytic torsion.
+58Kxx:
+  title: Theory of singularities and catastrophe theory
+  topics: MSC2020 subjects
+  description: >-
+    Theory of singularities and catastrophe theory: the sub-area 58Kxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for singularities of smooth maps and catastrophe theory: critical
+      points, monodromy, stability, classification, normal forms, deformations, and
+      topological invariants.
+58Zxx:
+  title: Applications of global analysis to the sciences
+  topics: MSC2020 subjects
+  description: >-
+    Applications of global analysis to the sciences: the sub-area 58Zxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for applications of global analysis to the sciences.

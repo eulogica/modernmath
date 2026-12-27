@@ -111,7 +111,7 @@ ul.res li { padding: .45rem .3rem; border-bottom: 1px solid var(--rule); }
     out.append(list);
     if (all.length > 8) {
       const a = make("a", "", `All ${all.length} matches`);
-      a.href = "/search/?q=" + encodeURIComponent(v);
+      a.href = "/search/#q=" + encodeURIComponent(v);
       const p = make("p", "note");
       p.append(a);
       out.append(p);

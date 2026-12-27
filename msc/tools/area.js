@@ -1,6 +1,6 @@
-// The controls of the pages of the areas, their sub-areas and their subjects (area_page() in
-// msc/tools/pages.py): the theme, kept where the MyST pages keep it, the menu on narrow
-// screens, the menu "Explore", and the button that unfolds every item of the list.
+// The controls of the pages of the classes of MSC2020 (page() in msc/tools/pages.py): the
+// theme, kept where the MyST pages keep it, the menu on narrow screens, the menu "Explore",
+// and the button that unfolds every item of the list.
 // Without this script the page can still be read whole.
 const root = document.documentElement;
 const $ = (s) => document.querySelector(s);
