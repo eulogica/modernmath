@@ -411,7 +411,7 @@ this is {prf:ref}`thm-weakly-mixing-maps`(2). We cite Kwietniak's article in the
 The formalisation links on this page point to Tau Ceti. The files are in the folder `TauCeti/Dynamics` and are by the Tau Ceti contributors,
 except `TopologicalMixing.lean` (by Claude). This file contains the definition for maps, the transitivity of mixing maps, and the first
 examples. The statements on factors and iterates of maps are in `TopologicalMixing/Iterate.lean`, the common times for transitions in
-`TopologicalMixing/Transitions.lean`, and mixing flows and their time maps in `Flow/TopologicalMixing.lean`. The existence of the intervals
-$I_r$ and the sets $W_r$ in the proof of {prf:ref}`thm-mixing-flows-and-time-maps` is a statement of its own in `Flow/Basic.lean`. The flow
-on the circle in {prf:ref}`ex-topologically-mixing-maps`(3) is treated in the folder `TauCeti/Examples/Dynamics/Flow`. Topological weak
-mixing, products of mixing maps, topologically exact maps, and isometric maps have no links.
+`TopologicalMixing/Transitions.lean`, and the statements on flows in `Flow/TopologicalMixing.lean`. The existence of the intervals $I_r$ and
+the sets $W_r$ in the proof of {prf:ref}`thm-mixing-flows-and-time-maps` is a statement of its own in `Flow/Basic.lean`. The flow on the
+circle in {prf:ref}`ex-topologically-mixing-maps`(3) is treated in the folder `TauCeti/Examples/Dynamics/Flow`. Topological weak mixing,
+products of mixing maps, topologically exact maps, and isometric maps have no links.
