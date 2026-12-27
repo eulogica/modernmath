@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17240 | 5422 | 0 | 22662 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17263 | 5500 | 0 | 22763 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -179,7 +179,7 @@ group.
 | `AddChar.sum_apply_eq_ite` | Mathlib | lemma | `Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean`, line 192 | `thm:character-orthogonality` | Mathlib |  |
 | `AddChar.sum_eq_ite` | Mathlib | lemma | `Mathlib/Algebra/Group/AddChar.lean`, line 354 | `thm:character-orthogonality` | Mathlib |  |
 | `AddCircle` | Mathlib | abbrev | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 189 | `def:circle-group` | Mathlib |  |
-| `AddCircle.addOrderOf_div_of_gcd_eq_one'` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 621 | `prop:circle-torsion` | Mathlib |  |
+| `AddCircle.addOrderOf_div_of_gcd_eq_one'` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 621 | `prop:circle-torsion`, `thm:orbits-of-rational-rotations` | Mathlib |  |
 | `AddCircle.card_addOrderOf_eq_totient` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 701 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.closedBall_eq_univ_of_half_period_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 132 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.coe_equivIco_mk_apply` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 574 | `thm:circle-topology` | Mathlib |  |
@@ -188,13 +188,14 @@ group.
 | `AddCircle.continuousAt_equivIco` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 434 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.continuous_equivIco_symm` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 425 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.denseRange_zsmul_coe_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 58 | `thm:circle-dense-subgroups` | Mathlib |  |
-| `AddCircle.denseRange_zsmul_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 68 | `thm:circle-dense-subgroups` | Mathlib |  |
+| `AddCircle.denseRange_zsmul_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 68 | `thm:circle-dense-subgroups`, `thm:dense-or-finite-orbits` | Mathlib |  |
 | `AddCircle.dense_addSubgroup_iff_ne_zmultiples` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 75 | `thm:circle-dense-subgroups` | Mathlib |  |
 | `AddCircle.equivAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 512 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.equivIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 318 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.ergodic_add_right` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean`, line 35 | `ex:eigenvalues-on-the-circle`, `ex:ergodic-maps` | Mathlib |  |
 | `AddCircle.ergodic_zsmul` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircle.lean`, line 143 | `ex:eigenvalues-on-the-circle` | Mathlib |  |
 | `AddCircle.exists_norm_eq_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 199 | `prop:circle-torsion` | Mathlib |  |
+| `AddCircle.exists_norm_nsmul_le` | Mathlib | lemma | `Mathlib/NumberTheory/WellApproximable.lean`, line 357 | `prop:dirichlet-returns-of-rotations` | Mathlib |  |
 | `AddCircle.fourierBasis` | Mathlib | def | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 415 | `ex:eigenvalues-on-the-circle` | Mathlib |  |
 | `AddCircle.homeoIccQuot` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 786 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.homeomorphAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 537 | `thm:circle-isomorphism` | Mathlib |  |
@@ -205,7 +206,7 @@ group.
 | `AddCircle.isAddFundamentalDomain_of_ae_ball` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/AddCircle.lean`, line 57 | `ex:rotations-of-finite-order` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_coe` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 30 | `ex:quotient-covering-maps` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 72 | `ex:quotient-covering-maps` | Mathlib |  |
-| `AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div` | Mathlib | lemma | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 679 | `prop:circle-torsion` | Mathlib |  |
+| `AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div` | Mathlib | lemma | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 679 | `prop:circle-torsion`, `thm:dense-or-finite-orbits` | Mathlib |  |
 | `AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 207 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.liftIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 328 | `prop:periodic-maps` | Mathlib |  |
 | `AddCircle.liftIco_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 845 | `prop:periodic-maps` | Mathlib |  |
@@ -215,10 +216,10 @@ group.
 | `AddCircle.norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 70 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_half_period_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 104 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_le_half_period` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 96 | `prop:circle-metric` | Mathlib |  |
-| `AddCircle.nsmul_eq_zero_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 636 | `prop:circle-torsion` | Mathlib |  |
+| `AddCircle.nsmul_eq_zero_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 636 | `prop:circle-torsion`, `prop:gaps-of-finite-orbits`, `thm:orbits-of-rational-rotations` | Mathlib |  |
 | `AddCircle.openPartialHomeomorphCoe` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 445 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.pathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Instances/AddCircle/Real.lean`, line 32 | `thm:circle-topology` | Mathlib |  |
-| `AddCircle.toCircle_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 386 | `thm:circle-isomorphism` | Mathlib |  |
+| `AddCircle.toCircle_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 386 | `prop:rules-for-circle-rotations`, `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.volume_of_add_preimage_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/AddCircle.lean`, line 97 | `ex:rotations-of-finite-order` | Mathlib |  |
 | `AddCircle.windingNumber` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 59 | `def:winding-number` | Mathlib |  |
 | `AddCircle.windingNumberIso` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 52 | `thm:fundamental-group-circle` | Mathlib |  |
@@ -1717,8 +1718,9 @@ group.
 | `CircleDeg1Lift.dist_map_zero_translationNumber_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 592 | `ex:translation-number` | Mathlib |  |
 | `CircleDeg1Lift.tendsto_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 685 | `ex:translation-number` | Mathlib |  |
 | `CircleDeg1Lift.translationNumber` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 550 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_of_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 623 | `thm:conjugate-circle-rotations` | Mathlib |  |
 | `CircleDeg1Lift.translationNumber_of_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 728 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number`, `thm:conjugate-circle-rotations` | Mathlib |  |
 | `CircleIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 180 | `def:circle-mean` | Mathlib |  |
 | `ClassGroup` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 91 | `def:class-group-integral-domain`, `def:ideal-class-group` | Mathlib |  |
 | `ClassGroup.equiv` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 183 | `def:ideal-class-group` | Mathlib |  |
@@ -3191,8 +3193,12 @@ group.
 | `Equiv.derangementsCongr` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 45 | `prop:derangements-fixed-points` | Mathlib |  |
 | `Equiv.inducedStructure` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 811 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.inducedStructureEquiv` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 815 | `prop:transport-of-structure` | Mathlib |  |
+| `Equiv.inv_mulRight` | Mathlib | lemma | `Mathlib/Algebra/Group/End.lean`, line 674 | `prop:rules-for-circle-rotations` | Mathlib |  |
+| `Equiv.mulRight_mul` | Mathlib | lemma | `Mathlib/Algebra/Group/End.lean`, line 667 | `prop:rules-for-circle-rotations` | Mathlib |  |
+| `Equiv.mulRight_one` | Mathlib | lemma | `Mathlib/Algebra/Group/End.lean`, line 660 | `prop:rules-for-circle-rotations` | Mathlib |  |
 | `Equiv.polishSpace_induced` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 94 | `def:standard-borel` | Mathlib |  |
 | `Equiv.toUniformEquivOfIsUniformInducing` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 431 | `prop:uniform-embeddings` | Mathlib |  |
+| `Equiv.zpow_mulRight` | Mathlib | lemma | `Mathlib/Algebra/Group/End.lean`, line 690 | `prop:rules-for-circle-rotations` | Mathlib |  |
 | `Equivalence.eqvGen_eq` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 1036 | `prop:relation-closures` | Mathlib |  |
 | `Ergodic` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 51 | `def:ergodic-map` | Mathlib |  |
 | `Ergodic.ae_empty_or_univ_of_ae_le_preimage'` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 232 | `prop:subinvariant-sets-of-ergodic-maps` | Mathlib |  |
@@ -4488,6 +4494,15 @@ group.
 | `GaloisInsertion.l_surjective` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 279 | `prop:galois-insertion-surjective` | Mathlib |  |
 | `GaloisInsertion.l_u_eq` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 265 | `def:galois-insertion` | Mathlib |  |
 | `GaloisInsertion.u_injective` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 283 | `prop:galois-insertion-surjective` | Mathlib |  |
+| `GenContFract.IntFractPair.stream` | Mathlib | def | `Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean`, line 142 | `def:continued-fraction-expansion` | Mathlib |  |
+| `GenContFract.compExactValue_correctness_of_stream_eq_some` | Mathlib | theorem | `Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean`, line 102 | `prop:convergents-of-continued-fractions` | Mathlib |  |
+| `GenContFract.contsAux` | Mathlib | def | `Mathlib/Algebra/ContinuedFractions/Basic.lean`, line 299 | `def:continued-fraction-expansion` | Mathlib |  |
+| `GenContFract.dens` | Mathlib | def | `Mathlib/Algebra/ContinuedFractions/Basic.lean`, line 316 | `def:continued-fraction-expansion` | Mathlib |  |
+| `GenContFract.nums` | Mathlib | def | `Mathlib/Algebra/ContinuedFractions/Basic.lean`, line 312 | `def:continued-fraction-expansion` | Mathlib |  |
+| `GenContFract.of` | Mathlib | def | `Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean`, line 185 | `def:continued-fraction-expansion` | Mathlib |  |
+| `GenContFract.of_correctness_of_terminatedAt` | Mathlib | theorem | `Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean`, line 216 | `prop:convergents-of-continued-fractions` | Mathlib |  |
+| `GenContFract.of_den_mono` | Mathlib | theorem | `Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean`, line 298 | `prop:convergents-of-continued-fractions` | Mathlib |  |
+| `GenContFract.terminates_iff_rat` | Mathlib | theorem | `Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean`, line 312 | `prop:finite-continued-fractions` | Mathlib |  |
 | `GenLoop` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 97 | `def:loop-space` | Mathlib |  |
 | `GenLoop.Homotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 233 | `def:homotopy-groups` | Mathlib |  |
 | `GenLoop.congr` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 160 | `prop:loop-space-maps` | Mathlib |  |
@@ -6326,6 +6341,7 @@ group.
 | `Isometry.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 138 | `prop:isometric-maps` | Mathlib |  |
 | `Isometry.withLpProdMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/ProdLp.lean`, line 1146 | `prop:lp-product-metric` | Mathlib |  |
 | `IsometryEquiv` | Mathlib | structure | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 370 | `def:isometric-map` | Mathlib |  |
+| `IsometryEquiv.mulRight` | Mathlib | def | `Mathlib/Topology/MetricSpace/IsometricSMul.lean`, line 157 | `def:circle-rotation`, `prop:rules-for-circle-rotations` | Mathlib |  |
 | `IsometryEquiv.mul_apply` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 591 | `prop:isometry-group` | Mathlib |  |
 | `IsometryEquiv.symm` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 466 | `prop:isometry-group` | Mathlib |  |
 | `IsometryEquiv.toHomeomorph` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 549 | `prop:isometry-group` | Mathlib |  |
@@ -11866,6 +11882,7 @@ group.
 | `Real.circleAverage_zero_one_congr_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 174 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
 | `Real.continuous_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 221 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.convergent` | Mathlib | def | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 350 | `def:continued-fraction-expansion` | Mathlib |  |
 | `Real.convexOn_log_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 111 | `thm:bohr-mollerup` | Mathlib |  |
 | `Real.cos_add` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 646 | `lem:cosine-addition` | Mathlib |  |
 | `Real.cos_neg` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 640 | `lem:cosine-addition` | Mathlib |  |
@@ -11881,7 +11898,7 @@ group.
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.eq_Gamma_of_log_convex` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 307 | `thm:bohr-mollerup` | Mathlib |  |
-| `Real.exists_int_int_abs_mul_sub_le` | Mathlib | theorem | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 97 | `ex:conservative-maps` | Mathlib |  |
+| `Real.exists_int_int_abs_mul_sub_le` | Mathlib | theorem | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 97 | `ex:conservative-maps`, `prop:dirichlet-returns-of-rotations` | Mathlib |  |
 | `Real.exists_seq_rat_strictAnti_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 91 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exists_seq_rat_strictMono_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 87 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exp_eq_exp_ℝ` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 214 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -11895,6 +11912,7 @@ group.
 | `Real.fromBinary_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 54 | `lem:binary-expansions` | Mathlib |  |
 | `Real.geom_mean_eq_arith_mean_weighted_iff_of_pos` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 267 | `thm:weighted-am-gm` | Mathlib |  |
 | `Real.geom_mean_le_arith_mean_weighted` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 131 | `thm:power-means`, `thm:weighted-am-gm` | Mathlib |  |
+| `Real.goldenRatio_irrational` | Mathlib | theorem | `Mathlib/NumberTheory/Real/GoldenRatio.lean`, line 119 | `prop:golden-ratio-convergents` | Mathlib |  |
 | `Real.harm_mean_le_geom_mean_weighted` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 493 | `thm:power-means` | Mathlib |  |
 | `Real.hasDerivAt_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean`, line 372 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.hasDerivAt_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean`, line 267 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -11909,6 +11927,7 @@ group.
 | `Real.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Real.lean`, line 26 | `prop:order-bornology` | Mathlib |  |
 | `Real.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 518 | `prop:tietze-extension-property` | Mathlib |  |
 | `Real.integral_rpowIntegrand₀₁_one_pos` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 331 | `lem:power-integrals` | Mathlib |  |
+| `Real.inv_goldenRatio` | Mathlib | theorem | `Mathlib/NumberTheory/Real/GoldenRatio.lean`, line 47 | `prop:golden-ratio-convergents` | Mathlib |  |
 | `Real.isScalarTower` | Mathlib | instance | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 59 | `thm:continuous-additive-linear` | Mathlib |  |
 | `Real.isTopologicalBasis_Ioo_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 34 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.iteratedFDeriv_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 715 | `prop:fourier-schwartz` | Mathlib |  |
@@ -12470,6 +12489,7 @@ group.
 | `Similar.refl` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 87 | `prop:congruent-families` | Mathlib |  |
 | `Similar.symm` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 90 | `prop:congruent-families` | Mathlib |  |
 | `Similar.trans` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 98 | `prop:congruent-families` | Mathlib |  |
+| `SimpContFract.determinant` | Mathlib | theorem | `Mathlib/Algebra/ContinuedFractions/Determinant.lean`, line 79 | `prop:convergents-of-continued-fractions` | Mathlib |  |
 | `SimpleGraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 93 | `def:graph` | Mathlib |  |
 | `SimpleGraph.Adj.diff_dist_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 319 | `prop:graph-distance` | Mathlib |  |
 | `SimpleGraph.CliqueFree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 376 | `def:maximal-clique-free-graph` | Mathlib |  |
@@ -15540,7 +15560,7 @@ group.
 | `deck` | Mathlib | def | `Mathlib/Topology/Covering/Deck.lean`, line 41 | `def:deck-transformation` | Mathlib |  |
 | `denseRange_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 137 | `prop:ultrafilter-space` | Mathlib |  |
 | `denseRange_stoneCechUnit` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 349 | `prop:connected-compactifications`, `thm:stone-cech-universal` | Mathlib |  |
-| `denseRange_zpow_iff_pow` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean`, line 100 | `prop:powers-compact-groups` | Mathlib |  |
+| `denseRange_zpow_iff_pow` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean`, line 100 | `prop:powers-compact-groups`, `thm:circle-dense-subgroups`, `thm:dense-or-finite-orbits` | Mathlib |  |
 | `dense_addSubgroupClosure_pair_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 32 | `cor:two-generator-subgroups` | Mathlib |  |
 | `dense_biInter_of_Gδ` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 220 | `prop:baire-countable` | Mathlib |  |
 | `dense_biInter_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 155 | `prop:baire-countable` | Mathlib |  |
@@ -15612,6 +15632,7 @@ group.
 | `dist_le_tsum_dist_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 53 | `prop:cauchy-sequences` | Mathlib |  |
 | `dist_left_midpoint` | Mathlib | theorem | `Mathlib/Analysis/Normed/Affine/AddTorsor.lean`, line 205 | `prop:betweenness` | Mathlib |  |
 | `dist_midpoint_right` | Mathlib | theorem | `Mathlib/Analysis/Normed/Affine/AddTorsor.lean`, line 227 | `prop:betweenness` | Mathlib |  |
+| `dist_mul_left` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/IsometricSMul.lean`, line 265 | `prop:rules-for-circle-rotations` | Mathlib |  |
 | `dist_pi_def` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 55 | `prop:finite-product-metric` | Mathlib |  |
 | `dist_vadd_cancel_left` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 101 | `prop:euclidean-distance` | Mathlib |  |
 | `domain_mvt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 516 | `thm:mean-value-inequality-normed` | Mathlib |  |
@@ -16508,6 +16529,7 @@ group.
 | `linearIndependent_le_span''` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 282 | `prop:independent-and-spanning-families` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
 | `linearIndependent_of_top_le_span_of_card_eq_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean`, line 34 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
+| `linear_isometry_complex` | Mathlib | theorem | `Mathlib/Analysis/Complex/Isometry.lean`, line 132 | `prop:isometries-of-the-circle` | Mathlib |  |
 | `lintegral_comp_polarCoord_symm` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/PolarCoord.lean`, line 159 | `ex:polar-coordinates` | Mathlib |  |
 | `lipschitzOnWith_cfc_fun` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 161 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `lipschitzOnWith_closure_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 685 | `prop:extended-distance` | Mathlib |  |
@@ -16706,6 +16728,7 @@ group.
 | `mulRothNumber_spec` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 274 | `prop:roth-number` | Mathlib |  |
 | `mulRothNumber_union_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 302 | `prop:roth-number` | Mathlib |  |
 | `mulTSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 49 | `def:function-support` | Mathlib |  |
+| `mul_eq_left` | Mathlib | theorem | `Mathlib/Algebra/Group/Basic.lean`, line 239 | `prop:rules-for-circle-rotations` | Mathlib |  |
 | `mul_kstar_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 181 | `prop:language-operations` | Mathlib |  |
 | `mul_measureReal_lt_birkhoffAverageSup_le_integral` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/Maximal.lean`, line 233 | `thm:maximal-inequality` | Mathlib |  |
 | `mul_measureReal_lt_birkhoffAverageSup_le_norm` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/Maximal.lean`, line 255 | `cor:weak-type-inequality-for-birkhoff-averages` | Mathlib |  |
@@ -17378,7 +17401,14 @@ group.
 | `AbsoluteValue.rpow_add_le_of_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Rpow.lean`, line 83 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
 | `AbsoluteValue.toValuation` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/AbsoluteValue.lean`, line 90 | `prop:absolute-values-and-valuations`, `thm:absolute-values-rational-functions` | Tau Ceti |  |
 | `AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/UniformApproximation.lean`, line 54 | `prop:path-integral-properties` | Tau Ceti |  |
+| `AddCircle.denseRange_add_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 77 | `thm:circle-dense-subgroups`, `thm:dense-or-finite-orbits` | Tau Ceti |  |
+| `AddCircle.denseRange_nsmul_coe_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 71 | `thm:circle-dense-subgroups` | Tau Ceti |  |
+| `AddCircle.denseRange_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 65 | `thm:circle-dense-subgroups` | Tau Ceti |  |
+| `AddCircle.denseRange_nsmul_xor_finite_range` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 97 | `thm:dense-or-finite-orbits` | Tau Ceti |  |
+| `AddCircle.eq_univ_of_isClosed_of_mapsTo_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 88 | `thm:closed-invariant-sets-of-irrational-rotations` | Tau Ceti |  |
 | `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
+| `AddCircle.ncard_range_nsmul_coe_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 497 | `thm:orbits-of-rational-rotations` | Tau Ceti |  |
+| `AddCircle.range_nsmul_coe_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 485 | `prop:gaps-of-finite-orbits`, `thm:orbits-of-rational-rotations` | Tau Ceti |  |
 | `AddValuation.eq_ofNorm_of_norm_eq_rpow` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 354 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.norm_eq_rpow_neg_ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 346 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 195 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
@@ -18147,6 +18177,8 @@ group.
 | `IntermediateField.mem_range_restrictNormalHomSupProd_iff` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FiberProduct.lean`, line 201 | `thm:galois-translation` | Tau Ceti |  |
 | `IntermediateField.restrictNormalHomSupProd_bijective_of_inf_eq_bot` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FiberProduct.lean`, line 235 | `thm:galois-translation` | Tau Ceti |  |
 | `IntervalIntegrable.norm_intervalIntegral_deriv_smul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/Integrability.lean`, line 69 | `prop:path-integral-properties` | Tau Ceti |  |
+| `Irrational.exists_int_sub_nat_mul_mem_Ioo` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 109 | `cor:approximation-from-below` | Tau Ceti |  |
+| `Irrational.injective_fract_natCast_mul` | Tau Ceti | theorem | `TauCeti/NumberTheory/Real/Irrational.lean`, line 162 | `prop:orbit-segment` | Tau Ceti |  |
 | `IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Idempotents/Algebraic.lean`, line 67 | `prop:algebraic-radical` | Tau Ceti |  |
 | `IsArtinianRing.isSemisimpleRing_iff_forall_exists_mul_mul_eq_self` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Regular.lean`, line 69 | `prop:regular-j-semisimple` | Tau Ceti |  |
 | `IsClosed.exists_contMDiffMap_eqOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ContMDiffMap/Extension.lean`, line 209 | `cor:smooth-separation-extension` | Tau Ceti |  |
@@ -18803,6 +18835,23 @@ group.
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `RankCondition.of_ringHom` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/InvariantBasisNumber.lean`, line 41 | `prop:relations-between-the-rank-conditions` | Tau Ceti |  |
 | `Rat.AbsoluteValue.IsStandard.eq_of_isEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Equivalence.lean`, line 104 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
+| `Real.abs_convErr` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 327 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.abs_convErr_eq_mul_abs_convErr_succ_add` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 366 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.abs_convErr_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 157 | `prop:golden-ratio-convergents` | Tau Ceti |  |
+| `Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 347 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.abs_convErr_succ_lt` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 374 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.convDen` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 89 | `def:continued-fraction-expansion` | Tau Ceti |  |
+| `Real.convDen_add_two_eq_partQuot_mul_add` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 181 | `lem:position-between-denominators` | Tau Ceti |  |
+| `Real.convDen_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 124 | `prop:golden-ratio-convergents` | Tau Ceti |  |
+| `Real.convDen_succ_lt_convDen_add_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 207 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.convErr` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 253 | `def:continued-fraction-expansion` | Tau Ceti |  |
+| `Real.convErr_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 309 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.convNum` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 85 | `def:continued-fraction-expansion` | Tau Ceti |  |
+| `Real.convergent_eq_self_of_terminatedAt` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Basic.lean`, line 151 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.exists_eq_mul_convDen_add_mul_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 240 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.isCoprime_convNum_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 110 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.partQuot` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 163 | `def:continued-fraction-expansion` | Tau Ceti |  |
+| `Real.partQuot_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 84 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
 | `Rep.InfiniteCyclicGroup.groupCohomologyIso₁` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupCohomology/InfiniteCyclic.lean`, line 92 | `ex:homology-cyclic-groups` | Tau Ceti |  |
 | `Rep.InfiniteCyclicGroup.groupHomologyIso₁` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupHomology/InfiniteCyclic.lean`, line 193 | `ex:homology-cyclic-groups` | Tau Ceti |  |
@@ -20670,6 +20719,56 @@ group.
 | `TauCeti.Ring.mem_jacobson_iff_isUnit_one_add_mul_right` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/Basic.lean`, line 113 | `lem:jacobson-radical` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_mulOpposite_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/MulOpposite.lean`, line 79 | `lem:nil-radical`, `thm:artinian-radical-nilpotent` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/Basic.lean`, line 120 | `lem:nil-radical`, `prop:algebraic-radical`, `thm:artinian-radical-nilpotent` | Tau Ceti |  |
+| `TauCeti.Rotation.card_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 309 | `prop:gaps-on-the-circle` | Tau Ceti |  |
+| `TauCeti.Rotation.card_orbitFract_card_orbitFract` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 273 | `prop:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.card_orbitFract_eq_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 225 | `prop:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.card_orbitFract_of_irrational` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 230 | `prop:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.card_orbitFract_of_le_convDen` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 84 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.card_orbitFract_ratCast` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 245 | `prop:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_three_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean`, line 163 | `cor:golden-rotation-two-lengths` | Tau Ceti |  |
+| `TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_two_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean`, line 153 | `cor:golden-rotation-two-lengths` | Tau Ceti |  |
+| `TauCeti.Rotation.card_toFinset_gaps_le_three` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 931 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.count_etaNeg_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1115 | `prop:number-of-gaps-of-each-length` | Tau Ceti |  |
+| `TauCeti.Rotation.count_etaPos_add_etaNeg_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1130 | `prop:number-of-gaps-of-each-length` | Tau Ceti |  |
+| `TauCeti.Rotation.count_etaPos_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1109 | `prop:number-of-gaps-of-each-length` | Tau Ceti |  |
+| `TauCeti.Rotation.etaNeg` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 379 | `def:return-indices` | Tau Ceti |  |
+| `TauCeti.Rotation.etaNeg_card_orbitFract` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 398 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.etaNeg_eq_abs_convErr_sub_mul_of_odd` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 257 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.etaNeg_eq_abs_convErr_succ_of_even` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 272 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.etaPos` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 375 | `def:return-indices` | Tau Ceti |  |
+| `TauCeti.Rotation.etaPos_card_orbitFract` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 391 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.etaPos_eq_abs_convErr_sub_mul_of_even` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 286 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.etaPos_eq_abs_convErr_succ_of_odd` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 245 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.etaPos_ne_etaNeg` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1091 | `prop:number-of-gap-lengths` | Tau Ceti |  |
+| `TauCeti.Rotation.exists_mem_gaps_goldenRatio_eq_sq_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean`, line 201 | `cor:golden-rotation-ratios` | Tau Ceti |  |
+| `TauCeti.Rotation.fract_returnNeg_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 588 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.fract_returnPos_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 578 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 290 | `def:gaps-on-the-circle` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_card_orbitFract` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 323 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_convDen_add_two` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 392 | `cor:gaps-at-denominators`, `prop:gaps-of-finite-orbits`, `thm:two-gap-lengths` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_eq_map_range` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1024 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_eq_replicate_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 1081 | `prop:number-of-gaps-of-each-length`, `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_eq_replicate_of_convDen_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 340 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_goldenRatio` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean`, line 65 | `thm:gaps-of-the-golden-rotation` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_goldenRatio_le_sq_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean`, line 176 | `cor:golden-rotation-ratios` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 318 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_toFinset_subset` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 919 | `thm:three-gap` | Tau Ceti |  |
+| `TauCeti.Rotation.gaps_toFinset_subset_of_le_convDen_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 425 | `prop:gaps-before-the-first-denominator` | Tau Ceti |  |
+| `TauCeti.Rotation.isGreatest_one_sub_etaNeg` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 424 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.le_returnPos_add_returnNeg` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 986 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.mem_gaps_iff_exists` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 334 | `prop:gaps-on-the-circle` | Tau Ceti |  |
+| `TauCeti.Rotation.orbitFract` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 188 | `def:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.orbitFract_card_orbitFract` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 256 | `prop:orbit-segment` | Tau Ceti |  |
+| `TauCeti.Rotation.pos_of_mem_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 366 | `prop:gaps-on-the-circle` | Tau Ceti |  |
+| `TauCeti.Rotation.returnNeg` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 536 | `def:return-indices` | Tau Ceti |  |
+| `TauCeti.Rotation.returnNeg_eq_convDen_add_mul_of_odd` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 314 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.returnNeg_eq_convDen_succ_of_even` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 322 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.returnPos` | Tau Ceti | def | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 531 | `def:return-indices` | Tau Ceti |  |
+| `TauCeti.Rotation.returnPos_eq_convDen_add_mul_of_even` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 329 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.returnPos_eq_convDen_succ_of_odd` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean`, line 307 | `thm:gaps-and-continued-fractions` | Tau Ceti |  |
+| `TauCeti.Rotation.sub_eq_ite_of_isLeast` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 893 | `thm:neighbours-in-the-orbit` | Tau Ceti |  |
+| `TauCeti.Rotation.sum_gaps` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 327 | `prop:gaps-on-the-circle` | Tau Ceti |  |
+| `TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean`, line 936 | `thm:three-gap` | Tau Ceti |  |
 | `TauCeti.SNumbers.IsSNumberSequence` | Tau Ceti | structure | `TauCeti/Analysis/Normed/Operator/SNumbers/Basic.lean`, line 63 | `def:s-numbers` | Tau Ceti |  |
 | `TauCeti.SNumbers.IsSNumberSequence.eq_singularValue` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SNumbers/Uniqueness.lean`, line 79 | `prop:gelfand-kolmogorov-numbers`, `thm:s-numbers` | Tau Ceti |  |
 | `TauCeti.SNumbers.IsSNumberSequence.le_singularValue` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SNumbers/Approximation.lean`, line 67 | `thm:s-numbers` | Tau Ceti |  |
@@ -21612,6 +21711,7 @@ group.
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
+| `TauCeti.floor_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/Real/GoldenRatio.lean`, line 96 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `TauCeti.flowOf_add` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 305 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `TauCeti.flowOf_const` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 58 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.flowOf_planarRotation` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 135 | `ex:vector-fields` | Tau Ceti |  |
@@ -22057,6 +22157,7 @@ group.
 | `TauCeti.nuclearGauge_smulRight` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Nuclear.lean`, line 348 | `prop:nuclear-operators` | Tau Ceti |  |
 | `TauCeti.nuclearOperators` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/Nuclear.lean`, line 181 | `def:nuclear-operator` | Tau Ceti |  |
 | `TauCeti.numClasses_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 78 | `ex:alternating-group-four` | Tau Ceti |  |
+| `TauCeti.num_convergent_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 129 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 318 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto` | Tau Ceti | theorem | `TauCeti/Dynamics/OmegaLimit.lean`, line 69 | `prop:limit-set-of-a-convergent-trajectory` | Tau Ceti |  |
 | `TauCeti.omegaLimit_subset_of_isClosed_absorbing` | Tau Ceti | theorem | `TauCeti/Dynamics/OmegaLimit.lean`, line 52 | `prop:rules-for-limit-sets` | Tau Ceti |  |

@@ -2132,3 +2132,404 @@ ex:markov-shifts:
       the matrix in (3) belongs to the relation "i = 0". The third is the statement of (3) on the
       one-sided shift. The other claims are not among them.
     checked: 2026-12-27
+
+# Rotations of the circle and the three gap theorem (pages 45 and 46, 27 December 2026).
+
+# 45-circle-rotations
+
+def:circle-rotation:
+  - decl: IsometryEquiv.mulRight
+    match: definition
+    note: >-
+      The attribute to_additive derives the additive form IsometryEquiv.addRight from it. For the
+      group AddCircle p, the circle of length p, this is the map x ↦ x + u as an isometry of the
+      group onto itself. Tau Ceti writes the rotation as the map (u + ·) and the forward orbit of x
+      as the range of n ↦ x + n • u for n : ℕ. The words rational and irrational have no names in
+      either library: the hypotheses are that u has the additive order 0, which means infinite order,
+      or that a / p is irrational.
+    checked: 2026-12-27
+
+prop:rules-for-circle-rotations:
+  - decl: [Equiv.mulRight_one, Equiv.mulRight_mul, Equiv.inv_mulRight, Equiv.zpow_mulRight,
+      dist_mul_left, IsometryEquiv.mulRight, mul_eq_left, AddCircle.toCircle_add]
+    match: partial
+    note: >-
+      All but the last are written multiplicatively, and the attribute to_additive derives the additive
+      versions from them. The first four are (1), for the translations as elements of the group of the
+      permutations. The next two are the equation and the second claim of
+      (2), for a group with an invariant metric. The seventh is (3): w + u = w if and only if u = 0.
+      The last is (4). That u ↦ R_u is an injective homomorphism into the group of the isometries is
+      not stated.
+    checked: 2026-12-27
+
+prop:isometries-of-the-circle:
+  - decl: linear_isometry_complex
+    match: related
+    note: >-
+      The bijective real linear isometries of ℂ are the rotations about 0 and their composites with
+      the complex conjugation. There is no statement in Mathlib on the isometries of AddCircle p.
+      Tau Ceti has the set AddCircle.isometryDiffeomorphs of the maps θ ↦ a ± θ, which are called
+      isometries there by definition, without the metric.
+    checked: 2026-12-27
+
+thm:orbits-of-rational-rotations:
+  - decl: [AddCircle.addOrderOf_div_of_gcd_eq_one', AddCircle.nsmul_eq_zero_iff]
+    match: partial
+    note: >-
+      The first says that the class of (m/n) p has the order n if m and n are coprime. The additive
+      order of u is defined as the minimal period of 0 under x ↦ u + x, so this is (1) for the
+      point 0. The second says that the elements u with n • u = 0 are the classes of (k/n) p with
+      0 ≤ k < n, which are the points in (2) for v = 0.
+    checked: 2026-12-27
+  - decl: [AddCircle.range_nsmul_coe_rat, AddCircle.ncard_range_nsmul_coe_rat]
+    source: tauceti
+    match: partial
+    note: >-
+      The rest of (2) for v = 0: for a rational number q the multiples k • (q p) with k : ℕ are the
+      elements that are killed by the denominator of q, and their number is this denominator. The
+      period p is a positive element of any linearly ordered field. The other forward orbits are
+      translates of this one.
+    checked: 2026-12-27
+
+thm:dense-or-finite-orbits:
+  - decl: [AddCircle.denseRange_zsmul_iff, denseRange_zpow_iff_pow,
+      AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div]
+    match: partial
+    note: >-
+      The first two together give the second claim for v = 0: the multiples of u by all integers are
+      dense if and only if u has infinite order, and in a compact group the multiples by the natural
+      numbers are dense if and only if those by all integers are. The second is stated for groups
+      written multiplicatively. The third says that the class of a has finite order if and only if
+      a / p is rational.
+    checked: 2026-12-27
+  - decl: [AddCircle.denseRange_add_nsmul_iff, AddCircle.denseRange_nsmul_xor_finite_range]
+    source: tauceti
+    match: same
+    note: >-
+      The second is the first claim: the forward orbit of 0 is dense or finite, and not both. The first is
+      the second claim, for the forward orbit of every point; the additive order 0 means infinite order.
+    checked: 2026-12-27
+
+thm:closed-invariant-sets-of-irrational-rotations:
+  - decl: AddCircle.eq_univ_of_isClosed_of_mapsTo_add
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis MapsTo (a + ·) s s says that the rotation by a maps s into itself, and
+      addOrderOf a = 0 that a has infinite order.
+    checked: 2026-12-27
+
+prop:dirichlet-returns-of-rotations:
+  - decl: [AddCircle.exists_norm_nsmul_le, Real.exists_int_int_abs_mul_sub_le]
+    match: same
+    note: >-
+      The norm of AddCircle T is the distance from 0, so the first is the first claim; the second claim
+      is the same for a translation-invariant metric. The second declaration is the last claim, for a
+      real number ξ in place of α.
+    checked: 2026-12-27
+
+cor:approximation-from-below:
+  - decl: Irrational.exists_int_sub_nat_mul_mem_Ioo
+    source: tauceti
+    match: same
+    note: >-
+      The numbers n and m of the page are q : ℕ and p : ℤ.
+    checked: 2026-12-27
+
+thm:conjugate-circle-rotations:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.translationNumber_translate]
+    match: related
+    note: >-
+      A CircleDeg1Lift is a monotone map f of ℝ into itself with f(x + 1) = f(x) + 1, such as a lift of
+      a homeomorphism of the circle of length 1 that preserves the orientation. The first says that two
+      such maps that are semiconjugate by a third one have the same translation number, and the second
+      that the translation number of x ↦ a + x is a. So a = b if f(a + x) = b + f(x) for all x.
+      The theorem itself is not stated: the passage from a homeomorphism of the circle to a lift, and the
+      homeomorphisms that reverse the orientation, are missing.
+    checked: 2026-12-27
+
+# 46-three-gap-theorem
+
+def:gaps-on-the-circle:
+  - decl: TauCeti.Rotation.gaps
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for the sets S_N(α) only: the multiset of the differences of consecutive entries of
+      the increasing list of the fractional parts, closed up by 1. For these sets, where 0 is the
+      least entry, the last difference is the gap after the greatest point. The empty set (N = 0)
+      has the empty multiset of gaps.
+    checked: 2026-12-27
+
+prop:gaps-on-the-circle:
+  - decl: [TauCeti.Rotation.mem_gaps_iff_exists, TauCeti.Rotation.card_gaps,
+      TauCeti.Rotation.pos_of_mem_gaps, TauCeti.Rotation.sum_gaps]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the sets S_N(α): the gaps in terms of the next greater fractional part, or of 1 for
+      the greatest one, their number, their positivity, and their sum 1. Items (2) and (3), on
+      translates and on a new point, are not stated.
+    checked: 2026-12-27
+
+def:orbit-segment:
+  - decl: TauCeti.Rotation.orbitFract
+    source: tauceti
+    match: definition
+    note: >-
+      The finite set of the fractional parts Int.fract (n * α) for n < N, which are the
+      representatives in [0, 1) of the points of S_N(α). As on the page there are N indices, from 0 to
+      N - 1. The case N = 0 is allowed and gives the empty set.
+    checked: 2026-12-27
+
+prop:orbit-segment:
+  - decl: [Irrational.injective_fract_natCast_mul, TauCeti.Rotation.card_orbitFract_of_irrational,
+      TauCeti.Rotation.card_orbitFract_ratCast, TauCeti.Rotation.orbitFract_card_orbitFract,
+      TauCeti.Rotation.card_orbitFract_card_orbitFract, TauCeti.Rotation.card_orbitFract_eq_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the third is (2), with q.den in place of n. The next two are (3), in which
+      K is the number of elements of S_N(α): S_K(α) = S_N(α), and S_K(α) has K elements. By the last one this
+      means that the points of index below K are different.
+    checked: 2026-12-27
+
+prop:gaps-of-finite-orbits:
+  - decl: AddCircle.nsmul_eq_zero_iff
+    match: partial
+    note: >-
+      The elements w of the circle with n • w = 0 are the classes of k/n with 0 ≤ k < n.
+    checked: 2026-12-27
+  - decl: [AddCircle.range_nsmul_coe_rat, TauCeti.Rotation.gaps_convDen_add_two]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the forward orbit of 0 under the rotation by a rational number consists of the
+      elements that are killed by its denominator n, which are the points of the proposition. The second
+      gives the gaps for N = n if the expansion of α ends at an index L ≥ 2, since then n = q_L and δ_L = 0,
+      so that both lengths are δ_(L-1) = 1/n. In general the gaps of a finite orbit are not stated.
+    checked: 2026-12-27
+
+def:return-indices:
+  - decl: [TauCeti.Rotation.etaPos, TauCeti.Rotation.etaNeg, TauCeti.Rotation.returnPos,
+      TauCeti.Rotation.returnNeg]
+    source: tauceti
+    match: definition
+    note: >-
+      η⁺ is the least positive fractional part, η⁻ is 1 minus the greatest one, and r and s are the
+      least natural numbers n for which the fractional part of n α is η⁺ and 1 - η⁻. They are
+      defined for all α and N, also when points of index below N coincide; with fewer than two
+      points the values are η⁺ = 0, η⁻ = 1, and r = s = 0.
+    checked: 2026-12-27
+
+thm:neighbours-in-the-orbit:
+  - decl: [TauCeti.Rotation.le_returnPos_add_returnNeg, TauCeti.Rotation.sub_eq_ite_of_isLeast,
+      TauCeti.Rotation.fract_returnPos_mul, TauCeti.Rotation.fract_returnNeg_mul,
+      TauCeti.Rotation.isGreatest_one_sub_etaNeg, TauCeti.Rotation.gaps_eq_map_range,
+      TauCeti.Rotation.gaps_eq_replicate_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first is r + s ≥ N. The second gives the gap after the point of index n < N in the three
+      cases, if this point is not the greatest one. The next two say that r u and s u are the classes of
+      η⁺ and -η⁻, and so the gap gives the index of the next point: it is n + r, n + r - s, or n - s. The
+      fifth says that the greatest fractional part is 1 - η⁻, that is, that 0 follows s u with the gap
+      η⁻. The last two describe the multiset of all gaps by the three cases and by the three numbers.
+      The points of index below N need not be different: the first and the last two are stated with the
+      number K of points in place of N.
+    checked: 2026-12-27
+
+thm:three-gap:
+  - decl: [TauCeti.Rotation.card_toFinset_gaps_le_three,
+      TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three, TauCeti.Rotation.gaps_toFinset_subset,
+      TauCeti.Rotation.gaps_card_orbitFract, TauCeti.Rotation.etaPos_card_orbitFract,
+      TauCeti.Rotation.etaNeg_card_orbitFract, TauCeti.Rotation.gaps_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first three hold for all real α and all N: there are at most three different gaps; if there
+      are three, they are η⁺, η⁻, and η⁺ + η⁻, of which the sum is the greatest, because gaps are
+      positive; and in every case each gap is one of these numbers. The next three say that the gaps, η⁺,
+      and η⁻ at N are those at the number K of points. The last is the case K = 1.
+    checked: 2026-12-27
+
+prop:number-of-gaps-of-each-length:
+  - decl: [TauCeti.Rotation.count_etaPos_add_etaNeg_gaps, TauCeti.Rotation.count_etaPos_gaps,
+      TauCeti.Rotation.count_etaNeg_gaps, TauCeti.Rotation.gaps_eq_replicate_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first three are the first two sentences. The last says that the multiset of the gaps consists of
+      N - r copies of η⁺, N - s copies of η⁻, and r + s - N copies of η⁺ + η⁻, which contains the case
+      η⁺ = η⁻ of the last sentence. The points of index below N need not be different: the number K of
+      points stands in place of N, and the proposition is the case K = N.
+    checked: 2026-12-27
+
+prop:number-of-gap-lengths:
+  - decl: TauCeti.Rotation.etaPos_ne_etaNeg
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence of (1), for every N. The criterion in (1) and the statements (2) and (3) on the
+      number of different lengths are not stated.
+    checked: 2026-12-27
+
+def:continued-fraction-expansion:
+  - decl: [GenContFract.of, GenContFract.IntFractPair.stream, GenContFract.contsAux, GenContFract.nums,
+      GenContFract.dens, Real.convergent]
+    match: definition
+    note: >-
+      GenContFract.of α is the continued fraction of α: the head a₀ and the sequence of the partial
+      denominators a₁, a₂, …, with all partial numerators equal to 1. It ends where the expansion ends.
+      IntFractPair.stream computes it: its entry at k is the pair of aₖ and αₖ - aₖ as long as αₖ is
+      defined. The entry of contsAux at k is the pair (pₖ₋₁, qₖ₋₁), beginning with (1, 0), by the
+      recursion of the page, and nums and dens are the sequences pₖ and qₖ, as real numbers. Real.convergent
+      α k is pₖ/qₖ as a rational number. These sequences are constant from the end of the expansion on.
+    checked: 2026-12-27
+  - decl: [Real.convNum, Real.convDen, Real.convErr, Real.partQuot]
+    source: tauceti
+    match: definition
+    note: >-
+      The integers pₖ and qₖ, defined as the numerator and the denominator of the convergent in lowest
+      terms, and the number qₖα - pₖ with its sign, whose absolute value is δₖ, for k ≥ 0; and aₖ₊₁ as a
+      natural number, which is partQuot α k. After the end of the expansion this number is given the
+      value 0. The index -1 is not used.
+    checked: 2026-12-27
+
+prop:convergents-of-continued-fractions:
+  - decl: [SimpContFract.determinant, GenContFract.compExactValue_correctness_of_stream_eq_some,
+      GenContFract.of_den_mono, GenContFract.of_correctness_of_terminatedAt]
+    match: partial
+    note: >-
+      The first is the equation of (1), for the indices n and n + 1 with n ≥ 0 in place of k - 1 and k; it
+      holds for every continued fraction whose partial numerators are 1. The second says that
+      α = (αₖ₊₁ pₖ + pₖ₋₁) / (αₖ₊₁ qₖ + qₖ₋₁) if aₖ₊₁ is defined, which by the signs in (2) is the
+      equation δₖ₋₁ = αₖ₊₁ δₖ of (3). The third is qₖ ≤ qₖ₊₁ in (4), and the last is the equation
+      α = p_L/q_L, by which (5) is proved.
+    checked: 2026-12-27
+  - decl: [Real.isCoprime_convNum_convDen, Real.exists_eq_mul_convDen_add_mul_convDen, Real.abs_convErr,
+      Real.abs_convErr_succ_lt, Real.convErr_eq_zero_iff, Real.abs_convErr_eq_mul_abs_convErr_succ_add,
+      Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen,
+      Real.convDen_succ_lt_convDen_add_two, Real.convergent_eq_self_of_terminatedAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the other claims of (1), and the next three are (2). Then come the equations
+      δₖ₋₁ = aₖ₊₁ δₖ + δₖ₊₁ and qₖ₊₁ δₖ + qₖ δₖ₊₁ = 1 of (3), the strict inequality of (4), and (5),
+      since pₖ and qₖ are defined by the convergent in lowest terms. The statements are for the
+      indices n, n + 1, and n + 2 with n ≥ 0, so the cases in which p₋₁, q₋₁, or δ₋₁ occurs are not
+      among them. That a partial quotient is defined is written as the hypothesis that the expansion has
+      not terminated.
+    checked: 2026-12-27
+
+prop:finite-continued-fractions:
+  - decl: GenContFract.terminates_iff_rat
+    match: general
+    note: >-
+      For every linearly ordered field with a floor function in place of ℝ. That the continued fraction of
+      α terminates means that the expansion ends.
+    checked: 2026-12-27
+
+prop:gaps-before-the-first-denominator:
+  - decl: TauCeti.Rotation.gaps_toFinset_subset_of_le_convDen_one
+    source: tauceti
+    match: partial
+    note: >-
+      For N ≤ q₁ every gap is {α}, 1 - (N - 1){α}, or their sum. The page gives the points, counts the
+      gaps, and shows that the sum does not occur. In Lean α may be an integer; then q₁ is given the
+      value 1.
+    checked: 2026-12-27
+
+lem:position-between-denominators:
+  - decl: Real.convDen_add_two_eq_partQuot_mul_add
+    source: tauceti
+    match: related
+    note: >-
+      The recursion qₖ₊₂ = aₖ₊₂ qₖ₊₁ + qₖ of the denominators, by which N ≤ qₖ₊₂ gives m < aₖ₊₂. The index k
+      of the page is k + 1 here. The two inequalities for m = (N - 1 - qₖ) / qₖ₊₁, a quotient of natural
+      numbers, are a private lemma of ThreeGap/ContFract.lean. The uniqueness of m and the bound m < aₖ₊₂
+      are not stated.
+    checked: 2026-12-27
+
+thm:gaps-and-continued-fractions:
+  - decl: [TauCeti.Rotation.card_orbitFract_of_le_convDen,
+      TauCeti.Rotation.gaps_eq_replicate_of_convDen_lt,
+      TauCeti.Rotation.etaPos_eq_abs_convErr_succ_of_odd,
+      TauCeti.Rotation.returnPos_eq_convDen_succ_of_odd,
+      TauCeti.Rotation.etaNeg_eq_abs_convErr_sub_mul_of_odd,
+      TauCeti.Rotation.returnNeg_eq_convDen_add_mul_of_odd,
+      TauCeti.Rotation.etaNeg_eq_abs_convErr_succ_of_even,
+      TauCeti.Rotation.returnNeg_eq_convDen_succ_of_even,
+      TauCeti.Rotation.etaPos_eq_abs_convErr_sub_mul_of_even,
+      TauCeti.Rotation.returnPos_eq_convDen_add_mul_of_even]
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 1 in Lean, so that even and odd are exchanged, the hypothesis
+      is qₖ₊₁ < N ≤ qₖ₊₂, and m is the quotient (N - 1 - qₖ) / qₖ₊₁ of natural numbers. The first
+      says that the points are different, the second counts the gaps of the three lengths, and the
+      others give η⁺, r, η⁻, and s in the two cases. That aₖ₊₂ is defined follows in Lean from qₖ₊₁
+      < qₖ₊₂, since the denominators are constant from the end of the expansion on.
+    checked: 2026-12-27
+
+cor:gaps-at-denominators:
+  - decl: TauCeti.Rotation.gaps_convDen_add_two
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 1 in Lean. The hypothesis qₖ₊₁ < qₖ₊₂ says that aₖ₊₂ is defined.
+    checked: 2026-12-27
+
+thm:two-gap-lengths:
+  - decl: TauCeti.Rotation.gaps_convDen_add_two
+    source: tauceti
+    match: partial
+    note: >-
+      The last sentence for N = qₖ with k ≥ 2: the gaps are δₖ₋₁ and δₖ₋₁ + δₖ, both occur, and they are
+      different, because δₖ ≠ 0 for an irrational number. The case N = q₁ and the numbers N = qⱼ₋₁ + m qⱼ
+      in general are not treated, nor is it stated that all other N give three lengths.
+    checked: 2026-12-27
+
+prop:golden-ratio-convergents:
+  - decl: [TauCeti.floor_goldenRatio, Real.partQuot_goldenRatio, TauCeti.num_convergent_goldenRatio,
+      Real.convDen_goldenRatio, Real.abs_convErr_goldenRatio]
+    source: tauceti
+    match: same
+    note: >-
+      The first is a₀ = 1, and the second is aₖ₊₁ = 1 for every k ≥ 0. The others are pₖ, qₖ, and δₖ. The
+      last is given as (-ψ)ᵏ⁺¹ with the conjugate ψ of φ, and -ψ = φ⁻¹. That φ is irrational is
+      Real.goldenRatio_irrational in Mathlib.
+    checked: 2026-12-27
+  - decl: [Real.goldenRatio_irrational, Real.inv_goldenRatio]
+    match: partial
+    note: >-
+      The first is the last sentence. The second is the equation φ⁻¹ = -ψ, where ψ is the conjugate of φ.
+    checked: 2026-12-27
+
+thm:gaps-of-the-golden-rotation:
+  - decl: TauCeti.Rotation.gaps_goldenRatio
+    source: tauceti
+    match: same
+    note: >-
+      The index k of the page is k + 2 in Lean, so that the range is F_(k+2) < N ≤ F_(k+3) with
+      k ≥ 0. The powers of φ are written as powers of φ⁻¹.
+    checked: 2026-12-27
+
+cor:golden-rotation-two-lengths:
+  - decl: [TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_two_iff,
+      TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_three_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Both are equivalences. The second holds for every N, also for N = 0 and N = 1, which are
+      Fibonacci numbers.
+    checked: 2026-12-27
+
+cor:golden-rotation-ratios:
+  - decl: [TauCeti.Rotation.gaps_goldenRatio_le_sq_mul,
+      TauCeti.Rotation.exists_mem_gaps_goldenRatio_eq_sq_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The two sentences of the corollary, for every natural number N.
+    checked: 2026-12-27

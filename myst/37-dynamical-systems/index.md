@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
 ---
 
 (sec-about-dynamical-systems)=
@@ -8,10 +8,11 @@ description: "Dynamical systems and ergodic theory, including measure-preserving
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
 conservative, and ergodic maps, the ergodic theorems, and the classification of measure-preserving
-actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
+actions, in the sub-area 37Axx Ergodic theory; in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, subshifts, and the topological entropy
-of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
-semiflows and the fixed points and periodic points of maps. Permanent tags assigned in this area
+of maps; in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
+semiflows and the fixed points and periodic points of maps; and, in the sub-area 37Exx Low-dimensional dynamical
+systems, the rotations of the circle. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -66,7 +67,9 @@ universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurren
 *37Cxx Smooth dynamical systems: general theory* treats
 [flows and semiflows on topological spaces](#sec-flows-and-semiflows), their orbits, invariant sets, and
 semiconjugacies, and the
-[fixed points and periodic points of maps of sets](#sec-periodic-points).
+[fixed points and periodic points of maps of sets](#sec-periodic-points). *37Exx Low-dimensional dynamical systems* treats the
+[rotations of the circle](#sec-circle-rotations), whose orbits are either finite or dense, and
+[the three gap theorem](#sec-three-gap-theorem) on the arcs between the first points of an orbit.
 
 Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),

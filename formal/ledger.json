@@ -2108,7 +2108,8 @@
   "kind": "theorem",
   "line": 621,
   "labels": [
-   "prop:circle-torsion"
+   "prop:circle-torsion",
+   "thm:orbits-of-rational-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -2225,7 +2226,8 @@
   "kind": "theorem",
   "line": 68,
   "labels": [
-   "thm:circle-dense-subgroups"
+   "thm:circle-dense-subgroups",
+   "thm:dense-or-finite-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -2305,6 +2307,19 @@
   "line": 199,
   "labels": [
    "prop:circle-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.exists_norm_nsmul_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/WellApproximable.lean",
+  "kind": "lemma",
+  "line": 357,
+  "labels": [
+   "prop:dirichlet-returns-of-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -2447,7 +2462,8 @@
   "kind": "lemma",
   "line": 679,
   "labels": [
-   "prop:circle-torsion"
+   "prop:circle-torsion",
+   "thm:dense-or-finite-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -2577,7 +2593,9 @@
   "kind": "theorem",
   "line": 636,
   "labels": [
-   "prop:circle-torsion"
+   "prop:circle-torsion",
+   "prop:gaps-of-finite-orbits",
+   "thm:orbits-of-rational-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -2616,6 +2634,7 @@
   "kind": "theorem",
   "line": 386,
   "labels": [
+   "prop:rules-for-circle-rotations",
    "thm:circle-isomorphism"
   ],
   "sha256": null,
@@ -22209,6 +22228,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CircleDeg1Lift.translationNumber_eq_of_semiconj",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 623,
+  "labels": [
+   "thm:conjugate-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CircleDeg1Lift.translationNumber_of_eq_add_int",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
@@ -22228,7 +22260,8 @@
   "kind": "theorem",
   "line": 699,
   "labels": [
-   "ex:translation-number"
+   "ex:translation-number",
+   "thm:conjugate-circle-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -41477,6 +41510,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.inv_mulRight",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/End.lean",
+  "kind": "lemma",
+  "line": 674,
+  "labels": [
+   "prop:rules-for-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.mulRight_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/End.lean",
+  "kind": "lemma",
+  "line": 667,
+  "labels": [
+   "prop:rules-for-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.mulRight_one",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/End.lean",
+  "kind": "lemma",
+  "line": 660,
+  "labels": [
+   "prop:rules-for-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equiv.polishSpace_induced",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -41497,6 +41569,19 @@
   "line": 431,
   "labels": [
    "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.zpow_mulRight",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/End.lean",
+  "kind": "lemma",
+  "line": 690,
+  "labels": [
+   "prop:rules-for-circle-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -58405,6 +58490,123 @@
   "line": 283,
   "labels": [
    "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.IntFractPair.stream",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.compExactValue_correctness_of_stream_eq_some",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.contsAux",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.dens",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.nums",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+  "kind": "def",
+  "line": 312,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.of",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.of_correctness_of_terminatedAt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.of_den_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenContFract.terminates_iff_rat",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:finite-continued-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -82454,6 +82656,20 @@
   "line": 370,
   "labels": [
    "def:isometric-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv.mulRight",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:circle-rotation",
+   "prop:rules-for-circle-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -154921,6 +155137,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.convergent",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+  "kind": "def",
+  "line": 350,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.convexOn_log_Gamma",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
@@ -155122,7 +155351,8 @@
   "kind": "theorem",
   "line": 97,
   "labels": [
-   "ex:conservative-maps"
+   "ex:conservative-maps",
+   "prop:dirichlet-returns-of-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -155293,6 +155523,19 @@
   "labels": [
    "thm:power-means",
    "thm:weighted-am-gm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.goldenRatio_irrational",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:golden-ratio-convergents"
   ],
   "sha256": null,
   "group": 2,
@@ -155475,6 +155718,19 @@
   "line": 331,
   "labels": [
    "lem:power-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.inv_goldenRatio",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:golden-ratio-convergents"
   ],
   "sha256": null,
   "group": 2,
@@ -162789,6 +163045,19 @@
   "line": 98,
   "labels": [
    "prop:congruent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpContFract.determinant",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Determinant.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -202977,7 +203246,9 @@
   "kind": "theorem",
   "line": 100,
   "labels": [
-   "prop:powers-compact-groups"
+   "prop:powers-compact-groups",
+   "thm:circle-dense-subgroups",
+   "thm:dense-or-finite-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -203905,6 +204176,19 @@
   "line": 227,
   "labels": [
    "prop:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:rules-for-circle-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -215629,6 +215913,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "linear_isometry_complex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Isometry.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:isometries-of-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "lintegral_comp_polarCoord_symm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
@@ -218230,6 +218527,19 @@
   "line": 49,
   "labels": [
    "def:function-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_eq_left",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:rules-for-circle-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -227024,6 +227334,72 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.denseRange_add_nsmul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:circle-dense-subgroups",
+   "thm:dense-or-finite-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.denseRange_nsmul_coe_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:circle-dense-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.denseRange_nsmul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:circle-dense-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.denseRange_nsmul_xor_finite_range",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:dense-or-finite-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.eq_univ_of_isClosed_of_mapsTo_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:closed-invariant-sets-of-irrational-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.isAddTorsion_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -227031,6 +227407,33 @@
   "line": 694,
   "labels": [
    "ex:torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.ncard_range_nsmul_coe_rat",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AddCircle.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:orbits-of-rational-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.range_nsmul_coe_rat",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AddCircle.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "prop:gaps-of-finite-orbits",
+   "thm:orbits-of-rational-rotations"
   ],
   "sha256": null,
   "group": 2,
@@ -237080,6 +237483,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Irrational.exists_int_sub_nat_mul_mem_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "cor:approximation-from-below"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Irrational.injective_fract_natCast_mul",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Real/Irrational.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Idempotents/Algebraic.lean",
@@ -245645,6 +246074,227 @@
   "line": 104,
   "labels": [
    "thm:ostrowski-rational-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.abs_convErr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.abs_convErr_eq_mul_abs_convErr_succ_add",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.abs_convErr_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:golden-ratio-convergents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.abs_convErr_mul_convDen_succ_add_abs_convErr_succ_mul_convDen",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.abs_convErr_succ_lt",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convDen",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convDen_add_two_eq_partQuot_mul_add",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "lem:position-between-denominators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convDen_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:golden-ratio-convergents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convDen_succ_lt_convDen_add_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convErr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convErr_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convNum",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.convergent_eq_self_of_terminatedAt",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Basic.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.exists_eq_mul_convDen_add_mul_convDen",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.isCoprime_convNum_convDen",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.partQuot",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean",
+  "kind": "def",
+  "line": 163,
+  "labels": [
+   "def:continued-fraction-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.partQuot_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:golden-ratio-convergents"
   ],
   "sha256": null,
   "group": 2,
@@ -270044,6 +270694,659 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Rotation.card_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:gaps-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_orbitFract_card_orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_orbitFract_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_orbitFract_of_irrational",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_orbitFract_of_le_convDen",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_orbitFract_ratCast",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_three_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "cor:golden-rotation-two-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_toFinset_gaps_goldenRatio_eq_two_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "cor:golden-rotation-two-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.card_toFinset_gaps_le_three",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 931,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.count_etaNeg_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1115,
+  "labels": [
+   "prop:number-of-gaps-of-each-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.count_etaPos_add_etaNeg_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1130,
+  "labels": [
+   "prop:number-of-gaps-of-each-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.count_etaPos_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1109,
+  "labels": [
+   "prop:number-of-gaps-of-each-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaNeg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 379,
+  "labels": [
+   "def:return-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaNeg_card_orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaNeg_eq_abs_convErr_sub_mul_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaNeg_eq_abs_convErr_succ_of_even",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaPos",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 375,
+  "labels": [
+   "def:return-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaPos_card_orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaPos_eq_abs_convErr_sub_mul_of_even",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaPos_eq_abs_convErr_succ_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.etaPos_ne_etaNeg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1091,
+  "labels": [
+   "prop:number-of-gap-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.exists_mem_gaps_goldenRatio_eq_sq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "cor:golden-rotation-ratios"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.fract_returnNeg_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 588,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.fract_returnPos_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 578,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:gaps-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_card_orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_convDen_add_two",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "cor:gaps-at-denominators",
+   "prop:gaps-of-finite-orbits",
+   "thm:two-gap-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_eq_map_range",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1024,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_eq_replicate_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 1081,
+  "labels": [
+   "prop:number-of-gaps-of-each-length",
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_eq_replicate_of_convDen_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:gaps-of-the-golden-rotation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_goldenRatio_le_sq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Golden.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "cor:golden-rotation-ratios"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_toFinset_subset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 919,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.gaps_toFinset_subset_of_le_convDen_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:gaps-before-the-first-denominator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.isGreatest_one_sub_etaNeg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.le_returnPos_add_returnNeg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 986,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.mem_gaps_iff_exists",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:gaps-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "def:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.orbitFract_card_orbitFract",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:orbit-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.pos_of_mem_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:gaps-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnNeg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 536,
+  "labels": [
+   "def:return-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnNeg_eq_convDen_add_mul_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnNeg_eq_convDen_succ_of_even",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnPos",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "def",
+  "line": 531,
+  "labels": [
+   "def:return-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnPos_eq_convDen_add_mul_of_even",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.returnPos_eq_convDen_succ_of_odd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/ContFract.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:gaps-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.sub_eq_ite_of_isLeast",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 893,
+  "labels": [
+   "thm:neighbours-in-the-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.sum_gaps",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "prop:gaps-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Rotation.toFinset_gaps_eq_of_card_eq_three",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Rotation/ThreeGap/Basic.lean",
+  "kind": "theorem",
+  "line": 936,
+  "labels": [
+   "thm:three-gap"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SNumbers.IsSNumberSequence",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/SNumbers/Basic.lean",
@@ -282363,6 +283666,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.floor_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Real/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:golden-ratio-convergents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.flowOf_add",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
@@ -288165,6 +289481,19 @@
   "line": 78,
   "labels": [
    "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.num_convergent_goldenRatio",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:golden-ratio-convergents"
   ],
   "sha256": null,
   "group": 2,

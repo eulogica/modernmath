@@ -491,6 +491,8 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
+37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series

@@ -523,6 +523,21 @@
    "start": 199,
    "kind": "theorem"
   },
+  "AddCircle.exists_norm_nsmul_le": {
+   "file": "Mathlib/NumberTheory/WellApproximable.lean",
+   "module": "Mathlib.NumberTheory.WellApproximable",
+   "line": 357,
+   "end": 362,
+   "start": 354,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q1227703",
+     "Dirichlet's approximation theorem"
+    ]
+   ]
+  },
   "AddCircle.fourierBasis": {
    "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
    "module": "Mathlib.Analysis.Fourier.AddCircle",
@@ -13024,6 +13039,14 @@
    "start": 547,
    "kind": "def"
   },
+  "CircleDeg1Lift.translationNumber_eq_of_semiconj": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 623,
+   "end": 625,
+   "start": 623,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.translationNumber_of_eq_add_int": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
@@ -25008,6 +25031,30 @@
    "start": 814,
    "kind": "def"
   },
+  "Equiv.inv_mulRight": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 674,
+   "end": 674,
+   "start": 673,
+   "kind": "lemma"
+  },
+  "Equiv.mulRight_mul": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 667,
+   "end": 668,
+   "start": 666,
+   "kind": "lemma"
+  },
+  "Equiv.mulRight_one": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 660,
+   "end": 660,
+   "start": 659,
+   "kind": "lemma"
+  },
   "Equiv.polishSpace_induced": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
    "module": "Mathlib.Topology.MetricSpace.Polish",
@@ -25023,6 +25070,14 @@
    "end": 435,
    "start": 430,
    "kind": "def"
+  },
+  "Equiv.zpow_mulRight": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 690,
+   "end": 692,
+   "start": 689,
+   "kind": "lemma"
   },
   "Equivalence.eqvGen_eq": {
    "file": "Mathlib/Logic/Relation.lean",
@@ -35617,6 +35672,78 @@
    "line": 283,
    "end": 284,
    "start": 282,
+   "kind": "theorem"
+  },
+  "GenContFract.IntFractPair.stream": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Basic",
+   "line": 142,
+   "end": 146,
+   "start": 128,
+   "kind": "def"
+  },
+  "GenContFract.compExactValue_correctness_of_stream_eq_some": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",
+   "line": 102,
+   "end": 184,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "GenContFract.contsAux": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 299,
+   "end": 305,
+   "start": 298,
+   "kind": "def"
+  },
+  "GenContFract.dens": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 316,
+   "end": 317,
+   "start": 315,
+   "kind": "def"
+  },
+  "GenContFract.nums": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 312,
+   "end": 313,
+   "start": 311,
+   "kind": "def"
+  },
+  "GenContFract.of": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Basic",
+   "line": 185,
+   "end": 189,
+   "start": 174,
+   "kind": "def"
+  },
+  "GenContFract.of_correctness_of_terminatedAt": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",
+   "line": 216,
+   "end": 220,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "GenContFract.of_den_mono": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Approximations",
+   "line": 298,
+   "end": 312,
+   "start": 297,
+   "kind": "theorem"
+  },
+  "GenContFract.terminates_iff_rat": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.TerminatesIffRat",
+   "line": 312,
+   "end": 318,
+   "start": 311,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -50589,6 +50716,14 @@
    "end": 372,
    "start": 369,
    "kind": "structure"
+  },
+  "IsometryEquiv.mulRight": {
+   "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+   "module": "Mathlib.Topology.MetricSpace.IsometricSMul",
+   "line": 157,
+   "end": 159,
+   "start": 155,
+   "kind": "def"
   },
   "IsometryEquiv.mul_apply": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -95579,6 +95714,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Real.convergent": {
+   "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+   "module": "Mathlib.NumberTheory.DiophantineApproximation.Basic",
+   "line": 350,
+   "end": 352,
+   "start": 340,
+   "kind": "def"
+  },
   "Real.convexOn_log_Gamma": {
    "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
@@ -95825,6 +95968,14 @@
     ]
    ]
   },
+  "Real.goldenRatio_irrational": {
+   "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+   "module": "Mathlib.NumberTheory.Real.GoldenRatio",
+   "line": 119,
+   "end": 124,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Real.harm_mean_le_geom_mean_weighted": {
    "file": "Mathlib/Analysis/MeanInequalities.lean",
    "module": "Mathlib.Analysis.MeanInequalities",
@@ -95936,6 +96087,14 @@
    "end": 337,
    "start": 331,
    "kind": "lemma"
+  },
+  "Real.inv_goldenRatio": {
+   "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+   "module": "Mathlib.NumberTheory.Real.GoldenRatio",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "theorem"
   },
   "Real.isScalarTower": {
    "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
@@ -100444,6 +100603,14 @@
    "end": 101,
    "start": 98,
    "kind": "lemma"
+  },
+  "SimpContFract.determinant": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Determinant.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Determinant",
+   "line": 79,
+   "end": 89,
+   "start": 78,
+   "kind": "theorem"
   },
   "SimpleGraph": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -125870,6 +126037,14 @@
    "start": 226,
    "kind": "theorem"
   },
+  "dist_mul_left": {
+   "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+   "module": "Mathlib.Topology.MetricSpace.IsometricSMul",
+   "line": 265,
+   "end": 267,
+   "start": 264,
+   "kind": "theorem"
+  },
   "dist_pi_def": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
@@ -133271,6 +133446,14 @@
    "start": 34,
    "kind": "theorem"
   },
+  "linear_isometry_complex": {
+   "file": "Mathlib/Analysis/Complex/Isometry.lean",
+   "module": "Mathlib.Analysis.Complex.Isometry",
+   "line": 132,
+   "end": 139,
+   "start": 132,
+   "kind": "theorem"
+  },
   "lintegral_comp_polarCoord_symm": {
    "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.PolarCoord",
@@ -134878,6 +135061,14 @@
    "end": 49,
    "start": 45,
    "kind": "def"
+  },
+  "mul_eq_left": {
+   "file": "Mathlib/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Basic",
+   "line": 239,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
   },
   "mul_kstar_le_self": {
    "file": "Mathlib/Algebra/Order/Kleene.lean",
