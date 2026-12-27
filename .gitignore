@@ -1,5 +1,6 @@
 _site/
 _certificates/
+_certificates.verification.json
 myst/_build/
 latex/*.aux
 latex/*.log
