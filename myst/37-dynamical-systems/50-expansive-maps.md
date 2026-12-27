@@ -7,13 +7,14 @@ time $n\geq0$. More generally, an action of a monoid on a space is expansive if 
 different points are moved further apart than this bound by some element of the monoid.
 
 For example, the map $x\mapsto2x$ of the circle $\mathbb{R}/\mathbb{Z}$ doubles every distance that is at most $\frac14$. So the images of
-two different points have at some time a distance greater than $\frac14$, however close the points are at the beginning. A rotation of the
-circle preserves all distances, and it is not expansive.
+two different points are at some time more than $\frac14$ apart, however close the points are at the beginning. Hence a point is determined
+by the positions of its images at all times $n\geq0$, even if each position is known only up to an error of $\frac18$. A rotation of the
+circle, by contrast, preserves all distances, and it is not expansive.
 
-This page contains, as its main results, the theorem that on a compact space the points are separated already by finitely many elements of
-the monoid, uniformly for all pairs of points that are not close to each other ({prf:ref}`thm-finite-windows`); the metrizability of every
-compact space with an expansive action of a countable monoid by continuous maps ({prf:ref}`thm-metrizability-and-expansive-actions`); the
-theorem that a compact metric space with a continuous, injective, and positively expansive map is finite
+This page contains, as its main results, the theorem that for an expansive action by continuous maps on a compact space finitely many
+elements of the monoid separate all pairs of points that are not close to each other ({prf:ref}`thm-finite-windows`); the metrizability of
+every compact space with an expansive action of a countable monoid by continuous maps ({prf:ref}`thm-metrizability-and-expansive-actions`);
+the theorem that a compact metric space with a continuous, injective, and positively expansive map is finite
 ({prf:ref}`thm-injective-positively-expansive-maps`); and the relation to symbolic dynamics. An expansive action of a group by continuous
 maps on a compact space is a factor of a subshift over a finite alphabet ({prf:ref}`thm-expansive-actions-are-factors-of-subshifts`), and it
 is conjugate to such a subshift if and only if the space is zero-dimensional ({prf:ref}`thm-zero-dimensional-expansive-actions`).
@@ -22,10 +23,11 @@ It also contains the definition of expansive actions and maps ({prf:ref}`def-exp
 rules for these constants ({prf:ref}`prop-expansive-constants`); the behaviour under injective equivariant maps and on invariant subsets
 ({prf:ref}`prop-expansive-actions-and-maps`), on compact spaces under homeomorphisms and changes of the metric
 ({prf:ref}`cor-expansive-actions-on-compact-spaces`), under changes of the monoid ({prf:ref}`prop-expansive-larger-monoid` and
-{prf:ref}`prop-expansive-submonoid`), for powers of a homeomorphism ({prf:ref}`cor-powers-of-expansive-homeomorphisms`), and for products
-({prf:ref}`prop-products-of-expansive-actions`); isometries and homeomorphisms of compact intervals, which are not expansive apart from
-trivial cases ({prf:ref}`prop-expansive-isometries` and {prf:ref}`prop-expansive-homeomorphisms-of-intervals`); finite windows and periodic
-points of maps ({prf:ref}`cor-finite-windows-for-maps` and {prf:ref}`thm-periodic-points-of-expansive-maps`); subshifts and one-sided shifts
+{prf:ref}`prop-expansive-submonoid`), for powers of a homeomorphism of a compact space ({prf:ref}`cor-powers-of-expansive-homeomorphisms`),
+and for products ({prf:ref}`prop-products-of-expansive-actions`); isometries, which are expansive only if the points of the space are far
+apart from each other ({prf:ref}`prop-expansive-isometries`), and homeomorphisms of compact intervals, which are never expansive
+({prf:ref}`prop-expansive-homeomorphisms-of-intervals`); finite windows and periodic points of maps of compact metric spaces
+({prf:ref}`cor-finite-windows-for-maps` and {prf:ref}`thm-periodic-points-of-expansive-maps`); subshifts and one-sided shifts
 ({prf:ref}`prop-subshifts-of-an-action-are-expansive`, {prf:ref}`cor-subshifts-are-expansive`, and
 {prf:ref}`prop-one-sided-shifts-are-positively-expansive`); examples ({prf:ref}`ex-expansive-maps` and
 {prf:ref}`ex-factor-of-a-subshift-not-expansive`); and expansive flows of the real line ({prf:ref}`def-expansive-flow`), with their
@@ -38,9 +40,10 @@ this is said. For a map $T$ of a set into itself $T^0$ is the identity, $T^{n+1}
 uniform space ({prf:ref}`def-uniform-structure`) need not be a Hausdorff space, but compact spaces are Hausdorff spaces, as on the other
 pages of this area. A compact space carries its unique compatible uniformity, whose entourages are the neighbourhoods of the diagonal
 ({prf:ref}`thm-compact-uniformity`). A metric space carries the uniformity of its metric ({prf:ref}`prop-metric-balls`(5)), subsets carry
-the induced uniformity, and products carry the product uniformity ({prf:ref}`def-initial-uniformity`). The circle $\mathbb{R}/\mathbb{Z}$
-carries the metric $d(x+\mathbb{Z},y+\mathbb{Z})=\min_{k\in\mathbb{Z}}|x-y+k|$. Full shifts, subshifts, and the shift $\sigma$ are those of
-[](#sec-subshifts).
+the induced uniformity, and products carry the product uniformity ({prf:ref}`def-initial-uniformity`). The entourages of the discrete
+uniformity on a set $A$ are all subsets of $A\times A$ that contain the diagonal ({prf:ref}`ex-uniformities`(1)). The circle
+$\mathbb{R}/\mathbb{Z}$ carries the metric $d(x+\mathbb{Z},y+\mathbb{Z})=\min_{k\in\mathbb{Z}}|x-y+k|$. Full shifts, subshifts, and the
+shift $\sigma$ are those of [](#sec-subshifts).
 
 (sec-expansive-actions)=
 ## Expansive actions and maps
@@ -63,11 +66,17 @@ $\delta$ if $\delta$ is an expansive constant of the action of $\mathbb{N}$, and
 $\delta$ if $\delta$ is an expansive constant of the action of $\mathbb{Z}$.
 :::
 
-In other words, two points are equal if their images under every element of $M$ are $U$-close. Every entourage that is contained in an
-expansive entourage is expansive. If the maps $x\mapsto mx$ are continuous and the action is expansive, then $X$ is a Hausdorff space.
-Indeed, continuous maps send inseparable points to inseparable points, and inseparable points belong together to every entourage
-({prf:ref}`prop-uniform-separation`). Expansive homeomorphisms have also been called unstable homeomorphisms, and positively expansive maps
-are often called expansive maps.
+An entourage $U$ is thus expansive if and only if two points are equal as soon as their images under every element of $M$ are $U$-close.
+Every entourage that is contained in an expansive entourage is expansive. If the maps $x\mapsto mx$ are continuous and the action is
+expansive, then $X$ is a Hausdorff space. Indeed, let $x$ and $y$ be inseparable points. Continuous maps send inseparable points to
+inseparable points, and inseparable points belong together to every entourage, so that $(mx,my)$ belongs to every entourage for every
+$m\in M$, and $x=y$. By {prf:ref}`prop-uniform-separation` a uniform space in which different points are never inseparable is a Hausdorff
+space.
+
+Expansive homeomorphisms have also been called unstable homeomorphisms, and positively expansive maps are sometimes called expansive maps
+for short.
+
+On a metric space the entourages can be replaced by positive numbers.
 
 :::{prf:proposition} Expansive constants
 :label: prop-expansive-constants
@@ -87,8 +96,11 @@ entourage. By {prf:ref}`prop-metric-balls`(5) there is $\varepsilon>0$ such that
 If $x\neq y$, then there is $m$ with $(mx,my)\notin U$, and so $d(mx,my)\geq\varepsilon>\frac\varepsilon2$. Hence $\frac\varepsilon2$ is an
 expansive constant.
 
-(2) is clear, and (3) holds because $\mathbb{N}\subseteq\mathbb{Z}$.
+(2) If $d(mx,my)>\delta$, then $d(mx,my)>\delta'$. (3) holds because $\mathbb{N}\subseteq\mathbb{Z}$.
 :::
+
+Expansiveness passes from the target of an injective, equivariant, and uniformly continuous map to its source. This covers invariant subsets
+and conjugacy.
 
 :::{prf:proposition} Injective equivariant maps, invariant subsets, and conjugacy
 :label: prop-expansive-actions-and-maps
@@ -125,8 +137,34 @@ Let $M$ be a monoid.
 is a uniform isomorphism, and the claim follows from {prf:ref}`prop-expansive-actions-and-maps`(3).
 :::
 
-So for a map of a compact metrizable space it is a property of the topology to be expansive or positively expansive, but the constants
-depend on the metric. On a space that is not compact, the property itself depends on the metric, as {prf:ref}`ex-expansive-maps`(2) shows.
+So whether a map of a compact metrizable space is expansive, or positively expansive, depends only on the topology. The constants depend on
+the metric. On a space that is not compact, the property itself depends on the metric, as the second of the following examples shows.
+
+:::{prf:example} Expansive maps
+:label: ex-expansive-maps
+
+1. The map $T(x)=2x$ of the circle $\mathbb{R}/\mathbb{Z}$ is positively expansive with the constant $\frac14$.
+1. The map $T(x)=2x$ of $\mathbb{R}$ is expansive for the metric $|x-y|$. The metric $|\arctan(x)-\arctan(y)|$ induces the same topology on
+   $\mathbb{R}$, but $T$ is not expansive for it.
+:::
+
+:::{prf:proof}
+(1) For $z\in\mathbb{R}/\mathbb{Z}$ let $\|z\|=d(z,0)\in[0,\frac12]$, so that $d(x,y)=\|x-y\|$. If $\|z\|\leq\frac14$, then $\|2z\|=2\|z\|$.
+Let $x\neq y$ and $z=x-y$. If $\|2^nz\|\leq\frac14$ held for every $n\in\mathbb{N}$, then $\|2^nz\|=2^n\|z\|$ for every $n$, and these
+numbers are not bounded. So $d(T^n(x),T^n(y))=\|2^nz\|>\frac14$ for some $n$.
+
+(2) For $x\neq y$ the numbers $|T^n(x)-T^n(y)|=2^n|x-y|$ are not bounded. Since $\arctan$ is a homeomorphism of $\mathbb{R}$ onto an open
+interval, the second metric induces the topology of $\mathbb{R}$. Let $\delta>0$. For $n\in\mathbb{Z}$ and $t=2^n$ we have
+
+$$
+0<\arctan(t(1+\delta))-\arctan(t)=\int_t^{t(1+\delta)}\frac{ds}{1+s^2}\leq\frac{t\delta}{1+t^2}\leq\frac\delta2<\delta.
+$$
+
+So the images of the different points $1$ and $1+\delta$ under $T^n$ have a distance less than $\delta$ for every $n\in\mathbb{Z}$, and
+$\delta$ is not an expansive constant.
+:::
+
+The next two statements compare the actions of different monoids on the same space.
 
 :::{prf:proposition} Larger monoids
 :label: prop-expansive-larger-monoid
@@ -155,8 +193,8 @@ $x\mapsto kx$ is uniformly continuous. So the intersection $V$ of these finitely
 $k\in K$ and $m\in M$ with $(kmx,kmy)\notin U$, and hence $(mx,my)\notin V$. So $V$ is expansive for the action of $M$.
 :::
 
-For example, a subgroup of finite index in a group has this property. The multiples of a number $k\geq1$ have it in $\mathbb{N}$ and in
-$\mathbb{Z}$, with $K=\{0,1,\dots,k-1\}$.
+For example, such a finite set $K$ exists for a subgroup of finite index in a group. For the multiples of a number $k\geq1$ in $\mathbb{N}$
+or in $\mathbb{Z}$ one can take $K=\{0,1,\dots,k-1\}$.
 
 :::{prf:corollary} Powers of expansive homeomorphisms
 :label: cor-powers-of-expansive-homeomorphisms
@@ -173,8 +211,8 @@ $\mathbb{Z}$ to the subgroup $k\mathbb{Z}$ is expansive. By {prf:ref}`prop-expan
 $kn\mapsto n$, the action that belongs to $T^k$ is expansive.
 :::
 
-In the same way a uniformly continuous map $T$ of a uniform space into itself is positively expansive if and only if $T^k$ is positively
-expansive, for every $k\geq1$.
+In the same way, for every $k\geq1$, a uniformly continuous map $T$ of a uniform space into itself is positively expansive if and only if
+$T^k$ is positively expansive.
 
 :::{prf:proposition} Products of expansive actions
 :label: prop-products-of-expansive-actions
@@ -196,7 +234,7 @@ $x,y\in X$ with $x_j\neq y_j$ and with $x_i=y_i$ for all $i\neq j$. For every $m
 $(mx,my)\in U$. Hence $U$ is not expansive.
 :::
 
-A map that preserves distances does not separate points any further. So it is expansive only if the points are far apart from the beginning.
+A map that preserves distances does not move points further apart. So it is expansive only if they are far apart from the beginning.
 
 :::{prf:proposition} Isometries
 :label: prop-expansive-isometries
@@ -218,8 +256,9 @@ $y\neq x$. So $T$ is not expansive with the constant $\delta$ by (1), and $T$ is
 claim follows from (2).
 :::
 
-In particular a compact metric space with an expansive isometry is finite. By (1) it is discrete, and discrete compact spaces are finite
-({prf:ref}`prop-compact-sets`(6)). The compact intervals do not admit any expansive homeomorphism.
+In particular a compact metric space with an expansive isometry is finite, because by (1) it is discrete, and discrete compact spaces are
+finite ({prf:ref}`prop-compact-sets`(6)). For homeomorphisms that are not isometric the space itself can be an obstacle. A compact interval
+admits no expansive homeomorphism at all.
 
 :::{prf:proposition} Homeomorphisms of compact intervals
 :label: prop-expansive-homeomorphisms-of-intervals
@@ -237,18 +276,19 @@ $x<T(x)$. Let $\delta>0$ be a number such that $T$ is expansive with the constan
 Let $x_n=T^n(x)$ for $n\in\mathbb{Z}$. Since $T^n$ is increasing, $x_n<x_{n+1}$. The sequence is bounded, so it converges for $n\to\infty$
 and for $n\to-\infty$. Hence there is $N\in\mathbb{N}$ with $x_{n+1}-x_n<\delta$ for $|n|>N$. The finitely many maps $T^n$ with $|n|\leq N$
 are continuous at $x$. So there is $y$ with $x<y<T(x)$ and $|T^n(y)-T^n(x)|<\delta$ for $|n|\leq N$. For $|n|>N$ we have
-$x_n<T^n(y)<x_{n+1}$ and therefore $|T^n(y)-T^n(x)|<\delta$. This holds for all $n\in\mathbb{Z}$ now, which contradicts the choice of
-$\delta$.
+$x_n<T^n(y)<x_{n+1}$ and therefore $|T^n(y)-T^n(x)|<\delta$. So this inequality holds for all $n\in\mathbb{Z}$, although $x\neq y$, which
+contradicts the choice of $\delta$.
 :::
 
-The circle does not admit an expansive homeomorphism either, but this is not proved here. The map $x\mapsto2x$ of $\mathbb{R}$, which is
-expansive by {prf:ref}`ex-expansive-maps`(2), shows that the compactness of the interval is needed.
+The circle does not admit an expansive homeomorphism either; this is not proved here. The whole line $\mathbb{R}$ with its usual metric does
+admit one, for example the map $x\mapsto2x$ ({prf:ref}`ex-expansive-maps`(2)).
 
 (sec-expansive-compact-spaces)=
 ## Compact spaces
 
-On a compact space, the points of a pair that is not close to the diagonal are separated by one of finitely many elements of the monoid.
-These finitely many elements form a window through which the action is observed.
+Let an expansive action by continuous maps on a compact space be given. If two points are not close to each other, then one of finitely many
+elements of the monoid separates them, and these elements do not depend on the two points. They form a finite window through which the
+action is observed. Most of the other results of this section rest on this fact.
 
 :::{prf:theorem} Finite windows for expansive actions
 :label: thm-finite-windows
@@ -297,6 +337,9 @@ in (2). Let $F$ be the finite set that belongs to $V$ and to $W=\{(x,y):d(x,y)<\
 $N$ with $|n|\leq N$ for all $n\in F$.
 :::
 
+A countable monoid has only countably many finite subsets. So for an expansive action of such a monoid the finite windows give a countable
+fundamental system of entourages.
+
 :::{prf:theorem} Metrizability
 :label: thm-metrizability-and-expansive-actions
 
@@ -312,7 +355,8 @@ fundamental system of entourages. The topology of $X$ is a Hausdorff topology, a
 {prf:ref}`thm-metrizable-uniformity`(2).
 :::
 
-The number of periodic points of an expansive map can be infinite, but for each period it is finite.
+An expansive homeomorphism of a compact metric space can have infinitely many periodic points, but it has only finitely many of each period.
+The same holds for positively expansive continuous maps.
 
 :::{prf:theorem} Periodic points of expansive maps
 :label: thm-periodic-points-of-expansive-maps
@@ -335,7 +379,9 @@ compact space it is compact, and so it is finite ({prf:ref}`prop-compact-sets`(2
 
 In particular the zeta function of {prf:ref}`def-dynamical-zeta-function` is defined for such a map.
 
-A homeomorphism of an infinite compact metric space can be expansive, but it is never positively expansive. So negative times are needed.
+A homeomorphism of an infinite compact metric space can be expansive, but it is never positively expansive: for every $\delta>0$ there are
+two different points whose images are at no time $n\geq0$ further apart than $\delta$. The idea of the proof is that closeness at a block of
+successive times forces closeness at the time before this block.
 
 :::{prf:theorem} Injective positively expansive maps
 :label: thm-injective-positively-expansive-maps
@@ -346,12 +392,12 @@ finite.
 
 :::{prf:proof}
 Let $\delta$ be a constant with which $T$ is positively expansive ({prf:ref}`prop-expansive-constants`(1)). As $T$ is injective, it is a
-homeomorphism of $X$ onto the compact set $T(X)$ by {prf:ref}`thm-compact-to-hausdorff`(2). Its inverse is uniformly continuous by
-{prf:ref}`thm-heine-cantor`(1). So there is $\eta>0$ with $d(x,y)\leq\delta$ for all $x,y\in X$ with $d(T(x),T(y))<\eta$. By
+homeomorphism of $X$ onto the compact set $T(X)$ by {prf:ref}`thm-compact-to-hausdorff`(2). The inverse of this homeomorphism is uniformly
+continuous by {prf:ref}`thm-heine-cantor`(1). So there is $\eta>0$ with $d(x,y)\leq\delta$ for all $x,y\in X$ with $d(T(x),T(y))<\eta$. By
 {prf:ref}`cor-finite-windows-for-maps`(2) there is $N\geq1$ such that $d(u,v)<\eta$ for all $u,v\in X$ with $d(T^n(u),T^n(v))\leq\delta$ for
 $0\leq n<N$. With $u=T(x)$ and $v=T(y)$ we get the following: if $d(T^n(x),T^n(y))\leq\delta$ for $1\leq n\leq N$, then $d(x,y)\leq\delta$.
-We apply this to the points $T^{k-1}(x)$ and $T^{k-1}(y)$, then to $T^{k-2}(x)$ and $T^{k-2}(y)$, and so on. So for all $k\in\mathbb{N}$ and
-$x,y\in X$
+Applying this to the points $T^{k-1}(x)$ and $T^{k-1}(y)$, then to $T^{k-2}(x)$ and $T^{k-2}(y)$, and so on, we get for all $k\in\mathbb{N}$
+and $x,y\in X$
 
 $$
 \begin{aligned}
@@ -365,7 +411,7 @@ of finitely many sets $A_1,\dots,A_r$ such that $d(T^n(x),T^n(y))\leq\delta$ for
 $A_i$. Suppose that $X$ has $r+1$ different points $x_0,\dots,x_r$. For every $k\in\mathbb{N}$ there are $i<j$ such that $T^k(x_i)$ and
 $T^k(x_j)$ belong to the same one of the sets $A_1,\dots,A_r$. Some pair $(i,j)$ occurs for infinitely many $k$. For these $k$ we have
 $d(T^n(x_i),T^n(x_j))\leq\delta$ for $k\leq n<k+N$, and hence for $0\leq n<k+N$. As $k$ can be arbitrarily large, this holds for all
-$n\in\mathbb{N}$, and so $x_i=x_j$. This is a contradiction. So $X$ has at most $r$ points.
+$n\in\mathbb{N}$, and so $x_i=x_j$, a contradiction. Hence $X$ has at most $r$ points.
 :::
 
 By {prf:ref}`thm-metrizability-and-expansive-actions` the assumption that $X$ is a metric space can be replaced by the assumption that $X$
@@ -376,10 +422,8 @@ on an infinite compact space.
 ## Subshifts and symbolic descriptions
 
 Two different sequences of letters differ at some position, and some shift moves this position to the position $0$. So shifts are expansive.
-Conversely, a point of a space with an expansive action is determined by a sequence of letters if the letters record, for each element of
-the group, in which one of finitely many small sets the image of the point lies.
-
-The *discrete uniformity* on a set $A$ is the one whose entourages are all subsets of $A\times A$ that contain the diagonal.
+Conversely, let a group act expansively, and let the space be covered by finitely many small sets. If one records for each element of the
+group in which of these sets the image of a point lies, then the resulting family of letters determines the point.
 
 :::{prf:proposition} Subshifts of an action on a set are expansive
 :label: prop-subshifts-of-an-action-are-expansive
@@ -438,8 +482,12 @@ $d(\sigma^k(x),\sigma^k(y))=1>\frac12$.
 (1) follows from (2) and {prf:ref}`prop-expansive-constants`(1).
 :::
 
-The proof shows that every number $\delta<1$ is a constant. By the corollary and the proposition all topological Markov shifts of
-{prf:ref}`def-topological-markov-shift` are expansive if they are two-sided, and positively expansive if they are one-sided.
+The proof shows that every positive number $\delta<1$ is an expansive constant. By {prf:ref}`cor-subshifts-are-expansive` and
+{prf:ref}`prop-one-sided-shifts-are-positively-expansive` the topological Markov shifts of {prf:ref}`def-topological-markov-shift` are
+expansive if they are two-sided, and positively expansive if they are one-sided.
+
+Conversely, every expansive action of a group by continuous maps on a compact space is a factor of a subshift over a finite alphabet, and
+positively expansive maps are factors of one-sided subshifts in the same way.
 
 :::{prf:theorem} Expansive actions are factors of subshifts
 :label: thm-expansive-actions-are-factors-of-subshifts
@@ -484,7 +532,7 @@ $\sigma(S)\subseteq S$ and $\pi(\sigma(s))=T(\pi(s))$, and $S$ is a subshift by 
 :::
 
 The map $\pi$ need not be injective. A point that lies in several of the sets $C_a$ can have several sequences. This does not happen if $X$
-can be divided into disjoint closed sets that are small enough.
+can be divided into finitely many disjoint closed sets that are small enough.
 
 :::{prf:theorem} Expansive actions on zero-dimensional spaces
 :label: thm-zero-dimensional-expansive-actions
@@ -526,32 +574,8 @@ expansive by {prf:ref}`cor-expansive-actions-on-compact-spaces`(2).
 So the subshifts over finite alphabets are, up to conjugacy, the expansive actions of groups by continuous maps on compact zero-dimensional
 spaces.
 
-:::{prf:example} Expansive maps
-:label: ex-expansive-maps
-
-1. The map $T(x)=2x$ of the circle $\mathbb{R}/\mathbb{Z}$ is positively expansive with the constant $\frac14$.
-1. The map $T(x)=2x$ of $\mathbb{R}$ is expansive for the metric $|x-y|$. The metric $|\arctan(x)-\arctan(y)|$ induces the same topology on
-   $\mathbb{R}$, but $T$ is not expansive for it.
-:::
-
-:::{prf:proof}
-(1) For $z\in\mathbb{R}/\mathbb{Z}$ let $\|z\|=d(z,0)\in[0,\frac12]$, so that $d(x,y)=\|x-y\|$. If $\|z\|\leq\frac14$, then $\|2z\|=2\|z\|$.
-Let $x\neq y$ and $z=x-y$. If $\|2^nz\|\leq\frac14$ held for every $n\in\mathbb{N}$, then $\|2^nz\|=2^n\|z\|$ for every $n$, and these
-numbers are not bounded. So $d(T^n(x),T^n(y))=\|2^nz\|>\frac14$ for some $n$.
-
-(2) For $x\neq y$ the numbers $|T^n(x)-T^n(y)|=2^n|x-y|$ are not bounded. Since $\arctan$ is a homeomorphism of $\mathbb{R}$ onto an open
-interval, the second metric induces the topology of $\mathbb{R}$. Let $\delta>0$. For $n\in\mathbb{Z}$ and $t=2^n$ we have
-
-$$
-0<\arctan(t(1+\delta))-\arctan(t)=\int_t^{t(1+\delta)}\frac{ds}{1+s^2}\leq\frac{t\delta}{1+t^2}\leq\frac\delta2<\delta.
-$$
-
-So the images of the different points $1$ and $1+\delta$ under $T^n$ have a distance less than $\delta$ for every $n\in\mathbb{Z}$, and
-$\delta$ is not an expansive constant.
-:::
-
-A factor of an expansive action need not be expansive, although by {prf:ref}`thm-expansive-actions-are-factors-of-subshifts` the expansive
-actions themselves are factors of subshifts. The factor can even be the identity map of an infinite space.
+By {prf:ref}`thm-expansive-actions-are-factors-of-subshifts` the expansive actions on compact spaces are factors of subshifts, but not every
+factor of a subshift is expansive. The factor can even be the identity map of an infinite space.
 
 :::{prf:example} A factor of a subshift that is not expansive
 :label: ex-factor-of-a-subshift-not-expansive
@@ -585,8 +609,8 @@ For a flow $\varphi$ of the real line on a compact metric space the condition of
 $\delta>0$. By {prf:ref}`prop-uniform-convergence-of-time-maps` there is $\eta>0$ with $d(\varphi_r(z),z)<\delta$ for all points $z$ and for
 $|r|<\eta$. So the points $x$ and $y=\varphi_r(x)$ satisfy $d(\varphi_t(x),\varphi_t(y))<\delta$ for all $t\in\mathbb{R}$. If $\delta$ were
 an expansive constant of the action of $\mathbb{R}$, then $\varphi_r(x)=x$ would hold for all $x$ and for $|r|<\eta$, and all points would
-be rest points. One therefore allows a small shift of the time in the conclusion. In the hypothesis the time of one of the two points may
-run at a varying speed.
+be rest points. One therefore allows a small shift of the time in the conclusion. In the hypothesis, on the other hand, the time of one of
+the two points may run at a varying speed.
 
 :::{prf:definition} Expansive flow
 :label: def-expansive-flow
@@ -624,8 +648,8 @@ $\pi=k^{-1}$. (3) Let $k$ be a conjugacy from $\varphi$ to $\psi$. The space $Y=
 and $k^{-1}$ are uniformly continuous by {prf:ref}`thm-heine-cantor`(1). So (2) applies to $k$ and to $k^{-1}$.
 :::
 
-With the identity map as the conjugacy, (3) shows that for a flow on a compact metrizable space it does not depend on the choice of the
-metric whether the flow is expansive.
+With the identity map as the conjugacy, (3) shows that the expansiveness of a flow on a compact metrizable space does not depend on the
+choice of the metric.
 
 :::{prf:proposition} Rest points of expansive flows
 :label: prop-rest-points-of-expansive-flows
@@ -651,9 +675,9 @@ discrete by (1). By {prf:ref}`prop-compact-sets`(6) it is finite.
 :::{prf:example} Flows on the circle and on the annulus
 :label: ex-expansive-flows
 
-1. The flow $\varphi_t(x)=x+t+\mathbb{Z}$ of $\mathbb{R}$ on the circle $\mathbb{R}/\mathbb{Z}$ is expansive.
-1. Let $Z$ be a metric space with a point that is not isolated, for example $Z=[1,2]$, and let $Z\times\mathbb{R}/\mathbb{Z}$ carry the
-   metric $\max(d(z,z'),d(x,x'))$. The flow $\varphi_t(z,x)=(z,x+t+\mathbb{Z})$ on this space has no rest points, but it is not expansive.
+1. On the circle $\mathbb{R}/\mathbb{Z}$ the flow $\varphi_t(x)=x+t+\mathbb{Z}$ of $\mathbb{R}$ is expansive.
+1. Let $Z$ be a metric space with a point that is not isolated, for example $Z=[1,2]$. Let $Z\times\mathbb{R}/\mathbb{Z}$ carry the metric
+   $\max(d(z,z'),d(x,x'))$. On this space the flow $\varphi_t(z,x)=(z,x+t+\mathbb{Z})$ has no rest points, but it is not expansive.
 :::
 
 :::{prf:proof}
@@ -666,57 +690,64 @@ $x\in\mathbb{R}/\mathbb{Z}$ the points $\varphi_t(z,x)$ and $\varphi_t(z',x)$ ha
 but $(z',x)$ is not in the orbit of $(z,x)$.
 :::
 
-For $Z=[1,2]$ the space in (2) is an annulus, on which all points move on concentric circles with the same angular speed. It is a product of
-an expansive flow and a flow of identity maps.
+For $Z=[1,2]$ the space in (2) is an annulus, on which all points move on concentric circles with the same angular speed.
 
 % history
 
-Expansive homeomorphisms were studied by Utz in 1950 under the name unstable homeomorphisms. The definition is given for homeomorphisms of a
-metric space onto itself, and the first example is the map of the plane that doubles all distances from a fixed point (p. 769 of
-{cite}`Utz1950`). For an unstable homeomorphism of a compact metric space Utz proves that the powers are unstable, that each period belongs
-to only finitely many periodic points, and, if the space has no isolated points, that there are two different points whose orbits are
-asymptotic to each other in at least one direction of time (Theorems 2.1, 2.2, and 3.1, pp. 770–773 of {cite}`Utz1950`). Gottschalk and
-Hedlund use the word expansive in their book of 1955. For homeomorphisms of a compact metric space it contains the statement on powers in
-both directions, the finiteness of the set of points with a given period (10.31–10.34, pp. 86–87 of {cite}`GottschalkHedlund1955`), and the
-remark that the shift of the two-sided sequences over a finite set with more than one element is expansive (12.24(6), p. 105 of
-{cite}`GottschalkHedlund1955`).
+Expansive homeomorphisms were studied by Utz in 1950, under the name unstable homeomorphisms {cite:p}`Utz1950`. Gottschalk and Hedlund use
+the word expansive in their book of 1955, for homeomorphisms of a compact metric space onto itself (10.31, p. 86 of
+{cite}`GottschalkHedlund1955`). The book contains the statement on powers in both directions and the finiteness of the set of points with a
+given period (10.32 and 10.34, pp. 86–87 of {cite}`GottschalkHedlund1955`), and it refers to Utz for both (10.45, p. 89 of
+{cite}`GottschalkHedlund1955`). It also states that the shift of the two-sided sequences over a finite set with more than one element is
+expansive (12.24(6), p. 105 of {cite}`GottschalkHedlund1955`). For an expansive homeomorphism of a compact metric space without isolated
+points the book proves that there are two different points for which the distance of the $n$th images tends to $0$ as $n\to\infty$, and two
+such points for $n\to-\infty$ (10.36, p. 87 of {cite}`GottschalkHedlund1955`). It attributes this theorem to Schwartzman's dissertation of
+1952, which we have not seen, and a weaker form of it to Utz (10.45, p. 89 of {cite}`GottschalkHedlund1955`).
 
-Bryant carried the definition over to uniform spaces in 1960 and proved that a compact uniform space with an expansive homeomorphism is
-metrizable (Theorem 1 and its corollary, pp. 1163–1164 of {cite}`Bryant1960`). A paper of Eisenberg of 1966 on semigroups of maps, which we
-have not seen, generalises this {cite:p}`Eisenberg1966`, as Lam reports (p. 133 of {cite}`Lam1970`). Lam defines expansive transformation
-semigroups on uniform spaces and states the theorem for compact spaces and separable semigroups (Definitions 2.1 and 2.2 and Theorem 2.3,
-pp. 132–133 of {cite}`Lam1970`). Ceccherini-Silberstein and Coornaert treat expansive actions of groups on uniform spaces, among them the
-shift actions of an arbitrary group on all configurations and on subshifts, over an arbitrary alphabet (Section 3 of
-{cite}`CeccheriniSilbersteinCoornaert2021`).
+Bryant carried the definition over to compact uniform spaces in 1960 and proved that such a space is metrizable if it has an expansive
+homeomorphism (p. 1163, and the corollary to Theorem 1, p. 1164 of {cite}`Bryant1960`). In 1966 Eisenberg defined expansive actions of
+topological semigroups with an identity element on uniform spaces, and with them positively expansive maps. The paper proves that a compact
+uniform space with an expansive action of a separable semigroup is metrizable (Theorem 1, p. 314 of {cite}`Eisenberg1966`); a countable
+monoid with the discrete topology is separable. It also states that the shift action of every discrete semigroup with an identity element is
+expansive, over every discrete alphabet, it shows by an example that some countability assumption is needed for the metrizability, and it
+says which products of expansive actions are expansive (p. 315 of {cite}`Eisenberg1966`). Ceccherini-Silberstein and Coornaert treat
+expansive actions of groups on uniform spaces, among them the subshifts over an arbitrary group and an arbitrary alphabet. For actions of
+groups by continuous maps on compact spaces their paper contains {prf:ref}`thm-finite-windows`(1), from which it deduces the metrizability
+if the group is countable (Section 3 of {cite}`CeccheriniSilbersteinCoornaert2021`). The proofs on this page are of the same kind.
 
-Several papers show that certain spaces do not admit an expansive homeomorphism. According to Jakobsen and Utz, Bryant's thesis of 1954,
-which we have not seen, shows in essence that an arc admits none; they prove the same for the circle and for the closed disc (pp. 1319–1320
-of {cite}`JakobsenUtz1960`). Kato proved in 1996 that no chainable continuum admits an expansive homeomorphism (Theorem 2.6 of
-{cite}`Kato1996`). An arc is a chainable continuum. A proof for the circle, by means of a comparison with a rotation, is in Walters's book
-(Theorem 5.27, p. 145 of {cite}`Walters1982`).
+Several papers show that certain spaces do not admit an expansive homeomorphism. Jakobsen and Utz report that Gottschalk had asked whether
+the closed $n$-cell can have one, and that Bryant's thesis of 1954, which we have not seen, shows in essence that an arc has none; they
+prove the same for the circle and for the closed disc (pp. 1319–1320 of {cite}`JakobsenUtz1960`). Kato proved in 1996 that no chainable
+continuum admits an expansive homeomorphism (Theorem 2.6, p. 125 of {cite}`Kato1996`). An arc is a chainable continuum. A proof for the
+circle is also in Walters's book (Theorem 5.27, p. 145 of {cite}`Walters1982`).
 
-{prf:ref}`thm-injective-positively-expansive-maps` was first proved in Schwartzman's dissertation of 1952, which we have not seen. This is
-reported by Coven and Keane, who list several later proofs and give a short one (pp. 304–305 of {cite}`CovenKeane2006`). The proof on this
-page uses the same two steps: closeness at finitely many positive times implies closeness at the time before them, and a finite cover then
-bounds the number of points.
+For homeomorphisms of compact metric spaces, {prf:ref}`thm-injective-positively-expansive-maps` was first proved in Schwartzman's
+dissertation, as Coven and Keane report (p. 304 of {cite}`CovenKeane2006`). The book of Gottschalk and Hedlund states that for every
+homeomorphism of a compact metric space without isolated points, and for every $\varepsilon>0$, there are two different points whose images
+at all times $n\geq1$ have a distance less than $\varepsilon$ (10.30, pp. 85–86 of {cite}`GottschalkHedlund1955`); so such a homeomorphism
+is not positively expansive. According to Coven and Keane the proof in the first edition of the book has a mistake, which was corrected in
+the second one. Coven and Keane state the theorem for continuous injective maps, which need not be surjective, and give a short proof, whose
+basic idea they trace back to Boyle, Geller, and Propp in the late 1980s (pp. 304–305 of {cite}`CovenKeane2006`). The proof on this page has
+the same two steps: closeness at finitely many positive times implies closeness at the time before them, and a finite cover then bounds the
+number of points.
 
-Symbolic dynamics entered the subject with papers of Reddy {cite:p}`Reddy1968` and of Keynes and Robertson {cite:p}`KeynesRobertson1969`,
-which we have not seen. Bowen and Walters attribute to them the theorem that every expansive homeomorphism of a compact metric space is a
-quotient of a subshift, and they add that it is conjugate to a subshift if the space is zero-dimensional (p. 180 of
-{cite}`BowenWalters1972`). Walters's book proves the first statement for homeomorphisms (Theorem 5.24, pp. 142–143 of {cite}`Walters1982`).
-It also characterises expansive homeomorphisms of compact metric spaces by finite open covers that are called generators. The book credits
-the notion of a generator to Keynes and Robertson, and the characterisation to Reddy and to Keynes and Robertson (Definition 5.10 and
-Theorem 5.22, pp. 137–139 of {cite}`Walters1982`). The book also remarks that finite products of expansive homeomorphisms are expansive and
-that infinite ones are not, and it gives examples of expansive homeomorphisms with factors that are not expansive (pp. 140–142 of
-{cite}`Walters1982`). For actions of countable groups Meyerovitch calls it well known that an expansive action on a totally disconnected
-compact metrizable space is isomorphic to a subshift (Section 2 of {cite}`Meyerovitch2019`).
+According to Bowen and Walters, symbolic dynamics was brought into the subject by papers of Reddy {cite:p}`Reddy1968` and of Keynes and
+Robertson {cite:p}`KeynesRobertson1969`, which we have not seen, and it was proved there that every expansive homeomorphism of a compact
+metric space is a quotient of a subshift; they add that it is conjugate to a subshift if the space is zero-dimensional (p. 180 of
+{cite}`BowenWalters1972`). Walters's book proves the first statement (Theorem 5.24, pp. 142–143 of {cite}`Walters1982`), and it
+characterises the expansive homeomorphisms of compact metric spaces by finite open covers that are called generators. It credits the notion
+of a generator to Keynes and Robertson, and the characterisation to Reddy and to Keynes and Robertson (Definition 5.10, p. 137, and Theorem
+5.22, p. 139 of {cite}`Walters1982`). The book also remarks that finite products of expansive homeomorphisms are expansive and that infinite
+ones are not, and it gives examples of expansive homeomorphisms with factors that are not expansive (pp. 140–142 of {cite}`Walters1982`).
+For countable groups Meyerovitch calls it well known that every expansive action on a totally disconnected compact metrizable space is
+isomorphic to a subshift (Section 2 of {cite}`Meyerovitch2019`).
 
 Bowen and Walters introduced expansive flows in 1972, for compact metric spaces (Definition 1, p. 181 of {cite}`BowenWalters1972`). They
 explain why the condition for homeomorphisms cannot be taken over, prove that the rest points of an expansive flow are isolated (Lemma 1, p.
-181 of {cite}`BowenWalters1972`), and show that the property is preserved by homeomorphisms that map orbits to orbits (Corollary 4, p. 184
-of {cite}`BowenWalters1972`). They also prove that the suspension of a homeomorphism is expansive if and only if the homeomorphism is, and
-that every expansive flow without rest points is a quotient of the suspension of a subshift (Theorem 6, p. 187, and Theorem 10, p. 191 of
-{cite}`BowenWalters1972`).
+181 of {cite}`BowenWalters1972`), and show that the property is preserved by homeomorphisms that map orbits onto orbits (Corollary 4, p. 184
+of {cite}`BowenWalters1972`). They also prove that the suspension of a homeomorphism of a compact metric space, under a positive continuous
+function, is expansive if and only if the homeomorphism is, and that every expansive flow without rest points on a compact metric space is a
+quotient of a suspension of a subshift (Theorem 6, p. 187, and Theorem 10, p. 191 of {cite}`BowenWalters1972`).
 
 % formalisation-note
 

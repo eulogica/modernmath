@@ -4,12 +4,12 @@
 A map has the specification property if any finite list of pieces of orbits can be followed, one piece after the other, by a single orbit,
 up to a given error and with interruptions whose length is controlled by this error alone. This length does not depend on the number of the
 pieces, on their lengths, or on the points at which they begin. In the weak form of the property the interruptions have a bounded length. In
-the strong form their length can be prescribed.
+the strong form their length can be prescribed, as long as it is not below a certain bound.
 
 For example, the shift of the sequences of zeros and ones has the strong property. Two sequences are close to each other if they begin with
-the same long word. So a sequence that begins with a word, continues with a second one, and so on, follows given pieces of orbits. For an
-irrational rotation of the circle, on the other hand, one has to wait until the orbit comes near to the beginning of the next piece. The
-time of waiting is bounded, but it cannot be prescribed. So a rotation has the weak and not the strong property.
+the same long word. So one can follow given pieces of orbits by writing the corresponding words one after the other. For an irrational
+rotation of the circle, on the other hand, one has to wait until the orbit comes near to the beginning of the next piece. The time of
+waiting is bounded, but it cannot be prescribed. So such a rotation has the weak property, but not the strong one.
 
 This page contains, as its main results, the transitivity and the mixing of maps with the weak and the strong property
 ({prf:ref}`thm-specification-and-transitivity` and {prf:ref}`thm-strong-specification-and-mixing`); the fact that both properties are passed
@@ -61,10 +61,15 @@ $$
 :::
 
 The number $s_i$ is the time at which the orbit of $y$ begins to follow the segment number $i$. A segment of length $0$ imposes no
-condition. Strong specification implies weak specification, with the same number $\tau$. The names do not have the same meaning everywhere.
-The specification property often means the property in {prf:ref}`prop-specification-with-prescribed-gaps`, or this property together with
-the requirement that the point $y$ can be chosen periodic. Weak specification also denotes a condition in which the necessary gaps may grow
-slowly with the lengths of the segments.
+condition. Strong specification implies weak specification, with the same number $\tau$.
+
+The names do not have the same meaning everywhere. The specification property often means the property in
+{prf:ref}`prop-specification-with-prescribed-gaps`, or this property together with the requirement that the point $y$ can be chosen
+periodic. Weak specification also denotes a condition in which the necessary gaps may grow slowly with the lengths of the segments, and, for
+actions of groups, a condition that corresponds to the strong form of this page. Moreover, for strong specification one sometimes requires
+$d(T^n(y),T^n(x_i))<\varepsilon$ for $s_i\leq n<s_i+n_i$. For a surjective map this gives the same property, because one passes from one
+form to the other by replacing $x_i$ by $T^{s_i}(x_i)$ or by a point $z$ with $T^{s_i}(z)=x_i$. A constant map of a space with two points
+has the property in this second form, but by {prf:ref}`thm-specification-and-transitivity` it does not have strong specification.
 
 In the strong form all gaps can be prescribed, as long as they are not too short.
 
@@ -84,6 +89,10 @@ the list of the segments $(x_i,n_i+g_i-\tau)$ for $i<k$ and $(x_k,n_k)$ with all
 times as those of the given list with the gaps $g_i$, and they contain the given segments. So $y$ $\varepsilon$-shadows the given list with
 the gaps $g_i$.
 :::
+
+If a list consists of two segments of length $1$, then a point that shadows it begins near one given point and later comes near to another
+one. So with weak specification some orbit leads from any given nonempty open set into any other one, and with strong specification this
+happens at every sufficiently late time.
 
 :::{prf:theorem} Weak specification and transitivity
 :label: thm-specification-and-transitivity
@@ -115,11 +124,15 @@ $u$ and $v$, and let $\tau$ belong to $\varepsilon$ by strong specification. Let
 $n-1$. So $y\in U$ and $T^n(y)\in V$.
 :::
 
-A continuous map with this property is called topologically mixing. The weak property does not imply it, as
-{prf:ref}`prop-specification-of-isometries` shows.
+A map with this property is called topologically mixing. Weak specification does not imply it. For example, the map that exchanges the two
+points of a space with two points has weak specification by {prf:ref}`prop-specification-of-isometries`(1), but it is not topologically
+mixing.
 
 (sec-specification-permanence)=
 ## Factors, iterates, and products
+
+A uniformly continuous map that commutes with the dynamics sends a point that follows given pieces of orbits to a point that follows their
+images. So both properties are passed on to factors.
 
 :::{prf:theorem} Specification of factors
 :label: thm-specification-of-factors
@@ -150,6 +163,9 @@ that induces the topology.
 By {prf:ref}`thm-heine-cantor`(1) the maps $\varphi$ and $\varphi^{-1}$ are uniformly continuous. So {prf:ref}`thm-specification-of-factors`
 applies to both of them. For the last statement let $\varphi$ be the identity map of a space with two metrics.
 :::
+
+Strong specification is also passed on to powers and to products. Conversely, under some hypotheses each of the two properties holds for a
+map if it holds for one of its powers.
 
 :::{prf:proposition} Iterates and products
 :label: prop-specification-of-iterates-and-products
@@ -201,13 +217,13 @@ of the segments $(x_i,n_i)$ and $(y_i,n_i)$ with all gaps equal to $\tau$, by {p
 $\varepsilon$-shadows the given list with these gaps.
 :::
 
-Weak specification is not passed on to powers or to products. If $T$ exchanges the two points of a space with two points, then $T$ has weak
-specification by {prf:ref}`prop-specification-of-isometries`. But $T^2$ is the identity map, and the action of $\mathbb{N}$ by the powers of
-$T\times T$ on the space with four points is not transitive. So $T^2$ and $T\times T$ do not have weak specification, by
+Weak specification, by contrast, is not passed on to powers or to products. If $T$ exchanges the two points of a space with two points, then
+$T$ has weak specification by {prf:ref}`prop-specification-of-isometries`. But $T^2$ is the identity map, and the action of $\mathbb{N}$ by
+the powers of $T\times T$ on the space with four points is not transitive. So $T^2$ and $T\times T$ do not have weak specification, by
 {prf:ref}`thm-specification-and-transitivity`.
 
-If two points can be followed in any order after a fixed time, then the number of different orbit segments grows exponentially with their
-length.
+With strong specification an orbit can visit the neighbourhoods of two points in any prescribed order, at times that are fixed in advance.
+So the number of orbit segments that can be told apart grows exponentially with their length.
 
 :::{prf:theorem} Strong specification and entropy
 :label: thm-specification-and-entropy
@@ -243,7 +259,7 @@ $$
 By {prf:ref}`thm-entropy-nets` the topological entropy $h(T,X)$ is at least as large.
 :::
 
-Weak specification does not suffice. The isometries in {prf:ref}`ex-specification-property`(1) have weak specification. Their entropy is
+Weak specification does not suffice. The isometries in {prf:ref}`ex-specification-property`(1) have weak specification, but their entropy is
 $0$, because for an isometric map $T$ of a compact metric space and $U=\{(x,y):d(x,y)<\delta\}$ we have $U^T_n=U$ for all $n\geq1$, so that
 the finite number $\mathrm{cov}_n(T,X,U)$ of {prf:ref}`def-dynamical-cover` does not depend on $n\geq1$.
 
@@ -327,8 +343,8 @@ $x_0,x_1,\dots,x_n$ are the vertices of a path of length $n$ from $a$ to $b$. So
 For example, the golden mean shift of {prf:ref}`ex-markov-shifts`(1) has strong specification, because all entries of the square of its
 matrix are positive.
 
-If distances are preserved, then an orbit follows a segment as soon as it is close to its first point. So for an isometric map only the
-times matter at which an orbit comes near to a given point.
+If distances are preserved, then an orbit that comes close to the first point of a segment follows the whole segment. So for an isometric
+map only the times matter at which an orbit comes near to a given point.
 
 :::{prf:proposition} Isometric maps
 :label: prop-specification-of-isometries
@@ -499,38 +515,47 @@ $d(\varphi_\tau(a),b)\leq d(\varphi_\tau(a),\varphi_\tau(y))+d(\varphi_\tau(y),b
 
 % history
 
-Bowen introduced specifications in 1971, in a paper on the periodic points and the invariant measures of Axiom A diffeomorphisms. A
-specification consists there of finitely many disjoint intervals of integers and of a piece of an orbit for each interval. The theorem
-concerns homeomorphisms that satisfy a form of Axiom A and are C-dense, which means that the unstable set of every periodic point is dense
-(Definition 2.6, p. 379 of {cite}`Bowen1971Axiom`). It says that for every $\varepsilon>0$ there is a number $M$ such that every
-specification whose intervals are separated by at least $M$ can be followed up to $\varepsilon$ by the orbit of a point, and that this point
-can be chosen periodic, with any period that exceeds the length of the whole specification by at least $M$ (Section 2.9 and Theorem 2.10, p.
-380 of {cite}`Bowen1971Axiom`). By a remark of Bowen the rest of the paper rests only on this freedom to prescribe the orbit of a periodic
-point and on expansiveness (Remark 2.11, p. 382 of {cite}`Bowen1971Axiom`). The paper also proves that, on a space with more than one point,
-C-dense maps have positive entropy, by following two points in any given order (Propositions 4.2 and 4.3, pp. 386–387 of
-{cite}`Bowen1971Axiom`). The argument for {prf:ref}`thm-specification-and-entropy` is of this kind.
+Bowen introduced specifications in 1971, in a paper on the periodic points and the invariant measures of Axiom A diffeomorphisms (Section
+2.9 of {cite}`Bowen1971Axiom`). The survey of Kwietniak, Łącka, and Oprocha describes the result. Each basic set of such a diffeomorphism
+$T$ is the union of finitely many disjoint closed sets that $T$ permutes cyclically, and if $m$ is their number, then the restriction of
+$T^m$ to each of them has the periodic form of the property: every finite list of pieces of orbits, separated by gaps that are long enough
+for the given error, is followed by a periodic point (Section 2 of {cite}`KwietniakLackaOprocha2016`). Bowen's paper also proves that, on a
+space with more than one point, the systems that are called C-dense there have positive topological entropy (Proposition 4.3 of
+{cite}`Bowen1971Axiom`). The survey remarks that the proof applies to all systems with the periodic form of the property (Section 2,
+footnote 2 of {cite}`KwietniakLackaOprocha2016`).
 
-The survey of Kwietniak, Łącka, and Oprocha describes the many variants of the property and their history. It credits the first form, with a
-periodic point, to Bowen, and it reports Blokh's theorem that a continuous map of a compact interval has this form if and only if it is
-topologically mixing (Section 2 and Theorem 12 of {cite}`KwietniakLackaOprocha2016`). For continuous maps of compact metric spaces and gaps
-that can be prescribed arbitrarily above a bound, it states that the property is passed on to iterates, finite products, and factors, and
-that it implies mixing if the map is surjective (Theorem 5 of {cite}`KwietniakLackaOprocha2016`). For the proofs it refers to the book of
-Denker, Grillenberger, and Sigmund {cite:p}`DenkerGrillenbergerSigmund1976`, which we have not seen. Weak specification is in the survey the
-property in which the necessary gaps may grow more slowly than the lengths of the segments (Definition 14 of
+The survey considers continuous maps of compact metric spaces and, for a list of pieces of orbits with sufficiently long gaps, points $y$
+such that $T^n(y)$ is close to $T^n(x_i)$ at the times $n$ that belong to the piece number $i$. It explains that for surjective maps this is
+the property in {prf:ref}`prop-specification-with-prescribed-gaps`, and that other maps can have the first property without the second
+(Definition 3 and Example 4 of {cite}`KwietniakLackaOprocha2016`). It states that the first property is passed on to iterates, products of
+two systems, and factors, and that it implies mixing if the map is surjective (Theorem 5 of {cite}`KwietniakLackaOprocha2016`), with a
+reference to the book of Denker, Grillenberger, and Sigmund {cite:p}`DenkerGrillenbergerSigmund1976`, which we have not seen. It also
+reports Blokh's theorem that a continuous map of the interval $[0,1]$ into itself has the periodic form of the property if and only if it is
+topologically mixing (Theorem 12 of {cite}`KwietniakLackaOprocha2016`). Weak specification is in the survey the property in which the
+necessary gaps may grow with the lengths of the pieces, but more slowly than these lengths (Definition 14 of
 {cite}`KwietniakLackaOprocha2016`).
 
-The form with gaps that are only bounded is used by Climenhaga and Thompson in their work on equilibrium states, for families of orbit
-segments of flows and of homeomorphisms of compact metric spaces (Sections 2.3 and 5.3 of {cite}`ClimenhagaThompson2016`). They call it weak
-specification, and they distinguish it from the form in which all gaps are equal. They also consider families for which only the segments
-above a certain length can be followed (Definitions 2.5 and 5.2 of {cite}`ClimenhagaThompson2016`). In a later survey they note that
-transitive subshifts of finite type have the property with bounded gaps, and that mixing ones have the property with equal gaps (Section 3.1
-of {cite}`ClimenhagaThompson2021`). This is one half of {prf:ref}`thm-specification-of-markov-shifts`.
+For symbolic systems, Weiss remarked in 1973 that irreducible sofic systems, which are images of subshifts of finite type, have the
+specification property. This is deduced from a result of Sigmund {cite:p}`Sigmund1974`, in a paper that we have not seen, and said to follow
+also from a direct argument (§ 6, Remark 2, p. 472 of {cite}`Weiss1973`). In a survey of 2021 Climenhaga and Thompson note that transitive
+subshifts of finite type have the property with bounded gaps, that mixing ones have the property with equal gaps, and that the latter
+property implies mixing (Section 3.1 of {cite}`ClimenhagaThompson2021`). {prf:ref}`thm-specification-of-markov-shifts` is the corresponding
+statement for matrices.
 
-Specification has also been studied for actions of groups. For actions of countable groups Chung and Li define two properties, weak and
-strong specification, in which finite subsets of the group take the place of the intervals (Definition 6.1 of {cite}`ChungLi2015`).
-Ceccherini-Silberstein and Coornaert treat the weak form for actions on uniform spaces, and they show that it is passed on to factors and
-products (Section 6 of {cite}`CeccheriniSilbersteinCoornaert2021`). In these papers the gaps can be prescribed, and so their weak
-specification corresponds, for the group $\mathbb{Z}$, to the strong form of this page.
+The form for flows with gaps that are only bounded is used by Climenhaga and Thompson in their work on equilibrium states, for families of
+orbit segments on compact metric spaces, and so is the corresponding form for homeomorphisms (Sections 2.3 and 5.3 of
+{cite}`ClimenhagaThompson2016`). They call it weak specification, and they distinguish it from the form in which all gaps are equal. They
+compare it with a definition for flows in a paper of Franco of 1977 {cite:p}`Franco1977`, which we have not seen: there the gaps are close
+to a fixed number, and the point can be chosen periodic (Section 2.3 of {cite}`ClimenhagaThompson2016`). They also consider families for
+which only the segments above a certain length can be followed (Definitions 2.5 and 5.2 of {cite}`ClimenhagaThompson2016`).
+
+Specification has also been studied for actions of groups. As Chung and Li report, Ruelle extended the notion to actions of $\mathbb{Z}^d$
+{cite:p}`Ruelle1973`, in a paper that we have not seen. For continuous actions of a countable group on a compact metrizable space Chung and
+Li define weak specification, in which finite subsets of the group take the place of the intervals, and strong specification, which also
+provides periodic points (Section 6, Definition 6.1 of {cite}`ChungLi2015`). Ceccherini-Silberstein and Coornaert treat the weak form for
+uniformly continuous actions on uniform spaces, and they show that it is passed on to factors and to arbitrary products (Section 6 of
+{cite}`CeccheriniSilbersteinCoornaert2021`). In these papers the gaps can be prescribed. So their weak specification corresponds, for the
+group $\mathbb{Z}$, to the strong specification of this page.
 
 % formalisation-note
 
