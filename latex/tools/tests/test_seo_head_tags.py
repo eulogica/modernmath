@@ -49,6 +49,8 @@ class FixtureTree:
     entries = {stem: {"url": "/associative-rings/maschke/"}}
 
     def path(self, code):
+        if code == "16-XX":
+            return ["ModernMath", code]
         return ["ModernMath", "16-XX", "16Sxx", "16S34", code]
 
     def title(self, code):
@@ -68,7 +70,7 @@ class SEOHeadTagsTest(unittest.TestCase):
             )
             for relative in head_tags.HUB_DESCRIPTIONS:
                 page = root / relative
-                page.parent.mkdir(parents=True)
+                page.parent.mkdir(parents=True, exist_ok=True)
                 existing = '<meta name="description" content="Existing copy"/>' if relative.startswith("latex/") else ""
                 page.write_text(f"<head><title>Test</title>{existing}</head>", encoding="utf-8")
             with patch.object(head_tags, "area_cards", return_value={}):
@@ -106,6 +108,8 @@ class SEOHeadTagsTest(unittest.TestCase):
                                '<meta property="og:description" content="old"/>'
                                "<meta content='older' property='og:description'/>"
                                '</head><body>Article</body></html>', encoding="utf-8")
+            intro = site / "associative-rings/index.html"
+            intro.write_text(header + '</head><body>Introduction</body></html>', encoding="utf-8")
             with patch.object(head_tags, "MYST", myst), patch.object(head_tags, "REPO", root), \
                  patch.object(head_tags, "Tree", FixtureTree), patch.object(sys, "argv", ["head_tags.py", str(site)]):
                 head_tags.main()
@@ -123,11 +127,18 @@ class SEOHeadTagsTest(unittest.TestCase):
                 self.assertEqual(items[-1]["item"], url)
                 home = Head(front)
                 self.assertEqual(home.meta("property", "og:description"), [head_tags.DESCRIPTION])
-                self.assertEqual(home.breadcrumbs, [])
-                before = [p.read_bytes() for p in (front, article)]
+                self.assertEqual([(d["@type"], d["name"], d["url"]) for d in home.breadcrumbs],
+                                 [("WebSite", "ModernMath", head_tags.ORIGIN + "/")])
+                # The introduction of an area has the path to the area.
+                result = Head(intro)
+                self.assertEqual(result.breadcrumbs[0]["@type"], "BreadcrumbList")
+                items = result.breadcrumbs[0]["itemListElement"]
+                self.assertEqual([item["item"] for item in items],
+                                 [head_tags.ORIGIN + "/", head_tags.ORIGIN + "/associative-rings/"])
+                before = [p.read_bytes() for p in (front, article, intro)]
                 with redirect_stdout(io.StringIO()) as log:
                     head_tags.main()
-                self.assertEqual([p.read_bytes() for p in (front, article)], before)
+                self.assertEqual([p.read_bytes() for p in (front, article, intro)], before)
                 self.assertNotIn("Bibliography", log.getvalue())
                 # A page whose list of works keeps the name of the theme is reported.
                 works = site / "works/index.html"

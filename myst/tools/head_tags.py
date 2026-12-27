@@ -24,7 +24,10 @@ gives every MyST page:
 * for an entry, the introduction of an area and the guide, the date when its text last
   changed (article:modified_time, from latex/tools/dates.py) and a link to its Markdown
   copy (rel="alternate"), which latex/tools/copies.py writes later;
-* BreadcrumbList structured data for entries, using their displayed MSC2020 path;
+* BreadcrumbList structured data for entries and the introductions of the areas, using their
+  displayed MSC2020 path;
+* WebSite structured data on the front page (site_json), from which search engines take the
+  name of the site;
 * a small script that opens links to other pages of modernmath.com in the same tab.
   mystmd opens every full address in a new tab, and so the top menu, the cards of the
   front page and the links to the search, the graphs, the atlas and the LaTeX version
@@ -225,6 +228,17 @@ KEEP_TITLE = (
     '{childList:true,subtree:true,characterData:true})})()</script>'
 )
 
+def site_json():
+    """The site as a whole, for the front page: search engines take its name from here."""
+    data = {"@context": "https://schema.org", "@type": "WebSite", "name": "ModernMath",
+            "alternateName": HOME_TITLE, "url": f"{ORIGIN}/", "description": DESCRIPTION,
+            "inLanguage": "en", "license": layout.LICENCE_URL,
+            "publisher": {"@type": "Organization", "name": "LogicArtificialis",
+                          "url": "https://logicartificialis.org"}}
+    markup = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{markup}</script>'
+
+
 # The search of ModernMath (latex/tools/search.js), behind Ctrl K and the search button.
 SEARCH = '<script id="mm-search-script" src="/search/search.js" defer></script>'
 
@@ -394,6 +408,7 @@ HUB_DESCRIPTIONS = {
     "depgraph/index.html": "Browse ModernMath dependency graphs by subject and see how pages connect across the encyclopaedia.",
     "latex/index.html": "Read the LaTeX edition of ModernMath, with definitions, theorems, proofs, and permanent tags for citation.",
     "msc/index.html": "Browse ModernMath by Mathematics Subject Classification (MSC2020), from broad areas to individual topics and pages.",
+    "proof-tree/main/index.html": "The main results of ModernMath in order, each with its proof tree: the definitions, theorems, and cited results that it depends on.",
     "proof-tree/index.html": "Explore the ModernMath proof tree and trace the definitions, theorems, and cited results each statement depends on.",
 }
 
@@ -523,9 +538,11 @@ def main():
             if changed:
                 tags.append(meta("property", "article:modified_time", changed))
         if relative == Path("index.html"):
-            tags.append(KEEP_TITLE)
+            tags += [KEEP_TITLE, site_json()]
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
+        elif path.strip("/") in AREAS:  # the introduction of an area
+            tags.append(breadcrumb_json(tree, f"{AREAS[path.strip('/')][0]}-XX", path))
         rest = cites_inside(rest)
         if renamed:
             rest = bibliography_heading(rest)
