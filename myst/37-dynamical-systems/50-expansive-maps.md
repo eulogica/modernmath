@@ -756,9 +756,9 @@ such points for $n\to-\infty$ (10.36, p. 87 of {cite}`GottschalkHedlund1955`). I
 1952, which we have not seen, and a weaker form of it to Utz (10.45, p. 89 of {cite}`GottschalkHedlund1955`).
 
 Bryant carried the definition over to compact uniform spaces in 1960 and proved that such a space is metrizable if it has an expansive
-homeomorphism (p. 1163, and the corollary to Theorem 1, p. 1164 of {cite}`Bryant1960`). In 1966 Eisenberg defined expansive actions on
-uniform spaces of semigroups with an identity element that carry a topology, and with them positively expansive maps. The paper proves that
-a compact uniform space with an expansive action of a separable semigroup is metrizable (Theorem 1, p. 314 of {cite}`Eisenberg1966`); a
+homeomorphism (p. 1163, and the corollary to Theorem 1, p. 1164 of {cite}`Bryant1960`). For semigroups with an identity element that carry a
+topology, Eisenberg defined in 1966 expansive actions on uniform spaces, and with them positively expansive maps. The paper proves that a
+compact uniform space with an expansive action of a separable semigroup is metrizable (Theorem 1, p. 314 of {cite}`Eisenberg1966`); a
 countable monoid with the discrete topology is separable. It also states that the shift action of every discrete semigroup with an identity
 element is expansive, over every discrete alphabet, it shows by an example that some countability assumption is needed for the
 metrizability, and it states for continuous actions which products are expansive, as in {prf:ref}`prop-products-of-expansive-actions` (p.

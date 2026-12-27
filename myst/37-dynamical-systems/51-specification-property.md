@@ -602,10 +602,10 @@ of {cite}`ClimenhagaThompson2016`). They also consider families for which only t
 
 Specification has also been studied for actions of groups. In an announcement of 1972 Ruelle extended the notion, in the periodic form, to
 actions of $\mathbb{Z}^\nu$ by homeomorphisms on compact metrizable spaces (2.2, pp. 988–989 of {cite}`Ruelle1972`). The full paper appeared
-in 1973 {cite:p}`Ruelle1973`. We have not seen it in print. A typescript with the same title, of February 1972, which is on the author's
-page, defines weak specification without periodic points and strong specification with periodic points (Sections 1.2 and 1.3 there). For
-continuous actions of a countable group on a compact metrizable space Chung and Li define weak specification, in which finite subsets of the
-group take the place of the intervals, and strong specification, which also provides periodic points (Section 6, Definition 6.1 of
+in 1973 {cite:p}`Ruelle1973`. We have not seen it in print. A typescript of February 1972 with the same title defines weak specification
+without periodic points and strong specification with periodic points (1.2 and 1.3, pp. 3–4 of {cite}`Ruelle1972Typescript`). For continuous
+actions of a countable group on a compact metrizable space Chung and Li define weak specification, in which finite subsets of the group take
+the place of the intervals, and strong specification, which also provides periodic points (Section 6, Definition 6.1 of
 {cite}`ChungLi2015`). Ceccherini-Silberstein and Coornaert treat the weak form for uniformly continuous actions on uniform spaces, and they
 show that it is passed on to factors by uniformly continuous maps, and to arbitrary products (Section 6 of
 {cite}`CeccheriniSilbersteinCoornaert2021`). In these papers the gaps can be prescribed. So their weak specification corresponds, for the
