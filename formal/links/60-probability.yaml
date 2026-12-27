@@ -959,3 +959,356 @@ thm:central-limit-theorem:
       distribution. The convergence of the probabilities of intervals is not
       stated separately.
     checked: 2026-12-26
+
+# 12-transition-kernels
+
+def:transition-kernel:
+  - decl: [ProbabilityTheory.Kernel, ProbabilityTheory.IsMarkovKernel,
+      ProbabilityTheory.IsFiniteKernel, ProbabilityTheory.IsSFiniteKernel]
+    match: definition
+    note: >-
+      A kernel is a measurable map to the space of measures, with the same
+      σ-algebra as on the page. The others are (1), (2), and (3).
+    checked: 2026-12-27
+
+ex:kernels:
+  - decl: [ProbabilityTheory.Kernel.deterministic,
+      ProbabilityTheory.Kernel.id, ProbabilityTheory.Kernel.const,
+      ProbabilityTheory.Kernel.isSFiniteKernel_const,
+      ProbabilityTheory.Kernel.ofFunOfCountable]
+    match: partial
+    note: >-
+      The first two are (1), the next two are (2), and the last one is the first
+      claim of (3), for a countable space in which all points are measurable.
+      The matrices of (3) are not in Mathlib.
+    checked: 2026-12-27
+
+lem:integrals-against-a-kernel:
+  - decl: [Measurable.lintegral_kernel_prod_right,
+      ProbabilityTheory.Kernel.measurable_kernel_prodMk_left,
+      ProbabilityTheory.measurableSet_kernel_integrable,
+      MeasureTheory.StronglyMeasurable.integral_kernel_prod_right]
+    match: same
+    note: >-
+      The first two are (1), and the last two are (2). In Mathlib the integral
+      of a function that is not integrable is defined to be 0, so the function
+      of (2) needs no separate definition.
+    checked: 2026-12-27
+
+def:composition-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.comp, ProbabilityTheory.Kernel.compProd,
+      ProbabilityTheory.Kernel.compProd_apply, MeasureTheory.Measure.compProd,
+      MeasureTheory.Measure.compProd_apply,
+      ProbabilityTheory.Kernel.prodMkLeft,
+      ProbabilityTheory.Kernel.prodMkRight, ProbabilityTheory.Kernel.prod,
+      ProbabilityTheory.Kernel.prod_apply]
+    match: definition
+    note: >-
+      The first is the composite, the next four are the products of (2) with
+      their values, and the last four are the kernels that do not depend on one
+      variable, and the product measure. The composite of a kernel and a measure
+      is the measure Measure.bind, with a notation of its own. If a kernel is
+      not s-finite, then the product is defined to be 0.
+    checked: 2026-12-27
+
+thm:products-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.IsSFiniteKernel.compProd,
+      ProbabilityTheory.Kernel.IsFiniteKernel.compProd,
+      ProbabilityTheory.Kernel.IsMarkovKernel.compProd,
+      ProbabilityTheory.Kernel.lintegral_compProd,
+      ProbabilityTheory.integrable_compProd_iff,
+      ProbabilityTheory.integral_compProd,
+      ProbabilityTheory.Kernel.compProd_assoc,
+      ProbabilityTheory.Kernel.fst_compProd_apply,
+      ProbabilityTheory.Kernel.fst_compProd,
+      ProbabilityTheory.Kernel.comp_eq_snd_compProd]
+    match: same
+    note: >-
+      In this order: the three claims of (1); (2); the criterion and the formula
+      of (3); (4), where the two sides are compared by the bijection of the two
+      triple products; and three claims of (5). The criterion for integrability
+      is stated with the integrability of the inner integrals.
+    checked: 2026-12-27
+
+prop:composition-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.IsFiniteKernel.comp,
+      ProbabilityTheory.Kernel.IsSFiniteKernel.comp,
+      ProbabilityTheory.Kernel.IsMarkovKernel.comp,
+      ProbabilityTheory.Kernel.comp_assoc, ProbabilityTheory.Kernel.id_comp,
+      ProbabilityTheory.Kernel.comp_id,
+      ProbabilityTheory.Kernel.deterministic_comp_eq_map,
+      ProbabilityTheory.Kernel.comp_deterministic_eq_comap,
+      ProbabilityTheory.Kernel.lintegral_comp,
+      ProbabilityTheory.Kernel.ext_fun]
+    match: same
+    note: >-
+      In this order: the claims of (1), the associative law and the two
+      identities of (2), the two formulas of (3), and two claims of (4). The
+      formula for the composite of a kernel and a measure is
+      Measure.lintegral_bind.
+    checked: 2026-12-27
+
+cor:chapman-kolmogorov:
+  - decl: [ProbabilityTheory.Kernel.pow_add,
+      ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral]
+    match: same
+    note: >-
+      The powers are those of the monoid of the kernels from a space to itself.
+      In the second formula the roles of m and n are exchanged.
+    checked: 2026-12-27
+
+thm:deterministic-kernels:
+  - decl: [ProbabilityTheory.IsDeterministic,
+      ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure,
+      ProbabilityTheory.Kernel.IsDeterministic.exists_eq_deterministic,
+      ProbabilityTheory.Kernel.comp_parallelComp_comp_copy]
+    match: partial
+    note: >-
+      The first is the condition (b), written with the kernel that copies a
+      point. The second is (1), for finite kernels; the third is the existence
+      of the map in (2), for standard Borel spaces; and the last is (3). The
+      more general spaces of (2) are not treated there.
+    checked: 2026-12-27
+
+thm:representation-of-kernels:
+  - decl: ProbabilityTheory.Kernel.exists_measurable_map_eq_unitInterval
+    match: same
+    note: >-
+      The measure on the unit interval is Lebesgue measure.
+    checked: 2026-12-27
+
+prop:kernels-with-density:
+  - decl: [ProbabilityTheory.Kernel.withDensity,
+      ProbabilityTheory.Kernel.withDensity_apply,
+      ProbabilityTheory.Kernel.IsSFiniteKernel.withDensity,
+      ProbabilityTheory.Kernel.isFiniteKernel_withDensity_of_bounded,
+      ProbabilityTheory.Kernel.lintegral_withDensity,
+      MeasureTheory.Measure.withDensity_compProd_withDensity]
+    match: partial
+    note: >-
+      The first two are the definition, the next two are (1), and the last two
+      are (2) and (3). In (1) the density has finite values there, and in (3) it
+      is assumed that the kernel with the density is s-finite.
+    checked: 2026-12-27
+
+def:invariant-measure-of-kernel:
+  - decl: [ProbabilityTheory.Kernel.Invariant,
+      ProbabilityTheory.Kernel.IsReversible]
+    match: definition
+    note: >-
+      The two definitions are the same as on the page.
+    checked: 2026-12-27
+
+prop:invariant-measures-of-kernels:
+  - decl: [ProbabilityTheory.Kernel.Invariant.comp,
+      ProbabilityTheory.Kernel.IsReversible.invariant]
+    match: partial
+    note: >-
+      These are the first claim of (1), and (2). Items (3) and (4) are not among
+      the declarations.
+    checked: 2026-12-27
+
+def:irreducible-kernel:
+  - decl: ProbabilityTheory.Kernel.IsIrreducible
+    match: definition
+    note: >-
+      The integer n may be 0, as on the page.
+    checked: 2026-12-27
+
+prop:irreducible-kernels:
+  - decl: ProbabilityTheory.Kernel.isIrreducible_of_le_measure
+    match: partial
+    note: >-
+      This is (2) for a measure that is at most the given one, and not only
+      absolutely continuous. Items (1) and (3) are not in Mathlib.
+    checked: 2026-12-27
+
+# 13-regular-conditional-distributions
+
+def:regular-conditional-distribution:
+  - decl: [ProbabilityTheory.HasCondDistrib, ProbabilityTheory.condDistrib,
+      ProbabilityTheory.condExpKernel]
+    match: definition
+    note: >-
+      The first says that a kernel is a conditional distribution of one variable
+      given another one, by the distribution of the pair. The second is a choice
+      of a conditional distribution for a variable with values in a standard
+      Borel space, and the last is a choice of a regular conditional probability
+      on a standard Borel space.
+    checked: 2026-12-27
+
+thm:existence-of-conditional-distributions:
+  - decl: [ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd,
+      ProbabilityTheory.compProd_map_condDistrib,
+      ProbabilityTheory.condDistrib_ae_eq_condExp,
+      ProbabilityTheory.condExpKernel_ae_eq_condExp]
+    match: partial
+    note: >-
+      The first gives the uniqueness, and with it (1) for standard Borel spaces.
+      The next two are the existence for a random variable, and the last one is
+      the existence given a σ-algebra, for the identity map of a standard Borel
+      space.
+    checked: 2026-12-27
+
+thm:conditional-expectations-as-integrals:
+  - decl: [ProbabilityTheory.condExp_prod_ae_eq_integral_condDistrib,
+      ProbabilityTheory.condExp_ae_eq_integral_condDistrib,
+      MeasureTheory.Integrable.condDistrib_ae,
+      ProbabilityTheory.condExp_ae_eq_integral_condExpKernel]
+    match: partial
+    note: >-
+      The first is the formula of (1) for functions with values in a Banach
+      space, the second is the last claim, and the third is the integrability in
+      (1). The last one is the formula of (2) for a function on the probability
+      space, which is a standard Borel space there. Functions with values in [0,
+      ∞] are not treated.
+    checked: 2026-12-27
+
+prop:rules-for-conditional-distributions:
+  - decl: [ProbabilityTheory.condDistrib_comp_map,
+      ProbabilityTheory.HasCondDistrib.comp_left,
+      ProbabilityTheory.condDistrib_comp,
+      ProbabilityTheory.condDistrib_comp_self,
+      ProbabilityTheory.condDistrib_apply_of_ne_zero]
+    match: partial
+    note: >-
+      In this order: (1), (2) in two forms, the first claim of (4), and (5).
+      Item (3) and the converse in (4) are not among the declarations.
+    checked: 2026-12-27
+
+prop:conditional-probabilities-on-atoms:
+  - decl: [ProbabilityTheory.condExpKernel,
+      ProbabilityTheory.condExpKernel_ae_eq_condExp,
+      ProbabilityTheory.condExpKernel_comp_trim]
+    match: partial
+    note: >-
+      These are the existence and the formula for P(A). The claim on the atoms
+      is not in Mathlib.
+    checked: 2026-12-27
+
+def:conditional-variance:
+  - decl: ProbabilityTheory.condVar
+    match: definition
+    note: >-
+      The same definition, for a measure that is σ-finite on the smaller
+      σ-algebra. The function is 0 if the square is not integrable.
+    checked: 2026-12-27
+
+thm:law-of-total-variance:
+  - decl: [ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp,
+      ProbabilityTheory.condVar_of_ae_eq_zero_or_one,
+      ProbabilityTheory.integral_condVar_add_variance_condExp]
+    match: partial
+    note: >-
+      The first two are the two parts of (1), and the third one is (2). Item (3),
+      on the regular conditional distribution, is not stated in Mathlib.
+    checked: 2026-12-27
+
+# 14-conditional-independence
+
+def:conditional-independence:
+  - decl: [ProbabilityTheory.iCondIndep, ProbabilityTheory.iCondIndep_iff,
+      ProbabilityTheory.CondIndep, ProbabilityTheory.iCondIndepFun,
+      ProbabilityTheory.iCondIndepFun_iff_condExp_inter_preimage_eq_mul,
+      ProbabilityTheory.CondIndepFun, ProbabilityTheory.iCondIndepSet]
+    match: definition
+    note: >-
+      In Mathlib the probability space is a standard Borel space, because the
+      definition uses a regular conditional probability. The second and the
+      fifth declaration are the definition of the page, with conditional
+      probabilities.
+    checked: 2026-12-27
+
+prop:rules-for-conditional-independence:
+  - decl: [ProbabilityTheory.condIndep_of_condIndep_of_le_left,
+      ProbabilityTheory.condIndep_of_condIndep_of_le_right,
+      ProbabilityTheory.CondIndepFun.comp,
+      ProbabilityTheory.condIndepFun_of_measurable_left]
+    match: partial
+    note: >-
+      The first three are (2) for two σ-algebras and for two random variables,
+      and the last one is (3) for random variables. The other items are not
+      among the declarations. In Mathlib the probability space is a standard
+      Borel space, because the definition uses a regular conditional
+      probability.
+    checked: 2026-12-27
+
+thm:conditional-independence-pi-systems:
+  - decl: [ProbabilityTheory.iCondIndepSets.iCondIndep,
+      ProbabilityTheory.CondIndepSets.condIndep,
+      ProbabilityTheory.condIndep_iSup_of_disjoint]
+    match: partial
+    note: >-
+      The first is (1), and the second is (1) for two σ-algebras. The last one
+      is (2) for two disjoint sets of indices and conditionally independent
+      σ-algebras. In Mathlib the probability space is a standard Borel space,
+      because the definition uses a regular conditional probability.
+    checked: 2026-12-27
+
+thm:conditional-independence-and-distributions:
+  - decl: [ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib,
+      ProbabilityTheory.condIndepFun_iff_condDistrib_prod_ae_eq_prodMkRight]
+    match: partial
+    note: >-
+      The first is the equivalence of (a) and (b), written with the distribution
+      of the three variables, and the second is the equivalence of (a) and (c).
+      In Mathlib the probability space is a standard Borel space, because the
+      definition uses a regular conditional probability.
+    checked: 2026-12-27
+
+# 15-ionescu-tulcea-theorem
+
+def:kernels-of-finite-trajectories:
+  - decl: [ProbabilityTheory.Kernel.partialTraj,
+      ProbabilityTheory.Kernel.partialTraj_self,
+      ProbabilityTheory.Kernel.partialTraj_succ_of_le]
+    match: definition
+    note: >-
+      The kernel is defined for all m and n; if n is less than m, then it
+      restricts the sequence. The last declaration is the recursion of the page,
+      where the new coordinate is added with the product of the identity and the
+      kernel.
+    checked: 2026-12-27
+
+prop:kernels-of-finite-trajectories:
+  - decl: [ProbabilityTheory.Kernel.lmarginalPartialTraj,
+      ProbabilityTheory.Kernel.lmarginalPartialTraj_succ,
+      ProbabilityTheory.Kernel.partialTraj_comp_partialTraj,
+      ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂]
+    match: partial
+    note: >-
+      The first two are the integral of (1) and its value for one step, and the
+      last two are (2) and (3). The formula of (1) for several steps is not
+      written out in Mathlib.
+    checked: 2026-12-27
+
+thm:ionescu-tulcea:
+  - decl: [ProbabilityTheory.Kernel.traj,
+      ProbabilityTheory.Kernel.traj_map_frestrictLe,
+      ProbabilityTheory.Kernel.eq_traj]
+    match: same
+    note: >-
+      The first is the kernel, the second is its property, and the last one says
+      that it is the only kernel with this property. The spaces are not assumed
+      to be nonempty.
+    checked: 2026-12-27
+
+cor:random-sequence-from-kernels:
+  - decl: [ProbabilityTheory.Kernel.trajMeasure,
+      ProbabilityTheory.Kernel.map_frestrictLe_trajMeasure_compProd_eq_map_trajMeasure]
+    match: partial
+    note: >-
+      The first is the measure P, and the second is the recursion for the
+      distributions of its initial parts. The uniqueness and the formula with
+      the integrals are not stated there.
+    checked: 2026-12-27
+
+prop:conditional-expectations-of-trajectories:
+  - decl: [ProbabilityTheory.Kernel.condExp_traj,
+      ProbabilityTheory.Kernel.condDistrib_trajMeasure]
+    match: partial
+    note: >-
+      The first is the formula for the kernels π, that is, for a sequence with a
+      given initial part. The second is the last claim of the page, for standard
+      Borel spaces.
+    checked: 2026-12-27

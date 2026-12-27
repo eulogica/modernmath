@@ -93549,6 +93549,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measurable.lintegral_kernel_prod_right",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/MeasurableLIntegral.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:integrals-against-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measurable.lintegral_prod_right'",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
@@ -95348,6 +95361,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Integrable.condDistrib_ae",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:conditional-expectations-as-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable.fintype_prod_dep",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Pi.lean",
@@ -96858,6 +96884,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.IsCondKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:disintegration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsCondKernel.apply_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "ex:disintegrations-by-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.IsEverywherePos.IsGdelta_of_isMulLeftInvariant",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/EverywherePos.lean",
@@ -97173,6 +97225,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.absolutelyContinuous_compProd_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:comparison-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean",
@@ -97461,6 +97526,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.compProd_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/MeasureCompProd.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.compl_support_eq_sUnion",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Support.lean",
@@ -97508,6 +97599,19 @@
   "labels": [
    "prop:measure-completion",
    "prop:negligible-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.condKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean",
+  "kind": "def",
+  "line": 361,
+  "labels": [
+   "thm:existence-of-disintegrations"
   ],
   "sha256": null,
   "group": 2,
@@ -97612,6 +97716,19 @@
   "line": 81,
   "labels": [
    "thm:rules-for-convolution-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.disintegrate",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:existence-of-disintegrations"
   ],
   "sha256": null,
   "group": 2,
@@ -99029,6 +99146,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.mutuallySingular_compProd_right_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/AbsolutelyContinuous.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:comparison-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Measure.mutuallySingular_iff_disjoint",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/MutuallySingular.lean",
@@ -99949,6 +100079,19 @@
   "line": 650,
   "labels": [
    "prop:finiteness-of-measures-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.withDensity_compProd_withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/WithDensity.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:kernels-with-density"
   ],
   "sha256": null,
   "group": 2,
@@ -101283,6 +101426,19 @@
   "line": 32,
   "labels": [
    "thm:almost-compact-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyMeasurable.integral_kernel_prod_right",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/MeasurableIntegral.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "lem:integrals-against-a-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -136106,6 +136262,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.CondIndep",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.CondIndepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.CondIndepFun.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 702,
+  "labels": [
+   "prop:rules-for-conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.CondIndepSets.condIndep",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "thm:conditional-independence-pi-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasCondDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasCondDistrib.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:regular-conditional-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasCondDistrib.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/HasCondDistrib.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:rules-for-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.HasGaussianLaw",
   "source": "mathlib",
   "file": "Mathlib/Probability/Distributions/Gaussian/HasGaussianLaw/Def.lean",
@@ -136470,6 +136704,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.IsArgminEstimator",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "structure",
+  "line": 113,
+  "labels": [
+   "thm:bayes-estimators-from-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsArgminEstimator.avgRisk_eq_lintegral_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "thm:bayes-estimators-from-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsArgminEstimator.isBayesEstimator",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "thm:bayes-estimators-from-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBayesEstimator",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "def:decision-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsDeterministic",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+  "kind": "class",
+  "line": 60,
+  "labels": [
+   "thm:deterministic-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsFiniteKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Defs.lean",
+  "kind": "class",
+  "line": 146,
+  "labels": [
+   "def:transition-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IsGaussian",
   "source": "mathlib",
   "file": "Mathlib/Probability/Distributions/Gaussian/Basic.lean",
@@ -136587,6 +136899,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.IsMarkovKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Defs.lean",
+  "kind": "class",
+  "line": 138,
+  "labels": [
+   "def:transition-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsSFiniteKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Defs.lean",
+  "kind": "class",
+  "line": 338,
+  "labels": [
+   "def:transition-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IsSetBernoulli",
   "source": "mathlib",
   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
@@ -136594,6 +136932,1085 @@
   "line": 167,
   "labels": [
    "def:random-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Defs.lean",
+  "kind": "structure",
+  "line": 54,
+  "labels": [
+   "def:transition-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.Invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Invariance.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:invariant-measure-of-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.Invariant.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Invariance.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:invariant-measures-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsCondKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+  "kind": "class",
+  "line": 126,
+  "labels": [
+   "def:disintegration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsDeterministic.exists_eq_deterministic",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:deterministic-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsFiniteKernel.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "instance",
+  "line": 223,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsFiniteKernel.compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "instance",
+  "line": 453,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Irreducible.lean",
+  "kind": "class",
+  "line": 55,
+  "labels": [
+   "def:irreducible-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsMarkovKernel.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "instance",
+  "line": 210,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsMarkovKernel.compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "instance",
+  "line": 430,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsReversible",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Invariance.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:invariant-measure-of-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsReversible.invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Invariance.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:invariant-measures-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsSFiniteKernel.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "instance",
+  "line": 230,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsSFiniteKernel.compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "instance",
+  "line": 458,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.IsSFiniteKernel.withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.compProd_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.compProd_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "lemma",
+  "line": 465,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.compProd_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CompProdEqIff.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:comparison-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp_deterministic_eq_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompMap.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp_eq_snd_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/KernelLemmas.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp_id",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.comp_parallelComp_comp_copy",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:deterministic-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.condDistrib_trajMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "lemma",
+  "line": 785,
+  "labels": [
+   "prop:conditional-expectations-of-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.condExp_traj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "theorem",
+  "line": 720,
+  "labels": [
+   "prop:conditional-expectations-of-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.condKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/StandardBorel.lean",
+  "kind": "def",
+  "line": 406,
+  "labels": [
+   "thm:existence-of-disintegrations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Basic.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "ex:kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.deterministic",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Basic.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "ex:kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.deterministic_comp_eq_map",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompMap.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.disintegrate",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Basic.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "thm:existence-of-disintegrations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.eq_traj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "thm:ionescu-tulcea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.exists_measurable_map_eq_unitInterval",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Representation.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:representation-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.ext_fun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Defs.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.fst_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "lemma",
+  "line": 565,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.fst_compProd_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "lemma",
+  "line": 555,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.id",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Basic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "ex:kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.isDeterministic_iff_isZeroOneMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Deterministic.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:deterministic-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.isFiniteKernel_withDensity_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.isIrreducible_of_le_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Irreducible.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:irreducible-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.isSFiniteKernel_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "ex:kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.lintegral_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.lintegral_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/CompProd.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.lintegral_withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.lmarginalPartialTraj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "def",
+  "line": 308,
+  "labels": [
+   "prop:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.lmarginalPartialTraj_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "lemma",
+  "line": 342,
+  "labels": [
+   "prop:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.map_frestrictLe_trajMeasure_compProd_eq_map_trajMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "lemma",
+  "line": 774,
+  "labels": [
+   "cor:random-sequence-from-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.measurableSet_absolutelyContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 462,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.measurableSet_mutuallySingular",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.measurable_kernel_prodMk_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/MeasurableLIntegral.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "lem:integrals-against-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.measurable_rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 236,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.mutuallySingular_singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.ofFunOfCountable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Basic.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "ex:kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.partialTraj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "def:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.partialTraj_comp_partialTraj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.partialTraj_map_frestrictLe₂",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.partialTraj_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "def:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.partialTraj_succ_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/PartialTraj.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "def:kernels-of-finite-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.pow_add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "cor:chapman-kolmogorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.pow_add_apply_eq_lintegral",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "cor:chapman-kolmogorov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Prod.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.prodMkLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/MapComap.lean",
+  "kind": "def",
+  "line": 236,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.prodMkRight",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/MapComap.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.prod_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/Prod.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "def:composition-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.rnDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "def",
+  "line": 228,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.rnDeriv_add_singularPart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 380,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 504,
+  "labels": [
+   "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.traj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "def",
+  "line": 519,
+  "labels": [
+   "thm:ionescu-tulcea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.trajMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "def",
+  "line": 763,
+  "labels": [
+   "cor:random-sequence-from-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.traj_map_frestrictLe",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
+  "kind": "lemma",
+  "line": 531,
+  "labels": [
+   "thm:ionescu-tulcea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.withDensity_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/WithDensity.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:kernels-with-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.absolutelyContinuous_posterior_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "prop:existence-of-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.ae_eq_posterior_of_compProd_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "prop:existence-of-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.avgRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:decision-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.avgRisk_eq_lintegral_lintegral_lintegral",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:bayes-estimators-from-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bayesRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:decision-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bayesRisk_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "thm:risk-and-processing-of-data"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bayesRisk_le_bayesRisk_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 238,
+  "labels": [
+   "thm:risk-and-processing-of-data"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bayesRisk_le_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "thm:risk-and-processing-of-data"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.bayesRisk_le_minimaxRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "thm:bayes-risk-and-minimax-risk"
   ],
   "sha256": null,
   "group": 2,
@@ -136809,6 +138226,34 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.compProd_map_condDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:disintegration-along-a-map",
+   "thm:existence-of-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.compProd_posterior_eq_map_swap",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "def:posterior-distribution",
+   "prop:existence-of-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.complexMGF",
   "source": "mathlib",
   "file": "Mathlib/Probability/Moments/ComplexMGF.lean",
@@ -136842,6 +138287,296 @@
   "line": 75,
   "labels": [
    "def:conditional-probability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:regular-conditional-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_ae_eq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:existence-of-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_ae_eq_iff_measure_eq_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "thm:disintegration-along-a-map",
+   "thm:existence-of-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_apply_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:rules-for-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "prop:rules-for-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_comp_map",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:rules-for-conditional-distributions",
+   "thm:disintegration-along-a-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condDistrib_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:rules-for-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExpKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Condexp.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:regular-conditional-distribution",
+   "prop:conditional-probabilities-on-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExpKernel_ae_eq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Condexp.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:conditional-probabilities-on-atoms",
+   "thm:existence-of-conditional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExpKernel_comp_trim",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Condexp.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:conditional-probabilities-on-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExp_ae_eq_integral_condDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "thm:conditional-expectations-as-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExp_ae_eq_integral_condExpKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Condexp.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "thm:conditional-expectations-as-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condExp_prod_ae_eq_integral_condDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:conditional-expectations-as-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndepFun_iff_condDistrib_prod_ae_eq_prodMkRight",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 861,
+  "labels": [
+   "thm:conditional-independence-and-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 811,
+  "labels": [
+   "thm:conditional-independence-and-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndepFun_of_measurable_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "lemma",
+  "line": 726,
+  "labels": [
+   "prop:rules-for-conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndep_iSup_of_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "thm:conditional-independence-pi-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndep_of_condIndep_of_le_left",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "prop:rules-for-conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condIndep_of_condIndep_of_le_right",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "prop:rules-for-conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condVar",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:conditional-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condVar_ae_eq_condExp_sq_sub_sq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:law-of-total-variance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.condVar_of_ae_eq_zero_or_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/TwoValued.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:law-of-total-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -137037,6 +138772,32 @@
   "line": 271,
   "labels": [
    "thm:uniqueness-moment-generating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.eq_condKernel_of_kernel_eq_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Unique.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:existence-of-disintegrations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.eq_condKernel_of_measure_eq_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Unique.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:existence-of-disintegrations"
   ],
   "sha256": null,
   "group": 2,
@@ -137264,6 +139025,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.iCondIndep",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iCondIndepFun",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iCondIndepFun_iff_condExp_inter_preimage_eq_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iCondIndepSet",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iCondIndepSets.iCondIndep",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "thm:conditional-independence-pi-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.iCondIndep_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Conditional.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "def:conditional-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.iIndep",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -137420,6 +139259,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:bayes-risk-and-minimax-risk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.indep_iSup_of_disjoint",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Basic.lean",
@@ -137459,6 +139311,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.integrable_compProd_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.integrable_pow_abs_mul_exp_of_mem_interior_integrableExpSet",
   "source": "mathlib",
   "file": "Mathlib/Probability/Moments/IntegrableExpMul.lean",
@@ -137479,6 +139344,32 @@
   "line": 95,
   "labels": [
    "def:beta-pareto-cauchy-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/IntegralCompProd.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "thm:products-of-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.integral_condVar_add_variance_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/CondVar.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "thm:law-of-total-variance"
   ],
   "sha256": null,
   "group": 2,
@@ -137641,6 +139532,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.lintegral_iInf_posterior_le_bayesRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "thm:bayes-estimators-from-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Integration.lean",
@@ -137687,6 +139591,19 @@
   "line": 415,
   "labels": [
    "thm:chebyshev-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.measurableSet_kernel_integrable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/MeasurableIntegral.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "lem:integrals-against-a-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -137849,6 +139766,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.minimaxRisk",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:decision-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.minimaxRisk_le_minimaxRisk_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Decision/Risk/Basic.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "thm:risk-and-processing-of-data"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.moment",
   "source": "mathlib",
   "file": "Mathlib/Probability/Moments/Basic.lean",
@@ -137947,6 +139890,124 @@
   "line": 320,
   "labels": [
    "thm:variance-of-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:posterior-distribution",
+   "prop:existence-of-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_boolKernel_apply_false",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "ex:testing-two-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_boolKernel_apply_true",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 319,
+  "labels": [
+   "ex:testing-two-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "prop:rules-for-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:rules-for-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_eq_withDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "thm:bayes-formula-for-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.posterior_posterior",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:rules-for-posteriors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.rnDeriv_measure_compProd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Composition/RadonNikodym.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:comparison-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.rnDeriv_posterior",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Posterior.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "thm:bayes-formula-for-densities"
   ],
   "sha256": null,
   "group": 2,

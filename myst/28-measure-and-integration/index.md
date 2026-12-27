@@ -1,5 +1,5 @@
 ---
-description: "Measure and integration: sigma-algebras, measures and their extension from a semiring of sets, uniqueness, completion, Lebesgue measure on the line, contents, null sets, operations on measures, atoms, the Lebesgue integral, densities, product measures, Fubini's theorem, convergence in measure, uniform integrability, locally integrable functions, signed and complex measures, the Radon–Nikodym theorem, vector measures, regular measures, the Riesz–Markov–Kakutani theorem, Haar measure, Kolmogorov's extension theorem, and Hausdorff measures."
+description: "Measure and integration: sigma-algebras, measures and their extension from a semiring of sets, uniqueness, completion, Lebesgue measure on the line, contents, null sets, operations on measures, atoms, the Lebesgue integral, densities, product measures, Fubini's theorem, convergence in measure, uniform integrability, locally integrable functions, signed and complex measures, the Radon–Nikodym theorem, disintegration of measures, vector measures, regular measures, the Riesz–Markov–Kakutani theorem, Haar measure, Kolmogorov's extension theorem, and Hausdorff measures."
 ---
 
 (sec-about-measure-and-integration)=
@@ -40,8 +40,9 @@ balls](#sec-volumes-in-finite-dimensional-spaces); [covering theorems for famili
 balls](#sec-covering-theorems); the [differentiation of measures, with Lebesgue's density
 theorem](#sec-differentiation-of-measures); the [weak convergence of measures, with the portmanteau
 theorem](#sec-weak-convergence-of-measures); [tight sets of measures and Prokhorov's
-theorem](#sec-prokhorov-theorem); and the [measurable space of all measures on a space, with the Giry
-monad](#sec-giry-monad). *28Bxx Set functions, measures and integrals with values
+theorem](#sec-prokhorov-theorem); the [measurable space of all measures on a space, with the Giry
+monad](#sec-giry-monad); and the [disintegration of a measure on a product into measures on the
+sections](#sec-disintegration-of-measures). *28Bxx Set functions, measures and integrals with values
 in abstract spaces* treats the [operators on integrable functions that are defined by set
 functions](#sec-operators-on-integrable-functions); [measures with values in a Banach
 space](#sec-vector-measures); and the [integrals with respect to

@@ -381,6 +381,7 @@ stem	primary	secondary	note
 28-measure-and-integration/29-weak-convergence-of-measures	28A33	60B10 46E27	probability measures (60B10); measures as functionals on spaces of functions (46E27)
 28-measure-and-integration/30-tight-sets-of-measures	28A33	60B10 60B05 54E35	probability measures (60B10, 60B05); metrics on spaces of measures (54E35)
 28-measure-and-integration/31-spaces-of-measures-giry-monad	28A33	18C15 60A10	monads (18C15); probability measures (60A10)
+28-measure-and-integration/35-disintegration-of-measures	28A50	28A15 60A10	the Radon--Nikodym theorem for kernels (28A15); conditional distributions (60A10)
 28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 28-measure-and-integration/19-vector-measures	28B05	46G10 28A33	measures with values in Banach spaces (46G10)
 28-measure-and-integration/20-integrals-for-vector-measures	28B05	46G10 28A35	measures with values in Banach spaces (46G10); products of measures (28A35)
@@ -797,6 +798,10 @@ stem	primary	secondary	note
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
 60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
 60-probability/08-independent-variables-infinite-products	60A10	28A35 05C80	products of measures (28A35); random graphs (05C80)
+60-probability/12-transition-kernels	60A10	60J05 28A35	Markov chains (60J05); integration on products (28A35)
+60-probability/15-ionescu-tulcea-theorem	60A10	60J05 28A35	Markov chains (60J05); measures on infinite products (28A35)
+60-probability/13-regular-conditional-distributions	60A10	28A50	disintegration of measures (28A50)
+60-probability/14-conditional-independence	60A10	60J05	the past and the future of Markov chains (60J05)
 60-probability/04-convergence-in-distribution	60B10	60F05 60E10	weak limit theorems (60F05); characteristic functions (60E10)
 60-probability/09-gaussian-measures	60B11	60E05 28C20	normal distributions (60E05); measures on Banach spaces (28C20)
 60-probability/05-variance-and-covariance	60E15	60A10 60E05	expectations and independent variables (60A10); distributions and densities (60E05)
@@ -805,5 +810,6 @@ stem	primary	secondary	note
 60-probability/06-moment-generating-functions	60E10	60E15 44A10	exponential inequalities (60E15); Laplace transforms of measures (44A10)
 60-probability/10-strong-law-of-large-numbers	60F15	60F25 11K16	convergence in mean (60F25); normal numbers (11K16)
 60-probability/11-central-limit-theorem	60F05	60E10 60B12	characteristic functions (60E10); limit theorems for random vectors (60B12)
+62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
