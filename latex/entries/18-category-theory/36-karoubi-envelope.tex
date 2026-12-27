@@ -76,7 +76,7 @@ For the third part, $ri=1$, $sj=1$, and $ir+js=e+(1-e)=1$. Moreover $rj=(ri)(rj)
 
 \begin{definition}[Karoubi envelope]\label{def:karoubi-envelope}
 \uses{def:split-idempotent, def:functor}
-\source{\cite[Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}; \cite[Section~1.2, p.~177]{Karoubi1968}, for additive categories}
+\source{\cite[Exercise~2-B, p.~61]{Freyd1964}; \cite[Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}; \cite[Section~1.2, p.~177]{Karoubi1968}, for additive categories}
 Let $\mathcal C$ be a category. The \emph{Karoubi envelope} $\mathrm{Kar}(\mathcal C)$ is the following category. Its objects are the pairs $(X,e)$ of an object $X$ of $\mathcal C$ and an idempotent $e$ of $X$. A morphism from $(X,e)$ to $(X',e')$ is a
 morphism $f\colon X\to X'$ of $\mathcal C$ with $e'fe=f$. Composition is that of $\mathcal C$, and the identity of $(X,e)$ is $e$. The functor $J\colon\mathcal C\to\mathrm{Kar}(\mathcal C)$ sends $X$ to $(X,1_X)$ and a morphism $f$ to $f$.
 \end{definition}
@@ -86,7 +86,7 @@ The condition $e'fe=f$ is equivalent to $e'f=f=fe$. If also $e''ge'=g$, then $e'
 
 \begin{theorem}[Properties of the Karoubi envelope]\label{thm:karoubi-envelope}
 \uses{def:karoubi-envelope, def:split-idempotent, def:full-faithful, def:equivalence-of-categories}
-\origin{\cite[Lemme~1.2.2]{Karoubi1968}, for additive categories; \cite[Proposition~6.5.9]{Borceux1994Vol1}}
+\origin{\cite[Exercise~2-B, p.~61]{Freyd1964}, for the third part; \cite[Lemme~1.2.2]{Karoubi1968}, for additive categories; \cite[Proposition~6.5.9]{Borceux1994Vol1}}
 Let $\mathcal C$ be a category.
 \begin{enumerate}
 \item The functor $J\colon\mathcal C\to\mathrm{Kar}(\mathcal C)$ is fully faithful.
@@ -113,7 +113,7 @@ $ir=e$. So $e$ splits.
 
 \begin{theorem}[Universal property of the Karoubi envelope]\label{thm:karoubi-universal}
 \uses{def:karoubi-envelope, def:split-idempotent, def:functor-category, def:equivalence-of-categories}
-\origin{\cite[Expos\'e~I, Exercice~8.7.8, and Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}; \cite[Proposition~6.5.9]{Borceux1994Vol1}}
+\origin{\cite[Exercise~2-B, p.~61]{Freyd1964}, for the extension of functors; \cite[Expos\'e~I, Exercice~8.7.8, and Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}; \cite[Proposition~6.5.9]{Borceux1994Vol1}}
 Let $\mathcal C$ be a category and let $\mathcal D$ be an idempotent complete category. Composition with $J$ is an equivalence from the category of functors $\mathrm{Kar}(\mathcal C)\to\mathcal D$ to the category of functors $\mathcal C\to\mathcal D$. Explicitly:
 \begin{enumerate}
 \item for every functor $F\colon\mathcal C\to\mathcal D$ there is a functor $\widehat F\colon\mathrm{Kar}(\mathcal C)\to\mathcal D$ with $\widehat FJ=F$;
@@ -129,7 +129,10 @@ $i_{P'}fr_P=e'fe=Jf$.
 For the second part, let $\tau\colon G\to H$ be natural with $\tau_{JX}=\alpha_X$. Then $\tau_P=H(r_Pi_P)\tau_P=H(r_P)\,\alpha_X\,G(i_P)$, so $\tau$ is unique. Conversely, define $\tau_P$ by this formula. For $P=JX$ it gives $\alpha_X$. For a morphism
 $f\colon P\to P'$ as above, $i_{P'}f=i_{P'}fr_Pi_P=J(f)i_P$ and $fr_P=r_{P'}i_{P'}fr_P=r_{P'}J(f)$. Therefore
 \[
-\tau_{P'}G(f)=H(r_{P'})\alpha_{X'}G(i_{P'}f)=H(r_{P'})\alpha_{X'}GJ(f)G(i_P)=H(r_{P'})HJ(f)\alpha_XG(i_P)=H(fr_P)\alpha_XG(i_P)=H(f)\tau_P ,
+\begin{aligned}
+\tau_{P'}G(f)&=H(r_{P'})\alpha_{X'}G(i_{P'}f)=H(r_{P'})\alpha_{X'}GJ(f)G(i_P)\\
+&=H(r_{P'})HJ(f)\alpha_XG(i_P)=H(fr_P)\alpha_XG(i_P)=H(f)\tau_P ,
+\end{aligned}
 \]
 and $\tau$ is natural.
 
@@ -216,11 +219,11 @@ The idempotents $Je$ and $J(1-e)=1-Je$ of $JX$ have splittings with the objects 
 
 \history
 
-Karoubi called an additive category pseudo-abelian if every idempotent has a kernel, and constructed the pseudo-abelian category associated with an additive category in his work on $K$-theory \cite[D\'efinition~1.2.1 and Lemme~1.2.2]{Karoubi1968}. His
-morphisms are equivalence classes of morphisms that commute with the idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with Definition~\ref{def:karoubi-envelope}. The seminar SGA~4 introduced the name
-Karoubi envelope, constructed the envelope of an arbitrary category by the morphisms with $e'fe=f$, and gave its universal property \cite[Expos\'e~I, Exercice~8.7.8, and Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}. Mitchell credits the
-idempotent completion to Freyd \cite[Section~1]{Mitchell1972}. B\"uhler works out the additive case and extends it to exact categories \cite[Section~6]{Buhler2010}, and Kashiwara and Schapira treat the decomposition given by an idempotent in an exercise
-\cite[Exercise~8.5]{KashiwaraSchapira2006}.
+Freyd constructed the category of the pairs $(X,e)$ for an arbitrary category, and extended functors to it, in an exercise of a book of 1964 \cite[Exercise~2-B, p.~61]{Freyd1964}. Karoubi called an additive category pseudo-abelian if every idempotent has a
+kernel, and constructed the pseudo-abelian category associated with an additive category for the study of $K$-theory \cite[D\'efinition~1.2.1 and Lemme~1.2.2]{Karoubi1968}. The morphisms there are equivalence classes of morphisms that commute with the
+idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with Definition~\ref{def:karoubi-envelope}. The seminar SGA~4 uses the name Karoubi envelope, and states the universal property as an equivalence of categories of
+functors \cite[Expos\'e~I, Exercice~8.7.8, and Expos\'e~IV, Exercice~7.5]{ArtinGrothendieckVerdier1972}. B\"uhler works out the additive case and extends it to exact categories \cite[Section~6]{Buhler2010}, and Kashiwara and Schapira treat the
+decomposition given by an idempotent in an exercise \cite[Exercise~8.5]{KashiwaraSchapira2006}.
 
 Borceux proves the characterisation of split idempotents, and constructs the envelope of a small category as a full subcategory of the category of presheaves \cite[Section~6.5]{Borceux1994Vol1}. There an idempotent complete category is called Cauchy complete.
 

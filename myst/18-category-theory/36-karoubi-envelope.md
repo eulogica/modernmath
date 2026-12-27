@@ -122,7 +122,10 @@ For the second part, let $\tau\colon G\to H$ be natural with $\tau_{JX}=\alpha_X
 $f\colon P\to P'$ as above, $i_{P'}f=i_{P'}fr_Pi_P=J(f)i_P$ and $fr_P=r_{P'}i_{P'}fr_P=r_{P'}J(f)$. Therefore
 
 $$
-\tau_{P'}G(f)=H(r_{P'})\alpha_{X'}G(i_{P'}f)=H(r_{P'})\alpha_{X'}GJ(f)G(i_P)=H(r_{P'})HJ(f)\alpha_XG(i_P)=H(fr_P)\alpha_XG(i_P)=H(f)\tau_P ,
+\begin{aligned}
+\tau_{P'}G(f)&=H(r_{P'})\alpha_{X'}G(i_{P'}f)=H(r_{P'})\alpha_{X'}GJ(f)G(i_P)\\
+&=H(r_{P'})HJ(f)\alpha_XG(i_P)=H(fr_P)\alpha_XG(i_P)=H(f)\tau_P ,
+\end{aligned}
 $$
 
 and $\tau$ is natural.
@@ -206,11 +209,11 @@ The idempotents $Je$ and $J(1-e)=1-Je$ of $JX$ have splittings with the objects 
 
 % history
 
-Karoubi called an additive category pseudo-abelian if every idempotent has a kernel, and constructed the pseudo-abelian category associated with an additive category in his work on $K$-theory (Définition 1.2.1 and Lemme 1.2.2 of {cite}`Karoubi1968`). His
-morphisms are equivalence classes of morphisms that commute with the idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with {prf:ref}`def-karoubi-envelope`. The seminar SGA 4 introduced the name
-Karoubi envelope, constructed the envelope of an arbitrary category by the morphisms with $e'fe=f$, and gave its universal property (Exposé I, Exercice 8.7.8, and Exposé IV, Exercice 7.5 of {cite}`ArtinGrothendieckVerdier1972`). Mitchell credits the
-idempotent completion to Freyd (Section 1 of {cite}`Mitchell1972`). Bühler works out the additive case and extends it to exact categories (Section 6 of {cite}`Buhler2010`), and Kashiwara and Schapira treat the decomposition given by an idempotent in an exercise
-(Exercise 8.5 of {cite}`KashiwaraSchapira2006`).
+Freyd constructed the category of the pairs $(X,e)$ for an arbitrary category, and extended functors to it, in an exercise of a book of 1964 (Exercise 2-B, p. 61 of {cite}`Freyd1964`). Karoubi called an additive category pseudo-abelian if every idempotent has a
+kernel, and constructed the pseudo-abelian category associated with an additive category for the study of $K$-theory (Définition 1.2.1 and Lemme 1.2.2 of {cite}`Karoubi1968`). The morphisms there are equivalence classes of morphisms that commute with the
+idempotents. Each class contains exactly one morphism $f$ with $e'fe=f$, so the construction agrees with {prf:ref}`def-karoubi-envelope`. The seminar SGA 4 uses the name Karoubi envelope, and states the universal property as an equivalence of categories of
+functors (Exposé I, Exercice 8.7.8, and Exposé IV, Exercice 7.5 of {cite}`ArtinGrothendieckVerdier1972`). Bühler works out the additive case and extends it to exact categories (Section 6 of {cite}`Buhler2010`), and Kashiwara and Schapira treat the
+decomposition given by an idempotent in an exercise (Exercise 8.5 of {cite}`KashiwaraSchapira2006`).
 
 Borceux proves the characterisation of split idempotents, and constructs the envelope of a small category as a full subcategory of the category of presheaves (Section 6.5 of {cite}`Borceux1994Vol1`). There an idempotent complete category is called Cauchy complete.
 
