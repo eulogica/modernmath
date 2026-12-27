@@ -1,0 +1,105 @@
+# The reading guides of the area 40-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+40-XX:
+  title: Sequences, series, summability
+  topics: summable families and series
+  description: >-
+    Sequences and series in ModernMath: summable families in topological monoids, geometric
+    series, and the p-series.
+  about:
+    - >-
+      A series is a limit of its partial sums. More generally, a
+      [summable family](40-sequences-series-summability/01-summable-families) of elements of a
+      commutative monoid with a topology has a sum that does not depend on any order of the
+      indices. The [geometric series](40-sequences-series-summability/02-geometric-series) and
+      the [\(p\)-series](40-sequences-series-summability/03-p-series) are the examples with
+      which others are compared.
+40Axx:
+  title: Convergence and divergence of infinite limiting processes
+  topics: summable families, geometric series, and the p-series
+  description: >-
+    Convergence of series: summable families in commutative topological monoids, geometric
+    series, and the p-series with its critical exponent.
+  about:
+    - >-
+      A family of elements of a commutative monoid with a topology is
+      [summable](40-sequences-series-summability/01-summable-families) if its finite partial
+      sums converge when the finite sets of indices grow. In a
+      [geometric series](40-sequences-series-summability/02-geometric-series) each term is a
+      fixed multiple of the one before it, and the
+      [\(p\)-series](40-sequences-series-summability/03-p-series) \(\sum n^{-p}\) converges if
+      and only if \(p>1\).
+    - >-
+      This sub-area is also for the convergence of integrals, continued fractions, infinite
+      products, and series of functions, and for ideal and statistical convergence.
+40Bxx:
+  title: Multiple sequences and series
+  topics: MSC2020 subjects
+  description: >-
+    Multiple sequences and series: the sub-area 40Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for multiple sequences and series.
+40Cxx:
+  title: General summability methods
+  topics: MSC2020 subjects
+  description: >-
+    General methods of summability: matrix, integral, and function-theoretic methods: the
+    sub-area 40Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general methods of summability: matrix, integral, and
+      function-theoretic methods.
+40Dxx:
+  title: Direct theorems on summability
+  topics: MSC2020 subjects
+  description: >-
+    Direct theorems on summability: the sub-area 40Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for direct theorems on summability: summability fields, Tauberian
+      constants, convergence factors, and the comparison of methods.
+40Exx:
+  title: Inversion theorems
+  topics: MSC2020 subjects
+  description: >-
+    Inversion theorems for summability: Tauberian theorems, growth estimates, and lacunary
+    series: the sub-area 40Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for inversion theorems for summability: Tauberian theorems, growth
+      estimates, and lacunary series.
+40Fxx:
+  title: Absolute and strong summability
+  topics: MSC2020 subjects
+  description: >-
+    Absolute and strong summability: the sub-area 40Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for absolute and strong summability.
+40Gxx:
+  title: Special methods of summability
+  topics: MSC2020 subjects
+  description: >-
+    Special methods of summability: the sub-area 40Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for special methods of summability: the Cesàro method, the Nörlund
+      method, the Hausdorff method, the Abel method, the Borel method, and statistical
+      convergence.
+40Hxx:
+  title: Functional analytic methods in summability
+  topics: MSC2020 subjects
+  description: >-
+    Functional analytic methods in summability: the sub-area 40Hxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for functional analytic methods in summability.
+40Jxx:
+  title: Summability in abstract structures
+  topics: MSC2020 subjects
+  description: >-
+    Summability in abstract structures: the sub-area 40Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for summability in abstract structures.

@@ -184,8 +184,9 @@ then $P$ is empty. If $A$ is finite, then $P$ is finite.
 The entries of a transition matrix only say whether a letter may follow another one. A nonzero square matrix $(t_{ab})$ of finite size whose
 entries are arbitrary nonnegative integers describes a subshift of finite type as well. It belongs to a digraph with $t_{ab}$ arrows from
 $a$ to $b$, and its alphabet is the set of these arrows. The subshift consists of the two-sided sequences of arrows in which every arrow
-begins where the arrow before it ends. If all entries are $0$ or $1$, then the arrows are the admissible words of length two, and an element
-$x$ of $X_T$ corresponds to the sequence of the words $x_nx_{n+1}$.
+begins where the arrow before it ends. It is the edge shift of the matrix in {prf:ref}`def-strong-shift-equivalence`. If all entries are $0$
+or $1$, then the arrows are the admissible words of length two, and an element $x$ of $X_T$ corresponds to the sequence of the words
+$x_nx_{n+1}$.
 
 (sec-admissible-words)=
 ## Admissible words

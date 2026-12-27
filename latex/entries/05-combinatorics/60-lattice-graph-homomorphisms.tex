@@ -1,0 +1,169 @@
+\section{Continuous graph homomorphisms of lattice actions}\label{sec:lattice-graph-homomorphisms}
+
+Every orbit of a free lattice action has a two-colouring by parity.
+Choosing a continuous colouring on all orbits at once is a different
+problem. A closed walk in the target can supply enough flexibility for
+a continuous homomorphism in every dimension
+(Theorem~\ref{thm:lattice-odd-torsion}). Other targets distinguish
+successive dimensions (Theorem~\ref{thm:lattice-target-decrease}).
+
+\begin{definition}[Finite targets]\label{def:lattice-target}
+\uses{def:graph-homomorphism, def:polish-space, def:zero-dimensional-space, def:oriented-free-shift}
+\source{\cite[Actions, lines 40--58 and 140--149]{WangGraphHomomorphism2026}}
+For $d\ge1$ let $T$ be a continuous action of the discrete group
+$\mathbb Z^d$ on a zero-dimensional Polish space $X$, free in the sense
+that $T_gx=x$ implies $g=0$. Join each $x$ to $T_{e_i}x$ by an undirected
+edge for each coordinate vector $e_i$. A finite simple graph $H$, given
+the discrete topology, is a \emph{target} for the action if this graph
+on $X$ admits a continuous homomorphism to $H$. Write $\mathcal H_d$
+for the targets for the free binary shift $X_d$ of
+Definition~\ref{def:oriented-free-shift}.
+\end{definition}
+
+\begin{definition}[Reduction of walks]\label{def:lattice-reduced-walks}
+\uses{def:graph-walk}
+\source{\cite[ReducedWalks, lines 24--39 and 188--195]{WangGraphHomomorphism2026}}
+Allow insertion or deletion of a step followed by its reverse, or of any
+closed walk of length four, at any position in a walk. A closed walk is
+\emph{null} if it can be transformed into the empty walk at its base by
+these moves. It has \emph{finite order} if the concatenation of some
+positive number of copies is null.
+\end{definition}
+
+\begin{proposition}[Parity and transport]\label{prop:lattice-walk-transport}
+\uses{def:lattice-reduced-walks, def:graph-homomorphism}
+\source{\cite[ReducedWalks, lines 165--207]{WangGraphHomomorphism2026}}
+If a power of an odd closed walk is null, its exponent is even.
+The existence of an odd closed walk of finite order passes along graph
+homomorphisms.
+\end{proposition}
+
+\begin{proof}
+\uses{def:lattice-reduced-walks}
+Each move changes the length by an even number. A homomorphism preserves
+the length and sends a backtrack to a backtrack and a closed four-step
+walk to another such walk, even if it identifies opposite corners.
+Applying it to every stage of a reduction of a power proves the second claim.
+\end{proof}
+
+\begin{theorem}[Odd torsion gives a continuous homomorphism]\label{thm:lattice-odd-torsion}
+\uses{def:lattice-target, def:lattice-reduced-walks}
+\origin{\cite[Theorem~1.4 and Proposition~7.1]{WangAbelian2026}}
+\source{\cite[PositiveTheorems, lines 55--68]{WangGraphHomomorphism2026}}
+If a finite simple graph contains an odd closed walk of finite order,
+it is a target for every action in Definition~\ref{def:lattice-target},
+in every positive dimension. In particular it suffices that the square
+of an odd closed walk be null.
+\end{theorem}
+
+We use this theorem without proof. The construction replaces the two
+parities by a pair of probability distributions whose supports are fully
+adjacent across the pair. Continuous maps with finite range approximately
+interchange the distributions on each step. For sufficiently small error
+a most probable vertex for the first distribution at the next point still
+belongs to the second support at the initial point. A fixed rule for ties
+therefore gives a continuous homomorphism.
+
+\begin{corollary}[Four colours]\label{cor:lattice-four-colours}
+\uses{def:lattice-target, def:graph-colouring}
+Every action in Definition~\ref{def:lattice-target} has a continuous proper
+four-colouring.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:lattice-odd-torsion, def:lattice-reduced-walks}
+In the complete graph on $0,1,2,3$ one may replace a two-step path by any
+other with the same ends. Insert the new path followed by the reverse of
+the old one and cancel the two backtracks. The square of the triangle
+$0120$ thus reduces as follows, with digits denoting successive vertices.
+\[
+ 0120120\ \longrightarrow\ 0130120\ \longrightarrow\
+ 0132120\ \longrightarrow\ 01320\ \longrightarrow\ 0.
+\]
+The final move deletes a closed four-step walk.
+Apply Theorem~\ref{thm:lattice-odd-torsion}.
+\end{proof}
+
+\begin{definition}[Marker graph]\label{def:lattice-marker-graph}
+\uses{def:lattice-target}
+\source{\cite[MarkerWindows, lines 21--40, 117--120, and 286--293]{WangGraphHomomorphism2026}}
+For integers $d\ge1$ and $L\ge4$ let $B_r=[-r,r]^d\cap\mathbb Z^d$.
+The vertices of $M_{d,L}$ are the subsets $D\subseteq B_{2L}$ whose
+distinct points are more than $L$ apart in the maximum norm and with
+$B_L\subseteq D+B_L$. Join $D,E$ if for some signed coordinate vector $g$,
+\[
+ z\in D\ \Longleftrightarrow\ z-g\in E
+ \qquad(z,z-g\in B_{2L}).
+\]
+This is symmetric by reversing $g$. A loop would duplicate a point of
+$D\cap B_L$ at distance one.
+\end{definition}
+
+\begin{proposition}[Continuous marker patterns]\label{prop:lattice-clopen-patterns}
+\uses{def:lattice-marker-graph, def:lattice-target}
+\source{\cite[MarkerExistence, lines 156--222]{WangGraphHomomorphism2026}}
+The graph $M_{d,L}$ is a target for every action in
+Definition~\ref{def:lattice-target} of dimension $d$.
+\end{proposition}
+
+\begin{proof}
+\uses{def:zero-dimensional-space, def:polish-space}
+Cover $X$ by clopen sets disjoint from each of their translates by
+$g\in B_L\setminus\{0\}$. Such neighbourhoods exist by freeness, continuity,
+and finiteness of this list. Take a countable subcover by second countability.
+Process the sets in sequence, retaining in each precisely the points outside
+all $B_L$-translates of earlier retained sets. Each retained piece is clopen.
+Their union $A$ is open. Its complement is the union of the nonzero
+$B_L$-translates of $A$ by separation and the rule for discarding points,
+so $A$ is clopen.
+
+Send $x$ to $\{z\in B_{2L}:T_zx\in A\}$. This is continuous by the finite
+number of clopen tests. Separation follows from the construction, and
+each $T_ux$ for $u\in B_L$ is within $L$ steps in maximum norm of a marker,
+which therefore lies in the larger window. Translating $x$ by a generator
+gives exactly the overlap required for adjacency.
+\end{proof}
+
+\begin{theorem}[Strict decrease of target classes]\label{thm:lattice-target-decrease}
+\uses{def:lattice-marker-graph, def:lattice-target}
+\origin{\cite[Proposition~7.7]{WangAbelian2026}}
+\source{\cite[Proposition77, lines 50--84]{WangGraphHomomorphism2026}}
+For $d\ge1$ we have $\mathcal H_{d+1}\subsetneq\mathcal H_d$.
+For every $L\ge4$, $M_{d,L}$ belongs to the difference.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:free-shift-embedding, prop:lattice-clopen-patterns, def:oriented-free-shift}
+\source{\cite[Proposition77, lines 50--78, for nonmembership]{WangGraphHomomorphism2026}}
+Composition with the injection in Lemma~\ref{lem:free-shift-embedding}
+gives inclusion after forgetting the directions. The free shift is a
+countable intersection of open subsets of a countable product of finite
+discrete spaces, hence zero-dimensional and Polish.
+Proposition~\ref{prop:lattice-clopen-patterns} gives membership in $\mathcal H_d$.
+We use without proof the obstruction in dimension $d+1$. It transfers a
+putative homomorphism to finite graphs built from tiles, where the directions
+forced by overlapping windows exclude it. This supplies strictness.
+\end{proof}
+
+\history
+Ruijun Wang states the positive criterion and the marker obstruction in
+\cite[Theorem~1.4 and Propositions~7.1 and~7.7]{WangAbelian2026}.
+LogicArtificialis prepared this exposition from the unreviewed Lean
+development \cite[PositiveTheorems and Proposition77]{WangGraphHomomorphism2026}.
+
+% formalisation-note
+
+Wang's \href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/ReducedWalks.lean#L26-L39}{reduction rules},
+\href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/PositiveTheorems.lean#L55-L68}{two positive results},
+\href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/MarkerExistence.lean#L193}{marker construction}, and
+\href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/DimensionEmbedding.lean#L106}{inclusion}
+distinguish general actions from the free shift.
+
+The \href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/docs/reference-axioms.md#L10-L22}{dependency report} records
+no additional reference axioms for the two positive results. The
+\href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/Proposition77.lean#L50-L84}{obstruction and strict decrease}
+depend on three external assumptions, one
+\href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/References.lean#L23}{universality theorem}
+and two \href{https://github.com/RayjunWang/GraphHomomorphism/blob/2d37d88a6c75d310c9488aaa9fd2e42c3c014e50/AbelianTargets/FiniteSourceReferences.lean#L33-L47}{finite source results}.
+For background see \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Combinatorics/SimpleGraph/Maps.lean#L397}{Mathlib homomorphisms}
+and \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Combinatorics/SimpleGraph/Walk/Maps.lean#L26-L29}{mapping a walk extended by an edge in Tau Ceti}.

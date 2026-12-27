@@ -1,0 +1,34 @@
+# The reading guides of the area 78-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+78-XX:
+  title: Optics, electromagnetic theory
+  topics: optics, electrostatics, waves, and scattering
+  description: >-
+    Optics and electromagnetic theory: geometric and physical optics, electrostatics, waves,
+    and scattering: the area 78-XX of MSC2020.
+  about:
+    - >-
+      This area is for light and for electric and magnetic fields: geometric and physical
+      optics, electrostatics and magnetostatics, waves and their scattering, antennas and
+      waveguides, lasers, and the numerical and analytic methods for these problems.
+78Axx:
+  title: General topics in optics and electromagnetic theory
+  topics: MSC2020 subjects
+  description: >-
+    General topics in optics and electromagnetic theory: the sub-area 78Axx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for optics and electromagnetic theory in general: geometric and
+      physical optics, electrostatics, charged particles, waves, diffraction and scattering,
+      inverse problems, antennas, and lasers.
+78Mxx:
+  title: Basic methods for problems in optics and electromagnetic theory
+  topics: MSC2020 subjects
+  description: >-
+    Basic methods for problems in optics and electromagnetic theory: the sub-area 78Mxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for methods in optics and electromagnetic theory: moments, finite
+      elements, volumes, and differences, boundary elements, spectral, variational, and Monte
+      Carlo methods, asymptotic analysis, and homogenization.
