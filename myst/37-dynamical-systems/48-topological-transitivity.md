@@ -496,9 +496,12 @@ point without preimages (Proposition 9.1(a) of {cite}`AkinCarlson2012`). We cite
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. The definition of topologically transitive actions of monoids is in
 `Mathlib/Dynamics/Transitive.lean` (by Daniel Figueroa). A map is topologically transitive in the sense of this page if the action of the
-monoid `IterateMulAct f` of its iterates is. The other files are by the Tau Ceti contributors. In the folder `TauCeti/Dynamics` the file
-`Transitive.lean` contains the theorem on points with dense orbits, the statement on dense orbits of groups, and the statements on
-homeomorphisms. The finite sets of transition times are in `Transitions.lean` and `Flow/Transitions.lean`, and transitive and forward
-transitive flows are in `Flow/Transitive.lean`. Some of the examples are in `TopologicalMixing.lean` and in the folder
-`TauCeti/Examples/Dynamics/Flow`. {prf:ref}`prop-isolated-points-of-transitive-maps`, {prf:ref}`prop-late-visits-of-maps`,
-{prf:ref}`thm-dense-forward-orbits-of-maps`, and {prf:ref}`prop-minimal-maps-of-compact-spaces` have no links.
+monoid `IterateMulAct f` of its iterates is. The other files are in Tau Ceti and, with one exception, by the Tau Ceti contributors. In the
+folder `TauCeti/Dynamics` the file `Transitive.lean` contains the theorem on points with dense orbits, the statement on dense orbits of
+groups, and the statements on homeomorphisms. The finite sets of transition times are in `Transitions.lean` and `Flow/Transitions.lean`, and
+transitive and forward transitive flows are in `Flow/Transitive.lean`. Some of the examples are in `TopologicalMixing.lean` (by Claude) and
+in the folder `TauCeti/Examples/Dynamics/Flow`. Of {prf:ref}`thm-dense-forward-orbits-of-maps` and
+{prf:ref}`thm-dense-forward-orbits-of-flows` only parts are there: transitivity in forward time gives a comeagre set of points with a dense
+forward orbit, and a homeomorphism is topologically transitive if some orbit visits every nonempty open set at arbitrarily late times.
+{prf:ref}`prop-isolated-points-of-transitive-maps`, {prf:ref}`prop-late-visits-of-maps`, and {prf:ref}`prop-minimal-maps-of-compact-spaces`
+have no links.
