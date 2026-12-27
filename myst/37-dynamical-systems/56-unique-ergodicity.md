@@ -1,0 +1,464 @@
+(sec-unique-ergodicity)=
+# Unique ergodicity
+
+A map is uniquely ergodic if it has exactly one invariant probability measure. For such a continuous map of a compact metrizable space the
+averages of every continuous function along the orbits converge uniformly to the integral of the function. For example, the rotation of the
+circle by an irrational multiple $\alpha$ of the full turn is uniquely ergodic, and its invariant measure is the normalised arc length. It
+follows that the fractional parts of the numbers $0,\alpha,2\alpha,3\alpha,\dots$ are uniformly distributed: the share of the first $n$ of
+them that lie in a given interval of $[0,1)$ converges to the length of the interval as $n\to\infty$.
+
+This page contains, as its main results, the theorem that the averages of a continuous function converge uniformly to a constant if and only
+if all invariant measures give it the same integral ({prf:ref}`thm-averages-with-a-constant-limit`); the characterisation of unique
+ergodicity by uniform convergence ({prf:ref}`thm-unique-ergodicity-and-uniform-convergence`); the theorem that a uniquely ergodic map is
+minimal on the support of its measure ({prf:ref}`thm-minimality-of-uniquely-ergodic-maps`); the unique ergodicity of the rotations of
+compact groups by elements with dense powers ({prf:ref}`thm-rotations-with-dense-powers`), with the equidistribution theorem for irrational
+rotations ({prf:ref}`thm-equidistribution-of-multiples` and {prf:ref}`cor-equidistribution-in-arcs`); and Furstenberg's theorem on group
+extensions ({prf:ref}`thm-furstenberg-group-extensions`), with the equidistribution of the numbers $k^2\alpha+k\beta+\gamma$ for irrational
+$\alpha$ ({prf:ref}`thm-equidistribution-of-squares`).
+
+It also contains the definition of uniquely and strictly ergodic maps ({prf:ref}`def-uniquely-ergodic-map`); the ergodicity of the unique
+invariant measure ({prf:ref}`prop-unique-invariant-measure-is-ergodic`); a characterisation by generic points
+({prf:ref}`cor-unique-ergodicity-and-generic-points`); the visits of the orbits to open sets, closed sets, and sets with a null frontier
+({prf:ref}`prop-visits-of-uniquely-ergodic-maps`); and examples of maps that are uniquely ergodic and not minimal, or not uniquely ergodic
+({prf:ref}`ex-uniquely-ergodic-maps`).
+
+**Conventions.** The conventions are those of [](#sec-invariant-measures-of-continuous-maps) and
+[](#sec-ergodic-measures-ergodic-decomposition). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $\mathcal{P}(X)$ is the set of the probability
+measures on $X$, $\mathcal{P}_T(X)$ is the set of the invariant ones for a measurable map $T$, and $\mathcal{P}^{\mathrm{r}}_T(X)$ is the
+set of the regular invariant ones for a continuous map $T$ of a compact Hausdorff space. The Birkhoff averages of a function $f$ are written
+$A_nf$, and $A_n1_A(x)=\frac1n\big|\{k\in\mathbb{N}:k<n,\ T^k(x)\in A\}\big|$ is the share of the first $n$ points of the orbit of $x$ that
+lie in $A$. The frontier of a set $A$ is $\partial A$. The notation for the circle is that of [](#sec-circle-group):
+$\pi_p\colon\mathbb{R}\to\mathbb{T}_p$ is the projection onto $\mathbb{T}_p=\mathbb{R}/p\mathbb{Z}$, and $\pi\colon\mathbb{R}\to\mathbb{T}$
+is the one for $p=1$.
+
+(sec-ue-uniform-convergence)=
+## Uniform convergence of averages
+
+:::{prf:definition} Uniquely ergodic and strictly ergodic maps
+:label: def-uniquely-ergodic-map
+
+1. A measurable map $T\colon X\to X$ of a measurable space $X$ is *uniquely ergodic* if it has exactly one invariant probability measure,
+   that is, if the set $\mathcal{P}_T(X)$ has exactly one element.
+1. A continuous map $T\colon X\to X$ of a topological space is *minimal* if the set $\{T^n(x):n\in\mathbb{N}\}$ is dense in $X$ for every
+   $x\in X$, that is, if the action of the additive monoid $\mathbb{N}$ on $X$ by the maps $T^n$ is minimal ({prf:ref}`def-minimal-action`).
+1. A continuous map of a nonempty compact metrizable space into itself is *strictly ergodic* if it is uniquely ergodic and minimal.
+:::
+
+If $X$ is a compact Hausdorff space that is not metrizable, a continuous map $T$ is often called uniquely ergodic if it has exactly one
+regular invariant probability measure. The strictly ergodic maps are also described as the uniquely ergodic ones whose invariant measure is
+strictly positive; by {prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2) this is the same.
+
+:::{prf:proposition} The unique invariant measure is ergodic
+:label: prop-unique-invariant-measure-is-ergodic
+
+Let $T\colon X\to X$ be a uniquely ergodic map of a measurable space, and let $\mu$ be its invariant probability measure. Then $\mu$ is
+ergodic for $T$.
+:::
+
+:::{prf:proof}
+The measure $\mu$ is the only element of the convex set $\mathcal{P}_T(X)$, and so it is an extreme point of this set. The claim follows
+from {prf:ref}`thm-ergodic-measures-are-extreme-points`.
+:::
+
+If $X$ is a standard Borel space, then conversely a measurable map with exactly one ergodic probability measure is uniquely ergodic, because
+every invariant probability measure is a mixture of ergodic ones ({prf:ref}`thm-mixtures-of-ergodic-measures`).
+
+For a single continuous function the uniform convergence of the averages can be read off the invariant measures.
+
+:::{prf:theorem} Averages with a constant limit
+:label: thm-averages-with-a-constant-limit
+
+Let $X$ be a nonempty compact Hausdorff space, let $T\colon X\to X$ be continuous, let $f\colon X\to\mathbb{R}$ be a continuous function,
+and let $c\in\mathbb{R}$. The following are equivalent:
+
+- (a) $A_nf\to c$ uniformly on $X$ as $n\to\infty$;
+- (b) $\int f\,d\mu=c$ for every $\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$;
+- (c) $\int f\,d\mu=c$ for every $\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$ that is ergodic for $T$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-maximal-orbit-averages` for the functions $f$ and $-f$ the numbers $\max_xA_nf(x)$ converge to the maximum $M$ of
+$\int f\,d\mu$ for $\mu\in\mathcal{P}^{\mathrm{r}}_T(X)$, and the numbers $\min_xA_nf(x)$ converge to the minimum $m$ of these integrals.
+The condition (a) says that both sequences converge to $c$, that is, $M=m=c$, and this is (b). By {prf:ref}`cor-maximising-ergodic-measures`
+for $f$ and $-f$ there are ergodic measures in $\mathcal{P}^{\mathrm{r}}_T(X)$ for which the integral of $f$ is $M$ and $m$. So (c) implies
+$M=m=c$ as well. The condition (c) is a part of (b).
+:::
+
+:::{prf:theorem} Unique ergodicity and uniform convergence
+:label: thm-unique-ergodicity-and-uniform-convergence
+
+Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. Then $T$ is uniquely ergodic if and only if for
+every continuous function $f\colon X\to\mathbb{R}$ the averages $A_nf$ converge uniformly on $X$ to a constant as $n\to\infty$. If $T$ is
+uniquely ergodic and $\mu$ is its invariant probability measure, then this constant is $\int f\,d\mu$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-set-of-regular-invariant-measures` we have $\mathcal{P}^{\mathrm{r}}_T(X)=\mathcal{P}_T(X)\neq\varnothing$. If $T$ is
+uniquely ergodic, then the condition (b) of {prf:ref}`thm-averages-with-a-constant-limit` holds for every $f$ with $c=\int f\,d\mu$.
+Conversely let the averages of every continuous function converge uniformly to a constant, and let $\mu,\nu\in\mathcal{P}_T(X)$. By the same
+theorem $\int f\,d\mu=\int f\,d\nu$ for every continuous $f$, and so $\mu=\nu$
+({prf:ref}`thm-measures-determined-by-continuous-functions`(1)).
+:::
+
+The proof also shows that a continuous map of a nonempty compact Hausdorff space has exactly one regular invariant probability measure if
+and only if the averages of every continuous function converge uniformly to a constant. It is enough to have the convergence for the
+functions in a set whose linear span is dense in $C(X,\mathbb{R})$, since $|A_nf-A_ng|\leq\sup|f-g|$ for all $f$ and $g$.
+
+If the limits at the single points are constant, then the convergence is uniform.
+
+:::{prf:corollary} Unique ergodicity and generic points
+:label: cor-unique-ergodicity-and-generic-points
+
+Let $X$ be a nonempty compact metrizable space, and let $T\colon X\to X$ be continuous. The following are equivalent:
+
+- (a) $T$ is uniquely ergodic;
+- (b) there is a measure $\mu\in\mathcal{P}(X)$ such that every point of $X$ is generic for $\mu$;
+- (c) for every continuous function $f\colon X\to\mathbb{R}$ the averages $A_nf(x)$ converge at every point $x\in X$, and the limit does not
+  depend on $x$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-unique-ergodicity-and-uniform-convergence` (a) implies (c). Let (c) hold, and let $I(f)$ be the limit for $f$. Then $I$ is
+a positive linear functional on $C(X,\mathbb{R})$ with $I(1)=1$, and so there is a measure $\mu\in\mathcal{P}(X)$ with $I(f)=\int f\,d\mu$
+for every $f$ ({prf:ref}`thm-riesz-markov-kakutani`). This is (b). Let (b) hold, and let $\nu\in\mathcal{P}_T(X)$. For a continuous function
+$f$ we have $A_nf\to\int f\,d\mu$ at every point, and $|A_nf|\leq\sup|f|$. So
+
+$$
+\int f\,d\nu=\int A_nf\,d\nu\to\int\Big(\int f\,d\mu\Big)d\nu=\int f\,d\mu
+$$
+
+by {prf:ref}`prop-integrals-of-birkhoff-averages`(1) and dominated convergence. Hence $\nu=\mu$
+({prf:ref}`thm-measures-determined-by-continuous-functions`(1)). There is an invariant probability measure by
+{prf:ref}`thm-krylov-bogolyubov`, and so $T$ is uniquely ergodic.
+:::
+
+The convergence extends to indicator functions, as far as they can be approximated by continuous functions.
+
+:::{prf:proposition} Visits to a set
+:label: prop-visits-of-uniquely-ergodic-maps
+
+Let $T\colon X\to X$ be a continuous and uniquely ergodic map of a compact metrizable space, and let $\mu$ be its invariant probability
+measure.
+
+1. If $U\subseteq X$ is open, then $\liminf_{n\to\infty}\,\inf_{x\in X}A_n1_U(x)\geq\mu(U)$. If $F\subseteq X$ is closed, then
+   $\limsup_{n\to\infty}\,\sup_{x\in X}A_n1_F(x)\leq\mu(F)$.
+1. If $A\subseteq X$ is a Borel set with $\mu(\partial A)=0$, then
+
+   $$
+   \frac1n\big|\{k\in\mathbb{N}:k<n,\ T^k(x)\in A\}\big|\to\mu(A)\qquad\text{as }n\to\infty,
+   $$
+
+   uniformly for $x\in X$.
+:::
+
+:::{prf:proof}
+(1) Let $d$ be a metric that defines the topology of $X$. If $U\neq X$, let $g_m(x)=\min(1,m\,d(x,X\setminus U))$ for $m\geq1$, and let
+$g_m=1$ if $U=X$. These functions are continuous, and they increase to $1_U$. For every $m$ we have $A_n1_U\geq A_ng_m$, and the right side
+converges uniformly to $\int g_m\,d\mu$ by {prf:ref}`thm-unique-ergodicity-and-uniform-convergence`. So the lower limit is at least
+$\int g_m\,d\mu$, and these numbers converge to $\mu(U)$ as $m\to\infty$ ({prf:ref}`thm-integral-monotone-convergence`). The statement for a
+closed set $F$ follows from the one for $X\setminus F$, since $A_n1_F=1-A_n1_{X\setminus F}$.
+
+(2) Let $U$ be the interior and $F$ the closure of $A$. Then $\mu(U)=\mu(A)=\mu(F)$ and $A_n1_U\leq A_n1_A\leq A_n1_F$, and the claim
+follows from (1).
+:::
+
+The condition on the frontier cannot be omitted. The orbit of a point under an irrational rotation is a countable set and hence a null set,
+but its own points stay in it all the time ({prf:ref}`ex-pointwise-ergodic-theorem`(3)).
+
+(sec-ue-minimality)=
+## Unique ergodicity and minimality
+
+:::{prf:theorem} Minimality of uniquely ergodic maps
+:label: thm-minimality-of-uniquely-ergodic-maps
+
+Let $T\colon X\to X$ be a continuous and uniquely ergodic map of a compact metrizable space, let $\mu$ be its invariant probability measure,
+and let $S$ be the support of $\mu$.
+
+1. Every nonempty closed set $F\subseteq X$ with $T(F)\subseteq F$ contains $S$. We have $T(S)=S$, and the restriction of $T$ to $S$ is
+   strictly ergodic.
+1. The map $T$ is minimal, and hence strictly ergodic, if and only if $S=X$, that is, if and only if $\mu$ is strictly positive.
+:::
+
+:::{prf:proof}
+(1) The set $F$ is compact. By {prf:ref}`cor-invariant-measures-on-compact-invariant-sets` there is a measure in $\mathcal{P}_T(X)$ for
+which $F$ has measure one, and this measure is $\mu$. So $S\subseteq F$ by {prf:ref}`prop-support-of-invariant-measures`(1); the measure
+$\mu$ is regular, because $X$ is a compact metrizable space ({prf:ref}`thm-regularity-metrizable`(2)). By part (2) of the same proposition
+$T(S)=S$, and $S$ is a nonempty compact set. The restriction $T_S$ of $T$ to $S$ has an invariant probability measure
+({prf:ref}`thm-krylov-bogolyubov`). If $\nu$ is one, then its image under the inclusion $S\to X$ is in $\mathcal{P}_T(X)$
+({prf:ref}`prop-images-of-invariant-measures`), and so it is $\mu$. Hence $\nu(B)=\mu(B)$ for every Borel set $B\subseteq S$, and $T_S$ is
+uniquely ergodic. A nonempty closed subset of $S$ that $T$ maps into itself is equal to $S$ by the first claim. So $T_S$ is minimal by
+{prf:ref}`prop-minimal-action`(3).
+
+(2) If $S=X$, then $T$ is minimal by (1). If $T$ is minimal, then the nonempty closed set $S$, which $T$ maps into itself, is equal to $X$
+({prf:ref}`prop-minimal-action`(2)). A measure is strictly positive if and only if its support is the whole space
+({prf:ref}`prop-strictly-positive-measures`).
+:::
+
+So a uniquely ergodic continuous map of a compact metrizable space has exactly one minimal closed set, the support of its measure. If the
+map is strictly ergodic, then every orbit visits every nonempty open set $U$ with a positive frequency, by
+{prf:ref}`prop-visits-of-uniquely-ergodic-maps`(1), and the lower bound $\mu(U)$ for the lower limit of the frequencies is the same for all
+orbits.
+
+(sec-ue-rotations)=
+## Rotations of compact groups
+
+:::{prf:theorem} Rotations with dense powers
+:label: thm-rotations-with-dense-powers
+
+Let $G$ be a compact metrizable topological group, and let $a\in G$ be an element for which the set $\{a^m:m\in\mathbb{Z}\}$ is dense in
+$G$. The map $x\mapsto ax$ of $G$ is uniquely ergodic, and its invariant probability measure is the Haar measure $\lambda_G$ with
+$\lambda_G(G)=1$.
+:::
+
+:::{prf:proof}
+The measure $\lambda_G$ is invariant under all left translations. Let $\mu$ be a probability measure on $G$ that is invariant under the map
+$L(x)=ax$, and let $f\colon G\to\mathbb{R}$ be continuous. The function $F(g)=\int f(gx)\,d\mu(x)$ on $G$ is continuous: if $g_j\to g$, then
+$f(g_jx)\to f(gx)$ for every $x$, and $F(g_j)\to F(g)$ by dominated convergence. The maps $L^m(x)=a^mx$ with $m\in\mathbb{Z}$ preserve $\mu$
+({prf:ref}`prop-rules-for-measure-preserving-maps`(1) and (4)), and so $F(a^m)=\int f\,d\mu=F(e)$. So $F$ is constant on a dense set, and
+hence it is constant ({prf:ref}`prop-coincidence-set`(2)). This means that $\int f(gx)\,d\mu(x)=\int f\,d\mu$ for every $g\in G$ and every
+continuous function $f$. By {prf:ref}`thm-measures-determined-by-continuous-functions`(1) the measure $\mu$ is invariant under every left
+translation. It is regular ({prf:ref}`thm-regularity-metrizable`(2)) and $\mu(G)=1$, and so it is a left Haar measure and equal to
+$\lambda_G$ by {prf:ref}`prop-haar-measure-compact-abelian`(2).
+:::
+
+The map is even strictly ergodic, since $\lambda_G$ is strictly positive ({prf:ref}`prop-haar-measure-properties`(1) and
+{prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2)). Conversely, let the map $x\mapsto ax$ of a compact metrizable group $G$ be uniquely
+ergodic. Its invariant measure is $\lambda_G$, and so the map is minimal for the same reason. In particular $\{a^n:n\in\mathbb{N}\}$, the
+orbit of the neutral element, is dense in $G$, and $G$ is abelian.
+
+:::{prf:theorem} Equidistribution of multiples
+:label: thm-equidistribution-of-multiples
+
+Let $p>0$, let $u\in\mathbb{T}_p$ be an element of infinite order, and let $\lambda_p$ be the Haar measure on $\mathbb{T}_p$ with
+$\lambda_p(\mathbb{T}_p)=1$. The rotation $v\mapsto v+u$ of $\mathbb{T}_p$ is uniquely ergodic, and its invariant probability measure is
+$\lambda_p$. Moreover
+
+$$
+\frac1n\sum_{k=0}^{n-1}\delta_{ku}\to\lambda_p\qquad\text{weakly as }n\to\infty .
+$$
+:::
+
+:::{prf:proof}
+The group $\mathbb{T}_p$ is compact and metrizable ({prf:ref}`thm-circle-topology`(2) and {prf:ref}`prop-circle-metric`(1)), and the
+multiples of $u$ are dense in it ({prf:ref}`thm-circle-dense-subgroups`(2)). So the first claim is
+{prf:ref}`thm-rotations-with-dense-powers`. By {prf:ref}`thm-unique-ergodicity-and-uniform-convergence` every point is generic for
+$\lambda_p$, and the measures on the left side are the empirical measures of the orbit of $0$.
+:::
+
+In terms of real numbers and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the
+sequence begins.
+
+:::{prf:corollary} Equidistribution theorem
+:label: cor-equidistribution-in-arcs
+
+Let $\alpha$ be an irrational number, and let $J\subseteq[0,1)$ be an interval of length $\ell$. For $x\in\mathbb{R}$ and $k\in\mathbb{N}$
+let $x_k=x+k\alpha$. Then
+
+$$
+\frac1n\big|\{k\in\mathbb{N}:k<n,\ x_k-\lfloor x_k\rfloor\in J\}\big|\to\ell\qquad\text{as }n\to\infty,
+$$
+
+uniformly for $x\in\mathbb{R}$.
+:::
+
+:::{prf:proof}
+Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The element $\pi(\alpha)$ has infinite order
+({prf:ref}`prop-circle-torsion`(1)), and so the rotation $R(v)=v+\pi(\alpha)$ is uniquely ergodic with the invariant measure $\lambda$
+({prf:ref}`thm-equidistribution-of-multiples`). The set $A=\pi(J)$ has the measure $\ell$
+({prf:ref}`prop-integrals-of-periodic-functions`(3)), and its frontier consists of at most two points. A point is a null set of $\lambda$,
+because all points have the same measure and $\mathbb{T}$ is infinite. The number $x_k-\lfloor x_k\rfloor$ lies in $J$ if and only if
+$R^k(\pi(x))=\pi(x_k)$ lies in $A$. So the claim is {prf:ref}`prop-visits-of-uniquely-ergodic-maps`(2).
+:::
+
+(sec-ue-group-extensions)=
+## Group extensions
+
+Let $\varphi\colon Y\to G$ be a continuous map from a compact space to a compact group. If $S$ is a continuous map of $Y$ into itself, then
+$T(y,g)=(S(y),\varphi(y)g)$ defines a continuous map of $Y\times G$ into itself, which is called a *group extension* of $S$. Unique
+ergodicity passes from $S$ to $T$ if the natural invariant measure is ergodic.
+
+:::{prf:theorem} Furstenberg's theorem on group extensions
+:label: thm-furstenberg-group-extensions
+
+Let $S\colon Y\to Y$ be a continuous and uniquely ergodic map of a compact metrizable space, and let $\nu$ be its invariant probability
+measure. Let $G$ be a compact metrizable group with the Haar measure $\lambda_G$, $\lambda_G(G)=1$, let $\varphi\colon Y\to G$ be
+continuous, and let $T\colon Y\times G\to Y\times G$ be the map $T(y,g)=(S(y),\varphi(y)g)$.
+
+1. The measure $\nu\otimes\lambda_G$ is invariant under $T$.
+1. If $\nu\otimes\lambda_G$ is ergodic for $T$, then $T$ is uniquely ergodic.
+:::
+
+:::{prf:proof}
+Let $\kappa=\nu\otimes\lambda_G$. (1) For every $y$ the map $g\mapsto\varphi(y)g$ preserves $\lambda_G$, and $S$ preserves $\nu$. So $T$
+preserves $\kappa$ by {prf:ref}`prop-skew-products`.
+
+(2) Let $E$ be the set of the points of $Y\times G$ that are generic for $\kappa$ and $T$. It is a Borel set, because it consists of the
+points $z$ with $A_nf(z)\to\int f\,d\kappa$ for every $f$ in a countable dense subset of $C(Y\times G,\mathbb{R})$
+({prf:ref}`prop-separability-classical`(3)). By {prf:ref}`thm-generic-points-of-ergodic-measures` we have $\kappa(E)=1$.
+
+For $h\in G$ let $R_h(y,g)=(y,gh)$. This homeomorphism commutes with $T$, and it preserves $\kappa$, because $\lambda_G$ is also invariant
+under right translations ({prf:ref}`prop-haar-measure-compact-abelian`(1) and {prf:ref}`prop-rules-for-product-measures`(2)). If $z\in E$,
+then $A_n^{*}\delta_{R_h(z)}=(R_h)_{*}(A_n^{*}\delta_z)\to(R_h)_{*}\kappa=\kappa$ ({prf:ref}`prop-images-weak-topology`(1)), and so
+$R_h(z)\in E$. Hence $E=E_0\times G$ for a set $E_0\subseteq Y$. It is a Borel set, because it consists of the points $y$ with $(y,e)\in E$
+for the neutral element $e$, and $\nu(E_0)=\kappa(E)=1$.
+
+Let $\mu\in\mathcal{P}_T(Y\times G)$. The image of $\mu$ under the projection to $Y$ is invariant under $S$
+({prf:ref}`prop-images-of-invariant-measures`), and so it is $\nu$. Hence $\mu(E)=\nu(E_0)=1$. For a continuous function $f$ on $Y\times G$
+the averages $A_nf$ converge to $\int f\,d\kappa$ at every point of $E$, and so
+
+$$
+\int f\,d\mu=\int A_nf\,d\mu\to\int f\,d\kappa
+$$
+
+by dominated convergence. So $\mu=\kappa$ ({prf:ref}`thm-measures-determined-by-continuous-functions`(1)).
+:::
+
+Without the hypothesis of ergodicity the theorem fails ({prf:ref}`ex-uniquely-ergodic-maps`(4)). With a group extension of a rotation of the
+circle one obtains the equidistribution of the values of a quadratic polynomial.
+
+:::{prf:theorem} Equidistribution of quadratic polynomials
+:label: thm-equidistribution-of-squares
+
+Let $\alpha$ be an irrational number, and let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$.
+
+1. The map $T(u,v)=(u+\pi(\alpha),v+2u+\pi(\alpha))$ of $\mathbb{T}\times\mathbb{T}$ into itself is uniquely ergodic, and its invariant
+   probability measure is $\lambda\otimes\lambda$.
+1. Let $J\subseteq[0,1)$ be an interval of length $\ell$. For $\beta,\gamma\in\mathbb{R}$ and $k\in\mathbb{N}$ let
+   $y_k=k^2\alpha+k\beta+\gamma$. Then
+
+   $$
+   \frac1n\big|\{k\in\mathbb{N}:k<n,\ y_k-\lfloor y_k\rfloor\in J\}\big|\to\ell\qquad\text{as }n\to\infty,
+   $$
+
+   uniformly for $\beta,\gamma\in\mathbb{R}$.
+:::
+
+:::{prf:proof}
+(1) Let $a=\pi(\alpha)$. It has infinite order ({prf:ref}`prop-circle-torsion`(1)). So the rotation $u\mapsto u+a$ is uniquely ergodic with
+the invariant measure $\lambda$ ({prf:ref}`thm-equidistribution-of-multiples`), and $T$ is its group extension by the map $\varphi(u)=2u+a$.
+By {prf:ref}`thm-furstenberg-group-extensions` the measure $\lambda\otimes\lambda$ is invariant, and it is enough to show that it is
+ergodic. So let $F$ be a bounded measurable real function on $\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it is constant
+almost everywhere ({prf:ref}`thm-ergodicity-and-invariant-functions`(3)).
+
+For $n\in\mathbb{Z}$ let $e_n(\pi(x))=e^{2\pi inx}$. The functions $e_n$ form an orthonormal basis of $L^2(\lambda)$
+({prf:ref}`ex-eigenvalues-on-the-circle`). The function $F_n(u)=\int F(u,v)\overline{e_n(v)}\,d\lambda(v)$ is bounded and measurable. Since
+$\lambda$ is invariant under translations, the substitution $w=v+2u+a$ gives
+
+$$
+\begin{aligned}
+F_n(u)&=\int F(u+a,v+2u+a)\,\overline{e_n(v)}\,d\lambda(v)\\
+&=e_n(2u+a)\int F(u+a,w)\,\overline{e_n(w)}\,d\lambda(w)=e_n(2u+a)F_n(u+a)
+\end{aligned}
+$$
+
+for every $u\in\mathbb{T}$. So $F_n(u+a)=\overline{e_n(a)}\,\overline{e_{2n}(u)}\,F_n(u)$. Let $c_k=\int F_n\overline{e_k}\,d\lambda$ for
+$k\in\mathbb{Z}$. We multiply this equation by $\overline{e_k(u)}$ and integrate, and obtain $e_k(a)c_k=\overline{e_n(a)}\,c_{k+2n}$ for
+every $k$.
+
+Let $n\neq0$. Then $|c_k|=|c_{k+2n}|$ for every $k$. Since $\sum_k|c_k|^2<\infty$, all the numbers $c_k$ are $0$, and $F_n=0$ almost
+everywhere. Let $n=0$. Then $e_k(a)c_k=c_k$, and $e_k(a)\neq1$ for $k\neq0$ because $\alpha$ is irrational. So $c_k=0$ for $k\neq0$, and
+$F_0$ is equal to $c_0$ almost everywhere. Hence for almost every $u$ the bounded function $v\mapsto F(u,v)-c_0$ is orthogonal to all the
+functions $e_n$, and so it vanishes for almost every $v$. By Tonelli's theorem ({prf:ref}`thm-tonelli`) $F=c_0$ almost everywhere for
+$\lambda\otimes\lambda$.
+
+(2) By induction on $k$ we have $T^k(u,v)=(u+ka,v+2ku+k^2a)$ for every $k\in\mathbb{N}$, since
+
+$$
+v+2ku+k^2a+2(u+ka)+a=v+2(k+1)u+(k+1)^2a .
+$$
+
+For $u=\pi(\frac\beta2)$ and $v=\pi(\gamma)$ the second coordinate of $T^k(u,v)$ is $\pi(y_k)$. So $y_k-\lfloor y_k\rfloor$ lies in $J$ if
+and only if $T^k(u,v)$ lies in the set $A=\mathbb{T}\times\pi(J)$. The set $\pi(J)$ has the measure $\ell$
+({prf:ref}`prop-integrals-of-periodic-functions`(3)), and its frontier has at most two points and is a null set. So
+$(\lambda\otimes\lambda)(A)=\ell$, and the frontier of $A$, which is $\mathbb{T}\times\partial(\pi(J))$, is a null set. The claim is
+{prf:ref}`prop-visits-of-uniquely-ergodic-maps`(2).
+:::
+
+In particular the fractional parts of the numbers $k^2\alpha$ are uniformly distributed in $[0,1)$.
+
+(sec-ue-examples)=
+## Examples
+
+:::{prf:example} Maps that are or are not uniquely ergodic
+:label: ex-uniquely-ergodic-maps
+
+1. Let $X=\mathbb{Z}\cup\{\infty\}$ be the one-point compactification of the discrete space $\mathbb{Z}$, and let $T(k)=k+1$ for
+   $k\in\mathbb{Z}$ and $T(\infty)=\infty$. This homeomorphism is uniquely ergodic with the invariant measure $\delta_\infty$, and it is not
+   minimal.
+1. Let $u\in\mathbb{T}$ be an element of finite order. The rotation $v\mapsto v+u$ is not uniquely ergodic.
+1. Let $b$ be an integer with $|b|\geq2$. The map $v\mapsto bv$ of $\mathbb{T}$ is not uniquely ergodic.
+1. Let $a\in\mathbb{T}$ be an element of infinite order. The rotation $R(v)=v+a$ is uniquely ergodic, but the map $(u,v)\mapsto(R(u),R(v))$
+   of $\mathbb{T}\times\mathbb{T}$ is not.
+:::
+
+:::{prf:proof}
+Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. All points of $\mathbb{T}$ are null sets for it.
+
+(1) Let $\mu$ be an invariant probability measure. The set $\{k\}$ is the preimage of $\{k+1\}$ for every $k\in\mathbb{Z}$. So all these
+sets have the same measure, which is $0$ because $\mu$ is finite, and $\mu(\{\infty\})=1$. The point $\infty$ is fixed, and so
+$\delta_\infty$ is invariant, and the orbit of $\infty$ is not dense.
+
+(2) The measure $\lambda$ is invariant, and so is the uniform measure on the finite orbit of $0$
+({prf:ref}`prop-ergodic-measures-with-atoms`(1)).
+
+(3) The measure $\lambda$ is invariant ({prf:ref}`ex-measure-preserving-maps`(2)), and so is $\delta_0$.
+
+(4) The rotation $R$ is uniquely ergodic by {prf:ref}`thm-equidistribution-of-multiples`. The map $R\times R$ preserves
+$\lambda\otimes\lambda$. It also preserves the image $\varrho$ of $\lambda$ under the map $v\mapsto(v,v)$, which takes $R$ to $R\times R$
+({prf:ref}`prop-images-of-invariant-measures`). The diagonal $\{(v,v):v\in\mathbb{T}\}$ has the measure $1$ for $\varrho$ and the measure
+$\int\lambda(\{u\})\,d\lambda(u)=0$ for $\lambda\otimes\lambda$. So the two measures are different.
+:::
+
+In (4) the map is the group extension of $R$ by the constant map with the value $a$. So by {prf:ref}`thm-furstenberg-group-extensions` the
+measure $\lambda\otimes\lambda$ is not ergodic for it.
+
+% history
+
+The theorem on the uniform distribution of the multiples of an irrational number is older than the notion of an invariant measure of a map.
+Weyl reports that it was proved in 1909 and 1910 by Bohl, by Sierpiński, and by himself (p. 316 of {cite}`Weyl1916`). Bohl came to it from
+the theory of secular perturbations in astronomy. He winds a thread with equidistant knots around a circle of circumference one, and shows
+that the share of the first $n$ knots that fall on a given arc converges to the length of the arc if the distance of the knots is
+irrational, uniformly for all positions of the arc and of the thread (§ 8, p. 222 of {cite}`Bohl1909`). This is
+{prf:ref}`cor-equidistribution-in-arcs`. The page of his own paper of 1910 to which Weyl refers has a theorem on the approximation of a real
+number $\alpha$ by fractions $\frac{a_n}{c_n}$ with $n\big(\alpha-\frac{a_n}{c_n}\big)\to0$ and $\frac{c_n}n\to0$, by which he passes from
+rational to irrational numbers in a limit formula for a series; the uniform distribution is not stated there (pp. 406–407 of
+{cite}`Weyl1910`). We have not seen Sierpiński's paper. In 1916 Weyl gave the proof with trigonometric sums, and characterised the uniformly
+distributed sequences by such sums (Satz 1 and Satz 2, pp. 315–316 of {cite}`Weyl1916`). He also treated the values
+$\varphi(1),\varphi(2),\dots$ of a real polynomial with an irrational coefficient other than the constant term. The estimate for the sums is
+uniform in the coefficients of lower degree than the highest irrational one (Satz 9 with its supplement, p. 326 of {cite}`Weyl1916`), which
+for quadratic polynomials gives the uniformity in {prf:ref}`thm-equidistribution-of-squares`(2).
+
+Kryloff and Bogoliouboff assigned to each ergodic set of a flow on a compact metric space a single invariant measure (p. 710 of
+{cite}`KryloffBogoliouboff1936`); see [](#sec-ergodic-measures-ergodic-decomposition). Oxtoby's survey of 1952 calls a homeomorphism of a
+compact metric space uniquely ergodic if there is only one normalised invariant measure. He proves that the averages of the continuous
+functions then converge uniformly, that this property characterises these systems, and that there is only one minimal set ((5.1) to (5.3),
+pp. 123–124 of {cite}`Oxtoby1952`). A system is called strictly ergodic there if the whole space is a single ergodic set (p. 123 of
+{cite}`Oxtoby1952`).
+
+Furstenberg's paper on the transformations of the torus is of 1961 {cite:p}`Furstenberg1961`, and we have not seen it. The book of Eisner,
+Farkas, Haase, and Nagel credits to Furstenberg the theorem on group extensions (Corollary 10.16, p. 201 of
+{cite}`EisnerFarkasHaaseNagel2015`), and Walters names the paper for a minimal homeomorphism of the torus that is not uniquely ergodic (p.
+160 of {cite}`Walters1982`). In his book of 1981 Furstenberg proves {prf:ref}`thm-furstenberg-group-extensions` with generic points, as
+here, and deduces from it, by induction on the degree, Weyl's theorem for all real polynomials with an irrational coefficient other than the
+constant term (Theorems 3.12 and 3.13, pp. 68–69 of {cite}`Furstenberg1981`). {prf:ref}`thm-equidistribution-of-squares` is the case of
+degree two.
+
+The statements of this page on continuous maps of compact metrizable spaces follow the book of Walters, which proves
+{prf:ref}`thm-unique-ergodicity-and-uniform-convergence` with a limit of empirical measures (Theorem 6.19, pp. 160–161 of
+{cite}`Walters1982`), and {prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2) for homeomorphisms (Theorem 6.17, p. 159 of
+{cite}`Walters1982`). That the support of the measure of a uniquely ergodic map is a minimal set is in the book of Furstenberg (Proposition
+3.6, pp. 63–64 of {cite}`Furstenberg1981`). The book of Eisner, Farkas, Haase, and Nagel treats continuous maps of compact Hausdorff spaces
+by means of operators, and proves that for a rotation of a compact group the density of the powers, minimality, unique ergodicity, and the
+ergodicity of the Haar measure are equivalent (Theorem 10.6, p. 195, and Theorem 10.13, pp. 198–199 of {cite}`EisnerFarkasHaaseNagel2015`).
+Unique ergodicity is not a rare property. Krieger proved in 1972 that every ergodic invertible map that preserves the measure of a Lebesgue
+space is isomorphic to a uniquely ergodic homeomorphism of the Cantor set, which Jewett had shown for weakly mixing maps (p. 327 of
+{cite}`Krieger1972Unique`). We have not seen Jewett's paper.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti. Unique ergodicity is defined in
+`TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, and the equivalence with uniform convergence is in
+`TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean`, with a proof by cluster points of empirical measures. The rotations of compact metrizable
+groups are in `TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean`, and the equidistribution of the multiples of an element of infinite
+order of the circle is in `TauCeti/Dynamics/Rotation/Equidistribution.lean` (all by the Tau Ceti contributors). Averages of a single
+function with a constant limit, minimality, visits to sets, and group extensions are not in these files.
