@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17214 | 5250 | 0 | 22464 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17374 | 5250 | 0 | 22624 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1353,14 +1353,15 @@ group.
 | `CategoryTheory.Functor.epi_map_iff_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/EpiMono.lean`, line 206 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.Functor.exact_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 215 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.hom` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Hom.lean`, line 35 | `def:hom-functors` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:representable-exactness-for-triangles` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 209 | `thm:representable-exactness-for-triangles` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 217 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 209 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 217 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_mapSkeleton` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 257 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_of_skeletal` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 77 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Functor.mapAut` | Mathlib | def | `Mathlib/CategoryTheory/Endomorphism.lean`, line 205 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.Functor.mapHomologicalComplex` | Mathlib | def | `Mathlib/Algebra/Homology/Additive.lean`, line 102 | `thm:exact-functors-and-complexes` | Mathlib |  |
-| `CategoryTheory.Functor.mapHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 811 | `prop:chain-homotopy` | Mathlib |  |
+| `CategoryTheory.Functor.mapHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 811 | `prop:chain-homotopy`, `prop:homotopies-of-complexes` | Mathlib |  |
+| `CategoryTheory.Functor.mapHomotopyCategory` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 233 | `thm:homotopy-category-of-complexes` | Mathlib |  |
 | `CategoryTheory.Functor.map_isIso` | Mathlib | instance | `Mathlib/CategoryTheory/Iso.lean`, line 501 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteColimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 172 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteLimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 113 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
@@ -1566,6 +1567,7 @@ group.
 | `CategoryTheory.Pretriangulated` | Mathlib | class | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 66 | `def:pretriangulated-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 42 | `def:triangles-in-a-shifted-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle.invRotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 70 | `prop:rotation-of-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.Triangle.isZero₃_iff_isIso₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 362 | `cor:contractible-cones` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle.rotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 51 | `prop:rotation-of-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.TriangleMorphism` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 102 | `def:triangles-in-a-shifted-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 557 | `prop:split-distinguished-triangles` | Mathlib |  |
@@ -1575,7 +1577,7 @@ group.
 | `CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 543 | `prop:split-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 493 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 448 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
-| `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isoTriangleOfIso₁₂` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 672 | `prop:comparison-of-distinguished-completions` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 69 | `thm:representable-exactness-for-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 98 | `thm:representable-exactness-for-triangles` | Mathlib |  |
@@ -1589,6 +1591,9 @@ group.
 | `CategoryTheory.ProjectiveResolution.liftHomotopy` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 160 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.lift_commutes` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 98 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.of` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 317 | `prop:free-resolutions` | Mathlib |  |
+| `CategoryTheory.Quotient.lift` | Mathlib | def | `Mathlib/CategoryTheory/Quotient.lean`, line 241 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `CategoryTheory.Quotient.lift_spec` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 255 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `CategoryTheory.Quotient.lift_unique` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 258 | `thm:homotopy-category-of-complexes` | Mathlib |  |
 | `CategoryTheory.Reflective` | Mathlib | class | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 39 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.Regular` | Mathlib | class | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 54 | `def:regular-category` | Mathlib |  |
 | `CategoryTheory.Regular.strongEpiMonoFactorisation` | Mathlib | def | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 141 | `def:regular-category` | Mathlib |  |
@@ -1895,8 +1900,107 @@ group.
 | `Coalgebra.counitCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 284 | `prop:base-ring-coalgebra` | Mathlib |  |
 | `Coalgebra.ext_to_ring` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 309 | `prop:base-ring-coalgebra` | Mathlib |  |
 | `CoalgebraStruct` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 36 | `def:coalgebra` | Mathlib |  |
+| `CochainComplex.HomComplex` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 570 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 70 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.add_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 310 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 226 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 351 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_assoc` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 259 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 380 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.equivHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 796 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.fromSingleEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 76 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.id_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 339 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.leftShiftAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 190 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.map` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 913 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.map_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 934 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.rightShiftAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 180 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.toSingleEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 187 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_fromSingleMk` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 63 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_leftShift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 418 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_rightShift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 391 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_toSingleMk` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 175 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHom` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 694 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 542 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 546 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift_comp_shift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 557 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.shiftedHomComp_equivHomShift_symm` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 567 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.homAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 183 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.toHom_mk_eq_zero_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 157 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.homologyAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 268 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.δ` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 407 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 490 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_comp_ofHom` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 754 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_map` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 950 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_ofHom_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 769 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.Minus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/CochainComplexMinus.lean`, line 47 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/CochainComplexPlus.lean`, line 47 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.ShiftSequence.shiftIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean`, line 82 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.acyclic_truncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 451 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.acyclic_truncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 457 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.cocycleOfDegreewiseSplit` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 43 | `def:degreewise-split-sequence` | Mathlib |  |
+| `CochainComplex.exists_iso_single` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 256 | `thm:complexes-with-bounded-cohomology` | Mathlib |  |
 | `CochainComplex.fromSingle₀Equiv` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 287 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `CochainComplex.homOfDegreewiseSplit` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 63 | `def:degreewise-split-sequence`, `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.homotopyEquivalences_shortComplexF_iff_of_splitting` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 228 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.homotopyEquivalences_shortComplexG_iff_of_splitting` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 235 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.isIso_ιTruncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 292 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isIso_πTruncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 289 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isStrictlyGE_mappingCone` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 62 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.isStrictlyGE_shift` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 381 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.mappingCone` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 57 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.decomp_from` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 200 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.decomp_to` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 195 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.desc` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 374 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.descCochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 311 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.descShortComplex` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 54 | `thm:cohomology-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.ext_from` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 180 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.ext_to` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 165 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.fst` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 78 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.homologySequenceδ_triangleh` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 84 | `thm:cohomology-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.homotopyToZeroOfId` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 86 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.inl` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 71 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.inr` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 75 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.lift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 490 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.liftCochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 428 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.mapHomologicalComplexIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 624 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.mapOfHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 96 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.mapTriangleIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 347 | `prop:morphisms-of-cones`, `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `CochainComplex.mappingCone.quasiIso_descShortComplex` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 135 | `thm:cohomology-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.shiftIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 260 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.shiftTriangleIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 291 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.snd` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 86 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.triangle` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 54 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.triangleMapOfHomotopy_comm₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 103 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.triangleMapOfHomotopy_comm₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 108 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.δ_descCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 341 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.δ_liftCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 456 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.minus` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexMinus.lean`, line 35 | `def:bounded-complexes` | Mathlib |  |
 | `CochainComplex.opEquivalence` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexOpposite.lean`, line 79 | `prop:opposite-complexes` | Mathlib |  |
+| `CochainComplex.plus` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexPlus.lean`, line 35 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.plus_cylinder` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 38 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.quasiIsoAt_ιTruncLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 60 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIsoAt_πTruncGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 65 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_shift_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean`, line 126 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.quasiIso_truncGEMap_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 311 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_truncLEMap_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 321 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_ιTruncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 298 | `thm:cohomology-of-truncations`, `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `CochainComplex.quasiIso_πTruncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 295 | `thm:cohomology-of-truncations`, `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `CochainComplex.shiftFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 46 | `def:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.shiftFunctorAdd'` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 84 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 470 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLEX₃ToTruncGE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 480 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLE_shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 473 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.trianglehOfDegreewiseSplit_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 220 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.truncGE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 49 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEMap` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 85 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEXIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 417 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEXIsoOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 439 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 45 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEMap` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 81 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEXIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 428 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEXIsoCycles` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 446 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.ιTruncLE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 53 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.πTruncGE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 57 | `def:canonical-truncations` | Mathlib |  |
 | `Collinear` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 509 | `def:euclidean-lines` | Mathlib |  |
 | `Combinatorics.Line` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 175 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.Line.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 205 | `def:combinatorial-line` | Mathlib |  |
@@ -2090,6 +2194,12 @@ group.
 | `Complex.uniformContinuous_ringHom_eq_id_or_conj` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 56 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Complex.volume_sum_rpow_lt_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 226 | `cor:volumes-of-balls` | Mathlib |  |
 | `ComplexShape` | Mathlib | structure | `Mathlib/Algebra/Homology/ComplexShape.lean`, line 62 | `def:complex-in-an-abelian-category` | Mathlib |  |
+| `ComplexShape.Embedding.extendFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 349 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `ComplexShape.Embedding.fullyFaithfulExtendFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 368 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `ComplexShape.embeddingUpIntGE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 225 | `def:stupid-truncations` | Mathlib |  |
+| `ComplexShape.embeddingUpIntLE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 237 | `def:stupid-truncations` | Mathlib |  |
+| `ComplexShape.embeddingUpNat` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 199 | `def:complexes-indexed-by-natural-numbers` | Mathlib |  |
+| `ComplexShape.quotient_isLocalization` | Mathlib | lemma | `Mathlib/Algebra/Homology/Localization.lean`, line 260 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
 | `Composition` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 101 | `def:integer-composition` | Mathlib |  |
 | `Composition.append` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 604 | `prop:composition-join-reverse` | Mathlib |  |
 | `Composition.card_boundaries_eq_succ_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 272 | `thm:compositions-subsets` | Mathlib |  |
@@ -4929,9 +5039,19 @@ group.
 | `HomologicalComplex.alternatingConstHomologyIsoOdd` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 130 | `ex:complexes-in-abelian-categories` | Mathlib |  |
 | `HomologicalComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 130 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
 | `HomologicalComplex.cyclesOpIso` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 320 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.cylinder` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 536 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.desc` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 554 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.homotopyEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 678 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.homotopy₀₁` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 685 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.map_ι₀_eq_map_ι₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 690 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.ι₀` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 541 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.ι₁` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 544 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.π` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 571 | `def:cylinder-of-a-complex` | Mathlib |  |
 | `HomologicalComplex.eulerChar` | Mathlib | abbrev | `Mathlib/Algebra/Homology/EulerCharacteristic.lean`, line 150 | `thm:euler-poincare-formula` | Mathlib |  |
 | `HomologicalComplex.eval` | Mathlib | def | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 322 | `thm:abelian-category-of-complexes` | Mathlib |  |
 | `HomologicalComplex.exact_iff_degreewise_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 61 | `prop:category-of-complexes`, `thm:abelian-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.extend` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 114 | `def:complexes-indexed-by-natural-numbers` | Mathlib |  |
+| `HomologicalComplex.extendHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/ExtendHomology.lean`, line 315 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
 | `HomologicalComplex.homology` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 126 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
 | `HomologicalComplex.homologyEulerChar` | Mathlib | abbrev | `Mathlib/Algebra/Homology/EulerCharacteristic.lean`, line 156 | `thm:euler-poincare-formula` | Mathlib |  |
 | `HomologicalComplex.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 513 | `prop:cohomology-functors`, `prop:homology-functor` | Mathlib |  |
@@ -4942,6 +5062,9 @@ group.
 | `HomologicalComplex.homologyMap_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 382 | `prop:homology-functor` | Mathlib |  |
 | `HomologicalComplex.homologyOp` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 305 | `prop:opposite-complexes` | Mathlib |  |
 | `HomologicalComplex.homotopyCofiber` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 259 | `def:mapping-cone` | Mathlib |  |
+| `HomologicalComplex.homotopyCofiber.descEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 396 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `HomologicalComplex.homotopyCofiber.mapArrowIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 444 | `prop:morphisms-of-cones` | Mathlib |  |
+| `HomologicalComplex.isIso_ιStupidTrunc_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 170 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
 | `HomologicalComplex.isZero_single_obj_homology` | Mathlib | lemma | `Mathlib/Algebra/Homology/SingleHomology.lean`, line 40 | `prop:complexes-in-one-degree` | Mathlib |  |
 | `HomologicalComplex.mkHomFromSingle` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 168 | `prop:complexes-in-one-degree` | Mathlib |  |
 | `HomologicalComplex.mkHomToSingle` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 144 | `prop:complexes-in-one-degree` | Mathlib |  |
@@ -4955,14 +5078,50 @@ group.
 | `HomologicalComplex.quasiIso_opFunctor_map_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Opposite.lean`, line 252 | `prop:opposite-complexes` | Mathlib |  |
 | `HomologicalComplex.shortExact_iff_degreewise_shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 68 | `prop:category-of-complexes`, `thm:abelian-category-of-complexes` | Mathlib |  |
 | `HomologicalComplex.single` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 41 | `def:complex-in-one-degree` | Mathlib |  |
-| `Homotopy` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 121 | `def:chain-homotopy` | Mathlib |  |
+| `HomologicalComplex.stupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 38 | `def:stupid-truncations` | Mathlib |  |
+| `HomologicalComplex.ιStupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 144 | `def:stupid-truncations` | Mathlib |  |
+| `HomologicalComplex.πStupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 232 | `def:stupid-truncations` | Mathlib |  |
+| `Homotopy` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 121 | `def:chain-homotopy`, `def:homotopy-of-complexes` | Mathlib |  |
+| `Homotopy.add` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 172 | `prop:homotopies-of-complexes` | Mathlib |  |
+| `Homotopy.comp` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 205 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `Homotopy.compLeft` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 197 | `prop:chain-homotopy` | Mathlib |  |
 | `Homotopy.compRight` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 189 | `prop:chain-homotopy` | Mathlib |  |
-| `Homotopy.homologyMap_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/Homotopy.lean`, line 889 | `prop:chain-homotopy` | Mathlib |  |
+| `Homotopy.extendEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/ExtendHomotopy.lean`, line 169 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `Homotopy.homologyMap_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/Homotopy.lean`, line 889 | `prop:chain-homotopy`, `prop:homotopies-of-complexes` | Mathlib |  |
+| `Homotopy.map_eq_of_inverts_homotopyEquivalences` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 753 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
 | `Homotopy.refl` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 152 | `prop:chain-homotopy` | Mathlib |  |
+| `Homotopy.shift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 260 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `Homotopy.symm` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 157 | `prop:chain-homotopy` | Mathlib |  |
 | `Homotopy.trans` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 165 | `prop:chain-homotopy` | Mathlib |  |
-| `HomotopyEquiv` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 692 | `def:chain-homotopy` | Mathlib |  |
+| `HomotopyCategory` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 49 | `def:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 137 | `def:bounded-complexes` | Mathlib |  |
+| `HomotopyCategory.Plus.fullyFaithfulι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 147 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Plus.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 173 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Plus.ι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 143 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.complete_distinguished_triangle_morphism` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 438 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.contractible_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 397 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.distinguishedTriangles` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 384 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.distinguished_cocone_triangle` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 405 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.isomorphic_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 390 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.rotate_distinguished_triangle` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 429 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.distinguished_iff_iso_trianglehOfDegreewiseSplit` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 248 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `HomotopyCategory.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 204 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.homologyFunctorFactors` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 211 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.homotopyEquivOfIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 156 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.isZero_quotient_obj_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 188 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.isoOfHomotopyEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 143 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.mappingConeCompTriangleh_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Triangulated.lean`, line 179 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.mappingCone_triangleh_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 491 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.mem_subcategoryAcyclic_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 52 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.plus` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 87 | `def:bounded-complexes` | Mathlib |  |
+| `HomotopyCategory.quasiIso` | Mathlib | def | `Mathlib/Algebra/Homology/Localization.lean`, line 101 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 69 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 67 | `def:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.quotient_map_mem_quasiIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Localization.lean`, line 110 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quotient_obj_mem_subcategoryAcyclic_iff_acyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 63 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.subcategoryAcyclic` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 39 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyEquiv` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 692 | `def:chain-homotopy`, `def:homotopy-of-complexes` | Mathlib |  |
+| `HomotopyEquiv.quasiIso_hom` | Mathlib | instance | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 346 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `HomotopyEquiv.toHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 894 | `prop:chain-homotopy` | Mathlib |  |
 | `HomotopyGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 441 | `def:homotopy-groups` | Mathlib |  |
 | `HomotopyGroup.Pi` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 460 | `def:homotopy-groups` | Mathlib |  |
@@ -15998,6 +16157,7 @@ group.
 | `himp_triangle` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 339 | `prop:implication-rules` | Mathlib |  |
 | `holderWith_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 81 | `prop:holder-maps` | Mathlib |  |
 | `holley` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 352 | `thm:holley` | Mathlib |  |
+| `homotopic` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 36 | `def:homotopy-category-of-complexes` | Mathlib |  |
 | `homotopic_of_indiscrete` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Contractible.lean`, line 98 | `prop:null-homotopic-maps` | Mathlib |  |
 | `homotopyEquivalences_le_quasiIso` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 356 | `prop:chain-homotopy` | Mathlib |  |
 | `homotopyGroupEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 453 | `prop:homotopy-classes-loop-spaces`, `thm:homotopy-group-structure` | Mathlib |  |

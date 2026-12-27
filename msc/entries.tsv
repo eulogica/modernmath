@@ -321,6 +321,9 @@ stem	primary	secondary	note
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
 18-category-theory/103-complexes-in-abelian-categories	18G35	18E10	long exact cohomology sequence, quasi-isomorphisms, Euler-Poincaré formula
 18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/104-homotopy-category-of-complexes	18G35	18G80	homotopies, mapping cones, triangulated structure of the homotopy category
+18-category-theory/105-complexes-of-morphisms	18G35	18G80	Hom complexes, differential graded category of complexes
+18-category-theory/106-truncations-of-complexes	18G35	18G80	bounded complexes, stupid and canonical truncations
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	

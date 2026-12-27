@@ -184,10 +184,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes and triangulated categories
+  topics: chain complexes, their homotopy category, and triangulated categories
   description: >-
-    Homological algebra in ModernMath: chain complexes, their homology and long exact
-    sequences, and triangulated categories.
+    Homological algebra: chain complexes, long exact sequences, the homotopy category of
+    complexes with its mapping cones, and triangulated categories.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -198,9 +198,39 @@
       distinguished triangles take the place of short exact sequences, and representable
       functors turn them into long exact sequences.
     - >-
+      The [homotopy category of complexes](18-category-theory/104-homotopy-category-of-complexes)
+      identifies homotopic morphisms, and it is triangulated by the mapping cones. Its
+      morphisms are the cohomology of
+      [complexes of morphisms](18-category-theory/105-complexes-of-morphisms), and
+      [truncations](18-category-theory/106-truncations-of-complexes) reduce a complex to a
+      bounded one.
+    - >-
       This sub-area is also for projective and injective objects, derived functors, Ext and
       Tor, homological dimension, simplicial modules, spectral sequences, nonabelian
       homological algebra, and derived categories.
+  start:
+    - heading: Complexes and their cohomology
+      entries:
+        - entry: 18-category-theory/21-chain-complexes
+          text: Chain complexes
+          about: Homology, chain homotopies, resolutions, Tor, and Ext for modules.
+        - entry: 18-category-theory/103-complexes-in-abelian-categories
+          text: Complexes in abelian categories
+          about: The long exact cohomology sequence.
+        - entry: 18-category-theory/106-truncations-of-complexes
+          text: Truncations of complexes
+          about: Bounded complexes, and stupid and canonical truncations.
+    - heading: Triangulated categories
+      entries:
+        - entry: 18-category-theory/24-triangulated-categories
+          text: Triangulated categories
+          about: Shifts, distinguished triangles, and the octahedron axiom.
+        - entry: 18-category-theory/104-homotopy-category-of-complexes
+          text: The homotopy category of complexes
+          about: Homotopies, mapping cones, and the triangulated structure.
+        - entry: 18-category-theory/105-complexes-of-morphisms
+          text: Complexes of morphisms
+          about: Morphisms up to homotopy as the cohomology of a complex.
 18Mxx:
   title: Monoidal categories and operads
   topics: monoidal categories

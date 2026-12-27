@@ -1905,3 +1905,286 @@ ex:complexes-in-abelian-categories:
       numbers, and their homology. The numerical examples and part (1) are not
       linked.
     checked: 2026-12-27
+
+def:shift-of-complexes:
+  - decl: CochainComplex.shiftFunctor
+    match: definition
+    note: >-
+      The differential has the sign (−1)ᵏ. The shifts form an instance of
+      Mathlib's class of categories with a shift by the integers.
+    checked: 2026-12-27
+
+prop:shift-of-complexes:
+  - decl: [CochainComplex.shiftFunctorAdd', CochainComplex.ShiftSequence.shiftIso, CochainComplex.quasiIso_shift_iff]
+    match: partial
+    note: >-
+      Mathlib has natural isomorphisms where part (1) and the first
+      assertion of (2) have equalities.
+    checked: 2026-12-27
+
+def:homotopy-of-complexes:
+  - decl: [Homotopy, HomotopyEquiv]
+    match: definition
+    note: >-
+      For complexes of any shape. A homotopy is a structure, a family of
+      morphisms that is zero between all other degrees, and not a property.
+      A contractible complex is one with a homotopy from the identity to
+      zero.
+    checked: 2026-12-27
+
+prop:homotopies-of-complexes:
+  - decl: [Homotopy.add, Homotopy.comp, Homotopy.shift, CategoryTheory.Functor.mapHomotopy, Homotopy.homologyMap_eq, HomotopyEquiv.quasiIso_hom]
+    match: general
+    note: >-
+      For complexes of any shape, except for the shift. The null-homotopic
+      morphisms are not bundled as a subgroup, and the last assertion of (3)
+      is the equality of the two maps on homology for a homotopy from the
+      identity to zero.
+    checked: 2026-12-27
+
+def:homotopy-category-of-complexes:
+  - decl: [homotopic, HomotopyCategory, HomotopyCategory.quotient]
+    match: definition
+    note: >-
+      For complexes of any shape in a preadditive category, as the quotient
+      of the category of complexes by the relation of being homotopic.
+    checked: 2026-12-27
+
+thm:homotopy-category-of-complexes:
+  - decl: [HomotopyCategory.isoOfHomotopyEquiv, HomotopyCategory.homotopyEquivOfIso, HomotopyCategory.isZero_quotient_obj_iff, CategoryTheory.Quotient.lift, CategoryTheory.Quotient.lift_spec, CategoryTheory.Quotient.lift_unique, CategoryTheory.Functor.mapHomotopyCategory, HomotopyCategory.homologyFunctor, HomotopyCategory.homologyFunctorFactors]
+    match: partial
+    note: >-
+      For complexes of any shape. Part (2) is the universal property of a
+      quotient category. The preadditive structure and the shift of the
+      homotopy category are instances without names. That the homotopy
+      category has biproducts is not stated.
+    checked: 2026-12-27
+
+def:cylinder-of-a-complex:
+  - decl: [HomologicalComplex.cylinder, HomologicalComplex.cylinder.ι₀, HomologicalComplex.cylinder.ι₁, HomologicalComplex.cylinder.π]
+    match: definition
+    note: >-
+      For complexes of any shape, as the homotopy cofibre of the morphism
+      (1, −1) from X to X ⊕ X. So the order of the summands is different.
+    checked: 2026-12-27
+
+thm:localisation-at-homotopy-equivalences:
+  - decl: [HomologicalComplex.cylinder.desc, HomologicalComplex.cylinder.homotopyEquiv, HomologicalComplex.cylinder.homotopy₀₁, HomologicalComplex.cylinder.map_ι₀_eq_map_ι₁, Homotopy.map_eq_of_inverts_homotopyEquivalences, ComplexShape.quotient_isLocalization]
+    match: partial
+    note: >-
+      For complexes of any shape in which every degree has a predecessor.
+      Mathlib constructs the morphism of part (1) from the triple and does
+      not state the bijection. Its localisations are characterised up to
+      equivalence.
+    checked: 2026-12-27
+
+def:cone-of-a-morphism-of-complexes:
+  - decl: [CochainComplex.mappingCone, CochainComplex.mappingCone.inl, CochainComplex.mappingCone.inr, CochainComplex.mappingCone.fst, CochainComplex.mappingCone.snd, CochainComplex.mappingCone.triangle]
+    match: definition
+    note: >-
+      The cone is the homotopy cofibre of the morphism. The cochains inl,
+      inr, fst, and snd are the inclusions and projections of its summands,
+      and the third morphism of the triangle is −fst.
+    checked: 2026-12-27
+
+prop:universal-property-of-the-cone:
+  - decl: [HomologicalComplex.homotopyCofiber.descEquiv, CochainComplex.mappingCone.desc, CochainComplex.mappingCone.lift, CochainComplex.mappingCone.homotopyToZeroOfId]
+    match: partial
+    note: >-
+      Part (1) is descEquiv, for complexes of any shape in which every
+      degree has a predecessor. For part (2) Mathlib has the construction of
+      the morphism and not the bijection. The second assertion of (3) is not
+      stated.
+    checked: 2026-12-27
+
+prop:morphisms-of-cones:
+  - decl: [CochainComplex.mappingCone.mapOfHomotopy, CochainComplex.mappingCone.triangleMapOfHomotopy_comm₂, CochainComplex.mappingCone.triangleMapOfHomotopy_comm₃, HomologicalComplex.homotopyCofiber.mapArrowIso, CochainComplex.mappingCone.shiftIso, CochainComplex.mappingCone.shiftTriangleIso, CochainComplex.mappingCone.mapHomologicalComplexIso, CochainComplex.mappingCone.mapTriangleIso]
+    match: partial
+    note: >-
+      Part (2) is stated only for squares that commute.
+    checked: 2026-12-27
+
+thm:homotopy-category-is-triangulated:
+  - decl: [HomotopyCategory.Pretriangulated.distinguishedTriangles, HomotopyCategory.Pretriangulated.isomorphic_distinguished, HomotopyCategory.Pretriangulated.contractible_distinguished, HomotopyCategory.Pretriangulated.distinguished_cocone_triangle, HomotopyCategory.Pretriangulated.rotate_distinguished_triangle, HomotopyCategory.Pretriangulated.complete_distinguished_triangle_morphism, HomotopyCategory.mappingCone_triangleh_distinguished, HomotopyCategory.mappingConeCompTriangleh_distinguished, CochainComplex.mappingCone.mapTriangleIso]
+    match: same
+    note: >-
+      The declarations are the axioms, the octahedron axiom for the cones of
+      two morphisms and their composite, and the image of the triangle of a
+      cone under an additive functor. The structure of a triangulated
+      category and the assertion on the functor K(F) are instances without
+      names in the files Pretriangulated.lean and Triangulated.lean.
+    checked: 2026-12-27
+
+cor:contractible-cones:
+  - decl: [CategoryTheory.Pretriangulated.Triangle.isZero₃_iff_isIso₁, CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂]
+    match: related
+    note: >-
+      The corresponding assertions for distinguished triangles in any
+      pretriangulated category.
+    checked: 2026-12-27
+
+def:degreewise-split-sequence:
+  - decl: [CochainComplex.cocycleOfDegreewiseSplit, CochainComplex.homOfDegreewiseSplit]
+    match: definition
+    note: >-
+      The sequence is a short complex of complexes with a splitting in each
+      degree. The two declarations are the connecting morphism, as a cocycle
+      of degree 1 and as a morphism to the shift.
+    checked: 2026-12-27
+
+thm:triangles-of-degreewise-split-sequences:
+  - decl: [CochainComplex.homOfDegreewiseSplit, CochainComplex.trianglehOfDegreewiseSplit_distinguished, HomotopyCategory.distinguished_iff_iso_trianglehOfDegreewiseSplit, CochainComplex.homotopyEquivalences_shortComplexF_iff_of_splitting, CochainComplex.homotopyEquivalences_shortComplexG_iff_of_splitting]
+    match: partial
+    note: >-
+      The equation in part (1) and the homotopy equivalence from the cone to
+      Z in part (2) are not stated.
+    checked: 2026-12-27
+
+thm:cohomology-of-cones:
+  - decl: [CategoryTheory.Functor.homologySequence_exact₁, CategoryTheory.Functor.homologySequence_exact₂, CategoryTheory.Functor.homologySequence_exact₃, CochainComplex.mappingCone.descShortComplex, CochainComplex.mappingCone.quasiIso_descShortComplex, CochainComplex.mappingCone.homologySequenceδ_triangleh]
+    match: same
+    note: >-
+      The first three declarations are for homological functors on
+      pretriangulated categories. That the cohomology is a homological
+      functor on the homotopy category is an instance without a name in the
+      file HomologicalFunctor.lean.
+    checked: 2026-12-27
+
+thm:acyclic-complexes-in-the-homotopy-category:
+  - decl: [HomotopyCategory.quasiIso, HomotopyCategory.quotient_map_mem_quasiIso_iff, HomotopyCategory.subcategoryAcyclic, HomotopyCategory.mem_subcategoryAcyclic_iff, HomotopyCategory.quotient_obj_mem_subcategoryAcyclic_iff_acyclic, HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic]
+    match: partial
+    note: >-
+      The quasi-isomorphisms are the morphisms with an acyclic third object
+      in some distinguished triangle. That the acyclic complexes form a
+      triangulated subcategory that is closed under direct summands is given
+      by instances without names. Part (3) is not stated.
+    checked: 2026-12-27
+
+def:complex-of-morphisms:
+  - decl: [CochainComplex.HomComplex.Cochain, CochainComplex.HomComplex.δ, CochainComplex.HomComplex.Cochain.comp, CochainComplex.HomComplex]
+    match: definition
+    note: >-
+      Mathlib writes composites in the order of the arrows, and its cochains
+      and composites have any degree that is equal to the given one.
+    checked: 2026-12-27
+
+prop:composition-of-cochains:
+  - decl: [CochainComplex.HomComplex.Cochain.add_comp, CochainComplex.HomComplex.Cochain.comp_add, CochainComplex.HomComplex.Cochain.comp_assoc, CochainComplex.HomComplex.Cochain.id_comp, CochainComplex.HomComplex.Cochain.comp_id, CochainComplex.HomComplex.δ_comp, CochainComplex.HomComplex.δ_ofHom_comp, CochainComplex.HomComplex.δ_comp_ofHom, CochainComplex.HomComplex.Cochain.map, CochainComplex.HomComplex.Cochain.map_comp, CochainComplex.HomComplex.δ_map]
+    match: same
+    note: >-
+      Mathlib writes composites in the order of the arrows, so the sign of
+      its Leibniz rule stands at the differential of the first cochain. This
+      is the same formula.
+    checked: 2026-12-27
+
+thm:cohomology-of-complexes-of-morphisms:
+  - decl: [CochainComplex.HomComplex.Cocycle.equivHom, CochainComplex.HomComplex.Cocycle.equivHomShift, CochainComplex.HomComplex.Cochain.equivHomotopy, CochainComplex.HomComplex.CohomologyClass.toHom_mk_eq_zero_iff, CochainComplex.HomComplex.CohomologyClass.homAddEquiv, CochainComplex.HomComplex.homologyAddEquiv, CochainComplex.HomComplex.Cocycle.equivHomShift_comp, CochainComplex.HomComplex.Cocycle.equivHomShift_comp_shift, CochainComplex.HomComplex.Cocycle.shiftedHomComp_equivHomShift_symm]
+    match: same
+    note: >-
+      The homotopies of part (2) are given for n = 0, and for other degrees
+      Mathlib states that a cocycle is a coboundary if and only if its class
+      in the homotopy category is zero.
+    checked: 2026-12-27
+
+prop:shifts-of-complexes-of-morphisms:
+  - decl: [CochainComplex.HomComplex.Cochain.rightShiftAddEquiv, CochainComplex.HomComplex.Cochain.leftShiftAddEquiv, CochainComplex.HomComplex.Cochain.δ_rightShift, CochainComplex.HomComplex.Cochain.δ_leftShift]
+    match: same
+    note: >-
+      Mathlib states the isomorphisms for cochains, with the formula for the
+      differential. Its isomorphism for the first variable differs from the
+      one of part (2) by a sign.
+    checked: 2026-12-27
+
+thm:cones-and-complexes-of-morphisms:
+  - decl: [CochainComplex.mappingCone.liftCochain, CochainComplex.mappingCone.δ_liftCochain, CochainComplex.mappingCone.decomp_to, CochainComplex.mappingCone.ext_to, CochainComplex.mappingCone.descCochain, CochainComplex.mappingCone.δ_descCochain, CochainComplex.mappingCone.decomp_from, CochainComplex.mappingCone.ext_from]
+    match: partial
+    note: >-
+      Mathlib constructs the cochains to and from a cone, computes their
+      differentials, and decomposes morphisms to and from its objects. The
+      isomorphisms of complexes are not stated.
+    checked: 2026-12-27
+
+prop:complexes-of-morphisms-in-one-degree:
+  - decl: [CochainComplex.HomComplex.Cochain.fromSingleEquiv, CochainComplex.HomComplex.Cochain.δ_fromSingleMk, CochainComplex.HomComplex.Cochain.toSingleEquiv, CochainComplex.HomComplex.Cochain.δ_toSingleMk]
+    match: partial
+    note: >-
+      Parts (1) and (2), for an object in any degree. Part (3) is not
+      stated.
+    checked: 2026-12-27
+
+def:bounded-complexes:
+  - decl: [CochainComplex.plus, CochainComplex.Plus, CochainComplex.minus, CochainComplex.Minus, HomotopyCategory.plus, HomotopyCategory.Plus]
+    match: definition
+    note: >-
+      Mathlib has the complexes that are bounded below and those that are
+      bounded above, and the homotopy category of the former.
+    checked: 2026-12-27
+
+thm:bounded-homotopy-categories:
+  - decl: [CochainComplex.plus_cylinder, CochainComplex.isStrictlyGE_shift, CochainComplex.isStrictlyGE_mappingCone, HomotopyCategory.Plus.ι, HomotopyCategory.Plus.fullyFaithfulι, HomotopyCategory.Plus.quotient]
+    match: partial
+    note: >-
+      For complexes that are bounded below. The triangulated structure and
+      the localisation are instances without names in the file Plus.lean.
+    checked: 2026-12-27
+
+def:complexes-indexed-by-natural-numbers:
+  - decl: [ComplexShape.embeddingUpNat, HomologicalComplex.extend]
+    match: definition
+    note: >-
+      Extension by zero is defined for every embedding of one complex shape
+      into another one. The complexes themselves are the type CochainComplex
+      C ℕ.
+    checked: 2026-12-27
+
+prop:extension-of-complexes-by-zero:
+  - decl: [ComplexShape.Embedding.extendFunctor, ComplexShape.Embedding.fullyFaithfulExtendFunctor, HomologicalComplex.isIso_ιStupidTrunc_iff, Homotopy.extendEquiv, HomologicalComplex.extendHomologyIso]
+    match: partial
+    note: >-
+      For embeddings of complex shapes. The functor is fully faithful, and
+      the complexes that are isomorphic to an extension by zero are those
+      concentrated in the image of the embedding. The equivalence of part
+      (1) and the kernel in part (3) are not stated.
+    checked: 2026-12-27
+
+def:stupid-truncations:
+  - decl: [ComplexShape.embeddingUpIntGE, ComplexShape.embeddingUpIntLE, HomologicalComplex.stupidTrunc, HomologicalComplex.ιStupidTrunc, HomologicalComplex.πStupidTrunc]
+    match: definition
+    note: >-
+      For every embedding of complex shapes, as the extension by zero of the
+      restriction. The two embeddings give the degrees k ≥ n and k ≤ n.
+    checked: 2026-12-27
+
+def:canonical-truncations:
+  - decl: [CochainComplex.truncLE, CochainComplex.truncGE, CochainComplex.ιTruncLE, CochainComplex.πTruncGE, CochainComplex.truncLEXIso, CochainComplex.truncLEXIsoCycles, CochainComplex.truncGEXIso, CochainComplex.truncGEXIsoOpcycles, CochainComplex.truncLEMap, CochainComplex.truncGEMap]
+    match: definition
+    note: >-
+      The objects are given up to isomorphism.
+    checked: 2026-12-27
+
+thm:cohomology-of-truncations:
+  - decl: [CochainComplex.quasiIsoAt_ιTruncLE, CochainComplex.quasiIsoAt_πTruncGE, CochainComplex.isIso_ιTruncLE_iff, CochainComplex.isIso_πTruncGE_iff, CochainComplex.quasiIso_ιTruncLE_iff, CochainComplex.quasiIso_πTruncGE_iff, CochainComplex.quasiIso_truncLEMap_iff, CochainComplex.quasiIso_truncGEMap_iff, CochainComplex.acyclic_truncLE_iff, CochainComplex.acyclic_truncGE_iff]
+    match: same
+    note: >-
+      That the truncations have no cohomology in the other degrees follows
+      from their objects being zero there, which is given by instances
+      without names.
+    checked: 2026-12-27
+
+prop:exact-sequences-of-truncations:
+  - decl: [CochainComplex.shortComplexTruncLE, CochainComplex.shortComplexTruncLE_shortExact, CochainComplex.shortComplexTruncLEX₃ToTruncGE]
+    match: partial
+    note: >-
+      The quasi-isomorphism of part (1). That it is one is an instance
+      without a name in the file AreComplementary.lean. The kernel and part
+      (2) are not stated.
+    checked: 2026-12-27
+
+thm:complexes-with-bounded-cohomology:
+  - decl: [CochainComplex.quasiIso_ιTruncLE_iff, CochainComplex.quasiIso_πTruncGE_iff, CochainComplex.exists_iso_single]
+    match: partial
+    note: >-
+      The two quasi-isomorphisms, and the fact that a complex that is
+      concentrated in one degree is isomorphic to a complex given by an
+      object. That this object is the cohomology is not stated.
+    checked: 2026-12-27
