@@ -21165,6 +21165,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/LinearYonedaObj.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ProjectiveResolution.homotopyEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
@@ -23061,6 +23074,21 @@
   "kind": "def",
   "line": 85,
   "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:ext-in-low-degrees",
+   "thm:objects-in-the-derived-category",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -40320,7 +40348,8 @@
   "kind": "lemma",
   "line": 83,
   "labels": [
-   "thm:derived-category-and-injective-objects"
+   "thm:derived-category-and-injective-objects",
+   "thm:injective-resolutions-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -40646,21 +40675,6 @@
   "line": 29,
   "labels": [
    "thm:objects-in-the-derived-category"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE",
-  "source": "mathlib",
-  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
-  "kind": "lemma",
-  "line": 184,
-  "labels": [
-   "prop:ext-in-low-degrees",
-   "thm:objects-in-the-derived-category",
-   "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
   "group": 2,
@@ -235451,6 +235465,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Functor.isZero_rightDerived_succ",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapDerivedCategoryCompHomologyFunctorIso",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
@@ -235581,6 +235608,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Functor.rightDerivedObjIsoOfResolution",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "thm:acyclic-objects-and-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedObjIsoOfResolution_hom_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "thm:acyclic-objects-and-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Functor.rightDerived_exact₁",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
@@ -235646,6 +235699,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.InjectiveResolution.homologyLinearCoyonedaEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Injective/Ext.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.NatTrans.mapDerivedCategory_comp",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/Functoriality.lean",
@@ -235653,6 +235719,19 @@
   "line": 63,
   "labels": [
    "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.homologyLinearYonedaEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Projective/Ext.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "thm:ext-by-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -235730,6 +235809,7 @@
   "kind": "lemma",
   "line": 105,
   "labels": [
+   "cor:dimension-shifting",
    "prop:classes-of-extensions"
   ],
   "sha256": null,
@@ -235784,6 +235864,19 @@
   "line": 69,
   "labels": [
    "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.rightDerivedLinearCoyonedaIsoExt",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Injective/Ext.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "thm:ext-by-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -236892,6 +236985,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CochainComplex.hasLiftingProperty_of_forall_eq_δ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.hasLiftingProperty_of_quasiIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CochainComplex.isKInjective_map_of_adjunction",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
@@ -236938,6 +237057,19 @@
   "line": 97,
   "labels": [
    "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.modelCategoryInjective.trivialFibrations_le_rlp_monomorphisms",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/KInjective/ModelStructure.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -245230,6 +245362,32 @@
   "line": 242,
   "labels": [
    "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "ex:derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "ex:derived-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -289655,6 +289813,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.covariantHomBoundary_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Copresentation.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coxeterMatrixOfBase",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean",
@@ -290564,32 +290735,6 @@
   "line": 250,
   "labels": [
    "lem:local-integral-curves"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.exact_postcomp₃",
-  "source": "tauceti",
-  "file": "TauCeti/Algebra/Homology/Ext/Basic.lean",
-  "kind": "theorem",
-  "line": 342,
-  "labels": [
-   "cor:dimension-shifting"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.exact_precomp₁",
-  "source": "tauceti",
-  "file": "TauCeti/Algebra/Homology/Ext/Basic.lean",
-  "kind": "theorem",
-  "line": 378,
-  "labels": [
-   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,
@@ -293242,6 +293387,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.homBoundary_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hypVolumeOfMetric",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean",
@@ -295538,6 +295696,32 @@
   "line": 67,
   "labels": [
    "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_covariantHomBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Copresentation.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_homBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,
@@ -298157,6 +298341,19 @@
   "line": 331,
   "labels": [
    "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.precomp_extClass_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,

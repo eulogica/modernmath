@@ -2225,14 +2225,17 @@ thm:derived-category-and-homotopy-category:
     note: >-
       The functor Qh with the isomorphism quotientCompQhIso is the
       factorisation in part (1), up to isomorphism, and right_fac and
-      left_fac are part (3), where the condition on s and t is that Q(s) and
-      Q(t) are isomorphisms. That Qh is a localisation at the
-      quasi-isomorphisms and that these have a left and a right calculus of
-      fractions are instances without names in the files Basic.lean and
-      Fractions.lean of Mathlib/Algebra/Homology/DerivedCategory. The last
-      declaration gives one implication of part (4). The other ones are not
-      stated.
-    checked: 2026-12-27
+      left_fac are part (3), where the condition on s and t is that Q(s)
+      and Q(t) are isomorphisms. That Qh is a localisation at the
+      quasi-isomorphisms and that these have a left and a right calculus
+      of fractions are instances without names in the files Basic.lean
+      and Fractions.lean of Mathlib/Algebra/Homology/DerivedCategory.
+      The last declaration is one implication of part (4). The
+      equivalence is the case of the functor Qh in the declarations
+      map_eq_iff_postcomp and map_eq_iff_precomp, which are linked at
+      Corollary~\ref{cor:categorical-localisation-equality}. Part (5) is
+      not stated.
+    checked: 2026-12-28
 
 prop:fractions-with-bounds:
   - decl: [DerivedCategory.right_fac_of_isStrictlyLE, DerivedCategory.right_fac_of_isStrictlyLE_of_isStrictlyGE, DerivedCategory.left_fac_of_isStrictlyGE, DerivedCategory.left_fac_of_isStrictlyLE_of_isStrictlyGE]
@@ -2285,19 +2288,19 @@ thm:triangle-of-a-short-exact-sequence:
     checked: 2026-12-27
 
 thm:truncations-in-the-derived-category:
-  - decl: [DerivedCategory.TStructure.t, DerivedCategory.isLE_iff, DerivedCategory.isGE_iff, DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE, CategoryTheory.Triangulated.TStructure.truncLE, CategoryTheory.Triangulated.TStructure.truncGE, CategoryTheory.Triangulated.TStructure.truncLEι, CategoryTheory.Triangulated.TStructure.truncGEπ, CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished, CategoryTheory.Triangulated.TStructure.liftTruncLE_ι, CategoryTheory.Triangulated.TStructure.to_truncLE_obj_ext, CategoryTheory.Triangulated.TStructure.π_descTruncGE, CategoryTheory.Triangulated.TStructure.from_truncGE_obj_ext]
+  - decl: [DerivedCategory.TStructure.t, DerivedCategory.isLE_iff, DerivedCategory.isGE_iff, CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE, CategoryTheory.Triangulated.TStructure.truncLE, CategoryTheory.Triangulated.TStructure.truncGE, CategoryTheory.Triangulated.TStructure.truncLEι, CategoryTheory.Triangulated.TStructure.truncGEπ, CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished, CategoryTheory.Triangulated.TStructure.liftTruncLE_ι, CategoryTheory.Triangulated.TStructure.to_truncLE_obj_ext, CategoryTheory.Triangulated.TStructure.π_descTruncGE, CategoryTheory.Triangulated.TStructure.from_truncGE_obj_ext]
     match: partial
     note: >-
-      The truncations are the truncation functors of a t-structure, here of
-      the canonical t-structure t on the derived category. The two
-      characterisations isLE_iff and isGE_iff describe it by the cohomology.
-      The orthogonality in part (2) is stated for complexes that are zero in
-      the corresponding degrees. The remaining declarations are the first
+      The truncations are the truncation functors of a t-structure, here
+      of the canonical t-structure t on the derived category. The two
+      characterisations isLE_iff and isGE_iff describe it by the
+      cohomology. The declaration zero_of_isLE_of_isGE is part (2), for
+      every t-structure. The remaining declarations are the first
       triangle in part (3) and part (4), for every t-structure. That the
-      functors are induced by the canonical truncations of complexes, the
-      second triangle in part (3), and the uniqueness of the third morphism
-      are not stated.
-    checked: 2026-12-27
+      functors are induced by the canonical truncations of complexes,
+      the second triangle in part (3), and the uniqueness of the third
+      morphism are not stated.
+    checked: 2026-12-28
   - decl: [DerivedCategory.isIso_homologyFunctor_map_truncLTι_app, DerivedCategory.isIso_homologyFunctor_map_truncGEπ_app, DerivedCategory.truncGETruncLTIsoSingleFunctor]
     source: tauceti
     match: partial
@@ -2322,30 +2325,36 @@ thm:bounded-derived-categories:
     match: partial
     note: >-
       The first three declarations are part (2). The last two are the
-      functors in part (3) for the symbol +. That they are localisations and
-      that the three subcategories are triangulated are instances without
-      names in Mathlib/Algebra/Homology/DerivedCategory.
-    checked: 2026-12-27
+      functors in part (3) for the symbol +. That they are localisations
+      is given by instances without names in
+      Mathlib/Algebra/Homology/DerivedCategory/Plus.lean. That the three
+      subcategories are triangulated is given by instances without names
+      in Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean,
+      for every t-structure. Part (3) for the symbol − is not stated.
+    checked: 2026-12-28
   - decl: [TauCeti.DerivedCategory.Bounded.Qh, TauCeti.DerivedCategory.Bounded.QhCompιIsoιCompQh]
     source: tauceti
     match: partial
     note: >-
-      The functor from the bounded homotopy category to the bounded derived
-      category in part (3) for the symbol b. That it is a localisation at
-      the quasi-isomorphisms is an instance without a name in the same file.
-    checked: 2026-12-27
+      The functor from the bounded homotopy category to the bounded
+      derived category in part (3) for the symbol b. That it is a
+      localisation at the quasi-isomorphisms is an instance without a
+      name in the same file. The functor from the category of bounded
+      complexes is not stated to be one.
+    checked: 2026-12-28
 
 thm:objects-in-the-derived-category:
-  - decl: [DerivedCategory.singleFunctor, DerivedCategory.singleFunctorCompHomologyFunctorIso, DerivedCategory.exists_iso_singleFunctor_obj_of_isGE_of_isLE, DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE]
+  - decl: [DerivedCategory.singleFunctor, DerivedCategory.singleFunctorCompHomologyFunctorIso, DerivedCategory.exists_iso_singleFunctor_obj_of_isGE_of_isLE, CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE]
     match: partial
     note: >-
       The functor A ↦ A[−n] for every degree n, its composite with the
       cohomology, the description of the objects with cohomology in one
-      degree in part (2), and the vanishing in part (3). That the functor is
-      full and faithful is given by instances without names in
-      Mathlib/Algebra/Homology/DerivedCategory/FullyFaithful.lean. Part (1)
-      is not stated in this generality.
-    checked: 2026-12-27
+      degree in part (2), and the vanishing in part (3), which is stated
+      for every t-structure. That the functor is full and faithful is
+      given by instances without names in
+      Mathlib/Algebra/Homology/DerivedCategory/FullyFaithful.lean. Part
+      (1) is not stated in this generality.
+    checked: 2026-12-28
   - decl: [DerivedCategory.isoSingleFunctorHomology, DerivedCategory.isoSingleFunctorHomology_hom_naturality, DerivedCategory.hom_ext_of_isLE]
     source: tauceti
     match: partial
@@ -2375,6 +2384,18 @@ thm:exact-functors-and-derived-categories:
       compatibility of part (2) with composites, and the assertion on
       equivalences in part (3).
     checked: 2026-12-27
+
+ex:derived-categories:
+  - decl: [IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff, IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (2) and (3), for the multiplication by an element r that
+      is regular on a module over a commutative ring, and for the
+      localisation at a submonoid that contains r. The case of the
+      integers and a prime number is an example without a name in the
+      same file. Part (1) is not stated.
+    checked: 2026-12-28
 
 def:k-injective-complex:
   - decl: [CochainComplex.IsKInjective, CochainComplex.isKInjective_iff_rightOrthogonal, CochainComplex.IsKProjective, CochainComplex.isKProjective_iff_leftOrthogonal]
@@ -2429,14 +2450,17 @@ thm:bounded-below-complexes-of-injectives:
     checked: 2026-12-27
 
 thm:injective-resolutions-of-complexes:
-  - decl: [CochainComplex.Plus.modelCategoryQuillen.exists_mono_quasiIso_injective, CochainComplex.Plus.modelCategoryQuillen.exists_quasiIso_injective]
+  - decl: [CochainComplex.Plus.modelCategoryQuillen.exists_mono_quasiIso_injective, CochainComplex.Plus.modelCategoryQuillen.exists_quasiIso_injective, DerivedCategory.Plus.exists_injective_nonempty_iso]
     match: partial
     note: >-
       For the class of the injective objects in a category with enough
-      injectives. In the first declaration, which is part (1), the complex
-      of injective objects can start one degree lower than X. The second
-      declaration is part (2).
-    checked: 2026-12-27
+      injectives. In the first declaration the complex of injective
+      objects can start one degree lower than X. The second declaration
+      has the bound of part (1), but it does not state that the
+      morphisms i^k are monomorphisms. The last one is part (2) with an
+      isomorphism in the derived category instead of a morphism of
+      complexes.
+    checked: 2026-12-28
 
 thm:factorisations-of-morphisms-of-complexes:
   - decl: [CochainComplex.cm5b, CochainComplex.Plus.modelCategoryQuillen.cm5a]
@@ -2457,6 +2481,18 @@ thm:lifting-properties-of-morphisms-of-complexes:
       bounded below, as an axiom of a model category, in instances without
       names in Mathlib/Algebra/Homology/ModelCategory/Injective.lean.
     checked: 2026-12-27
+  - decl: [CochainComplex.hasLiftingProperty_of_quasiIso, CochainComplex.hasLiftingProperty_of_forall_eq_δ, CochainComplex.modelCategoryInjective.trivialFibrations_le_rlp_monomorphisms]
+    source: tauceti
+    match: general
+    note: >-
+      For a K-injective kernel instead of a kernel that is bounded
+      below. The first declaration is the case in which i is a
+      quasi-isomorphism. The last one is the case in which p is one,
+      where the trivial fibrations are the quasi-isomorphisms p whose
+      components are epimorphisms with injective kernels and whose
+      kernel is K-injective. Both follow from the criterion in the
+      second declaration.
+    checked: 2026-12-28
 
 thm:derived-category-and-injective-objects:
   - decl: [DerivedCategory.Plus.Qh_map_bijective_of_isKInjective, DerivedCategory.Plus.exists_injective_nonempty_iso, CochainComplex.IsKInjective.Qh_map_bijective, CochainComplex.IsKProjective.Qh_map_bijective]
@@ -2533,25 +2569,28 @@ thm:higher-derived-functors:
       part (4). The second one is the morphism in part (3), and the third
       one is the isomorphism if F is left exact.
     checked: 2026-12-27
-  - decl: [CategoryTheory.Functor.rightDerivedδ, CategoryTheory.Functor.rightDerived_exact₁, CategoryTheory.Functor.rightDerived_exact₂, CategoryTheory.Functor.rightDerived_exact₃, CategoryTheory.Functor.rightDerivedδ_naturality]
+  - decl: [CategoryTheory.Functor.rightDerivedδ, CategoryTheory.Functor.rightDerived_exact₁, CategoryTheory.Functor.rightDerived_exact₂, CategoryTheory.Functor.rightDerived_exact₃, CategoryTheory.Functor.rightDerivedδ_naturality, CategoryTheory.Functor.isZero_rightDerived_succ]
     source: tauceti
     match: partial
     note: >-
-      The long exact sequence in part (2) and its naturality.
-    checked: 2026-12-27
+      The long exact sequence in part (2) and its naturality. The last
+      declaration is the vanishing for an exact functor in part (4).
+    checked: 2026-12-28
 
 thm:acyclic-objects-and-derived-functors:
-  - decl: CategoryTheory.Functor.isIso_rightDerivedFunctorPlusUnit_app
+  - decl: [CategoryTheory.Functor.isIso_rightDerivedFunctorPlusUnit_app, CategoryTheory.Functor.rightDerivedObjIsoOfResolution, CategoryTheory.Functor.rightDerivedObjIsoOfResolution_hom_naturality]
     source: tauceti
     match: partial
     note: >-
-      For a class of objects that contains the injective objects, is closed
-      under isomorphisms and under cokernels of monomorphisms, and on whose
-      short exact sequences F is exact. By the long exact sequence in
+      For a class of objects that contains the injective objects, is
+      closed under isomorphisms and under cokernels of monomorphisms,
+      and on whose short exact sequences F is exact. The second
+      declaration is the assertion on resolutions of an object, for the
+      same classes of objects, and the third one its naturality. By the
+      long exact sequence in
       Theorem~\ref{thm:higher-derived-functors}(2) the F-acyclic objects
-      form such a class if F is left exact. This step and the assertion on
-      resolutions of an object are not stated.
-    checked: 2026-12-27
+      form such a class if F is left exact. This step is not stated.
+    checked: 2026-12-28
 
 thm:derived-functors-of-composites:
   - decl: [CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp, CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app, CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app]
@@ -2590,14 +2629,14 @@ prop:composition-of-ext:
     checked: 2026-12-27
 
 prop:ext-in-low-degrees:
-  - decl: [CategoryTheory.Abelian.Ext.mk₀_bijective, CategoryTheory.Abelian.Ext.addEquiv₀, DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE]
+  - decl: [CategoryTheory.Abelian.Ext.mk₀_bijective, CategoryTheory.Abelian.Ext.addEquiv₀, CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE]
     match: partial
     note: >-
-      The first two declarations are the isomorphism in degree 0 for objects
-      of 𝒜. The last one is the vanishing, for complexes that are zero in
-      the corresponding degrees. The isomorphism in degree b − a is not
-      stated in general.
-    checked: 2026-12-27
+      The first two declarations are the isomorphism in degree 0 for
+      objects of 𝒜. The last one, for the canonical t-structure of the
+      derived category, is the vanishing. The isomorphism in degree b −
+      a is not stated in general.
+    checked: 2026-12-28
 
 def:class-of-an-extension:
   - decl: [CategoryTheory.ShortComplex.ShortExact.extClass, CategoryTheory.ShortComplex.ShortExact.extClass_hom, CategoryTheory.ShortComplex.push, CategoryTheory.ShortComplex.pull]
@@ -2675,31 +2714,37 @@ cor:dimension-shifting:
       The corollary follows from the exact sequences and the vanishing, as
       on the page.
     checked: 2026-12-27
-  - decl: [CategoryTheory.ShortComplex.ShortExact.extClass_postcomp_bijective, TauCeti.exact_precomp₁, TauCeti.exact_postcomp₃]
+  - decl: [TauCeti.precomp_extClass_bijective, TauCeti.homBoundary_surjective, TauCeti.ker_homBoundary, CategoryTheory.ShortComplex.ShortExact.extClass_push, CategoryTheory.ShortComplex.ShortExact.extClass_postcomp_bijective, TauCeti.covariantHomBoundary_surjective, TauCeti.ker_covariantHomBoundary]
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the isomorphism for n ≥ 1 in the dual
-      assertion, for an object I with vanishing groups Ext instead of an
-      injective object. The last two are the kernels in degree 0.
-    checked: 2026-12-27
+      The first declaration is part (1), and the next three are part
+      (2). The last three are the dual assertion. For n ≥ 1 it is stated
+      for an object I with vanishing groups Ext instead of an injective
+      object.
+    checked: 2026-12-28
 
 thm:ext-by-resolutions:
-  - decl: [CochainComplex.HomComplex.CohomologyClass.equivOfIsKInjective, CochainComplex.HomComplex.CohomologyClass.equivOfIsKProjective, CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass, CategoryTheory.InjectiveResolution.extAddEquivCohomologyClass]
+  - decl: [CochainComplex.HomComplex.CohomologyClass.equivOfIsKInjective, CochainComplex.HomComplex.CohomologyClass.equivOfIsKProjective, CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass, CategoryTheory.InjectiveResolution.extAddEquivCohomologyClass, CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj]
     match: partial
     note: >-
-      The first two declarations are part (1), where the cohomology of the
-      complex of morphisms is the group of cohomology classes of cocycles.
-      The last two are the parts (2) and (3) in this form. The parts (4) and
-      (5) are not stated.
-    checked: 2026-12-27
-  - decl: [CochainComplex.extAddEquivHomologyOfResolution, CochainComplex.extAddEquivHomologyOfResolution_naturality]
+      The first two declarations are part (1), where the cohomology of
+      the complex of morphisms is the group of cohomology classes of
+      cocycles, as bijections of sets. The next two are the parts (2)
+      and (3) in this form, and the last one is part (2) as on the page.
+      The parts (4) and (5) are not stated in Mathlib.
+    checked: 2026-12-28
+  - decl: [CategoryTheory.ProjectiveResolution.homologyLinearYonedaEquiv, CategoryTheory.InjectiveResolution.homologyLinearCoyonedaEquiv, CategoryTheory.rightDerivedLinearCoyonedaIsoExt, CochainComplex.extAddEquivHomologyOfResolution, CochainComplex.extAddEquivHomologyOfResolution_naturality]
     source: tauceti
     match: partial
     note: >-
-      Part (3) and its naturality in A, for a resolution of B by objects
-      with vanishing higher groups Ext instead of injective objects.
-    checked: 2026-12-27
+      The first two declarations are the parts (2) and (3) for a
+      category that is linear over a commutative ring k, with
+      isomorphisms of k-modules. The third one is part (4) in this
+      setting, and the page is the case k = ℤ. The last two are part (3)
+      and its naturality in A, for a resolution of B by objects with
+      vanishing higher groups Ext instead of injective objects.
+    checked: 2026-12-28
 
 thm:exact-functors-and-ext:
   - decl: [CategoryTheory.Abelian.Ext.mapExactFunctor, CategoryTheory.Functor.mapExtAddHom, CategoryTheory.Abelian.Ext.mapExactFunctor_comp, CategoryTheory.Abelian.Ext.mapExactFunctor_extClass, CategoryTheory.Abelian.Ext.mapExactFunctor_comp_mk₀_natTransApp, CategoryTheory.Adjunction.extEquiv, CategoryTheory.Functor.mapExt_bijective_of_preservesProjectiveObjects, CategoryTheory.Functor.mapExt_bijective_of_preservesInjectiveObjects]

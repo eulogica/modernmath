@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17755 | 5643 | 0 | 23398 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17756 | 5657 | 0 | 23413 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1636,6 +1636,7 @@ group.
 | `CategoryTheory.Pretriangulated.triangleRotation` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 131 | `prop:rotation-of-triangles` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution` | Mathlib | structure | `Mathlib/CategoryTheory/Preadditive/Projective/Resolution.lean`, line 43 | `def:projective-resolution` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Ext.lean`, line 89 | `def:tor-ext`, `thm:ext-by-resolutions` | Mathlib |  |
+| `CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj` | Mathlib | def | `Mathlib/Algebra/Homology/LinearYonedaObj.lean`, line 146 | `thm:ext-by-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.homotopyEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 178 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.lift` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 91 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.liftHomotopy` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 160 | `thm:comparison-of-resolutions` | Mathlib |  |
@@ -1781,6 +1782,7 @@ group.
 | `CategoryTheory.Triangulated.TStructure.truncGEπ` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 251 | `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `CategoryTheory.Triangulated.TStructure.truncLE` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 41 | `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `CategoryTheory.Triangulated.TStructure.truncLEι` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 85 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean`, line 244 | `prop:ext-in-low-degrees`, `thm:objects-in-the-derived-category`, `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `CategoryTheory.Triangulated.TStructure.π_descTruncGE` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 582 | `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `CategoryTheory.Yoneda.fullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 133 | `cor:yoneda-embedding` | Mathlib |  |
 | `CategoryTheory.coyoneda` | Mathlib | abbrev | `Mathlib/CategoryTheory/Yoneda.lean`, line 88 | `def:hom-functors` | Mathlib |  |
@@ -3099,7 +3101,7 @@ group.
 | `DerivedCategory.Plus.Q` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 227 | `thm:bounded-derived-categories` | Mathlib |  |
 | `DerivedCategory.Plus.Qh` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 66 | `thm:bounded-derived-categories` | Mathlib |  |
 | `DerivedCategory.Plus.Qh_map_bijective_of_isKInjective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 80 | `thm:derived-category-and-injective-objects` | Mathlib |  |
-| `DerivedCategory.Plus.exists_injective_nonempty_iso` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean`, line 83 | `thm:derived-category-and-injective-objects` | Mathlib |  |
+| `DerivedCategory.Plus.exists_injective_nonempty_iso` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean`, line 83 | `thm:derived-category-and-injective-objects`, `thm:injective-resolutions-of-complexes` | Mathlib |  |
 | `DerivedCategory.Q` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 96 | `def:derived-category` | Mathlib |  |
 | `DerivedCategory.Q_map_eq_of_homotopy` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 285 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
 | `DerivedCategory.Qh` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 109 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
@@ -3125,7 +3127,6 @@ group.
 | `DerivedCategory.right_fac_of_isStrictlyLE_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 136 | `prop:fractions-with-bounds` | Mathlib |  |
 | `DerivedCategory.singleFunctor` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 242 | `thm:objects-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.singleFunctorCompHomologyFunctorIso` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/FullyFaithful.lean`, line 29 | `thm:objects-in-the-derived-category` | Mathlib |  |
-| `DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 184 | `prop:ext-in-low-degrees`, `thm:objects-in-the-derived-category`, `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.triangleOfSES_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 90 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
 | `DerivedCategory.triangleOfSESδ` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 40 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
 | `DerivedCategory.triangleOfSESδ_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 55 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
@@ -18020,6 +18021,7 @@ group.
 | `CategoryTheory.Equivalence.mapDerivedCategory` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/Equivalence.lean`, line 34 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
 | `CategoryTheory.Functor.additive_of_isRightAdjoint` | Tau Ceti | instance | `TauCeti/CategoryTheory/Adjunction/Additive.lean`, line 41 | `cor:adjoints-abelian` | Tau Ceti |  |
 | `CategoryTheory.Functor.isIso_rightDerivedFunctorPlusUnit_app` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Basic.lean`, line 94 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.isZero_rightDerived_succ` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Abelian/RightDerived.lean`, line 136 | `thm:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.mapDerivedCategoryCompHomologyFunctorIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 39 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedFunctor` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 68 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedFunctorCompIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/Basic.lean`, line 87 | `thm:derived-functors-of-composites` | Tau Ceti |  |
@@ -18030,22 +18032,27 @@ group.
 | `CategoryTheory.Functor.rightDerivedFunctorObjIso_hom_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 176 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedFunctorPlusHomologyIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Homology.lean`, line 125 | `def:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedFunctorUnith` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 80 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedObjIsoOfResolution` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean`, line 293 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedObjIsoOfResolution_hom_naturality` | Tau Ceti | lemma | `TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean`, line 329 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerived_exact₁` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 152 | `thm:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerived_exact₂` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 183 | `thm:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerived_exact₃` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 140 | `thm:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedδ` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 95 | `thm:higher-derived-functors` | Tau Ceti |  |
 | `CategoryTheory.Functor.rightDerivedδ_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 166 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.InjectiveResolution.homologyLinearCoyonedaEquiv` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Injective/Ext.lean`, line 117 | `thm:ext-by-resolutions` | Tau Ceti |  |
 | `CategoryTheory.NatTrans.mapDerivedCategory_comp` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/Functoriality.lean`, line 63 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
+| `CategoryTheory.ProjectiveResolution.homologyLinearYonedaEquiv` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Projective/Ext.lean`, line 120 | `thm:ext-by-resolutions` | Tau Ceti |  |
 | `CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types` | Tau Ceti | instance | `TauCeti/CategoryTheory/Sites/EpiMono.lean`, line 136 | `prop:topos-properties` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.exists_hom_iff_extClass_comp_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Realization.lean`, line 62 | `prop:classes-of-extensions` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.extClass_baerSum` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 138 | `prop:classes-of-extensions` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.extClass_postcomp_bijective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 483 | `cor:dimension-shifting` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.extClass_pull` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 95 | `prop:classes-of-extensions` | Tau Ceti |  |
-| `CategoryTheory.ShortComplex.ShortExact.extClass_push` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 105 | `prop:classes-of-extensions` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_push` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 105 | `cor:dimension-shifting`, `prop:classes-of-extensions` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.quasiIso_f_iff` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 252 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.quasiIso_g_iff` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 282 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.ShortExact.singleδ_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 52 | `prop:classes-of-extensions`, `thm:triangle-of-a-short-exact-sequence` | Tau Ceti |  |
 | `CategoryTheory.ShortComplex.baerSum` | Tau Ceti | def | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 69 | `def:class-of-an-extension` | Tau Ceti |  |
+| `CategoryTheory.rightDerivedLinearCoyonedaIsoExt` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Injective/Ext.lean`, line 192 | `thm:ext-by-resolutions` | Tau Ceti |  |
 | `ChainComplex.projective_cycles_of_projective_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 452 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `ChartedSpace.sigma` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Sigma.lean`, line 57 | `prop:smooth-manifold-constructions` | Tau Ceti |  |
 | `CliffordAlgebra.basis_eq_prod_map_sort` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/OrthogonalBasis.lean`, line 138 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
@@ -18130,10 +18137,13 @@ group.
 | `CochainComplex.bounded` | Tau Ceti | def | `TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean`, line 86 | `def:bounded-complexes` | Tau Ceti |  |
 | `CochainComplex.extAddEquivHomologyOfResolution` | Tau Ceti | def | `TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean`, line 472 | `thm:ext-by-resolutions` | Tau Ceti |  |
 | `CochainComplex.extAddEquivHomologyOfResolution_naturality` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean`, line 505 | `thm:ext-by-resolutions` | Tau Ceti |  |
+| `CochainComplex.hasLiftingProperty_of_forall_eq_δ` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/ModelCategory/Injective.lean`, line 67 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
+| `CochainComplex.hasLiftingProperty_of_quasiIso` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/ModelCategory/Injective.lean`, line 86 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
 | `CochainComplex.isKInjective_map_of_adjunction` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 142 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
 | `CochainComplex.isKInjective_mappingCocone` | Tau Ceti | instance | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 89 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
 | `CochainComplex.isKInjective_mappingCone` | Tau Ceti | instance | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 81 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
 | `CochainComplex.isKInjective_of_isLimit_fan` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 97 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.modelCategoryInjective.trivialFibrations_le_rlp_monomorphisms` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/ModelCategory/KInjective/ModelStructure.lean`, line 199 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
 | `CochainComplex.quasiIso_iff_acyclic_mappingCone` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 597 | `prop:mapping-cone` | Tau Ceti |  |
 | `CompletelyPositiveMap.comp` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean`, line 165 | `ex:completely-positive` | Tau Ceti |  |
 | `CompletelyPositiveMap.existsUnique_unitary_of_minimal` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Stinespring/Uniqueness.lean`, line 235 | `thm:uniqueness-minimal-dilation` | Tau Ceti |  |
@@ -18768,6 +18778,8 @@ group.
 | `IsQuotientCoveringMap.singularCochainComplexIsoLinearYonedaObj` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean`, line 153 | `prop:singular-chains-covering` | Tau Ceti |  |
 | `IsQuotientCoveringMap.singularCohomologyIsoGroupCohomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean`, line 249 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `IsQuotientCoveringMap.singularHomologyIsoGroupHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/ModuleChains/GroupHomology.lean`, line 242 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
+| `IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 86 | `ex:derived-categories` | Tau Ceti |  |
+| `IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 78 | `ex:derived-categories` | Tau Ceti |  |
 | `IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean`, line 106 | `thm:stone` | Tau Ceti |  |
 | `IsSemiprimaryRing.isSemisimpleRing_iff_forall_eq_zero_of_forall_mul_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Semiprime.lean`, line 91 | `prop:artinian-primitive` | Tau Ceti |  |
 | `IsSemisimpleRing.exists_mul_mul_eq_self` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Regular.lean`, line 42 | `prop:semisimple-regular` | Tau Ceti |  |
@@ -22167,6 +22179,7 @@ group.
 | `TauCeti.cosh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 117 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.cosh_two_mul_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 145 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
+| `TauCeti.covariantHomBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Copresentation.lean`, line 62 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.coxeterMatrixOfBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean`, line 324 | `thm:weyl-group-coxeter` | Tau Ceti |  |
 | `TauCeti.coxeterMatrixOfBase_apply` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean`, line 330 | `thm:weyl-group-coxeter` | Tau Ceti |  |
 | `TauCeti.crossProductMatrix` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 134 | `ex:cross-product` | Tau Ceti |  |
@@ -22237,8 +22250,6 @@ group.
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_mem_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 250 | `lem:local-integral-curves` | Tau Ceti |  |
-| `TauCeti.exact_postcomp₃` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 342 | `cor:dimension-shifting` | Tau Ceti |  |
-| `TauCeti.exact_precomp₁` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 378 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Parametrization.lean`, line 138 | `thm:disc-automorphisms`, `thm:poincare-disc-isometries` | Tau Ceti |  |
 | `TauCeti.existsUnique_localHomologyRestriction_eq_of_isCompact` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 383 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.existsUnique_mem_orbit_inter_dominantChamber` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 241 | `thm:dominant-vectors` | Tau Ceti |  |
@@ -22442,6 +22453,7 @@ group.
 | `TauCeti.henselianRing_iff_forall_exists_monic_mul_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Factorization.lean`, line 182 | `thm:henselian-valued-fields` | Tau Ceti |  |
 | `TauCeti.hilbertDim` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean`, line 332 | `prop:hilbert-dimension` | Tau Ceti |  |
 | `TauCeti.hilbertSchmidtNorm_integralOperatorL2` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/HilbertSchmidt.lean`, line 87 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
+| `TauCeti.homBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 88 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 49 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric_eq_of_isometry` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 80 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.hyperbolicDist` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Distance.lean`, line 62 | `def:poincare-disc` | Tau Ceti |  |
@@ -22618,6 +22630,8 @@ group.
 | `TauCeti.kInjectiveReplacementAdjunction` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 205 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
 | `TauCeti.kZero_of_isLocalRing` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 298 | `thm:projective-modules-over-local-rings` | Tau Ceti |  |
 | `TauCeti.ker_bianchiMap` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 67 | `def:bianchi-group` | Tau Ceti |  |
+| `TauCeti.ker_covariantHomBoundary` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Copresentation.lean`, line 45 | `cor:dimension-shifting` | Tau Ceti |  |
+| `TauCeti.ker_homBoundary` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 71 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwo_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.kroneckerChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 544 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
@@ -22819,6 +22833,7 @@ group.
 | `TauCeti.powerMean_def` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 85 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_eq_powerMean_iff` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 341 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_le_powerMean` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 331 | `thm:power-means` | Tau Ceti |  |
+| `TauCeti.precomp_extClass_bijective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 225 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.productMap_bijective_of_constantCompositum_eq_top` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean`, line 71 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicCenter` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 176 | `thm:poincare-disc-discs` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 56 | `def:pseudo-hyperbolic-distance` | Tau Ceti |  |

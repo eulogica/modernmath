@@ -12361,6 +12361,14 @@
    "start": 85,
    "kind": "def"
   },
+  "CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj": {
+   "file": "Mathlib/Algebra/Homology/LinearYonedaObj.lean",
+   "module": "Mathlib.Algebra.Homology.LinearYonedaObj",
+   "line": 146,
+   "end": 150,
+   "start": 141,
+   "kind": "def"
+  },
   "CategoryTheory.ProjectiveResolution.homotopyEquiv": {
    "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
    "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
@@ -13526,6 +13534,14 @@
    "end": 85,
    "start": 83,
    "kind": "def"
+  },
+  "CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE": {
+   "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Triangulated.TStructure.Basic",
+   "line": 244,
+   "end": 246,
+   "start": 244,
+   "kind": "lemma"
   },
   "CategoryTheory.Triangulated.TStructure.π_descTruncGE": {
    "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
@@ -24446,14 +24462,6 @@
    "end": 34,
    "start": 27,
    "kind": "def"
-  },
-  "DerivedCategory.subsingleton_hom_of_isStrictlyLE_of_isStrictlyGE": {
-   "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
-   "module": "Mathlib.Algebra.Homology.DerivedCategory.Fractions",
-   "line": 184,
-   "end": 195,
-   "start": 184,
-   "kind": "lemma"
   },
   "DerivedCategory.triangleOfSES_distinguished": {
    "file": "Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean",

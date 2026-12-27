@@ -73,6 +73,9 @@ The derived category is a localisation of the homotopy category by fractions.
 4. For two morphisms $f,g\colon X\to Y$ of complexes the following conditions are equivalent:
    $\gamma(f)=\gamma(g)$; there is a quasi-isomorphism $s\colon X'\to X$ with $fs\simeq gs$; there is a
    quasi-isomorphism $t\colon Y\to Y'$ with $tf\simeq tg$.
+5. The functor $X\mapsto X^{\mathrm{op}}$ of {prf:ref}`prop-opposite-complexes` induces an isomorphism
+   of categories $\mathrm D(\mathcal A)^{\mathrm{op}}\to\mathrm D(\mathcal A^{\mathrm{op}})$ that is
+   compatible with the localisation functors.
 :::
 
 :::{prf:proof}
@@ -118,6 +121,13 @@ $C\to B\xrightarrow{s}Y\to C[1]$ and $P\xrightarrow{t}A\to C\to P[1]$.
 (3) and (4) These are {prf:ref}`thm-normal-forms-in-categorical-localisation` and
 {prf:ref}`cor-categorical-localisation-equality`. Every morphism of $\mathrm K(\mathcal A)$ is the
 class of a morphism of complexes.
+
+(5) The universal property of $\gamma$ for functors to the opposites of categories shows that
+$\gamma^{\mathrm{op}}\colon\mathrm C(\mathcal A)^{\mathrm{op}}\to\mathrm D(\mathcal A)^{\mathrm{op}}$
+is the localisation at the class of quasi-isomorphisms. The isomorphism of categories
+$\mathrm C(\mathcal A)^{\mathrm{op}}\to\mathrm C(\mathcal A^{\mathrm{op}})$ maps this class onto the
+class of quasi-isomorphisms by {prf:ref}`prop-opposite-complexes`. So it induces an isomorphism of
+the localisations.
 :::
 
 For complexes with zero objects on one side, the complex in the middle of a fraction can be chosen
@@ -176,10 +186,11 @@ $H^n(\varphi)=H^n(f)H^n(s)^{-1}$. If this is an isomorphism for all $n$, then $f
 quasi-isomorphism, and $\varphi$ is an isomorphism. The converse is clear.
 
 (3) The complex $0$ is a zero object of $\mathrm D(\mathcal A)$: by
-{prf:ref}`thm-derived-category-and-homotopy-category`(3) every morphism from or to it is a fraction
-that contains a morphism from or to the complex $0$, so it is $\gamma(0)$ up to an isomorphism. So
-$X$ is a zero object if and only if $\gamma(X\to0)$ is an isomorphism, which by (2) means that $X$
-is acyclic.
+{prf:ref}`thm-derived-category-and-homotopy-category`(3) a morphism $0\to Y$ is of the form
+$\gamma(t)^{-1}\gamma(g)$ with $g\colon0\to Y'$ and $t\colon Y\to Y'$, and it is equal to the image
+of the morphism $0\to Y$ of complexes, whose composite with $t$ is $g$. In the same way there is
+only one morphism $X\to0$. So $X$ is a zero object if and only if $\gamma(X\to0)$ is an isomorphism,
+which by (2) means that $X$ is acyclic.
 :::
 
 ## The triangulated structure
@@ -252,7 +263,11 @@ of distinguished triangles is closed under isomorphisms by definition, and it co
 of an identity. A morphism $\varphi=\gamma(f)\gamma(s)^{-1}\colon X\to Y$ with $s\colon X'\to X$ is
 isomorphic to $\gamma(f)$ by $\gamma(s)$ and $1_Y$. So it is the first morphism of a triangle that
 is isomorphic to the image of $T(f)$. The rotation of the image of a triangle is the image of its
-rotation. So a triangle is distinguished if and only if its rotation is distinguished.
+rotation. So the rotation of a distinguished triangle is distinguished. Conversely, let the rotation
+of a triangle $T$ be distinguished. It is isomorphic to the image of a distinguished triangle of
+$\mathrm K(\mathcal A)$, which is isomorphic to the rotation of a distinguished triangle $T_1$ of
+$\mathrm K(\mathcal A)$. Since rotation is an autoequivalence of the category of triangles
+({prf:ref}`prop-rotation-of-triangles`), $T$ is isomorphic to the image of $T_1$.
 
 For the third axiom it suffices to consider the images of distinguished triangles $T$ and $T'$ of
 $\mathrm K(\mathcal A)$. Let $f\colon X\to Y$ and $f'\colon X'\to Y'$ be their first morphisms, and
@@ -689,10 +704,12 @@ In Mathlib the derived category is in the directory `Mathlib/Algebra/Homology/De
 Joël Riou. The file `Basic.lean` defines it as the localisation of the category of complexes and
 gives it the triangulated structure. The fractions are in `Fractions.lean`, the cohomology in
 `HomologySequence.lean`, the triangles of short exact sequences in `ShortExact.lean` and
-`SingleTriangle.lean`, the truncations in `TStructure.lean`, the bounded derived categories in
+`SingleTriangle.lean`, the canonical t-structure in `TStructure.lean`, whose truncation functors are
+in `Mathlib/CategoryTheory/Triangulated/TStructure`, the bounded derived categories in
 `TStructure.lean` and `Plus.lean`, the embedding of the abelian category in `FullyFaithful.lean`,
 and the exact functors in `ExactFunctor.lean`. Mathlib does not fix the derived category: a
 statement about derived categories assumes that some localisation has been chosen, so that the size
 of the sets of morphisms can be controlled. The criterion for the connecting morphism to be zero,
-the cohomology of the truncations, and the localisation for bounded complexes are linked to files of
-Tau Ceti in `TauCeti/Algebra/Homology/DerivedCategory`. The example is not linked.
+the cohomology of the truncations, the localisation for bounded complexes, and the example of a
+morphism that is zero on the cohomology are linked to files of Tau Ceti in
+`TauCeti/Algebra/Homology/DerivedCategory`.

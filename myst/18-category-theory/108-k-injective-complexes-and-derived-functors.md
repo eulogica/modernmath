@@ -172,7 +172,8 @@ Let $s\colon I\to J$ be a quasi-isomorphism of K-injective complexes. By (4) the
 $ts\simeq1_I$. Then $t$ is a quasi-isomorphism, and again by (4) there is $u$ with $ut\simeq1_J$. So
 $t$ is an isomorphism in $\mathrm K(\mathcal A)$, and so is its right inverse $s$. If $I$ is acyclic
 and K-injective, then the element $1_I$ of $\mathrm{Hom}_{\mathrm K(\mathcal A)}(I,I)$ is zero. The
-dual assertions follow from {prf:ref}`prop-operations-on-k-injective-complexes`(5).
+dual assertions follow from {prf:ref}`prop-operations-on-k-injective-complexes`(5) and
+{prf:ref}`thm-derived-category-and-homotopy-category`(5).
 :::
 
 :::{prf:theorem} Bounded below complexes of injective objects
@@ -416,7 +417,9 @@ A K-injective resolution $X\to I$ is an isomorphism in $\mathrm D(\mathcal A)$. 
 (4) is essentially surjective under the assumption made there.
 
 (2) and (3) The second assertion of (2) is {prf:ref}`thm-injective-resolutions-of-complexes`(2). It
-implies that the first functor is essentially surjective. The proof of (3) is dual.
+implies that the first functor is essentially surjective. By
+{prf:ref}`thm-derived-category-and-homotopy-category`(5), part (3) is part (2) for
+$\mathcal A^{\mathrm{op}}$.
 :::
 
 ## Derived functors
@@ -551,9 +554,9 @@ $\xi'\,\gamma(\varphi)$, and the equation follows from the uniqueness.
 {prf:ref}`thm-categorical-localisation-universal-property` every natural transformation
 $\mathrm D(F)\gamma\to G\gamma$ comes from a unique natural transformation $\mathrm D(F)\to G$.
 
-(5) This is (1) for the functor
-$F^{\mathrm{op}}\colon\mathcal A^{\mathrm{op}}\to\mathcal B^{\mathrm{op}}$, by
-{prf:ref}`thm-injective-resolutions-of-complexes` and
+(5) By {prf:ref}`thm-derived-category-and-homotopy-category`(5) this is (1) for the functor
+$F^{\mathrm{op}}\colon\mathcal A^{\mathrm{op}}\to\mathcal B^{\mathrm{op}}$. The resolutions exist by
+{prf:ref}`thm-injective-resolutions-of-complexes`, and they are K-projective by
 {prf:ref}`thm-bounded-below-complexes-of-injectives`(2).
 :::
 
@@ -601,8 +604,9 @@ additive functor.
 :::{prf:proof}
 (1) By {prf:ref}`prop-complexes-in-one-degree`(3) the sequence defines a quasi-isomorphism from
 $A[0]$ to the complex $I$ of the objects $I^n$, which is a K-injective resolution by
-{prf:ref}`thm-bounded-below-complexes-of-injectives`. So $\mathrm RF(A[0])\cong F(I)$. There are
-such sequences for every $A$.
+{prf:ref}`thm-bounded-below-complexes-of-injectives`. So $\mathrm RF(A[0])\cong F(I)$. By
+{prf:ref}`thm-injective-resolutions-of-complexes`(1) for the complex $A[0]$ and $a=0$ there are such
+sequences for every $A$.
 
 (2) The sequence defines a distinguished triangle in $\mathrm D^+(\mathcal A)$ by
 {prf:ref}`thm-triangle-of-a-short-exact-sequence`, which is natural. The functor $\mathrm RF$ maps
@@ -612,7 +616,10 @@ since $\mathrm R^{-1}F(C)=0$.
 (3) Let $F$ be left exact, and let $I$ be as in (1). Then $F(A)$ is the kernel of
 $F(I^0)\to F(I^1)$, which is $H^0(F(I))$. The morphism $F(A)\to\mathrm R^0F(A)$ corresponds to the
 morphism induced by $F(A)[0]\to F(I)$, because $\xi$ is natural and $\xi_I$ is an isomorphism. So it
-is an isomorphism. Conversely, the functor $\mathrm R^0F$ is left exact by (2).
+is an isomorphism. Conversely, let $0\to A\to B\to C$ be exact, and let $D$ be the image of
+$B\to C$. By (2) for the exact sequences $0\to A\to B\to D\to0$ and $0\to D\to C\to C/D\to0$ the
+sequence $0\to\mathrm R^0F(A)\to\mathrm R^0F(B)\to\mathrm R^0F(D)$ is exact, and
+$\mathrm R^0F(D)\to\mathrm R^0F(C)$ is a monomorphism. So $\mathrm R^0F$ is left exact.
 
 (4) If $A$ is injective, then $A[0]$ is K-injective, and $\xi_A$ is an isomorphism. The assertion on
 exact functors is {prf:ref}`thm-existence-of-right-derived-functors`(4). The last assertion follows
@@ -686,9 +693,10 @@ injective object, then $F(A)[0]=F(A[0])$ is K-injective by
 :::{prf:example} Complexes over the ring of integers modulo four
 :label: ex-k-injective-complexes
 
-The ring $\mathbb Z/4$ is an injective module over itself. By Baer's criterion it suffices to extend
-homomorphisms from the ideal $2\mathbb Z/4$ to $\mathbb Z/4$. Such a homomorphism maps $2$ to $0$ or
-to $2$, and it is the restriction of the multiplication by $0$ or by $1$.
+The ring $\mathbb Z/4$ is an injective module over itself. By Baer's criterion, a module over a ring
+is injective if every homomorphism from an ideal of the ring to it extends to the ring. So it
+suffices to extend homomorphisms from the ideal $2\mathbb Z/4$ to $\mathbb Z/4$. Such a homomorphism
+maps $2$ to $0$ or to $2$, and it is the restriction of the multiplication by $0$ or by $1$.
 
 1. Let $X$ be the complex of $\mathbb Z/4$-modules with $X^k=\mathbb Z/4$ and $d^k=2$ for all integers
    $k$. It is acyclic, and its objects are injective and projective. It is not contractible, since a
@@ -702,7 +710,7 @@ to $2$, and it is the restriction of the multiplication by $0$ or by $1$.
    $x\in\{0,2\}$ is in the image of $d^0$, and the morphism is zero on $H^1$. So a complex is not
    determined by its cohomology in the derived category.
 3. Let $F=\mathrm{Hom}(\mathbb Z/2,-)$ on the category of abelian groups. The groups $\mathbb Q$ and
-   $\mathbb Q/\mathbb Z$ are divisible, and hence injective, and
+   $\mathbb Q/\mathbb Z$ are divisible, and hence injective by Baer's criterion, and
    $0\to\mathbb Z\to\mathbb Q\to\mathbb Q/\mathbb Z\to0$ is exact. So $\mathrm RF(\mathbb Z)$ is given
    by the complex $0\to\mathrm{Hom}(\mathbb Z/2,\mathbb Q/\mathbb Z)$, and we find
    $\mathrm R^1F(\mathbb Z)=\mathbb Z/2$ and $\mathrm R^nF(\mathbb Z)=0$ for $n\ne1$.
@@ -736,11 +744,12 @@ existence of the resolutions for all Grothendieck categories (Theorem 14.3.1 of
 periodic complex of {prf:ref}`ex-k-injective-complexes`(1) is an example of Verdier (Chapter III,
 Remark 2.4.5 of {cite}`Verdier1996`).
 
-Quillen gives the complexes in an abelian category with enough projectives as an example of a model
-category, and he also mentions the dual structure, with the monomorphisms as cofibrations (Chapter
-I, Section 1 of {cite}`Quillen1967`). He states the example there without a proof. The factorisation
-of {prf:ref}`thm-factorisations-of-morphisms-of-complexes` and the lifting property of
-{prf:ref}`thm-lifting-properties-of-morphisms-of-complexes` are two of these axioms.
+Quillen gives the chain complexes that are bounded below in an abelian category with enough
+projectives as an example of a model category, and he also mentions the dual structure, with the
+monomorphisms as cofibrations (Chapter I, Section 1 of {cite}`Quillen1967`). He states the example
+there without a proof. The factorisation of {prf:ref}`thm-factorisations-of-morphisms-of-complexes`
+and the lifting property of {prf:ref}`thm-lifting-properties-of-morphisms-of-complexes` are two of
+these axioms.
 
 % formalisation-note
 
@@ -752,7 +761,8 @@ morphisms in the derived category are treated in files of the same names in
 bounded below complexes in `Mathlib/Algebra/Homology/ModelCategory`. The right derived functor on
 the bounded below derived category is defined in `RightDerivedFunctorPlus.lean`, by the methods of
 `DerivabilityStructureInjectives.lean`. All these files are by Joël Riou. The operations on
-K-injective complexes, the right derived functor on the whole derived category, the long exact
-sequence of the higher derived functors, and the theorems on acyclic objects and on composites are
-linked to files of Tau Ceti in `TauCeti/Algebra/Homology/HomotopyCategory` and
-`TauCeti/Algebra/Homology/DerivedCategory`.
+K-injective complexes, the lifting properties for complexes that are not bounded, the right derived
+functor on the whole derived category, the long exact sequence of the higher derived functors, and
+the theorems on acyclic objects and on composites are linked to files of Tau Ceti in the directories
+`HomotopyCategory`, `ModelCategory`, and `DerivedCategory` of `TauCeti/Algebra/Homology` and in
+`TauCeti/CategoryTheory/Abelian`.

@@ -173,9 +173,9 @@ extension is its zero element.
 :::{prf:proof}
 Equivalent extensions have the same class by {prf:ref}`prop-classes-of-extensions`(1). Let $E$ and
 $E'$ be extensions of $A$ by $B$ with the middle objects $M$ and $M'$ and with $[E]=[E']$. By the
-axiom on morphisms of triangles there is a morphism $v\colon M\to M'$ of $\mathrm D(\mathcal A)$
-such that $(1,v,1)$ is a morphism from the triangle of $E$ to the triangle of $E'$. The functor
-$\mathcal A\to\mathrm D(\mathcal A)$ is fully faithful by
+axiom on morphisms of triangles for the rotated triangles there is a morphism $v\colon M\to M'$ of
+$\mathrm D(\mathcal A)$ such that $(1,v,1)$ is a morphism from the triangle of $E$ to the triangle
+of $E'$. The functor $\mathcal A\to\mathrm D(\mathcal A)$ is fully faithful by
 {prf:ref}`thm-objects-in-the-derived-category`(2). So $v$ is a morphism of $\mathcal A$, and
 $(1,v,1)$ is a morphism of exact sequences. It is an isomorphism by the five lemma
 ({prf:ref}`thm-five-lemma`). So $E$ and $E'$ are equivalent.
@@ -398,10 +398,11 @@ The signs change neither kernels nor images.
 $B[0]\to I$. The complex $\mathrm{Hom}^\bullet(A,I)$ is the given one by
 {prf:ref}`prop-complexes-of-morphisms-in-one-degree`(1).
 
-(4) By (3) and {prf:ref}`thm-higher-derived-functors`(1) both groups are the cohomology of the
-complex $\mathrm{Hom}_{\mathcal A}(A,I)$ for a resolution $B\to I$ by injective objects. A morphism
-$B\to B'$ extends to a morphism of the resolutions, which is unique up to homotopy. So the
-isomorphisms are natural in $B$.
+(4) There is a resolution $B\to I$ by injective objects
+({prf:ref}`thm-injective-resolutions-of-complexes`). By (3) and
+{prf:ref}`thm-higher-derived-functors`(1) both groups are the cohomology of the complex
+$\mathrm{Hom}_{\mathcal A}(A,I)$. A morphism $B\to B'$ extends to a morphism of the resolutions,
+which is unique up to homotopy. So the isomorphisms are natural in $B$.
 
 (5) This is (2), since $\mathrm{Ext}^n_R(A,B)$ is defined by the same complex.
 :::
@@ -449,8 +450,8 @@ Let $F\colon\mathcal A\to\mathcal B$ be an exact functor.
 sequence to that of its image, and the last assertion is part (2) of the same theorem, since the
 component of $\mathrm D(\eta)$ at $Y[n]$ is $\eta_Y[n]$.
 
-(2) By (1) for the natural transformations $\eta$ and $\varepsilon$ and by the equations of an
-adjunction we have
+(2) By (1) for the natural transformations $\eta$ and $\varepsilon$ and by the triangle identities
+of {prf:ref}`thm-adjunction-unit-counit` we have
 
 $$
 \begin{gathered}
@@ -522,9 +523,9 @@ The following Ext groups are computed by projective and injective objects.
 
 The group of the extensions of abelian groups was studied by Baer in 1934, who defined the addition
 of extensions, and Eilenberg and Mac Lane gave the group the name Ext in 1942, in a paper on the
-universal coefficient problem for cohomology (Section 2.1 of {cite}`Weibel1999`). The groups
-$\mathrm{Ext}^n$ for modules over a ring are defined as derived functors in the book of Cartan and
-Eilenberg (Chapter VI, Section 1 of {cite}`CartanEilenberg1956`), which also contains the
+universal coefficient problem for cohomology (Sections 1.4 and 2.1 of {cite}`Weibel1999`). The
+groups $\mathrm{Ext}^n$ for modules over a ring are defined as derived functors in the book of
+Cartan and Eilenberg (Chapter VI, Section 1 of {cite}`CartanEilenberg1956`), which also contains the
 classification of extensions by $\mathrm{Ext}^1$ (Chapter XIV, Theorem 1.1 of
 {cite}`CartanEilenberg1956`). The proof there, like the one in the book of Weibel (Theorem 3.4.3 of
 {cite}`Weibel1994`), uses a projective module that maps onto the first module. According to Weibel,
@@ -533,16 +534,16 @@ Yoneda defined the groups $\mathrm{Ext}^n$ by long exact sequences in 1954 (Sect
 composition is the splicing of exact sequences (Chapter III, Section 5 of {cite}`MacLane1995`).
 
 Verdier defines the groups for complexes in an abelian category by the derived category (Chapter
-III, 1.2.5 of {cite}`Verdier1996`) and shows that in degree $n$ they consist of the equivalence
-classes of exact sequences of length $n$ (Chapter III, Proposition 3.2.2 of {cite}`Verdier1996`). An
-exact sequence gives a morphism in the derived category directly, by a quasi-isomorphism and a
-morphism of complexes, and Verdier computes the sign by which this morphism differs from the product
-of the classes of short exact sequences (Chapter III, 3.2.6 of {cite}`Verdier1996`). The Stacks
-Project constructs an exact sequence of length $n$ from a fraction that represents a given element
-(Tag 06XU of {cite}`StacksProject`). Hartshorne's notes contain the long exact sequences and the
-comparison with the definition by injective resolutions (Chapter I, Proposition 6.1, Theorem 6.4,
-and Corollary 6.5 of {cite}`Hartshorne1966`). In this approach neither enough projectives nor enough
-injectives are needed.
+III, 1.2.5 of {cite}`Verdier1996`) and states, leaving the proof to the reader, that in degree $n$
+they consist of the equivalence classes of exact sequences of length $n$ (Chapter III, Proposition
+3.2.2 of {cite}`Verdier1996`). An exact sequence gives a morphism in the derived category directly,
+by a quasi-isomorphism and a morphism of complexes, and Verdier computes the sign by which this
+morphism differs from the product of the classes of short exact sequences (Chapter III, 3.2.6 of
+{cite}`Verdier1996`). The Stacks Project constructs an exact sequence of length $n$ from a fraction
+that represents a given element (Tag 06XU of {cite}`StacksProject`). Hartshorne's notes contain the
+long exact sequences and the comparison with the definition by injective resolutions (Chapter I,
+Proposition 6.1, Theorem 6.4, and Corollary 6.5 of {cite}`Hartshorne1966`). The definition by the
+derived category and the long exact sequences need neither enough projectives nor enough injectives.
 
 % formalisation-note
 
@@ -555,8 +556,10 @@ vanishing for projective and injective objects in `EnoughProjectives.lean` and
 `MapBijective.lean`. The files are by Joël Riou, except for `Map.lean`, by Nailin Guan, Jingting
 Wang, and Joël Riou, and `MapBijective.lean`, by Nailin Guan. The comparison with resolutions is in
 `Mathlib/CategoryTheory/Abelian/Projective/Ext.lean` and
-`Mathlib/CategoryTheory/Abelian/Injective/Ext.lean`, by Joël Riou. The classification of extensions,
-the Baer sum, and the decomposition of elements of higher degree were not found in Mathlib. Tau Ceti
-contains the rules for classes of extensions in the files `BaerSum.lean` and `Realization.lean` of
+`Mathlib/CategoryTheory/Abelian/Injective/Ext.lean`, by Joël Riou, and the isomorphisms with the
+cohomology of complexes of morphisms and with derived functors are linked to files of the same names
+in `TauCeti/CategoryTheory/Abelian`. The classification of extensions, the Baer sum, and the
+decomposition of elements of higher degree were not found in Mathlib. Tau Ceti contains the rules
+for classes of extensions in the files `BaerSum.lean` and `Realization.lean` of
 `TauCeti/Algebra/Homology/Ext`, and it proves the classification for objects that are quotients of
 projective objects in `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`.
