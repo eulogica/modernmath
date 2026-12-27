@@ -18,7 +18,8 @@ topologically transitive if any two nonempty open sets are joined by one of its 
 ({prf:ref}`thm-two-sided-and-forward-transitivity`).
 
 It also contains the definition of topologically transitive maps and flows ({prf:ref}`def-topologically-transitive-map`); the behaviour
-under semiconjugacies, inverses, and iterates ({prf:ref}`prop-rules-for-transitive-maps`); transitive maps of spaces with isolated points
+under semiconjugacies, inverses, and iterates ({prf:ref}`prop-rules-for-transitive-maps`); flows with a topologically transitive time map
+({prf:ref}`prop-flows-with-transitive-time-maps`); transitive maps of spaces with isolated points
 ({prf:ref}`prop-isolated-points-of-transitive-maps`); visits at late times for flows of groups ({prf:ref}`prop-late-visits-of-flows`) and
 for continuous maps of Hausdorff spaces ({prf:ref}`prop-late-visits-of-maps`); points with a dense forward orbit and a dense backward orbit
 under a homeomorphism ({prf:ref}`cor-dense-forward-and-backward-orbits`); a finite set of times that suffices for all transitions on a
@@ -119,8 +120,7 @@ Let $X$ and $Y$ be topological spaces, and let $f\colon X\to X$ and $g\colon Y\t
 1. Let $\pi\colon X\to Y$ be a continuous map with $\pi\circ f=g\circ\pi$ such that $\pi(X)$ is dense in $Y$. If $f$ is topologically
    transitive, then so is $g$.
 1. If $f$ is bijective, then $f$ is topologically transitive if and only if $f^{-1}$ is.
-1. If $f^k$ is topologically transitive for some $k\geq1$, then so is $f$. If $\varphi$ is a flow of a topological monoid $T$ on $X$ and the
-   time map $\varphi_t$ is topologically transitive for some $t\in T$, then $\varphi$ is topologically transitive.
+1. If $f^k$ is topologically transitive for some $k\geq1$, then so is $f$.
 :::
 
 :::{prf:proof}
@@ -130,11 +130,25 @@ $N_f(\pi^{-1}(U),\pi^{-1}(V))\subseteq N_g(U,V)$.
 
 (2) The bijection $f^{-n}$ maps $f^n(U)\cap V$ onto $U\cap f^{-n}(V)$. So $N_f(U,V)=N_{f^{-1}}(V,U)$ for all $U,V\subseteq X$.
 
-(3) If $n\in N_{f^k}(U,V)$, then $kn\in N_f(U,V)$. The second claim follows in the same way, because $(\varphi_t)^n=\varphi_{nt}$
-({prf:ref}`prop-time-maps`(1)).
+(3) If $n\in N_{f^k}(U,V)$, then $kn\in N_f(U,V)$.
 :::
 
-Neither implication in (3) has a converse ({prf:ref}`ex-topologically-transitive-maps`(1) and (3)).
+The converse of (3) is false ({prf:ref}`ex-topologically-transitive-maps`(1)). The iterates of a time map of a flow are time maps of this
+flow as well, and so there is a statement like (3) for flows.
+
+:::{prf:proposition} Flows with a transitive time map
+:label: prop-flows-with-transitive-time-maps
+
+Let $\varphi$ be a flow of a topological monoid $T$ on a topological space $X$, and let $t\in T$. If the time map $\varphi_t$ is
+topologically transitive, then $\varphi$ is topologically transitive.
+:::
+
+:::{prf:proof}
+Let $U,V\subseteq X$ be nonempty open sets. There is $n\in\mathbb{N}$ such that $(\varphi_t)^n(U)$ meets $V$. By
+{prf:ref}`prop-time-maps`(1) we have $(\varphi_t)^n=\varphi_{nt}$, where $nt\in T$ is the sum of $n$ terms $t$.
+:::
+
+The converse is false, even for a flow of $\mathbb{R}$ on the circle ({prf:ref}`ex-topologically-transitive-maps`(3)).
 
 (sec-dense-forward-orbits)=
 ## Dense forward orbits

@@ -8,17 +8,19 @@ transitive. The converse is false, as the rotations by irrational multiples of a
 
 This page contains, as its main results, the theorem that a continuous or open map $f$ is topologically mixing if and only if one of its
 iterates $f^k$ with $k\geq1$ is (Theorem~\ref{thm:iterates-of-mixing-maps}); the theorem that a flow of the real line is topologically
-mixing if and only if one of its time maps for positive times is (Theorem~\ref{thm:mixing-flows-and-time-maps}); and the theorem that for a
-continuous and weakly mixing map $f$ all finite products of $f$ with itself are topologically transitive, and that on Hausdorff spaces all
-iterates $f^k$ with $k\geq1$ are weakly mixing (Theorem~\ref{thm:weakly-mixing-maps}).
+mixing if and only if one of its time maps for positive times is (Theorem~\ref{thm:mixing-flows-and-time-maps}), and the same statement for
+semiflows (Proposition~\ref{prop:mixing-semiflows-and-time-maps}); and the theorem that for a continuous and weakly mixing map $f$ all
+finite products of $f$ with itself are topologically transitive, and that on Hausdorff spaces all iterates $f^k$ with $k\geq1$ are weakly
+mixing (Theorem~\ref{thm:weakly-mixing-maps}).
 
 It also contains the definition of topologically mixing maps and flows and of weakly mixing maps (Definition~\ref{def:topological-mixing});
 the transitivity of mixing maps and flows (Proposition~\ref{prop:mixing-implies-transitivity}); the behaviour under semiconjugacies
 (Proposition~\ref{prop:factors-of-mixing-systems}) and products (Proposition~\ref{prop:products-of-mixing-maps}); common times for the
 transitions between the points of totally bounded sets (Proposition~\ref{prop:common-times-for-transitions}); the fact that topologically
 exact maps are mixing (Proposition~\ref{prop:topologically-exact-maps}); the fact that isometric maps of metric spaces with at least two
-points are not weakly mixing (Proposition~\ref{prop:isometric-maps-are-not-weakly-mixing}); and examples, among them multiplications on the
-circle, shifts, and maps that are weakly mixing but not mixing (Example~\ref{ex:topologically-mixing-maps}).
+points are not weakly mixing (Proposition~\ref{prop:isometric-maps-are-not-weakly-mixing}); the topological Markov shifts that are mixing
+(Proposition~\ref{prop:mixing-markov-shifts}); and examples, among them multiplications on the circle, shifts, and maps that are weakly
+mixing but not mixing (Example~\ref{ex:topologically-mixing-maps}).
 
 \paragraph{Conventions.} $\mathbb{N}=\{0,1,2,\dots\}$. For a map $f\colon X\to X$ the map $f^n$ is the $n$th iterate, and $f^{-n}(A)$ is the
 preimage of $A$ under $f^n$. The set $N_f(U,V)$ of the transition times from $U$ to $V$ consists of the $n\in\mathbb{N}$ with
@@ -211,6 +213,33 @@ $f^{kq}(f^r(U))=f^{kq+r}(U)$ meets $V$ for all $q\geq m$ and all these $r$. Henc
 
 Without a hypothesis on $f$ the second part is false (Example~\ref{ex:topologically-mixing-maps}(7)).
 
+For a semiflow the time maps play the role of the iterates. Between two multiples of $t$ there is an interval of times, and since this
+interval is compact, finitely many open sets serve for all of them.
+
+\begin{proposition}[Mixing semiflows and their time maps]\label{prop:mixing-semiflows-and-time-maps}
+\uses{def:topological-mixing, def:topological-flow}
+Let $\varphi$ be a semiflow on a topological space $X$, and let $t>0$. Then $\varphi$ is topologically mixing if and only if the time map
+$\varphi_t$ is topologically mixing. In particular, if one of the time maps for positive times is topologically mixing, then so are all
+others.
+\end{proposition}
+
+\begin{proof}
+\uses{def:topological-mixing, def:topological-flow, prop:time-maps, prop:product-topology, thm:heine-borel}
+Let $U,V\subseteq X$ be nonempty open sets. If $\varphi_{t'}(U)\cap V\neq\emptyset$ for all $t'\geq s$, then
+$(\varphi_t)^n(U)=\varphi_{nt}(U)$ (Proposition~\ref{prop:time-maps}(1)) meets $V$ for all $n\in\mathbb{N}$ with $nt\geq s$.
+
+Conversely let $\varphi_t$ be topologically mixing. Then there are an integer $n_0\geq1$ and a point $x_0\in X$ with
+$\varphi_{n_0t}(x_0)\in V$. Let $r\in[0,t]$. The point $w=\varphi_{n_0t-r}(x_0)$ satisfies $\varphi_r(w)=\varphi_{n_0t}(x_0)\in V$. Since
+the map $(r',x)\mapsto\varphi_{r'}(x)$ is continuous at $(r,w)$, there are an open interval $I_r\subseteq\mathbb{R}$ that contains $r$ and
+an open neighbourhood $W_r$ of $w$ with $\varphi_{r'}(W_r)\subseteq V$ for all $r'\in I_r$ with $r'\geq0$. The compact interval $[0,t]$ is
+covered by finitely many intervals $I_{r_1},\dots,I_{r_k}$. Since $\varphi_t$ is topologically mixing, there is $m\in\mathbb{N}$ such that
+$\varphi_{nt}(U)$ meets $W_{r_i}$ for all $n\geq m$ and $1\leq i\leq k$. Let $s\geq mt$. We write $s=nt+r'$ with $n\in\mathbb{N}$ and
+$0\leq r'<t$. Then $n\geq m$, and $r'\in I_{r_i}$ for some $i$. There is $x\in U$ with $\varphi_{nt}(x)\in W_{r_i}$. It follows that
+$\varphi_s(x)=\varphi_{r'}(\varphi_{nt}(x))\in V$. Hence $\varphi_s(U)\cap V\neq\emptyset$ for all $s\geq mt$.
+\end{proof}
+
+For the mixing of a flow of $\mathbb{R}$ only the times $t\geq0$ matter, and so the statement passes to these flows.
+
 \begin{theorem}[Mixing flows and their time maps]\label{thm:mixing-flows-and-time-maps}
 \uses{def:topological-mixing, def:topological-flow}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, and let $t>0$. Then $\varphi$ is topologically mixing if and only if the
@@ -218,22 +247,12 @@ time map $\varphi_t$ is topologically mixing.
 \end{theorem}
 
 \begin{proof}
-\uses{def:topological-mixing, def:topological-flow, prop:time-maps, prop:product-topology, thm:heine-borel}
-Let $U,V\subseteq X$ be nonempty open sets. If $\varphi_{t'}(U)\cap V\neq\emptyset$ for all $t'\geq s$, then
-$(\varphi_t)^n(U)=\varphi_{nt}(U)$ (Proposition~\ref{prop:time-maps}(1)) meets $V$ for all $n\in\mathbb{N}$ with $nt\geq s$.
-
-Conversely let $\varphi_t$ be topologically mixing, and let $v\in V$. Let $r\in[0,t]$, and let $w=\varphi_{-r}(v)$. The map
-$(r',x)\mapsto\varphi_{r'}(x)$ is continuous and carries $(r,w)$ to $v$. So there are an open interval $I_r$ that contains $r$ and an open
-neighbourhood $W_r$ of $w$ with $\varphi_{r'}(W_r)\subseteq V$ for all $r'\in I_r$. The compact interval $[0,t]$ is covered by finitely many
-intervals $I_{r_1},\dots,I_{r_k}$. Since $\varphi_t$ is topologically mixing, there is $m\in\mathbb{N}$ such that $\varphi_{nt}(U)$ meets
-$W_{r_i}$ for all $n\geq m$ and $1\leq i\leq k$. Let $s\geq mt$. We write $s=nt+r'$ with $n\in\mathbb{N}$ and $0\leq r'<t$. Then $n\geq m$,
-and $r'\in I_{r_i}$ for some $i$. There is $x\in U$ with $\varphi_{nt}(x)\in W_{r_i}$. It follows that
-$\varphi_s(x)=\varphi_{r'}(\varphi_{nt}(x))\in V$. Hence $\varphi_s(U)\cap V\neq\emptyset$ for all $s\geq mt$.
+\uses{def:topological-mixing, prop:mixing-semiflows-and-time-maps, def:operations-on-flows}
+Let $\psi$ be the restriction of $\varphi$ to the times $s\geq0$ (Definition~\ref{def:operations-on-flows}(1)), which is a semiflow with
+$\psi_s=\varphi_s$ for all $s\geq0$. If a time $s\in\mathbb{R}$ satisfies the condition in Definition~\ref{def:topological-mixing} for
+$\varphi$ and two nonempty open sets, then so does every greater time. So we can take $s\geq0$, and $\varphi$ is topologically mixing if and
+only if $\psi$ is. Now the claim is Proposition~\ref{prop:mixing-semiflows-and-time-maps} for $\psi$ and $\psi_t=\varphi_t$.
 \end{proof}
-
-The theorem also holds for semiflows, with nearly the same proof. In the second part one needs for every $r\in[0,t]$ a point $w$ with
-$\varphi_r(w)\in V$. If $\varphi_t$ is topologically mixing, then there are $n\geq1$ and $x\in X$ with $\varphi_{nt}(x)\in V$, and
-$w=\varphi_{nt-r}(x)$ is such a point.
 
 \subsection{Common times}\label{sec:common-times-for-transitions}
 
@@ -292,6 +311,66 @@ $d(x',y')>4\delta-2\delta=2\delta$. So $(f\times f)^n$ does not carry any point 
 open set $B(a,\delta)\times B(b,\delta)$, and $f$ is not weakly mixing. The second claim follows from
 Proposition~\ref{prop:products-of-mixing-maps}(3).
 \end{proof}
+
+If every letter has a successor and a predecessor, then the shift of a topological Markov shift
+(Definition~\ref{def:topological-markov-shift}) is topologically transitive if and only if the transition matrix is irreducible
+(Theorem~\ref{thm:transitive-markov-shifts}). Irreducibility says that some admissible word leads from any letter to any other letter. For
+mixing there must be such words of all large lengths.
+
+\begin{proposition}[Mixing topological Markov shifts]\label{prop:mixing-markov-shifts}
+\uses{def:topological-mixing, def:topological-markov-shift, def:primitive-matrix}
+Let $A$ be a nonempty discrete space, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Suppose
+that every letter has a successor and a predecessor. The following are equivalent:
+\begin{enumerate}
+\item[(a)] the shift $\sigma\colon X_T\to X_T$ is topologically mixing;
+\item[(b)] the shift $\sigma\colon X_T^+\to X_T^+$ is topologically mixing;
+\item[(c)] for all $a,b\in A$ there is $m\in\mathbb{N}$ such that for every $n\geq m$ there is an admissible word $a_0a_1\cdots a_n$ with
+  $a_0=a$ and $a_n=b$.
+\end{enumerate}
+If $A$ is finite, then these conditions are also equivalent to the following one:
+\begin{enumerate}
+\item[(d)] the matrix $T$ is primitive.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:admissible-words, cor:words-of-two-sided-markov-shifts, prop:product-topology, def:matrix-digraph, thm:matrix-powers-paths, def:topological-markov-shift}
+Let $X$ be one of the spaces $X_T$ and $X_T^+$. By Proposition~\ref{prop:admissible-words}(2) and
+Corollary~\ref{cor:words-of-two-sided-markov-shifts} every admissible word occurs in a point of $X$, for $X_T^+$ from the position $0$ on,
+and for $X_T$ from any given position on.
+
+Let $\sigma\colon X\to X$ be topologically mixing, and let $a,b\in A$. The sets $\{x\in X:x_0=a\}$ and $\{x\in X:x_0=b\}$ are open, and they
+are not empty, because words with one letter are admissible. So there is $m$ such that for every $n\geq m$ there is $x\in X$ with $x_0=a$
+and $x_n=b$. The word $x_0x_1\cdots x_n$ is admissible. So (a) implies (c), and (b) implies (c).
+
+Suppose that (c) holds. Let $U$ and $V$ be nonempty open subsets of $X$, and let $u\in U$ and $v\in V$. By
+Proposition~\ref{prop:product-topology}(2) there is $l\in\mathbb{N}$ such that $U$ contains all points of $X$ that agree with $u$ at the
+positions from $q$ to $l$ and $V$ contains all points of $X$ that agree with $v$ at these positions, where $q=-l$ for $X=X_T$ and $q=0$ for
+$X=X_T^+$. Let $m$ be the number in (c) for the letters $a=u_l$ and $b=v_q$, and let $n\geq l-q+m$. Since $n+q-l\geq m$, there is an
+admissible word $w_lw_{l+1}\cdots w_{n+q}$ with $w_l=u_l$ and $w_{n+q}=v_q$. The word $z_qz_{q+1}\cdots z_{n+l}$ with
+\[
+\begin{aligned}
+z_i&=u_i&&\text{for }q\leq i\leq l,\\
+z_i&=w_i&&\text{for }l\leq i\leq n+q,\\
+z_i&=v_{i-n}&&\text{for }n+q\leq i\leq n+l
+\end{aligned}
+\]
+is well defined and admissible. So there is $x\in X$ with $x_i=z_i$ for $q\leq i\leq n+l$. Then $x\in U$, and $\sigma^n(x)\in V$, because
+$\sigma^n(x)_i=x_{n+i}=v_i$ for $q\leq i\leq l$. Hence $\sigma\colon X\to X$ is topologically mixing.
+
+Let $A$ be finite. The admissible words $a_0a_1\cdots a_n$ are the sequences of the vertices of the paths of length $n$ in the digraph of
+$T$ (Definition~\ref{def:matrix-digraph}). So by Theorem~\ref{thm:matrix-powers-paths} the entry of $T^n$ in the row $a$ and the column $b$
+is positive if and only if there is such a word with $a_0=a$ and $a_n=b$. If (c) holds, then there is $n\geq1$ that serves for all of the
+finitely many pairs $(a,b)$. All entries of $T^n$ are positive, and $T$ is primitive. Conversely let all entries of $T^k$ be positive, where
+$k\geq1$, let $a,b\in A$, and let $n\geq k$. Since every letter has a predecessor, there is an admissible word $a_k\cdots a_n$ with $a_n=b$.
+There is also an admissible word $a_0\cdots a_k$ with $a_0=a$ that ends with the letter $a_k$ of the first one. Together they form an
+admissible word $a_0a_1\cdots a_n$ from $a$ to $b$. So (c) holds with $m=k$.
+\end{proof}
+
+For example, the golden mean shift of Example~\ref{ex:markov-shifts}(1) is topologically mixing, because all entries of the square of its
+transition matrix are positive. For the matrix $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ the shift exchanges the two points of $X_T$, which is
+a discrete space. It is topologically transitive (Example~\ref{ex:topologically-transitive-maps}(1)), but it is not topologically mixing,
+because no power of this matrix has only positive entries.
 
 \begin{example}[Topologically mixing maps]\label{ex:topologically-mixing-maps}
 \uses{def:topological-mixing, def:topologically-transitive-map, def:circle-group, def:circle-rotation, def:full-shift, def:subshift-over-monoid, def:minimal-action, prop:topologically-exact-maps}
@@ -409,7 +488,7 @@ The formalisation links on this page point to Tau Ceti. The files are in the fol
 contributors, except \nolinkurl{TopologicalMixing.lean} (by Claude). This file contains the definition for maps, the transitivity of mixing
 maps, and the first examples. The statements on factors and iterates of maps are in \nolinkurl{TopologicalMixing/Iterate.lean}, the common
 times for transitions in \nolinkurl{TopologicalMixing/Transitions.lean}, and the statements on flows in
-\nolinkurl{Flow/TopologicalMixing.lean}. The existence of the intervals $I_r$ and the sets $W_r$ in the proof of
-Theorem~\ref{thm:mixing-flows-and-time-maps} is a statement of its own in \nolinkurl{Flow/Basic.lean}. The flow on the circle in
+\nolinkurl{Flow/TopologicalMixing.lean}. For flows of a group, the existence of the intervals $I_r$ and the sets $W_r$ in the proof of
+Proposition~\ref{prop:mixing-semiflows-and-time-maps} is a statement of its own in \nolinkurl{Flow/Basic.lean}. The flow on the circle in
 Example~\ref{ex:topologically-mixing-maps}(3) is treated in the folder \nolinkurl{TauCeti/Examples/Dynamics/Flow}. Topological weak mixing,
-products of mixing maps, topologically exact maps, and isometric maps have no links.
+products of mixing maps, semiflows, topologically exact maps, isometric maps, and topological Markov shifts have no links.
