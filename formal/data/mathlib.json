@@ -100068,6 +100068,14 @@
    "start": 324,
    "kind": "def"
   },
+  "SSet.FundamentalGroupoid.natTransMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 313,
+   "end": 322,
+   "start": 310,
+   "kind": "def"
+  },
   "SSet.HasDimensionLE": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Dimension",
@@ -100146,6 +100154,14 @@
    "line": 44,
    "end": 48,
    "start": 41,
+   "kind": "lemma"
+  },
+  "SSet.KanComplex.iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 83,
+   "end": 100,
+   "start": 78,
    "kind": "lemma"
   },
   "SSet.KanComplex.isoCatFundamentalGroupoid": {
@@ -100514,6 +100530,14 @@
    "line": 161,
    "end": 163,
    "start": 161,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.Edge.CompStruct.nonempty_iff": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 392,
+   "end": 394,
+   "start": 387,
    "kind": "lemma"
   },
   "SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid": {
@@ -100954,14 +100978,6 @@
    "line": 149,
    "end": 155,
    "start": 149,
-   "kind": "lemma"
-  },
-  "SSet.horn.IsCompatible.exists_lift_of_kanComplex": {
-   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
-   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
-   "line": 55,
-   "end": 60,
-   "start": 55,
    "kind": "lemma"
   },
   "SSet.horn.hom_ext'": {

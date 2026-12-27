@@ -162193,6 +162193,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.FundamentalGroupoid.natTransMk",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 313,
+  "labels": [
+   "prop:simplicial-fundamental-groupoid-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.HasDimensionLE",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
@@ -162319,6 +162332,19 @@
   "line": 44,
   "labels": [
    "def:simplicial-set",
+   "prop:kan-fibration-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.KanComplex.iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
    "prop:kan-fibration-closure"
   ],
   "sha256": null,
@@ -162918,6 +162944,19 @@
   "line": 161,
   "labels": [
    "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.Edge.CompStruct.nonempty_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+  "kind": "lemma",
+  "line": 392,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
   ],
   "sha256": null,
   "group": 2,
@@ -163631,19 +163670,6 @@
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
   "kind": "lemma",
   "line": 149,
-  "labels": [
-   "prop:kan-fibration-closure"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "SSet.horn.IsCompatible.exists_lift_of_kanComplex",
-  "source": "mathlib",
-  "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
-  "kind": "lemma",
-  "line": 55,
   "labels": [
    "prop:kan-fibration-closure"
   ],

@@ -1599,12 +1599,12 @@ def:kan-fibration:
     checked: 2026-12-27
 
 prop:kan-fibration-closure:
-  - decl: [SSet.horn.IsCompatible.exists_lift, SSet.horn.IsCompatible.exists_lift_of_kanComplex, SSet.KanComplex.hornFilling]
+  - decl: [SSet.horn.IsCompatible.exists_lift, SSet.KanComplex.iff, SSet.KanComplex.hornFilling]
     match: partial
     note: >-
-      Part (1), in the direction from Kan fibrations to the condition on families of simplices, with the case of Kan complexes. The
-      properties in part (2), except for filtered colimits, are those of any class of morphisms with a right lifting property. The
-      last sentence of part (4) is an instance without a name.
+      Part (1), in the direction from Kan fibrations to the condition on families of simplices, and in both directions for Kan
+      complexes. The properties in part (2), except for filtered colimits, are those of any class of morphisms with a right lifting
+      property. The last sentence of part (4) is an instance without a name.
     checked: 2026-12-27
 
 prop:simplicial-monomorphisms-saturated:
@@ -1679,15 +1679,15 @@ thm:pairing-strong-anodyne:
   - decl: [SSet.Subcomplex.Pairing.RankFunction.filtration, SSet.Subcomplex.Pairing.RankFunction.isPushout, SSet.Subcomplex.Pairing.RankFunction.relativeCellComplex]
     match: partial
     note: >-
-      The second part and one direction of the first part, for rank functions with values in a well-ordered set. The other direction, that
-      every relative cell complex has a regular pairing, is not formalised, since Mathlib takes the pairings as the definition.
+      The second part and one direction of the first part, for rank functions with values in a well-ordered set with successors and
+      without a largest element. The other direction, that every relative cell complex has a regular pairing, is not formalised, since Mathlib takes the pairings as the definition.
     checked: 2026-12-27
 
 prop:horn-boundary-pairing:
   - decl: [SSet.prodStdSimplex.pairing, SSet.prodStdSimplex.strongAnodyneExtensions_unionProd_ι]
     match: same
     note: >-
-      The last sentence is an instance without a name in the same file.
+      The last sentence is an instance without a name.
     checked: 2026-12-27
 
 def:simplicial-homotopy:
@@ -1745,17 +1745,17 @@ thm:simplicial-fundamental-groupoid-universal:
     checked: 2026-12-27
 
 prop:simplicial-fundamental-groupoid-morphisms:
-  - decl: [SSet.FundamentalGroupoid.hom_rec, SSet.FundamentalGroupoid.natIsoMk]
+  - decl: [SSet.FundamentalGroupoid.hom_rec, SSet.FundamentalGroupoid.natTransMk, SSet.FundamentalGroupoid.natIsoMk]
     match: partial
     note: >-
-      Part (1), as an induction principle, and part (2) for isomorphisms of functors.
+      Part (1), as an induction principle, and part (2), with its case of isomorphisms of functors.
     checked: 2026-12-27
 
 thm:simplicial-fundamental-groupoid-homotopy:
   - decl: [SSet.congrMapFundamentalGroupoid, SSet.congrMapFundamentalGroupoid_hom_app_mk]
     match: partial
     note: >-
-      The first two sentences of part (1).
+      Part (1) without its last sentence.
     checked: 2026-12-27
 
 prop:homotopic-edges:
@@ -1767,18 +1767,19 @@ prop:homotopic-edges:
     checked: 2026-12-27
 
 thm:homotopy-category-inner-horns:
-  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL]
+  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL, SSet.Truncated.Edge.CompStruct.nonempty_iff]
     match: partial
     note: >-
-      Part (1), for simplicial sets that are truncated in dimension 2. Here the category is defined by the classes of homotopic edges.
+      Parts (1) and (2), for simplicial sets that are truncated in dimension 2. Here the category is defined by the classes of homotopic
+      edges.
     checked: 2026-12-27
 
 thm:kan-fundamental-groupoid:
   - decl: [SSet.KanComplex.isoCatFundamentalGroupoid, SSet.FundamentalGroupoid.homMk_surjective, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR, SSet.FundamentalGroupoid.homMk_comp_iff]
-    match: same
+    match: partial
     note: >-
-      The first declaration is part (1), for the category whose morphisms are the classes of homotopic edges. The next three are part (2),
-      with the two descriptions of homotopic edges, and the last one is part (3).
+      The first declaration is part (1) for the category whose morphisms are the classes of homotopic edges. That this category is hK is not
+      formalised. The next three are part (2), with the two descriptions of homotopic edges, and the last one is part (3).
     checked: 2026-12-27
 
 def:simplicial-homotopy-groups:

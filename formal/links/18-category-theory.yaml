@@ -1596,7 +1596,7 @@ prop:lifting-adjunction:
   - decl: [CategoryTheory.Adjunction.hasLiftingProperty_iff]
     match: same
     note: >-
-      Here G is the left adjoint and F the right adjoint.
+      In Mathlib G is the left adjoint and F the right adjoint.
     checked: 2026-12-27
 
 def:retract-morphism:
