@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16210 | 4913 | 0 | 21123 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16212 | 4913 | 0 | 21125 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -10676,6 +10676,8 @@ group.
 | `ProbabilityTheory.Kernel.rnDeriv` | Mathlib | def | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 228 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
 | `ProbabilityTheory.Kernel.rnDeriv_add_singularPart` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 380 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
 | `ProbabilityTheory.Kernel.rnDeriv_eq_rnDeriv_measure` | Mathlib | lemma | `Mathlib/Probability/Kernel/RadonNikodym.lean`, line 504 | `thm:radon-nikodym-for-kernels` | Mathlib |  |
+| `ProbabilityTheory.Kernel.setIntegral_density` | Mathlib | lemma | `Mathlib/Probability/Kernel/Disintegration/Density.lean`, line 528 | `thm:densities-along-partitions` | Mathlib |  |
+| `ProbabilityTheory.Kernel.tendsto_m_density` | Mathlib | lemma | `Mathlib/Probability/Kernel/Disintegration/Density.lean`, line 432 | `thm:densities-along-partitions` | Mathlib |  |
 | `ProbabilityTheory.Kernel.traj` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 519 | `thm:ionescu-tulcea` | Mathlib |  |
 | `ProbabilityTheory.Kernel.trajMeasure` | Mathlib | def | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 763 | `cor:random-sequence-from-kernels` | Mathlib |  |
 | `ProbabilityTheory.Kernel.traj_map_frestrictLe` | Mathlib | lemma | `Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean`, line 531 | `thm:ionescu-tulcea` | Mathlib |  |

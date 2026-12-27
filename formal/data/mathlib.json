@@ -85956,6 +85956,22 @@
    "start": 504,
    "kind": "lemma"
   },
+  "ProbabilityTheory.Kernel.setIntegral_density": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Density.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Density",
+   "line": 528,
+   "end": 565,
+   "start": 528,
+   "kind": "lemma"
+  },
+  "ProbabilityTheory.Kernel.tendsto_m_density": {
+   "file": "Mathlib/Probability/Kernel/Disintegration/Density.lean",
+   "module": "Mathlib.Probability.Kernel.Disintegration.Density",
+   "line": 432,
+   "end": 437,
+   "start": 432,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.Kernel.traj": {
    "file": "Mathlib/Probability/Kernel/IonescuTulcea/Traj.lean",
    "module": "Mathlib.Probability.Kernel.IonescuTulcea.Traj",
