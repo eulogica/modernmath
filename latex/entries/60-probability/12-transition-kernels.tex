@@ -28,7 +28,7 @@ Definition~\ref{def:integrable-function}.
 \subsection{Kernels}\label{sec:tk-kernels}
 
 \begin{definition}[Kernels]\label{def:transition-kernel}
-\uses{def:measurable-space-of-measures}
+\uses{def:measurable-space-of-measures, def:probability-space}
 \source{\cite[pp.~55--56]{Kallenberg2021}; \cite[p.~65]{MeynTweedie1993} (kernels from a space to itself);
   \cite[Section~2.1]{Degenne2025Kernels} (the three classes)}
 A \emph{kernel} from $X$ to $Y$ is a measurable map $\kappa\colon X\to\mathcal{G}(Y)$. The kernel $\kappa$ is
@@ -298,7 +298,7 @@ finite measures agree on a $\pi$-system that generates the $\sigma$-algebra of $
 \end{proof}
 
 \begin{theorem}[Kernels from a uniformly distributed variable]\label{thm:representation-of-kernels}
-\uses{def:transition-kernel, def:standard-borel, def:image-measure}
+\uses{def:transition-kernel, def:standard-borel, def:image-measure, def:uniform-distribution}
 \source{\cite[Lemma~3.2(vii), pp.~57--58]{Kallenberg2021}}
 Let $Y$ be a nonempty standard Borel space, let $\kappa$ be a probability kernel from $X$ to $Y$, and let $\ell$ be Lebesgue measure on
 $[0,1]$. Then there is a measurable map $f\colon X\times[0,1]\to Y$ such that $\kappa(x)$ is the image of $\ell$ under $f(x,\cdot)$, for
